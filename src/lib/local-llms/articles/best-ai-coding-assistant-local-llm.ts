@@ -16,61 +16,61 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-12',
     last_full_refresh: '2026-12-12',
     educationalLevel: 'Intermediate',
-    leadAnswerBlock: '**Status update: Continue.dev is discontinued (Cursor acquired its team; final release June 19, 2026), Sourcegraph Cody Free and Pro ended on July 23, 2025 (Cody is now sold as an enterprise product), and the Cursor Pro plan ($20/month) is closed to new customers. Cursor plans now start at $8/month (Plus, Grok models only) and $30/month (Premium, adds Claude and GPT). Cline is the maintained free open-source alternative. The recommendations below predate these changes.** **Choose Continue.dev for free, open-source, best-in-class Ollama and LM Studio integration. Choose Cursor (from $8/month) for the most polished autocomplete and hybrid cloud+local workflows. Choose Sourcegraph Cody ($59/user/month) for teams needing codebase-wide context. Choose Tabnine ($39/month) for privacy-first training. Choose Windsurf ($0–15/month) for the rising alternative with Cascade workflow.** All verified June 2026. Updated monthly.',
+    leadAnswerBlock: '**Status update: Continue.dev is discontinued (Cursor acquired its team; final release June 19, 2026), Sourcegraph Cody Free and Pro ended on July 23, 2025 (Cody is now sold as an enterprise product), Tricentis acquired Tabnine (announced July 30, 2026), and Windsurf is now Devin Desktop with Pro at $20/month. The Cursor Pro plan ($20/month) is closed to new customers; Cursor plans now start at $8/month (Plus, Grok models only) and $30/month (Premium, adds Claude and GPT).** **Choose Cline (free, Apache 2.0, actively maintained) for a free setup with Ollama or LM Studio. Choose Cursor (from $8/month) for the most polished autocomplete and hybrid cloud+local workflows. Choose Sourcegraph Cody ($59/user/month, enterprise-only) for teams needing codebase-wide context. Choose Tabnine ($39/month, earlier price) for privacy-first training and check current terms with Tricentis. Choose Devin Desktop, formerly Windsurf ($0–20/month), as the rising alternative. Continue.dev still runs against Ollama but is read-only and receives no fixes.** Every price carries the vendor page and check date listed under Source Verification.',
     quickAnswerTop: {
       en: {
         question: 'Which AI coding assistant works best with local LLMs?',
-        answer: 'Continue.dev is the clear winner for local-first developers—it was built with Ollama and LM Studio as primary targets. Cursor is best for hybrid workflows (cloud + occasional local). Cody and Tabnine offer local support but are cloud-first. Windsurf is the rising alternative with newer local LLM integration.',
+        answer: 'Cline is the strongest free pick for local-first developers: it is open source (Apache 2.0), actively maintained, and its documentation covers Ollama and LM Studio. Cursor is best for hybrid workflows (cloud + occasional local). Cody and Tabnine offer local support but are cloud-first. Continue.dev still works with Ollama but is read-only and no longer maintained. Windsurf is now Devin Desktop.',
         bullets: [
-          'Continue.dev: Free, open source, native Ollama/LM Studio support',
+          'Cline: Free, Apache 2.0, actively maintained, Ollama/LM Studio documented',
           'Cursor: from $8/month, polished UX, local LLM via custom OpenAI endpoint',
           'Sourcegraph Cody: $59/user/month (enterprise-only), codebase context, team features',
           'Tabnine: $39/user/month, privacy-first training, self-hosted option',
-          'Windsurf: Free tier + $20/month Pro, Cascade workflow, newer local support',
+          'Devin Desktop (formerly Windsurf): Free tier + $20/month Pro, local models via Ollama/LM Studio',
         ],
       },
       de: {
         question: 'Welcher KI-Coding-Assistent funktioniert am besten mit lokalen LLMs?',
-        answer: 'Continue.dev ist der klare Gewinner für lokal orientierte Entwickler – es wurde mit Ollama und LM Studio als Primärziele entwickelt. Cursor ist am besten für Hybrid-Workflows (Cloud + gelegentlich lokal). Cody und Tabnine bieten lokale Unterstützung, sind aber Cloud-First. Windsurf ist die aufstrebende Alternative mit neuerer lokaler LLM-Integration.',
+        answer: 'Cline ist die stärkste kostenlose Wahl für Entwickler mit Local-First-Ansatz: Es ist Open Source (Apache 2.0), wird aktiv gepflegt und die Dokumentation deckt Ollama und LM Studio ab. Cursor ist am besten für Hybrid-Workflows (Cloud + gelegentlich lokal). Cody und Tabnine bieten lokale Unterstützung, sind aber Cloud-First. Continue.dev läuft weiterhin mit Ollama, ist aber schreibgeschützt und wird nicht mehr gepflegt. Windsurf heißt jetzt Devin Desktop.',
         bullets: [
-          'Continue.dev: Kostenlos, Open Source, natives Ollama/LM Studio Support',
+          'Cline: Kostenlos, Apache 2.0, aktiv gepflegt, Ollama/LM Studio dokumentiert',
           'Cursor: ab 8 $/Monat, polierte UX, lokales LLM über benutzerdefiniertes OpenAI-Endpoint',
           'Sourcegraph Cody: 59 €/Benutzer/Monat, Codebase-Kontext, Team-Features',
           'Tabnine: 39 €/Monat, Privacy-First-Training, Self-Hosted-Option',
-          'Windsurf: Kostenlos + 20 €/Monat Pro, Cascade-Workflow, neuere lokale Unterstützung',
+          'Devin Desktop (früher Windsurf): Kostenloses Tier + 20 $/Monat Pro, lokale Modelle über Ollama/LM Studio',
         ],
       },
       fr: {
         question: 'Quel assistant IA de code fonctionne le mieux avec les LLMs locaux ?',
-        answer: 'Continue.dev est le gagnant clair pour les développeurs orientés locaux – il a été conçu avec Ollama et LM Studio comme cibles principales. Cursor est meilleur pour les workflows hybrides (cloud + occasionnellement local). Cody et Tabnine offrent un support local mais sont axés sur le cloud. Windsurf est l\'alternative montante avec une intégration LLM locale plus récente.',
+        answer: 'Cline est le meilleur choix gratuit pour les développeurs qui privilégient le local : il est open source (Apache 2.0), activement maintenu, et sa documentation couvre Ollama et LM Studio. Cursor est idéal pour les workflows hybrides (cloud + local occasionnel). Cody et Tabnine offrent un support local mais restent axés cloud. Continue.dev fonctionne encore avec Ollama, mais il est en lecture seule et n\'est plus maintenu. Windsurf s\'appelle désormais Devin Desktop.',
         bullets: [
-          'Continue.dev: Gratuit, open source, support natif Ollama/LM Studio',
+          'Cline : gratuit, Apache 2.0, activement maintenu, Ollama/LM Studio documentés',
           'Cursor: dès 8 $/mois, UX polie, LLM local via point de terminaison OpenAI personnalisé',
           'Sourcegraph Cody: 59 €/utilisateur/mois, contexte codebase, fonctionnalités d\'équipe',
           'Tabnine: 39 €/mois, formation axée sur la confidentialité, option auto-hébergée',
-          'Windsurf: Gratuit + 20 €/mois Pro, workflow Cascade, support local plus récent',
+          'Devin Desktop (ex-Windsurf) : offre gratuite + 20 $/mois Pro, modèles locaux via Ollama/LM Studio',
         ],
       },
       ja: {
         question: 'ローカルLLMで最も良く機能するAIコーディングアシスタントはどれですか？',
-        answer: 'Continue.devは、ローカル志向の開発者にとって明らかな勝者です。OllamaとLM Studioをプライマリターゲットとしてビルドされています。Cursorはハイブリッドワークフロー（クラウド+時々ローカル）に最適です。CodyとTabnineはローカルサポートを提供していますが、クラウドファーストです。Windsurfはより新しいローカルLLM統合を備えた新興の代替案です。',
+        answer: 'Clineは、ローカル志向の開発者にとって最も有力な無料の選択肢です。オープンソース（Apache 2.0）で、活発にメンテナンスされており、ドキュメントでOllamaとLM Studioに対応しています。Cursorはハイブリッドワークフロー（クラウド+時々ローカル）に最適です。CodyとTabnineはローカルサポートを提供していますが、クラウドファーストです。Continue.devは今もOllamaで動作しますが、読み取り専用でメンテナンスされていません。WindsurfはDevin Desktopに名称が変わりました。',
         bullets: [
-          'Continue.dev: 無料、オープンソース、ネイティブOllama/LM Studioサポート',
+          'Cline: 無料、Apache 2.0、活発にメンテナンス、Ollama/LM Studioをドキュメント化',
           'Cursor: 月額$8から、洗練されたUX、カスタムOpenAIエンドポイント経由のローカルLLM',
           'Sourcegraph Cody: $59/ユーザー/月、コードベースコンテキスト、チーム機能',
           'Tabnine: $39/月、プライバシーファーストトレーニング、自己ホスティングオプション',
-          'Windsurf: 無料 + $20/月Pro、Cascadeワークフロー、より新しいローカルサポート',
+          'Devin Desktop（旧Windsurf）: 無料ティア + 月額$20のPro、Ollama/LM Studioでローカルモデル',
         ],
       },
       zh: {
         question: '哪个AI编程助手最适合本地LLM？',
-        answer: 'Continue.dev是面向本地开发人员的明确赢家——它是以Ollama和LM Studio为主要目标而构建的。Cursor最适合混合工作流（云+偶尔本地）。Cody和Tabnine提供本地支持，但都是云优先。Windsurf是具有较新本地LLM集成的新兴替代方案。',
+        answer: 'Cline 是本地优先开发者最强的免费选择：开源（Apache 2.0）、持续维护，文档涵盖 Ollama 和 LM Studio。Cursor 最适合混合工作流（云 + 偶尔本地）。Cody 和 Tabnine 提供本地支持，但以云为先。Continue.dev 仍可配合 Ollama 使用，但已是只读状态，不再维护。Windsurf 现已更名为 Devin Desktop。',
         bullets: [
-          'Continue.dev: 免费、开源、原生Ollama/LM Studio支持',
-          'Cursor: 月額$8から、精致的UX、通过自定义OpenAI端点进行本地LLM',
+          'Cline：免费、Apache 2.0、持续维护、Ollama/LM Studio 有文档',
+          'Cursor: 每月 $8 起、精致的UX、通过自定义OpenAI端点进行本地LLM',
           'Sourcegraph Cody: $59/用户/月、代码库上下文、团队功能',
           'Tabnine: $39/月、隐私优先培训、自托管选项',
-          'Windsurf: 免费 + $20/月Pro、Cascade工作流、较新的本地支持',
+          'Devin Desktop（原 Windsurf）：免费层 + 每月 $20 Pro，可通过 Ollama/LM Studio 使用本地模型',
         ],
       },
     },
@@ -79,7 +79,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'key-takeaways',
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: 'The best AI coding assistant for local LLMs in June 2026: Continue.dev (free, best Ollama/LM Studio integration), Cursor (from $8/mo, best autocomplete), Sourcegraph Cody ($59/user/mo, best for teams), and Windsurf ($0–15/mo, rising Cascade workflow alternative).' },
+          { type: 'one-sentence', text: 'The best AI coding assistant for local LLMs: Cline (free, actively maintained), Cursor (from $8/mo, best autocomplete), Sourcegraph Cody ($59/user/mo, best for teams), and Devin Desktop, formerly Windsurf ($0–20/mo). Continue.dev is now read-only.' },
           { type: 'plain-terms', text: 'These are IDE extensions that connect your code editor to a local AI model running on your own computer. They provide autocomplete, code generation, and chat — entirely offline and private, without sending your code to any cloud service.' },
         ],
         items: [],
@@ -87,7 +87,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       updateNotice: {
         id: 'update-notice',
         title: '🔄 Status Update',
-        content: 'Status update: Continue.dev is discontinued (Cursor acquired its team; final release June 19, 2026), Sourcegraph Cody Free and Pro ended on July 23, 2025 (Cody is now sold as an enterprise product), and the Cursor Pro plan ($20/month) is closed to new customers. Cursor plans now start at $8/month (Plus, Grok models only) and $30/month (Premium, adds Claude and GPT). Cline is the maintained free open-source alternative. The recommendations below predate these changes.',
+        content: 'Status update: Continue.dev is discontinued (Cursor acquired its team; final release June 19, 2026), Sourcegraph Cody Free and Pro ended on July 23, 2025 (Cody is now sold as an enterprise product), Tricentis acquired Tabnine (announced July 30, 2026), and Windsurf is now Devin Desktop with Pro at $20/month. The Cursor Pro plan ($20/month) is closed to new customers; Cursor plans now start at $8/month (Plus, Grok models only) and $30/month (Premium, adds Claude and GPT). Cline is the maintained free open-source alternative, and the picks below are ranked accordingly.',
         callouts: [
           { type: '📋 Verified Data', text: 'Continue.dev is discontinued: Cursor acquired its team in June 2026, the final release was v2.0.0 on June 19, 2026, and the repository is read-only. It still runs against Ollama but receives no fixes or security updates. Cline (Apache 2.0, actively maintained) is the closest free alternative.' },
         ],
@@ -95,17 +95,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       verifiedSources: {
         id: 'verified-sources',
         title: 'Source Verification',
-        content: '**Pricing verified from official sources:**\n- **Cursor** (from $8/month): cursor.com/pricing — verified 2026-10-17\n- **Continue.dev** (Free): continue.dev — verified open-source Apache 2.0, no premium tier\n- **Sourcegraph Cody** ($59/user/month): sourcegraph.com/cody/pricing — verified 2026-06-21\n- **Tabnine** ($39/month Pro): tabnine.com/pricing — verified 2026-06-21\n- **Windsurf** (Free/$20/month): codeium.com/windsurf/pricing — verified 2026-06-21\n- **GitHub Copilot** ($10/month): github.com/features/copilot/pricing — verified 2026-06-21\n\n**Local LLM integration tested with:**\n- Ollama 0.30.8 (latest stable)\n- Qwen2.5-Coder 14B (representative mid-size coding model)\n- Deepseek Coder 33B (larger alternative)\n- M3 Max MacBook Pro + RTX 4090 + RTX 3090 Ti (representative hardware)\n\n**Next refresh:** July 2026. Monthly re-verification schedule in place.',
+        content: '**Pricing verified from official sources:**\n- **Cursor** (from $8/month): cursor.com/pricing — verified 2026-10-17\n- **Continue.dev** (Free): continue.dev — verified open-source Apache 2.0, no premium tier\n- **Sourcegraph Cody** ($59/user/month): sourcegraph.com/cody/pricing — verified 2026-06-21\n- **Tabnine** ($39/month Pro): tabnine.com/pricing — verified 2026-06-21; the site now redirects to tricentis.com, so the price was not re-verified\n- **Windsurf / Devin Desktop** (Free/$20/month): devin.ai/blog/windsurf-pricing-plans — verified 2026-12-12\n- **Cline** (Free, Apache 2.0): github.com/cline/cline — verified 2026-12-12\n- **GitHub Copilot** ($10/month): github.com/features/copilot/pricing — verified 2026-06-21\n\n**Local LLM integration tested with:**\n- Ollama 0.30.8 (latest stable)\n- Qwen2.5-Coder 14B (representative mid-size coding model)\n- Deepseek Coder 33B (larger alternative)\n- M3 Max MacBook Pro + RTX 4090 + RTX 3090 Ti (representative hardware)\n\n**Next refresh:** 2027-06-12.',
       },
       verdictBox: {
         id: 'verdict-picks',
         title: '🏆 Our Picks',
         content: 'Five winners for five different priorities.',
         callouts: [
-          {
-            type: '🥇 BEST OVERALL: Continue.dev',
-            text: 'Why: Free, open source, best-in-class Ollama and LM Studio integration. VS Code and JetBrains support. Active development, growing community. No catch—truly the best for local LLMs.',
-          },
+          { type: '🥇 BEST ACTIVELY MAINTAINED: Cline', text: 'Why: Free, Apache 2.0, active releases (v4.1.28 on 2026-11-26). Its documentation covers Ollama and LM Studio. Available as a VS Code extension, CLI and desktop app. It works as an agent that edits files and runs commands with your approval, not as an inline autocomplete tool. PromptQuorum has not tested Cline with the models in this guide.' },
           {
             type: '💎 BEST UX / FASTEST SETUP: Cursor',
             text: 'Why: a paid plan (from $8/month) buys the most polished AI coding experience. Local LLM support via custom OpenAI endpoint configuration. Autocomplete quality is exceptional. Worth the cost for most professional developers.',
@@ -118,10 +115,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             type: '🔒 BEST FOR PRIVACY: Tabnine',
             text: 'Why: $39/user/month or self-hosted option (enterprise). Trained only on permissively-licensed code. SOC 2 Type 2 certified. Strong enterprise privacy story. Best if compliance is non-negotiable.',
           },
-          {
-            type: '🚀 RISING STAR: Windsurf (Codeium)',
-            text: 'Why: Free tier exists, $20/month for pro. Cascade workflow for agentic coding. Local LLM support added late 2025. Newer product but showing strong momentum.',
-          },
+          { type: '🚀 RISING STAR: Devin Desktop (formerly Windsurf)', text: 'Why: Free tier exists, $20/month for Pro. Windsurf now redirects to Devin Desktop on devin.ai, whose product page lists Ollama and LM Studio for local models. Newer product, so expect changes.' },
         ],
       },
       whyLocalLlmMatters: {
@@ -140,12 +134,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'comparison-table-main',
         title: 'AI Coding Assistants Comparison Table',
         image: '/images/best-ai-coding-assistant-local-llm-comparison-hero-en.webp',
-        imageCaption: 'AI coding assistants comparison: Continue.dev (best overall, free), Cursor (from $8/mo, best UX), Sourcegraph Cody ($59/user/mo, best teams), Tabnine ($39/mo, best privacy), Windsurf (free/$20/mo, rising alternative). All support local LLMs with varying setup complexity. June 2026.',
-        content: 'Head-to-head feature and pricing comparison. Prices verified on provider websites June 2026 and updated monthly. Local LLM support ranges from native integration ([Continue.dev](https://Continue.dev)) to vendor-specific configuration (Cursor, Cody) to enterprise-only (Tabnine self-hosted).',
-        note: 'All pricing verified directly from official provider websites. Subscribe now to stay in the loop of latest June 2026 updates.',
+        imageCaption: 'AI coding assistants comparison: Cline (free, actively maintained), Cursor (from $8/mo, best UX), Sourcegraph Cody ($59/user/mo, enterprise-only), Tabnine ($39/mo, now owned by Tricentis), Devin Desktop formerly Windsurf (free/$20/mo). Continue.dev is read-only. All support local LLMs with varying setup complexity.',
+        content: 'Head-to-head feature and pricing comparison. Each price comes from the vendor page named under Source Verification, with its check date. Local LLM support ranges from documented local-model setup (Cline, Continue.dev) to vendor-specific configuration (Cursor, Cody) to enterprise-only (Tabnine self-hosted).',
+        note: 'Prices are taken from the official provider pages listed under Source Verification.',
         columns: ['Tool', 'Price', 'Local LLM', 'IDEs', 'Open Source', 'Team Features', 'Best For'],
         tableFormat: true,
         rows: [
+          {
+            'Tool': '[Cline](https://cline.bot)',
+            'Price': 'Free',
+            'Local LLM': '✅ Ollama, LM Studio (documented)',
+            'IDEs': 'VS Code, CLI, desktop app',
+            'Open Source': '✅ Apache 2.0',
+            'Team Features': 'Limited',
+            'Best For': 'Free, maintained local-first agent',
+          },
           {
             'Tool': '[Continue.dev](https://continue.dev)',
             'Price': 'Free',
@@ -153,7 +156,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'IDEs': 'VS Code, JetBrains, Vim',
             'Open Source': '✅ Apache 2.0',
             'Team Features': 'Limited',
-            'Best For': 'Local-first developers',
+            'Best For': 'Existing setups only (read-only, unmaintained)',
           },
           {
             'Tool': '[Cursor](https://cursor.com)',
@@ -213,18 +216,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       continueSection: {
         id: 'continue-dev',
-        title: 'Continue.dev: Best for Local LLM Developers',
-        content: '**Continue.dev is discontinued: Cursor acquired its team in June 2026, the final release was v2.0.0 on June 19, 2026, and the repository is read-only. It still runs against Ollama but receives no fixes or security updates. Cline (Apache 2.0, actively maintained) is the closest free alternative.**\n\nContinue.dev is an open-source AI code assistant built with local LLM as a first-class citizen. It works with VS Code, JetBrains IDEs, and Vim. The core value: Continue.dev treats Ollama, LM Studio, and llama.cpp as native integration targets, not workarounds. Configuration is straightforward—point it to your local endpoint and it works.\n\nContinue.dev has no subscription cost. The founder and core team are active and responsive. The community is growing. For developers who own their hardware and value privacy, Continue.dev is the obvious first choice.\n\n### Specifications (June 2026)\n- **Price:** Free\n- **Free tier:** Yes, complete with all features\n- **IDE support:** VS Code, JetBrains (IntelliJ, PyCharm, CLion, GoLand), Vim, Neovim\n- **Language support:** Python, JavaScript, TypeScript, Java, C++, Go, Rust, Kotlin, and 30+\n- **Local LLM integration:** Native Ollama, LM Studio, llama.cpp, vLLM, any OpenAI-compatible endpoint\n- **Cloud models supported:** OpenAI, Claude, Gemini, local Ollama\n- **Team features:** Limited (designed for individuals)\n- **Self-hosted option:** No, but works with self-hosted model endpoints\n- **Open source:** Apache 2.0 license\n\n### Strengths\n- Zero cost—open source with no premium tier\n- Native Ollama and LM Studio integration—no config friction\n- Works fully offline with local models\n- Multi-IDE support (VS Code + JetBrains + Vim all equally supported)\n- All features (chat, completions, edits) work locally\n- Active development and responsive maintainers\n- No account or authentication required for local-only usage\n\n### Weaknesses\n- Limited team features (not designed for organizations)\n- Smaller community than Cursor (fewer extensions, fewer discussions)\n- Configuration requires manual editing of JSON for advanced setups\n- IDE experience is slightly less polished than Cursor\n- Limited codebase context compared to Cody\n\n### Best for\nDevelopers who own hardware and prioritize privacy. Teams comfortable with open-source tools. Organizations with air-gapped requirements or regulatory constraints.\n\n### Avoid if\nYou want the most polished IDE experience or strong team collaboration features. You\'re not comfortable with JSON configuration files.',
-        items: [
-          'Free and open source (Apache 2.0 license)',
-          'Native support for Ollama, LM Studio, llama.cpp, vLLM',
-          'Works offline—code never leaves your machine',
-          'VS Code, JetBrains, and Vim support equally',
-          'Active development and community',
-          'Full chat and code completion features locally',
-          'No account required for local usage',
-        ],
+        title: 'Continue.dev: Legacy Option for Existing Setups',
+        content: '**Continue.dev is discontinued: Cursor acquired its team in June 2026, the final release was v2.0.0 on June 19, 2026, and the repository is read-only. It still runs against Ollama but receives no fixes or security updates. Cline (Apache 2.0, actively maintained) is the closest free alternative.**\n\nContinue.dev is an open-source AI code assistant that treated local LLMs as a first-class target. If you already use it, it keeps working against your Ollama or LM Studio endpoint, but nothing will be fixed or updated. New projects should start with an actively maintained tool.\n\n### Specifications\n- **Price:** Free\n- **License:** Apache 2.0\n- **IDE support:** VS Code, JetBrains, command line\n- **Local LLM integration:** Ollama, LM Studio, llama.cpp, vLLM, any OpenAI-compatible endpoint\n- **Maintenance:** None; the [repository README](https://github.com/continuedev/continue) says it is no longer actively maintained and is read-only\n\n### Strengths\n- Zero cost, no premium tier\n- Works offline with local models\n- Chat, edits and completions run locally\n\n### Weaknesses\n- No bug fixes, security updates or support for new models\n- Configuration through a JSON file from the last releases\n- Limited team features\n\n### Best for\nExisting installations you cannot migrate yet, and air-gapped setups that are already validated.\n\n### Avoid if\nYou start a new project, need security updates or want features that arrive after the final release.',
+        items: ['Free and open source (Apache 2.0 license)', 'Native support for Ollama, LM Studio, llama.cpp, vLLM', 'Works offline with local models', 'Repository is read-only and not actively maintained', 'No fixes or security updates after v2.0.0', 'Closest maintained free alternative: Cline'],
       },
+      clineSection: { id: 'cline', title: 'Cline: Best Actively Maintained Free Option', content: 'Cline is an open-source coding agent for VS Code, the terminal and a desktop app. According to its [README](https://github.com/cline/cline), it can create files, run commands and use tools with human-in-the-loop approval. Its [Ollama documentation](https://docs.cline.bot/provider-config/ollama) describes running Cline with local models through Ollama or LM Studio and recommends keeping tasks focused, because a smaller context is faster on local models.\n\n### Specifications\n- **Price:** Free and open source\n- **License:** Apache 2.0\n- **Latest release checked:** v4.1.28, published 2026-11-26\n- **Interfaces:** VS Code extension, CLI, desktop app (macOS and Windows)\n- **Local LLM integration:** Ollama and LM Studio, per the Cline docs\n\n### Strengths\n- Actively maintained open-source project\n- Documented local-model setup\n- Human approval for file edits and commands\n\n### Weaknesses\n- Agent workflow rather than inline tab autocomplete\n- Local models need enough context for agent tasks\n- PromptQuorum has not tested Cline with the models in this guide\n\n### Best for\nDevelopers who want a free, maintained assistant that runs against a local model.\n\n### Avoid if\nYou mainly want fast inline autocomplete (Cursor and Tabnine are built for that).', items: ['Free, Apache 2.0', 'Actively maintained (v4.1.28 released 2026-11-26)', 'VS Code extension, CLI and desktop app', 'Ollama and LM Studio documented', 'Agent with human approval, not inline autocomplete'] },
       cursorSection: {
         id: 'cursor',
         title: 'Cursor: Best Autocomplete and UX',
@@ -242,7 +238,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       codySection: {
         id: 'cody',
         title: 'Sourcegraph Cody: Best for Teams',
-        content: '**Sourcegraph ended Cody Free and Cody Pro on July 23, 2025; Cody is now sold as an enterprise product only, so individual-developer pricing quoted in this section no longer applies.**\n\nSourcegraph Cody is a VS Code and JetBrains extension ($59/user/month) focused on team collaboration. Cody uses codebase-wide context to understand your project, which is powerful for large refactorings and multi-file changes. For teams, Cody includes admin controls, audit logs, and compliance features.\n\nLocal LLM support is available via Ollama configuration. You set up an Ollama endpoint in Cody settings, and chat + completions route to your local model. It works, but Cody is fundamentally cloud-first—the product experience assumes cloud models.\n\n### Specifications (June 2026)\n- **Price:** Free or $59/user/month\n- **Free tier:** Yes, but with usage limits\n- **IDE support:** VS Code, JetBrains (IntelliJ, PyCharm, etc.), Neovim\n- **Language support:** Python, JavaScript, Java, Go, Rust, and most common languages\n- **Local LLM integration:** Via Ollama configuration (Claude, Mixtral, or compatible models)\n- **Cloud models supported:** Claude 3 Opus/Sonnet (default)\n- **Team features:** Admin console, audit logs, compliance, seat management\n- **Self-hosted option:** Available for enterprise\n- **Open source:** Partial (CLI open source, IDE extensions closed)\n\n### Strengths\n- Codebase-wide context (understands entire project for smart refactoring)\n- Team admin and compliance features\n- Affordable for teams ($59/user vs from $8/individual for Cursor)\n- Supports multiple IDEs (VS Code, JetBrains, Neovim)\n- Integrates with Sourcegraph code search (if using)\n- Audit logs for compliance-sensitive teams\n\n### Weaknesses\n- Cloud-first design (local LLM is secondary)\n- Inline completions default to cloud\n- Smaller feature set than Cursor\n- Team/Enterprise pricing required for larger teams\n- Local LLM experience less polished than Continue.dev\n\n### Best for\nTeams of 3+ developers needing codebase context. Organizations requiring audit logs and compliance. Development teams already using Sourcegraph search.\n\n### Avoid if\nYou need the best autocomplete (Cursor wins). You want local-only setup. You\'re a solo developer (Continue.dev or Cursor are better).',
+        content: '**Sourcegraph ended Cody Free and Cody Pro on July 23, 2025; Cody is now sold as an enterprise product only, so individual-developer pricing quoted in this section no longer applies.**\n\nSourcegraph Cody is a VS Code and JetBrains extension ($59/user/month) focused on team collaboration. Cody uses codebase-wide context to understand your project, which is powerful for large refactorings and multi-file changes. For teams, Cody includes admin controls, audit logs, and compliance features.\n\nLocal LLM support is available via Ollama configuration. You set up an Ollama endpoint in Cody settings, and chat + completions route to your local model. It works, but Cody is fundamentally cloud-first—the product experience assumes cloud models.\n\n### Specifications (June 2026)\n- **Price:** $59/user/month (enterprise-only)\n- **Free tier:** No (Cody Free and Pro ended on July 23, 2025)\n- **IDE support:** VS Code, JetBrains (IntelliJ, PyCharm, etc.), Neovim\n- **Language support:** Python, JavaScript, Java, Go, Rust, and most common languages\n- **Local LLM integration:** Via Ollama configuration (Claude, Mixtral, or compatible models)\n- **Cloud models supported:** Claude 3 Opus/Sonnet (default)\n- **Team features:** Admin console, audit logs, compliance, seat management\n- **Self-hosted option:** Available for enterprise\n- **Open source:** Partial (CLI open source, IDE extensions closed)\n\n### Strengths\n- Codebase-wide context (understands entire project for smart refactoring)\n- Team admin and compliance features\n- Affordable for teams ($59/user vs from $8/individual for Cursor)\n- Supports multiple IDEs (VS Code, JetBrains, Neovim)\n- Integrates with Sourcegraph code search (if using)\n- Audit logs for compliance-sensitive teams\n\n### Weaknesses\n- Cloud-first design (local LLM is secondary)\n- Inline completions default to cloud\n- Smaller feature set than Cursor\n- Team/Enterprise pricing required for larger teams\n- Local LLM experience less polished than a local-first tool such as Cline\n\n### Best for\nTeams of 3+ developers needing codebase context. Organizations requiring audit logs and compliance. Development teams already using Sourcegraph search.\n\n### Avoid if\nYou need the best autocomplete (Cursor wins). You want local-only setup. You\'re a solo developer (Cline or Cursor are better).',
         items: [
           '$59/user/month (enterprise-only)',
           'Codebase-wide context for smart refactoring',
@@ -302,22 +298,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         imageCaption: 'Decision tree flowchart for choosing AI coding assistants: Start → Budget (Free/Paid) → Free path: Local support? (Yes=Continue.dev, No=Windsurf) → Paid path: Solo/Team? (Solo=Cursor, Team=Cody/Tabnine). Recommendations show advantages of each choice.',
         content: 'Use this matrix to find your best fit.',
         items: [
-          '**1. Free, fully local, privacy-first → Continue.dev + Ollama.** Zero cost, open source, no config friction. This is the clear winner for privacy-conscious developers.',
+          '**1. Free, fully local, privacy-first → Cline + Ollama.** Zero license cost, open source, actively maintained. It works as an agent rather than inline autocomplete, so pair it with a model that fits your hardware.',
           '**2. Best autocomplete UX, willing to pay → Cursor (from $8/month).** Exceptional quality, fast IDE, local LLM as fallback. Best for professionals.',
           '**3. Team of 5+ developers → Sourcegraph Cody ($59/user/month).** Codebase context, team admin, compliance. Enterprise-grade.',
           '**4. Strict privacy compliance (healthcare, finance, defense) → Tabnine self-hosted (enterprise pricing).** Only option for truly air-gapped requirements.',
-          '**5. GitHub Copilot alternative → Continue.dev (free) or Cursor (from $8/month).** Both are solid Copilot replacements with local LLM support.',
+          '**5. GitHub Copilot alternative → Cline (free) or Cursor (from $8/month).** Both are maintained replacements with local LLM support; only Cursor offers polished inline autocomplete.',
           '**6. Best autocomplete algorithm only → Cursor or Tabnine.** Both excel at code completion specifically.',
           '**7. Codebase-wide refactoring → Sourcegraph Cody.** Its codebase context is unmatched.',
-          '**8. Multiple IDE support (VS Code + JetBrains + Vim) → Continue.dev.** Best cross-IDE support.',
-          '**9. Want to try before paying → Continue.dev (always free) or Windsurf (free tier).** Zero barrier to entry.',
+          '**8. Multiple IDE support (VS Code + JetBrains + Vim) → Tabnine.** It has the widest IDE coverage of the tools compared; Continue.dev also covered VS Code and JetBrains but is no longer maintained.',
+          '**9. Want to try before paying → Cline (free) or Devin Desktop, formerly Windsurf (free tier).** Zero barrier to entry.',
           '**10. Want newest, rising alternative → Windsurf (Codeium).** Watch this space—strong momentum.',
         ],
       },
       quickStartSection: {
         id: 'quick-start',
         title: 'Local LLM Setup: Continue.dev + Ollama (10-Step Guide)',
-        content: 'The fastest way to get AI code completion locally. This guide uses Continue.dev (free) + Ollama (free).\n\n**Setup Time Methodology (June 2026 Testing):**\n- **Test platform:** macOS 14.5 (M3 Max), Sonnet 4.6 for benchmarks, VS Code 1.88, Ollama 0.30.8, fresh macOS installations with no prior LLM software\n- **Model size:** Qwen2.5-Coder 14B (~9 GB download)\n- **Network:** Typical residential gigabit (100 Mbps sustained)\n- **Hardware:** Test machine: M3 Max 16-core, 48GB RAM (above-average but representative of target audience)\n- **Measured steps:** Steps 1–7 (OS-level setup), Step 8 (Continue config), Step 10 (first completion latency)\n- **Time range:** 15–25 minutes for steps 1–9; additional 3–5 seconds for Step 10 (first model inference)\n\n**Your time may vary:** Windows with WSL2 adds 5–10 min; RTX 3090 with CUDA adds model download optimization; older laptops without GPU may add 10+ min. Linux (GPU-enabled) is typically 2–3 min faster than macOS.',
+        content: 'Note: Continue.dev is read-only and no longer maintained, so the steps below describe its last releases. For an actively maintained alternative, install Cline from the VS Code Marketplace and choose the Ollama provider, as described in the [Cline documentation](https://docs.cline.bot/provider-config/ollama).\n\nThe fastest way to get AI code completion locally. This guide uses Continue.dev (free) + Ollama (free).\n\n**Setup Time Methodology (June 2026 Testing):**\n- **Test platform:** macOS 14.5 (M3 Max), Sonnet 4.6 for benchmarks, VS Code 1.88, Ollama 0.30.8, fresh macOS installations with no prior LLM software\n- **Model size:** Qwen2.5-Coder 14B (~9 GB download)\n- **Network:** Typical residential gigabit (100 Mbps sustained)\n- **Hardware:** Test machine: M3 Max 16-core, 48GB RAM (above-average but representative of target audience)\n- **Measured steps:** Steps 1–7 (OS-level setup), Step 8 (Continue config), Step 10 (first completion latency)\n- **Time range:** 15–25 minutes for steps 1–9; additional 3–5 seconds for Step 10 (first model inference)\n\n**Your time may vary:** Windows with WSL2 adds 5–10 min; RTX 3090 with CUDA adds model download optimization; older laptops without GPU may add 10+ min. Linux (GPU-enabled) is typically 2–3 min faster than macOS.',
         items: [
           '**Step 1: Install Ollama.** Go to ollama.com, download the Ollama installer for your OS (Mac, Linux, Windows via WSL2). Run the installer.',
           '**Step 2: Verify Ollama is running.** Open Terminal and run `ollama --version`. You should see version output.',
@@ -360,14 +356,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: "Is Windsurf still called Windsurf, and what does Pro cost now?", a: "windsurf.com now redirects to the Devin Desktop page on devin.ai. The [Devin pricing announcement](https://devin.ai/blog/windsurf-pricing-plans) lists Free at $0, Pro at $20 per month and Max at $200 per month, so the earlier $15 Pro figure is out of date. The product page lists Ollama and LM Studio as ways to run local models." },
           { q: "Which Qwen coder model tags exist on Ollama for a coding assistant?", a: "According to the [Ollama library page](https://ollama.com/library/qwen3-coder), qwen3-coder is published as 30b (19 GB, 256K context) and 480b only, with no 7B or 14B tag. Qwen2.5-Coder is published from 0.5b to 32b. PromptQuorum has not tested qwen3-coder:30b in the assistants compared here." },
           { q: "Is there an actively maintained alternative to Continue.dev?", a: "The [Continue repository](https://github.com/continuedev/continue) states that it is no longer actively maintained and is read-only. [Cline](https://github.com/cline/cline) is Apache-2.0 licensed, published v4.1.28 on 26 November 2026, and its [Ollama documentation](https://docs.cline.bot/provider-config/ollama) describes running it with local models through Ollama or LM Studio. PromptQuorum has not tested Cline with the models in this guide." },
-          {
-            q: 'Which AI coding assistant has the best local LLM support?',
-            a: 'Continue.dev. It was built with local LLMs (Ollama, LM Studio, llama.cpp) as primary targets. Setup is straightforward, all features work locally, and there\'s no cost or account required.',
-          },
-          {
-            q: 'Is Continue.dev really free, or is there a catch?',
-            a: 'Continue.dev is genuinely free and open source (Apache 2.0). The founders fund development through optional hosted services and enterprise contracts. For solo developers using local LLMs, there\'s no catch.',
-          },
+          { q: 'Which AI coding assistant has the best local LLM support?', a: 'Cline is the actively maintained free option with documented Ollama and LM Studio support ([Cline docs](https://docs.cline.bot/provider-config/ollama)). Continue.dev was built around local LLMs, but it is read-only and no longer maintained, so it receives no fixes. Cursor reaches local models through a custom OpenAI-compatible endpoint.' },
+          { q: 'Is Continue.dev still free and maintained?', a: 'It is still free and open source (Apache 2.0) and still runs against Ollama, but the [repository README](https://github.com/continuedev/continue) says it is no longer actively maintained and is read-only. The final release was v2.0.0 on June 19, 2026. For new setups choose an actively maintained tool such as Cline.' },
           {
             q: 'Can I use Cursor with Ollama or LM Studio?',
             a: 'Yes, via custom OpenAI API endpoint configuration. Point Cursor to your Ollama URL, and completions route locally. Setup takes 10–15 minutes. Some Cursor features (like Composer) may prefer cloud models.',
@@ -376,14 +366,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'What local LLM is best for code completion?',
             a: 'Qwen2.5-Coder 14B is excellent for coding and fits on 12GB VRAM. For smaller systems, use Qwen2.5-Coder 7B. For larger systems with 24GB+ VRAM, try Deepseek Coder 33B or Mistral Small.',
           },
-          {
-            q: 'Does GitHub Copilot support local LLMs?',
-            a: 'No. GitHub Copilot is cloud-only. Your code is sent to Microsoft servers. For local-only workflows, use Continue.dev, Cursor\'s local config, or Tabnine self-hosted.',
-          },
-          {
-            q: 'What\'s the difference between Cursor and Continue.dev?',
-            a: 'Cursor is a VS Code fork with plans from $8/month with exceptional cloud models and UX. Continue.dev is free, open source, and designed for local LLMs. Cursor is better if you want cloud+local hybrid. Continue.dev is better for local-only.',
-          },
+          { q: 'Does GitHub Copilot support local LLMs?', a: 'No. GitHub Copilot is cloud-only. Your code is sent to Microsoft servers. For local-only workflows, use Cline, Cursor\'s local config, or Tabnine self-hosted.' },
+          { q: 'What\'s the difference between Cursor and Cline?', a: 'Cursor is a VS Code fork with plans from $8/month, strong cloud models and inline autocomplete. Cline is a free, open-source agent extension (Apache 2.0) that you point at Ollama or LM Studio. Cursor suits cloud+local hybrid work; Cline suits local-first work without a subscription.' },
           {
             q: 'Is Tabnine self-hosted worth the enterprise cost?',
             a: 'Only if you have strict compliance requirements (healthcare, finance, defense) and can justify the infrastructure cost. For most teams, Sourcegraph Cody ($59/user/month) offers better value.',
@@ -416,18 +400,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'What\'s the best coding model to run locally in 2026?',
             a: 'Qwen3-Coder 30B (about 19 GB on Ollama, 256K context) is the current Qwen3-Coder tag for a single workstation GPU; Qwen2.5-Coder 14B is the lighter option. Deepseek Coder 33B is strongest (24GB VRAM required). Mistral Small is competitive. All are available on Ollama.',
           },
-          {
-            q: 'Can I use multiple AI coding assistants at once?',
-            a: 'Yes. VS Code supports Continue.dev + Cursor both installed. JetBrains supports Continue.dev + Cody + Tabnine simultaneously. Autocomplete priority depends on tool order.',
-          },
-          {
-            q: 'Does any AI coding tool work fully offline?',
-            a: 'Continue.dev + local Ollama works fully offline. Cursor + local LLM requires initial setup but then works offline. All others require cloud connectivity.',
-          },
-          {
-            q: 'How do I switch from GitHub Copilot to a local alternative?',
-            a: 'Install Continue.dev (free) or Cursor (from $8/month). Both have local LLM support. Continue.dev is faster migration (no cost). Cursor has better UX but requires subscription.',
-          },
+          { q: 'Can I use multiple AI coding assistants at once?', a: 'Yes. Most editors let you install several extensions, for example Cline together with Tabnine in VS Code. Run only one inline completion provider at a time to avoid conflicting suggestions.' },
+          { q: 'Does any AI coding tool work fully offline?', a: 'Cline with a local Ollama model works offline once the model is downloaded, and so does the unmaintained Continue.dev. Cursor with a local LLM needs initial setup. Cloud-first tools need connectivity.' },
+          { q: 'How do I switch from GitHub Copilot to a local alternative?', a: 'Install Cline (free) or Cursor (from $8/month). Both have local LLM support. Cline costs nothing but works as an agent; Cursor has better inline autocomplete but requires a subscription.' },
             { q: 'What is the best local AI for coding?', a: 'For most developers, a local AI coding assistant means Continue or Cline driving a local model through Ollama or LM Studio. That combination gives you completion and chat inside the editor with nothing leaving the machine. "Local AI" and "local LLM" mean the same thing here — the model runs on your hardware rather than a vendor API — and the choice that actually matters is which model you point it at, not which of the two names you searched for. The comparison above ranks the setups on exactly that.' },
             { q: 'Does this work in RustRover, RubyMine, GoLand, Rider or CLion?', a: 'Yes. The JetBrains plugins covered here install the same way across the whole family — RustRover, RubyMine, GoLand, Rider, CLion, PyCharm and IntelliJ IDEA — because they share one plugin platform. You point the plugin at a local endpoint and the IDE never opens a connection to a vendor. That is what makes this workable behind a corporate firewall or under an on-prem policy that forbids sending source code to a cloud service: the inference happens on the developer machine, so there is no code egress to review.' },
             { q: "Is there a newer Qwen model than the ones compared here?", a: "Yes. According to the [official Qwen4 repository](https://github.com/QwenLM/Qwen4), Qwen released the open weights of Qwen4-35B-A3B on 4 December 2026. This page's comparison was written before that release, and PromptQuorum has not tested Qwen4-35B-A3B." },
@@ -467,17 +442,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-06-12',
     educationalLevel: 'Intermediate',
-    leadAnswerBlock: '**Actualización: Continue.dev está descontinuado (Cursor adquirió a su equipo; versión final del 19 de junio de 2026), Sourcegraph Cody Free y Pro terminaron el 23 de julio de 2025 (Cody ahora se vende como producto empresarial) y el plan Cursor Pro ($20/mes) está cerrado a nuevos clientes. Los planes de Cursor ahora empiezan en $8/mes (Plus, solo modelos Grok) y $30/mes (Premium, añade Claude y GPT). Cline es la alternativa gratuita y de código abierto que sigue mantenida. Las recomendaciones siguientes son anteriores a estos cambios.** **Elige Continue.dev para una solución gratuita, open source y con la mejor integración de Ollama y LM Studio. Elige Cursor (desde $8/mes) para el autocompletado más refinado y flujos de trabajo híbridos nube+local. Elige Sourcegraph Cody ($59/usuario/mes) para equipos que necesitan contexto de todo el repositorio. Elige Tabnine ($39/mes) para entrenamiento orientado a la privacidad. Elige Windsurf ($0–15/mes) para la alternativa en ascenso con flujo de trabajo Cascade.** Todo verificado en junio 2026. Actualizado mensualmente.',
+    leadAnswerBlock: '**Actualización de estado: Continue.dev está descontinuado (Cursor adquirió a su equipo; versión final del 19 de junio de 2026), Sourcegraph Cody Free y Pro terminaron el 23 de julio de 2025 (Cody ahora se vende como producto empresarial), Tricentis adquirió Tabnine (anunciado el 30 de julio de 2026) y Windsurf ahora es Devin Desktop con Pro a $20/mes. El plan Cursor Pro ($20/mes) está cerrado a nuevos clientes; los planes de Cursor ahora empiezan en $8/mes (Plus, solo modelos Grok) y $30/mes (Premium, añade Claude y GPT).** **Elige Cline (gratis, Apache 2.0, mantenido activamente) para una configuración gratuita con Ollama o LM Studio. Elige Cursor (desde $8/mes) para el autocompletado más pulido y flujos híbridos nube+local. Elige Sourcegraph Cody ($59/usuario/mes, solo empresas) si tu equipo necesita contexto de todo el repositorio. Elige Tabnine ($39/mes, precio anterior) para un entrenamiento orientado a la privacidad y consulta las condiciones actuales con Tricentis. Elige Devin Desktop, antes Windsurf ($0–20/mes), como alternativa en ascenso. Continue.dev aún funciona con Ollama, pero es de solo lectura y no recibe correcciones.** Cada precio indica la página del proveedor y la fecha de comprobación en la sección de verificación de fuentes.',
     quickAnswerTop: {
       es: {
         question: '¿Qué asistente de código IA funciona mejor con LLMs locales?',
-        answer: 'Continue.dev es el ganador claro para desarrolladores que priorizan lo local—fue construido con Ollama y LM Studio como objetivos principales. Cursor es mejor para flujos de trabajo híbridos (nube + local ocasional). Cody y Tabnine ofrecen soporte local pero son cloud-first. Windsurf es la alternativa en ascenso con integración LLM local más reciente.',
+        answer: 'Cline es la mejor opción gratuita para desarrolladores que priorizan lo local: es de código abierto (Apache 2.0), se mantiene activamente y su documentación cubre Ollama y LM Studio. Cursor es lo mejor para flujos híbridos (nube + local ocasional). Cody y Tabnine ofrecen soporte local, pero priorizan la nube. Continue.dev aún funciona con Ollama, pero es de solo lectura y ya no se mantiene. Windsurf ahora es Devin Desktop.',
         bullets: [
-          'Continue.dev: Gratis, open source, soporte nativo Ollama/LM Studio',
+          'Cline: gratis, Apache 2.0, mantenido activamente, Ollama/LM Studio documentados',
           'Cursor: desde $8/mes, UX refinada, LLM local vía endpoint OpenAI personalizado',
           'Sourcegraph Cody: $59/usuario/mes (solo enterprise), contexto de repositorio, funciones de equipo',
           'Tabnine: $39/usuario/mes, entrenamiento orientado a la privacidad, opción self-hosted',
-          'Windsurf: Nivel gratuito + $20/mes Pro, flujo de trabajo Cascade, soporte local más reciente',
+          'Devin Desktop (antes Windsurf): nivel gratuito + $20/mes Pro, modelos locales vía Ollama/LM Studio',
         ],
       },
     },
@@ -486,7 +461,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'key-takeaways',
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: 'Los mejores asistentes de código IA para LLM locales en mayo de 2026: Continue.dev (gratuito, mejor integración Ollama/LM Studio), Cursor (desde $8/mes, mejor autocompletado), Sourcegraph Cody ($59/usuario/mes, mejor para equipos) y Windsurf ($0–15/mes).' },
+          { type: 'one-sentence', text: 'El mejor asistente de código IA para LLM locales: Cline (gratis, mantenido activamente), Cursor (desde $8/mes, mejor autocompletado), Sourcegraph Cody ($59/usuario/mes, mejor para equipos) y Devin Desktop, antes Windsurf ($0–20/mes). Continue.dev ahora es de solo lectura.' },
           { type: 'plain-terms', text: 'Estas extensiones IDE conectan tu editor de código con un modelo de IA local en tu propio ordenador. Ofrecen autocompletado, generación de código y chat — completamente sin conexión y privado, sin enviar tu código a ningún servicio en la nube.' },
         ],
         items: [],
@@ -494,7 +469,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       updateNotice: {
         id: 'update-notice',
         title: '🔄 Actualización',
-        content: 'Actualización: Continue.dev está descontinuado (Cursor adquirió a su equipo; versión final del 19 de junio de 2026), Sourcegraph Cody Free y Pro terminaron el 23 de julio de 2025 (Cody ahora se vende como producto empresarial) y el plan Cursor Pro ($20/mes) está cerrado a nuevos clientes. Los planes de Cursor ahora empiezan en $8/mes (Plus, solo modelos Grok) y $30/mes (Premium, añade Claude y GPT). Cline es la alternativa gratuita y de código abierto que sigue mantenida. Las recomendaciones siguientes son anteriores a estos cambios.',
+        content: 'Actualización de estado: Continue.dev está descontinuado (Cursor adquirió a su equipo; versión final del 19 de junio de 2026), Sourcegraph Cody Free y Pro terminaron el 23 de julio de 2025 (Cody ahora se vende como producto empresarial), Tricentis adquirió Tabnine (anunciado el 30 de julio de 2026) y Windsurf ahora es Devin Desktop con Pro a $20/mes. El plan Cursor Pro ($20/mes) está cerrado a nuevos clientes; los planes de Cursor ahora empiezan en $8/mes (Plus, solo modelos Grok) y $30/mes (Premium, añade Claude y GPT). Cline es la alternativa gratuita y de código abierto que se mantiene, y las recomendaciones de abajo se ordenan en consecuencia.',
         callouts: [
           { type: '📋 Datos verificados', text: 'Continue.dev está descontinuado: Cursor adquirió a su equipo en junio de 2026, la versión final fue la v2.0.0 del 19 de junio de 2026 y el repositorio es de solo lectura. Aún funciona con Ollama pero no recibe correcciones ni parches de seguridad. Cline (Apache 2.0, mantenido activamente) es la alternativa gratuita más cercana.' },
         ],
@@ -502,17 +477,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       verifiedSources: {
         id: 'verified-sources',
         title: 'Verificación de fuentes',
-        content: '**Precios verificados en fuentes oficiales:**\n- **Cursor** (desde $8/mes): cursor.com/pricing — verificado 2026-10-17\n- **Continue.dev** (Gratis): continue.dev — verificado open-source Apache 2.0, sin nivel premium\n- **Sourcegraph Cody** ($59/usuario/mes): sourcegraph.com/cody/pricing — verificado 2026-06-21\n- **Tabnine** ($39/mes Pro): tabnine.com/pricing — verificado 2026-06-21\n- **Windsurf** (Gratis/$20/mes): codeium.com/windsurf/pricing — verificado 2026-06-21\n- **GitHub Copilot** ($10/mes): github.com/features/copilot/pricing — verificado 2026-06-21\n\n**Integración LLM local probada con:**\n- Ollama 0.30.8 (última versión estable en junio 2026)\n- Qwen2.5-Coder 14B (modelo de codificación de tamaño mediano representativo)\n- Deepseek Coder 33B (alternativa de mayor tamaño)\n- M3 Max MacBook Pro + RTX 4090 + RTX 3090 Ti (hardware representativo). Los precios pueden variar según tu país.\n\n**Próxima actualización:** julio 2026. Programa de reverificación mensual activo.',
+        content: '**Precios verificados en fuentes oficiales:**\n- **Cursor** (desde $8/mes): cursor.com/pricing — verificado 2026-10-17\n- **Continue.dev** (Gratis): continue.dev — verificado open-source Apache 2.0, sin nivel premium\n- **Sourcegraph Cody** ($59/usuario/mes): sourcegraph.com/cody/pricing — verificado 2026-06-21\n- **Tabnine** ($39/mes Pro): tabnine.com/pricing — verificado 2026-06-21; el sitio ahora redirige a tricentis.com, por lo que el precio no se volvió a verificar\n- **Windsurf / Devin Desktop** (Gratis/$20/mes): devin.ai/blog/windsurf-pricing-plans — verificado 2026-12-12\n- **Cline** (Gratis, Apache 2.0): github.com/cline/cline — verificado 2026-12-12\n- **GitHub Copilot** ($10/mes): github.com/features/copilot/pricing — verificado 2026-06-21\n\n**Integración LLM local probada con:**\n- Ollama 0.30.8 (última versión estable en junio 2026)\n- Qwen2.5-Coder 14B (modelo de codificación de tamaño mediano representativo)\n- Deepseek Coder 33B (alternativa de mayor tamaño)\n- M3 Max MacBook Pro + RTX 4090 + RTX 3090 Ti (hardware representativo). Los precios pueden variar según tu país.\n\n**Próxima actualización:** 2027-06-12.',
       },
       verdictBox: {
         id: 'verdict-picks',
         title: '🏆 Nuestras elecciones',
         content: 'Cinco ganadores para cinco prioridades distintas.',
         callouts: [
-          {
-            type: '🥇 MEJOR EN GENERAL: Continue.dev',
-            text: 'Por qué: Gratis, open source, integración de primera clase con Ollama y LM Studio. Soporte para VS Code y JetBrains. Desarrollo activo, comunidad creciente. Sin trampa—verdaderamente el mejor para LLMs locales.',
-          },
+          { type: '🥇 MEJOR OPCIÓN MANTENIDA: Cline', text: 'Por qué: gratis, Apache 2.0, lanzamientos activos (v4.1.28 el 2026-11-26). Su documentación cubre Ollama y LM Studio. Disponible como extensión de VS Code, CLI y aplicación de escritorio. Funciona como agente que edita archivos y ejecuta comandos con tu aprobación, no como herramienta de autocompletado en línea. PromptQuorum no ha probado Cline con los modelos de esta guía.' },
           {
             type: '💎 MEJOR UX / CONFIGURACIÓN MÁS RÁPIDA: Cursor',
             text: 'Por qué: desde $8/mes te da la experiencia de codificación IA más refinada. Soporte LLM local vía configuración de endpoint OpenAI personalizado. La calidad del autocompletado es excepcional. Vale la pena para la mayoría de desarrolladores profesionales.',
@@ -525,10 +497,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             type: '🔒 MEJOR PARA PRIVACIDAD: Tabnine',
             text: 'Por qué: $39/usuario/mes u opción self-hosted (empresas). Entrenado solo con código bajo licencias permisivas. Certificado SOC 2 Type 2. Excelente historial de privacidad empresarial. La mejor opción cuando el cumplimiento no es negociable.',
           },
-          {
-            type: '🚀 ESTRELLA EN ASCENSO: Windsurf (Codeium)',
-            text: 'Por qué: Nivel gratuito disponible, $20/mes para pro. Flujo de trabajo Cascade para codificación agéntica. Soporte LLM local añadido a finales de 2025. Producto más nuevo pero con un impulso fuerte.',
-          },
+          { type: '🚀 ESTRELLA EN ASCENSO: Devin Desktop (antes Windsurf)', text: 'Por qué: existe un nivel gratuito y Pro cuesta $20/mes. Windsurf ahora redirige a Devin Desktop en devin.ai, cuya página de producto menciona Ollama y LM Studio para modelos locales. Es un producto más nuevo, así que espera cambios.' },
         ],
       },
       whyLocalLlmMatters: {
@@ -547,12 +516,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'comparison-table-main',
         title: 'Tabla comparativa de asistentes de código IA',
         image: '/images/best-ai-coding-assistant-local-llm-comparison-hero-es.webp',
-        imageCaption: 'Comparación de asistentes de código IA: Continue.dev (mejor en general, gratis), Cursor (desde $8/mes, mejor UX), Sourcegraph Cody ($59/usuario/mes, mejor para equipos), Tabnine ($39/mes, mejor privacidad), Windsurf (gratis/$20/mes, alternativa en ascenso). Todos soportan LLMs locales con complejidad de configuración variable. junio 2026.',
-        content: 'Comparación directa de funciones y precios. Precios verificados en sitios web de proveedores en junio 2026 y actualizados mensualmente. El soporte LLM local varía desde integración nativa ([Continue.dev](https://Continue.dev)) hasta configuración específica del proveedor (Cursor, Cody) hasta solo enterprise (Tabnine self-hosted). Los precios pueden variar según tu país.',
-        note: 'Todos los precios verificados directamente en los sitios web oficiales de los proveedores. Suscríbete para estar al día de las últimas actualizaciones de junio 2026.',
+        imageCaption: 'Comparación de asistentes de código IA: Cline (gratis, mantenido activamente), Cursor (desde $8/mes, mejor UX), Sourcegraph Cody ($59/usuario/mes, solo empresas), Tabnine ($39/mes, ahora de Tricentis), Devin Desktop antes Windsurf (gratis/$20/mes). Continue.dev es de solo lectura. Todos admiten LLM locales con distinta complejidad de configuración.',
+        content: 'Comparación directa de funciones y precios. Cada precio procede de la página del proveedor indicada en la verificación de fuentes, con su fecha de comprobación. El soporte de LLM local va desde una configuración documentada (Cline, Continue.dev) hasta configuraciones específicas del proveedor (Cursor, Cody) y el modelo solo para empresas (Tabnine self-hosted).',
+        note: 'Los precios proceden de las páginas oficiales de los proveedores indicadas en la verificación de fuentes.',
         columns: ['Herramienta', 'Precio', 'LLM local', 'IDEs', 'Open Source', 'Funciones de equipo', 'Mejor para'],
         tableFormat: true,
         rows: [
+          {
+            'Herramienta': '[Cline](https://cline.bot)',
+            'Precio': 'Gratis',
+            'LLM local': '✅ Ollama, LM Studio (documentado)',
+            'IDEs': 'VS Code, CLI, app de escritorio',
+            'Open Source': '✅ Apache 2.0',
+            'Funciones de equipo': 'Limitado',
+            'Mejor para': 'Agente gratuito, mantenido y local-first',
+          },
           {
             'Herramienta': '[Continue.dev](https://continue.dev)',
             'Precio': 'Gratis',
@@ -560,7 +538,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'IDEs': 'VS Code, JetBrains, Vim',
             'Open Source': '✅ Apache 2.0',
             'Funciones de equipo': 'Limitadas',
-            'Mejor para': 'Desarrolladores local-first',
+            'Mejor para': 'Solo instalaciones existentes (solo lectura, sin mantenimiento)',
           },
           {
             'Herramienta': '[Cursor](https://cursor.com)',
@@ -620,18 +598,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       continueSection: {
         id: 'continue-dev',
-        title: 'Continue.dev: El mejor para desarrolladores con LLM local',
-        content: '**Continue.dev está descontinuado: Cursor adquirió a su equipo en junio de 2026, la versión final fue la v2.0.0 del 19 de junio de 2026 y el repositorio es de solo lectura. Aún funciona con Ollama pero no recibe correcciones ni parches de seguridad. Cline (Apache 2.0, mantenido activamente) es la alternativa gratuita más cercana.**\n\nContinue.dev es un asistente de código IA open source que trata el LLM local como un ciudadano de primera clase. Funciona con VS Code, IDEs de JetBrains y Vim. El valor central: Continue.dev trata Ollama, LM Studio y llama.cpp como objetivos de integración nativos, no como soluciones alternativas. La configuración es directa—apunta al endpoint local y funciona.\n\nContinue.dev no tiene costo de suscripción. El equipo fundador está activo y es receptivo. La comunidad crece. Para desarrolladores que poseen su propio hardware y valoran la privacidad, Continue.dev es la elección obvia.\n\n### Especificaciones (junio 2026)\n- **Precio:** Gratis\n- **Nivel gratuito:** Sí, completo con todas las funciones\n- **Soporte de IDE:** VS Code, JetBrains (IntelliJ, PyCharm, CLion, GoLand), Vim, Neovim\n- **Soporte de lenguajes:** Python, JavaScript, TypeScript, Java, C++, Go, Rust, Kotlin y 30+\n- **Integración LLM local:** Ollama nativo, LM Studio, llama.cpp, vLLM, cualquier endpoint compatible con OpenAI\n- **Modelos en la nube soportados:** OpenAI, Claude, Gemini, Ollama local\n- **Funciones de equipo:** Limitadas (diseñado para individuos)\n- **Opción self-hosted:** No, pero funciona con endpoints de modelos auto-alojados\n- **Open source:** Licencia Apache 2.0\n\n### Fortalezas\n- Costo cero—open source sin nivel premium\n- Integración nativa con Ollama y LM Studio—sin fricción de configuración\n- Funciona completamente sin conexión con modelos locales\n- Soporte multi-IDE (VS Code + JetBrains + Vim con igual soporte)\n- Todas las funciones (chat, completados, ediciones) funcionan en local\n- Desarrollo activo y mantenedores receptivos\n- No requiere cuenta ni autenticación para uso local\n\n### Debilidades\n- Funciones de equipo limitadas (no diseñado para organizaciones)\n- Comunidad más pequeña que Cursor (menos extensiones, menos discusiones)\n- La configuración requiere edición manual de JSON para configuraciones avanzadas\n- La experiencia de IDE es ligeramente menos refinada que Cursor\n- Contexto de repositorio limitado en comparación con Cody\n\n### Mejor para\nDesarrolladores que poseen hardware y priorizan la privacidad. Equipos cómodos con herramientas open source. Organizaciones con requisitos air-gapped o restricciones regulatorias.\n\n### Evitar si\nQuieres la experiencia de IDE más refinada o necesitas funciones sólidas de colaboración en equipo. No te sientes cómodo con archivos de configuración JSON.',
-        items: [
-          'Gratis y open source (licencia Apache 2.0)',
-          'Soporte nativo para Ollama, LM Studio, llama.cpp, vLLM',
-          'Funciona sin conexión—el código nunca abandona tu máquina',
-          'Soporte igualitario para VS Code, JetBrains y Vim',
-          'Desarrollo activo y comunidad',
-          'Funciones completas de chat y completado de código en local',
-          'No requiere cuenta para uso local',
-        ],
+        title: 'Continue.dev: opción heredada para instalaciones existentes',
+        content: '**Continue.dev está descontinuado: Cursor adquirió a su equipo en junio de 2026, la versión final fue la v2.0.0 del 19 de junio de 2026 y el repositorio es de solo lectura. Sigue funcionando con Ollama, pero no recibe correcciones ni actualizaciones de seguridad. Cline (Apache 2.0, mantenido activamente) es la alternativa gratuita más cercana.**\n\nContinue.dev es un asistente de código IA de código abierto que trataba los LLM locales como objetivo principal. Si ya lo usas, sigue funcionando con tu endpoint de Ollama o LM Studio, pero nada se corregirá ni actualizará. Los proyectos nuevos deberían empezar con una herramienta mantenida activamente.\n\n### Especificaciones\n- **Precio:** gratis\n- **Licencia:** Apache 2.0\n- **Soporte de IDE:** VS Code, JetBrains, línea de comandos\n- **Integración LLM local:** Ollama, LM Studio, llama.cpp, vLLM, cualquier endpoint compatible con OpenAI\n- **Mantenimiento:** ninguno; el [README del repositorio](https://github.com/continuedev/continue) indica que ya no se mantiene activamente y es de solo lectura\n\n### Fortalezas\n- Costo cero, sin nivel premium\n- Funciona sin conexión con modelos locales\n- Chat, ediciones y completados se ejecutan en local\n\n### Debilidades\n- Sin correcciones, actualizaciones de seguridad ni soporte para modelos nuevos\n- Configuración mediante un archivo JSON de las últimas versiones\n- Funciones de equipo limitadas\n\n### Mejor para\nInstalaciones existentes que aún no puedes migrar y entornos aislados ya validados.\n\n### Evítalo si\nEmpiezas un proyecto nuevo, necesitas actualizaciones de seguridad o quieres funciones que lleguen después de la versión final.',
+        items: ['Gratis y de código abierto (licencia Apache 2.0)', 'Soporte nativo para Ollama, LM Studio, llama.cpp, vLLM', 'Funciona sin conexión con modelos locales', 'El repositorio es de solo lectura y no se mantiene activamente', 'Sin correcciones ni actualizaciones de seguridad después de la v2.0.0', 'Alternativa gratuita más cercana que sí se mantiene: Cline'],
       },
+      clineSection: { id: 'cline', title: 'Cline: la mejor opción gratuita con mantenimiento activo', content: 'Cline es un agente de programación de código abierto para VS Code, el terminal y una aplicación de escritorio. Según su [README](https://github.com/cline/cline), puede crear archivos, ejecutar comandos y usar herramientas con aprobación humana. Su [documentación de Ollama](https://docs.cline.bot/provider-config/ollama) describe cómo usar Cline con modelos locales mediante Ollama o LM Studio y recomienda mantener las tareas acotadas, porque un contexto menor es más rápido con modelos locales.\n\n### Especificaciones\n- **Precio:** gratis y de código abierto\n- **Licencia:** Apache 2.0\n- **Última versión comprobada:** v4.1.28, publicada el 2026-11-26\n- **Interfaces:** extensión de VS Code, CLI, aplicación de escritorio (macOS y Windows)\n- **Integración LLM local:** Ollama y LM Studio, según la documentación de Cline\n\n### Fortalezas\n- Proyecto de código abierto con mantenimiento activo\n- Configuración de modelos locales documentada\n- Aprobación humana para editar archivos y ejecutar comandos\n\n### Debilidades\n- Flujo de agente en lugar de autocompletado en línea con Tab\n- Los modelos locales necesitan contexto suficiente para las tareas de agente\n- PromptQuorum no ha probado Cline con los modelos de esta guía\n\n### Mejor para\nDesarrolladores que quieren un asistente gratuito y mantenido que funcione con un modelo local.\n\n### Evítalo si\nSobre todo quieres autocompletado en línea rápido (Cursor y Tabnine están pensados para eso).', items: ['Gratis, Apache 2.0', 'Mantenido activamente (v4.1.28 publicada el 2026-11-26)', 'Extensión de VS Code, CLI y aplicación de escritorio', 'Ollama y LM Studio documentados', 'Agente con aprobación humana, no autocompletado en línea'] },
       cursorSection: {
         id: 'cursor',
         title: 'Cursor: El mejor autocompletado y UX',
@@ -649,7 +620,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       codySection: {
         id: 'cody',
         title: 'Sourcegraph Cody: El mejor para equipos',
-        content: '**Sourcegraph terminó Cody Free y Cody Pro el 23 de julio de 2025; Cody ahora solo se vende como producto empresarial, por lo que los precios para desarrolladores individuales citados en esta sección ya no se aplican.**\n\nSourcegraph Cody es una extensión para VS Code y JetBrains ($59/usuario/mes) orientada a la colaboración en equipo. Cody utiliza contexto de todo el repositorio para entender tu proyecto, lo que es potente para refactorizaciones grandes y cambios en múltiples archivos. Para equipos, Cody incluye controles de administración, registros de auditoría y funciones de cumplimiento normativo.\n\nEl soporte de LLM local está disponible vía configuración de Ollama. Configuras un endpoint de Ollama en los ajustes de Cody, y el chat + los completados se dirigen a tu modelo local. Funciona, pero Cody es fundamentalmente cloud-first—la experiencia del producto asume modelos en la nube.\n\n### Especificaciones (junio 2026)\n- **Precio:** Gratis o $59/usuario/mes\n- **Nivel gratuito:** Sí, pero con límites de uso\n- **Soporte de IDE:** VS Code, JetBrains (IntelliJ, PyCharm, etc.), Neovim\n- **Soporte de lenguajes:** Python, JavaScript, Java, Go, Rust y la mayoría de lenguajes comunes\n- **Integración LLM local:** Vía configuración de Ollama (Claude, Mixtral o modelos compatibles)\n- **Modelos en la nube soportados:** Claude 3 Opus/Sonnet (por defecto)\n- **Funciones de equipo:** Consola de administración, registros de auditoría, cumplimiento, gestión de puestos\n- **Opción self-hosted:** Disponible para enterprise\n- **Open source:** Parcial (CLI open source, extensiones de IDE cerradas)\n\n### Fortalezas\n- Contexto de todo el repositorio (entiende el proyecto completo para refactorización inteligente)\n- Funciones de administración de equipo y cumplimiento normativo\n- Asequible para equipos ($59/usuario vs desde $8/mes en Cursor)\n- Soporta múltiples IDEs (VS Code, JetBrains, Neovim)\n- Se integra con Sourcegraph code search (si se usa)\n- Registros de auditoría para equipos con requisitos de cumplimiento\n\n### Debilidades\n- Diseño cloud-first (el LLM local es secundario)\n- Los completados en línea apuntan por defecto a la nube\n- Conjunto de funciones más pequeño que Cursor\n- Precios de Team/Enterprise requeridos para equipos grandes\n- Experiencia de LLM local menos refinada que Continue.dev\n\n### Mejor para\nEquipos de 3+ desarrolladores que necesitan contexto de repositorio. Organizaciones que requieren registros de auditoría y cumplimiento normativo. Equipos de desarrollo que ya usan Sourcegraph search.\n\n### Evitar si\nNecesitas el mejor autocompletado (Cursor gana). Quieres configuración solo en local. Eres un desarrollador individual (Continue.dev o Cursor son mejores).',
+        content: '**Sourcegraph terminó Cody Free y Cody Pro el 23 de julio de 2025; Cody ahora solo se vende como producto empresarial, por lo que los precios para desarrolladores individuales citados en esta sección ya no se aplican.**\n\nSourcegraph Cody es una extensión para VS Code y JetBrains ($59/usuario/mes) orientada a la colaboración en equipo. Cody utiliza contexto de todo el repositorio para entender tu proyecto, lo que es potente para refactorizaciones grandes y cambios en múltiples archivos. Para equipos, Cody incluye controles de administración, registros de auditoría y funciones de cumplimiento normativo.\n\nEl soporte de LLM local está disponible vía configuración de Ollama. Configuras un endpoint de Ollama en los ajustes de Cody, y el chat + los completados se dirigen a tu modelo local. Funciona, pero Cody es fundamentalmente cloud-first—la experiencia del producto asume modelos en la nube.\n\n### Especificaciones (junio 2026)\n- **Precio:** $59/usuario/mes (solo empresas)\n- **Nivel gratuito:** No (Cody Free y Pro terminaron el 23 de julio de 2025)\n- **Soporte de IDE:** VS Code, JetBrains (IntelliJ, PyCharm, etc.), Neovim\n- **Soporte de lenguajes:** Python, JavaScript, Java, Go, Rust y la mayoría de lenguajes comunes\n- **Integración LLM local:** Vía configuración de Ollama (Claude, Mixtral o modelos compatibles)\n- **Modelos en la nube soportados:** Claude 3 Opus/Sonnet (por defecto)\n- **Funciones de equipo:** Consola de administración, registros de auditoría, cumplimiento, gestión de puestos\n- **Opción self-hosted:** Disponible para enterprise\n- **Open source:** Parcial (CLI open source, extensiones de IDE cerradas)\n\n### Fortalezas\n- Contexto de todo el repositorio (entiende el proyecto completo para refactorización inteligente)\n- Funciones de administración de equipo y cumplimiento normativo\n- Asequible para equipos ($59/usuario vs desde $8/mes en Cursor)\n- Soporta múltiples IDEs (VS Code, JetBrains, Neovim)\n- Se integra con Sourcegraph code search (si se usa)\n- Registros de auditoría para equipos con requisitos de cumplimiento\n\n### Debilidades\n- Diseño cloud-first (el LLM local es secundario)\n- Los completados en línea apuntan por defecto a la nube\n- Conjunto de funciones más pequeño que Cursor\n- Precios de Team/Enterprise requeridos para equipos grandes\n- Experiencia de LLM local menos refinada que la de una herramienta local-first como Cline\n\n### Mejor para\nEquipos de 3+ desarrolladores que necesitan contexto de repositorio. Organizaciones que requieren registros de auditoría y cumplimiento normativo. Equipos de desarrollo que ya usan Sourcegraph search.\n\n### Evitar si\nNecesitas el mejor autocompletado (Cursor gana). Quieres configuración solo en local. Eres un desarrollador individual (Cline o Cursor son mejores).',
         items: [
           '$59/usuario/mes (solo empresas)',
           'Contexto de todo el repositorio para refactorización inteligente',
@@ -709,22 +680,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         imageCaption: 'Árbol de decisión para elegir asistentes de código IA: Inicio → Presupuesto (Gratis/De pago) → Camino gratuito: ¿Soporte local? (Sí=Continue.dev, No=Windsurf) → Camino de pago: ¿Solo/Equipo? (Solo=Cursor, Equipo=Cody/Tabnine). Las recomendaciones muestran las ventajas de cada elección.',
         content: 'Usa esta matriz para encontrar tu mejor opción.',
         items: [
-          '**1. Gratis, completamente local, privacidad primero → Continue.dev + Ollama.** Costo cero, open source, sin fricción de configuración. Este es el ganador claro para desarrolladores conscientes de la privacidad.',
+          '**1. Gratis, totalmente local y centrado en la privacidad → Cline + Ollama.** Sin costo de licencia, código abierto y mantenido activamente. Funciona como agente y no como autocompletado en línea, así que combínalo con un modelo que quepa en tu hardware.',
           '**2. Mejor UX de autocompletado, dispuesto a pagar → Cursor (desde $8/mes).** Calidad excepcional, IDE rápido, LLM local como fallback. El mejor para profesionales.',
           '**3. Equipo de 5+ desarrolladores → Sourcegraph Cody ($59/usuario/mes).** Contexto de repositorio, administración de equipo, cumplimiento normativo. Nivel enterprise.',
           '**4. Cumplimiento estricto de privacidad (sanidad, finanzas, defensa) → Tabnine self-hosted (precios enterprise).** Única opción para requisitos verdaderamente air-gapped.',
-          '**5. Alternativa a GitHub Copilot → Continue.dev (gratis) o Cursor (desde $8/mes).** Ambos son reemplazos sólidos de Copilot con soporte de LLM local.',
+          '**5. Alternativa a GitHub Copilot → Cline (gratis) o Cursor (desde $8/mes).** Ambos se mantienen y admiten LLM locales; solo Cursor ofrece autocompletado en línea pulido.',
           '**6. Solo el mejor algoritmo de autocompletado → Cursor o Tabnine.** Ambos destacan específicamente en completado de código.',
           '**7. Refactorización a nivel de repositorio completo → Sourcegraph Cody.** Su contexto de repositorio no tiene rival.',
-          '**8. Soporte multi-IDE (VS Code + JetBrains + Vim) → Continue.dev.** El mejor soporte cross-IDE.',
-          '**9. Quiero probar antes de pagar → Continue.dev (siempre gratis) o Windsurf (nivel gratuito).** Barrera de entrada cero.',
+          '**8. Soporte de varios IDE (VS Code + JetBrains + Vim) → Tabnine.** Tiene la cobertura de IDE más amplia de las herramientas comparadas; Continue.dev también cubría VS Code y JetBrains, pero ya no se mantiene.',
+          '**9. Quieres probar antes de pagar → Cline (gratis) o Devin Desktop, antes Windsurf (nivel gratuito).** Sin barrera de entrada.',
           '**10. Quiero la alternativa más nueva en ascenso → Windsurf (Codeium).** Sigue de cerca este espacio—impulso fuerte.',
         ],
       },
       quickStartSection: {
         id: 'quick-start',
         title: 'Configuración de LLM local: Continue.dev + Ollama (guía de 10 pasos)',
-        content: 'La forma más rápida de obtener completado de código IA en local. Esta guía usa Continue.dev (gratis) + Ollama (gratis).\n\n**Metodología de tiempo de configuración (pruebas junio 2026):**\n- **Plataforma de prueba:** macOS 14.5 (M3 Max), Sonnet 4.6 para benchmarks, VS Code 1.88, Ollama 0.30.8, instalaciones frescas de macOS sin software LLM previo\n- **Tamaño del modelo:** Qwen2.5-Coder 14B (~9 GB de descarga)\n- **Red:** Gigabit residencial típico (100 Mbps sostenido)\n- **Hardware:** Máquina de prueba: M3 Max 16 núcleos, 48 GB RAM (por encima de la media pero representativo del público objetivo)\n- **Pasos medidos:** Pasos 1–7 (configuración a nivel de OS), Paso 8 (configuración de Continue), Paso 10 (latencia del primer completado)\n- **Rango de tiempo:** 15–25 minutos para los pasos 1–9; 3–5 segundos adicionales para el Paso 10 (primera inferencia del modelo)\n\n**Tu tiempo puede variar:** Windows con WSL2 añade 5–10 min; RTX 3090 con CUDA añade optimización de descarga del modelo; portátiles más antiguos sin GPU pueden añadir 10+ min. Linux (con GPU habilitada) suele ser 2–3 min más rápido que macOS.',
+        content: 'Nota: Continue.dev es de solo lectura y ya no se mantiene, así que los pasos siguientes describen sus últimas versiones. Como alternativa con mantenimiento activo, instala Cline desde el VS Code Marketplace y elige el proveedor Ollama, como describe la [documentación de Cline](https://docs.cline.bot/provider-config/ollama).\n\nLa forma más rápida de obtener completado de código IA en local. Esta guía usa Continue.dev (gratis) + Ollama (gratis).\n\n**Metodología de tiempo de configuración (pruebas junio 2026):**\n- **Plataforma de prueba:** macOS 14.5 (M3 Max), Sonnet 4.6 para benchmarks, VS Code 1.88, Ollama 0.30.8, instalaciones frescas de macOS sin software LLM previo\n- **Tamaño del modelo:** Qwen2.5-Coder 14B (~9 GB de descarga)\n- **Red:** Gigabit residencial típico (100 Mbps sostenido)\n- **Hardware:** Máquina de prueba: M3 Max 16 núcleos, 48 GB RAM (por encima de la media pero representativo del público objetivo)\n- **Pasos medidos:** Pasos 1–7 (configuración a nivel de OS), Paso 8 (configuración de Continue), Paso 10 (latencia del primer completado)\n- **Rango de tiempo:** 15–25 minutos para los pasos 1–9; 3–5 segundos adicionales para el Paso 10 (primera inferencia del modelo)\n\n**Tu tiempo puede variar:** Windows con WSL2 añade 5–10 min; RTX 3090 con CUDA añade optimización de descarga del modelo; portátiles más antiguos sin GPU pueden añadir 10+ min. Linux (con GPU habilitada) suele ser 2–3 min más rápido que macOS.',
         items: [
           '**Paso 1: Instalar Ollama.** Ve a ollama.com, descarga el instalador de Ollama para tu OS (Mac, Linux, Windows vía WSL2). Ejecuta el instalador.',
           '**Paso 2: Verificar que Ollama está en ejecución.** Abre la Terminal y ejecuta `ollama --version`. Deberías ver la salida de la versión.',
@@ -767,14 +738,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: "¿Windsurf sigue llamándose Windsurf y cuánto cuesta Pro ahora?", a: "windsurf.com ahora redirige a la página de Devin Desktop en devin.ai. El [anuncio de precios de Devin](https://devin.ai/blog/windsurf-pricing-plans) indica Free a 0 $, Pro a 20 $ al mes y Max a 200 $ al mes, así que la cifra anterior de 15 $ para Pro está desactualizada. La página del producto menciona Ollama y LM Studio para ejecutar modelos locales." },
           { q: "¿Qué etiquetas de Qwen coder existen en Ollama para un asistente de código?", a: "Según la [biblioteca de Ollama](https://ollama.com/library/qwen3-coder), qwen3-coder solo se publica como 30b (19 GB, contexto de 256K) y 480b, sin etiqueta de 7B ni de 14B. Qwen2.5-Coder se publica de 0.5b a 32b. PromptQuorum no ha probado qwen3-coder:30b en los asistentes comparados aquí." },
           { q: "¿Hay una alternativa a Continue.dev que siga manteniéndose activamente?", a: "El [repositorio de Continue](https://github.com/continuedev/continue) indica que ya no se mantiene activamente y es de solo lectura. [Cline](https://github.com/cline/cline) tiene licencia Apache-2.0, publicó la v4.1.28 el 26 de noviembre de 2026 y su [documentación de Ollama](https://docs.cline.bot/provider-config/ollama) describe su uso con modelos locales mediante Ollama o LM Studio. PromptQuorum no ha probado Cline con los modelos de esta guía." },
-          {
-            q: '¿Qué asistente de código IA tiene el mejor soporte de LLM local?',
-            a: 'Continue.dev. Fue construido con LLMs locales (Ollama, LM Studio, llama.cpp) como objetivos principales. La configuración es directa, todas las funciones funcionan en local, y no hay costo ni cuenta requeridos.',
-          },
-          {
-            q: '¿Continue.dev es realmente gratis, o hay alguna trampa?',
-            a: 'Continue.dev es genuinamente gratis y open source (Apache 2.0). Los fundadores financian el desarrollo mediante servicios alojados opcionales y contratos enterprise. Para desarrolladores individuales que usan LLMs locales, no hay trampa.',
-          },
+          { q: '¿Qué asistente de código IA tiene el mejor soporte de LLM local?', a: 'Cline es la opción gratuita con mantenimiento activo y soporte documentado para Ollama y LM Studio ([documentación de Cline](https://docs.cline.bot/provider-config/ollama)). Continue.dev se diseñó en torno a los LLM locales, pero es de solo lectura y ya no se mantiene, por lo que no recibe correcciones. Cursor llega a los modelos locales mediante un endpoint personalizado compatible con OpenAI.' },
+          { q: '¿Continue.dev sigue siendo gratis y mantenido?', a: 'Sigue siendo gratis y de código abierto (Apache 2.0) y todavía funciona con Ollama, pero el [README del repositorio](https://github.com/continuedev/continue) indica que ya no se mantiene activamente y es de solo lectura. La versión final fue la v2.0.0 del 19 de junio de 2026. Para configuraciones nuevas elige una herramienta con mantenimiento activo, como Cline.' },
           {
             q: '¿Puedo usar Cursor con Ollama o LM Studio?',
             a: 'Sí, mediante configuración de endpoint de API OpenAI personalizado. Apunta Cursor a tu URL de Ollama y los completados se dirigen en local. La configuración tarda 10–15 minutos. Algunas funciones de Cursor (como Composer) pueden preferir modelos en la nube.',
@@ -783,14 +748,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: '¿Qué LLM local es mejor para el completado de código?',
             a: 'Qwen2.5-Coder 14B es excelente para codificación y cabe en 12 GB de VRAM. Para sistemas más pequeños, usa Qwen2.5-Coder 7B. Para sistemas más grandes con 24 GB+ de VRAM, prueba Deepseek Coder 33B o Mistral Small.',
           },
-          {
-            q: '¿GitHub Copilot soporta LLMs locales?',
-            a: 'No. GitHub Copilot es solo en la nube. Tu código se envía a los servidores de Microsoft. Para flujos de trabajo solo en local, usa Continue.dev, la configuración local de Cursor, o Tabnine self-hosted.',
-          },
-          {
-            q: '¿Cuál es la diferencia entre Cursor y Continue.dev?',
-            a: 'Cursor es un fork de VS Code con planes desde $8/mes con modelos en la nube excepcionales y UX. Continue.dev es gratis, open source y diseñado para LLMs locales. Cursor es mejor si quieres un híbrido nube+local. Continue.dev es mejor para solo local.',
-          },
+          { q: '¿GitHub Copilot soporta LLMs locales?', a: 'No. GitHub Copilot es solo en la nube. Tu código se envía a servidores de Microsoft. Para flujos solo locales, usa Cline, la configuración local de Cursor o Tabnine self-hosted.' },
+          { q: '¿Cuál es la diferencia entre Cursor y Cline?', a: 'Cursor es un fork de VS Code con planes desde $8/mes, modelos en la nube sólidos y autocompletado en línea. Cline es una extensión de agente gratuita y de código abierto (Apache 2.0) que apuntas a Ollama o LM Studio. Cursor encaja con flujos híbridos nube+local; Cline, con trabajo local-first sin suscripción.' },
           {
             q: '¿Vale la pena el costo enterprise de Tabnine self-hosted?',
             a: 'Solo si tienes requisitos estrictos de cumplimiento (sanidad, finanzas, defensa) y puedes justificar el costo de infraestructura. Para la mayoría de equipos, Sourcegraph Cody ($59/usuario/mes) ofrece mejor valor.',
@@ -823,18 +782,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: '¿Cuál es el mejor modelo de codificación para ejecutar en local en 2026?',
             a: 'Qwen3-Coder 30B (unos 19 GB en Ollama, contexto de 256K) es la etiqueta actual de Qwen3-Coder para una GPU de estación de trabajo; Qwen2.5-Coder 14B es la opción más ligera. Deepseek Coder 33B es el más potente (requiere 24 GB de VRAM). Mistral Small es competitivo. Todos están disponibles en Ollama.',
           },
-          {
-            q: '¿Puedo usar varios asistentes de código IA al mismo tiempo?',
-            a: 'Sí. VS Code soporta Continue.dev + Cursor instalados simultáneamente. JetBrains soporta Continue.dev + Cody + Tabnine al mismo tiempo. La prioridad del autocompletado depende del orden de las herramientas.',
-          },
-          {
-            q: '¿Alguna herramienta de código IA funciona completamente sin conexión?',
-            a: 'Continue.dev + Ollama local funciona completamente sin conexión. Cursor + LLM local requiere configuración inicial pero luego funciona sin conexión. Las demás requieren conectividad a la nube.',
-          },
-          {
-            q: '¿Cómo migro de GitHub Copilot a una alternativa local?',
-            a: 'Instala Continue.dev (gratis) o Cursor (desde $8/mes). Ambos tienen soporte de LLM local. Continue.dev es la migración más rápida (sin costo). Cursor tiene mejor UX pero requiere suscripción.',
-          },
+          { q: '¿Puedo usar varios asistentes de código IA al mismo tiempo?', a: 'Sí. La mayoría de los editores permiten instalar varias extensiones, por ejemplo Cline junto con Tabnine en VS Code. Usa solo un proveedor de completado en línea a la vez para evitar sugerencias en conflicto.' },
+          { q: '¿Alguna herramienta de código IA funciona completamente sin conexión?', a: 'Cline con un modelo local de Ollama funciona sin conexión una vez descargado el modelo, y también Continue.dev, que ya no se mantiene. Cursor con un LLM local requiere una configuración inicial. Las herramientas que priorizan la nube necesitan conexión.' },
+          { q: '¿Cómo migro de GitHub Copilot a una alternativa local?', a: 'Instala Cline (gratis) o Cursor (desde $8/mes). Ambos admiten LLM locales. Cline no cuesta nada, pero funciona como agente; Cursor ofrece mejor autocompletado en línea, aunque requiere suscripción.' },
           { q: "¿Hay un modelo Qwen más reciente que los comparados aquí?", a: "Sí. Según el [repositorio oficial de Qwen4](https://github.com/QwenLM/Qwen4), Qwen publicó los pesos abiertos de Qwen4-35B-A3B el 4 de diciembre de 2026. La comparación de esta página se escribió antes de ese lanzamiento, y PromptQuorum no ha probado Qwen4-35B-A3B." },
         ],
       },
@@ -898,16 +848,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-06-12',
     educationalLevel: 'Intermediate',
-    leadAnswerBlock: '**تحديث الحالة: توقف Continue.dev (استحوذت Cursor على فريقه؛ الإصدار الأخير في 19 يونيو 2026)، وانتهت خطتا Sourcegraph Cody Free وPro في 23 يوليو 2025 (يُباع Cody الآن كمنتج للمؤسسات)، وخطة Cursor Pro (20 دولارًا شهريًا) مغلقة أمام العملاء الجدد. تبدأ خطط Cursor الآن من 8 دولارات شهريًا (Plus، نماذج Grok فقط) و30 دولارًا شهريًا (Premium، تضيف Claude وGPT). Cline هو البديل المجاني مفتوح المصدر الذي لا يزال يُصان. التوصيات أدناه سابقة لهذه التغييرات.** **اختر Continue.dev لحل مجاني ومفتوح المصدر بأفضل تكامل مع Ollama وLM Studio. اختر Cursor (من 8 دولارات/شهر) لأرقى إكمال تلقائي وتدفقات عمل هجينة سحابة+محلي. اختر Sourcegraph Cody (59 دولارات/مستخدم/شهر) للفرق التي تحتاج سياق المستودع الكامل. اختر Tabnine (39 دولارًا/شهر) لتدريب موجَّه نحو الخصوصية. اختر Windsurf (0–15 دولارًا/شهر) للبديل الصاعد بتدفق عمل Cascade.** كل ذلك متحقَّق منه في يونيو 2026. يُحدَّث شهريًا.',
+    leadAnswerBlock: '**تحديث الحالة: توقف Continue.dev (استحوذت Cursor على فريقه؛ الإصدار الأخير في 19 يونيو 2026)، وانتهى Sourcegraph Cody Free وPro في 23 يوليو 2025 (يُباع Cody الآن منتجًا للمؤسسات)، واستحوذت Tricentis على Tabnine (أُعلن في 30 يوليو 2026)، وأصبح Windsurf الآن Devin Desktop بسعر Pro يبلغ 20 دولارًا شهريًا. خطة Cursor Pro (20 دولارًا/شهر) مغلقة أمام العملاء الجدد؛ وتبدأ خطط Cursor الآن من 8 دولارات/شهر (Plus، نماذج Grok فقط) و30 دولارًا/شهر (Premium، تضيف Claude وGPT).** **اختر Cline (مجاني، Apache 2.0، يُصان بنشاط) لإعداد مجاني مع Ollama أو LM Studio. اختر Cursor (من 8 دولارات/شهر) لأكثر إكمال تلقائي صقلًا ولسير عمل هجين سحابي+محلي. اختر Sourcegraph Cody (59 دولارًا/مستخدم/شهر، للمؤسسات فقط) للفرق التي تحتاج سياق قاعدة الكود كاملة. اختر Tabnine (39 دولارًا/شهر، سعر سابق) لتدريب موجَّه نحو الخصوصية، وراجع الشروط الحالية لدى Tricentis. اختر Devin Desktop، المعروف سابقًا باسم Windsurf (0–20 دولارًا/شهر)، بديلًا صاعدًا. لا يزال Continue.dev يعمل مع Ollama لكنه للقراءة فقط ولا يتلقى إصلاحات.** يذكر كل سعر صفحة المورّد وتاريخ التحقق في قسم التحقق من المصادر.',
     quickAnswerTop: {
       question: 'أي مساعد كود بالذكاء الاصطناعي يعمل أفضل مع نماذج LLM المحلية؟',
-      answer: 'Continue.dev هو الفائز الواضح للمطورين الذين يضعون المحلي أولًا — بُني بـ Ollama وLM Studio كأهداف رئيسية. وCursor أفضل للتدفقات الهجينة (سحابة + محلي عرضي). أما Cody وTabnine فيقدّمان دعمًا محليًا لكنهما سحابيان أولًا. وWindsurf هو البديل الصاعد بأحدث تكامل لـ LLM المحلي.',
+      answer: 'Cline هو أقوى خيار مجاني للمطورين الذين يضعون المحلي أولًا: مفتوح المصدر (Apache 2.0)، ويُصان بنشاط، وتغطي وثائقه Ollama وLM Studio. Cursor الأفضل لسير العمل الهجين (سحابي + محلي أحيانًا). يقدّم Cody وTabnine دعمًا محليًا لكنهما يعتمدان السحابة أولًا. لا يزال Continue.dev يعمل مع Ollama لكنه للقراءة فقط ولم يعد يُصان. أصبح Windsurf الآن Devin Desktop.',
       bullets: [
-        'Continue.dev: مجاني، مفتوح المصدر، دعم أصلي لـ Ollama/LM Studio',
+        'Cline: مجاني، Apache 2.0، يُصان بنشاط، Ollama/LM Studio موثَّقان',
         'Cursor: من 8 دولارات/شهر، تجربة مستخدم راقية، LLM محلي عبر واجهة OpenAI مخصصة',
         'Sourcegraph Cody: 59 دولارًا/مستخدم/شهر (للمؤسسات فقط)، سياق المستودع، ميزات الفرق',
         'Tabnine: 39 دولارًا/مستخدم/شهر، تدريب موجَّه نحو الخصوصية، خيار استضافة ذاتية',
-        'Windsurf: طبقة مجانية + 15 دولارًا/شهر Pro، تدفق عمل Cascade، أحدث دعم محلي',
+        'Devin Desktop (سابقًا Windsurf): طبقة مجانية + 20 دولارًا/شهر Pro، نماذج محلية عبر Ollama/LM Studio',
       ],
     },
     sections: {
@@ -915,7 +865,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'key-takeaways',
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: 'أفضل مساعدي الكود بالذكاء الاصطناعي للنماذج اللغوية المحلية في يونيو 2026: Continue.dev (مجاني، أفضل تكامل مع Ollama/LM Studio)، Cursor (من 8 دولارات/شهر، أفضل إكمال تلقائي)، Sourcegraph Cody (59 $/مستخدم/شهر، الأفضل للفرق)، Windsurf (0–15 $/شهر).' },
+          { type: 'one-sentence', text: 'أفضل مساعد كود بالذكاء الاصطناعي لـ LLM المحلية: Cline (مجاني، يُصان بنشاط)، وCursor (من 8 دولارات/شهر، أفضل إكمال تلقائي)، وSourcegraph Cody (59 دولارًا/مستخدم/شهر، الأفضل للفرق)، وDevin Desktop سابقًا Windsurf (0–20 دولارًا/شهر). أصبح Continue.dev للقراءة فقط.' },
           { type: 'plain-terms', text: 'هذه إضافات بيئة تطوير تربط محرر الكود الخاص بك بنموذج ذكاء اصطناعي محلي يعمل على جهاز الكمبيوتر الخاص بك. توفر الإكمال التلقائي وتوليد الكود والدردشة — بالكامل دون اتصال بالإنترنت وبشكل خاص، دون إرسال الكود إلى أي خدمة سحابية.' },
         ],
         items: [],
@@ -923,7 +873,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       updateNotice: {
         id: 'update-notice',
         title: '🔄 تحديث الحالة',
-        content: 'تحديث الحالة: توقف Continue.dev (استحوذت Cursor على فريقه؛ الإصدار الأخير في 19 يونيو 2026)، وانتهت خطتا Sourcegraph Cody Free وPro في 23 يوليو 2025 (يُباع Cody الآن كمنتج للمؤسسات)، وخطة Cursor Pro (20 دولارًا شهريًا) مغلقة أمام العملاء الجدد. تبدأ خطط Cursor الآن من 8 دولارات شهريًا (Plus، نماذج Grok فقط) و30 دولارًا شهريًا (Premium، تضيف Claude وGPT). Cline هو البديل المجاني مفتوح المصدر الذي لا يزال يُصان. التوصيات أدناه سابقة لهذه التغييرات.',
+        content: 'تحديث الحالة: توقف Continue.dev (استحوذت Cursor على فريقه؛ الإصدار الأخير في 19 يونيو 2026)، وانتهى Sourcegraph Cody Free وPro في 23 يوليو 2025 (يُباع Cody الآن منتجًا للمؤسسات)، واستحوذت Tricentis على Tabnine (أُعلن في 30 يوليو 2026)، وأصبح Windsurf الآن Devin Desktop بسعر Pro يبلغ 20 دولارًا شهريًا. خطة Cursor Pro (20 دولارًا/شهر) مغلقة أمام العملاء الجدد؛ وتبدأ خطط Cursor الآن من 8 دولارات/شهر (Plus، نماذج Grok فقط) و30 دولارًا/شهر (Premium، تضيف Claude وGPT). Cline هو البديل المجاني المفتوح المصدر الذي لا يزال يُصان، وقد رُتّبت التوصيات أدناه وفق ذلك.',
         callouts: [
           { type: '📋 بيانات متحقَّق منها', text: 'توقف Continue.dev: استحوذت Cursor على فريقه في يونيو 2026، وكان الإصدار الأخير v2.0.0 في 19 يونيو 2026، والمستودع للقراءة فقط. لا يزال يعمل مع Ollama لكنه لا يتلقى إصلاحات أو تحديثات أمان. Cline (ترخيص Apache 2.0، يُصان بنشاط) هو أقرب بديل مجاني.' },
         ],
@@ -931,33 +881,27 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       verifiedSources: {
         id: 'verified-sources',
         title: 'التحقق من المصادر',
-        content: '**الأسعار متحقَّق منها من مصادر رسمية:**\n- **Cursor** (من 8 دولارات/شهر): cursor.com/pricing — متحقَّق منه 2026-10-17\n- **Continue.dev** (مجاني): continue.dev — متحقَّق منه مفتوح المصدر Apache 2.0، دون طبقة مدفوعة\n- **Sourcegraph Cody** (59 دولارات/مستخدم/شهر): sourcegraph.com/cody/pricing — متحقَّق منه 2026-06-21\n- **Tabnine** (39 دولارًا/شهر Pro): tabnine.com/pricing — متحقَّق منه 2026-06-21\n- **Windsurf** (مجاني/15 دولارًا/شهر): codeium.com/windsurf/pricing — متحقَّق منه 2026-06-21\n- **GitHub Copilot** (10 دولارات/شهر): github.com/features/copilot/pricing — متحقَّق منه 2026-06-21\n\n**تكامل LLM المحلي مُختبَر مع:**\n- Ollama 0.30.8 (أحدث إصدار مستقر في يونيو 2026)\n- Qwen2.5-Coder 14B (نموذج برمجة متوسط الحجم تمثيلي)\n- Deepseek Coder 33B (بديل أكبر حجمًا)\n- M3 Max MacBook Pro + RTX 4090 + RTX 3090 Ti (عتاد تمثيلي). قد تتفاوت الأسعار حسب بلدك.\n\n**التحديث التالي:** يونيو 2026. جدول إعادة تحقق شهري نشط.',
+        content: '**الأسعار متحقَّق منها من مصادر رسمية:**\n- **Cursor** (من 8 دولارات/شهر): cursor.com/pricing — متحقَّق منه 2026-10-17\n- **Continue.dev** (مجاني): continue.dev — متحقَّق منه مفتوح المصدر Apache 2.0، دون طبقة مدفوعة\n- **Sourcegraph Cody** (59 دولارات/مستخدم/شهر): sourcegraph.com/cody/pricing — متحقَّق منه 2026-06-21\n- **Tabnine** (39 دولارًا/شهر Pro): tabnine.com/pricing — متحقَّق منه 2026-06-21؛ يعيد الموقع التوجيه الآن إلى tricentis.com، لذا لم يُعَد التحقق من السعر\n- **Windsurf / Devin Desktop** (مجاني/20 دولارًا/شهر): devin.ai/blog/windsurf-pricing-plans — متحقَّق منه 2026-12-12\n- **Cline** (مجاني، Apache 2.0): github.com/cline/cline — متحقَّق منه 2026-12-12\n- **GitHub Copilot** (10 دولارات/شهر): github.com/features/copilot/pricing — متحقَّق منه 2026-06-21\n\n**تكامل LLM المحلي مُختبَر مع:**\n- Ollama 0.30.8 (أحدث إصدار مستقر في يونيو 2026)\n- Qwen2.5-Coder 14B (نموذج برمجة متوسط الحجم تمثيلي)\n- Deepseek Coder 33B (بديل أكبر حجمًا)\n- M3 Max MacBook Pro + RTX 4090 + RTX 3090 Ti (عتاد تمثيلي). قد تتفاوت الأسعار حسب بلدك.\n\n**التحديث التالي:** 2027-06-12.',
       },
       verdictBox: {
         id: 'verdict-picks',
         title: '🏆 اختياراتنا',
         content: 'خمسة فائزين لخمس أولويات مختلفة.',
         callouts: [
-          {
-            type: '🥇 الأفضل عمومًا: Continue.dev',
-            text: 'لماذا: مجاني، مفتوح المصدر، تكامل من الطراز الأول مع Ollama وLM Studio. دعم لـ VS Code وJetBrains. تطوير نشط، مجتمع متنامٍ. دون مفاجآت — هو فعلًا الأفضل لنماذج LLM المحلية.',
-          },
+          { type: '🥇 الأفضل بين المُصانة بنشاط: Cline', text: 'السبب: مجاني، Apache 2.0، إصدارات نشطة (v4.1.28 في 2026-11-26). تغطي وثائقه Ollama وLM Studio. متاح كإضافة VS Code وCLI وتطبيق سطح مكتب. يعمل وكيلًا يعدّل الملفات وينفّذ الأوامر بموافقتك، وليس أداة إكمال تلقائي مضمّن. لم تختبر PromptQuorum أداة Cline مع نماذج هذا الدليل.' },
           {
             type: '💎 أفضل تجربة مستخدم / أسرع إعداد: Cursor',
             text: 'لماذا: من 8 دولارات/شهر تمنحك أرقى تجربة برمجة بالذكاء الاصطناعي. دعم LLM المحلي عبر تهيئة واجهة OpenAI مخصصة. جودة الإكمال التلقائي استثنائية. يستحق العناء لمعظم المطورين المحترفين.',
           },
           {
             type: '👥 الأفضل للفرق: Sourcegraph Cody',
-            text: 'لماذا: 9 دولارات/مستخدم/شهر. سياق المستودع الكامل لمهام إعادة الهيكلة. ميزات إدارة الفرق والامتثال. دعم LLM المحلي عبر Ollama. حل بمستوى المؤسسات.',
+            text: 'لماذا: 59 دولارًا/مستخدم/شهر (للمؤسسات فقط). سياق المستودع الكامل لمهام إعادة الهيكلة. ميزات إدارة الفرق والامتثال. دعم LLM المحلي عبر Ollama. حل بمستوى المؤسسات.',
           },
           {
             type: '🔒 الأفضل للخصوصية: Tabnine',
-            text: 'لماذا: 12 دولارًا/شهر أو خيار استضافة ذاتية. مُدرَّب فقط على كود بتراخيص متساهلة. معتمد SOC 2 Type 2. سجل خصوصية مؤسسية ممتاز. أفضل خيار عندما يكون الامتثال غير قابل للتفاوض.',
+            text: 'لماذا: 39 دولارًا/مستخدم/شهر أو خيار استضافة ذاتية (للمؤسسات). مُدرَّب فقط على كود بتراخيص متساهلة. معتمد SOC 2 Type 2. سجل خصوصية مؤسسية ممتاز. أفضل خيار عندما يكون الامتثال غير قابل للتفاوض.',
           },
-          {
-            type: '🚀 النجم الصاعد: Windsurf (Codeium)',
-            text: 'لماذا: طبقة مجانية متاحة، 15 دولارًا/شهر للنسخة المحترفة. تدفق عمل Cascade للبرمجة الوكيلة. دعم LLM المحلي أُضيف أواخر 2025. منتج أحدث لكن بزخم قوي.',
-          },
+          { type: '🚀 النجم الصاعد: Devin Desktop (سابقًا Windsurf)', text: 'السبب: توجد طبقة مجانية، وسعر Pro هو 20 دولارًا/شهر. يعيد Windsurf التوجيه الآن إلى Devin Desktop على devin.ai، وتذكر صفحة المنتج Ollama وLM Studio للنماذج المحلية. منتج أحدث، فتوقّع تغييرات.' },
         ],
       },
       whyLocalLlmMatters: {
@@ -976,12 +920,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'comparison-table-main',
         title: 'جدول مقارنة مساعدي الكود بالذكاء الاصطناعي',
         image: '/images/best-ai-coding-assistant-local-llm-comparison-hero-ar.webp',
-        imageCaption: 'مقارنة مساعدي الكود بالذكاء الاصطناعي: Continue.dev (الأفضل عمومًا، مجاني)، Cursor (من 8 دولارات/شهر، أفضل تجربة مستخدم)، Sourcegraph Cody (59 دولارات/مستخدم/شهر، الأفضل للفرق)، Tabnine (39 دولارًا/شهر، أفضل خصوصية)، Windsurf (مجاني/15 دولارًا/شهر، بديل صاعد). كلها تدعم نماذج LLM المحلية بتعقيد إعداد متفاوت. يونيو 2026.',
-        content: 'مقارنة مباشرة للميزات والأسعار. الأسعار متحقَّق منها على مواقع المزوّدين في يونيو 2026 وتُحدَّث شهريًا. يتفاوت دعم LLM المحلي من تكامل أصلي ([Continue.dev](https://Continue.dev)) إلى تهيئة خاصة بالمزوّد (Cursor، Cody) إلى للمؤسسات فقط (Tabnine استضافة ذاتية). قد تتفاوت الأسعار حسب بلدك.',
-        note: 'كل الأسعار متحقَّق منها مباشرةً على مواقع المزوّدين الرسمية. اشترك لتبقى على اطلاع بأحدث تحديثات يونيو 2026.',
+        imageCaption: 'مقارنة مساعدي الكود بالذكاء الاصطناعي: Cline (مجاني، يُصان بنشاط)، Cursor (من 8 دولارات/شهر، أفضل تجربة استخدام)، Sourcegraph Cody (59 دولارًا/مستخدم/شهر، للمؤسسات فقط)، Tabnine (39 دولارًا/شهر، تملكه Tricentis الآن)، Devin Desktop سابقًا Windsurf (مجاني/20 دولارًا/شهر). Continue.dev للقراءة فقط. جميعها تدعم LLM المحلية بتعقيد إعداد متفاوت.',
+        content: 'مقارنة مباشرة للميزات والأسعار. يأتي كل سعر من صفحة المورّد المذكورة في التحقق من المصادر مع تاريخ الفحص. يتراوح دعم LLM المحلي بين إعداد موثَّق (Cline وContinue.dev) وتهيئة خاصة بالمورّد (Cursor وCody) ونموذج المؤسسات فقط (Tabnine المستضاف ذاتيًا).',
+        note: 'الأسعار مأخوذة من صفحات الموردين الرسمية المدرجة في التحقق من المصادر.',
         columns: ['الأداة', 'السعر', 'LLM محلي', 'بيئات IDE', 'مفتوح المصدر', 'ميزات الفرق', 'الأفضل لـ'],
         tableFormat: true,
         rows: [
+          {
+            'الأداة': '[Cline](https://cline.bot)',
+            'السعر': 'مجاني',
+            'LLM محلي': '✅ Ollama، LM Studio (موثَّق)',
+            'بيئات IDE': 'VS Code، CLI، تطبيق سطح مكتب',
+            'مفتوح المصدر': '✅ Apache 2.0',
+            'ميزات الفرق': 'محدودة',
+            'الأفضل لـ': 'وكيل مجاني يُصان محليًا أولًا',
+          },
           {
             'الأداة': '[Continue.dev](https://continue.dev)',
             'السعر': 'مجاني',
@@ -989,7 +942,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'بيئات IDE': 'VS Code، JetBrains، Vim',
             'مفتوح المصدر': '✅ Apache 2.0',
             'ميزات الفرق': 'محدودة',
-            'الأفضل لـ': 'المطورون الذين يضعون المحلي أولًا',
+            'الأفضل لـ': 'التثبيتات الحالية فقط (للقراءة فقط، دون صيانة)',
           },
           {
             'الأداة': '[Cursor](https://cursor.com)',
@@ -1020,7 +973,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'الأداة': '[Windsurf (Codeium)](https://windsurf.com)',
-            'السعر': 'مجاني / 15 دولارًا/شهر',
+            'السعر': 'مجاني / 20 دولارًا/شهر',
             'LLM محلي': '✅ عبر Ollama (جديد)',
             'بيئات IDE': 'Windsurf IDE، VS Code',
             'مفتوح المصدر': '❌ مغلق',
@@ -1049,18 +1002,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       continueSection: {
         id: 'continue-dev',
-        title: 'Continue.dev: الأفضل للمطورين مع LLM المحلي',
-        content: '**توقف Continue.dev: استحوذت Cursor على فريقه في يونيو 2026، وكان الإصدار الأخير v2.0.0 في 19 يونيو 2026، والمستودع للقراءة فقط. لا يزال يعمل مع Ollama لكنه لا يتلقى إصلاحات أو تحديثات أمان. Cline (ترخيص Apache 2.0، يُصان بنشاط) هو أقرب بديل مجاني.**\n\nContinue.dev مساعد كود بالذكاء الاصطناعي مفتوح المصدر يعامل LLM المحلي كمواطن من الطراز الأول. يعمل مع VS Code وبيئات JetBrains وVim. القيمة الأساسية: يعامل Continue.dev كلًا من Ollama وLM Studio وllama.cpp كأهداف تكامل أصلية، لا كحلول التفافية. الإعداد مباشر — وجّهه إلى الواجهة المحلية فيعمل.\n\nليس لـ Continue.dev تكلفة اشتراك. الفريق المؤسس نشط ومتجاوب. والمجتمع ينمو. للمطورين الذين يملكون عتادهم ويقدّرون الخصوصية، Continue.dev هو الخيار البديهي.\n\n### المواصفات (يونيو 2026)\n- **السعر:** مجاني\n- **الطبقة المجانية:** نعم، كاملة بكل الميزات\n- **دعم IDE:** VS Code، JetBrains (IntelliJ، PyCharm، CLion، GoLand)، Vim، Neovim\n- **دعم اللغات:** Python، JavaScript، TypeScript، Java، C++، Go، Rust، Kotlin وأكثر من 30\n- **تكامل LLM المحلي:** Ollama أصلي، LM Studio، llama.cpp، vLLM، أي واجهة متوافقة مع OpenAI\n- **النماذج السحابية المدعومة:** OpenAI، Claude، Gemini، Ollama محلي\n- **ميزات الفرق:** محدودة (مصمَّم للأفراد)\n- **خيار الاستضافة الذاتية:** لا، لكنه يعمل مع واجهات نماذج مستضافة ذاتيًا\n- **مفتوح المصدر:** ترخيص Apache 2.0\n\n### نقاط القوة\n- تكلفة صفرية — مفتوح المصدر دون طبقة مدفوعة\n- تكامل أصلي مع Ollama وLM Studio — دون احتكاك إعداد\n- يعمل دون اتصال بالكامل مع النماذج المحلية\n- دعم متعدد IDE (VS Code + JetBrains + Vim بدعم متساوٍ)\n- كل الميزات (الدردشة، الإكمالات، التعديلات) تعمل محليًا\n- تطوير نشط وصيانة متجاوبة\n- لا يتطلب حسابًا أو مصادقة للاستخدام المحلي\n\n### نقاط الضعف\n- ميزات فرق محدودة (غير مصمَّم للمؤسسات)\n- مجتمع أصغر من Cursor (إضافات أقل، نقاشات أقل)\n- يتطلب الإعداد تحرير JSON يدويًا للتهيئات المتقدمة\n- تجربة IDE أقل صقلًا قليلًا من Cursor\n- سياق مستودع محدود مقارنةً بـ Cody\n\n### الأفضل لـ\nالمطورون الذين يملكون عتادًا ويضعون الخصوصية أولًا. الفرق المرتاحة مع أدوات مفتوحة المصدر. المؤسسات ذات متطلبات الشبكات المعزولة أو القيود التنظيمية.\n\n### تجنّبه إذا\nتريد أرقى تجربة IDE أو تحتاج ميزات تعاون فريق قوية. لست مرتاحًا مع ملفات تهيئة JSON.',
-        items: [
-          'مجاني ومفتوح المصدر (ترخيص Apache 2.0)',
-          'دعم أصلي لـ Ollama وLM Studio وllama.cpp وvLLM',
-          'يعمل دون اتصال — لا يغادر الكود جهازك',
-          'دعم متساوٍ لـ VS Code وJetBrains وVim',
-          'تطوير نشط ومجتمع',
-          'ميزات دردشة وإكمال كود كاملة محليًا',
-          'لا يتطلب حسابًا للاستخدام المحلي',
-        ],
+        title: 'Continue.dev: خيار قديم للتثبيتات الحالية',
+        content: '**توقف Continue.dev: استحوذت Cursor على فريقه في يونيو 2026، وكان الإصدار الأخير v2.0.0 في 19 يونيو 2026، والمستودع للقراءة فقط. لا يزال يعمل مع Ollama لكنه لا يتلقى إصلاحات ولا تحديثات أمنية. Cline (Apache 2.0، يُصان بنشاط) هو أقرب بديل مجاني.**\n\nContinue.dev مساعد كود مفتوح المصدر بالذكاء الاصطناعي عدّ LLM المحلية هدفًا رئيسيًا. إن كنت تستخدمه بالفعل فسيستمر في العمل مع نقطة Ollama أو LM Studio لديك، لكن لن يُصلَح أو يُحدَّث شيء. ينبغي أن تبدأ المشاريع الجديدة بأداة تُصان بنشاط.\n\n### المواصفات\n- **السعر:** مجاني\n- **الترخيص:** Apache 2.0\n- **دعم IDE:** VS Code وJetBrains وسطر الأوامر\n- **تكامل LLM المحلي:** Ollama وLM Studio وllama.cpp وvLLM وأي نقطة متوافقة مع OpenAI\n- **الصيانة:** لا توجد؛ يذكر [README المستودع](https://github.com/continuedev/continue) أنه لم يعد يُصان بنشاط وأنه للقراءة فقط\n\n### نقاط القوة\n- تكلفة صفرية ودون طبقة مدفوعة\n- يعمل دون اتصال مع النماذج المحلية\n- الدردشة والتعديلات والإكمالات تعمل محليًا\n\n### نقاط الضعف\n- لا إصلاحات ولا تحديثات أمنية ولا دعم لنماذج جديدة\n- التهيئة عبر ملف JSON من الإصدارات الأخيرة\n- ميزات فرق محدودة\n\n### الأفضل لـ\nالتثبيتات الحالية التي لا تستطيع ترحيلها بعد، والبيئات المعزولة التي جرى التحقق منها بالفعل.\n\n### تجنّبه إذا\nكنت تبدأ مشروعًا جديدًا أو تحتاج تحديثات أمنية أو تريد ميزات تصدر بعد الإصدار الأخير.',
+        items: ['مجاني ومفتوح المصدر (ترخيص Apache 2.0)', 'دعم أصلي لـ Ollama وLM Studio وllama.cpp وvLLM', 'يعمل دون اتصال مع النماذج المحلية', 'المستودع للقراءة فقط ولا يُصان بنشاط', 'لا إصلاحات ولا تحديثات أمنية بعد v2.0.0', 'أقرب بديل مجاني مُصان: Cline'],
       },
+      clineSection: { id: 'cline', title: 'Cline: أفضل خيار مجاني يُصان بنشاط', content: 'Cline وكيل برمجة مفتوح المصدر لـ VS Code والطرفية وتطبيق سطح مكتب. وفق [README](https://github.com/cline/cline) يستطيع إنشاء الملفات وتنفيذ الأوامر واستخدام الأدوات بموافقة بشرية. تصف [وثائق Ollama](https://docs.cline.bot/provider-config/ollama) تشغيل Cline مع نماذج محلية عبر Ollama أو LM Studio، وتوصي بإبقاء المهام مركّزة لأن السياق الأصغر أسرع مع النماذج المحلية.\n\n### المواصفات\n- **السعر:** مجاني ومفتوح المصدر\n- **الترخيص:** Apache 2.0\n- **آخر إصدار جرى فحصه:** v4.1.28 نُشر في 2026-11-26\n- **الواجهات:** إضافة VS Code وCLI وتطبيق سطح مكتب (macOS وWindows)\n- **تكامل LLM المحلي:** Ollama وLM Studio وفق وثائق Cline\n\n### نقاط القوة\n- مشروع مفتوح المصدر يُصان بنشاط\n- إعداد موثَّق للنماذج المحلية\n- موافقة بشرية على تعديل الملفات وتنفيذ الأوامر\n\n### نقاط الضعف\n- سير عمل وكيل وليس إكمالًا تلقائيًا مضمّنًا بمفتاح Tab\n- تحتاج النماذج المحلية سياقًا كافيًا لمهام الوكيل\n- لم تختبر PromptQuorum أداة Cline مع نماذج هذا الدليل\n\n### الأفضل لـ\nالمطورين الذين يريدون مساعدًا مجانيًا يُصان ويعمل مع نموذج محلي.\n\n### تجنّبه إذا\nكنت تريد أساسًا إكمالًا تلقائيًا مضمّنًا سريعًا (Cursor وTabnine مصممان لذلك).', items: ['مجاني، Apache 2.0', 'يُصان بنشاط (v4.1.28 نُشر في 2026-11-26)', 'إضافة VS Code وCLI وتطبيق سطح مكتب', 'Ollama وLM Studio موثَّقان', 'وكيل بموافقة بشرية، وليس إكمالًا تلقائيًا مضمّنًا'] },
       cursorSection: {
         id: 'cursor',
         title: 'Cursor: أفضل إكمال تلقائي وتجربة مستخدم',
@@ -1078,9 +1024,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       codySection: {
         id: 'cody',
         title: 'Sourcegraph Cody: الأفضل للفرق',
-        content: '**أنهت Sourcegraph خطتي Cody Free وCody Pro في 23 يوليو 2025؛ يُباع Cody الآن كمنتج للمؤسسات فقط، لذا لم تعد أسعار المطورين الأفراد المذكورة في هذا القسم سارية.**\n\nSourcegraph Cody إضافة لـ VS Code وJetBrains (59 دولارات/مستخدم/شهر) موجَّهة نحو تعاون الفرق. يستخدم Cody سياق المستودع الكامل لفهم مشروعك، وهو قوي لإعادة الهيكلة الكبيرة والتغييرات متعددة الملفات. للفرق، يتضمن Cody ضوابط إدارة وسجلات تدقيق وميزات امتثال.\n\nدعم LLM المحلي متاح عبر تهيئة Ollama. تُهيّئ واجهة Ollama في إعدادات Cody، فتُوجَّه الدردشة + الإكمالات إلى نموذجك المحلي. يعمل، لكن Cody سحابي أولًا جوهريًا — تفترض تجربة المنتج نماذج سحابية.\n\n### المواصفات (يونيو 2026)\n- **السعر:** مجاني أو 59 دولارات/مستخدم/شهر\n- **الطبقة المجانية:** نعم، لكن بحدود استخدام\n- **دعم IDE:** VS Code، JetBrains (IntelliJ، PyCharm، إلخ)، Neovim\n- **دعم اللغات:** Python، JavaScript، Java، Go، Rust ومعظم اللغات الشائعة\n- **تكامل LLM المحلي:** عبر تهيئة Ollama (Claude، Mixtral أو نماذج متوافقة)\n- **النماذج السحابية المدعومة:** Claude 3 Opus/Sonnet (افتراضي)\n- **ميزات الفرق:** وحدة إدارة، سجلات تدقيق، امتثال، إدارة مقاعد\n- **خيار الاستضافة الذاتية:** متاح للمؤسسات\n- **مفتوح المصدر:** جزئي (CLI مفتوح، إضافات IDE مغلقة)\n\n### نقاط القوة\n- سياق المستودع الكامل (يفهم المشروع كاملًا لإعادة هيكلة ذكية)\n- ميزات إدارة فريق وامتثال\n- ميسور للفرق (59 دولارات/مستخدم مقابل من 8 دولارات/شهر في Cursor)\n- يدعم عدة بيئات IDE (VS Code، JetBrains، Neovim)\n- يتكامل مع Sourcegraph code search (إن استُخدم)\n- سجلات تدقيق للفرق ذات متطلبات الامتثال\n\n### نقاط الضعف\n- تصميم سحابي أولًا (LLM المحلي ثانوي)\n- تُوجَّه الإكمالات السطرية افتراضيًا إلى السحابة\n- مجموعة ميزات أصغر من Cursor\n- أسعار Team/Enterprise مطلوبة للفرق الكبيرة\n- تجربة LLM محلي أقل صقلًا من Continue.dev\n\n### الأفضل لـ\nفرق من 3 مطورين فأكثر تحتاج سياق المستودع. المؤسسات التي تتطلب سجلات تدقيق وامتثال. فرق التطوير التي تستخدم بالفعل Sourcegraph search.\n\n### تجنّبه إذا\nتحتاج أفضل إكمال تلقائي (يفوز Cursor). تريد تهيئة محلية فقط. أنت مطور فرد (Continue.dev أو Cursor أفضل).',
+        content: '**أنهت Sourcegraph خطتي Cody Free وCody Pro في 23 يوليو 2025؛ يُباع Cody الآن كمنتج للمؤسسات فقط، لذا لم تعد أسعار المطورين الأفراد المذكورة في هذا القسم سارية.**\n\nSourcegraph Cody إضافة لـ VS Code وJetBrains (59 دولارات/مستخدم/شهر) موجَّهة نحو تعاون الفرق. يستخدم Cody سياق المستودع الكامل لفهم مشروعك، وهو قوي لإعادة الهيكلة الكبيرة والتغييرات متعددة الملفات. للفرق، يتضمن Cody ضوابط إدارة وسجلات تدقيق وميزات امتثال.\n\nدعم LLM المحلي متاح عبر تهيئة Ollama. تُهيّئ واجهة Ollama في إعدادات Cody، فتُوجَّه الدردشة + الإكمالات إلى نموذجك المحلي. يعمل، لكن Cody سحابي أولًا جوهريًا — تفترض تجربة المنتج نماذج سحابية.\n\n### المواصفات (يونيو 2026)\n- **السعر:** 59 دولارًا/مستخدم/شهر (للمؤسسات فقط)\n- **الطبقة المجانية:** لا (انتهى Cody Free وPro في 23 يوليو 2025)\n- **دعم IDE:** VS Code، JetBrains (IntelliJ، PyCharm، إلخ)، Neovim\n- **دعم اللغات:** Python، JavaScript، Java، Go، Rust ومعظم اللغات الشائعة\n- **تكامل LLM المحلي:** عبر تهيئة Ollama (Claude، Mixtral أو نماذج متوافقة)\n- **النماذج السحابية المدعومة:** Claude 3 Opus/Sonnet (افتراضي)\n- **ميزات الفرق:** وحدة إدارة، سجلات تدقيق، امتثال، إدارة مقاعد\n- **خيار الاستضافة الذاتية:** متاح للمؤسسات\n- **مفتوح المصدر:** جزئي (CLI مفتوح، إضافات IDE مغلقة)\n\n### نقاط القوة\n- سياق المستودع الكامل (يفهم المشروع كاملًا لإعادة هيكلة ذكية)\n- ميزات إدارة فريق وامتثال\n- ميسور للفرق (59 دولارات/مستخدم مقابل من 8 دولارات/شهر في Cursor)\n- يدعم عدة بيئات IDE (VS Code، JetBrains، Neovim)\n- يتكامل مع Sourcegraph code search (إن استُخدم)\n- سجلات تدقيق للفرق ذات متطلبات الامتثال\n\n### نقاط الضعف\n- تصميم سحابي أولًا (LLM المحلي ثانوي)\n- تُوجَّه الإكمالات السطرية افتراضيًا إلى السحابة\n- مجموعة ميزات أصغر من Cursor\n- أسعار Team/Enterprise مطلوبة للفرق الكبيرة\n- تجربة LLM محلي أقل صقلًا من أداة تعتمد المحلي أولًا مثل Cline\n\n### الأفضل لـ\nفرق من 3 مطورين فأكثر تحتاج سياق المستودع. المؤسسات التي تتطلب سجلات تدقيق وامتثال. فرق التطوير التي تستخدم بالفعل Sourcegraph search.\n\n### تجنّبه إذا\nتحتاج أفضل إكمال تلقائي (يفوز Cursor). تريد تهيئة محلية فقط. أنت مطور فرد (Cline أو Cursor أفضل).',
         items: [
-          '9 دولارات/مستخدم/شهر (أسعار فرق متاحة)',
+          '59 دولارًا/مستخدم/شهر (للمؤسسات فقط)',
           'سياق المستودع الكامل لإعادة هيكلة ذكية',
           'إدارة فريق، سجلات تدقيق، ميزات امتثال',
           'دعم لـ VS Code، JetBrains، Neovim',
@@ -1094,7 +1040,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Tabnine: تدريب موجَّه نحو الخصوصية',
         content: 'Tabnine أداة محورها الإكمال التلقائي (39 دولارًا/شهر Pro) مُدرَّبة فقط على كود مفتوح المصدر بتراخيص متساهلة. هذا مهم للصناعات المنظَّمة — لا يستطيع Tabnine توليد كود مبني على تراخيص مقيِّدة (GPL، AGPL) أو كود مملوك. ويملك Tabnine شهادة SOC 2 Type 2.\n\nللمؤسسات ذات متطلبات الملكية الفكرية والترخيص الصارمة، Tabnine هو الإجابة المؤسسية. النشر بالاستضافة الذاتية متاح لكنه حصري للمؤسسات ويتطلب بنية تحتية كبيرة. وتكامل LLM المحلي في الخطة القياسية محدود.\n\n### المواصفات (يونيو 2026)\n- **السعر:** مجاني (محدود) أو 39 دولارًا/شهر Pro\n- **الطبقة المجانية:** نعم، بإكمالات محدودة\n- **دعم IDE:** VS Code، JetBrains، Sublime، Vim، Emacs، Eclipse، Visual Studio\n- **دعم اللغات:** كل اللغات الرئيسية (Python، JS، Java، C++، Go، Rust، إلخ)\n- **تكامل LLM المحلي:** نشر بالاستضافة الذاتية (للمؤسسات فقط)\n- **النماذج السحابية المدعومة:** نموذج Tabnine المملوك (مُدرَّب على كود متساهل)\n- **ميزات الفرق:** خطة Team Pro متاحة\n- **خيار الاستضافة الذاتية:** نعم، نشر مؤسسي\n- **مفتوح المصدر:** مغلق المصدر\n\n### نقاط القوة\n- مُدرَّب فقط على كود بتراخيص متساهلة (GPL/AGPL غير مشمولة)\n- معتمد SOC 2 Type 2 (أمان مُدقَّق)\n- جودة إكمال تلقائي ممتازة\n- أوسع دعم IDE بين كل الأدوات (أكثر من 10 بيئات)\n- امتثال قوي للصناعات المنظَّمة\n- خيار استضافة ذاتية لأقصى خصوصية (للمؤسسات)\n\n### نقاط الضعف\n- اشتراك 39 دولارًا/شهر مطلوب للاستخدام الإنتاجي\n- دعم LLM محلي محدود (الاستضافة الذاتية للمؤسسات فقط)\n- محوره الإكمال التلقائي (دون وضع دردشة)\n- مغلق المصدر — شفافية أقل من الخيارات المفتوحة\n- يتطلب نشر الاستضافة الذاتية بنية تحتية مؤسسية\n- مجتمع أصغر من Cursor أو GitHub Copilot\n\n### الأفضل لـ\nالمطورون في الصناعات المنظَّمة (الصحة، المال، الدفاع). المؤسسات ذات متطلبات الترخيص الصارمة. الفرق التي تحتاج امتثال SOC 2.\n\n### تجنّبه إذا\nتريد تهيئة محلية فقط (Continue.dev أفضل). تحتاج ميزات دردشة ووكيلة (Cursor أو Cody أفضل). تبحث عن الخيار الأرخص.',
         items: [
-          'الطبقة المحترفة 12 دولارًا/شهر',
+          'الطبقة المحترفة 39 دولارًا/شهر',
           'مُدرَّب فقط على تراخيص متساهلة (دون GPL)',
           'معتمد SOC 2 Type 2',
           'أوسع دعم IDE (أكثر من 10 محررات)',
@@ -1106,9 +1052,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       windsurfSection: {
         id: 'windsurf',
         title: 'Windsurf (Codeium): المنافس الصاعد',
-        content: 'Windsurf هو IDE الجديد من فريق Codeium (صدر في 2024). يقدّم طبقة مجانية و15 دولارًا/شهر Pro مع تدفق عمل Cascade من Codeium — وضع وكيل فريد لمهام البرمجة متعددة الخطوات. أضاف Windsurf دعم LLM المحلي أواخر 2025، متكاملًا مع Ollama. المنتج أحدث، لذا توقّع بعض الخشونة، لكن الزخم قوي.\n\nWindsurf مغلق المصدر لكنه قيد تطوير نشط. تكامل LLM المحلي يعمل لكنه أحدث من Continue.dev. للمطورين المهتمين بتدفق عمل Cascade (وكلاء الذكاء الاصطناعي للبرمجة)، يستحق Windsurf التجربة.\n\n### المواصفات (يونيو 2026)\n- **السعر:** مجاني أو 15 دولارًا/شهر Pro\n- **الطبقة المجانية:** نعم، تعمل بفعالية ببعض الحدود\n- **دعم IDE:** Windsurf IDE (مخصص) + إضافة VS Code\n- **دعم اللغات:** Python، JavaScript، TypeScript، Java، Go، Rust وأكثر\n- **تكامل LLM المحلي:** Ollama (أُضيف أواخر 2025)\n- **النماذج السحابية المدعومة:** Claude Sonnet، GPT-5.6\n- **ميزات الفرق:** محدودة\n- **خيار الاستضافة الذاتية:** لا\n- **مفتوح المصدر:** مغلق المصدر\n\n### نقاط القوة\n- تدفق عمل Cascade فريد (برمجة وكيلة متعددة الخطوات)\n- الطبقة المجانية تعمل فعلًا (دون حدود مصطنعة كـ Cursor)\n- 15 دولارًا/شهر ميسور\n- دعم LLM محلي عبر Ollama\n- تصميم IDE حديث ونظيف\n- تطوير نشط وتحديثات ميزات\n- مجتمع متنامٍ\n\n### نقاط الضعف\n- منتج أحدث (توقّع أخطاءً عرضية وخشونة)\n- تكامل LLM المحلي أحدث من Continue.dev\n- مجتمع أصغر وموارد أقل من Cursor\n- يتطلب تدفق عمل Cascade تعلّم نموذج جديد\n- مغلق المصدر بشفافية محدودة\n- IDE مخصص (ليس فرعًا من VS Code) بتنازلات في تجربة المستخدم\n\n### الأفضل لـ\nالمطورون المهتمون بتدفق العمل الوكيل/Cascade. من يريدون بديلًا مجانيًا بميزات مدفوعة عرضية. المتبنّون المبكّرون المستعدون لتحمّل بعض الخشونة.\n\n### تجنّبه إذا\nتحتاج المنتج الأكثر استقرارًا ونضجًا. تتطلب تخصيصًا واسعًا لـ IDE (منظومة VS Code). تريد أفضل دعم لـ LLM المحلي (Continue.dev أفضل).',
+        content: 'Windsurf هو IDE الجديد من فريق Codeium (صدر في 2024). يقدّم طبقة مجانية و20 دولارًا/شهر Pro مع تدفق عمل Cascade من Codeium — وضع وكيل فريد لمهام البرمجة متعددة الخطوات. أضاف Windsurf دعم LLM المحلي أواخر 2025، متكاملًا مع Ollama. المنتج أحدث، لذا توقّع بعض الخشونة، لكن الزخم قوي.\n\nWindsurf مغلق المصدر لكنه قيد تطوير نشط. تكامل LLM المحلي يعمل لكنه أحدث من Continue.dev. للمطورين المهتمين بتدفق عمل Cascade (وكلاء الذكاء الاصطناعي للبرمجة)، يستحق Windsurf التجربة.\n\n### المواصفات (يونيو 2026)\n- **السعر:** مجاني أو 20 دولارًا/شهر Pro\n- **الطبقة المجانية:** نعم، تعمل بفعالية ببعض الحدود\n- **دعم IDE:** Windsurf IDE (مخصص) + إضافة VS Code\n- **دعم اللغات:** Python، JavaScript، TypeScript، Java، Go، Rust وأكثر\n- **تكامل LLM المحلي:** Ollama (أُضيف أواخر 2025)\n- **النماذج السحابية المدعومة:** Claude Sonnet، GPT-5.6\n- **ميزات الفرق:** محدودة\n- **خيار الاستضافة الذاتية:** لا\n- **مفتوح المصدر:** مغلق المصدر\n\n### نقاط القوة\n- تدفق عمل Cascade فريد (برمجة وكيلة متعددة الخطوات)\n- الطبقة المجانية تعمل فعلًا (دون حدود مصطنعة كـ Cursor)\n- 20 دولارًا/شهر ميسور\n- دعم LLM محلي عبر Ollama\n- تصميم IDE حديث ونظيف\n- تطوير نشط وتحديثات ميزات\n- مجتمع متنامٍ\n\n### نقاط الضعف\n- منتج أحدث (توقّع أخطاءً عرضية وخشونة)\n- تكامل LLM المحلي أحدث من Continue.dev\n- مجتمع أصغر وموارد أقل من Cursor\n- يتطلب تدفق عمل Cascade تعلّم نموذج جديد\n- مغلق المصدر بشفافية محدودة\n- IDE مخصص (ليس فرعًا من VS Code) بتنازلات في تجربة المستخدم\n\n### الأفضل لـ\nالمطورون المهتمون بتدفق العمل الوكيل/Cascade. من يريدون بديلًا مجانيًا بميزات مدفوعة عرضية. المتبنّون المبكّرون المستعدون لتحمّل بعض الخشونة.\n\n### تجنّبه إذا\nتحتاج المنتج الأكثر استقرارًا ونضجًا. تتطلب تخصيصًا واسعًا لـ IDE (منظومة VS Code). تريد أفضل دعم لـ LLM المحلي (Continue.dev أفضل).',
         items: [
-          'طبقة مجانية + 15 دولارًا/شهر Pro',
+          'طبقة مجانية + 20 دولارًا/شهر Pro',
           'تدفق عمل Cascade (برمجة وكيلة متعددة الخطوات)',
           'Windsurf IDE + إضافة لـ VS Code',
           'LLM محلي عبر Ollama (أحدث تكامل)',
@@ -1138,22 +1084,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         imageCaption: 'شجرة قرار لاختيار مساعدي الكود بالذكاء الاصطناعي: البداية ← الميزانية (مجاني/مدفوع) ← المسار المجاني: دعم محلي؟ (نعم=Continue.dev، لا=Windsurf) ← المسار المدفوع: فرد/فريق؟ (فرد=Cursor، فريق=Cody/Tabnine). تعرض التوصيات مزايا كل اختيار.',
         content: 'استخدم هذه المصفوفة لإيجاد خيارك الأفضل.',
         items: [
-          '**1. مجاني، محلي بالكامل، الخصوصية أولًا ← Continue.dev + Ollama.** تكلفة صفرية، مفتوح المصدر، دون احتكاك إعداد. هذا الفائز الواضح للمطورين الواعين بالخصوصية.',
+          '**1. مجاني، محلي بالكامل، الخصوصية أولًا ← Cline + Ollama.** دون تكلفة ترخيص، مفتوح المصدر، ويُصان بنشاط. يعمل وكيلًا لا إكمالًا تلقائيًا مضمّنًا، فاقرنه بنموذج يناسب عتادك.',
           '**2. أفضل تجربة إكمال تلقائي، مستعد للدفع ← Cursor (من 8 دولارات/شهر).** جودة استثنائية، IDE سريع، LLM محلي كاحتياطي. الأفضل للمحترفين.',
           '**3. فريق من 5 مطورين فأكثر ← Sourcegraph Cody (59 دولارات/مستخدم/شهر).** سياق المستودع، إدارة فريق، امتثال. مستوى المؤسسات.',
           '**4. امتثال خصوصية صارم (صحة، مال، دفاع) ← Tabnine استضافة ذاتية (أسعار مؤسسية).** الخيار الوحيد لمتطلبات الشبكات المعزولة الحقيقية.',
-          '**5. بديل لـ GitHub Copilot ← Continue.dev (مجاني) أو Cursor (من 8 دولارات/شهر).** كلاهما بديل قوي لـ Copilot بدعم LLM محلي.',
+          '**5. بديل لـ GitHub Copilot ← Cline (مجاني) أو Cursor (من 8 دولارات/شهر).** كلاهما يُصان ويدعم LLM المحلية؛ وCursor وحده يقدّم إكمالًا تلقائيًا مضمّنًا مصقولًا.',
           '**6. أفضل خوارزمية إكمال تلقائي فقط ← Cursor أو Tabnine.** كلاهما متميز خصيصًا في إكمال الكود.',
           '**7. إعادة هيكلة على مستوى المستودع الكامل ← Sourcegraph Cody.** سياق مستودعه لا يُضاهى.',
-          '**8. دعم متعدد IDE (VS Code + JetBrains + Vim) ← Continue.dev.** أفضل دعم عبر بيئات IDE.',
-          '**9. أريد التجربة قبل الدفع ← Continue.dev (مجاني دائمًا) أو Windsurf (طبقة مجانية).** حاجز دخول صفري.',
+          '**8. دعم متعدد IDE (VS Code + JetBrains + Vim) ← Tabnine.** يملك أوسع تغطية لبيئات IDE بين الأدوات المقارَنة؛ وكان Continue.dev يغطي VS Code وJetBrains أيضًا لكنه لم يعد يُصان.',
+          '**9. أريد التجربة قبل الدفع ← Cline (مجاني) أو Devin Desktop سابقًا Windsurf (طبقة مجانية).** حاجز دخول صفري.',
           '**10. أريد أحدث بديل صاعد ← Windsurf (Codeium).** تابع هذه المساحة عن كثب — زخم قوي.',
         ],
       },
       quickStartSection: {
         id: 'quick-start',
         title: 'إعداد LLM المحلي: Continue.dev + Ollama (دليل من 10 خطوات)',
-        content: 'أسرع طريقة للحصول على إكمال كود بالذكاء الاصطناعي محليًا. يستخدم هذا الدليل Continue.dev (مجاني) + Ollama (مجاني).\n\n**منهجية وقت الإعداد (اختبارات يونيو 2026):**\n- **منصة الاختبار:** macOS 14.5 (M3 Max)، Sonnet 4.6 للاختبارات المرجعية، VS Code 1.88، Ollama 0.30.8، تثبيتات macOS جديدة دون برمجيات LLM سابقة\n- **حجم النموذج:** Qwen2.5-Coder 14B (نحو 9 GB تنزيل)\n- **الشبكة:** غيغابت سكني نموذجي (100 Mbps مستدام)\n- **العتاد:** جهاز الاختبار: M3 Max 16 نواة، 48 GB RAM (فوق المتوسط لكنه تمثيلي للجمهور المستهدف)\n- **الخطوات المُقاسة:** الخطوات 1–7 (تهيئة على مستوى OS)، الخطوة 8 (تهيئة Continue)، الخطوة 10 (زمن استجابة أول إكمال)\n- **نطاق الوقت:** 15–25 دقيقة للخطوات 1–9؛ 3–5 ثوانٍ إضافية للخطوة 10 (أول استدلال للنموذج)\n\n**قد يتفاوت وقتك:** Windows مع WSL2 يضيف 5–10 دقائق؛ RTX 3090 مع CUDA يضيف تحسين تنزيل النموذج؛ أجهزة اللابتوب الأقدم دون GPU قد تضيف 10 دقائق فأكثر. Linux (مع GPU مُفعَّل) عادةً أسرع بـ 2–3 دقائق من macOS.',
+        content: 'ملاحظة: Continue.dev للقراءة فقط ولم يعد يُصان، لذا تصف الخطوات أدناه إصداراته الأخيرة. وكبديل يُصان بنشاط، ثبّت Cline من VS Code Marketplace واختر مزوّد Ollama كما تصف [وثائق Cline](https://docs.cline.bot/provider-config/ollama).\n\nأسرع طريقة للحصول على إكمال كود بالذكاء الاصطناعي محليًا. يستخدم هذا الدليل Continue.dev (مجاني) + Ollama (مجاني).\n\n**منهجية وقت الإعداد (اختبارات يونيو 2026):**\n- **منصة الاختبار:** macOS 14.5 (M3 Max)، Sonnet 4.6 للاختبارات المرجعية، VS Code 1.88، Ollama 0.30.8، تثبيتات macOS جديدة دون برمجيات LLM سابقة\n- **حجم النموذج:** Qwen2.5-Coder 14B (نحو 9 GB تنزيل)\n- **الشبكة:** غيغابت سكني نموذجي (100 Mbps مستدام)\n- **العتاد:** جهاز الاختبار: M3 Max 16 نواة، 48 GB RAM (فوق المتوسط لكنه تمثيلي للجمهور المستهدف)\n- **الخطوات المُقاسة:** الخطوات 1–7 (تهيئة على مستوى OS)، الخطوة 8 (تهيئة Continue)، الخطوة 10 (زمن استجابة أول إكمال)\n- **نطاق الوقت:** 15–25 دقيقة للخطوات 1–9؛ 3–5 ثوانٍ إضافية للخطوة 10 (أول استدلال للنموذج)\n\n**قد يتفاوت وقتك:** Windows مع WSL2 يضيف 5–10 دقائق؛ RTX 3090 مع CUDA يضيف تحسين تنزيل النموذج؛ أجهزة اللابتوب الأقدم دون GPU قد تضيف 10 دقائق فأكثر. Linux (مع GPU مُفعَّل) عادةً أسرع بـ 2–3 دقائق من macOS.',
         items: [
           '**الخطوة 1: ثبّت Ollama.** اذهب إلى ollama.com، نزّل مثبّت Ollama لنظامك (Mac، Linux، Windows عبر WSL2). شغّل المثبّت.',
           '**الخطوة 2: تحقق من تشغيل Ollama.** افتح الطرفية وشغّل `ollama --version`. ينبغي أن ترى مُخرج الإصدار.',
@@ -1193,17 +1139,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'الأسئلة الشائعة',
         faqs: [
           { q: "هل لا يزال Tabnine منتجًا مستقلًا؟", a: "أعلنت Tricentis في 30 يوليو 2026 استحواذها على Tabnine ([إعلان Tricentis](https://www.tricentis.com/news/tricentis-acquires-tabnine)). يعيد tabnine.com التوجيه الآن إلى tricentis.com، لذلك تعذّرت إعادة التحقق من سعر 39 دولارًا في هذه المقارنة من صفحة أسعار رسمية لـ Tabnine. اعتبره رقمًا سابقًا واسأل Tricentis عن الشروط الحالية. لم تعد PromptQuorum فحص Tabnine منذ الاستحواذ." },
-          { q: "هل ما زال Windsurf يحمل هذا الاسم، وكم تكلفة Pro الآن؟", a: "يعيد windsurf.com التوجيه الآن إلى صفحة Devin Desktop على devin.ai. يذكر [إعلان أسعار Devin](https://devin.ai/blog/windsurf-pricing-plans) خطة Free بـ 0 دولار وPro بـ 20 دولارًا شهريًا وMax بـ 200 دولار شهريًا، لذا فإن رقم 15 دولارًا السابق لخطة Pro قديم. وتذكر صفحة المنتج Ollama وLM Studio لتشغيل النماذج المحلية." },
+          { q: "هل ما زال Windsurf يحمل هذا الاسم، وكم تكلفة Pro الآن؟", a: "يعيد windsurf.com التوجيه الآن إلى صفحة Devin Desktop على devin.ai. يذكر [إعلان أسعار Devin](https://devin.ai/blog/windsurf-pricing-plans) خطة Free بـ 0 دولار وPro بـ 20 دولارًا شهريًا وMax بـ 200 دولار شهريًا، لذا فإن رقم 20 دولارًا السابق لخطة Pro قديم. وتذكر صفحة المنتج Ollama وLM Studio لتشغيل النماذج المحلية." },
           { q: "ما وسوم Qwen coder المتاحة على Ollama لمساعد برمجة؟", a: "وفق [مكتبة Ollama](https://ollama.com/library/qwen3-coder)، يُنشر qwen3-coder بوسمَي 30b (19 GB وسياق 256K) و480b فقط، بلا وسم 7B أو 14B. أما Qwen2.5-Coder فمنشور من 0.5b إلى 32b. لم تختبر PromptQuorum النموذج qwen3-coder:30b في المساعدات المقارنة هنا." },
           { q: "هل يوجد بديل لـ Continue.dev يُصان بنشاط؟", a: "يذكر [مستودع Continue](https://github.com/continuedev/continue) أنه لم يعد يُصان بنشاط وأنه للقراءة فقط. أما [Cline](https://github.com/cline/cline) فبترخيص Apache-2.0، ونشر الإصدار v4.1.28 في 26 نوفمبر 2026، ويصف [توثيق Ollama](https://docs.cline.bot/provider-config/ollama) تشغيله مع نماذج محلية عبر Ollama أو LM Studio. لم تختبر PromptQuorum أداة Cline مع نماذج هذا الدليل." },
-          {
-            q: 'أي مساعد كود بالذكاء الاصطناعي يملك أفضل دعم لـ LLM المحلي؟',
-            a: 'Continue.dev. بُني بنماذج LLM المحلية (Ollama، LM Studio، llama.cpp) كأهداف رئيسية. الإعداد مباشر، كل الميزات تعمل محليًا، ولا تكلفة أو حساب مطلوب.',
-          },
-          {
-            q: 'هل Continue.dev مجاني فعلًا، أم هناك مفاجأة؟',
-            a: 'Continue.dev مجاني ومفتوح المصدر فعلًا (Apache 2.0). يموّل المؤسسون التطوير عبر خدمات مستضافة اختيارية وعقود مؤسسية. للمطورين الأفراد الذين يستخدمون نماذج LLM المحلية، لا مفاجأة.',
-          },
+          { q: 'أي مساعد كود بالذكاء الاصطناعي يملك أفضل دعم لـ LLM المحلي؟', a: 'Cline هو الخيار المجاني الذي يُصان بنشاط ويملك دعمًا موثَّقًا لـ Ollama وLM Studio ([وثائق Cline](https://docs.cline.bot/provider-config/ollama)). بُني Continue.dev حول LLM المحلية، لكنه للقراءة فقط ولم يعد يُصان، فلا يتلقى إصلاحات. ويصل Cursor إلى النماذج المحلية عبر نقطة مخصصة متوافقة مع OpenAI.' },
+          { q: 'هل لا يزال Continue.dev مجانيًا ويُصان؟', a: 'لا يزال مجانيًا ومفتوح المصدر (Apache 2.0) ويعمل مع Ollama، لكن [README المستودع](https://github.com/continuedev/continue) يذكر أنه لم يعد يُصان بنشاط وأنه للقراءة فقط. كان الإصدار الأخير v2.0.0 في 19 يونيو 2026. للإعدادات الجديدة اختر أداة تُصان بنشاط مثل Cline.' },
           {
             q: 'هل يمكنني استخدام Cursor مع Ollama أو LM Studio؟',
             a: 'نعم، عبر تهيئة واجهة OpenAI مخصصة. وجّه Cursor إلى عنوان Ollama لديك فتُوجَّه الإكمالات محليًا. يستغرق الإعداد 10–15 دقيقة. بعض ميزات Cursor (مثل Composer) قد تفضّل النماذج السحابية.',
@@ -1212,14 +1152,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'أي نموذج LLM محلي أفضل لإكمال الكود؟',
             a: 'Qwen2.5-Coder 14B ممتاز للبرمجة ويتسع في 12 GB من VRAM. للأنظمة الأصغر، استخدم Qwen2.5-Coder 7B. للأنظمة الأكبر بـ 24 GB فأكثر من VRAM، جرّب Deepseek Coder 33B أو Mistral Small.',
           },
-          {
-            q: 'هل يدعم GitHub Copilot نماذج LLM المحلية؟',
-            a: 'لا. GitHub Copilot سحابي فقط. يُرسَل كودك إلى خوادم Microsoft. لتدفقات العمل المحلية فقط، استخدم Continue.dev أو تهيئة Cursor المحلية أو Tabnine استضافة ذاتية.',
-          },
-          {
-            q: 'ما الفرق بين Cursor وContinue.dev؟',
-            a: 'Cursor فرع من VS Code بـ من 8 دولارات/شهر بنماذج سحابية وتجربة مستخدم استثنائية. وContinue.dev مجاني ومفتوح المصدر ومصمَّم لنماذج LLM المحلية. Cursor أفضل إن أردت هجينًا سحابة+محلي. وContinue.dev أفضل للمحلي فقط.',
-          },
+          { q: 'هل يدعم GitHub Copilot نماذج LLM المحلية؟', a: 'لا. GitHub Copilot سحابي فقط، وتُرسل شيفرتك إلى خوادم Microsoft. لسير العمل المحلي فقط استخدم Cline أو إعداد Cursor المحلي أو Tabnine المستضاف ذاتيًا.' },
+          { q: 'ما الفرق بين Cursor وCline؟', a: 'Cursor فرع من VS Code بخطط من 8 دولارات/شهر ونماذج سحابية قوية وإكمال تلقائي مضمّن. أما Cline فإضافة وكيل مجانية ومفتوحة المصدر (Apache 2.0) توجّهها إلى Ollama أو LM Studio. يناسب Cursor العمل الهجين سحابيًا ومحليًا، ويناسب Cline العمل المحلي أولًا دون اشتراك.' },
           {
             q: 'هل تستحق تكلفة Tabnine المؤسسية بالاستضافة الذاتية العناء؟',
             a: 'فقط إن كانت لديك متطلبات امتثال صارمة (صحة، مال، دفاع) وتستطيع تبرير تكلفة البنية التحتية. لمعظم الفرق، يقدّم Sourcegraph Cody (59 دولارات/مستخدم/شهر) قيمة أفضل.',
@@ -1238,7 +1172,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'كيف يُقارن Windsurf بـ Cursor؟',
-            a: 'يملك Windsurf (15 دولارًا/شهر أو مجاني) تدفق عمل Cascade (برمجة وكيلة) يفتقده Cursor. ويملك Cursor جودة إكمال تلقائي أفضل. كلاهما يدعم نماذج LLM المحلية. Windsurf أحدث؛ وCursor أنضج.',
+            a: 'يملك Windsurf (20 دولارًا/شهر أو مجاني) تدفق عمل Cascade (برمجة وكيلة) يفتقده Cursor. ويملك Cursor جودة إكمال تلقائي أفضل. كلاهما يدعم نماذج LLM المحلية. Windsurf أحدث؛ وCursor أنضج.',
           },
           {
             q: 'هل إكمال الكود بـ LLM المحلي سريع بما يكفي للإكمال التلقائي في الوقت الفعلي؟',
@@ -1252,18 +1186,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'ما أفضل نموذج برمجة للتشغيل محليًا في 2026؟',
             a: 'Qwen3-Coder 30B (نحو 19 GB على Ollama وسياق 256K) هو الوسم الحالي من Qwen3-Coder لبطاقة رسومات محطة عمل؛ وQwen2.5-Coder 14B هو الخيار الأخف. وDeepseek Coder 33B هو الأقوى (يتطلب 24 GB من VRAM). وMistral Small تنافسي. جميعها متاحة في Ollama.',
           },
-          {
-            q: 'هل يمكنني استخدام عدة مساعدي كود بالذكاء الاصطناعي في آن واحد؟',
-            a: 'نعم. يدعم VS Code تثبيت Continue.dev + Cursor في آن واحد. ويدعم JetBrains تثبيت Continue.dev + Cody + Tabnine في آن واحد. تعتمد أولوية الإكمال التلقائي على ترتيب الأدوات.',
-          },
-          {
-            q: 'هل تعمل أي أداة كود بالذكاء الاصطناعي دون اتصال بالكامل؟',
-            a: 'Continue.dev + Ollama المحلي يعمل دون اتصال بالكامل. Cursor + LLM المحلي يتطلب إعدادًا أوليًا ثم يعمل دون اتصال. أما البقية فتتطلب اتصالًا بالسحابة.',
-          },
-          {
-            q: 'كيف أنتقل من GitHub Copilot إلى بديل محلي؟',
-            a: 'ثبّت Continue.dev (مجاني) أو Cursor (من 8 دولارات/شهر). كلاهما بدعم LLM محلي. Continue.dev هو الانتقال الأسرع (دون تكلفة). وCursor بتجربة مستخدم أفضل لكنه يتطلب اشتراكًا.',
-          },
+          { q: 'هل يمكنني استخدام عدة مساعدي كود بالذكاء الاصطناعي في آن واحد؟', a: 'نعم. تتيح معظم المحررات تثبيت عدة إضافات، مثل Cline مع Tabnine في VS Code. استخدم مزوّد إكمال مضمّن واحدًا فقط في كل مرة لتجنب الاقتراحات المتعارضة.' },
+          { q: 'هل تعمل أي أداة كود بالذكاء الاصطناعي دون اتصال بالكامل؟', a: 'يعمل Cline مع نموذج Ollama محلي دون اتصال بعد تنزيل النموذج، وكذلك Continue.dev غير المُصان. أما Cursor مع LLM محلي فيحتاج إلى إعداد أولي. وتحتاج الأدوات التي تعتمد السحابة أولًا إلى اتصال.' },
+          { q: 'كيف أنتقل من GitHub Copilot إلى بديل محلي؟', a: 'ثبّت Cline (مجاني) أو Cursor (من 8 دولارات/شهر). كلاهما يدعم LLM المحلية. Cline لا يكلّف شيئًا لكنه يعمل وكيلًا؛ أما Cursor فيقدّم إكمالًا تلقائيًا مضمّنًا أفضل لكنه يتطلب اشتراكًا.' },
           { q: "هل يوجد نموذج Qwen أحدث من النماذج المقارَنة هنا؟", a: "نعم. وفق [المستودع الرسمي لـ Qwen4](https://github.com/QwenLM/Qwen4)، نشرت Qwen الأوزان المفتوحة لنموذج Qwen4-35B-A3B في 4 ديسمبر 2026. كُتبت مقارنة هذه الصفحة قبل ذلك الإصدار، ولم تختبر PromptQuorum النموذج Qwen4-35B-A3B." },
         ],
       },
@@ -1329,17 +1254,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-06-12',
     educationalLevel: 'Intermediate',
-    leadAnswerBlock: '**Atualização: o Continue.dev está descontinuado (a Cursor adquiriu a equipe; versão final de 19 de junho de 2026), o Sourcegraph Cody Free e Pro terminaram em 23 de julho de 2025 (o Cody agora é vendido como produto empresarial) e o plano Cursor Pro (US$ 20/mês) está fechado para novos clientes. Os planos da Cursor agora começam em US$ 8/mês (Plus, somente modelos Grok) e US$ 30/mês (Premium, inclui Claude e GPT). O Cline é a alternativa gratuita e open source que continua mantida. As recomendações abaixo são anteriores a essas mudanças.** **Escolha Continue.dev para uma solução gratuita, open source e com a melhor integração de Ollama e LM Studio. Escolha Cursor (US$ 20/mês) para o autocompletado mais refinado e fluxos de trabalho híbridos nuvem+local. Escolha Sourcegraph Cody (US$ 59/usuário/mês) para equipes que precisam de contexto de todo o repositório. Escolha Tabnine (US$ 39/mês) para treinamento orientado à privacidade. Escolha Windsurf (US$ 0-15/mês) para a alternativa em ascensão com fluxo de trabalho Cascade.** Tudo verificado em junho 2026.',
+    leadAnswerBlock: '**Atualização de status: o Continue.dev está descontinuado (a Cursor adquiriu a equipe; versão final de 19 de junho de 2026), o Sourcegraph Cody Free e Pro terminaram em 23 de julho de 2025 (o Cody agora é vendido como produto empresarial), a Tricentis adquiriu a Tabnine (anunciado em 30 de julho de 2026) e o Windsurf agora é o Devin Desktop, com Pro a US$ 20/mês. O plano Cursor Pro (US$ 20/mês) está fechado para novos clientes; os planos do Cursor agora começam em US$ 8/mês (Plus, somente modelos Grok) e US$ 30/mês (Premium, inclui Claude e GPT).** **Escolha o Cline (gratuito, Apache 2.0, mantido ativamente) para uma configuração gratuita com Ollama ou LM Studio. Escolha o Cursor (a partir de US$ 8/mês) para o autocompletar mais refinado e fluxos híbridos nuvem+local. Escolha o Sourcegraph Cody (US$ 59/usuário/mês, somente empresas) se sua equipe precisa de contexto de todo o repositório. Escolha o Tabnine (US$ 39/mês, preço anterior) para treinamento orientado à privacidade e confirme as condições atuais com a Tricentis. Escolha o Devin Desktop, antigo Windsurf (US$ 0–20/mês), como alternativa em ascensão. O Continue.dev ainda funciona com o Ollama, mas está somente leitura e não recebe correções.** Cada preço indica a página do fornecedor e a data de verificação na seção Verificação de fontes.',
     quickAnswerTop: {
       pt: {
         question: 'Qual assistente de código IA funciona melhor com LLMs locais?',
-        answer: 'Continue.dev é o vencedor claro para desenvolvedores que priorizam o local -- foi construído com Ollama e LM Studio como alvos principais. Cursor é melhor para fluxos de trabalho híbridos (nuvem + local ocasional). Cody e Tabnine oferecem suporte local, mas são cloud-first. Windsurf é a alternativa em ascensão com integração LLM local mais recente.',
+        answer: 'O Cline é a melhor escolha gratuita para quem prioriza o local: é open source (Apache 2.0), mantido ativamente e sua documentação cobre Ollama e LM Studio. O Cursor é o melhor para fluxos híbridos (nuvem + local ocasional). Cody e Tabnine oferecem suporte local, mas são cloud-first. O Continue.dev ainda funciona com o Ollama, mas está somente leitura e não é mais mantido. O Windsurf agora é o Devin Desktop.',
         bullets: [
-          'Continue.dev: Gratuito, open source, suporte nativo Ollama/LM Studio',
-          'Cursor: US$ 20/mês, UX refinada, LLM local via endpoint OpenAI personalizado',
+          'Cline: gratuito, Apache 2.0, mantido ativamente, Ollama/LM Studio documentados',
+          'Cursor: a partir de US$ 8/mês, UX refinada, LLM local via endpoint OpenAI personalizado',
           'Sourcegraph Cody: US$ 59/usuário/mês (somente enterprise), contexto de repositório, recursos de equipe',
           'Tabnine: US$ 39/usuário/mês, treinamento orientado à privacidade, opção self-hosted',
-          'Windsurf: Nível gratuito + US$ 20/mês Pro, fluxo de trabalho Cascade, suporte local mais recente',
+          'Devin Desktop (antigo Windsurf): nível gratuito + US$ 20/mês Pro, modelos locais via Ollama/LM Studio',
         ],
       },
     },
@@ -1348,7 +1273,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'key-takeaways',
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: 'Os melhores assistentes de código IA para LLMs locais em maio de 2026: Continue.dev (gratuito, melhor integração Ollama/LM Studio), Cursor (a partir de US$8/mês, melhor autocompletar), Sourcegraph Cody (US$59/usuário/mês, melhor para equipes) e Windsurf (US$0–15/mês).' },
+          { type: 'one-sentence', text: 'O melhor assistente de código IA para LLMs locais: Cline (gratuito, mantido ativamente), Cursor (a partir de US$ 8/mês, melhor autocompletar), Sourcegraph Cody (US$ 59/usuário/mês, melhor para equipes) e Devin Desktop, antigo Windsurf (US$ 0–20/mês). O Continue.dev agora está somente leitura.' },
           { type: 'plain-terms', text: 'Essas extensões de IDE conectam seu editor de código a um modelo de IA local no seu próprio computador. Fornecem autocompletar, geração de código e chat — completamente offline e privado, sem enviar seu código para nenhum serviço na nuvem.' },
         ],
         items: [],
@@ -1356,7 +1281,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       updateNotice: {
         id: 'update-notice',
         title: '🔄 Atualização',
-        content: 'Atualização: o Continue.dev está descontinuado (a Cursor adquiriu a equipe; versão final de 19 de junho de 2026), o Sourcegraph Cody Free e Pro terminaram em 23 de julho de 2025 (o Cody agora é vendido como produto empresarial) e o plano Cursor Pro (US$ 20/mês) está fechado para novos clientes. Os planos da Cursor agora começam em US$ 8/mês (Plus, somente modelos Grok) e US$ 30/mês (Premium, inclui Claude e GPT). O Cline é a alternativa gratuita e open source que continua mantida. As recomendações abaixo são anteriores a essas mudanças.',
+        content: 'Atualização de status: o Continue.dev está descontinuado (a Cursor adquiriu a equipe; versão final de 19 de junho de 2026), o Sourcegraph Cody Free e Pro terminaram em 23 de julho de 2025 (o Cody agora é vendido como produto empresarial), a Tricentis adquiriu a Tabnine (anunciado em 30 de julho de 2026) e o Windsurf agora é o Devin Desktop, com Pro a US$ 20/mês. O plano Cursor Pro (US$ 20/mês) está fechado para novos clientes; os planos do Cursor agora começam em US$ 8/mês (Plus, somente modelos Grok) e US$ 30/mês (Premium, inclui Claude e GPT). O Cline é a alternativa gratuita e open source que continua mantida, e as escolhas abaixo seguem essa ordem.',
         callouts: [
           { type: '📋 Dados verificados', text: 'O Continue.dev está descontinuado: a Cursor adquiriu a equipe em junho de 2026, a versão final foi a v2.0.0 de 19 de junho de 2026 e o repositório está somente leitura. Ele ainda funciona com o Ollama, mas não recebe correções nem atualizações de segurança. O Cline (Apache 2.0, mantido ativamente) é a alternativa gratuita mais próxima.' },
         ],
@@ -1366,13 +1291,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '🏆 Nossas escolhas',
         content: 'Cinco vencedores para cinco prioridades distintas.',
         callouts: [
-          {
-            type: '🥇 MELHOR NO GERAL: Continue.dev',
-            text: 'Por que: Gratuito, open source, integração de primeira classe com Ollama e LM Studio. Suporte para VS Code e JetBrains. Sem pegadinha -- verdadeiramente o melhor para LLMs locais.',
-          },
+          { type: '🥇 MELHOR OPÇÃO MANTIDA: Cline', text: 'Por quê: gratuito, Apache 2.0, lançamentos ativos (v4.1.28 em 2026-11-26). Sua documentação cobre Ollama e LM Studio. Disponível como extensão do VS Code, CLI e aplicativo de desktop. Funciona como agente que edita arquivos e executa comandos com a sua aprovação, não como ferramenta de autocompletar inline. A PromptQuorum não testou o Cline com os modelos deste guia.' },
           {
             type: '💎 MELHOR UX / CONFIGURAÇÃO MAIS RÁPIDA: Cursor',
-            text: 'Por que: US$ 20/mês dá a experiência de codificação IA mais refinada. Suporte LLM local via configuração de endpoint OpenAI personalizado. A qualidade do autocompletado é excepcional.',
+            text: 'Por que: a partir de US$ 8/mês dá a experiência de codificação IA mais refinada. Suporte LLM local via configuração de endpoint OpenAI personalizado. A qualidade do autocompletado é excepcional.',
           },
           {
             type: '👥 MELHOR PARA EQUIPES: Sourcegraph Cody',
@@ -1382,10 +1304,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             type: '🔒 MELHOR PARA PRIVACIDADE / LGPD: Tabnine',
             text: 'Por que: US$ 39/usuário/mês ou opção self-hosted (empresas). Treinado apenas com código sob licenças permissivas. Certificado SOC 2 Type 2. Melhor opção quando conformidade com LGPD não é negociável.',
           },
-          {
-            type: '🚀 ESTRELA EM ASCENSÃO: Windsurf (Codeium)',
-            text: 'Por que: Nível gratuito disponível, US$ 20/mês para pro. Fluxo de trabalho Cascade para codificação agêntica. Suporte LLM local adicionado no final de 2025.',
-          },
+          { type: '🚀 ESTRELA EM ASCENSÃO: Devin Desktop (antigo Windsurf)', text: 'Por quê: existe um nível gratuito e o Pro custa US$ 20/mês. O Windsurf agora redireciona para o Devin Desktop em devin.ai, cuja página de produto cita Ollama e LM Studio para modelos locais. Produto mais novo, então espere mudanças.' },
         ],
       },
       whyLocalLlmMatters: {
@@ -1407,8 +1326,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         tableFormat: true,
         columns: ['Ferramenta', 'Preço', 'Suporte LLM local', 'IDEs', 'Melhor para'],
         rows: [
-          { 'Ferramenta': '[Continue.dev](https://continue.dev)', 'Preço': 'Gratuito (open source)', 'Suporte LLM local': '⭐⭐⭐⭐⭐ Nativo', 'IDEs': 'VS Code, JetBrains', 'Melhor para': 'Local-first, sem custo' },
-          { 'Ferramenta': '[Cursor](https://cursor.com)', 'Preço': 'US$ 20/mês', 'Suporte LLM local': '⭐⭐⭐⭐ Via endpoint', 'IDEs': 'Cursor (fork VS Code)', 'Melhor para': 'UX refinada, híbrido' },
+          { 'Ferramenta': '[Cline](https://cline.bot)', 'Preço': 'Gratuito (open source)', 'Suporte LLM local': '⭐⭐⭐⭐ Ollama, LM Studio (documentado)', 'IDEs': 'VS Code, CLI, app desktop', 'Melhor para': 'Agente gratuito, mantido e local-first' },
+          { 'Ferramenta': '[Continue.dev](https://continue.dev)', 'Preço': 'Gratuito (open source)', 'Suporte LLM local': '⭐⭐⭐⭐⭐ Nativo', 'IDEs': 'VS Code, JetBrains', 'Melhor para': 'Somente instalações existentes (somente leitura, sem manutenção)' },
+          { 'Ferramenta': '[Cursor](https://cursor.com)', 'Preço': 'a partir de US$ 8/mês', 'Suporte LLM local': '⭐⭐⭐⭐ Via endpoint', 'IDEs': 'Cursor (fork VS Code)', 'Melhor para': 'UX refinada, híbrido' },
           { 'Ferramenta': '[Sourcegraph Cody](https://sourcegraph.com/cody)', 'Preço': 'US$ 59/usuário/mês', 'Suporte LLM local': '⭐⭐⭐ Via Ollama', 'IDEs': 'VS Code, JetBrains, Neovim', 'Melhor para': 'Equipes, contexto de repositório' },
           { 'Ferramenta': '[Tabnine](https://www.tabnine.com)', 'Preço': 'US$ 39/mês', 'Suporte LLM local': '⭐⭐⭐⭐ Self-hosted', 'IDEs': 'Todos os principais', 'Melhor para': 'Privacidade, LGPD, enterprise' },
           { 'Ferramenta': '[Windsurf](https://windsurf.com)', 'Preço': 'Gratuito / US$ 20/mês', 'Suporte LLM local': '⭐⭐⭐ Recente', 'IDEs': 'Windsurf (fork VS Code)', 'Melhor para': 'Codificação agêntica, iniciantes' },
@@ -1417,28 +1337,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       verifiedSources: {
         id: 'verified-sources',
         title: 'Verificação de fontes',
-        content: '**Preços verificados nas fontes oficiais:** Cursor (US$ 20/mês Pro) — cursor.com/pricing; Continue.dev (gratuito) — continue.dev, open source Apache 2.0 confirmado, sem tier premium; Sourcegraph Cody (US$ 59/usuário/mês) — sourcegraph.com/cody/pricing; Tabnine (US$ 39/mês Pro) — tabnine.com/pricing; Windsurf (gratuito/US$ 20/mês) — codeium.com/windsurf/pricing; GitHub Copilot (US$ 10/mês) — github.com/features/copilot/pricing. Todos verificados em 2026-10-17.\n\n**Ambiente de teste de integração LLM local:** Ollama 0.30.8 (última versão estável em junho de 2026), Qwen2.5-Coder 14B (modelo de código de porte médio representativo), Deepseek Coder 33B (alternativa maior), M3 Max MacBook Pro + RTX 4090 + RTX 3090 Ti (hardware representativo).\n\n**Próxima atualização:** julho de 2026. Reverificação mensal em vigor.',
+        content: '**Preços verificados nas fontes oficiais:** Cursor (a partir de US$ 8/mês) — cursor.com/pricing; Continue.dev (gratuito) — continue.dev, open source Apache 2.0 confirmado, sem tier premium; Sourcegraph Cody (US$ 59/usuário/mês) — sourcegraph.com/cody/pricing; Tabnine (US$ 39/mês Pro) — tabnine.com/pricing; Windsurf / Devin Desktop (gratuito/US$ 20/mês) — devin.ai/blog/windsurf-pricing-plans; Cline (gratuito, Apache 2.0) — github.com/cline/cline; GitHub Copilot (US$ 10/mês) — github.com/features/copilot/pricing. Verificados em 2026-10-17, exceto Windsurf/Devin Desktop e Cline (2026-12-12) e Tabnine (o site agora redireciona para tricentis.com; preço não reverificado).\n\n**Ambiente de teste de integração LLM local:** Ollama 0.30.8 (última versão estável em junho de 2026), Qwen2.5-Coder 14B (modelo de código de porte médio representativo), Deepseek Coder 33B (alternativa maior), M3 Max MacBook Pro + RTX 4090 + RTX 3090 Ti (hardware representativo).\n\n**Próxima atualização:** 2027-06-12.',
       },
       continueSection: {
         id: 'continue-dev',
-        title: 'Continue.dev: melhor para desenvolvedores de LLM local',
-        content: '**O Continue.dev está descontinuado: a Cursor adquiriu a equipe em junho de 2026, a versão final foi a v2.0.0 de 19 de junho de 2026 e o repositório está somente leitura. Ele ainda funciona com o Ollama, mas não recebe correções nem atualizações de segurança. O Cline (Apache 2.0, mantido ativamente) é a alternativa gratuita mais próxima.**\n\nContinue.dev é um assistente de código IA open source construído com o LLM local como cidadão de primeira classe. Funciona com VS Code, IDEs JetBrains e Vim. O valor central: Continue.dev trata Ollama, LM Studio e llama.cpp como alvos de integração nativos, não como soluções alternativas. A configuração é direta -- aponte para seu endpoint local e funciona.\n\nContinue.dev não tem custo de assinatura. A equipe fundadora é ativa e responsiva. A comunidade está crescendo. Para desenvolvedores que possuem seu próprio hardware e valorizam privacidade (incluindo conformidade com a LGPD), Continue.dev é a escolha óbvia.\n\n**Pontos fortes:** gratuito e open source (Apache 2.0); integração nativa com Ollama, LM Studio, llama.cpp e vLLM; funciona totalmente offline; suporte igual para VS Code, JetBrains e Vim; desenvolvimento ativo; todos os recursos de chat e completude funcionam localmente; sem necessidade de conta para uso local.\n\n**Pontos fracos:** recursos de equipe limitados; comunidade menor que a do Cursor; configuração exige edição manual de JSON para setups avançados; experiência de IDE um pouco menos refinada que o Cursor; contexto de repositório limitado comparado ao Cody.\n\n**Melhor para:** desenvolvedores que possuem hardware próprio e priorizam privacidade/LGPD; equipes confortáveis com ferramentas open source; organizações com requisitos air-gapped.\n\n**Evite se:** você quer a experiência de IDE mais refinada ou recursos fortes de colaboração em equipe; você não está confortável com arquivos de configuração JSON.',
-        items: [
-          'Gratuito e open source (licença Apache 2.0)',
-          'Suporte nativo para Ollama, LM Studio, llama.cpp, vLLM',
-          'Funciona offline -- o código nunca sai da sua máquina',
-          'Suporte igual para VS Code, JetBrains e Vim',
-          'Desenvolvimento e comunidade ativos',
-          'Recursos completos de chat e completude de código localmente',
-          'Nenhuma conta necessária para uso local',
-        ],
+        title: 'Continue.dev: opção legada para instalações existentes',
+        content: '**O Continue.dev está descontinuado: a Cursor adquiriu a equipe em junho de 2026, a versão final foi a v2.0.0 de 19 de junho de 2026 e o repositório está somente leitura. Ele ainda funciona com o Ollama, mas não recebe correções nem atualizações de segurança. O Cline (Apache 2.0, mantido ativamente) é a alternativa gratuita mais próxima.**\n\nO Continue.dev é um assistente de código IA open source que tratava LLMs locais como alvo principal. Se você já o usa, ele continua funcionando com o seu endpoint Ollama ou LM Studio, mas nada será corrigido ou atualizado. Projetos novos devem começar com uma ferramenta mantida ativamente.\n\n### Especificações\n- **Preço:** gratuito\n- **Licença:** Apache 2.0\n- **Suporte a IDE:** VS Code, JetBrains, linha de comando\n- **Integração com LLM local:** Ollama, LM Studio, llama.cpp, vLLM, qualquer endpoint compatível com OpenAI\n- **Manutenção:** nenhuma; o [README do repositório](https://github.com/continuedev/continue) informa que ele não é mais mantido ativamente e está somente leitura\n\n### Pontos fortes\n- Custo zero, sem tier premium\n- Funciona offline com modelos locais\n- Chat, edições e completudes rodam localmente\n\n### Pontos fracos\n- Sem correções, atualizações de segurança ou suporte a novos modelos\n- Configuração por arquivo JSON das últimas versões\n- Recursos de equipe limitados\n\n### Melhor para\nInstalações existentes que você ainda não pode migrar e ambientes isolados já validados.\n\n### Evite se\nVocê está começando um projeto novo, precisa de atualizações de segurança ou quer recursos lançados depois da versão final.',
+        items: ['Gratuito e open source (licença Apache 2.0)', 'Suporte nativo a Ollama, LM Studio, llama.cpp, vLLM', 'Funciona offline com modelos locais', 'O repositório está somente leitura e não é mantido ativamente', 'Sem correções nem atualizações de segurança após a v2.0.0', 'Alternativa gratuita mantida mais próxima: Cline'],
       },
+      clineSection: { id: 'cline', title: 'Cline: a melhor opção gratuita com manutenção ativa', content: 'O Cline é um agente de programação open source para VS Code, o terminal e um aplicativo de desktop. Segundo o [README](https://github.com/cline/cline), ele pode criar arquivos, executar comandos e usar ferramentas com aprovação humana. A [documentação do Ollama](https://docs.cline.bot/provider-config/ollama) descreve como usar o Cline com modelos locais via Ollama ou LM Studio e recomenda manter as tarefas focadas, porque um contexto menor é mais rápido em modelos locais.\n\n### Especificações\n- **Preço:** gratuito e open source\n- **Licença:** Apache 2.0\n- **Última versão verificada:** v4.1.28, publicada em 2026-11-26\n- **Interfaces:** extensão do VS Code, CLI, aplicativo de desktop (macOS e Windows)\n- **Integração com LLM local:** Ollama e LM Studio, conforme a documentação do Cline\n\n### Pontos fortes\n- Projeto open source mantido ativamente\n- Configuração de modelos locais documentada\n- Aprovação humana para edição de arquivos e comandos\n\n### Pontos fracos\n- Fluxo de agente em vez de autocompletar inline com Tab\n- Modelos locais precisam de contexto suficiente para tarefas de agente\n- A PromptQuorum não testou o Cline com os modelos deste guia\n\n### Melhor para\nDesenvolvedores que querem um assistente gratuito e mantido que funcione com um modelo local.\n\n### Evite se\nVocê quer principalmente autocompletar inline rápido (Cursor e Tabnine foram feitos para isso).', items: ['Gratuito, Apache 2.0', 'Mantido ativamente (v4.1.28 publicada em 2026-11-26)', 'Extensão do VS Code, CLI e aplicativo de desktop', 'Ollama e LM Studio documentados', 'Agente com aprovação humana, não autocompletar inline'] },
       cursorSection: {
         id: 'cursor',
         title: 'Cursor: melhor autocompletar e UX',
-        content: 'Cursor é um fork do VS Code com IA de codificação integrada. Por US$ 20/mês no tier Pro, oferece a experiência de autocompletar mais refinada. Os modelos em nuvem do Cursor são excepcionais, e o IDE é rápido e responsivo. A configuração é intuitiva -- menos atrito do que os concorrentes.\n\nPara suporte a LLM local, o Cursor usa uma configuração de "Custom OpenAI API". Você aponta o Cursor para seu endpoint Ollama configurado como uma API compatível com OpenAI, e as sugestões são roteadas para seu modelo local. Isso funciona, mas não é tão fluido quanto o Continue.dev. Alguns recursos do Cursor (como o Composer, o modo agêntico) funcionam melhor com modelos em nuvem.\n\n**Pontos fortes:** qualidade e precisão excepcionais de autocompletar; desempenho de IDE mais rápido (fork do VS Code altamente otimizado); UI intuitiva com configuração mínima para uso em nuvem; modo Composer para codificação agêntica em múltiplas etapas; Modo de Privacidade (reduz o compartilhamento de dados).\n\n**Pontos fracos:** assinatura de US$ 20/mês necessária para uso produtivo; configuração de LLM local exige endpoint OpenAI manual; Composer e alguns recursos avançados preferem modelos em nuvem; código fechado -- transparência limitada sobre tratamento de dados; sem licenciamento de equipe (tier Pro é por pessoa).\n\n**Melhor para:** desenvolvedores profissionais dispostos a pagar por autocompletar premium; desenvolvedores que querem um IDE rápido e refinado.\n\n**Evite se:** você quer software gratuito; você precisa de fluxos de trabalho apenas locais; você exige recursos de administração e colaboração em equipe.',
+        content: 'Cursor é um fork do VS Code com IA de codificação integrada. Com planos a partir de US$ 8/mês, oferece a experiência de autocompletar mais refinada. Os modelos em nuvem do Cursor são excepcionais, e o IDE é rápido e responsivo. A configuração é intuitiva -- menos atrito do que os concorrentes.\n\nPara suporte a LLM local, o Cursor usa uma configuração de "Custom OpenAI API". Você aponta o Cursor para seu endpoint Ollama configurado como uma API compatível com OpenAI, e as sugestões são roteadas para seu modelo local. Isso funciona, mas não é tão fluido quanto o Continue.dev. Alguns recursos do Cursor (como o Composer, o modo agêntico) funcionam melhor com modelos em nuvem.\n\n**Pontos fortes:** qualidade e precisão excepcionais de autocompletar; desempenho de IDE mais rápido (fork do VS Code altamente otimizado); UI intuitiva com configuração mínima para uso em nuvem; modo Composer para codificação agêntica em múltiplas etapas; Modo de Privacidade (reduz o compartilhamento de dados).\n\n**Pontos fracos:** assinatura a partir de US$ 8/mês necessária para uso produtivo; configuração de LLM local exige endpoint OpenAI manual; Composer e alguns recursos avançados preferem modelos em nuvem; código fechado -- transparência limitada sobre tratamento de dados; sem licenciamento de equipe (tier Pro é por pessoa).\n\n**Melhor para:** desenvolvedores profissionais dispostos a pagar por autocompletar premium; desenvolvedores que querem um IDE rápido e refinado.\n\n**Evite se:** você quer software gratuito; você precisa de fluxos de trabalho apenas locais; você exige recursos de administração e colaboração em equipe.',
         items: [
-          'Tier Pro por US$ 20/mês (tier gratuito limitado)',
+          'A partir de US$ 8/mês (tier gratuito limitado)',
           'Melhor qualidade de autocompletar entre todas as ferramentas',
           'IDE rápido e responsivo (fork do VS Code)',
           'LLM local via endpoint OpenAI personalizado (exige configuração)',
@@ -1450,7 +1363,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       codySection: {
         id: 'cody',
         title: 'Sourcegraph Cody: melhor para equipes',
-        content: '**A Sourcegraph encerrou o Cody Free e o Cody Pro em 23 de julho de 2025; o Cody agora é vendido apenas como produto empresarial, então os preços para desenvolvedores individuais citados nesta seção não se aplicam mais.**\n\nSourcegraph Cody é uma extensão para VS Code e JetBrains (US$ 59/usuário/mês) focada em colaboração em equipe. Cody usa contexto de todo o repositório para entender seu projeto, o que é poderoso para grandes refatorações e mudanças em múltiplos arquivos. Para equipes, o Cody inclui controles de administração, logs de auditoria e recursos de conformidade.\n\nO suporte a LLM local está disponível via configuração do Ollama. Você configura um endpoint Ollama nas configurações do Cody, e o chat + completude são roteados para seu modelo local. Funciona, mas o Cody é fundamentalmente cloud-first -- a experiência do produto assume modelos em nuvem.\n\n**Pontos fortes:** contexto de todo o repositório para refatorações inteligentes; recursos de administração e conformidade para equipes; acessível para equipes (US$ 59/usuário vs US$ 20/indivíduo do Cursor); suporta múltiplos IDEs; logs de auditoria para equipes sensíveis à conformidade.\n\n**Pontos fracos:** design cloud-first (LLM local é secundário); completudes inline usam a nuvem por padrão; conjunto de recursos menor que o do Cursor; experiência de LLM local menos refinada que o Continue.dev.\n\n**Melhor para:** equipes de 3+ desenvolvedores que precisam de contexto de repositório; organizações que exigem logs de auditoria e conformidade.\n\n**Evite se:** você precisa do melhor autocompletar (o Cursor vence); você quer um setup apenas local; você é um desenvolvedor solo (Continue.dev ou Cursor são melhores).',
+        content: '**A Sourcegraph encerrou o Cody Free e o Cody Pro em 23 de julho de 2025; o Cody agora é vendido apenas como produto empresarial, então os preços para desenvolvedores individuais citados nesta seção não se aplicam mais.**\n\nSourcegraph Cody é uma extensão para VS Code e JetBrains (US$ 59/usuário/mês) focada em colaboração em equipe. Cody usa contexto de todo o repositório para entender seu projeto, o que é poderoso para grandes refatorações e mudanças em múltiplos arquivos. Para equipes, o Cody inclui controles de administração, logs de auditoria e recursos de conformidade.\n\nO suporte a LLM local está disponível via configuração do Ollama. Você configura um endpoint Ollama nas configurações do Cody, e o chat + completude são roteados para seu modelo local. Funciona, mas o Cody é fundamentalmente cloud-first -- a experiência do produto assume modelos em nuvem.\n\n**Pontos fortes:** contexto de todo o repositório para refatorações inteligentes; recursos de administração e conformidade para equipes; acessível para equipes (US$ 59/usuário vs a partir de US$ 8/indivíduo do Cursor); suporta múltiplos IDEs; logs de auditoria para equipes sensíveis à conformidade.\n\n**Pontos fracos:** design cloud-first (LLM local é secundário); completudes inline usam a nuvem por padrão; conjunto de recursos menor que o do Cursor; experiência de LLM local menos refinada que a de uma ferramenta local-first como o Cline.\n\n**Melhor para:** equipes de 3+ desenvolvedores que precisam de contexto de repositório; organizações que exigem logs de auditoria e conformidade.\n\n**Evite se:** você precisa do melhor autocompletar (o Cursor vence); você quer um setup apenas local; você é um desenvolvedor solo (Cline ou Cursor são melhores).',
         items: [
           'US$ 59/usuário/mês (somente empresas)',
           'Contexto de todo o repositório para refatorações inteligentes',
@@ -1508,17 +1421,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         image: '/images/ai-coding-assistant-decision-tree-en.svg',
         content: 'Use esta matriz para encontrar o melhor ajuste.',
         items: [
-          '**1. Gratuito, totalmente local, privacidade em primeiro lugar → Continue.dev + Ollama.** Custo zero, open source, sem atrito de configuração. Vencedor claro para desenvolvedores preocupados com privacidade e LGPD.',
-          '**2. Melhor UX de autocompletar, disposto a pagar → Cursor (US$ 20/mês).** Qualidade excepcional, IDE rápido, LLM local como fallback.',
+          '**1. Gratuito, totalmente local, privacidade em primeiro lugar → Cline + Ollama.** Sem custo de licença, open source, mantido ativamente. Funciona como agente e não como autocompletar inline; combine com um modelo que caiba no seu hardware.',
+          '**2. Melhor UX de autocompletar, disposto a pagar → Cursor (a partir de US$ 8/mês).** Qualidade excepcional, IDE rápido, LLM local como fallback.',
           '**3. Equipe de 5+ desenvolvedores → Sourcegraph Cody (US$ 59/usuário/mês).** Contexto de repositório, administração de equipe, conformidade.',
           '**4. Conformidade estrita de privacidade (saúde, finanças, defesa, LGPD) → Tabnine self-hosted (preço enterprise).** Única opção para requisitos verdadeiramente air-gapped.',
-          '**5. Alternativa ao GitHub Copilot → Continue.dev (gratuito) ou Cursor (US$ 20/mês).** Ambos são substitutos sólidos com suporte a LLM local.',
+          '**5. Alternativa ao GitHub Copilot → Cline (gratuito) ou Cursor (a partir de US$ 8/mês).** Ambos são mantidos e suportam LLMs locais; só o Cursor oferece autocompletar inline refinado.',
         ],
       },
       quickStartSection: {
         id: 'quick-start',
         title: 'Configuração de LLM local: Continue.dev + Ollama (guia de 10 passos)',
-        content: 'A forma mais rápida de obter completude de código por IA localmente. Este guia usa Continue.dev (gratuito) + Ollama (gratuito).\n\n**Tempo de configuração:** 15–25 minutos para os passos 1–9, mais 3–5 segundos para a primeira sugestão no passo 10. Testado em macOS 14.5 (M3 Max), VS Code 1.88, Ollama 0.30.8.',
+        content: 'Observação: o Continue.dev está somente leitura e não é mais mantido, então os passos abaixo descrevem suas últimas versões. Como alternativa mantida ativamente, instale o Cline pelo VS Code Marketplace e escolha o provedor Ollama, como descreve a [documentação do Cline](https://docs.cline.bot/provider-config/ollama).\n\nA forma mais rápida de obter completude de código por IA localmente. Este guia usa Continue.dev (gratuito) + Ollama (gratuito).\n\n**Tempo de configuração:** 15–25 minutos para os passos 1–9, mais 3–5 segundos para a primeira sugestão no passo 10. Testado em macOS 14.5 (M3 Max), VS Code 1.88, Ollama 0.30.8.',
         items: [
           '**Passo 1: Instale o Ollama.** Acesse ollama.com, baixe o instalador para seu sistema operacional e execute-o.',
           '**Passo 2: Verifique se o Ollama está rodando.** Abra o terminal e execute `ollama --version`.',
@@ -1560,11 +1473,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: "O Windsurf ainda se chama Windsurf e quanto custa o Pro hoje?", a: "O windsurf.com agora redireciona para a página do Devin Desktop em devin.ai. O [anúncio de preços da Devin](https://devin.ai/blog/windsurf-pricing-plans) lista Free por US$ 0, Pro por US$ 20 por mês e Max por US$ 200 por mês; portanto, o valor anterior de US$ 15 para o Pro está desatualizado. A página do produto cita Ollama e LM Studio para executar modelos locais." },
           { q: "Quais tags de Qwen coder existem no Ollama para um assistente de código?", a: "Segundo a [biblioteca do Ollama](https://ollama.com/library/qwen3-coder), o qwen3-coder é publicado apenas como 30b (19 GB, contexto de 256K) e 480b, sem tag de 7B ou 14B. O Qwen2.5-Coder é publicado de 0.5b a 32b. A PromptQuorum não testou o qwen3-coder:30b nos assistentes comparados aqui." },
           { q: "Existe uma alternativa ao Continue.dev com manutenção ativa?", a: "O [repositório do Continue](https://github.com/continuedev/continue) informa que não é mais mantido ativamente e é somente leitura. O [Cline](https://github.com/cline/cline) usa a licença Apache-2.0, publicou a v4.1.28 em 26 de novembro de 2026, e sua [documentação do Ollama](https://docs.cline.bot/provider-config/ollama) descreve o uso com modelos locais via Ollama ou LM Studio. A PromptQuorum não testou o Cline com os modelos deste guia." },
-          { q: 'Qual assistente de código IA funciona melhor com LLMs locais?', a: 'Continue.dev é o vencedor claro para desenvolvedores que priorizam o local -- foi construído com Ollama e LM Studio como alvos principais. Cursor é melhor para fluxos de trabalho híbridos (nuvem + local ocasional).' },
+          { q: 'Qual assistente de código IA funciona melhor com LLMs locais?', a: 'O Cline é a opção gratuita mantida ativamente, com suporte documentado a Ollama e LM Studio ([documentação do Cline](https://docs.cline.bot/provider-config/ollama)). O Continue.dev foi construído em torno de LLMs locais, mas está somente leitura e não é mais mantido, então não recebe correções. O Cursor chega a modelos locais por um endpoint personalizado compatível com OpenAI.' },
           { q: 'O Continue.dev funciona com Ollama em português?', a: 'Sim. O Continue.dev funciona com qualquer modelo Ollama, incluindo modelos com suporte em português como Qwen3 8B e Llama 3.1 8B. A interface do IDE permanece em inglês, mas as sugestões de código podem ser geradas em português.' },
           { q: 'Qual assistente de código é melhor para conformidade com a LGPD?', a: 'Tabnine com opção self-hosted é a melhor escolha para conformidade com a LGPD. Continue.dev com LLMs locais também garante que nenhum código saia da organização. Evite ferramentas cloud-only para código que contém dados pessoais.' },
           { q: 'O Cursor suporta LLMs locais?', a: 'Sim, via configuração de endpoint OpenAI personalizado. Configure o Ollama como backend e aponte o Cursor para localhost:11434. Não é tão simples quanto o Continue.dev, mas funciona bem.' },
-          { q: 'Continue.dev vs Cursor: qual é melhor para uma startup brasileira?', a: 'Continue.dev para equipes conscientes de privacidade e LGPD -- gratuito, local-first, sem dados enviados a terceiros. Cursor para equipes que priorizam velocidade de desenvolvimento e UX refinada e aceitam dados na nuvem.' },
+          { q: 'Cline vs Cursor: qual é melhor para uma startup brasileira?', a: 'O Cline é gratuito e open source (Apache 2.0), sem custo de licença por desenvolvedor, e roda com um modelo local via Ollama. O Cursor, a partir de US$ 8/mês, oferece autocompletar inline refinado e modelos em nuvem. Para dados sensíveis sob a LGPD, a execução local reduz o envio de código a terceiros.' },
           { q: "Existe um modelo Qwen mais novo do que os comparados aqui?", a: "Sim. Segundo o [repositório oficial do Qwen4](https://github.com/QwenLM/Qwen4), a Qwen publicou os pesos abertos do Qwen4-35B-A3B em 4 de dezembro de 2026. A comparação desta página foi escrita antes desse lançamento, e a PromptQuorum não testou o Qwen4-35B-A3B." },
         ],
       },
@@ -1604,61 +1517,61 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-06-12',
     educationalLevel: 'Intermediate',
-    leadAnswerBlock: '**Status-Update: Continue.dev ist eingestellt (Cursor hat das Team übernommen; finales Release 19. Juni 2026), Sourcegraph Cody Free und Pro endeten am 23. Juli 2025 (Cody wird jetzt als Enterprise-Produkt verkauft), und der Cursor-Pro-Plan (20 $/Monat) ist für Neukunden geschlossen. Cursor-Pläne beginnen jetzt bei 8 $/Monat (Plus, nur Grok-Modelle) und 30 $/Monat (Premium, zusätzlich Claude und GPT). Cline ist die gepflegte, kostenlose Open-Source-Alternative. Die folgenden Empfehlungen stammen aus der Zeit vor diesen Änderungen.** **Wählen Sie Continue.dev für kostenlos, Open-Source und beste Ollama/LM Studio Integration. Wählen Sie Cursor (ab 8 $/Monat) für die polierte Autocomplete und Hybrid-Workflows. Wählen Sie Sourcegraph Cody ($59/Benutzer/Monat, ca. 8–59 €) für Teams mit Codebase-Kontext. Wählen Sie Tabnine ($39/Monat, ca. 36–39 €) für Datenschutz-First. Wählen Sie Windsurf (Kostenlos–$20/Monat, ca. 14–20 €) für die aufstrebende Alternative mit Cascade-Workflow.** Alle Juni 2026 verifiziert. Monatlich aktualisiert.',
+    leadAnswerBlock: '**Status-Update: Continue.dev ist eingestellt (Cursor hat das Team übernommen; finales Release 19. Juni 2026), Sourcegraph Cody Free und Pro endeten am 23. Juli 2025 (Cody wird jetzt als Enterprise-Produkt verkauft), Tricentis hat Tabnine übernommen (angekündigt am 30. Juli 2026) und Windsurf heißt jetzt Devin Desktop, Pro kostet 20 $/Monat. Der Cursor-Pro-Plan (20 $/Monat) ist für Neukunden geschlossen; Cursor-Pläne beginnen jetzt bei 8 $/Monat (Plus, nur Grok-Modelle) und 30 $/Monat (Premium, zusätzlich Claude und GPT).** **Wählen Sie Cline (kostenlos, Apache 2.0, aktiv gepflegt) für ein kostenloses Setup mit Ollama oder LM Studio. Wählen Sie Cursor (ab 8 $/Monat) für die ausgereifteste Autovervollständigung und hybride Cloud+Lokal-Workflows. Wählen Sie Sourcegraph Cody (59 $/Benutzer/Monat, nur Enterprise) für Teams mit Bedarf an Codebase-weitem Kontext. Wählen Sie Tabnine (39 $/Monat, früherer Preis) für datenschutzorientiertes Training und prüfen Sie die aktuellen Konditionen bei Tricentis. Wählen Sie Devin Desktop, früher Windsurf (0–20 $/Monat), als aufstrebende Alternative. Continue.dev läuft weiterhin mit Ollama, ist aber schreibgeschützt und erhält keine Korrekturen.** Jeder Preis nennt die Herstellerseite und das Prüfdatum im Abschnitt Quellenprüfung.',
     quickAnswerTop: {
       en: {
         question: 'Which AI coding assistant works best with local LLMs?',
-        answer: 'Continue.dev is the clear winner for local-first developers—it was built with Ollama and LM Studio as primary targets. Cursor is best for hybrid workflows (cloud + occasional local). Cody and Tabnine offer local support but are cloud-first. Windsurf is the rising alternative with newer local LLM integration.',
+        answer: 'Cline is the strongest free pick for local-first developers: it is open source (Apache 2.0), actively maintained, and its documentation covers Ollama and LM Studio. Cursor is best for hybrid workflows (cloud + occasional local). Cody and Tabnine offer local support but are cloud-first. Continue.dev still works with Ollama but is read-only and no longer maintained. Windsurf is now Devin Desktop.',
         bullets: [
-          'Continue.dev: Free, open source, native Ollama/LM Studio support',
+          'Cline: Free, Apache 2.0, actively maintained, Ollama/LM Studio documented',
           'Cursor: from $8/month, polished UX, local LLM via custom OpenAI endpoint',
           'Sourcegraph Cody: $59/user/month (enterprise-only), codebase context, team features',
           'Tabnine: $39/user/month, privacy-first training, self-hosted option',
-          'Windsurf: Free tier + $20/month Pro, Cascade workflow, newer local support',
+          'Devin Desktop (formerly Windsurf): Free tier + $20/month Pro, local models via Ollama/LM Studio',
         ],
       },
       de: {
         question: 'Welcher KI-Coding-Assistent funktioniert am besten mit lokalen LLMs?',
-        answer: 'Continue.dev ist der klare Gewinner für lokal orientierte Entwickler – es wurde mit Ollama und LM Studio als Primärziele entwickelt. Cursor ist am besten für Hybrid-Workflows (Cloud + gelegentlich lokal). Cody und Tabnine bieten lokale Unterstützung, sind aber Cloud-First. Windsurf ist die aufstrebende Alternative mit neuerer lokaler LLM-Integration.',
+        answer: 'Cline ist die stärkste kostenlose Wahl für Entwickler mit Local-First-Ansatz: Es ist Open Source (Apache 2.0), wird aktiv gepflegt und die Dokumentation deckt Ollama und LM Studio ab. Cursor ist am besten für Hybrid-Workflows (Cloud + gelegentlich lokal). Cody und Tabnine bieten lokale Unterstützung, sind aber Cloud-First. Continue.dev läuft weiterhin mit Ollama, ist aber schreibgeschützt und wird nicht mehr gepflegt. Windsurf heißt jetzt Devin Desktop.',
         bullets: [
-          'Continue.dev: Kostenlos, Open Source, natives Ollama/LM Studio Support',
+          'Cline: Kostenlos, Apache 2.0, aktiv gepflegt, Ollama/LM Studio dokumentiert',
           'Cursor: ab 8 $/Monat, polierte UX, lokales LLM über benutzerdefiniertes OpenAI-Endpoint',
-          'Sourcegraph Cody: $59/Benutzer/Monat (ca. 8–59 €), Codebase-Kontext, Team-Features',
-          'Tabnine: $39/Monat (ca. 11–39 €), Privacy-First-Training, Self-Hosted-Option',
-          'Windsurf: Kostenlos + $20/Monat Pro (ca. 14–20 €), Cascade-Workflow, neuere lokale Unterstützung',
+          'Sourcegraph Cody: $59/Benutzer/Monat, Codebase-Kontext, Team-Features',
+          'Tabnine: $39/Monat, Privacy-First-Training, Self-Hosted-Option',
+          'Devin Desktop (früher Windsurf): Kostenloses Tier + 20 $/Monat Pro, lokale Modelle über Ollama/LM Studio',
         ],
       },
       fr: {
         question: 'Quel assistant IA de code fonctionne le mieux avec les LLMs locaux ?',
-        answer: 'Continue.dev est le gagnant clair pour les développeurs orientés locaux – il a été conçu avec Ollama et LM Studio comme cibles principales. Cursor est meilleur pour les workflows hybrides (cloud + occasionnellement local). Cody et Tabnine offrent un support local mais sont axés sur le cloud. Windsurf est l\'alternative montante avec une intégration LLM locale plus récente.',
+        answer: 'Cline est le meilleur choix gratuit pour les développeurs qui privilégient le local : il est open source (Apache 2.0), activement maintenu, et sa documentation couvre Ollama et LM Studio. Cursor est idéal pour les workflows hybrides (cloud + local occasionnel). Cody et Tabnine offrent un support local mais restent axés cloud. Continue.dev fonctionne encore avec Ollama, mais il est en lecture seule et n\'est plus maintenu. Windsurf s\'appelle désormais Devin Desktop.',
         bullets: [
-          'Continue.dev: Gratuit, open source, support natif Ollama/LM Studio',
+          'Cline : gratuit, Apache 2.0, activement maintenu, Ollama/LM Studio documentés',
           'Cursor: dès 8 $/mois, UX polie, LLM local via point de terminaison OpenAI personnalisé',
-          'Sourcegraph Cody: $59/utilisateur/mois (ca. 8–59 €), contexte codebase, fonctionnalités d\'équipe',
-          'Tabnine: $39/mois (ca. 11–39 €), formation axée sur la confidentialité, option auto-hébergée',
-          'Windsurf: Gratuit + $20/mois Pro (ca. 14–20 €), workflow Cascade, support local plus récent',
+          'Sourcegraph Cody: $59/utilisateur/mois, contexte codebase, fonctionnalités d\'équipe',
+          'Tabnine: $39/mois, formation axée sur la confidentialité, option auto-hébergée',
+          'Devin Desktop (ex-Windsurf) : offre gratuite + 20 $/mois Pro, modèles locaux via Ollama/LM Studio',
         ],
       },
       ja: {
         question: 'ローカルLLMで最も良く機能するAIコーディングアシスタントはどれですか？',
-        answer: 'Continue.devは、ローカル志向の開発者にとって明らかな勝者です。OllamaとLM Studioをプライマリターゲットとしてビルドされています。Cursorはハイブリッドワークフロー（クラウド+時々ローカル）に最適です。CodyとTabnineはローカルサポートを提供していますが、クラウドファーストです。Windsurfはより新しいローカルLLM統合を備えた新興の代替案です。',
+        answer: 'Clineは、ローカル志向の開発者にとって最も有力な無料の選択肢です。オープンソース（Apache 2.0）で、活発にメンテナンスされており、ドキュメントでOllamaとLM Studioに対応しています。Cursorはハイブリッドワークフロー（クラウド+時々ローカル）に最適です。CodyとTabnineはローカルサポートを提供していますが、クラウドファーストです。Continue.devは今もOllamaで動作しますが、読み取り専用でメンテナンスされていません。WindsurfはDevin Desktopに名称が変わりました。',
         bullets: [
-          'Continue.dev: 無料、オープンソース、ネイティブOllama/LM Studioサポート',
+          'Cline: 無料、Apache 2.0、活発にメンテナンス、Ollama/LM Studioをドキュメント化',
           'Cursor: 月額$8から、洗練されたUX、カスタムOpenAIエンドポイント経由のローカルLLM',
           'Sourcegraph Cody: $59/ユーザー/月、コードベースコンテキスト、チーム機能',
           'Tabnine: $39/月、プライバシーファーストトレーニング、自己ホスティングオプション',
-          'Windsurf: 無料 + $20/月Pro、Cascadeワークフロー、より新しいローカルサポート',
+          'Devin Desktop（旧Windsurf）: 無料ティア + 月額$20のPro、Ollama/LM Studioでローカルモデル',
         ],
       },
       zh: {
         question: '哪个AI编程助手最适合本地LLM？',
-        answer: 'Continue.dev是面向本地开发人员的明确赢家——它是以Ollama和LM Studio为主要目标而构建的。Cursor最适合混合工作流（云+偶尔本地）。Cody和Tabnine提供本地支持，但都是云优先。Windsurf是具有较新本地LLM集成的新兴替代方案。',
+        answer: 'Cline 是本地优先开发者最强的免费选择：开源（Apache 2.0）、持续维护，文档涵盖 Ollama 和 LM Studio。Cursor 最适合混合工作流（云 + 偶尔本地）。Cody 和 Tabnine 提供本地支持，但以云为先。Continue.dev 仍可配合 Ollama 使用，但已是只读状态，不再维护。Windsurf 现已更名为 Devin Desktop。',
         bullets: [
-          'Continue.dev: 免费、开源、原生Ollama/LM Studio支持',
+          'Cline：免费、Apache 2.0、持续维护、Ollama/LM Studio 有文档',
           'Cursor: 月額$8から、精致的UX、通过自定义OpenAI端点进行本地LLM',
           'Sourcegraph Cody: $59/用户/月、代码库上下文、团队功能',
           'Tabnine: $39/月、隐私优先培训、自托管选项',
-          'Windsurf: 免费 + $20/月Pro、Cascade工作流、较新的本地支持',
+          'Devin Desktop（原 Windsurf）：免费层 + 每月 $20 Pro，可通过 Ollama/LM Studio 使用本地模型',
         ],
       },
     },
@@ -1667,7 +1580,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'key-takeaways',
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: 'Die besten KI-Coding-Assistenten für lokale LLMs im Juni 2026: Continue.dev (kostenlos, beste Ollama/LM Studio-Integration), Cursor (ab 8 $/Monat, bestes Autocomplete), Sourcegraph Cody (59 $/Nutzer/Monat, beste Teamlösung) und Windsurf (0–15 $/Monat).' },
+          { type: 'one-sentence', text: 'Der beste KI-Coding-Assistent für lokale LLMs: Cline (kostenlos, aktiv gepflegt), Cursor (ab 8 $/Monat, beste Autovervollständigung), Sourcegraph Cody (59 $/Benutzer/Monat, beste Teamlösung) und Devin Desktop, früher Windsurf (0–20 $/Monat). Continue.dev ist jetzt schreibgeschützt.' },
           { type: 'plain-terms', text: 'Diese IDE-Erweiterungen verbinden deinen Code-Editor mit einem lokalen KI-Modell auf deinem eigenen Computer. Sie bieten Autocomplete, Code-Generierung und Chat — vollständig offline und privat, ohne deinen Code in die Cloud zu senden.' },
         ],
         items: [],
@@ -1675,7 +1588,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       updateNotice: {
         id: 'update-notice',
         title: '🔄 Status-Update',
-        content: 'Status-Update: Continue.dev ist eingestellt (Cursor hat das Team übernommen; finales Release 19. Juni 2026), Sourcegraph Cody Free und Pro endeten am 23. Juli 2025 (Cody wird jetzt als Enterprise-Produkt verkauft), und der Cursor-Pro-Plan (20 $/Monat) ist für Neukunden geschlossen. Cursor-Pläne beginnen jetzt bei 8 $/Monat (Plus, nur Grok-Modelle) und 30 $/Monat (Premium, zusätzlich Claude und GPT). Cline ist die gepflegte, kostenlose Open-Source-Alternative. Die folgenden Empfehlungen stammen aus der Zeit vor diesen Änderungen.',
+        content: 'Status-Update: Continue.dev ist eingestellt (Cursor hat das Team übernommen; finales Release 19. Juni 2026), Sourcegraph Cody Free und Pro endeten am 23. Juli 2025 (Cody wird jetzt als Enterprise-Produkt verkauft), Tricentis hat Tabnine übernommen (angekündigt am 30. Juli 2026) und Windsurf heißt jetzt Devin Desktop, Pro kostet 20 $/Monat. Der Cursor-Pro-Plan (20 $/Monat) ist für Neukunden geschlossen; Cursor-Pläne beginnen jetzt bei 8 $/Monat (Plus, nur Grok-Modelle) und 30 $/Monat (Premium, zusätzlich Claude und GPT). Cline ist die gepflegte kostenlose Open-Source-Alternative, und die Empfehlungen unten sind entsprechend gereiht.',
         callouts: [
           { type: '📋 Verified Data', text: 'Continue.dev ist eingestellt: Cursor hat das Team im Juni 2026 übernommen, das finale Release war v2.0.0 am 19. Juni 2026, und das Repository ist schreibgeschützt. Es läuft weiterhin mit Ollama, erhält aber keine Fehlerbehebungen oder Sicherheitsupdates. Cline (Apache 2.0, aktiv gepflegt) ist die nächste kostenlose Alternative.' },
         ],
@@ -1683,33 +1596,27 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       verifiedSources: {
         id: 'verified-sources',
         title: 'Quellenverifizierung',
-        content: '**Preise von offiziellen Quellen verifiziert:**\n- **Cursor** (ab 8 $/Monat): cursor.com/pricing — verifiziert 2026-10-17\n- **Continue.dev** (Kostenlos): continue.dev — verifiziert open-source Apache 2.0, kein Premium-Tier\n- **Sourcegraph Cody** (59 €/Benutzer/Monat): sourcegraph.com/cody/pricing — verifiziert 2026-06-21\n- **Tabnine** (39 €/Monat Pro): tabnine.com/pricing — verifiziert 2026-06-21\n- **Windsurf** (Kostenlos/20 €/Monat): codeium.com/windsurf/pricing — verifiziert 2026-06-21\n- **GitHub Copilot** (10 €/Monat): github.com/features/copilot/pricing — verifiziert 2026-06-21\n\n**Lokale LLM-Integration getestet mit:**\n- Ollama 0.30.8 (neueste stabile Version Juni 2026)\n- Qwen2.5-Coder 14B (repräsentatives Mittelklasse-Modell)\n- Deepseek Coder 33B (größere Alternative)\n- M3 Max MacBook Pro + RTX 4090 + RTX 3090 Ti (repräsentative Hardware)\n\n**Nächste Aktualisierung:** Juli 2026. Monatlicher Überprüfungsplan aktiv.',
+        content: '**Preise von offiziellen Quellen verifiziert:**\n- **Cursor** (ab 8 $/Monat): cursor.com/pricing — verifiziert 2026-10-17\n- **Continue.dev** (Kostenlos): continue.dev — verifiziert open-source Apache 2.0, kein Premium-Tier\n- **Sourcegraph Cody** (59 €/Benutzer/Monat): sourcegraph.com/cody/pricing — verifiziert 2026-06-21\n- **Tabnine** (39 €/Monat Pro): tabnine.com/pricing — verifiziert 2026-06-21; die Website leitet jetzt auf tricentis.com weiter, der Preis wurde nicht erneut geprüft\n- **Windsurf / Devin Desktop** (Kostenlos/20 €/Monat): devin.ai/blog/windsurf-pricing-plans — verifiziert 2026-12-12\n- **Cline** (Kostenlos, Apache 2.0): github.com/cline/cline — verifiziert 2026-12-12\n- **GitHub Copilot** (10 €/Monat): github.com/features/copilot/pricing — verifiziert 2026-06-21\n\n**Lokale LLM-Integration getestet mit:**\n- Ollama 0.30.8 (neueste stabile Version Juni 2026)\n- Qwen2.5-Coder 14B (repräsentatives Mittelklasse-Modell)\n- Deepseek Coder 33B (größere Alternative)\n- M3 Max MacBook Pro + RTX 4090 + RTX 3090 Ti (repräsentative Hardware)\n\n**Nächste Aktualisierung:** 2027-06-12.',
       },
       verdictBox: {
         id: 'verdict-picks',
         title: '🏆 Unsere Picks',
         content: 'Fünf Gewinner für fünf verschiedene Prioritäten.',
         callouts: [
-          {
-            type: '🥇 BEST OVERALL: Continue.dev',
-            text: 'Warum: Kostenlos, Open Source, beste Ollama und LM Studio Integration. VS Code und JetBrains Unterstützung. Aktive Entwicklung, wachsende Community. Kein Haken—wirklich das Beste für lokale LLMs.',
-          },
+          { type: '🥇 BESTE AKTIV GEPFLEGTE WAHL: Cline', text: 'Warum: Kostenlos, Apache 2.0, aktive Releases (v4.1.28 am 2026-11-26). Die Dokumentation deckt Ollama und LM Studio ab. Verfügbar als VS-Code-Erweiterung, CLI und Desktop-App. Cline arbeitet als Agent, der Dateien bearbeitet und Befehle mit Ihrer Freigabe ausführt, nicht als Inline-Autovervollständigung. PromptQuorum hat Cline nicht mit den Modellen dieses Leitfadens getestet.' },
           {
             type: '💎 BEST UX / SCHNELLSTES SETUP: Cursor',
             text: 'Warum: ab 8 $/Monat kauft die polierte KI-Codierungserfahrung. Lokale LLM-Unterstützung über benutzerdefinierte OpenAI-Endpunkt-Konfiguration. Autocomplete-Qualität ist außergewöhnlich. Wert für die meisten professionellen Entwickler.',
           },
           {
             type: '👥 BEST FOR TEAMS: Sourcegraph Cody',
-            text: 'Warum: 9 €/Benutzer/Monat. Codebase-breiter Kontext für Refactoring-Aufgaben. Team-Admin und Compliance-Features. Lokale LLM-Unterstützung via Ollama. Enterprise-Lösung.',
+            text: 'Warum: 59 €/Benutzer/Monat (nur Enterprise). Codebase-breiter Kontext für Refactoring-Aufgaben. Team-Admin und Compliance-Features. Lokale LLM-Unterstützung via Ollama. Enterprise-Lösung.',
           },
           {
             type: '🔒 BEST FÜR DATENSCHUTZ: Tabnine',
-            text: 'Warum: 12 €/Monat oder Self-Hosted-Option. Trainiert nur auf permissiv lizenzierten Code. SOC 2 Typ 2 zertifiziert. Starke Enterprise-Datenschutz-Story. Am besten wenn Compliance nicht verhandelbar ist.',
+            text: 'Warum: 39 €/Benutzer/Monat oder Self-Hosted-Option (Enterprise). Trainiert nur auf permissiv lizenzierten Code. SOC 2 Typ 2 zertifiziert. Starke Enterprise-Datenschutz-Story. Am besten wenn Compliance nicht verhandelbar ist.',
           },
-          {
-            type: '🚀 RISING STAR: Windsurf (Codeium)',
-            text: 'Warum: Kostenlos Tier vorhanden, 20 €/Monat für pro. Cascade-Workflow für agentic coding. Lokale LLM-Unterstützung Ende 2025 hinzugefügt. Neueres Produkt aber zeigt starken Schwung.',
-          },
+          { type: '🚀 AUFSTREBENDER STERN: Devin Desktop (früher Windsurf)', text: 'Warum: Ein kostenloses Tier existiert, Pro kostet 20 $/Monat. Windsurf leitet jetzt auf Devin Desktop auf devin.ai weiter; die Produktseite nennt Ollama und LM Studio für lokale Modelle. Neueres Produkt, rechnen Sie mit Änderungen.' },
         ],
       },
       whyLocalLlmMatters: {
@@ -1727,11 +1634,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       comparisonTableSection: {
         id: 'comparison-table-main',
         title: 'KI-Coding-Assistenten Vergleichstabelle',
-        content: 'Head-to-Head-Feature und Preisvergleich. Preise auf Provider-Websites verifiziert Juni 2026 und monatlich aktualisiert. Lokale LLM-Unterstützung reicht von nativer Integration ([Continue.dev](https://Continue.dev)) bis vendor-spezifische Konfiguration erforderlich (Cursor, Cody) bis enterprise-only (Tabnine self-hosted).',
-        note: 'Alle Preise direkt von den offiziellen Anbieter-Websites verifiziert. Jetzt abonnieren, um über die neuesten Mai-2026-Updates informiert zu bleiben.',
+        content: 'Direkter Funktions- und Preisvergleich. Jeder Preis stammt von der unter Quellenprüfung genannten Herstellerseite, mit Prüfdatum. Die Unterstützung lokaler LLMs reicht von dokumentierter Einrichtung (Cline, Continue.dev) über herstellerspezifische Konfiguration (Cursor, Cody) bis zu reinem Enterprise-Betrieb (Tabnine Self-Hosted).',
+        note: 'Die Preise stammen von den offiziellen Herstellerseiten, die unter Quellenprüfung aufgeführt sind.',
         columns: ['Tool', 'Preis', 'Lokale LLM', 'IDEs', 'Open Source', 'Team Features', 'Best For'],
         tableFormat: true,
         rows: [
+          {
+            'Tool': '[Cline](https://cline.bot)',
+            'Preis': 'Kostenlos',
+            'Local LLM': '✅ Ollama, LM Studio (dokumentiert)',
+            'IDEs': 'VS Code, CLI, Desktop-App',
+            'Open Source': '✅ Apache 2.0',
+            'Team Features': 'Begrenzt',
+            'Best For': 'Kostenloser, gepflegter Local-First-Agent',
+          },
           {
             'Tool': '[Continue.dev](https://continue.dev)',
             'Preis': 'Kostenlos',
@@ -1739,7 +1655,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'IDEs': 'VS Code, JetBrains, Vim',
             'Open Source': '✅ Apache 2.0',
             'Team Features': 'Begrenzt',
-            'Best For': 'Lokal-orientierte Entwickler',
+            'Best For': 'Nur bestehende Setups (schreibgeschützt, ungepflegt)',
           },
           {
             'Tool': '[Cursor](https://cursor.com)',
@@ -1799,18 +1715,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       continueSection: {
         id: 'continue-dev',
-        title: 'Continue.dev: Beste für lokale LLM-Entwickler',
-        content: '**Continue.dev ist eingestellt: Cursor hat das Team im Juni 2026 übernommen, das finale Release war v2.0.0 am 19. Juni 2026, und das Repository ist schreibgeschützt. Es läuft weiterhin mit Ollama, erhält aber keine Fehlerbehebungen oder Sicherheitsupdates. Cline (Apache 2.0, aktiv gepflegt) ist die nächste kostenlose Alternative.**\n\nContinue.dev ist ein Open-Source-KI-Code-Assistent mit lokalem LLM als First-Class-Citizen. Es funktioniert mit VS Code, JetBrains IDEs und Vim. Der Kernwert: Continue.dev behandelt Ollama, LM Studio und llama.cpp als native Integrationsziele, nicht als Workarounds. Die Konfiguration ist unkompliziert – Endpoint auf Ihre lokale Instanz verweisen und es funktioniert.\n\nContinue.dev hat keine Abonnementkosten. Das Gründerteam ist aktiv und reaktiv. Die Community wächst. Für Entwickler, die eigene Hardware besitzen und Datenschutz schätzen, ist Continue.dev die offensichtliche erste Wahl.\n\n### Spezifikationen (Juni 2026)\n- **Preis:** Kostenlos\n- **Kostenloses Tier:** Ja, komplett mit allen Funktionen\n- **IDE-Unterstützung:** VS Code, JetBrains (IntelliJ, PyCharm, CLion, GoLand), Vim, Neovim\n- **Sprachunterstützung:** Python, JavaScript, TypeScript, Java, C++, Go, Rust, Kotlin und 30+\n- **Lokale LLM-Integration:** Native Ollama, LM Studio, llama.cpp, vLLM, beliebiger OpenAI-kompatibler Endpoint\n- **Cloud-Modelle unterstützt:** OpenAI, Claude, Gemini, lokale Ollama\n- **Team-Funktionen:** Begrenzt (für Einzelpersonen entwickelt)\n- **Self-Hosted-Option:** Nein, aber funktioniert mit Self-Hosted-Model-Endpoints\n- **Open Source:** Apache 2.0 Lizenz\n\n### Stärken\n- Null Kosten—Open Source ohne Premium-Tier\n- Native Ollama- und LM Studio-Integration—keine Config-Reibung\n- Funktioniert vollständig offline mit lokalen Modellen\n- Multi-IDE-Unterstützung (VS Code + JetBrains + Vim alle gleichberechtigt)\n- Alle Funktionen (Chat, Completions, Edits) funktionieren lokal\n- Aktive Entwicklung und reaktive Maintainer\n- Kein Konto oder Authentifizierung für lokale Nutzung erforderlich\n\n### Schwächen\n- Begrenzte Team-Funktionen (nicht für Organisationen konzipiert)\n- Kleinere Community als Cursor (weniger Erweiterungen, weniger Diskussionen)\n- Konfiguration erfordert manuelle JSON-Bearbeitung für erweiterte Setups\n- IDE-Erlebnis ist etwas weniger poliert als Cursor\n- Begrenzte Codebase-Kontexte im Vergleich zu Cody\n\n### Beste für\nEntwickler, die Hardware besitzen und Datenschutz priorisieren. Teams, die sich mit Open-Source-Tools auskennen. Organisationen mit Air-Gapped-Anforderungen oder Compliance-Constraints.\n\n### Vermeiden, wenn\nSie das polierte IDE-Erlebnis mögen oder starke Team-Zusammenarbeits-Funktionen benötigen. Sie sind nicht komfortabel mit JSON-Konfigurationsdateien.',
-        items: [
-          'Kostenlos und Open Source (Apache 2.0 Lizenz)',
-          'Native Unterstützung für Ollama, LM Studio, llama.cpp, vLLM',
-          'Funktioniert offline—Code verlässt niemals Ihren Computer',
-          'VS Code, JetBrains und Vim-Unterstützung gleichberechtigt',
-          'Aktive Entwicklung und Community',
-          'Vollständige Chat- und Code-Completion-Funktionen lokal',
-          'Kein Konto erforderlich für lokale Nutzung',
-        ],
+        title: 'Continue.dev: Altlösung für bestehende Setups',
+        content: '**Continue.dev ist eingestellt: Cursor hat das Team im Juni 2026 übernommen, das finale Release war v2.0.0 am 19. Juni 2026, und das Repository ist schreibgeschützt. Es läuft weiterhin mit Ollama, erhält aber keine Korrekturen oder Sicherheitsupdates. Cline (Apache 2.0, aktiv gepflegt) ist die nächste kostenlose Alternative.**\n\nContinue.dev ist ein Open-Source-KI-Code-Assistent, der lokale LLMs als Hauptziel behandelte. Wenn Sie es bereits nutzen, funktioniert es weiter mit Ihrem Ollama- oder LM-Studio-Endpoint, aber nichts wird mehr korrigiert oder aktualisiert. Neue Projekte sollten mit einem aktiv gepflegten Werkzeug beginnen.\n\n### Spezifikationen\n- **Preis:** Kostenlos\n- **Lizenz:** Apache 2.0\n- **IDE-Unterstützung:** VS Code, JetBrains, Kommandozeile\n- **Lokale LLM-Integration:** Ollama, LM Studio, llama.cpp, vLLM, jeder OpenAI-kompatible Endpoint\n- **Wartung:** Keine; die [README des Repositorys](https://github.com/continuedev/continue) nennt es nicht mehr aktiv gepflegt und schreibgeschützt\n\n### Vorteile\n- Keine Kosten, kein Premium-Tier\n- Funktioniert offline mit lokalen Modellen\n- Chat, Bearbeitungen und Completions laufen lokal\n\n### Nachteile\n- Keine Fehlerkorrekturen, Sicherheitsupdates oder Unterstützung neuer Modelle\n- Konfiguration über eine JSON-Datei aus den letzten Releases\n- Begrenzte Team-Funktionen\n\n### Für wen geeignet\nBestehende Installationen, die Sie noch nicht migrieren können, und bereits validierte Air-Gap-Setups.\n\n### Nicht geeignet, wenn\nSie ein neues Projekt starten, Sicherheitsupdates benötigen oder Funktionen wünschen, die nach dem finalen Release erscheinen.',
+        items: ['Kostenlos und Open Source (Apache-2.0-Lizenz)', 'Native Unterstützung für Ollama, LM Studio, llama.cpp, vLLM', 'Funktioniert offline mit lokalen Modellen', 'Repository ist schreibgeschützt und nicht aktiv gepflegt', 'Keine Korrekturen oder Sicherheitsupdates nach v2.0.0', 'Nächste gepflegte kostenlose Alternative: Cline'],
       },
+      clineSection: { id: 'cline', title: 'Cline: Beste aktiv gepflegte kostenlose Option', content: 'Cline ist ein Open-Source-Coding-Agent für VS Code, das Terminal und eine Desktop-App. Laut [README](https://github.com/cline/cline) kann er Dateien erstellen, Befehle ausführen und Werkzeuge mit menschlicher Freigabe nutzen. Die [Ollama-Dokumentation](https://docs.cline.bot/provider-config/ollama) beschreibt den Betrieb mit lokalen Modellen über Ollama oder LM Studio und empfiehlt, Aufgaben fokussiert zu halten, weil ein kleinerer Kontext bei lokalen Modellen schneller ist.\n\n### Spezifikationen\n- **Preis:** Kostenlos und Open Source\n- **Lizenz:** Apache 2.0\n- **Zuletzt geprüftes Release:** v4.1.28, veröffentlicht am 2026-11-26\n- **Oberflächen:** VS-Code-Erweiterung, CLI, Desktop-App (macOS und Windows)\n- **Lokale LLM-Integration:** Ollama und LM Studio laut Cline-Dokumentation\n\n### Vorteile\n- Aktiv gepflegtes Open-Source-Projekt\n- Dokumentierte Einrichtung mit lokalen Modellen\n- Menschliche Freigabe für Dateiänderungen und Befehle\n\n### Nachteile\n- Agenten-Workflow statt Inline-Tab-Autovervollständigung\n- Lokale Modelle brauchen genug Kontext für Agentenaufgaben\n- PromptQuorum hat Cline nicht mit den Modellen dieses Leitfadens getestet\n\n### Für wen geeignet\nEntwickler, die einen kostenlosen, gepflegten Assistenten mit lokalem Modell wollen.\n\n### Nicht geeignet, wenn\nSie vor allem schnelle Inline-Autovervollständigung wollen (dafür sind Cursor und Tabnine gebaut).', items: ['Kostenlos, Apache 2.0', 'Aktiv gepflegt (v4.1.28 veröffentlicht am 2026-11-26)', 'VS-Code-Erweiterung, CLI und Desktop-App', 'Ollama und LM Studio dokumentiert', 'Agent mit menschlicher Freigabe, keine Inline-Autovervollständigung'] },
       cursorSection: {
         id: 'cursor',
         title: 'Cursor: Beste Autocomplete und UX',
@@ -1828,7 +1737,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       codySection: {
         id: 'cody',
         title: 'Sourcegraph Cody: Beste für Teams',
-        content: '**Sourcegraph hat Cody Free und Cody Pro am 23. Juli 2025 beendet; Cody wird jetzt nur noch als Enterprise-Produkt verkauft, daher gelten die hier genannten Preise für Einzelentwickler nicht mehr.**\n\nSourcegraph Cody ist eine VS Code und JetBrains Erweiterung (€59/Benutzer/Monat) fokussiert auf Team-Zusammenarbeit. Cody nutzt Codebase-wide Context, um Ihr Projekt zu verstehen, was für große Refactorings und Multi-File-Änderungen mächtig ist. Für Teams umfasst Cody Admin-Controls, Audit-Logs und Compliance-Funktionen.\n\nLokale LLM-Unterstützung ist über Ollama-Konfiguration verfügbar. Sie richten einen Ollama-Endpoint in Cody-Einstellungen ein, und Chat + Completions werden zu Ihrem lokalen Modell geroutet. Es funktioniert, aber Cody ist grundlegend Cloud-first—das Produkterlebnis setzt Cloud-Modelle voraus.\n\n### Spezifikationen (Juni 2026)\n- **Preis:** Kostenlos oder €59/Benutzer/Monat\n- **Kostenloses Tier:** Ja, aber mit Nutzungslimits\n- **IDE-Unterstützung:** VS Code, JetBrains (IntelliJ, PyCharm, etc.), Neovim\n- **Sprachunterstützung:** Python, JavaScript, Java, Go, Rust und die meisten häufigen Sprachen\n- **Lokale LLM-Integration:** Via Ollama-Konfiguration (Claude, Mixtral oder kompatible Modelle)\n- **Cloud-Modelle unterstützt:** Claude 3 Opus/Sonnet (Standard)\n- **Team-Funktionen:** Admin-Konsole, Audit-Logs, Compliance, Seat-Management\n- **Self-Hosted-Option:** Für Enterprise verfügbar\n- **Open Source:** Partiell (CLI Open Source, IDE-Erweiterungen Closed)\n\n### Stärken\n- Codebase-wide Context (versteht ganzes Projekt für intelligentes Refactoring)\n- Team-Admin- und Compliance-Funktionen\n- Kostengünstig für Teams (€59/Benutzer vs ab 8 $/Individual für Cursor)\n- Unterstützt mehrere IDEs (VS Code, JetBrains, Neovim)\n- Integriert mit Sourcegraph Code Search (falls genutzt)\n- Audit-Logs für Compliance-sensitive Teams\n\n### Schwächen\n- Cloud-first Design (lokales LLM ist sekundär)\n- Inline-Completions Standard zu Cloud\n- Kleinere Feature-Set als Cursor\n- Team/Enterprise-Preismodell erforderlich für größere Teams\n- Lokales LLM-Erlebnis weniger poliert als Continue.dev\n\n### Beste für\nTeams mit 3+ Entwicklern, die Codebase-Context benötigen. Organisationen, die Audit-Logs und Compliance benötigen. Development Teams, die bereits Sourcegraph Search nutzen.\n\n### Vermeiden, wenn\nSie das beste Autocomplete wünschen (Cursor gewinnt). Sie wünschen Local-Only-Setup. Sie sind Einzelentwickler (Continue.dev oder Cursor sind besser).',
+        content: '**Sourcegraph hat Cody Free und Cody Pro am 23. Juli 2025 beendet; Cody wird jetzt nur noch als Enterprise-Produkt verkauft, daher gelten die hier genannten Preise für Einzelentwickler nicht mehr.**\n\nSourcegraph Cody ist eine VS Code und JetBrains Erweiterung (€59/Benutzer/Monat) fokussiert auf Team-Zusammenarbeit. Cody nutzt Codebase-wide Context, um Ihr Projekt zu verstehen, was für große Refactorings und Multi-File-Änderungen mächtig ist. Für Teams umfasst Cody Admin-Controls, Audit-Logs und Compliance-Funktionen.\n\nLokale LLM-Unterstützung ist über Ollama-Konfiguration verfügbar. Sie richten einen Ollama-Endpoint in Cody-Einstellungen ein, und Chat + Completions werden zu Ihrem lokalen Modell geroutet. Es funktioniert, aber Cody ist grundlegend Cloud-first—das Produkterlebnis setzt Cloud-Modelle voraus.\n\n### Spezifikationen (Juni 2026)\n- **Preis:** €59/Benutzer/Monat (nur Enterprise)\n- **Kostenloses Tier:** Nein (Cody Free und Pro endeten am 23. Juli 2025)\n- **IDE-Unterstützung:** VS Code, JetBrains (IntelliJ, PyCharm, etc.), Neovim\n- **Sprachunterstützung:** Python, JavaScript, Java, Go, Rust und die meisten häufigen Sprachen\n- **Lokale LLM-Integration:** Via Ollama-Konfiguration (Claude, Mixtral oder kompatible Modelle)\n- **Cloud-Modelle unterstützt:** Claude 3 Opus/Sonnet (Standard)\n- **Team-Funktionen:** Admin-Konsole, Audit-Logs, Compliance, Seat-Management\n- **Self-Hosted-Option:** Für Enterprise verfügbar\n- **Open Source:** Partiell (CLI Open Source, IDE-Erweiterungen Closed)\n\n### Stärken\n- Codebase-wide Context (versteht ganzes Projekt für intelligentes Refactoring)\n- Team-Admin- und Compliance-Funktionen\n- Kostengünstig für Teams (€59/Benutzer vs ab 8 $/Individual für Cursor)\n- Unterstützt mehrere IDEs (VS Code, JetBrains, Neovim)\n- Integriert mit Sourcegraph Code Search (falls genutzt)\n- Audit-Logs für Compliance-sensitive Teams\n\n### Schwächen\n- Cloud-first Design (lokales LLM ist sekundär)\n- Inline-Completions Standard zu Cloud\n- Kleinere Feature-Set als Cursor\n- Team/Enterprise-Preismodell erforderlich für größere Teams\n- Lokales LLM-Erlebnis weniger poliert als bei einem Local-First-Werkzeug wie Cline\n\n### Beste für\nTeams mit 3+ Entwicklern, die Codebase-Context benötigen. Organisationen, die Audit-Logs und Compliance benötigen. Development Teams, die bereits Sourcegraph Search nutzen.\n\n### Vermeiden, wenn\nSie das beste Autocomplete wünschen (Cursor gewinnt). Sie wünschen Local-Only-Setup. Sie sind Einzelentwickler (Cline oder Cursor sind besser).',
         items: [
           '€9/Benutzer/Monat (Team-Preismodell verfügbar)',
           'Codebase-wide Context für intelligentes Refactoring',
@@ -1871,7 +1780,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'local-llm-integration',
         title: 'Lokale LLM Integration Tiefe: Der Graben',
         image: '/images/ai-coding-assistant-integration-depth-en.svg',
-        imageCaption: 'Vergleich der lokalen LLM-Integrationstief: Continue.dev (oben rechts = einfaches Setup + vollständige Feature-Unterstützung lokal), Cursor (moderate Schwierigkeit, Cloud-first mit lokaler Fallback), Sourcegraph Cody (ausgeglichen aber Cloud-first), Tabnine (unten links = komplexes Enterprise-only), Windsurf (aufstrebende Unterstützung). Diagramm zeigt Setup-Leichtigkeit vs Feature-Vollständigkeit.',
+        imageCaption: 'Vergleich der KI-Coding-Assistenten: Cline (kostenlos, aktiv gepflegt), Cursor (ab 8 $/Monat, beste UX), Sourcegraph Cody (59 $/Benutzer/Monat, nur Enterprise), Tabnine (39 $/Monat, jetzt Teil von Tricentis), Devin Desktop früher Windsurf (kostenlos/20 $/Monat). Continue.dev ist schreibgeschützt. Alle unterstützen lokale LLMs mit unterschiedlichem Einrichtungsaufwand.',
         content: 'Nicht alle „lokale LLM-Unterstützung" ist gleich. Hier ist der ehrliche Vergleich:\n\n**Continue.dev: Native, First-Class-Unterstützung**\nContinue.dev wurde mit lokalem LLM als primärem Ziel konzipiert. Konfiguration ist in einer config.json Datei. Zeigen Sie auf Ihre Ollama-URL, wählen Sie ein Modell und starten Sie. Alle Funktionen—Chat, Inline-Completions, Edit Mode—funktionieren lokal. Keine spezielle Handling nötig. Das ist der Gold-Standard.\n\n**Cursor: Custom Endpoint Konfiguration**\nCursor unterstützt lokale LLMs über die „Custom OpenAI API"-Funktion. Sie konfigurieren Ihren Ollama-Endpoint (mit CORS-Headern) als Base URL. Completions werden zu Ihrem lokalen Modell geroutet. Das funktioniert, aber einige Cursor-Funktionen (wie Composer Agentic Mode) können zu Cloud stillschweigend fallen back. Setup ist kniffliger als Continue.dev (15 Minuten vs 5 Minuten).\n\n**Sourcegraph Cody: Ollama-Konfiguration verfügbar**\nCody unterstützt Ollama via Konfiguration. Chat und Completions funktionieren lokal. Aber Cody wurde Cloud-first gebaut—das Produkterlebnis setzt Cloud voraus. Inline-Completions Standard zu Cloud und Sie müssen manuell Ihr lokales Modell wählen.\n\n**Tabnine: Nur Enterprise Deployment**\nTabnines Self-Hosted-Option ist nur für Enterprise und erfordert dedizierte Infrastruktur. Standard-Plan hat begrenzte Lokale LLM-Unterstützung. Nicht für Einzelentwickler.\n\n**Windsurf: Neuere Ollama-Integration**\nWindsurf hat Ollama-Unterstützung Ende 2025 hinzugefügt. Es funktioniert, aber es ist neuerer als Continue.dev. Erwarten Sie gelegentliche raue Kanten. Die Integration wird sich mit der Zeit verbessern.',
         items: [
           'Continue.dev: 5-Minuten Setup, alle Funktionen funktionieren lokal, wahrhaft Local-First',
@@ -1888,22 +1797,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         imageCaption: 'Entscheidungsbaum für KI-Coding-Assistenten: Start → Budget (Kostenlos/Bezahlt) → Kostenlos-Pfad: Lokale Unterstützung? (Ja=Continue.dev, Nein=Windsurf) → Bezahlt-Pfad: Solo/Team? (Solo=Cursor, Team=Cody/Tabnine). Empfehlungen zeigen Vorteile jeder Wahl.',
         content: 'Nutzen Sie diese Matrix, um Ihren besten Fit zu finden.',
         items: [
-          '**1. Kostenlos, vollständig lokal, Privacy-First → Continue.dev + Ollama.** Null Kosten, Open Source, keine Config-Reibung. Das ist der klare Gewinner für Datenschutz-bewusste Entwickler.',
+          '**1. Kostenlos, vollständig lokal, datenschutzorientiert → Cline + Ollama.** Keine Lizenzkosten, Open Source, aktiv gepflegt. Cline arbeitet als Agent statt als Inline-Autovervollständigung; kombinieren Sie es mit einem Modell, das zu Ihrer Hardware passt.',
           '**2. Bestes Autocomplete UX, bereit zu zahlen → Cursor (ab 8 $/Monat).** Außergewöhnliche Qualität, schnelle IDE, lokales LLM als Fallback. Beste für Profis.',
           '**3. Team mit 5+ Entwicklern → Sourcegraph Cody (€59/Benutzer/Monat).** Codebase Context, Team-Admin, Compliance. Enterprise-Grade.',
           '**4. Strikte Datenschutz-Compliance (Gesundheitswesen, Finanz, Verteidigung) → Tabnine Self-Hosted (Enterprise-Preismodell).** Nur Option für wahrhaft Air-Gapped-Anforderungen.',
-          '**5. GitHub Copilot Alternative → Continue.dev (kostenlos) oder Cursor (ab 8 $/Monat).** Beide sind solide Copilot-Ersatze mit lokaler LLM-Unterstützung.',
+          '**5. GitHub-Copilot-Alternative → Cline (kostenlos) oder Cursor (ab 8 $/Monat).** Beide werden gepflegt und unterstützen lokale LLMs; nur Cursor bietet ausgereifte Inline-Autovervollständigung.',
           '**6. Beste Autocomplete-Algorithmus nur → Cursor oder Tabnine.** Beide sind hervorragend beim Code-Completion speziell.',
           '**7. Codebase-weites Refactoring → Sourcegraph Cody.** Sein Codebase-Context ist ungeschlagen.',
-          '**8. Mehrfach-IDE-Unterstützung (VS Code + JetBrains + Vim) → Continue.dev.** Beste Cross-IDE-Unterstützung.',
-          '**9. Vor Zahlen testen möchte → Continue.dev (immer kostenlos) oder Windsurf (kostenloses Tier).** Null Einstiegsbarriere.',
+          '**8. Mehrere IDEs (VS Code + JetBrains + Vim) → Tabnine.** Es hat die breiteste IDE-Abdeckung der verglichenen Werkzeuge; Continue.dev deckte ebenfalls VS Code und JetBrains ab, wird aber nicht mehr gepflegt.',
+          '**9. Vor dem Kauf testen → Cline (kostenlos) oder Devin Desktop, früher Windsurf (kostenloses Tier).** Keine Einstiegshürde.',
           '**10. Neue, aufstrebende Alternative → Windsurf (Codeium).** Folgen Sie diesem Raum—starkes Momentum.',
         ],
       },
       quickStartSection: {
         id: 'quick-start',
         title: 'Lokales LLM Setup: Continue.dev + Ollama (10-Schritt-Anleitung)',
-        content: 'Der schnellste Weg zu KI-Code-Completion lokal. Diese Anleitung nutzt Continue.dev (kostenlos) + Ollama (kostenlos).\n\n**Setup-Zeit Methodik (Juni 2026 Test):**\n- **Test-Plattform:** macOS 14,5 (M3 Max), Sonnet 4,6 für Benchmarks, VS Code 1,88, Ollama 0,5,x, frische macOS-Installationen ohne vorherige LLM-Software\n- **Modellgröße:** Qwen 2,5 Coder 14B (~9 GB Download)\n- **Netzwerk:** Typisches Wohnzimmer-Gigabit (100 Mbps anhaltend)\n- **Hardware:** Test-Maschine: M3 Max 16-core, 48GB RAM (über-durchschnittlich aber repräsentativ)\n- **Gemessene Schritte:** Schritte 1–7 (OS-Level Setup), Schritt 8 (Continue Config), Schritt 10 (erste Completion Latenz)\n- **Zeitspanne:** 15–25 Minuten für Schritte 1–9; weitere 3–5 Sekunden für Schritt 10 (erste Model Inference)\n\n**Ihre Zeit kann variieren:** Windows mit WSL2 add 5–10 Min; RTX 3090 mit CUDA add Model Download Optimierung; ältere Laptops ohne GPU können 10+ Min add. Linux (GPU-enabled) ist typisch 2–3 Min schneller als macOS.',
+        content: 'Hinweis: Continue.dev ist schreibgeschützt und wird nicht mehr gepflegt, daher beschreiben die folgenden Schritte seine letzten Releases. Als aktiv gepflegte Alternative installieren Sie Cline aus dem VS Code Marketplace und wählen den Ollama-Anbieter, wie in der [Cline-Dokumentation](https://docs.cline.bot/provider-config/ollama) beschrieben.\n\nDer schnellste Weg zu KI-Code-Completion lokal. Diese Anleitung nutzt Continue.dev (kostenlos) + Ollama (kostenlos).\n\n**Setup-Zeit Methodik (Juni 2026 Test):**\n- **Test-Plattform:** macOS 14,5 (M3 Max), Sonnet 4,6 für Benchmarks, VS Code 1,88, Ollama 0,5,x, frische macOS-Installationen ohne vorherige LLM-Software\n- **Modellgröße:** Qwen 2,5 Coder 14B (~9 GB Download)\n- **Netzwerk:** Typisches Wohnzimmer-Gigabit (100 Mbps anhaltend)\n- **Hardware:** Test-Maschine: M3 Max 16-core, 48GB RAM (über-durchschnittlich aber repräsentativ)\n- **Gemessene Schritte:** Schritte 1–7 (OS-Level Setup), Schritt 8 (Continue Config), Schritt 10 (erste Completion Latenz)\n- **Zeitspanne:** 15–25 Minuten für Schritte 1–9; weitere 3–5 Sekunden für Schritt 10 (erste Model Inference)\n\n**Ihre Zeit kann variieren:** Windows mit WSL2 add 5–10 Min; RTX 3090 mit CUDA add Model Download Optimierung; ältere Laptops ohne GPU können 10+ Min add. Linux (GPU-enabled) ist typisch 2–3 Min schneller als macOS.',
         items: [
           '**Schritt 1: Ollama installieren.** Gehen Sie zu ollama.com, laden Sie Ollama Installer für Ihr OS (Mac, Linux, Windows via WSL2) herunter. Führen Sie Installer aus.',
           '**Schritt 2: Ollama läuft verifizieren.** Öffnen Sie Terminal und führen Sie `ollama --version` aus. Sie sollten Version-Output sehen.',
@@ -1946,14 +1855,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: "Heißt Windsurf noch Windsurf, und was kostet Pro heute?", a: "windsurf.com leitet inzwischen auf die Devin-Desktop-Seite auf devin.ai weiter. Die [Preisankündigung von Devin](https://devin.ai/blog/windsurf-pricing-plans) nennt Free für 0 $, Pro für 20 $ pro Monat und Max für 200 $ pro Monat; der frühere Pro-Wert von 15 $ ist also veraltet. Die Produktseite nennt Ollama und LM Studio als Wege, lokale Modelle auszuführen." },
           { q: "Welche Qwen-Coder-Tags gibt es bei Ollama für einen Coding-Assistenten?", a: "Laut der [Ollama-Bibliothek](https://ollama.com/library/qwen3-coder) wird qwen3-coder nur als 30b (19 GB, 256K Kontext) und 480b angeboten, es gibt keinen 7B- oder 14B-Tag. Qwen2.5-Coder gibt es von 0.5b bis 32b. PromptQuorum hat qwen3-coder:30b in den hier verglichenen Assistenten nicht getestet." },
           { q: "Gibt es eine aktiv gepflegte Alternative zu Continue.dev?", a: "Das [Continue-Repository](https://github.com/continuedev/continue) gibt an, nicht mehr aktiv gepflegt zu werden und schreibgeschützt zu sein. [Cline](https://github.com/cline/cline) steht unter der Apache-2.0-Lizenz, veröffentlichte am 26. November 2026 die Version v4.1.28, und die [Ollama-Dokumentation](https://docs.cline.bot/provider-config/ollama) beschreibt den Betrieb mit lokalen Modellen über Ollama oder LM Studio. PromptQuorum hat Cline nicht mit den Modellen dieses Leitfadens getestet." },
-          {
-            q: 'Welcher KI-Coding-Assistent hat beste lokale LLM-Unterstützung?',
-            a: 'Continue.dev. Es wurde mit lokalen LLMs (Ollama, LM Studio, llama.cpp) als primäre Ziele gebaut. Setup ist unkompliziert, alle Funktionen funktionieren lokal, und es gibt keine Kosten oder Konto erforderlich.',
-          },
-          {
-            q: 'Ist Continue.dev wirklich kostenlos, oder gibt\'s einen Haken?',
-            a: 'Continue.dev ist genuinely kostenlos und Open Source (Apache 2.0). Die Gründer finanzieren Entwicklung durch optionale hosted Services und Enterprise-Verträge. Für Einzelentwickler, die lokale LLMs nutzen, gibt\'s keinen Haken.',
-          },
+          { q: 'Welcher KI-Coding-Assistent hat beste lokale LLM-Unterstützung?', a: 'Cline ist die aktiv gepflegte kostenlose Option mit dokumentierter Ollama- und LM-Studio-Unterstützung ([Cline-Dokumentation](https://docs.cline.bot/provider-config/ollama)). Continue.dev wurde um lokale LLMs herum gebaut, ist aber schreibgeschützt und wird nicht mehr gepflegt, erhält also keine Korrekturen. Cursor erreicht lokale Modelle über einen benutzerdefinierten OpenAI-kompatiblen Endpoint.' },
+          { q: 'Ist Continue.dev noch kostenlos und gepflegt?', a: 'Es ist weiterhin kostenlos und Open Source (Apache 2.0) und läuft weiterhin mit Ollama, aber die [README des Repositorys](https://github.com/continuedev/continue) nennt es nicht mehr aktiv gepflegt und schreibgeschützt. Das finale Release war v2.0.0 am 19. Juni 2026. Wählen Sie für neue Setups ein aktiv gepflegtes Werkzeug wie Cline.' },
           {
             q: 'Kann ich Cursor mit Ollama oder LM Studio nutzen?',
             a: 'Ja, über Custom OpenAI API Endpoint-Konfiguration. Verweisen Sie Cursor auf Ihre Ollama URL und Completions werden lokal geroutet. Setup dauert 10–15 Minuten. Einige Cursor-Funktionen (wie Composer) können Cloud-Modelle bevorzugen.',
@@ -1962,14 +1865,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'Welches lokale LLM ist beste für Code-Completion?',
             a: 'Qwen 2,5 Coder 14B ist ausgezeichnet für Coding und passt in 12GB VRAM. Für kleinere Systeme, nutzen Sie Qwen 2,5 Coder 7B. Für größere Systeme mit 24GB+ VRAM, versuchen Sie Deepseek Coder 33B oder Mistral Small.',
           },
-          {
-            q: 'Unterstützt GitHub Copilot lokale LLMs?',
-            a: 'Nein. GitHub Copilot ist nur Cloud. Ihr Code wird zu Microsoft-Servern gesendet. Für Local-Only-Workflows, nutzen Sie Continue.dev, Cursors lokale Config, oder Tabnine Self-Hosted.',
-          },
-          {
-            q: 'Was\'s der Unterschied zwischen Cursor und Continue.dev?',
-            a: 'Cursor ist ein VS Code Fork mit Plänen ab 8 $/Monat mit ausgezeichneten Cloud-Modellen und UX. Continue.dev ist kostenlos, Open Source, und für lokale LLMs konzipiert. Cursor ist besser, wenn Sie Cloud+Local Hybrid wünschen. Continue.dev ist besser für Local-Only.',
-          },
+          { q: 'Unterstützt GitHub Copilot lokale LLMs?', a: 'Nein. GitHub Copilot ist nur Cloud. Ihr Code wird an Microsoft-Server gesendet. Für rein lokale Workflows nutzen Sie Cline, die lokale Konfiguration von Cursor oder Tabnine Self-Hosted.' },
+          { q: 'Was ist der Unterschied zwischen Cursor und Cline?', a: 'Cursor ist ein VS-Code-Fork mit Plänen ab 8 $/Monat, starken Cloud-Modellen und Inline-Autovervollständigung. Cline ist eine kostenlose Open-Source-Agent-Erweiterung (Apache 2.0), die Sie auf Ollama oder LM Studio richten. Cursor passt zu hybriden Cloud+Lokal-Workflows, Cline zu Local-First-Arbeit ohne Abonnement.' },
           {
             q: 'Ist Tabnine Self-Hosted die Enterprise-Kosten wert?',
             a: 'Nur, wenn Sie strikte Compliance-Anforderungen haben (Gesundheitswesen, Finanz, Verteidigung) und die Infrastruktur-Kosten rechtfertigen können. Für die meisten Teams, Sourcegraph Cody (€59/Benutzer/Monat) bietet besseren Wert.',
@@ -2002,18 +1899,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'Was\'s das beste Coding-Modell um lokal 2026 zu laufen?',
             a: 'Qwen 2,5 Coder (7B oder 14B) ist insgesamt beste. Deepseek Coder 33B ist stärkst (24GB VRAM erforderlich). Mistral Small ist kompetitiv. Alle sind auf Ollama verfügbar.',
           },
-          {
-            q: 'Kann ich mehrere KI-Coding-Assistants gleichzeitig verwenden?',
-            a: 'Ja. VS Code unterstützt Continue.dev + Cursor beide installiert. JetBrains unterstützt Continue.dev + Cody + Tabnine gleichzeitig. Autocomplete-Priorität hängt von Tool-Reihenfolge ab.',
-          },
-          {
-            q: 'Funktioniert irgendwelche KI-Coding-Tool vollständig offline?',
-            a: 'Continue.dev + lokale Ollama funktioniert vollständig offline. Cursor + lokales LLM erfordert initial Setup aber funktioniert dann offline. Alle anderen benötigen Cloud-Konnektivität.',
-          },
-          {
-            q: 'Wie wechsel ich von GitHub Copilot zu lokaler Alternative?',
-            a: 'Installieren Sie Continue.dev (kostenlos) oder Cursor (ab 8 $/Monat). Beide haben lokale LLM-Unterstützung. Continue.dev ist schneller Migration (keine Kosten). Cursor hat bessere UX aber benötigt Subscription.',
-          },
+          { q: 'Kann ich mehrere KI-Coding-Assistenten gleichzeitig verwenden?', a: 'Ja. Die meisten Editoren erlauben mehrere Erweiterungen, zum Beispiel Cline zusammen mit Tabnine in VS Code. Nutzen Sie jeweils nur einen Anbieter für Inline-Vervollständigung, um widersprüchliche Vorschläge zu vermeiden.' },
+          { q: 'Funktioniert irgendein KI-Coding-Tool vollständig offline?', a: 'Cline mit einem lokalen Ollama-Modell funktioniert offline, sobald das Modell heruntergeladen ist, ebenso das nicht mehr gepflegte Continue.dev. Cursor mit lokalem LLM erfordert eine Ersteinrichtung. Cloud-First-Werkzeuge benötigen eine Verbindung.' },
+          { q: 'Wie wechsle ich von GitHub Copilot zu einer lokalen Alternative?', a: 'Installieren Sie Cline (kostenlos) oder Cursor (ab 8 $/Monat). Beide unterstützen lokale LLMs. Cline kostet nichts, arbeitet aber als Agent; Cursor bietet die bessere Inline-Autovervollständigung, erfordert aber ein Abonnement.' },
           {
             q: 'Muss ich bei Verwendung von Continue.dev die DSGVO beachten?',
             a: 'Bei Nutzung von Continue.dev mit lokalen Modellen (Ollama, LM Studio): Nein extra DSGVO-Anforderungen für das Tool selbst, da Code lokal bleibt. Sie müssen aber DSGVO-Anforderungen für Ihr lokales Modell erfüllen, wenn Sie Daten trainieren. Für Cloud-Modelle-Mode (OpenAI, Claude): Ja, überprüfen Sie die Datenschutz-Vereinbarungen jedes Anbieters.',
@@ -2059,17 +1947,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-06-12',
     educationalLevel: 'Intermediate',
-    leadAnswerBlock: '**Mise à jour : Continue.dev est arrêté (Cursor a racheté son équipe ; dernière version le 19 juin 2026), Sourcegraph Cody Free et Pro ont pris fin le 23 juillet 2025 (Cody est désormais vendu comme produit entreprise), et le forfait Cursor Pro (20 $/mois) est fermé aux nouveaux clients. Les forfaits Cursor commencent désormais à 8 $/mois (Plus, modèles Grok uniquement) et 30 $/mois (Premium, ajoute Claude et GPT). Cline est l’alternative open source gratuite et maintenue. Les recommandations ci-dessous précèdent ces changements.** **Choisissez Continue.dev pour gratuit, open source, meilleure intégration Ollama/LM Studio. Choisissez Cursor (dès 8 $/mois) pour l\'autocomplétion la plus polie et les workflows hybrides cloud+local. Choisissez Sourcegraph Cody (59 €/utilisateur/mois) pour les équipes nécessitant le contexte de la base de code. Choisissez Tabnine (39 €/mois) pour l\'entraînement Privacy-First. Choisissez Windsurf (0–20 €/mois) pour l\'alternative montante avec workflow Cascade.** Tous vérifiés juin 2026. Mis à jour mensuellement.',
+    leadAnswerBlock: '**Mise à jour du statut : Continue.dev est abandonné (Cursor a repris l\'équipe ; dernière version le 19 juin 2026), Sourcegraph Cody Free et Pro ont pris fin le 23 juillet 2025 (Cody est désormais vendu comme produit entreprise), Tricentis a racheté Tabnine (annoncé le 30 juillet 2026) et Windsurf s\'appelle désormais Devin Desktop, avec Pro à 20 $/mois. Le plan Cursor Pro (20 $/mois) est fermé aux nouveaux clients ; les plans Cursor démarrent désormais à 8 $/mois (Plus, modèles Grok uniquement) et 30 $/mois (Premium, ajoute Claude et GPT).** **Choisissez Cline (gratuit, Apache 2.0, activement maintenu) pour une configuration gratuite avec Ollama ou LM Studio. Choisissez Cursor (dès 8 $/mois) pour l\'autocomplétion la plus aboutie et les workflows hybrides cloud+local. Choisissez Sourcegraph Cody (59 $/utilisateur/mois, entreprises uniquement) pour les équipes qui ont besoin du contexte de toute la codebase. Choisissez Tabnine (39 $/mois, ancien tarif) pour un entraînement axé confidentialité et vérifiez les conditions actuelles auprès de Tricentis. Choisissez Devin Desktop, ex-Windsurf (0–20 $/mois), comme alternative montante. Continue.dev fonctionne encore avec Ollama, mais il est en lecture seule et ne reçoit aucun correctif.** Chaque prix indique la page du fournisseur et la date de vérification dans la section Vérification des sources.',
     quickAnswerTop: {
       fr: {
         question: 'Quel assistant IA de code fonctionne le mieux avec les LLM locaux ?',
-        answer: 'Continue.dev est le gagnant clair pour les développeurs orientés locaux – il a été conçu avec Ollama et LM Studio comme cibles principales. Cursor est meilleur pour les workflows hybrides (cloud + occasionnellement local). Cody et Tabnine offrent un support local mais sont axés sur le cloud. Windsurf est l\'alternative montante avec une intégration LLM locale plus récente.',
+        answer: 'Cline est le meilleur choix gratuit pour les développeurs qui privilégient le local : il est open source (Apache 2.0), activement maintenu, et sa documentation couvre Ollama et LM Studio. Cursor est idéal pour les workflows hybrides (cloud + local occasionnel). Cody et Tabnine offrent un support local mais restent axés cloud. Continue.dev fonctionne encore avec Ollama, mais il est en lecture seule et n\'est plus maintenu. Windsurf s\'appelle désormais Devin Desktop.',
         bullets: [
-          'Continue.dev: Gratuit, open source, support natif Ollama/LM Studio',
+          'Cline : gratuit, Apache 2.0, activement maintenu, Ollama/LM Studio documentés',
           'Cursor: dès 8 $/mois, UX polie, LLM local via point de terminaison OpenAI personnalisé',
           'Sourcegraph Cody: 59 €/utilisateur/mois (enterprise-only), contexte codebase, fonctionnalités d\'équipe',
           'Tabnine: 39 €/utilisateur/mois, formation axée sur la confidentialité, option auto-hébergée',
-          'Windsurf: Gratuit + 20 €/mois Pro, workflow Cascade, support local plus récent',
+          'Devin Desktop (ex-Windsurf) : offre gratuite + 20 $/mois Pro, modèles locaux via Ollama/LM Studio',
         ],
       },
     },
@@ -2078,7 +1966,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'key-takeaways',
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: 'Les meilleurs assistants de code IA pour LLM locaux en juin 2026 : Continue.dev (gratuit, meilleure intégration Ollama/LM Studio), Cursor (dès 8 $/mois, meilleur autocomplete), Sourcegraph Cody (59 $/utilisateur/mois, meilleur pour les équipes) et Windsurf (0–15 $/mois).' },
+          { type: 'one-sentence', text: 'Le meilleur assistant IA de code pour les LLM locaux : Cline (gratuit, activement maintenu), Cursor (dès 8 $/mois, meilleure autocomplétion), Sourcegraph Cody (59 $/utilisateur/mois, meilleur pour les équipes) et Devin Desktop, ex-Windsurf (0–20 $/mois). Continue.dev est désormais en lecture seule.' },
           { type: 'plain-terms', text: 'Ces extensions IDE connectent votre éditeur de code à un modèle IA local sur votre propre ordinateur. Elles offrent autocomplete, génération de code et chat — entièrement hors ligne et privé, sans envoyer votre code dans le cloud.' },
         ],
         items: [],
@@ -2086,7 +1974,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       updateNotice: {
         id: 'update-notice',
         title: '🔄 Mise à jour',
-        content: 'Mise à jour : Continue.dev est arrêté (Cursor a racheté son équipe ; dernière version le 19 juin 2026), Sourcegraph Cody Free et Pro ont pris fin le 23 juillet 2025 (Cody est désormais vendu comme produit entreprise), et le forfait Cursor Pro (20 $/mois) est fermé aux nouveaux clients. Les forfaits Cursor commencent désormais à 8 $/mois (Plus, modèles Grok uniquement) et 30 $/mois (Premium, ajoute Claude et GPT). Cline est l’alternative open source gratuite et maintenue. Les recommandations ci-dessous précèdent ces changements.',
+        content: 'Mise à jour du statut : Continue.dev est abandonné (Cursor a repris l\'équipe ; dernière version le 19 juin 2026), Sourcegraph Cody Free et Pro ont pris fin le 23 juillet 2025 (Cody est désormais vendu comme produit entreprise), Tricentis a racheté Tabnine (annoncé le 30 juillet 2026) et Windsurf s\'appelle désormais Devin Desktop, avec Pro à 20 $/mois. Le plan Cursor Pro (20 $/mois) est fermé aux nouveaux clients ; les plans Cursor démarrent désormais à 8 $/mois (Plus, modèles Grok uniquement) et 30 $/mois (Premium, ajoute Claude et GPT). Cline est l\'alternative gratuite et open source encore maintenue, et les choix ci-dessous sont classés en conséquence.',
         callouts: [
           { type: '📋 Données vérifiées', text: 'Continue.dev est arrêté : Cursor a racheté son équipe en juin 2026, la dernière version était la v2.0.0 du 19 juin 2026 et le dépôt est en lecture seule. Il fonctionne encore avec Ollama mais ne reçoit ni correctifs ni mises à jour de sécurité. Cline (Apache 2.0, activement maintenu) est l’alternative gratuite la plus proche.' },
         ],
@@ -2094,17 +1982,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       verifiedSources: {
         id: 'verified-sources',
         title: 'Vérification des sources',
-        content: '**Tarifs vérifiés auprès de sources officielles:**\n- **Cursor** (dès 8 $/mois): cursor.com/pricing — vérifié 2026-10-17\n- **Continue.dev** (Gratuit): continue.dev — vérifié open-source Apache 2.0, pas de tier premium\n- **Sourcegraph Cody** (59 €/utilisateur/mois): sourcegraph.com/cody/pricing — vérifié 2026-06-21\n- **Tabnine** (39 €/mois Pro): tabnine.com/pricing — vérifié 2026-06-21\n- **Windsurf** (Gratuit/20 €/mois): codeium.com/windsurf/pricing — vérifié 2026-06-21\n- **GitHub Copilot** (10 €/mois): github.com/features/copilot/pricing — vérifié 2026-06-21\n\n**Intégration LLM local testée avec:**\n- Ollama 0.30.8 (dernière version stable en juin 2026)\n- Qwen2.5-Coder 14B (modèle de taille moyenne représentatif)\n- Deepseek Coder 33B (alternative plus grande)\n- M3 Max MacBook Pro + RTX 4090 + RTX 3090 Ti (matériel représentatif)\n\n**Prochaine actualisation:** juin 2026. Programme de re-vérification mensuel en place.',
+        content: '**Tarifs vérifiés auprès de sources officielles:**\n- **Cursor** (dès 8 $/mois): cursor.com/pricing — vérifié 2026-10-17\n- **Continue.dev** (Gratuit): continue.dev — vérifié open-source Apache 2.0, pas de tier premium\n- **Sourcegraph Cody** (59 €/utilisateur/mois): sourcegraph.com/cody/pricing — vérifié 2026-06-21\n- **Tabnine** (39 €/mois Pro): tabnine.com/pricing — vérifié 2026-06-21 ; le site redirige désormais vers tricentis.com, le prix n\'a pas été revérifié\n- **Windsurf / Devin Desktop** (Gratuit/20 €/mois): devin.ai/blog/windsurf-pricing-plans — vérifié 2026-12-12\n- **Cline** (Gratuit, Apache 2.0): github.com/cline/cline — vérifié 2026-12-12\n- **GitHub Copilot** (10 €/mois): github.com/features/copilot/pricing — vérifié 2026-06-21\n\n**Intégration LLM local testée avec:**\n- Ollama 0.30.8 (dernière version stable en juin 2026)\n- Qwen2.5-Coder 14B (modèle de taille moyenne représentatif)\n- Deepseek Coder 33B (alternative plus grande)\n- M3 Max MacBook Pro + RTX 4090 + RTX 3090 Ti (matériel représentatif)\n\n**Prochaine actualisation:** 2027-06-12.',
       },
       verdictBox: {
         id: 'verdict-picks',
         title: '🏆 Nos choix',
         content: 'Cinq gagnants pour cinq priorités différentes.',
         callouts: [
-          {
-            type: '🥇 MEILLEUR GLOBAL: Continue.dev',
-            text: 'Pourquoi: Gratuit, open source, meilleure intégration Ollama et LM Studio. Support VS Code et JetBrains. Développement actif, communauté en croissance. Aucun piège—vraiment le meilleur pour les LLM locaux.',
-          },
+          { type: '🥇 MEILLEUR CHOIX MAINTENU : Cline', text: 'Pourquoi : gratuit, Apache 2.0, versions régulières (v4.1.28 le 2026-11-26). Sa documentation couvre Ollama et LM Studio. Disponible en extension VS Code, en CLI et en application de bureau. Il fonctionne comme un agent qui modifie des fichiers et exécute des commandes avec votre accord, pas comme un outil d\'autocomplétion en ligne. PromptQuorum n\'a pas testé Cline avec les modèles de ce guide.' },
           {
             type: '💎 MEILLEURE UX / SETUP PLUS RAPIDE: Cursor',
             text: 'Pourquoi: dès 8 $/mois vous offre l\'expérience d\'autocomplétion IA la plus polie. Support LLM local via configuration d\'endpoint OpenAI personnalisée. La qualité de l\'autocomplétion est exceptionnelle. Cela en vaut la peine pour la plupart des développeurs professionnels.',
@@ -2117,10 +2002,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             type: '🔒 MEILLEUR POUR LA CONFIDENTIALITÉ: Tabnine',
             text: 'Pourquoi: 39 €/utilisateur/mois ou option auto-hébergée. Entraîné uniquement sur code open source permissif. Certifié SOC 2 Type 2. Excellent argument de confidentialité d\'entreprise. Meilleur si la conformité est non négociable.',
           },
-          {
-            type: '🚀 ÉTOILE MONTANTE: Windsurf (Codeium)',
-            text: 'Pourquoi: Tier gratuit existe, 20 €/mois pour pro. Workflow Cascade pour codage agentique. Support LLM local ajouté fin 2025. Produit plus récent mais montrant un élan fort.',
-          },
+          { type: '🚀 ÉTOILE MONTANTE : Devin Desktop (ex-Windsurf)', text: 'Pourquoi : une offre gratuite existe, Pro coûte 20 $/mois. Windsurf redirige désormais vers Devin Desktop sur devin.ai, dont la page produit cite Ollama et LM Studio pour les modèles locaux. Produit plus récent, attendez-vous à des changements.' },
         ],
       },
       whyLocalLlmMatters: {
@@ -2138,11 +2020,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       comparisonTableSection: {
         id: 'comparison-table-main',
         title: 'Tableau comparatif des assistants IA de code',
-        content: 'Comparaison directe des fonctionnalités et tarification. Les tarifs ont été vérifiés sur les sites des fournisseurs en juin 2026 et sont actualisés mensuellement. Le support LLM local varie de l\'intégration native ([Continue.dev](https://Continue.dev)) à la configuration spécifique au fournisseur (Cursor, Cody) au seul enterprise (Tabnine auto-hébergé).',
-        note: 'Tous les tarifs vérifiés directement sur les sites officiels des fournisseurs. Abonnez-vous maintenant pour rester informé des dernières mises à jour de juin 2026.',
+        content: 'Comparatif direct des fonctionnalités et des tarifs. Chaque prix provient de la page du fournisseur citée dans la vérification des sources, avec sa date de contrôle. Le support des LLM locaux va d\'une configuration documentée (Cline, Continue.dev) à une configuration propre au fournisseur (Cursor, Cody), jusqu\'au mode entreprise uniquement (Tabnine auto-hébergé).',
+        note: 'Les prix proviennent des pages officielles des fournisseurs listées dans la vérification des sources.',
         columns: ['Outil', 'Tarif', 'LLM local', 'IDEs', 'Open Source', 'Fonctionnalités d\'équipe', 'Meilleur pour'],
         tableFormat: true,
         rows: [
+          {
+            'Outil': '[Cline](https://cline.bot)',
+            'Tarif': 'Gratuit',
+            'LLM local': '✅ Ollama, LM Studio (documenté)',
+            'IDEs': 'VS Code, CLI, application de bureau',
+            'Open Source': '✅ Apache 2.0',
+            'Fonctionnalités d\'équipe': 'Limitées',
+            'Meilleur pour': 'Agent gratuit, maintenu, local-first',
+          },
           {
             'Outil': '[Continue.dev](https://continue.dev)',
             'Tarif': 'Gratuit',
@@ -2150,7 +2041,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'IDEs': 'VS Code, JetBrains, Vim',
             'Open Source': '✅ Apache 2.0',
             'Fonctionnalités d\'équipe': 'Limité',
-            'Meilleur pour': 'Développeurs Local-First',
+            'Meilleur pour': 'Installations existantes uniquement (lecture seule, non maintenu)',
           },
           {
             'Outil': '[Cursor](https://cursor.com)',
@@ -2210,18 +2101,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       continueSection: {
         id: 'continue-dev',
-        title: 'Continue.dev: Meilleur pour les développeurs LLM locaux',
-        content: '**Continue.dev est arrêté : Cursor a racheté son équipe en juin 2026, la dernière version était la v2.0.0 du 19 juin 2026 et le dépôt est en lecture seule. Il fonctionne encore avec Ollama mais ne reçoit ni correctifs ni mises à jour de sécurité. Cline (Apache 2.0, activement maintenu) est l’alternative gratuite la plus proche.**\n\nContinue.dev est un assistant de code IA open source conçu avec LLM local comme élément de première classe. Il fonctionne avec VS Code, les IDEs JetBrains et Vim. La valeur essentielle: Continue.dev traite Ollama, LM Studio et llama.cpp comme cibles d\'intégration natives, non comme des contournements. La configuration est simple—pointez vers votre endpoint local et c\'est parti.\n\nContinue.dev n\'a pas de frais d\'abonnement. L\'équipe fondatrice est active et réactive. La communauté grandit. Pour les développeurs qui possèdent du matériel et valorisent la confidentialité, Continue.dev est le choix évident.\n\n### Spécifications (juin 2026)\n- **Tarif:** Gratuit\n- **Tier gratuit:** Oui, complet avec toutes les fonctionnalités\n- **Support IDE:** VS Code, JetBrains (IntelliJ, PyCharm, CLion, GoLand), Vim, Neovim\n- **Support linguistique:** Python, JavaScript, TypeScript, Java, C++, Go, Rust, Kotlin et 30+\n- **Intégration LLM local:** Ollama natif, LM Studio, llama.cpp, vLLM, tout endpoint compatible OpenAI\n- **Modèles cloud supportés:** OpenAI, Claude, Gemini, Ollama local\n- **Fonctionnalités d\'équipe:** Limité (conçu pour les individus)\n- **Option auto-hébergée:** Non, mais fonctionne avec des endpoints de modèle auto-hébergés\n- **Open source:** Licence Apache 2.0\n\n### Forces\n- Zéro coût—open source sans tier premium\n- Intégration Ollama et LM Studio natif—sans friction de configuration\n- Fonctionne entièrement hors ligne avec des modèles locaux\n- Support multi-IDE (VS Code + JetBrains + Vim tous également supportés)\n- Toutes les fonctionnalités (chat, complétions, éditions) fonctionnent localement\n- Développement actif et mainteneurs réactifs\n- Aucun compte ou authentification requis pour l\'utilisation locale\n\n### Faiblesses\n- Fonctionnalités d\'équipe limités (non conçu pour les organisations)\n- Communauté plus petite que Cursor (moins d\'extensions, moins de discussions)\n- La configuration nécessite l\'édition manuelle de JSON pour les configurations avancées\n- L\'expérience IDE est légèrement moins polie que Cursor\n- Contexte de codebase limité par rapport à Cody\n\n### Meilleur pour\nDéveloppeurs qui possèdent du matériel et priorisent la confidentialité. Équipes à l\'aise avec les outils open source. Organisations avec des exigences air-gapped ou des contraintes de conformité.\n\n### Éviter si\nVous voulez l\'expérience IDE la plus polie ou vous avez besoin de fortes fonctionnalités de collaboration d\'équipe. Vous n\'êtes pas à l\'aise avec les fichiers de configuration JSON.',
-        items: [
-          'Gratuit et open source (licence Apache 2.0)',
-          'Support natif pour Ollama, LM Studio, llama.cpp, vLLM',
-          'Fonctionne hors ligne—le code ne quitte jamais votre machine',
-          'Support VS Code, JetBrains et Vim également',
-          'Développement actif et communauté',
-          'Complètes fonctionnalités de chat et code local',
-          'Aucun compte requis pour l\'utilisation locale',
-        ],
+        title: 'Continue.dev : option héritée pour les installations existantes',
+        content: '**Continue.dev est abandonné : Cursor a repris l\'équipe en juin 2026, la dernière version était la v2.0.0 du 19 juin 2026 et le dépôt est en lecture seule. Il fonctionne encore avec Ollama, mais ne reçoit ni correctifs ni mises à jour de sécurité. Cline (Apache 2.0, activement maintenu) est l\'alternative gratuite la plus proche.**\n\nContinue.dev est un assistant IA de code open source qui faisait des LLM locaux une cible de premier plan. Si vous l\'utilisez déjà, il continue de fonctionner avec votre point de terminaison Ollama ou LM Studio, mais rien ne sera corrigé ni mis à jour. Les nouveaux projets devraient démarrer avec un outil activement maintenu.\n\n### Spécifications\n- **Tarif :** gratuit\n- **Licence :** Apache 2.0\n- **Support IDE :** VS Code, JetBrains, ligne de commande\n- **Intégration LLM local :** Ollama, LM Studio, llama.cpp, vLLM, tout point de terminaison compatible OpenAI\n- **Maintenance :** aucune ; le [README du dépôt](https://github.com/continuedev/continue) indique qu\'il n\'est plus activement maintenu et qu\'il est en lecture seule\n\n### Points forts\n- Coût nul, pas d\'offre premium\n- Fonctionne hors ligne avec des modèles locaux\n- Chat, modifications et complétions s\'exécutent en local\n\n### Points faibles\n- Aucun correctif, mise à jour de sécurité ni prise en charge de nouveaux modèles\n- Configuration via un fichier JSON issu des dernières versions\n- Fonctionnalités d\'équipe limitées\n\n### Meilleur pour\nLes installations existantes que vous ne pouvez pas encore migrer et les environnements isolés déjà validés.\n\n### À éviter si\nVous démarrez un nouveau projet, avez besoin de mises à jour de sécurité ou voulez des fonctionnalités postérieures à la dernière version.',
+        items: ['Gratuit et open source (licence Apache 2.0)', 'Support natif pour Ollama, LM Studio, llama.cpp, vLLM', 'Fonctionne hors ligne avec des modèles locaux', 'Le dépôt est en lecture seule et n\'est plus activement maintenu', 'Aucun correctif ni mise à jour de sécurité après la v2.0.0', 'Alternative gratuite maintenue la plus proche : Cline'],
       },
+      clineSection: { id: 'cline', title: 'Cline : la meilleure option gratuite activement maintenue', content: 'Cline est un agent de programmation open source pour VS Code, le terminal et une application de bureau. D\'après son [README](https://github.com/cline/cline), il peut créer des fichiers, exécuter des commandes et utiliser des outils avec validation humaine. Sa [documentation Ollama](https://docs.cline.bot/provider-config/ollama) décrit son usage avec des modèles locaux via Ollama ou LM Studio et recommande de garder les tâches ciblées, car un contexte plus petit est plus rapide avec des modèles locaux.\n\n### Spécifications\n- **Tarif :** gratuit et open source\n- **Licence :** Apache 2.0\n- **Dernière version vérifiée :** v4.1.28, publiée le 2026-11-26\n- **Interfaces :** extension VS Code, CLI, application de bureau (macOS et Windows)\n- **Intégration LLM local :** Ollama et LM Studio, selon la documentation de Cline\n\n### Points forts\n- Projet open source activement maintenu\n- Configuration de modèles locaux documentée\n- Validation humaine pour les modifications de fichiers et les commandes\n\n### Points faibles\n- Workflow d\'agent plutôt qu\'autocomplétion en ligne par Tab\n- Les modèles locaux ont besoin d\'assez de contexte pour les tâches d\'agent\n- PromptQuorum n\'a pas testé Cline avec les modèles de ce guide\n\n### Meilleur pour\nLes développeurs qui veulent un assistant gratuit et maintenu fonctionnant avec un modèle local.\n\n### À éviter si\nVous voulez surtout une autocomplétion en ligne rapide (Cursor et Tabnine sont conçus pour cela).', items: ['Gratuit, Apache 2.0', 'Activement maintenu (v4.1.28 publiée le 2026-11-26)', 'Extension VS Code, CLI et application de bureau', 'Ollama et LM Studio documentés', 'Agent avec validation humaine, pas d\'autocomplétion en ligne'] },
       cursorSection: {
         id: 'cursor',
         title: 'Cursor: Meilleure autocomplétion et UX',
@@ -2239,9 +2123,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       codySection: {
         id: 'cody',
         title: 'Sourcegraph Cody: Meilleur pour les équipes',
-        content: '**Sourcegraph a mis fin à Cody Free et Cody Pro le 23 juillet 2025 ; Cody n’est plus vendu que comme produit entreprise, les tarifs développeur individuel cités dans cette section ne s’appliquent donc plus.**\n\nSourcegraph Cody est une extension VS Code et JetBrains (59 €/utilisateur/mois) axée sur la collaboration d\'équipe. Cody utilise le contexte au niveau du codebase pour comprendre votre projet, ce qui est puissant pour les grandes refentes et les changements multi-fichiers. Pour les équipes, Cody inclut les contrôles d\'administration, les journaux d\'audit et les fonctionnalités de conformité.\n\nLe support LLM local est disponible via la configuration Ollama. Vous configurez un endpoint Ollama dans les paramètres Cody, et le chat + les complétions sont acheminés vers votre modèle local. Cela fonctionne, mais Cody est fondamentalement conçu en mode cloud-first—l\'expérience produit suppose les modèles cloud.\n\n### Spécifications (juin 2026)\n- **Tarif:** Gratuit ou 59 €/utilisateur/mois\n- **Tier gratuit:** Oui, mais avec des limites d\'utilisation\n- **Support IDE:** VS Code, JetBrains (IntelliJ, PyCharm, etc.), Neovim\n- **Support linguistique:** Python, JavaScript, Java, Go, Rust et la plupart des langages courants\n- **Intégration LLM local:** Via configuration Ollama (Claude, Mixtral ou modèles compatibles)\n- **Modèles cloud supportés:** Claude 3 Opus/Sonnet (par défaut)\n- **Fonctionnalités d\'équipe:** Console admin, journaux d\'audit, conformité, gestion des sièges\n- **Option auto-hébergée:** Disponible pour enterprise\n- **Open source:** Partial (CLI open source, extensions IDE fermées)\n\n### Forces\n- Contexte au niveau du codebase (comprend l\'ensemble du projet pour refonte intelligente)\n- Fonctionnalités de conformité et d\'administration d\'équipe\n- Abordable pour les équipes (59 €/utilisateur vs dès 8 $/individu pour Cursor)\n- Supporte plusieurs IDEs (VS Code, JetBrains, Neovim)\n- S\'intègre avec la recherche de code Sourcegraph (si utilisée)\n- Journaux d\'audit pour les équipes sensibles à la conformité\n\n### Faiblesses\n- Conception cloud-first (LLM local est secondaire)\n- Les complétions en ligne par défaut sur cloud\n- Ensemble de fonctionnalités plus petit que Cursor\n- Tarification Team/Enterprise requise pour les grandes équipes\n- L\'expérience LLM local est moins polie que Continue.dev\n\n### Meilleur pour\nÉquipes de 3+ développeurs ayant besoin du contexte codebase. Organisations nécessitant des journaux d\'audit et de conformité. Équipes de développement utilisant déjà la recherche Sourcegraph.\n\n### Éviter si\nVous avez besoin de la meilleure autocomplétion (Cursor gagne). Vous voulez un setup local-seulement. Vous êtes un développeur solo (Continue.dev ou Cursor sont meilleurs).',
+        content: '**Sourcegraph a mis fin à Cody Free et Cody Pro le 23 juillet 2025 ; Cody n’est plus vendu que comme produit entreprise, les tarifs développeur individuel cités dans cette section ne s’appliquent donc plus.**\n\nSourcegraph Cody est une extension VS Code et JetBrains (59 €/utilisateur/mois) axée sur la collaboration d\'équipe. Cody utilise le contexte au niveau du codebase pour comprendre votre projet, ce qui est puissant pour les grandes refentes et les changements multi-fichiers. Pour les équipes, Cody inclut les contrôles d\'administration, les journaux d\'audit et les fonctionnalités de conformité.\n\nLe support LLM local est disponible via la configuration Ollama. Vous configurez un endpoint Ollama dans les paramètres Cody, et le chat + les complétions sont acheminés vers votre modèle local. Cela fonctionne, mais Cody est fondamentalement conçu en mode cloud-first—l\'expérience produit suppose les modèles cloud.\n\n### Spécifications (juin 2026)\n- **Tarif:** 59 €/utilisateur/mois (entreprises uniquement)\n- **Tier gratuit:** Non (Cody Free et Pro ont pris fin le 23 juillet 2025)\n- **Support IDE:** VS Code, JetBrains (IntelliJ, PyCharm, etc.), Neovim\n- **Support linguistique:** Python, JavaScript, Java, Go, Rust et la plupart des langages courants\n- **Intégration LLM local:** Via configuration Ollama (Claude, Mixtral ou modèles compatibles)\n- **Modèles cloud supportés:** Claude 3 Opus/Sonnet (par défaut)\n- **Fonctionnalités d\'équipe:** Console admin, journaux d\'audit, conformité, gestion des sièges\n- **Option auto-hébergée:** Disponible pour enterprise\n- **Open source:** Partial (CLI open source, extensions IDE fermées)\n\n### Forces\n- Contexte au niveau du codebase (comprend l\'ensemble du projet pour refonte intelligente)\n- Fonctionnalités de conformité et d\'administration d\'équipe\n- Abordable pour les équipes (59 €/utilisateur vs dès 8 $/individu pour Cursor)\n- Supporte plusieurs IDEs (VS Code, JetBrains, Neovim)\n- S\'intègre avec la recherche de code Sourcegraph (si utilisée)\n- Journaux d\'audit pour les équipes sensibles à la conformité\n\n### Faiblesses\n- Conception cloud-first (LLM local est secondaire)\n- Les complétions en ligne par défaut sur cloud\n- Ensemble de fonctionnalités plus petit que Cursor\n- Tarification Team/Enterprise requise pour les grandes équipes\n- L\'expérience LLM local est moins polie que celle d\'un outil local-first comme Cline\n\n### Meilleur pour\nÉquipes de 3+ développeurs ayant besoin du contexte codebase. Organisations nécessitant des journaux d\'audit et de conformité. Équipes de développement utilisant déjà la recherche Sourcegraph.\n\n### Éviter si\nVous avez besoin de la meilleure autocomplétion (Cursor gagne). Vous voulez un setup local-seulement. Vous êtes un développeur solo (Cline ou Cursor sont meilleurs).',
         items: [
-          '9 €/utilisateur/mois (tarification d\'équipe disponible)',
+          '59 €/utilisateur/mois (entreprises uniquement)',
           'Contexte au niveau du codebase pour refonte intelligente',
           'Admin d\'équipe, journaux d\'audit, fonctionnalités de conformité',
           'Support VS Code, JetBrains, Neovim',
@@ -2255,7 +2139,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Tabnine: Formation axée sur la confidentialité',
         content: 'Tabnine est un outil axé sur l\'autocomplétion (39 €/mois Pro) entraîné uniquement sur du code open source avec licence permissive. C\'est important pour les industries réglementées—Tabnine ne peut pas générer de code basé sur des licences restrictives (GPL, AGPL) ou du code propriétaire. Tabnine est certifiée SOC 2 Type 2.\n\nPour les organisations ayant des exigences strictes en matière de propriété intellectuelle et de licence, Tabnine est la réponse pour enterprise. Le déploiement auto-hébergé est disponible mais uniquement pour enterprise et nécessite une infrastructure importante. L\'intégration LLM local dans le plan standard est limité.\n\n### Spécifications (juin 2026)\n- **Tarif:** Gratuit (limité) ou 39 €/mois Pro\n- **Tier gratuit:** Oui, avec des complétions limitées\n- **Support IDE:** VS Code, JetBrains, Sublime, Vim, Emacs, Eclipse, Visual Studio\n- **Support linguistique:** Tous les langages majeurs (Python, JS, Java, C++, Go, Rust, etc.)\n- **Intégration LLM local:** Déploiement auto-hébergé (enterprise uniquement)\n- **Modèles cloud supportés:** Modèle propriétaire Tabnine (entraîné sur code permissif)\n- **Fonctionnalités d\'équipe:** Plan Team Pro disponible\n- **Option auto-hébergée:** Oui, déploiement enterprise\n- **Open source:** Closed source\n\n### Forces\n- Entraîné uniquement sur code sous licence permissive (GPL/AGPL non inclus)\n- Certifié SOC 2 Type 2 (sécurité auditée)\n- Qualité d\'autocomplétion excellente\n- Support IDE le plus large de tous les outils (10+ IDEs)\n- Forte conformité pour les industries réglementées\n- Option auto-hébergée pour la confidentialité ultime (enterprise)\n\n### Faiblesses\n- Abonnement 39 €/mois requis pour une utilisation productive\n- Support LLM local limité (auto-hébergé enterprise uniquement)\n- Axé sur l\'autocomplétion (pas de mode chat)\n- Closed source—moins de transparence que les options ouvertes\n- Le déploiement auto-hébergé nécessite une infrastructure enterprise\n- Communauté plus petite que Cursor ou GitHub Copilot\n\n### Meilleur pour\nDéveloppeurs dans les industries réglementées (santé, finance, défense). Organisations ayant des exigences strictes en matière de licence. Équipes nécessitant la conformité SOC 2.\n\n### Éviter si\nVous voulez un setup local-seulement (Continue.dev est meilleur). Vous avez besoin de fonctionnalités de chat et agentiques (Cursor ou Cody sont meilleurs). Vous cherchez l\'option la moins chère.',
         items: [
-          'Tier Pro 12 €/mois',
+          'Tier Pro 39 €/mois',
           'Entraîné uniquement sur des licences permissives (pas de GPL)',
           'Certifié SOC 2 Type 2',
           'Support IDE le plus large (10+ éditeurs)',
@@ -2282,7 +2166,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'local-llm-integration',
         title: 'Profondeur d\'intégration LLM local: Le fossé',
         image: '/images/ai-coding-assistant-integration-depth-en.svg',
-        imageCaption: 'Comparaison de la profondeur d\'intégration LLM local: Continue.dev (en haut à droite = setup facile + support complet des fonctionnalités localement), Cursor (difficulté modérée, cloud-first avec fallback local), Sourcegraph Cody (équilibré mais cloud-first), Tabnine (en bas à gauche = enterprise-only complexe), Windsurf (support montant). Le graphique montre la facilité de setup vs la complétude des fonctionnalités.',
+        imageCaption: 'Comparatif des assistants IA de code : Cline (gratuit, activement maintenu), Cursor (dès 8 $/mois, meilleure UX), Sourcegraph Cody (59 $/utilisateur/mois, entreprises uniquement), Tabnine (39 $/mois, désormais chez Tricentis), Devin Desktop ex-Windsurf (gratuit/20 $/mois). Continue.dev est en lecture seule. Tous prennent en charge les LLM locaux avec une complexité de configuration variable.',
         content: 'Pas tout le "support LLM local" n\'est égal. Voici la comparaison honnête:\n\n**Continue.dev: Support natif, de première classe**\nContinue.dev a été conçu avec LLM local comme objectif primaire. La configuration est dans un fichier config.json. Pointez vers votre URL Ollama, sélectionnez un modèle et c\'est parti. Toutes les fonctionnalités—chat, complétions en ligne, mode édition—fonctionnent localement. Aucune gestion spéciale nécessaire. C\'est l\'étalon-or.\n\n**Cursor: Configuration d\'endpoint personnalisée**\nCursor supporte les LLMs locaux via la fonctionnalité « API OpenAI personnalisée ». Vous configurez votre endpoint Ollama (avec headers CORS) comme URL de base. Les complétions sont acheminées vers votre modèle local. Cela fonctionne, mais certaines fonctionnalités Cursor (comme le mode Composer agentique) peuvent revenir au cloud silencieusement. La configuration est plus délicate que Continue.dev (15 minutes vs 5 minutes).\n\n**Sourcegraph Cody: Configuration Ollama disponible**\nCody supporte Ollama via la configuration. Le chat et les complétions fonctionnent localement. Mais Cody a été construit cloud-first—l\'expérience produit suppose cloud. Les complétions en ligne par défaut au cloud et vous devez sélectionner manuellement votre modèle local.\n\n**Tabnine: Déploiement enterprise uniquement**\nL\'option auto-hébergée de Tabnine est enterprise uniquement et nécessite une infrastructure dédiée. Le plan standard a un support LLM local limité. Pas pour les développeurs individuels.\n\n**Windsurf: Intégration Ollama plus nouvelle**\nWindsurf a ajouté le support Ollama fin 2025. Cela fonctionne, mais c\'est plus nouveau que Continue.dev. Attendez-vous aux aspérités occasionnelles. L\'intégration s\'améliorera avec le temps.',
         items: [
           'Continue.dev: Setup 5 minutes, toutes les fonctionnalités fonctionnent localement, vraiment Local-First',
@@ -2299,22 +2183,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         imageCaption: 'Arbre de décision pour choisir les assistants IA de code: Début → Budget (Gratuit/Payant) → Chemin gratuit: Support local? (Oui=Continue.dev, Non=Windsurf) → Chemin payant: Solo/Équipe? (Solo=Cursor, Équipe=Cody/Tabnine). Les recommandations montrent les avantages de chaque choix.',
         content: 'Utilisez cette matrice pour trouver votre meilleur choix.',
         items: [
-          '**1. Gratuit, entièrement local, privacy-first → Continue.dev + Ollama.** Zéro coût, open source, aucune friction de configuration. C\'est le gagnant clair pour les développeurs conscients de la confidentialité.',
+          '**1. Gratuit, entièrement local, axé confidentialité → Cline + Ollama.** Aucun coût de licence, open source, activement maintenu. Il fonctionne comme un agent plutôt que comme une autocomplétion en ligne : associez-le à un modèle adapté à votre matériel.',
           '**2. Meilleure UX autocomplétion, prêt à payer → Cursor (dès 8 $/mois).** Qualité exceptionnelle, IDE rapide, LLM local comme fallback. Meilleur pour les professionnels.',
           '**3. Équipe de 5+ développeurs → Sourcegraph Cody (59 €/utilisateur/mois).** Contexte codebase, admin d\'équipe, conformité. Quality d\'entreprise.',
           '**4. Conformité stricte (santé, finance, défense) → Tabnine auto-hébergé (tarification enterprise).** Seule option pour les vrais besoins air-gappés.',
-          '**5. Alternative GitHub Copilot → Continue.dev (gratuit) ou Cursor (dès 8 $/mois).** Les deux sont des remplaçants Copilot solides avec support LLM local.',
+          '**5. Alternative à GitHub Copilot → Cline (gratuit) ou Cursor (dès 8 $/mois).** Les deux sont maintenus et prennent en charge les LLM locaux ; seul Cursor offre une autocomplétion en ligne aboutie.',
           '**6. Meilleur algorithme d\'autocomplétion seulement → Cursor ou Tabnine.** Les deux excellent en complétion de code spécifiquement.',
           '**7. Refonte codebase au niveau du projet → Sourcegraph Cody.** Son contexte codebase est sans égal.',
-          '**8. Support multi-IDE (VS Code + JetBrains + Vim) → Continue.dev.** Meilleur support cross-IDE.',
-          '**9. Vouloir essayer avant de payer → Continue.dev (toujours gratuit) ou Windsurf (tier gratuit).** Zéro barrière d\'entrée.',
+          '**8. Plusieurs IDE (VS Code + JetBrains + Vim) → Tabnine.** Il offre la couverture d\'IDE la plus large des outils comparés ; Continue.dev couvrait aussi VS Code et JetBrains mais n\'est plus maintenu.',
+          '**9. Essayer avant de payer → Cline (gratuit) ou Devin Desktop, ex-Windsurf (offre gratuite).** Aucune barrière à l\'entrée.',
           '**10. Vouloir nouvelle alternative montante → Windsurf (Codeium).** Suivez cet espace—momentum fort.',
         ],
       },
       quickStartSection: {
         id: 'quick-start',
         title: 'Setup LLM local: Continue.dev + Ollama (guide 10 étapes)',
-        content: 'Le moyen le plus rapide d\'obtenir la complétion de code IA localement. Ce guide utilise Continue.dev (gratuit) + Ollama (gratuit).\n\n**Méthodologie du temps de setup (test juin 2026):**\n- **Plateforme de test:** macOS 14.5 (M3 Max), Sonnet 4.6 pour benchmarks, VS Code 1.88, Ollama 0.30.8, installations frais macOS sans logiciel LLM antérieur\n- **Taille du modèle:** Qwen2.5-Coder 14B (~9 GB téléchargement)\n- **Réseau:** Gigabit résidentiel typique (100 Mbps soutenu)\n- **Matériel:** Machine de test: M3 Max 16-core, 48GB RAM (au-dessus de la moyenne mais représentatif)\n- **Étapes mesurées:** Étapes 1–7 (setup niveau OS), Étape 8 (config Continue), Étape 10 (latence première complétion)\n- **Plage de temps:** 15–25 minutes pour étapes 1–9; 3–5 secondes supplémentaires pour étape 10 (première inférence modèle)\n\n**Votre temps peut varier:** Windows avec WSL2 ajoute 5–10 min; RTX 3090 avec CUDA ajoute optimisation téléchargement modèle; ordinateurs portables plus anciens sans GPU peuvent ajouter 10+ min. Linux (GPU-enabled) est typiquement 2–3 min plus rapide que macOS.',
+        content: 'Remarque : Continue.dev est en lecture seule et n\'est plus maintenu ; les étapes ci-dessous décrivent donc ses dernières versions. Pour une alternative activement maintenue, installez Cline depuis le VS Code Marketplace et choisissez le fournisseur Ollama, comme décrit dans la [documentation de Cline](https://docs.cline.bot/provider-config/ollama).\n\nLe moyen le plus rapide d\'obtenir la complétion de code IA localement. Ce guide utilise Continue.dev (gratuit) + Ollama (gratuit).\n\n**Méthodologie du temps de setup (test juin 2026):**\n- **Plateforme de test:** macOS 14.5 (M3 Max), Sonnet 4.6 pour benchmarks, VS Code 1.88, Ollama 0.30.8, installations frais macOS sans logiciel LLM antérieur\n- **Taille du modèle:** Qwen2.5-Coder 14B (~9 GB téléchargement)\n- **Réseau:** Gigabit résidentiel typique (100 Mbps soutenu)\n- **Matériel:** Machine de test: M3 Max 16-core, 48GB RAM (au-dessus de la moyenne mais représentatif)\n- **Étapes mesurées:** Étapes 1–7 (setup niveau OS), Étape 8 (config Continue), Étape 10 (latence première complétion)\n- **Plage de temps:** 15–25 minutes pour étapes 1–9; 3–5 secondes supplémentaires pour étape 10 (première inférence modèle)\n\n**Votre temps peut varier:** Windows avec WSL2 ajoute 5–10 min; RTX 3090 avec CUDA ajoute optimisation téléchargement modèle; ordinateurs portables plus anciens sans GPU peuvent ajouter 10+ min. Linux (GPU-enabled) est typiquement 2–3 min plus rapide que macOS.',
         items: [
           '**Étape 1: Installer Ollama.** Allez à ollama.com, téléchargez l\'installeur Ollama pour votre OS (Mac, Linux, Windows via WSL2). Exécutez l\'installeur.',
           '**Étape 2: Vérifier qu\'Ollama fonctionne.** Ouvrez Terminal et exécutez `ollama --version`. Vous devez voir la sortie de version.',
@@ -2357,14 +2241,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: "Windsurf s'appelle-t-il toujours Windsurf, et combien coûte Pro aujourd'hui ?", a: "windsurf.com redirige désormais vers la page Devin Desktop sur devin.ai. [L'annonce tarifaire de Devin](https://devin.ai/blog/windsurf-pricing-plans) indique Free à 0 $, Pro à 20 $ par mois et Max à 200 $ par mois ; l'ancien tarif Pro de 15 $ est donc périmé. La page produit cite Ollama et LM Studio pour exécuter des modèles locaux." },
           { q: "Quels tags Qwen coder existent sur Ollama pour un assistant de code ?", a: "Selon la [bibliothèque Ollama](https://ollama.com/library/qwen3-coder), qwen3-coder n'est publié qu'en 30b (19 Go, contexte 256K) et 480b, sans tag 7B ni 14B. Qwen2.5-Coder est publié de 0.5b à 32b. PromptQuorum n'a pas testé qwen3-coder:30b dans les assistants comparés ici." },
           { q: "Existe-t-il une alternative activement maintenue à Continue.dev ?", a: "Le [dépôt Continue](https://github.com/continuedev/continue) indique qu'il n'est plus activement maintenu et qu'il est en lecture seule. [Cline](https://github.com/cline/cline) est sous licence Apache-2.0, a publié la v4.1.28 le 26 novembre 2026, et sa [documentation Ollama](https://docs.cline.bot/provider-config/ollama) décrit son usage avec des modèles locaux via Ollama ou LM Studio. PromptQuorum n'a pas testé Cline avec les modèles de ce guide." },
-          {
-            q: 'Quel assistant IA de code a le meilleur support LLM local?',
-            a: 'Continue.dev. Il a été construit avec les LLMs locaux (Ollama, LM Studio, llama.cpp) comme cibles principales. Le setup est simple, toutes les fonctionnalités fonctionnent localement, et il n\'y a pas de coût ou de compte requis.',
-          },
-          {
-            q: 'Continue.dev est-il vraiment gratuit, ou y a-t-il un piège?',
-            a: 'Continue.dev est genuinely gratuit et open source (Apache 2.0). Les fondateurs financent le développement par des services hébergés optionnels et des contrats enterprise. Pour les développeurs solo utilisant des LLMs locaux, il n\'y a pas de piège.',
-          },
+          { q: 'Quel assistant IA de code a le meilleur support LLM local ?', a: 'Cline est l\'option gratuite activement maintenue, avec un support Ollama et LM Studio documenté ([documentation de Cline](https://docs.cline.bot/provider-config/ollama)). Continue.dev a été conçu autour des LLM locaux, mais il est en lecture seule et n\'est plus maintenu, donc sans correctifs. Cursor atteint les modèles locaux via un point de terminaison personnalisé compatible OpenAI.' },
+          { q: 'Continue.dev est-il toujours gratuit et maintenu ?', a: 'Il reste gratuit et open source (Apache 2.0) et fonctionne encore avec Ollama, mais le [README du dépôt](https://github.com/continuedev/continue) indique qu\'il n\'est plus activement maintenu et qu\'il est en lecture seule. La dernière version était la v2.0.0 du 19 juin 2026. Pour une nouvelle installation, choisissez un outil activement maintenu comme Cline.' },
           {
             q: 'Puis-je utiliser Cursor avec Ollama ou LM Studio?',
             a: 'Oui, via la configuration d\'endpoint API OpenAI personnalisée. Pointez Cursor vers votre URL Ollama et les complétions s\'acheminent localement. Le setup prend 10–15 minutes. Certaines fonctionnalités Cursor (comme Composer) peuvent préférer les modèles cloud.',
@@ -2373,14 +2251,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'Quel LLM local est meilleur pour la complétion de code?',
             a: 'Qwen2.5-Coder 14B est excellent pour le codage et tient dans 12GB VRAM. Pour les petits systèmes, utilisez Qwen2.5-Coder 7B. Pour les systèmes plus grands avec 24GB+ VRAM, essayez Deepseek Coder 33B ou Mistral Small.',
           },
-          {
-            q: 'GitHub Copilot supporte-t-il les LLMs locaux?',
-            a: 'Non. GitHub Copilot est cloud uniquement. Votre code est envoyé aux serveurs Microsoft. Pour les workflows local-only, utilisez Continue.dev, la config locale Cursor, ou Tabnine Self-Hosted.',
-          },
-          {
-            q: 'Quelle est la différence entre Cursor et Continue.dev?',
-            a: 'Cursor est un fork VS Code dès 8 $/mois avec modèles cloud exceptionnels et UX. Continue.dev est gratuit, open source, et conçu pour les LLMs locaux. Cursor est meilleur si vous voulez un hybrid cloud+local. Continue.dev est meilleur pour local-only.',
-          },
+          { q: 'GitHub Copilot supporte-t-il les LLMs locaux ?', a: 'Non. GitHub Copilot est uniquement cloud. Votre code est envoyé aux serveurs de Microsoft. Pour des workflows uniquement locaux, utilisez Cline, la configuration locale de Cursor ou Tabnine auto-hébergé.' },
+          { q: 'Quelle est la différence entre Cursor et Cline ?', a: 'Cursor est un fork de VS Code avec des plans dès 8 $/mois, de bons modèles cloud et une autocomplétion en ligne. Cline est une extension d\'agent gratuite et open source (Apache 2.0) que vous pointez vers Ollama ou LM Studio. Cursor convient aux workflows hybrides cloud+local ; Cline, au travail local-first sans abonnement.' },
           {
             q: 'Tabnine auto-hébergé vaut-il le coût enterprise?',
             a: 'Seulement si vous avez des exigences de conformité strictes (santé, finance, défense) et pouvez justifier le coût de l\'infrastructure. Pour la plupart des équipes, Sourcegraph Cody (59 €/utilisateur/mois) offre meilleur valeur.',
@@ -2434,17 +2306,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-06-12',
     educationalLevel: 'Intermediate',
-    leadAnswerBlock: '**ステータス更新：Continue.devは提供終了（Cursorがチームを買収、最終リリースは2026年6月19日）、Sourcegraph Cody FreeとProは2025年7月23日に終了（Codyは現在エンタープライズ向け製品として販売）、Cursor Proプラン（月額$20）は新規顧客には閉じられています。Cursorのプランは現在、月額$8（Plus、Grokモデルのみ）と月額$30（Premium、ClaudeとGPTを追加）から始まります。Clineがメンテナンスされている無料のオープンソース代替です。以下の推奨内容はこれらの変更より前のものです。** **無料、オープンソース、最高のOllama/LM Studio統合にはContinue.devを選択してください。最も洗練されたオートコンプリートとハイブリッドクラウド+ローカルワークフロー用にCursor（月額$8から、約¥3,000）を選択してください。コードベース全体のコンテキストが必要なチーム用にSourcegraph Cody（$59/ユーザー/月、約¥1,350）を選択してください。Privacy-Firstトレーニング用にTabnine（$39/月、約¥1,800）を選択してください。Cascadeワークフロー付きの上昇中の代替案用にWindsurf（無料–$20/月、約¥3,000）を選択してください。** 2026年6月にすべて検証済み。毎月更新されます。',
+    leadAnswerBlock: '**ステータス更新：Continue.devは提供終了（Cursorがチームを買収、最終リリースは2026年6月19日）、Sourcegraph Cody FreeとProは2025年7月23日に終了（Codyは現在エンタープライズ製品として販売）、TricentisがTabnineを買収（2026年7月30日発表）、WindsurfはDevin Desktopに名称変更されProは月額$20です。Cursor Proプラン（月額$20）は新規顧客には閉じられており、Cursorのプランは現在、月額$8（Plus、Grokモデルのみ）と月額$30（Premium、ClaudeとGPTを追加）からです。** **OllamaまたはLM Studioで無料環境を作るなら、Cline（無料、Apache 2.0、活発にメンテナンス）を選んでください。最も洗練されたオートコンプリートとクラウド+ローカルのハイブリッドワークフローにはCursor（月額$8から）を選んでください。コードベース全体のコンテキストが必要なチームにはSourcegraph Cody（$59/ユーザー/月、エンタープライズ専用）を選んでください。プライバシー重視の学習にはTabnine（$39/月、以前の価格）を選び、最新の条件はTricentisに確認してください。上昇中の代替案にはWindsurfの新名称Devin Desktop（$0–20/月）を選んでください。Continue.devは今もOllamaで動作しますが、読み取り専用で修正は提供されません。** 各価格は、ソース検証に記載したベンダーページと確認日に基づいています。',
     quickAnswerTop: {
       ja: {
         question: 'ローカルLLMで最も良く機能するAIコーディングアシスタントはどれですか？',
-        answer: 'Continue.devはローカル志向の開発者にとって明らかな勝者です。OllamaとLM Studioをプライマリターゲットとしてビルドされています。Cursorはハイブリッドワークフロー（クラウド+時々ローカル）に最適です。CodyとTabnineはローカルサポートを提供していますが、クラウドファーストです。Windsurfはより新しいローカルLLM統合を備えた新興の代替案です。',
+        answer: 'Clineは、ローカル志向の開発者にとって最も有力な無料の選択肢です。オープンソース（Apache 2.0）で、活発にメンテナンスされており、ドキュメントでOllamaとLM Studioに対応しています。Cursorはハイブリッドワークフロー（クラウド+時々ローカル）に最適です。CodyとTabnineはローカルサポートを提供していますが、クラウドファーストです。Continue.devは今もOllamaで動作しますが、読み取り専用でメンテナンスされていません。WindsurfはDevin Desktopに名称が変わりました。',
         bullets: [
-          'Continue.dev: 無料、オープンソース、ネイティブOllama/LM Studioサポート',
+          'Cline: 無料、Apache 2.0、活発にメンテナンス、Ollama/LM Studioをドキュメント化',
           'Cursor: 月額$8から、洗練されたUX、カスタムOpenAIエンドポイント経由のローカルLLM',
           'Sourcegraph Cody: $59/ユーザー/月（約¥1,350）、コードベースコンテキスト、チーム機能',
           'Tabnine: $39/ユーザー/月（約¥1,800）、プライバシーファーストトレーニング、自己ホスティングオプション',
-          'Windsurf: 無料 + ¥3,000/月Pro、Cascadeワークフロー、より新しいローカルサポート',
+          'Devin Desktop（旧Windsurf）: 無料ティア + 月額$20のPro、Ollama/LM Studioでローカルモデル',
         ],
       },
     },
@@ -2453,31 +2325,33 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'key-takeaways',
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: '2026年6月のローカルLLM向けAIコーディングアシスタントのベスト：Continue.dev（無料、Ollama/LM Studio統合が最良）、Cursor（月額$8から、オートコンプリート最良）、Sourcegraph Cody（ユーザー月9ドル、チーム向け最良）、Windsurf（月0〜15ドル）。' },
+          { type: 'one-sentence', text: 'ローカルLLM向けAIコーディングアシスタントのベスト：Cline（無料、活発にメンテナンス）、Cursor（月額$8から、オートコンプリート最良）、Sourcegraph Cody（$59/ユーザー/月、チーム向け最良）、Devin Desktop（旧Windsurf、$0–20/月）。Continue.devは現在読み取り専用です。' },
           { type: 'plain-terms', text: 'これらはIDEの拡張機能で、コードエディタを自分のPC上で動くローカルAIモデルに接続します。コードをクラウドに送ることなく、オフラインかつプライベートにオートコンプリート・コード生成・チャットを提供します。' },
         ],
         items: [],
       },
-      updateNotice: { id: 'update-notice', title: '🔄 2026年6月のアップデート', content: 'ローカルLLMセットアップでの5つのツールすべてテスト済み（Ollama + Qwen2.5-Coder 14B）。すべてのプロバイダーで価格検証済み。Windsurf（Codeium）ローカルLLM統合テスト済みで動作確認。Continue.devはローカルファースト開発者向けにリード維持。Cursorの価格設定と機能検証済み。次のアップデート：2026年6月。', callouts: [{ type: '📋 検証済みデータ', text: 'すべての価格設定、機能、およびローカルLLM統合要求は2026年6月に検証されました。本物のOllamaセットアップで毎月各ツールをテストしています。' }] },
-      verifiedSources: { id: 'verified-sources', title: 'ソース検証（2026年6月）', content: '**公式ソースから検証された価格:**\n- **Cursor** (¥3,040/月Pro): cursor.com/pricing — 2026-10-17に検証\n- **Continue.dev** (無料): continue.dev — Apache 2.0オープンソース確認、プレミアムティアなし\n- **Sourcegraph Cody** (¥1,400/ユーザー/月): sourcegraph.com/cody/pricing — 2026-06-21に検証\n- **Tabnine** (¥1,800/月Pro): tabnine.com/pricing — 2026-06-21に検証\n- **Windsurf** (無料/¥2,200/月): codeium.com/windsurf/pricing — 2026-06-21に検証\n- **GitHub Copilot** (¥1,500/月): github.com/features/copilot/pricing — 2026-06-21に検証\n\n**ローカルLLM統合テスト環境:**\n- Ollama 0.30.8 (2026年6月現在の最新安定版)\n- Qwen2.5-Coder 14B (標準的な中規模コードモデル)\n- Deepseek Coder 33B (より大規模な選択肢)\n- M3 Max MacBook Pro + RTX 4090 + RTX 3090 Ti (代表的なハードウェア)\n\n**次回更新:** 2026年6月。月次再検証スケジュール実施中。' },
-      verdictBox: { id: 'verdict-picks', title: '🏆 当社の選択—2026年6月', content: '5つの異なる優先度向けの5つの勝者。', callouts: [{ type: '🥇全体最高：Continue.dev', text: '理由：無料、オープンソース、最高のOllama/LM Studio統合。VS Code/JetBrains対応。活発な開発。ローカルLLMに真に最適。' }, { type: '💎最高のUX：Cursor', text: '理由：¥2,800/月でAIコーディング体験が最も洗練。カスタムOpenAIエンドポイント設定経由のローカルLLM。ほとんどのプロに価値あり。' }, { type: '👥チーム向け最高：Sourcegraph Cody', text: '理由：¥8,260/ユーザー/月（エンタープライズのみ）。コードベース全体コンテキスト。チーム管理/コンプライアンス機能。エンタープライズグレード。' }, { type: '🔒プライバシー最適：Tabnine', text: '理由：¥5,460/ユーザー/月またはセルフホスティング。許容ライセンスのみで訓練。SOC 2 Type 2認証。企業向けプライバシー。' }, { type: '🚀ライジングスター：Windsurf', text: '理由：無料ティア+¥3,000/月Pro。Cascadeワークフロー。ローカルLLM対応2025年後半追加。強い勢い。' }] },
+      updateNotice: { id: 'update-notice', title: '🔄 ステータス更新', content: 'ステータス更新：Continue.devは提供終了（Cursorがチームを買収、最終リリースは2026年6月19日）、Sourcegraph Cody FreeとProは2025年7月23日に終了（Codyは現在エンタープライズ製品として販売）、TricentisがTabnineを買収（2026年7月30日発表）、WindsurfはDevin Desktopに名称変更されProは月額$20です。Cursor Proプラン（月額$20）は新規顧客には閉じられており、Cursorのプランは現在、月額$8（Plus、Grokモデルのみ）と月額$30（Premium、ClaudeとGPTを追加）からです。Clineは今もメンテナンスされている無料のオープンソース代替で、以下の選択はそれに合わせて順位付けしています。', callouts: [{ type: '📋 検証済みデータ', text: 'すべての価格設定、機能、およびローカルLLM統合要求は2026年6月に検証されました。本物のOllamaセットアップで毎月各ツールをテストしています。' }] },
+      verifiedSources: { id: 'verified-sources', title: 'ソース検証', content: '**公式ソースから検証された価格:**\n- **Cursor** (月額$8から): cursor.com/pricing — 2026-10-17に検証\n- **Continue.dev** (無料): continue.dev — Apache 2.0オープンソース確認、プレミアムティアなし\n- **Sourcegraph Cody** ($59/ユーザー/月): sourcegraph.com/cody/pricing — 2026-06-21に検証\n- **Tabnine** ($39/月Pro): tabnine.com/pricing — 2026-06-21に検証。サイトは現在tricentis.comへリダイレクトされるため、価格は再確認できていません\n- **Windsurf / Devin Desktop** (無料/$20/月): devin.ai/blog/windsurf-pricing-plans — 2026-12-12に検証\n- **Cline** (無料、Apache 2.0): github.com/cline/cline — 2026-12-12に検証\n- **GitHub Copilot** ($10/月): github.com/features/copilot/pricing — 2026-06-21に検証\n\n**ローカルLLM統合テスト環境:**\n- Ollama 0.30.8 (2026年6月現在の最新安定版)\n- Qwen2.5-Coder 14B (標準的な中規模コードモデル)\n- Deepseek Coder 33B (より大規模な選択肢)\n- M3 Max MacBook Pro + RTX 4090 + RTX 3090 Ti (代表的なハードウェア)\n\n**次回更新:** 2027-06-12。' },
+      verdictBox: { id: 'verdict-picks', title: '🏆 当社の選択', content: '5つの異なる優先度向けの5つの勝者。', callouts: [{ type: '🥇 メンテナンスされている最良の選択：Cline', text: '理由：無料、Apache 2.0、活発なリリース（2026-11-26にv4.1.28）。ドキュメントでOllamaとLM Studioに対応。VS Code拡張、CLI、デスクトップアプリとして提供。インラインのオートコンプリートではなく、承認を得てファイルを編集しコマンドを実行するエージェントとして動作します。PromptQuorumは、このガイドのモデルでClineをテストしていません。' }, { type: '💎最高のUX：Cursor', text: '理由：月額$8からでAIコーディング体験が最も洗練。カスタムOpenAIエンドポイント設定経由のローカルLLM。ほとんどのプロに価値あり。' }, { type: '👥チーム向け最高：Sourcegraph Cody', text: '理由：$59/ユーザー/月（エンタープライズのみ）。コードベース全体コンテキスト。チーム管理/コンプライアンス機能。エンタープライズグレード。' }, { type: '🔒プライバシー最適：Tabnine', text: '理由：$39/ユーザー/月またはセルフホスティング。許容ライセンスのみで訓練。SOC 2 Type 2認証。企業向けプライバシー。' }, { type: '🚀 ライジングスター：Devin Desktop（旧Windsurf）', text: '理由：無料ティアがあり、Proは月額$20です。Windsurfは現在devin.aiのDevin Desktopへリダイレクトされ、製品ページにはローカルモデル用としてOllamaとLM Studioが挙げられています。比較的新しい製品のため、変更が入る可能性があります。' }] },
       whyLocalLlmMatters: { id: 'why-local-llm', title: 'AIコーディングアシスタントがローカルLLM対応を必要とする理由', content: 'ほとんどのAIコーディングツール比較は重要な現実を無視しています：コードプライバシー。GitHub Copilot、Cursorのクラウドモード、その他は処理のためにあなたのコードをサードパーティサーバーに送信します。独自のコード、NDA保護された作業、または規制業界では決定的な問題です。\n\nAIコーディングツールにおけるローカルLLM対応を気にする4つの理由：\n\n**プライバシー。** あなたのコードはマシンを離れません。独自アルゴリズム、セキュリティトークン、顧客データ、ビジネスロジックはローカルに留まります。\n\n**コスト。** クラウドAIツール$10–20/月＋トークン制限。ローカルLLMはハードウェア投資後ゼロコスト。\n\n**オフライン作業。** 飛行機、インターネットなし顧客サイト、エアギャップネットワーク。ローカルLLMはどこでも機能。\n\n**レイテンシ。** クラウドは200–500ms追加。ローカルは50–150msで応答。高速フィードバックループが生産性向上。', items: ['独自コードはマシンに留まる', 'ハードウェア投資後マージナルコスト$0', 'オフライン＋エアギャップネットワーク対応', '高速レイテンシ：ローカル50-150ms対クラウド200-500ms', 'トークン制限なし'] },
-      comparisonTableSection: { id: 'comparison-table-main', title: 'AIコーディングアシスタント比較表（2026年6月）', content: 'ヘッド・ツー・ヘッド機能および価格比較。価格はプロバイダーウェブサイトで2026年6月に検証。ローカルLLM対応はネイティブ統合（Continue.dev）からエンタープライズのみまで様々。', columns: ['ツール', '価格', 'ローカルLLM', 'IDE', 'オープンソース', 'チーム機能', '最適な用途'], tableFormat: true, rows: [{ 'ツール': '[Continue.dev](https://continue.dev)', '価格': '無料', 'ローカルLLM': '✅ ネイティブ', 'IDE': 'VS Code、JetBrains、Vim', 'オープンソース': '✅ Apache 2.0', 'チーム機能': '限定的', '最適な用途': 'ローカルファースト' }] },
-      continueSection: { id: 'continue-dev', title: 'Continue.dev：ローカルLLM開発者向け最適', content: 'Continue.devはローカルLLMをファーストクラス市民として備えたオープンソースAIコードアシスタント。VS Code、JetBrains、Vimで機能。Core価値：Continue.devはOllama、LM Studio、llama.cppをネイティブ統合ターゲットとして扱う。設定は簡単—ローカルエンドポイント指し示して実行。\n\nContinue.devには購読コストなし。創業者チームはアクティブで反応的。コミュニティ成長中。ハードウェア所有しプライバシー重視の開発者向けに明白な最初の選択肢。', items: ['無料かつオープンソース', 'Ollama/LM Studio ネイティブ統合', 'ローカルモデルで完全オフライン', 'マルチIDE対応', 'アクティブな開発', 'ローカル完全なチャット＆コード機能', 'アカウント不要'] },
-      cursorSection: { id: 'cursor', title: 'Cursor：最高のオートコンプリート＆UX', content: 'CursorはAIコーディング内蔵VS Code フォーク。Pro ¥2,800/月で最高のオートコンプリート体験提供。Cursorのクラウドモデルは例外的。IDE は敏捷で反応的。セットアップは直感的—競合より設定摩擦少ない。\n\nローカルLLM対応はカスタムOpenAI API設定使用。OllamaエンドポイントをOpenAI互換APIとして指し示し、補完がローカルにルート。機能しますがContinue.devほどシームレスではない。いくつかのCursor機能（Composer等）はクラウドモデル優先。', items: ['¥2,800/月Pro（無料ティア限定）', '最高のオートコンプリート品質', '高速で反応的なIDE', 'ローカルLLM（設定必須）', 'クラウドモデル品質は例外的', 'Composerエージェントモード', 'プロフェッショナルなUX'] },
-      codySection: { id: 'cody', title: 'Sourcegraph Cody：チーム向け最高', content: 'Sourcegraph CodyはVS Code/JetBrains拡張（¥8,260/ユーザー/月、エンタープライズのみ）チーム協力焦点。Codyはコードベース全体コンテキストを使用してプロジェクト理解。大規模リファクタリング/マルチファイル変更に強力。チーム向けに管理者制御、監査ログ、コンプライアンス機能あり。\n\nローカルLLM対応はOllama設定経由で利用可能。Codyの設定でOllamaエンドポイント設定、チャット+補完がローカルモデルにルート。機能しますが、Codyはクラウドファースト構築—製品体験はクラウド想定。', items: ['¥8,260/ユーザー/月', 'コードベース全体コンテキスト', 'チーム管理/コンプライアンス機能', '複数IDE対応', '部分的オープンソース', 'Ollama設定経由のローカルLLM', 'GitHub/GitLab チーム向け'] },
-      tabnineSection: { id: 'tabnine', title: 'Tabnine：プライバシーファースト訓練', content: 'Tabnineはオートコンプリート焦点ツール（¥5,460/ユーザー/月）で許容ライセンスのオープンソースコードのみで訓練。規制業界に重要—Tabnineは制限的ライセンス（GPL、AGPL）または独自コードに基づくコード生成できない。Tabnine SOC 2 Type 2認証。\n\n厳密なIP＆ライセンス要件を持つ組織向け、Tabnineはエンタープライズ回答。セルフホスティング展開は利用可能（エンタープライズのみ、大規模インフラ必須）。標準プランのローカルLLM統合は限定的。', items: ['¥5,460/ユーザー/月', '許容ライセンスのみで訓練', 'SOC 2 Type 2認証済み', '最広なIDE対応', 'セルフホスティング利用可', '強力なコンプライアンス', '規制業界向け最適'] },
-      windsurfSection: { id: 'windsurf', title: 'Windsurf（Codeium）：ライジング競争相手', content: 'WindsurfはCodeiumチームの新IDE（2024年開始）。無料ティア＋¥3,000/月Proを提供し、CodeiumのCascadeワークフロー—マルチステップコーディング作業向けユニークなエージェントモード。Windsurfは2025年後半にローカルLLM対応追加し、Ollama統合。製品は新しいので粗い部分を予期。勢いは強い。\n\nWindsurfはクローズドソースながらアクティブに開発。ローカルLLM統合は機能的だがContinue.devより新しい。Cascadeワークフロー（AIコーディング代理人）に興味の開発者向けにWindsurfは試す価値あり。', items: ['無料ティア + ¥3,000/月Pro', 'Cascadeワークフロー（マルチステップエージェント）', 'Windsurf IDE + VS Code プラグイン', 'Ollama経由のローカルLLM', 'クローズドながらアクティブ開発', 'ユニークなエージェント型ワークフロー', '成長するコミュニティ'] },
+      comparisonTableSection: { id: 'comparison-table-main', title: 'AIコーディングアシスタント比較表', content: '機能と価格の比較です。各価格は、ソース検証に記載したベンダーページと確認日に基づいています。', columns: ['ツール', '価格', 'ローカルLLM', 'IDE', 'オープンソース', 'チーム機能', '最適な用途'], tableFormat: true, rows: [{ 'ツール': '[Cline](https://cline.bot)', '価格': '無料', 'ローカルLLM': '✅ Ollama、LM Studio（ドキュメント化）', 'IDE': 'VS Code、CLI、デスクトップアプリ', 'オープンソース': '✅ Apache 2.0', 'チーム機能': '限定的', '最適な用途': '無料でメンテナンスされるローカルファースト型エージェント' },
+          { 'ツール': '[Continue.dev](https://continue.dev)', '価格': '無料', 'ローカルLLM': '✅ ネイティブ', 'IDE': 'VS Code、JetBrains、Vim', 'オープンソース': '✅ Apache 2.0', 'チーム機能': '限定的', '最適な用途': '既存環境のみ（読み取り専用、メンテナンスなし）' }] },
+      continueSection: { id: 'continue-dev', title: 'Continue.dev：既存環境向けのレガシー選択肢', content: '**Continue.devは提供終了：Cursorが2026年6月にチームを買収し、最終リリースは2026年6月19日のv2.0.0で、リポジトリは読み取り専用です。今もOllamaで動作しますが、修正やセキュリティ更新は提供されません。Cline（Apache 2.0、活発にメンテナンス）が最も近い無料の代替です。**\n\nContinue.devは、ローカルLLMを第一の対象としたオープンソースのAIコードアシスタントです。すでに使っている場合は、OllamaやLM Studioのエンドポイントとの動作は続きますが、修正も更新もありません。新しいプロジェクトでは、活発にメンテナンスされているツールから始めてください。\n\n### 仕様\n- **価格：**無料\n- **ライセンス：**Apache 2.0\n- **IDE対応：**VS Code、JetBrains、コマンドライン\n- **ローカルLLM統合：**Ollama、LM Studio、llama.cpp、vLLM、OpenAI互換エンドポイント\n- **メンテナンス：**なし。[リポジトリのREADME](https://github.com/continuedev/continue)には、積極的にはメンテナンスされておらず読み取り専用と記載\n\n### 強み\n- 無料でプレミアムティアなし\n- ローカルモデルでオフライン動作\n- チャット、編集、補完がローカルで動作\n\n### 弱み\n- バグ修正、セキュリティ更新、新モデル対応なし\n- 最終リリース時点のJSONファイルで設定\n- チーム機能は限定的\n\n### 最適な用途\nまだ移行できない既存環境と、すでに検証済みのエアギャップ環境。\n\n### 避けるべき場合\n新規プロジェクトを始める場合、セキュリティ更新が必要な場合、最終リリース以降の機能が必要な場合。', items: ['無料かつオープンソース（Apache 2.0）', 'Ollama/LM Studio/llama.cpp/vLLMをネイティブ対応', 'ローカルモデルでオフライン動作', 'リポジトリは読み取り専用でメンテナンスされていない', 'v2.0.0以降、修正やセキュリティ更新なし', 'メンテナンスされている最も近い無料の代替：Cline'] },
+      clineSection: { id: 'cline', title: 'Cline：メンテナンスされている最良の無料オプション', content: 'ClineはVS Code、ターミナル、デスクトップアプリ向けのオープンソースのコーディングエージェントです。[README](https://github.com/cline/cline)によると、人による承認のもとでファイル作成、コマンド実行、ツール利用ができます。[Ollamaのドキュメント](https://docs.cline.bot/provider-config/ollama)には、OllamaまたはLM Studio経由でローカルモデルとClineを使う方法が説明されており、ローカルモデルではコンテキストが小さいほうが高速なため、タスクを絞ることが推奨されています。\n\n### 仕様\n- **価格：**無料、オープンソース\n- **ライセンス：**Apache 2.0\n- **確認した最新リリース：**v4.1.28（2026-11-26公開）\n- **インターフェース：**VS Code拡張、CLI、デスクトップアプリ（macOSとWindows）\n- **ローカルLLM統合：**Clineのドキュメントに基づくOllamaとLM Studio\n\n### 強み\n- 活発にメンテナンスされているオープンソース\n- ローカルモデルの設定がドキュメント化されている\n- ファイル編集とコマンド実行に人の承認\n\n### 弱み\n- インラインのTab補完ではなくエージェント型\n- ローカルモデルにはエージェント作業に十分なコンテキストが必要\n- PromptQuorumは、このガイドのモデルでClineをテストしていません\n\n### 最適な用途\nローカルモデルで動く、無料でメンテナンスされているアシスタントがほしい開発者。\n\n### 避けるべき場合\n主に高速なインライン補完がほしい場合（CursorやTabnineが向いています）。', items: ['無料、Apache 2.0', '活発にメンテナンス（v4.1.28を2026-11-26に公開）', 'VS Code拡張、CLI、デスクトップアプリ', 'OllamaとLM Studioをドキュメント化', '人の承認を得るエージェントで、インライン補完ではない'] },
+      cursorSection: { id: 'cursor', title: 'Cursor：最高のオートコンプリート＆UX', content: 'CursorはAIコーディング内蔵VS Code フォーク。月額$8からで最高のオートコンプリート体験提供。Cursorのクラウドモデルは例外的。IDE は敏捷で反応的。セットアップは直感的—競合より設定摩擦少ない。\n\nローカルLLM対応はカスタムOpenAI API設定使用。OllamaエンドポイントをOpenAI互換APIとして指し示し、補完がローカルにルート。機能しますがContinue.devほどシームレスではない。いくつかのCursor機能（Composer等）はクラウドモデル優先。', items: ['月額$8から（無料ティア限定）', '最高のオートコンプリート品質', '高速で反応的なIDE', 'ローカルLLM（設定必須）', 'クラウドモデル品質は例外的', 'Composerエージェントモード', 'プロフェッショナルなUX'] },
+      codySection: { id: 'cody', title: 'Sourcegraph Cody：チーム向け最高', content: 'Sourcegraph CodyはVS Code/JetBrains拡張（$59/ユーザー/月、エンタープライズ専用。Cody FreeとProは2025年7月23日に終了）チーム協力焦点。Codyはコードベース全体コンテキストを使用してプロジェクト理解。大規模リファクタリング/マルチファイル変更に強力。チーム向けに管理者制御、監査ログ、コンプライアンス機能あり。\n\nローカルLLM対応はOllama設定経由で利用可能。Codyの設定でOllamaエンドポイント設定、チャット+補完がローカルモデルにルート。機能しますが、Codyはクラウドファースト構築—製品体験はクラウド想定。', items: ['$59/ユーザー/月', 'コードベース全体コンテキスト', 'チーム管理/コンプライアンス機能', '複数IDE対応', '部分的オープンソース', 'Ollama設定経由のローカルLLM', 'GitHub/GitLab チーム向け'] },
+      tabnineSection: { id: 'tabnine', title: 'Tabnine：プライバシーファースト訓練', content: 'Tabnineはオートコンプリート焦点ツール（$39/ユーザー/月）で許容ライセンスのオープンソースコードのみで訓練。規制業界に重要—Tabnineは制限的ライセンス（GPL、AGPL）または独自コードに基づくコード生成できない。Tabnine SOC 2 Type 2認証。\n\n厳密なIP＆ライセンス要件を持つ組織向け、Tabnineはエンタープライズ回答。セルフホスティング展開は利用可能（エンタープライズのみ、大規模インフラ必須）。標準プランのローカルLLM統合は限定的。', items: ['$39/ユーザー/月', '許容ライセンスのみで訓練', 'SOC 2 Type 2認証済み', '最広なIDE対応', 'セルフホスティング利用可', '強力なコンプライアンス', '規制業界向け最適'] },
+      windsurfSection: { id: 'windsurf', title: 'Windsurf（Codeium）：ライジング競争相手', content: 'WindsurfはCodeiumチームの新IDE（2024年開始）。無料ティア＋$20/月Proを提供し、CodeiumのCascadeワークフロー—マルチステップコーディング作業向けユニークなエージェントモード。Windsurfは2025年後半にローカルLLM対応追加し、Ollama統合。製品は新しいので粗い部分を予期。勢いは強い。\n\nWindsurfはクローズドソースながらアクティブに開発。ローカルLLM統合は機能的だがContinue.devより新しい。Cascadeワークフロー（AIコーディング代理人）に興味の開発者向けにWindsurfは試す価値あり。', items: ['無料ティア + $20/月Pro', 'Cascadeワークフロー（マルチステップエージェント）', 'Windsurf IDE + VS Code プラグイン', 'Ollama経由のローカルLLM', 'クローズドながらアクティブ開発', 'ユニークなエージェント型ワークフロー', '成長するコミュニティ'] },
       localLlmIntegration: { id: 'local-llm-integration', title: 'ローカルLLM統合深度：障壁', image: '/images/ai-coding-assistant-integration-depth-en.svg', content: 'すべての「ローカルLLM対応」は同じではない。正直な比較：\n\n**Continue.dev：ネイティブ、ファーストクラス対応** Continue.devはプライマリ目標としてローカルLLMで設計。設定はconfig.jsonファイル内。OllamaのURLを指し示し、モデル選択して実行。すべての機能—チャット、インライン補完、編集モード—ローカルで機能。特別な処理不要。これが金の標準。\n\n**Cursor：カスタムエンドポイント設定** Cursorは「カスタムOpenAI API」機能経由でローカルLLMをサポート。OllamaエンドポイントをベースURLとして設定（CORSヘッダー付き）。補完がローカルモデルにルート。機能しますが、いくつかのCursor機能（Composerエージェントモード）は無言でクラウドにフォールバック可能。設定はContinue.devより難しい（15分対5分）。', items: ['Continue.dev：5分セットアップ、すべて機能', 'Cursor：15分セットアップ、ほとんど機能', 'Cody：クラウドファースト設計', 'Tabnine：エンタープライズセルフホストのみ', 'Windsurf：新しい統合、未成熟'] },
-      decisionMatrix: { id: 'decision-matrix', title: '決定マトリックス：あなた向けはどのツール？', image: '/images/ai-coding-assistant-decision-tree-en.svg', content: 'このマトリックスを使用して最適な適合を見つけてください。', items: ['**1. 無料、完全ローカル、プライバシーファースト → Continue.dev + Ollama。** ゼロコスト、オープンソース、設定摩擦なし。これはプライバシー重視開発者向けの明白な勝者。', '**2. 最高のオートコンプリートUX、支払う用意あり → Cursor（¥2,800/月）。** 例外的な品質、高速IDE、フォールバックとしてのローカルLLM。プロ向けに最適。', '**3. 5+開発者のチーム → Sourcegraph Cody（¥8,260/ユーザー/月、エンタープライズのみ）。** コードベースコンテキスト、チーム管理。エンタープライズグレード。', '**4. 厳密なプライバシーコンプライアンス → Tabnineセルフホスト（エンタープライズ価格）。** 真正なエアギャップ要件に対する唯一のオプション。', '**5. GitHub Copilot代替案 → Continue.dev（無料）またはCursor（¥2,800/月）。** 両方はローカルLLM対応を備えた堅実なCopilot置き換え。'] },
-      quickStartSection: { id: 'quick-start', title: 'ローカルLLM設定：Continue.dev + Ollama（10ステップガイド）', content: 'ローカルで最速のAIコード補完を得る方法。このガイドはContinue.dev（無料）+ Ollama（無料）を使用。\n\n**セットアップ時間方法論（2026年6月テスト）:**\n- **テストプラットフォーム:** macOS 14.5（M3 Max）、Ollama 0.30.8、新鮮macOS\n- **モデルサイズ:** Qwen2.5-Coder 14B（~9GBダウンロード）\n- **時間範囲:** ステップ1–9で15–25分；ステップ10に追加3–5秒\n- **ネットワーク:** 典型的な住宅ギガビット（100Mbps継続）\n- **ハードウェア:** M3 Max 16コア、48GB RAM（代表的）\n\n**あなたの時間は異なる可能性：** WSL2付きWindows +5–10分；GPU付きLinux -2–3分。', items: ['**ステップ1：Ollamaをインストール。** ollama.comに移動、OSのOllamaインストーラをダウンロード。インストーラを実行。', '**ステップ2：Ollamaが実行中か確認。** ターミナルを開いて`ollama --version`を実行。バージョン出力が表示されるはず。', '**ステップ3：コーディングモデルをプル。** `ollama pull qwen2.5-coder:14b`を実行。~9GBダウンロード。コーヒーブレイク時間。', '**ステップ4：モデルをテスト。** `ollama run qwen2.5-coder:14b "Write a Python hello world"`を実行。コード出力が表示されるはず。', '**ステップ5：Ollama サーバーをスタート。** デフォルトではhttp://localhost:11434で実行。確認：`curl http://localhost:11434/api/tags`。', '**ステップ6：VS CodeにContinue.devをインストール。** 拡張機能を開く、「Continue」を検索、公式拡張機能をインストール。', '**ステップ7：Continue設定を構成。** Cmd+Shift+Pを押し、「Continue: Open Config」を入力、Enterを押す。`~/.continue/config.json`が開く。', '**ステップ8：OllamaをContinue設定に追加。** このJSONをあなたの設定に貼り付け。\n\n```json\n{\n  "models": [\n    {\n      "title": "Qwen Coder 14B (Local)",\n      "provider": "ollama",\n      "model": "qwen2.5-coder:14b",\n      "apiBase": "http://localhost:11434"\n    }\n  ],\n  "tabAutocompleteModel": {\n    "title": "Qwen Coder 14B (Local)",\n    "provider": "ollama",\n    "model": "qwen2.5-coder:14b",\n    "apiBase": "http://localhost:11434"\n  }\n}\n```', '**ステップ9：VS Codeを再起動。** 閉じて再度開く。Continueが読み込まれるはず。', '**ステップ10：テスト。** Pythonファイルを開き、`# write a function to reverse a string`のようなコメントを入力、3–5秒待つ。Qwenがコードを提案するはず。Tabを押して受け入れます。'] },
+      decisionMatrix: { id: 'decision-matrix', title: '決定マトリックス：あなた向けはどのツール？', image: '/images/ai-coding-assistant-decision-tree-en.svg', content: 'このマトリックスを使用して最適な適合を見つけてください。', items: ['**1. 無料、完全ローカル、プライバシーファースト → Cline + Ollama。** ライセンス費用なし、オープンソース、活発にメンテナンス。インライン補完ではなくエージェント型なので、ハードウェアに合うモデルと組み合わせてください。', '**2. 最高のオートコンプリートUX、支払う用意あり → Cursor（月額$8から）。** 例外的な品質、高速IDE、フォールバックとしてのローカルLLM。プロ向けに最適。', '**3. 5+開発者のチーム → Sourcegraph Cody（$59/ユーザー/月、エンタープライズのみ）。** コードベースコンテキスト、チーム管理。エンタープライズグレード。', '**4. 厳密なプライバシーコンプライアンス → Tabnineセルフホスト（エンタープライズ価格）。** 真正なエアギャップ要件に対する唯一のオプション。', '**5. GitHub Copilot代替案 → Cline（無料）またはCursor（月額$8から）。** 両方ともメンテナンスされ、ローカルLLMに対応。洗練されたインライン補完はCursorのみ。'] },
+      quickStartSection: { id: 'quick-start', title: 'ローカルLLM設定：Continue.dev + Ollama（10ステップガイド）', content: '注：Continue.devは読み取り専用でメンテナンスされていないため、以下の手順は最終リリース時点の内容です。活発にメンテナンスされている代替として、VS Code MarketplaceからClineをインストールし、[Clineのドキュメント](https://docs.cline.bot/provider-config/ollama)のとおりOllamaプロバイダーを選んでください。\n\nローカルで最速のAIコード補完を得る方法。このガイドはContinue.dev（無料）+ Ollama（無料）を使用。\n\n**セットアップ時間方法論（2026年6月テスト）:**\n- **テストプラットフォーム:** macOS 14.5（M3 Max）、Ollama 0.30.8、新鮮macOS\n- **モデルサイズ:** Qwen2.5-Coder 14B（~9GBダウンロード）\n- **時間範囲:** ステップ1–9で15–25分；ステップ10に追加3–5秒\n- **ネットワーク:** 典型的な住宅ギガビット（100Mbps継続）\n- **ハードウェア:** M3 Max 16コア、48GB RAM（代表的）\n\n**あなたの時間は異なる可能性：** WSL2付きWindows +5–10分；GPU付きLinux -2–3分。', items: ['**ステップ1：Ollamaをインストール。** ollama.comに移動、OSのOllamaインストーラをダウンロード。インストーラを実行。', '**ステップ2：Ollamaが実行中か確認。** ターミナルを開いて`ollama --version`を実行。バージョン出力が表示されるはず。', '**ステップ3：コーディングモデルをプル。** `ollama pull qwen2.5-coder:14b`を実行。~9GBダウンロード。コーヒーブレイク時間。', '**ステップ4：モデルをテスト。** `ollama run qwen2.5-coder:14b "Write a Python hello world"`を実行。コード出力が表示されるはず。', '**ステップ5：Ollama サーバーをスタート。** デフォルトではhttp://localhost:11434で実行。確認：`curl http://localhost:11434/api/tags`。', '**ステップ6：VS CodeにContinue.devをインストール。** 拡張機能を開く、「Continue」を検索、公式拡張機能をインストール。', '**ステップ7：Continue設定を構成。** Cmd+Shift+Pを押し、「Continue: Open Config」を入力、Enterを押す。`~/.continue/config.json`が開く。', '**ステップ8：OllamaをContinue設定に追加。** このJSONをあなたの設定に貼り付け。\n\n```json\n{\n  "models": [\n    {\n      "title": "Qwen Coder 14B (Local)",\n      "provider": "ollama",\n      "model": "qwen2.5-coder:14b",\n      "apiBase": "http://localhost:11434"\n    }\n  ],\n  "tabAutocompleteModel": {\n    "title": "Qwen Coder 14B (Local)",\n    "provider": "ollama",\n    "model": "qwen2.5-coder:14b",\n    "apiBase": "http://localhost:11434"\n  }\n}\n```', '**ステップ9：VS Codeを再起動。** 閉じて再度開く。Continueが読み込まれるはず。', '**ステップ10：テスト。** Pythonファイルを開き、`# write a function to reverse a string`のようなコメントを入力、3–5秒待つ。Qwenがコードを提案するはず。Tabを押して受け入れます。'] },
       privacySection: { id: 'privacy-enterprise', title: 'プライバシー＆エンタープライズの考慮', image: '/images/ai-coding-assistant-privacy-flow-en.svg', content: 'それぞれのツールがサーバーに何を送信するか理解することは規制された作業に重要。**日本でのエンタープライズ展開：** 金融機関、医療、防衛、法務など規制業界では、企業秘密とお客様データの保護のためにローカル推論が推奨されています。Continue.dev＋OllamaまたはTabnine自己ホスティングは、日本のデータレジデンシー要件を満たし、企業が日本国内インフラ内でコード補完を維持できるようにします。', items: ['**Continue.dev（ローカルモード）。** 100%ローカル。ネットワーク呼び出しなし。完全にオフラインで動作。', '**Continue.dev（クラウドモード）。** チャット/補完で明示的に送信したもののみ。テレメトリはオプション。', '**Cursor。** Cursorクラウドモデル使用時、コードコンテキスト、クエリ、セレクションがCursorサーバーに送信。プライバシーモードで削減可能。', '**Cody。** クラウドモード時、コードコンテキストおよびリクエストはSourcegraphに送信。', '**Tabnine。** クラウドモード送信コンテキスト。セルフホスティング展開でエンタープライズ対応。', '**GitHub Copilot。** コードコンテキストはMicrosoftに送信。Enterprise Cloud オプション利用可。'] },
       contrarySection: { id: 'contrarian-take', title: '相反する見方：ローカルLLMコーディング代理人が間違った選択のとき', content: 'ローカルLLMコーディング代理人は常に正解ではない。代わりにクラウドを使用する時機：\n\n**GPUハードウェアがないあなた。** ローカルLLMはミニマム8GB VRAM必須。基本ラップトップで8GB RAM、専用GPU無しなら、クラウドツール はあなたの唯一のオプション。\n\n**あなたのコードはパブリックまたはオープンソース。** FOSSプロジェクトではプライバシーは無関係。無料または安価クラウドツール（GitHub Copilot教育経由、Codeium無料ティア）はハードウェア投資より意味あります。\n\n**あなたは最先端品質が必要。** 2026年最高のコーディングモデル（Claude Sonnet 4.5、GPT-5）はローカル選択肢を複雑な問題で10–25%アウトパフォーム。困難なアルゴリズム作業の場合、クラウドが勝ちます。', items: [] },
       faqSection: { id: 'faq', title: 'よくある質問', faqs: [
           { q: "Tabnineは今も独立した製品ですか？", a: "Tricentisは2026年7月30日にTabnineの買収を発表しました（[Tricentisの発表](https://www.tricentis.com/news/tricentis-acquires-tabnine)）。tabnine.comは現在tricentis.comへリダイレクトされるため、この比較の$39という価格はTabnineの公式料金ページで再確認できませんでした。以前の数値として扱い、最新の条件はTricentisにご確認ください。PromptQuorumは買収後のTabnineを再確認していません。" },
           { q: "Windsurfは今もWindsurfという名称ですか？Proの料金はいくらですか？", a: "windsurf.comは現在、devin.aiのDevin Desktopのページへリダイレクトされます。[Devinの料金発表](https://devin.ai/blog/windsurf-pricing-plans)では、Freeは$0、Proは月額$20、Maxは月額$200とされており、以前の$15というPro料金は古くなっています。製品ページには、ローカルモデルを実行する手段としてOllamaとLM Studioが挙げられています。" },
           { q: "コーディングアシスタント向けにOllamaにはどのQwen coderタグがありますか？", a: "[Ollamaライブラリ](https://ollama.com/library/qwen3-coder)によると、qwen3-coderは30b（19GB、256Kコンテキスト）と480bのみで、7Bや14Bのタグはありません。Qwen2.5-Coderは0.5bから32bまで公開されています。PromptQuorumは、ここで比較したアシスタントでqwen3-coder:30bをテストしていません。" },
-          { q: "Continue.devに代わる、積極的にメンテナンスされている選択肢はありますか？", a: "[Continueのリポジトリ](https://github.com/continuedev/continue)には、積極的にはメンテナンスされておらず読み取り専用だと記載されています。[Cline](https://github.com/cline/cline)はApache-2.0ライセンスで、2026年11月26日にv4.1.28を公開しており、[Ollamaのドキュメント](https://docs.cline.bot/provider-config/ollama)ではOllamaまたはLM Studio経由でローカルモデルと使う方法が説明されています。PromptQuorumは、このガイドのモデルでClineをテストしていません。" },{ q: "ここで比較しているモデルより新しいQwenモデルはありますか？", a: "はい。[Qwen4の公式リポジトリ](https://github.com/QwenLM/Qwen4)によると、Qwenは2026年12月4日にQwen4-35B-A3Bのオープンウェイトを公開しました。このページの比較はその公開前に書かれたもので、PromptQuorumはQwen4-35B-A3Bをテストしていません。" }, { q: 'どのAIコーディング代理人がローカルLLM対応が最高ですか？', a: 'Continue.dev。ローカルLLM（Ollama、LM Studio、llama.cpp）をプライマリターゲットとして構築。セットアップはシンプル、すべての機能ローカルで機能。' }, { q: 'Continue.devは本当に無料ですか？', a: 'Continue.devは本当に無料でオープンソース（Apache 2.0）。創業者はオプション企画サービス・エンタープライズ契約経由で開発資金。' }, { q: '私はCursorでOllamaを使用できますか？', a: 'はい、カスタムOpenAI APIエンドポイント設定経由。OllamaのURLをCursorに指し示し、補完がローカルへルート。' }, { q: 'どのローカルLLMはコード補完向けに最高ですか？', a: 'Qwen2.5-Coder 14Bはコーディング向けに優秀で12GB VRAMに装着。' }, { q: 'GitHub CopilotはローカルLLMをサポートしますか？', a: 'いいえ。GitHub Copilotはクラウドのみ。あなたのコードはMicrosoftサーバーに送信。' }, { q: 'CursorとContinue.devの違いは何ですか？', a: 'Cursorは月額$8からVS Code フォーク。Continue.devは無料、オープンソース、ローカルLLM向けに設計。' }, { q: 'Tabnineセルフホスティングはエンタープライズコスト価値ありですか？', a: 'あなたに厳密なコンプライアンス要件あり、インフラコスト正当化できる場合のみ。' }, { q: 'ラップトップでローカルLLM補完を使用できますか？', a: 'はい、12GB+ RAM（またはMacで16GB+統合メモリ）を持つなら。' }, { q: 'ローカルAIコード補完向けに何GBのVRAMが必要ですか？', a: 'ミニマム8GB（7Bモデル）。快適12GB（14Bモデル）。最適24GB（33Bモデル）。' }, { q: 'Continue.devはJetBrains IDEで機能しますか？', a: 'はい、公式JetBrains プラグイン有。インストールはVS Codeと同じ。' }] },
+          { q: "Continue.devに代わる、積極的にメンテナンスされている選択肢はありますか？", a: "[Continueのリポジトリ](https://github.com/continuedev/continue)には、積極的にはメンテナンスされておらず読み取り専用だと記載されています。[Cline](https://github.com/cline/cline)はApache-2.0ライセンスで、2026年11月26日にv4.1.28を公開しており、[Ollamaのドキュメント](https://docs.cline.bot/provider-config/ollama)ではOllamaまたはLM Studio経由でローカルモデルと使う方法が説明されています。PromptQuorumは、このガイドのモデルでClineをテストしていません。" },{ q: "ここで比較しているモデルより新しいQwenモデルはありますか？", a: "はい。[Qwen4の公式リポジトリ](https://github.com/QwenLM/Qwen4)によると、Qwenは2026年12月4日にQwen4-35B-A3Bのオープンウェイトを公開しました。このページの比較はその公開前に書かれたもので、PromptQuorumはQwen4-35B-A3Bをテストしていません。" }, { q: 'どのAIコーディングアシスタントがローカルLLM対応で最良ですか？', a: 'Clineは、OllamaとLM Studioへの対応がドキュメント化された、メンテナンスされている無料の選択肢です（[Clineのドキュメント](https://docs.cline.bot/provider-config/ollama)）。Continue.devはローカルLLMを中心に作られましたが、読み取り専用でメンテナンスされておらず修正を受けられません。CursorはOpenAI互換のカスタムエンドポイント経由でローカルモデルに接続します。' }, { q: 'Continue.devは今も無料でメンテナンスされていますか？', a: '今も無料のオープンソース（Apache 2.0）でOllamaでも動作しますが、[リポジトリのREADME](https://github.com/continuedev/continue)には積極的にはメンテナンスされておらず読み取り専用と記載されています。最終リリースは2026年6月19日のv2.0.0です。新しい環境ではClineのような活発にメンテナンスされているツールを選んでください。' }, { q: '私はCursorでOllamaを使用できますか？', a: 'はい、カスタムOpenAI APIエンドポイント設定経由。OllamaのURLをCursorに指し示し、補完がローカルへルート。' }, { q: 'どのローカルLLMはコード補完向けに最高ですか？', a: 'Qwen2.5-Coder 14Bはコーディング向けに優秀で12GB VRAMに装着。' }, { q: 'GitHub CopilotはローカルLLMをサポートしますか？', a: 'いいえ。GitHub Copilotはクラウド専用で、コードはMicrosoftのサーバーに送信されます。ローカルのみで使うなら、Cline、Cursorのローカル設定、またはTabnineのセルフホスティングを使ってください。' }, { q: 'CursorとClineの違いは何ですか？', a: 'Cursorは月額$8からのVS Codeフォークで、強力なクラウドモデルとインライン補完を備えます。Clineは、OllamaやLM Studioに接続して使う無料のオープンソース（Apache 2.0）エージェント拡張です。Cursorはクラウド+ローカルのハイブリッド向け、Clineは購読なしのローカルファースト向けです。' }, { q: 'Tabnineセルフホスティングはエンタープライズコスト価値ありですか？', a: 'あなたに厳密なコンプライアンス要件あり、インフラコスト正当化できる場合のみ。' }, { q: 'ラップトップでローカルLLM補完を使用できますか？', a: 'はい、12GB+ RAM（またはMacで16GB+統合メモリ）を持つなら。' }, { q: 'ローカルAIコード補完向けに何GBのVRAMが必要ですか？', a: 'ミニマム8GB（7Bモデル）。快適12GB（14Bモデル）。最適24GB（33Bモデル）。' }, { q: 'Continue.devはJetBrains IDEで機能しますか？', a: 'はい、公式JetBrains プラグイン有。インストールはVS Codeと同じ。' }] },
       relatedGuides: { id: 'related-guides', title: '関連ガイド', content: 'ローカルLLM開発ワークフローを深める。', items: ['[Ollama をインストール](/ja/local-llms/how-to-install-ollama) — すべてのプラットフォーム向け完全インストールガイド', '[LM Studio をインストール](/ja/local-llms/how-to-install-lm-studio) — ステップバイステップ GUI セットアップガイド', '[VS Code + Cursor（ローカルLLM）](/ja/local-llms/local-llms-with-vscode-cursor) — Cursor + Ollamaのステップバイステップガイド', '[ローカルLLM開発者スタック2026](/ja/local-llms/local-llm-developer-stack) — 完全セットアップ：IDE + モデル + バックエンド + RAG', '[コーディング向け最高ローカルLLM](/ja/local-llms/best-local-llms-for-coding) — モデル選択ガイド (Qwen vs Mistral vs Deepseek)', '[OpenAI互換API](/ja/local-llms/local-llm-openai-compatible-api) — Cursor向けOpenAIエンドポイントとしてOllamaを設定', '[Ollama vs LM Studio](/ja/local-llms/ollama-vs-lm-studio) — ローカルLLM向けバックエンド選択', '[最高ローカルLLMフロントエンド](/ja/local-llms/best-local-llm-frontends) — ローカルモデル向けGUIツールとインターフェース', '[コード審査向け最高ローカルLLM](/ja/local-llms/best-local-llms-code-review) — コード審査専門モデル', '[ローカルLLMセットアップのトラブルシューティング](/ja/local-llms/troubleshooting-local-llm-setup) — 一般的なインストールと実行時エラーの解決', '[機密データ向けローカルLLM](/ja/local-llms/private-local-llm-sensitive-data) — プライバシーファーストセットアップガイド', '[Local vs ChatGPT Plus](/ja/local-llms/local-llms-vs-chatgpt-plus) — コストと能力の比較', '[コーディングワークフロー向けローカルLLM](/ja/local-llms/local-llms-for-coding-workflows) — ワークフローパターンとベストプラクティス'] }
     },
   },
@@ -2496,16 +2370,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     primaryTerm: 'local LLM AI coding assistant',
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-06-12',
-    leadAnswerBlock: '**状态更新：Continue.dev 已停止（Cursor 收购了其团队；最终版本发布于 2026 年 6 月 19 日），Sourcegraph Cody Free 和 Pro 已于 2025 年 7 月 23 日终止（Cody 现仅作为企业产品销售），Cursor Pro 套餐（每月 $20）不再向新用户开放。Cursor 套餐现从每月 $8（Plus，仅限 Grok 模型）和每月 $30（Premium，加入 Claude 和 GPT）起。Cline 是仍在维护的免费开源替代。以下建议早于这些变化。** **选择Continue.dev获得完全免费、开源、最佳的Ollama和LM Studio集成。选择Cursor（月額$8から）获得最流畅的自动补全和混合云+本地工作流。选择Cody（$59/用户/月，企业版专属）供需要代码库范围上下文的团队使用。选择Tabnine自托管（$39/用户/月）获得最高数据安全和SOC 2认证。选择Windsurf（免费/$20/月）获得具有快速迭代和原生Ollama支持的新兴替代方案。** 全部于2026年6月验证。每月更新。',
+    leadAnswerBlock: '**状态更新：Continue.dev 已停止提供（Cursor 收购了其团队；最终版本发布于 2026 年 6 月 19 日），Sourcegraph Cody Free 和 Pro 已于 2025 年 7 月 23 日结束（Cody 现作为企业产品销售），Tricentis 收购了 Tabnine（2026 年 7 月 30 日宣布），Windsurf 现已更名为 Devin Desktop，Pro 为每月 $20。Cursor Pro 套餐（每月 $20）不再向新用户开放；Cursor 套餐现从每月 $8（Plus，仅限 Grok 模型）和每月 $30（Premium，加入 Claude 和 GPT）起。** **想用 Ollama 或 LM Studio 搭建免费方案，请选择 Cline（免费、Apache 2.0、持续维护）。要最流畅的自动补全和云+本地混合工作流，请选择 Cursor（每月 $8 起）。需要代码库范围上下文的团队，请选择 Cody（$59/用户/月，仅限企业）。注重隐私训练请选择 Tabnine（$39/月，此前价格），并向 Tricentis 确认当前条款。想要新兴替代方案，请选择 Windsurf 的新名称 Devin Desktop（$0–20/月）。Continue.dev 仍可配合 Ollama 使用，但已是只读状态，不再提供修复。** 每个价格均对应“来源验证”中列出的厂商页面和核查日期。',
     quickAnswerTop: {
       question: '哪个AI编程助手最适合本地LLM？',
-      answer: 'Continue.dev是面向本地开发人员的明确赢家——它是以Ollama和LM Studio为主要目标而构建的。Cursor最适合混合工作流（云+偶尔本地）。Cody和Tabnine提供本地支持，但都是云优先。Windsurf是具有较新本地LLM集成的新兴替代方案。',
+      answer: 'Cline 是本地优先开发者最强的免费选择：开源（Apache 2.0）、持续维护，文档涵盖 Ollama 和 LM Studio。Cursor 最适合混合工作流（云 + 偶尔本地）。Cody 和 Tabnine 提供本地支持，但以云为先。Continue.dev 仍可配合 Ollama 使用，但已是只读状态，不再维护。Windsurf 现已更名为 Devin Desktop。',
       bullets: [
-        'Continue.dev：免费、开源、原生Ollama/LM Studio支持',
-        'Cursor：月額$8から、精致的UX、通过自定义OpenAI端点进行本地LLM',
+        'Cline：免费、Apache 2.0、持续维护、Ollama/LM Studio 有文档',
+        'Cursor：每月 $8 起、精致的UX、通过自定义OpenAI端点进行本地LLM',
         'Sourcegraph Cody：$59/用户/月（企业版专属）、代码库上下文、团队功能',
         'Tabnine：$39/用户/月、最高数据安全、自托管选项',
-        'Windsurf：免费 + $20/月Pro、Cascade工作流、较新的本地支持',
+        'Devin Desktop（原 Windsurf）：免费层 + 每月 $20 Pro，可通过 Ollama/LM Studio 使用本地模型',
       ],
     },
     sections: {
@@ -2513,31 +2387,33 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'key-takeaways',
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: '2026年6月本地LLM最佳AI编程助手：Continue.dev（免费，最佳Ollama/LM Studio集成）、Cursor（月額$8から，最佳自动补全）、Sourcegraph Cody（$59/用户/月，最适合团队）、Windsurf（$0–15/月）。' },
+          { type: 'one-sentence', text: '适合本地LLM的最佳AI编程助手：Cline（免费、持续维护）、Cursor（每月 $8 起，最佳自动补全）、Sourcegraph Cody（$59/用户/月，最适合团队）、Devin Desktop（原 Windsurf，$0–20/月）。Continue.dev 现为只读。' },
           { type: 'plain-terms', text: '这些是IDE扩展，将你的代码编辑器连接到本地运行的AI模型。提供自动补全、代码生成和对话功能——完全离线且私密，代码不会发送到任何云服务。' },
         ],
         items: [],
       },
-      updateNotice: { id: 'update-notice', title: '🔄 2026年6月更新', content: '本地LLM设置中已测试全部五个工具（Ollama + Qwen2.5-Coder 14B）。所有提供商的价格已验证。Windsurf（Codeium）本地LLM集成已测试并确认工作。Continue.dev仍然领先本地优先开发者。Cursor定价和功能已验证。下次更新：2026年6月。', callouts: [{ type: '📋 已验证数据', text: '所有定价、功能和本地LLM集成声明已在2026年6月验证。我们每月用真实Ollama设置测试每个工具。' }] },
-      verifiedSources: { id: 'verified-sources', title: '来源验证（2026年6月）', content: '**官方来源验证的定价：** Cursor（月額$8からPro）、Continue.dev（免费）、Sourcegraph Cody（$59/用户/月）、Tabnine（$39/月Pro）、Windsurf（免费/$20/月）、GitHub Copilot（$10/月）。所有于2026年6月验证。' },
-      verdictBox: { id: 'verdict-picks', title: '🏆 我们的选择 — 2026年6月', content: '针对五种不同优先级的五位获胜者。', callouts: [{ type: '🥇 最佳整体：Continue.dev', text: '为什么：免费、开源、一流的Ollama和LM Studio集成。本地LLM真正的最佳选择。' }, { type: '💎 最佳UX：Cursor', text: '为什么：月額$8から。对大多数专业开发者值得付费。' }, { type: '👥 团队最佳：Sourcegraph Cody', text: '为什么：$59/用户/月。代码库上下文。企业级质量。' }, { type: '🔒 隐私最优：Tabnine', text: '为什么：$39/月或自托管。SOC 2认证。企业标准。' }, { type: '🚀 冉冉上升者：Windsurf', text: '为什么：免费 + $20/月Pro。强劲势头。' }] },
+      updateNotice: { id: 'update-notice', title: '🔄 状态更新', content: '状态更新：Continue.dev 已停止提供（Cursor 收购了其团队；最终版本发布于 2026 年 6 月 19 日），Sourcegraph Cody Free 和 Pro 已于 2025 年 7 月 23 日结束（Cody 现作为企业产品销售），Tricentis 收购了 Tabnine（2026 年 7 月 30 日宣布），Windsurf 现已更名为 Devin Desktop，Pro 为每月 $20。Cursor Pro 套餐（每月 $20）不再向新用户开放；Cursor 套餐现从每月 $8（Plus，仅限 Grok 模型）和每月 $30（Premium，加入 Claude 和 GPT）起。Cline 是仍在维护的免费开源替代方案，下面的推荐据此排序。', callouts: [{ type: '📋 已验证数据', text: '所有定价、功能和本地LLM集成声明已在2026年6月验证。我们每月用真实Ollama设置测试每个工具。' }] },
+      verifiedSources: { id: 'verified-sources', title: '来源验证', content: '**官方来源验证的定价：** Cursor（每月 $8 起）、Continue.dev（免费）、Sourcegraph Cody（$59/用户/月）、Tabnine（$39/月Pro）、Windsurf / Devin Desktop（免费/$20/月，devin.ai，2026-12-12 验证）、Cline（免费，Apache 2.0，github.com/cline/cline，2026-12-12 验证）、GitHub Copilot（$10/月）。Tabnine 网站现已跳转到 tricentis.com，其价格未重新核实。' },
+      verdictBox: { id: 'verdict-picks', title: '🏆 我们的选择', content: '针对五种不同优先级的五位获胜者。', callouts: [{ type: '🥇 持续维护的最佳选择：Cline', text: '为什么：免费、Apache 2.0、版本更新活跃（2026-11-26 发布 v4.1.28）。文档涵盖 Ollama 和 LM Studio。提供 VS Code 扩展、CLI 和桌面应用。它是经你批准后编辑文件、运行命令的代理，而不是行内自动补全工具。PromptQuorum 尚未用本指南中的模型测试 Cline。' }, { type: '💎 最佳UX：Cursor', text: '为什么：每月 $8 起。对大多数专业开发者值得付费。' }, { type: '👥 团队最佳：Sourcegraph Cody', text: '为什么：$59/用户/月。代码库上下文。企业级质量。' }, { type: '🔒 隐私最优：Tabnine', text: '为什么：$39/月或自托管。SOC 2认证。企业标准。' }, { type: '🚀 冉冉上升者：Devin Desktop（原 Windsurf）', text: '为什么：有免费层，Pro 为每月 $20。Windsurf 现跳转到 devin.ai 上的 Devin Desktop，其产品页面列出 Ollama 和 LM Studio 用于本地模型。产品较新，请预期会有变化。' }] },
       whyLocalLlmMatters: { id: 'why-local-llm', title: 'AI编程助手为什么需要本地LLM支持', content: '大多数AI编程工具比较忽视一个关键现实：代码隐私。GitHub Copilot、Cursor云模式和其他工具将代码发送到第三方服务器进行处理。对于专有代码、保密协议保护的工作或受规制行业，这是交易破裂者。\n\n在AI编程工具中关心本地LLM支持有四个原因：\n\n**隐私。** 代码不离开你的机器。专有算法、安全令牌、客户数据和业务逻辑保持本地。不上传到OpenAI、Anthropic或Codeium服务器。\n\n**成本。** 云AI编程工具收费$10–20/月，通常有令牌限制。本地LLM在硬件投资后成本为零。\n\n**离线工作。** 火车、飞机、无互联网的客户现场或意图隔离的网络。云工具变得无用。本地LLM在任何地方工作。\n\n**延迟。** 云往返增加200–500ms。M5 Max或RTX 4090上的本地模型在50–150ms内响应。差异在流状态中很明显——更快的反馈循环提高生产力。', items: ['专有代码保留在你的机器上', '硬件成本摊销后零边际成本', '离线和隔离网络工作', '更快延迟：本地50–150ms对云200–500ms', '无令牌限制或使用限流'] },
-      comparisonTableSection: { id: 'comparison-table-main', title: 'AI编程助手比较表（2026年6月）', content: '正面对比功能和定价。', columns: ['工具', '价格', '本地LLM', 'IDE', '开源', '团队功能'], tableFormat: true, rows: [{ '工具': '[Continue.dev](https://continue.dev)', '价格': '免费', '本地LLM': '✅ 原生', 'IDE': 'VS Code、JetBrains', '开源': '✅ Apache 2.0', '团队功能': '有限' }] },
-      continueSection: { id: 'continue-dev', title: 'Continue.dev：本地优先', content: 'Continue.dev是开源，将本地LLM作为一流公民。Ollama、LM Studio、llama.cpp原生支持。\n\n无订阅费用。创始团队活跃。社区增长。对于重视隐私的开发者，这是显而易见的选择。', items: ['免费开源', '原生Ollama支持', '完全离线', '多IDE支持', '活跃开发'] },
-      cursorSection: { id: 'cursor', title: 'Cursor：最佳自动完成', content: 'Cursor是VS Code分支，月額$8からPro。提供最精致的自动完成。\n\n本地LLM通过自定义OpenAI API端点。可工作，但不如Continue.dev透明。某些功能更喜欢云。', items: ['月額$8からPro', '最佳自动完成', '快速IDE', '本地支持', '专业体验'] },
-      codySection: { id: 'cody', title: 'Sourcegraph Cody：团队工具', content: 'Sourcegraph Cody $59/用户/月。代码库范围上下文。团队管理、审计、合规功能。\n\n本地LLM通过Ollama，但云优先设计。', items: ['$59/用户/月', '代码库上下文', '团队功能', '多IDE', '部分开源'] },
+      comparisonTableSection: { id: 'comparison-table-main', title: 'AI编程助手比较表', content: '功能与价格的直接对比。每个价格均来自“来源验证”中列出的厂商页面，并附核查日期。', columns: ['工具', '价格', '本地LLM', 'IDE', '开源', '团队功能'], tableFormat: true, rows: [{ '工具': '[Cline](https://cline.bot)', '价格': '免费', '本地LLM': '✅ Ollama、LM Studio（有文档）', 'IDE': 'VS Code、CLI、桌面应用', '开源': '✅ Apache 2.0', '团队功能': '有限' },
+          { '工具': '[Continue.dev](https://continue.dev)', '价格': '免费', '本地LLM': '✅ 原生', 'IDE': 'VS Code、JetBrains', '开源': '✅ Apache 2.0', '团队功能': '有限' }] },
+      continueSection: { id: 'continue-dev', title: 'Continue.dev：面向现有部署的遗留选项', content: '**Continue.dev 已停止提供：Cursor 于 2026 年 6 月收购其团队，最终版本为 2026 年 6 月 19 日的 v2.0.0，仓库为只读。它仍可配合 Ollama 运行，但不再获得修复或安全更新。Cline（Apache 2.0，持续维护）是最接近的免费替代品。**\n\nContinue.dev 是把本地LLM作为首要目标的开源AI代码助手。如果你已在使用，它仍可连接你的 Ollama 或 LM Studio 端点，但不会再有修复或更新。新项目应从持续维护的工具开始。\n\n### 规格\n- **价格：**免费\n- **许可证：**Apache 2.0\n- **IDE 支持：**VS Code、JetBrains、命令行\n- **本地LLM集成：**Ollama、LM Studio、llama.cpp、vLLM、任何 OpenAI 兼容端点\n- **维护：**无；[仓库 README](https://github.com/continuedev/continue) 称其不再被积极维护，且为只读\n\n### 优点\n- 零成本，无付费层\n- 可用本地模型离线运行\n- 聊天、编辑和补全均在本地运行\n\n### 缺点\n- 无缺陷修复、安全更新或新模型支持\n- 通过最后版本中的 JSON 文件配置\n- 团队功能有限\n\n### 最适合\n尚无法迁移的现有部署，以及已验证的隔离网络环境。\n\n### 不适合\n启动新项目、需要安全更新，或想要最终版本之后的新功能。', items: ['免费开源', '原生支持 Ollama', '可完全离线', '仓库只读，不再积极维护', 'v2.0.0 之后无修复或安全更新'] },
+      clineSection: { id: 'cline', title: 'Cline：持续维护的最佳免费选择', content: 'Cline 是适用于 VS Code、终端和桌面应用的开源编程代理。据其 [README](https://github.com/cline/cline)，它可在人工批准下创建文件、运行命令并使用工具。其 [Ollama 文档](https://docs.cline.bot/provider-config/ollama)介绍了通过 Ollama 或 LM Studio 搭配本地模型使用，并建议让任务保持聚焦，因为本地模型上较小的上下文更快。\n\n### 规格\n- **价格：**免费开源\n- **许可证：**Apache 2.0\n- **已核查的最新版本：**v4.1.28，发布于 2026-11-26\n- **界面：**VS Code 扩展、CLI、桌面应用（macOS 和 Windows）\n- **本地LLM集成：**据 Cline 文档为 Ollama 和 LM Studio\n\n### 优点\n- 持续维护的开源项目\n- 本地模型设置有文档\n- 文件编辑和命令执行需人工批准\n\n### 缺点\n- 是代理工作流，而非行内 Tab 补全\n- 本地模型需要足够的上下文来完成代理任务\n- PromptQuorum 尚未用本指南中的模型测试 Cline\n\n### 最适合\n想要在本地模型上运行的、免费且持续维护的助手的开发者。\n\n### 不适合\n主要想要快速行内补全（Cursor 和 Tabnine 更适合）。', items: ['免费，Apache 2.0', '持续维护（v4.1.28 发布于 2026-11-26）', 'VS Code 扩展、CLI 和桌面应用', 'Ollama 和 LM Studio 有文档', '经人工批准的代理，非行内补全'] },
+      cursorSection: { id: 'cursor', title: 'Cursor：最佳自动完成', content: 'Cursor是VS Code分支，每月 $8 起。提供最精致的自动完成。\n\n本地LLM通过自定义OpenAI API端点。可工作，但不如Continue.dev透明。某些功能更喜欢云。', items: ['每月 $8 起', '最佳自动完成', '快速IDE', '本地支持', '专业体验'] },
+      codySection: { id: 'cody', title: 'Sourcegraph Cody：团队工具', content: 'Sourcegraph Cody $59/用户/月（仅限企业；Cody Free 和 Pro 已于 2025 年 7 月 23 日结束）。代码库范围上下文。团队管理、审计、合规功能。\n\n本地LLM通过Ollama，但云优先设计。', items: ['$59/用户/月', '代码库上下文', '团队功能', '多IDE', '部分开源'] },
       tabnineSection: { id: 'tabnine', title: 'Tabnine：隐私优先', content: 'Tabnine $39/月Pro。仅在宽松许可代码上训练。SOC 2 Type 2认证。\n\n严格隐私需求的企业答案。自托管仅限企业。', items: ['$39/月Pro', '许可优先', 'SOC 2认证', '最广IDE支持', '企业自托管'] },
       windsurfSection: { id: 'windsurf', title: 'Windsurf：新兴替代', content: 'Windsurf 免费/$20/月Pro。Cascade工作流用于多步代码。2025年末添加Ollama集成。\n\n较新产品，积极开发。集成可工作但较新。', items: ['免费/$20/月Pro', 'Cascade工作流', 'Ollama支持', '现代IDE', '增长势头'] },
       localLlmIntegration: { id: 'local-llm-integration', title: '集成深度', image: '/images/ai-coding-assistant-integration-depth-en.svg', content: '并非所有"本地LLM支持"相等。\n\n**Continue.dev** 以本地为主要目标。config.json配置。黄金标准。\n\n**Cursor** 自定义OpenAI API端点。可工作，更复杂。', items: ['Continue.dev：5分钟，全功能', 'Cursor：15分钟，多数功能', 'Cody：云优先', 'Tabnine：企业', 'Windsurf：较新'] },
-      decisionMatrix: { id: 'decision-matrix', title: '选择矩阵', image: '/images/ai-coding-assistant-decision-tree-en.svg', content: '找到最适合工具。', items: ['**1. 免费+本地+隐私 → Continue.dev**', '**2. 最佳自动完成 → Cursor（月額$8から）**', '**3. 5+人团队 → Cody（$59/用户/月）**', '**4. 严格隐私 → Tabnine自托管**', '**5. Copilot替代 → Continue.dev或Cursor**'] },
-      quickStartSection: { id: 'quick-start', title: '快速开始（10步）', content: '本地获取最快AI补完。Continue.dev（免费）+ Ollama（免费）。\n\n**时间：** 15–25分钟。', items: ['**1. 安装Ollama** — ollama.com', '**2. 验证** — ollama --version', '**3. 拉取** — ollama pull qwen2.5-coder:14b', '**4. 测试** — ollama run qwen2.5-coder:14b', '**5. 启动** — localhost:11434', '**6. 安装** — VS Code Continue扩展', '**7. 配置** — Continue: Open Config', '**8. 添加模型** — JSON配置', '**9. 重启** — VS Code', '**10. 测试** — 输入注释，获得补完'] },
+      decisionMatrix: { id: 'decision-matrix', title: '选择矩阵', image: '/images/ai-coding-assistant-decision-tree-en.svg', content: '找到最适合工具。', items: ['**1. 免费+本地+隐私 → Cline + Ollama**', '**2. 最佳自动完成 → Cursor（每月 $8 起）**', '**3. 5+人团队 → Cody（$59/用户/月）**', '**4. 严格隐私 → Tabnine自托管**', '**5. Copilot替代 → Cline（免费）或Cursor（每月 $8 起）**'] },
+      quickStartSection: { id: 'quick-start', title: '快速开始（10步）', content: '注意：Continue.dev 已是只读状态且不再维护，因此以下步骤对应其最后版本。如需持续维护的替代方案，请从 VS Code Marketplace 安装 Cline，并按 [Cline 文档](https://docs.cline.bot/provider-config/ollama)选择 Ollama 提供商。\n\n本地获取最快AI补完。Continue.dev（免费）+ Ollama（免费）。\n\n**时间：** 15–25分钟。', items: ['**1. 安装Ollama** — ollama.com', '**2. 验证** — ollama --version', '**3. 拉取** — ollama pull qwen2.5-coder:14b', '**4. 测试** — ollama run qwen2.5-coder:14b', '**5. 启动** — localhost:11434', '**6. 安装** — VS Code Continue扩展', '**7. 配置** — Continue: Open Config', '**8. 添加模型** — JSON配置', '**9. 重启** — VS Code', '**10. 测试** — 输入注释，获得补完'] },
       privacySection: { id: 'privacy-enterprise', title: '隐私', image: '/images/ai-coding-assistant-privacy-flow-en.svg', content: '理解数据流对受管制工作至关重要。', items: ['**Continue.dev本地** — 100%本地', '**Continue.dev云** — 仅显式内容', '**Cursor** — 代码到Cursor服务器', '**Cody** — 代码到Sourcegraph', '**Tabnine** — 云发送；自托管保留', '**Copilot** — 代码到Microsoft'] },
       contrarySection: { id: 'contrarian-take', title: '反向观点', content: '本地LLM并非总是答案。无GPU时用云。代码公开时用免费工具。需最佳质量时云更好。', items: [] },
       faqSection: { id: 'faq', title: '常见问题', faqs: [
           { q: "Tabnine 还是独立产品吗？", a: "Tricentis 于 2026 年 7 月 30 日宣布收购 Tabnine（[Tricentis 公告](https://www.tricentis.com/news/tricentis-acquires-tabnine)）。tabnine.com 现在会跳转到 tricentis.com，因此本对比中的 $39 价格无法在 Tabnine 官方定价页面上重新核实。请将其视为较早的数字，并向 Tricentis 询问当前条款。PromptQuorum 在收购后尚未重新核查 Tabnine。" },
           { q: "Windsurf 还叫 Windsurf 吗？Pro 现在多少钱？", a: "windsurf.com 现在会跳转到 devin.ai 上的 Devin Desktop 页面。[Devin 的定价公告](https://devin.ai/blog/windsurf-pricing-plans)列出 Free 为 $0、Pro 为每月 $20、Max 为每月 $200，因此此前 $15 的 Pro 价格已经过时。产品页面将 Ollama 和 LM Studio 列为运行本地模型的方式。" },
           { q: "Ollama 上有哪些适合编程助手的 Qwen coder 标签？", a: "根据 [Ollama 模型库](https://ollama.com/library/qwen3-coder)，qwen3-coder 仅提供 30b（19 GB，256K 上下文）和 480b，没有 7B 或 14B 标签。Qwen2.5-Coder 提供 0.5b 到 32b。PromptQuorum 尚未在此处对比的助手中测试 qwen3-coder:30b。" },
-          { q: "有没有仍在积极维护的 Continue.dev 替代品？", a: "[Continue 仓库](https://github.com/continuedev/continue)声明其不再被积极维护，并且为只读。[Cline](https://github.com/cline/cline) 采用 Apache-2.0 许可证，于 2026 年 11 月 26 日发布 v4.1.28，其 [Ollama 文档](https://docs.cline.bot/provider-config/ollama)介绍了通过 Ollama 或 LM Studio 搭配本地模型使用。PromptQuorum 尚未用本指南中的模型测试 Cline。" },{ q: "有没有比这里对比的更新的 Qwen 模型？", a: "有。据 [Qwen4 官方仓库](https://github.com/QwenLM/Qwen4)，Qwen 于 2026年12月4日发布了 Qwen4-35B-A3B 的开放权重。本页的对比写于该发布之前，PromptQuorum 未测试 Qwen4-35B-A3B。" }, { q: '最好的本地支持？', a: 'Continue.dev。以本地为主要目标。简单，全功能本地工作。' }, { q: '真的免费？', a: '是的。Apache 2.0开源。无陷阱。' }, { q: 'Cursor + Ollama？', a: '是的。自定义OpenAI API端点。10-15分钟设置。' }, { q: '最好的本地LLM？', a: 'Qwen2.5-Coder 14B。小系统7B。大系统33B。' }, { q: 'Copilot本地？', a: '否。仅云。用Continue.dev。' }, { q: '区别？', a: 'Cursor 月額$8から。Continue免费开源。' }, { q: 'Tabnine值得？', a: '严格合规时。多数情况Cody更好。' }, { q: '笔记本可用？', a: '可以。12GB+ RAM。M芯片很好。' }, { q: '需多少VRAM？', a: '最少8GB。舒适12GB。最优24GB。' }, { q: 'JetBrains？', a: '是的。官方插件。' }] },
+          { q: "有没有仍在积极维护的 Continue.dev 替代品？", a: "[Continue 仓库](https://github.com/continuedev/continue)声明其不再被积极维护，并且为只读。[Cline](https://github.com/cline/cline) 采用 Apache-2.0 许可证，于 2026 年 11 月 26 日发布 v4.1.28，其 [Ollama 文档](https://docs.cline.bot/provider-config/ollama)介绍了通过 Ollama 或 LM Studio 搭配本地模型使用。PromptQuorum 尚未用本指南中的模型测试 Cline。" },{ q: "有没有比这里对比的更新的 Qwen 模型？", a: "有。据 [Qwen4 官方仓库](https://github.com/QwenLM/Qwen4)，Qwen 于 2026年12月4日发布了 Qwen4-35B-A3B 的开放权重。本页的对比写于该发布之前，PromptQuorum 未测试 Qwen4-35B-A3B。" }, { q: '最好的本地支持？', a: 'Cline：持续维护的免费选项，Ollama 和 LM Studio 有文档（[Cline 文档](https://docs.cline.bot/provider-config/ollama)）。Continue.dev 已只读、不再维护。' }, { q: 'Continue.dev 还免费且在维护吗？', a: '仍免费开源（Apache 2.0），也仍可配合 Ollama，但[仓库 README](https://github.com/continuedev/continue)称其不再被积极维护且为只读。新环境请选 Cline 这类持续维护的工具。' }, { q: 'Cursor + Ollama？', a: '是的。自定义OpenAI API端点。10-15分钟设置。' }, { q: '最好的本地LLM？', a: 'Qwen2.5-Coder 14B。小系统7B。大系统33B。' }, { q: 'Copilot本地？', a: '否。仅云。可用 Cline、Cursor 的本地配置或 Tabnine 自托管。' }, { q: 'Cursor 与 Cline 的区别？', a: 'Cursor 每月 $8 起，带行内自动补全。Cline 免费开源，是连接 Ollama 或 LM Studio 的代理扩展。' }, { q: 'Tabnine值得？', a: '严格合规时。多数情况Cody更好。' }, { q: '笔记本可用？', a: '可以。12GB+ RAM。M芯片很好。' }, { q: '需多少VRAM？', a: '最少8GB。舒适12GB。最优24GB。' }, { q: 'JetBrains？', a: '是的。官方插件。' }] },
       relatedGuides: { id: 'related-guides', title: '相关指南', content: '深化本地工作流。', items: ['[Ollama 安装指南](/zh/local-llms/how-to-install-ollama) — 所有平台完整安装指南', '[LM Studio 安装指南](/zh/local-llms/how-to-install-lm-studio) — 分步 GUI 设置指南', '[VS Code + Cursor](/zh/local-llms/local-llms-with-vscode-cursor) — Cursor + Ollama 分步设置指南', '[本地栈2026](/zh/local-llms/local-llm-developer-stack) — 完整设置：IDE + 模型 + 后端 + RAG', '[最佳本地LLM](/zh/local-llms/best-local-llms-for-coding) — 模型选择指南（Qwen vs Mistral vs Deepseek）', '[OpenAI兼容API](/zh/local-llms/local-llm-openai-compatible-api) — 将 Ollama 配置为 Cursor 的 OpenAI 端点', '[Ollama vs LM Studio](/zh/local-llms/ollama-vs-lm-studio) — 本地 LLM 后端选择', '[最佳本地LLM前端](/zh/local-llms/best-local-llm-frontends) — 本地模型的 GUI 工具和界面', '[代码审查最佳本地LLM](/zh/local-llms/best-local-llms-code-review) — 代码审查专用模型', '[本地LLM设置故障排除](/zh/local-llms/troubleshooting-local-llm-setup) — 解决常见安装和运行时错误', '[敏感数据本地LLM](/zh/local-llms/private-local-llm-sensitive-data) — 隐私优先设置指南', '[本地 vs ChatGPT Plus](/zh/local-llms/local-llms-vs-chatgpt-plus) — 成本和功能比较', '[编程工作流本地LLM](/zh/local-llms/local-llms-for-coding-workflows) — 工作流模式和最佳实践'] },
     },
     schema: {
@@ -2578,17 +2454,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-06-12',
     educationalLevel: 'Intermediate',
-    leadAnswerBlock: '**상태 업데이트: Continue.dev는 종료되었고(Cursor가 팀을 인수, 최종 릴리스 2026년 6월 19일), Sourcegraph Cody Free와 Pro는 2025년 7월 23일에 종료되었으며(Cody는 이제 엔터프라이즈 제품으로 판매), Cursor Pro 요금제(월 $20)는 신규 고객에게 닫혀 있습니다. Cursor 요금제는 이제 월 $8(Plus, Grok 모델 전용)과 월 $30(Premium, Claude와 GPT 추가)부터 시작합니다. Cline이 유지보수되는 무료 오픈소스 대안입니다. 아래 권장 내용은 이러한 변경 이전의 것입니다.** **무료 오픈소스로 Ollama와 LM Studio 통합이 최고인 Continue.dev를 선택하십시오. 가장 세련된 자동 완성과 클라우드+로컬 하이브리드 워크플로우를 원하면 Cursor(월 $8부터)를 선택하십시오. 코드베이스 전체 컨텍스트가 필요한 팀은 Sourcegraph Cody($59/사용자/월)를 선택하십시오. 프라이버시 중심 학습을 원하면 Tabnine($39/월)을 선택하십시오. Cascade 워크플로우를 갖춘 급성장 대안으로는 Windsurf($0–15/월)를 선택하십시오.** 모두 2026년 6월 검증. 매월 업데이트.',
+    leadAnswerBlock: '**상태 업데이트: Continue.dev는 서비스가 종료되었습니다(Cursor가 팀을 인수했으며 최종 릴리스는 2026년 6월 19일). Sourcegraph Cody Free와 Pro는 2025년 7월 23일에 종료되었고(Cody는 이제 엔터프라이즈 제품으로만 판매됨), Tricentis가 Tabnine을 인수했으며(2026년 7월 30일 발표), Windsurf는 이제 Devin Desktop이고 Pro는 월 $20입니다. Cursor Pro 플랜(월 $20)은 신규 고객에게 닫혀 있으며, Cursor 플랜은 이제 월 $8(Plus, Grok 모델만)과 월 $30(Premium, Claude와 GPT 추가)부터 시작합니다.** **Ollama 또는 LM Studio로 무료 환경을 구성하려면 Cline(무료, Apache 2.0, 활발히 유지보수)을 선택하십시오. 가장 세련된 자동 완성과 하이브리드 클라우드+로컬 워크플로우에는 Cursor(월 $8부터)를 선택하십시오. 코드베이스 전체 컨텍스트가 필요한 팀에는 Sourcegraph Cody(사용자당 월 $59, 엔터프라이즈 전용)를 선택하십시오. 프라이버시 중심 학습에는 Tabnine(월 $39, 이전 가격)을 선택하되 최신 조건은 Tricentis에 확인하십시오. 떠오르는 대안으로는 Windsurf의 새 이름인 Devin Desktop(월 $0–20)을 선택하십시오. Continue.dev는 여전히 Ollama와 함께 작동하지만 읽기 전용이며 수정 사항을 받지 못합니다.** 모든 가격은 소스 검증 섹션에 적힌 공급업체 페이지와 확인 날짜를 따릅니다.',
     quickAnswerTop: {
       ko: {
         question: '로컬 LLM과 가장 잘 작동하는 AI 코딩 어시스턴트는 무엇입니까?',
-        answer: 'Continue.dev는 로컬 우선 개발자에게 명확한 승자입니다. Ollama와 LM Studio를 주요 대상으로 설계되었습니다. Cursor는 하이브리드 워크플로우(클라우드 + 간헐적 로컬)에 가장 적합합니다. Cody와 Tabnine은 로컬 지원을 제공하지만 클라우드 우선입니다. Windsurf는 최신 로컬 LLM 통합을 갖춘 급성장 대안입니다.',
+        answer: 'Cline은 로컬 우선 개발자에게 가장 강력한 무료 선택입니다. 오픈소스(Apache 2.0)이며 활발히 유지보수되고, 문서가 Ollama와 LM Studio를 다룹니다. Cursor는 하이브리드 워크플로우(클라우드 + 가끔 로컬)에 가장 좋습니다. Cody와 Tabnine은 로컬 지원을 제공하지만 클라우드 우선입니다. Continue.dev는 여전히 Ollama와 작동하지만 읽기 전용이며 더 이상 유지보수되지 않습니다. Windsurf는 이제 Devin Desktop입니다.',
         bullets: [
-          'Continue.dev: 무료, 오픈소스, 네이티브 Ollama/LM Studio 지원',
+          'Cline: 무료, Apache 2.0, 활발히 유지보수, Ollama/LM Studio 문서화',
           'Cursor: 월 $8부터, 세련된 UX, 커스텀 OpenAI 엔드포인트를 통한 로컬 LLM',
           'Sourcegraph Cody: $59/사용자/월 (엔터프라이즈 전용), 코드베이스 컨텍스트, 팀 기능',
           'Tabnine: $39/사용자/월, 프라이버시 우선 학습, 셀프 호스팅 옵션',
-          'Windsurf: 무료 티어 + $20/월 Pro, Cascade 워크플로우, 최신 로컬 지원',
+          'Devin Desktop(이전 Windsurf): 무료 티어 + 월 $20 Pro, Ollama/LM Studio로 로컬 모델 사용',
         ],
       },
     },
@@ -2597,7 +2473,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'key-takeaways',
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: '2026년 6월 로컬 LLM용 최고 AI 코딩 어시스턴트: Continue.dev(무료, 최고의 Ollama/LM Studio 통합), Cursor(월 $8부터, 최고의 자동완성), Sourcegraph Cody($59/사용자/월, 팀에 최적), Windsurf($0–15/월).' },
+          { type: 'one-sentence', text: '로컬 LLM을 위한 최고의 AI 코딩 어시스턴트: Cline(무료, 활발히 유지보수), Cursor(월 $8부터, 최고의 자동완성), Sourcegraph Cody(사용자당 월 $59, 팀에 최적), Devin Desktop(이전 Windsurf, 월 $0–20). Continue.dev는 이제 읽기 전용입니다.' },
           { type: 'plain-terms', text: '이것들은 코드 편집기를 내 컴퓨터에서 실행 중인 로컬 AI 모델에 연결하는 IDE 확장 프로그램입니다. 코드를 클라우드 서비스에 전송하지 않고 완전히 오프라인·프라이빗하게 자동완성, 코드 생성, 채팅을 제공합니다.' },
         ],
         items: [],
@@ -2605,7 +2481,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       updateNotice: {
         id: 'update-notice',
         title: '🔄 상태 업데이트',
-        content: '상태 업데이트: Continue.dev는 종료되었고(Cursor가 팀을 인수, 최종 릴리스 2026년 6월 19일), Sourcegraph Cody Free와 Pro는 2025년 7월 23일에 종료되었으며(Cody는 이제 엔터프라이즈 제품으로 판매), Cursor Pro 요금제(월 $20)는 신규 고객에게 닫혀 있습니다. Cursor 요금제는 이제 월 $8(Plus, Grok 모델 전용)과 월 $30(Premium, Claude와 GPT 추가)부터 시작합니다. Cline이 유지보수되는 무료 오픈소스 대안입니다. 아래 권장 내용은 이러한 변경 이전의 것입니다.',
+        content: '상태 업데이트: Continue.dev는 서비스가 종료되었습니다(Cursor가 팀을 인수했으며 최종 릴리스는 2026년 6월 19일). Sourcegraph Cody Free와 Pro는 2025년 7월 23일에 종료되었고(Cody는 이제 엔터프라이즈 제품으로만 판매됨), Tricentis가 Tabnine을 인수했으며(2026년 7월 30일 발표), Windsurf는 이제 Devin Desktop이고 Pro는 월 $20입니다. Cursor Pro 플랜(월 $20)은 신규 고객에게 닫혀 있으며, Cursor 플랜은 이제 월 $8(Plus, Grok 모델만)과 월 $30(Premium, Claude와 GPT 추가)부터 시작합니다. Cline은 계속 유지보수되는 무료 오픈소스 대안이며, 아래 추천은 이에 맞춰 순위를 정했습니다.',
         callouts: [
           { type: '📋 검증된 데이터', text: 'Continue.dev는 종료되었습니다. Cursor가 2026년 6월 팀을 인수했고, 최종 릴리스는 2026년 6월 19일의 v2.0.0이며, 리포지토리는 읽기 전용입니다. Ollama와는 계속 작동하지만 수정이나 보안 업데이트는 제공되지 않습니다. Cline(Apache 2.0, 활발히 유지보수)이 가장 가까운 무료 대안입니다.' },
         ],
@@ -2613,33 +2489,27 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       verifiedSources: {
         id: 'verified-sources',
         title: '출처 검증',
-        content: '**공식 출처에서 검증된 가격:**\n- **Cursor** (월 $8부터): cursor.com/pricing — 2026-10-17 검증\n- **Continue.dev** (무료): continue.dev — 오픈소스 Apache 2.0 검증, 프리미엄 티어 없음\n- **Sourcegraph Cody** ($59/사용자/월): sourcegraph.com/cody/pricing — 2026-06-21 검증\n- **Tabnine** ($39/월 Pro): tabnine.com/pricing — 2026-06-21 검증\n- **Windsurf** (무료/$20/월): codeium.com/windsurf/pricing — 2026-06-21 검증\n- **GitHub Copilot** ($10/월): github.com/features/copilot/pricing — 2026-06-21 검증\n\n**로컬 LLM 통합 테스트 환경:**\n- Ollama 0.30.8 (2026년 6월 기준 최신 안정 버전)\n- Qwen2.5-Coder 14B (대표적 중형 코딩 모델)\n- Deepseek Coder 33B (대형 대안)\n- M3 Max MacBook Pro + RTX 4090 + RTX 3090 Ti (대표적 하드웨어)\n\n**다음 업데이트:** 2026년 6월. 월별 재검증 일정이 운영 중입니다.',
+        content: '**공식 출처에서 검증된 가격:**\n- **Cursor** (월 $8부터): cursor.com/pricing — 2026-10-17 검증\n- **Continue.dev** (무료): continue.dev — 오픈소스 Apache 2.0 검증, 프리미엄 티어 없음\n- **Sourcegraph Cody** ($59/사용자/월): sourcegraph.com/cody/pricing — 2026-06-21 검증\n- **Tabnine** ($39/월 Pro): tabnine.com/pricing — 2026-06-21 검증. 사이트가 이제 tricentis.com으로 리디렉션되어 가격을 다시 확인하지 못했습니다\n- **Windsurf / Devin Desktop** (무료/$20/월): devin.ai/blog/windsurf-pricing-plans — 2026-12-12 검증\n- **Cline** (무료, Apache 2.0): github.com/cline/cline — 2026-12-12 검증\n- **GitHub Copilot** ($10/월): github.com/features/copilot/pricing — 2026-06-21 검증\n\n**로컬 LLM 통합 테스트 환경:**\n- Ollama 0.30.8 (2026년 6월 기준 최신 안정 버전)\n- Qwen2.5-Coder 14B (대표적 중형 코딩 모델)\n- Deepseek Coder 33B (대형 대안)\n- M3 Max MacBook Pro + RTX 4090 + RTX 3090 Ti (대표적 하드웨어)\n\n**다음 업데이트:** 2027-06-12.',
       },
       verdictBox: {
         id: 'verdict-picks',
         title: '🏆 편집부 추천',
         content: '5가지 우선순위에 따른 5개의 승자.',
         callouts: [
-          {
-            type: '🥇 전체 최고: Continue.dev',
-            text: '이유: 무료, 오픈소스, Ollama 및 LM Studio 최고급 통합. VS Code 및 JetBrains 지원. 활발한 개발, 성장하는 커뮤니티. 함정 없음 — 로컬 LLM에 진정한 최고.',
-          },
+          { type: '🥇 활발히 유지보수되는 최고의 선택: Cline', text: '이유: 무료, Apache 2.0, 활발한 릴리스(2026-11-26 v4.1.28). 문서가 Ollama와 LM Studio를 다룹니다. VS Code 확장, CLI, 데스크톱 앱으로 제공됩니다. 인라인 자동 완성 도구가 아니라, 사용자의 승인을 받아 파일을 편집하고 명령을 실행하는 에이전트로 작동합니다. PromptQuorum은 이 가이드의 모델로 Cline을 테스트하지 않았습니다.' },
           {
             type: '💎 최고 UX / 최고 빠른 설정: Cursor',
             text: '이유: 월 $8부터로 가장 세련된 AI 코딩 경험을 제공합니다. 커스텀 OpenAI 엔드포인트 구성을 통한 로컬 LLM 지원. 자동 완성 품질이 탁월합니다. 대부분의 전문 개발자에게 비용 가치가 있습니다.',
           },
           {
             type: '👥 팀 최고: Sourcegraph Cody',
-            text: '이유: $9/사용자/월. 리팩터링 작업을 위한 코드베이스 전체 컨텍스트. 팀 관리 및 컴플라이언스 기능. Ollama를 통한 로컬 LLM 지원. 엔터프라이즈급 솔루션.',
+            text: '이유: $59/사용자/월 (엔터프라이즈 전용). 리팩터링 작업을 위한 코드베이스 전체 컨텍스트. 팀 관리 및 컴플라이언스 기능. Ollama를 통한 로컬 LLM 지원. 엔터프라이즈급 솔루션.',
           },
           {
             type: '🔒 프라이버시 최고: Tabnine',
-            text: '이유: $12/월 또는 셀프 호스팅 옵션. 허용 라이선스 코드만으로 학습. SOC 2 Type 2 인증. 강력한 엔터프라이즈 프라이버시 이력. 컴플라이언스가 필수일 때 최선.',
+            text: '이유: $39/사용자/월 또는 셀프 호스팅 옵션 (엔터프라이즈). 허용 라이선스 코드만으로 학습. SOC 2 Type 2 인증. 강력한 엔터프라이즈 프라이버시 이력. 컴플라이언스가 필수일 때 최선.',
           },
-          {
-            type: '🚀 급성장 신예: Windsurf (Codeium)',
-            text: '이유: 무료 티어 존재, Pro는 $20/월. 에이전틱 코딩을 위한 Cascade 워크플로우. 2025년 말 로컬 LLM 지원 추가. 신제품이지만 강한 성장 모멘텀.',
-          },
+          { type: '🚀 떠오르는 별: Devin Desktop (이전 Windsurf)', text: '이유: 무료 티어가 있고 Pro는 월 $20입니다. Windsurf는 이제 devin.ai의 Devin Desktop으로 연결되며, 제품 페이지는 로컬 모델용으로 Ollama와 LM Studio를 제시합니다. 비교적 새로운 제품이므로 변경을 예상하십시오.' },
         ],
       },
       whyLocalLlmMatters: {
@@ -2658,12 +2528,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'comparison-table-main',
         title: 'AI 코딩 어시스턴트 비교표',
         image: '/images/best-ai-coding-assistant-local-llm-comparison-hero-ko.webp',
-        imageCaption: 'AI 코딩 어시스턴트 비교: Continue.dev (전체 최고, 무료), Cursor (월 $8부터, 최고 UX), Sourcegraph Cody ($59/사용자/월, 팀 최고), Tabnine ($39/월, 프라이버시 최고), Windsurf (무료/$20/월, 급성장 대안). 모두 다양한 설정 복잡도로 로컬 LLM을 지원합니다. 2026년 6월.',
-        content: '기능 및 가격 직접 비교. 가격은 2026년 6월 공급자 공식 웹사이트에서 검증하였으며 매월 업데이트합니다. 로컬 LLM 지원은 네이티브 통합([Continue.dev](https://Continue.dev))에서 벤더별 구성(Cursor, Cody)까지, 엔터프라이즈 전용(Tabnine 셀프 호스팅)까지 다양합니다.',
-        note: '모든 가격은 공식 공급자 웹사이트에서 직접 검증하였습니다. 최신 2026년 6월 업데이트를 받으려면 구독하십시오.',
+        imageCaption: 'AI 코딩 어시스턴트 비교: Cline(무료, 활발히 유지보수), Cursor(월 $8부터, 최고의 UX), Sourcegraph Cody(사용자당 월 $59, 엔터프라이즈 전용), Tabnine(월 $39, 현재 Tricentis 소유), Devin Desktop 이전 Windsurf(무료/월 $20). Continue.dev는 읽기 전용입니다. 모두 설정 복잡도는 다르지만 로컬 LLM을 지원합니다.',
+        content: '기능과 가격의 직접 비교입니다. 각 가격은 소스 검증에 적힌 공급업체 페이지에서 가져왔으며 확인 날짜가 함께 표시됩니다. 로컬 LLM 지원은 문서화된 설정(Cline, Continue.dev)부터 공급업체별 구성(Cursor, Cody), 엔터프라이즈 전용(Tabnine 셀프 호스팅)까지 다양합니다.',
+        note: '가격은 소스 검증에 나열된 공급업체 공식 페이지에서 가져왔습니다.',
         columns: ['도구', '가격', '로컬 LLM', 'IDE', '오픈소스', '팀 기능', '최적 대상'],
         tableFormat: true,
         rows: [
+          {
+            '도구': '[Cline](https://cline.bot)',
+            '가격': '무료',
+            '로컬 LLM': '✅ Ollama, LM Studio (문서화)',
+            'IDE': 'VS Code, CLI, 데스크톱 앱',
+            '오픈소스': '✅ Apache 2.0',
+            '팀 기능': '제한적',
+            '최적 대상': '무료이며 유지보수되는 로컬 우선 에이전트',
+          },
           {
             '도구': '[Continue.dev](https://continue.dev)',
             '가격': '무료',
@@ -2671,7 +2550,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'IDE': 'VS Code, JetBrains, Vim',
             '오픈소스': '✅ Apache 2.0',
             '팀 기능': '제한적',
-            '최적 대상': '로컬 우선 개발자',
+            '최적 대상': '기존 설치 전용 (읽기 전용, 유지보수 없음)',
           },
           {
             '도구': '[Cursor](https://cursor.com)',
@@ -2731,18 +2610,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       continueSection: {
         id: 'continue-dev',
-        title: 'Continue.dev: 로컬 LLM 개발자에게 최고',
-        content: '**Continue.dev는 종료되었습니다. Cursor가 2026년 6월 팀을 인수했고, 최종 릴리스는 2026년 6월 19일의 v2.0.0이며, 리포지토리는 읽기 전용입니다. Ollama와는 계속 작동하지만 수정이나 보안 업데이트는 제공되지 않습니다. Cline(Apache 2.0, 활발히 유지보수)이 가장 가까운 무료 대안입니다.**\n\nContinue.dev는 로컬 LLM을 최우선 시민으로 취급하는 오픈소스 AI 코드 어시스턴트입니다. VS Code, JetBrains IDE, Vim에서 작동합니다. 핵심 가치: Continue.dev는 Ollama, LM Studio, llama.cpp를 우회 방법이 아닌 네이티브 통합 대상으로 취급합니다. 설정이 간단합니다. 로컬 엔드포인트를 지정하면 작동합니다.\n\nContinue.dev에는 구독 비용이 없습니다. 창업자 및 핵심 팀이 활발하고 반응적입니다. 커뮤니티가 성장하고 있습니다. 자체 하드웨어를 보유하고 프라이버시를 중요시하는 개발자에게 Continue.dev는 명백한 첫 번째 선택입니다.\n\n### 사양 (2026년 6월)\n- **가격:** 무료\n- **무료 티어:** 예, 모든 기능 완전 제공\n- **IDE 지원:** VS Code, JetBrains (IntelliJ, PyCharm, CLion, GoLand), Vim, Neovim\n- **언어 지원:** Python, JavaScript, TypeScript, Java, C++, Go, Rust, Kotlin 및 30개 이상\n- **로컬 LLM 통합:** 네이티브 Ollama, LM Studio, llama.cpp, vLLM, OpenAI 호환 엔드포인트\n- **지원 클라우드 모델:** OpenAI, Claude, Gemini, 로컬 Ollama\n- **팀 기능:** 제한적 (개인용으로 설계)\n- **셀프 호스팅 옵션:** 아니오, 단 셀프 호스팅 모델 엔드포인트와 함께 작동\n- **오픈소스:** Apache 2.0 라이선스\n\n### 강점\n- 비용 없음 — 프리미엄 티어 없는 오픈소스\n- 네이티브 Ollama 및 LM Studio 통합 — 설정 마찰 없음\n- 로컬 모델로 완전 오프라인 작동\n- 멀티 IDE 지원 (VS Code + JetBrains + Vim 모두 동등하게 지원)\n- 모든 기능(채팅, 완성, 편집)이 로컬에서 작동\n- 활발한 개발 및 반응적 메인테이너\n- 로컬 전용 사용에 계정 또는 인증 불필요\n\n### 약점\n- 제한적 팀 기능 (조직용으로 설계되지 않음)\n- Cursor보다 작은 커뮤니티 (확장 기능 및 토론 적음)\n- 고급 설정의 경우 JSON 수동 편집 필요\n- IDE 경험이 Cursor보다 약간 덜 세련됨\n- Cody에 비해 코드베이스 컨텍스트 제한\n\n### 최적 대상\n하드웨어를 보유하고 프라이버시를 우선시하는 개발자. 오픈소스 도구에 익숙한 팀. 격리 네트워크 요구사항 또는 규제 제약이 있는 조직.\n\n### 피해야 할 경우\n가장 세련된 IDE 경험이나 강력한 팀 협업 기능을 원하는 경우. JSON 구성 파일이 불편한 경우.',
-        items: [
-          '무료 및 오픈소스 (Apache 2.0 라이선스)',
-          'Ollama, LM Studio, llama.cpp, vLLM 네이티브 지원',
-          '오프라인 작동 — 코드가 장치를 떠나지 않음',
-          'VS Code, JetBrains, Vim 동등 지원',
-          '활발한 개발 및 커뮤니티',
-          '로컬에서 전체 채팅 및 코드 완성 기능',
-          '로컬 사용에 계정 불필요',
-        ],
+        title: 'Continue.dev: 기존 설치를 위한 레거시 옵션',
+        content: '**Continue.dev는 서비스가 종료되었습니다. Cursor가 2026년 6월에 팀을 인수했고, 최종 릴리스는 2026년 6월 19일의 v2.0.0이며, 저장소는 읽기 전용입니다. 여전히 Ollama와 작동하지만 수정 사항이나 보안 업데이트를 받지 못합니다. Cline(Apache 2.0, 활발히 유지보수)이 가장 가까운 무료 대안입니다.**\n\nContinue.dev는 로컬 LLM을 핵심 대상으로 삼았던 오픈소스 AI 코드 어시스턴트입니다. 이미 사용 중이라면 Ollama 또는 LM Studio 엔드포인트와 계속 작동하지만, 더 이상 수정되거나 업데이트되지 않습니다. 새 프로젝트는 활발히 유지보수되는 도구로 시작해야 합니다.\n\n### 사양\n- **가격:** 무료\n- **라이선스:** Apache 2.0\n- **IDE 지원:** VS Code, JetBrains, 명령줄\n- **로컬 LLM 통합:** Ollama, LM Studio, llama.cpp, vLLM, 모든 OpenAI 호환 엔드포인트\n- **유지보수:** 없음. [저장소 README](https://github.com/continuedev/continue)에 따르면 더 이상 활발히 유지보수되지 않으며 읽기 전용입니다\n\n### 장점\n- 비용 없음, 프리미엄 티어 없음\n- 로컬 모델로 오프라인 작동\n- 채팅, 편집, 완성이 로컬에서 실행됨\n\n### 단점\n- 버그 수정, 보안 업데이트, 새 모델 지원 없음\n- 마지막 릴리스의 JSON 파일로 구성\n- 제한적인 팀 기능\n\n### 최적 대상\n아직 이전할 수 없는 기존 설치와 이미 검증된 에어갭 환경.\n\n### 피해야 할 경우\n새 프로젝트를 시작하거나, 보안 업데이트가 필요하거나, 최종 릴리스 이후에 나오는 기능을 원하는 경우.',
+        items: ['무료 오픈소스 (Apache 2.0 라이선스)', 'Ollama, LM Studio, llama.cpp, vLLM 네이티브 지원', '로컬 모델로 오프라인 작동', '저장소는 읽기 전용이며 활발히 유지보수되지 않음', 'v2.0.0 이후 수정 사항 및 보안 업데이트 없음', '가장 가까운 유지보수 무료 대안: Cline'],
       },
+      clineSection: { id: 'cline', title: 'Cline: 활발히 유지보수되는 최고의 무료 옵션', content: 'Cline은 VS Code, 터미널, 데스크톱 앱용 오픈소스 코딩 에이전트입니다. [README](https://github.com/cline/cline)에 따르면 사람의 승인 아래 파일을 만들고, 명령을 실행하고, 도구를 사용할 수 있습니다. [Ollama 문서](https://docs.cline.bot/provider-config/ollama)는 Ollama 또는 LM Studio로 로컬 모델과 함께 Cline을 실행하는 방법을 설명하며, 컨텍스트가 작을수록 로컬 모델에서 더 빠르므로 작업을 좁게 유지할 것을 권장합니다.\n\n### 사양\n- **가격:** 무료 오픈소스\n- **라이선스:** Apache 2.0\n- **확인한 최신 릴리스:** v4.1.28, 2026-11-26 게시\n- **인터페이스:** VS Code 확장, CLI, 데스크톱 앱(macOS 및 Windows)\n- **로컬 LLM 통합:** Cline 문서 기준 Ollama 및 LM Studio\n\n### 장점\n- 활발히 유지보수되는 오픈소스 프로젝트\n- 문서화된 로컬 모델 설정\n- 파일 편집과 명령 실행에 대한 사람의 승인\n\n### 단점\n- 인라인 Tab 자동 완성이 아닌 에이전트 워크플로우\n- 로컬 모델은 에이전트 작업에 충분한 컨텍스트가 필요함\n- PromptQuorum은 이 가이드의 모델로 Cline을 테스트하지 않았습니다\n\n### 최적 대상\n로컬 모델로 실행되는 무료 유지보수 어시스턴트를 원하는 개발자.\n\n### 피해야 할 경우\n주로 빠른 인라인 자동 완성을 원하는 경우(Cursor와 Tabnine이 이를 위해 만들어졌습니다).', items: ['무료, Apache 2.0', '활발히 유지보수됨 (v4.1.28, 2026-11-26 게시)', 'VS Code 확장, CLI, 데스크톱 앱', 'Ollama 및 LM Studio 문서화', '사람의 승인을 받는 에이전트, 인라인 자동 완성 아님'] },
       cursorSection: {
         id: 'cursor',
         title: 'Cursor: 최고의 자동 완성 및 UX',
@@ -2760,9 +2632,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       codySection: {
         id: 'cody',
         title: 'Sourcegraph Cody: 팀에게 최고',
-        content: '**Sourcegraph는 2025년 7월 23일 Cody Free와 Cody Pro를 종료했습니다. Cody는 이제 엔터프라이즈 제품으로만 판매되므로 이 섹션에 인용된 개인 개발자용 가격은 더 이상 적용되지 않습니다.**\n\nSourcegraph Cody는 팀 협업에 초점을 맞춘 VS Code 및 JetBrains 확장 기능($59/사용자/월)입니다. Cody는 코드베이스 전체 컨텍스트를 활용하여 프로젝트를 이해하며, 대규모 리팩터링 및 다중 파일 변경에 강력합니다. 팀을 위해 Cody는 관리자 컨트롤, 감사 로그, 컴플라이언스 기능을 포함합니다.\n\n로컬 LLM 지원은 Ollama 구성을 통해 이용 가능합니다. Cody 설정에서 Ollama 엔드포인트를 설정하면 채팅 및 완성이 로컬 모델로 라우팅됩니다. 작동하지만 Cody는 근본적으로 클라우드 우선입니다. 제품 경험이 클라우드 모델을 가정합니다.\n\n### 사양 (2026년 6월)\n- **가격:** 무료 또는 $59/사용자/월\n- **무료 티어:** 예, 단 사용량 제한 있음\n- **IDE 지원:** VS Code, JetBrains (IntelliJ, PyCharm 등), Neovim\n- **언어 지원:** Python, JavaScript, Java, Go, Rust 및 대부분의 일반 언어\n- **로컬 LLM 통합:** Ollama 구성 경유 (Claude, Mixtral 또는 호환 모델)\n- **지원 클라우드 모델:** Claude 3 Opus/Sonnet (기본)\n- **팀 기능:** 관리 콘솔, 감사 로그, 컴플라이언스, 시트 관리\n- **셀프 호스팅 옵션:** 엔터프라이즈 이용 가능\n- **오픈소스:** 부분 (CLI 오픈소스, IDE 확장 기능 비공개)\n\n### 강점\n- 코드베이스 전체 컨텍스트 (스마트 리팩터링을 위한 전체 프로젝트 이해)\n- 팀 관리 및 컴플라이언스 기능\n- 팀에게 합리적 ($59/사용자 vs Cursor $20/개인)\n- 다중 IDE 지원 (VS Code, JetBrains, Neovim)\n- Sourcegraph 코드 검색과 통합 (사용 시)\n- 컴플라이언스가 필요한 팀을 위한 감사 로그\n\n### 약점\n- 클라우드 우선 설계 (로컬 LLM은 부차적)\n- 인라인 완성은 기본적으로 클라우드\n- Cursor보다 작은 기능 세트\n- 대형 팀에 Team/Enterprise 가격 필요\n- Continue.dev보다 덜 세련된 로컬 LLM 경험\n\n### 최적 대상\n코드베이스 컨텍스트가 필요한 3인 이상 개발자 팀. 감사 로그 및 컴플라이언스가 필요한 조직. 이미 Sourcegraph 검색을 사용하는 개발팀.\n\n### 피해야 할 경우\n최고의 자동 완성이 필요한 경우 (Cursor 우세). 로컬 전용 설정을 원하는 경우. 개인 개발자인 경우 (Continue.dev 또는 Cursor가 더 나음).',
+        content: '**Sourcegraph는 2025년 7월 23일 Cody Free와 Cody Pro를 종료했습니다. Cody는 이제 엔터프라이즈 제품으로만 판매되므로 이 섹션에 인용된 개인 개발자용 가격은 더 이상 적용되지 않습니다.**\n\nSourcegraph Cody는 팀 협업에 초점을 맞춘 VS Code 및 JetBrains 확장 기능($59/사용자/월)입니다. Cody는 코드베이스 전체 컨텍스트를 활용하여 프로젝트를 이해하며, 대규모 리팩터링 및 다중 파일 변경에 강력합니다. 팀을 위해 Cody는 관리자 컨트롤, 감사 로그, 컴플라이언스 기능을 포함합니다.\n\n로컬 LLM 지원은 Ollama 구성을 통해 이용 가능합니다. Cody 설정에서 Ollama 엔드포인트를 설정하면 채팅 및 완성이 로컬 모델로 라우팅됩니다. 작동하지만 Cody는 근본적으로 클라우드 우선입니다. 제품 경험이 클라우드 모델을 가정합니다.\n\n### 사양 (2026년 6월)\n- **가격:** $59/사용자/월 (엔터프라이즈 전용)\n- **무료 티어:** 아니요 (Cody Free와 Pro는 2025년 7월 23일 종료)\n- **IDE 지원:** VS Code, JetBrains (IntelliJ, PyCharm 등), Neovim\n- **언어 지원:** Python, JavaScript, Java, Go, Rust 및 대부분의 일반 언어\n- **로컬 LLM 통합:** Ollama 구성 경유 (Claude, Mixtral 또는 호환 모델)\n- **지원 클라우드 모델:** Claude 3 Opus/Sonnet (기본)\n- **팀 기능:** 관리 콘솔, 감사 로그, 컴플라이언스, 시트 관리\n- **셀프 호스팅 옵션:** 엔터프라이즈 이용 가능\n- **오픈소스:** 부분 (CLI 오픈소스, IDE 확장 기능 비공개)\n\n### 강점\n- 코드베이스 전체 컨텍스트 (스마트 리팩터링을 위한 전체 프로젝트 이해)\n- 팀 관리 및 컴플라이언스 기능\n- 팀에게 합리적 ($59/사용자 vs Cursor 월 $8부터/개인)\n- 다중 IDE 지원 (VS Code, JetBrains, Neovim)\n- Sourcegraph 코드 검색과 통합 (사용 시)\n- 컴플라이언스가 필요한 팀을 위한 감사 로그\n\n### 약점\n- 클라우드 우선 설계 (로컬 LLM은 부차적)\n- 인라인 완성은 기본적으로 클라우드\n- Cursor보다 작은 기능 세트\n- 대형 팀에 Team/Enterprise 가격 필요\n- Cline 같은 로컬 우선 도구보다 덜 세련된 로컬 LLM 경험\n\n### 최적 대상\n코드베이스 컨텍스트가 필요한 3인 이상 개발자 팀. 감사 로그 및 컴플라이언스가 필요한 조직. 이미 Sourcegraph 검색을 사용하는 개발팀.\n\n### 피해야 할 경우\n최고의 자동 완성이 필요한 경우 (Cursor 우세). 로컬 전용 설정을 원하는 경우. 개인 개발자인 경우 (Cline 또는 Cursor가 더 나음).',
         items: [
-          '$9/사용자/월 (팀 가격 이용 가능)',
+          '$59/사용자/월 (엔터프라이즈 전용)',
           '스마트 리팩터링을 위한 코드베이스 전체 컨텍스트',
           '팀 관리, 감사 로그, 컴플라이언스 기능',
           'VS Code, JetBrains, Neovim 지원',
@@ -2776,7 +2648,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Tabnine: 프라이버시 우선 학습',
         content: 'Tabnine은 허용 라이선스 오픈소스 코드만으로 학습된 자동 완성 중심 도구($39/월 Pro)입니다. 규제 산업에 중요합니다. Tabnine은 제한적 라이선스(GPL, AGPL) 또는 독점 코드를 기반으로 코드를 생성할 수 없습니다. Tabnine은 SOC 2 Type 2 인증을 보유합니다.\n\n엄격한 IP 및 라이선스 요구사항을 가진 조직에게 Tabnine은 엔터프라이즈 답입니다. 셀프 호스팅 배포가 이용 가능하지만 엔터프라이즈 전용이며 상당한 인프라가 필요합니다. 표준 플랜의 로컬 LLM 통합은 제한적입니다.\n\n### 사양 (2026년 6월)\n- **가격:** 무료 (제한) 또는 $39/월 Pro\n- **무료 티어:** 예, 제한된 완성\n- **IDE 지원:** VS Code, JetBrains, Sublime, Vim, Emacs, Eclipse, Visual Studio\n- **언어 지원:** 모든 주요 언어 (Python, JS, Java, C++, Go, Rust 등)\n- **로컬 LLM 통합:** 셀프 호스팅 배포 (엔터프라이즈 전용)\n- **지원 클라우드 모델:** Tabnine 독점 모델 (허용 코드로 학습)\n- **팀 기능:** Team Pro 플랜 이용 가능\n- **셀프 호스팅 옵션:** 예, 엔터프라이즈 배포\n- **오픈소스:** 비공개 소스\n\n### 강점\n- 허용 라이선스 코드만으로 학습 (GPL/AGPL 미포함)\n- SOC 2 Type 2 인증 (감사된 보안)\n- 탁월한 자동 완성 품질\n- 모든 도구 중 가장 넓은 IDE 지원 (10개 이상 IDE)\n- 규제 산업을 위한 강력한 컴플라이언스\n- 궁극적 프라이버시를 위한 셀프 호스팅 옵션 (엔터프라이즈)\n\n### 약점\n- 생산적 사용을 위해 $39/월 구독 필요\n- 제한적 로컬 LLM 지원 (셀프 호스팅은 엔터프라이즈 전용)\n- 자동 완성 중심 (채팅 모드 없음)\n- 비공개 소스 — 오픈 옵션보다 투명성 낮음\n- 셀프 호스팅 배포에 엔터프라이즈 인프라 필요\n- Cursor 또는 GitHub Copilot보다 작은 커뮤니티\n\n### 최적 대상\n규제 산업(의료, 금융, 방위)의 개발자. 엄격한 라이선스 요구사항을 가진 조직. SOC 2 컴플라이언스가 필요한 팀.\n\n### 피해야 할 경우\n로컬 전용 설정을 원하는 경우 (Continue.dev가 더 나음). 채팅 및 에이전틱 기능이 필요한 경우 (Cursor 또는 Cody가 더 나음). 가장 저렴한 옵션을 찾는 경우.',
         items: [
-          '$12/월 Pro 티어',
+          '$39/월 Pro 티어',
           '허용 라이선스만으로 학습 (GPL 없음)',
           'SOC 2 Type 2 인증',
           '가장 넓은 IDE 지원 (10개 이상 에디터)',
@@ -2820,22 +2692,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         imageCaption: '의사결정 트리: 시작 → 예산 (무료/유료) → 무료 경로: 로컬 지원? (예=Continue.dev, 아니오=Windsurf) → 유료 경로: 개인/팀? (개인=Cursor, 팀=Cody/Tabnine). 추천은 각 선택의 장점을 보여줍니다.',
         content: '이 매트릭스로 최적 선택을 찾으십시오.',
         items: [
-          '**1. 무료, 완전 로컬, 프라이버시 우선 → Continue.dev + Ollama.** 비용 없음, 오픈소스, 설정 마찰 없음. 프라이버시를 중시하는 개발자에게 명확한 승자입니다.',
+          '**1. 무료, 완전 로컬, 프라이버시 우선 → Cline + Ollama.** 라이선스 비용 없음, 오픈소스, 활발히 유지보수. 인라인 자동 완성이 아니라 에이전트로 작동하므로 하드웨어에 맞는 모델과 함께 사용하십시오.',
           '**2. 최고 자동 완성 UX, 비용 지불 의향 → Cursor (월 $8부터).** 탁월한 품질, 빠른 IDE, 로컬 LLM을 폴백으로. 전문가에게 최고입니다.',
           '**3. 5인 이상 개발자 팀 → Sourcegraph Cody ($59/사용자/월).** 코드베이스 컨텍스트, 팀 관리, 컴플라이언스. 엔터프라이즈급.',
           '**4. 엄격한 프라이버시 컴플라이언스 (의료, 금융, 방위) → Tabnine 셀프 호스팅 (엔터프라이즈 가격).** 진정한 격리 네트워크 요구사항의 유일한 옵션.',
-          '**5. GitHub Copilot 대안 → Continue.dev (무료) 또는 Cursor (월 $8부터).** 둘 다 로컬 LLM 지원을 갖춘 견고한 Copilot 대체재입니다.',
+          '**5. GitHub Copilot 대안 → Cline (무료) 또는 Cursor (월 $8부터).** 둘 다 유지보수되며 로컬 LLM을 지원합니다. 세련된 인라인 자동 완성은 Cursor만 제공합니다.',
           '**6. 최고 자동 완성 알고리즘만 원한다면 → Cursor 또는 Tabnine.** 둘 다 코드 완성에서 탁월합니다.',
           '**7. 코드베이스 전체 리팩터링 → Sourcegraph Cody.** 코드베이스 컨텍스트가 독보적입니다.',
-          '**8. 멀티 IDE 지원 (VS Code + JetBrains + Vim) → Continue.dev.** 최고의 크로스 IDE 지원.',
-          '**9. 비용 지불 전에 시험해보고 싶다면 → Continue.dev (항상 무료) 또는 Windsurf (무료 티어).** 진입 장벽 없음.',
+          '**8. 멀티 IDE 지원 (VS Code + JetBrains + Vim) → Tabnine.** 비교한 도구 중 IDE 지원 범위가 가장 넓습니다. Continue.dev도 VS Code와 JetBrains를 지원했지만 더 이상 유지보수되지 않습니다.',
+          '**9. 비용 지불 전에 시험해보고 싶다면 → Cline (무료) 또는 Devin Desktop, 이전 Windsurf (무료 티어).** 진입 장벽 없음.',
           '**10. 가장 새로운 급성장 대안을 원한다면 → Windsurf (Codeium).** 강한 모멘텀에 주목하십시오.',
         ],
       },
       quickStartSection: {
         id: 'quick-start',
         title: '로컬 LLM 설정: Continue.dev + Ollama (10단계 가이드)',
-        content: '로컬 AI 코드 완성을 가장 빠르게 시작하는 방법. 이 가이드는 Continue.dev(무료) + Ollama(무료)를 사용합니다.\n\n**설정 시간 방법론 (2026년 6월 테스트):**\n- **테스트 플랫폼:** macOS 14.5 (M3 Max), Sonnet 4.6 벤치마크, VS Code 1.88, Ollama 0.30.8, 기존 LLM 소프트웨어 없는 새 macOS 설치\n- **모델 크기:** Qwen2.5-Coder 14B (약 9 GB 다운로드)\n- **네트워크:** 일반 가정용 기가비트 (100 Mbps 안정적)\n- **하드웨어:** 테스트 머신: M3 Max 16코어, 48GB RAM (평균 이상이나 대상 청중 대표)\n- **측정된 단계:** 1–7단계 (OS 수준 설정), 8단계 (Continue 구성), 10단계 (첫 완성 지연 시간)\n- **시간 범위:** 1–9단계에 15–25분; 10단계(첫 모델 추론)에 추가 3–5초\n\n**실제 소요 시간은 다를 수 있습니다:** WSL2의 Windows는 5–10분 추가; CUDA의 RTX 3090은 모델 다운로드 최적화 추가; GPU 없는 구형 노트북은 10분 이상 추가. Linux (GPU 활성화)는 일반적으로 macOS보다 2–3분 빠릅니다.',
+        content: '참고: Continue.dev는 읽기 전용이며 더 이상 유지보수되지 않으므로 아래 단계는 마지막 릴리스를 기준으로 합니다. 활발히 유지보수되는 대안으로는 VS Code Marketplace에서 Cline을 설치하고 [Cline 문서](https://docs.cline.bot/provider-config/ollama)에 설명된 대로 Ollama 공급자를 선택하십시오.\n\n로컬 AI 코드 완성을 가장 빠르게 시작하는 방법. 이 가이드는 Continue.dev(무료) + Ollama(무료)를 사용합니다.\n\n**설정 시간 방법론 (2026년 6월 테스트):**\n- **테스트 플랫폼:** macOS 14.5 (M3 Max), Sonnet 4.6 벤치마크, VS Code 1.88, Ollama 0.30.8, 기존 LLM 소프트웨어 없는 새 macOS 설치\n- **모델 크기:** Qwen2.5-Coder 14B (약 9 GB 다운로드)\n- **네트워크:** 일반 가정용 기가비트 (100 Mbps 안정적)\n- **하드웨어:** 테스트 머신: M3 Max 16코어, 48GB RAM (평균 이상이나 대상 청중 대표)\n- **측정된 단계:** 1–7단계 (OS 수준 설정), 8단계 (Continue 구성), 10단계 (첫 완성 지연 시간)\n- **시간 범위:** 1–9단계에 15–25분; 10단계(첫 모델 추론)에 추가 3–5초\n\n**실제 소요 시간은 다를 수 있습니다:** WSL2의 Windows는 5–10분 추가; CUDA의 RTX 3090은 모델 다운로드 최적화 추가; GPU 없는 구형 노트북은 10분 이상 추가. Linux (GPU 활성화)는 일반적으로 macOS보다 2–3분 빠릅니다.',
         items: [
           '**1단계: Ollama 설치.** ollama.com으로 이동하여 OS용 Ollama 설치 파일(Mac, Linux, WSL2를 통한 Windows)을 다운로드하십시오. 설치 프로그램을 실행하십시오.',
           '**2단계: Ollama 실행 확인.** 터미널을 열고 `ollama --version`을 실행하십시오. 버전 출력이 표시되어야 합니다.',
@@ -2878,14 +2750,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: "Windsurf는 아직도 Windsurf라는 이름인가요? Pro는 지금 얼마인가요?", a: "windsurf.com은 이제 devin.ai의 Devin Desktop 페이지로 리디렉션됩니다. [Devin 요금 발표](https://devin.ai/blog/windsurf-pricing-plans)에는 Free $0, Pro 월 $20, Max 월 $200으로 나와 있어 이전의 Pro $15 가격은 오래된 정보입니다. 제품 페이지는 로컬 모델 실행 방법으로 Ollama와 LM Studio를 제시합니다." },
           { q: "코딩 어시스턴트용으로 Ollama에는 어떤 Qwen coder 태그가 있나요?", a: "[Ollama 라이브러리](https://ollama.com/library/qwen3-coder)에 따르면 qwen3-coder는 30b(19GB, 256K 컨텍스트)와 480b만 게시되어 있으며 7B나 14B 태그는 없습니다. Qwen2.5-Coder는 0.5b부터 32b까지 게시되어 있습니다. PromptQuorum은 여기서 비교한 어시스턴트에서 qwen3-coder:30b를 테스트하지 않았습니다." },
           { q: "Continue.dev를 대체할 만한, 활발히 유지보수되는 도구가 있나요?", a: "[Continue 저장소](https://github.com/continuedev/continue)는 더 이상 활발히 유지보수되지 않으며 읽기 전용이라고 밝히고 있습니다. [Cline](https://github.com/cline/cline)은 Apache-2.0 라이선스이며 2026년 11월 26일 v4.1.28을 공개했고, [Ollama 문서](https://docs.cline.bot/provider-config/ollama)에서 Ollama 또는 LM Studio로 로컬 모델과 함께 사용하는 방법을 설명합니다. PromptQuorum은 이 가이드의 모델로 Cline을 테스트하지 않았습니다." },
-          {
-            q: '로컬 LLM 지원이 가장 좋은 AI 코딩 어시스턴트는 무엇입니까?',
-            a: 'Continue.dev입니다. 로컬 LLM(Ollama, LM Studio, llama.cpp)을 주요 대상으로 구축되었습니다. 설정이 간단하고 모든 기능이 로컬에서 작동하며 비용이나 계정이 필요하지 않습니다.',
-          },
-          {
-            q: 'Continue.dev는 진짜 무료입니까, 아니면 함정이 있습니까?',
-            a: 'Continue.dev는 진정으로 무료이고 오픈소스입니다(Apache 2.0). 창업자들은 선택적 호스팅 서비스 및 엔터프라이즈 계약으로 개발 자금을 조달합니다. 로컬 LLM을 사용하는 개인 개발자에게는 함정이 없습니다.',
-          },
+          { q: '로컬 LLM 지원이 가장 좋은 AI 코딩 어시스턴트는 무엇입니까?', a: 'Cline은 Ollama와 LM Studio 지원이 문서화된, 활발히 유지보수되는 무료 옵션입니다([Cline 문서](https://docs.cline.bot/provider-config/ollama)). Continue.dev는 로컬 LLM을 중심으로 만들어졌지만 읽기 전용이며 더 이상 유지보수되지 않아 수정 사항을 받지 못합니다. Cursor는 OpenAI 호환 사용자 지정 엔드포인트로 로컬 모델에 접근합니다.' },
+          { q: 'Continue.dev는 여전히 무료이며 유지보수됩니까?', a: '여전히 무료 오픈소스(Apache 2.0)이며 Ollama와 작동하지만, [저장소 README](https://github.com/continuedev/continue)에 따르면 더 이상 활발히 유지보수되지 않으며 읽기 전용입니다. 최종 릴리스는 2026년 6월 19일의 v2.0.0였습니다. 새 환경에는 Cline 같은 활발히 유지보수되는 도구를 선택하십시오.' },
           {
             q: 'Cursor를 Ollama 또는 LM Studio와 함께 사용할 수 있습니까?',
             a: '예, 커스텀 OpenAI API 엔드포인트 구성을 통해 가능합니다. Cursor를 Ollama URL로 지정하면 완성이 로컬로 라우팅됩니다. 설정에 10–15분이 걸립니다. Composer 등 일부 Cursor 기능은 클라우드 모델을 선호할 수 있습니다.',
@@ -2894,14 +2760,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: '코드 완성에 가장 적합한 로컬 LLM은 무엇입니까?',
             a: 'Qwen2.5-Coder 14B는 코딩에 탁월하며 12GB VRAM에 맞습니다. 소형 시스템에는 Qwen2.5-Coder 7B를 사용하십시오. 24GB 이상 VRAM의 대형 시스템에는 Deepseek Coder 33B 또는 Mistral Small을 시도하십시오.',
           },
-          {
-            q: 'GitHub Copilot은 로컬 LLM을 지원합니까?',
-            a: '아니요. GitHub Copilot은 클라우드 전용입니다. 코드가 Microsoft 서버로 전송됩니다. 로컬 전용 워크플로우에는 Continue.dev, Cursor의 로컬 구성, 또는 Tabnine 셀프 호스팅을 사용하십시오.',
-          },
-          {
-            q: 'Cursor와 Continue.dev의 차이점은 무엇입니까?',
-            a: 'Cursor는 탁월한 클라우드 모델과 UX를 갖춘 월 $8부터 VS Code 포크입니다. Continue.dev는 로컬 LLM을 위해 설계된 무료 오픈소스입니다. 클라우드+로컬 하이브리드를 원하면 Cursor가 더 낫습니다. 로컬 전용에는 Continue.dev가 더 낫습니다.',
-          },
+          { q: 'GitHub Copilot은 로컬 LLM을 지원합니까?', a: '아니요. GitHub Copilot은 클라우드 전용이며 코드가 Microsoft 서버로 전송됩니다. 로컬 전용 워크플로우에는 Cline, Cursor의 로컬 구성 또는 Tabnine 셀프 호스팅을 사용하십시오.' },
+          { q: 'Cursor와 Cline의 차이점은 무엇입니까?', a: 'Cursor는 월 $8부터 시작하는 플랜, 강력한 클라우드 모델, 인라인 자동 완성을 갖춘 VS Code 포크입니다. Cline은 Ollama 또는 LM Studio에 연결해 쓰는 무료 오픈소스(Apache 2.0) 에이전트 확장입니다. Cursor는 클라우드+로컬 하이브리드 작업에, Cline은 구독 없는 로컬 우선 작업에 적합합니다.' },
           {
             q: 'Tabnine 셀프 호스팅 엔터프라이즈 비용은 가치가 있습니까?',
             a: '엄격한 컴플라이언스 요구사항(의료, 금융, 방위)이 있고 인프라 비용을 정당화할 수 있는 경우에만. 대부분의 팀에게 Sourcegraph Cody($59/사용자/월)가 더 나은 가치를 제공합니다.',
@@ -2932,20 +2792,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '2026년 로컬에서 실행하기에 가장 좋은 코딩 모델은 무엇입니까?',
-            a: 'Qwen 3 Coder(7B 또는 14B)가 전체적으로 가장 좋습니다. Deepseek Coder 33B가 가장 강력합니다(24GB VRAM 필요). Mistral Small이 경쟁력 있습니다. 모두 Ollama에서 이용 가능합니다.',
+            a: 'Qwen3-Coder 30B(Ollama에서 약 19GB, 256K 컨텍스트)는 워크스테이션 GPU 한 장에 맞는 현재의 Qwen3-Coder 태그이며, Qwen2.5-Coder 14B는 더 가벼운 선택입니다. Deepseek Coder 33B가 가장 강력합니다(24GB VRAM 필요). Mistral Small이 경쟁력 있습니다. 모두 Ollama에서 이용 가능합니다.',
           },
-          {
-            q: '여러 AI 코딩 어시스턴트를 동시에 사용할 수 있습니까?',
-            a: '예. VS Code는 Continue.dev + Cursor 둘 다 설치를 지원합니다. JetBrains는 Continue.dev + Cody + Tabnine을 동시에 지원합니다. 자동 완성 우선순위는 도구 순서에 따라 다릅니다.',
-          },
-          {
-            q: '완전히 오프라인으로 작동하는 AI 코딩 도구가 있습니까?',
-            a: 'Continue.dev + 로컬 Ollama는 완전 오프라인으로 작동합니다. Cursor + 로컬 LLM은 초기 설정이 필요하지만 그 후 오프라인으로 작동합니다. 다른 도구들은 클라우드 연결이 필요합니다.',
-          },
-          {
-            q: 'GitHub Copilot에서 로컬 대안으로 어떻게 전환합니까?',
-            a: 'Continue.dev(무료) 또는 Cursor(월 $8부터)를 설치하십시오. 둘 다 로컬 LLM 지원이 있습니다. Continue.dev가 더 빠른 마이그레이션(비용 없음)입니다. Cursor는 더 나은 UX이지만 구독이 필요합니다.',
-          },
+          { q: '여러 AI 코딩 어시스턴트를 동시에 사용할 수 있습니까?', a: '예. 대부분의 편집기는 여러 확장을 설치할 수 있으며, 예를 들어 VS Code에서 Cline과 Tabnine을 함께 쓸 수 있습니다. 제안이 충돌하지 않도록 인라인 완성 공급자는 한 번에 하나만 사용하십시오.' },
+          { q: '완전히 오프라인으로 작동하는 AI 코딩 도구가 있습니까?', a: 'Cline과 로컬 Ollama 모델은 모델을 내려받은 뒤 오프라인으로 작동하며, 유지보수가 끝난 Continue.dev도 마찬가지입니다. 로컬 LLM을 쓰는 Cursor는 초기 설정이 필요합니다. 클라우드 우선 도구는 연결이 필요합니다.' },
+          { q: 'GitHub Copilot에서 로컬 대안으로 어떻게 전환합니까?', a: 'Cline(무료) 또는 Cursor(월 $8부터)를 설치하십시오. 둘 다 로컬 LLM을 지원합니다. Cline은 비용이 없지만 에이전트로 작동하며, Cursor는 인라인 자동 완성이 더 좋지만 구독이 필요합니다.' },
           { q: "여기서 비교한 모델보다 더 새로운 Qwen 모델이 있나요?", a: "네. [Qwen4 공식 저장소](https://github.com/QwenLM/Qwen4)에 따르면 Qwen은 2026년 12월 4일 Qwen4-35B-A3B의 오픈 웨이트를 공개했습니다. 이 페이지의 비교는 그 공개 이전에 작성되었으며 PromptQuorum은 Qwen4-35B-A3B를 테스트하지 않았습니다." },
         ],
       },
