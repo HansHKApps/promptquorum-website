@@ -42,6 +42,8 @@ const nextConfig: NextConfig = {
     '/api/ask': ['./generated-corpus/**/*'],
     '/api/ask/solution': ['./generated-corpus/**/*'],
     '/api/mcp': ['./generated-corpus/**/*'],
+    '/api/search-index': ['./generated-corpus/search-*.json'],
+    '/api/search-index/*': ['./generated-corpus/search-*.json'],
   },
   experimental: {
     cpus: 1,
