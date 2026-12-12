@@ -38,7 +38,7 @@ export const app: ToolRecord = {
   // Comparison attributes: each value verified against the project's official README/site on 2026-09-25; a missing key = not stated there, never false.
   // multiVector confirmed via docker/docker-compose.yaml + docker/.env.example: separate service profiles for weaviate (default), qdrant, pgvector, pgvecto-rs, chroma, oceanbase, couchbase, and others.
   compare: { visualBuilder: true, localLlm: true, agents: true, multiVector: true, dockerDeploy: true, apiServer: true, mcp: true, toolCalling: true },
-  lastVerifiedDate: '2026-10-30',
-  lastUpstreamUpdate: '2026-11-03', // GitHub API (latest release or push, whichever is newer), read 2026-11-03; latest tagged release 1.18.0 on 2026-10-23
+  lastVerifiedDate: '2026-12-12',
+  lastUpstreamUpdate: '2026-12-11', // GitHub release 1.21.0, read 2026-12-12
   lastUpstreamUpdateSource: 'https://github.com/langgenius/dify',
 }
