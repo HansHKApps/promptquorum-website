@@ -7697,81 +7697,81 @@
   {
     "lang": "en",
     "title": "Local LLM vs Cloud API: When to Use Each (2026 Trade-offs)",
-    "excerpt": "100% private, $0/token, but 10x slower than GPT-5.6 and no real-time data. Trade-off table: which tasks go local, which go cloud. Speed, cost, VRAM covered.",
+    "excerpt": "Local LLM limits vs cloud APIs: quality, speed, memory, context length, live data and setup. Trade-off table on which tasks stay local and which go cloud.",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-11-09",
+    "dateModified": "2026-12-12",
     "url": "/local-llms/local-llm-limitations",
     "cluster": "local-llms"
   },
   {
     "lang": "de",
     "title": "Lokales LLM vs Cloud API: Wann welches verwenden (2026 Vergleich)",
-    "excerpt": "Grenzen lokaler LLMs 2026: Kontextfenster, Reasoning-Lücken und Hardware-Engpässe. Was lokale Modelle nicht können und wann Cloud-APIs besser sind.",
+    "excerpt": "Grenzen lokaler LLMs gegenüber Cloud-APIs: Qualität, Tempo, Speicher, Kontextlänge und Live-Daten. Tabelle: was lokal bleibt und was in die Cloud gehört.",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-08-27",
+    "dateModified": "2026-12-12",
     "url": "/de/local-llms/local-llm-limitations",
     "cluster": "local-llms"
   },
   {
     "lang": "fr",
     "title": "LLM Local vs API Cloud : Quand utiliser lequel (Comparatif 2026)",
-    "excerpt": "Local = données 100% privées, 0 € par token, 10x plus lent. Cloud = 50–150 tokens/s, 0,01–0,05 € par 1K tokens, accès web. Tableau comparatif complet + guide décisionnel.",
+    "excerpt": "Limites d'un LLM local face aux API cloud : qualité, vitesse, mémoire, contexte et actualité. Tableau : quoi garder en local ou dans le cloud.",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-08-27",
+    "dateModified": "2026-12-12",
     "url": "/fr/local-llms/local-llm-limitations",
     "cluster": "local-llms"
   },
   {
     "lang": "ja",
     "title": "ローカルLLM vs クラウドAPI：いつどちらを使うべきか（2026年比較）",
-    "excerpt": "ローカル=100%プライバシー・無料・10倍遅い。クラウド=毎秒50–150トークン・1000トークン0.01–0.05ドル・ウェブ検索可。全比較表とAI使い分けガイド。",
+    "excerpt": "ローカルLLMとクラウドAPIを比較。品質、速度、メモリ、コンテキスト長、最新情報の限界と、どの作業をローカルに残しクラウドに任せるかを表で整理します。",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-08-27",
+    "dateModified": "2026-12-12",
     "url": "/ja/local-llms/local-llm-limitations",
     "cluster": "local-llms"
   },
   {
     "lang": "zh",
     "title": "本地LLM vs 云API：何时使用哪个（2026年权衡分析）",
-    "excerpt": "本地LLM=100%隐私、免费、速度慢10倍。云API=每秒50–150词元、1K词元0.01–0.05美元、支持网络搜索。完整对比表+选择指南。",
+    "excerpt": "本地LLM与云端API对比：质量、速度、内存、上下文长度和实时信息的限制一次讲清。附表格说明哪些任务适合留在本地，哪些更适合交给云端处理，并解答常见问题。",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-08-27",
+    "dateModified": "2026-12-12",
     "url": "/zh/local-llms/local-llm-limitations",
     "cluster": "local-llms"
   },
   {
     "lang": "es",
     "title": "LLM Local vs API en la Nube: Cuándo Usar Cada Uno (Comparativa 2026)",
-    "excerpt": "100% privado y $0/token, pero 10× más lento que GPT-5.6 y sin datos en tiempo real. Tabla: qué tareas van en local y cuáles en la nube. Velocidad, costo y VRAM.",
+    "excerpt": "Límites de un LLM local frente a las API en la nube: calidad, velocidad, memoria, contexto y datos en vivo. Tabla de qué tareas dejar en local y cuáles no.",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-11-09",
+    "dateModified": "2026-12-12",
     "url": "/es/local-llms/local-llm-limitations",
     "cluster": "local-llms"
   },
   {
     "lang": "pt",
     "title": "LLM Local vs API na Nuvem: Quando Usar Cada Um (Comparativo 2026)",
-    "excerpt": "Limitações de LLMs locais 2026: lacunas de raciocínio, hardware e velocidade. O que modelos locais não conseguem fazer e quando APIs na nuvem são melhores.",
+    "excerpt": "Limites de um LLM local frente às APIs na nuvem: qualidade, velocidade, memória, contexto e dados ao vivo. Tabela do que fica local ou vai à nuvem.",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-04-04",
+    "dateModified": "2026-12-12",
     "url": "/pt/local-llms/local-llm-limitations",
     "cluster": "local-llms"
   },
   {
     "lang": "ar",
     "title": "⁨LLM⁩ المحلي مقابل واجهة ⁨API⁩ السحابية: متى تستخدم كلًا منهما (مقارنة ⁨2026⁩)",
-    "excerpt": "⁨LLM⁩ المحلي خاص ⁨100%⁩ وبلا تكلفة لكل رمز، لكنه أبطأ بـ ⁨10⁩× من ⁨GPT-5.6⁩ وبلا بيانات فورية. جدول يحدد أي المهام للمحلي وأيها يحتاج السحابة.",
+    "excerpt": "قيود نموذج LLM المحلي مقارنة بواجهات API السحابية: الجودة والسرعة والذاكرة وطول السياق والبيانات الآنية، مع جدول يوضح المهام المناسبة لكل منهما.",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-11-09",
+    "dateModified": "2026-12-12",
     "url": "/ar/local-llms/local-llm-limitations",
     "cluster": "local-llms"
   },
   {
     "lang": "ko",
     "title": "로컬 LLM vs 클라우드 API: 각각의 적합한 사용 시기 (2026년 트레이드오프)",
-    "excerpt": "100% 비공개, 토큰당 $0이지만 GPT-5.6보다 10배 느리고 실시간 데이터가 없습니다. 트레이드오프 표: 어떤 작업은 로컬에, 어떤 작업은 클라우드에. 속도, 비용, VRAM 포함.",
+    "excerpt": "로컬 LLM과 클라우드 API를 비교합니다. 품질, 속도, 메모리, 컨텍스트 길이, 실시간 정보의 한계와 어떤 작업을 로컬에 두고 클라우드에 맡길지 표로 정리했습니다.",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-11-09",
+    "dateModified": "2026-12-12",
     "url": "/ko/local-llms/local-llm-limitations",
     "cluster": "local-llms"
   },
@@ -21712,7 +21712,7 @@
     "title": "Best Local LLM Apps for Mac in 2026: LM Studio, Ollama, Jan and 5 More",
     "excerpt": "Compare 8 local LLM apps for Mac: LM Studio, Ollama, Jan, Msty, AnythingLLM, Open WebUI, oMLX and Chatbox. Cost, license, Apple Silicon needs, best use.",
     "publishDate": "2026-10-31",
-    "dateModified": "2026-11-13",
+    "dateModified": "2026-12-12",
     "url": "/power-local-llm/best-local-llm-apps-mac",
     "cluster": "power-local-llm"
   },
@@ -21721,7 +21721,7 @@
     "title": "Die besten lokalen LLM-Apps für den Mac 2026: LM Studio, Ollama, Jan und 5 weitere",
     "excerpt": "8 lokale LLM-Apps für den Mac im Vergleich: LM Studio, Ollama, Jan, Msty, AnythingLLM, Open WebUI, oMLX, Chatbox. Kosten, Lizenz, Apple Silicon, Einsatz.",
     "publishDate": "2026-10-31",
-    "dateModified": "2026-11-13",
+    "dateModified": "2026-12-12",
     "url": "/de/power-local-llm/best-local-llm-apps-mac",
     "cluster": "power-local-llm"
   },
@@ -21730,7 +21730,7 @@
     "title": "Meilleures apps LLM locales pour Mac en 2026 : LM Studio, Ollama, Jan et 5 autres",
     "excerpt": "Comparez 8 apps LLM locales pour Mac : LM Studio, Ollama, Jan, Msty, AnythingLLM, Open WebUI, oMLX, Chatbox. Coût, licence, Apple Silicon, usages.",
     "publishDate": "2026-10-31",
-    "dateModified": "2026-11-13",
+    "dateModified": "2026-12-12",
     "url": "/fr/power-local-llm/best-local-llm-apps-mac",
     "cluster": "power-local-llm"
   },
@@ -21739,7 +21739,7 @@
     "title": "Mac向けローカルLLMアプリ2026年版：LM Studio、Ollama、Janほか全8本を比較",
     "excerpt": "Mac向けローカルLLMアプリ8本を比較：LM Studio、Ollama、Jan、Msty、AnythingLLMほか。費用、ライセンス、Apple Silicon要件、おすすめの用途を整理。",
     "publishDate": "2026-10-31",
-    "dateModified": "2026-11-13",
+    "dateModified": "2026-12-12",
     "url": "/ja/power-local-llm/best-local-llm-apps-mac",
     "cluster": "power-local-llm"
   },
@@ -21748,7 +21748,7 @@
     "title": "2026年Mac最佳本地LLM应用：LM Studio、Ollama、Jan等8款对比",
     "excerpt": "对比8款Mac本地LLM应用：LM Studio、Ollama、Jan、Msty、AnythingLLM、Open WebUI、oMLX、Chatbox。费用、许可证、Apple Silicon要求与适用场景。",
     "publishDate": "2026-10-31",
-    "dateModified": "2026-11-13",
+    "dateModified": "2026-12-12",
     "url": "/zh/power-local-llm/best-local-llm-apps-mac",
     "cluster": "power-local-llm"
   },
@@ -21757,7 +21757,7 @@
     "title": "Las mejores apps de LLM local para Mac en 2026: LM Studio, Ollama, Jan y 5 más",
     "excerpt": "Compara 8 apps de LLM local para Mac: LM Studio, Ollama, Jan, Msty, AnythingLLM, Open WebUI, oMLX, Chatbox. Coste, licencia, Apple Silicon y mejor uso.",
     "publishDate": "2026-10-31",
-    "dateModified": "2026-11-13",
+    "dateModified": "2026-12-12",
     "url": "/es/power-local-llm/best-local-llm-apps-mac",
     "cluster": "power-local-llm"
   },
@@ -21766,7 +21766,7 @@
     "title": "Melhores apps de LLM local para Mac em 2026: LM Studio, Ollama, Jan e mais 5",
     "excerpt": "Compare 8 apps de LLM local para Mac: LM Studio, Ollama, Jan, Msty, AnythingLLM, Open WebUI, oMLX, Chatbox. Custo, licença, Apple Silicon e melhor uso.",
     "publishDate": "2026-10-31",
-    "dateModified": "2026-11-13",
+    "dateModified": "2026-12-12",
     "url": "/pt/power-local-llm/best-local-llm-apps-mac",
     "cluster": "power-local-llm"
   },
@@ -21775,7 +21775,7 @@
     "title": "أفضل تطبيقات النماذج اللغوية المحلية لنظام Mac في 2026: LM Studio وOllama وJan و5 غيرها",
     "excerpt": "قارن 8 تطبيقات LLM محلية لنظام Mac: LM Studio وOllama وJan وMsty وAnythingLLM وOpen WebUI وoMLX وChatbox. التكلفة والترخيص ومتطلبات Apple Silicon.",
     "publishDate": "2026-10-31",
-    "dateModified": "2026-11-13",
+    "dateModified": "2026-12-12",
     "url": "/ar/power-local-llm/best-local-llm-apps-mac",
     "cluster": "power-local-llm"
   },
@@ -21784,7 +21784,7 @@
     "title": "2026년 Mac용 로컬 LLM 앱 추천: LM Studio, Ollama, Jan 등 8종 비교",
     "excerpt": "Mac용 로컬 LLM 앱 8종 비교: LM Studio, Ollama, Jan, Msty 등. 비용, 라이선스, Apple Silicon 요건, 추천 용도를 정리했습니다.",
     "publishDate": "2026-10-31",
-    "dateModified": "2026-11-13",
+    "dateModified": "2026-12-12",
     "url": "/ko/power-local-llm/best-local-llm-apps-mac",
     "cluster": "power-local-llm"
   },
@@ -36049,7 +36049,7 @@
     "title": "Piper vs Kokoro TTS (2026): Which Local Voice Engine Should You Use?",
     "excerpt": "Piper vs Kokoro TTS compared: Piper is faster and lighter (runs on a Raspberry Pi, no GPU); Kokoro (82M params) sounds more natural. License, install commands, and which to pick.",
     "publishDate": "2026-09-11",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/power-local-llm/piper-vs-kokoro-tts",
     "cluster": "power-local-llm"
   },
@@ -36058,7 +36058,7 @@
     "title": "Piper vs Kokoro TTS (2026): Welche lokale Sprach-Engine sollten Sie nutzen?",
     "excerpt": "Piper vs Kokoro TTS im Vergleich: Piper ist schneller und leichter (läuft auf einem Raspberry Pi, ohne GPU); Kokoro (82M Parameter) klingt natürlicher. Lizenz, Installationsbefehle und welche Sie wählen sollten.",
     "publishDate": "2026-09-11",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/de/power-local-llm/piper-vs-kokoro-tts",
     "cluster": "power-local-llm"
   },
@@ -36067,7 +36067,7 @@
     "title": "Piper vs Kokoro TTS (2026) : quel moteur vocal local choisir ?",
     "excerpt": "Piper vs Kokoro TTS comparés : Piper est plus rapide et plus léger (tourne sur Raspberry Pi, sans GPU) ; Kokoro (82M paramètres) sonne plus naturel. Licence, commandes d'installation, et lequel choisir.",
     "publishDate": "2026-09-11",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/fr/power-local-llm/piper-vs-kokoro-tts",
     "cluster": "power-local-llm"
   },
@@ -36076,7 +36076,7 @@
     "title": "Piper vs Kokoro TTS(2026):どちらのローカル音声エンジンを使うべきか",
     "excerpt": "Piper vs Kokoro TTSを比較:Piperはより高速で軽量(Raspberry Piで動作、GPU不要)。Kokoro(8,200万パラメータ)はより自然に聞こえる。ライセンス、インストールコマンド、選び方。",
     "publishDate": "2026-09-11",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/ja/power-local-llm/piper-vs-kokoro-tts",
     "cluster": "power-local-llm"
   },
@@ -36085,7 +36085,7 @@
     "title": "Piper vs Kokoro TTS(2026):该用哪个本地语音引擎?",
     "excerpt": "Piper 与 Kokoro TTS 对比:Piper 更快更轻量(可在树莓派上运行,无需 GPU);Kokoro(8200 万参数)听起来更自然。许可证、安装命令,以及如何选择。",
     "publishDate": "2026-09-11",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/zh/power-local-llm/piper-vs-kokoro-tts",
     "cluster": "power-local-llm"
   },
@@ -36094,7 +36094,7 @@
     "title": "Piper vs Kokoro TTS (2026): ¿Qué motor de voz local deberías usar?",
     "excerpt": "Piper vs Kokoro TTS comparados: Piper es más rápido y ligero (funciona en Raspberry Pi, sin GPU); Kokoro (82M parámetros) suena más natural. Licencia, comandos de instalación y cuál elegir.",
     "publishDate": "2026-09-11",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/es/power-local-llm/piper-vs-kokoro-tts",
     "cluster": "power-local-llm"
   },
@@ -36103,7 +36103,7 @@
     "title": "Piper vs Kokoro TTS (2026): Qual Mecanismo de Voz Local Usar?",
     "excerpt": "Piper vs Kokoro TTS comparados: o Piper é mais rápido e leve (roda em Raspberry Pi, sem GPU); o Kokoro (82M parâmetros) soa mais natural. Licença, comandos de instalação e qual escolher.",
     "publishDate": "2026-09-11",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/pt/power-local-llm/piper-vs-kokoro-tts",
     "cluster": "power-local-llm"
   },
@@ -36112,7 +36112,7 @@
     "title": "Piper مقابل Kokoro TTS (2026): أي محرك صوت محلي يجب أن تستخدم؟",
     "excerpt": "مقارنة Piper و Kokoro TTS: Piper أسرع وأخف (يعمل على Raspberry Pi دون GPU)؛ يبدو Kokoro (82 مليون معلمة) أكثر طبيعية. الترخيص وأوامر التثبيت وأيهما تختار.",
     "publishDate": "2026-09-11",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/ar/power-local-llm/piper-vs-kokoro-tts",
     "cluster": "power-local-llm"
   },
@@ -36121,7 +36121,7 @@
     "title": "Piper vs Kokoro TTS(2026): 어떤 로컬 음성 엔진을 사용해야 합니까?",
     "excerpt": "Piper와 Kokoro TTS 비교: Piper는 더 빠르고 가볍습니다(Raspberry Pi에서 GPU 없이 실행). Kokoro(8,200만 파라미터)는 더 자연스럽게 들립니다. 라이선스, 설치 명령어, 선택 방법.",
     "publishDate": "2026-09-11",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/ko/power-local-llm/piper-vs-kokoro-tts",
     "cluster": "power-local-llm"
   },
@@ -49252,7 +49252,7 @@
     "title": "Open Generative AI Review: Open-Source Image and Video Studio",
     "excerpt": "Open Generative AI is an MIT-licensed image, video and lip-sync studio. It uses the paid Muapi API for most models and local engines in the desktop app.",
     "publishDate": "2026-11-18",
-    "dateModified": "2026-11-18",
+    "dateModified": "2026-12-12",
     "url": "/power-local-llm/open-generative-ai-review",
     "cluster": "power-local-llm"
   },
@@ -49261,7 +49261,7 @@
     "title": "Open-Generative-AI-Rezension: Open-Source-Studio für Bild und Video",
     "excerpt": "Open Generative AI ist ein MIT-lizenziertes Bild-, Video- und Lip-Sync-Studio. Die meisten Modelle laufen über die bezahlte Muapi-API, einige lokal.",
     "publishDate": "2026-11-18",
-    "dateModified": "2026-11-18",
+    "dateModified": "2026-12-12",
     "url": "/de/power-local-llm/open-generative-ai-review",
     "cluster": "power-local-llm"
   },
@@ -49270,7 +49270,7 @@
     "title": "Test d'Open Generative AI : studio open source pour l'image et la vidéo",
     "excerpt": "Open Generative AI : studio image, vidéo et lip-sync sous licence MIT. La plupart des modèles passent par l'API Muapi payante, d'autres en local.",
     "publishDate": "2026-11-18",
-    "dateModified": "2026-11-18",
+    "dateModified": "2026-12-12",
     "url": "/fr/power-local-llm/open-generative-ai-review",
     "cluster": "power-local-llm"
   },
@@ -49279,7 +49279,7 @@
     "title": "Open Generative AI レビュー：画像・動画向けオープンソースのスタジオ",
     "excerpt": "Open Generative AIはMITライセンスの画像・動画・リップシンクのスタジオです。大半のモデルは有料のMuapi API経由で、デスクトップアプリではローカル実行も可能です。",
     "publishDate": "2026-11-18",
-    "dateModified": "2026-11-18",
+    "dateModified": "2026-12-12",
     "url": "/ja/power-local-llm/open-generative-ai-review",
     "cluster": "power-local-llm"
   },
@@ -49288,7 +49288,7 @@
     "title": "Open Generative AI 评测：面向图像与视频的开源创作工作室",
     "excerpt": "Open Generative AI 是采用 MIT 许可证的图像、视频与口型同步工作室，多数模型通过付费的 Muapi API 运行，桌面应用可在本地运行部分模型。",
     "publishDate": "2026-11-18",
-    "dateModified": "2026-11-18",
+    "dateModified": "2026-12-12",
     "url": "/zh/power-local-llm/open-generative-ai-review",
     "cluster": "power-local-llm"
   },
@@ -49297,7 +49297,7 @@
     "title": "Reseña de Open Generative AI: estudio de código abierto para imagen y vídeo",
     "excerpt": "Open Generative AI es un estudio de imagen, vídeo y lip-sync con licencia MIT. La mayoría de los modelos usan la API de pago de Muapi; otros, en local.",
     "publishDate": "2026-11-18",
-    "dateModified": "2026-11-18",
+    "dateModified": "2026-12-12",
     "url": "/es/power-local-llm/open-generative-ai-review",
     "cluster": "power-local-llm"
   },
@@ -49306,7 +49306,7 @@
     "title": "Análise do Open Generative AI: estúdio de código aberto para imagem e vídeo",
     "excerpt": "Open Generative AI é um estúdio de imagem, vídeo e lip-sync com licença MIT. A maioria dos modelos usa a API paga da Muapi; alguns rodam localmente.",
     "publishDate": "2026-11-18",
-    "dateModified": "2026-11-18",
+    "dateModified": "2026-12-12",
     "url": "/pt/power-local-llm/open-generative-ai-review",
     "cluster": "power-local-llm"
   },
@@ -49315,7 +49315,7 @@
     "title": "مراجعة Open Generative AI: استوديو مفتوح المصدر للصور والفيديو",
     "excerpt": "Open Generative AI استوديو للصور والفيديو ومزامنة الشفاه بترخيص MIT. تعمل معظم النماذج عبر واجهة Muapi API المدفوعة، وبعضها محليًا في تطبيق سطح المكتب.",
     "publishDate": "2026-11-18",
-    "dateModified": "2026-11-18",
+    "dateModified": "2026-12-12",
     "url": "/ar/power-local-llm/open-generative-ai-review",
     "cluster": "power-local-llm"
   },
@@ -49324,7 +49324,7 @@
     "title": "Open Generative AI 리뷰: 이미지·영상용 오픈소스 스튜디오",
     "excerpt": "Open Generative AI는 MIT 라이선스의 이미지·영상·립싱크 스튜디오입니다. 대부분의 모델은 유료 Muapi API를 쓰고, 데스크톱 앱에서는 로컬 실행도 가능합니다.",
     "publishDate": "2026-11-18",
-    "dateModified": "2026-11-18",
+    "dateModified": "2026-12-12",
     "url": "/ko/power-local-llm/open-generative-ai-review",
     "cluster": "power-local-llm"
   },
@@ -56218,7 +56218,7 @@
     "title": "Kilo Code Review: The Open-Source Coding Agent Now Owned by Anaconda",
     "excerpt": "Kilo Code is a free, open-source (MIT) AI coding agent for VS Code, JetBrains, and CLI that supports local models via Ollama and LM Studio. Now owned by Anaconda.",
     "publishDate": "2026-09-12",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/power-local-llm/kilo-code-review",
     "cluster": "power-local-llm"
   },
@@ -56227,7 +56227,7 @@
     "title": "Kilo Code Review: Der Open-Source-Coding-Agent, jetzt bei Anaconda",
     "excerpt": "Kilo Code ist ein kostenloser, quelloffener (MIT) KI-Coding-Agent für VS Code, JetBrains und CLI mit lokaler Modellunterstützung über Ollama. Jetzt im Besitz von Anaconda.",
     "publishDate": "2026-09-12",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/de/power-local-llm/kilo-code-review",
     "cluster": "power-local-llm"
   },
@@ -56236,7 +56236,7 @@
     "title": "Kilo Code : l'agent de codage open source désormais détenu par Anaconda",
     "excerpt": "Kilo Code est un agent de codage IA gratuit et open source (MIT) pour VS Code, JetBrains et CLI, avec support des modèles locaux via Ollama. Désormais détenu par Anaconda.",
     "publishDate": "2026-09-12",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/fr/power-local-llm/kilo-code-review",
     "cluster": "power-local-llm"
   },
@@ -56245,7 +56245,7 @@
     "title": "Kilo Codeレビュー：Anacondaが買収したオープンソースのコーディングエージェント",
     "excerpt": "Kilo Codeは、VS Code、JetBrains、CLI向けの無料オープンソース（MIT）AIコーディングエージェントで、Ollama経由のローカルモデルをサポートします。現在はAnacondaの傘下です。",
     "publishDate": "2026-09-12",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/ja/power-local-llm/kilo-code-review",
     "cluster": "power-local-llm"
   },
@@ -56254,7 +56254,7 @@
     "title": "Kilo Code评测：现已被Anaconda收购的开源编码代理",
     "excerpt": "Kilo Code是一款面向VS Code、JetBrains和CLI的免费开源（MIT）AI编码代理，通过Ollama支持本地模型，现已被Anaconda收购。",
     "publishDate": "2026-09-12",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/zh/power-local-llm/kilo-code-review",
     "cluster": "power-local-llm"
   },
@@ -56263,7 +56263,7 @@
     "title": "Kilo Code: el agente de codificación open source ahora propiedad de Anaconda",
     "excerpt": "Kilo Code es un agente de codificación con IA gratuito y open source (MIT) para VS Code, JetBrains y CLI, con soporte de modelos locales vía Ollama. Ahora propiedad de Anaconda.",
     "publishDate": "2026-09-12",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/es/power-local-llm/kilo-code-review",
     "cluster": "power-local-llm"
   },
@@ -56272,7 +56272,7 @@
     "title": "Kilo Code: o agente de codificação open source agora da Anaconda",
     "excerpt": "O Kilo Code é um agente de codificação com IA gratuito e open source (MIT) para VS Code, JetBrains e CLI, com suporte a modelos locais via Ollama. Agora pertence à Anaconda.",
     "publishDate": "2026-09-12",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/pt/power-local-llm/kilo-code-review",
     "cluster": "power-local-llm"
   },
@@ -56281,7 +56281,7 @@
     "title": "مراجعة Kilo Code: وكيل البرمجة مفتوح المصدر الذي استحوذت عليه Anaconda",
     "excerpt": "Kilo Code وكيل برمجة بالذكاء الاصطناعي مجاني ومفتوح المصدر (MIT) لـ VS Code وJetBrains وCLI، ويدعم النماذج المحلية عبر Ollama. أصبح الآن مملوكًا لشركة Anaconda.",
     "publishDate": "2026-09-12",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/ar/power-local-llm/kilo-code-review",
     "cluster": "power-local-llm"
   },
@@ -56290,7 +56290,7 @@
     "title": "Kilo Code 리뷰: 이제 Anaconda가 인수한 오픈소스 코딩 에이전트",
     "excerpt": "Kilo Code는 VS Code, JetBrains, CLI용 무료 오픈소스(MIT) AI 코딩 에이전트로, Ollama를 통한 로컬 모델을 지원합니다. 현재는 Anaconda가 소유하고 있습니다.",
     "publishDate": "2026-09-12",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/ko/power-local-llm/kilo-code-review",
     "cluster": "power-local-llm"
   },
@@ -63427,7 +63427,7 @@
     "title": "Orca Review: Open-Source Agent IDE for Parallel Coding Agents",
     "excerpt": "Orca review: free, open-source (MIT) agent IDE for macOS, Windows and Linux. Runs Claude Code, Codex and more in parallel git worktrees with diff review.",
     "publishDate": "2026-11-19",
-    "dateModified": "2026-11-19",
+    "dateModified": "2026-12-12",
     "url": "/power-local-llm/orca-review",
     "cluster": "power-local-llm"
   },
@@ -63436,7 +63436,7 @@
     "title": "Orca Review: Open-Source-Agenten-IDE für parallele Coding-Agenten",
     "excerpt": "Orca Review: kostenlose, quelloffene (MIT) Agenten-IDE für macOS, Windows und Linux. Führt Claude Code und Codex parallel in Git-Worktrees aus.",
     "publishDate": "2026-11-19",
-    "dateModified": "2026-11-19",
+    "dateModified": "2026-12-12",
     "url": "/de/power-local-llm/orca-review",
     "cluster": "power-local-llm"
   },
@@ -63445,7 +63445,7 @@
     "title": "Orca Review : IDE d'agents open source pour agents de code parallèles",
     "excerpt": "Orca Review : IDE d'agents gratuit et open source (MIT) pour macOS, Windows et Linux. Exécute Claude Code et Codex en parallèle dans des git worktrees.",
     "publishDate": "2026-11-19",
-    "dateModified": "2026-11-19",
+    "dateModified": "2026-12-12",
     "url": "/fr/power-local-llm/orca-review",
     "cluster": "power-local-llm"
   },
@@ -63454,7 +63454,7 @@
     "title": "Orcaレビュー：並列コーディングエージェント向けオープンソースIDE",
     "excerpt": "Orcaレビュー：macOS・Windows・Linux向けの無料オープンソース（MIT）エージェントIDE。Claude CodeやCodexをgit worktreeで並列実行します。",
     "publishDate": "2026-11-19",
-    "dateModified": "2026-11-19",
+    "dateModified": "2026-12-12",
     "url": "/ja/power-local-llm/orca-review",
     "cluster": "power-local-llm"
   },
@@ -63463,7 +63463,7 @@
     "title": "Orca 评测：面向并行编程 Agent 的开源 Agent IDE",
     "excerpt": "Orca 评测：面向 macOS、Windows 和 Linux 的免费开源（MIT）Agent IDE，可在 git worktree 中并行运行 Claude Code、Codex 等。",
     "publishDate": "2026-11-19",
-    "dateModified": "2026-11-19",
+    "dateModified": "2026-12-12",
     "url": "/zh/power-local-llm/orca-review",
     "cluster": "power-local-llm"
   },
@@ -63472,7 +63472,7 @@
     "title": "Orca Review: IDE de agentes de código abierto para agentes de programación en paralelo",
     "excerpt": "Orca review: IDE de agentes gratuito y de código abierto (MIT) para macOS, Windows y Linux. Ejecuta Claude Code y Codex en paralelo en git worktrees.",
     "publishDate": "2026-11-19",
-    "dateModified": "2026-11-19",
+    "dateModified": "2026-12-12",
     "url": "/es/power-local-llm/orca-review",
     "cluster": "power-local-llm"
   },
@@ -63481,7 +63481,7 @@
     "title": "Orca Review: IDE de agentes de código aberto para agentes de programação em paralelo",
     "excerpt": "Orca review: IDE de agentes gratuita e de código aberto (MIT) para macOS, Windows e Linux. Executa Claude Code e Codex em paralelo em git worktrees.",
     "publishDate": "2026-11-19",
-    "dateModified": "2026-11-19",
+    "dateModified": "2026-12-12",
     "url": "/pt/power-local-llm/orca-review",
     "cluster": "power-local-llm"
   },
@@ -63490,7 +63490,7 @@
     "title": "مراجعة Orca: بيئة IDE مفتوحة المصدر للوكلاء تشغّل وكلاء البرمجة بالتوازي",
     "excerpt": "مراجعة Orca: بيئة IDE مجانية ومفتوحة المصدر (MIT) للوكلاء على macOS وWindows وLinux، تشغّل Claude Code وCodex بالتوازي في git worktrees مع مراجعة الفروق.",
     "publishDate": "2026-11-19",
-    "dateModified": "2026-11-19",
+    "dateModified": "2026-12-12",
     "url": "/ar/power-local-llm/orca-review",
     "cluster": "power-local-llm"
   },
@@ -63499,7 +63499,7 @@
     "title": "Orca 리뷰: 병렬 코딩 에이전트를 위한 오픈소스 에이전트 IDE",
     "excerpt": "Orca 리뷰: macOS, Windows, Linux용 무료 오픈소스(MIT) 에이전트 IDE. Claude Code, Codex 등을 git worktree에서 병렬 실행합니다.",
     "publishDate": "2026-11-19",
-    "dateModified": "2026-11-19",
+    "dateModified": "2026-12-12",
     "url": "/ko/power-local-llm/orca-review",
     "cluster": "power-local-llm"
   },
@@ -80761,7 +80761,7 @@
     "title": "Local Speech-to-Text for Smart Homes: Whisper + HA (2026)",
     "excerpt": "Home Assistant Whisper guide: faster-whisper vs whisper.cpp over Wyoming, Piper TTS voices, model sizes, and where the MacWhisper app fits in.",
     "publishDate": "2026-06-04",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/smart-home/local-whisper-home-assistant",
     "cluster": "smart-home"
   },
@@ -80770,7 +80770,7 @@
     "title": "Lokales Sprache-zu-Text fürs Smart Home: Whisper + HA (2026)",
     "excerpt": "Home Assistant Whisper: faster-whisper vs whisper.cpp über Wyoming, Piper-TTS-Stimmen, Modellgrößen und die Rolle der MacWhisper-App im Überblick.",
     "publishDate": "2026-06-04",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/de/smart-home/local-whisper-home-assistant",
     "cluster": "smart-home"
   },
@@ -80779,7 +80779,7 @@
     "title": "Reconnaissance Vocale Locale pour la Maison Connectée : Whisper + HA (2026)",
     "excerpt": "Home Assistant Whisper : faster-whisper vs whisper.cpp via Wyoming, voix Piper TTS, tailles de modèle et place de l’app MacWhisper dans le tableau.",
     "publishDate": "2026-06-04",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/fr/smart-home/local-whisper-home-assistant",
     "cluster": "smart-home"
   },
@@ -80788,7 +80788,7 @@
     "title": "スマートホーム向けのローカル音声認識：Whisper + HA（2026）",
     "excerpt": "Home Assistant の Whisper を faster-whisper と whisper.cpp で比較。Wyoming 接続、Piper TTS、モデルサイズ、MacWhisper の位置づけを解説。",
     "publishDate": "2026-06-04",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/ja/smart-home/local-whisper-home-assistant",
     "cluster": "smart-home"
   },
@@ -80797,7 +80797,7 @@
     "title": "智能家居的本地语音转文字：Whisper + HA（2026）",
     "excerpt": "对比 Home Assistant 中的 faster-whisper 与 whisper.cpp：Wyoming 接入、Piper TTS 语音、模型大小，以及 MacWhisper 的定位。",
     "publishDate": "2026-06-04",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/zh/smart-home/local-whisper-home-assistant",
     "cluster": "smart-home"
   },
@@ -80806,7 +80806,7 @@
     "title": "Voz-a-Texto Local para Smart Homes: Whisper + HA (2026)",
     "excerpt": "Home Assistant Whisper: faster-whisper vs whisper.cpp con Wyoming, voces de Piper TTS, tamaños de modelo y el lugar de la app MacWhisper en el panorama.",
     "publishDate": "2026-06-04",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/es/smart-home/local-whisper-home-assistant",
     "cluster": "smart-home"
   },
@@ -80815,7 +80815,7 @@
     "title": "Voz-para-Texto Local para Casas Inteligentes: Whisper + HA (2026)",
     "excerpt": "Home Assistant Whisper: faster-whisper vs whisper.cpp via Wyoming, vozes do Piper TTS, tamanhos de modelo e onde o app MacWhisper se encaixa no cenário.",
     "publishDate": "2026-06-04",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/pt/smart-home/local-whisper-home-assistant",
     "cluster": "smart-home"
   },
@@ -80824,7 +80824,7 @@
     "title": "تحويل الكلام إلى نص محليًا للمنازل الذكية: ⁨Whisper + HA⁩ (⁨2026⁩)",
     "excerpt": "قارن faster-whisper وwhisper.cpp في Home Assistant عبر Wyoming، مع أصوات Piper TTS وأحجام النماذج ومكان تطبيق MacWhisper.",
     "publishDate": "2026-06-04",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/ar/smart-home/local-whisper-home-assistant",
     "cluster": "smart-home"
   },
@@ -80833,7 +80833,7 @@
     "title": "스마트 홈용 로컬 음성→텍스트: Whisper + HA (2026)",
     "excerpt": "Home Assistant용 faster-whisper와 whisper.cpp 비교. Wyoming 연결, Piper TTS 음성, 모델 크기, MacWhisper의 위치까지 정리했습니다.",
     "publishDate": "2026-06-04",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/ko/smart-home/local-whisper-home-assistant",
     "cluster": "smart-home"
   },

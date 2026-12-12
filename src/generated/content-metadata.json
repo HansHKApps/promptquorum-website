@@ -311,7 +311,7 @@
       ]
     },
     "local-llm-limitations": {
-      "dateModified": "2026-11-09",
+      "dateModified": "2026-12-12",
       "lastFactChecked": null,
       "publishDate": "2026-04-04",
       "hasSections": true,
@@ -329,19 +329,19 @@
       "images": [
         {
           "url": "/images/local-llm-limitations-quality-benchmarks-hero-en.webp",
-          "title": "Quality Gap: Benchmark Scores — Local 7B models score 10–20 points lower on reasoning and coding than GPT-5.6"
+          "title": "Local vs cloud quality by task (editorial estimate, not a benchmark)"
         },
         {
           "url": "/images/local-llm-limitations-speed-comparison-hero-en.webp",
-          "title": "Speed: Local vs Cloud APIs — Local CPU produces 4–10× fewer tokens per second than cloud APIs"
+          "title": "Estimated output speed: local CPU, local GPU and cloud API"
         },
         {
           "url": "/images/local-llm-limitations-hardware-requirements-en.svg",
-          "title": "Hardware Requirements by Model Size — 16 GB RAM minimum for usable 7B models · 40+ GB for frontier-quality 70B models"
+          "title": "Hardware needs by model size, 7B to 70B at Q4 (estimates)."
         },
         {
           "url": "/images/local-llm-limitations-setup-time-en.svg",
-          "title": "Setup Time: Local vs Cloud — Local setup takes 20–40 minutes; cloud APIs are ready in 5 minutes"
+          "title": "Setup time: local about 10–40 minutes, cloud API about 5 (estimates)."
         }
       ]
     },
@@ -5837,7 +5837,7 @@
       "images": []
     },
     "best-local-llm-apps-mac": {
-      "dateModified": "2026-11-13",
+      "dateModified": "2026-12-12",
       "lastFactChecked": null,
       "publishDate": "2026-10-31",
       "hasSections": true,
@@ -9451,7 +9451,7 @@
       "images": []
     },
     "piper-vs-kokoro-tts": {
-      "dateModified": "2026-12-11",
+      "dateModified": "2026-12-12",
       "lastFactChecked": null,
       "publishDate": "2026-09-11",
       "hasSections": true,
@@ -12385,7 +12385,7 @@
       "images": []
     },
     "open-generative-ai-review": {
-      "dateModified": "2026-11-18",
+      "dateModified": "2026-12-12",
       "lastFactChecked": null,
       "publishDate": "2026-11-18",
       "hasSections": true,
@@ -13933,7 +13933,7 @@
       "images": []
     },
     "kilo-code-review": {
-      "dateModified": "2026-12-11",
+      "dateModified": "2026-12-12",
       "lastFactChecked": null,
       "publishDate": "2026-09-12",
       "hasSections": true,
@@ -15535,7 +15535,7 @@
       "images": []
     },
     "orca-review": {
-      "dateModified": "2026-11-19",
+      "dateModified": "2026-12-12",
       "lastFactChecked": null,
       "publishDate": "2026-11-19",
       "hasSections": true,
@@ -18515,7 +18515,7 @@
       ]
     },
     "local-whisper-home-assistant": {
-      "dateModified": "2026-12-11",
+      "dateModified": "2026-12-12",
       "lastFactChecked": null,
       "publishDate": "2026-06-04",
       "hasSections": true,

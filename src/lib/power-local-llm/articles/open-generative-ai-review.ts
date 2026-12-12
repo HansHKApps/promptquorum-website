@@ -1,9 +1,9 @@
 // Open Generative AI Review: Open-Source Image and Video Studio
 // Slug: open-generative-ai-review
 // Companion to: comfyui-review, invokeai-review, krita-ai-diffusion-review (image generation)
-// Sources (all read 2026-11-18, no hands-on testing): GitHub repository and README, package.json, release v2.0.0, commit history, muapi.ai product page,
-// About, Privacy Policy (last updated 2026-06-09), Terms (last updated 2025-07-02) and Pricing. The request came from the site owner, not from the maker.
-// Last upstream update 2026-11-16 (last code commit; README-only commit 2026-11-18; latest release 2026-05-23) => no stale warning.
+// Sources (read 2026-12-12, no hands-on testing): GitHub repository and README, package.json, release v2.1.0, commit history, muapi.ai product page,
+// About, Privacy Policy (PhotoAI-titled, last updated 2026-06-09), DPA and Sub-processors (2026-11-25), Terms (2025-07-02), Refund Policy (2026-04-04), Pricing. The request came from the site owner, not from the maker.
+// Last upstream update 2026-12-10 (merged code change; latest release v2.1.0 2026-12-01) => no stale warning.
 // Theme: 'Image & Video Generation' (same as krita-ai-diffusion-review).
 
 import type { Language } from '@/lib/blog/blogContent'
@@ -14,14 +14,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-11-18',
-    dateModified: '2026-11-18',
+    dateModified: '2026-12-12',
     next_refresh_due: '2027-05-19',
     theme: 'Image & Video Generation',
     heroImage: '/images/open-generative-ai-review-hero-en.webp',
     title: 'Open Generative AI Review: Open-Source Image and Video Studio',
     seoTitle: 'Open Generative AI Review: Image and Video Studio',
     intro:
-      'Open Generative AI is an MIT-licensed studio for generating images, video, lip-sync clips and audio. It runs as a desktop app or a web app, sends most generation requests to the Muapi API, and can run a few models locally in the desktop app. This review is based on the GitHub repository, the README, the releases page and the Muapi website, terms and privacy policy, checked on 18 November 2026. PromptQuorum has not tested the app hands-on.',
+      'Open Generative AI is an MIT-licensed studio for generating images, video, lip-sync clips and audio. It runs as a desktop app or a web app, sends most generation requests to the Muapi API, and can run a few models locally in the desktop app. This review is based on the GitHub repository, the README, the releases page and the Muapi website, terms, privacy policy and data processing pages. PromptQuorum has not tested the app hands-on.',
     metaDescription:
       'Open Generative AI is an MIT-licensed image, video and lip-sync studio. It uses the paid Muapi API for most models and local engines in the desktop app.',
     twitterDescription:
@@ -54,7 +54,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Cloud models need a Muapi API key; local engines work in the desktop app only.',
           'The maker says it applies no content filters; Muapi\'s terms set content rules for its service.',
         ],
-        updatedDate: '2026-11',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -107,8 +107,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**Open Generative AI is a studio-style interface for generating images and video with many models from one place.**',
           'The GitHub repository belongs to Anil Matcha, whose profile describes building open-source generative AI tools powered by Muapi. The README says the app is "Powered by Muapi.ai" and that the hosted version at muapi.ai/open-generative-ai uses the same studio code. Muapi is operated by Vadoo Internet Services Private Limited, according to its About page. No primary page states how the repository owner and that company are related.',
-          'Version 2.0.0, published on 23 May 2026, is the latest GitHub release. The repository received a code commit on 16 November 2026 and a README edit on 18 November 2026, so development is ongoing and no stale-project warning applies.',
-          'Per the README, the app has separate studios for images, video, audio, AI clipping, lip sync, cinema-style camera controls, marketing variations, node-based workflows and agents. The maker\'s model counts differ between README sections (from 200+ to 400+) and the GitHub description says 800+, so PromptQuorum does not state a model count.',
+          'Version 2.1.0, published on 1 December 2026, is the latest GitHub release. Its notes list new studios and models, local Wan2GP video workflows, Chinese localization and fixes for Windows local inference. A code change was merged on 10 December 2026, so development is ongoing and no stale-project warning applies.',
+          'Per the README, the app has studios for images, video, audio, AI clipping, Vibe Motion, lip sync, body swap, cinema-style camera controls, marketing variations, node-based workflows and agents. The maker\'s model counts differ between README sections (from 200+ to 600+) and the GitHub description says 800+, so PromptQuorum does not state a model count.',
           'These descriptions are maker statements. PromptQuorum has not run the app.',
         ],
       },
@@ -117,18 +117,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'How to Get It',
         content: [
           '**You install Open Generative AI with a normal installer from the GitHub releases page, or open the hosted web version.**',
-          'Version 2.0.0 lists a .dmg for Apple Silicon, a .dmg for Intel, a Windows .exe installer, an AppImage and a .deb. On macOS the README tells you to remove the quarantine flag with a Terminal command, or to use Open Anyway in System Settings. On Windows, SmartScreen may warn about the unsigned installer.',
+          'Version 2.1.0 lists a .dmg for Apple Silicon, a .dmg for Intel, a Windows installer (Open.Generative.AI.Setup.2.1.0.exe), an AppImage and a .deb. On macOS the README tells you to remove the quarantine flag with a Terminal command, or to use Open Anyway in System Settings. On Windows, SmartScreen may warn about the unsigned installer.',
         ],
         columns: ['Platform', 'How to get it'],
         rows: [
-          { 'Platform': '[macOS](https://github.com/Anil-matcha/Open-Generative-AI/releases/tag/v2.0.0)', 'How to get it': '.dmg (Apple Silicon or Intel); not notarized' },
-          { 'Platform': '[Windows](https://github.com/Anil-matcha/Open-Generative-AI/releases/tag/v2.0.0)', 'How to get it': '.exe installer; not code-signed' },
-          { 'Platform': '[Linux](https://github.com/Anil-matcha/Open-Generative-AI/releases/tag/v2.0.0)', 'How to get it': 'AppImage or .deb (Ubuntu x64)' },
+          { 'Platform': '[macOS](https://github.com/Anil-matcha/Open-Generative-AI/releases/tag/v2.1.0)', 'How to get it': '.dmg (Apple Silicon or Intel); not notarized' },
+          { 'Platform': '[Windows](https://github.com/Anil-matcha/Open-Generative-AI/releases/tag/v2.1.0)', 'How to get it': '.exe installer; not code-signed' },
+          { 'Platform': '[Linux](https://github.com/Anil-matcha/Open-Generative-AI/releases/tag/v2.1.0)', 'How to get it': 'AppImage or .deb (Ubuntu x64)' },
           { 'Platform': '[Web](https://muapi.ai/open-generative-ai)', 'How to get it': 'Hosted studio in the browser; cloud models only' },
           { 'Platform': '[Website](https://muapi.ai/open-generative-ai)', 'How to get it': 'Official product page on the Muapi site' },
           { 'Platform': '[Source and Docker](https://github.com/Anil-matcha/Open-Generative-AI)', 'How to get it': 'Terminal: clone with submodules, npm run setup, or docker compose' },
         ],
-        note: 'Building from source needs Node.js and a terminal; most users should use the installer. Local engines are available only in the desktop app, not in the hosted web version.',
+        note: 'Building from source needs Node.js and a terminal; most users should use the installer. Local engines are desktop only. The release lists no iOS or Android package. On Ubuntu 24.04 and later, the README recommends the .deb over the AppImage.',
       },
       requirements: {
         id: 'requirements',
@@ -163,6 +163,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Agent Studio and Design Agent Studio for conversational and canvas-based generation.',
           'Generation history and upload history stored in the browser.',
           'Local models in the desktop app through Settings, then Local Models.',
+          'Body Swap (Recast), Vibe Motion and AI Influencer studios, plus an Explore Apps directory of app templates.',
+          'An MCP & CLI tab that points to Muapi\'s command-line tool and MCP server.',
+          'Chinese interface localization, added in version 2.1.0.',
         ],
       },
       privacy: {
@@ -171,8 +174,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**With cloud models, your prompts and reference images go to Muapi\'s service, even though the app itself is self-hosted.**',
           'The README says the self-hosted app keeps your data on your machine, and also that API keys live in browser localStorage and are sent only to Muapi. Its API section says file uploads go to Muapi and come back as hosted URLs passed to image-conditioned models. Read together, local engines keep data on your computer, while cloud models do not.',
-          'Muapi\'s privacy policy (last updated June 9, 2026) lists account information, uploaded photos and anonymised usage logs kept up to 12 months. It names AI model providers such as Replicate and fal.ai, Amazon Web Services and CloudFront storage, and Google and Apple sign-in as third parties. It does not state a country.',
-          'The README and the repository description say the app has no content filters, no prompt rejections and no guardrails. Muapi\'s terms (last updated July 2, 2025) say the service must not be used to produce nudity, pornographic or sexually explicit content, malware, weapons or misinformation content. PromptQuorum could not establish which rule applies to a given request, or whether the local engines differ.',
+          'The document at muapi.ai/privacy is titled as the privacy policy of PhotoAI, a mobile app from the same operator (last updated June 9, 2026). It says uploaded photos are deleted after processing, output images are kept for 30 days, anonymised usage logs for up to 12 months, and providers such as Replicate and fal.ai receive uploads. Muapi\'s data processing addendum and sub-processor page (both updated November 25, 2026) name Stripe for payments and Amazon Web Services for hosting and file storage. They say model providers receive the prompt, settings and files of a request without your name or email, and they do not name those providers. None of these pages states the country where your data is stored.',
+          'The README and the repository description say the app has no content filters. Muapi\'s terms (last updated July 2, 2025) require users to be 18 or older and say the service must not be used to create deepfakes or disinformation, or to produce nudity, pornographic or sexually explicit content, malware, weapons or misinformation. PromptQuorum could not establish which rule applies to a given request, or whether the local engines differ.',
           'You remain responsible for what you generate and publish. The Muapi terms are governed by the laws of India with disputes in the courts of Bangalore, Karnataka.',
         ],
       },
@@ -203,6 +206,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Unverified: how the "no content filters" statement fits Muapi\'s content rules, and whether the local engines apply any filter.',
           'Unverified: the relationship between the repository owner and the company behind Muapi. The HQ flag on the directory tile reflects the operator of the official website and hosted service.',
           'Unverified: which model providers are reached for a given model, and under what terms.',
+          'Not a fit: users who need an iOS or Android app.',
         ],
       },
       vsAlternatives: {
@@ -227,7 +231,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'Is Open Generative AI really free?',
-            a: 'The software is free under the MIT license. Muapi\'s pricing page lists per-generation prices and calls itself "Pay Per Generation", so cloud generation costs money, while the local sd.cpp engine needs no API key per the README.',
+            a: 'The software is free under the MIT license. Muapi\'s pricing page lists per-generation prices and calls itself "Pay Per Generation", so cloud generation costs money, while the local sd.cpp engine needs no API key per the README. The README also says the hosted version offers a free account signup; PromptQuorum could not confirm any free credit amount.',
           },
           {
             q: 'Do I need an account or an API key?',
@@ -241,6 +245,30 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'Is the Docker version a different product?',
             a: 'No. The README lists a Docker Compose path that builds the web studio from the same repository, with submodules cloned first. It serves the app on port 3001 by default.',
           },
+          {
+            q: 'What is Open Generative AI?',
+            a: 'Open Generative AI, sometimes shortened in searches to Open Gen AI, is an MIT-licensed studio app from the GitHub user Anil-matcha for generating images, video, lip-sync clips and audio. It sends cloud generation requests to the Muapi API and can run some models locally in the desktop app.',
+          },
+          {
+            q: 'How do I install Open Generative AI?',
+            a: 'Download the installer for your system from the v2.1.0 release on GitHub: a .dmg, the Windows .exe, or an AppImage or .deb. On macOS the README has you run xattr -cr "/Applications/Open Generative AI.app" in Terminal, or use Open Anyway under Privacy & Security. On Windows, choose More info, then Run anyway. Then enter a Muapi key, or set up local models under Settings, then Local Models. Do this only for a file downloaded from the project\'s GitHub releases.',
+          },
+          {
+            q: 'What are the system requirements?',
+            a: 'The README gives no single minimum. Cloud models run on Muapi\'s side. For local Z-Image it recommends 16 GB RAM and says an 8 GB M-series Mac hangs, so it advises SD 1.5 there. Wan2GP needs a CUDA or ROCm GPU; the lightest listed video model, Wan 2.1 1.3B at 480p, needs about 8 GB VRAM.',
+          },
+          {
+            q: 'Is there an app for iPhone, iPad or Android?',
+            a: 'The v2.1.0 release lists installers for macOS, Windows and Linux only, with no iOS package or Android APK. The hosted version runs in a browser and the README says the interface is responsive on mobile. PromptQuorum has not tested it on phones or tablets.',
+          },
+          {
+            q: 'Is Open Generative AI safe, and is Muapi legitimate?',
+            a: 'PromptQuorum has not audited the app or tested Muapi, so it gives no safety verdict. The source code is public under MIT, the installers are not notarized or code-signed, and Muapi\'s About page names Vadoo Internet Services Private Limited in Bangalore as operator. Muapi\'s refund policy (last updated April 4, 2026) says used credits are not refunded. Download only from the project\'s GitHub releases.',
+          },
+          {
+            q: 'Does Open Generative AI support MCP?',
+            a: 'Yes, in two places. The studio code has an MCP & CLI tab that points to muapi-mcp-server and muapi-cli, which call the paid cloud API with your key. Separately, the desktop app can use a Wan2GP machine elsewhere on your network through Wan2GP\'s MCP server.',
+          },
         ],
       },
       verdict: {
@@ -248,7 +276,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Verdict',
         content: [
           '**Open Generative AI is worth a look if you want one open-source studio over many hosted image and video models and are comfortable paying Muapi per generation.**',
-          'It offers a normal installer for three desktop systems, an MIT license, a broad set of studios, a node-based workflow editor and optional local engines. Development is active, with a code commit on 16 November 2026 and version 2.0.0 released on 23 May 2026.',
+          'It offers a normal installer for three desktop systems, an MIT license, a broad set of studios, a node-based workflow editor and optional local engines. Development is active, with version 2.1.0 released on 1 December 2026 and a code change merged on 10 December 2026.',
           'The trade-offs are real. Most models depend on a paid third-party API, so the app is not local-first. The installers are not signed, the content-rule picture is unclear, and local video needs your own Wan2GP setup. PromptQuorum has not tested the app. Start with a small paid top-up or a small local model, and read both the README and Muapi\'s terms before generating anything you plan to publish.',
         ],
       },
@@ -256,14 +284,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: 'Sources',
         items: [
-          '[Open Generative AI GitHub repository](https://github.com/Anil-matcha/Open-Generative-AI) — description, MIT license, last commit and project files, checked 18 November 2026.',
-          '[Open Generative AI README](https://github.com/Anil-matcha/Open-Generative-AI#readme) — downloads, local engines, studios, API flow, quick start and Docker path, checked 18 November 2026.',
-          '[Release v2.0.0](https://github.com/Anil-matcha/Open-Generative-AI/releases/tag/v2.0.0) — version, date and installer files, checked 18 November 2026.',
-          '[Open Generative AI on Muapi](https://muapi.ai/open-generative-ai) — official product page and hosted studio, checked 18 November 2026.',
-          '[Muapi About](https://muapi.ai/about) — operator name and Bangalore location, checked 18 November 2026.',
-          '[Muapi Privacy Policy](https://muapi.ai/privacy) — data collected, third parties and retention, checked 18 November 2026.',
-          '[Muapi Terms of Service](https://muapi.ai/terms) — content rules, governing law and billing, checked 18 November 2026.',
-          '[Muapi Pricing](https://muapi.ai/pricing) — per-generation pricing model, checked 18 November 2026.',
+          '[Open Generative AI GitHub repository](https://github.com/Anil-matcha/Open-Generative-AI) — description, MIT license, commits and project files.',
+          '[Open Generative AI README](https://github.com/Anil-matcha/Open-Generative-AI#readme) — downloads, local engines, studios, API flow, quick start and Docker path.',
+          '[Release v2.1.0](https://github.com/Anil-matcha/Open-Generative-AI/releases/tag/v2.1.0) — version, date, release notes and installer files.',
+          '[Open Generative AI on Muapi](https://muapi.ai/open-generative-ai) — official product page and hosted studio.',
+          '[Muapi About](https://muapi.ai/about) — operator name and Bangalore location.',
+          '[Muapi Privacy Policy](https://muapi.ai/privacy) — PhotoAI-titled policy: data collected, third parties and retention.',
+          '[Muapi Data Processing Addendum](https://muapi.ai/dpa) — controller and processor roles and data transfers.',
+          '[Muapi Sub-processors](https://muapi.ai/subprocessors) — companies that process data for Muapi.',
+          '[Muapi Terms of Service](https://muapi.ai/terms) — content rules, age limit, governing law and billing.',
+          '[Muapi Refund Policy](https://muapi.ai/refund-policy) — credit and subscription refunds.',
+          '[Muapi Pricing](https://muapi.ai/pricing) — per-generation pricing model.',
         ],
       },
       relatedReading: {
@@ -282,14 +313,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-11-18',
-    dateModified: '2026-11-18',
+    dateModified: '2026-12-12',
     next_refresh_due: '2027-05-19',
     theme: 'Image & Video Generation',
     heroImage: '/images/open-generative-ai-review-hero-de.webp',
     title: 'Open-Generative-AI-Rezension: Open-Source-Studio für Bild und Video',
     seoTitle: 'Open Generative AI Rezension: Bild- und Video-Studio',
     intro:
-      'Open Generative AI ist ein MIT-lizenziertes Studio zum Erzeugen von Bildern, Videos, Lip-Sync-Clips und Audio. Es läuft als Desktop-App oder Web-App, schickt die meisten Generierungsanfragen an die Muapi-API und kann in der Desktop-App einige Modelle lokal ausführen. Diese Rezension stützt sich auf das GitHub-Repository, die README, die Release-Seite sowie die Website, die Nutzungsbedingungen und die Datenschutzerklärung von Muapi, geprüft am 18. November 2026. PromptQuorum hat die App nicht selbst getestet.',
+      'Open Generative AI ist ein MIT-lizenziertes Studio zum Erzeugen von Bildern, Videos, Lip-Sync-Clips und Audio. Es läuft als Desktop-App oder Web-App, schickt die meisten Generierungsanfragen an die Muapi-API und kann in der Desktop-App einige Modelle lokal ausführen. Diese Rezension stützt sich auf das GitHub-Repository, die README, die Release-Seite sowie die Website, die Nutzungsbedingungen, die Datenschutzerklärung und die Seiten zur Datenverarbeitung von Muapi. PromptQuorum hat die App nicht selbst getestet.',
     metaDescription:
       'Open Generative AI ist ein MIT-lizenziertes Bild-, Video- und Lip-Sync-Studio. Die meisten Modelle laufen über die bezahlte Muapi-API, einige lokal.',
     twitterDescription:
@@ -322,7 +353,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Cloud-Modelle brauchen einen Muapi-API-Schlüssel; lokale Engines gibt es nur in der Desktop-App.',
           'Laut Hersteller wendet die App keine Inhaltsfilter an; die Nutzungsbedingungen von Muapi setzen Inhaltsregeln für den Dienst.',
         ],
-        updatedDate: '2026-11',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -375,8 +406,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**Open Generative AI ist eine Studio-Oberfläche, mit der Sie Bilder und Videos mit vielen Modellen an einem Ort erzeugen.**',
           'Das GitHub-Repository gehört Anil Matcha, dessen Profil beschreibt, dass er quelloffene generative KI-Werkzeuge auf Basis von Muapi entwickelt. Die README nennt die App „Powered by Muapi.ai“ und sagt, die gehostete Version unter muapi.ai/open-generative-ai nutze denselben Studio-Code. Muapi wird laut der Über-uns-Seite von Vadoo Internet Services Private Limited betrieben. Keine Primärquelle nennt die Beziehung zwischen dem Repository-Inhaber und diesem Unternehmen.',
-          'Version 2.0.0, veröffentlicht am 23. Mai 2026, ist das neueste GitHub-Release. Das Repository erhielt am 16. November 2026 einen Code-Commit und am 18. November 2026 eine README-Änderung; die Entwicklung läuft also weiter, und es gilt keine Warnung für verwaiste Projekte.',
-          'Laut README hat die App eigene Studios für Bilder, Video, Audio, KI-Clipping, Lip-Sync, Kamerasteuerung im Kinostil, Marketing-Varianten, knotenbasierte Workflows und Agenten. Die Modellzahlen des Herstellers weichen zwischen den README-Abschnitten ab (von 200+ bis 400+), und die GitHub-Beschreibung nennt 800+; PromptQuorum nennt deshalb keine Modellzahl.',
+          'Version 2.1.0, veröffentlicht am 1. Dezember 2026, ist das neueste GitHub-Release. Die Release-Notizen nennen neue Studios und Modelle, lokale Wan2GP-Video-Workflows, eine chinesische Oberfläche und Korrekturen für die lokale Inferenz unter Windows. Am 10. Dezember 2026 wurde eine Code-Änderung übernommen; die Entwicklung läuft also weiter, und es gilt keine Warnung für verwaiste Projekte.',
+          'Laut README hat die App Studios für Bilder, Video, Audio, KI-Clipping, Vibe Motion, Lip-Sync, Body Swap, Kamerasteuerung im Kinostil, Marketing-Varianten, knotenbasierte Workflows und Agenten. Die Modellzahlen des Herstellers weichen zwischen den README-Abschnitten ab (von 200+ bis 600+), und die GitHub-Beschreibung nennt 800+; PromptQuorum nennt deshalb keine Modellzahl.',
           'Diese Beschreibungen sind Herstellerangaben. PromptQuorum hat die App nicht ausgeführt.',
         ],
       },
@@ -385,18 +416,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'So erhalten Sie die App',
         content: [
           '**Sie installieren Open Generative AI mit einem normalen Installer von der GitHub-Release-Seite oder öffnen die gehostete Web-Version.**',
-          'Version 2.0.0 enthält eine .dmg für Apple Silicon, eine .dmg für Intel, einen Windows-Installer (.exe), ein AppImage und eine .deb-Datei. Unter macOS empfiehlt die README, die Quarantäne-Markierung per Terminal-Befehl zu entfernen oder in den Systemeinstellungen „Trotzdem öffnen“ zu wählen. Unter Windows kann SmartScreen vor dem unsignierten Installer warnen.',
+          'Version 2.1.0 enthält eine .dmg für Apple Silicon, eine .dmg für Intel, einen Windows-Installer (Open.Generative.AI.Setup.2.1.0.exe), ein AppImage und eine .deb-Datei. Unter macOS empfiehlt die README, die Quarantäne-Markierung per Terminal-Befehl zu entfernen oder in den Systemeinstellungen „Trotzdem öffnen“ zu wählen. Unter Windows kann SmartScreen vor dem unsignierten Installer warnen.',
         ],
         columns: ['Plattform', 'So erhalten Sie die App'],
         rows: [
-          { 'Plattform': '[macOS](https://github.com/Anil-matcha/Open-Generative-AI/releases/tag/v2.0.0)', 'So erhalten Sie die App': '.dmg (Apple Silicon oder Intel); nicht notarisiert' },
-          { 'Plattform': '[Windows](https://github.com/Anil-matcha/Open-Generative-AI/releases/tag/v2.0.0)', 'So erhalten Sie die App': '.exe-Installer; nicht code-signiert' },
-          { 'Plattform': '[Linux](https://github.com/Anil-matcha/Open-Generative-AI/releases/tag/v2.0.0)', 'So erhalten Sie die App': 'AppImage oder .deb (Ubuntu x64)' },
+          { 'Plattform': '[macOS](https://github.com/Anil-matcha/Open-Generative-AI/releases/tag/v2.1.0)', 'So erhalten Sie die App': '.dmg (Apple Silicon oder Intel); nicht notarisiert' },
+          { 'Plattform': '[Windows](https://github.com/Anil-matcha/Open-Generative-AI/releases/tag/v2.1.0)', 'So erhalten Sie die App': '.exe-Installer; nicht code-signiert' },
+          { 'Plattform': '[Linux](https://github.com/Anil-matcha/Open-Generative-AI/releases/tag/v2.1.0)', 'So erhalten Sie die App': 'AppImage oder .deb (Ubuntu x64)' },
           { 'Plattform': '[Web](https://muapi.ai/open-generative-ai)', 'So erhalten Sie die App': 'Gehostetes Studio im Browser; nur Cloud-Modelle' },
           { 'Plattform': '[Website](https://muapi.ai/open-generative-ai)', 'So erhalten Sie die App': 'Offizielle Produktseite auf der Muapi-Website' },
           { 'Plattform': '[Quellcode und Docker](https://github.com/Anil-matcha/Open-Generative-AI)', 'So erhalten Sie die App': 'Terminal: mit Submodulen klonen, npm run setup, oder docker compose' },
         ],
-        note: 'Der Build aus dem Quellcode erfordert Node.js und ein Terminal; die meisten Nutzer sollten den Installer verwenden. Lokale Engines gibt es nur in der Desktop-App, nicht in der gehosteten Web-Version.',
+        note: 'Der Build aus dem Quellcode erfordert Node.js und ein Terminal; die meisten Nutzer sollten den Installer verwenden. Lokale Engines gibt es nur in der Desktop-App. Das Release enthält kein Paket für iOS oder Android. Ab Ubuntu 24.04 empfiehlt die README die .deb-Datei statt des AppImage.',
       },
       requirements: {
         id: 'requirements',
@@ -431,6 +462,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Agent Studio und Design Agent Studio für dialogbasierte und leinwandbasierte Generierung.',
           'Generierungsverlauf und Upload-Verlauf werden im Browser gespeichert.',
           'Lokale Modelle in der Desktop-App über Einstellungen und dann Local Models.',
+          'Studios für Body Swap (Recast), Vibe Motion und AI Influencer sowie das Verzeichnis Explore Apps mit App-Vorlagen.',
+          'Ein Tab „MCP & CLI“, der auf das Kommandozeilenwerkzeug und den MCP-Server von Muapi verweist.',
+          'Chinesische Oberfläche, neu in Version 2.1.0.',
         ],
       },
       privacy: {
@@ -439,8 +473,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**Bei Cloud-Modellen gehen Ihre Prompts und Referenzbilder an den Dienst von Muapi, obwohl die App selbst selbst gehostet wird.**',
           'Die README sagt, die selbst gehostete App halte Ihre Daten auf Ihrem Rechner, und ebenso, dass API-Schlüssel im localStorage des Browsers liegen und nur an Muapi gesendet werden. Im API-Abschnitt steht, dass Datei-Uploads an Muapi gehen und als gehostete URLs an bildkonditionierte Modelle weitergegeben werden. Zusammengenommen heißt das: Lokale Engines halten die Daten auf Ihrem Computer, Cloud-Modelle nicht.',
-          'Die Datenschutzerklärung von Muapi (zuletzt aktualisiert am 9. Juni 2026) nennt Kontodaten, hochgeladene Fotos und anonymisierte Nutzungsprotokolle, die bis zu 12 Monate gespeichert werden. Als Dritte nennt sie KI-Modellanbieter wie Replicate und fal.ai, Amazon Web Services mit CloudFront-Speicher sowie die Anmeldung über Google und Apple. Ein Land nennt sie nicht.',
-          'Die README und die Repository-Beschreibung sagen, die App habe keine Inhaltsfilter, keine abgelehnten Prompts und keine Schutzmechanismen. Die Nutzungsbedingungen von Muapi (zuletzt aktualisiert am 2. Juli 2025) besagen, dass der Dienst nicht für Nacktheit, pornografische oder sexuell explizite Inhalte, Schadsoftware, Waffen oder Falschinformationen genutzt werden darf. PromptQuorum konnte nicht klären, welche Regel für eine bestimmte Anfrage gilt oder ob sich die lokalen Engines unterscheiden.',
+          'Das Dokument unter muapi.ai/privacy ist als Datenschutzerklärung von PhotoAI betitelt, einer mobilen App desselben Betreibers (zuletzt aktualisiert am 9. Juni 2026). Danach werden hochgeladene Fotos nach der Verarbeitung gelöscht, Ergebnisbilder 30 Tage und anonymisierte Nutzungsprotokolle bis zu 12 Monate aufbewahrt, und Anbieter wie Replicate und fal.ai erhalten die Uploads. Der Auftragsverarbeitungszusatz und die Seite der Unterauftragsverarbeiter von Muapi (beide vom 25. November 2026) nennen Stripe für Zahlungen und Amazon Web Services für Hosting und Dateispeicher. Modellanbieter erhalten demnach Prompt, Einstellungen und Dateien einer Anfrage ohne Name oder E-Mail-Adresse; namentlich genannt werden sie nicht. Keine dieser Seiten nennt das Land, in dem Ihre Daten gespeichert werden.',
+          'Laut README und Repository-Beschreibung hat die App keine Inhaltsfilter. Die Nutzungsbedingungen von Muapi (zuletzt aktualisiert am 2. Juli 2025) verlangen ein Mindestalter von 18 Jahren und verbieten, mit dem Dienst Deepfakes oder Desinformation zu erstellen oder Nacktheit, pornografische oder sexuell explizite Inhalte, Schadsoftware, Waffen oder Falschinformationen zu erzeugen. PromptQuorum konnte nicht klären, welche Regel für eine bestimmte Anfrage gilt und ob sich die lokalen Engines anders verhalten.',
           'Sie bleiben für das verantwortlich, was Sie erzeugen und veröffentlichen. Die Muapi-Bedingungen unterliegen indischem Recht, Streitigkeiten gehören vor die Gerichte in Bangalore, Karnataka.',
         ],
       },
@@ -471,6 +505,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Ungeprüft: wie die Aussage „keine Inhaltsfilter“ zu den Inhaltsregeln von Muapi passt und ob die lokalen Engines Filter anwenden.',
           'Ungeprüft: die Beziehung zwischen dem Repository-Inhaber und dem Unternehmen hinter Muapi. Die Länderflagge auf der Verzeichniskachel steht für den Betreiber der offiziellen Website und des gehosteten Dienstes.',
           'Ungeprüft: welche Modellanbieter für ein bestimmtes Modell angesprochen werden und zu welchen Bedingungen.',
+          'Nicht geeignet: Nutzer, die eine App für iOS oder Android brauchen.',
         ],
       },
       vsAlternatives: {
@@ -495,7 +530,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'Ist Open Generative AI wirklich kostenlos?',
-            a: 'Die Software ist unter der MIT-Lizenz kostenlos. Die Preisseite von Muapi nennt Preise pro Generierung und bezeichnet sich als „Pay Per Generation“; Cloud-Generierung kostet also Geld, während die lokale Engine sd.cpp laut README keinen API-Schlüssel braucht.',
+            a: 'Die Software ist unter der MIT-Lizenz kostenlos. Die Preisseite von Muapi nennt Preise pro Generierung und bezeichnet sich als „Pay Per Generation“; Cloud-Generierung kostet also Geld, während die lokale Engine sd.cpp laut README keinen API-Schlüssel braucht. Laut README bietet die gehostete Version außerdem eine kostenlose Kontoanmeldung; eine Höhe von Gratisguthaben konnte PromptQuorum nicht bestätigen.',
           },
           {
             q: 'Brauche ich ein Konto oder einen API-Schlüssel?',
@@ -509,6 +544,30 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'Ist die Docker-Version ein anderes Produkt?',
             a: 'Nein. Die README nennt einen Docker-Compose-Weg, der das Web-Studio aus demselben Repository baut, wobei zuerst die Submodule geklont werden müssen. Standardmäßig läuft die App auf Port 3001.',
           },
+          {
+            q: 'Was ist Open Generative AI?',
+            a: 'Open Generative AI, in Suchanfragen manchmal zu Open Gen AI verkürzt, ist eine MIT-lizenzierte Studio-App des GitHub-Nutzers Anil-matcha zum Erzeugen von Bildern, Videos, Lip-Sync-Clips und Audio. Cloud-Anfragen gehen an die Muapi-API; einige Modelle laufen in der Desktop-App lokal.',
+          },
+          {
+            q: 'Wie installiere ich Open Generative AI?',
+            a: 'Laden Sie den Installer für Ihr System aus dem Release v2.1.0 auf GitHub: eine .dmg, die Windows-.exe oder AppImage bzw. .deb. Unter macOS führen Sie laut README xattr -cr "/Applications/Open Generative AI.app" im Terminal aus oder wählen unter „Datenschutz & Sicherheit“ die Option „Trotzdem öffnen“. Unter Windows klicken Sie auf „Weitere Informationen“ und „Trotzdem ausführen“. Danach geben Sie einen Muapi-Schlüssel ein oder richten lokale Modelle unter Settings, Local Models ein. Tun Sie das nur bei einer Datei aus den GitHub-Releases des Projekts.',
+          },
+          {
+            q: 'Welche Systemanforderungen gelten?',
+            a: 'Die README nennt kein einheitliches Minimum. Cloud-Modelle laufen bei Muapi. Für Z-Image lokal empfiehlt sie 16 GB RAM; ein M-Mac mit 8 GB bleibt demnach hängen, dort rät sie zu SD 1.5. Wan2GP braucht eine CUDA- oder ROCm-GPU; das leichteste gelistete Videomodell, Wan 2.1 1.3B in 480p, benötigt etwa 8 GB VRAM.',
+          },
+          {
+            q: 'Gibt es eine App für iPhone, iPad oder Android?',
+            a: 'Das Release v2.1.0 enthält nur Installer für macOS, Windows und Linux, weder ein iOS-Paket noch eine Android-APK. Die gehostete Version läuft im Browser, und laut README passt sich die Oberfläche an Mobilgeräte an. PromptQuorum hat sie nicht auf Smartphones oder Tablets getestet.',
+          },
+          {
+            q: 'Ist Open Generative AI sicher und ist Muapi seriös?',
+            a: 'PromptQuorum hat weder die App geprüft noch Muapi getestet und gibt daher kein Sicherheitsurteil ab. Der Quellcode ist unter MIT öffentlich, die Installer sind weder notarisiert noch code-signiert, und die Über-uns-Seite von Muapi nennt Vadoo Internet Services Private Limited in Bangalore als Betreiber. Laut Erstattungsrichtlinie (zuletzt aktualisiert am 4. April 2026) werden verbrauchte Guthaben nicht erstattet. Laden Sie nur aus den GitHub-Releases des Projekts.',
+          },
+          {
+            q: 'Unterstützt Open Generative AI MCP?',
+            a: 'Ja, an zwei Stellen. Der Studio-Code enthält einen Tab „MCP & CLI“, der auf muapi-mcp-server und muapi-cli verweist; beide nutzen mit Ihrem Schlüssel die kostenpflichtige Cloud-API. Unabhängig davon kann die Desktop-App über den MCP-Server von Wan2GP einen Wan2GP-Rechner im Netzwerk nutzen.',
+          },
         ],
       },
       verdict: {
@@ -516,7 +575,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Fazit',
         content: [
           '**Open Generative AI ist einen Blick wert, wenn Sie ein Open-Source-Studio für viele gehostete Bild- und Videomodelle wollen und bereit sind, Muapi pro Generierung zu bezahlen.**',
-          'Es bietet einen normalen Installer für drei Desktop-Systeme, eine MIT-Lizenz, viele Studios, einen knotenbasierten Workflow-Editor und optionale lokale Engines. Die Entwicklung ist aktiv, mit einem Code-Commit am 16. November 2026 und Version 2.0.0 vom 23. Mai 2026.',
+          'Es bietet normale Installer für drei Desktop-Systeme, eine MIT-Lizenz, viele Studios, einen knotenbasierten Workflow-Editor und optionale lokale Engines. Die Entwicklung ist aktiv: Version 2.1.0 erschien am 1. Dezember 2026, und am 10. Dezember 2026 wurde eine Code-Änderung übernommen.',
           'Die Kompromisse sind real. Die meisten Modelle hängen von einer kostenpflichtigen Drittanbieter-API ab, die App ist also nicht lokal-first. Die Installer sind nicht signiert, die Lage bei den Inhaltsregeln ist unklar, und lokales Video braucht Ihre eigene Wan2GP-Einrichtung. PromptQuorum hat die App nicht getestet. Beginnen Sie mit einer kleinen Aufladung oder einem kleinen lokalen Modell und lesen Sie die README und die Muapi-Bedingungen, bevor Sie etwas erzeugen, das Sie veröffentlichen wollen.',
         ],
       },
@@ -524,14 +583,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: 'Quellen',
         items: [
-          '[Open-Generative-AI-GitHub-Repository](https://github.com/Anil-matcha/Open-Generative-AI) — Beschreibung, MIT-Lizenz, letzter Commit und Projektdateien, geprüft am 18. November 2026.',
-          '[Open-Generative-AI-README](https://github.com/Anil-matcha/Open-Generative-AI#readme) — Downloads, lokale Engines, Studios, API-Ablauf, Schnellstart und Docker-Weg, geprüft am 18. November 2026.',
-          '[Release v2.0.0](https://github.com/Anil-matcha/Open-Generative-AI/releases/tag/v2.0.0) — Version, Datum und Installer-Dateien, geprüft am 18. November 2026.',
-          '[Open Generative AI bei Muapi](https://muapi.ai/open-generative-ai) — offizielle Produktseite und gehostetes Studio, geprüft am 18. November 2026.',
-          '[Muapi Über uns](https://muapi.ai/about) — Name des Betreibers und Standort Bangalore, geprüft am 18. November 2026.',
-          '[Muapi Datenschutzerklärung](https://muapi.ai/privacy) — erhobene Daten, Dritte und Speicherdauer, geprüft am 18. November 2026.',
-          '[Muapi Nutzungsbedingungen](https://muapi.ai/terms) — Inhaltsregeln, anwendbares Recht und Abrechnung, geprüft am 18. November 2026.',
-          '[Muapi Preise](https://muapi.ai/pricing) — Preismodell pro Generierung, geprüft am 18. November 2026.',
+          '[GitHub-Repository von Open Generative AI](https://github.com/Anil-matcha/Open-Generative-AI) — Beschreibung, MIT-Lizenz, Commits und Projektdateien.',
+          '[README von Open Generative AI](https://github.com/Anil-matcha/Open-Generative-AI#readme) — Downloads, lokale Engines, Studios, API-Ablauf, Schnellstart und Docker-Weg.',
+          '[Release v2.1.0](https://github.com/Anil-matcha/Open-Generative-AI/releases/tag/v2.1.0) — Version, Datum, Release-Notizen und Installationsdateien.',
+          '[Open Generative AI bei Muapi](https://muapi.ai/open-generative-ai) — offizielle Produktseite und gehostetes Studio.',
+          '[Über Muapi](https://muapi.ai/about) — Name des Betreibers und Standort Bangalore.',
+          '[Datenschutzerklärung von Muapi](https://muapi.ai/privacy) — mit PhotoAI betitelt: erhobene Daten, Dritte und Speicherdauer.',
+          '[Auftragsverarbeitungszusatz von Muapi](https://muapi.ai/dpa) — Rollen und Datenübermittlungen.',
+          '[Unterauftragsverarbeiter von Muapi](https://muapi.ai/subprocessors) — Unternehmen, die Daten für Muapi verarbeiten.',
+          '[Nutzungsbedingungen von Muapi](https://muapi.ai/terms) — Inhaltsregeln, Mindestalter, anwendbares Recht und Abrechnung.',
+          '[Erstattungsrichtlinie von Muapi](https://muapi.ai/refund-policy) — Erstattung von Guthaben und Abos.',
+          '[Preise von Muapi](https://muapi.ai/pricing) — Abrechnung pro Generierung.',
         ],
       },
       relatedReading: {
@@ -550,14 +612,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-11-18',
-    dateModified: '2026-11-18',
+    dateModified: '2026-12-12',
     next_refresh_due: '2027-05-19',
     theme: 'Image & Video Generation',
     heroImage: '/images/open-generative-ai-review-hero-es.webp',
     title: 'Reseña de Open Generative AI: estudio de código abierto para imagen y vídeo',
     seoTitle: 'Reseña de Open Generative AI: estudio de imagen y vídeo',
     intro:
-      'Open Generative AI es un estudio con licencia MIT para generar imágenes, vídeo, clips de sincronización labial y audio. Funciona como app de escritorio o app web, envía la mayoría de las solicitudes de generación a la API de Muapi y puede ejecutar algunos modelos en local en la app de escritorio. Esta reseña se basa en el repositorio de GitHub, el README, la página de versiones y el sitio web, los términos y la política de privacidad de Muapi, consultados el 18 de noviembre de 2026. PromptQuorum no ha probado la app.',
+      'Open Generative AI es un estudio con licencia MIT para generar imágenes, vídeo, clips de sincronización labial y audio. Funciona como app de escritorio o app web, envía la mayoría de las solicitudes de generación a la API de Muapi y puede ejecutar algunos modelos en local en la app de escritorio. Este análisis se basa en el repositorio de GitHub, el README, la página de versiones y el sitio, los términos, la política de privacidad y las páginas de tratamiento de datos de Muapi. PromptQuorum no ha probado la app.',
     metaDescription:
       'Open Generative AI es un estudio de imagen, vídeo y lip-sync con licencia MIT. La mayoría de los modelos usan la API de pago de Muapi; otros, en local.',
     twitterDescription:
@@ -590,7 +652,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Los modelos en la nube necesitan una clave de API de Muapi; los motores locales solo funcionan en la app de escritorio.',
           'Según el creador, la app no aplica filtros de contenido; los términos de Muapi fijan reglas de contenido para su servicio.',
         ],
-        updatedDate: '2026-11',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -643,8 +705,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**Open Generative AI es una interfaz de tipo estudio para generar imágenes y vídeo con muchos modelos desde un solo lugar.**',
           'El repositorio de GitHub pertenece a Anil Matcha, cuyo perfil dice que crea herramientas de IA generativa de código abierto impulsadas por Muapi. El README presenta la app como «Powered by Muapi.ai» y dice que la versión alojada en muapi.ai/open-generative-ai usa el mismo código del estudio. Según su página Acerca de, Muapi la opera Vadoo Internet Services Private Limited. Ninguna fuente primaria indica la relación entre el propietario del repositorio y esa empresa.',
-          'La versión 2.0.0, publicada el 23 de mayo de 2026, es la última de GitHub. El repositorio recibió un commit de código el 16 de noviembre de 2026 y un cambio en el README el 18 de noviembre de 2026, así que el desarrollo continúa y no se aplica ninguna advertencia de proyecto abandonado.',
-          'Según el README, la app tiene estudios independientes para imágenes, vídeo, audio, recorte con IA, sincronización labial, controles de cámara de estilo cinematográfico, variantes de marketing, flujos de trabajo por nodos y agentes. Los recuentos de modelos del creador difieren entre secciones del README (de 200+ a 400+) y la descripción de GitHub dice 800+; por eso PromptQuorum no da una cifra de modelos.',
+          'La versión 2.1.0, publicada el 1 de diciembre de 2026, es la última versión en GitHub. Sus notas mencionan nuevos estudios y modelos, flujos de vídeo locales con Wan2GP, interfaz en chino y correcciones para la inferencia local en Windows. El 10 de diciembre de 2026 se integró un cambio de código, así que el desarrollo sigue y no corresponde el aviso de proyecto abandonado.',
+          'Según el README, la app tiene estudios para imágenes, vídeo, audio, recorte con IA, Vibe Motion, sincronización labial, cambio de cuerpo, controles de cámara de estilo cinematográfico, variantes de marketing, flujos basados en nodos y agentes. Las cifras de modelos del desarrollador varían entre secciones del README (de 200+ a 600+) y la descripción de GitHub dice 800+, así que PromptQuorum no indica ninguna cifra.',
           'Estas descripciones son afirmaciones del creador. PromptQuorum no ha ejecutado la app.',
         ],
       },
@@ -653,18 +715,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Cómo conseguirla',
         content: [
           '**Instalas Open Generative AI con un instalador normal desde la página de versiones de GitHub, o abres la versión web alojada.**',
-          'La versión 2.0.0 incluye un .dmg para Apple Silicon, un .dmg para Intel, un instalador .exe para Windows, un AppImage y un .deb. En macOS, el README indica quitar la marca de cuarentena con un comando de Terminal o usar «Abrir de todos modos» en Ajustes del Sistema. En Windows, SmartScreen puede avisar sobre el instalador sin firmar.',
+          'La versión 2.1.0 incluye un .dmg para Apple Silicon, un .dmg para Intel, un instalador para Windows (Open.Generative.AI.Setup.2.1.0.exe), un AppImage y un .deb. En macOS, el README te indica quitar la marca de cuarentena con un comando de Terminal o usar «Abrir igualmente» en los Ajustes del Sistema. En Windows, SmartScreen puede avisar sobre el instalador sin firma.',
         ],
         columns: ['Plataforma', 'Cómo conseguirla'],
         rows: [
-          { 'Plataforma': '[macOS](https://github.com/Anil-matcha/Open-Generative-AI/releases/tag/v2.0.0)', 'Cómo conseguirla': '.dmg (Apple Silicon o Intel); sin notarizar' },
-          { 'Plataforma': '[Windows](https://github.com/Anil-matcha/Open-Generative-AI/releases/tag/v2.0.0)', 'Cómo conseguirla': 'Instalador .exe; sin firma de código' },
-          { 'Plataforma': '[Linux](https://github.com/Anil-matcha/Open-Generative-AI/releases/tag/v2.0.0)', 'Cómo conseguirla': 'AppImage o .deb (Ubuntu x64)' },
+          { 'Plataforma': '[macOS](https://github.com/Anil-matcha/Open-Generative-AI/releases/tag/v2.1.0)', 'Cómo conseguirla': '.dmg (Apple Silicon o Intel); sin notarizar' },
+          { 'Plataforma': '[Windows](https://github.com/Anil-matcha/Open-Generative-AI/releases/tag/v2.1.0)', 'Cómo conseguirla': 'Instalador .exe; sin firma de código' },
+          { 'Plataforma': '[Linux](https://github.com/Anil-matcha/Open-Generative-AI/releases/tag/v2.1.0)', 'Cómo conseguirla': 'AppImage o .deb (Ubuntu x64)' },
           { 'Plataforma': '[Web](https://muapi.ai/open-generative-ai)', 'Cómo conseguirla': 'Estudio alojado en el navegador; solo modelos en la nube' },
           { 'Plataforma': '[Sitio web](https://muapi.ai/open-generative-ai)', 'Cómo conseguirla': 'Página oficial del producto en el sitio de Muapi' },
           { 'Plataforma': '[Código fuente y Docker](https://github.com/Anil-matcha/Open-Generative-AI)', 'Cómo conseguirla': 'Terminal: clonar con submódulos, npm run setup o docker compose' },
         ],
-        note: 'Compilar desde el código fuente requiere Node.js y una terminal; la mayoría de los usuarios deberían usar el instalador. Los motores locales solo están en la app de escritorio, no en la versión web alojada.',
+        note: 'Compilar desde el código requiere Node.js y un terminal; lo normal es usar el instalador. Los motores locales son solo de escritorio. La versión no incluye paquete para iOS ni Android. Desde Ubuntu 24.04, el README recomienda el .deb en lugar del AppImage.',
       },
       requirements: {
         id: 'requirements',
@@ -699,6 +761,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Agent Studio y Design Agent Studio para generación conversacional y sobre lienzo.',
           'Historial de generaciones y de subidas guardado en el navegador.',
           'Modelos locales en la app de escritorio desde Ajustes y luego Local Models.',
+          'Estudios Body Swap (Recast), Vibe Motion y AI Influencer, además de un directorio Explore Apps con plantillas.',
+          'Una pestaña MCP & CLI que remite a la herramienta de línea de comandos y al servidor MCP de Muapi.',
+          'Interfaz en chino, añadida en la versión 2.1.0.',
         ],
       },
       privacy: {
@@ -707,8 +772,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**Con los modelos en la nube, tus prompts y tus imágenes de referencia van al servicio de Muapi, aunque la app sea autoalojada.**',
           'El README dice que la app autoalojada mantiene tus datos en tu equipo, y también que las claves de API se guardan en el localStorage del navegador y solo se envían a Muapi. Su sección de API indica que los archivos subidos van a Muapi y vuelven como URL alojadas que se pasan a los modelos que reciben una imagen. Leído en conjunto, los motores locales mantienen los datos en tu equipo y los modelos en la nube no.',
-          'La política de privacidad de Muapi (última actualización: 9 de junio de 2026) menciona datos de la cuenta, fotos subidas y registros de uso anonimizados que se conservan hasta 12 meses. Cita como terceros a proveedores de modelos de IA como Replicate y fal.ai, el almacenamiento de Amazon Web Services con CloudFront y el inicio de sesión de Google y Apple. No indica ningún país.',
-          'El README y la descripción del repositorio dicen que la app no tiene filtros de contenido, ni rechazo de prompts, ni salvaguardas. Los términos de Muapi (última actualización: 2 de julio de 2025) dicen que el servicio no debe usarse para producir desnudos, contenido pornográfico o sexualmente explícito, malware, armas ni desinformación. PromptQuorum no pudo establecer qué regla se aplica a una solicitud concreta ni si los motores locales difieren.',
+          'El documento de muapi.ai/privacy se titula como política de privacidad de PhotoAI, una app móvil del mismo operador (última actualización: 9 de junio de 2026). Dice que las fotos subidas se borran tras procesarlas, las imágenes generadas se conservan 30 días, los registros de uso anonimizados hasta 12 meses y que proveedores como Replicate y fal.ai reciben lo que subes. El anexo de tratamiento de datos y la página de subencargados de Muapi (actualizados el 25 de noviembre de 2026) nombran a Stripe para pagos y a Amazon Web Services para alojamiento y almacenamiento. Indican que los proveedores de modelos reciben el prompt, los ajustes y los archivos de cada solicitud sin tu nombre ni tu correo, y no los nombran. Ninguna de estas páginas indica en qué país se guardan tus datos.',
+          'El README y la descripción del repositorio dicen que la app no tiene filtros de contenido. Los términos de Muapi (última actualización: 2 de julio de 2025) exigen tener 18 años o más y prohíben usar el servicio para crear deepfakes o desinformación, o para producir desnudos, contenido pornográfico o sexualmente explícito, malware, armas o información falsa. PromptQuorum no pudo establecer qué regla se aplica a una solicitud concreta ni si los motores locales se comportan de otra forma.',
           'Sigues siendo responsable de lo que generas y publicas. Los términos de Muapi se rigen por las leyes de la India, con los litigios en los tribunales de Bangalore, Karnataka.',
         ],
       },
@@ -739,6 +804,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Sin verificar: cómo encaja la afirmación «sin filtros de contenido» con las reglas de contenido de Muapi, y si los motores locales aplican algún filtro.',
           'Sin verificar: la relación entre el propietario del repositorio y la empresa detrás de Muapi. La bandera de la ficha del directorio refleja al operador del sitio web oficial y del servicio alojado.',
           'Sin verificar: qué proveedores de modelos se usan para un modelo concreto y con qué condiciones.',
+          'No encaja: usuarios que necesiten una app para iOS o Android.',
         ],
       },
       vsAlternatives: {
@@ -763,7 +829,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: '¿Open Generative AI es realmente gratis?',
-            a: 'El software es gratuito con la licencia MIT. La página de precios de Muapi lista tarifas por generación y se presenta como «Pay Per Generation», así que la generación en la nube cuesta dinero, mientras que el motor local sd.cpp no necesita clave de API según el README.',
+            a: 'El software es gratuito con la licencia MIT. La página de precios de Muapi lista tarifas por generación y se presenta como «Pay Per Generation», así que la generación en la nube cuesta dinero, mientras que el motor local sd.cpp no necesita clave de API según el README. El README también dice que la versión alojada ofrece un registro de cuenta gratuito; PromptQuorum no pudo confirmar ninguna cantidad de créditos gratis.',
           },
           {
             q: '¿Necesito una cuenta o una clave de API?',
@@ -777,6 +843,30 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: '¿La versión de Docker es otro producto?',
             a: 'No. El README describe una vía con Docker Compose que construye el estudio web a partir del mismo repositorio, clonando antes los submódulos. Sirve la app en el puerto 3001 por defecto.',
           },
+          {
+            q: '¿Qué es Open Generative AI?',
+            a: 'Open Generative AI, que en las búsquedas a veces aparece como Open Gen AI, es un estudio con licencia MIT del usuario de GitHub Anil-matcha para generar imágenes, vídeo, clips de sincronización labial y audio. Envía las generaciones en la nube a la API de Muapi y puede ejecutar algunos modelos en local en la app de escritorio.',
+          },
+          {
+            q: '¿Cómo se instala Open Generative AI?',
+            a: 'Descarga el instalador de tu sistema desde la versión v2.1.0 en GitHub: .dmg, el .exe de Windows, AppImage o .deb. En macOS, el README te indica ejecutar xattr -cr "/Applications/Open Generative AI.app" en Terminal o usar «Abrir igualmente» en Privacidad y seguridad. En Windows, elige «Más información» y «Ejecutar de todas formas». Después introduce una clave de Muapi o configura modelos locales en Settings, Local Models. Hazlo solo con un archivo descargado de las versiones de GitHub del proyecto.',
+          },
+          {
+            q: '¿Qué requisitos de sistema tiene?',
+            a: 'El README no da un mínimo único. Los modelos en la nube se ejecutan en Muapi. Para Z-Image en local recomienda 16 GB de RAM y advierte de que un Mac serie M de 8 GB se cuelga; ahí aconseja SD 1.5. Wan2GP necesita una GPU CUDA o ROCm; el modelo de vídeo más ligero de la lista, Wan 2.1 1.3B a 480p, requiere unos 8 GB de VRAM.',
+          },
+          {
+            q: '¿Hay app para iPhone, iPad o Android?',
+            a: 'La versión v2.1.0 solo incluye instaladores para macOS, Windows y Linux, sin paquete para iOS ni APK para Android. La versión alojada funciona en el navegador y el README dice que la interfaz se adapta al móvil. PromptQuorum no la ha probado en teléfonos ni tabletas.',
+          },
+          {
+            q: '¿Es seguro Open Generative AI y es fiable Muapi?',
+            a: 'PromptQuorum no ha auditado la app ni probado Muapi, así que no da un veredicto de seguridad. El código es público con licencia MIT, los instaladores no están notarizados ni firmados, y la página «About» de Muapi nombra como operador a Vadoo Internet Services Private Limited, en Bangalore. Su política de reembolsos (actualizada el 4 de abril de 2026) no devuelve créditos usados. Descarga solo desde las versiones de GitHub del proyecto.',
+          },
+          {
+            q: '¿Open Generative AI es compatible con MCP?',
+            a: 'Sí, de dos maneras. El código del estudio tiene una pestaña MCP & CLI que remite a muapi-mcp-server y muapi-cli, que llaman a la API de pago en la nube con tu clave. Además, la app de escritorio puede usar una máquina con Wan2GP de tu red mediante el servidor MCP de Wan2GP.',
+          },
         ],
       },
       verdict: {
@@ -784,7 +874,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Veredicto',
         content: [
           '**Open Generative AI merece una mirada si quieres un estudio de código abierto para muchos modelos alojados de imagen y vídeo y no te importa pagar a Muapi por generación.**',
-          'Ofrece un instalador normal para tres sistemas de escritorio, licencia MIT, muchos estudios, un editor de flujos de trabajo por nodos y motores locales opcionales. El desarrollo está activo, con un commit de código el 16 de noviembre de 2026 y la versión 2.0.0 publicada el 23 de mayo de 2026.',
+          'Ofrece un instalador normal para tres sistemas de escritorio, licencia MIT, muchos estudios, un editor de flujos por nodos y motores locales opcionales. El desarrollo está activo: la versión 2.1.0 salió el 1 de diciembre de 2026 y el 10 de diciembre de 2026 se integró un cambio de código.',
           'Las contrapartidas son reales. La mayoría de los modelos dependen de una API de terceros de pago, así que la app no es local primero. Los instaladores no están firmados, el panorama de las reglas de contenido no está claro y el vídeo local requiere tu propia instalación de Wan2GP. PromptQuorum no ha probado la app. Empieza con una recarga pequeña o un modelo local pequeño, y lee el README y los términos de Muapi antes de generar nada que pienses publicar.',
         ],
       },
@@ -792,14 +882,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: 'Fuentes',
         items: [
-          '[Repositorio de GitHub de Open Generative AI](https://github.com/Anil-matcha/Open-Generative-AI) — descripción, licencia MIT, último commit y archivos del proyecto, consultados el 18 de noviembre de 2026.',
-          '[README de Open Generative AI](https://github.com/Anil-matcha/Open-Generative-AI#readme) — descargas, motores locales, estudios, flujo de la API, inicio rápido y vía Docker, consultados el 18 de noviembre de 2026.',
-          '[Versión v2.0.0](https://github.com/Anil-matcha/Open-Generative-AI/releases/tag/v2.0.0) — versión, fecha y archivos del instalador, consultados el 18 de noviembre de 2026.',
-          '[Open Generative AI en Muapi](https://muapi.ai/open-generative-ai) — página oficial del producto y estudio alojado, consultados el 18 de noviembre de 2026.',
-          '[Muapi, Acerca de](https://muapi.ai/about) — nombre del operador y ubicación en Bangalore, consultados el 18 de noviembre de 2026.',
-          '[Política de privacidad de Muapi](https://muapi.ai/privacy) — datos recopilados, terceros y conservación, consultados el 18 de noviembre de 2026.',
-          '[Términos de servicio de Muapi](https://muapi.ai/terms) — reglas de contenido, ley aplicable y facturación, consultados el 18 de noviembre de 2026.',
-          '[Precios de Muapi](https://muapi.ai/pricing) — modelo de precios por generación, consultados el 18 de noviembre de 2026.',
+          '[Repositorio de Open Generative AI en GitHub](https://github.com/Anil-matcha/Open-Generative-AI) — descripción, licencia MIT, commits y archivos del proyecto.',
+          '[README de Open Generative AI](https://github.com/Anil-matcha/Open-Generative-AI#readme) — descargas, motores locales, estudios, flujo de la API, inicio rápido y Docker.',
+          '[Versión v2.1.0](https://github.com/Anil-matcha/Open-Generative-AI/releases/tag/v2.1.0) — número, fecha, notas y archivos de instalación.',
+          '[Open Generative AI en Muapi](https://muapi.ai/open-generative-ai) — página oficial del producto y estudio alojado.',
+          '[Acerca de Muapi](https://muapi.ai/about) — nombre del operador y sede en Bangalore.',
+          '[Política de privacidad de Muapi](https://muapi.ai/privacy) — titulada PhotoAI: datos recogidos, terceros y conservación.',
+          '[Anexo de tratamiento de datos de Muapi](https://muapi.ai/dpa) — funciones y transferencias de datos.',
+          '[Subencargados de Muapi](https://muapi.ai/subprocessors) — empresas que tratan datos para Muapi.',
+          '[Términos de servicio de Muapi](https://muapi.ai/terms) — reglas de contenido, edad mínima, ley aplicable y facturación.',
+          '[Política de reembolsos de Muapi](https://muapi.ai/refund-policy) — reembolso de créditos y suscripciones.',
+          '[Precios de Muapi](https://muapi.ai/pricing) — cobro por generación.',
         ],
       },
       relatedReading: {
@@ -818,14 +911,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-11-18',
-    dateModified: '2026-11-18',
+    dateModified: '2026-12-12',
     next_refresh_due: '2027-05-19',
     theme: 'Image & Video Generation',
     heroImage: '/images/open-generative-ai-review-hero-fr.webp',
     title: 'Test d\'Open Generative AI : studio open source pour l\'image et la vidéo',
     seoTitle: 'Open Generative AI : avis sur ce studio image et vidéo',
     intro:
-      'Open Generative AI est un studio sous licence MIT pour générer des images, des vidéos, des clips de synchronisation labiale et de l\'audio. Il fonctionne comme application de bureau ou application web, envoie la plupart des requêtes de génération à l\'API Muapi et peut exécuter quelques modèles en local dans l\'application de bureau. Cet avis s\'appuie sur le dépôt GitHub, le README, la page des versions ainsi que le site, les conditions d\'utilisation et la politique de confidentialité de Muapi, consultés le 18 novembre 2026. PromptQuorum n\'a pas testé l\'application.',
+      'Open Generative AI est un studio sous licence MIT pour générer des images, des vidéos, des clips de synchronisation labiale et de l\'audio. Il fonctionne comme application de bureau ou application web, envoie la plupart des requêtes de génération à l\'API Muapi et peut exécuter quelques modèles en local dans l\'application de bureau. Cet avis s\'appuie sur le dépôt GitHub, le README, la page des versions ainsi que le site, les conditions d\'utilisation, la politique de confidentialité et les pages de traitement des données de Muapi. PromptQuorum n\'a pas testé l\'application.',
     metaDescription:
       'Open Generative AI : studio image, vidéo et lip-sync sous licence MIT. La plupart des modèles passent par l\'API Muapi payante, d\'autres en local.',
     twitterDescription:
@@ -858,7 +951,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Les modèles cloud exigent une clé d\'API Muapi ; les moteurs locaux n\'existent que dans l\'application de bureau.',
           'Selon l\'éditeur, l\'application n\'applique aucun filtre de contenu ; les conditions de Muapi fixent des règles de contenu pour son service.',
         ],
-        updatedDate: '2026-11',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -911,8 +1004,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**Open Generative AI est une interface de type studio pour générer des images et des vidéos avec de nombreux modèles depuis un seul endroit.**',
           'Le dépôt GitHub appartient à Anil Matcha, dont le profil indique qu\'il crée des outils d\'IA générative open source alimentés par Muapi. Le README présente l\'application comme « Powered by Muapi.ai » et précise que la version hébergée sur muapi.ai/open-generative-ai utilise le même code de studio. Selon sa page À propos, Muapi est exploité par Vadoo Internet Services Private Limited. Aucune source primaire n\'indique le lien entre le propriétaire du dépôt et cette société.',
-          'La version 2.0.0, publiée le 23 mai 2026, est la dernière version GitHub. Le dépôt a reçu un commit de code le 16 novembre 2026 et une modification du README le 18 novembre 2026 : le développement se poursuit et aucun avertissement de projet abandonné ne s\'applique.',
-          'Selon le README, l\'application propose des studios distincts pour l\'image, la vidéo, l\'audio, le découpage IA, la synchronisation labiale, les commandes de caméra façon cinéma, les variantes marketing, les workflows par nœuds et les agents. Les nombres de modèles de l\'éditeur diffèrent d\'une section du README à l\'autre (de 200+ à 400+) et la description GitHub annonce 800+ ; PromptQuorum n\'avance donc aucun nombre de modèles.',
+          'La version 2.1.0, publiée le 1er décembre 2026, est la dernière version sur GitHub. Ses notes annoncent de nouveaux studios et modèles, des flux vidéo Wan2GP en local, une interface en chinois et des correctifs pour l\'inférence locale sous Windows. Une modification du code a été fusionnée le 10 décembre 2026 : le développement se poursuit et aucun avertissement de projet abandonné ne s\'applique.',
+          'Selon le README, l\'application propose des studios pour les images, la vidéo, l\'audio, le découpage par IA, Vibe Motion, la synchronisation labiale, le remplacement de corps, les réglages de caméra façon cinéma, les variantes marketing, les workflows à nœuds et les agents. Les nombres de modèles annoncés varient selon les sections du README (de 200+ à 600+) et la description GitHub indique 800+ ; PromptQuorum n\'avance donc aucun chiffre.',
           'Ces descriptions sont des déclarations de l\'éditeur. PromptQuorum n\'a pas exécuté l\'application.',
         ],
       },
@@ -921,18 +1014,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Comment l\'obtenir',
         content: [
           '**Vous installez Open Generative AI avec un installateur ordinaire depuis la page des versions GitHub, ou vous ouvrez la version web hébergée.**',
-          'La version 2.0.0 propose un .dmg pour Apple Silicon, un .dmg pour Intel, un installateur Windows .exe, un AppImage et un .deb. Sous macOS, le README indique de retirer l\'indicateur de quarantaine avec une commande Terminal, ou d\'utiliser « Ouvrir quand même » dans les Réglages Système. Sous Windows, SmartScreen peut signaler l\'installateur non signé.',
+          'La version 2.1.0 comprend un .dmg pour Apple Silicon, un .dmg pour Intel, un installateur Windows (Open.Generative.AI.Setup.2.1.0.exe), une AppImage et un .deb. Sous macOS, le README vous demande de retirer l\'attribut de quarantaine avec une commande Terminal, ou d\'utiliser « Ouvrir quand même » dans les Réglages Système. Sous Windows, SmartScreen peut signaler l\'installateur non signé.',
         ],
         columns: ['Plateforme', 'Comment l\'obtenir'],
         rows: [
-          { 'Plateforme': '[macOS](https://github.com/Anil-matcha/Open-Generative-AI/releases/tag/v2.0.0)', 'Comment l\'obtenir': '.dmg (Apple Silicon ou Intel) ; non notarisé' },
-          { 'Plateforme': '[Windows](https://github.com/Anil-matcha/Open-Generative-AI/releases/tag/v2.0.0)', 'Comment l\'obtenir': 'Installateur .exe ; non signé' },
-          { 'Plateforme': '[Linux](https://github.com/Anil-matcha/Open-Generative-AI/releases/tag/v2.0.0)', 'Comment l\'obtenir': 'AppImage ou .deb (Ubuntu x64)' },
+          { 'Plateforme': '[macOS](https://github.com/Anil-matcha/Open-Generative-AI/releases/tag/v2.1.0)', 'Comment l\'obtenir': '.dmg (Apple Silicon ou Intel) ; non notarisé' },
+          { 'Plateforme': '[Windows](https://github.com/Anil-matcha/Open-Generative-AI/releases/tag/v2.1.0)', 'Comment l\'obtenir': 'Installateur .exe ; non signé' },
+          { 'Plateforme': '[Linux](https://github.com/Anil-matcha/Open-Generative-AI/releases/tag/v2.1.0)', 'Comment l\'obtenir': 'AppImage ou .deb (Ubuntu x64)' },
           { 'Plateforme': '[Web](https://muapi.ai/open-generative-ai)', 'Comment l\'obtenir': 'Studio hébergé dans le navigateur ; modèles cloud seulement' },
           { 'Plateforme': '[Site web](https://muapi.ai/open-generative-ai)', 'Comment l\'obtenir': 'Page produit officielle sur le site de Muapi' },
           { 'Plateforme': '[Code source et Docker](https://github.com/Anil-matcha/Open-Generative-AI)', 'Comment l\'obtenir': 'Terminal : cloner avec les sous-modules, npm run setup, ou docker compose' },
         ],
-        note: 'Une compilation depuis les sources exige Node.js et un terminal ; la plupart des utilisateurs devraient prendre l\'installateur. Les moteurs locaux n\'existent que dans l\'application de bureau, pas dans la version web hébergée.',
+        note: 'La compilation depuis les sources exige Node.js et un terminal ; préférez l\'installateur. Les moteurs locaux sont réservés à l\'application de bureau. La version ne propose aucun paquet iOS ou Android. À partir d\'Ubuntu 24.04, le README recommande le .deb plutôt que l\'AppImage.',
       },
       requirements: {
         id: 'requirements',
@@ -967,6 +1060,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Agent Studio et Design Agent Studio pour une génération conversationnelle ou sur canevas.',
           'Historique des générations et des envois stocké dans le navigateur.',
           'Modèles locaux dans l\'application de bureau via Réglages, puis Local Models.',
+          'Des studios Body Swap (Recast), Vibe Motion et AI Influencer, plus un répertoire Explore Apps de modèles d\'applications.',
+          'Un onglet MCP & CLI qui renvoie vers l\'outil en ligne de commande et le serveur MCP de Muapi.',
+          'Une interface en chinois, ajoutée dans la version 2.1.0.',
         ],
       },
       privacy: {
@@ -975,8 +1071,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**Avec les modèles cloud, vos prompts et vos images de référence partent vers le service de Muapi, même si l\'application est auto-hébergée.**',
           'Le README dit que l\'application auto-hébergée garde vos données sur votre machine, et aussi que les clés d\'API sont stockées dans le localStorage du navigateur et envoyées uniquement à Muapi. Sa section API précise que les fichiers envoyés vont chez Muapi et reviennent sous forme d\'URL hébergées transmises aux modèles qui prennent une image en entrée. Lues ensemble, ces phrases signifient que les moteurs locaux gardent les données sur votre ordinateur, pas les modèles cloud.',
-          'La politique de confidentialité de Muapi (dernière mise à jour le 9 juin 2026) cite les informations de compte, les photos envoyées et des journaux d\'usage anonymisés conservés jusqu\'à 12 mois. Elle désigne comme tiers des fournisseurs de modèles d\'IA tels que Replicate et fal.ai, le stockage Amazon Web Services avec CloudFront, ainsi que la connexion via Google et Apple. Elle n\'indique aucun pays.',
-          'Le README et la description du dépôt disent que l\'application n\'a ni filtre de contenu, ni rejet de prompts, ni garde-fous. Les conditions de Muapi (dernière mise à jour le 2 juillet 2025) interdisent d\'utiliser le service pour produire de la nudité, des contenus pornographiques ou sexuellement explicites, des logiciels malveillants, des armes ou de la désinformation. PromptQuorum n\'a pas pu établir quelle règle s\'applique à une requête donnée, ni si les moteurs locaux diffèrent.',
+          'Le document publié à l\'adresse muapi.ai/privacy est intitulé politique de confidentialité de PhotoAI, une application mobile du même opérateur (dernière mise à jour le 9 juin 2026). Il indique que les photos envoyées sont supprimées après traitement, que les images produites sont conservées 30 jours, les journaux d\'usage anonymisés jusqu\'à 12 mois, et que des fournisseurs tels que Replicate et fal.ai reçoivent les fichiers envoyés. L\'avenant de traitement des données et la page des sous-traitants de Muapi (mis à jour le 25 novembre 2026) citent Stripe pour les paiements et Amazon Web Services pour l\'hébergement et le stockage. Selon eux, les fournisseurs de modèles reçoivent le prompt, les réglages et les fichiers d\'une requête sans votre nom ni votre e-mail, et ils ne sont pas nommés. Aucune de ces pages n\'indique le pays où vos données sont stockées.',
+          'Le README et la description du dépôt affirment que l\'application n\'a aucun filtre de contenu. Les conditions de Muapi (dernière mise à jour le 2 juillet 2025) exigent d\'avoir 18 ans ou plus et interdisent d\'utiliser le service pour créer des deepfakes ou de la désinformation, ou pour produire de la nudité, des contenus pornographiques ou sexuellement explicites, des logiciels malveillants, des armes ou de fausses informations. PromptQuorum n\'a pas pu établir quelle règle s\'applique à une requête donnée, ni si les moteurs locaux diffèrent.',
           'Vous restez responsable de ce que vous générez et publiez. Les conditions de Muapi sont régies par le droit indien, les litiges relevant des tribunaux de Bangalore, Karnataka.',
         ],
       },
@@ -1007,6 +1103,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Non vérifié : comment l\'affirmation « aucun filtre de contenu » s\'accorde avec les règles de contenu de Muapi, et si les moteurs locaux appliquent un filtre.',
           'Non vérifié : le lien entre le propriétaire du dépôt et la société derrière Muapi. Le drapeau sur la fiche du répertoire correspond à l\'exploitant du site officiel et du service hébergé.',
           'Non vérifié : quels fournisseurs de modèles sont sollicités pour un modèle donné, et à quelles conditions.',
+          'Ne convient pas : les utilisateurs qui ont besoin d\'une application iOS ou Android.',
         ],
       },
       vsAlternatives: {
@@ -1031,7 +1128,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'Open Generative AI est-il vraiment gratuit ?',
-            a: 'Le logiciel est gratuit sous licence MIT. La page de tarifs de Muapi liste des prix à la génération et se présente comme « Pay Per Generation » : la génération cloud coûte donc de l\'argent, tandis que le moteur local sd.cpp n\'a pas besoin de clé d\'API selon le README.',
+            a: 'Le logiciel est gratuit sous licence MIT. La page de tarifs de Muapi liste des prix à la génération et se présente comme « Pay Per Generation » : la génération cloud coûte donc de l\'argent, tandis que le moteur local sd.cpp n\'a pas besoin de clé d\'API selon le README. Le README indique aussi que la version hébergée propose une inscription gratuite ; PromptQuorum n\'a pu confirmer aucun montant de crédits offerts.',
           },
           {
             q: 'Ai-je besoin d\'un compte ou d\'une clé d\'API ?',
@@ -1045,6 +1142,30 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'La version Docker est-elle un produit différent ?',
             a: 'Non. Le README décrit une option Docker Compose qui construit le studio web à partir du même dépôt, sous-modules clonés au préalable. Elle sert l\'application sur le port 3001 par défaut.',
           },
+          {
+            q: 'Qu\'est-ce qu\'Open Generative AI ?',
+            a: 'Open Generative AI, parfois abrégé en Open Gen AI dans les recherches, est un studio sous licence MIT de l\'utilisateur GitHub Anil-matcha pour générer des images, des vidéos, des clips de synchronisation labiale et de l\'audio. Les requêtes cloud partent vers l\'API Muapi et certains modèles tournent en local dans l\'application de bureau.',
+          },
+          {
+            q: 'Comment installer Open Generative AI ?',
+            a: 'Téléchargez l\'installateur de votre système depuis la version v2.1.0 sur GitHub : .dmg, .exe Windows, AppImage ou .deb. Sous macOS, le README vous fait exécuter xattr -cr "/Applications/Open Generative AI.app" dans le Terminal, ou utiliser « Ouvrir quand même » dans Confidentialité et sécurité. Sous Windows, choisissez « Informations complémentaires » puis « Exécuter quand même ». Saisissez ensuite une clé Muapi ou configurez les modèles locaux dans Settings, Local Models. Ne le faites que pour un fichier téléchargé depuis les versions GitHub du projet.',
+          },
+          {
+            q: 'Quelle est la configuration requise ?',
+            a: 'Le README ne donne pas de minimum unique. Les modèles cloud tournent chez Muapi. Pour Z-Image en local, il recommande 16 GB de RAM et précise qu\'un Mac série M à 8 GB se bloque : il conseille alors SD 1.5. Wan2GP exige un GPU CUDA ou ROCm ; le modèle vidéo le plus léger cité, Wan 2.1 1.3B en 480p, demande environ 8 GB de VRAM.',
+          },
+          {
+            q: 'Existe-t-il une application pour iPhone, iPad ou Android ?',
+            a: 'La version v2.1.0 ne propose des installateurs que pour macOS, Windows et Linux, sans paquet iOS ni APK Android. La version hébergée fonctionne dans un navigateur et le README dit que l\'interface s\'adapte au mobile. PromptQuorum ne l\'a pas testée sur téléphone ou tablette.',
+          },
+          {
+            q: 'Open Generative AI est-il sûr, et Muapi est-il fiable ?',
+            a: 'PromptQuorum n\'a ni audité l\'application ni testé Muapi et ne rend donc aucun verdict de sécurité. Le code source est public sous licence MIT, les installateurs ne sont ni notarisés ni signés, et la page À propos de Muapi désigne Vadoo Internet Services Private Limited, à Bangalore, comme opérateur. La politique de remboursement (mise à jour le 4 avril 2026) exclut le remboursement des crédits consommés. Téléchargez uniquement depuis les versions GitHub du projet.',
+          },
+          {
+            q: 'Open Generative AI prend-il en charge MCP ?',
+            a: 'Oui, de deux façons. Le code du studio comporte un onglet MCP & CLI qui renvoie vers muapi-mcp-server et muapi-cli, lesquels appellent l\'API cloud payante avec votre clé. Par ailleurs, l\'application de bureau peut utiliser une machine Wan2GP de votre réseau via le serveur MCP de Wan2GP.',
+          },
         ],
       },
       verdict: {
@@ -1052,7 +1173,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Verdict',
         content: [
           '**Open Generative AI mérite un coup d\'œil si vous voulez un studio open source pour de nombreux modèles hébergés d\'image et de vidéo et si payer Muapi à la génération ne vous gêne pas.**',
-          'Il offre un installateur ordinaire pour trois systèmes de bureau, une licence MIT, de nombreux studios, un éditeur de workflows par nœuds et des moteurs locaux facultatifs. Le développement est actif, avec un commit de code le 16 novembre 2026 et la version 2.0.0 publiée le 23 mai 2026.',
+          'Il propose un installateur classique pour trois systèmes de bureau, une licence MIT, un large ensemble de studios, un éditeur de workflows à nœuds et des moteurs locaux facultatifs. Le développement est actif : la version 2.1.0 est sortie le 1er décembre 2026 et une modification du code a été fusionnée le 10 décembre 2026.',
           'Les compromis sont réels. La plupart des modèles dépendent d\'une API tierce payante : l\'application n\'est donc pas locale d\'abord. Les installateurs ne sont pas signés, les règles de contenu restent floues et la vidéo locale exige votre propre installation Wan2GP. PromptQuorum n\'a pas testé l\'application. Commencez par une petite recharge ou un petit modèle local, et lisez le README ainsi que les conditions de Muapi avant de générer quoi que ce soit que vous comptez publier.',
         ],
       },
@@ -1060,14 +1181,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: 'Sources',
         items: [
-          '[Dépôt GitHub d\'Open Generative AI](https://github.com/Anil-matcha/Open-Generative-AI) — description, licence MIT, dernier commit et fichiers du projet, consultés le 18 novembre 2026.',
-          '[README d\'Open Generative AI](https://github.com/Anil-matcha/Open-Generative-AI#readme) — téléchargements, moteurs locaux, studios, flux d\'API, démarrage rapide et option Docker, consultés le 18 novembre 2026.',
-          '[Version v2.0.0](https://github.com/Anil-matcha/Open-Generative-AI/releases/tag/v2.0.0) — version, date et fichiers d\'installation, consultés le 18 novembre 2026.',
-          '[Open Generative AI chez Muapi](https://muapi.ai/open-generative-ai) — page produit officielle et studio hébergé, consultés le 18 novembre 2026.',
-          '[Muapi, À propos](https://muapi.ai/about) — nom de l\'exploitant et localisation à Bangalore, consultés le 18 novembre 2026.',
-          '[Politique de confidentialité de Muapi](https://muapi.ai/privacy) — données collectées, tiers et conservation, consultées le 18 novembre 2026.',
-          '[Conditions d\'utilisation de Muapi](https://muapi.ai/terms) — règles de contenu, droit applicable et facturation, consultées le 18 novembre 2026.',
-          '[Tarifs de Muapi](https://muapi.ai/pricing) — modèle de tarification à la génération, consultés le 18 novembre 2026.',
+          '[Dépôt GitHub d\'Open Generative AI](https://github.com/Anil-matcha/Open-Generative-AI) — description, licence MIT, commits et fichiers du projet.',
+          '[README d\'Open Generative AI](https://github.com/Anil-matcha/Open-Generative-AI#readme) — téléchargements, moteurs locaux, studios, flux API, démarrage rapide et Docker.',
+          '[Version v2.1.0](https://github.com/Anil-matcha/Open-Generative-AI/releases/tag/v2.1.0) — numéro, date, notes de version et fichiers d\'installation.',
+          '[Open Generative AI sur Muapi](https://muapi.ai/open-generative-ai) — page produit officielle et studio hébergé.',
+          '[À propos de Muapi](https://muapi.ai/about) — nom de l\'opérateur et siège à Bangalore.',
+          '[Politique de confidentialité de Muapi](https://muapi.ai/privacy) — document intitulé PhotoAI : données collectées, tiers et durées.',
+          '[Avenant de traitement des données de Muapi](https://muapi.ai/dpa) — rôles et transferts de données.',
+          '[Sous-traitants de Muapi](https://muapi.ai/subprocessors) — entreprises qui traitent des données pour Muapi.',
+          '[Conditions d\'utilisation de Muapi](https://muapi.ai/terms) — règles de contenu, âge minimal, droit applicable et facturation.',
+          '[Politique de remboursement de Muapi](https://muapi.ai/refund-policy) — remboursement des crédits et abonnements.',
+          '[Tarifs de Muapi](https://muapi.ai/pricing) — facturation à la génération.',
         ],
       },
       relatedReading: {
@@ -1086,14 +1210,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-11-18',
-    dateModified: '2026-11-18',
+    dateModified: '2026-12-12',
     next_refresh_due: '2027-05-19',
     theme: 'Image & Video Generation',
     heroImage: '/images/open-generative-ai-review-hero-ja.webp',
     title: 'Open Generative AI レビュー：画像・動画向けオープンソースのスタジオ',
     seoTitle: 'Open Generative AIレビュー：画像・動画スタジオ',
     intro:
-      'Open Generative AIは、画像、動画、リップシンク、音声を生成するMITライセンスのスタジオです。デスクトップアプリまたはWebアプリとして動作し、生成リクエストの大半をMuapi APIに送ります。デスクトップアプリでは一部のモデルをローカルで実行できます。このレビューは、GitHubリポジトリ、README、リリースページ、およびMuapiのサイト、利用規約、プライバシーポリシーに基づき、2026年11月18日に確認しました。PromptQuorumはこのアプリを実際には試していません。',
+      'Open Generative AIは、画像、動画、リップシンク、音声を生成するMITライセンスのスタジオです。デスクトップアプリまたはWebアプリとして動作し、生成リクエストの大半をMuapi APIに送ります。デスクトップアプリでは一部のモデルをローカルで実行できます。このレビューは、GitHubリポジトリ、README、リリースページ、およびMuapiのサイト、利用規約、プライバシーポリシー、データ処理関連ページに基づいています。PromptQuorumはこのアプリを実際には試していません。',
     metaDescription:
       'Open Generative AIはMITライセンスの画像・動画・リップシンクのスタジオです。大半のモデルは有料のMuapi API経由で、デスクトップアプリではローカル実行も可能です。',
     twitterDescription:
@@ -1126,7 +1250,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'クラウドモデルにはMuapi APIキーが必要で、ローカルエンジンはデスクトップアプリでのみ使えます。',
           '開発元はコンテンツフィルターを適用しないと説明しています。Muapiの利用規約は同社サービスのコンテンツ規則を定めています。',
         ],
-        updatedDate: '2026-11',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -1179,8 +1303,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**Open Generative AIは、多くのモデルを1か所から使って画像や動画を生成する、スタジオ型のインターフェースです。**',
           'GitHubリポジトリの所有者はAnil Matcha氏で、プロフィールにはMuapiを基盤にしたオープンソースの生成AIツールを開発していると書かれています。READMEはこのアプリを「Powered by Muapi.ai」と紹介し、muapi.ai/open-generative-aiのホスト版が同じスタジオコードを使うと説明しています。Muapiは、会社概要ページによるとVadoo Internet Services Private Limitedが運営しています。リポジトリの所有者とこの会社の関係を示す一次情報はありません。',
-          'バージョン2.0.0（2026年5月23日公開）がGitHubの最新リリースです。リポジトリには2026年11月16日にコードのコミットが、2026年11月18日にREADMEの編集があり、開発は継続中のため、放置プロジェクトの警告は該当しません。',
-          'READMEによると、このアプリには画像、動画、音声、AIクリッピング、リップシンク、シネマ風のカメラ操作、マーケティング用バリエーション、ノードベースのワークフロー、エージェントの各スタジオがあります。開発元が示すモデル数はREADMEの節ごとに異なり（200以上から400以上）、GitHubの説明は800以上としているため、PromptQuorumはモデル数を記載しません。',
+          'バージョン2.1.0（2026年12月1日公開）がGitHubの最新リリースです。リリースノートには、新しいスタジオとモデル、ローカルのWan2GP動画ワークフロー、中国語対応、Windowsのローカル推論の修正が挙げられています。2026年12月10日にはコードの変更がマージされており、開発は継続中のため、放置プロジェクトの警告は該当しません。',
+          'READMEによると、このアプリには画像、動画、音声、AIクリッピング、Vibe Motion、リップシンク、ボディスワップ、シネマ風のカメラ操作、マーケティング用バリエーション、ノードベースのワークフロー、エージェントの各スタジオがあります。開発元が示すモデル数はREADMEの節ごとに異なり（200以上から600以上）、GitHubの説明は800以上としているため、PromptQuorumはモデル数を記載しません。',
           'これらの説明は開発元の主張です。PromptQuorumはアプリを実行していません。',
         ],
       },
@@ -1189,18 +1313,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '入手方法',
         content: [
           '**Open Generative AIは、GitHubのリリースページにある通常のインストーラーで導入するか、ホスト版のWeb版を開いて使います。**',
-          'バージョン2.0.0には、Apple Silicon用の.dmg、Intel用の.dmg、Windows用の.exeインストーラー、AppImage、.debがあります。macOSでは、READMEがTerminalのコマンドで隔離フラグを外すか、システム設定で「このまま開く」を選ぶよう案内しています。Windowsでは、署名のないインストーラーに対してSmartScreenが警告を出すことがあります。',
+          'バージョン2.1.0には、Apple Silicon用の.dmg、Intel用の.dmg、Windows用インストーラー（Open.Generative.AI.Setup.2.1.0.exe）、AppImage、.debがあります。macOSでは、READMEがTerminalのコマンドで隔離フラグを外すか、システム設定で「このまま開く」を選ぶよう案内しています。Windowsでは、署名のないインストーラーに対してSmartScreenが警告を出すことがあります。',
         ],
         columns: ['プラットフォーム', '入手方法'],
         rows: [
-          { 'プラットフォーム': '[macOS](https://github.com/Anil-matcha/Open-Generative-AI/releases/tag/v2.0.0)', '入手方法': '.dmg（Apple SiliconまたはIntel）、ノータライズなし' },
-          { 'プラットフォーム': '[Windows](https://github.com/Anil-matcha/Open-Generative-AI/releases/tag/v2.0.0)', '入手方法': '.exeインストーラー、コード署名なし' },
-          { 'プラットフォーム': '[Linux](https://github.com/Anil-matcha/Open-Generative-AI/releases/tag/v2.0.0)', '入手方法': 'AppImageまたは.deb（Ubuntu x64）' },
+          { 'プラットフォーム': '[macOS](https://github.com/Anil-matcha/Open-Generative-AI/releases/tag/v2.1.0)', '入手方法': '.dmg（Apple SiliconまたはIntel）、ノータライズなし' },
+          { 'プラットフォーム': '[Windows](https://github.com/Anil-matcha/Open-Generative-AI/releases/tag/v2.1.0)', '入手方法': '.exeインストーラー、コード署名なし' },
+          { 'プラットフォーム': '[Linux](https://github.com/Anil-matcha/Open-Generative-AI/releases/tag/v2.1.0)', '入手方法': 'AppImageまたは.deb（Ubuntu x64）' },
           { 'プラットフォーム': '[Web](https://muapi.ai/open-generative-ai)', '入手方法': 'ブラウザで使うホスト版、クラウドモデルのみ' },
           { 'プラットフォーム': '[公式サイト](https://muapi.ai/open-generative-ai)', '入手方法': 'Muapiサイト上の公式製品ページ' },
           { 'プラットフォーム': '[ソースとDocker](https://github.com/Anil-matcha/Open-Generative-AI)', '入手方法': 'ターミナル：サブモジュール付きでclone、npm run setup、またはdocker compose' },
         ],
-        note: 'ソースからのビルドにはNode.jsとターミナルが必要です。ほとんどの方はインストーラーを使ってください。ローカルエンジンはデスクトップアプリのみで、ホスト版のWeb版では使えません。',
+        note: 'ソースからのビルドにはNode.jsとターミナルが必要です。ほとんどの方はインストーラーを使ってください。ローカルエンジンはデスクトップ版のみです。このリリースにiOSやAndroidのパッケージはありません。Ubuntu 24.04以降では、READMEはAppImageより.debを推奨しています。',
       },
       requirements: {
         id: 'requirements',
@@ -1235,6 +1359,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '対話型とキャンバス型の生成のためのAgent StudioとDesign Agent Studio。',
           '生成履歴とアップロード履歴はブラウザーに保存されます。',
           'デスクトップアプリの設定から、Local Modelsでローカルモデルを使えます。',
+          'Body Swap（Recast）、Vibe Motion、AI Influencerの各スタジオと、アプリのテンプレート一覧Explore Apps。',
+          'MuapiのコマンドラインツールとMCPサーバーを案内する「MCP & CLI」タブ。',
+          'バージョン2.1.0で追加された中国語インターフェース。',
         ],
       },
       privacy: {
@@ -1243,8 +1370,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**クラウドモデルを使うと、アプリ自体がセルフホスト型でも、プロンプトと参照画像はMuapiのサービスに送られます。**',
           'READMEは、セルフホストしたアプリはデータをお使いのマシンに留めると述べる一方で、APIキーはブラウザーのlocalStorageに保存され、Muapiにのみ送信されるとも述べています。APIの節には、アップロードしたファイルはMuapiに送られ、ホストされたURLとして画像を受け取るモデルに渡されると書かれています。両方を合わせると、ローカルエンジンはデータをコンピューター内に留め、クラウドモデルは留めません。',
-          'Muapiのプライバシーポリシー（最終更新2026年6月9日）には、アカウント情報、アップロードした写真、最長12か月保存される匿名化した利用ログが挙げられています。第三者として、Replicateやfal.aiなどのAIモデル提供元、Amazon Web ServicesとCloudFrontの保存領域、GoogleとAppleのサインインが記載されています。国名は記載されていません。',
-          'READMEとリポジトリの説明は、コンテンツフィルター、プロンプトの拒否、ガードレールがないと述べています。Muapiの利用規約（最終更新2025年7月2日）は、ヌード、ポルノや性的に露骨なコンテンツ、マルウェア、武器、偽情報の生成にサービスを使ってはならないと定めています。PromptQuorumは、個々のリクエストにどちらの規則が適用されるか、ローカルエンジンで扱いが異なるかを確認できませんでした。',
+          'muapi.ai/privacyの文書は、同じ運営者のモバイルアプリPhotoAIのプライバシーポリシーという題名です（最終更新2026年6月9日）。アップロードした写真は処理後に削除し、出力画像は30日間、匿名化した利用ログは最長12か月保存し、Replicateやfal.aiなどの提供元がアップロードを受け取ると記載されています。Muapiのデータ処理補足契約とサブプロセッサーのページ（いずれも2026年11月25日更新）は、決済にStripe、ホスティングとファイル保存にAmazon Web Servicesを挙げています。モデル提供元はリクエストのプロンプト、設定、ファイルを氏名やメールアドレスなしで受け取るとされ、社名は示されていません。これらのページはいずれも、データの保存国を記載していません。',
+          'READMEとリポジトリの説明は、コンテンツフィルターがないと述べています。Muapiの利用規約（最終更新2025年7月2日）は18歳以上であることを求め、ディープフェイクや偽情報の作成、ヌード、ポルノや性的に露骨なコンテンツ、マルウェア、武器、誤情報の生成にサービスを使うことを禁じています。PromptQuorumは、個々のリクエストにどちらの規則が適用されるか、ローカルエンジンで扱いが異なるかを確認できませんでした。',
           '生成して公開する内容の責任は利用者にあります。Muapiの利用規約はインドの法律に準拠し、紛争はカルナータカ州バンガロールの裁判所で扱われます。',
         ],
       },
@@ -1275,6 +1402,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '未確認：「コンテンツフィルターなし」という説明がMuapiのコンテンツ規則とどう両立するか、ローカルエンジンにフィルターがあるか。',
           '未確認：リポジトリの所有者とMuapiを運営する会社との関係。ディレクトリのタイルにある国旗は、公式サイトとホスト型サービスの運営者を示します。',
           '未確認：特定のモデルでどの提供元に接続し、どのような条件になるか。',
+          '不向き：iOSやAndroidのアプリが必要な方。',
         ],
       },
       vsAlternatives: {
@@ -1299,7 +1427,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'Open Generative AIは本当に無料ですか？',
-            a: 'ソフトウェアはMITライセンスで無料です。Muapiの料金ページは生成ごとの料金を載せ、「Pay Per Generation」と称しているため、クラウドでの生成には費用がかかります。READMEによると、ローカルのsd.cppエンジンにはAPIキーが不要です。',
+            a: 'ソフトウェアはMITライセンスで無料です。Muapiの料金ページは生成ごとの料金を載せ、「Pay Per Generation」と称しているため、クラウドでの生成には費用がかかります。READMEによると、ローカルのsd.cppエンジンにはAPIキーが不要です。READMEは、ホスト版では無料のアカウント登録ができるとも述べていますが、PromptQuorumは無料クレジットの額を確認できませんでした。',
           },
           {
             q: 'アカウントやAPIキーは必要ですか？',
@@ -1313,6 +1441,30 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'Docker版は別の製品ですか？',
             a: '違います。READMEにあるDocker Composeの手順は、同じリポジトリからWebスタジオをビルドするもので、先にサブモジュールをcloneする必要があります。既定ではポート3001でアプリを提供します。',
           },
+          {
+            q: 'Open Generative AIとは何ですか？',
+            a: '検索ではOpen Gen AIと略されることもあるOpen Generative AIは、GitHubユーザーAnil-matcha氏によるMITライセンスのスタジオアプリで、画像、動画、リップシンク、音声を生成します。クラウド生成はMuapi APIに送られ、デスクトップアプリでは一部のモデルをローカルで実行できます。',
+          },
+          {
+            q: 'Open Generative AIのインストール方法は？',
+            a: 'GitHubのv2.1.0リリースから、お使いのOS向けの.dmg、Windows用.exe、AppImageまたは.debをダウンロードします。macOSではREADMEの案内どおりTerminalで xattr -cr "/Applications/Open Generative AI.app" を実行するか、「プライバシーとセキュリティ」で「このまま開く」を選びます。Windowsでは「詳細情報」から「実行」を選びます。その後、Muapiキーを入力するか、Settings、Local Modelsでローカルモデルを設定します。 これはプロジェクトのGitHubリリースから入手したファイルにのみ行ってください。',
+          },
+          {
+            q: '動作環境は？',
+            a: 'READMEに統一した最低要件はありません。クラウドモデルはMuapi側で動きます。ローカルのZ-ImageはRAM 16 GBが推奨で、8 GBのMシリーズMacは停止するためSD 1.5が案内されています。Wan2GPにはCUDAまたはROCmのGPUが必要で、掲載中で最も軽い動画モデルWan 2.1 1.3B（480p）は約8 GBのVRAMを使います。',
+          },
+          {
+            q: 'iPhone、iPad、Android向けのアプリはありますか？',
+            a: 'v2.1.0リリースにあるのはmacOS、Windows、Linux向けのインストーラーのみで、iOSのパッケージやAndroidのAPKはありません。ホスト版はブラウザで動き、READMEはモバイルにも対応した画面だと述べています。PromptQuorumはスマートフォンやタブレットでは試していません。',
+          },
+          {
+            q: 'Open Generative AIは安全ですか？Muapiは信頼できますか？',
+            a: 'PromptQuorumはアプリの監査もMuapiの試用もしていないため、安全性の判定はしません。ソースコードはMITで公開され、インストーラーはノータライズもコード署名もされておらず、Muapiの会社概要はバンガロールのVadoo Internet Services Private Limitedを運営者としています。返金ポリシー（2026年4月4日更新）では使用済みクレジットは返金されません。ダウンロードはプロジェクトのGitHubリリースからのみ行ってください。',
+          },
+          {
+            q: 'Open Generative AIはMCPに対応していますか？',
+            a: 'はい、2通りあります。スタジオのコードにはmuapi-mcp-serverとmuapi-cliを案内する「MCP & CLI」タブがあり、どちらもお使いのキーで有料のクラウドAPIを呼び出します。これとは別に、デスクトップアプリはWan2GPのMCPサーバー経由でネットワーク上のWan2GPマシンを利用できます。',
+          },
         ],
       },
       verdict: {
@@ -1320,7 +1472,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '総評',
         content: [
           '**Open Generative AIは、多くのホスト型画像・動画モデルを使えるオープンソースのスタジオが欲しく、Muapiへの生成ごとの支払いに抵抗がない方なら、試す価値があります。**',
-          '3種類のデスクトップOS向けの通常のインストーラー、MITライセンス、幅広いスタジオ、ノードベースのワークフローエディター、任意のローカルエンジンを備えています。開発は活発で、2026年11月16日にコードのコミットがあり、バージョン2.0.0は2026年5月23日に公開されました。',
+          '3種類のデスクトップOS向けの通常のインストーラー、MITライセンス、幅広いスタジオ、ノードベースのワークフローエディター、任意のローカルエンジンを備えています。開発は活発で、バージョン2.1.0は2026年12月1日に公開され、2026年12月10日にはコードの変更がマージされました。',
           'トレードオフは現実的です。大半のモデルは有料のサードパーティAPIに依存するため、ローカル優先のアプリではありません。インストーラーは署名されておらず、コンテンツ規則の全体像は不明確で、ローカル動画には自分でのWan2GP導入が必要です。PromptQuorumはこのアプリを試していません。少額のチャージか小さなローカルモデルから始め、公開する予定のものを生成する前に、READMEとMuapiの利用規約の両方を読んでください。',
         ],
       },
@@ -1328,14 +1480,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: '情報源',
         items: [
-          '[Open Generative AIのGitHubリポジトリ](https://github.com/Anil-matcha/Open-Generative-AI) — 説明、MITライセンス、最新コミット、プロジェクトファイル。2026年11月18日に確認。',
-          '[Open Generative AIのREADME](https://github.com/Anil-matcha/Open-Generative-AI#readme) — ダウンロード、ローカルエンジン、スタジオ、APIの流れ、クイックスタート、Docker手順。2026年11月18日に確認。',
-          '[リリースv2.0.0](https://github.com/Anil-matcha/Open-Generative-AI/releases/tag/v2.0.0) — バージョン、日付、インストーラーファイル。2026年11月18日に確認。',
-          '[MuapiのOpen Generative AIページ](https://muapi.ai/open-generative-ai) — 公式製品ページとホスト版スタジオ。2026年11月18日に確認。',
-          '[Muapiについて](https://muapi.ai/about) — 運営会社名とバンガロールの所在地。2026年11月18日に確認。',
-          '[Muapiのプライバシーポリシー](https://muapi.ai/privacy) — 収集するデータ、第三者、保持期間。2026年11月18日に確認。',
-          '[Muapiの利用規約](https://muapi.ai/terms) — コンテンツ規則、準拠法、課金。2026年11月18日に確認。',
-          '[Muapiの料金](https://muapi.ai/pricing) — 生成ごとの料金モデル。2026年11月18日に確認。',
+          '[Open Generative AIのGitHubリポジトリ](https://github.com/Anil-matcha/Open-Generative-AI) — 説明、MITライセンス、コミット、プロジェクトファイル。',
+          '[Open Generative AIのREADME](https://github.com/Anil-matcha/Open-Generative-AI#readme) — ダウンロード、ローカルエンジン、スタジオ、APIの流れ、クイックスタート、Docker手順。',
+          '[リリースv2.1.0](https://github.com/Anil-matcha/Open-Generative-AI/releases/tag/v2.1.0) — バージョン、日付、リリースノート、インストーラーファイル。',
+          '[MuapiのOpen Generative AIページ](https://muapi.ai/open-generative-ai) — 公式製品ページとホスト版スタジオ。',
+          '[Muapiについて](https://muapi.ai/about) — 運営会社名とバンガロールの所在地。',
+          '[Muapiのプライバシーポリシー](https://muapi.ai/privacy) — PhotoAIと題された文書：収集データ、第三者、保持期間。',
+          '[Muapiのデータ処理補足契約](https://muapi.ai/dpa) — 役割とデータ移転。',
+          '[Muapiのサブプロセッサー](https://muapi.ai/subprocessors) — Muapiのためにデータを処理する企業。',
+          '[Muapiの利用規約](https://muapi.ai/terms) — コンテンツ規則、年齢制限、準拠法、課金。',
+          '[Muapiの返金ポリシー](https://muapi.ai/refund-policy) — クレジットとサブスクリプションの返金。',
+          '[Muapiの料金](https://muapi.ai/pricing) — 生成ごとの料金モデル。',
         ],
       },
       relatedReading: {
@@ -1354,14 +1509,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-11-18',
-    dateModified: '2026-11-18',
+    dateModified: '2026-12-12',
     next_refresh_due: '2027-05-19',
     theme: 'Image & Video Generation',
     heroImage: '/images/open-generative-ai-review-hero-pt.webp',
     title: 'Análise do Open Generative AI: estúdio de código aberto para imagem e vídeo',
     seoTitle: 'Análise do Open Generative AI: estúdio de imagem e vídeo',
     intro:
-      'O Open Generative AI é um estúdio com licença MIT para gerar imagens, vídeo, clipes de sincronização labial e áudio. Ele funciona como app de desktop ou app web, envia a maioria dos pedidos de geração à API da Muapi e pode executar alguns modelos localmente no app de desktop. Esta análise se baseia no repositório do GitHub, no README, na página de versões e no site, nos termos e na política de privacidade da Muapi, consultados em 18 de novembro de 2026. A PromptQuorum não testou o app.',
+      'O Open Generative AI é um estúdio com licença MIT para gerar imagens, vídeo, clipes de sincronização labial e áudio. Ele roda como app de desktop ou app web, envia a maioria das solicitações de geração para a API da Muapi e pode executar alguns modelos localmente no app de desktop. Esta análise se baseia no repositório do GitHub, no README, na página de versões e no site, nos termos, na política de privacidade e nas páginas de tratamento de dados da Muapi. A PromptQuorum não testou o app.',
     metaDescription:
       'Open Generative AI é um estúdio de imagem, vídeo e lip-sync com licença MIT. A maioria dos modelos usa a API paga da Muapi; alguns rodam localmente.',
     twitterDescription:
@@ -1394,7 +1549,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Os modelos na nuvem precisam de uma chave de API da Muapi; os mecanismos locais só funcionam no app de desktop.',
           'Segundo o criador, o app não aplica filtros de conteúdo; os termos da Muapi definem regras de conteúdo para o serviço dela.',
         ],
-        updatedDate: '2026-11',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -1447,8 +1602,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**O Open Generative AI é uma interface em estilo de estúdio para gerar imagens e vídeo com muitos modelos em um só lugar.**',
           'O repositório do GitHub pertence a Anil Matcha, cujo perfil diz que ele cria ferramentas de IA generativa de código aberto movidas pela Muapi. O README apresenta o app como "Powered by Muapi.ai" e diz que a versão hospedada em muapi.ai/open-generative-ai usa o mesmo código do estúdio. Segundo a página Sobre, a Muapi é operada pela Vadoo Internet Services Private Limited. Nenhuma fonte primária informa a relação entre o dono do repositório e essa empresa.',
-          'A versão 2.0.0, publicada em 23 de maio de 2026, é a mais recente do GitHub. O repositório recebeu um commit de código em 16 de novembro de 2026 e uma edição do README em 18 de novembro de 2026; portanto, o desenvolvimento continua e nenhum aviso de projeto abandonado se aplica.',
-          'Segundo o README, o app tem estúdios separados para imagens, vídeo, áudio, cortes com IA, sincronização labial, controles de câmera em estilo cinema, variações de marketing, fluxos de trabalho por nós e agentes. As contagens de modelos do criador variam entre as seções do README (de 200+ a 400+) e a descrição do GitHub diz 800+; por isso a PromptQuorum não informa uma contagem de modelos.',
+          'A versão 2.1.0, publicada em 1º de dezembro de 2026, é a versão mais recente no GitHub. As notas citam novos estúdios e modelos, fluxos de vídeo locais com Wan2GP, interface em chinês e correções para a inferência local no Windows. Uma mudança de código foi incorporada em 10 de dezembro de 2026, portanto o desenvolvimento continua e não se aplica o aviso de projeto abandonado.',
+          'Segundo o README, o app tem estúdios para imagens, vídeo, áudio, cortes com IA, Vibe Motion, sincronização labial, troca de corpo, controles de câmera no estilo de cinema, variações de marketing, fluxos baseados em nós e agentes. As contagens de modelos do desenvolvedor variam entre seções do README (de 200+ a 600+) e a descrição no GitHub diz 800+, por isso a PromptQuorum não informa um número.',
           'Estas descrições são afirmações do criador. A PromptQuorum não executou o app.',
         ],
       },
@@ -1457,18 +1612,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Como obter',
         content: [
           '**Você instala o Open Generative AI com um instalador comum da página de versões do GitHub, ou abre a versão web hospedada.**',
-          'A versão 2.0.0 traz um .dmg para Apple Silicon, um .dmg para Intel, um instalador .exe para Windows, um AppImage e um .deb. No macOS, o README manda remover a marca de quarentena com um comando no Terminal ou usar "Abrir Mesmo Assim" em Ajustes do Sistema. No Windows, o SmartScreen pode alertar sobre o instalador sem assinatura.',
+          'A versão 2.1.0 traz um .dmg para Apple Silicon, um .dmg para Intel, um instalador para Windows (Open.Generative.AI.Setup.2.1.0.exe), um AppImage e um .deb. No macOS, o README manda remover a marca de quarentena com um comando no Terminal ou usar “Abrir Mesmo Assim” nos Ajustes do Sistema. No Windows, o SmartScreen pode alertar sobre o instalador sem assinatura.',
         ],
         columns: ['Plataforma', 'Como obter'],
         rows: [
-          { 'Plataforma': '[macOS](https://github.com/Anil-matcha/Open-Generative-AI/releases/tag/v2.0.0)', 'Como obter': '.dmg (Apple Silicon ou Intel); sem notarização' },
-          { 'Plataforma': '[Windows](https://github.com/Anil-matcha/Open-Generative-AI/releases/tag/v2.0.0)', 'Como obter': 'Instalador .exe; sem assinatura de código' },
-          { 'Plataforma': '[Linux](https://github.com/Anil-matcha/Open-Generative-AI/releases/tag/v2.0.0)', 'Como obter': 'AppImage ou .deb (Ubuntu x64)' },
+          { 'Plataforma': '[macOS](https://github.com/Anil-matcha/Open-Generative-AI/releases/tag/v2.1.0)', 'Como obter': '.dmg (Apple Silicon ou Intel); sem notarização' },
+          { 'Plataforma': '[Windows](https://github.com/Anil-matcha/Open-Generative-AI/releases/tag/v2.1.0)', 'Como obter': 'Instalador .exe; sem assinatura de código' },
+          { 'Plataforma': '[Linux](https://github.com/Anil-matcha/Open-Generative-AI/releases/tag/v2.1.0)', 'Como obter': 'AppImage ou .deb (Ubuntu x64)' },
           { 'Plataforma': '[Web](https://muapi.ai/open-generative-ai)', 'Como obter': 'Estúdio hospedado no navegador; só modelos na nuvem' },
           { 'Plataforma': '[Site](https://muapi.ai/open-generative-ai)', 'Como obter': 'Página oficial do produto no site da Muapi' },
           { 'Plataforma': '[Código-fonte e Docker](https://github.com/Anil-matcha/Open-Generative-AI)', 'Como obter': 'Terminal: clonar com submódulos, npm run setup ou docker compose' },
         ],
-        note: 'Compilar a partir do código-fonte exige Node.js e um terminal; a maioria dos usuários deve usar o instalador. Os mecanismos locais só existem no app de desktop, não na versão web hospedada.',
+        note: 'Compilar do código-fonte exige Node.js e um terminal; o normal é usar o instalador. Os mecanismos locais são só do desktop. A versão não traz pacote para iOS nem Android. A partir do Ubuntu 24.04, o README recomenda o .deb em vez do AppImage.',
       },
       requirements: {
         id: 'requirements',
@@ -1503,6 +1658,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Agent Studio e Design Agent Studio para geração conversacional e em tela.',
           'Histórico de gerações e de uploads guardado no navegador.',
           'Modelos locais no app de desktop em Configurações e depois Local Models.',
+          'Estúdios Body Swap (Recast), Vibe Motion e AI Influencer, além de um diretório Explore Apps com modelos de apps.',
+          'Uma aba MCP & CLI que aponta para a ferramenta de linha de comando e o servidor MCP da Muapi.',
+          'Interface em chinês, adicionada na versão 2.1.0.',
         ],
       },
       privacy: {
@@ -1511,8 +1669,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**Com modelos na nuvem, seus prompts e imagens de referência vão para o serviço da Muapi, mesmo que o app seja auto-hospedado.**',
           'O README diz que o app auto-hospedado mantém seus dados na sua máquina, e também que as chaves de API ficam no localStorage do navegador e são enviadas somente à Muapi. A seção de API diz que os arquivos enviados vão para a Muapi e voltam como URLs hospedadas repassadas aos modelos que recebem imagem. Lidas juntas, essas frases significam que os mecanismos locais mantêm os dados no seu computador e os modelos na nuvem não.',
-          'A política de privacidade da Muapi (última atualização em 9 de junho de 2026) lista dados da conta, fotos enviadas e registros de uso anonimizados mantidos por até 12 meses. Ela cita como terceiros provedores de modelos de IA como Replicate e fal.ai, o armazenamento da Amazon Web Services com CloudFront e o login pelo Google e pela Apple. Ela não informa nenhum país.',
-          'O README e a descrição do repositório dizem que o app não tem filtros de conteúdo, rejeição de prompts nem salvaguardas. Os termos da Muapi (última atualização em 2 de julho de 2025) dizem que o serviço não deve ser usado para produzir nudez, conteúdo pornográfico ou sexualmente explícito, malware, armas ou desinformação. A PromptQuorum não conseguiu estabelecer qual regra vale para um pedido específico, nem se os mecanismos locais diferem.',
+          'O documento em muapi.ai/privacy tem o título de política de privacidade do PhotoAI, um app móvel do mesmo operador (última atualização em 9 de junho de 2026). Ele diz que as fotos enviadas são apagadas após o processamento, as imagens geradas são mantidas por 30 dias, os registros de uso anonimizados por até 12 meses e que fornecedores como Replicate e fal.ai recebem os arquivos enviados. O adendo de tratamento de dados e a página de suboperadores da Muapi (atualizados em 25 de novembro de 2026) citam a Stripe para pagamentos e a Amazon Web Services para hospedagem e armazenamento. Segundo eles, os fornecedores de modelos recebem o prompt, as configurações e os arquivos de cada solicitação sem seu nome ou e-mail, e não são nomeados. Nenhuma dessas páginas informa em que país seus dados ficam armazenados.',
+          'O README e a descrição do repositório dizem que o app não tem filtros de conteúdo. Os termos da Muapi (última atualização em 2 de julho de 2025) exigem 18 anos ou mais e proíbem usar o serviço para criar deepfakes ou desinformação, ou para produzir nudez, conteúdo pornográfico ou sexualmente explícito, malware, armas ou informações falsas. A PromptQuorum não conseguiu determinar qual regra vale para uma solicitação específica nem se os mecanismos locais se comportam de outra forma.',
           'Você continua responsável pelo que gera e publica. Os termos da Muapi são regidos pelas leis da Índia, com disputas nos tribunais de Bangalore, Karnataka.',
         ],
       },
@@ -1543,6 +1701,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Não verificado: como a afirmação "sem filtros de conteúdo" se encaixa nas regras de conteúdo da Muapi, e se os mecanismos locais aplicam algum filtro.',
           'Não verificado: a relação entre o dono do repositório e a empresa por trás da Muapi. A bandeira no cartão do diretório reflete a operadora do site oficial e do serviço hospedado.',
           'Não verificado: quais provedores de modelos são acionados para um modelo específico e sob quais condições.',
+          'Não atende: usuários que precisam de um app para iOS ou Android.',
         ],
       },
       vsAlternatives: {
@@ -1567,7 +1726,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'O Open Generative AI é realmente gratuito?',
-            a: 'O software é gratuito sob a licença MIT. A página de preços da Muapi lista tarifas por geração e se apresenta como "Pay Per Generation"; portanto, a geração na nuvem custa dinheiro, enquanto o mecanismo local sd.cpp não precisa de chave de API, segundo o README.',
+            a: 'O software é gratuito sob a licença MIT. A página de preços da Muapi lista tarifas por geração e se apresenta como "Pay Per Generation"; portanto, a geração na nuvem custa dinheiro, enquanto o mecanismo local sd.cpp não precisa de chave de API, segundo o README. O README também diz que a versão hospedada oferece cadastro de conta gratuito; a PromptQuorum não conseguiu confirmar nenhum valor de créditos grátis.',
           },
           {
             q: 'Preciso de uma conta ou de uma chave de API?',
@@ -1581,6 +1740,30 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'A versão com Docker é outro produto?',
             a: 'Não. O README descreve um caminho com Docker Compose que monta o estúdio web a partir do mesmo repositório, com os submódulos clonados antes. Ele serve o app na porta 3001 por padrão.',
           },
+          {
+            q: 'O que é o Open Generative AI?',
+            a: 'O Open Generative AI, às vezes abreviado nas buscas como Open Gen AI, é um estúdio com licença MIT do usuário do GitHub Anil-matcha para gerar imagens, vídeo, clipes de sincronização labial e áudio. As gerações na nuvem vão para a API da Muapi, e alguns modelos rodam localmente no app de desktop.',
+          },
+          {
+            q: 'Como instalar o Open Generative AI?',
+            a: 'Baixe o instalador do seu sistema na versão v2.1.0 no GitHub: .dmg, o .exe do Windows, AppImage ou .deb. No macOS, o README manda executar xattr -cr "/Applications/Open Generative AI.app" no Terminal ou usar “Abrir Mesmo Assim” em Privacidade e Segurança. No Windows, escolha “Mais informações” e “Executar assim mesmo”. Depois informe uma chave da Muapi ou configure modelos locais em Settings, Local Models. Faça isso apenas com um arquivo baixado das versões do projeto no GitHub.',
+          },
+          {
+            q: 'Quais são os requisitos de sistema?',
+            a: 'O README não dá um mínimo único. Os modelos na nuvem rodam na Muapi. Para o Z-Image local ele recomenda 16 GB de RAM e avisa que um Mac série M com 8 GB trava; nesse caso indica o SD 1.5. O Wan2GP precisa de GPU CUDA ou ROCm; o modelo de vídeo mais leve listado, Wan 2.1 1.3B em 480p, exige cerca de 8 GB de VRAM.',
+          },
+          {
+            q: 'Existe app para iPhone, iPad ou Android?',
+            a: 'A versão v2.1.0 traz instaladores só para macOS, Windows e Linux, sem pacote para iOS nem APK para Android. A versão hospedada funciona no navegador e o README diz que a interface se adapta ao celular. A PromptQuorum não a testou em celulares ou tablets.',
+          },
+          {
+            q: 'O Open Generative AI é seguro e a Muapi é confiável?',
+            a: 'A PromptQuorum não auditou o app nem testou a Muapi, portanto não dá um veredito de segurança. O código é público sob licença MIT, os instaladores não são notarizados nem assinados, e a página “About” da Muapi cita a Vadoo Internet Services Private Limited, em Bangalore, como operadora. A política de reembolso (atualizada em 4 de abril de 2026) não devolve créditos usados. Baixe apenas das versões do projeto no GitHub.',
+          },
+          {
+            q: 'O Open Generative AI tem suporte a MCP?',
+            a: 'Sim, de duas formas. O código do estúdio tem uma aba MCP & CLI que aponta para muapi-mcp-server e muapi-cli, que chamam a API paga na nuvem com a sua chave. Além disso, o app de desktop pode usar uma máquina com Wan2GP na sua rede pelo servidor MCP do Wan2GP.',
+          },
         ],
       },
       verdict: {
@@ -1588,7 +1771,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Veredito',
         content: [
           '**O Open Generative AI vale uma olhada se você quer um estúdio de código aberto para muitos modelos hospedados de imagem e vídeo e não se importa de pagar à Muapi por geração.**',
-          'Ele oferece um instalador comum para três sistemas de desktop, licença MIT, muitos estúdios, um editor de fluxos de trabalho por nós e mecanismos locais opcionais. O desenvolvimento está ativo, com um commit de código em 16 de novembro de 2026 e a versão 2.0.0 publicada em 23 de maio de 2026.',
+          'Ele oferece instalador comum para três sistemas de desktop, licença MIT, muitos estúdios, um editor de fluxos baseado em nós e mecanismos locais opcionais. O desenvolvimento está ativo: a versão 2.1.0 saiu em 1º de dezembro de 2026 e uma mudança de código foi incorporada em 10 de dezembro de 2026.',
           'As contrapartidas são reais. A maioria dos modelos depende de uma API paga de terceiros, então o app não é local em primeiro lugar. Os instaladores não são assinados, o quadro das regras de conteúdo não é claro e o vídeo local exige a sua própria instalação do Wan2GP. A PromptQuorum não testou o app. Comece com uma recarga pequena ou um modelo local pequeno e leia o README e os termos da Muapi antes de gerar qualquer coisa que pretenda publicar.',
         ],
       },
@@ -1596,14 +1779,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: 'Fontes',
         items: [
-          '[Repositório do Open Generative AI no GitHub](https://github.com/Anil-matcha/Open-Generative-AI) — descrição, licença MIT, último commit e arquivos do projeto, consultados em 18 de novembro de 2026.',
-          '[README do Open Generative AI](https://github.com/Anil-matcha/Open-Generative-AI#readme) — downloads, mecanismos locais, estúdios, fluxo da API, início rápido e caminho com Docker, consultados em 18 de novembro de 2026.',
-          '[Versão v2.0.0](https://github.com/Anil-matcha/Open-Generative-AI/releases/tag/v2.0.0) — versão, data e arquivos do instalador, consultados em 18 de novembro de 2026.',
-          '[Open Generative AI na Muapi](https://muapi.ai/open-generative-ai) — página oficial do produto e estúdio hospedado, consultados em 18 de novembro de 2026.',
-          '[Muapi, Sobre](https://muapi.ai/about) — nome da operadora e localização em Bangalore, consultados em 18 de novembro de 2026.',
-          '[Política de privacidade da Muapi](https://muapi.ai/privacy) — dados coletados, terceiros e retenção, consultados em 18 de novembro de 2026.',
-          '[Termos de serviço da Muapi](https://muapi.ai/terms) — regras de conteúdo, lei aplicável e cobrança, consultados em 18 de novembro de 2026.',
-          '[Preços da Muapi](https://muapi.ai/pricing) — modelo de preços por geração, consultados em 18 de novembro de 2026.',
+          '[Repositório do Open Generative AI no GitHub](https://github.com/Anil-matcha/Open-Generative-AI) — descrição, licença MIT, commits e arquivos do projeto.',
+          '[README do Open Generative AI](https://github.com/Anil-matcha/Open-Generative-AI#readme) — downloads, mecanismos locais, estúdios, fluxo da API, início rápido e Docker.',
+          '[Versão v2.1.0](https://github.com/Anil-matcha/Open-Generative-AI/releases/tag/v2.1.0) — número, data, notas e arquivos de instalação.',
+          '[Open Generative AI na Muapi](https://muapi.ai/open-generative-ai) — página oficial do produto e estúdio hospedado.',
+          '[Sobre a Muapi](https://muapi.ai/about) — nome da operadora e sede em Bangalore.',
+          '[Política de privacidade da Muapi](https://muapi.ai/privacy) — com o título PhotoAI: dados coletados, terceiros e retenção.',
+          '[Adendo de tratamento de dados da Muapi](https://muapi.ai/dpa) — papéis e transferências de dados.',
+          '[Suboperadores da Muapi](https://muapi.ai/subprocessors) — empresas que tratam dados para a Muapi.',
+          '[Termos de serviço da Muapi](https://muapi.ai/terms) — regras de conteúdo, idade mínima, lei aplicável e cobrança.',
+          '[Política de reembolso da Muapi](https://muapi.ai/refund-policy) — reembolso de créditos e assinaturas.',
+          '[Preços da Muapi](https://muapi.ai/pricing) — cobrança por geração.',
         ],
       },
       relatedReading: {
@@ -1622,14 +1808,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-11-18',
-    dateModified: '2026-11-18',
+    dateModified: '2026-12-12',
     next_refresh_due: '2027-05-19',
     theme: 'Image & Video Generation',
     heroImage: '/images/open-generative-ai-review-hero-zh.webp',
     title: 'Open Generative AI 评测：面向图像与视频的开源创作工作室',
     seoTitle: 'Open Generative AI 评测：图像与视频工作室',
     intro:
-      'Open Generative AI 是一款采用 MIT 许可证的创作工作室，可生成图像、视频、口型同步片段和音频。它既能作为桌面应用运行，也能作为网页应用使用，大部分生成请求会发送到 Muapi API；桌面应用还可以在本地运行少数模型。本评测依据 GitHub 仓库、README、发布页面，以及 Muapi 的网站、服务条款和隐私政策，核查日期为 2026 年 11 月 18 日。PromptQuorum 没有实际测试过这款应用。',
+      'Open Generative AI 是一款采用 MIT 许可证的工作室应用，可生成图像、视频、口型同步短片和音频。它可作为桌面应用或网页应用运行，把大多数生成请求发送到 Muapi API，桌面应用还能在本地运行少量模型。本评测依据 GitHub 仓库、README、发布页面以及 Muapi 的网站、服务条款、隐私政策和数据处理页面撰写。PromptQuorum 未实际测试过该应用。',
     metaDescription:
       'Open Generative AI 是采用 MIT 许可证的图像、视频与口型同步工作室，多数模型通过付费的 Muapi API 运行，桌面应用可在本地运行部分模型。',
     twitterDescription:
@@ -1662,7 +1848,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '云端模型需要 Muapi API 密钥；本地引擎仅在桌面应用中可用。',
           '开发者称应用不设内容过滤；Muapi 的服务条款为其服务设定了内容规则。',
         ],
-        updatedDate: '2026-11',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -1715,8 +1901,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**Open Generative AI 是一个工作室式的界面，让你在一处用多种模型生成图像和视频。**',
           'GitHub 仓库属于 Anil Matcha，其个人资料称他开发由 Muapi 驱动的开源生成式 AI 工具。README 称该应用“Powered by Muapi.ai”，并说明 muapi.ai/open-generative-ai 上的托管版本使用相同的工作室代码。根据其“关于”页面，Muapi 由 Vadoo Internet Services Private Limited 运营。没有任何一手资料说明仓库所有者与该公司之间的关系。',
-          '2026 年 5 月 23 日发布的 2.0.0 版是 GitHub 上的最新发布版本。仓库在 2026 年 11 月 16 日有代码提交，并在 2026 年 11 月 18 日修改了 README，说明开发仍在进行，因此不适用项目停更警告。',
-          '根据 README，该应用设有图像、视频、音频、AI 剪辑、口型同步、电影式镜头控制、营销变体、节点式工作流和智能体等独立工作室。开发者给出的模型数量在 README 不同章节中不一致（从 200+ 到 400+），GitHub 简介则写 800+，因此 PromptQuorum 不给出模型数量。',
+          '2026年12月1日发布的 2.1.0 版是 GitHub 上的最新版本。发布说明列出了新的工作室和模型、本地 Wan2GP 视频工作流、中文界面以及 Windows 本地推理修复。2026年12月10日又合并了一项代码改动，可见开发仍在继续，不适用项目停滞警告。',
+          'README 称该应用设有图像、视频、音频、AI 剪辑、Vibe Motion、口型同步、换身、电影风格镜头控制、营销变体、节点式工作流和智能体等工作室。开发者在 README 各处给出的模型数量不一致（从 200+ 到 600+），GitHub 简介写的是 800+，因此 PromptQuorum 不给出具体数量。',
           '以上描述均为开发者的说法。PromptQuorum 没有运行过这款应用。',
         ],
       },
@@ -1725,18 +1911,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '获取方式',
         content: [
           '**你可以用 GitHub 发布页面上的普通安装包安装 Open Generative AI，或直接打开托管网页版。**',
-          '2.0.0 版提供 Apple Silicon 的 .dmg、Intel 的 .dmg、Windows 的 .exe 安装程序、AppImage 和 .deb。在 macOS 上，README 建议用终端命令移除隔离标记，或在系统设置中选择“仍要打开”。在 Windows 上，SmartScreen 可能会对未签名的安装程序发出警告。',
+          '2.1.0 版提供 Apple Silicon 版 .dmg、Intel 版 .dmg、Windows 安装程序（Open.Generative.AI.Setup.2.1.0.exe）、AppImage 和 .deb。在 macOS 上，README 要求用终端命令移除隔离标记，或在系统设置中选择“仍要打开”。在 Windows 上，SmartScreen 可能对未签名的安装程序发出警告。',
         ],
         columns: ['平台', '获取方式'],
         rows: [
-          { '平台': '[macOS](https://github.com/Anil-matcha/Open-Generative-AI/releases/tag/v2.0.0)', '获取方式': '.dmg（Apple Silicon 或 Intel），未公证' },
-          { '平台': '[Windows](https://github.com/Anil-matcha/Open-Generative-AI/releases/tag/v2.0.0)', '获取方式': '.exe 安装程序，未代码签名' },
-          { '平台': '[Linux](https://github.com/Anil-matcha/Open-Generative-AI/releases/tag/v2.0.0)', '获取方式': 'AppImage 或 .deb（Ubuntu x64）' },
+          { '平台': '[macOS](https://github.com/Anil-matcha/Open-Generative-AI/releases/tag/v2.1.0)', '获取方式': '.dmg（Apple Silicon 或 Intel），未公证' },
+          { '平台': '[Windows](https://github.com/Anil-matcha/Open-Generative-AI/releases/tag/v2.1.0)', '获取方式': '.exe 安装程序，未代码签名' },
+          { '平台': '[Linux](https://github.com/Anil-matcha/Open-Generative-AI/releases/tag/v2.1.0)', '获取方式': 'AppImage 或 .deb（Ubuntu x64）' },
           { '平台': '[网页](https://muapi.ai/open-generative-ai)', '获取方式': '浏览器中的托管工作室，仅云端模型' },
           { '平台': '[官方网站](https://muapi.ai/open-generative-ai)', '获取方式': 'Muapi 网站上的官方产品页面' },
           { '平台': '[源码与 Docker](https://github.com/Anil-matcha/Open-Generative-AI)', '获取方式': '终端：带子模块克隆、npm run setup，或 docker compose' },
         ],
-        note: '从源码构建需要 Node.js 和终端；多数用户应使用安装包。本地引擎仅在桌面应用中可用，托管网页版没有。',
+        note: '从源码构建需要 Node.js 和终端；大多数用户应使用安装程序。本地引擎仅限桌面版。该版本没有 iOS 或 Android 安装包。在 Ubuntu 24.04 及以上版本，README 建议使用 .deb 而不是 AppImage。',
       },
       requirements: {
         id: 'requirements',
@@ -1771,6 +1957,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Agent Studio 和 Design Agent Studio，用于对话式和画布式生成。',
           '生成历史和上传历史保存在浏览器中。',
           '桌面应用中通过设置里的 Local Models 使用本地模型。',
+          'Body Swap（Recast）、Vibe Motion 和 AI Influencer 工作室，以及收录应用模板的 Explore Apps 目录。',
+          '“MCP & CLI”标签页，指向 Muapi 的命令行工具和 MCP 服务器。',
+          '2.1.0 版新增中文界面。',
         ],
       },
       privacy: {
@@ -1779,8 +1968,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**使用云端模型时，你的提示词和参考图会发送到 Muapi 的服务，即使应用本身是自托管的。**',
           'README 称自托管的应用会把数据留在你的机器上，同时也称 API 密钥保存在浏览器的 localStorage 中，只会发送给 Muapi。其 API 部分写明，上传的文件会发送到 Muapi，并以托管 URL 的形式交给接受图像输入的模型。综合来看，本地引擎把数据留在你的电脑上，云端模型则不会。',
-          'Muapi 的隐私政策（最后更新于 2026 年 6 月 9 日）列出了账户信息、上传的照片，以及最长保存 12 个月的匿名使用日志。政策把 Replicate、fal.ai 等 AI 模型提供方、Amazon Web Services 与 CloudFront 存储，以及 Google 和 Apple 登录列为第三方。政策没有说明所在国家。',
-          'README 和仓库简介称应用没有内容过滤、不会拒绝提示词、没有护栏。Muapi 的服务条款（最后更新于 2025 年 7 月 2 日）规定，不得使用该服务生成裸露、色情或露骨的性内容、恶意软件、武器或虚假信息。PromptQuorum 无法确定某个具体请求适用哪条规则，也无法确定本地引擎是否不同。',
+          'muapi.ai/privacy 上的文件标题为 PhotoAI 的隐私政策，这是同一运营方的一款手机应用（最后更新：2026年6月9日）。文件称上传的照片处理后即删除，生成图像保存 30 天，匿名化使用日志最长保存 12 个月，Replicate、fal.ai 等供应商会收到上传内容。Muapi 的数据处理附录和子处理方页面（均于2026年11月25日更新）列出 Stripe 负责支付，Amazon Web Services 负责托管和文件存储。页面称模型供应商只收到请求中的提示词、设置和文件，不含姓名或邮箱，且未列出这些供应商的名称。这些页面均未说明数据存储在哪个国家。',
+          'README 和仓库简介称该应用没有内容过滤。Muapi 的服务条款（最后更新：2025年7月2日）要求用户年满 18 岁，并禁止利用服务制作深度伪造或虚假信息，或生成裸露、色情或露骨性内容、恶意软件、武器或误导性信息。PromptQuorum 无法确认某个请求适用哪一套规则，也无法确认本地引擎是否有所不同。',
           '你仍需对自己生成和发布的内容负责。Muapi 的条款受印度法律管辖，争议由卡纳塔克邦班加罗尔的法院处理。',
         ],
       },
@@ -1811,6 +2000,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '未核实：“无内容过滤”的说法如何与 Muapi 的内容规则相容，以及本地引擎是否有过滤。',
           '未核实：仓库所有者与 Muapi 背后公司的关系。目录卡片上的国旗代表官方网站和托管服务的运营方。',
           '未核实：某个具体模型会调用哪些模型提供方，以及适用什么条款。',
+          '不适合：需要 iOS 或 Android 应用的用户。',
         ],
       },
       vsAlternatives: {
@@ -1835,7 +2025,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'Open Generative AI 真的免费吗？',
-            a: '软件采用 MIT 许可证，免费。Muapi 的价格页面列出按次价格，并自称“Pay Per Generation”，所以云端生成要花钱；而本地的 sd.cpp 引擎按 README 所述不需要 API 密钥。',
+            a: '软件采用 MIT 许可证，免费。Muapi 的价格页面列出按次价格，并自称“Pay Per Generation”，所以云端生成要花钱；而本地的 sd.cpp 引擎按 README 所述不需要 API 密钥。README 还称托管版提供免费账户注册；PromptQuorum 未能确认任何免费额度的数量。',
           },
           {
             q: '我需要账户或 API 密钥吗？',
@@ -1849,6 +2039,30 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'Docker 版本是另一个产品吗？',
             a: '不是。README 介绍的 Docker Compose 方式，是用同一个仓库构建网页工作室，需要先克隆子模块。默认在 3001 端口提供应用。',
           },
+          {
+            q: '什么是 Open Generative AI？',
+            a: 'Open Generative AI（搜索中有时简称 Open Gen AI）是 GitHub 用户 Anil-matcha 开发的 MIT 许可工作室应用，可生成图像、视频、口型同步短片和音频。云端生成请求发往 Muapi API，桌面应用可在本地运行部分模型。',
+          },
+          {
+            q: '如何安装 Open Generative AI？',
+            a: '从 GitHub 的 v2.1.0 版本下载适合系统的 .dmg、Windows .exe、AppImage 或 .deb。在 macOS 上，按 README 在终端运行 xattr -cr "/Applications/Open Generative AI.app"，或在“隐私与安全性”中选择“仍要打开”。在 Windows 上点击“更多信息”，再选“仍要运行”。然后输入 Muapi 密钥，或在 Settings 的 Local Models 中设置本地模型。仅对从项目 GitHub 发布页下载的文件执行此操作。',
+          },
+          {
+            q: '系统要求是什么？',
+            a: 'README 没有给出统一的最低配置。云端模型在 Muapi 上运行。本地运行 Z-Image 建议 16 GB 内存，并称 8 GB 的 M 系列 Mac 会卡死，建议改用 SD 1.5。Wan2GP 需要 CUDA 或 ROCm 显卡；所列最轻的视频模型 Wan 2.1 1.3B（480p）约需 8 GB 显存。',
+          },
+          {
+            q: '有 iPhone、iPad 或 Android 应用吗？',
+            a: 'v2.1.0 版本只提供 macOS、Windows 和 Linux 安装程序，没有 iOS 安装包或 Android APK。托管版在浏览器中运行，README 称界面适配移动端。PromptQuorum 未在手机或平板上测试。',
+          },
+          {
+            q: 'Open Generative AI 安全吗？Muapi 可靠吗？',
+            a: 'PromptQuorum 没有审计过该应用，也没有测试过 Muapi，因此不作安全结论。源代码以 MIT 许可公开，安装程序未经公证和代码签名，Muapi 的“关于”页面称运营方是班加罗尔的 Vadoo Internet Services Private Limited。其退款政策（2026年4月4日更新）规定已使用的额度不予退款。请仅从项目的 GitHub 发布页下载。',
+          },
+          {
+            q: 'Open Generative AI 支持 MCP 吗？',
+            a: '支持，有两种方式。工作室代码中有“MCP & CLI”标签页，指向 muapi-mcp-server 和 muapi-cli，它们使用你的密钥调用付费云端 API。另外，桌面应用可以通过 Wan2GP 的 MCP 服务器使用局域网内的 Wan2GP 机器。',
+          },
         ],
       },
       verdict: {
@@ -1856,7 +2070,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '结论',
         content: [
           '**如果你想要一个能调用多种托管图像和视频模型的开源工作室，并且不介意向 Muapi 按次付费，Open Generative AI 值得一看。**',
-          '它为三种桌面系统提供普通安装包，采用 MIT 许可证，拥有多种工作室、节点式工作流编辑器和可选的本地引擎。开发活跃：2026 年 11 月 16 日有代码提交，2.0.0 版于 2026 年 5 月 23 日发布。',
+          '它为三种桌面系统提供常规安装程序，采用 MIT 许可证，工作室类型丰富，带节点式工作流编辑器和可选本地引擎。开发活跃：2.1.0 版于2026年12月1日发布，2026年12月10日又合并了一项代码改动。',
           '取舍是实实在在的。多数模型依赖付费的第三方 API，所以它并不是本地优先的应用。安装包没有签名，内容规则的整体情况不明确，本地视频还需要你自己搭建 Wan2GP。PromptQuorum 没有测试这款应用。建议先小额充值或先用小型本地模型，并在生成任何打算发布的内容之前，阅读 README 和 Muapi 的条款。',
         ],
       },
@@ -1864,14 +2078,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: '资料来源',
         items: [
-          '[Open Generative AI 的 GitHub 仓库](https://github.com/Anil-matcha/Open-Generative-AI) — 简介、MIT 许可证、最近提交和项目文件，核查于 2026 年 11 月 18 日。',
-          '[Open Generative AI 的 README](https://github.com/Anil-matcha/Open-Generative-AI#readme) — 下载、本地引擎、工作室、API 流程、快速开始和 Docker 方式，核查于 2026 年 11 月 18 日。',
-          '[发布版本 v2.0.0](https://github.com/Anil-matcha/Open-Generative-AI/releases/tag/v2.0.0) — 版本、日期和安装包文件，核查于 2026 年 11 月 18 日。',
-          '[Muapi 上的 Open Generative AI](https://muapi.ai/open-generative-ai) — 官方产品页面和托管工作室，核查于 2026 年 11 月 18 日。',
-          '[Muapi 关于我们](https://muapi.ai/about) — 运营方名称和班加罗尔所在地，核查于 2026 年 11 月 18 日。',
-          '[Muapi 隐私政策](https://muapi.ai/privacy) — 收集的数据、第三方和保留期限，核查于 2026 年 11 月 18 日。',
-          '[Muapi 服务条款](https://muapi.ai/terms) — 内容规则、适用法律和计费，核查于 2026 年 11 月 18 日。',
-          '[Muapi 价格](https://muapi.ai/pricing) — 按次计费的价格模式，核查于 2026 年 11 月 18 日。',
+          '[Open Generative AI 的 GitHub 仓库](https://github.com/Anil-matcha/Open-Generative-AI) — 简介、MIT 许可证、提交记录和项目文件。',
+          '[Open Generative AI 的 README](https://github.com/Anil-matcha/Open-Generative-AI#readme) — 下载、本地引擎、工作室、API 流程、快速上手和 Docker 方式。',
+          '[v2.1.0 版本](https://github.com/Anil-matcha/Open-Generative-AI/releases/tag/v2.1.0) — 版本号、日期、发布说明和安装文件。',
+          '[Muapi 上的 Open Generative AI](https://muapi.ai/open-generative-ai) — 官方产品页面和托管工作室。',
+          '[关于 Muapi](https://muapi.ai/about) — 运营方名称和班加罗尔所在地。',
+          '[Muapi 隐私政策](https://muapi.ai/privacy) — 标题为 PhotoAI 的政策：收集的数据、第三方和保存期限。',
+          '[Muapi 数据处理附录](https://muapi.ai/dpa) — 各方角色和数据传输。',
+          '[Muapi 子处理方](https://muapi.ai/subprocessors) — 为 Muapi 处理数据的公司。',
+          '[Muapi 服务条款](https://muapi.ai/terms) — 内容规则、年龄限制、适用法律和计费。',
+          '[Muapi 退款政策](https://muapi.ai/refund-policy) — 额度和订阅退款。',
+          '[Muapi 定价](https://muapi.ai/pricing) — 按次生成的计费方式。',
         ],
       },
       relatedReading: {
@@ -1890,14 +2107,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-11-18',
-    dateModified: '2026-11-18',
+    dateModified: '2026-12-12',
     next_refresh_due: '2027-05-19',
     theme: 'Image & Video Generation',
     heroImage: '/images/open-generative-ai-review-hero-ar.webp',
     title: 'مراجعة Open Generative AI: استوديو مفتوح المصدر للصور والفيديو',
     seoTitle: 'مراجعة Open Generative AI: استوديو الصور والفيديو',
     intro:
-      'Open Generative AI استوديو مرخّص بترخيص MIT لتوليد الصور والفيديو ومقاطع مزامنة الشفاه والصوت. يعمل كتطبيق لسطح المكتب أو كتطبيق ويب، ويرسل معظم طلبات التوليد إلى واجهة Muapi API، ويمكنه تشغيل بعض النماذج محليًا في تطبيق سطح المكتب. تستند هذه المراجعة إلى مستودع GitHub وملف README وصفحة الإصدارات وموقع Muapi وشروطها وسياسة الخصوصية فيها، وقد روجعت في 18 نوفمبر 2026. لم تختبر PromptQuorum التطبيق عمليًا.',
+      'Open Generative AI استوديو برخصة MIT لتوليد الصور والفيديو ومقاطع مزامنة الشفاه والصوت. يعمل تطبيقاً لسطح المكتب أو تطبيق ويب، ويرسل معظم طلبات التوليد إلى واجهة Muapi API، ويمكنه تشغيل عدد قليل من النماذج محلياً في تطبيق سطح المكتب. تستند هذه المراجعة إلى مستودع GitHub وملف README وصفحة الإصدارات وموقع Muapi وشروطها وسياسة الخصوصية وصفحات معالجة البيانات. لم تختبر PromptQuorum التطبيق عملياً.',
     metaDescription:
       'Open Generative AI استوديو للصور والفيديو ومزامنة الشفاه بترخيص MIT. تعمل معظم النماذج عبر واجهة Muapi API المدفوعة، وبعضها محليًا في تطبيق سطح المكتب.',
     twitterDescription:
@@ -1930,7 +2147,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'تحتاج النماذج السحابية إلى مفتاح Muapi API؛ والمحركات المحلية متاحة في تطبيق سطح المكتب فقط.',
           'يقول المطوّر إن التطبيق لا يطبّق أي مرشحات للمحتوى؛ وتضع شروط Muapi قواعد للمحتوى في خدمتها.',
         ],
-        updatedDate: '2026-11',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -1983,8 +2200,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**Open Generative AI واجهة بأسلوب الاستوديو لتوليد الصور والفيديو بنماذج كثيرة من مكان واحد.**',
           'مستودع GitHub يعود إلى Anil Matcha، ويذكر ملفه الشخصي أنه يطوّر أدوات ذكاء اصطناعي توليدي مفتوحة المصدر تعمل بواسطة Muapi. يصف ملف README التطبيق بأنه «Powered by Muapi.ai» ويقول إن النسخة المستضافة على muapi.ai/open-generative-ai تستخدم شيفرة الاستوديو نفسها. وبحسب صفحة «من نحن» تشغّل Muapi شركة Vadoo Internet Services Private Limited. لا يذكر أي مصدر أولي العلاقة بين صاحب المستودع وتلك الشركة.',
-          'الإصدار 2.0.0 الذي نُشر في 23 مايو 2026 هو أحدث إصدار على GitHub. تلقّى المستودع إيداعًا برمجيًا في 16 نوفمبر 2026 وتعديلًا على README في 18 نوفمبر 2026، فالتطوير مستمر ولا ينطبق تحذير المشروع المهجور.',
-          'بحسب README، يضم التطبيق استوديوهات منفصلة للصور والفيديو والصوت والقص بالذكاء الاصطناعي ومزامنة الشفاه وضوابط كاميرا بأسلوب السينما ونسخ تسويقية متنوعة وسير عمل قائم على العقد ووكلاء. تتباين أعداد النماذج التي يذكرها المطوّر بين أقسام README (من 200+ إلى 400+) ويذكر وصف GitHub أكثر من 800، ولذلك لا تذكر PromptQuorum عددًا للنماذج.',
+          'الإصدار 2.1.0 المنشور في 1 ديسمبر 2026 هو أحدث إصدار على GitHub. تذكر ملاحظاته استوديوهات ونماذج جديدة، ومسارات فيديو محلية عبر Wan2GP، وواجهة بالصينية، وإصلاحات للاستدلال المحلي على Windows. وقد دُمج تغيير في الشيفرة في 10 ديسمبر 2026، فالتطوير مستمر ولا ينطبق تحذير المشروع المتوقف.',
+          'وفق ملف README، يضم التطبيق استوديوهات للصور والفيديو والصوت والقص بالذكاء الاصطناعي وVibe Motion ومزامنة الشفاه وتبديل الجسم وعناصر تحكم بالكاميرا بأسلوب سينمائي ونسخ تسويقية ومسارات عمل قائمة على العقد ووكلاء. تختلف أعداد النماذج المعلنة بين أقسام README (من 200+ إلى 600+) ووصف GitHub يذكر 800+، لذلك لا تذكر PromptQuorum عدداً.',
           'هذه الأوصاف أقوال المطوّر. لم تشغّل PromptQuorum التطبيق.',
         ],
       },
@@ -1993,18 +2210,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'كيفية الحصول عليه',
         content: [
           '**تثبّت Open Generative AI بمثبّت عادي من صفحة إصدارات GitHub، أو تفتح النسخة المستضافة على الويب.**',
-          'يضم الإصدار 2.0.0 ملف .dmg لـ Apple Silicon وآخر لـ Intel ومثبّت .exe لنظام Windows وملف AppImage وحزمة .deb. في macOS يطلب README إزالة علامة الحجر الصحي بأمر في Terminal، أو اختيار «فتح على أي حال» من إعدادات النظام. وفي Windows قد يحذّر SmartScreen من المثبّت غير الموقّع.',
+          'يتضمن الإصدار 2.1.0 ملف .dmg لمعالجات Apple Silicon وآخر لمعالجات Intel ومثبّت Windows ‏(Open.Generative.AI.Setup.2.1.0.exe) وملف AppImage وملف .deb. على macOS يطلب منك README إزالة وسم العزل بأمر في Terminal أو استخدام «الفتح على أي حال» في إعدادات النظام. وعلى Windows قد يحذّر SmartScreen من المثبّت غير الموقّع.',
         ],
         columns: ['المنصة', 'كيفية الحصول عليه'],
         rows: [
-          { 'المنصة': '[macOS](https://github.com/Anil-matcha/Open-Generative-AI/releases/tag/v2.0.0)', 'كيفية الحصول عليه': '.dmg (Apple Silicon أو Intel)؛ غير موثّق' },
-          { 'المنصة': '[Windows](https://github.com/Anil-matcha/Open-Generative-AI/releases/tag/v2.0.0)', 'كيفية الحصول عليه': 'مثبّت .exe؛ غير موقّع برمجيًا' },
-          { 'المنصة': '[Linux](https://github.com/Anil-matcha/Open-Generative-AI/releases/tag/v2.0.0)', 'كيفية الحصول عليه': 'AppImage أو .deb (Ubuntu x64)' },
+          { 'المنصة': '[macOS](https://github.com/Anil-matcha/Open-Generative-AI/releases/tag/v2.1.0)', 'كيفية الحصول عليه': '.dmg (Apple Silicon أو Intel)؛ غير موثّق' },
+          { 'المنصة': '[Windows](https://github.com/Anil-matcha/Open-Generative-AI/releases/tag/v2.1.0)', 'كيفية الحصول عليه': 'مثبّت .exe؛ غير موقّع برمجيًا' },
+          { 'المنصة': '[Linux](https://github.com/Anil-matcha/Open-Generative-AI/releases/tag/v2.1.0)', 'كيفية الحصول عليه': 'AppImage أو .deb (Ubuntu x64)' },
           { 'المنصة': '[الويب](https://muapi.ai/open-generative-ai)', 'كيفية الحصول عليه': 'استوديو مستضاف في المتصفح؛ نماذج سحابية فقط' },
           { 'المنصة': '[الموقع الرسمي](https://muapi.ai/open-generative-ai)', 'كيفية الحصول عليه': 'صفحة المنتج الرسمية على موقع Muapi' },
           { 'المنصة': '[الشيفرة المصدرية وDocker](https://github.com/Anil-matcha/Open-Generative-AI)', 'كيفية الحصول عليه': 'سطر الأوامر: استنساخ مع الوحدات الفرعية، npm run setup، أو docker compose' },
         ],
-        note: 'البناء من الشيفرة المصدرية يتطلب Node.js وسطر الأوامر؛ ينبغي لمعظم المستخدمين استخدام المثبّت. المحركات المحلية متاحة في تطبيق سطح المكتب فقط، لا في نسخة الويب المستضافة.',
+        note: 'البناء من الشيفرة المصدرية يتطلب Node.js وطرفية؛ الأفضل لمعظم المستخدمين المثبّت. المحركات المحلية في تطبيق سطح المكتب فقط. لا يتضمن الإصدار حزمة لنظام iOS أو Android. في Ubuntu 24.04 وما بعده يوصي README بملف .deb بدلاً من AppImage.',
       },
       requirements: {
         id: 'requirements',
@@ -2039,6 +2256,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Agent Studio وDesign Agent Studio للتوليد الحواري والتوليد على لوحة رسم.',
           'سجل التوليد وسجل الرفع محفوظان في المتصفح.',
           'نماذج محلية في تطبيق سطح المكتب من الإعدادات ثم Local Models.',
+          'استوديوهات Body Swap (Recast) وVibe Motion وAI Influencer، إضافة إلى دليل Explore Apps لقوالب التطبيقات.',
+          'تبويب MCP & CLI يشير إلى أداة سطر الأوامر وخادم MCP التابعين لـ Muapi.',
+          'واجهة باللغة الصينية أضيفت في الإصدار 2.1.0.',
         ],
       },
       privacy: {
@@ -2047,8 +2267,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**مع النماذج السحابية تذهب مطالباتك وصورك المرجعية إلى خدمة Muapi، حتى لو كان التطبيق نفسه مستضافًا ذاتيًا.**',
           'يقول README إن التطبيق المستضاف ذاتيًا يُبقي بياناتك على جهازك، ويقول أيضًا إن مفاتيح API تُحفظ في localStorage بالمتصفح ولا تُرسل إلا إلى Muapi. ويذكر قسم API فيه أن الملفات المرفوعة تذهب إلى Muapi وتعود روابط مستضافة تُمرَّر إلى النماذج التي تقبل صورة مدخلة. بقراءة ذلك معًا، تُبقي المحركات المحلية البيانات على حاسوبك بينما لا تفعل النماذج السحابية ذلك.',
-          'تذكر سياسة الخصوصية في Muapi (آخر تحديث في 9 يونيو 2026) معلومات الحساب والصور المرفوعة وسجلات استخدام مجهولة الهوية تُحفظ حتى 12 شهرًا. وتسمّي أطرافًا ثالثة منها مزوّدو نماذج الذكاء الاصطناعي مثل Replicate وfal.ai، وتخزين Amazon Web Services مع CloudFront، وتسجيل الدخول عبر Google وApple. ولا تذكر بلدًا.',
-          'يقول README ووصف المستودع إن التطبيق بلا مرشحات محتوى ولا رفض للمطالبات ولا ضوابط حماية. وتنص شروط Muapi (آخر تحديث في 2 يوليو 2025) على عدم استخدام الخدمة لإنتاج العري أو المحتوى الإباحي أو الجنسي الصريح أو البرمجيات الخبيثة أو الأسلحة أو المعلومات المضللة. لم تتمكن PromptQuorum من تحديد أي القاعدتين تنطبق على طلب بعينه، ولا ما إذا كانت المحركات المحلية تختلف.',
+          'الوثيقة المنشورة على muapi.ai/privacy معنونة بأنها سياسة خصوصية PhotoAI، وهو تطبيق جوال للمشغّل نفسه (آخر تحديث 9 يونيو 2026). تذكر أن الصور المرفوعة تُحذف بعد المعالجة، وأن الصور الناتجة تُحفظ 30 يوماً وسجلات الاستخدام المجهّلة حتى 12 شهراً، وأن مزودين مثل Replicate وfal.ai يتلقون ما ترفعه. ويذكر ملحق معالجة البيانات وصفحة المعالجين الفرعيين لدى Muapi (المحدّثان في 25 نوفمبر 2026) شركة Stripe للمدفوعات وAmazon Web Services للاستضافة وتخزين الملفات. ووفقهما يتلقى مزودو النماذج موجّه الطلب وإعداداته وملفاته دون اسمك أو بريدك، ولا تُذكر أسماؤهم. ولا تحدد أي من هذه الصفحات البلد الذي تُخزَّن فيه بياناتك.',
+          'يقول README ووصف المستودع إن التطبيق بلا مرشحات محتوى. وتشترط شروط Muapi (آخر تحديث 2 يوليو 2025) أن يكون عمر المستخدم 18 عاماً أو أكثر، وتحظر استخدام الخدمة لإنشاء التزييف العميق أو التضليل، أو لإنتاج العري أو المحتوى الإباحي أو الجنسي الصريح أو البرمجيات الخبيثة أو الأسلحة أو المعلومات المضللة. لم تتمكن PromptQuorum من تحديد القاعدة المطبقة على طلب بعينه، ولا ما إذا كانت المحركات المحلية تختلف.',
           'تبقى مسؤولًا عمّا تولّده وتنشره. وتخضع شروط Muapi لقوانين الهند، وتُنظر النزاعات أمام محاكم بنغالور في ولاية كارناتاكا.',
         ],
       },
@@ -2079,6 +2299,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'غير متحقَّق منه: كيف يتّسق القول «بلا مرشحات محتوى» مع قواعد المحتوى في Muapi، وهل تطبّق المحركات المحلية أي مرشح.',
           'غير متحقَّق منه: العلاقة بين صاحب المستودع والشركة التي تقف وراء Muapi. العلم على بطاقة الدليل يعكس مشغّل الموقع الرسمي والخدمة المستضافة.',
           'غير متحقَّق منه: أي مزوّدي نماذج يُستدعَون لنموذج بعينه وبأي شروط.',
+          'غير مناسب: من يحتاج إلى تطبيق لنظام iOS أو Android.',
         ],
       },
       vsAlternatives: {
@@ -2103,7 +2324,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'هل Open Generative AI مجاني حقًا؟',
-            a: 'البرنامج مجاني بترخيص MIT. تعرض صفحة أسعار Muapi تعرفة لكل عملية توليد وتصف نفسها بـ «Pay Per Generation»، فالتوليد السحابي يكلّف مالًا، بينما لا يحتاج محرك sd.cpp المحلي إلى مفتاح API بحسب README.',
+            a: 'البرنامج مجاني بترخيص MIT. تعرض صفحة أسعار Muapi تعرفة لكل عملية توليد وتصف نفسها بـ «Pay Per Generation»، فالتوليد السحابي يكلّف مالًا، بينما لا يحتاج محرك sd.cpp المحلي إلى مفتاح API بحسب README. ويذكر README أيضاً أن النسخة المستضافة تتيح تسجيل حساب مجاني؛ ولم تتمكن PromptQuorum من تأكيد أي مقدار لرصيد مجاني.',
           },
           {
             q: 'هل أحتاج إلى حساب أو مفتاح API؟',
@@ -2117,6 +2338,30 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'هل نسخة Docker منتج مختلف؟',
             a: 'لا. يصف README مسار Docker Compose الذي يبني استوديو الويب من المستودع نفسه، مع استنساخ الوحدات الفرعية أولًا. ويقدّم التطبيق على المنفذ 3001 افتراضيًا.',
           },
+          {
+            q: 'ما هو Open Generative AI؟',
+            a: 'Open Generative AI، الذي يُختصر أحياناً في البحث إلى Open Gen AI، استوديو برخصة MIT من مستخدم GitHub المسمى Anil-matcha لتوليد الصور والفيديو ومقاطع مزامنة الشفاه والصوت. تُرسل طلبات التوليد السحابي إلى Muapi API، وتعمل بعض النماذج محلياً في تطبيق سطح المكتب.',
+          },
+          {
+            q: 'كيف أثبّت Open Generative AI؟',
+            a: 'نزّل المثبّت المناسب لنظامك من الإصدار v2.1.0 على GitHub: ‏.dmg أو ‎.exe لنظام Windows أو AppImage أو .deb. على macOS يطلب README تنفيذ xattr -cr "/Applications/Open Generative AI.app" في Terminal أو اختيار «الفتح على أي حال» ضمن «الخصوصية والأمن». على Windows اختر More info ثم Run anyway. بعدها أدخل مفتاح Muapi أو أعدّ النماذج المحلية من Settings ثم Local Models. لا تفعل ذلك إلا لملف نزّلته من إصدارات المشروع على GitHub.',
+          },
+          {
+            q: 'ما متطلبات النظام؟',
+            a: 'لا يحدد README حداً أدنى واحداً. النماذج السحابية تعمل لدى Muapi. لتشغيل Z-Image محلياً يوصي بذاكرة 16 GB ويقول إن جهاز Mac من فئة M بذاكرة 8 GB يتجمد، وينصح فيه بـ SD 1.5. يحتاج Wan2GP إلى GPU تدعم CUDA أو ROCm؛ وأخف نموذج فيديو مذكور، Wan 2.1 1.3B بدقة 480p، يحتاج نحو 8 GB من VRAM.',
+          },
+          {
+            q: 'هل يوجد تطبيق لـ iPhone أو iPad أو Android؟',
+            a: 'يتضمن الإصدار v2.1.0 مثبّتات لأنظمة macOS وWindows وLinux فقط، دون حزمة iOS أو ملف APK لنظام Android. تعمل النسخة المستضافة في المتصفح ويقول README إن الواجهة تتكيف مع الهاتف. لم تختبرها PromptQuorum على الهواتف أو الأجهزة اللوحية.',
+          },
+          {
+            q: 'هل Open Generative AI آمن، وهل Muapi موثوقة؟',
+            a: 'لم تدقق PromptQuorum التطبيق ولم تختبر Muapi، لذلك لا تصدر حكماً بشأن الأمان. الشيفرة منشورة برخصة MIT، والمثبّتات غير موثّقة من Apple ولا موقّعة رقمياً، وتذكر صفحة About لدى Muapi أن المشغّل هو Vadoo Internet Services Private Limited في بنغالور. وتنص سياسة الاسترداد (المحدّثة في 4 أبريل 2026) على عدم رد الرصيد المستهلك. نزّل فقط من إصدارات المشروع على GitHub.',
+          },
+          {
+            q: 'هل يدعم Open Generative AI بروتوكول MCP؟',
+            a: 'نعم، بطريقتين. تتضمن شيفرة الاستوديو تبويب MCP & CLI يشير إلى muapi-mcp-server وmuapi-cli، وكلاهما يستدعي الواجهة السحابية المدفوعة بمفتاحك. وبشكل منفصل، يمكن لتطبيق سطح المكتب استخدام جهاز Wan2GP على شبكتك عبر خادم MCP الخاص بـ Wan2GP.',
+          },
         ],
       },
       verdict: {
@@ -2124,7 +2369,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'الخلاصة',
         content: [
           '**يستحق Open Generative AI نظرة إن كنت تريد استوديو مفتوح المصدر لنماذج صور وفيديو مستضافة كثيرة ولا تمانع الدفع لـ Muapi عن كل عملية توليد.**',
-          'يقدّم مثبّتًا عاديًا لثلاثة أنظمة لسطح المكتب، وترخيص MIT، واستوديوهات واسعة، ومحرر سير عمل قائمًا على العقد، ومحركات محلية اختيارية. التطوير نشط، مع إيداع برمجي في 16 نوفمبر 2026 والإصدار 2.0.0 المنشور في 23 مايو 2026.',
+          'يوفر مثبّتاً عادياً لثلاثة أنظمة لسطح المكتب ورخصة MIT واستوديوهات متنوعة ومحرر مسارات عمل قائماً على العقد ومحركات محلية اختيارية. التطوير نشط: صدر الإصدار 2.1.0 في 1 ديسمبر 2026 ودُمج تغيير في الشيفرة في 10 ديسمبر 2026.',
           'المقايضات حقيقية. تعتمد معظم النماذج على واجهة برمجية مدفوعة من طرف ثالث، فالتطبيق ليس محليًا أولًا. المثبّتات غير موقّعة، وصورة قواعد المحتوى غير واضحة، والفيديو المحلي يتطلب تجهيز Wan2GP بنفسك. لم تختبر PromptQuorum التطبيق. ابدأ بشحن رصيد صغير أو بنموذج محلي صغير، واقرأ README وشروط Muapi قبل توليد أي شيء تنوي نشره.',
         ],
       },
@@ -2132,14 +2377,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: 'المصادر',
         items: [
-          '[مستودع Open Generative AI على GitHub](https://github.com/Anil-matcha/Open-Generative-AI) — الوصف وترخيص MIT وآخر إيداع وملفات المشروع، روجع في 18 نوفمبر 2026.',
-          '[ملف README لـ Open Generative AI](https://github.com/Anil-matcha/Open-Generative-AI#readme) — التنزيلات والمحركات المحلية والاستوديوهات ومسار API والبدء السريع ومسار Docker، روجع في 18 نوفمبر 2026.',
-          '[الإصدار v2.0.0](https://github.com/Anil-matcha/Open-Generative-AI/releases/tag/v2.0.0) — الإصدار والتاريخ وملفات المثبّت، روجع في 18 نوفمبر 2026.',
-          '[Open Generative AI على Muapi](https://muapi.ai/open-generative-ai) — صفحة المنتج الرسمية والاستوديو المستضاف، روجعت في 18 نوفمبر 2026.',
-          '[Muapi من نحن](https://muapi.ai/about) — اسم المشغّل وموقعه في بنغالور، روجعت في 18 نوفمبر 2026.',
-          '[سياسة الخصوصية في Muapi](https://muapi.ai/privacy) — البيانات المجمَّعة والأطراف الثالثة ومدة الحفظ، روجعت في 18 نوفمبر 2026.',
-          '[شروط خدمة Muapi](https://muapi.ai/terms) — قواعد المحتوى والقانون الحاكم والفوترة، روجعت في 18 نوفمبر 2026.',
-          '[أسعار Muapi](https://muapi.ai/pricing) — نموذج التسعير لكل عملية توليد، روجعت في 18 نوفمبر 2026.',
+          '[مستودع Open Generative AI على GitHub](https://github.com/Anil-matcha/Open-Generative-AI) — الوصف ورخصة MIT وسجل التغييرات وملفات المشروع.',
+          '[ملف README لـ Open Generative AI](https://github.com/Anil-matcha/Open-Generative-AI#readme) — التنزيلات والمحركات المحلية والاستوديوهات ومسار API والبدء السريع وDocker.',
+          '[الإصدار v2.1.0](https://github.com/Anil-matcha/Open-Generative-AI/releases/tag/v2.1.0) — رقم الإصدار وتاريخه وملاحظاته وملفات التثبيت.',
+          '[Open Generative AI على Muapi](https://muapi.ai/open-generative-ai) — صفحة المنتج الرسمية والاستوديو المستضاف.',
+          '[حول Muapi](https://muapi.ai/about) — اسم المشغّل ومقره في بنغالور.',
+          '[سياسة خصوصية Muapi](https://muapi.ai/privacy) — وثيقة معنونة PhotoAI: البيانات المجمعة والأطراف الثالثة ومدة الاحتفاظ.',
+          '[ملحق معالجة البيانات لدى Muapi](https://muapi.ai/dpa) — أدوار الأطراف ونقل البيانات.',
+          '[المعالجون الفرعيون لدى Muapi](https://muapi.ai/subprocessors) — الشركات التي تعالج البيانات لصالح Muapi.',
+          '[شروط خدمة Muapi](https://muapi.ai/terms) — قواعد المحتوى والحد الأدنى للعمر والقانون المطبق والفوترة.',
+          '[سياسة الاسترداد لدى Muapi](https://muapi.ai/refund-policy) — استرداد الرصيد والاشتراكات.',
+          '[أسعار Muapi](https://muapi.ai/pricing) — الدفع لكل عملية توليد.',
         ],
       },
       relatedReading: {
@@ -2158,14 +2406,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-11-18',
-    dateModified: '2026-11-18',
+    dateModified: '2026-12-12',
     next_refresh_due: '2027-05-19',
     theme: 'Image & Video Generation',
     heroImage: '/images/open-generative-ai-review-hero-ko.webp',
     title: 'Open Generative AI 리뷰: 이미지·영상용 오픈소스 스튜디오',
     seoTitle: 'Open Generative AI 리뷰: 이미지·영상 스튜디오',
     intro:
-      'Open Generative AI는 이미지, 영상, 립싱크 클립, 오디오를 생성하는 MIT 라이선스 스튜디오입니다. 데스크톱 앱이나 웹 앱으로 실행되며, 생성 요청 대부분을 Muapi API로 보내고, 데스크톱 앱에서는 일부 모델을 로컬로 실행할 수 있습니다. 이 리뷰는 GitHub 저장소, README, 릴리스 페이지, 그리고 Muapi의 웹사이트·이용약관·개인정보 처리방침을 바탕으로 2026년 11월 18일에 확인했습니다. PromptQuorum은 이 앱을 직접 테스트하지 않았습니다.',
+      'Open Generative AI는 이미지, 영상, 립싱크 클립, 오디오를 생성하는 MIT 라이선스 스튜디오입니다. 데스크톱 앱이나 웹 앱으로 실행되며 대부분의 생성 요청을 Muapi API로 보내고, 데스크톱 앱에서는 일부 모델을 로컬에서 실행할 수 있습니다. 이 리뷰는 GitHub 저장소, README, 릴리스 페이지와 Muapi의 사이트, 이용약관, 개인정보처리방침, 데이터 처리 관련 페이지를 바탕으로 작성했습니다. PromptQuorum은 앱을 직접 시험하지 않았습니다.',
     metaDescription:
       'Open Generative AI는 MIT 라이선스의 이미지·영상·립싱크 스튜디오입니다. 대부분의 모델은 유료 Muapi API를 쓰고, 데스크톱 앱에서는 로컬 실행도 가능합니다.',
     twitterDescription:
@@ -2198,7 +2446,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '클라우드 모델에는 Muapi API 키가 필요하며, 로컬 엔진은 데스크톱 앱에서만 쓸 수 있습니다.',
           '개발자는 콘텐츠 필터를 적용하지 않는다고 밝히며, Muapi의 이용약관은 자사 서비스의 콘텐츠 규칙을 정합니다.',
         ],
-        updatedDate: '2026-11',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -2251,8 +2499,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**Open Generative AI는 여러 모델로 이미지와 영상을 한곳에서 생성하는 스튜디오형 인터페이스입니다.**',
           'GitHub 저장소는 Anil Matcha 소유이며, 그의 프로필에는 Muapi를 기반으로 한 오픈소스 생성형 AI 도구를 만든다고 적혀 있습니다. README는 이 앱을 "Powered by Muapi.ai"라고 소개하며, muapi.ai/open-generative-ai의 호스팅 버전이 같은 스튜디오 코드를 쓴다고 설명합니다. Muapi는 소개 페이지에 따르면 Vadoo Internet Services Private Limited가 운영합니다. 저장소 소유자와 이 회사의 관계를 밝히는 1차 자료는 없습니다.',
-          '2026년 5월 23일에 공개된 버전 2.0.0이 GitHub의 최신 릴리스입니다. 저장소에는 2026년 11월 16일에 코드 커밋이, 2026년 11월 18일에 README 수정이 있었으므로 개발은 계속되고 있으며 방치 프로젝트 경고는 해당하지 않습니다.',
-          'README에 따르면 이 앱에는 이미지, 영상, 오디오, AI 클리핑, 립싱크, 시네마 스타일 카메라 조절, 마케팅 변형, 노드 기반 워크플로, 에이전트용 스튜디오가 따로 있습니다. 개발자가 밝히는 모델 수는 README 절마다 다르고(200+에서 400+까지) GitHub 설명은 800+라고 적고 있어, PromptQuorum은 모델 수를 제시하지 않습니다.',
+          '2026년 12월 1일에 공개된 버전 2.1.0이 GitHub의 최신 릴리스입니다. 릴리스 노트에는 새 스튜디오와 모델, 로컬 Wan2GP 영상 워크플로, 중국어 인터페이스, Windows 로컬 추론 수정이 나와 있습니다. 2026년 12월 10일에는 코드 변경이 병합되었으므로 개발은 계속되고 있으며 방치 프로젝트 경고는 해당하지 않습니다.',
+          'README에 따르면 이 앱에는 이미지, 영상, 오디오, AI 클리핑, Vibe Motion, 립싱크, 바디 스왑, 시네마 스타일 카메라 조절, 마케팅 변형, 노드 기반 워크플로, 에이전트용 스튜디오가 있습니다. 개발자가 밝히는 모델 수는 README 절마다 다르고(200+에서 600+까지) GitHub 설명은 800+라고 적고 있어, PromptQuorum은 모델 수를 제시하지 않습니다.',
           '이 설명은 개발자의 주장입니다. PromptQuorum은 앱을 실행하지 않았습니다.',
         ],
       },
@@ -2261,18 +2509,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '설치 방법',
         content: [
           '**Open Generative AI는 GitHub 릴리스 페이지의 일반 설치 파일로 설치하거나, 호스팅 웹 버전을 열어 사용합니다.**',
-          '버전 2.0.0에는 Apple Silicon용 .dmg, Intel용 .dmg, Windows용 .exe 설치 파일, AppImage, .deb가 있습니다. macOS에서는 README가 Terminal 명령으로 격리 속성을 제거하거나 시스템 설정에서 "그래도 열기"를 선택하라고 안내합니다. Windows에서는 서명되지 않은 설치 파일에 대해 SmartScreen이 경고할 수 있습니다.',
+          '버전 2.1.0에는 Apple Silicon용 .dmg, Intel용 .dmg, Windows 설치 파일(Open.Generative.AI.Setup.2.1.0.exe), AppImage, .deb가 있습니다. macOS에서는 README가 Terminal 명령으로 격리 속성을 제거하거나 시스템 설정에서 "그래도 열기"를 선택하라고 안내합니다. Windows에서는 서명되지 않은 설치 파일에 SmartScreen 경고가 나타날 수 있습니다.',
         ],
         columns: ['플랫폼', '설치 방법'],
         rows: [
-          { '플랫폼': '[macOS](https://github.com/Anil-matcha/Open-Generative-AI/releases/tag/v2.0.0)', '설치 방법': '.dmg(Apple Silicon 또는 Intel), 공증 안 됨' },
-          { '플랫폼': '[Windows](https://github.com/Anil-matcha/Open-Generative-AI/releases/tag/v2.0.0)', '설치 방법': '.exe 설치 파일, 코드 서명 없음' },
-          { '플랫폼': '[Linux](https://github.com/Anil-matcha/Open-Generative-AI/releases/tag/v2.0.0)', '설치 방법': 'AppImage 또는 .deb(Ubuntu x64)' },
+          { '플랫폼': '[macOS](https://github.com/Anil-matcha/Open-Generative-AI/releases/tag/v2.1.0)', '설치 방법': '.dmg(Apple Silicon 또는 Intel), 공증 안 됨' },
+          { '플랫폼': '[Windows](https://github.com/Anil-matcha/Open-Generative-AI/releases/tag/v2.1.0)', '설치 방법': '.exe 설치 파일, 코드 서명 없음' },
+          { '플랫폼': '[Linux](https://github.com/Anil-matcha/Open-Generative-AI/releases/tag/v2.1.0)', '설치 방법': 'AppImage 또는 .deb(Ubuntu x64)' },
           { '플랫폼': '[웹](https://muapi.ai/open-generative-ai)', '설치 방법': '브라우저의 호스팅 스튜디오, 클라우드 모델만' },
           { '플랫폼': '[웹사이트](https://muapi.ai/open-generative-ai)', '설치 방법': 'Muapi 사이트의 공식 제품 페이지' },
           { '플랫폼': '[소스와 Docker](https://github.com/Anil-matcha/Open-Generative-AI)', '설치 방법': '터미널: 서브모듈과 함께 clone, npm run setup 또는 docker compose' },
         ],
-        note: '소스에서 빌드하려면 Node.js와 터미널이 필요하므로 대부분의 사용자는 설치 파일을 쓰는 편이 좋습니다. 로컬 엔진은 데스크톱 앱에만 있으며 호스팅 웹 버전에서는 쓸 수 없습니다.',
+        note: '소스에서 빌드하려면 Node.js와 터미널이 필요하므로 대부분의 사용자는 설치 파일을 쓰는 편이 좋습니다. 로컬 엔진은 데스크톱 앱에만 있습니다. 이 릴리스에는 iOS나 Android 패키지가 없습니다. Ubuntu 24.04 이상에서는 README가 AppImage보다 .deb를 권장합니다.',
       },
       requirements: {
         id: 'requirements',
@@ -2307,6 +2555,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '대화형과 캔버스형 생성을 위한 Agent Studio와 Design Agent Studio.',
           '생성 기록과 업로드 기록은 브라우저에 저장됩니다.',
           '데스크톱 앱의 설정에서 Local Models로 로컬 모델을 사용합니다.',
+          'Body Swap(Recast), Vibe Motion, AI Influencer 스튜디오와 앱 템플릿 목록인 Explore Apps.',
+          'Muapi의 명령줄 도구와 MCP 서버를 안내하는 MCP & CLI 탭.',
+          '버전 2.1.0에서 추가된 중국어 인터페이스.',
         ],
       },
       privacy: {
@@ -2315,8 +2566,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**클라우드 모델을 쓰면 앱 자체는 셀프 호스팅이어도 프롬프트와 참조 이미지가 Muapi 서비스로 전송됩니다.**',
           'README는 셀프 호스팅 앱이 데이터를 내 컴퓨터에 둔다고 하면서, API 키는 브라우저 localStorage에 저장되어 Muapi에만 전송된다고도 말합니다. API 절에는 업로드한 파일이 Muapi로 전송되고 호스팅 URL로 돌아와 이미지를 입력받는 모델에 전달된다고 적혀 있습니다. 둘을 함께 읽으면 로컬 엔진은 데이터를 컴퓨터에 두고 클라우드 모델은 그렇지 않습니다.',
-          'Muapi의 개인정보 처리방침(최종 업데이트 2026년 6월 9일)에는 계정 정보, 업로드한 사진, 최대 12개월 보관되는 익명화된 사용 로그가 나옵니다. 제3자로는 Replicate, fal.ai 같은 AI 모델 제공업체, CloudFront가 있는 Amazon Web Services 저장소, Google과 Apple 로그인이 언급됩니다. 국가는 명시되어 있지 않습니다.',
-          'README와 저장소 설명은 이 앱에 콘텐츠 필터, 프롬프트 거부, 가드레일이 없다고 말합니다. Muapi의 이용약관(최종 업데이트 2025년 7월 2일)은 서비스를 누드, 음란물이나 성적으로 노골적인 콘텐츠, 악성코드, 무기, 허위 정보 생성에 사용해서는 안 된다고 정합니다. PromptQuorum은 특정 요청에 어느 규칙이 적용되는지, 로컬 엔진은 다른지 확인하지 못했습니다.',
+          'muapi.ai/privacy의 문서는 같은 운영사의 모바일 앱인 PhotoAI의 개인정보처리방침이라는 제목입니다(최종 업데이트 2026년 6월 9일). 업로드한 사진은 처리 후 삭제하고, 결과 이미지는 30일, 익명화한 사용 로그는 최장 12개월 보관하며, Replicate와 fal.ai 같은 제공업체가 업로드를 받는다고 적혀 있습니다. Muapi의 데이터 처리 부속서와 하위 처리자 페이지(모두 2026년 11월 25일 업데이트)는 결제에 Stripe, 호스팅과 파일 저장에 Amazon Web Services를 명시합니다. 모델 제공업체는 요청의 프롬프트, 설정, 파일을 이름이나 이메일 없이 받는다고 하며 업체명은 밝히지 않습니다. 이 페이지들 어디에도 데이터가 저장되는 국가는 나와 있지 않습니다.',
+          'README와 저장소 설명은 콘텐츠 필터가 없다고 말합니다. Muapi 이용약관(최종 업데이트 2025년 7월 2일)은 18세 이상을 요구하며, 딥페이크나 허위 정보 제작, 노출, 음란물 또는 노골적인 성적 콘텐츠, 악성코드, 무기, 잘못된 정보 생성에 서비스를 쓰지 못하도록 금지합니다. PromptQuorum은 개별 요청에 어떤 규칙이 적용되는지, 로컬 엔진은 다른지 확인하지 못했습니다.',
           '생성하고 게시하는 내용에 대한 책임은 사용자에게 있습니다. Muapi의 약관은 인도 법률을 준거법으로 하며 분쟁은 카르나타카주 방갈로르의 법원에서 다룹니다.',
         ],
       },
@@ -2347,6 +2598,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '확인 못 함: "콘텐츠 필터 없음"이라는 설명이 Muapi의 콘텐츠 규칙과 어떻게 맞물리는지, 로컬 엔진에 필터가 있는지.',
           '확인 못 함: 저장소 소유자와 Muapi를 운영하는 회사의 관계. 디렉터리 타일의 국기는 공식 웹사이트와 호스팅 서비스의 운영 주체를 나타냅니다.',
           '확인 못 함: 특정 모델에서 어떤 모델 제공업체에 연결되고 어떤 조건이 적용되는지.',
+          '적합하지 않은 경우: iOS나 Android 앱이 필요한 사용자.',
         ],
       },
       vsAlternatives: {
@@ -2371,7 +2623,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'Open Generative AI는 정말 무료입니까?',
-            a: '소프트웨어는 MIT 라이선스로 무료입니다. Muapi의 가격 페이지는 생성당 요금을 나열하고 스스로를 "Pay Per Generation"이라고 부르므로 클라우드 생성에는 비용이 듭니다. 반면 로컬 sd.cpp 엔진은 README에 따르면 API 키가 필요 없습니다.',
+            a: '소프트웨어는 MIT 라이선스로 무료입니다. Muapi의 가격 페이지는 생성당 요금을 나열하고 스스로를 "Pay Per Generation"이라고 부르므로 클라우드 생성에는 비용이 듭니다. 반면 로컬 sd.cpp 엔진은 README에 따르면 API 키가 필요 없습니다. README는 호스팅 버전에서 무료 계정 가입이 가능하다고도 설명하지만, PromptQuorum은 무료 크레딧 금액을 확인하지 못했습니다.',
           },
           {
             q: '계정이나 API 키가 필요합니까?',
@@ -2385,6 +2637,30 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'Docker 버전은 다른 제품입니까?',
             a: '아닙니다. README에 나온 Docker Compose 경로는 같은 저장소에서 웹 스튜디오를 빌드하는 것이며, 먼저 서브모듈을 clone해야 합니다. 기본적으로 3001번 포트에서 앱을 제공합니다.',
           },
+          {
+            q: 'Open Generative AI란 무엇인가요?',
+            a: '검색에서 Open Gen AI로 줄여 쓰기도 하는 Open Generative AI는 GitHub 사용자 Anil-matcha가 만든 MIT 라이선스 스튜디오 앱으로, 이미지, 영상, 립싱크 클립, 오디오를 생성합니다. 클라우드 생성 요청은 Muapi API로 가며, 데스크톱 앱에서는 일부 모델을 로컬에서 실행할 수 있습니다.',
+          },
+          {
+            q: 'Open Generative AI는 어떻게 설치하나요?',
+            a: 'GitHub의 v2.1.0 릴리스에서 시스템에 맞는 .dmg, Windows .exe, AppImage 또는 .deb를 내려받습니다. macOS에서는 README 안내대로 Terminal에서 xattr -cr "/Applications/Open Generative AI.app"을 실행하거나 "개인정보 보호 및 보안"에서 "그래도 열기"를 선택합니다. Windows에서는 "추가 정보"를 누른 뒤 "실행"을 선택합니다. 그다음 Muapi 키를 입력하거나 Settings의 Local Models에서 로컬 모델을 설정합니다. 프로젝트의 GitHub 릴리스에서 내려받은 파일에만 이렇게 하십시오.',
+          },
+          {
+            q: '시스템 요구 사항은 무엇인가요?',
+            a: 'README에는 통일된 최소 사양이 없습니다. 클라우드 모델은 Muapi에서 실행됩니다. 로컬 Z-Image에는 RAM 16 GB를 권장하며 8 GB M 시리즈 Mac은 멈춘다고 해 SD 1.5를 권합니다. Wan2GP에는 CUDA 또는 ROCm GPU가 필요하고, 목록에서 가장 가벼운 영상 모델 Wan 2.1 1.3B(480p)는 VRAM 약 8 GB를 씁니다.',
+          },
+          {
+            q: 'iPhone, iPad, Android용 앱이 있나요?',
+            a: 'v2.1.0 릴리스에는 macOS, Windows, Linux 설치 파일만 있고 iOS 패키지나 Android APK는 없습니다. 호스팅 버전은 브라우저에서 실행되며 README는 화면이 모바일에 맞춰진다고 설명합니다. PromptQuorum은 휴대전화나 태블릿에서 시험하지 않았습니다.',
+          },
+          {
+            q: 'Open Generative AI는 안전한가요? Muapi는 믿을 만한가요?',
+            a: 'PromptQuorum은 앱을 감사하거나 Muapi를 시험하지 않았으므로 안전성 판정을 내리지 않습니다. 소스 코드는 MIT로 공개되어 있고 설치 파일은 공증이나 코드 서명이 없으며, Muapi 소개 페이지는 벵갈루루의 Vadoo Internet Services Private Limited를 운영사로 명시합니다. 환불 정책(2026년 4월 4일 업데이트)에 따르면 사용한 크레딧은 환불되지 않습니다. 프로젝트의 GitHub 릴리스에서만 내려받으십시오.',
+          },
+          {
+            q: 'Open Generative AI는 MCP를 지원하나요?',
+            a: '네, 두 가지 방식입니다. 스튜디오 코드에는 muapi-mcp-server와 muapi-cli를 안내하는 MCP & CLI 탭이 있으며, 둘 다 사용자의 키로 유료 클라우드 API를 호출합니다. 이와 별개로 데스크톱 앱은 Wan2GP의 MCP 서버를 통해 네트워크의 Wan2GP 컴퓨터를 사용할 수 있습니다.',
+          },
         ],
       },
       verdict: {
@@ -2392,7 +2668,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '총평',
         content: [
           '**호스팅된 여러 이미지·영상 모델을 쓰는 오픈소스 스튜디오를 원하고 Muapi에 생성당 비용을 내는 데 거부감이 없다면, Open Generative AI는 살펴볼 만합니다.**',
-          '세 가지 데스크톱 운영체제용 일반 설치 파일, MIT 라이선스, 폭넓은 스튜디오, 노드 기반 워크플로 편집기, 선택형 로컬 엔진을 갖췄습니다. 개발은 활발해서 2026년 11월 16일에 코드 커밋이 있었고 버전 2.0.0은 2026년 5월 23일에 공개되었습니다.',
+          '세 가지 데스크톱 운영체제용 일반 설치 파일, MIT 라이선스, 다양한 스튜디오, 노드 기반 워크플로 편집기, 선택형 로컬 엔진을 제공합니다. 개발은 활발합니다. 버전 2.1.0이 2026년 12월 1일에 공개되었고 2026년 12월 10일에는 코드 변경이 병합되었습니다.',
           '절충점은 분명합니다. 대부분의 모델이 유료 서드파티 API에 의존하므로 로컬 우선 앱은 아닙니다. 설치 파일은 서명되어 있지 않고, 콘텐츠 규칙의 전체 그림은 불분명하며, 로컬 영상에는 직접 Wan2GP를 설치해야 합니다. PromptQuorum은 이 앱을 테스트하지 않았습니다. 소액 충전이나 작은 로컬 모델로 시작하고, 게시할 계획인 결과물을 만들기 전에 README와 Muapi 약관을 모두 읽으십시오.',
         ],
       },
@@ -2400,14 +2676,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: '출처',
         items: [
-          '[Open Generative AI GitHub 저장소](https://github.com/Anil-matcha/Open-Generative-AI) — 설명, MIT 라이선스, 최근 커밋, 프로젝트 파일. 2026년 11월 18일 확인.',
-          '[Open Generative AI README](https://github.com/Anil-matcha/Open-Generative-AI#readme) — 다운로드, 로컬 엔진, 스튜디오, API 흐름, 빠른 시작, Docker 경로. 2026년 11월 18일 확인.',
-          '[릴리스 v2.0.0](https://github.com/Anil-matcha/Open-Generative-AI/releases/tag/v2.0.0) — 버전, 날짜, 설치 파일. 2026년 11월 18일 확인.',
-          '[Muapi의 Open Generative AI](https://muapi.ai/open-generative-ai) — 공식 제품 페이지와 호스팅 스튜디오. 2026년 11월 18일 확인.',
-          '[Muapi 소개](https://muapi.ai/about) — 운영 회사 이름과 방갈로르 소재지. 2026년 11월 18일 확인.',
-          '[Muapi 개인정보 처리방침](https://muapi.ai/privacy) — 수집 데이터, 제3자, 보관 기간. 2026년 11월 18일 확인.',
-          '[Muapi 이용약관](https://muapi.ai/terms) — 콘텐츠 규칙, 준거법, 과금. 2026년 11월 18일 확인.',
-          '[Muapi 가격](https://muapi.ai/pricing) — 생성당 가격 모델. 2026년 11월 18일 확인.',
+          '[Open Generative AI GitHub 저장소](https://github.com/Anil-matcha/Open-Generative-AI) — 설명, MIT 라이선스, 커밋과 프로젝트 파일.',
+          '[Open Generative AI README](https://github.com/Anil-matcha/Open-Generative-AI#readme) — 다운로드, 로컬 엔진, 스튜디오, API 흐름, 빠른 시작, Docker 방식.',
+          '[릴리스 v2.1.0](https://github.com/Anil-matcha/Open-Generative-AI/releases/tag/v2.1.0) — 버전, 날짜, 릴리스 노트, 설치 파일.',
+          '[Muapi의 Open Generative AI](https://muapi.ai/open-generative-ai) — 공식 제품 페이지와 호스팅 스튜디오.',
+          '[Muapi 소개](https://muapi.ai/about) — 운영사 이름과 벵갈루루 소재지.',
+          '[Muapi 개인정보처리방침](https://muapi.ai/privacy) — PhotoAI라는 제목의 방침: 수집 데이터, 제3자, 보관 기간.',
+          '[Muapi 데이터 처리 부속서](https://muapi.ai/dpa) — 당사자 역할과 데이터 이전.',
+          '[Muapi 하위 처리자](https://muapi.ai/subprocessors) — Muapi를 위해 데이터를 처리하는 회사.',
+          '[Muapi 이용약관](https://muapi.ai/terms) — 콘텐츠 규칙, 연령 제한, 준거법, 결제.',
+          '[Muapi 환불 정책](https://muapi.ai/refund-policy) — 크레딧과 구독 환불.',
+          '[Muapi 요금](https://muapi.ai/pricing) — 생성 건별 과금 방식.',
         ],
       },
       relatedReading: {
