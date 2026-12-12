@@ -1,5 +1,6 @@
 import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
+import { formatDisplayDate } from '@/lib/formatDisplayDate'
 
 export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
@@ -36,7 +37,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Built by All Hands AI, backed by a $5 million seed round announced September 5, 2024',
           'Over 86,000 GitHub stars and 11,000+ forks as of this review',
           'Reported state-of-the-art results on SWE-bench Verified, announced April 17, 2025',
-          'Latest tagged release: v1.20.0',
+          `Latest release: v1.54.0; last update ${formatDisplayDate('2026-12-12', 'en')}`,
         ],
         updatedDate: '2026-12',
       },
@@ -289,6 +290,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Entwickelt von All Hands AI, unterstützt durch eine am 5. September 2024 angekündigte Seed-Finanzierung von 5 Mio. $',
           'Über 86.000 GitHub-Stars und 11.000+ Forks zum Zeitpunkt dieser Review',
           'Meldete am 17. April 2025 State-of-the-Art-Ergebnisse auf SWE-bench Verified',
+          `Neueste Version: v1.54.0; letztes Update am ${formatDisplayDate('2026-12-12', 'de')}`,
         ],
         updatedDate: '2026-12',
       },
@@ -541,6 +543,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Développée par All Hands AI, soutenue par une levée d\'amorçage de 5 millions de dollars annoncée le 5 septembre 2024',
           'Plus de 86 000 étoiles GitHub et 11 000+ forks au moment de cette review',
           'Résultats état de l\'art annoncés sur SWE-bench Verified le 17 avril 2025',
+          `Dernière version : v1.54.0 ; dernière mise à jour le ${formatDisplayDate('2026-12-12', 'fr')}`,
         ],
         updatedDate: '2026-12',
       },
@@ -793,6 +796,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Creada por All Hands AI, respaldada por una ronda semilla de 5 millones de dólares anunciada el 5 de septiembre de 2024',
           'Más de 86,000 estrellas en GitHub y 11,000+ forks al momento de esta review',
           'Resultados de vanguardia reportados en SWE-bench Verified, anunciados el 17 de abril de 2025',
+          `Última versión: v1.54.0; última actualización: ${formatDisplayDate('2026-12-12', 'es')}`,
         ],
         updatedDate: '2026-12',
       },
@@ -1045,6 +1049,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Criada pela All Hands AI, apoiada por uma rodada seed de US$ 5 milhões anunciada em 5 de setembro de 2024',
           'Mais de 86.000 estrelas no GitHub e 11.000+ forks no momento desta review',
           'Resultados de ponta reportados no SWE-bench Verified, anunciados em 17 de abril de 2025',
+          `Versão mais recente: v1.54.0; última atualização: ${formatDisplayDate('2026-12-12', 'pt')}`,
         ],
         updatedDate: '2026-12',
       },
@@ -1297,6 +1302,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'All Hands AIが開発し、2024年9月5日発表の500万ドルのシード資金に支えられている',
           'このレビュー時点でGitHubスター86,000超、フォーク11,000超',
           '2025年4月17日発表、SWE-bench Verifiedで最先端の結果を報告',
+          `最新リリース：v1.54.0、最終更新：${formatDisplayDate('2026-12-12', 'ja')}`,
         ],
         updatedDate: '2026-12',
       },
@@ -1549,6 +1555,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '由All Hands AI开发，获得2024年9月5日公布的500万美元种子轮融资支持',
           '截至本评测时，GitHub星标超过86,000，分支（fork）超过11,000',
           '2025年4月17日公布，在SWE-bench Verified上报告了业界领先的结果',
+          `最新版本：v1.54.0；最近更新：${formatDisplayDate('2026-12-12', 'zh')}`,
         ],
         updatedDate: '2026-12',
       },
@@ -1801,6 +1808,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'طورتها All Hands AI، بدعم جولة تمويل تأسيسي بقيمة 5 ملايين دولار أُعلنت في 5 سبتمبر 2024',
           'أكثر من 86,000 نجمة على GitHub وأكثر من 11,000 نسخة متفرعة (fork) وقت إعداد هذه المراجعة',
           'نتائج رائدة أُعلن عنها على SWE-bench Verified بتاريخ 17 أبريل 2025',
+          `أحدث إصدار: v1.54.0؛ آخر تحديث: ${formatDisplayDate('2026-12-12', 'ar')}`,
         ],
         updatedDate: '2026-12',
       },
@@ -2053,6 +2061,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'All Hands AI가 개발했으며, 2024년 9월 5일 발표된 500만 달러 규모의 시드 투자를 받음',
           '이 리뷰 시점 기준 GitHub 스타 86,000개 이상, 포크 11,000개 이상',
           '2025년 4월 17일 발표된 SWE-bench Verified 최고 수준의 결과',
+          `최신 릴리스: v1.54.0, 마지막 업데이트: ${formatDisplayDate('2026-12-12', 'ko')}`,
         ],
         updatedDate: '2026-12',
       },

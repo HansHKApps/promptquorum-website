@@ -40,7 +40,7 @@ export const app: ToolRecord = {
     ko: 'AI 소프트웨어 개발 에이전트 (이전 이름: OpenDevin)',
   },
   reviewSlug: 'openhands-review', // dedicated PromptQuorum review — pinned to #1 in the article index
-  pqReview: { date: '2026-09-20', version: 'v1.20.0', versionSourceUrl: 'https://github.com/OpenHands/OpenHands/releases/tag/v1.20.0' },
+  pqReview: { date: '2026-12-12', version: 'v1.54.0', versionSourceUrl: 'https://github.com/OpenHands/OpenHands/releases/tag/v1.54.0' },
   lastVerifiedDate: null, // TODO: not derivable from source article
   lastUpstreamUpdate: '2026-12-12', // GitHub release v1.54.0, read 2026-12-12
   lastUpstreamUpdateSource: 'https://github.com/OpenHands/OpenHands',
