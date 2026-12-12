@@ -70,7 +70,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           'Free and open-source (Apache 2.0), no account or subscription required for local use',
-          'Version reviewed: v2.6.11, released 11 December 2026; the repository was last updated on 11 December 2026',
+          'Version reviewed: v2.6.11, released 11 December 2026; the latest repository push is dated 11 December 2026',
           'Platforms: macOS (Apple Silicon M1+, macOS 13.6+), Windows (x64), Linux (x86_64), iOS, and Android',
           'Model formats: GGUF, MLX, and ONNX',
           'Runs model families including Llama, Qwen, DeepSeek, Kimi, Mistral, Gemma, and MiniMax',
