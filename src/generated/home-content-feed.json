@@ -9076,7 +9076,7 @@
     "title": "Best Local LLM Frontends & Chat UIs in 2026: Open WebUI, Enchanted UI, and More",
     "excerpt": "Compare 8 local LLM frontends and chat UIs for Ollama: Open WebUI (150k+ stars, RAG), Enchanted UI, Jan AI, lightweight picks. GUI, Linux, licenses, setup.",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-10-31",
+    "dateModified": "2026-12-11",
     "url": "/local-llms/best-local-llm-frontends",
     "cluster": "local-llms"
   },
@@ -9085,7 +9085,7 @@
     "title": "Beste lokale LLM-Frontends 2026: Open WebUI, Enchanted UI und mehr",
     "excerpt": "8 Ollama-Frontends im Vergleich: Open WebUI (150.000+ Sterne, RAG), Ollama-Desktop-App, Enchanted UI (Apple-App), Jan AI (offline). Lizenzen, Setup.",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-10-31",
+    "dateModified": "2026-12-11",
     "url": "/de/local-llms/best-local-llm-frontends",
     "cluster": "local-llms"
   },
@@ -9094,7 +9094,7 @@
     "title": "Meilleures interfaces locales LLM en 2026 : Open WebUI, Enchanted UI et autres",
     "excerpt": "Comparez 8 interfaces pour Ollama : Open WebUI (150k+ étoiles, RAG), app de bureau Ollama, Enchanted UI (Apple), Jan AI (hors ligne). Licences et guide.",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-10-31",
+    "dateModified": "2026-12-11",
     "url": "/fr/local-llms/best-local-llm-frontends",
     "cluster": "local-llms"
   },
@@ -9103,7 +9103,7 @@
     "title": "2026年のローカルLLMフロントエンド比較：Open WebUI、Enchanted UIなど",
     "excerpt": "Ollama対応フロントエンド8種を比較：Open WebUI（150k+スター・RAG）、Ollamaデスクトップアプリ、Enchanted UI（Apple向け）、Jan AI（オフライン）。ライセンスも解説。",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-10-31",
+    "dateModified": "2026-12-11",
     "url": "/ja/local-llms/best-local-llm-frontends",
     "cluster": "local-llms"
   },
@@ -9112,7 +9112,7 @@
     "title": "2026年最佳本地LLM前端：Open WebUI、Enchanted UI等",
     "excerpt": "8款Ollama前端对比：Open WebUI（150k+星、RAG）、Ollama桌面应用、Enchanted UI（Apple原生）、Jan AI（离线），含许可证与设置指南。",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-10-31",
+    "dateModified": "2026-12-11",
     "url": "/zh/local-llms/best-local-llm-frontends",
     "cluster": "local-llms"
   },
@@ -9121,7 +9121,7 @@
     "title": "Los mejores frontends para LLMs locales en 2026: Open WebUI, Enchanted UI y más",
     "excerpt": "Compara 8 frontends para Ollama: Open WebUI (150k+ estrellas, RAG), app de Ollama, Enchanted UI (app nativa Apple) y Jan AI. Licencias y guía.",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-10-31",
+    "dateModified": "2026-12-11",
     "url": "/es/local-llms/best-local-llm-frontends",
     "cluster": "local-llms"
   },
@@ -9130,7 +9130,7 @@
     "title": "Melhores frontends para LLMs locais em 2026: Open WebUI, Enchanted UI e mais",
     "excerpt": "Compare 8 frontends para Ollama: Open WebUI (150 mil+ estrelas, RAG), app do Ollama, Enchanted UI (app Apple nativo), Jan AI (offline). Licenças e guia.",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-10-31",
+    "dateModified": "2026-12-11",
     "url": "/pt/local-llms/best-local-llm-frontends",
     "cluster": "local-llms"
   },
@@ -9139,7 +9139,7 @@
     "title": "أفضل واجهات نماذج LLM المحلية في 2026: Open WebUI وEnchanted UI وغيرهما",
     "excerpt": "قارن 8 واجهات لـ Ollama: Open WebUI (أكثر من 150,000 نجمة، RAG)، تطبيق Ollama المكتبي، Enchanted UI، Jan AI (دون اتصال). التراخيص ودليل الإعداد.",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-10-31",
+    "dateModified": "2026-12-11",
     "url": "/ar/local-llms/best-local-llm-frontends",
     "cluster": "local-llms"
   },
@@ -9148,7 +9148,7 @@
     "title": "2026년 최고의 로컬 LLM 프론트엔드: Open WebUI, Enchanted UI 등",
     "excerpt": "Open WebUI(RAG), Ollama 데스크톱 앱, Enchanted UI, Jan AI 등 로컬 LLM 프론트엔드 8종을 기능, 라이선스, 설정 시간으로 비교합니다.",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-10-31",
+    "dateModified": "2026-12-11",
     "url": "/ko/local-llms/best-local-llm-frontends",
     "cluster": "local-llms"
   },
@@ -13693,7 +13693,7 @@
     "title": "Open WebUI vs SillyTavern: Best Chat UI for Local LLMs",
     "excerpt": "Open WebUI (professional chat, multi-user, Docker) vs SillyTavern (character roleplay, lorebooks, group chat) for local LLMs. Both use Ollama, vLLM, llama.cpp backends. Feature matrix, 2026 comparison.",
     "publishDate": "2026-04-05",
-    "dateModified": "2026-08-30",
+    "dateModified": "2026-12-11",
     "url": "/local-llms/open-webui-vs-sillytavern",
     "cluster": "local-llms"
   },
@@ -13702,7 +13702,7 @@
     "title": "Open WebUI vs SillyTavern: Beste Chat-UI für lokale LLMs",
     "excerpt": "Open WebUI vs. SillyTavern 2026: Welches lokale LLM-Frontend? Funktionen, Bedienung und Anwendungsfälle im Vergleich für Ihr Setup.",
     "publishDate": "2026-04-05",
-    "dateModified": "2026-08-30",
+    "dateModified": "2026-12-11",
     "url": "/de/local-llms/open-webui-vs-sillytavern",
     "cluster": "local-llms"
   },
@@ -13711,7 +13711,7 @@
     "title": "Open WebUI vs SillyTavern : Meilleure Interface Chat pour LLM Locaux",
     "excerpt": "Open WebUI (chat pro, multi-utilisateur, Docker) vs SillyTavern (roleplay, lorebooks, chat de groupe) pour LLM locaux. Ollama, vLLM, llama.cpp compatibles.",
     "publishDate": "2026-04-05",
-    "dateModified": "2026-08-30",
+    "dateModified": "2026-12-11",
     "url": "/fr/local-llms/open-webui-vs-sillytavern",
     "cluster": "local-llms"
   },
@@ -13720,7 +13720,7 @@
     "title": "Open WebUI vs SillyTavern：ローカルLLM最良のチャットUI",
     "excerpt": "Open WebUI（プロ向けチャット、マルチユーザー、Docker）vs SillyTavern（ロールプレイ、Lorebooks、グループチャット）。Ollama・vLLM・llama.cpp対応。",
     "publishDate": "2026-04-05",
-    "dateModified": "2026-08-30",
+    "dateModified": "2026-12-11",
     "url": "/ja/local-llms/open-webui-vs-sillytavern",
     "cluster": "local-llms"
   },
@@ -13729,7 +13729,7 @@
     "title": "Open WebUI vs SillyTavern：本地LLM最佳聊天界面",
     "excerpt": "Open WebUI（专业聊天、多用户、Docker）vs SillyTavern（角色扮演、世界观书、群组聊天）本地LLM前端对比。兼容Ollama、vLLM、llama.cpp。",
     "publishDate": "2026-04-05",
-    "dateModified": "2026-08-30",
+    "dateModified": "2026-12-11",
     "url": "/zh/local-llms/open-webui-vs-sillytavern",
     "cluster": "local-llms"
   },
@@ -13738,7 +13738,7 @@
     "title": "Open WebUI vs SillyTavern: Mejor Interfaz de Chat para LLMs Locales",
     "excerpt": "Open WebUI (chat profesional multiusuario, Docker) vs SillyTavern (roleplay, lorebooks, chat grupal) para LLMs locales. Backends Ollama, vLLM y llama.cpp.",
     "publishDate": "2026-04-05",
-    "dateModified": "2026-08-30",
+    "dateModified": "2026-12-11",
     "url": "/es/local-llms/open-webui-vs-sillytavern",
     "cluster": "local-llms"
   },
@@ -13747,7 +13747,7 @@
     "title": "Open WebUI vs SillyTavern: Melhor Interface de Chat para LLMs Locais",
     "excerpt": "Open WebUI (chat profissional multiusuário, Docker) vs SillyTavern (roleplay, lorebooks, chat em grupo) para LLMs locais. Backends Ollama, vLLM e llama.cpp.",
     "publishDate": "2026-04-05",
-    "dateModified": "2026-08-30",
+    "dateModified": "2026-12-11",
     "url": "/pt/local-llms/open-webui-vs-sillytavern",
     "cluster": "local-llms"
   },
@@ -13756,7 +13756,7 @@
     "title": "⁨Open WebUI⁩ مقابل ⁨SillyTavern⁩: أفضل واجهة محادثة لنماذج ⁨LLM⁩ المحلية",
     "excerpt": "⁨Open WebUI⁩ يدعم تعدد المستخدمين عبر ⁨Docker⁩ ومتوافق مع ⁨OpenAI. SillyTavern⁩ متخصص في ⁨roleplay⁩ و⁨lorebooks⁩. كلاهما يعمل مع ⁨Ollama⁩ و⁨vLLM⁩ و⁨llama.cpp⁩.",
     "publishDate": "2026-04-05",
-    "dateModified": "2026-08-30",
+    "dateModified": "2026-12-11",
     "url": "/ar/local-llms/open-webui-vs-sillytavern",
     "cluster": "local-llms"
   },
@@ -13765,7 +13765,7 @@
     "title": "Open WebUI vs SillyTavern: 로컬 LLM을 위한 최고의 채팅 UI",
     "excerpt": "Open WebUI(전문 채팅, 다중 사용자, Docker) vs SillyTavern(캐릭터 롤플레이, 로어북, 그룹 채팅) — 로컬 LLM 비교. 두 도구 모두 Ollama, vLLM, llama.cpp 백엔드를 지원합니다. 기능 비교표, 2026년 기준.",
     "publishDate": "2026-04-05",
-    "dateModified": "2026-08-30",
+    "dateModified": "2026-12-11",
     "url": "/ko/local-llms/open-webui-vs-sillytavern",
     "cluster": "local-llms"
   },
@@ -19849,7 +19849,7 @@
     "title": "AnythingLLM vs PrivateGPT vs Open WebUI: Best Local RAG in 2026",
     "excerpt": "AnythingLLM vs Open WebUI vs PrivateGPT on 5,047 pages: AnythingLLM has the best citations (6% hallucination), PrivateGPT the fastest retrieval (240 ms). 2026.",
     "publishDate": "2026-05-07",
-    "dateModified": "2026-10-16",
+    "dateModified": "2026-12-11",
     "url": "/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag",
     "cluster": "power-local-llm"
   },
@@ -19858,7 +19858,7 @@
     "title": "AnythingLLM vs PrivateGPT vs Open WebUI: Die beste lokale RAG 2026",
     "excerpt": "AnythingLLM vs Open WebUI vs PrivateGPT auf 5.047 Seiten getestet: AnythingLLM zitiert am besten (6 % Halluzination), PrivateGPT ruft am schnellsten ab (240 ms). 2026.",
     "publishDate": "2026-05-07",
-    "dateModified": "2026-10-16",
+    "dateModified": "2026-12-11",
     "url": "/de/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag",
     "cluster": "power-local-llm"
   },
@@ -19867,7 +19867,7 @@
     "title": "AnythingLLM vs PrivateGPT vs Open WebUI : La meilleure RAG locale 2026",
     "excerpt": "AnythingLLM vs Open WebUI vs PrivateGPT sur 5 047 pages : AnythingLLM cite le mieux (6 % d'hallucinations), PrivateGPT récupère le plus vite (240 ms). 2026.",
     "publishDate": "2026-05-07",
-    "dateModified": "2026-10-16",
+    "dateModified": "2026-12-11",
     "url": "/fr/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag",
     "cluster": "power-local-llm"
   },
@@ -19876,7 +19876,7 @@
     "title": "AnythingLLM vs PrivateGPT vs Open WebUI：2026年のベストローカルRAG",
     "excerpt": "AnythingLLM・Open WebUI・PrivateGPTを5,047ページで比較。引用はAnythingLLM（ハルシネーション6%）、検索速度はPrivateGPT（240ms）が最良。2026年版。",
     "publishDate": "2026-05-07",
-    "dateModified": "2026-10-16",
+    "dateModified": "2026-12-11",
     "url": "/ja/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag",
     "cluster": "power-local-llm"
   },
@@ -19885,7 +19885,7 @@
     "title": "AnythingLLM vs PrivateGPT vs Open WebUI：2026年最佳本地RAG平台",
     "excerpt": "AnythingLLM、Open WebUI、PrivateGPT在5,047页语料上的实测：AnythingLLM引用最佳（幻觉率6%），PrivateGPT检索最快（240毫秒）。2026年。",
     "publishDate": "2026-05-07",
-    "dateModified": "2026-10-16",
+    "dateModified": "2026-12-11",
     "url": "/zh/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag",
     "cluster": "power-local-llm"
   },
@@ -19894,7 +19894,7 @@
     "title": "AnythingLLM vs PrivateGPT vs Open WebUI: El mejor RAG local en 2026",
     "excerpt": "AnythingLLM vs Open WebUI vs PrivateGPT en 5.047 páginas: AnythingLLM cita mejor (6 % de alucinaciones) y PrivateGPT recupera más rápido (240 ms). 2026.",
     "publishDate": "2026-05-07",
-    "dateModified": "2026-10-16",
+    "dateModified": "2026-12-11",
     "url": "/es/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag",
     "cluster": "power-local-llm"
   },
@@ -19903,7 +19903,7 @@
     "title": "AnythingLLM vs PrivateGPT vs Open WebUI: O melhor RAG local em 2026",
     "excerpt": "AnythingLLM vs Open WebUI vs PrivateGPT em 5.047 páginas: AnythingLLM cita melhor (6% de alucinações) e PrivateGPT recupera mais rápido (240 ms). 2026.",
     "publishDate": "2026-05-07",
-    "dateModified": "2026-10-16",
+    "dateModified": "2026-12-11",
     "url": "/pt/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag",
     "cluster": "power-local-llm"
   },
@@ -19912,7 +19912,7 @@
     "title": "⁨AnythingLLM⁩ مقابل ⁨PrivateGPT⁩ مقابل ⁨Open WebUI⁩: أفضل ⁨RAG⁩ محلي في ⁨2026⁩",
     "excerpt": "AnythingLLM وOpen WebUI وPrivateGPT على 5,047 صفحة: AnythingLLM الأفضل استشهادًا (هلوسة 6%) وPrivateGPT الأسرع استرجاعًا (240 مللي ثانية). 2026.",
     "publishDate": "2026-05-07",
-    "dateModified": "2026-10-16",
+    "dateModified": "2026-12-11",
     "url": "/ar/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag",
     "cluster": "power-local-llm"
   },
@@ -19921,7 +19921,7 @@
     "title": "AnythingLLM vs PrivateGPT vs Open WebUI: 2026년 최고의 로컬 RAG 플랫폼 비교",
     "excerpt": "AnythingLLM·Open WebUI·PrivateGPT를 5,047페이지로 비교. 인용은 AnythingLLM(환각률 6%), 검색 속도는 PrivateGPT(240ms)가 가장 우수합니다. 2026년.",
     "publishDate": "2026-05-07",
-    "dateModified": "2026-10-16",
+    "dateModified": "2026-12-11",
     "url": "/ko/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag",
     "cluster": "power-local-llm"
   },
@@ -36049,7 +36049,7 @@
     "title": "Piper vs Kokoro TTS (2026): Which Local Voice Engine Should You Use?",
     "excerpt": "Piper vs Kokoro TTS compared: Piper is faster and lighter (runs on a Raspberry Pi, no GPU); Kokoro (82M params) sounds more natural. License, install commands, and which to pick.",
     "publishDate": "2026-09-11",
-    "dateModified": "2026-09-11",
+    "dateModified": "2026-12-11",
     "url": "/power-local-llm/piper-vs-kokoro-tts",
     "cluster": "power-local-llm"
   },
@@ -36058,7 +36058,7 @@
     "title": "Piper vs Kokoro TTS (2026): Welche lokale Sprach-Engine sollten Sie nutzen?",
     "excerpt": "Piper vs Kokoro TTS im Vergleich: Piper ist schneller und leichter (läuft auf einem Raspberry Pi, ohne GPU); Kokoro (82M Parameter) klingt natürlicher. Lizenz, Installationsbefehle und welche Sie wählen sollten.",
     "publishDate": "2026-09-11",
-    "dateModified": "2026-09-11",
+    "dateModified": "2026-12-11",
     "url": "/de/power-local-llm/piper-vs-kokoro-tts",
     "cluster": "power-local-llm"
   },
@@ -36067,7 +36067,7 @@
     "title": "Piper vs Kokoro TTS (2026) : quel moteur vocal local choisir ?",
     "excerpt": "Piper vs Kokoro TTS comparés : Piper est plus rapide et plus léger (tourne sur Raspberry Pi, sans GPU) ; Kokoro (82M paramètres) sonne plus naturel. Licence, commandes d'installation, et lequel choisir.",
     "publishDate": "2026-09-11",
-    "dateModified": "2026-09-11",
+    "dateModified": "2026-12-11",
     "url": "/fr/power-local-llm/piper-vs-kokoro-tts",
     "cluster": "power-local-llm"
   },
@@ -36076,7 +36076,7 @@
     "title": "Piper vs Kokoro TTS(2026):どちらのローカル音声エンジンを使うべきか",
     "excerpt": "Piper vs Kokoro TTSを比較:Piperはより高速で軽量(Raspberry Piで動作、GPU不要)。Kokoro(8,200万パラメータ)はより自然に聞こえる。ライセンス、インストールコマンド、選び方。",
     "publishDate": "2026-09-11",
-    "dateModified": "2026-09-11",
+    "dateModified": "2026-12-11",
     "url": "/ja/power-local-llm/piper-vs-kokoro-tts",
     "cluster": "power-local-llm"
   },
@@ -36085,7 +36085,7 @@
     "title": "Piper vs Kokoro TTS(2026):该用哪个本地语音引擎?",
     "excerpt": "Piper 与 Kokoro TTS 对比:Piper 更快更轻量(可在树莓派上运行,无需 GPU);Kokoro(8200 万参数)听起来更自然。许可证、安装命令,以及如何选择。",
     "publishDate": "2026-09-11",
-    "dateModified": "2026-09-11",
+    "dateModified": "2026-12-11",
     "url": "/zh/power-local-llm/piper-vs-kokoro-tts",
     "cluster": "power-local-llm"
   },
@@ -36094,7 +36094,7 @@
     "title": "Piper vs Kokoro TTS (2026): ¿Qué motor de voz local deberías usar?",
     "excerpt": "Piper vs Kokoro TTS comparados: Piper es más rápido y ligero (funciona en Raspberry Pi, sin GPU); Kokoro (82M parámetros) suena más natural. Licencia, comandos de instalación y cuál elegir.",
     "publishDate": "2026-09-11",
-    "dateModified": "2026-09-11",
+    "dateModified": "2026-12-11",
     "url": "/es/power-local-llm/piper-vs-kokoro-tts",
     "cluster": "power-local-llm"
   },
@@ -36103,7 +36103,7 @@
     "title": "Piper vs Kokoro TTS (2026): Qual Mecanismo de Voz Local Usar?",
     "excerpt": "Piper vs Kokoro TTS comparados: o Piper é mais rápido e leve (roda em Raspberry Pi, sem GPU); o Kokoro (82M parâmetros) soa mais natural. Licença, comandos de instalação e qual escolher.",
     "publishDate": "2026-09-11",
-    "dateModified": "2026-09-11",
+    "dateModified": "2026-12-11",
     "url": "/pt/power-local-llm/piper-vs-kokoro-tts",
     "cluster": "power-local-llm"
   },
@@ -36112,7 +36112,7 @@
     "title": "Piper مقابل Kokoro TTS (2026): أي محرك صوت محلي يجب أن تستخدم؟",
     "excerpt": "مقارنة Piper و Kokoro TTS: Piper أسرع وأخف (يعمل على Raspberry Pi دون GPU)؛ يبدو Kokoro (82 مليون معلمة) أكثر طبيعية. الترخيص وأوامر التثبيت وأيهما تختار.",
     "publishDate": "2026-09-11",
-    "dateModified": "2026-09-11",
+    "dateModified": "2026-12-11",
     "url": "/ar/power-local-llm/piper-vs-kokoro-tts",
     "cluster": "power-local-llm"
   },
@@ -36121,7 +36121,7 @@
     "title": "Piper vs Kokoro TTS(2026): 어떤 로컬 음성 엔진을 사용해야 합니까?",
     "excerpt": "Piper와 Kokoro TTS 비교: Piper는 더 빠르고 가볍습니다(Raspberry Pi에서 GPU 없이 실행). Kokoro(8,200만 파라미터)는 더 자연스럽게 들립니다. 라이선스, 설치 명령어, 선택 방법.",
     "publishDate": "2026-09-11",
-    "dateModified": "2026-09-11",
+    "dateModified": "2026-12-11",
     "url": "/ko/power-local-llm/piper-vs-kokoro-tts",
     "cluster": "power-local-llm"
   },
@@ -36454,7 +36454,7 @@
     "title": "Best Local TTS Engine for Raspberry Pi (2026)",
     "excerpt": "Best local TTS for Raspberry Pi in 2026: Piper runs in real time on CPU-only ARM hardware by design. Compare it against Kokoro, Coqui TTS/XTTS v2, and espeak-ng on RAM, install steps, and voice quality.",
     "publishDate": "2026-09-11",
-    "dateModified": "2026-09-11",
+    "dateModified": "2026-12-11",
     "url": "/power-local-llm/best-local-tts-raspberry-pi",
     "cluster": "power-local-llm"
   },
@@ -36463,7 +36463,7 @@
     "title": "Bester lokaler TTS-Engine für Raspberry Pi (2026)",
     "excerpt": "Bester lokaler TTS für Raspberry Pi 2026: Piper läuft dank Design in Echtzeit auf reiner CPU-ARM-Hardware. Vergleich mit Kokoro, Coqui TTS/XTTS v2 und espeak-ng nach RAM, Installation und Sprachqualität.",
     "publishDate": "2026-09-11",
-    "dateModified": "2026-09-11",
+    "dateModified": "2026-12-11",
     "url": "/de/power-local-llm/best-local-tts-raspberry-pi",
     "cluster": "power-local-llm"
   },
@@ -36472,7 +36472,7 @@
     "title": "Meilleur moteur TTS local pour Raspberry Pi (2026)",
     "excerpt": "Meilleur TTS local pour Raspberry Pi en 2026 : Piper tourne en temps réel sur du matériel ARM sans GPU, par conception. Comparaison avec Kokoro, Coqui TTS/XTTS v2 et espeak-ng sur la RAM, l'installation et la qualité vocale.",
     "publishDate": "2026-09-11",
-    "dateModified": "2026-09-11",
+    "dateModified": "2026-12-11",
     "url": "/fr/power-local-llm/best-local-tts-raspberry-pi",
     "cluster": "power-local-llm"
   },
@@ -36481,7 +36481,7 @@
     "title": "Raspberry Pi向けベストなローカルTTSエンジン(2026)",
     "excerpt": "Raspberry Pi向けベストなローカルTTS(2026年): PiperはCPUのみのARMハードウェア上で設計上リアルタイムに動作します。RAM、インストール手順、音声品質の観点からKokoro、Coqui TTS/XTTS v2、espeak-ngと比較します。",
     "publishDate": "2026-09-11",
-    "dateModified": "2026-09-11",
+    "dateModified": "2026-12-11",
     "url": "/ja/power-local-llm/best-local-tts-raspberry-pi",
     "cluster": "power-local-llm"
   },
@@ -36490,7 +36490,7 @@
     "title": "Raspberry Pi最佳本地TTS引擎(2026)",
     "excerpt": "2026年Raspberry Pi最佳本地TTS:Piper按设计即可在纯CPU的ARM硬件上实时运行。从RAM占用、安装步骤和语音质量三方面,对比Kokoro、Coqui TTS/XTTS v2与espeak-ng。",
     "publishDate": "2026-09-11",
-    "dateModified": "2026-09-11",
+    "dateModified": "2026-12-11",
     "url": "/zh/power-local-llm/best-local-tts-raspberry-pi",
     "cluster": "power-local-llm"
   },
@@ -36499,7 +36499,7 @@
     "title": "Mejor motor TTS local para Raspberry Pi (2026)",
     "excerpt": "Mejor TTS local para Raspberry Pi en 2026: Piper funciona en tiempo real en hardware ARM solo con CPU por diseño. Comparado con Kokoro, Coqui TTS/XTTS v2 y espeak-ng en RAM, instalación y calidad de voz.",
     "publishDate": "2026-09-11",
-    "dateModified": "2026-09-11",
+    "dateModified": "2026-12-11",
     "url": "/es/power-local-llm/best-local-tts-raspberry-pi",
     "cluster": "power-local-llm"
   },
@@ -36508,7 +36508,7 @@
     "title": "Melhor motor de TTS local para Raspberry Pi (2026)",
     "excerpt": "Melhor TTS local para Raspberry Pi em 2026: o Piper roda em tempo real em hardware ARM apenas com CPU, por design. Compare com Kokoro, Coqui TTS/XTTS v2 e espeak-ng em RAM, instalação e qualidade de voz.",
     "publishDate": "2026-09-11",
-    "dateModified": "2026-09-11",
+    "dateModified": "2026-12-11",
     "url": "/pt/power-local-llm/best-local-tts-raspberry-pi",
     "cluster": "power-local-llm"
   },
@@ -36517,7 +36517,7 @@
     "title": "أفضل محرك TTS محلي لـ Raspberry Pi (2026)",
     "excerpt": "أفضل TTS محلي لـ Raspberry Pi في 2026: يعمل Piper في الوقت الفعلي على أجهزة ARM التي تعتمد على CPU فقط بحكم تصميمه. قارنه مع Kokoro وCoqui TTS/XTTS v2 وespeak-ng من حيث RAM وخطوات التثبيت وجودة الصوت.",
     "publishDate": "2026-09-11",
-    "dateModified": "2026-09-11",
+    "dateModified": "2026-12-11",
     "url": "/ar/power-local-llm/best-local-tts-raspberry-pi",
     "cluster": "power-local-llm"
   },
@@ -36526,7 +36526,7 @@
     "title": "Raspberry Pi를 위한 최고의 로컬 TTS 엔진(2026)",
     "excerpt": "2026년 Raspberry Pi를 위한 최고의 로컬 TTS: Piper는 설계상 CPU만 사용하는 ARM 하드웨어에서 실시간으로 동작합니다. RAM, 설치 단계, 음성 품질 측면에서 Kokoro, Coqui TTS/XTTS v2, espeak-ng와 비교합니다.",
     "publishDate": "2026-09-11",
-    "dateModified": "2026-09-11",
+    "dateModified": "2026-12-11",
     "url": "/ko/power-local-llm/best-local-tts-raspberry-pi",
     "cluster": "power-local-llm"
   },
