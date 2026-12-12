@@ -9,13 +9,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-03-05',
     publishDate: '2026-09-05',
-    dateModified: '2026-09-05',
+    dateModified: '2026-12-12',
     educationalLevel: 'Advanced',
     audience: 'Developers who want a free, open-source, self-hosted autonomous coding agent platform',
     primaryTerm: 'OpenHands',
     title: 'OpenHands Review: The Open-Source Answer to Devin',
     seoTitle: 'OpenHands Review 2026: Open-Source AI Coding Agent',
-    intro: 'OpenHands ([openhands.dev](https://www.openhands.dev)) is a free, open-source, self-hosted platform for autonomous coding agents, originally launched as "OpenDevin" in March 2024 as an open alternative to Cognition\'s proprietary Devin. Built by All Hands AI, backed by a $5 million seed round, it runs your own agent (or Claude Code, Codex, or Gemini CLI) in a sandboxed Docker environment, and reported state-of-the-art results on SWE-bench Verified in April 2025. This review covers what it does, what it costs, and who should self-host it.',
+    intro: 'OpenHands ([openhands.dev](https://www.openhands.dev)) is a free, open-source, self-hosted platform for autonomous coding agents, originally launched as "OpenDevin" in March 2024 as an open alternative to Cognition\'s proprietary Devin. Built by All Hands AI, backed by a $5 million seed round, it runs your own agent (or Claude Code, Codex, or Gemini CLI) directly on your machine by default or inside an optional Docker sandbox, and reported state-of-the-art results on SWE-bench Verified in April 2025. This review covers what it does, what it costs, and who should self-host it.',
     metaDescription: 'OpenHands is a free, open-source, self-hosted autonomous coding agent platform with 86,000+ GitHub stars. Here is what it does, what self-hosting requires, and its SWE-bench results.',
     readTime: '9 min read',
     targetKeywords: [
@@ -25,11 +25,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'OpenHands SWE-bench',
       'self-hosted AI coding agent',
     ],
-    leadAnswerBlock: '**OpenHands is a free, open-source, self-hosted platform for autonomous coding agents — originally launched as "OpenDevin" in March 2024 as an open alternative to Cognition\'s proprietary Devin.** Built by All Hands AI (backed by a $5 million seed round) and released under the MIT license, it runs agents in a sandboxed Docker environment and reported state-of-the-art results on SWE-bench Verified in April 2025.',
+    leadAnswerBlock: '**OpenHands is a free, open-source, self-hosted platform for autonomous coding agents — originally launched as "OpenDevin" in March 2024 as an open alternative to Cognition\'s proprietary Devin.** Built by All Hands AI (backed by a $5 million seed round) and released under the MIT license, it runs agents directly on your machine by default, with an optional Docker sandbox, and reported state-of-the-art results on SWE-bench Verified in April 2025.',
     quickAnswerTop: {
       en: {
         question: 'What is OpenHands and is it free?',
-        answer: 'OpenHands is a free, open-source (MIT-licensed), self-hosted platform for autonomous coding agents, run via a web GUI, terminal UI, or CLI, in a sandboxed Docker environment. It launched as "OpenDevin" in March 2024 and was later renamed. Self-hosting is fully free; All Hands AI also offers a free-tier hosted cloud version (capped at 10 daily conversations) and a paid Enterprise tier with custom pricing.',
+        answer: 'OpenHands is a free, open-source (MIT-licensed), self-hosted platform for autonomous coding agents, run via a web GUI, terminal UI, or CLI. By default agents run directly on your machine; a Docker sandbox is optional. It launched as "OpenDevin" in March 2024 and was later renamed. Self-hosting is fully free; All Hands AI also offers a free-tier hosted cloud version (capped at 10 daily conversations) and a paid Enterprise tier with custom pricing.',
         bullets: [
           'Free, open-source (MIT license), self-hosted autonomous coding agent platform',
           'Originally launched as "OpenDevin" in March 2024, later renamed OpenHands',
@@ -38,7 +38,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Reported state-of-the-art results on SWE-bench Verified, announced April 17, 2025',
           'Latest tagged release: v1.20.0',
         ],
-        updatedDate: '2026-09',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -61,7 +61,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         isTldr: true,
         snippetBlocks: [
           { type: 'one-sentence', text: 'OpenHands is a free, open-source (MIT), self-hosted platform for autonomous coding agents, originally launched as "OpenDevin" in March 2024, built by All Hands AI with a $5 million seed round, with over 86,000 GitHub stars and a reported state-of-the-art SWE-bench Verified result announced April 17, 2025.' },
-          { type: 'plain-terms', text: 'OpenHands is free software you run on your own computer (via Docker) that gives you an AI agent capable of writing code, running commands, and using a browser — similar in spirit to the proprietary "Devin" agent, but open source. It was originally called OpenDevin. You bring your own AI model API key (Claude, GPT, or others); the company behind it also offers an optional paid cloud-hosted version.' },
+          { type: 'plain-terms', text: 'OpenHands is free software you run on your own computer that gives you an AI agent capable of writing code, running commands, and using a browser — similar in spirit to the proprietary "Devin" agent, but open source. By default the agent can reach all your files; you can put it in a Docker sandbox instead. It was originally called OpenDevin. You bring your own AI model API key (Claude, GPT, or others); the company behind it also offers an optional paid cloud-hosted version.' },
         ],
         items: [
           'OpenHands ([openhands.dev](https://www.openhands.dev)) is a free, open-source, self-hosted autonomous coding agent platform',
@@ -92,9 +92,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       whatItDoes: {
         id: 'what-openhands-does',
         title: 'What Does OpenHands Actually Do?',
-        content: '**OpenHands runs an autonomous coding agent in a sandboxed Docker environment, where it can write and edit code, run shell commands, and use a browser to complete multi-step software engineering tasks.** Newer versions of OpenHands can also orchestrate other coding agents (such as Claude Code, Codex, or Gemini CLI) rather than only running its own.',
+        content: '**OpenHands runs an autonomous coding agent that can write and edit code, run shell commands, and use a browser to complete multi-step software engineering tasks.** By default the agent server runs directly on your machine with full access to your filesystem; Docker sandboxing is optional. Newer versions of OpenHands can also orchestrate other coding agents (such as Claude Code, Codex, or Gemini CLI) rather than only running its own.',
         items: [
-          'Sandboxed execution: each agent runs with its own isolated filesystem, shell, browser, and editor inside Docker, reducing (but not eliminating) the risk of running arbitrary code',
+          'Optional sandboxing: run the whole stack in a Docker container, or give each conversation its own container, which reduces (but does not eliminate) the risk of running arbitrary code',
           'Browser use: agents can browse the web as part of completing a task',
           'Model-agnostic: bring-your-own-API-key access to models like Claude and GPT; this review could not confirm an explicit, officially named local-model (e.g. Ollama) integration from a primary source, so verify current local-model support directly before assuming it',
           'Multi-agent orchestration: newer OpenHands releases can run its own agent alongside other coding agents (Claude Code, Codex, Gemini CLI)',
@@ -132,7 +132,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       downloadLinks: {
         id: 'download-links',
         title: 'Download and Install OpenHands',
-        content: '**OpenHands installs free via Docker for self-hosting; a cloud-hosted option is also available without local setup.**',
+        content: '**OpenHands installs free for self-hosting with npm or Docker; a cloud-hosted option is also available without local setup.**',
         rows: [
           { 'Source': 'GitHub repository (source code, MIT)', 'Link': '[github.com/OpenHands/OpenHands](https://github.com/OpenHands/OpenHands)' },
           { 'Source': 'Official site', 'Link': '[openhands.dev](https://www.openhands.dev)' },
@@ -140,18 +140,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Source': 'Hosted cloud version', 'Link': '[openhands.dev/pricing](https://www.openhands.dev/pricing)' },
         ],
         columns: ['Source', 'Link'],
-        note: 'Self-hosting requires Docker and, for meaningful agent capability, an API key for a capable model (Claude or GPT are commonly used) — budget for that model\'s per-token API costs separately from OpenHands itself, which is free.',
+        note: 'The npm install needs Node.js 24 or later and uv, and runs without a sandbox; use the Docker options for isolation. For meaningful agent capability you also need an API key for a capable model (Claude or GPT are commonly used) — budget for that model\'s per-token API costs separately from OpenHands itself, which is free.',
       },
       whoShouldUse: {
         id: 'who-should-use',
         title: 'Who Should Use OpenHands?',
-        content: 'OpenHands fits developers and teams who want a free, open-source, self-hosted autonomous coding agent and are comfortable with Docker-based operations.',
+        content: 'OpenHands fits developers and teams who want a free, open-source, self-hosted autonomous coding agent and are comfortable running it on their own infrastructure, ideally sandboxed with Docker.',
         subsections: [
           {
             title: 'Use OpenHands if you',
             list: [
               'Want a free, open-source (MIT), self-hosted alternative to a proprietary autonomous coding agent like Devin',
-              'Are comfortable with Docker-based deployment and sandboxed agent execution',
+              'Are comfortable self-hosting, and setting up Docker when agent execution should be sandboxed',
               'Want to bring your own model API key rather than depend on a single vendor\'s bundled model',
               'Are interested in state-of-the-art agentic coding benchmark performance and want to self-host that capability',
               'Need an on-premises or private-VPC deployment option and are willing to consider the Enterprise tier for that',
@@ -161,7 +161,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             title: 'Look elsewhere if you',
             list: [
               'Want a zero-setup, IDE-native experience — OpenHands is not an official VS Code/JetBrains extension; only a community, unofficial VS Code integration exists',
-              'Are not comfortable running Docker or managing self-hosted infrastructure',
+              'Do not want to manage self-hosted infrastructure, or cannot run Docker but need the agent isolated from your files',
               'Need predictable, low API costs — autonomous multi-step agents can make many model calls per task, and costs scale with usage',
               'Need guaranteed enterprise support without contacting All Hands AI directly — verify current Enterprise terms before committing',
             ],
@@ -174,7 +174,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: '**OpenHands is not a good fit if you want a zero-ops, IDE-native tool, or if you are uncomfortable running arbitrary agent-generated code, even sandboxed.**',
         items: [
           'Not IDE-native by default — there is no official VS Code or JetBrains extension; only an unofficial, community-built VS Code integration exists',
-          'Not zero-ops — self-hosting requires Docker and some operational familiarity; sandboxing reduces but does not eliminate the risk of running agent-generated code',
+          'Not zero-ops — self-hosting requires some operational familiarity; the default setup has no sandbox, and Docker sandboxing reduces but does not eliminate the risk of running agent-generated code',
           'Not guaranteed low-cost — as an agentic tool that can take many autonomous steps, API costs from your chosen model provider can add up per task',
           'Not immune to long-horizon task problems — per third-party technical discussion, multi-repo or very long tasks can suffer context fragmentation and agents can pursue the wrong approach before a human intervenes',
           'Not the same project as the unrelated, UC Berkeley Sky Computing Lab "OpenHands" reinforcement-learning pipeline — do not conflate the two when researching',
@@ -220,14 +220,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'faq',
         title: 'Frequently Asked Questions',
         faqs: [
-          { q: 'What is OpenHands?', a: 'OpenHands ([openhands.dev](https://www.openhands.dev)) is a free, open-source (MIT), self-hosted platform for autonomous coding agents, run via a web GUI, terminal UI, or CLI in a sandboxed Docker environment.' },
+          { q: 'What is OpenHands?', a: 'OpenHands ([openhands.dev](https://www.openhands.dev)) is a free, open-source (MIT), self-hosted platform for autonomous coding agents, run via a web GUI, terminal UI, or CLI; agents run directly on the machine by default, with an optional Docker sandbox.' },
           { q: 'Is OpenHands the same as OpenDevin?', a: 'Yes. OpenHands launched as "OpenDevin" on March 12, 2024, as an open-source alternative to Cognition\'s proprietary Devin agent, and was later renamed OpenHands.' },
           { q: 'Is OpenHands free?', a: 'Self-hosting is fully free and open source. All Hands AI also offers a free-tier hosted cloud version (capped at 10 daily conversations), a paid subscription tier, and a custom-priced Enterprise tier.' },
           { q: 'Who founded OpenHands / All Hands AI?', a: 'All Hands AI is led by CEO Robert Brennan, with Xingyao Wang and Graham Neubig (a Carnegie Mellon University professor) among its leadership. The company raised a $5 million seed round announced September 5, 2024.' },
           { q: 'How well does OpenHands perform on coding benchmarks?', a: 'OpenHands announced state-of-the-art results on SWE-bench Verified on April 17, 2025, using inference-time scaling and a critic model, and was also cited as a top performer on LiveSWEBench and Multi-SWE-Bench. This review does not repeat an exact percentage score, which should be verified on OpenHands\' own blog.' },
           { q: 'Does OpenHands have a VS Code extension?', a: 'No official one. A community-built, unofficial VS Code integration exists, built by an independent developer, not officially maintained by All Hands AI.' },
           { q: 'Is OpenHands the same as the UC Berkeley OpenHands project?', a: 'No. A separate, unrelated reinforcement-learning training pipeline tied to UC Berkeley\'s Sky Computing Lab also uses the name "OpenHands" — it is a different codebase and company.' },
-          { q: 'Is OpenHands safe to run, since it executes code autonomously?', a: 'OpenHands runs agents in a sandboxed Docker environment, which reduces but does not eliminate the risk of running agent-generated code — per third-party technical analysis, sandboxing is not a complete safety guarantee against adversarial or unexpected agent behavior.' },
+          { q: 'Is OpenHands safe to run, since it executes code autonomously?', a: 'By default, OpenHands runs agents directly on your machine with full access to your filesystem, so treat it with care. An optional Docker sandbox reduces, but does not eliminate, the risk of running agent-generated code — per third-party technical analysis, sandboxing is not a complete safety guarantee against adversarial or unexpected agent behavior.' },
           { q: 'Does OpenHands support local models?', a: 'This review could not confirm an explicit, officially named local-model (e.g. Ollama) integration from a primary source — verify current model support directly on openhands.dev before assuming local-model compatibility.' },
           { q: 'Has PromptQuorum independently tested OpenHands\' claims?', a: 'This review is based on OpenHands\' own site, GitHub repository, blog posts, and a published technical paper, rather than hands-on benchmarking by PromptQuorum.' },
         ],
@@ -262,13 +262,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-03-05',
     publishDate: '2026-09-05',
-    dateModified: '2026-09-05',
+    dateModified: '2026-12-12',
     educationalLevel: 'Advanced',
     audience: 'Entwickler, die eine kostenlose, quelloffene, selbst gehostete Plattform für autonome Coding-Agenten möchten',
     primaryTerm: 'OpenHands',
     title: 'OpenHands Review: Die Open-Source-Antwort auf Devin',
     seoTitle: 'OpenHands Review 2026: Open-Source-KI-Coding-Agent',
-    intro: 'OpenHands ([openhands.dev](https://www.openhands.dev)) ist eine kostenlose, quelloffene, selbst gehostete Plattform für autonome Coding-Agenten, ursprünglich im März 2024 als "OpenDevin" gestartet — als offene Alternative zu Cognitions proprietärem Devin. Entwickelt von All Hands AI und unterstützt durch eine Seed-Finanzierung von 5 Mio. $, führt sie Ihren eigenen Agenten (oder Claude Code, Codex oder Gemini CLI) in einer sandboxed Docker-Umgebung aus und meldete im April 2025 State-of-the-Art-Ergebnisse auf SWE-bench Verified. Diese Review beschreibt, was OpenHands tut, was es kostet und für wen sich das Self-Hosting eignet.',
+    intro: 'OpenHands ([openhands.dev](https://www.openhands.dev)) ist eine kostenlose, quelloffene, selbst gehostete Plattform für autonome Coding-Agenten, ursprünglich im März 2024 als "OpenDevin" gestartet — als offene Alternative zu Cognitions proprietärem Devin. Entwickelt von All Hands AI und unterstützt durch eine Seed-Finanzierung von 5 Mio. $, führt sie Ihren eigenen Agenten (oder Claude Code, Codex oder Gemini CLI) standardmäßig direkt auf Ihrem Rechner oder in einer optionalen Docker-Sandbox aus und meldete im April 2025 State-of-the-Art-Ergebnisse auf SWE-bench Verified. Diese Review beschreibt, was OpenHands tut, was es kostet und für wen sich das Self-Hosting eignet.',
     metaDescription: 'OpenHands ist eine kostenlose, quelloffene, selbst gehostete Plattform für autonome Coding-Agenten mit über 86.000 GitHub-Stars. Was sie tut, was Self-Hosting erfordert und ihre SWE-bench-Ergebnisse.',
     readTime: '9 Min. Lesezeit',
     targetKeywords: [
@@ -278,11 +278,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'OpenHands SWE-bench',
       'selbst gehosteter KI-Coding-Agent',
     ],
-    leadAnswerBlock: '**OpenHands ist eine kostenlose, quelloffene, selbst gehostete Plattform für autonome Coding-Agenten — ursprünglich im März 2024 als "OpenDevin" gestartet, als offene Alternative zu Cognitions proprietärem Devin.** Entwickelt von All Hands AI (unterstützt durch eine Seed-Finanzierung von 5 Mio. $) und unter der MIT-Lizenz veröffentlicht, führt sie Agenten in einer sandboxed Docker-Umgebung aus und meldete im April 2025 State-of-the-Art-Ergebnisse auf SWE-bench Verified.',
+    leadAnswerBlock: '**OpenHands ist eine kostenlose, quelloffene, selbst gehostete Plattform für autonome Coding-Agenten — ursprünglich im März 2024 als "OpenDevin" gestartet, als offene Alternative zu Cognitions proprietärem Devin.** Entwickelt von All Hands AI (unterstützt durch eine Seed-Finanzierung von 5 Mio. $) und unter der MIT-Lizenz veröffentlicht, führt sie Agenten standardmäßig direkt auf Ihrem Rechner aus (Docker-Sandbox optional) und meldete im April 2025 State-of-the-Art-Ergebnisse auf SWE-bench Verified.',
     quickAnswerTop: {
       de: {
         question: 'Was ist OpenHands und ist es kostenlos?',
-        answer: 'OpenHands ist eine kostenlose, quelloffene (MIT-lizenzierte), selbst gehostete Plattform für autonome Coding-Agenten, nutzbar über eine Web-GUI, eine Terminal-UI oder eine CLI, in einer sandboxed Docker-Umgebung. Sie startete im März 2024 als "OpenDevin" und wurde später umbenannt. Self-Hosting ist vollständig kostenlos; All Hands AI bietet zudem eine kostenlose gehostete Cloud-Version (begrenzt auf 10 Unterhaltungen pro Tag) sowie eine kostenpflichtige Enterprise-Stufe mit individuellen Preisen.',
+        answer: 'OpenHands ist eine kostenlose, quelloffene (MIT-lizenzierte), selbst gehostete Plattform für autonome Coding-Agenten, nutzbar über eine Web-GUI, eine Terminal-UI oder eine CLI. Standardmäßig laufen die Agenten direkt auf Ihrem Rechner; eine Docker-Sandbox ist optional. Sie startete im März 2024 als "OpenDevin" und wurde später umbenannt. Self-Hosting ist vollständig kostenlos; All Hands AI bietet zudem eine kostenlose gehostete Cloud-Version (begrenzt auf 10 Unterhaltungen pro Tag) sowie eine kostenpflichtige Enterprise-Stufe mit individuellen Preisen.',
         bullets: [
           'Kostenlose, quelloffene (MIT-Lizenz), selbst gehostete Plattform für autonome Coding-Agenten',
           'Ursprünglich im März 2024 als "OpenDevin" gestartet, später in OpenHands umbenannt',
@@ -290,7 +290,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Über 86.000 GitHub-Stars und 11.000+ Forks zum Zeitpunkt dieser Review',
           'Meldete am 17. April 2025 State-of-the-Art-Ergebnisse auf SWE-bench Verified',
         ],
-        updatedDate: '2026-09',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -313,7 +313,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         isTldr: true,
         snippetBlocks: [
           { type: 'one-sentence', text: 'OpenHands ist eine kostenlose, quelloffene (MIT), selbst gehostete Plattform für autonome Coding-Agenten, ursprünglich im März 2024 als "OpenDevin" gestartet, entwickelt von All Hands AI mit einer Seed-Finanzierung von 5 Mio. $, mit über 86.000 GitHub-Stars und einem am 17. April 2025 gemeldeten State-of-the-Art-Ergebnis auf SWE-bench Verified.' },
-          { type: 'plain-terms', text: 'OpenHands ist kostenlose Software, die Sie auf Ihrem eigenen Computer ausführen (über Docker) und die Ihnen einen KI-Agenten gibt, der Code schreiben, Befehle ausführen und einen Browser bedienen kann — ähnlich im Geiste dem proprietären Agenten "Devin", aber quelloffen. Ursprünglich hieß es OpenDevin. Sie bringen Ihren eigenen API-Schlüssel für ein KI-Modell mit (Claude, GPT oder andere); das Unternehmen dahinter bietet zudem eine optionale kostenpflichtige, cloud-gehostete Version.' },
+          { type: 'plain-terms', text: 'OpenHands ist kostenlose Software, die Sie auf Ihrem eigenen Computer ausführen und die Ihnen einen KI-Agenten gibt, der Code schreiben, Befehle ausführen und einen Browser bedienen kann — ähnlich im Geiste dem proprietären Agenten "Devin", aber quelloffen. Standardmäßig hat der Agent Zugriff auf alle Ihre Dateien; alternativ können Sie ihn in eine Docker-Sandbox sperren. Ursprünglich hieß es OpenDevin. Sie bringen Ihren eigenen API-Schlüssel für ein KI-Modell mit (Claude, GPT oder andere); das Unternehmen dahinter bietet zudem eine optionale kostenpflichtige, cloud-gehostete Version.' },
         ],
         items: [
           'OpenHands ([openhands.dev](https://www.openhands.dev)) ist eine kostenlose, quelloffene, selbst gehostete Plattform für autonome Coding-Agenten',
@@ -344,9 +344,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       whatItDoes: {
         id: 'what-openhands-does',
         title: 'Was macht OpenHands tatsächlich?',
-        content: '**OpenHands führt einen autonomen Coding-Agenten in einer sandboxed Docker-Umgebung aus, in der er Code schreiben und bearbeiten, Shell-Befehle ausführen und einen Browser bedienen kann, um mehrstufige Software-Engineering-Aufgaben zu erledigen.** Neuere Versionen von OpenHands können auch andere Coding-Agenten orchestrieren (z. B. Claude Code, Codex oder Gemini CLI), statt nur ihren eigenen auszuführen.',
+        content: '**OpenHands führt einen autonomen Coding-Agenten aus, der Code schreiben und bearbeiten, Shell-Befehle ausführen und einen Browser bedienen kann, um mehrstufige Software-Engineering-Aufgaben zu erledigen.** Standardmäßig läuft der Agent-Server direkt auf Ihrem Rechner mit vollem Zugriff auf das Dateisystem; die Docker-Sandbox ist optional. Neuere Versionen von OpenHands können auch andere Coding-Agenten orchestrieren (z. B. Claude Code, Codex oder Gemini CLI), statt nur ihren eigenen auszuführen.',
         items: [
-          'Sandboxed Ausführung: Jeder Agent läuft mit eigenem isoliertem Dateisystem, Shell, Browser und Editor innerhalb von Docker, was das Risiko der Ausführung beliebigen Codes verringert (aber nicht eliminiert)',
+          'Optionale Sandbox: Der gesamte Stack läuft in einem Docker-Container, oder jede Unterhaltung erhält einen eigenen Container; das verringert das Risiko der Ausführung beliebigen Codes (beseitigt es aber nicht)',
           'Browser-Nutzung: Agenten können als Teil einer Aufgabe im Web browsen',
           'Modellunabhängig: Bring-your-own-API-Key-Zugang zu Modellen wie Claude und GPT; diese Review konnte keine explizite, offiziell benannte Integration eines lokalen Modells (z. B. Ollama) aus einer Primärquelle bestätigen — prüfen Sie die aktuelle Unterstützung lokaler Modelle direkt, bevor Sie davon ausgehen',
           'Multi-Agenten-Orchestrierung: Neuere OpenHands-Releases können den eigenen Agenten zusammen mit anderen Coding-Agenten (Claude Code, Codex, Gemini CLI) ausführen',
@@ -384,7 +384,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       downloadLinks: {
         id: 'download-links',
         title: 'OpenHands herunterladen und installieren',
-        content: '**OpenHands lässt sich für Self-Hosting kostenlos über Docker installieren; eine cloud-gehostete Option ohne lokale Einrichtung ist ebenfalls verfügbar.**',
+        content: '**OpenHands lässt sich für Self-Hosting kostenlos per npm oder Docker installieren; eine cloud-gehostete Option ohne lokale Einrichtung ist ebenfalls verfügbar.**',
         rows: [
           { 'Source': 'GitHub-Repository (Quellcode, MIT)', 'Link': '[github.com/OpenHands/OpenHands](https://github.com/OpenHands/OpenHands)' },
           { 'Source': 'Offizielle Website', 'Link': '[openhands.dev](https://www.openhands.dev)' },
@@ -392,18 +392,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Source': 'Gehostete Cloud-Version', 'Link': '[openhands.dev/pricing](https://www.openhands.dev/pricing)' },
         ],
         columns: ['Source', 'Link'],
-        note: 'Self-Hosting erfordert Docker und, für sinnvolle Agentenfähigkeiten, einen API-Schlüssel für ein leistungsfähiges Modell (häufig werden Claude oder GPT genutzt) — kalkulieren Sie die Token-Kosten dieses Modells separat von OpenHands selbst, das kostenlos ist.',
+        note: 'Die npm-Installation benötigt Node.js 24 oder neuer und uv und läuft ohne Sandbox; für Isolation nutzen Sie die Docker-Varianten. Für sinnvolle Agentenfähigkeiten brauchen Sie außerdem einen API-Schlüssel für ein leistungsfähiges Modell (häufig werden Claude oder GPT genutzt) — kalkulieren Sie die Token-Kosten dieses Modells separat von OpenHands selbst, das kostenlos ist.',
       },
       whoShouldUse: {
         id: 'who-should-use',
         title: 'Für wen eignet sich OpenHands?',
-        content: 'OpenHands passt zu Entwicklern und Teams, die einen kostenlosen, quelloffenen, selbst gehosteten autonomen Coding-Agenten möchten und mit Docker-basiertem Betrieb vertraut sind.',
+        content: 'OpenHands passt zu Entwicklern und Teams, die einen kostenlosen, quelloffenen, selbst gehosteten autonomen Coding-Agenten möchten und ihn auf eigener Infrastruktur betreiben können, idealerweise in einer Docker-Sandbox.',
         subsections: [
           {
             title: 'Nutzen Sie OpenHands, wenn Sie',
             list: [
               'eine kostenlose, quelloffene (MIT), selbst gehostete Alternative zu einem proprietären autonomen Coding-Agenten wie Devin möchten',
-              'mit Docker-basiertem Deployment und sandboxed Agentenausführung vertraut sind',
+              'mit Self-Hosting zurechtkommen und Docker einrichten können, wenn der Agent abgeschottet laufen soll',
               'Ihren eigenen Modell-API-Schlüssel mitbringen möchten, statt von den gebündelten Modellen eines einzelnen Anbieters abhängig zu sein',
               'an State-of-the-Art-Leistung bei agentischen Coding-Benchmarks interessiert sind und diese Fähigkeit selbst hosten möchten',
               'ein On-Premises- oder Private-VPC-Deployment benötigen und bereit sind, dafür die Enterprise-Stufe in Betracht zu ziehen',
@@ -413,7 +413,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             title: 'Suchen Sie anderswo, wenn Sie',
             list: [
               'eine Zero-Setup-, IDE-native Erfahrung möchten — OpenHands ist keine offizielle VS-Code-/JetBrains-Erweiterung; es existiert nur eine inoffizielle, von der Community betriebene VS-Code-Integration',
-              'sich nicht wohl dabei fühlen, Docker auszuführen oder selbst gehostete Infrastruktur zu verwalten',
+              'keine selbst gehostete Infrastruktur verwalten möchten oder kein Docker einsetzen können, den Agenten aber von ihren Dateien trennen müssen',
               'vorhersehbare, niedrige API-Kosten benötigen — autonome, mehrstufige Agenten können viele Modellaufrufe pro Aufgabe verursachen, und die Kosten skalieren mit der Nutzung',
               'garantierten Enterprise-Support ohne direkten Kontakt zu All Hands AI benötigen — prüfen Sie die aktuellen Enterprise-Konditionen, bevor Sie sich festlegen',
             ],
@@ -426,7 +426,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: '**OpenHands ist keine gute Wahl, wenn Sie ein Zero-Ops-, IDE-natives Tool möchten oder sich nicht wohl dabei fühlen, von Agenten erzeugten Code auszuführen, selbst in einer Sandbox.**',
         items: [
           'Standardmäßig nicht IDE-nativ — es gibt keine offizielle VS-Code- oder JetBrains-Erweiterung; nur eine inoffizielle, von der Community entwickelte VS-Code-Integration existiert',
-          'Nicht zero-ops — Self-Hosting erfordert Docker und ein gewisses Maß an operativer Vertrautheit; Sandboxing verringert das Risiko, von Agenten erzeugten Code auszuführen, eliminiert es aber nicht',
+          'Nicht zero-ops — Self-Hosting erfordert ein gewisses Maß an operativer Vertrautheit; die Standardeinrichtung hat keine Sandbox, und eine Docker-Sandbox verringert das Risiko durch von Agenten erzeugten Code, beseitigt es aber nicht',
           'Keine garantiert niedrigen Kosten — als agentisches Tool, das viele autonome Schritte ausführen kann, können API-Kosten des gewählten Modellanbieters pro Aufgabe zusammenkommen',
           'Nicht immun gegen Probleme bei langfristigen Aufgaben — laut Diskussionen Dritter können mehrere Repositories oder sehr lange Aufgaben zu fragmentiertem Kontext führen, wobei Agenten den falschen Ansatz verfolgen können, bevor ein Mensch eingreift',
           'Nicht dasselbe Projekt wie die unabhängige Reinforcement-Learning-Pipeline "OpenHands" des Sky Computing Lab der UC Berkeley — verwechseln Sie die beiden bei der Recherche nicht',
@@ -472,14 +472,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'faq',
         title: 'Häufig gestellte Fragen',
         faqs: [
-          { q: 'Was ist OpenHands?', a: 'OpenHands ([openhands.dev](https://www.openhands.dev)) ist eine kostenlose, quelloffene (MIT), selbst gehostete Plattform für autonome Coding-Agenten, nutzbar über Web-GUI, Terminal-UI oder CLI in einer sandboxed Docker-Umgebung.' },
+          { q: 'Was ist OpenHands?', a: 'OpenHands ([openhands.dev](https://www.openhands.dev)) ist eine kostenlose, quelloffene (MIT), selbst gehostete Plattform für autonome Coding-Agenten, nutzbar über Web-GUI, Terminal-UI oder CLI; die Agenten laufen standardmäßig direkt auf dem Rechner, eine Docker-Sandbox ist optional.' },
           { q: 'Ist OpenHands dasselbe wie OpenDevin?', a: 'Ja. OpenHands startete am 12. März 2024 als "OpenDevin", eine Open-Source-Alternative zu Cognitions proprietärem Devin-Agenten, und wurde später in OpenHands umbenannt.' },
           { q: 'Ist OpenHands kostenlos?', a: 'Self-Hosting ist vollständig kostenlos und quelloffen. All Hands AI bietet zudem eine kostenlose gehostete Cloud-Version (begrenzt auf 10 Unterhaltungen pro Tag), eine kostenpflichtige Abo-Stufe und eine individuell bepreiste Enterprise-Stufe.' },
           { q: 'Wer hat OpenHands / All Hands AI gegründet?', a: 'All Hands AI wird von CEO Robert Brennan geführt, mit Xingyao Wang und Graham Neubig (Professor an der Carnegie Mellon University) in der Führungsebene. Das Unternehmen sammelte eine am 5. September 2024 angekündigte Seed-Finanzierung von 5 Mio. $ ein.' },
           { q: 'Wie gut schneidet OpenHands bei Coding-Benchmarks ab?', a: 'OpenHands meldete am 17. April 2025 State-of-the-Art-Ergebnisse auf SWE-bench Verified mittels Inference-Time-Scaling und einem Critic-Modell und wurde zudem als Top-Performer auf LiveSWEBench und Multi-SWE-Bench genannt. Diese Review nennt keinen genauen Prozentwert, der auf OpenHands\' eigenem Blog geprüft werden sollte.' },
           { q: 'Gibt es eine VS-Code-Erweiterung für OpenHands?', a: 'Keine offizielle. Es existiert eine von einem unabhängigen Entwickler gebaute, inoffizielle VS-Code-Integration, die nicht offiziell von All Hands AI gepflegt wird.' },
           { q: 'Ist OpenHands dasselbe wie das OpenHands-Projekt der UC Berkeley?', a: 'Nein. Eine separate, unabhängige Reinforcement-Learning-Trainingspipeline im Umfeld des Sky Computing Lab der UC Berkeley trägt ebenfalls den Namen "OpenHands" — es handelt sich um eine andere Codebasis und ein anderes Unternehmen.' },
-          { q: 'Ist es sicher, OpenHands auszuführen, da es Code autonom ausführt?', a: 'OpenHands führt Agenten in einer sandboxed Docker-Umgebung aus, was das Risiko von agentengeneriertem Code verringert, aber nicht eliminiert — laut Analysen Dritter ist Sandboxing keine vollständige Sicherheitsgarantie gegen unerwartetes oder adversarielles Agentenverhalten.' },
+          { q: 'Ist es sicher, OpenHands auszuführen, da es Code autonom ausführt?', a: 'Standardmäßig führt OpenHands Agenten direkt auf Ihrem Rechner mit vollem Zugriff auf das Dateisystem aus, Vorsicht ist also angebracht. Eine optionale Docker-Sandbox verringert das Risiko von agentengeneriertem Code, beseitigt es aber nicht — laut Analysen Dritter ist Sandboxing keine vollständige Sicherheitsgarantie gegen unerwartetes oder adversarielles Agentenverhalten.' },
           { q: 'Unterstützt OpenHands lokale Modelle?', a: 'Diese Review konnte keine explizite, offiziell benannte Integration eines lokalen Modells (z. B. Ollama) aus einer Primärquelle bestätigen — prüfen Sie die aktuelle Modellunterstützung direkt auf openhands.dev, bevor Sie von Kompatibilität mit lokalen Modellen ausgehen.' },
           { q: 'Hat PromptQuorum die Aussagen von OpenHands unabhängig getestet?', a: 'Diese Review basiert auf OpenHands\' eigener Website, GitHub-Repository, Blogbeiträgen und einem veröffentlichten Fachartikel, nicht auf eigenen Hands-on-Benchmarks von PromptQuorum.' },
         ],
@@ -514,13 +514,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-03-05',
     publishDate: '2026-09-05',
-    dateModified: '2026-09-05',
+    dateModified: '2026-12-12',
     educationalLevel: 'Advanced',
     audience: 'Développeurs qui souhaitent une plateforme gratuite, open source et auto-hébergée pour agents de code autonomes',
     primaryTerm: 'OpenHands',
     title: 'OpenHands Review : la réponse open source à Devin',
     seoTitle: 'OpenHands Review 2026 : agent de code IA open source',
-    intro: 'OpenHands ([openhands.dev](https://www.openhands.dev)) est une plateforme gratuite, open source et auto-hébergée pour agents de code autonomes, lancée à l\'origine sous le nom "OpenDevin" en mars 2024 comme alternative ouverte au Devin propriétaire de Cognition. Développée par All Hands AI, soutenue par une levée de fonds d\'amorçage de 5 millions de dollars, elle exécute votre propre agent (ou Claude Code, Codex, ou Gemini CLI) dans un environnement Docker sandboxé, et a annoncé des résultats état de l\'art sur SWE-bench Verified en avril 2025. Cette review couvre ce qu\'elle fait, son coût, et pour qui l\'auto-hébergement est adapté.',
+    intro: 'OpenHands ([openhands.dev](https://www.openhands.dev)) est une plateforme gratuite, open source et auto-hébergée pour agents de code autonomes, lancée à l\'origine sous le nom "OpenDevin" en mars 2024 comme alternative ouverte au Devin propriétaire de Cognition. Développée par All Hands AI, soutenue par une levée de fonds d\'amorçage de 5 millions de dollars, elle exécute votre propre agent (ou Claude Code, Codex, ou Gemini CLI) par défaut directement sur votre machine, ou dans un bac à sable Docker optionnel, et a annoncé des résultats état de l\'art sur SWE-bench Verified en avril 2025. Cette review couvre ce qu\'elle fait, son coût, et pour qui l\'auto-hébergement est adapté.',
     metaDescription: 'OpenHands est une plateforme gratuite, open source et auto-hébergée pour agents de code autonomes, avec plus de 86 000 étoiles GitHub. Ce qu\'elle fait, ce que l\'auto-hébergement exige, et ses résultats SWE-bench.',
     readTime: '9 min de lecture',
     targetKeywords: [
@@ -530,11 +530,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'OpenHands SWE-bench',
       'agent de code IA auto-hébergé',
     ],
-    leadAnswerBlock: '**OpenHands est une plateforme gratuite, open source et auto-hébergée pour agents de code autonomes — lancée à l\'origine sous le nom "OpenDevin" en mars 2024 comme alternative ouverte au Devin propriétaire de Cognition.** Développée par All Hands AI (soutenue par une levée de fonds d\'amorçage de 5 millions de dollars) et publiée sous licence MIT, elle exécute des agents dans un environnement Docker sandboxé et a annoncé des résultats état de l\'art sur SWE-bench Verified en avril 2025.',
+    leadAnswerBlock: '**OpenHands est une plateforme gratuite, open source et auto-hébergée pour agents de code autonomes — lancée à l\'origine sous le nom "OpenDevin" en mars 2024 comme alternative ouverte au Devin propriétaire de Cognition.** Développée par All Hands AI (soutenue par une levée de fonds d\'amorçage de 5 millions de dollars) et publiée sous licence MIT, elle exécute les agents par défaut directement sur votre machine (bac à sable Docker en option) et a annoncé des résultats état de l\'art sur SWE-bench Verified en avril 2025.',
     quickAnswerTop: {
       fr: {
         question: 'Qu\'est-ce qu\'OpenHands et est-ce gratuit ?',
-        answer: 'OpenHands est une plateforme gratuite, open source (sous licence MIT), auto-hébergée pour agents de code autonomes, utilisable via une interface web, une interface terminal, ou une CLI, dans un environnement Docker sandboxé. Elle a été lancée sous le nom "OpenDevin" en mars 2024 puis renommée. L\'auto-hébergement est entièrement gratuit ; All Hands AI propose aussi une version cloud hébergée gratuite (limitée à 10 conversations par jour) et une offre Enterprise payante à tarification personnalisée.',
+        answer: 'OpenHands est une plateforme gratuite, open source (sous licence MIT), auto-hébergée pour agents de code autonomes, utilisable via une interface web, une interface terminal, ou une CLI. Par défaut, les agents s\'exécutent directement sur votre machine ; le bac à sable Docker est facultatif. Elle a été lancée sous le nom "OpenDevin" en mars 2024 puis renommée. L\'auto-hébergement est entièrement gratuit ; All Hands AI propose aussi une version cloud hébergée gratuite (limitée à 10 conversations par jour) et une offre Enterprise payante à tarification personnalisée.',
         bullets: [
           'Plateforme gratuite, open source (licence MIT), auto-hébergée pour agents de code autonomes',
           'Lancée à l\'origine sous le nom "OpenDevin" en mars 2024, renommée par la suite OpenHands',
@@ -542,7 +542,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Plus de 86 000 étoiles GitHub et 11 000+ forks au moment de cette review',
           'Résultats état de l\'art annoncés sur SWE-bench Verified le 17 avril 2025',
         ],
-        updatedDate: '2026-09',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -565,7 +565,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         isTldr: true,
         snippetBlocks: [
           { type: 'one-sentence', text: 'OpenHands est une plateforme gratuite, open source (MIT) et auto-hébergée pour agents de code autonomes, lancée à l\'origine sous le nom "OpenDevin" en mars 2024, développée par All Hands AI avec une levée d\'amorçage de 5 millions de dollars, avec plus de 86 000 étoiles GitHub et un résultat état de l\'art sur SWE-bench Verified annoncé le 17 avril 2025.' },
-          { type: 'plain-terms', text: 'OpenHands est un logiciel gratuit que vous exécutez sur votre propre ordinateur (via Docker) et qui vous donne un agent IA capable d\'écrire du code, d\'exécuter des commandes et d\'utiliser un navigateur — dans le même esprit que l\'agent propriétaire "Devin", mais open source. Il s\'appelait à l\'origine OpenDevin. Vous fournissez votre propre clé API de modèle IA (Claude, GPT, ou d\'autres) ; l\'entreprise derrière le projet propose aussi une version payante optionnelle hébergée dans le cloud.' },
+          { type: 'plain-terms', text: 'OpenHands est un logiciel gratuit que vous exécutez sur votre propre ordinateur et qui vous donne un agent IA capable d\'écrire du code, d\'exécuter des commandes et d\'utiliser un navigateur — dans le même esprit que l\'agent propriétaire "Devin", mais open source. Par défaut, l\'agent peut accéder à tous vos fichiers ; vous pouvez l\'isoler dans un bac à sable Docker. Il s\'appelait à l\'origine OpenDevin. Vous fournissez votre propre clé API de modèle IA (Claude, GPT, ou d\'autres) ; l\'entreprise derrière le projet propose aussi une version payante optionnelle hébergée dans le cloud.' },
         ],
         items: [
           'OpenHands ([openhands.dev](https://www.openhands.dev)) est une plateforme gratuite, open source, auto-hébergée pour agents de code autonomes',
@@ -596,9 +596,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       whatItDoes: {
         id: 'what-openhands-does',
         title: 'Que fait réellement OpenHands ?',
-        content: '**OpenHands exécute un agent de code autonome dans un environnement Docker sandboxé, où il peut écrire et modifier du code, exécuter des commandes shell, et utiliser un navigateur pour accomplir des tâches d\'ingénierie logicielle en plusieurs étapes.** Les versions récentes d\'OpenHands peuvent aussi orchestrer d\'autres agents de code (comme Claude Code, Codex, ou Gemini CLI) plutôt que d\'exécuter uniquement le sien.',
+        content: '**OpenHands exécute un agent de code autonome capable d\'écrire et de modifier du code, d\'exécuter des commandes shell et d\'utiliser un navigateur pour accomplir des tâches d\'ingénierie logicielle en plusieurs étapes.** Par défaut, le serveur d\'agent s\'exécute directement sur votre machine avec un accès complet à votre système de fichiers ; le bac à sable Docker est facultatif. Les versions récentes d\'OpenHands peuvent aussi orchestrer d\'autres agents de code (comme Claude Code, Codex, ou Gemini CLI) plutôt que d\'exécuter uniquement le sien.',
         items: [
-          'Exécution sandboxée : chaque agent s\'exécute avec son propre système de fichiers, shell, navigateur et éditeur isolés dans Docker, réduisant (sans l\'éliminer) le risque d\'exécuter du code arbitraire',
+          'Bac à sable facultatif : exécutez toute la pile dans un conteneur Docker, ou donnez à chaque conversation son propre conteneur, ce qui réduit (sans l\'éliminer) le risque d\'exécuter du code arbitraire',
           'Utilisation d\'un navigateur : les agents peuvent naviguer sur le web dans le cadre d\'une tâche',
           'Agnostique au modèle : accès bring-your-own-API-key à des modèles comme Claude et GPT ; cette review n\'a pas pu confirmer d\'intégration explicite, officiellement nommée, de modèle local (par ex. Ollama) à partir d\'une source primaire — vérifiez directement le support actuel des modèles locaux avant de le supposer',
           'Orchestration multi-agents : les versions récentes d\'OpenHands peuvent exécuter leur propre agent aux côtés d\'autres agents de code (Claude Code, Codex, Gemini CLI)',
@@ -636,7 +636,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       downloadLinks: {
         id: 'download-links',
         title: 'Télécharger et installer OpenHands',
-        content: '**OpenHands s\'installe gratuitement via Docker pour l\'auto-hébergement ; une option hébergée dans le cloud est aussi disponible sans installation locale.**',
+        content: '**OpenHands s\'installe gratuitement en auto-hébergement avec npm ou Docker ; une option hébergée dans le cloud est aussi disponible sans installation locale.**',
         rows: [
           { 'Source': 'Dépôt GitHub (code source, MIT)', 'Link': '[github.com/OpenHands/OpenHands](https://github.com/OpenHands/OpenHands)' },
           { 'Source': 'Site officiel', 'Link': '[openhands.dev](https://www.openhands.dev)' },
@@ -644,18 +644,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Source': 'Version cloud hébergée', 'Link': '[openhands.dev/pricing](https://www.openhands.dev/pricing)' },
         ],
         columns: ['Source', 'Link'],
-        note: 'L\'auto-hébergement nécessite Docker et, pour une capacité d\'agent réellement utile, une clé API pour un modèle performant (Claude ou GPT sont couramment utilisés) — budgétez le coût par token de ce modèle séparément d\'OpenHands lui-même, qui est gratuit.',
+        note: 'L\'installation npm demande Node.js 24 ou plus récent et uv, et fonctionne sans bac à sable ; pour l\'isolation, utilisez les options Docker. Pour une capacité d\'agent réellement utile, il faut aussi une clé API pour un modèle performant (Claude ou GPT sont couramment utilisés) — budgétez le coût par token de ce modèle séparément d\'OpenHands lui-même, qui est gratuit.',
       },
       whoShouldUse: {
         id: 'who-should-use',
         title: 'Qui devrait utiliser OpenHands ?',
-        content: 'OpenHands convient aux développeurs et équipes qui veulent un agent de code autonome gratuit, open source et auto-hébergé, et qui sont à l\'aise avec des opérations basées sur Docker.',
+        content: 'OpenHands convient aux développeurs et équipes qui veulent un agent de code autonome gratuit, open source et auto-hébergé, et qui savent l\'exploiter sur leur propre infrastructure, de préférence dans un bac à sable Docker.',
         subsections: [
           {
             title: 'Utilisez OpenHands si vous',
             list: [
               'voulez une alternative gratuite, open source (MIT) et auto-hébergée à un agent de code autonome propriétaire comme Devin',
-              'êtes à l\'aise avec un déploiement basé sur Docker et une exécution d\'agent sandboxée',
+              'êtes à l\'aise avec l\'auto-hébergement et la mise en place de Docker quand l\'agent doit être isolé',
               'voulez fournir votre propre clé API de modèle plutôt que dépendre du modèle intégré d\'un seul fournisseur',
               'vous intéressez à des performances de benchmark de codage agentique état de l\'art et voulez auto-héberger cette capacité',
               'avez besoin d\'un déploiement sur site ou en VPC privé et êtes prêt à envisager l\'offre Enterprise pour cela',
@@ -665,7 +665,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             title: 'Regardez ailleurs si vous',
             list: [
               'voulez une expérience zero-setup, native à l\'IDE — OpenHands n\'est pas une extension officielle VS Code/JetBrains ; seule une intégration VS Code communautaire non officielle existe',
-              'n\'êtes pas à l\'aise avec l\'exécution de Docker ou la gestion d\'une infrastructure auto-hébergée',
+              'ne voulez pas gérer une infrastructure auto-hébergée, ou ne pouvez pas utiliser Docker alors que l\'agent doit être isolé de vos fichiers',
               'avez besoin de coûts API prévisibles et bas — les agents autonomes en plusieurs étapes peuvent effectuer de nombreux appels de modèle par tâche, et les coûts augmentent avec l\'usage',
               'avez besoin d\'un support Enterprise garanti sans contacter directement All Hands AI — vérifiez les conditions Enterprise actuelles avant de vous engager',
             ],
@@ -678,7 +678,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: '**OpenHands ne convient pas si vous voulez un outil zero-ops et natif à l\'IDE, ou si l\'exécution de code généré par un agent, même sandboxé, vous met mal à l\'aise.**',
         items: [
           'Pas natif à l\'IDE par défaut — il n\'existe aucune extension officielle VS Code ou JetBrains ; seule une intégration VS Code communautaire non officielle existe',
-          'Pas zero-ops — l\'auto-hébergement nécessite Docker et une certaine familiarité opérationnelle ; le sandboxing réduit mais n\'élimine pas le risque d\'exécuter du code généré par un agent',
+          'Pas zero-ops — l\'auto-hébergement demande une certaine familiarité opérationnelle ; la configuration par défaut n\'a pas de bac à sable, et celui de Docker réduit sans l\'éliminer le risque d\'exécuter du code généré par un agent',
           'Aucun coût garanti bas — étant un outil agentique pouvant effectuer de nombreuses étapes autonomes, les coûts API du fournisseur de modèle choisi peuvent s\'accumuler par tâche',
           'Pas à l\'abri des problèmes de tâches à long horizon — selon des discussions techniques tierces, des tâches multi-dépôts ou très longues peuvent souffrir de fragmentation du contexte, et les agents peuvent poursuivre la mauvaise approche avant qu\'un humain n\'intervienne',
           'Pas le même projet que le pipeline d\'apprentissage par renforcement "OpenHands", sans rapport, du Sky Computing Lab de l\'UC Berkeley — ne confondez pas les deux lors de vos recherches',
@@ -724,14 +724,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'faq',
         title: 'Questions fréquentes',
         faqs: [
-          { q: 'Qu\'est-ce qu\'OpenHands ?', a: 'OpenHands ([openhands.dev](https://www.openhands.dev)) est une plateforme gratuite, open source (MIT), auto-hébergée pour agents de code autonomes, utilisable via une interface web, une interface terminal, ou une CLI dans un environnement Docker sandboxé.' },
+          { q: 'Qu\'est-ce qu\'OpenHands ?', a: 'OpenHands ([openhands.dev](https://www.openhands.dev)) est une plateforme gratuite, open source (MIT), auto-hébergée pour agents de code autonomes, utilisable via une interface web, une interface terminal, ou une CLI ; les agents s\'exécutent par défaut directement sur la machine, avec un bac à sable Docker en option.' },
           { q: 'OpenHands est-il la même chose qu\'OpenDevin ?', a: 'Oui. OpenHands a été lancé sous le nom "OpenDevin" le 12 mars 2024, comme alternative open source au Devin propriétaire de Cognition, puis renommé OpenHands par la suite.' },
           { q: 'OpenHands est-il gratuit ?', a: 'L\'auto-hébergement est entièrement gratuit et open source. All Hands AI propose aussi une version cloud hébergée gratuite (limitée à 10 conversations par jour), une offre payante par abonnement, et une offre Enterprise à tarification personnalisée.' },
           { q: 'Qui a fondé OpenHands / All Hands AI ?', a: 'All Hands AI est dirigée par le CEO Robert Brennan, avec Xingyao Wang et Graham Neubig (professeur à Carnegie Mellon University) parmi ses dirigeants. L\'entreprise a levé 5 millions de dollars d\'amorçage annoncés le 5 septembre 2024.' },
           { q: 'Quelles sont les performances d\'OpenHands sur les benchmarks de codage ?', a: 'OpenHands a annoncé des résultats état de l\'art sur SWE-bench Verified le 17 avril 2025, via l\'inference-time scaling et un modèle critique, et a aussi été cité comme performant sur LiveSWEBench et Multi-SWE-Bench. Cette review ne répète pas de pourcentage exact, à vérifier sur le blog d\'OpenHands.' },
           { q: 'OpenHands a-t-il une extension VS Code ?', a: 'Aucune extension officielle. Une intégration VS Code communautaire non officielle existe, développée par un développeur indépendant, non maintenue officiellement par All Hands AI.' },
           { q: 'OpenHands est-il la même chose que le projet OpenHands de l\'UC Berkeley ?', a: 'Non. Un pipeline d\'entraînement par apprentissage par renforcement distinct et sans rapport, lié au Sky Computing Lab de l\'UC Berkeley, utilise aussi le nom "OpenHands" — c\'est une base de code et une entreprise différentes.' },
-          { q: 'Est-il sûr d\'exécuter OpenHands, puisqu\'il exécute du code de façon autonome ?', a: 'OpenHands exécute les agents dans un environnement Docker sandboxé, ce qui réduit sans l\'éliminer le risque d\'exécuter du code généré par un agent — selon des analyses techniques tierces, le sandboxing n\'est pas une garantie de sécurité complète contre un comportement d\'agent adverse ou inattendu.' },
+          { q: 'Est-il sûr d\'exécuter OpenHands, puisqu\'il exécute du code de façon autonome ?', a: 'Par défaut, OpenHands exécute les agents directement sur votre machine avec un accès complet à votre système de fichiers : prudence. Un bac à sable Docker facultatif réduit sans l\'éliminer le risque d\'exécuter du code généré par un agent — selon des analyses techniques tierces, le sandboxing n\'est pas une garantie de sécurité complète contre un comportement d\'agent adverse ou inattendu.' },
           { q: 'OpenHands prend-il en charge les modèles locaux ?', a: 'Cette review n\'a pas pu confirmer d\'intégration explicite, officiellement nommée, de modèle local (par ex. Ollama) à partir d\'une source primaire — vérifiez directement sur openhands.dev le support actuel des modèles avant de supposer une compatibilité avec les modèles locaux.' },
           { q: 'PromptQuorum a-t-il testé indépendamment les affirmations d\'OpenHands ?', a: 'Cette review s\'appuie sur le site d\'OpenHands, son dépôt GitHub, ses articles de blog, et un article technique publié, plutôt que sur des benchmarks pratiques menés par PromptQuorum.' },
         ],
@@ -766,13 +766,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-03-05',
     publishDate: '2026-09-05',
-    dateModified: '2026-09-05',
+    dateModified: '2026-12-12',
     educationalLevel: 'Advanced',
     audience: 'Desarrolladores que quieren una plataforma gratuita, de código abierto y autoalojada para agentes de codificación autónomos',
     primaryTerm: 'OpenHands',
     title: 'OpenHands Review: la respuesta open source a Devin',
     seoTitle: 'OpenHands Review 2026: agente de código IA open source',
-    intro: 'OpenHands ([openhands.dev](https://www.openhands.dev)) es una plataforma gratuita, de código abierto y autoalojada para agentes de codificación autónomos, lanzada originalmente como "OpenDevin" en marzo de 2024 como alternativa abierta al Devin propietario de Cognition. Creada por All Hands AI, respaldada por una ronda semilla de 5 millones de dólares, ejecuta tu propio agente (o Claude Code, Codex, o Gemini CLI) en un entorno Docker aislado (sandbox), y reportó resultados de vanguardia en SWE-bench Verified en abril de 2025. Esta review cubre qué hace, cuánto cuesta, y para quién es adecuado el autoalojamiento.',
+    intro: 'OpenHands ([openhands.dev](https://www.openhands.dev)) es una plataforma gratuita, de código abierto y autoalojada para agentes de codificación autónomos, lanzada originalmente como "OpenDevin" en marzo de 2024 como alternativa abierta al Devin propietario de Cognition. Creada por All Hands AI, respaldada por una ronda semilla de 5 millones de dólares, ejecuta tu propio agente (o Claude Code, Codex, o Gemini CLI) por defecto directamente en tu equipo, o en un sandbox de Docker opcional, y reportó resultados de vanguardia en SWE-bench Verified en abril de 2025. Esta review cubre qué hace, cuánto cuesta, y para quién es adecuado el autoalojamiento.',
     metaDescription: 'OpenHands es una plataforma gratuita, de código abierto y autoalojada para agentes de codificación autónomos, con más de 86,000 estrellas en GitHub. Qué hace, qué requiere el autoalojamiento, y sus resultados en SWE-bench.',
     readTime: '9 min de lectura',
     targetKeywords: [
@@ -782,11 +782,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'OpenHands SWE-bench',
       'agente de código IA autoalojado',
     ],
-    leadAnswerBlock: '**OpenHands es una plataforma gratuita, de código abierto y autoalojada para agentes de codificación autónomos — lanzada originalmente como "OpenDevin" en marzo de 2024 como alternativa abierta al Devin propietario de Cognition.** Creada por All Hands AI (respaldada por una ronda semilla de 5 millones de dólares) y publicada bajo licencia MIT, ejecuta agentes en un entorno Docker aislado y reportó resultados de vanguardia en SWE-bench Verified en abril de 2025.',
+    leadAnswerBlock: '**OpenHands es una plataforma gratuita, de código abierto y autoalojada para agentes de codificación autónomos — lanzada originalmente como "OpenDevin" en marzo de 2024 como alternativa abierta al Devin propietario de Cognition.** Creada por All Hands AI (respaldada por una ronda semilla de 5 millones de dólares) y publicada bajo licencia MIT, ejecuta los agentes por defecto directamente en tu equipo (sandbox de Docker opcional) y reportó resultados de vanguardia en SWE-bench Verified en abril de 2025.',
     quickAnswerTop: {
       es: {
         question: '¿Qué es OpenHands y es gratis?',
-        answer: 'OpenHands es una plataforma gratuita, de código abierto (licencia MIT), autoalojada para agentes de codificación autónomos, que se ejecuta mediante una interfaz web, una interfaz de terminal, o una CLI, en un entorno Docker aislado. Se lanzó como "OpenDevin" en marzo de 2024 y luego se renombró. El autoalojamiento es totalmente gratuito; All Hands AI también ofrece una versión en la nube gratuita (limitada a 10 conversaciones diarias) y un plan Enterprise pago con precio personalizado.',
+        answer: 'OpenHands es una plataforma gratuita, de código abierto (licencia MIT), autoalojada para agentes de codificación autónomos, que se ejecuta mediante una interfaz web, una interfaz de terminal, o una CLI. Por defecto, los agentes se ejecutan directamente en tu equipo; el sandbox de Docker es opcional. Se lanzó como "OpenDevin" en marzo de 2024 y luego se renombró. El autoalojamiento es totalmente gratuito; All Hands AI también ofrece una versión en la nube gratuita (limitada a 10 conversaciones diarias) y un plan Enterprise pago con precio personalizado.',
         bullets: [
           'Plataforma gratuita, de código abierto (licencia MIT) y autoalojada para agentes de codificación autónomos',
           'Lanzada originalmente como "OpenDevin" en marzo de 2024, luego renombrada OpenHands',
@@ -794,7 +794,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Más de 86,000 estrellas en GitHub y 11,000+ forks al momento de esta review',
           'Resultados de vanguardia reportados en SWE-bench Verified, anunciados el 17 de abril de 2025',
         ],
-        updatedDate: '2026-09',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -817,7 +817,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         isTldr: true,
         snippetBlocks: [
           { type: 'one-sentence', text: 'OpenHands es una plataforma gratuita, de código abierto (MIT) y autoalojada para agentes de codificación autónomos, lanzada originalmente como "OpenDevin" en marzo de 2024, creada por All Hands AI con una ronda semilla de 5 millones de dólares, con más de 86,000 estrellas en GitHub y un resultado de vanguardia en SWE-bench Verified anunciado el 17 de abril de 2025.' },
-          { type: 'plain-terms', text: 'OpenHands es software gratuito que ejecutas en tu propia computadora (vía Docker) y que te da un agente de IA capaz de escribir código, ejecutar comandos, y usar un navegador — con un espíritu similar al agente propietario "Devin", pero de código abierto. Originalmente se llamaba OpenDevin. Aportas tu propia clave de API de un modelo de IA (Claude, GPT, u otros); la empresa detrás también ofrece una versión de pago opcional alojada en la nube.' },
+          { type: 'plain-terms', text: 'OpenHands es software gratuito que ejecutas en tu propia computadora y que te da un agente de IA capaz de escribir código, ejecutar comandos, y usar un navegador — con un espíritu similar al agente propietario "Devin", pero de código abierto. Por defecto, el agente puede acceder a todos tus archivos; como alternativa, puedes encerrarlo en un sandbox de Docker. Originalmente se llamaba OpenDevin. Aportas tu propia clave de API de un modelo de IA (Claude, GPT, u otros); la empresa detrás también ofrece una versión de pago opcional alojada en la nube.' },
         ],
         items: [
           'OpenHands ([openhands.dev](https://www.openhands.dev)) es una plataforma gratuita, de código abierto y autoalojada para agentes de codificación autónomos',
@@ -848,9 +848,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       whatItDoes: {
         id: 'what-openhands-does',
         title: '¿Qué hace realmente OpenHands?',
-        content: '**OpenHands ejecuta un agente de codificación autónomo en un entorno Docker aislado, donde puede escribir y editar código, ejecutar comandos de shell, y usar un navegador para completar tareas de ingeniería de software en varios pasos.** Las versiones más recientes de OpenHands también pueden orquestar otros agentes de codificación (como Claude Code, Codex, o Gemini CLI) en lugar de ejecutar solo el suyo propio.',
+        content: '**OpenHands ejecuta un agente de codificación autónomo que puede escribir y editar código, ejecutar comandos de shell y usar un navegador para completar tareas de ingeniería de software en varios pasos.** Por defecto, el servidor de agentes se ejecuta directamente en tu equipo con acceso completo a tu sistema de archivos; el sandbox de Docker es opcional. Las versiones más recientes de OpenHands también pueden orquestar otros agentes de codificación (como Claude Code, Codex, o Gemini CLI) en lugar de ejecutar solo el suyo propio.',
         items: [
-          'Ejecución aislada: cada agente se ejecuta con su propio sistema de archivos, shell, navegador, y editor aislados dentro de Docker, reduciendo (sin eliminar) el riesgo de ejecutar código arbitrario',
+          'Aislamiento opcional: ejecuta todo en un contenedor Docker, o da a cada conversación su propio contenedor, lo que reduce (sin eliminar) el riesgo de ejecutar código arbitrario',
           'Uso de navegador: los agentes pueden navegar la web como parte de completar una tarea',
           'Agnóstico al modelo: acceso bring-your-own-API-key a modelos como Claude y GPT; esta review no pudo confirmar una integración explícita y oficialmente nombrada de modelo local (por ejemplo, Ollama) a partir de una fuente primaria, así que verifica el soporte actual de modelos locales directamente antes de asumirlo',
           'Orquestación multiagente: las versiones más recientes de OpenHands pueden ejecutar su propio agente junto con otros agentes de codificación (Claude Code, Codex, Gemini CLI)',
@@ -888,7 +888,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       downloadLinks: {
         id: 'download-links',
         title: 'Descargar e instalar OpenHands',
-        content: '**OpenHands se instala gratis vía Docker para autoalojamiento; también hay disponible una opción alojada en la nube sin configuración local.**',
+        content: '**OpenHands se instala gratis para autoalojamiento con npm o Docker; también hay disponible una opción alojada en la nube sin configuración local.**',
         rows: [
           { 'Source': 'Repositorio de GitHub (código fuente, MIT)', 'Link': '[github.com/OpenHands/OpenHands](https://github.com/OpenHands/OpenHands)' },
           { 'Source': 'Sitio oficial', 'Link': '[openhands.dev](https://www.openhands.dev)' },
@@ -896,18 +896,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Source': 'Versión alojada en la nube', 'Link': '[openhands.dev/pricing](https://www.openhands.dev/pricing)' },
         ],
         columns: ['Source', 'Link'],
-        note: 'El autoalojamiento requiere Docker y, para una capacidad de agente significativa, una clave de API para un modelo capaz (Claude o GPT se usan comúnmente) — presupuesta el costo por token de ese modelo por separado de OpenHands en sí, que es gratuito.',
+        note: 'La instalación con npm requiere Node.js 24 o posterior y uv, y funciona sin sandbox; para aislar el agente usa las opciones con Docker. Para una capacidad de agente significativa necesitas además una clave de API para un modelo capaz (Claude o GPT se usan comúnmente) — presupuesta el costo por token de ese modelo por separado de OpenHands en sí, que es gratuito.',
       },
       whoShouldUse: {
         id: 'who-should-use',
         title: '¿Quién debería usar OpenHands?',
-        content: 'OpenHands es adecuado para desarrolladores y equipos que quieren un agente de codificación autónomo gratuito, de código abierto y autoalojado, y que se sienten cómodos con operaciones basadas en Docker.',
+        content: 'OpenHands es adecuado para desarrolladores y equipos que quieren un agente de codificación autónomo gratuito, de código abierto y autoalojado, y que pueden operarlo en su propia infraestructura, idealmente dentro de un sandbox de Docker.',
         subsections: [
           {
             title: 'Usa OpenHands si',
             list: [
               'quieres una alternativa gratuita, de código abierto (MIT) y autoalojada a un agente de codificación autónomo propietario como Devin',
-              'te sientes cómodo con el despliegue basado en Docker y la ejecución de agentes en sandbox',
+              'te sientes cómodo autoalojando y configurando Docker cuando el agente deba estar aislado',
               'quieres aportar tu propia clave de API de modelo en lugar de depender del modelo empaquetado de un único proveedor',
               'te interesa el rendimiento de vanguardia en benchmarks de codificación agéntica y quieres autoalojar esa capacidad',
               'necesitas una opción de despliegue on-premises o en VPC privada y estás dispuesto a considerar el plan Enterprise para eso',
@@ -917,7 +917,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             title: 'Busca otra opción si',
             list: [
               'quieres una experiencia sin configuración, nativa de IDE — OpenHands no es una extensión oficial de VS Code/JetBrains; solo existe una integración de VS Code comunitaria no oficial',
-              'no te sientes cómodo ejecutando Docker o gestionando infraestructura autoalojada',
+              'no quieres gestionar infraestructura autoalojada, o no puedes usar Docker pero necesitas aislar el agente de tus archivos',
               'necesitas costos de API predecibles y bajos — los agentes autónomos de varios pasos pueden hacer muchas llamadas al modelo por tarea, y los costos escalan con el uso',
               'necesitas soporte Enterprise garantizado sin contactar directamente a All Hands AI — verifica los términos Enterprise actuales antes de comprometerte',
             ],
@@ -930,7 +930,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: '**OpenHands no es una buena opción si quieres una herramienta zero-ops y nativa de IDE, o si no te sientes cómodo ejecutando código generado por un agente, aunque esté en sandbox.**',
         items: [
           'No es nativo de IDE por defecto — no hay extensión oficial de VS Code o JetBrains; solo existe una integración de VS Code comunitaria no oficial',
-          'No es zero-ops — el autoalojamiento requiere Docker y cierta familiaridad operativa; el sandboxing reduce pero no elimina el riesgo de ejecutar código generado por un agente',
+          'No es zero-ops — el autoalojamiento requiere cierta familiaridad operativa; la configuración por defecto no tiene sandbox, y el de Docker reduce pero no elimina el riesgo de ejecutar código generado por un agente',
           'No garantiza costo bajo — como herramienta agéntica que puede realizar muchos pasos autónomos, los costos de API del proveedor de modelo elegido pueden acumularse por tarea',
           'No es inmune a problemas de tareas de largo horizonte — según discusiones técnicas de terceros, tareas en varios repositorios o muy largas pueden sufrir fragmentación de contexto, y los agentes pueden seguir el enfoque equivocado antes de que un humano intervenga',
           'No es el mismo proyecto que el pipeline de aprendizaje por refuerzo "OpenHands", sin relación, del Sky Computing Lab de UC Berkeley — no confundas ambos al investigar',
@@ -976,14 +976,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'faq',
         title: 'Preguntas frecuentes',
         faqs: [
-          { q: '¿Qué es OpenHands?', a: 'OpenHands ([openhands.dev](https://www.openhands.dev)) es una plataforma gratuita, de código abierto (MIT), autoalojada para agentes de codificación autónomos, que se ejecuta mediante una interfaz web, una interfaz de terminal, o una CLI en un entorno Docker aislado.' },
+          { q: '¿Qué es OpenHands?', a: 'OpenHands ([openhands.dev](https://www.openhands.dev)) es una plataforma gratuita, de código abierto (MIT), autoalojada para agentes de codificación autónomos, que se ejecuta mediante una interfaz web, una interfaz de terminal, o una CLI; los agentes se ejecutan por defecto directamente en el equipo, con un sandbox de Docker opcional.' },
           { q: '¿Es OpenHands lo mismo que OpenDevin?', a: 'Sí. OpenHands se lanzó como "OpenDevin" el 12 de marzo de 2024, como alternativa open source al Devin propietario de Cognition, y luego fue renombrado OpenHands.' },
           { q: '¿Es gratis OpenHands?', a: 'El autoalojamiento es totalmente gratuito y de código abierto. All Hands AI también ofrece una versión en la nube gratuita (limitada a 10 conversaciones diarias), un nivel de suscripción de pago, y un plan Enterprise con precio personalizado.' },
           { q: '¿Quién fundó OpenHands / All Hands AI?', a: 'All Hands AI está liderada por el CEO Robert Brennan, con Xingyao Wang y Graham Neubig (profesor de Carnegie Mellon University) entre su liderazgo. La empresa recaudó una ronda semilla de 5 millones de dólares anunciada el 5 de septiembre de 2024.' },
           { q: '¿Qué tan bien rinde OpenHands en benchmarks de codificación?', a: 'OpenHands anunció resultados de vanguardia en SWE-bench Verified el 17 de abril de 2025, usando inference-time scaling y un modelo crítico, y también fue citado como un tope de rendimiento en LiveSWEBench y Multi-SWE-Bench. Esta review no repite un porcentaje exacto, que debe verificarse en el blog propio de OpenHands.' },
           { q: '¿Tiene OpenHands una extensión de VS Code?', a: 'Ninguna oficial. Existe una integración de VS Code comunitaria no oficial, creada por un desarrollador independiente, no mantenida oficialmente por All Hands AI.' },
           { q: '¿Es OpenHands lo mismo que el proyecto OpenHands de UC Berkeley?', a: 'No. Un pipeline de entrenamiento de aprendizaje por refuerzo separado y sin relación, vinculado al Sky Computing Lab de UC Berkeley, también usa el nombre "OpenHands" — es una base de código y una empresa diferentes.' },
-          { q: '¿Es seguro ejecutar OpenHands, ya que ejecuta código de forma autónoma?', a: 'OpenHands ejecuta agentes en un entorno Docker aislado, lo que reduce pero no elimina el riesgo de ejecutar código generado por un agente — según análisis técnicos de terceros, el sandboxing no es una garantía de seguridad completa contra comportamientos adversos o inesperados del agente.' },
+          { q: '¿Es seguro ejecutar OpenHands, ya que ejecuta código de forma autónoma?', a: 'Por defecto, OpenHands ejecuta los agentes directamente en tu equipo con acceso completo a tu sistema de archivos, así que conviene tener cuidado. Un sandbox de Docker opcional reduce pero no elimina el riesgo de ejecutar código generado por un agente — según análisis técnicos de terceros, el sandboxing no es una garantía de seguridad completa contra comportamientos adversos o inesperados del agente.' },
           { q: '¿OpenHands soporta modelos locales?', a: 'Esta review no pudo confirmar una integración explícita y oficialmente nombrada de modelo local (por ejemplo, Ollama) a partir de una fuente primaria — verifica directamente en openhands.dev el soporte actual de modelos antes de asumir compatibilidad con modelos locales.' },
           { q: '¿PromptQuorum ha probado de forma independiente las afirmaciones de OpenHands?', a: 'Esta review se basa en el sitio propio de OpenHands, su repositorio de GitHub, publicaciones de blog, y un artículo técnico publicado, en lugar de benchmarks prácticos realizados por PromptQuorum.' },
         ],
@@ -1018,13 +1018,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-03-05',
     publishDate: '2026-09-05',
-    dateModified: '2026-09-05',
+    dateModified: '2026-12-12',
     educationalLevel: 'Advanced',
     audience: 'Desenvolvedores que querem uma plataforma gratuita, open source e autohospedada para agentes de codificação autônomos',
     primaryTerm: 'OpenHands',
     title: 'OpenHands Review: a resposta open source ao Devin',
     seoTitle: 'OpenHands Review 2026: agente de código IA open source',
-    intro: 'O OpenHands ([openhands.dev](https://www.openhands.dev)) é uma plataforma gratuita, open source e autohospedada para agentes de codificação autônomos, lançada originalmente como "OpenDevin" em março de 2024 como alternativa aberta ao Devin proprietário da Cognition. Criado pela All Hands AI, apoiado por uma rodada seed de US$ 5 milhões, ele executa seu próprio agente (ou Claude Code, Codex, ou Gemini CLI) em um ambiente Docker isolado (sandbox), e reportou resultados de ponta no SWE-bench Verified em abril de 2025. Esta review cobre o que ele faz, quanto custa, e para quem a autohospedagem é indicada.',
+    intro: 'O OpenHands ([openhands.dev](https://www.openhands.dev)) é uma plataforma gratuita, open source e autohospedada para agentes de codificação autônomos, lançada originalmente como "OpenDevin" em março de 2024 como alternativa aberta ao Devin proprietário da Cognition. Criado pela All Hands AI, apoiado por uma rodada seed de US$ 5 milhões, ele executa seu próprio agente (ou Claude Code, Codex, ou Gemini CLI) por padrão diretamente na sua máquina, ou em um sandbox Docker opcional, e reportou resultados de ponta no SWE-bench Verified em abril de 2025. Esta review cobre o que ele faz, quanto custa, e para quem a autohospedagem é indicada.',
     metaDescription: 'O OpenHands é uma plataforma gratuita, open source e autohospedada para agentes de codificação autônomos, com mais de 86.000 estrelas no GitHub. O que ele faz, o que a autohospedagem exige, e seus resultados no SWE-bench.',
     readTime: '9 min de leitura',
     targetKeywords: [
@@ -1034,11 +1034,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'OpenHands SWE-bench',
       'agente de código IA autohospedado',
     ],
-    leadAnswerBlock: '**O OpenHands é uma plataforma gratuita, open source e autohospedada para agentes de codificação autônomos — lançada originalmente como "OpenDevin" em março de 2024 como alternativa aberta ao Devin proprietário da Cognition.** Criado pela All Hands AI (apoiado por uma rodada seed de US$ 5 milhões) e distribuído sob a licença MIT, ele executa agentes em um ambiente Docker isolado e reportou resultados de ponta no SWE-bench Verified em abril de 2025.',
+    leadAnswerBlock: '**O OpenHands é uma plataforma gratuita, open source e autohospedada para agentes de codificação autônomos — lançada originalmente como "OpenDevin" em março de 2024 como alternativa aberta ao Devin proprietário da Cognition.** Criado pela All Hands AI (apoiado por uma rodada seed de US$ 5 milhões) e distribuído sob a licença MIT, ele executa os agentes por padrão diretamente na sua máquina (sandbox Docker opcional) e reportou resultados de ponta no SWE-bench Verified em abril de 2025.',
     quickAnswerTop: {
       pt: {
         question: 'O que é o OpenHands e ele é gratuito?',
-        answer: 'O OpenHands é uma plataforma gratuita, open source (licenciada sob MIT), autohospedada para agentes de codificação autônomos, executada via interface web, interface de terminal, ou CLI, em um ambiente Docker isolado. Ele foi lançado como "OpenDevin" em março de 2024 e depois renomeado. A autohospedagem é totalmente gratuita; a All Hands AI também oferece uma versão em nuvem hospedada gratuita (limitada a 10 conversas diárias) e um plano Enterprise pago com preço personalizado.',
+        answer: 'O OpenHands é uma plataforma gratuita, open source (licenciada sob MIT), autohospedada para agentes de codificação autônomos, executada via interface web, interface de terminal, ou CLI. Por padrão, os agentes rodam diretamente na sua máquina; o sandbox Docker é opcional. Ele foi lançado como "OpenDevin" em março de 2024 e depois renomeado. A autohospedagem é totalmente gratuita; a All Hands AI também oferece uma versão em nuvem hospedada gratuita (limitada a 10 conversas diárias) e um plano Enterprise pago com preço personalizado.',
         bullets: [
           'Plataforma gratuita, open source (licença MIT) e autohospedada para agentes de codificação autônomos',
           'Lançada originalmente como "OpenDevin" em março de 2024, depois renomeada para OpenHands',
@@ -1046,7 +1046,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Mais de 86.000 estrelas no GitHub e 11.000+ forks no momento desta review',
           'Resultados de ponta reportados no SWE-bench Verified, anunciados em 17 de abril de 2025',
         ],
-        updatedDate: '2026-09',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -1069,7 +1069,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         isTldr: true,
         snippetBlocks: [
           { type: 'one-sentence', text: 'O OpenHands é uma plataforma gratuita, open source (MIT) e autohospedada para agentes de codificação autônomos, lançada originalmente como "OpenDevin" em março de 2024, criada pela All Hands AI com uma rodada seed de US$ 5 milhões, com mais de 86.000 estrelas no GitHub e um resultado de ponta no SWE-bench Verified anunciado em 17 de abril de 2025.' },
-          { type: 'plain-terms', text: 'O OpenHands é um software gratuito que você executa no seu próprio computador (via Docker) e que oferece um agente de IA capaz de escrever código, executar comandos, e usar um navegador — em espírito semelhante ao agente proprietário "Devin", mas open source. Originalmente se chamava OpenDevin. Você traz sua própria chave de API de um modelo de IA (Claude, GPT, ou outros); a empresa por trás dele também vende uma versão paga opcional hospedada na nuvem.' },
+          { type: 'plain-terms', text: 'O OpenHands é um software gratuito que você executa no seu próprio computador e que oferece um agente de IA capaz de escrever código, executar comandos, e usar um navegador — em espírito semelhante ao agente proprietário "Devin", mas open source. Por padrão, o agente tem acesso a todos os seus arquivos; como alternativa, você pode colocá-lo em um sandbox Docker. Originalmente se chamava OpenDevin. Você traz sua própria chave de API de um modelo de IA (Claude, GPT, ou outros); a empresa por trás dele também vende uma versão paga opcional hospedada na nuvem.' },
         ],
         items: [
           'O OpenHands ([openhands.dev](https://www.openhands.dev)) é uma plataforma gratuita, open source e autohospedada para agentes de codificação autônomos',
@@ -1100,9 +1100,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       whatItDoes: {
         id: 'what-openhands-does',
         title: 'O que o OpenHands realmente faz?',
-        content: '**O OpenHands executa um agente de codificação autônomo em um ambiente Docker isolado, onde ele pode escrever e editar código, executar comandos de shell, e usar um navegador para concluir tarefas de engenharia de software em várias etapas.** Versões mais recentes do OpenHands também podem orquestrar outros agentes de codificação (como Claude Code, Codex, ou Gemini CLI), em vez de executar apenas o seu próprio.',
+        content: '**O OpenHands executa um agente de codificação autônomo que pode escrever e editar código, executar comandos de shell e usar um navegador para concluir tarefas de engenharia de software em várias etapas.** Por padrão, o servidor de agentes roda diretamente na sua máquina com acesso total ao sistema de arquivos; o sandbox Docker é opcional. Versões mais recentes do OpenHands também podem orquestrar outros agentes de codificação (como Claude Code, Codex, ou Gemini CLI), em vez de executar apenas o seu próprio.',
         items: [
-          'Execução isolada (sandbox): cada agente roda com seu próprio sistema de arquivos, shell, navegador, e editor isolados dentro do Docker, reduzindo (mas não eliminando) o risco de executar código arbitrário',
+          'Isolamento opcional: rode toda a pilha em um contêiner Docker, ou dê a cada conversa seu próprio contêiner, o que reduz (mas não elimina) o risco de executar código arbitrário',
           'Uso de navegador: os agentes podem navegar na web como parte da conclusão de uma tarefa',
           'Agnóstico ao modelo: acesso bring-your-own-API-key a modelos como Claude e GPT; esta review não conseguiu confirmar, a partir de uma fonte primária, uma integração explícita e oficialmente nomeada com modelo local (por exemplo, Ollama) — verifique diretamente o suporte atual a modelos locais antes de presumir',
           'Orquestração multiagente: versões mais recentes do OpenHands podem executar seu próprio agente junto com outros agentes de codificação (Claude Code, Codex, Gemini CLI)',
@@ -1140,7 +1140,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       downloadLinks: {
         id: 'download-links',
         title: 'Baixar e instalar o OpenHands',
-        content: '**O OpenHands é instalado gratuitamente via Docker para autohospedagem; uma opção hospedada na nuvem também está disponível sem configuração local.**',
+        content: '**O OpenHands é instalado gratuitamente para autohospedagem com npm ou Docker; uma opção hospedada na nuvem também está disponível sem configuração local.**',
         rows: [
           { 'Source': 'Repositório no GitHub (código-fonte, MIT)', 'Link': '[github.com/OpenHands/OpenHands](https://github.com/OpenHands/OpenHands)' },
           { 'Source': 'Site oficial', 'Link': '[openhands.dev](https://www.openhands.dev)' },
@@ -1148,18 +1148,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Source': 'Versão hospedada na nuvem', 'Link': '[openhands.dev/pricing](https://www.openhands.dev/pricing)' },
         ],
         columns: ['Source', 'Link'],
-        note: 'A autohospedagem exige Docker e, para uma capacidade de agente relevante, uma chave de API para um modelo capaz (Claude ou GPT são comumente usados) — orce o custo por token desse modelo separadamente do OpenHands em si, que é gratuito.',
+        note: 'A instalação via npm requer Node.js 24 ou superior e uv, e roda sem sandbox; para isolar o agente, use as opções com Docker. Para uma capacidade de agente relevante, você também precisa de uma chave de API para um modelo capaz (Claude ou GPT são comumente usados) — orce o custo por token desse modelo separadamente do OpenHands em si, que é gratuito.',
       },
       whoShouldUse: {
         id: 'who-should-use',
         title: 'Quem deveria usar o OpenHands?',
-        content: 'O OpenHands é indicado para desenvolvedores e equipes que querem um agente de codificação autônomo gratuito, open source e autohospedado, e que se sentem à vontade com operações baseadas em Docker.',
+        content: 'O OpenHands é indicado para desenvolvedores e equipes que querem um agente de codificação autônomo gratuito, open source e autohospedado, e que conseguem operá-lo na própria infraestrutura, de preferência em um sandbox Docker.',
         subsections: [
           {
             title: 'Use o OpenHands se você',
             list: [
               'quer uma alternativa gratuita, open source (MIT) e autohospedada a um agente de codificação autônomo proprietário como o Devin',
-              'se sente à vontade com implantação baseada em Docker e execução de agentes em sandbox',
+              'se sente à vontade com autohospedagem e com configurar o Docker quando o agente precisar ficar isolado',
               'quer trazer sua própria chave de API de modelo em vez de depender do modelo empacotado de um único fornecedor',
               'tem interesse em desempenho de ponta em benchmarks de codificação agêntica e quer autohospedar essa capacidade',
               'precisa de uma opção de implantação on-premises ou em VPC privada e está disposto a considerar o plano Enterprise para isso',
@@ -1169,7 +1169,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             title: 'Procure outra opção se você',
             list: [
               'quer uma experiência sem configuração e nativa de IDE — o OpenHands não é uma extensão oficial do VS Code/JetBrains; só existe uma integração não oficial com o VS Code feita pela comunidade',
-              'não se sente à vontade executando Docker ou gerenciando infraestrutura autohospedada',
+              'não quer gerenciar infraestrutura autohospedada, ou não pode usar Docker mas precisa isolar o agente dos seus arquivos',
               'precisa de custos de API previsíveis e baixos — agentes autônomos de várias etapas podem fazer muitas chamadas de modelo por tarefa, e os custos escalam com o uso',
               'precisa de suporte Enterprise garantido sem contatar diretamente a All Hands AI — verifique os termos Enterprise atuais antes de se comprometer',
             ],
@@ -1182,7 +1182,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: '**O OpenHands não é uma boa escolha se você quer uma ferramenta zero-ops e nativa de IDE, ou se não se sente à vontade executando código gerado por um agente, mesmo em sandbox.**',
         items: [
           'Não é nativo de IDE por padrão — não há extensão oficial do VS Code ou JetBrains; só existe uma integração não oficial com o VS Code feita pela comunidade',
-          'Não é zero-ops — a autohospedagem exige Docker e alguma familiaridade operacional; o sandboxing reduz mas não elimina o risco de executar código gerado por um agente',
+          'Não é zero-ops — a autohospedagem exige alguma familiaridade operacional; a configuração padrão não tem sandbox, e o do Docker reduz mas não elimina o risco de executar código gerado por um agente',
           'Não garante custo baixo — como ferramenta agêntica que pode realizar muitas etapas autônomas, os custos de API do provedor de modelo escolhido podem se acumular por tarefa',
           'Não é imune a problemas de tarefas de longo horizonte — segundo discussões técnicas de terceiros, tarefas em múltiplos repositórios ou muito longas podem sofrer fragmentação de contexto, e os agentes podem seguir a abordagem errada antes que um humano intervenha',
           'Não é o mesmo projeto que o pipeline de aprendizado por reforço "OpenHands", sem relação, do Sky Computing Lab da UC Berkeley — não confunda os dois ao pesquisar',
@@ -1228,14 +1228,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'faq',
         title: 'Perguntas frequentes',
         faqs: [
-          { q: 'O que é o OpenHands?', a: 'O OpenHands ([openhands.dev](https://www.openhands.dev)) é uma plataforma gratuita, open source (MIT), autohospedada para agentes de codificação autônomos, executada via interface web, interface de terminal, ou CLI em um ambiente Docker isolado.' },
+          { q: 'O que é o OpenHands?', a: 'O OpenHands ([openhands.dev](https://www.openhands.dev)) é uma plataforma gratuita, open source (MIT), autohospedada para agentes de codificação autônomos, executada via interface web, interface de terminal, ou CLI; por padrão os agentes rodam diretamente na máquina, com sandbox Docker opcional.' },
           { q: 'O OpenHands é o mesmo que o OpenDevin?', a: 'Sim. O OpenHands foi lançado como "OpenDevin" em 12 de março de 2024, como alternativa open source ao Devin proprietário da Cognition, e depois foi renomeado para OpenHands.' },
           { q: 'O OpenHands é gratuito?', a: 'A autohospedagem é totalmente gratuita e open source. A All Hands AI também oferece uma versão em nuvem hospedada gratuita (limitada a 10 conversas diárias), um nível de assinatura paga, e um plano Enterprise com preço personalizado.' },
           { q: 'Quem fundou o OpenHands / a All Hands AI?', a: 'A All Hands AI é liderada pelo CEO Robert Brennan, com Xingyao Wang e Graham Neubig (professor da Carnegie Mellon University) entre sua liderança. A empresa captou uma rodada seed de US$ 5 milhões anunciada em 5 de setembro de 2024.' },
           { q: 'Qual é o desempenho do OpenHands em benchmarks de codificação?', a: 'O OpenHands anunciou resultados de ponta no SWE-bench Verified em 17 de abril de 2025, usando inference-time scaling e um modelo crítico, e também foi citado como um dos melhores desempenhos no LiveSWEBench e no Multi-SWE-Bench. Esta review não repete um percentual exato, que deve ser verificado no blog próprio do OpenHands.' },
           { q: 'O OpenHands tem uma extensão para VS Code?', a: 'Nenhuma oficial. Existe uma integração não oficial com o VS Code, feita por um desenvolvedor independente, não mantida oficialmente pela All Hands AI.' },
           { q: 'O OpenHands é o mesmo que o projeto OpenHands da UC Berkeley?', a: 'Não. Um pipeline de treinamento de aprendizado por reforço separado e sem relação, vinculado ao Sky Computing Lab da UC Berkeley, também usa o nome "OpenHands" — é uma base de código e uma empresa diferentes.' },
-          { q: 'É seguro executar o OpenHands, já que ele executa código de forma autônoma?', a: 'O OpenHands executa agentes em um ambiente Docker isolado, o que reduz mas não elimina o risco de executar código gerado por um agente — segundo análises técnicas de terceiros, o sandboxing não é uma garantia de segurança completa contra comportamento adverso ou inesperado do agente.' },
+          { q: 'É seguro executar o OpenHands, já que ele executa código de forma autônoma?', a: 'Por padrão, o OpenHands executa os agentes diretamente na sua máquina com acesso total ao sistema de arquivos, então use com cuidado. Um sandbox Docker opcional reduz mas não elimina o risco de executar código gerado por um agente — segundo análises técnicas de terceiros, o sandboxing não é uma garantia de segurança completa contra comportamento adverso ou inesperado do agente.' },
           { q: 'O OpenHands suporta modelos locais?', a: 'Esta review não conseguiu confirmar, a partir de uma fonte primária, uma integração explícita e oficialmente nomeada com modelo local (por exemplo, Ollama) — verifique diretamente em openhands.dev o suporte atual a modelos antes de presumir compatibilidade com modelos locais.' },
           { q: 'A PromptQuorum testou de forma independente as afirmações do OpenHands?', a: 'Esta review é baseada no site próprio do OpenHands, em seu repositório no GitHub, em postagens de blog, e em um artigo técnico publicado, em vez de benchmarks práticos realizados pela PromptQuorum.' },
         ],
@@ -1270,13 +1270,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-03-05',
     publishDate: '2026-09-05',
-    dateModified: '2026-09-05',
+    dateModified: '2026-12-12',
     educationalLevel: 'Advanced',
     audience: '無料でオープンソース、セルフホスト型の自律型コーディングエージェントプラットフォームを求める開発者',
     primaryTerm: 'OpenHands',
     title: 'OpenHands レビュー: Devinへのオープンソースの回答',
     seoTitle: 'OpenHandsレビュー2026:オープンソースAIコーディングエージェント',
-    intro: 'OpenHands（[openhands.dev](https://www.openhands.dev)）は、無料でオープンソース、セルフホスト型の自律型コーディングエージェント向けプラットフォームです。2024年3月に「OpenDevin」として、Cognitionの独自技術Devinへのオープンな代替として登場しました。All Hands AIが開発し、500万ドルのシード資金を獲得しており、自分のエージェント（あるいはClaude Code、Codex、Gemini CLI）をサンドボックス化されたDocker環境で実行でき、2025年4月にはSWE-bench Verifiedで最先端の結果を報告しました。このレビューでは、OpenHandsが何をするか、コストはいくらか、誰がセルフホストすべきかを扱います。',
+    intro: 'OpenHands（[openhands.dev](https://www.openhands.dev)）は、無料でオープンソース、セルフホスト型の自律型コーディングエージェント向けプラットフォームです。2024年3月に「OpenDevin」として、Cognitionの独自技術Devinへのオープンな代替として登場しました。All Hands AIが開発し、500万ドルのシード資金を獲得しており、自分のエージェント（あるいはClaude Code、Codex、Gemini CLI）を、デフォルトではPC上で直接、または任意のDockerサンドボックス内で実行でき、2025年4月にはSWE-bench Verifiedで最先端の結果を報告しました。このレビューでは、OpenHandsが何をするか、コストはいくらか、誰がセルフホストすべきかを扱います。',
     metaDescription: 'OpenHandsは、GitHubスター86,000以上を持つ、無料でオープンソース、セルフホスト型の自律型コーディングエージェントプラットフォームです。その機能、セルフホストの要件、SWE-benchの結果を解説します。',
     readTime: '9分で読める',
     targetKeywords: [
@@ -1286,11 +1286,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'OpenHands SWE-bench',
       'セルフホスト AIコーディングエージェント',
     ],
-    leadAnswerBlock: '**OpenHandsは、無料でオープンソース、セルフホスト型の自律型コーディングエージェントプラットフォームです — 2024年3月に「OpenDevin」として、Cognitionの独自技術Devinへのオープンな代替として登場しました。** All Hands AI（500万ドルのシード資金を獲得）が開発し、MITライセンスで公開されており、サンドボックス化されたDocker環境でエージェントを実行し、2025年4月にはSWE-bench Verifiedで最先端の結果を報告しました。',
+    leadAnswerBlock: '**OpenHandsは、無料でオープンソース、セルフホスト型の自律型コーディングエージェントプラットフォームです — 2024年3月に「OpenDevin」として、Cognitionの独自技術Devinへのオープンな代替として登場しました。** All Hands AI（500万ドルのシード資金を獲得）が開発し、MITライセンスで公開されており、デフォルトではPC上で直接エージェントを実行し（Dockerサンドボックスは任意）、2025年4月にはSWE-bench Verifiedで最先端の結果を報告しました。',
     quickAnswerTop: {
       ja: {
         question: 'OpenHandsとは何ですか？無料ですか？',
-        answer: 'OpenHandsは、無料でオープンソース（MITライセンス）、セルフホスト型の自律型コーディングエージェントプラットフォームで、Web GUI、ターミナルUI、またはCLIから、サンドボックス化されたDocker環境で実行します。2024年3月に「OpenDevin」として登場し、後に改名されました。セルフホストは完全に無料です。All Hands AIは、無料枠のホスト型クラウド版（1日10会話まで）と、カスタム価格のEnterpriseプランも提供しています。',
+        answer: 'OpenHandsは、無料でオープンソース（MITライセンス）、セルフホスト型の自律型コーディングエージェントプラットフォームで、Web GUI、ターミナルUI、またはCLIから操作します。エージェントはデフォルトではPC上で直接動作し、Dockerサンドボックスは任意です。2024年3月に「OpenDevin」として登場し、後に改名されました。セルフホストは完全に無料です。All Hands AIは、無料枠のホスト型クラウド版（1日10会話まで）と、カスタム価格のEnterpriseプランも提供しています。',
         bullets: [
           '無料でオープンソース（MITライセンス）、セルフホスト型の自律型コーディングエージェントプラットフォーム',
           '2024年3月に「OpenDevin」として登場し、後にOpenHandsに改名',
@@ -1298,7 +1298,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'このレビュー時点でGitHubスター86,000超、フォーク11,000超',
           '2025年4月17日発表、SWE-bench Verifiedで最先端の結果を報告',
         ],
-        updatedDate: '2026-09',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -1321,7 +1321,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         isTldr: true,
         snippetBlocks: [
           { type: 'one-sentence', text: 'OpenHandsは、無料でオープンソース（MIT）、セルフホスト型の自律型コーディングエージェントプラットフォームで、2024年3月に「OpenDevin」として登場し、All Hands AIが500万ドルのシード資金で開発、GitHubスター86,000超を獲得し、2025年4月17日発表のSWE-bench Verifiedで最先端の結果を報告しました。' },
-          { type: 'plain-terms', text: 'OpenHandsは、自分のPC上で（Dockerを介して）実行する無料ソフトウェアで、コードを書いたり、コマンドを実行したり、ブラウザを操作したりできるAIエージェントを提供します — 精神的には独自技術の「Devin」エージェントに似ていますが、オープンソースです。元々はOpenDevinという名前でした。自分でAIモデルのAPIキー（Claude、GPT、その他）を用意します。開発元の企業は、オプションの有料クラウドホスト版も提供しています。' },
+          { type: 'plain-terms', text: 'OpenHandsは、自分のPC上で実行する無料ソフトウェアで、コードを書いたり、コマンドを実行したり、ブラウザを操作したりできるAIエージェントを提供します — 精神的には独自技術の「Devin」エージェントに似ていますが、オープンソースです。デフォルトではエージェントはすべてのファイルにアクセスできますが、Dockerサンドボックスに閉じ込めることもできます。元々はOpenDevinという名前でした。自分でAIモデルのAPIキー（Claude、GPT、その他）を用意します。開発元の企業は、オプションの有料クラウドホスト版も提供しています。' },
         ],
         items: [
           'OpenHands（[openhands.dev](https://www.openhands.dev)）は、無料でオープンソース、セルフホスト型の自律型コーディングエージェントプラットフォーム',
@@ -1352,9 +1352,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       whatItDoes: {
         id: 'what-openhands-does',
         title: 'OpenHandsは実際に何をするか？',
-        content: '**OpenHandsは、サンドボックス化されたDocker環境で自律型コーディングエージェントを実行し、コードの記述・編集、シェルコマンドの実行、複数ステップのソフトウェアエンジニアリングタスクを完了するためのブラウザ操作を行えます。** 新しいバージョンのOpenHandsは、自身のエージェントだけでなく、他のコーディングエージェント（Claude Code、Codex、Gemini CLIなど）をオーケストレーションすることもできます。',
+        content: '**OpenHandsは自律型コーディングエージェントを実行し、エージェントはコードの記述・編集、シェルコマンドの実行、ブラウザ操作を通じて複数ステップのソフトウェアエンジニアリングタスクを完了できます。** デフォルトではエージェントサーバーがPC上で直接動作し、ファイルシステム全体にアクセスできます。Dockerサンドボックスは任意です。新しいバージョンのOpenHandsは、自身のエージェントだけでなく、他のコーディングエージェント（Claude Code、Codex、Gemini CLIなど）をオーケストレーションすることもできます。',
         items: [
-          'サンドボックス実行: 各エージェントはDocker内で独自の分離されたファイルシステム、シェル、ブラウザ、エディタを持ち、任意コード実行のリスクを軽減する（完全には排除しない）',
+          '任意のサンドボックス: 全体をDockerコンテナで動かすか、会話ごとに専用コンテナを割り当てることができ、任意コード実行のリスクを軽減する（完全には排除しない）',
           'ブラウザ利用: エージェントはタスク完了の一環としてウェブを閲覧できる',
           'モデル非依存: Claude、GPTなどのモデルへのBring-your-own-API-keyアクセス。このレビューでは、一次情報源からOllamaなどのローカルモデルの明示的で公式な統合を確認できなかったため、前提とせず現在のローカルモデル対応状況を直接確認してください',
           'マルチエージェントオーケストレーション: 新しいOpenHandsリリースでは、自身のエージェントを他のコーディングエージェント（Claude Code、Codex、Gemini CLI）と並行して実行できる',
@@ -1392,7 +1392,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       downloadLinks: {
         id: 'download-links',
         title: 'OpenHandsのダウンロードとインストール',
-        content: '**OpenHandsは、セルフホスト用にDocker経由で無料でインストールでき、ローカル設定なしのクラウドホストオプションも利用できます。**',
+        content: '**OpenHandsは、セルフホスト用にnpmまたはDockerで無料インストールでき、ローカル設定なしのクラウドホストオプションも利用できます。**',
         rows: [
           { 'Source': 'GitHubリポジトリ（ソースコード、MIT）', 'Link': '[github.com/OpenHands/OpenHands](https://github.com/OpenHands/OpenHands)' },
           { 'Source': '公式サイト', 'Link': '[openhands.dev](https://www.openhands.dev)' },
@@ -1400,18 +1400,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Source': 'ホスト型クラウド版', 'Link': '[openhands.dev/pricing](https://www.openhands.dev/pricing)' },
         ],
         columns: ['Source', 'Link'],
-        note: 'セルフホストにはDockerが必要で、実用的なエージェント能力のためには、高性能なモデル（一般的にはClaudeまたはGPT）のAPIキーが必要です — そのモデルのトークン単価コストは、無料であるOpenHands自体とは別に予算計上してください。',
+        note: 'npmでのインストールにはNode.js 24以降とuvが必要で、サンドボックスなしで動作します。分離したい場合はDockerの構成を使ってください。実用的なエージェント能力のためには、高性能なモデル（一般的にはClaudeまたはGPT）のAPIキーも必要です — そのモデルのトークン単価コストは、無料であるOpenHands自体とは別に予算計上してください。',
       },
       whoShouldUse: {
         id: 'who-should-use',
         title: 'OpenHandsは誰向けか？',
-        content: 'OpenHandsは、無料でオープンソース、セルフホスト型の自律型コーディングエージェントを求め、Dockerベースの運用に抵抗がない開発者やチームに向いています。',
+        content: 'OpenHandsは、無料でオープンソース、セルフホスト型の自律型コーディングエージェントを求め、自前のインフラで（できればDockerサンドボックス内で）運用できる開発者やチームに向いています。',
         subsections: [
           {
             title: '次に該当する方はOpenHandsを利用してください',
             list: [
               'Devinのような独自技術の自律型コーディングエージェントに代わる、無料でオープンソース（MIT）、セルフホスト型の選択肢を求めている',
-              'Dockerベースのデプロイと、サンドボックス化されたエージェント実行に抵抗がない',
+              'セルフホストに抵抗がなく、エージェントを分離して実行したい場合はDockerを設定できる',
               '単一ベンダーにバンドルされたモデルに依存するのではなく、自分のモデルAPIキーを持ち込みたい',
               '最先端のエージェント型コーディングベンチマーク性能に関心があり、その能力をセルフホストしたい',
               'オンプレミスまたはプライベートVPCのデプロイオプションが必要で、そのためにEnterprise階層を検討してもよい',
@@ -1421,7 +1421,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             title: '次に該当する方は他の選択肢を検討してください',
             list: [
               'セットアップ不要でIDEネイティブな体験を求めている — OpenHandsは公式なVS Code/JetBrains拡張機能ではなく、コミュニティ製の非公式なVS Code統合しか存在しない',
-              'Dockerの実行やセルフホスト型インフラの管理に抵抗がある',
+              'セルフホスト型インフラを管理したくない、またはDockerを使えないがエージェントをファイルから分離する必要がある',
               '予測可能で低いAPIコストが必要 — 自律型で複数ステップのエージェントは、タスクごとに多くのモデル呼び出しを行う可能性があり、コストは使用量に応じて増加する',
               'All Hands AIに直接連絡することなく、保証されたEnterpriseサポートが必要 — 契約前に現行のEnterprise条件を確認してください',
             ],
@@ -1434,7 +1434,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: '**ゼロ運用でIDEネイティブなツールを求める場合、あるいはサンドボックス化されていてもエージェントが生成した任意のコードを実行することに抵抗がある場合、OpenHandsは向いていません。**',
         items: [
           'デフォルトではIDEネイティブではない — 公式なVS CodeまたはJetBrains拡張機能は存在せず、コミュニティ製の非公式なVS Code統合しか存在しない',
-          'ゼロ運用ではない — セルフホストにはDockerと一定の運用面での慣れが必要。サンドボックス化はエージェント生成コードを実行するリスクを軽減するが、排除はしない',
+          'ゼロ運用ではない — セルフホストには一定の運用面での慣れが必要。デフォルト構成にはサンドボックスがなく、Dockerサンドボックスもエージェント生成コードを実行するリスクを軽減するだけで排除はしない',
           '低コストが保証されているわけではない — 多くの自律ステップを実行し得るエージェント型ツールとして、選択したモデルプロバイダーのAPIコストがタスクごとに積み上がる可能性がある',
           '長時間タスクの問題に対して免疫があるわけではない — サードパーティの技術的な議論によれば、複数リポジトリにまたがるタスクや非常に長いタスクではコンテキストの断片化が起こり得、人間が介入する前にエージェントが誤ったアプローチを進めてしまうことがある',
           'カリフォルニア大学バークレー校のSky Computing Labによる無関係な強化学習パイプライン「OpenHands」とは同一プロジェクトではない — 調査時にこの2つを混同しないこと',
@@ -1480,14 +1480,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'faq',
         title: 'よくある質問',
         faqs: [
-          { q: 'OpenHandsとは何ですか？', a: 'OpenHands（[openhands.dev](https://www.openhands.dev)）は、無料でオープンソース（MIT）、セルフホスト型の自律型コーディングエージェントプラットフォームで、Web GUI、ターミナルUI、またはCLIから、サンドボックス化されたDocker環境で実行します。' },
+          { q: 'OpenHandsとは何ですか？', a: 'OpenHands（[openhands.dev](https://www.openhands.dev)）は、無料でオープンソース（MIT）、セルフホスト型の自律型コーディングエージェントプラットフォームで、Web GUI、ターミナルUI、またはCLIから操作します。エージェントはデフォルトではPC上で直接動作し、Dockerサンドボックスは任意です。' },
           { q: 'OpenHandsはOpenDevinと同じですか？', a: 'はい。OpenHandsは2024年3月12日に「OpenDevin」として、Cognitionの独自技術Devinエージェントへのオープンソース代替として発足し、後にOpenHandsへ改名されました。' },
           { q: 'OpenHandsは無料ですか？', a: 'セルフホストは完全に無料でオープンソースです。All Hands AIは、無料枠のホスト型クラウド版（1日10会話まで）、有料サブスクリプション階層、カスタム価格のEnterprise階層も提供しています。' },
           { q: 'OpenHands / All Hands AIを設立したのは誰ですか？', a: 'All Hands AIはCEOのRobert Brennan氏が率い、Xingyao Wang氏とGraham Neubig氏（カーネギーメロン大学教授）が経営陣に名を連ねています。同社は2024年9月5日発表の500万ドルのシード資金を獲得しました。' },
           { q: 'OpenHandsのコーディングベンチマークでの性能はどうですか？', a: 'OpenHandsは2025年4月17日、Inference-Time Scalingとcriticモデルを用いてSWE-bench Verifiedで最先端の結果を発表し、LiveSWEBenchとMulti-SWE-Benchでもトップクラスの性能として引用されました。このレビューは正確なパーセンテージ数値を記載しておらず、OpenHands自身のブログで確認する必要があります。' },
           { q: 'OpenHandsにはVS Code拡張機能がありますか？', a: '公式なものはありません。独立した開発者が作成した、コミュニティ製の非公式なVS Code統合が存在し、All Hands AIによって公式にメンテナンスされているものではありません。' },
           { q: 'OpenHandsはカリフォルニア大学バークレー校のOpenHandsプロジェクトと同じですか？', a: 'いいえ。カリフォルニア大学バークレー校のSky Computing Labに関連する、無関係な別の強化学習トレーニングパイプラインも「OpenHands」という名前を使用しています — 異なるコードベースであり、異なる企業です。' },
-          { q: 'コードを自律的に実行するOpenHandsは安全ですか？', a: 'OpenHandsはサンドボックス化されたDocker環境でエージェントを実行し、これによりエージェント生成コードを実行するリスクは軽減されますが、排除されるわけではありません — サードパーティの技術分析によれば、サンドボックス化は敵対的または予期しないエージェントの挙動に対する完全な安全性の保証ではありません。' },
+          { q: 'コードを自律的に実行するOpenHandsは安全ですか？', a: 'デフォルトではOpenHandsはPC上で直接エージェントを実行し、ファイルシステム全体にアクセスできるため、注意が必要です。任意のDockerサンドボックスはエージェント生成コードを実行するリスクを軽減しますが、排除するわけではありません — サードパーティの技術分析によれば、サンドボックス化は敵対的または予期しないエージェントの挙動に対する完全な安全性の保証ではありません。' },
           { q: 'OpenHandsはローカルモデルをサポートしていますか？', a: 'このレビューでは、一次情報源からOllamaなどのローカルモデルの明示的で公式な統合を確認できませんでした — ローカルモデルとの互換性を前提とする前に、openhands.devで現在のモデル対応状況を直接確認してください。' },
           { q: 'PromptQuorumはOpenHandsの主張を独自に検証しましたか？', a: 'このレビューは、OpenHands自身のサイト、GitHubリポジトリ、ブログ投稿、および公開された技術論文に基づいており、PromptQuorumによる実機ベンチマークによるものではありません。' },
         ],
@@ -1522,13 +1522,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-03-05',
     publishDate: '2026-09-05',
-    dateModified: '2026-09-05',
+    dateModified: '2026-12-12',
     educationalLevel: 'Advanced',
     audience: '希望使用免费、开源、自托管自主编程代理平台的开发者',
     primaryTerm: 'OpenHands',
     title: 'OpenHands 评测：对 Devin 的开源回应',
     seoTitle: 'OpenHands评测2026：开源AI编程代理',
-    intro: 'OpenHands（[openhands.dev](https://www.openhands.dev)）是一个免费、开源、自托管的自主编程代理平台，最初于2024年3月以"OpenDevin"之名发布，作为对Cognition专有产品Devin的开源替代方案。由All Hands AI开发，获得500万美元种子轮融资支持,它可以在沙盒化的Docker环境中运行你自己的代理（或Claude Code、Codex、Gemini CLI），并于2025年4月报告在SWE-bench Verified上取得了业界领先的结果。本评测介绍它的功能、成本，以及谁适合自托管它。',
+    intro: 'OpenHands（[openhands.dev](https://www.openhands.dev)）是一个免费、开源、自托管的自主编程代理平台，最初于2024年3月以"OpenDevin"之名发布，作为对Cognition专有产品Devin的开源替代方案。由All Hands AI开发，获得500万美元种子轮融资支持,它默认直接在你的电脑上、也可以在可选的Docker沙盒中运行你自己的代理（或Claude Code、Codex、Gemini CLI），并于2025年4月报告在SWE-bench Verified上取得了业界领先的结果。本评测介绍它的功能、成本，以及谁适合自托管它。',
     metaDescription: 'OpenHands是一个免费、开源、自托管的自主编程代理平台，GitHub星标超过86,000。以下是它的功能、自托管的要求，以及其SWE-bench结果。',
     readTime: '阅读约9分钟',
     targetKeywords: [
@@ -1538,11 +1538,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'OpenHands SWE-bench',
       '自托管 AI 编程代理',
     ],
-    leadAnswerBlock: '**OpenHands是一个免费、开源、自托管的自主编程代理平台 — 最初于2024年3月以"OpenDevin"之名发布，作为对Cognition专有产品Devin的开源替代方案。**由All Hands AI开发（获得500万美元种子轮融资支持），以MIT许可证发布，它在沙盒化的Docker环境中运行代理，并于2025年4月报告在SWE-bench Verified上取得了业界领先的结果。',
+    leadAnswerBlock: '**OpenHands是一个免费、开源、自托管的自主编程代理平台 — 最初于2024年3月以"OpenDevin"之名发布，作为对Cognition专有产品Devin的开源替代方案。**由All Hands AI开发（获得500万美元种子轮融资支持），以MIT许可证发布，它默认直接在本机运行代理（Docker沙盒为可选项），并于2025年4月报告在SWE-bench Verified上取得了业界领先的结果。',
     quickAnswerTop: {
       zh: {
         question: 'OpenHands是什么？它是免费的吗？',
-        answer: 'OpenHands是一个免费、开源（MIT许可）、自托管的自主编程代理平台，可通过Web GUI、终端UI或CLI运行，运行在沙盒化的Docker环境中。它于2024年3月以"OpenDevin"之名推出，后来更名。自托管完全免费；All Hands AI还提供免费的托管云版本（每日限10次对话）以及自定义定价的付费Enterprise套餐。',
+        answer: 'OpenHands是一个免费、开源（MIT许可）、自托管的自主编程代理平台，可通过Web GUI、终端UI或CLI运行，代理默认直接在本机运行，Docker沙盒为可选项。它于2024年3月以"OpenDevin"之名推出，后来更名。自托管完全免费；All Hands AI还提供免费的托管云版本（每日限10次对话）以及自定义定价的付费Enterprise套餐。',
         bullets: [
           '免费、开源（MIT许可）、自托管的自主编程代理平台',
           '最初于2024年3月以"OpenDevin"之名推出，后更名为OpenHands',
@@ -1550,7 +1550,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '截至本评测时，GitHub星标超过86,000，分支（fork）超过11,000',
           '2025年4月17日公布，在SWE-bench Verified上报告了业界领先的结果',
         ],
-        updatedDate: '2026-09',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -1573,7 +1573,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         isTldr: true,
         snippetBlocks: [
           { type: 'one-sentence', text: 'OpenHands是一个免费、开源（MIT）、自托管的自主编程代理平台，最初于2024年3月以"OpenDevin"之名推出，由All Hands AI以500万美元种子轮融资开发，GitHub星标超过86,000，并于2025年4月17日公布在SWE-bench Verified上取得的业界领先结果。' },
-          { type: 'plain-terms', text: 'OpenHands是一款你在自己电脑上运行（通过Docker）的免费软件，能让你拥有一个可以编写代码、执行命令、使用浏览器的AI代理 — 精神上类似于专有的"Devin"代理，但它是开源的。它最初名为OpenDevin。你需要自备AI模型的API密钥（Claude、GPT或其他）；背后的公司还提供可选的付费云托管版本。' },
+          { type: 'plain-terms', text: 'OpenHands是一款你在自己电脑上运行的免费软件，能让你拥有一个可以编写代码、执行命令、使用浏览器的AI代理 — 精神上类似于专有的"Devin"代理，但它是开源的。默认情况下代理可以访问你的全部文件；你也可以把它放进Docker沙盒。它最初名为OpenDevin。你需要自备AI模型的API密钥（Claude、GPT或其他）；背后的公司还提供可选的付费云托管版本。' },
         ],
         items: [
           'OpenHands（[openhands.dev](https://www.openhands.dev)）是一个免费、开源、自托管的自主编程代理平台',
@@ -1604,9 +1604,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       whatItDoes: {
         id: 'what-openhands-does',
         title: 'OpenHands实际上做什么？',
-        content: '**OpenHands在沙盒化的Docker环境中运行自主编程代理，代理可以编写和编辑代码、执行shell命令、使用浏览器来完成多步骤的软件工程任务。**较新版本的OpenHands还能编排其他编程代理（如Claude Code、Codex或Gemini CLI），而不仅仅运行自己的代理。',
+        content: '**OpenHands运行自主编程代理，代理可以编写和编辑代码、执行shell命令、使用浏览器来完成多步骤的软件工程任务。**默认情况下，代理服务器直接在你的电脑上运行，并可访问整个文件系统；Docker沙盒为可选项。较新版本的OpenHands还能编排其他编程代理（如Claude Code、Codex或Gemini CLI），而不仅仅运行自己的代理。',
         items: [
-          '沙盒化执行：每个代理在Docker内拥有各自隔离的文件系统、shell、浏览器和编辑器，降低（但不能消除）执行任意代码的风险',
+          '可选沙盒：可以把整套程序放进一个Docker容器运行，或为每个对话分配单独容器，从而降低（但不能消除）执行任意代码的风险',
           '浏览器使用：代理可以在完成任务的过程中浏览网页',
           '模型无关：可自带API密钥（bring-your-own-API-key）接入Claude、GPT等模型；本评测未能从一手来源确认明确、官方命名的本地模型（如Ollama）集成 — 在假设支持之前，请直接核实当前的本地模型支持情况',
           '多代理编排：较新的OpenHands版本可以让自身的代理与其他编程代理（Claude Code、Codex、Gemini CLI）并行运行',
@@ -1644,7 +1644,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       downloadLinks: {
         id: 'download-links',
         title: '下载与安装OpenHands',
-        content: '**OpenHands可通过Docker免费安装以进行自托管；也提供无需本地设置的云托管选项。**',
+        content: '**OpenHands可通过npm或Docker免费安装以进行自托管；也提供无需本地设置的云托管选项。**',
         rows: [
           { 'Source': 'GitHub仓库（源代码，MIT）', 'Link': '[github.com/OpenHands/OpenHands](https://github.com/OpenHands/OpenHands)' },
           { 'Source': '官方网站', 'Link': '[openhands.dev](https://www.openhands.dev)' },
@@ -1652,18 +1652,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Source': '托管云版本', 'Link': '[openhands.dev/pricing](https://www.openhands.dev/pricing)' },
         ],
         columns: ['Source', 'Link'],
-        note: '自托管需要Docker，且要获得有意义的代理能力，还需要一个高性能模型的API密钥（常用Claude或GPT）— 该模型按token计费的成本请与免费的OpenHands本身分开预算。',
+        note: '通过npm安装需要Node.js 24或更高版本和uv，且在无沙盒状态下运行；需要隔离时请使用Docker方式。要获得有意义的代理能力，还需要一个高性能模型的API密钥（常用Claude或GPT）— 该模型按token计费的成本请与免费的OpenHands本身分开预算。',
       },
       whoShouldUse: {
         id: 'who-should-use',
         title: '谁适合使用OpenHands？',
-        content: 'OpenHands适合希望使用免费、开源、自托管自主编程代理，并且能接受基于Docker运维的开发者和团队。',
+        content: 'OpenHands适合希望使用免费、开源、自托管自主编程代理，并且能在自己的基础设施上运行它（最好放在Docker沙盒中）的开发者和团队。',
         subsections: [
           {
             title: '如果你符合以下情况，请使用OpenHands',
             list: [
               '希望获得像Devin这样的专有自主编程代理的免费、开源（MIT）、自托管替代方案',
-              '能够接受基于Docker的部署和沙盒化的代理执行',
+              '能够接受自托管，并在需要隔离代理时配置Docker',
               '希望自带模型API密钥，而非依赖单一厂商捆绑的模型',
               '对业界领先的智能体编程基准测试性能感兴趣，并希望自托管这一能力',
               '需要本地部署或私有VPC部署选项，并愿意为此考虑Enterprise层级',
@@ -1673,7 +1673,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             title: '如果你符合以下情况，请考虑其他方案',
             list: [
               '希望零配置、IDE原生的体验 — OpenHands不是官方VS Code/JetBrains扩展；只存在社区提供的非官方VS Code集成',
-              '不愿意运行Docker或管理自托管基础设施',
+              '不愿意管理自托管基础设施，或无法使用Docker却需要把代理与自己的文件隔离',
               '需要可预测、较低的API成本 — 自主的多步骤代理每个任务可能产生大量模型调用，成本会随使用量增加',
               '需要有保障的Enterprise支持而无需直接联系All Hands AI — 承诺前请核实当前的Enterprise条款',
             ],
@@ -1686,7 +1686,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: '**如果你想要零运维、IDE原生的工具，或者不愿意运行代理生成的代码（即便是沙盒化的），OpenHands不适合你。**',
         items: [
           '默认不是IDE原生的 — 没有官方VS Code或JetBrains扩展；只存在社区构建的非官方VS Code集成',
-          '不是零运维 — 自托管需要Docker和一定的运维熟悉度；沙盒化能降低但不能消除运行代理生成代码的风险',
+          '不是零运维 — 自托管需要一定的运维熟悉度；默认配置没有沙盒，Docker沙盒也只能降低而不能消除运行代理生成代码的风险',
           '不保证低成本 — 作为可执行许多自主步骤的智能体工具，所选模型提供商的API成本可能在每个任务上累积',
           '并非对长周期任务问题免疫 — 根据第三方技术讨论，跨多个仓库或非常长的任务可能出现上下文碎片化，代理可能在人工介入前采取了错误的方案',
           '与加州大学伯克利分校Sky Computing Lab的无关强化学习管线"OpenHands"不是同一项目 — 调研时请勿混淆两者',
@@ -1732,14 +1732,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'faq',
         title: '常见问题',
         faqs: [
-          { q: 'OpenHands是什么？', a: 'OpenHands（[openhands.dev](https://www.openhands.dev)）是一个免费、开源（MIT）、自托管的自主编程代理平台，可通过Web GUI、终端UI或CLI在沙盒化的Docker环境中运行。' },
+          { q: 'OpenHands是什么？', a: 'OpenHands（[openhands.dev](https://www.openhands.dev)）是一个免费、开源（MIT）、自托管的自主编程代理平台，可通过Web GUI、终端UI或CLI使用；代理默认直接在本机运行，Docker沙盒为可选项。' },
           { q: 'OpenHands和OpenDevin是同一个东西吗？', a: '是的。OpenHands于2024年3月12日以"OpenDevin"之名推出，作为对Cognition专有Devin代理的开源替代方案，后更名为OpenHands。' },
           { q: 'OpenHands是免费的吗？', a: '自托管完全免费且开源。All Hands AI还提供免费的托管云版本（每日限10次对话）、付费订阅层级，以及自定义定价的Enterprise层级。' },
           { q: '谁创立了OpenHands / All Hands AI？', a: 'All Hands AI由CEO Robert Brennan领导，Xingyao Wang和Graham Neubig（卡内基梅隆大学教授）位列领导层。公司获得了2024年9月5日公布的500万美元种子轮融资。' },
           { q: 'OpenHands在编程基准测试中表现如何？', a: 'OpenHands于2025年4月17日宣布，通过推理时扩展和批评者模型，在SWE-bench Verified上取得了业界领先的结果，并被引用为LiveSWEBench和Multi-SWE-Bench上的顶尖表现者。本评测不重复确切的百分比数字，该数字应在OpenHands自己的博客上核实。' },
           { q: 'OpenHands有VS Code扩展吗？', a: '没有官方扩展。存在一个由独立开发者构建的社区非官方VS Code集成，并非由All Hands AI官方维护。' },
           { q: 'OpenHands和加州大学伯克利分校的OpenHands项目是同一个吗？', a: '不是。一个与加州大学伯克利分校Sky Computing Lab相关的、无关的独立强化学习训练管线也使用"OpenHands"这个名字 — 它是不同的代码库和公司。' },
-          { q: 'OpenHands既然会自主执行代码，运行起来安全吗？', a: 'OpenHands在沙盒化的Docker环境中运行代理，这降低了但不能消除运行代理生成代码的风险 — 根据第三方技术分析，沙盒化并非针对对抗性或意外代理行为的完全安全保证。' },
+          { q: 'OpenHands既然会自主执行代码，运行起来安全吗？', a: '默认情况下，OpenHands直接在你的电脑上运行代理，并可访问整个文件系统，请谨慎使用。可选的Docker沙盒能降低但不能消除运行代理生成代码的风险 — 根据第三方技术分析，沙盒化并非针对对抗性或意外代理行为的完全安全保证。' },
           { q: 'OpenHands支持本地模型吗？', a: '本评测未能从一手来源确认明确、官方命名的本地模型（如Ollama）集成 — 在假设支持本地模型之前，请直接在openhands.dev上核实当前的模型支持情况。' },
           { q: 'PromptQuorum是否独立测试过OpenHands的说法？', a: '本评测基于OpenHands自身的网站、其GitHub仓库、博客文章及已发表的技术论文，而非PromptQuorum进行的实测基准测试。' },
         ],
@@ -1774,13 +1774,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-03-05',
     publishDate: '2026-09-05',
-    dateModified: '2026-09-05',
+    dateModified: '2026-12-12',
     educationalLevel: 'Advanced',
     audience: 'المطورون الذين يريدون منصة مجانية ومفتوحة المصدر وذاتية الاستضافة لوكلاء برمجة مستقلين',
     primaryTerm: 'OpenHands',
     title: 'مراجعة OpenHands: الرد مفتوح المصدر على Devin',
     seoTitle: 'مراجعة OpenHands 2026: وكيل برمجة بالذكاء الاصطناعي مفتوح المصدر',
-    intro: 'OpenHands ([openhands.dev](https://www.openhands.dev)) هي منصة مجانية ومفتوحة المصدر وذاتية الاستضافة لوكلاء البرمجة المستقلين، أُطلقت في الأصل باسم "OpenDevin" في مارس 2024 كبديل مفتوح لمنتج Devin الخاص من Cognition. طورتها شركة All Hands AI، وتدعمها جولة تمويل تأسيسي (seed) بقيمة 5 ملايين دولار، وتُشغّل وكيلك الخاص (أو Claude Code أو Codex أو Gemini CLI) في بيئة Docker معزولة (sandbox)، وأعلنت في أبريل 2025 عن نتائج رائدة على معيار SWE-bench Verified. تغطي هذه المراجعة ما تفعله المنصة وتكلفتها ومن يجب أن يستضيفها ذاتيًا.',
+    intro: 'OpenHands ([openhands.dev](https://www.openhands.dev)) هي منصة مجانية ومفتوحة المصدر وذاتية الاستضافة لوكلاء البرمجة المستقلين، أُطلقت في الأصل باسم "OpenDevin" في مارس 2024 كبديل مفتوح لمنتج Devin الخاص من Cognition. طورتها شركة All Hands AI، وتدعمها جولة تمويل تأسيسي (seed) بقيمة 5 ملايين دولار، وتُشغّل وكيلك الخاص (أو Claude Code أو Codex أو Gemini CLI) مباشرة على جهازك افتراضيًا، أو داخل بيئة Docker معزولة اختيارية، وأعلنت في أبريل 2025 عن نتائج رائدة على معيار SWE-bench Verified. تغطي هذه المراجعة ما تفعله المنصة وتكلفتها ومن يجب أن يستضيفها ذاتيًا.',
     metaDescription: 'OpenHands منصة مجانية ومفتوحة المصدر وذاتية الاستضافة لوكلاء البرمجة المستقلين، بأكثر من 86,000 نجمة على GitHub. إليك ما تفعله، ومتطلبات الاستضافة الذاتية، ونتائجها على SWE-bench.',
     readTime: '9 دقائق للقراءة',
     targetKeywords: [
@@ -1790,11 +1790,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'OpenHands SWE-bench',
       'وكيل برمجة ذكاء اصطناعي ذاتي الاستضافة',
     ],
-    leadAnswerBlock: '**OpenHands هي منصة مجانية ومفتوحة المصدر وذاتية الاستضافة لوكلاء البرمجة المستقلين — أُطلقت في الأصل باسم "OpenDevin" في مارس 2024 كبديل مفتوح لمنتج Devin الخاص من Cognition.** طورتها شركة All Hands AI (بدعم جولة تمويل تأسيسي بقيمة 5 ملايين دولار) وصدرت بموجب ترخيص MIT، وتُشغّل الوكلاء في بيئة Docker معزولة، وأعلنت في أبريل 2025 عن نتائج رائدة على SWE-bench Verified.',
+    leadAnswerBlock: '**OpenHands هي منصة مجانية ومفتوحة المصدر وذاتية الاستضافة لوكلاء البرمجة المستقلين — أُطلقت في الأصل باسم "OpenDevin" في مارس 2024 كبديل مفتوح لمنتج Devin الخاص من Cognition.** طورتها شركة All Hands AI (بدعم جولة تمويل تأسيسي بقيمة 5 ملايين دولار) وصدرت بموجب ترخيص MIT، وتُشغّل الوكلاء مباشرة على جهازك افتراضيًا (مع عزل Docker اختياري)، وأعلنت في أبريل 2025 عن نتائج رائدة على SWE-bench Verified.',
     quickAnswerTop: {
       ar: {
         question: 'ما هي OpenHands وهل هي مجانية؟',
-        answer: 'OpenHands منصة مجانية ومفتوحة المصدر (بترخيص MIT) وذاتية الاستضافة لوكلاء البرمجة المستقلين، تُشغَّل عبر واجهة ويب أو واجهة طرفية (terminal) أو CLI، داخل بيئة Docker معزولة. أُطلقت باسم "OpenDevin" في مارس 2024 ثم أُعيدت تسميتها لاحقًا. الاستضافة الذاتية مجانية بالكامل؛ كما تقدم All Hands AI نسخة سحابية مستضافة مجانية (محدودة بعشر محادثات يوميًا) وخطة Enterprise مدفوعة بسعر مخصص.',
+        answer: 'OpenHands منصة مجانية ومفتوحة المصدر (بترخيص MIT) وذاتية الاستضافة لوكلاء البرمجة المستقلين، تُشغَّل عبر واجهة ويب أو واجهة طرفية (terminal) أو CLI. تعمل الوكلاء افتراضيًا على جهازك مباشرة، وعزل Docker اختياري. أُطلقت باسم "OpenDevin" في مارس 2024 ثم أُعيدت تسميتها لاحقًا. الاستضافة الذاتية مجانية بالكامل؛ كما تقدم All Hands AI نسخة سحابية مستضافة مجانية (محدودة بعشر محادثات يوميًا) وخطة Enterprise مدفوعة بسعر مخصص.',
         bullets: [
           'منصة مجانية ومفتوحة المصدر (ترخيص MIT) وذاتية الاستضافة لوكلاء البرمجة المستقلين',
           'أُطلقت في الأصل باسم "OpenDevin" في مارس 2024، ثم أُعيدت تسميتها لاحقًا إلى OpenHands',
@@ -1802,7 +1802,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'أكثر من 86,000 نجمة على GitHub وأكثر من 11,000 نسخة متفرعة (fork) وقت إعداد هذه المراجعة',
           'نتائج رائدة أُعلن عنها على SWE-bench Verified بتاريخ 17 أبريل 2025',
         ],
-        updatedDate: '2026-09',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -1825,7 +1825,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         isTldr: true,
         snippetBlocks: [
           { type: 'one-sentence', text: 'OpenHands منصة مجانية ومفتوحة المصدر (MIT) وذاتية الاستضافة لوكلاء البرمجة المستقلين، أُطلقت في الأصل باسم "OpenDevin" في مارس 2024، طورتها All Hands AI بجولة تمويل تأسيسي بقيمة 5 ملايين دولار، وتضم أكثر من 86,000 نجمة على GitHub ونتيجة رائدة على SWE-bench Verified أُعلن عنها في 17 أبريل 2025.' },
-          { type: 'plain-terms', text: 'OpenHands برنامج مجاني تُشغّله على جهازك الخاص (عبر Docker) ويمنحك وكيل ذكاء اصطناعي قادرًا على كتابة الكود وتنفيذ الأوامر واستخدام متصفح — بروح مشابهة لوكيل "Devin" الخاص، لكنه مفتوح المصدر. كان اسمه في الأصل OpenDevin. تُحضر مفتاح API الخاص بك لنموذج الذكاء الاصطناعي (Claude أو GPT أو غيرهما)؛ كما تقدم الشركة التي تقف خلفه نسخة سحابية مدفوعة اختيارية.' },
+          { type: 'plain-terms', text: 'OpenHands برنامج مجاني تُشغّله على جهازك الخاص ويمنحك وكيل ذكاء اصطناعي قادرًا على كتابة الكود وتنفيذ الأوامر واستخدام متصفح — بروح مشابهة لوكيل "Devin" الخاص، لكنه مفتوح المصدر. يستطيع الوكيل افتراضيًا الوصول إلى جميع ملفاتك، ويمكنك بدلًا من ذلك عزله داخل Docker. كان اسمه في الأصل OpenDevin. تُحضر مفتاح API الخاص بك لنموذج الذكاء الاصطناعي (Claude أو GPT أو غيرهما)؛ كما تقدم الشركة التي تقف خلفه نسخة سحابية مدفوعة اختيارية.' },
         ],
         items: [
           'OpenHands ([openhands.dev](https://www.openhands.dev)) منصة مجانية ومفتوحة المصدر وذاتية الاستضافة لوكلاء البرمجة المستقلين',
@@ -1856,9 +1856,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       whatItDoes: {
         id: 'what-openhands-does',
         title: 'ماذا تفعل OpenHands فعليًا؟',
-        content: '**تُشغّل OpenHands وكيل برمجة مستقلًا في بيئة Docker معزولة، حيث يمكنه كتابة الكود وتعديله، وتنفيذ أوامر shell، واستخدام متصفح لإنجاز مهام هندسة برمجيات متعددة الخطوات.** يمكن للإصدارات الأحدث من OpenHands أيضًا تنسيق وكلاء برمجة آخرين (مثل Claude Code أو Codex أو Gemini CLI) بدلًا من تشغيل وكيلها الخاص فقط.',
+        content: '**تُشغّل OpenHands وكيل برمجة مستقلًا يستطيع كتابة الكود وتعديله، وتنفيذ أوامر shell، واستخدام متصفح لإنجاز مهام هندسة برمجيات متعددة الخطوات.** يعمل خادم الوكيل افتراضيًا على جهازك مباشرة مع وصول كامل إلى نظام الملفات، وعزل Docker اختياري. يمكن للإصدارات الأحدث من OpenHands أيضًا تنسيق وكلاء برمجة آخرين (مثل Claude Code أو Codex أو Gemini CLI) بدلًا من تشغيل وكيلها الخاص فقط.',
         items: [
-          'تنفيذ معزول (sandbox): يعمل كل وكيل بنظام ملفات وshell ومتصفح ومحرر معزولين خاصين به داخل Docker، مما يقلل (دون إزالة) خطر تنفيذ كود عشوائي',
+          'عزل اختياري: شغّل المنظومة كلها داخل حاوية Docker، أو خصّص لكل محادثة حاوية مستقلة، مما يقلل (دون إزالة) خطر تنفيذ كود عشوائي',
           'استخدام المتصفح: يمكن للوكلاء تصفح الويب كجزء من إنجاز مهمة ما',
           'مستقلة عن النموذج: وصول بنظام إحضار مفتاح API الخاص بك إلى نماذج مثل Claude وGPT؛ لم تتمكن هذه المراجعة من تأكيد تكامل صريح ومسمّى رسميًا لنموذج محلي (مثل Ollama) من مصدر أساسي — تحقق مباشرة من الدعم الحالي للنماذج المحلية قبل افتراض ذلك',
           'تنسيق متعدد الوكلاء: يمكن لإصدارات OpenHands الأحدث تشغيل وكيلها الخاص جنبًا إلى جنب مع وكلاء برمجة آخرين (Claude Code وCodex وGemini CLI)',
@@ -1896,7 +1896,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       downloadLinks: {
         id: 'download-links',
         title: 'تنزيل وتثبيت OpenHands',
-        content: '**تُثبَّت OpenHands مجانًا عبر Docker للاستضافة الذاتية؛ كما يتوفر خيار مستضاف سحابيًا دون إعداد محلي.**',
+        content: '**تُثبَّت OpenHands مجانًا للاستضافة الذاتية عبر npm أو Docker؛ كما يتوفر خيار مستضاف سحابيًا دون إعداد محلي.**',
         rows: [
           { 'Source': 'مستودع GitHub (الكود المصدري، MIT)', 'Link': '[github.com/OpenHands/OpenHands](https://github.com/OpenHands/OpenHands)' },
           { 'Source': 'الموقع الرسمي', 'Link': '[openhands.dev](https://www.openhands.dev)' },
@@ -1904,18 +1904,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Source': 'النسخة السحابية المستضافة', 'Link': '[openhands.dev/pricing](https://www.openhands.dev/pricing)' },
         ],
         columns: ['Source', 'Link'],
-        note: 'تتطلب الاستضافة الذاتية Docker، ولقدرة وكيل ذات معنى، مفتاح API لنموذج قادر (يُستخدم Claude أو GPT عادةً) — احتسب تكلفة الرموز (tokens) لذلك النموذج بشكل منفصل عن OpenHands نفسها، التي هي مجانية.',
+        note: 'يتطلب التثبيت عبر npm إصدار Node.js 24 أو أحدث وأداة uv، ويعمل دون عزل؛ للعزل استخدم خيارات Docker. ولقدرة وكيل ذات معنى تحتاج أيضًا إلى مفتاح API لنموذج قادر (يُستخدم Claude أو GPT عادةً) — احتسب تكلفة الرموز (tokens) لذلك النموذج بشكل منفصل عن OpenHands نفسها، التي هي مجانية.',
       },
       whoShouldUse: {
         id: 'who-should-use',
         title: 'من يجب أن يستخدم OpenHands؟',
-        content: 'تناسب OpenHands المطورين والفرق الذين يريدون وكيل برمجة مستقلًا مجانيًا ومفتوح المصدر وذاتي الاستضافة، ومرتاحين لعمليات قائمة على Docker.',
+        content: 'تناسب OpenHands المطورين والفرق الذين يريدون وكيل برمجة مستقلًا مجانيًا ومفتوح المصدر وذاتي الاستضافة، ويستطيعون تشغيله على بنيتهم التحتية، ويُفضَّل داخل بيئة Docker معزولة.',
         subsections: [
           {
             title: 'استخدم OpenHands إذا كنت',
             list: [
               'تريد بديلًا مجانيًا ومفتوح المصدر (MIT) وذاتي الاستضافة لوكيل برمجة مستقل خاص مثل Devin',
-              'مرتاحًا للنشر القائم على Docker وتنفيذ الوكيل المعزول',
+              'مرتاحًا للاستضافة الذاتية ولإعداد Docker عندما يجب عزل الوكيل',
               'تريد إحضار مفتاح API الخاص بك للنموذج بدلًا من الاعتماد على النموذج المجمّع من مزوّد واحد',
               'مهتمًا بأداء رائد على معايير البرمجة الوكيلية وتريد استضافة هذه القدرة ذاتيًا',
               'تحتاج إلى خيار نشر داخلي أو في VPC خاصة، ومستعد للنظر في مستوى Enterprise لذلك',
@@ -1925,7 +1925,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             title: 'ابحث في مكان آخر إذا كنت',
             list: [
               'تريد تجربة بلا إعداد وأصلية في IDE — OpenHands ليست إضافة رسمية لـ VS Code/JetBrains؛ يوجد فقط تكامل غير رسمي مجتمعي لـ VS Code',
-              'غير مرتاح لتشغيل Docker أو إدارة بنية تحتية ذاتية الاستضافة',
+              'لا تريد إدارة بنية تحتية ذاتية الاستضافة، أو لا يمكنك استخدام Docker مع حاجتك إلى عزل الوكيل عن ملفاتك',
               'تحتاج إلى تكاليف API منخفضة ويمكن التنبؤ بها — يمكن للوكلاء المستقلين متعددي الخطوات إجراء العديد من استدعاءات النموذج لكل مهمة، وتزداد التكاليف مع الاستخدام',
               'تحتاج إلى دعم Enterprise مضمون دون التواصل مباشرة مع All Hands AI — تحقق من شروط Enterprise الحالية قبل الالتزام',
             ],
@@ -1938,7 +1938,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: '**لا تناسب OpenHands إذا كنت تريد أداة بلا عمليات تشغيلية وأصلية في IDE، أو إذا كنت غير مرتاح لتنفيذ كود من إنشاء وكيل، حتى لو كان معزولًا.**',
         items: [
           'ليست أصلية في IDE افتراضيًا — لا توجد إضافة رسمية لـ VS Code أو JetBrains؛ يوجد فقط تكامل غير رسمي مجتمعي لـ VS Code',
-          'ليست بلا عمليات تشغيلية — تتطلب الاستضافة الذاتية Docker وبعض الإلمام التشغيلي؛ تقلل العزلة (sandboxing) من خطر تشغيل كود من إنشاء وكيل لكنها لا تزيله',
+          'ليست بلا عمليات تشغيلية — تتطلب الاستضافة الذاتية بعض الإلمام التشغيلي؛ الإعداد الافتراضي بلا عزل، وعزل Docker يقلل خطر تشغيل كود من إنشاء وكيل لكنه لا يزيله',
           'لا تضمن تكلفة منخفضة — كأداة وكيلية يمكنها تنفيذ العديد من الخطوات المستقلة، يمكن أن تتراكم تكاليف API لمزوّد النموذج المختار لكل مهمة',
           'ليست محصنة ضد مشاكل المهام طويلة المدى — وفق نقاشات تقنية من طرف ثالث، يمكن أن تعاني المهام متعددة المستودعات أو الطويلة جدًا من تجزّؤ السياق، وقد يتبع الوكلاء نهجًا خاطئًا قبل تدخل إنسان',
           'ليست نفس المشروع الخاص بخط أنابيب "OpenHands" غير المرتبط للتعلم المعزز التابع لـ Sky Computing Lab في جامعة كاليفورنيا في بيركلي — لا تخلط بين الاثنين عند البحث',
@@ -1984,14 +1984,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'faq',
         title: 'الأسئلة الشائعة',
         faqs: [
-          { q: 'ما هي OpenHands؟', a: 'OpenHands ([openhands.dev](https://www.openhands.dev)) منصة مجانية ومفتوحة المصدر (MIT) وذاتية الاستضافة لوكلاء البرمجة المستقلين، تُشغَّل عبر واجهة ويب أو واجهة طرفية أو CLI في بيئة Docker معزولة.' },
+          { q: 'ما هي OpenHands؟', a: 'OpenHands ([openhands.dev](https://www.openhands.dev)) منصة مجانية ومفتوحة المصدر (MIT) وذاتية الاستضافة لوكلاء البرمجة المستقلين، تُشغَّل عبر واجهة ويب أو واجهة طرفية أو CLI؛ تعمل الوكلاء افتراضيًا على الجهاز مباشرة، مع عزل Docker اختياري.' },
           { q: 'هل OpenHands هي نفسها OpenDevin؟', a: 'نعم. أُطلقت OpenHands باسم "OpenDevin" في 12 مارس 2024، كبديل مفتوح المصدر لوكيل Devin الخاص من Cognition، ثم أُعيدت تسميتها لاحقًا إلى OpenHands.' },
           { q: 'هل OpenHands مجانية؟', a: 'الاستضافة الذاتية مجانية بالكامل ومفتوحة المصدر. كما تقدم All Hands AI نسخة سحابية مستضافة مجانية (محدودة بعشر محادثات يوميًا)، ومستوى اشتراك مدفوع، ومستوى Enterprise بسعر مخصص.' },
           { q: 'من أسس OpenHands / All Hands AI؟', a: 'تقودها الرئيس التنفيذي Robert Brennan، مع Xingyao Wang وGraham Neubig (أستاذ في جامعة كارنيجي ميلون) ضمن قيادتها. جمعت الشركة جولة تمويل تأسيسي بقيمة 5 ملايين دولار أُعلنت في 5 سبتمبر 2024.' },
           { q: 'كيف يكون أداء OpenHands على معايير البرمجة؟', a: 'أعلنت OpenHands عن نتائج رائدة على SWE-bench Verified في 17 أبريل 2025، باستخدام توسيع وقت الاستدلال ونموذج ناقد، كما استُشهد بها كأداء متميز على LiveSWEBench وMulti-SWE-Bench. لا تكرر هذه المراجعة نسبة مئوية دقيقة، والتي ينبغي التحقق منها على مدونة OpenHands نفسها.' },
           { q: 'هل لدى OpenHands إضافة لـ VS Code؟', a: 'لا توجد إضافة رسمية. يوجد تكامل غير رسمي مجتمعي لـ VS Code، طوّره مطور مستقل، وليس مصانًا رسميًا من قبل All Hands AI.' },
           { q: 'هل OpenHands هي نفسها مشروع OpenHands التابع لجامعة كاليفورنيا في بيركلي؟', a: 'لا. يستخدم خط أنابيب منفصل وغير مرتبط لتدريب التعلم المعزز، مرتبط بـ Sky Computing Lab في جامعة كاليفورنيا في بيركلي، اسم "OpenHands" أيضًا — إنه قاعدة كود وشركة مختلفتان.' },
-          { q: 'هل تشغيل OpenHands آمن، بما أنها تنفذ الكود بشكل مستقل؟', a: 'تُشغّل OpenHands الوكلاء في بيئة Docker معزولة، ما يقلل خطر تنفيذ كود من إنشاء وكيل دون إزالته — وفق تحليلات تقنية من طرف ثالث، لا تُعد العزلة ضمانًا كاملًا للأمان ضد سلوك عدائي أو غير متوقع من الوكيل.' },
+          { q: 'هل تشغيل OpenHands آمن، بما أنها تنفذ الكود بشكل مستقل؟', a: 'تُشغّل OpenHands الوكلاء افتراضيًا على جهازك مباشرة مع وصول كامل إلى نظام الملفات، لذا توخَّ الحذر. يقلل عزل Docker الاختياري خطر تنفيذ كود من إنشاء وكيل دون إزالته — وفق تحليلات تقنية من طرف ثالث، لا تُعد العزلة ضمانًا كاملًا للأمان ضد سلوك عدائي أو غير متوقع من الوكيل.' },
           { q: 'هل تدعم OpenHands النماذج المحلية؟', a: 'لم تتمكن هذه المراجعة من تأكيد تكامل صريح ومسمّى رسميًا لنموذج محلي (مثل Ollama) من مصدر أساسي — تحقق مباشرة على openhands.dev من الدعم الحالي للنماذج قبل افتراض التوافق مع النماذج المحلية.' },
           { q: 'هل اختبرت PromptQuorum ادعاءات OpenHands بشكل مستقل؟', a: 'تستند هذه المراجعة إلى موقع OpenHands نفسه، ومستودعها على GitHub، ومنشورات مدونتها، وورقة تقنية منشورة، بدلًا من اختبارات معيارية عملية أجرتها PromptQuorum.' },
         ],
@@ -2026,13 +2026,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-03-05',
     publishDate: '2026-09-05',
-    dateModified: '2026-09-05',
+    dateModified: '2026-12-12',
     educationalLevel: 'Advanced',
     audience: '무료이고 오픈소스이며 자체 호스팅이 가능한 자율 코딩 에이전트 플랫폼을 원하는 개발자',
     primaryTerm: 'OpenHands',
     title: 'OpenHands 리뷰: Devin에 대한 오픈소스 답변',
     seoTitle: 'OpenHands 리뷰 2026: 오픈소스 AI 코딩 에이전트',
-    intro: 'OpenHands([openhands.dev](https://www.openhands.dev))는 무료이고 오픈소스이며 자체 호스팅이 가능한 자율 코딩 에이전트 플랫폼으로, 2024년 3월 "OpenDevin"이라는 이름으로 Cognition의 독점 제품 Devin에 대한 개방형 대안으로 처음 출시되었습니다. All Hands AI가 개발했으며, 500만 달러 규모의 시드 투자를 받았습니다. 사용자 자신의 에이전트(또는 Claude Code, Codex, Gemini CLI)를 샌드박스화된 Docker 환경에서 실행할 수 있으며, 2025년 4월 SWE-bench Verified에서 최고 수준의 결과를 보고했습니다. 이 리뷰는 OpenHands가 무엇을 하는지, 비용은 얼마인지, 누가 자체 호스팅하기에 적합한지를 다룹니다.',
+    intro: 'OpenHands([openhands.dev](https://www.openhands.dev))는 무료이고 오픈소스이며 자체 호스팅이 가능한 자율 코딩 에이전트 플랫폼으로, 2024년 3월 "OpenDevin"이라는 이름으로 Cognition의 독점 제품 Devin에 대한 개방형 대안으로 처음 출시되었습니다. All Hands AI가 개발했으며, 500만 달러 규모의 시드 투자를 받았습니다. 사용자 자신의 에이전트(또는 Claude Code, Codex, Gemini CLI)를 기본적으로는 내 컴퓨터에서 직접, 또는 선택 사항인 Docker 샌드박스에서 실행할 수 있으며, 2025년 4월 SWE-bench Verified에서 최고 수준의 결과를 보고했습니다. 이 리뷰는 OpenHands가 무엇을 하는지, 비용은 얼마인지, 누가 자체 호스팅하기에 적합한지를 다룹니다.',
     metaDescription: 'OpenHands는 GitHub 스타 86,000개 이상을 보유한, 무료이고 오픈소스이며 자체 호스팅이 가능한 자율 코딩 에이전트 플랫폼입니다. 무엇을 하는지, 자체 호스팅에 필요한 것, SWE-bench 결과를 정리했습니다.',
     readTime: '9분 읽기',
     targetKeywords: [
@@ -2042,11 +2042,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'OpenHands SWE-bench',
       '자체 호스팅 AI 코딩 에이전트',
     ],
-    leadAnswerBlock: '**OpenHands는 무료이고 오픈소스이며 자체 호스팅이 가능한 자율 코딩 에이전트 플랫폼입니다 — 2024년 3월 "OpenDevin"이라는 이름으로 Cognition의 독점 제품 Devin에 대한 개방형 대안으로 처음 출시되었습니다.** All Hands AI(500만 달러 규모의 시드 투자를 받음)가 개발했으며 MIT 라이선스로 배포되고, 샌드박스화된 Docker 환경에서 에이전트를 실행하며, 2025년 4월 SWE-bench Verified에서 최고 수준의 결과를 보고했습니다.',
+    leadAnswerBlock: '**OpenHands는 무료이고 오픈소스이며 자체 호스팅이 가능한 자율 코딩 에이전트 플랫폼입니다 — 2024년 3월 "OpenDevin"이라는 이름으로 Cognition의 독점 제품 Devin에 대한 개방형 대안으로 처음 출시되었습니다.** All Hands AI(500만 달러 규모의 시드 투자를 받음)가 개발했으며 MIT 라이선스로 배포되고, 기본적으로 내 컴퓨터에서 직접 에이전트를 실행하며(Docker 샌드박스는 선택 사항), 2025년 4월 SWE-bench Verified에서 최고 수준의 결과를 보고했습니다.',
     quickAnswerTop: {
       ko: {
         question: 'OpenHands란 무엇이며 무료입니까?',
-        answer: 'OpenHands는 무료이고 오픈소스(MIT 라이선스)이며 자체 호스팅이 가능한 자율 코딩 에이전트 플랫폼으로, 웹 GUI, 터미널 UI, 또는 CLI를 통해 샌드박스화된 Docker 환경에서 실행됩니다. 2024년 3월 "OpenDevin"으로 출시되었다가 이후 이름이 변경되었습니다. 자체 호스팅은 완전히 무료입니다. All Hands AI는 무료 호스팅 클라우드 버전(하루 10회 대화로 제한)과 맞춤 가격의 유료 Enterprise 등급도 제공합니다.',
+        answer: 'OpenHands는 무료이고 오픈소스(MIT 라이선스)이며 자체 호스팅이 가능한 자율 코딩 에이전트 플랫폼으로, 웹 GUI, 터미널 UI, 또는 CLI를 통해 사용합니다. 에이전트는 기본적으로 내 컴퓨터에서 직접 실행되며 Docker 샌드박스는 선택 사항입니다. 2024년 3월 "OpenDevin"으로 출시되었다가 이후 이름이 변경되었습니다. 자체 호스팅은 완전히 무료입니다. All Hands AI는 무료 호스팅 클라우드 버전(하루 10회 대화로 제한)과 맞춤 가격의 유료 Enterprise 등급도 제공합니다.',
         bullets: [
           '무료이고 오픈소스(MIT 라이선스)이며 자체 호스팅이 가능한 자율 코딩 에이전트 플랫폼',
           '2024년 3월 "OpenDevin"으로 처음 출시되었다가 이후 OpenHands로 이름이 변경됨',
@@ -2054,7 +2054,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '이 리뷰 시점 기준 GitHub 스타 86,000개 이상, 포크 11,000개 이상',
           '2025년 4월 17일 발표된 SWE-bench Verified 최고 수준의 결과',
         ],
-        updatedDate: '2026-09',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -2077,7 +2077,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         isTldr: true,
         snippetBlocks: [
           { type: 'one-sentence', text: 'OpenHands는 무료이고 오픈소스(MIT)이며 자체 호스팅이 가능한 자율 코딩 에이전트 플랫폼으로, 2024년 3월 "OpenDevin"이라는 이름으로 처음 출시되었으며, All Hands AI가 500만 달러 규모의 시드 투자로 개발했고, GitHub 스타 86,000개 이상을 보유했으며, 2025년 4월 17일 SWE-bench Verified에서 최고 수준의 결과를 발표했습니다.' },
-          { type: 'plain-terms', text: 'OpenHands는 자신의 컴퓨터에서(Docker를 통해) 실행하는 무료 소프트웨어로, 코드를 작성하고, 명령을 실행하고, 브라우저를 사용할 수 있는 AI 에이전트를 제공합니다 — 정신적으로는 독점 제품인 "Devin" 에이전트와 비슷하지만 오픈소스입니다. 원래 이름은 OpenDevin이었습니다. 사용자는 자신의 AI 모델 API 키(Claude, GPT, 또는 다른 것)를 직접 준비해야 합니다. 이 프로젝트를 만든 회사는 선택적으로 유료 클라우드 호스팅 버전도 제공합니다.' },
+          { type: 'plain-terms', text: 'OpenHands는 자신의 컴퓨터에서 실행하는 무료 소프트웨어로, 코드를 작성하고, 명령을 실행하고, 브라우저를 사용할 수 있는 AI 에이전트를 제공합니다 — 정신적으로는 독점 제품인 "Devin" 에이전트와 비슷하지만 오픈소스입니다. 기본적으로 에이전트는 모든 파일에 접근할 수 있으며, 대신 Docker 샌드박스에 가둘 수도 있습니다. 원래 이름은 OpenDevin이었습니다. 사용자는 자신의 AI 모델 API 키(Claude, GPT, 또는 다른 것)를 직접 준비해야 합니다. 이 프로젝트를 만든 회사는 선택적으로 유료 클라우드 호스팅 버전도 제공합니다.' },
         ],
         items: [
           'OpenHands([openhands.dev](https://www.openhands.dev))는 무료이고 오픈소스이며 자체 호스팅이 가능한 자율 코딩 에이전트 플랫폼입니다',
@@ -2108,9 +2108,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       whatItDoes: {
         id: 'what-openhands-does',
         title: 'OpenHands는 실제로 무엇을 합니까?',
-        content: '**OpenHands는 샌드박스화된 Docker 환경에서 자율 코딩 에이전트를 실행하며, 이 에이전트는 코드를 작성하고 편집하고, 셸 명령을 실행하고, 여러 단계로 이루어진 소프트웨어 엔지니어링 작업을 완료하기 위해 브라우저를 사용할 수 있습니다.** 더 최신 버전의 OpenHands는 자체 에이전트만 실행하는 것이 아니라 다른 코딩 에이전트(Claude Code, Codex, Gemini CLI 등)를 오케스트레이션할 수도 있습니다.',
+        content: '**OpenHands는 자율 코딩 에이전트를 실행하며, 이 에이전트는 코드를 작성하고 편집하고, 셸 명령을 실행하고, 여러 단계로 이루어진 소프트웨어 엔지니어링 작업을 완료하기 위해 브라우저를 사용할 수 있습니다.** 기본적으로 에이전트 서버는 내 컴퓨터에서 직접 실행되며 파일 시스템 전체에 접근할 수 있습니다. Docker 샌드박스는 선택 사항입니다. 더 최신 버전의 OpenHands는 자체 에이전트만 실행하는 것이 아니라 다른 코딩 에이전트(Claude Code, Codex, Gemini CLI 등)를 오케스트레이션할 수도 있습니다.',
         items: [
-          '샌드박스 실행: 각 에이전트는 Docker 내에서 자체 격리된 파일 시스템, 셸, 브라우저, 편집기를 가지고 실행되어 임의 코드 실행 위험을 줄여줍니다(완전히 제거하지는 않습니다)',
+          '선택적 샌드박스: 전체 스택을 Docker 컨테이너에서 실행하거나 대화마다 별도 컨테이너를 부여할 수 있으며, 임의 코드 실행 위험을 줄여줍니다(완전히 제거하지는 않습니다)',
           '브라우저 사용: 에이전트는 작업을 완료하는 과정에서 웹을 탐색할 수 있습니다',
           '모델 독립성: Claude, GPT 같은 모델에 대해 자체 API 키를 사용하는 방식으로 접근합니다. 이 리뷰는 1차 출처로부터 명시적이고 공식적으로 명명된 로컬 모델(예: Ollama) 통합을 확인할 수 없었습니다 — 이를 가정하기 전에 현재 로컬 모델 지원 여부를 직접 확인하십시오',
           '다중 에이전트 오케스트레이션: 최신 OpenHands 릴리스는 자체 에이전트를 다른 코딩 에이전트(Claude Code, Codex, Gemini CLI)와 함께 실행할 수 있습니다',
@@ -2148,7 +2148,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       downloadLinks: {
         id: 'download-links',
         title: 'OpenHands 다운로드 및 설치',
-        content: '**OpenHands는 자체 호스팅을 위해 Docker를 통해 무료로 설치할 수 있으며, 로컬 설정 없이 사용할 수 있는 클라우드 호스팅 옵션도 있습니다.**',
+        content: '**OpenHands는 자체 호스팅용으로 npm 또는 Docker를 통해 무료로 설치할 수 있으며, 로컬 설정 없이 사용할 수 있는 클라우드 호스팅 옵션도 있습니다.**',
         rows: [
           { 'Source': 'GitHub 저장소(소스 코드, MIT)', 'Link': '[github.com/OpenHands/OpenHands](https://github.com/OpenHands/OpenHands)' },
           { 'Source': '공식 사이트', 'Link': '[openhands.dev](https://www.openhands.dev)' },
@@ -2156,18 +2156,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Source': '호스팅 클라우드 버전', 'Link': '[openhands.dev/pricing](https://www.openhands.dev/pricing)' },
         ],
         columns: ['Source', 'Link'],
-        note: '자체 호스팅에는 Docker가 필요하며, 의미 있는 에이전트 성능을 위해서는 성능이 우수한 모델(일반적으로 Claude나 GPT 사용)의 API 키가 필요합니다 — 해당 모델의 토큰당 비용은 무료인 OpenHands 자체와 별도로 예산을 책정하십시오.',
+        note: 'npm 설치에는 Node.js 24 이상과 uv가 필요하며 샌드박스 없이 실행됩니다. 격리가 필요하면 Docker 방식을 사용하십시오. 의미 있는 에이전트 성능을 위해서는 성능이 우수한 모델(일반적으로 Claude나 GPT 사용)의 API 키도 필요합니다 — 해당 모델의 토큰당 비용은 무료인 OpenHands 자체와 별도로 예산을 책정하십시오.',
       },
       whoShouldUse: {
         id: 'who-should-use',
         title: 'OpenHands는 누구에게 적합합니까?',
-        content: 'OpenHands는 무료이고 오픈소스이며 자체 호스팅이 가능한 자율 코딩 에이전트를 원하고, Docker 기반 운영에 익숙한 개발자와 팀에게 적합합니다.',
+        content: 'OpenHands는 무료이고 오픈소스이며 자체 호스팅이 가능한 자율 코딩 에이전트를 원하고, 자체 인프라에서(가급적 Docker 샌드박스 안에서) 운영할 수 있는 개발자와 팀에게 적합합니다.',
         subsections: [
           {
             title: '다음에 해당한다면 OpenHands를 사용하십시오',
             list: [
               'Devin과 같은 독점 자율 코딩 에이전트에 대한 무료, 오픈소스(MIT), 자체 호스팅 대안을 원하는 경우',
-              'Docker 기반 배포와 샌드박스화된 에이전트 실행에 익숙한 경우',
+              '자체 호스팅에 익숙하고, 에이전트를 격리해야 할 때 Docker를 설정할 수 있는 경우',
               '단일 공급업체의 번들 모델에 의존하기보다 자체 모델 API 키를 사용하고 싶은 경우',
               '최고 수준의 에이전트형 코딩 벤치마크 성능에 관심이 있고 이 기능을 자체 호스팅하고 싶은 경우',
               '온프레미스 또는 프라이빗 VPC 배포 옵션이 필요하고, 이를 위해 Enterprise 등급을 고려할 의향이 있는 경우',
@@ -2177,7 +2177,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             title: '다음에 해당한다면 다른 옵션을 찾아보십시오',
             list: [
               '설정이 필요 없는 IDE 네이티브 경험을 원하는 경우 — OpenHands는 공식 VS Code/JetBrains 확장 프로그램이 아니며, 커뮤니티가 만든 비공식 VS Code 통합만 존재합니다',
-              'Docker를 실행하거나 자체 호스팅 인프라를 관리하는 것이 편하지 않은 경우',
+              '자체 호스팅 인프라를 관리하고 싶지 않거나, Docker를 쓸 수 없는데 에이전트를 파일에서 격리해야 하는 경우',
               '예측 가능하고 낮은 API 비용이 필요한 경우 — 자율적인 다단계 에이전트는 작업당 많은 모델 호출을 할 수 있으며, 비용은 사용량에 따라 증가합니다',
               'All Hands AI에 직접 연락하지 않고도 보장된 Enterprise 지원이 필요한 경우 — 계약 전에 현재의 Enterprise 조건을 확인하십시오',
             ],
@@ -2190,7 +2190,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: '**제로 운영(zero-ops), IDE 네이티브 도구를 원하거나 샌드박스화되어 있더라도 에이전트가 생성한 코드를 실행하는 것이 불편하다면 OpenHands는 적합하지 않습니다.**',
         items: [
           '기본적으로 IDE 네이티브가 아닙니다 — 공식 VS Code 또는 JetBrains 확장 프로그램이 없으며, 커뮤니티가 만든 비공식 VS Code 통합만 존재합니다',
-          '제로 운영이 아닙니다 — 자체 호스팅에는 Docker와 어느 정도의 운영 숙련도가 필요합니다. 샌드박스화는 에이전트가 생성한 코드를 실행하는 위험을 줄이지만 완전히 없애지는 못합니다',
+          '제로 운영이 아닙니다 — 자체 호스팅에는 어느 정도의 운영 숙련도가 필요합니다. 기본 구성에는 샌드박스가 없으며, Docker 샌드박스는 에이전트가 생성한 코드를 실행하는 위험을 줄이지만 완전히 없애지는 못합니다',
           '낮은 비용을 보장하지 않습니다 — 많은 자율 단계를 수행할 수 있는 에이전트형 도구이므로, 선택한 모델 제공업체의 API 비용이 작업당 누적될 수 있습니다',
           '장기적인 작업 문제에 완전히 면역되어 있지 않습니다 — 제3자의 기술적 논의에 따르면, 여러 저장소에 걸친 작업이나 매우 긴 작업은 컨텍스트 파편화를 겪을 수 있으며, 사람이 개입하기 전에 에이전트가 잘못된 접근 방식을 계속 진행할 수 있습니다',
           '캘리포니아 대학교 버클리 캠퍼스 Sky Computing Lab의 무관한 강화학습 파이프라인 "OpenHands"와 동일한 프로젝트가 아닙니다 — 조사 시 두 프로젝트를 혼동하지 마십시오',
@@ -2236,14 +2236,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'faq',
         title: '자주 묻는 질문',
         faqs: [
-          { q: 'OpenHands란 무엇입니까?', a: 'OpenHands([openhands.dev](https://www.openhands.dev))는 무료이고 오픈소스(MIT)이며 자체 호스팅이 가능한 자율 코딩 에이전트 플랫폼으로, 웹 GUI, 터미널 UI, 또는 CLI를 통해 샌드박스화된 Docker 환경에서 실행됩니다.' },
+          { q: 'OpenHands란 무엇입니까?', a: 'OpenHands([openhands.dev](https://www.openhands.dev))는 무료이고 오픈소스(MIT)이며 자체 호스팅이 가능한 자율 코딩 에이전트 플랫폼으로, 웹 GUI, 터미널 UI, 또는 CLI를 통해 사용하며, 에이전트는 기본적으로 컴퓨터에서 직접 실행되고 Docker 샌드박스는 선택 사항입니다.' },
           { q: 'OpenHands는 OpenDevin과 같은 것입니까?', a: '예. OpenHands는 2024년 3월 12일 "OpenDevin"으로 출시되었으며, Cognition의 독점 제품 Devin 에이전트에 대한 오픈소스 대안이었고, 이후 OpenHands로 이름이 변경되었습니다.' },
           { q: 'OpenHands는 무료입니까?', a: '자체 호스팅은 완전히 무료이고 오픈소스입니다. All Hands AI는 무료 호스팅 클라우드 버전(하루 10회 대화로 제한), 유료 구독 등급, 맞춤 가격의 Enterprise 등급도 제공합니다.' },
           { q: 'OpenHands / All Hands AI를 누가 설립했습니까?', a: 'All Hands AI는 CEO Robert Brennan이 이끌며, Xingyao Wang과 Graham Neubig(카네기멜론 대학교 교수)이 경영진에 포함되어 있습니다. 이 회사는 2024년 9월 5일 발표된 500만 달러 규모의 시드 투자를 받았습니다.' },
           { q: 'OpenHands는 코딩 벤치마크에서 얼마나 좋은 성능을 보입니까?', a: 'OpenHands는 2025년 4월 17일, 추론 시점 확장과 크리틱 모델을 사용하여 SWE-bench Verified에서 최고 수준의 결과를 발표했으며, LiveSWEBench와 Multi-SWE-Bench에서도 최상위권 성과로 언급되었습니다. 이 리뷰는 정확한 백분율 수치를 반복하지 않으며, 이는 OpenHands 자체 블로그에서 확인해야 합니다.' },
           { q: 'OpenHands에는 VS Code 확장 프로그램이 있습니까?', a: '공식적인 것은 없습니다. 독립 개발자가 만든 비공식 VS Code 통합이 존재하며, All Hands AI가 공식적으로 유지 관리하는 것은 아닙니다.' },
           { q: 'OpenHands는 캘리포니아 대학교 버클리 캠퍼스의 OpenHands 프로젝트와 같은 것입니까?', a: '아닙니다. 캘리포니아 대학교 버클리 캠퍼스 Sky Computing Lab과 관련된, 무관한 별개의 강화학습 훈련 파이프라인도 "OpenHands"라는 이름을 사용합니다 — 이는 서로 다른 코드베이스이자 회사입니다.' },
-          { q: 'OpenHands가 자율적으로 코드를 실행한다는 점에서 실행해도 안전합니까?', a: 'OpenHands는 샌드박스화된 Docker 환경에서 에이전트를 실행하며, 이는 에이전트가 생성한 코드를 실행하는 위험을 줄이지만 완전히 없애지는 못합니다 — 제3자의 기술 분석에 따르면, 샌드박스화가 적대적이거나 예상치 못한 에이전트 동작에 대한 완전한 안전 보장은 아닙니다.' },
+          { q: 'OpenHands가 자율적으로 코드를 실행한다는 점에서 실행해도 안전합니까?', a: '기본적으로 OpenHands는 내 컴퓨터에서 직접 에이전트를 실행하며 파일 시스템 전체에 접근할 수 있으므로 주의해야 합니다. 선택 사항인 Docker 샌드박스는 에이전트가 생성한 코드를 실행하는 위험을 줄이지만 완전히 없애지는 못합니다 — 제3자의 기술 분석에 따르면, 샌드박스화가 적대적이거나 예상치 못한 에이전트 동작에 대한 완전한 안전 보장은 아닙니다.' },
           { q: 'OpenHands는 로컬 모델을 지원합니까?', a: '이 리뷰는 1차 출처로부터 명시적이고 공식적으로 명명된 로컬 모델(예: Ollama) 통합을 확인할 수 없었습니다 — 로컬 모델 호환성을 가정하기 전에 openhands.dev에서 현재의 모델 지원 여부를 직접 확인하십시오.' },
           { q: 'PromptQuorum이 OpenHands의 주장을 독립적으로 테스트했습니까?', a: '이 리뷰는 OpenHands 자체 사이트, GitHub 저장소, 블로그 게시물, 그리고 발표된 기술 논문을 기반으로 하며, PromptQuorum이 직접 실시한 실제 벤치마크에 기반한 것이 아닙니다.' },
         ],
