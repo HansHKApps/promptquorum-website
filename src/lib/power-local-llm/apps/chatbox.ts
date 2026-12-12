@@ -37,6 +37,6 @@ export const app: ToolRecord = {
   // Comparison attributes: each value verified against the project's official README/site and release notes (Ollama in README, MCP and file conversation in 1.21-1.24 notes) on 2026-11-19; a missing key = not stated there, never false.
   compare: { ollama: true, mcp: true, fileChat: true },
   lastVerifiedDate: null, // TODO: not derivable from source article
-  lastUpstreamUpdate: '2026-11-18', // GitHub API (latest release v1.24.4 on 2026-11-12, or last push 2026-11-18, whichever is newer), read 2026-11-19
+  lastUpstreamUpdate: '2026-12-11', // GitHub API, latest release v1.25.0 on 2026-12-11, read 2026-12-12
   lastUpstreamUpdateSource: 'https://github.com/chatboxai/chatbox',
 }
