@@ -7211,6 +7211,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "krita-ai-diffusion-review",
+        "title": "Krita AI Diffusion Review: Open-Source AI Painting Plugin",
+        "url": "/power-local-llm/krita-ai-diffusion-review",
+        "dateModified": "2026-12-12",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "local-ai-on-android-guide",
         "title": "Local AI on Android in 2026: What Is Possible, What Is Not, and the Apps We Cover",
         "url": "/power-local-llm/local-ai-on-android-guide",
@@ -7263,14 +7271,6 @@
         "title": "InvokeAI Review: Professional-Grade Stable Diffusion Studio",
         "url": "/power-local-llm/invokeai-review",
         "dateModified": "2026-12-11",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "easy-diffusion-review",
-        "title": "Easy Diffusion Review: One-Click Stable Diffusion for PC and Mac",
-        "url": "/power-local-llm/easy-diffusion-review",
-        "dateModified": "2026-12-07",
         "tier": "about"
       }
     ],
@@ -7631,17 +7631,17 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "comfyui-review",
-        "title": "ComfyUI Review: Free Node-Based UI for Stable Diffusion & Flux",
-        "url": "/power-local-llm/comfyui-review",
-        "dateModified": "2026-12-11",
+        "slug": "krita-ai-diffusion-review",
+        "title": "Krita AI Diffusion Review: Open-Source AI Painting Plugin",
+        "url": "/power-local-llm/krita-ai-diffusion-review",
+        "dateModified": "2026-12-12",
         "tier": "mentioned"
       },
       {
         "cluster": "power-local-llm",
-        "slug": "krita-ai-diffusion-review",
-        "title": "Krita AI Diffusion Review: Open-Source AI Painting Plugin",
-        "url": "/power-local-llm/krita-ai-diffusion-review",
+        "slug": "comfyui-review",
+        "title": "ComfyUI Review: Free Node-Based UI for Stable Diffusion & Flux",
+        "url": "/power-local-llm/comfyui-review",
         "dateModified": "2026-12-11",
         "tier": "mentioned"
       },
@@ -10860,7 +10860,7 @@
         "slug": "krita-ai-diffusion-review",
         "title": "Krita AI Diffusion Review: Open-Source AI Painting Plugin",
         "url": "/power-local-llm/krita-ai-diffusion-review",
-        "dateModified": "2026-12-11",
+        "dateModified": "2026-12-12",
         "tier": "about"
       },
       {
@@ -13142,7 +13142,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 20,
+    "totalCount": 21,
     "capped": true
   },
   "claude-code-local": {
