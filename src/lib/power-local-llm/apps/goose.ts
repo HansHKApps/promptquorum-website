@@ -35,7 +35,7 @@ export const app: ToolRecord = {
   // Comparison attributes: each value verified against the project's official README/site on 2026-09-21; a missing key = not stated there, never false.
   compare: { ollama: true, mcp: true, multiAgent: true },
   lastVerifiedDate: null, // TODO: not yet founder-verified
-  lastUpstreamUpdate: '2026-10-29', // GitHub API: latest release v1.57.0 (2026-10-28), last push 2026-10-29 (newer), read 2026-10-30
+  lastUpstreamUpdate: '2026-12-10', // GitHub release v1.63.0, read 2026-12-12
   lastUpstreamUpdateSource: 'https://github.com/aaif-goose/goose',
   reviewSlug: 'goose-review',
 }
