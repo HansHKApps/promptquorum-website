@@ -18,7 +18,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       current_benchmarks_used: ['SWE-bench', 'SWE-bench Verified', 'SWE-Bench Pro', 'SWE-bench Multilingual', 'LiveCodeBench', 'HumanEval', 'MATH'],
       theme: 'Best Models',
       title: 'Ollama Latest Version 2026: v0.40.5 + Best Models by Use Case',
-      dateModified: '2026-10-19',
+      dateModified: '2026-12-11',
       seoTitle: 'Ollama Latest Version 2026: v0.40.5 + 10 Best Models',
       intro: 'The current stable Ollama version is v0.40.5 (October 14, 2026), which adds NVIDIA Nemotron 3.5 Super and Bolt, decision-model support and updated llama.cpp and MLX engines; v0.40.6 is a pre-release. Since v0.33.1 in August, Ollama made MLX the default engine on Apple Silicon (v0.40.0) and added ChatGPT Desktop integration (v0.34.0). Best overall on consumer hardware is still Qwen3.8-27B (61.7 SWE-bench Pro as reported by Qwen, 18 GB download, fits a 24 GB card or 32 GB Mac); best for coding depends on your setup — see the use-case breakdown below.',
       metaDescription: 'Ollama\'s latest version is v0.40.5. See what changed since v0.33, the newest models (Nemotron 3.5, GLM-5.3, Granite 4.2) and which model is best for chat, coding and vision.',
@@ -439,6 +439,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
               q: 'Which Ollama models work best for Russian-language tasks?',
               a: 'Qwen3 / Qwen3.8 (`ollama run qwen3:8b` or `ollama run qwen3.8:27b`) and Mistral Small 3.1 (`ollama run mistral-small3.1`) both include Russian in their native multilingual training. This page does not rank the two for Russian, so test both on your own prompts. Neither is Russian-origin -- for regulatory data-residency requirements specific to Russia, check the model licence and your organization\'s compliance requirements separately, as this article does not cover Russian data-localization law.',
             },
+            { q: "Is there a newer Qwen model than the ones compared here?", a: "Yes. According to the [official Qwen4 repository](https://github.com/QwenLM/Qwen4), Qwen released the open weights of Qwen4-35B-A3B on 4 December 2026. This page's comparison was written before that release, and PromptQuorum has not tested Qwen4-35B-A3B." },
           ],
         },
         sources: {
@@ -955,6 +956,7 @@ schema: {
             { q: '¿Los modelos de código abierto en Ollama son realmente gratuitos para uso comercial?', a: 'La mayoría sí, pero no todos. Llama 3.x (Meta Llama Community Licence) restringe el uso comercial por encima de 700M de usuarios activos mensuales. Mistral Small 3.1, Qwen3 y Gemma 4 usan Apache 2.0 (completamente compatible con uso comercial); Gemma 2 y Gemma 3 usan los Términos de uso de Gemma de Google, que permiten el uso comercial bajo ciertas condiciones. Verifica siempre la licencia antes del despliegue empresarial -- consulta la página de Hugging Face del modelo o la entrada de la biblioteca de Ollama.' },
             { q: '¿Qué modelos de Ollama funcionan mejor para tareas en ruso?', a: 'Qwen3 / Qwen3.8 (`ollama run qwen3:8b` o `ollama run qwen3.8:27b`) y Mistral Small 3.1 (`ollama run mistral-small3.1`) incluyen ambos el ruso en su entrenamiento multilingüe nativo. Esta página no los clasifica para ruso; prueba ambos con tus propios prompts. Ninguno es de origen ruso.' },
             { q: '¿Cuáles son los mejores nuevos modelos de Ollama en julio de 2026?', a: 'Las últimas incorporaciones son la familia Nemotron 3.5 de NVIDIA (Lightning: MoE de 30B con 3B activos; Super: MoE visión-lenguaje de 120B con 12B activos y hasta 1M de tokens de contexto; Bolt: 74B con 9B activos para una GPU de 24 GB), junto con Laguna XS 2.1 (Poolside, OpenMDW-1.1 -- programación agéntica de largo alcance, SWE-bench Verified 70,9%, 33B/3B activos MoE) y Kimi K2.7 Code (Moonshot AI -- modelo agéntico enfocado en programación basado en Kimi K2.6). Se suman a la alineación establecida de 2026: Kimi K2.6 (Modified MIT, MoE de frontera para programación, SWE-Bench Pro 58.6), Qwen3.8-27B (mejor general en hardware de consumo, 61,7 SWE-bench Pro), GLM-5.3 (744B/40B activos MoE, MIT, SWE-Bench Pro 58.4) y gpt-oss:20b (mejor pequeño / 16 GB, ~o3-mini). Algunos modelos recién listados, como mistral-large-4 y beam, son solo en la nube (etiqueta `:cloud`) y no se ejecutan en local. Comandos: ollama run nemotron-3.5-lightning, ollama run nemotron-3.5-super, ollama run laguna-xs-2.1, ollama run kimi-k2.7-code:cloud, ollama run qwen3.8:27b.' },
+            { q: "¿Hay un modelo Qwen más reciente que los comparados aquí?", a: "Sí. Según el [repositorio oficial de Qwen4](https://github.com/QwenLM/Qwen4), Qwen publicó los pesos abiertos de Qwen4-35B-A3B el 4 de diciembre de 2026. La comparación de esta página se escribió antes de ese lanzamiento, y PromptQuorum no ha probado Qwen4-35B-A3B." },
           ],
         },
         sources: {
@@ -1487,6 +1489,7 @@ schema: {
             { q: 'Qual modelo Dolphin devo usar com o Ollama?', a: 'Use Dolphin 3.0 (`ollama pull dolphin3`), não o `dolphin-mistral` desatualizado de 2024. Dolphin 3.0 é mantido pela Cognitive Computations, construído sobre a base Llama 3.1, e não aplica filtragem de conteúdo — é um modelo de uso geral sem filtragem de conteúdo embutida; você é responsável pelo uso das saídas, e os termos da licença do Llama 3.1 se aplicam.' },
             { q: 'Qual é o nome oficial da empresa por trás do Ollama?', a: 'A empresa por trás do Ollama é a Ollama Inc. "Ollama" refere-se tanto à empresa quanto à ferramenta de linha de comando de código aberto e ao runtime de modelos que ela publica; a primeira versão pública do projeto, a v0.0.1, apareceu no GitHub em 8 de julho de 2023.' },
             { q: 'Quais modelos do Ollama funcionam melhor para tarefas em russo?', a: 'Qwen3/Qwen3.8 e Mistral Small 3.1 incluem russo em seu treinamento multilíngue nativo. Esta página não os classifica para russo; teste ambos com seus próprios prompts. Nenhum dos dois é de origem russa.' },
+            { q: "Existe um modelo Qwen mais novo do que os comparados aqui?", a: "Sim. Segundo o [repositório oficial do Qwen4](https://github.com/QwenLM/Qwen4), a Qwen publicou os pesos abertos do Qwen4-35B-A3B em 4 de dezembro de 2026. A comparação desta página foi escrita antes desse lançamento, e a PromptQuorum não testou o Qwen4-35B-A3B." },
           ],
         },
         sources: {
@@ -1861,6 +1864,7 @@ ollama run -m deepseek-r1:7b "Lösen Sie 2^10"
               q: 'Ist Ollama mit Open-Source-Modellen für den deutschen Mittelstand geeignet?',
               a: 'Ja, in vielen Fällen. Kleine und mittlere Unternehmen (KMU) in Deutschland können profitieren von: Datensouveränität (kein Cloud-Vendor Lock-in), Unterstützung bei der Umsetzung von IT-Sicherheitsstandards wie dem BSI IT-Grundschutz (die Erfüllung hängt von Ihrer Gesamtkonfiguration ab; keine Rechtsberatung), Skalierbarkeit auf Standard-Hardware und Einsparungen durch entfallende API-Gebühren. Qwen3 8B läuft auf einer typischen Office-GPU; Llama 3.1 8B kommt häufig für interne Tools, Customer-Service-Automation und Dokumentenverarbeitung zum Einsatz.',
             },
+            { q: "Gibt es ein neueres Qwen-Modell als die hier verglichenen?", a: "Ja. Laut dem [offiziellen Qwen4-Repository](https://github.com/QwenLM/Qwen4) hat Qwen am 4. Dezember 2026 die offenen Gewichte von Qwen4-35B-A3B veröffentlicht. Der Vergleich auf dieser Seite entstand vor dieser Veröffentlichung, und PromptQuorum hat Qwen4-35B-A3B nicht getestet." },
           ],
         },
         relatedReading: {
@@ -2393,6 +2397,7 @@ ollama run -m deepseek-r1:7b "Résoudre 2^10"
               q: 'Quels modèles Ollama fonctionnent le mieux pour les tâches en russe ?',
               a: 'Qwen3 / Qwen3.8 et Mistral Small 3.1 incluent tous deux le russe dans leurs données d\'entraînement multilingues natives. Cette page ne les classe pas pour le russe ; testez les deux avec vos propres prompts. Aucun des deux n\'est d\'origine russe.',
             },
+            { q: "Existe-t-il un modèle Qwen plus récent que ceux comparés ici ?", a: "Oui. Selon le [dépôt officiel Qwen4](https://github.com/QwenLM/Qwen4), Qwen a publié les poids ouverts de Qwen4-35B-A3B le 4 décembre 2026. La comparaison de cette page a été rédigée avant cette publication, et PromptQuorum n'a pas testé Qwen4-35B-A3B." },
           ],
         },
         relatedReading: {
@@ -2941,6 +2946,7 @@ ollama run -m deepseek-r1:7b "2^10を解く"
               q: 'OllamaでどのDolphinモデルを使うべきですか？',
               a: '`ollama pull dolphin3`（Dolphin 3.0）を使用してください。Cognitive Computationsが保守する現行版で、Llama 3.1をベースにコンテンツフィルタリングなしで構築されています。旧版の`dolphin-mistral`は2024年リリースで更新が止まっています。組み込みの安全フィルタがないため、出力の利用についてはご自身が責任を負い、Llama 3.1のライセンス条件が適用されます。',
             },
+            { q: "ここで比較しているモデルより新しいQwenモデルはありますか？", a: "はい。[Qwen4の公式リポジトリ](https://github.com/QwenLM/Qwen4)によると、Qwenは2026年12月4日にQwen4-35B-A3Bのオープンウェイトを公開しました。このページの比較はその公開前に書かれたもので、PromptQuorumはQwen4-35B-A3Bをテストしていません。" },
           ],
         },
         relatedReading: {
@@ -3440,6 +3446,7 @@ schema: {
               q: '哪些Ollama模型最适合俄语任务？',
               a: 'Qwen3/Qwen 3.6和Mistral Small 3.1的原生多语言训练均包含俄语；本页不对二者的俄语表现排序；请用你自己的提示词分别测试。',
             },
+            { q: "有没有比这里对比的更新的 Qwen 模型？", a: "有。据 [Qwen4 官方仓库](https://github.com/QwenLM/Qwen4)，Qwen 于 2026年12月4日发布了 Qwen4-35B-A3B 的开放权重。本页的对比写于该发布之前，PromptQuorum 未测试 Qwen4-35B-A3B。" },
           ],
         },
         relatedReading: {
@@ -3987,6 +3994,7 @@ schema: {
               q: '러시아어 작업에 가장 적합한 Ollama 모델은 무엇입니까?',
               a: 'Qwen3 / Qwen3.8(`ollama run qwen3:8b` 또는 `ollama run qwen3.8:27b`)과 Mistral Small 3.1(`ollama run mistral-small3.1`) 모두 네이티브 다국어 학습 데이터에 러시아어를 포함합니다. 이 페이지는 러시아어 성능 순위를 매기지 않습니다. 직접 작성한 프롬프트로 두 모델을 모두 시험해 보십시오. 두 모델 모두 러시아 출신은 아닙니다 -- 러시아에 특화된 규제상 데이터 거주 요건이 있는 경우, 모델 라이선스와 조직의 컴플라이언스 요구 사항을 별도로 확인하십시오. 이 문서는 러시아 데이터 현지화 법률을 다루지 않습니다.',
             },
+            { q: "여기서 비교한 모델보다 더 새로운 Qwen 모델이 있나요?", a: "네. [Qwen4 공식 저장소](https://github.com/QwenLM/Qwen4)에 따르면 Qwen은 2026년 12월 4일 Qwen4-35B-A3B의 오픈 웨이트를 공개했습니다. 이 페이지의 비교는 그 공개 이전에 작성되었으며 PromptQuorum은 Qwen4-35B-A3B를 테스트하지 않았습니다." },
           ],
         },
         sources: {
@@ -4377,6 +4385,7 @@ schema: {
               q: 'ما هي أفضل نماذج Ollama لمهام اللغة الروسية؟',
               a: 'يتضمن كل من Qwen3 / Qwen3.8 (`ollama run qwen3:8b` أو `ollama run qwen3.8:27b`) وMistral Small 3.1 (`ollama run mistral-small3.1`) اللغة الروسية ضمن بيانات التدريب متعددة اللغات الأصلية لكل منهما. لا ترتّب هذه الصفحة النموذجين في اللغة الروسية؛ اختبر كليهما بمطالباتك الخاصة. لا ينتمي أي منهما لأصل روسي -- بالنسبة لمتطلبات إقامة البيانات التنظيمية الخاصة بروسيا، تحقّق من رخصة النموذج ومتطلبات الامتثال الخاصة بمؤسستك بشكل منفصل، إذ لا يتناول هذا المقال قانون توطين البيانات الروسي.',
             },
+            { q: "هل يوجد نموذج Qwen أحدث من النماذج المقارَنة هنا؟", a: "نعم. وفق [المستودع الرسمي لـ Qwen4](https://github.com/QwenLM/Qwen4)، نشرت Qwen الأوزان المفتوحة لنموذج Qwen4-35B-A3B في 4 ديسمبر 2026. كُتبت مقارنة هذه الصفحة قبل ذلك الإصدار، ولم تختبر PromptQuorum النموذج Qwen4-35B-A3B." },
           ],
         },
         sources: {
