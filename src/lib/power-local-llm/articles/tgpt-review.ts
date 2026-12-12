@@ -1012,7 +1012,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'ライセンス：GNU General Public License v3.0（GPLv3）、リポジトリのLICENSEファイルで確認済み',
           `規模：GitHubスター${st.ja('tgpt','bare')}超、フォーク370超。最新リリースv2.17.0は2026年12月6日、リポジトリの直近の更新は2026年12月12日`,
         ],
-        note: 'tgptのデフォルトが「Phind」というプロバイダーだとする古いサードパーティの主張は時代遅れです——プロジェクト自身のソースコードから直接確認できる現在のデフォルトプロバイダーは「opencode」です。Phindに関する主張を繰り返す場合は、必ず過去の情報であることを明記してください。',
+        note: 'tgptのデフォルトが「Phind」というプロバイダーだとする古いサードパーティの主張は時代遅れです——プロジェクト自身のソースコードから直接確認できる現在のデフォルトプロバイダーは「opencode」です。',
       },
       notChatgpt: {
         id: 'not-chatgpt',
@@ -1318,7 +1318,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '许可证：GNU通用公共许可证v3.0（GPLv3），已通过仓库的LICENSE文件确认',
           `规模：GitHub星标超过${st.zh('tgpt','bare')}，fork数超过370，最新版本v2.17.0于2026年12月6日发布，仓库最近一次活动在2026年12月12日`,
         ],
-        note: '有一种较早的第三方说法称tgpt默认使用一个叫"Phind"的提供方，这一说法已经过时——直接从项目自身源码确认的当前默认提供方名为"opencode"。如需重提Phind这一说法，请务必注明其为历史信息。',
+        note: '有一种较早的第三方说法称tgpt默认使用一个叫"Phind"的提供方，这一说法已经过时——直接从项目自身源码确认的当前默认提供方名为"opencode"。',
       },
       notChatgpt: {
         id: 'not-chatgpt',
@@ -2542,7 +2542,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '라이선스: GNU General Public License v3.0(GPLv3), 저장소의 LICENSE 파일을 통해 확인됨',
           `규모: GitHub 스타 ${st.ko('tgpt','bare')}개 이상, 포크 370개 이상, 최신 릴리스 v2.17.0은 2026년 12월 6일, 저장소의 가장 최근 활동은 2026년 12월 12일`,
         ],
-        note: 'tgpt가 기본적으로 "Phind"라는 제공자를 사용한다는 제3자의 오래된 주장은 시대에 뒤떨어진 정보입니다 — 프로젝트 자체 소스 코드에서 직접 확인한 현재의 기본 제공자는 "opencode"입니다. Phind 관련 주장을 되풀이할 경우 반드시 과거 정보임을 명시해야 합니다.',
+        note: 'tgpt가 기본적으로 "Phind"라는 제공자를 사용한다는 제3자의 오래된 주장은 시대에 뒤떨어진 정보입니다 — 프로젝트 자체 소스 코드에서 직접 확인한 현재의 기본 제공자는 "opencode"입니다.',
       },
       notChatgpt: {
         id: 'not-chatgpt',
