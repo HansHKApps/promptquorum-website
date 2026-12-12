@@ -51,7 +51,7 @@ export const app: ToolRecord = {
     versionSourceUrl: 'https://github.com/cjpais/Handy/releases/latest',
   },
   verdict: 'Best for people who want a free, open-source push-to-talk dictation tool that runs speech recognition on their own computer; limited by a version number below 1.0, an Apple-silicon-first download button, Linux Wayland and macOS Bluetooth caveats listed by the project itself, and speed and accuracy claims PromptQuorum could not check.',
-  lastVerifiedDate: '2026-10-24',
-  lastUpstreamUpdate: '2026-10-21', // newest default-branch commit (GitHub API, read 2026-10-24); latest release v0.9.8 published 2026-10-03
+  lastVerifiedDate: '2026-12-12',
+  lastUpstreamUpdate: '2026-12-09', // GitHub newest activity (release v0.10.3 2026-12-07), read 2026-12-12
   lastUpstreamUpdateSource: 'https://github.com/cjpais/Handy/commits/main',
 }
