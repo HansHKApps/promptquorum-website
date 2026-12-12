@@ -57,7 +57,7 @@ export const app: ToolRecord = {
     versionSourceUrl: 'https://github.com/ncoevoet/facet/releases',
   },
   verdict: 'Best for photographers and self-hosters comfortable with Docker or a Python setup who want a free, MIT-licensed tool that scores, culls and browses a large local photo library with face grouping and plain-language search; limited by a developer-style install, a viewer that is open to anyone on the network until you set a password, default model weights that are not licensed for commercial use, an optional remote VLM that leaves the machine, and no hands-on testing by PromptQuorum.',
-  lastVerifiedDate: '2026-11-06',
-  lastUpstreamUpdate: '2026-11-05', // GitHub API pushed_at 2026-11-05T23:00Z; latest release v1.28.0 published 2026-11-05T23:00Z
+  lastVerifiedDate: '2026-12-12',
+  lastUpstreamUpdate: '2026-12-09', // GitHub release v1.33.0, read 2026-12-12
   lastUpstreamUpdateSource: 'https://github.com/ncoevoet/facet',
 }
