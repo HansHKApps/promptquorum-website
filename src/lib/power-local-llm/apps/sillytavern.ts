@@ -17,7 +17,7 @@ export const app: ToolRecord = {
   license: 'AGPL 3.0',
   price: 'free',
   hardware: { ramGb: null, vramGb: null, cpuOnly: true }, // per github.com/SillyTavern/SillyTavern README: "it will run on anything that can run NodeJS 20 or higher" — SillyTavern is a frontend, not a model; the README's "3000-series NVIDIA, 6GB+ VRAM" guidance applies only if you choose a local-inference backend, not to SillyTavern itself. Verified 2026-09-13
-  stars: 35613,
+  stars: 36694,
   addedDate: '2026-09-04',
   status: 'listed',
   uses: ['chat'],
@@ -35,6 +35,6 @@ export const app: ToolRecord = {
   },
   reviewSlug: 'sillytavern-review', // dedicated PromptQuorum review — pinned to #1 in the article index
   lastVerifiedDate: null, // TODO: not derivable from source article
-  lastUpstreamUpdate: '2026-11-15', // GitHub API (latest release 1.19.0 on 2026-09-14, last push 2026-11-15 — newer wins), read 2026-11-19
+  lastUpstreamUpdate: '2026-12-11', // GitHub API (latest release 1.19.1 on 2026-11-19, last push 2026-12-11 — newer wins), read 2026-12-12
   lastUpstreamUpdateSource: 'https://github.com/SillyTavern/SillyTavern',
 }

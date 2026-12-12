@@ -924,7 +924,7 @@
       "images": []
     },
     "sillytavern-review": {
-      "dateModified": "2026-11-14",
+      "dateModified": "2026-12-12",
       "lastFactChecked": null,
       "publishDate": "2026-09-05",
       "hasSections": true,
@@ -3526,7 +3526,7 @@
       "images": []
     },
     "framework-desktop-local-ai-workstation": {
-      "dateModified": "2026-10-31",
+      "dateModified": "2026-12-12",
       "lastFactChecked": null,
       "publishDate": "2026-10-31",
       "hasSections": true,
@@ -9055,7 +9055,7 @@
       "images": []
     },
     "continue-dev-review": {
-      "dateModified": "2026-12-11",
+      "dateModified": "2026-12-12",
       "lastFactChecked": null,
       "publishDate": "2026-09-05",
       "hasSections": true,
@@ -9145,7 +9145,7 @@
       "images": []
     },
     "whisper-cpp-review": {
-      "dateModified": "2026-11-14",
+      "dateModified": "2026-12-12",
       "lastFactChecked": null,
       "publishDate": "2026-09-05",
       "hasSections": true,
@@ -9217,7 +9217,7 @@
       "images": []
     },
     "piper-tts-review": {
-      "dateModified": "2026-12-11",
+      "dateModified": "2026-12-12",
       "lastFactChecked": null,
       "publishDate": "2026-09-05",
       "hasSections": true,
@@ -9271,7 +9271,7 @@
       "images": []
     },
     "local-llm-run-serve-compared": {
-      "dateModified": "2026-11-20",
+      "dateModified": "2026-12-12",
       "lastFactChecked": null,
       "publishDate": "2026-09-20",
       "hasSections": true,
@@ -12529,7 +12529,7 @@
       "images": []
     },
     "cc-switch-review": {
-      "dateModified": "2026-11-19",
+      "dateModified": "2026-12-12",
       "lastFactChecked": null,
       "publishDate": "2026-11-19",
       "hasSections": true,
@@ -13051,7 +13051,7 @@
       "images": []
     },
     "krita-ai-diffusion-review": {
-      "dateModified": "2026-12-11",
+      "dateModified": "2026-12-12",
       "lastFactChecked": null,
       "publishDate": "2026-10-30",
       "hasSections": true,
@@ -13951,7 +13951,7 @@
       "images": []
     },
     "agnai-review": {
-      "dateModified": "2026-11-21",
+      "dateModified": "2026-12-12",
       "lastFactChecked": null,
       "publishDate": "2026-09-12",
       "hasSections": true,
@@ -13987,7 +13987,7 @@
       "images": []
     },
     "risuai-review": {
-      "dateModified": "2026-11-21",
+      "dateModified": "2026-12-12",
       "lastFactChecked": null,
       "publishDate": "2026-09-12",
       "hasSections": true,
@@ -16231,7 +16231,7 @@
       "images": []
     },
     "bestLocalLlmCoding12gbVram": {
-      "dateModified": "2026-12-11",
+      "dateModified": "2026-12-12",
       "lastFactChecked": null,
       "publishDate": "2026-05-18",
       "hasSections": true,
@@ -18605,7 +18605,7 @@
       "images": []
     },
     "best-local-llm-models-smart-home": {
-      "dateModified": "2026-12-11",
+      "dateModified": "2026-12-12",
       "lastFactChecked": null,
       "publishDate": "2026-06-04",
       "hasSections": true,
@@ -18623,16 +18623,16 @@
       "images": [
         {
           "url": "/images/best-local-llm-models-smart-home-footprint-comparison-en.svg",
-          "title": "Local LLM RAM footprint for smart home control at Q4 quantization: Gemma 3 4B, Qwen3 4B, and Phi-4-mini need 2.5-3 GB, while Qwen3 8B needs about 5 GB."
+          "title": "Download size of local models for smart home control: Qwen3 4B and Phi-4-mini about 2.5 GB, Gemma 3 4B about 3.4 GB (chat only), Qwen3 8B about 5 GB."
         },
         {
           "url": "/images/best-local-llm-models-smart-home-hardware-budget-picks-en.svg",
-          "title": "Model picks by hardware budget: Raspberry Pi or low-power hosts run Gemma 3 4B or Qwen3 4B, CPU-only mini PCs run Qwen3 4B or Phi-4-mini, and a GPU or NPU mini PC unlocks Qwen3 8B."
+          "title": "Model picks by hardware budget: Raspberry Pi or low-power hosts run Llama 3.2 3B or Qwen3 4B, CPU-only mini PCs run Qwen3 4B or Phi-4-mini, and a GPU or NPU mini PC unlocks Qwen3 8B."
         }
       ]
     },
     "home-assistant-vs-alexa-vs-google": {
-      "dateModified": "2026-12-11",
+      "dateModified": "2026-12-12",
       "lastFactChecked": null,
       "publishDate": "2026-06-04",
       "hasSections": true,

@@ -9805,7 +9805,7 @@
     "title": "SillyTavern in 2026: The Free Frontend for AI Character Roleplay and Long-Form Chat",
     "excerpt": "SillyTavern is a free AI roleplay frontend that runs on any PC with Node.js 20+. Official download, install steps per OS and a requirements table.",
     "publishDate": "2026-09-05",
-    "dateModified": "2026-11-14",
+    "dateModified": "2026-12-12",
     "url": "/local-llms/sillytavern-review",
     "cluster": "local-llms"
   },
@@ -9814,7 +9814,7 @@
     "title": "SillyTavern 2026: Das kostenlose Frontend für KI-Charakter-Rollenspiele und lange Chats",
     "excerpt": "SillyTavern ist ein kostenloses Frontend für KI-Rollenspiel und läuft auf jedem PC mit Node.js 20+. Download, Installation pro System, Anforderungstabelle.",
     "publishDate": "2026-09-05",
-    "dateModified": "2026-11-14",
+    "dateModified": "2026-12-12",
     "url": "/de/local-llms/sillytavern-review",
     "cluster": "local-llms"
   },
@@ -9823,7 +9823,7 @@
     "title": "SillyTavern en 2026 : le frontend gratuit pour le roleplay de personnages IA et le chat au long cours",
     "excerpt": "SillyTavern est un frontend gratuit de roleplay IA pour tout PC avec Node.js 20+. Téléchargement officiel, étapes par système, tableau des prérequis.",
     "publishDate": "2026-09-05",
-    "dateModified": "2026-11-14",
+    "dateModified": "2026-12-12",
     "url": "/fr/local-llms/sillytavern-review",
     "cluster": "local-llms"
   },
@@ -9832,7 +9832,7 @@
     "title": "SillyTavern 2026年版:AIキャラクターロールプレイと長文チャットのための無料フロントエンド",
     "excerpt": "SillyTavernは無料のAIロールプレイ用フロントエンドで、Node.js 20以上が動くPCなら使えます。公式ダウンロード、OS別の導入手順、動作要件の表を掲載。",
     "publishDate": "2026-09-05",
-    "dateModified": "2026-11-14",
+    "dateModified": "2026-12-12",
     "url": "/ja/local-llms/sillytavern-review",
     "cluster": "local-llms"
   },
@@ -9841,7 +9841,7 @@
     "title": "SillyTavern 2026:免费的 AI 角色扮演与长篇对话前端",
     "excerpt": "SillyTavern 是免费的 AI 角色扮演前端,能运行 Node.js 20 以上的电脑都能用。含官方下载、各系统安装步骤和系统要求表。",
     "publishDate": "2026-09-05",
-    "dateModified": "2026-11-14",
+    "dateModified": "2026-12-12",
     "url": "/zh/local-llms/sillytavern-review",
     "cluster": "local-llms"
   },
@@ -9850,7 +9850,7 @@
     "title": "SillyTavern en 2026: el frontend gratuito para roleplay de personajes de IA y chat de formato largo",
     "excerpt": "SillyTavern es un frontend gratuito de roleplay con IA para cualquier PC con Node.js 20+. Descarga oficial, pasos por sistema y tabla de requisitos.",
     "publishDate": "2026-09-05",
-    "dateModified": "2026-11-14",
+    "dateModified": "2026-12-12",
     "url": "/es/local-llms/sillytavern-review",
     "cluster": "local-llms"
   },
@@ -9859,7 +9859,7 @@
     "title": "SillyTavern em 2026: O Frontend Gratuito para Roleplay de Personagens de IA e Chat Longo",
     "excerpt": "SillyTavern é um frontend gratuito de roleplay com IA que roda em qualquer PC com Node.js 20+. Download oficial, passos por sistema e tabela de requisitos.",
     "publishDate": "2026-09-05",
-    "dateModified": "2026-11-14",
+    "dateModified": "2026-12-12",
     "url": "/pt/local-llms/sillytavern-review",
     "cluster": "local-llms"
   },
@@ -9868,7 +9868,7 @@
     "title": "SillyTavern في 2026: الواجهة المجانية للعب الأدوار مع شخصيات الذكاء الاصطناعي والمحادثات الطويلة",
     "excerpt": "SillyTavern واجهة مجانية للعب الأدوار بالذكاء الاصطناعي تعمل على أي جهاز يشغّل Node.js 20 أو أحدث. رابط التنزيل الرسمي وخطوات التثبيت وجدول المتطلبات.",
     "publishDate": "2026-09-05",
-    "dateModified": "2026-11-14",
+    "dateModified": "2026-12-12",
     "url": "/ar/local-llms/sillytavern-review",
     "cluster": "local-llms"
   },
@@ -9877,7 +9877,7 @@
     "title": "SillyTavern 2026: AI 캐릭터 롤플레이와 장문 채팅을 위한 무료 프론트엔드",
     "excerpt": "SillyTavern은 Node.js 20 이상이 돌아가는 PC면 쓸 수 있는 무료 AI 롤플레이 프론트엔드입니다. 공식 다운로드, OS별 설치 단계, 요구사항 표를 정리했습니다.",
     "publishDate": "2026-09-05",
-    "dateModified": "2026-11-14",
+    "dateModified": "2026-12-12",
     "url": "/ko/local-llms/sillytavern-review",
     "cluster": "local-llms"
   },
@@ -19363,7 +19363,7 @@
     "title": "Framework Desktop for Local AI: Specs, Price and Verdict",
     "excerpt": "Framework Desktop for local AI: 192 GB Ryzen AI Max+ PRO 495 from $6,799, 128 GB model $3,449. Specs, sourced prices, what reports show, who should skip.",
     "publishDate": "2026-10-31",
-    "dateModified": "2026-10-31",
+    "dateModified": "2026-12-12",
     "url": "/local-llms/framework-desktop-local-ai-workstation",
     "cluster": "local-llms"
   },
@@ -19372,7 +19372,7 @@
     "title": "Framework Desktop für lokale KI: Spezifikationen, Preis und Fazit",
     "excerpt": "Framework Desktop für lokale KI: 192 GB mit Ryzen AI Max+ PRO 495 ab 6.799 $, Modell mit 128 GB 3.449 $. Specs, belegte Preise und Berichte.",
     "publishDate": "2026-10-31",
-    "dateModified": "2026-10-31",
+    "dateModified": "2026-12-12",
     "url": "/de/local-llms/framework-desktop-local-ai-workstation",
     "cluster": "local-llms"
   },
@@ -19381,7 +19381,7 @@
     "title": "Framework Desktop pour l'IA locale : caractéristiques, prix et verdict",
     "excerpt": "Framework Desktop pour l'IA locale : 192 Go Ryzen AI Max+ PRO 495 dès $6,799, modèle 128 Go à $3,449. Specs, prix sourcés, ce que montrent les rapports.",
     "publishDate": "2026-10-31",
-    "dateModified": "2026-10-31",
+    "dateModified": "2026-12-12",
     "url": "/fr/local-llms/framework-desktop-local-ai-workstation",
     "cluster": "local-llms"
   },
@@ -19390,7 +19390,7 @@
     "title": "ローカルAI向けFramework Desktop: 仕様・価格・評価",
     "excerpt": "ローカルAI向けFramework Desktop。192GB版（PRO 495）は$6,799から、128GB版は$3,449。仕様、出典付き価格、報道の内容、見送るべき人を整理。",
     "publishDate": "2026-10-31",
-    "dateModified": "2026-10-31",
+    "dateModified": "2026-12-12",
     "url": "/ja/local-llms/framework-desktop-local-ai-workstation",
     "cluster": "local-llms"
   },
@@ -19399,7 +19399,7 @@
     "title": "用于本地AI的Framework Desktop：规格、价格与结论",
     "excerpt": "Framework Desktop本地AI指南：192 GB的Ryzen AI Max+ PRO 495起价$6,799，128 GB机型$3,449。规格、有来源的价格、报道内容，以及谁该跳过。",
     "publishDate": "2026-10-31",
-    "dateModified": "2026-10-31",
+    "dateModified": "2026-12-12",
     "url": "/zh/local-llms/framework-desktop-local-ai-workstation",
     "cluster": "local-llms"
   },
@@ -19408,7 +19408,7 @@
     "title": "Framework Desktop para IA local: especificaciones, precio y veredicto",
     "excerpt": "Framework Desktop para IA local: 192 GB con PRO 495 desde $6,799, modelo de 128 GB a $3,449. Specs, precios con fuentes y qué muestran los informes.",
     "publishDate": "2026-10-31",
-    "dateModified": "2026-10-31",
+    "dateModified": "2026-12-12",
     "url": "/es/local-llms/framework-desktop-local-ai-workstation",
     "cluster": "local-llms"
   },
@@ -19417,7 +19417,7 @@
     "title": "Framework Desktop para IA local: especificações, preço e veredito",
     "excerpt": "Framework Desktop para IA local: Ryzen AI Max+ PRO 495 de 192 GB a partir de $6,799, modelo de 128 GB a $3,449. Specs, preços com fonte e quem deve evitar.",
     "publishDate": "2026-10-31",
-    "dateModified": "2026-10-31",
+    "dateModified": "2026-12-12",
     "url": "/pt/local-llms/framework-desktop-local-ai-workstation",
     "cluster": "local-llms"
   },
@@ -19426,7 +19426,7 @@
     "title": "Framework Desktop للذكاء الاصطناعي المحلي: المواصفات والسعر والخلاصة",
     "excerpt": "Framework Desktop للذكاء الاصطناعي المحلي: طراز 192 GB من $6,799 وطراز 128 GB بسعر $3,449. المواصفات وأسعار موثقة وما تُظهره التقارير المستقلة.",
     "publishDate": "2026-10-31",
-    "dateModified": "2026-10-31",
+    "dateModified": "2026-12-12",
     "url": "/ar/local-llms/framework-desktop-local-ai-workstation",
     "cluster": "local-llms"
   },
@@ -19435,7 +19435,7 @@
     "title": "로컬 AI용 Framework Desktop: 사양, 가격, 평가",
     "excerpt": "로컬 AI용 Framework Desktop: 192GB Ryzen AI Max+ PRO 495는 $6,799부터, 128GB는 $3,449. 사양, 출처 표기 가격, 피해야 할 경우.",
     "publishDate": "2026-10-31",
-    "dateModified": "2026-10-31",
+    "dateModified": "2026-12-12",
     "url": "/ko/local-llms/framework-desktop-local-ai-workstation",
     "cluster": "local-llms"
   },
@@ -34265,81 +34265,81 @@
   {
     "lang": "en",
     "title": "Continue.dev Review: Why the Open-Source Coding Assistant Shut Down",
-    "excerpt": "Continue.dev shut down in June 2026 after Cursor acquired Continue Dev, Inc. Here is what it did, why it ended, and where its 35,800 GitHub stars' worth of users went next.",
+    "excerpt": "Continue.dev shut down in June 2026 after Cursor acquired Continue Dev, Inc. Here is what it did, why it ended, and what to use now.",
     "publishDate": "2026-09-05",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/power-local-llm/continue-dev-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "de",
     "title": "Continue.dev Review: Warum der Open-Source-Coding-Assistent eingestellt wurde",
-    "excerpt": "Continue.dev wurde im Juni 2026 eingestellt, nachdem Cursor Continue Dev, Inc. übernommen hatte. Hier lesen Sie, was das Tool konnte, warum es endete, und wohin die Nutzer der 35.800 GitHub-Stars als Nächstes gingen.",
+    "excerpt": "Continue.dev wurde im Juni 2026 eingestellt, nachdem Cursor den Hersteller übernommen hatte. Was das Tool konnte, warum es endete und was Sie jetzt nutzen.",
     "publishDate": "2026-09-05",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/de/power-local-llm/continue-dev-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "fr",
     "title": "Continue.dev Review : pourquoi l'assistant de code open source a fermé",
-    "excerpt": "Continue.dev a fermé en juin 2026 après le rachat de Continue Dev, Inc. par Cursor. Voici ce que faisait l'outil, pourquoi il s'est arrêté, et où sont partis les utilisateurs de ses 35 800 étoiles GitHub.",
+    "excerpt": "Continue.dev a fermé en juin 2026 après son rachat par Cursor. Ce que faisait l'outil, pourquoi il s'est arrêté et quoi utiliser désormais à la place.",
     "publishDate": "2026-09-05",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/fr/power-local-llm/continue-dev-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "ja",
     "title": "Continue.devレビュー：オープンソースのコーディングアシスタントが終了した理由",
-    "excerpt": "Continue.devは、CursorがContinue Dev, Inc.を買収した後、2026年6月に終了しました。何をするツールだったのか、なぜ終了したのか、GitHubスター35,800超のユーザーがどこへ移ったのかをまとめました。",
+    "excerpt": "Continue.devは、CursorがContinue Dev, Inc.を買収した後、2026年6月に終了しました。何ができたのか、なぜ終了したのか、今は何を使うべきかをまとめます。",
     "publishDate": "2026-09-05",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/ja/power-local-llm/continue-dev-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "zh",
     "title": "Continue.dev评测：这款开源编程助手为何停止运营",
-    "excerpt": "Continue.dev在Cursor收购Continue Dev, Inc.之后，于2026年6月停止运营。以下是它曾经的功能、停止运营的原因，以及其35,800个GitHub星标背后的用户后来去了哪里。",
+    "excerpt": "Cursor收购Continue Dev, Inc.后，Continue.dev于2026年6月停止运营。本文介绍它曾经的功能、停运原因，以及现在可以改用什么。",
     "publishDate": "2026-09-05",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/zh/power-local-llm/continue-dev-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "es",
     "title": "Continue.dev Review: por qué cerró el asistente de código open source",
-    "excerpt": "Continue.dev cerró en junio de 2026 después de que Cursor adquiriera Continue Dev, Inc. Esto es lo que hacía, por qué terminó, y a dónde fueron los usuarios de sus 35.800 estrellas en GitHub.",
+    "excerpt": "Continue.dev cerró en junio de 2026 después de que Cursor adquiriera Continue Dev, Inc. Qué hacía la herramienta, por qué terminó y qué usar ahora.",
     "publishDate": "2026-09-05",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/es/power-local-llm/continue-dev-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "pt",
     "title": "Continue.dev Review: por que o assistente de código open source encerrou",
-    "excerpt": "O Continue.dev encerrou as atividades em junho de 2026, após a Cursor adquirir a Continue Dev, Inc. Veja o que a ferramenta fazia, por que terminou, e para onde foram os usuários por trás de suas 35.800 estrelas no GitHub.",
+    "excerpt": "O Continue.dev encerrou em junho de 2026, após a Cursor adquirir a Continue Dev, Inc. Veja o que a ferramenta fazia, por que terminou e o que usar agora.",
     "publishDate": "2026-09-05",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/pt/power-local-llm/continue-dev-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "ar",
     "title": "مراجعة Continue.dev: لماذا توقف مساعد البرمجة مفتوح المصدر",
-    "excerpt": "توقف Continue.dev في يونيو 2026 بعد استحواذ Cursor على شركة Continue Dev, Inc. إليك ما كان يفعله، ولماذا انتهى، وإلى أين انتقل مستخدمو أكثر من 35,800 نجمة على GitHub.",
+    "excerpt": "توقف Continue.dev في يونيو 2026 بعد استحواذ Cursor على شركة Continue Dev, Inc. إليك ما كانت تفعله الأداة، ولماذا انتهت، وما الذي يمكن استخدامه الآن.",
     "publishDate": "2026-09-05",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/ar/power-local-llm/continue-dev-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "ko",
     "title": "Continue.dev 리뷰: 오픈소스 코딩 어시스턴트가 종료된 이유",
-    "excerpt": "Continue.dev는 Cursor가 Continue Dev, Inc.를 인수한 후 2026년 6월 서비스를 종료했습니다. 이 도구가 무엇을 했는지, 왜 끝났는지, GitHub 스타 35,800개 이상을 보유했던 사용자들이 어디로 갔는지 정리했습니다.",
+    "excerpt": "Cursor가 Continue Dev, Inc.를 인수한 뒤 Continue.dev는 2026년 6월 종료되었습니다. 이 도구가 무엇을 했고 왜 끝났는지, 지금은 무엇을 쓰면 되는지 정리했습니다.",
     "publishDate": "2026-09-05",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/ko/power-local-llm/continue-dev-review",
     "cluster": "power-local-llm"
   },
@@ -34672,7 +34672,7 @@
     "title": "Whisper.cpp Review: Local Speech-to-Text in Pure C/C++",
     "excerpt": "whisper.cpp is an MIT-licensed C/C++ port of OpenAI Whisper for offline speech-to-text. Install steps, RAM per model (tiny to large), CPU and GPU speed.",
     "publishDate": "2026-09-05",
-    "dateModified": "2026-11-14",
+    "dateModified": "2026-12-12",
     "url": "/power-local-llm/whisper-cpp-review",
     "cluster": "power-local-llm"
   },
@@ -34681,7 +34681,7 @@
     "title": "Whisper.cpp-Rezension: Lokale Spracherkennung in reinem C/C++",
     "excerpt": "whisper.cpp ist ein C/C++-Port von OpenAI Whisper (MIT) für lokale Spracherkennung. Installation, RAM pro Modell (tiny bis large), CPU/GPU-Tempo.",
     "publishDate": "2026-09-05",
-    "dateModified": "2026-11-14",
+    "dateModified": "2026-12-12",
     "url": "/de/power-local-llm/whisper-cpp-review",
     "cluster": "power-local-llm"
   },
@@ -34690,7 +34690,7 @@
     "title": "Whisper.cpp: avis — reconnaissance vocale locale en C/C++ pur",
     "excerpt": "whisper.cpp est un port C/C++ (licence MIT) d'OpenAI Whisper pour la transcription locale. Installation, RAM par modèle (tiny à large), vitesse CPU/GPU.",
     "publishDate": "2026-09-05",
-    "dateModified": "2026-11-14",
+    "dateModified": "2026-12-12",
     "url": "/fr/power-local-llm/whisper-cpp-review",
     "cluster": "power-local-llm"
   },
@@ -34699,7 +34699,7 @@
     "title": "whisper.cppレビュー:純粋なC/C++によるローカル音声認識",
     "excerpt": "whisper.cppはMIT版のOpenAI Whisper C/C++移植で、ローカル音声認識に使えます。インストール手順とモデル別メモリ量(tiny〜large)、CPU・GPU速度の目安を解説。",
     "publishDate": "2026-09-05",
-    "dateModified": "2026-11-14",
+    "dateModified": "2026-12-12",
     "url": "/ja/power-local-llm/whisper-cpp-review",
     "cluster": "power-local-llm"
   },
@@ -34708,7 +34708,7 @@
     "title": "whisper.cpp评测:纯C/C++本地语音识别",
     "excerpt": "whisper.cpp是MIT许可的OpenAI Whisper C/C++移植版,可本地离线语音识别。含安装步骤、各模型内存需求(tiny至large)以及CPU/GPU速度说明。",
     "publishDate": "2026-09-05",
-    "dateModified": "2026-11-14",
+    "dateModified": "2026-12-12",
     "url": "/zh/power-local-llm/whisper-cpp-review",
     "cluster": "power-local-llm"
   },
@@ -34717,7 +34717,7 @@
     "title": "Whisper.cpp: análisis — reconocimiento de voz local en C/C++ puro",
     "excerpt": "whisper.cpp es un port en C/C++ (licencia MIT) de OpenAI Whisper para voz a texto local. Instalación, RAM por modelo (tiny a large) y velocidad CPU/GPU.",
     "publishDate": "2026-09-05",
-    "dateModified": "2026-11-14",
+    "dateModified": "2026-12-12",
     "url": "/es/power-local-llm/whisper-cpp-review",
     "cluster": "power-local-llm"
   },
@@ -34726,7 +34726,7 @@
     "title": "Whisper.cpp: análise — reconhecimento de voz local em C/C++ puro",
     "excerpt": "whisper.cpp é um port em C/C++ (licença MIT) do OpenAI Whisper para voz em texto local. Instalação, RAM por modelo (tiny a large) e velocidade CPU/GPU.",
     "publishDate": "2026-09-05",
-    "dateModified": "2026-11-14",
+    "dateModified": "2026-12-12",
     "url": "/pt/power-local-llm/whisper-cpp-review",
     "cluster": "power-local-llm"
   },
@@ -34735,7 +34735,7 @@
     "title": "مراجعة whisper.cpp: تحويل الكلام إلى نص محليًا بلغة C/C++ خالصة",
     "excerpt": "whisper.cpp نسخة C/C++ (رخصة MIT) من OpenAI Whisper لتحويل الكلام إلى نص محليًا. خطوات التثبيت والذاكرة لكل نموذج (tiny إلى large) وسرعة CPU وGPU.",
     "publishDate": "2026-09-05",
-    "dateModified": "2026-11-14",
+    "dateModified": "2026-12-12",
     "url": "/ar/power-local-llm/whisper-cpp-review",
     "cluster": "power-local-llm"
   },
@@ -34744,7 +34744,7 @@
     "title": "whisper.cpp 리뷰: 순수 C/C++로 구현한 로컬 음성 인식",
     "excerpt": "whisper.cpp는 OpenAI Whisper의 MIT 라이선스 C/C++ 포팅으로 로컬 음성 인식에 쓰입니다. 설치 방법, 모델별 메모리(tiny~large), CPU·GPU 속도 정리.",
     "publishDate": "2026-09-05",
-    "dateModified": "2026-11-14",
+    "dateModified": "2026-12-12",
     "url": "/ko/power-local-llm/whisper-cpp-review",
     "cluster": "power-local-llm"
   },
@@ -34996,7 +34996,7 @@
     "title": "Piper TTS Review: Fast, Local Neural Text-to-Speech",
     "excerpt": "Piper TTS review: the free, local neural text-to-speech engine from the Rhasspy project, now maintained by the Open Home Foundation. History, install steps, real commands, current GPL-3.0 license, and when to use XTTS v2 instead.",
     "publishDate": "2026-09-05",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/power-local-llm/piper-tts-review",
     "cluster": "power-local-llm"
   },
@@ -35005,7 +35005,7 @@
     "title": "Piper-TTS-Rezension: Schnelle, lokale neuronale Sprachsynthese",
     "excerpt": "Piper-TTS-Rezension: die kostenlose, lokale neuronale Text-zu-Sprache-Engine aus dem Rhasspy-Projekt, heute von der Open Home Foundation gepflegt. Geschichte, Installation, echte Befehle, aktuelle GPL-3.0-Lizenz und wann XTTS v2 die bessere Wahl ist.",
     "publishDate": "2026-09-05",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/de/power-local-llm/piper-tts-review",
     "cluster": "power-local-llm"
   },
@@ -35014,7 +35014,7 @@
     "title": "Piper TTS: avis — synthèse vocale neuronale locale et rapide",
     "excerpt": "Piper TTS : avis — le moteur de synthèse vocale neuronale local et gratuit du projet Rhasspy, aujourd'hui maintenu par l'Open Home Foundation. Histoire, installation, vraies commandes, licence GPL-3.0 actuelle, et quand préférer XTTS v2.",
     "publishDate": "2026-09-05",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/fr/power-local-llm/piper-tts-review",
     "cluster": "power-local-llm"
   },
@@ -35023,7 +35023,7 @@
     "title": "Piper TTSレビュー:高速なローカル・ニューラル音声合成",
     "excerpt": "Piper TTSレビュー:Rhasspyプロジェクト発、現在はOpen Home Foundationが保守する無料のローカル・ニューラル音声合成エンジン。歴史、インストール手順、実際のコマンド、現行のGPL-3.0ライセンス、XTTS v2を選ぶべき場面を解説。",
     "publishDate": "2026-09-05",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/ja/power-local-llm/piper-tts-review",
     "cluster": "power-local-llm"
   },
@@ -35032,7 +35032,7 @@
     "title": "Piper TTS评测:快速的本地神经网络语音合成",
     "excerpt": "Piper TTS评测:来自Rhasspy项目、现由Open Home Foundation维护的免费本地神经网络语音合成引擎。历史、安装步骤、真实命令、当前GPL-3.0许可证,以及何时应选择XTTS v2。",
     "publishDate": "2026-09-05",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/zh/power-local-llm/piper-tts-review",
     "cluster": "power-local-llm"
   },
@@ -35041,7 +35041,7 @@
     "title": "Piper TTS: análisis — síntesis de voz neuronal local y rápida",
     "excerpt": "Piper TTS: análisis del motor de síntesis de voz neuronal local y gratuito del proyecto Rhasspy, hoy mantenido por la Open Home Foundation. Historia, instalación, comandos reales, licencia GPL-3.0 actual y cuándo elegir XTTS v2 en su lugar.",
     "publishDate": "2026-09-05",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/es/power-local-llm/piper-tts-review",
     "cluster": "power-local-llm"
   },
@@ -35050,7 +35050,7 @@
     "title": "Piper TTS: análise — síntese de voz neural local e rápida",
     "excerpt": "Piper TTS: análise do mecanismo de síntese de voz neural local e gratuito do projeto Rhasspy, hoje mantido pela Open Home Foundation. História, instalação, comandos reais, licença GPL-3.0 atual e quando escolher o XTTS v2 em vez dele.",
     "publishDate": "2026-09-05",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/pt/power-local-llm/piper-tts-review",
     "cluster": "power-local-llm"
   },
@@ -35059,7 +35059,7 @@
     "title": "مراجعة Piper TTS: تحويل نص إلى كلام عصبي محلي وسريع",
     "excerpt": "مراجعة Piper TTS: محرك تحويل نص إلى كلام عصبي محلي ومجاني من مشروع Rhasspy، تصونه اليوم Open Home Foundation. التاريخ، خطوات التثبيت، أوامر حقيقية، رخصة GPL-3.0 الحالية، ومتى تختار XTTS v2 بدلًا منه.",
     "publishDate": "2026-09-05",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/ar/power-local-llm/piper-tts-review",
     "cluster": "power-local-llm"
   },
@@ -35068,7 +35068,7 @@
     "title": "Piper TTS 리뷰: 빠르고 로컬한 신경망 음성 합성",
     "excerpt": "Piper TTS 리뷰: Rhasspy 프로젝트에서 시작되어 현재 Open Home Foundation이 관리하는 무료 로컬 신경망 음성 합성 엔진입니다. 역사, 설치 단계, 실제 명령어, 현재 GPL-3.0 라이선스, XTTS v2를 선택해야 할 때를 정리했습니다.",
     "publishDate": "2026-09-05",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/ko/power-local-llm/piper-tts-review",
     "cluster": "power-local-llm"
   },
@@ -35239,7 +35239,7 @@
     "title": "Local Inference Engines, Runtimes & Gateways Compared (2026): Run and Serve Models",
     "excerpt": "Compare 60 tools for running models locally: inference engines (llama.cpp, vLLM, SGLang, MLX and more), runtimes and managers (Ollama, LM Studio, Jan) and gateways. Licenses, GPU support, OpenAI-compatible APIs, from official documentation.",
     "publishDate": "2026-09-20",
-    "dateModified": "2026-11-20",
+    "dateModified": "2026-12-12",
     "url": "/power-local-llm/local-llm-run-serve-compared",
     "cluster": "power-local-llm"
   },
@@ -35248,7 +35248,7 @@
     "title": "Lokale Inferenz-Engines, Runtimes & Gateways im Vergleich (2026): Modelle ausführen und bereitstellen",
     "excerpt": "Vergleich von 60 Werkzeugen für den lokalen Modellbetrieb: Inferenz-Engines (llama.cpp, vLLM, SGLang, MLX u. a.), Runtimes und Manager (Ollama, LM Studio, Jan) sowie Gateways. Lizenzen, GPU-Unterstützung, OpenAI-kompatible APIs laut offizieller Dokumentation.",
     "publishDate": "2026-09-20",
-    "dateModified": "2026-11-20",
+    "dateModified": "2026-12-12",
     "url": "/de/power-local-llm/local-llm-run-serve-compared",
     "cluster": "power-local-llm"
   },
@@ -35257,7 +35257,7 @@
     "title": "Moteurs d'inférence, runtimes et passerelles locaux : comparatif (2026) pour exécuter et servir des modèles",
     "excerpt": "Comparatif de 60 outils pour exécuter des modèles en local : moteurs d'inférence, runtimes (Ollama, LM Studio, Jan) et passerelles. Licences, GPU, API compatibles OpenAI.",
     "publishDate": "2026-09-20",
-    "dateModified": "2026-11-20",
+    "dateModified": "2026-12-12",
     "url": "/fr/power-local-llm/local-llm-run-serve-compared",
     "cluster": "power-local-llm"
   },
@@ -35266,7 +35266,7 @@
     "title": "ローカル推論エンジン・ランタイム・ゲートウェイ比較(2026):モデルの実行とサーブ",
     "excerpt": "ローカルでモデルを動かす60ツールを比較:推論エンジン(llama.cpp、vLLM、SGLang、MLXなど)、ランタイム・マネージャー(Ollama、LM Studio、Jan)、ゲートウェイ。ライセンス、GPU対応、OpenAI互換APIを公式ドキュメントに基づいて整理。",
     "publishDate": "2026-09-20",
-    "dateModified": "2026-11-20",
+    "dateModified": "2026-12-12",
     "url": "/ja/power-local-llm/local-llm-run-serve-compared",
     "cluster": "power-local-llm"
   },
@@ -35275,7 +35275,7 @@
     "title": "本地推理引擎、运行时与网关对比(2026):运行和部署模型",
     "excerpt": "对比60款本地运行模型的工具:推理引擎(llama.cpp、vLLM、SGLang、MLX等)、运行时与管理器(Ollama、LM Studio、Jan)以及网关。许可证、GPU支持、OpenAI兼容API,均来自官方文档。",
     "publishDate": "2026-09-20",
-    "dateModified": "2026-11-20",
+    "dateModified": "2026-12-12",
     "url": "/zh/power-local-llm/local-llm-run-serve-compared",
     "cluster": "power-local-llm"
   },
@@ -35284,7 +35284,7 @@
     "title": "Motores de inferencia, runtimes y gateways locales: comparativa (2026) para ejecutar y servir modelos",
     "excerpt": "Compara 60 herramientas para ejecutar modelos en local: motores de inferencia (llama.cpp, vLLM, SGLang, MLX y más), runtimes y gestores (Ollama, LM Studio, Jan) y gateways. Licencias, GPU y API compatibles con OpenAI, según la documentación oficial.",
     "publishDate": "2026-09-20",
-    "dateModified": "2026-11-20",
+    "dateModified": "2026-12-12",
     "url": "/es/power-local-llm/local-llm-run-serve-compared",
     "cluster": "power-local-llm"
   },
@@ -35293,7 +35293,7 @@
     "title": "Mecanismos de inferência, runtimes e gateways locais comparados (2026): executar e servir modelos",
     "excerpt": "Compare 60 ferramentas para executar modelos localmente: mecanismos de inferência (llama.cpp, vLLM, SGLang, MLX e outros), runtimes e gerenciadores (Ollama, LM Studio, Jan) e gateways. Licenças, suporte a GPU, APIs compatíveis com OpenAI, segundo a documentação oficial.",
     "publishDate": "2026-09-20",
-    "dateModified": "2026-11-20",
+    "dateModified": "2026-12-12",
     "url": "/pt/power-local-llm/local-llm-run-serve-compared",
     "cluster": "power-local-llm"
   },
@@ -35302,7 +35302,7 @@
     "title": "مقارنة محركات الاستدلال وبيئات التشغيل والبوابات المحلية (2026): تشغيل النماذج وتقديمها",
     "excerpt": "قارن 60 أداة لتشغيل النماذج محليًا: محركات استدلال مثل llama.cpp وvLLM، وبيئات تشغيل مثل Ollama وLM Studio، وبوابات. الرخص ودعم GPU وواجهات OpenAI من التوثيق الرسمي.",
     "publishDate": "2026-09-20",
-    "dateModified": "2026-11-20",
+    "dateModified": "2026-12-12",
     "url": "/ar/power-local-llm/local-llm-run-serve-compared",
     "cluster": "power-local-llm"
   },
@@ -35311,7 +35311,7 @@
     "title": "로컬 추론 엔진·런타임·게이트웨이 비교(2026): 모델 실행과 서빙",
     "excerpt": "로컬 모델 실행 도구 60개 비교: 추론 엔진(llama.cpp, vLLM, SGLang, MLX 등), 런타임·매니저(Ollama, LM Studio, Jan), 게이트웨이. 라이선스, GPU 지원, OpenAI 호환 API를 공식 문서 기준으로 정리했습니다.",
     "publishDate": "2026-09-20",
-    "dateModified": "2026-11-20",
+    "dateModified": "2026-12-12",
     "url": "/ko/power-local-llm/local-llm-run-serve-compared",
     "cluster": "power-local-llm"
   },
@@ -49900,7 +49900,7 @@
     "title": "CC Switch Review: Provider Manager for AI Coding Tools",
     "excerpt": "CC Switch review: free MIT-licensed desktop app that switches API providers for Claude Code, Codex and Gemini CLI, with local routing and shared MCP.",
     "publishDate": "2026-11-19",
-    "dateModified": "2026-11-19",
+    "dateModified": "2026-12-12",
     "url": "/power-local-llm/cc-switch-review",
     "cluster": "power-local-llm"
   },
@@ -49909,7 +49909,7 @@
     "title": "CC Switch Review: Anbieter-Manager für KI-Coding-Tools",
     "excerpt": "CC Switch Review: kostenlose Desktop-App unter MIT-Lizenz, die API-Anbieter für Claude Code, Codex und Gemini CLI umschaltet, mit lokalem Routing.",
     "publishDate": "2026-11-19",
-    "dateModified": "2026-11-19",
+    "dateModified": "2026-12-12",
     "url": "/de/power-local-llm/cc-switch-review",
     "cluster": "power-local-llm"
   },
@@ -49918,7 +49918,7 @@
     "title": "CC Switch : test du gestionnaire de fournisseurs pour outils de codage IA",
     "excerpt": "Test de CC Switch : application de bureau gratuite (MIT) qui change de fournisseur d'API pour Claude Code, Codex et Gemini CLI, avec routage local.",
     "publishDate": "2026-11-19",
-    "dateModified": "2026-11-19",
+    "dateModified": "2026-12-12",
     "url": "/fr/power-local-llm/cc-switch-review",
     "cluster": "power-local-llm"
   },
@@ -49927,7 +49927,7 @@
     "title": "CC Switchレビュー：AIコーディングツール向けプロバイダー管理アプリ",
     "excerpt": "CC Switchのレビュー。Claude Code、Codex、Gemini CLIのAPIプロバイダーを切り替える、MITライセンスの無料デスクトップアプリ。ローカルルーティングやMCP共有にも対応します。",
     "publishDate": "2026-11-19",
-    "dateModified": "2026-11-19",
+    "dateModified": "2026-12-12",
     "url": "/ja/power-local-llm/cc-switch-review",
     "cluster": "power-local-llm"
   },
@@ -49936,7 +49936,7 @@
     "title": "CC Switch 评测：AI 编程工具的服务商管理器",
     "excerpt": "CC Switch 评测：MIT 许可的免费桌面应用，可一键切换 Claude Code、Codex 和 Gemini CLI 的 API 服务商，支持本地路由和共享 MCP。",
     "publishDate": "2026-11-19",
-    "dateModified": "2026-11-19",
+    "dateModified": "2026-12-12",
     "url": "/zh/power-local-llm/cc-switch-review",
     "cluster": "power-local-llm"
   },
@@ -49945,7 +49945,7 @@
     "title": "Reseña de CC Switch: gestor de proveedores para herramientas de programación con IA",
     "excerpt": "Reseña de CC Switch: app de escritorio gratuita con licencia MIT que cambia de proveedor de API en Claude Code, Codex y Gemini CLI, con enrutamiento local.",
     "publishDate": "2026-11-19",
-    "dateModified": "2026-11-19",
+    "dateModified": "2026-12-12",
     "url": "/es/power-local-llm/cc-switch-review",
     "cluster": "power-local-llm"
   },
@@ -49954,7 +49954,7 @@
     "title": "Análise do CC Switch: gerenciador de provedores para ferramentas de programação com IA",
     "excerpt": "Análise do CC Switch: app de desktop gratuito com licença MIT que troca o provedor de API do Claude Code, Codex e Gemini CLI, com roteamento local.",
     "publishDate": "2026-11-19",
-    "dateModified": "2026-11-19",
+    "dateModified": "2026-12-12",
     "url": "/pt/power-local-llm/cc-switch-review",
     "cluster": "power-local-llm"
   },
@@ -49963,7 +49963,7 @@
     "title": "مراجعة CC Switch: مدير المزوّدين لأدوات البرمجة بالذكاء الاصطناعي",
     "excerpt": "مراجعة CC Switch: تطبيق سطح مكتب مجاني برخصة MIT يبدّل مزوّد API في Claude Code وCodex وGemini CLI، مع توجيه محلي وتبديل تلقائي ومشاركة خوادم MCP.",
     "publishDate": "2026-11-19",
-    "dateModified": "2026-11-19",
+    "dateModified": "2026-12-12",
     "url": "/ar/power-local-llm/cc-switch-review",
     "cluster": "power-local-llm"
   },
@@ -49972,7 +49972,7 @@
     "title": "CC Switch 리뷰: AI 코딩 도구용 제공업체 관리 앱",
     "excerpt": "CC Switch 리뷰: Claude Code, Codex, Gemini CLI의 API 제공업체를 전환하는 MIT 라이선스 무료 데스크톱 앱. 로컬 라우팅과 MCP 공유를 지원합니다.",
     "publishDate": "2026-11-19",
-    "dateModified": "2026-11-19",
+    "dateModified": "2026-12-12",
     "url": "/ko/power-local-llm/cc-switch-review",
     "cluster": "power-local-llm"
   },
@@ -52249,7 +52249,7 @@
     "title": "Krita AI Diffusion Review: Open-Source AI Painting Plugin",
     "excerpt": "Krita AI Diffusion review: GPL-3.0 plugin for Krita with inpainting, live painting and upscaling on your own GPU or Interstice.cloud. Not tested.",
     "publishDate": "2026-10-30",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/power-local-llm/krita-ai-diffusion-review",
     "cluster": "power-local-llm"
   },
@@ -52258,7 +52258,7 @@
     "title": "Krita AI Diffusion im Test: Quelloffenes KI-Mal-Plugin",
     "excerpt": "Krita AI Diffusion im Test: GPL-3.0-Plugin für Krita mit Inpainting, Live-Malen und Upscaling auf eigener GPU oder Interstice.cloud. Nicht getestet.",
     "publishDate": "2026-10-30",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/de/power-local-llm/krita-ai-diffusion-review",
     "cluster": "power-local-llm"
   },
@@ -52267,7 +52267,7 @@
     "title": "Test de Krita AI Diffusion : plugin de peinture IA open source",
     "excerpt": "Test de Krita AI Diffusion : plugin GPL-3.0 pour Krita avec inpainting, peinture en direct et upscaling sur votre GPU ou Interstice.cloud. Non testé.",
     "publishDate": "2026-10-30",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/fr/power-local-llm/krita-ai-diffusion-review",
     "cluster": "power-local-llm"
   },
@@ -52276,7 +52276,7 @@
     "title": "Krita AI Diffusionレビュー：オープンソースのAIペイントプラグイン",
     "excerpt": "Krita AI Diffusionレビュー：Krita向けGPL-3.0プラグイン。インペイント、ライブペイント、アップスケールを自分のGPUまたはInterstice.cloudで。未検証。",
     "publishDate": "2026-10-30",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/ja/power-local-llm/krita-ai-diffusion-review",
     "cluster": "power-local-llm"
   },
@@ -52285,7 +52285,7 @@
     "title": "Krita AI Diffusion 评测：开源 AI 绘画插件",
     "excerpt": "Krita AI Diffusion 评测：GPL-3.0 的 Krita 插件，支持局部重绘、实时绘画和放大，可用自己的 GPU 或 Interstice.cloud。未实测。",
     "publishDate": "2026-10-30",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/zh/power-local-llm/krita-ai-diffusion-review",
     "cluster": "power-local-llm"
   },
@@ -52294,7 +52294,7 @@
     "title": "Análisis de Krita AI Diffusion: plugin de pintura con IA de código abierto",
     "excerpt": "Análisis de Krita AI Diffusion: plugin GPL-3.0 para Krita con inpainting, pintura en vivo y ampliación en tu GPU o en Interstice.cloud. Sin probar.",
     "publishDate": "2026-10-30",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/es/power-local-llm/krita-ai-diffusion-review",
     "cluster": "power-local-llm"
   },
@@ -52303,7 +52303,7 @@
     "title": "Análise do Krita AI Diffusion: plugin de pintura com IA de código aberto",
     "excerpt": "Análise do Krita AI Diffusion: plugin GPL-3.0 para Krita com inpainting, pintura ao vivo e ampliação na sua GPU ou na Interstice.cloud. Não testado.",
     "publishDate": "2026-10-30",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/pt/power-local-llm/krita-ai-diffusion-review",
     "cluster": "power-local-llm"
   },
@@ -52312,7 +52312,7 @@
     "title": "مراجعة Krita AI Diffusion: إضافة رسم بالذكاء الاصطناعي مفتوحة المصدر",
     "excerpt": "مراجعة Krita AI Diffusion: إضافة GPL-3.0 لبرنامج Krita للتلوين الداخلي والرسم المباشر والتكبير على بطاقتك أو Interstice.cloud. لم تُختبر عملياً.",
     "publishDate": "2026-10-30",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/ar/power-local-llm/krita-ai-diffusion-review",
     "cluster": "power-local-llm"
   },
@@ -52321,7 +52321,7 @@
     "title": "Krita AI Diffusion 리뷰: 오픈소스 AI 그림 플러그인",
     "excerpt": "Krita AI Diffusion 리뷰: 인페인팅, 라이브 페인팅, 업스케일을 내 GPU 또는 Interstice.cloud에서 쓰는 Krita용 GPL-3.0 플러그인. 미테스트.",
     "publishDate": "2026-10-30",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/ko/power-local-llm/krita-ai-diffusion-review",
     "cluster": "power-local-llm"
   },
@@ -56299,7 +56299,7 @@
     "title": "Agnai Review: Self-Hostable AI Roleplay Chat",
     "excerpt": "Agnai (agnai.chat) is a free, open-source AI roleplay chat: hosted or self-hosted via npm/Docker, 9 AI services, group chat. Setup and SillyTavern comparison.",
     "publishDate": "2026-09-12",
-    "dateModified": "2026-11-21",
+    "dateModified": "2026-12-12",
     "url": "/power-local-llm/agnai-review",
     "cluster": "power-local-llm"
   },
@@ -56308,7 +56308,7 @@
     "title": "Agnai-Rezension: Selbst hostbarer KI-Rollenspiel-Chat",
     "excerpt": "Agnai (agnai.chat) ist ein kostenloser, quelloffener KI-Rollenspiel-Chat: gehostet oder selbst gehostet per npm/Docker, 9 KI-Dienste, Gruppenchat. Setup und Vergleich.",
     "publishDate": "2026-09-12",
-    "dateModified": "2026-11-21",
+    "dateModified": "2026-12-12",
     "url": "/de/power-local-llm/agnai-review",
     "cluster": "power-local-llm"
   },
@@ -56317,7 +56317,7 @@
     "title": "Agnai: Avis sur ce Chat de Jeu de Rôle IA Auto-Hébergeable",
     "excerpt": "Agnai (agnai.chat) est un chat de jeu de rôle IA open source et gratuit : hébergé ou auto-hébergé via npm/Docker, 9 services IA, chat de groupe. Installation et comparatif.",
     "publishDate": "2026-09-12",
-    "dateModified": "2026-11-21",
+    "dateModified": "2026-12-12",
     "url": "/fr/power-local-llm/agnai-review",
     "cluster": "power-local-llm"
   },
@@ -56326,7 +56326,7 @@
     "title": "Agnaiレビュー:セルフホスト可能なAIロールプレイチャット",
     "excerpt": "Agnai(agnai.chat)は無料のオープンソースAIロールプレイチャット。ホスト版またはnpm/Dockerでセルフホスト、9つのAIサービス、グループチャット対応。導入手順と比較。",
     "publishDate": "2026-09-12",
-    "dateModified": "2026-11-21",
+    "dateModified": "2026-12-12",
     "url": "/ja/power-local-llm/agnai-review",
     "cluster": "power-local-llm"
   },
@@ -56335,7 +56335,7 @@
     "title": "Agnai评测:可自托管的AI角色扮演聊天平台",
     "excerpt": "Agnai(agnai.chat)是免费开源的AI角色扮演聊天平台:托管版或通过npm/Docker自托管,支持9种AI服务和群聊。含安装步骤与同类对比。",
     "publishDate": "2026-09-12",
-    "dateModified": "2026-11-21",
+    "dateModified": "2026-12-12",
     "url": "/zh/power-local-llm/agnai-review",
     "cluster": "power-local-llm"
   },
@@ -56344,7 +56344,7 @@
     "title": "Agnai: Reseña del Chat de Rol IA Autoalojable",
     "excerpt": "Agnai (agnai.chat) es un chat de rol con IA gratuito y de código abierto: alojado o autoalojado con npm/Docker, 9 servicios de IA, chat grupal. Instalación y comparativa.",
     "publishDate": "2026-09-12",
-    "dateModified": "2026-11-21",
+    "dateModified": "2026-12-12",
     "url": "/es/power-local-llm/agnai-review",
     "cluster": "power-local-llm"
   },
@@ -56353,7 +56353,7 @@
     "title": "Agnai: Análise do Chat de Roleplay com IA Auto-Hospedável",
     "excerpt": "Agnai (agnai.chat) é um chat de roleplay com IA gratuito e de código aberto: hospedado ou auto-hospedado via npm/Docker, 9 serviços de IA, chat em grupo. Instalação e comparação.",
     "publishDate": "2026-09-12",
-    "dateModified": "2026-11-21",
+    "dateModified": "2026-12-12",
     "url": "/pt/power-local-llm/agnai-review",
     "cluster": "power-local-llm"
   },
@@ -56362,7 +56362,7 @@
     "title": "مراجعة Agnai: منصة دردشة تقمص أدوار بالذكاء الاصطناعي قابلة للاستضافة الذاتية",
     "excerpt": "Agnai (agnai.chat) منصة دردشة تقمص أدوار مفتوحة المصدر ومجانية: نسخة مستضافة أو استضافة ذاتية عبر npm/Docker، 9 خدمات ذكاء اصطناعي ودردشة جماعية. الإعداد والمقارنة.",
     "publishDate": "2026-09-12",
-    "dateModified": "2026-11-21",
+    "dateModified": "2026-12-12",
     "url": "/ar/power-local-llm/agnai-review",
     "cluster": "power-local-llm"
   },
@@ -56371,7 +56371,7 @@
     "title": "Agnai 리뷰: 셀프 호스팅 가능한 AI 롤플레이 채팅",
     "excerpt": "Agnai(agnai.chat)는 무료 오픈소스 AI 롤플레이 채팅입니다. 호스팅 버전 또는 npm/Docker 셀프 호스팅, 9개 AI 서비스, 그룹 채팅. 설치 방법과 비교.",
     "publishDate": "2026-09-12",
-    "dateModified": "2026-11-21",
+    "dateModified": "2026-12-12",
     "url": "/ko/power-local-llm/agnai-review",
     "cluster": "power-local-llm"
   },
@@ -56461,7 +56461,7 @@
     "title": "RisuAI Review: Open-Source Roleplay Chat Client",
     "excerpt": "RisuAI is a free roleplay chat client that runs in a browser with no install. Desktop installers, Docker, Node.js 22.13+ and a requirements table.",
     "publishDate": "2026-09-12",
-    "dateModified": "2026-11-21",
+    "dateModified": "2026-12-12",
     "url": "/power-local-llm/risuai-review",
     "cluster": "power-local-llm"
   },
@@ -56470,7 +56470,7 @@
     "title": "RisuAI Review: Quelloffener Rollenspiel-Chat-Client",
     "excerpt": "RisuAI ist ein kostenloser Rollenspiel-Client, der ohne Installation im Browser läuft. Desktop-Installer, Docker, Node.js 22.13+ und Anforderungstabelle.",
     "publishDate": "2026-09-12",
-    "dateModified": "2026-11-21",
+    "dateModified": "2026-12-12",
     "url": "/de/power-local-llm/risuai-review",
     "cluster": "power-local-llm"
   },
@@ -56479,7 +56479,7 @@
     "title": "Avis RisuAI: client de chat de jeu de rôle open source",
     "excerpt": "RisuAI est un client de roleplay gratuit utilisable dans le navigateur sans installation. Version bureau, Docker, Node.js 22.13+ et tableau des prérequis.",
     "publishDate": "2026-09-12",
-    "dateModified": "2026-11-21",
+    "dateModified": "2026-12-12",
     "url": "/fr/power-local-llm/risuai-review",
     "cluster": "power-local-llm"
   },
@@ -56488,7 +56488,7 @@
     "title": "RisuAIレビュー:オープンソースのロールプレイ・チャットクライアント",
     "excerpt": "RisuAIはブラウザだけで使える無料のロールプレイ用チャットクライアントです。デスクトップ版、Docker、Node.js 22.13以上、動作要件の表を掲載します。",
     "publishDate": "2026-09-12",
-    "dateModified": "2026-11-21",
+    "dateModified": "2026-12-12",
     "url": "/ja/power-local-llm/risuai-review",
     "cluster": "power-local-llm"
   },
@@ -56497,7 +56497,7 @@
     "title": "RisuAI评测:开源角色扮演聊天客户端",
     "excerpt": "RisuAI 是免费的角色扮演聊天客户端,浏览器打开即可使用,无需安装。含桌面版、Docker、Node.js 22.13+ 和系统要求表。",
     "publishDate": "2026-09-12",
-    "dateModified": "2026-11-21",
+    "dateModified": "2026-12-12",
     "url": "/zh/power-local-llm/risuai-review",
     "cluster": "power-local-llm"
   },
@@ -56506,7 +56506,7 @@
     "title": "Reseña de RisuAI: cliente de chat de rol de código abierto",
     "excerpt": "RisuAI es un cliente de roleplay gratuito que funciona en el navegador sin instalar nada. Instaladores de escritorio, Docker, Node.js 22.13+ y requisitos.",
     "publishDate": "2026-09-12",
-    "dateModified": "2026-11-21",
+    "dateModified": "2026-12-12",
     "url": "/es/power-local-llm/risuai-review",
     "cluster": "power-local-llm"
   },
@@ -56515,7 +56515,7 @@
     "title": "Análise do RisuAI: cliente de chat de roleplay open source",
     "excerpt": "RisuAI é um cliente de roleplay gratuito que roda no navegador, sem instalar nada. Instaladores desktop, Docker, Node.js 22.13+ e tabela de requisitos.",
     "publishDate": "2026-09-12",
-    "dateModified": "2026-11-21",
+    "dateModified": "2026-12-12",
     "url": "/pt/power-local-llm/risuai-review",
     "cluster": "power-local-llm"
   },
@@ -56524,7 +56524,7 @@
     "title": "مراجعة RisuAI: عميل دردشة لعب أدوار مفتوح المصدر",
     "excerpt": "RisuAI عميل دردشة مجاني للعب الأدوار يعمل في المتصفح دون تثبيت. مثبّتات سطح المكتب وDocker وNode.js 22.13+ وجدول المتطلبات.",
     "publishDate": "2026-09-12",
-    "dateModified": "2026-11-21",
+    "dateModified": "2026-12-12",
     "url": "/ar/power-local-llm/risuai-review",
     "cluster": "power-local-llm"
   },
@@ -56533,7 +56533,7 @@
     "title": "RisuAI 리뷰: 오픈소스 롤플레이 채팅 클라이언트",
     "excerpt": "RisuAI는 브라우저에서 바로 쓰는 무료 롤플레이 클라이언트입니다. 모바일 사용 가능 여부, 데스크톱·Docker 설치, 시스템 요구사항 표를 정리했습니다.",
     "publishDate": "2026-09-12",
-    "dateModified": "2026-11-21",
+    "dateModified": "2026-12-12",
     "url": "/ko/power-local-llm/risuai-review",
     "cluster": "power-local-llm"
   },
@@ -66341,81 +66341,81 @@
   {
     "lang": "en",
     "title": "Best Local LLM for Coding with 12 GB VRAM?",
-    "excerpt": "Gemma 4 12B is the best coding model for 12 GB VRAM: 7.7–8.0 GB download, 72.0% LiveCodeBench v6 (Google). Qwen2.5-Coder 14B and Ornith 9B as alternatives.",
+    "excerpt": "Gemma 4 12B is our coding pick for 12 GB VRAM: 7.7–8.0 GB download, 72.0% LiveCodeBench v6 (Google). Qwen2.5-Coder 14B and Ornith 9B as alternatives.",
     "publishDate": "2026-05-18",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/prompt-bites/best-local-llm-coding-12gb-vram",
     "cluster": "prompt-bites"
   },
   {
     "lang": "de",
     "title": "Bestes lokales LLM für Coding mit 12 GB VRAM?",
-    "excerpt": "Gemma 4 12B ist das beste Coding-Modell für 12 GB VRAM: 7,7–8,0 GB Download, 72,0 % LiveCodeBench v6 (Google). Alternativen: Qwen2.5-Coder 14B, Ornith 9B.",
+    "excerpt": "Gemma 4 12B ist unsere Coding-Wahl für 12 GB VRAM: 7,7–8,0 GB Download, 72,0 % LiveCodeBench v6 (Google). Alternativen: Qwen2.5-Coder 14B, Ornith 9B.",
     "publishDate": "2026-05-18",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/de/prompt-bites/best-local-llm-coding-12gb-vram",
     "cluster": "prompt-bites"
   },
   {
     "lang": "fr",
     "title": "Meilleur LLM local pour le coding avec 12 Go de VRAM ?",
-    "excerpt": "Gemma 4 12B, meilleur modèle de code pour 12 Go de VRAM : 7,7–8,0 Go, 72,0 % LiveCodeBench v6 (Google). Alternatives : Qwen2.5-Coder 14B, Ornith 9B.",
+    "excerpt": "Gemma 4 12B, notre choix de code pour 12 Go de VRAM : 7,7–8,0 Go, 72,0 % LiveCodeBench v6 (Google). Alternatives : Qwen2.5-Coder 14B, Ornith 9B.",
     "publishDate": "2026-05-18",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/fr/prompt-bites/best-local-llm-coding-12gb-vram",
     "cluster": "prompt-bites"
   },
   {
     "lang": "ja",
     "title": "12 GB VRAMでコーディングに最適なローカルLLMは？",
-    "excerpt": "12GB VRAMのコーディングにはGemma 4 12Bが最適：ダウンロード7.7〜8.0GB、LiveCodeBench v6で72.0%（Google公表）。代替はQwen2.5-Coder 14BとOrnith 9B。",
+    "excerpt": "12GB VRAMのコーディングで当サイトが選ぶのはGemma 4 12B：ダウンロード7.7〜8.0GB、LiveCodeBench v6で72.0%（Google公表）。代替はQwen2.5-Coder 14BとOrnith 9B。",
     "publishDate": "2026-05-18",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/ja/prompt-bites/best-local-llm-coding-12gb-vram",
     "cluster": "prompt-bites"
   },
   {
     "lang": "zh",
     "title": "12 GB VRAM 编程最佳本地 LLM 是哪款？",
-    "excerpt": "12GB显存最佳编程模型是Gemma 4 12B：下载7.7–8.0GB，LiveCodeBench v6得分72.0%（Google公布）。备选：Qwen2.5-Coder 14B与Ornith 9B。",
+    "excerpt": "12GB显存编程，我们选Gemma 4 12B：下载7.7–8.0GB，LiveCodeBench v6得分72.0%（Google公布）。备选：Qwen2.5-Coder 14B与Ornith 9B。",
     "publishDate": "2026-05-18",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/zh/prompt-bites/best-local-llm-coding-12gb-vram",
     "cluster": "prompt-bites"
   },
   {
     "lang": "es",
     "title": "¿Mejor LLM local para programar con 12 GB de VRAM?",
-    "excerpt": "Gemma 4 12B es el mejor modelo de código para 12 GB de VRAM: 7,7–8,0 GB, 72,0 % en LiveCodeBench v6 (Google). Alternativas: Qwen2.5-Coder 14B, Ornith 9B.",
+    "excerpt": "Gemma 4 12B es nuestra elección de código para 12 GB de VRAM: 7,7–8,0 GB, 72,0 % en LiveCodeBench v6 (Google). Alternativas: Qwen2.5-Coder 14B, Ornith 9B.",
     "publishDate": "2026-05-18",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/es/prompt-bites/best-local-llm-coding-12gb-vram",
     "cluster": "prompt-bites"
   },
   {
     "lang": "pt",
     "title": "Melhor LLM local para programação com 12 GB de VRAM?",
-    "excerpt": "Gemma 4 12B é o melhor modelo de código para 12 GB de VRAM: 7,7–8,0 GB, 72,0% no LiveCodeBench v6 (Google). Alternativas: Qwen2.5-Coder 14B e Ornith 9B.",
+    "excerpt": "Gemma 4 12B é nossa escolha de código para 12 GB de VRAM: 7,7–8,0 GB, 72,0% no LiveCodeBench v6 (Google). Alternativas: Qwen2.5-Coder 14B e Ornith 9B.",
     "publishDate": "2026-05-18",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/pt/prompt-bites/best-local-llm-coding-12gb-vram",
     "cluster": "prompt-bites"
   },
   {
     "lang": "ar",
     "title": "ما أفضل نموذج لغوي كبير محلي للبرمجة بـ⁨12⁩ جيجابايت ⁨VRAM⁩؟",
-    "excerpt": "Gemma 4 12B أفضل نموذج برمجة لـ12 GB VRAM: تنزيل 7.7–8.0 GB و72.0% في LiveCodeBench v6 (حسب Google). البدائل: Qwen2.5-Coder 14B وOrnith 9B.",
+    "excerpt": "Gemma 4 12B اختيارنا للبرمجة على 12 GB VRAM: تنزيل 7.7–8.0 GB و72.0% في LiveCodeBench v6 (حسب Google). البدائل: Qwen2.5-Coder 14B وOrnith 9B.",
     "publishDate": "2026-05-18",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/ar/prompt-bites/best-local-llm-coding-12gb-vram",
     "cluster": "prompt-bites"
   },
   {
     "lang": "ko",
     "title": "12 GB VRAM으로 코딩에 최적인 로컬 LLM은?",
-    "excerpt": "12GB VRAM 코딩에는 Gemma 4 12B가 최적: 다운로드 7.7–8.0GB, LiveCodeBench v6 72.0%(Google 발표). 대안은 Qwen2.5-Coder 14B와 Ornith 9B.",
+    "excerpt": "12GB VRAM 코딩용 저희의 선택은 Gemma 4 12B: 다운로드 7.7–8.0GB, LiveCodeBench v6 72.0%(Google 발표). 대안은 Qwen2.5-Coder 14B와 Ornith 9B.",
     "publishDate": "2026-05-18",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/ko/prompt-bites/best-local-llm-coding-12gb-vram",
     "cluster": "prompt-bites"
   },
@@ -81085,7 +81085,7 @@
     "title": "Best Local LLM Models for Smart Home Control (2026)",
     "excerpt": "Best local LLMs for Home Assistant in 2026: Qwen3.5, Qwen3, Gemma 4 and Home-LLM compared by size, tool calling and hardware. Picks by budget.",
     "publishDate": "2026-06-04",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/smart-home/best-local-llm-models-smart-home",
     "cluster": "smart-home"
   },
@@ -81094,7 +81094,7 @@
     "title": "Beste lokale LLM-Modelle für die Smart-Home-Steuerung (2026)",
     "excerpt": "Beste lokale LLMs für Home Assistant 2026: Qwen3.5, Qwen3, Gemma 4 und Home-LLM im Vergleich nach Größe, Tool-Calling und Hardware. Auswahl nach Budget.",
     "publishDate": "2026-06-04",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/de/smart-home/best-local-llm-models-smart-home",
     "cluster": "smart-home"
   },
@@ -81103,7 +81103,7 @@
     "title": "Meilleurs Modèles LLM Locaux pour le Contrôle de la Maison Connectée (2026)",
     "excerpt": "Meilleurs LLM locaux pour Home Assistant en 2026 : Qwen3.5, Qwen3, Gemma 4 et Home-LLM comparés par taille, tool calling et matériel. Choix par budget.",
     "publishDate": "2026-06-04",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/fr/smart-home/best-local-llm-models-smart-home",
     "cluster": "smart-home"
   },
@@ -81112,7 +81112,7 @@
     "title": "スマートホーム制御に最適なローカルLLMモデル（2026）",
     "excerpt": "2026年のHome Assistant向けおすすめローカルLLM：Qwen3.5、Qwen3、Gemma 4、Home-LLMをサイズ・ツール呼び出し・ハードウェアで比較。予算別の選び方。",
     "publishDate": "2026-06-04",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/ja/smart-home/best-local-llm-models-smart-home",
     "cluster": "smart-home"
   },
@@ -81121,7 +81121,7 @@
     "title": "智能家居控制的最佳本地 LLM 模型（2026）",
     "excerpt": "2026 年 Home Assistant 最佳本地 LLM：按大小、工具调用和硬件对比 Qwen3.5、Qwen3、Gemma 4 与 Home-LLM，并按预算给出推荐。",
     "publishDate": "2026-06-04",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/zh/smart-home/best-local-llm-models-smart-home",
     "cluster": "smart-home"
   },
@@ -81130,7 +81130,7 @@
     "title": "Mejores Modelos LLM Locales para el Control del Smart Home (2026)",
     "excerpt": "Mejores LLM locales para Home Assistant en 2026: Qwen3.5, Qwen3, Gemma 4 y Home-LLM comparados por tamaño, tool calling y hardware. Elección por presupuesto.",
     "publishDate": "2026-06-04",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/es/smart-home/best-local-llm-models-smart-home",
     "cluster": "smart-home"
   },
@@ -81139,7 +81139,7 @@
     "title": "Melhores Modelos LLM Locais para o Controle da Casa Inteligente (2026)",
     "excerpt": "Melhores LLMs locais para Home Assistant em 2026: Qwen3.5, Qwen3, Gemma 4 e Home-LLM comparados por tamanho, tool calling e hardware. Escolhas por orçamento.",
     "publishDate": "2026-06-04",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/pt/smart-home/best-local-llm-models-smart-home",
     "cluster": "smart-home"
   },
@@ -81148,7 +81148,7 @@
     "title": "أفضل نماذج ⁨LLM⁩ المحلية للتحكم في المنزل الذكي (⁨2026⁩)",
     "excerpt": "أفضل نماذج LLM المحلية لـ Home Assistant في 2026: مقارنة Qwen3.5 وQwen3 وGemma 4 وHome-LLM حسب الحجم واستدعاء الأدوات والأجهزة، مع اختيارات حسب الميزانية.",
     "publishDate": "2026-06-04",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/ar/smart-home/best-local-llm-models-smart-home",
     "cluster": "smart-home"
   },
@@ -81157,7 +81157,7 @@
     "title": "스마트 홈 제어를 위한 최고의 로컬 LLM 모델 (2026)",
     "excerpt": "2026년 Home Assistant용 최고의 로컬 LLM: Qwen3.5, Qwen3, Gemma 4, Home-LLM을 크기·툴 호출·하드웨어로 비교하고 예산별로 추천합니다.",
     "publishDate": "2026-06-04",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/ko/smart-home/best-local-llm-models-smart-home",
     "cluster": "smart-home"
   },
@@ -81166,7 +81166,7 @@
     "title": "Home Assistant vs Alexa vs Google Home: Which Is Right? (2026)",
     "excerpt": "Home Assistant vs Google Home vs Alexa compared: local vs cloud, Matter and Thread, voice and Gemini, privacy, cost and setup, plus who each fits.",
     "publishDate": "2026-06-04",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/smart-home/home-assistant-vs-alexa-vs-google",
     "cluster": "smart-home"
   },
@@ -81175,7 +81175,7 @@
     "title": "Home Assistant vs Alexa vs Google Home: Was ist richtig? (2026)",
     "excerpt": "Home Assistant vs Google Home vs Alexa im Vergleich: lokal oder Cloud, Matter und Thread, Sprache, Datenschutz, Kosten und Aufwand – wer passt zu wem?",
     "publishDate": "2026-06-04",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/de/smart-home/home-assistant-vs-alexa-vs-google",
     "cluster": "smart-home"
   },
@@ -81184,7 +81184,7 @@
     "title": "Home Assistant vs Alexa vs Google Home : Lequel choisir ? (2026)",
     "excerpt": "Home Assistant vs Google Home vs Alexa : local ou cloud, Matter et Thread, voix, confidentialité, coût et mise en place. Lequel convient à qui ?",
     "publishDate": "2026-06-04",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/fr/smart-home/home-assistant-vs-alexa-vs-google",
     "cluster": "smart-home"
   },
@@ -81193,7 +81193,7 @@
     "title": "Home Assistant 対 Alexa 対 Google Home：どれが正解？（2026）",
     "excerpt": "Home Assistant と Google Home、Alexa を比較。ローカルかクラウドか、Matter、音声、プライバシー、費用、設定の手間まで、向いている人を整理します。",
     "publishDate": "2026-06-04",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/ja/smart-home/home-assistant-vs-alexa-vs-google",
     "cluster": "smart-home"
   },
@@ -81202,7 +81202,7 @@
     "title": "Home Assistant 对 Alexa 对 Google Home：哪个适合你？（2026）",
     "excerpt": "Home Assistant 与 Google Home、Alexa 对比：本地还是云端、Matter、语音、隐私、成本和上手难度，帮你判断各自适合哪类用户。",
     "publishDate": "2026-06-04",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/zh/smart-home/home-assistant-vs-alexa-vs-google",
     "cluster": "smart-home"
   },
@@ -81211,7 +81211,7 @@
     "title": "Home Assistant vs Alexa vs Google Home: ¿Cuál es el adecuado? (2026)",
     "excerpt": "Home Assistant vs Google Home vs Alexa: local o nube, Matter y Thread, voz, privacidad, coste y configuración. Descubre cuál encaja contigo.",
     "publishDate": "2026-06-04",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/es/smart-home/home-assistant-vs-alexa-vs-google",
     "cluster": "smart-home"
   },
@@ -81220,7 +81220,7 @@
     "title": "Home Assistant vs Alexa vs Google Home: Qual é o Certo? (2026)",
     "excerpt": "Home Assistant vs Google Home vs Alexa: local ou nuvem, Matter e Thread, voz, privacidade, custo e configuração. Veja qual combina com você.",
     "publishDate": "2026-06-04",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/pt/smart-home/home-assistant-vs-alexa-vs-google",
     "cluster": "smart-home"
   },
@@ -81229,7 +81229,7 @@
     "title": "⁨Home Assistant⁩ مقابل ⁨Alexa⁩ مقابل ⁨Google Home⁩: أيهم الأنسب؟ (⁨2026⁩)",
     "excerpt": "مقارنة بين Home Assistant وGoogle Home وAlexa: محلي أم سحابي، وMatter وThread، والصوت والخصوصية والتكلفة وجهد الإعداد، ومن يناسبه كل خيار.",
     "publishDate": "2026-06-04",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/ar/smart-home/home-assistant-vs-alexa-vs-google",
     "cluster": "smart-home"
   },
@@ -81238,7 +81238,7 @@
     "title": "Home Assistant vs Alexa vs Google Home: 어떤 것이 맞습니까? (2026)",
     "excerpt": "Home Assistant와 Google Home, Alexa 비교: 로컬과 클라우드, Matter, 음성, 개인정보, 비용, 설정 난이도까지 어떤 사용자에게 맞는지 정리했습니다.",
     "publishDate": "2026-06-04",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/ko/smart-home/home-assistant-vs-alexa-vs-google",
     "cluster": "smart-home"
   },

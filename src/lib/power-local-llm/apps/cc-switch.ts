@@ -13,7 +13,8 @@
 //   LICENSE, SECURITY.md and SUPPORT.md name an individual (Jason Young) and "volunteers" and give no country. Left unset per the HQ rule; listed in the run report.
 // - Stars: GitHub API 155743 on 2026-11-19.
 // - Version 4.0.35: latest GitHub release (published 2026-11-18). Latest commit on main 2026-11-19T12:16Z (933cba13d).
-// Last upstream update: 2026-11-19 (newer of latest release 2026-11-18 and last push 2026-11-19) → NOT stale (3-month rule).
+// Re-check 2026-12-12: version 4.0.53 (release 2026-12-12), README table now lists fourteen tools, SECURITY.md verified against v4.0.46, stars 160740.
+// Last upstream update: 2026-12-12 → NOT stale (3-month rule).
 
 import type { ToolRecord } from './types'
 
@@ -29,7 +30,7 @@ export const app: ToolRecord = {
   license: 'MIT', // GitHub API spdx + LICENSE
   price: 'free', // README/site: free and open source; provider usage is paid to the provider
   hardware: null,
-  stars: 155743, // GitHub API 2026-11-19
+  stars: 160740, // GitHub API 2026-12-12
   addedDate: '2026-11-19',
   status: 'listed',
   uses: ['code', 'agent'],
@@ -55,12 +56,12 @@ export const app: ToolRecord = {
   compare: { fallback: true }, // README "Local Routing & Failover": automatic failover queue with circuit breaker; other attributes not stated, left unset; verified 2026-11-19, not tested
   reviewSlug: 'cc-switch-review',
   pqReview: {
-    date: '2026-11-19',
-    version: '4.0.35',
-    versionSourceUrl: 'https://github.com/farion1231/cc-switch/releases/tag/v4.0.35',
+    date: '2026-12-12',
+    version: '4.0.53',
+    versionSourceUrl: 'https://github.com/farion1231/cc-switch/releases/tag/v4.0.53',
   },
   verdict: 'Best for developers who use several AI coding CLIs or API providers and want one desktop app to switch providers, route requests locally and share MCP servers and Skills; every request still goes to the provider you add, no HQ country or privacy policy was found, and PromptQuorum has not tested it.',
-  lastVerifiedDate: '2026-11-19',
-  lastUpstreamUpdate: '2026-11-19', // GitHub API 2026-11-19: latest commit on main 2026-11-19T12:16Z; latest release v4.0.35 published 2026-11-18T07:46Z
-  lastUpstreamUpdateSource: 'https://github.com/farion1231/cc-switch (last commit 2026-11-19; latest release v4.0.35, 2026-11-18)',
+  lastVerifiedDate: '2026-12-12',
+  lastUpstreamUpdate: '2026-12-12', // GitHub API 2026-12-12: latest release v4.0.53 published 2026-12-12T15:11Z; latest commit 2026-12-12T14:47Z
+  lastUpstreamUpdateSource: 'https://github.com/farion1231/cc-switch (latest release v4.0.53, 2026-12-12)',
 }

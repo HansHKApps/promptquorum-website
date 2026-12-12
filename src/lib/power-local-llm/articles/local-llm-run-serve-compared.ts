@@ -9,8 +9,10 @@
 
 import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
-import { compareGroupTotal, compareSegmentAttrCounts, compareSegmentCounts, compareSegmentFacts, compareToolsByAttr, compareToolsInBothSegments } from '@/lib/power-local-llm/compare-data'
+import { buildCategoryCompareData, compareGroupTotal, compareSegmentAttrCounts, compareSegmentCounts, compareSegmentFacts, compareToolsByAttr, compareToolsInBothSegments } from '@/lib/power-local-llm/compare-data'
 import { localAiApps } from '@/lib/power-local-llm/apps-barrel'
+import { authorPerson } from '@/lib/author'
+import { formatDisplayDate } from '@/lib/formatDisplayDate'
 
 // Live per-segment tool counts: the number of rows each comparison table tab actually renders, so these bullets can never drift from the table.
 const SEG = compareSegmentCounts('run-serve')
@@ -30,13 +32,34 @@ const RUN_SERVE_RUNTIMES_MANAGERS = SEG['runtimes-managers']
 const RUN_SERVE_ROUTERS_GATEWAYS = SEG['routers-gateways']
 const RUN_SERVE_TOTAL = compareGroupTotal('run-serve')
 
+// Tools in the table whose last upstream update is more than 3 months before this guide's dateModified (from the tool records).
+const STALE_BEFORE = '2026-09-13'
+const RUN_SERVE_ROWS = buildCategoryCompareData('run-serve', 'en').segments.flatMap((s) => s.rows)
+const UNIQUE_ROWS = [...new Map(RUN_SERVE_ROWS.map((r) => [r.slug, r])).values()]
+const recordOf = (slug: string) => localAiApps.find((t) => t.slug === slug)
+const isStale = (slug: string) => (recordOf(slug)?.lastUpstreamUpdate ?? STALE_BEFORE) < STALE_BEFORE
+const toolLink = (r: (typeof UNIQUE_ROWS)[number], lang: Language) =>
+  r.reviewPath ? `[${r.name}](${lang === 'en' ? '' : `/${lang}`}${r.reviewPath})` : r.name
+const staleItems = (lang: Language) =>
+  UNIQUE_ROWS.filter((r) => isStale(r.slug)).map(
+    (r) => `${toolLink(r, lang)} — ${formatDisplayDate(recordOf(r.slug)?.lastUpstreamUpdate, lang)}`,
+  )
+// Engines that document both an OpenAI-compatible API and multi-GPU / multi-node inference (stale ones left out).
+const scaleOutEngines = (lang: Language) =>
+  buildCategoryCompareData('run-serve', 'en')
+    .segments.filter((s) => s.key === 'inference-engines')
+    .flatMap((s) => s.rows)
+    .filter((r) => r.slug !== 'vllm' && !isStale(r.slug) && recordOf(r.slug)?.compare?.openaiApi === true && recordOf(r.slug)?.compare?.distributed === true)
+    .map((r) => toolLink(r, lang))
+    .join(lang === 'ja' || lang === 'zh' ? '、' : lang === 'ar' ? '، ' : ', ')
+
 export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
     freshness_tier: 'semi_annual',
     affiliateDisclosure: true,
     affiliatePage: true,
     publishDate: '2026-09-20',
-    dateModified: '2026-11-20',
+    dateModified: '2026-12-12',
     next_refresh_due: '2027-03-20',
     designSkin: 'hub',
     theme: 'Overview & Reference',
@@ -80,6 +103,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     },
     toc: [
       { label: 'TL;DR', anchor: 'tldr' },
+      { label: 'Tools With No Recent Update', anchor: 'update-activity' },
       { label: 'How We Compared', anchor: 'how-we-compared' },
       { label: 'Comparison Table', anchor: 'comparison-table' },
       { label: 'Inference Engines: What Differs', anchor: 'engine-differences' },
@@ -109,6 +133,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'The table is generated from each tool\'s record and checked against its official README or site; a dash means "not stated in the documentation", never "no". For some well-known tools the documentation quoted here is silent on a given feature, so their cells show a dash.',
           'Every tool name in the table links to its own PromptQuorum review, which is where installation steps and limits are covered.',
         ],
+      },
+      updateActivity: {
+        id: 'update-activity',
+        title: 'Tools With No Update in More Than 3 Months',
+        callouts: [
+          {
+            type: 'warning',
+            text: 'The tools listed below had no upstream update in the three months before this guide\'s last update, so they may be unmaintained — check the project before relying on one. LoRAX\'s GitHub address, github.com/predibase/lorax, also returned a not-found page. The directory records of the other tools in the table show a more recent update.',
+          },
+        ],
+        items: staleItems('en'),
       },
       howWeCompared: {
         id: 'how-we-compared',
@@ -146,7 +181,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Desktop app.** ${compareToolsByAttr('run-serve', 'runtimes-managers', 'desktopApp', 'en')} document an installable desktop app.`,
           `**Built-in model library.** ${compareToolsByAttr('run-serve', 'runtimes-managers', 'modelLibrary', 'en')} document a built-in way to find and download models.`,
           `**Headless or server mode.** ${compareToolsByAttr('run-serve', 'runtimes-managers', 'headless', 'en')} document running as a background service or server without the GUI.`,
-          `**License and price.** ${RUNTIMES.license['Apache-2.0'] ?? 0} runtimes here are Apache-2.0 and ${RUNTIMES.license['MIT'] ?? 0} are MIT. LM Studio is proprietary (free to use), Docker Model Runner is bundled with Docker Desktop (see its review for the license terms), Msty is closed source with a free tier, and RunAnywhere and YPipe use their own or undocumented terms — check each review.`,
+          `**License and price.** ${RUNTIMES.license['Apache-2.0'] ?? 0} runtimes here are Apache-2.0 and ${RUNTIMES.license['MIT'] ?? 0} are MIT. LM Studio and Outlier are proprietary, the Docker Model Runner repository is Apache-2.0 and the tool also ships with Docker Desktop, Msty is closed source with a free tier, and RunAnywhere and YPipe use their own or undocumented terms — check each review.`,
         ],
       },
       gatewayDifferences: {
@@ -193,12 +228,29 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'How often is this comparison updated?',
             a: 'It is refreshed twice a year and whenever one of the listed tools\' reviews is updated, because the table is generated from the same data as those reviews.',
           },
+          {
+            q: 'What is local inference?',
+            a: 'Local inference means running a trained model on your own computer or server, so prompts are processed on that machine rather than by a model provider\'s cloud. The software that does the computation is the inference engine.',
+          },
+          {
+            q: 'Which is the best local inference engine?',
+            a: 'No engine is best for every setup, and PromptQuorum has not measured the speed of these tools. Choose by hardware: llama.cpp documents NVIDIA, Apple Silicon, AMD and CPU support; vLLM documents NVIDIA, AMD and CPU support with multi-GPU inference; on Apple Silicon, mlx-lm and oMLX are built for that hardware.',
+          },
+          {
+            q: 'Which local LLM serving runtime has the best model support?',
+            a: 'This guide does not rank model coverage. Each project publishes its own supported-model list, those lists change between releases, and PromptQuorum has not tested them. Before you choose, check that the exact model and file format you need (for example GGUF or Safetensors) appear in the tool\'s documentation.',
+          },
+          {
+            q: 'What are the alternatives to vLLM?',
+            a: `Among the engines in the table, these document both an OpenAI-compatible API and multi-GPU or multi-node inference: ${scaleOutEngines('en')}. SGLang and TensorRT-LLM also document NVIDIA GPU support. vLLM's own [documentation](https://docs.vllm.ai/en/latest/) lists NVIDIA and AMD GPUs and CPUs, an OpenAI-compatible API server and continuous batching.`,
+          },
         ],
       },
       sources: {
         id: 'sources',
         title: 'Sources',
         items: [
+          '[vLLM documentation](https://docs.vllm.ai/en/latest/) — supported hardware and serving features.',
           'Each tool\'s official README or website, listed in that tool\'s PromptQuorum review (linked from the comparison table).',
           '[PromptQuorum local AI app directory](/directory) — the record each row of the table is generated from.',
           '[AI Tool Licenses Explained](/power-local-llm/ai-tool-licenses-explained) — what the license families named above mean.',
@@ -223,8 +275,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       url: 'https://www.promptquorum.com/power-local-llm/local-llm-run-serve-compared',
       inLanguage: 'en',
       datePublished: '2026-09-20',
-      dateModified: '2026-11-20',
-      author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
+      dateModified: '2026-12-12',
+      author: authorPerson(),
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       educationalLevel: 'Intermediate',
       proficiencyLevel: 'Intermediate',
@@ -256,7 +308,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     freshness_tier: 'semi_annual',
     affiliateDisclosure: true,
     publishDate: '2026-09-20',
-    dateModified: '2026-11-20',
+    dateModified: '2026-12-12',
     next_refresh_due: '2027-03-20',
     designSkin: 'hub',
     theme: 'Overview & Reference',
@@ -300,6 +352,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     },
     toc: [
       { label: 'Zusammenfassung', anchor: 'tldr' },
+      { label: 'Werkzeuge ohne aktuelles Update', anchor: 'update-activity' },
       { label: 'So haben wir verglichen', anchor: 'how-we-compared' },
       { label: 'Vergleichstabelle', anchor: 'comparison-table' },
       { label: 'Inferenz-Engines: Die Unterschiede', anchor: 'engine-differences' },
@@ -329,6 +382,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Die Tabelle wird aus dem Datensatz jedes Werkzeugs erzeugt und anhand seiner offiziellen README oder Website geprüft; ein Strich bedeutet „in der Dokumentation nicht angegeben“, niemals „nein“. Bei einigen bekannten Werkzeugen schweigt die hier zitierte Dokumentation zu einer bestimmten Funktion, weshalb ihre Zellen einen Strich zeigen.',
           'Jeder Werkzeugname in der Tabelle verlinkt auf den eigenen PromptQuorum-Test, in dem Installationsschritte und Grenzen behandelt werden.',
         ],
+      },
+      updateActivity: {
+        id: 'update-activity',
+        title: 'Werkzeuge ohne Update seit mehr als 3 Monaten',
+        callouts: [
+          {
+            type: 'warning',
+            text: 'Die unten genannten Werkzeuge haben in den drei Monaten vor der letzten Aktualisierung dieses Leitfadens kein Upstream-Update erhalten und werden möglicherweise nicht mehr gepflegt — prüfen Sie das Projekt, bevor Sie sich darauf verlassen. Außerdem lieferte die GitHub-Adresse von LoRAX, github.com/predibase/lorax, eine Fehlerseite (nicht gefunden). Die Verzeichniseinträge der übrigen Werkzeuge in der Tabelle zeigen ein neueres Update.',
+          },
+        ],
+        items: staleItems('de'),
       },
       howWeCompared: {
         id: 'how-we-compared',
@@ -366,7 +430,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Desktop-App.** ${compareToolsByAttr('run-serve', 'runtimes-managers', 'desktopApp', 'de')} dokumentieren eine installierbare Desktop-App.`,
           `**Integrierte Modellbibliothek.** ${compareToolsByAttr('run-serve', 'runtimes-managers', 'modelLibrary', 'de')} dokumentieren eine integrierte Möglichkeit, Modelle zu finden und herunterzuladen.`,
           `**Headless- oder Servermodus.** ${compareToolsByAttr('run-serve', 'runtimes-managers', 'headless', 'de')} dokumentieren den Betrieb als Hintergrunddienst oder Server ohne grafische Oberfläche.`,
-          `**Lizenz und Preis.** ${RUNTIMES.license['Apache-2.0'] ?? 0} Runtimes hier stehen unter Apache-2.0 und ${RUNTIMES.license['MIT'] ?? 0} unter MIT. LM Studio ist proprietär (kostenlos nutzbar), Docker Model Runner ist in Docker Desktop enthalten (die Lizenzbedingungen stehen in dessen Test), Msty ist Closed Source mit kostenloser Stufe, und RunAnywhere und YPipe verwenden eigene oder nicht dokumentierte Bedingungen — prüfen Sie den jeweiligen Test.`,
+          `**Lizenz und Preis.** ${RUNTIMES.license['Apache-2.0'] ?? 0} Runtimes hier stehen unter Apache-2.0 und ${RUNTIMES.license['MIT'] ?? 0} unter MIT. LM Studio und Outlier sind proprietär, das Repository von Docker Model Runner steht unter Apache-2.0 und das Werkzeug ist auch in Docker Desktop enthalten, Msty ist Closed Source mit kostenloser Stufe, und RunAnywhere und YPipe verwenden eigene oder nicht dokumentierte Bedingungen — prüfen Sie den jeweiligen Test.`,
         ],
       },
       gatewayDifferences: {
@@ -413,12 +477,29 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'Wie oft wird dieser Vergleich aktualisiert?',
             a: 'Er wird zweimal im Jahr aktualisiert sowie immer dann, wenn der Test eines der aufgeführten Werkzeuge aktualisiert wird, weil die Tabelle aus denselben Daten wie diese Tests erzeugt wird.',
           },
+          {
+            q: 'Was ist lokale Inferenz?',
+            a: 'Lokale Inferenz bedeutet, ein trainiertes Modell auf dem eigenen Computer oder Server auszuführen, sodass Prompts auf diesem Rechner verarbeitet werden und nicht in der Cloud eines Modellanbieters. Die Software, die die Berechnung übernimmt, ist die Inferenz-Engine.',
+          },
+          {
+            q: 'Welche ist die beste lokale Inferenz-Engine?',
+            a: 'Keine Engine ist für jedes Setup die beste, und PromptQuorum hat die Geschwindigkeit dieser Werkzeuge nicht gemessen. Wählen Sie nach Hardware: llama.cpp dokumentiert Unterstützung für NVIDIA, Apple Silicon, AMD und CPU; vLLM dokumentiert NVIDIA, AMD und CPU mit Multi-GPU-Inferenz; für Apple Silicon sind mlx-lm und oMLX ausgelegt.',
+          },
+          {
+            q: 'Welche lokale LLM-Serving-Runtime hat die beste Modellunterstützung?',
+            a: 'Dieser Leitfaden erstellt keine Rangfolge der Modellabdeckung. Jedes Projekt veröffentlicht seine eigene Liste unterstützter Modelle, diese Listen ändern sich zwischen Releases, und PromptQuorum hat sie nicht getestet. Prüfen Sie vor der Wahl, ob genau das Modell und Dateiformat, das Sie brauchen (etwa GGUF oder Safetensors), in der Dokumentation des Werkzeugs steht.',
+          },
+          {
+            q: 'Welche Alternativen zu vLLM gibt es?',
+            a: `Unter den Engines der Tabelle dokumentieren diese sowohl eine OpenAI-kompatible API als auch Multi-GPU- oder Multi-Node-Inferenz: ${scaleOutEngines('de')}. SGLang und TensorRT-LLM dokumentieren außerdem die Unterstützung von NVIDIA-GPUs. Die [Dokumentation von vLLM](https://docs.vllm.ai/en/latest/) nennt NVIDIA- und AMD-GPUs sowie CPUs, einen OpenAI-kompatiblen API-Server und Continuous Batching.`,
+          },
         ],
       },
       sources: {
         id: 'sources',
         title: 'Quellen',
         items: [
+          '[vLLM-Dokumentation](https://docs.vllm.ai/en/latest/) — unterstützte Hardware und Serving-Funktionen.',
           'Die offizielle README oder Website jedes Werkzeugs, aufgeführt im jeweiligen PromptQuorum-Test (verlinkt in der Vergleichstabelle).',
           '[PromptQuorum-Verzeichnis lokaler KI-Apps](/de/directory) — der Datensatz, aus dem jede Zeile der Tabelle erzeugt wird.',
           '[KI-Tool-Lizenzen erklärt](/de/power-local-llm/ai-tool-licenses-explained) — was die oben genannten Lizenzfamilien bedeuten.',
@@ -440,11 +521,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       headline: 'Lokale Inferenz-Engines, Runtimes & Gateways im Vergleich (2026): Modelle ausführen und bereitstellen',
       description:
         `Vergleich von ${RUN_SERVE_TOTAL} Werkzeugen für den lokalen Modellbetrieb: Inferenz-Engines, Runtimes und Manager sowie Gateways, laut offizieller Projektdokumentation.`,
-      url: 'https://www.promptquorum.com/power-local-llm/local-llm-run-serve-compared',
+      url: 'https://www.promptquorum.com/de/power-local-llm/local-llm-run-serve-compared',
       inLanguage: 'de',
       datePublished: '2026-09-20',
-      dateModified: '2026-11-20',
-      author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
+      dateModified: '2026-12-12',
+      author: authorPerson(),
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       educationalLevel: 'Intermediate',
       proficiencyLevel: 'Intermediate',
@@ -454,19 +535,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         { '@type': 'Thing', name: 'Lokale LLM-Runtimes' },
         { '@type': 'Thing', name: 'LLM-Gateways' },
       ],
-      mainEntityOfPage: { '@type': 'WebPage', '@id': 'https://www.promptquorum.com/power-local-llm/local-llm-run-serve-compared' },
+      mainEntityOfPage: { '@type': 'WebPage', '@id': 'https://www.promptquorum.com/de/power-local-llm/local-llm-run-serve-compared' },
     },
     breadcrumbSchema: {
       '@context': 'https://schema.org',
       '@type': 'BreadcrumbList',
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.promptquorum.com' },
-        { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/power-local-llm' },
+        { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/de/power-local-llm' },
         {
           '@type': 'ListItem',
           position: 3,
           name: 'Lokale Inferenz-Engines, Runtimes & Gateways im Vergleich (2026)',
-          item: 'https://www.promptquorum.com/power-local-llm/local-llm-run-serve-compared',
+          item: 'https://www.promptquorum.com/de/power-local-llm/local-llm-run-serve-compared',
         },
       ],
     },
@@ -476,7 +557,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     freshness_tier: 'semi_annual',
     affiliateDisclosure: true,
     publishDate: '2026-09-20',
-    dateModified: '2026-11-20',
+    dateModified: '2026-12-12',
     next_refresh_due: '2027-03-20',
     designSkin: 'hub',
     theme: 'Overview & Reference',
@@ -520,6 +601,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     },
     toc: [
       { label: 'TL;DR', anchor: 'tldr' },
+      { label: 'Outils sans mise à jour récente', anchor: 'update-activity' },
       { label: 'Notre méthode de comparaison', anchor: 'how-we-compared' },
       { label: 'Tableau comparatif', anchor: 'comparison-table' },
       { label: 'Moteurs d\'inférence : ce qui les distingue', anchor: 'engine-differences' },
@@ -549,6 +631,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Le tableau est généré à partir de la fiche de chaque outil et vérifié par rapport à son README ou à son site officiel ; un tiret signifie « non indiqué dans la documentation », jamais « non ». Pour certains outils très connus, la documentation citée ici est muette sur une fonctionnalité donnée, et leurs cellules affichent donc un tiret.',
           'Chaque nom d\'outil du tableau renvoie vers son propre avis PromptQuorum, où sont traités les étapes d\'installation et les limites.',
         ],
+      },
+      updateActivity: {
+        id: 'update-activity',
+        title: 'Outils sans mise à jour depuis plus de 3 mois',
+        callouts: [
+          {
+            type: 'warning',
+            text: 'Les outils ci-dessous n\'ont reçu aucune mise à jour en amont dans les trois mois précédant la dernière actualisation de ce guide : ils ne sont peut-être plus maintenus — vérifiez le projet avant de vous y fier. L\'adresse GitHub de LoRAX, github.com/predibase/lorax, a par ailleurs renvoyé une page introuvable. Les fiches d\'annuaire des autres outils du tableau indiquent une mise à jour plus récente.',
+          },
+        ],
+        items: staleItems('fr'),
       },
       howWeCompared: {
         id: 'how-we-compared',
@@ -586,7 +679,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Application de bureau.** ${compareToolsByAttr('run-serve', 'runtimes-managers', 'desktopApp', 'fr')} documentent une application de bureau installable.`,
           `**Bibliothèque de modèles intégrée.** ${compareToolsByAttr('run-serve', 'runtimes-managers', 'modelLibrary', 'fr')} documentent un moyen intégré de trouver et de télécharger des modèles.`,
           `**Mode sans interface ou serveur.** ${compareToolsByAttr('run-serve', 'runtimes-managers', 'headless', 'fr')} documentent un fonctionnement en service d'arrière-plan ou en serveur, sans interface graphique.`,
-          `**Licence et prix.** ${RUNTIMES.license['Apache-2.0'] ?? 0} des runtimes présentés ici sont sous Apache-2.0 et ${RUNTIMES.license['MIT'] ?? 0} sous MIT. LM Studio est propriétaire (gratuit à l'usage), Docker Model Runner est fourni avec Docker Desktop (les conditions de licence figurent dans son avis), Msty est à code fermé avec une offre gratuite, et RunAnywhere et YPipe appliquent leurs propres conditions ou des conditions non documentées — consultez chaque avis.`,
+          `**Licence et prix.** ${RUNTIMES.license['Apache-2.0'] ?? 0} des runtimes présentés ici sont sous Apache-2.0 et ${RUNTIMES.license['MIT'] ?? 0} sous MIT. LM Studio et Outlier sont propriétaires, le dépôt de Docker Model Runner est sous Apache-2.0 et l'outil est aussi fourni avec Docker Desktop, Msty est à code fermé avec une offre gratuite, et RunAnywhere et YPipe appliquent leurs propres conditions ou des conditions non documentées — consultez chaque avis.`,
         ],
       },
       gatewayDifferences: {
@@ -633,12 +726,29 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'À quelle fréquence ce comparatif est-il mis à jour ?',
             a: 'Il est actualisé deux fois par an, ainsi que chaque fois que l\'avis de l\'un des outils listés est mis à jour, car le tableau est généré à partir des mêmes données que ces avis.',
           },
+          {
+            q: 'Qu\'est-ce que l\'inférence locale ?',
+            a: 'L\'inférence locale consiste à exécuter un modèle entraîné sur votre propre ordinateur ou serveur : les prompts sont traités sur cette machine et non dans le cloud d\'un fournisseur de modèles. Le logiciel qui effectue le calcul est le moteur d\'inférence.',
+          },
+          {
+            q: 'Quel est le meilleur moteur d\'inférence local ?',
+            a: 'Aucun moteur n\'est le meilleur pour toutes les configurations, et PromptQuorum n\'a pas mesuré la vitesse de ces outils. Choisissez selon le matériel : llama.cpp documente la prise en charge de NVIDIA, Apple Silicon, AMD et CPU ; vLLM documente NVIDIA, AMD et CPU avec l\'inférence multi-GPU ; sur Apple Silicon, mlx-lm et oMLX sont conçus pour ce matériel.',
+          },
+          {
+            q: 'Quel runtime de serveur d\'inférence LLM local prend en charge le plus de modèles ?',
+            a: 'Ce guide ne classe pas la couverture des modèles. Chaque projet publie sa propre liste de modèles pris en charge, ces listes changent d\'une version à l\'autre et PromptQuorum ne les a pas testées. Avant de choisir, vérifiez que le modèle et le format de fichier exacts dont vous avez besoin (par exemple GGUF ou Safetensors) figurent dans la documentation de l\'outil.',
+          },
+          {
+            q: 'Quelles sont les alternatives à vLLM ?',
+            a: `Parmi les moteurs du tableau, ceux-ci documentent à la fois une API compatible OpenAI et l'inférence multi-GPU ou multi-nœud : ${scaleOutEngines('fr')}. SGLang et TensorRT-LLM documentent aussi la prise en charge des GPU NVIDIA. La [documentation de vLLM](https://docs.vllm.ai/en/latest/) cite les GPU NVIDIA et AMD ainsi que les CPU, un serveur d'API compatible OpenAI et le batching continu.`,
+          },
         ],
       },
       sources: {
         id: 'sources',
         title: 'Sources',
         items: [
+          '[Documentation de vLLM](https://docs.vllm.ai/en/latest/) — matériel pris en charge et fonctions de service.',
           'Le README ou le site officiel de chaque outil, indiqué dans l\'avis PromptQuorum correspondant (accessible depuis le tableau comparatif).',
           '[Répertoire PromptQuorum des applications d\'IA locales](/fr/directory) — la fiche à partir de laquelle chaque ligne du tableau est générée.',
           '[Les licences des outils d\'IA expliquées](/fr/power-local-llm/ai-tool-licenses-explained) — ce que signifient les familles de licences citées ci-dessus.',
@@ -660,11 +770,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       headline: 'Moteurs d\'inférence, runtimes et passerelles locaux : comparatif (2026) pour exécuter et servir des modèles',
       description:
         `Comparez ${RUN_SERVE_TOTAL} outils pour exécuter des modèles en local : moteurs d'inférence, runtimes et gestionnaires, et passerelles, d'après la documentation officielle des projets.`,
-      url: 'https://www.promptquorum.com/power-local-llm/local-llm-run-serve-compared',
+      url: 'https://www.promptquorum.com/fr/power-local-llm/local-llm-run-serve-compared',
       inLanguage: 'fr',
       datePublished: '2026-09-20',
-      dateModified: '2026-11-20',
-      author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
+      dateModified: '2026-12-12',
+      author: authorPerson(),
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       educationalLevel: 'Intermediate',
       proficiencyLevel: 'Intermediate',
@@ -674,19 +784,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         { '@type': 'Thing', name: 'Runtimes de LLM locaux' },
         { '@type': 'Thing', name: 'Passerelles LLM' },
       ],
-      mainEntityOfPage: { '@type': 'WebPage', '@id': 'https://www.promptquorum.com/power-local-llm/local-llm-run-serve-compared' },
+      mainEntityOfPage: { '@type': 'WebPage', '@id': 'https://www.promptquorum.com/fr/power-local-llm/local-llm-run-serve-compared' },
     },
     breadcrumbSchema: {
       '@context': 'https://schema.org',
       '@type': 'BreadcrumbList',
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.promptquorum.com' },
-        { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/power-local-llm' },
+        { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/fr/power-local-llm' },
         {
           '@type': 'ListItem',
           position: 3,
           name: 'Moteurs d\'inférence, runtimes et passerelles locaux : comparatif (2026)',
-          item: 'https://www.promptquorum.com/power-local-llm/local-llm-run-serve-compared',
+          item: 'https://www.promptquorum.com/fr/power-local-llm/local-llm-run-serve-compared',
         },
       ],
     },
@@ -696,7 +806,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     freshness_tier: 'semi_annual',
     affiliateDisclosure: true,
     publishDate: '2026-09-20',
-    dateModified: '2026-11-20',
+    dateModified: '2026-12-12',
     next_refresh_due: '2027-03-20',
     designSkin: 'hub',
     theme: 'Overview & Reference',
@@ -740,6 +850,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     },
     toc: [
       { label: 'Puntos clave', anchor: 'tldr' },
+      { label: 'Herramientas sin actualización reciente', anchor: 'update-activity' },
       { label: 'Cómo comparamos', anchor: 'how-we-compared' },
       { label: 'Tabla comparativa', anchor: 'comparison-table' },
       { label: 'Motores de inferencia: en qué se diferencian', anchor: 'engine-differences' },
@@ -769,6 +880,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'La tabla se genera a partir del registro de cada herramienta y se contrasta con su README o sitio oficial; un guion significa "no indicado en la documentación", nunca "no". En algunas herramientas conocidas, la documentación citada aquí no dice nada sobre una función concreta, por lo que sus celdas muestran un guion.',
           'Cada nombre de herramienta de la tabla enlaza con su propio análisis en PromptQuorum, donde se explican los pasos de instalación y los límites.',
         ],
+      },
+      updateActivity: {
+        id: 'update-activity',
+        title: 'Herramientas sin actualizaciones desde hace más de 3 meses',
+        callouts: [
+          {
+            type: 'warning',
+            text: 'Las herramientas siguientes no recibieron ninguna actualización en el proyecto original durante los tres meses anteriores a la última actualización de esta guía, así que podrían estar sin mantenimiento: revisa el proyecto antes de depender de ellas. Además, la dirección de LoRAX en GitHub, github.com/predibase/lorax, devolvió una página no encontrada. Las fichas del directorio de las demás herramientas de la tabla muestran una actualización más reciente.',
+          },
+        ],
+        items: staleItems('es'),
       },
       howWeCompared: {
         id: 'how-we-compared',
@@ -806,7 +928,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Aplicación de escritorio.** ${compareToolsByAttr('run-serve', 'runtimes-managers', 'desktopApp', 'es')} documentan una aplicación de escritorio instalable.`,
           `**Biblioteca de modelos integrada.** ${compareToolsByAttr('run-serve', 'runtimes-managers', 'modelLibrary', 'es')} documentan una forma integrada de buscar y descargar modelos.`,
           `**Modo sin interfaz o servidor.** ${compareToolsByAttr('run-serve', 'runtimes-managers', 'headless', 'es')} documentan la ejecución como servicio en segundo plano o servidor sin la interfaz gráfica.`,
-          `**Licencia y precio.** ${RUNTIMES.license['Apache-2.0'] ?? 0} runtimes aquí son Apache-2.0 y ${RUNTIMES.license['MIT'] ?? 0} son MIT. LM Studio es propietario (de uso gratuito), Docker Model Runner viene incluido con Docker Desktop (las condiciones de licencia están en su análisis), Msty es de código cerrado con un nivel gratuito, y RunAnywhere y YPipe usan términos propios o no documentados — consulta cada análisis.`,
+          `**Licencia y precio.** ${RUNTIMES.license['Apache-2.0'] ?? 0} runtimes aquí son Apache-2.0 y ${RUNTIMES.license['MIT'] ?? 0} son MIT. LM Studio y Outlier son propietarios, el repositorio de Docker Model Runner es Apache-2.0 y la herramienta también se incluye con Docker Desktop, Msty es de código cerrado con un nivel gratuito, y RunAnywhere y YPipe usan términos propios o no documentados — consulta cada análisis.`,
         ],
       },
       gatewayDifferences: {
@@ -853,12 +975,29 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: '¿Con qué frecuencia se actualiza esta comparativa?',
             a: 'Se actualiza dos veces al año y cada vez que se actualiza el análisis de alguna de las herramientas incluidas, porque la tabla se genera a partir de los mismos datos que esos análisis.',
           },
+          {
+            q: '¿Qué es la inferencia local?',
+            a: 'La inferencia local consiste en ejecutar un modelo entrenado en tu propio equipo o servidor, de modo que los prompts se procesan en esa máquina y no en la nube de un proveedor de modelos. El software que hace el cálculo es el motor de inferencia.',
+          },
+          {
+            q: '¿Cuál es el mejor motor de inferencia local?',
+            a: 'Ningún motor es el mejor para todas las configuraciones, y PromptQuorum no ha medido la velocidad de estas herramientas. Elige según el hardware: llama.cpp documenta compatibilidad con NVIDIA, Apple Silicon, AMD y CPU; vLLM documenta NVIDIA, AMD y CPU con inferencia multi-GPU; en Apple Silicon, mlx-lm y oMLX están pensados para ese hardware.',
+          },
+          {
+            q: '¿Qué runtime para servir LLM locales admite más modelos?',
+            a: 'Esta guía no clasifica la cobertura de modelos. Cada proyecto publica su propia lista de modelos compatibles, esas listas cambian entre versiones y PromptQuorum no las ha probado. Antes de elegir, comprueba que el modelo y el formato de archivo exactos que necesitas (por ejemplo GGUF o Safetensors) figuren en la documentación de la herramienta.',
+          },
+          {
+            q: '¿Qué alternativas hay a vLLM?',
+            a: `Entre los motores de la tabla, estos documentan tanto una API compatible con OpenAI como inferencia multi-GPU o multinodo: ${scaleOutEngines('es')}. SGLang y TensorRT-LLM también documentan compatibilidad con GPU NVIDIA. La [documentación de vLLM](https://docs.vllm.ai/en/latest/) indica GPU NVIDIA y AMD y CPU, un servidor de API compatible con OpenAI y batching continuo.`,
+          },
         ],
       },
       sources: {
         id: 'sources',
         title: 'Fuentes',
         items: [
+          '[Documentación de vLLM](https://docs.vllm.ai/en/latest/) — hardware compatible y funciones de servicio.',
           'El README o sitio web oficial de cada herramienta, indicado en el análisis de esa herramienta en PromptQuorum (enlazado desde la tabla comparativa).',
           '[Directorio de apps de IA local de PromptQuorum](/es/directory) — el registro a partir del cual se genera cada fila de la tabla.',
           '[Licencias de herramientas de IA explicadas](/es/power-local-llm/ai-tool-licenses-explained) — qué significan las familias de licencias mencionadas arriba.',
@@ -880,11 +1019,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       headline: 'Motores de inferencia, runtimes y gateways locales: comparativa (2026) para ejecutar y servir modelos',
       description:
         `Compara ${RUN_SERVE_TOTAL} herramientas para ejecutar modelos en local: motores de inferencia, runtimes y gestores, y gateways, según la documentación oficial de cada proyecto.`,
-      url: 'https://www.promptquorum.com/power-local-llm/local-llm-run-serve-compared',
+      url: 'https://www.promptquorum.com/es/power-local-llm/local-llm-run-serve-compared',
       inLanguage: 'es',
       datePublished: '2026-09-20',
-      dateModified: '2026-11-20',
-      author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
+      dateModified: '2026-12-12',
+      author: authorPerson(),
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       educationalLevel: 'Intermediate',
       proficiencyLevel: 'Intermediate',
@@ -894,19 +1033,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         { '@type': 'Thing', name: 'Runtimes de LLM locales' },
         { '@type': 'Thing', name: 'Gateways de LLM' },
       ],
-      mainEntityOfPage: { '@type': 'WebPage', '@id': 'https://www.promptquorum.com/power-local-llm/local-llm-run-serve-compared' },
+      mainEntityOfPage: { '@type': 'WebPage', '@id': 'https://www.promptquorum.com/es/power-local-llm/local-llm-run-serve-compared' },
     },
     breadcrumbSchema: {
       '@context': 'https://schema.org',
       '@type': 'BreadcrumbList',
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.promptquorum.com' },
-        { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/power-local-llm' },
+        { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/es/power-local-llm' },
         {
           '@type': 'ListItem',
           position: 3,
           name: 'Motores de inferencia, runtimes y gateways locales: comparativa (2026)',
-          item: 'https://www.promptquorum.com/power-local-llm/local-llm-run-serve-compared',
+          item: 'https://www.promptquorum.com/es/power-local-llm/local-llm-run-serve-compared',
         },
       ],
     },
@@ -916,7 +1055,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     freshness_tier: 'semi_annual',
     affiliateDisclosure: true,
     publishDate: '2026-09-20',
-    dateModified: '2026-11-20',
+    dateModified: '2026-12-12',
     next_refresh_due: '2027-03-20',
     designSkin: 'hub',
     theme: 'Overview & Reference',
@@ -960,6 +1099,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     },
     toc: [
       { label: '重要ポイント', anchor: 'tldr' },
+      { label: '最近更新のないツール', anchor: 'update-activity' },
       { label: '比較の方法', anchor: 'how-we-compared' },
       { label: '比較表', anchor: 'comparison-table' },
       { label: '推論エンジン:違いはどこにあるか', anchor: 'engine-differences' },
@@ -989,6 +1129,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '表は各ツールのレコードから生成され、公式のREADMEまたはサイトと照合しています。ダッシュは「ドキュメントに記載なし」の意味であり、「非対応」ではありません。よく知られた一部のツールでは、ここで参照したドキュメントが特定の機能に触れていないため、該当セルはダッシュになっています。',
           '表の各ツール名は、そのツール専用のPromptQuorumレビューにリンクしています。インストール手順や制約はそちらで扱っています。',
         ],
+      },
+      updateActivity: {
+        id: 'update-activity',
+        title: '3か月以上更新のないツール',
+        callouts: [
+          {
+            type: 'warning',
+            text: '以下のツールは、このガイドの最終更新日より前の3か月間にアップストリームの更新がありません。メンテナンスされていない可能性があるため、利用する前にプロジェクトを確認してください。また、LoRAXのGitHubアドレス github.com/predibase/lorax は「ページが見つかりません」を返しました。表にあるその他のツールは、ディレクトリの記録上、より新しい更新があります。',
+          },
+        ],
+        items: staleItems('ja'),
       },
       howWeCompared: {
         id: 'how-we-compared',
@@ -1026,7 +1177,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**デスクトップアプリ。** ${compareToolsByAttr('run-serve', 'runtimes-managers', 'desktopApp', 'ja')}は、インストール可能なデスクトップアプリを文書化しています。`,
           `**内蔵モデルライブラリ。** ${compareToolsByAttr('run-serve', 'runtimes-managers', 'modelLibrary', 'ja')}は、モデルを探してダウンロードする内蔵の仕組みを文書化しています。`,
           `**ヘッドレス・サーバーモード。** ${compareToolsByAttr('run-serve', 'runtimes-managers', 'headless', 'ja')}は、GUIなしでバックグラウンドサービスまたはサーバーとして動作することを文書化しています。`,
-          `**ライセンスと価格。** ここに挙げたランタイムのうち、${RUNTIMES.license['Apache-2.0'] ?? 0}件はApache-2.0、${RUNTIMES.license['MIT'] ?? 0}件はMITです。LM Studioはプロプライエタリです(無料で利用できます)。Docker Model RunnerはDocker Desktopに同梱されています(ライセンス条件はそのレビューを参照してください)。Mstyはクローズドソースで無料プランがあり、RunAnywhereとYPipeは独自またはドキュメント化されていない条件を採用しています。各レビューで確認してください。`,
+          `**ライセンスと価格。** ここに挙げたランタイムのうち、${RUNTIMES.license['Apache-2.0'] ?? 0}件はApache-2.0、${RUNTIMES.license['MIT'] ?? 0}件はMITです。LM StudioとOutlierはプロプライエタリです。Docker Model RunnerのリポジトリはApache-2.0で、ツールはDocker Desktopにも同梱されています。Mstyはクローズドソースで無料プランがあり、RunAnywhereとYPipeは独自またはドキュメント化されていない条件を採用しています。各レビューで確認してください。`,
         ],
       },
       gatewayDifferences: {
@@ -1073,12 +1224,29 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'この比較はどのくらいの頻度で更新されますか?',
             a: '年2回、および掲載ツールのレビューが更新されるたびに更新します。表はそれらのレビューと同じデータから生成されているためです。',
           },
+          {
+            q: 'ローカル推論とは何ですか?',
+            a: 'ローカル推論とは、学習済みモデルを自分のコンピューターやサーバーで実行することです。プロンプトはモデル提供元のクラウドではなく、そのマシン上で処理されます。計算を担うソフトウェアが推論エンジンです。',
+          },
+          {
+            q: '最も優れたローカル推論エンジンはどれですか?',
+            a: 'すべての構成に最適なエンジンはなく、PromptQuorumはこれらのツールの速度を測定していません。ハードウェアで選びます。llama.cppはNVIDIA、Apple Silicon、AMD、CPUへの対応を、vLLMはNVIDIA、AMD、CPUへの対応とマルチGPU推論を文書化しています。Apple Siliconではmlx-lmとoMLXがそのハードウェア向けに作られています。',
+          },
+          {
+            q: 'モデル対応が最も広いローカルLLM配信ランタイムはどれですか?',
+            a: 'このガイドはモデル対応の広さを順位付けしません。各プロジェクトは独自の対応モデル一覧を公開しており、リリースごとに変わります。PromptQuorumはそれらをテストしていません。選ぶ前に、必要なモデルとファイル形式(GGUFやSafetensorsなど)がそのツールの公式ドキュメントに載っているか確認してください。',
+          },
+          {
+            q: 'vLLMの代替には何がありますか?',
+            a: `表の推論エンジンのうち、OpenAI互換APIとマルチGPUまたはマルチノード推論の両方を文書化しているのは次のとおりです:${scaleOutEngines('ja')}。SGLangとTensorRT-LLMもNVIDIA GPUへの対応を文書化しています。[vLLMのドキュメント](https://docs.vllm.ai/en/latest/)には、NVIDIA・AMDのGPUとCPU、OpenAI互換APIサーバー、continuous batchingが記載されています。`,
+          },
         ],
       },
       sources: {
         id: 'sources',
         title: '出典',
         items: [
+          '[vLLMドキュメント](https://docs.vllm.ai/en/latest/) — 対応ハードウェアと配信機能。',
           '各ツールの公式READMEまたはウェブサイト。そのツールのPromptQuorumレビューに記載しています(比較表からリンク)。',
           '[PromptQuorumのローカルAIアプリディレクトリ](/ja/directory) — 表の各行の生成元となるレコードです。',
           '[AI Tool Licenses Explained](/ja/power-local-llm/ai-tool-licenses-explained) — 上で挙げたライセンスの種類の意味を解説しています。',
@@ -1100,11 +1268,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       headline: 'ローカル推論エンジン・ランタイム・ゲートウェイ比較(2026):モデルの実行とサーブ',
       description:
         `ローカルでモデルを動かす${RUN_SERVE_TOTAL}ツールを比較:推論エンジン、ランタイム・マネージャー、ゲートウェイを、公式プロジェクトドキュメントに基づいて整理。`,
-      url: 'https://www.promptquorum.com/power-local-llm/local-llm-run-serve-compared',
+      url: 'https://www.promptquorum.com/ja/power-local-llm/local-llm-run-serve-compared',
       inLanguage: 'ja',
       datePublished: '2026-09-20',
-      dateModified: '2026-11-20',
-      author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
+      dateModified: '2026-12-12',
+      author: authorPerson(),
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       educationalLevel: 'Intermediate',
       proficiencyLevel: 'Intermediate',
@@ -1114,19 +1282,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         { '@type': 'Thing', name: 'ローカルLLMランタイム' },
         { '@type': 'Thing', name: 'LLMゲートウェイ' },
       ],
-      mainEntityOfPage: { '@type': 'WebPage', '@id': 'https://www.promptquorum.com/power-local-llm/local-llm-run-serve-compared' },
+      mainEntityOfPage: { '@type': 'WebPage', '@id': 'https://www.promptquorum.com/ja/power-local-llm/local-llm-run-serve-compared' },
     },
     breadcrumbSchema: {
       '@context': 'https://schema.org',
       '@type': 'BreadcrumbList',
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.promptquorum.com' },
-        { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/power-local-llm' },
+        { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/ja/power-local-llm' },
         {
           '@type': 'ListItem',
           position: 3,
           name: 'ローカル推論エンジン・ランタイム・ゲートウェイ比較(2026)',
-          item: 'https://www.promptquorum.com/power-local-llm/local-llm-run-serve-compared',
+          item: 'https://www.promptquorum.com/ja/power-local-llm/local-llm-run-serve-compared',
         },
       ],
     },
@@ -1136,7 +1304,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     freshness_tier: 'semi_annual',
     affiliateDisclosure: true,
     publishDate: '2026-09-20',
-    dateModified: '2026-11-20',
+    dateModified: '2026-12-12',
     next_refresh_due: '2027-03-20',
     designSkin: 'hub',
     theme: 'Overview & Reference',
@@ -1180,6 +1348,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     },
     toc: [
       { label: '核心要点', anchor: 'tldr' },
+      { label: '近期没有更新的工具', anchor: 'update-activity' },
       { label: '我们如何比较', anchor: 'how-we-compared' },
       { label: '对比表', anchor: 'comparison-table' },
       { label: '推理引擎:差异所在', anchor: 'engine-differences' },
@@ -1209,6 +1378,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '对比表由各工具的记录生成,并对照其官方README或网站核实;短横线表示“文档中未说明”,绝不表示“没有”。对于一些知名工具,此处引用的文档对某项功能没有提及,因此它们的单元格显示为短横线。',
           '表中的每个工具名称都链接到它自己的PromptQuorum评测,安装步骤和局限都在评测中介绍。',
         ],
+      },
+      updateActivity: {
+        id: 'update-activity',
+        title: '超过3个月没有更新的工具',
+        callouts: [
+          {
+            type: 'warning',
+            text: '下列工具在本指南最后更新日期之前的三个月内没有上游更新,可能已无人维护,依赖它之前请先查看项目状态。另外,LoRAX 的 GitHub 地址 github.com/predibase/lorax 返回了“页面未找到”。表中其他工具的目录记录显示有更近期的更新。',
+          },
+        ],
+        items: staleItems('zh'),
       },
       howWeCompared: {
         id: 'how-we-compared',
@@ -1246,7 +1426,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**桌面应用。**${compareToolsByAttr('run-serve', 'runtimes-managers', 'desktopApp', 'zh')}在文档中说明提供可安装的桌面应用。`,
           `**内置模型库。**${compareToolsByAttr('run-serve', 'runtimes-managers', 'modelLibrary', 'zh')}在文档中说明内置了查找和下载模型的方式。`,
           `**无界面或服务器模式。**${compareToolsByAttr('run-serve', 'runtimes-managers', 'headless', 'zh')}在文档中说明可作为后台服务或不带GUI的服务器运行。`,
-          `**许可证与价格。** 这里有${RUNTIMES.license['Apache-2.0'] ?? 0}款运行时采用Apache-2.0,${RUNTIMES.license['MIT'] ?? 0}款采用MIT。LM Studio是专有软件(可免费使用),Docker Model Runner随Docker Desktop捆绑提供(许可条款请见其评测),Msty是闭源软件并提供免费层,RunAnywhere和YPipe使用自己的条款或未公开的条款——请查看各自的评测。`,
+          `**许可证与价格。** 这里有${RUNTIMES.license['Apache-2.0'] ?? 0}款运行时采用Apache-2.0,${RUNTIMES.license['MIT'] ?? 0}款采用MIT。LM Studio和Outlier是专有软件,Docker Model Runner的代码仓库采用Apache-2.0,该工具也随Docker Desktop提供,Msty是闭源软件并提供免费层,RunAnywhere和YPipe使用自己的条款或未公开的条款——请查看各自的评测。`,
         ],
       },
       gatewayDifferences: {
@@ -1293,12 +1473,29 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: '这份对比多久更新一次?',
             a: '每年刷新两次,并且在所列任一工具的评测更新时也会刷新,因为对比表与这些评测由相同的数据生成。',
           },
+          {
+            q: '什么是本地推理?',
+            a: '本地推理是指在您自己的电脑或服务器上运行训练好的模型,提示词在这台机器上处理,而不是在模型提供商的云端处理。执行计算的软件就是推理引擎。',
+          },
+          {
+            q: '最好的本地推理引擎是哪一个?',
+            a: '没有适合所有配置的最佳引擎,PromptQuorum 也没有测量过这些工具的速度。请按硬件选择:llama.cpp 的文档说明支持 NVIDIA、Apple Silicon、AMD 和 CPU;vLLM 的文档说明支持 NVIDIA、AMD、CPU 以及多 GPU 推理;在 Apple Silicon 上,mlx-lm 和 oMLX 是专为该硬件设计的。',
+          },
+          {
+            q: '哪种本地 LLM 服务运行时支持的模型最多?',
+            a: '本指南不对模型覆盖范围排名。每个项目都发布自己的支持模型列表,列表随版本变化,PromptQuorum 也没有测试过。选择之前,请确认您需要的具体模型和文件格式(例如 GGUF 或 Safetensors)出现在该工具的文档中。',
+          },
+          {
+            q: 'vLLM 有哪些替代方案?',
+            a: `在表中的推理引擎里,以下工具的文档同时说明支持 OpenAI 兼容 API 和多 GPU 或多节点推理:${scaleOutEngines('zh')}。SGLang 和 TensorRT-LLM 的文档也说明支持 NVIDIA GPU。[vLLM 文档](https://docs.vllm.ai/en/latest/)列出了 NVIDIA 和 AMD GPU 及 CPU、OpenAI 兼容 API 服务器和连续批处理(continuous batching)。`,
+          },
         ],
       },
       sources: {
         id: 'sources',
         title: '资料来源',
         items: [
+          '[vLLM 文档](https://docs.vllm.ai/en/latest/) — 支持的硬件和服务功能。',
           '各工具的官方README或网站,列在该工具的PromptQuorum评测中(可从对比表链接进入)。',
           '[PromptQuorum本地AI应用目录](/zh/directory)——对比表每一行所依据的记录。',
           '[AI工具许可证详解](/zh/power-local-llm/ai-tool-licenses-explained)——上文提到的各类许可证的含义。',
@@ -1320,11 +1517,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       headline: '本地推理引擎、运行时与网关对比(2026):运行和部署模型',
       description:
         `对比${RUN_SERVE_TOTAL}款本地运行模型的工具:推理引擎、运行时与管理器以及网关,均来自项目官方文档。`,
-      url: 'https://www.promptquorum.com/power-local-llm/local-llm-run-serve-compared',
+      url: 'https://www.promptquorum.com/zh/power-local-llm/local-llm-run-serve-compared',
       inLanguage: 'zh',
       datePublished: '2026-09-20',
-      dateModified: '2026-11-20',
-      author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
+      dateModified: '2026-12-12',
+      author: authorPerson(),
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       educationalLevel: 'Intermediate',
       proficiencyLevel: 'Intermediate',
@@ -1334,19 +1531,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         { '@type': 'Thing', name: '本地LLM运行时' },
         { '@type': 'Thing', name: 'LLM网关' },
       ],
-      mainEntityOfPage: { '@type': 'WebPage', '@id': 'https://www.promptquorum.com/power-local-llm/local-llm-run-serve-compared' },
+      mainEntityOfPage: { '@type': 'WebPage', '@id': 'https://www.promptquorum.com/zh/power-local-llm/local-llm-run-serve-compared' },
     },
     breadcrumbSchema: {
       '@context': 'https://schema.org',
       '@type': 'BreadcrumbList',
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: '首页', item: 'https://www.promptquorum.com' },
-        { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/power-local-llm' },
+        { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/zh/power-local-llm' },
         {
           '@type': 'ListItem',
           position: 3,
           name: '本地推理引擎、运行时与网关对比(2026)',
-          item: 'https://www.promptquorum.com/power-local-llm/local-llm-run-serve-compared',
+          item: 'https://www.promptquorum.com/zh/power-local-llm/local-llm-run-serve-compared',
         },
       ],
     },
@@ -1356,7 +1553,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     freshness_tier: 'semi_annual',
     affiliateDisclosure: true,
     publishDate: '2026-09-20',
-    dateModified: '2026-11-20',
+    dateModified: '2026-12-12',
     next_refresh_due: '2027-03-20',
     designSkin: 'hub',
     theme: 'Overview & Reference',
@@ -1400,6 +1597,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     },
     toc: [
       { label: 'TL;DR', anchor: 'tldr' },
+      { label: 'Ferramentas sem atualização recente', anchor: 'update-activity' },
       { label: 'Como comparamos', anchor: 'how-we-compared' },
       { label: 'Tabela comparativa', anchor: 'comparison-table' },
       { label: 'Mecanismos de inferência: o que muda', anchor: 'engine-differences' },
@@ -1429,6 +1627,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'A tabela é gerada a partir do registro de cada ferramenta e conferida com o README ou o site oficial; um traço significa "não informado na documentação", nunca "não". Para algumas ferramentas conhecidas, a documentação citada aqui não menciona determinado recurso, então suas células mostram um traço.',
           'Cada nome de ferramenta na tabela leva à sua própria análise no PromptQuorum, onde estão as etapas de instalação e os limites.',
         ],
+      },
+      updateActivity: {
+        id: 'update-activity',
+        title: 'Ferramentas sem atualização há mais de 3 meses',
+        callouts: [
+          {
+            type: 'warning',
+            text: 'As ferramentas abaixo não receberam nenhuma atualização no projeto original nos três meses anteriores à última atualização deste guia, portanto podem estar sem manutenção — verifique o projeto antes de depender delas. Além disso, o endereço do LoRAX no GitHub, github.com/predibase/lorax, retornou uma página não encontrada. Os registros do diretório das demais ferramentas da tabela mostram uma atualização mais recente.',
+          },
+        ],
+        items: staleItems('pt'),
       },
       howWeCompared: {
         id: 'how-we-compared',
@@ -1466,7 +1675,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**App de desktop.** ${compareToolsByAttr('run-serve', 'runtimes-managers', 'desktopApp', 'pt')} documentam um app de desktop instalável.`,
           `**Biblioteca de modelos integrada.** ${compareToolsByAttr('run-serve', 'runtimes-managers', 'modelLibrary', 'pt')} documentam uma forma integrada de encontrar e baixar modelos.`,
           `**Modo headless ou servidor.** ${compareToolsByAttr('run-serve', 'runtimes-managers', 'headless', 'pt')} documentam a execução como serviço em segundo plano ou servidor sem a interface gráfica.`,
-          `**Licença e preço.** ${RUNTIMES.license['Apache-2.0'] ?? 0} runtimes aqui são Apache-2.0 e ${RUNTIMES.license['MIT'] ?? 0} são MIT. O LM Studio é proprietário (gratuito para uso), o Docker Model Runner vem incluído no Docker Desktop (os termos de licença estão na análise dele), o Msty é de código fechado com um plano gratuito, e o RunAnywhere e o YPipe usam termos próprios ou não documentados — confira cada análise.`,
+          `**Licença e preço.** ${RUNTIMES.license['Apache-2.0'] ?? 0} runtimes aqui são Apache-2.0 e ${RUNTIMES.license['MIT'] ?? 0} são MIT. O LM Studio e o Outlier são proprietários, o repositório do Docker Model Runner é Apache-2.0 e a ferramenta também vem no Docker Desktop, o Msty é de código fechado com um plano gratuito, e o RunAnywhere e o YPipe usam termos próprios ou não documentados — confira cada análise.`,
         ],
       },
       gatewayDifferences: {
@@ -1513,12 +1722,29 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'Com que frequência esta comparação é atualizada?',
             a: 'Ela é atualizada duas vezes por ano e sempre que a análise de uma das ferramentas listadas é atualizada, porque a tabela é gerada a partir dos mesmos dados dessas análises.',
           },
+          {
+            q: 'O que é inferência local?',
+            a: 'Inferência local é executar um modelo treinado no seu próprio computador ou servidor, de modo que os prompts são processados nessa máquina e não na nuvem de um provedor de modelos. O software que faz o cálculo é o mecanismo de inferência.',
+          },
+          {
+            q: 'Qual é o melhor mecanismo de inferência local?',
+            a: 'Nenhum mecanismo é o melhor para todas as configurações, e o PromptQuorum não mediu a velocidade dessas ferramentas. Escolha pelo hardware: o llama.cpp documenta suporte a NVIDIA, Apple Silicon, AMD e CPU; o vLLM documenta NVIDIA, AMD e CPU com inferência multi-GPU; no Apple Silicon, o mlx-lm e o oMLX são feitos para esse hardware.',
+          },
+          {
+            q: 'Qual runtime para servir LLMs locais suporta mais modelos?',
+            a: 'Este guia não classifica a cobertura de modelos. Cada projeto publica sua própria lista de modelos suportados, essas listas mudam entre versões e o PromptQuorum não as testou. Antes de escolher, confira se o modelo e o formato de arquivo exatos de que você precisa (por exemplo GGUF ou Safetensors) aparecem na documentação da ferramenta.',
+          },
+          {
+            q: 'Quais são as alternativas ao vLLM?',
+            a: `Entre os mecanismos da tabela, estes documentam tanto uma API compatível com OpenAI quanto inferência multi-GPU ou multinó: ${scaleOutEngines('pt')}. O SGLang e o TensorRT-LLM também documentam suporte a GPUs NVIDIA. A [documentação do vLLM](https://docs.vllm.ai/en/latest/) lista GPUs NVIDIA e AMD e CPUs, um servidor de API compatível com OpenAI e batching contínuo.`,
+          },
         ],
       },
       sources: {
         id: 'sources',
         title: 'Fontes',
         items: [
+          '[Documentação do vLLM](https://docs.vllm.ai/en/latest/) — hardware suportado e recursos de serviço.',
           'O README ou site oficial de cada ferramenta, listado na análise da ferramenta no PromptQuorum (com link a partir da tabela comparativa).',
           '[Diretório de apps de IA local do PromptQuorum](/pt/directory) — o registro a partir do qual cada linha da tabela é gerada.',
           '[Licenças de ferramentas de IA explicadas](/pt/power-local-llm/ai-tool-licenses-explained) — o que significam as famílias de licença citadas acima.',
@@ -1540,11 +1766,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       headline: 'Mecanismos de inferência, runtimes e gateways locais comparados (2026): executar e servir modelos',
       description:
         `Compare ${RUN_SERVE_TOTAL} ferramentas para executar modelos localmente: mecanismos de inferência, runtimes e gerenciadores, e gateways, segundo a documentação oficial dos projetos.`,
-      url: 'https://www.promptquorum.com/power-local-llm/local-llm-run-serve-compared',
+      url: 'https://www.promptquorum.com/pt/power-local-llm/local-llm-run-serve-compared',
       inLanguage: 'pt-BR',
       datePublished: '2026-09-20',
-      dateModified: '2026-11-20',
-      author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
+      dateModified: '2026-12-12',
+      author: authorPerson(),
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       educationalLevel: 'Intermediate',
       proficiencyLevel: 'Intermediate',
@@ -1554,19 +1780,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         { '@type': 'Thing', name: 'Runtimes de LLM locais' },
         { '@type': 'Thing', name: 'Gateways de LLM' },
       ],
-      mainEntityOfPage: { '@type': 'WebPage', '@id': 'https://www.promptquorum.com/power-local-llm/local-llm-run-serve-compared' },
+      mainEntityOfPage: { '@type': 'WebPage', '@id': 'https://www.promptquorum.com/pt/power-local-llm/local-llm-run-serve-compared' },
     },
     breadcrumbSchema: {
       '@context': 'https://schema.org',
       '@type': 'BreadcrumbList',
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.promptquorum.com' },
-        { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/power-local-llm' },
+        { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/pt/power-local-llm' },
         {
           '@type': 'ListItem',
           position: 3,
           name: 'Mecanismos de inferência, runtimes e gateways locais comparados (2026)',
-          item: 'https://www.promptquorum.com/power-local-llm/local-llm-run-serve-compared',
+          item: 'https://www.promptquorum.com/pt/power-local-llm/local-llm-run-serve-compared',
         },
       ],
     },
@@ -1576,7 +1802,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     freshness_tier: 'semi_annual',
     affiliateDisclosure: true,
     publishDate: '2026-09-20',
-    dateModified: '2026-11-20',
+    dateModified: '2026-12-12',
     next_refresh_due: '2027-03-20',
     designSkin: 'hub',
     theme: 'Overview & Reference',
@@ -1620,6 +1846,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     },
     toc: [
       { label: 'النقاط الرئيسية', anchor: 'tldr' },
+      { label: 'أدوات بلا تحديث حديث', anchor: 'update-activity' },
       { label: 'كيف أجرينا المقارنة', anchor: 'how-we-compared' },
       { label: 'جدول المقارنة', anchor: 'comparison-table' },
       { label: 'محركات الاستدلال: ما الذي يختلف', anchor: 'engine-differences' },
@@ -1649,6 +1876,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'يُنشأ الجدول من سجل كل أداة ويُدقَّق مقابل ملف README الرسمي أو موقعها؛ والشرطة تعني «غير مذكور في التوثيق» وليس «لا» أبدًا. وبالنسبة إلى بعض الأدوات المعروفة، يسكت التوثيق المقتبس هنا عن ميزة معينة، فتظهر خلاياها بشرطة.',
           'يرتبط اسم كل أداة في الجدول بمراجعتها الخاصة في PromptQuorum، حيث تُغطّى خطوات التثبيت والحدود.',
         ],
+      },
+      updateActivity: {
+        id: 'update-activity',
+        title: 'أدوات لم تُحدَّث منذ أكثر من 3 أشهر',
+        callouts: [
+          {
+            type: 'warning',
+            text: 'لم تتلقَّ الأدوات المدرجة أدناه أي تحديث من مشروعها الأصلي خلال الأشهر الثلاثة السابقة لآخر تحديث لهذا الدليل، لذا قد تكون بلا صيانة — تحقّق من المشروع قبل الاعتماد عليها. كما أعاد عنوان LoRAX على GitHub، وهو github.com/predibase/lorax، صفحة «غير موجود». وتُظهر سجلات الدليل لبقية الأدوات في الجدول تحديثًا أحدث.',
+          },
+        ],
+        items: staleItems('ar'),
       },
       howWeCompared: {
         id: 'how-we-compared',
@@ -1686,7 +1924,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**تطبيق سطح المكتب.** ${compareToolsByAttr('run-serve', 'runtimes-managers', 'desktopApp', 'ar')} توثّق تطبيق سطح مكتب قابلًا للتثبيت.`,
           `**مكتبة نماذج مدمجة.** ${compareToolsByAttr('run-serve', 'runtimes-managers', 'modelLibrary', 'ar')} توثّق وسيلة مدمجة للعثور على النماذج وتنزيلها.`,
           `**الوضع بلا واجهة أو وضع الخادم.** ${compareToolsByAttr('run-serve', 'runtimes-managers', 'headless', 'ar')} توثّق التشغيل كخدمة في الخلفية أو كخادم دون واجهة رسومية.`,
-          `**الرخصة والسعر.** ${RUNTIMES.license['Apache-2.0'] ?? 0} من بيئات التشغيل هنا بترخيص Apache-2.0 و${RUNTIMES.license['MIT'] ?? 0} بترخيص MIT. أما LM Studio فمملوك (ومجاني الاستخدام)، وDocker Model Runner مضمَّن مع Docker Desktop (شروط الترخيص في مراجعته)، وMsty مغلق المصدر مع خطة مجانية، وتستخدم RunAnywhere وYPipe شروطها الخاصة أو غير موثّقة — راجع كل مراجعة.`,
+          `**الرخصة والسعر.** ${RUNTIMES.license['Apache-2.0'] ?? 0} من بيئات التشغيل هنا بترخيص Apache-2.0 و${RUNTIMES.license['MIT'] ?? 0} بترخيص MIT. أما LM Studio وOutlier فمملوكان، ومستودع Docker Model Runner بترخيص Apache-2.0 والأداة مضمَّنة أيضًا مع Docker Desktop، وMsty مغلق المصدر مع خطة مجانية، وتستخدم RunAnywhere وYPipe شروطها الخاصة أو غير موثّقة — راجع كل مراجعة.`,
         ],
       },
       gatewayDifferences: {
@@ -1733,12 +1971,29 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'كم مرة تُحدَّث هذه المقارنة؟',
             a: 'تُحدَّث مرتين في السنة وكلما حُدّثت مراجعة إحدى الأدوات المدرجة، لأن الجدول يُنشأ من البيانات نفسها التي تقوم عليها تلك المراجعات.',
           },
+          {
+            q: 'ما المقصود بالاستدلال المحلي؟',
+            a: 'الاستدلال المحلي هو تشغيل نموذج مدرَّب على حاسوبك أو خادمك، فتُعالَج المطالبات على ذلك الجهاز لا في سحابة مزوّد النماذج. والبرنامج الذي ينفّذ الحساب هو محرك الاستدلال.',
+          },
+          {
+            q: 'ما أفضل محرك استدلال محلي؟',
+            a: 'لا يوجد محرك هو الأفضل لكل إعداد، ولم يقِس PromptQuorum سرعة هذه الأدوات. اختر بحسب العتاد: يوثّق llama.cpp دعم NVIDIA وApple Silicon وAMD وCPU؛ ويوثّق vLLM دعم NVIDIA وAMD وCPU مع الاستدلال على عدة GPU؛ وعلى Apple Silicon صُمِّم mlx-lm وoMLX لهذا العتاد.',
+          },
+          {
+            q: 'أي بيئة تشغيل محلية لخدمة LLM تدعم أكبر عدد من النماذج؟',
+            a: 'لا يرتّب هذا الدليل الأدوات بحسب تغطية النماذج. ينشر كل مشروع قائمته الخاصة بالنماذج المدعومة، وتتغير هذه القوائم بين الإصدارات، ولم يختبرها PromptQuorum. قبل الاختيار، تأكّد من ورود النموذج وصيغة الملف اللذين تحتاجهما تحديدًا (مثل GGUF أو Safetensors) في توثيق الأداة.',
+          },
+          {
+            q: 'ما بدائل vLLM؟',
+            a: `من بين محركات الجدول، توثّق هذه المحركات واجهة API متوافقة مع OpenAI والاستدلال على عدة GPU أو عدة عقد معًا: ${scaleOutEngines('ar')}. كما يوثّق SGLang وTensorRT-LLM دعم معالجات NVIDIA الرسومية. ويذكر [توثيق vLLM](https://docs.vllm.ai/en/latest/) معالجات NVIDIA وAMD الرسومية وCPU، وخادم API متوافقًا مع OpenAI، والتجميع المستمر (continuous batching).`,
+          },
         ],
       },
       sources: {
         id: 'sources',
         title: 'المصادر',
         items: [
+          '[توثيق vLLM](https://docs.vllm.ai/en/latest/) — العتاد المدعوم وميزات الخدمة.',
           'ملف README الرسمي لكل أداة أو موقعها، المدرج في مراجعتها في PromptQuorum (المرتبطة من جدول المقارنة).',
           '[دليل PromptQuorum لتطبيقات الذكاء الاصطناعي المحلية](/ar/directory) — السجل الذي يُنشأ منه كل صف في الجدول.',
           '[شرح رخص أدوات الذكاء الاصطناعي](/ar/power-local-llm/ai-tool-licenses-explained) — معنى عائلات الرخص المذكورة أعلاه.',
@@ -1760,11 +2015,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       headline: 'مقارنة محركات الاستدلال وبيئات التشغيل والبوابات المحلية (2026): تشغيل النماذج وتقديمها',
       description:
         `قارن ${RUN_SERVE_TOTAL} أداة لتشغيل النماذج محليًا: محركات استدلال وبيئات تشغيل ومديرون وبوابات، من التوثيق الرسمي للمشاريع.`,
-      url: 'https://www.promptquorum.com/power-local-llm/local-llm-run-serve-compared',
+      url: 'https://www.promptquorum.com/ar/power-local-llm/local-llm-run-serve-compared',
       inLanguage: 'ar',
       datePublished: '2026-09-20',
-      dateModified: '2026-11-20',
-      author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
+      dateModified: '2026-12-12',
+      author: authorPerson(),
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       educationalLevel: 'Intermediate',
       proficiencyLevel: 'Intermediate',
@@ -1774,19 +2029,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         { '@type': 'Thing', name: 'بيئات تشغيل النماذج اللغوية المحلية' },
         { '@type': 'Thing', name: 'بوابات النماذج اللغوية' },
       ],
-      mainEntityOfPage: { '@type': 'WebPage', '@id': 'https://www.promptquorum.com/power-local-llm/local-llm-run-serve-compared' },
+      mainEntityOfPage: { '@type': 'WebPage', '@id': 'https://www.promptquorum.com/ar/power-local-llm/local-llm-run-serve-compared' },
     },
     breadcrumbSchema: {
       '@context': 'https://schema.org',
       '@type': 'BreadcrumbList',
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: 'الرئيسية', item: 'https://www.promptquorum.com' },
-        { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/power-local-llm' },
+        { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/ar/power-local-llm' },
         {
           '@type': 'ListItem',
           position: 3,
           name: 'مقارنة محركات الاستدلال وبيئات التشغيل والبوابات المحلية (2026)',
-          item: 'https://www.promptquorum.com/power-local-llm/local-llm-run-serve-compared',
+          item: 'https://www.promptquorum.com/ar/power-local-llm/local-llm-run-serve-compared',
         },
       ],
     },
@@ -1796,7 +2051,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     freshness_tier: 'semi_annual',
     affiliateDisclosure: true,
     publishDate: '2026-09-20',
-    dateModified: '2026-11-20',
+    dateModified: '2026-12-12',
     next_refresh_due: '2027-03-20',
     designSkin: 'hub',
     theme: 'Overview & Reference',
@@ -1840,6 +2095,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     },
     toc: [
       { label: '핵심 요약', anchor: 'tldr' },
+      { label: '최근 업데이트가 없는 도구', anchor: 'update-activity' },
       { label: '비교 방법', anchor: 'how-we-compared' },
       { label: '비교표', anchor: 'comparison-table' },
       { label: '추론 엔진: 무엇이 다른가', anchor: 'engine-differences' },
@@ -1869,6 +2125,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '표는 각 도구의 레코드로 생성되고 공식 README 또는 사이트와 대조해 확인했습니다. 대시는 "문서에 명시되지 않음"을 뜻하며 "아니오"를 뜻하지 않습니다. 잘 알려진 일부 도구는 여기서 인용한 문서에 특정 기능에 대한 언급이 없어 해당 셀이 대시로 표시됩니다.',
           '표의 모든 도구 이름은 해당 도구의 PromptQuorum 리뷰로 연결되며, 설치 단계와 한계는 그 리뷰에서 다룹니다.',
         ],
+      },
+      updateActivity: {
+        id: 'update-activity',
+        title: '3개월 넘게 업데이트가 없는 도구',
+        callouts: [
+          {
+            type: 'warning',
+            text: '아래 도구들은 이 가이드의 최종 업데이트일 이전 3개월 동안 업스트림 업데이트가 없었으므로 유지보수가 중단되었을 수 있습니다. 사용하기 전에 프로젝트 상태를 확인하십시오. 또한 LoRAX의 GitHub 주소인 github.com/predibase/lorax는 \'페이지를 찾을 수 없음\'을 반환했습니다. 표의 나머지 도구는 디렉터리 기록상 더 최근의 업데이트가 있습니다.',
+          },
+        ],
+        items: staleItems('ko'),
       },
       howWeCompared: {
         id: 'how-we-compared',
@@ -1906,7 +2173,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**데스크톱 앱.** ${compareToolsByAttr('run-serve', 'runtimes-managers', 'desktopApp', 'ko')}는 설치형 데스크톱 앱을 문서화하고 있습니다.`,
           `**내장 모델 라이브러리.** ${compareToolsByAttr('run-serve', 'runtimes-managers', 'modelLibrary', 'ko')}는 모델을 찾고 내려받는 내장 기능을 문서화하고 있습니다.`,
           `**헤드리스 또는 서버 모드.** ${compareToolsByAttr('run-serve', 'runtimes-managers', 'headless', 'ko')}는 GUI 없이 백그라운드 서비스 또는 서버로 실행하는 방법을 문서화하고 있습니다.`,
-          `**라이선스와 가격.** 여기 있는 런타임 중 ${RUNTIMES.license['Apache-2.0'] ?? 0}개는 Apache-2.0이고 ${RUNTIMES.license['MIT'] ?? 0}개는 MIT입니다. LM Studio는 독점 소프트웨어이며(무료로 사용할 수 있습니다), Docker Model Runner는 Docker Desktop에 포함되어 있고(라이선스 조건은 해당 리뷰를 참고하세요), Msty는 무료 티어가 있는 비공개 소스이고, RunAnywhere와 YPipe는 자체 약관을 사용하거나 약관이 문서화되어 있지 않습니다. 각 리뷰에서 확인하세요.`,
+          `**라이선스와 가격.** 여기 있는 런타임 중 ${RUNTIMES.license['Apache-2.0'] ?? 0}개는 Apache-2.0이고 ${RUNTIMES.license['MIT'] ?? 0}개는 MIT입니다. LM Studio와 Outlier는 독점 소프트웨어이고, Docker Model Runner 저장소는 Apache-2.0이며 이 도구는 Docker Desktop에도 포함되어 있고, Msty는 무료 티어가 있는 비공개 소스이고, RunAnywhere와 YPipe는 자체 약관을 사용하거나 약관이 문서화되어 있지 않습니다. 각 리뷰에서 확인하세요.`,
         ],
       },
       gatewayDifferences: {
@@ -1953,12 +2220,29 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: '이 비교는 얼마나 자주 업데이트되나요?',
             a: '연 2회, 그리고 나열된 도구의 리뷰가 갱신될 때마다 업데이트됩니다. 표가 그 리뷰들과 동일한 데이터로 생성되기 때문입니다.',
           },
+          {
+            q: '로컬 추론이란 무엇입니까?',
+            a: '로컬 추론은 학습된 모델을 본인의 컴퓨터나 서버에서 실행하는 것입니다. 프롬프트는 모델 제공업체의 클라우드가 아니라 해당 장치에서 처리됩니다. 계산을 수행하는 소프트웨어가 추론 엔진입니다.',
+          },
+          {
+            q: '가장 좋은 로컬 추론 엔진은 무엇입니까?',
+            a: '모든 환경에 가장 좋은 엔진은 없으며, PromptQuorum은 이 도구들의 속도를 측정하지 않았습니다. 하드웨어에 따라 선택하십시오. llama.cpp는 NVIDIA, Apple Silicon, AMD, CPU 지원을 문서화하고, vLLM은 NVIDIA, AMD, CPU 지원과 다중 GPU 추론을 문서화합니다. Apple Silicon에서는 mlx-lm과 oMLX가 해당 하드웨어용으로 만들어졌습니다.',
+          },
+          {
+            q: '모델 지원이 가장 넓은 로컬 LLM 서빙 런타임은 무엇입니까?',
+            a: '이 가이드는 모델 지원 범위의 순위를 매기지 않습니다. 각 프로젝트는 자체 지원 모델 목록을 공개하며, 이 목록은 릴리스마다 바뀌고 PromptQuorum은 이를 테스트하지 않았습니다. 선택하기 전에 필요한 모델과 파일 형식(예: GGUF 또는 Safetensors)이 해당 도구의 문서에 있는지 확인하십시오.',
+          },
+          {
+            q: 'vLLM의 대안에는 무엇이 있습니까?',
+            a: `표의 추론 엔진 중 OpenAI 호환 API와 다중 GPU 또는 다중 노드 추론을 모두 문서화한 것은 다음과 같습니다: ${scaleOutEngines('ko')}. SGLang과 TensorRT-LLM도 NVIDIA GPU 지원을 문서화합니다. [vLLM 문서](https://docs.vllm.ai/en/latest/)에는 NVIDIA·AMD GPU와 CPU, OpenAI 호환 API 서버, continuous batching이 명시되어 있습니다.`,
+          },
         ],
       },
       sources: {
         id: 'sources',
         title: '출처',
         items: [
+          '[vLLM 문서](https://docs.vllm.ai/en/latest/) — 지원 하드웨어와 서빙 기능.',
           '각 도구의 공식 README 또는 웹사이트. 해당 도구의 PromptQuorum 리뷰에 나열되어 있습니다(비교표에서 연결).',
           '[PromptQuorum 로컬 AI 앱 디렉터리](/ko/directory) — 표의 각 행이 생성되는 바탕이 되는 레코드입니다.',
           '[AI 도구 라이선스 설명](/ko/power-local-llm/ai-tool-licenses-explained) — 위에서 언급한 라이선스 계열의 의미를 설명합니다.',
@@ -1980,11 +2264,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       headline: '로컬 추론 엔진·런타임·게이트웨이 비교(2026): 모델 실행과 서빙',
       description:
         `로컬 모델 실행 도구 ${RUN_SERVE_TOTAL}개 비교: 추론 엔진, 런타임과 매니저, 게이트웨이를 프로젝트 공식 문서 기준으로 정리했습니다.`,
-      url: 'https://www.promptquorum.com/power-local-llm/local-llm-run-serve-compared',
+      url: 'https://www.promptquorum.com/ko/power-local-llm/local-llm-run-serve-compared',
       inLanguage: 'ko',
       datePublished: '2026-09-20',
-      dateModified: '2026-11-20',
-      author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
+      dateModified: '2026-12-12',
+      author: authorPerson(),
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       educationalLevel: 'Intermediate',
       proficiencyLevel: 'Intermediate',
@@ -1994,19 +2278,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         { '@type': 'Thing', name: '로컬 LLM 런타임' },
         { '@type': 'Thing', name: 'LLM 게이트웨이' },
       ],
-      mainEntityOfPage: { '@type': 'WebPage', '@id': 'https://www.promptquorum.com/power-local-llm/local-llm-run-serve-compared' },
+      mainEntityOfPage: { '@type': 'WebPage', '@id': 'https://www.promptquorum.com/ko/power-local-llm/local-llm-run-serve-compared' },
     },
     breadcrumbSchema: {
       '@context': 'https://schema.org',
       '@type': 'BreadcrumbList',
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: '홈', item: 'https://www.promptquorum.com' },
-        { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/power-local-llm' },
+        { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/ko/power-local-llm' },
         {
           '@type': 'ListItem',
           position: 3,
           name: '로컬 추론 엔진·런타임·게이트웨이 비교(2026)',
-          item: 'https://www.promptquorum.com/power-local-llm/local-llm-run-serve-compared',
+          item: 'https://www.promptquorum.com/ko/power-local-llm/local-llm-run-serve-compared',
         },
       ],
     },
