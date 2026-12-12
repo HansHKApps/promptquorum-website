@@ -1,0 +1,1177 @@
+
+## 2026-12-12 (vs origin/main)
+- Jais 3 (MBZUAI/Inception42, Abu Dhabi, Apache 2.0), released October 2026, is the first model to try for Arabic on your own hardware: Jais-3-7B fits consumer GPUs and Jais-3-32B fits a 24 GB card. Qwen3-8B is the pick when you also need other languages. TII publishes strong scores for Falcon-H1-Arab
+- **Jais 3 (MBZUAI/Inception42, Abu Dhabi, Apache 2.0), released October 2026, is the first model to try for Arabic on your own hardware: Jais-3-7B fits consumer GPUs and Jais-3-32B fits a 24 GB card. Qwen3-8B is the pick when you also need other languages. Falcon-H1-Arabic: strong published scores, b
+- Jais 3 (MBZUAI/Inception42, Abu Dhabi), released October 2026, is our first pick for an Arabic-native local LLM, in sizes from 0.9B upward under the Apache 2.0 license. On consumer GPUs use Jais-3-7B (Q4_K_M file ~5.6 GB); on a 24 GB card use Jais-3-32B (~21 GB). For multilingual workloads use Qwen3
+- Jais 3 (7B/32B): Arabic-native, released October 2026 by MBZUAI/Inception42, Apache 2.0, the 32B Q4 file is ~21 GB
+- Falcon-H1-Arabic: strong published scores, but no public weights; TII offers it in Falcon Chat
+- Qwen3-8B: multilingual option with strong Arabic, ~5-6 GB VRAM Q4
+- ALLaM 7B (HUMAIN/SDAIA): Apache 2.0 preview on Hugging Face; the 34B model powers HUMAIN Chat
+- Llama 3.1-8B: Arabic is not one of its officially supported languages
+- Run with Ollama (ollama run hf.co/IFM/Jais-3-7B-GGUF) or vLLM for production Arabic inference
+- Jais 3 (MBZUAI/Inception42، أبوظبي)، الصادر في أكتوبر 2026، هو خيارنا الأول كنموذج LLM محلي عربي أصيل، بأحجام تبدأ من 0.9B وبترخيص Apache 2.0. على بطاقات المستهلكين استخدم Jais-3-7B (ملف Q4_K_M بحجم ~5.6 GB)، وعلى بطاقة 24 GB استخدم Jais-3-32B (~21 GB). للمهام متعددة اللغات استخدم Qwen3-8B. ولا تتوف
+- Jais 3 (7B/32B): عربي أصيل، صدر في أكتوبر 2026 من MBZUAI/Inception42، Apache 2.0، وملف Q4 لإصدار 32B بحجم ~21 GB
+- Falcon-H1-Arabic: نتائج منشورة قوية لكن بلا أوزان عامة؛ تقدّمه TII عبر Falcon Chat
+- Qwen3-8B: خيار متعدد اللغات مع دعم عربي قوي، ~5-6 GB VRAM عند Q4
+- ALLaM 7B (HUMAIN/SDAIA): نسخة تجريبية بترخيص Apache 2.0 على Hugging Face؛ ونموذج 34B يُشغِّل HUMAIN Chat
+- Llama 3.1-8B: العربية ليست ضمن لغاته المدعومة رسميًا
+- التشغيل عبر Ollama (ollama run hf.co/IFM/Jais-3-7B-GGUF) أو vLLM للاستدلال العربي في الإنتاج
+- Jais 3 (MBZUAI/Inception42, Abu Dhabi), veröffentlicht im Oktober 2026, ist unsere erste Wahl für ein arabisch-natives lokales LLM, in Größen ab 0,9B unter Apache-2.0-Lizenz. Auf Consumer-GPUs nehmen Sie Jais-3-7B (Q4_K_M-Datei ~5,6 GB), auf einer 24-GB-Karte Jais-3-32B (~21 GB). Für multilinguale A
+- Jais 3 (7B/32B): arabisch-nativ, veröffentlicht im Oktober 2026 von MBZUAI/Inception42, Apache 2.0, die 32B-Q4-Datei ist ~21 GB groß
+- Falcon-H1-Arabic: starke veröffentlichte Werte, aber keine öffentlichen Gewichte; TII bietet es im Falcon Chat an
+- Qwen3-8B: multilingualer Ansatz mit starkem Arabisch, ~5-6 GB VRAM Q4
+- ALLaM 7B (HUMAIN/SDAIA): Preview unter Apache 2.0 auf Hugging Face; das 34B-Modell betreibt HUMAIN Chat
+- Llama 3.1-8B: Arabisch gehört nicht zu den offiziell unterstützten Sprachen
+- Betrieb mit Ollama (ollama run hf.co/IFM/Jais-3-7B-GGUF) oder vLLM für Arabisch-Inferenz in der Produktion
+- Jais 3 (MBZUAI/Inception42, Abu Dabi), lanzado en octubre de 2026, es nuestra primera elección como LLM local árabe nativo, en tamaños desde 0.9B con licencia Apache 2.0. En GPUs de consumo usa Jais-3-7B (archivo Q4_K_M de ~5.6 GB); en una tarjeta de 24 GB usa Jais-3-32B (~21 GB). Para tareas multil
+- Jais 3 (7B/32B): árabe nativo, lanzado en octubre de 2026 por MBZUAI/Inception42, Apache 2.0, el archivo Q4 del 32B ocupa ~21 GB
+- Falcon-H1-Arabic: puntuaciones publicadas altas, pero sin pesos públicos; TII lo ofrece en Falcon Chat
+- Qwen3-8B: opción multilingüe con fuerte soporte árabe, ~5-6 GB VRAM Q4
+- ALLaM 7B (HUMAIN/SDAIA): preview con Apache 2.0 en Hugging Face; el modelo 34B impulsa HUMAIN Chat
+- Llama 3.1-8B: el árabe no está entre sus idiomas oficialmente admitidos
+- Ejecuta con Ollama (ollama run hf.co/IFM/Jais-3-7B-GGUF) o vLLM para inferencia en árabe en producción
+- Jais 3 (MBZUAI/Inception42, Abou Dabi), sorti en octobre 2026, est notre premier choix de LLM local arabophone natif, à partir de 0,9B sous licence Apache 2.0. Sur GPU grand public, prenez Jais-3-7B (fichier Q4_K_M d\'environ 5,6 Go) ; sur une carte de 24 Go, Jais-3-32B (~21 Go). Pour le multilingue
+- Jais 3 (7B/32B) : arabophone natif, sorti en octobre 2026 par MBZUAI/Inception42, Apache 2.0, le fichier Q4 du 32B pèse ~21 Go
+- Falcon-H1-Arabic : bons scores publiés, mais pas de poids publics ; TII le propose dans Falcon Chat
+- Qwen3-8B : option multilingue avec fort support arabe, ~5-6 Go VRAM Q4
+- ALLaM 7B (HUMAIN/SDAIA) : préversion Apache 2.0 sur Hugging Face ; le modèle 34B fait tourner HUMAIN Chat
+- Llama 3.1-8B : l\'arabe ne fait pas partie des langues officiellement prises en charge
+- Exécutez avec Ollama (ollama run hf.co/IFM/Jais-3-7B-GGUF) ou vLLM pour l\'inférence arabe en production
+- 2026年10月公開のJais 3（MBZUAI/Inception42、アブダビ）が、アラビア語ネイティブのローカルLLMとして当サイトの第一候補です。0.9BからApache 2.0ライセンスで提供されます。コンシューマーGPUではJais-3-7B（Q4_K_Mファイル約5.6 GB）、24 GBカードではJais-3-32B（約21 GB）を使います。多言語用途はQwen3-8Bです。Falcon-H1-Arabicの重みは公開されていません。
+- Jais 3（7B/32B）: アラビア語ネイティブ、2026年10月にMBZUAI/Inception42が公開、Apache 2.0、32BのQ4ファイルは約21 GB
+- Falcon-H1-Arabic: 公開スコアは高いが重みは非公開。TIIがFalcon Chatで提供
+- Qwen3-8B: アラビア語サポートが強い多言語オプション、Q4 ~5-6 GB VRAM
+- ALLaM 7B（HUMAIN/SDAIA）: Hugging FaceでApache 2.0のプレビュー版。34BはHUMAIN Chatを支える
+- Llama 3.1-8B: アラビア語は公式サポート言語に含まれない
+- 本番のアラビア語推論はOllama（ollama run hf.co/IFM/Jais-3-7B-GGUF）またはvLLMで実行
+- Jais 3 (MBZUAI/Inception42, Abu Dhabi), lançado em outubro de 2026, é nossa primeira escolha de LLM local árabe nativo, em tamanhos a partir de 0,9B com licença Apache 2.0. Em GPUs de consumo use o Jais-3-7B (arquivo Q4_K_M de ~5,6 GB); em uma placa de 24 GB, o Jais-3-32B (~21 GB). Para tarefas mult
+- Jais 3 (7B/32B): árabe nativo, lançado em outubro de 2026 pela MBZUAI/Inception42, Apache 2.0, o arquivo Q4 do 32B tem ~21 GB
+- Falcon-H1-Arabic: notas publicadas altas, mas sem pesos públicos; o TII o oferece no Falcon Chat
+- Qwen3-8B: opção multilíngue com forte suporte ao árabe, ~5-6 GB VRAM Q4
+- ALLaM 7B (HUMAIN/SDAIA): preview Apache 2.0 no Hugging Face; o modelo 34B alimenta o HUMAIN Chat
+- Llama 3.1-8B: o árabe não está entre os idiomas oficialmente suportados
+- Rode com Ollama (ollama run hf.co/IFM/Jais-3-7B-GGUF) ou vLLM para inferência em árabe em produção
+- 2026年10月发布的Jais 3（MBZUAI/Inception42，阿布扎比）是我们首推的阿拉伯语原生本地LLM，尺寸从0.9B起，采用Apache 2.0许可证。消费级GPU用Jais-3-7B（Q4_K_M文件约5.6 GB），24 GB显卡用Jais-3-32B（约21 GB）。多语言任务用Qwen3-8B。Falcon-H1-Arabic没有公开权重。
+- Jais 3（7B/32B）：阿拉伯语原生，2026年10月由MBZUAI/Inception42发布，Apache 2.0，32B的Q4文件约21 GB
+- Falcon-H1-Arabic：公布的分数高，但没有公开权重；TII在Falcon Chat中提供
+- Qwen3-8B：具有强阿拉伯语支持的多语言选项，Q4约5-6 GB VRAM
+- ALLaM 7B（HUMAIN/SDAIA）：Hugging Face上有Apache 2.0预览版；34B模型支撑HUMAIN Chat
+- Llama 3.1-8B：阿拉伯语不在其官方支持语言之列
+- 生产环境的阿拉伯语推理可用Ollama（ollama run hf.co/IFM/Jais-3-7B-GGUF）或vLLM
+- 2026년 10월 출시된 Jais 3(MBZUAI/Inception42, 아부다비)는 아랍어 네이티브 로컬 LLM 중 첫 번째 추천 모델이며, 0.9B부터 Apache 2.0 라이선스로 제공됩니다. 소비자용 GPU에서는 Jais-3-7B(Q4_K_M 파일 약 5.6 GB), 24 GB 카드에서는 Jais-3-32B(약 21 GB)를 사용합니다. 다국어 작업에는 Qwen3-8B를 사용합니다. Falcon-H1-Arabic은 공개 가중치가 없습니다.
+- Jais 3(7B/32B): 아랍어 네이티브, 2026년 10월 MBZUAI/Inception42 출시, Apache 2.0, 32B Q4 파일 약 21 GB
+- Falcon-H1-Arabic: 공개 점수는 높지만 공개 가중치 없음, TII가 Falcon Chat에서 제공
+- Qwen3-8B: 강력한 아랍어 지원을 갖춘 다국어 옵션, Q4 ~5-6 GB VRAM
+- ALLaM 7B(HUMAIN/SDAIA): Hugging Face의 Apache 2.0 프리뷰, 34B 모델은 HUMAIN Chat 구동
+- Llama 3.1-8B: 아랍어는 공식 지원 언어가 아님
+- 프로덕션 아랍어 추론은 Ollama(ollama run hf.co/IFM/Jais-3-7B-GGUF) 또는 vLLM으로 실행
+- **Jais 3 (MBZUAI/Inception42, Abu Dhabi):** Arabic-native first pick, released October 2026. Six language models from 0.9B to a 375B MoE flagship, Apache 2.0. The 32B Q4_K_M file is ~21 GB (24 GB GPU, tight); the 7B Q4_K_M file is ~5.6 GB.
+- **Falcon-H1-Arabic (TII, Abu Dhabi):** Announced January 2026 in 3B, 7B and 34B sizes with high developer-reported scores. We found no downloadable weights on Hugging Face, so it is not an on-premise option. TII\'s multilingual Falcon-H1-7B is downloadable.
+- **Qwen3-8B (Alibaba Cloud):** Multilingual option with strong Arabic support. 0.786 mean on HELM Arabic (235B variant); 8B fits Q4 in ~5-6 GB VRAM. 119-language support.
+- **ALLaM (HUMAIN/SDAIA, Saudi Arabia):** ALLaM-7B-Instruct-preview is on Hugging Face under Apache 2.0, with a 4,096-token context. ALLaM 34B powers HUMAIN Chat and we found no public weights for it.
+- **MSA vs. dialect:** Modern Standard Arabic (MSA) is the best-covered variety, but quality differs by model. Dialect coverage varies — test your specific use case with real examples from your target variety.
+- **Deployment:** The developers publish Jais 3 GGUF files for llama.cpp and Ollama (ollama run hf.co/IFM/Jais-3-7B-GGUF). ALLaM needs a GGUF conversion.
+- **Data residency:** Running Arabic NLP locally means prompts are processed on your own machines, which helps with UAE PDPL, Saudi NDMO and Gulf data-sovereignty requirements. Local hosting alone does not make a system compliant.
+- Jais 3 (Apache 2.0, Abu Dhabi, released October 2026) is our first pick among Arabic-native local LLMs, with Qwen3-8B as the multilingual alternative for consumer hardware.
+- Arabic AI you can run on your own server: Jais 3 for Arabic quality (the 32B needs a 24 GB GPU, the 7B runs on a regular gaming GPU), or Qwen3-8B if you also need other languages.
+- **Data sovereignty is the second driver.** Gulf regulators (UAE PDPL, Saudi Arabia NDMO) restrict cross-border personal data transfers. Sending Arabic customer or patient data to US-hosted cloud APIs creates transfer risk. Running Arabic NLP locally means inference does not require sending that data
+- **"Translated-English" quality gap.** Many general-purpose LLMs claim Arabic support but were fine-tuned primarily on translated English data. Tokenization for Arabic can be inefficient (a tokenizer can split Arabic words into many small pieces). Truly bilingual models like Jais and Falcon-H1-Arabic
+- Decision tree for choosing an Arabic local LLM: Jais-3-32B for Arabic quality on a 24 GB GPU (~21 GB), Jais-3-7B for consumer GPUs (~5.6 GB), Qwen3-8B for multilingual use (~5-6 GB), or Gemma 3 4B as the smallest multilingual option (~3 GB).
+- **1. Jais 3 (7B / 32B) — Arabic-Native First Pick (Apache 2.0).** Developer: Institute of Foundation Models (IFM) at MBZUAI + Inception42, with Cerebras Systems. Released October 2026, succeeding Jais 30B and [Jais 2](https://huggingface.co/inception42/Jais-2-8B-Chat) (8B and 70B chat, Apache 2.0, D
+- **2. Qwen3-8B — Multilingual Option (Alibaba Cloud).** Languages: 119 languages and dialects. Benchmark: the much larger Qwen3-235B-A22B was the best open-weights model on HELM Arabic with a 0.786 mean; that score does not apply to the 8B, which is the size for local hardware. License: Apache 2.0. V
+- **3. Fanar-2-27B-Instruct — Qatar\'s Sovereign Arabic Model (Apache 2.0).** Developer: Qatar Computing Research Institute (QCRI), Hamad Bin Khalifa University. Released around March 2026. Base: continually pre-trained from Gemma-3-27B-pt; the technical report cites a curated 120B-token corpus. Conte
+- **4. ALLaM 7B / 34B — Saudi National Model (HUMAIN/SDAIA).** [ALLaM-7B-Instruct-preview](https://huggingface.co/humain-ai/ALLaM-7B-Instruct-preview) is published on Hugging Face under Apache 2.0, with a 4,096-token context. The 34B model powers HUMAIN Chat, launched in August 2025; we found no publi
+- **5. Falcon-H1-Arabic — Strong Published Scores, No Public Weights (TII Abu Dhabi).** Announced January 2026 in [3B, 7B and 34B sizes](https://huggingface.co/blog/tiiuae/falcon-h1-arabic). TII reports 71.7% for the 7B and about 75% for the 34B on the Open Arabic LLM Leaderboard (OALL). We found no d
+- **6. Gemma 3 (4B/12B) — Multilingual Including Arabic (Google).** Languages: 140+. License: Gemma Terms of Use. VRAM: 4B at Q4 ~3 GB; 12B at Q4 ~8 GB. Best for: translation, summarization and Arabic-script document processing on small hardware.
+- **7. Llama 3.1-8B-Instruct — Not Recommended for Arabic as Shipped (Meta).** [Meta\'s model card](https://github.com/meta-llama/llama-models/blob/main/models/llama3_1/MODEL_CARD.md) lists eight supported languages and Arabic is not one of them. License: Llama 3.1 Community License. VRAM: Q4_K_M ~5-6
+- VRAM requirements for Arabic local LLMs at Q4_K_M quantization: Gemma 3 4B needs ~3 GB, Falcon-H1-7B ~4.6 GB, Jais-3-7B ~5.6 GB, ALLaM 7B and Qwen3-8B ~5-6 GB, and Jais-3-32B ~21 GB.
+- RTX 4090 24 GB (Q4 tight), A100/H100 80 GB (FP16)
+- Install Ollama: curl -fsSL https://ollama.com/install.sh | sh (Linux) or download from ollama.com (Windows/Mac).
+- Pull and run Jais-3-7B: ollama run hf.co/IFM/Jais-3-7B-GGUF — the Q4_K_M file is ~5.6 GB. Test Arabic with a prompt like "اكتب قصيدة عن أبوظبي" (Write a poem about Abu Dhabi).
+- Pull Qwen3-8B for multilingual: ollama pull qwen3:8b — ~5 GB download. Test it on both MSA and your target dialect.
+- For Jais-3-32B on a 24 GB GPU: ollama run hf.co/IFM/Jais-3-32B-GGUF (Q4_K_M file ~21 GB, so keep the context window small).
+- Production inference: use vLLM for high-throughput Arabic API serving. IFM publishes a vLLM recipe for Jais 3 (vllm 0.30.0 or later), and vLLM supports Qwen3. Expose an OpenAI-compatible endpoint at localhost:8000.
+- **ArabicMMLU:** Academic and professional knowledge tasks in MSA. A useful proxy for enterprise knowledge base and document Q&A quality.
+- Yes, for 7B-class models at Q4 quantization. Jais-3-7B and Qwen3-8B need about 5-6 GB VRAM, so a laptop with an RTX 4060 (8 GB) can run them. Jais-3-32B needs a 24 GB desktop GPU or larger.
+- Both come from Abu Dhabi. Jais 3 (MBZUAI/Inception42) has downloadable weights under Apache 2.0, from 0.9B to a 375B MoE flagship, so you can run it on your own hardware. Falcon-H1-Arabic (TII) is a hybrid Mamba-Transformer family in 3B, 7B and 34B with high published scores, but we found no public 
+- Qwen3 has strong general Arabic support (119 languages; the 235B model led the open-weights field on HELM Arabic). That score does not transfer to the 8B. Test Qwen3-8B against Jais-3-7B on your own data: Jais is the Arabic-focused choice, Qwen3 the broader multilingual one.
+- ALLaM is a Saudi Arabic-centric model family from SDAIA, now under HUMAIN. ALLaM-7B-Instruct-preview on Hugging Face is listed under the Apache 2.0 license, which permits commercial use; check the model card before shipping. The 34B model behind HUMAIN Chat has no public weights that we found, so as
+- Jais 3 (MBZUAI/Inception42, Abu Dhabi) is the UAE-developed option with downloadable weights and can be deployed on-premise. Falcon-H1-Arabic is also UAE-developed, but we found no public weights. Procurement rules and security reviews decide what a government body may use. See our [UAE PDPL data so
+- Default system prompt: "أجب باللغة العربية الفصحى" (Answer in Modern Standard Arabic). For Gulf Arabic (Emirati, Saudi, Kuwaiti), add example dialect phrases in your system prompt or fine-tune on domain data. MSA is the best-covered variety; quality differs by model, especially for dialects. Test sp
+- Can I fine-tune Jais on my own Arabic data?
+- Yes. Jais 3 is Apache 2.0, which permits fine-tuning. Use LoRA or QLoRA with tools such as Unsloth or the PEFT library, after checking that your tool supports the architecture. Falcon-H1-Arabic has no public weights to fine-tune. Keeping fine-tuning data on-premise reduces cross-border transfer risk
+- The Jais-3-7B Q4_K_M file is ~5.6 GB, so an 8 GB GPU is enough for moderate context. The Jais-3-32B Q4_K_M file is ~21 GB, which fits a 24 GB GPU such as an RTX 4090 with little headroom. The 32B BF16 file is ~70 GB and needs an 80 GB GPU or several GPUs. See our [VRAM calculator guide](/local-llms/
+- Which open Arabic LLMs can I use commercially?
+- Jais 3, Jais 2, Fanar-2-27B-Instruct, Qwen3-8B and ALLaM-7B-Instruct-preview are published under Apache 2.0 on Hugging Face, which permits commercial use. Falcon-H1-7B uses the Falcon LLM License, Gemma 3 the Gemma Terms of Use and Llama 3.1 its community license, so read those terms first. This is 
+- Are cloud models better at Arabic than local models?
+- On some benchmarks, yes. On HELM Arabic the closed model Arabic.AI LLM-X had the highest mean score, ahead of the best open-weights model, Qwen3-235B (0.786). [Artificial Analysis](https://artificialanalysis.ai/models/multilingual/arabic) also showed proprietary models at the top of its Arabic index
+- [UAE PDPL & Data Sovereignty: Running AI On-Premise for Compliance](/local-llms/uae-pdpl-data-sovereignty-local-ai-2026) — UAE data protection law and local AI compliance
+- [Multilingual Local LLMs: Best Models for Non-English Languages](/local-llms/multilingual-local-llms) — Broader multilingual model comparison
+- [Local LLM Security & Privacy Checklist](/local-llms/local-llm-security-privacy-checklist) — On-premise deployment security
+- [Ollama vs. LM Studio: Which Is Best?](/local-llms/ollama-vs-lm-studio) — Tool choice for Arabic model deployment
+- [VRAM Calculator for Local LLMs](/local-llms/vram-calculator-local-llm) — Calculate hardware requirements
+- [ALLaM, AceGPT & the Best Saudi Arabic Local LLMs (2026)](/local-llms/best-saudi-arabic-local-llms-allam-2026) -- Saudi Arabic LLMs and ALLaM 2026
+- [Technology Innovation Institute (TII) — Falcon-H1-Arabic announcement, January 5, 2026](https://huggingface.co/blog/tiiuae/falcon-h1-arabic)
+- [Falcon-H1-7B-Instruct GGUF model files](https://huggingface.co/tiiuae/Falcon-H1-7B-Instruct-GGUF)
+- Jais 3 on Hugging Face — [Jais-3-7B](https://huggingface.co/inception42/Jais-3-7B), [Jais-3-7B GGUF](https://huggingface.co/IFM/Jais-3-7B-GGUF), [Jais-3-32B GGUF](https://huggingface.co/IFM/Jais-3-32B-GGUF)
+- [HUMAIN — HUMAIN Chat launch, powered by ALLaM 34B](https://humain.ai/en/news/humain-chat-launch)
+- [ALLaM-7B-Instruct-preview model card](https://huggingface.co/humain-ai/ALLaM-7B-Instruct-preview)
+- [Meta — Llama 3.1 model card](https://github.com/meta-llama/llama-models/blob/main/models/llama3_1/MODEL_CARD.md)
+- Jais 3, Qwen3, Fanar-2 and ALLaM compared for Arabic local AI. VRAM table, setup guide and quality evaluation benchmarks for on-premise deployment.
+- Yes, for 7B-class models at Q4 quantization. Jais-3-7B and Qwen3-8B need about 5-6 GB VRAM, so a laptop with an RTX 4060 (8 GB) can run them. Jais-3-32B needs a 24 GB desktop GPU or larger.
+- Both come from Abu Dhabi. Jais 3 (MBZUAI/Inception42) has downloadable weights under Apache 2.0, from 0.9B to a 375B MoE flagship, so you can run it on your own hardware. Falcon-H1-Arabic (TII) is a hybrid Mamba-Transformer family in 3B, 7B and 34B with high published scores, but we found no public 
+- Qwen3 has strong general Arabic support (119 languages; the 235B model led the open-weights field on HELM Arabic). That score does not transfer to the 8B. Test Qwen3-8B against Jais-3-7B on your own data: Jais is the Arabic-focused choice, Qwen3 the broader multilingual one.
+- ALLaM is a Saudi Arabic-centric model family from SDAIA, now under HUMAIN. ALLaM-7B-Instruct-preview on Hugging Face is listed under the Apache 2.0 license, which permits commercial use; check the model card before shipping. The 34B model behind HUMAIN Chat has no public weights that we found, so as
+- Arabic script requires proper tokenization to avoid character-level errors. Models trained natively on Arabic (Jais, Falcon-H1-Arabic) use tokenizers optimized for Arabic morphology. General multilingual models may tokenize Arabic inefficiently (splitting root-and-pattern morphology), leading to qua
+- The models generate Arabic text in the correct right-to-left direction — Arabic is bidirectional in Unicode and models produce proper RTL Arabic. Your application interface must handle RTL rendering (HTML dir="rtl", CSS direction:rtl). llama.cpp, Ollama, and vLLM return Unicode Arabic text correctly
+- Jais 3 (MBZUAI/Inception42, Abu Dhabi) is the UAE-developed option with downloadable weights and can be deployed on-premise. Falcon-H1-Arabic is also UAE-developed, but we found no public weights. Procurement rules and security reviews decide what a government body may use. See our UAE PDPL data sov
+- Default system prompt: "أجب باللغة العربية الفصحى" (Answer in Modern Standard Arabic). For Gulf Arabic (Emirati, Saudi, Kuwaiti), add example dialect phrases in your system prompt or fine-tune on domain data. MSA is the best-covered variety; quality differs by model, especially for dialects. Test sp
+- Can I fine-tune Jais on my own Arabic data?
+- Yes. Jais 3 is Apache 2.0, which permits fine-tuning. Use LoRA or QLoRA with tools such as Unsloth or the PEFT library, after checking that your tool supports the architecture. Falcon-H1-Arabic has no public weights to fine-tune. Keeping fine-tuning data on-premise reduces cross-border transfer risk
+- The Jais-3-7B Q4_K_M file is ~5.6 GB, so an 8 GB GPU is enough for moderate context. The Jais-3-32B Q4_K_M file is ~21 GB, which fits a 24 GB GPU such as an RTX 4090 with little headroom. The 32B BF16 file is ~70 GB and needs an 80 GB GPU or several GPUs. See our VRAM calculator guide.
+- Which open Arabic LLMs can I use commercially?
+- Jais 3, Jais 2, Fanar-2-27B-Instruct, Qwen3-8B and ALLaM-7B-Instruct-preview are published under Apache 2.0 on Hugging Face, which permits commercial use. Falcon-H1-7B uses the Falcon LLM License, Gemma 3 the Gemma Terms of Use and Llama 3.1 its community license, so read those terms first. This is 
+- Are cloud models better at Arabic than local models?
+- On some benchmarks, yes. On HELM Arabic the closed model Arabic.AI LLM-X had the highest mean score, ahead of the best open-weights model, Qwen3-235B (0.786). Artificial Analysis also showed proprietary models at the top of its Arabic index when we checked. Choose an open-weights model when prompts 
+- Arabic-native first pick (October 2026). 0.9B-375B lineup, Apache 2.0, MBZUAI/Inception42.
+- Multilingual option with Arabic. 119 languages. Apache 2.0.
+- Qatar sovereign Arabic model (QCRI/HBKU). Apache 2.0. OALL-v2 69.40.
+- Saudi Arabic model (HUMAIN/SDAIA). 7B preview under Apache 2.0.
+- Published Arabic scores, no public weights (TII).
+- Google multilingual model, 140+ languages including Arabic. 4B/12B.
+- Arabic is not an officially supported language. Base for fine-tuning only.
+- Jais 3 (MBZUAI/Inception42، أبوظبي، Apache 2.0)، الصادر في أكتوبر 2026، هو أول نموذج ننصح بتجربته للعربية على أجهزتك: يعمل Jais-3-7B على بطاقات GPU الاستهلاكية ويتسع Jais-3-32B في بطاقة سعتها 24 GB. أما Qwen3-8B فهو الخيار عندما تحتاج لغات أخرى أيضًا. تنشر TII نتائج قوية لنموذج Falcon-H1-Arabic، لكن
+- **Jais 3 (MBZUAI/Inception42، أبوظبي، Apache 2.0)، الصادر في أكتوبر 2026، هو أول نموذج ننصح بتجربته للعربية على أجهزتك: يعمل Jais-3-7B على بطاقات GPU الاستهلاكية ويتسع Jais-3-32B في بطاقة سعتها 24 GB. أما Qwen3-8B فهو الخيار عندما تحتاج لغات أخرى أيضًا. Falcon-H1-Arabic: نتائج منشورة قوية لكن بلا أو
+- Jais 3 (MBZUAI/Inception42, Abu Dhabi), released October 2026, is our first pick for an Arabic-native local LLM, in sizes from 0.9B upward under the Apache 2.0 license. On consumer GPUs use Jais-3-7B (Q4_K_M file ~5.6 GB); on a 24 GB card use Jais-3-32B (~21 GB). For multilingual workloads use Qwen3
+- Jais 3 (7B/32B): Arabic-native, released October 2026 by MBZUAI/Inception42, Apache 2.0, the 32B Q4 file is ~21 GB
+- Falcon-H1-Arabic: strong published scores, but no public weights; TII offers it in Falcon Chat
+- Qwen3-8B: multilingual option with strong Arabic, ~5-6 GB VRAM Q4
+- ALLaM 7B (HUMAIN/SDAIA): Apache 2.0 preview on Hugging Face; the 34B model powers HUMAIN Chat
+- Llama 3.1-8B: Arabic is not one of its officially supported languages
+- Run with Ollama (ollama run hf.co/IFM/Jais-3-7B-GGUF) or vLLM for production Arabic inference
+- Jais 3 (MBZUAI/Inception42، أبوظبي)، الصادر في أكتوبر 2026، هو خيارنا الأول كنموذج LLM محلي عربي أصيل، بأحجام تبدأ من 0.9B وبترخيص Apache 2.0. على بطاقات المستهلكين استخدم Jais-3-7B (ملف Q4_K_M بحجم ~5.6 GB)، وعلى بطاقة 24 GB استخدم Jais-3-32B (~21 GB). للمهام متعددة اللغات استخدم Qwen3-8B. ولا تتوف
+- Jais 3 (7B/32B): عربي أصيل، صدر في أكتوبر 2026 من MBZUAI/Inception42، Apache 2.0، وملف Q4 لإصدار 32B بحجم ~21 GB
+- Falcon-H1-Arabic: نتائج منشورة قوية لكن بلا أوزان عامة؛ تقدّمه TII عبر Falcon Chat
+- Qwen3-8B: خيار متعدد اللغات مع دعم عربي قوي، ~5-6 GB VRAM عند Q4
+- ALLaM 7B (HUMAIN/SDAIA): نسخة تجريبية بترخيص Apache 2.0 على Hugging Face؛ ونموذج 34B يُشغِّل HUMAIN Chat
+- Llama 3.1-8B: العربية ليست ضمن لغاته المدعومة رسميًا
+- التشغيل عبر Ollama (ollama run hf.co/IFM/Jais-3-7B-GGUF) أو vLLM للاستدلال العربي في الإنتاج
+- Jais 3 (MBZUAI/Inception42, Abu Dhabi), veröffentlicht im Oktober 2026, ist unsere erste Wahl für ein arabisch-natives lokales LLM, in Größen ab 0,9B unter Apache-2.0-Lizenz. Auf Consumer-GPUs nehmen Sie Jais-3-7B (Q4_K_M-Datei ~5,6 GB), auf einer 24-GB-Karte Jais-3-32B (~21 GB). Für multilinguale A
+- Jais 3 (7B/32B): arabisch-nativ, veröffentlicht im Oktober 2026 von MBZUAI/Inception42, Apache 2.0, die 32B-Q4-Datei ist ~21 GB groß
+- Falcon-H1-Arabic: starke veröffentlichte Werte, aber keine öffentlichen Gewichte; TII bietet es im Falcon Chat an
+- Qwen3-8B: multilingualer Ansatz mit starkem Arabisch, ~5-6 GB VRAM Q4
+- ALLaM 7B (HUMAIN/SDAIA): Preview unter Apache 2.0 auf Hugging Face; das 34B-Modell betreibt HUMAIN Chat
+- Llama 3.1-8B: Arabisch gehört nicht zu den offiziell unterstützten Sprachen
+- Betrieb mit Ollama (ollama run hf.co/IFM/Jais-3-7B-GGUF) oder vLLM für Arabisch-Inferenz in der Produktion
+- Jais 3 (MBZUAI/Inception42, Abu Dabi), lanzado en octubre de 2026, es nuestra primera elección como LLM local árabe nativo, en tamaños desde 0.9B con licencia Apache 2.0. En GPUs de consumo usa Jais-3-7B (archivo Q4_K_M de ~5.6 GB); en una tarjeta de 24 GB usa Jais-3-32B (~21 GB). Para tareas multil
+- Jais 3 (7B/32B): árabe nativo, lanzado en octubre de 2026 por MBZUAI/Inception42, Apache 2.0, el archivo Q4 del 32B ocupa ~21 GB
+- Falcon-H1-Arabic: puntuaciones publicadas altas, pero sin pesos públicos; TII lo ofrece en Falcon Chat
+- Qwen3-8B: opción multilingüe con fuerte soporte árabe, ~5-6 GB VRAM Q4
+- ALLaM 7B (HUMAIN/SDAIA): preview con Apache 2.0 en Hugging Face; el modelo 34B impulsa HUMAIN Chat
+- Llama 3.1-8B: el árabe no está entre sus idiomas oficialmente admitidos
+- Ejecuta con Ollama (ollama run hf.co/IFM/Jais-3-7B-GGUF) o vLLM para inferencia en árabe en producción
+- Jais 3 (MBZUAI/Inception42, Abou Dabi), sorti en octobre 2026, est notre premier choix de LLM local arabophone natif, à partir de 0,9B sous licence Apache 2.0. Sur GPU grand public, prenez Jais-3-7B (fichier Q4_K_M d\'environ 5,6 Go) ; sur une carte de 24 Go, Jais-3-32B (~21 Go). Pour le multilingue
+- Jais 3 (7B/32B) : arabophone natif, sorti en octobre 2026 par MBZUAI/Inception42, Apache 2.0, le fichier Q4 du 32B pèse ~21 Go
+- Falcon-H1-Arabic : bons scores publiés, mais pas de poids publics ; TII le propose dans Falcon Chat
+- Qwen3-8B : option multilingue avec fort support arabe, ~5-6 Go VRAM Q4
+- ALLaM 7B (HUMAIN/SDAIA) : préversion Apache 2.0 sur Hugging Face ; le modèle 34B fait tourner HUMAIN Chat
+- Llama 3.1-8B : l\'arabe ne fait pas partie des langues officiellement prises en charge
+- Exécutez avec Ollama (ollama run hf.co/IFM/Jais-3-7B-GGUF) ou vLLM pour l\'inférence arabe en production
+- 2026年10月公開のJais 3（MBZUAI/Inception42、アブダビ）が、アラビア語ネイティブのローカルLLMとして当サイトの第一候補です。0.9BからApache 2.0ライセンスで提供されます。コンシューマーGPUではJais-3-7B（Q4_K_Mファイル約5.6 GB）、24 GBカードではJais-3-32B（約21 GB）を使います。多言語用途はQwen3-8Bです。Falcon-H1-Arabicの重みは公開されていません。
+- Jais 3（7B/32B）: アラビア語ネイティブ、2026年10月にMBZUAI/Inception42が公開、Apache 2.0、32BのQ4ファイルは約21 GB
+- Falcon-H1-Arabic: 公開スコアは高いが重みは非公開。TIIがFalcon Chatで提供
+- Qwen3-8B: アラビア語サポートが強い多言語オプション、Q4 ~5-6 GB VRAM
+- ALLaM 7B（HUMAIN/SDAIA）: Hugging FaceでApache 2.0のプレビュー版。34BはHUMAIN Chatを支える
+- Llama 3.1-8B: アラビア語は公式サポート言語に含まれない
+- 本番のアラビア語推論はOllama（ollama run hf.co/IFM/Jais-3-7B-GGUF）またはvLLMで実行
+- Jais 3 (MBZUAI/Inception42, Abu Dhabi), lançado em outubro de 2026, é nossa primeira escolha de LLM local árabe nativo, em tamanhos a partir de 0,9B com licença Apache 2.0. Em GPUs de consumo use o Jais-3-7B (arquivo Q4_K_M de ~5,6 GB); em uma placa de 24 GB, o Jais-3-32B (~21 GB). Para tarefas mult
+- Jais 3 (7B/32B): árabe nativo, lançado em outubro de 2026 pela MBZUAI/Inception42, Apache 2.0, o arquivo Q4 do 32B tem ~21 GB
+- Falcon-H1-Arabic: notas publicadas altas, mas sem pesos públicos; o TII o oferece no Falcon Chat
+- Qwen3-8B: opção multilíngue com forte suporte ao árabe, ~5-6 GB VRAM Q4
+- ALLaM 7B (HUMAIN/SDAIA): preview Apache 2.0 no Hugging Face; o modelo 34B alimenta o HUMAIN Chat
+- Llama 3.1-8B: o árabe não está entre os idiomas oficialmente suportados
+- Rode com Ollama (ollama run hf.co/IFM/Jais-3-7B-GGUF) ou vLLM para inferência em árabe em produção
+- 2026年10月发布的Jais 3（MBZUAI/Inception42，阿布扎比）是我们首推的阿拉伯语原生本地LLM，尺寸从0.9B起，采用Apache 2.0许可证。消费级GPU用Jais-3-7B（Q4_K_M文件约5.6 GB），24 GB显卡用Jais-3-32B（约21 GB）。多语言任务用Qwen3-8B。Falcon-H1-Arabic没有公开权重。
+- Jais 3（7B/32B）：阿拉伯语原生，2026年10月由MBZUAI/Inception42发布，Apache 2.0，32B的Q4文件约21 GB
+- Falcon-H1-Arabic：公布的分数高，但没有公开权重；TII在Falcon Chat中提供
+- Qwen3-8B：具有强阿拉伯语支持的多语言选项，Q4约5-6 GB VRAM
+- ALLaM 7B（HUMAIN/SDAIA）：Hugging Face上有Apache 2.0预览版；34B模型支撑HUMAIN Chat
+- Llama 3.1-8B：阿拉伯语不在其官方支持语言之列
+- 生产环境的阿拉伯语推理可用Ollama（ollama run hf.co/IFM/Jais-3-7B-GGUF）或vLLM
+- 2026년 10월 출시된 Jais 3(MBZUAI/Inception42, 아부다비)는 아랍어 네이티브 로컬 LLM 중 첫 번째 추천 모델이며, 0.9B부터 Apache 2.0 라이선스로 제공됩니다. 소비자용 GPU에서는 Jais-3-7B(Q4_K_M 파일 약 5.6 GB), 24 GB 카드에서는 Jais-3-32B(약 21 GB)를 사용합니다. 다국어 작업에는 Qwen3-8B를 사용합니다. Falcon-H1-Arabic은 공개 가중치가 없습니다.
+- Jais 3(7B/32B): 아랍어 네이티브, 2026년 10월 MBZUAI/Inception42 출시, Apache 2.0, 32B Q4 파일 약 21 GB
+- Falcon-H1-Arabic: 공개 점수는 높지만 공개 가중치 없음, TII가 Falcon Chat에서 제공
+- Qwen3-8B: 강력한 아랍어 지원을 갖춘 다국어 옵션, Q4 ~5-6 GB VRAM
+- ALLaM 7B(HUMAIN/SDAIA): Hugging Face의 Apache 2.0 프리뷰, 34B 모델은 HUMAIN Chat 구동
+- Llama 3.1-8B: 아랍어는 공식 지원 언어가 아님
+- 프로덕션 아랍어 추론은 Ollama(ollama run hf.co/IFM/Jais-3-7B-GGUF) 또는 vLLM으로 실행
+- **Jais 3 (MBZUAI/Inception42، أبوظبي):** الخيار الأول العربي الأصيل، صدر في أكتوبر 2026. ستة نماذج لغوية من 0.9B حتى نموذج رائد من نوع MoE بحجم 375B، بترخيص Apache 2.0. ملف Q4_K_M لإصدار 32B بحجم ~21 GB (بطاقة 24 GB بهامش ضيق)، ولإصدار 7B نحو ~5.6 GB.
+- **Falcon-H1-Arabic (TII، أبوظبي):** أُعلن عنه في يناير 2026 بأحجام 3B و7B و34B مع نتائج مرتفعة أعلنها المطوّر. لم نعثر على أوزان قابلة للتنزيل على Hugging Face، لذا فهو ليس خيارًا للتشغيل داخل المؤسسة. أما Falcon-H1-7B متعدد اللغات من TII فيمكن تنزيله.
+- **Qwen3-8B (Alibaba Cloud):** خيار متعدد اللغات مع دعم عربي قوي. حقق متوسط 0.786 على HELM Arabic (إصدار 235B)؛ ويناسب الإصدار 8B تكميم Q4 ضمن ~5-6 GB VRAM. دعم 119 لغة.
+- **ALLaM (HUMAIN/SDAIA، السعودية):** يتوفر ALLaM-7B-Instruct-preview على Hugging Face بترخيص Apache 2.0 وبسياق 4,096 رمزًا. ويُشغِّل ALLaM 34B تطبيق HUMAIN Chat ولم نعثر له على أوزان عامة.
+- **MSA مقابل اللهجة:** اللغة العربية الفصحى (MSA) هي الأوسع تغطية، لكن الجودة تختلف من نموذج إلى آخر. تتفاوت تغطية اللهجات — اختبر حالة استخدامك المحددة بأمثلة حقيقية من اللهجة المستهدفة.
+- **النشر:** ينشر المطوّرون ملفات GGUF لنموذج Jais 3 لاستخدامها مع llama.cpp وOllama (ollama run hf.co/IFM/Jais-3-7B-GGUF). أما ALLaM فيحتاج إلى التحويل إلى GGUF.
+- **موقع البيانات:** تشغيل معالجة اللغة العربية محليًا يعني أن الموجّهات تُعالَج على أجهزتك، وهذا يساعد في متطلبات PDPL الإماراتي وSaudi NDMO وأهداف السيادة على البيانات في الخليج. الاستضافة المحلية وحدها لا تجعل النظام ممتثلًا.
+- يُعدّ Jais 3 (Apache 2.0، أبوظبي، صدر في أكتوبر 2026) خيارنا الأول بين نماذج LLM المحلية العربية الأصيلة، مع Qwen3-8B بديلًا متعدد اللغات لأجهزة المستهلكين.
+- ذكاء اصطناعي عربي على خادمك الخاص: Jais 3 لجودة العربية (إصدار 32B يحتاج بطاقة 24 GB، وإصدار 7B يعمل على بطاقة ألعاب عادية)، أو Qwen3-8B إذا احتجت لغات أخرى أيضًا.
+- **السيادة على البيانات هي الدافع الثاني.** تُقيّد الجهات التنظيمية الخليجية (PDPL الإماراتي، NDMO السعودي) نقل البيانات الشخصية عبر الحدود. إرسال بيانات العملاء أو المرضى العربية إلى واجهات برمجة تطبيقات سحابية مستضافة في الولايات المتحدة يُنشئ مخاطر نقل. وعند تشغيل معالجة اللغة العربية محليًا لا يت
+- **فجوة جودة "الإنجليزية المترجمة".** تدّعي العديد من نماذج LLM للأغراض العامة دعم العربية لكنها ضُبطت بدقة بشكل أساسي على بيانات إنجليزية مترجمة. قد يكون ترميز العربية غير فعّال (قد يقسّم المُرمِّز الكلمات العربية إلى أجزاء صغيرة كثيرة). أما النماذج ثنائية اللغة حقًا مثل Jais وFalcon-H1-Arabic فقد د
+- شجرة قرار لاختيار نموذج LLM عربي محلي: Jais-3-32B لجودة العربية على بطاقة 24 GB (~21 GB)، وJais-3-7B لبطاقات المستهلكين (~5.6 GB)، وQwen3-8B لتعدد اللغات (~5-6 GB)، أو Gemma 3 4B كأصغر خيار متعدد اللغات (~3 GB).
+- **1. Jais 3 (7B / 32B) — الخيار الأول العربي الأصيل (Apache 2.0).** المطوّر: معهد نماذج الأساس (IFM) في MBZUAI وInception42 بالتعاون مع Cerebras Systems. صدر في أكتوبر 2026 خلفًا لـ Jais 30B و[Jais 2](https://huggingface.co/inception42/Jais-2-8B-Chat) (نموذجا دردشة 8B و70B، Apache 2.0، ديسمبر 2025) 
+- **2. Qwen3-8B — خيار متعدد اللغات (Alibaba Cloud).** اللغات: 119 لغة ولهجة. المعيار: كان النموذج الأكبر بكثير Qwen3-235B-A22B أفضل نموذج مفتوح الأوزان على HELM Arabic بمتوسط 0.786؛ ولا تنطبق هذه النتيجة على 8B، وهو الحجم المناسب للأجهزة المحلية. الترخيص: Apache 2.0. VRAM: Q4_K_M ~5-6 GB. الأفضل لـ: 
+- **3. Fanar-2-27B-Instruct — النموذج العربي السيادي القطري (Apache 2.0).** المطوّر: معهد قطر لبحوث الحوسبة (QCRI)، جامعة حمد بن خليفة. صدر نحو مارس 2026. الأساس: تدريب مسبق مستمر انطلاقًا من Gemma-3-27B-pt؛ ويذكر التقرير التقني مجموعة نصوص منسّقة بحجم 120B رمز. السياق: 32,768 رمزًا. التغطية: الفصحى و
+- **4. ALLaM 7B / 34B — النموذج الوطني السعودي (HUMAIN/SDAIA).** يُنشر [ALLaM-7B-Instruct-preview](https://huggingface.co/humain-ai/ALLaM-7B-Instruct-preview) على Hugging Face بترخيص Apache 2.0 وبسياق 4,096 رمزًا. ويُشغِّل نموذج 34B تطبيق HUMAIN Chat الذي أُطلق في أغسطس 2025؛ ولم نعثر على أوزان عامة ل
+- **5. Falcon-H1-Arabic — نتائج منشورة قوية بلا أوزان عامة (TII أبوظبي).** أُعلن عنه في يناير 2026 بأحجام [3B و7B و34B](https://huggingface.co/blog/tiiuae/falcon-h1-arabic). تعلن TII على Open Arabic LLM Leaderboard (OALL) نسبة 71.7% لإصدار 7B ونحو 75% لإصدار 34B. لم نعثر على أوزان قابلة للتنزيل ضمن حس
+- **6. Gemma 3 (4B/12B) — متعدد اللغات يشمل العربية (Google).** اللغات: أكثر من 140. الترخيص: Gemma Terms of Use. VRAM: 4B عند Q4 ~3 GB؛ و12B عند Q4 ~8 GB. الأفضل لـ: الترجمة والتلخيص ومعالجة المستندات العربية على أجهزة صغيرة.
+- **7. Llama 3.1-8B-Instruct — لا يُنصح به للعربية بصيغته الأصلية (Meta).** تسرد [بطاقة النموذج من Meta](https://github.com/meta-llama/llama-models/blob/main/models/llama3_1/MODEL_CARD.md) ثماني لغات مدعومة وليست العربية منها. الترخيص: Llama 3.1 Community License. VRAM: Q4_K_M ~5-6 GB. استخدمه فقط أسا
+- متطلبات VRAM عند Q4_K_M: Gemma 3 4B نحو 3 GB، وFalcon-H1-7B نحو 4.6 GB، وJais-3-7B نحو 5.6 GB، وALLaM 7B وQwen3-8B نحو 5-6 GB، وJais-3-32B نحو 21 GB.
+- RTX 4090 24 GB (Q4 ضيق)، A100/H100 80 GB (FP16)
+- ثبّت Ollama: curl -fsSL https://ollama.com/install.sh | sh (لينكس) أو نزّله من ollama.com (ويندوز/ماك).
+- نزّل وشغّل Jais-3-7B: ollama run hf.co/IFM/Jais-3-7B-GGUF — حجم ملف Q4_K_M نحو 5.6 GB. اختبر العربية بموجّه مثل "اكتب قصيدة عن أبوظبي".
+- اسحب Qwen3-8B للاستخدام متعدد اللغات: ollama pull qwen3:8b — تنزيل بحجم ~5 GB. اختبره على الفصحى وعلى اللهجة المستهدفة معًا.
+- لتشغيل Jais-3-32B على بطاقة 24 GB: ollama run hf.co/IFM/Jais-3-32B-GGUF (ملف Q4_K_M بحجم ~21 GB، لذا أبقِ نافذة السياق صغيرة).
+- الاستدلال في الإنتاج: استخدم vLLM لتقديم واجهات عربية عالية الإنتاجية. تنشر IFM وصفة vLLM لنموذج Jais 3 (الإصدار 0.30.0 من vllm أو أحدث)، ويدعم vLLM نموذج Qwen3. وفّر نقطة نهاية متوافقة مع OpenAI على localhost:8000.
+- **ArabicMMLU:** مهام المعرفة الأكاديمية والمهنية بالفصحى. مؤشر مفيد لجودة قواعد المعرفة المؤسسية والأسئلة والأجوبة على المستندات.
+- نعم، لنماذج فئة 7B بتكميم Q4. يحتاج Jais-3-7B وQwen3-8B إلى نحو 5-6 GB من VRAM، لذا يكفي حاسوب محمول ببطاقة RTX 4060 (8 GB). أما Jais-3-32B فيحتاج بطاقة مكتبية بسعة 24 GB أو أكثر.
+- كلاهما من أبوظبي. يوفّر Jais 3 (MBZUAI/Inception42) أوزانًا قابلة للتنزيل بترخيص Apache 2.0، من 0.9B حتى نموذج MoE بحجم 375B، فيعمل على أجهزتك. أما Falcon-H1-Arabic (TII) فعائلة هجينة Mamba-Transformer بأحجام 3B و7B و34B ذات نتائج منشورة مرتفعة، لكننا لم نعثر على أوزان عامة؛ ويمكن استخدامه عبر Falco
+- يدعم Qwen3 العربية دعمًا عامًا جيدًا (119 لغة؛ وتصدّر نموذج 235B النماذج مفتوحة الأوزان على HELM Arabic). لكن هذه النتيجة لا تنتقل إلى 8B. قارن Qwen3-8B مع Jais-3-7B على بياناتك: Jais هو الخيار المركّز على العربية، وQwen3 الأوسع لغويًا.
+- ALLaM عائلة سعودية تتمحور حول العربية طوّرتها SDAIA وهي الآن تحت HUMAIN. يظهر ALLaM-7B-Instruct-preview على Hugging Face بترخيص Apache 2.0 الذي يسمح بالاستخدام التجاري؛ راجع بطاقة النموذج قبل الإطلاق. لم نعثر على أوزان عامة لنموذج 34B المشغّل لـ HUMAIN Chat، فاستفسر لدى HUMAIN عن الوصول.
+- يُعدّ Jais 3 (MBZUAI/Inception42، أبوظبي) الخيار المطوَّر في الإمارات ذا الأوزان القابلة للتنزيل ويمكن نشره داخل المؤسسة. وقد طُوِّر Falcon-H1-Arabic في الإمارات أيضًا، لكننا لم نعثر على أوزان عامة له. وتحدّد قواعد المشتريات ومراجعات الأمن ما يجوز للجهة الحكومية استخدامه. راجع [دليل السيادة على البي
+- موجّه النظام الافتراضي: "أجب باللغة العربية الفصحى". للعربية الخليجية (الإماراتية والسعودية والكويتية)، أضف عبارات لهجة كأمثلة في موجّه النظام أو اضبط بدقة على بيانات المجال. الفصحى هي الأوسع تغطية؛ وتختلف الجودة من نموذج إلى آخر، خصوصًا في اللهجات. اختبر تحديدًا بـ 5-10 استعلامات لهجة كأمثلة قبل اف
+- هل يمكنني ضبط Jais بدقة على بياناتي العربية؟
+- نعم. ترخيص Jais 3 هو Apache 2.0 الذي يسمح بالضبط الدقيق. استخدم LoRA أو QLoRA مع أدوات مثل Unsloth أو مكتبة PEFT بعد التأكد من دعمها للمعمارية. ولا تتوفر أوزان عامة لنموذج Falcon-H1-Arabic لضبطها. إبقاء بيانات التدريب داخل المؤسسة يقلّل مخاطر النقل عبر الحدود، لكن الامتثال يعتمد أيضًا على الأساس الق
+- حجم ملف Q4_K_M لنموذج Jais-3-7B نحو 5.6 GB، فتكفي بطاقة 8 GB مع سياق معتدل. وحجم ملف Jais-3-32B نحو 21 GB ويتسع بهامش ضئيل في بطاقة 24 GB مثل RTX 4090. أما ملف BF16 لإصدار 32B فبحجم ~70 GB ويحتاج بطاقة 80 GB أو عدة بطاقات. راجع [دليل حاسبة VRAM](/ar/local-llms/vram-calculator-local-llm).
+- ما نماذج LLM العربية المفتوحة التي يمكنني استخدامها تجاريًا؟
+- نُشرت Jais 3 وJais 2 وFanar-2-27B-Instruct وQwen3-8B وALLaM-7B-Instruct-preview على Hugging Face بترخيص Apache 2.0 الذي يسمح بالاستخدام التجاري. ويخضع Falcon-H1-7B لترخيص Falcon LLM License، وGemma 3 لشروط Gemma Terms of Use، وLlama 3.1 لترخيصه المجتمعي، فاقرأ تلك الشروط أولًا. هذه ليست استشارة قانو
+- هل النماذج السحابية أفضل في العربية من النماذج المحلية؟
+- في بعض المعايير نعم. على HELM Arabic سجّل النموذج المغلق Arabic.AI LLM-X أعلى متوسط، متقدمًا على أفضل نموذج مفتوح الأوزان Qwen3-235B (0.786). كما أظهرت [Artificial Analysis](https://artificialanalysis.ai/models/multilingual/arabic) نماذج مملوكة في صدارة مؤشرها العربي وقت اطلاعنا. اختر نموذجًا مفتوح 
+- مقارنة بين Jais 3 وQwen3 وFanar-2 وALLaM كذكاء اصطناعي عربي محلي. جدول VRAM ودليل الإعداد ومعايير تقييم الجودة للنشر داخل المؤسسة.
+- نعم، لنماذج فئة 7B بتكميم Q4. يحتاج Jais-3-7B وQwen3-8B إلى نحو 5-6 GB من VRAM، لذا يكفي حاسوب محمول ببطاقة RTX 4060 (8 GB). أما Jais-3-32B فيحتاج بطاقة مكتبية بسعة 24 GB أو أكثر.
+- كلاهما من أبوظبي. يوفّر Jais 3 (MBZUAI/Inception42) أوزانًا قابلة للتنزيل بترخيص Apache 2.0، من 0.9B حتى نموذج MoE بحجم 375B، فيعمل على أجهزتك. أما Falcon-H1-Arabic (TII) فعائلة هجينة Mamba-Transformer بأحجام 3B و7B و34B ذات نتائج منشورة مرتفعة، لكننا لم نعثر على أوزان عامة؛ ويمكن استخدامه عبر Falco
+- يدعم Qwen3 العربية دعمًا عامًا جيدًا (119 لغة؛ وتصدّر نموذج 235B النماذج مفتوحة الأوزان على HELM Arabic). لكن هذه النتيجة لا تنتقل إلى 8B. قارن Qwen3-8B مع Jais-3-7B على بياناتك: Jais هو الخيار المركّز على العربية، وQwen3 الأوسع لغويًا.
+- ALLaM عائلة سعودية تتمحور حول العربية طوّرتها SDAIA وهي الآن تحت HUMAIN. يظهر ALLaM-7B-Instruct-preview على Hugging Face بترخيص Apache 2.0 الذي يسمح بالاستخدام التجاري؛ راجع بطاقة النموذج قبل الإطلاق. لم نعثر على أوزان عامة لنموذج 34B المشغّل لـ HUMAIN Chat، فاستفسر لدى HUMAIN عن الوصول.
+- تتطلب الكتابة العربية ترميزًا صحيحًا لتجنّب الأخطاء على مستوى الحروف. تستخدم النماذج المُدرَّبة أصليًا على العربية (Jais وFalcon-H1-Arabic) أدوات ترميز مُحسَّنة لصرف اللغة العربية. قد تُرمّز النماذج العامة متعددة اللغات العربية بشكل غير فعّال (تقسيم صرف الجذر والوزن)، مما يؤدي إلى تدهور الجودة على ا
+- تولّد النماذج النص العربي في الاتجاه الصحيح من اليمين إلى اليسار — فالعربية ثنائية الاتجاه في Unicode وتنتج النماذج عربية RTL سليمة. يجب أن تتعامل واجهة تطبيقك مع عرض RTL (HTML dir="rtl"، CSS direction:rtl). تُرجع llama.cpp وOllama وvLLM نص Unicode العربي بشكل صحيح؛ وتتولى طبقة واجهة المستخدم الاتجا
+- يُعدّ Jais 3 (MBZUAI/Inception42، أبوظبي) الخيار المطوَّر في الإمارات ذا الأوزان القابلة للتنزيل ويمكن نشره داخل المؤسسة. وقد طُوِّر Falcon-H1-Arabic في الإمارات أيضًا، لكننا لم نعثر على أوزان عامة له. وتحدّد قواعد المشتريات ومراجعات الأمن ما يجوز للجهة الحكومية استخدامه. راجع دليل السيادة على البيا
+- موجّه النظام الافتراضي: "أجب باللغة العربية الفصحى". للعربية الخليجية (الإماراتية والسعودية والكويتية)، أضف عبارات لهجة كأمثلة في موجّه النظام أو اضبط بدقة على بيانات المجال. الفصحى هي الأوسع تغطية؛ وتختلف الجودة من نموذج إلى آخر، خصوصًا في اللهجات. اختبر تحديدًا بـ 5-10 استعلامات لهجة كأمثلة قبل اف
+- هل يمكنني ضبط Jais بدقة على بياناتي العربية؟
+- نعم. ترخيص Jais 3 هو Apache 2.0 الذي يسمح بالضبط الدقيق. استخدم LoRA أو QLoRA مع أدوات مثل Unsloth أو مكتبة PEFT بعد التأكد من دعمها للمعمارية. ولا تتوفر أوزان عامة لنموذج Falcon-H1-Arabic لضبطها. إبقاء بيانات التدريب داخل المؤسسة يقلّل مخاطر النقل عبر الحدود، لكن الامتثال يعتمد أيضًا على الأساس الق
+- حجم ملف Q4_K_M لنموذج Jais-3-7B نحو 5.6 GB، فتكفي بطاقة 8 GB مع سياق معتدل. وحجم ملف Jais-3-32B نحو 21 GB ويتسع بهامش ضئيل في بطاقة 24 GB مثل RTX 4090. أما ملف BF16 لإصدار 32B فبحجم ~70 GB ويحتاج بطاقة 80 GB أو عدة بطاقات. راجع دليل حاسبة VRAM.
+- ما نماذج LLM العربية المفتوحة التي يمكنني استخدامها تجاريًا؟
+- نُشرت Jais 3 وJais 2 وFanar-2-27B-Instruct وQwen3-8B وALLaM-7B-Instruct-preview على Hugging Face بترخيص Apache 2.0 الذي يسمح بالاستخدام التجاري. ويخضع Falcon-H1-7B لترخيص Falcon LLM License، وGemma 3 لشروط Gemma Terms of Use، وLlama 3.1 لترخيصه المجتمعي، فاقرأ تلك الشروط أولًا. هذه ليست استشارة قانو
+- هل النماذج السحابية أفضل في العربية من النماذج المحلية؟
+- في بعض المعايير نعم. على HELM Arabic سجّل النموذج المغلق Arabic.AI LLM-X أعلى متوسط، متقدمًا على أفضل نموذج مفتوح الأوزان Qwen3-235B (0.786). كما أظهرت Artificial Analysis نماذج مملوكة في صدارة مؤشرها العربي وقت اطلاعنا. اختر نموذجًا مفتوح الأوزان إذا وجب أن تبقى الموجّهات على أجهزتك.
+- الخيار الأول العربي الأصيل (أكتوبر 2026). من 0.9B إلى 375B، Apache 2.0، MBZUAI/Inception42.
+- خيار متعدد اللغات يشمل العربية. 119 لغة. Apache 2.0.
+- النموذج العربي السيادي القطري (QCRI/HBKU). Apache 2.0. OALL-v2 69.40.
+- نموذج عربي سعودي (HUMAIN/SDAIA). نسخة 7B بترخيص Apache 2.0.
+- نتائج عربية منشورة بلا أوزان عامة (TII).
+- نموذج Google متعدد اللغات، أكثر من 140 لغة منها العربية. 4B/12B.
+- العربية غير مدعومة رسميًا. أساس للضبط الدقيق فقط.
+- Jais 3 (MBZUAI/Inception42, Abu Dhabi, Apache 2.0), veröffentlicht im Oktober 2026, ist das erste Modell, das Sie für Arabisch auf eigener Hardware testen sollten: Jais-3-7B läuft auf Consumer-GPUs, Jais-3-32B passt auf eine 24-GB-Karte. Qwen3-8B ist die Wahl, wenn Sie auch andere Sprachen brauchen.
+- **Jais 3 (MBZUAI/Inception42, Abu Dhabi, Apache 2.0), veröffentlicht im Oktober 2026, ist das erste Modell, das Sie für Arabisch auf eigener Hardware testen sollten: Jais-3-7B läuft auf Consumer-GPUs, Jais-3-32B passt auf eine 24-GB-Karte. Qwen3-8B ist die Wahl, wenn Sie auch andere Sprachen brauche
+- Jais 3 (MBZUAI/Inception42, Abu Dhabi), released October 2026, is our first pick for an Arabic-native local LLM, in sizes from 0.9B upward under the Apache 2.0 license. On consumer GPUs use Jais-3-7B (Q4_K_M file ~5.6 GB); on a 24 GB card use Jais-3-32B (~21 GB). For multilingual workloads use Qwen3
+- Jais 3 (7B/32B): Arabic-native, released October 2026 by MBZUAI/Inception42, Apache 2.0, the 32B Q4 file is ~21 GB
+- Falcon-H1-Arabic: strong published scores, but no public weights; TII offers it in Falcon Chat
+- Qwen3-8B: multilingual option with strong Arabic, ~5-6 GB VRAM Q4
+- ALLaM 7B (HUMAIN/SDAIA): Apache 2.0 preview on Hugging Face; the 34B model powers HUMAIN Chat
+- Llama 3.1-8B: Arabic is not one of its officially supported languages
+- Run with Ollama (ollama run hf.co/IFM/Jais-3-7B-GGUF) or vLLM for production Arabic inference
+- Jais 3 (MBZUAI/Inception42، أبوظبي)، الصادر في أكتوبر 2026، هو خيارنا الأول كنموذج LLM محلي عربي أصيل، بأحجام تبدأ من 0.9B وبترخيص Apache 2.0. على بطاقات المستهلكين استخدم Jais-3-7B (ملف Q4_K_M بحجم ~5.6 GB)، وعلى بطاقة 24 GB استخدم Jais-3-32B (~21 GB). للمهام متعددة اللغات استخدم Qwen3-8B. ولا تتوف
+- Jais 3 (7B/32B): عربي أصيل، صدر في أكتوبر 2026 من MBZUAI/Inception42، Apache 2.0، وملف Q4 لإصدار 32B بحجم ~21 GB
+- Falcon-H1-Arabic: نتائج منشورة قوية لكن بلا أوزان عامة؛ تقدّمه TII عبر Falcon Chat
+- Qwen3-8B: خيار متعدد اللغات مع دعم عربي قوي، ~5-6 GB VRAM عند Q4
+- ALLaM 7B (HUMAIN/SDAIA): نسخة تجريبية بترخيص Apache 2.0 على Hugging Face؛ ونموذج 34B يُشغِّل HUMAIN Chat
+- Llama 3.1-8B: العربية ليست ضمن لغاته المدعومة رسميًا
+- التشغيل عبر Ollama (ollama run hf.co/IFM/Jais-3-7B-GGUF) أو vLLM للاستدلال العربي في الإنتاج
+- Jais 3 (MBZUAI/Inception42, Abu Dhabi), veröffentlicht im Oktober 2026, ist unsere erste Wahl für ein arabisch-natives lokales LLM, in Größen ab 0,9B unter Apache-2.0-Lizenz. Auf Consumer-GPUs nehmen Sie Jais-3-7B (Q4_K_M-Datei ~5,6 GB), auf einer 24-GB-Karte Jais-3-32B (~21 GB). Für multilinguale A
+- Jais 3 (7B/32B): arabisch-nativ, veröffentlicht im Oktober 2026 von MBZUAI/Inception42, Apache 2.0, die 32B-Q4-Datei ist ~21 GB groß
+- Falcon-H1-Arabic: starke veröffentlichte Werte, aber keine öffentlichen Gewichte; TII bietet es im Falcon Chat an
+- Qwen3-8B: multilingualer Ansatz mit starkem Arabisch, ~5-6 GB VRAM Q4
+- ALLaM 7B (HUMAIN/SDAIA): Preview unter Apache 2.0 auf Hugging Face; das 34B-Modell betreibt HUMAIN Chat
+- Llama 3.1-8B: Arabisch gehört nicht zu den offiziell unterstützten Sprachen
+- Betrieb mit Ollama (ollama run hf.co/IFM/Jais-3-7B-GGUF) oder vLLM für Arabisch-Inferenz in der Produktion
+- Jais 3 (MBZUAI/Inception42, Abu Dabi), lanzado en octubre de 2026, es nuestra primera elección como LLM local árabe nativo, en tamaños desde 0.9B con licencia Apache 2.0. En GPUs de consumo usa Jais-3-7B (archivo Q4_K_M de ~5.6 GB); en una tarjeta de 24 GB usa Jais-3-32B (~21 GB). Para tareas multil
+- Jais 3 (7B/32B): árabe nativo, lanzado en octubre de 2026 por MBZUAI/Inception42, Apache 2.0, el archivo Q4 del 32B ocupa ~21 GB
+- Falcon-H1-Arabic: puntuaciones publicadas altas, pero sin pesos públicos; TII lo ofrece en Falcon Chat
+- Qwen3-8B: opción multilingüe con fuerte soporte árabe, ~5-6 GB VRAM Q4
+- ALLaM 7B (HUMAIN/SDAIA): preview con Apache 2.0 en Hugging Face; el modelo 34B impulsa HUMAIN Chat
+- Llama 3.1-8B: el árabe no está entre sus idiomas oficialmente admitidos
+- Ejecuta con Ollama (ollama run hf.co/IFM/Jais-3-7B-GGUF) o vLLM para inferencia en árabe en producción
+- Jais 3 (MBZUAI/Inception42, Abou Dabi), sorti en octobre 2026, est notre premier choix de LLM local arabophone natif, à partir de 0,9B sous licence Apache 2.0. Sur GPU grand public, prenez Jais-3-7B (fichier Q4_K_M d\'environ 5,6 Go) ; sur une carte de 24 Go, Jais-3-32B (~21 Go). Pour le multilingue
+- Jais 3 (7B/32B) : arabophone natif, sorti en octobre 2026 par MBZUAI/Inception42, Apache 2.0, le fichier Q4 du 32B pèse ~21 Go
+- Falcon-H1-Arabic : bons scores publiés, mais pas de poids publics ; TII le propose dans Falcon Chat
+- Qwen3-8B : option multilingue avec fort support arabe, ~5-6 Go VRAM Q4
+- ALLaM 7B (HUMAIN/SDAIA) : préversion Apache 2.0 sur Hugging Face ; le modèle 34B fait tourner HUMAIN Chat
+- Llama 3.1-8B : l\'arabe ne fait pas partie des langues officiellement prises en charge
+- Exécutez avec Ollama (ollama run hf.co/IFM/Jais-3-7B-GGUF) ou vLLM pour l\'inférence arabe en production
+- 2026年10月公開のJais 3（MBZUAI/Inception42、アブダビ）が、アラビア語ネイティブのローカルLLMとして当サイトの第一候補です。0.9BからApache 2.0ライセンスで提供されます。コンシューマーGPUではJais-3-7B（Q4_K_Mファイル約5.6 GB）、24 GBカードではJais-3-32B（約21 GB）を使います。多言語用途はQwen3-8Bです。Falcon-H1-Arabicの重みは公開されていません。
+- Jais 3（7B/32B）: アラビア語ネイティブ、2026年10月にMBZUAI/Inception42が公開、Apache 2.0、32BのQ4ファイルは約21 GB
+- Falcon-H1-Arabic: 公開スコアは高いが重みは非公開。TIIがFalcon Chatで提供
+- Qwen3-8B: アラビア語サポートが強い多言語オプション、Q4 ~5-6 GB VRAM
+- ALLaM 7B（HUMAIN/SDAIA）: Hugging FaceでApache 2.0のプレビュー版。34BはHUMAIN Chatを支える
+- Llama 3.1-8B: アラビア語は公式サポート言語に含まれない
+- 本番のアラビア語推論はOllama（ollama run hf.co/IFM/Jais-3-7B-GGUF）またはvLLMで実行
+- Jais 3 (MBZUAI/Inception42, Abu Dhabi), lançado em outubro de 2026, é nossa primeira escolha de LLM local árabe nativo, em tamanhos a partir de 0,9B com licença Apache 2.0. Em GPUs de consumo use o Jais-3-7B (arquivo Q4_K_M de ~5,6 GB); em uma placa de 24 GB, o Jais-3-32B (~21 GB). Para tarefas mult
+- Jais 3 (7B/32B): árabe nativo, lançado em outubro de 2026 pela MBZUAI/Inception42, Apache 2.0, o arquivo Q4 do 32B tem ~21 GB
+- Falcon-H1-Arabic: notas publicadas altas, mas sem pesos públicos; o TII o oferece no Falcon Chat
+- Qwen3-8B: opção multilíngue com forte suporte ao árabe, ~5-6 GB VRAM Q4
+- ALLaM 7B (HUMAIN/SDAIA): preview Apache 2.0 no Hugging Face; o modelo 34B alimenta o HUMAIN Chat
+- Llama 3.1-8B: o árabe não está entre os idiomas oficialmente suportados
+- Rode com Ollama (ollama run hf.co/IFM/Jais-3-7B-GGUF) ou vLLM para inferência em árabe em produção
+- 2026年10月发布的Jais 3（MBZUAI/Inception42，阿布扎比）是我们首推的阿拉伯语原生本地LLM，尺寸从0.9B起，采用Apache 2.0许可证。消费级GPU用Jais-3-7B（Q4_K_M文件约5.6 GB），24 GB显卡用Jais-3-32B（约21 GB）。多语言任务用Qwen3-8B。Falcon-H1-Arabic没有公开权重。
+- Jais 3（7B/32B）：阿拉伯语原生，2026年10月由MBZUAI/Inception42发布，Apache 2.0，32B的Q4文件约21 GB
+- Falcon-H1-Arabic：公布的分数高，但没有公开权重；TII在Falcon Chat中提供
+- Qwen3-8B：具有强阿拉伯语支持的多语言选项，Q4约5-6 GB VRAM
+- ALLaM 7B（HUMAIN/SDAIA）：Hugging Face上有Apache 2.0预览版；34B模型支撑HUMAIN Chat
+- Llama 3.1-8B：阿拉伯语不在其官方支持语言之列
+- 生产环境的阿拉伯语推理可用Ollama（ollama run hf.co/IFM/Jais-3-7B-GGUF）或vLLM
+- 2026년 10월 출시된 Jais 3(MBZUAI/Inception42, 아부다비)는 아랍어 네이티브 로컬 LLM 중 첫 번째 추천 모델이며, 0.9B부터 Apache 2.0 라이선스로 제공됩니다. 소비자용 GPU에서는 Jais-3-7B(Q4_K_M 파일 약 5.6 GB), 24 GB 카드에서는 Jais-3-32B(약 21 GB)를 사용합니다. 다국어 작업에는 Qwen3-8B를 사용합니다. Falcon-H1-Arabic은 공개 가중치가 없습니다.
+- Jais 3(7B/32B): 아랍어 네이티브, 2026년 10월 MBZUAI/Inception42 출시, Apache 2.0, 32B Q4 파일 약 21 GB
+- Falcon-H1-Arabic: 공개 점수는 높지만 공개 가중치 없음, TII가 Falcon Chat에서 제공
+- Qwen3-8B: 강력한 아랍어 지원을 갖춘 다국어 옵션, Q4 ~5-6 GB VRAM
+- ALLaM 7B(HUMAIN/SDAIA): Hugging Face의 Apache 2.0 프리뷰, 34B 모델은 HUMAIN Chat 구동
+- Llama 3.1-8B: 아랍어는 공식 지원 언어가 아님
+- 프로덕션 아랍어 추론은 Ollama(ollama run hf.co/IFM/Jais-3-7B-GGUF) 또는 vLLM으로 실행
+- **Jais 3 (MBZUAI/Inception42, Abu Dhabi):** Arabisch-native erste Wahl, veröffentlicht im Oktober 2026. Sechs Sprachmodelle von 0,9B bis zum 375B-MoE-Flaggschiff, Apache 2.0. Die 32B-Q4_K_M-Datei ist ~21 GB groß (24-GB-GPU, knapp), die 7B-Q4_K_M-Datei ~5,6 GB.
+- **Falcon-H1-Arabic (TII, Abu Dhabi):** Im Januar 2026 in 3B, 7B und 34B angekündigt, mit hohen Entwicklerwerten. Wir haben auf Hugging Face keine herunterladbaren Gewichte gefunden, daher ist es keine On-Premise-Option. Das multilinguale Falcon-H1-7B von TII ist herunterladbar.
+- **Qwen3-8B (Alibaba Cloud):** Multilinguale Option mit starker arabischer Unterstützung. 0,786 Mittelwert auf HELM Arabic (235B-Variante); 8B passt bei Q4 in ~5-6 GB VRAM. Unterstützung für 119 Sprachen.
+- **ALLaM (HUMAIN/SDAIA, Saudi-Arabien):** ALLaM-7B-Instruct-preview steht unter Apache 2.0 auf Hugging Face, mit 4.096 Token Kontext. ALLaM 34B betreibt HUMAIN Chat; öffentliche Gewichte dafür haben wir nicht gefunden.
+- **MSA vs. Dialekt:** Modernes Hocharabisch (MSA) ist am besten abgedeckt, die Qualität unterscheidet sich aber je nach Modell. Die Dialektabdeckung variiert — testen Sie Ihren konkreten Anwendungsfall mit realen Beispielen aus Ihrer Zielvarietät.
+- **Bereitstellung:** Die Entwickler veröffentlichen GGUF-Dateien von Jais 3 für llama.cpp und Ollama (ollama run hf.co/IFM/Jais-3-7B-GGUF). ALLaM muss nach GGUF konvertiert werden.
+- **Datenresidenz:** Wird arabische NLP lokal betrieben, werden Eingaben auf Ihren eigenen Rechnern verarbeitet. Das hilft bei den Anforderungen von UAE PDPL, Saudi NDMO und der Datensouveränität am Golf. Lokales Hosting allein macht ein System nicht konform.
+- Jais 3 (Apache 2.0, Abu Dhabi, veröffentlicht im Oktober 2026) ist unsere erste Wahl unter den arabisch-nativen lokalen LLMs, Qwen3-8B die multilinguale Alternative für Consumer-Hardware.
+- Arabische KI auf dem eigenen Server: Jais 3 für die arabische Qualität (32B braucht eine 24-GB-GPU, 7B läuft auf einer normalen Gaming-GPU) oder Qwen3-8B, wenn Sie auch andere Sprachen brauchen.
+- **Datensouveränität ist der zweite Treiber.** Regulierungsbehörden am Golf (UAE PDPL, Saudi-Arabien NDMO) schränken grenzüberschreitende Übermittlungen personenbezogener Daten ein. Das Senden arabischer Kunden- oder Patientendaten an in den USA gehostete Cloud-APIs schafft ein Übermittlungsrisiko. B
+- **Qualitätslücke beim „übersetzten Englisch".** Viele Allzweck-LLMs behaupten, Arabisch zu unterstützen, wurden aber vorwiegend auf übersetzten englischen Daten feinabgestimmt. Die Tokenisierung für Arabisch kann ineffizient sein (ein Tokenizer kann arabische Wörter in viele kleine Teile zerlegen). 
+- Entscheidungsbaum für ein arabisches lokales LLM: Jais-3-32B für arabische Qualität auf 24-GB-GPU (~21 GB), Jais-3-7B für Consumer-GPUs (~5,6 GB), Qwen3-8B für mehrere Sprachen (~5-6 GB) oder Gemma 3 4B als kleinste multilinguale Option (~3 GB).
+- **1. Jais 3 (7B / 32B) — arabisch-native erste Wahl (Apache 2.0).** Entwickler: Institute of Foundation Models (IFM) an der MBZUAI + Inception42, mit Cerebras Systems. Veröffentlicht im Oktober 2026 als Nachfolger von Jais 30B und [Jais 2](https://huggingface.co/inception42/Jais-2-8B-Chat) (8B und 7
+- **2. Qwen3-8B — multilinguale Option (Alibaba Cloud).** Sprachen: 119 Sprachen und Dialekte. Benchmark: Das viel größere Qwen3-235B-A22B war mit 0,786 im Mittel das beste Open-Weights-Modell auf HELM Arabic; dieser Wert gilt nicht für das 8B, die Größe für lokale Hardware. Lizenz: Apache 2.0. VRAM: 
+- **3. Fanar-2-27B-Instruct — Katars souveränes arabisches Modell (Apache 2.0).** Entwickler: Qatar Computing Research Institute (QCRI), Hamad Bin Khalifa University. Veröffentlicht etwa im März 2026. Basis: fortgesetztes Vortraining von Gemma-3-27B-pt; der technische Bericht nennt ein kuratiertes Kor
+- **4. ALLaM 7B / 34B — saudisches Nationalmodell (HUMAIN/SDAIA).** [ALLaM-7B-Instruct-preview](https://huggingface.co/humain-ai/ALLaM-7B-Instruct-preview) ist auf Hugging Face unter Apache 2.0 veröffentlicht, mit 4.096 Token Kontext. Das 34B-Modell betreibt HUMAIN Chat, gestartet im August 2025; öffe
+- **5. Falcon-H1-Arabic — starke veröffentlichte Werte, keine öffentlichen Gewichte (TII Abu Dhabi).** Im Januar 2026 in [3B, 7B und 34B](https://huggingface.co/blog/tiiuae/falcon-h1-arabic) angekündigt. TII meldet auf dem Open Arabic LLM Leaderboard (OALL) 71,7 % für das 7B und rund 75 % für das 34B.
+- **6. Gemma 3 (4B/12B) — multilingual inklusive Arabisch (Google).** Sprachen: über 140. Lizenz: Gemma Terms of Use. VRAM: 4B bei Q4 ~3 GB, 12B bei Q4 ~8 GB. Am besten für: Übersetzung, Zusammenfassung und Verarbeitung arabischer Dokumente auf kleiner Hardware.
+- **7. Llama 3.1-8B-Instruct — ohne Anpassung nicht für Arabisch empfohlen (Meta).** [Metas Modellkarte](https://github.com/meta-llama/llama-models/blob/main/models/llama3_1/MODEL_CARD.md) nennt acht unterstützte Sprachen, Arabisch ist nicht darunter. Lizenz: Llama 3.1 Community License. VRAM: Q4_K_M 
+- VRAM-Bedarf arabischer lokaler LLMs bei Q4_K_M: Gemma 3 4B ~3 GB, Falcon-H1-7B ~4,6 GB, Jais-3-7B ~5,6 GB, ALLaM 7B und Qwen3-8B ~5-6 GB, Jais-3-32B ~21 GB.
+- RTX 4090 24 GB (Q4 knapp), A100/H100 80 GB (FP16)
+- Installieren Sie Ollama: curl -fsSL https://ollama.com/install.sh | sh (Linux) oder laden Sie es von ollama.com (Windows/Mac).
+- Jais-3-7B laden und starten: ollama run hf.co/IFM/Jais-3-7B-GGUF — die Q4_K_M-Datei ist ~5,6 GB groß. Testen Sie Arabisch mit einem Prompt wie "اكتب قصيدة عن أبوظبي" (Schreibe ein Gedicht über Abu Dhabi).
+- Qwen3-8B für Multilingual laden: ollama pull qwen3:8b — ~5 GB Download. Testen Sie es mit MSA und mit Ihrem Zieldialekt.
+- Jais-3-32B auf einer 24-GB-GPU: ollama run hf.co/IFM/Jais-3-32B-GGUF (Q4_K_M-Datei ~21 GB, Kontextfenster also klein halten).
+- Produktions-Inferenz: Nutzen Sie vLLM für arabische APIs mit hohem Durchsatz. IFM veröffentlicht ein vLLM-Rezept für Jais 3 (vllm ab 0.30.0), und vLLM unterstützt Qwen3. Stellen Sie einen OpenAI-kompatiblen Endpunkt unter localhost:8000 bereit.
+- **ArabicMMLU:** Akademische und berufliche Wissensaufgaben in MSA. Ein nützlicher Näherungswert für die Qualität von Unternehmens-Wissensdatenbanken und Dokument-Q&A.
+- Ja, für 7B-Modelle mit Q4-Quantisierung. Jais-3-7B und Qwen3-8B brauchen etwa 5-6 GB VRAM, ein Laptop mit RTX 4060 (8 GB) reicht also. Jais-3-32B braucht eine Desktop-GPU mit 24 GB oder mehr.
+- Beide stammen aus Abu Dhabi. Jais 3 (MBZUAI/Inception42) hat herunterladbare Gewichte unter Apache 2.0, von 0,9B bis zum 375B-MoE-Flaggschiff, läuft also auf Ihrer eigenen Hardware. Falcon-H1-Arabic (TII) ist eine hybride Mamba-Transformer-Familie in 3B, 7B und 34B mit hohen veröffentlichten Werten,
+- Qwen3 unterstützt Arabisch allgemein sehr gut (119 Sprachen; das 235B-Modell führte bei HELM Arabic das Open-Weights-Feld an). Dieser Wert lässt sich nicht auf das 8B übertragen. Testen Sie Qwen3-8B gegen Jais-3-7B mit eigenen Daten: Jais ist die arabisch fokussierte Wahl, Qwen3 die breiter multilin
+- ALLaM ist eine saudische, arabisch ausgerichtete Modellfamilie der SDAIA, inzwischen unter HUMAIN. ALLaM-7B-Instruct-preview ist auf Hugging Face unter Apache 2.0 geführt, was kommerzielle Nutzung erlaubt; prüfen Sie vor dem Einsatz die Modellkarte. Für das 34B-Modell hinter HUMAIN Chat haben wir ke
+- Jais 3 (MBZUAI/Inception42, Abu Dhabi) ist die in den VAE entwickelte Option mit herunterladbaren Gewichten und lässt sich On-Premise betreiben. Falcon-H1-Arabic wurde ebenfalls in den VAE entwickelt, öffentliche Gewichte haben wir aber nicht gefunden. Was eine Behörde einsetzen darf, entscheiden Be
+- Standard-System-Prompt: „أجب باللغة العربية الفصحى" (Antworte auf modernem Hocharabisch). Für Golf-Arabisch (Emiratisch, Saudisch, Kuwaitisch) fügen Sie Beispiel-Dialektphrasen in Ihren System-Prompt ein oder feinabstimmen Sie auf Domänendaten. MSA ist am besten abgedeckt; die Qualität unterscheidet
+- Kann ich Jais mit eigenen arabischen Daten feinabstimmen?
+- Ja. Jais 3 steht unter Apache 2.0, was Fine-Tuning erlaubt. Nutzen Sie LoRA oder QLoRA mit Tools wie Unsloth oder der PEFT-Bibliothek und prüfen Sie vorher, ob Ihr Tool die Architektur unterstützt. Für Falcon-H1-Arabic gibt es keine öffentlichen Gewichte zum Feinabstimmen. Bleiben die Trainingsdaten
+- Die Q4_K_M-Datei von Jais-3-7B ist ~5,6 GB groß, eine 8-GB-GPU reicht für moderaten Kontext. Die Q4_K_M-Datei von Jais-3-32B ist ~21 GB groß und passt mit wenig Reserve auf eine 24-GB-GPU wie die RTX 4090. Die BF16-Datei des 32B ist ~70 GB groß und braucht eine 80-GB-GPU oder mehrere GPUs. Siehe uns
+- Welche offenen arabischen LLMs darf ich kommerziell nutzen?
+- Jais 3, Jais 2, Fanar-2-27B-Instruct, Qwen3-8B und ALLaM-7B-Instruct-preview sind auf Hugging Face unter Apache 2.0 veröffentlicht, was kommerzielle Nutzung erlaubt. Falcon-H1-7B nutzt die Falcon LLM License, Gemma 3 die Gemma Terms of Use und Llama 3.1 seine Community License; lesen Sie diese Bedin
+- Sind Cloud-Modelle bei Arabisch besser als lokale Modelle?
+- In manchen Benchmarks ja. Bei HELM Arabic hatte das geschlossene Modell Arabic.AI LLM-X den höchsten Mittelwert, vor dem besten Open-Weights-Modell Qwen3-235B (0,786). Auch bei [Artificial Analysis](https://artificialanalysis.ai/models/multilingual/arabic) standen zum Zeitpunkt unserer Prüfung propr
+- [Technology Innovation Institute (TII) — Falcon-H1-Arabic announcement, January 5, 2026](https://huggingface.co/blog/tiiuae/falcon-h1-arabic)
+- [Falcon-H1-7B-Instruct GGUF model files](https://huggingface.co/tiiuae/Falcon-H1-7B-Instruct-GGUF)
+- Jais 3 on Hugging Face — [Jais-3-7B](https://huggingface.co/inception42/Jais-3-7B), [Jais-3-7B GGUF](https://huggingface.co/IFM/Jais-3-7B-GGUF), [Jais-3-32B GGUF](https://huggingface.co/IFM/Jais-3-32B-GGUF)
+- [HUMAIN — HUMAIN Chat launch, powered by ALLaM 34B](https://humain.ai/en/news/humain-chat-launch)
+- [ALLaM-7B-Instruct-preview model card](https://huggingface.co/humain-ai/ALLaM-7B-Instruct-preview)
+- [Meta — Llama 3.1 model card](https://github.com/meta-llama/llama-models/blob/main/models/llama3_1/MODEL_CARD.md)
+- Jais 3, Qwen3, Fanar-2 und ALLaM als lokale arabische KI im Vergleich. VRAM-Tabelle, Einrichtung und Benchmarks zur Qualitätsbewertung für den On-Premise-Betrieb.
+- Ja, für 7B-Modelle mit Q4-Quantisierung. Jais-3-7B und Qwen3-8B brauchen etwa 5-6 GB VRAM, ein Laptop mit RTX 4060 (8 GB) reicht also. Jais-3-32B braucht eine Desktop-GPU mit 24 GB oder mehr.
+- Beide stammen aus Abu Dhabi. Jais 3 (MBZUAI/Inception42) hat herunterladbare Gewichte unter Apache 2.0, von 0,9B bis zum 375B-MoE-Flaggschiff, läuft also auf Ihrer eigenen Hardware. Falcon-H1-Arabic (TII) ist eine hybride Mamba-Transformer-Familie in 3B, 7B und 34B mit hohen veröffentlichten Werten,
+- Qwen3 unterstützt Arabisch allgemein sehr gut (119 Sprachen; das 235B-Modell führte bei HELM Arabic das Open-Weights-Feld an). Dieser Wert lässt sich nicht auf das 8B übertragen. Testen Sie Qwen3-8B gegen Jais-3-7B mit eigenen Daten: Jais ist die arabisch fokussierte Wahl, Qwen3 die breiter multilin
+- ALLaM ist eine saudische, arabisch ausgerichtete Modellfamilie der SDAIA, inzwischen unter HUMAIN. ALLaM-7B-Instruct-preview ist auf Hugging Face unter Apache 2.0 geführt, was kommerzielle Nutzung erlaubt; prüfen Sie vor dem Einsatz die Modellkarte. Für das 34B-Modell hinter HUMAIN Chat haben wir ke
+- Arabische Schrift erfordert eine korrekte Tokenisierung, um Fehler auf Zeichenebene zu vermeiden. Nativ auf Arabisch trainierte Modelle (Jais, Falcon-H1-Arabic) verwenden für die arabische Morphologie optimierte Tokenizer. Allgemeine multilinguale Modelle können Arabisch ineffizient tokenisieren (Au
+- Die Modelle erzeugen arabischen Text in der korrekten Rechts-nach-Links-Richtung — Arabisch ist in Unicode bidirektional, und die Modelle produzieren korrektes RTL-Arabisch. Ihre Anwendungsoberfläche muss die RTL-Darstellung handhaben (HTML dir="rtl", CSS direction:rtl). llama.cpp, Ollama und vLLM g
+- Jais 3 (MBZUAI/Inception42, Abu Dhabi) ist die in den VAE entwickelte Option mit herunterladbaren Gewichten und lässt sich On-Premise betreiben. Falcon-H1-Arabic wurde ebenfalls in den VAE entwickelt, öffentliche Gewichte haben wir aber nicht gefunden. Was eine Behörde einsetzen darf, entscheiden Be
+- Standard-System-Prompt: „أجب باللغة العربية الفصحى" (Antworte auf modernem Hocharabisch). Für Golf-Arabisch (Emiratisch, Saudisch, Kuwaitisch) fügen Sie Beispiel-Dialektphrasen in Ihren System-Prompt ein oder feinabstimmen Sie auf Domänendaten. MSA ist am besten abgedeckt; die Qualität unterscheidet
+- Kann ich Jais mit eigenen arabischen Daten feinabstimmen?
+- Ja. Jais 3 steht unter Apache 2.0, was Fine-Tuning erlaubt. Nutzen Sie LoRA oder QLoRA mit Tools wie Unsloth oder der PEFT-Bibliothek und prüfen Sie vorher, ob Ihr Tool die Architektur unterstützt. Für Falcon-H1-Arabic gibt es keine öffentlichen Gewichte zum Feinabstimmen. Bleiben die Trainingsdaten
+- Die Q4_K_M-Datei von Jais-3-7B ist ~5,6 GB groß, eine 8-GB-GPU reicht für moderaten Kontext. Die Q4_K_M-Datei von Jais-3-32B ist ~21 GB groß und passt mit wenig Reserve auf eine 24-GB-GPU wie die RTX 4090. Die BF16-Datei des 32B ist ~70 GB groß und braucht eine 80-GB-GPU oder mehrere GPUs. Siehe uns
+- Welche offenen arabischen LLMs darf ich kommerziell nutzen?
+- Jais 3, Jais 2, Fanar-2-27B-Instruct, Qwen3-8B und ALLaM-7B-Instruct-preview sind auf Hugging Face unter Apache 2.0 veröffentlicht, was kommerzielle Nutzung erlaubt. Falcon-H1-7B nutzt die Falcon LLM License, Gemma 3 die Gemma Terms of Use und Llama 3.1 seine Community License; lesen Sie diese Bedin
+- Sind Cloud-Modelle bei Arabisch besser als lokale Modelle?
+- In manchen Benchmarks ja. Bei HELM Arabic hatte das geschlossene Modell Arabic.AI LLM-X den höchsten Mittelwert, vor dem besten Open-Weights-Modell Qwen3-235B (0,786). Auch bei Artificial Analysis standen zum Zeitpunkt unserer Prüfung proprietäre Modelle an der Spitze des Arabisch-Index. Wählen Sie 
+- Arabisch-native erste Wahl (Oktober 2026). 0,9B-375B, Apache 2.0, MBZUAI/Inception42.
+- Multilinguale Option mit Arabisch. 119 Sprachen. Apache 2.0.
+- Katars souveränes arabisches Modell (QCRI/HBKU). Apache 2.0. OALL-v2 69,40.
+- Saudisches arabisches Modell (HUMAIN/SDAIA). 7B-Preview unter Apache 2.0.
+- Veröffentlichte Arabisch-Werte, keine öffentlichen Gewichte (TII).
+- Multilinguales Google-Modell, über 140 Sprachen inklusive Arabisch. 4B/12B.
+- Arabisch wird offiziell nicht unterstützt. Nur Basis für Fine-Tuning.
+- Jais 3 (MBZUAI/Inception42, Abu Dabi, Apache 2.0), lanzado en octubre de 2026, es el primer modelo que conviene probar para árabe en hardware propio: Jais-3-7B cabe en GPUs de consumo y Jais-3-32B en una tarjeta de 24 GB. Qwen3-8B es la opción si además necesitas otros idiomas. TII publica puntuacio
+- **Jais 3 (MBZUAI/Inception42, Abu Dabi, Apache 2.0), lanzado en octubre de 2026, es el primer modelo que conviene probar para árabe en hardware propio: Jais-3-7B cabe en GPUs de consumo y Jais-3-32B en una tarjeta de 24 GB. Qwen3-8B es la opción si además necesitas otros idiomas. Falcon-H1-Arabic: p
+- Jais 3 (MBZUAI/Inception42, Abu Dhabi), released October 2026, is our first pick for an Arabic-native local LLM, in sizes from 0.9B upward under the Apache 2.0 license. On consumer GPUs use Jais-3-7B (Q4_K_M file ~5.6 GB); on a 24 GB card use Jais-3-32B (~21 GB). For multilingual workloads use Qwen3
+- Jais 3 (7B/32B): Arabic-native, released October 2026 by MBZUAI/Inception42, Apache 2.0, the 32B Q4 file is ~21 GB
+- Falcon-H1-Arabic: strong published scores, but no public weights; TII offers it in Falcon Chat
+- Qwen3-8B: multilingual option with strong Arabic, ~5-6 GB VRAM Q4
+- ALLaM 7B (HUMAIN/SDAIA): Apache 2.0 preview on Hugging Face; the 34B model powers HUMAIN Chat
+- Llama 3.1-8B: Arabic is not one of its officially supported languages
+- Run with Ollama (ollama run hf.co/IFM/Jais-3-7B-GGUF) or vLLM for production Arabic inference
+- Jais 3 (MBZUAI/Inception42، أبوظبي)، الصادر في أكتوبر 2026، هو خيارنا الأول كنموذج LLM محلي عربي أصيل، بأحجام تبدأ من 0.9B وبترخيص Apache 2.0. على بطاقات المستهلكين استخدم Jais-3-7B (ملف Q4_K_M بحجم ~5.6 GB)، وعلى بطاقة 24 GB استخدم Jais-3-32B (~21 GB). للمهام متعددة اللغات استخدم Qwen3-8B. ولا تتوف
+- Jais 3 (7B/32B): عربي أصيل، صدر في أكتوبر 2026 من MBZUAI/Inception42، Apache 2.0، وملف Q4 لإصدار 32B بحجم ~21 GB
+- Falcon-H1-Arabic: نتائج منشورة قوية لكن بلا أوزان عامة؛ تقدّمه TII عبر Falcon Chat
+- Qwen3-8B: خيار متعدد اللغات مع دعم عربي قوي، ~5-6 GB VRAM عند Q4
+- ALLaM 7B (HUMAIN/SDAIA): نسخة تجريبية بترخيص Apache 2.0 على Hugging Face؛ ونموذج 34B يُشغِّل HUMAIN Chat
+- Llama 3.1-8B: العربية ليست ضمن لغاته المدعومة رسميًا
+- التشغيل عبر Ollama (ollama run hf.co/IFM/Jais-3-7B-GGUF) أو vLLM للاستدلال العربي في الإنتاج
+- Jais 3 (MBZUAI/Inception42, Abu Dhabi), veröffentlicht im Oktober 2026, ist unsere erste Wahl für ein arabisch-natives lokales LLM, in Größen ab 0,9B unter Apache-2.0-Lizenz. Auf Consumer-GPUs nehmen Sie Jais-3-7B (Q4_K_M-Datei ~5,6 GB), auf einer 24-GB-Karte Jais-3-32B (~21 GB). Für multilinguale A
+- Jais 3 (7B/32B): arabisch-nativ, veröffentlicht im Oktober 2026 von MBZUAI/Inception42, Apache 2.0, die 32B-Q4-Datei ist ~21 GB groß
+- Falcon-H1-Arabic: starke veröffentlichte Werte, aber keine öffentlichen Gewichte; TII bietet es im Falcon Chat an
+- Qwen3-8B: multilingualer Ansatz mit starkem Arabisch, ~5-6 GB VRAM Q4
+- ALLaM 7B (HUMAIN/SDAIA): Preview unter Apache 2.0 auf Hugging Face; das 34B-Modell betreibt HUMAIN Chat
+- Llama 3.1-8B: Arabisch gehört nicht zu den offiziell unterstützten Sprachen
+- Betrieb mit Ollama (ollama run hf.co/IFM/Jais-3-7B-GGUF) oder vLLM für Arabisch-Inferenz in der Produktion
+- Jais 3 (MBZUAI/Inception42, Abu Dabi), lanzado en octubre de 2026, es nuestra primera elección como LLM local árabe nativo, en tamaños desde 0.9B con licencia Apache 2.0. En GPUs de consumo usa Jais-3-7B (archivo Q4_K_M de ~5.6 GB); en una tarjeta de 24 GB usa Jais-3-32B (~21 GB). Para tareas multil
+- Jais 3 (7B/32B): árabe nativo, lanzado en octubre de 2026 por MBZUAI/Inception42, Apache 2.0, el archivo Q4 del 32B ocupa ~21 GB
+- Falcon-H1-Arabic: puntuaciones publicadas altas, pero sin pesos públicos; TII lo ofrece en Falcon Chat
+- Qwen3-8B: opción multilingüe con fuerte soporte árabe, ~5-6 GB VRAM Q4
+- ALLaM 7B (HUMAIN/SDAIA): preview con Apache 2.0 en Hugging Face; el modelo 34B impulsa HUMAIN Chat
+- Llama 3.1-8B: el árabe no está entre sus idiomas oficialmente admitidos
+- Ejecuta con Ollama (ollama run hf.co/IFM/Jais-3-7B-GGUF) o vLLM para inferencia en árabe en producción
+- Jais 3 (MBZUAI/Inception42, Abou Dabi), sorti en octobre 2026, est notre premier choix de LLM local arabophone natif, à partir de 0,9B sous licence Apache 2.0. Sur GPU grand public, prenez Jais-3-7B (fichier Q4_K_M d\'environ 5,6 Go) ; sur une carte de 24 Go, Jais-3-32B (~21 Go). Pour le multilingue
+- Jais 3 (7B/32B) : arabophone natif, sorti en octobre 2026 par MBZUAI/Inception42, Apache 2.0, le fichier Q4 du 32B pèse ~21 Go
+- Falcon-H1-Arabic : bons scores publiés, mais pas de poids publics ; TII le propose dans Falcon Chat
+- Qwen3-8B : option multilingue avec fort support arabe, ~5-6 Go VRAM Q4
+- ALLaM 7B (HUMAIN/SDAIA) : préversion Apache 2.0 sur Hugging Face ; le modèle 34B fait tourner HUMAIN Chat
+- Llama 3.1-8B : l\'arabe ne fait pas partie des langues officiellement prises en charge
+- Exécutez avec Ollama (ollama run hf.co/IFM/Jais-3-7B-GGUF) ou vLLM pour l\'inférence arabe en production
+- 2026年10月公開のJais 3（MBZUAI/Inception42、アブダビ）が、アラビア語ネイティブのローカルLLMとして当サイトの第一候補です。0.9BからApache 2.0ライセンスで提供されます。コンシューマーGPUではJais-3-7B（Q4_K_Mファイル約5.6 GB）、24 GBカードではJais-3-32B（約21 GB）を使います。多言語用途はQwen3-8Bです。Falcon-H1-Arabicの重みは公開されていません。
+- Jais 3（7B/32B）: アラビア語ネイティブ、2026年10月にMBZUAI/Inception42が公開、Apache 2.0、32BのQ4ファイルは約21 GB
+- Falcon-H1-Arabic: 公開スコアは高いが重みは非公開。TIIがFalcon Chatで提供
+- Qwen3-8B: アラビア語サポートが強い多言語オプション、Q4 ~5-6 GB VRAM
+- ALLaM 7B（HUMAIN/SDAIA）: Hugging FaceでApache 2.0のプレビュー版。34BはHUMAIN Chatを支える
+- Llama 3.1-8B: アラビア語は公式サポート言語に含まれない
+- 本番のアラビア語推論はOllama（ollama run hf.co/IFM/Jais-3-7B-GGUF）またはvLLMで実行
+- Jais 3 (MBZUAI/Inception42, Abu Dhabi), lançado em outubro de 2026, é nossa primeira escolha de LLM local árabe nativo, em tamanhos a partir de 0,9B com licença Apache 2.0. Em GPUs de consumo use o Jais-3-7B (arquivo Q4_K_M de ~5,6 GB); em uma placa de 24 GB, o Jais-3-32B (~21 GB). Para tarefas mult
+- Jais 3 (7B/32B): árabe nativo, lançado em outubro de 2026 pela MBZUAI/Inception42, Apache 2.0, o arquivo Q4 do 32B tem ~21 GB
+- Falcon-H1-Arabic: notas publicadas altas, mas sem pesos públicos; o TII o oferece no Falcon Chat
+- Qwen3-8B: opção multilíngue com forte suporte ao árabe, ~5-6 GB VRAM Q4
+- ALLaM 7B (HUMAIN/SDAIA): preview Apache 2.0 no Hugging Face; o modelo 34B alimenta o HUMAIN Chat
+- Llama 3.1-8B: o árabe não está entre os idiomas oficialmente suportados
+- Rode com Ollama (ollama run hf.co/IFM/Jais-3-7B-GGUF) ou vLLM para inferência em árabe em produção
+- 2026年10月发布的Jais 3（MBZUAI/Inception42，阿布扎比）是我们首推的阿拉伯语原生本地LLM，尺寸从0.9B起，采用Apache 2.0许可证。消费级GPU用Jais-3-7B（Q4_K_M文件约5.6 GB），24 GB显卡用Jais-3-32B（约21 GB）。多语言任务用Qwen3-8B。Falcon-H1-Arabic没有公开权重。
+- Jais 3（7B/32B）：阿拉伯语原生，2026年10月由MBZUAI/Inception42发布，Apache 2.0，32B的Q4文件约21 GB
+- Falcon-H1-Arabic：公布的分数高，但没有公开权重；TII在Falcon Chat中提供
+- Qwen3-8B：具有强阿拉伯语支持的多语言选项，Q4约5-6 GB VRAM
+- ALLaM 7B（HUMAIN/SDAIA）：Hugging Face上有Apache 2.0预览版；34B模型支撑HUMAIN Chat
+- Llama 3.1-8B：阿拉伯语不在其官方支持语言之列
+- 生产环境的阿拉伯语推理可用Ollama（ollama run hf.co/IFM/Jais-3-7B-GGUF）或vLLM
+- 2026년 10월 출시된 Jais 3(MBZUAI/Inception42, 아부다비)는 아랍어 네이티브 로컬 LLM 중 첫 번째 추천 모델이며, 0.9B부터 Apache 2.0 라이선스로 제공됩니다. 소비자용 GPU에서는 Jais-3-7B(Q4_K_M 파일 약 5.6 GB), 24 GB 카드에서는 Jais-3-32B(약 21 GB)를 사용합니다. 다국어 작업에는 Qwen3-8B를 사용합니다. Falcon-H1-Arabic은 공개 가중치가 없습니다.
+- Jais 3(7B/32B): 아랍어 네이티브, 2026년 10월 MBZUAI/Inception42 출시, Apache 2.0, 32B Q4 파일 약 21 GB
+- Falcon-H1-Arabic: 공개 점수는 높지만 공개 가중치 없음, TII가 Falcon Chat에서 제공
+- Qwen3-8B: 강력한 아랍어 지원을 갖춘 다국어 옵션, Q4 ~5-6 GB VRAM
+- ALLaM 7B(HUMAIN/SDAIA): Hugging Face의 Apache 2.0 프리뷰, 34B 모델은 HUMAIN Chat 구동
+- Llama 3.1-8B: 아랍어는 공식 지원 언어가 아님
+- 프로덕션 아랍어 추론은 Ollama(ollama run hf.co/IFM/Jais-3-7B-GGUF) 또는 vLLM으로 실행
+- **Jais 3 (MBZUAI/Inception42, Abu Dabi):** primera elección en árabe nativo, lanzado en octubre de 2026. Seis modelos de lenguaje de 0.9B a un buque insignia MoE de 375B, Apache 2.0. El archivo Q4_K_M del 32B ocupa ~21 GB (GPU de 24 GB, justo); el del 7B, ~5.6 GB.
+- **Falcon-H1-Arabic (TII, Abu Dabi):** anunciado en enero de 2026 en 3B, 7B y 34B, con puntuaciones altas declaradas por el desarrollador. No encontramos pesos descargables en Hugging Face, así que no es una opción on-premise. El Falcon-H1-7B multilingüe de TII sí se puede descargar.
+- **Qwen3-8B (Alibaba Cloud):** Opción multilingüe con fuerte soporte de árabe. Media de 0.786 en HELM Arabic (variante 235B); el 8B cabe en Q4 en ~5-6 GB VRAM. Soporte de 119 idiomas.
+- **ALLaM (HUMAIN/SDAIA, Arabia Saudí):** ALLaM-7B-Instruct-preview está en Hugging Face con Apache 2.0 y un contexto de 4.096 tokens. ALLaM 34B impulsa HUMAIN Chat y no encontramos pesos públicos.
+- **MSA vs. dialecto:** El árabe estándar moderno (MSA) es la variedad mejor cubierta, pero la calidad difiere según el modelo. La cobertura de dialectos varía: prueba tu caso de uso específico con ejemplos reales de tu variedad objetivo.
+- **Despliegue:** los desarrolladores publican archivos GGUF de Jais 3 para llama.cpp y Ollama (ollama run hf.co/IFM/Jais-3-7B-GGUF). ALLaM necesita conversión a GGUF.
+- **Residencia de datos:** ejecutar NLP árabe en local significa que los prompts se procesan en tus propios equipos, lo que ayuda con los requisitos de UAE PDPL, Saudi NDMO y la soberanía de datos del Golfo. El alojamiento local por sí solo no hace que un sistema cumpla la normativa.
+- Jais 3 (Apache 2.0, Abu Dabi, lanzado en octubre de 2026) es nuestra primera elección entre los LLM locales árabes nativos, con Qwen3-8B como alternativa multilingüe para hardware de consumo.
+- IA en árabe en tu propio servidor: Jais 3 para calidad en árabe (el 32B necesita una GPU de 24 GB, el 7B funciona en una GPU gaming normal) o Qwen3-8B si además necesitas otros idiomas.
+- **La soberanía de datos es el segundo factor.** Los reguladores del Golfo (PDPL de EAU, NDMO de Arabia Saudí) restringen las transferencias transfronterizas de datos personales. Enviar datos de clientes o pacientes árabes a APIs en la nube alojadas en EE. UU. crea riesgo de transferencia. Al ejecuta
+- **La brecha de calidad del "inglés traducido".** Muchos LLM de propósito general afirman tener soporte de árabe, pero fueron ajustados principalmente con datos de inglés traducido. La tokenización del árabe puede ser ineficiente (un tokenizador puede dividir las palabras árabes en muchos fragmentos 
+- Árbol de decisión para elegir un LLM local árabe: Jais-3-32B para calidad en árabe en GPU de 24 GB (~21 GB), Jais-3-7B para GPUs de consumo (~5.6 GB), Qwen3-8B para uso multilingüe (~5-6 GB) o Gemma 3 4B como opción multilingüe más pequeña (~3 GB).
+- **1. Jais 3 (7B / 32B) — primera elección en árabe nativo (Apache 2.0).** Desarrollador: Institute of Foundation Models (IFM) de MBZUAI + Inception42, con Cerebras Systems. Lanzado en octubre de 2026, sucede a Jais 30B y a [Jais 2](https://huggingface.co/inception42/Jais-2-8B-Chat) (chat de 8B y 70B
+- **2. Qwen3-8B — opción multilingüe (Alibaba Cloud).** Idiomas: 119 idiomas y dialectos. Benchmark: el mucho mayor Qwen3-235B-A22B fue el mejor modelo de pesos abiertos en HELM Arabic con 0.786 de media; esa puntuación no vale para el 8B, el tamaño para hardware local. Licencia: Apache 2.0. VRAM: Q4_
+- **3. Fanar-2-27B-Instruct — modelo árabe soberano de Catar (Apache 2.0).** Desarrollador: Qatar Computing Research Institute (QCRI), Hamad Bin Khalifa University. Publicado hacia marzo de 2026. Base: preentrenamiento continuado desde Gemma-3-27B-pt; el informe técnico cita un corpus seleccionado de 
+- **4. ALLaM 7B / 34B — modelo nacional saudí (HUMAIN/SDAIA).** [ALLaM-7B-Instruct-preview](https://huggingface.co/humain-ai/ALLaM-7B-Instruct-preview) está publicado en Hugging Face con Apache 2.0 y 4.096 tokens de contexto. El modelo 34B impulsa HUMAIN Chat, lanzado en agosto de 2025; no encontramos
+- **5. Falcon-H1-Arabic — puntuaciones publicadas altas, sin pesos públicos (TII Abu Dabi).** Anunciado en enero de 2026 en [3B, 7B y 34B](https://huggingface.co/blog/tiiuae/falcon-h1-arabic). TII declara en el Open Arabic LLM Leaderboard (OALL) un 71.7 % para el 7B y cerca del 75 % para el 34B. No en
+- **6. Gemma 3 (4B/12B) — multilingüe con árabe (Google).** Idiomas: más de 140. Licencia: Gemma Terms of Use. VRAM: 4B en Q4 ~3 GB; 12B en Q4 ~8 GB. Ideal para: traducción, resumen y documentos en árabe en hardware pequeño.
+- **7. Llama 3.1-8B-Instruct — no recomendado para árabe tal cual (Meta).** La [ficha del modelo de Meta](https://github.com/meta-llama/llama-models/blob/main/models/llama3_1/MODEL_CARD.md) enumera ocho idiomas admitidos y el árabe no está. Licencia: Llama 3.1 Community License. VRAM: Q4_K_M ~5-6 GB. 
+- VRAM de LLM locales árabes con Q4_K_M: Gemma 3 4B ~3 GB, Falcon-H1-7B ~4.6 GB, Jais-3-7B ~5.6 GB, ALLaM 7B y Qwen3-8B ~5-6 GB, Jais-3-32B ~21 GB.
+- RTX 4090 24 GB (Q4 justo), A100/H100 80 GB (FP16)
+- Instala Ollama: curl -fsSL https://ollama.com/install.sh | sh (Linux) o descárgalo de ollama.com (Windows/Mac).
+- Descarga y ejecuta Jais-3-7B: ollama run hf.co/IFM/Jais-3-7B-GGUF — el archivo Q4_K_M ocupa ~5.6 GB. Prueba el árabe con un prompt como "اكتب قصيدة عن أبوظبي" (Escribe un poema sobre Abu Dabi).
+- Descarga Qwen3-8B para multilingüe: ollama pull qwen3:8b — descarga de ~5 GB. Pruébalo tanto en MSA como en tu dialecto objetivo.
+- Para Jais-3-32B en una GPU de 24 GB: ollama run hf.co/IFM/Jais-3-32B-GGUF (archivo Q4_K_M de ~21 GB, así que mantén pequeña la ventana de contexto).
+- Inferencia en producción: usa vLLM para servir APIs en árabe con alto rendimiento. IFM publica una receta de vLLM para Jais 3 (vllm 0.30.0 o posterior) y vLLM admite Qwen3. Expón un endpoint compatible con OpenAI en localhost:8000.
+- **ArabicMMLU:** Tareas de conocimiento académico y profesional en MSA. Un indicador útil para la calidad de bases de conocimiento empresariales y Q&A de documentos.
+- Sí, con modelos de 7B en cuantización Q4. Jais-3-7B y Qwen3-8B necesitan unos 5-6 GB de VRAM, así que un portátil con RTX 4060 (8 GB) puede ejecutarlos. Jais-3-32B necesita una GPU de escritorio de 24 GB o más.
+- Los dos vienen de Abu Dabi. Jais 3 (MBZUAI/Inception42) tiene pesos descargables con Apache 2.0, de 0.9B a un MoE de 375B, así que funciona en tu propio hardware. Falcon-H1-Arabic (TII) es una familia híbrida Mamba-Transformer en 3B, 7B y 34B con puntuaciones publicadas altas, pero no encontramos pe
+- Qwen3 tiene un buen soporte general del árabe (119 idiomas; el modelo de 235B encabezó los pesos abiertos en HELM Arabic). Esa puntuación no se traslada al 8B. Compara Qwen3-8B con Jais-3-7B con tus datos: Jais es la opción centrada en árabe y Qwen3 la multilingüe.
+- ALLaM es una familia saudí centrada en árabe de SDAIA, ahora bajo HUMAIN. ALLaM-7B-Instruct-preview figura en Hugging Face con licencia Apache 2.0, que permite uso comercial; revisa la ficha antes de ponerlo en producción. No encontramos pesos públicos del 34B que impulsa HUMAIN Chat, así que consul
+- Jais 3 (MBZUAI/Inception42, Abu Dabi) es la opción desarrollada en EAU con pesos descargables y se puede desplegar on-premise. Falcon-H1-Arabic también se desarrolló en EAU, pero no encontramos pesos públicos. Las normas de contratación y las revisiones de seguridad deciden qué puede usar un organis
+- System prompt por defecto: "أجب باللغة العربية الفصحى" (Responde en árabe estándar moderno). Para árabe del Golfo (emiratí, saudí, kuwaití), añade frases de ejemplo del dialecto en tu system prompt o haz fine-tuning con datos de dominio. El MSA es la variedad mejor cubierta; la calidad difiere según
+- ¿Puedo ajustar Jais con mis propios datos en árabe?
+- Sí. Jais 3 tiene licencia Apache 2.0, que permite el fine-tuning. Usa LoRA o QLoRA con herramientas como Unsloth o la biblioteca PEFT, tras comprobar que admiten la arquitectura. Falcon-H1-Arabic no tiene pesos públicos que ajustar. Mantener los datos de entrenamiento on-premise reduce el riesgo de 
+- El archivo Q4_K_M de Jais-3-7B ocupa ~5.6 GB, así que basta una GPU de 8 GB con contexto moderado. El de Jais-3-32B ocupa ~21 GB y cabe con poco margen en una GPU de 24 GB como la RTX 4090. El archivo BF16 del 32B ocupa ~70 GB y requiere una GPU de 80 GB o varias GPUs. Consulta nuestra [guía de la c
+- ¿Qué LLM árabes abiertos puedo usar comercialmente?
+- Jais 3, Jais 2, Fanar-2-27B-Instruct, Qwen3-8B y ALLaM-7B-Instruct-preview están publicados con Apache 2.0 en Hugging Face, que permite el uso comercial. Falcon-H1-7B usa la Falcon LLM License, Gemma 3 los Gemma Terms of Use y Llama 3.1 su licencia comunitaria: lee antes esas condiciones. Esto no es
+- ¿Son mejores en árabe los modelos en la nube que los locales?
+- En algunos benchmarks, sí. En HELM Arabic el modelo cerrado Arabic.AI LLM-X obtuvo la media más alta, por delante del mejor de pesos abiertos, Qwen3-235B (0.786). [Artificial Analysis](https://artificialanalysis.ai/models/multilingual/arabic) también mostraba modelos propietarios en lo alto de su ín
+- Comparativa de Jais 3, Qwen3, Fanar-2 y ALLaM como IA local en árabe. Tabla de VRAM, guía de instalación y benchmarks de evaluación de calidad on-premise.
+- Sí, con modelos de 7B en cuantización Q4. Jais-3-7B y Qwen3-8B necesitan unos 5-6 GB de VRAM, así que un portátil con RTX 4060 (8 GB) puede ejecutarlos. Jais-3-32B necesita una GPU de escritorio de 24 GB o más.
+- Los dos vienen de Abu Dabi. Jais 3 (MBZUAI/Inception42) tiene pesos descargables con Apache 2.0, de 0.9B a un MoE de 375B, así que funciona en tu propio hardware. Falcon-H1-Arabic (TII) es una familia híbrida Mamba-Transformer en 3B, 7B y 34B con puntuaciones publicadas altas, pero no encontramos pe
+- Qwen3 tiene un buen soporte general del árabe (119 idiomas; el modelo de 235B encabezó los pesos abiertos en HELM Arabic). Esa puntuación no se traslada al 8B. Compara Qwen3-8B con Jais-3-7B con tus datos: Jais es la opción centrada en árabe y Qwen3 la multilingüe.
+- ALLaM es una familia saudí centrada en árabe de SDAIA, ahora bajo HUMAIN. ALLaM-7B-Instruct-preview figura en Hugging Face con licencia Apache 2.0, que permite uso comercial; revisa la ficha antes de ponerlo en producción. No encontramos pesos públicos del 34B que impulsa HUMAIN Chat, así que consul
+- La escritura árabe requiere una tokenización adecuada para evitar errores a nivel de carácter. Los modelos entrenados de forma nativa en árabe (Jais, Falcon-H1-Arabic) usan tokenizadores optimizados para la morfología árabe. Los modelos multilingües generales pueden tokenizar el árabe de forma inefi
+- Los modelos generan texto en árabe en la dirección correcta de derecha a izquierda — el árabe es bidireccional en Unicode y los modelos producen árabe RTL correcto. La interfaz de tu aplicación debe manejar el renderizado RTL (HTML dir="rtl", CSS direction:rtl). llama.cpp, Ollama y vLLM devuelven te
+- Jais 3 (MBZUAI/Inception42, Abu Dabi) es la opción desarrollada en EAU con pesos descargables y se puede desplegar on-premise. Falcon-H1-Arabic también se desarrolló en EAU, pero no encontramos pesos públicos. Las normas de contratación y las revisiones de seguridad deciden qué puede usar un organis
+- System prompt por defecto: "أجب باللغة العربية الفصحى" (Responde en árabe estándar moderno). Para árabe del Golfo (emiratí, saudí, kuwaití), añade frases de ejemplo del dialecto en tu system prompt o haz fine-tuning con datos de dominio. El MSA es la variedad mejor cubierta; la calidad difiere según
+- ¿Puedo ajustar Jais con mis propios datos en árabe?
+- Sí. Jais 3 tiene licencia Apache 2.0, que permite el fine-tuning. Usa LoRA o QLoRA con herramientas como Unsloth o la biblioteca PEFT, tras comprobar que admiten la arquitectura. Falcon-H1-Arabic no tiene pesos públicos que ajustar. Mantener los datos de entrenamiento on-premise reduce el riesgo de 
+- El archivo Q4_K_M de Jais-3-7B ocupa ~5.6 GB, así que basta una GPU de 8 GB con contexto moderado. El de Jais-3-32B ocupa ~21 GB y cabe con poco margen en una GPU de 24 GB como la RTX 4090. El archivo BF16 del 32B ocupa ~70 GB y requiere una GPU de 80 GB o varias GPUs. Consulta nuestra guía de la ca
+- ¿Qué LLM árabes abiertos puedo usar comercialmente?
+- Jais 3, Jais 2, Fanar-2-27B-Instruct, Qwen3-8B y ALLaM-7B-Instruct-preview están publicados con Apache 2.0 en Hugging Face, que permite el uso comercial. Falcon-H1-7B usa la Falcon LLM License, Gemma 3 los Gemma Terms of Use y Llama 3.1 su licencia comunitaria: lee antes esas condiciones. Esto no es
+- ¿Son mejores en árabe los modelos en la nube que los locales?
+- En algunos benchmarks, sí. En HELM Arabic el modelo cerrado Arabic.AI LLM-X obtuvo la media más alta, por delante del mejor de pesos abiertos, Qwen3-235B (0.786). Artificial Analysis también mostraba modelos propietarios en lo alto de su índice de árabe cuando lo consultamos. Elige un modelo de peso
+- Primera elección en árabe nativo (octubre de 2026). 0.9B-375B, Apache 2.0, MBZUAI/Inception42.
+- Opción multilingüe con árabe. 119 idiomas. Apache 2.0.
+- Modelo árabe soberano de Catar (QCRI/HBKU). Apache 2.0. OALL-v2 69.40.
+- Modelo árabe saudí (HUMAIN/SDAIA). Preview 7B con Apache 2.0.
+- Puntuaciones en árabe publicadas, sin pesos públicos (TII).
+- Modelo multilingüe de Google, más de 140 idiomas con árabe. 4B/12B.
+- El árabe no está admitido oficialmente. Solo base para fine-tuning.
+- Jais 3 (MBZUAI/Inception42, Abou Dabi, Apache 2.0), sorti en octobre 2026, est le premier modèle à essayer pour l\'arabe sur votre propre matériel : Jais-3-7B tient sur un GPU grand public et Jais-3-32B sur une carte de 24 Go. Qwen3-8B convient si vous avez aussi besoin d\'autres langues. TII publie
+- **Jais 3 (MBZUAI/Inception42, Abou Dabi, Apache 2.0), sorti en octobre 2026, est le premier modèle à essayer pour l\'arabe sur votre propre matériel : Jais-3-7B tient sur un GPU grand public et Jais-3-32B sur une carte de 24 Go. Qwen3-8B convient si vous avez aussi besoin d\'autres langues. Falcon-H
+- Jais 3 (MBZUAI/Inception42, Abu Dhabi), released October 2026, is our first pick for an Arabic-native local LLM, in sizes from 0.9B upward under the Apache 2.0 license. On consumer GPUs use Jais-3-7B (Q4_K_M file ~5.6 GB); on a 24 GB card use Jais-3-32B (~21 GB). For multilingual workloads use Qwen3
+- Jais 3 (7B/32B): Arabic-native, released October 2026 by MBZUAI/Inception42, Apache 2.0, the 32B Q4 file is ~21 GB
+- Falcon-H1-Arabic: strong published scores, but no public weights; TII offers it in Falcon Chat
+- Qwen3-8B: multilingual option with strong Arabic, ~5-6 GB VRAM Q4
+- ALLaM 7B (HUMAIN/SDAIA): Apache 2.0 preview on Hugging Face; the 34B model powers HUMAIN Chat
+- Llama 3.1-8B: Arabic is not one of its officially supported languages
+- Run with Ollama (ollama run hf.co/IFM/Jais-3-7B-GGUF) or vLLM for production Arabic inference
+- Jais 3 (MBZUAI/Inception42، أبوظبي)، الصادر في أكتوبر 2026، هو خيارنا الأول كنموذج LLM محلي عربي أصيل، بأحجام تبدأ من 0.9B وبترخيص Apache 2.0. على بطاقات المستهلكين استخدم Jais-3-7B (ملف Q4_K_M بحجم ~5.6 GB)، وعلى بطاقة 24 GB استخدم Jais-3-32B (~21 GB). للمهام متعددة اللغات استخدم Qwen3-8B. ولا تتوف
+- Jais 3 (7B/32B): عربي أصيل، صدر في أكتوبر 2026 من MBZUAI/Inception42، Apache 2.0، وملف Q4 لإصدار 32B بحجم ~21 GB
+- Falcon-H1-Arabic: نتائج منشورة قوية لكن بلا أوزان عامة؛ تقدّمه TII عبر Falcon Chat
+- Qwen3-8B: خيار متعدد اللغات مع دعم عربي قوي، ~5-6 GB VRAM عند Q4
+- ALLaM 7B (HUMAIN/SDAIA): نسخة تجريبية بترخيص Apache 2.0 على Hugging Face؛ ونموذج 34B يُشغِّل HUMAIN Chat
+- Llama 3.1-8B: العربية ليست ضمن لغاته المدعومة رسميًا
+- التشغيل عبر Ollama (ollama run hf.co/IFM/Jais-3-7B-GGUF) أو vLLM للاستدلال العربي في الإنتاج
+- Jais 3 (MBZUAI/Inception42, Abu Dhabi), veröffentlicht im Oktober 2026, ist unsere erste Wahl für ein arabisch-natives lokales LLM, in Größen ab 0,9B unter Apache-2.0-Lizenz. Auf Consumer-GPUs nehmen Sie Jais-3-7B (Q4_K_M-Datei ~5,6 GB), auf einer 24-GB-Karte Jais-3-32B (~21 GB). Für multilinguale A
+- Jais 3 (7B/32B): arabisch-nativ, veröffentlicht im Oktober 2026 von MBZUAI/Inception42, Apache 2.0, die 32B-Q4-Datei ist ~21 GB groß
+- Falcon-H1-Arabic: starke veröffentlichte Werte, aber keine öffentlichen Gewichte; TII bietet es im Falcon Chat an
+- Qwen3-8B: multilingualer Ansatz mit starkem Arabisch, ~5-6 GB VRAM Q4
+- ALLaM 7B (HUMAIN/SDAIA): Preview unter Apache 2.0 auf Hugging Face; das 34B-Modell betreibt HUMAIN Chat
+- Llama 3.1-8B: Arabisch gehört nicht zu den offiziell unterstützten Sprachen
+- Betrieb mit Ollama (ollama run hf.co/IFM/Jais-3-7B-GGUF) oder vLLM für Arabisch-Inferenz in der Produktion
+- Jais 3 (MBZUAI/Inception42, Abu Dabi), lanzado en octubre de 2026, es nuestra primera elección como LLM local árabe nativo, en tamaños desde 0.9B con licencia Apache 2.0. En GPUs de consumo usa Jais-3-7B (archivo Q4_K_M de ~5.6 GB); en una tarjeta de 24 GB usa Jais-3-32B (~21 GB). Para tareas multil
+- Jais 3 (7B/32B): árabe nativo, lanzado en octubre de 2026 por MBZUAI/Inception42, Apache 2.0, el archivo Q4 del 32B ocupa ~21 GB
+- Falcon-H1-Arabic: puntuaciones publicadas altas, pero sin pesos públicos; TII lo ofrece en Falcon Chat
+- Qwen3-8B: opción multilingüe con fuerte soporte árabe, ~5-6 GB VRAM Q4
+- ALLaM 7B (HUMAIN/SDAIA): preview con Apache 2.0 en Hugging Face; el modelo 34B impulsa HUMAIN Chat
+- Llama 3.1-8B: el árabe no está entre sus idiomas oficialmente admitidos
+- Ejecuta con Ollama (ollama run hf.co/IFM/Jais-3-7B-GGUF) o vLLM para inferencia en árabe en producción
+- Jais 3 (MBZUAI/Inception42, Abou Dabi), sorti en octobre 2026, est notre premier choix de LLM local arabophone natif, à partir de 0,9B sous licence Apache 2.0. Sur GPU grand public, prenez Jais-3-7B (fichier Q4_K_M d\'environ 5,6 Go) ; sur une carte de 24 Go, Jais-3-32B (~21 Go). Pour le multilingue
+- Jais 3 (7B/32B) : arabophone natif, sorti en octobre 2026 par MBZUAI/Inception42, Apache 2.0, le fichier Q4 du 32B pèse ~21 Go
+- Falcon-H1-Arabic : bons scores publiés, mais pas de poids publics ; TII le propose dans Falcon Chat
+- Qwen3-8B : option multilingue avec fort support arabe, ~5-6 Go VRAM Q4
+- ALLaM 7B (HUMAIN/SDAIA) : préversion Apache 2.0 sur Hugging Face ; le modèle 34B fait tourner HUMAIN Chat
+- Llama 3.1-8B : l\'arabe ne fait pas partie des langues officiellement prises en charge
+- Exécutez avec Ollama (ollama run hf.co/IFM/Jais-3-7B-GGUF) ou vLLM pour l\'inférence arabe en production
+- 2026年10月公開のJais 3（MBZUAI/Inception42、アブダビ）が、アラビア語ネイティブのローカルLLMとして当サイトの第一候補です。0.9BからApache 2.0ライセンスで提供されます。コンシューマーGPUではJais-3-7B（Q4_K_Mファイル約5.6 GB）、24 GBカードではJais-3-32B（約21 GB）を使います。多言語用途はQwen3-8Bです。Falcon-H1-Arabicの重みは公開されていません。
+- Jais 3（7B/32B）: アラビア語ネイティブ、2026年10月にMBZUAI/Inception42が公開、Apache 2.0、32BのQ4ファイルは約21 GB
+- Falcon-H1-Arabic: 公開スコアは高いが重みは非公開。TIIがFalcon Chatで提供
+- Qwen3-8B: アラビア語サポートが強い多言語オプション、Q4 ~5-6 GB VRAM
+- ALLaM 7B（HUMAIN/SDAIA）: Hugging FaceでApache 2.0のプレビュー版。34BはHUMAIN Chatを支える
+- Llama 3.1-8B: アラビア語は公式サポート言語に含まれない
+- 本番のアラビア語推論はOllama（ollama run hf.co/IFM/Jais-3-7B-GGUF）またはvLLMで実行
+- Jais 3 (MBZUAI/Inception42, Abu Dhabi), lançado em outubro de 2026, é nossa primeira escolha de LLM local árabe nativo, em tamanhos a partir de 0,9B com licença Apache 2.0. Em GPUs de consumo use o Jais-3-7B (arquivo Q4_K_M de ~5,6 GB); em uma placa de 24 GB, o Jais-3-32B (~21 GB). Para tarefas mult
+- Jais 3 (7B/32B): árabe nativo, lançado em outubro de 2026 pela MBZUAI/Inception42, Apache 2.0, o arquivo Q4 do 32B tem ~21 GB
+- Falcon-H1-Arabic: notas publicadas altas, mas sem pesos públicos; o TII o oferece no Falcon Chat
+- Qwen3-8B: opção multilíngue com forte suporte ao árabe, ~5-6 GB VRAM Q4
+- ALLaM 7B (HUMAIN/SDAIA): preview Apache 2.0 no Hugging Face; o modelo 34B alimenta o HUMAIN Chat
+- Llama 3.1-8B: o árabe não está entre os idiomas oficialmente suportados
+- Rode com Ollama (ollama run hf.co/IFM/Jais-3-7B-GGUF) ou vLLM para inferência em árabe em produção
+- 2026年10月发布的Jais 3（MBZUAI/Inception42，阿布扎比）是我们首推的阿拉伯语原生本地LLM，尺寸从0.9B起，采用Apache 2.0许可证。消费级GPU用Jais-3-7B（Q4_K_M文件约5.6 GB），24 GB显卡用Jais-3-32B（约21 GB）。多语言任务用Qwen3-8B。Falcon-H1-Arabic没有公开权重。
+- Jais 3（7B/32B）：阿拉伯语原生，2026年10月由MBZUAI/Inception42发布，Apache 2.0，32B的Q4文件约21 GB
+- Falcon-H1-Arabic：公布的分数高，但没有公开权重；TII在Falcon Chat中提供
+- Qwen3-8B：具有强阿拉伯语支持的多语言选项，Q4约5-6 GB VRAM
+- ALLaM 7B（HUMAIN/SDAIA）：Hugging Face上有Apache 2.0预览版；34B模型支撑HUMAIN Chat
+- Llama 3.1-8B：阿拉伯语不在其官方支持语言之列
+- 生产环境的阿拉伯语推理可用Ollama（ollama run hf.co/IFM/Jais-3-7B-GGUF）或vLLM
+- 2026년 10월 출시된 Jais 3(MBZUAI/Inception42, 아부다비)는 아랍어 네이티브 로컬 LLM 중 첫 번째 추천 모델이며, 0.9B부터 Apache 2.0 라이선스로 제공됩니다. 소비자용 GPU에서는 Jais-3-7B(Q4_K_M 파일 약 5.6 GB), 24 GB 카드에서는 Jais-3-32B(약 21 GB)를 사용합니다. 다국어 작업에는 Qwen3-8B를 사용합니다. Falcon-H1-Arabic은 공개 가중치가 없습니다.
+- Jais 3(7B/32B): 아랍어 네이티브, 2026년 10월 MBZUAI/Inception42 출시, Apache 2.0, 32B Q4 파일 약 21 GB
+- Falcon-H1-Arabic: 공개 점수는 높지만 공개 가중치 없음, TII가 Falcon Chat에서 제공
+- Qwen3-8B: 강력한 아랍어 지원을 갖춘 다국어 옵션, Q4 ~5-6 GB VRAM
+- ALLaM 7B(HUMAIN/SDAIA): Hugging Face의 Apache 2.0 프리뷰, 34B 모델은 HUMAIN Chat 구동
+- Llama 3.1-8B: 아랍어는 공식 지원 언어가 아님
+- 프로덕션 아랍어 추론은 Ollama(ollama run hf.co/IFM/Jais-3-7B-GGUF) 또는 vLLM으로 실행
+- **Jais 3 (MBZUAI/Inception42, Abou Dabi) :** premier choix arabophone natif, sorti en octobre 2026. Six modèles de langage de 0,9B à un fleuron MoE de 375B, Apache 2.0. Le fichier Q4_K_M du 32B pèse ~21 Go (GPU 24 Go, juste) ; celui du 7B ~5,6 Go.
+- **Falcon-H1-Arabic (TII, Abou Dabi) :** annoncé en janvier 2026 en 3B, 7B et 34B, avec des scores élevés déclarés par le développeur. Nous n\'avons trouvé aucun poids téléchargeable sur Hugging Face : ce n\'est donc pas une option sur site. Le Falcon-H1-7B multilingue de TII est téléchargeable.
+- **Qwen3-8B (Alibaba Cloud) :** Option multilingue avec un fort support arabe. Moyenne de 0,786 sur HELM Arabic (variante 235B) ; la version 8B tient en Q4 dans ~5-6 GB VRAM. Support de 119 langues.
+- **ALLaM (HUMAIN/SDAIA, Arabie saoudite) :** ALLaM-7B-Instruct-preview est sur Hugging Face sous Apache 2.0, avec un contexte de 4 096 tokens. ALLaM 34B fait tourner HUMAIN Chat ; nous n\'avons pas trouvé de poids publics.
+- **MSA vs. dialecte :** L\'arabe standard moderne (MSA) est la variété la mieux couverte, mais la qualité diffère selon le modèle. La couverture des dialectes varie — testez votre cas d\'usage spécifique avec de vrais exemples de votre variété cible.
+- **Déploiement :** les développeurs publient des fichiers GGUF de Jais 3 pour llama.cpp et Ollama (ollama run hf.co/IFM/Jais-3-7B-GGUF). ALLaM nécessite une conversion GGUF.
+- **Résidence des données :** exécuter le NLP arabe en local signifie que les requêtes sont traitées sur vos propres machines, ce qui aide pour les exigences UAE PDPL, Saudi NDMO et la souveraineté des données dans le Golfe. L\'hébergement local à lui seul ne rend pas un système conforme.
+- Jais 3 (Apache 2.0, Abou Dabi, sorti en octobre 2026) est notre premier choix parmi les LLM locaux arabophones natifs, avec Qwen3-8B comme alternative multilingue pour le matériel grand public.
+- Une IA arabe sur votre propre serveur : Jais 3 pour la qualité en arabe (le 32B exige un GPU de 24 Go, le 7B tourne sur un GPU gaming courant), ou Qwen3-8B si vous avez aussi besoin d\'autres langues.
+- **La souveraineté des données est le deuxième moteur.** Les régulateurs du Golfe (UAE PDPL, NDMO d\'Arabie saoudite) restreignent les transferts transfrontaliers de données personnelles. Envoyer des données arabes de clients ou de patients vers des API cloud hébergées aux États-Unis crée un risque d
+- **L\'écart de qualité de l\'« anglais traduit ».** De nombreux LLM généralistes revendiquent un support arabe mais ont été affinés principalement sur des données anglaises traduites. La tokenisation de l\'arabe peut être inefficace (un tokeniseur peut découper les mots arabes en de nombreux petits f
+- Arbre de décision pour choisir un LLM local arabe : Jais-3-32B pour la qualité en arabe sur GPU 24 Go (~21 Go), Jais-3-7B pour GPU grand public (~5,6 Go), Qwen3-8B pour le multilingue (~5-6 Go) ou Gemma 3 4B comme plus petite option multilingue (~3 Go).
+- **1. Jais 3 (7B / 32B) — premier choix arabophone natif (Apache 2.0).** Développeur : Institute of Foundation Models (IFM) de la MBZUAI + Inception42, avec Cerebras Systems. Sorti en octobre 2026, il succède à Jais 30B et à [Jais 2](https://huggingface.co/inception42/Jais-2-8B-Chat) (chat 8B et 70B,
+- **2. Qwen3-8B — option multilingue (Alibaba Cloud).** Langues : 119 langues et dialectes. Benchmark : le bien plus grand Qwen3-235B-A22B a été le meilleur modèle à poids ouverts sur HELM Arabic avec 0,786 de moyenne ; ce score ne vaut pas pour le 8B, la taille adaptée au matériel local. Licence : Ap
+- **3. Fanar-2-27B-Instruct — modèle arabe souverain du Qatar (Apache 2.0).** Développeur : Qatar Computing Research Institute (QCRI), Hamad Bin Khalifa University. Publié vers mars 2026. Base : pré-entraînement continu à partir de Gemma-3-27B-pt ; le rapport technique cite un corpus sélectionné de 12
+- **4. ALLaM 7B / 34B — modèle national saoudien (HUMAIN/SDAIA).** [ALLaM-7B-Instruct-preview](https://huggingface.co/humain-ai/ALLaM-7B-Instruct-preview) est publié sur Hugging Face sous Apache 2.0, avec 4 096 tokens de contexte. Le modèle 34B fait tourner HUMAIN Chat, lancé en août 2025 ; nous n\'av
+- **5. Falcon-H1-Arabic — bons scores publiés, pas de poids publics (TII Abou Dabi).** Annoncé en janvier 2026 en [3B, 7B et 34B](https://huggingface.co/blog/tiiuae/falcon-h1-arabic). TII annonce sur l\'Open Arabic LLM Leaderboard (OALL) 71,7 % pour le 7B et environ 75 % pour le 34B. Nous n\'avons tro
+- **6. Gemma 3 (4B/12B) — multilingue incluant l\'arabe (Google).** Langues : plus de 140. Licence : Gemma Terms of Use. VRAM : 4B en Q4 ~3 Go ; 12B en Q4 ~8 Go. Idéal pour : traduction, résumé et documents en arabe sur petit matériel.
+- **7. Llama 3.1-8B-Instruct — déconseillé pour l\'arabe en l\'état (Meta).** La [fiche du modèle de Meta](https://github.com/meta-llama/llama-models/blob/main/models/llama3_1/MODEL_CARD.md) liste huit langues prises en charge et l\'arabe n\'y figure pas. Licence : Llama 3.1 Community License. VRAM : 
+- VRAM des LLM locaux arabes en Q4_K_M : Gemma 3 4B ~3 Go, Falcon-H1-7B ~4,6 Go, Jais-3-7B ~5,6 Go, ALLaM 7B et Qwen3-8B ~5-6 Go, Jais-3-32B ~21 Go.
+- RTX 4090 24 GB (Q4 juste), A100/H100 80 GB (FP16)
+- Installez Ollama : curl -fsSL https://ollama.com/install.sh | sh (Linux) ou téléchargez-le sur ollama.com (Windows/Mac).
+- Téléchargez et lancez Jais-3-7B : ollama run hf.co/IFM/Jais-3-7B-GGUF — le fichier Q4_K_M pèse ~5,6 Go. Testez l\'arabe avec un prompt comme « اكتب قصيدة عن أبوظبي » (Écris un poème sur Abou Dabi).
+- Téléchargez Qwen3-8B pour le multilingue : ollama pull qwen3:8b — téléchargement ~5 GB. Testez-le en MSA et dans votre dialecte cible.
+- Pour Jais-3-32B sur un GPU de 24 Go : ollama run hf.co/IFM/Jais-3-32B-GGUF (fichier Q4_K_M de ~21 Go, gardez donc une petite fenêtre de contexte).
+- Inférence en production : utilisez vLLM pour servir des API arabes à haut débit. IFM publie une recette vLLM pour Jais 3 (vllm 0.30.0 ou plus récent), et vLLM prend en charge Qwen3. Exposez un point d\'accès compatible OpenAI sur localhost:8000.
+- **ArabicMMLU :** Tâches de connaissances académiques et professionnelles en MSA. Un indicateur utile pour la qualité des bases de connaissances d\'entreprise et du Q&A documentaire.
+- Oui, pour les modèles 7B en quantification Q4. Jais-3-7B et Qwen3-8B demandent environ 5-6 Go de VRAM : un portable avec RTX 4060 (8 Go) suffit. Jais-3-32B nécessite un GPU de bureau de 24 Go ou plus.
+- Les deux viennent d\'Abou Dabi. Jais 3 (MBZUAI/Inception42) a des poids téléchargeables sous Apache 2.0, de 0,9B à un MoE de 375B : il tourne sur votre matériel. Falcon-H1-Arabic (TII) est une famille hybride Mamba-Transformer en 3B, 7B et 34B aux scores publiés élevés, mais nous n\'avons pas trouvé
+- Qwen3 gère bien l\'arabe en général (119 langues ; le modèle 235B menait les poids ouverts sur HELM Arabic). Ce score ne se transpose pas au 8B. Comparez Qwen3-8B et Jais-3-7B sur vos données : Jais est le choix centré sur l\'arabe, Qwen3 le plus multilingue.
+- ALLaM est une famille saoudienne centrée sur l\'arabe, issue de la SDAIA et désormais sous HUMAIN. ALLaM-7B-Instruct-preview est indiqué sous Apache 2.0 sur Hugging Face, ce qui autorise l\'usage commercial ; vérifiez la fiche avant mise en production. Nous n\'avons pas trouvé de poids publics pour 
+- Jais 3 (MBZUAI/Inception42, Abou Dabi) est l\'option développée aux Émirats avec des poids téléchargeables, déployable sur site. Falcon-H1-Arabic est aussi développé aux Émirats, mais nous n\'avons pas trouvé de poids publics. Les règles d\'achat et les audits de sécurité déterminent ce qu\'un organ
+- System prompt par défaut : « أجب باللغة العربية الفصحى » (Réponds en arabe standard moderne). Pour l\'arabe du Golfe (émirien, saoudien, koweïtien), ajoutez des phrases dialectales en exemple dans votre system prompt ou affinez sur des données de domaine. Le MSA est la variété la mieux couverte ; la
+- Puis-je affiner Jais sur mes propres données arabes ?
+- Oui. Jais 3 est sous Apache 2.0, qui autorise le fine-tuning. Utilisez LoRA ou QLoRA avec Unsloth ou la bibliothèque PEFT, après avoir vérifié la prise en charge de l\'architecture. Falcon-H1-Arabic n\'a pas de poids publics à affiner. Garder les données d\'entraînement sur site réduit le risque lié
+- Le fichier Q4_K_M de Jais-3-7B pèse ~5,6 Go : un GPU de 8 Go suffit avec un contexte modéré. Celui de Jais-3-32B pèse ~21 Go et tient avec peu de marge sur un GPU de 24 Go comme la RTX 4090. Le fichier BF16 du 32B pèse ~70 Go et demande un GPU de 80 Go ou plusieurs GPU. Voir notre [guide du calculat
+- Quels LLM arabes ouverts puis-je utiliser commercialement ?
+- Jais 3, Jais 2, Fanar-2-27B-Instruct, Qwen3-8B et ALLaM-7B-Instruct-preview sont publiés sous Apache 2.0 sur Hugging Face, qui autorise l\'usage commercial. Falcon-H1-7B relève de la Falcon LLM License, Gemma 3 des Gemma Terms of Use et Llama 3.1 de sa licence communautaire : lisez d\'abord ces cond
+- Les modèles cloud sont-ils meilleurs en arabe que les modèles locaux ?
+- Sur certains benchmarks, oui. Sur HELM Arabic, le modèle fermé Arabic.AI LLM-X avait la meilleure moyenne, devant le meilleur modèle à poids ouverts, Qwen3-235B (0,786). [Artificial Analysis](https://artificialanalysis.ai/models/multilingual/arabic) plaçait aussi des modèles propriétaires en tête de
+- Jais 3, Qwen3, Fanar-2 et ALLaM comparés comme IA locale en arabe. Tableau VRAM, guide d\'installation et benchmarks d\'évaluation pour le déploiement sur site.
+- Oui, pour les modèles 7B en quantification Q4. Jais-3-7B et Qwen3-8B demandent environ 5-6 Go de VRAM : un portable avec RTX 4060 (8 Go) suffit. Jais-3-32B nécessite un GPU de bureau de 24 Go ou plus.
+- Les deux viennent d\'Abou Dabi. Jais 3 (MBZUAI/Inception42) a des poids téléchargeables sous Apache 2.0, de 0,9B à un MoE de 375B : il tourne sur votre matériel. Falcon-H1-Arabic (TII) est une famille hybride Mamba-Transformer en 3B, 7B et 34B aux scores publiés élevés, mais nous n\'avons pas trouvé
+- Qwen3 gère bien l\'arabe en général (119 langues ; le modèle 235B menait les poids ouverts sur HELM Arabic). Ce score ne se transpose pas au 8B. Comparez Qwen3-8B et Jais-3-7B sur vos données : Jais est le choix centré sur l\'arabe, Qwen3 le plus multilingue.
+- ALLaM est une famille saoudienne centrée sur l\'arabe, issue de la SDAIA et désormais sous HUMAIN. ALLaM-7B-Instruct-preview est indiqué sous Apache 2.0 sur Hugging Face, ce qui autorise l\'usage commercial ; vérifiez la fiche avant mise en production. Nous n\'avons pas trouvé de poids publics pour 
+- L\'écriture arabe nécessite une tokenisation appropriée pour éviter les erreurs au niveau des caractères. Les modèles entraînés nativement sur l\'arabe (Jais, Falcon-H1-Arabic) utilisent des tokeniseurs optimisés pour la morphologie arabe. Les modèles multilingues généralistes peuvent tokeniser l\'a
+- Les modèles génèrent le texte arabe dans la bonne direction de droite à gauche — l\'arabe est bidirectionnel en Unicode et les modèles produisent un arabe RTL correct. L\'interface de votre application doit gérer le rendu RTL (HTML dir="rtl", CSS direction:rtl). llama.cpp, Ollama et vLLM renvoient c
+- Jais 3 (MBZUAI/Inception42, Abou Dabi) est l\'option développée aux Émirats avec des poids téléchargeables, déployable sur site. Falcon-H1-Arabic est aussi développé aux Émirats, mais nous n\'avons pas trouvé de poids publics. Les règles d\'achat et les audits de sécurité déterminent ce qu\'un organ
+- System prompt par défaut : « أجب باللغة العربية الفصحى » (Réponds en arabe standard moderne). Pour l\'arabe du Golfe (émirien, saoudien, koweïtien), ajoutez des phrases dialectales en exemple dans votre system prompt ou affinez sur des données de domaine. Le MSA est la variété la mieux couverte ; la
+- Puis-je affiner Jais sur mes propres données arabes ?
+- Oui. Jais 3 est sous Apache 2.0, qui autorise le fine-tuning. Utilisez LoRA ou QLoRA avec Unsloth ou la bibliothèque PEFT, après avoir vérifié la prise en charge de l\'architecture. Falcon-H1-Arabic n\'a pas de poids publics à affiner. Garder les données d\'entraînement sur site réduit le risque lié
+- Le fichier Q4_K_M de Jais-3-7B pèse ~5,6 Go : un GPU de 8 Go suffit avec un contexte modéré. Celui de Jais-3-32B pèse ~21 Go et tient avec peu de marge sur un GPU de 24 Go comme la RTX 4090. Le fichier BF16 du 32B pèse ~70 Go et demande un GPU de 80 Go ou plusieurs GPU. Voir notre guide du calculate
+- Quels LLM arabes ouverts puis-je utiliser commercialement ?
+- Jais 3, Jais 2, Fanar-2-27B-Instruct, Qwen3-8B et ALLaM-7B-Instruct-preview sont publiés sous Apache 2.0 sur Hugging Face, qui autorise l\'usage commercial. Falcon-H1-7B relève de la Falcon LLM License, Gemma 3 des Gemma Terms of Use et Llama 3.1 de sa licence communautaire : lisez d\'abord ces cond
+- Les modèles cloud sont-ils meilleurs en arabe que les modèles locaux ?
+- Sur certains benchmarks, oui. Sur HELM Arabic, le modèle fermé Arabic.AI LLM-X avait la meilleure moyenne, devant le meilleur modèle à poids ouverts, Qwen3-235B (0,786). Artificial Analysis plaçait aussi des modèles propriétaires en tête de son indice arabe lors de notre consultation. Choisissez un 
+- Premier choix arabophone natif (octobre 2026). 0,9B-375B, Apache 2.0, MBZUAI/Inception42.
+- Option multilingue avec l\'arabe. 119 langues. Apache 2.0.
+- Modèle arabe souverain du Qatar (QCRI/HBKU). Apache 2.0. OALL-v2 69,40.
+- Modèle arabe saoudien (HUMAIN/SDAIA). Préversion 7B sous Apache 2.0.
+- Scores arabes publiés, pas de poids publics (TII).
+- Modèle multilingue de Google, plus de 140 langues dont l\'arabe. 4B/12B.
+- Arabe non pris en charge officiellement. Base de fine-tuning uniquement.
+- Jais 3（MBZUAI/Inception42、アブダビ、Apache 2.0）は2026年10月に公開され、自分のハードウェアでアラビア語を扱うならまず試したいモデルです。Jais-3-7Bはコンシューマー向けGPUに、Jais-3-32Bは24 GBのカードに収まります。他の言語も必要ならQwen3-8Bを選びます。TIIはFalcon-H1-Arabicの高いスコアを公開していますが、ダウンロードできる重みは見つかりませんでした。本ガイドではモデルを比較し、VRAM表と、アラビア語ローカルAIの導入・評価方法を示します。
+- **Jais 3（MBZUAI/Inception42、アブダビ、Apache 2.0）は2026年10月に公開され、自分のハードウェアでアラビア語を扱うならまず試したいモデルです。Jais-3-7Bはコンシューマー向けGPUに、Jais-3-32Bは24 GBのカードに収まります。他の言語も必要ならQwen3-8Bを選びます。Falcon-H1-Arabic: 公開スコアは高いが重みは非公開。TIIがFalcon Chatで提供。**
+- Jais 3 (MBZUAI/Inception42, Abu Dhabi), released October 2026, is our first pick for an Arabic-native local LLM, in sizes from 0.9B upward under the Apache 2.0 license. On consumer GPUs use Jais-3-7B (Q4_K_M file ~5.6 GB); on a 24 GB card use Jais-3-32B (~21 GB). For multilingual workloads use Qwen3
+- Jais 3 (7B/32B): Arabic-native, released October 2026 by MBZUAI/Inception42, Apache 2.0, the 32B Q4 file is ~21 GB
+- Falcon-H1-Arabic: strong published scores, but no public weights; TII offers it in Falcon Chat
+- Qwen3-8B: multilingual option with strong Arabic, ~5-6 GB VRAM Q4
+- ALLaM 7B (HUMAIN/SDAIA): Apache 2.0 preview on Hugging Face; the 34B model powers HUMAIN Chat
+- Llama 3.1-8B: Arabic is not one of its officially supported languages
+- Run with Ollama (ollama run hf.co/IFM/Jais-3-7B-GGUF) or vLLM for production Arabic inference
+- Jais 3 (MBZUAI/Inception42، أبوظبي)، الصادر في أكتوبر 2026، هو خيارنا الأول كنموذج LLM محلي عربي أصيل، بأحجام تبدأ من 0.9B وبترخيص Apache 2.0. على بطاقات المستهلكين استخدم Jais-3-7B (ملف Q4_K_M بحجم ~5.6 GB)، وعلى بطاقة 24 GB استخدم Jais-3-32B (~21 GB). للمهام متعددة اللغات استخدم Qwen3-8B. ولا تتوف
+- Jais 3 (7B/32B): عربي أصيل، صدر في أكتوبر 2026 من MBZUAI/Inception42، Apache 2.0، وملف Q4 لإصدار 32B بحجم ~21 GB
+- Falcon-H1-Arabic: نتائج منشورة قوية لكن بلا أوزان عامة؛ تقدّمه TII عبر Falcon Chat
+- Qwen3-8B: خيار متعدد اللغات مع دعم عربي قوي، ~5-6 GB VRAM عند Q4
+- ALLaM 7B (HUMAIN/SDAIA): نسخة تجريبية بترخيص Apache 2.0 على Hugging Face؛ ونموذج 34B يُشغِّل HUMAIN Chat
+- Llama 3.1-8B: العربية ليست ضمن لغاته المدعومة رسميًا
+- التشغيل عبر Ollama (ollama run hf.co/IFM/Jais-3-7B-GGUF) أو vLLM للاستدلال العربي في الإنتاج
+- Jais 3 (MBZUAI/Inception42, Abu Dhabi), veröffentlicht im Oktober 2026, ist unsere erste Wahl für ein arabisch-natives lokales LLM, in Größen ab 0,9B unter Apache-2.0-Lizenz. Auf Consumer-GPUs nehmen Sie Jais-3-7B (Q4_K_M-Datei ~5,6 GB), auf einer 24-GB-Karte Jais-3-32B (~21 GB). Für multilinguale A
+- Jais 3 (7B/32B): arabisch-nativ, veröffentlicht im Oktober 2026 von MBZUAI/Inception42, Apache 2.0, die 32B-Q4-Datei ist ~21 GB groß
+- Falcon-H1-Arabic: starke veröffentlichte Werte, aber keine öffentlichen Gewichte; TII bietet es im Falcon Chat an
+- Qwen3-8B: multilingualer Ansatz mit starkem Arabisch, ~5-6 GB VRAM Q4
+- ALLaM 7B (HUMAIN/SDAIA): Preview unter Apache 2.0 auf Hugging Face; das 34B-Modell betreibt HUMAIN Chat
+- Llama 3.1-8B: Arabisch gehört nicht zu den offiziell unterstützten Sprachen
+- Betrieb mit Ollama (ollama run hf.co/IFM/Jais-3-7B-GGUF) oder vLLM für Arabisch-Inferenz in der Produktion
+- Jais 3 (MBZUAI/Inception42, Abu Dabi), lanzado en octubre de 2026, es nuestra primera elección como LLM local árabe nativo, en tamaños desde 0.9B con licencia Apache 2.0. En GPUs de consumo usa Jais-3-7B (archivo Q4_K_M de ~5.6 GB); en una tarjeta de 24 GB usa Jais-3-32B (~21 GB). Para tareas multil
+- Jais 3 (7B/32B): árabe nativo, lanzado en octubre de 2026 por MBZUAI/Inception42, Apache 2.0, el archivo Q4 del 32B ocupa ~21 GB
+- Falcon-H1-Arabic: puntuaciones publicadas altas, pero sin pesos públicos; TII lo ofrece en Falcon Chat
+- Qwen3-8B: opción multilingüe con fuerte soporte árabe, ~5-6 GB VRAM Q4
+- ALLaM 7B (HUMAIN/SDAIA): preview con Apache 2.0 en Hugging Face; el modelo 34B impulsa HUMAIN Chat
+- Llama 3.1-8B: el árabe no está entre sus idiomas oficialmente admitidos
+- Ejecuta con Ollama (ollama run hf.co/IFM/Jais-3-7B-GGUF) o vLLM para inferencia en árabe en producción
+- Jais 3 (MBZUAI/Inception42, Abou Dabi), sorti en octobre 2026, est notre premier choix de LLM local arabophone natif, à partir de 0,9B sous licence Apache 2.0. Sur GPU grand public, prenez Jais-3-7B (fichier Q4_K_M d\'environ 5,6 Go) ; sur une carte de 24 Go, Jais-3-32B (~21 Go). Pour le multilingue
+- Jais 3 (7B/32B) : arabophone natif, sorti en octobre 2026 par MBZUAI/Inception42, Apache 2.0, le fichier Q4 du 32B pèse ~21 Go
+- Falcon-H1-Arabic : bons scores publiés, mais pas de poids publics ; TII le propose dans Falcon Chat
+- Qwen3-8B : option multilingue avec fort support arabe, ~5-6 Go VRAM Q4
+- ALLaM 7B (HUMAIN/SDAIA) : préversion Apache 2.0 sur Hugging Face ; le modèle 34B fait tourner HUMAIN Chat
+- Llama 3.1-8B : l\'arabe ne fait pas partie des langues officiellement prises en charge
+- Exécutez avec Ollama (ollama run hf.co/IFM/Jais-3-7B-GGUF) ou vLLM pour l\'inférence arabe en production
+- 2026年10月公開のJais 3（MBZUAI/Inception42、アブダビ）が、アラビア語ネイティブのローカルLLMとして当サイトの第一候補です。0.9BからApache 2.0ライセンスで提供されます。コンシューマーGPUではJais-3-7B（Q4_K_Mファイル約5.6 GB）、24 GBカードではJais-3-32B（約21 GB）を使います。多言語用途はQwen3-8Bです。Falcon-H1-Arabicの重みは公開されていません。
+- Jais 3（7B/32B）: アラビア語ネイティブ、2026年10月にMBZUAI/Inception42が公開、Apache 2.0、32BのQ4ファイルは約21 GB
+- Falcon-H1-Arabic: 公開スコアは高いが重みは非公開。TIIがFalcon Chatで提供
+- Qwen3-8B: アラビア語サポートが強い多言語オプション、Q4 ~5-6 GB VRAM
+- ALLaM 7B（HUMAIN/SDAIA）: Hugging FaceでApache 2.0のプレビュー版。34BはHUMAIN Chatを支える
+- Llama 3.1-8B: アラビア語は公式サポート言語に含まれない
+- 本番のアラビア語推論はOllama（ollama run hf.co/IFM/Jais-3-7B-GGUF）またはvLLMで実行
+- Jais 3 (MBZUAI/Inception42, Abu Dhabi), lançado em outubro de 2026, é nossa primeira escolha de LLM local árabe nativo, em tamanhos a partir de 0,9B com licença Apache 2.0. Em GPUs de consumo use o Jais-3-7B (arquivo Q4_K_M de ~5,6 GB); em uma placa de 24 GB, o Jais-3-32B (~21 GB). Para tarefas mult
+- Jais 3 (7B/32B): árabe nativo, lançado em outubro de 2026 pela MBZUAI/Inception42, Apache 2.0, o arquivo Q4 do 32B tem ~21 GB
+- Falcon-H1-Arabic: notas publicadas altas, mas sem pesos públicos; o TII o oferece no Falcon Chat
+- Qwen3-8B: opção multilíngue com forte suporte ao árabe, ~5-6 GB VRAM Q4
+- ALLaM 7B (HUMAIN/SDAIA): preview Apache 2.0 no Hugging Face; o modelo 34B alimenta o HUMAIN Chat
+- Llama 3.1-8B: o árabe não está entre os idiomas oficialmente suportados
+- Rode com Ollama (ollama run hf.co/IFM/Jais-3-7B-GGUF) ou vLLM para inferência em árabe em produção
+- 2026年10月发布的Jais 3（MBZUAI/Inception42，阿布扎比）是我们首推的阿拉伯语原生本地LLM，尺寸从0.9B起，采用Apache 2.0许可证。消费级GPU用Jais-3-7B（Q4_K_M文件约5.6 GB），24 GB显卡用Jais-3-32B（约21 GB）。多语言任务用Qwen3-8B。Falcon-H1-Arabic没有公开权重。
+- Jais 3（7B/32B）：阿拉伯语原生，2026年10月由MBZUAI/Inception42发布，Apache 2.0，32B的Q4文件约21 GB
+- Falcon-H1-Arabic：公布的分数高，但没有公开权重；TII在Falcon Chat中提供
+- Qwen3-8B：具有强阿拉伯语支持的多语言选项，Q4约5-6 GB VRAM
+- ALLaM 7B（HUMAIN/SDAIA）：Hugging Face上有Apache 2.0预览版；34B模型支撑HUMAIN Chat
+- Llama 3.1-8B：阿拉伯语不在其官方支持语言之列
+- 生产环境的阿拉伯语推理可用Ollama（ollama run hf.co/IFM/Jais-3-7B-GGUF）或vLLM
+- 2026년 10월 출시된 Jais 3(MBZUAI/Inception42, 아부다비)는 아랍어 네이티브 로컬 LLM 중 첫 번째 추천 모델이며, 0.9B부터 Apache 2.0 라이선스로 제공됩니다. 소비자용 GPU에서는 Jais-3-7B(Q4_K_M 파일 약 5.6 GB), 24 GB 카드에서는 Jais-3-32B(약 21 GB)를 사용합니다. 다국어 작업에는 Qwen3-8B를 사용합니다. Falcon-H1-Arabic은 공개 가중치가 없습니다.
+- Jais 3(7B/32B): 아랍어 네이티브, 2026년 10월 MBZUAI/Inception42 출시, Apache 2.0, 32B Q4 파일 약 21 GB
+- Falcon-H1-Arabic: 공개 점수는 높지만 공개 가중치 없음, TII가 Falcon Chat에서 제공
+- Qwen3-8B: 강력한 아랍어 지원을 갖춘 다국어 옵션, Q4 ~5-6 GB VRAM
+- ALLaM 7B(HUMAIN/SDAIA): Hugging Face의 Apache 2.0 프리뷰, 34B 모델은 HUMAIN Chat 구동
+- Llama 3.1-8B: 아랍어는 공식 지원 언어가 아님
+- 프로덕션 아랍어 추론은 Ollama(ollama run hf.co/IFM/Jais-3-7B-GGUF) 또는 vLLM으로 실행
+- **Jais 3（MBZUAI/Inception42、アブダビ）:** アラビア語ネイティブの第一候補、2026年10月公開。0.9Bから375BのMoE旗艦まで6つの言語モデル、Apache 2.0。32BのQ4_K_Mファイルは約21 GB（24 GB GPUでは余裕が少ない）、7Bは約5.6 GB。
+- **Falcon-H1-Arabic（TII、アブダビ）:** 2026年1月に3B・7B・34Bで発表され、開発元発表のスコアは高水準です。Hugging Faceでダウンロードできる重みは見つからず、オンプレミスの選択肢にはなりません。TIIの多言語モデルFalcon-H1-7Bはダウンロードできます。
+- **Qwen3-8B（Alibaba Cloud）:** アラビア語サポートが強い多言語オプション。HELM Arabicで平均0.786（235B版）；8BはQ4で ~5-6 GB VRAM に収まる。119言語サポート。
+- **ALLaM（HUMAIN/SDAIA、サウジアラビア）:** ALLaM-7B-Instruct-previewはHugging FaceでApache 2.0として公開され、コンテキストは4,096トークンです。ALLaM 34BはHUMAIN Chatを支えており、公開重みは見つかりませんでした。
+- **MSA対方言:** 現代標準アラビア語（MSA）は最もカバーされている変種ですが、品質はモデルによって異なります。方言のカバー範囲はさまざま — 対象とする方言の実例で自分のユースケースをテストしてください。
+- **デプロイ:** 開発元がllama.cppとOllama向けにJais 3のGGUFを公開しています（ollama run hf.co/IFM/Jais-3-7B-GGUF）。ALLaMはGGUFへの変換が必要です。
+- **データの所在:** アラビア語NLPをローカルで実行すると、プロンプトは自社のマシン上で処理されます。UAE PDPL、Saudi NDMO、湾岸のデータ主権の要件への対応に役立ちますが、ローカルホスティングだけで準拠になるわけではありません。
+- Jais 3（Apache 2.0、アブダビ、2026年10月公開）はアラビア語ネイティブのローカルLLMの第一候補で、コンシューマー機向けの多言語の代替はQwen3-8Bです。
+- 自分のサーバーで動くアラビア語AI: アラビア語の品質ならJais 3（32Bは24 GB GPU、7Bは一般的なゲーミングGPU）、他の言語も必要ならQwen3-8B。
+- **データ主権が2番目の推進力です。** 湾岸地域の規制当局（UAE PDPL、サウジアラビアNDMO）は国境を越えた個人データの移転を制限しています。アラビア語の顧客データや患者データを米国でホストされたクラウドAPIに送ると移転リスクが生じます。アラビア語NLPをローカルで実行すれば、推論のためにそのデータを国外へ送る必要がなくなります。当社の[UAE PDPLデータ主権ガイド](/ja/local-llms/uae-pdpl-data-sovereignty-local-ai-2026)をご覧ください。
+- **「翻訳英語」の品質ギャップ。** 多くの汎用LLMはアラビア語サポートを謳いますが、主に翻訳された英語データでファインチューニングされたものです。アラビア語のトークン化は非効率になり得ます（トークナイザーがアラビア語の単語を多数の小さな断片に分割することがあります）。JaisやFalcon-H1-Arabicのような真にバイリンガルなモデルは、アラビア語コーパスでネイティブに訓練されています。
+- アラビア語ローカルLLM選びの決定木：24 GB GPUでアラビア語品質ならJais-3-32B（約21 GB）、コンシューマーGPUならJais-3-7B（約5.6 GB）、多言語ならQwen3-8B（約5〜6 GB）、最小の多言語モデルならGemma 3 4B（約3 GB）。
+- **1. Jais 3（7B / 32B）— アラビア語ネイティブの第一候補（Apache 2.0）。** 開発元: MBZUAIのInstitute of Foundation Models（IFM）とInception42、Cerebras Systemsが協力。2026年10月公開で、Jais 30Bと[Jais 2](https://huggingface.co/inception42/Jais-2-8B-Chat)（8B・70Bのチャット版、Apache 2.0、2025年12月、引き続き入手可能）の後継です。ラインナップは0.9Bから375B（アクティブ23B）のMoE旗艦まで6つ
+- **2. Qwen3-8B — 多言語の選択肢（Alibaba Cloud）。** 119の言語・方言に対応。ベンチマーク: はるかに大きいQwen3-235B-A22BがHELM Arabicで平均0.786、オープンウェイトで最高でした。このスコアはローカル向けサイズの8Bには当てはまりません。ライセンス: Apache 2.0。VRAM: Q4_K_M 約5〜6 GB。適した用途: アラビア語、英語、他言語を1モデルで扱うチーム（ollama pull qwen3:8b）。
+- **3. Fanar-2-27B-Instruct — カタールのソブリンアラビア語モデル（Apache 2.0）。** 開発元: Qatar Computing Research Institute（QCRI）、ハマド・ビン・ハリーファ大学。2026年3月頃公開。Gemma-3-27B-ptから継続事前学習し、技術報告書は厳選した120Bトークンのコーパスを挙げています。コンテキスト32,768トークン。現代標準アラビア語と湾岸・レバント・エジプト方言に対応し、ツール呼び出しと選択式の思考モードを備えます。開発元発表: OALL-v2 69.40、ArabicMMLU 74.67、Beleb
+- **4. ALLaM 7B / 34B — サウジの国家モデル（HUMAIN/SDAIA）。** [ALLaM-7B-Instruct-preview](https://huggingface.co/humain-ai/ALLaM-7B-Instruct-preview)はHugging FaceでApache 2.0として公開され、コンテキストは4,096トークンです。34Bは2025年8月に公開されたHUMAIN Chatを支えており、34Bの公開重みは見つかりませんでした。ALLaM-2-7B-Instructは2024年9月からMicrosoft Azure AIで利用できます。適した
+- **5. Falcon-H1-Arabic — 公開スコアは高いが重みは非公開（TII アブダビ）。** 2026年1月に[3B・7B・34B](https://huggingface.co/blog/tiiuae/falcon-h1-arabic)が発表されました。TIIはOpen Arabic LLM Leaderboard（OALL）で7Bが71.7%、34Bが約75%と発表しています。Hugging Faceのtiiuaeアカウントにダウンロード可能な重みは見つからず、TIIはFalcon Chatで提供しています。ローカル用途にはTIIが[Falcon-H1-7B-Instruct 
+- **6. Gemma 3（4B/12B）— アラビア語を含む多言語（Google）。** 140以上の言語。ライセンス: Gemma Terms of Use。VRAM: 4BはQ4で約3 GB、12Bは約8 GB。適した用途: 小型ハードウェアでの翻訳、要約、アラビア語文書処理。
+- **7. Llama 3.1-8B-Instruct — そのままではアラビア語に推奨しない（Meta）。** [Metaのモデルカード](https://github.com/meta-llama/llama-models/blob/main/models/llama3_1/MODEL_CARD.md)の対応8言語にアラビア語は含まれません。ライセンス: Llama 3.1 Community License。VRAM: Q4_K_M 約5〜6 GB。独自のアラビア語ファインチューニングと安全性テストの土台としてのみ検討してください。
+- Q4_K_MでのVRAM: Gemma 3 4B 約3 GB、Falcon-H1-7B 約4.6 GB、Jais-3-7B 約5.6 GB、ALLaM 7BとQwen3-8B 約5〜6 GB、Jais-3-32B 約21 GB。
+- RTX 4090 24 GB (Q4 tight), A100/H100 80 GB (FP16)
+- Ollamaをインストール: curl -fsSL https://ollama.com/install.sh | sh（Linux）、またはollama.comからダウンロード（Windows/Mac）。
+- Jais-3-7Bを取得して実行: ollama run hf.co/IFM/Jais-3-7B-GGUF — Q4_K_Mファイルは約5.6 GB。"اكتب قصيدة عن أبوظبي"（アブダビについて詩を書いて）などのプロンプトで試します。
+- 多言語向けにQwen3-8Bをプル：ollama pull qwen3:8b — ~5 GB のダウンロード。MSAと対象の方言の両方でテストしてください。
+- 24 GB GPUでJais-3-32B: ollama run hf.co/IFM/Jais-3-32B-GGUF（Q4_K_Mファイルは約21 GBなのでコンテキストは小さめに）。
+- 本番推論: 高スループットのアラビア語APIにはvLLMを使います。IFMはJais 3用のvLLMレシピ（vllm 0.30.0以降）を公開しており、vLLMはQwen3にも対応します。localhost:8000でOpenAI互換エンドポイントを公開します。
+- **ArabicMMLU:** MSAでの学術・専門知識タスク。エンタープライズのナレッジベースや文書Q&Aの品質を測る有用な指標。
+- はい、Q4量子化の7Bクラスなら可能です。Jais-3-7BとQwen3-8Bは約5〜6 GBのVRAMで動くため、RTX 4060（8 GB）搭載ノートで実行できます。Jais-3-32Bには24 GB以上のデスクトップGPUが必要です。
+- どちらもアブダビ発です。Jais 3（MBZUAI/Inception42）は0.9Bから375BのMoEまでApache 2.0の重みをダウンロードでき、自社ハードウェアで動きます。Falcon-H1-Arabic（TII）は3B・7B・34BのハイブリッドMamba-Transformerで公開スコアは高いものの、公開重みは見つかりませんでした。TIIのFalcon Chatで利用できます。
+- Qwen3はアラビア語の一般的な対応が優れています（119言語、235BがHELM Arabicのオープンウェイトで首位）。このスコアは8Bには引き継がれません。自社データでQwen3-8BとJais-3-7Bを比較してください。Jaisはアラビア語重視、Qwen3はより広い多言語対応です。
+- ALLaMはSDAIA発のアラビア語中心のサウジのモデル群で、現在はHUMAIN傘下です。ALLaM-7B-Instruct-previewはHugging FaceでApache 2.0と記載されており商用利用が可能です。導入前にモデルカードを確認してください。HUMAIN Chatを支える34Bの公開重みは見つからなかったため、利用はHUMAINに問い合わせてください。
+- Jais 3（MBZUAI/Inception42、アブダビ）は、重みをダウンロードできるUAE開発の選択肢で、オンプレミスに導入できます。Falcon-H1-ArabicもUAE開発ですが、公開重みは見つかりませんでした。政府機関が使えるものは調達規則とセキュリティ審査で決まります。[UAE PDPLデータ主権ガイド](/ja/local-llms/uae-pdpl-data-sovereignty-local-ai-2026)もご覧ください。
+- デフォルトのシステムプロンプト：「أجب باللغة العربية الفصحى」（現代標準アラビア語で答えて）。湾岸アラビア語（エミラティ、サウジ、クウェート）の場合は、システムプロンプトに方言の例文を追加するか、ドメインデータでファインチューニングします。MSAは最もカバーされている変種ですが、品質はモデルによって異なり、特に方言で差が出ます。本番品質を前提とする前に、5〜10個の方言クエリの例で具体的にテストしてください。
+- 自社のアラビア語データでJaisをファインチューニングできますか？
+- はい。Jais 3はApache 2.0でファインチューニングが可能です。対応を確認したうえで、UnslothやPEFTライブラリでLoRAまたはQLoRAを使います。Falcon-H1-Arabicには調整できる公開重みがありません。学習データをオンプレミスに置くと越境移転のリスクは下がりますが、準拠には法的根拠と安全管理措置も必要です。
+- Jais-3-7BのQ4_K_Mファイルは約5.6 GBで、中程度のコンテキストなら8 GB GPUで足ります。Jais-3-32Bは約21 GBで、RTX 4090などの24 GB GPUに余裕少なく収まります。32BのBF16ファイルは約70 GBで、80 GB GPUか複数GPUが必要です。[VRAM計算ガイド](/ja/local-llms/vram-calculator-local-llm)もご覧ください。
+- 商用利用できるオープンなアラビア語LLMはどれですか？
+- Jais 3、Jais 2、Fanar-2-27B-Instruct、Qwen3-8B、ALLaM-7B-Instruct-previewはHugging FaceでApache 2.0として公開され、商用利用が可能です。Falcon-H1-7BはFalcon LLM License、Gemma 3はGemma Terms of Use、Llama 3.1はコミュニティライセンスなので、先に条件を確認してください。法的助言ではありません。
+- アラビア語はクラウドモデルの方がローカルモデルより優れていますか？
+- 一部のベンチマークではそうです。HELM Arabicでは非公開モデルArabic.AI LLM-Xの平均が最高で、オープンウェイト最高のQwen3-235B（0.786）を上回りました。[Artificial Analysis](https://artificialanalysis.ai/models/multilingual/arabic)のアラビア語指数でも、確認時点では非公開モデルが上位でした。プロンプトを自社ハードウェアに留める必要があるならオープンウェイトを選びます。
+- [Technology Innovation Institute (TII) — Falcon-H1-Arabic announcement, January 5, 2026](https://huggingface.co/blog/tiiuae/falcon-h1-arabic)
+- [Falcon-H1-7B-Instruct GGUF model files](https://huggingface.co/tiiuae/Falcon-H1-7B-Instruct-GGUF)
+- Jais 3 on Hugging Face — [Jais-3-7B](https://huggingface.co/inception42/Jais-3-7B), [Jais-3-7B GGUF](https://huggingface.co/IFM/Jais-3-7B-GGUF), [Jais-3-32B GGUF](https://huggingface.co/IFM/Jais-3-32B-GGUF)
+- [HUMAIN — HUMAIN Chat launch, powered by ALLaM 34B](https://humain.ai/en/news/humain-chat-launch)
+- [ALLaM-7B-Instruct-preview model card](https://huggingface.co/humain-ai/ALLaM-7B-Instruct-preview)
+- [Meta — Llama 3.1 model card](https://github.com/meta-llama/llama-models/blob/main/models/llama3_1/MODEL_CARD.md)
+- アラビア語ローカルAIとしてJais 3、Qwen3、Fanar-2、ALLaMを比較。VRAM表、設定ガイド、オンプレミス向けの品質評価ベンチマーク。
+- はい、Q4量子化の7Bクラスなら可能です。Jais-3-7BとQwen3-8Bは約5〜6 GBのVRAMで動くため、RTX 4060（8 GB）搭載ノートで実行できます。Jais-3-32Bには24 GB以上のデスクトップGPUが必要です。
+- どちらもアブダビ発です。Jais 3（MBZUAI/Inception42）は0.9Bから375BのMoEまでApache 2.0の重みをダウンロードでき、自社ハードウェアで動きます。Falcon-H1-Arabic（TII）は3B・7B・34BのハイブリッドMamba-Transformerで公開スコアは高いものの、公開重みは見つかりませんでした。TIIのFalcon Chatで利用できます。
+- Qwen3はアラビア語の一般的な対応が優れています（119言語、235BがHELM Arabicのオープンウェイトで首位）。このスコアは8Bには引き継がれません。自社データでQwen3-8BとJais-3-7Bを比較してください。Jaisはアラビア語重視、Qwen3はより広い多言語対応です。
+- ALLaMはSDAIA発のアラビア語中心のサウジのモデル群で、現在はHUMAIN傘下です。ALLaM-7B-Instruct-previewはHugging FaceでApache 2.0と記載されており商用利用が可能です。導入前にモデルカードを確認してください。HUMAIN Chatを支える34Bの公開重みは見つからなかったため、利用はHUMAINに問い合わせてください。
+- アラビア文字は文字レベルのエラーを避けるために適切なトークン化が必要です。アラビア語でネイティブに訓練されたモデル（Jais、Falcon-H1-Arabic）は、アラビア語の形態論に最適化されたトークナイザーを使用します。汎用の多言語モデルはアラビア語を非効率にトークン化（語根とパターンの形態論を分割）することがあり、複雑なアラビア語テキストで品質が低下します。本番デプロイ前に実際の入力データでテストしてください。
+- モデルは正しい右から左の方向でアラビア語テキストを生成します — アラビア語はUnicodeで双方向であり、モデルは適切なRTLアラビア語を生成します。アプリケーションのインターフェースがRTLレンダリング（HTML dir="rtl"、CSS direction:rtl）を扱う必要があります。llama.cpp、Ollama、vLLMはUnicodeのアラビア語テキストを正しく返します；方向はUIレイヤーが扱います。
+- Jais 3（MBZUAI/Inception42、アブダビ）は、重みをダウンロードできるUAE開発の選択肢で、オンプレミスに導入できます。Falcon-H1-ArabicもUAE開発ですが、公開重みは見つかりませんでした。政府機関が使えるものは調達規則とセキュリティ審査で決まります。UAE PDPLデータ主権ガイドもご覧ください。
+- デフォルトのシステムプロンプト：「أجب باللغة العربية الفصحى」（現代標準アラビア語で答えて）。湾岸アラビア語（エミラティ、サウジ、クウェート）の場合は、システムプロンプトに方言の例文を追加するか、ドメインデータでファインチューニングします。MSAは最もカバーされている変種ですが、品質はモデルによって異なり、特に方言で差が出ます。本番品質を前提とする前に、5〜10個の方言クエリの例で具体的にテストしてください。
+- 自社のアラビア語データでJaisをファインチューニングできますか？
+- はい。Jais 3はApache 2.0でファインチューニングが可能です。対応を確認したうえで、UnslothやPEFTライブラリでLoRAまたはQLoRAを使います。Falcon-H1-Arabicには調整できる公開重みがありません。学習データをオンプレミスに置くと越境移転のリスクは下がりますが、準拠には法的根拠と安全管理措置も必要です。
+- Jais-3-7BのQ4_K_Mファイルは約5.6 GBで、中程度のコンテキストなら8 GB GPUで足ります。Jais-3-32Bは約21 GBで、RTX 4090などの24 GB GPUに余裕少なく収まります。32BのBF16ファイルは約70 GBで、80 GB GPUか複数GPUが必要です。VRAM計算ガイドもご覧ください。
+- 商用利用できるオープンなアラビア語LLMはどれですか？
+- Jais 3、Jais 2、Fanar-2-27B-Instruct、Qwen3-8B、ALLaM-7B-Instruct-previewはHugging FaceでApache 2.0として公開され、商用利用が可能です。Falcon-H1-7BはFalcon LLM License、Gemma 3はGemma Terms of Use、Llama 3.1はコミュニティライセンスなので、先に条件を確認してください。法的助言ではありません。
+- アラビア語はクラウドモデルの方がローカルモデルより優れていますか？
+- 一部のベンチマークではそうです。HELM Arabicでは非公開モデルArabic.AI LLM-Xの平均が最高で、オープンウェイト最高のQwen3-235B（0.786）を上回りました。Artificial Analysisのアラビア語指数でも、確認時点では非公開モデルが上位でした。プロンプトを自社ハードウェアに留める必要があるならオープンウェイトを選びます。
+- アラビア語ネイティブの第一候補（2026年10月）。0.9B〜375B、Apache 2.0、MBZUAI/Inception42。
+- アラビア語対応の多言語モデル。119言語。Apache 2.0。
+- カタールのソブリンモデル（QCRI/HBKU）。Apache 2.0。OALL-v2 69.40。
+- サウジのアラビア語モデル（HUMAIN/SDAIA）。7BプレビューはApache 2.0。
+- Googleの多言語モデル。アラビア語を含む140以上の言語。4B/12B。
+- アラビア語は公式非対応。ファインチューニングの土台のみ。
+- Jais 3 (MBZUAI/Inception42, Abu Dhabi, Apache 2.0), lançado em outubro de 2026, é o primeiro modelo a testar para árabe no seu próprio hardware: o Jais-3-7B cabe em GPUs de consumo e o Jais-3-32B em uma placa de 24 GB. O Qwen3-8B é a escolha quando você também precisa de outros idiomas. O TII public
+- **Jais 3 (MBZUAI/Inception42, Abu Dhabi, Apache 2.0), lançado em outubro de 2026, é o primeiro modelo a testar para árabe no seu próprio hardware: o Jais-3-7B cabe em GPUs de consumo e o Jais-3-32B em uma placa de 24 GB. O Qwen3-8B é a escolha quando você também precisa de outros idiomas. Falcon-H1-
+- Jais 3 (MBZUAI/Inception42, Abu Dhabi), released October 2026, is our first pick for an Arabic-native local LLM, in sizes from 0.9B upward under the Apache 2.0 license. On consumer GPUs use Jais-3-7B (Q4_K_M file ~5.6 GB); on a 24 GB card use Jais-3-32B (~21 GB). For multilingual workloads use Qwen3
+- Jais 3 (7B/32B): Arabic-native, released October 2026 by MBZUAI/Inception42, Apache 2.0, the 32B Q4 file is ~21 GB
+- Falcon-H1-Arabic: strong published scores, but no public weights; TII offers it in Falcon Chat
+- Qwen3-8B: multilingual option with strong Arabic, ~5-6 GB VRAM Q4
+- ALLaM 7B (HUMAIN/SDAIA): Apache 2.0 preview on Hugging Face; the 34B model powers HUMAIN Chat
+- Llama 3.1-8B: Arabic is not one of its officially supported languages
+- Run with Ollama (ollama run hf.co/IFM/Jais-3-7B-GGUF) or vLLM for production Arabic inference
+- Jais 3 (MBZUAI/Inception42، أبوظبي)، الصادر في أكتوبر 2026، هو خيارنا الأول كنموذج LLM محلي عربي أصيل، بأحجام تبدأ من 0.9B وبترخيص Apache 2.0. على بطاقات المستهلكين استخدم Jais-3-7B (ملف Q4_K_M بحجم ~5.6 GB)، وعلى بطاقة 24 GB استخدم Jais-3-32B (~21 GB). للمهام متعددة اللغات استخدم Qwen3-8B. ولا تتوف
+- Jais 3 (7B/32B): عربي أصيل، صدر في أكتوبر 2026 من MBZUAI/Inception42، Apache 2.0، وملف Q4 لإصدار 32B بحجم ~21 GB
+- Falcon-H1-Arabic: نتائج منشورة قوية لكن بلا أوزان عامة؛ تقدّمه TII عبر Falcon Chat
+- Qwen3-8B: خيار متعدد اللغات مع دعم عربي قوي، ~5-6 GB VRAM عند Q4
+- ALLaM 7B (HUMAIN/SDAIA): نسخة تجريبية بترخيص Apache 2.0 على Hugging Face؛ ونموذج 34B يُشغِّل HUMAIN Chat
+- Llama 3.1-8B: العربية ليست ضمن لغاته المدعومة رسميًا
+- التشغيل عبر Ollama (ollama run hf.co/IFM/Jais-3-7B-GGUF) أو vLLM للاستدلال العربي في الإنتاج
+- Jais 3 (MBZUAI/Inception42, Abu Dhabi), veröffentlicht im Oktober 2026, ist unsere erste Wahl für ein arabisch-natives lokales LLM, in Größen ab 0,9B unter Apache-2.0-Lizenz. Auf Consumer-GPUs nehmen Sie Jais-3-7B (Q4_K_M-Datei ~5,6 GB), auf einer 24-GB-Karte Jais-3-32B (~21 GB). Für multilinguale A
+- Jais 3 (7B/32B): arabisch-nativ, veröffentlicht im Oktober 2026 von MBZUAI/Inception42, Apache 2.0, die 32B-Q4-Datei ist ~21 GB groß
+- Falcon-H1-Arabic: starke veröffentlichte Werte, aber keine öffentlichen Gewichte; TII bietet es im Falcon Chat an
+- Qwen3-8B: multilingualer Ansatz mit starkem Arabisch, ~5-6 GB VRAM Q4
+- ALLaM 7B (HUMAIN/SDAIA): Preview unter Apache 2.0 auf Hugging Face; das 34B-Modell betreibt HUMAIN Chat
+- Llama 3.1-8B: Arabisch gehört nicht zu den offiziell unterstützten Sprachen
+- Betrieb mit Ollama (ollama run hf.co/IFM/Jais-3-7B-GGUF) oder vLLM für Arabisch-Inferenz in der Produktion
+- Jais 3 (MBZUAI/Inception42, Abu Dabi), lanzado en octubre de 2026, es nuestra primera elección como LLM local árabe nativo, en tamaños desde 0.9B con licencia Apache 2.0. En GPUs de consumo usa Jais-3-7B (archivo Q4_K_M de ~5.6 GB); en una tarjeta de 24 GB usa Jais-3-32B (~21 GB). Para tareas multil
+- Jais 3 (7B/32B): árabe nativo, lanzado en octubre de 2026 por MBZUAI/Inception42, Apache 2.0, el archivo Q4 del 32B ocupa ~21 GB
+- Falcon-H1-Arabic: puntuaciones publicadas altas, pero sin pesos públicos; TII lo ofrece en Falcon Chat
+- Qwen3-8B: opción multilingüe con fuerte soporte árabe, ~5-6 GB VRAM Q4
+- ALLaM 7B (HUMAIN/SDAIA): preview con Apache 2.0 en Hugging Face; el modelo 34B impulsa HUMAIN Chat
+- Llama 3.1-8B: el árabe no está entre sus idiomas oficialmente admitidos
+- Ejecuta con Ollama (ollama run hf.co/IFM/Jais-3-7B-GGUF) o vLLM para inferencia en árabe en producción
+- Jais 3 (MBZUAI/Inception42, Abou Dabi), sorti en octobre 2026, est notre premier choix de LLM local arabophone natif, à partir de 0,9B sous licence Apache 2.0. Sur GPU grand public, prenez Jais-3-7B (fichier Q4_K_M d\'environ 5,6 Go) ; sur une carte de 24 Go, Jais-3-32B (~21 Go). Pour le multilingue
+- Jais 3 (7B/32B) : arabophone natif, sorti en octobre 2026 par MBZUAI/Inception42, Apache 2.0, le fichier Q4 du 32B pèse ~21 Go
+- Falcon-H1-Arabic : bons scores publiés, mais pas de poids publics ; TII le propose dans Falcon Chat
+- Qwen3-8B : option multilingue avec fort support arabe, ~5-6 Go VRAM Q4
+- ALLaM 7B (HUMAIN/SDAIA) : préversion Apache 2.0 sur Hugging Face ; le modèle 34B fait tourner HUMAIN Chat
+- Llama 3.1-8B : l\'arabe ne fait pas partie des langues officiellement prises en charge
+- Exécutez avec Ollama (ollama run hf.co/IFM/Jais-3-7B-GGUF) ou vLLM pour l\'inférence arabe en production
+- 2026年10月公開のJais 3（MBZUAI/Inception42、アブダビ）が、アラビア語ネイティブのローカルLLMとして当サイトの第一候補です。0.9BからApache 2.0ライセンスで提供されます。コンシューマーGPUではJais-3-7B（Q4_K_Mファイル約5.6 GB）、24 GBカードではJais-3-32B（約21 GB）を使います。多言語用途はQwen3-8Bです。Falcon-H1-Arabicの重みは公開されていません。
+- Jais 3（7B/32B）: アラビア語ネイティブ、2026年10月にMBZUAI/Inception42が公開、Apache 2.0、32BのQ4ファイルは約21 GB
+- Falcon-H1-Arabic: 公開スコアは高いが重みは非公開。TIIがFalcon Chatで提供
+- Qwen3-8B: アラビア語サポートが強い多言語オプション、Q4 ~5-6 GB VRAM
+- ALLaM 7B（HUMAIN/SDAIA）: Hugging FaceでApache 2.0のプレビュー版。34BはHUMAIN Chatを支える
+- Llama 3.1-8B: アラビア語は公式サポート言語に含まれない
+- 本番のアラビア語推論はOllama（ollama run hf.co/IFM/Jais-3-7B-GGUF）またはvLLMで実行
+- Jais 3 (MBZUAI/Inception42, Abu Dhabi), lançado em outubro de 2026, é nossa primeira escolha de LLM local árabe nativo, em tamanhos a partir de 0,9B com licença Apache 2.0. Em GPUs de consumo use o Jais-3-7B (arquivo Q4_K_M de ~5,6 GB); em uma placa de 24 GB, o Jais-3-32B (~21 GB). Para tarefas mult
+- Jais 3 (7B/32B): árabe nativo, lançado em outubro de 2026 pela MBZUAI/Inception42, Apache 2.0, o arquivo Q4 do 32B tem ~21 GB
+- Falcon-H1-Arabic: notas publicadas altas, mas sem pesos públicos; o TII o oferece no Falcon Chat
+- Qwen3-8B: opção multilíngue com forte suporte ao árabe, ~5-6 GB VRAM Q4
+- ALLaM 7B (HUMAIN/SDAIA): preview Apache 2.0 no Hugging Face; o modelo 34B alimenta o HUMAIN Chat
+- Llama 3.1-8B: o árabe não está entre os idiomas oficialmente suportados
+- Rode com Ollama (ollama run hf.co/IFM/Jais-3-7B-GGUF) ou vLLM para inferência em árabe em produção
+- 2026年10月发布的Jais 3（MBZUAI/Inception42，阿布扎比）是我们首推的阿拉伯语原生本地LLM，尺寸从0.9B起，采用Apache 2.0许可证。消费级GPU用Jais-3-7B（Q4_K_M文件约5.6 GB），24 GB显卡用Jais-3-32B（约21 GB）。多语言任务用Qwen3-8B。Falcon-H1-Arabic没有公开权重。
+- Jais 3（7B/32B）：阿拉伯语原生，2026年10月由MBZUAI/Inception42发布，Apache 2.0，32B的Q4文件约21 GB
+- Falcon-H1-Arabic：公布的分数高，但没有公开权重；TII在Falcon Chat中提供
+- Qwen3-8B：具有强阿拉伯语支持的多语言选项，Q4约5-6 GB VRAM
+- ALLaM 7B（HUMAIN/SDAIA）：Hugging Face上有Apache 2.0预览版；34B模型支撑HUMAIN Chat
+- Llama 3.1-8B：阿拉伯语不在其官方支持语言之列
+- 生产环境的阿拉伯语推理可用Ollama（ollama run hf.co/IFM/Jais-3-7B-GGUF）或vLLM
+- 2026년 10월 출시된 Jais 3(MBZUAI/Inception42, 아부다비)는 아랍어 네이티브 로컬 LLM 중 첫 번째 추천 모델이며, 0.9B부터 Apache 2.0 라이선스로 제공됩니다. 소비자용 GPU에서는 Jais-3-7B(Q4_K_M 파일 약 5.6 GB), 24 GB 카드에서는 Jais-3-32B(약 21 GB)를 사용합니다. 다국어 작업에는 Qwen3-8B를 사용합니다. Falcon-H1-Arabic은 공개 가중치가 없습니다.
+- Jais 3(7B/32B): 아랍어 네이티브, 2026년 10월 MBZUAI/Inception42 출시, Apache 2.0, 32B Q4 파일 약 21 GB
+- Falcon-H1-Arabic: 공개 점수는 높지만 공개 가중치 없음, TII가 Falcon Chat에서 제공
+- Qwen3-8B: 강력한 아랍어 지원을 갖춘 다국어 옵션, Q4 ~5-6 GB VRAM
+- ALLaM 7B(HUMAIN/SDAIA): Hugging Face의 Apache 2.0 프리뷰, 34B 모델은 HUMAIN Chat 구동
+- Llama 3.1-8B: 아랍어는 공식 지원 언어가 아님
+- 프로덕션 아랍어 추론은 Ollama(ollama run hf.co/IFM/Jais-3-7B-GGUF) 또는 vLLM으로 실행
+- **Jais 3 (MBZUAI/Inception42, Abu Dhabi):** primeira escolha em árabe nativo, lançado em outubro de 2026. Seis modelos de linguagem de 0,9B a um carro-chefe MoE de 375B, Apache 2.0. O arquivo Q4_K_M do 32B tem ~21 GB (GPU de 24 GB, apertado); o do 7B, ~5,6 GB.
+- **Falcon-H1-Arabic (TII, Abu Dhabi):** anunciado em janeiro de 2026 em 3B, 7B e 34B, com notas altas informadas pelo desenvolvedor. Não encontramos pesos para baixar no Hugging Face, então não é uma opção on-premise. O Falcon-H1-7B multilíngue do TII pode ser baixado.
+- **Qwen3-8B (Alibaba Cloud):** Opção multilíngue com forte suporte ao árabe. Média de 0.786 no HELM Arabic (variante 235B); o 8B cabe em Q4 em ~5-6 GB VRAM. Suporte a 119 idiomas.
+- **ALLaM (HUMAIN/SDAIA, Arábia Saudita):** o ALLaM-7B-Instruct-preview está no Hugging Face sob Apache 2.0, com contexto de 4.096 tokens. O ALLaM 34B alimenta o HUMAIN Chat e não encontramos pesos públicos.
+- **MSA vs. dialeto:** O árabe padrão moderno (MSA) é a variedade mais bem coberta, mas a qualidade difere conforme o modelo. A cobertura de dialetos varia — teste seu caso de uso específico com exemplos reais da sua variedade-alvo.
+- **Implantação:** os desenvolvedores publicam arquivos GGUF do Jais 3 para llama.cpp e Ollama (ollama run hf.co/IFM/Jais-3-7B-GGUF). O ALLaM precisa de conversão para GGUF.
+- **Residência de dados:** rodar NLP em árabe localmente significa que os prompts são processados nas suas próprias máquinas, o que ajuda com os requisitos da UAE PDPL, do Saudi NDMO e da soberania de dados no Golfo. Hospedagem local por si só não torna um sistema conforme.
+- Jais 3 (Apache 2.0, Abu Dhabi, lançado em outubro de 2026) é nossa primeira escolha entre os LLMs locais árabes nativos, com o Qwen3-8B como alternativa multilíngue para hardware de consumo.
+- IA em árabe no seu próprio servidor: Jais 3 para qualidade em árabe (o 32B precisa de GPU de 24 GB, o 7B roda em uma GPU gamer comum) ou Qwen3-8B se você também precisa de outros idiomas.
+- **A soberania de dados é o segundo fator.** Os reguladores do Golfo (UAE PDPL, NDMO da Arábia Saudita) restringem transferências transfronteiriças de dados pessoais. Enviar dados de clientes ou pacientes em árabe para APIs em nuvem hospedadas nos EUA cria risco de transferência. Com NLP em árabe rod
+- **Lacuna de qualidade do "inglês traduzido".** Muitos LLMs de uso geral afirmam ter suporte ao árabe, mas foram ajustados principalmente em dados de inglês traduzido. A tokenização para o árabe pode ser ineficiente (um tokenizador pode dividir palavras árabes em muitos pedaços pequenos). Modelos ver
+- Árvore de decisão para escolher um LLM local em árabe: Jais-3-32B para qualidade em árabe em GPU de 24 GB (~21 GB), Jais-3-7B para GPUs de consumo (~5,6 GB), Qwen3-8B para uso multilíngue (~5-6 GB) ou Gemma 3 4B como a menor opção multilíngue (~3 GB).
+- **1. Jais 3 (7B / 32B) — primeira escolha em árabe nativo (Apache 2.0).** Desenvolvedor: Institute of Foundation Models (IFM) da MBZUAI + Inception42, com a Cerebras Systems. Lançado em outubro de 2026, sucede o Jais 30B e o [Jais 2](https://huggingface.co/inception42/Jais-2-8B-Chat) (chat 8B e 70B,
+- **2. Qwen3-8B — opção multilíngue (Alibaba Cloud).** Idiomas: 119 idiomas e dialetos. Benchmark: o muito maior Qwen3-235B-A22B foi o melhor modelo de pesos abertos no HELM Arabic, com média 0,786; essa nota não vale para o 8B, o tamanho para hardware local. Licença: Apache 2.0. VRAM: Q4_K_M ~5-6 GB.
+- **3. Fanar-2-27B-Instruct — modelo árabe soberano do Catar (Apache 2.0).** Desenvolvedor: Qatar Computing Research Institute (QCRI), Hamad Bin Khalifa University. Lançado por volta de março de 2026. Base: pré-treinamento contínuo a partir do Gemma-3-27B-pt; o relatório técnico cita um corpus selecio
+- **4. ALLaM 7B / 34B — modelo nacional saudita (HUMAIN/SDAIA).** [ALLaM-7B-Instruct-preview](https://huggingface.co/humain-ai/ALLaM-7B-Instruct-preview) está publicado no Hugging Face sob Apache 2.0, com 4.096 tokens de contexto. O modelo 34B alimenta o HUMAIN Chat, lançado em agosto de 2025; não enc
+- **5. Falcon-H1-Arabic — notas publicadas altas, sem pesos públicos (TII Abu Dhabi).** Anunciado em janeiro de 2026 em [3B, 7B e 34B](https://huggingface.co/blog/tiiuae/falcon-h1-arabic). O TII informa no Open Arabic LLM Leaderboard (OALL) 71,7% para o 7B e cerca de 75% para o 34B. Não encontramos pe
+- **6. Gemma 3 (4B/12B) — multilíngue com árabe (Google).** Idiomas: mais de 140. Licença: Gemma Terms of Use. VRAM: 4B em Q4 ~3 GB; 12B em Q4 ~8 GB. Ideal para: tradução, resumo e documentos em árabe em hardware pequeno.
+- **7. Llama 3.1-8B-Instruct — não recomendado para árabe sem ajuste (Meta).** A [ficha do modelo da Meta](https://github.com/meta-llama/llama-models/blob/main/models/llama3_1/MODEL_CARD.md) lista oito idiomas suportados e o árabe não está entre eles. Licença: Llama 3.1 Community License. VRAM: Q4_K_M
+- VRAM de LLMs locais em árabe com Q4_K_M: Gemma 3 4B ~3 GB, Falcon-H1-7B ~4,6 GB, Jais-3-7B ~5,6 GB, ALLaM 7B e Qwen3-8B ~5-6 GB, Jais-3-32B ~21 GB.
+- RTX 4090 24 GB (Q4 justo), A100/H100 80 GB (FP16)
+- Instale o Ollama: curl -fsSL https://ollama.com/install.sh | sh (Linux) ou baixe em ollama.com (Windows/Mac).
+- Baixe e rode o Jais-3-7B: ollama run hf.co/IFM/Jais-3-7B-GGUF — o arquivo Q4_K_M tem ~5,6 GB. Teste o árabe com um prompt como "اكتب قصيدة عن أبوظبي" (Escreva um poema sobre Abu Dhabi).
+- Baixe o Qwen3-8B para multilíngue: ollama pull qwen3:8b — download de ~5 GB. Teste-o em MSA e no dialeto-alvo.
+- Para o Jais-3-32B em uma GPU de 24 GB: ollama run hf.co/IFM/Jais-3-32B-GGUF (arquivo Q4_K_M de ~21 GB, então mantenha a janela de contexto pequena).
+- Inferência em produção: use vLLM para servir APIs em árabe com alta vazão. O IFM publica uma receita de vLLM para o Jais 3 (vllm 0.30.0 ou mais recente), e o vLLM suporta Qwen3. Exponha um endpoint compatível com OpenAI em localhost:8000.
+- **ArabicMMLU:** Tarefas de conhecimento acadêmico e profissional em MSA. Um indicador útil para a qualidade de base de conhecimento empresarial e Q&A de documentos.
+- Sim, para modelos 7B com quantização Q4. Jais-3-7B e Qwen3-8B precisam de cerca de 5-6 GB de VRAM, então um notebook com RTX 4060 (8 GB) dá conta. O Jais-3-32B precisa de uma GPU de desktop com 24 GB ou mais.
+- Os dois vêm de Abu Dhabi. O Jais 3 (MBZUAI/Inception42) tem pesos para baixar sob Apache 2.0, de 0,9B a um MoE de 375B, então roda no seu próprio hardware. O Falcon-H1-Arabic (TII) é uma família híbrida Mamba-Transformer em 3B, 7B e 34B com notas publicadas altas, mas não encontramos pesos públicos;
+- O Qwen3 tem bom suporte geral ao árabe (119 idiomas; o modelo de 235B liderou os pesos abertos no HELM Arabic). Essa nota não se transfere para o 8B. Compare o Qwen3-8B com o Jais-3-7B nos seus dados: Jais é a escolha focada em árabe, Qwen3 a mais multilíngue.
+- ALLaM é uma família saudita focada em árabe, criada pela SDAIA e hoje sob a HUMAIN. O ALLaM-7B-Instruct-preview aparece no Hugging Face sob Apache 2.0, que permite uso comercial; confira a ficha antes de colocar em produção. Não encontramos pesos públicos do 34B por trás do HUMAIN Chat, então consul
+- O Jais 3 (MBZUAI/Inception42, Abu Dhabi) é a opção desenvolvida nos Emirados com pesos para baixar e pode ser implantado on-premise. O Falcon-H1-Arabic também foi desenvolvido nos Emirados, mas não encontramos pesos públicos. Regras de compras e revisões de segurança definem o que um órgão público p
+- System prompt padrão: "أجب باللغة العربية الفصحى" (Responda em árabe padrão moderno). Para o árabe do Golfo (emirati, saudita, kuwaitiano), adicione frases de exemplo em dialeto no seu system prompt ou faça fine-tuning em dados do domínio. O MSA é a variedade mais bem coberta; a qualidade difere con
+- Posso ajustar o Jais com meus próprios dados em árabe?
+- Sim. O Jais 3 é Apache 2.0, que permite fine-tuning. Use LoRA ou QLoRA com ferramentas como Unsloth ou a biblioteca PEFT, depois de conferir se suportam a arquitetura. O Falcon-H1-Arabic não tem pesos públicos para ajustar. Manter os dados de treino on-premise reduz o risco de transferência internac
+- O arquivo Q4_K_M do Jais-3-7B tem ~5,6 GB, então uma GPU de 8 GB basta com contexto moderado. O do Jais-3-32B tem ~21 GB e cabe com pouca folga em uma GPU de 24 GB como a RTX 4090. O arquivo BF16 do 32B tem ~70 GB e exige uma GPU de 80 GB ou várias GPUs. Veja nosso [guia da calculadora de VRAM](/pt/
+- Quais LLMs árabes abertos posso usar comercialmente?
+- Jais 3, Jais 2, Fanar-2-27B-Instruct, Qwen3-8B e ALLaM-7B-Instruct-preview são publicados sob Apache 2.0 no Hugging Face, que permite uso comercial. O Falcon-H1-7B usa a Falcon LLM License, o Gemma 3 os Gemma Terms of Use e o Llama 3.1 sua licença comunitária: leia esses termos antes. Isto não é aco
+- Modelos em nuvem são melhores em árabe que modelos locais?
+- Em alguns benchmarks, sim. No HELM Arabic o modelo fechado Arabic.AI LLM-X teve a maior média, à frente do melhor de pesos abertos, o Qwen3-235B (0,786). A [Artificial Analysis](https://artificialanalysis.ai/models/multilingual/arabic) também mostrava modelos proprietários no topo do índice de árabe
+- Jais 3, Qwen3, Fanar-2 e ALLaM comparados como IA local em árabe. Tabela de VRAM, guia de configuração e benchmarks de avaliação para implantação on-premise.
+- Sim, para modelos 7B com quantização Q4. Jais-3-7B e Qwen3-8B precisam de cerca de 5-6 GB de VRAM, então um notebook com RTX 4060 (8 GB) dá conta. O Jais-3-32B precisa de uma GPU de desktop com 24 GB ou mais.
+- Os dois vêm de Abu Dhabi. O Jais 3 (MBZUAI/Inception42) tem pesos para baixar sob Apache 2.0, de 0,9B a um MoE de 375B, então roda no seu próprio hardware. O Falcon-H1-Arabic (TII) é uma família híbrida Mamba-Transformer em 3B, 7B e 34B com notas publicadas altas, mas não encontramos pesos públicos;
+- O Qwen3 tem bom suporte geral ao árabe (119 idiomas; o modelo de 235B liderou os pesos abertos no HELM Arabic). Essa nota não se transfere para o 8B. Compare o Qwen3-8B com o Jais-3-7B nos seus dados: Jais é a escolha focada em árabe, Qwen3 a mais multilíngue.
+- ALLaM é uma família saudita focada em árabe, criada pela SDAIA e hoje sob a HUMAIN. O ALLaM-7B-Instruct-preview aparece no Hugging Face sob Apache 2.0, que permite uso comercial; confira a ficha antes de colocar em produção. Não encontramos pesos públicos do 34B por trás do HUMAIN Chat, então consul
+- A escrita árabe requer tokenização adequada para evitar erros em nível de caractere. Modelos treinados nativamente em árabe (Jais, Falcon-H1-Arabic) usam tokenizadores otimizados para a morfologia árabe. Modelos multilíngues gerais podem tokenizar o árabe de forma ineficiente (dividindo a morfologia
+- Os modelos geram texto em árabe na direção correta da direita para a esquerda — o árabe é bidirecional em Unicode e os modelos produzem árabe RTL adequado. A interface da sua aplicação deve lidar com a renderização RTL (HTML dir="rtl", CSS direction:rtl). llama.cpp, Ollama e vLLM retornam texto em á
+- O Jais 3 (MBZUAI/Inception42, Abu Dhabi) é a opção desenvolvida nos Emirados com pesos para baixar e pode ser implantado on-premise. O Falcon-H1-Arabic também foi desenvolvido nos Emirados, mas não encontramos pesos públicos. Regras de compras e revisões de segurança definem o que um órgão público p
+- System prompt padrão: "أجب باللغة العربية الفصحى" (Responda em árabe padrão moderno). Para o árabe do Golfo (emirati, saudita, kuwaitiano), adicione frases de exemplo em dialeto no seu system prompt ou faça fine-tuning em dados do domínio. O MSA é a variedade mais bem coberta; a qualidade difere con
+- Posso ajustar o Jais com meus próprios dados em árabe?
+- Sim. O Jais 3 é Apache 2.0, que permite fine-tuning. Use LoRA ou QLoRA com ferramentas como Unsloth ou a biblioteca PEFT, depois de conferir se suportam a arquitetura. O Falcon-H1-Arabic não tem pesos públicos para ajustar. Manter os dados de treino on-premise reduz o risco de transferência internac
+- O arquivo Q4_K_M do Jais-3-7B tem ~5,6 GB, então uma GPU de 8 GB basta com contexto moderado. O do Jais-3-32B tem ~21 GB e cabe com pouca folga em uma GPU de 24 GB como a RTX 4090. O arquivo BF16 do 32B tem ~70 GB e exige uma GPU de 80 GB ou várias GPUs. Veja nosso guia da calculadora de VRAM.
+- Quais LLMs árabes abertos posso usar comercialmente?
+- Jais 3, Jais 2, Fanar-2-27B-Instruct, Qwen3-8B e ALLaM-7B-Instruct-preview são publicados sob Apache 2.0 no Hugging Face, que permite uso comercial. O Falcon-H1-7B usa a Falcon LLM License, o Gemma 3 os Gemma Terms of Use e o Llama 3.1 sua licença comunitária: leia esses termos antes. Isto não é aco
+- Modelos em nuvem são melhores em árabe que modelos locais?
+- Em alguns benchmarks, sim. No HELM Arabic o modelo fechado Arabic.AI LLM-X teve a maior média, à frente do melhor de pesos abertos, o Qwen3-235B (0,786). A Artificial Analysis também mostrava modelos proprietários no topo do índice de árabe quando consultamos. Escolha um modelo de pesos abertos se o
+- Primeira escolha em árabe nativo (outubro de 2026). 0,9B-375B, Apache 2.0, MBZUAI/Inception42.
+- Opção multilíngue com árabe. 119 idiomas. Apache 2.0.
+- Modelo árabe soberano do Catar (QCRI/HBKU). Apache 2.0. OALL-v2 69,40.
+- Modelo árabe saudita (HUMAIN/SDAIA). Preview 7B sob Apache 2.0.
+- Notas em árabe publicadas, sem pesos públicos (TII).
+- Modelo multilíngue do Google, mais de 140 idiomas com árabe. 4B/12B.
+- Árabe não é oficialmente suportado. Só como base para fine-tuning.
+- Jais 3（MBZUAI/Inception42，阿布扎比，Apache 2.0）于2026年10月发布，是在自有硬件上处理阿拉伯语时首选尝试的模型：Jais-3-7B可在消费级GPU上运行，Jais-3-32B可装入24 GB显卡。若还需要其他语言，选Qwen3-8B。TII公布了Falcon-H1-Arabic的高分，但我们没有找到可下载的权重。本指南比较这些模型，给出VRAM表，并说明阿拉伯语本地AI的部署与评测方法。
+- **Jais 3（MBZUAI/Inception42，阿布扎比，Apache 2.0）于2026年10月发布，是在自有硬件上处理阿拉伯语时首选尝试的模型：Jais-3-7B可在消费级GPU上运行，Jais-3-32B可装入24 GB显卡。若还需要其他语言，选Qwen3-8B。Falcon-H1-Arabic：公布的分数高，但没有公开权重；TII在Falcon Chat中提供。**
+- Jais 3 (MBZUAI/Inception42, Abu Dhabi), released October 2026, is our first pick for an Arabic-native local LLM, in sizes from 0.9B upward under the Apache 2.0 license. On consumer GPUs use Jais-3-7B (Q4_K_M file ~5.6 GB); on a 24 GB card use Jais-3-32B (~21 GB). For multilingual workloads use Qwen3
+- Jais 3 (7B/32B): Arabic-native, released October 2026 by MBZUAI/Inception42, Apache 2.0, the 32B Q4 file is ~21 GB
+- Falcon-H1-Arabic: strong published scores, but no public weights; TII offers it in Falcon Chat
+- Qwen3-8B: multilingual option with strong Arabic, ~5-6 GB VRAM Q4
+- ALLaM 7B (HUMAIN/SDAIA): Apache 2.0 preview on Hugging Face; the 34B model powers HUMAIN Chat
+- Llama 3.1-8B: Arabic is not one of its officially supported languages
+- Run with Ollama (ollama run hf.co/IFM/Jais-3-7B-GGUF) or vLLM for production Arabic inference
+- Jais 3 (MBZUAI/Inception42، أبوظبي)، الصادر في أكتوبر 2026، هو خيارنا الأول كنموذج LLM محلي عربي أصيل، بأحجام تبدأ من 0.9B وبترخيص Apache 2.0. على بطاقات المستهلكين استخدم Jais-3-7B (ملف Q4_K_M بحجم ~5.6 GB)، وعلى بطاقة 24 GB استخدم Jais-3-32B (~21 GB). للمهام متعددة اللغات استخدم Qwen3-8B. ولا تتوف
+- Jais 3 (7B/32B): عربي أصيل، صدر في أكتوبر 2026 من MBZUAI/Inception42، Apache 2.0، وملف Q4 لإصدار 32B بحجم ~21 GB
+- Falcon-H1-Arabic: نتائج منشورة قوية لكن بلا أوزان عامة؛ تقدّمه TII عبر Falcon Chat
+- Qwen3-8B: خيار متعدد اللغات مع دعم عربي قوي، ~5-6 GB VRAM عند Q4
+- ALLaM 7B (HUMAIN/SDAIA): نسخة تجريبية بترخيص Apache 2.0 على Hugging Face؛ ونموذج 34B يُشغِّل HUMAIN Chat
+- Llama 3.1-8B: العربية ليست ضمن لغاته المدعومة رسميًا
+- التشغيل عبر Ollama (ollama run hf.co/IFM/Jais-3-7B-GGUF) أو vLLM للاستدلال العربي في الإنتاج
+- Jais 3 (MBZUAI/Inception42, Abu Dhabi), veröffentlicht im Oktober 2026, ist unsere erste Wahl für ein arabisch-natives lokales LLM, in Größen ab 0,9B unter Apache-2.0-Lizenz. Auf Consumer-GPUs nehmen Sie Jais-3-7B (Q4_K_M-Datei ~5,6 GB), auf einer 24-GB-Karte Jais-3-32B (~21 GB). Für multilinguale A
+- Jais 3 (7B/32B): arabisch-nativ, veröffentlicht im Oktober 2026 von MBZUAI/Inception42, Apache 2.0, die 32B-Q4-Datei ist ~21 GB groß
+- Falcon-H1-Arabic: starke veröffentlichte Werte, aber keine öffentlichen Gewichte; TII bietet es im Falcon Chat an
+- Qwen3-8B: multilingualer Ansatz mit starkem Arabisch, ~5-6 GB VRAM Q4
+- ALLaM 7B (HUMAIN/SDAIA): Preview unter Apache 2.0 auf Hugging Face; das 34B-Modell betreibt HUMAIN Chat
+- Llama 3.1-8B: Arabisch gehört nicht zu den offiziell unterstützten Sprachen
+- Betrieb mit Ollama (ollama run hf.co/IFM/Jais-3-7B-GGUF) oder vLLM für Arabisch-Inferenz in der Produktion
+- Jais 3 (MBZUAI/Inception42, Abu Dabi), lanzado en octubre de 2026, es nuestra primera elección como LLM local árabe nativo, en tamaños desde 0.9B con licencia Apache 2.0. En GPUs de consumo usa Jais-3-7B (archivo Q4_K_M de ~5.6 GB); en una tarjeta de 24 GB usa Jais-3-32B (~21 GB). Para tareas multil
+- Jais 3 (7B/32B): árabe nativo, lanzado en octubre de 2026 por MBZUAI/Inception42, Apache 2.0, el archivo Q4 del 32B ocupa ~21 GB
+- Falcon-H1-Arabic: puntuaciones publicadas altas, pero sin pesos públicos; TII lo ofrece en Falcon Chat
+- Qwen3-8B: opción multilingüe con fuerte soporte árabe, ~5-6 GB VRAM Q4
+- ALLaM 7B (HUMAIN/SDAIA): preview con Apache 2.0 en Hugging Face; el modelo 34B impulsa HUMAIN Chat
+- Llama 3.1-8B: el árabe no está entre sus idiomas oficialmente admitidos
+- Ejecuta con Ollama (ollama run hf.co/IFM/Jais-3-7B-GGUF) o vLLM para inferencia en árabe en producción
+- Jais 3 (MBZUAI/Inception42, Abou Dabi), sorti en octobre 2026, est notre premier choix de LLM local arabophone natif, à partir de 0,9B sous licence Apache 2.0. Sur GPU grand public, prenez Jais-3-7B (fichier Q4_K_M d\'environ 5,6 Go) ; sur une carte de 24 Go, Jais-3-32B (~21 Go). Pour le multilingue
+- Jais 3 (7B/32B) : arabophone natif, sorti en octobre 2026 par MBZUAI/Inception42, Apache 2.0, le fichier Q4 du 32B pèse ~21 Go
+- Falcon-H1-Arabic : bons scores publiés, mais pas de poids publics ; TII le propose dans Falcon Chat
+- Qwen3-8B : option multilingue avec fort support arabe, ~5-6 Go VRAM Q4
+- ALLaM 7B (HUMAIN/SDAIA) : préversion Apache 2.0 sur Hugging Face ; le modèle 34B fait tourner HUMAIN Chat
+- Llama 3.1-8B : l\'arabe ne fait pas partie des langues officiellement prises en charge
+- Exécutez avec Ollama (ollama run hf.co/IFM/Jais-3-7B-GGUF) ou vLLM pour l\'inférence arabe en production
+- 2026年10月公開のJais 3（MBZUAI/Inception42、アブダビ）が、アラビア語ネイティブのローカルLLMとして当サイトの第一候補です。0.9BからApache 2.0ライセンスで提供されます。コンシューマーGPUではJais-3-7B（Q4_K_Mファイル約5.6 GB）、24 GBカードではJais-3-32B（約21 GB）を使います。多言語用途はQwen3-8Bです。Falcon-H1-Arabicの重みは公開されていません。
+- Jais 3（7B/32B）: アラビア語ネイティブ、2026年10月にMBZUAI/Inception42が公開、Apache 2.0、32BのQ4ファイルは約21 GB
+- Falcon-H1-Arabic: 公開スコアは高いが重みは非公開。TIIがFalcon Chatで提供
+- Qwen3-8B: アラビア語サポートが強い多言語オプション、Q4 ~5-6 GB VRAM
+- ALLaM 7B（HUMAIN/SDAIA）: Hugging FaceでApache 2.0のプレビュー版。34BはHUMAIN Chatを支える
+- Llama 3.1-8B: アラビア語は公式サポート言語に含まれない
+- 本番のアラビア語推論はOllama（ollama run hf.co/IFM/Jais-3-7B-GGUF）またはvLLMで実行
+- Jais 3 (MBZUAI/Inception42, Abu Dhabi), lançado em outubro de 2026, é nossa primeira escolha de LLM local árabe nativo, em tamanhos a partir de 0,9B com licença Apache 2.0. Em GPUs de consumo use o Jais-3-7B (arquivo Q4_K_M de ~5,6 GB); em uma placa de 24 GB, o Jais-3-32B (~21 GB). Para tarefas mult
+- Jais 3 (7B/32B): árabe nativo, lançado em outubro de 2026 pela MBZUAI/Inception42, Apache 2.0, o arquivo Q4 do 32B tem ~21 GB
+- Falcon-H1-Arabic: notas publicadas altas, mas sem pesos públicos; o TII o oferece no Falcon Chat
+- Qwen3-8B: opção multilíngue com forte suporte ao árabe, ~5-6 GB VRAM Q4
+- ALLaM 7B (HUMAIN/SDAIA): preview Apache 2.0 no Hugging Face; o modelo 34B alimenta o HUMAIN Chat
+- Llama 3.1-8B: o árabe não está entre os idiomas oficialmente suportados
+- Rode com Ollama (ollama run hf.co/IFM/Jais-3-7B-GGUF) ou vLLM para inferência em árabe em produção
+- 2026年10月发布的Jais 3（MBZUAI/Inception42，阿布扎比）是我们首推的阿拉伯语原生本地LLM，尺寸从0.9B起，采用Apache 2.0许可证。消费级GPU用Jais-3-7B（Q4_K_M文件约5.6 GB），24 GB显卡用Jais-3-32B（约21 GB）。多语言任务用Qwen3-8B。Falcon-H1-Arabic没有公开权重。
+- Jais 3（7B/32B）：阿拉伯语原生，2026年10月由MBZUAI/Inception42发布，Apache 2.0，32B的Q4文件约21 GB
+- Falcon-H1-Arabic：公布的分数高，但没有公开权重；TII在Falcon Chat中提供
+- Qwen3-8B：具有强阿拉伯语支持的多语言选项，Q4约5-6 GB VRAM
+- ALLaM 7B（HUMAIN/SDAIA）：Hugging Face上有Apache 2.0预览版；34B模型支撑HUMAIN Chat
+- Llama 3.1-8B：阿拉伯语不在其官方支持语言之列
+- 生产环境的阿拉伯语推理可用Ollama（ollama run hf.co/IFM/Jais-3-7B-GGUF）或vLLM
+- 2026년 10월 출시된 Jais 3(MBZUAI/Inception42, 아부다비)는 아랍어 네이티브 로컬 LLM 중 첫 번째 추천 모델이며, 0.9B부터 Apache 2.0 라이선스로 제공됩니다. 소비자용 GPU에서는 Jais-3-7B(Q4_K_M 파일 약 5.6 GB), 24 GB 카드에서는 Jais-3-32B(약 21 GB)를 사용합니다. 다국어 작업에는 Qwen3-8B를 사용합니다. Falcon-H1-Arabic은 공개 가중치가 없습니다.
+- Jais 3(7B/32B): 아랍어 네이티브, 2026년 10월 MBZUAI/Inception42 출시, Apache 2.0, 32B Q4 파일 약 21 GB
+- Falcon-H1-Arabic: 공개 점수는 높지만 공개 가중치 없음, TII가 Falcon Chat에서 제공
+- Qwen3-8B: 강력한 아랍어 지원을 갖춘 다국어 옵션, Q4 ~5-6 GB VRAM
+- ALLaM 7B(HUMAIN/SDAIA): Hugging Face의 Apache 2.0 프리뷰, 34B 모델은 HUMAIN Chat 구동
+- Llama 3.1-8B: 아랍어는 공식 지원 언어가 아님
+- 프로덕션 아랍어 추론은 Ollama(ollama run hf.co/IFM/Jais-3-7B-GGUF) 또는 vLLM으로 실행
+- **Jais 3（MBZUAI/Inception42，阿布扎比）：**阿拉伯语原生首选，2026年10月发布。从0.9B到375B MoE旗舰共六个语言模型，Apache 2.0。32B的Q4_K_M文件约21 GB（24 GB显卡，余量小），7B约5.6 GB。
+- **Falcon-H1-Arabic（TII，阿布扎比）：**2026年1月发布3B、7B和34B，开发方公布的分数较高。我们在Hugging Face上没有找到可下载的权重，因此它不是本地部署选项。TII的多语言模型Falcon-H1-7B可以下载。
+- **Qwen3-8B（Alibaba Cloud）：** 具有强阿拉伯语支持的多语言选项。HELM Arabic 平均得分 0.786（235B 变体）；8B 在 Q4 下约需 5-6 GB VRAM。支持 119 种语言。
+- **ALLaM（HUMAIN/SDAIA，沙特）：**ALLaM-7B-Instruct-preview在Hugging Face以Apache 2.0发布，上下文4,096 token。ALLaM 34B支撑HUMAIN Chat，我们没有找到其公开权重。
+- **MSA 与方言：** 现代标准阿拉伯语（MSA）是覆盖最好的变体，但质量因模型而异。方言覆盖程度各不相同——请用目标方言的真实示例测试你的具体用例。
+- **部署：**开发方发布了Jais 3的GGUF文件，供llama.cpp和Ollama使用（ollama run hf.co/IFM/Jais-3-7B-GGUF）。ALLaM需要转换为GGUF。
+- **数据驻留：**在本地运行阿拉伯语NLP意味着提示词在你自己的机器上处理，有助于满足UAE PDPL、Saudi NDMO和海湾数据主权要求。仅靠本地托管并不能使系统合规。
+- Jais 3（Apache 2.0，阿布扎比，2026年10月发布）是我们首推的阿拉伯语原生本地LLM，Qwen3-8B是适合消费级硬件的多语言备选。
+- 在自己服务器上运行的阿拉伯语AI：追求阿拉伯语质量选Jais 3（32B需要24 GB显卡，7B可在普通游戏显卡上运行），还需要其他语言则选Qwen3-8B。
+- **数据主权是第二大驱动因素。** 海湾监管机构（UAE PDPL、Saudi Arabia NDMO）限制跨境个人数据传输。将阿拉伯语客户或患者数据发送到美国托管的云 API 会带来传输风险。在本地运行阿拉伯语 NLP，推理时无需将这些数据发送到境外。参见我们的 [UAE PDPL 数据主权指南](/zh/local-llms/uae-pdpl-data-sovereignty-local-ai-2026)。
+- **“翻译式英语”质量差距。** 许多通用 LLM 声称支持阿拉伯语，但主要在翻译的英语数据上微调。阿拉伯语的 tokenization 可能效率低下（分词器可能把阿拉伯语单词切成许多小片段）。像 Jais 和 Falcon-H1-Arabic 这样真正的双语模型是在阿拉伯语语料上原生训练的。
+- 阿拉伯语本地LLM决策树：24 GB显卡追求阿拉伯语质量选Jais-3-32B（约21 GB），消费级GPU选Jais-3-7B（约5.6 GB），多语言选Qwen3-8B（约5-6 GB），最小的多语言选项是Gemma 3 4B（约3 GB）。
+- **1. Jais 3（7B / 32B）——阿拉伯语原生首选（Apache 2.0）。** 开发方：MBZUAI的Institute of Foundation Models（IFM）与Inception42，Cerebras Systems参与合作。2026年10月发布，接替Jais 30B和[Jais 2](https://huggingface.co/inception42/Jais-2-8B-Chat)（8B与70B对话版，Apache 2.0，2025年12月，仍可下载）。产品线包括从0.9B到375B（23B激活）MoE旗舰的六个语言模型，以及语音识别模型Jais Speech；
+- **2. Qwen3-8B——多语言选项（Alibaba Cloud）。** 支持119种语言和方言。基准：规模大得多的Qwen3-235B-A22B以平均0.786成为HELM Arabic上最好的开放权重模型；该分数不适用于适合本地硬件的8B。许可证：Apache 2.0。VRAM：Q4_K_M约5-6 GB。适合：需要用一个模型处理阿拉伯语、英语及其他语言的团队（ollama pull qwen3:8b）。
+- **3. Fanar-2-27B-Instruct——卡塔尔的主权阿拉伯语模型（Apache 2.0）。** 开发方：Qatar Computing Research Institute（QCRI），哈马德·本·哈利法大学。约2026年3月发布。基于Gemma-3-27B-pt继续预训练；技术报告称使用120B token的精选语料。上下文32,768 token。覆盖现代标准阿拉伯语以及海湾、黎凡特和埃及方言；支持工具调用和可选思考模式。开发方数据：OALL-v2 69.40、ArabicMMLU 74.67、Belebele 86.81、ACVA 82.70。VRAM：Q4_K_M约16-
+- **4. ALLaM 7B / 34B——沙特国家模型（HUMAIN/SDAIA）。** [ALLaM-7B-Instruct-preview](https://huggingface.co/humain-ai/ALLaM-7B-Instruct-preview)在Hugging Face以Apache 2.0发布，上下文4,096 token。34B模型支撑2025年8月上线的HUMAIN Chat；我们没有找到34B的公开权重。ALLaM-2-7B-Instruct自2024年9月起在Microsoft Azure AI提供。适合：小模型即可胜任的沙特阿拉伯语任务。
+- **5. Falcon-H1-Arabic——公布分数高，但无公开权重（TII阿布扎比）。** 2026年1月发布[3B、7B和34B](https://huggingface.co/blog/tiiuae/falcon-h1-arabic)。TII公布其在Open Arabic LLM Leaderboard（OALL）上7B得71.7%，34B约75%。我们在Hugging Face的tiiuae账户下没有找到可下载权重；TII在Falcon Chat中提供该模型。本地使用可选TII发布的[Falcon-H1-7B-Instruct GGUF](https://huggingface.co
+- **6. Gemma 3（4B/12B）——含阿拉伯语的多语言模型（Google）。** 140多种语言。许可证：Gemma Terms of Use。VRAM：4B在Q4下约3 GB，12B约8 GB。适合：小型硬件上的翻译、摘要和阿拉伯语文档处理。
+- **7. Llama 3.1-8B-Instruct——不建议直接用于阿拉伯语（Meta）。** [Meta模型卡](https://github.com/meta-llama/llama-models/blob/main/models/llama3_1/MODEL_CARD.md)列出八种支持语言，其中没有阿拉伯语。许可证：Llama 3.1 Community License。VRAM：Q4_K_M约5-6 GB。仅可作为你自行进行阿拉伯语微调和安全测试的基础。
+- Q4_K_M下的VRAM需求：Gemma 3 4B约3 GB，Falcon-H1-7B约4.6 GB，Jais-3-7B约5.6 GB，ALLaM 7B和Qwen3-8B约5-6 GB，Jais-3-32B约21 GB。
+- RTX 4090 24 GB（Q4 吃紧）, A100/H100 80 GB (FP16)
+- 安装Ollama：curl -fsSL https://ollama.com/install.sh | sh（Linux），或从ollama.com下载（Windows/Mac）。
+- 拉取并运行Jais-3-7B：ollama run hf.co/IFM/Jais-3-7B-GGUF —— Q4_K_M文件约5.6 GB。可用"اكتب قصيدة عن أبوظبي"（写一首关于阿布扎比的诗）测试阿拉伯语。
+- 拉取 Qwen3-8B 用于多语言：ollama pull qwen3:8b——约 5 GB 下载。请在 MSA 和目标方言上分别测试。
+- 在24 GB显卡上运行Jais-3-32B：ollama run hf.co/IFM/Jais-3-32B-GGUF（Q4_K_M文件约21 GB，请将上下文窗口设小）。
+- 生产推理：高吞吐阿拉伯语API可用vLLM。IFM发布了Jais 3的vLLM配方（vllm 0.30.0及以上），vLLM也支持Qwen3。在localhost:8000提供兼容OpenAI的端点。
+- **ArabicMMLU：** MSA 中的学术和专业知识任务。可作为企业知识库和文档问答质量的参考指标。
+- 可以，前提是使用Q4量化的7B级模型。Jais-3-7B和Qwen3-8B约需5-6 GB VRAM，配RTX 4060（8 GB）的笔记本即可运行。Jais-3-32B需要24 GB及以上的台式机GPU。
+- Jais和Falcon-H1-Arabic有什么区别？
+- 两者都来自阿布扎比。Jais 3（MBZUAI/Inception42）提供Apache 2.0的可下载权重，从0.9B到375B MoE，可在自有硬件上运行。Falcon-H1-Arabic（TII）是3B、7B和34B的混合Mamba-Transformer系列，公布分数高，但我们没有找到公开权重；可在TII的Falcon Chat中使用。
+- Qwen3对阿拉伯语的通用支持很强（119种语言；235B模型在HELM Arabic开放权重中领先）。该分数不能套用到8B。请用自己的数据对比Qwen3-8B和Jais-3-7B：Jais专注阿拉伯语，Qwen3语言覆盖更广。
+- ALLaM是源自SDAIA、现归HUMAIN的沙特阿拉伯语模型系列。ALLaM-7B-Instruct-preview在Hugging Face标注为Apache 2.0，允许商用；上线前请查看模型卡。支撑HUMAIN Chat的34B我们未找到公开权重，访问需咨询HUMAIN。
+- Jais 3（MBZUAI/Inception42，阿布扎比）是阿联酋开发且可下载权重的选项，可本地部署。Falcon-H1-Arabic同样由阿联酋开发，但我们没有找到公开权重。政府机构可以使用什么由采购规则和安全审查决定。参见我们的 [UAE PDPL 数据主权指南](/zh/local-llms/uae-pdpl-data-sovereignty-local-ai-2026)。
+- 默认系统提示词："أجب باللغة العربية الفصحى"（用现代标准阿拉伯语回答）。对于海湾阿拉伯语（阿联酋、沙特、科威特），在系统提示词中添加示例方言短语，或在领域数据上微调。MSA 是覆盖最好的变体；质量因模型而异，方言尤其如此。在假定可用于生产之前，请专门用 5-10 条示例方言查询测试。
+- 可以。Jais 3采用Apache 2.0，允许微调。确认工具支持该架构后，可用Unsloth或PEFT库做LoRA或QLoRA。Falcon-H1-Arabic没有可微调的公开权重。训练数据留在本地可降低跨境传输风险，但合规还取决于你的合法性基础和保护措施。
+- Jais-3-7B的Q4_K_M文件约5.6 GB，中等上下文下8 GB显卡即可。Jais-3-32B约21 GB，可勉强装入RTX 4090等24 GB显卡。32B的BF16文件约70 GB，需要80 GB显卡或多卡。参见我们的 [VRAM计算指南](/zh/local-llms/vram-calculator-local-llm)。
+- Jais 3、Jais 2、Fanar-2-27B-Instruct、Qwen3-8B和ALLaM-7B-Instruct-preview在Hugging Face以Apache 2.0发布，允许商用。Falcon-H1-7B适用Falcon LLM License，Gemma 3适用Gemma Terms of Use，Llama 3.1适用其社区许可证，请先阅读条款。本文不构成法律意见。
+- 在部分基准上是的。HELM Arabic上闭源模型Arabic.AI LLM-X平均分最高，领先最好的开放权重模型Qwen3-235B（0.786）。我们查阅时，[Artificial Analysis](https://artificialanalysis.ai/models/multilingual/arabic)的阿拉伯语指数排名前列的也是专有模型。若提示词必须留在自有硬件上，请选开放权重模型。
+- Jais 3 on Hugging Face — [Jais-3-7B](https://huggingface.co/inception42/Jais-3-7B), [Jais-3-7B GGUF](https://huggingface.co/IFM/Jais-3-7B-GGUF), [Jais-3-32B GGUF](https://huggingface.co/IFM/Jais-3-32B-GGUF)
+- [ALLaM-7B-Instruct-preview model card](https://huggingface.co/humain-ai/ALLaM-7B-Instruct-preview)
+- [Meta — Llama 3.1 model card](https://github.com/meta-llama/llama-models/blob/main/models/llama3_1/MODEL_CARD.md)
+- 对比Jais 3、Qwen3、Fanar-2和ALLaM的阿拉伯语本地AI方案。含VRAM表、部署指南和本地部署的质量评测基准。
+- 可以，前提是使用Q4量化的7B级模型。Jais-3-7B和Qwen3-8B约需5-6 GB VRAM，配RTX 4060（8 GB）的笔记本即可运行。Jais-3-32B需要24 GB及以上的台式机GPU。
+- Jais和Falcon-H1-Arabic有什么区别？
+- 两者都来自阿布扎比。Jais 3（MBZUAI/Inception42）提供Apache 2.0的可下载权重，从0.9B到375B MoE，可在自有硬件上运行。Falcon-H1-Arabic（TII）是3B、7B和34B的混合Mamba-Transformer系列，公布分数高，但我们没有找到公开权重；可在TII的Falcon Chat中使用。
+- Qwen3对阿拉伯语的通用支持很强（119种语言；235B模型在HELM Arabic开放权重中领先）。该分数不能套用到8B。请用自己的数据对比Qwen3-8B和Jais-3-7B：Jais专注阿拉伯语，Qwen3语言覆盖更广。
+- ALLaM是源自SDAIA、现归HUMAIN的沙特阿拉伯语模型系列。ALLaM-7B-Instruct-preview在Hugging Face标注为Apache 2.0，允许商用；上线前请查看模型卡。支撑HUMAIN Chat的34B我们未找到公开权重，访问需咨询HUMAIN。
+- 阿拉伯文需要正确的 tokenization 以避免字符级错误。在阿拉伯语上原生训练的模型（Jais、Falcon-H1-Arabic）使用针对阿拉伯语形态优化的 tokenizer。通用多语言模型可能对阿拉伯语进行低效 tokenization（拆分词根-词型形态），导致复杂阿拉伯文本质量下降。生产部署前请用你的实际输入数据测试。
+- 这些模型按正确的从右到左方向生成阿拉伯文本——阿拉伯语在 Unicode 中是双向的，模型会产生正确的 RTL 阿拉伯文。你的应用界面必须处理 RTL 渲染（HTML dir="rtl"、CSS direction:rtl）。llama.cpp、Ollama 和 vLLM 会正确返回 Unicode 阿拉伯文本；方向由 UI 层处理。
+- Jais 3（MBZUAI/Inception42，阿布扎比）是阿联酋开发且可下载权重的选项，可本地部署。Falcon-H1-Arabic同样由阿联酋开发，但我们没有找到公开权重。政府机构可以使用什么由采购规则和安全审查决定。参见我们的 UAE PDPL 数据主权指南。
+- 默认系统提示词："أجب باللغة العربية الفصحى"（用现代标准阿拉伯语回答）。对于海湾阿拉伯语（阿联酋、沙特、科威特），在系统提示词中添加示例方言短语，或在领域数据上微调。MSA 是覆盖最好的变体；质量因模型而异，方言尤其如此。在假定可用于生产之前，请专门用 5-10 条示例方言查询测试。
+- 可以。Jais 3采用Apache 2.0，允许微调。确认工具支持该架构后，可用Unsloth或PEFT库做LoRA或QLoRA。Falcon-H1-Arabic没有可微调的公开权重。训练数据留在本地可降低跨境传输风险，但合规还取决于你的合法性基础和保护措施。
+- Jais-3-7B的Q4_K_M文件约5.6 GB，中等上下文下8 GB显卡即可。Jais-3-32B约21 GB，可勉强装入RTX 4090等24 GB显卡。32B的BF16文件约70 GB，需要80 GB显卡或多卡。参见我们的 VRAM计算指南。
+- Jais 3、Jais 2、Fanar-2-27B-Instruct、Qwen3-8B和ALLaM-7B-Instruct-preview在Hugging Face以Apache 2.0发布，允许商用。Falcon-H1-7B适用Falcon LLM License，Gemma 3适用Gemma Terms of Use，Llama 3.1适用其社区许可证，请先阅读条款。本文不构成法律意见。
+- 在部分基准上是的。HELM Arabic上闭源模型Arabic.AI LLM-X平均分最高，领先最好的开放权重模型Qwen3-235B（0.786）。我们查阅时，Artificial Analysis的阿拉伯语指数排名前列的也是专有模型。若提示词必须留在自有硬件上，请选开放权重模型。
+- 阿拉伯语原生首选（2026年10月）。0.9B-375B，Apache 2.0，MBZUAI/Inception42。
+- 支持阿拉伯语的多语言选项。119种语言。Apache 2.0。
+- 卡塔尔主权阿拉伯语模型（QCRI/HBKU）。Apache 2.0。OALL-v2 69.40。
+- 沙特阿拉伯语模型（HUMAIN/SDAIA）。7B预览版为Apache 2.0。
+- Google多语言模型，140多种语言含阿拉伯语。4B/12B。
+- 2026년 10월에 출시된 Jais 3(MBZUAI/Inception42, 아부다비, Apache 2.0)는 자체 하드웨어에서 아랍어를 처리할 때 가장 먼저 시험할 모델입니다. Jais-3-7B는 소비자용 GPU에서, Jais-3-32B는 24 GB 카드에서 실행됩니다. 다른 언어도 필요하면 Qwen3-8B를 선택합니다. TII는 Falcon-H1-Arabic의 높은 점수를 공개했지만 내려받을 수 있는 가중치는 찾지 못했습니다. 이 가이드는 모델을 비교하고 VRAM 표와 아랍어 로컬 AI의 배포 및 평가 방법을 안내합니다.
+- **2026년 10월에 출시된 Jais 3(MBZUAI/Inception42, 아부다비, Apache 2.0)는 자체 하드웨어에서 아랍어를 처리할 때 가장 먼저 시험할 모델입니다. Jais-3-7B는 소비자용 GPU에서, Jais-3-32B는 24 GB 카드에서 실행됩니다. 다른 언어도 필요하면 Qwen3-8B를 선택합니다. Falcon-H1-Arabic: 공개 점수는 높지만 공개 가중치 없음, TII가 Falcon Chat에서 제공.**
+- Jais 3 (MBZUAI/Inception42, Abu Dhabi), released October 2026, is our first pick for an Arabic-native local LLM, in sizes from 0.9B upward under the Apache 2.0 license. On consumer GPUs use Jais-3-7B (Q4_K_M file ~5.6 GB); on a 24 GB card use Jais-3-32B (~21 GB). For multilingual workloads use Qwen3
+- Jais 3 (7B/32B): Arabic-native, released October 2026 by MBZUAI/Inception42, Apache 2.0, the 32B Q4 file is ~21 GB
+- Falcon-H1-Arabic: strong published scores, but no public weights; TII offers it in Falcon Chat
+- Qwen3-8B: multilingual option with strong Arabic, ~5-6 GB VRAM Q4
+- ALLaM 7B (HUMAIN/SDAIA): Apache 2.0 preview on Hugging Face; the 34B model powers HUMAIN Chat
+- Llama 3.1-8B: Arabic is not one of its officially supported languages
+- Run with Ollama (ollama run hf.co/IFM/Jais-3-7B-GGUF) or vLLM for production Arabic inference
+- Jais 3 (MBZUAI/Inception42، أبوظبي)، الصادر في أكتوبر 2026، هو خيارنا الأول كنموذج LLM محلي عربي أصيل، بأحجام تبدأ من 0.9B وبترخيص Apache 2.0. على بطاقات المستهلكين استخدم Jais-3-7B (ملف Q4_K_M بحجم ~5.6 GB)، وعلى بطاقة 24 GB استخدم Jais-3-32B (~21 GB). للمهام متعددة اللغات استخدم Qwen3-8B. ولا تتوف
+- Jais 3 (7B/32B): عربي أصيل، صدر في أكتوبر 2026 من MBZUAI/Inception42، Apache 2.0، وملف Q4 لإصدار 32B بحجم ~21 GB
+- Falcon-H1-Arabic: نتائج منشورة قوية لكن بلا أوزان عامة؛ تقدّمه TII عبر Falcon Chat
+- Qwen3-8B: خيار متعدد اللغات مع دعم عربي قوي، ~5-6 GB VRAM عند Q4
+- ALLaM 7B (HUMAIN/SDAIA): نسخة تجريبية بترخيص Apache 2.0 على Hugging Face؛ ونموذج 34B يُشغِّل HUMAIN Chat
+- Llama 3.1-8B: العربية ليست ضمن لغاته المدعومة رسميًا
+- التشغيل عبر Ollama (ollama run hf.co/IFM/Jais-3-7B-GGUF) أو vLLM للاستدلال العربي في الإنتاج
+- Jais 3 (MBZUAI/Inception42, Abu Dhabi), veröffentlicht im Oktober 2026, ist unsere erste Wahl für ein arabisch-natives lokales LLM, in Größen ab 0,9B unter Apache-2.0-Lizenz. Auf Consumer-GPUs nehmen Sie Jais-3-7B (Q4_K_M-Datei ~5,6 GB), auf einer 24-GB-Karte Jais-3-32B (~21 GB). Für multilinguale A
+- Jais 3 (7B/32B): arabisch-nativ, veröffentlicht im Oktober 2026 von MBZUAI/Inception42, Apache 2.0, die 32B-Q4-Datei ist ~21 GB groß
+- Falcon-H1-Arabic: starke veröffentlichte Werte, aber keine öffentlichen Gewichte; TII bietet es im Falcon Chat an
+- Qwen3-8B: multilingualer Ansatz mit starkem Arabisch, ~5-6 GB VRAM Q4
+- ALLaM 7B (HUMAIN/SDAIA): Preview unter Apache 2.0 auf Hugging Face; das 34B-Modell betreibt HUMAIN Chat
+- Llama 3.1-8B: Arabisch gehört nicht zu den offiziell unterstützten Sprachen
+- Betrieb mit Ollama (ollama run hf.co/IFM/Jais-3-7B-GGUF) oder vLLM für Arabisch-Inferenz in der Produktion
+- Jais 3 (MBZUAI/Inception42, Abu Dabi), lanzado en octubre de 2026, es nuestra primera elección como LLM local árabe nativo, en tamaños desde 0.9B con licencia Apache 2.0. En GPUs de consumo usa Jais-3-7B (archivo Q4_K_M de ~5.6 GB); en una tarjeta de 24 GB usa Jais-3-32B (~21 GB). Para tareas multil
+- Jais 3 (7B/32B): árabe nativo, lanzado en octubre de 2026 por MBZUAI/Inception42, Apache 2.0, el archivo Q4 del 32B ocupa ~21 GB
+- Falcon-H1-Arabic: puntuaciones publicadas altas, pero sin pesos públicos; TII lo ofrece en Falcon Chat
+- Qwen3-8B: opción multilingüe con fuerte soporte árabe, ~5-6 GB VRAM Q4
+- ALLaM 7B (HUMAIN/SDAIA): preview con Apache 2.0 en Hugging Face; el modelo 34B impulsa HUMAIN Chat
+- Llama 3.1-8B: el árabe no está entre sus idiomas oficialmente admitidos
+- Ejecuta con Ollama (ollama run hf.co/IFM/Jais-3-7B-GGUF) o vLLM para inferencia en árabe en producción
+- Jais 3 (MBZUAI/Inception42, Abou Dabi), sorti en octobre 2026, est notre premier choix de LLM local arabophone natif, à partir de 0,9B sous licence Apache 2.0. Sur GPU grand public, prenez Jais-3-7B (fichier Q4_K_M d\'environ 5,6 Go) ; sur une carte de 24 Go, Jais-3-32B (~21 Go). Pour le multilingue
+- Jais 3 (7B/32B) : arabophone natif, sorti en octobre 2026 par MBZUAI/Inception42, Apache 2.0, le fichier Q4 du 32B pèse ~21 Go
+- Falcon-H1-Arabic : bons scores publiés, mais pas de poids publics ; TII le propose dans Falcon Chat
+- Qwen3-8B : option multilingue avec fort support arabe, ~5-6 Go VRAM Q4
+- ALLaM 7B (HUMAIN/SDAIA) : préversion Apache 2.0 sur Hugging Face ; le modèle 34B fait tourner HUMAIN Chat
+- Llama 3.1-8B : l\'arabe ne fait pas partie des langues officiellement prises en charge
+- Exécutez avec Ollama (ollama run hf.co/IFM/Jais-3-7B-GGUF) ou vLLM pour l\'inférence arabe en production
+- 2026年10月公開のJais 3（MBZUAI/Inception42、アブダビ）が、アラビア語ネイティブのローカルLLMとして当サイトの第一候補です。0.9BからApache 2.0ライセンスで提供されます。コンシューマーGPUではJais-3-7B（Q4_K_Mファイル約5.6 GB）、24 GBカードではJais-3-32B（約21 GB）を使います。多言語用途はQwen3-8Bです。Falcon-H1-Arabicの重みは公開されていません。
+- Jais 3（7B/32B）: アラビア語ネイティブ、2026年10月にMBZUAI/Inception42が公開、Apache 2.0、32BのQ4ファイルは約21 GB
+- Falcon-H1-Arabic: 公開スコアは高いが重みは非公開。TIIがFalcon Chatで提供
+- Qwen3-8B: アラビア語サポートが強い多言語オプション、Q4 ~5-6 GB VRAM
+- ALLaM 7B（HUMAIN/SDAIA）: Hugging FaceでApache 2.0のプレビュー版。34BはHUMAIN Chatを支える
+- Llama 3.1-8B: アラビア語は公式サポート言語に含まれない
+- 本番のアラビア語推論はOllama（ollama run hf.co/IFM/Jais-3-7B-GGUF）またはvLLMで実行
+- Jais 3 (MBZUAI/Inception42, Abu Dhabi), lançado em outubro de 2026, é nossa primeira escolha de LLM local árabe nativo, em tamanhos a partir de 0,9B com licença Apache 2.0. Em GPUs de consumo use o Jais-3-7B (arquivo Q4_K_M de ~5,6 GB); em uma placa de 24 GB, o Jais-3-32B (~21 GB). Para tarefas mult
+- Jais 3 (7B/32B): árabe nativo, lançado em outubro de 2026 pela MBZUAI/Inception42, Apache 2.0, o arquivo Q4 do 32B tem ~21 GB
+- Falcon-H1-Arabic: notas publicadas altas, mas sem pesos públicos; o TII o oferece no Falcon Chat
+- Qwen3-8B: opção multilíngue com forte suporte ao árabe, ~5-6 GB VRAM Q4
+- ALLaM 7B (HUMAIN/SDAIA): preview Apache 2.0 no Hugging Face; o modelo 34B alimenta o HUMAIN Chat
+- Llama 3.1-8B: o árabe não está entre os idiomas oficialmente suportados
+- Rode com Ollama (ollama run hf.co/IFM/Jais-3-7B-GGUF) ou vLLM para inferência em árabe em produção
+- 2026年10月发布的Jais 3（MBZUAI/Inception42，阿布扎比）是我们首推的阿拉伯语原生本地LLM，尺寸从0.9B起，采用Apache 2.0许可证。消费级GPU用Jais-3-7B（Q4_K_M文件约5.6 GB），24 GB显卡用Jais-3-32B（约21 GB）。多语言任务用Qwen3-8B。Falcon-H1-Arabic没有公开权重。
+- Jais 3（7B/32B）：阿拉伯语原生，2026年10月由MBZUAI/Inception42发布，Apache 2.0，32B的Q4文件约21 GB
+- Falcon-H1-Arabic：公布的分数高，但没有公开权重；TII在Falcon Chat中提供
+- Qwen3-8B：具有强阿拉伯语支持的多语言选项，Q4约5-6 GB VRAM
+- ALLaM 7B（HUMAIN/SDAIA）：Hugging Face上有Apache 2.0预览版；34B模型支撑HUMAIN Chat
+- Llama 3.1-8B：阿拉伯语不在其官方支持语言之列
+- 生产环境的阿拉伯语推理可用Ollama（ollama run hf.co/IFM/Jais-3-7B-GGUF）或vLLM
+- 2026년 10월 출시된 Jais 3(MBZUAI/Inception42, 아부다비)는 아랍어 네이티브 로컬 LLM 중 첫 번째 추천 모델이며, 0.9B부터 Apache 2.0 라이선스로 제공됩니다. 소비자용 GPU에서는 Jais-3-7B(Q4_K_M 파일 약 5.6 GB), 24 GB 카드에서는 Jais-3-32B(약 21 GB)를 사용합니다. 다국어 작업에는 Qwen3-8B를 사용합니다. Falcon-H1-Arabic은 공개 가중치가 없습니다.
+- Jais 3(7B/32B): 아랍어 네이티브, 2026년 10월 MBZUAI/Inception42 출시, Apache 2.0, 32B Q4 파일 약 21 GB
+- Falcon-H1-Arabic: 공개 점수는 높지만 공개 가중치 없음, TII가 Falcon Chat에서 제공
+- Qwen3-8B: 강력한 아랍어 지원을 갖춘 다국어 옵션, Q4 ~5-6 GB VRAM
+- ALLaM 7B(HUMAIN/SDAIA): Hugging Face의 Apache 2.0 프리뷰, 34B 모델은 HUMAIN Chat 구동
+- Llama 3.1-8B: 아랍어는 공식 지원 언어가 아님
+- 프로덕션 아랍어 추론은 Ollama(ollama run hf.co/IFM/Jais-3-7B-GGUF) 또는 vLLM으로 실행
+- **Jais 3(MBZUAI/Inception42, 아부다비):** 아랍어 네이티브 첫 번째 추천, 2026년 10월 출시. 0.9B부터 375B MoE 플래그십까지 언어 모델 6종, Apache 2.0. 32B Q4_K_M 파일은 약 21 GB(24 GB GPU에서는 여유가 적음), 7B는 약 5.6 GB입니다.
+- **Falcon-H1-Arabic(TII, 아부다비):** 2026년 1월 3B, 7B, 34B로 발표되었으며 개발사 발표 점수가 높습니다. Hugging Face에서 내려받을 수 있는 가중치를 찾지 못해 온프레미스 선택지가 아닙니다. TII의 다국어 모델 Falcon-H1-7B는 내려받을 수 있습니다.
+- **Qwen3-8B (Alibaba Cloud):** 강력한 아랍어 지원을 갖춘 다국어 옵션입니다. HELM Arabic에서 평균 0.786(235B 변형); 8B는 Q4에서 ~5-6 GB VRAM에 맞습니다. 119개 언어 지원.
+- **ALLaM(HUMAIN/SDAIA, 사우디아라비아):** ALLaM-7B-Instruct-preview는 Hugging Face에 Apache 2.0으로 공개되어 있으며 컨텍스트는 4,096 토큰입니다. ALLaM 34B는 HUMAIN Chat을 구동하며 공개 가중치는 찾지 못했습니다.
+- **MSA vs. 방언:** 현대 표준 아랍어(MSA)는 가장 잘 지원되는 변종이지만 품질은 모델마다 다릅니다. 방언 커버리지는 다양합니다 — 대상 변형의 실제 예시로 특정 사용 사례를 테스트하십시오.
+- **배포:** 개발사가 llama.cpp와 Ollama용 Jais 3 GGUF 파일을 공개합니다(ollama run hf.co/IFM/Jais-3-7B-GGUF). ALLaM은 GGUF 변환이 필요합니다.
+- **데이터 상주:** 아랍어 NLP를 로컬에서 실행하면 프롬프트가 자체 장비에서 처리되어 UAE PDPL, Saudi NDMO, 걸프 데이터 주권 요구에 대응하는 데 도움이 됩니다. 로컬 호스팅만으로 시스템이 규정을 준수하게 되는 것은 아닙니다.
+- Jais 3(Apache 2.0, 아부다비, 2026년 10월 출시)는 아랍어 네이티브 로컬 LLM 중 첫 번째 추천이며, 소비자 하드웨어용 다국어 대안은 Qwen3-8B입니다.
+- 자체 서버에서 실행하는 아랍어 AI: 아랍어 품질은 Jais 3(32B는 24 GB GPU 필요, 7B는 일반 게이밍 GPU에서 실행), 다른 언어도 필요하면 Qwen3-8B.
+- **데이터 주권이 두 번째 동인입니다.** 걸프 규제 당국(UAE PDPL, 사우디아라비아 NDMO)은 국경 간 개인정보 이전을 제한합니다. 아랍어 고객 또는 환자 데이터를 미국 호스팅 클라우드 API로 전송하면 이전 위험이 발생합니다. 아랍어 NLP를 로컬에서 실행하면 추론을 위해 해당 데이터를 국외로 보낼 필요가 없습니다. [UAE PDPL 데이터 주권 가이드](/ko/local-llms/uae-pdpl-data-sovereignty-local-ai-2026)를 참조하십시오.
+- **"번역된 영어" 품질 격차.** 많은 범용 LLM이 아랍어 지원을 주장하지만 주로 번역된 영어 데이터로 미세 조정되었습니다. 아랍어의 토큰화는 비효율적일 수 있습니다(토크나이저가 아랍어 단어를 여러 작은 조각으로 나눌 수 있음). Jais 및 Falcon-H1-Arabic과 같은 진정한 이중 언어 모델은 아랍어 코퍼스로 네이티브로 훈련됩니다.
+- 아랍어 로컬 LLM 선택 결정 트리: 24 GB GPU에서 아랍어 품질은 Jais-3-32B(약 21 GB), 소비자용 GPU는 Jais-3-7B(약 5.6 GB), 다국어는 Qwen3-8B(약 5-6 GB), 가장 작은 다국어 선택지는 Gemma 3 4B(약 3 GB).
+- **1. Jais 3(7B / 32B) — 아랍어 네이티브 첫 번째 추천(Apache 2.0).** 개발사: MBZUAI의 Institute of Foundation Models(IFM)와 Inception42, Cerebras Systems 협력. 2026년 10월 출시되어 Jais 30B와 [Jais 2](https://huggingface.co/inception42/Jais-2-8B-Chat)(8B·70B 채팅, Apache 2.0, 2025년 12월, 계속 내려받을 수 있음)를 잇습니다. 라인업은 0.9B부터 375B(활성 
+- **2. Qwen3-8B — 다국어 선택지(Alibaba Cloud).** 119개 언어와 방언 지원. 벤치마크: 훨씬 큰 Qwen3-235B-A22B가 HELM Arabic에서 평균 0.786으로 오픈 웨이트 최고였으며, 이 점수는 로컬용 크기인 8B에는 적용되지 않습니다. 라이선스: Apache 2.0. VRAM: Q4_K_M 약 5-6 GB. 적합한 용도: 아랍어, 영어, 다른 언어를 한 모델로 처리하는 팀(ollama pull qwen3:8b).
+- **3. Fanar-2-27B-Instruct — 카타르의 소버린 아랍어 모델(Apache 2.0).** 개발사: Qatar Computing Research Institute(QCRI), 하마드 빈 칼리파 대학. 2026년 3월경 공개. Gemma-3-27B-pt에서 추가 사전학습했으며 기술 보고서는 선별한 120B 토큰 말뭉치를 제시합니다. 컨텍스트 32,768 토큰. 현대 표준 아랍어와 걸프, 레반트, 이집트 방언을 지원하고 도구 호출과 선택형 사고 모드를 제공합니다. 개발사 발표: OALL-v2 69.40, ArabicMML
+- **4. ALLaM 7B / 34B — 사우디 국가 모델(HUMAIN/SDAIA).** [ALLaM-7B-Instruct-preview](https://huggingface.co/humain-ai/ALLaM-7B-Instruct-preview)는 Hugging Face에 Apache 2.0으로 공개되어 있으며 컨텍스트는 4,096 토큰입니다. 34B 모델은 2025년 8월 출시된 HUMAIN Chat을 구동하며, 34B 공개 가중치는 찾지 못했습니다. ALLaM-2-7B-Instruct는 2024년 9월부터 Microsoft Azu
+- **5. Falcon-H1-Arabic — 공개 점수는 높지만 공개 가중치 없음(TII 아부다비).** 2026년 1월 [3B, 7B, 34B](https://huggingface.co/blog/tiiuae/falcon-h1-arabic)가 발표되었습니다. TII는 Open Arabic LLM Leaderboard(OALL)에서 7B 71.7%, 34B 약 75%라고 발표했습니다. Hugging Face의 tiiuae 계정에서 내려받을 수 있는 가중치를 찾지 못했으며, TII는 Falcon Chat에서 모델을 제공합니다. 로컬용으로
+- **6. Gemma 3(4B/12B) — 아랍어를 포함한 다국어(Google).** 140개 이상 언어. 라이선스: Gemma Terms of Use. VRAM: 4B Q4 약 3 GB, 12B Q4 약 8 GB. 적합한 용도: 소형 하드웨어에서의 번역, 요약, 아랍어 문서 처리.
+- **7. Llama 3.1-8B-Instruct — 그대로는 아랍어에 권장하지 않음(Meta).** [Meta 모델 카드](https://github.com/meta-llama/llama-models/blob/main/models/llama3_1/MODEL_CARD.md)의 지원 언어 8개에 아랍어는 없습니다. 라이선스: Llama 3.1 Community License. VRAM: Q4_K_M 약 5-6 GB. 자체 아랍어 파인튜닝과 안전성 테스트의 기반으로만 고려하십시오.
+- Q4_K_M 기준 VRAM: Gemma 3 4B 약 3 GB, Falcon-H1-7B 약 4.6 GB, Jais-3-7B 약 5.6 GB, ALLaM 7B와 Qwen3-8B 약 5-6 GB, Jais-3-32B 약 21 GB.
+- RTX 4090 24 GB (Q4 빠듯함), A100/H100 80 GB (FP16)
+- Ollama 설치: curl -fsSL https://ollama.com/install.sh | sh(Linux) 또는 ollama.com에서 다운로드(Windows/Mac).
+- Jais-3-7B를 내려받아 실행: ollama run hf.co/IFM/Jais-3-7B-GGUF — Q4_K_M 파일은 약 5.6 GB입니다. "اكتب قصيدة عن أبوظبي"(아부다비에 관한 시를 써 주세요) 같은 프롬프트로 시험합니다.
+- 다국어용 Qwen3-8B 받기: ollama pull qwen3:8b — ~5 GB 다운로드. MSA와 대상 방언 모두에서 테스트하십시오.
+- 24 GB GPU에서 Jais-3-32B: ollama run hf.co/IFM/Jais-3-32B-GGUF(Q4_K_M 파일이 약 21 GB이므로 컨텍스트 창을 작게 유지).
+- 프로덕션 추론: 처리량이 높은 아랍어 API에는 vLLM을 사용합니다. IFM이 Jais 3용 vLLM 레시피(vllm 0.30.0 이상)를 공개했고 vLLM은 Qwen3를 지원합니다. localhost:8000에 OpenAI 호환 엔드포인트를 제공합니다.
+- **ArabicMMLU:** MSA의 학술 및 전문 지식 작업. 엔터프라이즈 지식 베이스 및 문서 Q&A 품질을 가늠하는 데 유용한 지표입니다.
+- 네, Q4 양자화한 7B급 모델이면 가능합니다. Jais-3-7B와 Qwen3-8B는 약 5-6 GB VRAM이 필요하므로 RTX 4060(8 GB) 노트북에서 실행할 수 있습니다. Jais-3-32B는 24 GB 이상의 데스크톱 GPU가 필요합니다.
+- Jais와 Falcon-H1-Arabic의 차이는 무엇입니까?
+- 둘 다 아부다비에서 나왔습니다. Jais 3(MBZUAI/Inception42)는 0.9B부터 375B MoE까지 Apache 2.0 가중치를 내려받을 수 있어 자체 하드웨어에서 실행됩니다. Falcon-H1-Arabic(TII)은 3B, 7B, 34B의 하이브리드 Mamba-Transformer 계열로 공개 점수가 높지만 공개 가중치는 찾지 못했으며, TII의 Falcon Chat에서 사용할 수 있습니다.
+- Qwen3는 아랍어를 전반적으로 잘 지원합니다(119개 언어, 235B 모델이 HELM Arabic 오픈 웨이트 1위). 이 점수는 8B로 이어지지 않습니다. 자체 데이터로 Qwen3-8B와 Jais-3-7B를 비교하십시오. Jais는 아랍어 중심, Qwen3는 더 넓은 다국어 선택입니다.
+- ALLaM은 SDAIA에서 시작해 현재 HUMAIN 산하에 있는 아랍어 중심의 사우디 모델 계열입니다. ALLaM-7B-Instruct-preview는 Hugging Face에 Apache 2.0으로 표시되어 상업적 사용이 가능하며, 도입 전에 모델 카드를 확인하십시오. HUMAIN Chat을 구동하는 34B의 공개 가중치는 찾지 못했으므로 접근은 HUMAIN에 문의하십시오.
+- Jais 3(MBZUAI/Inception42, 아부다비)는 가중치를 내려받을 수 있는 UAE 개발 선택지로 온프레미스에 배포할 수 있습니다. Falcon-H1-Arabic도 UAE에서 개발되었지만 공개 가중치는 찾지 못했습니다. 정부 기관이 무엇을 쓸 수 있는지는 조달 규정과 보안 심사가 결정합니다. [UAE PDPL 데이터 주권 가이드](/ko/local-llms/uae-pdpl-data-sovereignty-local-ai-2026)를 참조하십시오.
+- 기본 시스템 프롬프트: "أجب باللغة العربية الفصحى"(현대 표준 아랍어로 답하세요). 걸프 아랍어(에미리트, 사우디, 쿠웨이트)의 경우, 시스템 프롬프트에 예시 방언 구문을 추가하거나 도메인 데이터로 미세 조정하십시오. MSA가 가장 잘 지원되며, 품질은 모델마다 다르고 특히 방언에서 차이가 큽니다. 프로덕션 품질을 가정하기 전에 5-10개의 예시 방언 쿼리로 구체적으로 테스트하십시오.
+- 자체 아랍어 데이터로 Jais를 파인튜닝할 수 있습니까?
+- 네. Jais 3는 Apache 2.0이라 파인튜닝이 허용됩니다. 아키텍처 지원 여부를 확인한 뒤 Unsloth나 PEFT 라이브러리로 LoRA 또는 QLoRA를 사용하십시오. Falcon-H1-Arabic은 파인튜닝할 공개 가중치가 없습니다. 학습 데이터를 온프레미스에 두면 국외 이전 위험이 줄지만, 규정 준수는 적법 근거와 보호 조치에도 달려 있습니다.
+- Jais-3-7B의 Q4_K_M 파일은 약 5.6 GB라 중간 크기 컨텍스트라면 8 GB GPU로 충분합니다. Jais-3-32B는 약 21 GB로 RTX 4090 같은 24 GB GPU에 여유가 적게 들어갑니다. 32B BF16 파일은 약 70 GB로 80 GB GPU나 여러 GPU가 필요합니다. [VRAM 계산 가이드](/ko/local-llms/vram-calculator-local-llm)를 참조하십시오.
+- 상업적으로 사용할 수 있는 오픈 아랍어 LLM은 무엇입니까?
+- Jais 3, Jais 2, Fanar-2-27B-Instruct, Qwen3-8B, ALLaM-7B-Instruct-preview는 Hugging Face에 Apache 2.0으로 공개되어 상업적 사용이 가능합니다. Falcon-H1-7B는 Falcon LLM License, Gemma 3는 Gemma Terms of Use, Llama 3.1은 커뮤니티 라이선스를 따르므로 먼저 조건을 확인하십시오. 법률 자문이 아닙니다.
+- 클라우드 모델이 로컬 모델보다 아랍어를 더 잘합니까?
+- 일부 벤치마크에서는 그렇습니다. HELM Arabic에서 비공개 모델 Arabic.AI LLM-X의 평균이 가장 높았고, 오픈 웨이트 최고인 Qwen3-235B(0.786)를 앞섰습니다. 확인 당시 [Artificial Analysis](https://artificialanalysis.ai/models/multilingual/arabic)의 아랍어 지수에서도 비공개 모델이 상위였습니다. 프롬프트가 자체 하드웨어에 남아야 한다면 오픈 웨이트 모델을 선택하십시오.
+- [ALLaM-7B-Instruct-preview model card](https://huggingface.co/humain-ai/ALLaM-7B-Instruct-preview)
+- [Meta — Llama 3.1 model card](https://github.com/meta-llama/llama-models/blob/main/models/llama3_1/MODEL_CARD.md)
+- 아랍어 로컬 AI로서 Jais 3, Qwen3, Fanar-2, ALLaM을 비교합니다. VRAM 표, 설정 가이드, 온프레미스 품질 평가 벤치마크를 제공합니다.
+- 네, Q4 양자화한 7B급 모델이면 가능합니다. Jais-3-7B와 Qwen3-8B는 약 5-6 GB VRAM이 필요하므로 RTX 4060(8 GB) 노트북에서 실행할 수 있습니다. Jais-3-32B는 24 GB 이상의 데스크톱 GPU가 필요합니다.
+- Jais와 Falcon-H1-Arabic의 차이는 무엇입니까?
+- 둘 다 아부다비에서 나왔습니다. Jais 3(MBZUAI/Inception42)는 0.9B부터 375B MoE까지 Apache 2.0 가중치를 내려받을 수 있어 자체 하드웨어에서 실행됩니다. Falcon-H1-Arabic(TII)은 3B, 7B, 34B의 하이브리드 Mamba-Transformer 계열로 공개 점수가 높지만 공개 가중치는 찾지 못했으며, TII의 Falcon Chat에서 사용할 수 있습니다.
+- Qwen3는 아랍어를 전반적으로 잘 지원합니다(119개 언어, 235B 모델이 HELM Arabic 오픈 웨이트 1위). 이 점수는 8B로 이어지지 않습니다. 자체 데이터로 Qwen3-8B와 Jais-3-7B를 비교하십시오. Jais는 아랍어 중심, Qwen3는 더 넓은 다국어 선택입니다.
+- ALLaM은 SDAIA에서 시작해 현재 HUMAIN 산하에 있는 아랍어 중심의 사우디 모델 계열입니다. ALLaM-7B-Instruct-preview는 Hugging Face에 Apache 2.0으로 표시되어 상업적 사용이 가능하며, 도입 전에 모델 카드를 확인하십시오. HUMAIN Chat을 구동하는 34B의 공개 가중치는 찾지 못했으므로 접근은 HUMAIN에 문의하십시오.
+- 아랍어 스크립트는 문자 수준 오류를 피하기 위해 적절한 토큰화가 필요합니다. 아랍어로 네이티브 훈련된 모델(Jais, Falcon-H1-Arabic)은 아랍어 형태론에 최적화된 토크나이저를 사용합니다. 일반 다국어 모델은 아랍어를 비효율적으로 토큰화할 수 있어(어근-패턴 형태론 분할) 복잡한 아랍어 텍스트에서 품질 저하를 초래합니다. 프로덕션 배포 전에 실제 입력 데이터로 테스트하십시오.
+- 모델은 올바른 오른쪽에서 왼쪽 방향으로 아랍어 텍스트를 생성합니다 — 아랍어는 유니코드에서 양방향이며 모델은 적절한 RTL 아랍어를 생성합니다. 애플리케이션 인터페이스가 RTL 렌더링(HTML dir="rtl", CSS direction:rtl)을 처리해야 합니다. llama.cpp, Ollama, vLLM은 유니코드 아랍어 텍스트를 올바르게 반환하며; 방향은 UI 레이어가 처리합니다.
+- Jais 3(MBZUAI/Inception42, 아부다비)는 가중치를 내려받을 수 있는 UAE 개발 선택지로 온프레미스에 배포할 수 있습니다. Falcon-H1-Arabic도 UAE에서 개발되었지만 공개 가중치는 찾지 못했습니다. 정부 기관이 무엇을 쓸 수 있는지는 조달 규정과 보안 심사가 결정합니다. UAE PDPL 데이터 주권 가이드를 참조하십시오.
+- 기본 시스템 프롬프트: "أجب باللغة العربية الفصحى"(현대 표준 아랍어로 답하세요). 걸프 아랍어(에미리트, 사우디, 쿠웨이트)의 경우, 시스템 프롬프트에 예시 방언 구문을 추가하거나 도메인 데이터로 미세 조정하십시오. MSA가 가장 잘 지원되며, 품질은 모델마다 다르고 특히 방언에서 차이가 큽니다. 프로덕션 품질을 가정하기 전에 5-10개의 예시 방언 쿼리로 구체적으로 테스트하십시오.
+- 자체 아랍어 데이터로 Jais를 파인튜닝할 수 있습니까?
+- 네. Jais 3는 Apache 2.0이라 파인튜닝이 허용됩니다. 아키텍처 지원 여부를 확인한 뒤 Unsloth나 PEFT 라이브러리로 LoRA 또는 QLoRA를 사용하십시오. Falcon-H1-Arabic은 파인튜닝할 공개 가중치가 없습니다. 학습 데이터를 온프레미스에 두면 국외 이전 위험이 줄지만, 규정 준수는 적법 근거와 보호 조치에도 달려 있습니다.
+- Jais-3-7B의 Q4_K_M 파일은 약 5.6 GB라 중간 크기 컨텍스트라면 8 GB GPU로 충분합니다. Jais-3-32B는 약 21 GB로 RTX 4090 같은 24 GB GPU에 여유가 적게 들어갑니다. 32B BF16 파일은 약 70 GB로 80 GB GPU나 여러 GPU가 필요합니다. VRAM 계산 가이드를 참조하십시오.
+- 상업적으로 사용할 수 있는 오픈 아랍어 LLM은 무엇입니까?
+- Jais 3, Jais 2, Fanar-2-27B-Instruct, Qwen3-8B, ALLaM-7B-Instruct-preview는 Hugging Face에 Apache 2.0으로 공개되어 상업적 사용이 가능합니다. Falcon-H1-7B는 Falcon LLM License, Gemma 3는 Gemma Terms of Use, Llama 3.1은 커뮤니티 라이선스를 따르므로 먼저 조건을 확인하십시오. 법률 자문이 아닙니다.
+- 클라우드 모델이 로컬 모델보다 아랍어를 더 잘합니까?
+- 일부 벤치마크에서는 그렇습니다. HELM Arabic에서 비공개 모델 Arabic.AI LLM-X의 평균이 가장 높았고, 오픈 웨이트 최고인 Qwen3-235B(0.786)를 앞섰습니다. 확인 당시 Artificial Analysis의 아랍어 지수에서도 비공개 모델이 상위였습니다. 프롬프트가 자체 하드웨어에 남아야 한다면 오픈 웨이트 모델을 선택하십시오.
+- 아랍어 네이티브 첫 번째 추천(2026년 10월). 0.9B-375B, Apache 2.0, MBZUAI/Inception42.
+- 아랍어를 지원하는 다국어 선택지. 119개 언어. Apache 2.0.
+- 카타르 소버린 아랍어 모델(QCRI/HBKU). Apache 2.0. OALL-v2 69.40.
+- 사우디 아랍어 모델(HUMAIN/SDAIA). 7B 프리뷰는 Apache 2.0.
+- 아랍어 점수는 공개, 공개 가중치 없음(TII).
+- Google 다국어 모델, 아랍어 포함 140개 이상 언어. 4B/12B.

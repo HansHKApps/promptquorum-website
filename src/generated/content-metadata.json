@@ -2544,7 +2544,7 @@
       "images": []
     },
     "mlx-vs-ollama-vs-llama-cpp-mac": {
-      "dateModified": "2026-11-09",
+      "dateModified": "2026-12-12",
       "lastFactChecked": null,
       "publishDate": "2026-05-15",
       "hasSections": true,
@@ -2562,7 +2562,7 @@
       "images": [
         {
           "url": "/images/mlx-vs-ollama-vs-llama-cpp-mac-benchmarks-hero-en.webp",
-          "title": "MLX is 20–40% faster across models due to native Metal optimization."
+          "title": "Ollama's own figures: its MLX engine against its earlier llama.cpp-based engine."
         },
         {
           "url": "/images/mlx-vs-ollama-vs-llama-cpp-mac-decision-matrix-hero-en.webp",
@@ -2814,7 +2814,7 @@
       "images": []
     },
     "run-qwen-vl-locally-2026": {
-      "dateModified": "2026-12-11",
+      "dateModified": "2026-12-12",
       "lastFactChecked": null,
       "publishDate": "2026-05-22",
       "hasSections": true,
@@ -3053,7 +3053,7 @@
       ]
     },
     "best-arabic-local-llms-2026": {
-      "dateModified": "2026-11-19",
+      "dateModified": "2026-12-12",
       "lastFactChecked": null,
       "publishDate": "2026-06-14",
       "hasSections": true,
@@ -3071,11 +3071,11 @@
       "images": [
         {
           "url": "/images/best-arabic-local-llms-2026-decision-tree-en.svg",
-          "title": "Decision tree for choosing an Arabic local LLM: Jais-3-32B for best Arabic quality (~19-20 GB VRAM), Jais-3-7B or Falcon-H1-Arabic 7B for consumer GPUs (~5-6 GB), Qwen3-8B for multilingual use (~5-6 GB), or Llama 3.1-8B as a broad multilingual baseline."
+          "title": "Decision tree for choosing an Arabic local LLM: Jais-3-32B for Arabic quality on a 24 GB GPU (~21 GB), Jais-3-7B for consumer GPUs (~5.6 GB), Qwen3-8B for multilingual use (~5-6 GB), or Gemma 3 4B as the smallest multilingual option (~3 GB)."
         },
         {
           "url": "/images/best-arabic-local-llms-2026-vram-by-model-en.svg",
-          "title": "VRAM requirements for Arabic local LLMs at Q4_K_M quantization: Gemma 3 4B needs ~3 GB, Falcon-H1-Arabic 7B, Jais-3-7B, and ALLaM 7B need ~5-6 GB, Qwen3-8B needs 5-6 GB, and Jais-3-32B needs 19-20 GB VRAM."
+          "title": "VRAM requirements for Arabic local LLMs at Q4_K_M quantization: Gemma 3 4B needs ~3 GB, Falcon-H1-7B ~4.6 GB, Jais-3-7B ~5.6 GB, ALLaM 7B and Qwen3-8B ~5-6 GB, and Jais-3-32B ~21 GB."
         }
       ]
     },
@@ -3771,8 +3771,8 @@
       "images": []
     },
     "context-windows-explained": {
-      "dateModified": "2026-11-09",
-      "lastFactChecked": "2026-08-29",
+      "dateModified": "2026-12-12",
+      "lastFactChecked": "2026-12-12",
       "publishDate": "2026-03-22",
       "hasSections": true,
       "langs": [
@@ -3793,11 +3793,11 @@
         },
         {
           "url": "/images/context-window-prompt-strategies-en.svg",
-          "title": "Prompt trimming saves 30–50% of tokens: removing redundant context from earlier turns keeps the window focused on what the model needs to answer correctly."
+          "title": "Example from the diagram: removing repeated history cuts the prompt from about 850 to about 420 tokens."
         },
         {
           "url": "/images/context-windows-explained-context-table-hero-en.webp",
-          "title": "Context window sizes in 2026: GPT-5.6, Claude Opus 5, and Gemini 3.1 Pro all cluster around 1-1.05M tokens — enough to fit an entire codebase or legal document in one request."
+          "title": "Context habits compared: which ones use up your token budget and which ones save it."
         }
       ]
     },
@@ -9541,7 +9541,7 @@
       "images": []
     },
     "best-local-tts-raspberry-pi": {
-      "dateModified": "2026-12-11",
+      "dateModified": "2026-12-12",
       "lastFactChecked": null,
       "publishDate": "2026-09-11",
       "hasSections": true,
@@ -15789,7 +15789,7 @@
       "images": []
     },
     "whatIsQ4KMQuantization": {
-      "dateModified": "2026-11-06",
+      "dateModified": "2026-12-12",
       "lastFactChecked": null,
       "publishDate": "2026-05-18",
       "hasSections": true,

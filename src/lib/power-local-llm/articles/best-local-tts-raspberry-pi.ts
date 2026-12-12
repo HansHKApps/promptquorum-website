@@ -12,8 +12,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-11',
-    dateModified: '2026-12-11',
-    next_refresh_due: '2027-03-11',
+    dateModified: '2026-12-12',
+    next_refresh_due: '2027-03-12',
     designSkin: 'hub',
     theme: 'Voice, Speech & Multimodal',
     heroImage: '/images/best-local-tts-raspberry-pi-hero-en.webp',
@@ -56,7 +56,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'espeak-ng is the lightest option by far but sounds mechanical, not natural — a fallback, not a first choice.',
           'A Raspberry Pi 5 (BCM2712, quad-core Cortex-A76 at 2.4GHz) is meaningfully faster than a Raspberry Pi 4 (Cortex-A72 at up to 1.8GHz) for any CPU-bound TTS workload.',
         ],
-        updatedDate: '2026-09-11',
+        updatedDate: '2026-12-12',
       },
     },
     toc: [
@@ -67,6 +67,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Kokoro: Higher Quality, Heavier Cost', anchor: 'kokoro' },
       { label: 'Coqui TTS and XTTS v2: When Voice Cloning Matters', anchor: 'coqui-xtts' },
       { label: 'espeak-ng: The Lightweight Fallback', anchor: 'espeak' },
+      { label: 'KittenTTS, sherpa-onnx and MeloTTS', anchor: 'other-options' },
       { label: 'How to Install Piper on a Raspberry Pi', anchor: 'setup' },
       { label: 'Raspberry Pi 4 vs Raspberry Pi 5 for TTS', anchor: 'pi4-vs-pi5' },
       { label: 'Frequently Asked Questions', anchor: 'faq' },
@@ -129,7 +130,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             'Engine': '[Piper](/power-local-llm/piper-tts-review)',
             'RAM footprint': 'Low (model files typically well under 100 MB per voice)',
-            'CPU-only feasibility': 'Designed for it; widely reported real-time on Pi 4',
+            'CPU-only feasibility': 'Designed for it; Home Assistant docs: medium voices generate 1.6 s of audio per second on a Pi',
             'Install complexity': 'One command: `pip install piper-tts`',
             'Voice quality': 'Good, natural-enough neural voices; no cloning',
           },
@@ -138,14 +139,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'RAM footprint': 'Moderate (82M-parameter model, ~327 MB weights)',
             'CPU-only feasibility': 'Runs on CPU; no documented Pi real-time benchmark',
             'Install complexity': 'Python package + model download; more dependencies than Piper',
-            'Voice quality': 'Higher — near the top of independent TTS-quality rankings',
+            'Voice quality': 'Higher than Piper; 8 languages and 54 voices in v1.0',
           },
           {
             'Engine': '[Coqui TTS / XTTS v2](/power-local-llm/xtts-v2-review)',
             'RAM footprint': 'High; GPU VRAM assumed for documented latency figures',
             'CPU-only feasibility': 'Poor; PromptQuorum\'s own XTTS v2 review flags CPU-only Pi use as impractical',
             'Install complexity': 'Toolkit install plus license acceptance (CPML for XTTS v2)',
-            'Voice quality': 'Highest — including 6-second voice cloning across 17 languages',
+            'Voice quality': '6-second voice cloning across 17 languages',
           },
           {
             'Engine': 'espeak-ng',
@@ -153,6 +154,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'CPU-only feasibility': 'Trivial; runs on almost any hardware including microcontrollers',
             'Install complexity': 'Available via most Linux package managers directly',
             'Voice quality': 'Mechanical, formant-synthesis sound — not natural speech',
+          },
+          {
+            'Engine': '[KittenTTS](https://github.com/KittenML/KittenTTS)',
+            'RAM footprint': 'Small (4–48 MB model files for KittenTTS 2 Pico to Mini)',
+            'CPU-only feasibility': 'Runs on CPU; Adafruit reports tests on Pi 4 and Pi 5',
+            'Install complexity': 'Python package (3.10+ for KittenTTS 2) plus model download',
+            'Voice quality': 'Neural voices; PromptQuorum has not tested it',
           },
         ],
       },
@@ -166,7 +174,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Built for embedded and resource-constrained devices.** Piper uses a neural, VITS-style architecture exported to [ONNX Runtime](https://onnxruntime.ai/) for fast CPU inference — a deliberate choice for hardware that has no GPU to fall back on.',
           '**Still the default in Home Assistant.** Piper is the default local text-to-speech engine in [Home Assistant](https://www.home-assistant.io/)\'s voice pipeline, maintained by the [Open Home Foundation](https://www.openhomefoundation.org/), the same nonprofit that stewards Home Assistant — and a large share of Home Assistant installs run on a Raspberry Pi.',
           '**No GPU required, ever.** Optional CUDA GPU acceleration exists for higher throughput on desktop hardware, but it is not required — Piper is designed to run in real time on CPU alone.',
-          '**No voice cloning — a fixed voice catalog instead.** Piper ships dozens of pre-trained voices across 20+ languages rather than cloning a voice from a sample; that is a real trade-off against XTTS v2, but it is also what keeps Piper\'s resource footprint small enough for a Raspberry Pi.',
+          '**No voice cloning — a fixed voice catalog instead.** Piper ships dozens of pre-trained voices across 40+ languages rather than cloning a voice from a sample; that is a real trade-off against XTTS v2, but it is also what keeps Piper\'s resource footprint small enough for a Raspberry Pi.',
+          '**A published speed figure exists.** The [Home Assistant documentation](https://www.home-assistant.io/voice_control/voice_remote_local_assistant/) calls Piper optimized for the Raspberry Pi 4 and states that, with medium-quality models, a Raspberry Pi generates 1.6 seconds of voice in one second. PromptQuorum has not measured this figure.',
         ],
         note: 'Piper\'s license changed from MIT (the original, now-archived rhasspy/piper repository) to GPL-3.0-or-later when active development moved to OHF-Voice/piper1-gpl in 2025. See PromptQuorum\'s [full Piper TTS review](/power-local-llm/piper-tts-review) for the complete licensing history and real install commands.',
       },
@@ -210,6 +219,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Choose it only when RAM or CPU is so constrained** that even Piper is not viable — for example, a microcontroller-class device rather than a Raspberry Pi.',
         ],
       },
+      otherOptions: {
+        id: 'other-options',
+        title: 'What About KittenTTS, sherpa-onnx and MeloTTS?',
+        content: [
+          '**KittenTTS is the closest small-model alternative to Piper, sherpa-onnx is a runtime rather than a voice, and MeloTTS has no documented Raspberry Pi figure.** PromptQuorum has not tested any of the three on a Raspberry Pi.',
+        ],
+        items: [
+          '**KittenTTS.** [KittenTTS](https://github.com/KittenML/KittenTTS) offers models from 7M parameters (4 MB per language) upward, and [Adafruit](https://learn.adafruit.com/speech-synthesis-on-raspberry-pi-with-kittentts) reports running it on a Raspberry Pi 4 and Pi 5, with the Pi 5 generating audio faster. The code is Apache-2.0; each model repository has its own licence, so check it before use.',
+          '**sherpa-onnx.** [sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx) is an Apache-2.0 speech runtime that lists Raspberry Pi support. It loads VITS voices, including Piper voices, and Kokoro models, which makes it an option when a project should not depend on Python.',
+          '**MeloTTS.** The [MeloTTS repository](https://github.com/myshell-ai/MeloTTS) (MIT) describes it as fast enough for CPU real-time inference, but names no Raspberry Pi figure; its last push was in December 2024.',
+          '**CPU comparison from other hardware.** A [third-party benchmark on an Apple M4 CPU](https://5uck1ess.github.io/tts-bench/mac-default/speed.html), not a Raspberry Pi, reports warm speeds of 32.14× real time for Piper, 10.04× for Kokoro and 6.48× for MeloTTS, with peak RAM of 561 MB, 2.49 GB and 3.30 GB.',
+        ],
+      },
       setup: {
         id: 'setup',
         title: 'How to Install Piper on a Raspberry Pi',
@@ -219,19 +241,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         numberedItems: [
           {
             title: 'Update the system and install Python 3',
-            whyItMatters: 'Raspberry Pi OS ships with Python 3 preinstalled on recent images, but run `sudo apt update && sudo apt upgrade` first to make sure pip and system packages are current before installing anything new.',
+            whyItMatters: 'Raspberry Pi OS ships with Python 3 preinstalled on recent images, but run `sudo apt update && sudo apt upgrade` first to make sure pip and system packages are current before installing anything new. Use the 64-bit Raspberry Pi OS (the current Piper wheel for ARM Linux is aarch64 only) and create a virtual environment first with `python3 -m venv ~/piper` and `source ~/piper/bin/activate`.',
           },
           {
             title: 'Install Piper with pip',
-            whyItMatters: 'Run `pip install piper-tts` (or `pip3 install piper-tts` depending on your image). This installs the `piper` package along with its ONNX Runtime dependency — prebuilt ARM wheels mean no compilation step on a Raspberry Pi.',
+            whyItMatters: 'Run `pip install piper-tts` (or `pip3 install piper-tts` depending on your image). This installs the `piper_tts` package along with its ONNX Runtime dependency — prebuilt ARM wheels mean no compilation step on a Raspberry Pi.',
           },
           {
             title: 'Download a voice model',
-            whyItMatters: 'Run `piper --download-dir voices --update-voices --voice en_US-lessac-medium` (substitute any voice from the Piper voices catalog on Hugging Face). A medium-quality voice is the right default for a Raspberry Pi — it is faster than a high-quality voice with a difference in output that is negligible over a typical speaker.',
+            whyItMatters: 'Run `python3 -m piper_tts.download_voices en_US-lessac-medium --data-dir voices` (substitute any voice from the Piper voices catalog on Hugging Face). A medium-quality voice is the right default for a Raspberry Pi — it is faster than a high-quality voice with a difference in output that is negligible over a typical speaker.',
           },
           {
             title: 'Generate speech from text',
-            whyItMatters: 'Pipe text into Piper from the command line, for example `echo "Hello from the Raspberry Pi." | piper --model voices/en_US-lessac-medium.onnx --output_file output.wav`, then play the resulting WAV file with `aplay output.wav`.',
+            whyItMatters: 'Pipe text into Piper from the command line, for example `python3 -m piper_tts -m en_US-lessac-medium --data-dir voices -f output.wav -- "Hello from the Raspberry Pi."`, then play the resulting WAV file with `aplay output.wav`.',
           },
           {
             title: 'Wire it into a project',
@@ -283,7 +305,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Does Piper support languages other than English?',
-            a: 'Yes. Piper ships pre-trained voices across 20+ languages, though it does not clone a specific person\'s voice — it uses fixed, pre-trained voices per language rather than cloning from a sample the way XTTS v2 does.',
+            a: 'Yes. Piper ships pre-trained voices across 40+ languages, though it does not clone a specific person\'s voice — it uses fixed, pre-trained voices per language rather than cloning from a sample the way XTTS v2 does.',
           },
           {
             q: 'What is espeak-ng and when should I use it instead of Piper?',
@@ -293,7 +315,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'How much RAM does Piper need on a Raspberry Pi?',
             a: 'Piper\'s per-voice model files are typically well under 100 MB, and the engine does not require multiple gigabytes of RAM to run, which is a meaningful advantage on a Raspberry Pi 4 with as little as 2 GB of total RAM shared with the operating system and any other running services.',
           },
-          { q: "What is the latest version of Piper?", a: "The latest release of Piper on GitHub is 1.9.1, published on 11 December 2026, according to the [project Releases page](https://github.com/OHF-Voice/piper1-gpl/releases/tag/v1.9.1) (checked 12 December 2026). PromptQuorum has not tested this version." },
+          { q: "What is the latest version of Piper?", a: "The latest release of Piper on GitHub is 1.9.1, published on 11 December 2026, according to the [project Releases page](https://github.com/OHF-Voice/piper1-gpl/releases/tag/v1.9.1). PromptQuorum has not tested this version." },
+          {
+            q: 'What is a good alternative to Piper TTS on a Raspberry Pi?',
+            a: 'KittenTTS is the closest small-model alternative, with Adafruit reporting tests on both Pi 4 and Pi 5 boards. Kokoro is the option for more natural speech at a higher resource cost, and espeak-ng is the minimal fallback. PromptQuorum has not tested KittenTTS.',
+          },
+          {
+            q: 'KittenTTS vs Piper: which should I use on a Raspberry Pi?',
+            a: 'Start with Piper if you need many languages or Home Assistant integration. Try KittenTTS if you want very small model files and its supported languages cover your needs. PromptQuorum has not tested KittenTTS and found no like-for-like Raspberry Pi benchmark of the two.',
+          },
+          {
+            q: 'Piper vs MeloTTS vs sherpa-onnx: which performs best on a CPU?',
+            a: 'sherpa-onnx is a runtime, so it is not a like-for-like competitor: it can run Piper voices itself. On an Apple M4 CPU, a [third-party benchmark](https://5uck1ess.github.io/tts-bench/mac-default/speed.html) reports Piper at 32.14× real time and MeloTTS at 6.48×. These are not Raspberry Pi figures.',
+          },
         ],
       },
       verdict: {
@@ -312,6 +346,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[XTTS v2 Review](/power-local-llm/xtts-v2-review) — PromptQuorum\'s review, including the CPU-only performance and license caveats referenced here.',
           '[Raspberry Pi 5 product page](https://www.raspberrypi.com/products/raspberry-pi-5/) — official specifications for the BCM2712 processor and RAM configurations.',
           '[Build a Fully Offline Voice Assistant](/power-local-llm/build-local-voice-assistant-2026) — PromptQuorum\'s step-by-step guide, including measured Raspberry Pi 5 latency for the full Whisper + LLM + Piper pipeline.',
+          '[Home Assistant: local voice assistant](https://www.home-assistant.io/voice_control/voice_remote_local_assistant/) — Piper speed figure for the Raspberry Pi.',
+          '[Piper command-line documentation](https://github.com/OHF-Voice/piper1-gpl/blob/main/docs/CLI.md) — current download and synthesis commands.',
+          '[KittenTTS on GitHub](https://github.com/KittenML/KittenTTS) and [Adafruit KittenTTS guide](https://learn.adafruit.com/speech-synthesis-on-raspberry-pi-with-kittentts) — model sizes, licence and Raspberry Pi tests.',
+          '[sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx) and [MeloTTS](https://github.com/myshell-ai/MeloTTS) on GitHub — platform support and licences.',
+          '[tts-bench speed results](https://5uck1ess.github.io/tts-bench/mac-default/speed.html) — third-party CPU figures measured on an Apple M4.',
         ],
       },
       relatedReading: {
@@ -336,7 +375,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       url: 'https://www.promptquorum.com/power-local-llm/best-local-tts-raspberry-pi',
       inLanguage: 'en',
       datePublished: '2026-09-11',
-      dateModified: '2026-12-11',
+      dateModified: '2026-12-12',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       educationalLevel: 'Intermediate',
@@ -363,8 +402,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   de: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-11',
-    dateModified: '2026-12-11',
-    next_refresh_due: '2027-03-11',
+    dateModified: '2026-12-12',
+    next_refresh_due: '2027-03-12',
     designSkin: 'hub',
     theme: 'Voice, Speech & Multimodal',
     heroImage: '/images/best-local-tts-raspberry-pi-hero-de.webp',
@@ -407,7 +446,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'espeak-ng ist die mit Abstand leichteste Option, klingt aber mechanisch — ein Notbehelf, keine erste Wahl.',
           'Ein Raspberry Pi 5 (BCM2712, Quad-Core Cortex-A76 mit 2,4GHz) ist für jede CPU-gebundene TTS-Last deutlich schneller als ein Raspberry Pi 4 (Cortex-A72 mit bis zu 1,8GHz).',
         ],
-        updatedDate: '2026-09-11',
+        updatedDate: '2026-12-12',
       },
     },
     toc: [
@@ -418,6 +457,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Kokoro: höhere Qualität, höherer Ressourcenbedarf', anchor: 'kokoro' },
       { label: 'Coqui TTS und XTTS v2: wenn Voice-Cloning wichtig ist', anchor: 'coqui-xtts' },
       { label: 'espeak-ng: der leichtgewichtige Notbehelf', anchor: 'espeak' },
+      { label: 'KittenTTS, sherpa-onnx und MeloTTS', anchor: 'other-options' },
       { label: 'Piper auf einem Raspberry Pi installieren', anchor: 'setup' },
       { label: 'Raspberry Pi 4 vs. Raspberry Pi 5 für TTS', anchor: 'pi4-vs-pi5' },
       { label: 'Häufig gestellte Fragen', anchor: 'faq' },
@@ -480,7 +520,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             'Engine': '[Piper](/de/power-local-llm/piper-tts-review)',
             'RAM-Bedarf': 'Niedrig (Modelldateien meist deutlich unter 100 MB je Stimme)',
-            'Reine CPU-Machbarkeit': 'Dafür entwickelt; vielfach Echtzeit auf Pi 4 berichtet',
+            'Reine CPU-Machbarkeit': 'Dafür gebaut; Home-Assistant-Doku: mittlere Stimmen erzeugen auf einem Pi 1,6 s Audio pro Sekunde',
             'Installationsaufwand': 'Ein Befehl: `pip install piper-tts`',
             'Sprachqualität': 'Gut, ausreichend natürliche neuronale Stimmen; kein Cloning',
           },
@@ -489,14 +529,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'RAM-Bedarf': 'Moderat (82M-Parameter-Modell, ~327 MB Gewichte)',
             'Reine CPU-Machbarkeit': 'Läuft auf CPU; kein dokumentierter Echtzeit-Pi-Benchmark',
             'Installationsaufwand': 'Python-Paket + Modell-Download; mehr Abhängigkeiten als Piper',
-            'Sprachqualität': 'Höher — nahe der Spitze unabhängiger TTS-Qualitätsrankings',
+            'Sprachqualität': 'Höher als Piper; 8 Sprachen und 54 Stimmen in v1.0',
           },
           {
             'Engine': '[Coqui TTS / XTTS v2](/de/power-local-llm/xtts-v2-review)',
             'RAM-Bedarf': 'Hoch; GPU-VRAM für dokumentierte Latenzwerte vorausgesetzt',
             'Reine CPU-Machbarkeit': 'Schwach; PromptQuorums eigener XTTS-v2-Test stuft reine CPU-Pi-Nutzung als unpraktikabel ein',
             'Installationsaufwand': 'Toolkit-Installation plus Lizenzakzeptanz (CPML für XTTS v2)',
-            'Sprachqualität': 'Höchste — inklusive 6-Sekunden-Voice-Cloning in 17 Sprachen',
+            'Sprachqualität': 'Voice-Cloning aus 6 Sekunden Audio, 17 Sprachen',
           },
           {
             'Engine': 'espeak-ng',
@@ -504,6 +544,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Reine CPU-Machbarkeit': 'Trivial; läuft auf fast jeder Hardware, auch Mikrocontrollern',
             'Installationsaufwand': 'Über die meisten Linux-Paketmanager direkt verfügbar',
             'Sprachqualität': 'Mechanischer Formant-Synthese-Klang — keine natürliche Sprache',
+          },
+          {
+            'Engine': '[KittenTTS](https://github.com/KittenML/KittenTTS)',
+            'RAM-Bedarf': 'Klein (Modelldateien 4–48 MB für KittenTTS 2 Pico bis Mini)',
+            'Reine CPU-Machbarkeit': 'Läuft auf CPU; Adafruit berichtet Tests auf Pi 4 und Pi 5',
+            'Installationsaufwand': 'Python-Paket (3.10+ für KittenTTS 2) plus Modell-Download',
+            'Sprachqualität': 'Neuronale Stimmen; PromptQuorum hat es nicht getestet',
           },
         ],
       },
@@ -517,7 +564,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Für eingebettete und ressourcenbeschränkte Geräte gebaut.** Piper nutzt eine neuronale, VITS-artige Architektur, exportiert nach [ONNX Runtime](https://onnxruntime.ai/) für schnelle CPU-Inferenz — eine bewusste Entscheidung für Hardware ohne GPU als Rückfalloption.',
           '**Weiterhin die Standardwahl in Home Assistant.** Piper ist die Standard-Text-zu-Sprache-Engine in der Sprachpipeline von [Home Assistant](https://www.home-assistant.io/), gepflegt von der [Open Home Foundation](https://www.openhomefoundation.org/), derselben gemeinnützigen Organisation, die auch Home Assistant betreut — und ein großer Teil der Home-Assistant-Installationen läuft auf einem Raspberry Pi.',
           '**Nie eine GPU erforderlich.** Optionale CUDA-GPU-Beschleunigung existiert für höheren Durchsatz auf Desktop-Hardware, ist aber nicht erforderlich — Piper ist darauf ausgelegt, allein auf der CPU in Echtzeit zu laufen.',
-          '**Kein Voice-Cloning — stattdessen ein fester Stimmenkatalog.** Piper liefert Dutzende vortrainierte Stimmen in 20+ Sprachen, statt eine Stimme aus einer Probe zu klonen; das ist ein echter Kompromiss gegenüber XTTS v2, hält aber auch Pipers Ressourcenbedarf klein genug für einen Raspberry Pi.',
+          '**Kein Voice-Cloning — stattdessen ein fester Stimmenkatalog.** Piper liefert Dutzende vortrainierte Stimmen in 40+ Sprachen, statt eine Stimme aus einer Probe zu klonen; das ist ein echter Kompromiss gegenüber XTTS v2, hält aber auch Pipers Ressourcenbedarf klein genug für einen Raspberry Pi.',
+          '**Es gibt eine veröffentlichte Geschwindigkeitsangabe.** Die [Home-Assistant-Dokumentation](https://www.home-assistant.io/voice_control/voice_remote_local_assistant/) beschreibt Piper als für den Raspberry Pi 4 optimiert und gibt an, dass ein Raspberry Pi mit Modellen mittlerer Qualität 1,6 Sekunden Sprache pro Sekunde erzeugt. PromptQuorum hat diesen Wert nicht gemessen.',
         ],
         note: 'Pipers Lizenz wechselte von MIT (dem ursprünglichen, heute archivierten Repository rhasspy/piper) zu GPL-3.0-or-later, als die aktive Entwicklung 2025 zu OHF-Voice/piper1-gpl umzog. Siehe PromptQuorums [vollständigen Piper-TTS-Test](/de/power-local-llm/piper-tts-review) für die komplette Lizenzhistorie und echte Installationsbefehle.',
       },
@@ -561,6 +609,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Nur wählen, wenn RAM oder CPU so begrenzt sind**, dass selbst Piper nicht machbar ist — zum Beispiel ein Gerät auf Mikrocontroller-Niveau statt eines Raspberry Pi.',
         ],
       },
+      otherOptions: {
+        id: 'other-options',
+        title: 'Was ist mit KittenTTS, sherpa-onnx und MeloTTS?',
+        content: [
+          '**KittenTTS ist die nächstliegende Kleinmodell-Alternative zu Piper, sherpa-onnx ist eine Laufzeitumgebung und keine Stimme, und zu MeloTTS gibt es keinen dokumentierten Raspberry-Pi-Wert.** PromptQuorum hat keines der drei auf einem Raspberry Pi getestet.',
+        ],
+        items: [
+          '**KittenTTS.** [KittenTTS](https://github.com/KittenML/KittenTTS) bietet Modelle ab 7 Millionen Parametern (4 MB pro Sprache), und [Adafruit](https://learn.adafruit.com/speech-synthesis-on-raspberry-pi-with-kittentts) berichtet über den Betrieb auf Raspberry Pi 4 und Pi 5, wobei der Pi 5 schneller Audio erzeugt. Der Code steht unter Apache-2.0; jedes Modell-Repository hat eine eigene Lizenz, die Sie vor der Nutzung prüfen sollten.',
+          '**sherpa-onnx.** [sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx) ist eine Sprach-Laufzeitumgebung unter Apache-2.0, die den Raspberry Pi als unterstützt aufführt. Sie lädt VITS-Stimmen, darunter Piper-Stimmen, und Kokoro-Modelle und ist damit eine Option, wenn ein Projekt nicht von Python abhängen soll.',
+          '**MeloTTS.** Das [MeloTTS-Repository](https://github.com/myshell-ai/MeloTTS) (MIT) beschreibt die Software als schnell genug für Echtzeit-Inferenz auf der CPU, nennt aber keinen Raspberry-Pi-Wert; der letzte Push stammt von Dezember 2024.',
+          '**CPU-Vergleich auf anderer Hardware.** Ein [Benchmark eines Dritten auf einer Apple-M4-CPU](https://5uck1ess.github.io/tts-bench/mac-default/speed.html), nicht auf einem Raspberry Pi, nennt im Warmzustand 32,14-fache Echtzeit für Piper, 10,04-fache für Kokoro und 6,48-fache für MeloTTS, bei maximal 561 MB, 2,49 GB und 3,30 GB RAM.',
+        ],
+      },
       setup: {
         id: 'setup',
         title: 'Piper auf einem Raspberry Pi installieren',
@@ -570,19 +631,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         numberedItems: [
           {
             title: 'System aktualisieren und Python 3 installieren',
-            whyItMatters: 'Raspberry Pi OS wird auf aktuellen Images bereits mit Python 3 vorinstalliert, aber führen Sie zuerst `sudo apt update && sudo apt upgrade` aus, um sicherzustellen, dass pip und Systempakete aktuell sind, bevor Sie etwas Neues installieren.',
+            whyItMatters: 'Raspberry Pi OS wird auf aktuellen Images bereits mit Python 3 vorinstalliert, aber führen Sie zuerst `sudo apt update && sudo apt upgrade` aus, um sicherzustellen, dass pip und Systempakete aktuell sind, bevor Sie etwas Neues installieren. Verwenden Sie das 64-Bit-Raspberry-Pi-OS (das aktuelle Piper-Wheel für ARM-Linux gibt es nur für aarch64) und legen Sie zuerst eine virtuelle Umgebung an: `python3 -m venv ~/piper` und `source ~/piper/bin/activate`.',
           },
           {
             title: 'Piper mit pip installieren',
-            whyItMatters: 'Führen Sie `pip install piper-tts` aus (je nach Image auch `pip3 install piper-tts`). Dies installiert das Paket `piper` zusammen mit seiner ONNX-Runtime-Abhängigkeit — vorgefertigte ARM-Wheels bedeuten keinen Kompilierschritt auf einem Raspberry Pi.',
+            whyItMatters: 'Führen Sie `pip install piper-tts` aus (je nach Image auch `pip3 install piper-tts`). Dies installiert das Paket `piper_tts` zusammen mit seiner ONNX-Runtime-Abhängigkeit — vorgefertigte ARM-Wheels bedeuten keinen Kompilierschritt auf einem Raspberry Pi.',
           },
           {
             title: 'Ein Stimmmodell herunterladen',
-            whyItMatters: 'Führen Sie `piper --download-dir voices --update-voices --voice en_US-lessac-medium` aus (ersetzen Sie durch eine beliebige Stimme aus dem Piper-Stimmenkatalog auf Hugging Face). Eine Stimme mittlerer Qualität ist die richtige Standardwahl für einen Raspberry Pi — sie ist schneller als eine hochwertige Stimme, mit einem Unterschied in der Ausgabe, der über einen typischen Lautsprecher vernachlässigbar ist.',
+            whyItMatters: 'Führen Sie `python3 -m piper_tts.download_voices en_US-lessac-medium --data-dir voices` aus (ersetzen Sie durch eine beliebige Stimme aus dem Piper-Stimmenkatalog auf Hugging Face). Eine Stimme mittlerer Qualität ist die richtige Standardwahl für einen Raspberry Pi — sie ist schneller als eine hochwertige Stimme, mit einem Unterschied in der Ausgabe, der über einen typischen Lautsprecher vernachlässigbar ist.',
           },
           {
             title: 'Sprache aus Text erzeugen',
-            whyItMatters: 'Leiten Sie Text von der Kommandozeile an Piper weiter, zum Beispiel `echo "Hallo vom Raspberry Pi." | piper --model voices/en_US-lessac-medium.onnx --output_file output.wav`, und spielen Sie die resultierende WAV-Datei dann mit `aplay output.wav` ab.',
+            whyItMatters: 'Leiten Sie Text von der Kommandozeile an Piper weiter, zum Beispiel `python3 -m piper_tts -m en_US-lessac-medium --data-dir voices -f output.wav -- "Hallo vom Raspberry Pi."`, und spielen Sie die resultierende WAV-Datei dann mit `aplay output.wav` ab.',
           },
           {
             title: 'In ein Projekt einbinden',
@@ -634,7 +695,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Unterstützt Piper andere Sprachen als Englisch?',
-            a: 'Ja. Piper liefert vortrainierte Stimmen in 20+ Sprachen, klont dabei aber keine bestimmte Person — es nutzt feste, vortrainierte Stimmen je Sprache, statt aus einer Probe zu klonen, wie es XTTS v2 tut.',
+            a: 'Ja. Piper liefert vortrainierte Stimmen in 40+ Sprachen, klont dabei aber keine bestimmte Person — es nutzt feste, vortrainierte Stimmen je Sprache, statt aus einer Probe zu klonen, wie es XTTS v2 tut.',
           },
           {
             q: 'Was ist espeak-ng und wann sollte ich es statt Piper verwenden?',
@@ -644,7 +705,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'Wie viel RAM benötigt Piper auf einem Raspberry Pi?',
             a: 'Pipers Modelldateien pro Stimme liegen typischerweise deutlich unter 100 MB, und die Engine benötigt keine mehreren Gigabyte RAM zum Ausführen, was ein spürbarer Vorteil auf einem Raspberry Pi 4 mit nur 2 GB Gesamt-RAM ist, geteilt mit dem Betriebssystem und allen anderen laufenden Diensten.',
           },
-          { q: "Was ist die neueste Version von Piper?", a: "Die neueste Version von Piper auf GitHub ist 1.9.1, veröffentlicht am 11. Dezember 2026, laut der [Releases-Seite des Projekts](https://github.com/OHF-Voice/piper1-gpl/releases/tag/v1.9.1) (geprüft am 12. Dezember 2026). PromptQuorum hat diese Version nicht getestet." },
+          { q: "Was ist die neueste Version von Piper?", a: "Die neueste Version von Piper auf GitHub ist 1.9.1, veröffentlicht am 11. Dezember 2026, laut der [Releases-Seite des Projekts](https://github.com/OHF-Voice/piper1-gpl/releases/tag/v1.9.1). PromptQuorum hat diese Version nicht getestet." },
+          {
+            q: 'Was ist eine gute Alternative zu Piper TTS auf dem Raspberry Pi?',
+            a: 'KittenTTS ist die nächstliegende Kleinmodell-Alternative, mit veröffentlichten Tests von Adafruit auf Raspberry Pi 4 und Pi 5. Kokoro ist die Option für natürlichere Sprache bei höherem Ressourcenbedarf, espeak-ng der minimale Notbehelf. PromptQuorum hat KittenTTS nicht getestet.',
+          },
+          {
+            q: 'KittenTTS oder Piper: Was eignet sich für den Raspberry Pi?',
+            a: 'Beginnen Sie mit Piper, wenn Sie viele Sprachen oder die Home-Assistant-Integration brauchen. Probieren Sie KittenTTS, wenn Sie sehr kleine Modelldateien möchten und die unterstützten Sprachen ausreichen. PromptQuorum hat KittenTTS nicht getestet und keinen direkt vergleichbaren Raspberry-Pi-Benchmark beider Engines gefunden.',
+          },
+          {
+            q: 'Piper, MeloTTS oder sherpa-onnx: Was läuft auf der CPU am schnellsten?',
+            a: 'sherpa-onnx ist eine Laufzeitumgebung und daher kein direkter Konkurrent: Sie kann Piper-Stimmen selbst ausführen. Auf einer Apple-M4-CPU nennt ein [Benchmark eines Dritten](https://5uck1ess.github.io/tts-bench/mac-default/speed.html) für Piper 32,14-fache Echtzeit und für MeloTTS 6,48-fache. Das sind keine Raspberry-Pi-Werte.',
+          },
         ],
       },
       verdict: {
@@ -663,6 +736,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[XTTS-v2-Test](/de/power-local-llm/xtts-v2-review) — PromptQuorums Test, inklusive der hier referenzierten reinen CPU-Leistung und Lizenzhinweise.',
           '[Raspberry-Pi-5-Produktseite](https://www.raspberrypi.com/products/raspberry-pi-5/) — offizielle Spezifikationen für den BCM2712-Prozessor und RAM-Konfigurationen.',
           '[Vollständig offline Sprachassistenten bauen](/de/power-local-llm/build-local-voice-assistant-2026) — PromptQuorums Schritt-für-Schritt-Anleitung, inklusive gemessener Raspberry-Pi-5-Latenz für die vollständige Whisper-+-LLM-+-Piper-Pipeline.',
+          '[Home Assistant: lokaler Sprachassistent](https://www.home-assistant.io/voice_control/voice_remote_local_assistant/) — Piper-Geschwindigkeitsangabe für den Raspberry Pi.',
+          '[Piper-Kommandozeilendokumentation](https://github.com/OHF-Voice/piper1-gpl/blob/main/docs/CLI.md) — aktuelle Befehle für Download und Synthese.',
+          '[KittenTTS auf GitHub](https://github.com/KittenML/KittenTTS) und [KittenTTS-Anleitung von Adafruit](https://learn.adafruit.com/speech-synthesis-on-raspberry-pi-with-kittentts) — Modellgrößen, Lizenz und Raspberry-Pi-Tests.',
+          '[sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx) und [MeloTTS](https://github.com/myshell-ai/MeloTTS) auf GitHub — Plattformunterstützung und Lizenzen.',
+          '[tts-bench-Geschwindigkeitsergebnisse](https://5uck1ess.github.io/tts-bench/mac-default/speed.html) — CPU-Werte eines Dritten, gemessen auf einem Apple M4.',
         ],
       },
       relatedReading: {
@@ -687,7 +765,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       url: 'https://www.promptquorum.com/de/power-local-llm/best-local-tts-raspberry-pi',
       inLanguage: 'de',
       datePublished: '2026-09-11',
-      dateModified: '2026-12-11',
+      dateModified: '2026-12-12',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       educationalLevel: 'Intermediate',
@@ -714,8 +792,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   fr: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-11',
-    dateModified: '2026-12-11',
-    next_refresh_due: '2027-03-11',
+    dateModified: '2026-12-12',
+    next_refresh_due: '2027-03-12',
     designSkin: 'hub',
     theme: 'Voice, Speech & Multimodal',
     heroImage: '/images/best-local-tts-raspberry-pi-hero-fr.webp',
@@ -758,7 +836,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'espeak-ng est de loin l\'option la plus légère mais sonne mécanique — un recours, pas un premier choix.',
           'Un Raspberry Pi 5 (BCM2712, quad-cœur Cortex-A76 à 2,4GHz) est nettement plus rapide qu\'un Raspberry Pi 4 (Cortex-A72 jusqu\'à 1,8GHz) pour toute charge TTS limitée par le CPU.',
         ],
-        updatedDate: '2026-09-11',
+        updatedDate: '2026-12-12',
       },
     },
     toc: [
@@ -769,6 +847,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Kokoro : qualité supérieure, coût plus lourd', anchor: 'kokoro' },
       { label: 'Coqui TTS et XTTS v2 : quand le clonage vocal compte', anchor: 'coqui-xtts' },
       { label: 'espeak-ng : le recours léger', anchor: 'espeak' },
+      { label: 'KittenTTS, sherpa-onnx et MeloTTS', anchor: 'other-options' },
       { label: 'Installer Piper sur un Raspberry Pi', anchor: 'setup' },
       { label: 'Raspberry Pi 4 vs Raspberry Pi 5 pour le TTS', anchor: 'pi4-vs-pi5' },
       { label: 'Questions fréquemment posées', anchor: 'faq' },
@@ -831,7 +910,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             'Moteur': '[Piper](/fr/power-local-llm/piper-tts-review)',
             'Empreinte RAM': 'Faible (fichiers modèle souvent bien sous 100 Mo par voix)',
-            'Faisabilité CPU seul': 'Conçu pour cela ; temps réel largement rapporté sur Pi 4',
+            'Faisabilité CPU seul': 'Conçu pour ; doc Home Assistant : en qualité moyenne, 1,6 s d\'audio par seconde sur un Pi',
             'Complexité install.': 'Une commande : `pip install piper-tts`',
             'Qualité vocale': 'Bonne, voix neuronales assez naturelles ; pas de clonage',
           },
@@ -840,14 +919,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Empreinte RAM': 'Modérée (modèle 82M de paramètres, ~327 Mo de poids)',
             'Faisabilité CPU seul': 'Fonctionne en CPU ; aucun benchmark temps réel documenté sur Pi',
             'Complexité install.': 'Paquet Python + téléchargement modèle ; plus de dépendances que Piper',
-            'Qualité vocale': 'Supérieure — proche du sommet des classements indépendants de qualité TTS',
+            'Qualité vocale': 'Supérieure à Piper ; 8 langues et 54 voix en v1.0',
           },
           {
             'Moteur': '[Coqui TTS / XTTS v2](/fr/power-local-llm/xtts-v2-review)',
             'Empreinte RAM': 'Élevée ; VRAM GPU supposée pour les chiffres de latence documentés',
             'Faisabilité CPU seul': 'Faible ; le propre test XTTS v2 de PromptQuorum juge le Pi en CPU seul peu pratique',
             'Complexité install.': 'Installation de la boîte à outils plus acceptation de licence (CPML pour XTTS v2)',
-            'Qualité vocale': 'La plus élevée — dont le clonage vocal en 6 secondes en 17 langues',
+            'Qualité vocale': 'Clonage vocal à partir de 6 secondes, 17 langues',
           },
           {
             'Moteur': 'espeak-ng',
@@ -855,6 +934,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Faisabilité CPU seul': 'Triviale ; fonctionne sur presque tout matériel, y compris des microcontrôleurs',
             'Complexité install.': 'Disponible directement via la plupart des gestionnaires de paquets Linux',
             'Qualité vocale': 'Son de synthèse par formants, mécanique — pas une parole naturelle',
+          },
+          {
+            'Moteur': '[KittenTTS](https://github.com/KittenML/KittenTTS)',
+            'Empreinte RAM': 'Faible (fichiers de 4 à 48 Mo, KittenTTS 2 Pico à Mini)',
+            'Faisabilité CPU seul': 'Tourne sur CPU ; Adafruit signale des essais sur Pi 4 et Pi 5',
+            'Complexité install.': 'Paquet Python (3.10+ pour KittenTTS 2) et modèle à télécharger',
+            'Qualité vocale': 'Voix neuronales ; non testé par PromptQuorum',
           },
         ],
       },
@@ -868,7 +954,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Conçu pour des appareils embarqués et à ressources limitées.** Piper utilise une architecture neuronale de type VITS, exportée vers [ONNX Runtime](https://onnxruntime.ai/) pour une inférence CPU rapide — un choix délibéré pour du matériel sans GPU de repli.',
           '**Toujours le choix par défaut dans Home Assistant.** Piper est le moteur de synthèse vocale local par défaut de la chaîne vocale de [Home Assistant](https://www.home-assistant.io/), maintenu par l\'[Open Home Foundation](https://www.openhomefoundation.org/), la même organisation à but non lucratif qui gère Home Assistant — et une grande partie des installations Home Assistant tournent sur un Raspberry Pi.',
           '**Aucun GPU jamais requis.** Une accélération GPU CUDA optionnelle existe pour un débit supérieur sur du matériel de bureau, mais elle n\'est pas nécessaire — Piper est conçu pour fonctionner en temps réel sur CPU seul.',
-          '**Pas de clonage vocal — un catalogue de voix fixe à la place.** Piper fournit des dizaines de voix préentraînées dans plus de 20 langues plutôt que de cloner une voix à partir d\'un échantillon ; c\'est un vrai compromis face à XTTS v2, mais c\'est aussi ce qui maintient l\'empreinte ressources de Piper assez faible pour un Raspberry Pi.',
+          '**Pas de clonage vocal — un catalogue de voix fixe à la place.** Piper fournit des dizaines de voix préentraînées dans plus de 40 langues plutôt que de cloner une voix à partir d\'un échantillon ; c\'est un vrai compromis face à XTTS v2, mais c\'est aussi ce qui maintient l\'empreinte ressources de Piper assez faible pour un Raspberry Pi.',
+          '**Un chiffre de vitesse est publié.** La [documentation Home Assistant](https://www.home-assistant.io/voice_control/voice_remote_local_assistant/) décrit Piper comme optimisé pour le Raspberry Pi 4 et indique qu\'avec des modèles de qualité moyenne, un Raspberry Pi génère 1,6 seconde de voix par seconde. PromptQuorum n\'a pas mesuré ce chiffre.',
         ],
         note: 'La licence de Piper est passée de MIT (le dépôt d\'origine rhasspy/piper, aujourd\'hui archivé) à GPL-3.0-or-later lorsque le développement actif a migré vers OHF-Voice/piper1-gpl en 2025. Voir le [test complet de Piper TTS](/fr/power-local-llm/piper-tts-review) de PromptQuorum pour l\'historique complet de la licence et les commandes d\'installation réelles.',
       },
@@ -912,6 +999,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**À choisir uniquement quand la RAM ou le CPU sont si limités** que même Piper n\'est pas viable — par exemple un appareil de classe microcontrôleur plutôt qu\'un Raspberry Pi.',
         ],
       },
+      otherOptions: {
+        id: 'other-options',
+        title: 'Qu\'en est-il de KittenTTS, sherpa-onnx et MeloTTS ?',
+        content: [
+          '**KittenTTS est l\'alternative à petit modèle la plus proche de Piper, sherpa-onnx est un moteur d\'exécution et non une voix, et MeloTTS n\'a aucun chiffre documenté sur Raspberry Pi.** PromptQuorum n\'a testé aucun des trois sur un Raspberry Pi.',
+        ],
+        items: [
+          '**KittenTTS.** [KittenTTS](https://github.com/KittenML/KittenTTS) propose des modèles à partir de 7 millions de paramètres (4 Mo par langue), et [Adafruit](https://learn.adafruit.com/speech-synthesis-on-raspberry-pi-with-kittentts) indique l\'avoir exécuté sur un Raspberry Pi 4 et un Pi 5, ce dernier générant l\'audio plus vite. Le code est sous Apache-2.0 ; chaque dépôt de modèle a sa propre licence, à vérifier avant usage.',
+          '**sherpa-onnx.** [sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx) est un moteur d\'exécution vocal sous Apache-2.0 qui mentionne la prise en charge du Raspberry Pi. Il charge des voix VITS, dont celles de Piper, et des modèles Kokoro, ce qui en fait une option quand un projet ne doit pas dépendre de Python.',
+          '**MeloTTS.** Le [dépôt MeloTTS](https://github.com/myshell-ai/MeloTTS) (MIT) le décrit comme assez rapide pour l\'inférence en temps réel sur CPU, sans chiffre pour le Raspberry Pi ; sa dernière mise en ligne date de décembre 2024.',
+          '**Comparaison CPU sur un autre matériel.** Un [benchmark tiers sur un CPU Apple M4](https://5uck1ess.github.io/tts-bench/mac-default/speed.html), et non sur un Raspberry Pi, rapporte à chaud 32.14× le temps réel pour Piper, 10.04× pour Kokoro et 6.48× pour MeloTTS, avec des pics de RAM de 561 Mo, 2.49 Go et 3.30 Go.',
+        ],
+      },
       setup: {
         id: 'setup',
         title: 'Installer Piper sur un Raspberry Pi',
@@ -921,19 +1021,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         numberedItems: [
           {
             title: 'Mettre à jour le système et installer Python 3',
-            whyItMatters: 'Raspberry Pi OS embarque Python 3 préinstallé sur les images récentes, mais exécutez d\'abord `sudo apt update && sudo apt upgrade` pour vous assurer que pip et les paquets système sont à jour avant d\'installer quoi que ce soit de nouveau.',
+            whyItMatters: 'Raspberry Pi OS embarque Python 3 préinstallé sur les images récentes, mais exécutez d\'abord `sudo apt update && sudo apt upgrade` pour vous assurer que pip et les paquets système sont à jour avant d\'installer quoi que ce soit de nouveau. Utilisez Raspberry Pi OS 64 bits (la roue Piper actuelle pour Linux ARM n\'existe qu\'en aarch64) et créez d\'abord un environnement virtuel avec `python3 -m venv ~/piper` puis `source ~/piper/bin/activate`.',
           },
           {
             title: 'Installer Piper avec pip',
-            whyItMatters: 'Exécutez `pip install piper-tts` (ou `pip3 install piper-tts` selon votre image). Cela installe le paquet `piper` avec sa dépendance ONNX Runtime — des roues ARM précompilées évitent toute étape de compilation sur un Raspberry Pi.',
+            whyItMatters: 'Exécutez `pip install piper-tts` (ou `pip3 install piper-tts` selon votre image). Cela installe le paquet `piper_tts` avec sa dépendance ONNX Runtime — des roues ARM précompilées évitent toute étape de compilation sur un Raspberry Pi.',
           },
           {
             title: 'Télécharger un modèle de voix',
-            whyItMatters: 'Exécutez `piper --download-dir voices --update-voices --voice en_US-lessac-medium` (remplacez par n\'importe quelle voix du catalogue Piper sur Hugging Face). Une voix de qualité moyenne est le bon choix par défaut pour un Raspberry Pi — elle est plus rapide qu\'une voix haute qualité, avec une différence de rendu négligeable sur un haut-parleur typique.',
+            whyItMatters: 'Exécutez `python3 -m piper_tts.download_voices en_US-lessac-medium --data-dir voices` (remplacez par n\'importe quelle voix du catalogue Piper sur Hugging Face). Une voix de qualité moyenne est le bon choix par défaut pour un Raspberry Pi — elle est plus rapide qu\'une voix haute qualité, avec une différence de rendu négligeable sur un haut-parleur typique.',
           },
           {
             title: 'Générer de la parole à partir de texte',
-            whyItMatters: 'Transmettez du texte à Piper en ligne de commande, par exemple `echo "Bonjour depuis le Raspberry Pi." | piper --model voices/en_US-lessac-medium.onnx --output_file output.wav`, puis lisez le fichier WAV obtenu avec `aplay output.wav`.',
+            whyItMatters: 'Transmettez du texte à Piper en ligne de commande, par exemple `python3 -m piper_tts -m en_US-lessac-medium --data-dir voices -f output.wav -- "Bonjour depuis le Raspberry Pi."`, puis lisez le fichier WAV obtenu avec `aplay output.wav`.',
           },
           {
             title: 'L\'intégrer à un projet',
@@ -985,7 +1085,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Piper prend-il en charge d\'autres langues que l\'anglais ?',
-            a: 'Oui. Piper fournit des voix préentraînées dans plus de 20 langues, mais ne clone pas la voix d\'une personne précise — il utilise des voix fixes et préentraînées par langue, plutôt que de cloner à partir d\'un échantillon comme le fait XTTS v2.',
+            a: 'Oui. Piper fournit des voix préentraînées dans plus de 40 langues, mais ne clone pas la voix d\'une personne précise — il utilise des voix fixes et préentraînées par langue, plutôt que de cloner à partir d\'un échantillon comme le fait XTTS v2.',
           },
           {
             q: 'Qu\'est-ce qu\'espeak-ng et quand l\'utiliser à la place de Piper ?',
@@ -995,7 +1095,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'De combien de RAM Piper a-t-il besoin sur un Raspberry Pi ?',
             a: 'Les fichiers modèle de Piper par voix tiennent généralement bien sous 100 Mo, et le moteur ne nécessite pas plusieurs gigaoctets de RAM pour fonctionner, ce qui est un avantage réel sur un Raspberry Pi 4 avec seulement 2 Go de RAM totale, partagée avec le système d\'exploitation et tout autre service en cours.',
           },
-          { q: "Quelle est la dernière version de Piper ?", a: "La dernière version de Piper sur GitHub est la 1.9.1, publiée le 11 décembre 2026, selon la [page des Releases du projet](https://github.com/OHF-Voice/piper1-gpl/releases/tag/v1.9.1) (vérifié le 12 décembre 2026). PromptQuorum n'a pas testé cette version." },
+          { q: "Quelle est la dernière version de Piper ?", a: "La dernière version de Piper sur GitHub est la 1.9.1, publiée le 11 décembre 2026, selon la [page des Releases du projet](https://github.com/OHF-Voice/piper1-gpl/releases/tag/v1.9.1). PromptQuorum n'a pas testé cette version." },
+          {
+            q: 'Quelle est une bonne alternative à Piper TTS sur Raspberry Pi ?',
+            a: 'KittenTTS est l\'alternative à petit modèle la plus proche, avec des essais publiés par Adafruit sur Raspberry Pi 4 et Pi 5. Kokoro est l\'option pour une voix plus naturelle au prix de plus de ressources, et espeak-ng le recours minimal. PromptQuorum n\'a pas testé KittenTTS.',
+          },
+          {
+            q: 'KittenTTS ou Piper : lequel choisir sur un Raspberry Pi ?',
+            a: 'Commencez par Piper si vous avez besoin de nombreuses langues ou de l\'intégration Home Assistant. Essayez KittenTTS si vous voulez des fichiers de modèle très petits et que ses langues vous suffisent. PromptQuorum n\'a pas testé KittenTTS et n\'a trouvé aucun benchmark comparable des deux sur Raspberry Pi.',
+          },
+          {
+            q: 'Piper, MeloTTS ou sherpa-onnx : lequel est le plus performant sur CPU ?',
+            a: 'sherpa-onnx est un moteur d\'exécution, pas un concurrent direct : il peut exécuter lui-même les voix Piper. Sur un CPU Apple M4, un [benchmark tiers](https://5uck1ess.github.io/tts-bench/mac-default/speed.html) rapporte 32.14× le temps réel pour Piper et 6.48× pour MeloTTS. Ce ne sont pas des chiffres Raspberry Pi.',
+          },
         ],
       },
       verdict: {
@@ -1014,6 +1126,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Test de XTTS v2](/fr/power-local-llm/xtts-v2-review) — le test de PromptQuorum, incluant la performance en CPU seul et les réserves de licence référencées ici.',
           '[Page produit du Raspberry Pi 5](https://www.raspberrypi.com/products/raspberry-pi-5/) — spécifications officielles du processeur BCM2712 et des configurations RAM.',
           '[Construire un assistant vocal entièrement hors ligne](/fr/power-local-llm/build-local-voice-assistant-2026) — le guide pas à pas de PromptQuorum, incluant la latence mesurée sur Raspberry Pi 5 pour la chaîne complète Whisper + LLM + Piper.',
+          '[Home Assistant : assistant vocal local](https://www.home-assistant.io/voice_control/voice_remote_local_assistant/) — chiffre de vitesse de Piper sur Raspberry Pi.',
+          '[Documentation en ligne de commande de Piper](https://github.com/OHF-Voice/piper1-gpl/blob/main/docs/CLI.md) — commandes actuelles de téléchargement et de synthèse.',
+          '[KittenTTS sur GitHub](https://github.com/KittenML/KittenTTS) et [guide KittenTTS d\'Adafruit](https://learn.adafruit.com/speech-synthesis-on-raspberry-pi-with-kittentts) — tailles des modèles, licence et essais sur Raspberry Pi.',
+          '[sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx) et [MeloTTS](https://github.com/myshell-ai/MeloTTS) sur GitHub — plateformes prises en charge et licences.',
+          '[Résultats de vitesse tts-bench](https://5uck1ess.github.io/tts-bench/mac-default/speed.html) — chiffres CPU d\'un tiers, mesurés sur un Apple M4.',
         ],
       },
       relatedReading: {
@@ -1038,7 +1155,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       url: 'https://www.promptquorum.com/fr/power-local-llm/best-local-tts-raspberry-pi',
       inLanguage: 'fr',
       datePublished: '2026-09-11',
-      dateModified: '2026-12-11',
+      dateModified: '2026-12-12',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       educationalLevel: 'Intermediate',
@@ -1065,8 +1182,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   es: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-11',
-    dateModified: '2026-12-11',
-    next_refresh_due: '2027-03-11',
+    dateModified: '2026-12-12',
+    next_refresh_due: '2027-03-12',
     designSkin: 'hub',
     theme: 'Voice, Speech & Multimodal',
     heroImage: '/images/best-local-tts-raspberry-pi-hero-es.webp',
@@ -1109,7 +1226,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'espeak-ng es, con diferencia, la opción más ligera pero suena mecánica — un recurso de última opción, no una primera elección.',
           'Una Raspberry Pi 5 (BCM2712, Cortex-A76 de cuatro núcleos a 2,4GHz) es notablemente más rápida que una Raspberry Pi 4 (Cortex-A72 hasta 1,8GHz) para cualquier carga de TTS limitada por CPU.',
         ],
-        updatedDate: '2026-09-11',
+        updatedDate: '2026-12-12',
       },
     },
     toc: [
@@ -1120,6 +1237,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Kokoro: mayor calidad, mayor coste', anchor: 'kokoro' },
       { label: 'Coqui TTS y XTTS v2: cuándo importa la clonación de voz', anchor: 'coqui-xtts' },
       { label: 'espeak-ng: el recurso ligero', anchor: 'espeak' },
+      { label: 'KittenTTS, sherpa-onnx y MeloTTS', anchor: 'other-options' },
       { label: 'Cómo instalar Piper en una Raspberry Pi', anchor: 'setup' },
       { label: 'Raspberry Pi 4 vs Raspberry Pi 5 para TTS', anchor: 'pi4-vs-pi5' },
       { label: 'Preguntas frecuentes', anchor: 'faq' },
@@ -1182,7 +1300,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             'Motor': '[Piper](/es/power-local-llm/piper-tts-review)',
             'Huella de RAM': 'Baja (archivos de modelo normalmente muy por debajo de 100 MB por voz)',
-            'Viabilidad solo CPU': 'Diseñado para ello; tiempo real ampliamente reportado en Pi 4',
+            'Viabilidad solo CPU': 'Diseñado para ello; doc de Home Assistant: voces medias generan 1.6 s de audio por segundo en una Pi',
             'Complejidad instalación': 'Un comando: `pip install piper-tts`',
             'Calidad de voz': 'Buena, voces neuronales bastante naturales; sin clonación',
           },
@@ -1191,14 +1309,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Huella de RAM': 'Moderada (modelo de 82M de parámetros, ~327 MB de pesos)',
             'Viabilidad solo CPU': 'Funciona en CPU; sin benchmark en tiempo real documentado en Pi',
             'Complejidad instalación': 'Paquete de Python + descarga de modelo; más dependencias que Piper',
-            'Calidad de voz': 'Superior — cerca de la cima de los rankings independientes de calidad TTS',
+            'Calidad de voz': 'Superior a Piper; 8 idiomas y 54 voces en v1.0',
           },
           {
             'Motor': '[Coqui TTS / XTTS v2](/es/power-local-llm/xtts-v2-review)',
             'Huella de RAM': 'Alta; se asume VRAM de GPU para las cifras de latencia documentadas',
             'Viabilidad solo CPU': 'Baja; la propia reseña de XTTS v2 de PromptQuorum señala el uso en Pi solo con CPU como poco práctico',
             'Complejidad instalación': 'Instalación del kit más aceptación de licencia (CPML para XTTS v2)',
-            'Calidad de voz': 'La más alta — incluye clonación de voz en 6 segundos en 17 idiomas',
+            'Calidad de voz': 'Clonación de voz desde 6 segundos, 17 idiomas',
           },
           {
             'Motor': 'espeak-ng',
@@ -1206,6 +1324,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Viabilidad solo CPU': 'Trivial; funciona en casi cualquier hardware, incluidos microcontroladores',
             'Complejidad instalación': 'Disponible directamente en la mayoría de gestores de paquetes de Linux',
             'Calidad de voz': 'Sonido mecánico de síntesis por formantes — no es habla natural',
+          },
+          {
+            'Motor': '[KittenTTS](https://github.com/KittenML/KittenTTS)',
+            'Huella de RAM': 'Pequeña (archivos de 4–48 MB, KittenTTS 2 Pico a Mini)',
+            'Viabilidad solo CPU': 'Funciona en CPU; Adafruit informa pruebas en Pi 4 y Pi 5',
+            'Complejidad instalación': 'Paquete Python (3.10+ para KittenTTS 2) y descarga del modelo',
+            'Calidad de voz': 'Voces neuronales; PromptQuorum no lo ha probado',
           },
         ],
       },
@@ -1219,7 +1344,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Diseñado para dispositivos embebidos y con recursos limitados.** Piper usa una arquitectura neuronal tipo VITS, exportada a [ONNX Runtime](https://onnxruntime.ai/) para inferencia rápida en CPU — una decisión deliberada para hardware sin GPU de respaldo.',
           '**Sigue siendo la opción por defecto en Home Assistant.** Piper es el motor de texto a voz local por defecto en el flujo de voz de [Home Assistant](https://www.home-assistant.io/), mantenido por la [Open Home Foundation](https://www.openhomefoundation.org/), la misma organización sin fines de lucro que gestiona Home Assistant — y una gran parte de las instalaciones de Home Assistant funcionan en una Raspberry Pi.',
           '**Nunca requiere GPU.** Existe aceleración GPU CUDA opcional para mayor rendimiento en hardware de escritorio, pero no es necesaria — Piper está diseñado para funcionar en tiempo real solo con CPU.',
-          '**Sin clonación de voz — en su lugar, un catálogo de voces fijo.** Piper incluye docenas de voces preentrenadas en más de 20 idiomas en lugar de clonar una voz a partir de una muestra; eso es un compromiso real frente a XTTS v2, pero también es lo que mantiene la huella de recursos de Piper lo suficientemente pequeña para una Raspberry Pi.',
+          '**Sin clonación de voz — en su lugar, un catálogo de voces fijo.** Piper incluye docenas de voces preentrenadas en más de 40 idiomas en lugar de clonar una voz a partir de una muestra; eso es un compromiso real frente a XTTS v2, pero también es lo que mantiene la huella de recursos de Piper lo suficientemente pequeña para una Raspberry Pi.',
+          '**Existe una cifra de velocidad publicada.** La [documentación de Home Assistant](https://www.home-assistant.io/voice_control/voice_remote_local_assistant/) describe Piper como optimizado para la Raspberry Pi 4 e indica que, con modelos de calidad media, una Raspberry Pi genera 1.6 segundos de voz en un segundo. PromptQuorum no ha medido esta cifra.',
         ],
         note: 'La licencia de Piper cambió de MIT (el repositorio original, ahora archivado, rhasspy/piper) a GPL-3.0-or-later cuando el desarrollo activo se trasladó a OHF-Voice/piper1-gpl en 2025. Consulta la [reseña completa de Piper TTS](/es/power-local-llm/piper-tts-review) de PromptQuorum para el historial completo de licencia y comandos reales de instalación.',
       },
@@ -1263,6 +1389,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Elígelo solo cuando la RAM o la CPU estén tan limitadas** que ni siquiera Piper sea viable — por ejemplo, un dispositivo de clase microcontrolador en lugar de una Raspberry Pi.',
         ],
       },
+      otherOptions: {
+        id: 'other-options',
+        title: '¿Y KittenTTS, sherpa-onnx y MeloTTS?',
+        content: [
+          '**KittenTTS es la alternativa de modelo pequeño más cercana a Piper, sherpa-onnx es un motor de ejecución y no una voz, y MeloTTS no tiene ninguna cifra documentada en Raspberry Pi.** PromptQuorum no ha probado ninguno de los tres en una Raspberry Pi.',
+        ],
+        items: [
+          '**KittenTTS.** [KittenTTS](https://github.com/KittenML/KittenTTS) ofrece modelos desde 7 millones de parámetros (4 MB por idioma), y [Adafruit](https://learn.adafruit.com/speech-synthesis-on-raspberry-pi-with-kittentts) informa que lo ejecutó en una Raspberry Pi 4 y una Pi 5, donde la Pi 5 genera audio más rápido. El código es Apache-2.0; cada repositorio de modelo tiene su propia licencia, que conviene revisar antes de usarlo.',
+          '**sherpa-onnx.** [sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx) es un motor de voz con licencia Apache-2.0 que indica compatibilidad con Raspberry Pi. Carga voces VITS, incluidas las de Piper, y modelos Kokoro, así que es una opción cuando un proyecto no debe depender de Python.',
+          '**MeloTTS.** El [repositorio de MeloTTS](https://github.com/myshell-ai/MeloTTS) (MIT) lo describe como suficientemente rápido para inferencia en tiempo real en CPU, pero no da cifras para Raspberry Pi; su última actualización es de diciembre de 2024.',
+          '**Comparación de CPU en otro hardware.** Un [benchmark de terceros en una CPU Apple M4](https://5uck1ess.github.io/tts-bench/mac-default/speed.html), no en una Raspberry Pi, informa en caliente 32.14× el tiempo real para Piper, 10.04× para Kokoro y 6.48× para MeloTTS, con picos de RAM de 561 MB, 2.49 GB y 3.30 GB.',
+        ],
+      },
       setup: {
         id: 'setup',
         title: 'Cómo instalar Piper en una Raspberry Pi',
@@ -1272,19 +1411,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         numberedItems: [
           {
             title: 'Actualizar el sistema e instalar Python 3',
-            whyItMatters: 'Raspberry Pi OS viene con Python 3 preinstalado en imágenes recientes, pero ejecuta primero `sudo apt update && sudo apt upgrade` para asegurarte de que pip y los paquetes del sistema estén actualizados antes de instalar algo nuevo.',
+            whyItMatters: 'Raspberry Pi OS viene con Python 3 preinstalado en imágenes recientes, pero ejecuta primero `sudo apt update && sudo apt upgrade` para asegurarte de que pip y los paquetes del sistema estén actualizados antes de instalar algo nuevo. Usa Raspberry Pi OS de 64 bits (la rueda actual de Piper para Linux ARM solo existe para aarch64) y crea antes un entorno virtual con `python3 -m venv ~/piper` y `source ~/piper/bin/activate`.',
           },
           {
             title: 'Instalar Piper con pip',
-            whyItMatters: 'Ejecuta `pip install piper-tts` (o `pip3 install piper-tts` según tu imagen). Esto instala el paquete `piper` junto con su dependencia de ONNX Runtime — las ruedas ARM precompiladas significan que no hay paso de compilación en una Raspberry Pi.',
+            whyItMatters: 'Ejecuta `pip install piper-tts` (o `pip3 install piper-tts` según tu imagen). Esto instala el paquete `piper_tts` junto con su dependencia de ONNX Runtime — las ruedas ARM precompiladas significan que no hay paso de compilación en una Raspberry Pi.',
           },
           {
             title: 'Descargar un modelo de voz',
-            whyItMatters: 'Ejecuta `piper --download-dir voices --update-voices --voice en_US-lessac-medium` (sustituye por cualquier voz del catálogo de voces de Piper en Hugging Face). Una voz de calidad media es la opción por defecto correcta para una Raspberry Pi — es más rápida que una voz de alta calidad, con una diferencia en la salida que es insignificante a través de un altavoz típico.',
+            whyItMatters: 'Ejecuta `python3 -m piper_tts.download_voices en_US-lessac-medium --data-dir voices` (sustituye por cualquier voz del catálogo de voces de Piper en Hugging Face). Una voz de calidad media es la opción por defecto correcta para una Raspberry Pi — es más rápida que una voz de alta calidad, con una diferencia en la salida que es insignificante a través de un altavoz típico.',
           },
           {
             title: 'Generar voz a partir de texto',
-            whyItMatters: 'Envía texto a Piper desde la línea de comandos, por ejemplo `echo "Hola desde la Raspberry Pi." | piper --model voices/en_US-lessac-medium.onnx --output_file output.wav`, y luego reproduce el archivo WAV resultante con `aplay output.wav`.',
+            whyItMatters: 'Envía texto a Piper desde la línea de comandos, por ejemplo `python3 -m piper_tts -m en_US-lessac-medium --data-dir voices -f output.wav -- "Hola desde la Raspberry Pi."`, y luego reproduce el archivo WAV resultante con `aplay output.wav`.',
           },
           {
             title: 'Integrarlo en un proyecto',
@@ -1336,7 +1475,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '¿Piper admite otros idiomas además del inglés?',
-            a: 'Sí. Piper incluye voces preentrenadas en más de 20 idiomas, aunque no clona la voz de una persona específica — usa voces fijas y preentrenadas por idioma, en lugar de clonar a partir de una muestra como hace XTTS v2.',
+            a: 'Sí. Piper incluye voces preentrenadas en más de 40 idiomas, aunque no clona la voz de una persona específica — usa voces fijas y preentrenadas por idioma, en lugar de clonar a partir de una muestra como hace XTTS v2.',
           },
           {
             q: '¿Qué es espeak-ng y cuándo debería usarlo en lugar de Piper?',
@@ -1346,7 +1485,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: '¿Cuánta RAM necesita Piper en una Raspberry Pi?',
             a: 'Los archivos de modelo de Piper por voz suelen estar muy por debajo de 100 MB, y el motor no requiere varios gigabytes de RAM para funcionar, lo cual es una ventaja real en una Raspberry Pi 4 con tan solo 2 GB de RAM total, compartida con el sistema operativo y cualquier otro servicio en ejecución.',
           },
-          { q: "¿Cuál es la última versión de Piper?", a: "La última versión de Piper en GitHub es la 1.9.1, publicada el 11 de diciembre de 2026, según la [página de Releases del proyecto](https://github.com/OHF-Voice/piper1-gpl/releases/tag/v1.9.1) (comprobado el 12 de diciembre de 2026). PromptQuorum no ha probado esta versión." },
+          { q: "¿Cuál es la última versión de Piper?", a: "La última versión de Piper en GitHub es la 1.9.1, publicada el 11 de diciembre de 2026, según la [página de Releases del proyecto](https://github.com/OHF-Voice/piper1-gpl/releases/tag/v1.9.1). PromptQuorum no ha probado esta versión." },
+          {
+            q: '¿Qué alternativa a Piper TTS hay para Raspberry Pi?',
+            a: 'KittenTTS es la alternativa de modelo pequeño más cercana, con pruebas publicadas por Adafruit en Raspberry Pi 4 y Pi 5. Kokoro es la opción para una voz más natural a cambio de más recursos, y espeak-ng el recurso mínimo. PromptQuorum no ha probado KittenTTS.',
+          },
+          {
+            q: 'KittenTTS o Piper: ¿cuál uso en una Raspberry Pi?',
+            a: 'Empieza con Piper si necesitas muchos idiomas o la integración con Home Assistant. Prueba KittenTTS si quieres archivos de modelo muy pequeños y sus idiomas te bastan. PromptQuorum no ha probado KittenTTS y no ha encontrado un benchmark comparable de ambos en Raspberry Pi.',
+          },
+          {
+            q: 'Piper, MeloTTS o sherpa-onnx: ¿cuál rinde mejor en CPU?',
+            a: 'sherpa-onnx es un motor de ejecución, así que no es un competidor directo: puede ejecutar voces de Piper. En una CPU Apple M4, un [benchmark de terceros](https://5uck1ess.github.io/tts-bench/mac-default/speed.html) informa 32.14× el tiempo real para Piper y 6.48× para MeloTTS. No son cifras de Raspberry Pi.',
+          },
         ],
       },
       verdict: {
@@ -1365,6 +1516,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Reseña de XTTS v2](/es/power-local-llm/xtts-v2-review) — la reseña de PromptQuorum, incluyendo el rendimiento solo con CPU y las advertencias de licencia referenciadas aquí.',
           '[Página de producto de la Raspberry Pi 5](https://www.raspberrypi.com/products/raspberry-pi-5/) — especificaciones oficiales del procesador BCM2712 y configuraciones de RAM.',
           '[Construir un asistente de voz completamente sin conexión](/es/power-local-llm/build-local-voice-assistant-2026) — la guía paso a paso de PromptQuorum, incluyendo la latencia medida en Raspberry Pi 5 para la cadena completa Whisper + LLM + Piper.',
+          '[Home Assistant: asistente de voz local](https://www.home-assistant.io/voice_control/voice_remote_local_assistant/) — cifra de velocidad de Piper en Raspberry Pi.',
+          '[Documentación de línea de comandos de Piper](https://github.com/OHF-Voice/piper1-gpl/blob/main/docs/CLI.md) — comandos actuales de descarga y síntesis.',
+          '[KittenTTS en GitHub](https://github.com/KittenML/KittenTTS) y [guía de KittenTTS de Adafruit](https://learn.adafruit.com/speech-synthesis-on-raspberry-pi-with-kittentts) — tamaños de modelo, licencia y pruebas en Raspberry Pi.',
+          '[sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx) y [MeloTTS](https://github.com/myshell-ai/MeloTTS) en GitHub — plataformas compatibles y licencias.',
+          '[Resultados de velocidad de tts-bench](https://5uck1ess.github.io/tts-bench/mac-default/speed.html) — cifras de CPU de terceros medidas en un Apple M4.',
         ],
       },
       relatedReading: {
@@ -1389,7 +1545,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       url: 'https://www.promptquorum.com/es/power-local-llm/best-local-tts-raspberry-pi',
       inLanguage: 'es',
       datePublished: '2026-09-11',
-      dateModified: '2026-12-11',
+      dateModified: '2026-12-12',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       educationalLevel: 'Intermediate',
@@ -1416,8 +1572,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   ja: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-11',
-    dateModified: '2026-12-11',
-    next_refresh_due: '2027-03-11',
+    dateModified: '2026-12-12',
+    next_refresh_due: '2027-03-12',
     designSkin: 'hub',
     theme: 'Voice, Speech & Multimodal',
     heroImage: '/images/best-local-tts-raspberry-pi-hero-ja.webp',
@@ -1460,7 +1616,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'espeak-ngは断然最も軽量な選択肢ですが、機械的な音声で自然ではありません。第一候補ではなくフォールバックです。',
           'Raspberry Pi 5(BCM2712、クアッドコアCortex-A76、2.4GHz)は、CPU依存のtts処理においてRaspberry Pi 4(Cortex-A72、最大1.8GHz)より大幅に高速です。',
         ],
-        updatedDate: '2026-09-11',
+        updatedDate: '2026-12-12',
       },
     },
     toc: [
@@ -1471,6 +1627,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Kokoro: 高品質だがコストも高い', anchor: 'kokoro' },
       { label: 'Coqui TTSとXTTS v2: 音声クローニングが重要な場合', anchor: 'coqui-xtts' },
       { label: 'espeak-ng: 軽量なフォールバック', anchor: 'espeak' },
+      { label: 'KittenTTS、sherpa-onnx、MeloTTS', anchor: 'other-options' },
       { label: 'Raspberry PiへのPiperのインストール方法', anchor: 'setup' },
       { label: 'ttsにおけるRaspberry Pi 4対Raspberry Pi 5', anchor: 'pi4-vs-pi5' },
       { label: 'よくある質問', anchor: 'faq' },
@@ -1533,7 +1690,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             'エンジン': '[Piper](/ja/power-local-llm/piper-tts-review)',
             'RAM使用量': '低い(モデルファイルは通常1音声あたり100MB未満)',
-            'CPUのみでの実現性': 'その用途で設計。Pi 4でのリアルタイム動作が広く報告',
+            'CPUのみでの実現性': '専用設計。Home Assistantの資料では中品質モデルがPiで1秒あたり1.6秒分の音声を生成',
             'インストールの複雑さ': 'コマンド1つ: `pip install piper-tts`',
             '音声品質': '良好、十分に自然なニューラル音声。クローニングなし',
           },
@@ -1542,14 +1699,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'RAM使用量': '中程度(82Mパラメータモデル、約327MBの重み)',
             'CPUのみでの実現性': 'cpuで動作。文書化されたPiのリアルタイムベンチマークなし',
             'インストールの複雑さ': 'Pythonパッケージ+モデルDL。Piperより依存関係が多い',
-            '音声品質': 'より高品質 — 独立したtts品質ランキング上位クラス',
+            '音声品質': 'Piperより高品質。v1.0は8言語・54音声',
           },
           {
             'エンジン': '[Coqui TTS / XTTS v2](/ja/power-local-llm/xtts-v2-review)',
             'RAM使用量': '高い。文書化された遅延値はGPU VRAM前提',
             'CPUのみでの実現性': '低い。PromptQuorum自身のXTTS v2レビューがCPUのみのPi利用を非現実的と指摘',
             'インストールの複雑さ': 'ツールキットのインストール+ライセンス同意(XTTS v2はCPML)',
-            '音声品質': '最高 — 17言語対応の6秒音声クローニングを含む',
+            '音声品質': '6秒の音声からのクローニング、17言語対応',
           },
           {
             'エンジン': 'espeak-ng',
@@ -1557,6 +1714,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'CPUのみでの実現性': '些細。マイコン級ハードウェアを含むほぼ何でも動作',
             'インストールの複雑さ': 'ほとんどのLinuxパッケージマネージャーで直接入手可能',
             '音声品質': '機械的なフォルマント合成音 — 自然な音声ではない',
+          },
+          {
+            'エンジン': '[KittenTTS](https://github.com/KittenML/KittenTTS)',
+            'RAM使用量': '小（KittenTTS 2 Pico〜Miniでモデル4〜48 MB）',
+            'CPUのみでの実現性': 'CPUで動作。AdafruitがPi 4とPi 5での動作を報告',
+            'インストールの複雑さ': 'Pythonパッケージ（KittenTTS 2は3.10以上）とモデル取得',
+            '音声品質': 'ニューラル音声。PromptQuorumは未テスト',
           },
         ],
       },
@@ -1570,7 +1734,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**組み込み・リソース制約のあるデバイス向けに構築。** Piperは、高速なcpu推論のために[ONNX Runtime](https://onnxruntime.ai/)にエクスポートされたニューラルネットワーク型のVITSスタイルのアーキテクチャを使用しています。これは、フォールバック先のGPUがないハードウェアを意識した意図的な選択です。',
           '**今もHome Assistantのデフォルト。** Piperは、Home Assistantと同じ非営利団体である[Open Home Foundation](https://www.openhomefoundation.org/)が保守する[Home Assistant](https://www.home-assistant.io/)の音声パイプラインにおけるデフォルトのローカルtextto-speechエンジンです。そして、Home Assistantの導入の多くはRaspberry Pi上で稼働しています。',
           '**GPUは一切不要。** デスクトップハードウェア上でより高いスループットを得るためのオプションのCUDA GPUアクセラレーションは存在しますが、必須ではありません。Piperはcpuのみでリアルタイムに動作するよう設計されています。',
-          '**音声クローニングはなく、固定の音声カタログを提供。** Piperはサンプルから音声をクローニングするのではなく、20以上の言語にわたる数十種類の学習済み音声を提供します。これはXTTS v2と比べると本質的なトレードオフですが、同時にPiperのリソース使用量をRaspberry Piに十分収まる小ささに保っている要因でもあります。',
+          '**音声クローニングはなく、固定の音声カタログを提供。** Piperはサンプルから音声をクローニングするのではなく、40以上の言語にわたる数十種類の学習済み音声を提供します。これはXTTS v2と比べると本質的なトレードオフですが、同時にPiperのリソース使用量をRaspberry Piに十分収まる小ささに保っている要因でもあります。',
+          '**公開された速度の数値があります。** [Home Assistantのドキュメント](https://www.home-assistant.io/voice_control/voice_remote_local_assistant/)はPiperをRaspberry Pi 4向けに最適化されていると説明し、中品質モデルではRaspberry Piが1秒で1.6秒分の音声を生成すると記しています。PromptQuorumはこの数値を測定していません。',
         ],
         note: 'Piperのライセンスは、2025年にアクティブな開発がOHF-Voice/piper1-gplへ移行した際、MIT(現在はアーカイブされているオリジナルのrhasspy/piperリポジトリ)からGPL-3.0-or-laterに変更されました。完全なライセンス履歴と実際のインストールコマンドについては、PromptQuorumの[Piper TTSの完全レビュー](/ja/power-local-llm/piper-tts-review)を参照してください。',
       },
@@ -1614,6 +1779,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**RAMやCPUが極端に制約されている場合にのみ選択。** 例えば、Raspberry PiではなくマイコンクラスのデバイスでPiperすら実用的でない場合に限ります。',
         ],
       },
+      otherOptions: {
+        id: 'other-options',
+        title: 'KittenTTS、sherpa-onnx、MeloTTSはどうですか？',
+        content: [
+          '**KittenTTSはPiperに最も近い小型モデルの代替候補、sherpa-onnxは音声ではなく実行環境で、MeloTTSにはRaspberry Piでの公表値がありません。** PromptQuorumは3つともRaspberry Piでテストしていません。',
+        ],
+        items: [
+          '**KittenTTS。** [KittenTTS](https://github.com/KittenML/KittenTTS)は700万パラメータ（言語あたり4 MB）からのモデルを提供し、[Adafruit](https://learn.adafruit.com/speech-synthesis-on-raspberry-pi-with-kittentts)はRaspberry Pi 4とPi 5での動作を報告しています。Pi 5の方が速く音声を生成します。コードはApache-2.0ですが、モデルごとにライセンスが異なるため利用前に確認してください。',
+          '**sherpa-onnx。** [sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx)はApache-2.0の音声実行環境で、Raspberry Piへの対応を掲げています。Piperを含むVITS音声やKokoroモデルを読み込めるため、Pythonに依存したくないプロジェクトの選択肢になります。',
+          '**MeloTTS。** [MeloTTSのリポジトリ](https://github.com/myshell-ai/MeloTTS)（MIT）はCPUでのリアルタイム推論に十分な速さだと説明していますが、Raspberry Piの数値はありません。最後の更新は2024年12月です。',
+          '**別のハードウェアでのCPU比較。** Raspberry PiではなくApple M4のCPUで行われた[第三者ベンチマーク](https://5uck1ess.github.io/tts-bench/mac-default/speed.html)では、ウォーム状態でPiperが実時間の32.14倍、Kokoroが10.04倍、MeloTTSが6.48倍、ピークRAMはそれぞれ561 MB、2.49 GB、3.30 GBと報告されています。',
+        ],
+      },
       setup: {
         id: 'setup',
         title: 'Raspberry PiへのPiperのインストール方法',
@@ -1623,19 +1801,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         numberedItems: [
           {
             title: 'システムを更新しPython 3をインストールする',
-            whyItMatters: '最近のイメージではRaspberry Pi OSにPython 3がプリインストールされていますが、新しいものをインストールする前に、まず`sudo apt update && sudo apt upgrade`を実行して、pipとシステムパッケージが最新であることを確認してください。',
+            whyItMatters: '最近のイメージではRaspberry Pi OSにPython 3がプリインストールされていますが、新しいものをインストールする前に、まず`sudo apt update && sudo apt upgrade`を実行して、pipとシステムパッケージが最新であることを確認してください。64ビット版のRaspberry Pi OSを使い（現行のARM Linux向けPiperホイールはaarch64のみです）、先に`python3 -m venv ~/piper`と`source ~/piper/bin/activate`で仮想環境を作成してください。',
           },
           {
             title: 'pipでPiperをインストールする',
-            whyItMatters: '`pip install piper-tts`(イメージによっては`pip3 install piper-tts`)を実行します。これにより、`piper`パッケージとそのONNX Runtime依存関係がインストールされます。ビルド済みARM wheelにより、Raspberry Pi上でのコンパイル手順は不要です。',
+            whyItMatters: '`pip install piper-tts`(イメージによっては`pip3 install piper-tts`)を実行します。これにより、`piper_tts`パッケージとそのONNX Runtime依存関係がインストールされます。ビルド済みARM wheelにより、Raspberry Pi上でのコンパイル手順は不要です。',
           },
           {
             title: '音声モデルをダウンロードする',
-            whyItMatters: '`piper --download-dir voices --update-voices --voice en_US-lessac-medium`を実行します(Hugging Face上のPiper音声カタログから任意の音声に置き換えてください)。中品質の音声がRaspberry Piにとって適切なデフォルトです。高品質音声より高速で、一般的なスピーカー上では出力の差はごくわずかです。',
+            whyItMatters: '`python3 -m piper_tts.download_voices en_US-lessac-medium --data-dir voices`を実行します(Hugging Face上のPiper音声カタログから任意の音声に置き換えてください)。中品質の音声がRaspberry Piにとって適切なデフォルトです。高品質音声より高速で、一般的なスピーカー上では出力の差はごくわずかです。',
           },
           {
             title: 'テキストから音声を生成する',
-            whyItMatters: 'コマンドラインからテキストをPiperへパイプします。例えば`echo "Hello from the Raspberry Pi." | piper --model voices/en_US-lessac-medium.onnx --output_file output.wav`とし、生成されたWAVファイルを`aplay output.wav`で再生します。',
+            whyItMatters: 'コマンドラインからテキストをPiperへパイプします。例えば`python3 -m piper_tts -m en_US-lessac-medium --data-dir voices -f output.wav -- "Hello from the Raspberry Pi."`とし、生成されたWAVファイルを`aplay output.wav`で再生します。',
           },
           {
             title: 'プロジェクトに組み込む',
@@ -1687,7 +1865,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Piperは英語以外の言語に対応していますか?',
-            a: 'はい。Piperは20以上の言語にわたる学習済み音声を提供しますが、特定の人物の音声をクローニングするわけではありません。XTTS v2のようにサンプルからクローニングするのではなく、言語ごとに固定の学習済み音声を使用します。',
+            a: 'はい。Piperは40以上の言語にわたる学習済み音声を提供しますが、特定の人物の音声をクローニングするわけではありません。XTTS v2のようにサンプルからクローニングするのではなく、言語ごとに固定の学習済み音声を使用します。',
           },
           {
             q: 'espeak-ngとは何ですか、Piperの代わりにいつ使うべきですか?',
@@ -1697,7 +1875,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'Raspberry Pi上でPiperにはどれくらいのRAMが必要ですか?',
             a: 'Piperの音声ごとのモデルファイルは通常100MBを大幅に下回り、このエンジンは動作に数GBのRAMを必要としません。これは、OSや他の実行中サービスと共有する合計わずか2GBのRAMしかないRaspberry Pi 4上では意味のある利点です。',
           },
-          { q: "Piperの最新バージョンは何ですか？", a: "プロジェクトの[Releasesページ](https://github.com/OHF-Voice/piper1-gpl/releases/tag/v1.9.1)によれば、GitHub上のPiperの最新リリースは1.9.1で、2026年12月11日に公開されています（2026年12月12日確認）。PromptQuorumはこのバージョンをテストしていません。" },
+          { q: "Piperの最新バージョンは何ですか？", a: "プロジェクトの[Releasesページ](https://github.com/OHF-Voice/piper1-gpl/releases/tag/v1.9.1)によれば、GitHub上のPiperの最新リリースは1.9.1で、2026年12月11日に公開されています。PromptQuorumはこのバージョンをテストしていません。" },
+          {
+            q: 'Raspberry PiでPiper TTSの代わりになるものは何ですか？',
+            a: '最も近い小型モデルの代替はKittenTTSで、AdafruitがRaspberry Pi 4とPi 5でのテストを公開しています。より自然な音声が必要ならリソース消費が大きいKokoro、最小構成ならespeak-ngです。PromptQuorumはKittenTTSをテストしていません。',
+          },
+          {
+            q: 'KittenTTSとPiper、Raspberry Piではどちらを使うべきですか？',
+            a: '多くの言語やHome Assistant連携が必要ならまずPiperを選んでください。非常に小さいモデルファイルが欲しく、対応言語で足りる場合はKittenTTSを試してください。PromptQuorumはKittenTTSをテストしておらず、同条件のRaspberry Piベンチマークも見つけていません。',
+          },
+          {
+            q: 'Piper、MeloTTS、sherpa-onnxのうちCPUで最も速いのはどれですか？',
+            a: 'sherpa-onnxは実行環境なので直接の競合ではなく、Piperの音声も実行できます。Apple M4のCPUでの[第三者ベンチマーク](https://5uck1ess.github.io/tts-bench/mac-default/speed.html)では、Piperが実時間の32.14倍、MeloTTSが6.48倍です。Raspberry Piの数値ではありません。',
+          },
         ],
       },
       verdict: {
@@ -1716,6 +1906,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[XTTS v2レビュー](/ja/power-local-llm/xtts-v2-review) — ここで参照したCPUのみでの性能とライセンスに関する注意点を含む、PromptQuorumのレビュー。',
           '[Raspberry Pi 5製品ページ](https://www.raspberrypi.com/products/raspberry-pi-5/) — BCM2712プロセッサーとRAM構成に関する公式仕様。',
           '[完全なオフライン音声アシスタントの構築](/ja/power-local-llm/build-local-voice-assistant-2026) — Whisper + LLM + Piperによる完全パイプラインの、Raspberry Pi 5上での実測レイテンシを含む、PromptQuorumの段階的ガイド。',
+          '[Home Assistant：ローカル音声アシスタント](https://www.home-assistant.io/voice_control/voice_remote_local_assistant/) — Raspberry PiでのPiperの速度。',
+          '[Piperコマンドラインのドキュメント](https://github.com/OHF-Voice/piper1-gpl/blob/main/docs/CLI.md) — 現在のダウンロードと合成のコマンド。',
+          '[KittenTTS（GitHub）](https://github.com/KittenML/KittenTTS)と[AdafruitのKittenTTSガイド](https://learn.adafruit.com/speech-synthesis-on-raspberry-pi-with-kittentts) — モデルサイズ、ライセンス、Raspberry Piでのテスト。',
+          '[sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx)と[MeloTTS](https://github.com/myshell-ai/MeloTTS)（GitHub） — 対応プラットフォームとライセンス。',
+          '[tts-benchの速度結果](https://5uck1ess.github.io/tts-bench/mac-default/speed.html) — Apple M4で測定された第三者のCPU数値。',
         ],
       },
       relatedReading: {
@@ -1740,7 +1935,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       url: 'https://www.promptquorum.com/ja/power-local-llm/best-local-tts-raspberry-pi',
       inLanguage: 'ja',
       datePublished: '2026-09-11',
-      dateModified: '2026-12-11',
+      dateModified: '2026-12-12',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       educationalLevel: 'Intermediate',
@@ -1767,8 +1962,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   zh: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-11',
-    dateModified: '2026-12-11',
-    next_refresh_due: '2027-03-11',
+    dateModified: '2026-12-12',
+    next_refresh_due: '2027-03-12',
     designSkin: 'hub',
     theme: 'Voice, Speech & Multimodal',
     heroImage: '/images/best-local-tts-raspberry-pi-hero-zh.webp',
@@ -1811,7 +2006,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'espeak-ng是迄今最轻量的选项,但听起来机械化——是备选方案,不是首选。',
           '在任何CPU受限的TTS任务上,Raspberry Pi 5(BCM2712,四核Cortex-A76,2.4GHz)都明显快于Raspberry Pi 4(Cortex-A72,最高1.8GHz)。',
         ],
-        updatedDate: '2026-09-11',
+        updatedDate: '2026-12-12',
       },
     },
     toc: [
@@ -1822,6 +2017,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Kokoro:更高质量,更高成本', anchor: 'kokoro' },
       { label: 'Coqui TTS与XTTS v2:何时需要语音克隆', anchor: 'coqui-xtts' },
       { label: 'espeak-ng:轻量级备选方案', anchor: 'espeak' },
+      { label: 'KittenTTS、sherpa-onnx和MeloTTS', anchor: 'other-options' },
       { label: '如何在Raspberry Pi上安装Piper', anchor: 'setup' },
       { label: 'TTS场景下Raspberry Pi 4对比Raspberry Pi 5', anchor: 'pi4-vs-pi5' },
       { label: '常见问题', anchor: 'faq' },
@@ -1884,7 +2080,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             '引擎': '[Piper](/zh/power-local-llm/piper-tts-review)',
             'RAM占用': '低(模型文件通常每个语音远小于100MB)',
-            '纯CPU可行性': '专为此设计;广泛报告能在Pi 4上实时运行',
+            '纯CPU可行性': '为此设计；Home Assistant文档称中等质量模型在Pi上每秒生成1.6秒语音',
             '安装复杂度': '一条命令:`pip install piper-tts`',
             '语音质量': '良好,神经网络语音足够自然;不支持克隆',
           },
@@ -1893,14 +2089,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'RAM占用': '中等(8200万参数模型,约327MB权重)',
             '纯CPU可行性': '可在CPU上运行;无Pi实时基准记录',
             '安装复杂度': 'Python包+模型下载;依赖项比Piper更多',
-            '语音质量': '更高——位居独立TTS质量排行榜前列',
+            '语音质量': '高于Piper；v1.0支持8种语言、54个音色',
           },
           {
             '引擎': '[Coqui TTS / XTTS v2](/zh/power-local-llm/xtts-v2-review)',
             'RAM占用': '高;有据可查的延迟数据均假定使用GPU显存',
             '纯CPU可行性': '差;PromptQuorum自己的XTTS v2评测指出纯CPU的Pi使用不切实际',
             '安装复杂度': '工具包安装加许可协议(XTTS v2为CPML)',
-            '语音质量': '最高——支持17种语言的6秒语音克隆',
+            '语音质量': '6秒音频即可克隆声音，支持17种语言',
           },
           {
             '引擎': 'espeak-ng',
@@ -1908,6 +2104,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '纯CPU可行性': '轻而易举;能在包括微控制器在内的几乎任何硬件上运行',
             '安装复杂度': '通过大多数Linux包管理器即可直接获取',
             '语音质量': '机械化的共振峰合成音——不是自然语音',
+          },
+          {
+            '引擎': '[KittenTTS](https://github.com/KittenML/KittenTTS)',
+            'RAM占用': '小（KittenTTS 2 Pico到Mini的模型文件4–48 MB）',
+            '纯CPU可行性': '在CPU上运行；Adafruit报告在Pi 4和Pi 5上测试过',
+            '安装复杂度': 'Python包（KittenTTS 2需3.10以上）加模型下载',
+            '语音质量': '神经网络语音；PromptQuorum未测试',
           },
         ],
       },
@@ -1921,7 +2124,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**为嵌入式和资源受限设备打造。** Piper采用神经网络化的VITS风格架构,导出为[ONNX Runtime](https://onnxruntime.ai/)以实现快速的CPU推理——这是针对没有GPU可退而求其次的硬件所做的刻意选择。',
           '**至今仍是Home Assistant的默认选项。** Piper是[Home Assistant](https://www.home-assistant.io/)语音管道中默认的本地文本转语音引擎,由维护Home Assistant的同一家非营利组织[Open Home Foundation](https://www.openhomefoundation.org/)负责维护——而大量Home Assistant安装都运行在Raspberry Pi上。',
           '**从不需要GPU。** 桌面硬件上存在可选的CUDA GPU加速以获得更高吞吐量,但并非必需——Piper的设计目标就是仅靠CPU实时运行。',
-          '**没有语音克隆——而是固定的语音库。** Piper提供覆盖20多种语言的数十种预训练语音,而不是从样本中克隆语音;相较于XTTS v2,这是一项真实的取舍,但也正是这一点让Piper的资源占用足够小,能装进Raspberry Pi。',
+          '**没有语音克隆——而是固定的语音库。** Piper提供覆盖40多种语言的数十种预训练语音,而不是从样本中克隆语音;相较于XTTS v2,这是一项真实的取舍,但也正是这一点让Piper的资源占用足够小,能装进Raspberry Pi。',
+          '**已有公开的速度数据。** [Home Assistant文档](https://www.home-assistant.io/voice_control/voice_remote_local_assistant/)称Piper针对Raspberry Pi 4做了优化，并指出使用中等质量模型时，Raspberry Pi每秒可生成1.6秒语音。PromptQuorum未测量该数值。',
         ],
         note: '当2025年活跃开发迁移到OHF-Voice/piper1-gpl后,Piper的许可协议从MIT(最初的、现已归档的rhasspy/piper代码库)变更为GPL-3.0-or-later。完整的许可历史和真实安装命令请参阅PromptQuorum的[Piper TTS完整评测](/zh/power-local-llm/piper-tts-review)。',
       },
@@ -1965,6 +2169,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**仅在RAM或CPU极度受限、连Piper都无法运行时选择**,例如微控制器级别的设备,而非Raspberry Pi。',
         ],
       },
+      otherOptions: {
+        id: 'other-options',
+        title: 'KittenTTS、sherpa-onnx和MeloTTS怎么样？',
+        content: [
+          '**KittenTTS是最接近Piper的小模型替代方案，sherpa-onnx是运行时而不是语音，MeloTTS没有公开的Raspberry Pi数据。** PromptQuorum未在Raspberry Pi上测试过这三者。',
+        ],
+        items: [
+          '**KittenTTS。** [KittenTTS](https://github.com/KittenML/KittenTTS)提供从700万参数（每种语言4 MB）起的模型，[Adafruit](https://learn.adafruit.com/speech-synthesis-on-raspberry-pi-with-kittentts)报告在Raspberry Pi 4和Pi 5上运行过，Pi 5生成音频更快。代码采用Apache-2.0；每个模型仓库有各自的许可证，使用前请核对。',
+          '**sherpa-onnx。** [sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx)是Apache-2.0许可的语音运行时，列明支持Raspberry Pi。它可以加载VITS语音（包括Piper语音）和Kokoro模型，适合不想依赖Python的项目。',
+          '**MeloTTS。** [MeloTTS仓库](https://github.com/myshell-ai/MeloTTS)（MIT）称其速度足以在CPU上实时推理，但没有给出Raspberry Pi数据；最后一次代码推送是在2024年12月。',
+          '**其他硬件上的CPU对比。** 一项在Apple M4 CPU（不是Raspberry Pi）上进行的[第三方基准测试](https://5uck1ess.github.io/tts-bench/mac-default/speed.html)报告：预热后Piper为实时的32.14倍，Kokoro为10.04倍，MeloTTS为6.48倍，峰值RAM分别为561 MB、2.49 GB和3.30 GB。',
+        ],
+      },
       setup: {
         id: 'setup',
         title: '如何在Raspberry Pi上安装Piper',
@@ -1974,19 +2191,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         numberedItems: [
           {
             title: '更新系统并安装Python 3',
-            whyItMatters: '较新版本的Raspberry Pi OS镜像已预装Python 3,但在安装任何新软件前,先运行`sudo apt update && sudo apt upgrade`,确保pip和系统包是最新的。',
+            whyItMatters: '较新版本的Raspberry Pi OS镜像已预装Python 3,但在安装任何新软件前,先运行`sudo apt update && sudo apt upgrade`,确保pip和系统包是最新的。请使用64位Raspberry Pi OS（目前面向ARM Linux的Piper安装包只有aarch64版本），并先用`python3 -m venv ~/piper`和`source ~/piper/bin/activate`创建虚拟环境。',
           },
           {
             title: '用pip安装Piper',
-            whyItMatters: '运行`pip install piper-tts`(视镜像而定,也可能是`pip3 install piper-tts`)。这会安装`piper`包及其ONNX Runtime依赖项——预编译的ARM wheel意味着在Raspberry Pi上无需编译步骤。',
+            whyItMatters: '运行`pip install piper-tts`(视镜像而定,也可能是`pip3 install piper-tts`)。这会安装`piper_tts`包及其ONNX Runtime依赖项——预编译的ARM wheel意味着在Raspberry Pi上无需编译步骤。',
           },
           {
             title: '下载一个语音模型',
-            whyItMatters: '运行`piper --download-dir voices --update-voices --voice en_US-lessac-medium`(可替换为Hugging Face上Piper语音库中的任意语音)。中等质量的语音是Raspberry Pi上合适的默认选择——它比高质量语音更快,而在普通扬声器上输出差异可以忽略不计。',
+            whyItMatters: '运行`python3 -m piper_tts.download_voices en_US-lessac-medium --data-dir voices`(可替换为Hugging Face上Piper语音库中的任意语音)。中等质量的语音是Raspberry Pi上合适的默认选择——它比高质量语音更快,而在普通扬声器上输出差异可以忽略不计。',
           },
           {
             title: '从文本生成语音',
-            whyItMatters: '从命令行将文本传给Piper,例如`echo "Hello from the Raspberry Pi." | piper --model voices/en_US-lessac-medium.onnx --output_file output.wav`,然后用`aplay output.wav`播放生成的WAV文件。',
+            whyItMatters: '从命令行将文本传给Piper,例如`python3 -m piper_tts -m en_US-lessac-medium --data-dir voices -f output.wav -- "Hello from the Raspberry Pi."`,然后用`aplay output.wav`播放生成的WAV文件。',
           },
           {
             title: '将其接入项目',
@@ -2038,7 +2255,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Piper支持英语以外的语言吗?',
-            a: '支持。Piper提供覆盖20多种语言的预训练语音,不过它并不会克隆特定人物的声音——它按语言使用固定的预训练语音,而不是像XTTS v2那样从样本中克隆。',
+            a: '支持。Piper提供覆盖40多种语言的预训练语音,不过它并不会克隆特定人物的声音——它按语言使用固定的预训练语音,而不是像XTTS v2那样从样本中克隆。',
           },
           {
             q: 'espeak-ng是什么,什么时候应该用它代替Piper?',
@@ -2048,7 +2265,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'Piper在Raspberry Pi上需要多少RAM?',
             a: 'Piper每个语音的模型文件通常远小于100MB,该引擎运行时不需要多GB的RAM,这在总共只有2GB RAM、还要与操作系统及其他运行中服务共享的Raspberry Pi 4上是一项实实在在的优势。',
           },
-          { q: "Piper的最新版本是什么？", a: "根据项目的[Releases页面](https://github.com/OHF-Voice/piper1-gpl/releases/tag/v1.9.1)，Piper在GitHub上的最新版本为1.9.1，发布于2026年12月11日（2026年12月12日核对）。PromptQuorum未测试此版本。" },
+          { q: "Piper的最新版本是什么？", a: "根据项目的[Releases页面](https://github.com/OHF-Voice/piper1-gpl/releases/tag/v1.9.1)，Piper在GitHub上的最新版本为1.9.1，发布于2026年12月11日。PromptQuorum未测试此版本。" },
+          {
+            q: '在Raspberry Pi上有什么Piper TTS的替代品？',
+            a: '最接近的小模型替代品是KittenTTS，Adafruit公开了在Raspberry Pi 4和Pi 5上的测试。想要更自然的语音可选资源占用更高的Kokoro，最精简的备选是espeak-ng。PromptQuorum未测试KittenTTS。',
+          },
+          {
+            q: 'KittenTTS和Piper，Raspberry Pi上该用哪个？',
+            a: '如果需要多种语言或Home Assistant集成，先用Piper。如果想要很小的模型文件且其支持的语言够用，可以试试KittenTTS。PromptQuorum未测试KittenTTS，也没有找到两者在Raspberry Pi上的同条件基准测试。',
+          },
+          {
+            q: 'Piper、MeloTTS和sherpa-onnx，哪个在CPU上性能最好？',
+            a: 'sherpa-onnx是运行时，并非直接竞品：它本身就能运行Piper语音。在Apple M4 CPU上，一项[第三方基准测试](https://5uck1ess.github.io/tts-bench/mac-default/speed.html)报告Piper为实时的32.14倍，MeloTTS为6.48倍。这些不是Raspberry Pi数据。',
+          },
         ],
       },
       verdict: {
@@ -2067,6 +2296,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[XTTS v2评测](/zh/power-local-llm/xtts-v2-review) — PromptQuorum的评测,包含本文引用的纯CPU性能和许可注意事项。',
           '[Raspberry Pi 5产品页面](https://www.raspberrypi.com/products/raspberry-pi-5/) — BCM2712处理器和RAM配置的官方规格。',
           '[构建完全离线的语音助手](/zh/power-local-llm/build-local-voice-assistant-2026) — PromptQuorum的分步指南,包含Whisper+LLM+Piper完整管道在Raspberry Pi 5上的实测延迟。',
+          '[Home Assistant：本地语音助手](https://www.home-assistant.io/voice_control/voice_remote_local_assistant/) — Piper在Raspberry Pi上的速度数据。',
+          '[Piper命令行文档](https://github.com/OHF-Voice/piper1-gpl/blob/main/docs/CLI.md) — 当前的下载与合成命令。',
+          '[GitHub上的KittenTTS](https://github.com/KittenML/KittenTTS)和[Adafruit的KittenTTS指南](https://learn.adafruit.com/speech-synthesis-on-raspberry-pi-with-kittentts) — 模型大小、许可证和Raspberry Pi测试。',
+          'GitHub上的[sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx)和[MeloTTS](https://github.com/myshell-ai/MeloTTS) — 平台支持与许可证。',
+          '[tts-bench速度结果](https://5uck1ess.github.io/tts-bench/mac-default/speed.html) — 第三方在Apple M4上测得的CPU数据。',
         ],
       },
       relatedReading: {
@@ -2091,7 +2325,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       url: 'https://www.promptquorum.com/zh/power-local-llm/best-local-tts-raspberry-pi',
       inLanguage: 'zh',
       datePublished: '2026-09-11',
-      dateModified: '2026-12-11',
+      dateModified: '2026-12-12',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       educationalLevel: 'Intermediate',
@@ -2118,8 +2352,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   pt: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-11',
-    dateModified: '2026-12-11',
-    next_refresh_due: '2027-03-11',
+    dateModified: '2026-12-12',
+    next_refresh_due: '2027-03-12',
     designSkin: 'hub',
     theme: 'Voice, Speech & Multimodal',
     heroImage: '/images/best-local-tts-raspberry-pi-hero-pt.webp',
@@ -2162,7 +2396,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'O espeak-ng é de longe a opção mais leve, mas soa mecânico, não natural — uma alternativa de reserva, não a primeira escolha.',
           'Um Raspberry Pi 5 (BCM2712, quad-core Cortex-A76 a 2,4GHz) é consideravelmente mais rápido do que um Raspberry Pi 4 (Cortex-A72 a até 1,8GHz) para qualquer carga de trabalho de TTS limitada pela CPU.',
         ],
-        updatedDate: '2026-09-11',
+        updatedDate: '2026-12-12',
       },
     },
     toc: [
@@ -2173,6 +2407,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Kokoro: qualidade maior, custo mais alto', anchor: 'kokoro' },
       { label: 'Coqui TTS e XTTS v2: quando a clonagem de voz importa', anchor: 'coqui-xtts' },
       { label: 'espeak-ng: a alternativa leve', anchor: 'espeak' },
+      { label: 'KittenTTS, sherpa-onnx e MeloTTS', anchor: 'other-options' },
       { label: 'Como instalar o Piper em um Raspberry Pi', anchor: 'setup' },
       { label: 'Raspberry Pi 4 vs Raspberry Pi 5 para TTS', anchor: 'pi4-vs-pi5' },
       { label: 'Perguntas frequentes', anchor: 'faq' },
@@ -2235,7 +2470,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             'Motor': '[Piper](/pt/power-local-llm/piper-tts-review)',
             'Consumo de RAM': 'Baixo (arquivos de modelo geralmente bem abaixo de 100 MB por voz)',
-            'Viabilidade só com CPU': 'Feito para isso; tempo real amplamente relatado no Pi 4',
+            'Viabilidade só com CPU': 'Feito para isso; doc do Home Assistant: vozes médias geram 1.6 s de áudio por segundo em um Pi',
             'Complexidade de instalação': 'Um comando: `pip install piper-tts`',
             'Qualidade de voz': 'Boa, vozes neurais naturais o suficiente; sem clonagem',
           },
@@ -2244,14 +2479,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Consumo de RAM': 'Moderado (modelo de 82M de parâmetros, ~327 MB de pesos)',
             'Viabilidade só com CPU': 'Roda na CPU; sem benchmark de tempo real documentado no Pi',
             'Complexidade de instalação': 'Pacote Python + download de modelo; mais dependências que o Piper',
-            'Qualidade de voz': 'Maior — perto do topo dos rankings independentes de qualidade de TTS',
+            'Qualidade de voz': 'Superior ao Piper; 8 idiomas e 54 vozes na v1.0',
           },
           {
             'Motor': '[Coqui TTS / XTTS v2](/pt/power-local-llm/xtts-v2-review)',
             'Consumo de RAM': 'Alto; VRAM de GPU pressuposta nos números de latência documentados',
             'Viabilidade só com CPU': 'Fraca; a própria análise da PromptQuorum sobre o XTTS v2 aponta o uso apenas com CPU no Pi como impraticável',
             'Complexidade de instalação': 'Instalação do kit de ferramentas mais aceitação da licença (CPML para o XTTS v2)',
-            'Qualidade de voz': 'Mais alta — inclui clonagem de voz de 6 segundos em 17 idiomas',
+            'Qualidade de voz': 'Clonagem de voz a partir de 6 segundos, 17 idiomas',
           },
           {
             'Motor': 'espeak-ng',
@@ -2259,6 +2494,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Viabilidade só com CPU': 'Trivial; roda em quase qualquer hardware, incluindo microcontroladores',
             'Complexidade de instalação': 'Disponível diretamente na maioria dos gerenciadores de pacotes Linux',
             'Qualidade de voz': 'Som mecânico de síntese por formantes — não é fala natural',
+          },
+          {
+            'Motor': '[KittenTTS](https://github.com/KittenML/KittenTTS)',
+            'Consumo de RAM': 'Pequeno (arquivos de 4–48 MB, KittenTTS 2 Pico a Mini)',
+            'Viabilidade só com CPU': 'Roda em CPU; a Adafruit relata testes no Pi 4 e no Pi 5',
+            'Complexidade de instalação': 'Pacote Python (3.10+ no KittenTTS 2) mais download do modelo',
+            'Qualidade de voz': 'Vozes neurais; a PromptQuorum não testou',
           },
         ],
       },
@@ -2272,7 +2514,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Feito para dispositivos embarcados e com recursos limitados.** O Piper usa uma arquitetura neural no estilo VITS, exportada para o [ONNX Runtime](https://onnxruntime.ai/) para inferência rápida em CPU — uma escolha deliberada para hardware sem GPU como alternativa.',
           '**Ainda é o padrão no Home Assistant.** O Piper é o motor de texto para voz local padrão no pipeline de voz do [Home Assistant](https://www.home-assistant.io/), mantido pela [Open Home Foundation](https://www.openhomefoundation.org/), a mesma organização sem fins lucrativos responsável pelo Home Assistant — e boa parte das instalações do Home Assistant roda em um Raspberry Pi.',
           '**Nunca precisa de GPU.** Existe aceleração opcional por GPU CUDA para maior throughput em hardware de mesa, mas ela não é necessária — o Piper foi projetado para rodar em tempo real usando apenas CPU.',
-          '**Sem clonagem de voz — em vez disso, um catálogo fixo de vozes.** O Piper vem com dezenas de vozes pré-treinadas em mais de 20 idiomas, em vez de clonar uma voz a partir de uma amostra; isso é um compromisso real em relação ao XTTS v2, mas também é o que mantém o consumo de recursos do Piper pequeno o suficiente para um Raspberry Pi.',
+          '**Sem clonagem de voz — em vez disso, um catálogo fixo de vozes.** O Piper vem com dezenas de vozes pré-treinadas em mais de 40 idiomas, em vez de clonar uma voz a partir de uma amostra; isso é um compromisso real em relação ao XTTS v2, mas também é o que mantém o consumo de recursos do Piper pequeno o suficiente para um Raspberry Pi.',
+          '**Há um número de velocidade publicado.** A [documentação do Home Assistant](https://www.home-assistant.io/voice_control/voice_remote_local_assistant/) descreve o Piper como otimizado para o Raspberry Pi 4 e informa que, com modelos de qualidade média, um Raspberry Pi gera 1.6 segundo de voz por segundo. A PromptQuorum não mediu esse número.',
         ],
         note: 'A licença do Piper mudou de MIT (o repositório original rhasspy/piper, hoje arquivado) para GPL-3.0-or-later quando o desenvolvimento ativo se mudou para o OHF-Voice/piper1-gpl em 2025. Veja a [análise completa do Piper TTS](/pt/power-local-llm/piper-tts-review) da PromptQuorum para o histórico completo de licenciamento e comandos de instalação reais.',
       },
@@ -2316,6 +2559,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Escolha-o só quando a RAM ou a CPU forem tão limitadas** que nem o Piper seja viável — por exemplo, um dispositivo da classe de microcontroladores, e não um Raspberry Pi.',
         ],
       },
+      otherOptions: {
+        id: 'other-options',
+        title: 'E quanto a KittenTTS, sherpa-onnx e MeloTTS?',
+        content: [
+          '**O KittenTTS é a alternativa de modelo pequeno mais próxima do Piper, o sherpa-onnx é um ambiente de execução e não uma voz, e o MeloTTS não tem número documentado no Raspberry Pi.** A PromptQuorum não testou nenhum dos três em um Raspberry Pi.',
+        ],
+        items: [
+          '**KittenTTS.** O [KittenTTS](https://github.com/KittenML/KittenTTS) oferece modelos a partir de 7 milhões de parâmetros (4 MB por idioma), e a [Adafruit](https://learn.adafruit.com/speech-synthesis-on-raspberry-pi-with-kittentts) relata tê-lo rodado em um Raspberry Pi 4 e um Pi 5, com o Pi 5 gerando áudio mais rápido. O código é Apache-2.0; cada repositório de modelo tem licença própria, então confira antes de usar.',
+          '**sherpa-onnx.** O [sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx) é um ambiente de execução de voz sob Apache-2.0 que informa suporte ao Raspberry Pi. Ele carrega vozes VITS, inclusive as do Piper, e modelos Kokoro, sendo uma opção quando o projeto não deve depender de Python.',
+          '**MeloTTS.** O [repositório do MeloTTS](https://github.com/myshell-ai/MeloTTS) (MIT) o descreve como rápido o bastante para inferência em tempo real na CPU, mas não traz número para Raspberry Pi; o último push é de dezembro de 2024.',
+          '**Comparação de CPU em outro hardware.** Um [benchmark de terceiros em uma CPU Apple M4](https://5uck1ess.github.io/tts-bench/mac-default/speed.html), não em um Raspberry Pi, relata em estado aquecido 32.14× o tempo real para o Piper, 10.04× para o Kokoro e 6.48× para o MeloTTS, com picos de RAM de 561 MB, 2.49 GB e 3.30 GB.',
+        ],
+      },
       setup: {
         id: 'setup',
         title: 'Como instalar o Piper em um Raspberry Pi',
@@ -2325,19 +2581,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         numberedItems: [
           {
             title: 'Atualize o sistema e instale o Python 3',
-            whyItMatters: 'O Raspberry Pi OS já vem com o Python 3 pré-instalado nas imagens recentes, mas rode `sudo apt update && sudo apt upgrade` primeiro para garantir que o pip e os pacotes do sistema estejam atualizados antes de instalar qualquer coisa nova.',
+            whyItMatters: 'O Raspberry Pi OS já vem com o Python 3 pré-instalado nas imagens recentes, mas rode `sudo apt update && sudo apt upgrade` primeiro para garantir que o pip e os pacotes do sistema estejam atualizados antes de instalar qualquer coisa nova. Use o Raspberry Pi OS de 64 bits (o wheel atual do Piper para Linux ARM existe apenas para aarch64) e crie antes um ambiente virtual com `python3 -m venv ~/piper` e `source ~/piper/bin/activate`.',
           },
           {
             title: 'Instale o Piper com o pip',
-            whyItMatters: 'Rode `pip install piper-tts` (ou `pip3 install piper-tts`, dependendo da sua imagem). Isso instala o pacote `piper` junto com sua dependência do ONNX Runtime — wheels ARM pré-compilados significam nenhuma etapa de compilação em um Raspberry Pi.',
+            whyItMatters: 'Rode `pip install piper-tts` (ou `pip3 install piper-tts`, dependendo da sua imagem). Isso instala o pacote `piper_tts` junto com sua dependência do ONNX Runtime — wheels ARM pré-compilados significam nenhuma etapa de compilação em um Raspberry Pi.',
           },
           {
             title: 'Baixe um modelo de voz',
-            whyItMatters: 'Rode `piper --download-dir voices --update-voices --voice en_US-lessac-medium` (substitua por qualquer voz do catálogo de vozes do Piper no Hugging Face). Uma voz de qualidade média é a escolha padrão certa para um Raspberry Pi — é mais rápida do que uma voz de alta qualidade, com uma diferença na saída que é desprezível em um alto-falante comum.',
+            whyItMatters: 'Rode `python3 -m piper_tts.download_voices en_US-lessac-medium --data-dir voices` (substitua por qualquer voz do catálogo de vozes do Piper no Hugging Face). Uma voz de qualidade média é a escolha padrão certa para um Raspberry Pi — é mais rápida do que uma voz de alta qualidade, com uma diferença na saída que é desprezível em um alto-falante comum.',
           },
           {
             title: 'Gere fala a partir de texto',
-            whyItMatters: 'Envie texto para o Piper pela linha de comando, por exemplo `echo "Hello from the Raspberry Pi." | piper --model voices/en_US-lessac-medium.onnx --output_file output.wav`, depois reproduza o arquivo WAV resultante com `aplay output.wav`.',
+            whyItMatters: 'Envie texto para o Piper pela linha de comando, por exemplo `python3 -m piper_tts -m en_US-lessac-medium --data-dir voices -f output.wav -- "Hello from the Raspberry Pi."`, depois reproduza o arquivo WAV resultante com `aplay output.wav`.',
           },
           {
             title: 'Integre a um projeto',
@@ -2389,7 +2645,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'O Piper suporta outros idiomas além do inglês?',
-            a: 'Sim. O Piper vem com vozes pré-treinadas em mais de 20 idiomas, embora não clone a voz de uma pessoa específica — ele usa vozes fixas e pré-treinadas por idioma, em vez de clonar a partir de uma amostra como faz o XTTS v2.',
+            a: 'Sim. O Piper vem com vozes pré-treinadas em mais de 40 idiomas, embora não clone a voz de uma pessoa específica — ele usa vozes fixas e pré-treinadas por idioma, em vez de clonar a partir de uma amostra como faz o XTTS v2.',
           },
           {
             q: 'O que é o espeak-ng e quando devo usá-lo em vez do Piper?',
@@ -2399,7 +2655,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'Quanta RAM o Piper precisa em um Raspberry Pi?',
             a: 'Os arquivos de modelo do Piper por voz geralmente ficam bem abaixo de 100 MB, e o motor não exige vários gigabytes de RAM para rodar, o que é uma vantagem real em um Raspberry Pi 4 com apenas 2 GB de RAM total, compartilhados com o sistema operacional e quaisquer outros serviços em execução.',
           },
-          { q: "Qual é a versão mais recente do Piper?", a: "A versão mais recente do Piper no GitHub é a 1.9.1, publicada em 11 de dezembro de 2026, segundo a [página de Releases do projeto](https://github.com/OHF-Voice/piper1-gpl/releases/tag/v1.9.1) (verificado em 12 de dezembro de 2026). A PromptQuorum não testou esta versão." },
+          { q: "Qual é a versão mais recente do Piper?", a: "A versão mais recente do Piper no GitHub é a 1.9.1, publicada em 11 de dezembro de 2026, segundo a [página de Releases do projeto](https://github.com/OHF-Voice/piper1-gpl/releases/tag/v1.9.1). A PromptQuorum não testou esta versão." },
+          {
+            q: 'Qual é uma boa alternativa ao Piper TTS no Raspberry Pi?',
+            a: 'O KittenTTS é a alternativa de modelo pequeno mais próxima, com testes publicados pela Adafruit no Raspberry Pi 4 e no Pi 5. O Kokoro é a opção para uma voz mais natural com maior consumo de recursos, e o espeak-ng é o recurso mínimo. A PromptQuorum não testou o KittenTTS.',
+          },
+          {
+            q: 'KittenTTS ou Piper: qual usar em um Raspberry Pi?',
+            a: 'Comece pelo Piper se você precisa de muitos idiomas ou da integração com o Home Assistant. Teste o KittenTTS se quiser arquivos de modelo muito pequenos e os idiomas dele bastarem. A PromptQuorum não testou o KittenTTS e não encontrou um benchmark equivalente dos dois no Raspberry Pi.',
+          },
+          {
+            q: 'Piper, MeloTTS ou sherpa-onnx: qual tem melhor desempenho em CPU?',
+            a: 'O sherpa-onnx é um ambiente de execução, portanto não é um concorrente direto: ele mesmo roda vozes do Piper. Em uma CPU Apple M4, um [benchmark de terceiros](https://5uck1ess.github.io/tts-bench/mac-default/speed.html) relata 32.14× o tempo real para o Piper e 6.48× para o MeloTTS. Não são números de Raspberry Pi.',
+          },
         ],
       },
       verdict: {
@@ -2418,6 +2686,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Análise do XTTS v2](/pt/power-local-llm/xtts-v2-review) — análise da PromptQuorum, incluindo o desempenho apenas com CPU e as ressalvas de licenciamento referenciadas aqui.',
           '[Página do produto Raspberry Pi 5](https://www.raspberrypi.com/products/raspberry-pi-5/) — especificações oficiais do processador BCM2712 e configurações de RAM.',
           '[Construa um assistente de voz totalmente offline](/pt/power-local-llm/build-local-voice-assistant-2026) — guia passo a passo da PromptQuorum, incluindo a latência medida em um Raspberry Pi 5 para o pipeline completo Whisper + LLM + Piper.',
+          '[Home Assistant: assistente de voz local](https://www.home-assistant.io/voice_control/voice_remote_local_assistant/) — número de velocidade do Piper no Raspberry Pi.',
+          '[Documentação de linha de comando do Piper](https://github.com/OHF-Voice/piper1-gpl/blob/main/docs/CLI.md) — comandos atuais de download e síntese.',
+          '[KittenTTS no GitHub](https://github.com/KittenML/KittenTTS) e [guia do KittenTTS da Adafruit](https://learn.adafruit.com/speech-synthesis-on-raspberry-pi-with-kittentts) — tamanhos dos modelos, licença e testes no Raspberry Pi.',
+          '[sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx) e [MeloTTS](https://github.com/myshell-ai/MeloTTS) no GitHub — plataformas compatíveis e licenças.',
+          '[Resultados de velocidade do tts-bench](https://5uck1ess.github.io/tts-bench/mac-default/speed.html) — números de CPU de terceiros medidos em um Apple M4.',
         ],
       },
       relatedReading: {
@@ -2442,7 +2715,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       url: 'https://www.promptquorum.com/pt/power-local-llm/best-local-tts-raspberry-pi',
       inLanguage: 'pt-BR',
       datePublished: '2026-09-11',
-      dateModified: '2026-12-11',
+      dateModified: '2026-12-12',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       educationalLevel: 'Intermediate',
@@ -2469,8 +2742,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   ar: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-11',
-    dateModified: '2026-12-11',
-    next_refresh_due: '2027-03-11',
+    dateModified: '2026-12-12',
+    next_refresh_due: '2027-03-12',
     designSkin: 'hub',
     theme: 'Voice, Speech & Multimodal',
     heroImage: '/images/best-local-tts-raspberry-pi-hero-ar.webp',
@@ -2513,7 +2786,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'espeak-ng هو الخيار الأخف وزنًا بفارق كبير، لكن صوته آلي — وهو بديل احتياطي وليس الخيار الأول.',
           'يُعد Raspberry Pi 5 (BCM2712، رباعي النواة Cortex-A76 بتردد 2.4GHz) أسرع بشكل ملحوظ من Raspberry Pi 4 (Cortex-A72 حتى 1.8GHz) في أي عبء عمل TTS يعتمد على CPU.',
         ],
-        updatedDate: '2026-09-11',
+        updatedDate: '2026-12-12',
       },
     },
     toc: [
@@ -2524,6 +2797,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Kokoro: جودة أعلى، تكلفة أكبر', anchor: 'kokoro' },
       { label: 'Coqui TTS وXTTS v2: متى يكون استنساخ الصوت مهمًا', anchor: 'coqui-xtts' },
       { label: 'espeak-ng: البديل الخفيف', anchor: 'espeak' },
+      { label: 'KittenTTS وsherpa-onnx وMeloTTS', anchor: 'other-options' },
       { label: 'كيفية تثبيت Piper على Raspberry Pi', anchor: 'setup' },
       { label: 'Raspberry Pi 4 مقابل Raspberry Pi 5 لتحويل النص إلى كلام', anchor: 'pi4-vs-pi5' },
       { label: 'الأسئلة الشائعة', anchor: 'faq' },
@@ -2586,7 +2860,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             'المحرك': '[Piper](/ar/power-local-llm/piper-tts-review)',
             'استهلاك RAM': 'منخفض (ملفات النموذج عادةً أقل بكثير من 100 ميغابايت لكل صوت)',
-            'إمكانية العمل بـ CPU فقط': 'مصمم لهذا الغرض؛ تقارير واسعة عن عمله في الوقت الفعلي على Pi 4',
+            'إمكانية العمل بـ CPU فقط': 'مصمَّم لذلك؛ وثائق Home Assistant: الأصوات المتوسطة تولّد 1.6 ثانية صوت لكل ثانية على Pi',
             'تعقيد التثبيت': 'أمر واحد: `pip install piper-tts`',
             'جودة الصوت': 'جيدة، أصوات عصبية طبيعية بما يكفي؛ لا استنساخ',
           },
@@ -2595,14 +2869,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'استهلاك RAM': 'متوسط (نموذج بـ82 مليون معامل، ~327 ميغابايت من الأوزان)',
             'إمكانية العمل بـ CPU فقط': 'يعمل على CPU؛ دون اختبار أداء موثق في الوقت الفعلي على Pi',
             'تعقيد التثبيت': 'حزمة Python + تحميل نموذج؛ اعتماديات أكثر من Piper',
-            'جودة الصوت': 'أعلى — قريبة من قمة تصنيفات جودة TTS المستقلة',
+            'جودة الصوت': 'أعلى من Piper؛ 8 لغات و54 صوتًا في v1.0',
           },
           {
             'المحرك': '[Coqui TTS / XTTS v2](/ar/power-local-llm/xtts-v2-review)',
             'استهلاك RAM': 'مرتفع؛ أرقام زمن الاستجابة الموثقة تفترض ذاكرة VRAM لـ GPU',
             'إمكانية العمل بـ CPU فقط': 'ضعيفة؛ تشير مراجعة PromptQuorum الخاصة لـ XTTS v2 إلى أن استخدام Pi بـ CPU فقط غير عملي',
             'تعقيد التثبيت': 'تثبيت مجموعة الأدوات بالإضافة إلى قبول الترخيص (CPML لـ XTTS v2)',
-            'جودة الصوت': 'الأعلى — تشمل استنساخ الصوت في 6 ثوانٍ عبر 17 لغة',
+            'جودة الصوت': 'استنساخ صوت من 6 ثوانٍ عبر 17 لغة',
           },
           {
             'المحرك': 'espeak-ng',
@@ -2610,6 +2884,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'إمكانية العمل بـ CPU فقط': 'بسيطة جدًا؛ تعمل على أي جهاز تقريبًا بما في ذلك المتحكمات الدقيقة',
             'تعقيد التثبيت': 'متوفرة مباشرة عبر معظم مديري حزم Linux',
             'جودة الصوت': 'صوت تركيب صيغي آلي — ليس كلامًا طبيعيًا',
+          },
+          {
+            'المحرك': '[KittenTTS](https://github.com/KittenML/KittenTTS)',
+            'استهلاك RAM': 'صغير (ملفات من 4 إلى 48 MB من KittenTTS 2 Pico إلى Mini)',
+            'إمكانية العمل بـ CPU فقط': 'يعمل على CPU؛ تذكر Adafruit اختباره على Pi 4 وPi 5',
+            'تعقيد التثبيت': 'حزمة Python (الإصدار 3.10+ لـ KittenTTS 2) مع تنزيل النموذج',
+            'جودة الصوت': 'أصوات عصبية؛ لم تختبره PromptQuorum',
           },
         ],
       },
@@ -2623,7 +2904,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**مصمم للأجهزة المدمجة ومحدودة الموارد.** يستخدم Piper بنية عصبية بأسلوب VITS، مُصدَّرة إلى [ONNX Runtime](https://onnxruntime.ai/) لاستدلال سريع على CPU — خيار متعمد للأجهزة التي لا تملك GPU تلجأ إليه.',
           '**لا يزال الخيار الافتراضي في Home Assistant.** يُعد Piper محرك تحويل النص إلى كلام المحلي الافتراضي في خط أنابيب الصوت في [Home Assistant](https://www.home-assistant.io/)، الذي تُشرف عليه [Open Home Foundation](https://www.openhomefoundation.org/)، وهي المنظمة غير الربحية نفسها التي تُشرف على Home Assistant — وتعمل نسبة كبيرة من تركيبات Home Assistant على Raspberry Pi.',
           '**لا يحتاج إلى GPU أبدًا.** يوجد تسريع اختياري بواسطة GPU وCUDA لتحقيق معدل أعلى من الإنتاجية على أجهزة سطح المكتب، لكنه غير مطلوب — فقد صُمِّم Piper للعمل في الوقت الفعلي بالاعتماد على CPU وحده.',
-          '**لا يوجد استنساخ للصوت — بل كتالوج ثابت من الأصوات.** يأتي Piper مع عشرات الأصوات المدرَّبة مسبقًا عبر أكثر من 20 لغة بدلًا من استنساخ صوت من عينة؛ وهذه مقايضة حقيقية مقابل XTTS v2، لكنها أيضًا ما يُبقي استهلاك Piper للموارد صغيرًا بما يكفي لـ Raspberry Pi.',
+          '**لا يوجد استنساخ للصوت — بل كتالوج ثابت من الأصوات.** يأتي Piper مع عشرات الأصوات المدرَّبة مسبقًا عبر أكثر من 40 لغة بدلًا من استنساخ صوت من عينة؛ وهذه مقايضة حقيقية مقابل XTTS v2، لكنها أيضًا ما يُبقي استهلاك Piper للموارد صغيرًا بما يكفي لـ Raspberry Pi.',
+          '**يوجد رقم سرعة منشور.** تصف [وثائق Home Assistant](https://www.home-assistant.io/voice_control/voice_remote_local_assistant/) برنامج Piper بأنه محسَّن لـ Raspberry Pi 4، وتذكر أن Raspberry Pi يولّد باستخدام نماذج متوسطة الجودة 1.6 ثانية من الصوت في ثانية واحدة. لم تقس PromptQuorum هذا الرقم.',
         ],
         note: 'تغيّر ترخيص Piper من MIT (المستودع الأصلي rhasspy/piper، المؤرشف الآن) إلى GPL-3.0-or-later عندما انتقل التطوير النشط إلى OHF-Voice/piper1-gpl في عام 2025. راجع [مراجعة PromptQuorum الكاملة لـ Piper TTS](/ar/power-local-llm/piper-tts-review) للاطلاع على تاريخ الترخيص الكامل وأوامر التثبيت الفعلية.',
       },
@@ -2667,6 +2949,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**اختره فقط عندما تكون RAM أو CPU محدودتين للغاية** بحيث لا يكون حتى Piper قابلاً للتطبيق — كجهاز من فئة المتحكمات الدقيقة بدلًا من Raspberry Pi.',
         ],
       },
+      otherOptions: {
+        id: 'other-options',
+        title: 'ماذا عن KittenTTS وsherpa-onnx وMeloTTS؟',
+        content: [
+          '**KittenTTS أقرب بديل صغير النموذج لـ Piper، وsherpa-onnx بيئة تشغيل وليس صوتًا، ولا يوجد رقم موثَّق لـ MeloTTS على Raspberry Pi.** لم تختبر PromptQuorum أيًّا من الثلاثة على Raspberry Pi.',
+        ],
+        items: [
+          '**KittenTTS.** يقدم [KittenTTS](https://github.com/KittenML/KittenTTS) نماذج تبدأ من 7 ملايين معامل (4 MB لكل لغة)، وتذكر [Adafruit](https://learn.adafruit.com/speech-synthesis-on-raspberry-pi-with-kittentts) أنها شغّلته على Raspberry Pi 4 وPi 5، وكان Pi 5 أسرع في توليد الصوت. الكود مرخَّص بـ Apache-2.0، ولكل مستودع نموذج ترخيصه الخاص، فتحقق منه قبل الاستخدام.',
+          '**sherpa-onnx.** [sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx) بيئة تشغيل صوتية مرخَّصة بـ Apache-2.0 تذكر دعم Raspberry Pi. وهي تحمّل أصوات VITS، ومنها أصوات Piper، ونماذج Kokoro، ما يجعلها خيارًا عندما لا ينبغي للمشروع أن يعتمد على Python.',
+          '**MeloTTS.** يصف [مستودع MeloTTS](https://github.com/myshell-ai/MeloTTS) (ترخيص MIT) البرنامج بأنه سريع بما يكفي للاستدلال الفوري على CPU، دون رقم خاص بـ Raspberry Pi؛ ويعود آخر تحديث للمستودع إلى ديسمبر 2024.',
+          '**مقارنة CPU على عتاد آخر.** يفيد [اختبار قياس من طرف ثالث على معالج Apple M4](https://5uck1ess.github.io/tts-bench/mac-default/speed.html)، وليس على Raspberry Pi، بأن Piper يعمل في الحالة الدافئة بسرعة 32.14× من الزمن الحقيقي، وKokoro بسرعة 10.04×، وMeloTTS بسرعة 6.48×، مع ذروة RAM تبلغ 561 MB و2.49 GB و3.30 GB.',
+        ],
+      },
       setup: {
         id: 'setup',
         title: 'كيفية تثبيت Piper على Raspberry Pi',
@@ -2676,19 +2971,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         numberedItems: [
           {
             title: 'تحديث النظام وتثبيت Python 3',
-            whyItMatters: 'يأتي Raspberry Pi OS مع تثبيت مسبق لـ Python 3 في الصور الحديثة، لكن شغّل `sudo apt update && sudo apt upgrade` أولًا للتأكد من أن pip وحزم النظام محدَّثة قبل تثبيت أي شيء جديد.',
+            whyItMatters: 'يأتي Raspberry Pi OS مع تثبيت مسبق لـ Python 3 في الصور الحديثة، لكن شغّل `sudo apt update && sudo apt upgrade` أولًا للتأكد من أن pip وحزم النظام محدَّثة قبل تثبيت أي شيء جديد. استخدم إصدار 64 بت من Raspberry Pi OS (حزمة Piper الحالية لنظام Linux على ARM متاحة لمعمارية aarch64 فقط)، وأنشئ أولًا بيئة افتراضية بالأمرين `python3 -m venv ~/piper` و`source ~/piper/bin/activate`.',
           },
           {
             title: 'تثبيت Piper باستخدام pip',
-            whyItMatters: 'شغّل `pip install piper-tts` (أو `pip3 install piper-tts` حسب الصورة لديك). يُثبِّت هذا حزمة `piper` إلى جانب اعتمادية ONNX Runtime الخاصة بها — تعني حزم ARM المُجمَّعة مسبقًا عدم وجود خطوة تجميع على Raspberry Pi.',
+            whyItMatters: 'شغّل `pip install piper-tts` (أو `pip3 install piper-tts` حسب الصورة لديك). يُثبِّت هذا حزمة `piper_tts` إلى جانب اعتمادية ONNX Runtime الخاصة بها — تعني حزم ARM المُجمَّعة مسبقًا عدم وجود خطوة تجميع على Raspberry Pi.',
           },
           {
             title: 'تحميل نموذج صوت',
-            whyItMatters: 'شغّل `piper --download-dir voices --update-voices --voice en_US-lessac-medium` (استبدله بأي صوت من كتالوج أصوات Piper على Hugging Face). صوت بجودة متوسطة هو الخيار الافتراضي الصحيح لـ Raspberry Pi — فهو أسرع من صوت بجودة عالية، مع فرق في الإخراج يكاد لا يُلاحظ عبر سماعة نموذجية.',
+            whyItMatters: 'شغّل `python3 -m piper_tts.download_voices en_US-lessac-medium --data-dir voices` (استبدله بأي صوت من كتالوج أصوات Piper على Hugging Face). صوت بجودة متوسطة هو الخيار الافتراضي الصحيح لـ Raspberry Pi — فهو أسرع من صوت بجودة عالية، مع فرق في الإخراج يكاد لا يُلاحظ عبر سماعة نموذجية.',
           },
           {
             title: 'توليد كلام من نص',
-            whyItMatters: 'مرّر نصًا إلى Piper من سطر الأوامر، على سبيل المثال `echo "Hello from the Raspberry Pi." | piper --model voices/en_US-lessac-medium.onnx --output_file output.wav`، ثم شغّل ملف WAV الناتج باستخدام `aplay output.wav`.',
+            whyItMatters: 'مرّر نصًا إلى Piper من سطر الأوامر، على سبيل المثال `python3 -m piper_tts -m en_US-lessac-medium --data-dir voices -f output.wav -- "Hello from the Raspberry Pi."`، ثم شغّل ملف WAV الناتج باستخدام `aplay output.wav`.',
           },
           {
             title: 'دمجه في مشروع',
@@ -2740,7 +3035,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'هل يدعم Piper لغات أخرى غير الإنجليزية؟',
-            a: 'نعم. يأتي Piper مع أصوات مدرَّبة مسبقًا عبر أكثر من 20 لغة، رغم أنه لا يستنسخ صوت شخص معين — فهو يستخدم أصواتًا ثابتة مدرَّبة مسبقًا لكل لغة بدلًا من الاستنساخ من عينة كما يفعل XTTS v2.',
+            a: 'نعم. يأتي Piper مع أصوات مدرَّبة مسبقًا عبر أكثر من 40 لغة، رغم أنه لا يستنسخ صوت شخص معين — فهو يستخدم أصواتًا ثابتة مدرَّبة مسبقًا لكل لغة بدلًا من الاستنساخ من عينة كما يفعل XTTS v2.',
           },
           {
             q: 'ما هو espeak-ng ومتى يجب استخدامه بدلًا من Piper؟',
@@ -2750,7 +3045,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'كم من RAM يحتاجه Piper على Raspberry Pi؟',
             a: 'ملفات نموذج Piper لكل صوت تقل عادةً بكثير عن 100 ميغابايت، ولا يتطلب المحرك عدة جيجابايتات من RAM للتشغيل، وهو ما يُعد ميزة حقيقية على Raspberry Pi 4 بذاكرة قد لا تتجاوز 2 جيجابايت من إجمالي RAM، مشتركة مع نظام التشغيل وأي خدمات أخرى قيد التشغيل.',
           },
-          { q: "ما أحدث إصدار من Piper؟", a: "أحدث إصدار من Piper على GitHub هو 1.9.1، نُشر في 11 ديسمبر 2026، وفقًا لـ[صفحة الإصدارات الخاصة بالمشروع](https://github.com/OHF-Voice/piper1-gpl/releases/tag/v1.9.1) (تم التحقق في 12 ديسمبر 2026). لم تختبر PromptQuorum هذا الإصدار." },
+          { q: "ما أحدث إصدار من Piper؟", a: "أحدث إصدار من Piper على GitHub هو 1.9.1، نُشر في 11 ديسمبر 2026، وفقًا لـ[صفحة الإصدارات الخاصة بالمشروع](https://github.com/OHF-Voice/piper1-gpl/releases/tag/v1.9.1). لم تختبر PromptQuorum هذا الإصدار." },
+          {
+            q: 'ما البديل الجيد لـ Piper TTS على Raspberry Pi؟',
+            a: 'KittenTTS أقرب بديل صغير النموذج، وقد نشرت Adafruit اختباراته على Raspberry Pi 4 وPi 5. وKokoro خيار لصوت أكثر طبيعية مقابل موارد أكبر، وespeak-ng هو الحل الأدنى. لم تختبر PromptQuorum برنامج KittenTTS.',
+          },
+          {
+            q: 'KittenTTS أم Piper: أيهما أستخدم على Raspberry Pi؟',
+            a: 'ابدأ بـ Piper إذا كنت تحتاج لغات كثيرة أو التكامل مع Home Assistant. وجرّب KittenTTS إذا أردت ملفات نماذج صغيرة جدًا وكانت لغاته تكفيك. لم تختبر PromptQuorum برنامج KittenTTS ولم تجد اختبار قياس متكافئًا للاثنين على Raspberry Pi.',
+          },
+          {
+            q: 'Piper أم MeloTTS أم sherpa-onnx: أيها أفضل أداءً على CPU؟',
+            a: 'sherpa-onnx بيئة تشغيل، لذا ليس منافسًا مباشرًا: فهو يستطيع تشغيل أصوات Piper نفسها. وعلى معالج Apple M4 يذكر [اختبار من طرف ثالث](https://5uck1ess.github.io/tts-bench/mac-default/speed.html) أن Piper يبلغ 32.14× من الزمن الحقيقي وMeloTTS يبلغ 6.48×. وهذه ليست أرقام Raspberry Pi.',
+          },
         ],
       },
       verdict: {
@@ -2769,6 +3076,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[مراجعة XTTS v2](/ar/power-local-llm/xtts-v2-review) — مراجعة PromptQuorum، بما في ذلك أداء CPU فقط وملاحظات الترخيص المشار إليها هنا.',
           '[صفحة منتج Raspberry Pi 5](https://www.raspberrypi.com/products/raspberry-pi-5/) — المواصفات الرسمية لمعالج BCM2712 وإعدادات RAM.',
           '[بناء مساعد صوتي غير متصل بالكامل](/ar/power-local-llm/build-local-voice-assistant-2026) — دليل PromptQuorum خطوة بخطوة، بما في ذلك زمن الاستجابة المقاس على Raspberry Pi 5 لخط أنابيب Whisper + LLM + Piper الكامل.',
+          '[Home Assistant: مساعد صوتي محلي](https://www.home-assistant.io/voice_control/voice_remote_local_assistant/) — رقم سرعة Piper على Raspberry Pi.',
+          '[وثائق سطر أوامر Piper](https://github.com/OHF-Voice/piper1-gpl/blob/main/docs/CLI.md) — أوامر التنزيل والتوليد الحالية.',
+          '[KittenTTS على GitHub](https://github.com/KittenML/KittenTTS) و[دليل Adafruit لـ KittenTTS](https://learn.adafruit.com/speech-synthesis-on-raspberry-pi-with-kittentts) — أحجام النماذج والترخيص واختبارات Raspberry Pi.',
+          '[sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx) و[MeloTTS](https://github.com/myshell-ai/MeloTTS) على GitHub — المنصات المدعومة والتراخيص.',
+          '[نتائج السرعة في tts-bench](https://5uck1ess.github.io/tts-bench/mac-default/speed.html) — أرقام CPU من طرف ثالث قيست على Apple M4.',
         ],
       },
       relatedReading: {
@@ -2793,7 +3105,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       url: 'https://www.promptquorum.com/ar/power-local-llm/best-local-tts-raspberry-pi',
       inLanguage: 'ar',
       datePublished: '2026-09-11',
-      dateModified: '2026-12-11',
+      dateModified: '2026-12-12',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       educationalLevel: 'Intermediate',
@@ -2820,8 +3132,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   ko: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-11',
-    dateModified: '2026-12-11',
-    next_refresh_due: '2027-03-11',
+    dateModified: '2026-12-12',
+    next_refresh_due: '2027-03-12',
     designSkin: 'hub',
     theme: 'Voice, Speech & Multimodal',
     heroImage: '/images/best-local-tts-raspberry-pi-hero-ko.webp',
@@ -2864,7 +3176,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'espeak-ng는 단연 가장 가벼운 선택지이지만 기계적으로 들립니다. 첫 번째 선택지가 아니라 대체 수단입니다.',
           'Raspberry Pi 5(BCM2712, 쿼드코어 Cortex-A76, 2.4GHz)는 CPU에 의존하는 모든 TTS 작업에서 Raspberry Pi 4(Cortex-A72, 최대 1.8GHz)보다 눈에 띄게 빠릅니다.',
         ],
-        updatedDate: '2026-09-11',
+        updatedDate: '2026-12-12',
       },
     },
     toc: [
@@ -2875,6 +3187,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Kokoro: 더 높은 품질, 더 높은 비용', anchor: 'kokoro' },
       { label: 'Coqui TTS와 XTTS v2: 음성 클로닝이 중요할 때', anchor: 'coqui-xtts' },
       { label: 'espeak-ng: 경량 대체 수단', anchor: 'espeak' },
+      { label: 'KittenTTS, sherpa-onnx, MeloTTS', anchor: 'other-options' },
       { label: 'Raspberry Pi에 Piper 설치하는 방법', anchor: 'setup' },
       { label: 'TTS를 위한 Raspberry Pi 4 대 Raspberry Pi 5', anchor: 'pi4-vs-pi5' },
       { label: '자주 묻는 질문', anchor: 'faq' },
@@ -2937,7 +3250,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             '엔진': '[Piper](/ko/power-local-llm/piper-tts-review)',
             'RAM 사용량': '낮음(모델 파일은 보통 음성당 100MB를 훨씬 밑돎)',
-            'CPU 전용 실현 가능성': '이를 위해 설계됨; Pi 4에서 실시간 동작한다는 보고가 널리 존재',
+            'CPU 전용 실현 가능성': '전용 설계. Home Assistant 문서: 중간 품질 모델은 Pi에서 1초에 1.6초 분량을 생성',
             '설치 복잡도': '명령 하나: `pip install piper-tts`',
             '음성 품질': '양호, 충분히 자연스러운 신경망 음성; 클로닝 불가',
           },
@@ -2946,14 +3259,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'RAM 사용량': '중간(82M 파라미터 모델, 가중치 약 327MB)',
             'CPU 전용 실현 가능성': 'CPU에서 동작; Pi에서의 문서화된 실시간 벤치마크 없음',
             '설치 복잡도': 'Python 패키지 + 모델 다운로드; Piper보다 의존성이 많음',
-            '음성 품질': '더 높음 — 독립적인 TTS 품질 순위에서 상위권',
+            '음성 품질': 'Piper보다 높음. v1.0은 8개 언어, 54개 음성',
           },
           {
             '엔진': '[Coqui TTS / XTTS v2](/ko/power-local-llm/xtts-v2-review)',
             'RAM 사용량': '높음; 문서화된 지연 시간 수치는 GPU VRAM을 전제로 함',
             'CPU 전용 실현 가능성': '낮음; PromptQuorum 자체 XTTS v2 리뷰에서 CPU 전용 Pi 사용은 비현실적이라고 지적',
             '설치 복잡도': '툴킷 설치와 라이선스 동의가 모두 필요(XTTS v2는 CPML)',
-            '음성 품질': '최고 — 17개 언어에 걸친 6초 음성 클로닝 포함',
+            '음성 품질': '6초 음성으로 복제, 17개 언어 지원',
           },
           {
             '엔진': 'espeak-ng',
@@ -2961,6 +3274,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'CPU 전용 실현 가능성': '매우 쉬움; 마이크로컨트롤러를 포함한 거의 모든 하드웨어에서 동작',
             '설치 복잡도': '대부분의 Linux 패키지 관리자에서 직접 사용 가능',
             '음성 품질': '기계적인 포먼트 합성음 — 자연스러운 음성이 아님',
+          },
+          {
+            '엔진': '[KittenTTS](https://github.com/KittenML/KittenTTS)',
+            'RAM 사용량': '작음(KittenTTS 2 Pico~Mini 모델 파일 4–48 MB)',
+            'CPU 전용 실현 가능성': 'CPU에서 실행. Adafruit가 Pi 4와 Pi 5 테스트를 보고',
+            '설치 복잡도': 'Python 패키지(KittenTTS 2는 3.10 이상)와 모델 다운로드',
+            '음성 품질': '신경망 음성. PromptQuorum은 테스트하지 않음',
           },
         ],
       },
@@ -2974,7 +3294,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**임베디드 및 리소스 제약 장치를 위해 구축됨.** Piper는 빠른 CPU 추론을 위해 [ONNX Runtime](https://onnxruntime.ai/)으로 내보내진 신경망 기반 VITS 스타일 아키텍처를 사용합니다. 이는 대체 수단으로 삼을 GPU가 없는 하드웨어를 위한 의도적인 선택입니다.',
           '**여전히 Home Assistant의 기본값.** Piper는 [Home Assistant](https://www.home-assistant.io/)와 동일한 비영리 단체인 [Open Home Foundation](https://www.openhomefoundation.org/)이 관리하는 [Home Assistant](https://www.home-assistant.io/) 음성 파이프라인의 기본 로컬 텍스트 음성 변환 엔진입니다. 그리고 상당수의 Home Assistant 설치가 Raspberry Pi에서 실행됩니다.',
           '**GPU가 전혀 필요하지 않음.** 데스크톱 하드웨어에서 더 높은 처리량을 위한 선택적 CUDA GPU 가속이 존재하지만 필수는 아닙니다. Piper는 CPU만으로 실시간 동작하도록 설계되었습니다.',
-          '**음성 클로닝은 없으며 대신 고정된 음성 카탈로그를 제공.** Piper는 샘플로부터 음성을 클로닝하는 대신 20개 이상의 언어에 걸친 수십 개의 사전 학습된 음성을 제공합니다. 이는 XTTS v2 대비 실질적인 트레이드오프이지만, 동시에 Piper의 리소스 사용량을 Raspberry Pi에 충분히 들어갈 만큼 작게 유지해 주는 요인이기도 합니다.',
+          '**음성 클로닝은 없으며 대신 고정된 음성 카탈로그를 제공.** Piper는 샘플로부터 음성을 클로닝하는 대신 40개 이상의 언어에 걸친 수십 개의 사전 학습된 음성을 제공합니다. 이는 XTTS v2 대비 실질적인 트레이드오프이지만, 동시에 Piper의 리소스 사용량을 Raspberry Pi에 충분히 들어갈 만큼 작게 유지해 주는 요인이기도 합니다.',
+          '**공개된 속도 수치가 있습니다.** [Home Assistant 문서](https://www.home-assistant.io/voice_control/voice_remote_local_assistant/)는 Piper가 Raspberry Pi 4에 최적화되어 있다고 설명하며, 중간 품질 모델을 사용하면 Raspberry Pi가 1초에 1.6초 분량의 음성을 생성한다고 밝힙니다. PromptQuorum은 이 수치를 측정하지 않았습니다.',
         ],
         note: 'Piper의 라이선스는 2025년 활발한 개발이 OHF-Voice/piper1-gpl로 이전되면서 MIT(현재는 보관 처리된 원본 rhasspy/piper 저장소)에서 GPL-3.0-or-later로 변경되었습니다. 전체 라이선스 이력과 실제 설치 명령어는 PromptQuorum의 [Piper TTS 전체 리뷰](/ko/power-local-llm/piper-tts-review)를 참조하십시오.',
       },
@@ -3018,6 +3339,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**RAM이나 CPU가 극도로 제한되어 Piper조차 실행할 수 없는 경우에만 선택.** 예를 들어 Raspberry Pi가 아니라 마이크로컨트롤러급 장치가 그런 경우입니다.',
         ],
       },
+      otherOptions: {
+        id: 'other-options',
+        title: 'KittenTTS, sherpa-onnx, MeloTTS는 어떻습니까?',
+        content: [
+          '**KittenTTS는 Piper에 가장 가까운 소형 모델 대안이고, sherpa-onnx는 음성이 아닌 실행 환경이며, MeloTTS는 Raspberry Pi 수치가 공개되어 있지 않습니다.** PromptQuorum은 세 가지 모두 Raspberry Pi에서 테스트하지 않았습니다.',
+        ],
+        items: [
+          '**KittenTTS.** [KittenTTS](https://github.com/KittenML/KittenTTS)는 700만 파라미터(언어당 4 MB)부터 시작하는 모델을 제공하며, [Adafruit](https://learn.adafruit.com/speech-synthesis-on-raspberry-pi-with-kittentts)는 Raspberry Pi 4와 Pi 5에서 실행했고 Pi 5가 더 빠르게 음성을 생성한다고 보고합니다. 코드는 Apache-2.0이며 모델 저장소마다 라이선스가 다르므로 사용 전에 확인해야 합니다.',
+          '**sherpa-onnx.** [sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx)는 Raspberry Pi 지원을 명시한 Apache-2.0 음성 실행 환경입니다. Piper 음성을 포함한 VITS 음성과 Kokoro 모델을 불러올 수 있어 Python에 의존하지 않아야 하는 프로젝트에 선택지가 됩니다.',
+          '**MeloTTS.** [MeloTTS 저장소](https://github.com/myshell-ai/MeloTTS)(MIT)는 CPU 실시간 추론에 충분히 빠르다고 설명하지만 Raspberry Pi 수치는 없으며, 마지막 푸시는 2024년 12월입니다.',
+          '**다른 하드웨어의 CPU 비교.** Raspberry Pi가 아닌 Apple M4 CPU에서 진행된 [제3자 벤치마크](https://5uck1ess.github.io/tts-bench/mac-default/speed.html)는 웜 상태에서 Piper 32.14배, Kokoro 10.04배, MeloTTS 6.48배 실시간 속도와 각각 561 MB, 2.49 GB, 3.30 GB의 최대 RAM을 보고합니다.',
+        ],
+      },
       setup: {
         id: 'setup',
         title: 'Raspberry Pi에 Piper 설치하는 방법',
@@ -3027,19 +3361,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         numberedItems: [
           {
             title: '시스템을 업데이트하고 Python 3를 설치합니다',
-            whyItMatters: 'Raspberry Pi OS는 최신 이미지에 Python 3가 사전 설치되어 있지만, 새 항목을 설치하기 전에 먼저 `sudo apt update && sudo apt upgrade`를 실행하여 pip와 시스템 패키지가 최신 상태인지 확인하십시오.',
+            whyItMatters: 'Raspberry Pi OS는 최신 이미지에 Python 3가 사전 설치되어 있지만, 새 항목을 설치하기 전에 먼저 `sudo apt update && sudo apt upgrade`를 실행하여 pip와 시스템 패키지가 최신 상태인지 확인하십시오. 64비트 Raspberry Pi OS를 사용하고(현재 ARM Linux용 Piper wheel은 aarch64만 제공됩니다), 먼저 `python3 -m venv ~/piper`와 `source ~/piper/bin/activate`로 가상 환경을 만드십시오.',
           },
           {
             title: 'pip로 Piper를 설치합니다',
-            whyItMatters: '`pip install piper-tts`(이미지에 따라 `pip3 install piper-tts`)를 실행합니다. 이는 ONNX Runtime 의존성과 함께 `piper` 패키지를 설치합니다. 사전 빌드된 ARM wheel 덕분에 Raspberry Pi에서 컴파일 단계가 필요하지 않습니다.',
+            whyItMatters: '`pip install piper-tts`(이미지에 따라 `pip3 install piper-tts`)를 실행합니다. 이는 ONNX Runtime 의존성과 함께 `piper_tts` 패키지를 설치합니다. 사전 빌드된 ARM wheel 덕분에 Raspberry Pi에서 컴파일 단계가 필요하지 않습니다.',
           },
           {
             title: '음성 모델을 다운로드합니다',
-            whyItMatters: '`piper --download-dir voices --update-voices --voice en_US-lessac-medium`을 실행합니다(Hugging Face의 Piper 음성 카탈로그에서 원하는 음성으로 대체하십시오). 중간 품질 음성이 Raspberry Pi에 적합한 기본값입니다. 고품질 음성보다 더 빠르며, 일반적인 스피커에서는 출력 차이가 무시할 만한 수준입니다.',
+            whyItMatters: '`python3 -m piper_tts.download_voices en_US-lessac-medium --data-dir voices`을 실행합니다(Hugging Face의 Piper 음성 카탈로그에서 원하는 음성으로 대체하십시오). 중간 품질 음성이 Raspberry Pi에 적합한 기본값입니다. 고품질 음성보다 더 빠르며, 일반적인 스피커에서는 출력 차이가 무시할 만한 수준입니다.',
           },
           {
             title: '텍스트로부터 음성을 생성합니다',
-            whyItMatters: '명령줄에서 Piper로 텍스트를 파이프로 전달합니다. 예를 들어 `echo "Hello from the Raspberry Pi." | piper --model voices/en_US-lessac-medium.onnx --output_file output.wav`를 실행한 다음, 생성된 WAV 파일을 `aplay output.wav`로 재생합니다.',
+            whyItMatters: '명령줄에서 Piper로 텍스트를 파이프로 전달합니다. 예를 들어 `python3 -m piper_tts -m en_US-lessac-medium --data-dir voices -f output.wav -- "Hello from the Raspberry Pi."`를 실행한 다음, 생성된 WAV 파일을 `aplay output.wav`로 재생합니다.',
           },
           {
             title: '프로젝트에 연결합니다',
@@ -3091,7 +3425,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Piper는 영어 이외의 언어를 지원합니까?',
-            a: '예. Piper는 20개 이상의 언어에 걸친 사전 학습된 음성을 제공하지만, 특정 인물의 음성을 클로닝하지는 않습니다. XTTS v2처럼 샘플로부터 클로닝하는 대신, 언어별로 고정된 사전 학습 음성을 사용합니다.',
+            a: '예. Piper는 40개 이상의 언어에 걸친 사전 학습된 음성을 제공하지만, 특정 인물의 음성을 클로닝하지는 않습니다. XTTS v2처럼 샘플로부터 클로닝하는 대신, 언어별로 고정된 사전 학습 음성을 사용합니다.',
           },
           {
             q: 'espeak-ng란 무엇이며 언제 Piper 대신 사용해야 합니까?',
@@ -3101,7 +3435,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'Raspberry Pi에서 Piper에는 얼마나 많은 RAM이 필요합니까?',
             a: 'Piper의 음성별 모델 파일은 보통 100MB를 훨씬 밑돌며, 이 엔진은 실행에 수 GB의 RAM을 필요로 하지 않습니다. 이는 운영체제 및 다른 실행 중인 서비스와 공유하는 총 RAM이 2GB에 불과할 수도 있는 Raspberry Pi 4에서 실질적인 이점입니다.',
           },
-          { q: "Piper의 최신 버전은 무엇인가요?", a: "프로젝트의 [Releases 페이지](https://github.com/OHF-Voice/piper1-gpl/releases/tag/v1.9.1)에 따르면 GitHub의 Piper 최신 릴리스는 2026년 12월 11일에 공개된 1.9.1입니다(2026년 12월 12일 확인). PromptQuorum은 이 버전을 테스트하지 않았습니다." },
+          { q: "Piper의 최신 버전은 무엇인가요?", a: "프로젝트의 [Releases 페이지](https://github.com/OHF-Voice/piper1-gpl/releases/tag/v1.9.1)에 따르면 GitHub의 Piper 최신 릴리스는 2026년 12월 11일에 공개된 1.9.1입니다. PromptQuorum은 이 버전을 테스트하지 않았습니다." },
+          {
+            q: 'Raspberry Pi에서 Piper TTS의 좋은 대안은 무엇인가요?',
+            a: '가장 가까운 소형 모델 대안은 KittenTTS이며 Adafruit가 Raspberry Pi 4와 Pi 5 테스트를 공개했습니다. 더 자연스러운 음성이 필요하면 자원을 더 쓰는 Kokoro, 최소 구성은 espeak-ng입니다. PromptQuorum은 KittenTTS를 테스트하지 않았습니다.',
+          },
+          {
+            q: 'Raspberry Pi에서 KittenTTS와 Piper 중 무엇을 써야 하나요?',
+            a: '많은 언어나 Home Assistant 연동이 필요하면 Piper부터 사용하십시오. 아주 작은 모델 파일이 필요하고 지원 언어가 충분하면 KittenTTS를 시도해 보십시오. PromptQuorum은 KittenTTS를 테스트하지 않았고 두 엔진의 동일 조건 Raspberry Pi 벤치마크도 찾지 못했습니다.',
+          },
+          {
+            q: 'Piper, MeloTTS, sherpa-onnx 중 CPU에서 성능이 가장 좋은 것은 무엇인가요?',
+            a: 'sherpa-onnx는 실행 환경이므로 직접 경쟁 대상이 아니며 Piper 음성도 실행할 수 있습니다. Apple M4 CPU에서 [제3자 벤치마크](https://5uck1ess.github.io/tts-bench/mac-default/speed.html)는 Piper 32.14배, MeloTTS 6.48배 실시간 속도를 보고합니다. Raspberry Pi 수치가 아닙니다.',
+          },
         ],
       },
       verdict: {
@@ -3120,6 +3466,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[XTTS v2 리뷰](/ko/power-local-llm/xtts-v2-review) — 여기서 참조한 CPU 전용 성능 및 라이선스 관련 주의 사항을 포함한 PromptQuorum의 리뷰.',
           '[Raspberry Pi 5 제품 페이지](https://www.raspberrypi.com/products/raspberry-pi-5/) — BCM2712 프로세서 및 RAM 구성에 대한 공식 사양.',
           '[완전 오프라인 음성 비서 구축하기](/ko/power-local-llm/build-local-voice-assistant-2026) — Whisper + LLM + Piper 전체 파이프라인의 Raspberry Pi 5 실측 지연 시간을 포함한 PromptQuorum의 단계별 가이드.',
+          '[Home Assistant: 로컬 음성 비서](https://www.home-assistant.io/voice_control/voice_remote_local_assistant/) — Raspberry Pi에서의 Piper 속도 수치.',
+          '[Piper 명령줄 문서](https://github.com/OHF-Voice/piper1-gpl/blob/main/docs/CLI.md) — 현재의 다운로드 및 합성 명령.',
+          '[GitHub의 KittenTTS](https://github.com/KittenML/KittenTTS)와 [Adafruit KittenTTS 가이드](https://learn.adafruit.com/speech-synthesis-on-raspberry-pi-with-kittentts) — 모델 크기, 라이선스, Raspberry Pi 테스트.',
+          'GitHub의 [sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx)와 [MeloTTS](https://github.com/myshell-ai/MeloTTS) — 지원 플랫폼과 라이선스.',
+          '[tts-bench 속도 결과](https://5uck1ess.github.io/tts-bench/mac-default/speed.html) — Apple M4에서 측정한 제3자 CPU 수치.',
         ],
       },
       relatedReading: {
@@ -3144,7 +3495,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       url: 'https://www.promptquorum.com/ko/power-local-llm/best-local-tts-raspberry-pi',
       inLanguage: 'ko',
       datePublished: '2026-09-11',
-      dateModified: '2026-12-11',
+      dateModified: '2026-12-12',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       educationalLevel: 'Intermediate',
