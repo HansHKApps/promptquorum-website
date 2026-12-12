@@ -55084,7 +55084,7 @@
     "title": "OpenCode Review: The Open-Source Terminal Coding Agent",
     "excerpt": "Free, open-source (MIT) terminal AI coding agent: 75+ providers, local Ollama, LM Studio and llama.cpp, beta desktop app, v1 vs v2 install commands.",
     "publishDate": "2026-09-12",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/power-local-llm/opencode-review",
     "cluster": "power-local-llm"
   },
@@ -55093,7 +55093,7 @@
     "title": "OpenCode Review: Der quelloffene Terminal-Coding-Agent",
     "excerpt": "Kostenloser, quelloffener (MIT) Terminal-KI-Coding-Agent: 75+ Anbieter, lokal mit Ollama, LM Studio, llama.cpp, Desktop-App (Beta), v1 vs. v2.",
     "publishDate": "2026-09-12",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/de/power-local-llm/opencode-review",
     "cluster": "power-local-llm"
   },
@@ -55102,7 +55102,7 @@
     "title": "OpenCode : l'agent de codage open source natif au terminal",
     "excerpt": "Agent de codage IA gratuit, open source (MIT) pour le terminal : 75+ fournisseurs, Ollama, LM Studio et llama.cpp en local, app de bureau bêta, v1 vs v2.",
     "publishDate": "2026-09-12",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/fr/power-local-llm/opencode-review",
     "cluster": "power-local-llm"
   },
@@ -55111,7 +55111,7 @@
     "title": "OpenCodeレビュー：オープンソースのターミナル型コーディングエージェント",
     "excerpt": "無料のオープンソース(MIT)ターミナルAIコーディングエージェント。75以上のプロバイダー、ローカルOllama・LM Studio・llama.cpp、ベータ版デスクトップアプリ、v1とv2の違い。",
     "publishDate": "2026-09-12",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/ja/power-local-llm/opencode-review",
     "cluster": "power-local-llm"
   },
@@ -55120,7 +55120,7 @@
     "title": "OpenCode 评测：开源终端编码代理",
     "excerpt": "免费开源（MIT）的终端 AI 编码代理：75+ 提供方、本地 Ollama、LM Studio 与 llama.cpp、测试版桌面应用，以及 v1 与 v2 安装命令对比。",
     "publishDate": "2026-09-12",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/zh/power-local-llm/opencode-review",
     "cluster": "power-local-llm"
   },
@@ -55129,7 +55129,7 @@
     "title": "OpenCode: el agente de codificación open source para terminal",
     "excerpt": "Agente de programación con IA gratuito y open source (MIT) para terminal: 75+ proveedores, Ollama, LM Studio y llama.cpp en local, app beta, v1 vs v2.",
     "publishDate": "2026-09-12",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/es/power-local-llm/opencode-review",
     "cluster": "power-local-llm"
   },
@@ -55138,7 +55138,7 @@
     "title": "OpenCode: o agente de codificação open source para terminal",
     "excerpt": "Agente de programação com IA gratuito e open source (MIT) para terminal: 75+ provedores, Ollama, LM Studio e llama.cpp locais, app beta, v1 vs v2.",
     "publishDate": "2026-09-12",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/pt/power-local-llm/opencode-review",
     "cluster": "power-local-llm"
   },
@@ -55147,7 +55147,7 @@
     "title": "مراجعة OpenCode: وكيل البرمجة مفتوح المصدر عبر الطرفية",
     "excerpt": "وكيل برمجة بالذكاء الاصطناعي مجاني ومفتوح المصدر (MIT) للطرفية: أكثر من 75 مزوّدًا، وOllama وLM Studio وllama.cpp محليًا، وتطبيق تجريبي، وv1 مقابل v2.",
     "publishDate": "2026-09-12",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/ar/power-local-llm/opencode-review",
     "cluster": "power-local-llm"
   },
@@ -55156,7 +55156,7 @@
     "title": "OpenCode 리뷰: 오픈소스 터미널 코딩 에이전트",
     "excerpt": "무료 오픈소스(MIT) 터미널 AI 코딩 에이전트: 75개 이상 제공업체, 로컬 Ollama·LM Studio·llama.cpp, 베타 데스크톱 앱, v1과 v2 설치 명령 비교.",
     "publishDate": "2026-09-12",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/ko/power-local-llm/opencode-review",
     "cluster": "power-local-llm"
   },
