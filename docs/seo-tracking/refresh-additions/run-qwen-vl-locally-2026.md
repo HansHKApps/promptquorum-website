@@ -17,3 +17,198 @@
 - 有。根据[Qwen4官方仓库](https://github.com/QwenLM/Qwen4)，Qwen于2026年12月4日公开了Qwen4-35B-A3B的开放权重，仓库称llama.cpp支持Qwen4的文本和视觉功能。本页的对比写于该版本发布之前，PromptQuorum未测试Qwen4-35B-A3B。
 - 여기서 비교한 모델보다 더 새로운 비전 모델이 있나요?
 - 네. [Qwen4 공식 저장소](https://github.com/QwenLM/Qwen4)에 따르면 Qwen은 2026년 12월 4일 Qwen4-35B-A3B의 오픈 웨이트를 공개했으며, 저장소는 llama.cpp가 Qwen4의 텍스트와 비전을 지원한다고 밝히고 있습니다. 이 페이지의 비교는 해당 출시 이전에 작성되었으며, PromptQuorum은 Qwen4-35B-A3B를 테스트하지 않았습니다.
+
+## 2026-12-12 (vs origin/main)
+- Running Qwen3-VL with llama.cpp
+- Newer Qwen Models That Also Read Images
+- **Start with Qwen3-VL 8B if your Ollama is 0.12.7 or newer, and with Qwen2.5-VL 7B if it is older.** At release, Qwen presented Qwen3-VL as its strongest vision-language model so far; its Hugging Face card lists OCR for 32 languages, a native 256K context, and both Instruct and Thinking editions.
+- **Context length**: [Ollama](https://docs.ollama.com/context-length) defaults to 4k context below 24 GiB of VRAM, 32k from 24 to 48 GiB and 256k above that. For long or multi-page inputs, raise it in the app settings or with `OLLAMA_CONTEXT_LENGTH`; more context needs more memory.
+- Ollama is a quick way to run Qwen vision models locally. It downloads the model, manages quantization, and exposes an API at localhost:11434. Install it from [ollama.com](https://ollama.com/download) — or, if you are new to it, start with [how to install Ollama](/local-llms/how-to-install-ollama).
+- Send document images at 150 DPI or higher. Image quality strongly affects OCR results — a blurry scan can produce wrong characters with any model.
+- LM Studio\'s catalog lists Qwen3-VL 8B as [qwen/qwen3-vl-8b](https://lmstudio.ai/models/qwen/qwen3-vl-8b) with a minimum system memory of 6 GB (LM Studio\'s figure, not a PromptQuorum measurement). From a terminal, `lms get qwen/qwen3-vl-8b` downloads it.
+- Running Qwen3-VL with llama.cpp
+- **llama.cpp runs Qwen3-VL from two files: the model GGUF and a separate `mmproj` file for the image encoder.** Qwen publishes both in [Qwen3-VL-8B-Instruct-GGUF](https://huggingface.co/Qwen/Qwen3-VL-8B-Instruct-GGUF). Without the `mmproj` file the model cannot read images.
+- Extract every line of text.
+- **Qwen2-VL is the oldest of the three and the only one without an official Ollama library entry; Qwen2.5-VL and Qwen3-VL are the two dedicated VL generations to use.** The table summarizes what can be checked in the Ollama library and on the Hugging Face cards.
+- Newer Qwen Models That Also Read Images
+- **Qwen3.5, Qwen3.6 and Qwen4-35B-A3B also accept image input, so a dedicated VL tag is no longer the only Qwen option.** Their Ollama library pages ([qwen3.5](https://ollama.com/library/qwen3.5), [qwen3.6](https://ollama.com/library/qwen3.6), [qwen4](https://ollama.com/library/qwen4)) list text and 
+- Download sizes from the Ollama library pages; a range means the builds behind that tag differ. The pages for these three families state no minimum Ollama version, so update Ollama before pulling.
+- **`ollama pull qwen2.5-vl:7b` fails with "file does not exist"**: the Ollama library name has no hyphen before VL. Use `qwen2.5vl:7b`; for the newer generation it is `qwen3-vl:8b`, with a hyphen.
+- **"does not support tools" with `qwen2.5vl`**: its Ollama library page lists vision only. The `qwen3-vl` page lists vision, tools and thinking, so use it for tool calling.
+- Qwen3-VL is the newer generation (at release, Qwen presented it as its strongest vision-language model so far), but it needs Ollama 0.12.7 or newer. Qwen2.5-VL runs on Ollama 0.7.0+ and has a 3B to 72B range. Try both on a few of your own documents; accuracy depends on your material.
+- Most often a low-resolution or blurry scan. Re-scan the document at 150–300 DPI and compare. Low-quality input is a common cause of OCR errors with local vision models.
+- Yes. Qwen3.5, Qwen3.6 and Qwen4-35B-A3B also accept images and have Ollama library entries. The official [Qwen4](https://github.com/QwenLM/Qwen4) repository reports open weights for Qwen4-35B-A3B on 4 December 2026 and llama.cpp support for text and vision. PromptQuorum has not tested these newer mo
+- How do I run Qwen3-VL 2B with Ollama?
+- Run `ollama run qwen3-vl:2b` on Ollama 0.12.7 or newer. The default build is a 1.9 GB download; the library also lists a q8_0 build (2.7 GB) and a bf16 build (4.3 GB) under `2b-instruct` tags. Then type your prompt with the image file path in it.
+- Can I run Qwen3-VL 235B locally?
+- Only on very large memory. The `qwen3-vl:235b` tag (235B-A22B) is a 143 GB download before context cache and image encoder, so it does not fit a single consumer GPU. For one machine with a single GPU, start with the 8B tag.
+- Ejecutar Qwen3-VL con llama.cpp
+- Modelos Qwen más nuevos que también leen imágenes
+- **Empieza con Qwen3-VL 8B si tu Ollama es 0.12.7 o posterior, y con Qwen2.5-VL 7B si es anterior.** Qwen describe Qwen3-VL como el modelo de visión-lenguaje más potente de la serie Qwen en el momento de su publicación; su ficha de Hugging Face menciona OCR en 32 idiomas, un contexto nativo de 256K y
+- **Longitud de contexto**: [Ollama](https://docs.ollama.com/context-length) usa por defecto 4k de contexto con menos de 24 GiB de VRAM, 32k de 24 a 48 GiB y 256k por encima. Para entradas largas o de varias páginas, súbela en los ajustes de la app o con `OLLAMA_CONTEXT_LENGTH`; más contexto exige más
+- Ollama es una forma rápida de ejecutar modelos de visión de Qwen en local. Descarga el modelo, gestiona la cuantización y expone una API en localhost:11434. Instálalo desde [ollama.com](https://ollama.com/download) — o, si es la primera vez, empieza por [cómo instalar Ollama](/es/local-llms/how-to-i
+- Envía las imágenes de documentos a 150 DPI o más. La calidad de la imagen influye mucho en los resultados de OCR: un escaneo borroso puede producir caracteres erróneos con cualquier modelo.
+- El catálogo de LM Studio lista Qwen3-VL 8B como [qwen/qwen3-vl-8b](https://lmstudio.ai/models/qwen/qwen3-vl-8b) con 6 GB de memoria de sistema como mínimo (cifra de LM Studio, no una medición de PromptQuorum). Desde la terminal, `lms get qwen/qwen3-vl-8b` lo descarga.
+- Ejecutar Qwen3-VL con llama.cpp
+- **llama.cpp ejecuta Qwen3-VL con dos archivos: el GGUF del modelo y un archivo `mmproj` aparte para el codificador de imágenes.** Qwen publica ambos en [Qwen3-VL-8B-Instruct-GGUF](https://huggingface.co/Qwen/Qwen3-VL-8B-Instruct-GGUF). Sin el archivo `mmproj` el modelo no puede leer imágenes.
+- Extract every line of text.
+- **Qwen2-VL es el más antiguo de los tres y el único sin entrada oficial en la biblioteca de Ollama; Qwen2.5-VL y Qwen3-VL son las dos generaciones VL dedicadas que conviene usar.** La tabla resume lo que se puede comprobar en la biblioteca de Ollama y en las fichas de Hugging Face.
+- Modelos Qwen más nuevos que también leen imágenes
+- **Qwen3.5, Qwen3.6 y Qwen4-35B-A3B también aceptan imágenes, así que un tag VL dedicado ya no es la única opción de Qwen.** Sus páginas en la biblioteca de Ollama ([qwen3.5](https://ollama.com/library/qwen3.5), [qwen3.6](https://ollama.com/library/qwen3.6), [qwen4](https://ollama.com/library/qwen4))
+- Tamaños de descarga según las páginas de la biblioteca de Ollama; un rango indica que las compilaciones de ese tag difieren. Las páginas de estas tres familias no indican una versión mínima de Ollama, así que actualízalo antes de descargar.
+- **`ollama pull qwen2.5-vl:7b` falla con "file does not exist"**: el nombre en la biblioteca de Ollama no lleva guion antes de VL. Usa `qwen2.5vl:7b`; en la generación nueva es `qwen3-vl:8b`, con guion.
+- **"does not support tools" con `qwen2.5vl`**: su página de la biblioteca solo indica visión. La de `qwen3-vl` indica visión, herramientas y razonamiento; úsalo para llamadas a herramientas.
+- Qwen3-VL es la generación más nueva (Qwen lo describe como el modelo de visión-lenguaje más potente de su serie en el momento de su publicación), pero requiere Ollama 0.12.7 o posterior. Qwen2.5-VL funciona con Ollama 0.7.0+ y abarca de 3B a 72B. Prueba ambos con algunos de tus documentos; la precis
+- Casi siempre por un escaneo borroso o de poca resolución. Vuelve a escanear el documento a 150–300 DPI y compara. La entrada de baja calidad es una causa frecuente de errores de OCR con modelos de visión locales.
+- Sí. Qwen3.5, Qwen3.6 y Qwen4-35B-A3B también aceptan imágenes y están en la biblioteca de Ollama. El repositorio oficial de [Qwen4](https://github.com/QwenLM/Qwen4) informa de pesos abiertos para Qwen4-35B-A3B el 4 de diciembre de 2026 y de compatibilidad de llama.cpp con texto y visión. PromptQuoru
+- ¿Cómo ejecuto Qwen3-VL 2B con Ollama?
+- Ejecuta `ollama run qwen3-vl:2b` con Ollama 0.12.7 o posterior. La compilación por defecto se descarga en 1.9 GB; la biblioteca también lista una compilación q8_0 (2.7 GB) y otra bf16 (4.3 GB) bajo los tags `2b-instruct`. Después escribe tu prompt con la ruta de la imagen.
+- ¿Puedo ejecutar Qwen3-VL 235B en local?
+- Solo con muchísima memoria. El tag `qwen3-vl:235b` (235B-A22B) es una descarga de 143 GB, sin contar la caché de contexto ni el codificador de imágenes, así que no cabe en una sola GPU de consumo. En un equipo con una GPU, empieza por el tag 8B.
+- تشغيل Qwen3-VL باستخدام llama.cpp
+- نماذج Qwen أحدث تقرأ الصور أيضًا
+- **ابدأ بـ Qwen3-VL 8B إذا كان إصدار Ollama لديك 0.12.7 أو أحدث، وبـ Qwen2.5-VL 7B إذا كان أقدم.** تصف Qwen نموذج Qwen3-VL بأنه أقوى نموذج رؤية ولغة في سلسلة Qwen وقت إصداره؛ وتذكر بطاقته على Hugging Face دعم OCR لـ 32 لغة وسياقًا أصليًا بحجم 256K ونسختي Instruct وThinking.
+- **طول السياق**: يستخدم [Ollama](https://docs.ollama.com/context-length) افتراضيًا سياقًا بحجم 4k عند أقل من 24 GiB من VRAM، و32k من 24 إلى 48 GiB، و256k فوق ذلك. للمدخلات الطويلة أو متعددة الصفحات ارفعه من إعدادات التطبيق أو عبر `OLLAMA_CONTEXT_LENGTH`؛ فالسياق الأكبر يحتاج ذاكرة أكثر.
+- Ollama طريقة سريعة لتشغيل نماذج الرؤية من Qwen محليًا. ينزّل النموذج ويدير التكميم ويعرض API على localhost:11434. ثبّته من [ollama.com](https://ollama.com/download) — أو ابدأ بـ [كيفية تثبيت Ollama](/ar/local-llms/how-to-install-ollama) إذا كنت جديدًا عليه.
+- أرسل صور المستندات بدقة 150 DPI أو أعلى. جودة الصورة تؤثر كثيرًا في نتائج OCR — فالمسح الضوئي الضبابي قد ينتج أحرفًا خاطئة مع أي نموذج.
+- يدرج كتالوج LM Studio نموذج Qwen3-VL 8B باسم [qwen/qwen3-vl-8b](https://lmstudio.ai/models/qwen/qwen3-vl-8b) مع حد أدنى لذاكرة النظام 6 GB (رقم من LM Studio وليس قياسًا من PromptQuorum). ومن الطرفية ينزّله الأمر `lms get qwen/qwen3-vl-8b`.
+- تشغيل Qwen3-VL باستخدام llama.cpp
+- **يحتاج llama.cpp لتشغيل Qwen3-VL إلى ملفين: ملف GGUF للنموذج وملف `mmproj` منفصل لمرمّز الصور.** تنشر Qwen الملفين في [Qwen3-VL-8B-Instruct-GGUF](https://huggingface.co/Qwen/Qwen3-VL-8B-Instruct-GGUF). من دون ملف `mmproj` لا يستطيع النموذج قراءة الصور.
+- Extract every line of text.
+- **Qwen2-VL هو الأقدم بين الثلاثة والوحيد الذي ليس له مدخل رسمي في مكتبة Ollama؛ أما Qwen2.5-VL وQwen3-VL فهما جيلا VL المخصصان اللذان يُنصح باستخدامهما.** يلخص الجدول ما يمكن التحقق منه في مكتبة Ollama وبطاقات Hugging Face.
+- نماذج Qwen أحدث تقرأ الصور أيضًا
+- **تقبل Qwen3.5 وQwen3.6 وQwen4-35B-A3B إدخال الصور أيضًا، فلم يعد وسم VL المخصص هو خيار Qwen الوحيد.** تذكر صفحاتها في مكتبة Ollama ([qwen3.5](https://ollama.com/library/qwen3.5), [qwen3.6](https://ollama.com/library/qwen3.6), [qwen4](https://ollama.com/library/qwen4)) إدخال النص والصورة، وتذكر بطاق
+- أحجام التنزيل من صفحات مكتبة Ollama؛ ويعني النطاق أن الإصدارات تحت الوسم نفسه تختلف. لا تذكر صفحات هذه العائلات الثلاث حدًا أدنى لإصدار Ollama، لذا حدّثه قبل التنزيل.
+- **يفشل `ollama pull qwen2.5-vl:7b` بالرسالة "file does not exist"**: الاسم في مكتبة Ollama بلا شرطة قبل VL. استخدم `qwen2.5vl:7b`؛ أما الجيل الأحدث فهو `qwen3-vl:8b` بشرطة.
+- **رسالة "does not support tools" مع `qwen2.5vl`**: صفحته في المكتبة تذكر الرؤية فقط. صفحة `qwen3-vl` تذكر الرؤية والأدوات والتفكير، فاستخدمه لاستدعاء الأدوات.
+- Qwen3-VL هو الجيل الأحدث (تصفه Qwen بأنه أقوى نموذج رؤية ولغة في سلسلتها وقت إصداره) لكنه يتطلب Ollama 0.12.7 أو أحدث. ويعمل Qwen2.5-VL على Ollama 0.7.0+ ويمتد من 3B إلى 72B. جرّب الاثنين على بعض مستنداتك؛ فالدقة تعتمد على مادتك.
+- غالبًا بسبب مسح ضوئي ضبابي أو منخفض الدقة. أعد مسح المستند بدقة 150–300 DPI وقارن. المدخلات منخفضة الجودة سبب شائع لأخطاء OCR مع نماذج الرؤية المحلية.
+- نعم. تقبل Qwen3.5 وQwen3.6 وQwen4-35B-A3B الصور أيضًا ولها مداخل في مكتبة Ollama. ويفيد مستودع [Qwen4](https://github.com/QwenLM/Qwen4) الرسمي بإصدار الأوزان المفتوحة لنموذج Qwen4-35B-A3B في 4 ديسمبر 2026 وبدعم llama.cpp للنص والرؤية. لم تختبر PromptQuorum هذه النماذج الأحدث.
+- كيف أشغّل Qwen3-VL 2B باستخدام Ollama؟
+- نفّذ `ollama run qwen3-vl:2b` على Ollama 0.12.7 أو أحدث. حجم تنزيل الإصدار الافتراضي 1.9 GB، وتدرج المكتبة تحت وسوم `2b-instruct` أيضًا إصدار q8_0 (2.7 GB) وإصدار bf16 (4.3 GB). ثم اكتب طلبك متضمنًا مسار ملف الصورة.
+- هل يمكنني تشغيل Qwen3-VL 235B محليًا؟
+- فقط مع ذاكرة كبيرة جدًا. الوسم `qwen3-vl:235b` (235B-A22B) تنزيله 143 GB قبل احتساب ذاكرة السياق ومرمّز الصور، فلا تتسع له بطاقة رسومية استهلاكية واحدة. على جهاز ببطاقة واحدة ابدأ بوسم 8B.
+- Executar o Qwen3-VL com llama.cpp
+- Modelos Qwen mais novos que também leem imagens
+- **Comece com o Qwen3-VL 8B se o seu Ollama for 0.12.7 ou mais recente, e com o Qwen2.5-VL 7B se for mais antigo.** A Qwen descreve o Qwen3-VL como o modelo de visão e linguagem mais poderoso da série Qwen na época do lançamento; a ficha dele no Hugging Face menciona OCR em 32 idiomas, contexto nativ
+- **Tamanho de contexto**: o [Ollama](https://docs.ollama.com/context-length) usa por padrão 4k de contexto abaixo de 24 GiB de VRAM, 32k de 24 a 48 GiB e 256k acima disso. Para entradas longas ou de várias páginas, aumente nas configurações do app ou com `OLLAMA_CONTEXT_LENGTH`; mais contexto exige m
+- O Ollama é uma forma rápida de executar os modelos de visão do Qwen localmente. Ele baixa o modelo, gerencia a quantização e expõe uma API em localhost:11434. Instale-o em [ollama.com](https://ollama.com/download) — ou, se for novo no assunto, comece por [como instalar o Ollama](/pt/local-llms/how-t
+- Envie as imagens de documentos com 150 DPI ou mais. A qualidade da imagem influencia muito os resultados de OCR — uma digitalização borrada pode gerar caracteres errados com qualquer modelo.
+- O catálogo do LM Studio lista o Qwen3-VL 8B como [qwen/qwen3-vl-8b](https://lmstudio.ai/models/qwen/qwen3-vl-8b) com no mínimo 6 GB de memória do sistema (número do LM Studio, não uma medição da PromptQuorum). No terminal, `lms get qwen/qwen3-vl-8b` faz o download.
+- Executar o Qwen3-VL com llama.cpp
+- **O llama.cpp executa o Qwen3-VL com dois arquivos: o GGUF do modelo e um arquivo `mmproj` separado para o codificador de imagens.** A Qwen publica ambos em [Qwen3-VL-8B-Instruct-GGUF](https://huggingface.co/Qwen/Qwen3-VL-8B-Instruct-GGUF). Sem o arquivo `mmproj`, o modelo não lê imagens.
+- Extract every line of text.
+- **O Qwen2-VL é o mais antigo dos três e o único sem entrada oficial na biblioteca do Ollama; o Qwen2.5-VL e o Qwen3-VL são as duas gerações VL dedicadas para usar.** A tabela resume o que dá para conferir na biblioteca do Ollama e nas fichas do Hugging Face.
+- Modelos Qwen mais novos que também leem imagens
+- **Qwen3.5, Qwen3.6 e Qwen4-35B-A3B também aceitam imagens, então uma tag VL dedicada deixou de ser a única opção Qwen.** As páginas deles na biblioteca do Ollama ([qwen3.5](https://ollama.com/library/qwen3.5), [qwen3.6](https://ollama.com/library/qwen3.6), [qwen4](https://ollama.com/library/qwen4)) 
+- Tamanhos de download conforme as páginas da biblioteca do Ollama; um intervalo indica que as compilações da tag diferem. As páginas dessas três famílias não informam versão mínima do Ollama, então atualize-o antes de baixar.
+- **`ollama pull qwen2.5-vl:7b` falha com "file does not exist"**: o nome na biblioteca do Ollama não tem hífen antes de VL. Use `qwen2.5vl:7b`; na geração nova é `qwen3-vl:8b`, com hífen.
+- **"does not support tools" com `qwen2.5vl`**: a página dele na biblioteca indica apenas visão. A do `qwen3-vl` indica visão, ferramentas e raciocínio; use-o para chamada de ferramentas.
+- O Qwen3-VL é a geração mais nova (a Qwen o descreve como o modelo de visão e linguagem mais poderoso da série na época do lançamento), mas exige Ollama 0.12.7 ou mais recente. O Qwen2.5-VL roda no Ollama 0.7.0+ e vai de 3B a 72B. Teste os dois em alguns dos seus documentos; a precisão depende do seu
+- Quase sempre por causa de uma digitalização borrada ou de baixa resolução. Digitalize o documento de novo a 150–300 DPI e compare. Entrada de baixa qualidade é uma causa comum de erros de OCR em modelos de visão locais.
+- Sim. Qwen3.5, Qwen3.6 e Qwen4-35B-A3B também aceitam imagens e estão na biblioteca do Ollama. O repositório oficial do [Qwen4](https://github.com/QwenLM/Qwen4) informa pesos abertos do Qwen4-35B-A3B em 4 de dezembro de 2026 e suporte do llama.cpp a texto e visão. A PromptQuorum não testou esses mode
+- Como executo o Qwen3-VL 2B com o Ollama?
+- Execute `ollama run qwen3-vl:2b` com Ollama 0.12.7 ou mais recente. A compilação padrão tem 1.9 GB de download; a biblioteca também lista uma compilação q8_0 (2.7 GB) e uma bf16 (4.3 GB) nas tags `2b-instruct`. Depois digite seu prompt com o caminho da imagem.
+- Posso executar o Qwen3-VL 235B localmente?
+- Só com muita memória. A tag `qwen3-vl:235b` (235B-A22B) é um download de 143 GB, sem contar o cache de contexto e o codificador de imagens, portanto não cabe em uma única GPU de consumo. Em uma máquina com uma GPU, comece pela tag 8B.
+- Qwen3-VL mit llama.cpp betreiben
+- Neuere Qwen-Modelle, die auch Bilder lesen
+- **Beginnen Sie mit Qwen3-VL 8B, wenn Ihr Ollama 0.12.7 oder neuer ist, und mit Qwen2.5-VL 7B, wenn es älter ist.** Qwen beschreibt Qwen3-VL als das bei Erscheinen leistungsstärkste Vision-Language-Modell der Qwen-Reihe; die Hugging-Face-Karte nennt OCR für 32 Sprachen, einen nativen 256K-Kontext sow
+- **Kontextlänge**: [Ollama](https://docs.ollama.com/context-length) setzt standardmäßig 4k Kontext unter 24 GiB VRAM, 32k von 24 bis 48 GiB und 256k darüber. Für lange oder mehrseitige Eingaben erhöhen Sie den Wert in den App-Einstellungen oder über `OLLAMA_CONTEXT_LENGTH`; mehr Kontext braucht mehr 
+- Ollama ist ein schneller Weg, Qwen-Vision-Modelle lokal zu betreiben. Es lädt das Modell herunter, verwaltet die Quantisierung und stellt eine API unter localhost:11434 bereit. Installieren Sie es von [ollama.com](https://ollama.com/download) – oder beginnen Sie als Neuling mit [Ollama installieren]
+- Senden Sie Dokumentbilder mit mindestens 150 DPI. Die Bildqualität beeinflusst OCR-Ergebnisse stark – ein unscharfer Scan kann bei jedem Modell zu falschen Zeichen führen.
+- Der Katalog von LM Studio führt Qwen3-VL 8B als [qwen/qwen3-vl-8b](https://lmstudio.ai/models/qwen/qwen3-vl-8b) mit mindestens 6 GB Systemspeicher (Angabe von LM Studio, keine Messung von PromptQuorum). Im Terminal lädt `lms get qwen/qwen3-vl-8b` das Modell.
+- Qwen3-VL mit llama.cpp betreiben
+- **llama.cpp benötigt für Qwen3-VL zwei Dateien: die GGUF-Datei des Modells und eine separate `mmproj`-Datei für den Bild-Encoder.** Qwen stellt beide unter [Qwen3-VL-8B-Instruct-GGUF](https://huggingface.co/Qwen/Qwen3-VL-8B-Instruct-GGUF) bereit. Ohne die `mmproj`-Datei kann das Modell keine Bilder 
+- Extract every line of text.
+- **Qwen2-VL ist das älteste der drei Modelle und das einzige ohne offiziellen Eintrag in der Ollama-Bibliothek; Qwen2.5-VL und Qwen3-VL sind die beiden eigenständigen VL-Generationen, die Sie nutzen sollten.** Die Tabelle fasst zusammen, was sich in der Ollama-Bibliothek und auf den Hugging-Face-Kart
+- Neuere Qwen-Modelle, die auch Bilder lesen
+- **Auch Qwen3.5, Qwen3.6 und Qwen4-35B-A3B nehmen Bilder als Eingabe an; ein eigener VL-Tag ist damit nicht mehr der einzige Qwen-Weg.** Die Seiten der Ollama-Bibliothek ([qwen3.5](https://ollama.com/library/qwen3.5), [qwen3.6](https://ollama.com/library/qwen3.6), [qwen4](https://ollama.com/library/q
+- Download-Größen laut den Seiten der Ollama-Bibliothek; eine Spanne bedeutet, dass sich die Builds hinter dem Tag unterscheiden. Für diese drei Familien nennen die Seiten keine Mindestversion von Ollama – aktualisieren Sie Ollama vor dem Laden.
+- **`ollama pull qwen2.5-vl:7b` scheitert mit „file does not exist“**: Der Name in der Ollama-Bibliothek hat keinen Bindestrich vor VL. Verwenden Sie `qwen2.5vl:7b`; bei der neueren Generation heißt es `qwen3-vl:8b`, mit Bindestrich.
+- **„does not support tools“ bei `qwen2.5vl`**: Die Bibliotheksseite nennt nur Vision. Die Seite zu `qwen3-vl` nennt Vision, Tools und Thinking – nutzen Sie diesen Tag für Tool-Aufrufe.
+- Qwen3-VL ist die neuere Generation (Qwen nannte es bei Erscheinen das leistungsstärkste Vision-Language-Modell seiner Reihe), erfordert aber Ollama 0.12.7 oder neuer. Qwen2.5-VL läuft ab Ollama 0.7.0 und reicht von 3B bis 72B. Probieren Sie beide an einigen Ihrer Dokumente aus; die Genauigkeit hängt
+- Meist liegt es an einem unscharfen oder niedrig aufgelösten Scan. Scannen Sie das Dokument erneut mit 150–300 DPI und vergleichen Sie. Schlechte Eingabequalität ist bei lokalen Vision-Modellen eine häufige Ursache für OCR-Fehler.
+- Ja. Auch Qwen3.5, Qwen3.6 und Qwen4-35B-A3B nehmen Bilder an und haben Einträge in der Ollama-Bibliothek. Laut dem offiziellen [Qwen4](https://github.com/QwenLM/Qwen4)-Repository gibt es seit dem 4. Dezember 2026 offene Gewichte für Qwen4-35B-A3B und llama.cpp-Unterstützung für Text und Vision. Prom
+- Wie führe ich Qwen3-VL 2B mit Ollama aus?
+- Führen Sie `ollama run qwen3-vl:2b` mit Ollama 0.12.7 oder neuer aus. Der Standard-Build ist ein Download von 1,9 GB; die Bibliothek listet unter den `2b-instruct`-Tags auch einen q8_0-Build (2,7 GB) und einen bf16-Build (4,3 GB). Geben Sie dann Ihren Prompt mit dem Pfad der Bilddatei ein.
+- Kann ich Qwen3-VL 235B lokal betreiben?
+- Nur mit sehr viel Speicher. Der Tag `qwen3-vl:235b` (235B-A22B) ist ein Download von 143 GB, noch ohne Kontext-Cache und Bild-Encoder, und passt damit nicht auf eine einzelne Consumer-GPU. Auf einem Rechner mit einer GPU beginnen Sie mit dem 8B-Tag.
+- Exécuter Qwen3-VL avec llama.cpp
+- Modèles Qwen plus récents qui lisent aussi les images
+- **Commencez par Qwen3-VL 8B si votre Ollama est en 0.12.7 ou plus récent, et par Qwen2.5-VL 7B s\'il est plus ancien.** Qwen décrit Qwen3-VL comme le modèle vision-langage le plus puissant de la série Qwen au moment de sa sortie ; sa fiche Hugging Face mentionne l\'OCR pour 32 langues, un contexte n
+- **Longueur de contexte** : [Ollama](https://docs.ollama.com/context-length) utilise par défaut 4k de contexte sous 24 Gio de VRAM, 32k de 24 à 48 Gio et 256k au-delà. Pour des entrées longues ou de plusieurs pages, augmentez-la dans les réglages de l\'application ou avec `OLLAMA_CONTEXT_LENGTH` ; pl
+- Ollama est un moyen rapide d\'exécuter les modèles de vision Qwen en local. Il télécharge le modèle, gère la quantification et expose une API sur localhost:11434. Installez-le depuis [ollama.com](https://ollama.com/download) — ou, si vous débutez, commencez par [comment installer Ollama](/fr/local-l
+- Envoyez les images de documents à 150 DPI ou plus. La qualité de l\'image influence fortement l\'OCR : un scan flou peut produire des caractères erronés quel que soit le modèle.
+- Le catalogue de LM Studio liste Qwen3-VL 8B sous [qwen/qwen3-vl-8b](https://lmstudio.ai/models/qwen/qwen3-vl-8b) avec 6 Go de mémoire système au minimum (chiffre de LM Studio, et non une mesure de PromptQuorum). En terminal, `lms get qwen/qwen3-vl-8b` le télécharge.
+- Exécuter Qwen3-VL avec llama.cpp
+- **llama.cpp exécute Qwen3-VL avec deux fichiers : le GGUF du modèle et un fichier `mmproj` séparé pour l\'encodeur d\'images.** Qwen publie les deux dans [Qwen3-VL-8B-Instruct-GGUF](https://huggingface.co/Qwen/Qwen3-VL-8B-Instruct-GGUF). Sans le fichier `mmproj`, le modèle ne peut pas lire d\'images
+- Extract every line of text.
+- **Qwen2-VL est le plus ancien des trois et le seul sans entrée officielle dans la bibliothèque Ollama ; Qwen2.5-VL et Qwen3-VL sont les deux générations VL dédiées à utiliser.** Le tableau résume ce qui peut être vérifié dans la bibliothèque Ollama et sur les fiches Hugging Face.
+- Modèles Qwen plus récents qui lisent aussi les images
+- **Qwen3.5, Qwen3.6 et Qwen4-35B-A3B acceptent aussi les images : un tag VL dédié n\'est plus la seule option Qwen.** Leurs pages de la bibliothèque Ollama ([qwen3.5](https://ollama.com/library/qwen3.5), [qwen3.6](https://ollama.com/library/qwen3.6), [qwen4](https://ollama.com/library/qwen4)) indique
+- Tailles de téléchargement d\'après les pages de la bibliothèque Ollama ; une fourchette signifie que les builds d\'un même tag diffèrent. Les pages de ces trois familles n\'indiquent pas de version minimale d\'Ollama : mettez-le à jour avant le téléchargement.
+- **`ollama pull qwen2.5-vl:7b` échoue avec « file does not exist »** : le nom dans la bibliothèque Ollama n\'a pas de trait d\'union avant VL. Utilisez `qwen2.5vl:7b` ; pour la nouvelle génération, c\'est `qwen3-vl:8b`, avec trait d\'union.
+- **« does not support tools » avec `qwen2.5vl`** : sa page de la bibliothèque n\'indique que la vision. Celle de `qwen3-vl` indique vision, outils et raisonnement ; utilisez-le pour l\'appel d\'outils.
+- Qwen3-VL est la génération la plus récente (Qwen le décrit comme le modèle vision-langage le plus puissant de sa série au moment de sa sortie), mais il nécessite Ollama 0.12.7 ou plus récent. Qwen2.5-VL fonctionne avec Ollama 0.7.0+ et va de 3B à 72B. Essayez les deux sur quelques-uns de vos documen
+- Le plus souvent à cause d\'un scan flou ou de faible résolution. Numérisez à nouveau le document en 150–300 DPI et comparez. Une entrée de mauvaise qualité est une cause fréquente d\'erreurs d\'OCR avec les modèles de vision locaux.
+- Oui. Qwen3.5, Qwen3.6 et Qwen4-35B-A3B acceptent aussi les images et figurent dans la bibliothèque Ollama. Le dépôt officiel de [Qwen4](https://github.com/QwenLM/Qwen4) annonce les poids ouverts de Qwen4-35B-A3B le 4 décembre 2026 et la prise en charge du texte et de la vision par llama.cpp. PromptQ
+- Comment exécuter Qwen3-VL 2B avec Ollama ?
+- Lancez `ollama run qwen3-vl:2b` avec Ollama 0.12.7 ou plus récent. Le build par défaut pèse 1.9 Go ; la bibliothèque liste aussi un build q8_0 (2.7 Go) et un build bf16 (4.3 Go) sous les tags `2b-instruct`. Saisissez ensuite votre prompt avec le chemin de l\'image.
+- Puis-je exécuter Qwen3-VL 235B en local ?
+- Uniquement avec énormément de mémoire. Le tag `qwen3-vl:235b` (235B-A22B) représente 143 Go à télécharger, sans compter le cache de contexte ni l\'encodeur d\'images : il ne tient pas sur un seul GPU grand public. Sur une machine à un GPU, commencez par le tag 8B.
+- **Ollamaが0.12.7以降ならQwen3-VL 8B、それより古ければQwen2.5-VL 7Bから始めてください。** Qwenは公開時点でQwen3-VLを「Qwenシリーズでこれまでで最も強力なビジョン言語モデル」と説明しており、Hugging FaceのカードにはOCRの32言語対応、ネイティブ256Kコンテキスト、InstructとThinkingの両エディションが記載されています。
+- **コンテキスト長**: [Ollama](https://docs.ollama.com/context-length)の既定値は、VRAM 24 GiB未満で4k、24〜48 GiBで32k、それ以上で256kです。長い入力や複数ページを扱う場合は、アプリの設定か `OLLAMA_CONTEXT_LENGTH` で引き上げてください。コンテキストを増やすほどメモリが必要です。
+- OllamaはQwenのビジョンモデルをローカルで動かす手早い方法です。モデルのダウンロードと量子化を管理し、localhost:11434でAPIを公開します。[ollama.com](https://ollama.com/download)からインストールしてください。初めての場合は[Ollamaのインストール方法](/ja/local-llms/how-to-install-ollama)から始めましょう。
+- ドキュメント画像は150DPI以上で送信してください。画像の品質はOCRの結果を大きく左右し、ぼやけたスキャンではどのモデルでも誤った文字が出ることがあります。
+- LM Studioのカタログでは、Qwen3-VL 8Bは[qwen/qwen3-vl-8b](https://lmstudio.ai/models/qwen/qwen3-vl-8b)として掲載され、必要なシステムメモリは最低6 GBとされています（LM Studioの値で、PromptQuorumの測定値ではありません）。ターミナルでは `lms get qwen/qwen3-vl-8b` でダウンロードできます。
+- **llama.cppでQwen3-VLを動かすには、モデルのGGUFと、画像エンコーダー用の別ファイル `mmproj` の2つが必要です。** Qwenは両方を[Qwen3-VL-8B-Instruct-GGUF](https://huggingface.co/Qwen/Qwen3-VL-8B-Instruct-GGUF)で公開しています。`mmproj` ファイルがないと画像を読めません。
+- Extract every line of text.
+- **Qwen2-VLは3つの中で最も古く、Ollama公式ライブラリにエントリがない唯一のモデルです。専用のVL世代として使うべきなのはQwen2.5-VLとQwen3-VLです。** 表はOllamaライブラリとHugging Faceカードで確認できる内容をまとめたものです。
+- **Qwen3.5、Qwen3.6、Qwen4-35B-A3Bも画像入力に対応しているため、専用のVLタグだけがQwenの選択肢ではなくなりました。** Ollamaライブラリの各ページ（[qwen3.5](https://ollama.com/library/qwen3.5), [qwen3.6](https://ollama.com/library/qwen3.6), [qwen4](https://ollama.com/library/qwen4)）にはテキストと画像の入力が記載され、確認したHugging Faceカードのライセンスは Apache 2.0 です。PromptQuoru
+- ダウンロードサイズはOllamaライブラリのページの表示です。幅がある場合は、同じタグ内のビルドでサイズが異なります。この3ファミリーのページにはOllamaの最低バージョンが記載されていないため、取得前にOllamaを更新してください。
+- **`ollama pull qwen2.5-vl:7b` が「file does not exist」で失敗する**: Ollamaライブラリ上の名前はVLの前にハイフンがありません。`qwen2.5vl:7b` を使ってください。新しい世代はハイフンありの `qwen3-vl:8b` です。
+- **`qwen2.5vl` で「does not support tools」と表示される**: ライブラリページの対応機能はビジョンのみです。`qwen3-vl` のページにはビジョン・ツール・思考が記載されているため、ツール呼び出しにはこちらを使ってください。
+- Qwen3-VLのほうが新しい世代で（Qwenは公開時点でシリーズで最も強力なビジョン言語モデルと説明しています）、Ollama 0.12.7以降が必要です。Qwen2.5-VLはOllama 0.7.0以降で動作し、3Bから72Bまであります。ご自身のドキュメントを数枚使って両方を試してください。精度は素材によって異なります。
+- ほとんどの場合、スキャンがぼやけているか解像度が低いことが原因です。文書を150〜300DPIで再スキャンして比較してください。入力品質の低さは、ローカルビジョンモデルでOCRエラーが起きるよくある原因です。
+- はい。Qwen3.5、Qwen3.6、Qwen4-35B-A3Bも画像を受け付け、Ollamaライブラリに掲載されています。[Qwen4](https://github.com/QwenLM/Qwen4)公式リポジトリによると、Qwen4-35B-A3Bのオープンウェイトは2026年12月4日に公開され、llama.cppはテキストとビジョンに対応しています。PromptQuorumはこれらの新しいモデルをテストしていません。
+- Qwen3-VL 2BをOllamaで実行するには？
+- Ollama 0.12.7以降で `ollama run qwen3-vl:2b` を実行します。既定のビルドは1.9 GBのダウンロードで、ライブラリの `2b-instruct` タグにはq8_0版（2.7 GB）とbf16版（4.3 GB）もあります。起動後、画像ファイルのパスを含めてプロンプトを入力してください。
+- Qwen3-VL 235Bはローカルで動かせますか？
+- 非常に大きなメモリがある場合に限られます。`qwen3-vl:235b`（235B-A22B）はコンテキストキャッシュと画像エンコーダーを除いてもダウンロードが143 GBあり、一般向けGPU 1枚には載りません。GPU 1枚の環境では8Bタグから始めてください。
+- **如果你的Ollama是0.12.7或更高版本，从Qwen3-VL 8B开始；版本较旧则从Qwen2.5-VL 7B开始。** Qwen在发布时称Qwen3-VL是Qwen系列中最强大的视觉语言模型；其Hugging Face模型卡列出了32种语言的OCR、原生256K上下文，以及Instruct和Thinking两种版本。
+- **上下文长度**：[Ollama](https://docs.ollama.com/context-length)在显存低于24 GiB时默认4k，24至48 GiB为32k，更高则为256k。处理长内容或多页输入时，请在应用设置中或用`OLLAMA_CONTEXT_LENGTH`调高；上下文越大，占用内存越多。
+- Ollama是在本地运行Qwen视觉模型的一种快捷方式。它负责下载模型、管理量化，并在localhost:11434提供API。请从[ollama.com](https://ollama.com/download)安装；如果你是新手，可先阅读[如何安装Ollama](/zh/local-llms/how-to-install-ollama)。
+- 发送文档图像时请使用150 DPI或更高分辨率。图像质量对OCR结果影响很大——无论使用哪个模型，模糊的扫描件都可能产生错误的字符。
+- LM Studio目录将Qwen3-VL 8B列为[qwen/qwen3-vl-8b](https://lmstudio.ai/models/qwen/qwen3-vl-8b)，标注最低系统内存6 GB（这是LM Studio的数字，并非PromptQuorum测量值）。在终端中可用`lms get qwen/qwen3-vl-8b`下载。
+- **用llama.cpp运行Qwen3-VL需要两个文件：模型的GGUF，以及图像编码器单独的`mmproj`文件。** Qwen在[Qwen3-VL-8B-Instruct-GGUF](https://huggingface.co/Qwen/Qwen3-VL-8B-Instruct-GGUF)中同时提供两者。没有`mmproj`文件，模型无法读图。
+- Extract every line of text.
+- **Qwen2-VL是三者中最早的，也是唯一没有Ollama官方库条目的；值得使用的两代专用VL模型是Qwen2.5-VL和Qwen3-VL。** 下表汇总了可在Ollama库和Hugging Face模型卡上核实的信息。
+- **Qwen3.5、Qwen3.6和Qwen4-35B-A3B也支持图像输入，因此专用VL标签不再是唯一的Qwen选择。** 它们的Ollama库页面（[qwen3.5](https://ollama.com/library/qwen3.5), [qwen3.6](https://ollama.com/library/qwen3.6), [qwen4](https://ollama.com/library/qwen4)）标明支持文本和图像输入，所查的Hugging Face模型卡为Apache 2.0许可。PromptQuorum未用文档测试过这些模型，请用你自己的页面与Qwen3-VL对比。
+- 下载大小取自Ollama库页面；给出范围表示同一标签下的不同构建大小不一。这三个系列的页面未标明最低Ollama版本，拉取前请先更新Ollama。
+- **`ollama pull qwen2.5-vl:7b`报"file does not exist"**：Ollama库中的名称在VL前没有连字符。请用`qwen2.5vl:7b`；新一代则是带连字符的`qwen3-vl:8b`。
+- **使用`qwen2.5vl`时提示"does not support tools"**：其库页面只标注视觉能力。`qwen3-vl`页面标注视觉、工具和思考，需要工具调用时请用它。
+- Qwen3-VL是更新的一代（Qwen在发布时称其为该系列最强大的视觉语言模型），但需要Ollama 0.12.7或更高版本。Qwen2.5-VL可在Ollama 0.7.0+上运行，涵盖3B到72B。请用你自己的几份文档测试两者；准确率取决于你的材料。
+- 多数情况下是扫描件模糊或分辨率过低。请以150–300 DPI重新扫描文档并对比。对本地视觉模型而言，低质量输入是OCR错误的常见来源。
+- 有。Qwen3.5、Qwen3.6和Qwen4-35B-A3B也支持图像，并已进入Ollama库。[Qwen4](https://github.com/QwenLM/Qwen4)官方仓库称Qwen4-35B-A3B的开放权重于2026年12月4日发布，llama.cpp支持其文本和视觉功能。PromptQuorum未测试过这些新模型。
+- 在Ollama 0.12.7或更高版本上执行`ollama run qwen3-vl:2b`。默认构建下载大小为1.9 GB；库中`2b-instruct`标签下还有q8_0版（2.7 GB）和bf16版（4.3 GB）。启动后在提示词中写入图片文件路径即可。
+- 只有内存极大时才行。`qwen3-vl:235b`（235B-A22B）仅下载就有143 GB，还不含上下文缓存和图像编码器，单张消费级显卡装不下。单显卡电脑请从8B标签开始。
+- **Ollama가 0.12.7 이상이면 Qwen3-VL 8B로, 더 오래된 버전이면 Qwen2.5-VL 7B로 시작하십시오.** Qwen은 출시 당시 Qwen3-VL을 Qwen 시리즈에서 가장 강력한 비전-언어 모델이라고 설명하며, Hugging Face 카드에는 32개 언어 OCR, 네이티브 256K 컨텍스트, Instruct 및 Thinking 에디션이 명시되어 있습니다.
+- **컨텍스트 길이**: [Ollama](https://docs.ollama.com/context-length)의 기본값은 VRAM 24 GiB 미만에서 4k, 24~48 GiB에서 32k, 그 이상에서 256k입니다. 긴 입력이나 여러 페이지를 다룰 때는 앱 설정이나 `OLLAMA_CONTEXT_LENGTH`로 늘리십시오. 컨텍스트가 커질수록 메모리가 더 필요합니다.
+- Ollama는 Qwen 비전 모델을 로컬에서 실행하는 빠른 방법입니다. 모델 다운로드와 양자화를 관리하고 localhost:11434에서 API를 제공합니다. [ollama.com](https://ollama.com/download)에서 설치하십시오. 처음이라면 [Ollama 설치 방법](/ko/local-llms/how-to-install-ollama)부터 시작하십시오.
+- 문서 이미지는 150 DPI 이상으로 전송하십시오. 이미지 품질은 OCR 결과에 큰 영향을 주며, 흐릿한 스캔은 어떤 모델로 읽어도 잘못된 문자를 만들 수 있습니다.
+- LM Studio 카탈로그는 Qwen3-VL 8B를 [qwen/qwen3-vl-8b](https://lmstudio.ai/models/qwen/qwen3-vl-8b)로 올리고 최소 시스템 메모리를 6 GB로 표시합니다(LM Studio의 수치이며 PromptQuorum의 측정값이 아닙니다). 터미널에서는 `lms get qwen/qwen3-vl-8b`로 내려받습니다.
+- **llama.cpp로 Qwen3-VL을 실행하려면 모델 GGUF와 이미지 인코더용 별도 `mmproj` 파일 두 개가 필요합니다.** Qwen은 둘 다 [Qwen3-VL-8B-Instruct-GGUF](https://huggingface.co/Qwen/Qwen3-VL-8B-Instruct-GGUF)에 게시합니다. `mmproj` 파일이 없으면 모델이 이미지를 읽지 못합니다.
+- Extract every line of text.
+- **Qwen2-VL은 셋 중 가장 오래되었고 Ollama 공식 라이브러리에 항목이 없는 유일한 모델입니다. 전용 VL 세대로 사용할 만한 것은 Qwen2.5-VL과 Qwen3-VL입니다.** 표는 Ollama 라이브러리와 Hugging Face 카드에서 확인할 수 있는 내용을 정리한 것입니다.
+- **Qwen3.5, Qwen3.6, Qwen4-35B-A3B도 이미지 입력을 받으므로 전용 VL 태그만이 Qwen의 선택지는 아닙니다.** 각 Ollama 라이브러리 페이지([qwen3.5](https://ollama.com/library/qwen3.5), [qwen3.6](https://ollama.com/library/qwen3.6), [qwen4](https://ollama.com/library/qwen4))에는 텍스트와 이미지 입력이 표시되어 있고, 확인한 Hugging Face 카드의 라이선스는 Apache 2.0입니다. 
+- 다운로드 크기는 Ollama 라이브러리 페이지 기준이며, 범위는 같은 태그의 빌드마다 크기가 다름을 뜻합니다. 이 세 계열의 페이지에는 최소 Ollama 버전이 표시되어 있지 않으므로 받기 전에 Ollama를 업데이트하십시오.
+- **`ollama pull qwen2.5-vl:7b`가 "file does not exist"로 실패함**: Ollama 라이브러리 이름에는 VL 앞에 하이픈이 없습니다. `qwen2.5vl:7b`를 사용하십시오. 새 세대는 하이픈이 있는 `qwen3-vl:8b`입니다.
+- **`qwen2.5vl`에서 "does not support tools"가 표시됨**: 라이브러리 페이지에는 비전만 표시되어 있습니다. `qwen3-vl` 페이지에는 비전, 도구, 사고 기능이 표시되어 있으므로 도구 호출에는 이 태그를 사용하십시오.
+- Qwen3-VL이 더 새로운 세대이며(Qwen은 출시 당시 시리즈에서 가장 강력한 비전-언어 모델이라고 설명합니다) Ollama 0.12.7 이상이 필요합니다. Qwen2.5-VL은 Ollama 0.7.0 이상에서 동작하며 3B에서 72B까지 있습니다. 보유한 문서 몇 건으로 둘 다 시험해 보십시오. 정확도는 자료에 따라 달라집니다.
+- 대부분 스캔이 흐릿하거나 해상도가 낮기 때문입니다. 문서를 150–300 DPI로 다시 스캔해 비교하십시오. 저품질 입력은 로컬 비전 모델에서 OCR 오류의 흔한 원인입니다.
+- 네. Qwen3.5, Qwen3.6, Qwen4-35B-A3B도 이미지를 받으며 Ollama 라이브러리에 있습니다. 공식 [Qwen4](https://github.com/QwenLM/Qwen4) 저장소는 2026년 12월 4일 Qwen4-35B-A3B의 오픈 웨이트 공개와 llama.cpp의 텍스트·비전 지원을 알리고 있습니다. PromptQuorum은 이 최신 모델들을 테스트하지 않았습니다.
+- Ollama로 Qwen3-VL 2B를 어떻게 실행합니까?
+- Ollama 0.12.7 이상에서 `ollama run qwen3-vl:2b`를 실행하십시오. 기본 빌드의 다운로드 크기는 1.9 GB이며, 라이브러리의 `2b-instruct` 태그에는 q8_0(2.7 GB)과 bf16(4.3 GB) 빌드도 있습니다. 실행 후 이미지 파일 경로를 넣어 프롬프트를 입력하십시오.
+- Qwen3-VL 235B를 로컬에서 실행할 수 있습니까?
+- 메모리가 매우 큰 경우에만 가능합니다. `qwen3-vl:235b`(235B-A22B)는 컨텍스트 캐시와 이미지 인코더를 빼고도 다운로드가 143 GB라서 일반 소비자용 GPU 한 장에는 들어가지 않습니다. GPU 한 장짜리 PC에서는 8B 태그부터 시작하십시오.
