@@ -57,7 +57,7 @@ export const app: ToolRecord = {
   // "All functionalities can run completely offline" + "Offline mode support" (fullyLocal), "Voice interruption without headphones" (bargeIn), LLM list incl. Ollama / any OpenAI-compatible API / GGUF / vLLM (customLlm).
   // A missing key (telephony) = not stated there, never false.
   compare: { fullyLocal: true, bargeIn: true, customLlm: true },
-  lastVerifiedDate: '2026-10-24',
-  lastUpstreamUpdate: '2026-02-11', // last functional commit on main (GitHub API, read 2026-10-24); latest release v1.2.1 is 2025-08-26; a 2026-05-15 commit only changed the README
+  lastVerifiedDate: '2026-12-12',
+  lastUpstreamUpdate: '2026-05-15', // GitHub newest activity (release v1.2.1 2025-08-26), read 2026-12-12
   lastUpstreamUpdateSource: 'https://github.com/Open-LLM-VTuber/Open-LLM-VTuber/commits/main',
 }
