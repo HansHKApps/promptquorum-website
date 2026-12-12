@@ -62665,5 +62665,20 @@
     "reason": "zh VPN page: buy buttons and banner removed, recommendation wording made neutral (unapproved VPN use in mainland China)",
     "baseline": null,
     "deployedAt": null
+  },
+  {
+    "id": "8c3a7efb-2aad-4cf2-90e0-98b1b7bda7b1",
+    "slug": "/de/local-llms/prompt-engineering-for-local-models",
+    "date": "2026-12-12T12:25:25.453Z",
+    "fields": [
+      {
+        "field": "faq",
+        "old": "8 FAQ",
+        "new": "10 FAQ (+2 DSGVO/Mittelstand)"
+      }
+    ],
+    "reason": "Restored DSGVO and Mittelstand FAQs, rewritten and sourced",
+    "baseline": null,
+    "deployedAt": null
   }
 ]

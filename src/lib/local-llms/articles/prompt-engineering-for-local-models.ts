@@ -559,7 +559,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "intro": "Lokale Modelle unterscheiden sich von Cloud-APIs auf eine Weise, die ein Prompt nicht verdecken kann: Sie steuern Chat-Template, Kontextgröße und Sampling-Einstellungen selbst, und jede Modellfamilie dokumentiert eigene empfohlene Werte. Dieser Leitfaden zeigt, was Sie in Ollama, llama.cpp und LM Studio einstellen, wie Sie mit Thinking-Modellen umgehen, wie Sie strukturierte Ausgaben erhalten und wie Sie einen Prompt an eigenen Beispielen testen.",
     "metaDescription": "Prompt Engineering für lokale LLMs: Chat-Templates, System-Prompts, Thinking-Modus, JSON-Ausgabe und Sampling-Werte laut Ollama- und Modellkarten-Doku.",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "leadAnswerBlock": "**Ein lokales Modell antwortet gut, wenn die Laufzeitumgebung das richtige Chat-Template anwendet, das Kontextfenster den gesamten Prompt aufnimmt und die Sampling-Werte zur Modellkarte passen. Die Formulierung des Prompts kommt erst nach diesen drei Einstellungen.**",
     "audience": "Personen, die lokale LLMs mit Ollama, llama.cpp oder LM Studio betreiben",
     "readTime": "9 Min. Lesezeit",
@@ -864,6 +864,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "q": "Ist es sicher, meinen lokalen Modellserver im Netzwerk freizugeben?",
             "a": "Nicht ohne Schutz. Die lokale Ollama-API verlangt keine Authentifizierung ([Ollama-Doku](https://docs.ollama.com/api/authentication)), und bei Bindung an 0.0.0.0 kann jeder, der den Port erreicht, ihn nutzen. Belassen Sie den Server auf localhost oder schalten Sie eine Firewall oder einen authentifizierenden Reverse-Proxy davor."
+          },
+          {
+            "q": "Muss ich beim Prompting lokaler Modelle die DSGVO beachten?",
+            "a": "Ja, sobald Prompts, Testbeispiele oder Ausgaben personenbezogene Daten enthalten. Dass das Modell lokal läuft, ändert nichts an den Pflichten für die Verarbeitung, etwa Rechtsgrundlage und Datenminimierung ([DSGVO Art. 5 und 6](https://eur-lex.europa.eu/eli/reg/2016/679/oj)). Verarbeitet ein Dienstleister die Daten in Ihrem Auftrag, etwa ein Hosting-Anbieter, verlangt Art. 28 einen Vertrag zur Auftragsverarbeitung. Lokales Testen hat den Effekt, dass Testprompts nicht an einen Cloud-Modellanbieter gesendet werden, sofern keine Cloud-Funktionen, Plugins oder externe Protokollierung aktiv sind. Dies ist keine Rechtsberatung."
+          },
+          {
+            "q": "Was sollte ein Mittelstandsunternehmen beim Prompting lokaler Modelle beachten?",
+            "a": "Lokales Prompting hat den Effekt, dass Sie selbst festlegen, wo Prompts und Protokolle gespeichert werden. Damit liegen auch Zugriffsschutz, Updates, Löschfristen und Dokumentation bei Ihnen. Der [IT-Grundschutz des BSI](https://www.bsi.bund.de/DE/Themen/Unternehmen-und-Organisationen/Standards-und-Zertifizierung/IT-Grundschutz/it-grundschutz_node.html) ist eine Methode, mit der sich Informationssicherheit systematisch planen lässt; der Betrieb eines Modells auf eigener Hardware erfüllt ihn nicht von selbst. Ob sich die Hardware wirtschaftlich lohnt, hängt von Ihrer Nutzung ab. Dies ist keine Rechtsberatung."
           }
         ]
       },
@@ -905,7 +913,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "url": "https://www.promptquorum.com/de/local-llms/prompt-engineering-for-local-models",
       "inLanguage": "de",
       "datePublished": "2026-04-04",
-      "dateModified": "2026-12-11",
+      "dateModified": "2026-12-12",
       "publisher": {
         "@type": "Organization",
         "name": "PromptQuorum",
@@ -1057,6 +1065,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "@type": "Answer",
             "text": "Nicht ohne Schutz. Die lokale Ollama-API verlangt keine Authentifizierung ([Ollama-Doku](https://docs.ollama.com/api/authentication)), und bei Bindung an 0.0.0.0 kann jeder, der den Port erreicht, ihn nutzen. Belassen Sie den Server auf localhost oder schalten Sie eine Firewall oder einen authentifizierenden Reverse-Proxy davor."
           }
+        },
+        {
+          "@type": "Question",
+          "name": "Muss ich beim Prompting lokaler Modelle die DSGVO beachten?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ja, sobald Prompts, Testbeispiele oder Ausgaben personenbezogene Daten enthalten. Dass das Modell lokal läuft, ändert nichts an den Pflichten für die Verarbeitung, etwa Rechtsgrundlage und Datenminimierung ([DSGVO Art. 5 und 6](https://eur-lex.europa.eu/eli/reg/2016/679/oj)). Verarbeitet ein Dienstleister die Daten in Ihrem Auftrag, etwa ein Hosting-Anbieter, verlangt Art. 28 einen Vertrag zur Auftragsverarbeitung. Lokales Testen hat den Effekt, dass Testprompts nicht an einen Cloud-Modellanbieter gesendet werden, sofern keine Cloud-Funktionen, Plugins oder externe Protokollierung aktiv sind. Dies ist keine Rechtsberatung."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Was sollte ein Mittelstandsunternehmen beim Prompting lokaler Modelle beachten?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Lokales Prompting hat den Effekt, dass Sie selbst festlegen, wo Prompts und Protokolle gespeichert werden. Damit liegen auch Zugriffsschutz, Updates, Löschfristen und Dokumentation bei Ihnen. Der [IT-Grundschutz des BSI](https://www.bsi.bund.de/DE/Themen/Unternehmen-und-Organisationen/Standards-und-Zertifizierung/IT-Grundschutz/it-grundschutz_node.html) ist eine Methode, mit der sich Informationssicherheit systematisch planen lässt; der Betrieb eines Modells auf eigener Hardware erfüllt ihn nicht von selbst. Ob sich die Hardware wirtschaftlich lohnt, hängt von Ihrer Nutzung ab. Dies ist keine Rechtsberatung."
+          }
         }
       ]
     },
@@ -1103,7 +1127,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "intro": "Les modèles locaux diffèrent des API cloud d’une façon qu’un prompt ne peut pas masquer : vous contrôlez le template de chat, la taille du contexte et les paramètres d’échantillonnage, et chaque famille de modèles documente ses propres valeurs recommandées. Ce guide explique quoi régler dans Ollama, llama.cpp et LM Studio, comment traiter les modèles à mode réflexion, comment obtenir une sortie structurée et comment tester un prompt sur vos propres exemples.",
     "metaDescription": "Prompt engineering pour LLM locaux : templates de chat, prompts système, mode réflexion, sortie JSON et valeurs de sampling selon la doc Ollama.",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "leadAnswerBlock": "**Un modèle local répond bien lorsque le moteur applique le bon template de chat, que la fenêtre de contexte contient tout le prompt et que les valeurs de sampling suivent la fiche du modèle. La formulation du prompt vient après ces trois réglages.**",
     "audience": "Personnes qui exécutent des LLM locaux avec Ollama, llama.cpp ou LM Studio",
     "readTime": "9 min de lecture",
@@ -1373,6 +1397,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "regionalContext": {
+        "id": "regional-context",
+        "title": "Considérations régionales pour le prompting en local",
+        "content": [
+          "**UE (RGPD) :** si vos prompts, exemples de test ou sorties contiennent des données personnelles, le RGPD s'applique aussi à un modèle local, notamment le principe de minimisation des données ([art. 5, par. 1, point c](https://eur-lex.europa.eu/eli/reg/2016/679/oj)). Tester en local a pour effet de ne pas envoyer les prompts de test à un fournisseur de modèle dans le cloud, tant qu'aucune fonction cloud, extension ou journalisation externe n'est active.",
+          "**UE (CNIL) :** dans ses [questions-réponses sur l'IA générative](https://www.cnil.fr/fr/les-questions-reponses-de-la-cnil-sur-lutilisation-dun-systeme-dia-generative) (18 juillet 2024), la CNIL estime qu'il semble généralement plus opportun et plus sécurisé de privilégier des solutions « sur site » lorsque l'usage prévu consiste à fournir des données personnelles ou des documents sensibles ou stratégiques. Elle note aussi que le coût d'un tel système peut conduire à recourir à un hébergement distant, à encadrer par contrat.",
+          "**Japon (APPI) :** la Commission de protection des informations personnelles [rappelait en juin 2023](https://www.ppc.go.jp/files/pdf/230602_alert_generative_AI_service.pdf) (en japonais) qu'une entreprise qui saisit des informations personnelles dans un service d'IA générative doit rester dans la finalité d'utilisation déclarée, et vérifier notamment que le fournisseur n'utilise pas ces données pour l'apprentissage automatique.",
+          "**Chine :** la [loi sur la sécurité des données](http://www.npc.gov.cn/npc/c2/c30834/202106/t20210610_311888.html) (en vigueur depuis le 1er septembre 2021) s'applique aux traitements de données effectués en Chine ; elle n'impose pas en soi d'exécuter les modèles sur site. Le transfert d'informations personnelles hors de Chine est soumis aux conditions de l'[article 38 de la loi PIPL](http://www.npc.gov.cn/npc/c2/c30834/202108/t20210820_313088.html) (textes en chinois).",
+          "Ces informations sont générales et ne constituent pas un conseil juridique."
+        ]
+      },
       "faqSection": {
         "id": "faq",
         "title": "Questions fréquentes sur le prompting des LLM locaux",
@@ -1449,7 +1484,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "url": "https://www.promptquorum.com/fr/local-llms/prompt-engineering-for-local-models",
       "inLanguage": "fr",
       "datePublished": "2026-04-04",
-      "dateModified": "2026-12-11",
+      "dateModified": "2026-12-12",
       "publisher": {
         "@type": "Organization",
         "name": "PromptQuorum",
@@ -3279,7 +3314,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "intro": "ローカルモデルはクラウドAPIと違い、チャットテンプレート、コンテキストサイズ、サンプリング設定を自分で管理します。モデルファミリーごとに推奨値も公式に示されています。本ガイドでは、Ollama、llama.cpp、LM Studioで何を設定するか、思考モデルの扱い方、構造化出力の得方、自分のサンプルでプロンプトを検証する方法を説明します。",
     "metaDescription": "ローカルLLMのプロンプト設計：チャットテンプレート、システムプロンプト、思考モード、JSON出力、Ollamaとモデルカードのサンプリング値を整理。",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "leadAnswerBlock": "**ローカルモデルが良く答えるのは、実行環境が正しいチャットテンプレートを適用し、コンテキストがプロンプト全体に収まり、サンプリング値がモデルカードに合っているときです。プロンプトの文言はこの3つの設定の後に考えます。**",
     "audience": "Ollama、llama.cpp、LM Studioでローカル LLM を動かす方",
     "readTime": "9分で読める",
@@ -3549,6 +3584,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "regionalContext": {
+        "id": "regional-context",
+        "title": "プロンプトエンジニアリングの地域別の留意点",
+        "content": [
+          "**日本（AI事業者ガイドライン）：** 総務省と経済産業省の[AI事業者ガイドライン（第1.2版、2026年3月31日公表）](https://www.soumu.go.jp/main_sosiki/kenkyu/ai_network/02ryutsu20_04000019.html)は、法的拘束力のないソフトローです。自社の利用形態に当てはまる項目を確認してください。",
+          "**日本（個人情報保護法）：** 個人情報保護委員会の[注意喚起（2023年6月）](https://www.ppc.go.jp/files/pdf/230602_alert_generative_AI_service.pdf)は、個人情報を含むプロンプトを生成AIサービスに入力する場合、利用目的の達成に必要な範囲内であることを確認するよう求めています。本人の同意なく個人データを入力し、応答結果の出力以外の目的で取り扱われる場合は、同法に違反する可能性があるとしています。手元のモデルで反復テストを行うと、クラウド機能や外部ログを使わない限り、テスト用プロンプトは外部のモデル提供事業者に送信されません。利用目的などの義務はローカル環境でも残ります。",
+          "以上は一般的な情報であり、法的助言ではありません。"
+        ]
+      },
       "faqSection": {
         "id": "faq",
         "title": "ローカルLLMのプロンプトに関するよくある質問",
@@ -3625,7 +3669,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "url": "https://www.promptquorum.com/ja/local-llms/prompt-engineering-for-local-models",
       "inLanguage": "ja",
       "datePublished": "2026-04-04",
-      "dateModified": "2026-12-11",
+      "dateModified": "2026-12-12",
       "publisher": {
         "@type": "Organization",
         "name": "PromptQuorum",
@@ -3823,7 +3867,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "intro": "本地模型与云端API的区别，是提示词无法掩盖的：聊天模板、上下文大小和采样设置都由你自己控制，而每个模型系列都会公布各自的推荐值。本指南说明在Ollama、llama.cpp和LM Studio中应设置什么、如何处理思考型模型、如何获得结构化输出，以及如何用自己的样例测试提示词。",
     "metaDescription": "本地LLM提示词工程：聊天模板、系统提示词、思考模式、JSON结构化输出，以及依据Ollama文档和模型卡整理的采样参数取值、常见错误与测试方法。",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "leadAnswerBlock": "**当运行环境应用了正确的聊天模板、上下文窗口能容纳整个提示词、采样参数与模型卡一致时，本地模型才能答得好。提示词措辞排在这三项设置之后。**",
     "audience": "使用Ollama、llama.cpp或LM Studio运行本地LLM的用户",
     "readTime": "阅读约9分钟",
@@ -4093,6 +4137,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "regionalContext": {
+        "id": "regional-context",
+        "title": "地区注意事项",
+        "content": [
+          "**中国（数据安全法）：** [《数据安全法》](http://www.npc.gov.cn/npc/c2/c30834/202106/t20210610_311888.html)自2021年9月1日起施行，适用于在中国境内开展的数据处理活动。该法本身并未要求模型必须在本地部署。",
+          "**中国（个人信息保护法）：** 提示词、测试样例或输出中含有个人信息时，适用[《个人信息保护法》](http://www.npc.gov.cn/npc/c2/c30834/202108/t20210820_313088.html)。向境外提供个人信息须满足第三十八条规定的条件；第四十条对关键信息基础设施运营者和处理量达到规定数量的处理者另有境内存储要求。在本地迭代提示词时，只要未启用云端功能、插件或外部日志，测试提示词就不会发送给云端模型提供商。",
+          "**中国（生成式人工智能服务）：** [《生成式人工智能服务管理暂行办法》](https://www.cac.gov.cn/2023-07/13/c_1690898327029107.htm)适用于向境内公众提供生成式人工智能服务；企业等研发、应用该技术但未向境内公众提供服务的，不适用该办法。其他法律义务仍然适用。",
+          "以上为一般信息，不构成法律意见。"
+        ]
+      },
       "faqSection": {
         "id": "faq",
         "title": "关于本地LLM提示词的常见问题",
@@ -4169,7 +4223,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "url": "https://www.promptquorum.com/zh/local-llms/prompt-engineering-for-local-models",
       "inLanguage": "zh",
       "datePublished": "2026-04-04",
-      "dateModified": "2026-12-11",
+      "dateModified": "2026-12-12",
       "publisher": {
         "@type": "Organization",
         "name": "PromptQuorum",
