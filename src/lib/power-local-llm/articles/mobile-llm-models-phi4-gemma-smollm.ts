@@ -372,7 +372,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Qwen3.5 (Alibaba Qwen):** natively multimodal (text and image), with 201 languages and dialects according to the model card and a 256K context window according to Ollama. The model card says that, given their parameter scale, the small models are intended for prototyping, task-specific fine-tuning and other research or development purposes.',
           '**Granite 4.2 3B (IBM):** a text-only 3B model with a built-in thinking mode, 128K native context and an Apache 2.0 licence. The model card lists 12 tested languages, including English, German, Spanish, French, Japanese, Portuguese, Arabic, Korean and Chinese. In Ollama use `granite4.2:3b`; the plain `granite4` tag is the older Granite 4.0 family.',
           '**Ministral 3 3B (Mistral AI):** a 3.4B language model plus a 0.4B vision encoder, with image input, a 256K context window and an Apache 2.0 licence. The model card lists English, French, Spanish, German, Italian, Portuguese, Dutch, Chinese, Japanese, Korean and Arabic.',
-          '**Fit to your phone:** none of these is in the per-tier table above. By file size alone, Qwen3.5 0.8B (about 1.2 GB) belongs in the 6 GB-RAM tier, and the 2 GB to 3 GB downloads (Granite 4.2 3B, Qwen3.5 2B and 4B, Ministral 3 3B) in the 8 GB-RAM tier. Gemma 4 E2B (from 4.6 GB) and E4B (from 6.6 GB) leave little room on an 8 GB phone, so 12 GB-RAM phones are the safer match. These are estimates from file size, not measurements.',
+          '**Fit to your phone:** none of these is in the per-tier table above. By file size alone, Qwen3.5 0.8B (about 1.2 GB) belongs in the 6 GB-RAM tier, and the 2.2 GB to 3.3 GB downloads (Granite 4.2 3B, Qwen3.5 2B and 4B, Ministral 3 3B) in the 8 GB-RAM tier. Gemma 4 E2B (from 4.6 GB) and E4B (from 6.6 GB) leave little room on an 8 GB phone, so 12 GB-RAM phones are the safer match. These are estimates from file size, not measurements.',
         ],
         columns: ['Model', 'Sizes', 'Context', 'Input', 'Licence', 'Ollama download'],
         rows: [
@@ -384,7 +384,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'tip',
-            text: 'The sizes in the table are the smallest download Ollama lists for each tag. Models with image or audio input can be larger than a text-only model of the same parameter count, so always check the file size before you download.',
+            text: 'The sizes in the table are the lowest size Ollama lists for each short tag such as e2b or 2b; separately named quantised tags can be smaller. Models with image or audio input can be larger than a text-only model of the same parameter count, so always check the file size before you download.',
           },
         ],
       },
@@ -650,7 +650,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Are mobile models still useful in 2027?',
-            a: 'Yes, but the specific model names will change. The mobile small-LLM frontier moves roughly every 6–9 months — by Q4 2026 there will likely be new ~3B models that outperform Phi-4 Mini, and by mid-2027 the 1B–2B class will likely match what 3B–4B models do today. The category does not become obsolete; specific picks rotate. Re-check this article (refresh due 2027-06-12) for the next-generation lineup.',
+            a: 'Yes, but the specific model names will change. Newer small families such as Gemma 4, Qwen3.5, Granite 4.2 and Ministral 3 are already listed on this page; PromptQuorum has not tested them. The category does not become obsolete; specific picks rotate.',
           },
           { q: "Is there a newer Gemma than Gemma 3 for phones?", a: "Yes. According to [Google's announcement](https://blog.google/innovation-and-ai/technology/developers-tools/gemma-4/), Google released Gemma 4, which includes the small E2B and E4B models built for phones and other edge devices. This page compares Gemma 3, and PromptQuorum has not tested Gemma 4 E2B or E4B." },
           {
@@ -664,6 +664,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             q: 'Why is Gemma 4 E2B a 4.6 GB download if it is a "2B" model?',
             a: 'The "E" stands for effective parameters: Google describes E2B and E4B by the parameters active during inference, not by the size of the file. The Ollama library lists gemma4:e2b from 4.6 GB and gemma4:e4b from 6.6 GB, so compare the file size, not the name, with your phone\'s RAM.',
+          },
+          {
+            q: 'Which small models are an alternative to Liquid AI on a phone?',
+            a: 'Liquid AI publishes [LFM3-1.7B](https://huggingface.co/LiquidAI/LFM3-1.7B), a text-only model that its model card says takes about 1 GB of memory at 4-bit and uses the LFM Open License v1.0. Alternatives of similar size on this page are Qwen3 1.7B and SmolLM 2 1.7B. PromptQuorum has not tested LFM3.',
           },
         ],
       },
@@ -1048,7 +1052,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Qwen3.5 (Alibaba Qwen):** multimodal de forma nativa (texto e imagen), con 201 idiomas y dialectos según la ficha del modelo y una ventana de contexto de 256K según Ollama. La ficha indica que, por su escala de parámetros, los modelos pequeños están pensados para prototipado, ajuste fino para tareas concretas y otros fines de investigación o desarrollo.',
           '**Granite 4.2 3B (IBM):** un modelo de 3B solo de texto, con modo de razonamiento integrado, 128K de contexto nativo y licencia Apache 2.0. La ficha enumera 12 idiomas probados, entre ellos inglés, alemán, español, francés, japonés, portugués, árabe, coreano y chino. En Ollama usa `granite4.2:3b`; la etiqueta simple `granite4` corresponde a la familia anterior, Granite 4.0.',
           '**Ministral 3 3B (Mistral AI):** un modelo de lenguaje de 3.4B más un codificador de visión de 0.4B, con entrada de imagen, ventana de contexto de 256K y licencia Apache 2.0. La ficha enumera inglés, francés, español, alemán, italiano, portugués, neerlandés, chino, japonés, coreano y árabe.',
-          '**Encaje en tu móvil:** ninguno de ellos está en la tabla por gamas de arriba. Solo por tamaño de archivo, Qwen3.5 0.8B (unos 1.2 GB) corresponde a la gama de 6 GB de RAM, y las descargas de 2 GB a 3 GB (Granite 4.2 3B, Qwen3.5 2B y 4B, Ministral 3 3B) a la de 8 GB de RAM. Gemma 4 E2B (desde 4.6 GB) y E4B (desde 6.6 GB) dejan poco margen en un móvil de 8 GB, por lo que los móviles de 12 GB de RAM son la opción más segura. Son estimaciones a partir del tamaño del archivo, no mediciones.',
+          '**Encaje en tu móvil:** ninguno de ellos está en la tabla por gamas de arriba. Solo por tamaño de archivo, Qwen3.5 0.8B (unos 1.2 GB) corresponde a la gama de 6 GB de RAM, y las descargas de 2.2 GB a 3.3 GB (Granite 4.2 3B, Qwen3.5 2B y 4B, Ministral 3 3B) a la de 8 GB de RAM. Gemma 4 E2B (desde 4.6 GB) y E4B (desde 6.6 GB) dejan poco margen en un móvil de 8 GB, por lo que los móviles de 12 GB de RAM son la opción más segura. Son estimaciones a partir del tamaño del archivo, no mediciones.',
         ],
         columns: ['Modelo', 'Tamaños', 'Contexto', 'Entrada', 'Licencia', 'Descarga en Ollama'],
         rows: [
@@ -1060,7 +1064,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'tip',
-            text: 'Los tamaños de la tabla son la descarga más pequeña que Ollama lista para cada etiqueta. Los modelos con entrada de imagen o audio pueden ser mayores que un modelo solo de texto con el mismo número de parámetros, así que comprueba siempre el tamaño del archivo antes de descargar.',
+            text: 'Los tamaños de la tabla son el tamaño más bajo que Ollama lista para cada etiqueta corta, como e2b o 2b; las etiquetas cuantizadas con nombre propio pueden ser menores. Los modelos con entrada de imagen o audio pueden ser mayores que un modelo solo de texto con el mismo número de parámetros, así que comprueba siempre el tamaño del archivo antes de descargar.',
           },
         ],
       },
@@ -1326,12 +1330,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '¿Seguirán siendo útiles los modelos móviles en 2027?',
-            a: 'Sí, pero los nombres de modelos específicos cambiarán. La frontera de los LLM pequeños para móviles se mueve aproximadamente cada 6–9 meses — para el Q4 de 2026 probablemente habrá nuevos modelos de ~3B que superen a Phi-4 Mini, y para mediados de 2027 la clase de 1B–2B probablemente hará lo que los modelos de 3B–4B hacen hoy. La categoría no queda obsoleta; las recomendaciones específicas rotan. Vuelve a revisar este artículo (próxima actualización: 2027-06-12) para la siguiente generación.',
+            a: 'Sí, pero los nombres de modelos específicos cambiarán. Esta página ya recoge familias pequeñas más recientes como Gemma 4, Qwen3.5, Granite 4.2 y Ministral 3; PromptQuorum no las ha probado. La categoría no queda obsoleta; las recomendaciones específicas rotan.',
           },
           { q: "¿Hay un Gemma más reciente que Gemma 3 para teléfonos?", a: "Sí. Según [el anuncio de Google](https://blog.google/innovation-and-ai/technology/developers-tools/gemma-4/), Google lanzó Gemma 4, que incluye los modelos pequeños E2B y E4B diseñados para teléfonos y otros dispositivos de borde. Esta página compara Gemma 3, y PromptQuorum no ha probado Gemma 4 E2B ni E4B." },
           {
             q: '¿Qué modelos pequeños más recientes merece la pena probar en el móvil?',
-            a: 'Cuatro familias son los candidatos principales además de los seis modelos centrales: Gemma 4 E2B y E4B, Qwen3.5 0.8B, 2B y 4B, Granite 4.2 3B y Ministral 3 3B. Según sus fichas de modelo o sus entradas de lanzamiento, las cuatro se publican con licencia Apache 2.0. PromptQuorum no las ha probado, por lo que este artículo no ofrece cifras de velocidad; compara primero el tamaño de descarga de Ollama con la RAM de tu móvil.',
+            a: 'Cuatro familias son las candidatas principales además de los seis modelos centrales: Gemma 4 E2B y E4B, Qwen3.5 0.8B, 2B y 4B, Granite 4.2 3B y Ministral 3 3B. Según sus fichas de modelo o sus entradas de lanzamiento, las cuatro se publican con licencia Apache 2.0. PromptQuorum no las ha probado, por lo que este artículo no ofrece cifras de velocidad; compara primero el tamaño de descarga de Ollama con la RAM de tu móvil.',
           },
           {
             q: '¿Cuáles de los modelos pequeños más recientes aceptan imágenes o audio?',
@@ -1340,6 +1344,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             q: '¿Por qué Gemma 4 E2B es una descarga de 4.6 GB si es un modelo «2B»?',
             a: 'La «E» significa parámetros efectivos: Google describe E2B y E4B por los parámetros activos durante la inferencia, no por el tamaño del archivo. La biblioteca de Ollama lista gemma4:e2b desde 4.6 GB y gemma4:e4b desde 6.6 GB, así que compara con la RAM de tu móvil el tamaño del archivo, no el nombre.',
+          },
+          {
+            q: '¿Qué modelos pequeños son una alternativa a Liquid AI en el móvil?',
+            a: 'Liquid AI publica [LFM3-1.7B](https://huggingface.co/LiquidAI/LFM3-1.7B), un modelo solo de texto que, según su ficha, ocupa cerca de 1 GB de memoria en 4 bits y usa la licencia LFM Open License v1.0. Las alternativas de tamaño similar en esta página son Qwen3 1.7B y SmolLM 2 1.7B. PromptQuorum no ha probado LFM3.',
           },
         ],
       },
@@ -1737,7 +1745,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Qwen3.5 (Alibaba Qwen):** multimodal de forma nativa (texto e imagem), com 201 idiomas e dialetos segundo a ficha do modelo e janela de contexto de 256K segundo o Ollama. A ficha informa que, dada a escala de parâmetros, os modelos pequenos se destinam a prototipagem, ajuste fino para tarefas específicas e outros fins de pesquisa ou desenvolvimento.',
           '**Granite 4.2 3B (IBM):** um modelo de 3B somente de texto, com modo de raciocínio integrado, 128K de contexto nativo e licença Apache 2.0. A ficha lista 12 idiomas testados, entre eles inglês, alemão, espanhol, francês, japonês, português, árabe, coreano e chinês. No Ollama use `granite4.2:3b`; a tag simples `granite4` é a família anterior, Granite 4.0.',
           '**Ministral 3 3B (Mistral AI):** um modelo de linguagem de 3.4B mais um codificador de visão de 0.4B, com entrada de imagem, janela de contexto de 256K e licença Apache 2.0. A ficha lista inglês, francês, espanhol, alemão, italiano, português, holandês, chinês, japonês, coreano e árabe.',
-          '**Cabe no seu celular?** Nenhum deles está na tabela por faixa acima. Só pelo tamanho do arquivo, o Qwen3.5 0.8B (cerca de 1.2 GB) pertence à faixa de 6 GB de RAM, e os downloads de 2 GB a 3 GB (Granite 4.2 3B, Qwen3.5 2B e 4B, Ministral 3 3B) à faixa de 8 GB de RAM. O Gemma 4 E2B (a partir de 4.6 GB) e o E4B (a partir de 6.6 GB) deixam pouca folga num celular de 8 GB, então celulares com 12 GB de RAM são a escolha mais segura. São estimativas a partir do tamanho do arquivo, não medições.',
+          '**Cabe no seu celular?** Nenhum deles está na tabela por faixa acima. Só pelo tamanho do arquivo, o Qwen3.5 0.8B (cerca de 1.2 GB) pertence à faixa de 6 GB de RAM, e os downloads de 2.2 GB a 3.3 GB (Granite 4.2 3B, Qwen3.5 2B e 4B, Ministral 3 3B) à faixa de 8 GB de RAM. O Gemma 4 E2B (a partir de 4.6 GB) e o E4B (a partir de 6.6 GB) deixam pouca folga num celular de 8 GB, então celulares com 12 GB de RAM são a escolha mais segura. São estimativas a partir do tamanho do arquivo, não medições.',
         ],
         columns: ['Modelo', 'Tamanhos', 'Contexto', 'Entrada', 'Licença', 'Download no Ollama'],
         rows: [
@@ -1749,7 +1757,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'tip',
-            text: 'Os tamanhos da tabela são o menor download que o Ollama lista para cada tag. Modelos com entrada de imagem ou áudio podem ser maiores que um modelo somente de texto com o mesmo número de parâmetros, então confira sempre o tamanho do arquivo antes de baixar.',
+            text: 'Os tamanhos da tabela são o menor tamanho que o Ollama lista para cada tag curta, como e2b ou 2b; tags quantizadas com nome próprio podem ser menores. Modelos com entrada de imagem ou áudio podem ser maiores que um modelo somente de texto com o mesmo número de parâmetros, então confira sempre o tamanho do arquivo antes de baixar.',
           },
         ],
       },
@@ -2015,7 +2023,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Os modelos de celular ainda serão úteis em 2027?',
-            a: 'Sim, mas os nomes de modelos específicos vão mudar. A fronteira dos LLMs pequenos para celular se move aproximadamente a cada 6–9 meses — até o Q4 de 2026 provavelmente haverá novos modelos de ~3B que superem o Phi-4 Mini, e até meados de 2027 a classe de 1B–2B provavelmente fará o que os modelos de 3B–4B fazem hoje. A categoria não fica obsoleta; as recomendações específicas rotacionam. Volte a revisar este artigo (próxima atualização: 2027-06-12) para a próxima geração.',
+            a: 'Sim, mas os nomes de modelos específicos vão mudar. Esta página já lista famílias pequenas mais recentes como Gemma 4, Qwen3.5, Granite 4.2 e Ministral 3; a PromptQuorum não as testou. A categoria não fica obsoleta; as recomendações específicas rotacionam.',
           },
           { q: "Existe um Gemma mais recente que o Gemma 3 para celulares?", a: "Sim. Segundo [o anúncio do Google](https://blog.google/innovation-and-ai/technology/developers-tools/gemma-4/), o Google lançou o Gemma 4, que inclui os modelos pequenos E2B e E4B criados para celulares e outros dispositivos de borda. Esta página compara o Gemma 3, e a PromptQuorum não testou o Gemma 4 E2B nem o E4B." },
           {
@@ -2029,6 +2037,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             q: 'Por que o Gemma 4 E2B é um download de 4.6 GB se é um modelo "2B"?',
             a: 'O "E" significa parâmetros efetivos: o Google descreve o E2B e o E4B pelos parâmetros ativos durante a inferência, não pelo tamanho do arquivo. A biblioteca do Ollama lista gemma4:e2b a partir de 4.6 GB e gemma4:e4b a partir de 6.6 GB, então compare com a RAM do seu celular o tamanho do arquivo, não o nome.',
+          },
+          {
+            q: 'Quais modelos pequenos são uma alternativa à Liquid AI no celular?',
+            a: 'A Liquid AI publica o [LFM3-1.7B](https://huggingface.co/LiquidAI/LFM3-1.7B), um modelo somente de texto que, segundo a ficha, ocupa cerca de 1 GB de memória em 4 bits e usa a licença LFM Open License v1.0. As alternativas de tamanho parecido nesta página são o Qwen3 1.7B e o SmolLM 2 1.7B. A PromptQuorum não testou o LFM3.',
           },
         ],
       },
@@ -2424,10 +2436,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           '**Gemma 4 (Google):** Der Launch-Beitrag nennt die Modelle Effective 2B (E2B) und Effective 4B (E4B) für Smartphones und andere Edge-Geräte, mit Bild- und Audioeingabe, 128K Kontextfenster und Apache-2.0-Lizenz. Google beschreibt sie über die effektiven Parameter, die bei der Inferenz aktiv sind; die Ollama-Downloads sind größer, als diese Zahl vermuten lässt. Vergleichen Sie also die Dateigröße, nicht den Namen, mit Ihrem Arbeitsspeicher.',
-          '**Qwen3.5 (Alibaba Qwen):** nativ multimodal (Text und Bild), laut Modellkarte mit 201 Sprachen und Dialekten und laut Ollama mit 256K Kontextfenster. Die Modellkarte nennt die kleinen Modelle wegen ihrer Parameterzahl für Prototyping, aufgabenspezifisches Fine-Tuning sowie Forschungs- und Entwicklungszwecke gedacht.',
+          '**Qwen3.5 (Alibaba Qwen):** nativ multimodal (Text und Bild), laut Modellkarte mit 201 Sprachen und Dialekten und laut Ollama mit 256K Kontextfenster. Der Modellkarte zufolge sind die kleinen Modelle angesichts ihrer Parameterzahl für Prototyping, aufgabenspezifisches Fine-Tuning sowie Forschungs- und Entwicklungszwecke gedacht.',
           '**Granite 4.2 3B (IBM):** ein reines Text-Modell mit 3B Parametern, eingebautem Denkmodus, 128K nativem Kontext und Apache-2.0-Lizenz. Die Modellkarte nennt 12 getestete Sprachen, darunter Englisch, Deutsch, Spanisch, Französisch, Japanisch, Portugiesisch, Arabisch, Koreanisch und Chinesisch. In Ollama verwenden Sie `granite4.2:3b`; der einfache Tag `granite4` bezeichnet die ältere Familie Granite 4.0.',
-          '**Ministral 3 3B (Mistral AI):** ein Sprachmodell mit 3.4B Parametern plus ein Vision-Encoder mit 0.4B, mit Bildeingabe, 256K Kontextfenster und Apache-2.0-Lizenz. Die Modellkarte nennt Englisch, Französisch, Spanisch, Deutsch, Italienisch, Portugiesisch, Niederländisch, Chinesisch, Japanisch, Koreanisch und Arabisch.',
-          '**Passt es auf Ihr Smartphone?** Keines dieser Modelle steht in der Stufentabelle oben. Allein nach Dateigröße gehört Qwen3.5 0.8B (rund 1,2 GB) in die Stufe mit 6 GB RAM und die Downloads von 2 GB bis 3 GB (Granite 4.2 3B, Qwen3.5 2B und 4B, Ministral 3 3B) in die Stufe mit 8 GB RAM. Gemma 4 E2B (ab 4,6 GB) und E4B (ab 6,6 GB) lassen auf einem Smartphone mit 8 GB wenig Spielraum, daher passen Geräte mit 12 GB RAM sicherer. Das sind Schätzungen aus der Dateigröße, keine Messungen.',
+          '**Ministral 3 3B (Mistral AI):** ein Sprachmodell mit 3,4B Parametern plus ein Vision-Encoder mit 0,4B, mit Bildeingabe, 256K Kontextfenster und Apache-2.0-Lizenz. Die Modellkarte nennt Englisch, Französisch, Spanisch, Deutsch, Italienisch, Portugiesisch, Niederländisch, Chinesisch, Japanisch, Koreanisch und Arabisch.',
+          '**Passt es auf Ihr Smartphone?** Keines dieser Modelle steht in der Stufentabelle oben. Allein nach Dateigröße gehört Qwen3.5 0.8B (rund 1,2 GB) in die Stufe mit 6 GB RAM und die Downloads von 2,2 GB bis 3,3 GB (Granite 4.2 3B, Qwen3.5 2B und 4B, Ministral 3 3B) in die Stufe mit 8 GB RAM. Gemma 4 E2B (ab 4,6 GB) und E4B (ab 6,6 GB) lassen auf einem Smartphone mit 8 GB wenig Spielraum, daher passen Geräte mit 12 GB RAM sicherer. Das sind Schätzungen aus der Dateigröße, keine Messungen.',
         ],
         columns: ['Modell', 'Größen', 'Kontext', 'Eingabe', 'Lizenz', 'Ollama-Download'],
         rows: [
@@ -2439,7 +2451,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'tip',
-            text: 'Die Größen in der Tabelle sind der kleinste Download, den Ollama für das jeweilige Tag listet. Modelle mit Bild- oder Audioeingabe können größer sein als ein reines Text-Modell mit gleicher Parameterzahl. Prüfen Sie deshalb vor dem Download immer die Dateigröße.',
+            text: 'Die Größen in der Tabelle sind die niedrigste Größe, die Ollama für das jeweilige Kurz-Tag wie e2b oder 2b listet; separat benannte quantisierte Tags können kleiner sein. Modelle mit Bild- oder Audioeingabe können größer sein als ein reines Text-Modell mit gleicher Parameterzahl. Prüfen Sie deshalb vor dem Download immer die Dateigröße.',
           },
         ],
       },
@@ -2705,15 +2717,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Sind Mobilmodelle in 2027 noch nützlich?',
-            a: 'Ja, aber die spezifischen Modellnamen werden sich ändern. Die mobile Small-LLM-Frontier bewegt sich ca. alle 6–9 Monate – bis Q4 2026 werden voraussichtlich neue ~3B-Modelle verfügbar sein, die Phi-4 Mini übertreffen, und bis Mitte 2027 wird die 1B–2B-Klasse wahrscheinlich das leisten, was 3B–4B-Modelle heute tun. Die Kategorie veraltet nicht; die spezifischen Empfehlungen wechseln. Überprüfen Sie diesen Artikel (Refresh fällig 2027-06-12) für die nächste Modellgeneration.',
+            a: 'Ja, aber die spezifischen Modellnamen werden sich ändern. Neuere kleine Familien wie Gemma 4, Qwen3.5, Granite 4.2 und Ministral 3 sind auf dieser Seite bereits aufgeführt; PromptQuorum hat sie nicht getestet. Die Kategorie veraltet nicht; die spezifischen Empfehlungen wechseln.',
           },
           {
             q: 'Muss ich bei der Nutzung lokaler LLM-Modelle auf dem Smartphone die DSGVO beachten?',
-            a: 'Für private Nutzung ohne Verarbeitung personenbezogener Daten Dritter bestehen keine DSGVO-Pflichten. Da alle sechs Modelle vollständig On-Device laufen und keinerlei Daten an externe Server senden, ist das Risiko einer DSGVO-Verletzung minimal. Für gewerbliche oder berufliche Anwendungen – etwa wenn Sie Kundendaten oder Mitarbeiterdokumente durch das Modell verarbeiten – gilt DSGVO-Artikel 28 (Auftragsverarbeitung). Da die Inferenz lokal stattfindet, entfällt die Pflicht zu einem Auftragsverarbeitungsvertrag mit einem Cloud-Anbieter, was lokale LLMs gegenüber Cloud-Alternativen datenschutzrechtlich bevorzugt. BSI-Grundschutz-Kataloge empfehlen für unternehmenskritische Anwendungen die Nutzung lokaler Inferenz, um Datenabfluss zu verhindern.',
+            a: 'Für private Nutzung ohne Verarbeitung personenbezogener Daten Dritter bestehen keine DSGVO-Pflichten. Alle sechs Modelle können vollständig On-Device laufen; sofern auch die App selbst keine Daten überträgt, verlassen die Eingaben das Gerät nicht. Für gewerbliche oder berufliche Anwendungen – etwa wenn Sie Kundendaten oder Mitarbeiterdokumente durch das Modell verarbeiten – gelten die Pflichten der DSGVO weiterhin, etwa zu Rechtsgrundlage und Datensicherheit. Findet die Inferenz ausschließlich lokal statt, ist für diesen Schritt kein Auftragsverarbeitungsvertrag (Artikel 28) mit einem Cloud-Anbieter nötig.',
           },
           {
             q: 'Sind diese mobilen KI-Modelle für den deutschen Mittelstand geeignet?',
-            a: 'Ja, insbesondere für Anwendungsfälle, bei denen Datenschutz, Offline-Verfügbarkeit und Unabhängigkeit von Cloud-Diensten wichtig sind. Mittelständische Unternehmen in Deutschland, die mit sensiblen Kundendaten, Betriebsgeheimnissen oder branchenspezifischen Vorschriften (z. B. im Gesundheitswesen oder bei Rechtsanwaltskanzleien) arbeiten, profitieren davon, dass die Inferenz vollständig On-Device stattfindet. Phi-4 Mini eignet sich für interne Zusammenfassungen und Chat-Anwendungen auf Firmen-Smartphones; Qwen3 1.7B deckt den mehrsprachigen Bedarf im internationalen Mittelstand ab. Für IT-Sicherheitsverantwortliche: Die BSI-Grundschutz-Empfehlungen zur Minimierung von Cloud-Abhängigkeiten sprechen für den Einsatz lokaler Modelle in sicherheitskritischen Umgebungen.',
+            a: 'Ja, insbesondere für Anwendungsfälle, bei denen Datenschutz, Offline-Verfügbarkeit und Unabhängigkeit von Cloud-Diensten wichtig sind. Mittelständische Unternehmen in Deutschland, die mit sensiblen Kundendaten, Betriebsgeheimnissen oder branchenspezifischen Vorschriften (z. B. im Gesundheitswesen oder bei Rechtsanwaltskanzleien) arbeiten, profitieren davon, dass die Inferenz vollständig On-Device stattfindet. Phi-4 Mini eignet sich für interne Zusammenfassungen und Chat-Anwendungen auf Firmen-Smartphones; Qwen3 1.7B deckt den mehrsprachigen Bedarf im internationalen Mittelstand ab. IT-Sicherheitsverantwortliche sollten zusätzlich die verwendete App und das Gerätemanagement prüfen.',
           },
           { q: "Gibt es für Smartphones ein neueres Gemma als Gemma 3?", a: "Ja. Laut [Googles Ankündigung](https://blog.google/innovation-and-ai/technology/developers-tools/gemma-4/) hat Google Gemma 4 veröffentlicht, das die kleinen Modelle E2B und E4B für Smartphones und andere Edge-Geräte enthält. Diese Seite vergleicht Gemma 3, und PromptQuorum hat Gemma 4 E2B und E4B nicht getestet." },
           {
@@ -2727,6 +2739,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             q: 'Warum ist Gemma 4 E2B ein 4,6-GB-Download, obwohl es ein „2B“-Modell ist?',
             a: 'Das „E“ steht für effektive Parameter: Google beschreibt E2B und E4B über die bei der Inferenz aktiven Parameter, nicht über die Dateigröße. Die Ollama-Bibliothek listet gemma4:e2b ab 4,6 GB und gemma4:e4b ab 6,6 GB. Vergleichen Sie daher die Dateigröße, nicht den Namen, mit dem Arbeitsspeicher Ihres Smartphones.',
+          },
+          {
+            q: 'Welche kleinen Modelle sind auf dem Smartphone eine Alternative zu Liquid AI?',
+            a: 'Liquid AI veröffentlicht [LFM3-1.7B](https://huggingface.co/LiquidAI/LFM3-1.7B), ein reines Text-Modell, das laut Modellkarte in 4 Bit rund 1 GB Speicher belegt und unter der LFM Open License v1.0 steht. Ähnlich große Alternativen auf dieser Seite sind Qwen3 1.7B und SmolLM 2 1.7B. PromptQuorum hat LFM3 nicht getestet.',
           },
         ],
       },
@@ -3111,7 +3127,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Qwen3.5 (Alibaba Qwen) :** nativement multimodal (texte et image), avec 201 langues et dialectes selon la fiche du modèle et une fenêtre de contexte de 256K selon Ollama. La fiche précise que, vu leur nombre de paramètres, les petits modèles sont destinés au prototypage, au fine-tuning pour une tâche précise et à d\'autres usages de recherche ou de développement.',
           '**Granite 4.2 3B (IBM) :** un modèle de 3B uniquement texte, avec mode de réflexion intégré, 128K de contexte natif et une licence Apache 2.0. La fiche liste 12 langues testées, dont l\'anglais, l\'allemand, l\'espagnol, le français, le japonais, le portugais, l\'arabe, le coréen et le chinois. Dans Ollama, utilisez `granite4.2:3b` ; le tag simple `granite4` désigne l\'ancienne famille Granite 4.0.',
           '**Ministral 3 3B (Mistral AI) :** un modèle de langage de 3.4B plus un encodeur de vision de 0.4B, avec entrée image, une fenêtre de contexte de 256K et une licence Apache 2.0. La fiche liste l\'anglais, le français, l\'espagnol, l\'allemand, l\'italien, le portugais, le néerlandais, le chinois, le japonais, le coréen et l\'arabe.',
-          '**Compatibilité avec votre téléphone :** aucun d\'eux ne figure dans le tableau par palier ci-dessus. D\'après la seule taille de fichier, Qwen3.5 0.8B (environ 1.2 Go) relève du palier de 6 Go de RAM, et les téléchargements de 2 Go à 3 Go (Granite 4.2 3B, Qwen3.5 2B et 4B, Ministral 3 3B) du palier de 8 Go de RAM. Gemma 4 E2B (dès 4.6 Go) et E4B (dès 6.6 Go) laissent peu de marge sur un téléphone de 8 Go ; les téléphones de 12 Go de RAM sont donc plus sûrs. Ce sont des estimations tirées de la taille des fichiers, pas des mesures.',
+          '**Compatibilité avec votre téléphone :** aucun d\'eux ne figure dans le tableau par palier ci-dessus. D\'après la seule taille de fichier, Qwen3.5 0.8B (environ 1.2 Go) relève du palier de 6 Go de RAM, et les téléchargements de 2.2 Go à 3.3 Go (Granite 4.2 3B, Qwen3.5 2B et 4B, Ministral 3 3B) du palier de 8 Go de RAM. Gemma 4 E2B (dès 4.6 Go) et E4B (dès 6.6 Go) laissent peu de marge sur un téléphone de 8 Go ; les téléphones de 12 Go de RAM sont donc plus sûrs. Ce sont des estimations tirées de la taille des fichiers, pas des mesures.',
         ],
         columns: ['Modèle', 'Tailles', 'Contexte', 'Entrée', 'Licence', 'Téléchargement Ollama'],
         rows: [
@@ -3123,7 +3139,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'tip',
-            text: 'Les tailles du tableau correspondent au plus petit téléchargement qu\'Ollama liste pour chaque tag. Les modèles avec entrée image ou audio peuvent être plus gros qu\'un modèle texte seul du même nombre de paramètres ; vérifiez donc toujours la taille du fichier avant de télécharger.',
+            text: 'Les tailles du tableau correspondent à la plus petite taille qu\'Ollama liste pour chaque tag court, comme e2b ou 2b ; des tags quantifiés nommés séparément peuvent être plus petits. Les modèles avec entrée image ou audio peuvent être plus gros qu\'un modèle texte seul du même nombre de paramètres ; vérifiez donc toujours la taille du fichier avant de télécharger.',
           },
         ],
       },
@@ -3337,7 +3353,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Ces modèles gèrent-ils les conversations multi-tours ?',
-            a: 'Oui pour les conversations courtes (5–10 tours), avec une qualité dégradée au-delà. Les fiches de modèle et la bibliothèque Ollama indiquent des fenêtres de contexte de 8K (SmolLM 2) à 128K (Phi-4 Mini, Llama 3.2 3B, Gemma 3 4B), avec 32K–40K pour Gemma 3 1B et Qwen3 1.7B, mais un contexte plus long consomme aussi plus de RAM sur le téléphone ; vérifiez donc le réglage de contexte de votre application. Quand une conversation dépasse la fenêtre, le modèle perd le fil des tours précédents. Pour un chat continu nécessitant une mémoire entre sessions, le schéma pratique est : résumer périodiquement la conversation, stocker le résumé et le réinjecter comme contexte. La plupart des applications mobiles (PocketPal AI, Private LLM) font cela automatiquement.',
+            a: 'Oui pour les conversations courtes (5–10 tours), avec une qualité dégradée au-delà. Les fiches de modèle et la bibliothèque Ollama indiquent des fenêtres de contexte de 8K (SmolLM 2) à 128K (Phi-4 Mini, Llama 3.2 3B, Gemma 3 4B), avec 32K–40K pour Gemma 3 1B et Qwen3 1.7B, mais un contexte plus long consomme aussi plus de RAM sur le téléphone ; vérifiez donc le réglage de contexte de votre application. Quand une conversation dépasse la fenêtre, le modèle perd le fil des tours précédents. Pour un chat continu nécessitant une mémoire entre sessions, le schéma pratique est : résumer périodiquement la conversation, stocker le résumé et le réinjecter comme contexte. La plupart des applications mobiles (PocketPal AI, Private LLM) font cela automatiquement ; LLM Farm nécessite une configuration manuelle.',
           },
           {
             q: 'Ces modèles fonctionnent-ils avec la saisie vocale ?',
@@ -3389,7 +3405,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Les modèles mobiles seront-ils encore utiles en 2027 ?',
-            a: 'Oui, mais les noms de modèles spécifiques changeront. La frontière des petits LLMs mobiles évolue environ tous les 6–9 mois — d\'ici Q4 2026, il y aura probablement de nouveaux modèles ~3B surpassant Phi-4 Mini, et d\'ici mi-2027, la classe 1B–2B fera probablement ce que font les 3B–4B aujourd\'hui. La catégorie ne devient pas obsolète ; les recommandations spécifiques changent. Consultez cet article (rafraîchissement prévu le 2027-06-12) pour la prochaine génération.',
+            a: 'Oui, mais les noms de modèles spécifiques changeront. Des familles plus récentes comme Gemma 4, Qwen3.5, Granite 4.2 et Ministral 3 figurent déjà sur cette page ; PromptQuorum ne les a pas testées. La catégorie ne devient pas obsolète ; les recommandations spécifiques changent.',
           },
           { q: "Existe-t-il un Gemma plus récent que Gemma 3 pour les téléphones ?", a: "Oui. Selon [l'annonce de Google](https://blog.google/innovation-and-ai/technology/developers-tools/gemma-4/), Google a publié Gemma 4, qui comprend les petits modèles E2B et E4B conçus pour les téléphones et autres appareils embarqués. Cette page compare Gemma 3, et PromptQuorum n'a pas testé Gemma 4 E2B ni E4B." },
           {
@@ -3403,6 +3419,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             q: 'Pourquoi Gemma 4 E2B pèse-t-il 4.6 Go alors que c\'est un modèle « 2B » ?',
             a: 'Le « E » signifie paramètres effectifs : Google décrit E2B et E4B par les paramètres actifs pendant l\'inférence, pas par la taille du fichier. La bibliothèque Ollama liste gemma4:e2b dès 4.6 Go et gemma4:e4b dès 6.6 Go ; comparez donc à la RAM de votre téléphone la taille du fichier, pas le nom.',
+          },
+          {
+            q: 'Quels petits modèles remplacent ceux de Liquid AI sur un téléphone ?',
+            a: 'Liquid AI publie [LFM3-1.7B](https://huggingface.co/LiquidAI/LFM3-1.7B), un modèle uniquement texte qui, selon sa fiche, occupe environ 1 Go de mémoire en 4 bits et utilise la licence LFM Open License v1.0. Les alternatives de taille proche sur cette page sont Qwen3 1.7B et SmolLM 2 1.7B. PromptQuorum n\'a pas testé LFM3.',
           },
         ],
       },
@@ -3787,7 +3807,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Qwen3.5（Alibaba Qwen）：** ネイティブのマルチモーダル（テキストと画像）で、モデルカードによれば201の言語と方言に対応し、Ollamaによれば256Kのコンテキストウィンドウを持ちます。モデルカードには、パラメータ規模を踏まえ、小型モデルはプロトタイピング、タスク特化のファインチューニング、その他の研究・開発用途を想定していると記載されています。',
           '**Granite 4.2 3B（IBM）：** テキスト専用の3Bモデルで、思考モードを内蔵し、ネイティブで128Kのコンテキストに対応し、Apache 2.0ライセンスです。モデルカードには、英語、ドイツ語、スペイン語、フランス語、日本語、ポルトガル語、アラビア語、韓国語、中国語など12言語がテスト済みと記載されています。Ollamaでは`granite4.2:3b`を使います。タグだけの`granite4`は旧世代のGranite 4.0です。',
           '**Ministral 3 3B（Mistral AI）：** 3.4Bの言語モデルと0.4Bのビジョンエンコーダーで構成され、画像入力、256Kのコンテキストウィンドウ、Apache 2.0ライセンスに対応します。モデルカードには、英語、フランス語、スペイン語、ドイツ語、イタリア語、ポルトガル語、オランダ語、中国語、日本語、韓国語、アラビア語が記載されています。',
-          '**お使いのスマートフォンに合うか：** いずれも上のティア別の表には含まれていません。ファイルサイズだけで見ると、Qwen3.5 0.8B（約1.2 GB）はRAM 6 GBのティア、2 GB〜3 GBのダウンロード（Granite 4.2 3B、Qwen3.5 2Bと4B、Ministral 3 3B）はRAM 8 GBのティアに当たります。Gemma 4 E2B（4.6 GB〜）とE4B（6.6 GB〜）は8 GBのスマートフォンでは余裕が少ないため、RAM 12 GBの機種のほうが無難です。これらはファイルサイズからの推定で、実測ではありません。',
+          '**お使いのスマートフォンに合うか：** いずれも上のティア別の表には含まれていません。ファイルサイズだけで見ると、Qwen3.5 0.8B（約1.2 GB）はRAM 6 GBのティア、2.2 GB〜3.3 GBのダウンロード（Granite 4.2 3B、Qwen3.5 2Bと4B、Ministral 3 3B）はRAM 8 GBのティアに当たります。Gemma 4 E2B（4.6 GB〜）とE4B（6.6 GB〜）は8 GBのスマートフォンでは余裕が少ないため、RAM 12 GBの機種のほうが無難です。これらはファイルサイズからの推定で、実測ではありません。',
         ],
         columns: ['モデル', 'サイズ', 'コンテキスト', '入力', 'ライセンス', 'Ollamaのダウンロード'],
         rows: [
@@ -3799,7 +3819,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'tip',
-            text: '表のサイズは、各タグについてOllamaが掲載している最小のダウンロードです。画像や音声の入力に対応するモデルは、同じパラメータ数のテキスト専用モデルより大きくなる場合があります。ダウンロードする前に必ずファイルサイズを確認してください。',
+            text: '表のサイズは、e2bや2bのような短いタグについてOllamaが掲載している最小値です。量子化の種類を指定した別名のタグは、これより小さい場合があります。画像や音声の入力に対応するモデルは、同じパラメータ数のテキスト専用モデルより大きくなる場合があります。ダウンロードする前に必ずファイルサイズを確認してください。',
           },
         ],
       },
@@ -4013,7 +4033,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'モバイルモデルはマルチターンの会話に対応できますか？',
-            a: '短い会話（5〜10ターン）にはYes、その後は品質が低下します。モデルカードとOllamaライブラリには、SmolLM 2の8KからPhi-4 Mini、Llama 3.2 3B、Gemma 3 4Bの128Kまで、Gemma 3 1BとQwen3 1.7Bは32K〜40Kのコンテキストウィンドウが記載されています。ただしコンテキストが長いほどスマートフォンのRAMも多く使うため、アプリのコンテキスト設定を確認してください。会話がウィンドウを超えると、モデルは以前のターンを見失います。セッションを超えたメモリが必要な継続的なチャットのための実用的なパターンは：定期的に会話を要約し、要約を保存し、コンテキストとして返すことです。ほとんどのモバイルアプリ（PocketPal AI、Private LLM）はこれを自動的に行います；LLM Farmは手動設定が必要です。',
+            a: '短い会話（5〜10ターン）なら対応できますが、それ以降は品質が低下します。モデルカードとOllamaライブラリには、SmolLM 2の8KからPhi-4 Mini、Llama 3.2 3B、Gemma 3 4Bの128Kまで、Gemma 3 1BとQwen3 1.7Bは32K〜40Kのコンテキストウィンドウが記載されています。ただしコンテキストが長いほどスマートフォンのRAMも多く使うため、アプリのコンテキスト設定を確認してください。会話がウィンドウを超えると、モデルは以前のターンを見失います。セッションを超えたメモリが必要な継続的なチャットのための実用的なパターンは：定期的に会話を要約し、要約を保存し、コンテキストとして返すことです。ほとんどのモバイルアプリ（PocketPal AI、Private LLM）はこれを自動的に行います；LLM Farmは手動設定が必要です。',
           },
           {
             q: 'これらのモデルは音声入力で使えますか？',
@@ -4065,7 +4085,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'モバイルモデルは2027年でもまだ有用ですか？',
-            a: 'はい、ただし具体的なモデル名は変わります。モバイルの小型LLMフロンティアは約6〜9ヶ月ごとに動きます — 2026年Q4には新しい~3Bモデルが登場してPhi-4 Miniを上回る可能性が高く、2027年半ばには1B〜2Bクラスが今日の3B〜4Bモデルがすることをするようになるでしょう。このカテゴリーは廃れません；具体的な選択が変わります。次世代のラインナップについては（次回更新予定：2027-06-12）このArticleを再確認してください。',
+            a: 'はい、ただし具体的なモデル名は変わります。Gemma 4、Qwen3.5、Granite 4.2、Ministral 3などの新しい小型モデル系列は、このページですでに紹介しています。PromptQuorumはこれらをテストしていません。このカテゴリーは廃れません。具体的な選択が入れ替わります。',
           },
           { q: "スマートフォン向けにGemma 3より新しいGemmaはありますか？", a: "はい。[Googleの発表](https://blog.google/innovation-and-ai/technology/developers-tools/gemma-4/)によれば、GoogleはGemma 4を公開しており、スマートフォンなどのエッジデバイス向けの小型モデルE2BとE4Bが含まれています。このページはGemma 3を比較したもので、PromptQuorumはGemma 4のE2BとE4Bをテストしていません。" },
           {
@@ -4079,6 +4099,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             q: 'Gemma 4 E2Bは「2B」モデルなのに、なぜダウンロードが4.6 GBなのですか？',
             a: '「E」はeffective（実効）パラメータの意味です。GoogleはE2BとE4Bを、ファイルサイズではなく推論時に有効になるパラメータ数で説明しています。Ollamaライブラリではgemma4:e2bが4.6 GB〜、gemma4:e4bが6.6 GB〜と掲載されています。名前ではなくファイルサイズをスマートフォンのRAMと比べてください。',
+          },
+          {
+            q: 'スマートフォンでLiquid AIの代わりになる小型モデルはありますか？',
+            a: 'Liquid AIは[LFM3-1.7B](https://huggingface.co/LiquidAI/LFM3-1.7B)を公開しています。モデルカードによると、テキスト専用で、4ビットでは約1 GBのメモリを使い、ライセンスはLFM Open License v1.0です。このページで同程度の大きさの代替候補はQwen3 1.7BとSmolLM 2 1.7Bです。PromptQuorumはLFM3をテストしていません。',
           },
         ],
       },
@@ -4220,7 +4244,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**量化来源：** 六款模型均可在Hugging Face以及PocketPal AI / MLC Chat / LM Studio上获取Q4_K_M GGUF格式。',
           '**下载大小（Q4_K_M，MB）：** Gemma 3 1B约720、Qwen3 1.7B约1,100、SmolLM 2约1,100、Llama 3.2 3B约2,200、Phi-4 Mini约2,700、Gemma 3 4B约2,900——见下方大小对照表。',
           '**未纳入速度对比的较新模型：** SmolLM 3（3B，Hugging Face，2025年7月）和Gemma 3n（E2B / E4B，Google）。图像输入：六款模型中仅Gemma 3 4B支持。',
-          '**最新的小型模型（Ollama 模型库，PromptQuorum 未测试）：** Gemma 4 E2B/E4B（起 4.6 / 6.6 GB）、Qwen3.5 0.8B/2B/4B（起 1.2 / 2.7 / 3.3 GB）、Granite 4.2 3B（2.2 GB）、Ministral 3 3B（3.0 GB）。',
+          '**最新的小型模型（Ollama 模型库，PromptQuorum 未测试）：** Gemma 4 E2B/E4B（4.6 / 6.6 GB 起）、Qwen3.5 0.8B/2B/4B（1.2 / 2.7 / 3.3 GB 起）、Granite 4.2 3B（2.2 GB）、Ministral 3 3B（3.0 GB）。',
         ],
       },
       whichModel: {
@@ -4463,19 +4487,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Qwen3.5（Alibaba Qwen）：** 原生多模态（文本和图像），模型卡称支持 201 种语言和方言，Ollama 标明上下文窗口为 256K。模型卡说明，鉴于参数规模，小型模型主要用于原型开发、针对特定任务的微调以及其他研究或开发用途。',
           '**Granite 4.2 3B（IBM）：** 仅支持文本的 3B 模型，内置思考模式，原生上下文为 128K，采用 Apache 2.0 许可证。模型卡列出了 12 种经过测试的语言，包括英语、德语、西班牙语、法语、日语、葡萄牙语、阿拉伯语、韩语和中文。在 Ollama 中请使用 `granite4.2:3b`；不带版本的 `granite4` 标签对应较早的 Granite 4.0 系列。',
           '**Ministral 3 3B（Mistral AI）：** 由 3.4B 语言模型和 0.4B 视觉编码器组成，支持图像输入，上下文窗口为 256K，采用 Apache 2.0 许可证。模型卡列出的语言有英语、法语、西班牙语、德语、意大利语、葡萄牙语、荷兰语、中文、日语、韩语和阿拉伯语。',
-          '**能否装进您的手机：** 它们都不在上面的分档表中。仅按文件大小估算，Qwen3.5 0.8B（约 1.2 GB）属于 6 GB RAM 档，2 GB 至 3 GB 的下载（Granite 4.2 3B、Qwen3.5 2B 和 4B、Ministral 3 3B）属于 8 GB RAM 档。Gemma 4 E2B（起 4.6 GB）和 E4B（起 6.6 GB）在 8 GB 手机上余量很小，12 GB RAM 的手机更稳妥。这些是根据文件大小做出的估计，不是实测。',
+          '**能否装进您的手机：** 它们都不在上面的分档表中。仅按文件大小估算，Qwen3.5 0.8B（约 1.2 GB）属于 6 GB RAM 档，2.2 GB 至 3.3 GB 的下载（Granite 4.2 3B、Qwen3.5 2B 和 4B、Ministral 3 3B）属于 8 GB RAM 档。Gemma 4 E2B（4.6 GB 起）和 E4B（6.6 GB 起）在 8 GB 手机上余量很小，12 GB RAM 的手机更稳妥。这些是根据文件大小做出的估计，不是实测。',
         ],
         columns: ['模型', '规格', '上下文', '输入', '许可证', 'Ollama 下载'],
         rows: [
-          { '模型': 'Gemma 4', '规格': 'E2B、E4B（另有 12B、26B、31B）', '上下文': '128K（E2B、E4B）', '输入': '文本、图像、音频（E2B、E4B）', '许可证': 'Apache 2.0', 'Ollama 下载': 'e2b 起 4.6 GB，e4b 起 6.6 GB' },
-          { '模型': 'Qwen3.5', '规格': '0.8B、2B、4B（另有 9B 至 122B）', '上下文': '256K', '输入': '文本、图像', '许可证': 'Apache 2.0', 'Ollama 下载': '0.8b 起 1.2 GB，2b 起 2.7 GB，4b 起 3.3 GB' },
+          { '模型': 'Gemma 4', '规格': 'E2B、E4B（另有 12B、26B、31B）', '上下文': '128K（E2B、E4B）', '输入': '文本、图像、音频（E2B、E4B）', '许可证': 'Apache 2.0', 'Ollama 下载': 'e2b 4.6 GB 起，e4b 6.6 GB 起' },
+          { '模型': 'Qwen3.5', '规格': '0.8B、2B、4B（另有 9B 至 122B）', '上下文': '256K', '输入': '文本、图像', '许可证': 'Apache 2.0', 'Ollama 下载': '0.8b 1.2 GB 起，2b 2.7 GB 起，4b 3.3 GB 起' },
           { '模型': 'Granite 4.2', '规格': '3B（另有 8B、30B）', '上下文': '128K', '输入': '文本', '许可证': 'Apache 2.0', 'Ollama 下载': '3b：2.2 GB' },
           { '模型': 'Ministral 3', '规格': '3B（另有 8B、14B）', '上下文': '256K', '输入': '文本、图像', '许可证': 'Apache 2.0', 'Ollama 下载': '3b：3.0 GB' },
         ],
         callouts: [
           {
             type: 'tip',
-            text: '表中的大小是 Ollama 为每个标签列出的最小下载文件。支持图像或音频输入的模型，可能比参数量相同的纯文本模型更大，因此下载前请务必先查看文件大小。',
+            text: '表中的大小是 Ollama 为 e2b、2b 这类短标签列出的最小值；单独命名的量化标签可能更小。支持图像或音频输入的模型，可能比参数量相同的纯文本模型更大，因此下载前请务必先查看文件大小。',
           },
         ],
       },
@@ -4741,7 +4765,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '移动端模型在2027年还有用吗？',
-            a: '有用，但具体型号名称会变化。移动小型LLM前沿大约每6–9个月移动一次——到2026年Q4可能出现超越Phi-4 Mini的新~3B模型，到2027年中期1B–2B类可能达到今天3B–4B模型的水平。这个类别不会过时；具体推荐会更新。查阅此文章（下次更新预计：2027-06-12）了解下一代阵容。',
+            a: '有用，但具体型号名称会变化。本页已经列出 Gemma 4、Qwen3.5、Granite 4.2 和 Ministral 3 等较新的小型模型系列；PromptQuorum 没有测试过它们。这个类别不会过时；具体推荐会更新。',
           },
           { q: "手机上有比Gemma 3更新的Gemma吗？", a: "有。根据[Google的发布公告](https://blog.google/innovation-and-ai/technology/developers-tools/gemma-4/)，Google发布了Gemma 4，其中包含面向手机和其他边缘设备的小型模型E2B和E4B。本页对比的是Gemma 3，PromptQuorum未测试Gemma 4的E2B和E4B。" },
           {
@@ -4754,7 +4778,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Gemma 4 E2B 是“2B”模型，为什么下载文件有 4.6 GB？',
-            a: '“E”代表有效参数：Google 按推理时激活的参数来描述 E2B 和 E4B，而不是按文件大小。Ollama 模型库列出 gemma4:e2b 起 4.6 GB、gemma4:e4b 起 6.6 GB，因此请用文件大小而不是名称去对照手机 RAM。',
+            a: '“E”代表有效参数：Google 按推理时激活的参数来描述 E2B 和 E4B，而不是按文件大小。Ollama 模型库列出 gemma4:e2b 4.6 GB 起、gemma4:e4b 6.6 GB 起，因此请用文件大小而不是名称去对照手机 RAM。',
+          },
+          {
+            q: '手机上有哪些小型模型可以替代 Liquid AI 的模型？',
+            a: 'Liquid AI 发布了 [LFM3-1.7B](https://huggingface.co/LiquidAI/LFM3-1.7B)。模型卡称它是纯文本模型，4 位量化时约占用 1 GB 内存，采用 LFM Open License v1.0。本页中大小相近的替代选择是 Qwen3 1.7B 和 SmolLM 2 1.7B。PromptQuorum 没有测试过 LFM3。',
           },
         ],
       },
@@ -5025,7 +5053,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'qwen-2-5',
         title: 'Qwen3 1.7B: أفضل نموذج هاتف متعدد اللغات',
         content: [
-          'نموذج Qwen3 1.7B من Alibaba تذكر بطاقة النموذج دعمه لأكثر من 100 لغة ولهجة — بما فيها العربية والصينية والصينية التقليدية واليابانية والكورية والألمانية والفرنسية والإسبانية والبرتغالية والروسية. يُنتج ترجمات وردودًا بالعربية ولغات أخرى أجود بكثير من النماذج ذات التوجه الغربي.',
+          'تذكر بطاقة نموذج Qwen3 1.7B من Alibaba دعمه لأكثر من 100 لغة ولهجة — بما فيها العربية والصينية والصينية التقليدية واليابانية والكورية والألمانية والفرنسية والإسبانية والبرتغالية والروسية. يُنتج ترجمات وردودًا بالعربية ولغات أخرى أجود بكثير من النماذج ذات التوجه الغربي.',
           '**حجم الذاكرة (Q4_K_M):** ~1.1 جيجابايت. يعمل بشكل مريح على هواتف بذاكرة RAM 6 جيجابايت.',
           '**الأداء:** ~24–32 رمزًا/ثانية على iPhone 17 Pro — من بين الأسرع في الستة.',
           '**الأفضل في:** الترجمة، والدردشة بالعربية أو لغات آسيوية، والسفر حيث تتنقل بين لغات، وإنتاج محتوى متعدد اللغات. أقل تفوقًا من Phi-4 Mini في الاستدلال المعمق باللغة الإنجليزية.',
@@ -5080,7 +5108,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Qwen3.5 (Alibaba Qwen):** متعدد الوسائط أصلًا (نص وصورة)، ويدعم 201 لغة ولهجة وفق بطاقة النموذج، ونافذة سياق 256K وفق Ollama. تذكر بطاقة النموذج أن النماذج الصغيرة مخصصة، بحكم حجم معاملاتها، للنمذجة الأولية والضبط الدقيق لمهام محددة وأغراض البحث والتطوير الأخرى.',
           '**Granite 4.2 3B (IBM):** نموذج بحجم 3B للنص فقط، مزوّد بوضع تفكير مدمج وسياق أصلي 128K وترخيص Apache 2.0. تذكر بطاقة النموذج 12 لغة جرى اختبارها، منها الإنجليزية والألمانية والإسبانية والفرنسية واليابانية والبرتغالية والعربية والكورية والصينية. في Ollama استخدم `granite4.2:3b`؛ أما الوسم المجرد `granite4` فيشير إلى العائلة الأقدم Granite 4.0.',
           '**Ministral 3 3B (Mistral AI):** نموذج لغوي بحجم 3.4B مع مرمّز رؤية بحجم 0.4B، يدعم إدخال الصور ونافذة سياق 256K وترخيص Apache 2.0. تذكر بطاقة النموذج الإنجليزية والفرنسية والإسبانية والألمانية والإيطالية والبرتغالية والهولندية والصينية واليابانية والكورية والعربية.',
-          '**هل يناسب هاتفك؟** لا يوجد أي منها في جدول الفئات أعلاه. بالاعتماد على حجم الملف وحده، ينتمي Qwen3.5 0.8B (نحو 1.2 GB) إلى فئة 6 GB من RAM، وتنزيلات 2 GB إلى 3 GB (Granite 4.2 3B وQwen3.5 2B وكذلك 4B وMinistral 3 3B) إلى فئة 8 GB من RAM. يترك Gemma 4 E2B (من 4.6 GB) وE4B (من 6.6 GB) هامشًا ضيقًا في هاتف بذاكرة 8 GB، لذا فالهواتف ذات 12 GB من RAM أكثر أمانًا. هذه تقديرات مبنية على حجم الملف وليست قياسات.',
+          '**هل يناسب هاتفك؟** لا يوجد أي منها في جدول الفئات أعلاه. بالاعتماد على حجم الملف وحده، ينتمي Qwen3.5 0.8B (نحو 1.2 GB) إلى فئة 6 GB من RAM، وتنزيلات 2.2 GB إلى 3.3 GB (Granite 4.2 3B وQwen3.5 2B وكذلك 4B وMinistral 3 3B) إلى فئة 8 GB من RAM. يترك Gemma 4 E2B (من 4.6 GB) وE4B (من 6.6 GB) هامشًا ضيقًا في هاتف بذاكرة 8 GB، لذا فالهواتف ذات 12 GB من RAM أكثر أمانًا. هذه تقديرات مبنية على حجم الملف وليست قياسات.',
         ],
         columns: ['النموذج', 'الأحجام', 'السياق', 'المُدخلات', 'الترخيص', 'تنزيل Ollama'],
         rows: [
@@ -5092,7 +5120,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'tip',
-            text: 'الأحجام في الجدول هي أصغر تنزيل تعرضه Ollama لكل وسم. قد تكون النماذج التي تدعم إدخال الصور أو الصوت أكبر من نموذج نصي فقط بعدد المعاملات نفسه، لذا تحقق دائمًا من حجم الملف قبل التنزيل.',
+            text: 'الأحجام في الجدول هي أصغر حجم تعرضه Ollama لكل وسم قصير مثل e2b أو 2b؛ وقد تكون الوسوم المكمّمة المسمّاة بشكل منفصل أصغر. قد تكون النماذج التي تدعم إدخال الصور أو الصوت أكبر من نموذج نصي فقط بعدد المعاملات نفسه، لذا تحقق دائمًا من حجم الملف قبل التنزيل.',
           },
         ],
       },
@@ -5312,7 +5340,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'هل ستبقى نماذج الهاتف مفيدة في 2027؟',
-            a: 'نعم، لكن الأسماء المحددة ستتغير. تتحرك حدود نماذج LLM الصغيرة للهاتف نحو ~6–9 أشهر — بحلول الربع الرابع من 2026 قد تظهر نماذج ~3B جديدة تتفوق على Phi-4 Mini، وبحلول منتصف 2027 قد تصل فئة 1B–2B إلى ما تُنجزه نماذج 3B–4B اليوم. هذه الفئة لن تصبح متقادمة؛ التوصيات المحددة ستتجدد. راجع هذا المقال (التحديث التالي المتوقع: 2027-06-12) للجيل التالي.',
+            a: 'نعم، لكن الأسماء المحددة ستتغير. تعرض هذه الصفحة بالفعل عائلات صغيرة أحدث مثل Gemma 4 وQwen3.5 وGranite 4.2 وMinistral 3، ولم تختبرها PromptQuorum. هذه الفئة لن تصبح متقادمة؛ التوصيات المحددة ستتجدد.',
           },
           { q: "هل يوجد Gemma أحدث من Gemma 3 للهواتف؟", a: "نعم. وفقًا لـ[إعلان Google](https://blog.google/innovation-and-ai/technology/developers-tools/gemma-4/)، أصدرت Google نموذج Gemma 4 الذي يتضمن النموذجين الصغيرين E2B وE4B المصمَّمين للهواتف والأجهزة الطرفية الأخرى. تقارن هذه الصفحة Gemma 3، ولم تختبر PromptQuorum النموذجين Gemma 4 E2B وE4B." },
           {
@@ -5326,6 +5354,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             q: 'لماذا يبلغ تنزيل Gemma 4 E2B حجم 4.6 GB رغم أنه نموذج «2B»؟',
             a: 'يرمز الحرف «E» إلى المعاملات الفعّالة: تصف Google النموذجين E2B وE4B بالمعاملات النشطة أثناء الاستدلال لا بحجم الملف. تعرض مكتبة Ollama النموذج gemma4:e2b من 4.6 GB وgemma4:e4b من 6.6 GB، فقارن بذاكرة RAM في هاتفك حجم الملف لا الاسم.',
+          },
+          {
+            q: 'ما النماذج الصغيرة البديلة عن نماذج Liquid AI على الهاتف؟',
+            a: 'تنشر Liquid AI نموذج [LFM3-1.7B](https://huggingface.co/LiquidAI/LFM3-1.7B)، وهو نموذج نصي فقط تذكر بطاقته أنه يستهلك نحو 1 GB من الذاكرة بدقة 4 بت ويخضع لترخيص LFM Open License v1.0. البدائل المقاربة في الحجم في هذه الصفحة هي Qwen3 1.7B وSmolLM 2 1.7B. لم تختبر PromptQuorum نموذج LFM3.',
           },
         ],
       },
@@ -5641,7 +5673,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'tip',
-            text: 'SmolLM 2 1.7B는 모바일 오프라인 음성 어시스턴트에 가장 적합한 조합입니다. 높은 토큰/초는 중급 하드웨어에서도 음성 응답 시간을 ~1.5초 지각 임계값 이하로 유지합니다.',
+            text: 'SmolLM 2 1.7B는 모바일 오프라인 음성 어시스턴트에 가장 적합한 조합입니다. 높은 토큰/초는 중급 하드웨어에서도 음성 응답 시간을 ~1.5초 지각 임계값 이하로 유지합니다. 전체 구성은 [스마트폰에서 로컬 음성 어시스턴트 만들기](/ko/power-local-llm/voice-assistant-local-mobile-offline)를 참고하십시오.',
           },
         ],
         image: '/images/mobile-llm-models-phi4-gemma-smollm-speed-chart-hero-ko.webp',
@@ -5683,7 +5715,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'tip',
-            text: 'Llama 3.2 3B는 이 그룹에서 온디바이스 에이전트 워크플로우에 충분히 안정적인 도구 호출 지원을 갖춘 유일한 모델입니다. Phi-4 Mini와 SmolLM 2도 기술적으로 도구 호출이 가능하지만 2026년 프로덕션 준비가 된 것은 Llama 3.2 3B뿐입니다.',
+            text: 'Llama 3.2 3B는 이 그룹에서 온디바이스 에이전트 워크플로우에 충분히 안정적인 도구 호출 지원을 갖춘 유일한 모델입니다. Phi-4 Mini와 SmolLM 2도 기술적으로 도구 호출이 가능하지만 2026년 프로덕션 준비가 된 것은 Llama 3.2 3B뿐입니다. 에이전트 계층은 [MCP를 사용하는 로컬 AI 에이전트](/ko/power-local-llm/local-ai-agents-with-mcp)를 참고하십시오.',
           },
         ],
       },
@@ -5725,7 +5757,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Qwen3.5(Alibaba Qwen):** 기본적으로 멀티모달(텍스트와 이미지)이며, 모델 카드에 따르면 201개 언어와 방언을 지원하고 Ollama에 따르면 컨텍스트 윈도우는 256K입니다. 모델 카드는 파라미터 규모를 고려할 때 소형 모델이 프로토타이핑, 특정 작업용 파인튜닝, 기타 연구·개발 용도를 위한 것이라고 밝힙니다.',
           '**Granite 4.2 3B(IBM):** 텍스트 전용 3B 모델로, 내장 사고 모드와 128K 기본 컨텍스트, Apache 2.0 라이선스를 갖춥니다. 모델 카드에는 영어, 독일어, 스페인어, 프랑스어, 일본어, 포르투갈어, 아랍어, 한국어, 중국어 등 테스트된 12개 언어가 나열되어 있습니다. Ollama에서는 `granite4.2:3b`를 사용하십시오. 태그만 쓴 `granite4`는 이전 세대인 Granite 4.0입니다.',
           '**Ministral 3 3B(Mistral AI):** 3.4B 언어 모델과 0.4B 비전 인코더로 구성되며, 이미지 입력, 256K 컨텍스트 윈도우, Apache 2.0 라이선스를 갖춥니다. 모델 카드에는 영어, 프랑스어, 스페인어, 독일어, 이탈리아어, 포르투갈어, 네덜란드어, 중국어, 일본어, 한국어, 아랍어가 나열되어 있습니다.',
-          '**내 스마트폰에 맞는지:** 이 모델들은 위의 등급별 표에 없습니다. 파일 크기만 보면 Qwen3.5 0.8B(약 1.2 GB)는 RAM 6 GB 등급에, 2 GB~3 GB 다운로드(Granite 4.2 3B, Qwen3.5 2B와 4B, Ministral 3 3B)는 RAM 8 GB 등급에 해당합니다. Gemma 4 E2B(4.6 GB부터)와 E4B(6.6 GB부터)는 8 GB 스마트폰에서 여유가 적으므로 RAM 12 GB 기기가 더 안전합니다. 이는 파일 크기에서 낸 추정치이며 실측이 아닙니다.',
+          '**내 스마트폰에 맞는지:** 이 모델들은 위의 등급별 표에 없습니다. 파일 크기만 보면 Qwen3.5 0.8B(약 1.2 GB)는 RAM 6 GB 등급에, 2.2 GB~3.3 GB 다운로드(Granite 4.2 3B, Qwen3.5 2B와 4B, Ministral 3 3B)는 RAM 8 GB 등급에 해당합니다. Gemma 4 E2B(4.6 GB부터)와 E4B(6.6 GB부터)는 8 GB 스마트폰에서 여유가 적으므로 RAM 12 GB 기기가 더 안전합니다. 이는 파일 크기에서 낸 추정치이며 실측이 아닙니다.',
         ],
         columns: ['모델', '크기', '컨텍스트', '입력', '라이선스', 'Ollama 다운로드'],
         rows: [
@@ -5737,7 +5769,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'tip',
-            text: '표의 크기는 Ollama가 각 태그에 대해 표시하는 가장 작은 다운로드입니다. 이미지나 오디오 입력을 지원하는 모델은 파라미터 수가 같은 텍스트 전용 모델보다 클 수 있으므로, 다운로드하기 전에 항상 파일 크기를 확인하십시오.',
+            text: '표의 크기는 e2b, 2b 같은 짧은 태그에 대해 Ollama가 표시하는 가장 작은 값입니다. 별도로 이름 붙은 양자화 태그는 이보다 작을 수 있습니다. 이미지나 오디오 입력을 지원하는 모델은 파라미터 수가 같은 텍스트 전용 모델보다 클 수 있으므로, 다운로드하기 전에 항상 파일 크기를 확인하십시오.',
           },
         ],
       },
@@ -5951,7 +5983,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '모바일 모델이 다회전 대화를 처리할 수 있습니까?',
-            a: '네, 짧은 대화(5–10 턴)에는 가능하며 이후 품질이 저하됩니다. 모델 카드와 Ollama 라이브러리에는 SmolLM 2의 8K부터 Phi-4 Mini, Llama 3.2 3B, Gemma 3 4B의 128K까지, Gemma 3 1B와 Qwen3 1.7B는 32K~40K의 컨텍스트 윈도우가 표시되어 있습니다. 다만 컨텍스트가 길수록 스마트폰 RAM도 더 쓰므로 앱의 컨텍스트 설정을 확인하십시오. 대부분의 모바일 앱(PocketPal AI, Private LLM)이 대화 요약을 자동으로 수행합니다.',
+            a: '네, 짧은 대화(5–10 턴)에는 가능하며 이후 품질이 저하됩니다. 모델 카드와 Ollama 라이브러리에는 SmolLM 2의 8K부터 Phi-4 Mini, Llama 3.2 3B, Gemma 3 4B의 128K까지, Gemma 3 1B와 Qwen3 1.7B는 32K~40K의 컨텍스트 윈도우가 표시되어 있습니다. 다만 컨텍스트가 길수록 스마트폰 RAM도 더 쓰므로 앱의 컨텍스트 설정을 확인하십시오. 대화가 윈도우를 넘으면 모델은 이전 턴을 놓칩니다. 세션을 넘는 기억이 필요하면 대화를 주기적으로 요약해 저장한 뒤 컨텍스트로 다시 전달하십시오. 대부분의 모바일 앱(PocketPal AI, Private LLM)은 이를 자동으로 수행하며, LLM Farm은 수동 설정이 필요합니다.',
           },
           {
             q: '이 모델들이 음성 입력과 함께 작동합니까?',
@@ -6003,7 +6035,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '모바일 모델이 2027년에도 유용하겠습니까?',
-            a: '네, 하지만 특정 모델 이름은 바뀔 것입니다. 소형 LLM의 최전선은 약 6–9개월마다 이동합니다. 카테고리는 구식이 되지 않습니다; 특정 추천이 바뀝니다. 다음 업데이트는 2027-06-12에 확인하십시오.',
+            a: '네, 하지만 특정 모델 이름은 바뀔 것입니다. Gemma 4, Qwen3.5, Granite 4.2, Ministral 3 같은 최신 소형 모델 계열은 이 페이지에 이미 정리되어 있으며, PromptQuorum은 이들을 테스트하지 않았습니다. 카테고리는 구식이 되지 않으며 특정 추천이 바뀝니다.',
           },
           { q: "스마트폰용으로 Gemma 3보다 새로운 Gemma가 있나요?", a: "네. [Google의 발표](https://blog.google/innovation-and-ai/technology/developers-tools/gemma-4/)에 따르면 Google은 스마트폰과 기타 엣지 기기를 위한 소형 모델 E2B와 E4B가 포함된 Gemma 4를 출시했습니다. 이 페이지는 Gemma 3를 비교한 것이며, PromptQuorum은 Gemma 4 E2B와 E4B를 테스트하지 않았습니다." },
           {
@@ -6017,6 +6049,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             q: 'Gemma 4 E2B는 "2B" 모델인데 왜 다운로드가 4.6 GB입니까?',
             a: '"E"는 유효(effective) 파라미터를 뜻합니다. Google은 E2B와 E4B를 파일 크기가 아니라 추론 중 활성화되는 파라미터로 설명합니다. Ollama 라이브러리는 gemma4:e2b를 4.6 GB부터, gemma4:e4b를 6.6 GB부터 표시합니다. 이름이 아니라 파일 크기를 스마트폰 RAM과 비교하십시오.',
+          },
+          {
+            q: '스마트폰에서 Liquid AI 모델을 대신할 소형 모델은 무엇입니까?',
+            a: 'Liquid AI는 [LFM3-1.7B](https://huggingface.co/LiquidAI/LFM3-1.7B)를 공개합니다. 모델 카드에 따르면 텍스트 전용 모델로, 4비트에서 약 1 GB의 메모리를 사용하며 LFM Open License v1.0을 적용합니다. 이 페이지에서 크기가 비슷한 대안은 Qwen3 1.7B와 SmolLM 2 1.7B입니다. PromptQuorum은 LFM3를 테스트하지 않았습니다.',
           },
         ],
       },
@@ -6051,9 +6087,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       '@context': 'https://schema.org',
       '@type': 'BreadcrumbList',
       itemListElement: [
-        { '@type': 'ListItem', position: 1, name: '홈', item: '[www.promptquorum.com/ko](https://www.promptquorum.com/ko)' },
-        { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: '[www.promptquorum.com/ko/power-local-llm](https://www.promptquorum.com/ko/power-local-llm)' },
-        { '@type': 'ListItem', position: 3, name: '2026년 모바일 LLM 최고 모델', item: '[www.promptquorum.com/ko/power-local-llm/mobile-llm-models-phi4-gemma-smollm](https://www.promptquorum.com/ko/power-local-llm/mobile-llm-models-phi4-gemma-smollm)' },
+        { '@type': 'ListItem', position: 1, name: '홈', item: 'https://www.promptquorum.com/ko' },
+        { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/ko/power-local-llm' },
+        { '@type': 'ListItem', position: 3, name: '2026년 모바일 LLM 최고 모델', item: 'https://www.promptquorum.com/ko/power-local-llm/mobile-llm-models-phi4-gemma-smollm' },
       ],
     },
   },
