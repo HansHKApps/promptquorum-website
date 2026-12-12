@@ -2009,6 +2009,11 @@
     "urlSlug": "chocky-review",
     "url": "/power-local-llm/chocky-review"
   },
+  "vanta-client": {
+    "cluster": "power-local-llm",
+    "urlSlug": "vanta-client-review",
+    "url": "/power-local-llm/vanta-client-review"
+  },
   "diffusionbear": {
     "cluster": "power-local-llm",
     "urlSlug": "diffusionbear-review",

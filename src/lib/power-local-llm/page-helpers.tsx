@@ -1221,6 +1221,7 @@ const HUB_THEMES: Array<{
       'google-ai-edge-gallery-review',
       'off-grid-ai-review',
       'chocky-review',
+      'vanta-client-review',
       'paios-review',
       'toolneuron-review',
       'localai-apexcreator-review',

@@ -8,7 +8,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-11-13',
-    dateModified: '2026-11-13',
+    dateModified: '2026-12-12',
     last_full_refresh: '2026-11-13',
     next_refresh_due: '2027-05-13',
     theme: 'Mobile & Edge LLMs',
@@ -966,6 +966,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Also runs models on phone': 'Yes, MLX models',
           },
           {
+            'App': '[Vanta](/power-local-llm/vanta-client-review)',
+            'Connects to': 'Ollama, LM Studio, llama.cpp, vLLM',
+            'Also runs models on phone': 'Yes, GGUF and MLX',
+          },
+          {
             App: '[Enchanted](/power-local-llm/enchanted-review)',
             'Connects to': 'Ollama only',
             'Also runs models on phone': 'No',
@@ -1386,7 +1391,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   de: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-11-13',
-    dateModified: '2026-11-13',
+    dateModified: '2026-12-12',
     last_full_refresh: '2026-11-13',
     next_refresh_due: '2027-05-13',
     theme: 'Mobile & Edge LLMs',
@@ -2344,6 +2349,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Lokale Modelle am Telefon': 'Ja, MLX-Modelle',
           },
           {
+            'App': '[Vanta](/de/power-local-llm/vanta-client-review)',
+            'Verbindet mit': 'Ollama, LM Studio, llama.cpp, vLLM',
+            'Lokale Modelle am Telefon': 'Ja, GGUF und MLX',
+          },
+          {
             'App': '[Enchanted](/de/power-local-llm/enchanted-review)',
             'Verbindet mit': 'Nur Ollama',
             'Lokale Modelle am Telefon': 'Nein',
@@ -2764,7 +2774,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   fr: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-11-13',
-    dateModified: '2026-11-13',
+    dateModified: '2026-12-12',
     last_full_refresh: '2026-11-13',
     next_refresh_due: '2027-05-13',
     theme: 'Mobile & Edge LLMs',
@@ -3722,6 +3732,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Modèles aussi sur le téléphone': 'Oui, modèles MLX',
           },
           {
+            'Application': '[Vanta](/fr/power-local-llm/vanta-client-review)',
+            'Se connecte à': 'Ollama, LM Studio, llama.cpp, vLLM',
+            'Modèles aussi sur le téléphone': 'Oui, GGUF et MLX',
+          },
+          {
             'Application': '[Enchanted](/fr/power-local-llm/enchanted-review)',
             'Se connecte à': 'Ollama uniquement',
             'Modèles aussi sur le téléphone': 'Non',
@@ -4142,7 +4157,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   ja: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-11-13',
-    dateModified: '2026-11-13',
+    dateModified: '2026-12-12',
     last_full_refresh: '2026-11-13',
     next_refresh_due: '2027-05-13',
     theme: 'Mobile & Edge LLMs',
@@ -5100,6 +5115,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'スマホ上でもモデルを動かせるか': 'はい、MLXモデル',
           },
           {
+            'アプリ': '[Vanta](/ja/power-local-llm/vanta-client-review)',
+            '接続先': 'Ollama, LM Studio, llama.cpp, vLLM',
+            'スマホ上でもモデルを動かせるか': 'はい、GGUFとMLX',
+          },
+          {
             'アプリ': '[Enchanted](/ja/power-local-llm/enchanted-review)',
             '接続先': 'Ollamaのみ',
             'スマホ上でもモデルを動かせるか': 'いいえ',
@@ -5520,7 +5540,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   zh: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-11-13',
-    dateModified: '2026-11-13',
+    dateModified: '2026-12-12',
     last_full_refresh: '2026-11-13',
     next_refresh_due: '2027-05-13',
     theme: 'Mobile & Edge LLMs',
@@ -6190,6 +6210,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         columns: ['应用', '连接到', '是否也能在手机上运行模型'],
         rows: [
           { '应用': '[Reins](/zh/power-local-llm/reins-review)', '连接到': 'Ollama、LM Studio、OpenAI兼容接口', '是否也能在手机上运行模型': '能，MLX模型' },
+          {
+            '应用': '[Vanta](/zh/power-local-llm/vanta-client-review)',
+            '连接到': 'Ollama, LM Studio, llama.cpp, vLLM',
+            '是否也能在手机上运行模型': '是，GGUF和MLX',
+          },
           { '应用': '[Enchanted](/zh/power-local-llm/enchanted-review)', '连接到': '仅Ollama', '是否也能在手机上运行模型': '不能' },
           { '应用': '[OpenClient](/zh/power-local-llm/openclient-review)', '连接到': 'Ollama、LiteLLM、OpenAI兼容接口', '是否也能在手机上运行模型': '不能' },
           { '应用': '[Chapper](/zh/power-local-llm/chapper-review)', '连接到': 'LM Studio、Ollama、llama.cpp服务器', '是否也能在手机上运行模型': '能，$4.99附加包' },
@@ -6456,7 +6481,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   es: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-11-13',
-    dateModified: '2026-11-13',
+    dateModified: '2026-12-12',
     last_full_refresh: '2026-11-13',
     next_refresh_due: '2027-05-13',
     theme: 'Mobile & Edge LLMs',
@@ -7414,6 +7439,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'También ejecuta modelos en el teléfono': 'Sí, modelos MLX',
           },
           {
+            'App': '[Vanta](/es/power-local-llm/vanta-client-review)',
+            'Se conecta a': 'Ollama, LM Studio, llama.cpp, vLLM',
+            'También ejecuta modelos en el teléfono': 'Sí, GGUF y MLX',
+          },
+          {
             'App': '[Enchanted](/es/power-local-llm/enchanted-review)',
             'Se conecta a': 'Solo Ollama',
             'También ejecuta modelos en el teléfono': 'No',
@@ -7834,7 +7864,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   pt: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-11-13',
-    dateModified: '2026-11-13',
+    dateModified: '2026-12-12',
     last_full_refresh: '2026-11-13',
     next_refresh_due: '2027-05-13',
     theme: 'Mobile & Edge LLMs',
@@ -8792,6 +8822,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Também roda modelos no celular': 'Sim, modelos MLX',
           },
           {
+            'App': '[Vanta](/pt/power-local-llm/vanta-client-review)',
+            'Conecta-se a': 'Ollama, LM Studio, llama.cpp, vLLM',
+            'Também roda modelos no celular': 'Sim, GGUF e MLX',
+          },
+          {
             App: '[Enchanted](/pt/power-local-llm/enchanted-review)',
             'Conecta-se a': 'Somente Ollama',
             'Também roda modelos no celular': 'Não',
@@ -9212,7 +9247,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   ar: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-11-13',
-    dateModified: '2026-11-13',
+    dateModified: '2026-12-12',
     last_full_refresh: '2026-11-13',
     next_refresh_due: '2027-05-13',
     theme: 'Mobile & Edge LLMs',
@@ -10170,6 +10205,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'يشغّل نماذج على الهاتف أيضاً': 'نعم، نماذج MLX',
           },
           {
+            'التطبيق': '[Vanta](/ar/power-local-llm/vanta-client-review)',
+            'يتصل بـ': 'Ollama, LM Studio, llama.cpp, vLLM',
+            'يشغّل نماذج على الهاتف أيضاً': 'نعم، GGUF وMLX',
+          },
+          {
             'التطبيق': '[Enchanted](/ar/power-local-llm/enchanted-review)',
             'يتصل بـ': 'Ollama فقط',
             'يشغّل نماذج على الهاتف أيضاً': 'لا',
@@ -10590,7 +10630,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   ko: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-11-13',
-    dateModified: '2026-11-13',
+    dateModified: '2026-12-12',
     last_full_refresh: '2026-11-13',
     next_refresh_due: '2027-05-13',
     theme: 'Mobile & Edge LLMs',
@@ -11546,6 +11586,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '앱': '[Reins](/ko/power-local-llm/reins-review)',
             '연결 대상': 'Ollama, LM Studio, OpenAI 호환',
             '휴대폰에서도 모델 실행': '예, MLX 모델',
+          },
+          {
+            '앱': '[Vanta](/ko/power-local-llm/vanta-client-review)',
+            '연결 대상': 'Ollama, LM Studio, llama.cpp, vLLM',
+            '휴대폰에서도 모델 실행': '예, GGUF와 MLX',
           },
           {
             '앱': '[Enchanted](/ko/power-local-llm/enchanted-review)',
