@@ -55,7 +55,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '<strong>A Mixture of Experts (MoE) model routes each token through a few expert sub-networks, so speed follows the active parameters while memory follows the total parameters.</strong> Qwen3.6-35B-A3B has 256 experts and activates 8 routed plus 1 shared expert per token (3B of 35B parameters), according to its Hugging Face model card.',
           'A 3B-active MoE therefore generates tokens at roughly the cost of a small dense model, but its 14–37 GB download must still sit in VRAM or fast unified memory. The sizes in the table are Ollama downloads; add headroom for the context cache.',
           'Model-card benchmark scores are vendor-reported on different agent setups: SWE-bench Verified is 73.4 for Qwen3.6-35B-A3B, 70.6 for Qwen3-Coder-Next and 59.2 for GLM-4.7-Flash. Treat them as directional rather than a head-to-head; PromptQuorum did not re-run them.',
-          'Qwen4-35B-A3B is not part of the SWE-bench comparison: its model card reports results from Qwen's own evaluation setup, and PromptQuorum has not tested it.',
+          'Qwen4-35B-A3B is not part of the SWE-bench comparison: its model card reports results from Qwen\'s own evaluation setup, and PromptQuorum has not tested it.',
         ],
         columns: ['Model', 'Total / active', 'Ollama size', 'Memory tier'],
         rows: [
