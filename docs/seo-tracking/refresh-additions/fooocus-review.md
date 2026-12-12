@@ -9,3 +9,20 @@
 - ⚠️ **لا تحديث منذ 1 ديسمبر 2025: لم يشهد Fooocus أي نشاط منذ أكثر من ثلاثة أشهر وقد لا يكون قيد الصيانة. تحقق من المشروع قبل الاعتماد عليه.** **Fooocus واجهة محلية مجانية ومفتوحة المصدر لـ Stable Diffusion XL تُخفي معظم الإعدادات التقنية خلف إعدادات مسبقة، ما يجعلها أسهل واجهة محلية لتوليد الصور للب
 - ⚠️ **自 2025年12月1日 以来没有更新：Fooocus 已超过三个月没有动静，可能已无人维护。依赖它之前请先查看项目状态。** **Fooocus是一款免费开源的Stable Diffusion XL本地界面,将几乎所有技术设置都隐藏在预设背后,是最容易上手的本地图像生成UI——但原始项目目前已进入"Limited Long-Term Support(LTS)with Bug Fixes Only"(有限长期支持,仅修复漏洞)状态,自2024年8月以来未发布任何带标签的新版本。** 它最低只需4 GB VRAM(Nvidia RTX 2000/3000/4000系列)和8 GB系统内
 - ⚠️ **2025년 12월 1일 이후 업데이트가 없습니다. Fooocus은(는) 3개월 넘게 활동이 없어 유지 관리가 중단되었을 수 있습니다. 사용하기 전에 프로젝트 상태를 확인하세요.** **Fooocus는 거의 모든 기술적 설정을 프리셋 뒤에 숨긴 무료 오픈소스 Stable Diffusion XL 로컬 인터페이스로, 시작하기 가장 쉬운 로컬 이미지 생성 UI입니다 — 다만 원본 프로젝트는 현재 "Limited Long-Term Support(LTS) with Bug Fixes Only" 상태이며, 2024년 8월 이후 태그가 지
+
+## 2026-12-12 (vs HEAD~1)
+- What is the latest version of Fooocus?
+- The latest release of Fooocus on GitHub is 2.5.5, published on 12 August 2024, according to the [project Releases page](https://github.com/lllyasviel/Fooocus/releases/tag/v2.5.5) (checked 12 December 2026). PromptQuorum has not tested this version.
+- Was ist die neueste Version von Fooocus?
+- Die neueste Version von Fooocus auf GitHub ist 2.5.5, veröffentlicht am 12. August 2024, laut der [Releases-Seite des Projekts](https://github.com/lllyasviel/Fooocus/releases/tag/v2.5.5) (geprüft am 12. Dezember 2026). PromptQuorum hat diese Version nicht getestet.
+- ¿Cuál es la última versión de Fooocus?
+- La última versión de Fooocus en GitHub es la 2.5.5, publicada el 12 de agosto de 2024, según la [página de Releases del proyecto](https://github.com/lllyasviel/Fooocus/releases/tag/v2.5.5) (comprobado el 12 de diciembre de 2026). PromptQuorum no ha probado esta versión.
+- Quelle est la dernière version de Fooocus ?
+- La dernière version de Fooocus sur GitHub est la 2.5.5, publiée le 12 août 2024, selon la [page des Releases du projet](https://github.com/lllyasviel/Fooocus/releases/tag/v2.5.5) (vérifié le 12 décembre 2026). PromptQuorum n'a pas testé cette version.
+- プロジェクトの[Releasesページ](https://github.com/lllyasviel/Fooocus/releases/tag/v2.5.5)によれば、GitHub上のFooocusの最新リリースは2.5.5で、2024年8月12日に公開されています（2026年12月12日確認）。PromptQuorumはこのバージョンをテストしていません。
+- Qual é a versão mais recente do Fooocus?
+- A versão mais recente do Fooocus no GitHub é a 2.5.5, publicada em 12 de agosto de 2024, segundo a [página de Releases do projeto](https://github.com/lllyasviel/Fooocus/releases/tag/v2.5.5) (verificado em 12 de dezembro de 2026). A PromptQuorum não testou esta versão.
+- ما أحدث إصدار من Fooocus؟
+- أحدث إصدار من Fooocus على GitHub هو 2.5.5، نُشر في 12 أغسطس 2024، وفقًا لـ[صفحة الإصدارات الخاصة بالمشروع](https://github.com/lllyasviel/Fooocus/releases/tag/v2.5.5) (تم التحقق في 12 ديسمبر 2026). لم تختبر PromptQuorum هذا الإصدار.
+- 根据项目的[Releases页面](https://github.com/lllyasviel/Fooocus/releases/tag/v2.5.5)，Fooocus在GitHub上的最新版本为2.5.5，发布于2024年8月12日（2026年12月12日核对）。PromptQuorum未测试此版本。
+- 프로젝트의 [Releases 페이지](https://github.com/lllyasviel/Fooocus/releases/tag/v2.5.5)에 따르면 GitHub의 Fooocus 최신 릴리스는 2024년 8월 12일에 공개된 2.5.5입니다(2026년 12월 12일 확인). PromptQuorum은 이 버전을 테스트하지 않았습니다.
