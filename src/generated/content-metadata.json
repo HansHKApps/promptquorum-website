@@ -6813,7 +6813,7 @@
       ]
     },
     "voice-assistant-local-mobile-offline": {
-      "dateModified": "2026-12-11",
+      "dateModified": "2026-12-12",
       "lastFactChecked": null,
       "publishDate": "2026-05-08",
       "hasSections": true,
@@ -6831,11 +6831,11 @@
       "images": [
         {
           "url": "/images/voice-assistant-local-mobile-offline-decision-tree-en.svg",
-          "title": "Decision tree for choosing a voice assistant path: fully on-device (iPhone WhisperKit + LLM Farm at ~0.9–1.4 sec, or Android Layla / Termux at ~1.0–2.0 sec) for privacy, versus hybrid (phone STT + home Ollama 70B, ~1.5–2.5 sec) or cloud assistant for 70B-class quality and live data."
+          "title": "Decision tree for choosing a voice assistant path: fully on-device (iPhone Shortcuts + Private LLM, or Android Layla / Termux) for privacy, versus hybrid (phone STT + home Ollama 70B) or a cloud assistant for larger models and live data. Latency and battery figures are estimates."
         },
         {
           "url": "/images/voice-assistant-local-mobile-offline-latency-budget-en.svg",
-          "title": "Speech-to-first-audio latency budget on iPhone 16 Pro: VAD detection 250 ms, Whisper STT 200 ms, LLM time-to-first-token 700 ms (54% of total, the biggest lever), TTS first audio 150 ms — total ≈1.3 seconds."
+          "title": "Estimated speech-to-first-audio budget on iPhone 16 Pro: VAD 250 ms, speech-to-text 200 ms, LLM time-to-first-token 700 ms (the largest share), first audio 150 ms; total about 1.3 seconds."
         }
       ]
     },
@@ -7916,7 +7916,7 @@
       "images": []
     },
     "gpt-engineer-review": {
-      "dateModified": "2026-11-06",
+      "dateModified": "2026-12-12",
       "lastFactChecked": null,
       "publishDate": "2026-09-11",
       "hasSections": true,
@@ -8366,7 +8366,7 @@
       "images": []
     },
     "open-interpreter-review": {
-      "dateModified": "2026-09-03",
+      "dateModified": "2026-12-12",
       "lastFactChecked": null,
       "publishDate": "2026-09-03",
       "hasSections": true,
@@ -10207,7 +10207,7 @@
       "images": []
     },
     "openhands-review": {
-      "dateModified": "2026-09-05",
+      "dateModified": "2026-12-12",
       "lastFactChecked": null,
       "publishDate": "2026-09-05",
       "hasSections": true,
@@ -15463,7 +15463,7 @@
       "images": []
     },
     "myagents-review": {
-      "dateModified": "2026-11-18",
+      "dateModified": "2026-12-12",
       "lastFactChecked": null,
       "publishDate": "2026-11-18",
       "hasSections": true,
@@ -16744,7 +16744,7 @@
       "images": []
     },
     "chinesePromptingVsEnglishPrompting": {
-      "dateModified": "2026-12-11",
+      "dateModified": "2026-12-12",
       "lastFactChecked": null,
       "publishDate": "2026-05-26",
       "hasSections": true,
@@ -16762,7 +16762,7 @@
       "images": []
     },
     "sillyTavernChineseRoleplaySetup": {
-      "dateModified": "2026-11-09",
+      "dateModified": "2026-12-12",
       "lastFactChecked": null,
       "publishDate": "2026-05-26",
       "hasSections": true,
@@ -17608,7 +17608,7 @@
       "images": []
     },
     "sglangVsVllmLocalServing": {
-      "dateModified": "2026-12-11",
+      "dateModified": "2026-12-12",
       "lastFactChecked": null,
       "publishDate": "2026-07-15",
       "hasSections": true,

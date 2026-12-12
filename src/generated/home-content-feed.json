@@ -24790,7 +24790,7 @@
     "title": "Build a Local Voice Assistant on Your Phone: Whisper + Local LLM (No Cloud) — 2026",
     "excerpt": "Fully offline voice AI on iPhone and Android in 2026. Whisper local STT + on-device LLM + Piper TTS. iPhone, Android, and hybrid setup; latency, battery, privacy.",
     "publishDate": "2026-05-08",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/power-local-llm/voice-assistant-local-mobile-offline",
     "cluster": "power-local-llm"
   },
@@ -24799,7 +24799,7 @@
     "title": "Einen lokalen Sprachassistenten auf Ihrem Telefon erstellen: Whisper + lokales LLM (keine Cloud) — 2026",
     "excerpt": "Lokaler Sprachassistent für Mobilgeräte 2026: Offline-KI auf dem Smartphone. Whisper, lokale LLMs und TTS für private Sprachsteuerung ohne Cloud einrichten.",
     "publishDate": "2026-05-08",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/de/power-local-llm/voice-assistant-local-mobile-offline",
     "cluster": "power-local-llm"
   },
@@ -24808,7 +24808,7 @@
     "title": "Construire un assistant vocal local sur votre téléphone : Whisper + LLM local (sans cloud) — 2026",
     "excerpt": "Assistant vocal local pour mobile 2026 : IA hors ligne sur smartphone. Whisper, LLMs locaux et TTS pour un contrôle vocal privé sans connexion cloud.",
     "publishDate": "2026-05-08",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/fr/power-local-llm/voice-assistant-local-mobile-offline",
     "cluster": "power-local-llm"
   },
@@ -24817,7 +24817,7 @@
     "title": "スマートフォンで完全オフラインの音声アシスタントを構築する：Whisper + ローカルLLM（クラウドなし）— 2026",
     "excerpt": "2026年のiPhoneおよびAndroidで完全にオフラインで動作する音声アシスタント。Whisper ローカルSTT + ローカルLLM + Piper TTS。iPhone、Android、ハイブリッド設定；レイテンシ、バッテリー、プライバシー。",
     "publishDate": "2026-05-08",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/ja/power-local-llm/voice-assistant-local-mobile-offline",
     "cluster": "power-local-llm"
   },
@@ -24826,7 +24826,7 @@
     "title": "在您的手机上构建完全离线语音助手：Whisper + 本地LLM（无云）— 2026",
     "excerpt": "2026年在iPhone和Android上完全离线的语音助手。Whisper本地STT +本地LLM + Piper TTS。iPhone、Android和混合设置；延迟、电池、隐私。",
     "publishDate": "2026-05-08",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/zh/power-local-llm/voice-assistant-local-mobile-offline",
     "cluster": "power-local-llm"
   },
@@ -24835,7 +24835,7 @@
     "title": "Crea un asistente de voz local en tu teléfono: Whisper + LLM local (sin nube) — 2026",
     "excerpt": "IA de voz totalmente offline en iPhone y Android en 2026: Whisper STT + LLM local + Piper TTS. Configuración iPhone, Android e híbrida. Latencia y batería.",
     "publishDate": "2026-05-08",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/es/power-local-llm/voice-assistant-local-mobile-offline",
     "cluster": "power-local-llm"
   },
@@ -24844,16 +24844,16 @@
     "title": "Crie um assistente de voz local no seu telefone: Whisper + LLM local (sem nuvem) — 2026",
     "excerpt": "IA de voz totalmente offline no iPhone e Android em 2026: Whisper STT + LLM local + Piper TTS. Configuração iPhone, Android e híbrida. Latência e bateria.",
     "publishDate": "2026-05-08",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/pt/power-local-llm/voice-assistant-local-mobile-offline",
     "cluster": "power-local-llm"
   },
   {
     "lang": "ar",
     "title": "أنشئ مساعدًا صوتيًا محليًا على هاتفك: ⁨Whisper + LLM⁩ محلي (بدون سحابة) — ⁨2026⁩",
-    "excerpt": "Whisper STT محلي + LLM على الجهاز + Piper TTS: زمن استجابة 0.8–1.5 ثانية. مسار iPhone مع WhisperKit، Android مع Whisper.cpp، وهجين عبر Ollama.",
+    "excerpt": "Whisper STT محلي + LLM على الجهاز + Piper TTS أو صوت النظام على iPhone وAndroid، مع مسار هجين عبر Ollama. زمن الاستجابة والبطارية والخصوصية.",
     "publishDate": "2026-05-08",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/ar/power-local-llm/voice-assistant-local-mobile-offline",
     "cluster": "power-local-llm"
   },
@@ -24862,7 +24862,7 @@
     "title": "전화기에서 로컬 음성 비서 만들기: Whisper + 로컬 LLM (클라우드 없음) — 2026",
     "excerpt": "2026년 iPhone 및 Android에서 완전히 오프라인 AI 음성: Whisper STT + 로컬 LLM + Piper TTS. iPhone, Android, 하이브리드 설정. 지연 및 배터리.",
     "publishDate": "2026-05-08",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/ko/power-local-llm/voice-assistant-local-mobile-offline",
     "cluster": "power-local-llm"
   },
@@ -29164,7 +29164,7 @@
     "title": "GPT Engineer Review: Archived on GitHub, App Now Lovable",
     "excerpt": "GPT Engineer's GitHub repo is archived (MIT, last release 0.3.1 in 2024), and gptengineer.app is now Lovable. Its README recommends Aider instead.",
     "publishDate": "2026-09-11",
-    "dateModified": "2026-11-06",
+    "dateModified": "2026-12-12",
     "url": "/power-local-llm/gpt-engineer-review",
     "cluster": "power-local-llm"
   },
@@ -29173,7 +29173,7 @@
     "title": "GPT Engineer Review: Auf GitHub archiviert, App jetzt Lovable",
     "excerpt": "GPT Engineers GitHub-Repo ist archiviert (MIT, letztes Release 0.3.1 im Jahr 2024), gptengineer.app heißt jetzt Lovable. Die README empfiehlt Aider.",
     "publishDate": "2026-09-11",
-    "dateModified": "2026-11-06",
+    "dateModified": "2026-12-12",
     "url": "/de/power-local-llm/gpt-engineer-review",
     "cluster": "power-local-llm"
   },
@@ -29182,7 +29182,7 @@
     "title": "GPT Engineer : archivé sur GitHub, l’app est devenue Lovable",
     "excerpt": "Le dépôt GitHub de GPT Engineer est archivé (MIT, dernière version 0.3.1 en 2024) et gptengineer.app est devenu Lovable. Son README recommande Aider.",
     "publishDate": "2026-09-11",
-    "dateModified": "2026-11-06",
+    "dateModified": "2026-12-12",
     "url": "/fr/power-local-llm/gpt-engineer-review",
     "cluster": "power-local-llm"
   },
@@ -29191,7 +29191,7 @@
     "title": "GPT Engineerレビュー：アーカイブ済み、アプリはLovableに",
     "excerpt": "GPT EngineerのGitHubリポジトリはアーカイブ済み（MIT、最終リリース0.3.1は2024年）。gptengineer.appはLovableに改称。READMEはAiderを推奨。",
     "publishDate": "2026-09-11",
-    "dateModified": "2026-11-06",
+    "dateModified": "2026-12-12",
     "url": "/ja/power-local-llm/gpt-engineer-review",
     "cluster": "power-local-llm"
   },
@@ -29200,7 +29200,7 @@
     "title": "GPT Engineer评测：GitHub已归档，应用现为Lovable",
     "excerpt": "GPT Engineer的GitHub仓库已归档（MIT，最后发布0.3.1于2024年），gptengineer.app已更名为Lovable。其README推荐Aider。",
     "publishDate": "2026-09-11",
-    "dateModified": "2026-11-06",
+    "dateModified": "2026-12-12",
     "url": "/zh/power-local-llm/gpt-engineer-review",
     "cluster": "power-local-llm"
   },
@@ -29209,7 +29209,7 @@
     "title": "GPT Engineer: archivado en GitHub, la app ahora es Lovable",
     "excerpt": "El repositorio de GPT Engineer en GitHub está archivado (MIT, última versión 0.3.1 en 2024) y gptengineer.app ahora es Lovable. Su README recomienda Aider.",
     "publishDate": "2026-09-11",
-    "dateModified": "2026-11-06",
+    "dateModified": "2026-12-12",
     "url": "/es/power-local-llm/gpt-engineer-review",
     "cluster": "power-local-llm"
   },
@@ -29218,7 +29218,7 @@
     "title": "GPT Engineer: arquivado no GitHub, o app virou Lovable",
     "excerpt": "O repositório do GPT Engineer no GitHub está arquivado (MIT, última versão 0.3.1 em 2024) e o gptengineer.app virou Lovable. O README recomenda o Aider.",
     "publishDate": "2026-09-11",
-    "dateModified": "2026-11-06",
+    "dateModified": "2026-12-12",
     "url": "/pt/power-local-llm/gpt-engineer-review",
     "cluster": "power-local-llm"
   },
@@ -29227,7 +29227,7 @@
     "title": "مراجعة GPT Engineer: مؤرشف على GitHub والتطبيق أصبح Lovable",
     "excerpt": "مستودع GPT Engineer على GitHub مؤرشف (MIT، آخر إصدار 0.3.1 في 2024) وتطبيق gptengineer.app أصبح Lovable. يوصي ملف README بـ Aider.",
     "publishDate": "2026-09-11",
-    "dateModified": "2026-11-06",
+    "dateModified": "2026-12-12",
     "url": "/ar/power-local-llm/gpt-engineer-review",
     "cluster": "power-local-llm"
   },
@@ -29236,7 +29236,7 @@
     "title": "GPT Engineer 리뷰: GitHub 아카이브, 앱은 Lovable로",
     "excerpt": "GPT Engineer 저장소는 아카이브되었고(MIT, 릴리스 0.3.1은 2024년) 앱은 Lovable로 바뀌었다. README는 Aider를 추천한다.",
     "publishDate": "2026-09-11",
-    "dateModified": "2026-11-06",
+    "dateModified": "2026-12-12",
     "url": "/ko/power-local-llm/gpt-engineer-review",
     "cluster": "power-local-llm"
   },
@@ -31189,7 +31189,7 @@
     "title": "Open Interpreter Review: Same Name, Rust Core, New License",
     "excerpt": "Open Interpreter rewrote its Python/AGPL tool in Rust, forked OpenAI Codex, and switched to Apache 2.0. What changed, install steps, and how it compares to Aider and Cline.",
     "publishDate": "2026-09-03",
-    "dateModified": "2026-09-03",
+    "dateModified": "2026-12-12",
     "url": "/power-local-llm/open-interpreter-review",
     "cluster": "power-local-llm"
   },
@@ -31198,7 +31198,7 @@
     "title": "Open-Interpreter-Rezension: Rust-Kern statt Python, Apache statt AGPL",
     "excerpt": "Open Interpreter hat sein Python/AGPL-Tool in Rust neu geschrieben, von OpenAI Codex abgeleitet und auf Apache 2.0 umgestellt. Was sich änderte, Installation und Vergleich mit Aider, Cline.",
     "publishDate": "2026-09-03",
-    "dateModified": "2026-09-03",
+    "dateModified": "2026-12-12",
     "url": "/de/power-local-llm/open-interpreter-review",
     "cluster": "power-local-llm"
   },
@@ -31207,7 +31207,7 @@
     "title": "Open Interpreter: agent de code Rust pour modèles ouverts",
     "excerpt": "Open Interpreter a réécrit son outil Python/AGPL en Rust, dérivé de Codex d'OpenAI, et adopté Apache 2.0. Ce qui a changé, l'installation, et la comparaison avec Aider et Cline.",
     "publishDate": "2026-09-03",
-    "dateModified": "2026-09-03",
+    "dateModified": "2026-12-12",
     "url": "/fr/power-local-llm/open-interpreter-review",
     "cluster": "power-local-llm"
   },
@@ -31216,7 +31216,7 @@
     "title": "Open Interpreterレビュー:Kimi K3対応のRustコーディングエージェント",
     "excerpt": "Open InterpreterはPython/AGPL版のツールをRustで書き直し、OpenAI Codexからフォークし、Apache 2.0へ移行しました。変更点、インストール手順、AiderやClineとの比較を解説します。",
     "publishDate": "2026-09-03",
-    "dateModified": "2026-09-03",
+    "dateModified": "2026-12-12",
     "url": "/ja/power-local-llm/open-interpreter-review",
     "cluster": "power-local-llm"
   },
@@ -31225,7 +31225,7 @@
     "title": "Open Interpreter评测:面向开源模型的Rust编码代理",
     "excerpt": "Open Interpreter将Python/AGPL工具用Rust重写，从OpenAI Codex分叉而来，并改用Apache 2.0许可证。变化内容、安装步骤，以及与Aider、Cline的对比。",
     "publishDate": "2026-09-03",
-    "dateModified": "2026-09-03",
+    "dateModified": "2026-12-12",
     "url": "/zh/power-local-llm/open-interpreter-review",
     "cluster": "power-local-llm"
   },
@@ -31234,7 +31234,7 @@
     "title": "Open Interpreter: agente de código en Rust para modelos abiertos",
     "excerpt": "Open Interpreter reescribió su herramienta Python/AGPL en Rust, la bifurcó de OpenAI Codex y adoptó Apache 2.0. Qué cambió, cómo instalarlo y su comparación con Aider y Cline.",
     "publishDate": "2026-09-03",
-    "dateModified": "2026-09-03",
+    "dateModified": "2026-12-12",
     "url": "/es/power-local-llm/open-interpreter-review",
     "cluster": "power-local-llm"
   },
@@ -31243,7 +31243,7 @@
     "title": "Open Interpreter: agente de código em Rust para modelos abertos",
     "excerpt": "O Open Interpreter reescreveu sua ferramenta Python/AGPL em Rust, derivou do OpenAI Codex e adotou a Apache 2.0. O que mudou, como instalar, e a comparação com Aider e Cline.",
     "publishDate": "2026-09-03",
-    "dateModified": "2026-09-03",
+    "dateModified": "2026-12-12",
     "url": "/pt/power-local-llm/open-interpreter-review",
     "cluster": "power-local-llm"
   },
@@ -31252,7 +31252,7 @@
     "title": "مراجعة Open Interpreter: من AGPL إلى Rust مبني على Codex",
     "excerpt": "أعاد Open Interpreter كتابة أداته بلغة Python/AGPL باستخدام Rust، واشتُق من OpenAI Codex، وتحوّل إلى Apache 2.0. ما الذي تغيّر، خطوات التثبيت، ومقارنته بـAider وCline.",
     "publishDate": "2026-09-03",
-    "dateModified": "2026-09-03",
+    "dateModified": "2026-12-12",
     "url": "/ar/power-local-llm/open-interpreter-review",
     "cluster": "power-local-llm"
   },
@@ -31261,7 +31261,7 @@
     "title": "Open Interpreter 리뷰: Kimi K3 대응 Rust 코딩 에이전트",
     "excerpt": "Open Interpreter는 Python/AGPL 도구를 Rust로 다시 작성하고 OpenAI Codex에서 포크했으며 Apache 2.0으로 전환했습니다. 변경 내용, 설치 방법, Aider·Cline과의 비교를 정리했습니다.",
     "publishDate": "2026-09-03",
-    "dateModified": "2026-09-03",
+    "dateModified": "2026-12-12",
     "url": "/ko/power-local-llm/open-interpreter-review",
     "cluster": "power-local-llm"
   },
@@ -39451,7 +39451,7 @@
     "title": "OpenHands Review: The Open-Source Answer to Devin",
     "excerpt": "OpenHands is a free, open-source, self-hosted autonomous coding agent platform with 86,000+ GitHub stars. Here is what it does, what self-hosting requires, and its SWE-bench results.",
     "publishDate": "2026-09-05",
-    "dateModified": "2026-09-05",
+    "dateModified": "2026-12-12",
     "url": "/power-local-llm/openhands-review",
     "cluster": "power-local-llm"
   },
@@ -39460,7 +39460,7 @@
     "title": "OpenHands Review: Die Open-Source-Antwort auf Devin",
     "excerpt": "OpenHands ist eine kostenlose, quelloffene, selbst gehostete Plattform für autonome Coding-Agenten mit über 86.000 GitHub-Stars. Was sie tut, was Self-Hosting erfordert und ihre SWE-bench-Ergebnisse.",
     "publishDate": "2026-09-05",
-    "dateModified": "2026-09-05",
+    "dateModified": "2026-12-12",
     "url": "/de/power-local-llm/openhands-review",
     "cluster": "power-local-llm"
   },
@@ -39469,7 +39469,7 @@
     "title": "OpenHands Review : la réponse open source à Devin",
     "excerpt": "OpenHands est une plateforme gratuite, open source et auto-hébergée pour agents de code autonomes, avec plus de 86 000 étoiles GitHub. Ce qu'elle fait, ce que l'auto-hébergement exige, et ses résultats SWE-bench.",
     "publishDate": "2026-09-05",
-    "dateModified": "2026-09-05",
+    "dateModified": "2026-12-12",
     "url": "/fr/power-local-llm/openhands-review",
     "cluster": "power-local-llm"
   },
@@ -39478,7 +39478,7 @@
     "title": "OpenHands レビュー: Devinへのオープンソースの回答",
     "excerpt": "OpenHandsは、GitHubスター86,000以上を持つ、無料でオープンソース、セルフホスト型の自律型コーディングエージェントプラットフォームです。その機能、セルフホストの要件、SWE-benchの結果を解説します。",
     "publishDate": "2026-09-05",
-    "dateModified": "2026-09-05",
+    "dateModified": "2026-12-12",
     "url": "/ja/power-local-llm/openhands-review",
     "cluster": "power-local-llm"
   },
@@ -39487,7 +39487,7 @@
     "title": "OpenHands 评测：对 Devin 的开源回应",
     "excerpt": "OpenHands是一个免费、开源、自托管的自主编程代理平台，GitHub星标超过86,000。以下是它的功能、自托管的要求，以及其SWE-bench结果。",
     "publishDate": "2026-09-05",
-    "dateModified": "2026-09-05",
+    "dateModified": "2026-12-12",
     "url": "/zh/power-local-llm/openhands-review",
     "cluster": "power-local-llm"
   },
@@ -39496,7 +39496,7 @@
     "title": "OpenHands Review: la respuesta open source a Devin",
     "excerpt": "OpenHands es una plataforma gratuita, de código abierto y autoalojada para agentes de codificación autónomos, con más de 86,000 estrellas en GitHub. Qué hace, qué requiere el autoalojamiento, y sus resultados en SWE-bench.",
     "publishDate": "2026-09-05",
-    "dateModified": "2026-09-05",
+    "dateModified": "2026-12-12",
     "url": "/es/power-local-llm/openhands-review",
     "cluster": "power-local-llm"
   },
@@ -39505,7 +39505,7 @@
     "title": "OpenHands Review: a resposta open source ao Devin",
     "excerpt": "O OpenHands é uma plataforma gratuita, open source e autohospedada para agentes de codificação autônomos, com mais de 86.000 estrelas no GitHub. O que ele faz, o que a autohospedagem exige, e seus resultados no SWE-bench.",
     "publishDate": "2026-09-05",
-    "dateModified": "2026-09-05",
+    "dateModified": "2026-12-12",
     "url": "/pt/power-local-llm/openhands-review",
     "cluster": "power-local-llm"
   },
@@ -39514,7 +39514,7 @@
     "title": "مراجعة OpenHands: الرد مفتوح المصدر على Devin",
     "excerpt": "OpenHands منصة مجانية ومفتوحة المصدر وذاتية الاستضافة لوكلاء البرمجة المستقلين، بأكثر من 86,000 نجمة على GitHub. إليك ما تفعله، ومتطلبات الاستضافة الذاتية، ونتائجها على SWE-bench.",
     "publishDate": "2026-09-05",
-    "dateModified": "2026-09-05",
+    "dateModified": "2026-12-12",
     "url": "/ar/power-local-llm/openhands-review",
     "cluster": "power-local-llm"
   },
@@ -39523,7 +39523,7 @@
     "title": "OpenHands 리뷰: Devin에 대한 오픈소스 답변",
     "excerpt": "OpenHands는 GitHub 스타 86,000개 이상을 보유한, 무료이고 오픈소스이며 자체 호스팅이 가능한 자율 코딩 에이전트 플랫폼입니다. 무엇을 하는지, 자체 호스팅에 필요한 것, SWE-bench 결과를 정리했습니다.",
     "publishDate": "2026-09-05",
-    "dateModified": "2026-09-05",
+    "dateModified": "2026-12-12",
     "url": "/ko/power-local-llm/openhands-review",
     "cluster": "power-local-llm"
   },
@@ -63101,81 +63101,81 @@
   {
     "lang": "en",
     "title": "MyAgents Review: Desktop Agent Workbench and Task System",
-    "excerpt": "MyAgents review: free, open-source (AGPL-3.0) desktop Agent workbench for macOS and Windows. Runs Claude Agent SDK and Codex, schedules tasks, links computers via AgentNet.",
+    "excerpt": "MyAgents review: free, open-source (Apache-2.0) desktop Agent workbench for macOS and Windows. Runs Claude Agent SDK and Codex, schedules tasks, links computers via AgentNet.",
     "publishDate": "2026-11-18",
-    "dateModified": "2026-11-18",
+    "dateModified": "2026-12-12",
     "url": "/power-local-llm/myagents-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "de",
     "title": "MyAgents Review: Desktop-Agenten-Arbeitsbereich und Aufgabensystem",
-    "excerpt": "MyAgents Review: kostenloser, quelloffener (AGPL-3.0) Desktop-Agenten-Arbeitsbereich für macOS und Windows. Führt Claude Agent SDK und Codex aus, plant Aufgaben, verbindet Computer über AgentNet.",
+    "excerpt": "MyAgents Review: kostenloser, quelloffener (Apache-2.0) Desktop-Agenten-Arbeitsbereich für macOS und Windows. Führt Claude Agent SDK und Codex aus, plant Aufgaben, verbindet Computer über AgentNet.",
     "publishDate": "2026-11-18",
-    "dateModified": "2026-11-18",
+    "dateModified": "2026-12-12",
     "url": "/de/power-local-llm/myagents-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "fr",
     "title": "MyAgents Review : espace de travail et système de tâches pour agents de bureau",
-    "excerpt": "MyAgents Review : espace de travail d'agents de bureau gratuit et open source (AGPL-3.0) pour macOS et Windows. Exécute Claude Agent SDK et Codex, planifie des tâches, relie les ordinateurs via AgentNet.",
+    "excerpt": "MyAgents Review : espace de travail d'agents de bureau gratuit et open source (Apache-2.0) pour macOS et Windows. Exécute Claude Agent SDK et Codex, planifie des tâches, relie les ordinateurs via AgentNet.",
     "publishDate": "2026-11-18",
-    "dateModified": "2026-11-18",
+    "dateModified": "2026-12-12",
     "url": "/fr/power-local-llm/myagents-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "ja",
     "title": "MyAgentsレビュー：デスクトップ向けエージェント作業台＆タスクシステム",
-    "excerpt": "MyAgentsレビュー：macOSとWindows向けの無料・オープンソース（AGPL-3.0）デスクトップAgent作業台。Claude Agent SDKとCodexを実行し、タスクを予約し、AgentNet経由でコンピュータを接続。",
+    "excerpt": "MyAgentsレビュー：macOSとWindows向けの無料・オープンソース（Apache-2.0）デスクトップAgent作業台。Claude Agent SDKとCodexを実行し、タスクを予約し、AgentNet経由でコンピュータを接続。",
     "publishDate": "2026-11-18",
-    "dateModified": "2026-11-18",
+    "dateModified": "2026-12-12",
     "url": "/ja/power-local-llm/myagents-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "zh",
     "title": "MyAgents 评测：桌面端 Agent 工作台与任务系统",
-    "excerpt": "MyAgents 评测：面向 macOS 和 Windows 的免费开源（AGPL-3.0）桌面 Agent 工作台。运行 Claude Agent SDK 和 Codex，调度任务，并通过 AgentNet 连接多台电脑。",
+    "excerpt": "MyAgents 评测：面向 macOS 和 Windows 的免费开源（Apache-2.0）桌面 Agent 工作台。运行 Claude Agent SDK 和 Codex，调度任务，并通过 AgentNet 连接多台电脑。",
     "publishDate": "2026-11-18",
-    "dateModified": "2026-11-18",
+    "dateModified": "2026-12-12",
     "url": "/zh/power-local-llm/myagents-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "es",
     "title": "MyAgents Review: espacio de trabajo y sistema de tareas para agentes de escritorio",
-    "excerpt": "MyAgents review: espacio de trabajo de agentes de escritorio gratuito y de código abierto (AGPL-3.0) para macOS y Windows. Ejecuta Claude Agent SDK y Codex, programa tareas, enlaza equipos vía AgentNet.",
+    "excerpt": "MyAgents review: espacio de trabajo de agentes de escritorio gratuito y de código abierto (Apache-2.0) para macOS y Windows. Ejecuta Claude Agent SDK y Codex, programa tareas, enlaza equipos vía AgentNet.",
     "publishDate": "2026-11-18",
-    "dateModified": "2026-11-18",
+    "dateModified": "2026-12-12",
     "url": "/es/power-local-llm/myagents-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "pt",
     "title": "MyAgents Review: espaço de trabalho e sistema de tarefas para agentes de desktop",
-    "excerpt": "MyAgents review: espaço de trabalho de agentes de desktop gratuito e de código aberto (AGPL-3.0) para macOS e Windows. Executa Claude Agent SDK e Codex, agenda tarefas, liga computadores via AgentNet.",
+    "excerpt": "MyAgents review: espaço de trabalho de agentes de desktop gratuito e de código aberto (Apache-2.0) para macOS e Windows. Executa Claude Agent SDK e Codex, agenda tarefas, liga computadores via AgentNet.",
     "publishDate": "2026-11-18",
-    "dateModified": "2026-11-18",
+    "dateModified": "2026-12-12",
     "url": "/pt/power-local-llm/myagents-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "ar",
     "title": "مراجعة MyAgents: بيئة عمل ونظام مهام للوكلاء على سطح المكتب",
-    "excerpt": "مراجعة MyAgents: بيئة عمل وكلاء مجانية ومفتوحة المصدر (AGPL-3.0) لسطح المكتب على macOS وWindows. تشغّل Claude Agent SDK وCodex، وتجدول المهام، وتربط الأجهزة عبر AgentNet.",
+    "excerpt": "مراجعة MyAgents: بيئة عمل وكلاء مجانية ومفتوحة المصدر (Apache-2.0) لسطح المكتب على macOS وWindows. تشغّل Claude Agent SDK وCodex، وتجدول المهام، وتربط الأجهزة عبر AgentNet.",
     "publishDate": "2026-11-18",
-    "dateModified": "2026-11-18",
+    "dateModified": "2026-12-12",
     "url": "/ar/power-local-llm/myagents-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "ko",
     "title": "MyAgents 리뷰: 데스크톱 에이전트 워크벤치 및 태스크 시스템",
-    "excerpt": "MyAgents 리뷰: macOS와 Windows용 무료 오픈소스(AGPL-3.0) 데스크톱 에이전트 워크벤치. Claude Agent SDK와 Codex를 실행하고, 태스크를 예약하며, AgentNet으로 컴퓨터를 연결합니다.",
+    "excerpt": "MyAgents 리뷰: macOS와 Windows용 무료 오픈소스(Apache-2.0) 데스크톱 에이전트 워크벤치. Claude Agent SDK와 Codex를 실행하고, 태스크를 예약하며, AgentNet으로 컴퓨터를 연결합니다.",
     "publishDate": "2026-11-18",
-    "dateModified": "2026-11-18",
+    "dateModified": "2026-12-12",
     "url": "/ko/power-local-llm/myagents-review",
     "cluster": "power-local-llm"
   },
@@ -68609,81 +68609,81 @@
   {
     "lang": "en",
     "title": "Chinese vs English Prompting: Which is Better?",
-    "excerpt": "\"Prompt\" in Chinese is 提示词 (tíshìcí). Chinese prompts use 30–50% fewer tokens on Qwen3; English gives stronger reasoning. Per-model prompting guide.",
+    "excerpt": "\"Prompt\" in Chinese is 提示词 (tíshìcí). Chinese prompts use 10–25% fewer tokens on Qwen3; English gives stronger reasoning. Per-model prompting guide.",
     "publishDate": "2026-05-26",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/prompt-bites/chinese-prompting-vs-english-prompting",
     "cluster": "prompt-bites"
   },
   {
     "lang": "de",
     "title": "Chinesisch vs. Englisch beim Prompting: Was ist besser?",
-    "excerpt": "„Prompt“ heißt auf Chinesisch 提示词 (tíshìcí). Chinesische Prompts brauchen auf Qwen3 30–50 % weniger Tokens; Englisch denkt stärker. Modellguide.",
+    "excerpt": "„Prompt“ heißt auf Chinesisch 提示词 (tíshìcí). Chinesische Prompts brauchen auf Qwen3 10–25 % weniger Tokens; Englisch denkt stärker. Modellguide.",
     "publishDate": "2026-05-26",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/de/prompt-bites/chinese-prompting-vs-english-prompting",
     "cluster": "prompt-bites"
   },
   {
     "lang": "fr",
     "title": "Prompting en chinois vs anglais : lequel est meilleur ?",
-    "excerpt": "« Prompt » se dit 提示词 (tíshìcí) en chinois. Les prompts chinois économisent 30–50 % de tokens sur Qwen3 ; l'anglais raisonne mieux. Guide par modèle.",
+    "excerpt": "« Prompt » se dit 提示词 (tíshìcí) en chinois. Les prompts chinois économisent 10–25 % de tokens sur Qwen3 ; l'anglais raisonne mieux. Guide par modèle.",
     "publishDate": "2026-05-26",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/fr/prompt-bites/chinese-prompting-vs-english-prompting",
     "cluster": "prompt-bites"
   },
   {
     "lang": "ja",
     "title": "中国語 vs 英語プロンプト：どちらが優れている？",
-    "excerpt": "プロンプトは中国語で「提示词(tíshìcí)」。Qwen3では中国語プロンプトがトークンを30–50%節約、英語は推論が強い。モデル別ガイド付き。",
+    "excerpt": "プロンプトは中国語で「提示词(tíshìcí)」。Qwen3では中国語プロンプトがトークンを10–25%節約、英語は推論が強い。モデル別ガイド付き。",
     "publishDate": "2026-05-26",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/ja/prompt-bites/chinese-prompting-vs-english-prompting",
     "cluster": "prompt-bites"
   },
   {
     "lang": "zh",
     "title": "中文 vs 英文提示词：哪种更好？",
-    "excerpt": "「prompt」中文叫提示词（tíshìcí）。在Qwen3上中文提示词省30–50% token，英文提示词推理更强。附各模型最佳实践与混合写法。",
+    "excerpt": "「prompt」中文叫提示词（tíshìcí）。在Qwen3上中文提示词省10–25% token，英文提示词推理更强。附各模型最佳实践与混合写法。",
     "publishDate": "2026-05-26",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/zh/prompt-bites/chinese-prompting-vs-english-prompting",
     "cluster": "prompt-bites"
   },
   {
     "lang": "es",
     "title": "Prompts en chino vs inglés: ¿cuál es mejor para LLMs locales?",
-    "excerpt": "\"Prompt\" en chino es 提示词 (tíshìcí). Los prompts en chino usan 30–50% menos tokens en Qwen3; el inglés razona mejor. Guía de prompting por modelo.",
+    "excerpt": "\"Prompt\" en chino es 提示词 (tíshìcí). Los prompts en chino usan 10–25% menos tokens en Qwen3; el inglés razona mejor. Guía de prompting por modelo.",
     "publishDate": "2026-05-26",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/es/prompt-bites/chinese-prompting-vs-english-prompting",
     "cluster": "prompt-bites"
   },
   {
     "lang": "pt",
     "title": "Prompts em chinês vs inglês: qual é melhor para LLMs locais?",
-    "excerpt": "\"Prompt\" em chinês é 提示词 (tíshìcí). Prompts em chinês usam 30–50% menos tokens no Qwen3; o inglês raciocina melhor. Guia de prompting por modelo.",
+    "excerpt": "\"Prompt\" em chinês é 提示词 (tíshìcí). Prompts em chinês usam 10–25% menos tokens no Qwen3; o inglês raciocina melhor. Guia de prompting por modelo.",
     "publishDate": "2026-05-26",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/pt/prompt-bites/chinese-prompting-vs-english-prompting",
     "cluster": "prompt-bites"
   },
   {
     "lang": "ar",
     "title": "الكتابة بالصينية مقابل الإنجليزية: أيهما أفضل لنماذج ⁨LLM⁩ المحلية؟",
-    "excerpt": "كلمة «prompt» بالصينية هي 提示词 (tíshìcí). الأوامر الصينية توفّر 30–50% من الرموز على Qwen3، والإنجليزية أقوى استدلالًا. دليل عملي لكل نموذج LLM.",
+    "excerpt": "كلمة «prompt» بالصينية هي 提示词 (tíshìcí). الأوامر الصينية توفّر 10–25% من الرموز على Qwen3، والإنجليزية أقوى استدلالًا. دليل عملي لكل نموذج LLM.",
     "publishDate": "2026-05-26",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/ar/prompt-bites/chinese-prompting-vs-english-prompting",
     "cluster": "prompt-bites"
   },
   {
     "lang": "ko",
     "title": "중국어 vs 영어 프롬프팅: 로컬 LLM에는 어느 쪽이 더 낫습니까?",
-    "excerpt": "프롬프트는 중국어로 提示词(tíshìcí)입니다. Qwen3에서 중국어 프롬프트는 토큰을 30–50% 절약하고, 영어는 추론이 더 강합니다. 모델별 가이드.",
+    "excerpt": "프롬프트는 중국어로 提示词(tíshìcí)입니다. Qwen3에서 중국어 프롬프트는 토큰을 10–25% 절약하고, 영어는 추론이 더 강합니다. 모델별 가이드.",
     "publishDate": "2026-05-26",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/ko/prompt-bites/chinese-prompting-vs-english-prompting",
     "cluster": "prompt-bites"
   },
@@ -68692,7 +68692,7 @@
     "title": "SillyTavern Chinese Roleplay Setup",
     "excerpt": "Best local models for Chinese roleplay in SillyTavern 2026: Qwen3-32B, Yi-34B, ChatGLM. UTF-8 character cards and Ollama API bridge setup.",
     "publishDate": "2026-05-26",
-    "dateModified": "2026-11-09",
+    "dateModified": "2026-12-12",
     "url": "/prompt-bites/sillytavern-chinese-roleplay-setup",
     "cluster": "prompt-bites"
   },
@@ -68701,7 +68701,7 @@
     "title": "SillyTavern Chinesisches Rollenspiel Einrichten",
     "excerpt": "Beste Modelle für chinesisches Rollenspiel in SillyTavern 2026: Qwen3-32B, Yi-34B, ChatGLM. Charakterkarten-UTF-8 und Ollama-API-Verbindung.",
     "publishDate": "2026-05-26",
-    "dateModified": "2026-11-09",
+    "dateModified": "2026-12-12",
     "url": "/de/prompt-bites/sillytavern-chinese-roleplay-setup",
     "cluster": "prompt-bites"
   },
@@ -68710,7 +68710,7 @@
     "title": "Configuration SillyTavern pour le jeu de rôle en chinois",
     "excerpt": "Meilleurs modèles pour le roleplay en chinois sur SillyTavern : Qwen3-32B, Yi-34B, ChatGLM. Encodage UTF-8 des cartes et connexion API Ollama.",
     "publishDate": "2026-05-26",
-    "dateModified": "2026-11-09",
+    "dateModified": "2026-12-12",
     "url": "/fr/prompt-bites/sillytavern-chinese-roleplay-setup",
     "cluster": "prompt-bites"
   },
@@ -68719,7 +68719,7 @@
     "title": "SillyTavern 中国語ロールプレイ設定ガイド",
     "excerpt": "SillyTavernで中国語ロールプレイに最適なローカルモデルを解説します。Qwen3-32Bは大容量メモリ向け、Yi-34Bはキャラクター感情表現に優れ、ChatGLM3-6Bは最速推論。キャラクターカードのUTF-8設定とOllama APIブリッジの接続方法も説明します。",
     "publishDate": "2026-05-26",
-    "dateModified": "2026-11-09",
+    "dateModified": "2026-12-12",
     "url": "/ja/prompt-bites/sillytavern-chinese-roleplay-setup",
     "cluster": "prompt-bites"
   },
@@ -68728,7 +68728,7 @@
     "title": "SillyTavern 中文角色扮演配置指南",
     "excerpt": "SillyTavern本地中文角色扮演完整配置指南：Qwen3-32B适合大内存设备，Yi-34B角色情感层次最丰富，ChatGLM3-6B速度最快（8 GB显存可运行）。角色卡UTF-8中文编码设置与Ollama API桥接步骤详解，助您搭建流畅的中文本地角色扮演环境。",
     "publishDate": "2026-05-26",
-    "dateModified": "2026-11-09",
+    "dateModified": "2026-12-12",
     "url": "/zh/prompt-bites/sillytavern-chinese-roleplay-setup",
     "cluster": "prompt-bites"
   },
@@ -68737,7 +68737,7 @@
     "title": "Configuración de SillyTavern para roleplay en chino",
     "excerpt": "Mejores modelos locales para roleplay en chino en SillyTavern 2026: Qwen3-32B, Yi-34B, ChatGLM. Configuración de tarjetas UTF-8 y puente API con Ollama.",
     "publishDate": "2026-05-26",
-    "dateModified": "2026-11-09",
+    "dateModified": "2026-12-12",
     "url": "/es/prompt-bites/sillytavern-chinese-roleplay-setup",
     "cluster": "prompt-bites"
   },
@@ -68746,7 +68746,7 @@
     "title": "Configuração do SillyTavern para roleplay em chinês",
     "excerpt": "Melhores modelos locais para roleplay em chinês no SillyTavern 2026: Qwen3-32B, Yi-34B, ChatGLM. Configuração de cartões UTF-8 e ponte API com Ollama.",
     "publishDate": "2026-05-26",
-    "dateModified": "2026-11-09",
+    "dateModified": "2026-12-12",
     "url": "/pt/prompt-bites/sillytavern-chinese-roleplay-setup",
     "cluster": "prompt-bites"
   },
@@ -68755,7 +68755,7 @@
     "title": "إعداد ⁨SillyTavern⁩ للعب الأدوار باللغة الصينية",
     "excerpt": "⁨Qwen3-32B Q4⁩_⁨K⁩_⁨M⁩ يحتاج حوالي 20 GB وهو خيار قوي للعب الأدوار الصيني في ⁨SillyTavern. Yi-34B⁩ لـ ⁨21 GB RAM⁩، ⁨Qwen3 8B⁩ لـ ⁨8 GB VRAM⁩ عبر ⁨Ollama⁩.",
     "publishDate": "2026-05-26",
-    "dateModified": "2026-11-09",
+    "dateModified": "2026-12-12",
     "url": "/ar/prompt-bites/sillytavern-chinese-roleplay-setup",
     "cluster": "prompt-bites"
   },
@@ -68764,7 +68764,7 @@
     "title": "SillyTavern 중국어 롤플레이 설정 가이드",
     "excerpt": "SillyTavern에서 중국어 롤플레이를 위한 최고의 로컬 모델 2026: Qwen3-32B, Yi-34B, ChatGLM. UTF-8 캐릭터 카드 설정 및 Ollama API 브릿지 구성법.",
     "publishDate": "2026-05-26",
-    "dateModified": "2026-11-09",
+    "dateModified": "2026-12-12",
     "url": "/ko/prompt-bites/sillytavern-chinese-roleplay-setup",
     "cluster": "prompt-bites"
   },
@@ -72418,7 +72418,7 @@
     "title": "SGLang vs vLLM for Local Serving (2026): Which One?",
     "excerpt": "SGLang vs vLLM 2026: both cache shared prompt prefixes and support structured output. What differs, what SGLang 1.0 changed, and which one you should use.",
     "publishDate": "2026-07-15",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/prompt-bites/sglang-vs-vllm-local-serving",
     "cluster": "prompt-bites"
   },
@@ -72427,7 +72427,7 @@
     "title": "SGLang vs. vLLM für lokales Serving (2026): Was passt?",
     "excerpt": "SGLang vs. vLLM 2026: Beide cachen gemeinsame Prompt-Präfixe und können strukturierte Ausgaben. Was sich unterscheidet, was neu ist und was zu wem passt.",
     "publishDate": "2026-07-15",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/de/prompt-bites/sglang-vs-vllm-local-serving",
     "cluster": "prompt-bites"
   },
@@ -72436,7 +72436,7 @@
     "title": "SGLang ou vLLM pour le serving en local (2026) ?",
     "excerpt": "SGLang ou vLLM en 2026 : les deux mettent en cache les préfixes communs et gèrent la sortie structurée. Les vraies différences et lequel choisir.",
     "publishDate": "2026-07-15",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/fr/prompt-bites/sglang-vs-vllm-local-serving",
     "cluster": "prompt-bites"
   },
@@ -72445,7 +72445,7 @@
     "title": "SGLangとvLLM、ローカル配信はどっち？(2026年)",
     "excerpt": "SGLangとvLLMを2026年の状況で比較。どちらも共通プレフィックスのキャッシュと構造化出力に対応します。実際の違いと選び方を解説します。",
     "publishDate": "2026-07-15",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/ja/prompt-bites/sglang-vs-vllm-local-serving",
     "cluster": "prompt-bites"
   },
@@ -72454,7 +72454,7 @@
     "title": "SGLang 与 vLLM：本地推理服务该选谁（2026）",
     "excerpt": "2026 年 SGLang 与 vLLM 对比：两者都能缓存共享的提示前缀，也都支持结构化输出。本文说明实际差异、最新版本变化以及该如何选择。",
     "publishDate": "2026-07-15",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/zh/prompt-bites/sglang-vs-vllm-local-serving",
     "cluster": "prompt-bites"
   },
@@ -72463,7 +72463,7 @@
     "title": "SGLang o vLLM para servir modelos en local (2026)",
     "excerpt": "SGLang o vLLM en 2026: ambos guardan en caché los prefijos compartidos y admiten salida estructurada. Qué cambia de verdad y cuál te conviene elegir.",
     "publishDate": "2026-07-15",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/es/prompt-bites/sglang-vs-vllm-local-serving",
     "cluster": "prompt-bites"
   },
@@ -72472,7 +72472,7 @@
     "title": "SGLang ou vLLM para servir modelos locais (2026)",
     "excerpt": "SGLang ou vLLM em 2026: os dois armazenam em cache prefixos compartilhados e aceitam saída estruturada. O que realmente muda e qual escolher.",
     "publishDate": "2026-07-15",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/pt/prompt-bites/sglang-vs-vllm-local-serving",
     "cluster": "prompt-bites"
   },
@@ -72481,7 +72481,7 @@
     "title": "SGLang أم vLLM لتقديم النماذج محلياً (2026)؟",
     "excerpt": "مقارنة SGLang وvLLM في 2026: كلاهما يخزّن بدايات الطلبات المشتركة ويدعم المخرجات المهيكلة. ما الذي يختلف فعلاً، وما الجديد، وأيهما تختار.",
     "publishDate": "2026-07-15",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/ar/prompt-bites/sglang-vs-vllm-local-serving",
     "cluster": "prompt-bites"
   },
@@ -72490,7 +72490,7 @@
     "title": "SGLang과 vLLM, 로컬 서빙에는 무엇을? (2026)",
     "excerpt": "2026년 SGLang과 vLLM 비교: 둘 다 공유 프롬프트 접두부를 캐시하고 구조화 출력을 지원합니다. 실제 차이와 최신 버전, 선택 방법을 정리합니다.",
     "publishDate": "2026-07-15",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/ko/prompt-bites/sglang-vs-vllm-local-serving",
     "cluster": "prompt-bites"
   },
