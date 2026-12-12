@@ -225,7 +225,7 @@
             h2: 'Key Takeaways',
             items: [
               '<strong>Ollama</strong> — leanest CPU runtime in 2026; best combo: Ollama + Phi-4 Mini Q4 at 4–14 tok/sec on 8 GB CPU-only.',
-              '<strong>GPT4All</strong> — only app with a 4 GB RAM floor and zero-terminal install; best for non-technical users on Windows.',
+              '<strong>GPT4All</strong> — zero-terminal install path; best for non-technical users on Windows.',
               '<strong>Jan</strong> — full GUI, AGPL open source, native Apple Silicon; lightest GUI pick for an 8 GB MacBook Air or M1 Mac mini.',
               '<strong>llama.cpp</strong> — fastest tokens/sec (5–15% over Ollama, 15–25% over GPT4All) but requires a compile step.',
             ],
@@ -235,7 +235,7 @@
             h2: 'Speed Ranking & Best Models',
             items: [
               '<strong>Speed ranking on identical CPU:</strong> llama.cpp &gt; Ollama &gt; Jan &gt; GPT4All — gap is 15–25%, not 2–3×.',
-              '<strong>Best model on 8 GB / no-GPU:</strong> Phi-4 Mini 3.8B Q4_K_M for balance (2.4 GB on disk).',
+              '<strong>Best model on 8 GB / no-GPU:</strong> Phi-4 Mini 3.8B Q4_K_M for balance (2.5 GB on disk).',
               '<strong>For max speed:</strong> SmolLM 2 1.7B Q4 (≈ 1.0 GB); <strong>for smoothest chat feel:</strong> Llama 3.2 1B Q5.',
               '<strong>Warning:</strong> Do NOT run 7B+ models on 8 GB RAM — swap death drops throughput 5–10×.',
             ],
@@ -246,8 +246,8 @@
             columns: ['App', 'Min RAM', 'Best Model', 'Speed', 'Best For'],
             rows: [
               { App: 'Ollama', 'Min RAM': '6 GB', 'Best Model': 'Phi-4 Mini Q4_K_M', Speed: '4–14 tok/s', 'Best For': 'Terminal users, best balance' },
-              { App: 'GPT4All', 'Min RAM': '4 GB', 'Best Model': 'Llama 3.2 1B Q4_0', Speed: '3–10 tok/s', 'Best For': 'No terminal, easiest install' },
-              { App: 'Jan', 'Min RAM': '6 GB', 'Best Model': 'Gemma 3 4B Q4_K_M', Speed: '3–11 tok/s', 'Best For': 'Apple Silicon 8 GB' },
+              { App: 'GPT4All', 'Min RAM': '8 GB (3B models)', 'Best Model': 'Llama 3.2 1B Q4_0', Speed: '3–10 tok/s', 'Best For': 'No terminal, easiest install' },
+              { App: 'Jan', 'Min RAM': '6 GB', 'Best Model': 'Gemma 4 E2B Q4_K_M', Speed: '3–11 tok/s', 'Best For': 'Apple Silicon 8 GB' },
               { App: 'llama.cpp', 'Min RAM': '4 GB', 'Best Model': 'SmolLM 2 1.7B Q4', Speed: '5–18 tok/s', 'Best For': 'Maximum speed (compile needed)' },
             ],
           },
@@ -260,7 +260,7 @@
               { 'Your Situation': 'Modern Ryzen / Intel 12th-gen, comfortable with terminal', Pick: 'Ollama' },
               { 'Your Situation': 'MacBook Air M1 / Mac mini M1 8 GB', Pick: 'Jan or Ollama' },
               { 'Your Situation': 'Linux laptop, want maximum tokens/sec', Pick: 'llama.cpp' },
-              { 'Your Situation': '4 GB RAM machine (sub-spec)', Pick: 'GPT4All + Llama 3.2 1B Q4_0' },
+              { 'Your Situation': '4 GB RAM machine (sub-spec)', Pick: 'llama.cpp + Llama 3.2 1B Q4_0' },
               { 'Your Situation': 'Older Intel Core i5-8250U / i7-7700U', Pick: 'Ollama + SmolLM 2 1.7B' },
             ],
           },
@@ -271,7 +271,7 @@
             rows: [
               { Hardware: 'Intel i5-8250U + UHD 620', Model: 'Phi-4 Mini Q4_K_M', Ollama: '4–6', GPT4All: '3–5', 'llama.cpp': '5–7' },
               { Hardware: 'AMD Ryzen 5 5500U', Model: 'Phi-4 Mini Q4_K_M', Ollama: '8–11', GPT4All: '6–9', 'llama.cpp': '9–13' },
-              { Hardware: 'Intel Core Ultra 5 125H', Model: 'Gemma 3 4B Q4_K_M', Ollama: '10–14', GPT4All: '8–11', 'llama.cpp': '12–18' },
+              { Hardware: 'Intel Core Ultra 5 125H', Model: 'Gemma 4 E2B Q4_K_M', Ollama: '10–14', GPT4All: '8–11', 'llama.cpp': '12–18' },
               { Hardware: 'Apple M1 8 GB', Model: 'Llama 3.2 1B Q5_K_M', Ollama: '28–40', GPT4All: '20–30', 'llama.cpp': '32–48' },
             ],
           },
@@ -280,7 +280,7 @@
             h2: 'Why 8 GB Feels So Tight',
             items: [
               '<strong>OS overhead:</strong> Windows/Linux eats 2.5–3.5 GB at idle — leaving only 4.5–5.5 GB for the model and its KV cache.',
-              '<strong>Working set &gt; file size:</strong> Phi-4 Mini Q4_K_M is 2.4 GB on disk but 3.0–3.5 GB in RAM at 2048-token context. Cut context to 1024 and save ≈ 400 MB.',
+              '<strong>Working set &gt; file size:</strong> Phi-4 Mini Q4_K_M is 2.5 GB on disk but 3.0–3.5 GB in RAM at 2048-token context. Cut context to 1024 and save ≈ 400 MB.',
               '<strong>Swap death:</strong> When RAM fills, macOS/Linux pages to SSD — tokens/sec drops 5–10× and the UI freezes.',
               '<strong>Background apps matter most:</strong> Chrome (20 tabs) = 1–2 GB; Slack = 400–600 MB. Close them before loading any 4B model.',
             ],
@@ -289,9 +289,9 @@
             type: 'list',
             h2: 'Best Model per App on 8 GB RAM',
             items: [
-              '<strong>Ollama:</strong> <code>ollama pull phi4-mini</code> (Phi-4 Mini Q4_K_M, 2.4 GB) — best balance. For speed: <code>smollm2:1.7b</code>.',
-              '<strong>GPT4All:</strong> Model browser → "Llama 3.2 1B Instruct Q4_0" (0.7 GB, lightest). "Phi-4 Mini Q4_K_M" if RAM allows.',
-              '<strong>Jan:</strong> Catalog → "Gemma 3 4B Instruct Q4_K_M" on Apple Silicon; "Phi-4 Mini Q4_K_M" on x86.',
+              '<strong>Ollama:</strong> <code>ollama pull phi4-mini</code> (Phi-4 Mini Q4_K_M, 2.5 GB) — best balance. For speed: <code>smollm2:1.7b</code>.',
+              '<strong>GPT4All:</strong> Model browser → "Llama 3.2 1B Instruct Q4_0" (0.8 GB, lightest). "Phi-4 Mini Q4_K_M" if RAM allows.',
+              '<strong>Jan:</strong> Catalog → "Gemma 4 E2B Instruct Q4_K_M" on Apple Silicon; "Phi-4 Mini Q4_K_M" on x86.',
               '<strong>llama.cpp:</strong> Download GGUF from bartowski on Hugging Face — Phi-4-mini, SmolLM2-1.7B, or Llama-3.2-1B. Always pick <code>-instruct</code> variants.',
             ],
           },
@@ -299,11 +299,11 @@
             type: 'numbered',
             h2: 'Settings That Buy 30–60% More Speed',
             items: [
-              '<strong>Cut context to 1024</strong> — biggest single win. Ollama: <code>OLLAMA_NUM_CTX=1024</code>. llama.cpp: <code>-c 1024</code>. Saves 400–900 MB RAM, gains 10–20% speed.',
+              '<strong>Cut context to 1024</strong> — biggest single win. Ollama: <code>OLLAMA_CONTEXT_LENGTH=1024</code>. llama.cpp: <code>-c 1024</code>. Saves 400–900 MB RAM, gains 10–20% speed.',
               '<strong>Threads = physical cores, not logical.</strong> 4-core CPU? Set <code>-t 4</code>, not 8. Hyperthreading hurts inference (shared SIMD units).',
-              '<strong>Batch size 8 on weak CPUs.</strong> llama.cpp: <code>--n-batch 8</code>. Default 512 thrashes L2 cache on 4-core CPUs. Gains 15–25% on 4B models.',
+              '<strong>Batch size 8 on weak CPUs.</strong> llama.cpp: <code>-b 8</code>. Default 2048 thrashes L2 cache on 4-core CPUs. Gains 15–25% on 4B models.',
               '<strong>KV cache quant q8_0.</strong> llama.cpp: <code>--cache-type-k q8_0 --cache-type-v q8_0</code>. Halves KV RAM at negligible quality cost.',
-              '<strong>Disable mlock on Windows 8 GB.</strong> <code>--no-mlock</code> lets the OS make smarter caching decisions. Counter-intuitive but faster.',
+              '<strong>Leave mlock off on Windows 8 GB.</strong> Do not pass <code>--mlock</code>; let the OS make the caching decisions.',
             ],
           },
           {
@@ -333,7 +333,7 @@
             faqs: [
               {
                 q: 'Can I run local AI on 4 GB RAM?',
-                a: 'Yes — with sub-2B models only (Llama 3.2 1B Q4_0 ≈ 0.7 GB, SmolLM 2 360M ≈ 0.25 GB). GPT4All is the only app with an official 4 GB minimum. Expect 3–8 tok/sec and sluggish UI.',
+                a: 'Yes — with sub-2B models only (Llama 3.2 1B Q4_0 ≈ 0.8 GB, SmolLM 2 360M ≈ 0.25 GB). GPT4All\'s own system requirements list 16 GB RAM (8 GB for 3B models) as the minimum. Expect 3–8 tok/sec and sluggish UI.',
               },
               {
                 q: 'Does an old Intel CPU work?',
@@ -351,7 +351,7 @@
             faqs: [
               {
                 q: 'Does adding RAM help more than upgrading the CPU?',
-                a: '8 GB → 16 GB is the bigger upgrade. It unlocks 7B–8B models (Mistral Small Q4, Llama 3.1 8B Q4), which are 2–4× better quality. A CPU upgrade gives 20–50% more tokens/sec.',
+                a: '8 GB → 16 GB is the bigger upgrade. It unlocks 7B–8B models (Granite 4.1 8B Q4, Llama 3.1 8B Q4), which are 2–4× better quality. A CPU upgrade gives 20–50% more tokens/sec.',
               },
               {
                 q: "What's the cheapest laptop that runs local AI well?",
@@ -397,7 +397,7 @@
             h2: 'Geschwindigkeitsranking & Beste Modelle',
             items: [
               '<strong>Geschwindigkeitsranking auf identischer CPU:</strong> llama.cpp &gt; Ollama &gt; Jan &gt; GPT4All — Abstand 15–25 %, nicht 2–3×.',
-              '<strong>Bestes Modell auf 8 GB / ohne GPU:</strong> Phi-4 Mini 3.8B Q4_K_M für Balance (2,4 GB auf Disk).',
+              '<strong>Bestes Modell auf 8 GB / ohne GPU:</strong> Phi-4 Mini 3.8B Q4_K_M für Balance (2,5 GB auf Disk).',
               '<strong>Für maximale Geschwindigkeit:</strong> SmolLM 2 1.7B Q4 (≈ 1,0 GB); <strong>für bestes Chat-Gefühl:</strong> Llama 3.2 1B Q5.',
               '<strong>Warnung:</strong> Keine 7B+-Modelle auf 8 GB RAM — Swap-Death senkt Durchsatz 5–10×.',
             ],
@@ -408,8 +408,8 @@
             columns: ['App', 'Min. RAM', 'Bestes Modell', 'Geschwindigkeit', 'Ideal für'],
             rows: [
               { App: 'Ollama', 'Min. RAM': '6 GB', 'Bestes Modell': 'Phi-4 Mini Q4_K_M', 'Geschwindigkeit': '4–14 Tok/Sek', 'Ideal für': 'Terminal-Nutzer, bestes Gleichgewicht' },
-              { App: 'GPT4All', 'Min. RAM': '4 GB', 'Bestes Modell': 'Llama 3.2 1B Q4_0', 'Geschwindigkeit': '3–10 Tok/Sek', 'Ideal für': 'Kein Terminal, einfachste Installation' },
-              { App: 'Jan', 'Min. RAM': '6 GB', 'Bestes Modell': 'Gemma 3 4B Q4_K_M', 'Geschwindigkeit': '3–11 Tok/Sek', 'Ideal für': 'Apple Silicon 8 GB' },
+              { App: 'GPT4All', 'Min. RAM': '8 GB (3B-Modelle)', 'Bestes Modell': 'Llama 3.2 1B Q4_0', 'Geschwindigkeit': '3–10 Tok/Sek', 'Ideal für': 'Kein Terminal, einfachste Installation' },
+              { App: 'Jan', 'Min. RAM': '6 GB', 'Bestes Modell': 'Gemma 4 E2B Q4_K_M', 'Geschwindigkeit': '3–11 Tok/Sek', 'Ideal für': 'Apple Silicon 8 GB' },
               { App: 'llama.cpp', 'Min. RAM': '4 GB', 'Bestes Modell': 'SmolLM 2 1.7B Q4', 'Geschwindigkeit': '5–18 Tok/Sek', 'Ideal für': 'Maximale Geschwindigkeit (Kompilierung nötig)' },
             ],
           },
@@ -422,7 +422,7 @@
               { 'Ihre Situation': 'Moderner Ryzen / Intel 12. Gen, Terminal kein Problem', 'Wahl': 'Ollama' },
               { 'Ihre Situation': 'MacBook Air M1 / Mac mini M1 8 GB', 'Wahl': 'Jan oder Ollama' },
               { 'Ihre Situation': 'Linux-Laptop, maximale Tokens/Sek gewünscht', 'Wahl': 'llama.cpp' },
-              { 'Ihre Situation': '4 GB RAM (unter Mindestanforderung)', 'Wahl': 'GPT4All + Llama 3.2 1B Q4_0' },
+              { 'Ihre Situation': '4 GB RAM (unter Mindestanforderung)', 'Wahl': 'llama.cpp + Llama 3.2 1B Q4_0' },
               { 'Ihre Situation': 'Älterer Intel Core i5-8250U / i7-7700U', 'Wahl': 'Ollama + SmolLM 2 1.7B' },
             ],
           },
@@ -433,7 +433,7 @@
             rows: [
               { Hardware: 'Intel i5-8250U + UHD 620', Modell: 'Phi-4 Mini Q4_K_M', Ollama: '4–6', GPT4All: '3–5', 'llama.cpp': '5–7' },
               { Hardware: 'AMD Ryzen 5 5500U', Modell: 'Phi-4 Mini Q4_K_M', Ollama: '8–11', GPT4All: '6–9', 'llama.cpp': '9–13' },
-              { Hardware: 'Intel Core Ultra 5 125H', Modell: 'Gemma 3 4B Q4_K_M', Ollama: '10–14', GPT4All: '8–11', 'llama.cpp': '12–18' },
+              { Hardware: 'Intel Core Ultra 5 125H', Modell: 'Gemma 4 E2B Q4_K_M', Ollama: '10–14', GPT4All: '8–11', 'llama.cpp': '12–18' },
               { Hardware: 'Apple M1 8 GB', Modell: 'Llama 3.2 1B Q5_K_M', Ollama: '28–40', GPT4All: '20–30', 'llama.cpp': '32–48' },
             ],
           },
@@ -442,7 +442,7 @@
             h2: 'Warum 8 GB So Eng Fühlt',
             items: [
               '<strong>Betriebssystem-Overhead:</strong> Windows/Linux verbraucht 2,5–3,5 GB im Leerlauf — nur 4,5–5,5 GB bleiben für Modell und KV-Cache.',
-              '<strong>Working Set &gt; Dateigröße:</strong> Phi-4 Mini Q4_K_M ist 2,4 GB auf Disk, aber 3,0–3,5 GB im RAM bei 2048-Token-Kontext. Kontext auf 1024 kürzen = ≈ 400 MB sparen.',
+              '<strong>Working Set &gt; Dateigröße:</strong> Phi-4 Mini Q4_K_M ist 2,5 GB auf Disk, aber 3,0–3,5 GB im RAM bei 2048-Token-Kontext. Kontext auf 1024 kürzen = ≈ 400 MB sparen.',
               '<strong>Swap-Death:</strong> Bei RAM-Überlauf lagert macOS/Linux auf die SSD aus — Tokens/Sek fällt 5–10× und die UI friert ein.',
               '<strong>Hintergrund-Apps sind entscheidend:</strong> Chrome (20 Tabs) = 1–2 GB; Slack = 400–600 MB. Vor dem Modell-Laden schließen.',
             ],
@@ -451,9 +451,9 @@
             type: 'list',
             h2: 'Bestes Modell pro App auf 8 GB RAM',
             items: [
-              '<strong>Ollama:</strong> <code>ollama pull phi4-mini</code> (Phi-4 Mini Q4_K_M, 2,4 GB) — bestes Gleichgewicht. Für Geschwindigkeit: <code>smollm2:1.7b</code>.',
+              '<strong>Ollama:</strong> <code>ollama pull phi4-mini</code> (Phi-4 Mini Q4_K_M, 2,5 GB) — bestes Gleichgewicht. Für Geschwindigkeit: <code>smollm2:1.7b</code>.',
               '<strong>GPT4All:</strong> Modell-Browser → "Llama 3.2 1B Instruct Q4_0" (0,7 GB). "Phi-4 Mini Q4_K_M" falls RAM ausreicht.',
-              '<strong>Jan:</strong> Katalog → "Gemma 3 4B Instruct Q4_K_M" auf Apple Silicon; "Phi-4 Mini Q4_K_M" auf x86.',
+              '<strong>Jan:</strong> Katalog → "Gemma 4 E2B Instruct Q4_K_M" auf Apple Silicon; "Phi-4 Mini Q4_K_M" auf x86.',
               '<strong>llama.cpp:</strong> GGUF direkt von bartowski auf Hugging Face herunterladen. Immer <code>-instruct</code>-Varianten wählen.',
             ],
           },
@@ -461,11 +461,11 @@
             type: 'numbered',
             h2: 'Einstellungen für 30–60 % Mehr Geschwindigkeit',
             items: [
-              '<strong>Kontext auf 1024 kürzen</strong> — größter Einzelgewinn. Ollama: <code>OLLAMA_NUM_CTX=1024</code>. llama.cpp: <code>-c 1024</code>. Spart 400–900 MB, 10–20 % Geschwindigkeitsgewinn.',
+              '<strong>Kontext auf 1024 kürzen</strong> — größter Einzelgewinn. Ollama: <code>OLLAMA_CONTEXT_LENGTH=1024</code>. llama.cpp: <code>-c 1024</code>. Spart 400–900 MB, 10–20 % Geschwindigkeitsgewinn.',
               '<strong>Threads = physische Kerne.</strong> 4-Kern-CPU? <code>-t 4</code> setzen, nicht 8. Hyperthreading schadet der Inferenz (gemeinsame SIMD-Einheiten).',
-              '<strong>Batch-Größe 8 auf schwachen CPUs.</strong> llama.cpp: <code>--n-batch 8</code>. Standard 512 überlastet den L2-Cache. 15–25 % Gewinn bei 4B-Modellen.',
+              '<strong>Batch-Größe 8 auf schwachen CPUs.</strong> llama.cpp: <code>-b 8</code>. Standard 2048 überlastet den L2-Cache. 15–25 % Gewinn bei 4B-Modellen.',
               '<strong>KV-Cache-Quantisierung q8_0.</strong> <code>--cache-type-k q8_0 --cache-type-v q8_0</code>. Halbiert KV-RAM bei vernachlässigbaren Qualitätseinbußen.',
-              '<strong>mlock unter Windows 8 GB deaktivieren.</strong> <code>--no-mlock</code> erlaubt dem OS bessere Cache-Entscheidungen. Kontraintuitiv, aber schneller.',
+              '<strong>mlock unter Windows 8 GB aus lassen.</strong> Übergeben Sie kein <code>--mlock</code>; das OS trifft die Cache-Entscheidungen.',
             ],
           },
           {
@@ -549,7 +549,7 @@
             h2: 'Points Clés',
             items: [
               '<strong>Ollama</strong> — runtime CPU la plus légère en 2026 ; meilleure combo : Ollama + Phi-4 Mini Q4 à 4–14 tok/s sur 8 Go CPU-only.',
-              '<strong>GPT4All</strong> — seule appli avec un plancher de 4 Go RAM et installation zéro-terminal ; meilleur choix pour non-techniciens sous Windows.',
+              '<strong>GPT4All</strong> — installation zéro-terminal ; meilleur choix pour non-techniciens sous Windows.',
               '<strong>Jan</strong> — GUI complète, AGPL open source, native Apple Silicon ; appli GUI la plus légère sur MacBook Air 8 Go ou Mac mini M1.',
               '<strong>llama.cpp</strong> — tok/s le plus élevé (5–15 % de plus qu\'Ollama, 15–25 % de plus que GPT4All) mais nécessite une compilation.',
             ],
@@ -559,7 +559,7 @@
             h2: 'Classement de Vitesse & Meilleurs Modèles',
             items: [
               '<strong>Classement sur CPU identique :</strong> llama.cpp &gt; Ollama &gt; Jan &gt; GPT4All — écart 15–25 %, pas 2–3×.',
-              '<strong>Meilleur modèle sur 8 Go / sans GPU :</strong> Phi-4 Mini 3.8B Q4_K_M pour l\'équilibre (2,4 Go sur disque).',
+              '<strong>Meilleur modèle sur 8 Go / sans GPU :</strong> Phi-4 Mini 3.8B Q4_K_M pour l\'équilibre (2,5 Go sur disque).',
               '<strong>Pour la vitesse max :</strong> SmolLM 2 1.7B Q4 (≈ 1,0 Go) ; <strong>pour la fluidité :</strong> Llama 3.2 1B Q5.',
               '<strong>Attention :</strong> Ne jamais charger de modèle 7B+ sur 8 Go RAM — le swap réduit le débit de 5–10×.',
             ],
@@ -570,8 +570,8 @@
             columns: ['Appli', 'RAM min.', 'Meilleur modèle', 'Vitesse', 'Idéal pour'],
             rows: [
               { Appli: 'Ollama', 'RAM min.': '6 Go', 'Meilleur modèle': 'Phi-4 Mini Q4_K_M', Vitesse: '4–14 tok/s', 'Idéal pour': 'Utilisateurs terminal, meilleur équilibre' },
-              { Appli: 'GPT4All', 'RAM min.': '4 Go', 'Meilleur modèle': 'Llama 3.2 1B Q4_0', Vitesse: '3–10 tok/s', 'Idéal pour': 'Sans terminal, installation la plus simple' },
-              { Appli: 'Jan', 'RAM min.': '6 Go', 'Meilleur modèle': 'Gemma 3 4B Q4_K_M', Vitesse: '3–11 tok/s', 'Idéal pour': 'Apple Silicon 8 Go' },
+              { Appli: 'GPT4All', 'RAM min.': '8 Go (modèles 3B)', 'Meilleur modèle': 'Llama 3.2 1B Q4_0', Vitesse: '3–10 tok/s', 'Idéal pour': 'Sans terminal, installation la plus simple' },
+              { Appli: 'Jan', 'RAM min.': '6 Go', 'Meilleur modèle': 'Gemma 4 E2B Q4_K_M', Vitesse: '3–11 tok/s', 'Idéal pour': 'Apple Silicon 8 Go' },
               { Appli: 'llama.cpp', 'RAM min.': '4 Go', 'Meilleur modèle': 'SmolLM 2 1.7B Q4', Vitesse: '5–18 tok/s', 'Idéal pour': 'Vitesse maximale (compilation requise)' },
             ],
           },
@@ -584,7 +584,7 @@
               { 'Votre situation': 'Ryzen moderne / Intel 12ème gen, à l\'aise avec le terminal', 'Choix': 'Ollama' },
               { 'Votre situation': 'MacBook Air M1 / Mac mini M1 8 Go', 'Choix': 'Jan ou Ollama' },
               { 'Votre situation': 'Laptop Linux, vitesse maximale souhaitée', 'Choix': 'llama.cpp' },
-              { 'Votre situation': '4 Go RAM (sous les prérequis)', 'Choix': 'GPT4All + Llama 3.2 1B Q4_0' },
+              { 'Votre situation': '4 Go RAM (sous les prérequis)', 'Choix': 'llama.cpp + Llama 3.2 1B Q4_0' },
               { 'Votre situation': 'Ancien Intel Core i5-8250U / i7-7700U', 'Choix': 'Ollama + SmolLM 2 1.7B' },
             ],
           },
@@ -595,7 +595,7 @@
             rows: [
               { Matériel: 'Intel i5-8250U + UHD 620', Modèle: 'Phi-4 Mini Q4_K_M', Ollama: '4–6', GPT4All: '3–5', 'llama.cpp': '5–7' },
               { Matériel: 'AMD Ryzen 5 5500U', Modèle: 'Phi-4 Mini Q4_K_M', Ollama: '8–11', GPT4All: '6–9', 'llama.cpp': '9–13' },
-              { Matériel: 'Intel Core Ultra 5 125H', Modèle: 'Gemma 3 4B Q4_K_M', Ollama: '10–14', GPT4All: '8–11', 'llama.cpp': '12–18' },
+              { Matériel: 'Intel Core Ultra 5 125H', Modèle: 'Gemma 4 E2B Q4_K_M', Ollama: '10–14', GPT4All: '8–11', 'llama.cpp': '12–18' },
               { Matériel: 'Apple M1 8 Go', Modèle: 'Llama 3.2 1B Q5_K_M', Ollama: '28–40', GPT4All: '20–30', 'llama.cpp': '32–48' },
             ],
           },
@@ -604,7 +604,7 @@
             h2: 'Pourquoi 8 Go Semble Si Limité',
             items: [
               '<strong>Overhead OS :</strong> Windows/Linux consomme 2,5–3,5 Go au repos — seuls 4,5–5,5 Go restent pour le modèle et le cache KV.',
-              '<strong>Mémoire de travail &gt; taille fichier :</strong> Phi-4 Mini Q4_K_M = 2,4 Go sur disque mais 3,0–3,5 Go en RAM à 2048 tokens. Réduire le contexte à 1024 = économiser ≈ 400 Mo.',
+              '<strong>Mémoire de travail &gt; taille fichier :</strong> Phi-4 Mini Q4_K_M = 2,5 Go sur disque mais 3,0–3,5 Go en RAM à 2048 tokens. Réduire le contexte à 1024 = économiser ≈ 400 Mo.',
               '<strong>Swap fatal :</strong> Quand la RAM sature, macOS/Linux utilise le SSD — tok/s chute de 5–10× et l\'interface gèle.',
               '<strong>Les applis en arrière-plan sont critiques :</strong> Chrome (20 onglets) = 1–2 Go ; Slack = 400–600 Mo. Les fermer avant de charger tout modèle 4B.',
             ],
@@ -613,9 +613,9 @@
             type: 'list',
             h2: 'Meilleur Modèle par Appli sur 8 Go RAM',
             items: [
-              '<strong>Ollama :</strong> <code>ollama pull phi4-mini</code> (Phi-4 Mini Q4_K_M, 2,4 Go) — meilleur équilibre. Pour la vitesse : <code>smollm2:1.7b</code>.',
-              '<strong>GPT4All :</strong> Navigateur de modèles → "Llama 3.2 1B Instruct Q4_0" (0,7 Go). "Phi-4 Mini Q4_K_M" si la RAM le permet.',
-              '<strong>Jan :</strong> Catalogue → "Gemma 3 4B Instruct Q4_K_M" sur Apple Silicon ; "Phi-4 Mini Q4_K_M" sur x86.',
+              '<strong>Ollama :</strong> <code>ollama pull phi4-mini</code> (Phi-4 Mini Q4_K_M, 2,5 Go) — meilleur équilibre. Pour la vitesse : <code>smollm2:1.7b</code>.',
+              '<strong>GPT4All :</strong> Navigateur de modèles → "Llama 3.2 1B Instruct Q4_0" (0,8 Go). "Phi-4 Mini Q4_K_M" si la RAM le permet.',
+              '<strong>Jan :</strong> Catalogue → "Gemma 4 E2B Instruct Q4_K_M" sur Apple Silicon ; "Phi-4 Mini Q4_K_M" sur x86.',
               '<strong>llama.cpp :</strong> Télécharger le GGUF depuis bartowski sur Hugging Face. Toujours choisir les variantes <code>-instruct</code>.',
             ],
           },
@@ -623,11 +623,11 @@
             type: 'numbered',
             h2: 'Paramètres pour 30–60 % de Vitesse en Plus',
             items: [
-              '<strong>Réduire le contexte à 1024</strong> — gain unique le plus important. Ollama : <code>OLLAMA_NUM_CTX=1024</code>. llama.cpp : <code>-c 1024</code>. Économise 400–900 Mo, gain 10–20 % de vitesse.',
+              '<strong>Réduire le contexte à 1024</strong> — gain unique le plus important. Ollama : <code>OLLAMA_CONTEXT_LENGTH=1024</code>. llama.cpp : <code>-c 1024</code>. Économise 400–900 Mo, gain 10–20 % de vitesse.',
               '<strong>Threads = cœurs physiques.</strong> CPU 4 cœurs ? Définir <code>-t 4</code>, pas 8. L\'hyperthreading nuit à l\'inférence (unités SIMD partagées).',
-              '<strong>Taille de lot 8 sur CPU faibles.</strong> llama.cpp : <code>--n-batch 8</code>. La valeur par défaut 512 sature le cache L2. Gain de 15–25 % sur les modèles 4B.',
+              '<strong>Taille de lot 8 sur CPU faibles.</strong> llama.cpp : <code>-b 8</code>. La valeur par défaut 2048 sature le cache L2. Gain de 15–25 % sur les modèles 4B.',
               '<strong>Quantification du cache KV en q8_0.</strong> <code>--cache-type-k q8_0 --cache-type-v q8_0</code>. Divise la RAM KV par deux avec un impact qualité négligeable.',
-              '<strong>Désactiver mlock sous Windows 8 Go.</strong> <code>--no-mlock</code> permet à l\'OS de mieux gérer le cache. Contre-intuitif mais plus rapide.',
+              '<strong>Laisser mlock désactivé sous Windows 8 Go.</strong> Ne passez pas <code>--mlock</code> ; l\'OS gère le cache.',
             ],
           },
           {
@@ -657,7 +657,7 @@
             faqs: [
               {
                 q: 'Puis-je faire tourner l\'IA locale avec 4 Go RAM ?',
-                a: 'Oui — uniquement avec des modèles sub-2B (Llama 3.2 1B Q4_0 ≈ 0,7 Go). GPT4All est la seule appli avec un minimum officiel de 4 Go. Attendez 3–8 tok/s.',
+                a: 'Oui — uniquement avec des modèles sub-2B (Llama 3.2 1B Q4_0 ≈ 0,8 Go). Les prérequis de GPT4All indiquent 16 Go de RAM (8 Go pour les modèles 3B) comme minimum. Attendez 3–8 tok/s.',
               },
               {
                 q: 'Un vieux CPU Intel fonctionne-t-il ?',
@@ -711,7 +711,7 @@
             h2: '重要ポイント',
             items: [
               '<strong>Ollama</strong> — 2026年最軽量CPUランタイム。最良の組み合わせ：Ollama + Phi-4 Mini Q4で4〜14トーク/秒（8GB CPU専用）。',
-              '<strong>GPT4All</strong> — 4GB RAM最低要件＆ターミナル不要インストールの唯一のアプリ。Windows上の非技術者に最適。',
+              '<strong>GPT4All</strong> — ターミナル不要インストールの唯一のアプリ。Windows上の非技術者に最適。',
               '<strong>Jan</strong> — フルGUI、AGPLオープンソース、Apple Siliconネイティブ。8GB MacBook AirまたはM1 Mac miniで最軽量GUIアプリ。',
               '<strong>llama.cpp</strong> — 最高トークン/秒（Ollamaより5〜15%速く、GPT4Allより15〜25%速い）。ただしコンパイルが必要。',
             ],
@@ -721,7 +721,7 @@
             h2: '速度ランキングと推奨モデル',
             items: [
               '<strong>同一CPU上の速度ランキング：</strong> llama.cpp &gt; Ollama &gt; Jan &gt; GPT4All — 差は15〜25%（2〜3倍ではない）。',
-              '<strong>8GB/GPU無しの最良モデル：</strong> Phi-4 Mini 3.8B Q4_K_Mがバランス良好（ディスク2.4GB）。',
+              '<strong>8GB/GPU無しの最良モデル：</strong> Phi-4 Mini 3.8B Q4_K_Mがバランス良好（ディスク2.5GB）。',
               '<strong>最速を求めるなら：</strong> SmolLM 2 1.7B Q4（≈1.0GB）; <strong>最滑らかな会話感：</strong> Llama 3.2 1B Q5。',
               '<strong>警告：</strong> 8GB RAMで7B以上のモデルを絶対に実行しないこと — スワップにより速度が5〜10倍低下。',
             ],
@@ -732,8 +732,8 @@
             columns: ['アプリ', '最低RAM', '推奨モデル', '速度', '最適な用途'],
             rows: [
               { 'アプリ': 'Ollama', '最低RAM': '6GB', '推奨モデル': 'Phi-4 Mini Q4_K_M', '速度': '4〜14 tok/s', '最適な用途': 'ターミナルユーザー、バランス重視' },
-              { 'アプリ': 'GPT4All', '最低RAM': '4GB', '推奨モデル': 'Llama 3.2 1B Q4_0', '速度': '3〜10 tok/s', '最適な用途': 'ターミナル不要、最も簡単なインストール' },
-              { 'アプリ': 'Jan', '最低RAM': '6GB', '推奨モデル': 'Gemma 3 4B Q4_K_M', '速度': '3〜11 tok/s', '最適な用途': 'Apple Silicon 8GB' },
+              { 'アプリ': 'GPT4All', '最低RAM': '8GB（3Bモデル）', '推奨モデル': 'Llama 3.2 1B Q4_0', '速度': '3〜10 tok/s', '最適な用途': 'ターミナル不要、最も簡単なインストール' },
+              { 'アプリ': 'Jan', '最低RAM': '6GB', '推奨モデル': 'Gemma 4 E2B Q4_K_M', '速度': '3〜11 tok/s', '最適な用途': 'Apple Silicon 8GB' },
               { 'アプリ': 'llama.cpp', '最低RAM': '4GB', '推奨モデル': 'SmolLM 2 1.7B Q4', '速度': '5〜18 tok/s', '最適な用途': '最高速度（コンパイル必要）' },
             ],
           },
@@ -746,7 +746,7 @@
               { '状況': '最新Ryzen / Intel第12世代、ターミナルに慣れている', '選択': 'Ollama' },
               { '状況': 'MacBook Air M1 / Mac mini M1 8GB', '選択': 'JanまたはOllama' },
               { '状況': 'Linuxラップトップ、最大トークン/秒を求める', '選択': 'llama.cpp' },
-              { '状況': '4GB RAM（最低要件以下）', '選択': 'GPT4All + Llama 3.2 1B Q4_0' },
+              { '状況': '4GB RAM（最低要件以下）', '選択': 'llama.cpp + Llama 3.2 1B Q4_0' },
               { '状況': '旧型Intel Core i5-8250U / i7-7700U', '選択': 'Ollama + SmolLM 2 1.7B' },
             ],
           },
@@ -757,7 +757,7 @@
             rows: [
               { 'ハードウェア': 'Intel i5-8250U + UHD 620', 'モデル': 'Phi-4 Mini Q4_K_M', 'Ollama': '4〜6', 'GPT4All': '3〜5', 'llama.cpp': '5〜7' },
               { 'ハードウェア': 'AMD Ryzen 5 5500U', 'モデル': 'Phi-4 Mini Q4_K_M', 'Ollama': '8〜11', 'GPT4All': '6〜9', 'llama.cpp': '9〜13' },
-              { 'ハードウェア': 'Intel Core Ultra 5 125H', 'モデル': 'Gemma 3 4B Q4_K_M', 'Ollama': '10〜14', 'GPT4All': '8〜11', 'llama.cpp': '12〜18' },
+              { 'ハードウェア': 'Intel Core Ultra 5 125H', 'モデル': 'Gemma 4 E2B Q4_K_M', 'Ollama': '10〜14', 'GPT4All': '8〜11', 'llama.cpp': '12〜18' },
               { 'ハードウェア': 'Apple M1 8GB', 'モデル': 'Llama 3.2 1B Q5_K_M', 'Ollama': '28〜40', 'GPT4All': '20〜30', 'llama.cpp': '32〜48' },
             ],
           },
@@ -766,7 +766,7 @@
             h2: '8GBがなぜ狭く感じるのか',
             items: [
               '<strong>OSオーバーヘッド：</strong> Windows/Linuxはアイドル時に2.5〜3.5GBを消費 — モデルとKVキャッシュに残るのは4.5〜5.5GBのみ。',
-              '<strong>実働メモリ > ファイルサイズ：</strong> Phi-4 Mini Q4_K_Mはディスク上2.4GBだが、2048トークンコンテキストでRAMは3.0〜3.5GB。コンテキストを1024に削減すると≈400MB節約。',
+              '<strong>実働メモリ > ファイルサイズ：</strong> Phi-4 Mini Q4_K_Mはディスク上2.5GBだが、2048トークンコンテキストでRAMは3.0〜3.5GB。コンテキストを1024に削減すると≈400MB節約。',
               '<strong>スワップ死：</strong> RAMが満杯になるとmacOS/LinuxがSSDへページング — トークン/秒が5〜10倍低下しUIが固まる。',
               '<strong>バックグラウンドアプリが最重要：</strong> Chrome（20タブ）= 1〜2GB；Slack = 400〜600MB。4Bモデル読み込み前に閉じること。',
             ],
@@ -775,9 +775,9 @@
             type: 'list',
             h2: '8GB RAMでアプリごとの推奨モデル',
             items: [
-              '<strong>Ollama：</strong> <code>ollama pull phi4-mini</code>（Phi-4 Mini Q4_K_M、2.4GB）— 最良のバランス。速度重視なら：<code>smollm2:1.7b</code>。',
-              '<strong>GPT4All：</strong> モデルブラウザ → "Llama 3.2 1B Instruct Q4_0"（0.7GB、最軽量）。RAMに余裕があれば"Phi-4 Mini Q4_K_M"。',
-              '<strong>Jan：</strong> カタログ → Apple Siliconなら"Gemma 3 4B Instruct Q4_K_M"；x86なら"Phi-4 Mini Q4_K_M"。',
+              '<strong>Ollama：</strong> <code>ollama pull phi4-mini</code>（Phi-4 Mini Q4_K_M、2.5GB）— 最良のバランス。速度重視なら：<code>smollm2:1.7b</code>。',
+              '<strong>GPT4All：</strong> モデルブラウザ → "Llama 3.2 1B Instruct Q4_0"（0.8GB、最軽量）。RAMに余裕があれば"Phi-4 Mini Q4_K_M"。',
+              '<strong>Jan：</strong> カタログ → Apple Siliconなら"Gemma 4 E2B Instruct Q4_K_M"；x86なら"Phi-4 Mini Q4_K_M"。',
               '<strong>llama.cpp：</strong> Hugging FaceのbartowskiからGGUFを直接ダウンロード。必ず<code>-instruct</code>バリアントを選択。',
             ],
           },
@@ -785,11 +785,11 @@
             type: 'numbered',
             h2: '速度30〜60%向上の設定',
             items: [
-              '<strong>コンテキストを1024に削減</strong> — 最大の単一改善策。Ollama：<code>OLLAMA_NUM_CTX=1024</code>。llama.cpp：<code>-c 1024</code>。400〜900MB節約、速度10〜20%向上。',
+              '<strong>コンテキストを1024に削減</strong> — 最大の単一改善策。Ollama：<code>OLLAMA_CONTEXT_LENGTH=1024</code>。llama.cpp：<code>-c 1024</code>。400〜900MB節約、速度10〜20%向上。',
               '<strong>スレッド数 = 物理コア数。</strong> 4コアCPU？ <code>-t 4</code>に設定（8ではなく）。ハイパースレッディングは推論に逆効果（共有SIMDユニット）。',
-              '<strong>弱いCPUではバッチサイズ8。</strong> llama.cpp：<code>--n-batch 8</code>。デフォルト512は4コアCPUのL2キャッシュを圧迫。4Bモデルで15〜25%向上。',
+              '<strong>弱いCPUではバッチサイズ8。</strong> llama.cpp：<code>-b 8</code>。デフォルト2048は4コアCPUのL2キャッシュを圧迫。4Bモデルで15〜25%向上。',
               '<strong>KVキャッシュ量子化q8_0。</strong> <code>--cache-type-k q8_0 --cache-type-v q8_0</code>。品質への影響はほぼゼロでKV RAMを半分に。',
-              '<strong>Windows 8GBではmlockを無効化。</strong> <code>--no-mlock</code>でOSがより賢いキャッシュ決定を行える。直感に反するが実際に速い。',
+              '<strong>Windows 8GBではmlockをオフのままに。</strong> <code>--mlock</code>を渡さず、キャッシュはOSに任せる。',
             ],
           },
           {
@@ -819,7 +819,7 @@
             faqs: [
               {
                 q: '4GB RAMでローカルAIを実行できますか？',
-                a: 'はい — sub-2Bモデルのみ（Llama 3.2 1B Q4_0 ≈ 0.7GB）。GPT4AllはRAM 4GBを公式最小要件とする唯一のアプリ。3〜8 tok/sを期待してください。',
+                a: 'はい — sub-2Bモデルのみ（Llama 3.2 1B Q4_0 ≈ 0.8GB）。GPT4Allのシステム要件は最低16GB RAM（3Bモデルなら8GB）と記載しています。3〜8 tok/sを期待してください。',
               },
               {
                 q: '古いIntel CPUは動作しますか？',
@@ -873,7 +873,7 @@
             h2: '关键结论',
             items: [
               '<strong>Ollama</strong> — 2026年最精简CPU运行时；最佳组合：Ollama + Phi-4 Mini Q4，8GB仅CPU可达4〜14 tok/s。',
-              '<strong>GPT4All</strong> — 唯一支持4GB内存最低要求且无需命令行安装的应用；Windows非技术用户首选。',
+              '<strong>GPT4All</strong> — 唯一无需命令行即可安装的应用；Windows非技术用户首选。',
               '<strong>Jan</strong> — 完整GUI、AGPL开源、Apple Silicon原生；8GB MacBook Air或M1 Mac mini上最轻量的GUI应用。',
               '<strong>llama.cpp</strong> — 最高令牌/秒（比Ollama快5〜15%，比GPT4All快15〜25%），但需要编译步骤。',
             ],
@@ -883,7 +883,7 @@
             h2: '速度排名与推荐模型',
             items: [
               '<strong>相同CPU上的速度排名：</strong> llama.cpp &gt; Ollama &gt; Jan &gt; GPT4All — 差距15〜25%，而非2〜3倍。',
-              '<strong>8GB/无GPU最佳模型：</strong> Phi-4 Mini 3.8B Q4_K_M（磁盘2.4GB），兼顾速度与质量。',
+              '<strong>8GB/无GPU最佳模型：</strong> Phi-4 Mini 3.8B Q4_K_M（磁盘2.5GB），兼顾速度与质量。',
               '<strong>追求极速：</strong> SmolLM 2 1.7B Q4（≈1.0GB）；<strong>最流畅对话体验：</strong> Llama 3.2 1B Q5。',
               '<strong>警告：</strong> 8GB内存绝对不要运行7B+模型——交换分区会使吞吐量降低5〜10倍。',
             ],
@@ -894,9 +894,9 @@
             columns: ['应用', '最低内存', '推荐模型', '速度', '最适合'],
             rows: [
               { '应用': 'Ollama', '最低内存': '6GB', '推荐模型': 'Phi-4 Mini Q4_K_M', '速度': '4〜14 tok/s', '最适合': '命令行用户，最佳平衡' },
-              { '应用': 'GPT4All', '最低内存': '4GB', '推荐模型': 'Llama 3.2 1B Q4_0', '速度': '3〜10 tok/s', '最适合': '无命令行，安装最简单' },
-              { '应用': 'Jan', '最低内存': '6GB', '推荐模型': 'Gemma 3 4B Q4_K_M', '速度': '3〜11 tok/s', '最适合': 'Apple Silicon 8GB' },
-              { '应用': 'llama.cpp', '最低内存': '4GB', '推荐模型': 'SmolLM 2 1.7B Q4', '速度': '5〜18 tok/s', '最适合': '最高速度（需编译）' },
+              { '应用': 'GPT4All', '最低内存': '8GB（3B模型）', '推荐模型': 'Llama 3.2 1B Q4_0', '速度': '3〜10 tok/s', '最适合': '无命令行，安装最简单' },
+              { '应用': 'Jan', '最低内存': '6GB', '推荐模型': 'Gemma 4 E2B Q4_K_M', '速度': '3〜11 tok/s', '最适合': 'Apple Silicon 8GB' },
+              { '应用': 'llama.cpp', '最低内存': '8GB（3B模型）', '推荐模型': 'SmolLM 2 1.7B Q4', '速度': '5〜18 tok/s', '最适合': '最高速度（需编译）' },
             ],
           },
           {
@@ -908,7 +908,7 @@
               { '您的情况': '现代Ryzen / Intel第12代，熟悉命令行', '选择': 'Ollama' },
               { '您的情况': 'MacBook Air M1 / Mac mini M1 8GB', '选择': 'Jan或Ollama' },
               { '您的情况': 'Linux笔记本，追求最大令牌/秒', '选择': 'llama.cpp' },
-              { '您的情况': '4GB内存（低于最低要求）', '选择': 'GPT4All + Llama 3.2 1B Q4_0' },
+              { '您的情况': '4GB内存（低于最低要求）', '选择': 'llama.cpp + Llama 3.2 1B Q4_0' },
               { '您的情况': '旧型Intel Core i5-8250U / i7-7700U', '选择': 'Ollama + SmolLM 2 1.7B' },
             ],
           },
@@ -919,7 +919,7 @@
             rows: [
               { '硬件': 'Intel i5-8250U + UHD 620', '模型': 'Phi-4 Mini Q4_K_M', 'Ollama': '4〜6', 'GPT4All': '3〜5', 'llama.cpp': '5〜7' },
               { '硬件': 'AMD Ryzen 5 5500U', '模型': 'Phi-4 Mini Q4_K_M', 'Ollama': '8〜11', 'GPT4All': '6〜9', 'llama.cpp': '9〜13' },
-              { '硬件': 'Intel Core Ultra 5 125H', '模型': 'Gemma 3 4B Q4_K_M', 'Ollama': '10〜14', 'GPT4All': '8〜11', 'llama.cpp': '12〜18' },
+              { '硬件': 'Intel Core Ultra 5 125H', '模型': 'Gemma 4 E2B Q4_K_M', 'Ollama': '10〜14', 'GPT4All': '8〜11', 'llama.cpp': '12〜18' },
               { '硬件': 'Apple M1 8GB', '模型': 'Llama 3.2 1B Q5_K_M', 'Ollama': '28〜40', 'GPT4All': '20〜30', 'llama.cpp': '32〜48' },
             ],
           },
@@ -928,7 +928,7 @@
             h2: '为什么8GB感觉如此紧张',
             items: [
               '<strong>操作系统开销：</strong> Windows/Linux空闲时消耗2.5〜3.5GB——模型和KV缓存仅剩4.5〜5.5GB。',
-              '<strong>工作内存 > 文件大小：</strong> Phi-4 Mini Q4_K_M磁盘2.4GB，但2048 token上下文时内存占用3.0〜3.5GB。将上下文削减至1024可节省≈400MB。',
+              '<strong>工作内存 > 文件大小：</strong> Phi-4 Mini Q4_K_M磁盘2.5GB，但2048 token上下文时内存占用3.0〜3.5GB。将上下文削减至1024可节省≈400MB。',
               '<strong>交换死亡：</strong> 内存满载后macOS/Linux将数据换页至SSD——令牌/秒下降5〜10倍，界面卡死。',
               '<strong>后台应用影响最大：</strong> Chrome（20个标签）= 1〜2GB；Slack = 400〜600MB。加载任何4B模型前关闭它们。',
             ],
@@ -937,9 +937,9 @@
             type: 'list',
             h2: '8GB内存下各应用推荐模型',
             items: [
-              '<strong>Ollama：</strong> <code>ollama pull phi4-mini</code>（Phi-4 Mini Q4_K_M，2.4GB）——最佳平衡。追求速度：<code>smollm2:1.7b</code>。',
-              '<strong>GPT4All：</strong> 模型浏览器 → "Llama 3.2 1B Instruct Q4_0"（0.7GB，最轻量）。内存允许时选"Phi-4 Mini Q4_K_M"。',
-              '<strong>Jan：</strong> 目录 → Apple Silicon选"Gemma 3 4B Instruct Q4_K_M"；x86选"Phi-4 Mini Q4_K_M"。',
+              '<strong>Ollama：</strong> <code>ollama pull phi4-mini</code>（Phi-4 Mini Q4_K_M，2.5GB）——最佳平衡。追求速度：<code>smollm2:1.7b</code>。',
+              '<strong>GPT4All：</strong> 模型浏览器 → "Llama 3.2 1B Instruct Q4_0"（0.8GB，最轻量）。内存允许时选"Phi-4 Mini Q4_K_M"。',
+              '<strong>Jan：</strong> 目录 → Apple Silicon选"Gemma 4 E2B Instruct Q4_K_M"；x86选"Phi-4 Mini Q4_K_M"。',
               '<strong>llama.cpp：</strong> 从Hugging Face的bartowski直接下载GGUF。始终选择<code>-instruct</code>变体。',
             ],
           },
@@ -947,11 +947,11 @@
             type: 'numbered',
             h2: '提速30〜60%的设置技巧',
             items: [
-              '<strong>将上下文削减至1024</strong> — 最大单项优化。Ollama：<code>OLLAMA_NUM_CTX=1024</code>。llama.cpp：<code>-c 1024</code>。节省400〜900MB，速度提升10〜20%。',
+              '<strong>将上下文削减至1024</strong> — 最大单项优化。Ollama：<code>OLLAMA_CONTEXT_LENGTH=1024</code>。llama.cpp：<code>-c 1024</code>。节省400〜900MB，速度提升10〜20%。',
               '<strong>线程数 = 物理核心数。</strong> 4核CPU？设置<code>-t 4</code>而非8。超线程对推断有害（共享SIMD单元）。',
-              '<strong>弱CPU上批处理大小设为8。</strong> llama.cpp：<code>--n-batch 8</code>。默认512会击穿4核CPU的L2缓存。4B模型提升15〜25%。',
+              '<strong>弱CPU上批处理大小设为8。</strong> llama.cpp：<code>-b 8</code>。默认2048会击穿4核CPU的L2缓存。4B模型提升15〜25%。',
               '<strong>KV缓存量化q8_0。</strong> <code>--cache-type-k q8_0 --cache-type-v q8_0</code>。质量影响可忽略，KV内存减半。',
-              '<strong>在Windows 8GB系统禁用mlock。</strong> <code>--no-mlock</code>让OS做出更智能的缓存决策。违反直觉，但实际更快。',
+              '<strong>在Windows 8GB系统保持mlock关闭。</strong> 不要传 <code>--mlock</code>，缓存交给OS决定。',
             ],
           },
           {
@@ -981,7 +981,7 @@
             faqs: [
               {
                 q: '4GB内存能运行本地AI吗？',
-                a: '可以——仅限sub-2B模型（Llama 3.2 1B Q4_0 ≈ 0.7GB）。GPT4All是唯一官方支持4GB最低要求的应用。预期3〜8 tok/s。',
+                a: '可以——仅限sub-2B模型（Llama 3.2 1B Q4_0 ≈ 0.8GB）。GPT4All的系统要求将16GB内存（3B模型为8GB）列为最低要求。预期3〜8 tok/s。',
               },
               {
                 q: '旧型Intel CPU能用吗？',
