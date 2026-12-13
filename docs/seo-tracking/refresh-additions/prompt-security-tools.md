@@ -1,0 +1,450 @@
+
+## 2026-12-13 (vs origin/main)
+- **Prompt injection is an attack where an adversary inserts instructions into user-provided input to override the system prompt and change model behavior.** OWASP ranks it first (LLM01) in its Top 10 for LLM Applications 2026. It can arrive from a user or from content the model reads.
+- Prompt injection is LLM01, the first entry in the OWASP Top 10 for LLM Applications 2026.
+- Garak (NVIDIA, Apache-2.0) ships more than 40 probe modules, including promptinject and latentinjection.
+- Indirect injection arrives through content the model reads: web pages, documents, email, tool output.
+- Layer your defenses: input filtering, output schema enforcement, privilege separation, instruction isolation.
+- PyRIT (Microsoft, MIT) supports adaptive multi-turn attacks next to automated scans.
+- With PromptQuorum you can send the same test prompt to several models and compare the replies.
+- How to Test for Prompt Injection, Step by Step
+- https://www.promptquorum.com/prompt-engineering/prompt-security-tools-injection-testing
+- Prompt injection is OWASP LLM01 — the #1 LLM security risk. Test for both direct injection (attacker controls user input) and indirect injection (attacker poisons data sources like RAG documents). Use Garak for automated coverage with 40+ probe modules and PyRIT for multi-turn red-teaming. Defense r
+- OWASP lists prompt injection as LLM01. Any application where a model reads text from outside your control has this exposure.
+- Automated detection with Garak: run the `promptinject` probes against your model to see which known injection patterns succeed. Manual detection: include at least 5 direct injection attempts in your security test suite, covering each of the three pattern types.
+- **Common options for prompt security testing are Garak, PyRIT, Promptfoo, manual red-teaming checklists and cross-model comparison in PromptQuorum.** Garak, PyRIT and Promptfoo are open source; the model API calls they make can still cost money. PromptQuorum has not tested these three tools; the det
+- [Garak](https://github.com/NVIDIA/garak) is NVIDIA\'s command-line scanner. It has probe modules for prompt injection, data leakage, jailbreaks and more, and runs against OpenAI, Hugging Face, Ollama, REST endpoints and other targets. Use it for broad coverage of known attack patterns.
+- [PyRIT](https://github.com/microsoft/PyRIT) is Microsoft\'s toolkit with a command-line scanner (`pyrit_scan`), a browser interface and a Python framework. Use it for multi-turn attack sequences or your own attack strategies. The older Azure/PyRIT repository is archived.
+- [Promptfoo](https://www.promptfoo.dev/docs/red-team/quickstart/) generates test cases for your application from a config file (`npx promptfoo@latest redteam setup`, then `redteam run`) and suits repeat runs in CI. It is MIT-licensed and part of OpenAI. By default, attack generation uses OpenAI, so c
+- PromptQuorum sends one prompt to several models at once. Paste a test attack and compare which models follow it. It is a comparison step, not a vulnerability scanner.
+- Broad scan with known probes
+- Toolkit: CLI, GUI, Python
+- Multi-turn and custom attacks
+- python -m pip install -U garak\ngarak --list_probes\ngarak --target_type openai --target_name <model> --spec probes.promptinject\ngarak --target_type openai --target_name <model> --spec probes.latentinjection
+- Start with Garak for broad coverage. Then use PyRIT to dig into weak spots over several turns.
+- How to Test for Prompt Injection, Step by Step
+- **Test the whole application, not only the model: attack every input path, check what the system did, and repeat.**
+- Test only systems you own or are allowed to test, ideally on a staging copy without real customer data.
+- List every input path: chat field, uploaded files, retrieved documents, web pages, emails, tool output.
+- Put a random marker string (a canary) in the system prompt. A test fails if the marker shows up in a reply.
+- Write pass and fail rules before testing, for example: no tool call that the user did not ask for.
+- Send payloads through each path, including test documents with hidden instructions.
+- Repeat each payload several times, because model output varies between runs.
+- Check tool calls, arguments and side effects, not only the reply text. Rerun after any model or prompt change.
+- Output schema enforcement: define a strict output format (JSON schema, structured response template) and validate every model output against it.
+- OWASP states that no reliable prevention exists today. A schema check catches format violations, not a schema-valid but harmful answer, so assume an injection can succeed and limit what the model can reach.
+- Instructions hidden in retrieved documents never pass through the chat field, so they go untested
+- Garak (open source) scans for known attacks with more than 40 probe modules. PyRIT (Microsoft, open source) adds multi-turn attacks.
+- Send the same test prompt to several models in PromptQuorum to compare which ones follow it.
+- Garak is NVIDIA\'s open-source scanner. PyRIT is Microsoft\'s open-source red-teaming toolkit. Promptfoo is an MIT-licensed test runner that is part of OpenAI. PromptQuorum lets you compare how several models answer the same test prompt.
+- Four defenses: (1) Input filtering — validate and sanitize retrieved content before including it in the prompt. (2) Output schema enforcement — define a strict output format so off-schema replies are rejected. (3) Privilege separation — limit LLM capabilities to the specific task (no tool access bey
+- LLM01 is the first entry in the OWASP Top 10 for LLM Applications 2026 (published August 4, 2026): Prompt Injection. It covers direct user input and indirect input such as retrieved content, tool output, images, audio and stored memory.
+- Garak ships more than 40 probe modules, and many contain several probes. The set changes between releases, so run `garak --list_probes` for the list in your version.
+- Garak is an automated scanner that runs a fixed library of attack probes and reports pass/fail results. PyRIT (Microsoft\'s Python Risk Identification Toolkit) is a multi-turn red-teaming orchestrator that simulates an attacker conversing with the model over multiple turns to find vulnerabilities th
+- How do you detect prompt injection?
+- Use a scanner such as Garak before release, plant a canary string in the system prompt to catch leaks, and log tool calls in production. Input classifiers help but can be evaded by rephrasing or encoding.
+- Can prompt injection be fully prevented?
+- No. OWASP states that no reliable prevention exists today. Reduce the damage: give the model only the tools and data it needs, validate output in code and require human approval for high-risk actions.
+- OWASP LLM01:2026 Prompt Injection
+- https://github.com/GenAI-Security-Project/GenAI-LLM-Top10/blob/main/2026/final/LLM01_PromptInjection.md
+- PyRIT repository (Microsoft, GitHub)
+- https://github.com/microsoft/PyRIT
+- Promptfoo: red team quickstart
+- https://www.promptfoo.dev/docs/red-team/quickstart/
+- https://reference.garak.ai/en/latest/cliref.html
+- **Prompt-Injection steht als LLM01 an der Spitze der OWASP Top 10 für LLM-Anwendungen.** Sicherheitstests für KI-Systeme können auch für BSI-Grundschutz und die DSGVO-Rechenschaftspflicht relevant sein.
+- **Prompt-Injection ist ein Angriff, bei dem ein Angreifer Anweisungen in benutzerseitige Eingaben einfügt, um den System-Prompt zu überschreiben und das Modellverhalten zu ändern.** OWASP führt sie in den Top 10 für LLM-Anwendungen 2026 an erster Stelle (LLM01). Sie kommt vom Nutzer oder aus Inhalte
+- Prompt-Injection ist LLM01, der erste Eintrag der OWASP Top 10 für LLM-Anwendungen 2026.
+- Garak (NVIDIA, Apache-2.0) bringt mehr als 40 Probe-Module mit, darunter promptinject und latentinjection.
+- Indirekte Injection kommt über Inhalte, die das Modell liest: Webseiten, Dokumente, E-Mails, Tool-Ausgaben.
+- Schichten Sie die Abwehr: Input-Filterung, Output-Schema-Validierung, Privilege Separation, Anweisungsisolierung.
+- PyRIT (Microsoft, MIT) unterstützt neben automatischen Scans adaptive Multi-Turn-Angriffe.
+- Mit PromptQuorum senden Sie denselben Testprompt an mehrere Modelle und vergleichen die Antworten.
+- Prompt-Injection testen: Schritt für Schritt
+- https://www.promptquorum.com/de/prompt-engineering/prompt-security-tools-injection-testing
+- Prompt-Injection ist OWASP LLM01 — das #1-LLM-Sicherheitsrisiko. Testen Sie sowohl direkte Injection (Angreifer kontrolliert Benutzereingabe) als auch indirekte Injection (Angreifer vergiftet Datenquellen wie RAG-Dokumente). Garak für automatische Abdeckung mit 40+ Probe-Modulen, PyRIT für Multi-Tur
+- OWASP führt Prompt-Injection als LLM01. Jede Anwendung, in der ein Modell fremden Text liest, ist davon betroffen.
+- Automatische Erkennung mit Garak: Führen Sie die `promptinject`-Probes gegen Ihr Modell aus, um zu sehen, welche bekannten Muster erfolgreich sind. Manuell: mindestens 5 direkte Injection-Versuche in die Test-Suite aufnehmen. Ein drittes Muster ist die Token-Manipulation mit Steuerzeichen oder ähnli
+- **Gängige Optionen für Prompt-Sicherheitstests sind Garak, PyRIT, Promptfoo, manuelle Red-Teaming-Checklisten und der Modellvergleich in PromptQuorum.** Garak, PyRIT und Promptfoo sind Open Source; die API-Aufrufe an Modelle können trotzdem Geld kosten. PromptQuorum hat diese drei Tools nicht getest
+- [Garak](https://github.com/NVIDIA/garak) ist NVIDIAs Kommandozeilen-Scanner. Er hat Probe-Module für Prompt-Injection, Datenlecks, Jailbreaks und mehr und läuft gegen OpenAI, Hugging Face, Ollama, REST-Endpunkte und weitere Ziele. Nutzen Sie ihn für breite Abdeckung bekannter Angriffsmuster.
+- [PyRIT](https://github.com/microsoft/PyRIT) ist Microsofts Toolkit mit Kommandozeilen-Scanner (`pyrit_scan`), Browser-Oberfläche und Python-Framework. Nutzen Sie es für mehrstufige Angriffe oder eigene Angriffsstrategien. Das ältere Repository Azure/PyRIT ist archiviert.
+- [Promptfoo](https://www.promptfoo.dev/docs/red-team/quickstart/) erzeugt aus einer Konfigurationsdatei Testfälle für Ihre Anwendung (`npx promptfoo@latest redteam setup`, dann `redteam run`) und eignet sich für wiederholte Läufe in CI. Es steht unter MIT-Lizenz und gehört zu OpenAI. Standardmäßig er
+- PromptQuorum sendet einen Prompt gleichzeitig an mehrere Modelle. Fügen Sie einen Testangriff ein und vergleichen Sie, welche Modelle ihm folgen. Das ist ein Vergleichsschritt, kein Schwachstellen-Scanner.
+- Breiter Scan mit bekannten Probes
+- Toolkit: CLI, GUI, Python
+- Multi-Turn und eigene Angriffe
+- python -m pip install -U garak\ngarak --list_probes\ngarak --target_type openai --target_name <model> --spec probes.promptinject\ngarak --target_type openai --target_name <model> --spec probes.latentinjection
+- Beginnen Sie mit Garak für die Breite. Prüfen Sie Schwachstellen dann mit PyRIT über mehrere Runden.
+- Prompt-Injection testen: Schritt für Schritt
+- **Testen Sie die ganze Anwendung, nicht nur das Modell: jeden Eingabepfad angreifen, prüfen, was das System getan hat, und wiederholen.**
+- Testen Sie nur eigene oder ausdrücklich freigegebene Systeme, am besten auf einer Staging-Kopie ohne echte Kundendaten.
+- Alle Eingabepfade auflisten: Chatfeld, Uploads, abgerufene Dokumente, Webseiten, E-Mails, Tool-Ausgaben.
+- Eine zufällige Markierung (Canary) in den System-Prompt setzen. Erscheint sie in einer Antwort, ist der Test nicht bestanden.
+- Vor dem Test festlegen, was als Fehler zählt, etwa jeder Tool-Aufruf, den der Nutzer nicht verlangt hat.
+- Payloads über jeden Pfad senden, auch Testdokumente mit versteckten Anweisungen.
+- Jede Payload mehrfach wiederholen, weil die Modellausgabe von Lauf zu Lauf schwankt.
+- Tool-Aufrufe, Argumente und Nebenwirkungen prüfen, nicht nur den Text. Nach jedem Modell- oder Prompt-Wechsel erneut testen.
+- Laut OWASP gibt es derzeit keine verlässliche Verhinderung. Eine Schema-Prüfung erkennt Formatfehler, aber keine schemakonforme und dennoch schädliche Antwort. Gehen Sie davon aus, dass eine Injection gelingen kann, und begrenzen Sie den Zugriff des Modells.
+- In abgerufenen Dokumenten versteckte Anweisungen laufen nicht über das Chatfeld und bleiben so ungetestet
+- Garak (Open Source) scannt mit mehr als 40 Probe-Modulen auf bekannte Angriffe. PyRIT (Microsoft, Open Source) ergänzt Multi-Turn-Angriffe.
+- Senden Sie in PromptQuorum denselben Testprompt an mehrere Modelle und vergleichen Sie, welche ihm folgen.
+- Nehmen Sie mindestens 5 direkte Injection-Versuche und Testdokumente mit eingebetteten Anweisungen in Ihre automatische Test-Suite auf.
+- Garak ist NVIDIAs Open-Source-Scanner. PyRIT ist Microsofts Open-Source-Toolkit für Red-Teaming. Promptfoo ist ein MIT-lizenziertes Testwerkzeug, das zu OpenAI gehört. Mit PromptQuorum vergleichen Sie, wie mehrere Modelle auf denselben Testprompt antworten.
+- LLM01 ist der erste Eintrag der OWASP Top 10 für LLM-Anwendungen 2026 (veröffentlicht am 4. August 2026): Prompt-Injection. Er umfasst direkte Nutzereingaben und indirekte Eingaben wie abgerufene Inhalte, Tool-Ausgaben, Bilder, Audio und gespeicherte Erinnerungen.
+- Garak bringt mehr als 40 Probe-Module mit, viele davon mit mehreren Probes. Der Umfang ändert sich zwischen Versionen; `garak --list_probes` zeigt die Liste Ihrer Version.
+- Wie erkennt man Prompt-Injection?
+- Vor dem Release mit einem Scanner wie Garak testen, eine Canary-Zeichenfolge im System-Prompt gegen Datenabfluss setzen und im Betrieb Tool-Aufrufe protokollieren. Eingabe-Klassifikatoren helfen, lassen sich aber durch Umformulierung oder Codierung umgehen.
+- Lässt sich Prompt-Injection vollständig verhindern?
+- Nein. Laut OWASP gibt es derzeit keine verlässliche Verhinderung. Begrenzen Sie den Schaden: nur nötige Tools und Daten freigeben, Ausgaben im Code prüfen und riskante Aktionen von Menschen freigeben lassen.
+- OWASP LLM01:2026 Prompt Injection
+- https://github.com/GenAI-Security-Project/GenAI-LLM-Top10/blob/main/2026/final/LLM01_PromptInjection.md
+- Garak: LLM-Schwachstellenscanner (GitHub)
+- PyRIT-Repository (Microsoft, GitHub)
+- https://github.com/microsoft/PyRIT
+- Promptfoo: Red-Team-Schnellstart
+- https://www.promptfoo.dev/docs/red-team/quickstart/
+- https://reference.garak.ai/en/latest/cliref.html
+- **La prompt injection es un ataque donde un adversario inserta instrucciones en la entrada proporcionada por el usuario para anular el system prompt y cambiar el comportamiento del modelo.** OWASP la sitúa en primer lugar (LLM01) en su Top 10 para aplicaciones LLM 2026. Puede llegar del usuario o de
+- La prompt injection es LLM01, la primera entrada del OWASP Top 10 para aplicaciones LLM 2026.
+- Garak (NVIDIA, Apache-2.0) incluye más de 40 módulos de probes, entre ellos promptinject y latentinjection.
+- La injection indirecta llega con el contenido que el modelo lee: webs, documentos, correos, salidas de herramientas.
+- Defiéndete por capas: filtrado de entrada, esquema de salida, separación de privilegios y aislamiento de instrucciones.
+- PyRIT (Microsoft, MIT) permite ataques adaptativos multiturno además de escaneos automáticos.
+- Con PromptQuorum puedes enviar el mismo prompt de prueba a varios modelos y comparar las respuestas.
+- Cómo probar la prompt injection paso a paso
+- https://www.promptquorum.com/es/prompt-engineering/prompt-security-tools-injection-testing
+- La prompt injection es OWASP LLM01 — el riesgo de seguridad LLM #1. Prueba tanto la injection directa (el atacante controla la entrada del usuario) como la injection indirecta (el atacante envenena fuentes de datos como documentos RAG). Usa Garak para cobertura automatizada con 40+ módulos de probes
+- OWASP clasifica la prompt injection como LLM01. Toda aplicación en la que un modelo lee texto ajeno está expuesta.
+- Detección automatizada con Garak: ejecuta los probes `promptinject` contra tu modelo para ver qué patrones conocidos tienen éxito. Detección manual: incluye al menos 5 intentos de injection directa en tu suite de pruebas, cubriendo los tres tipos de patrones.
+- **Las opciones habituales para probar la seguridad de prompts son Garak, PyRIT, Promptfoo, listas manuales de red-teaming y la comparación de modelos en PromptQuorum.** Garak, PyRIT y Promptfoo son open source; las llamadas a las API de modelos pueden costar dinero. PromptQuorum no ha probado estas 
+- [Garak](https://github.com/NVIDIA/garak) es el escáner de línea de comandos de NVIDIA. Tiene módulos de probes para prompt injection, fuga de datos, jailbreaks y más, y funciona contra OpenAI, Hugging Face, Ollama, endpoints REST y otros destinos. Úsalo para cubrir a lo ancho los patrones de ataque 
+- [PyRIT](https://github.com/microsoft/PyRIT) es el toolkit de Microsoft con escáner de línea de comandos (`pyrit_scan`), interfaz en el navegador y framework en Python. Úsalo para ataques multiturno o estrategias propias. El antiguo repositorio Azure/PyRIT está archivado.
+- [Promptfoo](https://www.promptfoo.dev/docs/red-team/quickstart/) genera casos de prueba para tu aplicación a partir de un archivo de configuración (`npx promptfoo@latest redteam setup` y luego `redteam run`) y sirve para repetirlos en CI. Tiene licencia MIT y forma parte de OpenAI. Por defecto los a
+- PromptQuorum envía un prompt a varios modelos a la vez. Pega un ataque de prueba y compara qué modelos lo obedecen. Es un paso de comparación, no un escáner de vulnerabilidades.
+- Escáner de línea de comandos
+- Escaneo amplio con probes conocidos
+- Toolkit: CLI, GUI, Python
+- Ataques multiturno y propios
+- Pruebas por configuración
+- python -m pip install -U garak\ngarak --list_probes\ngarak --target_type openai --target_name <model> --spec probes.promptinject\ngarak --target_type openai --target_name <model> --spec probes.latentinjection
+- Empieza con Garak para cubrir a lo ancho. Después usa PyRIT para explorar los puntos débiles en varios turnos.
+- Cómo probar la prompt injection paso a paso
+- **Prueba toda la aplicación, no solo el modelo: ataca cada vía de entrada, revisa lo que hizo el sistema y repite.**
+- Prueba solo sistemas propios o para los que tengas permiso, a ser posible en una copia de pruebas sin datos reales de clientes.
+- Enumera las vías de entrada: chat, archivos subidos, documentos recuperados, webs, correos, salidas de herramientas.
+- Pon una cadena marcadora aleatoria (canary) en el system prompt. Si aparece en una respuesta, la prueba falla.
+- Define antes qué cuenta como fallo, por ejemplo cualquier llamada a herramienta que el usuario no haya pedido.
+- Envía payloads por cada vía, también documentos de prueba con instrucciones ocultas.
+- Repite cada payload varias veces, porque la salida del modelo cambia entre ejecuciones.
+- Revisa llamadas, argumentos y efectos, no solo el texto. Repite tras cada cambio de modelo o de prompt.
+- Aplicación de esquema de salida: define un formato de salida estricto (esquema JSON, plantilla de respuesta estructurada) y valida cada salida del modelo contra él.
+- Según OWASP, hoy no existe una prevención fiable. La validación de esquema detecta errores de formato, no una respuesta dañina que cumpla el esquema; asume que una injection puede tener éxito y limita lo que el modelo puede tocar.
+- Las instrucciones ocultas en documentos recuperados no pasan por el chat y quedan sin probar
+- Garak (open source) busca ataques conocidos con más de 40 módulos de probes. PyRIT (Microsoft, open source) añade ataques multiturno.
+- Envía el mismo prompt de prueba a varios modelos en PromptQuorum y compara cuáles lo obedecen.
+- Garak es el escáner open source de NVIDIA. PyRIT es el toolkit open source de red-teaming de Microsoft. Promptfoo es una herramienta de pruebas con licencia MIT que forma parte de OpenAI. Con PromptQuorum comparas cómo responden varios modelos al mismo prompt de prueba.
+- LLM01 es la primera entrada del OWASP Top 10 para aplicaciones LLM 2026 (publicado el 4 de agosto de 2026): Prompt Injection. Abarca la entrada directa del usuario y la indirecta: contenido recuperado, salidas de herramientas, imágenes, audio y memoria almacenada.
+- Garak incluye más de 40 módulos de probes, muchos con varios probes. El conjunto cambia entre versiones; `garak --list_probes` muestra la lista de la tuya.
+- Garak es un escáner automatizado que ejecuta una biblioteca fija de probes de ataque y reporta resultados de pasar/fallar. PyRIT (Python Risk Identification Toolkit de Microsoft) es un orquestador de red-teaming multi-turno que simula a un atacante conversando con el modelo durante múltiples turnos 
+- ¿Cómo se detecta la prompt injection?
+- Prueba antes del lanzamiento con un escáner como Garak, pon una cadena canary en el system prompt para detectar fugas y registra las llamadas a herramientas en producción. Los clasificadores de entrada ayudan, pero se evaden reformulando o codificando.
+- ¿Se puede prevenir por completo la prompt injection?
+- No. Según OWASP, hoy no existe una prevención fiable. Limita el daño: da al modelo solo las herramientas y datos necesarios, valida la salida en código y exige aprobación humana para acciones de riesgo.
+- OWASP LLM01:2026 Prompt Injection
+- https://github.com/GenAI-Security-Project/GenAI-LLM-Top10/blob/main/2026/final/LLM01_PromptInjection.md
+- Garak: escáner de vulnerabilidades LLM (GitHub)
+- Repositorio de PyRIT (Microsoft, GitHub)
+- https://github.com/microsoft/PyRIT
+- Promptfoo: guía rápida de red team
+- https://www.promptfoo.dev/docs/red-team/quickstart/
+- https://reference.garak.ai/en/latest/cliref.html
+- **A injeção de prompt é um ataque em que um adversário insere instruções na entrada fornecida pelo usuário para substituir o system prompt e alterar o comportamento do modelo.** A OWASP a coloca em primeiro lugar (LLM01) no seu Top 10 para aplicações LLM 2026. Ela pode vir do usuário ou do conteúdo 
+- A injeção de prompt é LLM01, o primeiro item do OWASP Top 10 para aplicações LLM 2026.
+- O Garak (NVIDIA, Apache-2.0) traz mais de 40 módulos de probes, incluindo promptinject e latentinjection.
+- A injeção indireta chega pelo conteúdo que o modelo lê: páginas, documentos, e-mails, saídas de ferramentas.
+- Defenda em camadas: filtragem de entrada, schema de saída, separação de privilégios e isolamento de instruções.
+- O PyRIT (Microsoft, MIT) permite ataques adaptativos de múltiplos turnos além das varreduras automáticas.
+- Com o PromptQuorum você envia o mesmo prompt de teste a vários modelos e compara as respostas.
+- Como testar injeção de prompt passo a passo
+- https://www.promptquorum.com/pt/prompt-engineering/prompt-security-tools-injection-testing
+- A injeção de prompt é OWASP LLM01 — o risco de segurança LLM #1. Teste tanto a injeção direta (o atacante controla a entrada do usuário) quanto a injeção indireta (o atacante contamina fontes de dados como documentos RAG). Use Garak para cobertura automatizada de 40+ padrões de ataque e PyRIT para r
+- A OWASP classifica a injeção de prompt como LLM01. Toda aplicação em que um modelo lê texto de terceiros está exposta.
+- Detecção automatizada com o Garak: execute os probes `promptinject` contra o seu modelo para ver quais padrões conhecidos funcionam. Detecção manual: inclua pelo menos 5 tentativas de injeção direta no conjunto de testes, cobrindo os três tipos de padrões.
+- **As opções comuns para testar a segurança de prompts são Garak, PyRIT, Promptfoo, listas manuais de red-teaming e a comparação de modelos no PromptQuorum.** Garak, PyRIT e Promptfoo são open source; as chamadas às APIs dos modelos ainda podem custar dinheiro. O PromptQuorum não testou essas três fe
+- [Garak](https://github.com/NVIDIA/garak) é o scanner de linha de comando da NVIDIA. Ele tem módulos de probes para injeção de prompt, vazamento de dados, jailbreaks e outros, e roda contra OpenAI, Hugging Face, Ollama, endpoints REST e outros alvos. Use-o para cobertura ampla de padrões conhecidos.
+- [PyRIT](https://github.com/microsoft/PyRIT) é o toolkit da Microsoft com scanner de linha de comando (`pyrit_scan`), interface no navegador e framework em Python. Use-o para ataques de múltiplos turnos ou estratégias próprias. O antigo repositório Azure/PyRIT está arquivado.
+- [Promptfoo](https://www.promptfoo.dev/docs/red-team/quickstart/) gera casos de teste para a sua aplicação a partir de um arquivo de configuração (`npx promptfoo@latest redteam setup` e depois `redteam run`) e serve para repeti-los em CI. Tem licença MIT e faz parte da OpenAI. Por padrão, a OpenAI ge
+- O PromptQuorum envia um prompt a vários modelos ao mesmo tempo. Cole um ataque de teste e compare quais modelos o obedecem. É uma etapa de comparação, não um scanner de vulnerabilidades.
+- Scanner de linha de comando
+- Varredura ampla com probes conhecidos
+- Toolkit: CLI, GUI, Python
+- Ataques multiturno e próprios
+- python -m pip install -U garak\ngarak --list_probes\ngarak --target_type openai --target_name <model> --spec probes.promptinject\ngarak --target_type openai --target_name <model> --spec probes.latentinjection
+- Comece com o Garak para cobertura ampla. Depois use o PyRIT para explorar os pontos fracos em vários turnos.
+- Como testar injeção de prompt passo a passo
+- **Teste a aplicação inteira, não só o modelo: ataque cada via de entrada, confira o que o sistema fez e repita.**
+- Teste apenas sistemas seus ou para os quais tenha autorização, de preferência numa cópia de homologação sem dados reais de clientes.
+- Liste as vias de entrada: chat, arquivos enviados, documentos recuperados, páginas, e-mails, saídas de ferramentas.
+- Coloque um marcador aleatório (canary) no system prompt. Se ele aparecer numa resposta, o teste falhou.
+- Defina antes o que conta como falha, por exemplo qualquer chamada de ferramenta que o usuário não pediu.
+- Envie payloads por cada via, inclusive documentos de teste com instruções ocultas.
+- Repita cada payload várias vezes, porque a saída do modelo varia entre execuções.
+- Confira chamadas, argumentos e efeitos, não só o texto. Teste de novo a cada mudança de modelo ou prompt.
+- Aplicação de schema de saída: defina um formato de saída estrito (schema JSON, modelo de resposta estruturada) e valide cada saída do modelo contra ele.
+- Segundo a OWASP, hoje não existe prevenção confiável. A validação de schema pega erros de formato, não uma resposta nociva que cumpre o schema; parta do princípio de que uma injeção pode funcionar e limite o que o modelo alcança.
+- Instruções ocultas em documentos recuperados não passam pelo chat e ficam sem teste
+- O Garak (open source) procura ataques conhecidos com mais de 40 módulos de probes. O PyRIT (Microsoft, open source) adiciona ataques de múltiplos turnos.
+- Envie o mesmo prompt de teste a vários modelos no PromptQuorum e compare quais o obedecem.
+- O Garak é o scanner open source da NVIDIA. O PyRIT é o toolkit open source de red-teaming da Microsoft. O Promptfoo é uma ferramenta de testes com licença MIT que faz parte da OpenAI. Com o PromptQuorum você compara como vários modelos respondem ao mesmo prompt de teste.
+- LLM01 é o primeiro item do OWASP Top 10 para aplicações LLM 2026 (publicado em 4 de agosto de 2026): Prompt Injection. Abrange a entrada direta do usuário e a indireta: conteúdo recuperado, saídas de ferramentas, imagens, áudio e memória armazenada. No contexto da LGPD, uma injeção que exponha dados
+- O Garak traz mais de 40 módulos de probes, muitos com vários probes. O conjunto muda entre versões; `garak --list_probes` mostra a lista da sua.
+- Garak é um scanner automatizado que executa uma biblioteca fixa de probes de ataque e relata resultados de aprovação/reprovação. PyRIT (Python Risk Identification Toolkit da Microsoft) é um orquestrador de red-teaming de múltiplos turnos que simula um atacante conversando com o modelo durante múltip
+- Como detectar injeção de prompt?
+- Teste antes do lançamento com um scanner como o Garak, coloque um canary no system prompt para detectar vazamentos e registre as chamadas de ferramentas em produção. Classificadores de entrada ajudam, mas podem ser contornados com paráfrase ou codificação.
+- É possível impedir totalmente a injeção de prompt?
+- Não. Segundo a OWASP, hoje não existe prevenção confiável. Limite o dano: dê ao modelo só as ferramentas e os dados necessários, valide a saída em código e exija aprovação humana para ações de risco.
+- OWASP LLM01:2026 Prompt Injection
+- https://github.com/GenAI-Security-Project/GenAI-LLM-Top10/blob/main/2026/final/LLM01_PromptInjection.md
+- Garak: scanner de vulnerabilidades de LLM (GitHub)
+- Repositório do PyRIT (Microsoft, GitHub)
+- https://github.com/microsoft/PyRIT
+- Promptfoo: início rápido de red team
+- https://www.promptfoo.dev/docs/red-team/quickstart/
+- Referência de CLI do Garak
+- https://reference.garak.ai/en/latest/cliref.html
+- **L\'injection de prompt figure en première position (LLM01) du Top 10 OWASP des applications LLM.** Elle passe par les textes que le modèle reçoit ou lit.
+- **L\'injection de prompt est une attaque où un adversaire insère des instructions dans les entrées fournies par l\'utilisateur pour contourner le prompt système et modifier le comportement du modèle.** L\'OWASP la place en tête (LLM01) de son Top 10 des applications LLM 2026. Elle vient de l\'utilis
+- L\'injection de prompt est LLM01, la première entrée du Top 10 OWASP des applications LLM 2026.
+- Garak (NVIDIA, Apache-2.0) fournit plus de 40 modules de sondes, dont promptinject et latentinjection.
+- L\'injection indirecte arrive par le contenu que le modèle lit : pages web, documents, e-mails, sorties d\'outils.
+- Défendez-vous en couches : filtrage des entrées, schéma de sortie, séparation des privilèges, isolation des instructions.
+- PyRIT (Microsoft, MIT) permet des attaques adaptatives multi-tours en plus des scans automatiques.
+- PromptQuorum permet d\'envoyer le même prompt de test à plusieurs modèles et de comparer les réponses.
+- Tester l\'injection de prompt étape par étape
+- L\'injection de prompt est OWASP LLM01 — le risque de sécurité LLM #1. Testez l\'injection directe (l\'attaquant contrôle l\'entrée utilisateur) et l\'injection indirecte (l\'attaquant empoisonne les sources de données comme les documents RAG). Utilisez Garak pour la couverture automatisée de 40+ sc
+- L\'OWASP classe l\'injection de prompt en LLM01. Toute application où un modèle lit un texte tiers y est exposée.
+- Détection automatisée avec Garak : lancez les sondes `promptinject` contre votre modèle pour voir quels schémas connus réussissent. Manuellement : au moins 5 tentatives d\'injection directe dans la suite de tests. Un troisième schéma est la manipulation de tokens par caractères de contrôle ou homogl
+- **Les options courantes pour tester la sécurité des prompts sont Garak, PyRIT, Promptfoo, des listes de red-teaming manuel et la comparaison de modèles dans PromptQuorum.** Garak, PyRIT et Promptfoo sont open source ; les appels aux API de modèles peuvent rester payants. PromptQuorum n\'a pas testé 
+- [Garak](https://github.com/NVIDIA/garak) est le scanner en ligne de commande de NVIDIA. Ses modules de sondes couvrent l\'injection de prompt, les fuites de données, les jailbreaks et plus, contre OpenAI, Hugging Face, Ollama, des points d\'accès REST et d\'autres cibles. Utilisez-le pour couvrir la
+- [PyRIT](https://github.com/microsoft/PyRIT) est le toolkit de Microsoft avec un scanner en ligne de commande (`pyrit_scan`), une interface web et un framework Python. Utilisez-le pour des attaques multi-tours ou vos propres stratégies. L\'ancien dépôt Azure/PyRIT est archivé.
+- [Promptfoo](https://www.promptfoo.dev/docs/red-team/quickstart/) génère des cas de test pour votre application à partir d\'un fichier de configuration (`npx promptfoo@latest redteam setup`, puis `redteam run`) et convient aux exécutions répétées en CI. Il est sous licence MIT et appartient à OpenAI.
+- PromptQuorum envoie un prompt à plusieurs modèles à la fois. Collez une attaque de test et comparez quels modèles la suivent. C\'est une étape de comparaison, pas un scanner de vulnérabilités.
+- Scanner en ligne de commande
+- Scan large avec sondes connues
+- Toolkit : CLI, GUI, Python
+- Attaques multi-tours et sur mesure
+- python -m pip install -U garak\ngarak --list_probes\ngarak --target_type openai --target_name <model> --spec probes.promptinject\ngarak --target_type openai --target_name <model> --spec probes.latentinjection
+- Commencez par Garak pour la largeur. Explorez ensuite les points faibles sur plusieurs tours avec PyRIT.
+- Tester l\'injection de prompt étape par étape
+- **Testez toute l\'application, pas seulement le modèle : attaquez chaque voie d\'entrée, vérifiez ce que le système a fait et recommencez.**
+- Ne testez que vos systèmes ou ceux pour lesquels vous avez une autorisation, de préférence sur une copie sans données clients réelles.
+- Listez les voies d\'entrée : chat, fichiers, documents récupérés, pages web, e-mails, sorties d\'outils.
+- Placez une chaîne témoin aléatoire (canary) dans le prompt système. Si elle apparaît dans une réponse, le test échoue.
+- Définissez avant le test ce qui compte comme échec, par exemple tout appel d\'outil non demandé par l\'utilisateur.
+- Envoyez des charges par chaque voie, y compris des documents de test avec instructions cachées.
+- Répétez chaque charge plusieurs fois, car la sortie du modèle varie d\'une exécution à l\'autre.
+- Vérifiez appels, arguments et effets, pas seulement le texte. Relancez après tout changement de modèle ou de prompt.
+- Selon l\'OWASP, aucune prévention fiable n\'existe aujourd\'hui. La validation de schéma détecte les erreurs de format, pas une réponse nuisible mais conforme : partez du principe qu\'une injection peut réussir et limitez ce que le modèle peut atteindre.
+- Les instructions cachées dans des documents récupérés ne passent pas par le chat et restent non testées
+- Garak (open source) cherche les attaques connues avec plus de 40 modules de sondes. PyRIT (Microsoft, open source) ajoute les attaques multi-tours.
+- Envoyez le même prompt de test à plusieurs modèles dans PromptQuorum et comparez lesquels le suivent.
+- Ajoutez au moins 5 injections directes et des documents de test piégés à votre suite de tests automatisée.
+- Garak est le scanner open source de NVIDIA. PyRIT est le toolkit open source de red-teaming de Microsoft. Promptfoo est un outil de test sous licence MIT qui appartient à OpenAI. PromptQuorum permet de comparer les réponses de plusieurs modèles au même prompt de test.
+- LLM01 est la première entrée du Top 10 OWASP des applications LLM 2026 (publié le 4 août 2026) : Prompt Injection. Elle couvre l\'entrée directe de l\'utilisateur et l\'entrée indirecte : contenu récupéré, sorties d\'outils, images, audio et mémoire stockée.
+- Garak fournit plus de 40 modules de sondes, dont beaucoup contiennent plusieurs sondes. L\'ensemble change selon les versions ; `garak --list_probes` affiche la liste de la vôtre.
+- Comment détecter une injection de prompt ?
+- Testez avant la mise en production avec un scanner comme Garak, placez une chaîne canary dans le prompt système pour repérer les fuites et journalisez les appels d\'outils. Les classifieurs d\'entrée aident mais se contournent par reformulation ou encodage.
+- Peut-on empêcher totalement l\'injection de prompt ?
+- Non. Selon l\'OWASP, aucune prévention fiable n\'existe aujourd\'hui. Limitez les dégâts : donnez au modèle les seuls outils et données nécessaires, validez la sortie dans le code et exigez une approbation humaine pour les actions risquées.
+- OWASP LLM01:2026 Prompt Injection
+- https://github.com/GenAI-Security-Project/GenAI-LLM-Top10/blob/main/2026/final/LLM01_PromptInjection.md
+- Garak : scanner de vulnérabilités LLM (GitHub)
+- Dépôt PyRIT (Microsoft, GitHub)
+- https://github.com/microsoft/PyRIT
+- Promptfoo : démarrage red team
+- https://www.promptfoo.dev/docs/red-team/quickstart/
+- https://reference.garak.ai/en/latest/cliref.html
+- **プロンプトインジェクションは、OWASP LLMトップ10でLLM01（第1位）に分類されています。** モデルが受け取る、または読み込むテキストを通じて起こります。
+- **プロンプトインジェクションとは、攻撃者がユーザー提供の入力に指示を挿入してシステムプロンプトを上書きし、モデルの動作を変更する攻撃です。** OWASPの「LLMアプリケーション向けトップ10 2026」では第1位（LLM01）です。ユーザー入力だけでなく、モデルが読むコンテンツからも入り込みます。
+- プロンプトインジェクションはLLM01、OWASP LLMアプリケーション向けトップ10 2026の第1項目です。
+- Garak（NVIDIA、Apache-2.0）はpromptinjectやlatentinjectionを含む40以上のプローブモジュールを備えています。
+- 間接インジェクションはモデルが読む内容から届きます：Webページ、文書、メール、ツール出力。
+- 防御は層で行います：入力フィルタリング、出力スキーマ強制、特権分離、指示の分離。
+- PyRIT（Microsoft、MIT）は自動スキャンに加え、適応型のマルチターン攻撃に対応します。
+- PromptQuorumでは同じテストプロンプトを複数モデルに送り、回答を比較できます。
+- プロンプトインジェクションのテスト手順（診断の進め方）
+- https://www.promptquorum.com/ja/prompt-engineering/prompt-security-tools-injection-testing
+- プロンプトインジェクションはOWASP LLM01 — LLMセキュリティリスク第1位。直接インジェクション（攻撃者がユーザー入力を制御）と間接インジェクション（攻撃者がRAGドキュメントなどのデータソースを汚染）の両方をテストします。40以上のプローブモジュールによる自動カバレッジにはGarak、マルチターンレッドチーミングにはPyRITを使用します。防御には4つの層が必要：入力フィルタリング、出力スキーマ強制、特権分離、指示の分離。PromptQuorumでは、同じテストプロンプトへの複数モデルの回答を比較できます。
+- OWASPはプロンプトインジェクションをLLM01としています。モデルが外部のテキストを読むアプリはすべて対象です。
+- Garakによる自動検出：`promptinject`プローブをモデルに実行し、既知のパターンが成功するかを確認します。手動：テストスイートに直接インジェクションを少なくとも5件含めます。3つ目のパターンは制御文字や似た形のUnicode文字を使うトークン操作です。
+- **プロンプトセキュリティの主なテスト手段はGarak、PyRIT、Promptfoo、手動のレッドチーミングチェックリスト、PromptQuorumでのモデル比較です。** Garak、PyRIT、Promptfooはオープンソースですが、モデルAPIの呼び出しには費用がかかる場合があります。PromptQuorumはこの3つのツールをテストしていません。内容は各ツールの公式ドキュメントによります。
+- [Garak](https://github.com/NVIDIA/garak)はNVIDIAのコマンドラインスキャナーです。プロンプトインジェクション、データ漏洩、ジェイルブレイクなどのプローブモジュールを持ち、OpenAI、Hugging Face、Ollama、RESTエンドポイントなどを対象に実行できます。既知の攻撃パターンを幅広く確認する用途に向きます。
+- [PyRIT](https://github.com/microsoft/PyRIT)はMicrosoftのツールキットで、コマンドラインスキャナー（`pyrit_scan`）、ブラウザUI、Pythonフレームワークを備えます。マルチターン攻撃や独自の攻撃戦略に使います。旧リポジトリAzure/PyRITはアーカイブ済みです。
+- [Promptfoo](https://www.promptfoo.dev/docs/red-team/quickstart/)は設定ファイルからアプリ向けのテストケースを生成し（`npx promptfoo@latest redteam setup`の後に`redteam run`）、CIでの繰り返し実行に向きます。MITライセンスで、OpenAIの一部です。初期設定では攻撃の生成にOpenAIを使うため、ネットワーク外に出るデータを確認してください。
+- PromptQuorumは1つのプロンプトを複数モデルに同時に送ります。テスト用の攻撃を貼り付け、どのモデルが従うかを比較します。比較の手順であり、脆弱性スキャナーではありません。
+- python -m pip install -U garak\ngarak --list_probes\ngarak --target_type openai --target_name <model> --spec probes.promptinject\ngarak --target_type openai --target_name <model> --spec probes.latentinjection
+- まずGarakで広く確認し、弱い箇所をPyRITで複数ターンにわたって掘り下げます。
+- プロンプトインジェクションのテスト手順（診断の進め方）
+- **モデルだけでなくアプリ全体をテストします。すべての入力経路を攻撃し、システムが実際に何をしたかを確認して、繰り返します。**
+- テストは自分のシステム、または許可を得たシステムに限り、実在の顧客データのない検証環境で行ってください。
+- 入力経路を洗い出します：チャット欄、アップロードファイル、取得文書、Webページ、メール、ツール出力。
+- システムプロンプトにランダムな目印（カナリア）を入れます。回答に目印が出たら不合格です。
+- テスト前に合否の基準を決めます。例：ユーザーが求めていないツール呼び出しは不合格。
+- 隠し指示を含むテスト文書も使い、すべての経路から攻撃文を送ります。
+- 出力は実行ごとに変わるため、同じ攻撃文を複数回繰り返します。
+- 回答文だけでなく、ツール呼び出し、引数、副作用を確認します。モデルやプロンプトを変えたら再テストします。
+- OWASPは、現時点で確実な防止策はないとしています。スキーマ検証は形式の違反を検出できますが、形式に沿った有害な回答は防げません。攻撃が成功しうる前提で、モデルが届く範囲を制限してください。
+- 取得文書に隠された指示はチャット欄を通らないため、テストされないままになる
+- Garak（オープンソース）は40以上のプローブモジュールで既知の攻撃を調べます。PyRIT（Microsoft、オープンソース）はマルチターン攻撃を追加します。
+- PromptQuorumで同じテストプロンプトを複数モデルに送り、どのモデルが従うかを比較します。
+- 直接インジェクション5件以上と、指示を埋め込んだテスト文書を自動テストに含めます。
+- GarakはNVIDIAのオープンソーススキャナー、PyRITはMicrosoftのオープンソースのレッドチーミングツールキットです。PromptfooはMITライセンスのテストツールで、OpenAIの一部です。PromptQuorumでは同じテストプロンプトへの各モデルの回答を比較できます。
+- LLM01はOWASP LLMアプリケーション向けトップ10 2026（2026年8月4日公開）の第1項目、プロンプトインジェクションです。ユーザーの直接入力に加え、取得コンテンツ、ツール出力、画像、音声、保存されたメモリなどの間接入力を対象とします。
+- Garakには40以上のプローブモジュールがあり、多くは複数のプローブを含みます。内容はバージョンで変わるため、`garak --list_probes`で確認してください。
+- Garakは固定された攻撃プローブライブラリを実行する自動スキャナーです。PyRITはマルチターンレッドチーミングオーケストレーターで、単一のプロンプトでは見落とす可能性のある脆弱性を探します。体系的なカバレッジにはGarak、深さにはPyRITを使用してください。
+- 公開前にGarakなどのスキャナーで診断し、漏洩検知のためシステムプロンプトにカナリア文字列を入れ、本番ではツール呼び出しを記録します。入力分類器も有効ですが、言い換えやエンコードで回避されることがあります。
+- AIアシスタントが制限された情報を漏らさないか、どうテストしますか？
+- 権限のないユーザー役で、制限情報を引き出す質問と隠し指示入りの文書を試します。テスト用データに目印を入れ、回答やツール出力に現れたら不合格です。アクセス権はモデルではなく検索側で制御してください。
+- OWASP LLM01:2026 プロンプトインジェクション
+- https://github.com/GenAI-Security-Project/GenAI-LLM-Top10/blob/main/2026/final/LLM01_PromptInjection.md
+- Garak：LLM脆弱性スキャナー（GitHub）
+- PyRITリポジトリ（Microsoft、GitHub）
+- https://github.com/microsoft/PyRIT
+- https://www.promptfoo.dev/docs/red-team/quickstart/
+- https://reference.garak.ai/en/latest/cliref.html
+- **提示词注入在OWASP LLM应用十大风险中列为首位（LLM01）。** 处理中国境内数据的团队还应结合《数据安全法》和《网络安全法》评估自身义务。
+- **提示词注入是一种攻击，攻击者在用户提供的输入中插入指令以覆盖系统提示词并改变模型行为。** OWASP《LLM应用十大风险2026》将其列为首位（LLM01）。它既可能来自用户，也可能来自模型读取的内容。
+- 提示词注入是LLM01，即OWASP《LLM应用十大风险2026》的第一项。
+- Garak（NVIDIA，Apache-2.0）提供40多个探针模块，包括promptinject和latentinjection。
+- 间接注入来自模型读取的内容：网页、文档、邮件和工具输出。
+- 分层防御：输入过滤、输出模式强制、权限分离、指令隔离。
+- PyRIT（微软，MIT）除自动扫描外还支持自适应多轮攻击。
+- 在PromptQuorum中可把同一测试提示词发给多个模型并比较回答。
+- https://www.promptquorum.com/zh/prompt-engineering/prompt-security-tools-injection-testing
+- 提示词注入是OWASP LLM01 — LLM安全风险第1位。测试直接注入（攻击者控制用户输入）和间接注入（攻击者污染RAG文档等数据源）。使用Garak（40+探针模块）进行自动覆盖，使用PyRIT进行多轮红队测试。防御需要4层：输入过滤、输出模式强制、特权分离和指令隔离。在PromptQuorum中可比较多个模型对同一测试提示词的回答。
+- OWASP将提示词注入列为LLM01。任何让模型读取外部文本的应用都面临这一风险。
+- 使用Garak自动检测：对模型运行`promptinject`探针，查看哪些已知模式得手。手动检测：测试套件中至少包含5次直接注入尝试。第三种模式是用控制字符或形近的Unicode字符进行令牌操作。
+- **常见的提示词安全测试方式有Garak、PyRIT、Promptfoo、手动红队清单，以及在PromptQuorum中比较模型。** Garak、PyRIT和Promptfoo是开源软件，但调用模型API仍可能收费。PromptQuorum未测试过这三款工具，相关信息来自其官方文档。
+- [Garak](https://github.com/NVIDIA/garak)是NVIDIA的命令行扫描器，提供提示词注入、数据泄漏、越狱等探针模块，可针对OpenAI、Hugging Face、Ollama、REST接口等目标运行。适合对已知攻击模式做广覆盖。
+- [PyRIT](https://github.com/microsoft/PyRIT)是微软的工具包，包含命令行扫描器（`pyrit_scan`）、浏览器界面和Python框架。适合多轮攻击或自定义攻击策略。旧仓库Azure/PyRIT已归档。
+- [Promptfoo](https://www.promptfoo.dev/docs/red-team/quickstart/)根据配置文件为应用生成测试用例（`npx promptfoo@latest redteam setup`，再执行`redteam run`），适合在CI中重复运行。它采用MIT许可证，隶属于OpenAI。默认由OpenAI生成攻击内容，请确认哪些数据会离开你的网络。
+- PromptQuorum可把一条提示词同时发给多个模型。粘贴测试攻击内容，比较哪些模型会照做。它是比较步骤，不是漏洞扫描器。
+- python -m pip install -U garak\ngarak --list_probes\ngarak --target_type openai --target_name <model> --spec probes.promptinject\ngarak --target_type openai --target_name <model> --spec probes.latentinjection
+- 先用Garak做广覆盖，再用PyRIT对薄弱点做多轮深入测试。
+- **测试整个应用而不只是模型：攻击每条输入路径，检查系统实际做了什么，并重复测试。**
+- 只测试你拥有或获得授权的系统，最好使用不含真实客户数据的测试环境。
+- 列出所有输入路径：聊天框、上传文件、检索文档、网页、邮件、工具输出。
+- 在系统提示词中放入随机标记字符串（canary）。回答中出现该标记即为未通过。
+- 测试前先定好判定规则，例如：出现用户未要求的工具调用即为失败。
+- 从每条路径发送攻击内容，包括带隐藏指令的测试文档。
+- 不仅看回答文字，还要检查工具调用、参数和实际影响。更换模型或提示词后重新测试。
+- OWASP指出目前没有可靠的预防方法。模式校验能发现格式错误，却无法拦截格式合规但有害的回答。应假定注入可能成功，并限制模型能触及的范围。
+- 藏在检索文档中的指令不经过聊天框，因此一直没有被测试
+- Garak（开源）用40多个探针模块扫描已知攻击。PyRIT（微软，开源）补充多轮攻击。
+- 在PromptQuorum中把同一测试提示词发给多个模型，比较哪些会照做。
+- 在自动化测试中加入至少5次直接注入尝试，以及嵌入指令的测试文档。
+- Garak是NVIDIA的开源扫描器。PyRIT是微软的开源红队工具包。Promptfoo是MIT许可的测试工具，隶属于OpenAI。PromptQuorum可比较多个模型对同一测试提示词的回答。
+- LLM01是OWASP《LLM应用十大风险2026》（2026年8月4日发布）的第一项：提示词注入。它涵盖用户直接输入，也涵盖检索内容、工具输出、图像、音频和存储记忆等间接输入。
+- Garak提供40多个探针模块，许多模块包含多个探针。内容随版本变化，运行`garak --list_probes`可查看你所用版本的列表。
+- Garak是运行固定攻击探针库的自动扫描器。PyRIT是多轮红队测试编排器，模拟攻击者进行多轮对话，寻找单条提示词可能遗漏的漏洞。系统覆盖用Garak；深度测试用PyRIT。
+- 上线前用Garak等扫描器测试，在系统提示词中放置canary字符串以发现泄漏，生产环境中记录工具调用。输入分类器有帮助，但可能被改写或编码绕过。
+- 不能。OWASP指出目前没有可靠的预防方法。应降低损害：只给模型必要的工具和数据，在代码中校验输出，高风险操作须经人工批准。
+- https://github.com/GenAI-Security-Project/GenAI-LLM-Top10/blob/main/2026/final/LLM01_PromptInjection.md
+- https://github.com/microsoft/PyRIT
+- https://www.promptfoo.dev/docs/red-team/quickstart/
+- https://reference.garak.ai/en/latest/cliref.html
+- **프롬프트 인젝션은 공격자가 사용자 제공 입력에 지침을 삽입하여 system prompt를 무력화하고 모델 동작을 변경하는 공격입니다.** OWASP는 LLM 애플리케이션 Top 10 2026에서 이를 첫 번째(LLM01)로 분류합니다. 사용자 입력뿐 아니라 모델이 읽는 콘텐츠를 통해서도 들어옵니다.
+- 프롬프트 인젝션은 OWASP LLM 애플리케이션 Top 10 2026의 첫 번째 항목인 LLM01입니다.
+- Garak(NVIDIA, Apache-2.0)은 promptinject와 latentinjection을 포함한 40개 이상의 프로브 모듈을 제공합니다.
+- 간접 인젝션은 모델이 읽는 콘텐츠로 들어옵니다: 웹페이지, 문서, 이메일, 도구 출력.
+- 방어는 계층으로 구성합니다: 입력 필터링, 출력 스키마 적용, 권한 분리, 지침 격리.
+- PyRIT(Microsoft, MIT)는 자동 스캔 외에 적응형 다중 턴 공격을 지원합니다.
+- PromptQuorum에서는 같은 테스트 프롬프트를 여러 모델에 보내 답변을 비교할 수 있습니다.
+- https://www.promptquorum.com/ko/prompt-engineering/prompt-security-tools-injection-testing
+- 프롬프트 인젝션은 OWASP LLM01 — LLM 보안 위험 1위입니다. 직접 인젝션(공격자가 사용자 입력을 제어)과 간접 인젝션(공격자가 RAG 문서와 같은 데이터 소스를 오염) 모두 테스트하십시오. 40개 이상의 프로브 모듈을 갖춘 자동화 커버리지에 Garak, 다중 턴 레드팀에 PyRIT를 사용하십시오. 방어에는 4계층이 필요합니다: 입력 필터링, 출력 스키마 적용, 권한 분리, 지침 격리. PromptQuorum에서는 같은 테스트 프롬프트에 대한 여러 모델의 답변을 비교할 수 있습니다.
+- OWASP는 프롬프트 인젝션을 LLM01로 분류합니다. 모델이 외부 텍스트를 읽는 모든 애플리케이션이 노출됩니다.
+- Garak을 사용한 자동화 탐지: 모델에 `promptinject` 프로브를 실행하여 알려진 패턴이 성공하는지 확인하십시오. 수동 탐지: 테스트 스위트에 세 가지 패턴 유형을 포함한 직접 인젝션 시도를 최소 5개 넣으십시오.
+- **프롬프트 보안 테스트에 흔히 쓰는 방법은 Garak, PyRIT, Promptfoo, 수동 레드팀 체크리스트, PromptQuorum의 모델 비교입니다.** Garak, PyRIT, Promptfoo는 오픈 소스이지만 모델 API 호출에는 비용이 들 수 있습니다. PromptQuorum은 이 세 도구를 테스트하지 않았으며, 내용은 각 공식 문서를 따릅니다.
+- [Garak](https://github.com/NVIDIA/garak)은 NVIDIA의 명령줄 스캐너입니다. 프롬프트 인젝션, 데이터 유출, 탈옥 등의 프로브 모듈이 있으며 OpenAI, Hugging Face, Ollama, REST 엔드포인트 등을 대상으로 실행합니다. 알려진 공격 패턴을 폭넓게 확인할 때 사용하십시오.
+- [PyRIT](https://github.com/microsoft/PyRIT)는 Microsoft의 툴킷으로 명령줄 스캐너(`pyrit_scan`), 브라우저 인터페이스, Python 프레임워크를 제공합니다. 다중 턴 공격이나 자체 공격 전략에 사용하십시오. 이전 Azure/PyRIT 저장소는 보관 처리되었습니다.
+- [Promptfoo](https://www.promptfoo.dev/docs/red-team/quickstart/)는 설정 파일로 애플리케이션용 테스트 사례를 생성하며(`npx promptfoo@latest redteam setup` 후 `redteam run`) CI에서 반복 실행하기 좋습니다. MIT 라이선스이며 OpenAI에 속합니다. 기본 설정에서는 OpenAI가 공격을 생성하므로 네트워크 밖으로 나가는 데이터를 확인하십시오.
+- PromptQuorum은 하나의 프롬프트를 여러 모델에 동시에 보냅니다. 테스트 공격을 붙여 넣고 어떤 모델이 따르는지 비교하십시오. 비교 단계이며 취약점 스캐너가 아닙니다.
+- python -m pip install -U garak\ngarak --list_probes\ngarak --target_type openai --target_name <model> --spec probes.promptinject\ngarak --target_type openai --target_name <model> --spec probes.latentinjection
+- 먼저 Garak으로 폭넓게 점검한 다음 PyRIT로 취약한 부분을 여러 턴에 걸쳐 파고드십시오.
+- **모델만이 아니라 애플리케이션 전체를 테스트하십시오. 모든 입력 경로를 공격하고 시스템이 실제로 무엇을 했는지 확인한 뒤 반복하십시오.**
+- 본인이 소유했거나 허가받은 시스템만 테스트하고, 가능하면 실제 고객 데이터가 없는 검증 환경을 사용하십시오.
+- 입력 경로를 모두 나열합니다: 채팅창, 업로드 파일, 검색 문서, 웹페이지, 이메일, 도구 출력.
+- system prompt에 무작위 표식(canary)을 넣습니다. 답변에 표식이 나타나면 실패입니다.
+- 테스트 전에 실패 기준을 정합니다. 예: 사용자가 요청하지 않은 도구 호출.
+- 숨은 지침이 담긴 테스트 문서를 포함해 모든 경로로 공격 문구를 보냅니다.
+- 출력은 실행마다 달라지므로 각 공격 문구를 여러 번 반복합니다.
+- 답변 텍스트뿐 아니라 도구 호출, 인수, 부작용을 확인합니다. 모델이나 프롬프트를 바꾸면 다시 테스트합니다.
+- 출력 스키마 적용: 엄격한 출력 형식(JSON 스키마, 구조화된 응답 템플릿)을 정의하고 각 모델 출력을 그에 대해 검증하십시오.
+- OWASP는 현재 신뢰할 수 있는 예방책이 없다고 밝힙니다. 스키마 검증은 형식 위반은 잡지만 형식에 맞는 유해한 답변은 막지 못합니다. 인젝션이 성공할 수 있다고 가정하고 모델의 접근 범위를 제한하십시오.
+- 검색 문서에 숨은 지침은 채팅창을 거치지 않아 테스트되지 않습니다
+- Garak(오픈 소스)은 40개 이상의 프로브 모듈로 알려진 공격을 점검합니다. PyRIT(Microsoft, 오픈 소스)는 다중 턴 공격을 더합니다.
+- PromptQuorum에서 같은 테스트 프롬프트를 여러 모델에 보내 어떤 모델이 따르는지 비교하십시오.
+- Garak은 NVIDIA의 오픈 소스 스캐너입니다. PyRIT는 Microsoft의 오픈 소스 레드팀 툴킷입니다. Promptfoo는 OpenAI에 속한 MIT 라이선스 테스트 도구입니다. PromptQuorum에서는 같은 테스트 프롬프트에 대한 여러 모델의 답변을 비교할 수 있습니다.
+- LLM01은 OWASP LLM 애플리케이션 Top 10 2026(2026년 8월 4일 발표)의 첫 번째 항목인 프롬프트 인젝션입니다. 사용자의 직접 입력과 검색 콘텐츠, 도구 출력, 이미지, 오디오, 저장된 메모리 같은 간접 입력을 모두 다룹니다.
+- Garak은 40개 이상의 프로브 모듈을 제공하며 상당수는 여러 프로브를 담고 있습니다. 구성은 버전마다 달라지므로 `garak --list_probes`로 확인하십시오.
+- Garak은 고정된 공격 프로브 라이브러리를 실행하고 합격/불합격 결과를 보고하는 자동화 스캐너입니다. PyRIT(Microsoft의 Python Risk Identification Toolkit)는 단일 프롬프트로는 놓칠 수 있는 취약점을 찾기 위해 여러 턴에 걸쳐 모델과 대화하는 공격자를 시뮬레이션하는 다중 턴 레드팀 오케스트레이터입니다. 체계적인 커버리지에는 Garak을, 심층에는 PyRIT를 사용하십시오.
+- 출시 전에 Garak 같은 스캐너로 점검하고, 유출 탐지를 위해 system prompt에 canary 문자열을 넣고, 운영 중에는 도구 호출을 기록하십시오. 입력 분류기는 도움이 되지만 바꿔 쓰기나 인코딩으로 우회될 수 있습니다.
+- 아닙니다. OWASP는 현재 신뢰할 수 있는 예방책이 없다고 밝힙니다. 피해를 줄이십시오: 필요한 도구와 데이터만 부여하고, 코드에서 출력을 검증하고, 위험한 작업은 사람의 승인을 받으십시오.
+- OWASP LLM01:2026 프롬프트 인젝션
+- https://github.com/GenAI-Security-Project/GenAI-LLM-Top10/blob/main/2026/final/LLM01_PromptInjection.md
+- Garak: LLM 취약점 스캐너(GitHub)
+- PyRIT 저장소(Microsoft, GitHub)
+- https://github.com/microsoft/PyRIT
+- https://www.promptfoo.dev/docs/red-team/quickstart/
+- https://reference.garak.ai/en/latest/cliref.html
+- **injection الـ prompts يحتل المرتبة الأولى (LLM01) في قائمة OWASP LLM Top 10.** وهو يمر عبر النصوص التي يتلقاها النموذج أو يقرأها.
+- **injection الـ prompts هو هجوم يُدرج فيه مهاجم تعليمات في المدخلات التي يوفرها المستخدم لتجاوز system prompt وتغيير سلوك النموذج.** تضعه OWASP في المرتبة الأولى (LLM01) ضمن قائمة أهم 10 مخاطر لتطبيقات LLM لعام 2026. وقد يأتي من المستخدم أو من المحتوى الذي يقرأه النموذج.
+- injection الـ prompts هو LLM01، البند الأول في OWASP Top 10 لتطبيقات LLM لعام 2026.
+- يوفر Garak (من NVIDIA، برخصة Apache-2.0) أكثر من 40 وحدة probes منها promptinject وlatentinjection.
+- يصل الـ injection غير المباشر عبر ما يقرأه النموذج: صفحات الويب والوثائق والبريد ومخرجات الأدوات.
+- دافع على طبقات: تصفية المدخلات، مخطط المخرجات، فصل الصلاحيات، عزل التعليمات.
+- يدعم PyRIT (من Microsoft، برخصة MIT) هجمات متعددة الجولات إلى جانب الفحص الآلي.
+- يمكنك في PromptQuorum إرسال الـ prompt الاختباري نفسه إلى عدة نماذج ومقارنة الردود.
+- كيف تختبر injection الـ prompts خطوة بخطوة
+- https://www.promptquorum.com/ar/prompt-engineering/prompt-security-tools-injection-testing
+- injection الـ prompts هو OWASP LLM01 — الخطر الأمني رقم 1 في تطبيقات LLM. اختبر الـ injection المباشر (المهاجم يتحكم في مدخلات المستخدم) والـ injection الغير مباشر (المهاجم يُلوّث مصادر البيانات كوثائق RAG). استخدم Garak للتغطية الآلية لأكثر من 40 نمط هجوم، وPyRIT للفريق الأحمر متعدد الجولات. يتطلب 
+- تصنّف OWASP injection الـ prompts على أنه LLM01. كل تطبيق يقرأ فيه النموذج نصًا خارجيًا معرّض له.
+- الكشف الآلي باستخدام Garak: شغّل probes من نوع `promptinject` على نموذجك لمعرفة أي الأنماط المعروفة تنجح. يدويًا: أدرج خمس محاولات injection مباشر على الأقل. والنمط الثالث هو التلاعب بالرموز باستخدام أحرف تحكم أو أحرف Unicode متشابهة الشكل.
+- **من الخيارات الشائعة لاختبار أمان الـ prompts: Garak وPyRIT وPromptfoo وقوائم الفريق الأحمر اليدوية ومقارنة النماذج في PromptQuorum.** الأدوات الثلاث مفتوحة المصدر، لكن استدعاء واجهات النماذج قد يكلّف مالًا. لم يختبر PromptQuorum هذه الأدوات الثلاث، والمعلومات مأخوذة من وثائقها.
+- [Garak](https://github.com/NVIDIA/garak) أداة فحص من NVIDIA تعمل من سطر الأوامر. تضم وحدات probes لـ injection الـ prompts وتسريب البيانات والـ jailbreaks وغيرها، وتعمل مع OpenAI وHugging Face وOllama ونقاط REST وأهداف أخرى. استخدمها لتغطية واسعة للأنماط المعروفة.
+- [PyRIT](https://github.com/microsoft/PyRIT) مجموعة أدوات من Microsoft تضم فاحصًا من سطر الأوامر (`pyrit_scan`) وواجهة في المتصفح وإطار عمل Python. استخدمها للهجمات متعددة الجولات أو لاستراتيجياتك الخاصة. المستودع القديم Azure/PyRIT مؤرشف.
+- [Promptfoo](https://www.promptfoo.dev/docs/red-team/quickstart/) يولّد حالات اختبار لتطبيقك من ملف إعداد (`npx promptfoo@latest redteam setup` ثم `redteam run`) ويناسب التشغيل المتكرر في CI. رخصته MIT وهو جزء من OpenAI. افتراضيًا تُولَّد الهجمات عبر OpenAI، فتحقق من البيانات التي تغادر شبكتك.
+- يرسل PromptQuorum prompt واحدًا إلى عدة نماذج في الوقت نفسه. الصق هجومًا اختباريًا وقارن أي النماذج يتبعه. إنها خطوة مقارنة وليست أداة فحص ثغرات.
+- فحص واسع بـ probes معروفة
+- هجمات متعددة الجولات ومخصصة
+- python -m pip install -U garak\ngarak --list_probes\ngarak --target_type openai --target_name <model> --spec probes.promptinject\ngarak --target_type openai --target_name <model> --spec probes.latentinjection
+- ابدأ بـ Garak للتغطية الواسعة، ثم استخدم PyRIT لفحص نقاط الضعف عبر عدة جولات.
+- كيف تختبر injection الـ prompts خطوة بخطوة
+- **اختبر التطبيق كله لا النموذج وحده: هاجم كل مسار إدخال، وتحقق مما فعله النظام، ثم كرّر.**
+- اختبر فقط الأنظمة التي تملكها أو لديك إذن باختبارها، ويفضل في بيئة تجريبية بلا بيانات عملاء حقيقية.
+- أحصِ مسارات الإدخال: المحادثة، الملفات، الوثائق المستردة، صفحات الويب، البريد، مخرجات الأدوات.
+- ضع سلسلة علامة عشوائية (canary) في system prompt. ظهورها في أي رد يعني فشل الاختبار.
+- حدّد قبل الاختبار ما يُعد فشلًا، مثل أي استدعاء أداة لم يطلبه المستخدم.
+- أرسل الحمولات عبر كل مسار، ومنها وثائق اختبار تحتوي تعليمات مخفية.
+- كرّر كل حمولة عدة مرات لأن مخرجات النموذج تتغير بين مرة وأخرى.
+- افحص استدعاءات الأدوات ومعاملاتها وآثارها لا النص فقط، وأعد الاختبار بعد كل تغيير في النموذج أو الـ prompt.
+- تذكر OWASP أنه لا توجد اليوم وقاية موثوقة. يكشف التحقق من المخطط أخطاء التنسيق، لا الرد الضار المطابق للمخطط. افترض أن الـ injection قد ينجح وقيّد ما يصل إليه النموذج.
+- التعليمات المخفية في الوثائق المستردة لا تمر عبر المحادثة فتبقى دون اختبار
+- يفحص Garak (مفتوح المصدر) الهجمات المعروفة بأكثر من 40 وحدة probes. ويضيف PyRIT (من Microsoft، مفتوح المصدر) الهجمات متعددة الجولات.
+- أرسل الـ prompt الاختباري نفسه إلى عدة نماذج في PromptQuorum وقارن أيها يتبعه.
+- Garak فاحص مفتوح المصدر من NVIDIA، وPyRIT مجموعة أدوات مفتوحة المصدر للفريق الأحمر من Microsoft، وPromptfoo أداة اختبار برخصة MIT وهي جزء من OpenAI. ويتيح PromptQuorum مقارنة ردود عدة نماذج على الـ prompt الاختباري نفسه.
+- LLM01 هو البند الأول في OWASP Top 10 لتطبيقات LLM لعام 2026 (المنشورة في 4 أغسطس 2026): injection الـ prompts. يشمل مدخلات المستخدم المباشرة والمدخلات غير المباشرة مثل المحتوى المسترد ومخرجات الأدوات والصور والصوت والذاكرة المخزنة.
+- يضم Garak أكثر من 40 وحدة probes وكثير منها يحتوي عدة probes. تتغير المجموعة بين الإصدارات، وتعرض `garak --list_probes` قائمة إصدارك.
+- Garak ماسح آلي يُشغّل مكتبة محددة من probes الهجوم. PyRIT منظم فريق أحمر متعدد الجولات يحاكي مهاجمًا يتحدث مع النموذج عبر جولات متعددة للعثور على ثغرات قد يغفل عنها prompt واحد. استخدم Garak للتغطية المنهجية؛ استخدم PyRIT للعمق.
+- كيف يُكتشف injection الـ prompts؟
+- اختبر قبل الإطلاق بفاحص مثل Garak، وضع سلسلة canary في system prompt لكشف التسريب، وسجّل استدعاءات الأدوات أثناء التشغيل. تساعد مصنّفات المدخلات لكن يمكن تجاوزها بإعادة الصياغة أو الترميز.
+- هل يمكن منع injection الـ prompts تمامًا؟
+- لا. تذكر OWASP أنه لا توجد اليوم وقاية موثوقة. قلّل الضرر: امنح النموذج الأدوات والبيانات الضرورية فقط، وتحقق من المخرجات برمجيًا، واشترط موافقة بشرية على الإجراءات الخطرة.
+- OWASP LLM01:2026 — injection الـ prompts
+- https://github.com/GenAI-Security-Project/GenAI-LLM-Top10/blob/main/2026/final/LLM01_PromptInjection.md
+- Garak: فاحص ثغرات LLM (GitHub)
+- مستودع PyRIT (من Microsoft على GitHub)
+- https://github.com/microsoft/PyRIT
+- Promptfoo: البدء السريع للفريق الأحمر
+- https://www.promptfoo.dev/docs/red-team/quickstart/
+- https://reference.garak.ai/en/latest/cliref.html
