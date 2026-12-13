@@ -10,7 +10,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-08',
-    dateModified: '2026-10-19',
+    dateModified: '2026-12-13',
     next_refresh_due: '2027-04-19',
     theme: 'Productivity & Knowledge Tools',
     heroImage: '/images/replace-grammarly-notion-ai-with-local-overview-hero-en.webp',
@@ -52,7 +52,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'ollama writing correction',
     ],
     leadAnswerBlock:
-      '**A local LLM running through Ollama replaces the core of Grammarly and Notion AI without sending your text to a cloud service. For Grammarly: grammar and style correction through a prompt template ("Correct the grammar and improve the style of this paragraph. Return only the corrected text.") on any model from Qwen3.5 4B upward. For Notion AI: document drafting and Q&A over your notes via Obsidian with the Copilot or Smart Connections plugin pointed at Ollama. The privacy case is concrete: Grammarly\'s Terms of Service (Section 7.2) grant it a licence to your content for operating and improving its services, and Notion AI routes requests to third-party model providers, while a local model processes the same text on your own hardware. The gap is narrow for everyday writing and widest in two places: as-you-type checking inside Google Docs, Gmail, and other browser editors, and domain-specific style suggestions.**',
+      '**A local LLM running through Ollama replaces the core of Grammarly and Notion AI without sending your text to a cloud service. For Grammarly: grammar and style correction through a prompt template ("Correct the grammar and improve the style of this paragraph. Return only the corrected text.") on any model from Qwen3.5 4B upward. For Notion AI: document drafting and Q&A over your notes via Obsidian with the Copilot plugin pointed at Ollama. The privacy case is concrete: Grammarly\'s Terms of Service (Section 7.2) grant it a licence to your content for operating and improving its services, and Notion AI routes requests to third-party model providers, while a local model processes the same text on your own hardware. The gap is narrow for everyday writing and widest in two places: as-you-type checking inside Google Docs, Gmail, and other browser editors, and domain-specific style suggestions.**',
     quickAnswerTop: {
       en: {
         question: 'Can a local LLM replace Grammarly and Notion AI?',
@@ -61,12 +61,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         bullets: [
           'Grammar correction: any local instruction-following model with a "correct grammar only, return corrected text" system prompt covers Grammarly\'s core correction use case.',
           'Small models: Qwen3.5 4B and Phi-4 Mini fit 8 GB machines; Gemma 4 12B is the step up for style rewrites on 16 GB.',
-          'Notion AI replacement: Obsidian + Copilot plugin (or Smart Connections plugin) pointed at Ollama — AI Q&A over notes, document drafting, content expansion.',
+          'Notion AI replacement: Obsidian + Copilot plugin pointed at Ollama — AI Q&A over notes, document drafting, content expansion.',
           'Real-time correction: local LLMs do not underline errors as you type in Google Docs or Gmail. Use a hotkey/sidebar workflow, or a local rule-based checker such as Harper for inline underlines in supported editors.',
           'Privacy: Grammarly licenses your content under Section 7.2 of its Terms; Notion AI sends requests to third-party model providers. A local LLM processes locally with no external transmission.',
           'Cost: Grammarly Pro is $12/month billed annually ($30 month to month); Notion AI is bundled into the Business plan (about $20/user/month). A local LLM is free after the hardware cost.',
         ],
-        updatedDate: '2026-10-19',
+        updatedDate: '2026-12-13',
       },
     },
     toc: [
@@ -93,12 +93,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         isTldr: true,
         items: [
           '**Local LLMs replace Grammarly\'s core function — grammar, clarity, and basic style correction — but not its real-time inline integration.** The workflow shifts from "corrections appear as you type" to "select text → get corrected version → paste back". For many users this is an acceptable trade for full privacy.',
-          '**Notion AI replacement is more complete, but it means leaving Notion\'s AI.** Notion does not document a way to point Notion AI at a local model. Obsidian with the Copilot plugin (or Smart Connections plugin) pointed at a local Ollama instance matches document drafting, content expansion, and AI Q&A over notes — with all processing local. Staying in Notion is possible only by running the AI step yourself through the Notion API.',
+          '**Notion AI replacement is more complete, but it means leaving Notion\'s AI.** Notion does not document a way to point Notion AI at a local model. Obsidian with the Copilot plugin pointed at a local Ollama instance matches document drafting, content expansion, and AI Q&A over notes — with all processing local. Staying in Notion is possible only by running the AI step yourself through the Notion API.',
           '**The privacy case is not theoretical.** Grammarly\'s Terms of Service (Section 7.2) grant it a licence to your content for operating, improving, and developing its services. Notion AI sends requests to third-party model providers; Notion states that by default neither it nor its providers train on customer data. A local LLM processes the same text on your hardware with no external transmission.',
           '**Small models are enough for grammar.** Qwen3.5 4B and Phi-4 Mini fit 8 GB machines; Gemma 4 12B suits 16 GB systems and style rewrites. No published benchmark ranks them for grammar correction, so run two models on your own paragraphs before settling.',
-          '**For inline underlines, add a rule-based checker.** Harper (local, English only) and a self-hosted LanguageTool server underline errors as you type in supported editors. Harper\'s contributor documentation describes Google Docs support in its Chrome extension, which the project still calls early-stage (we have not tested it); LLM rewrites in Docs stay select → rewrite → paste.',
+          '**For inline underlines, add a rule-based checker.** Harper (local, English only) and a self-hosted LanguageTool server underline errors as you type in supported editors. Harper\'s contributor documentation describes Google Docs support in its Chrome extension, which the project still calls early-stage (we have not tested it); LLM rewrites in Docs stay select → rewrite → paste. On a Mac, the Harper Desktop beta extends underlines to text fields in other apps.',
           '**Cost is a secondary argument.** Grammarly Pro is $12/month billed annually ($30 month to month); Notion AI is now part of the Business plan (about $20/user/month) rather than a separate add-on. The local LLM equivalent is free after the one-time hardware cost.',
-          '**Setup takes about 20 minutes.** Ollama installation + model download + Obsidian plugin configuration is a one-time setup.',
+          '**Setup is a one-time job.** Ollama installation + model download + Obsidian plugin configuration is a one-time setup.',
         ],
       },
       quickFacts: {
@@ -106,7 +106,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Quick Facts',
         items: [
           '**Grammarly cost:** Free (100 AI prompts/month), Pro $12/month billed annually, $30 month to month (2,000 AI prompts/month), Enterprise custom.',
-          '**Notion AI cost:** included in the Business plan (about $20/user/month billed annually); Free and Plus plans get a trial only.',
+          '**Notion AI cost:** included in the Business plan (about $20/user/month billed annually); Free and Plus plans get a trial only. Billed monthly, Business costs $24 per user.',
           '**Local LLM cost:** Free (open-source models + Ollama) — hardware electricity only.',
           '**Small-model starting points:** Qwen3.5 4B (`qwen3.5:4b`) or Phi-4 Mini (`phi4-mini`) on 8 GB; Gemma 4 12B (`gemma4:12b`) on 16 GB; Qwen3.8 27B (`qwen3.8:27b`) on 24 GB and up.',
           '**Grammarly privacy:** Terms of Service Section 7.2 licenses your content for operating, improving, and developing Grammarly\'s services.',
@@ -136,7 +136,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Feature': 'Tone detection', 'Grammarly': 'Automatic, named tones', 'Local LLM Equivalent': 'Prompt-specified tone target', 'Gap': 'Requires explicit tone instruction' },
           { 'Feature': 'Browser extension', 'Grammarly': 'Works in Gmail, Google Docs, browser fields', 'Local LLM Equivalent': 'Copy-paste, hotkey, or sidebar app', 'Gap': 'No native browser integration' },
           { 'Feature': 'Notion AI: document drafting', 'Grammarly': 'N/A', 'Local LLM Equivalent': 'Obsidian + Copilot plugin → Ollama', 'Gap': 'Not embedded in Notion UI; separate app' },
-          { 'Feature': 'Notion AI: Q&A over notes', 'Grammarly': 'N/A', 'Local LLM Equivalent': 'Obsidian Smart Connections → Ollama', 'Gap': 'Requires Obsidian vault; no Notion DB search' },
+          { 'Feature': 'Notion AI: Q&A over notes', 'Grammarly': 'N/A', 'Local LLM Equivalent': 'Obsidian Copilot + Miyo → Ollama', 'Gap': 'Requires Obsidian vault; no Notion DB search' },
         ],
         callouts: [
           {
@@ -202,7 +202,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { 'Model': 'Phi-4 Mini', 'Ollama tag': 'phi4-mini', 'Download': '~2.5 GB', 'Fits': '8 GB RAM', 'Best for': 'Fast, simple corrections; mostly English' },
           { 'Model': 'Qwen3.5 4B', 'Ollama tag': 'qwen3.5:4b', 'Download': '~3.3–4 GB', 'Fits': '8 GB RAM', 'Best for': 'Grammar-only fixes, short emails, many languages' },
-          { 'Model': 'Gemma 4 E4B', 'Ollama tag': 'gemma4:e4b', 'Download': '~6.6–9.5 GB', 'Fits': '16 GB RAM', 'Best for': 'Multilingual text, light style edits' },
+          { 'Model': 'Gemma 4 E4B', 'Ollama tag': 'gemma4:e4b', 'Download': '~6.6 GB', 'Fits': '16 GB RAM', 'Best for': 'Multilingual text, light style edits' },
           { 'Model': 'Gemma 4 12B', 'Ollama tag': 'gemma4:12b', 'Download': '~7.7–8 GB', 'Fits': '16 GB RAM', 'Best for': 'Style rewrites and tone adjustment' },
           { 'Model': 'Qwen3.8 27B', 'Ollama tag': 'qwen3.8:27b', 'Download': '~18 GB', 'Fits': '24 GB+ RAM/VRAM', 'Best for': 'Long, nuanced rewrites' },
         ],
@@ -234,13 +234,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Tool': '[LanguageTool](https://dev.languagetool.org/http-server) (self-hosted)', 'Type': 'Rule-based server on localhost', 'Where it works': 'Browser add-on, "Local server" setting', 'Limits': 'Experimental setting; Java server to run' },
           { 'Tool': '[Page Assist](/local-llms/page-assist-review)', 'Type': 'Ollama chat sidebar', 'Where it works': 'Chrome and Firefox sidebar', 'Limits': 'Chat-based; you paste results back' },
           { 'Tool': 'Hotkey + Ollama', 'Type': 'LLM rewrite of selected text', 'Where it works': 'Any app, including Google Docs', 'Limits': 'Raycast (Pro) or an AutoHotkey script' },
+          { 'Tool': '[Harper Desktop](https://writewithharper.com/desktop) (beta)', 'Type': 'Rule-based, on-device, no LLM', 'Where it works': 'Text fields in most macOS apps', 'Limits': 'macOS 14+ only; English only; beta' },
         ],
         items: [
           '**Google Docs workflow:** turn on Suggesting mode in Docs, select a paragraph, send it through your hotkey or sidebar, and paste the corrected text. Suggesting mode keeps every change reviewable.',
-          '**Harper in Google Docs:** Harper\'s contributor documentation says Docs support was built through a workaround, because Docs draws text on a canvas instead of an editable page element, and describes the extension as still early-stage. We have not tested it in Docs — try it on a copy of a document first.',
-          '**Gmail:** Harper\'s site notes that Gmail is unsupported unless Gmail\'s built-in grammar checker is turned off. Use the select-and-rewrite workflow for email drafts.',
+          '**Harper in Google Docs:** Harper\'s Chrome Web Store listing names Google Docs among the supported sites. Its contributor documentation explains that this relies on a workaround, because Docs draws text on a canvas, and calls the extension early-stage. PromptQuorum has not tested it in Docs, so try it on a copy of a document first.',
+          '**Gmail:** PromptQuorum has not tested Harper in Gmail. If no underlines appear, try turning off Gmail\'s built-in grammar check, or use the select-and-rewrite workflow for drafts.',
           '**Best combination:** a rule-based checker for inline underlines in editors it supports, plus a local LLM for rewrites, tone, and summaries. This is the closest local match to Grammarly\'s mix of underlines and AI rewriting.',
           '**Self-hosting LanguageTool:** download the LanguageTool server, start it on localhost, then choose "Local server" under Experimental settings in the browser add-on. The server is reachable only from your own machine unless you start it with the public option.',
+          '**Underlines across Mac apps:** Harper Desktop is a free beta for macOS 14 and later that underlines errors in text fields, with Gmail, Notion, Slack and Obsidian among the apps it names. It runs on the Mac without an LLM and checks English only. PromptQuorum has not tested it.',
         ],
         callouts: [
           {
@@ -255,19 +257,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**Obsidian with a local Ollama backend is the closest functional equivalent to Notion AI for note-takers and knowledge workers.** It does not replicate the Notion database structure, but for document drafting and AI Q&A over your notes, the capability is equivalent — with all processing local.',
         image: '/images/replace-grammarly-notion-ai-with-local-notion-ai-setup-flow-en.svg',
-        imageCaption: 'Notion AI replacement setup in Obsidian: install Ollama and pull a model, install Obsidian, add the Copilot plugin pointed at localhost:11434, add Smart Connections for full-vault Q&A, then draft documents and query notes entirely locally.',
+        imageCaption: 'Notion AI replacement setup in Obsidian: install Ollama and pull a model, install Obsidian, add the Copilot plugin with Ollama as provider, optionally add Miyo for meaning-based vault search, then draft and query notes on your own machine.',
         items: [
           '**Install Obsidian** from [obsidian.md](https://obsidian.md). Free for personal and work use. Create a vault for your notes — this is the directory that the AI plugins will index.',
-          '**Install the Copilot plugin** (Community Plugins → search "Copilot"; see the [Copilot for Obsidian review](/power-local-llm/copilot-for-obsidian-review)). In plugin settings, select "Ollama" as the LLM provider, enter `http://localhost:11434` as the base URL, and select your model. Copilot adds a chat sidebar to Obsidian where you can ask questions and generate content in context of the current note.',
-          '**Install the Smart Connections plugin** for Q&A over your full vault. Smart Connections indexes your notes as embeddings with a local embedding model and lets you ask questions that retrieve relevant notes before sending to the LLM. This is the direct Notion AI "ask about my notes" replacement.',
-          '**Document drafting:** in the Copilot chat, type "Draft a [document type] about [topic] based on these notes: [paste key points]". The plugin includes the current note context automatically. Output appears in the chat; copy-paste into the note.',
-          '**Content expansion:** select a bullet-point outline in the note, open the Copilot command palette, and use "Expand selection" — the model converts the outline to prose in the note\'s writing register.',
-          '**Weekly review generation:** "Summarise my notes from this week into a weekly review format: wins, blockers, and next actions." Smart Connections retrieves notes from the last 7 days and passes them to the LLM automatically.',
+          '**Install the Copilot plugin** (Community Plugins → search "Copilot"; see the [Copilot for Obsidian review](/power-local-llm/copilot-for-obsidian-review)). Under Settings → Copilot → BYOK, choose Add a provider → Ollama; the local address is `http://localhost:11434/v1`. Then pick your model in the chat sidebar. A local model needs no Copilot licence; Copilot-hosted models and paid tools send their input to the vendor, Brevilabs.',
+          '**Add vault search for questions about your notes.** Copilot version 4 moved meaning-based search to [Miyo](https://miyo.md), a separate local search app: connect it under Settings → Copilot → Miyo, then ask what you wrote about a topic, and matching excerpts go to your model. The Smart Connections plugin still finds related notes with a built-in local embedding model, but its free core no longer includes a chat.',
+          '**Document drafting:** in the Copilot chat, type "Draft a [document type] about [topic] based on these notes: [paste key points]". Attach or name the current note so it is included as context, then copy the result into the note.',
+          '**Content expansion:** select a bullet-point outline and ask the chat to turn it into prose in the same register, or save that instruction as a custom Copilot command so you can reuse it.',
+          '**Weekly review:** "Summarise these notes from this week as wins, blockers, and next actions." Name the notes or folder to include, and check which notes the answer used before you rely on it.',
         ],
         snippetBlocks: [
           {
             type: 'one-sentence',
-            text: 'Obsidian with the Copilot or Smart Connections plugin pointed at a local Ollama instance replaces Notion AI for document drafting, content expansion, and AI Q&A over your notes — with all processing local and no content transmitted to any external server.',
+            text: 'Obsidian with the Copilot plugin pointed at a local Ollama instance replaces Notion AI for document drafting, content expansion, and AI Q&A over your notes — with all processing local and no content transmitted to any external server.',
           },
           {
             type: 'plain-terms',
@@ -353,7 +355,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Grammarly data licence:** under Section 7.2 of [Grammarly\'s Terms of Service](https://www.grammarly.com/terms), you keep ownership of your content but grant Grammarly a worldwide, non-exclusive, royalty-free licence to use it for stated purposes, including operating, providing, and improving its services and developing new products or features. The Terms also say accepting or rejecting suggestions may help train its suggestion engine. Grammarly states that its LLM partners are not allowed to use customer data to train their models.',
           '**Notion AI data flow:** Notion routes AI requests to a mix of model providers (the current list is on its subprocessor page). Notion states that by default neither it nor its AI providers use customer data to train models. Enterprise offers zero data retention with LLM providers; on other plans, providers retain data for up to 30 days.',
-          '**Local LLM data flow:** no external transmission. Ollama listens on localhost by default and inference makes no outbound connection. The model weights are static files on disk; your text is processed in memory.',
+          '**Local LLM data flow:** no external transmission. Ollama listens on localhost by default and inference makes no outbound connection. The model weights are static files on disk; your text is processed in memory. Ollama also offers cloud-hosted models (tags marked cloud), which send prompts to Ollama\'s service; leave them out if text must stay on your machine.',
           '**GDPR / professional privilege implications:** legal professionals, medical practitioners, and anyone subject to confidentiality obligations should check contractual protections before using Grammarly or Notion AI for client-related content. A local LLM avoids the third-party processor question because no data leaves the machine.',
           '**Telemetry:** cloud tools collect usage and interaction data in addition to the text itself. Local apps differ — check each app\'s telemetry settings, and if you need audit-grade assurance, monitor outbound traffic yourself.',
         ],
@@ -373,7 +375,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { 'Tool': '[Grammarly Free](https://www.grammarly.com/plans)', 'Monthly Cost': '$0', 'Annual Cost': '$0', 'Notes': '100 AI prompts/month; basic checks' },
           { 'Tool': '[Grammarly Pro](https://www.grammarly.com/plans)', 'Monthly Cost': '$12/mo (annual)', 'Annual Cost': '$144/yr', 'Notes': '2,000 AI prompts/mo; $30/mo if billed monthly' },
-          { 'Tool': '[Notion AI](https://www.notion.com/pricing)', 'Monthly Cost': 'in Business (~$20/user)', 'Annual Cost': '~$240/user/yr', 'Notes': 'Free and Plus: trial only; no separate add-on' },
+          { 'Tool': '[Notion AI](https://www.notion.com/pricing)', 'Monthly Cost': 'in Business (~$20/user)', 'Annual Cost': '~$240/user/yr', 'Notes': 'Free and Plus: trial only; $24/user if billed monthly' },
           { 'Tool': '[Ollama (local LLM)](https://ollama.com)', 'Monthly Cost': '$0', 'Annual Cost': '$0', 'Notes': 'Free and open-source; electricity only' },
           { 'Tool': '[Obsidian (Notion replacement)](https://obsidian.md)', 'Monthly Cost': '$0', 'Annual Cost': '$0', 'Notes': 'Free for personal and work use' },
         ],
@@ -395,6 +397,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Sending full documents to a small model.** Small models drift on long inputs. For long documents, break them into sections and correct each section independently.',
           '**Expecting inline underlines from an LLM.** An LLM answers when asked; it does not watch your typing. For underlines as you type, add a rule-based local checker such as Harper.',
           '**Assuming Notion AI can use a local model.** Notion does not document support for it; use the Notion API with Ollama, or move AI-heavy notes to a local-first app.',
+          '**A browser extension gets error 403 from Ollama.** By default Ollama accepts cross-origin requests only from 127.0.0.1 and 0.0.0.0. Add the extension\'s own origin to `OLLAMA_ORIGINS`; a wildcard such as `chrome-extension://*` lets every installed extension reach your model.',
         ],
       },
       sources: {
@@ -416,6 +419,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Ollama model library — [ollama.com/library/gemma4](https://ollama.com/library/gemma4), [ollama.com/library/qwen3.5](https://ollama.com/library/qwen3.5), [ollama.com/library/qwen3.8](https://ollama.com/library/qwen3.8)',
           'Obsidian Copilot plugin documentation — [GitHub: logancyang/obsidian-copilot](https://github.com/logancyang/obsidian-copilot)',
           'Obsidian Smart Connections plugin — [GitHub: brianpetro/obsidian-smart-connections](https://github.com/brianpetro/obsidian-smart-connections)',
+          'Harper Desktop (beta) — [writewithharper.com/desktop](https://writewithharper.com/desktop)',
+          'Harper in the Chrome Web Store — [chromewebstore.google.com](https://chromewebstore.google.com/detail/lodbfhdipoipcjmlebjbgmmgekckhpfb)',
+          'Copilot for Obsidian: vault search and Miyo — [GitHub: obsidian-copilot/docs](https://github.com/logancyang/obsidian-copilot/blob/master/docs/vault-search-and-indexing.md)',
+          'Ollama FAQ (allowed origins) — [docs.ollama.com/faq](https://docs.ollama.com/faq)',
+          'inline-scribe browser extension — [GitHub: mk668a/inline-scribe](https://github.com/mk668a/inline-scribe)',
+          'Notion Custom Agents and credits — [notion.com/blog/introducing-custom-agents](https://www.notion.com/blog/introducing-custom-agents)',
         ],
       },
       faq: {
@@ -464,11 +473,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Does the Obsidian Copilot plugin send my notes to the cloud?',
-            a: 'Not when configured to use a local Ollama instance. The plugin supports both cloud LLMs (OpenAI, Anthropic) and local Ollama. When you select Ollama as the LLM provider and enter the localhost URL, all AI processing is done locally. No note content is transmitted externally. Confirm this by monitoring network traffic with a tool like Little Snitch (macOS) or Wireshark if you need audit-grade verification.',
+            a: 'Not when configured to use a local Ollama instance. The plugin supports both cloud LLMs (OpenAI, Anthropic) and local Ollama. When you select Ollama as the LLM provider and enter the localhost URL, all AI processing is done locally. No note content is transmitted externally. Confirm this by monitoring network traffic with a tool like Little Snitch (macOS) or Wireshark if you need audit-grade verification. Copilot-hosted models and paid hosted features are different: they send their input to Brevilabs. Also check the model picker: Copilot Chat can list free hosted models, and its documentation warns that their provider may log prompts.',
           },
           {
             q: 'Can I use a local LLM in Google Docs or Gmail?',
-            a: 'Not directly — we did not find a local LLM browser extension that matches Grammarly\'s integration in browser text fields. The workaround options are: (1) select text in Google Docs, copy, paste into your local AI app, copy the corrected version, paste back; (2) a hotkey tool that processes selected text and replaces it (Raycast with local models needs Pro; an AutoHotkey script calling the Ollama API is free); (3) a custom Chrome extension that reads selected text and calls the local Ollama API (open-source templates exist on GitHub). None of these matches Grammarly\'s seamless inline experience.',
+            a: 'Not directly — we did not find a local LLM browser extension that matches Grammarly\'s integration in browser text fields. The workaround options are: (1) select text in Google Docs, copy, paste into your local AI app, copy the corrected version, paste back; (2) a hotkey tool that processes selected text and replaces it (Raycast with local models needs Pro; an AutoHotkey script calling the Ollama API is free); (3) a custom Chrome extension that reads selected text and calls the local Ollama API (open-source templates exist on GitHub). None of these matches Grammarly\'s seamless inline experience. One open-source option to try is inline-scribe (MIT), a Chrome extension that checks a text field on Alt+G and lets you accept or reject each fix; by default it uses Chrome\'s built-in model, and you can point it at Ollama. PromptQuorum has not tested it, including in Google Docs.',
           },
           {
             q: 'Is this setup HIPAA or GDPR compliant for professional use?',
@@ -485,6 +494,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             q: 'What LLM does Grammarly use? Is Grammarly an LLM?',
             a: 'Grammarly is a writing product, not a single model. Grammarly does not name its underlying models on the pages we checked (plans, terms, and its responsible-AI page). Its responsible-AI page says information used to power its generative AI features is shared with LLM partners and that those partners are not allowed to use customer data to train their models. Notion AI is similar: it uses a mix of providers listed on its subprocessor page. Researchers have also published open text-editing models under the grammarly organisation on Hugging Face (CoEdIT, 770M to 11B parameters), which are research models rather than the product itself. What matters for privacy is the data handling: text sent to either product is processed on the vendor\'s servers. A local LLM avoids that — the text never leaves your machine.',
+          },
+          {
+            q: 'How can I clean up grammar in journal entries without uploading them?',
+            a: 'Run a small model in Ollama or LM Studio on your own computer, for example Qwen3.5 4B on an 8 GB machine, with the instruction "Fix grammar and spelling only. Keep my wording and voice. Return only the corrected text." Keep any cloud features of the app switched off, paste one entry at a time, and compare the result with the original before replacing it. If underlined typos are enough, Harper checks on-device without a model. Remember that file sync or backup services can still copy the journal off your machine.',
+          },
+          {
+            q: 'What changed for Grammarly and Notion AI in 2026?',
+            a: 'Grammarly is now part of Superhuman, a change announced in late 2025; its Terms name Superhuman Platform Inc. (formerly Grammarly, Inc.) as the provider. Grammarly Pro is listed at $12 per month billed annually or $30 month to month. At Notion, Custom Agents have used paid Notion credits since 4 May 2026, and Business and Enterprise seats include monthly credit allowances. We found no documented option to connect either product to your own local model.',
           },
         ],
       },
@@ -510,7 +527,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-08',
-    dateModified: '2026-10-19',
+    dateModified: '2026-12-13',
     next_refresh_due: '2027-04-19',
     theme: 'Productivity & Knowledge Tools',
     heroImage: '/images/replace-grammarly-notion-ai-with-local-overview-hero-es.webp',
@@ -552,7 +569,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'ollama corrección de textos',
     ],
     leadAnswerBlock:
-      '**Un LLM local ejecutado mediante Ollama reemplaza el núcleo de Grammarly y Notion AI sin enviar tu texto a un servicio en la nube. Para Grammarly: corrección gramatical y de estilo mediante una plantilla de prompt ("Corrige la gramática y mejora el estilo de este párrafo. Devuelve solo el texto corregido.") en cualquier modelo desde Qwen3.5 4B hacia arriba. Para Notion AI: redacción de documentos y preguntas y respuestas sobre tus notas mediante Obsidian con el plugin Copilot o Smart Connections apuntando a Ollama. El argumento de privacidad es concreto: los Términos de Servicio de Grammarly (Sección 7.2) le conceden una licencia sobre tu contenido para operar y mejorar sus servicios, y Notion AI envía las solicitudes a proveedores de modelos de terceros, mientras que un modelo local procesa el mismo texto en tu propio hardware. La brecha es estrecha para la escritura cotidiana y más amplia en dos puntos: la revisión mientras escribes en Google Docs, Gmail y otros editores del navegador, y las sugerencias de estilo específicas de un dominio.**',
+      '**Un LLM local ejecutado mediante Ollama reemplaza el núcleo de Grammarly y Notion AI sin enviar tu texto a un servicio en la nube. Para Grammarly: corrección gramatical y de estilo mediante una plantilla de prompt ("Corrige la gramática y mejora el estilo de este párrafo. Devuelve solo el texto corregido.") en cualquier modelo desde Qwen3.5 4B hacia arriba. Para Notion AI: redacción de documentos y preguntas y respuestas sobre tus notas mediante Obsidian con el plugin Copilot apuntando a Ollama. El argumento de privacidad es concreto: los Términos de Servicio de Grammarly (Sección 7.2) le conceden una licencia sobre tu contenido para operar y mejorar sus servicios, y Notion AI envía las solicitudes a proveedores de modelos de terceros, mientras que un modelo local procesa el mismo texto en tu propio hardware. La brecha es estrecha para la escritura cotidiana y más amplia en dos puntos: la revisión mientras escribes en Google Docs, Gmail y otros editores del navegador, y las sugerencias de estilo específicas de un dominio.**',
     quickAnswerTop: {
       es: {
         question: '¿Puede un LLM local reemplazar a Grammarly y Notion AI?',
@@ -561,12 +578,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         bullets: [
           'Corrección gramatical: cualquier modelo local que siga instrucciones, con un prompt de sistema "corrige solo la gramática, devuelve el texto corregido", cubre el caso de uso de corrección principal de Grammarly.',
           'Modelos pequeños: Qwen3.5 4B y Phi-4 Mini caben en equipos de 8 GB; Gemma 4 12B es el siguiente paso para reescrituras de estilo con 16 GB.',
-          'Reemplazo de Notion AI: Obsidian + plugin Copilot (o plugin Smart Connections) apuntando a Ollama — preguntas y respuestas sobre notas, redacción de documentos, expansión de contenido.',
+          'Reemplazo de Notion AI: Obsidian + plugin Copilot apuntando a Ollama — preguntas y respuestas sobre notas, redacción de documentos, expansión de contenido.',
           'Corrección en tiempo real: los LLM locales no subrayan errores mientras escribes en Google Docs o Gmail. Usa un flujo con atajo de teclado o barra lateral, o un corrector local basado en reglas como Harper para subrayados en los editores compatibles.',
           'Privacidad: Grammarly licencia tu contenido según la Sección 7.2 de sus Términos; Notion AI envía las solicitudes a proveedores de modelos de terceros. Un LLM local procesa en local sin transmisión externa.',
           'Coste: Grammarly Pro cuesta $12/mes facturado anualmente ($30 si se paga mes a mes); Notion AI viene incluido en el plan Business (unos $20/usuario/mes). Un LLM local es gratuito una vez pagado el hardware.',
         ],
-        updatedDate: '2026-10-19',
+        updatedDate: '2026-12-13',
       },
     },
     toc: [
@@ -593,12 +610,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         isTldr: true,
         items: [
           '**Los LLM locales reemplazan la función principal de Grammarly — gramática, claridad y corrección básica de estilo — pero no su integración en tiempo real mientras escribes.** El flujo de trabajo cambia de "las correcciones aparecen mientras escribes" a "seleccionar texto → obtener la versión corregida → pegar de vuelta". Para muchos usuarios es un intercambio aceptable a cambio de privacidad total.',
-          '**El reemplazo de Notion AI es más completo, pero implica dejar la IA de Notion.** Notion no documenta ninguna forma de apuntar Notion AI a un modelo local. Obsidian con el plugin Copilot (o el plugin Smart Connections) apuntando a una instancia local de Ollama iguala la redacción de documentos, la expansión de contenido y las preguntas y respuestas sobre notas — con todo el procesamiento en local. Seguir en Notion solo es posible ejecutando tú mismo el paso de IA a través de la API de Notion.',
+          '**El reemplazo de Notion AI es más completo, pero implica dejar la IA de Notion.** Notion no documenta ninguna forma de apuntar Notion AI a un modelo local. Obsidian con el plugin Copilot apuntando a una instancia local de Ollama iguala la redacción de documentos, la expansión de contenido y las preguntas y respuestas sobre notas — con todo el procesamiento en local. Seguir en Notion solo es posible ejecutando tú mismo el paso de IA a través de la API de Notion.',
           '**El argumento de privacidad no es teórico.** Los Términos de Servicio de Grammarly (Sección 7.2) le conceden una licencia sobre tu contenido para operar, mejorar y desarrollar sus servicios. Notion AI envía las solicitudes a proveedores de modelos de terceros; Notion indica que, por defecto, ni ella ni sus proveedores entrenan con datos de clientes. Un LLM local procesa el mismo texto en tu hardware sin transmisión externa.',
           '**Los modelos pequeños bastan para la gramática.** Qwen3.5 4B y Phi-4 Mini caben en equipos de 8 GB; Gemma 4 12B encaja en sistemas de 16 GB y en reescrituras de estilo. Ningún benchmark publicado los clasifica para corrección gramatical, así que prueba dos modelos con tus propios párrafos antes de decidir.',
-          '**Para subrayados en línea, añade un corrector basado en reglas.** Harper (local, solo inglés) y un servidor LanguageTool autoalojado subrayan errores mientras escribes en los editores compatibles. La documentación para colaboradores de Harper describe compatibilidad con Google Docs en su extensión de Chrome, que el proyecto aún considera en fase inicial (no la hemos probado); en Docs, las reescrituras con LLM siguen siendo seleccionar → reescribir → pegar.',
+          '**Para subrayados en línea, añade un corrector basado en reglas.** Harper (local, solo inglés) y un servidor LanguageTool autoalojado subrayan errores mientras escribes en los editores compatibles. La documentación para colaboradores de Harper describe compatibilidad con Google Docs en su extensión de Chrome, que el proyecto aún considera en fase inicial (no la hemos probado); en Docs, las reescrituras con LLM siguen siendo seleccionar → reescribir → pegar. En Mac, la beta de Harper Desktop lleva los subrayados a los campos de texto de otras apps.',
           '**El coste es un argumento secundario.** Grammarly Pro cuesta $12/mes facturado anualmente ($30 si se paga mes a mes); Notion AI forma ahora parte del plan Business (unos $20/usuario/mes) en lugar de ser un complemento aparte. El equivalente con LLM local es gratuito tras el coste único de hardware.',
-          '**La configuración lleva unos 20 minutos.** Instalar Ollama, descargar el modelo y configurar el plugin de Obsidian es una configuración única.',
+          '**La configuración se hace una sola vez.** Instalar Ollama, descargar el modelo y configurar el plugin de Obsidian es una configuración única.',
         ],
       },
       quickFacts: {
@@ -606,7 +623,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Datos rápidos',
         items: [
           '**Coste de Grammarly:** Free (100 prompts de IA/mes), Pro $12/mes facturado anualmente, $30 si se paga mes a mes (2.000 prompts de IA/mes), Enterprise a medida.',
-          '**Coste de Notion AI:** incluido en el plan Business (unos $20/usuario/mes facturado anualmente); los planes Free y Plus solo tienen una prueba.',
+          '**Coste de Notion AI:** incluido en el plan Business (unos $20/usuario/mes facturado anualmente); los planes Free y Plus solo tienen una prueba. Con pago mensual, Business cuesta $24 por usuario.',
           '**Coste de LLM local:** gratuito (modelos de código abierto + Ollama) — solo la electricidad del hardware.',
           '**Puntos de partida con modelos pequeños:** Qwen3.5 4B (`qwen3.5:4b`) o Phi-4 Mini (`phi4-mini`) con 8 GB; Gemma 4 12B (`gemma4:12b`) con 16 GB; Qwen3.8 27B (`qwen3.8:27b`) con 24 GB o más.',
           '**Privacidad de Grammarly:** la Sección 7.2 de los Términos de Servicio licencia tu contenido para operar, mejorar y desarrollar los servicios de Grammarly.',
@@ -636,7 +653,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Función': 'Detección de tono', 'Grammarly': 'Automática, tonos con nombre', 'Equivalente con LLM local': 'Tono objetivo indicado en el prompt', 'Brecha': 'Requiere instrucción de tono explícita' },
           { 'Función': 'Extensión de navegador', 'Grammarly': 'Funciona en Gmail, Google Docs, campos del navegador', 'Equivalente con LLM local': 'Copiar-pegar, atajo de teclado o app de barra lateral', 'Brecha': 'Sin integración nativa en el navegador' },
           { 'Función': 'Notion AI: redacción de documentos', 'Grammarly': 'N/A', 'Equivalente con LLM local': 'Obsidian + plugin Copilot → Ollama', 'Brecha': 'No integrado en la UI de Notion; app separada' },
-          { 'Función': 'Notion AI: preguntas y respuestas sobre notas', 'Grammarly': 'N/A', 'Equivalente con LLM local': 'Obsidian Smart Connections → Ollama', 'Brecha': 'Requiere vault de Obsidian; sin búsqueda en BD de Notion' },
+          { 'Función': 'Notion AI: preguntas y respuestas sobre notas', 'Grammarly': 'N/A', 'Equivalente con LLM local': 'Obsidian Copilot + Miyo → Ollama', 'Brecha': 'Requiere vault de Obsidian; sin búsqueda en BD de Notion' },
         ],
         callouts: [
           {
@@ -702,7 +719,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { 'Modelo': 'Phi-4 Mini', 'Etiqueta Ollama': 'phi4-mini', 'Descarga': '~2.5 GB', 'Cabe en': '8 GB RAM', 'Ideal para': 'Correcciones rápidas y simples; sobre todo inglés' },
           { 'Modelo': 'Qwen3.5 4B', 'Etiqueta Ollama': 'qwen3.5:4b', 'Descarga': '~3.3–4 GB', 'Cabe en': '8 GB RAM', 'Ideal para': 'Solo gramática, correos cortos, muchos idiomas' },
-          { 'Modelo': 'Gemma 4 E4B', 'Etiqueta Ollama': 'gemma4:e4b', 'Descarga': '~6.6–9.5 GB', 'Cabe en': '16 GB RAM', 'Ideal para': 'Texto multilingüe, ediciones de estilo ligeras' },
+          { 'Modelo': 'Gemma 4 E4B', 'Etiqueta Ollama': 'gemma4:e4b', 'Descarga': '~6.6 GB', 'Cabe en': '16 GB RAM', 'Ideal para': 'Texto multilingüe, ediciones de estilo ligeras' },
           { 'Modelo': 'Gemma 4 12B', 'Etiqueta Ollama': 'gemma4:12b', 'Descarga': '~7.7–8 GB', 'Cabe en': '16 GB RAM', 'Ideal para': 'Reescrituras de estilo y ajuste de tono' },
           { 'Modelo': 'Qwen3.8 27B', 'Etiqueta Ollama': 'qwen3.8:27b', 'Descarga': '~18 GB', 'Cabe en': '24 GB+ RAM/VRAM', 'Ideal para': 'Reescrituras largas y matizadas' },
         ],
@@ -734,13 +751,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Herramienta': '[LanguageTool](https://dev.languagetool.org/http-server) (autoalojado)', 'Tipo': 'Servidor basado en reglas en localhost', 'Dónde funciona': 'Complemento del navegador, ajuste "Servidor local"', 'Límites': 'Ajuste experimental; hay que ejecutar un servidor Java' },
           { 'Herramienta': '[Page Assist](/es/local-llms/page-assist-review)', 'Tipo': 'Barra lateral de chat con Ollama', 'Dónde funciona': 'Barra lateral de Chrome y Firefox', 'Límites': 'Basado en chat; pegas los resultados de vuelta' },
           { 'Herramienta': 'Atajo de teclado + Ollama', 'Tipo': 'Reescritura con LLM del texto seleccionado', 'Dónde funciona': 'Cualquier app, incluido Google Docs', 'Límites': 'Raycast (Pro) o un script de AutoHotkey' },
+          { 'Herramienta': '[Harper Desktop](https://writewithharper.com/desktop) (beta)', 'Tipo': 'Basado en reglas, en el dispositivo, sin LLM', 'Dónde funciona': 'Campos de texto de la mayoría de apps de macOS', 'Límites': 'Solo macOS 14+; solo inglés; beta' },
         ],
         items: [
           '**Flujo en Google Docs:** activa el modo Sugerencias en Docs, selecciona un párrafo, envíalo con tu atajo de teclado o barra lateral y pega el texto corregido. El modo Sugerencias deja cada cambio revisable.',
-          '**Harper en Google Docs:** la documentación para colaboradores de Harper dice que la compatibilidad con Docs se construyó mediante una solución alternativa, porque Docs dibuja el texto en un lienzo en lugar de un elemento de página editable, y describe la extensión como aún en fase inicial. No la hemos probado en Docs: pruébala primero en una copia de un documento.',
-          '**Gmail:** el sitio de Harper señala que Gmail no es compatible a menos que se desactive el corrector gramatical integrado de Gmail. Usa el flujo de seleccionar y reescribir para los borradores de correo.',
+          '**Harper en Google Docs:** la ficha de Harper en Chrome Web Store incluye Google Docs entre los sitios compatibles. Su documentación para colaboradores explica que se apoya en una solución alternativa, porque Docs dibuja el texto en un lienzo, y describe la extensión como en fase inicial. PromptQuorum no la ha probado en Docs; pruébala antes en una copia del documento.',
+          '**Gmail:** PromptQuorum no ha probado Harper en Gmail. Si no aparecen subrayados, prueba a desactivar el corrector integrado de Gmail o usa el flujo de seleccionar y reescribir.',
           '**Mejor combinación:** un corrector basado en reglas para subrayados en línea en los editores que admite, más un LLM local para reescrituras, tono y resúmenes. Es lo más parecido, en local, a la mezcla de subrayados y reescritura con IA de Grammarly.',
           '**Autoalojar LanguageTool:** descarga el servidor de LanguageTool, inícialo en localhost y elige "Servidor local" en los ajustes experimentales del complemento del navegador. El servidor solo es accesible desde tu propio equipo, salvo que lo inicies con la opción pública.',
+          '**Subrayados en las apps del Mac:** Harper Desktop es una beta gratuita para macOS 14 o posterior que subraya errores en campos de texto; entre las apps que cita están Gmail, Notion, Slack y Obsidian. Funciona en el Mac sin LLM y solo revisa inglés. PromptQuorum no la ha probado.',
         ],
         callouts: [
           {
@@ -755,19 +774,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**Obsidian con un backend local de Ollama es el equivalente funcional más cercano a Notion AI para quienes toman notas y trabajadores del conocimiento.** No replica la estructura de base de datos de Notion, pero para la redacción de documentos y las preguntas y respuestas sobre tus notas con IA, la capacidad es equivalente — con todo el procesamiento en local.',
         image: '/images/replace-grammarly-notion-ai-with-local-notion-ai-setup-flow-en.svg',
-        imageCaption: 'Configuración del reemplazo de Notion AI en Obsidian: instala Ollama y descarga un modelo, instala Obsidian, añade el plugin Copilot apuntando a localhost:11434, añade Smart Connections para preguntas y respuestas sobre todo el vault, y luego redacta documentos y consulta tus notas completamente en local.',
+        imageCaption: 'Cómo reemplazar Notion AI en Obsidian: instala Ollama y descarga un modelo, instala Obsidian, añade el plugin Copilot con Ollama como proveedor, añade Miyo si quieres búsqueda por significado en todo el vault, y redacta y consulta tus notas en tu propio equipo.',
         items: [
           '**Instala Obsidian** desde [obsidian.md](https://obsidian.md). Gratuito para uso personal y laboral. Crea un vault para tus notas — este es el directorio que los plugins de IA indexarán.',
-          '**Instala el plugin Copilot** (Plugins de la comunidad → busca "Copilot"; consulta la [reseña de Copilot para Obsidian](/es/power-local-llm/copilot-for-obsidian-review)). En la configuración del plugin, selecciona "Ollama" como proveedor de LLM, introduce `http://localhost:11434` como URL base y selecciona tu modelo. Copilot añade una barra lateral de chat a Obsidian donde puedes hacer preguntas y generar contenido en el contexto de la nota actual.',
-          '**Instala el plugin Smart Connections** para preguntas y respuestas sobre todo tu vault. Smart Connections indexa tus notas como embeddings con un modelo de embedding local y te permite hacer preguntas que recuperan notas relevantes antes de enviarlas al LLM. Este es el reemplazo directo de "pregunta sobre mis notas" de Notion AI.',
-          '**Redacción de documentos:** en el chat de Copilot, escribe "Redacta un [tipo de documento] sobre [tema] basado en estas notas: [pega puntos clave]". El plugin incluye el contexto de la nota actual automáticamente. La salida aparece en el chat; copia y pega en la nota.',
-          '**Expansión de contenido:** selecciona un esquema con viñetas en la nota, abre la paleta de comandos de Copilot y usa "Expandir selección" — el modelo convierte el esquema en prosa en el registro de escritura de la nota.',
-          '**Generación de revisión semanal:** "Resume mis notas de esta semana en formato de revisión semanal: logros, bloqueos y próximas acciones." Smart Connections recupera las notas de los últimos 7 días y las pasa al LLM automáticamente.',
+          '**Instala el plugin Copilot** (Plugins de la comunidad → busca "Copilot"; consulta la [reseña de Copilot para Obsidian](/es/power-local-llm/copilot-for-obsidian-review)). En Settings → Copilot → BYOK, elige Add a provider → Ollama; la dirección local es `http://localhost:11434/v1`. Después selecciona tu modelo en la barra lateral de chat. Un modelo local no requiere licencia de Copilot; los modelos alojados por Copilot y las herramientas de pago envían sus datos al proveedor, Brevilabs.',
+          '**Añade búsqueda en el vault para preguntar sobre tus notas.** Copilot 4 trasladó la búsqueda por significado a [Miyo](https://miyo.md), una app de búsqueda local independiente: conéctala en Settings → Copilot → Miyo y pregunta qué escribiste sobre un tema; los fragmentos relacionados se envían a tu modelo. El plugin Smart Connections sigue encontrando notas relacionadas con un modelo de embeddings local integrado, pero su núcleo gratuito ya no incluye chat.',
+          '**Redacción de documentos:** en el chat de Copilot, escribe "Redacta un [tipo de documento] sobre [tema] a partir de estas notas: [pega los puntos clave]". Adjunta o nombra la nota actual para que se use como contexto y copia el resultado en la nota.',
+          '**Expansión de contenido:** selecciona un esquema con viñetas y pide al chat que lo convierta en prosa con el mismo registro, o guarda esa instrucción como comando personalizado de Copilot para reutilizarla.',
+          '**Revisión semanal:** "Resume estas notas de la semana en logros, bloqueos y próximas acciones." Indica las notas o la carpeta y comprueba qué notas usó la respuesta antes de fiarte de ella.',
         ],
         snippetBlocks: [
           {
             type: 'one-sentence',
-            text: 'Obsidian con el plugin Copilot o Smart Connections apuntando a una instancia local de Ollama reemplaza a Notion AI para redacción de documentos, expansión de contenido y preguntas y respuestas sobre notas con IA — con todo el procesamiento en local y sin contenido transmitido a ningún servidor externo.',
+            text: 'Obsidian con el plugin Copilot apuntando a una instancia local de Ollama reemplaza a Notion AI para redacción de documentos, expansión de contenido y preguntas y respuestas sobre notas con IA — con todo el procesamiento en local y sin contenido transmitido a ningún servidor externo.',
           },
           {
             type: 'plain-terms',
@@ -853,7 +872,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Licencia de datos de Grammarly:** según la Sección 7.2 de los [Términos de Servicio de Grammarly](https://www.grammarly.com/terms), conservas la propiedad de tu contenido pero concedes a Grammarly una licencia mundial, no exclusiva y libre de regalías para usarlo con fines indicados, entre ellos operar, prestar y mejorar sus servicios y desarrollar nuevos productos o funciones. Los Términos también indican que aceptar o rechazar sugerencias puede ayudar a entrenar su motor de sugerencias. Grammarly afirma que a sus socios de LLM no se les permite usar datos de clientes para entrenar sus modelos.',
           '**Flujo de datos de Notion AI:** Notion envía las solicitudes de IA a una combinación de proveedores de modelos (la lista actual está en su página de subencargados). Notion afirma que, por defecto, ni ella ni sus proveedores de IA usan datos de clientes para entrenar modelos. Enterprise ofrece retención cero de datos con los proveedores de LLM; en otros planes, los proveedores conservan los datos hasta 30 días.',
-          '**Flujo de datos de LLM local:** sin transmisión externa. Ollama escucha en localhost por defecto y la inferencia no realiza ninguna conexión saliente. Los pesos del modelo son archivos estáticos en el disco; tu texto se procesa en memoria.',
+          '**Flujo de datos de LLM local:** sin transmisión externa. Ollama escucha en localhost por defecto y la inferencia no realiza ninguna conexión saliente. Los pesos del modelo son archivos estáticos en el disco; tu texto se procesa en memoria. Ollama también ofrece modelos alojados en la nube (etiquetas marcadas cloud) que envían los prompts a su servicio; no los uses si el texto debe quedarse en tu equipo.',
           '**Implicaciones de RGPD / secreto profesional:** los profesionales legales, médicos y cualquier persona sujeta a obligaciones de confidencialidad deberían comprobar las protecciones contractuales antes de usar Grammarly o Notion AI con contenido de clientes. Un LLM local evita la cuestión del encargado de tratamiento externo porque ningún dato sale del equipo.',
           '**Telemetría:** las herramientas en la nube recopilan datos de uso e interacción además del propio texto. Las apps locales varían — revisa los ajustes de telemetría de cada app y, si necesitas una garantía de nivel de auditoría, monitoriza tú mismo el tráfico saliente.',
         ],
@@ -868,12 +887,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'cost',
         title: 'Comparativa de costes',
         content:
-          '**Reemplazar ambas herramientas elimina la suscripción de Grammarly y la parte de IA del plan de Notion.** La configuración del LLM local es gratuita en software; el único coste continuo es la electricidad.',
+          '**Reemplazar ambas herramientas elimina la suscripción de Grammarly y la parte de IA del plan de Notion.** La configuración del LLM local es gratuita en software; el único coste continuo es la electricidad. La vista en euros de las páginas de precios muestra 12 € para Grammarly Pro y 19,50 € por puesto y mes para Notion Business.',
         columns: ['Herramienta', 'Coste mensual', 'Coste anual', 'Notas'],
         rows: [
           { 'Herramienta': '[Grammarly Free](https://www.grammarly.com/plans)', 'Coste mensual': '$0', 'Coste anual': '$0', 'Notas': '100 prompts de IA/mes; revisiones básicas' },
           { 'Herramienta': '[Grammarly Pro](https://www.grammarly.com/plans)', 'Coste mensual': '$12/mes (anual)', 'Coste anual': '$144/año', 'Notas': '2.000 prompts de IA/mes; $30/mes si se paga mensual' },
-          { 'Herramienta': '[Notion AI](https://www.notion.com/pricing)', 'Coste mensual': 'en Business (~$20/usuario)', 'Coste anual': '~$240/usuario/año', 'Notas': 'Free y Plus: solo prueba; sin complemento aparte' },
+          { 'Herramienta': '[Notion AI](https://www.notion.com/pricing)', 'Coste mensual': 'en Business (~$20/usuario)', 'Coste anual': '~$240/usuario/año', 'Notas': 'Free y Plus: solo prueba; $24/usuario con pago mensual' },
           { 'Herramienta': '[Ollama (LLM local)](https://ollama.com)', 'Coste mensual': '$0', 'Coste anual': '$0', 'Notas': 'Gratuito y de código abierto; solo electricidad' },
           { 'Herramienta': '[Obsidian (reemplazo de Notion)](https://obsidian.md)', 'Coste mensual': '$0', 'Coste anual': '$0', 'Notas': 'Gratuito para uso personal y laboral' },
         ],
@@ -895,6 +914,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Enviar documentos completos a un modelo pequeño.** Los modelos pequeños se desvían con entradas largas. Para documentos largos, divídelos en secciones y corrige cada sección de forma independiente.',
           '**Esperar subrayados en línea de un LLM.** Un LLM responde cuando se le pide; no vigila lo que escribes. Para subrayados mientras escribes, añade un corrector local basado en reglas como Harper.',
           '**Suponer que Notion AI puede usar un modelo local.** Notion no documenta compatibilidad con ello; usa la API de Notion con Ollama, o mueve las notas con más IA a una app local-first.',
+          '**Una extensión del navegador recibe el error 403 de Ollama.** Por defecto Ollama solo acepta peticiones de origen cruzado desde 127.0.0.1 y 0.0.0.0. Añade el origen de la extensión a `OLLAMA_ORIGINS`; un comodín como `chrome-extension://*` permite que cualquier extensión instalada acceda a tu modelo.',
         ],
       },
       sources: {
@@ -916,6 +936,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Biblioteca de modelos de Ollama — [ollama.com/library/gemma4](https://ollama.com/library/gemma4), [ollama.com/library/qwen3.5](https://ollama.com/library/qwen3.5), [ollama.com/library/qwen3.8](https://ollama.com/library/qwen3.8)',
           'Documentación del plugin Copilot de Obsidian — [GitHub: logancyang/obsidian-copilot](https://github.com/logancyang/obsidian-copilot)',
           'Plugin Smart Connections de Obsidian — [GitHub: brianpetro/obsidian-smart-connections](https://github.com/brianpetro/obsidian-smart-connections)',
+          'Harper Desktop (beta) — [writewithharper.com/desktop](https://writewithharper.com/desktop)',
+          'Harper en Chrome Web Store — [chromewebstore.google.com](https://chromewebstore.google.com/detail/lodbfhdipoipcjmlebjbgmmgekckhpfb)',
+          'Copilot para Obsidian: búsqueda en el vault y Miyo — [GitHub: obsidian-copilot/docs](https://github.com/logancyang/obsidian-copilot/blob/master/docs/vault-search-and-indexing.md)',
+          'Preguntas frecuentes de Ollama (orígenes permitidos) — [docs.ollama.com/faq](https://docs.ollama.com/faq)',
+          'Extensión de navegador inline-scribe — [GitHub: mk668a/inline-scribe](https://github.com/mk668a/inline-scribe)',
+          'Notion Custom Agents y créditos — [notion.com/blog/introducing-custom-agents](https://www.notion.com/blog/introducing-custom-agents)',
         ],
       },
       faq: {
@@ -964,11 +990,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '¿El plugin Copilot de Obsidian envía mis notas a la nube?',
-            a: 'No cuando está configurado para usar una instancia local de Ollama. El plugin admite tanto LLM en la nube (OpenAI, Anthropic) como Ollama local. Cuando seleccionas Ollama como proveedor de LLM e introduces la URL de localhost, todo el procesamiento de IA se realiza en local. No se transmite ningún contenido de notas al exterior. Confírmalo monitorizando el tráfico de red con una herramienta como Little Snitch (macOS) o Wireshark si necesitas verificación de nivel de auditoría.',
+            a: 'No cuando está configurado para usar una instancia local de Ollama. El plugin admite tanto LLM en la nube (OpenAI, Anthropic) como Ollama local. Cuando seleccionas Ollama como proveedor de LLM e introduces la URL de localhost, todo el procesamiento de IA se realiza en local. No se transmite ningún contenido de notas al exterior. Confírmalo monitorizando el tráfico de red con una herramienta como Little Snitch (macOS) o Wireshark si necesitas verificación de nivel de auditoría. Los modelos alojados por Copilot y las funciones de pago en la nube son distintos: envían sus datos a Brevilabs. Revisa también el selector de modelos: Copilot Chat puede mostrar modelos gratuitos alojados, y su documentación advierte que el proveedor puede registrar los prompts.',
           },
           {
             q: '¿Puedo usar un LLM local en Google Docs o Gmail?',
-            a: 'No directamente — no encontramos una extensión de navegador con LLM local que iguale la integración de Grammarly en los campos de texto del navegador. Las soluciones alternativas son: (1) seleccionar texto en Google Docs, copiar, pegar en tu app de IA local, copiar la versión corregida y pegarla de vuelta; (2) una herramienta de atajo de teclado que procese el texto seleccionado y lo reemplace (Raycast con modelos locales requiere Pro; un script de AutoHotkey que llame a la API de Ollama es gratuito); (3) una extensión de Chrome personalizada que lea el texto seleccionado y llame a la API local de Ollama (existen plantillas de código abierto en GitHub). Ninguna de estas iguala la experiencia en línea fluida de Grammarly.',
+            a: 'No directamente — no encontramos una extensión de navegador con LLM local que iguale la integración de Grammarly en los campos de texto del navegador. Las soluciones alternativas son: (1) seleccionar texto en Google Docs, copiar, pegar en tu app de IA local, copiar la versión corregida y pegarla de vuelta; (2) una herramienta de atajo de teclado que procese el texto seleccionado y lo reemplace (Raycast con modelos locales requiere Pro; un script de AutoHotkey que llame a la API de Ollama es gratuito); (3) una extensión de Chrome personalizada que lea el texto seleccionado y llame a la API local de Ollama (existen plantillas de código abierto en GitHub). Ninguna de estas iguala la experiencia en línea fluida de Grammarly. Una opción de código abierto para probar es inline-scribe (MIT), una extensión de Chrome que revisa un campo de texto con Alt+G y permite aceptar o rechazar cada corrección; por defecto usa el modelo integrado de Chrome y se puede apuntar a Ollama. PromptQuorum no la ha probado, tampoco en Google Docs.',
           },
           {
             q: '¿Esta configuración cumple con HIPAA o RGPD para uso profesional?',
@@ -985,6 +1011,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             q: '¿Qué LLM usa Grammarly? ¿Es Grammarly un LLM?',
             a: 'Grammarly es un producto de escritura, no un único modelo. Grammarly no nombra sus modelos subyacentes en las páginas que revisamos (planes, términos y su página de IA responsable). Su página de IA responsable indica que la información usada para impulsar sus funciones de IA generativa se comparte con socios de LLM y que a esos socios no se les permite usar datos de clientes para entrenar sus modelos. Notion AI es similar: usa una combinación de proveedores listados en su página de subencargados. Los investigadores también han publicado modelos abiertos de edición de texto bajo la organización grammarly en Hugging Face (CoEdIT, de 770M a 11B de parámetros), que son modelos de investigación y no el producto en sí. Lo que importa para la privacidad es el tratamiento de los datos: el texto enviado a cualquiera de los dos productos se procesa en los servidores del proveedor. Un LLM local evita eso — el texto nunca sale de tu equipo.',
+          },
+          {
+            q: '¿Cómo corrijo la gramática de mi diario sin subirlo a ningún servidor?',
+            a: 'Ejecuta un modelo pequeño en Ollama o LM Studio en tu propio equipo, por ejemplo Qwen3.5 4B en una máquina de 8 GB, con la instrucción "Corrige solo gramática y ortografía. Conserva mis palabras y mi voz. Devuelve solo el texto corregido." Mantén desactivadas las funciones en la nube de la app, pega una entrada cada vez y compárala con el original antes de sustituirlo. Si te basta con subrayar erratas, Harper revisa en el dispositivo sin modelo. Los servicios de sincronización o copia de seguridad pueden seguir sacando el diario de tu equipo.',
+          },
+          {
+            q: '¿Qué cambió en Grammarly y Notion AI en 2026?',
+            a: 'Grammarly forma ahora parte de Superhuman, un cambio anunciado a finales de 2025; sus Términos nombran a Superhuman Platform Inc. (antes Grammarly, Inc.) como proveedor. Grammarly Pro figura a $12 al mes con facturación anual o $30 mes a mes. En Notion, los Custom Agents consumen créditos de Notion de pago desde el 4 de mayo de 2026, y los puestos Business y Enterprise incluyen créditos mensuales. No encontramos ninguna opción documentada para conectar ninguno de los dos productos a tu propio modelo local.',
           },
         ],
       },
@@ -1013,7 +1047,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       url: 'https://www.promptquorum.com/es/power-local-llm/replace-grammarly-notion-ai-with-local',
       inLanguage: 'es',
       datePublished: '2026-05-24',
-      dateModified: '2026-10-19',
+      dateModified: '2026-12-13',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       'proficiencyLevel': 'Beginner',
@@ -1023,7 +1057,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-08',
-    dateModified: '2026-10-19',
+    dateModified: '2026-12-13',
     next_refresh_due: '2027-04-19',
     theme: 'Productivity & Knowledge Tools',
     heroImage: '/images/replace-grammarly-notion-ai-with-local-overview-hero-pt.webp',
@@ -1065,7 +1099,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'ollama correção de escrita',
     ],
     leadAnswerBlock:
-      '**Um LLM local executado via Ollama substitui o núcleo do Grammarly e do Notion AI sem enviar seu texto a um serviço na nuvem. Para o Grammarly: correção gramatical e de estilo por meio de um template de prompt ("Corrija a gramática e melhore o estilo deste parágrafo. Retorne apenas o texto corrigido.") em qualquer modelo a partir do Qwen3.5 4B. Para o Notion AI: redação de documentos e perguntas e respostas sobre suas anotações via Obsidian com o plugin Copilot ou Smart Connections apontando para o Ollama. O argumento de privacidade é concreto: os Termos de Serviço do Grammarly (Seção 7.2) concedem a ele uma licença sobre o seu conteúdo para operar e melhorar seus serviços, e o Notion AI encaminha as requisições a provedores de modelos de terceiros, enquanto um modelo local processa o mesmo texto no seu próprio hardware. A lacuna é pequena na escrita do dia a dia e maior em dois pontos: a verificação enquanto você digita no Google Docs, no Gmail e em outros editores de navegador, e as sugestões de estilo específicas de cada área.**',
+      '**Um LLM local executado via Ollama substitui o núcleo do Grammarly e do Notion AI sem enviar seu texto a um serviço na nuvem. Para o Grammarly: correção gramatical e de estilo por meio de um template de prompt ("Corrija a gramática e melhore o estilo deste parágrafo. Retorne apenas o texto corrigido.") em qualquer modelo a partir do Qwen3.5 4B. Para o Notion AI: redação de documentos e perguntas e respostas sobre suas anotações via Obsidian com o plugin Copilot apontando para o Ollama. O argumento de privacidade é concreto: os Termos de Serviço do Grammarly (Seção 7.2) concedem a ele uma licença sobre o seu conteúdo para operar e melhorar seus serviços, e o Notion AI encaminha as requisições a provedores de modelos de terceiros, enquanto um modelo local processa o mesmo texto no seu próprio hardware. A lacuna é pequena na escrita do dia a dia e maior em dois pontos: a verificação enquanto você digita no Google Docs, no Gmail e em outros editores de navegador, e as sugestões de estilo específicas de cada área.**',
     quickAnswerTop: {
       pt: {
         question: 'Um LLM local pode substituir o Grammarly e o Notion AI?',
@@ -1074,12 +1108,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         bullets: [
           'Correção gramatical: qualquer modelo local que siga instruções, com um prompt de sistema "corrija apenas a gramática, retorne o texto corrigido", cobre o caso de uso principal de correção do Grammarly.',
           'Modelos pequenos: Qwen3.5 4B e Phi-4 Mini cabem em máquinas de 8 GB; Gemma 4 12B é o passo seguinte para reescritas de estilo em 16 GB.',
-          'Substituição do Notion AI: Obsidian + plugin Copilot (ou plugin Smart Connections) apontando para o Ollama — perguntas e respostas sobre anotações, redação de documentos, expansão de conteúdo.',
+          'Substituição do Notion AI: Obsidian + plugin Copilot apontando para o Ollama — perguntas e respostas sobre anotações, redação de documentos, expansão de conteúdo.',
           'Correção em tempo real: LLMs locais não sublinham erros enquanto você digita no Google Docs ou no Gmail. Use um fluxo com atalho de teclado/barra lateral, ou um verificador local baseado em regras, como o Harper, para sublinhados inline nos editores compatíveis.',
           'Privacidade: o Grammarly licencia seu conteúdo conforme a Seção 7.2 dos Termos; o Notion AI envia requisições a provedores de modelos de terceiros. Um LLM local processa tudo localmente, sem transmissão externa.',
           'Custo: o Grammarly Pro custa $12/mês com cobrança anual ($30 no plano mensal); o Notion AI está incluído no plano Business (cerca de $20/usuário/mês). Um LLM local é gratuito após o custo do hardware.',
         ],
-        updatedDate: '2026-10-19',
+        updatedDate: '2026-12-13',
       },
     },
     toc: [
@@ -1106,12 +1140,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         isTldr: true,
         items: [
           '**Os LLMs locais substituem a função principal do Grammarly — gramática, clareza e correção básica de estilo — mas não sua integração inline em tempo real.** O fluxo muda de "as correções aparecem enquanto você digita" para "selecionar o texto → obter a versão corrigida → colar de volta". Para muitos usuários, essa é uma troca aceitável por privacidade total.',
-          '**A substituição do Notion AI é mais completa, mas exige abandonar a IA do Notion.** O Notion não documenta uma forma de apontar o Notion AI para um modelo local. Obsidian com o plugin Copilot (ou Smart Connections) apontando para uma instância local do Ollama iguala a redação de documentos, a expansão de conteúdo e as perguntas e respostas sobre anotações — com todo o processamento local. Permanecer no Notion só é possível executando você mesmo a etapa de IA pela API do Notion.',
+          '**A substituição do Notion AI é mais completa, mas exige abandonar a IA do Notion.** O Notion não documenta uma forma de apontar o Notion AI para um modelo local. Obsidian com o plugin Copilot apontando para uma instância local do Ollama iguala a redação de documentos, a expansão de conteúdo e as perguntas e respostas sobre anotações — com todo o processamento local. Permanecer no Notion só é possível executando você mesmo a etapa de IA pela API do Notion.',
           '**O argumento de privacidade não é teórico.** Os Termos de Serviço do Grammarly (Seção 7.2) concedem a ele uma licença sobre o seu conteúdo para operar, melhorar e desenvolver seus serviços. O Notion AI envia requisições a provedores de modelos de terceiros; o Notion afirma que, por padrão, nem ele nem seus provedores treinam modelos com dados de clientes. Um LLM local processa o mesmo texto no seu hardware, sem transmissão externa.',
           '**Modelos pequenos bastam para gramática.** Qwen3.5 4B e Phi-4 Mini cabem em máquinas de 8 GB; Gemma 4 12B atende sistemas de 16 GB e reescritas de estilo. Nenhum benchmark publicado classifica esses modelos para correção gramatical, então teste dois nos seus próprios parágrafos antes de decidir.',
-          '**Para sublinhados inline, adicione um verificador baseado em regras.** O Harper (local, apenas inglês) e um servidor LanguageTool auto-hospedado sublinham erros enquanto você digita nos editores compatíveis. A documentação para colaboradores do Harper descreve suporte ao Google Docs na extensão para Chrome, que o projeto ainda considera em fase inicial (não a testamos); no Docs, as reescritas com LLM continuam sendo selecionar → reescrever → colar.',
+          '**Para sublinhados inline, adicione um verificador baseado em regras.** O Harper (local, apenas inglês) e um servidor LanguageTool auto-hospedado sublinham erros enquanto você digita nos editores compatíveis. A documentação para colaboradores do Harper descreve suporte ao Google Docs na extensão para Chrome, que o projeto ainda considera em fase inicial (não a testamos); no Docs, as reescritas com LLM continuam sendo selecionar → reescrever → colar. No Mac, o beta do Harper Desktop leva os sublinhados a campos de texto de outros apps.',
           '**O custo é um argumento secundário.** O Grammarly Pro custa $12/mês com cobrança anual ($30 no plano mensal); o Notion AI agora faz parte do plano Business (cerca de $20/usuário/mês), e não mais um complemento separado. O equivalente com LLM local é gratuito após o custo único de hardware.',
-          '**A configuração leva cerca de 20 minutos.** Instalação do Ollama + download do modelo + configuração do plugin do Obsidian é um processo único.',
+          '**A configuração é feita uma única vez.** Instalação do Ollama + download do modelo + configuração do plugin do Obsidian é um processo único.',
         ],
       },
       quickFacts: {
@@ -1119,7 +1153,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Fatos rápidos',
         items: [
           '**Custo do Grammarly:** Free (100 prompts de IA/mês), Pro $12/mês com cobrança anual, $30 no plano mensal (2.000 prompts de IA/mês), Enterprise sob consulta.',
-          '**Custo do Notion AI:** incluído no plano Business (cerca de $20/usuário/mês com cobrança anual); os planos Free e Plus têm apenas um período de teste.',
+          '**Custo do Notion AI:** incluído no plano Business (cerca de $20/usuário/mês com cobrança anual); os planos Free e Plus têm apenas um período de teste. Na cobrança mensal, o Business custa $24 por usuário.',
           '**Custo do LLM local:** gratuito (modelos de código aberto + Ollama) — apenas a eletricidade do hardware.',
           '**Pontos de partida com modelos pequenos:** Qwen3.5 4B (`qwen3.5:4b`) ou Phi-4 Mini (`phi4-mini`) em 8 GB; Gemma 4 12B (`gemma4:12b`) em 16 GB; Qwen3.8 27B (`qwen3.8:27b`) em 24 GB ou mais.',
           '**Privacidade do Grammarly:** a Seção 7.2 dos Termos de Serviço licencia seu conteúdo para operar, melhorar e desenvolver os serviços do Grammarly.',
@@ -1149,7 +1183,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Função': 'Detecção de tom', 'Grammarly': 'Automática, tons nomeados', 'Equivalente com LLM local': 'Tom alvo especificado no prompt', 'Lacuna': 'Requer instrução de tom explícita' },
           { 'Função': 'Extensão de navegador', 'Grammarly': 'Funciona no Gmail, Google Docs, campos do navegador', 'Equivalente com LLM local': 'Copiar-colar, atalho ou app de barra lateral', 'Lacuna': 'Sem integração nativa no navegador' },
           { 'Função': 'Notion AI: redação de documentos', 'Grammarly': 'N/A', 'Equivalente com LLM local': 'Obsidian + plugin Copilot → Ollama', 'Lacuna': 'Não integrado na UI do Notion; app separado' },
-          { 'Função': 'Notion AI: perguntas e respostas sobre anotações', 'Grammarly': 'N/A', 'Equivalente com LLM local': 'Obsidian Smart Connections → Ollama', 'Lacuna': 'Requer vault do Obsidian; sem busca no BD do Notion' },
+          { 'Função': 'Notion AI: perguntas e respostas sobre anotações', 'Grammarly': 'N/A', 'Equivalente com LLM local': 'Obsidian Copilot + Miyo → Ollama', 'Lacuna': 'Requer vault do Obsidian; sem busca no BD do Notion' },
         ],
         callouts: [
           {
@@ -1215,7 +1249,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { 'Modelo': 'Phi-4 Mini', 'Tag do Ollama': 'phi4-mini', 'Download': '~2,5 GB', 'Roda em': '8 GB de RAM', 'Ideal para': 'Correções rápidas e simples; sobretudo inglês' },
           { 'Modelo': 'Qwen3.5 4B', 'Tag do Ollama': 'qwen3.5:4b', 'Download': '~3,3–4 GB', 'Roda em': '8 GB de RAM', 'Ideal para': 'Só gramática, e-mails curtos, vários idiomas' },
-          { 'Modelo': 'Gemma 4 E4B', 'Tag do Ollama': 'gemma4:e4b', 'Download': '~6,6–9,5 GB', 'Roda em': '16 GB de RAM', 'Ideal para': 'Texto multilíngue, ajustes leves de estilo' },
+          { 'Modelo': 'Gemma 4 E4B', 'Tag do Ollama': 'gemma4:e4b', 'Download': '~6,6 GB', 'Roda em': '16 GB de RAM', 'Ideal para': 'Texto multilíngue, ajustes leves de estilo' },
           { 'Modelo': 'Gemma 4 12B', 'Tag do Ollama': 'gemma4:12b', 'Download': '~7,7–8 GB', 'Roda em': '16 GB de RAM', 'Ideal para': 'Reescritas de estilo e ajuste de tom' },
           { 'Modelo': 'Qwen3.8 27B', 'Tag do Ollama': 'qwen3.8:27b', 'Download': '~18 GB', 'Roda em': '24 GB+ de RAM/VRAM', 'Ideal para': 'Reescritas longas e com nuances' },
         ],
@@ -1247,13 +1281,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Ferramenta': '[LanguageTool](https://dev.languagetool.org/http-server) (auto-hospedado)', 'Tipo': 'Servidor baseado em regras no localhost', 'Onde funciona': 'Add-on de navegador, opção "Local server"', 'Limites': 'Opção experimental; exige servidor Java' },
           { 'Ferramenta': '[Page Assist](/pt/local-llms/page-assist-review)', 'Tipo': 'Barra lateral de chat com Ollama', 'Onde funciona': 'Barra lateral do Chrome e Firefox', 'Limites': 'Baseado em chat; você cola o resultado' },
           { 'Ferramenta': 'Atalho + Ollama', 'Tipo': 'Reescrita do texto selecionado por LLM', 'Onde funciona': 'Qualquer app, inclusive o Google Docs', 'Limites': 'Raycast (Pro) ou script AutoHotkey' },
+          { 'Ferramenta': '[Harper Desktop](https://writewithharper.com/desktop) (beta)', 'Tipo': 'Baseado em regras, no dispositivo, sem LLM', 'Onde funciona': 'Campos de texto da maioria dos apps do macOS', 'Limites': 'Só macOS 14+; só inglês; beta' },
         ],
         items: [
           '**Fluxo no Google Docs:** ative o modo Sugestões no Docs, selecione um parágrafo, envie-o pelo seu atalho ou barra lateral e cole o texto corrigido. O modo Sugestões mantém cada alteração revisável.',
-          '**Harper no Google Docs:** a documentação para colaboradores do Harper diz que o suporte ao Docs foi construído por meio de uma solução alternativa, porque o Docs desenha o texto em um canvas em vez de um elemento de página editável, e descreve a extensão como ainda em fase inicial. Não a testamos no Docs — experimente primeiro em uma cópia de um documento.',
-          '**Gmail:** o site do Harper observa que o Gmail não é compatível, a menos que o corretor gramatical nativo do Gmail esteja desativado. Use o fluxo de selecionar e reescrever para rascunhos de e-mail.',
+          '**Harper no Google Docs:** a página do Harper na Chrome Web Store cita o Google Docs entre os sites compatíveis. A documentação para colaboradores explica que isso depende de um contorno técnico, porque o Docs desenha o texto em um canvas, e descreve a extensão como em estágio inicial. A PromptQuorum não a testou no Docs; experimente antes em uma cópia do documento.',
+          '**Gmail:** a PromptQuorum não testou o Harper no Gmail. Se não aparecerem sublinhados, tente desativar o corretor embutido do Gmail ou use o fluxo de selecionar e reescrever.',
           '**Melhor combinação:** um verificador baseado em regras para sublinhados inline nos editores compatíveis, mais um LLM local para reescritas, tom e resumos. É a combinação local mais próxima da mistura de sublinhados e reescrita com IA do Grammarly.',
           '**Auto-hospedar o LanguageTool:** baixe o servidor do LanguageTool, inicie-o no localhost e escolha "Local server" em Configurações experimentais no add-on do navegador. O servidor só é acessível a partir da sua própria máquina, a menos que você o inicie com a opção pública.',
+          '**Sublinhados nos apps do Mac:** o Harper Desktop é um beta gratuito para macOS 14 ou superior que sublinha erros em campos de texto; entre os apps citados estão Gmail, Notion, Slack e Obsidian. Roda no Mac sem LLM e revisa apenas inglês. A PromptQuorum não o testou.',
         ],
         callouts: [
           {
@@ -1268,19 +1304,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**Obsidian com um backend local do Ollama é o equivalente funcional mais próximo do Notion AI para quem toma anotações e trabalha com conhecimento.** Ele não replica a estrutura de banco de dados do Notion, mas, para redação de documentos e perguntas e respostas sobre suas anotações, a capacidade é equivalente — com todo o processamento local.',
         image: '/images/replace-grammarly-notion-ai-with-local-notion-ai-setup-flow-en.svg',
-        imageCaption: 'Configuração da substituição do Notion AI no Obsidian: instale o Ollama e baixe um modelo, instale o Obsidian, adicione o plugin Copilot apontando para localhost:11434, adicione o Smart Connections para perguntas e respostas sobre todo o vault, e depois redija documentos e consulte suas anotações totalmente em local.',
+        imageCaption: 'Como substituir o Notion AI no Obsidian: instale o Ollama e baixe um modelo, instale o Obsidian, adicione o plugin Copilot com o Ollama como provedor, adicione o Miyo se quiser busca por significado em todo o vault e redija e consulte suas notas no seu próprio computador.',
         items: [
           '**Instale o Obsidian** em [obsidian.md](https://obsidian.md). Gratuito para uso pessoal e profissional. Crie um vault para suas anotações — este é o diretório que os plugins de IA vão indexar.',
-          '**Instale o plugin Copilot** (Plugins da comunidade → busque "Copilot"; veja a [análise do Copilot for Obsidian](/pt/power-local-llm/copilot-for-obsidian-review)). Nas configurações do plugin, selecione "Ollama" como provedor de LLM, insira `http://localhost:11434` como URL base e selecione seu modelo. O Copilot adiciona ao Obsidian uma barra lateral de chat onde você faz perguntas e gera conteúdo no contexto da anotação atual.',
-          '**Instale o plugin Smart Connections** para perguntas e respostas sobre todo o vault. O Smart Connections indexa suas anotações como embeddings usando um modelo de embedding local e permite fazer perguntas que recuperam as anotações relevantes antes de enviar ao LLM. Essa é a substituição direta do "pergunte sobre minhas anotações" do Notion AI.',
-          '**Redação de documentos:** no chat do Copilot, escreva "Redija um [tipo de documento] sobre [tema] com base nessas anotações: [cole pontos-chave]". O plugin inclui automaticamente o contexto da anotação atual. A saída aparece no chat; copie e cole na anotação.',
-          '**Expansão de conteúdo:** selecione um esboço com marcadores na anotação, abra a paleta de comandos do Copilot e use "Expand selection" — o modelo converte o esboço em prosa no registro de escrita da anotação.',
-          '**Geração de revisão semanal:** "Resuma minhas anotações desta semana no formato de revisão semanal: conquistas, bloqueios e próximas ações." O Smart Connections recupera as anotações dos últimos 7 dias e as repassa ao LLM automaticamente.',
+          '**Instale o plugin Copilot** (Plugins da comunidade → busque "Copilot"; veja a [análise do Copilot para Obsidian](/pt/power-local-llm/copilot-for-obsidian-review)). Em Settings → Copilot → BYOK, escolha Add a provider → Ollama; o endereço local é `http://localhost:11434/v1`. Depois selecione seu modelo na barra lateral de chat. Um modelo local não exige licença do Copilot; os modelos hospedados pelo Copilot e as ferramentas pagas enviam os dados ao fornecedor, a Brevilabs.',
+          '**Adicione busca no vault para perguntar sobre suas notas.** O Copilot 4 transferiu a busca por significado para o [Miyo](https://miyo.md), um app de busca local separado: conecte-o em Settings → Copilot → Miyo e pergunte o que você escreveu sobre um tema; os trechos correspondentes vão para o seu modelo. O plugin Smart Connections continua encontrando notas relacionadas com um modelo de embeddings local embutido, mas seu núcleo gratuito não inclui mais chat.',
+          '**Redação de documentos:** no chat do Copilot, digite "Redija um [tipo de documento] sobre [tema] com base nestas notas: [cole os pontos principais]". Anexe ou cite a nota atual para que entre como contexto e copie o resultado para a nota.',
+          '**Expansão de conteúdo:** selecione um esboço em tópicos e peça ao chat que o transforme em texto corrido no mesmo registro, ou salve essa instrução como comando personalizado do Copilot para reutilizar.',
+          '**Revisão semanal:** "Resuma estas notas da semana em conquistas, bloqueios e próximas ações." Indique as notas ou a pasta e confira quais notas a resposta usou antes de confiar nela.',
         ],
         snippetBlocks: [
           {
             type: 'one-sentence',
-            text: 'Obsidian com o plugin Copilot ou Smart Connections apontando para uma instância local do Ollama substitui o Notion AI para redação de documentos, expansão de conteúdo e perguntas e respostas sobre anotações com IA — com todo o processamento local e sem conteúdo transmitido a nenhum servidor externo.',
+            text: 'Obsidian com o plugin Copilot apontando para uma instância local do Ollama substitui o Notion AI para redação de documentos, expansão de conteúdo e perguntas e respostas sobre anotações com IA — com todo o processamento local e sem conteúdo transmitido a nenhum servidor externo.',
           },
           {
             type: 'plain-terms',
@@ -1366,7 +1402,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Licença de dados do Grammarly:** pela Seção 7.2 dos [Termos de Serviço do Grammarly](https://www.grammarly.com/terms), você mantém a propriedade do seu conteúdo, mas concede ao Grammarly uma licença mundial, não exclusiva e isenta de royalties para usá-lo para as finalidades declaradas, incluindo operar, fornecer e melhorar seus serviços e desenvolver novos produtos ou recursos. Os Termos também dizem que aceitar ou rejeitar sugestões pode ajudar a treinar seu mecanismo de sugestões. O Grammarly afirma que seus parceiros de LLM não podem usar dados de clientes para treinar seus modelos.',
           '**Fluxo de dados do Notion AI:** o Notion encaminha as requisições de IA a uma mistura de provedores de modelos (a lista atual está na página de subprocessadores). O Notion afirma que, por padrão, nem ele nem seus provedores de IA usam dados de clientes para treinar modelos. O Enterprise oferece retenção zero de dados com os provedores de LLM; nos demais planos, os provedores retêm dados por até 30 dias.',
-          '**Fluxo de dados do LLM local:** nenhuma transmissão externa. O Ollama escuta no localhost por padrão e a inferência não faz conexão de saída. Os pesos do modelo são arquivos estáticos no disco; seu texto é processado em memória.',
+          '**Fluxo de dados do LLM local:** nenhuma transmissão externa. O Ollama escuta no localhost por padrão e a inferência não faz conexão de saída. Os pesos do modelo são arquivos estáticos no disco; seu texto é processado em memória. O Ollama também oferece modelos hospedados na nuvem (tags marcadas como cloud), que enviam os prompts ao serviço dele; não os use se o texto precisar ficar no seu computador.',
           '**Implicações de LGPD/GDPR e sigilo profissional:** profissionais jurídicos, médicos e qualquer pessoa sujeita a obrigações de confidencialidade devem verificar as proteções contratuais antes de usar Grammarly ou Notion AI com conteúdo de clientes. Um LLM local evita a questão do operador terceirizado, porque nenhum dado sai da máquina.',
           '**Telemetria:** as ferramentas na nuvem coletam dados de uso e interação além do próprio texto. Os apps locais variam — verifique as configurações de telemetria de cada app e, se precisar de garantia de nível de auditoria, monitore você mesmo o tráfego de saída.',
         ],
@@ -1386,7 +1422,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { 'Ferramenta': '[Grammarly Free](https://www.grammarly.com/plans)', 'Custo mensal': '$0', 'Custo anual': '$0', 'Notas': '100 prompts de IA/mês; verificações básicas' },
           { 'Ferramenta': '[Grammarly Pro](https://www.grammarly.com/plans)', 'Custo mensal': '$12/mês (anual)', 'Custo anual': '$144/ano', 'Notas': '2.000 prompts de IA/mês; $30/mês se mensal' },
-          { 'Ferramenta': '[Notion AI](https://www.notion.com/pricing)', 'Custo mensal': 'no Business (~$20/usuário)', 'Custo anual': '~$240/usuário/ano', 'Notas': 'Free e Plus: só teste; sem complemento separado' },
+          { 'Ferramenta': '[Notion AI](https://www.notion.com/pricing)', 'Custo mensal': 'no Business (~$20/usuário)', 'Custo anual': '~$240/usuário/ano', 'Notas': 'Free e Plus: só teste; $24/usuário na cobrança mensal' },
           { 'Ferramenta': '[Ollama (LLM local)](https://ollama.com)', 'Custo mensal': '$0', 'Custo anual': '$0', 'Notas': 'Gratuito e de código aberto; só eletricidade' },
           { 'Ferramenta': '[Obsidian (substituição do Notion)](https://obsidian.md)', 'Custo mensal': '$0', 'Custo anual': '$0', 'Notas': 'Gratuito para uso pessoal e profissional' },
         ],
@@ -1408,6 +1444,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Enviar documentos completos a um modelo pequeno.** Modelos pequenos perdem o fio em entradas longas. Para documentos longos, divida-os em seções e corrija cada seção de forma independente.',
           '**Esperar sublinhados inline de um LLM.** Um LLM responde quando solicitado; ele não acompanha o que você digita. Para sublinhados enquanto digita, adicione um verificador local baseado em regras, como o Harper.',
           '**Presumir que o Notion AI pode usar um modelo local.** O Notion não documenta suporte a isso; use a API do Notion com o Ollama ou mova as anotações que mais usam IA para um app local-first.',
+          '**Uma extensão do navegador recebe o erro 403 do Ollama.** Por padrão, o Ollama só aceita requisições de origem cruzada de 127.0.0.1 e 0.0.0.0. Adicione a origem da extensão em `OLLAMA_ORIGINS`; um curinga como `chrome-extension://*` permite que qualquer extensão instalada acesse seu modelo.',
         ],
       },
       sources: {
@@ -1429,6 +1466,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Biblioteca de modelos do Ollama — [ollama.com/library/gemma4](https://ollama.com/library/gemma4), [ollama.com/library/qwen3.5](https://ollama.com/library/qwen3.5), [ollama.com/library/qwen3.8](https://ollama.com/library/qwen3.8)',
           'Documentação do plugin Copilot do Obsidian — [GitHub: logancyang/obsidian-copilot](https://github.com/logancyang/obsidian-copilot)',
           'Plugin Smart Connections do Obsidian — [GitHub: brianpetro/obsidian-smart-connections](https://github.com/brianpetro/obsidian-smart-connections)',
+          'Harper Desktop (beta) — [writewithharper.com/desktop](https://writewithharper.com/desktop)',
+          'Harper na Chrome Web Store — [chromewebstore.google.com](https://chromewebstore.google.com/detail/lodbfhdipoipcjmlebjbgmmgekckhpfb)',
+          'Copilot para Obsidian: busca no vault e Miyo — [GitHub: obsidian-copilot/docs](https://github.com/logancyang/obsidian-copilot/blob/master/docs/vault-search-and-indexing.md)',
+          'FAQ do Ollama (origens permitidas) — [docs.ollama.com/faq](https://docs.ollama.com/faq)',
+          'Extensão de navegador inline-scribe — [GitHub: mk668a/inline-scribe](https://github.com/mk668a/inline-scribe)',
+          'Notion Custom Agents e créditos — [notion.com/blog/introducing-custom-agents](https://www.notion.com/blog/introducing-custom-agents)',
         ],
       },
       faq: {
@@ -1477,11 +1520,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'O plugin Copilot do Obsidian envia minhas anotações para a nuvem?',
-            a: 'Não quando configurado para usar uma instância local do Ollama. O plugin suporta tanto LLMs na nuvem (OpenAI, Anthropic) quanto o Ollama local. Quando você seleciona o Ollama como provedor de LLM e insere a URL do localhost, todo o processamento de IA é feito localmente. Nenhum conteúdo das anotações é transmitido externamente. Confirme isso monitorando o tráfego de rede com uma ferramenta como o Little Snitch (macOS) ou o Wireshark se precisar de verificação de nível de auditoria.',
+            a: 'Não quando configurado para usar uma instância local do Ollama. O plugin suporta tanto LLMs na nuvem (OpenAI, Anthropic) quanto o Ollama local. Quando você seleciona o Ollama como provedor de LLM e insere a URL do localhost, todo o processamento de IA é feito localmente. Nenhum conteúdo das anotações é transmitido externamente. Confirme isso monitorando o tráfego de rede com uma ferramenta como o Little Snitch (macOS) ou o Wireshark se precisar de verificação de nível de auditoria. Os modelos hospedados pelo Copilot e os recursos pagos na nuvem são diferentes: eles enviam os dados à Brevilabs. Confira também o seletor de modelos: o Copilot Chat pode listar modelos gratuitos hospedados, e a documentação avisa que o provedor pode registrar os prompts.',
           },
           {
             q: 'Posso usar um LLM local no Google Docs ou no Gmail?',
-            a: 'Não diretamente — não encontramos uma extensão de navegador de LLM local que iguale a integração do Grammarly nos campos de texto do navegador. As soluções alternativas são: (1) selecionar o texto no Google Docs, copiar, colar no seu app de IA local, copiar a versão corrigida e colar de volta; (2) uma ferramenta de atalho que processa o texto selecionado e o substitui (o Raycast com modelos locais exige o Pro; um script AutoHotkey que chama a API do Ollama é gratuito); (3) uma extensão personalizada do Chrome que lê o texto selecionado e chama a API local do Ollama (há templates open source no GitHub). Nenhuma delas iguala a experiência inline fluida do Grammarly.',
+            a: 'Não diretamente — não encontramos uma extensão de navegador de LLM local que iguale a integração do Grammarly nos campos de texto do navegador. As soluções alternativas são: (1) selecionar o texto no Google Docs, copiar, colar no seu app de IA local, copiar a versão corrigida e colar de volta; (2) uma ferramenta de atalho que processa o texto selecionado e o substitui (o Raycast com modelos locais exige o Pro; um script AutoHotkey que chama a API do Ollama é gratuito); (3) uma extensão personalizada do Chrome que lê o texto selecionado e chama a API local do Ollama (há templates open source no GitHub). Nenhuma delas iguala a experiência inline fluida do Grammarly. Uma opção de código aberto para testar é o inline-scribe (MIT), uma extensão do Chrome que revisa um campo de texto com Alt+G e permite aceitar ou rejeitar cada correção; por padrão usa o modelo embutido do Chrome e pode ser apontada para o Ollama. A PromptQuorum não a testou, nem no Google Docs.',
           },
           {
             q: 'Esta configuração está em conformidade com LGPD/HIPAA/GDPR para uso profissional?',
@@ -1498,6 +1541,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             q: 'Qual LLM o Grammarly usa? O Grammarly é um LLM?',
             a: 'O Grammarly é um produto de escrita, não um único modelo. O Grammarly não nomeia seus modelos subjacentes nas páginas que consultamos (planos, termos e sua página de IA responsável). Essa página de IA responsável diz que as informações usadas para alimentar seus recursos de IA generativa são compartilhadas com parceiros de LLM e que esses parceiros não podem usar dados de clientes para treinar seus modelos. O Notion AI é parecido: usa uma mistura de provedores listados na página de subprocessadores. Pesquisadores também publicaram modelos abertos de edição de texto sob a organização grammarly no Hugging Face (CoEdIT, de 770M a 11B de parâmetros), que são modelos de pesquisa e não o produto em si. O que importa para a privacidade é o tratamento dos dados: o texto enviado a qualquer um dos produtos é processado nos servidores do fornecedor. Um LLM local evita isso — o texto nunca sai do seu computador.',
+          },
+          {
+            q: 'Como corrigir a gramática do meu diário sem enviá-lo para a nuvem?',
+            a: 'Rode um modelo pequeno no Ollama ou no LM Studio no seu próprio computador, por exemplo o Qwen3.5 4B em uma máquina de 8 GB, com a instrução "Corrija apenas gramática e ortografia. Mantenha minhas palavras e meu tom. Devolva somente o texto corrigido." Deixe desligados os recursos de nuvem do app, cole uma entrada por vez e compare com o original antes de substituir. Se sublinhar erros de digitação basta, o Harper revisa no dispositivo sem modelo. Serviços de sincronização ou backup ainda podem copiar o diário para fora do seu computador.',
+          },
+          {
+            q: 'O que mudou no Grammarly e no Notion AI em 2026?',
+            a: 'O Grammarly agora faz parte da Superhuman, mudança anunciada no fim de 2025; os Termos citam a Superhuman Platform Inc. (antiga Grammarly, Inc.) como fornecedora. O Grammarly Pro é listado a $12 por mês com cobrança anual ou $30 no plano mensal. No Notion, os Custom Agents consomem créditos pagos do Notion desde 4 de maio de 2026, e os assentos Business e Enterprise incluem créditos mensais. Não encontramos opção documentada para conectar nenhum dos dois produtos ao seu próprio modelo local.',
           },
         ],
       },
@@ -1526,7 +1577,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       url: 'https://www.promptquorum.com/pt/power-local-llm/replace-grammarly-notion-ai-with-local',
       inLanguage: 'pt-BR',
       datePublished: '2026-05-24',
-      dateModified: '2026-10-19',
+      dateModified: '2026-12-13',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       'proficiencyLevel': 'Beginner',
@@ -1536,7 +1587,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-08',
-    dateModified: '2026-10-19',
+    dateModified: '2026-12-13',
     next_refresh_due: '2027-04-19',
     theme: 'Productivity & Knowledge Tools',
     heroImage: '/images/replace-grammarly-notion-ai-with-local-overview-hero-de.webp',
@@ -1578,7 +1629,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Ollama Schreibkorrektur',
     ],
     leadAnswerBlock:
-      '**Ein lokales LLM, das über Ollama läuft, ersetzt den Kern von Grammarly und Notion AI, ohne Ihren Text an einen Cloud-Dienst zu senden. Für Grammarly: Grammatik- und Stilkorrektur über eine Prompt-Vorlage ("Korrigiere die Grammatik und verbessere den Stil dieses Absatzes. Gib nur den korrigierten Text zurück.") auf jedem Modell ab Qwen3.5 4B aufwärts. Für Notion AI: Dokumentenentwurf und Q&A über Ihre Notizen via Obsidian mit dem Copilot- oder Smart-Connections-Plugin, das auf Ollama zeigt. Der Datenschutzvorteil ist konkret: Grammarlys Nutzungsbedingungen (Abschnitt 7.2) räumen dem Anbieter eine Lizenz an Ihren Inhalten für Betrieb und Verbesserung seiner Dienste ein, und Notion AI leitet Anfragen an Modellanbieter Dritter weiter, während ein lokales Modell denselben Text auf Ihrer eigenen Hardware verarbeitet. Die Lücke ist beim alltäglichen Schreiben schmal und an zwei Stellen am größten: bei der Prüfung während des Tippens in Google Docs, Gmail und anderen Browser-Editoren sowie bei domänenspezifischen Stilvorschlägen.**',
+      '**Ein lokales LLM, das über Ollama läuft, ersetzt den Kern von Grammarly und Notion AI, ohne Ihren Text an einen Cloud-Dienst zu senden. Für Grammarly: Grammatik- und Stilkorrektur über eine Prompt-Vorlage ("Korrigiere die Grammatik und verbessere den Stil dieses Absatzes. Gib nur den korrigierten Text zurück.") auf jedem Modell ab Qwen3.5 4B aufwärts. Für Notion AI: Dokumentenentwurf und Q&A über Ihre Notizen via Obsidian mit dem Copilot-Plugin, das auf Ollama zeigt. Der Datenschutzvorteil ist konkret: Grammarlys Nutzungsbedingungen (Abschnitt 7.2) räumen dem Anbieter eine Lizenz an Ihren Inhalten für Betrieb und Verbesserung seiner Dienste ein, und Notion AI leitet Anfragen an Modellanbieter Dritter weiter, während ein lokales Modell denselben Text auf Ihrer eigenen Hardware verarbeitet. Die Lücke ist beim alltäglichen Schreiben schmal und an zwei Stellen am größten: bei der Prüfung während des Tippens in Google Docs, Gmail und anderen Browser-Editoren sowie bei domänenspezifischen Stilvorschlägen.**',
     quickAnswerTop: {
       de: {
         question: 'Kann ein lokales LLM Grammarly und Notion AI ersetzen?',
@@ -1587,12 +1638,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         bullets: [
           'Grammatikkorrektur: Jedes lokale, anweisungsfolgende Modell mit dem System-Prompt "Nur Grammatik korrigieren, nur korrigierten Text zurückgeben" deckt Grammarlys Kern-Korrekturfunktion ab.',
           'Kleine Modelle: Qwen3.5 4B und Phi-4 Mini passen auf 8-GB-Rechner; Gemma 4 12B ist die nächste Stufe für Stilumschreibungen auf 16 GB.',
-          'Notion-AI-Ersatz: Obsidian + Copilot-Plugin (oder Smart-Connections-Plugin) auf Ollama — KI-Q&A über Notizen, Dokumentenentwurf, Inhaltsausbau.',
+          'Notion-AI-Ersatz: Obsidian + Copilot-Plugin auf Ollama — KI-Q&A über Notizen, Dokumentenentwurf, Inhaltsausbau.',
           'Echtzeitkorrektur: Lokale LLMs unterstreichen Fehler nicht beim Tippen in Google Docs oder Gmail. Nutzen Sie einen Hotkey-/Seitenleisten-Ablauf oder einen lokalen regelbasierten Prüfer wie Harper für Unterstreichungen in unterstützten Editoren.',
           'Datenschutz: Grammarly lizenziert Ihre Inhalte nach Abschnitt 7.2 seiner Bedingungen; Notion AI sendet Anfragen an Modellanbieter Dritter. Ein lokales LLM verarbeitet lokal ohne externe Übertragung.',
           'Kosten: Grammarly Pro kostet 12 $/Monat bei jährlicher Abrechnung (30 $ bei monatlicher Zahlung); Notion AI ist im Business-Tarif enthalten (rund 20 $/Nutzer/Monat). Ein lokales LLM ist nach den Hardwarekosten kostenlos.',
         ],
-        updatedDate: '2026-10-19',
+        updatedDate: '2026-12-13',
       },
     },
     toc: [
@@ -1619,12 +1670,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         isTldr: true,
         items: [
           '**Lokale LLMs ersetzen Grammarlys Kernfunktion — Grammatik, Klarheit und einfache Stilkorrektur — aber nicht die Echtzeit-Integration im Text.** Der Ablauf wechselt von "Korrekturen erscheinen beim Tippen" zu "Text markieren → korrigierte Version erhalten → zurück einfügen". Für viele Nutzer ist das ein akzeptabler Kompromiss für vollständige Privatsphäre.',
-          '**Der Notion-AI-Ersatz ist vollständiger, bedeutet aber, Notions KI zu verlassen.** Notion dokumentiert keine Möglichkeit, Notion AI auf ein lokales Modell umzustellen. Obsidian mit dem Copilot-Plugin (oder Smart-Connections-Plugin) auf einer lokalen Ollama-Instanz bildet Dokumentenentwurf, Inhaltsausbau und KI-Q&A über Notizen ab — bei vollständig lokaler Verarbeitung. In Notion zu bleiben ist nur möglich, indem Sie den KI-Schritt selbst über die Notion-API ausführen.',
+          '**Der Notion-AI-Ersatz ist vollständiger, bedeutet aber, Notions KI zu verlassen.** Notion dokumentiert keine Möglichkeit, Notion AI auf ein lokales Modell umzustellen. Obsidian mit dem Copilot-Plugin auf einer lokalen Ollama-Instanz bildet Dokumentenentwurf, Inhaltsausbau und KI-Q&A über Notizen ab — bei vollständig lokaler Verarbeitung. In Notion zu bleiben ist nur möglich, indem Sie den KI-Schritt selbst über die Notion-API ausführen.',
           '**Der Datenschutzpunkt ist nicht theoretisch.** Grammarlys Nutzungsbedingungen (Abschnitt 7.2) räumen eine Lizenz an Ihren Inhalten für Betrieb, Verbesserung und Entwicklung seiner Dienste ein. Notion AI sendet Anfragen an Modellanbieter Dritter; Notion gibt an, dass standardmäßig weder Notion noch diese Anbieter mit Kundendaten trainieren. Ein lokales LLM verarbeitet denselben Text auf Ihrer Hardware ohne externe Übertragung.',
           '**Kleine Modelle reichen für Grammatik.** Qwen3.5 4B und Phi-4 Mini passen auf 8-GB-Rechner; Gemma 4 12B eignet sich für 16-GB-Systeme und Stilumschreibungen. Kein veröffentlichter Benchmark reiht sie für Grammatikkorrektur ein — testen Sie zwei Modelle an Ihren eigenen Absätzen, bevor Sie sich entscheiden.',
-          '**Für Unterstreichungen beim Tippen ergänzen Sie einen regelbasierten Prüfer.** Harper (lokal, nur Englisch) und ein selbst gehosteter LanguageTool-Server unterstreichen Fehler beim Tippen in unterstützten Editoren. Harpers Contributor-Dokumentation beschreibt Google-Docs-Unterstützung in der Chrome-Erweiterung, die das Projekt noch als frühes Stadium bezeichnet (von uns nicht getestet); LLM-Umschreibungen in Docs bleiben markieren → umschreiben → einfügen.',
+          '**Für Unterstreichungen beim Tippen ergänzen Sie einen regelbasierten Prüfer.** Harper (lokal, nur Englisch) und ein selbst gehosteter LanguageTool-Server unterstreichen Fehler beim Tippen in unterstützten Editoren. Harpers Contributor-Dokumentation beschreibt Google-Docs-Unterstützung in der Chrome-Erweiterung, die das Projekt noch als frühes Stadium bezeichnet (von uns nicht getestet); LLM-Umschreibungen in Docs bleiben markieren → umschreiben → einfügen. Auf dem Mac bringt die Beta von Harper Desktop die Unterstreichungen auch in Textfelder anderer Apps.',
           '**Kosten sind ein Sekundärargument.** Grammarly Pro kostet 12 $/Monat bei jährlicher Abrechnung (30 $ bei monatlicher Zahlung); Notion AI ist jetzt Teil des Business-Tarifs (rund 20 $/Nutzer/Monat) statt eines separaten Zusatzes. Das lokale LLM-Äquivalent ist nach den einmaligen Hardwarekosten kostenlos.',
-          '**Die Einrichtung dauert etwa 20 Minuten.** Ollama-Installation + Modell-Download + Obsidian-Plugin-Konfiguration sind eine einmalige Einrichtung.',
+          '**Die Einrichtung ist einmalig.** Ollama-Installation + Modell-Download + Obsidian-Plugin-Konfiguration sind eine einmalige Einrichtung.',
         ],
       },
       quickFacts: {
@@ -1632,7 +1683,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Schnelle Fakten',
         items: [
           '**Grammarly-Kosten:** Free (100 KI-Prompts/Monat), Pro 12 $/Monat bei jährlicher Abrechnung, 30 $ bei monatlicher Zahlung (2.000 KI-Prompts/Monat), Enterprise individuell.',
-          '**Notion-AI-Kosten:** im Business-Tarif enthalten (rund 20 $/Nutzer/Monat bei jährlicher Abrechnung); Free- und Plus-Tarif erhalten nur eine Testphase.',
+          '**Notion-AI-Kosten:** im Business-Tarif enthalten (rund 20 $/Nutzer/Monat bei jährlicher Abrechnung); Free- und Plus-Tarif erhalten nur eine Testphase. Bei monatlicher Zahlung kostet Business 24 $ pro Nutzer.',
           '**Lokale-LLM-Kosten:** Kostenlos (Open-Source-Modelle + Ollama) — nur Hardware-Stromkosten.',
           '**Startpunkte bei kleinen Modellen:** Qwen3.5 4B (`qwen3.5:4b`) oder Phi-4 Mini (`phi4-mini`) auf 8 GB; Gemma 4 12B (`gemma4:12b`) auf 16 GB; Qwen3.8 27B (`qwen3.8:27b`) ab 24 GB.',
           '**Grammarly-Datenschutz:** Abschnitt 7.2 der Nutzungsbedingungen lizenziert Ihre Inhalte für Betrieb, Verbesserung und Entwicklung von Grammarlys Diensten.',
@@ -1662,7 +1713,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Funktion': 'Tonerkennung', 'Grammarly': 'Automatisch, benannte Töne', 'Lokales-LLM-Äquivalent': 'Im Prompt vorgegebener Zielton', 'Lücke': 'Erfordert explizite Tonangabe' },
           { 'Funktion': 'Browser-Erweiterung', 'Grammarly': 'Funktioniert in Gmail, Google Docs, Browser-Feldern', 'Lokales-LLM-Äquivalent': 'Copy-Paste, Hotkey oder Seitenleisten-App', 'Lücke': 'Keine native Browserintegration' },
           { 'Funktion': 'Notion AI: Dokumentenentwurf', 'Grammarly': 'Nicht zutreffend', 'Lokales-LLM-Äquivalent': 'Obsidian + Copilot-Plugin → Ollama', 'Lücke': 'Nicht in Notion-UI eingebettet; separate App' },
-          { 'Funktion': 'Notion AI: Q&A über Notizen', 'Grammarly': 'Nicht zutreffend', 'Lokales-LLM-Äquivalent': 'Obsidian Smart Connections → Ollama', 'Lücke': 'Erfordert Obsidian-Vault; keine Notion-DB-Suche' },
+          { 'Funktion': 'Notion AI: Q&A über Notizen', 'Grammarly': 'Nicht zutreffend', 'Lokales-LLM-Äquivalent': 'Obsidian Copilot + Miyo → Ollama', 'Lücke': 'Erfordert Obsidian-Vault; keine Notion-DB-Suche' },
         ],
         callouts: [
           {
@@ -1728,7 +1779,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { 'Modell': 'Phi-4 Mini', 'Ollama-Tag': 'phi4-mini', 'Download': '~2,5 GB', 'Passt auf': '8 GB RAM', 'Geeignet für': 'Schnelle, einfache Korrekturen; meist Englisch' },
           { 'Modell': 'Qwen3.5 4B', 'Ollama-Tag': 'qwen3.5:4b', 'Download': '~3,3–4 GB', 'Passt auf': '8 GB RAM', 'Geeignet für': 'Reine Grammatikfixes, kurze E-Mails, viele Sprachen' },
-          { 'Modell': 'Gemma 4 E4B', 'Ollama-Tag': 'gemma4:e4b', 'Download': '~6,6–9,5 GB', 'Passt auf': '16 GB RAM', 'Geeignet für': 'Mehrsprachiger Text, leichte Stilkorrekturen' },
+          { 'Modell': 'Gemma 4 E4B', 'Ollama-Tag': 'gemma4:e4b', 'Download': '~6,6 GB', 'Passt auf': '16 GB RAM', 'Geeignet für': 'Mehrsprachiger Text, leichte Stilkorrekturen' },
           { 'Modell': 'Gemma 4 12B', 'Ollama-Tag': 'gemma4:12b', 'Download': '~7,7–8 GB', 'Passt auf': '16 GB RAM', 'Geeignet für': 'Stilumschreibungen und Tonanpassung' },
           { 'Modell': 'Qwen3.8 27B', 'Ollama-Tag': 'qwen3.8:27b', 'Download': '~18 GB', 'Passt auf': 'ab 24 GB RAM/VRAM', 'Geeignet für': 'Lange, nuancierte Umschreibungen' },
         ],
@@ -1760,13 +1811,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Tool': '[LanguageTool](https://dev.languagetool.org/http-server) (selbst gehostet)', 'Typ': 'Regelbasierter Server auf localhost', 'Wo es funktioniert': 'Browser-Add-on, Einstellung "Lokaler Server"', 'Grenzen': 'Experimentelle Einstellung; Java-Server nötig' },
           { 'Tool': '[Page Assist](/de/local-llms/page-assist-review)', 'Typ': 'Ollama-Chat-Seitenleiste', 'Wo es funktioniert': 'Seitenleiste in Chrome und Firefox', 'Grenzen': 'Chat-basiert; Ergebnisse fügen Sie selbst ein' },
           { 'Tool': 'Hotkey + Ollama', 'Typ': 'LLM-Umschreibung markierten Textes', 'Wo es funktioniert': 'Jede App, auch Google Docs', 'Grenzen': 'Raycast (Pro) oder AutoHotkey-Skript' },
+          { 'Tool': '[Harper Desktop](https://writewithharper.com/desktop) (Beta)', 'Typ': 'Regelbasiert, auf dem Gerät, ohne LLM', 'Wo es funktioniert': 'Textfelder in den meisten macOS-Apps', 'Grenzen': 'Nur macOS 14+; nur Englisch; Beta' },
         ],
         items: [
           '**Google-Docs-Ablauf:** Schalten Sie in Docs den Vorschlagsmodus ein, markieren Sie einen Absatz, senden Sie ihn über Ihren Hotkey oder Ihre Seitenleiste und fügen Sie den korrigierten Text ein. Der Vorschlagsmodus hält jede Änderung überprüfbar.',
-          '**Harper in Google Docs:** Laut Harpers Contributor-Dokumentation wurde die Docs-Unterstützung über einen Workaround gebaut, weil Docs Text auf ein Canvas zeichnet statt in ein bearbeitbares Seitenelement, und die Erweiterung gilt noch als frühes Stadium. Wir haben sie in Docs nicht getestet — probieren Sie sie zuerst an einer Kopie eines Dokuments.',
-          '**Gmail:** Harpers Website vermerkt, dass Gmail nicht unterstützt wird, solange Gmails eingebaute Grammatikprüfung aktiv ist. Nutzen Sie für E-Mail-Entwürfe den Ablauf markieren und umschreiben.',
+          '**Harper in Google Docs:** Der Eintrag im Chrome Web Store nennt Google Docs unter den unterstützten Seiten. Die Entwicklerdokumentation erklärt, dass dies auf einem Umweg beruht, weil Docs den Text auf ein Canvas zeichnet, und bezeichnet die Erweiterung als frühes Stadium. PromptQuorum hat sie in Docs nicht getestet; probieren Sie sie zuerst an einer Kopie aus.',
+          '**Gmail:** PromptQuorum hat Harper in Gmail nicht getestet. Erscheinen keine Unterstreichungen, schalten Sie testweise Gmails eingebaute Grammatikprüfung aus oder nutzen Sie den Ablauf markieren und umschreiben.',
           '**Beste Kombination:** ein regelbasierter Prüfer für Unterstreichungen in unterstützten Editoren plus ein lokales LLM für Umschreibungen, Ton und Zusammenfassungen. Das ist die nächste lokale Entsprechung zu Grammarlys Mischung aus Unterstreichungen und KI-Umschreibung.',
           '**LanguageTool selbst hosten:** Laden Sie den LanguageTool-Server herunter, starten Sie ihn auf localhost und wählen Sie im Browser-Add-on unter den experimentellen Einstellungen "Lokaler Server". Der Server ist nur von Ihrem eigenen Rechner erreichbar, solange Sie ihn nicht mit der Option für öffentlichen Zugriff starten.',
+          '**Unterstreichungen in Mac-Apps:** Harper Desktop ist eine kostenlose Beta ab macOS 14, die Fehler in Textfeldern unterstreicht; unter den genannten Apps sind Gmail, Notion, Slack und Obsidian. Sie läuft ohne LLM auf dem Mac und prüft nur Englisch. PromptQuorum hat sie nicht getestet.',
         ],
         callouts: [
           {
@@ -1781,19 +1834,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**Obsidian mit lokalem Ollama-Backend ist das nächste funktionale Äquivalent zu Notion AI für Notiz- und Wissensarbeiter.** Die Notion-Datenbankstruktur lässt sich nicht nachbilden, aber für Dokumentenentwurf und KI-Q&A über Ihre Notizen ist die Funktionalität gleichwertig — bei vollständig lokaler Verarbeitung.',
         image: '/images/replace-grammarly-notion-ai-with-local-notion-ai-setup-flow-en.svg',
-        imageCaption: 'Notion-AI-Ersatz-Setup in Obsidian: Ollama installieren und ein Modell laden, Obsidian installieren, das Copilot-Plugin hinzufügen und auf localhost:11434 zeigen, Smart Connections für Q&A über den gesamten Vault hinzufügen, dann Dokumente entwerfen und Notizen vollständig lokal abfragen.',
+        imageCaption: 'Notion-AI-Ersatz in Obsidian einrichten: Ollama installieren und ein Modell laden, Obsidian installieren, das Copilot-Plugin mit Ollama als Anbieter hinzufügen, optional Miyo für die bedeutungsbasierte Vault-Suche ergänzen und dann Notizen auf dem eigenen Rechner entwerfen und abfragen.',
         items: [
           '**Obsidian installieren** von [obsidian.md](https://obsidian.md). Kostenlos für private und berufliche Nutzung. Erstellen Sie einen Vault für Ihre Notizen — das ist das Verzeichnis, das die KI-Plugins indexieren.',
-          '**Copilot-Plugin installieren** (Community-Plugins → "Copilot" suchen; siehe den [Test von Copilot for Obsidian](/de/power-local-llm/copilot-for-obsidian-review)). Wählen Sie in den Plugin-Einstellungen "Ollama" als LLM-Anbieter, geben Sie `http://localhost:11434` als Basis-URL an und wählen Sie Ihr Modell. Copilot fügt eine Chat-Seitenleiste in Obsidian hinzu, in der Sie Fragen stellen und Inhalte im Kontext der aktuellen Notiz erzeugen.',
-          '**Smart-Connections-Plugin installieren** für Q&A über den gesamten Vault. Smart Connections indiziert Ihre Notizen als Embeddings mit einem lokalen Embedding-Modell und holt vor der Anfrage an das LLM relevante Notizen. Das ist der direkte Notion-AI-"Frag-meine-Notizen"-Ersatz.',
-          '**Dokumentenentwurf:** Tippen Sie im Copilot-Chat "Entwirf ein/eine [Dokumenttyp] zum Thema [Thema] basierend auf diesen Notizen: [Stichpunkte einfügen]". Das Plugin nimmt den aktuellen Notizkontext automatisch auf. Die Ausgabe erscheint im Chat; per Copy-Paste in die Notiz übernehmen.',
-          '**Inhaltsausbau:** Markieren Sie eine Stichpunkt-Gliederung in der Notiz, öffnen Sie die Copilot-Befehlspalette und wählen Sie "Auswahl ausbauen" — das Modell wandelt die Gliederung im Schreibregister der Notiz in Prosa um.',
-          '**Wochenrückblick erzeugen:** "Fasse meine Notizen dieser Woche im Wochenrückblick-Format zusammen: Erfolge, Blockaden und nächste Schritte." Smart Connections holt Notizen der letzten 7 Tage und übergibt sie automatisch dem LLM.',
+          '**Copilot-Plugin installieren** (Community-Plugins → nach „Copilot“ suchen; siehe den [Testbericht zu Copilot für Obsidian](/de/power-local-llm/copilot-for-obsidian-review)). Wählen Sie unter Settings → Copilot → BYOK „Add a provider“ → Ollama; die lokale Adresse ist `http://localhost:11434/v1`. Danach wählen Sie Ihr Modell in der Chat-Seitenleiste. Ein lokales Modell braucht keine Copilot-Lizenz; von Copilot gehostete Modelle und kostenpflichtige Werkzeuge senden ihre Eingaben an den Anbieter Brevilabs.',
+          '**Vault-Suche für Fragen zu Ihren Notizen ergänzen.** Copilot hat in Version 4 die bedeutungsbasierte Suche nach [Miyo](https://miyo.md) verlagert, eine separate lokale Such-App: Verbinden Sie sie unter Settings → Copilot → Miyo und fragen Sie, was Sie zu einem Thema geschrieben haben; passende Auszüge gehen dann an Ihr Modell. Das Plugin Smart Connections findet weiterhin verwandte Notizen mit einem eingebauten lokalen Embedding-Modell, sein kostenloser Kern enthält aber keinen Chat mehr.',
+          '**Dokumente entwerfen:** Schreiben Sie im Copilot-Chat: „Entwirf ein [Dokumenttyp] über [Thema] auf Basis dieser Notizen: [Stichpunkte einfügen]“. Hängen Sie die aktuelle Notiz an oder nennen Sie sie, damit sie als Kontext dient, und kopieren Sie das Ergebnis in die Notiz.',
+          '**Inhalte ausbauen:** Markieren Sie eine Stichpunktgliederung und bitten Sie den Chat, daraus Fließtext im selben Stil zu machen, oder speichern Sie diese Anweisung als eigenen Copilot-Befehl zur Wiederverwendung.',
+          '**Wochenrückblick:** „Fasse diese Notizen der Woche als Erfolge, Blockaden und nächste Schritte zusammen.“ Nennen Sie die Notizen oder den Ordner und prüfen Sie, welche Notizen in die Antwort eingeflossen sind, bevor Sie sich darauf verlassen.',
         ],
         snippetBlocks: [
           {
             type: 'one-sentence',
-            text: 'Obsidian mit dem Copilot- oder Smart-Connections-Plugin auf einer lokalen Ollama-Instanz ersetzt Notion AI für Dokumentenentwurf, Inhaltsausbau und KI-Q&A über Notizen — bei vollständig lokaler Verarbeitung und ohne Übertragung von Inhalten an externe Server.',
+            text: 'Obsidian mit dem Copilot-Plugin auf einer lokalen Ollama-Instanz ersetzt Notion AI für Dokumentenentwurf, Inhaltsausbau und KI-Q&A über Notizen — bei vollständig lokaler Verarbeitung und ohne Übertragung von Inhalten an externe Server.',
           },
           {
             type: 'plain-terms',
@@ -1879,7 +1932,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Grammarly-Datenlizenz:** Nach Abschnitt 7.2 von [Grammarlys Nutzungsbedingungen](https://www.grammarly.com/terms) behalten Sie das Eigentum an Ihren Inhalten, gewähren Grammarly aber eine weltweite, nicht-exklusive, gebührenfreie Lizenz zur Nutzung für festgelegte Zwecke, darunter Betrieb, Bereitstellung und Verbesserung seiner Dienste sowie die Entwicklung neuer Produkte oder Funktionen. Die Bedingungen besagen außerdem, dass das Annehmen oder Ablehnen von Vorschlägen helfen kann, die Vorschlags-Engine zu trainieren. Grammarly gibt an, dass seinen LLM-Partnern untersagt ist, Kundendaten zum Training ihrer Modelle zu verwenden.',
           '**Notion-AI-Datenfluss:** Notion leitet KI-Anfragen an eine Auswahl von Modellanbietern weiter (die aktuelle Liste steht auf seiner Seite zu Unterauftragsverarbeitern). Notion gibt an, dass standardmäßig weder Notion noch seine KI-Anbieter Kundendaten zum Trainieren von Modellen verwenden. Enterprise bietet null Datenspeicherung bei LLM-Anbietern; in anderen Tarifen speichern Anbieter Daten bis zu 30 Tage.',
-          '**Lokales-LLM-Datenfluss:** keine externe Übertragung. Ollama lauscht standardmäßig auf localhost, und die Inferenz baut keine ausgehende Verbindung auf. Modellgewichte sind statische Dateien auf der Festplatte; Ihr Text wird im Speicher verarbeitet.',
+          '**Lokales-LLM-Datenfluss:** keine externe Übertragung. Ollama lauscht standardmäßig auf localhost, und die Inferenz baut keine ausgehende Verbindung auf. Modellgewichte sind statische Dateien auf der Festplatte; Ihr Text wird im Speicher verarbeitet. Ollama bietet außerdem Cloud-Modelle an (Tags mit „cloud“), die Prompts an den Ollama-Dienst senden; lassen Sie diese weg, wenn Text auf Ihrem Rechner bleiben muss.',
           '**DSGVO-Pflichten und Berufsgeheimnis (DACH):** In Deutschland, Österreich und der Schweiz fallen Cloud-Schreibassistenten unter Artikel 28 DSGVO (Auftragsverarbeitung) und erfordern einen AV-Vertrag mit hinreichenden Garantien. Berufsgeheimnisträger (Anwälte nach § 203 StGB, Ärzte, Steuerberater) sollten vertragliche Schutzmaßnahmen prüfen, bevor sie Mandanten- oder Patientendaten an Cloud-KI senden. Ein lokales LLM umgeht die Frage nach dem Drittanbieter-Auftragsverarbeiter, weil keine Daten den Rechner verlassen.',
           '**Telemetrie:** Cloud-Tools erfassen zusätzlich zum Text selbst Nutzungs- und Interaktionsdaten. Lokale Apps unterscheiden sich — prüfen Sie die Telemetrie-Einstellungen jeder App, und überwachen Sie bei Bedarf an prüfungsfester Sicherheit den ausgehenden Netzwerkverkehr selbst.',
         ],
@@ -1894,12 +1947,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'cost',
         title: 'Kostenvergleich',
         content:
-          '**Wer beide Tools ersetzt, spart das Grammarly-Abo und den KI-Anteil des Notion-Tarifs.** Die lokale LLM-Einrichtung ist softwareseitig kostenlos; laufende Kosten entstehen nur durch Strom.',
+          '**Wer beide Tools ersetzt, spart das Grammarly-Abo und den KI-Anteil des Notion-Tarifs.** Die lokale LLM-Einrichtung ist softwareseitig kostenlos; laufende Kosten entstehen nur durch Strom. Die Euro-Ansicht der Preisseiten zeigt 12 € für Grammarly Pro und 19,50 € pro Platz und Monat für Notion Business.',
         columns: ['Tool', 'Monatlich', 'Jährlich', 'Hinweise'],
         rows: [
           { 'Tool': '[Grammarly Free](https://www.grammarly.com/plans)', 'Monatlich': '0 $', 'Jährlich': '0 $', 'Hinweise': '100 KI-Prompts/Monat; Basis-Prüfungen' },
           { 'Tool': '[Grammarly Pro](https://www.grammarly.com/plans)', 'Monatlich': '12 $/Monat (jährlich)', 'Jährlich': '144 $/Jahr', 'Hinweise': '2.000 KI-Prompts/Monat; 30 $/Monat bei monatlicher Zahlung' },
-          { 'Tool': '[Notion AI](https://www.notion.com/pricing)', 'Monatlich': 'in Business (~20 $/Nutzer)', 'Jährlich': '~240 $/Nutzer/Jahr', 'Hinweise': 'Free und Plus: nur Testphase; kein separater Zusatz' },
+          { 'Tool': '[Notion AI](https://www.notion.com/pricing)', 'Monatlich': 'in Business (~20 $/Nutzer)', 'Jährlich': '~240 $/Nutzer/Jahr', 'Hinweise': 'Free und Plus: nur Testversion; 24 $/Nutzer bei monatlicher Zahlung' },
           { 'Tool': '[Ollama (lokales LLM)](https://ollama.com)', 'Monatlich': '0 $', 'Jährlich': '0 $', 'Hinweise': 'Frei und Open Source; nur Strom' },
           { 'Tool': '[Obsidian (Notion-Ersatz)](https://obsidian.md)', 'Monatlich': '0 $', 'Jährlich': '0 $', 'Hinweise': 'Kostenlos für private und berufliche Nutzung' },
         ],
@@ -1921,6 +1974,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Komplette Dokumente an ein kleines Modell senden.** Kleine Modelle verlieren bei langen Eingaben den Faden. Gliedern Sie lange Dokumente in Abschnitte und korrigieren Sie jeden Abschnitt einzeln.',
           '**Unterstreichungen beim Tippen von einem LLM erwarten.** Ein LLM antwortet, wenn man es fragt; es beobachtet Ihr Tippen nicht. Für Unterstreichungen beim Tippen ergänzen Sie einen regelbasierten lokalen Prüfer wie Harper.',
           '**Annehmen, Notion AI könne ein lokales Modell nutzen.** Notion dokumentiert dafür keine Unterstützung; nutzen Sie die Notion-API mit Ollama oder verlagern Sie KI-lastige Notizen in eine Local-first-App.',
+          '**Eine Browser-Erweiterung erhält von Ollama den Fehler 403.** Standardmäßig akzeptiert Ollama Cross-Origin-Anfragen nur von 127.0.0.1 und 0.0.0.0. Tragen Sie die Origin der Erweiterung in `OLLAMA_ORIGINS` ein; ein Platzhalter wie `chrome-extension://*` gibt jeder installierten Erweiterung Zugriff auf Ihr Modell.',
         ],
       },
       sources: {
@@ -1942,6 +1996,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Ollama-Modellbibliothek — [ollama.com/library/gemma4](https://ollama.com/library/gemma4), [ollama.com/library/qwen3.5](https://ollama.com/library/qwen3.5), [ollama.com/library/qwen3.8](https://ollama.com/library/qwen3.8)',
           'Obsidian-Copilot-Plugin-Dokumentation — [GitHub: logancyang/obsidian-copilot](https://github.com/logancyang/obsidian-copilot)',
           'Obsidian-Smart-Connections-Plugin — [GitHub: brianpetro/obsidian-smart-connections](https://github.com/brianpetro/obsidian-smart-connections)',
+          'Harper Desktop (Beta) — [writewithharper.com/desktop](https://writewithharper.com/desktop)',
+          'Harper im Chrome Web Store — [chromewebstore.google.com](https://chromewebstore.google.com/detail/lodbfhdipoipcjmlebjbgmmgekckhpfb)',
+          'Copilot für Obsidian: Vault-Suche und Miyo — [GitHub: obsidian-copilot/docs](https://github.com/logancyang/obsidian-copilot/blob/master/docs/vault-search-and-indexing.md)',
+          'Ollama-FAQ (erlaubte Origins) — [docs.ollama.com/faq](https://docs.ollama.com/faq)',
+          'Browser-Erweiterung inline-scribe — [GitHub: mk668a/inline-scribe](https://github.com/mk668a/inline-scribe)',
+          'Notion Custom Agents und Credits — [notion.com/blog/introducing-custom-agents](https://www.notion.com/blog/introducing-custom-agents)',
         ],
       },
       faq: {
@@ -1990,11 +2050,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Schickt das Obsidian-Copilot-Plugin meine Notizen in die Cloud?',
-            a: 'Nicht, wenn es auf eine lokale Ollama-Instanz konfiguriert ist. Das Plugin unterstützt sowohl Cloud-LLMs (OpenAI, Anthropic) als auch lokales Ollama. Wenn Sie Ollama als LLM-Anbieter wählen und die localhost-URL eintragen, läuft die gesamte KI-Verarbeitung lokal. Keine Notiz wird extern übertragen. Bestätigen können Sie das, indem Sie den Netzwerkverkehr mit Tools wie Little Snitch (macOS) oder Wireshark beobachten, falls Sie eine prüfungsfeste Bestätigung brauchen.',
+            a: 'Nicht, wenn es auf eine lokale Ollama-Instanz konfiguriert ist. Das Plugin unterstützt sowohl Cloud-LLMs (OpenAI, Anthropic) als auch lokales Ollama. Wenn Sie Ollama als LLM-Anbieter wählen und die localhost-URL eintragen, läuft die gesamte KI-Verarbeitung lokal. Keine Notiz wird extern übertragen. Bestätigen können Sie das, indem Sie den Netzwerkverkehr mit Tools wie Little Snitch (macOS) oder Wireshark beobachten, falls Sie eine prüfungsfeste Bestätigung brauchen. Bei von Copilot gehosteten Modellen und kostenpflichtigen Cloud-Funktionen ist das anders: Sie senden ihre Eingaben an Brevilabs. Prüfen Sie auch die Modellauswahl: Copilot Chat kann kostenlose gehostete Modelle anzeigen, deren Anbieter laut Dokumentation Prompts protokollieren kann.',
           },
           {
             q: 'Kann ich ein lokales LLM in Google Docs oder Gmail nutzen?',
-            a: 'Nicht direkt — wir haben keine lokale-LLM-Browser-Erweiterung gefunden, die an die Integration von Grammarly in Browser-Textfelder heranreicht. Workarounds: (1) Text in Google Docs markieren, kopieren, in die lokale KI-App einfügen, korrigierte Version kopieren, zurück einfügen; (2) ein Hotkey-Tool, das markierten Text verarbeitet und ersetzt (Raycast mit lokalen Modellen erfordert Pro; ein AutoHotkey-Skript, das die Ollama-API aufruft, ist kostenlos); (3) eine eigene Chrome-Erweiterung, die markierten Text liest und die lokale Ollama-API aufruft (Open-Source-Vorlagen liegen auf GitHub). Keiner dieser Wege erreicht Grammarlys nahtlose Erfahrung im Text.',
+            a: 'Nicht direkt — wir haben keine lokale-LLM-Browser-Erweiterung gefunden, die an die Integration von Grammarly in Browser-Textfelder heranreicht. Workarounds: (1) Text in Google Docs markieren, kopieren, in die lokale KI-App einfügen, korrigierte Version kopieren, zurück einfügen; (2) ein Hotkey-Tool, das markierten Text verarbeitet und ersetzt (Raycast mit lokalen Modellen erfordert Pro; ein AutoHotkey-Skript, das die Ollama-API aufruft, ist kostenlos); (3) eine eigene Chrome-Erweiterung, die markierten Text liest und die lokale Ollama-API aufruft (Open-Source-Vorlagen liegen auf GitHub). Keiner dieser Wege erreicht Grammarlys nahtlose Erfahrung im Text. Eine quelloffene Option zum Ausprobieren ist inline-scribe (MIT), eine Chrome-Erweiterung, die per Alt+G ein Textfeld prüft und jede Korrektur einzeln annehmen oder ablehnen lässt; standardmäßig nutzt sie das in Chrome eingebaute Modell und lässt sich auf Ollama umstellen. PromptQuorum hat sie nicht getestet, auch nicht in Google Docs.',
           },
           {
             q: 'Ist diese Einrichtung HIPAA- oder DSGVO-konform für den professionellen Einsatz?',
@@ -2014,11 +2074,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Muss ich bei der Verwendung eines lokalen LLM die DSGVO beachten?',
-            a: 'Lokale LLMs verarbeiten personenbezogene Daten weiterhin im Sinne der DSGVO — der entscheidende Punkt ist jedoch, dass keine Übermittlung an einen Auftragsverarbeiter (Art. 28 DSGVO) stattfindet, weil die Daten den Rechner nicht verlassen. Damit entfällt die Pflicht zum AV-Vertrag mit einem Cloud-Anbieter und die Prüfung von Drittlandtransfers (Schrems II). Sie bleiben Verantwortlicher i.S.v. Art. 4 Nr. 7 DSGVO und müssen weiterhin Zwecke, Rechtsgrundlagen und Betroffenenrechte (Art. 13–22) abbilden. Empfohlen für DACH-Unternehmen: BSI-Grundschutz-Kataloge zur Endpunktabsicherung anwenden, Festplattenverschlüsselung aktivieren und in der Datenschutzerklärung dokumentieren, dass die KI-Verarbeitung lokal stattfindet.',
+            a: 'Lokale LLMs verarbeiten personenbezogene Daten weiterhin im Sinne der DSGVO — der entscheidende Punkt ist jedoch, dass keine Übermittlung an einen Auftragsverarbeiter (Art. 28 DSGVO) stattfindet, weil die Daten den Rechner nicht verlassen. Für diesen Verarbeitungsschritt ist dann in der Regel kein AV-Vertrag mit einem Cloud-Anbieter und keine Prüfung eines Drittlandtransfers nötig. Sie bleiben Verantwortlicher i.S.v. Art. 4 Nr. 7 DSGVO und müssen weiterhin Zwecke, Rechtsgrundlagen und Betroffenenrechte (Art. 13–22) abbilden. Empfohlen für DACH-Unternehmen: BSI-Grundschutz-Kataloge zur Endpunktabsicherung anwenden, Festplattenverschlüsselung aktivieren und in der Datenschutzerklärung dokumentieren, dass die KI-Verarbeitung lokal stattfindet.',
           },
           {
             q: 'Ist diese Lösung für den deutschen Mittelstand geeignet?',
             a: 'Ja, besonders für Mittelstand-Unternehmen mit Berufsgeheimnis-Anforderungen oder Kunden im DACH-Raum, die DSGVO-Konformität nachweisen müssen. Empfohlene Vorgehensweise: Gemma 4 12B oder Qwen3.8 27B auf einem Apple M5 MacBook Pro 16 GB oder einer NVIDIA RTX 3060 12 GB pro Arbeitsplatz (je nach Modellgröße und verfügbarem Speicher), Obsidian für die Notiz-Schicht, Ollama als zentraler Inferenz-Server im internen Netz (LAN) für mehrere Nutzer. Vorteile gegenüber Cloud-Lösungen: Die KI-Verarbeitung findet ohne Cloud-Anbieter statt, und Sie behalten mehr Kontrolle über die Daten. Praktische Empfehlungen: Maßnahmen für Endgeräte und Zugriffskontrolle prüfen (etwa nach BSI IT-Grundschutz), Backup-Strategie für Modellgewichte und Vault-Verzeichnis dokumentieren, Schulungsplan für Mitarbeiter zur Prompt-Hygiene erstellen. Für Kanzleien, Steuerberatungen, Arztpraxen und Ingenieurbüros ist der lokale Stack ein direkter Weg zu einer datenschutzfreundlichen KI-Nutzung; die Konformität im Einzelfall bleibt zu prüfen.',
+          },
+          {
+            q: 'Wie korrigiere ich die Grammatik in Tagebucheinträgen, ohne sie hochzuladen?',
+            a: 'Lassen Sie ein kleines Modell in Ollama oder LM Studio auf dem eigenen Rechner laufen, etwa Qwen3.5 4B auf einem 8-GB-Gerät, mit der Anweisung „Korrigiere nur Grammatik und Rechtschreibung. Behalte Wortwahl und Ton bei. Gib nur den korrigierten Text zurück.“ Lassen Sie Cloud-Funktionen der App ausgeschaltet, fügen Sie einen Eintrag nach dem anderen ein und vergleichen Sie das Ergebnis vor dem Ersetzen mit dem Original. Reichen unterstrichene Tippfehler, prüft Harper ohne Modell auf dem Gerät. Synchronisierungs- oder Backup-Dienste können das Tagebuch dennoch von Ihrem Rechner kopieren.',
+          },
+          {
+            q: 'Was hat sich 2026 bei Grammarly und Notion AI geändert?',
+            a: 'Grammarly gehört inzwischen zu Superhuman, angekündigt Ende 2025; die Nutzungsbedingungen nennen Superhuman Platform Inc. (früher Grammarly, Inc.) als Anbieter. Grammarly Pro kostet laut Liste 12 $ pro Monat bei jährlicher Abrechnung oder 30 $ bei monatlicher Zahlung. Bei Notion verbrauchen Custom Agents seit dem 4. Mai 2026 kostenpflichtige Notion-Credits; Business- und Enterprise-Plätze enthalten monatliche Kontingente. Eine dokumentierte Möglichkeit, eines der beiden Produkte mit einem eigenen lokalen Modell zu verbinden, haben wir nicht gefunden.',
           },
         ],
       },
@@ -2044,7 +2112,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-08',
-    dateModified: '2026-10-19',
+    dateModified: '2026-12-13',
     next_refresh_due: '2027-04-19',
     theme: 'Productivity & Knowledge Tools',
     heroImage: '/images/replace-grammarly-notion-ai-with-local-overview-hero-fr.webp',
@@ -2086,7 +2154,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'ollama correction écriture',
     ],
     leadAnswerBlock:
-      '**Un LLM local exécuté via Ollama remplace le cœur de Grammarly et de Notion AI sans envoyer votre texte à un service cloud. Pour Grammarly : correction grammaticale et stylistique via un modèle de prompt ("Corrige la grammaire et améliore le style de ce paragraphe. Renvoie uniquement le texte corrigé.") sur tout modèle à partir de Qwen3.5 4B. Pour Notion AI : rédaction de documents et Q&R sur vos notes via Obsidian avec le plugin Copilot ou Smart Connections pointé sur Ollama. L\'argument confidentialité est concret : les conditions d\'utilisation de Grammarly (section 7.2) lui accordent une licence sur vos contenus pour exploiter et améliorer ses services, et Notion AI transmet les requêtes à des fournisseurs de modèles tiers, alors qu\'un modèle local traite le même texte sur votre propre matériel. L\'écart est faible pour l\'écriture courante et se creuse à deux endroits : la vérification en cours de frappe dans Google Docs, Gmail et les autres éditeurs du navigateur, et les suggestions de style propres à un domaine.**',
+      '**Un LLM local exécuté via Ollama remplace le cœur de Grammarly et de Notion AI sans envoyer votre texte à un service cloud. Pour Grammarly : correction grammaticale et stylistique via un modèle de prompt ("Corrige la grammaire et améliore le style de ce paragraphe. Renvoie uniquement le texte corrigé.") sur tout modèle à partir de Qwen3.5 4B. Pour Notion AI : rédaction de documents et Q&R sur vos notes via Obsidian avec le plugin Copilot pointé sur Ollama. L\'argument confidentialité est concret : les conditions d\'utilisation de Grammarly (section 7.2) lui accordent une licence sur vos contenus pour exploiter et améliorer ses services, et Notion AI transmet les requêtes à des fournisseurs de modèles tiers, alors qu\'un modèle local traite le même texte sur votre propre matériel. L\'écart est faible pour l\'écriture courante et se creuse à deux endroits : la vérification en cours de frappe dans Google Docs, Gmail et les autres éditeurs du navigateur, et les suggestions de style propres à un domaine.**',
     quickAnswerTop: {
       fr: {
         question: 'Un LLM local peut-il remplacer Grammarly et Notion AI ?',
@@ -2095,12 +2163,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         bullets: [
           'Correction grammaticale : tout modèle local qui suit les instructions, avec un system prompt "corrige la grammaire uniquement, renvoie le texte corrigé", couvre le cas d\'usage central de Grammarly.',
           'Petits modèles : Qwen3.5 4B et Phi-4 Mini tiennent sur des machines de 8 Go ; Gemma 4 12B est le cran au-dessus pour les réécritures de style sur 16 Go.',
-          'Remplacement de Notion AI : Obsidian + plugin Copilot (ou Smart Connections) pointé sur Ollama — Q&R sur les notes, rédaction de documents, expansion de contenu.',
+          'Remplacement de Notion AI : Obsidian + plugin Copilot pointé sur Ollama — Q&R sur les notes, rédaction de documents, expansion de contenu.',
           'Correction en temps réel : les LLM locaux ne soulignent pas les erreurs pendant la frappe dans Google Docs ou Gmail. Utilisez un raccourci clavier ou une barre latérale, ou un correcteur local à règles comme Harper pour des soulignements inline dans les éditeurs pris en charge.',
           'Confidentialité : Grammarly licencie vos contenus selon la section 7.2 de ses conditions ; Notion AI envoie les requêtes à des fournisseurs de modèles tiers. Un LLM local traite tout en local, sans transmission externe.',
           'Coût : Grammarly Pro coûte 12 $/mois en facturation annuelle (30 $ au mois) ; Notion AI est inclus dans l\'offre Business (environ 20 $/utilisateur/mois). Un LLM local est gratuit une fois le matériel acquis.',
         ],
-        updatedDate: '2026-10-19',
+        updatedDate: '2026-12-13',
       },
     },
     toc: [
@@ -2127,12 +2195,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         isTldr: true,
         items: [
           '**Les LLM locaux remplacent la fonction centrale de Grammarly — grammaire, clarté, style de base — mais pas son intégration inline en temps réel.** Le flux passe de "les corrections apparaissent en tapant" à "sélectionner le texte → obtenir la version corrigée → recoller". Pour beaucoup d\'utilisateurs, ce compromis est acceptable en échange d\'une confidentialité totale.',
-          '**Remplacer Notion AI est plus complet, mais cela implique de quitter l\'IA de Notion.** Notion ne documente aucun moyen de pointer Notion AI sur un modèle local. Obsidian avec le plugin Copilot (ou Smart Connections) pointé sur une instance Ollama locale égale la rédaction, l\'expansion de contenu et les Q&R sur les notes — avec tout le traitement en local. Rester dans Notion n\'est possible qu\'en exécutant vous-même l\'étape IA via l\'API Notion.',
+          '**Remplacer Notion AI est plus complet, mais cela implique de quitter l\'IA de Notion.** Notion ne documente aucun moyen de pointer Notion AI sur un modèle local. Obsidian avec le plugin Copilot pointé sur une instance Ollama locale égale la rédaction, l\'expansion de contenu et les Q&R sur les notes — avec tout le traitement en local. Rester dans Notion n\'est possible qu\'en exécutant vous-même l\'étape IA via l\'API Notion.',
           '**L\'argument confidentialité n\'est pas théorique.** Les conditions d\'utilisation de Grammarly (section 7.2) lui accordent une licence sur vos contenus pour exploiter, améliorer et développer ses services. Notion AI envoie les requêtes à des fournisseurs de modèles tiers ; Notion indique que, par défaut, ni lui ni ses fournisseurs n\'entraînent leurs modèles sur les données clients. Un LLM local traite le même texte sur votre matériel, sans transmission externe.',
           '**Les petits modèles suffisent pour la grammaire.** Qwen3.5 4B et Phi-4 Mini tiennent sur des machines de 8 Go ; Gemma 4 12B convient aux systèmes 16 Go et aux réécritures de style. Aucun benchmark publié ne les classe pour la correction grammaticale : testez deux modèles sur vos propres paragraphes avant de choisir.',
-          '**Pour des soulignements inline, ajoutez un correcteur à règles.** Harper (local, anglais uniquement) et un serveur LanguageTool auto-hébergé soulignent les erreurs pendant la frappe dans les éditeurs pris en charge. La documentation contributeurs de Harper décrit une prise en charge de Google Docs dans son extension Chrome, que le projet qualifie encore de préliminaire (nous ne l\'avons pas testée) ; dans Docs, les réécritures par LLM restent sélectionner → réécrire → coller.',
+          '**Pour des soulignements inline, ajoutez un correcteur à règles.** Harper (local, anglais uniquement) et un serveur LanguageTool auto-hébergé soulignent les erreurs pendant la frappe dans les éditeurs pris en charge. La documentation contributeurs de Harper décrit une prise en charge de Google Docs dans son extension Chrome, que le projet qualifie encore de préliminaire (nous ne l\'avons pas testée) ; dans Docs, les réécritures par LLM restent sélectionner → réécrire → coller. Sur Mac, la bêta de Harper Desktop étend les soulignements aux champs de texte d\'autres apps.',
           '**Le coût est un argument secondaire.** Grammarly Pro coûte 12 $/mois en facturation annuelle (30 $ au mois) ; Notion AI fait désormais partie de l\'offre Business (environ 20 $/utilisateur/mois) au lieu d\'être un add-on séparé. L\'équivalent LLM local est gratuit après le coût matériel unique.',
-          '**La mise en place prend environ 20 minutes.** Installation d\'Ollama + téléchargement du modèle + configuration du plugin Obsidian : une configuration ponctuelle.',
+          '**La mise en place ne se fait qu’une fois.** Installation d\'Ollama + téléchargement du modèle + configuration du plugin Obsidian : une configuration ponctuelle.',
         ],
       },
       quickFacts: {
@@ -2140,7 +2208,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Faits rapides',
         items: [
           '**Coût Grammarly :** Free (100 requêtes IA/mois), Pro 12 $/mois en facturation annuelle, 30 $ au mois (2 000 requêtes IA/mois), Enterprise sur devis.',
-          '**Coût Notion AI :** inclus dans l\'offre Business (environ 20 $/utilisateur/mois, facturation annuelle) ; les offres Free et Plus n\'ont qu\'un essai.',
+          '**Coût Notion AI :** inclus dans l\'offre Business (environ 20 $/utilisateur/mois, facturation annuelle) ; les offres Free et Plus n\'ont qu\'un essai. En facturation mensuelle, Business coûte 24 $ par utilisateur.',
           '**Coût LLM local :** gratuit (modèles open source + Ollama) — uniquement l\'électricité.',
           '**Modèles pour démarrer :** Qwen3.5 4B (`qwen3.5:4b`) ou Phi-4 Mini (`phi4-mini`) sur 8 Go ; Gemma 4 12B (`gemma4:12b`) sur 16 Go ; Qwen3.8 27B (`qwen3.8:27b`) à partir de 24 Go.',
           '**Confidentialité Grammarly :** la section 7.2 des conditions d\'utilisation accorde une licence sur vos contenus pour exploiter, améliorer et développer les services de Grammarly.',
@@ -2170,7 +2238,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Fonctionnalité': 'Détection de ton', 'Grammarly': 'Automatique, tons nommés', 'Équivalent LLM local': 'Ton cible indiqué dans le prompt', 'Écart': 'Nécessite une consigne de ton explicite' },
           { 'Fonctionnalité': 'Extension navigateur', 'Grammarly': 'Fonctionne dans Gmail, Google Docs, champs navigateur', 'Équivalent LLM local': 'Copier-coller, raccourci ou app latérale', 'Écart': 'Pas d\'intégration native au navigateur' },
           { 'Fonctionnalité': 'Notion AI : rédaction', 'Grammarly': 'Sans objet', 'Équivalent LLM local': 'Obsidian + plugin Copilot → Ollama', 'Écart': 'Pas intégré dans l\'UI de Notion ; app séparée' },
-          { 'Fonctionnalité': 'Notion AI : Q&R sur les notes', 'Grammarly': 'Sans objet', 'Équivalent LLM local': 'Obsidian Smart Connections → Ollama', 'Écart': 'Coffre Obsidian requis ; pas de recherche dans Notion' },
+          { 'Fonctionnalité': 'Notion AI : Q&R sur les notes', 'Grammarly': 'Sans objet', 'Équivalent LLM local': 'Obsidian Copilot + Miyo → Ollama', 'Écart': 'Coffre Obsidian requis ; pas de recherche dans Notion' },
         ],
         callouts: [
           {
@@ -2236,7 +2304,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { 'Modèle': 'Phi-4 Mini', 'Tag Ollama': 'phi4-mini', 'Téléchargement': '~2,5 Go', 'Mémoire requise': '8 Go de RAM', 'Idéal pour': 'Corrections simples et rapides ; surtout l\'anglais' },
           { 'Modèle': 'Qwen3.5 4B', 'Tag Ollama': 'qwen3.5:4b', 'Téléchargement': '~3,3–4 Go', 'Mémoire requise': '8 Go de RAM', 'Idéal pour': 'Grammaire seule, courts e-mails, multilingue' },
-          { 'Modèle': 'Gemma 4 E4B', 'Tag Ollama': 'gemma4:e4b', 'Téléchargement': '~6,6–9,5 Go', 'Mémoire requise': '16 Go de RAM', 'Idéal pour': 'Textes multilingues, retouches de style légères' },
+          { 'Modèle': 'Gemma 4 E4B', 'Tag Ollama': 'gemma4:e4b', 'Téléchargement': '~6,6 Go', 'Mémoire requise': '16 Go de RAM', 'Idéal pour': 'Textes multilingues, retouches de style légères' },
           { 'Modèle': 'Gemma 4 12B', 'Tag Ollama': 'gemma4:12b', 'Téléchargement': '~7,7–8 Go', 'Mémoire requise': '16 Go de RAM', 'Idéal pour': 'Réécritures de style et ajustement de ton' },
           { 'Modèle': 'Qwen3.8 27B', 'Tag Ollama': 'qwen3.8:27b', 'Téléchargement': '~18 Go', 'Mémoire requise': '24 Go+ RAM/VRAM', 'Idéal pour': 'Réécritures longues et nuancées' },
         ],
@@ -2268,13 +2336,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Outil': '[LanguageTool](https://dev.languagetool.org/http-server) (auto-hébergé)', 'Type': 'Serveur à règles sur localhost', 'Où ça marche': 'Module navigateur, réglage "Serveur local"', 'Limites': 'Réglage expérimental ; serveur Java à lancer' },
           { 'Outil': '[Page Assist](/fr/local-llms/page-assist-review)', 'Type': 'Barre latérale de chat Ollama', 'Où ça marche': 'Barre latérale Chrome et Firefox', 'Limites': 'Par chat ; collage manuel du résultat' },
           { 'Outil': 'Raccourci + Ollama', 'Type': 'Réécriture LLM du texte sélectionné', 'Où ça marche': 'Toute app, y compris Google Docs', 'Limites': 'Raycast (Pro) ou un script AutoHotkey' },
+          { 'Outil': '[Harper Desktop](https://writewithharper.com/desktop) (bêta)', 'Type': 'À règles, sur l\'appareil, sans LLM', 'Où ça marche': 'Champs de texte de la plupart des apps macOS', 'Limites': 'macOS 14+ uniquement ; anglais seul ; bêta' },
         ],
         items: [
           '**Flux Google Docs :** activez le mode Suggestion dans Docs, sélectionnez un paragraphe, envoyez-le via votre raccourci ou votre barre latérale, puis collez le texte corrigé. Le mode Suggestion garde chaque modification vérifiable.',
-          '**Harper dans Google Docs :** la documentation contributeurs de Harper indique que la prise en charge de Docs a été construite par un contournement, car Docs dessine le texte sur un canvas plutôt que dans un élément de page modifiable, et décrit l\'extension comme encore préliminaire. Nous ne l\'avons pas testée dans Docs — essayez-la d\'abord sur une copie de document.',
-          '**Gmail :** le site de Harper précise que Gmail n\'est pas pris en charge sauf si le correcteur grammatical intégré de Gmail est désactivé. Pour les brouillons d\'e-mails, utilisez le flux sélectionner-réécrire.',
+          '**Harper dans Google Docs :** la fiche Harper du Chrome Web Store cite Google Docs parmi les sites pris en charge. La documentation des contributeurs explique que cela repose sur un contournement, car Docs dessine le texte sur un canevas, et qualifie l\'extension de balbutiante. PromptQuorum ne l\'a pas testée dans Docs ; essayez-la d\'abord sur une copie.',
+          '**Gmail :** PromptQuorum n’a pas testé Harper dans Gmail. Si aucun soulignement n’apparaît, essayez de désactiver le correcteur intégré de Gmail ou passez par sélection et réécriture.',
           '**Meilleure combinaison :** un correcteur à règles pour les soulignements inline dans les éditeurs qu\'il prend en charge, plus un LLM local pour les réécritures, le ton et les synthèses. C\'est l\'équivalent local le plus proche du mélange soulignements + réécriture IA de Grammarly.',
           '**Auto-héberger LanguageTool :** téléchargez le serveur LanguageTool, lancez-le sur localhost, puis choisissez "Serveur local" dans les réglages expérimentaux du module navigateur. Le serveur n\'est accessible que depuis votre machine, sauf si vous le démarrez avec l\'option publique.',
+          '**Soulignements dans les apps Mac :** Harper Desktop est une bêta gratuite pour macOS 14 et plus qui souligne les erreurs dans les champs de texte ; Gmail, Notion, Slack et Obsidian figurent parmi les apps citées. Elle fonctionne sur le Mac sans LLM et ne vérifie que l\'anglais. PromptQuorum ne l\'a pas testée.',
         ],
         callouts: [
           {
@@ -2289,19 +2359,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**Obsidian avec un backend Ollama local est l\'équivalent fonctionnel le plus proche de Notion AI pour les preneurs de notes et travailleurs du savoir.** Il ne reproduit pas la structure de bases de Notion, mais pour la rédaction de documents et les Q&R sur vos notes, la capacité est équivalente — avec tout le traitement en local.',
         image: '/images/replace-grammarly-notion-ai-with-local-notion-ai-setup-flow-en.svg',
-        imageCaption: 'Configuration du remplacement de Notion AI dans Obsidian : installez Ollama et téléchargez un modèle, installez Obsidian, ajoutez le plugin Copilot pointant vers localhost:11434, ajoutez Smart Connections pour les questions-réponses sur tout le coffre, puis rédigez des documents et interrogez vos notes entièrement en local.',
+        imageCaption: 'Remplacer Notion AI dans Obsidian : installez Ollama et téléchargez un modèle, installez Obsidian, ajoutez le plugin Copilot avec Ollama comme fournisseur, ajoutez au besoin Miyo pour la recherche sémantique dans le coffre, puis rédigez et interrogez vos notes sur votre machine.',
         items: [
           '**Installer Obsidian** depuis [obsidian.md](https://obsidian.md). Gratuit en usage personnel et professionnel. Créez un coffre pour vos notes — c\'est le répertoire que les plugins IA indexeront.',
-          '**Installer le plugin Copilot** (Plugins communautaires → rechercher "Copilot" ; voir le [test de Copilot for Obsidian](/fr/power-local-llm/copilot-for-obsidian-review)). Dans les paramètres du plugin, sélectionnez "Ollama" comme fournisseur LLM, indiquez `http://localhost:11434` comme URL de base et choisissez votre modèle. Copilot ajoute une barre latérale de chat dans Obsidian où vous pouvez poser des questions et générer du contenu dans le contexte de la note courante.',
-          '**Installer le plugin Smart Connections** pour les Q&R sur tout le coffre. Smart Connections indexe vos notes en embeddings avec un modèle d\'embedding local et permet de poser des questions qui récupèrent les notes pertinentes avant l\'envoi au LLM. C\'est le remplacement direct du "interroge mes notes" de Notion AI.',
-          '**Rédaction de documents :** dans le chat Copilot, tapez "Rédige un [type de document] sur [sujet] à partir de ces notes : [coller les points clés]". Le plugin inclut le contexte de la note courante automatiquement. La sortie apparaît dans le chat ; copiez-la dans la note.',
-          '**Expansion de contenu :** sélectionnez un plan en puces dans la note, ouvrez la palette de commandes Copilot et utilisez "Étendre la sélection" — le modèle convertit le plan en prose dans le registre d\'écriture de la note.',
-          '**Génération de revue hebdomadaire :** "Résume mes notes de la semaine au format revue hebdomadaire : succès, blocages, prochaines actions." Smart Connections récupère les notes des 7 derniers jours et les transmet automatiquement au LLM.',
+          '**Installer le plugin Copilot** (Modules complémentaires → rechercher « Copilot » ; voir le [test de Copilot pour Obsidian](/fr/power-local-llm/copilot-for-obsidian-review)). Dans Settings → Copilot → BYOK, choisissez Add a provider → Ollama ; l\'adresse locale est `http://localhost:11434/v1`. Sélectionnez ensuite votre modèle dans le volet de discussion. Un modèle local ne demande pas de licence Copilot ; les modèles hébergés par Copilot et les outils payants envoient leurs données à l\'éditeur, Brevilabs.',
+          '**Ajouter la recherche dans le coffre pour interroger vos notes.** Copilot 4 a déplacé la recherche sémantique vers [Miyo](https://miyo.md), une application de recherche locale distincte : connectez-la dans Settings → Copilot → Miyo, puis demandez ce que vous avez écrit sur un sujet ; les extraits correspondants sont transmis à votre modèle. Le plugin Smart Connections trouve toujours les notes liées avec un modèle d\'embeddings local intégré, mais son noyau gratuit ne comprend plus de discussion.',
+          '**Rédaction de documents :** dans la discussion Copilot, écrivez « Rédige un [type de document] sur [sujet] à partir de ces notes : [collez les points clés] ». Joignez ou nommez la note courante pour qu\'elle serve de contexte, puis copiez le résultat dans la note.',
+          '**Développement du contenu :** sélectionnez un plan à puces et demandez à la discussion d\'en faire un texte suivi dans le même registre, ou enregistrez cette consigne comme commande Copilot personnalisée.',
+          '**Bilan hebdomadaire :** « Résume ces notes de la semaine en réussites, blocages et prochaines actions. » Indiquez les notes ou le dossier et vérifiez quelles notes la réponse a utilisées avant de vous y fier.',
         ],
         snippetBlocks: [
           {
             type: 'one-sentence',
-            text: 'Obsidian avec le plugin Copilot ou Smart Connections pointé sur une instance Ollama locale remplace Notion AI pour la rédaction, l\'expansion de contenu et les Q&R sur les notes — avec un traitement entièrement local et sans transmission de contenu à un serveur externe.',
+            text: 'Obsidian avec le plugin Copilot pointé sur une instance Ollama locale remplace Notion AI pour la rédaction, l\'expansion de contenu et les Q&R sur les notes — avec un traitement entièrement local et sans transmission de contenu à un serveur externe.',
           },
           {
             type: 'plain-terms',
@@ -2387,7 +2457,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Licence de données Grammarly :** selon la section 7.2 des [conditions d\'utilisation de Grammarly](https://www.grammarly.com/terms), vous restez propriétaire de vos contenus mais accordez à Grammarly une licence mondiale, non exclusive et libre de redevance pour les utiliser à des fins déterminées, notamment exploiter, fournir et améliorer ses services et développer de nouveaux produits ou fonctionnalités. Les conditions indiquent aussi qu\'accepter ou rejeter des suggestions peut contribuer à entraîner son moteur de suggestions. Grammarly affirme que ses partenaires LLM n\'ont pas le droit d\'utiliser les données clients pour entraîner leurs modèles.',
           '**Flux de données Notion AI :** Notion achemine les requêtes d\'IA vers un ensemble de fournisseurs de modèles (la liste actuelle figure sur sa page des sous-traitants). Notion indique que, par défaut, ni lui ni ses fournisseurs d\'IA n\'utilisent les données clients pour entraîner des modèles. L\'offre Enterprise prévoit une rétention zéro des données chez les fournisseurs de LLM ; pour les autres offres, les fournisseurs conservent les données jusqu\'à 30 jours.',
-          '**Flux de données LLM local :** aucune transmission externe. Ollama écoute sur localhost par défaut et l\'inférence n\'établit aucune connexion sortante. Les poids du modèle sont des fichiers statiques sur disque ; votre texte est traité en mémoire.',
+          '**Flux de données LLM local :** aucune transmission externe. Ollama écoute sur localhost par défaut et l\'inférence n\'établit aucune connexion sortante. Les poids du modèle sont des fichiers statiques sur disque ; votre texte est traité en mémoire. Ollama propose aussi des modèles hébergés en ligne (étiquettes marquées cloud), qui envoient les requêtes à son service ; écartez-les si le texte doit rester sur votre machine.',
           '**RGPD et secret professionnel :** les professionnels du droit, de la santé et toute personne soumise à des obligations de confidentialité devraient vérifier les protections contractuelles avant d\'utiliser Grammarly ou Notion AI pour des contenus liés à des clients. Un LLM local écarte la question du sous-traitant tiers, puisqu\'aucune donnée ne quitte la machine.',
           '**Télémétrie :** les outils cloud collectent des données d\'usage et d\'interaction en plus du texte lui-même. Les apps locales diffèrent — vérifiez les réglages de télémétrie de chacune et, si vous avez besoin d\'une assurance de niveau audit, surveillez vous-même le trafic sortant.',
         ],
@@ -2402,12 +2472,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'cost',
         title: 'Comparatif des coûts',
         content:
-          '**Remplacer les deux outils supprime l\'abonnement Grammarly et la part IA de l\'offre Notion.** La mise en place du LLM local est gratuite côté logiciel ; le seul coût récurrent est l\'électricité.',
+          '**Remplacer les deux outils supprime l\'abonnement Grammarly et la part IA de l\'offre Notion.** La mise en place du LLM local est gratuite côté logiciel ; le seul coût récurrent est l\'électricité. La version en euros des pages de tarifs affiche 12 € pour Grammarly Pro et 19,50 € par poste et par mois pour Notion Business.',
         columns: ['Outil', 'Mensuel', 'Annuel', 'Notes'],
         rows: [
           { 'Outil': '[Grammarly Free](https://www.grammarly.com/plans)', 'Mensuel': '$0', 'Annuel': '$0', 'Notes': '100 requêtes IA/mois ; vérifications de base' },
           { 'Outil': '[Grammarly Pro](https://www.grammarly.com/plans)', 'Mensuel': '$12/mois (annuel)', 'Annuel': '$144/an', 'Notes': '2 000 requêtes IA/mois ; $30/mois en facturation mensuelle' },
-          { 'Outil': '[Notion AI](https://www.notion.com/pricing)', 'Mensuel': 'dans Business (~$20/util.)', 'Annuel': '~$240/util./an', 'Notes': 'Free et Plus : essai seul ; pas d\'add-on séparé' },
+          { 'Outil': '[Notion AI](https://www.notion.com/pricing)', 'Mensuel': 'dans Business (~$20/util.)', 'Annuel': '~$240/util./an', 'Notes': 'Free et Plus : essai seul ; 24 $/util. en facturation mensuelle' },
           { 'Outil': '[Ollama (LLM local)](https://ollama.com)', 'Mensuel': '$0', 'Annuel': '$0', 'Notes': 'Gratuit et open source ; électricité seule' },
           { 'Outil': '[Obsidian (remplacement Notion)](https://obsidian.md)', 'Mensuel': '$0', 'Annuel': '$0', 'Notes': 'Gratuit en usage personnel et professionnel' },
         ],
@@ -2429,6 +2499,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Envoyer des documents complets à un petit modèle.** Les petits modèles dérivent sur les longues entrées. Pour les longs documents, découpez par sections et corrigez chacune indépendamment.',
           '**Attendre d\'un LLM des soulignements inline.** Un LLM répond quand on le sollicite ; il ne surveille pas votre frappe. Pour des soulignements en tapant, ajoutez un correcteur local à règles comme Harper.',
           '**Croire que Notion AI peut utiliser un modèle local.** Notion ne documente pas cette prise en charge ; utilisez l\'API Notion avec Ollama, ou déplacez les notes riches en IA vers une app local-first.',
+          '**Une extension de navigateur reçoit l\'erreur 403 d\'Ollama.** Par défaut, Ollama n\'accepte les requêtes inter-origines que depuis 127.0.0.1 et 0.0.0.0. Ajoutez l\'origine de l\'extension à `OLLAMA_ORIGINS` ; un joker comme `chrome-extension://*` ouvre votre modèle à toutes les extensions installées.',
         ],
       },
       sources: {
@@ -2450,6 +2521,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Bibliothèque de modèles Ollama — [ollama.com/library/gemma4](https://ollama.com/library/gemma4), [ollama.com/library/qwen3.5](https://ollama.com/library/qwen3.5), [ollama.com/library/qwen3.8](https://ollama.com/library/qwen3.8)',
           'Documentation du plugin Obsidian Copilot — [GitHub : logancyang/obsidian-copilot](https://github.com/logancyang/obsidian-copilot)',
           'Plugin Obsidian Smart Connections — [GitHub : brianpetro/obsidian-smart-connections](https://github.com/brianpetro/obsidian-smart-connections)',
+          'Harper Desktop (bêta) — [writewithharper.com/desktop](https://writewithharper.com/desktop)',
+          'Harper sur le Chrome Web Store — [chromewebstore.google.com](https://chromewebstore.google.com/detail/lodbfhdipoipcjmlebjbgmmgekckhpfb)',
+          'Copilot pour Obsidian : recherche dans le coffre et Miyo — [GitHub: obsidian-copilot/docs](https://github.com/logancyang/obsidian-copilot/blob/master/docs/vault-search-and-indexing.md)',
+          'FAQ Ollama (origines autorisées) — [docs.ollama.com/faq](https://docs.ollama.com/faq)',
+          'Extension de navigateur inline-scribe — [GitHub: mk668a/inline-scribe](https://github.com/mk668a/inline-scribe)',
+          'Notion Custom Agents et crédits — [notion.com/blog/introducing-custom-agents](https://www.notion.com/blog/introducing-custom-agents)',
         ],
       },
       faq: {
@@ -2498,11 +2575,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Le plugin Obsidian Copilot envoie-t-il mes notes dans le cloud ?',
-            a: 'Non, lorsqu\'il est configuré pour utiliser une instance Ollama locale. Le plugin prend en charge les LLM cloud (OpenAI, Anthropic) et Ollama local. Quand vous sélectionnez Ollama comme fournisseur LLM et indiquez l\'URL localhost, tout le traitement IA est local. Aucun contenu de note n\'est transmis à l\'extérieur. Vous pouvez le confirmer en surveillant le trafic réseau avec Little Snitch (macOS) ou Wireshark si vous avez besoin d\'une vérification de niveau audit.',
+            a: 'Non, lorsqu\'il est configuré pour utiliser une instance Ollama locale. Le plugin prend en charge les LLM cloud (OpenAI, Anthropic) et Ollama local. Quand vous sélectionnez Ollama comme fournisseur LLM et indiquez l\'URL localhost, tout le traitement IA est local. Aucun contenu de note n\'est transmis à l\'extérieur. Vous pouvez le confirmer en surveillant le trafic réseau avec Little Snitch (macOS) ou Wireshark si vous avez besoin d\'une vérification de niveau audit. Les modèles hébergés par Copilot et les fonctions payantes en ligne sont différents : ils envoient leurs données à Brevilabs. Vérifiez aussi le sélecteur de modèles : Copilot Chat peut proposer des modèles hébergés gratuits dont le fournisseur, selon la documentation, peut journaliser les requêtes.',
           },
           {
             q: 'Puis-je utiliser un LLM local dans Google Docs ou Gmail ?',
-            a: 'Pas directement — nous n\'avons pas trouvé d\'extension navigateur LLM locale qui égale l\'intégration de Grammarly dans les champs de texte du navigateur. Les contournements : (1) sélectionner le texte dans Google Docs, copier, coller dans l\'app IA locale, copier la version corrigée, recoller ; (2) un outil à raccourci qui traite la sélection et la remplace (Raycast avec modèles locaux demande l\'offre Pro ; un script AutoHotkey appelant l\'API Ollama est gratuit) ; (3) une extension Chrome sur mesure qui lit la sélection et appelle l\'API Ollama locale (modèles open source sur GitHub). Aucune n\'égale l\'expérience inline fluide de Grammarly.',
+            a: 'Pas directement — nous n\'avons pas trouvé d\'extension navigateur LLM locale qui égale l\'intégration de Grammarly dans les champs de texte du navigateur. Les contournements : (1) sélectionner le texte dans Google Docs, copier, coller dans l\'app IA locale, copier la version corrigée, recoller ; (2) un outil à raccourci qui traite la sélection et la remplace (Raycast avec modèles locaux demande l\'offre Pro ; un script AutoHotkey appelant l\'API Ollama est gratuit) ; (3) une extension Chrome sur mesure qui lit la sélection et appelle l\'API Ollama locale (modèles open source sur GitHub). Aucune n\'égale l\'expérience inline fluide de Grammarly. Une option open source à essayer est inline-scribe (MIT), une extension Chrome qui vérifie un champ de texte avec Alt+G et permet d\'accepter ou de refuser chaque correction ; elle utilise par défaut le modèle intégré à Chrome et peut être dirigée vers Ollama. PromptQuorum ne l\'a pas testée, ni dans Google Docs.',
           },
           {
             q: 'Cette configuration est-elle conforme HIPAA ou RGPD pour un usage professionnel ?',
@@ -2519,6 +2596,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             q: 'Quel LLM Grammarly utilise-t-il ? Grammarly est-il un LLM ?',
             a: 'Grammarly est un produit d\'écriture, pas un modèle unique. Grammarly ne nomme pas ses modèles sous-jacents sur les pages que nous avons consultées (offres, conditions et sa page d\'IA responsable). Cette page indique que les informations servant à alimenter ses fonctions d\'IA générative sont partagées avec des partenaires LLM et que ces partenaires n\'ont pas le droit d\'utiliser les données clients pour entraîner leurs modèles. Notion AI fonctionne de façon comparable : il s\'appuie sur un ensemble de fournisseurs listés sur sa page des sous-traitants. Des chercheurs ont aussi publié des modèles ouverts d\'édition de texte sous l\'organisation grammarly sur Hugging Face (CoEdIT, de 770M à 11B de paramètres) : ce sont des modèles de recherche, pas le produit lui-même. Ce qui compte pour la confidentialité, c\'est le traitement des données : le texte envoyé à l\'un ou l\'autre produit est traité sur les serveurs de l\'éditeur. Un LLM local évite cela — le texte ne quitte jamais votre machine.',
+          },
+          {
+            q: 'Comment corriger la grammaire d\'un journal intime sans l\'envoyer en ligne ?',
+            a: 'Faites tourner un petit modèle dans Ollama ou LM Studio sur votre ordinateur, par exemple Qwen3.5 4B sur une machine de 8 Go, avec la consigne « Corrige uniquement la grammaire et l\'orthographe. Garde mes mots et mon ton. Ne renvoie que le texte corrigé. » Laissez désactivées les fonctions cloud de l\'application, collez une entrée à la fois et comparez avec l\'original avant de le remplacer. Si le soulignement des fautes de frappe suffit, Harper vérifie sur l\'appareil sans modèle. Des services de synchronisation ou de sauvegarde peuvent tout de même copier le journal hors de votre machine.',
+          },
+          {
+            q: 'Qu\'est-ce qui a changé pour Grammarly et Notion AI en 2026 ?',
+            a: 'Grammarly fait désormais partie de Superhuman, un changement annoncé fin 2025 ; ses conditions désignent Superhuman Platform Inc. (anciennement Grammarly, Inc.) comme fournisseur. Grammarly Pro est affiché à 12 $ par mois en facturation annuelle ou 30 $ au mois. Chez Notion, les Custom Agents consomment des crédits Notion payants depuis le 4 mai 2026, et les postes Business et Enterprise comprennent des crédits mensuels. Nous n\'avons trouvé aucune option documentée pour relier l\'un de ces produits à votre propre modèle local.',
           },
         ],
       },
@@ -2544,7 +2629,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-08',
-    dateModified: '2026-10-19',
+    dateModified: '2026-12-13',
     next_refresh_due: '2027-04-19',
     theme: 'Productivity & Knowledge Tools',
     heroImage: '/images/replace-grammarly-notion-ai-with-local-overview-hero-ja.webp',
@@ -2586,7 +2671,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Ollama 文章修正',
     ],
     leadAnswerBlock:
-      '**Ollamaで動かすローカルLLMは、GrammarlyとNotion AIの中核機能を、テキストをクラウドに送らずに置き換えます。Grammarlyの代替には、プロンプトテンプレート（「次の段落の文法を修正し、文体を改善してください。修正後の本文のみを返してください。」）をQwen3.5 4B以上のモデルに送るだけです。Notion AIの代替には、CopilotプラグインまたはSmart ConnectionsプラグインをOllamaに接続したObsidianで、文書のドラフト作成とメモへのQ&Aを行います。プライバシー上の違いは具体的です。Grammarlyの利用規約（第7.2条）は、サービスの運用と改善のためにコンテンツを使用するライセンスをGrammarlyに付与しており、Notion AIはリクエストを第三者のモデル提供元に送ります。ローカルモデルは同じテキストを自分のハードウェア上で処理します。日常的な文章では差は小さく、差が最も大きいのは2点です。Google DocsやGmailなどブラウザ上のエディタでの入力中リアルタイム校正と、ドメイン特化のスタイル提案です。**',
+      '**Ollamaで動かすローカルLLMは、GrammarlyとNotion AIの中核機能を、テキストをクラウドに送らずに置き換えます。Grammarlyの代替には、プロンプトテンプレート（「次の段落の文法を修正し、文体を改善してください。修正後の本文のみを返してください。」）をQwen3.5 4B以上のモデルに送るだけです。Notion AIの代替には、CopilotプラグインをOllamaに接続したObsidianで、文書のドラフト作成とメモへのQ&Aを行います。プライバシー上の違いは具体的です。Grammarlyの利用規約（第7.2条）は、サービスの運用と改善のためにコンテンツを使用するライセンスをGrammarlyに付与しており、Notion AIはリクエストを第三者のモデル提供元に送ります。ローカルモデルは同じテキストを自分のハードウェア上で処理します。日常的な文章では差は小さく、差が最も大きいのは2点です。Google DocsやGmailなどブラウザ上のエディタでの入力中リアルタイム校正と、ドメイン特化のスタイル提案です。**',
     quickAnswerTop: {
       ja: {
         question: 'ローカルLLMはGrammarlyとNotion AIを置き換えられますか？',
@@ -2595,12 +2680,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         bullets: [
           '文法修正：「文法のみ修正し、修正後の本文のみ返す」というシステムプロンプトがあれば、Qwen3.5 4B以上のどのローカル指示追従モデルでもGrammarlyの中核的な修正用途をカバーできます。',
           '小型モデル：Qwen3.5 4BとPhi-4 Miniは8 GBのマシンに収まります。16 GBでスタイル書き直しを行うならGemma 4 12Bが次の一歩です。',
-          'Notion AI代替：Obsidian + Copilotプラグイン（またはSmart Connectionsプラグイン）をOllamaに接続 — メモへのAI Q&A、文書ドラフト、内容拡張。',
+          'Notion AI代替：Obsidian + CopilotプラグインをOllamaに接続 — メモへのAI Q&A、文書ドラフト、内容拡張。',
           'リアルタイム修正：ローカルLLMはGoogle DocsやGmailで入力中にエラーへ下線を引きません。ホットキー／サイドバーのワークフローを使うか、対応エディタ内のインライン下線にはHarperのようなローカルのルールベースチェッカーを使います。',
           'プライバシー：Grammarlyは利用規約第7.2条でコンテンツのライセンスを得ており、Notion AIはリクエストを第三者のモデル提供元に送ります。ローカルLLMは外部送信なしでローカル処理します。',
           'コスト：Grammarly Proは年払いで月額$12（月払いは$30）、Notion AIはBusinessプランに含まれます（約$20/ユーザー/月）。ローカルLLMはハードウェア費用以降は無料です。',
         ],
-        updatedDate: '2026-10-19',
+        updatedDate: '2026-12-13',
       },
     },
     toc: [
@@ -2627,12 +2712,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         isTldr: true,
         items: [
           '**ローカルLLMはGrammarlyの中核機能（文法、明瞭さ、基本スタイル修正）を置き換えますが、リアルタイムのインライン統合は置き換えません。** ワークフローは「入力中に修正が表示される」から「テキストを選択 → 修正版を取得 → 貼り戻す」へ変わります。完全なプライバシーとのトレードオフとして、多くのユーザーには許容範囲です。',
-          '**Notion AIの置き換えはより完全ですが、Notion AIから離れることを意味します。** Notion AIをローカルモデルに向ける方法は、Notionの公式ドキュメントには記載されていません。Copilotプラグイン（またはSmart Connectionsプラグイン）を入れたObsidianをローカルのOllamaに向けると、文書ドラフト、内容拡張、メモへのAI Q&Aを再現でき、処理はすべてローカルです。Notionに留まる場合は、Notion APIを通じてAIの工程を自分で実行するしかありません。',
+          '**Notion AIの置き換えはより完全ですが、Notion AIから離れることを意味します。** Notion AIをローカルモデルに向ける方法は、Notionの公式ドキュメントには記載されていません。Copilotプラグインを入れたObsidianをローカルのOllamaに向けると、文書ドラフト、内容拡張、メモへのAI Q&Aを再現でき、処理はすべてローカルです。Notionに留まる場合は、Notion APIを通じてAIの工程を自分で実行するしかありません。',
           '**プライバシーの論点は理論ではありません。** Grammarlyの利用規約（第7.2条）は、サービスの運用、改善、開発のためにコンテンツを使用するライセンスをGrammarlyに付与しています。Notion AIはリクエストを第三者のモデル提供元に送ります。Notionは、デフォルトではNotionも提供元も顧客データで学習しないとしています。ローカルLLMは同じテキストをハードウェア上で外部送信なしに処理します。',
           '**文法修正には小型モデルで足ります。** Qwen3.5 4BとPhi-4 Miniは8 GBのマシンに収まり、Gemma 4 12Bは16 GB環境とスタイル書き直しに向きます。文法修正でこれらを順位付けした公開ベンチマークはないため、決める前に自分の段落で2つのモデルを試してください。',
-          '**インライン下線にはルールベースのチェッカーを追加します。** Harper（ローカル、英語のみ）とセルフホストのLanguageToolサーバーは、対応エディタで入力中にエラーへ下線を引きます。Harperのコントリビューター向けドキュメントは、Chrome拡張でのGoogle Docs対応を説明していますが、プロジェクト自身はまだ初期段階としており（当サイトでは未検証）、DocsでのLLMによる書き直しは「選択 → 書き直し → 貼り付け」のままです。',
+          '**インライン下線にはルールベースのチェッカーを追加します。** Harper（ローカル、英語のみ）とセルフホストのLanguageToolサーバーは、対応エディタで入力中にエラーへ下線を引きます。Harperのコントリビューター向けドキュメントは、Chrome拡張でのGoogle Docs対応を説明していますが、プロジェクト自身はまだ初期段階としており（当サイトでは未検証）、DocsでのLLMによる書き直しは「選択 → 書き直し → 貼り付け」のままです。Macでは、ベータ版のHarper Desktopで他のアプリの入力欄にも下線表示を広げられます。',
           '**コストは副次的な論拠です。** Grammarly Proは年払いで月額$12（月払いは$30）。Notion AIは別アドオンではなく、Businessプラン（約$20/ユーザー/月）の一部になりました。ローカルLLM相当は、一度きりのハードウェア費用以降は無料です。',
-          '**セットアップは約20分です。** Ollamaのインストール、モデルのダウンロード、Obsidianプラグインの設定は1回きりです。',
+          '**セットアップは一度だけです。** Ollamaのインストール、モデルのダウンロード、Obsidianプラグインの設定は1回きりです。',
         ],
       },
       quickFacts: {
@@ -2640,7 +2725,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'クイックファクト',
         items: [
           '**Grammarly料金：** 無料（AIプロンプト月100回）、Proは年払いで月額$12、月払いは$30（AIプロンプト月2,000回）、Enterpriseは要見積もり。',
-          '**Notion AI料金：** Businessプランに含まれます（年払いで約$20/ユーザー/月）。FreeプランとPlusプランはトライアルのみ。',
+          '**Notion AI料金：** Businessプランに含まれます（年払いで約$20/ユーザー/月）。FreeプランとPlusプランはトライアルのみ。月払いの場合、Businessは1ユーザー$24です。',
           '**ローカルLLM料金：** 無料（オープンソースモデル + Ollama） — 電気代のみ。',
           '**小型モデルの出発点：** 8 GBではQwen3.5 4B（`qwen3.5:4b`）またはPhi-4 Mini（`phi4-mini`）、16 GBではGemma 4 12B（`gemma4:12b`）、24 GB以上ではQwen3.8 27B（`qwen3.8:27b`）。',
           '**Grammarlyのプライバシー：** 利用規約第7.2条により、Grammarlyのサービスの運用、改善、開発のためにコンテンツのライセンスが付与されます。',
@@ -2670,7 +2755,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '機能': 'トーン検出', 'Grammarly': '自動、トーン名付き', 'ローカルLLMでの相当': 'プロンプトでトーン指定', 'ギャップ': '明示的なトーン指示が必要' },
           { '機能': 'ブラウザ拡張', 'Grammarly': 'Gmail、Google Docs、ブラウザ欄で動作', 'ローカルLLMでの相当': 'コピペ、ホットキー、サイドバーアプリ', 'ギャップ': 'ブラウザ統合なし' },
           { '機能': 'Notion AI：ドラフト作成', 'Grammarly': '対象外', 'ローカルLLMでの相当': 'Obsidian + Copilot → Ollama', 'ギャップ': 'Notion UI外、別アプリ' },
-          { '機能': 'Notion AI：メモへのQ&A', 'Grammarly': '対象外', 'ローカルLLMでの相当': 'Obsidian Smart Connections → Ollama', 'ギャップ': 'Vaultが必要、Notion DB検索なし' },
+          { '機能': 'Notion AI：メモへのQ&A', 'Grammarly': '対象外', 'ローカルLLMでの相当': 'Obsidian Copilot + Miyo → Ollama', 'ギャップ': 'Vaultが必要、Notion DB検索なし' },
         ],
         callouts: [
           {
@@ -2736,7 +2821,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { 'モデル': 'Phi-4 Mini', 'Ollamaタグ': 'phi4-mini', 'ダウンロード': '~2.5 GB', '対応環境': '8 GB RAM', '向いている用途': '高速で簡単な修正、主に英語' },
           { 'モデル': 'Qwen3.5 4B', 'Ollamaタグ': 'qwen3.5:4b', 'ダウンロード': '~3.3–4 GB', '対応環境': '8 GB RAM', '向いている用途': '文法のみの修正、短いメール、多言語' },
-          { 'モデル': 'Gemma 4 E4B', 'Ollamaタグ': 'gemma4:e4b', 'ダウンロード': '~6.6–9.5 GB', '対応環境': '16 GB RAM', '向いている用途': '多言語テキスト、軽いスタイル編集' },
+          { 'モデル': 'Gemma 4 E4B', 'Ollamaタグ': 'gemma4:e4b', 'ダウンロード': '~6.6 GB', '対応環境': '16 GB RAM', '向いている用途': '多言語テキスト、軽いスタイル編集' },
           { 'モデル': 'Gemma 4 12B', 'Ollamaタグ': 'gemma4:12b', 'ダウンロード': '~7.7–8 GB', '対応環境': '16 GB RAM', '向いている用途': 'スタイル書き直し、トーン調整' },
           { 'モデル': 'Qwen3.8 27B', 'Ollamaタグ': 'qwen3.8:27b', 'ダウンロード': '~18 GB', '対応環境': '24 GB以上 RAM/VRAM', '向いている用途': '長く繊細な書き直し' },
         ],
@@ -2768,13 +2853,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'ツール': '[LanguageTool](https://dev.languagetool.org/http-server)（セルフホスト）', '種類': 'localhost上のルールベースサーバー', '動作する場所': 'ブラウザ拡張の「ローカルサーバー」設定', '制限': '実験的な設定、Javaサーバーが必要' },
           { 'ツール': '[Page Assist](/ja/local-llms/page-assist-review)', '種類': 'Ollamaチャットのサイドバー', '動作する場所': 'ChromeとFirefoxのサイドバー', '制限': 'チャット形式、結果は自分で貼り戻す' },
           { 'ツール': 'ホットキー + Ollama', '種類': '選択テキストのLLM書き直し', '動作する場所': 'Google Docsを含む任意のアプリ', '制限': 'Raycast（Pro）またはAutoHotkeyスクリプト' },
+          { 'ツール': '[Harper Desktop](https://writewithharper.com/desktop)（ベータ）', '種類': 'ルールベース、端末内、LLM不要', '動作する場所': 'macOSのほとんどのアプリの入力欄', '制限': 'macOS 14以降のみ。英語のみ。ベータ版' },
         ],
         items: [
           '**Google Docsのワークフロー：** Docsで「提案」モードをオンにし、段落を選択してホットキーまたはサイドバーに送り、修正後のテキストを貼り付けます。提案モードなら、すべての変更を確認できます。',
-          '**Google DocsでのHarper：** Harperのコントリビューター向けドキュメントによると、Docsはテキストを編集可能なページ要素ではなくキャンバスに描画するため、Docs対応は回避策で実現されており、拡張はまだ初期段階とされています。当サイトではDocsで未検証です。まずドキュメントのコピーで試してください。',
-          '**Gmail：** Harperのサイトによると、Gmailは、Gmail内蔵の文法チェッカーをオフにしない限り非対応です。メールの下書きには、選択して書き直すワークフローを使ってください。',
+          '**Google DocsでのHarper：**Chrome ウェブストアの掲載ページは対応サイトとしてGoogle Docsを挙げています。一方、開発者向け文書によると、Docsは文字をcanvasに描画するため回避策で対応しており、拡張機能は初期段階と説明されています。PromptQuorumはDocsで検証していません。まず文書のコピーで試してください。',
+          '**Gmail：**PromptQuorumはGmailでのHarperを検証していません。下線が表示されない場合は、Gmail内蔵の文法チェックをオフにするか、選択して書き換える方法を使ってください。',
           '**最適な組み合わせ：** 対応エディタでのインライン下線にはルールベースのチェッカー、書き直し・トーン・要約にはローカルLLM。これが、Grammarlyの「下線 + AI書き直し」という組み合わせに最も近いローカル構成です。',
           '**LanguageToolのセルフホスト：** LanguageToolサーバーをダウンロードしてlocalhostで起動し、ブラウザ拡張の「実験的な設定」で「ローカルサーバー」を選びます。公開オプションを付けて起動しない限り、サーバーには自分のマシンからのみ接続できます。',
+          '**Macの各アプリで下線表示：**Harper DesktopはmacOS 14以降向けの無料ベータ版で、入力欄の誤りに下線を引きます。対応アプリとしてGmail、Notion、Slack、Obsidianなどを挙げています。LLMを使わずMac上で動作し、対象は英語のみです。PromptQuorumは検証していません。',
         ],
         callouts: [
           {
@@ -2789,19 +2876,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**ローカルOllamaバックエンドのObsidianは、メモ取りやナレッジワーカー向けにNotion AIに最も近い機能等価物です。** Notionのデータベース構造は再現しませんが、文書ドラフトとメモへのAI Q&Aは同等の能力で、すべての処理がローカルです。',
         image: '/images/replace-grammarly-notion-ai-with-local-notion-ai-setup-flow-en.svg',
-        imageCaption: 'ObsidianでのNotion AI代替セットアップ：Ollamaをインストールしてモデルをダウンロード、Obsidianをインストール、localhost:11434を指すCopilotプラグインを追加、Vault全体のQ&A用にSmart Connectionsを追加し、その後は完全にローカルで文書を作成しメモを検索します。',
+        imageCaption: 'ObsidianでのNotion AI代替手順：Ollamaをインストールしてモデルを取得し、Obsidianを導入、Ollamaをプロバイダーにした Copilot プラグインを追加します。Vault全体を意味で検索したい場合はMiyoを追加し、自分のマシン上で文書作成とメモ検索を行います。',
         items: [
           '**Obsidianをインストール**：[obsidian.md](https://obsidian.md)から。個人利用・業務利用ともに無料です。メモ用のVault（保管庫）を作成します — AIプラグインがインデックスする対象ディレクトリです。',
-          '**Copilotプラグインをインストール**：（Community Plugins → 「Copilot」を検索。[Copilot for Obsidianレビュー](/ja/power-local-llm/copilot-for-obsidian-review)を参照）。プラグイン設定でLLMプロバイダに「Ollama」を選び、ベースURLに`http://localhost:11434`を入力、モデルを選択します。Copilotは、現在のメモ文脈で質問や生成ができるチャットサイドバーをObsidianに追加します。',
-          '**Smart Connectionsプラグインをインストール**：Vault全体のQ&A用。Smart Connectionsはローカル埋め込みモデルで全メモを埋め込みインデックス化し、関連メモを取り出してからLLMに渡します。Notion AIの「メモに質問する」の直接的な代替です。',
-          '**ドラフト作成：** Copilotチャットで「次のメモから[文書タイプ]を[テーマ]について作成：[要点を貼り付け]」と入力。プラグインは現在のメモ文脈を自動で含めます。出力はチャットに表示されるので、メモにコピペします。',
-          '**内容拡張：** メモ内の箇条書きを選択し、Copilotコマンドパレットで「Expand selection」を実行 — モデルがメモの執筆レジスターで散文に変換します。',
-          '**週次レビュー生成：** 「今週分のメモを週次レビュー形式で要約：成果、ブロッカー、次のアクション」。Smart Connectionsが直近7日のメモを取得し、自動でLLMに渡します。',
+          '**Copilotプラグインをインストール**（コミュニティプラグインで「Copilot」を検索。[Copilot for Obsidianのレビュー](/ja/power-local-llm/copilot-for-obsidian-review)も参照）。Settings → Copilot → BYOK で Add a provider → Ollama を選びます。ローカルのアドレスは `http://localhost:11434/v1` です。その後、チャットのサイドバーでモデルを選択します。ローカルモデルにCopilotのライセンスは不要です。Copilotがホストするモデルや有料ツールは、入力を開発元のBrevilabsに送信します。',
+          '**メモについて質問するためのVault検索を追加する。** Copilot 4では意味検索が別アプリのローカル検索ツール [Miyo](https://miyo.md) に移りました。Settings → Copilot → Miyo で接続し、「このテーマについて何を書いたか」と尋ねると、該当箇所がモデルに渡されます。Smart Connectionsプラグインは内蔵のローカル埋め込みモデルで関連メモを探せますが、無料の本体にはチャット機能がなくなりました。',
+          '**文書のドラフト作成：**Copilotのチャットに「次のメモをもとに［テーマ］の［文書の種類］を作成してください：［要点を貼り付け］」と入力します。現在のメモを添付するか名前を指定して文脈に含め、結果をメモにコピーします。',
+          '**内容の拡張：**箇条書きのアウトラインを選択し、同じ文体の文章にするようチャットに依頼します。この指示をCopilotのカスタムコマンドとして保存すると再利用できます。',
+          '**週次レビュー：**「今週のメモを成果、障害、次の行動にまとめてください」。対象のメモやフォルダーを指定し、回答がどのメモを使ったかを確認してから利用してください。',
         ],
         snippetBlocks: [
           {
             type: 'one-sentence',
-            text: 'ローカルOllamaに接続したObsidian + CopilotプラグインまたはSmart Connectionsプラグインで、Notion AIの文書ドラフト、内容拡張、メモQ&Aを置き換えられます — すべての処理はローカルで、外部サーバーへの送信はありません。',
+            text: 'ローカルOllamaに接続したObsidian + Copilotプラグインで、Notion AIの文書ドラフト、内容拡張、メモQ&Aを置き換えられます — すべての処理はローカルで、外部サーバーへの送信はありません。',
           },
           {
             type: 'plain-terms',
@@ -2887,7 +2974,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Grammarlyのデータライセンス：** [Grammarlyの利用規約](https://www.grammarly.com/terms)第7.2条のもとでは、コンテンツの所有権はユーザーに残りますが、サービスの運用・提供・改善や新しい製品・機能の開発など、定められた目的のために使用する、全世界・非独占・無償のライセンスをGrammarlyに付与します。また規約には、提案の承認や拒否が提案エンジンの学習に役立つ場合があると記載されています。Grammarlyは、LLMパートナーが顧客データを自社モデルの学習に使用することは認められていないとしています。',
           '**Notion AIのデータフロー：** NotionはAIリクエストを複数のモデル提供元に振り分けています（現在の一覧はサブプロセッサーのページにあります）。Notionは、デフォルトではNotionもAI提供元も顧客データでモデルを学習しないとしています。Enterpriseでは、LLM提供元とのゼロデータ保持を提供します。それ以外のプランでは、提供元が最大30日間データを保持します。',
-          '**ローカルLLMのデータフロー：** 外部送信なし。Ollamaはデフォルトでlocalhostで待ち受け、推論中に外部への接続は発生しません。モデルの重みはディスク上の静的ファイルで、テキストはメモリ内で処理されます。',
+          '**ローカルLLMのデータフロー：** 外部送信なし。Ollamaはデフォルトでlocalhostで待ち受け、推論中に外部への接続は発生しません。モデルの重みはディスク上の静的ファイルで、テキストはメモリ内で処理されます。Ollamaにはクラウドで動くモデル（cloudと付くタグ）もあり、入力はOllamaのサービスに送られます。文章を端末内に留める必要がある場合は選ばないでください。',
           '**GDPR／職業上の守秘義務への影響：** 弁護士、医療従事者、その他守秘義務を負う方は、クライアント関連の内容にGrammarlyやNotion AIを使う前に、契約上の保護を確認してください。ローカルLLMはデータがマシンの外に出ないため、第三者処理者の論点を回避できます。',
           '**テレメトリ：** クラウドツールは、テキスト自体に加えて利用状況や操作データも収集します。ローカルアプリは異なります — 各アプリのテレメトリ設定を確認し、監査レベルの確実性が必要なら、送信トラフィックを自分で監視してください。',
         ],
@@ -2907,7 +2994,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { 'ツール': '[Grammarly Free](https://www.grammarly.com/plans)', '月額': '$0', '年額': '$0', '備考': 'AIプロンプト月100回、基本チェック' },
           { 'ツール': '[Grammarly Pro](https://www.grammarly.com/plans)', '月額': '$12/月（年払い）', '年額': '$144/年', '備考': 'AIプロンプト月2,000回、月払いは月$30' },
-          { 'ツール': '[Notion AI](https://www.notion.com/pricing)', '月額': 'Businessに含む（約$20/ユーザー）', '年額': '約$240/ユーザー/年', '備考': 'Free・Plusはトライアルのみ、単独アドオンなし' },
+          { 'ツール': '[Notion AI](https://www.notion.com/pricing)', '月額': 'Businessに含む（約$20/ユーザー）', '年額': '約$240/ユーザー/年', '備考': 'Free・Plusはトライアルのみ。月払いは$24/ユーザー' },
           { 'ツール': '[Ollama（ローカルLLM）](https://ollama.com)', '月額': '$0', '年額': '$0', '備考': '無料・オープンソース、電気代のみ' },
           { 'ツール': '[Obsidian（Notion代替）](https://obsidian.md)', '月額': '$0', '年額': '$0', '備考': '個人利用・業務利用とも無料' },
         ],
@@ -2929,6 +3016,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**小さなモデルに長文書を送る。** 小型モデルは長い入力で精度が落ちます。長い文書はセクションに分けて、それぞれ個別に修正してください。',
           '**LLMにインライン下線を期待する。** LLMは依頼されたときに答えるもので、入力を監視しません。入力中の下線が欲しければ、Harperのようなルールベースのローカルチェッカーを追加してください。',
           '**Notion AIがローカルモデルを使えると思い込む。** Notionは対応を公式に記載していません。Notion APIとOllamaを組み合わせるか、AI負荷の高いメモをローカルファーストのアプリに移してください。',
+          '**ブラウザ拡張がOllamaから403エラーを受ける。** Ollamaは既定で127.0.0.1と0.0.0.0からのクロスオリジン要求のみを受け付けます。拡張機能のオリジンを `OLLAMA_ORIGINS` に追加してください。`chrome-extension://*` のようなワイルドカードは、インストール済みのすべての拡張機能にモデルへの接続を許可します。',
         ],
       },
       sources: {
@@ -2950,6 +3038,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Ollamaモデルライブラリ — [ollama.com/library/gemma4](https://ollama.com/library/gemma4)、[ollama.com/library/qwen3.5](https://ollama.com/library/qwen3.5)、[ollama.com/library/qwen3.8](https://ollama.com/library/qwen3.8)',
           'Obsidian Copilotプラグイン ドキュメント — [GitHub: logancyang/obsidian-copilot](https://github.com/logancyang/obsidian-copilot)',
           'Obsidian Smart Connectionsプラグイン — [GitHub: brianpetro/obsidian-smart-connections](https://github.com/brianpetro/obsidian-smart-connections)',
+          'Harper Desktop（ベータ版） — [writewithharper.com/desktop](https://writewithharper.com/desktop)',
+          'Chrome ウェブストアの Harper — [chromewebstore.google.com](https://chromewebstore.google.com/detail/lodbfhdipoipcjmlebjbgmmgekckhpfb)',
+          'Copilot for Obsidian：Vault検索とMiyo — [GitHub: obsidian-copilot/docs](https://github.com/logancyang/obsidian-copilot/blob/master/docs/vault-search-and-indexing.md)',
+          'Ollama FAQ（許可するオリジン） — [docs.ollama.com/faq](https://docs.ollama.com/faq)',
+          'ブラウザ拡張 inline-scribe — [GitHub: mk668a/inline-scribe](https://github.com/mk668a/inline-scribe)',
+          'Notion Custom Agents とクレジット — [notion.com/blog/introducing-custom-agents](https://www.notion.com/blog/introducing-custom-agents)',
         ],
       },
       faq: {
@@ -2998,11 +3092,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Obsidian Copilotプラグインはメモをクラウドに送りますか？',
-            a: 'ローカルOllamaインスタンスを使うよう設定すれば送りません。プラグインはクラウドLLM（OpenAI、Anthropic）とローカルOllamaの両方に対応します。LLMプロバイダにOllamaを選び、localhost URLを入力すると、AI処理はすべてローカルで行われます。メモ内容は外部に送信されません。監査レベルの確認が必要なら、Little Snitch（macOS）やWiresharkでネットワークトラフィックを観察して検証できます。',
+            a: 'ローカルOllamaインスタンスを使うよう設定すれば送りません。プラグインはクラウドLLM（OpenAI、Anthropic）とローカルOllamaの両方に対応します。LLMプロバイダにOllamaを選び、localhost URLを入力すると、AI処理はすべてローカルで行われます。メモ内容は外部に送信されません。監査レベルの確認が必要なら、Little Snitch（macOS）やWiresharkでネットワークトラフィックを観察して検証できます。Copilotがホストするモデルや有料のクラウド機能は別で、入力はBrevilabsに送信されます。モデル選択欄も確認してください。Copilot Chatには無料のホスト型モデルが表示される場合があり、その提供元が入力を記録する可能性があると文書に注意書きがあります。',
           },
           {
             q: 'Google DocsやGmailでローカルLLMを使えますか？',
-            a: '直接は使えません — ブラウザのテキストフィールドにおけるGrammarlyの統合に匹敵するローカルLLMブラウザ拡張は見つかりませんでした。回避策：（1）Google Docsでテキストを選択しコピー、ローカルAIアプリに貼り付け、修正版をコピーしGoogle Docsに戻す；（2）選択テキストを処理して置換するホットキーツール（Raycastでローカルモデルを使うにはProが必要。Ollama APIを呼ぶAutoHotkeyスクリプトは無料）；（3）選択テキストを読み取りローカルOllama APIを呼ぶカスタムChrome拡張（GitHubにオープンソーステンプレートあり）。いずれもGrammarlyのシームレスなインライン体験には及びません。',
+            a: '直接は使えません — ブラウザのテキストフィールドにおけるGrammarlyの統合に匹敵するローカルLLMブラウザ拡張は見つかりませんでした。回避策：（1）Google Docsでテキストを選択しコピー、ローカルAIアプリに貼り付け、修正版をコピーしGoogle Docsに戻す；（2）選択テキストを処理して置換するホットキーツール（Raycastでローカルモデルを使うにはProが必要。Ollama APIを呼ぶAutoHotkeyスクリプトは無料）；（3）選択テキストを読み取りローカルOllama APIを呼ぶカスタムChrome拡張（GitHubにオープンソーステンプレートあり）。いずれもGrammarlyのシームレスなインライン体験には及びません。試せるオープンソースの選択肢にinline-scribe（MIT）があります。Alt+Gで入力欄を校正し、修正を一つずつ承認または却下できるChrome拡張です。既定ではChrome内蔵モデルを使い、Ollamaにも切り替えられます。PromptQuorumはGoogle Docsを含め検証していません。',
           },
           {
             q: 'このセットアップはHIPAAやGDPRに業務上適合しますか？',
@@ -3019,6 +3113,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             q: 'GrammarlyはどのLLMを使っていますか？GrammarlyはLLMですか？',
             a: 'Grammarlyは単一のモデルではなく、ライティング製品です。確認したページ（プラン、利用規約、責任あるAIのページ）では、Grammarlyは基盤となるモデル名を公表していません。責任あるAIのページには、生成AI機能を動かすために使われる情報はLLMパートナーと共有され、それらのパートナーは顧客データを自社モデルの学習に使用することを認められていない、と記載されています。Notion AIも同様で、サブプロセッサーのページに掲載された複数の提供元を使っています。研究者も、Hugging FaceのgrammarlyオーガニゼーションでオープンなテキストエディティングモデルCoEdIT（7億7,000万〜110億パラメータ）を公開していますが、これは研究モデルであり、製品そのものではありません。プライバシー上重要なのはデータの扱いです。どちらの製品に送ったテキストも、ベンダーのサーバーで処理されます。ローカルLLMならそれを避けられます — テキストはマシンの外に出ません。',
+          },
+          {
+            q: '日記の文法を外部にアップロードせずに直すには？',
+            a: '自分のパソコンのOllamaやLM Studioで小型モデル（8 GB機ならQwen3.5 4Bなど）を動かし、「文法と綴りだけを直し、言葉づかいと語り口は保って、修正後の本文のみを返してください」と指示します。アプリのクラウド機能はオフにし、1件ずつ貼り付け、置き換える前に原文と比較してください。誤字の下線表示で十分なら、Harperがモデルなしで端末内チェックします。ただし、同期やバックアップのサービスが日記を端末の外へコピーする可能性は残ります。',
+          },
+          {
+            q: '2026年にGrammarlyとNotion AIは何が変わりましたか？',
+            a: 'Grammarlyは現在Superhumanの一部です（2025年後半に発表）。利用規約はSuperhuman Platform Inc.（旧Grammarly, Inc.）を提供者としています。Grammarly Proの表示価格は年払いで月額$12、月払いは$30です。Notionでは2026年5月4日からCustom Agentsが有料のNotionクレジットを消費し、BusinessとEnterpriseの席には月次クレジットが含まれます。どちらの製品も、自分のローカルモデルに接続する方法は確認した文書に見当たりませんでした。',
           },
         ],
       },
@@ -3044,7 +3146,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-08',
-    dateModified: '2026-10-19',
+    dateModified: '2026-12-13',
     next_refresh_due: '2027-04-19',
     theme: 'Productivity & Knowledge Tools',
     heroImage: '/images/replace-grammarly-notion-ai-with-local-overview-hero-zh.webp',
@@ -3086,7 +3188,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Ollama 写作修改',
     ],
     leadAnswerBlock:
-      '**通过 Ollama 运行的本地 LLM 可替代 Grammarly 与 Notion AI 的核心功能，而无需把文本发往云服务。Grammarly 替代：用一条提示词模板（"请修正以下段落的语法并改进文风。仅返回修正后的正文。"）配合 Qwen3.5 4B 及以上的任一模型，即可完成语法与文风修改。Notion AI 替代：在 Obsidian 中安装 Copilot 或 Smart Connections 插件并指向 Ollama，实现文档起草与笔记问答。隐私差异是具体的：Grammarly 服务条款（第 7.2 条）授予其为运营和改进服务而使用您内容的许可，Notion AI 会把请求转发给第三方模型提供方，而本地模型在您自己的硬件上处理同样的文本。日常写作的差距很小，最大的差距集中在两处：Google Docs、Gmail 等浏览器编辑器中的边打字边检查，以及特定领域的文风建议。**',
+      '**通过 Ollama 运行的本地 LLM 可替代 Grammarly 与 Notion AI 的核心功能，而无需把文本发往云服务。Grammarly 替代：用一条提示词模板（"请修正以下段落的语法并改进文风。仅返回修正后的正文。"）配合 Qwen3.5 4B 及以上的任一模型，即可完成语法与文风修改。Notion AI 替代：在 Obsidian 中安装 Copilot 插件并指向 Ollama，实现文档起草与笔记问答。隐私差异是具体的：Grammarly 服务条款（第 7.2 条）授予其为运营和改进服务而使用您内容的许可，Notion AI 会把请求转发给第三方模型提供方，而本地模型在您自己的硬件上处理同样的文本。日常写作的差距很小，最大的差距集中在两处：Google Docs、Gmail 等浏览器编辑器中的边打字边检查，以及特定领域的文风建议。**',
     quickAnswerTop: {
       zh: {
         question: '本地 LLM 能替代 Grammarly 与 Notion AI 吗？',
@@ -3095,12 +3197,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         bullets: [
           '语法修改：任何遵循指令的本地模型，只要带上"仅修正语法、仅返回修改后正文"的系统提示词，即可覆盖 Grammarly 的核心纠错用例。',
           '小模型：Qwen3.5 4B 与 Phi-4 Mini 适合 8 GB 设备；Gemma 4 12B 是 16 GB 设备上做文风改写的进阶之选。',
-          'Notion AI 替代：Obsidian + Copilot 插件（或 Smart Connections 插件）指向 Ollama — 笔记 AI 问答、文档起草、内容扩写。',
+          'Notion AI 替代：Obsidian + Copilot 插件指向 Ollama — 笔记 AI 问答、文档起草、内容扩写。',
           '实时修改：本地 LLM 不会在 Google Docs 或 Gmail 中边打字边划线标错。可用热键/侧栏工作流，或用 Harper 这类本地规则型检查器在受支持的编辑器中获得内联划线。',
           '隐私：Grammarly 依据条款第 7.2 条获得您内容的使用许可；Notion AI 把请求发送给第三方模型提供方。本地 LLM 在本地处理，无外部传输。',
           '成本：Grammarly Pro 年付 $12/月（按月付费 $30）；Notion AI 已并入 Business 套餐（约 $20/用户/月）。本地 LLM 在硬件成本之外免费。',
         ],
-        updatedDate: '2026-10-19',
+        updatedDate: '2026-12-13',
       },
     },
     toc: [
@@ -3127,12 +3229,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         isTldr: true,
         items: [
           '**本地 LLM 替代 Grammarly 的核心功能 — 语法、清晰度、基础文风修改 — 但不替代其实时内联集成。** 工作流从"边打字边出建议"变为"选中文本 → 拿到修改版 → 粘回原处"。对许多人来说，这是换取完整隐私的可接受代价。',
-          '**Notion AI 的替代更完整，但意味着要离开 Notion 的 AI。** Notion 未记载将 Notion AI 指向本地模型的方法。Obsidian 加 Copilot 插件（或 Smart Connections 插件）指向本地 Ollama，可对齐文档起草、内容扩写与笔记 AI 问答 — 全部本地处理。若想留在 Notion 中，只能通过 Notion API 自行运行 AI 这一步。',
+          '**Notion AI 的替代更完整，但意味着要离开 Notion 的 AI。** Notion 未记载将 Notion AI 指向本地模型的方法。Obsidian 加 Copilot 插件指向本地 Ollama，可对齐文档起草、内容扩写与笔记 AI 问答 — 全部本地处理。若想留在 Notion 中，只能通过 Notion API 自行运行 AI 这一步。',
           '**隐私论点不是空谈。** Grammarly 服务条款（第 7.2 条）授予其为运营、改进和开发服务而使用您内容的许可。Notion AI 把请求发送给第三方模型提供方；Notion 表示默认情况下其自身及提供方均不使用客户数据训练模型。本地 LLM 在您的硬件上处理同一文本，无外部传输。',
           '**语法纠错用小模型就够了。** Qwen3.5 4B 与 Phi-4 Mini 适合 8 GB 设备；Gemma 4 12B 适合 16 GB 系统与文风改写。目前没有公开基准为它们的语法纠错能力排名，定下来之前请用自己的段落测试两个模型。',
-          '**想要内联划线，就再加一个规则型检查器。** Harper（本地运行，仅限英文）和自托管的 LanguageTool 服务器可在受支持的编辑器中边打字边划线标错。Harper 的贡献者文档称其 Chrome 扩展支持 Google Docs，但项目仍称该扩展处于早期阶段（我们未测试）；在 Docs 中，LLM 改写仍是"选中 → 改写 → 粘贴"的流程。',
+          '**想要内联划线，就再加一个规则型检查器。** Harper（本地运行，仅限英文）和自托管的 LanguageTool 服务器可在受支持的编辑器中边打字边划线标错。Harper 的贡献者文档称其 Chrome 扩展支持 Google Docs，但项目仍称该扩展处于早期阶段（我们未测试）；在 Docs 中，LLM 改写仍是"选中 → 改写 → 粘贴"的流程。在 Mac 上，测试版 Harper Desktop 可把下划线提示扩展到其他应用的文本框。',
           '**成本是次要论据。** Grammarly Pro 年付 $12/月（按月付费 $30）；Notion AI 现已并入 Business 套餐（约 $20/用户/月），不再是单独的附加项。本地 LLM 方案在一次性硬件成本之后免费。',
-          '**部署约需 20 分钟。** 安装 Ollama、下载模型、配置 Obsidian 插件是一次性工作。',
+          '**只需部署一次。** 安装 Ollama、下载模型、配置 Obsidian 插件是一次性工作。',
         ],
       },
       quickFacts: {
@@ -3140,7 +3242,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '速览事实',
         items: [
           '**Grammarly 价格：** 免费（每月 100 次 AI 提示），Pro 年付 $12/月、按月付费 $30（每月 2,000 次 AI 提示），Enterprise 定制。',
-          '**Notion AI 价格：** 包含在 Business 套餐中（约 $20/用户/月，年付）；Free 与 Plus 套餐仅有试用。',
+          '**Notion AI 价格：** 包含在 Business 套餐中（约 $20/用户/月，年付）；Free 与 Plus 套餐仅有试用。按月付费时，Business 为每用户 $24。',
           '**本地 LLM 价格：** 免费（开源模型 + Ollama） — 仅承担硬件电费。',
           '**小模型起点：** 8 GB 设备用 Qwen3.5 4B（`qwen3.5:4b`）或 Phi-4 Mini（`phi4-mini`）；16 GB 用 Gemma 4 12B（`gemma4:12b`）；24 GB 及以上用 Qwen3.8 27B（`qwen3.8:27b`）。',
           '**Grammarly 隐私：** 服务条款第 7.2 条授权其为运营、改进和开发 Grammarly 服务而使用您的内容。',
@@ -3170,7 +3272,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '功能': '语气检测', 'Grammarly': '自动、命名语气', '本地 LLM 等价做法': '提示词中指定目标语气', '差距': '需要显式语气说明' },
           { '功能': '浏览器扩展', 'Grammarly': '在 Gmail、Google Docs、浏览器字段中工作', '本地 LLM 等价做法': '复制-粘贴、热键或侧栏应用', '差距': '没有原生浏览器集成' },
           { '功能': 'Notion AI：文档起草', 'Grammarly': '不适用', '本地 LLM 等价做法': 'Obsidian + Copilot 插件 → Ollama', '差距': '不内嵌于 Notion UI；为独立应用' },
-          { '功能': 'Notion AI：笔记问答', 'Grammarly': '不适用', '本地 LLM 等价做法': 'Obsidian Smart Connections → Ollama', '差距': '需 Obsidian 仓库；无法搜索 Notion 数据库' },
+          { '功能': 'Notion AI：笔记问答', 'Grammarly': '不适用', '本地 LLM 等价做法': 'Obsidian Copilot + Miyo → Ollama', '差距': '需 Obsidian 仓库；无法搜索 Notion 数据库' },
         ],
         callouts: [
           {
@@ -3236,7 +3338,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { '模型': 'Phi-4 Mini', 'Ollama 标签': 'phi4-mini', '下载大小': '~2.5 GB', '适配内存': '8 GB RAM', '最适合': '快速简单的修改；以英文为主' },
           { '模型': 'Qwen3.5 4B', 'Ollama 标签': 'qwen3.5:4b', '下载大小': '~3.3–4 GB', '适配内存': '8 GB RAM', '最适合': '纯语法修改、短邮件、多语言' },
-          { '模型': 'Gemma 4 E4B', 'Ollama 标签': 'gemma4:e4b', '下载大小': '~6.6–9.5 GB', '适配内存': '16 GB RAM', '最适合': '多语言文本、轻度文风润色' },
+          { '模型': 'Gemma 4 E4B', 'Ollama 标签': 'gemma4:e4b', '下载大小': '~6.6 GB', '适配内存': '16 GB RAM', '最适合': '多语言文本、轻度文风润色' },
           { '模型': 'Gemma 4 12B', 'Ollama 标签': 'gemma4:12b', '下载大小': '~7.7–8 GB', '适配内存': '16 GB RAM', '最适合': '文风改写与语气调整' },
           { '模型': 'Qwen3.8 27B', 'Ollama 标签': 'qwen3.8:27b', '下载大小': '~18 GB', '适配内存': '24 GB+ RAM/VRAM', '最适合': '较长、细腻的改写' },
         ],
@@ -3268,13 +3370,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '工具': '[LanguageTool](https://dev.languagetool.org/http-server)（自托管）', '类型': 'localhost 上的规则型服务器', '适用位置': '浏览器插件的"本地服务器"设置', '限制': '实验性设置；需运行 Java 服务器' },
           { '工具': '[Page Assist](/zh/local-llms/page-assist-review)', '类型': 'Ollama 聊天侧栏', '适用位置': 'Chrome 与 Firefox 侧栏', '限制': '基于聊天；需自行粘贴回结果' },
           { '工具': '热键 + Ollama', '类型': '用 LLM 改写所选文本', '适用位置': '任意应用，含 Google Docs', '限制': 'Raycast（Pro）或 AutoHotkey 脚本' },
+          { '工具': '[Harper Desktop](https://writewithharper.com/desktop)（测试版）', '类型': '基于规则，本机运行，不用 LLM', '适用位置': 'macOS 多数应用的文本框', '限制': '仅限 macOS 14+；仅英语；测试版' },
         ],
         items: [
           '**Google Docs 工作流：** 在 Docs 中开启"建议"模式，选中一段文字，通过热键或侧栏送去处理，再粘贴修改后的正文。"建议"模式会让每一处改动都可供审阅。',
-          '**Harper 在 Google Docs 中：** Harper 的贡献者文档称，Docs 支持是通过变通方式实现的，因为 Docs 把文字绘制在画布上，而不是可编辑的页面元素，并称该扩展仍处于早期阶段。我们未在 Docs 中测试过——请先在文档副本上试用。',
-          '**Gmail：** Harper 的官网指出，除非关闭 Gmail 内置的语法检查器，否则不支持 Gmail。邮件草稿请使用"选中并改写"的工作流。',
+          '**在 Google Docs 中使用 Harper：**其 Chrome 应用商店页面把 Google Docs 列为受支持的网站。贡献者文档则说明，由于 Docs 在画布上绘制文字，这依赖变通方案，并称该扩展仍处于早期阶段。PromptQuorum 未在 Docs 中测试过，请先在文档副本上试用。',
+          '**Gmail：**PromptQuorum 未在 Gmail 中测试过 Harper。如果没有出现下划线，可尝试关闭 Gmail 自带的语法检查，或改用“选中后改写”的流程。',
           '**最佳组合：** 在受支持的编辑器中用规则型检查器做内联划线，再用本地 LLM 做改写、语气与摘要。这是最接近 Grammarly "划线 + AI 改写"组合的本地方案。',
           '**自托管 LanguageTool：** 下载 LanguageTool 服务器，在 localhost 上启动，然后在浏览器插件的"实验性设置"中选择"本地服务器"。除非您用公开选项启动，否则该服务器只能从您自己的机器访问。',
+          '**Mac 应用中的下划线提示：**Harper Desktop 是面向 macOS 14 及以上版本的免费测试版，会在文本框中标出错误，官方列出的应用包括 Gmail、Notion、Slack 和 Obsidian。它不使用 LLM，在 Mac 本机运行，仅检查英语。PromptQuorum 未测试过。',
         ],
         callouts: [
           {
@@ -3289,19 +3393,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**搭配本地 Ollama 后端的 Obsidian，是面向笔记与知识工作者最接近 Notion AI 的功能等价方案。** 它不复刻 Notion 的数据库结构，但在文档起草和笔记 AI 问答上能力相当 — 而且完全本地处理。',
         image: '/images/replace-grammarly-notion-ai-with-local-notion-ai-setup-flow-en.svg',
-        imageCaption: '在 Obsidian 中配置 Notion AI 替代方案：安装 Ollama 并拉取模型，安装 Obsidian，添加指向 localhost:11434 的 Copilot 插件，添加 Smart Connections 以支持全仓库问答，然后完全在本地起草文档并查询笔记。',
+        imageCaption: '在 Obsidian 中替代 Notion AI：安装 Ollama 并拉取模型，安装 Obsidian，添加 Copilot 插件并以 Ollama 作为提供方；如需按语义搜索整个仓库，可再添加 Miyo，然后在自己的电脑上起草和查询笔记。',
         items: [
           '**安装 Obsidian**：从 [obsidian.md](https://obsidian.md) 下载，个人与工作使用均免费。为笔记新建一个仓库（Vault） — 这是 AI 插件将索引的目录。',
-          '**安装 Copilot 插件**（社区插件 → 搜索 "Copilot"；参见 [Copilot for Obsidian 评测](/zh/power-local-llm/copilot-for-obsidian-review)）。在插件设置中将 LLM 提供方选择为 "Ollama"，把基础 URL 设为 `http://localhost:11434` 并选择模型。Copilot 会在 Obsidian 中加入聊天侧栏，可在当前笔记上下文中提问与生成内容。',
-          '**安装 Smart Connections 插件**：用于全仓库问答。Smart Connections 通过本地嵌入模型把所有笔记索引为向量，在向 LLM 发送之前先检索相关笔记。这是 Notion AI "对我的笔记提问" 的直接替代。',
-          '**文档起草：** 在 Copilot 聊天里输入"基于以下笔记起草一份[文档类型]：[粘贴要点]"。插件会自动包含当前笔记的上下文。输出在聊天中出现，复制粘贴回笔记即可。',
-          '**内容扩写：** 选中笔记中的要点提纲，打开 Copilot 命令面板并执行"扩写所选" — 模型会按笔记的写作语域把提纲转换为散文。',
-          '**生成周回顾：** "把我本周的笔记按周回顾格式总结：成果、阻塞、下一步行动。" Smart Connections 会自动检索过去 7 天的笔记并交给 LLM。',
+          '**安装 Copilot 插件**（社区插件中搜索“Copilot”；参见 [Copilot for Obsidian 评测](/zh/power-local-llm/copilot-for-obsidian-review)）。在 Settings → Copilot → BYOK 中选择 Add a provider → Ollama，本地地址为 `http://localhost:11434/v1`，然后在聊天侧栏选择模型。使用本地模型无需 Copilot 许可证；Copilot 托管的模型和付费工具会把输入发送给开发商 Brevilabs。',
+          '**添加仓库搜索以便就笔记提问。** Copilot 4 已把语义搜索移至独立的本地搜索应用 [Miyo](https://miyo.md)：在 Settings → Copilot → Miyo 中连接后，询问“我写过哪些关于某主题的内容”，匹配的片段会交给你的模型。Smart Connections 插件仍可用内置的本地嵌入模型查找相关笔记，但其免费核心版本不再包含聊天功能。',
+          '**文档起草：**在 Copilot 聊天中输入“根据以下笔记起草一份关于［主题］的［文档类型］：［粘贴要点］”。附上或指明当前笔记作为上下文，再把结果复制到笔记中。',
+          '**内容扩写：**选中项目符号提纲，让聊天把它改写为同一文风的段落，也可把该指令保存为 Copilot 自定义命令反复使用。',
+          '**每周回顾：**“把本周这些笔记归纳为成果、阻碍和下一步行动。”指明笔记或文件夹，采用前先核对回答实际用了哪些笔记。',
         ],
         snippetBlocks: [
           {
             type: 'one-sentence',
-            text: 'Obsidian 配合 Copilot 或 Smart Connections 插件并指向本地 Ollama 实例，可替代 Notion AI 的文档起草、内容扩写与笔记问答 — 全部本地处理，不向任何外部服务器发送内容。',
+            text: 'Obsidian 配合 Copilot 插件并指向本地 Ollama 实例，可替代 Notion AI 的文档起草、内容扩写与笔记问答 — 全部本地处理，不向任何外部服务器发送内容。',
           },
           {
             type: 'plain-terms',
@@ -3387,7 +3491,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Grammarly 数据许可：** 依据 [Grammarly 服务条款](https://www.grammarly.com/terms)第 7.2 条，您保留内容的所有权，但授予 Grammarly 一项全球范围、非排他、免许可费的许可，可为所述目的使用您的内容，包括运营、提供和改进其服务，以及开发新产品或功能。条款还提到，接受或拒绝建议可能有助于训练其建议引擎。Grammarly 表示，其 LLM 合作伙伴不得使用客户数据训练其模型。',
           '**Notion AI 数据流：** Notion 把 AI 请求路由到多家模型提供方（当前名单见其子处理者页面）。Notion 表示默认情况下其自身及 AI 提供方均不使用客户数据训练模型。Enterprise 套餐与 LLM 提供方之间为零数据保留；其他套餐上，提供方最多保留数据 30 天。',
-          '**本地 LLM 数据流：** 无外部传输。Ollama 默认监听 localhost，推理过程不建立任何出站连接。模型权重是磁盘上的静态文件；您的文本在内存中处理。',
+          '**本地 LLM 数据流：** 无外部传输。Ollama 默认监听 localhost，推理过程不建立任何出站连接。模型权重是磁盘上的静态文件；您的文本在内存中处理。Ollama 还提供云端托管模型（标签带 cloud），它们会把提示发送到 Ollama 的服务；如果文本必须留在本机，请不要选用。',
           '**GDPR / 职业保密义务的影响：** 律师、医疗从业者以及任何负有保密义务的人，在用 Grammarly 或 Notion AI 处理与客户相关的内容之前，应核对合同层面的保护措施。本地 LLM 因为没有数据离开机器，从而避开了第三方处理者的问题。',
           '**遥测：** 云端工具除文本本身外，还会采集使用与交互数据。本地应用各有不同 — 请检查各应用的遥测设置；如果需要审计级保证，请自行监控出站流量。',
         ],
@@ -3407,7 +3511,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { '工具': '[Grammarly Free](https://www.grammarly.com/plans)', '月费': '$0', '年费': '$0', '备注': '每月 100 次 AI 提示；基础检查' },
           { '工具': '[Grammarly Pro](https://www.grammarly.com/plans)', '月费': '$12/月（年付）', '年费': '$144/年', '备注': '每月 2,000 次 AI 提示；按月付费 $30/月' },
-          { '工具': '[Notion AI](https://www.notion.com/pricing)', '月费': '含于 Business（约 $20/用户）', '年费': '约 $240/用户/年', '备注': 'Free 与 Plus 仅试用；无单独附加项' },
+          { '工具': '[Notion AI](https://www.notion.com/pricing)', '月费': '含于 Business（约 $20/用户）', '年费': '约 $240/用户/年', '备注': 'Free 与 Plus 仅试用；按月付费 $24/用户' },
           { '工具': '[Ollama（本地 LLM）](https://ollama.com)', '月费': '$0', '年费': '$0', '备注': '免费开源；仅电费' },
           { '工具': '[Obsidian（替代 Notion）](https://obsidian.md)', '月费': '$0', '年费': '$0', '备注': '个人与工作使用免费' },
         ],
@@ -3429,6 +3533,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**把整篇长文档丢给小模型。** 小模型在长输入上容易跑偏。长文档应拆成章节，分别修改。',
           '**期待 LLM 提供内联划线。** LLM 是被问才答，它不会盯着您打字。想要边打字边划线，请加一个本地规则型检查器，例如 Harper。',
           '**以为 Notion AI 可以使用本地模型。** Notion 未记载对此的支持；请通过 Notion API 配合 Ollama，或把 AI 密集型笔记迁到本地优先的应用。',
+          '**浏览器扩展从 Ollama 收到 403 错误。** Ollama 默认只接受来自 127.0.0.1 和 0.0.0.0 的跨域请求。请把该扩展的来源加入 `OLLAMA_ORIGINS`；使用 `chrome-extension://*` 之类的通配符会让所有已安装的扩展都能访问你的模型。',
         ],
       },
       sources: {
@@ -3450,6 +3555,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Ollama 模型库 — [ollama.com/library/gemma4](https://ollama.com/library/gemma4), [ollama.com/library/qwen3.5](https://ollama.com/library/qwen3.5), [ollama.com/library/qwen3.8](https://ollama.com/library/qwen3.8)',
           'Obsidian Copilot 插件文档 — [GitHub: logancyang/obsidian-copilot](https://github.com/logancyang/obsidian-copilot)',
           'Obsidian Smart Connections 插件 — [GitHub: brianpetro/obsidian-smart-connections](https://github.com/brianpetro/obsidian-smart-connections)',
+          'Harper Desktop（测试版） — [writewithharper.com/desktop](https://writewithharper.com/desktop)',
+          'Chrome 应用商店中的 Harper — [chromewebstore.google.com](https://chromewebstore.google.com/detail/lodbfhdipoipcjmlebjbgmmgekckhpfb)',
+          'Copilot for Obsidian：仓库搜索与 Miyo — [GitHub: obsidian-copilot/docs](https://github.com/logancyang/obsidian-copilot/blob/master/docs/vault-search-and-indexing.md)',
+          'Ollama 常见问题（允许的来源） — [docs.ollama.com/faq](https://docs.ollama.com/faq)',
+          '浏览器扩展 inline-scribe — [GitHub: mk668a/inline-scribe](https://github.com/mk668a/inline-scribe)',
+          'Notion Custom Agents 与积分 — [notion.com/blog/introducing-custom-agents](https://www.notion.com/blog/introducing-custom-agents)',
         ],
       },
       faq: {
@@ -3498,11 +3609,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Obsidian Copilot 插件会把笔记发到云端吗？',
-            a: '配置为使用本地 Ollama 实例时不会。该插件同时支持云端 LLM（OpenAI、Anthropic）与本地 Ollama。当您把 LLM 提供方选为 Ollama 并填入 localhost URL，所有 AI 处理都在本地完成。任何笔记内容都不会被外发。需要审计级验证时，可在 macOS 用 Little Snitch、或用 Wireshark 监控网络流量加以确认。',
+            a: '配置为使用本地 Ollama 实例时不会。该插件同时支持云端 LLM（OpenAI、Anthropic）与本地 Ollama。当您把 LLM 提供方选为 Ollama 并填入 localhost URL，所有 AI 处理都在本地完成。任何笔记内容都不会被外发。需要审计级验证时，可在 macOS 用 Little Snitch、或用 Wireshark 监控网络流量加以确认。Copilot 托管的模型和付费云功能则不同：它们会把输入发送给 Brevilabs。还要检查模型选择器：Copilot Chat 可能列出免费的托管模型，其文档提醒这些模型的提供方可能记录提示内容。',
           },
           {
             q: '能在 Google Docs 或 Gmail 中使用本地 LLM 吗？',
-            a: '不能直接使用 — 我们没有找到能与 Grammarly 在浏览器文本框中的集成相媲美的本地 LLM 浏览器扩展。变通方案：（1）在 Google Docs 中选中文本、复制、粘贴到本地 AI 应用、复制修改版、再粘回 Google Docs；（2）用热键工具处理所选文本并替换（Raycast 使用本地模型需要 Pro；调用 Ollama API 的 AutoHotkey 脚本则免费）；（3）自研 Chrome 扩展，读取所选文本并调用本地 Ollama API（GitHub 上有开源模板）。这些都比不上 Grammarly 无缝的内联体验。',
+            a: '不能直接使用 — 我们没有找到能与 Grammarly 在浏览器文本框中的集成相媲美的本地 LLM 浏览器扩展。变通方案：（1）在 Google Docs 中选中文本、复制、粘贴到本地 AI 应用、复制修改版、再粘回 Google Docs；（2）用热键工具处理所选文本并替换（Raycast 使用本地模型需要 Pro；调用 Ollama API 的 AutoHotkey 脚本则免费）；（3）自研 Chrome 扩展，读取所选文本并调用本地 Ollama API（GitHub 上有开源模板）。这些都比不上 Grammarly 无缝的内联体验。可以尝试的开源选项是 inline-scribe（MIT），这款 Chrome 扩展用 Alt+G 检查文本框，并可逐条接受或拒绝修改；默认使用 Chrome 内置模型，也可指向 Ollama。PromptQuorum 未测试过它，包括在 Google Docs 中。',
           },
           {
             q: '这套方案在专业用途下符合 HIPAA / GDPR 吗？',
@@ -3519,6 +3630,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             q: 'Grammarly 用的是哪个 LLM？Grammarly 本身是 LLM 吗？',
             a: 'Grammarly 是一款写作产品，而不是单一模型。在我们查阅的页面（套餐、条款及其负责任的 AI 页面）上，Grammarly 并未点名其底层模型。其负责任的 AI 页面称，用于支持其生成式 AI 功能的信息会与 LLM 合作伙伴共享，且这些合作伙伴不得使用客户数据训练其模型。Notion AI 的情况类似：它使用其子处理者页面所列的多家提供方。研究人员还在 Hugging Face 的 grammarly 组织下发布了开源的文本编辑模型（CoEdIT，参数量 770M 至 11B），它们是研究模型，而非产品本身。对隐私而言，重要的是数据处理方式：发送给任一产品的文本都在供应商的服务器上处理。本地 LLM 则避免了这一点 — 文本永远不会离开您的机器。',
+          },
+          {
+            q: '怎样在不上传日记的情况下修改语法？',
+            a: '在自己的电脑上用 Ollama 或 LM Studio 运行小型模型（例如 8 GB 机器用 Qwen3.5 4B），并给出指令：“只修正语法和拼写，保留我的用词和语气，仅返回修改后的正文。”关闭应用的云端功能，一次粘贴一篇，替换前与原文对照。如果只需标出错别字，Harper 无需模型即可在本机检查。但同步或备份服务仍可能把日记复制到电脑之外。',
+          },
+          {
+            q: '2026 年 Grammarly 和 Notion AI 有什么变化？',
+            a: 'Grammarly 现已归入 Superhuman（2025 年末宣布），其服务条款将 Superhuman Platform Inc.（原 Grammarly, Inc.）列为服务提供方。Grammarly Pro 标价为年付每月 $12，按月付费 $30。Notion 方面，自 2026 年 5 月 4 日起 Custom Agents 消耗付费的 Notion 积分，Business 和 Enterprise 席位含每月积分额度。在我们查阅的文档中，两款产品均未提供连接你自己的本地模型的选项。',
           },
         ],
       },
@@ -3544,7 +3663,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-08',
-    dateModified: '2026-10-19',
+    dateModified: '2026-12-13',
     next_refresh_due: '2027-04-19',
     theme: 'Productivity & Knowledge Tools',
     heroImage: '/images/replace-grammarly-notion-ai-with-local-overview-hero-ar.webp',
@@ -3586,7 +3705,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'ollama تصحيح الكتابة',
     ],
     leadAnswerBlock:
-      '**نموذج LLM محلي يعمل عبر Ollama يحل محل الوظائف الأساسية لـ Grammarly وNotion AI دون إرسال نصك إلى أي خدمة سحابية. لاستبدال Grammarly: التصحيح النحوي والأسلوبي عبر قالب موجّه ("صحّح النحو وحسّن أسلوب هذه الفقرة. أعد النص المصحح فقط.") في أي نموذج من Qwen3.5 4B فصاعدًا. لاستبدال Notion AI: صياغة الوثائق والأسئلة والأجوبة عن ملاحظاتك عبر Obsidian مع إضافة Copilot أو Smart Connections المُوجَّهة إلى Ollama. حجة الخصوصية ملموسة: تمنح شروط خدمة Grammarly (الفقرة 7.2) ترخيصًا لاستخدام محتواك في تشغيل خدماتها وتحسينها، ويوجّه Notion AI الطلبات إلى مزوّدي نماذج من أطراف ثالثة، بينما يعالج النموذج المحلي النص نفسه على جهازك. الفجوة ضيقة في الكتابة اليومية وأوسعها في موضعين: التدقيق أثناء الكتابة داخل Google Docs وGmail ومحررات المتصفح الأخرى، والاقتراحات الأسلوبية المتخصصة بمجال معين.**',
+      '**نموذج LLM محلي يعمل عبر Ollama يحل محل الوظائف الأساسية لـ Grammarly وNotion AI دون إرسال نصك إلى أي خدمة سحابية. لاستبدال Grammarly: التصحيح النحوي والأسلوبي عبر قالب موجّه ("صحّح النحو وحسّن أسلوب هذه الفقرة. أعد النص المصحح فقط.") في أي نموذج من Qwen3.5 4B فصاعدًا. لاستبدال Notion AI: صياغة الوثائق والأسئلة والأجوبة عن ملاحظاتك عبر Obsidian مع إضافة Copilot المُوجَّهة إلى Ollama. حجة الخصوصية ملموسة: تمنح شروط خدمة Grammarly (الفقرة 7.2) ترخيصًا لاستخدام محتواك في تشغيل خدماتها وتحسينها، ويوجّه Notion AI الطلبات إلى مزوّدي نماذج من أطراف ثالثة، بينما يعالج النموذج المحلي النص نفسه على جهازك. الفجوة ضيقة في الكتابة اليومية وأوسعها في موضعين: التدقيق أثناء الكتابة داخل Google Docs وGmail ومحررات المتصفح الأخرى، والاقتراحات الأسلوبية المتخصصة بمجال معين.**',
     quickAnswerTop: {
       ar: {
         question: 'هل يمكن لنموذج LLM محلي أن يحل محل Grammarly وNotion AI؟',
@@ -3595,12 +3714,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         bullets: [
           'التصحيح النحوي: أي نموذج محلي يتبع التعليمات مع موجّه نظام "صحّح النحو فقط، أعد النص المصحح" يغطي حالة الاستخدام الأساسية لتصحيح Grammarly.',
           'النماذج الصغيرة: يناسب Qwen3.5 4B وPhi-4 Mini أجهزة 8 جيجابايت؛ ويمثل Gemma 4 12B الخطوة التالية لإعادة الصياغة الأسلوبية على أجهزة 16 جيجابايت.',
-          'بديل Notion AI: Obsidian + إضافة Copilot (أو إضافة Smart Connections) مُوجَّهة إلى Ollama — أسئلة وأجوبة عن الملاحظات، وصياغة الوثائق، وتوسيع المحتوى.',
+          'بديل Notion AI: Obsidian + إضافة Copilot مُوجَّهة إلى Ollama — أسئلة وأجوبة عن الملاحظات، وصياغة الوثائق، وتوسيع المحتوى.',
           'التصحيح الفوري: لا تضع نماذج LLM المحلية خطوطًا تحت الأخطاء أثناء الكتابة في Google Docs أو Gmail. استخدم اختصار لوحة مفاتيح أو شريطًا جانبيًا، أو مدققًا محليًا قائمًا على القواعد مثل Harper للتسطير المباشر في المحررات المدعومة.',
           'الخصوصية: ترخّص Grammarly محتواك بموجب الفقرة 7.2 من شروطها؛ ويرسل Notion AI الطلبات إلى مزوّدي نماذج من أطراف ثالثة. أما نموذج LLM المحلي فيعالج النص محليًا دون إرساله إلى الخارج.',
           'التكلفة: تبلغ تكلفة Grammarly Pro $12 شهريًا بفوترة سنوية ($30 عند الدفع شهريًا)؛ ويأتي Notion AI ضمن خطة Business (نحو $20 للمستخدم شهريًا). نموذج LLM المحلي مجاني بعد تكلفة الجهاز.',
         ],
-        updatedDate: '2026-10-19',
+        updatedDate: '2026-12-13',
       },
     },
     toc: [
@@ -3627,12 +3746,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         isTldr: true,
         items: [
           '**تحل نماذج LLM المحلية محل الوظيفة الأساسية لـ Grammarly — النحو والوضوح والتصحيح الأسلوبي الأساسي — لكنها لا تحل محل تكاملها الفوري المضمّن.** يتحول سير العمل من "تظهر التصحيحات أثناء الكتابة" إلى "حدّد النص ← احصل على النسخة المصححة ← الصقها في مكانها". وهذا مقابل مقبول لدى كثير من المستخدمين لقاء خصوصية كاملة.',
-          '**استبدال Notion AI أكثر اكتمالًا، لكنه يعني ترك ميزات الذكاء الاصطناعي في Notion.** لا توثّق Notion طريقة لتوجيه Notion AI إلى نموذج محلي. أما Obsidian مع إضافة Copilot (أو Smart Connections) المُوجَّهة إلى نسخة Ollama محلية فيضاهي صياغة الوثائق وتوسيع المحتوى والأسئلة والأجوبة عن الملاحظات — مع معالجة محلية بالكامل. البقاء داخل Notion ممكن فقط بتشغيل خطوة الذكاء الاصطناعي بنفسك عبر واجهة Notion API.',
+          '**استبدال Notion AI أكثر اكتمالًا، لكنه يعني ترك ميزات الذكاء الاصطناعي في Notion.** لا توثّق Notion طريقة لتوجيه Notion AI إلى نموذج محلي. أما Obsidian مع إضافة Copilot المُوجَّهة إلى نسخة Ollama محلية فيضاهي صياغة الوثائق وتوسيع المحتوى والأسئلة والأجوبة عن الملاحظات — مع معالجة محلية بالكامل. البقاء داخل Notion ممكن فقط بتشغيل خطوة الذكاء الاصطناعي بنفسك عبر واجهة Notion API.',
           '**حجة الخصوصية ليست نظرية.** تمنح شروط خدمة Grammarly (الفقرة 7.2) ترخيصًا لاستخدام محتواك في تشغيل خدماتها وتحسينها وتطويرها. ويرسل Notion AI الطلبات إلى مزوّدي نماذج من أطراف ثالثة؛ وتذكر Notion أنه بشكل افتراضي لا تدرّب هي ولا مزوّدوها النماذج على بيانات العملاء. أما نموذج LLM المحلي فيعالج النص نفسه على جهازك دون أي إرسال خارجي.',
           '**النماذج الصغيرة كافية للتصحيح النحوي.** يناسب Qwen3.5 4B وPhi-4 Mini أجهزة 8 جيجابايت؛ ويلائم Gemma 4 12B أنظمة 16 جيجابايت وإعادة الصياغة الأسلوبية. لا يوجد اختبار معياري منشور يرتبها في التصحيح النحوي، فشغّل نموذجين على فقراتك أنت قبل أن تحسم اختيارك.',
-          '**للتسطير المباشر، أضف مدققًا قائمًا على القواعد.** يضع Harper (محلي، للإنجليزية فقط) وخادم LanguageTool مستضاف ذاتيًا خطوطًا تحت الأخطاء أثناء الكتابة في المحررات المدعومة. تصف وثائق المساهمين في Harper دعم Google Docs في امتداد Chrome الخاص به، وما زال المشروع يعدّه في مرحلة مبكرة (لم نجرّبه)؛ أما إعادة الصياغة بنموذج LLM في Docs فتبقى: حدّد ← أعد الصياغة ← الصق.',
+          '**للتسطير المباشر، أضف مدققًا قائمًا على القواعد.** يضع Harper (محلي، للإنجليزية فقط) وخادم LanguageTool مستضاف ذاتيًا خطوطًا تحت الأخطاء أثناء الكتابة في المحررات المدعومة. تصف وثائق المساهمين في Harper دعم Google Docs في امتداد Chrome الخاص به، وما زال المشروع يعدّه في مرحلة مبكرة (لم نجرّبه)؛ أما إعادة الصياغة بنموذج LLM في Docs فتبقى: حدّد ← أعد الصياغة ← الصق. على Mac، توسّع النسخة التجريبية من Harper Desktop التسطير إلى حقول النص في تطبيقات أخرى.',
           '**التكلفة حجة ثانوية.** تبلغ تكلفة Grammarly Pro $12 شهريًا بفوترة سنوية ($30 عند الدفع شهريًا)؛ وأصبح Notion AI جزءًا من خطة Business (نحو $20 للمستخدم شهريًا) بدل أن يكون إضافة منفصلة. أما المكافئ المحلي فمجاني بعد تكلفة الجهاز لمرة واحدة.',
-          '**يستغرق الإعداد نحو 20 دقيقة.** تثبيت Ollama وتنزيل النموذج وضبط إضافة Obsidian إعداد يتم مرة واحدة.',
+          '**الإعداد مهمة لمرة واحدة.** تثبيت Ollama وتنزيل النموذج وضبط إضافة Obsidian إعداد يتم مرة واحدة.',
         ],
       },
       quickFacts: {
@@ -3640,7 +3759,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'حقائق سريعة',
         items: [
           '**تكلفة Grammarly:** مجاني (100 موجّه ذكاء اصطناعي شهريًا)، وPro بسعر $12 شهريًا بفوترة سنوية، و$30 عند الدفع شهريًا (2,000 موجّه ذكاء اصطناعي شهريًا)، وEnterprise بتسعير مخصص.',
-          '**تكلفة Notion AI:** ضمن خطة Business (نحو $20 للمستخدم شهريًا بفوترة سنوية)؛ تحصل خطتا Free وPlus على تجربة فقط.',
+          '**تكلفة Notion AI:** ضمن خطة Business (نحو $20 للمستخدم شهريًا بفوترة سنوية)؛ تحصل خطتا Free وPlus على تجربة فقط. عند الدفع شهريًا تبلغ تكلفة Business ‏$24 للمستخدم.',
           '**تكلفة نموذج LLM المحلي:** مجاني (نماذج مفتوحة المصدر + Ollama) — كلفة كهرباء الجهاز فقط.',
           '**نقاط انطلاق للنماذج الصغيرة:** Qwen3.5 4B (`qwen3.5:4b`) أو Phi-4 Mini (`phi4-mini`) على 8 جيجابايت؛ وGemma 4 12B (`gemma4:12b`) على 16 جيجابايت؛ وQwen3.8 27B (`qwen3.8:27b`) على 24 جيجابايت فأكثر.',
           '**خصوصية Grammarly:** تمنح الفقرة 7.2 من شروط الخدمة ترخيصًا لمحتواك لتشغيل خدمات Grammarly وتحسينها وتطويرها.',
@@ -3670,7 +3789,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'الميزة': 'اكتشاف النبرة', 'Grammarly': 'تلقائي بنبرات مسمّاة', 'المكافئ المحلي': 'نبرة مستهدفة في الموجّه', 'الفجوة': 'يتطلب تعليمات نبرة صريحة' },
           { 'الميزة': 'امتداد المتصفح', 'Grammarly': 'يعمل في Gmail وGoogle Docs وحقول المتصفح', 'المكافئ المحلي': 'نسخ ولصق أو اختصار أو شريط جانبي', 'الفجوة': 'لا تكامل أصلي مع المتصفح' },
           { 'الميزة': 'Notion AI: صياغة الوثائق', 'Grammarly': 'غير متاح', 'المكافئ المحلي': 'Obsidian + Copilot ← Ollama', 'الفجوة': 'ليس داخل واجهة Notion؛ تطبيق منفصل' },
-          { 'الميزة': 'Notion AI: أسئلة عن الملاحظات', 'Grammarly': 'غير متاح', 'المكافئ المحلي': 'Obsidian Smart Connections ← Ollama', 'الفجوة': 'يتطلب مخزن Obsidian؛ لا بحث في قواعد Notion' },
+          { 'الميزة': 'Notion AI: أسئلة عن الملاحظات', 'Grammarly': 'غير متاح', 'المكافئ المحلي': 'Obsidian Copilot + Miyo ← Ollama', 'الفجوة': 'يتطلب مخزن Obsidian؛ لا بحث في قواعد Notion' },
         ],
         callouts: [
           {
@@ -3736,7 +3855,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { 'النموذج': 'Phi-4 Mini', 'وسم Ollama': 'phi4-mini', 'حجم التنزيل': '~2.5 GB', 'يناسب': '8 GB RAM', 'الأفضل لـ': 'تصحيحات بسيطة وسريعة؛ غالبًا الإنجليزية' },
           { 'النموذج': 'Qwen3.5 4B', 'وسم Ollama': 'qwen3.5:4b', 'حجم التنزيل': '~3.3–4 GB', 'يناسب': '8 GB RAM', 'الأفضل لـ': 'تصحيح نحوي فقط، رسائل قصيرة، لغات كثيرة' },
-          { 'النموذج': 'Gemma 4 E4B', 'وسم Ollama': 'gemma4:e4b', 'حجم التنزيل': '~6.6–9.5 GB', 'يناسب': '16 GB RAM', 'الأفضل لـ': 'نصوص متعددة اللغات، تعديلات أسلوبية خفيفة' },
+          { 'النموذج': 'Gemma 4 E4B', 'وسم Ollama': 'gemma4:e4b', 'حجم التنزيل': '~6.6 GB', 'يناسب': '16 GB RAM', 'الأفضل لـ': 'نصوص متعددة اللغات، تعديلات أسلوبية خفيفة' },
           { 'النموذج': 'Gemma 4 12B', 'وسم Ollama': 'gemma4:12b', 'حجم التنزيل': '~7.7–8 GB', 'يناسب': '16 GB RAM', 'الأفضل لـ': 'إعادة صياغة الأسلوب وضبط النبرة' },
           { 'النموذج': 'Qwen3.8 27B', 'وسم Ollama': 'qwen3.8:27b', 'حجم التنزيل': '~18 GB', 'يناسب': '24 GB+ RAM/VRAM', 'الأفضل لـ': 'إعادة صياغة طويلة ودقيقة' },
         ],
@@ -3768,13 +3887,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'الأداة': '[LanguageTool](https://dev.languagetool.org/http-server) (مستضاف ذاتيًا)', 'النوع': 'خادم قائم على القواعد على localhost', 'أين تعمل': 'إضافة المتصفح، إعداد "Local server"', 'القيود': 'إعداد تجريبي؛ خادم Java للتشغيل' },
           { 'الأداة': '[Page Assist](/ar/local-llms/page-assist-review)', 'النوع': 'شريط دردشة جانبي لـ Ollama', 'أين تعمل': 'شريط Chrome وFirefox الجانبي', 'القيود': 'قائم على الدردشة؛ تلصق النتائج بنفسك' },
           { 'الأداة': 'اختصار + Ollama', 'النوع': 'إعادة صياغة النص المحدد بنموذج LLM', 'أين تعمل': 'أي تطبيق، بما فيه Google Docs', 'القيود': 'Raycast (Pro) أو سكربت AutoHotkey' },
+          { 'الأداة': '[Harper Desktop](https://writewithharper.com/desktop) (تجريبي)', 'النوع': 'قائم على القواعد، على الجهاز، بلا LLM', 'أين تعمل': 'حقول النص في معظم تطبيقات macOS', 'القيود': 'macOS 14+ فقط؛ الإنجليزية فقط؛ تجريبي' },
         ],
         items: [
           '**سير عمل Google Docs:** فعّل وضع الاقتراحات (Suggesting) في Docs، وحدّد فقرة، وأرسلها عبر الاختصار أو الشريط الجانبي، والصق النص المصحح. يُبقي وضع الاقتراحات كل تغيير قابلًا للمراجعة.',
-          '**Harper في Google Docs:** تذكر وثائق المساهمين في Harper أن دعم Docs بُني عبر حل التفافي، لأن Docs يرسم النص على لوحة (canvas) بدل عنصر صفحة قابل للتحرير، وتصف الامتداد بأنه ما زال في مرحلة مبكرة. لم نجرّبه في Docs — جرّبه أولًا على نسخة من مستند.',
-          '**Gmail:** يذكر موقع Harper أن Gmail غير مدعوم ما لم يُعطَّل مدقق القواعد المدمج في Gmail. استخدم سير عمل التحديد وإعادة الصياغة لمسودات البريد.',
+          '**Harper في Google Docs:** تذكر صفحة Harper في متجر Chrome الإلكتروني Google Docs ضمن المواقع المدعومة. وتوضح وثائق المساهمين أن ذلك يعتمد على حلّ التفافي لأن Docs يرسم النص على canvas، وتصف الإضافة بأنها في مرحلة مبكرة. لم تختبرها PromptQuorum في Docs، فجرّبها أولًا على نسخة من المستند.',
+          '**Gmail:** لم تختبر PromptQuorum أداة Harper في Gmail. إذا لم يظهر التسطير، جرّب إيقاف المدقق المدمج في Gmail، أو استخدم أسلوب التحديد ثم إعادة الصياغة.',
           '**أفضل مزيج:** مدقق قائم على القواعد للتسطير المباشر في المحررات التي يدعمها، مع نموذج LLM محلي لإعادة الصياغة وضبط النبرة والتلخيص. هذا أقرب مكافئ محلي لمزيج Grammarly من التسطير وإعادة الصياغة بالذكاء الاصطناعي.',
           '**استضافة LanguageTool ذاتيًا:** نزّل خادم LanguageTool وشغّله على localhost، ثم اختر "Local server" ضمن الإعدادات التجريبية في إضافة المتصفح. لا يمكن الوصول إلى الخادم إلا من جهازك ما لم تشغّله بالخيار العام.',
+          '**التسطير في تطبيقات Mac:** ‏Harper Desktop نسخة تجريبية مجانية لنظام macOS 14 فأحدث تسطّر الأخطاء في حقول النص، ومن التطبيقات التي تذكرها Gmail وNotion وSlack وObsidian. تعمل على الجهاز من دون LLM وتدقق الإنجليزية فقط. لم تختبرها PromptQuorum.',
         ],
         callouts: [
           {
@@ -3789,19 +3910,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**Obsidian مع واجهة Ollama محلية هو أقرب مكافئ وظيفي لـ Notion AI لمدوّني الملاحظات والعاملين في المعرفة.** لا يحاكي بنية قواعد بيانات Notion، لكنه في صياغة الوثائق والأسئلة والأجوبة عن ملاحظاتك مكافئ في القدرة — مع معالجة محلية بالكامل.',
         image: '/images/replace-grammarly-notion-ai-with-local-notion-ai-setup-flow-en.svg',
-        imageCaption: 'إعداد بديل Notion AI في Obsidian: ثبّت Ollama واسحب نموذجًا، وثبّت Obsidian، وأضف إضافة Copilot مُوجَّهة إلى localhost:11434، وأضف Smart Connections للأسئلة والأجوبة على المخزن كاملًا، ثم صغ الوثائق واسأل ملاحظاتك محليًا بالكامل.',
+        imageCaption: 'استبدال Notion AI داخل Obsidian: ثبّت Ollama واسحب نموذجًا، وثبّت Obsidian، وأضف إضافة Copilot مع Ollama مزوّدًا، وأضف Miyo إن أردت بحثًا دلاليًا في المخزن كله، ثم اكتب ملاحظاتك واستعلم عنها على جهازك.',
         items: [
           '**ثبّت Obsidian** من [obsidian.md](https://obsidian.md). مجاني للاستخدام الشخصي والمهني. أنشئ مخزنًا لملاحظاتك — هذا هو المجلد الذي ستفهرسه إضافات الذكاء الاصطناعي.',
-          '**ثبّت إضافة Copilot** (إضافات المجتمع ← ابحث عن "Copilot"؛ راجع [مراجعة Copilot for Obsidian](/ar/power-local-llm/copilot-for-obsidian-review)). في إعدادات الإضافة، اختر "Ollama" مزوّدًا للنموذج، وأدخل `http://localhost:11434` عنوانًا أساسيًا، واختر نموذجك. تضيف Copilot شريط دردشة جانبيًا إلى Obsidian تسأل فيه وتولّد محتوى في سياق الملاحظة الحالية.',
-          '**ثبّت إضافة Smart Connections** للأسئلة والأجوبة عبر مخزنك كاملًا. تفهرس Smart Connections ملاحظاتك كتضمينات (embeddings) بنموذج تضمين محلي، وتتيح لك أسئلة تستدعي الملاحظات ذات الصلة قبل الإرسال إلى النموذج. وهذا هو البديل المباشر لميزة "اسأل عن ملاحظاتي" في Notion AI.',
-          '**صياغة الوثائق:** في دردشة Copilot اكتب "Draft a [document type] about [topic] based on these notes: [paste key points]". تضمّن الإضافة سياق الملاحظة الحالية تلقائيًا. يظهر الناتج في الدردشة؛ انسخه والصقه في الملاحظة.',
-          '**توسيع المحتوى:** حدّد مخططًا نقطيًا في الملاحظة، وافتح لوحة أوامر Copilot، واستخدم "Expand selection" — يحول النموذج المخطط إلى نثر بمستوى أسلوب الملاحظة.',
-          '**توليد المراجعة الأسبوعية:** "لخّص ملاحظاتي لهذا الأسبوع بصيغة مراجعة أسبوعية: الإنجازات والعوائق والإجراءات التالية." تستدعي Smart Connections ملاحظات آخر 7 أيام وتمررها إلى النموذج تلقائيًا.',
+          '**ثبّت إضافة Copilot** (إضافات المجتمع ← ابحث عن "Copilot"؛ راجع [مراجعة Copilot لـ Obsidian](/ar/power-local-llm/copilot-for-obsidian-review)). من Settings ← Copilot ← BYOK اختر Add a provider ثم Ollama؛ العنوان المحلي هو `http://localhost:11434/v1`. بعد ذلك اختر نموذجك في الشريط الجانبي للمحادثة. لا يحتاج النموذج المحلي إلى ترخيص Copilot، أما النماذج المستضافة لدى Copilot والأدوات المدفوعة فترسل مدخلاتها إلى الشركة المطوّرة Brevilabs.',
+          '**أضف البحث في المخزن للسؤال عن ملاحظاتك.** نقل Copilot 4 البحث الدلالي إلى [Miyo](https://miyo.md)، وهو تطبيق بحث محلي منفصل: اربطه من Settings ← Copilot ← Miyo ثم اسأل عمّا كتبته حول موضوع ما، فتُرسل المقاطع المطابقة إلى نموذجك. ما زالت إضافة Smart Connections تعثر على الملاحظات المترابطة بنموذج تضمين محلي مدمج، لكن نواتها المجانية لم تعد تتضمن محادثة.',
+          '**صياغة المستندات:** اكتب في محادثة Copilot: "صغ [نوع المستند] عن [الموضوع] استنادًا إلى هذه الملاحظات: [الصق النقاط الرئيسية]". أرفق الملاحظة الحالية أو سمّها لتدخل في السياق، ثم انسخ الناتج إلى الملاحظة.',
+          '**توسيع المحتوى:** حدّد مخططًا على شكل نقاط واطلب من المحادثة تحويله إلى نص متصل بالأسلوب نفسه، أو احفظ هذا التوجيه أمرًا مخصصًا في Copilot لإعادة استخدامه.',
+          '**المراجعة الأسبوعية:** "لخّص ملاحظات هذا الأسبوع في الإنجازات والعوائق والخطوات التالية." حدّد الملاحظات أو المجلد، وتحقّق من الملاحظات التي استخدمتها الإجابة قبل الاعتماد عليها.',
         ],
         snippetBlocks: [
           {
             type: 'one-sentence',
-            text: 'يستبدل Obsidian مع إضافة Copilot أو Smart Connections المُوجَّهة إلى نسخة Ollama محلية ميزة Notion AI في صياغة الوثائق وتوسيع المحتوى والأسئلة والأجوبة عن ملاحظاتك — مع معالجة محلية بالكامل ودون إرسال أي محتوى إلى خادم خارجي.',
+            text: 'يستبدل Obsidian مع إضافة Copilot المُوجَّهة إلى نسخة Ollama محلية ميزة Notion AI في صياغة الوثائق وتوسيع المحتوى والأسئلة والأجوبة عن ملاحظاتك — مع معالجة محلية بالكامل ودون إرسال أي محتوى إلى خادم خارجي.',
           },
           {
             type: 'plain-terms',
@@ -3887,7 +4008,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**ترخيص بيانات Grammarly:** بموجب الفقرة 7.2 من [شروط خدمة Grammarly](https://www.grammarly.com/terms)، تحتفظ بملكية محتواك لكنك تمنح Grammarly ترخيصًا عالميًا غير حصري وخاليًا من الرسوم لاستخدامه لأغراض محددة، منها تشغيل خدماتها وتقديمها وتحسينها وتطوير منتجات أو ميزات جديدة. وتذكر الشروط أيضًا أن قبول الاقتراحات أو رفضها قد يساعد في تدريب محرك الاقتراحات لديها. وتذكر Grammarly أن شركاءها في نماذج LLM غير مسموح لهم باستخدام بيانات العملاء لتدريب نماذجهم.',
           '**مسار بيانات Notion AI:** توجّه Notion طلبات الذكاء الاصطناعي إلى مجموعة من مزوّدي النماذج (القائمة الحالية في صفحة المعالجين الفرعيين لديها). وتذكر Notion أنه بشكل افتراضي لا تستخدم هي ولا مزوّدوها بيانات العملاء لتدريب النماذج. تقدّم Enterprise عدم الاحتفاظ بالبيانات لدى مزوّدي LLM؛ وفي الخطط الأخرى يحتفظ المزوّدون بالبيانات حتى 30 يومًا.',
-          '**مسار بيانات نموذج LLM المحلي:** لا إرسال خارجي. يستمع Ollama على localhost افتراضيًا ولا يُجري الاستدلال أي اتصال صادر. أوزان النموذج ملفات ثابتة على القرص؛ ويُعالج نصك في الذاكرة.',
+          '**مسار بيانات نموذج LLM المحلي:** لا إرسال خارجي. يستمع Ollama على localhost افتراضيًا ولا يُجري الاستدلال أي اتصال صادر. أوزان النموذج ملفات ثابتة على القرص؛ ويُعالج نصك في الذاكرة. يقدّم Ollama أيضًا نماذج مستضافة سحابيًا (وسوم تحمل cloud) ترسل الموجّهات إلى خدمته؛ تجنّبها إذا وجب أن يبقى النص على جهازك.',
           '**انعكاسات GDPR / السرية المهنية:** على المحامين والأطباء ومن يخضع لالتزامات السرية التحقق من الحمايات التعاقدية قبل استخدام Grammarly أو Notion AI لمحتوى متعلق بالعملاء. ويتجنب نموذج LLM المحلي مسألة المعالج من طرف ثالث لأن لا بيانات تغادر الجهاز.',
           '**القياس عن بُعد (Telemetry):** تجمع الأدوات السحابية بيانات الاستخدام والتفاعل إضافة إلى النص نفسه. وتختلف التطبيقات المحلية — راجع إعدادات القياس عن بُعد في كل تطبيق، وإذا احتجت ضمانًا بمستوى التدقيق فراقب حركة الشبكة الصادرة بنفسك.',
         ],
@@ -3907,7 +4028,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { 'الأداة': '[Grammarly Free](https://www.grammarly.com/plans)', 'التكلفة الشهرية': '$0', 'التكلفة السنوية': '$0', 'ملاحظات': '100 موجّه ذكاء اصطناعي/شهر؛ فحوص أساسية' },
           { 'الأداة': '[Grammarly Pro](https://www.grammarly.com/plans)', 'التكلفة الشهرية': '$12/شهر (سنوي)', 'التكلفة السنوية': '$144/سنة', 'ملاحظات': '2,000 موجّه/شهر؛ $30/شهر بالفوترة الشهرية' },
-          { 'الأداة': '[Notion AI](https://www.notion.com/pricing)', 'التكلفة الشهرية': 'ضمن Business (~$20/مستخدم)', 'التكلفة السنوية': '~$240/مستخدم/سنة', 'ملاحظات': 'Free وPlus: تجربة فقط؛ بلا إضافة منفصلة' },
+          { 'الأداة': '[Notion AI](https://www.notion.com/pricing)', 'التكلفة الشهرية': 'ضمن Business (~$20/مستخدم)', 'التكلفة السنوية': '~$240/مستخدم/سنة', 'ملاحظات': 'Free وPlus: تجربة فقط؛ $24 للمستخدم عند الدفع الشهري' },
           { 'الأداة': '[Ollama (نموذج LLM محلي)](https://ollama.com)', 'التكلفة الشهرية': '$0', 'التكلفة السنوية': '$0', 'ملاحظات': 'مجاني ومفتوح المصدر؛ الكهرباء فقط' },
           { 'الأداة': '[Obsidian (بديل Notion)](https://obsidian.md)', 'التكلفة الشهرية': '$0', 'التكلفة السنوية': '$0', 'ملاحظات': 'مجاني للاستخدام الشخصي والمهني' },
         ],
@@ -3929,6 +4050,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**إرسال وثائق كاملة إلى نموذج صغير.** تنحرف النماذج الصغيرة مع المدخلات الطويلة. للوثائق الطويلة قسّمها إلى أقسام وصحّح كل قسم على حدة.',
           '**توقع تسطيرًا مباشرًا من نموذج LLM.** يجيب النموذج عندما تسأله؛ ولا يراقب كتابتك. للتسطير أثناء الكتابة أضف مدققًا محليًا قائمًا على القواعد مثل Harper.',
           '**افتراض أن Notion AI يمكنه استخدام نموذج محلي.** لا توثّق Notion دعمًا لذلك؛ استخدم Notion API مع Ollama، أو انقل الملاحظات الكثيفة بالذكاء الاصطناعي إلى تطبيق محلي أولًا.',
+          '**إضافة متصفح تتلقى الخطأ 403 من Ollama.** يقبل Ollama افتراضيًا الطلبات عابرة المصدر من 127.0.0.1 و0.0.0.0 فقط. أضف مصدر الإضافة إلى `OLLAMA_ORIGINS`؛ أما الرمز الشامل مثل `chrome-extension://*` فيتيح لكل الإضافات المثبتة الوصول إلى نموذجك.',
         ],
       },
       sources: {
@@ -3950,6 +4072,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'مكتبة نماذج Ollama — [ollama.com/library/gemma4](https://ollama.com/library/gemma4)، [ollama.com/library/qwen3.5](https://ollama.com/library/qwen3.5)، [ollama.com/library/qwen3.8](https://ollama.com/library/qwen3.8)',
           'وثائق إضافة Obsidian Copilot — [GitHub: logancyang/obsidian-copilot](https://github.com/logancyang/obsidian-copilot)',
           'إضافة Obsidian Smart Connections — [GitHub: brianpetro/obsidian-smart-connections](https://github.com/brianpetro/obsidian-smart-connections)',
+          'Harper Desktop (نسخة تجريبية) — [writewithharper.com/desktop](https://writewithharper.com/desktop)',
+          'Harper في متجر Chrome الإلكتروني — [chromewebstore.google.com](https://chromewebstore.google.com/detail/lodbfhdipoipcjmlebjbgmmgekckhpfb)',
+          'Copilot لـ Obsidian: البحث في المخزن وMiyo — [GitHub: obsidian-copilot/docs](https://github.com/logancyang/obsidian-copilot/blob/master/docs/vault-search-and-indexing.md)',
+          'الأسئلة الشائعة في Ollama (المصادر المسموح بها) — [docs.ollama.com/faq](https://docs.ollama.com/faq)',
+          'إضافة المتصفح inline-scribe — [GitHub: mk668a/inline-scribe](https://github.com/mk668a/inline-scribe)',
+          'وكلاء Notion المخصصون والأرصدة — [notion.com/blog/introducing-custom-agents](https://www.notion.com/blog/introducing-custom-agents)',
         ],
       },
       faq: {
@@ -3998,11 +4126,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'هل ترسل إضافة Obsidian Copilot ملاحظاتي إلى السحابة؟',
-            a: 'لا، عند ضبطها لاستخدام نسخة Ollama محلية. تدعم الإضافة نماذج LLM السحابية (OpenAI وAnthropic) ونماذج Ollama المحلية. عند اختيار Ollama مزوّدًا للنموذج وإدخال عنوان localhost، تتم كل معالجة الذكاء الاصطناعي محليًا. لا يُرسل أي محتوى من الملاحظات إلى الخارج. تحقق من ذلك بمراقبة حركة الشبكة بأداة مثل Little Snitch (macOS) أو Wireshark إذا احتجت تحققًا بمستوى التدقيق.',
+            a: 'لا، عند ضبطها لاستخدام نسخة Ollama محلية. تدعم الإضافة نماذج LLM السحابية (OpenAI وAnthropic) ونماذج Ollama المحلية. عند اختيار Ollama مزوّدًا للنموذج وإدخال عنوان localhost، تتم كل معالجة الذكاء الاصطناعي محليًا. لا يُرسل أي محتوى من الملاحظات إلى الخارج. تحقق من ذلك بمراقبة حركة الشبكة بأداة مثل Little Snitch (macOS) أو Wireshark إذا احتجت تحققًا بمستوى التدقيق. أما النماذج المستضافة لدى Copilot والميزات السحابية المدفوعة فمختلفة: إنها ترسل مدخلاتها إلى Brevilabs. تحقّق أيضًا من قائمة اختيار النموذج: قد يعرض Copilot Chat نماذج مستضافة مجانية، وتحذّر وثائقه من أن مزوّدها قد يسجّل الموجّهات.',
           },
           {
             q: 'هل يمكنني استخدام نموذج LLM محلي في Google Docs أو Gmail؟',
-            a: 'ليس مباشرةً — لم نعثر على امتداد متصفح لنموذج LLM محلي يضاهي تكامل Grammarly في حقول النص بالمتصفح. الحلول البديلة: (1) حدّد النص في Google Docs، وانسخه، والصقه في تطبيق الذكاء الاصطناعي المحلي، وانسخ النسخة المصححة، والصقها في مكانها؛ (2) أداة اختصار تعالج النص المحدد وتستبدله (يتطلب Raycast مع النماذج المحلية اشتراك Pro؛ أما سكربت AutoHotkey الذي يستدعي واجهة Ollama API فمجاني)؛ (3) امتداد Chrome مخصص يقرأ النص المحدد ويستدعي واجهة Ollama API المحلية (توجد قوالب مفتوحة المصدر على GitHub). لا يضاهي أي منها تجربة Grammarly المضمّنة السلسة.',
+            a: 'ليس مباشرةً — لم نعثر على امتداد متصفح لنموذج LLM محلي يضاهي تكامل Grammarly في حقول النص بالمتصفح. الحلول البديلة: (1) حدّد النص في Google Docs، وانسخه، والصقه في تطبيق الذكاء الاصطناعي المحلي، وانسخ النسخة المصححة، والصقها في مكانها؛ (2) أداة اختصار تعالج النص المحدد وتستبدله (يتطلب Raycast مع النماذج المحلية اشتراك Pro؛ أما سكربت AutoHotkey الذي يستدعي واجهة Ollama API فمجاني)؛ (3) امتداد Chrome مخصص يقرأ النص المحدد ويستدعي واجهة Ollama API المحلية (توجد قوالب مفتوحة المصدر على GitHub). لا يضاهي أي منها تجربة Grammarly المضمّنة السلسة. من الخيارات مفتوحة المصدر التي يمكن تجربتها inline-scribe (رخصة MIT)، وهي إضافة Chrome تدقق حقل النص بالضغط على Alt+G وتتيح قبول كل تصحيح أو رفضه؛ تستخدم افتراضيًا النموذج المدمج في Chrome ويمكن توجيهها إلى Ollama. لم تختبرها PromptQuorum، ولا في Google Docs.',
           },
           {
             q: 'هل هذا الإعداد متوافق مع HIPAA أو GDPR للاستخدام المهني؟',
@@ -4019,6 +4147,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             q: 'ما نموذج LLM الذي يستخدمه Grammarly؟ وهل Grammarly نموذج LLM؟',
             a: 'Grammarly منتج كتابة، لا نموذجًا واحدًا. لا تسمّي Grammarly النماذج الكامنة وراءه في الصفحات التي راجعناها (الخطط والشروط وصفحة الذكاء الاصطناعي المسؤول). تقول صفحة الذكاء الاصطناعي المسؤول لديها إن المعلومات المستخدمة لتشغيل ميزات الذكاء الاصطناعي التوليدي تُشارك مع شركاء LLM، وإن هؤلاء الشركاء غير مسموح لهم باستخدام بيانات العملاء لتدريب نماذجهم. وNotion AI مشابه: يستخدم مجموعة من المزوّدين المدرجين في صفحة المعالجين الفرعيين لديه. كما نشر باحثون نماذج تحرير نصوص مفتوحة تحت منظمة grammarly على Hugging Face (CoEdIT، من 770M إلى 11B معامل)، وهي نماذج بحثية لا المنتج نفسه. ما يهم للخصوصية هو معالجة البيانات: النص المرسل إلى أي من المنتجين يُعالج على خوادم الجهة المزوّدة. ويتجنب نموذج LLM المحلي ذلك — فالنص لا يغادر جهازك.',
+          },
+          {
+            q: 'كيف أصحّح القواعد في يومياتي من دون رفعها إلى الإنترنت؟',
+            a: 'شغّل نموذجًا صغيرًا في Ollama أو LM Studio على حاسوبك، مثل Qwen3.5 4B على جهاز بذاكرة 8 GB، مع التوجيه: "صحّح القواعد والإملاء فقط. حافظ على كلماتي ونبرتي. أعد النص المصحَّح فقط." أبقِ الميزات السحابية في التطبيق متوقفة، والصق تدوينة واحدة في كل مرة، وقارنها بالأصل قبل استبداله. وإذا كان تسطير الأخطاء المطبعية يكفيك، فإن Harper يدقق على الجهاز بلا نموذج. لكن خدمات المزامنة أو النسخ الاحتياطي قد تنقل اليوميات خارج جهازك.',
+          },
+          {
+            q: 'ما الذي تغيّر في Grammarly وNotion AI خلال 2026؟',
+            a: 'أصبحت Grammarly جزءًا من Superhuman، وقد أُعلن ذلك أواخر 2025، وتذكر شروطها أن المزوّد هو Superhuman Platform Inc. (‏Grammarly, Inc. سابقًا). ويُعرض Grammarly Pro بسعر $12 شهريًا بفوترة سنوية أو $30 شهرًا بشهر. وفي Notion، تستهلك الوكلاء المخصصة (Custom Agents) أرصدة Notion مدفوعة منذ 4 مايو 2026، وتتضمن مقاعد Business وEnterprise أرصدة شهرية. لم نجد في الوثائق التي اطلعنا عليها خيارًا لربط أيٍّ من المنتجين بنموذجك المحلي.',
           },
         ],
       },
@@ -4047,7 +4183,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       url: 'https://www.promptquorum.com/ar/power-local-llm/replace-grammarly-notion-ai-with-local',
       inLanguage: 'ar',
       datePublished: '2026-05-08',
-      dateModified: '2026-10-19',
+      dateModified: '2026-12-13',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       'proficiencyLevel': 'Beginner',
@@ -4057,7 +4193,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-08',
-    dateModified: '2026-10-19',
+    dateModified: '2026-12-13',
     next_refresh_due: '2027-04-19',
     theme: 'Productivity & Knowledge Tools',
     heroImage: '/images/replace-grammarly-notion-ai-with-local-overview-hero-ko.webp',
@@ -4099,7 +4235,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Ollama 글쓰기 교정',
     ],
     leadAnswerBlock:
-      '**Ollama로 실행하는 로컬 LLM은 텍스트를 클라우드 서비스로 보내지 않고도 Grammarly와 Notion AI의 핵심 기능을 대체합니다. Grammarly 대체: Qwen3.5 4B 이상의 모든 모델에서 프롬프트 템플릿("이 단락의 문법을 교정하고 문체를 개선하세요. 교정된 텍스트만 반환하세요.")으로 문법 및 문체 교정. Notion AI 대체: Copilot 또는 Smart Connections 플러그인을 Ollama에 연결한 Obsidian으로 문서 초안 작성과 메모 Q&A. 프라이버시 근거는 구체적입니다: Grammarly 서비스 약관(Section 7.2)은 서비스 운영 및 개선을 위해 사용자 콘텐츠를 사용할 수 있는 라이선스를 Grammarly에 부여하고, Notion AI는 요청을 제3자 모델 제공업체로 전달하는 반면, 로컬 모델은 동일한 텍스트를 사용자 하드웨어에서 처리합니다. 일상적인 글쓰기에서는 격차가 좁고, 가장 큰 곳은 두 군데입니다: Google Docs, Gmail 등 브라우저 편집기에서의 입력 중 실시간 검사, 그리고 도메인별 문체 제안.**',
+      '**Ollama로 실행하는 로컬 LLM은 텍스트를 클라우드 서비스로 보내지 않고도 Grammarly와 Notion AI의 핵심 기능을 대체합니다. Grammarly 대체: Qwen3.5 4B 이상의 모든 모델에서 프롬프트 템플릿("이 단락의 문법을 교정하고 문체를 개선하세요. 교정된 텍스트만 반환하세요.")으로 문법 및 문체 교정. Notion AI 대체: Copilot 플러그인을 Ollama에 연결한 Obsidian으로 문서 초안 작성과 메모 Q&A. 프라이버시 근거는 구체적입니다: Grammarly 서비스 약관(Section 7.2)은 서비스 운영 및 개선을 위해 사용자 콘텐츠를 사용할 수 있는 라이선스를 Grammarly에 부여하고, Notion AI는 요청을 제3자 모델 제공업체로 전달하는 반면, 로컬 모델은 동일한 텍스트를 사용자 하드웨어에서 처리합니다. 일상적인 글쓰기에서는 격차가 좁고, 가장 큰 곳은 두 군데입니다: Google Docs, Gmail 등 브라우저 편집기에서의 입력 중 실시간 검사, 그리고 도메인별 문체 제안.**',
     quickAnswerTop: {
       ko: {
         question: '로컬 LLM이 Grammarly와 Notion AI를 대체할 수 있습니까?',
@@ -4108,12 +4244,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         bullets: [
           '문법 교정: "문법만 교정하고 교정된 텍스트를 반환하세요"라는 시스템 프롬프트가 있는 지시 따르기 능력의 로컬 모델이면 Grammarly의 핵심 교정 사용 사례를 처리합니다.',
           '소형 모델: Qwen3.5 4B와 Phi-4 Mini는 8 GB 기기에 맞고, 16 GB에서 문체 재작성을 하려면 Gemma 4 12B가 한 단계 위 선택입니다.',
-          'Notion AI 대체: Obsidian + Copilot 플러그인(또는 Smart Connections 플러그인)을 Ollama에 연결 — 메모 Q&A, 문서 초안 작성, 콘텐츠 확장.',
+          'Notion AI 대체: Obsidian + Copilot 플러그인을 Ollama에 연결 — 메모 Q&A, 문서 초안 작성, 콘텐츠 확장.',
           '실시간 교정: 로컬 LLM은 Google Docs나 Gmail에서 입력하는 동안 오류에 밑줄을 긋지 않습니다. 단축키/사이드바 워크플로우를 쓰거나, 지원되는 편집기에서 인라인 밑줄이 필요하면 Harper 같은 로컬 규칙 기반 검사기를 사용하세요.',
           '프라이버시: Grammarly는 약관 Section 7.2에 따라 사용자 콘텐츠를 라이선스받고, Notion AI는 요청을 제3자 모델 제공업체로 보냅니다. 로컬 LLM은 외부 전송 없이 로컬에서 처리합니다.',
           '비용: Grammarly Pro는 연간 결제 시 월 $12(월 단위 결제는 $30), Notion AI는 Business 플랜(사용자당 월 약 $20)에 포함됩니다. 로컬 LLM은 하드웨어 비용 이후 무료입니다.',
         ],
-        updatedDate: '2026-10-19',
+        updatedDate: '2026-12-13',
       },
     },
     toc: [
@@ -4140,12 +4276,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         isTldr: true,
         items: [
           '**로컬 LLM은 Grammarly의 핵심 기능인 문법, 명확성, 기본 문체 교정을 대체하지만 실시간 인라인 통합은 대체하지 않습니다.** 워크플로우가 "입력하는 동안 교정이 나타남"에서 "텍스트 선택 → 교정된 버전 받기 → 다시 붙여넣기"로 바뀝니다. 많은 사용자에게 이것은 완전한 프라이버시를 위해 수용할 만한 교환입니다.',
-          '**Notion AI 대체는 더 완전하지만, Notion의 AI를 떠난다는 뜻입니다.** Notion은 Notion AI를 로컬 모델에 연결하는 방법을 문서화하지 않았습니다. 로컬 Ollama 인스턴스에 연결한 Copilot 플러그인(또는 Smart Connections 플러그인)이 있는 Obsidian은 문서 초안 작성, 콘텐츠 확장, 메모 Q&A에서 대등한 기능을 제공하며 모든 처리가 로컬에서 이루어집니다. Notion에 머무르려면 Notion API를 통해 AI 단계를 직접 실행하는 방법뿐입니다.',
+          '**Notion AI 대체는 더 완전하지만, Notion의 AI를 떠난다는 뜻입니다.** Notion은 Notion AI를 로컬 모델에 연결하는 방법을 문서화하지 않았습니다. 로컬 Ollama 인스턴스에 연결한 Copilot 플러그인이 있는 Obsidian은 문서 초안 작성, 콘텐츠 확장, 메모 Q&A에서 대등한 기능을 제공하며 모든 처리가 로컬에서 이루어집니다. Notion에 머무르려면 Notion API를 통해 AI 단계를 직접 실행하는 방법뿐입니다.',
           '**프라이버시 근거는 이론에 그치지 않습니다.** Grammarly 서비스 약관(Section 7.2)은 서비스의 운영, 개선, 개발을 위해 사용자 콘텐츠를 사용할 수 있는 라이선스를 부여합니다. Notion AI는 요청을 제3자 모델 제공업체로 보내며, Notion은 기본적으로 자사와 제공업체 모두 고객 데이터로 학습하지 않는다고 밝힙니다. 로컬 LLM은 외부 전송 없이 동일한 텍스트를 사용자 하드웨어에서 처리합니다.',
           '**문법 교정에는 소형 모델로 충분합니다.** Qwen3.5 4B와 Phi-4 Mini는 8 GB 기기에 맞고, Gemma 4 12B는 16 GB 시스템과 문체 재작성에 적합합니다. 문법 교정 기준으로 이들의 순위를 매긴 공개 벤치마크는 없으므로, 정하기 전에 본인의 단락으로 두 모델을 실행해 보세요.',
-          '**인라인 밑줄이 필요하면 규칙 기반 검사기를 추가하세요.** Harper(로컬, 영어 전용)와 자체 호스팅 LanguageTool 서버는 지원되는 편집기에서 입력 중 오류에 밑줄을 긋습니다. Harper의 기여자 문서는 Chrome 확장에서의 Google Docs 지원을 설명하지만 프로젝트는 아직 초기 단계라고 밝히고 있으며(저희는 테스트하지 않았습니다), Docs에서 LLM 재작성은 선택 → 재작성 → 붙여넣기 워크플로우로 남습니다.',
+          '**인라인 밑줄이 필요하면 규칙 기반 검사기를 추가하세요.** Harper(로컬, 영어 전용)와 자체 호스팅 LanguageTool 서버는 지원되는 편집기에서 입력 중 오류에 밑줄을 긋습니다. Harper의 기여자 문서는 Chrome 확장에서의 Google Docs 지원을 설명하지만 프로젝트는 아직 초기 단계라고 밝히고 있으며(저희는 테스트하지 않았습니다), Docs에서 LLM 재작성은 선택 → 재작성 → 붙여넣기 워크플로우로 남습니다. Mac에서는 베타 버전인 Harper Desktop으로 다른 앱의 입력란에도 밑줄 표시를 넓힐 수 있습니다.',
           '**비용은 부차적인 근거입니다.** Grammarly Pro는 연간 결제 시 월 $12(월 단위 결제는 $30)이고, Notion AI는 별도 추가 기능이 아니라 Business 플랜(사용자당 월 약 $20)의 일부가 되었습니다. 로컬 LLM 등가물은 일회성 하드웨어 비용 이후 무료입니다.',
-          '**설정에 약 20분이 걸립니다.** Ollama 설치 + 모델 다운로드 + Obsidian 플러그인 구성은 일회성 설정입니다.',
+          '**설정은 한 번이면 됩니다.** Ollama 설치 + 모델 다운로드 + Obsidian 플러그인 구성은 일회성 설정입니다.',
         ],
       },
       quickFacts: {
@@ -4153,7 +4289,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '빠른 사실',
         items: [
           '**Grammarly 비용:** 무료(AI 프롬프트 월 100회), Pro는 연간 결제 시 월 $12, 월 단위 결제 시 $30(AI 프롬프트 월 2,000회), Enterprise는 별도 문의.',
-          '**Notion AI 비용:** Business 플랜에 포함(연간 결제 시 사용자당 월 약 $20); Free와 Plus 플랜은 체험만 제공.',
+          '**Notion AI 비용:** Business 플랜에 포함(연간 결제 시 사용자당 월 약 $20); Free와 Plus 플랜은 체험만 제공. 월 단위 결제 시 Business는 사용자당 $24입니다.',
           '**로컬 LLM 비용:** 무료(오픈소스 모델 + Ollama) — 하드웨어 전기 비용만.',
           '**소형 모델 시작점:** 8 GB에서는 Qwen3.5 4B(`qwen3.5:4b`) 또는 Phi-4 Mini(`phi4-mini`); 16 GB에서는 Gemma 4 12B(`gemma4:12b`); 24 GB 이상에서는 Qwen3.8 27B(`qwen3.8:27b`).',
           '**Grammarly 프라이버시:** 서비스 약관 Section 7.2는 Grammarly 서비스의 운영, 개선, 개발을 위해 사용자 콘텐츠를 사용할 수 있는 라이선스를 부여합니다.',
@@ -4183,7 +4319,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '기능': '어조 감지', 'Grammarly': '자동, 명명된 어조', '로컬 LLM 동등': '프롬프트에서 목표 어조 지정', '격차': '명시적 어조 지시 필요' },
           { '기능': '브라우저 확장', 'Grammarly': 'Gmail, Google Docs, 브라우저 필드', '로컬 LLM 동등': '복사-붙여넣기, 단축키, 사이드바', '격차': '브라우저 네이티브 통합 없음' },
           { '기능': 'Notion AI: 문서 작성', 'Grammarly': '해당 없음', '로컬 LLM 동등': 'Obsidian + Copilot → Ollama', '격차': 'Notion UI에 없음; 별도 앱' },
-          { '기능': 'Notion AI: 메모 Q&A', 'Grammarly': '해당 없음', '로컬 LLM 동등': 'Obsidian Smart Connections → Ollama', '격차': 'Obsidian vault 필요; Notion DB 검색 없음' },
+          { '기능': 'Notion AI: 메모 Q&A', 'Grammarly': '해당 없음', '로컬 LLM 동등': 'Obsidian Copilot + Miyo → Ollama', '격차': 'Obsidian vault 필요; Notion DB 검색 없음' },
         ],
         callouts: [
           {
@@ -4249,7 +4385,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { '모델': 'Phi-4 Mini', 'Ollama 태그': 'phi4-mini', '다운로드': '~2.5 GB', '적합 사양': '8 GB RAM', '추천 용도': '빠르고 간단한 교정; 주로 영어' },
           { '모델': 'Qwen3.5 4B', 'Ollama 태그': 'qwen3.5:4b', '다운로드': '~3.3–4 GB', '적합 사양': '8 GB RAM', '추천 용도': '문법만 교정, 짧은 이메일, 다국어' },
-          { '모델': 'Gemma 4 E4B', 'Ollama 태그': 'gemma4:e4b', '다운로드': '~6.6–9.5 GB', '적합 사양': '16 GB RAM', '추천 용도': '다국어 텍스트, 가벼운 문체 수정' },
+          { '모델': 'Gemma 4 E4B', 'Ollama 태그': 'gemma4:e4b', '다운로드': '~6.6 GB', '적합 사양': '16 GB RAM', '추천 용도': '다국어 텍스트, 가벼운 문체 수정' },
           { '모델': 'Gemma 4 12B', 'Ollama 태그': 'gemma4:12b', '다운로드': '~7.7–8 GB', '적합 사양': '16 GB RAM', '추천 용도': '문체 재작성, 어조 조정' },
           { '모델': 'Qwen3.8 27B', 'Ollama 태그': 'qwen3.8:27b', '다운로드': '~18 GB', '적합 사양': '24 GB+ RAM/VRAM', '추천 용도': '길고 섬세한 재작성' },
         ],
@@ -4281,13 +4417,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '도구': '[LanguageTool](https://dev.languagetool.org/http-server)(자체 호스팅)', '유형': 'localhost 규칙 기반 서버', '작동 위치': '브라우저 애드온, "로컬 서버" 설정', '제한': '실험적 설정; Java 서버 실행 필요' },
           { '도구': '[Page Assist](/ko/local-llms/page-assist-review)', '유형': 'Ollama 채팅 사이드바', '작동 위치': 'Chrome, Firefox 사이드바', '제한': '채팅 방식; 결과를 직접 붙여넣기' },
           { '도구': '단축키 + Ollama', '유형': '선택한 텍스트의 LLM 재작성', '작동 위치': 'Google Docs 포함 모든 앱', '제한': 'Raycast(Pro) 또는 AutoHotkey 스크립트' },
+          { '도구': '[Harper Desktop](https://writewithharper.com/desktop)(베타)', '유형': '규칙 기반, 기기 내 실행, LLM 없음', '작동 위치': '대부분의 macOS 앱 입력란', '제한': 'macOS 14 이상만, 영어만, 베타' },
         ],
         items: [
           '**Google Docs 워크플로우:** Docs에서 제안 모드를 켜고 단락을 선택한 뒤 단축키나 사이드바로 보내고 교정된 텍스트를 붙여넣으세요. 제안 모드는 모든 변경 사항을 검토할 수 있게 유지합니다.',
-          '**Google Docs에서의 Harper:** Harper의 기여자 문서에 따르면 Docs는 텍스트를 편집 가능한 페이지 요소가 아니라 캔버스에 그리기 때문에 Docs 지원은 우회 방식으로 구현되었으며, 확장은 아직 초기 단계라고 설명합니다. 저희는 Docs에서 테스트하지 않았습니다. 먼저 문서 사본으로 시도해 보세요.',
-          '**Gmail:** Harper 사이트는 Gmail의 내장 문법 검사기를 끄지 않으면 Gmail이 지원되지 않는다고 안내합니다. 이메일 초안에는 선택-재작성 워크플로우를 사용하세요.',
+          '**Google Docs에서 Harper:** Chrome 웹 스토어 소개 페이지는 지원 사이트로 Google Docs를 명시합니다. 기여자 문서에 따르면 Docs가 텍스트를 canvas에 그리기 때문에 우회 방식에 의존하며, 확장 프로그램은 초기 단계라고 설명합니다. PromptQuorum은 Docs에서 테스트하지 않았으므로 문서 사본에서 먼저 써 보십시오.',
+          '**Gmail:** PromptQuorum은 Gmail에서 Harper를 테스트하지 않았습니다. 밑줄이 나타나지 않으면 Gmail 내장 문법 검사를 꺼 보거나, 선택 후 다시 쓰는 방식을 사용하십시오.',
           '**최적 조합:** 지원되는 편집기에서는 인라인 밑줄용 규칙 기반 검사기를, 재작성·어조·요약에는 로컬 LLM을 함께 쓰세요. Grammarly의 밑줄과 AI 재작성 조합에 가장 가까운 로컬 대응입니다.',
           '**LanguageTool 자체 호스팅:** LanguageTool 서버를 다운로드해 localhost에서 시작한 뒤, 브라우저 애드온의 실험적 설정에서 "로컬 서버"를 선택하세요. 공개 옵션으로 시작하지 않는 한 서버는 사용자 본인의 기기에서만 접근할 수 있습니다.',
+          '**Mac 앱 전반의 밑줄 표시:** Harper Desktop은 macOS 14 이상용 무료 베타로 입력란의 오류에 밑줄을 긋습니다. 명시된 앱에는 Gmail, Notion, Slack, Obsidian이 포함됩니다. LLM 없이 Mac에서 실행되며 영어만 검사합니다. PromptQuorum은 테스트하지 않았습니다.',
         ],
         callouts: [
           {
@@ -4302,19 +4440,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**로컬 Ollama 백엔드가 있는 Obsidian은 메모 작성자와 지식 노동자에게 Notion AI에 가장 가까운 기능적 등가물입니다.** Notion의 데이터베이스 구조를 복제하지는 않지만, 문서 초안 작성과 메모 Q&A에서는 기능이 동등하며 모든 처리가 로컬에서 이루어집니다.',
         image: '/images/replace-grammarly-notion-ai-with-local-notion-ai-setup-flow-en.svg',
-        imageCaption: 'Obsidian에서 Notion AI 대체 설정: Ollama를 설치하고 모델을 받고, Obsidian을 설치하고, localhost:11434를 가리키는 Copilot 플러그인을 추가하고, 전체 vault Q&A를 위해 Smart Connections를 추가한 다음, 문서 작성과 메모 조회를 모두 로컬에서 수행합니다.',
+        imageCaption: 'Obsidian에서 Notion AI 대체하기: Ollama를 설치해 모델을 받고, Obsidian을 설치한 뒤 Ollama를 제공자로 지정한 Copilot 플러그인을 추가합니다. vault 전체를 의미 기반으로 검색하려면 Miyo를 더한 다음, 내 컴퓨터에서 문서를 작성하고 메모를 조회합니다.',
         items: [
           '**Obsidian을 설치하세요** ([obsidian.md](https://obsidian.md)). 개인 및 업무용 모두 무료입니다. 메모를 위한 vault를 만드세요 — AI 플러그인이 인덱싱할 디렉터리입니다.',
-          '**Copilot 플러그인을 설치하세요** (커뮤니티 플러그인 → "Copilot" 검색; [Copilot for Obsidian 리뷰](/ko/power-local-llm/copilot-for-obsidian-review) 참조). 플러그인 설정에서 LLM 제공자로 "Ollama"를 선택하고, 기본 URL로 `http://localhost:11434`를 입력한 뒤 모델을 선택하세요. Copilot은 현재 메모의 맥락에서 질문하고 콘텐츠를 생성할 수 있는 채팅 사이드바를 Obsidian에 추가합니다.',
-          '**vault 전체 Q&A를 위해 Smart Connections 플러그인을 설치하세요.** Smart Connections는 로컬 임베딩 모델로 메모를 임베딩으로 인덱싱하고, LLM에 보내기 전에 관련 메모를 검색하는 질문을 할 수 있게 합니다. 이것이 Notion AI의 "내 메모에 대해 질문하기"를 직접 대체합니다.',
-          '**문서 초안 작성:** Copilot 채팅에서 "이 메모를 기반으로 [주제]에 관한 [문서 유형]을 작성하세요: [핵심 포인트 붙여넣기]"라고 입력하세요. 플러그인은 현재 메모의 맥락을 자동으로 포함합니다. 출력은 채팅에 나타나며, 메모에 복사-붙여넣기 하세요.',
-          '**콘텐츠 확장:** 메모에서 글머리 기호 개요를 선택하고 Copilot 명령 팔레트를 열어 "선택 내용 확장"을 사용하세요 — 모델이 개요를 메모의 글쓰기 스타일에 맞는 산문으로 변환합니다.',
-          '**주간 검토 생성:** "이번 주 메모를 주간 검토 형식으로 요약해 주세요: 성과, 장애물, 다음 행동." Smart Connections가 지난 7일간의 메모를 검색하여 LLM에 자동으로 전달합니다.',
+          '**Copilot 플러그인을 설치합니다**(커뮤니티 플러그인에서 "Copilot" 검색, [Copilot for Obsidian 리뷰](/ko/power-local-llm/copilot-for-obsidian-review) 참고). Settings → Copilot → BYOK에서 Add a provider → Ollama를 선택합니다. 로컬 주소는 `http://localhost:11434/v1`입니다. 이후 채팅 사이드바에서 모델을 고릅니다. 로컬 모델에는 Copilot 라이선스가 필요 없으며, Copilot이 호스팅하는 모델과 유료 도구는 입력을 개발사 Brevilabs로 전송합니다.',
+          '**메모에 관해 질문할 수 있도록 vault 검색을 추가합니다.** Copilot 4는 의미 기반 검색을 별도의 로컬 검색 앱 [Miyo](https://miyo.md)로 옮겼습니다. Settings → Copilot → Miyo에서 연결한 뒤 특정 주제에 대해 무엇을 적었는지 물으면 관련 발췌가 모델에 전달됩니다. Smart Connections 플러그인은 내장 로컬 임베딩 모델로 관련 메모를 계속 찾아 주지만, 무료 핵심 버전에는 더 이상 채팅이 없습니다.',
+          '**문서 초안 작성:** Copilot 채팅에 "다음 메모를 바탕으로 [주제]에 대한 [문서 유형] 초안을 작성해 주세요: [핵심 내용 붙여넣기]"라고 입력합니다. 현재 메모를 첨부하거나 이름을 지정해 맥락에 포함한 뒤 결과를 메모에 복사합니다.',
+          '**콘텐츠 확장:** 글머리 기호 개요를 선택해 같은 문체의 글로 바꿔 달라고 요청하거나, 이 지시를 Copilot 사용자 명령으로 저장해 재사용합니다.',
+          '**주간 검토:** "이번 주 메모를 성과, 장애물, 다음 행동으로 정리해 주세요." 대상 메모나 폴더를 지정하고, 답변이 어떤 메모를 사용했는지 확인한 뒤 활용하세요.',
         ],
         snippetBlocks: [
           {
             type: 'one-sentence',
-            text: '로컬 Ollama 인스턴스에 연결한 Copilot 또는 Smart Connections 플러그인이 있는 Obsidian은 문서 초안 작성, 콘텐츠 확장, 메모 Q&A에서 Notion AI를 대체합니다 — 모든 처리가 로컬에서 이루어지고 어떤 외부 서버로도 콘텐츠가 전송되지 않습니다.',
+            text: '로컬 Ollama 인스턴스에 연결한 Copilot 플러그인이 있는 Obsidian은 문서 초안 작성, 콘텐츠 확장, 메모 Q&A에서 Notion AI를 대체합니다 — 모든 처리가 로컬에서 이루어지고 어떤 외부 서버로도 콘텐츠가 전송되지 않습니다.',
           },
           {
             type: 'plain-terms',
@@ -4400,7 +4538,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Grammarly 데이터 라이선스:** [Grammarly 서비스 약관](https://www.grammarly.com/terms) Section 7.2에 따라 사용자는 콘텐츠의 소유권을 유지하지만, Grammarly에 서비스의 운영, 제공, 개선과 신제품·신기능 개발을 포함한 명시된 목적으로 콘텐츠를 사용할 수 있는 전 세계적, 비독점적, 로열티 없는 라이선스를 부여합니다. 약관은 또한 제안을 수락하거나 거부하는 행동이 제안 엔진 학습에 도움이 될 수 있다고 밝힙니다. Grammarly는 자사의 LLM 파트너가 고객 데이터를 모델 학습에 사용하는 것이 허용되지 않는다고 밝힙니다.',
           '**Notion AI 데이터 흐름:** Notion은 AI 요청을 여러 모델 제공업체로 라우팅합니다(현재 목록은 하위 처리자 페이지에 있습니다). Notion은 기본적으로 자사와 AI 제공업체 모두 고객 데이터로 모델을 학습하지 않는다고 밝힙니다. Enterprise는 LLM 제공업체와의 데이터 제로 보존을 제공하며, 다른 플랜에서는 제공업체가 최대 30일간 데이터를 보관합니다.',
-          '**로컬 LLM 데이터 흐름:** 외부 전송 없음. Ollama는 기본적으로 localhost에서 수신하며 추론은 아웃바운드 연결을 만들지 않습니다. 모델 가중치는 디스크의 정적 파일이고, 텍스트는 메모리에서 처리됩니다.',
+          '**로컬 LLM 데이터 흐름:** 외부 전송 없음. Ollama는 기본적으로 localhost에서 수신하며 추론은 아웃바운드 연결을 만들지 않습니다. 모델 가중치는 디스크의 정적 파일이고, 텍스트는 메모리에서 처리됩니다. Ollama는 클라우드 호스팅 모델(cloud 표시 태그)도 제공하며, 이 모델은 프롬프트를 Ollama 서비스로 전송합니다. 텍스트가 기기에 남아야 한다면 선택하지 마십시오.',
           '**GDPR / 전문가 비밀유지 함의:** 법률 전문가, 의료 종사자 등 비밀유지 의무가 있는 사람은 고객 관련 콘텐츠에 Grammarly나 Notion AI를 사용하기 전에 계약상 보호 조항을 확인해야 합니다. 로컬 LLM은 데이터가 기기를 떠나지 않으므로 제3자 처리자 문제를 피합니다.',
           '**원격 측정:** 클라우드 도구는 텍스트 자체 외에 사용 및 상호작용 데이터를 수집합니다. 로컬 앱은 서로 다르므로 각 앱의 원격 측정 설정을 확인하고, 감사 수준의 확신이 필요하면 아웃바운드 트래픽을 직접 모니터링하세요.',
         ],
@@ -4420,7 +4558,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { '도구': '[Grammarly Free](https://www.grammarly.com/plans)', '월 비용': '$0', '연 비용': '$0', '참고': 'AI 프롬프트 월 100회; 기본 검사' },
           { '도구': '[Grammarly Pro](https://www.grammarly.com/plans)', '월 비용': '월 $12(연 결제)', '연 비용': '연 $144', '참고': 'AI 프롬프트 월 2,000회; 월 결제는 월 $30' },
-          { '도구': '[Notion AI](https://www.notion.com/pricing)', '월 비용': 'Business 포함(~$20/사용자)', '연 비용': '~$240/사용자/년', '참고': 'Free·Plus: 체험만; 별도 추가 기능 없음' },
+          { '도구': '[Notion AI](https://www.notion.com/pricing)', '월 비용': 'Business 포함(~$20/사용자)', '연 비용': '~$240/사용자/년', '참고': 'Free·Plus: 체험만; 월 결제 시 사용자당 $24' },
           { '도구': '[Ollama(로컬 LLM)](https://ollama.com)', '월 비용': '$0', '연 비용': '$0', '참고': '무료 오픈소스; 전기 비용만' },
           { '도구': '[Obsidian(Notion 대체)](https://obsidian.md)', '월 비용': '$0', '연 비용': '$0', '참고': '개인·업무용 무료' },
         ],
@@ -4442,6 +4580,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**소형 모델에 전체 문서 전송.** 소형 모델은 긴 입력에서 흐트러집니다. 긴 문서는 섹션으로 나누어 각 섹션을 독립적으로 교정하세요.',
           '**LLM에서 인라인 밑줄 기대.** LLM은 요청받을 때 답하며, 입력하는 것을 지켜보지 않습니다. 입력 중 밑줄이 필요하면 Harper 같은 로컬 규칙 기반 검사기를 추가하세요.',
           '**Notion AI가 로컬 모델을 쓸 수 있다고 가정.** Notion은 이를 지원한다고 문서화하지 않았습니다. Ollama와 함께 Notion API를 사용하거나, AI 비중이 큰 메모를 로컬 우선 앱으로 옮기세요.',
+          '**브라우저 확장이 Ollama에서 403 오류를 받습니다.** Ollama는 기본적으로 127.0.0.1과 0.0.0.0의 교차 출처 요청만 허용합니다. 확장 프로그램의 오리진을 `OLLAMA_ORIGINS`에 추가하십시오. `chrome-extension://*` 같은 와일드카드는 설치된 모든 확장 프로그램이 모델에 접근하도록 허용합니다.',
         ],
       },
       sources: {
@@ -4463,6 +4602,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Ollama 모델 라이브러리 — [ollama.com/library/gemma4](https://ollama.com/library/gemma4), [ollama.com/library/qwen3.5](https://ollama.com/library/qwen3.5), [ollama.com/library/qwen3.8](https://ollama.com/library/qwen3.8)',
           'Obsidian Copilot 플러그인 문서 — [GitHub: logancyang/obsidian-copilot](https://github.com/logancyang/obsidian-copilot)',
           'Obsidian Smart Connections 플러그인 — [GitHub: brianpetro/obsidian-smart-connections](https://github.com/brianpetro/obsidian-smart-connections)',
+          'Harper Desktop(베타) — [writewithharper.com/desktop](https://writewithharper.com/desktop)',
+          'Chrome 웹 스토어의 Harper — [chromewebstore.google.com](https://chromewebstore.google.com/detail/lodbfhdipoipcjmlebjbgmmgekckhpfb)',
+          'Copilot for Obsidian: vault 검색과 Miyo — [GitHub: obsidian-copilot/docs](https://github.com/logancyang/obsidian-copilot/blob/master/docs/vault-search-and-indexing.md)',
+          'Ollama FAQ(허용 오리진) — [docs.ollama.com/faq](https://docs.ollama.com/faq)',
+          '브라우저 확장 inline-scribe — [GitHub: mk668a/inline-scribe](https://github.com/mk668a/inline-scribe)',
+          'Notion Custom Agents와 크레딧 — [notion.com/blog/introducing-custom-agents](https://www.notion.com/blog/introducing-custom-agents)',
         ],
       },
       faq: {
@@ -4511,11 +4656,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Obsidian Copilot 플러그인이 내 메모를 클라우드로 전송합니까?',
-            a: '로컬 Ollama 인스턴스를 사용하도록 구성된 경우에는 그렇지 않습니다. 플러그인은 클라우드 LLM(OpenAI, Anthropic)과 로컬 Ollama를 모두 지원합니다. Ollama를 LLM 제공자로 선택하고 localhost URL을 입력하면 모든 AI 처리가 로컬에서 이루어집니다. 어떤 메모 콘텐츠도 외부로 전송되지 않습니다. 감사 수준의 검증이 필요하다면 Little Snitch(macOS)나 Wireshark 같은 도구로 네트워크 트래픽을 모니터링하여 확인하세요.',
+            a: '로컬 Ollama 인스턴스를 사용하도록 구성된 경우에는 그렇지 않습니다. 플러그인은 클라우드 LLM(OpenAI, Anthropic)과 로컬 Ollama를 모두 지원합니다. Ollama를 LLM 제공자로 선택하고 localhost URL을 입력하면 모든 AI 처리가 로컬에서 이루어집니다. 어떤 메모 콘텐츠도 외부로 전송되지 않습니다. 감사 수준의 검증이 필요하다면 Little Snitch(macOS)나 Wireshark 같은 도구로 네트워크 트래픽을 모니터링하여 확인하세요. Copilot이 호스팅하는 모델과 유료 클라우드 기능은 다릅니다. 입력이 Brevilabs로 전송됩니다. 모델 선택 목록도 확인하십시오. Copilot Chat에는 무료 호스팅 모델이 표시될 수 있으며, 문서는 해당 제공자가 프롬프트를 기록할 수 있다고 경고합니다.',
           },
           {
             q: 'Google Docs나 Gmail에서 로컬 LLM을 사용할 수 있습니까?',
-            a: '직접은 불가능합니다 — 브라우저 텍스트 필드에서 Grammarly의 통합에 필적하는 로컬 LLM 브라우저 확장은 찾지 못했습니다. 우회 방법: (1) Google Docs에서 텍스트를 선택해 복사하고, 로컬 AI 앱에 붙여넣고, 교정된 버전을 복사해 다시 붙여넣기; (2) 선택한 텍스트를 처리해 대체하는 단축키 도구(로컬 모델을 쓰는 Raycast는 Pro가 필요하고, Ollama API를 호출하는 AutoHotkey 스크립트는 무료); (3) 선택한 텍스트를 읽고 로컬 Ollama API를 호출하는 커스텀 Chrome 확장(GitHub에 오픈소스 템플릿 있음). 이 중 어느 것도 Grammarly의 매끄러운 인라인 경험과 동등하지 않습니다.',
+            a: '직접은 불가능합니다 — 브라우저 텍스트 필드에서 Grammarly의 통합에 필적하는 로컬 LLM 브라우저 확장은 찾지 못했습니다. 우회 방법: (1) Google Docs에서 텍스트를 선택해 복사하고, 로컬 AI 앱에 붙여넣고, 교정된 버전을 복사해 다시 붙여넣기; (2) 선택한 텍스트를 처리해 대체하는 단축키 도구(로컬 모델을 쓰는 Raycast는 Pro가 필요하고, Ollama API를 호출하는 AutoHotkey 스크립트는 무료); (3) 선택한 텍스트를 읽고 로컬 Ollama API를 호출하는 커스텀 Chrome 확장(GitHub에 오픈소스 템플릿 있음). 이 중 어느 것도 Grammarly의 매끄러운 인라인 경험과 동등하지 않습니다. 시도해 볼 수 있는 오픈소스로 inline-scribe(MIT)가 있습니다. Alt+G로 입력란을 검사하고 수정 사항을 하나씩 수락하거나 거절하는 Chrome 확장입니다. 기본값은 Chrome 내장 모델이며 Ollama로 바꿀 수 있습니다. PromptQuorum은 Google Docs를 포함해 테스트하지 않았습니다.',
           },
           {
             q: '이 설정이 전문적 사용을 위한 HIPAA 또는 GDPR을 준수합니까?',
@@ -4532,6 +4677,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             q: 'Grammarly는 어떤 LLM을 사용합니까? Grammarly는 LLM입니까?',
             a: 'Grammarly는 단일 모델이 아니라 글쓰기 제품입니다. Grammarly는 우리가 확인한 페이지(요금제, 약관, 책임 있는 AI 페이지)에서 기반 모델명을 밝히지 않습니다. 책임 있는 AI 페이지는 생성형 AI 기능을 구동하는 데 사용되는 정보가 LLM 파트너와 공유되며 그 파트너는 고객 데이터를 모델 학습에 사용하는 것이 허용되지 않는다고 밝힙니다. Notion AI도 비슷합니다: 하위 처리자 페이지에 나열된 여러 제공업체를 조합해 사용합니다. 연구자들은 또한 Hugging Face의 grammarly 조직 아래에 공개 텍스트 편집 모델(CoEdIT, 7억 7천만~110억 파라미터)을 게시했는데, 이는 제품 자체가 아니라 연구용 모델입니다. 프라이버시에서 중요한 것은 데이터 처리 방식입니다: 두 제품 모두 전송한 텍스트는 벤더의 서버에서 처리됩니다. 로컬 LLM은 이를 피합니다 — 텍스트가 기기 밖으로 나가지 않습니다.',
+          },
+          {
+            q: '일기를 업로드하지 않고 문법을 다듬으려면 어떻게 합니까?',
+            a: '내 컴퓨터의 Ollama나 LM Studio에서 소형 모델(8 GB 기기라면 Qwen3.5 4B 등)을 실행하고 "문법과 맞춤법만 고치고, 내 표현과 어조는 유지하며, 교정된 본문만 반환하세요"라고 지시합니다. 앱의 클라우드 기능은 끄고, 한 편씩 붙여넣은 뒤 바꾸기 전에 원문과 비교하십시오. 오타 밑줄 표시로 충분하다면 Harper가 모델 없이 기기에서 검사합니다. 다만 동기화나 백업 서비스는 여전히 일기를 기기 밖으로 복사할 수 있습니다.',
+          },
+          {
+            q: '2026년에 Grammarly와 Notion AI는 무엇이 달라졌습니까?',
+            a: 'Grammarly는 2025년 말 발표에 따라 현재 Superhuman에 속하며, 약관은 Superhuman Platform Inc.(구 Grammarly, Inc.)를 제공자로 명시합니다. Grammarly Pro의 표시 가격은 연간 결제 시 월 $12, 월 단위 결제 시 $30입니다. Notion에서는 2026년 5월 4일부터 Custom Agents가 유료 Notion 크레딧을 사용하며, Business와 Enterprise 좌석에는 월간 크레딧이 포함됩니다. 확인한 문서에서는 두 제품 모두 자체 로컬 모델에 연결하는 옵션을 찾지 못했습니다.',
           },
         ],
       },
@@ -4560,7 +4713,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       url: 'https://www.promptquorum.com/ko/power-local-llm/replace-grammarly-notion-ai-with-local',
       inLanguage: 'ko',
       datePublished: '2026-05-08',
-      dateModified: '2026-10-19',
+      dateModified: '2026-12-13',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       'proficiencyLevel': 'Beginner',
