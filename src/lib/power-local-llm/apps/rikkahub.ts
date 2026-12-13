@@ -14,7 +14,7 @@ export const app: ToolRecord = {
   platforms: ['android'],
   worksWith: null,
   engine: 'builtin',
-  license: 'MIT',
+  license: 'AGPL-3.0', // rikkahub/rikkahub LICENSE, read 2026-12-13
   price: 'free',
   hardware: { ramGb: null, vramGb: null, cpuOnly: null, variesByModel: true }, // per github.com/rikkahub/rikkahub README: confirmed as a native Android LLM chat client that switches between providers; no RAM, Android-version, or GPU minimum is documented in the README. Verified 2026-09-13
   stars: 7400,
