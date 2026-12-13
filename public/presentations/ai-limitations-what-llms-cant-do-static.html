@@ -466,7 +466,7 @@
                         intro: '',
                         items: [
                             '<strong>No Reliable Multi-Step Reasoning:</strong> Models lack working memory between token predictions. Fix: Chain-of-thought.',
-                            '<strong>Context Window Caps:</strong> GPT-5.5 128K, Claude Opus 4.8 1M, Gemini 3.1 Pro 2M tokens. Fix: Summarize or retrieve.',
+                            '<strong>Context Window Caps:</strong> GPT-6.3 Astra 1.05M, Claude Opus 5.5 1M, Gemini 4 Neon 1M tokens. Fix: Summarize or retrieve.',
                             '<strong>No Persistent Memory:</strong> Each conversation starts blank. Fix: App-layer memory injection (vector DB, summaries).'
                         ]
                     },
@@ -475,8 +475,8 @@
                         h2: 'Limitations 6–8: Actions, Bias, Self-Verification',
                         intro: '',
                         items: [
-                            '<strong>Cannot Take Real Actions:</strong> Output text only. Fix: Tool use / function calls in GPT-5.5, Claude, Gemini.',
-                            '<strong>Training Data Bias:</strong> Mostly English-language, Western, pre-2025 content. Fix: Provide domain context explicitly.',
+                            '<strong>Cannot Take Real Actions:</strong> Output text only. Fix: Tool use / function calls in GPT-6.3 Astra, Claude, Gemini.',
+                            '<strong>Training Data Bias:</strong> Mostly English-language, Western content. Fix: Provide domain context explicitly.',
                             '<strong>Cannot Self-Verify:</strong> No access to ground truth. Cannot fact-check its own claims. Fix: External human validation.'
                         ]
                     },
@@ -524,7 +524,7 @@
                             },
                             {
                                 q: 'Do all models have these same 8 limitations?',
-                                a: 'Yes. They\'re structural to transformer architecture. Severity varies (Gemini 3.1 Pro 2M context vs. Claude Opus 4.8 1M), but all eight apply universally.'
+                                a: 'Yes. They\'re structural to transformer architecture. Severity varies (GPT-6.3 Astra 1.05M context vs. Claude Opus 5.5 1M), but all eight apply universally.'
                             },
                             {
                                 q: 'Can fine-tuning remove these limits?',
@@ -537,9 +537,9 @@
                         h2: 'Regional Context: Limitations Vary by Location',
                         intro: '',
                         items: [
-                            '<strong>EU:</strong> GDPR applies — data residency & bias audits required',
-                            '<strong>China:</strong> Content restrictions — models cannot discuss certain topics',
-                            '<strong>Japan:</strong> METI governance — traceability & documentation for regulated uses',
+                            '<strong>EU:</strong> GDPR applies to personal data; EU AI Act: high-risk providers document limitations',
+                            '<strong>China:</strong> Services may restrict some topics',
+                            '<strong>Japan:</strong> Check the AI business guidelines and document limitations',
                             'All regions face identical 8 structural limitations; compliance adds operational constraints.'
                         ]
                     },
@@ -608,7 +608,7 @@
                         intro: '',
                         items: [
                             '<strong>Kein zuverlässiges Multi-Schritt-Reasoning:</strong> Modelle ermangeln des Arbeitsspeichers zwischen Token-Vorhersagen. Lösung: Chain-of-Thought.',
-                            '<strong>Kontextfenster-Obergrenze:</strong> GPT-5.5 128K, Claude Opus 4.8 1M, Gemini 3.1 Pro 2M Tokens. Lösung: Zusammenfassung oder Abruf.',
+                            '<strong>Kontextfenster-Obergrenze:</strong> GPT-6.3 Astra 1.05M, Claude Opus 5.5 1M, Gemini 4 Neon 1M Tokens. Lösung: Zusammenfassung oder Abruf.',
                             '<strong>Kein dauerhaftes Gedächtnis:</strong> Jedes Gespräch beginnt von vorne. Lösung: App-Schicht-Speicherinjektion (Vektor-DB, Zusammenfassungen).'
                         ]
                     },
@@ -617,8 +617,8 @@
                         h2: 'Grenzen 6–8: Aktionen, Bias, Selbstverifizierung',
                         intro: '',
                         items: [
-                            '<strong>Kann keine echten Aktionen ausführen:</strong> Nur Textausgabe. Lösung: Tool-Einsatz / Funktionsaufrufe in GPT-5.5, Claude, Gemini.',
-                            '<strong>Trainingsdaten-Bias:</strong> Hauptsächlich englischsprachig, westlich, vor 2025. Lösung: Domänenkontext explizit bereitstellen.',
+                            '<strong>Kann keine echten Aktionen ausführen:</strong> Nur Textausgabe. Lösung: Tool-Einsatz / Funktionsaufrufe in GPT-6.3 Astra, Claude, Gemini.',
+                            '<strong>Trainingsdaten-Bias:</strong> Hauptsächlich englischsprachig, westlich. Lösung: Domänenkontext explizit bereitstellen.',
                             '<strong>Kann nicht selbst verifizieren:</strong> Kein Zugriff auf Grundwahrheit. Kann Behauptungen nicht selbst überprüfen. Lösung: Externe menschliche Validierung.'
                         ]
                     },
@@ -679,9 +679,9 @@
                         h2: 'Regionaler Kontext: Grenzen nach Standort',
                         intro: '',
                         items: [
-                            '<strong>EU:</strong> DSGVO trifft zu — Datenschutz & Bias-Audits erforderlich',
-                            '<strong>China:</strong> Inhaltsbeschränkungen — Modelle können bestimmte Themen nicht diskutieren',
-                            '<strong>Japan:</strong> METI-Governance — Rückverfolgung & Dokumentation für regulierte Anwendungen',
+                            '<strong>EU:</strong> DSGVO gilt für personenbezogene Daten; AI Act: Anbieter von Hochrisiko-KI dokumentieren Grenzen',
+                            '<strong>China:</strong> Dienste können manche Themen einschränken',
+                            '<strong>Japan:</strong> KI-Leitlinien für Unternehmen prüfen und Grenzen dokumentieren',
                             'Alle Regionen sehen identische 8 strukturelle Grenzen; Compliance fügt operative Einschränkungen hinzu.'
                         ]
                     },
@@ -750,7 +750,7 @@
                         intro: '',
                         items: [
                             '<strong>Pas de Raisonnement Multi-Étapes Fiable :</strong> Les modèles manquent de mémoire de travail entre les prédictions de tokens. Solution : Chaîne de pensée.',
-                            '<strong>Limites de Fenêtre Contextuelle :</strong> GPT-5.5 128K, Claude Opus 4.8 1M, Gemini 3.1 Pro 2M tokens. Solution : Résumer ou récupérer.',
+                            '<strong>Limites de Fenêtre Contextuelle :</strong> GPT-6.3 Astra 1.05M, Claude Opus 5.5 1M, Gemini 4 Neon 1M tokens. Solution : Résumer ou récupérer.',
                             '<strong>Pas de Mémoire Persistante :</strong> Chaque conversation commence vierge. Solution : Injection de mémoire au niveau app (BD vectorielle, résumés).'
                         ]
                     },
@@ -759,8 +759,8 @@
                         h2: 'Limitations 6–8 : Actions, Biais, Auto-Vérification',
                         intro: '',
                         items: [
-                            '<strong>Impossible de Prendre des Actions Réelles :</strong> Sortie texte uniquement. Solution : Utilisation d\'outils / appels de fonction dans GPT-5.5, Claude, Gemini.',
-                            '<strong>Biais des Données d\'Entraînement :</strong> Principalement en anglais, occidental, pré-2025. Solution : Fournir du contexte spécifique au domaine.',
+                            '<strong>Impossible de Prendre des Actions Réelles :</strong> Sortie texte uniquement. Solution : Utilisation d\'outils / appels de fonction dans GPT-6.3 Astra, Claude, Gemini.',
+                            '<strong>Biais des Données d\'Entraînement :</strong> Principalement en anglais, occidental. Solution : Fournir du contexte spécifique au domaine.',
                             '<strong>Impossible d\'Auto-Vérification :</strong> Pas d\'accès à la vérité fondamentale. Impossible de vérifier ses propres affirmations. Solution : Validation humaine externe.'
                         ]
                     },
@@ -821,9 +821,9 @@
                         h2: 'Contexte Régional : Les Limitations Varient par Zone',
                         intro: '',
                         items: [
-                            '<strong>UE :</strong> RGPD s\'applique — résidence de données et audits de biais requis',
-                            '<strong>Chine :</strong> Restrictions de contenu — les modèles ne peuvent pas discuter de certains sujets',
-                            '<strong>Japon :</strong> Gouvernance METI — traçabilité & documentation pour les usages réglementés',
+                            '<strong>UE :</strong> le RGPD s\'applique aux données personnelles ; règlement IA : les fournisseurs à haut risque documentent les limites',
+                            '<strong>Chine :</strong> des services peuvent restreindre certains sujets',
+                            '<strong>Japon :</strong> consulter les lignes directrices IA et documenter les limites',
                             'Toutes les régions font face aux mêmes 8 limitations structurelles ; la conformité ajoute des contraintes opérationnelles.'
                         ]
                     },
@@ -892,7 +892,7 @@
                         intro: '',
                         items: [
                             '<strong>信頼できる多段階推論なし：</strong> モデルはトークン予測間の作業メモリを欠いている。回避策：チェーンオブソート。',
-                            '<strong>コンテキストウィンドウキャップ：</strong> GPT-5.5 128K、Claude Opus 4.8 1M、Gemini 3.1 Pro 2M トークン。回避策：要約または取得。',
+                            '<strong>コンテキストウィンドウキャップ：</strong> GPT-6.3 Astra 105万、Claude Opus 5.5 100万、Gemini 4 Neon 100万 トークン。回避策：要約または取得。',
                             '<strong>永続的メモリなし：</strong> 各会話は白紙から始まる。回避策：アプリ層メモリ注入（ベクトルDB、要約）。'
                         ]
                     },
@@ -901,8 +901,8 @@
                         h2: '制限6～8：アクション、バイアス、自己検証',
                         intro: '',
                         items: [
-                            '<strong>実際のアクションを実行できない：</strong> テキスト出力のみ。回避策：GPT-5.5、Claude、Geminiでのツール使用/関数呼び出し。',
-                            '<strong>トレーニングデータバイアス：</strong> 主に英語、西洋、2025年以前のコンテンツ。回避策：ドメイン固有のコンテキストを明示的に提供。',
+                            '<strong>実際のアクションを実行できない：</strong> テキスト出力のみ。回避策：GPT-6.3 Astra、Claude、Geminiでのツール使用/関数呼び出し。',
+                            '<strong>トレーニングデータバイアス：</strong> 主に英語、西洋のコンテンツ。回避策：ドメイン固有のコンテキストを明示的に提供。',
                             '<strong>自己検証できない：</strong> 基本的な真実へのアクセスなし。独自の主張を事実確認できない。回避策：外部の人間による検証。'
                         ]
                     },
@@ -963,9 +963,9 @@
                         h2: '地域コンテキスト：場所による制限の違い',
                         intro: '',
                         items: [
-                            '<strong>EU：</strong> GDPR適用 — データレジデンス＆バイアス監査必須',
-                            '<strong>中国：</strong> コンテンツ制限 — モデルは特定のトピックを論じることができない',
-                            '<strong>日本：</strong> METI ガバナンス — 規制対象用途の追跡可能性＆ドキュメント必須',
+                            '<strong>EU：</strong> 個人データにはGDPRが適用。AI法では高リスクAIの提供者が限界を明記',
+                            '<strong>中国：</strong> サービスによって一部の話題が制限される',
+                            '<strong>日本：</strong> AI事業者ガイドラインを確認し、限界を文書化',
                             'すべての地域が同じ8つの構造的制限に直面；コンプライアンスは運用上の制約を追加。'
                         ]
                     },
@@ -1034,7 +1034,7 @@
                         intro: '',
                         items: [
                             '<strong>无可靠的多步推理：</strong> 模型在令牌预测之间缺乏工作记忆。解决方案：思维链。',
-                            '<strong>上下文窗口限制：</strong> GPT-5.5 128K、Claude Opus 4.8 1M、Gemini 3.1 Pro 2M 个令牌。解决方案：总结或检索。',
+                            '<strong>上下文窗口限制：</strong> GPT-6.3 Astra 105 万、Claude Opus 5.5 100 万、Gemini 4 Neon 100 万 个令牌。解决方案：总结或检索。',
                             '<strong>无持久记忆：</strong> 每次对话从零开始。解决方案：应用层记忆注入（向量数据库、摘要）。'
                         ]
                     },
@@ -1043,8 +1043,8 @@
                         h2: '限制 6-8：行动、偏差、自我验证',
                         intro: '',
                         items: [
-                            '<strong>无法采取实际行动：</strong> 仅文本输出。解决方案：GPT-5.5、Claude、Gemini 中的工具使用/函数调用。',
-                            '<strong>训练数据偏差：</strong> 主要是英文、西方、2025 年前的内容。解决方案：明确提供特定领域背景。',
+                            '<strong>无法采取实际行动：</strong> 仅文本输出。解决方案：GPT-6.3 Astra、Claude、Gemini 中的工具使用/函数调用。',
+                            '<strong>训练数据偏差：</strong> 主要是英文、西方内容。解决方案：明确提供特定领域背景。',
                             '<strong>无法自我验证：</strong> 无法访问基本真实。无法事实检查自己的陈述。解决方案：外部人工验证。'
                         ]
                     },
@@ -1105,9 +1105,9 @@
                         h2: '地区背景：按位置划分的限制',
                         intro: '',
                         items: [
-                            '<strong>欧盟：</strong> GDPR 适用 — 需要数据驻留和偏差审计',
-                            '<strong>中国：</strong> 内容限制 — 模型无法讨论某些话题',
-                            '<strong>日本：</strong> METI 治理 — 受管制用途需要可追溯性和文件',
+                            '<strong>欧盟：</strong> 个人数据适用 GDPR；《人工智能法》要求高风险系统提供者写明局限',
+                            '<strong>中国：</strong> 部分服务会限制某些话题',
+                            '<strong>日本：</strong> 查阅 AI 事业者指南并记录局限',
                             '所有地区都面临相同的 8 个结构性限制；合规增加运营约束。'
                         ]
                     },
