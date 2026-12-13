@@ -16,7 +16,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     affiliateDisclosure: true,
     affiliatePage: true,
     publishDate: '2026-05-26',
-    dateModified: '2026-11-22',
+    dateModified: '2026-12-13',
     parentArticle: '/local-llms/cloud-gpu-rental-comparison-2026',
     leadAnswerBlock: '**For QLoRA fine-tuning of Llama 3.1 8B or Qwen3 14B in 2026, an RTX 4090 24GB on RunPod Community Cloud at $0.34/hr or an A40 48GB at $0.35/hr both stay well under $1/hour. Vast.ai RTX 3090 (24 GB) listings are a marketplace option for 7B runs; their rates were not verified for this update. RunPod rates are per RunPod\'s pricing page as of 2026-11-22; a typical fine-tuning run costs roughly $0.70–$1.40 at those rates.**',
     quickAnswerTop: {
@@ -97,12 +97,12 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'rent-steps',
         title: 'How to Rent a GPU for Fine-Tuning in 5 Steps',
         content: 'Renting a GPU for fine-tuning takes about 15 minutes of setup: pick a card by VRAM, rent a pod with a persistent volume, start from a prebuilt training image, run a short test, then launch the full job and stop the pod when it finishes.',
-        numberedItems: [
-          { title: 'Pick the GPU by VRAM', whyItMatters: 'QLoRA needs roughly 6 GB for 8B models, 8.5 GB for 14B, and 41 GB for 70B at minimum. Add headroom for context length and batch size: a 24 GB RTX 4090 covers most 7B–14B jobs, an 80 GB A100 covers 70B.' },
-          { title: 'Rent a pod with a persistent volume', whyItMatters: 'On RunPod, choose the lower-priced Community Cloud and attach a network volume; on Vast.ai, filter by reliability and disk size. Checkpoints saved to the volume survive if the pod is stopped or reclaimed. Load only the credit you plan to use.' },
-          { title: 'Start from a prebuilt training image', whyItMatters: 'Use Unsloth\'s official unsloth/unsloth Docker image (or an Axolotl image) so CUDA, PyTorch, and PEFT are already installed. Open Jupyter or SSH in and load your dataset.' },
-          { title: 'Run a 50-step test', whyItMatters: 'Train for 50 steps first to confirm the dataset format, memory use, and speed. Multiply the measured seconds per step by your planned step count to estimate the final cost before you commit.' },
-          { title: 'Launch the full run, save the adapter, stop the pod', whyItMatters: 'Save LoRA adapters to the volume or download them, then stop or delete the pod immediately. Idle pods keep billing by the hour.' },
+        items: [
+          '**1. Pick the GPU by VRAM**: QLoRA needs roughly 6 GB for 8B models, 8.5 GB for 14B, and 41 GB for 70B at minimum. Add headroom for context length and batch size: a 24 GB RTX 4090 covers most 7B–14B jobs, an 80 GB A100 covers 70B.',
+          '**2. Rent a pod with a persistent volume**: On RunPod, choose the lower-priced Community Cloud and attach a network volume; on Vast.ai, filter by reliability and disk size. Checkpoints saved to the volume survive if the pod is stopped or reclaimed. Load only the credit you plan to use.',
+          '**3. Start from a prebuilt training image**: Use Unsloth\'s official unsloth/unsloth Docker image (or an Axolotl image) so CUDA, PyTorch, and PEFT are already installed. Open Jupyter or SSH in and load your dataset.',
+          '**4. Run a 50-step test**: Train for 50 steps first to confirm the dataset format, memory use, and speed. Multiply the measured seconds per step by your planned step count to estimate the final cost before you commit.',
+          '**5. Launch the full run, save the adapter, stop the pod**: Save LoRA adapters to the volume or download them, then stop or delete the pod immediately. Idle pods keep billing by the hour.',
         ],
       },
       fastEnvironments: {
@@ -217,7 +217,7 @@ schema: { '@type': 'TechArticle', headline: 'Best Cloud GPU for LLM Fine-Tuning 
     educationalLevel: 'Intermediate',
     affiliateDisclosure: true,
     publishDate: '2026-05-26',
-    dateModified: '2026-11-22',
+    dateModified: '2026-12-13',
     parentArticle: '/local-llms/cloud-gpu-rental-comparison-2026',
     leadAnswerBlock: '**Für QLoRA-Fine-Tuning von Llama 3.1 8B oder Qwen3 14B 2026 bleiben eine RTX 4090 24GB auf RunPod Community Cloud für 0,34 $/Std. oder ein A40 48GB für 0,35 $/Std. deutlich unter 1 $/Stunde. Vast.ai-Angebote für die RTX 3090 (24 GB) sind eine Marktplatz-Option für 7B-Läufe; ihre Preise wurden für diese Aktualisierung nicht verifiziert. Die RunPod-Preise stammen von RunPods Preisseite mit Stand vom 2026-11-22; ein typischer Fine-Tuning-Lauf kostet dazu etwa 0,70–1,40 $.**',
     quickAnswerTop: {
@@ -298,12 +298,12 @@ schema: { '@type': 'TechArticle', headline: 'Best Cloud GPU for LLM Fine-Tuning 
         id: 'rent-steps',
         title: 'So mieten Sie eine GPU für Fine-Tuning in 5 Schritten',
         content: 'Eine GPU für Fine-Tuning zu mieten dauert etwa 15 Minuten Einrichtung: Karte nach VRAM wählen, Pod mit persistentem Volume mieten, von einem fertigen Trainings-Image starten, kurz testen, dann den vollen Job starten und den Pod danach stoppen.',
-        numberedItems: [
-          { title: 'GPU nach VRAM wählen', whyItMatters: 'QLoRA braucht mindestens etwa 6 GB für 8B-Modelle, 8,5 GB für 14B und 41 GB für 70B. Planen Sie Reserve für Kontextlänge und Batchgröße ein: Eine RTX 4090 mit 24 GB deckt die meisten 7B–14B-Jobs ab, eine A100 mit 80 GB 70B.' },
-          { title: 'Pod mit persistentem Volume mieten', whyItMatters: 'Bei RunPod die preisgünstigere Community Cloud wählen und ein Netzwerk-Volume anhängen; bei Vast.ai nach Zuverlässigkeit und Festplattengröße filtern. Auf dem Volume gespeicherte Checkpoints überleben, wenn der Pod gestoppt oder entzogen wird. Nur das Guthaben aufladen, das Sie einplanen.' },
-          { title: 'Von einem fertigen Trainings-Image starten', whyItMatters: 'Unsloths offizielles Docker-Image unsloth/unsloth (oder ein Axolotl-Image) verwenden, damit CUDA, PyTorch und PEFT bereits installiert sind. Jupyter öffnen oder per SSH verbinden und den Datensatz laden.' },
-          { title: 'Einen 50-Schritte-Test laufen lassen', whyItMatters: 'Zuerst 50 Schritte trainieren, um Datensatzformat, Speicherbedarf und Geschwindigkeit zu prüfen. Die gemessenen Sekunden pro Schritt mit der geplanten Schrittzahl multiplizieren, um die Endkosten vor dem Start abzuschätzen.' },
-          { title: 'Vollen Lauf starten, Adapter speichern, Pod stoppen', whyItMatters: 'LoRA-Adapter auf dem Volume speichern oder herunterladen und den Pod sofort stoppen oder löschen. Ungenutzte Pods werden weiter stundenweise abgerechnet.' },
+        items: [
+          '**1. GPU nach VRAM wählen**: QLoRA braucht mindestens etwa 6 GB für 8B-Modelle, 8,5 GB für 14B und 41 GB für 70B. Planen Sie Reserve für Kontextlänge und Batchgröße ein: Eine RTX 4090 mit 24 GB deckt die meisten 7B–14B-Jobs ab, eine A100 mit 80 GB 70B.',
+          '**2. Pod mit persistentem Volume mieten**: Bei RunPod die preisgünstigere Community Cloud wählen und ein Netzwerk-Volume anhängen; bei Vast.ai nach Zuverlässigkeit und Festplattengröße filtern. Auf dem Volume gespeicherte Checkpoints überleben, wenn der Pod gestoppt oder entzogen wird. Nur das Guthaben aufladen, das Sie einplanen.',
+          '**3. Von einem fertigen Trainings-Image starten**: Unsloths offizielles Docker-Image unsloth/unsloth (oder ein Axolotl-Image) verwenden, damit CUDA, PyTorch und PEFT bereits installiert sind. Jupyter öffnen oder per SSH verbinden und den Datensatz laden.',
+          '**4. Einen 50-Schritte-Test laufen lassen**: Zuerst 50 Schritte trainieren, um Datensatzformat, Speicherbedarf und Geschwindigkeit zu prüfen. Die gemessenen Sekunden pro Schritt mit der geplanten Schrittzahl multiplizieren, um die Endkosten vor dem Start abzuschätzen.',
+          '**5. Vollen Lauf starten, Adapter speichern, Pod stoppen**: LoRA-Adapter auf dem Volume speichern oder herunterladen und den Pod sofort stoppen oder löschen. Ungenutzte Pods werden weiter stundenweise abgerechnet.',
         ],
       },
       fastEnvironments: {
@@ -418,7 +418,7 @@ schema: { '@type': 'TechArticle', headline: 'Cloud-GPU für LLM-Fine-Tuning unte
     educationalLevel: 'Intermediate',
     affiliateDisclosure: true,
     publishDate: '2026-05-26',
-    dateModified: '2026-11-22',
+    dateModified: '2026-12-13',
     parentArticle: '/local-llms/cloud-gpu-rental-comparison-2026',
     leadAnswerBlock: '**Pour fine-tuner Llama 3.1 8B ou Qwen3 14B avec QLoRA en 2026, une RTX 4090 24 Go sur RunPod Community Cloud à 0,34 $/h ou un A40 48 Go à 0,35 $/h restent nettement sous 1 $/heure. Les offres RTX 3090 (24 Go) de Vast.ai sont une option de marketplace pour les runs 7B ; leurs tarifs n\'ont pas été vérifiés pour cette mise à jour. Les tarifs RunPod proviennent de la page de tarifs de RunPod au 2026-11-22 ; un run type coûte environ 0,70–1,40 $ à ces tarifs.**',
     quickAnswerTop: {
@@ -499,12 +499,12 @@ schema: { '@type': 'TechArticle', headline: 'Cloud-GPU für LLM-Fine-Tuning unte
         id: 'rent-steps',
         title: 'Louer un GPU pour le fine-tuning en 5 étapes',
         content: 'Louer un GPU pour le fine-tuning demande environ 15 minutes de mise en place : choisir la carte selon la VRAM, louer un pod avec un volume persistant, partir d\'une image d\'entraînement prête, faire un court test, puis lancer le job complet et arrêter le pod à la fin.',
-        numberedItems: [
-          { title: 'Choisir le GPU selon la VRAM', whyItMatters: 'Le QLoRA demande au moins environ 6 Go pour les modèles 8B, 8,5 Go pour le 14B et 41 Go pour le 70B. Prévoyez de la marge pour la longueur de contexte et la taille de lot : une RTX 4090 de 24 Go couvre la plupart des jobs 7B–14B, une A100 de 80 Go le 70B.' },
-          { title: 'Louer un pod avec un volume persistant', whyItMatters: 'Sur RunPod, choisissez Community Cloud, au prix plus bas, et attachez un volume réseau ; sur Vast.ai, filtrez par fiabilité et taille de disque. Les checkpoints enregistrés sur le volume survivent si le pod est arrêté ou repris. Ne chargez que le crédit prévu.' },
-          { title: 'Partir d\'une image d\'entraînement prête', whyItMatters: 'Utilisez l\'image Docker officielle d\'Unsloth unsloth/unsloth (ou une image Axolotl) : CUDA, PyTorch et PEFT sont déjà installés. Ouvrez Jupyter ou connectez-vous en SSH et chargez votre jeu de données.' },
-          { title: 'Lancer un test de 50 étapes', whyItMatters: 'Entraînez d\'abord 50 étapes pour vérifier le format des données, l\'usage mémoire et la vitesse. Multipliez les secondes mesurées par étape par le nombre d\'étapes prévu pour estimer le coût final avant de vous engager.' },
-          { title: 'Lancer le run complet, enregistrer l\'adaptateur, arrêter le pod', whyItMatters: 'Enregistrez les adaptateurs LoRA sur le volume ou téléchargez-les, puis arrêtez ou supprimez immédiatement le pod. Un pod inactif continue d\'être facturé à l\'heure.' },
+        items: [
+          '**1. Choisir le GPU selon la VRAM** : Le QLoRA demande au moins environ 6 Go pour les modèles 8B, 8,5 Go pour le 14B et 41 Go pour le 70B. Prévoyez de la marge pour la longueur de contexte et la taille de lot : une RTX 4090 de 24 Go couvre la plupart des jobs 7B–14B, une A100 de 80 Go le 70B.',
+          '**2. Louer un pod avec un volume persistant** : Sur RunPod, choisissez Community Cloud, au prix plus bas, et attachez un volume réseau ; sur Vast.ai, filtrez par fiabilité et taille de disque. Les checkpoints enregistrés sur le volume survivent si le pod est arrêté ou repris. Ne chargez que le crédit prévu.',
+          '**3. Partir d\'une image d\'entraînement prête** : Utilisez l\'image Docker officielle d\'Unsloth unsloth/unsloth (ou une image Axolotl) : CUDA, PyTorch et PEFT sont déjà installés. Ouvrez Jupyter ou connectez-vous en SSH et chargez votre jeu de données.',
+          '**4. Lancer un test de 50 étapes** : Entraînez d\'abord 50 étapes pour vérifier le format des données, l\'usage mémoire et la vitesse. Multipliez les secondes mesurées par étape par le nombre d\'étapes prévu pour estimer le coût final avant de vous engager.',
+          '**5. Lancer le run complet, enregistrer l\'adaptateur, arrêter le pod** : Enregistrez les adaptateurs LoRA sur le volume ou téléchargez-les, puis arrêtez ou supprimez immédiatement le pod. Un pod inactif continue d\'être facturé à l\'heure.',
         ],
       },
       fastEnvironments: {
@@ -619,7 +619,7 @@ schema: { '@type': 'TechArticle', headline: 'Meilleur GPU cloud pour fine-tuner 
     educationalLevel: 'Intermediate',
     affiliateDisclosure: true,
     publishDate: '2026-05-26',
-    dateModified: '2026-11-22',
+    dateModified: '2026-12-13',
     parentArticle: '/local-llms/cloud-gpu-rental-comparison-2026',
     leadAnswerBlock: '**2026年にQLoRAでLlama 3.1 8BまたはQwen3 14Bをファインチューニングするなら、RunPod Community CloudのRTX 4090 24GB（0.34ドル/時）またはA40 48GB（0.35ドル/時）で時間1ドルを大きく下回ります。Vast.aiのRTX 3090（24GB）はマーケットプレイスの選択肢ですが、料金は今回の更新では未確認です。RunPodの料金は2026-11-22時点のRunPod料金ページに基づきます。一般的な実行は、この料金で約0.70〜1.40ドルです。**',
     quickAnswerTop: {
@@ -700,12 +700,12 @@ schema: { '@type': 'TechArticle', headline: 'Meilleur GPU cloud pour fine-tuner 
         id: 'rent-steps',
         title: 'ファインチューニング用GPUを借りる5ステップ',
         content: 'ファインチューニング用のGPUレンタルは約15分のセットアップで済みます。VRAMでカードを選び、永続ボリューム付きのポッドを借り、用意済みの学習イメージから始め、短いテストを行ってから本番ジョブを実行し、終わったらポッドを停止します。',
-        numberedItems: [
-          { title: 'VRAMでGPUを選ぶ', whyItMatters: 'QLoRAに必要な最小VRAMはおよそ8Bで6GB、14Bで8.5GB、70Bで41GBです。コンテキスト長とバッチサイズの余裕を見込みましょう。24GBのRTX 4090は多くの7B〜14Bジョブをカバーし、80GBのA100は70Bをカバーします。' },
-          { title: '永続ボリューム付きのポッドを借りる', whyItMatters: 'RunPodでは価格の低いCommunity Cloudを選びネットワークボリュームを接続します。Vast.aiでは信頼性とディスクサイズで絞り込みます。ボリュームに保存したチェックポイントは、ポッドが停止・回収されても残ります。チャージは使う予定の分だけにしましょう。' },
-          { title: '用意済みの学習イメージから始める', whyItMatters: 'Unslothの公式Dockerイメージunsloth/unsloth（またはAxolotlイメージ）を使えば、CUDA、PyTorch、PEFTがインストール済みです。JupyterまたはSSHで接続し、データセットを読み込みます。' },
-          { title: '50ステップのテストを実行する', whyItMatters: 'まず50ステップだけ学習し、データ形式、メモリ使用量、速度を確認します。測定した1ステップあたりの秒数に予定ステップ数を掛ければ、本番前に最終コストを見積もれます。' },
-          { title: '本番を実行し、アダプターを保存し、ポッドを停止する', whyItMatters: 'LoRAアダプターをボリュームに保存するかダウンロードし、すぐにポッドを停止または削除します。アイドル状態のポッドも時間単位で課金され続けます。' },
+        items: [
+          '**1. VRAMでGPUを選ぶ**：QLoRAに必要な最小VRAMはおよそ8Bで6GB、14Bで8.5GB、70Bで41GBです。コンテキスト長とバッチサイズの余裕を見込みましょう。24GBのRTX 4090は多くの7B〜14Bジョブをカバーし、80GBのA100は70Bをカバーします。',
+          '**2. 永続ボリューム付きのポッドを借りる**：RunPodでは価格の低いCommunity Cloudを選びネットワークボリュームを接続します。Vast.aiでは信頼性とディスクサイズで絞り込みます。ボリュームに保存したチェックポイントは、ポッドが停止・回収されても残ります。チャージは使う予定の分だけにしましょう。',
+          '**3. 用意済みの学習イメージから始める**：Unslothの公式Dockerイメージunsloth/unsloth（またはAxolotlイメージ）を使えば、CUDA、PyTorch、PEFTがインストール済みです。JupyterまたはSSHで接続し、データセットを読み込みます。',
+          '**4. 50ステップのテストを実行する**：まず50ステップだけ学習し、データ形式、メモリ使用量、速度を確認します。測定した1ステップあたりの秒数に予定ステップ数を掛ければ、本番前に最終コストを見積もれます。',
+          '**5. 本番を実行し、アダプターを保存し、ポッドを停止する**：LoRAアダプターをボリュームに保存するかダウンロードし、すぐにポッドを停止または削除します。アイドル状態のポッドも時間単位で課金され続けます。',
         ],
       },
       fastEnvironments: {
@@ -820,7 +820,7 @@ schema: { '@type': 'TechArticle', headline: 'LLMファインチューニング�
     educationalLevel: 'Intermediate',
     affiliateDisclosure: true,
     publishDate: '2026-05-26',
-    dateModified: '2026-11-22',
+    dateModified: '2026-12-13',
     parentArticle: '/local-llms/cloud-gpu-rental-comparison-2026',
     leadAnswerBlock: '**2026年用QLoRA微调Llama 3.1 8B或Qwen3 14B，RunPod Community Cloud上的RTX 4090 24GB（0.34美元/小时）或A40 48GB（0.35美元/小时）都远低于每小时1美元。Vast.ai上的RTX 3090（24GB）是适合7B任务的市场选项，但其价格未在本次更新中核实。RunPod价格取自2026-11-22时RunPod的定价页面；按此价格，典型微调运行约需0.70–1.40美元。**',
     quickAnswerTop: {
@@ -901,12 +901,12 @@ schema: { '@type': 'TechArticle', headline: 'LLMファインチューニング�
         id: 'rent-steps',
         title: '分5步租用GPU进行微调',
         content: '租用GPU进行微调只需约15分钟的准备：按显存选卡，租用带持久卷的实例，从现成的训练镜像开始，先做一次短测试，再启动完整任务，结束后停止实例。',
-        numberedItems: [
-          { title: '按显存选择GPU', whyItMatters: 'QLoRA的最低显存大致为：8B模型6GB，14B模型8.5GB，70B模型41GB。要为上下文长度和批大小预留余量：24GB的RTX 4090能覆盖大多数7B–14B任务，80GB的A100可覆盖70B。' },
-          { title: '租用带持久卷的实例', whyItMatters: '在RunPod上选择价格较低的Community Cloud并挂载网络卷；在Vast.ai上按可靠性和磁盘大小筛选。保存在卷上的检查点在实例停止或被收回后依然保留。只充值计划使用的额度。' },
-          { title: '从现成的训练镜像开始', whyItMatters: '使用Unsloth官方Docker镜像unsloth/unsloth（或Axolotl镜像），CUDA、PyTorch和PEFT已预装。打开Jupyter或通过SSH连接，然后加载数据集。' },
-          { title: '运行50步测试', whyItMatters: '先训练50步，确认数据集格式、显存占用和速度。把测得的每步秒数乘以计划步数，即可在投入前估算最终成本。' },
-          { title: '启动完整运行，保存适配器，停止实例', whyItMatters: '把LoRA适配器保存到卷上或下载下来，然后立即停止或删除实例。闲置的实例仍会按小时计费。' },
+        items: [
+          '**1. 按显存选择GPU**：QLoRA的最低显存大致为：8B模型6GB，14B模型8.5GB，70B模型41GB。要为上下文长度和批大小预留余量：24GB的RTX 4090能覆盖大多数7B–14B任务，80GB的A100可覆盖70B。',
+          '**2. 租用带持久卷的实例**：在RunPod上选择价格较低的Community Cloud并挂载网络卷；在Vast.ai上按可靠性和磁盘大小筛选。保存在卷上的检查点在实例停止或被收回后依然保留。只充值计划使用的额度。',
+          '**3. 从现成的训练镜像开始**：使用Unsloth官方Docker镜像unsloth/unsloth（或Axolotl镜像），CUDA、PyTorch和PEFT已预装。打开Jupyter或通过SSH连接，然后加载数据集。',
+          '**4. 运行50步测试**：先训练50步，确认数据集格式、显存占用和速度。把测得的每步秒数乘以计划步数，即可在投入前估算最终成本。',
+          '**5. 启动完整运行，保存适配器，停止实例**：把LoRA适配器保存到卷上或下载下来，然后立即停止或删除实例。闲置的实例仍会按小时计费。',
         ],
       },
       fastEnvironments: {
@@ -1021,7 +1021,7 @@ schema: { '@type': 'TechArticle', headline: '2026年LLM微调云GPU（每小时�
     educationalLevel: 'Intermediate',
     affiliateDisclosure: true,
     publishDate: '2026-05-26',
-    dateModified: '2026-11-22',
+    dateModified: '2026-12-13',
     parentArticle: '/local-llms/cloud-gpu-rental-comparison-2026',
     leadAnswerBlock: '**Para fine-tuning con QLoRA de Llama 3.1 8B o Qwen3 14B en 2026, una RTX 4090 24GB en RunPod Community Cloud a $0.34/hora o un A40 48GB a $0.35/hora quedan muy por debajo de $1/hora. Las ofertas de RTX 3090 (24 GB) en Vast.ai son una opción de marketplace para ejecuciones de 7B; sus tarifas no se verificaron en esta actualización. Las tarifas de RunPod provienen de la página de precios de RunPod a fecha de 2026-11-22; una ejecución típica cuesta unos $0.70–$1.40 a esas tarifas.**',
     quickAnswerTop: {
@@ -1102,12 +1102,12 @@ schema: { '@type': 'TechArticle', headline: '2026年LLM微调云GPU（每小时�
         id: 'rent-steps',
         title: 'Cómo alquilar una GPU para fine-tuning en 5 pasos',
         content: 'Alquilar una GPU para fine-tuning requiere unos 15 minutos de preparación: elegir la tarjeta según la VRAM, alquilar un pod con volumen persistente, partir de una imagen de entrenamiento ya preparada, hacer una prueba corta y lanzar después el trabajo completo, deteniendo el pod al terminar.',
-        numberedItems: [
-          { title: 'Elegir la GPU según la VRAM', whyItMatters: 'QLoRA necesita como mínimo unos 6 GB para modelos 8B, 8,5 GB para 14B y 41 GB para 70B. Deja margen para la longitud de contexto y el tamaño de lote: una RTX 4090 de 24 GB cubre la mayoría de trabajos 7B–14B, una A100 de 80 GB cubre 70B.' },
-          { title: 'Alquilar un pod con volumen persistente', whyItMatters: 'En RunPod elige Community Cloud, de menor precio, y adjunta un volumen de red; en Vast.ai filtra por fiabilidad y tamaño de disco. Los checkpoints guardados en el volumen sobreviven si el pod se detiene o se reclama. Carga solo el crédito que vayas a usar.' },
-          { title: 'Partir de una imagen de entrenamiento preparada', whyItMatters: 'Usa la imagen Docker oficial de Unsloth unsloth/unsloth (o una imagen de Axolotl) para que CUDA, PyTorch y PEFT ya estén instalados. Abre Jupyter o conéctate por SSH y carga tu dataset.' },
-          { title: 'Hacer una prueba de 50 pasos', whyItMatters: 'Entrena primero 50 pasos para confirmar el formato del dataset, el uso de memoria y la velocidad. Multiplica los segundos medidos por paso por los pasos previstos para estimar el coste final antes de comprometerte.' },
-          { title: 'Lanzar la ejecución completa, guardar el adaptador y detener el pod', whyItMatters: 'Guarda los adaptadores LoRA en el volumen o descárgalos y detén o elimina el pod de inmediato. Un pod inactivo sigue facturando por hora.' },
+        items: [
+          '**1. Elegir la GPU según la VRAM**: QLoRA necesita como mínimo unos 6 GB para modelos 8B, 8,5 GB para 14B y 41 GB para 70B. Deja margen para la longitud de contexto y el tamaño de lote: una RTX 4090 de 24 GB cubre la mayoría de trabajos 7B–14B, una A100 de 80 GB cubre 70B.',
+          '**2. Alquilar un pod con volumen persistente**: En RunPod elige Community Cloud, de menor precio, y adjunta un volumen de red; en Vast.ai filtra por fiabilidad y tamaño de disco. Los checkpoints guardados en el volumen sobreviven si el pod se detiene o se reclama. Carga solo el crédito que vayas a usar.',
+          '**3. Partir de una imagen de entrenamiento preparada**: Usa la imagen Docker oficial de Unsloth unsloth/unsloth (o una imagen de Axolotl) para que CUDA, PyTorch y PEFT ya estén instalados. Abre Jupyter o conéctate por SSH y carga tu dataset.',
+          '**4. Hacer una prueba de 50 pasos**: Entrena primero 50 pasos para confirmar el formato del dataset, el uso de memoria y la velocidad. Multiplica los segundos medidos por paso por los pasos previstos para estimar el coste final antes de comprometerte.',
+          '**5. Lanzar la ejecución completa, guardar el adaptador y detener el pod**: Guarda los adaptadores LoRA en el volumen o descárgalos y detén o elimina el pod de inmediato. Un pod inactivo sigue facturando por hora.',
         ],
       },
       fastEnvironments: {
@@ -1222,7 +1222,7 @@ schema: { '@type': 'TechArticle', headline: 'Mejor GPU cloud para fine-tuning de
     educationalLevel: 'Intermediate',
     affiliateDisclosure: true,
     publishDate: '2026-05-26',
-    dateModified: '2026-11-22',
+    dateModified: '2026-12-13',
     parentArticle: '/local-llms/cloud-gpu-rental-comparison-2026',
     leadAnswerBlock: '**Para fine-tuning com QLoRA de Llama 3.1 8B ou Qwen3 14B em 2026, uma RTX 4090 24GB no RunPod Community Cloud a $0,34/hora ou um A40 48GB a $0,35/hora ficam bem abaixo de $1/hora. As ofertas de RTX 3090 (24 GB) na Vast.ai são uma opção de marketplace para execuções de 7B; as tarifas não foram verificadas nesta atualização. As tarifas da RunPod vêm da página de preços da RunPod em 2026-11-22; uma execução típica custa cerca de $0,70–$1,40 a essas tarifas.**',
     quickAnswerTop: {
@@ -1303,12 +1303,12 @@ schema: { '@type': 'TechArticle', headline: 'Mejor GPU cloud para fine-tuning de
         id: 'rent-steps',
         title: 'Como alugar uma GPU para fine-tuning em 5 passos',
         content: 'Alugar uma GPU para fine-tuning leva cerca de 15 minutos de preparação: escolher a placa pela VRAM, alugar um pod com volume persistente, partir de uma imagem de treinamento pronta, fazer um teste curto e então lançar o job completo, parando o pod ao terminar.',
-        numberedItems: [
-          { title: 'Escolher a GPU pela VRAM', whyItMatters: 'QLoRA exige no mínimo cerca de 6 GB para modelos 8B, 8,5 GB para 14B e 41 GB para 70B. Deixe folga para tamanho de contexto e de lote: uma RTX 4090 de 24 GB cobre a maioria dos jobs 7B–14B, uma A100 de 80 GB cobre 70B.' },
-          { title: 'Alugar um pod com volume persistente', whyItMatters: 'No RunPod, escolha a Community Cloud, de preço mais baixo, e anexe um volume de rede; na Vast.ai, filtre por confiabilidade e tamanho de disco. Checkpoints salvos no volume sobrevivem se o pod for parado ou retomado. Carregue apenas o crédito que pretende usar.' },
-          { title: 'Partir de uma imagem de treinamento pronta', whyItMatters: 'Use a imagem Docker oficial da Unsloth, unsloth/unsloth (ou uma imagem Axolotl), para que CUDA, PyTorch e PEFT já venham instalados. Abra o Jupyter ou conecte por SSH e carregue seu dataset.' },
-          { title: 'Rodar um teste de 50 passos', whyItMatters: 'Treine primeiro 50 passos para confirmar o formato do dataset, o uso de memória e a velocidade. Multiplique os segundos medidos por passo pelo número de passos planejado para estimar o custo final antes de se comprometer.' },
-          { title: 'Lançar a execução completa, salvar o adaptador e parar o pod', whyItMatters: 'Salve os adaptadores LoRA no volume ou baixe-os e pare ou exclua o pod imediatamente. Pods ociosos continuam sendo cobrados por hora.' },
+        items: [
+          '**1. Escolher a GPU pela VRAM**: QLoRA exige no mínimo cerca de 6 GB para modelos 8B, 8,5 GB para 14B e 41 GB para 70B. Deixe folga para tamanho de contexto e de lote: uma RTX 4090 de 24 GB cobre a maioria dos jobs 7B–14B, uma A100 de 80 GB cobre 70B.',
+          '**2. Alugar um pod com volume persistente**: No RunPod, escolha a Community Cloud, de preço mais baixo, e anexe um volume de rede; na Vast.ai, filtre por confiabilidade e tamanho de disco. Checkpoints salvos no volume sobrevivem se o pod for parado ou retomado. Carregue apenas o crédito que pretende usar.',
+          '**3. Partir de uma imagem de treinamento pronta**: Use a imagem Docker oficial da Unsloth, unsloth/unsloth (ou uma imagem Axolotl), para que CUDA, PyTorch e PEFT já venham instalados. Abra o Jupyter ou conecte por SSH e carregue seu dataset.',
+          '**4. Rodar um teste de 50 passos**: Treine primeiro 50 passos para confirmar o formato do dataset, o uso de memória e a velocidade. Multiplique os segundos medidos por passo pelo número de passos planejado para estimar o custo final antes de se comprometer.',
+          '**5. Lançar a execução completa, salvar o adaptador e parar o pod**: Salve os adaptadores LoRA no volume ou baixe-os e pare ou exclua o pod imediatamente. Pods ociosos continuam sendo cobrados por hora.',
         ],
       },
       fastEnvironments: {
@@ -1423,7 +1423,7 @@ schema: { '@type': 'TechArticle', headline: 'Melhor GPU cloud para fine-tuning d
     educationalLevel: 'Intermediate',
     affiliateDisclosure: true,
     publishDate: '2026-05-26',
-    dateModified: '2026-11-22',
+    dateModified: '2026-12-13',
     parentArticle: '/ar/local-llms/cloud-gpu-rental-comparison-2026',
     leadAnswerBlock: '**للضبط الدقيق لـ Llama 3.1 8B أو Qwen3 14B بـ QLoRA في 2026، يبقى كلٌّ من RTX 4090 24GB على RunPod Community Cloud بـ0.34 دولار/ساعة وA40 48GB بـ0.35 دولار/ساعة أقل بكثير من دولار/ساعة. وتُعدّ عروض RTX 3090 (24 GB) على Vast.ai خيارًا من السوق لتشغيلات 7B، لكن أسعارها لم يتم التحقق منها في هذا التحديث. وتأتي أسعار RunPod من صفحة الأسعار الخاصة بها حتى 2026-11-22؛ وتكلف جلسة الضبط النموذجية نحو 0.70–1.40 دولار بهذه الأسعار.**',
     quickAnswerTop: {
@@ -1504,12 +1504,12 @@ schema: { '@type': 'TechArticle', headline: 'Melhor GPU cloud para fine-tuning d
         id: 'rent-steps',
         title: 'كيف تستأجر GPU للضبط الدقيق في 5 خطوات',
         content: 'يستغرق استئجار GPU للضبط الدقيق نحو 15 دقيقة من الإعداد: اختر البطاقة حسب VRAM، واستأجر pod بوحدة تخزين دائمة، وابدأ من صورة تدريب جاهزة، وأجرِ اختباراً قصيراً، ثم أطلق المهمة الكاملة وأوقف الـ pod عند انتهائها.',
-        numberedItems: [
-          { title: 'اختر الـ GPU حسب VRAM', whyItMatters: 'يحتاج QLoRA إلى نحو 6 GB على الأقل لنماذج 8B و8.5 GB لـ 14B و41 GB لـ 70B. اترك هامشاً لطول السياق وحجم الدفعة: تغطي RTX 4090 بسعة 24 GB معظم مهام 7B–14B، وتغطي A100 بسعة 80 GB نموذج 70B.' },
-          { title: 'استأجر pod بوحدة تخزين دائمة', whyItMatters: 'على RunPod اختر Community Cloud ذات السعر الأقل وأرفق وحدة تخزين شبكية؛ وعلى Vast.ai صفِّ حسب الموثوقية وحجم القرص. تبقى نقاط التحقق المحفوظة على الوحدة إذا أُوقف الـ pod أو استُرجع. اشحن الرصيد الذي تنوي استخدامه فقط.' },
-          { title: 'ابدأ من صورة تدريب جاهزة', whyItMatters: 'استخدم صورة Docker الرسمية من Unsloth واسمها unsloth/unsloth (أو صورة Axolotl) لتكون CUDA وPyTorch وPEFT مثبّتة مسبقاً. افتح Jupyter أو اتصل عبر SSH وحمّل مجموعة بياناتك.' },
-          { title: 'شغّل اختباراً من 50 خطوة', whyItMatters: 'درّب 50 خطوة أولاً للتأكد من تنسيق البيانات واستهلاك الذاكرة والسرعة. اضرب الثواني المقاسة لكل خطوة في عدد الخطوات المخطط له لتقدير التكلفة النهائية قبل الالتزام.' },
-          { title: 'أطلق التشغيل الكامل واحفظ المحوّل وأوقف الـ pod', whyItMatters: 'احفظ محوّلات LoRA على الوحدة أو نزّلها، ثم أوقف الـ pod أو احذفه فوراً. تستمر الـ pods الخاملة في المحاسبة بالساعة.' },
+        items: [
+          '**1. اختر الـ GPU حسب VRAM**: يحتاج QLoRA إلى نحو 6 GB على الأقل لنماذج 8B و8.5 GB لـ 14B و41 GB لـ 70B. اترك هامشاً لطول السياق وحجم الدفعة: تغطي RTX 4090 بسعة 24 GB معظم مهام 7B–14B، وتغطي A100 بسعة 80 GB نموذج 70B.',
+          '**2. استأجر pod بوحدة تخزين دائمة**: على RunPod اختر Community Cloud ذات السعر الأقل وأرفق وحدة تخزين شبكية؛ وعلى Vast.ai صفِّ حسب الموثوقية وحجم القرص. تبقى نقاط التحقق المحفوظة على الوحدة إذا أُوقف الـ pod أو استُرجع. اشحن الرصيد الذي تنوي استخدامه فقط.',
+          '**3. ابدأ من صورة تدريب جاهزة**: استخدم صورة Docker الرسمية من Unsloth واسمها unsloth/unsloth (أو صورة Axolotl) لتكون CUDA وPyTorch وPEFT مثبّتة مسبقاً. افتح Jupyter أو اتصل عبر SSH وحمّل مجموعة بياناتك.',
+          '**4. شغّل اختباراً من 50 خطوة**: درّب 50 خطوة أولاً للتأكد من تنسيق البيانات واستهلاك الذاكرة والسرعة. اضرب الثواني المقاسة لكل خطوة في عدد الخطوات المخطط له لتقدير التكلفة النهائية قبل الالتزام.',
+          '**5. أطلق التشغيل الكامل واحفظ المحوّل وأوقف الـ pod**: احفظ محوّلات LoRA على الوحدة أو نزّلها، ثم أوقف الـ pod أو احذفه فوراً. تستمر الـ pods الخاملة في المحاسبة بالساعة.',
         ],
       },
       fastEnvironments: {
@@ -1624,7 +1624,7 @@ schema: { '@type': 'TechArticle', headline: 'أفضل معالج رسومات س
     educationalLevel: 'Intermediate',
     affiliateDisclosure: true,
     publishDate: '2026-05-26',
-    dateModified: '2026-11-22',
+    dateModified: '2026-12-13',
     parentArticle: '/local-llms/cloud-gpu-rental-comparison-2026',
     leadAnswerBlock: '**2026년 QLoRA로 Llama 3.1 8B 또는 Qwen3 14B를 파인튜닝한다면 RunPod Community Cloud의 RTX 4090 24GB($0.34/시간)나 A40 48GB($0.35/시간) 모두 시간당 $1을 크게 밑돕니다. Vast.ai의 RTX 3090(24GB)은 마켓플레이스 선택지이지만, 요금은 이번 업데이트에서 확인하지 못했습니다. RunPod 요금은 2026-11-22 시점의 RunPod 요금 페이지 기준이며, 일반적인 실행은 이 요금으로 약 $0.70–$1.40입니다.**',
     quickAnswerTop: {
@@ -1705,12 +1705,12 @@ schema: { '@type': 'TechArticle', headline: 'أفضل معالج رسومات س
         id: 'rent-steps',
         title: '파인튜닝용 GPU를 빌리는 5단계',
         content: '파인튜닝용 GPU 임대는 약 15분의 준비로 끝납니다. VRAM으로 카드를 고르고, 영구 볼륨이 있는 팟을 빌리고, 준비된 학습 이미지로 시작하고, 짧게 테스트한 뒤 전체 작업을 실행하고, 끝나면 팟을 중지합니다.',
-        numberedItems: [
-          { title: 'VRAM으로 GPU 고르기', whyItMatters: 'QLoRA 최소 VRAM은 대략 8B 6GB, 14B 8.5GB, 70B 41GB입니다. 컨텍스트 길이와 배치 크기를 위한 여유를 두세요. 24GB RTX 4090은 대부분의 7B–14B 작업을, 80GB A100은 70B를 감당합니다.' },
-          { title: '영구 볼륨이 있는 팟 빌리기', whyItMatters: 'RunPod에서는 가격이 낮은 Community Cloud를 고르고 네트워크 볼륨을 연결하세요. Vast.ai에서는 안정성과 디스크 크기로 필터링합니다. 볼륨에 저장한 체크포인트는 팟이 중지되거나 회수되어도 남습니다. 쓸 만큼만 충전하세요.' },
-          { title: '준비된 학습 이미지로 시작하기', whyItMatters: 'Unsloth 공식 Docker 이미지 unsloth/unsloth(또는 Axolotl 이미지)를 쓰면 CUDA, PyTorch, PEFT가 이미 설치되어 있습니다. Jupyter를 열거나 SSH로 접속해 데이터셋을 불러오세요.' },
-          { title: '50스텝 테스트 실행하기', whyItMatters: '먼저 50스텝만 학습해 데이터셋 형식, 메모리 사용량, 속도를 확인하세요. 측정한 스텝당 초를 계획한 스텝 수에 곱하면 시작 전에 최종 비용을 추정할 수 있습니다.' },
-          { title: '전체 실행, 어댑터 저장, 팟 중지', whyItMatters: 'LoRA 어댑터를 볼륨에 저장하거나 다운로드한 뒤 곧바로 팟을 중지하거나 삭제하세요. 유휴 팟도 시간 단위로 계속 과금됩니다.' },
+        items: [
+          '**1. VRAM으로 GPU 고르기**: QLoRA 최소 VRAM은 대략 8B 6GB, 14B 8.5GB, 70B 41GB입니다. 컨텍스트 길이와 배치 크기를 위한 여유를 두세요. 24GB RTX 4090은 대부분의 7B–14B 작업을, 80GB A100은 70B를 감당합니다.',
+          '**2. 영구 볼륨이 있는 팟 빌리기**: RunPod에서는 가격이 낮은 Community Cloud를 고르고 네트워크 볼륨을 연결하세요. Vast.ai에서는 안정성과 디스크 크기로 필터링합니다. 볼륨에 저장한 체크포인트는 팟이 중지되거나 회수되어도 남습니다. 쓸 만큼만 충전하세요.',
+          '**3. 준비된 학습 이미지로 시작하기**: Unsloth 공식 Docker 이미지 unsloth/unsloth(또는 Axolotl 이미지)를 쓰면 CUDA, PyTorch, PEFT가 이미 설치되어 있습니다. Jupyter를 열거나 SSH로 접속해 데이터셋을 불러오세요.',
+          '**4. 50스텝 테스트 실행하기**: 먼저 50스텝만 학습해 데이터셋 형식, 메모리 사용량, 속도를 확인하세요. 측정한 스텝당 초를 계획한 스텝 수에 곱하면 시작 전에 최종 비용을 추정할 수 있습니다.',
+          '**5. 전체 실행, 어댑터 저장, 팟 중지**: LoRA 어댑터를 볼륨에 저장하거나 다운로드한 뒤 곧바로 팟을 중지하거나 삭제하세요. 유휴 팟도 시간 단위로 계속 과금됩니다.',
         ],
       },
       fastEnvironments: {

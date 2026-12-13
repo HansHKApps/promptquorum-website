@@ -10,7 +10,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     metaDescription: 'Best local models for Chinese roleplay in SillyTavern 2026: Qwen3-32B, Yi-34B, ChatGLM. UTF-8 character cards and Ollama API bridge setup.',
     heroImage: '/images/sillytavern-chinese-roleplay-setup-model-comparison-hero-en.webp',
     publishDate: '2026-05-26',
-    dateModified: '2026-12-12',
+    dateModified: '2026-12-13',
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-06-12',
     last_full_refresh: '2026-08-27',
@@ -132,16 +132,16 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       },
       connectionSetup: {
         id: 'connection-setup',
-        title: 'Connect SillyTavern to Ollama in 4 Steps',
+        title: 'Connect SillyTavern to Ollama in 5 Steps',
         content: [
           'SillyTavern communicates with Ollama through an OpenAI-compatible API endpoint. No plugin needed — Ollama exposes this natively at port 11434.',
         ],
-        numberedItems: [
-          'Pull the model: run `ollama pull qwen3:8b` (or `qwen3:32b`, `yi:34b`) in your terminal',
-          'Open SillyTavern → API Connections → select **OpenAI-compatible**',
-          'Set Custom API URL to: `http://127.0.0.1:11434/v1`',
-          'Set API Key to any non-empty string (e.g., `ollama`) — Ollama ignores the key',
-          'Click Connect → select your model from the dropdown',
+        items: [
+          '1. Pull the model: run `ollama pull qwen3:8b` (or `qwen3:32b`, `yi:34b`) in your terminal',
+          '2. Open SillyTavern → API Connections → select **OpenAI-compatible**',
+          '3. Set Custom API URL to: `http://127.0.0.1:11434/v1`',
+          '4. Set API Key to any non-empty string (e.g., `ollama`) — Ollama ignores the key',
+          '5. Click Connect → select your model from the dropdown',
         ],
       },
       characterCards: {
@@ -274,7 +274,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     metaDescription: 'Beste Modelle für chinesisches Rollenspiel in SillyTavern 2026: Qwen3-32B, Yi-34B, ChatGLM. Charakterkarten-UTF-8 und Ollama-API-Verbindung.',
     heroImage: '/images/sillytavern-chinese-roleplay-setup-model-comparison-hero-de.webp',
     publishDate: '2026-05-26',
-    dateModified: '2026-12-12',
+    dateModified: '2026-12-13',
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-06-12',
     educationalLevel: 'Intermediate',
@@ -393,16 +393,16 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       },
       connectionSetup: {
         id: 'connection-setup',
-        title: 'SillyTavern mit Ollama in 4 Schritten verbinden',
+        title: 'SillyTavern mit Ollama in 5 Schritten verbinden',
         content: [
           'SillyTavern kommuniziert mit Ollama über einen OpenAI-kompatiblen API-Endpunkt. Kein Plugin erforderlich — Ollama stellt diesen nativ auf Port 11434 bereit.',
         ],
-        numberedItems: [
-          'Modell herunterladen: `ollama pull qwen3:8b` (oder `qwen3:32b`, `yi:34b`) im Terminal ausführen',
-          'SillyTavern öffnen → API-Verbindungen → **OpenAI-kompatibel** auswählen',
-          'Benutzerdefinierte API-URL setzen auf: `http://127.0.0.1:11434/v1`',
-          'API-Schlüssel auf einen beliebigen nicht leeren String setzen (z.B. `ollama`) — Ollama ignoriert den Schlüssel',
-          'Verbinden klicken → Modell aus der Dropdown-Liste auswählen',
+        items: [
+          '1. Modell herunterladen: `ollama pull qwen3:8b` (oder `qwen3:32b`, `yi:34b`) im Terminal ausführen',
+          '2. SillyTavern öffnen → API-Verbindungen → **OpenAI-kompatibel** auswählen',
+          '3. Benutzerdefinierte API-URL setzen auf: `http://127.0.0.1:11434/v1`',
+          '4. API-Schlüssel auf einen beliebigen nicht leeren String setzen (z.B. `ollama`) — Ollama ignoriert den Schlüssel',
+          '5. Verbinden klicken → Modell aus der Dropdown-Liste auswählen',
         ],
       },
       characterCards: {
@@ -520,7 +520,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     metaDescription: 'Meilleurs modèles pour le roleplay en chinois sur SillyTavern : Qwen3-32B, Yi-34B, ChatGLM. Encodage UTF-8 des cartes et connexion API Ollama.',
     heroImage: '/images/sillytavern-chinese-roleplay-setup-model-comparison-hero-fr.webp',
     publishDate: '2026-05-26',
-    dateModified: '2026-12-12',
+    dateModified: '2026-12-13',
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-06-12',
     educationalLevel: 'Intermediate',
@@ -639,16 +639,16 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       },
       connectionSetup: {
         id: 'connection-setup',
-        title: 'Connecter SillyTavern à Ollama en 4 étapes',
+        title: 'Connecter SillyTavern à Ollama en 5 étapes',
         content: [
           "SillyTavern communique avec Ollama via un endpoint API compatible OpenAI. Aucun plugin nécessaire — Ollama l'expose nativement sur le port 11434.",
         ],
-        numberedItems: [
-          'Télécharger le modèle : exécuter `ollama pull qwen3:8b` (ou `qwen3:32b`, `yi:34b`) dans le terminal',
-          'Ouvrir SillyTavern → Connexions API → sélectionner **Compatible OpenAI**',
-          "Définir l'URL API personnalisée sur : `http://127.0.0.1:11434/v1`",
-          "Définir la clé API sur n'importe quelle chaîne non vide (ex. `ollama`) — Ollama ignore la clé",
-          'Cliquer sur Connecter → sélectionner votre modèle dans la liste déroulante',
+        items: [
+          '1. Télécharger le modèle : exécuter `ollama pull qwen3:8b` (ou `qwen3:32b`, `yi:34b`) dans le terminal',
+          '2. Ouvrir SillyTavern → Connexions API → sélectionner **Compatible OpenAI**',
+          '3. Définir l\'URL API personnalisée sur : `http://127.0.0.1:11434/v1`',
+          '4. Définir la clé API sur n\'importe quelle chaîne non vide (ex. `ollama`) — Ollama ignore la clé',
+          '5. Cliquer sur Connecter → sélectionner votre modèle dans la liste déroulante',
         ],
       },
       characterCards: {
@@ -757,7 +757,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     metaDescription: 'SillyTavernで中国語ロールプレイに最適なローカルモデルを解説します。Qwen3-32Bは大容量メモリ向け、Yi-34Bはキャラクター感情表現に優れ、ChatGLM3-6Bは最速推論。キャラクターカードのUTF-8設定とOllama APIブリッジの接続方法も説明します。',
     heroImage: '/images/sillytavern-chinese-roleplay-setup-model-comparison-hero-ja.webp',
     publishDate: '2026-05-26',
-    dateModified: '2026-12-12',
+    dateModified: '2026-12-13',
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-06-12',
     educationalLevel: 'Intermediate',
@@ -856,16 +856,16 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       },
       connectionSetup: {
         id: 'connection-setup',
-        title: 'SillyTavernをOllamaに4ステップで接続',
+        title: 'SillyTavernをOllamaに5ステップで接続',
         content: [
           'SillyTavernはOpenAI互換APIエンドポイントを通じてOllamaと通信します。プラグイン不要 — Ollamaはポート11434でこれをネイティブに公開しています。',
         ],
-        numberedItems: [
-          'モデルのダウンロード：ターミナルで`ollama pull qwen3:8b`（または`qwen3:32b`、`yi:34b`）を実行',
-          'SillyTavernを開く → API接続 → **OpenAI互換**を選択',
-          'カスタムAPI URLを設定：`http://127.0.0.1:11434/v1`',
-          'APIキーを任意の空でない文字列に設定（例：`ollama`）— Ollamaはキーを無視',
-          '接続をクリック → ドロップダウンからモデルを選択',
+        items: [
+          '1. モデルのダウンロード：ターミナルで`ollama pull qwen3:8b`（または`qwen3:32b`、`yi:34b`）を実行',
+          '2. SillyTavernを開く → API接続 → **OpenAI互換**を選択',
+          '3. カスタムAPI URLを設定：`http://127.0.0.1:11434/v1`',
+          '4. APIキーを任意の空でない文字列に設定（例：`ollama`）— Ollamaはキーを無視',
+          '5. 接続をクリック → ドロップダウンからモデルを選択',
         ],
       },
       characterCards: {
@@ -974,7 +974,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     metaDescription: 'SillyTavern本地中文角色扮演完整配置指南：Qwen3-32B适合大内存设备，Yi-34B角色情感层次最丰富，ChatGLM3-6B速度最快（8 GB显存可运行）。角色卡UTF-8中文编码设置与Ollama API桥接步骤详解，助您搭建流畅的中文本地角色扮演环境。',
     heroImage: '/images/sillytavern-chinese-roleplay-setup-model-comparison-hero-zh.webp',
     publishDate: '2026-05-26',
-    dateModified: '2026-12-12',
+    dateModified: '2026-12-13',
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-06-12',
     educationalLevel: 'Intermediate',
@@ -1073,16 +1073,16 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       },
       connectionSetup: {
         id: 'connection-setup',
-        title: '4 步将 SillyTavern 连接到 Ollama',
+        title: '5 步将 SillyTavern 连接到 Ollama',
         content: [
           'SillyTavern 通过 OpenAI 兼容 API 端点与 Ollama 通信。无需插件——Ollama 原生在 11434 端口暴露此接口。',
         ],
-        numberedItems: [
-          '下载模型：在终端运行 `ollama pull qwen3:8b`（或 `qwen3:32b`、`yi:34b`）',
-          '打开 SillyTavern → API 连接 → 选择 **OpenAI 兼容**',
-          '自定义 API URL 设为：`http://127.0.0.1:11434/v1`',
-          'API 密钥设为任意非空字符串（如 `ollama`）——Ollama 忽略密钥',
-          '点击连接 → 从下拉列表选择模型',
+        items: [
+          '1. 下载模型：在终端运行 `ollama pull qwen3:8b`（或 `qwen3:32b`、`yi:34b`）',
+          '2. 打开 SillyTavern → API 连接 → 选择 **OpenAI 兼容**',
+          '3. 自定义 API URL 设为：`http://127.0.0.1:11434/v1`',
+          '4. API 密钥设为任意非空字符串（如 `ollama`）——Ollama 忽略密钥',
+          '5. 点击连接 → 从下拉列表选择模型',
         ],
       },
       characterCards: {
@@ -1216,7 +1216,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     metaDescription: 'Melhores modelos locais para roleplay em chinês no SillyTavern 2026: Qwen3-32B, Yi-34B, ChatGLM. Configuração de cartões UTF-8 e ponte API com Ollama.',
     heroImage: '/images/sillytavern-chinese-roleplay-setup-model-comparison-hero-pt.webp',
     publishDate: '2026-05-26',
-    dateModified: '2026-12-12',
+    dateModified: '2026-12-13',
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-06-12',
     educationalLevel: 'Intermediate',
@@ -1321,16 +1321,16 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       },
       connectionSetup: {
         id: 'connection-setup',
-        title: 'Conectar SillyTavern ao Ollama em 4 passos',
+        title: 'Conectar SillyTavern ao Ollama em 5 passos',
         content: [
           'SillyTavern se comunica com Ollama por meio de um endpoint de API compatível com OpenAI. Nenhum plugin é necessário — Ollama o expõe nativamente na porta 11434.',
         ],
-        numberedItems: [
-          'Baixe o modelo: execute `ollama pull qwen3:8b` (ou `qwen3:32b`, `yi:34b`) no seu terminal',
-          'Abra SillyTavern → Conexões API → selecione **Compatível com OpenAI**',
-          'Defina a URL de API personalizada como: `http://127.0.0.1:11434/v1`',
-          'Defina a chave de API como qualquer string não vazia (ex.: `ollama`) — Ollama ignora a chave',
-          'Clique em Conectar → selecione seu modelo no menu suspenso',
+        items: [
+          '1. Baixe o modelo: execute `ollama pull qwen3:8b` (ou `qwen3:32b`, `yi:34b`) no seu terminal',
+          '2. Abra SillyTavern → Conexões API → selecione **Compatível com OpenAI**',
+          '3. Defina a URL de API personalizada como: `http://127.0.0.1:11434/v1`',
+          '4. Defina a chave de API como qualquer string não vazia (ex.: `ollama`) — Ollama ignora a chave',
+          '5. Clique em Conectar → selecione seu modelo no menu suspenso',
         ],
       },
       characterCards: {
@@ -1457,7 +1457,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     metaDescription: 'Mejores modelos locales para roleplay en chino en SillyTavern 2026: Qwen3-32B, Yi-34B, ChatGLM. Configuración de tarjetas UTF-8 y puente API con Ollama.',
     heroImage: '/images/sillytavern-chinese-roleplay-setup-model-comparison-hero-es.webp',
     publishDate: '2026-05-26',
-    dateModified: '2026-12-12',
+    dateModified: '2026-12-13',
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-06-12',
     educationalLevel: 'Intermediate',
@@ -1562,16 +1562,16 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       },
       connectionSetup: {
         id: 'connection-setup',
-        title: 'Conectar SillyTavern a Ollama en 4 pasos',
+        title: 'Conectar SillyTavern a Ollama en 5 pasos',
         content: [
           'SillyTavern se comunica con Ollama a través de un endpoint de API compatible con OpenAI. No se necesita ningún plugin — Ollama lo expone nativamente en el puerto 11434.',
         ],
-        numberedItems: [
-          'Descarga el modelo: ejecuta `ollama pull qwen3:8b` (o `qwen3:32b`, `yi:34b`) en tu terminal',
-          'Abre SillyTavern → Conexiones API → selecciona **Compatible con OpenAI**',
-          'Establece la URL de API personalizada en: `http://127.0.0.1:11434/v1`',
-          'Establece la API Key en cualquier cadena no vacía (p.ej. `ollama`) — Ollama ignora la clave',
-          'Haz clic en Conectar → selecciona tu modelo en el menú desplegable',
+        items: [
+          '1. Descarga el modelo: ejecuta `ollama pull qwen3:8b` (o `qwen3:32b`, `yi:34b`) en tu terminal',
+          '2. Abre SillyTavern → Conexiones API → selecciona **Compatible con OpenAI**',
+          '3. Establece la URL de API personalizada en: `http://127.0.0.1:11434/v1`',
+          '4. Establece la API Key en cualquier cadena no vacía (p.ej. `ollama`) — Ollama ignora la clave',
+          '5. Haz clic en Conectar → selecciona tu modelo en el menú desplegable',
         ],
       },
       characterCards: {
@@ -1698,7 +1698,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     metaDescription: '⁨Qwen3-32B Q4⁩_⁨K⁩_⁨M⁩ يحتاج حوالي 20 GB وهو خيار قوي للعب الأدوار الصيني في ⁨SillyTavern. Yi-34B⁩ لـ ⁨21 GB RAM⁩، ⁨Qwen3 8B⁩ لـ ⁨8 GB VRAM⁩ عبر ⁨Ollama⁩.',
     heroImage: '/images/sillytavern-chinese-roleplay-setup-model-comparison-hero-ar.webp',
     publishDate: '2026-05-26',
-    dateModified: '2026-12-12',
+    dateModified: '2026-12-13',
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-06-12',
     educationalLevel: 'Intermediate',
@@ -1773,16 +1773,16 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       },
       connectionSetup: {
         id: 'connection-setup',
-        title: 'ربط SillyTavern بـ Ollama في 4 خطوات',
+        title: 'ربط SillyTavern بـ Ollama في 5 خطوات',
         content: [
           'يتواصل SillyTavern مع Ollama عبر نقطة نهاية API متوافقة مع OpenAI. لا يلزم أي مكوّن إضافي — Ollama يُظهرها أصليًا على المنفذ 11434.',
         ],
-        numberedItems: [
-          'حمّل النموذج: نفّذ `ollama pull qwen3:8b` (أو `qwen3:32b` أو `yi:34b`) في طرفيتك',
-          'افتح SillyTavern ← اتصالات API ← اختر **متوافق مع OpenAI**',
-          'اضبط عنوان URL المخصص للـ API على: `http://127.0.0.1:11434/v1`',
-          'اضبط مفتاح API على أي سلسلة غير فارغة (مثلاً `ollama`) — Ollama يتجاهل المفتاح',
-          'انقر على اتصال ← اختر نموذجك من القائمة المنسدلة',
+        items: [
+          '1. حمّل النموذج: نفّذ `ollama pull qwen3:8b` (أو `qwen3:32b` أو `yi:34b`) في طرفيتك',
+          '2. افتح SillyTavern ← اتصالات API ← اختر **متوافق مع OpenAI**',
+          '3. اضبط عنوان URL المخصص للـ API على: `http://127.0.0.1:11434/v1`',
+          '4. اضبط مفتاح API على أي سلسلة غير فارغة (مثلاً `ollama`) — Ollama يتجاهل المفتاح',
+          '5. انقر على اتصال ← اختر نموذجك من القائمة المنسدلة',
         ],
       },
       characterCards: {
@@ -1909,7 +1909,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     metaDescription: 'SillyTavern에서 중국어 롤플레이를 위한 최고의 로컬 모델 2026: Qwen3-32B, Yi-34B, ChatGLM. UTF-8 캐릭터 카드 설정 및 Ollama API 브릿지 구성법.',
     heroImage: '/images/sillytavern-chinese-roleplay-setup-model-comparison-hero-ko.webp',
     publishDate: '2026-05-26',
-    dateModified: '2026-12-12',
+    dateModified: '2026-12-13',
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-06-12',
     educationalLevel: 'Intermediate',
@@ -1991,16 +1991,16 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       },
       connectionSetup: {
         id: 'connection-setup',
-        title: '4단계로 SillyTavern을 Ollama에 연결하기',
+        title: '5단계로 SillyTavern을 Ollama에 연결하기',
         content: [
           'SillyTavern은 OpenAI 호환 API 엔드포인트를 통해 Ollama와 통신합니다. 별도의 플러그인이 필요하지 않습니다 — Ollama가 포트 11434에서 네이티브로 이를 제공합니다.',
         ],
-        numberedItems: [
-          '모델 다운로드: 터미널에서 `ollama pull qwen3:8b` (또는 `qwen3:32b`, `yi:34b`)를 실행하십시오',
-          'SillyTavern 열기 → API 연결 → **OpenAI 호환** 선택',
-          '사용자 정의 API URL을 `http://127.0.0.1:11434/v1`로 설정하십시오',
-          'API 키를 비어있지 않은 임의의 문자열로 설정하십시오 (예: `ollama`) — Ollama는 키를 무시합니다',
-          '연결 클릭 → 드롭다운에서 모델 선택',
+        items: [
+          '1. 모델 다운로드: 터미널에서 `ollama pull qwen3:8b` (또는 `qwen3:32b`, `yi:34b`)를 실행하십시오',
+          '2. SillyTavern 열기 → API 연결 → **OpenAI 호환** 선택',
+          '3. 사용자 정의 API URL을 `http://127.0.0.1:11434/v1`로 설정하십시오',
+          '4. API 키를 비어있지 않은 임의의 문자열로 설정하십시오 (예: `ollama`) — Ollama는 키를 무시합니다',
+          '5. 연결 클릭 → 드롭다운에서 모델 선택',
         ],
       },
       characterCards: {

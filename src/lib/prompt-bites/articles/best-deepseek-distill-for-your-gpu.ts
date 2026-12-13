@@ -13,7 +13,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     seoTitle: 'Best DeepSeek Distill for Your GPU 2026 + Ollama Cmd',
     metaDescription: 'Your GPU → the exact DeepSeek-R1 distill to run + the Ollama command. RTX 3060 to dual-GPU, matched in one table. R1 reasoning family (not V3).',
     publishDate: '2026-06-19',
-    dateModified: '2026-10-19',
+    dateModified: '2026-12-13',
     educationalLevel: 'Intermediate',
     audience: 'Local LLM users matching a DeepSeek-R1 reasoning distill to the GPU they own',
     affiliateDisclosure: true,
@@ -88,13 +88,13 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       },
       howToRead: {
         id: 'how-to-read',
-        title: 'How to Use This Table in 3 Steps',
+        title: 'How to Use This Table in 4 Steps',
         content: 'Four lines: (1) find your GPU and its VRAM, (2) install Ollama and run the matching command, (3) confirm with `ollama ps` that the model sits fully on the GPU, (4) set temperature 0.6 and clear the system prompt. If a model is too slow, drop one tier; if you have spare VRAM, move up a tier for better reasoning.',
-        numberedItems: [
-          { title: 'Find your GPU', whyItMatters: 'VRAM decides which distill fits — running a model that overflows VRAM into system RAM collapses speed.' },
-          { title: 'Install Ollama, then run the command', whyItMatters: 'Install Ollama from [ollama.com](https://ollama.com/download), then paste the command, e.g. `ollama run deepseek-r1:14b`. It pulls the Q4_K_M build automatically — no manual quant selection needed.' },
-          { title: 'Check the model fits the GPU', whyItMatters: 'Run `ollama ps` while the model is loaded: PROCESSOR should read 100% GPU. A CPU/GPU split means the model overflows VRAM — drop one tier.' },
-          { title: 'Set temperature 0.6, no system prompt', whyItMatters: 'DeepSeek recommends a temperature of 0.5–0.7 (0.6 suggested) and no system prompt to prevent endless repetition and incoherent output; put the instructions in the user prompt. In the Ollama prompt, type `/set parameter temperature 0.6`.' },
+        items: [
+          '**1. Find your GPU**: VRAM decides which distill fits — running a model that overflows VRAM into system RAM collapses speed.',
+          '**2. Install Ollama, then run the command**: Install Ollama from [ollama.com](https://ollama.com/download), then paste the command, e.g. `ollama run deepseek-r1:14b`. It pulls the Q4_K_M build automatically — no manual quant selection needed.',
+          '**3. Check the model fits the GPU**: Run `ollama ps` while the model is loaded: PROCESSOR should read 100% GPU. A CPU/GPU split means the model overflows VRAM — drop one tier.',
+          '**4. Set temperature 0.6, no system prompt**: DeepSeek recommends a temperature of 0.5–0.7 (0.6 suggested) and no system prompt to prevent endless repetition and incoherent output; put the instructions in the user prompt. In the Ollama prompt, type `/set parameter temperature 0.6`.',
         ],
       },
       v3Clarifier: {
@@ -140,7 +140,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     seoTitle: 'Beste DeepSeek-Distill für Ihre GPU 2026 + Ollama-Befehl',
     metaDescription: 'Ihre GPU → die passende DeepSeek-R1-Distill plus den Ollama-Befehl. Von RTX 3060 bis Dual-GPU, in einer Tabelle. R1-Reasoning-Familie (nicht V3).',
     publishDate: '2026-06-19',
-    dateModified: '2026-10-19',
+    dateModified: '2026-12-13',
     educationalLevel: 'Intermediate',
     audience: 'Local-LLM-Nutzer, die eine DeepSeek-R1-Reasoning-Distill auf ihre vorhandene GPU abstimmen',
     affiliateDisclosure: true,
@@ -214,13 +214,13 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       },
       howToRead: {
         id: 'how-to-read',
-        title: 'So nutzen Sie diese Tabelle in 3 Schritten',
+        title: 'So nutzen Sie diese Tabelle in 4 Schritten',
         content: 'Vier Zeilen: (1) Finden Sie Ihre GPU und ihren VRAM, (2) installieren Sie Ollama und führen Sie den passenden Befehl aus, (3) prüfen Sie mit `ollama ps`, dass das Modell vollständig auf der GPU liegt, (4) setzen Sie Temperatur 0,6 und leeren Sie den System-Prompt. Ist ein Modell zu langsam, gehen Sie eine Stufe herunter; haben Sie freien VRAM, steigen Sie eine Stufe auf für besseres Reasoning.',
-        numberedItems: [
-          { title: 'Finden Sie Ihre GPU', whyItMatters: 'Der VRAM entscheidet, welche Distill passt — ein Modell, das den VRAM in den System-RAM überlaufen lässt, bricht in der Geschwindigkeit ein.' },
-          { title: 'Installieren Sie Ollama und führen Sie den Befehl aus', whyItMatters: 'Installieren Sie Ollama von [ollama.com](https://ollama.com/download) und fügen Sie dann den Befehl ein, z. B. `ollama run deepseek-r1:14b`. Er pullt den Q4_K_M-Build automatisch — keine manuelle Quant-Auswahl nötig.' },
-          { title: 'Prüfen Sie, ob das Modell auf die GPU passt', whyItMatters: 'Führen Sie `ollama ps` aus, während das Modell geladen ist: Unter PROCESSOR sollte 100% GPU stehen. Eine CPU/GPU-Aufteilung bedeutet VRAM-Überlauf — gehen Sie eine Stufe herunter.' },
-          { title: 'Setzen Sie Temperatur 0,6, kein System-Prompt', whyItMatters: 'DeepSeek empfiehlt eine Temperatur von 0,5–0,7 (0,6 als Richtwert) und keinen System-Prompt, um endlose Wiederholungen und inkohärente Ausgaben zu vermeiden; packen Sie die Anweisungen in den User-Prompt. Im Ollama-Prompt: `/set parameter temperature 0.6`.' },
+        items: [
+          '**1. Finden Sie Ihre GPU**: Der VRAM entscheidet, welche Distill passt — ein Modell, das den VRAM in den System-RAM überlaufen lässt, bricht in der Geschwindigkeit ein.',
+          '**2. Installieren Sie Ollama und führen Sie den Befehl aus**: Installieren Sie Ollama von [ollama.com](https://ollama.com/download) und fügen Sie dann den Befehl ein, z. B. `ollama run deepseek-r1:14b`. Er pullt den Q4_K_M-Build automatisch — keine manuelle Quant-Auswahl nötig.',
+          '**3. Prüfen Sie, ob das Modell auf die GPU passt**: Führen Sie `ollama ps` aus, während das Modell geladen ist: Unter PROCESSOR sollte 100% GPU stehen. Eine CPU/GPU-Aufteilung bedeutet VRAM-Überlauf — gehen Sie eine Stufe herunter.',
+          '**4. Setzen Sie Temperatur 0,6, kein System-Prompt**: DeepSeek empfiehlt eine Temperatur von 0,5–0,7 (0,6 als Richtwert) und keinen System-Prompt, um endlose Wiederholungen und inkohärente Ausgaben zu vermeiden; packen Sie die Anweisungen in den User-Prompt. Im Ollama-Prompt: `/set parameter temperature 0.6`.',
         ],
       },
       v3Clarifier: {
@@ -266,7 +266,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     seoTitle: 'Meilleure distillation DeepSeek pour GPU 2026 + Ollama',
     metaDescription: 'Votre GPU → la distillation DeepSeek-R1 à exécuter et la commande Ollama. De la RTX 3060 au double GPU, dans un tableau. Famille R1 (pas V3).',
     publishDate: '2026-06-19',
-    dateModified: '2026-10-19',
+    dateModified: '2026-12-13',
     educationalLevel: 'Intermediate',
     audience: 'Utilisateurs de LLM locaux associant une distillation de raisonnement DeepSeek-R1 au GPU dont ils disposent',
     affiliateDisclosure: true,
@@ -340,13 +340,13 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       },
       howToRead: {
         id: 'how-to-read',
-        title: 'Comment utiliser ce tableau en 3 étapes',
+        title: 'Comment utiliser ce tableau en 4 étapes',
         content: 'Quatre lignes : (1) repérez votre GPU et sa VRAM, (2) installez Ollama et lancez la commande correspondante, (3) vérifiez avec `ollama ps` que le modèle est entièrement sur le GPU, (4) réglez la température à 0,6 et videz le prompt système. Si un modèle est trop lent, descendez d\'un palier ; s\'il vous reste de la VRAM, montez d\'un palier pour un meilleur raisonnement.',
-        numberedItems: [
-          { title: 'Repérez votre GPU', whyItMatters: 'Le VRAM détermine quelle distillation tient — un modèle qui déborde le VRAM vers la RAM système effondre la vitesse.' },
-          { title: 'Installez Ollama, puis lancez la commande', whyItMatters: 'Installez Ollama depuis [ollama.com](https://ollama.com/download), puis collez la commande, par ex. `ollama run deepseek-r1:14b`. Elle télécharge automatiquement la version Q4_K_M — aucune quantification à choisir.' },
-          { title: 'Vérifiez que le modèle tient sur le GPU', whyItMatters: 'Lancez `ollama ps` pendant que le modèle est chargé : la colonne PROCESSOR doit afficher 100% GPU. Une répartition CPU/GPU signale un dépassement de VRAM — descendez d\'un palier.' },
-          { title: 'Réglez la température sur 0.6, aucun system prompt', whyItMatters: 'DeepSeek recommande une température de 0.5–0.7 (0.6 suggérée) et aucun system prompt pour éviter les répétitions sans fin et les sorties incohérentes ; placez les instructions dans le user prompt. Dans l\'invite Ollama : `/set parameter temperature 0.6`.' },
+        items: [
+          '**1. Repérez votre GPU** : Le VRAM détermine quelle distillation tient — un modèle qui déborde le VRAM vers la RAM système effondre la vitesse.',
+          '**2. Installez Ollama, puis lancez la commande** : Installez Ollama depuis [ollama.com](https://ollama.com/download), puis collez la commande, par ex. `ollama run deepseek-r1:14b`. Elle télécharge automatiquement la version Q4_K_M — aucune quantification à choisir.',
+          '**3. Vérifiez que le modèle tient sur le GPU** : Lancez `ollama ps` pendant que le modèle est chargé : la colonne PROCESSOR doit afficher 100% GPU. Une répartition CPU/GPU signale un dépassement de VRAM — descendez d\'un palier.',
+          '**4. Réglez la température sur 0.6, aucun system prompt** : DeepSeek recommande une température de 0.5–0.7 (0.6 suggérée) et aucun system prompt pour éviter les répétitions sans fin et les sorties incohérentes ; placez les instructions dans le user prompt. Dans l\'invite Ollama : `/set parameter temperature 0.6`.',
         ],
       },
       v3Clarifier: {
@@ -392,7 +392,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     seoTitle: 'DeepSeek-R1 Distill GPU別おすすめ + Ollamaコマンド 2026',
     metaDescription: 'お使いのGPU → 実行すべきDeepSeek-R1 distillとOllamaコマンド。RTX 3060からデュアルGPUまで1つの表に。R1推論ファミリー（V3ではありません）。',
     publishDate: '2026-06-19',
-    dateModified: '2026-10-19',
+    dateModified: '2026-12-13',
     educationalLevel: 'Intermediate',
     audience: '所有するGPUにDeepSeek-R1推論distillを合わせたいローカルLLMユーザー',
     affiliateDisclosure: true,
@@ -466,13 +466,13 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       },
       howToRead: {
         id: 'how-to-read',
-        title: 'この表を3ステップで使う方法',
+        title: 'この表を4ステップで使う方法',
         content: '4行です：(1) GPUとそのVRAMを確認し、(2) Ollamaをインストールして対応するコマンドを実行し、(3) `ollama ps`でモデルがすべてGPU上にあることを確認し、(4) temperatureを0.6に設定してシステムプロンプトを空にします。モデルが遅すぎる場合は1段階下げ、VRAMに余裕があれば1段階上げるとreasoningが向上します。',
-        numberedItems: [
-          { title: 'お使いのGPUを確認する', whyItMatters: 'どのdistillが収まるかはVRAMで決まります。VRAMからシステムRAMにあふれるモデルを実行すると速度が崩壊します。' },
-          { title: 'Ollamaをインストールしてコマンドを実行', whyItMatters: '[ollama.com](https://ollama.com/download)からOllamaをインストールし、コマンドを貼り付けて実行します（例：`ollama run deepseek-r1:14b`）。Q4_K_Mビルドが自動でpullされるため、量子化を手動で選ぶ必要はありません。' },
-          { title: 'モデルがGPUに収まるか確認', whyItMatters: 'モデルのロード中に`ollama ps`を実行します。PROCESSORが100% GPUと表示されるはずです。CPU/GPU分割と表示される場合はVRAMからあふれているため、1段階下げてください。' },
-          { title: 'temperatureを0.6に、system promptなし', whyItMatters: 'DeepSeekは、終わりのない繰り返しや支離滅裂な出力を防ぐため、temperature 0.5〜0.7（0.6を推奨）とsystem promptなしを推奨しています。指示はuser promptに入れてください。 Ollamaのプロンプトで`/set parameter temperature 0.6`と入力します。' },
+        items: [
+          '**1. お使いのGPUを確認する**：どのdistillが収まるかはVRAMで決まります。VRAMからシステムRAMにあふれるモデルを実行すると速度が崩壊します。',
+          '**2. Ollamaをインストールしてコマンドを実行**：[ollama.com](https://ollama.com/download)からOllamaをインストールし、コマンドを貼り付けて実行します（例：`ollama run deepseek-r1:14b`）。Q4_K_Mビルドが自動でpullされるため、量子化を手動で選ぶ必要はありません。',
+          '**3. モデルがGPUに収まるか確認**：モデルのロード中に`ollama ps`を実行します。PROCESSORが100% GPUと表示されるはずです。CPU/GPU分割と表示される場合はVRAMからあふれているため、1段階下げてください。',
+          '**4. temperatureを0.6に、system promptなし**：DeepSeekは、終わりのない繰り返しや支離滅裂な出力を防ぐため、temperature 0.5〜0.7（0.6を推奨）とsystem promptなしを推奨しています。指示はuser promptに入れてください。 Ollamaのプロンプトで`/set parameter temperature 0.6`と入力します。',
         ],
       },
       v3Clarifier: {
@@ -518,7 +518,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     seoTitle: 'GPU 最佳 DeepSeek 蒸馏模型 2026 + Ollama 命令',
     metaDescription: '你的 GPU → 应运行的 DeepSeek-R1 蒸馏模型加 Ollama 命令。从 RTX 3060 到双 GPU，一张表对应。R1 推理家族（非 V3）。',
     publishDate: '2026-06-19',
-    dateModified: '2026-10-19',
+    dateModified: '2026-12-13',
     educationalLevel: 'Intermediate',
     audience: '希望将 DeepSeek-R1 推理蒸馏模型与自己 GPU 匹配的本地 LLM 用户',
     affiliateDisclosure: true,
@@ -592,13 +592,13 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       },
       howToRead: {
         id: 'how-to-read',
-        title: '如何分 3 步使用此表',
+        title: '如何分 4 步使用此表',
         content: '四步：(1) 找到你的 GPU 及其显存，(2) 安装 Ollama 并运行对应命令，(3) 用 `ollama ps` 确认模型完全在 GPU 上，(4) 把 temperature 设为 0.6 并清空系统提示词。如果模型太慢，降一档；如果还有空余显存，升一档以获得更好的推理效果。',
-        numberedItems: [
-          { title: '找到你的 GPU', whyItMatters: 'VRAM 决定哪个蒸馏模型能装下——让模型从 VRAM 溢出到系统 RAM 会使速度崩溃。' },
-          { title: '安装 Ollama，然后运行命令', whyItMatters: '从 [ollama.com](https://ollama.com/download) 安装 Ollama，然后粘贴命令，例如 `ollama run deepseek-r1:14b`。它会自动拉取 Q4_K_M 版本——无需手动选择量化。' },
-          { title: '确认模型装进了 GPU', whyItMatters: '模型加载后运行 `ollama ps`：PROCESSOR 一列应显示 100% GPU。若显示 CPU/GPU 混合，说明显存溢出——降一档。' },
-          { title: '将 temperature 设为 0.6，不用 system prompt', whyItMatters: 'DeepSeek 建议使用 0.5–0.7（推荐 0.6）的 temperature 且不使用 system prompt，以避免无休止的重复和不连贯的输出；请把指令放在 user prompt 中。 在 Ollama 提示符下输入 `/set parameter temperature 0.6`。' },
+        items: [
+          '**1. 找到你的 GPU**：VRAM 决定哪个蒸馏模型能装下——让模型从 VRAM 溢出到系统 RAM 会使速度崩溃。',
+          '**2. 安装 Ollama，然后运行命令**：从 [ollama.com](https://ollama.com/download) 安装 Ollama，然后粘贴命令，例如 `ollama run deepseek-r1:14b`。它会自动拉取 Q4_K_M 版本——无需手动选择量化。',
+          '**3. 确认模型装进了 GPU**：模型加载后运行 `ollama ps`：PROCESSOR 一列应显示 100% GPU。若显示 CPU/GPU 混合，说明显存溢出——降一档。',
+          '**4. 将 temperature 设为 0.6，不用 system prompt**：DeepSeek 建议使用 0.5–0.7（推荐 0.6）的 temperature 且不使用 system prompt，以避免无休止的重复和不连贯的输出；请把指令放在 user prompt 中。 在 Ollama 提示符下输入 `/set parameter temperature 0.6`。',
         ],
       },
       v3Clarifier: {
@@ -644,7 +644,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     seoTitle: 'Mejor destilación DeepSeek para tu GPU 2026 + Ollama',
     metaDescription: 'Tu GPU → la destilación DeepSeek-R1 exacta a ejecutar más el comando Ollama. De la RTX 3060 a doble GPU, en una tabla. Familia R1 (no V3).',
     publishDate: '2026-06-19',
-    dateModified: '2026-10-19',
+    dateModified: '2026-12-13',
     educationalLevel: 'Intermediate',
     audience: 'Usuarios de LLM locales que emparejan una destilación de razonamiento DeepSeek-R1 con la GPU que tienen',
     affiliateDisclosure: true,
@@ -718,13 +718,13 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       },
       howToRead: {
         id: 'how-to-read',
-        title: 'Cómo usar esta tabla en 3 pasos',
+        title: 'Cómo usar esta tabla en 4 pasos',
         content: 'Cuatro líneas: (1) localiza tu GPU y su VRAM, (2) instala Ollama y ejecuta el comando correspondiente, (3) comprueba con `ollama ps` que el modelo está entero en la GPU, (4) fija la temperatura en 0,6 y vacía el prompt del sistema. Si un modelo es demasiado lento, baja un nivel; si te sobra VRAM, sube un nivel para razonar mejor.',
-        numberedItems: [
-          { title: 'Localiza tu GPU', whyItMatters: 'La VRAM decide qué destilación cabe: ejecutar un modelo que desborda la VRAM hacia la RAM del sistema colapsa la velocidad.' },
-          { title: 'Instala Ollama y ejecuta el comando', whyItMatters: 'Instala Ollama desde [ollama.com](https://ollama.com/download) y pega el comando, p. ej. `ollama run deepseek-r1:14b`. Descarga automáticamente la versión Q4_K_M — no hace falta elegir la cuantización a mano.' },
-          { title: 'Comprueba que el modelo cabe en la GPU', whyItMatters: 'Ejecuta `ollama ps` con el modelo cargado: la columna PROCESSOR debe mostrar 100% GPU. Un reparto CPU/GPU indica desbordamiento de VRAM — baja un nivel.' },
-          { title: 'Ajusta la temperatura a 0.6, sin system prompt', whyItMatters: 'DeepSeek recomienda una temperatura de 0.5–0.7 (0.6 sugerida) y ningún system prompt para evitar repeticiones interminables y salidas incoherentes; coloca las instrucciones en el user prompt. En el prompt de Ollama escribe `/set parameter temperature 0.6`.' },
+        items: [
+          '**1. Localiza tu GPU**: La VRAM decide qué destilación cabe: ejecutar un modelo que desborda la VRAM hacia la RAM del sistema colapsa la velocidad.',
+          '**2. Instala Ollama y ejecuta el comando**: Instala Ollama desde [ollama.com](https://ollama.com/download) y pega el comando, p. ej. `ollama run deepseek-r1:14b`. Descarga automáticamente la versión Q4_K_M — no hace falta elegir la cuantización a mano.',
+          '**3. Comprueba que el modelo cabe en la GPU**: Ejecuta `ollama ps` con el modelo cargado: la columna PROCESSOR debe mostrar 100% GPU. Un reparto CPU/GPU indica desbordamiento de VRAM — baja un nivel.',
+          '**4. Ajusta la temperatura a 0.6, sin system prompt**: DeepSeek recomienda una temperatura de 0.5–0.7 (0.6 sugerida) y ningún system prompt para evitar repeticiones interminables y salidas incoherentes; coloca las instrucciones en el user prompt. En el prompt de Ollama escribe `/set parameter temperature 0.6`.',
         ],
       },
       v3Clarifier: {
@@ -770,7 +770,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     seoTitle: 'Melhor destilação DeepSeek para sua GPU 2026 + Ollama',
     metaDescription: 'Sua GPU → a destilação DeepSeek-R1 exata para rodar mais o comando Ollama. Da RTX 3060 ao GPU duplo, em uma tabela. Família R1 (não V3).',
     publishDate: '2026-06-19',
-    dateModified: '2026-10-19',
+    dateModified: '2026-12-13',
     educationalLevel: 'Intermediate',
     audience: 'Usuários de LLM local que combinam uma destilação de raciocínio DeepSeek-R1 com a GPU que possuem',
     affiliateDisclosure: true,
@@ -844,13 +844,13 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       },
       howToRead: {
         id: 'how-to-read',
-        title: 'Como usar esta tabela em 3 passos',
+        title: 'Como usar esta tabela em 4 passos',
         content: 'Quatro linhas: (1) encontre sua GPU e sua VRAM, (2) instale o Ollama e rode o comando correspondente, (3) confirme com `ollama ps` que o modelo está inteiro na GPU, (4) defina a temperatura em 0,6 e limpe o prompt de sistema. Se um modelo estiver lento demais, desça um nível; se sobrar VRAM, suba um nível para raciocinar melhor.',
-        numberedItems: [
-          { title: 'Encontre sua GPU', whyItMatters: 'A VRAM decide qual destilação cabe — rodar um modelo que transborda da VRAM para a RAM do sistema derruba a velocidade.' },
-          { title: 'Instale o Ollama e rode o comando', whyItMatters: 'Instale o Ollama em [ollama.com](https://ollama.com/download) e cole o comando, por exemplo `ollama run deepseek-r1:14b`. Ele baixa a versão Q4_K_M automaticamente — não é preciso escolher a quantização manualmente.' },
-          { title: 'Confirme que o modelo cabe na GPU', whyItMatters: 'Rode `ollama ps` com o modelo carregado: a coluna PROCESSOR deve mostrar 100% GPU. Uma divisão CPU/GPU indica estouro de VRAM — desça um nível.' },
-          { title: 'Defina a temperatura em 0.6, sem system prompt', whyItMatters: 'A DeepSeek recomenda temperatura de 0.5–0.7 (0.6 sugerida) e nenhum system prompt para evitar repetições infinitas e saídas incoerentes; coloque as instruções no user prompt. No prompt do Ollama, digite `/set parameter temperature 0.6`.' },
+        items: [
+          '**1. Encontre sua GPU**: A VRAM decide qual destilação cabe — rodar um modelo que transborda da VRAM para a RAM do sistema derruba a velocidade.',
+          '**2. Instale o Ollama e rode o comando**: Instale o Ollama em [ollama.com](https://ollama.com/download) e cole o comando, por exemplo `ollama run deepseek-r1:14b`. Ele baixa a versão Q4_K_M automaticamente — não é preciso escolher a quantização manualmente.',
+          '**3. Confirme que o modelo cabe na GPU**: Rode `ollama ps` com o modelo carregado: a coluna PROCESSOR deve mostrar 100% GPU. Uma divisão CPU/GPU indica estouro de VRAM — desça um nível.',
+          '**4. Defina a temperatura em 0.6, sem system prompt**: A DeepSeek recomenda temperatura de 0.5–0.7 (0.6 sugerida) e nenhum system prompt para evitar repetições infinitas e saídas incoerentes; coloque as instruções no user prompt. No prompt do Ollama, digite `/set parameter temperature 0.6`.',
         ],
       },
       v3Clarifier: {
@@ -896,7 +896,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     seoTitle: 'أفضل ⁨DeepSeek⁩ مقطّر لكرت الشاشة ⁨2026⁩ + أمر ⁨Ollama⁩',
     metaDescription: 'كرت الشاشة لديك → نموذج ⁨DeepSeek-R1⁩ المقطّر المناسب وأمر ⁨Ollama⁩. من ⁨RTX 3060⁩ إلى كرتين، في جدول واحد. عائلة ⁨R1⁩ الاستدلالية (وليس ⁨V3⁩).',
     publishDate: '2026-06-19',
-    dateModified: '2026-10-19',
+    dateModified: '2026-12-13',
     educationalLevel: 'Intermediate',
     audience: 'مستخدمو نماذج LLM المحلية الذين يطابقون نموذج DeepSeek-R1 المقطّر للاستدلال مع كرت الشاشة الذي يمتلكونه',
     affiliateDisclosure: true,
@@ -970,13 +970,13 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       },
       howToRead: {
         id: 'how-to-read',
-        title: 'كيفية استخدام هذا الجدول في 3 خطوات',
+        title: 'كيفية استخدام هذا الجدول في 4 خطوات',
         content: 'أربعة أسطر: (1) حدّد كرت الشاشة لديك وسعة VRAM، (2) ثبّت Ollama وشغّل الأمر المطابق، (3) تأكد عبر `ollama ps` أن النموذج بالكامل على GPU، (4) اضبط درجة الحرارة على 0.6 وامسح system prompt. إذا كان النموذج بطيئًا جدًا، انزل مستوى واحدًا؛ وإذا كان لديك VRAM إضافي، اصعد مستوى واحدًا لاستدلال أفضل.',
-        numberedItems: [
-          { title: 'حدّد كرت الشاشة لديك', whyItMatters: 'تحدّد VRAM أي نموذج مقطّر يتسع — تشغيل نموذج يفيض من VRAM إلى ذاكرة النظام يُسقط السرعة بشدة.' },
-          { title: 'ثبّت Ollama ثم شغّل الأمر', whyItMatters: 'ثبّت Ollama من [ollama.com](https://ollama.com/download) ثم الصق الأمر، مثل `ollama run deepseek-r1:14b`. يُنزّل بناء Q4_K_M تلقائيًا — دون اختيار يدوي للكمّنة.' },
-          { title: 'تأكد أن النموذج يتسع في GPU', whyItMatters: 'شغّل `ollama ps` أثناء تحميل النموذج: يجب أن يعرض عمود PROCESSOR القيمة 100% GPU. تقسيم CPU/GPU يعني فيض VRAM — انزل مستوى واحدًا.' },
-          { title: 'اضبط درجة الحرارة على 0.6، بدون system prompt', whyItMatters: 'توصي DeepSeek بدرجة حرارة بين 0.5 و0.7 (يُقترح 0.6) وعدم استخدام system prompt لتجنّب التكرار اللانهائي والمخرجات غير المتماسكة؛ ضع التعليمات في user prompt. في موجّه Ollama اكتب `/set parameter temperature 0.6`.' },
+        items: [
+          '**1. حدّد كرت الشاشة لديك**: تحدّد VRAM أي نموذج مقطّر يتسع — تشغيل نموذج يفيض من VRAM إلى ذاكرة النظام يُسقط السرعة بشدة.',
+          '**2. ثبّت Ollama ثم شغّل الأمر**: ثبّت Ollama من [ollama.com](https://ollama.com/download) ثم الصق الأمر، مثل `ollama run deepseek-r1:14b`. يُنزّل بناء Q4_K_M تلقائيًا — دون اختيار يدوي للكمّنة.',
+          '**3. تأكد أن النموذج يتسع في GPU**: شغّل `ollama ps` أثناء تحميل النموذج: يجب أن يعرض عمود PROCESSOR القيمة 100% GPU. تقسيم CPU/GPU يعني فيض VRAM — انزل مستوى واحدًا.',
+          '**4. اضبط درجة الحرارة على 0.6، بدون system prompt**: توصي DeepSeek بدرجة حرارة بين 0.5 و0.7 (يُقترح 0.6) وعدم استخدام system prompt لتجنّب التكرار اللانهائي والمخرجات غير المتماسكة؛ ضع التعليمات في user prompt. في موجّه Ollama اكتب `/set parameter temperature 0.6`.',
         ],
       },
       v3Clarifier: {
@@ -1022,7 +1022,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     seoTitle: 'GPU별 최적 DeepSeek 디스틸 2026 + Ollama 명령어',
     metaDescription: '내 GPU → 실행할 DeepSeek-R1 디스틸과 Ollama 명령어. RTX 3060부터 듀얼 GPU까지 한 표로. R1 추론 계열(V3 아님).',
     publishDate: '2026-06-19',
-    dateModified: '2026-10-19',
+    dateModified: '2026-12-13',
     educationalLevel: 'Intermediate',
     audience: '보유한 GPU에 DeepSeek-R1 추론 디스틸을 맞추려는 로컬 LLM 사용자',
     affiliateDisclosure: true,
@@ -1096,13 +1096,13 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       },
       howToRead: {
         id: 'how-to-read',
-        title: '이 표를 3단계로 사용하는 방법',
+        title: '이 표를 4단계로 사용하는 방법',
         content: '네 줄: (1) GPU와 VRAM을 확인하고, (2) Ollama를 설치하고 해당 명령어를 실행하고, (3) `ollama ps`로 모델이 전부 GPU에 올라갔는지 확인하고, (4) temperature를 0.6으로 설정하고 system prompt를 비우십시오. 모델이 너무 느리면 한 단계 내리고, VRAM이 남으면 더 나은 추론을 위해 한 단계 올리십시오.',
-        numberedItems: [
-          { title: 'GPU를 확인하십시오', whyItMatters: 'VRAM이 어떤 디스틸이 들어가는지 결정합니다 — VRAM에서 시스템 RAM으로 넘치는 모델을 실행하면 속도가 급락합니다.' },
-          { title: 'Ollama를 설치하고 명령어를 실행하십시오', whyItMatters: '[ollama.com](https://ollama.com/download)에서 Ollama를 설치한 뒤 명령어를 붙여넣으십시오. 예: `ollama run deepseek-r1:14b`. Q4_K_M 빌드를 자동으로 풀합니다 — 수동 양자화 선택이 필요 없습니다.' },
-          { title: '모델이 GPU에 들어가는지 확인하십시오', whyItMatters: '모델을 불러온 상태에서 `ollama ps`를 실행하십시오. PROCESSOR 열에 100% GPU가 표시되어야 합니다. CPU/GPU로 나뉘어 표시되면 VRAM이 넘친 것이므로 한 단계 내리십시오.' },
-          { title: 'temperature를 0.6으로, system prompt 없이', whyItMatters: 'DeepSeek은 끝없는 반복과 일관성 없는 출력을 방지하기 위해 temperature 0.5–0.7(0.6 권장)과 system prompt 미사용을 권장합니다. 지시는 user prompt에 넣으십시오. Ollama 프롬프트에서 `/set parameter temperature 0.6`을 입력하십시오.' },
+        items: [
+          '**1. GPU를 확인하십시오**: VRAM이 어떤 디스틸이 들어가는지 결정합니다 — VRAM에서 시스템 RAM으로 넘치는 모델을 실행하면 속도가 급락합니다.',
+          '**2. Ollama를 설치하고 명령어를 실행하십시오**: [ollama.com](https://ollama.com/download)에서 Ollama를 설치한 뒤 명령어를 붙여넣으십시오. 예: `ollama run deepseek-r1:14b`. Q4_K_M 빌드를 자동으로 풀합니다 — 수동 양자화 선택이 필요 없습니다.',
+          '**3. 모델이 GPU에 들어가는지 확인하십시오**: 모델을 불러온 상태에서 `ollama ps`를 실행하십시오. PROCESSOR 열에 100% GPU가 표시되어야 합니다. CPU/GPU로 나뉘어 표시되면 VRAM이 넘친 것이므로 한 단계 내리십시오.',
+          '**4. temperature를 0.6으로, system prompt 없이**: DeepSeek은 끝없는 반복과 일관성 없는 출력을 방지하기 위해 temperature 0.5–0.7(0.6 권장)과 system prompt 미사용을 권장합니다. 지시는 user prompt에 넣으십시오. Ollama 프롬프트에서 `/set parameter temperature 0.6`을 입력하십시오.',
         ],
       },
       v3Clarifier: {

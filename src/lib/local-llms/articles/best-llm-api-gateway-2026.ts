@@ -16,7 +16,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     affiliateDisclosure: true,
     affiliatePage: true,
     publishDate: '2026-08-27',
-    dateModified: '2026-12-11',
+    dateModified: '2026-12-13',
     readTime: '11 min read',
     primaryTerm: 'LLM API gateway',
     targetKeywords: [
@@ -333,20 +333,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       regionalContext: {
         id: 'regional-context',
         title: 'LLM Gateways in the EU, Japan, and China',
-        content: 'Where the gateway runs decides where your prompts go. That makes gateway choice a compliance decision in three major markets, not just a cost one. This is general information, not legal advice.',
-        subsections: [
-          {
-            title: 'European Union',
-            content: 'A hosted gateway routes prompt content to whichever provider it selects, which can constitute a cross-border transfer under GDPR Articles 44–49 if that provider sits outside the EEA. A self-hosted LiteLLM instance lets you pin the fallback chain to EU-region endpoints only and log exactly what left the boundary — which is also what makes GDPR Article 5 data-minimisation defensible in an audit. For German organisations, a routing policy that is written down and enforced in configuration is easier to defend in an audit; check which BfDI and BSI guidance applies to you.',
-          },
-          {
-            title: 'Japan',
-            content: 'METI’s AI governance and domestic AI-sovereignty programme pushes Japanese enterprises toward on-premises inference and auditable data paths. A self-hosted gateway fits that posture directly: LiteLLM can front domestic model servers running Qwen2.5 or Llama-family weights alongside hosted providers, keeping regulated traffic on infrastructure inside Japan while still giving developers one API. A hosted-only gateway with automatic provider substitution is harder to reconcile with that requirement.',
-          },
-          {
-            title: 'China',
-            content: 'Under the Data Security Law (数据安全法) and CAC cross-border data rules, routing prompt content to overseas model providers is the compliance problem — not the gateway itself. Deployments serving mainland users typically run the gateway on domestic infrastructure and route only to compliant domestic models such as Qwen2.5 or Baichuan. A self-hosted proxy such as LiteLLM makes it easier to restrict routing to approved domestic providers; confirm your setup with a lawyer who knows the CAC rules.',
-          },
+        content: [
+          'Where the gateway runs decides where your prompts go. That makes gateway choice a compliance decision in three major markets, not just a cost one. This is general information, not legal advice.',
+          '### European Union',
+          'A hosted gateway routes prompt content to whichever provider it selects, which can constitute a cross-border transfer under GDPR Articles 44–49 if that provider sits outside the EEA. A self-hosted LiteLLM instance lets you pin the fallback chain to EU-region endpoints only and log exactly what left the boundary — which is also what makes GDPR Article 5 data-minimisation defensible in an audit. For German organisations, a routing policy that is written down and enforced in configuration is easier to defend in an audit; check which BfDI and BSI guidance applies to you.',
+          '### Japan',
+          'METI’s AI governance and domestic AI-sovereignty programme pushes Japanese enterprises toward on-premises inference and auditable data paths. A self-hosted gateway fits that posture directly: LiteLLM can front domestic model servers running Qwen2.5 or Llama-family weights alongside hosted providers, keeping regulated traffic on infrastructure inside Japan while still giving developers one API. A hosted-only gateway with automatic provider substitution is harder to reconcile with that requirement.',
+          '### China',
+          'Under the Data Security Law (数据安全法) and CAC cross-border data rules, routing prompt content to overseas model providers is the compliance problem — not the gateway itself. Deployments serving mainland users typically run the gateway on domestic infrastructure and route only to compliant domestic models such as Qwen2.5 or Baichuan. A self-hosted proxy such as LiteLLM makes it easier to restrict routing to approved domestic providers; confirm your setup with a lawyer who knows the CAC rules.',
         ],
         note: 'Use a self-hosted gateway in any market where you must be able to state, in writing, which provider handled a given request. Use a hosted gateway where no cross-border transfer restriction applies to your data.',
       },
@@ -417,15 +411,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       sources: {
         id: 'sources',
         title: 'Sources',
-        links: [
-          { url: 'https://www.litellm.ai/pricing', title: 'LiteLLM official pricing page', description: 'Open-source and Enterprise tier breakdown, direct from the vendor.' },
-          { url: 'https://github.com/BerriAI/litellm', title: 'BerriAI/litellm on GitHub', description: 'Repository star and fork counts, licence, and feature description.' },
-          { url: 'https://openrouter.ai/docs/faq', title: 'OpenRouter FAQ', description: 'Credit-purchase fee percentages and BYOK fee tiers, direct from the vendor.' },
-          { url: 'https://openrouter.ai/docs/api-reference/limits', title: 'OpenRouter API limits documentation', description: 'Free-tier rate limits and credit-based access rules.' },
-          { url: 'https://www.paloaltonetworks.com/company/press/2026/palo-alto-networks-completes-acquisition-of-portkey-to-secure-ai-agents', title: 'Palo Alto Networks completes acquisition of Portkey', description: 'Acquisition completion date and Prisma AIRS integration plan.' },
-          { url: 'https://github.com/portkey-ai/gateway', title: 'Portkey-AI/gateway on GitHub', description: 'Open-source gateway repository and provider-count claims.' },
-          { url: 'https://www.cnbc.com/2026/08/19/stripe-openrouter-fintech-ai-model-marketplace-.html', title: 'Stripe to buy OpenRouter as fintech expands deeper into AI', description: 'Reporting on the Stripe acquisition of OpenRouter, deal size, and stated rationale.' },
-          { url: 'https://aitoolranked.com/news/stripe-completes-openrouter-acquisition', title: 'Stripe completes OpenRouter acquisition (AIToolRanked)', description: 'Report that the acquisition closed on 10 November 2026.' },
+        items: [
+          '[LiteLLM official pricing page](https://www.litellm.ai/pricing) — Open-source and Enterprise tier breakdown, direct from the vendor.',
+          '[BerriAI/litellm on GitHub](https://github.com/BerriAI/litellm) — Repository star and fork counts, licence, and feature description.',
+          '[OpenRouter FAQ](https://openrouter.ai/docs/faq) — Credit-purchase fee percentages and BYOK fee tiers, direct from the vendor.',
+          '[OpenRouter API limits documentation](https://openrouter.ai/docs/api-reference/limits) — Free-tier rate limits and credit-based access rules.',
+          '[Palo Alto Networks completes acquisition of Portkey](https://www.paloaltonetworks.com/company/press/2026/palo-alto-networks-completes-acquisition-of-portkey-to-secure-ai-agents) — Acquisition completion date and Prisma AIRS integration plan.',
+          '[Portkey-AI/gateway on GitHub](https://github.com/portkey-ai/gateway) — Open-source gateway repository and provider-count claims.',
+          '[Stripe to buy OpenRouter as fintech expands deeper into AI](https://www.cnbc.com/2026/08/19/stripe-openrouter-fintech-ai-model-marketplace-.html) — Reporting on the Stripe acquisition of OpenRouter, deal size, and stated rationale.',
+          '[Stripe completes OpenRouter acquisition (AIToolRanked)](https://aitoolranked.com/news/stripe-completes-openrouter-acquisition) — Report that the acquisition closed on 10 November 2026.',
         ],
       },
       relatedReading: {
@@ -569,7 +563,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     audience: 'Entwicklerinnen und Entwickler, die Multi-Modell-LLM-Anwendungen bauen',
     affiliateDisclosure: true,
     publishDate: '2026-08-27',
-    dateModified: '2026-12-11',
+    dateModified: '2026-12-13',
     readTime: '11 Min. Lesezeit',
     primaryTerm: 'LLM-API-Gateway',
     targetKeywords: [
@@ -886,20 +880,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       regionalContext: {
         id: 'regional-context',
         title: 'LLM-Gateways in der EU, in Japan und in China',
-        content: 'Wo das Gateway läuft, entscheidet darüber, wohin Ihre Prompts gehen. Damit ist die Gateway-Wahl in drei großen Märkten eine Compliance-Entscheidung und nicht nur eine Kostenfrage. Dies sind allgemeine Informationen, keine Rechtsberatung.',
-        subsections: [
-          {
-            title: 'Europäische Union und DACH',
-            content: 'Ein gehostetes Gateway leitet Prompt-Inhalte an den jeweils ausgewählten Anbieter weiter; sitzt dieser außerhalb des EWR, kann das eine Drittlandübermittlung nach Art. 44–49 DSGVO darstellen. Eine selbst gehostete LiteLLM-Instanz erlaubt es, die Failover-Kette ausschließlich auf EU-Endpunkte festzulegen und genau zu protokollieren, was die Grenze verlassen hat — genau das macht die Datenminimierung nach Art. 5 DSGVO im Audit belegbar. Für deutsche Organisationen gilt zusätzlich: Eine dokumentierte, technisch durchgesetzte Routing-Regel erleichtert den Nachweis im Audit; welche BSI-Vorgaben für Sie gelten, sollten Sie fachlich prüfen lassen. Auch in Österreich und der Schweiz gilt: Für Auftragsverarbeitung nach Art. 28 DSGVO bzw. nach revidiertem CH-DSG brauchen Sie eine belastbare Aussage darüber, wer welche Anfrage verarbeitet hat.',
-          },
-          {
-            title: 'Japan',
-            content: 'Das METI-Programm zur KI-Governance und zur nationalen KI-Souveränität drängt japanische Unternehmen zu On-Premises-Inferenz und nachvollziehbaren Datenwegen. Ein selbst gehostetes Gateway passt genau dazu: LiteLLM kann inländische Modellserver mit Qwen2.5 oder Llama-Gewichten neben gehosteten Anbietern bedienen und regulierten Traffic auf Infrastruktur in Japan halten, während Entwicklerteams weiterhin eine einzige API sehen. Ein rein gehostetes Gateway mit automatischer Anbietersubstitution lässt sich damit schwerer vereinbaren.',
-          },
-          {
-            title: 'China',
-            content: 'Nach dem Datensicherheitsgesetz (数据安全法) und den CAC-Regeln zur grenzüberschreitenden Datenübermittlung ist das Weiterleiten von Prompt-Inhalten an ausländische Modellanbieter das Compliance-Problem — nicht das Gateway selbst. Deployments für Nutzer auf dem Festland betreiben das Gateway üblicherweise auf inländischer Infrastruktur und leiten ausschließlich an konforme heimische Modelle wie Qwen2.5 oder Baichuan weiter. Ein selbst gehosteter Proxy wie LiteLLM macht es leichter, das Routing auf zugelassene inländische Anbieter zu beschränken; lassen Sie Ihr Setup von einer Anwaltskanzlei prüfen, die die CAC-Regeln kennt.',
-          },
+        content: [
+          'Wo das Gateway läuft, entscheidet darüber, wohin Ihre Prompts gehen. Damit ist die Gateway-Wahl in drei großen Märkten eine Compliance-Entscheidung und nicht nur eine Kostenfrage. Dies sind allgemeine Informationen, keine Rechtsberatung.',
+          '### Europäische Union und DACH',
+          'Ein gehostetes Gateway leitet Prompt-Inhalte an den jeweils ausgewählten Anbieter weiter; sitzt dieser außerhalb des EWR, kann das eine Drittlandübermittlung nach Art. 44–49 DSGVO darstellen. Eine selbst gehostete LiteLLM-Instanz erlaubt es, die Failover-Kette ausschließlich auf EU-Endpunkte festzulegen und genau zu protokollieren, was die Grenze verlassen hat — genau das macht die Datenminimierung nach Art. 5 DSGVO im Audit belegbar. Für deutsche Organisationen gilt zusätzlich: Eine dokumentierte, technisch durchgesetzte Routing-Regel erleichtert den Nachweis im Audit; welche BSI-Vorgaben für Sie gelten, sollten Sie fachlich prüfen lassen. Auch in Österreich und der Schweiz gilt: Für Auftragsverarbeitung nach Art. 28 DSGVO bzw. nach revidiertem CH-DSG brauchen Sie eine belastbare Aussage darüber, wer welche Anfrage verarbeitet hat.',
+          '### Japan',
+          'Das METI-Programm zur KI-Governance und zur nationalen KI-Souveränität drängt japanische Unternehmen zu On-Premises-Inferenz und nachvollziehbaren Datenwegen. Ein selbst gehostetes Gateway passt genau dazu: LiteLLM kann inländische Modellserver mit Qwen2.5 oder Llama-Gewichten neben gehosteten Anbietern bedienen und regulierten Traffic auf Infrastruktur in Japan halten, während Entwicklerteams weiterhin eine einzige API sehen. Ein rein gehostetes Gateway mit automatischer Anbietersubstitution lässt sich damit schwerer vereinbaren.',
+          '### China',
+          'Nach dem Datensicherheitsgesetz (数据安全法) und den CAC-Regeln zur grenzüberschreitenden Datenübermittlung ist das Weiterleiten von Prompt-Inhalten an ausländische Modellanbieter das Compliance-Problem — nicht das Gateway selbst. Deployments für Nutzer auf dem Festland betreiben das Gateway üblicherweise auf inländischer Infrastruktur und leiten ausschließlich an konforme heimische Modelle wie Qwen2.5 oder Baichuan weiter. Ein selbst gehosteter Proxy wie LiteLLM macht es leichter, das Routing auf zugelassene inländische Anbieter zu beschränken; lassen Sie Ihr Setup von einer Anwaltskanzlei prüfen, die die CAC-Regeln kennt.',
         ],
         note: 'Nutzen Sie ein selbst gehostetes Gateway in jedem Markt, in dem Sie schriftlich belegen müssen, welcher Anbieter eine bestimmte Anfrage bearbeitet hat. Ein gehostetes Gateway genügt dort, wo für Ihre Daten keine Beschränkung der Drittlandübermittlung gilt.',
       },
@@ -972,15 +960,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       sources: {
         id: 'sources',
         title: 'Quellen',
-        links: [
-          { url: 'https://www.litellm.ai/pricing', title: 'Offizielle Preisseite von LiteLLM', description: 'Aufschlüsselung von Open-Source- und Enterprise-Tarif, direkt vom Anbieter.' },
-          { url: 'https://github.com/BerriAI/litellm', title: 'BerriAI/litellm auf GitHub', description: 'Sterne- und Fork-Zahlen des Repositorys, Lizenz und Funktionsbeschreibung.' },
-          { url: 'https://openrouter.ai/docs/faq', title: 'OpenRouter FAQ', description: 'Gebührensätze für Guthabenkäufe und BYOK-Stufen, direkt vom Anbieter.' },
-          { url: 'https://openrouter.ai/docs/api-reference/limits', title: 'OpenRouter API-Limits (Dokumentation)', description: 'Rate-Limits des kostenlosen Tarifs und Regeln für guthabenbasierten Zugang.' },
-          { url: 'https://www.paloaltonetworks.com/company/press/2026/palo-alto-networks-completes-acquisition-of-portkey-to-secure-ai-agents', title: 'Palo Alto Networks schließt Portkey-Übernahme ab', description: 'Abschlussdatum der Übernahme und Integrationsplan für Prisma AIRS.' },
-          { url: 'https://github.com/portkey-ai/gateway', title: 'Portkey-AI/gateway auf GitHub', description: 'Open-Source-Gateway-Repository und Angaben zur Anbieterzahl.' },
-          { url: 'https://www.cnbc.com/2026/08/19/stripe-openrouter-fintech-ai-model-marketplace-.html', title: 'Stripe to buy OpenRouter as fintech expands deeper into AI', description: 'Berichterstattung zur Stripe-Übernahme von OpenRouter, Transaktionsvolumen und genannter Begründung.' },
-          { url: 'https://aitoolranked.com/news/stripe-completes-openrouter-acquisition', title: 'Stripe completes OpenRouter acquisition (AIToolRanked)', description: 'Bericht über den Abschluss der Übernahme am 10. November 2026.' },
+        items: [
+          '[Offizielle Preisseite von LiteLLM](https://www.litellm.ai/pricing) — Aufschlüsselung von Open-Source- und Enterprise-Tarif, direkt vom Anbieter.',
+          '[BerriAI/litellm auf GitHub](https://github.com/BerriAI/litellm) — Sterne- und Fork-Zahlen des Repositorys, Lizenz und Funktionsbeschreibung.',
+          '[OpenRouter FAQ](https://openrouter.ai/docs/faq) — Gebührensätze für Guthabenkäufe und BYOK-Stufen, direkt vom Anbieter.',
+          '[OpenRouter API-Limits (Dokumentation)](https://openrouter.ai/docs/api-reference/limits) — Rate-Limits des kostenlosen Tarifs und Regeln für guthabenbasierten Zugang.',
+          '[Palo Alto Networks schließt Portkey-Übernahme ab](https://www.paloaltonetworks.com/company/press/2026/palo-alto-networks-completes-acquisition-of-portkey-to-secure-ai-agents) — Abschlussdatum der Übernahme und Integrationsplan für Prisma AIRS.',
+          '[Portkey-AI/gateway auf GitHub](https://github.com/portkey-ai/gateway) — Open-Source-Gateway-Repository und Angaben zur Anbieterzahl.',
+          '[Stripe to buy OpenRouter as fintech expands deeper into AI](https://www.cnbc.com/2026/08/19/stripe-openrouter-fintech-ai-model-marketplace-.html) — Berichterstattung zur Stripe-Übernahme von OpenRouter, Transaktionsvolumen und genannter Begründung.',
+          '[Stripe completes OpenRouter acquisition (AIToolRanked)](https://aitoolranked.com/news/stripe-completes-openrouter-acquisition) — Bericht über den Abschluss der Übernahme am 10. November 2026.',
         ],
       },
       relatedReading: {
@@ -1140,7 +1128,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     audience: 'Desarrolladores que crean aplicaciones LLM multimodelo',
     affiliateDisclosure: true,
     publishDate: '2026-08-27',
-    dateModified: '2026-12-11',
+    dateModified: '2026-12-13',
     readTime: '11 min de lectura',
     primaryTerm: 'gateway de API LLM',
     targetKeywords: [
@@ -1457,20 +1445,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       regionalContext: {
         id: 'regional-context',
         title: 'Gateways LLM en la UE, Japón y China',
-        content: 'Dónde se ejecuta el gateway decide adónde van tus prompts. Eso convierte la elección de gateway en una decisión de cumplimiento en tres mercados grandes, no solo en una cuestión de coste. Esto es información general, no asesoramiento legal.',
-        subsections: [
-          {
-            title: 'Unión Europea',
-            content: 'Un gateway alojado enruta el contenido de los prompts al proveedor que él seleccione, y si ese proveedor está fuera del EEE puede constituir una transferencia internacional bajo los artículos 44–49 del RGPD. Una instancia autoalojada de LiteLLM te permite fijar la cadena de failover únicamente a endpoints de la región UE y registrar exactamente qué salió del perímetro, que es también lo que hace defendible en una auditoría la minimización de datos del artículo 5. En España, documentar y forzar técnicamente esa política de enrutamiento facilita justificarla ante una auditoría; consulta con un asesor de protección de datos qué exige tu caso.',
-          },
-          {
-            title: 'Japón',
-            content: 'El programa de gobernanza de IA y soberanía nacional de IA del METI empuja a las empresas japonesas hacia la inferencia on-premises y rutas de datos auditables. Un gateway autoalojado encaja directamente con esa postura: LiteLLM puede situarse delante de servidores de modelos domésticos que ejecutan Qwen2.5 o pesos de la familia Llama junto a proveedores alojados, manteniendo el tráfico regulado en infraestructura dentro de Japón y dando a los desarrolladores una sola API. Un gateway exclusivamente alojado con sustitución automática de proveedor es más difícil de conciliar con ese requisito.',
-          },
-          {
-            title: 'China',
-            content: 'Bajo la Ley de Seguridad de Datos (数据安全法) y las normas de la CAC sobre transferencia transfronteriza, el problema de cumplimiento es enrutar el contenido de los prompts a proveedores de modelos extranjeros, no el gateway en sí. Los despliegues que sirven a usuarios de China continental suelen ejecutar el gateway en infraestructura doméstica y enrutar solo a modelos locales conformes como Qwen2.5 o Baichuan. Un proxy autoalojado como LiteLLM facilita limitar el enrutamiento a proveedores nacionales aprobados; confirma tu configuración con un abogado que conozca las normas de la CAC.',
-          },
+        content: [
+          'Dónde se ejecuta el gateway decide adónde van tus prompts. Eso convierte la elección de gateway en una decisión de cumplimiento en tres mercados grandes, no solo en una cuestión de coste. Esto es información general, no asesoramiento legal.',
+          '### Unión Europea',
+          'Un gateway alojado enruta el contenido de los prompts al proveedor que él seleccione, y si ese proveedor está fuera del EEE puede constituir una transferencia internacional bajo los artículos 44–49 del RGPD. Una instancia autoalojada de LiteLLM te permite fijar la cadena de failover únicamente a endpoints de la región UE y registrar exactamente qué salió del perímetro, que es también lo que hace defendible en una auditoría la minimización de datos del artículo 5. En España, documentar y forzar técnicamente esa política de enrutamiento facilita justificarla ante una auditoría; consulta con un asesor de protección de datos qué exige tu caso.',
+          '### Japón',
+          'El programa de gobernanza de IA y soberanía nacional de IA del METI empuja a las empresas japonesas hacia la inferencia on-premises y rutas de datos auditables. Un gateway autoalojado encaja directamente con esa postura: LiteLLM puede situarse delante de servidores de modelos domésticos que ejecutan Qwen2.5 o pesos de la familia Llama junto a proveedores alojados, manteniendo el tráfico regulado en infraestructura dentro de Japón y dando a los desarrolladores una sola API. Un gateway exclusivamente alojado con sustitución automática de proveedor es más difícil de conciliar con ese requisito.',
+          '### China',
+          'Bajo la Ley de Seguridad de Datos (数据安全法) y las normas de la CAC sobre transferencia transfronteriza, el problema de cumplimiento es enrutar el contenido de los prompts a proveedores de modelos extranjeros, no el gateway en sí. Los despliegues que sirven a usuarios de China continental suelen ejecutar el gateway en infraestructura doméstica y enrutar solo a modelos locales conformes como Qwen2.5 o Baichuan. Un proxy autoalojado como LiteLLM facilita limitar el enrutamiento a proveedores nacionales aprobados; confirma tu configuración con un abogado que conozca las normas de la CAC.',
         ],
         note: 'Usa un gateway autoalojado en cualquier mercado donde tengas que poder declarar por escrito qué proveedor atendió cada petición. Usa uno alojado donde no se aplique ninguna restricción de transferencia internacional a tus datos.',
       },
@@ -1541,15 +1523,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       sources: {
         id: 'sources',
         title: 'Fuentes',
-        links: [
-          { url: 'https://www.litellm.ai/pricing', title: 'Página oficial de precios de LiteLLM', description: 'Desglose de los planes open source y Enterprise, directamente del proveedor.' },
-          { url: 'https://github.com/BerriAI/litellm', title: 'BerriAI/litellm en GitHub', description: 'Estrellas y forks del repositorio, licencia y descripción de funciones.' },
-          { url: 'https://openrouter.ai/docs/faq', title: 'Preguntas frecuentes de OpenRouter', description: 'Porcentajes de comisión sobre compras de saldo y tramos de la comisión BYOK, directamente del proveedor.' },
-          { url: 'https://openrouter.ai/docs/api-reference/limits', title: 'Documentación de límites de la API de OpenRouter', description: 'Límites de tasa del plan gratuito y reglas de acceso basado en saldo.' },
-          { url: 'https://www.paloaltonetworks.com/company/press/2026/palo-alto-networks-completes-acquisition-of-portkey-to-secure-ai-agents', title: 'Palo Alto Networks completa la adquisición de Portkey', description: 'Fecha de cierre de la adquisición y plan de integración en Prisma AIRS.' },
-          { url: 'https://github.com/portkey-ai/gateway', title: 'Portkey-AI/gateway en GitHub', description: 'Repositorio open source del gateway y cifras declaradas de proveedores.' },
-          { url: 'https://www.cnbc.com/2026/08/19/stripe-openrouter-fintech-ai-model-marketplace-.html', title: 'Stripe to buy OpenRouter as fintech expands deeper into AI', description: 'Cobertura de la adquisición de OpenRouter por Stripe, valor de la operación y motivos declarados.' },
-          { url: 'https://aitoolranked.com/news/stripe-completes-openrouter-acquisition', title: 'Stripe completes OpenRouter acquisition (AIToolRanked)', description: 'Noticia sobre el cierre de la compra el 10 de noviembre de 2026.' },
+        items: [
+          '[Página oficial de precios de LiteLLM](https://www.litellm.ai/pricing) — Desglose de los planes open source y Enterprise, directamente del proveedor.',
+          '[BerriAI/litellm en GitHub](https://github.com/BerriAI/litellm) — Estrellas y forks del repositorio, licencia y descripción de funciones.',
+          '[Preguntas frecuentes de OpenRouter](https://openrouter.ai/docs/faq) — Porcentajes de comisión sobre compras de saldo y tramos de la comisión BYOK, directamente del proveedor.',
+          '[Documentación de límites de la API de OpenRouter](https://openrouter.ai/docs/api-reference/limits) — Límites de tasa del plan gratuito y reglas de acceso basado en saldo.',
+          '[Palo Alto Networks completa la adquisición de Portkey](https://www.paloaltonetworks.com/company/press/2026/palo-alto-networks-completes-acquisition-of-portkey-to-secure-ai-agents) — Fecha de cierre de la adquisición y plan de integración en Prisma AIRS.',
+          '[Portkey-AI/gateway en GitHub](https://github.com/portkey-ai/gateway) — Repositorio open source del gateway y cifras declaradas de proveedores.',
+          '[Stripe to buy OpenRouter as fintech expands deeper into AI](https://www.cnbc.com/2026/08/19/stripe-openrouter-fintech-ai-model-marketplace-.html) — Cobertura de la adquisición de OpenRouter por Stripe, valor de la operación y motivos declarados.',
+          '[Stripe completes OpenRouter acquisition (AIToolRanked)](https://aitoolranked.com/news/stripe-completes-openrouter-acquisition) — Noticia sobre el cierre de la compra el 10 de noviembre de 2026.',
         ],
       },
       relatedReading: {
@@ -1693,7 +1675,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     audience: 'Developpeurs construisant des applications LLM multi-modeles',
     affiliateDisclosure: true,
     publishDate: '2026-08-27',
-    dateModified: '2026-12-11',
+    dateModified: '2026-12-13',
     readTime: '11 min de lecture',
     primaryTerm: 'passerelle API LLM',
     targetKeywords: [
@@ -2010,20 +1992,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       regionalContext: {
         id: 'regional-context',
         title: 'Les passerelles LLM dans l\'UE, au Japon et en Chine',
-        content: 'L\'endroit ou tourne la passerelle determine ou vont vos prompts. Cela fait du choix de passerelle une decision de conformite sur trois grands marches, et pas seulement une question de cout. Il s\'agit d\'informations générales, pas d\'un conseil juridique.',
-        subsections: [
-          {
-            title: 'Union europeenne',
-            content: 'Une passerelle hebergee route le contenu des prompts vers le fournisseur qu\'elle selectionne ; si celui-ci se trouve hors de l\'EEE, cela peut constituer un transfert hors UE au sens des articles 44 a 49 du RGPD. Une instance LiteLLM auto-hebergee vous permet de fixer la chaine de failover uniquement sur des points de terminaison en region UE et de journaliser precisement ce qui a quitte le perimetre, ce qui rend aussi defendable en audit la minimisation des donnees de l\'article 5. Documenter et imposer techniquement cette règle de routage facilite sa justification en cas de contrôle ; faites vérifier par un conseil les attentes de la CNIL pour votre cas.',
-          },
-          {
-            title: 'Japon',
-            content: 'Le programme du METI sur la gouvernance de l\'IA et la souverainete nationale pousse les entreprises japonaises vers l\'inference sur site et des chemins de donnees auditables. Une passerelle auto-hebergee correspond directement a cette posture : LiteLLM peut se placer devant des serveurs de modeles nationaux faisant tourner Qwen2.5 ou des poids de la famille Llama, aux cotes de fournisseurs heberges, en gardant le trafic regule sur une infrastructure situee au Japon tout en offrant aux developpeurs une API unique. Une passerelle exclusivement hebergee, avec substitution automatique de fournisseur, se concilie plus difficilement avec cette exigence.',
-          },
-          {
-            title: 'Chine',
-            content: 'Sous la loi sur la securite des donnees (数据安全法) et les regles de la CAC sur les transferts transfrontaliers, le probleme de conformite est le routage du contenu des prompts vers des fournisseurs de modeles etrangers, pas la passerelle elle-meme. Les deploiements servant des utilisateurs de Chine continentale font generalement tourner la passerelle sur une infrastructure nationale et ne routent que vers des modeles domestiques conformes comme Qwen2.5 ou Baichuan. Un proxy auto-hébergé comme LiteLLM permet plus facilement de limiter le routage aux fournisseurs nationaux autorisés ; faites valider votre configuration par un juriste qui connaît les règles de la CAC.',
-          },
+        content: [
+          'L\'endroit ou tourne la passerelle determine ou vont vos prompts. Cela fait du choix de passerelle une decision de conformite sur trois grands marches, et pas seulement une question de cout. Il s\'agit d\'informations générales, pas d\'un conseil juridique.',
+          '### Union europeenne',
+          'Une passerelle hebergee route le contenu des prompts vers le fournisseur qu\'elle selectionne ; si celui-ci se trouve hors de l\'EEE, cela peut constituer un transfert hors UE au sens des articles 44 a 49 du RGPD. Une instance LiteLLM auto-hebergee vous permet de fixer la chaine de failover uniquement sur des points de terminaison en region UE et de journaliser precisement ce qui a quitte le perimetre, ce qui rend aussi defendable en audit la minimisation des donnees de l\'article 5. Documenter et imposer techniquement cette règle de routage facilite sa justification en cas de contrôle ; faites vérifier par un conseil les attentes de la CNIL pour votre cas.',
+          '### Japon',
+          'Le programme du METI sur la gouvernance de l\'IA et la souverainete nationale pousse les entreprises japonaises vers l\'inference sur site et des chemins de donnees auditables. Une passerelle auto-hebergee correspond directement a cette posture : LiteLLM peut se placer devant des serveurs de modeles nationaux faisant tourner Qwen2.5 ou des poids de la famille Llama, aux cotes de fournisseurs heberges, en gardant le trafic regule sur une infrastructure situee au Japon tout en offrant aux developpeurs une API unique. Une passerelle exclusivement hebergee, avec substitution automatique de fournisseur, se concilie plus difficilement avec cette exigence.',
+          '### Chine',
+          'Sous la loi sur la securite des donnees (数据安全法) et les regles de la CAC sur les transferts transfrontaliers, le probleme de conformite est le routage du contenu des prompts vers des fournisseurs de modeles etrangers, pas la passerelle elle-meme. Les deploiements servant des utilisateurs de Chine continentale font generalement tourner la passerelle sur une infrastructure nationale et ne routent que vers des modeles domestiques conformes comme Qwen2.5 ou Baichuan. Un proxy auto-hébergé comme LiteLLM permet plus facilement de limiter le routage aux fournisseurs nationaux autorisés ; faites valider votre configuration par un juriste qui connaît les règles de la CAC.',
         ],
         note: 'Utilisez une passerelle auto-hebergee sur tout marche ou vous devez pouvoir declarer par ecrit quel fournisseur a traite une requete donnee. Une passerelle hebergee suffit la ou aucune restriction de transfert hors frontieres ne s\'applique a vos donnees.',
       },
@@ -2094,15 +2070,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       sources: {
         id: 'sources',
         title: 'Sources',
-        links: [
-          { url: 'https://www.litellm.ai/pricing', title: 'Page tarifaire officielle de LiteLLM', description: 'Detail des offres open source et Enterprise, directement chez l\'editeur.' },
-          { url: 'https://github.com/BerriAI/litellm', title: 'BerriAI/litellm sur GitHub', description: 'Etoiles et forks du depot, licence et description des fonctionnalites.' },
-          { url: 'https://openrouter.ai/docs/faq', title: 'FAQ OpenRouter', description: 'Pourcentages de commission sur les achats de credit et paliers des frais BYOK, directement chez l\'editeur.' },
-          { url: 'https://openrouter.ai/docs/api-reference/limits', title: 'Documentation des limites de l\'API OpenRouter', description: 'Limites de debit de l\'offre gratuite et regles d\'acces base sur le credit.' },
-          { url: 'https://www.paloaltonetworks.com/company/press/2026/palo-alto-networks-completes-acquisition-of-portkey-to-secure-ai-agents', title: 'Palo Alto Networks finalise l\'acquisition de Portkey', description: 'Date de finalisation de l\'acquisition et plan d\'integration a Prisma AIRS.' },
-          { url: 'https://github.com/portkey-ai/gateway', title: 'Portkey-AI/gateway sur GitHub', description: 'Depot open source de la passerelle et chiffres annonces de fournisseurs.' },
-          { url: 'https://www.cnbc.com/2026/08/19/stripe-openrouter-fintech-ai-model-marketplace-.html', title: 'Stripe to buy OpenRouter as fintech expands deeper into AI', description: 'Couverture du rachat d\'OpenRouter par Stripe, montant de l\'operation et justification annoncee.' },
-          { url: 'https://aitoolranked.com/news/stripe-completes-openrouter-acquisition', title: 'Stripe completes OpenRouter acquisition (AIToolRanked)', description: 'Article sur la finalisation du rachat le 10 novembre 2026.' },
+        items: [
+          '[Page tarifaire officielle de LiteLLM](https://www.litellm.ai/pricing) — Detail des offres open source et Enterprise, directement chez l\'editeur.',
+          '[BerriAI/litellm sur GitHub](https://github.com/BerriAI/litellm) — Etoiles et forks du depot, licence et description des fonctionnalites.',
+          '[FAQ OpenRouter](https://openrouter.ai/docs/faq) — Pourcentages de commission sur les achats de credit et paliers des frais BYOK, directement chez l\'editeur.',
+          '[Documentation des limites de l\'API OpenRouter](https://openrouter.ai/docs/api-reference/limits) — Limites de debit de l\'offre gratuite et regles d\'acces base sur le credit.',
+          '[Palo Alto Networks finalise l\'acquisition de Portkey](https://www.paloaltonetworks.com/company/press/2026/palo-alto-networks-completes-acquisition-of-portkey-to-secure-ai-agents) — Date de finalisation de l\'acquisition et plan d\'integration a Prisma AIRS.',
+          '[Portkey-AI/gateway sur GitHub](https://github.com/portkey-ai/gateway) — Depot open source de la passerelle et chiffres annonces de fournisseurs.',
+          '[Stripe to buy OpenRouter as fintech expands deeper into AI](https://www.cnbc.com/2026/08/19/stripe-openrouter-fintech-ai-model-marketplace-.html) — Couverture du rachat d\'OpenRouter par Stripe, montant de l\'operation et justification annoncee.',
+          '[Stripe completes OpenRouter acquisition (AIToolRanked)](https://aitoolranked.com/news/stripe-completes-openrouter-acquisition) — Article sur la finalisation du rachat le 10 novembre 2026.',
         ],
       },
       relatedReading: {
@@ -2246,7 +2222,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     audience: 'Desenvolvedores que criam aplicações LLM multimodelo',
     affiliateDisclosure: true,
     publishDate: '2026-08-27',
-    dateModified: '2026-12-11',
+    dateModified: '2026-12-13',
     readTime: '11 min de leitura',
     primaryTerm: 'gateway de API LLM',
     targetKeywords: [
@@ -2563,20 +2539,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       regionalContext: {
         id: 'regional-context',
         title: 'Gateways LLM na UE, no Japão e na China',
-        content: 'Onde o gateway roda determina para onde vão seus prompts. Isso torna a escolha do gateway uma decisão de conformidade em três grandes mercados, não apenas uma questão de custo. Estas são informações gerais, não aconselhamento jurídico.',
-        subsections: [
-          {
-            title: 'União Europeia',
-            content: 'Um gateway hospedado roteia o conteúdo dos prompts para o provedor que ele selecionar e, se esse provedor estiver fora do EEE, isso pode constituir transferência internacional sob os artigos 44 a 49 do RGPD. Uma instância auto-hospedada do LiteLLM permite fixar a cadeia de failover apenas em endpoints da região da UE e registrar exatamente o que saiu do perímetro — que é também o que torna defensável em auditoria a minimização de dados do artigo 5. Documentar e impor tecnicamente essa política de roteamento facilita justificá-la em uma auditoria; confirme com um especialista em proteção de dados o que se aplica ao seu caso.',
-          },
-          {
-            title: 'Japão',
-            content: 'O programa do METI de governança de IA e soberania nacional empurra as empresas japonesas para inferência on-premises e caminhos de dados auditáveis. Um gateway auto-hospedado se encaixa diretamente nessa postura: o LiteLLM pode ficar à frente de servidores de modelos domésticos rodando Qwen2.5 ou pesos da família Llama, ao lado de provedores hospedados, mantendo o tráfego regulado em infraestrutura dentro do Japão e ainda oferecendo aos desenvolvedores uma única API. Um gateway exclusivamente hospedado, com substituição automática de provedor, é mais difícil de conciliar com essa exigência.',
-          },
-          {
-            title: 'China',
-            content: 'Sob a Lei de Segurança de Dados (数据安全法) e as regras da CAC sobre transferência transfronteiriça, o problema de conformidade é rotear o conteúdo dos prompts para provedores de modelos estrangeiros — não o gateway em si. Implantações que atendem usuários da China continental normalmente rodam o gateway em infraestrutura doméstica e roteiam apenas para modelos locais em conformidade, como Qwen2.5 ou Baichuan. Um proxy auto-hospedado como o LiteLLM facilita restringir o roteamento a provedores domésticos aprovados; confirme sua configuração com um advogado que conheça as regras da CAC.',
-          },
+        content: [
+          'Onde o gateway roda determina para onde vão seus prompts. Isso torna a escolha do gateway uma decisão de conformidade em três grandes mercados, não apenas uma questão de custo. Estas são informações gerais, não aconselhamento jurídico.',
+          '### União Europeia',
+          'Um gateway hospedado roteia o conteúdo dos prompts para o provedor que ele selecionar e, se esse provedor estiver fora do EEE, isso pode constituir transferência internacional sob os artigos 44 a 49 do RGPD. Uma instância auto-hospedada do LiteLLM permite fixar a cadeia de failover apenas em endpoints da região da UE e registrar exatamente o que saiu do perímetro — que é também o que torna defensável em auditoria a minimização de dados do artigo 5. Documentar e impor tecnicamente essa política de roteamento facilita justificá-la em uma auditoria; confirme com um especialista em proteção de dados o que se aplica ao seu caso.',
+          '### Japão',
+          'O programa do METI de governança de IA e soberania nacional empurra as empresas japonesas para inferência on-premises e caminhos de dados auditáveis. Um gateway auto-hospedado se encaixa diretamente nessa postura: o LiteLLM pode ficar à frente de servidores de modelos domésticos rodando Qwen2.5 ou pesos da família Llama, ao lado de provedores hospedados, mantendo o tráfego regulado em infraestrutura dentro do Japão e ainda oferecendo aos desenvolvedores uma única API. Um gateway exclusivamente hospedado, com substituição automática de provedor, é mais difícil de conciliar com essa exigência.',
+          '### China',
+          'Sob a Lei de Segurança de Dados (数据安全法) e as regras da CAC sobre transferência transfronteiriça, o problema de conformidade é rotear o conteúdo dos prompts para provedores de modelos estrangeiros — não o gateway em si. Implantações que atendem usuários da China continental normalmente rodam o gateway em infraestrutura doméstica e roteiam apenas para modelos locais em conformidade, como Qwen2.5 ou Baichuan. Um proxy auto-hospedado como o LiteLLM facilita restringir o roteamento a provedores domésticos aprovados; confirme sua configuração com um advogado que conheça as regras da CAC.',
         ],
         note: 'Use um gateway auto-hospedado em qualquer mercado onde você precise declarar por escrito qual provedor atendeu determinada requisição. Use um hospedado onde nenhuma restrição de transferência internacional se aplique aos seus dados.',
       },
@@ -2647,15 +2617,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       sources: {
         id: 'sources',
         title: 'Fontes',
-        links: [
-          { url: 'https://www.litellm.ai/pricing', title: 'Página oficial de preços do LiteLLM', description: 'Detalhamento dos planos open source e Enterprise, direto do fornecedor.' },
-          { url: 'https://github.com/BerriAI/litellm', title: 'BerriAI/litellm no GitHub', description: 'Estrelas e forks do repositório, licença e descrição de recursos.' },
-          { url: 'https://openrouter.ai/docs/faq', title: 'FAQ do OpenRouter', description: 'Percentuais de taxa sobre compras de saldo e faixas da taxa BYOK, direto do fornecedor.' },
-          { url: 'https://openrouter.ai/docs/api-reference/limits', title: 'Documentação de limites da API do OpenRouter', description: 'Limites de taxa do plano gratuito e regras de acesso baseado em saldo.' },
-          { url: 'https://www.paloaltonetworks.com/company/press/2026/palo-alto-networks-completes-acquisition-of-portkey-to-secure-ai-agents', title: 'Palo Alto Networks conclui a aquisição do Portkey', description: 'Data de conclusão da aquisição e plano de integração ao Prisma AIRS.' },
-          { url: 'https://github.com/portkey-ai/gateway', title: 'Portkey-AI/gateway no GitHub', description: 'Repositório open source do gateway e números declarados de provedores.' },
-          { url: 'https://www.cnbc.com/2026/08/19/stripe-openrouter-fintech-ai-model-marketplace-.html', title: 'Stripe to buy OpenRouter as fintech expands deeper into AI', description: 'Cobertura da aquisição do OpenRouter pela Stripe, valor da operação e motivação declarada.' },
-          { url: 'https://aitoolranked.com/news/stripe-completes-openrouter-acquisition', title: 'Stripe completes OpenRouter acquisition (AIToolRanked)', description: 'Notícia sobre a conclusão da aquisição em 10 de novembro de 2026.' },
+        items: [
+          '[Página oficial de preços do LiteLLM](https://www.litellm.ai/pricing) — Detalhamento dos planos open source e Enterprise, direto do fornecedor.',
+          '[BerriAI/litellm no GitHub](https://github.com/BerriAI/litellm) — Estrelas e forks do repositório, licença e descrição de recursos.',
+          '[FAQ do OpenRouter](https://openrouter.ai/docs/faq) — Percentuais de taxa sobre compras de saldo e faixas da taxa BYOK, direto do fornecedor.',
+          '[Documentação de limites da API do OpenRouter](https://openrouter.ai/docs/api-reference/limits) — Limites de taxa do plano gratuito e regras de acesso baseado em saldo.',
+          '[Palo Alto Networks conclui a aquisição do Portkey](https://www.paloaltonetworks.com/company/press/2026/palo-alto-networks-completes-acquisition-of-portkey-to-secure-ai-agents) — Data de conclusão da aquisição e plano de integração ao Prisma AIRS.',
+          '[Portkey-AI/gateway no GitHub](https://github.com/portkey-ai/gateway) — Repositório open source do gateway e números declarados de provedores.',
+          '[Stripe to buy OpenRouter as fintech expands deeper into AI](https://www.cnbc.com/2026/08/19/stripe-openrouter-fintech-ai-model-marketplace-.html) — Cobertura da aquisição do OpenRouter pela Stripe, valor da operação e motivação declarada.',
+          '[Stripe completes OpenRouter acquisition (AIToolRanked)](https://aitoolranked.com/news/stripe-completes-openrouter-acquisition) — Notícia sobre a conclusão da aquisição em 10 de novembro de 2026.',
         ],
       },
       relatedReading: {
@@ -2799,7 +2769,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     audience: 'マルチモデルLLMアプリケーションを構築する開発者',
     affiliateDisclosure: true,
     publishDate: '2026-08-27',
-    dateModified: '2026-12-11',
+    dateModified: '2026-12-13',
     readTime: '11分で読める',
     primaryTerm: 'LLM APIゲートウェイ',
     targetKeywords: [
@@ -3116,20 +3086,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       regionalContext: {
         id: 'regional-context',
         title: 'EU・日本・中国におけるLLMゲートウェイ',
-        content: 'ゲートウェイがどこで動くかが、プロンプトの行き先を決めます。そのため主要3市場では、ゲートウェイ選定はコストだけでなくコンプライアンスの判断になります。これは一般的な情報であり、法的助言ではありません。',
-        subsections: [
-          {
-            title: '日本',
-            content: 'METIのAIガバナンスおよび国内AI主権の取り組みは、日本企業をオンプレミス推論と監査可能なデータ経路へと向かわせています。セルフホストのゲートウェイはこの方針に直接合致します。LiteLLMは、Qwen2.5やLlama系の重みを動かす国内のモデルサーバーの前段に立ち、ホスト型プロバイダーと併存させながら、規制対象のトラフィックを日本国内のインフラに留めたまま、開発者には単一のAPIを提供できます。プロバイダーを自動で振り替えるホスト型専用のゲートウェイは、この要件との両立が困難です。',
-          },
-          {
-            title: 'アジア太平洋',
-            content: '域内では、越境データ移転の枠組みが国ごとに異なるため、どのプロバイダーがリクエストを処理したかを記録できることが実務上の要件になります。セルフホストのゲートウェイであれば、フェイルオーバー先を特定リージョンのエンドポイントに限定し、境界を越えた通信を正確に記録できます。ホスト型の自動振り替えでは、この記録を自社で担保できません。',
-          },
-          {
-            title: 'グローバル運用',
-            content: '金融・医療・法務など規制の厳しい業種では、プロンプト内容が国外のモデルプロバイダーへ渡ること自体が問題になります。中国本土向けの展開では、データセキュリティ法（数据安全法）とCACの越境データ規則の下、通常はゲートウェイを国内インフラで運用し、Qwen2.5やBaichuanなど適合する国内モデルにのみルーティングします。LiteLLMのようなセルフホスト型プロキシなら、承認された国内プロバイダーに限定しやすくなります。構成はCACの規則に詳しい法律の専門家に確認してください。',
-          },
+        content: [
+          'ゲートウェイがどこで動くかが、プロンプトの行き先を決めます。そのため主要3市場では、ゲートウェイ選定はコストだけでなくコンプライアンスの判断になります。これは一般的な情報であり、法的助言ではありません。',
+          '### 日本',
+          'METIのAIガバナンスおよび国内AI主権の取り組みは、日本企業をオンプレミス推論と監査可能なデータ経路へと向かわせています。セルフホストのゲートウェイはこの方針に直接合致します。LiteLLMは、Qwen2.5やLlama系の重みを動かす国内のモデルサーバーの前段に立ち、ホスト型プロバイダーと併存させながら、規制対象のトラフィックを日本国内のインフラに留めたまま、開発者には単一のAPIを提供できます。プロバイダーを自動で振り替えるホスト型専用のゲートウェイは、この要件との両立が困難です。',
+          '### アジア太平洋',
+          '域内では、越境データ移転の枠組みが国ごとに異なるため、どのプロバイダーがリクエストを処理したかを記録できることが実務上の要件になります。セルフホストのゲートウェイであれば、フェイルオーバー先を特定リージョンのエンドポイントに限定し、境界を越えた通信を正確に記録できます。ホスト型の自動振り替えでは、この記録を自社で担保できません。',
+          '### グローバル運用',
+          '金融・医療・法務など規制の厳しい業種では、プロンプト内容が国外のモデルプロバイダーへ渡ること自体が問題になります。中国本土向けの展開では、データセキュリティ法（数据安全法）とCACの越境データ規則の下、通常はゲートウェイを国内インフラで運用し、Qwen2.5やBaichuanなど適合する国内モデルにのみルーティングします。LiteLLMのようなセルフホスト型プロキシなら、承認された国内プロバイダーに限定しやすくなります。構成はCACの規則に詳しい法律の専門家に確認してください。',
         ],
         note: 'どのプロバイダーが特定のリクエストを処理したかを書面で示す必要がある市場では、セルフホストのゲートウェイを使ってください。自社データに越境移転の制限がかからない市場では、ホスト型で問題ありません。',
       },
@@ -3200,15 +3164,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       sources: {
         id: 'sources',
         title: '出典',
-        links: [
-          { url: 'https://www.litellm.ai/pricing', title: 'LiteLLM公式価格ページ', description: 'オープンソース版とEnterprise版の内訳。提供元による情報。' },
-          { url: 'https://github.com/BerriAI/litellm', title: 'GitHub上のBerriAI/litellm', description: 'リポジトリのスター数・フォーク数、ライセンス、機能説明。' },
-          { url: 'https://openrouter.ai/docs/faq', title: 'OpenRouter FAQ', description: 'クレジット購入手数料の料率とBYOK手数料の区分。提供元による情報。' },
-          { url: 'https://openrouter.ai/docs/api-reference/limits', title: 'OpenRouter APIの上限に関するドキュメント', description: '無料枠のレート制限とクレジットベースのアクセス規則。' },
-          { url: 'https://www.paloaltonetworks.com/company/press/2026/palo-alto-networks-completes-acquisition-of-portkey-to-secure-ai-agents', title: 'Palo Alto NetworksによるPortkey買収完了の発表', description: '買収完了日とPrisma AIRSへの統合方針。' },
-          { url: 'https://github.com/portkey-ai/gateway', title: 'GitHub上のPortkey-AI/gateway', description: 'オープンソースのゲートウェイ・リポジトリとプロバイダー数の記載。' },
-          { url: 'https://www.cnbc.com/2026/08/19/stripe-openrouter-fintech-ai-model-marketplace-.html', title: 'Stripe to buy OpenRouter as fintech expands deeper into AI', description: 'StripeによるOpenRouter買収に関する報道。買収規模と表明された狙い。' },
-          { url: 'https://aitoolranked.com/news/stripe-completes-openrouter-acquisition', title: 'Stripe completes OpenRouter acquisition (AIToolRanked)', description: '2026年11月10日の買収完了を伝える記事。' },
+        items: [
+          '[LiteLLM公式価格ページ](https://www.litellm.ai/pricing)：オープンソース版とEnterprise版の内訳。提供元による情報。',
+          '[GitHub上のBerriAI/litellm](https://github.com/BerriAI/litellm)：リポジトリのスター数・フォーク数、ライセンス、機能説明。',
+          '[OpenRouter FAQ](https://openrouter.ai/docs/faq)：クレジット購入手数料の料率とBYOK手数料の区分。提供元による情報。',
+          '[OpenRouter APIの上限に関するドキュメント](https://openrouter.ai/docs/api-reference/limits)：無料枠のレート制限とクレジットベースのアクセス規則。',
+          '[Palo Alto NetworksによるPortkey買収完了の発表](https://www.paloaltonetworks.com/company/press/2026/palo-alto-networks-completes-acquisition-of-portkey-to-secure-ai-agents)：買収完了日とPrisma AIRSへの統合方針。',
+          '[GitHub上のPortkey-AI/gateway](https://github.com/portkey-ai/gateway)：オープンソースのゲートウェイ・リポジトリとプロバイダー数の記載。',
+          '[Stripe to buy OpenRouter as fintech expands deeper into AI](https://www.cnbc.com/2026/08/19/stripe-openrouter-fintech-ai-model-marketplace-.html)：StripeによるOpenRouter買収に関する報道。買収規模と表明された狙い。',
+          '[Stripe completes OpenRouter acquisition (AIToolRanked)](https://aitoolranked.com/news/stripe-completes-openrouter-acquisition)：2026年11月10日の買収完了を伝える記事。',
         ],
       },
       relatedReading: {
@@ -3352,7 +3316,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     audience: '构建多模型LLM应用的开发者',
     affiliateDisclosure: true,
     publishDate: '2026-08-27',
-    dateModified: '2026-12-11',
+    dateModified: '2026-12-13',
     readTime: '阅读约11分钟',
     primaryTerm: 'LLM API网关',
     targetKeywords: [
@@ -3669,20 +3633,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       regionalContext: {
         id: 'regional-context',
         title: '欧盟、日本与中国的LLM网关',
-        content: '网关在哪里运行，决定了你的提示词去往何处。这使得在三大市场中，网关选型是一个合规决策，而不只是成本问题。以上为一般信息，不构成法律意见。',
-        subsections: [
-          {
-            title: '中国（数据安全法）',
-            content: '在《数据安全法》与网信办（CAC）跨境数据规则之下，合规问题在于把提示词内容路由给境外模型提供方，而不在网关本身。面向中国大陆用户的部署通常在境内基础设施上运行网关，并且只路由到合规的境内模型，例如Qwen2.5或Baichuan。像LiteLLM这样的自托管代理更便于把路由限制在经批准的境内提供方；请让熟悉网信办（CAC）规定的律师确认你的方案。',
-          },
-          {
-            title: '亚太地区（数据跨境）',
-            content: '亚太各司法辖区的跨境数据框架并不一致，因此实务要求是能够记录并证明由哪个提供方处理了某次请求。自托管网关可以把故障转移目标限定在特定区域的端点上，并精确记录哪些内容越过了边界。托管方案的自动替换则无法由你自己担保这份记录。',
-          },
-          {
-            title: '企业部署',
-            content: '银行、医院与律所等受严格监管的机构，通常要求提示词内容不得离开既定边界，并要求留存可审计的处理记录。欧盟方面，托管网关若把内容路由至欧洲经济区之外的提供方，可能构成《通用数据保护条例》第44至49条下的跨境传输；自托管的LiteLLM允许把故障转移链路固定在欧盟区域端点，并记录究竟有什么离开了边界。日本方面，经济产业省（METI）的AI治理与本国AI主权方向推动企业采用本地推理与可审计的数据路径，自托管网关正好契合这一取向。',
-          },
+        content: [
+          '网关在哪里运行，决定了你的提示词去往何处。这使得在三大市场中，网关选型是一个合规决策，而不只是成本问题。以上为一般信息，不构成法律意见。',
+          '### 中国（数据安全法）',
+          '在《数据安全法》与网信办（CAC）跨境数据规则之下，合规问题在于把提示词内容路由给境外模型提供方，而不在网关本身。面向中国大陆用户的部署通常在境内基础设施上运行网关，并且只路由到合规的境内模型，例如Qwen2.5或Baichuan。像LiteLLM这样的自托管代理更便于把路由限制在经批准的境内提供方；请让熟悉网信办（CAC）规定的律师确认你的方案。',
+          '### 亚太地区（数据跨境）',
+          '亚太各司法辖区的跨境数据框架并不一致，因此实务要求是能够记录并证明由哪个提供方处理了某次请求。自托管网关可以把故障转移目标限定在特定区域的端点上，并精确记录哪些内容越过了边界。托管方案的自动替换则无法由你自己担保这份记录。',
+          '### 企业部署',
+          '银行、医院与律所等受严格监管的机构，通常要求提示词内容不得离开既定边界，并要求留存可审计的处理记录。欧盟方面，托管网关若把内容路由至欧洲经济区之外的提供方，可能构成《通用数据保护条例》第44至49条下的跨境传输；自托管的LiteLLM允许把故障转移链路固定在欧盟区域端点，并记录究竟有什么离开了边界。日本方面，经济产业省（METI）的AI治理与本国AI主权方向推动企业采用本地推理与可审计的数据路径，自托管网关正好契合这一取向。',
         ],
         note: '在任何你必须以书面说明由哪个提供方处理了某次请求的市场，都应使用自托管网关。在你的数据不受跨境传输限制的市场，托管网关即可。',
       },
@@ -3753,15 +3711,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       sources: {
         id: 'sources',
         title: '资料来源',
-        links: [
-          { url: 'https://www.litellm.ai/pricing', title: 'LiteLLM官方价格页', description: '开源版与Enterprise档位的明细，来自厂商本身。' },
-          { url: 'https://github.com/BerriAI/litellm', title: 'GitHub上的BerriAI/litellm', description: '仓库的星标与分支数、许可证与功能说明。' },
-          { url: 'https://openrouter.ai/docs/faq', title: 'OpenRouter常见问题', description: '额度购买费率与BYOK费用分档，来自厂商本身。' },
-          { url: 'https://openrouter.ai/docs/api-reference/limits', title: 'OpenRouter API限制文档', description: '免费档的限流规则与基于额度的访问规则。' },
-          { url: 'https://www.paloaltonetworks.com/company/press/2026/palo-alto-networks-completes-acquisition-of-portkey-to-secure-ai-agents', title: 'Palo Alto Networks完成对Portkey的收购', description: '收购完成日期与并入Prisma AIRS的整合计划。' },
-          { url: 'https://github.com/portkey-ai/gateway', title: 'GitHub上的Portkey-AI/gateway', description: '开源网关仓库及其宣称的提供方数量。' },
-          { url: 'https://www.cnbc.com/2026/08/19/stripe-openrouter-fintech-ai-model-marketplace-.html', title: 'Stripe to buy OpenRouter as fintech expands deeper into AI', description: '关于Stripe收购OpenRouter的报道，含交易规模与公开说明的动机。' },
-          { url: 'https://aitoolranked.com/news/stripe-completes-openrouter-acquisition', title: 'Stripe completes OpenRouter acquisition (AIToolRanked)', description: '关于收购于2026年11月10日完成的报道。' },
+        items: [
+          '[LiteLLM官方价格页](https://www.litellm.ai/pricing)：开源版与Enterprise档位的明细，来自厂商本身。',
+          '[GitHub上的BerriAI/litellm](https://github.com/BerriAI/litellm)：仓库的星标与分支数、许可证与功能说明。',
+          '[OpenRouter常见问题](https://openrouter.ai/docs/faq)：额度购买费率与BYOK费用分档，来自厂商本身。',
+          '[OpenRouter API限制文档](https://openrouter.ai/docs/api-reference/limits)：免费档的限流规则与基于额度的访问规则。',
+          '[Palo Alto Networks完成对Portkey的收购](https://www.paloaltonetworks.com/company/press/2026/palo-alto-networks-completes-acquisition-of-portkey-to-secure-ai-agents)：收购完成日期与并入Prisma AIRS的整合计划。',
+          '[GitHub上的Portkey-AI/gateway](https://github.com/portkey-ai/gateway)：开源网关仓库及其宣称的提供方数量。',
+          '[Stripe to buy OpenRouter as fintech expands deeper into AI](https://www.cnbc.com/2026/08/19/stripe-openrouter-fintech-ai-model-marketplace-.html)：关于Stripe收购OpenRouter的报道，含交易规模与公开说明的动机。',
+          '[Stripe completes OpenRouter acquisition (AIToolRanked)](https://aitoolranked.com/news/stripe-completes-openrouter-acquisition)：关于收购于2026年11月10日完成的报道。',
         ],
       },
       relatedReading: {
@@ -3905,7 +3863,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     audience: 'المطوّرون الذين يبنون تطبيقات LLM متعددة النماذج',
     affiliateDisclosure: true,
     publishDate: '2026-08-27',
-    dateModified: '2026-12-11',
+    dateModified: '2026-12-13',
     readTime: '11 دقائق للقراءة',
     primaryTerm: 'بوابة API لنماذج LLM',
     targetKeywords: [
@@ -4222,20 +4180,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       regionalContext: {
         id: 'regional-context',
         title: 'بوابات LLM في الاتحاد الأوروبي واليابان والصين',
-        content: 'المكان الذي تعمل فيه البوابة هو ما يحدّد وجهة موجّهاتك. وهذا يجعل اختيار البوابة قراراً يتعلّق بالامتثال في ثلاثة أسواق كبرى، لا مجرّد مسألة تكلفة. هذه معلومات عامة وليست استشارة قانونية.',
-        subsections: [
-          {
-            title: 'الاتحاد الأوروبي',
-            content: 'توجّه البوابة المُستضافة محتوى الموجّهات إلى المزوّد الذي تختاره هي، وإن كان ذلك المزوّد خارج المنطقة الاقتصادية الأوروبية فقد يشكّل ذلك نقلاً عابراً للحدود بموجب المواد 44 إلى 49 من اللائحة العامة لحماية البيانات. أما نسخة LiteLLM ذاتية الاستضافة فتتيح لك تثبيت سلسلة التحويل على نقاط نهاية داخل الاتحاد الأوروبي حصراً، وتسجيل ما غادر النطاق بدقّة — وهو أيضاً ما يجعل مبدأ تقليل البيانات في المادة 5 قابلاً للدفاع عنه أمام التدقيق. ويسهّل توثيق سياسة التوجيه هذه وفرضها تقنياً تبريرها أمام التدقيق؛ تأكّد من المتطلبات المنطبقة عليك مع مختص في حماية البيانات.',
-          },
-          {
-            title: 'اليابان',
-            content: 'يدفع برنامج وزارة الاقتصاد والتجارة والصناعة (METI) لحوكمة الذكاء الاصطناعي والسيادة الوطنية الشركات اليابانية نحو الاستدلال داخل المنشأة ومسارات بيانات قابلة للتدقيق. والبوابة ذاتية الاستضافة تناسب هذا التوجّه مباشرةً: إذ يستطيع LiteLLM أن يقف أمام خوادم نماذج محلية تشغّل Qwen2.5 أو أوزان عائلة Llama إلى جانب مزوّدين مُستضافين، فيبقي الحركة الخاضعة للتنظيم على بنية تحتية داخل اليابان مع منح المطوّرين واجهة واحدة. أما البوابة المُستضافة حصراً، مع استبدال تلقائي للمزوّد، فيصعب التوفيق بينها وبين هذا الاشتراط.',
-          },
-          {
-            title: 'الصين',
-            content: 'بموجب قانون أمن البيانات (数据安全法) وقواعد إدارة الفضاء السيبراني (CAC) لنقل البيانات عبر الحدود، تكمن مشكلة الامتثال في توجيه محتوى الموجّهات إلى مزوّدي نماذج خارج البلاد، لا في البوابة نفسها. وعادةً ما تشغّل عمليات النشر التي تخدم مستخدمي البرّ الرئيسي البوابةَ على بنية تحتية محلية، ولا توجّه إلا إلى نماذج محلية متوافقة مثل Qwen2.5 أو Baichuan. يسهّل وكيل ذاتي الاستضافة مثل LiteLLM حصر التوجيه في مزوّدين محليين معتمدين؛ تأكّد من إعدادك مع محامٍ مطّلع على قواعد CAC.',
-          },
+        content: [
+          'المكان الذي تعمل فيه البوابة هو ما يحدّد وجهة موجّهاتك. وهذا يجعل اختيار البوابة قراراً يتعلّق بالامتثال في ثلاثة أسواق كبرى، لا مجرّد مسألة تكلفة. هذه معلومات عامة وليست استشارة قانونية.',
+          '### الاتحاد الأوروبي',
+          'توجّه البوابة المُستضافة محتوى الموجّهات إلى المزوّد الذي تختاره هي، وإن كان ذلك المزوّد خارج المنطقة الاقتصادية الأوروبية فقد يشكّل ذلك نقلاً عابراً للحدود بموجب المواد 44 إلى 49 من اللائحة العامة لحماية البيانات. أما نسخة LiteLLM ذاتية الاستضافة فتتيح لك تثبيت سلسلة التحويل على نقاط نهاية داخل الاتحاد الأوروبي حصراً، وتسجيل ما غادر النطاق بدقّة — وهو أيضاً ما يجعل مبدأ تقليل البيانات في المادة 5 قابلاً للدفاع عنه أمام التدقيق. ويسهّل توثيق سياسة التوجيه هذه وفرضها تقنياً تبريرها أمام التدقيق؛ تأكّد من المتطلبات المنطبقة عليك مع مختص في حماية البيانات.',
+          '### اليابان',
+          'يدفع برنامج وزارة الاقتصاد والتجارة والصناعة (METI) لحوكمة الذكاء الاصطناعي والسيادة الوطنية الشركات اليابانية نحو الاستدلال داخل المنشأة ومسارات بيانات قابلة للتدقيق. والبوابة ذاتية الاستضافة تناسب هذا التوجّه مباشرةً: إذ يستطيع LiteLLM أن يقف أمام خوادم نماذج محلية تشغّل Qwen2.5 أو أوزان عائلة Llama إلى جانب مزوّدين مُستضافين، فيبقي الحركة الخاضعة للتنظيم على بنية تحتية داخل اليابان مع منح المطوّرين واجهة واحدة. أما البوابة المُستضافة حصراً، مع استبدال تلقائي للمزوّد، فيصعب التوفيق بينها وبين هذا الاشتراط.',
+          '### الصين',
+          'بموجب قانون أمن البيانات (数据安全法) وقواعد إدارة الفضاء السيبراني (CAC) لنقل البيانات عبر الحدود، تكمن مشكلة الامتثال في توجيه محتوى الموجّهات إلى مزوّدي نماذج خارج البلاد، لا في البوابة نفسها. وعادةً ما تشغّل عمليات النشر التي تخدم مستخدمي البرّ الرئيسي البوابةَ على بنية تحتية محلية، ولا توجّه إلا إلى نماذج محلية متوافقة مثل Qwen2.5 أو Baichuan. يسهّل وكيل ذاتي الاستضافة مثل LiteLLM حصر التوجيه في مزوّدين محليين معتمدين؛ تأكّد من إعدادك مع محامٍ مطّلع على قواعد CAC.',
         ],
         note: 'استخدم بوابة ذاتية الاستضافة في أي سوق يلزمك فيه أن تُثبت كتابةً أي مزوّد عالج طلباً بعينه. واستخدم بوابة مُستضافة حيث لا ينطبق على بياناتك أي قيد على النقل عبر الحدود.',
       },
@@ -4306,15 +4258,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       sources: {
         id: 'sources',
         title: 'المصادر',
-        links: [
-          { url: 'https://www.litellm.ai/pricing', title: 'صفحة أسعار LiteLLM الرسمية', description: 'تفصيل الخطة مفتوحة المصدر وخطة المؤسسات، من المورّد مباشرةً.' },
-          { url: 'https://github.com/BerriAI/litellm', title: 'BerriAI/litellm على GitHub', description: 'عدد نجوم المستودع ونسخه المعدّلة، والرخصة، ووصف الميزات.' },
-          { url: 'https://openrouter.ai/docs/faq', title: 'الأسئلة الشائعة لـOpenRouter', description: 'نسب رسوم شراء الرصيد وشرائح رسم BYOK، من المورّد مباشرةً.' },
-          { url: 'https://openrouter.ai/docs/api-reference/limits', title: 'وثائق حدود واجهة OpenRouter', description: 'حدود المعدّل في الخطة المجانية وقواعد الوصول القائم على الرصيد.' },
-          { url: 'https://www.paloaltonetworks.com/company/press/2026/palo-alto-networks-completes-acquisition-of-portkey-to-secure-ai-agents', title: 'إتمام Palo Alto Networks الاستحواذ على Portkey', description: 'تاريخ إتمام الاستحواذ وخطة الدمج في Prisma AIRS.' },
-          { url: 'https://github.com/portkey-ai/gateway', title: 'Portkey-AI/gateway على GitHub', description: 'مستودع البوابة مفتوح المصدر وأرقام المزوّدين المعلَنة.' },
-          { url: 'https://www.cnbc.com/2026/08/19/stripe-openrouter-fintech-ai-model-marketplace-.html', title: 'Stripe to buy OpenRouter as fintech expands deeper into AI', description: 'تغطية إعلامية لاستحواذ Stripe على OpenRouter، وحجم الصفقة والدوافع المُعلَنة.' },
-          { url: 'https://aitoolranked.com/news/stripe-completes-openrouter-acquisition', title: 'Stripe completes OpenRouter acquisition (AIToolRanked)', description: 'تقرير عن اكتمال الاستحواذ في 10 نوفمبر 2026.' },
+        items: [
+          '[صفحة أسعار LiteLLM الرسمية](https://www.litellm.ai/pricing) — تفصيل الخطة مفتوحة المصدر وخطة المؤسسات، من المورّد مباشرةً.',
+          '[BerriAI/litellm على GitHub](https://github.com/BerriAI/litellm) — عدد نجوم المستودع ونسخه المعدّلة، والرخصة، ووصف الميزات.',
+          '[الأسئلة الشائعة لـOpenRouter](https://openrouter.ai/docs/faq) — نسب رسوم شراء الرصيد وشرائح رسم BYOK، من المورّد مباشرةً.',
+          '[وثائق حدود واجهة OpenRouter](https://openrouter.ai/docs/api-reference/limits) — حدود المعدّل في الخطة المجانية وقواعد الوصول القائم على الرصيد.',
+          '[إتمام Palo Alto Networks الاستحواذ على Portkey](https://www.paloaltonetworks.com/company/press/2026/palo-alto-networks-completes-acquisition-of-portkey-to-secure-ai-agents) — تاريخ إتمام الاستحواذ وخطة الدمج في Prisma AIRS.',
+          '[Portkey-AI/gateway على GitHub](https://github.com/portkey-ai/gateway) — مستودع البوابة مفتوح المصدر وأرقام المزوّدين المعلَنة.',
+          '[Stripe to buy OpenRouter as fintech expands deeper into AI](https://www.cnbc.com/2026/08/19/stripe-openrouter-fintech-ai-model-marketplace-.html) — تغطية إعلامية لاستحواذ Stripe على OpenRouter، وحجم الصفقة والدوافع المُعلَنة.',
+          '[Stripe completes OpenRouter acquisition (AIToolRanked)](https://aitoolranked.com/news/stripe-completes-openrouter-acquisition) — تقرير عن اكتمال الاستحواذ في 10 نوفمبر 2026.',
         ],
       },
       relatedReading: {
@@ -4458,7 +4410,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     audience: '멀티모델 LLM 애플리케이션을 개발하는 개발자',
     affiliateDisclosure: true,
     publishDate: '2026-08-27',
-    dateModified: '2026-12-11',
+    dateModified: '2026-12-13',
     readTime: '11분 읽기',
     primaryTerm: 'LLM API 게이트웨이',
     targetKeywords: [
@@ -4775,20 +4727,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       regionalContext: {
         id: 'regional-context',
         title: 'EU, 일본, 중국의 LLM 게이트웨이',
-        content: '게이트웨이가 어디서 동작하는지가 프롬프트의 행선지를 결정합니다. 그래서 세 주요 시장에서 게이트웨이 선택은 비용 문제가 아니라 컴플라이언스 결정이 됩니다. 이 내용은 일반 정보이며 법률 자문이 아닙니다.',
-        subsections: [
-          {
-            title: '유럽연합',
-            content: '호스팅형 게이트웨이는 프롬프트 내용을 자신이 선택한 공급자로 라우팅하며, 그 공급자가 유럽경제지역 밖에 있다면 GDPR 제44조에서 제49조에 따른 국외 이전에 해당할 수 있습니다. 셀프 호스팅 LiteLLM 인스턴스는 장애 대응 체인을 EU 리전 엔드포인트로만 고정하고 경계를 벗어난 내용을 정확히 기록할 수 있게 하며, 이는 제5조의 데이터 최소화 원칙을 감사에서 방어 가능하게 만드는 근거이기도 합니다. 이러한 라우팅 정책을 문서화하고 기술적으로 강제해 두면 감사에서 설명하기가 쉬워집니다. 적용되는 요건은 개인정보 보호 전문가에게 확인하십시오.',
-          },
-          {
-            title: '일본',
-            content: '경제산업성(METI)의 AI 거버넌스 및 국가 AI 주권 프로그램은 일본 기업을 온프레미스 추론과 감사 가능한 데이터 경로로 이끌고 있습니다. 셀프 호스팅 게이트웨이는 이 방향과 정확히 맞습니다. LiteLLM은 Qwen2.5나 Llama 계열 가중치를 구동하는 국내 모델 서버 앞단에 서서 호스팅 공급자와 함께 운용될 수 있고, 규제 대상 트래픽을 일본 내 인프라에 유지하면서 개발자에게는 단일 API를 제공합니다. 공급자를 자동으로 대체하는 호스팅 전용 게이트웨이는 이 요건과 조화시키기가 더 어렵습니다.',
-          },
-          {
-            title: '중국',
-            content: '데이터보안법(数据安全法)과 국가인터넷정보판공실(CAC)의 국경 간 데이터 규정 아래에서는 프롬프트 내용을 해외 모델 공급자로 라우팅하는 것이 컴플라이언스 문제이며, 게이트웨이 자체가 문제인 것은 아닙니다. 중국 본토 사용자를 대상으로 하는 배포는 대개 국내 인프라에서 게이트웨이를 운영하고 Qwen2.5나 Baichuan 같은 규정 준수 국내 모델로만 라우팅합니다. LiteLLM 같은 셀프 호스팅 프록시를 쓰면 승인된 국내 공급자로 라우팅을 제한하기가 더 쉽습니다. 구성은 CAC 규정을 아는 법률 전문가에게 확인하십시오.',
-          },
+        content: [
+          '게이트웨이가 어디서 동작하는지가 프롬프트의 행선지를 결정합니다. 그래서 세 주요 시장에서 게이트웨이 선택은 비용 문제가 아니라 컴플라이언스 결정이 됩니다. 이 내용은 일반 정보이며 법률 자문이 아닙니다.',
+          '### 유럽연합',
+          '호스팅형 게이트웨이는 프롬프트 내용을 자신이 선택한 공급자로 라우팅하며, 그 공급자가 유럽경제지역 밖에 있다면 GDPR 제44조에서 제49조에 따른 국외 이전에 해당할 수 있습니다. 셀프 호스팅 LiteLLM 인스턴스는 장애 대응 체인을 EU 리전 엔드포인트로만 고정하고 경계를 벗어난 내용을 정확히 기록할 수 있게 하며, 이는 제5조의 데이터 최소화 원칙을 감사에서 방어 가능하게 만드는 근거이기도 합니다. 이러한 라우팅 정책을 문서화하고 기술적으로 강제해 두면 감사에서 설명하기가 쉬워집니다. 적용되는 요건은 개인정보 보호 전문가에게 확인하십시오.',
+          '### 일본',
+          '경제산업성(METI)의 AI 거버넌스 및 국가 AI 주권 프로그램은 일본 기업을 온프레미스 추론과 감사 가능한 데이터 경로로 이끌고 있습니다. 셀프 호스팅 게이트웨이는 이 방향과 정확히 맞습니다. LiteLLM은 Qwen2.5나 Llama 계열 가중치를 구동하는 국내 모델 서버 앞단에 서서 호스팅 공급자와 함께 운용될 수 있고, 규제 대상 트래픽을 일본 내 인프라에 유지하면서 개발자에게는 단일 API를 제공합니다. 공급자를 자동으로 대체하는 호스팅 전용 게이트웨이는 이 요건과 조화시키기가 더 어렵습니다.',
+          '### 중국',
+          '데이터보안법(数据安全法)과 국가인터넷정보판공실(CAC)의 국경 간 데이터 규정 아래에서는 프롬프트 내용을 해외 모델 공급자로 라우팅하는 것이 컴플라이언스 문제이며, 게이트웨이 자체가 문제인 것은 아닙니다. 중국 본토 사용자를 대상으로 하는 배포는 대개 국내 인프라에서 게이트웨이를 운영하고 Qwen2.5나 Baichuan 같은 규정 준수 국내 모델로만 라우팅합니다. LiteLLM 같은 셀프 호스팅 프록시를 쓰면 승인된 국내 공급자로 라우팅을 제한하기가 더 쉽습니다. 구성은 CAC 규정을 아는 법률 전문가에게 확인하십시오.',
         ],
         note: '특정 요청을 어느 공급자가 처리했는지 서면으로 밝혀야 하는 시장에서는 셀프 호스팅 게이트웨이를 쓰십시오. 여러분의 데이터에 국경 간 이전 제한이 적용되지 않는 시장에서는 호스팅형으로 충분합니다.',
       },
@@ -4859,15 +4805,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       sources: {
         id: 'sources',
         title: '출처',
-        links: [
-          { url: 'https://www.litellm.ai/pricing', title: 'LiteLLM 공식 가격 페이지', description: '오픈소스 및 Enterprise 요금제 상세. 공급사 제공 정보.' },
-          { url: 'https://github.com/BerriAI/litellm', title: 'GitHub의 BerriAI/litellm', description: '저장소 스타·포크 수, 라이선스, 기능 설명.' },
-          { url: 'https://openrouter.ai/docs/faq', title: 'OpenRouter 자주 묻는 질문', description: '크레딧 구매 수수료율과 BYOK 수수료 구간. 공급사 제공 정보.' },
-          { url: 'https://openrouter.ai/docs/api-reference/limits', title: 'OpenRouter API 한도 문서', description: '무료 요금제의 레이트 리밋과 크레딧 기반 접근 규칙.' },
-          { url: 'https://www.paloaltonetworks.com/company/press/2026/palo-alto-networks-completes-acquisition-of-portkey-to-secure-ai-agents', title: 'Palo Alto Networks의 Portkey 인수 완료', description: '인수 완료일과 Prisma AIRS 통합 계획.' },
-          { url: 'https://github.com/portkey-ai/gateway', title: 'GitHub의 Portkey-AI/gateway', description: '오픈소스 게이트웨이 저장소와 공급자 수 주장.' },
-          { url: 'https://www.cnbc.com/2026/08/19/stripe-openrouter-fintech-ai-model-marketplace-.html', title: 'Stripe to buy OpenRouter as fintech expands deeper into AI', description: 'Stripe의 OpenRouter 인수에 대한 보도. 거래 규모와 공개된 인수 배경.' },
-          { url: 'https://aitoolranked.com/news/stripe-completes-openrouter-acquisition', title: 'Stripe completes OpenRouter acquisition (AIToolRanked)', description: '2026년 11월 10일 인수 완료를 전한 보도.' },
+        items: [
+          '[LiteLLM 공식 가격 페이지](https://www.litellm.ai/pricing) — 오픈소스 및 Enterprise 요금제 상세. 공급사 제공 정보.',
+          '[GitHub의 BerriAI/litellm](https://github.com/BerriAI/litellm) — 저장소 스타·포크 수, 라이선스, 기능 설명.',
+          '[OpenRouter 자주 묻는 질문](https://openrouter.ai/docs/faq) — 크레딧 구매 수수료율과 BYOK 수수료 구간. 공급사 제공 정보.',
+          '[OpenRouter API 한도 문서](https://openrouter.ai/docs/api-reference/limits) — 무료 요금제의 레이트 리밋과 크레딧 기반 접근 규칙.',
+          '[Palo Alto Networks의 Portkey 인수 완료](https://www.paloaltonetworks.com/company/press/2026/palo-alto-networks-completes-acquisition-of-portkey-to-secure-ai-agents) — 인수 완료일과 Prisma AIRS 통합 계획.',
+          '[GitHub의 Portkey-AI/gateway](https://github.com/portkey-ai/gateway) — 오픈소스 게이트웨이 저장소와 공급자 수 주장.',
+          '[Stripe to buy OpenRouter as fintech expands deeper into AI](https://www.cnbc.com/2026/08/19/stripe-openrouter-fintech-ai-model-marketplace-.html) — Stripe의 OpenRouter 인수에 대한 보도. 거래 규모와 공개된 인수 배경.',
+          '[Stripe completes OpenRouter acquisition (AIToolRanked)](https://aitoolranked.com/news/stripe-completes-openrouter-acquisition) — 2026년 11월 10일 인수 완료를 전한 보도.',
         ],
       },
       relatedReading: {

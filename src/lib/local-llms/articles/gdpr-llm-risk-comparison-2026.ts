@@ -12,7 +12,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     seoTitle: 'GDPR Risk Matrix: LLM Comparison Qwen DeepSeek Llama Claude | PromptQuorum',
     metaDescription: 'GDPR risk comparison of LLMs: Our risk assessment: DeepSeek API (highest), Qwen local (lowest), Llama local, Claude/GPT API (mid-risk). Risk matrix by data residency, jurisdiction, ToS, and SCC requirements.',
     publishDate: '2026-05-22',
-    dateModified: '2026-11-09',
+    dateModified: '2026-12-13',
     readTime: '8 min read',
     educationalLevel: 'Advanced',
     audience: 'CISOs, procurement teams, and compliance officers choosing between proprietary and open-weight LLMs',
@@ -96,27 +96,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Four GDPR Risk Vectors for LLMs',
         content: [
           'Not all LLM deployments carry the same GDPR risk. The legal and operational risk of using an LLM is determined by four independent factors:',
+          '### Data Residency',
+          'Where the model servers physically live. If servers are in the EU and the model provider commits to keeping your data in the EU (contractually), data residency risk is low. If servers are outside the EU with no SCC, data residency risk is high.',
+          '### Training-Data Jurisdiction',
+          'Which country\'s laws govern the training data and the provider\'s right to retain it. US data law (SCA, CLOUD Act, FISA 702) allows law enforcement access. EU data stays protected under GDPR and ePrivacy Directive.',
+          '### ToS Data Retention',
+          'What does the Terms of Service say about keeping your data after inference completes? Hosted providers\' terms and privacy policies often allow retaining prompts for a period or disclosing them where legally required, so check each provider\'s current policy. With Qwen and Llama run locally, the model license still applies, but no hosted provider\'s terms govern retention — you control it.',
+          '### SCC / TIA Requirement',
+          'Any transfer of EU personal data outside the EU needs a Chapter V transfer mechanism: an adequacy decision (such as the EU-US Data Privacy Framework for certified US companies) or Standard Contractual Clauses (SCCs) plus a Transfer Impact Assessment (TIA). The Data Privacy Framework was upheld by the EU General Court in September 2025, but the appeal (Case C-703/25 P) is pending at the Court of Justice, so SCCs remain the fallback. Cloud APIs require this; local models do not.',
         ],
         callouts: [
           { type: 'note', text: 'This comparison is general information and PromptQuorum\'s own assessment, not legal advice. Whether a specific deployment meets GDPR depends on your facts and setup; check with your data protection officer or a qualified lawyer.' },
-        ],
-        subsections: [
-          {
-            title: 'Data Residency',
-            text: 'Where the model servers physically live. If servers are in the EU and the model provider commits to keeping your data in the EU (contractually), data residency risk is low. If servers are outside the EU with no SCC, data residency risk is high.',
-          },
-          {
-            title: 'Training-Data Jurisdiction',
-            text: 'Which country\'s laws govern the training data and the provider\'s right to retain it. US data law (CFAA, SCA) allows law enforcement access. EU data stays protected under GDPR and ePrivacy Directive.',
-          },
-          {
-            title: 'ToS Data Retention',
-            text: 'What does the Terms of Service say about keeping your data after inference completes? Hosted providers\' terms and privacy policies often allow retaining prompts for a period or disclosing them where legally required, so check each provider\'s current policy. Qwen and Llama run locally have no ToS — you control retention.',
-          },
-          {
-            title: 'SCC / TIA Requirement',
-            text: 'Any transfer of EU personal data outside the EU needs a Chapter V transfer mechanism: an adequacy decision (such as the EU-US Data Privacy Framework for certified US companies) or Standard Contractual Clauses (SCCs) plus a Transfer Impact Assessment (TIA). The Data Privacy Framework was upheld by the EU General Court in September 2025, but the appeal (Case C-703/25 P) is pending at the Court of Justice, so SCCs remain the fallback. Cloud APIs require this; local models do not.',
-          },
         ],
       },
       riskMatrix: {
@@ -141,28 +131,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Per-Model Verdict and Recommended Use',
         content: [
           'Use this section to understand when each deployment is appropriate for your GDPR compliance posture.',
-        ],
-        subsections: [
-          {
-            title: 'DeepSeek API — Hard to justify for GDPR workflows (our assessment)',
-            text: 'In our assessment, DeepSeek\'s hosted API presents the highest risk of the options compared here because: (1) hosted APIs operated outside the EU raise transfer questions, so check the provider\'s current privacy policy and data processing terms; and (2) the EU has no adequacy decision for China, and SCCs only help if a Transfer Impact Assessment can show the destination law does not undermine them, which is very hard to demonstrate here. If prompts contain personal data of EU residents, using the hosted API likely lacks a valid Article 44 transfer basis. DeepSeek\'s open weights run locally carry the same low transfer risk as other local models; check the model\'s license and your own security setup.',
-          },
-          {
-            title: 'Claude API — Medium risk, manageable with a transfer mechanism',
-            text: 'Anthropic\'s DPA incorporates SCCs and names Anthropic as processor, so the Claude API can be used under GDPR with a documented transfer mechanism and Transfer Impact Assessment. Anthropic\'s first-party API offers only two inference geographies, global (default) and US; there is no EU-only option, and workspace data at rest is currently US-only ([Anthropic data residency documentation](https://platform.claude.com/docs/en/manage-claude/data-residency)). Organizations that need EU-only processing can use Claude through Amazon Bedrock or Google Vertex AI with an EU region, where the cloud provider\'s contract and endpoint choice determine residency. For high-sensitivity data (health, financial, biometric), local deployment remains the safer option.',
-          },
-          {
-            title: 'GPT-6 Luna API — Medium risk, lower with an EU Project',
-            text: 'OpenAI offers a Data Processing Addendum and, for eligible API customers, European data residency: a new Project created with Europe as the region is handled in-region with zero data retention ([OpenAI announcement](https://openai.com/index/introducing-data-residency-in-europe/)). Existing Projects cannot be converted, so migrate by creating a new Project. Without an EU Project, requests default to US processing and need the EU-US Data Privacy Framework or SCCs plus a Transfer Impact Assessment. Either way, avoid sending health, financial, biometric or genetic data unless your DPA, legal basis and risk assessment cover it.',
-          },
-          {
-            title: 'Llama 4 Scout (local) — Lowest risk, but heavy hardware',
-            text: 'Llama weights are open under Meta\'s community license, which carries use conditions to check before commercial deployment. Running Llama locally means: (1) no Article 44 transfer; (2) you control all data retention; (3) no SCC or TIA is required; (4) privacy by design under Article 25 is easier to demonstrate. Llama 4 Scout is a 109-billion-parameter mixture-of-experts model: its 4-bit weights need roughly 55–60 GB, so plan for a single 80 GB GPU or more, plus extra memory for long context. Smaller open models fit consumer hardware.',
-          },
-          {
-            title: 'Qwen3.8-27B (local) — Lowest risk, no transfer',
-            text: 'Qwen3.8-27B is an open-weight model released under Apache 2.0. Running it locally means no Article 44 transfer, full control of retention, and no SCC or TIA. When quantized it typically fits a 24 GB GPU, making it far easier to deploy than Llama 4 Scout. Qwen3 14B remains a lighter option for 12–16 GB cards. Licensing varies within the Qwen family (Alibaba\'s largest flagship weights use different terms), so confirm the license on the model card of the exact model you deploy. Qwen weights run locally are different from the Alibaba Cloud hosted API, which is a separate transfer assessment.',
-          },
+          '### DeepSeek API — Hard to justify for GDPR workflows (our assessment)',
+          'In our assessment, DeepSeek\'s hosted API presents the highest risk of the options compared here because: (1) hosted APIs operated outside the EU raise transfer questions, so check the provider\'s current privacy policy and data processing terms; and (2) the EU has no adequacy decision for China, and SCCs only help if a Transfer Impact Assessment can show the destination law does not undermine them, which is very hard to demonstrate here. If prompts contain personal data of EU residents, using the hosted API likely lacks a valid Article 44 transfer basis. DeepSeek\'s open weights run locally carry the same low transfer risk as other local models; check the model\'s license and your own security setup.',
+          '### Claude API — Medium risk, manageable with a transfer mechanism',
+          'Anthropic\'s DPA incorporates SCCs and names Anthropic as processor, so the Claude API can be used under GDPR with a documented transfer mechanism and Transfer Impact Assessment. Anthropic\'s first-party API offers only two inference geographies, global (default) and US; there is no EU-only option, and workspace data at rest is currently US-only ([Anthropic data residency documentation](https://platform.claude.com/docs/en/manage-claude/data-residency)). Organizations that need EU-only processing can use Claude through Amazon Bedrock or Google Vertex AI with an EU region, where the cloud provider\'s contract and endpoint choice determine residency. For high-sensitivity data (health, financial, biometric), local deployment remains the safer option.',
+          '### GPT-6 Luna API — Medium risk, lower with an EU Project',
+          'OpenAI offers a Data Processing Addendum and, for eligible API customers, European data residency: a new Project created with Europe as the region is handled in-region with zero data retention ([OpenAI announcement](https://openai.com/index/introducing-data-residency-in-europe/)). Existing Projects cannot be converted, so migrate by creating a new Project. Without an EU Project, requests default to US processing and need the EU-US Data Privacy Framework or SCCs plus a Transfer Impact Assessment. Either way, avoid sending health, financial, biometric or genetic data unless your DPA, legal basis and risk assessment cover it.',
+          '### Llama 4 Scout (local) — Lowest risk, but heavy hardware',
+          'Llama weights are open under Meta\'s community license, which carries use conditions to check before commercial deployment. Running Llama locally means: (1) no Article 44 transfer; (2) you control all data retention; (3) no SCC or TIA is required; (4) privacy by design under Article 25 is easier to demonstrate. Llama 4 Scout is a 109-billion-parameter mixture-of-experts model: its 4-bit weights need roughly 55–60 GB, so plan for a single 80 GB GPU or more, plus extra memory for long context. Smaller open models fit consumer hardware. Important for EU readers: [Meta\'s Llama 4 use policy](https://raw.githubusercontent.com/meta-llama/llama-models/main/models/llama4/USE_POLICY.md) does not grant the license for its multimodal models, which include Scout, to individuals domiciled in, or companies with their principal place of business in, the EU.',
+          '### Qwen3.8-27B (local) — Lowest risk, no transfer',
+          'Qwen3.8-27B is an open-weight model released under Apache 2.0. Running it locally means no Article 44 transfer, full control of retention, and no SCC or TIA. When quantized it typically fits a 24 GB GPU, making it far easier to deploy than Llama 4 Scout. Qwen3 14B remains a lighter option for 12–16 GB cards. Licensing varies within the Qwen family (Alibaba\'s largest flagship weights use different terms), so confirm the license on the model card of the exact model you deploy. Qwen weights run locally are different from the Alibaba Cloud hosted API, which is a separate transfer assessment.',
         ],
       },
       orgStacks: {
@@ -170,24 +148,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Recommended Stack by Organization Type',
         content: [
           'The right LLM stack depends on your organization\'s data sensitivity, budget, and regulatory posture. Use these recommendations as a starting point for procurement decisions.',
-        ],
-        subsections: [
-          {
-            title: 'Early-stage startup (low regulatory pressure)',
-            text: 'Use the Claude or OpenAI API under the vendor\'s DPA, and prefer an OpenAI EU Project or an EU cloud region if customers ask for EU processing. Rationale: both are production-ready with low operational overhead, and SCCs or the Data Privacy Framework are standard for US-based AI vendors. Experimental usage typically costs a few dollars per month. Risk is acceptable while data is low-sensitivity (anonymous usage patterns, generic business logic). If you grow into healthcare or fintech, migrate to a local model such as Qwen3.8-27B.',
-          },
-          {
-            title: 'SME with employee/customer data (medium regulatory pressure)',
-            text: 'Use Qwen3.8-27B (or Qwen3 14B on smaller cards) locally. Rationale: you handle personal data (employee roster, customer contact details, transaction history), so a zero-transfer architecture removes the transfer question entirely. A single 24 GB GPU runs Qwen3.8-27B quantized; a 12 GB GPU runs Qwen3 14B at Q4. Hardware is a one-time cost plus electricity. Setup with Ollama typically takes under an hour. You still need a lawful basis, a record of processing and security measures, but no SCC, TIA or vendor DPA negotiation.',
-          },
-          {
-            title: 'Enterprise (high regulatory pressure: healthcare, fintech, law)',
-            text: 'Use multi-GPU local deployment with air-gapping. Rationale: high-sensitivity data calls for the strongest architecture. Multiple GPUs let you run larger open-weight models such as Llama 4 Scout or bigger Qwen variants with lower latency. Air-gapping means the inference cluster has no outbound internet access, which removes outbound network connections as a route for prompts to leave the cluster. Budget for tens of thousands of dollars in hardware and one to two weeks of infrastructure work. This supports Article 32 (security) and an Article 30 audit trail through access logs.',
-          },
-          {
-            title: 'Organization with existing legal agreement (special case)',
-            text: 'If you already have a Data Processing Addendum with Anthropic or OpenAI, build on it. Switching to local deployment is often costlier than extending an existing agreement, and a current DPA with SCCs or Data Privacy Framework coverage plus a completed TIA keeps the risk manageable. Review with your legal team before deciding, and re-check the arrangement if the pending Data Privacy Framework appeal changes the US transfer basis.',
-          },
+          '### Early-stage startup (low regulatory pressure)',
+          'Use the Claude or OpenAI API under the vendor\'s DPA, and prefer an OpenAI EU Project or an EU cloud region if customers ask for EU processing. Rationale: both are production-ready with low operational overhead, and SCCs or the Data Privacy Framework are standard for US-based AI vendors. Experimental usage typically costs a few dollars per month. Risk is acceptable while data is low-sensitivity (anonymous usage patterns, generic business logic). If you grow into healthcare or fintech, migrate to a local model such as Qwen3.8-27B.',
+          '### SME with employee/customer data (medium regulatory pressure)',
+          'Use Qwen3.8-27B (or Qwen3 14B on smaller cards) locally. Rationale: you handle personal data (employee roster, customer contact details, transaction history), so a zero-transfer architecture removes the transfer question entirely. A single 24 GB GPU runs Qwen3.8-27B quantized; a 12 GB GPU runs Qwen3 14B at Q4. Hardware is a one-time cost plus electricity. Setup with Ollama typically takes under an hour. You still need a lawful basis, a record of processing and security measures, but no SCC, TIA or vendor DPA negotiation.',
+          '### Enterprise (high regulatory pressure: healthcare, fintech, law)',
+          'Use multi-GPU local deployment with air-gapping. Rationale: high-sensitivity data calls for the strongest architecture. Multiple GPUs let you run larger open-weight models such as Llama 4 Scout or bigger Qwen variants with lower latency. Air-gapping means the inference cluster has no outbound internet access, which removes outbound network connections as a route for prompts to leave the cluster. Budget for tens of thousands of dollars in hardware and one to two weeks of infrastructure work. This supports Article 32 (security) and an Article 30 audit trail through access logs.',
+          '### Organization with existing legal agreement (special case)',
+          'If you already have a Data Processing Addendum with Anthropic or OpenAI, build on it. Switching to local deployment is often costlier than extending an existing agreement, and a current DPA with SCCs or Data Privacy Framework coverage plus a completed TIA keeps the risk manageable. Review with your legal team before deciding, and re-check the arrangement if the pending Data Privacy Framework appeal changes the US transfer basis.',
         ],
       },
       faq: {
@@ -254,7 +222,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     seoTitle: 'Matriz de riesgo RGPD: Qwen, DeepSeek, Llama y Claude',
     metaDescription: 'Comparación de riesgos RGPD de LLM: Nuestra valoración: DeepSeek API (mayor riesgo), Qwen local (menor riesgo), Llama local y Claude/GPT API (riesgo medio). Matriz por datos.',
     publishDate: '2026-05-22',
-    dateModified: '2026-11-09',
+    dateModified: '2026-12-13',
     readTime: '8 min de lectura',
     educationalLevel: 'Advanced',
     audience: 'CISOs, equipos de adquisiciones y responsables de cumplimiento que eligen entre LLMs propietarios y de pesos abiertos',
@@ -286,27 +254,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Cuatro vectores de riesgo RGPD para LLMs',
         content: [
           'No todos los despliegues de LLM conllevan el mismo riesgo RGPD. El riesgo legal y operativo de usar un LLM está determinado por cuatro factores independientes:',
+          '### Residencia de datos',
+          'Dónde se ubican físicamente los servidores del modelo. Si los servidores están en la UE y el proveedor se compromete contractualmente a mantener tus datos en la UE, el riesgo de residencia de datos es bajo. Si los servidores están fuera de la UE sin SCC, el riesgo de residencia de datos es alto. Para organizaciones en México (LFPDPPP), Argentina (Ley 25.326) o Colombia (Ley 1581 de 2012), pueden aplicarse requisitos propios de transferencia o localización de datos según la legislación local; consulta a un asesor jurídico.',
+          '### Jurisdicción de los datos de entrenamiento',
+          'Qué leyes del país rigen los datos de entrenamiento y el derecho del proveedor a retenerlos. La ley de datos de EE. UU. (SCA, CLOUD Act, FISA 702) permite el acceso de las autoridades. Los datos de la UE permanecen protegidos bajo el RGPD y la Directiva ePrivacy; los datos latinoamericanos se rigen por sus respectivas leyes nacionales.',
+          '### Retención de datos en los ToS',
+          '¿Qué dice los Términos de Servicio sobre guardar tus datos tras completar la inferencia? Las condiciones y políticas de privacidad de los proveedores alojados suelen permitir retener los prompts durante un tiempo o divulgarlos cuando la ley lo exija, así que revisa la política vigente de cada proveedor. Con Qwen y Llama ejecutados localmente sigue aplicándose la licencia del modelo, pero ningún término de un proveedor alojado rige la retención: la controlas tú.',
+          '### Requisito de SCC / TIA',
+          'Toda transferencia de datos personales de la UE fuera de la UE requiere un mecanismo de transferencia del Capítulo V: una decisión de adecuación (como el Marco de Privacidad de Datos UE-EE. UU. para empresas estadounidenses certificadas) o Cláusulas Contractuales Estándar (SCCs) más una Evaluación de Impacto de Transferencia (TIA). El Tribunal General de la UE confirmó el Marco de Privacidad de Datos en septiembre de 2025, pero el recurso (asunto C-703/25 P) sigue pendiente ante el Tribunal de Justicia, por lo que las SCCs siguen siendo la alternativa. Las API en la nube requieren esto; los modelos locales no.',
         ],
         callouts: [
           { type: 'note', text: 'Esta comparación es información general y la valoración propia de PromptQuorum, no asesoramiento jurídico. Que un despliegue concreto cumpla el RGPD depende de tus hechos y de tu configuración; consúltalo con tu delegado de protección de datos o con un abogado cualificado.' },
-        ],
-        subsections: [
-          {
-            title: 'Residencia de datos',
-            text: 'Dónde se ubican físicamente los servidores del modelo. Si los servidores están en la UE y el proveedor se compromete contractualmente a mantener tus datos en la UE, el riesgo de residencia de datos es bajo. Si los servidores están fuera de la UE sin SCC, el riesgo de residencia de datos es alto. Para organizaciones en México (LFPDPPP), Argentina (Ley 25.326) o Colombia (Ley 1581 de 2012), pueden aplicarse requisitos propios de transferencia o localización de datos según la legislación local; consulta a un asesor jurídico.',
-          },
-          {
-            title: 'Jurisdicción de los datos de entrenamiento',
-            text: 'Qué leyes del país rigen los datos de entrenamiento y el derecho del proveedor a retenerlos. La ley de datos de EE. UU. (CFAA, SCA) permite el acceso de las autoridades. Los datos de la UE permanecen protegidos bajo el RGPD y la Directiva ePrivacy; los datos latinoamericanos se rigen por sus respectivas leyes nacionales.',
-          },
-          {
-            title: 'Retención de datos en los ToS',
-            text: '¿Qué dice los Términos de Servicio sobre guardar tus datos tras completar la inferencia? Las condiciones y políticas de privacidad de los proveedores alojados suelen permitir retener los prompts durante un tiempo o divulgarlos cuando la ley lo exija, así que revisa la política vigente de cada proveedor. Qwen y Llama ejecutados localmente no tienen ToS: tú controlas la retención.',
-          },
-          {
-            title: 'Requisito de SCC / TIA',
-            text: 'Toda transferencia de datos personales de la UE fuera de la UE requiere un mecanismo de transferencia del Capítulo V: una decisión de adecuación (como el Marco de Privacidad de Datos UE-EE. UU. para empresas estadounidenses certificadas) o Cláusulas Contractuales Estándar (SCCs) más una Evaluación de Impacto de Transferencia (TIA). El Tribunal General de la UE confirmó el Marco de Privacidad de Datos en septiembre de 2025, pero el recurso (asunto C-703/25 P) sigue pendiente ante el Tribunal de Justicia, por lo que las SCCs siguen siendo la alternativa. Las API en la nube requieren esto; los modelos locales no.',
-          },
         ],
       },
       riskMatrix: {
@@ -331,28 +289,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Veredicto por modelo y uso recomendado',
         content: [
           'Usa esta sección para entender cuándo es apropiado cada despliegue según tu postura de cumplimiento RGPD.',
-        ],
-        subsections: [
-          {
-            title: 'DeepSeek API — Difícil de justificar para flujos de trabajo RGPD (nuestra valoración)',
-            text: 'En nuestra valoración, la API alojada de DeepSeek presenta el mayor riesgo de las opciones comparadas porque: (1) las API alojadas operadas fuera de la UE plantean cuestiones de transferencia, así que revisa la política de privacidad y los términos de tratamiento de datos vigentes del proveedor; y (2) la UE no tiene decisión de adecuación para China, y las SCCs solo ayudan si una Evaluación de Impacto de Transferencia puede demostrar que la ley del país de destino no las menoscaba, algo muy difícil de acreditar aquí. Si los prompts contienen datos personales de residentes en la UE, el uso de la API alojada probablemente carece de una base de transferencia válida según el Artículo 44. Los pesos abiertos de DeepSeek ejecutados localmente conllevan el mismo bajo riesgo de transferencia que otros modelos locales; revisa la licencia del modelo y tu propia configuración de seguridad.',
-          },
-          {
-            title: 'Claude API — Riesgo medio, gestionable con un mecanismo de transferencia',
-            text: 'El DPA de Anthropic incorpora SCCs y designa a Anthropic como encargado del tratamiento, por lo que la API de Claude puede usarse conforme al RGPD con un mecanismo de transferencia documentado y una Evaluación de Impacto de Transferencia. La API propia de Anthropic ofrece solo dos geografías de inferencia, global (por defecto) y EE. UU.; no hay opción solo UE, y los datos del workspace en reposo son actualmente solo de EE. UU. ([documentación de residencia de datos de Anthropic](https://platform.claude.com/docs/en/manage-claude/data-residency)). Las organizaciones que necesiten procesamiento solo en la UE pueden usar Claude a través de Amazon Bedrock o Google Vertex AI con una región de la UE, donde el contrato del proveedor cloud y la elección del endpoint determinan la residencia. Para datos de alta sensibilidad (salud, financieros, biométricos), el despliegue local sigue siendo la opción más segura.',
-          },
-          {
-            title: 'GPT-6 Luna API — Riesgo medio, menor con un Proyecto UE',
-            text: 'OpenAI ofrece un Anexo de Procesamiento de Datos (DPA) y, para los clientes de API elegibles, residencia de datos europea: un Proyecto nuevo creado con Europa como región se procesa en la región con cero retención de datos ([anuncio de OpenAI](https://openai.com/index/introducing-data-residency-in-europe/)). Los Proyectos existentes no se pueden convertir, así que migra creando un Proyecto nuevo. Sin un Proyecto UE, las solicitudes se procesan por defecto en EE. UU. y requieren el Marco de Privacidad de Datos UE-EE. UU. o SCCs más una Evaluación de Impacto de Transferencia. En cualquier caso, evita enviar datos de salud, financieros, biométricos o genéticos salvo que tu DPA, tu base legal y tu evaluación de riesgos los cubran.',
-          },
-          {
-            title: 'Llama 4 Scout (local) — Menor riesgo, pero hardware exigente',
-            text: 'Los pesos de Llama son abiertos bajo la licencia comunitaria de Meta, que incluye condiciones de uso que conviene revisar antes de un despliegue comercial. Ejecutar Llama localmente significa: (1) sin transferencia según el Artículo 44; (2) tú controlas toda la retención de datos; (3) no se requiere SCC ni TIA; (4) la privacidad desde el diseño del Artículo 25 es más fácil de demostrar. Llama 4 Scout es un modelo mixture-of-experts de 109 mil millones de parámetros: sus pesos a 4 bits necesitan unos 55–60 GB, así que planifica una sola GPU de 80 GB o más, además de memoria extra para contextos largos. Los modelos abiertos más pequeños caben en hardware de consumo.',
-          },
-          {
-            title: 'Qwen3.8-27B (local) — Menor riesgo, sin transferencia',
-            text: 'Qwen3.8-27B es un modelo de pesos abiertos publicado bajo Apache 2.0. Ejecutarlo localmente supone ninguna transferencia según el Artículo 44, control total de la retención y ninguna SCC ni TIA. Cuantizado, suele caber en una GPU de 24 GB, lo que lo hace mucho más fácil de desplegar que Llama 4 Scout. Qwen3 14B sigue siendo una opción más ligera para tarjetas de 12–16 GB. Las licencias varían dentro de la familia Qwen (los pesos insignia más grandes de Alibaba usan otros términos), así que confirma la licencia en la ficha del modelo exacto que despliegues. Los pesos de Qwen ejecutados localmente son distintos de la API alojada de Alibaba Cloud, que exige una evaluación de transferencia aparte.',
-          },
+          '### DeepSeek API — Difícil de justificar para flujos de trabajo RGPD (nuestra valoración)',
+          'En nuestra valoración, la API alojada de DeepSeek presenta el mayor riesgo de las opciones comparadas porque: (1) las API alojadas operadas fuera de la UE plantean cuestiones de transferencia, así que revisa la política de privacidad y los términos de tratamiento de datos vigentes del proveedor; y (2) la UE no tiene decisión de adecuación para China, y las SCCs solo ayudan si una Evaluación de Impacto de Transferencia puede demostrar que la ley del país de destino no las menoscaba, algo muy difícil de acreditar aquí. Si los prompts contienen datos personales de residentes en la UE, el uso de la API alojada probablemente carece de una base de transferencia válida según el Artículo 44. Los pesos abiertos de DeepSeek ejecutados localmente conllevan el mismo bajo riesgo de transferencia que otros modelos locales; revisa la licencia del modelo y tu propia configuración de seguridad.',
+          '### Claude API — Riesgo medio, gestionable con un mecanismo de transferencia',
+          'El DPA de Anthropic incorpora SCCs y designa a Anthropic como encargado del tratamiento, por lo que la API de Claude puede usarse conforme al RGPD con un mecanismo de transferencia documentado y una Evaluación de Impacto de Transferencia. La API propia de Anthropic ofrece solo dos geografías de inferencia, global (por defecto) y EE. UU.; no hay opción solo UE, y los datos del workspace en reposo son actualmente solo de EE. UU. ([documentación de residencia de datos de Anthropic](https://platform.claude.com/docs/en/manage-claude/data-residency)). Las organizaciones que necesiten procesamiento solo en la UE pueden usar Claude a través de Amazon Bedrock o Google Vertex AI con una región de la UE, donde el contrato del proveedor cloud y la elección del endpoint determinan la residencia. Para datos de alta sensibilidad (salud, financieros, biométricos), el despliegue local sigue siendo la opción más segura.',
+          '### GPT-6 Luna API — Riesgo medio, menor con un Proyecto UE',
+          'OpenAI ofrece un Anexo de Procesamiento de Datos (DPA) y, para los clientes de API elegibles, residencia de datos europea: un Proyecto nuevo creado con Europa como región se procesa en la región con cero retención de datos ([anuncio de OpenAI](https://openai.com/index/introducing-data-residency-in-europe/)). Los Proyectos existentes no se pueden convertir, así que migra creando un Proyecto nuevo. Sin un Proyecto UE, las solicitudes se procesan por defecto en EE. UU. y requieren el Marco de Privacidad de Datos UE-EE. UU. o SCCs más una Evaluación de Impacto de Transferencia. En cualquier caso, evita enviar datos de salud, financieros, biométricos o genéticos salvo que tu DPA, tu base legal y tu evaluación de riesgos los cubran.',
+          '### Llama 4 Scout (local) — Menor riesgo, pero hardware exigente',
+          'Los pesos de Llama son abiertos bajo la licencia comunitaria de Meta, que incluye condiciones de uso que conviene revisar antes de un despliegue comercial. Ejecutar Llama localmente significa: (1) sin transferencia según el Artículo 44; (2) tú controlas toda la retención de datos; (3) no se requiere SCC ni TIA; (4) la privacidad desde el diseño del Artículo 25 es más fácil de demostrar. Llama 4 Scout es un modelo mixture-of-experts de 109 mil millones de parámetros: sus pesos a 4 bits necesitan unos 55–60 GB, así que planifica una sola GPU de 80 GB o más, además de memoria extra para contextos largos. Los modelos abiertos más pequeños caben en hardware de consumo. Importante en la UE: la [política de uso de Llama 4 de Meta](https://raw.githubusercontent.com/meta-llama/llama-models/main/models/llama4/USE_POLICY.md) no concede la licencia de sus modelos multimodales, entre ellos Scout, a personas domiciliadas ni a empresas con sede principal en la UE.',
+          '### Qwen3.8-27B (local) — Menor riesgo, sin transferencia',
+          'Qwen3.8-27B es un modelo de pesos abiertos publicado bajo Apache 2.0. Ejecutarlo localmente supone ninguna transferencia según el Artículo 44, control total de la retención y ninguna SCC ni TIA. Cuantizado, suele caber en una GPU de 24 GB, lo que lo hace mucho más fácil de desplegar que Llama 4 Scout. Qwen3 14B sigue siendo una opción más ligera para tarjetas de 12–16 GB. Las licencias varían dentro de la familia Qwen (los pesos insignia más grandes de Alibaba usan otros términos), así que confirma la licencia en la ficha del modelo exacto que despliegues. Los pesos de Qwen ejecutados localmente son distintos de la API alojada de Alibaba Cloud, que exige una evaluación de transferencia aparte.',
         ],
       },
       orgStacks: {
@@ -360,24 +306,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Stack recomendado según el tipo de organización',
         content: [
           'El stack de LLM adecuado depende de la sensibilidad de datos de tu organización, el presupuesto y la postura regulatoria. Usa estas recomendaciones como punto de partida para las decisiones de adquisición.',
-        ],
-        subsections: [
-          {
-            title: 'Startup en etapa temprana (poca presión regulatoria)',
-            text: 'Usa la API de Claude o de OpenAI bajo el DPA del proveedor, y prefiere un Proyecto UE de OpenAI o una región cloud de la UE si tus clientes piden procesamiento en la UE. Justificación: ambas están listas para producción con poca carga operativa, y las SCCs o el Marco de Privacidad de Datos son estándar para proveedores de IA con sede en EE. UU. El uso experimental suele costar unos pocos dólares al mes. El riesgo es aceptable mientras los datos sean de baja sensibilidad (patrones de uso anónimos, lógica empresarial genérica). Si creces hacia salud o fintech, migra a un modelo local como Qwen3.8-27B.',
-          },
-          {
-            title: 'Pyme con datos de empleados/clientes (presión regulatoria media)',
-            text: 'Usa Qwen3.8-27B (o Qwen3 14B en tarjetas más pequeñas) en local. Justificación: manejas datos personales (nómina de empleados, datos de contacto de clientes, historial de transacciones), así que una arquitectura sin transferencia elimina por completo la cuestión de la transferencia. Una sola GPU de 24 GB ejecuta Qwen3.8-27B cuantizado; una GPU de 12 GB ejecuta Qwen3 14B en Q4. El hardware es un costo único más electricidad. La configuración con Ollama suele llevar menos de una hora. Sigues necesitando una base legal, un registro de tratamientos y medidas de seguridad, pero no SCC, TIA ni negociar un DPA con el proveedor.',
-          },
-          {
-            title: 'Empresa (alta presión regulatoria: salud, fintech, derecho)',
-            text: 'Usa un despliegue local multi-GPU con air-gap. Justificación: los datos de alta sensibilidad exigen la arquitectura más sólida. Varias GPU permiten ejecutar modelos de pesos abiertos más grandes, como Llama 4 Scout o variantes mayores de Qwen, con menor latencia. El air-gap significa que el clúster de inferencia no tiene acceso saliente a internet, lo que elimina las conexiones de red salientes como vía por la que los prompts podrían salir del clúster. Presupuesta decenas de miles de dólares en hardware y de una a dos semanas de trabajo de infraestructura. Esto respalda el Artículo 32 (seguridad) y una pista de auditoría del Artículo 30 mediante los registros de acceso.',
-          },
-          {
-            title: 'Organización con acuerdo legal existente (caso especial)',
-            text: 'Si ya tienes un Anexo de Procesamiento de Datos con Anthropic u OpenAI, apóyate en él. Cambiar a un despliegue local suele costar más que ampliar un acuerdo existente, y un DPA vigente con SCCs o cobertura del Marco de Privacidad de Datos, más una TIA completada, mantiene el riesgo manejable. Revísalo con tu equipo legal antes de decidir, y vuelve a comprobar el acuerdo si el recurso pendiente sobre el Marco de Privacidad de Datos cambia la base de transferencia con EE. UU.',
-          },
+          '### Startup en etapa temprana (poca presión regulatoria)',
+          'Usa la API de Claude o de OpenAI bajo el DPA del proveedor, y prefiere un Proyecto UE de OpenAI o una región cloud de la UE si tus clientes piden procesamiento en la UE. Justificación: ambas están listas para producción con poca carga operativa, y las SCCs o el Marco de Privacidad de Datos son estándar para proveedores de IA con sede en EE. UU. El uso experimental suele costar unos pocos dólares al mes. El riesgo es aceptable mientras los datos sean de baja sensibilidad (patrones de uso anónimos, lógica empresarial genérica). Si creces hacia salud o fintech, migra a un modelo local como Qwen3.8-27B.',
+          '### Pyme con datos de empleados/clientes (presión regulatoria media)',
+          'Usa Qwen3.8-27B (o Qwen3 14B en tarjetas más pequeñas) en local. Justificación: manejas datos personales (nómina de empleados, datos de contacto de clientes, historial de transacciones), así que una arquitectura sin transferencia elimina por completo la cuestión de la transferencia. Una sola GPU de 24 GB ejecuta Qwen3.8-27B cuantizado; una GPU de 12 GB ejecuta Qwen3 14B en Q4. El hardware es un costo único más electricidad. La configuración con Ollama suele llevar menos de una hora. Sigues necesitando una base legal, un registro de tratamientos y medidas de seguridad, pero no SCC, TIA ni negociar un DPA con el proveedor.',
+          '### Empresa (alta presión regulatoria: salud, fintech, derecho)',
+          'Usa un despliegue local multi-GPU con air-gap. Justificación: los datos de alta sensibilidad exigen la arquitectura más sólida. Varias GPU permiten ejecutar modelos de pesos abiertos más grandes, como Llama 4 Scout o variantes mayores de Qwen, con menor latencia. El air-gap significa que el clúster de inferencia no tiene acceso saliente a internet, lo que elimina las conexiones de red salientes como vía por la que los prompts podrían salir del clúster. Presupuesta decenas de miles de dólares en hardware y de una a dos semanas de trabajo de infraestructura. Esto respalda el Artículo 32 (seguridad) y una pista de auditoría del Artículo 30 mediante los registros de acceso.',
+          '### Organización con acuerdo legal existente (caso especial)',
+          'Si ya tienes un Anexo de Procesamiento de Datos con Anthropic u OpenAI, apóyate en él. Cambiar a un despliegue local suele costar más que ampliar un acuerdo existente, y un DPA vigente con SCCs o cobertura del Marco de Privacidad de Datos, más una TIA completada, mantiene el riesgo manejable. Revísalo con tu equipo legal antes de decidir, y vuelve a comprobar el acuerdo si el recurso pendiente sobre el Marco de Privacidad de Datos cambia la base de transferencia con EE. UU.',
         ],
       },
       faq: {
@@ -457,7 +393,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     seoTitle: 'مخاطر ⁨GDPR⁩ لنماذج ⁨LLM⁩: ⁨Qwen⁩ و⁨DeepSeek⁩ و⁨Llama⁩ و⁨Claude⁩',
     metaDescription: '⁨DeepSeek API⁩ أعلى مخاطر ⁨GDPR⁩؛ ⁨Qwen⁩ المحلي الأدنى خطراً؛ ⁨Claude/GPT API⁩ مخاطر متوسطة. مصفوفة مقارنة بالولاية القضائية وإقامة البيانات و⁨SCC⁩.',
     publishDate: '2026-05-22',
-    dateModified: '2026-11-09',
+    dateModified: '2026-12-13',
     readTime: '8 دقائق للقراءة',
     educationalLevel: 'Advanced',
     audience: 'مديرو أمن المعلومات وفرق المشتريات ومسؤولو الامتثال الذين يختارون بين نماذج LLM الاحتكارية ومفتوحة الأوزان',
@@ -489,27 +425,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'أربعة متجهات مخاطر GDPR لنماذج LLM',
         content: [
           'لا تحمل جميع عمليات نشر LLM مخاطر GDPR نفسها. تتحدد المخاطر القانونية والتشغيلية لاستخدام نموذج LLM بأربعة عوامل مستقلة:',
+          '### إقامة البيانات',
+          'أين تقع خوادم النموذج فعليًا. إذا كانت الخوادم في الاتحاد الأوروبي والتزم المزوّد تعاقديًا بإبقاء بياناتك داخله، فإن مخاطر إقامة البيانات منخفضة. وإذا كانت الخوادم خارج الاتحاد دون SCC، فإن مخاطر إقامة البيانات مرتفعة. وبالنسبة للمؤسسات في السعودية (نظام حماية البيانات الشخصية PDPL) والإمارات (قانون حماية البيانات الاتحادي) ودول الخليج التي تطبق متطلبات سيادة البيانات، تنطبق متطلبات معادلة لتوطين البيانات.',
+          '### الولاية القضائية لبيانات التدريب',
+          'أي قوانين دولة تحكم بيانات التدريب وحق المزوّد في الاحتفاظ بها. يتيح قانون البيانات الأمريكي (SCA, CLOUD Act, FISA 702) وصول السلطات. تبقى بيانات الاتحاد الأوروبي محمية بموجب GDPR وتوجيه ePrivacy؛ وتخضع بيانات دول الخليج لأنظمتها الوطنية مثل PDPL السعودي وقانون حماية البيانات الإماراتي.',
+          '### الاحتفاظ بالبيانات في شروط الخدمة',
+          'ماذا تقول شروط الخدمة عن حفظ بياناتك بعد إتمام الاستدلال؟ غالبًا ما تتيح شروط المزوّدين المستضافين وسياسات خصوصيتهم الاحتفاظ بـ prompts لفترة أو الإفصاح عنها عند اشتراط القانون، لذا راجع السياسة الحالية لكل مزوّد. عند تشغيل Qwen وLlama محليًا يظل ترخيص النموذج ساريًا، لكن لا توجد شروط مزوّد مستضيف تحكم الاحتفاظ بالبيانات: أنت تتحكم فيه.',
+          '### اشتراط SCC / TIA',
+          'يتطلب أي نقل لبيانات شخصية من الاتحاد الأوروبي إلى خارجه آلية نقل وفق الفصل الخامس من GDPR: إما قرار كفاية (مثل إطار خصوصية البيانات DPF بين الاتحاد الأوروبي والولايات المتحدة للشركات الأمريكية المعتمدة) أو البنود التعاقدية القياسية (SCC) إضافةً إلى تقييم أثر النقل (TIA). أيدت المحكمة العامة للاتحاد الأوروبي إطار DPF في سبتمبر 2025، لكن الاستئناف (القضية C-703/25 P) لا يزال منظورًا أمام محكمة العدل، لذا تبقى SCC الخيار الاحتياطي. تتطلب واجهات API السحابية ذلك؛ أما النماذج المحلية فلا.',
         ],
         callouts: [
           { type: 'note', text: 'هذه المقارنة معلومات عامة وتقييم PromptQuorum الخاص، وليست استشارة قانونية. يعتمد امتثال أي نشر محدد لـ GDPR على وقائعك وإعداداتك؛ استشر مسؤول حماية البيانات لديك أو محامياً مؤهلاً.' },
-        ],
-        subsections: [
-          {
-            title: 'إقامة البيانات',
-            text: 'أين تقع خوادم النموذج فعليًا. إذا كانت الخوادم في الاتحاد الأوروبي والتزم المزوّد تعاقديًا بإبقاء بياناتك داخله، فإن مخاطر إقامة البيانات منخفضة. وإذا كانت الخوادم خارج الاتحاد دون SCC، فإن مخاطر إقامة البيانات مرتفعة. وبالنسبة للمؤسسات في السعودية (نظام حماية البيانات الشخصية PDPL) والإمارات (قانون حماية البيانات الاتحادي) ودول الخليج التي تطبق متطلبات سيادة البيانات، تنطبق متطلبات معادلة لتوطين البيانات.',
-          },
-          {
-            title: 'الولاية القضائية لبيانات التدريب',
-            text: 'أي قوانين دولة تحكم بيانات التدريب وحق المزوّد في الاحتفاظ بها. يتيح قانون البيانات الأمريكي (CFAA, SCA) وصول السلطات. تبقى بيانات الاتحاد الأوروبي محمية بموجب GDPR وتوجيه ePrivacy؛ وتخضع بيانات دول الخليج لأنظمتها الوطنية مثل PDPL السعودي وقانون حماية البيانات الإماراتي.',
-          },
-          {
-            title: 'الاحتفاظ بالبيانات في شروط الخدمة',
-            text: 'ماذا تقول شروط الخدمة عن حفظ بياناتك بعد إتمام الاستدلال؟ غالبًا ما تتيح شروط المزوّدين المستضافين وسياسات خصوصيتهم الاحتفاظ بـ prompts لفترة أو الإفصاح عنها عند اشتراط القانون، لذا راجع السياسة الحالية لكل مزوّد. أما Qwen و Llama المشغّلان محليًا فلا تخضعان لأي شروط خدمة: أنت تتحكم في الاحتفاظ.',
-          },
-          {
-            title: 'اشتراط SCC / TIA',
-            text: 'يتطلب أي نقل لبيانات شخصية من الاتحاد الأوروبي إلى خارجه آلية نقل وفق الفصل الخامس من GDPR: إما قرار كفاية (مثل إطار خصوصية البيانات DPF بين الاتحاد الأوروبي والولايات المتحدة للشركات الأمريكية المعتمدة) أو البنود التعاقدية القياسية (SCC) إضافةً إلى تقييم أثر النقل (TIA). أيدت المحكمة العامة للاتحاد الأوروبي إطار DPF في سبتمبر 2025، لكن الاستئناف (القضية C-703/25 P) لا يزال منظورًا أمام محكمة العدل، لذا تبقى SCC الخيار الاحتياطي. تتطلب واجهات API السحابية ذلك؛ أما النماذج المحلية فلا.',
-          },
         ],
       },
       riskMatrix: {
@@ -534,28 +460,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'الحكم حسب النموذج والاستخدام الموصى به',
         content: [
           'استخدم هذا القسم لفهم متى يكون كل نشر مناسبًا وفق موقفك من امتثال GDPR.',
-        ],
-        subsections: [
-          {
-            title: 'DeepSeek API — يصعب تبريره في مسارات عمل GDPR (تقييمنا)',
-            text: 'في تقييمنا، تمثل واجهة DeepSeek API المستضافة أعلى مخاطرة بين الخيارات المقارنة هنا لأن: (1) واجهات API المستضافة التي تُشغَّل خارج الاتحاد الأوروبي تثير أسئلة بشأن النقل، لذا راجع سياسة الخصوصية الحالية للمزوّد وشروط معالجة البيانات لديه؛ و(2) لا يوجد قرار كفاية من الاتحاد الأوروبي بشأن الصين، ولا تفيد SCC إلا إذا أثبت تقييم أثر النقل أن قانون الوجهة لا يقوّضها، وهو أمر يصعب إثباته هنا جدًا. وإذا احتوت prompts على بيانات شخصية لمقيمين في الاتحاد الأوروبي، فالأرجح أن استخدام الواجهة المستضافة يفتقر إلى أساس نقل صالح بموجب المادة 44. أما أوزان DeepSeek المفتوحة المشغّلة محليًا فمخاطر النقل فيها منخفضة كما في سائر النماذج المحلية؛ تحقق من ترخيص النموذج ومن إعدادات الأمان لديك.',
-          },
-          {
-            title: 'واجهة Claude API — مخاطرة متوسطة، يمكن إدارتها بآلية نقل',
-            text: 'تتضمن DPA لدى Anthropic بنود SCC وتسمّي Anthropic جهة معالجة، لذا يمكن استخدام واجهة Claude API وفق GDPR بآلية نقل موثقة وتقييم أثر نقل. وتوفر واجهة Anthropic المباشرة منطقتي استدلال فقط: عالمية (الافتراضية) وأمريكية؛ ولا يوجد خيار للاتحاد الأوروبي فقط، كما أن بيانات مساحة العمل في حالة السكون أمريكية حاليًا فقط ([وثائق Anthropic حول إقامة البيانات](https://platform.claude.com/docs/en/manage-claude/data-residency)). ويمكن للمؤسسات التي تحتاج إلى معالجة داخل الاتحاد الأوروبي فقط استخدام Claude عبر Amazon Bedrock أو Google Vertex AI بمنطقة أوروبية، حيث يحدد عقد مزوّد السحابة واختيار نقطة الاتصال مكان الإقامة. وللبيانات عالية الحساسية (الصحية والمالية والحيوية) يبقى النشر المحلي الخيار الأكثر أمانًا.',
-          },
-          {
-            title: 'واجهة GPT-6 Luna API — مخاطرة متوسطة، وأقل مع مشروع أوروبي',
-            text: 'تقدم OpenAI ملحق معالجة البيانات (DPA) وإقامة بيانات أوروبية لعملاء API المؤهلين: فالمشروع الجديد الذي يُنشأ بأوروبا منطقةً له يُعالج داخل المنطقة دون أي احتفاظ بالبيانات ([إعلان OpenAI](https://openai.com/index/introducing-data-residency-in-europe/)). ولا يمكن تحويل المشاريع القائمة، لذا يتم الانتقال بإنشاء مشروع جديد. وبدون مشروع أوروبي تُعالج الطلبات افتراضيًا في الولايات المتحدة وتتطلب إطار خصوصية البيانات بين الاتحاد الأوروبي والولايات المتحدة أو SCC إضافةً إلى تقييم أثر نقل. وفي الحالتين تجنّب إرسال البيانات الصحية أو المالية أو الحيوية أو الجينية ما لم تغطها DPA الخاصة بك وأساسك القانوني وتقييم المخاطر.',
-          },
-          {
-            title: 'نموذج Llama 4 Scout (محلي) — الأقل مخاطرة، لكن بأجهزة ثقيلة',
-            text: 'أوزان Llama مفتوحة بموجب ترخيص المجتمع من Meta، وهو يتضمن شروط استخدام ينبغي مراجعتها قبل النشر التجاري. ويعني تشغيل Llama محليًا: (1) لا نقل بموجب المادة 44؛ (2) تتحكم في كل أشكال الاحتفاظ بالبيانات؛ (3) لا حاجة إلى SCC أو TIA؛ (4) يسهل إثبات الخصوصية بحكم التصميم بموجب المادة 25. وLlama 4 Scout نموذج مزيج خبراء (mixture-of-experts) بـ 109 مليار معامل: تحتاج أوزانه بدقة 4-bit إلى نحو 55–60 GB، فخطط لوحدة GPU واحدة بسعة 80 GB أو أكثر، مع ذاكرة إضافية للسياق الطويل. أما النماذج المفتوحة الأصغر فتناسب الأجهزة الاستهلاكية.',
-          },
-          {
-            title: 'نموذج Qwen3.8-27B (محلي) — الأقل مخاطرة، دون نقل',
-            text: 'Qwen3.8-27B نموذج مفتوح الأوزان صدر بترخيص Apache 2.0. ويعني تشغيله محليًا: لا نقل بموجب المادة 44، وتحكمًا كاملًا في الاحتفاظ، ودون حاجة إلى SCC أو TIA. وعند التكميم يناسب عادةً بطاقة GPU بسعة 24 GB، مما يجعل نشره أسهل بكثير من Llama 4 Scout. ويبقى Qwen3 14B خيارًا أخف للبطاقات بسعة 12–16 GB. وتختلف التراخيص داخل عائلة Qwen (فأوزان Alibaba الرائدة الأكبر لها شروط مختلفة)، لذا تأكد من الترخيص في بطاقة النموذج الذي تنشره تحديدًا. وتختلف أوزان Qwen المشغّلة محليًا عن واجهة Alibaba Cloud المستضافة، التي تستلزم تقييم نقل مستقلًا.',
-          },
+          '### DeepSeek API — يصعب تبريره في مسارات عمل GDPR (تقييمنا)',
+          'في تقييمنا، تمثل واجهة DeepSeek API المستضافة أعلى مخاطرة بين الخيارات المقارنة هنا لأن: (1) واجهات API المستضافة التي تُشغَّل خارج الاتحاد الأوروبي تثير أسئلة بشأن النقل، لذا راجع سياسة الخصوصية الحالية للمزوّد وشروط معالجة البيانات لديه؛ و(2) لا يوجد قرار كفاية من الاتحاد الأوروبي بشأن الصين، ولا تفيد SCC إلا إذا أثبت تقييم أثر النقل أن قانون الوجهة لا يقوّضها، وهو أمر يصعب إثباته هنا جدًا. وإذا احتوت prompts على بيانات شخصية لمقيمين في الاتحاد الأوروبي، فالأرجح أن استخدام الواجهة المستضافة يفتقر إلى أساس نقل صالح بموجب المادة 44. أما أوزان DeepSeek المفتوحة المشغّلة محليًا فمخاطر النقل فيها منخفضة كما في سائر النماذج المحلية؛ تحقق من ترخيص النموذج ومن إعدادات الأمان لديك.',
+          '### واجهة Claude API — مخاطرة متوسطة، يمكن إدارتها بآلية نقل',
+          'تتضمن DPA لدى Anthropic بنود SCC وتسمّي Anthropic جهة معالجة، لذا يمكن استخدام واجهة Claude API وفق GDPR بآلية نقل موثقة وتقييم أثر نقل. وتوفر واجهة Anthropic المباشرة منطقتي استدلال فقط: عالمية (الافتراضية) وأمريكية؛ ولا يوجد خيار للاتحاد الأوروبي فقط، كما أن بيانات مساحة العمل في حالة السكون أمريكية حاليًا فقط ([وثائق Anthropic حول إقامة البيانات](https://platform.claude.com/docs/en/manage-claude/data-residency)). ويمكن للمؤسسات التي تحتاج إلى معالجة داخل الاتحاد الأوروبي فقط استخدام Claude عبر Amazon Bedrock أو Google Vertex AI بمنطقة أوروبية، حيث يحدد عقد مزوّد السحابة واختيار نقطة الاتصال مكان الإقامة. وللبيانات عالية الحساسية (الصحية والمالية والحيوية) يبقى النشر المحلي الخيار الأكثر أمانًا.',
+          '### واجهة GPT-6 Luna API — مخاطرة متوسطة، وأقل مع مشروع أوروبي',
+          'تقدم OpenAI ملحق معالجة البيانات (DPA) وإقامة بيانات أوروبية لعملاء API المؤهلين: فالمشروع الجديد الذي يُنشأ بأوروبا منطقةً له يُعالج داخل المنطقة دون أي احتفاظ بالبيانات ([إعلان OpenAI](https://openai.com/index/introducing-data-residency-in-europe/)). ولا يمكن تحويل المشاريع القائمة، لذا يتم الانتقال بإنشاء مشروع جديد. وبدون مشروع أوروبي تُعالج الطلبات افتراضيًا في الولايات المتحدة وتتطلب إطار خصوصية البيانات بين الاتحاد الأوروبي والولايات المتحدة أو SCC إضافةً إلى تقييم أثر نقل. وفي الحالتين تجنّب إرسال البيانات الصحية أو المالية أو الحيوية أو الجينية ما لم تغطها DPA الخاصة بك وأساسك القانوني وتقييم المخاطر.',
+          '### نموذج Llama 4 Scout (محلي) — الأقل مخاطرة، لكن بأجهزة ثقيلة',
+          'أوزان Llama مفتوحة بموجب ترخيص المجتمع من Meta، وهو يتضمن شروط استخدام ينبغي مراجعتها قبل النشر التجاري. ويعني تشغيل Llama محليًا: (1) لا نقل بموجب المادة 44؛ (2) تتحكم في كل أشكال الاحتفاظ بالبيانات؛ (3) لا حاجة إلى SCC أو TIA؛ (4) يسهل إثبات الخصوصية بحكم التصميم بموجب المادة 25. وLlama 4 Scout نموذج مزيج خبراء (mixture-of-experts) بـ 109 مليار معامل: تحتاج أوزانه بدقة 4-bit إلى نحو 55–60 GB، فخطط لوحدة GPU واحدة بسعة 80 GB أو أكثر، مع ذاكرة إضافية للسياق الطويل. أما النماذج المفتوحة الأصغر فتناسب الأجهزة الاستهلاكية. تنبيه لقرّاء الاتحاد الأوروبي: [سياسة استخدام Llama 4 من Meta](https://raw.githubusercontent.com/meta-llama/llama-models/main/models/llama4/USE_POLICY.md) لا تمنح ترخيص نماذجها متعددة الوسائط، ومنها Scout، للأفراد المقيمين في الاتحاد الأوروبي ولا للشركات التي يقع مقر عملها الرئيسي فيه.',
+          '### نموذج Qwen3.8-27B (محلي) — الأقل مخاطرة، دون نقل',
+          'Qwen3.8-27B نموذج مفتوح الأوزان صدر بترخيص Apache 2.0. ويعني تشغيله محليًا: لا نقل بموجب المادة 44، وتحكمًا كاملًا في الاحتفاظ، ودون حاجة إلى SCC أو TIA. وعند التكميم يناسب عادةً بطاقة GPU بسعة 24 GB، مما يجعل نشره أسهل بكثير من Llama 4 Scout. ويبقى Qwen3 14B خيارًا أخف للبطاقات بسعة 12–16 GB. وتختلف التراخيص داخل عائلة Qwen (فأوزان Alibaba الرائدة الأكبر لها شروط مختلفة)، لذا تأكد من الترخيص في بطاقة النموذج الذي تنشره تحديدًا. وتختلف أوزان Qwen المشغّلة محليًا عن واجهة Alibaba Cloud المستضافة، التي تستلزم تقييم نقل مستقلًا.',
         ],
       },
       orgStacks: {
@@ -563,24 +477,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'الحزمة الموصى بها حسب نوع المؤسسة',
         content: [
           'تعتمد حزمة LLM المناسبة على حساسية بيانات مؤسستك وميزانيتها وموقفها التنظيمي. استخدم هذه التوصيات كنقطة انطلاق لقرارات المشتريات.',
-        ],
-        subsections: [
-          {
-            title: 'شركة ناشئة في مرحلة مبكرة (ضغط تنظيمي منخفض)',
-            text: 'استخدم واجهة Claude أو OpenAI بموجب DPA الخاصة بالمزوّد، وفضّل مشروع OpenAI الأوروبي أو منطقة سحابية أوروبية إذا طلب العملاء معالجة داخل الاتحاد الأوروبي. المبرر: كلتاهما جاهزة للإنتاج بعبء تشغيلي منخفض، وتُعد SCC أو إطار خصوصية البيانات DPF معيارًا لمزودي الذكاء الاصطناعي الأمريكيين. وتبلغ تكلفة الاستخدام التجريبي عادةً بضعة دولارات شهريًا. والمخاطر مقبولة ما دامت البيانات منخفضة الحساسية (أنماط استخدام مجهولة، منطق أعمال عام). وإذا توسعت نحو الرعاية الصحية أو التقنية المالية، فانتقل إلى نموذج محلي مثل Qwen3.8-27B.',
-          },
-          {
-            title: 'شركة صغيرة ومتوسطة ببيانات موظفين/عملاء (ضغط تنظيمي متوسط)',
-            text: 'استخدم Qwen3.8-27B محليًا (أو Qwen3 14B على البطاقات الأصغر). المبرر: أنت تعالج بيانات شخصية (قوائم الموظفين، وتفاصيل اتصال العملاء، وسجل المعاملات)، لذا تزيل بنية عدم النقل سؤال النقل من الأساس. تشغّل بطاقة GPU واحدة بسعة 24 GB نموذج Qwen3.8-27B مكمَّمًا؛ وتشغّل بطاقة بسعة 12 GB نموذج Qwen3 14B بتكميم Q4. وتكلفة الأجهزة مرة واحدة إضافةً إلى الكهرباء. ويستغرق الإعداد باستخدام Ollama عادةً أقل من ساعة. ولا تزال بحاجة إلى أساس قانوني وسجل للمعالجة وتدابير أمنية، لكن دون SCC أو TIA أو تفاوض على DPA مع مزوّد.',
-          },
-          {
-            title: 'شركة كبرى (ضغط تنظيمي مرتفع: صحة، تقنية مالية، قانون)',
-            text: 'استخدم نشرًا محليًا متعدد الـ GPU مع عزل شبكي. المبرر: تتطلب البيانات عالية الحساسية أقوى بنية ممكنة. يتيح تعدد الـ GPU تشغيل نماذج مفتوحة الأوزان أكبر مثل Llama 4 Scout أو نسخ Qwen الأكبر بزمن استجابة أقل. ويعني العزل الشبكي أن عنقود الاستدلال لا يملك اتصالًا صادرًا بالإنترنت، مما يزيل الاتصالات الشبكية الصادرة كمسار قد تخرج منه prompts من العنقود. خصّص ميزانية بعشرات آلاف الدولارات للأجهزة وأسبوعًا إلى أسبوعين من أعمال البنية التحتية. ويدعم ذلك المادة 32 (الأمان) وسجل تدقيق للمادة 30 عبر سجلات الوصول.',
-          },
-          {
-            title: 'مؤسسة لديها اتفاق قانوني قائم (حالة خاصة)',
-            text: 'إذا كان لديك بالفعل ملحق معالجة بيانات (DPA) مع Anthropic أو OpenAI، فابنِ عليه. غالبًا ما يكون التحول إلى النشر المحلي أكثر كلفة من توسيع اتفاق قائم، ويُبقي وجود DPA حالية تشمل SCC أو إطار خصوصية البيانات DPF مع TIA مكتمل المخاطر قابلة للإدارة. راجع الأمر مع فريقك القانوني قبل اتخاذ القرار، وأعد فحص الترتيب إذا غيّر استئناف إطار DPF المنظور أساس النقل إلى الولايات المتحدة.',
-          },
+          '### شركة ناشئة في مرحلة مبكرة (ضغط تنظيمي منخفض)',
+          'استخدم واجهة Claude أو OpenAI بموجب DPA الخاصة بالمزوّد، وفضّل مشروع OpenAI الأوروبي أو منطقة سحابية أوروبية إذا طلب العملاء معالجة داخل الاتحاد الأوروبي. المبرر: كلتاهما جاهزة للإنتاج بعبء تشغيلي منخفض، وتُعد SCC أو إطار خصوصية البيانات DPF معيارًا لمزودي الذكاء الاصطناعي الأمريكيين. وتبلغ تكلفة الاستخدام التجريبي عادةً بضعة دولارات شهريًا. والمخاطر مقبولة ما دامت البيانات منخفضة الحساسية (أنماط استخدام مجهولة، منطق أعمال عام). وإذا توسعت نحو الرعاية الصحية أو التقنية المالية، فانتقل إلى نموذج محلي مثل Qwen3.8-27B.',
+          '### شركة صغيرة ومتوسطة ببيانات موظفين/عملاء (ضغط تنظيمي متوسط)',
+          'استخدم Qwen3.8-27B محليًا (أو Qwen3 14B على البطاقات الأصغر). المبرر: أنت تعالج بيانات شخصية (قوائم الموظفين، وتفاصيل اتصال العملاء، وسجل المعاملات)، لذا تزيل بنية عدم النقل سؤال النقل من الأساس. تشغّل بطاقة GPU واحدة بسعة 24 GB نموذج Qwen3.8-27B مكمَّمًا؛ وتشغّل بطاقة بسعة 12 GB نموذج Qwen3 14B بتكميم Q4. وتكلفة الأجهزة مرة واحدة إضافةً إلى الكهرباء. ويستغرق الإعداد باستخدام Ollama عادةً أقل من ساعة. ولا تزال بحاجة إلى أساس قانوني وسجل للمعالجة وتدابير أمنية، لكن دون SCC أو TIA أو تفاوض على DPA مع مزوّد.',
+          '### شركة كبرى (ضغط تنظيمي مرتفع: صحة، تقنية مالية، قانون)',
+          'استخدم نشرًا محليًا متعدد الـ GPU مع عزل شبكي. المبرر: تتطلب البيانات عالية الحساسية أقوى بنية ممكنة. يتيح تعدد الـ GPU تشغيل نماذج مفتوحة الأوزان أكبر مثل Llama 4 Scout أو نسخ Qwen الأكبر بزمن استجابة أقل. ويعني العزل الشبكي أن عنقود الاستدلال لا يملك اتصالًا صادرًا بالإنترنت، مما يزيل الاتصالات الشبكية الصادرة كمسار قد تخرج منه prompts من العنقود. خصّص ميزانية بعشرات آلاف الدولارات للأجهزة وأسبوعًا إلى أسبوعين من أعمال البنية التحتية. ويدعم ذلك المادة 32 (الأمان) وسجل تدقيق للمادة 30 عبر سجلات الوصول.',
+          '### مؤسسة لديها اتفاق قانوني قائم (حالة خاصة)',
+          'إذا كان لديك بالفعل ملحق معالجة بيانات (DPA) مع Anthropic أو OpenAI، فابنِ عليه. غالبًا ما يكون التحول إلى النشر المحلي أكثر كلفة من توسيع اتفاق قائم، ويُبقي وجود DPA حالية تشمل SCC أو إطار خصوصية البيانات DPF مع TIA مكتمل المخاطر قابلة للإدارة. راجع الأمر مع فريقك القانوني قبل اتخاذ القرار، وأعد فحص الترتيب إذا غيّر استئناف إطار DPF المنظور أساس النقل إلى الولايات المتحدة.',
         ],
       },
       faq: {
@@ -660,7 +564,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     seoTitle: 'DSGVO-Risikomatrix 2026: Qwen, DeepSeek, Llama, Claude',
     metaDescription: 'DSGVO-LLM-Vergleich: Unsere Risikoeinschätzung: DeepSeek API (höchstes Risiko), Qwen lokal (niedrigstes), Llama lokal, Claude/GPT API. Risikomatrix nach Speicherung und ToS.',
     publishDate: '2026-05-22',
-    dateModified: '2026-11-09',
+    dateModified: '2026-12-13',
     readTime: '8 min Lesedauer',
     educationalLevel: 'Advanced',
     audience: 'CISOs, Beschaffungsteams und Compliance-Beauftragte, die zwischen proprietären und offenen LLMs wählen',
@@ -692,27 +596,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Vier DSGVO-Risikovektoren für LLMs',
         content: [
           'Nicht jede LLM-Bereitstellung trägt das gleiche DSGVO-Risiko. Das rechtliche und operative Risiko der Nutzung eines LLMs wird durch vier unabhängige Faktoren bestimmt:',
+          '### Datenspeicherung',
+          'Wo die Modellserver physisch stehen. Wenn Server in der EU stehen und der Modellanbieter sich vertraglich verpflichtet, Ihre Daten in der EU zu halten, ist das Risiko der Datenspeicherung gering. Wenn Server außerhalb der EU ohne SVK stehen, ist das Risiko hoch.',
+          '### Ausbildungsdaten-Gerichtsbarkeit',
+          'Welches Landesrecht die Trainingsdaten und das Recht des Anbieters zur Aufbewahrung regelt. US-Datenrecht (SCA, CLOUD Act, FISA 702) erlaubt Zugriff durch Strafverfolgungsbehörden. EU-Daten bleiben unter DSGVO und ePrivacy-Richtlinie geschützt.',
+          '### ToS-Datenspeicherung',
+          'Was sagen die Nutzungsbedingungen darüber, ob Ihre Daten nach Abschluss der Inferenz aufbewahrt werden? Die Nutzungsbedingungen und Datenschutzrichtlinien gehosteter Anbieter erlauben häufig, Prompts eine Zeit lang aufzubewahren oder gesetzlich vorgeschrieben offenzulegen; prüfen Sie daher die aktuelle Richtlinie des jeweiligen Anbieters. Bei lokal ausgeführten Qwen- und Llama-Modellen gilt weiterhin die Modelllizenz, aber keine Anbieterbedingungen regeln die Aufbewahrung — Sie kontrollieren sie.',
+          '### SVK-/TIA-Anforderung',
+          'Jeder Transfer personenbezogener EU-Daten außerhalb der EU erfordert einen Transfermechanismus nach Kapitel V: einen Angemessenheitsbeschluss (etwa das EU-US Data Privacy Framework für zertifizierte US-Unternehmen) oder Standardvertragsklauseln (SCC) plus eine Transfer Impact Assessment (TIA). Das Data Privacy Framework wurde im September 2025 vom Gericht der EU bestätigt, doch die Berufung (Rechtssache C-703/25 P) ist beim Gerichtshof anhängig, sodass SCC die Rückfalloption bleiben. Cloud-APIs benötigen dies; lokale Modelle nicht.',
         ],
         callouts: [
           { type: 'note', text: 'Dieser Vergleich ist eine allgemeine Information und die eigene Einschätzung von PromptQuorum, keine Rechtsberatung. Ob eine konkrete Bereitstellung die DSGVO einhält, hängt von Ihren Fakten und Ihrer Konfiguration ab; sprechen Sie mit Ihrem Datenschutzbeauftragten oder einer qualifizierten Rechtsanwältin bzw. einem qualifizierten Rechtsanwalt.' },
-        ],
-        subsections: [
-          {
-            title: 'Datenspeicherung',
-            text: 'Wo die Modellserver physisch stehen. Wenn Server in der EU stehen und der Modellanbieter sich vertraglich verpflichtet, Ihre Daten in der EU zu halten, ist das Risiko der Datenspeicherung gering. Wenn Server außerhalb der EU ohne SVK stehen, ist das Risiko hoch.',
-          },
-          {
-            title: 'Ausbildungsdaten-Gerichtsbarkeit',
-            text: 'Welches Landesrecht die Trainingsdaten und das Recht des Anbieters zur Aufbewahrung regelt. US-Datenrecht (CFAA, SCA) erlaubt Zugriff durch Strafverfolgungsbehörden. EU-Daten bleiben unter DSGVO und ePrivacy-Richtlinie geschützt.',
-          },
-          {
-            title: 'ToS-Datenspeicherung',
-            text: 'Was sagen die Nutzungsbedingungen darüber, ob Ihre Daten nach Abschluss der Inferenz aufbewahrt werden? Die Nutzungsbedingungen und Datenschutzrichtlinien gehosteter Anbieter erlauben häufig, Prompts eine Zeit lang aufzubewahren oder gesetzlich vorgeschrieben offenzulegen; prüfen Sie daher die aktuelle Richtlinie des jeweiligen Anbieters. Lokal ausgeführte Qwen- und Llama-Modelle haben keine ToS — Sie kontrollieren die Aufbewahrung.',
-          },
-          {
-            title: 'SVK-/TIA-Anforderung',
-            text: 'Jeder Transfer personenbezogener EU-Daten außerhalb der EU erfordert einen Transfermechanismus nach Kapitel V: einen Angemessenheitsbeschluss (etwa das EU-US Data Privacy Framework für zertifizierte US-Unternehmen) oder Standardvertragsklauseln (SCC) plus eine Transfer Impact Assessment (TIA). Das Data Privacy Framework wurde im September 2025 vom Gericht der EU bestätigt, doch die Berufung (Rechtssache C-703/25 P) ist beim Gerichtshof anhängig, sodass SCC die Rückfalloption bleiben. Cloud-APIs benötigen dies; lokale Modelle nicht.',
-          },
         ],
       },
       riskMatrix: {
@@ -737,28 +631,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Modellweises Urteil und empfohlene Verwendung',
         content: [
           'Verwenden Sie diesen Abschnitt, um zu verstehen, wann jede Bereitstellung für Ihre DSGVO-Compliance-Position angemessen ist.',
-        ],
-        subsections: [
-          {
-            title: 'DeepSeek API — Für DSGVO-Workflows schwer zu rechtfertigen (unsere Einschätzung)',
-            text: 'Nach unserer Einschätzung birgt die gehostete DeepSeek API unter den hier verglichenen Optionen das höchste Risiko, weil: (1) gehostete APIs, die außerhalb der EU betrieben werden, Transferfragen aufwerfen, weshalb Sie die aktuelle Datenschutzrichtlinie und die Auftragsverarbeitungsbedingungen des Anbieters prüfen sollten; und (2) es keinen EU-Angemessenheitsbeschluss für China gibt und SCC nur helfen, wenn eine Transfer Impact Assessment belegen kann, dass das Recht des Ziellands sie nicht untergräbt, was hier sehr schwer nachzuweisen ist. Enthalten Ihre Prompts personenbezogene Daten von EU-Bewohnern, fehlt für die Nutzung der gehosteten API wahrscheinlich eine gültige Rechtsgrundlage für den Transfer nach Artikel 44. Die offenen Gewichte von DeepSeek tragen lokal betrieben dasselbe niedrige Transferrisiko wie andere lokale Modelle; prüfen Sie die Lizenz des Modells und Ihre eigene Sicherheitsumgebung.',
-          },
-          {
-            title: 'Claude API — Mittleres Risiko, mit Transfermechanismus beherrschbar',
-            text: 'Anthropics DPA bezieht SCC ein und benennt Anthropic als Auftragsverarbeiter, sodass die Claude API unter der DSGVO mit einem dokumentierten Transfermechanismus und einer Transfer Impact Assessment genutzt werden kann. Anthropics eigene API bietet nur zwei Inferenz-Regionen, global (Standard) und USA; eine reine EU-Option gibt es nicht, und ruhende Daten im Workspace liegen derzeit ausschließlich in den USA ([Anthropic-Dokumentation zur Datenresidenz](https://platform.claude.com/docs/en/manage-claude/data-residency)). Organisationen, die eine reine EU-Verarbeitung benötigen, können Claude über Amazon Bedrock oder Google Vertex AI mit einer EU-Region nutzen; dort bestimmen der Vertrag des Cloud-Anbieters und die Endpunktwahl die Datenresidenz. Für hochsensible Daten (Gesundheit, Finanzen, Biometrie) bleibt die lokale Bereitstellung die sicherere Option.',
-          },
-          {
-            title: 'GPT-6 Luna API — Mittleres Risiko, niedriger mit EU-Projekt',
-            text: 'OpenAI bietet einen Data Processing Addendum und für berechtigte API-Kunden europäische Datenresidenz: Ein neues Projekt, das mit Europa als Region angelegt wird, wird in der Region mit Zero Data Retention verarbeitet ([OpenAI-Ankündigung](https://openai.com/index/introducing-data-residency-in-europe/)). Bestehende Projekte lassen sich nicht umstellen, migrieren Sie daher durch Anlegen eines neuen Projekts. Ohne EU-Projekt werden Anfragen standardmäßig in den USA verarbeitet und erfordern das EU-US Data Privacy Framework oder SCC plus eine Transfer Impact Assessment. In beiden Fällen sollten Sie keine Gesundheits-, Finanz-, biometrischen oder genetischen Daten senden, sofern Ihr DPA, Ihre Rechtsgrundlage und Ihre Risikobewertung dies nicht abdecken.',
-          },
-          {
-            title: 'Llama 4 Scout (lokal) — Niedrigstes Risiko, aber aufwendige Hardware',
-            text: 'Die Llama-Gewichte sind offen unter Metas Community-Lizenz, die Nutzungsbedingungen enthält, die Sie vor einem kommerziellen Einsatz prüfen sollten. Llama lokal zu betreiben bedeutet: (1) kein Transfer nach Artikel 44; (2) Sie kontrollieren die gesamte Datenspeicherung; (3) keine SCC oder TIA erforderlich; (4) Datenschutz durch Technikgestaltung nach Artikel 25 lässt sich leichter nachweisen. Llama 4 Scout ist ein Mixture-of-Experts-Modell mit 109 Milliarden Parametern: Die 4-Bit-Gewichte benötigen etwa 55–60 GB, planen Sie daher eine einzelne 80-GB-GPU oder mehr ein, plus zusätzlichen Speicher für langen Kontext. Kleinere offene Modelle passen auf Consumer-Hardware.',
-          },
-          {
-            title: 'Qwen3.8-27B (lokal) — Niedrigstes Risiko, kein Transfer',
-            text: 'Qwen3.8-27B ist ein offenes Gewichtsmodell unter Apache 2.0. Lokal betrieben bedeutet das keinen Transfer nach Artikel 44, volle Kontrolle über die Speicherung und keine SCC oder TIA. Quantisiert passt es in der Regel auf eine 24-GB-GPU und ist damit deutlich einfacher bereitzustellen als Llama 4 Scout. Qwen3 14B bleibt eine leichtere Option für Karten mit 12–16 GB. Die Lizenzierung variiert innerhalb der Qwen-Familie (die größten Flaggschiff-Gewichte von Alibaba folgen anderen Bedingungen); prüfen Sie daher die Lizenz auf der Model Card des konkret eingesetzten Modells. Lokal betriebene Qwen-Gewichte sind etwas anderes als die gehostete Alibaba Cloud API, für die eine eigene Transferbewertung nötig ist.',
-          },
+          '### DeepSeek API — Für DSGVO-Workflows schwer zu rechtfertigen (unsere Einschätzung)',
+          'Nach unserer Einschätzung birgt die gehostete DeepSeek API unter den hier verglichenen Optionen das höchste Risiko, weil: (1) gehostete APIs, die außerhalb der EU betrieben werden, Transferfragen aufwerfen, weshalb Sie die aktuelle Datenschutzrichtlinie und die Auftragsverarbeitungsbedingungen des Anbieters prüfen sollten; und (2) es keinen EU-Angemessenheitsbeschluss für China gibt und SCC nur helfen, wenn eine Transfer Impact Assessment belegen kann, dass das Recht des Ziellands sie nicht untergräbt, was hier sehr schwer nachzuweisen ist. Enthalten Ihre Prompts personenbezogene Daten von EU-Bewohnern, fehlt für die Nutzung der gehosteten API wahrscheinlich eine gültige Rechtsgrundlage für den Transfer nach Artikel 44. Die offenen Gewichte von DeepSeek tragen lokal betrieben dasselbe niedrige Transferrisiko wie andere lokale Modelle; prüfen Sie die Lizenz des Modells und Ihre eigene Sicherheitsumgebung.',
+          '### Claude API — Mittleres Risiko, mit Transfermechanismus beherrschbar',
+          'Anthropics DPA bezieht SCC ein und benennt Anthropic als Auftragsverarbeiter, sodass die Claude API unter der DSGVO mit einem dokumentierten Transfermechanismus und einer Transfer Impact Assessment genutzt werden kann. Anthropics eigene API bietet nur zwei Inferenz-Regionen, global (Standard) und USA; eine reine EU-Option gibt es nicht, und ruhende Daten im Workspace liegen derzeit ausschließlich in den USA ([Anthropic-Dokumentation zur Datenresidenz](https://platform.claude.com/docs/en/manage-claude/data-residency)). Organisationen, die eine reine EU-Verarbeitung benötigen, können Claude über Amazon Bedrock oder Google Vertex AI mit einer EU-Region nutzen; dort bestimmen der Vertrag des Cloud-Anbieters und die Endpunktwahl die Datenresidenz. Für hochsensible Daten (Gesundheit, Finanzen, Biometrie) bleibt die lokale Bereitstellung die sicherere Option.',
+          '### GPT-6 Luna API — Mittleres Risiko, niedriger mit EU-Projekt',
+          'OpenAI bietet einen Data Processing Addendum und für berechtigte API-Kunden europäische Datenresidenz: Ein neues Projekt, das mit Europa als Region angelegt wird, wird in der Region mit Zero Data Retention verarbeitet ([OpenAI-Ankündigung](https://openai.com/index/introducing-data-residency-in-europe/)). Bestehende Projekte lassen sich nicht umstellen, migrieren Sie daher durch Anlegen eines neuen Projekts. Ohne EU-Projekt werden Anfragen standardmäßig in den USA verarbeitet und erfordern das EU-US Data Privacy Framework oder SCC plus eine Transfer Impact Assessment. In beiden Fällen sollten Sie keine Gesundheits-, Finanz-, biometrischen oder genetischen Daten senden, sofern Ihr DPA, Ihre Rechtsgrundlage und Ihre Risikobewertung dies nicht abdecken.',
+          '### Llama 4 Scout (lokal) — Niedrigstes Risiko, aber aufwendige Hardware',
+          'Die Llama-Gewichte sind offen unter Metas Community-Lizenz, die Nutzungsbedingungen enthält, die Sie vor einem kommerziellen Einsatz prüfen sollten. Llama lokal zu betreiben bedeutet: (1) kein Transfer nach Artikel 44; (2) Sie kontrollieren die gesamte Datenspeicherung; (3) keine SCC oder TIA erforderlich; (4) Datenschutz durch Technikgestaltung nach Artikel 25 lässt sich leichter nachweisen. Llama 4 Scout ist ein Mixture-of-Experts-Modell mit 109 Milliarden Parametern: Die 4-Bit-Gewichte benötigen etwa 55–60 GB, planen Sie daher eine einzelne 80-GB-GPU oder mehr ein, plus zusätzlichen Speicher für langen Kontext. Kleinere offene Modelle passen auf Consumer-Hardware. Wichtig für die EU: Die [Llama-4-Nutzungsrichtlinie von Meta](https://raw.githubusercontent.com/meta-llama/llama-models/main/models/llama4/USE_POLICY.md) räumt die Lizenz für die multimodalen Modelle, zu denen Scout gehört, Personen mit Wohnsitz und Unternehmen mit Hauptsitz in der EU nicht ein.',
+          '### Qwen3.8-27B (lokal) — Niedrigstes Risiko, kein Transfer',
+          'Qwen3.8-27B ist ein offenes Gewichtsmodell unter Apache 2.0. Lokal betrieben bedeutet das keinen Transfer nach Artikel 44, volle Kontrolle über die Speicherung und keine SCC oder TIA. Quantisiert passt es in der Regel auf eine 24-GB-GPU und ist damit deutlich einfacher bereitzustellen als Llama 4 Scout. Qwen3 14B bleibt eine leichtere Option für Karten mit 12–16 GB. Die Lizenzierung variiert innerhalb der Qwen-Familie (die größten Flaggschiff-Gewichte von Alibaba folgen anderen Bedingungen); prüfen Sie daher die Lizenz auf der Model Card des konkret eingesetzten Modells. Lokal betriebene Qwen-Gewichte sind etwas anderes als die gehostete Alibaba Cloud API, für die eine eigene Transferbewertung nötig ist.',
         ],
       },
       orgStacks: {
@@ -766,24 +648,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Empfohlener Stack nach Organisationstyp',
         content: [
           'Der richtige LLM-Stack hängt von der Datenempfindlichkeit, dem Budget und der Compliance-Position Ihrer Organisation ab. Nutzen Sie diese Empfehlungen als Ausgangspunkt für Beschaffungsentscheidungen.',
-        ],
-        subsections: [
-          {
-            title: 'Frühphasen-Startup (geringer regulatorischer Druck)',
-            text: 'Verwenden Sie die Claude- oder OpenAI-API mit dem DPA des Anbieters und bevorzugen Sie ein OpenAI-EU-Projekt oder eine EU-Cloud-Region, wenn Kunden eine EU-Verarbeitung verlangen. Begründung: Beide sind produktionsreif bei geringem Betriebsaufwand, und SCC oder das Data Privacy Framework sind für US-basierte KI-Anbieter Standard. Experimentelle Nutzung kostet typischerweise wenige Dollar pro Monat. Das Risiko ist akzeptabel, solange die Daten gering sensibel sind (anonyme Nutzungsmuster, allgemeine Geschäftslogik). Wachsen Sie in Gesundheitswesen oder Fintech hinein, migrieren Sie zu einem lokalen Modell wie Qwen3.8-27B.',
-          },
-          {
-            title: 'KMU mit Mitarbeiter-/Kundendaten (mittlerer regulatorischer Druck)',
-            text: 'Verwenden Sie Qwen3.8-27B (oder Qwen3 14B auf kleineren Karten) lokal. Begründung: Sie verarbeiten personenbezogene Daten (Mitarbeiterliste, Kundenkontaktdaten, Transaktionshistorie), daher beseitigt eine transferfreie Architektur die Transferfrage vollständig. Eine einzelne 24-GB-GPU betreibt Qwen3.8-27B quantisiert; eine 12-GB-GPU betreibt Qwen3 14B mit Q4. Die Hardware ist eine einmalige Investition plus Strom. Die Einrichtung mit Ollama dauert typischerweise unter einer Stunde. Sie benötigen weiterhin eine Rechtsgrundlage, ein Verzeichnis von Verarbeitungstätigkeiten und Sicherheitsmaßnahmen, aber keine SCC, keine TIA und keine DPA-Verhandlung.',
-          },
-          {
-            title: 'Unternehmen (hoher regulatorischer Druck: Gesundheitswesen, Fintech, Recht)',
-            text: 'Verwenden Sie eine lokale Multi-GPU-Bereitstellung mit Air-Gap. Begründung: Hochsensible Daten erfordern die stärkstmögliche Architektur. Mehrere GPUs ermöglichen größere offene Gewichtsmodelle wie Llama 4 Scout oder größere Qwen-Varianten mit geringerer Latenz. Air-Gap bedeutet, dass der Inferenz-Cluster keinen ausgehenden Internetzugang hat, wodurch ausgehende Netzverbindungen als Weg entfallen, über den Prompts den Cluster verlassen könnten. Planen Sie Hardware im Wert von mehreren Zehntausend Dollar und ein bis zwei Wochen Infrastrukturarbeit ein. Dies unterstützt Artikel 32 (Sicherheit) und einen Prüfpfad nach Artikel 30 über Zugriffsprotokolle.',
-          },
-          {
-            title: 'Organisation mit bestehender Rechtsvereinbarung (Sonderfall)',
-            text: 'Haben Sie bereits einen Data Processing Addendum (DPA) mit Anthropic oder OpenAI, bauen Sie darauf auf. Der Wechsel zu einer lokalen Bereitstellung ist oft teurer als die Erweiterung einer bestehenden Vereinbarung, und ein aktuelles DPA mit SCC oder Data-Privacy-Framework-Abdeckung plus abgeschlossener TIA hält das Risiko beherrschbar. Prüfen Sie dies vor der Entscheidung mit Ihrem Rechtsteam und bewerten Sie die Vereinbarung neu, falls die anhängige Berufung zum Data Privacy Framework die US-Transfergrundlage ändert.',
-          },
+          '### Frühphasen-Startup (geringer regulatorischer Druck)',
+          'Verwenden Sie die Claude- oder OpenAI-API mit dem DPA des Anbieters und bevorzugen Sie ein OpenAI-EU-Projekt oder eine EU-Cloud-Region, wenn Kunden eine EU-Verarbeitung verlangen. Begründung: Beide sind produktionsreif bei geringem Betriebsaufwand, und SCC oder das Data Privacy Framework sind für US-basierte KI-Anbieter Standard. Experimentelle Nutzung kostet typischerweise wenige Dollar pro Monat. Das Risiko ist akzeptabel, solange die Daten gering sensibel sind (anonyme Nutzungsmuster, allgemeine Geschäftslogik). Wachsen Sie in Gesundheitswesen oder Fintech hinein, migrieren Sie zu einem lokalen Modell wie Qwen3.8-27B.',
+          '### KMU mit Mitarbeiter-/Kundendaten (mittlerer regulatorischer Druck)',
+          'Verwenden Sie Qwen3.8-27B (oder Qwen3 14B auf kleineren Karten) lokal. Begründung: Sie verarbeiten personenbezogene Daten (Mitarbeiterliste, Kundenkontaktdaten, Transaktionshistorie), daher beseitigt eine transferfreie Architektur die Transferfrage vollständig. Eine einzelne 24-GB-GPU betreibt Qwen3.8-27B quantisiert; eine 12-GB-GPU betreibt Qwen3 14B mit Q4. Die Hardware ist eine einmalige Investition plus Strom. Die Einrichtung mit Ollama dauert typischerweise unter einer Stunde. Sie benötigen weiterhin eine Rechtsgrundlage, ein Verzeichnis von Verarbeitungstätigkeiten und Sicherheitsmaßnahmen, aber keine SCC, keine TIA und keine DPA-Verhandlung.',
+          '### Unternehmen (hoher regulatorischer Druck: Gesundheitswesen, Fintech, Recht)',
+          'Verwenden Sie eine lokale Multi-GPU-Bereitstellung mit Air-Gap. Begründung: Hochsensible Daten erfordern die stärkstmögliche Architektur. Mehrere GPUs ermöglichen größere offene Gewichtsmodelle wie Llama 4 Scout oder größere Qwen-Varianten mit geringerer Latenz. Air-Gap bedeutet, dass der Inferenz-Cluster keinen ausgehenden Internetzugang hat, wodurch ausgehende Netzverbindungen als Weg entfallen, über den Prompts den Cluster verlassen könnten. Planen Sie Hardware im Wert von mehreren Zehntausend Dollar und ein bis zwei Wochen Infrastrukturarbeit ein. Dies unterstützt Artikel 32 (Sicherheit) und einen Prüfpfad nach Artikel 30 über Zugriffsprotokolle.',
+          '### Organisation mit bestehender Rechtsvereinbarung (Sonderfall)',
+          'Haben Sie bereits einen Data Processing Addendum (DPA) mit Anthropic oder OpenAI, bauen Sie darauf auf. Der Wechsel zu einer lokalen Bereitstellung ist oft teurer als die Erweiterung einer bestehenden Vereinbarung, und ein aktuelles DPA mit SCC oder Data-Privacy-Framework-Abdeckung plus abgeschlossener TIA hält das Risiko beherrschbar. Prüfen Sie dies vor der Entscheidung mit Ihrem Rechtsteam und bewerten Sie die Vereinbarung neu, falls die anhängige Berufung zum Data Privacy Framework die US-Transfergrundlage ändert.',
         ],
       },
       faq: {
@@ -850,7 +722,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     seoTitle: 'Matrice de risque RGPD : comparaison LLM Qwen DeepSeek Llama Claude | PromptQuorum',
     metaDescription: 'Comparaison des risques RGPD des LLM : Notre évaluation : DeepSeek API (risque le plus élevé), Qwen local (risque le plus faible), Llama local, API Claude/GPT (risque moyen). Matrice de risque par résidence des données, juridiction et ToS.',
     publishDate: '2026-05-22',
-    dateModified: '2026-11-09',
+    dateModified: '2026-12-13',
     readTime: '8 min de lecture',
     educationalLevel: 'Advanced',
     audience: 'RSSI, équipes d\'achat et responsables de conformité choisissant entre LLM propriétaires et à poids ouverts',
@@ -882,27 +754,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Quatre vecteurs de risque RGPD pour les LLM',
         content: [
           'Tous les déploiements de LLM ne portent pas le même risque RGPD. Le risque juridique et opérationnel de l\'utilisation d\'un LLM est déterminé par quatre facteurs indépendants :',
+          '### Résidence des données',
+          'Où se trouvent physiquement les serveurs du modèle. Si les serveurs sont dans l\'UE et que le fournisseur s\'engage contractuellement à garder vos données dans l\'UE, le risque de résidence des données est faible. Si les serveurs sont hors UE sans CCT, le risque est élevé.',
+          '### Juridiction des données d\'entraînement',
+          'Quel droit national régit les données d\'entraînement et le droit du fournisseur de les conserver. Le droit américain (SCA, CLOUD Act, FISA 702) permet l\'accès aux forces de l\'ordre. Les données UE restent protégées sous le RGPD et la directive ePrivacy.',
+          '### Conservation des données ToS',
+          'Que disent les conditions d\'utilisation sur la conservation de vos données après la fin de l\'inférence ? Les conditions d\'utilisation et politiques de confidentialité des fournisseurs hébergés autorisent souvent à conserver les prompts pendant un certain temps ou à les divulguer lorsque la loi l\'exige ; vérifiez donc la politique en vigueur de chaque fournisseur. Avec Qwen et Llama exécutés localement, la licence du modèle s\'applique toujours, mais aucune condition d\'un fournisseur hébergé ne régit la conservation — vous la contrôlez.',
+          '### Exigence CCT / TIA',
+          'Tout transfert de données personnelles de l\'UE vers l\'extérieur de l\'UE exige un mécanisme de transfert du chapitre V : une décision d\'adéquation (comme le cadre de protection des données UE-États-Unis, DPF, pour les entreprises américaines certifiées) ou des clauses contractuelles types (CCT) plus une évaluation de l\'impact du transfert (TIA). Le DPF a été confirmé par le Tribunal de l\'UE en septembre 2025, mais l\'appel (affaire C-703/25 P) est pendant devant la Cour de justice ; les CCT restent donc la solution de repli. Les API cloud l\'exigent ; les modèles locaux non.',
         ],
         callouts: [
           { type: 'note', text: 'Cette comparaison est une information générale et l\'évaluation propre de PromptQuorum, pas un conseil juridique. Qu\'un déploiement précis respecte le RGPD dépend de vos faits et de votre configuration ; adressez-vous à votre délégué à la protection des données ou à un avocat qualifié.' },
-        ],
-        subsections: [
-          {
-            title: 'Résidence des données',
-            text: 'Où se trouvent physiquement les serveurs du modèle. Si les serveurs sont dans l\'UE et que le fournisseur s\'engage contractuellement à garder vos données dans l\'UE, le risque de résidence des données est faible. Si les serveurs sont hors UE sans CCT, le risque est élevé.',
-          },
-          {
-            title: 'Juridiction des données d\'entraînement',
-            text: 'Quel droit national régit les données d\'entraînement et le droit du fournisseur de les conserver. Le droit américain (CFAA, SCA) permet l\'accès aux forces de l\'ordre. Les données UE restent protégées sous le RGPD et la directive ePrivacy.',
-          },
-          {
-            title: 'Conservation des données ToS',
-            text: 'Que disent les conditions d\'utilisation sur la conservation de vos données après la fin de l\'inférence ? Les conditions d\'utilisation et politiques de confidentialité des fournisseurs hébergés autorisent souvent à conserver les prompts pendant un certain temps ou à les divulguer lorsque la loi l\'exige ; vérifiez donc la politique en vigueur de chaque fournisseur. Qwen et Llama exécutés localement n\'ont pas de ToS — vous contrôlez la conservation.',
-          },
-          {
-            title: 'Exigence CCT / TIA',
-            text: 'Tout transfert de données personnelles de l\'UE vers l\'extérieur de l\'UE exige un mécanisme de transfert du chapitre V : une décision d\'adéquation (comme le cadre de protection des données UE-États-Unis, DPF, pour les entreprises américaines certifiées) ou des clauses contractuelles types (CCT) plus une évaluation de l\'impact du transfert (TIA). Le DPF a été confirmé par le Tribunal de l\'UE en septembre 2025, mais l\'appel (affaire C-703/25 P) est pendant devant la Cour de justice ; les CCT restent donc la solution de repli. Les API cloud l\'exigent ; les modèles locaux non.',
-          },
         ],
       },
       riskMatrix: {
@@ -927,28 +789,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Verdict par modèle et utilisation recommandée',
         content: [
           'Utilisez cette section pour comprendre quand chaque déploiement est approprié pour votre posture de conformité RGPD.',
-        ],
-        subsections: [
-          {
-            title: 'API DeepSeek — Difficile à justifier pour les workflows RGPD (notre évaluation)',
-            text: 'À notre avis, l\'API hébergée de DeepSeek présente le risque le plus élevé des options comparées ici car : (1) les API hébergées exploitées hors de l\'UE soulèvent des questions de transfert, il convient donc de vérifier la politique de confidentialité et les conditions de traitement des données en vigueur du fournisseur ; et (2) l\'UE n\'a pas de décision d\'adéquation pour la Chine, et les CCT ne sont utiles que si une évaluation de l\'impact du transfert (TIA) peut démontrer que le droit du pays de destination ne les compromet pas, ce qui est très difficile à établir ici. Si vos prompts contiennent des données personnelles de résidents de l\'UE, l\'utilisation de l\'API hébergée ne dispose probablement pas d\'une base de transfert valide au sens de l\'article 44. Les poids ouverts de DeepSeek exécutés en local portent le même faible risque de transfert que les autres modèles locaux ; vérifiez la licence du modèle et votre propre configuration de sécurité.',
-          },
-          {
-            title: 'API Claude — Risque moyen, gérable avec un mécanisme de transfert',
-            text: 'Le DPA d\'Anthropic intègre des CCT et désigne Anthropic comme sous-traitant, de sorte que l\'API Claude peut être utilisée sous le RGPD avec un mécanisme de transfert documenté et une évaluation de l\'impact du transfert (TIA). L\'API directe d\'Anthropic ne propose que deux zones d\'inférence, globale (par défaut) et US ; il n\'existe pas d\'option UE seule, et les données de l\'espace de travail au repos sont actuellement exclusivement aux États-Unis ([documentation d\'Anthropic sur la résidence des données](https://platform.claude.com/docs/en/manage-claude/data-residency)). Les organisations qui ont besoin d\'un traitement exclusivement dans l\'UE peuvent utiliser Claude via Amazon Bedrock ou Google Vertex AI avec une région UE, où le contrat du fournisseur cloud et le choix du endpoint déterminent la résidence. Pour les données très sensibles (santé, finance, biométrie), le déploiement local reste l\'option la plus sûre.',
-          },
-          {
-            title: 'API GPT-6 Luna — Risque moyen, réduit avec un Projet UE',
-            text: 'OpenAI propose un addendum de traitement des données (DPA) et, pour les clients API éligibles, la résidence des données européenne : un nouveau Projet créé avec l\'Europe comme région est traité dans la région, avec zéro conservation des données ([annonce d\'OpenAI](https://openai.com/index/introducing-data-residency-in-europe/)). Les Projets existants ne peuvent pas être convertis ; il faut donc migrer en créant un nouveau Projet. Sans Projet UE, les requêtes sont traitées par défaut aux États-Unis et exigent le DPF ou des CCT, plus une évaluation de l\'impact du transfert (TIA). Dans les deux cas, évitez d\'envoyer des données de santé, financières, biométriques ou génétiques, sauf si votre DPA, votre base légale et votre analyse de risque les couvrent.',
-          },
-          {
-            title: 'Llama 4 Scout (local) — Risque le plus faible, mais matériel lourd',
-            text: 'Les poids Llama sont ouverts sous la licence communautaire de Meta, qui comporte des conditions d\'utilisation à vérifier avant tout déploiement commercial. Exécuter Llama en local signifie : (1) aucun transfert au sens de l\'article 44 ; (2) vous contrôlez toute la conservation des données ; (3) ni CCT ni TIA requises ; (4) la protection des données dès la conception (article 25) est plus facile à démontrer. Llama 4 Scout est un modèle à mélange d\'experts de 109 milliards de paramètres : ses poids en 4 bits demandent environ 55–60 Go, prévoyez donc un seul GPU de 80 Go ou plus, avec de la mémoire supplémentaire pour le contexte long. Les modèles ouverts plus petits tiennent sur du matériel grand public.',
-          },
-          {
-            title: 'Qwen3.8-27B (local) — Risque le plus faible, aucun transfert',
-            text: 'Qwen3.8-27B est un modèle à poids ouverts publié sous Apache 2.0. L\'exécuter en local signifie aucun transfert au sens de l\'article 44, un contrôle total de la conservation, et ni CCT ni TIA. Une fois quantifié, il tient généralement sur un GPU de 24 Go, ce qui le rend bien plus facile à déployer que Llama 4 Scout. Qwen3 14B reste une option plus légère pour les cartes de 12–16 Go. Les licences varient au sein de la famille Qwen (les poids phares les plus volumineux d\'Alibaba relèvent d\'autres conditions) : confirmez donc la licence sur la fiche du modèle exact que vous déployez. Les poids Qwen exécutés en local sont différents de l\'API hébergée d\'Alibaba Cloud, qui fait l\'objet d\'une évaluation de transfert distincte.',
-          },
+          '### API DeepSeek — Difficile à justifier pour les workflows RGPD (notre évaluation)',
+          'À notre avis, l\'API hébergée de DeepSeek présente le risque le plus élevé des options comparées ici car : (1) les API hébergées exploitées hors de l\'UE soulèvent des questions de transfert, il convient donc de vérifier la politique de confidentialité et les conditions de traitement des données en vigueur du fournisseur ; et (2) l\'UE n\'a pas de décision d\'adéquation pour la Chine, et les CCT ne sont utiles que si une évaluation de l\'impact du transfert (TIA) peut démontrer que le droit du pays de destination ne les compromet pas, ce qui est très difficile à établir ici. Si vos prompts contiennent des données personnelles de résidents de l\'UE, l\'utilisation de l\'API hébergée ne dispose probablement pas d\'une base de transfert valide au sens de l\'article 44. Les poids ouverts de DeepSeek exécutés en local portent le même faible risque de transfert que les autres modèles locaux ; vérifiez la licence du modèle et votre propre configuration de sécurité.',
+          '### API Claude — Risque moyen, gérable avec un mécanisme de transfert',
+          'Le DPA d\'Anthropic intègre des CCT et désigne Anthropic comme sous-traitant, de sorte que l\'API Claude peut être utilisée sous le RGPD avec un mécanisme de transfert documenté et une évaluation de l\'impact du transfert (TIA). L\'API directe d\'Anthropic ne propose que deux zones d\'inférence, globale (par défaut) et US ; il n\'existe pas d\'option UE seule, et les données de l\'espace de travail au repos sont actuellement exclusivement aux États-Unis ([documentation d\'Anthropic sur la résidence des données](https://platform.claude.com/docs/en/manage-claude/data-residency)). Les organisations qui ont besoin d\'un traitement exclusivement dans l\'UE peuvent utiliser Claude via Amazon Bedrock ou Google Vertex AI avec une région UE, où le contrat du fournisseur cloud et le choix du endpoint déterminent la résidence. Pour les données très sensibles (santé, finance, biométrie), le déploiement local reste l\'option la plus sûre.',
+          '### API GPT-6 Luna — Risque moyen, réduit avec un Projet UE',
+          'OpenAI propose un addendum de traitement des données (DPA) et, pour les clients API éligibles, la résidence des données européenne : un nouveau Projet créé avec l\'Europe comme région est traité dans la région, avec zéro conservation des données ([annonce d\'OpenAI](https://openai.com/index/introducing-data-residency-in-europe/)). Les Projets existants ne peuvent pas être convertis ; il faut donc migrer en créant un nouveau Projet. Sans Projet UE, les requêtes sont traitées par défaut aux États-Unis et exigent le DPF ou des CCT, plus une évaluation de l\'impact du transfert (TIA). Dans les deux cas, évitez d\'envoyer des données de santé, financières, biométriques ou génétiques, sauf si votre DPA, votre base légale et votre analyse de risque les couvrent.',
+          '### Llama 4 Scout (local) — Risque le plus faible, mais matériel lourd',
+          'Les poids Llama sont ouverts sous la licence communautaire de Meta, qui comporte des conditions d\'utilisation à vérifier avant tout déploiement commercial. Exécuter Llama en local signifie : (1) aucun transfert au sens de l\'article 44 ; (2) vous contrôlez toute la conservation des données ; (3) ni CCT ni TIA requises ; (4) la protection des données dès la conception (article 25) est plus facile à démontrer. Llama 4 Scout est un modèle à mélange d\'experts de 109 milliards de paramètres : ses poids en 4 bits demandent environ 55–60 Go, prévoyez donc un seul GPU de 80 Go ou plus, avec de la mémoire supplémentaire pour le contexte long. Les modèles ouverts plus petits tiennent sur du matériel grand public. Important pour l’UE : la [politique d’utilisation de Llama 4 de Meta](https://raw.githubusercontent.com/meta-llama/llama-models/main/models/llama4/USE_POLICY.md) n’accorde pas la licence de ses modèles multimodaux, dont Scout, aux personnes domiciliées ni aux entreprises dont l’établissement principal est dans l’UE.',
+          '### Qwen3.8-27B (local) — Risque le plus faible, aucun transfert',
+          'Qwen3.8-27B est un modèle à poids ouverts publié sous Apache 2.0. L\'exécuter en local signifie aucun transfert au sens de l\'article 44, un contrôle total de la conservation, et ni CCT ni TIA. Une fois quantifié, il tient généralement sur un GPU de 24 Go, ce qui le rend bien plus facile à déployer que Llama 4 Scout. Qwen3 14B reste une option plus légère pour les cartes de 12–16 Go. Les licences varient au sein de la famille Qwen (les poids phares les plus volumineux d\'Alibaba relèvent d\'autres conditions) : confirmez donc la licence sur la fiche du modèle exact que vous déployez. Les poids Qwen exécutés en local sont différents de l\'API hébergée d\'Alibaba Cloud, qui fait l\'objet d\'une évaluation de transfert distincte.',
         ],
       },
       orgStacks: {
@@ -956,24 +806,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Pile recommandée par type d\'organisation',
         content: [
           'La bonne pile LLM dépend de la sensibilité des données, du budget et de la posture de conformité de votre organisation. Utilisez ces recommandations comme point de départ pour vos décisions d\'achat.',
-        ],
-        subsections: [
-          {
-            title: 'Startup en phase précoce (faible pression réglementaire)',
-            text: 'Utilisez l\'API Claude ou OpenAI sous le DPA du fournisseur, et privilégiez un Projet UE OpenAI ou une région cloud UE si vos clients demandent un traitement dans l\'UE. Justification : les deux sont prêtes pour la production avec une faible charge opérationnelle, et les CCT ou le DPF sont la norme pour les fournisseurs d\'IA basés aux États-Unis. Un usage expérimental coûte typiquement quelques dollars par mois. Le risque est acceptable tant que les données sont peu sensibles (modèles d\'utilisation anonymes, logique métier générique). Si vous évoluez vers la santé ou la fintech, migrez vers un modèle local comme Qwen3.8-27B.',
-          },
-          {
-            title: 'PME avec données employés/clients (pression réglementaire moyenne)',
-            text: 'Utilisez Qwen3.8-27B (ou Qwen3 14B sur des cartes plus modestes) en local. Justification : vous traitez des données personnelles (registre des employés, coordonnées clients, historique des transactions), donc une architecture sans transfert supprime entièrement la question du transfert. Un seul GPU de 24 Go exécute Qwen3.8-27B quantifié ; un GPU de 12 Go exécute Qwen3 14B en Q4. Le matériel est un coût unique, plus l\'électricité. L\'installation avec Ollama prend typiquement moins d\'une heure. Vous avez toujours besoin d\'une base légale, d\'un registre des traitements et de mesures de sécurité, mais ni CCT, ni TIA, ni négociation de DPA avec un fournisseur.',
-          },
-          {
-            title: 'Entreprise (forte pression réglementaire : santé, fintech, droit)',
-            text: 'Utilisez un déploiement local multi-GPU avec air-gap. Justification : les données très sensibles exigent l\'architecture la plus solide. Plusieurs GPU permettent d\'exécuter des modèles à poids ouverts plus grands, comme Llama 4 Scout ou des variantes Qwen plus volumineuses, avec une latence plus faible. L\'air-gap signifie que le cluster d\'inférence n\'a aucun accès Internet sortant, ce qui supprime les connexions réseau sortantes comme voie par laquelle les prompts pourraient quitter le cluster. Prévoyez un budget de plusieurs dizaines de milliers de dollars de matériel et une à deux semaines de travail d\'infrastructure. Cela soutient l\'article 32 (sécurité) et une piste d\'audit au titre de l\'article 30 grâce aux journaux d\'accès.',
-          },
-          {
-            title: 'Organisation avec accord juridique existant (cas particulier)',
-            text: 'Si vous avez déjà un addendum de traitement des données (DPA) avec Anthropic ou OpenAI, appuyez-vous dessus. Passer au déploiement local est souvent plus coûteux qu\'étendre un accord existant, et un DPA en vigueur avec CCT ou couverture DPF, plus une TIA réalisée, maintient le risque gérable. Vérifiez avec votre équipe juridique avant de décider, et réexaminez l\'accord si l\'appel en cours sur le DPF modifie la base de transfert vers les États-Unis.',
-          },
+          '### Startup en phase précoce (faible pression réglementaire)',
+          'Utilisez l\'API Claude ou OpenAI sous le DPA du fournisseur, et privilégiez un Projet UE OpenAI ou une région cloud UE si vos clients demandent un traitement dans l\'UE. Justification : les deux sont prêtes pour la production avec une faible charge opérationnelle, et les CCT ou le DPF sont la norme pour les fournisseurs d\'IA basés aux États-Unis. Un usage expérimental coûte typiquement quelques dollars par mois. Le risque est acceptable tant que les données sont peu sensibles (modèles d\'utilisation anonymes, logique métier générique). Si vous évoluez vers la santé ou la fintech, migrez vers un modèle local comme Qwen3.8-27B.',
+          '### PME avec données employés/clients (pression réglementaire moyenne)',
+          'Utilisez Qwen3.8-27B (ou Qwen3 14B sur des cartes plus modestes) en local. Justification : vous traitez des données personnelles (registre des employés, coordonnées clients, historique des transactions), donc une architecture sans transfert supprime entièrement la question du transfert. Un seul GPU de 24 Go exécute Qwen3.8-27B quantifié ; un GPU de 12 Go exécute Qwen3 14B en Q4. Le matériel est un coût unique, plus l\'électricité. L\'installation avec Ollama prend typiquement moins d\'une heure. Vous avez toujours besoin d\'une base légale, d\'un registre des traitements et de mesures de sécurité, mais ni CCT, ni TIA, ni négociation de DPA avec un fournisseur.',
+          '### Entreprise (forte pression réglementaire : santé, fintech, droit)',
+          'Utilisez un déploiement local multi-GPU avec air-gap. Justification : les données très sensibles exigent l\'architecture la plus solide. Plusieurs GPU permettent d\'exécuter des modèles à poids ouverts plus grands, comme Llama 4 Scout ou des variantes Qwen plus volumineuses, avec une latence plus faible. L\'air-gap signifie que le cluster d\'inférence n\'a aucun accès Internet sortant, ce qui supprime les connexions réseau sortantes comme voie par laquelle les prompts pourraient quitter le cluster. Prévoyez un budget de plusieurs dizaines de milliers de dollars de matériel et une à deux semaines de travail d\'infrastructure. Cela soutient l\'article 32 (sécurité) et une piste d\'audit au titre de l\'article 30 grâce aux journaux d\'accès.',
+          '### Organisation avec accord juridique existant (cas particulier)',
+          'Si vous avez déjà un addendum de traitement des données (DPA) avec Anthropic ou OpenAI, appuyez-vous dessus. Passer au déploiement local est souvent plus coûteux qu\'étendre un accord existant, et un DPA en vigueur avec CCT ou couverture DPF, plus une TIA réalisée, maintient le risque gérable. Vérifiez avec votre équipe juridique avant de décider, et réexaminez l\'accord si l\'appel en cours sur le DPF modifie la base de transfert vers les États-Unis.',
         ],
       },
       faq: {
@@ -1040,7 +880,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     seoTitle: 'GDPR リスク行列: LLM 比較 Qwen DeepSeek Llama Claude | PromptQuorum',
     metaDescription: 'LLMのGDPRリスク比較: 当サイトの評価：DeepSeek API（最高リスク）、Qwen ローカル（最低リスク）、Llama ローカル、Claude/GPT API（中程度リスク）。データ拠点、管轄権、ToS、SCC要件によるリスク行列。',
     publishDate: '2026-05-22',
-    dateModified: '2026-11-09',
+    dateModified: '2026-12-13',
     readTime: '8分間の読取',
     educationalLevel: 'Advanced',
     audience: 'プロプライエタリLLMとオープンウェイトLLMの選択を検討するCISO、調達チーム、コンプライアンス担当者',
@@ -1072,27 +912,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'LLMのためのGDPRリスクの4つのベクトル',
         content: [
           'すべてのLLMデプロイメントが同じGDPRリスクを持つわけではありません。LLM使用の法的・運用的リスクは、4つの独立した要因によって決定されます：',
+          '### データ拠点',
+          'モデルサーバーが物理的にどこにあるか。サーバーがEU内にあり、モデル提供者がデータをEU内に保持することを契約上約束している場合、データ拠点のリスクは低くなります。サーバーがSCCなしでEU外にある場合、データ拠点のリスクは高くなります。',
+          '### トレーニングデータ管轄権',
+          'トレーニングデータおよび提供者のデータ保持権をどの国の法律が規律するか。米国データ法（SCA、CLOUD Act、FISA 702）は法執行機関のアクセスを許可します。EUデータはGDPRおよびeプライバシー指令の下で保護され続けます。',
+          '### ToSデータ保持',
+          '推論完了後のデータ保持について利用規約は何と述べていますか？ホスト型プロバイダーの利用規約やプライバシーポリシーでは、プロンプトを一定期間保持したり、法的に求められた場合に開示したりすることを認めている場合が多いため、各プロバイダーの最新のポリシーを確認してください。QwenやLlamaをローカルで実行する場合もモデルのライセンスは適用されますが、保持を定めるホスト事業者の規約はなく、管理するのはあなた自身です。',
+          '### SCC/TIA要件',
+          'EU域外へのEU個人データの移転には、第V章の移転手段が必要です。十分性認定（認証を受けた米国企業向けのEU-米国データプライバシーフレームワークなど）、または標準契約条項（SCC）と転送影響評価（TIA）のいずれかです。データプライバシーフレームワークは2025年9月にEU一般裁判所に支持されましたが、控訴審（事件番号 C-703/25 P）が欧州司法裁判所で係属中のため、SCCが引き続き代替手段となります。クラウドAPIにはこれが必要ですが、ローカルモデルには不要です。',
         ],
         callouts: [
           { type: 'note', text: 'この比較は一般的な情報およびPromptQuorum独自の評価であり、法的助言ではありません。個別のデプロイメントがGDPRに適合するかどうかは、実際の事情と構成によって異なります。データ保護責任者または資格のある弁護士にご相談ください。' },
-        ],
-        subsections: [
-          {
-            title: 'データ拠点',
-            text: 'モデルサーバーが物理的にどこにあるか。サーバーがEU内にあり、モデル提供者がデータをEU内に保持することを契約上約束している場合、データ拠点のリスクは低くなります。サーバーがSCCなしでEU外にある場合、データ拠点のリスクは高くなります。',
-          },
-          {
-            title: 'トレーニングデータ管轄権',
-            text: 'トレーニングデータおよび提供者のデータ保持権をどの国の法律が規律するか。米国データ法（CFAA、SCA）は法執行機関のアクセスを許可します。EUデータはGDPRおよびeプライバシー指令の下で保護され続けます。',
-          },
-          {
-            title: 'ToSデータ保持',
-            text: '推論完了後のデータ保持について利用規約は何と述べていますか？ホスト型プロバイダーの利用規約やプライバシーポリシーでは、プロンプトを一定期間保持したり、法的に求められた場合に開示したりすることを認めている場合が多いため、各プロバイダーの最新のポリシーを確認してください。ローカルで実行されるQwenおよびLlamaにはToSがなく、保持を管理するのはあなた自身です。',
-          },
-          {
-            title: 'SCC/TIA要件',
-            text: 'EU域外へのEU個人データの移転には、第V章の移転手段が必要です。十分性認定（認証を受けた米国企業向けのEU-米国データプライバシーフレームワークなど）、または標準契約条項（SCC）と転送影響評価（TIA）のいずれかです。データプライバシーフレームワークは2025年9月にEU一般裁判所に支持されましたが、控訴審（事件番号 C-703/25 P）が欧州司法裁判所で係属中のため、SCCが引き続き代替手段となります。クラウドAPIにはこれが必要ですが、ローカルモデルには不要です。',
-          },
         ],
       },
       riskMatrix: {
@@ -1117,28 +947,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'モデル別の判断と推奨される使用法',
         content: [
           'このセクションを使用して、各デプロイメントがGDPRコンプライアンスポジャーに適切である場合を理解してください。',
-        ],
-        subsections: [
-          {
-            title: 'DeepSeek API — GDPRワークフローでは正当化が難しい（当サイトの評価）',
-            text: '当サイトの評価では、DeepSeekのホスト型APIは、ここで比較した選択肢の中で最もリスクが高くなります。理由は次のとおりです。（1）EU外で運用されるホスト型APIは移転に関する論点を生じさせるため、提供者の最新のプライバシーポリシーとデータ処理条件を確認する必要がある。（2）EUは中国に対する十分性認定を出しておらず、SCCが有効となるのは、移転先の法律がSCCを損なわないことをTIAで示せる場合のみだが、ここではその立証が極めて難しい。プロンプトにEU居住者の個人データが含まれる場合、ホスト型APIの利用は第44条に基づく有効な移転根拠を欠く可能性が高くなります。DeepSeekのオープンウェイトをローカルで実行する場合の移転リスクは、他のローカルモデルと同様に低くなりますが、モデルのライセンスと自社のセキュリティ体制は確認してください。',
-          },
-          {
-            title: 'Claude API — 中程度リスク、移転手段で管理可能',
-            text: 'AnthropicのDPAはSCCを組み込み、Anthropicを処理者と位置づけているため、文書化した移転手段と転送影響評価があれば、Claude APIはGDPRの下で利用できます。Anthropic自身のAPIが提供する推論地域は、グローバル（既定）と米国の2つだけで、EU限定のオプションはありません。保存時のワークスペースデータも現時点では米国のみです（[Anthropicのデータレジデンシーに関するドキュメント](https://platform.claude.com/docs/en/manage-claude/data-residency)）。EU内のみでの処理が必要な組織は、Amazon BedrockまたはGoogle Vertex AIのEUリージョン経由でClaudeを利用できます。この場合、所在地はクラウド事業者の契約とエンドポイントの選択で決まります。機微性の高いデータ（健康、金融、生体情報）には、ローカルデプロイが引き続きより安全な選択肢です。',
-          },
-          {
-            title: 'GPT-6 Luna API — 中程度リスク、EU Projectなら低減',
-            text: 'OpenAIはデータ処理付則（DPA）を提供しており、対象のAPI顧客にはヨーロッパのデータレジデンシーも提供しています。リージョンにヨーロッパを指定して作成した新規Projectは、データ保持ゼロでリージョン内で処理されます（[OpenAIの発表](https://openai.com/index/introducing-data-residency-in-europe/)）。既存のProjectは変換できないため、新規Projectを作成して移行します。EU Projectを使わない場合、リクエストは既定で米国で処理され、EU-米国データプライバシーフレームワークまたはSCCに加え、転送影響評価が必要です。いずれの場合も、DPA、法的根拠、リスク評価がカバーしていない限り、健康、金融、生体、遺伝に関するデータの送信は避けてください。',
-          },
-          {
-            title: 'Llama 4 Scout（ローカル）— 最低リスク、ただしハードウェア負荷が大きい',
-            text: 'LlamaのウェイトはMetaのコミュニティライセンスの下で公開されており、商用展開の前に確認すべき利用条件があります。Llamaをローカルで実行することは、（1）第44条の移転がない、（2）データ保持をすべて自社で管理できる、（3）SCCもTIAも不要、（4）第25条のデザインによるプライバシーを示しやすい、ということを意味します。Llama 4 Scoutは1,090億パラメータのMixture-of-Expertsモデルで、4ビットのウェイトに約55〜60 GB必要です。そのため80 GBのGPU 1枚以上を想定し、長いコンテキスト用の追加メモリも見込んでください。より小型のオープンモデルであれば、一般消費者向けハードウェアに収まります。',
-          },
-          {
-            title: 'Qwen3.8-27B（ローカル）— 最低リスク、移転なし',
-            text: 'Qwen3.8-27BはApache 2.0の下で公開されているオープンウェイトモデルです。ローカルで実行すれば、第44条の移転がなく、保持を完全に自社で管理でき、SCCもTIAも不要です。量子化すれば通常24 GBのGPUに収まるため、Llama 4 Scoutよりはるかに導入しやすくなります。12〜16 GBのカードには、より軽量なQwen3 14Bが引き続き選択肢です。Qwenファミリー内でライセンスは異なり（Alibabaの最大級のフラッグシップウェイトは別の条件）、実際に導入するモデルのモデルカードでライセンスを確認してください。ローカルで実行するQwenのウェイトは、Alibaba Cloudのホスト型APIとは別物であり、後者は別途、移転の評価が必要です。',
-          },
+          '### DeepSeek API — GDPRワークフローでは正当化が難しい（当サイトの評価）',
+          '当サイトの評価では、DeepSeekのホスト型APIは、ここで比較した選択肢の中で最もリスクが高くなります。理由は次のとおりです。（1）EU外で運用されるホスト型APIは移転に関する論点を生じさせるため、提供者の最新のプライバシーポリシーとデータ処理条件を確認する必要がある。（2）EUは中国に対する十分性認定を出しておらず、SCCが有効となるのは、移転先の法律がSCCを損なわないことをTIAで示せる場合のみだが、ここではその立証が極めて難しい。プロンプトにEU居住者の個人データが含まれる場合、ホスト型APIの利用は第44条に基づく有効な移転根拠を欠く可能性が高くなります。DeepSeekのオープンウェイトをローカルで実行する場合の移転リスクは、他のローカルモデルと同様に低くなりますが、モデルのライセンスと自社のセキュリティ体制は確認してください。',
+          '### Claude API — 中程度リスク、移転手段で管理可能',
+          'AnthropicのDPAはSCCを組み込み、Anthropicを処理者と位置づけているため、文書化した移転手段と転送影響評価があれば、Claude APIはGDPRの下で利用できます。Anthropic自身のAPIが提供する推論地域は、グローバル（既定）と米国の2つだけで、EU限定のオプションはありません。保存時のワークスペースデータも現時点では米国のみです（[Anthropicのデータレジデンシーに関するドキュメント](https://platform.claude.com/docs/en/manage-claude/data-residency)）。EU内のみでの処理が必要な組織は、Amazon BedrockまたはGoogle Vertex AIのEUリージョン経由でClaudeを利用できます。この場合、所在地はクラウド事業者の契約とエンドポイントの選択で決まります。機微性の高いデータ（健康、金融、生体情報）には、ローカルデプロイが引き続きより安全な選択肢です。',
+          '### GPT-6 Luna API — 中程度リスク、EU Projectなら低減',
+          'OpenAIはデータ処理付則（DPA）を提供しており、対象のAPI顧客にはヨーロッパのデータレジデンシーも提供しています。リージョンにヨーロッパを指定して作成した新規Projectは、データ保持ゼロでリージョン内で処理されます（[OpenAIの発表](https://openai.com/index/introducing-data-residency-in-europe/)）。既存のProjectは変換できないため、新規Projectを作成して移行します。EU Projectを使わない場合、リクエストは既定で米国で処理され、EU-米国データプライバシーフレームワークまたはSCCに加え、転送影響評価が必要です。いずれの場合も、DPA、法的根拠、リスク評価がカバーしていない限り、健康、金融、生体、遺伝に関するデータの送信は避けてください。',
+          '### Llama 4 Scout（ローカル）— 最低リスク、ただしハードウェア負荷が大きい',
+          'LlamaのウェイトはMetaのコミュニティライセンスの下で公開されており、商用展開の前に確認すべき利用条件があります。Llamaをローカルで実行することは、（1）第44条の移転がない、（2）データ保持をすべて自社で管理できる、（3）SCCもTIAも不要、（4）第25条のデザインによるプライバシーを示しやすい、ということを意味します。Llama 4 Scoutは1,090億パラメータのMixture-of-Expertsモデルで、4ビットのウェイトに約55〜60 GB必要です。そのため80 GBのGPU 1枚以上を想定し、長いコンテキスト用の追加メモリも見込んでください。より小型のオープンモデルであれば、一般消費者向けハードウェアに収まります。EUの読者への重要な注意：[MetaのLlama 4利用ポリシー](https://raw.githubusercontent.com/meta-llama/llama-models/main/models/llama4/USE_POLICY.md)では、Scoutを含むマルチモーダルモデルのライセンスは、EUに居住する個人やEUに主たる事業所を置く企業には付与されません。',
+          '### Qwen3.8-27B（ローカル）— 最低リスク、移転なし',
+          'Qwen3.8-27BはApache 2.0の下で公開されているオープンウェイトモデルです。ローカルで実行すれば、第44条の移転がなく、保持を完全に自社で管理でき、SCCもTIAも不要です。量子化すれば通常24 GBのGPUに収まるため、Llama 4 Scoutよりはるかに導入しやすくなります。12〜16 GBのカードには、より軽量なQwen3 14Bが引き続き選択肢です。Qwenファミリー内でライセンスは異なり（Alibabaの最大級のフラッグシップウェイトは別の条件）、実際に導入するモデルのモデルカードでライセンスを確認してください。ローカルで実行するQwenのウェイトは、Alibaba Cloudのホスト型APIとは別物であり、後者は別途、移転の評価が必要です。',
         ],
       },
       orgStacks: {
@@ -1146,24 +964,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '組織タイプ別の推奨スタック',
         content: [
           '正しいLLMスタックは、組織のデータセンシティビティ、予算、および規制スタンスに依存します。これらの推奨事項を調達判断の出発点として活用してください。',
-        ],
-        subsections: [
-          {
-            title: '初期段階のスタートアップ（規制圧力が低い）',
-            text: 'ベンダーのDPAを結んだうえでClaudeまたはOpenAIのAPIを使い、顧客がEU内での処理を求める場合はOpenAIのEU ProjectやEUクラウドリージョンを優先してください。理由：どちらも本番運用に耐え、運用負荷が低く、SCCやデータプライバシーフレームワークは米国拠点のAIベンダーでは標準的だからです。実験的な利用なら、費用は通常月額数ドルです。データの機微性が低い（匿名の利用パターン、一般的なビジネスロジック）間は、リスクは許容できます。ヘルスケアやフィンテックに事業を広げる場合は、Qwen3.8-27Bなどのローカルモデルへ移行してください。',
-          },
-          {
-            title: '従業員/顧客データを持つ中小企業（規制圧力が中程度）',
-            text: 'Qwen3.8-27B（小型のカードならQwen3 14B）をローカルで使ってください。理由：従業員名簿、顧客の連絡先、取引履歴などの個人データを扱うため、移転ゼロの構成にすれば移転の論点そのものがなくなります。24 GBのGPU 1枚でQwen3.8-27Bの量子化版が動き、12 GBのGPUならQwen3 14BをQ4で動かせます。ハードウェアは一度きりの費用と電気代で済みます。Ollamaなら、セットアップは通常1時間未満です。適法な根拠、処理記録、セキュリティ対策は引き続き必要ですが、SCC、TIA、ベンダーとのDPA交渉は不要です。',
-          },
-          {
-            title: 'エンタープライズ（規制圧力が高い：ヘルスケア、フィンテック、法律）',
-            text: 'エアギャップ構成のマルチGPUによるローカルデプロイを使ってください。理由：機微性の高いデータには、最も堅牢な構成が求められます。GPUを複数使えば、Llama 4 Scoutやより大きなQwen系など、大型のオープンウェイトモデルを低遅延で実行できます。エアギャップとは、推論クラスターが外向きのインターネットに接続されないことで、外向きのネットワーク接続というプロンプトの流出経路をなくせます。数万ドル規模のハードウェア費用と、1〜2週間のインフラ作業を見込んでください。これは第32条（セキュリティ）と、アクセスログによる第30条の監査証跡を支えます。',
-          },
-          {
-            title: '既存の法的合意を持つ組織（特殊ケース）',
-            text: 'AnthropicまたはOpenAIとのデータ処理付則（DPA）がすでにある場合は、それを基盤にしてください。ローカルデプロイへの切り替えは、既存の合意を拡張するよりコストが高くなることが多く、SCCまたはデータプライバシーフレームワークの対象となる現行のDPAと、完了済みのTIAがあれば、リスクは管理可能です。決定の前に法務チームと確認し、係属中のデータプライバシーフレームワークの控訴審で米国への移転根拠が変わった場合は、取り決めを再確認してください。',
-          },
+          '### 初期段階のスタートアップ（規制圧力が低い）',
+          'ベンダーのDPAを結んだうえでClaudeまたはOpenAIのAPIを使い、顧客がEU内での処理を求める場合はOpenAIのEU ProjectやEUクラウドリージョンを優先してください。理由：どちらも本番運用に耐え、運用負荷が低く、SCCやデータプライバシーフレームワークは米国拠点のAIベンダーでは標準的だからです。実験的な利用なら、費用は通常月額数ドルです。データの機微性が低い（匿名の利用パターン、一般的なビジネスロジック）間は、リスクは許容できます。ヘルスケアやフィンテックに事業を広げる場合は、Qwen3.8-27Bなどのローカルモデルへ移行してください。',
+          '### 従業員/顧客データを持つ中小企業（規制圧力が中程度）',
+          'Qwen3.8-27B（小型のカードならQwen3 14B）をローカルで使ってください。理由：従業員名簿、顧客の連絡先、取引履歴などの個人データを扱うため、移転ゼロの構成にすれば移転の論点そのものがなくなります。24 GBのGPU 1枚でQwen3.8-27Bの量子化版が動き、12 GBのGPUならQwen3 14BをQ4で動かせます。ハードウェアは一度きりの費用と電気代で済みます。Ollamaなら、セットアップは通常1時間未満です。適法な根拠、処理記録、セキュリティ対策は引き続き必要ですが、SCC、TIA、ベンダーとのDPA交渉は不要です。',
+          '### エンタープライズ（規制圧力が高い：ヘルスケア、フィンテック、法律）',
+          'エアギャップ構成のマルチGPUによるローカルデプロイを使ってください。理由：機微性の高いデータには、最も堅牢な構成が求められます。GPUを複数使えば、Llama 4 Scoutやより大きなQwen系など、大型のオープンウェイトモデルを低遅延で実行できます。エアギャップとは、推論クラスターが外向きのインターネットに接続されないことで、外向きのネットワーク接続というプロンプトの流出経路をなくせます。数万ドル規模のハードウェア費用と、1〜2週間のインフラ作業を見込んでください。これは第32条（セキュリティ）と、アクセスログによる第30条の監査証跡を支えます。',
+          '### 既存の法的合意を持つ組織（特殊ケース）',
+          'AnthropicまたはOpenAIとのデータ処理付則（DPA）がすでにある場合は、それを基盤にしてください。ローカルデプロイへの切り替えは、既存の合意を拡張するよりコストが高くなることが多く、SCCまたはデータプライバシーフレームワークの対象となる現行のDPAと、完了済みのTIAがあれば、リスクは管理可能です。決定の前に法務チームと確認し、係属中のデータプライバシーフレームワークの控訴審で米国への移転根拠が変わった場合は、取り決めを再確認してください。',
         ],
       },
       faq: {
@@ -1230,7 +1038,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     seoTitle: 'GDPR 风险矩阵: LLM 比较 Qwen DeepSeek Llama Claude | PromptQuorum',
     metaDescription: 'LLM的GDPR风险比较: 我们的评估：DeepSeek API（风险最高）、Qwen本地（风险最低）、Llama本地、Claude/GPT API（中等风险）。按数据驻留、管辖权、ToS和SCC要求的风险矩阵。',
     publishDate: '2026-05-22',
-    dateModified: '2026-11-09',
+    dateModified: '2026-12-13',
     readTime: '8分钟阅读',
     educationalLevel: 'Advanced',
     audience: '在专有LLM与开放权重LLM之间做选择的首席信息安全官、采购团队和合规官员',
@@ -1262,27 +1070,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '面向LLM的四个GDPR风险向量',
         content: [
           '并非所有LLM部署方式承担相同的GDPR风险。使用LLM的法律和运营风险由四个独立因素决定：',
+          '### 数据驻留',
+          '模型服务器物理所在地。如果服务器位于欧盟境内，且模型提供商以合同形式承诺将您的数据保留在欧盟境内，数据驻留风险较低。如果服务器位于欧盟境外且没有SCC，数据驻留风险较高。',
+          '### 训练数据管辖权',
+          '哪个国家的法律管辖训练数据以及提供商保留数据的权利。美国数据法（SCA、CLOUD Act、FISA 702）允许执法机构访问。欧盟数据在GDPR和电子隐私指令下持续受到保护。',
+          '### ToS数据保留',
+          '服务条款对推理完成后保留您的数据是怎么规定的？托管服务提供商的服务条款和隐私政策通常允许将提示词保留一段时间，或在法律要求时予以披露，因此请核对各提供商当前的政策。在本地运行 Qwen 和 Llama 时，模型许可证仍然适用，但没有托管提供商的条款约束数据保留——由您自己控制。',
+          '### SCC/TIA要求',
+          '任何将欧盟个人数据转移到欧盟境外的行为，都需要第五章规定的转移机制：充分性认定（例如适用于已认证美国公司的欧美数据隐私框架（DPF）），或标准合同条款（SCC）加转移影响评估（TIA）。欧盟普通法院已于2025年9月支持该数据隐私框架，但上诉（案件C-703/25 P）仍在欧盟法院审理中，因此SCC仍是备选方案。云API需要这些；本地模型不需要。',
         ],
         callouts: [
           { type: 'note', text: '本比较仅为一般性信息和PromptQuorum自己的评估，不构成法律意见。具体部署是否符合GDPR取决于您的实际情况和配置；请咨询您的数据保护官或有资质的律师。' },
-        ],
-        subsections: [
-          {
-            title: '数据驻留',
-            text: '模型服务器物理所在地。如果服务器位于欧盟境内，且模型提供商以合同形式承诺将您的数据保留在欧盟境内，数据驻留风险较低。如果服务器位于欧盟境外且没有SCC，数据驻留风险较高。',
-          },
-          {
-            title: '训练数据管辖权',
-            text: '哪个国家的法律管辖训练数据以及提供商保留数据的权利。美国数据法（CFAA、SCA）允许执法机构访问。欧盟数据在GDPR和电子隐私指令下持续受到保护。',
-          },
-          {
-            title: 'ToS数据保留',
-            text: '服务条款对推理完成后保留您的数据是怎么规定的？托管服务提供商的服务条款和隐私政策通常允许将提示词保留一段时间，或在法律要求时予以披露，因此请核对各提供商当前的政策。本地运行的Qwen和Llama没有ToS——保留期限由您自己控制。',
-          },
-          {
-            title: 'SCC/TIA要求',
-            text: '任何将欧盟个人数据转移到欧盟境外的行为，都需要第五章规定的转移机制：充分性认定（例如适用于已认证美国公司的欧美数据隐私框架（DPF）），或标准合同条款（SCC）加转移影响评估（TIA）。欧盟普通法院已于2025年9月支持该数据隐私框架，但上诉（案件C-703/25 P）仍在欧盟法院审理中，因此SCC仍是备选方案。云API需要这些；本地模型不需要。',
-          },
         ],
       },
       riskMatrix: {
@@ -1307,28 +1105,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '模型裁定和推荐用法',
         content: [
           '使用本部分理解每个部署对于您的GDPR合规态势何时合适。',
-        ],
-        subsections: [
-          {
-            title: 'DeepSeek API——GDPR工作流中难以自圆其说（我们的评估）',
-            text: '在我们的评估中，在本文比较的方案中，DeepSeek托管API风险最高，原因是：（1）在欧盟境外运营的托管API会引发转移方面的问题，需要核对提供商当前的隐私政策和数据处理条款；（2）欧盟没有针对中国的充分性认定，只有当转移影响评估（TIA）能证明目的地法律不会削弱SCC的保护时，SCC才有帮助，而此处极难证明。如果提示词包含欧盟居民的个人数据，使用托管API很可能缺乏有效的第44条转移依据。本地运行DeepSeek开放权重与其他本地模型一样，转移风险较低；请核对模型许可证和您自己的安全配置。',
-          },
-          {
-            title: 'Claude API——中等风险，配合转移机制可管理',
-            text: 'Anthropic的DPA纳入了SCC，并将Anthropic列为处理者，因此在有书面转移机制和转移影响评估（TIA）的前提下，可以在GDPR下使用Claude API。Anthropic官方API只提供两种推理地域：全球（默认）和美国，没有欧盟专属选项，工作区静态数据目前仅存放在美国（[Anthropic数据驻留文档](https://platform.claude.com/docs/en/manage-claude/data-residency)）。需要仅在欧盟境内处理的组织，可以通过Amazon Bedrock或Google Vertex AI选择欧盟区域使用Claude，驻留位置由云服务商的合同和端点选择决定。对于高敏感数据（健康、财务、生物识别），本地部署仍是更稳妥的选择。',
-          },
-          {
-            title: 'GPT-6 Luna API——中等风险，使用欧盟Project可降低',
-            text: 'OpenAI提供数据处理附录（DPA），并为符合条件的API客户提供欧洲数据驻留：以欧洲为区域新建的Project将在区域内处理，且零数据保留（[OpenAI公告](https://openai.com/index/introducing-data-residency-in-europe/)）。现有Project无法转换，需通过新建Project来迁移。没有欧盟Project时，请求默认在美国处理，需要欧美数据隐私框架（DPF）或SCC，外加转移影响评估（TIA）。无论哪种方式，都应避免发送健康、财务、生物识别或基因数据，除非您的DPA、法律依据和风险评估已涵盖这些数据。',
-          },
-          {
-            title: 'Llama 4 Scout（本地）——风险最低，但硬件要求高',
-            text: 'Llama权重依据Meta社区许可证开放，该许可证附带使用条件，商业部署前请先核对。在本地运行Llama意味着：（1）无第44条转移；（2）您控制所有数据保留；（3）无需SCC或TIA；（4）更容易证明符合第25条规定的设计中的隐私保护。Llama 4 Scout是1090亿参数的混合专家模型：其4-bit权重约需55–60 GB，因此请规划单张80 GB GPU或更多，长上下文还需额外内存。较小的开放模型可在消费级硬件上运行。',
-          },
-          {
-            title: 'Qwen3.8-27B（本地）——风险最低，无转移',
-            text: 'Qwen3.8-27B是依据Apache 2.0发布的开放权重模型。本地运行意味着无第44条转移、完全控制数据保留，且无需SCC或TIA。量化后通常可放入24 GB GPU，部署起来比Llama 4 Scout容易得多。Qwen3 14B仍是12–16 GB显卡的较轻量选择。Qwen系列内部许可证各不相同（阿里巴巴最大的旗舰权重采用不同条款），因此请在所部署模型的模型卡上确认许可证。本地运行Qwen权重不同于阿里云托管API，后者需要单独的转移评估。',
-          },
+          '### DeepSeek API——GDPR工作流中难以自圆其说（我们的评估）',
+          '在我们的评估中，在本文比较的方案中，DeepSeek托管API风险最高，原因是：（1）在欧盟境外运营的托管API会引发转移方面的问题，需要核对提供商当前的隐私政策和数据处理条款；（2）欧盟没有针对中国的充分性认定，只有当转移影响评估（TIA）能证明目的地法律不会削弱SCC的保护时，SCC才有帮助，而此处极难证明。如果提示词包含欧盟居民的个人数据，使用托管API很可能缺乏有效的第44条转移依据。本地运行DeepSeek开放权重与其他本地模型一样，转移风险较低；请核对模型许可证和您自己的安全配置。',
+          '### Claude API——中等风险，配合转移机制可管理',
+          'Anthropic的DPA纳入了SCC，并将Anthropic列为处理者，因此在有书面转移机制和转移影响评估（TIA）的前提下，可以在GDPR下使用Claude API。Anthropic官方API只提供两种推理地域：全球（默认）和美国，没有欧盟专属选项，工作区静态数据目前仅存放在美国（[Anthropic数据驻留文档](https://platform.claude.com/docs/en/manage-claude/data-residency)）。需要仅在欧盟境内处理的组织，可以通过Amazon Bedrock或Google Vertex AI选择欧盟区域使用Claude，驻留位置由云服务商的合同和端点选择决定。对于高敏感数据（健康、财务、生物识别），本地部署仍是更稳妥的选择。',
+          '### GPT-6 Luna API——中等风险，使用欧盟Project可降低',
+          'OpenAI提供数据处理附录（DPA），并为符合条件的API客户提供欧洲数据驻留：以欧洲为区域新建的Project将在区域内处理，且零数据保留（[OpenAI公告](https://openai.com/index/introducing-data-residency-in-europe/)）。现有Project无法转换，需通过新建Project来迁移。没有欧盟Project时，请求默认在美国处理，需要欧美数据隐私框架（DPF）或SCC，外加转移影响评估（TIA）。无论哪种方式，都应避免发送健康、财务、生物识别或基因数据，除非您的DPA、法律依据和风险评估已涵盖这些数据。',
+          '### Llama 4 Scout（本地）——风险最低，但硬件要求高',
+          'Llama权重依据Meta社区许可证开放，该许可证附带使用条件，商业部署前请先核对。在本地运行Llama意味着：（1）无第44条转移；（2）您控制所有数据保留；（3）无需SCC或TIA；（4）更容易证明符合第25条规定的设计中的隐私保护。Llama 4 Scout是1090亿参数的混合专家模型：其4-bit权重约需55–60 GB，因此请规划单张80 GB GPU或更多，长上下文还需额外内存。较小的开放模型可在消费级硬件上运行。欧盟读者请注意：[Meta 的 Llama 4 使用政策](https://raw.githubusercontent.com/meta-llama/llama-models/main/models/llama4/USE_POLICY.md)规定，包括 Scout 在内的多模态模型许可不授予住所在欧盟的个人或主要营业地在欧盟的公司。',
+          '### Qwen3.8-27B（本地）——风险最低，无转移',
+          'Qwen3.8-27B是依据Apache 2.0发布的开放权重模型。本地运行意味着无第44条转移、完全控制数据保留，且无需SCC或TIA。量化后通常可放入24 GB GPU，部署起来比Llama 4 Scout容易得多。Qwen3 14B仍是12–16 GB显卡的较轻量选择。Qwen系列内部许可证各不相同（阿里巴巴最大的旗舰权重采用不同条款），因此请在所部署模型的模型卡上确认许可证。本地运行Qwen权重不同于阿里云托管API，后者需要单独的转移评估。',
         ],
       },
       orgStacks: {
@@ -1336,24 +1122,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '按组织类型推荐的堆栈',
         content: [
           '正确的LLM堆栈取决于您组织的数据敏感性、预算和监管态势。请将这些建议作为采购决策的起点。',
-        ],
-        subsections: [
-          {
-            title: '早期初创公司（监管压力低）',
-            text: '在供应商DPA下使用Claude或OpenAI API，若客户要求欧盟境内处理，优先选择OpenAI欧盟Project或欧盟云区域。理由：两者都可用于生产环境且运维开销低，而SCC或欧美数据隐私框架（DPF）是美国AI供应商的通行做法。实验性使用通常每月只需几美元。只要数据敏感性较低（匿名使用模式、通用业务逻辑），风险是可接受的。如果业务拓展到医疗保健或金融科技领域，请迁移到Qwen3.8-27B这类本地模型。',
-          },
-          {
-            title: '拥有员工/客户数据的中小企业（监管压力中等）',
-            text: '在本地使用Qwen3.8-27B（显卡较小时用Qwen3 14B）。理由：您处理个人数据（员工名册、客户联系信息、交易记录），零转移架构可以彻底消除转移问题。单张24 GB GPU即可运行量化后的Qwen3.8-27B；12 GB GPU可运行Q4的Qwen3 14B。硬件是一次性成本，外加电费。使用Ollama设置通常不到一小时。您仍需具备合法性依据、处理记录和安全措施，但无需SCC、TIA，也无需与供应商谈判DPA。',
-          },
-          {
-            title: '企业（监管压力高：医疗保健、金融科技、法律）',
-            text: '使用多GPU本地部署并采用气隙。理由：高敏感数据需要最强的架构。多张GPU让您能以更低延迟运行更大的开放权重模型，例如Llama 4 Scout或更大的Qwen变体。气隙意味着推理集群没有任何对外互联网访问，这就去除了提示词经由对外网络连接离开集群的途径。请预留数万美元的硬件预算和一到两周的基础设施工作。这有助于满足第32条（安全性），并通过访问日志形成第30条要求的审计跟踪。',
-          },
-          {
-            title: '已有法律协议的组织（特殊情况）',
-            text: '如果您已经与Anthropic或OpenAI签有数据处理附录（DPA），请在此基础上推进。切换到本地部署的成本往往高于扩展现有协议，而包含SCC或欧美数据隐私框架（DPF）覆盖并已完成TIA的现行DPA，可使风险保持可控。请在决定前与法务团队一起审查，如果待决的数据隐私框架上诉改变了美国转移依据，请重新核查相关安排。',
-          },
+          '### 早期初创公司（监管压力低）',
+          '在供应商DPA下使用Claude或OpenAI API，若客户要求欧盟境内处理，优先选择OpenAI欧盟Project或欧盟云区域。理由：两者都可用于生产环境且运维开销低，而SCC或欧美数据隐私框架（DPF）是美国AI供应商的通行做法。实验性使用通常每月只需几美元。只要数据敏感性较低（匿名使用模式、通用业务逻辑），风险是可接受的。如果业务拓展到医疗保健或金融科技领域，请迁移到Qwen3.8-27B这类本地模型。',
+          '### 拥有员工/客户数据的中小企业（监管压力中等）',
+          '在本地使用Qwen3.8-27B（显卡较小时用Qwen3 14B）。理由：您处理个人数据（员工名册、客户联系信息、交易记录），零转移架构可以彻底消除转移问题。单张24 GB GPU即可运行量化后的Qwen3.8-27B；12 GB GPU可运行Q4的Qwen3 14B。硬件是一次性成本，外加电费。使用Ollama设置通常不到一小时。您仍需具备合法性依据、处理记录和安全措施，但无需SCC、TIA，也无需与供应商谈判DPA。',
+          '### 企业（监管压力高：医疗保健、金融科技、法律）',
+          '使用多GPU本地部署并采用气隙。理由：高敏感数据需要最强的架构。多张GPU让您能以更低延迟运行更大的开放权重模型，例如Llama 4 Scout或更大的Qwen变体。气隙意味着推理集群没有任何对外互联网访问，这就去除了提示词经由对外网络连接离开集群的途径。请预留数万美元的硬件预算和一到两周的基础设施工作。这有助于满足第32条（安全性），并通过访问日志形成第30条要求的审计跟踪。',
+          '### 已有法律协议的组织（特殊情况）',
+          '如果您已经与Anthropic或OpenAI签有数据处理附录（DPA），请在此基础上推进。切换到本地部署的成本往往高于扩展现有协议，而包含SCC或欧美数据隐私框架（DPF）覆盖并已完成TIA的现行DPA，可使风险保持可控。请在决定前与法务团队一起审查，如果待决的数据隐私框架上诉改变了美国转移依据，请重新核查相关安排。',
         ],
       },
       faq: {
@@ -1420,7 +1196,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     seoTitle: 'Matriz de risco GDPR: Qwen, DeepSeek, Llama e Claude',
     metaDescription: 'Comparação de riscos de LLMs sob GDPR/LGPD: Nossa avaliação: DeepSeek API (maior risco), Qwen local (menor risco), Llama local e Claude/GPT API (risco médio). Matriz por residência de dados.',
     publishDate: '2026-05-22',
-    dateModified: '2026-11-09',
+    dateModified: '2026-12-13',
     readTime: '8 min de leitura',
     educationalLevel: 'Advanced',
     audience: 'CISOs, equipes de compras e responsáveis por conformidade que escolhem entre LLMs proprietários e de pesos abertos',
@@ -1464,27 +1240,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Quatro vetores de risco GDPR para LLMs',
         content: [
           'Nem toda implantação de LLM carrega o mesmo risco de GDPR. O risco jurídico e operacional de usar um LLM é determinado por quatro fatores independentes:',
+          '### Residência de dados',
+          'Onde os servidores do modelo ficam fisicamente. Se os servidores estão na UE e o provedor se compromete contratualmente a manter seus dados na UE, o risco de residência de dados é baixo. Se os servidores estão fora da UE sem SCC, o risco é alto. Para organizações no Brasil, a LGPD (Lei nº 13.709/2018) impõe requisitos equivalentes de base legal e de transferência internacional de dados (art. 33), fiscalizados pela ANPD.',
+          '### Jurisdição dos dados de treinamento',
+          'Quais leis de país regem os dados de treinamento e o direito do provedor de retê-los. A lei de dados dos EUA (SCA, CLOUD Act, FISA 702) permite o acesso das autoridades. Os dados da UE permanecem protegidos pelo GDPR e pela Diretiva ePrivacy; os dados no Brasil são regidos pela LGPD.',
+          '### Retenção de dados nos ToS',
+          'O que os Termos de Serviço dizem sobre guardar seus dados depois que a inferência termina? Os termos e as políticas de privacidade dos provedores hospedados costumam permitir reter os prompts por algum tempo ou divulgá-los quando a lei exigir, então verifique a política vigente de cada provedor. Com Qwen e Llama executados localmente, a licença do modelo continua valendo, mas nenhum termo de provedor hospedado rege a retenção — você a controla.',
+          '### Exigência de SCC / TIA',
+          'Qualquer transferência de dados pessoais da UE para fora da UE exige um mecanismo de transferência do Capítulo V: uma decisão de adequação (como o EU-US Data Privacy Framework para empresas americanas certificadas) ou Cláusulas Contratuais Padrão (SCCs) mais uma Avaliação de Impacto da Transferência (TIA). O Data Privacy Framework foi confirmado pelo Tribunal Geral da UE em setembro de 2025, mas o recurso (Processo C-703/25 P) está pendente no Tribunal de Justiça, então as SCCs continuam como alternativa. As APIs em nuvem exigem isso; os modelos locais, não.',
         ],
         callouts: [
           { type: 'note', text: 'Esta comparação é informação geral e a avaliação própria da PromptQuorum, não aconselhamento jurídico. Se uma implantação específica cumpre o GDPR depende dos seus fatos e da sua configuração; consulte seu encarregado de proteção de dados ou um advogado qualificado.' },
-        ],
-        subsections: [
-          {
-            title: 'Residência de dados',
-            text: 'Onde os servidores do modelo ficam fisicamente. Se os servidores estão na UE e o provedor se compromete contratualmente a manter seus dados na UE, o risco de residência de dados é baixo. Se os servidores estão fora da UE sem SCC, o risco é alto. Para organizações no Brasil, a LGPD (Lei nº 13.709/2018) impõe requisitos equivalentes de base legal e de transferência internacional de dados (art. 33), fiscalizados pela ANPD.',
-          },
-          {
-            title: 'Jurisdição dos dados de treinamento',
-            text: 'Quais leis de país regem os dados de treinamento e o direito do provedor de retê-los. A lei de dados dos EUA (CFAA, SCA) permite o acesso das autoridades. Os dados da UE permanecem protegidos pelo GDPR e pela Diretiva ePrivacy; os dados no Brasil são regidos pela LGPD.',
-          },
-          {
-            title: 'Retenção de dados nos ToS',
-            text: 'O que os Termos de Serviço dizem sobre guardar seus dados depois que a inferência termina? Os termos e as políticas de privacidade dos provedores hospedados costumam permitir reter os prompts por algum tempo ou divulgá-los quando a lei exigir, então verifique a política vigente de cada provedor. Qwen e Llama executados localmente não têm ToS — você controla a retenção.',
-          },
-          {
-            title: 'Exigência de SCC / TIA',
-            text: 'Qualquer transferência de dados pessoais da UE para fora da UE exige um mecanismo de transferência do Capítulo V: uma decisão de adequação (como o EU-US Data Privacy Framework para empresas americanas certificadas) ou Cláusulas Contratuais Padrão (SCCs) mais uma Avaliação de Impacto da Transferência (TIA). O Data Privacy Framework foi confirmado pelo Tribunal Geral da UE em setembro de 2025, mas o recurso (Processo C-703/25 P) está pendente no Tribunal de Justiça, então as SCCs continuam como alternativa. As APIs em nuvem exigem isso; os modelos locais, não.',
-          },
         ],
       },
       riskMatrix: {
@@ -1509,28 +1275,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Veredito por modelo e uso recomendado',
         content: [
           'Use esta seção para entender quando cada implantação é apropriada para a sua postura de conformidade com GDPR.',
-        ],
-        subsections: [
-          {
-            title: 'DeepSeek API — Difícil de justificar para fluxos de trabalho sob GDPR (nossa avaliação)',
-            text: 'Na nossa avaliação, a API hospedada da DeepSeek apresenta o maior risco entre as opções comparadas aqui porque: (1) APIs hospedadas operadas fora da UE levantam questões de transferência, então verifique a política de privacidade e os termos de tratamento de dados vigentes do provedor; e (2) a UE não tem decisão de adequação para a China, e as SCCs só ajudam se uma Avaliação de Impacto da Transferência conseguir mostrar que a lei do país de destino não as enfraquece, o que aqui é muito difícil de demonstrar. Se os prompts contêm dados pessoais de residentes na UE, o uso da API hospedada provavelmente não tem uma base válida de transferência segundo o Artigo 44. Os pesos abertos da DeepSeek executados localmente têm o mesmo baixo risco de transferência que os demais modelos locais; verifique a licença do modelo e a sua própria configuração de segurança.',
-          },
-          {
-            title: 'Claude API — Risco médio, gerenciável com um mecanismo de transferência',
-            text: 'O DPA da Anthropic incorpora SCCs e a designa como operadora (processor), então a API do Claude pode ser usada sob o GDPR com um mecanismo de transferência documentado e uma Avaliação de Impacto da Transferência. A API própria da Anthropic oferece apenas duas geografias de inferência, global (padrão) e EUA; não há opção exclusiva para a UE, e os dados em repouso do workspace ficam atualmente apenas nos EUA ([documentação de residência de dados da Anthropic](https://platform.claude.com/docs/en/manage-claude/data-residency)). Organizações que precisam de processamento exclusivo na UE podem usar o Claude pelo Amazon Bedrock ou pelo Google Vertex AI com uma região da UE, onde o contrato do provedor de nuvem e a escolha do endpoint determinam a residência. Para dados de alta sensibilidade (saúde, financeiros, biométricos), a implantação local continua sendo a opção mais segura.',
-          },
-          {
-            title: 'GPT-6 Luna API — Risco médio, menor com um Project na UE',
-            text: 'A OpenAI oferece um Adendo de Processamento de Dados (DPA) e, para clientes elegíveis da API, residência de dados europeia: um novo Project criado com a Europa como região é processado na própria região, com retenção zero de dados ([anúncio da OpenAI](https://openai.com/index/introducing-data-residency-in-europe/)). Projects existentes não podem ser convertidos, então migre criando um novo Project. Sem um Project na UE, as requisições são processadas por padrão nos EUA e exigem o EU-US Data Privacy Framework ou SCCs, além de uma Avaliação de Impacto da Transferência. Em qualquer caso, evite enviar dados de saúde, financeiros, biométricos ou genéticos, a menos que seu DPA, sua base legal e sua avaliação de riscos os cubram.',
-          },
-          {
-            title: 'Llama 4 Scout (local) — Menor risco, mas hardware pesado',
-            text: 'Os pesos do Llama são abertos sob a licença comunitária da Meta, que traz condições de uso a conferir antes de uma implantação comercial. Executar o Llama localmente significa: (1) nenhuma transferência do Artigo 44; (2) você controla toda a retenção de dados; (3) nenhuma SCC ou TIA exigida; (4) fica mais fácil demonstrar a privacidade desde a concepção do Artigo 25. O Llama 4 Scout é um modelo mixture-of-experts de 109 bilhões de parâmetros: seus pesos em 4 bits precisam de cerca de 55–60 GB, então planeje uma única GPU de 80 GB ou mais, além de memória extra para contexto longo. Modelos abertos menores cabem em hardware de consumo.',
-          },
-          {
-            title: 'Qwen3.8-27B (local) — Menor risco, sem transferência',
-            text: 'O Qwen3.8-27B é um modelo de pesos abertos lançado sob Apache 2.0. Executá-lo localmente significa nenhuma transferência do Artigo 44, controle total da retenção e nenhuma SCC ou TIA. Quando quantizado, costuma caber em uma GPU de 24 GB, o que o torna muito mais fácil de implantar que o Llama 4 Scout. O Qwen3 14B continua sendo uma opção mais leve para placas de 12–16 GB. A licença varia dentro da família Qwen (os pesos principais maiores da Alibaba usam termos diferentes), então confirme a licença no model card do modelo exato que você vai implantar. Os pesos do Qwen executados localmente são diferentes da API hospedada da Alibaba Cloud, que exige uma avaliação de transferência à parte.',
-          },
+          '### DeepSeek API — Difícil de justificar para fluxos de trabalho sob GDPR (nossa avaliação)',
+          'Na nossa avaliação, a API hospedada da DeepSeek apresenta o maior risco entre as opções comparadas aqui porque: (1) APIs hospedadas operadas fora da UE levantam questões de transferência, então verifique a política de privacidade e os termos de tratamento de dados vigentes do provedor; e (2) a UE não tem decisão de adequação para a China, e as SCCs só ajudam se uma Avaliação de Impacto da Transferência conseguir mostrar que a lei do país de destino não as enfraquece, o que aqui é muito difícil de demonstrar. Se os prompts contêm dados pessoais de residentes na UE, o uso da API hospedada provavelmente não tem uma base válida de transferência segundo o Artigo 44. Os pesos abertos da DeepSeek executados localmente têm o mesmo baixo risco de transferência que os demais modelos locais; verifique a licença do modelo e a sua própria configuração de segurança.',
+          '### Claude API — Risco médio, gerenciável com um mecanismo de transferência',
+          'O DPA da Anthropic incorpora SCCs e a designa como operadora (processor), então a API do Claude pode ser usada sob o GDPR com um mecanismo de transferência documentado e uma Avaliação de Impacto da Transferência. A API própria da Anthropic oferece apenas duas geografias de inferência, global (padrão) e EUA; não há opção exclusiva para a UE, e os dados em repouso do workspace ficam atualmente apenas nos EUA ([documentação de residência de dados da Anthropic](https://platform.claude.com/docs/en/manage-claude/data-residency)). Organizações que precisam de processamento exclusivo na UE podem usar o Claude pelo Amazon Bedrock ou pelo Google Vertex AI com uma região da UE, onde o contrato do provedor de nuvem e a escolha do endpoint determinam a residência. Para dados de alta sensibilidade (saúde, financeiros, biométricos), a implantação local continua sendo a opção mais segura.',
+          '### GPT-6 Luna API — Risco médio, menor com um Project na UE',
+          'A OpenAI oferece um Adendo de Processamento de Dados (DPA) e, para clientes elegíveis da API, residência de dados europeia: um novo Project criado com a Europa como região é processado na própria região, com retenção zero de dados ([anúncio da OpenAI](https://openai.com/index/introducing-data-residency-in-europe/)). Projects existentes não podem ser convertidos, então migre criando um novo Project. Sem um Project na UE, as requisições são processadas por padrão nos EUA e exigem o EU-US Data Privacy Framework ou SCCs, além de uma Avaliação de Impacto da Transferência. Em qualquer caso, evite enviar dados de saúde, financeiros, biométricos ou genéticos, a menos que seu DPA, sua base legal e sua avaliação de riscos os cubram.',
+          '### Llama 4 Scout (local) — Menor risco, mas hardware pesado',
+          'Os pesos do Llama são abertos sob a licença comunitária da Meta, que traz condições de uso a conferir antes de uma implantação comercial. Executar o Llama localmente significa: (1) nenhuma transferência do Artigo 44; (2) você controla toda a retenção de dados; (3) nenhuma SCC ou TIA exigida; (4) fica mais fácil demonstrar a privacidade desde a concepção do Artigo 25. O Llama 4 Scout é um modelo mixture-of-experts de 109 bilhões de parâmetros: seus pesos em 4 bits precisam de cerca de 55–60 GB, então planeje uma única GPU de 80 GB ou mais, além de memória extra para contexto longo. Modelos abertos menores cabem em hardware de consumo. Importante na UE: a [política de uso do Llama 4 da Meta](https://raw.githubusercontent.com/meta-llama/llama-models/main/models/llama4/USE_POLICY.md) não concede a licença dos modelos multimodais, incluindo o Scout, a pessoas domiciliadas nem a empresas com sede principal na UE.',
+          '### Qwen3.8-27B (local) — Menor risco, sem transferência',
+          'O Qwen3.8-27B é um modelo de pesos abertos lançado sob Apache 2.0. Executá-lo localmente significa nenhuma transferência do Artigo 44, controle total da retenção e nenhuma SCC ou TIA. Quando quantizado, costuma caber em uma GPU de 24 GB, o que o torna muito mais fácil de implantar que o Llama 4 Scout. O Qwen3 14B continua sendo uma opção mais leve para placas de 12–16 GB. A licença varia dentro da família Qwen (os pesos principais maiores da Alibaba usam termos diferentes), então confirme a licença no model card do modelo exato que você vai implantar. Os pesos do Qwen executados localmente são diferentes da API hospedada da Alibaba Cloud, que exige uma avaliação de transferência à parte.',
         ],
       },
       orgStacks: {
@@ -1538,24 +1292,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Stack recomendado por tipo de organização',
         content: [
           'O stack de LLM ideal depende da sensibilidade de dados da sua organização, do orçamento e da postura regulatória. Use estas recomendações como ponto de partida para decisões de compra.',
-        ],
-        subsections: [
-          {
-            title: 'Startup em estágio inicial (baixa pressão regulatória)',
-            text: 'Use a API do Claude ou da OpenAI sob o DPA do fornecedor e prefira um Project da OpenAI na UE ou uma região de nuvem da UE se os clientes pedirem processamento na UE. Justificativa: ambas estão prontas para produção, com baixa sobrecarga operacional, e SCCs ou o Data Privacy Framework são padrão para fornecedores de IA sediados nos EUA. O uso experimental costuma custar poucos dólares por mês. O risco é aceitável enquanto os dados forem de baixa sensibilidade (padrões de uso anônimos, lógica de negócio genérica). Se você crescer para saúde ou fintech, migre para um modelo local como o Qwen3.8-27B.',
-          },
-          {
-            title: 'PME com dados de funcionários/clientes (pressão regulatória média)',
-            text: 'Use o Qwen3.8-27B (ou o Qwen3 14B em placas menores) localmente. Justificativa: você lida com dados pessoais (folha de funcionários, contatos de clientes, histórico de transações), então uma arquitetura de zero transferência elimina por completo a questão da transferência. Uma única GPU de 24 GB roda o Qwen3.8-27B quantizado; uma GPU de 12 GB roda o Qwen3 14B em Q4. O hardware é um custo único mais a eletricidade. A configuração com o Ollama costuma levar menos de uma hora. Você ainda precisa de uma base legal, de um registro de tratamento e de medidas de segurança, mas não de SCC, TIA nem negociação de DPA com fornecedor.',
-          },
-          {
-            title: 'Empresa (alta pressão regulatória: saúde, fintech, jurídico)',
-            text: 'Use implantação local multi-GPU com air-gap. Justificativa: dados de alta sensibilidade pedem a arquitetura mais robusta. Várias GPUs permitem rodar modelos de pesos abertos maiores, como o Llama 4 Scout ou variantes maiores do Qwen, com menor latência. Air-gap significa que o cluster de inferência não tem acesso de saída à internet, o que elimina as conexões de saída como via pela qual os prompts poderiam sair do cluster. Reserve dezenas de milhares de dólares para hardware e uma a duas semanas de trabalho de infraestrutura. Isso sustenta o Artigo 32 (segurança) e uma trilha de auditoria do Artigo 30 por meio de logs de acesso.',
-          },
-          {
-            title: 'Organização com acordo jurídico existente (caso especial)',
-            text: 'Se você já tem um Adendo de Processamento de Dados (DPA) com a Anthropic ou a OpenAI, construa sobre ele. Migrar para a implantação local costuma custar mais que ampliar um acordo existente, e um DPA vigente com SCCs ou cobertura do Data Privacy Framework, mais uma TIA concluída, mantém o risco gerenciável. Revise com sua equipe jurídica antes de decidir e reavalie o arranjo se o recurso pendente sobre o Data Privacy Framework mudar a base de transferência para os EUA.',
-          },
+          '### Startup em estágio inicial (baixa pressão regulatória)',
+          'Use a API do Claude ou da OpenAI sob o DPA do fornecedor e prefira um Project da OpenAI na UE ou uma região de nuvem da UE se os clientes pedirem processamento na UE. Justificativa: ambas estão prontas para produção, com baixa sobrecarga operacional, e SCCs ou o Data Privacy Framework são padrão para fornecedores de IA sediados nos EUA. O uso experimental costuma custar poucos dólares por mês. O risco é aceitável enquanto os dados forem de baixa sensibilidade (padrões de uso anônimos, lógica de negócio genérica). Se você crescer para saúde ou fintech, migre para um modelo local como o Qwen3.8-27B.',
+          '### PME com dados de funcionários/clientes (pressão regulatória média)',
+          'Use o Qwen3.8-27B (ou o Qwen3 14B em placas menores) localmente. Justificativa: você lida com dados pessoais (folha de funcionários, contatos de clientes, histórico de transações), então uma arquitetura de zero transferência elimina por completo a questão da transferência. Uma única GPU de 24 GB roda o Qwen3.8-27B quantizado; uma GPU de 12 GB roda o Qwen3 14B em Q4. O hardware é um custo único mais a eletricidade. A configuração com o Ollama costuma levar menos de uma hora. Você ainda precisa de uma base legal, de um registro de tratamento e de medidas de segurança, mas não de SCC, TIA nem negociação de DPA com fornecedor.',
+          '### Empresa (alta pressão regulatória: saúde, fintech, jurídico)',
+          'Use implantação local multi-GPU com air-gap. Justificativa: dados de alta sensibilidade pedem a arquitetura mais robusta. Várias GPUs permitem rodar modelos de pesos abertos maiores, como o Llama 4 Scout ou variantes maiores do Qwen, com menor latência. Air-gap significa que o cluster de inferência não tem acesso de saída à internet, o que elimina as conexões de saída como via pela qual os prompts poderiam sair do cluster. Reserve dezenas de milhares de dólares para hardware e uma a duas semanas de trabalho de infraestrutura. Isso sustenta o Artigo 32 (segurança) e uma trilha de auditoria do Artigo 30 por meio de logs de acesso.',
+          '### Organização com acordo jurídico existente (caso especial)',
+          'Se você já tem um Adendo de Processamento de Dados (DPA) com a Anthropic ou a OpenAI, construa sobre ele. Migrar para a implantação local costuma custar mais que ampliar um acordo existente, e um DPA vigente com SCCs ou cobertura do Data Privacy Framework, mais uma TIA concluída, mantém o risco gerenciável. Revise com sua equipe jurídica antes de decidir e reavalie o arranjo se o recurso pendente sobre o Data Privacy Framework mudar a base de transferência para os EUA.',
         ],
       },
       faq: {
@@ -1636,7 +1380,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     seoTitle: 'GDPR 리스크 매트릭스: Qwen·DeepSeek·Llama·Claude 비교',
     metaDescription: 'LLM GDPR 리스크 비교: 자체 평가: DeepSeek API(최고 위험), Qwen 로컬(최저), Llama 로컬, Claude/GPT API(중간 위험). 데이터 거주지, 관할권, ToS, SCC 요건별 리스크 매트릭스.',
     publishDate: '2026-05-22',
-    dateModified: '2026-11-09',
+    dateModified: '2026-12-13',
     readTime: '8분 읽기',
     educationalLevel: 'Advanced',
     audience: '독점적 LLM과 오픈 웨이트 LLM 중에서 선택하는 CISO, 조달팀, 컴플라이언스 담당자',
@@ -1680,27 +1424,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'LLM의 4가지 GDPR 리스크 벡터',
         content: [
           '모든 LLM 배포가 동일한 GDPR 리스크를 가지는 것은 아닙니다. LLM 사용의 법적·운영적 위험은 네 가지 독립적인 요소에 의해 결정됩니다.',
+          '### 데이터 거주지',
+          '모델 서버가 물리적으로 위치한 곳입니다. 서버가 EU 내에 있고, 모델 제공업체가 계약상으로 데이터를 EU 내에 보관하기로 약정하면 데이터 거주지 위험은 낮습니다. SCC 없이 EU 외부에 서버가 있으면 데이터 거주지 위험은 높습니다.',
+          '### 학습 데이터 관할권',
+          '학습 데이터와 제공업체의 보존 권리를 규율하는 국가의 법률입니다. 미국 데이터법(SCA, CLOUD Act, FISA 702)은 법 집행 기관의 접근을 허용합니다. EU 데이터는 GDPR 및 ePrivacy 지침에 따라 보호됩니다.',
+          '### ToS 데이터 보존',
+          '추론이 완료된 후 데이터를 보관하는 것에 대해 이용약관은 무엇을 말하고 있습니까? 호스팅 제공업체의 이용약관과 개인정보 처리방침은 프롬프트를 일정 기간 보존하거나 법적으로 요구될 때 공개하는 것을 허용하는 경우가 많으므로, 각 제공업체의 최신 정책을 확인하십시오. Qwen과 Llama를 로컬로 실행해도 모델 라이선스는 적용되지만, 보존을 정하는 호스팅 제공업체 약관은 없으며 사용자가 통제합니다.',
+          '### SCC / TIA 요건',
+          'EU 개인정보를 EU 밖으로 이전하려면 제5장의 이전 메커니즘이 필요합니다. 적정성 결정(인증받은 미국 기업에 적용되는 EU-US 데이터 프라이버시 프레임워크(DPF) 등) 또는 표준 계약 조항(SCC)과 이전 영향 평가(TIA)가 그것입니다. DPF는 2025년 9월 EU 일반법원에서 유효하다고 판단되었으나, 항소(사건 C-703/25 P)가 EU 사법재판소에 계류 중이므로 SCC가 여전히 대체 수단입니다. 클라우드 API는 이를 필요로 하지만 로컬 모델은 그렇지 않습니다.',
         ],
         callouts: [
           { type: 'note', text: '이 비교는 일반 정보이자 PromptQuorum의 자체 평가이며 법률 자문이 아닙니다. 특정 배포가 GDPR을 충족하는지는 실제 사실관계와 구성에 따라 달라집니다. 개인정보 보호 책임자 또는 자격 있는 변호사와 상의하십시오.' },
-        ],
-        subsections: [
-          {
-            title: '데이터 거주지',
-            text: '모델 서버가 물리적으로 위치한 곳입니다. 서버가 EU 내에 있고, 모델 제공업체가 계약상으로 데이터를 EU 내에 보관하기로 약정하면 데이터 거주지 위험은 낮습니다. SCC 없이 EU 외부에 서버가 있으면 데이터 거주지 위험은 높습니다.',
-          },
-          {
-            title: '학습 데이터 관할권',
-            text: '학습 데이터와 제공업체의 보존 권리를 규율하는 국가의 법률입니다. 미국 데이터법(CFAA, SCA)은 법 집행 기관의 접근을 허용합니다. EU 데이터는 GDPR 및 ePrivacy 지침에 따라 보호됩니다.',
-          },
-          {
-            title: 'ToS 데이터 보존',
-            text: '추론이 완료된 후 데이터를 보관하는 것에 대해 이용약관은 무엇을 말하고 있습니까? 호스팅 제공업체의 이용약관과 개인정보 처리방침은 프롬프트를 일정 기간 보존하거나 법적으로 요구될 때 공개하는 것을 허용하는 경우가 많으므로, 각 제공업체의 최신 정책을 확인하십시오. Qwen과 Llama를 로컬로 실행하면 ToS가 없으며 보존은 사용자가 통제합니다.',
-          },
-          {
-            title: 'SCC / TIA 요건',
-            text: 'EU 개인정보를 EU 밖으로 이전하려면 제5장의 이전 메커니즘이 필요합니다. 적정성 결정(인증받은 미국 기업에 적용되는 EU-US 데이터 프라이버시 프레임워크(DPF) 등) 또는 표준 계약 조항(SCC)과 이전 영향 평가(TIA)가 그것입니다. DPF는 2025년 9월 EU 일반법원에서 유효하다고 판단되었으나, 항소(사건 C-703/25 P)가 EU 사법재판소에 계류 중이므로 SCC가 여전히 대체 수단입니다. 클라우드 API는 이를 필요로 하지만 로컬 모델은 그렇지 않습니다.',
-          },
         ],
       },
       riskMatrix: {
@@ -1725,28 +1459,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '모델별 판정 및 권장 용도',
         content: [
           '이 섹션을 통해 GDPR 컴플라이언스 상황에 맞는 각 배포 방식을 파악하십시오.',
-        ],
-        subsections: [
-          {
-            title: 'DeepSeek API — GDPR 워크플로에서 정당화하기 어려움(자체 평가)',
-            text: '자체 평가로는 DeepSeek 호스팅 API는 여기서 비교한 옵션 중 리스크가 가장 높습니다. (1) EU 밖에서 운영되는 호스팅 API는 이전 관련 문제를 제기하므로 제공업체의 현재 개인정보 처리방침과 데이터 처리 조건을 확인해야 하고, (2) EU는 중국에 대한 적정성 결정을 내리지 않았고, SCC는 이전 영향 평가로 대상국 법률이 SCC를 훼손하지 않음을 입증할 수 있을 때만 도움이 되는데 이 경우에는 입증이 매우 어렵습니다. 프롬프트에 EU 거주자의 개인정보가 포함된다면 호스팅 API 사용은 유효한 제44조 이전 근거를 갖추지 못했을 가능성이 높습니다. DeepSeek 오픈 웨이트를 로컬로 실행하면 다른 로컬 모델과 마찬가지로 이전 리스크가 낮지만, 모델 라이선스와 자체 보안 환경을 확인하십시오.',
-          },
-          {
-            title: 'Claude API — 중간 위험, 이전 메커니즘으로 관리 가능',
-            text: 'Anthropic의 DPA는 SCC를 포함하고 Anthropic을 처리자로 명시하므로, 문서화된 이전 메커니즘과 이전 영향 평가를 갖추면 Claude API를 GDPR 하에서 사용할 수 있습니다. Anthropic 자체 API는 글로벌(기본)과 미국의 두 가지 추론 지역만 제공하며 EU 전용 옵션은 없고, 워크스페이스의 저장 데이터는 현재 미국에만 보관됩니다([Anthropic 데이터 거주지 문서](https://platform.claude.com/docs/en/manage-claude/data-residency)). EU 내 처리가 필요한 조직은 EU 리전을 지정한 Amazon Bedrock 또는 Google Vertex AI를 통해 Claude를 사용할 수 있으며, 이 경우 클라우드 제공업체의 계약과 엔드포인트 선택이 거주지를 결정합니다. 고감도 데이터(건강, 금융, 생체정보)는 로컬 배포가 여전히 더 안전한 선택입니다.',
-          },
-          {
-            title: 'GPT-6 Luna API — 중간 위험, EU 프로젝트로 낮출 수 있음',
-            text: 'OpenAI는 데이터 처리 부속서(DPA)를 제공하며, 해당되는 API 고객에게는 유럽 데이터 거주지도 제공합니다. 유럽을 지역으로 지정해 만든 새 프로젝트는 데이터 제로 보존으로 리전 내에서 처리됩니다([OpenAI 발표](https://openai.com/index/introducing-data-residency-in-europe/)). 기존 프로젝트는 전환할 수 없으므로 새 프로젝트를 만들어 마이그레이션해야 합니다. EU 프로젝트가 없으면 요청은 기본적으로 미국에서 처리되며, EU-US 데이터 프라이버시 프레임워크 또는 SCC와 이전 영향 평가가 필요합니다. 어느 경우든 DPA, 법적 근거, 리스크 평가가 이를 다루지 않는 한 건강, 금융, 생체, 유전자 정보는 전송하지 마십시오.',
-          },
-          {
-            title: 'Llama 4 Scout(로컬) — 최저 위험, 다만 하드웨어 부담이 큼',
-            text: 'Llama 가중치는 Meta의 커뮤니티 라이선스 하에 공개되어 있으며, 상업적 배포 전에 확인해야 할 사용 조건이 있습니다. Llama를 로컬로 실행하면 (1) 제44조 이전이 없고, (2) 모든 데이터 보존을 사용자가 통제하며, (3) SCC나 TIA가 필요 없고, (4) 제25조의 프라이버시 바이 디자인을 입증하기가 더 쉽습니다. Llama 4 Scout은 1090억 파라미터의 전문가 혼합(MoE) 모델로, 4비트 가중치만 약 55–60 GB가 필요하므로 80 GB GPU 한 장 이상을 계획해야 하고 긴 컨텍스트에는 추가 메모리가 필요합니다. 더 작은 오픈 모델은 일반 소비자용 하드웨어에서 실행됩니다.',
-          },
-          {
-            title: 'Qwen3.8-27B(로컬) — 최저 위험, 이전 없음',
-            text: 'Qwen3.8-27B는 Apache 2.0으로 공개된 오픈 웨이트 모델입니다. 로컬로 실행하면 제44조 이전이 없고, 보존을 완전히 통제할 수 있으며, SCC나 TIA도 필요 없습니다. 양자화하면 일반적으로 24 GB GPU에 들어가므로 Llama 4 Scout보다 훨씬 쉽게 배포할 수 있습니다. 12–16 GB 카드에는 Qwen3 14B가 여전히 더 가벼운 선택지입니다. 라이선스는 Qwen 제품군 안에서도 다르므로(Alibaba의 최대 플래그십 가중치는 다른 조건을 사용합니다) 배포하려는 모델의 모델 카드에서 라이선스를 확인하십시오. 로컬에서 실행하는 Qwen 가중치는 Alibaba Cloud 호스팅 API와 다르며, 후자는 별도의 이전 평가 대상입니다.',
-          },
+          '### DeepSeek API — GDPR 워크플로에서 정당화하기 어려움(자체 평가)',
+          '자체 평가로는 DeepSeek 호스팅 API는 여기서 비교한 옵션 중 리스크가 가장 높습니다. (1) EU 밖에서 운영되는 호스팅 API는 이전 관련 문제를 제기하므로 제공업체의 현재 개인정보 처리방침과 데이터 처리 조건을 확인해야 하고, (2) EU는 중국에 대한 적정성 결정을 내리지 않았고, SCC는 이전 영향 평가로 대상국 법률이 SCC를 훼손하지 않음을 입증할 수 있을 때만 도움이 되는데 이 경우에는 입증이 매우 어렵습니다. 프롬프트에 EU 거주자의 개인정보가 포함된다면 호스팅 API 사용은 유효한 제44조 이전 근거를 갖추지 못했을 가능성이 높습니다. DeepSeek 오픈 웨이트를 로컬로 실행하면 다른 로컬 모델과 마찬가지로 이전 리스크가 낮지만, 모델 라이선스와 자체 보안 환경을 확인하십시오.',
+          '### Claude API — 중간 위험, 이전 메커니즘으로 관리 가능',
+          'Anthropic의 DPA는 SCC를 포함하고 Anthropic을 처리자로 명시하므로, 문서화된 이전 메커니즘과 이전 영향 평가를 갖추면 Claude API를 GDPR 하에서 사용할 수 있습니다. Anthropic 자체 API는 글로벌(기본)과 미국의 두 가지 추론 지역만 제공하며 EU 전용 옵션은 없고, 워크스페이스의 저장 데이터는 현재 미국에만 보관됩니다([Anthropic 데이터 거주지 문서](https://platform.claude.com/docs/en/manage-claude/data-residency)). EU 내 처리가 필요한 조직은 EU 리전을 지정한 Amazon Bedrock 또는 Google Vertex AI를 통해 Claude를 사용할 수 있으며, 이 경우 클라우드 제공업체의 계약과 엔드포인트 선택이 거주지를 결정합니다. 고감도 데이터(건강, 금융, 생체정보)는 로컬 배포가 여전히 더 안전한 선택입니다.',
+          '### GPT-6 Luna API — 중간 위험, EU 프로젝트로 낮출 수 있음',
+          'OpenAI는 데이터 처리 부속서(DPA)를 제공하며, 해당되는 API 고객에게는 유럽 데이터 거주지도 제공합니다. 유럽을 지역으로 지정해 만든 새 프로젝트는 데이터 제로 보존으로 리전 내에서 처리됩니다([OpenAI 발표](https://openai.com/index/introducing-data-residency-in-europe/)). 기존 프로젝트는 전환할 수 없으므로 새 프로젝트를 만들어 마이그레이션해야 합니다. EU 프로젝트가 없으면 요청은 기본적으로 미국에서 처리되며, EU-US 데이터 프라이버시 프레임워크 또는 SCC와 이전 영향 평가가 필요합니다. 어느 경우든 DPA, 법적 근거, 리스크 평가가 이를 다루지 않는 한 건강, 금융, 생체, 유전자 정보는 전송하지 마십시오.',
+          '### Llama 4 Scout(로컬) — 최저 위험, 다만 하드웨어 부담이 큼',
+          'Llama 가중치는 Meta의 커뮤니티 라이선스 하에 공개되어 있으며, 상업적 배포 전에 확인해야 할 사용 조건이 있습니다. Llama를 로컬로 실행하면 (1) 제44조 이전이 없고, (2) 모든 데이터 보존을 사용자가 통제하며, (3) SCC나 TIA가 필요 없고, (4) 제25조의 프라이버시 바이 디자인을 입증하기가 더 쉽습니다. Llama 4 Scout은 1090억 파라미터의 전문가 혼합(MoE) 모델로, 4비트 가중치만 약 55–60 GB가 필요하므로 80 GB GPU 한 장 이상을 계획해야 하고 긴 컨텍스트에는 추가 메모리가 필요합니다. 더 작은 오픈 모델은 일반 소비자용 하드웨어에서 실행됩니다. EU 독자 유의: [Meta의 Llama 4 사용 정책](https://raw.githubusercontent.com/meta-llama/llama-models/main/models/llama4/USE_POLICY.md)에 따르면 Scout를 포함한 멀티모달 모델의 라이선스는 EU에 거주하는 개인이나 EU에 주 사업장을 둔 기업에는 부여되지 않습니다.',
+          '### Qwen3.8-27B(로컬) — 최저 위험, 이전 없음',
+          'Qwen3.8-27B는 Apache 2.0으로 공개된 오픈 웨이트 모델입니다. 로컬로 실행하면 제44조 이전이 없고, 보존을 완전히 통제할 수 있으며, SCC나 TIA도 필요 없습니다. 양자화하면 일반적으로 24 GB GPU에 들어가므로 Llama 4 Scout보다 훨씬 쉽게 배포할 수 있습니다. 12–16 GB 카드에는 Qwen3 14B가 여전히 더 가벼운 선택지입니다. 라이선스는 Qwen 제품군 안에서도 다르므로(Alibaba의 최대 플래그십 가중치는 다른 조건을 사용합니다) 배포하려는 모델의 모델 카드에서 라이선스를 확인하십시오. 로컬에서 실행하는 Qwen 가중치는 Alibaba Cloud 호스팅 API와 다르며, 후자는 별도의 이전 평가 대상입니다.',
         ],
       },
       orgStacks: {
@@ -1754,24 +1476,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '조직 유형별 권장 스택',
         content: [
           '올바른 LLM 스택은 조직의 데이터 민감도, 예산, 규제 태세에 따라 달라집니다. 이 권장 사항을 조달 결정의 출발점으로 활용하십시오.',
-        ],
-        subsections: [
-          {
-            title: '초기 스타트업(낮은 규제 압력)',
-            text: '벤더의 DPA 하에서 Claude 또는 OpenAI API를 사용하고, 고객이 EU 내 처리를 요구하면 OpenAI EU 프로젝트나 EU 클라우드 리전을 선택하십시오. 근거: 둘 다 프로덕션 준비가 되어 있고 운영 부담이 낮으며, SCC나 데이터 프라이버시 프레임워크는 미국 기반 AI 벤더에게 표준입니다. 실험적 사용 비용은 보통 월 몇 달러입니다. 데이터가 저감도(익명 사용 패턴, 일반 비즈니스 로직)인 동안에는 리스크를 허용할 수 있습니다. 헬스케어나 핀테크로 성장하면 Qwen3.8-27B 같은 로컬 모델로 마이그레이션하십시오.',
-          },
-          {
-            title: '직원/고객 데이터를 보유한 중소기업(중간 규제 압력)',
-            text: 'Qwen3.8-27B(작은 카드에서는 Qwen3 14B)를 로컬로 사용하십시오. 근거: 개인정보(직원 명단, 고객 연락처, 거래 내역)를 처리하므로, 이전이 없는 아키텍처가 이전 문제를 아예 없애 줍니다. 24 GB GPU 한 장이면 양자화된 Qwen3.8-27B를, 12 GB GPU면 Q4의 Qwen3 14B를 실행할 수 있습니다. 하드웨어는 일회성 비용에 전기료가 듭니다. Ollama로 설정하는 데는 보통 1시간 미만이 걸립니다. 적법한 근거, 처리 기록, 보안 조치는 여전히 필요하지만 SCC, TIA, 벤더 DPA 협상은 필요 없습니다.',
-          },
-          {
-            title: '기업(높은 규제 압력: 헬스케어, 핀테크, 법률)',
-            text: '에어갭을 적용한 멀티 GPU 로컬 배포를 사용하십시오. 근거: 고감도 데이터에는 가장 강력한 아키텍처가 필요합니다. GPU가 여러 장이면 Llama 4 Scout이나 더 큰 Qwen 변형 같은 대형 오픈 웨이트 모델을 낮은 지연으로 실행할 수 있습니다. 에어갭은 추론 클러스터가 외부 인터넷에 접근할 수 없음을 뜻하므로, 외부 네트워크 연결이라는 프롬프트 유출 경로가 사라집니다. 하드웨어에 수만 달러, 인프라 작업에 1–2주를 예산으로 잡으십시오. 이는 제32조(보안)와 접근 로그를 통한 제30조 감사 추적을 뒷받침합니다.',
-          },
-          {
-            title: '기존 법적 계약을 보유한 조직(특수 사례)',
-            text: 'Anthropic 또는 OpenAI와 이미 데이터 처리 부속서(DPA)를 체결했다면 그것을 기반으로 하십시오. 로컬 배포로 전환하는 비용이 기존 계약을 확장하는 비용보다 큰 경우가 많으며, SCC 또는 데이터 프라이버시 프레임워크 적용 범위가 포함된 현행 DPA와 완료된 TIA가 있으면 리스크를 관리할 수 있습니다. 결정 전에 법무팀과 검토하고, 계류 중인 데이터 프라이버시 프레임워크 항소가 미국 이전 근거를 바꾸면 계약을 다시 확인하십시오.',
-          },
+          '### 초기 스타트업(낮은 규제 압력)',
+          '벤더의 DPA 하에서 Claude 또는 OpenAI API를 사용하고, 고객이 EU 내 처리를 요구하면 OpenAI EU 프로젝트나 EU 클라우드 리전을 선택하십시오. 근거: 둘 다 프로덕션 준비가 되어 있고 운영 부담이 낮으며, SCC나 데이터 프라이버시 프레임워크는 미국 기반 AI 벤더에게 표준입니다. 실험적 사용 비용은 보통 월 몇 달러입니다. 데이터가 저감도(익명 사용 패턴, 일반 비즈니스 로직)인 동안에는 리스크를 허용할 수 있습니다. 헬스케어나 핀테크로 성장하면 Qwen3.8-27B 같은 로컬 모델로 마이그레이션하십시오.',
+          '### 직원/고객 데이터를 보유한 중소기업(중간 규제 압력)',
+          'Qwen3.8-27B(작은 카드에서는 Qwen3 14B)를 로컬로 사용하십시오. 근거: 개인정보(직원 명단, 고객 연락처, 거래 내역)를 처리하므로, 이전이 없는 아키텍처가 이전 문제를 아예 없애 줍니다. 24 GB GPU 한 장이면 양자화된 Qwen3.8-27B를, 12 GB GPU면 Q4의 Qwen3 14B를 실행할 수 있습니다. 하드웨어는 일회성 비용에 전기료가 듭니다. Ollama로 설정하는 데는 보통 1시간 미만이 걸립니다. 적법한 근거, 처리 기록, 보안 조치는 여전히 필요하지만 SCC, TIA, 벤더 DPA 협상은 필요 없습니다.',
+          '### 기업(높은 규제 압력: 헬스케어, 핀테크, 법률)',
+          '에어갭을 적용한 멀티 GPU 로컬 배포를 사용하십시오. 근거: 고감도 데이터에는 가장 강력한 아키텍처가 필요합니다. GPU가 여러 장이면 Llama 4 Scout이나 더 큰 Qwen 변형 같은 대형 오픈 웨이트 모델을 낮은 지연으로 실행할 수 있습니다. 에어갭은 추론 클러스터가 외부 인터넷에 접근할 수 없음을 뜻하므로, 외부 네트워크 연결이라는 프롬프트 유출 경로가 사라집니다. 하드웨어에 수만 달러, 인프라 작업에 1–2주를 예산으로 잡으십시오. 이는 제32조(보안)와 접근 로그를 통한 제30조 감사 추적을 뒷받침합니다.',
+          '### 기존 법적 계약을 보유한 조직(특수 사례)',
+          'Anthropic 또는 OpenAI와 이미 데이터 처리 부속서(DPA)를 체결했다면 그것을 기반으로 하십시오. 로컬 배포로 전환하는 비용이 기존 계약을 확장하는 비용보다 큰 경우가 많으며, SCC 또는 데이터 프라이버시 프레임워크 적용 범위가 포함된 현행 DPA와 완료된 TIA가 있으면 리스크를 관리할 수 있습니다. 결정 전에 법무팀과 검토하고, 계류 중인 데이터 프라이버시 프레임워크 항소가 미국 이전 근거를 바꾸면 계약을 다시 확인하십시오.',
         ],
       },
       faq: {

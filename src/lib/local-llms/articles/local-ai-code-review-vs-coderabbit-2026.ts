@@ -15,7 +15,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     affiliateDisclosure: true,
     affiliatePage: true,
     publishDate: '2026-09-01',
-    dateModified: '2026-09-01',
+    dateModified: '2026-12-13',
     readTime: '13 min read',
     primaryTerm: 'local AI code review',
     targetKeywords: [
@@ -308,11 +308,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       sources: {
         id: 'sources',
         title: 'Sources',
-        links: [
-          { url: 'https://www.coderabbit.ai/pricing', title: 'CodeRabbit pricing', description: 'Essentials, Team, Advanced and Enterprise tiers, the 14-day trial, and free access for public repositories — verified 2026-09-01.' },
-          { url: 'https://github.com/The-PR-Agent/pr-agent', title: 'PR-Agent (community-maintained)', description: 'Apache 2.0-licensed, self-hostable PR review agent, donated by Qodo to the community in 2026.' },
-          { url: '/local-llms/best-local-llms-code-review', title: 'Best Local LLMs for Code Review (PromptQuorum)', description: 'Ranked comparison of Qwen3-Coder, Llama 3.3, and DeepSeek-R1 for local code review, including the 88% bug-catch figure for Qwen2.5-Coder 32B cited on this page.' },
-          { url: '/local-llms/best-ai-code-review-tools', title: 'CodeRabbit vs Greptile vs Qodo (PromptQuorum)', description: 'The full three-way cloud comparison this page defers to rather than re-litigating.' },
+        items: [
+          '[CodeRabbit pricing](https://www.coderabbit.ai/pricing) — Essentials, Team, Advanced and Enterprise tiers, the 14-day trial, and free access for public repositories — verified 2026-09-01.',
+          '[PR-Agent (community-maintained)](https://github.com/The-PR-Agent/pr-agent) — Apache 2.0-licensed, self-hostable PR review agent, donated by Qodo to the community in 2026.',
+          '[Best Local LLMs for Code Review (PromptQuorum)](/local-llms/best-local-llms-code-review) — Ranked comparison of Qwen3-Coder, Llama 3.3, and DeepSeek-R1 for local code review, including the 88% bug-catch figure for Qwen2.5-Coder 32B cited on this page.',
+          '[CodeRabbit vs Greptile vs Qodo (PromptQuorum)](/local-llms/best-ai-code-review-tools) — The full three-way cloud comparison this page defers to rather than re-litigating.',
         ],
       },
       relatedReading: {
@@ -450,7 +450,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     audience: 'Entwicklerinnen und Entwickler, die bereits lokale LLMs betreiben und entscheiden, ob sie auch die Code-Review selbst hosten sollen',
     affiliateDisclosure: true,
     publishDate: '2026-09-01',
-    dateModified: '2026-09-01',
+    dateModified: '2026-12-13',
     readTime: '13 Min. Lesezeit',
     primaryTerm: 'lokale KI-Code-Review',
     targetKeywords: [
@@ -745,11 +745,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       sources: {
         id: 'sources',
         title: 'Quellen',
-        links: [
-          { url: 'https://www.coderabbit.ai/pricing', title: 'CodeRabbit-Preise', description: 'Stufen Essentials, Team, Advanced und Enterprise, die 14-tägige Testphase und kostenloser Zugang für öffentliche Repositories — verifiziert am 01.09.2026.' },
-          { url: 'https://github.com/The-PR-Agent/pr-agent', title: 'PR-Agent (community-gepflegt)', description: 'Apache-2.0-lizenzierter, selbst hostbarer PR-Review-Agent, 2026 von Qodo an die Community gespendet.' },
-          { url: '/de/local-llms/best-local-llms-code-review', title: 'Beste lokale LLMs für Code-Review (PromptQuorum)', description: 'Geordneter Vergleich von Qwen3-Coder, Llama 3.3 und DeepSeek-R1 für lokale Code-Review, einschließlich der auf dieser Seite zitierten 88-%-Bug-Erkennungszahl für Qwen2.5-Coder 32B.' },
-          { url: '/de/local-llms/best-ai-code-review-tools', title: 'CodeRabbit vs. Greptile vs. Qodo (PromptQuorum)', description: 'Der vollständige Dreiervergleich in der Cloud, auf den diese Seite verweist, statt ihn neu zu verhandeln.' },
+        items: [
+          '[CodeRabbit-Preise](https://www.coderabbit.ai/pricing) — Stufen Essentials, Team, Advanced und Enterprise, die 14-tägige Testphase und kostenloser Zugang für öffentliche Repositories — verifiziert am 01.09.2026.',
+          '[PR-Agent (community-gepflegt)](https://github.com/The-PR-Agent/pr-agent) — Apache-2.0-lizenzierter, selbst hostbarer PR-Review-Agent, 2026 von Qodo an die Community gespendet.',
+          '[Beste lokale LLMs für Code-Review (PromptQuorum)](/de/local-llms/best-local-llms-code-review) — Geordneter Vergleich von Qwen3-Coder, Llama 3.3 und DeepSeek-R1 für lokale Code-Review, einschließlich der auf dieser Seite zitierten 88-%-Bug-Erkennungszahl für Qwen2.5-Coder 32B.',
+          '[CodeRabbit vs. Greptile vs. Qodo (PromptQuorum)](/de/local-llms/best-ai-code-review-tools) — Der vollständige Dreiervergleich in der Cloud, auf den diese Seite verweist, statt ihn neu zu verhandeln.',
         ],
       },
       relatedReading: {
@@ -903,7 +903,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     audience: 'Desarrolladores que ya ejecutan LLM locales y están decidiendo si también autoalojar la revisión de código',
     affiliateDisclosure: true,
     publishDate: '2026-09-01',
-    dateModified: '2026-09-01',
+    dateModified: '2026-12-13',
     readTime: '13 min de lectura',
     primaryTerm: 'revisión de código con IA local',
     targetKeywords: [
@@ -1196,11 +1196,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       sources: {
         id: 'sources',
         title: 'Fuentes',
-        links: [
-          { url: 'https://www.coderabbit.ai/pricing', title: 'Precios de CodeRabbit', description: 'Niveles Essentials, Team, Advanced y Enterprise, la prueba de 14 días, y el acceso gratuito para repositorios públicos — verificado el 2026-09-01.' },
-          { url: 'https://github.com/The-PR-Agent/pr-agent', title: 'PR-Agent (mantenido por la comunidad)', description: 'Agente de revisión de PR con licencia Apache 2.0 y autoalojable, donado por Qodo a la comunidad en 2026.' },
-          { url: '/es/local-llms/best-local-llms-code-review', title: 'Mejores LLM locales para revisión de código (PromptQuorum)', description: 'Comparación clasificada de Qwen3-Coder, Llama 3.3 y DeepSeek-R1 para revisión de código local, incluida la cifra del 88% de detección de errores para Qwen2.5-Coder 32B citada en esta página.' },
-          { url: '/es/local-llms/best-ai-code-review-tools', title: 'CodeRabbit vs Greptile vs Qodo (PromptQuorum)', description: 'La comparación completa en la nube a tres bandas a la que remite esta página en lugar de repetirla.' },
+        items: [
+          '[Precios de CodeRabbit](https://www.coderabbit.ai/pricing) — Niveles Essentials, Team, Advanced y Enterprise, la prueba de 14 días, y el acceso gratuito para repositorios públicos — verificado el 2026-09-01.',
+          '[PR-Agent (mantenido por la comunidad)](https://github.com/The-PR-Agent/pr-agent) — Agente de revisión de PR con licencia Apache 2.0 y autoalojable, donado por Qodo a la comunidad en 2026.',
+          '[Mejores LLM locales para revisión de código (PromptQuorum)](/es/local-llms/best-local-llms-code-review) — Comparación clasificada de Qwen3-Coder, Llama 3.3 y DeepSeek-R1 para revisión de código local, incluida la cifra del 88% de detección de errores para Qwen2.5-Coder 32B citada en esta página.',
+          '[CodeRabbit vs Greptile vs Qodo (PromptQuorum)](/es/local-llms/best-ai-code-review-tools) — La comparación completa en la nube a tres bandas a la que remite esta página en lugar de repetirla.',
         ],
       },
       relatedReading: {
@@ -1338,7 +1338,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     audience: 'Développeurs faisant déjà tourner des LLM locaux et se demandant s\'ils doivent aussi auto-héberger la revue de code',
     affiliateDisclosure: true,
     publishDate: '2026-09-01',
-    dateModified: '2026-09-01',
+    dateModified: '2026-12-13',
     readTime: '13 min de lecture',
     primaryTerm: 'revue de code IA locale',
     targetKeywords: [
@@ -1631,11 +1631,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       sources: {
         id: 'sources',
         title: 'Sources',
-        links: [
-          { url: 'https://www.coderabbit.ai/pricing', title: 'Tarifs CodeRabbit', description: 'Paliers Essentials, Team, Advanced et Enterprise, l\'essai de 14 jours, et l\'accès gratuit pour les dépôts publics — vérifié le 2026-09-01.' },
-          { url: 'https://github.com/The-PR-Agent/pr-agent', title: 'PR-Agent (maintenu par la communauté)', description: 'Agent de revue de PR sous licence Apache 2.0, auto-hébergeable, donné à la communauté par Qodo en 2026.' },
-          { url: '/fr/local-llms/best-local-llms-code-review', title: 'Meilleurs LLM locaux pour la revue de code (PromptQuorum)', description: 'Comparatif classé de Qwen3-Coder, Llama 3.3 et DeepSeek-R1 pour la revue de code locale, incluant le chiffre de 88 % de détection de bugs pour Qwen2.5-Coder 32B cité sur cette page.' },
-          { url: '/fr/local-llms/best-ai-code-review-tools', title: 'CodeRabbit vs Greptile vs Qodo (PromptQuorum)', description: 'Le comparatif cloud à trois complet vers lequel cette page renvoie plutôt que de le refaire.' },
+        items: [
+          '[Tarifs CodeRabbit](https://www.coderabbit.ai/pricing) — Paliers Essentials, Team, Advanced et Enterprise, l\'essai de 14 jours, et l\'accès gratuit pour les dépôts publics — vérifié le 2026-09-01.',
+          '[PR-Agent (maintenu par la communauté)](https://github.com/The-PR-Agent/pr-agent) — Agent de revue de PR sous licence Apache 2.0, auto-hébergeable, donné à la communauté par Qodo en 2026.',
+          '[Meilleurs LLM locaux pour la revue de code (PromptQuorum)](/fr/local-llms/best-local-llms-code-review) — Comparatif classé de Qwen3-Coder, Llama 3.3 et DeepSeek-R1 pour la revue de code locale, incluant le chiffre de 88 % de détection de bugs pour Qwen2.5-Coder 32B cité sur cette page.',
+          '[CodeRabbit vs Greptile vs Qodo (PromptQuorum)](/fr/local-llms/best-ai-code-review-tools) — Le comparatif cloud à trois complet vers lequel cette page renvoie plutôt que de le refaire.',
         ],
       },
       relatedReading: {
@@ -1773,7 +1773,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     audience: 'すでにローカルLLMを運用しており、コードレビューも自社運用すべきか検討している開発者',
     affiliateDisclosure: true,
     publishDate: '2026-09-01',
-    dateModified: '2026-09-01',
+    dateModified: '2026-12-13',
     readTime: '13分で読めます',
     primaryTerm: 'ローカルAIコードレビュー',
     targetKeywords: [
@@ -2066,11 +2066,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       sources: {
         id: 'sources',
         title: '出典',
-        links: [
-          { url: 'https://www.coderabbit.ai/pricing', title: 'CodeRabbitの料金', description: 'Essentials・Team・Advanced・Enterpriseの各プラン、14日間トライアル、パブリックリポジトリの無料アクセス——2026年9月1日確認。' },
-          { url: 'https://github.com/The-PR-Agent/pr-agent', title: 'PR-Agent（コミュニティ保守）', description: 'Apache 2.0ライセンスの自社運用可能なPRレビューエージェント。2026年にQodoからコミュニティへ寄贈。' },
-          { url: '/ja/local-llms/best-local-llms-code-review', title: 'コードレビュー向けベストローカルLLM（PromptQuorum）', description: 'コードレビュー向けQwen3-Coder、Llama 3.3、DeepSeek-R1のランキング比較。本ページで引用したQwen2.5-Coder 32Bの88%というバグ検出率の出典を含む。' },
-          { url: '/ja/local-llms/best-ai-code-review-tools', title: 'CodeRabbit vs Greptile vs Qodo（PromptQuorum）', description: '本ページが再論するのではなく参照する、3社によるクラウド比較の全体。' },
+        items: [
+          '[CodeRabbitの料金](https://www.coderabbit.ai/pricing)：Essentials・Team・Advanced・Enterpriseの各プラン、14日間トライアル、パブリックリポジトリの無料アクセス——2026年9月1日確認。',
+          '[PR-Agent（コミュニティ保守）](https://github.com/The-PR-Agent/pr-agent)：Apache 2.0ライセンスの自社運用可能なPRレビューエージェント。2026年にQodoからコミュニティへ寄贈。',
+          '[コードレビュー向けベストローカルLLM（PromptQuorum）](/ja/local-llms/best-local-llms-code-review)：コードレビュー向けQwen3-Coder、Llama 3.3、DeepSeek-R1のランキング比較。本ページで引用したQwen2.5-Coder 32Bの88%というバグ検出率の出典を含む。',
+          '[CodeRabbit vs Greptile vs Qodo（PromptQuorum）](/ja/local-llms/best-ai-code-review-tools)：本ページが再論するのではなく参照する、3社によるクラウド比較の全体。',
         ],
       },
       relatedReading: {
@@ -2208,7 +2208,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     audience: '已经在运行本地 LLM、正在考虑是否也自托管代码审查的开发者',
     affiliateDisclosure: true,
     publishDate: '2026-09-01',
-    dateModified: '2026-09-01',
+    dateModified: '2026-12-13',
     readTime: '阅读约13分钟',
     primaryTerm: '本地 AI 代码审查',
     targetKeywords: [
@@ -2501,11 +2501,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       sources: {
         id: 'sources',
         title: '资料来源',
-        links: [
-          { url: 'https://www.coderabbit.ai/pricing', title: 'CodeRabbit 定价', description: 'Essentials、Team、Advanced 和 Enterprise 各层级、14 天试用，以及公开仓库的免费访问——于 2026 年 9 月 1 日核实。' },
-          { url: 'https://github.com/The-PR-Agent/pr-agent', title: 'PR-Agent（社区维护）', description: 'Apache 2.0 许可证、可自托管的 PR 审查代理，由 Qodo 于 2026 年捐赠给社区。' },
-          { url: '/zh/local-llms/best-local-llms-code-review', title: '代码审查最佳本地 LLM（PromptQuorum）', description: '针对本地代码审查的 Qwen3-Coder、Llama 3.3 和 DeepSeek-R1 排行对比，包含本页引用的 Qwen2.5-Coder 32B 88% bug 发现率数据的出处。' },
-          { url: '/zh/local-llms/best-ai-code-review-tools', title: 'CodeRabbit vs Greptile vs Qodo（PromptQuorum）', description: '本页参照而非重复讨论的完整三方云端对比。' },
+        items: [
+          '[CodeRabbit 定价](https://www.coderabbit.ai/pricing)：Essentials、Team、Advanced 和 Enterprise 各层级、14 天试用，以及公开仓库的免费访问——于 2026 年 9 月 1 日核实。',
+          '[PR-Agent（社区维护）](https://github.com/The-PR-Agent/pr-agent)：Apache 2.0 许可证、可自托管的 PR 审查代理，由 Qodo 于 2026 年捐赠给社区。',
+          '[代码审查最佳本地 LLM（PromptQuorum）](/zh/local-llms/best-local-llms-code-review)：针对本地代码审查的 Qwen3-Coder、Llama 3.3 和 DeepSeek-R1 排行对比，包含本页引用的 Qwen2.5-Coder 32B 88% bug 发现率数据的出处。',
+          '[CodeRabbit vs Greptile vs Qodo（PromptQuorum）](/zh/local-llms/best-ai-code-review-tools)：本页参照而非重复讨论的完整三方云端对比。',
         ],
       },
       relatedReading: {
@@ -2643,7 +2643,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     audience: 'Desenvolvedores que já rodam LLMs locais e estão decidindo se também devem hospedar a revisão de código',
     affiliateDisclosure: true,
     publishDate: '2026-09-01',
-    dateModified: '2026-09-01',
+    dateModified: '2026-12-13',
     readTime: '13 min de leitura',
     primaryTerm: 'revisão de código com IA local',
     targetKeywords: [
@@ -2936,11 +2936,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       sources: {
         id: 'sources',
         title: 'Fontes',
-        links: [
-          { url: 'https://www.coderabbit.ai/pricing', title: 'Preços do CodeRabbit', description: 'Níveis Essentials, Team, Advanced e Enterprise, o teste de 14 dias, e o acesso gratuito para repositórios públicos — verificado em 2026-09-01.' },
-          { url: 'https://github.com/The-PR-Agent/pr-agent', title: 'PR-Agent (mantido pela comunidade)', description: 'Agente de revisão de PR com licença Apache 2.0 e self-hostable, doado pela Qodo à comunidade em 2026.' },
-          { url: '/pt/local-llms/best-local-llms-code-review', title: 'Melhores LLMs locais para revisão de código (PromptQuorum)', description: 'Comparação ranqueada de Qwen3-Coder, Llama 3.3 e DeepSeek-R1 para revisão de código local, incluindo o número de 88% de detecção de bugs para o Qwen2.5-Coder 32B citado nesta página.' },
-          { url: '/pt/local-llms/best-ai-code-review-tools', title: 'CodeRabbit vs Greptile vs Qodo (PromptQuorum)', description: 'A comparação completa em nuvem entre os três para a qual esta página remete em vez de repeti-la.' },
+        items: [
+          '[Preços do CodeRabbit](https://www.coderabbit.ai/pricing) — Níveis Essentials, Team, Advanced e Enterprise, o teste de 14 dias, e o acesso gratuito para repositórios públicos — verificado em 2026-09-01.',
+          '[PR-Agent (mantido pela comunidade)](https://github.com/The-PR-Agent/pr-agent) — Agente de revisão de PR com licença Apache 2.0 e self-hostable, doado pela Qodo à comunidade em 2026.',
+          '[Melhores LLMs locais para revisão de código (PromptQuorum)](/pt/local-llms/best-local-llms-code-review) — Comparação ranqueada de Qwen3-Coder, Llama 3.3 e DeepSeek-R1 para revisão de código local, incluindo o número de 88% de detecção de bugs para o Qwen2.5-Coder 32B citado nesta página.',
+          '[CodeRabbit vs Greptile vs Qodo (PromptQuorum)](/pt/local-llms/best-ai-code-review-tools) — A comparação completa em nuvem entre os três para a qual esta página remete em vez de repeti-la.',
         ],
       },
       relatedReading: {
@@ -3078,7 +3078,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     audience: 'مطورون يشغّلون بالفعل نماذج LLM محلية ويقررون ما إذا كانوا سيستضيفون مراجعة الكود ذاتيًا أيضًا',
     affiliateDisclosure: true,
     publishDate: '2026-09-01',
-    dateModified: '2026-09-01',
+    dateModified: '2026-12-13',
     readTime: '13 دقيقة للقراءة',
     primaryTerm: 'مراجعة الكود بالذكاء الاصطناعي المحلي',
     targetKeywords: [
@@ -3371,11 +3371,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       sources: {
         id: 'sources',
         title: 'المصادر',
-        links: [
-          { url: 'https://www.coderabbit.ai/pricing', title: 'أسعار CodeRabbit', description: 'مستويات Essentials وTeam وAdvanced وEnterprise، وتجربة الـ14 يومًا، والوصول المجاني للمستودعات العامة — تم التحقق منه في 2026-09-01.' },
-          { url: 'https://github.com/The-PR-Agent/pr-agent', title: 'PR-Agent (يصونه المجتمع)', description: 'وكيل مراجعة طلبات سحب برخصة Apache 2.0 وقابل للاستضافة الذاتية، تبرعت به Qodo للمجتمع في 2026.' },
-          { url: '/ar/local-llms/best-local-llms-code-review', title: 'أفضل نماذج LLM محلية لمراجعة الكود (PromptQuorum)', description: 'مقارنة مرتبة بين Qwen3-Coder وLlama 3.3 وDeepSeek-R1 لمراجعة الكود المحلية، تشمل رقم 88% لاكتشاف الأخطاء في Qwen2.5-Coder 32B المذكور في هذه الصفحة.' },
-          { url: '/ar/local-llms/best-ai-code-review-tools', title: 'CodeRabbit مقابل Greptile مقابل Qodo (PromptQuorum)', description: 'المقارنة السحابية الثلاثية الكاملة التي تحيل إليها هذه الصفحة بدلًا من تكرارها.' },
+        items: [
+          '[أسعار CodeRabbit](https://www.coderabbit.ai/pricing) — مستويات Essentials وTeam وAdvanced وEnterprise، وتجربة الـ14 يومًا، والوصول المجاني للمستودعات العامة — تم التحقق منه في 2026-09-01.',
+          '[PR-Agent (يصونه المجتمع)](https://github.com/The-PR-Agent/pr-agent) — وكيل مراجعة طلبات سحب برخصة Apache 2.0 وقابل للاستضافة الذاتية، تبرعت به Qodo للمجتمع في 2026.',
+          '[أفضل نماذج LLM محلية لمراجعة الكود (PromptQuorum)](/ar/local-llms/best-local-llms-code-review) — مقارنة مرتبة بين Qwen3-Coder وLlama 3.3 وDeepSeek-R1 لمراجعة الكود المحلية، تشمل رقم 88% لاكتشاف الأخطاء في Qwen2.5-Coder 32B المذكور في هذه الصفحة.',
+          '[CodeRabbit مقابل Greptile مقابل Qodo (PromptQuorum)](/ar/local-llms/best-ai-code-review-tools) — المقارنة السحابية الثلاثية الكاملة التي تحيل إليها هذه الصفحة بدلًا من تكرارها.',
         ],
       },
       relatedReading: {
@@ -3513,7 +3513,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     audience: '이미 로컬 LLM을 운영 중이며 코드 리뷰도 직접 호스팅할지 결정하려는 개발자',
     affiliateDisclosure: true,
     publishDate: '2026-09-01',
-    dateModified: '2026-09-01',
+    dateModified: '2026-12-13',
     readTime: '13분 읽기',
     primaryTerm: '로컬 AI 코드 리뷰',
     targetKeywords: [
@@ -3806,11 +3806,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       sources: {
         id: 'sources',
         title: '출처',
-        links: [
-          { url: 'https://www.coderabbit.ai/pricing', title: 'CodeRabbit 가격', description: 'Essentials, Team, Advanced, Enterprise 등급, 14일 체험, 퍼블릭 저장소 무료 이용 — 2026-09-01 기준 확인.' },
-          { url: 'https://github.com/The-PR-Agent/pr-agent', title: 'PR-Agent(커뮤니티 관리)', description: 'Apache 2.0 라이선스의 셀프 호스팅 가능한 PR 리뷰 에이전트로, Qodo가 2026년 커뮤니티에 기부했습니다.' },
-          { url: '/ko/local-llms/best-local-llms-code-review', title: '코드 리뷰를 위한 최고의 로컬 LLM (PromptQuorum)', description: '로컬 코드 리뷰를 위한 Qwen3-Coder, Llama 3.3, DeepSeek-R1의 순위 비교로, 이 페이지에서 인용한 Qwen2.5-Coder 32B의 88% 버그 탐지 수치를 포함합니다.' },
-          { url: '/ko/local-llms/best-ai-code-review-tools', title: 'CodeRabbit 대 Greptile 대 Qodo (PromptQuorum)', description: '이 페이지가 반복하는 대신 참조하는 완전한 3자 클라우드 비교.' },
+        items: [
+          '[CodeRabbit 가격](https://www.coderabbit.ai/pricing) — Essentials, Team, Advanced, Enterprise 등급, 14일 체험, 퍼블릭 저장소 무료 이용 — 2026-09-01 기준 확인.',
+          '[PR-Agent(커뮤니티 관리)](https://github.com/The-PR-Agent/pr-agent) — Apache 2.0 라이선스의 셀프 호스팅 가능한 PR 리뷰 에이전트로, Qodo가 2026년 커뮤니티에 기부했습니다.',
+          '[코드 리뷰를 위한 최고의 로컬 LLM (PromptQuorum)](/ko/local-llms/best-local-llms-code-review) — 로컬 코드 리뷰를 위한 Qwen3-Coder, Llama 3.3, DeepSeek-R1의 순위 비교로, 이 페이지에서 인용한 Qwen2.5-Coder 32B의 88% 버그 탐지 수치를 포함합니다.',
+          '[CodeRabbit 대 Greptile 대 Qodo (PromptQuorum)](/ko/local-llms/best-ai-code-review-tools) — 이 페이지가 반복하는 대신 참조하는 완전한 3자 클라우드 비교.',
         ],
       },
       relatedReading: {

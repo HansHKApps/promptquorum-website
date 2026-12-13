@@ -6,7 +6,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-31',
-    dateModified: '2026-11-14',
+    dateModified: '2026-12-13',
     next_refresh_due: '2027-05-01',
     current_hardware_mentioned: [
       'AMD Ryzen AI Halo',
@@ -189,14 +189,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       sources: {
         id: 'sources',
         title: 'Sources',
-        links: [
-          { url: 'https://www.storagereview.com/review/amd-ryzen-ai-halo-review-a-dual-os-200b-parameter-desktop-takes-on-the-dgx-spark', title: 'StorageReview: AMD Ryzen AI Halo review vs. DGX Spark', description: '128 GB specification table, $3,999 price, Phoronix, FIO and vLLM results against the DGX Spark.' },
-          { url: 'https://hothardware.com/news/amd-ryzen-ai-halo-dev-kits-hit-retail-128gb-ram-3999-price-tag', title: 'HotHardware: Ryzen AI Halo dev kits hit retail', description: '128 GB listing at $3,999.99, pre-order, OS options and ports (2026-06-13).' },
-          { url: 'https://hothardware.com/news/amd-ryzen-ai-halo-packs-ryzen-ai-max-pro-495-192gb-memory', title: 'HotHardware: Ryzen AI Halo with PRO 495 and 192GB', description: '192 GB LPDDR5X-8533, up to 160 GB as VRAM, MSRP starting at $7,299, Micro Center exclusive (2026-10-13).' },
-          { url: 'https://borncity.com/news/ryzen-ai-halo-amds-entwickler-mini-pc-kostet-bei-micro-center-7-299-dollar/', title: 'BornCity: Ryzen AI Halo costs $7,299 at Micro Center', description: '192 GB listing at $7,299.99, in-store only, 273 GB/s, ports and OS (2026-10-14).' },
-          { url: 'https://hothardware.com/reviews/amd-ryzen-ai-halo-hands-on-review?page=4', title: 'HotHardware: Ryzen AI Halo review (conclusion page)', description: 'Noise, power draw, pros and cons, comparison with the DGX Spark.' },
-          { url: 'https://gigazine.net/gsc_news/en/20260707-amd-ryzen-ai-halo', title: 'Gigazine: LTT Labs\' Ryzen AI Halo findings', description: 'Summary of LTT Labs llama-bench, NPU, power and software results.' },
-          { url: 'https://www.servethehome.com/amd-ryzen-ai-halo-developer-system-review-amd-goes-for-local-ai/4/', title: 'ServeTheHome: Ryzen AI Halo developer system review', description: 'Developer system review with memory latency comparison.' },
+        items: [
+          '[StorageReview: AMD Ryzen AI Halo review vs. DGX Spark](https://www.storagereview.com/review/amd-ryzen-ai-halo-review-a-dual-os-200b-parameter-desktop-takes-on-the-dgx-spark) — 128 GB specification table, $3,999 price, Phoronix, FIO and vLLM results against the DGX Spark.',
+          '[HotHardware: Ryzen AI Halo dev kits hit retail](https://hothardware.com/news/amd-ryzen-ai-halo-dev-kits-hit-retail-128gb-ram-3999-price-tag) — 128 GB listing at $3,999.99, pre-order, OS options and ports (2026-06-13).',
+          '[HotHardware: Ryzen AI Halo with PRO 495 and 192GB](https://hothardware.com/news/amd-ryzen-ai-halo-packs-ryzen-ai-max-pro-495-192gb-memory) — 192 GB LPDDR5X-8533, up to 160 GB as VRAM, MSRP starting at $7,299, Micro Center exclusive (2026-10-13).',
+          '[BornCity: Ryzen AI Halo costs $7,299 at Micro Center](https://borncity.com/news/ryzen-ai-halo-amds-entwickler-mini-pc-kostet-bei-micro-center-7-299-dollar/) — 192 GB listing at $7,299.99, in-store only, 273 GB/s, ports and OS (2026-10-14).',
+          '[HotHardware: Ryzen AI Halo review (conclusion page)](https://hothardware.com/reviews/amd-ryzen-ai-halo-hands-on-review?page=4) — Noise, power draw, pros and cons, comparison with the DGX Spark.',
+          '[Gigazine: LTT Labs\' Ryzen AI Halo findings](https://gigazine.net/gsc_news/en/20260707-amd-ryzen-ai-halo) — Summary of LTT Labs llama-bench, NPU, power and software results.',
+          '[ServeTheHome: Ryzen AI Halo developer system review](https://www.servethehome.com/amd-ryzen-ai-halo-developer-system-review-amd-goes-for-local-ai/4/) — Developer system review with memory latency comparison.',
         ],
       },
     },
@@ -228,7 +228,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   de: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-31',
-    dateModified: '2026-11-14',
+    dateModified: '2026-12-13',
     next_refresh_due: '2027-05-01',
     current_hardware_mentioned: [
       'AMD Ryzen AI Halo',
@@ -411,14 +411,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       sources: {
         id: 'sources',
         title: 'Quellen',
-        links: [
-          { url: 'https://www.storagereview.com/review/amd-ryzen-ai-halo-review-a-dual-os-200b-parameter-desktop-takes-on-the-dgx-spark', title: 'StorageReview: AMD Ryzen AI Halo review vs. DGX Spark', description: 'Spezifikationstabelle für 128 GB, Preis 3.999 $, Ergebnisse für Phoronix, FIO und vLLM gegen die DGX Spark.' },
-          { url: 'https://hothardware.com/news/amd-ryzen-ai-halo-dev-kits-hit-retail-128gb-ram-3999-price-tag', title: 'HotHardware: Ryzen AI Halo dev kits hit retail', description: 'Listing mit 128 GB zu 3.999,99 $, Vorbestellung, Betriebssystemoptionen und Anschlüsse (2026-06-13).' },
-          { url: 'https://hothardware.com/news/amd-ryzen-ai-halo-packs-ryzen-ai-max-pro-495-192gb-memory', title: 'HotHardware: Ryzen AI Halo with PRO 495 and 192GB', description: '192 GB LPDDR5X-8533, bis zu 160 GB als VRAM, UVP ab 7.299 $, exklusiv bei Micro Center (2026-10-13).' },
-          { url: 'https://borncity.com/news/ryzen-ai-halo-amds-entwickler-mini-pc-kostet-bei-micro-center-7-299-dollar/', title: 'BornCity: Ryzen AI Halo costs $7,299 at Micro Center', description: 'Listing mit 192 GB zu 7.299,99 $, nur im Laden, 273 GB/s, Anschlüsse und Betriebssystem (2026-10-14).' },
-          { url: 'https://hothardware.com/reviews/amd-ryzen-ai-halo-hands-on-review?page=4', title: 'HotHardware: Ryzen AI Halo review (conclusion page)', description: 'Lautstärke, Leistungsaufnahme, Vor- und Nachteile, Vergleich mit der DGX Spark.' },
-          { url: 'https://gigazine.net/gsc_news/en/20260707-amd-ryzen-ai-halo', title: 'Gigazine: LTT Labs\' Ryzen AI Halo findings', description: 'Zusammenfassung der Ergebnisse von LTT Labs zu llama-bench, NPU, Leistungsaufnahme und Software.' },
-          { url: 'https://www.servethehome.com/amd-ryzen-ai-halo-developer-system-review-amd-goes-for-local-ai/4/', title: 'ServeTheHome: Ryzen AI Halo developer system review', description: 'Test des Entwicklersystems mit Vergleich der Speicherlatenz.' },
+        items: [
+          '[StorageReview: AMD Ryzen AI Halo review vs. DGX Spark](https://www.storagereview.com/review/amd-ryzen-ai-halo-review-a-dual-os-200b-parameter-desktop-takes-on-the-dgx-spark) — Spezifikationstabelle für 128 GB, Preis 3.999 $, Ergebnisse für Phoronix, FIO und vLLM gegen die DGX Spark.',
+          '[HotHardware: Ryzen AI Halo dev kits hit retail](https://hothardware.com/news/amd-ryzen-ai-halo-dev-kits-hit-retail-128gb-ram-3999-price-tag) — Listing mit 128 GB zu 3.999,99 $, Vorbestellung, Betriebssystemoptionen und Anschlüsse (2026-06-13).',
+          '[HotHardware: Ryzen AI Halo with PRO 495 and 192GB](https://hothardware.com/news/amd-ryzen-ai-halo-packs-ryzen-ai-max-pro-495-192gb-memory) — 192 GB LPDDR5X-8533, bis zu 160 GB als VRAM, UVP ab 7.299 $, exklusiv bei Micro Center (2026-10-13).',
+          '[BornCity: Ryzen AI Halo costs $7,299 at Micro Center](https://borncity.com/news/ryzen-ai-halo-amds-entwickler-mini-pc-kostet-bei-micro-center-7-299-dollar/) — Listing mit 192 GB zu 7.299,99 $, nur im Laden, 273 GB/s, Anschlüsse und Betriebssystem (2026-10-14).',
+          '[HotHardware: Ryzen AI Halo review (conclusion page)](https://hothardware.com/reviews/amd-ryzen-ai-halo-hands-on-review?page=4) — Lautstärke, Leistungsaufnahme, Vor- und Nachteile, Vergleich mit der DGX Spark.',
+          '[Gigazine: LTT Labs\' Ryzen AI Halo findings](https://gigazine.net/gsc_news/en/20260707-amd-ryzen-ai-halo) — Zusammenfassung der Ergebnisse von LTT Labs zu llama-bench, NPU, Leistungsaufnahme und Software.',
+          '[ServeTheHome: Ryzen AI Halo developer system review](https://www.servethehome.com/amd-ryzen-ai-halo-developer-system-review-amd-goes-for-local-ai/4/) — Test des Entwicklersystems mit Vergleich der Speicherlatenz.',
         ],
       },
     },
@@ -450,7 +450,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   fr: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-31',
-    dateModified: '2026-11-14',
+    dateModified: '2026-12-13',
     next_refresh_due: '2027-05-01',
     current_hardware_mentioned: [
       'AMD Ryzen AI Halo',
@@ -633,14 +633,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       sources: {
         id: 'sources',
         title: 'Sources',
-        links: [
-          { url: 'https://www.storagereview.com/review/amd-ryzen-ai-halo-review-a-dual-os-200b-parameter-desktop-takes-on-the-dgx-spark', title: 'StorageReview: AMD Ryzen AI Halo review vs. DGX Spark', description: "Tableau de spécifications de la version 128 Go, prix de $3,999, résultats Phoronix, FIO et vLLM face au DGX Spark." },
-          { url: 'https://hothardware.com/news/amd-ryzen-ai-halo-dev-kits-hit-retail-128gb-ram-3999-price-tag', title: 'HotHardware: Ryzen AI Halo dev kits hit retail', description: "Annonce de 128 Go à $3,999.99, précommande, options de système d'exploitation et ports (2026-06-13)." },
-          { url: 'https://hothardware.com/news/amd-ryzen-ai-halo-packs-ryzen-ai-max-pro-495-192gb-memory', title: 'HotHardware: Ryzen AI Halo with PRO 495 and 192GB', description: "192 Go LPDDR5X-8533, jusqu'à 160 Go comme VRAM, prix conseillé à partir de $7,299, exclusivité Micro Center (2026-10-13)." },
-          { url: 'https://borncity.com/news/ryzen-ai-halo-amds-entwickler-mini-pc-kostet-bei-micro-center-7-299-dollar/', title: 'BornCity: Ryzen AI Halo costs $7,299 at Micro Center', description: "Annonce de 192 Go à $7,299.99, en magasin uniquement, 273 Go/s, ports et système d'exploitation (2026-10-14)." },
-          { url: 'https://hothardware.com/reviews/amd-ryzen-ai-halo-hands-on-review?page=4', title: 'HotHardware: Ryzen AI Halo review (conclusion page)', description: "Bruit, consommation, points forts et faibles, comparaison avec le DGX Spark." },
-          { url: 'https://gigazine.net/gsc_news/en/20260707-amd-ryzen-ai-halo', title: 'Gigazine: LTT Labs\' Ryzen AI Halo findings', description: "Résumé des résultats de LTT Labs : llama-bench, NPU, consommation et logiciel." },
-          { url: 'https://www.servethehome.com/amd-ryzen-ai-halo-developer-system-review-amd-goes-for-local-ai/4/', title: 'ServeTheHome: Ryzen AI Halo developer system review', description: "Test du système développeur avec comparaison de la latence mémoire." },
+        items: [
+          '[StorageReview: AMD Ryzen AI Halo review vs. DGX Spark](https://www.storagereview.com/review/amd-ryzen-ai-halo-review-a-dual-os-200b-parameter-desktop-takes-on-the-dgx-spark) — Tableau de spécifications de la version 128 Go, prix de $3,999, résultats Phoronix, FIO et vLLM face au DGX Spark.',
+          '[HotHardware: Ryzen AI Halo dev kits hit retail](https://hothardware.com/news/amd-ryzen-ai-halo-dev-kits-hit-retail-128gb-ram-3999-price-tag) — Annonce de 128 Go à $3,999.99, précommande, options de système d\'exploitation et ports (2026-06-13).',
+          '[HotHardware: Ryzen AI Halo with PRO 495 and 192GB](https://hothardware.com/news/amd-ryzen-ai-halo-packs-ryzen-ai-max-pro-495-192gb-memory) — 192 Go LPDDR5X-8533, jusqu\'à 160 Go comme VRAM, prix conseillé à partir de $7,299, exclusivité Micro Center (2026-10-13).',
+          '[BornCity: Ryzen AI Halo costs $7,299 at Micro Center](https://borncity.com/news/ryzen-ai-halo-amds-entwickler-mini-pc-kostet-bei-micro-center-7-299-dollar/) — Annonce de 192 Go à $7,299.99, en magasin uniquement, 273 Go/s, ports et système d\'exploitation (2026-10-14).',
+          '[HotHardware: Ryzen AI Halo review (conclusion page)](https://hothardware.com/reviews/amd-ryzen-ai-halo-hands-on-review?page=4) — Bruit, consommation, points forts et faibles, comparaison avec le DGX Spark.',
+          '[Gigazine: LTT Labs\' Ryzen AI Halo findings](https://gigazine.net/gsc_news/en/20260707-amd-ryzen-ai-halo) — Résumé des résultats de LTT Labs : llama-bench, NPU, consommation et logiciel.',
+          '[ServeTheHome: Ryzen AI Halo developer system review](https://www.servethehome.com/amd-ryzen-ai-halo-developer-system-review-amd-goes-for-local-ai/4/) — Test du système développeur avec comparaison de la latence mémoire.',
         ],
       },
     },
@@ -672,7 +672,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   ja: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-31',
-    dateModified: '2026-11-14',
+    dateModified: '2026-12-13',
     next_refresh_due: '2027-05-01',
     current_hardware_mentioned: [
       'AMD Ryzen AI Halo',
@@ -855,14 +855,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       sources: {
         id: 'sources',
         title: '情報源',
-        links: [
-          { url: 'https://www.storagereview.com/review/amd-ryzen-ai-halo-review-a-dual-os-200b-parameter-desktop-takes-on-the-dgx-spark', title: 'StorageReview: AMD Ryzen AI Halo review vs. DGX Spark', description: '128GB版の仕様表、$3,999の価格、DGX Sparkとの比較（Phoronix、FIO、vLLMの結果）。' },
-          { url: 'https://hothardware.com/news/amd-ryzen-ai-halo-dev-kits-hit-retail-128gb-ram-3999-price-tag', title: 'HotHardware: Ryzen AI Halo dev kits hit retail', description: '$3,999.99の128GB版の掲載、予約、OSの選択肢、ポート（2026-06-13）。' },
-          { url: 'https://hothardware.com/news/amd-ryzen-ai-halo-packs-ryzen-ai-max-pro-495-192gb-memory', title: 'HotHardware: Ryzen AI Halo with PRO 495 and 192GB', description: '192GB LPDDR5X-8533、最大160GBをVRAMに割り当て可能、MSRPは$7,299から、Micro Center限定（2026-10-13）。' },
-          { url: 'https://borncity.com/news/ryzen-ai-halo-amds-entwickler-mini-pc-kostet-bei-micro-center-7-299-dollar/', title: 'BornCity: Ryzen AI Halo costs $7,299 at Micro Center', description: '$7,299.99の192GB版の掲載、店頭販売のみ、273GB/s、ポートとOS（2026-10-14）。' },
-          { url: 'https://hothardware.com/reviews/amd-ryzen-ai-halo-hands-on-review?page=4', title: 'HotHardware: Ryzen AI Halo review (conclusion page)', description: '騒音、消費電力、長所と短所、DGX Sparkとの比較。' },
-          { url: 'https://gigazine.net/gsc_news/en/20260707-amd-ryzen-ai-halo', title: 'Gigazine: LTT Labs\' Ryzen AI Halo findings', description: 'LTT Labsのllama-bench、NPU、消費電力、ソフトウェアの結果の要約。' },
-          { url: 'https://www.servethehome.com/amd-ryzen-ai-halo-developer-system-review-amd-goes-for-local-ai/4/', title: 'ServeTheHome: Ryzen AI Halo developer system review', description: 'メモリレイテンシ比較を含む開発者向けシステムのレビュー。' },
+        items: [
+          '[StorageReview: AMD Ryzen AI Halo review vs. DGX Spark](https://www.storagereview.com/review/amd-ryzen-ai-halo-review-a-dual-os-200b-parameter-desktop-takes-on-the-dgx-spark)：128GB版の仕様表、$3,999の価格、DGX Sparkとの比較（Phoronix、FIO、vLLMの結果）。',
+          '[HotHardware: Ryzen AI Halo dev kits hit retail](https://hothardware.com/news/amd-ryzen-ai-halo-dev-kits-hit-retail-128gb-ram-3999-price-tag)：$3,999.99の128GB版の掲載、予約、OSの選択肢、ポート（2026-06-13）。',
+          '[HotHardware: Ryzen AI Halo with PRO 495 and 192GB](https://hothardware.com/news/amd-ryzen-ai-halo-packs-ryzen-ai-max-pro-495-192gb-memory)：192GB LPDDR5X-8533、最大160GBをVRAMに割り当て可能、MSRPは$7,299から、Micro Center限定（2026-10-13）。',
+          '[BornCity: Ryzen AI Halo costs $7,299 at Micro Center](https://borncity.com/news/ryzen-ai-halo-amds-entwickler-mini-pc-kostet-bei-micro-center-7-299-dollar/)：$7,299.99の192GB版の掲載、店頭販売のみ、273GB/s、ポートとOS（2026-10-14）。',
+          '[HotHardware: Ryzen AI Halo review (conclusion page)](https://hothardware.com/reviews/amd-ryzen-ai-halo-hands-on-review?page=4)：騒音、消費電力、長所と短所、DGX Sparkとの比較。',
+          '[Gigazine: LTT Labs\' Ryzen AI Halo findings](https://gigazine.net/gsc_news/en/20260707-amd-ryzen-ai-halo)：LTT Labsのllama-bench、NPU、消費電力、ソフトウェアの結果の要約。',
+          '[ServeTheHome: Ryzen AI Halo developer system review](https://www.servethehome.com/amd-ryzen-ai-halo-developer-system-review-amd-goes-for-local-ai/4/)：メモリレイテンシ比較を含む開発者向けシステムのレビュー。',
         ],
       },
     },
@@ -893,7 +893,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   zh: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-31',
-    dateModified: '2026-11-14',
+    dateModified: '2026-12-13',
     next_refresh_due: '2027-05-01',
     current_hardware_mentioned: [
       'AMD Ryzen AI Halo',
@@ -1076,14 +1076,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       sources: {
         id: 'sources',
         title: '来源',
-        links: [
-          { url: 'https://www.storagereview.com/review/amd-ryzen-ai-halo-review-a-dual-os-200b-parameter-desktop-takes-on-the-dgx-spark', title: 'StorageReview: AMD Ryzen AI Halo review vs. DGX Spark', description: '128 GB规格表、$3,999价格，以及对比DGX Spark的Phoronix、FIO和vLLM结果。' },
-          { url: 'https://hothardware.com/news/amd-ryzen-ai-halo-dev-kits-hit-retail-128gb-ram-3999-price-tag', title: 'HotHardware: Ryzen AI Halo dev kits hit retail', description: '128 GB列表$3,999.99、预订、操作系统选项和接口（2026-06-13）。' },
-          { url: 'https://hothardware.com/news/amd-ryzen-ai-halo-packs-ryzen-ai-max-pro-495-192gb-memory', title: 'HotHardware: Ryzen AI Halo with PRO 495 and 192GB', description: '192 GB LPDDR5X-8533、最多160 GB作为显存、建议零售价$7,299起、Micro Center独家（2026-10-13）。' },
-          { url: 'https://borncity.com/news/ryzen-ai-halo-amds-entwickler-mini-pc-kostet-bei-micro-center-7-299-dollar/', title: 'BornCity: Ryzen AI Halo costs $7,299 at Micro Center', description: '192 GB列表$7,299.99、仅限实体店、273 GB/s、接口和操作系统（2026-10-14）。' },
-          { url: 'https://hothardware.com/reviews/amd-ryzen-ai-halo-hands-on-review?page=4', title: 'HotHardware: Ryzen AI Halo review (conclusion page)', description: '噪音、功耗、优缺点，以及与DGX Spark的对比。' },
-          { url: 'https://gigazine.net/gsc_news/en/20260707-amd-ryzen-ai-halo', title: 'Gigazine: LTT Labs\' Ryzen AI Halo findings', description: 'LTT Labs的llama-bench、NPU、功耗和软件结果总结。' },
-          { url: 'https://www.servethehome.com/amd-ryzen-ai-halo-developer-system-review-amd-goes-for-local-ai/4/', title: 'ServeTheHome: Ryzen AI Halo developer system review', description: '含内存延迟对比的开发者系统评测。' },
+        items: [
+          '[StorageReview: AMD Ryzen AI Halo review vs. DGX Spark](https://www.storagereview.com/review/amd-ryzen-ai-halo-review-a-dual-os-200b-parameter-desktop-takes-on-the-dgx-spark)：128 GB规格表、$3,999价格，以及对比DGX Spark的Phoronix、FIO和vLLM结果。',
+          '[HotHardware: Ryzen AI Halo dev kits hit retail](https://hothardware.com/news/amd-ryzen-ai-halo-dev-kits-hit-retail-128gb-ram-3999-price-tag)：128 GB列表$3,999.99、预订、操作系统选项和接口（2026-06-13）。',
+          '[HotHardware: Ryzen AI Halo with PRO 495 and 192GB](https://hothardware.com/news/amd-ryzen-ai-halo-packs-ryzen-ai-max-pro-495-192gb-memory)：192 GB LPDDR5X-8533、最多160 GB作为显存、建议零售价$7,299起、Micro Center独家（2026-10-13）。',
+          '[BornCity: Ryzen AI Halo costs $7,299 at Micro Center](https://borncity.com/news/ryzen-ai-halo-amds-entwickler-mini-pc-kostet-bei-micro-center-7-299-dollar/)：192 GB列表$7,299.99、仅限实体店、273 GB/s、接口和操作系统（2026-10-14）。',
+          '[HotHardware: Ryzen AI Halo review (conclusion page)](https://hothardware.com/reviews/amd-ryzen-ai-halo-hands-on-review?page=4)：噪音、功耗、优缺点，以及与DGX Spark的对比。',
+          '[Gigazine: LTT Labs\' Ryzen AI Halo findings](https://gigazine.net/gsc_news/en/20260707-amd-ryzen-ai-halo)：LTT Labs的llama-bench、NPU、功耗和软件结果总结。',
+          '[ServeTheHome: Ryzen AI Halo developer system review](https://www.servethehome.com/amd-ryzen-ai-halo-developer-system-review-amd-goes-for-local-ai/4/)：含内存延迟对比的开发者系统评测。',
         ],
       },
     },
@@ -1114,7 +1114,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   es: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-31',
-    dateModified: '2026-11-14',
+    dateModified: '2026-12-13',
     next_refresh_due: '2027-05-01',
     current_hardware_mentioned: [
       'AMD Ryzen AI Halo',
@@ -1297,14 +1297,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       sources: {
         id: 'sources',
         title: 'Fuentes',
-        links: [
-          { url: 'https://www.storagereview.com/review/amd-ryzen-ai-halo-review-a-dual-os-200b-parameter-desktop-takes-on-the-dgx-spark', title: 'StorageReview: AMD Ryzen AI Halo review vs. DGX Spark', description: 'Tabla de especificaciones de 128 GB, precio de $3,999, resultados de Phoronix, FIO y vLLM frente a la DGX Spark.' },
-          { url: 'https://hothardware.com/news/amd-ryzen-ai-halo-dev-kits-hit-retail-128gb-ram-3999-price-tag', title: 'HotHardware: Ryzen AI Halo dev kits hit retail', description: 'Anuncio de 128 GB a $3,999.99, reserva, opciones de sistema operativo y puertos (2026-06-13).' },
-          { url: 'https://hothardware.com/news/amd-ryzen-ai-halo-packs-ryzen-ai-max-pro-495-192gb-memory', title: 'HotHardware: Ryzen AI Halo with PRO 495 and 192GB', description: '192 GB LPDDR5X-8533, hasta 160 GB como VRAM, MSRP desde $7,299, exclusivo de Micro Center (2026-10-13).' },
-          { url: 'https://borncity.com/news/ryzen-ai-halo-amds-entwickler-mini-pc-kostet-bei-micro-center-7-299-dollar/', title: 'BornCity: Ryzen AI Halo costs $7,299 at Micro Center', description: 'Anuncio de 192 GB a $7,299.99, solo en tienda, 273 GB/s, puertos y sistema operativo (2026-10-14).' },
-          { url: 'https://hothardware.com/reviews/amd-ryzen-ai-halo-hands-on-review?page=4', title: 'HotHardware: Ryzen AI Halo review (conclusion page)', description: 'Ruido, consumo, pros y contras, comparación con la DGX Spark.' },
-          { url: 'https://gigazine.net/gsc_news/en/20260707-amd-ryzen-ai-halo', title: 'Gigazine: LTT Labs\' Ryzen AI Halo findings', description: 'Resumen de los resultados de LTT Labs en llama-bench, NPU, consumo y software.' },
-          { url: 'https://www.servethehome.com/amd-ryzen-ai-halo-developer-system-review-amd-goes-for-local-ai/4/', title: 'ServeTheHome: Ryzen AI Halo developer system review', description: 'Reseña del sistema de desarrollo con comparación de latencia de memoria.' },
+        items: [
+          '[StorageReview: AMD Ryzen AI Halo review vs. DGX Spark](https://www.storagereview.com/review/amd-ryzen-ai-halo-review-a-dual-os-200b-parameter-desktop-takes-on-the-dgx-spark) — Tabla de especificaciones de 128 GB, precio de $3,999, resultados de Phoronix, FIO y vLLM frente a la DGX Spark.',
+          '[HotHardware: Ryzen AI Halo dev kits hit retail](https://hothardware.com/news/amd-ryzen-ai-halo-dev-kits-hit-retail-128gb-ram-3999-price-tag) — Anuncio de 128 GB a $3,999.99, reserva, opciones de sistema operativo y puertos (2026-06-13).',
+          '[HotHardware: Ryzen AI Halo with PRO 495 and 192GB](https://hothardware.com/news/amd-ryzen-ai-halo-packs-ryzen-ai-max-pro-495-192gb-memory) — 192 GB LPDDR5X-8533, hasta 160 GB como VRAM, MSRP desde $7,299, exclusivo de Micro Center (2026-10-13).',
+          '[BornCity: Ryzen AI Halo costs $7,299 at Micro Center](https://borncity.com/news/ryzen-ai-halo-amds-entwickler-mini-pc-kostet-bei-micro-center-7-299-dollar/) — Anuncio de 192 GB a $7,299.99, solo en tienda, 273 GB/s, puertos y sistema operativo (2026-10-14).',
+          '[HotHardware: Ryzen AI Halo review (conclusion page)](https://hothardware.com/reviews/amd-ryzen-ai-halo-hands-on-review?page=4) — Ruido, consumo, pros y contras, comparación con la DGX Spark.',
+          '[Gigazine: LTT Labs\' Ryzen AI Halo findings](https://gigazine.net/gsc_news/en/20260707-amd-ryzen-ai-halo) — Resumen de los resultados de LTT Labs en llama-bench, NPU, consumo y software.',
+          '[ServeTheHome: Ryzen AI Halo developer system review](https://www.servethehome.com/amd-ryzen-ai-halo-developer-system-review-amd-goes-for-local-ai/4/) — Reseña del sistema de desarrollo con comparación de latencia de memoria.',
         ],
       },
     },
@@ -1336,7 +1336,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   pt: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-31',
-    dateModified: '2026-11-14',
+    dateModified: '2026-12-13',
     next_refresh_due: '2027-05-01',
     current_hardware_mentioned: [
       'AMD Ryzen AI Halo',
@@ -1519,14 +1519,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       sources: {
         id: 'sources',
         title: 'Fontes',
-        links: [
-          { url: 'https://www.storagereview.com/review/amd-ryzen-ai-halo-review-a-dual-os-200b-parameter-desktop-takes-on-the-dgx-spark', title: 'StorageReview: AMD Ryzen AI Halo review vs. DGX Spark', description: 'Tabela de especificações de 128 GB, preço de $3,999, resultados de Phoronix, FIO e vLLM contra o DGX Spark.' },
-          { url: 'https://hothardware.com/news/amd-ryzen-ai-halo-dev-kits-hit-retail-128gb-ram-3999-price-tag', title: 'HotHardware: Ryzen AI Halo dev kits hit retail', description: 'Anúncio de 128 GB a $3,999.99, pré-encomenda, opções de SO e portas (2026-06-13).' },
-          { url: 'https://hothardware.com/news/amd-ryzen-ai-halo-packs-ryzen-ai-max-pro-495-192gb-memory', title: 'HotHardware: Ryzen AI Halo with PRO 495 and 192GB', description: '192 GB LPDDR5X-8533, até 160 GB como VRAM, MSRP a partir de $7,299, exclusivo da Micro Center (2026-10-13).' },
-          { url: 'https://borncity.com/news/ryzen-ai-halo-amds-entwickler-mini-pc-kostet-bei-micro-center-7-299-dollar/', title: 'BornCity: Ryzen AI Halo costs $7,299 at Micro Center', description: 'Anúncio de 192 GB a $7,299.99, apenas em lojas físicas, 273 GB/s, portas e SO (2026-10-14).' },
-          { url: 'https://hothardware.com/reviews/amd-ryzen-ai-halo-hands-on-review?page=4', title: 'HotHardware: Ryzen AI Halo review (conclusion page)', description: 'Ruído, consumo de energia, prós e contras, comparação com o DGX Spark.' },
-          { url: 'https://gigazine.net/gsc_news/en/20260707-amd-ryzen-ai-halo', title: 'Gigazine: LTT Labs\' Ryzen AI Halo findings', description: 'Resumo dos resultados da LTT Labs em llama-bench, NPU, energia e software.' },
-          { url: 'https://www.servethehome.com/amd-ryzen-ai-halo-developer-system-review-amd-goes-for-local-ai/4/', title: 'ServeTheHome: Ryzen AI Halo developer system review', description: 'Análise do sistema para desenvolvedores com comparação de latência de memória.' },
+        items: [
+          '[StorageReview: AMD Ryzen AI Halo review vs. DGX Spark](https://www.storagereview.com/review/amd-ryzen-ai-halo-review-a-dual-os-200b-parameter-desktop-takes-on-the-dgx-spark) — Tabela de especificações de 128 GB, preço de $3,999, resultados de Phoronix, FIO e vLLM contra o DGX Spark.',
+          '[HotHardware: Ryzen AI Halo dev kits hit retail](https://hothardware.com/news/amd-ryzen-ai-halo-dev-kits-hit-retail-128gb-ram-3999-price-tag) — Anúncio de 128 GB a $3,999.99, pré-encomenda, opções de SO e portas (2026-06-13).',
+          '[HotHardware: Ryzen AI Halo with PRO 495 and 192GB](https://hothardware.com/news/amd-ryzen-ai-halo-packs-ryzen-ai-max-pro-495-192gb-memory) — 192 GB LPDDR5X-8533, até 160 GB como VRAM, MSRP a partir de $7,299, exclusivo da Micro Center (2026-10-13).',
+          '[BornCity: Ryzen AI Halo costs $7,299 at Micro Center](https://borncity.com/news/ryzen-ai-halo-amds-entwickler-mini-pc-kostet-bei-micro-center-7-299-dollar/) — Anúncio de 192 GB a $7,299.99, apenas em lojas físicas, 273 GB/s, portas e SO (2026-10-14).',
+          '[HotHardware: Ryzen AI Halo review (conclusion page)](https://hothardware.com/reviews/amd-ryzen-ai-halo-hands-on-review?page=4) — Ruído, consumo de energia, prós e contras, comparação com o DGX Spark.',
+          '[Gigazine: LTT Labs\' Ryzen AI Halo findings](https://gigazine.net/gsc_news/en/20260707-amd-ryzen-ai-halo) — Resumo dos resultados da LTT Labs em llama-bench, NPU, energia e software.',
+          '[ServeTheHome: Ryzen AI Halo developer system review](https://www.servethehome.com/amd-ryzen-ai-halo-developer-system-review-amd-goes-for-local-ai/4/) — Análise do sistema para desenvolvedores com comparação de latência de memória.',
         ],
       },
     },
@@ -1558,7 +1558,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   ar: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-31',
-    dateModified: '2026-11-14',
+    dateModified: '2026-12-13',
     next_refresh_due: '2027-05-01',
     current_hardware_mentioned: [
       'AMD Ryzen AI Halo',
@@ -1741,14 +1741,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       sources: {
         id: 'sources',
         title: 'المصادر',
-        links: [
-          { url: 'https://www.storagereview.com/review/amd-ryzen-ai-halo-review-a-dual-os-200b-parameter-desktop-takes-on-the-dgx-spark', title: 'StorageReview: AMD Ryzen AI Halo review vs. DGX Spark', description: 'جدول مواصفات نسخة 128 GB، وسعر $3,999، ونتائج Phoronix وFIO وvLLM مقابل DGX Spark.' },
-          { url: 'https://hothardware.com/news/amd-ryzen-ai-halo-dev-kits-hit-retail-128gb-ram-3999-price-tag', title: 'HotHardware: Ryzen AI Halo dev kits hit retail', description: 'قائمة 128 GB بسعر $3,999.99، والطلب المسبق، وخيارات نظام التشغيل، والمنافذ (2026-06-13).' },
-          { url: 'https://hothardware.com/news/amd-ryzen-ai-halo-packs-ryzen-ai-max-pro-495-192gb-memory', title: 'HotHardware: Ryzen AI Halo with PRO 495 and 192GB', description: 'ذاكرة 192 GB من نوع LPDDR5X-8533، وحتى 160 GB كذاكرة VRAM، وسعر MSRP يبدأ من $7,299، وحصرية Micro Center (2026-10-13).' },
-          { url: 'https://borncity.com/news/ryzen-ai-halo-amds-entwickler-mini-pc-kostet-bei-micro-center-7-299-dollar/', title: 'BornCity: Ryzen AI Halo costs $7,299 at Micro Center', description: 'قائمة 192 GB بسعر $7,299.99، في المتاجر فقط، و273 GB/s، والمنافذ ونظام التشغيل (2026-10-14).' },
-          { url: 'https://hothardware.com/reviews/amd-ryzen-ai-halo-hands-on-review?page=4', title: 'HotHardware: Ryzen AI Halo review (conclusion page)', description: 'الضجيج واستهلاك الطاقة والإيجابيات والسلبيات والمقارنة مع DGX Spark.' },
-          { url: 'https://gigazine.net/gsc_news/en/20260707-amd-ryzen-ai-halo', title: 'Gigazine: LTT Labs\' Ryzen AI Halo findings', description: 'ملخص نتائج LTT Labs في llama-bench وNPU والطاقة والبرمجيات.' },
-          { url: 'https://www.servethehome.com/amd-ryzen-ai-halo-developer-system-review-amd-goes-for-local-ai/4/', title: 'ServeTheHome: Ryzen AI Halo developer system review', description: 'مراجعة نظام المطورين مع مقارنة زمن وصول الذاكرة.' },
+        items: [
+          '[StorageReview: AMD Ryzen AI Halo review vs. DGX Spark](https://www.storagereview.com/review/amd-ryzen-ai-halo-review-a-dual-os-200b-parameter-desktop-takes-on-the-dgx-spark) — جدول مواصفات نسخة 128 GB، وسعر $3,999، ونتائج Phoronix وFIO وvLLM مقابل DGX Spark.',
+          '[HotHardware: Ryzen AI Halo dev kits hit retail](https://hothardware.com/news/amd-ryzen-ai-halo-dev-kits-hit-retail-128gb-ram-3999-price-tag) — قائمة 128 GB بسعر $3,999.99، والطلب المسبق، وخيارات نظام التشغيل، والمنافذ (2026-06-13).',
+          '[HotHardware: Ryzen AI Halo with PRO 495 and 192GB](https://hothardware.com/news/amd-ryzen-ai-halo-packs-ryzen-ai-max-pro-495-192gb-memory) — ذاكرة 192 GB من نوع LPDDR5X-8533، وحتى 160 GB كذاكرة VRAM، وسعر MSRP يبدأ من $7,299، وحصرية Micro Center (2026-10-13).',
+          '[BornCity: Ryzen AI Halo costs $7,299 at Micro Center](https://borncity.com/news/ryzen-ai-halo-amds-entwickler-mini-pc-kostet-bei-micro-center-7-299-dollar/) — قائمة 192 GB بسعر $7,299.99، في المتاجر فقط، و273 GB/s، والمنافذ ونظام التشغيل (2026-10-14).',
+          '[HotHardware: Ryzen AI Halo review (conclusion page)](https://hothardware.com/reviews/amd-ryzen-ai-halo-hands-on-review?page=4) — الضجيج واستهلاك الطاقة والإيجابيات والسلبيات والمقارنة مع DGX Spark.',
+          '[Gigazine: LTT Labs\' Ryzen AI Halo findings](https://gigazine.net/gsc_news/en/20260707-amd-ryzen-ai-halo) — ملخص نتائج LTT Labs في llama-bench وNPU والطاقة والبرمجيات.',
+          '[ServeTheHome: Ryzen AI Halo developer system review](https://www.servethehome.com/amd-ryzen-ai-halo-developer-system-review-amd-goes-for-local-ai/4/) — مراجعة نظام المطورين مع مقارنة زمن وصول الذاكرة.',
         ],
       },
     },
@@ -1779,7 +1779,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   ko: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-31',
-    dateModified: '2026-11-14',
+    dateModified: '2026-12-13',
     next_refresh_due: '2027-05-01',
     current_hardware_mentioned: [
       'AMD Ryzen AI Halo',
@@ -1962,14 +1962,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       sources: {
         id: 'sources',
         title: '출처',
-        links: [
-          { url: 'https://www.storagereview.com/review/amd-ryzen-ai-halo-review-a-dual-os-200b-parameter-desktop-takes-on-the-dgx-spark', title: 'StorageReview: AMD Ryzen AI Halo review vs. DGX Spark', description: '128GB 사양표, $3,999 가격, DGX Spark와 비교한 Phoronix, FIO, vLLM 결과.' },
-          { url: 'https://hothardware.com/news/amd-ryzen-ai-halo-dev-kits-hit-retail-128gb-ram-3999-price-tag', title: 'HotHardware: Ryzen AI Halo dev kits hit retail', description: '$3,999.99의 128GB 목록, 사전 주문, 운영체제 옵션, 포트(2026-06-13).' },
-          { url: 'https://hothardware.com/news/amd-ryzen-ai-halo-packs-ryzen-ai-max-pro-495-192gb-memory', title: 'HotHardware: Ryzen AI Halo with PRO 495 and 192GB', description: '192GB LPDDR5X-8533, 최대 160GB를 VRAM으로 사용, 권장 소비자 가격 $7,299부터, Micro Center 독점(2026-10-13).' },
-          { url: 'https://borncity.com/news/ryzen-ai-halo-amds-entwickler-mini-pc-kostet-bei-micro-center-7-299-dollar/', title: 'BornCity: Ryzen AI Halo costs $7,299 at Micro Center', description: '$7,299.99의 192GB 목록, 매장 판매만, 273 GB/s, 포트와 운영체제(2026-10-14).' },
-          { url: 'https://hothardware.com/reviews/amd-ryzen-ai-halo-hands-on-review?page=4', title: 'HotHardware: Ryzen AI Halo review (conclusion page)', description: '소음, 소비 전력, 장단점, DGX Spark와의 비교.' },
-          { url: 'https://gigazine.net/gsc_news/en/20260707-amd-ryzen-ai-halo', title: 'Gigazine: LTT Labs\' Ryzen AI Halo findings', description: 'LTT Labs의 llama-bench, NPU, 전력, 소프트웨어 결과 요약.' },
-          { url: 'https://www.servethehome.com/amd-ryzen-ai-halo-developer-system-review-amd-goes-for-local-ai/4/', title: 'ServeTheHome: Ryzen AI Halo developer system review', description: '메모리 지연 시간 비교가 포함된 개발자 시스템 리뷰.' },
+        items: [
+          '[StorageReview: AMD Ryzen AI Halo review vs. DGX Spark](https://www.storagereview.com/review/amd-ryzen-ai-halo-review-a-dual-os-200b-parameter-desktop-takes-on-the-dgx-spark) — 128GB 사양표, $3,999 가격, DGX Spark와 비교한 Phoronix, FIO, vLLM 결과.',
+          '[HotHardware: Ryzen AI Halo dev kits hit retail](https://hothardware.com/news/amd-ryzen-ai-halo-dev-kits-hit-retail-128gb-ram-3999-price-tag) — $3,999.99의 128GB 목록, 사전 주문, 운영체제 옵션, 포트(2026-06-13).',
+          '[HotHardware: Ryzen AI Halo with PRO 495 and 192GB](https://hothardware.com/news/amd-ryzen-ai-halo-packs-ryzen-ai-max-pro-495-192gb-memory) — 192GB LPDDR5X-8533, 최대 160GB를 VRAM으로 사용, 권장 소비자 가격 $7,299부터, Micro Center 독점(2026-10-13).',
+          '[BornCity: Ryzen AI Halo costs $7,299 at Micro Center](https://borncity.com/news/ryzen-ai-halo-amds-entwickler-mini-pc-kostet-bei-micro-center-7-299-dollar/) — $7,299.99의 192GB 목록, 매장 판매만, 273 GB/s, 포트와 운영체제(2026-10-14).',
+          '[HotHardware: Ryzen AI Halo review (conclusion page)](https://hothardware.com/reviews/amd-ryzen-ai-halo-hands-on-review?page=4) — 소음, 소비 전력, 장단점, DGX Spark와의 비교.',
+          '[Gigazine: LTT Labs\' Ryzen AI Halo findings](https://gigazine.net/gsc_news/en/20260707-amd-ryzen-ai-halo) — LTT Labs의 llama-bench, NPU, 전력, 소프트웨어 결과 요약.',
+          '[ServeTheHome: Ryzen AI Halo developer system review](https://www.servethehome.com/amd-ryzen-ai-halo-developer-system-review-amd-goes-for-local-ai/4/) — 메모리 지연 시간 비교가 포함된 개발자 시스템 리뷰.',
         ],
       },
     },

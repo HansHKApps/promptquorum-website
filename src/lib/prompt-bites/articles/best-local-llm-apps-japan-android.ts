@@ -10,7 +10,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     seoTitle: 'Best Local LLM Apps for Android in Japan (2026)',
     metaDescription: 'PocketPal AI, MLC Chat and Termux + Ollama run Japanese LLMs offline on Android. Compare Qwen3.5 4B/9B and Llama-3-ELYZA-JP-8B by RAM, setup and APPI fit.',
     publishDate: '2026-05-27',
-    dateModified: '2026-10-17',
+    dateModified: '2026-12-13',
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-04-17',
     current_models_mentioned: ['Qwen3.5 4B', 'Qwen3.5 9B', 'Llama-3-ELYZA-JP-8B', 'Rinna 3.6B'],
@@ -138,27 +138,12 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         content: [
           '<strong>Ollama runs on Android inside Termux in five steps, with no root access.</strong> Use a phone with 6 GB RAM or more.',
         ],
-        numberedItems: [
-          {
-            title: 'Install Termux from F-Droid or GitHub.',
-            whyItMatters: 'The Termux README calls the Google Play build experimental and warns not to mix installation sources.',
-          },
-          {
-            title: 'Update the package lists.',
-            whyItMatters: 'Run the update first so pkg installs the current Ollama package.',
-          },
-          {
-            title: 'Install Ollama.',
-            whyItMatters: 'Termux packages Ollama (version 0.40.3 at the time of writing), so no manual build is needed.',
-          },
-          {
-            title: 'Start the Ollama server.',
-            whyItMatters: 'The server must run in the background before you can pull or run a model.',
-          },
-          {
-            title: 'Pull and run a model.',
-            whyItMatters: 'Use qwen3.5:4b on 6 GB phones; qwen3.5:9b needs far more memory.',
-          },
+        items: [
+          '**1. Install Termux from F-Droid or GitHub.** The Termux README calls the Google Play build experimental and warns not to mix installation sources.',
+          '**2. Update the package lists.** Run the update first so pkg installs the current Ollama package.',
+          '**3. Install Ollama.** Termux packages Ollama (version 0.40.3 at the time of writing), so no manual build is needed.',
+          '**4. Start the Ollama server.** The server must run in the background before you can pull or run a model.',
+          '**5. Pull and run a model.** Use qwen3.5:4b on 6 GB phones; qwen3.5:9b needs far more memory.',
         ],
         codeBlock: 'pkg update && pkg upgrade\npkg install ollama\nollama serve &\nollama run qwen3.5:4b',
         codeLanguage: 'bash',
@@ -214,7 +199,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     seoTitle: 'Beste lokale LLM-Apps für Android in Japan (2026)',
     metaDescription: 'PocketPal AI, MLC Chat und Termux + Ollama führen japanische LLMs offline auf Android aus. Qwen3.5 4B/9B und Llama-3-ELYZA-JP-8B nach RAM, Setup und APPI im Vergleich.',
     publishDate: '2026-05-27',
-    dateModified: '2026-10-17',
+    dateModified: '2026-12-13',
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-04-17',
     current_models_mentioned: ['Qwen3.5 4B', 'Qwen3.5 9B', 'Llama-3-ELYZA-JP-8B', 'Rinna 3.6B'],
@@ -302,27 +287,12 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         content: [
           '<strong>Ollama läuft auf Android in Termux in fünf Schritten und ohne Root-Zugriff.</strong> Verwenden Sie ein Smartphone mit mindestens 6 GB RAM.',
         ],
-        numberedItems: [
-          {
-            title: 'Termux aus F-Droid oder von GitHub installieren.',
-            whyItMatters: 'Die Termux-README bezeichnet die Google-Play-Version als experimentell und warnt davor, Installationsquellen zu mischen.',
-          },
-          {
-            title: 'Paketlisten aktualisieren.',
-            whyItMatters: 'Zuerst aktualisieren, damit pkg das aktuelle Ollama-Paket installiert.',
-          },
-          {
-            title: 'Ollama installieren.',
-            whyItMatters: 'Termux bietet Ollama als Paket an (zum Zeitpunkt des Schreibens Version 0.40.3); ein manueller Build ist nicht nötig.',
-          },
-          {
-            title: 'Ollama-Server starten.',
-            whyItMatters: 'Der Server muss im Hintergrund laufen, bevor Sie ein Modell laden oder ausführen können.',
-          },
-          {
-            title: 'Modell laden und ausführen.',
-            whyItMatters: 'Auf 6-GB-Smartphones qwen3.5:4b verwenden; qwen3.5:9b braucht deutlich mehr Speicher.',
-          },
+        items: [
+          '**1. Termux aus F-Droid oder von GitHub installieren.** Die Termux-README bezeichnet die Google-Play-Version als experimentell und warnt davor, Installationsquellen zu mischen.',
+          '**2. Paketlisten aktualisieren.** Zuerst aktualisieren, damit pkg das aktuelle Ollama-Paket installiert.',
+          '**3. Ollama installieren.** Termux bietet Ollama als Paket an (zum Zeitpunkt des Schreibens Version 0.40.3); ein manueller Build ist nicht nötig.',
+          '**4. Ollama-Server starten.** Der Server muss im Hintergrund laufen, bevor Sie ein Modell laden oder ausführen können.',
+          '**5. Modell laden und ausführen.** Auf 6-GB-Smartphones qwen3.5:4b verwenden; qwen3.5:9b braucht deutlich mehr Speicher.',
         ],
         codeBlock: 'pkg update && pkg upgrade\npkg install ollama\nollama serve &\nollama run qwen3.5:4b',
         codeLanguage: 'bash',
@@ -378,7 +348,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     seoTitle: 'Meilleures apps LLM locales pour Android au Japon (2026)',
     metaDescription: 'PocketPal AI, MLC Chat et Termux + Ollama font tourner des LLM japonais hors ligne sur Android. Comparatif Qwen3.5 4B/9B et Llama-3-ELYZA-JP-8B : RAM, installation, APPI.',
     publishDate: '2026-05-27',
-    dateModified: '2026-10-17',
+    dateModified: '2026-12-13',
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-04-17',
     current_models_mentioned: ['Qwen3.5 4B', 'Qwen3.5 9B', 'Llama-3-ELYZA-JP-8B', 'Rinna 3.6B'],
@@ -466,27 +436,12 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         content: [
           '<strong>Ollama fonctionne sur Android dans Termux en cinq étapes, sans accès root.</strong> Utilisez un téléphone avec 6 Go de RAM ou plus.',
         ],
-        numberedItems: [
-          {
-            title: 'Installer Termux depuis F-Droid ou GitHub.',
-            whyItMatters: 'Le README de Termux qualifie la version Google Play d\'expérimentale et déconseille de mélanger les sources d\'installation.',
-          },
-          {
-            title: 'Mettre à jour les listes de paquets.',
-            whyItMatters: 'Mettez à jour d\'abord pour que pkg installe le paquet Ollama actuel.',
-          },
-          {
-            title: 'Installer Ollama.',
-            whyItMatters: 'Termux fournit Ollama en paquet (version 0.40.3 au moment de la rédaction) ; aucune compilation manuelle n\'est nécessaire.',
-          },
-          {
-            title: 'Démarrer le serveur Ollama.',
-            whyItMatters: 'Le serveur doit tourner en arrière-plan avant de télécharger ou d\'exécuter un modèle.',
-          },
-          {
-            title: 'Télécharger et exécuter un modèle.',
-            whyItMatters: 'Utilisez qwen3.5:4b sur les téléphones de 6 Go ; qwen3.5:9b demande beaucoup plus de mémoire.',
-          },
+        items: [
+          '**1. Installer Termux depuis F-Droid ou GitHub.** Le README de Termux qualifie la version Google Play d\'expérimentale et déconseille de mélanger les sources d\'installation.',
+          '**2. Mettre à jour les listes de paquets.** Mettez à jour d\'abord pour que pkg installe le paquet Ollama actuel.',
+          '**3. Installer Ollama.** Termux fournit Ollama en paquet (version 0.40.3 au moment de la rédaction) ; aucune compilation manuelle n\'est nécessaire.',
+          '**4. Démarrer le serveur Ollama.** Le serveur doit tourner en arrière-plan avant de télécharger ou d\'exécuter un modèle.',
+          '**5. Télécharger et exécuter un modèle.** Utilisez qwen3.5:4b sur les téléphones de 6 Go ; qwen3.5:9b demande beaucoup plus de mémoire.',
         ],
         codeBlock: 'pkg update && pkg upgrade\npkg install ollama\nollama serve &\nollama run qwen3.5:4b',
         codeLanguage: 'bash',
@@ -542,7 +497,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     seoTitle: '日本のAndroid向けローカルLLMアプリ比較（2026）',
     metaDescription: 'PocketPal AI、MLC Chat、Termux + OllamaでAndroidでも日本語LLMをオフライン実行。Qwen3.5 4B/9BとLlama-3-ELYZA-JP-8BをRAM・手順・APPIで比較。',
     publishDate: '2026-05-27',
-    dateModified: '2026-10-17',
+    dateModified: '2026-12-13',
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-04-17',
     current_models_mentioned: ['Qwen3.5 4B', 'Qwen3.5 9B', 'Llama-3-ELYZA-JP-8B', 'Rinna 3.6B'],
@@ -626,24 +581,12 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         content: [
           '<strong>OllamaはAndroidのTermux内で、root権限なしに5つの手順で動作します。</strong>6 GB以上のRAMを搭載したスマートフォンを使用してください。',
         ],
-        numberedItems: [
-          {
-            title: 'TermuxをF-DroidまたはGitHubから導入する。',
-            whyItMatters: 'TermuxのREADMEはGoogle Play版を実験的としており、導入元を混在させないよう警告しています。',
-          },
-          { title: 'パッケージ一覧を更新する。', whyItMatters: '先に更新すると、pkgが最新のOllamaパッケージを導入します。' },
-          {
-            title: 'Ollamaを導入する。',
-            whyItMatters: 'TermuxはOllamaをパッケージとして提供しており（執筆時点でバージョン0.40.3）、手動ビルドは不要です。',
-          },
-          {
-            title: 'Ollamaサーバーを起動する。',
-            whyItMatters: 'モデルを取得・実行する前に、サーバーをバックグラウンドで動かしておく必要があります。',
-          },
-          {
-            title: 'モデルを取得して実行する。',
-            whyItMatters: '6 GBの端末ではqwen3.5:4bを使います。qwen3.5:9bははるかに多くのメモリを必要とします。',
-          },
+        items: [
+          '**1. TermuxをF-DroidまたはGitHubから導入する。**TermuxのREADMEはGoogle Play版を実験的としており、導入元を混在させないよう警告しています。',
+          '**2. パッケージ一覧を更新する。**先に更新すると、pkgが最新のOllamaパッケージを導入します。',
+          '**3. Ollamaを導入する。**TermuxはOllamaをパッケージとして提供しており（執筆時点でバージョン0.40.3）、手動ビルドは不要です。',
+          '**4. Ollamaサーバーを起動する。**モデルを取得・実行する前に、サーバーをバックグラウンドで動かしておく必要があります。',
+          '**5. モデルを取得して実行する。**6 GBの端末ではqwen3.5:4bを使います。qwen3.5:9bははるかに多くのメモリを必要とします。',
         ],
         codeBlock: 'pkg update && pkg upgrade\npkg install ollama\nollama serve &\nollama run qwen3.5:4b',
         codeLanguage: 'bash',
@@ -699,7 +642,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     seoTitle: 'Mejores apps de LLM local para Android en Japón (2026)',
     metaDescription: 'PocketPal AI, MLC Chat y Termux + Ollama ejecutan LLM en japonés sin conexión en Android. Comparativa de Qwen3.5 4B/9B y Llama-3-ELYZA-JP-8B: RAM, instalación y APPI.',
     publishDate: '2026-05-27',
-    dateModified: '2026-10-17',
+    dateModified: '2026-12-13',
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-04-17',
     current_models_mentioned: ['Qwen3.5 4B', 'Qwen3.5 9B', 'Llama-3-ELYZA-JP-8B', 'Rinna 3.6B'],
@@ -787,27 +730,12 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         content: [
           '<strong>Ollama se ejecuta en Android dentro de Termux en cinco pasos, sin acceso root.</strong> Usa un móvil con 6 GB de RAM o más.',
         ],
-        numberedItems: [
-          {
-            title: 'Instala Termux desde F-Droid o GitHub.',
-            whyItMatters: 'El README de Termux califica la versión de Google Play de experimental y advierte de no mezclar fuentes de instalación.',
-          },
-          {
-            title: 'Actualiza las listas de paquetes.',
-            whyItMatters: 'Actualiza primero para que pkg instale el paquete actual de Ollama.',
-          },
-          {
-            title: 'Instala Ollama.',
-            whyItMatters: 'Termux ofrece Ollama como paquete (versión 0.40.3 al redactar); no hace falta compilar a mano.',
-          },
-          {
-            title: 'Inicia el servidor de Ollama.',
-            whyItMatters: 'El servidor debe ejecutarse en segundo plano antes de descargar o ejecutar un modelo.',
-          },
-          {
-            title: 'Descarga y ejecuta un modelo.',
-            whyItMatters: 'Usa qwen3.5:4b en móviles de 6 GB; qwen3.5:9b necesita mucha más memoria.',
-          },
+        items: [
+          '**1. Instala Termux desde F-Droid o GitHub.** El README de Termux califica la versión de Google Play de experimental y advierte de no mezclar fuentes de instalación.',
+          '**2. Actualiza las listas de paquetes.** Actualiza primero para que pkg instale el paquete actual de Ollama.',
+          '**3. Instala Ollama.** Termux ofrece Ollama como paquete (versión 0.40.3 al redactar); no hace falta compilar a mano.',
+          '**4. Inicia el servidor de Ollama.** El servidor debe ejecutarse en segundo plano antes de descargar o ejecutar un modelo.',
+          '**5. Descarga y ejecuta un modelo.** Usa qwen3.5:4b en móviles de 6 GB; qwen3.5:9b necesita mucha más memoria.',
         ],
         codeBlock: 'pkg update && pkg upgrade\npkg install ollama\nollama serve &\nollama run qwen3.5:4b',
         codeLanguage: 'bash',
@@ -863,7 +791,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     seoTitle: 'Melhores apps de LLM local para Android no Japão (2026)',
     metaDescription: 'PocketPal AI, MLC Chat e Termux + Ollama rodam LLMs em japonês offline no Android. Compare Qwen3.5 4B/9B e Llama-3-ELYZA-JP-8B por RAM, instalação e APPI.',
     publishDate: '2026-05-27',
-    dateModified: '2026-10-17',
+    dateModified: '2026-12-13',
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-04-17',
     current_models_mentioned: ['Qwen3.5 4B', 'Qwen3.5 9B', 'Llama-3-ELYZA-JP-8B', 'Rinna 3.6B'],
@@ -951,27 +879,12 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         content: [
           '<strong>O Ollama roda no Android dentro do Termux em cinco passos, sem acesso root.</strong> Use um celular com 6 GB de RAM ou mais.',
         ],
-        numberedItems: [
-          {
-            title: 'Instale o Termux pelo F-Droid ou GitHub.',
-            whyItMatters: 'O README do Termux descreve a versão do Google Play como experimental e avisa para não misturar fontes de instalação.',
-          },
-          {
-            title: 'Atualize as listas de pacotes.',
-            whyItMatters: 'Atualize primeiro para que o pkg instale o pacote atual do Ollama.',
-          },
-          {
-            title: 'Instale o Ollama.',
-            whyItMatters: 'O Termux oferece o Ollama como pacote (versão 0.40.3 na data de redação); não é preciso compilar manualmente.',
-          },
-          {
-            title: 'Inicie o servidor do Ollama.',
-            whyItMatters: 'O servidor precisa rodar em segundo plano antes de baixar ou executar um modelo.',
-          },
-          {
-            title: 'Baixe e execute um modelo.',
-            whyItMatters: 'Use qwen3.5:4b em celulares de 6 GB; o qwen3.5:9b exige bem mais memória.',
-          },
+        items: [
+          '**1. Instale o Termux pelo F-Droid ou GitHub.** O README do Termux descreve a versão do Google Play como experimental e avisa para não misturar fontes de instalação.',
+          '**2. Atualize as listas de pacotes.** Atualize primeiro para que o pkg instale o pacote atual do Ollama.',
+          '**3. Instale o Ollama.** O Termux oferece o Ollama como pacote (versão 0.40.3 na data de redação); não é preciso compilar manualmente.',
+          '**4. Inicie o servidor do Ollama.** O servidor precisa rodar em segundo plano antes de baixar ou executar um modelo.',
+          '**5. Baixe e execute um modelo.** Use qwen3.5:4b em celulares de 6 GB; o qwen3.5:9b exige bem mais memória.',
         ],
         codeBlock: 'pkg update && pkg upgrade\npkg install ollama\nollama serve &\nollama run qwen3.5:4b',
         codeLanguage: 'bash',
@@ -1027,7 +940,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     seoTitle: 'أفضل تطبيقات LLM المحلية لـ Android في اليابان (2026)',
     metaDescription: 'يشغّل PocketPal AI وMLC Chat وTermux + Ollama نماذج LLM يابانية دون إنترنت على Android. قارن Qwen3.5 4B/9B وLlama-3-ELYZA-JP-8B حسب RAM والإعداد وقانون APPI.',
     publishDate: '2026-05-27',
-    dateModified: '2026-10-17',
+    dateModified: '2026-12-13',
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-04-17',
     current_models_mentioned: ['Qwen3.5 4B', 'Qwen3.5 9B', 'Llama-3-ELYZA-JP-8B', 'Rinna 3.6B'],
@@ -1115,27 +1028,12 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         content: [
           '<strong>يعمل Ollama على Android داخل Termux في خمس خطوات ودون صلاحيات root.</strong> استخدم هاتفاً بذاكرة RAM لا تقل عن 6 جيجابايت.',
         ],
-        numberedItems: [
-          {
-            title: 'ثبّت Termux من F-Droid أو GitHub.',
-            whyItMatters: 'يصف README الخاص بـ Termux نسخة Google Play بأنها تجريبية ويحذّر من خلط مصادر التثبيت.',
-          },
-          {
-            title: 'حدّث قوائم الحزم.',
-            whyItMatters: 'حدّث أولاً ليثبّت pkg أحدث حزمة Ollama.',
-          },
-          {
-            title: 'ثبّت Ollama.',
-            whyItMatters: 'يوفّر Termux حزمة Ollama (الإصدار 0.40.3 وقت الكتابة)، فلا حاجة إلى بناء يدوي.',
-          },
-          {
-            title: 'شغّل خادم Ollama.',
-            whyItMatters: 'يجب أن يعمل الخادم في الخلفية قبل تنزيل أي نموذج أو تشغيله.',
-          },
-          {
-            title: 'نزّل نموذجاً وشغّله.',
-            whyItMatters: 'استخدم qwen3.5:4b على هواتف 6 جيجابايت؛ أما qwen3.5:9b فيحتاج إلى ذاكرة أكبر بكثير.',
-          },
+        items: [
+          '**1. ثبّت Termux من F-Droid أو GitHub.** يصف README الخاص بـ Termux نسخة Google Play بأنها تجريبية ويحذّر من خلط مصادر التثبيت.',
+          '**2. حدّث قوائم الحزم.** حدّث أولاً ليثبّت pkg أحدث حزمة Ollama.',
+          '**3. ثبّت Ollama.** يوفّر Termux حزمة Ollama (الإصدار 0.40.3 وقت الكتابة)، فلا حاجة إلى بناء يدوي.',
+          '**4. شغّل خادم Ollama.** يجب أن يعمل الخادم في الخلفية قبل تنزيل أي نموذج أو تشغيله.',
+          '**5. نزّل نموذجاً وشغّله.** استخدم qwen3.5:4b على هواتف 6 جيجابايت؛ أما qwen3.5:9b فيحتاج إلى ذاكرة أكبر بكثير.',
         ],
         codeBlock: 'pkg update && pkg upgrade\npkg install ollama\nollama serve &\nollama run qwen3.5:4b',
         codeLanguage: 'bash',
@@ -1191,7 +1089,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     seoTitle: '日本Android本地LLM应用推荐（2026）',
     metaDescription: 'PocketPal AI、MLC Chat和Termux + Ollama可在Android上离线运行日语LLM。按内存、安装方式和APPI对比Qwen3.5 4B/9B与Llama-3-ELYZA-JP-8B。',
     publishDate: '2026-05-27',
-    dateModified: '2026-10-17',
+    dateModified: '2026-12-13',
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-04-17',
     current_models_mentioned: ['Qwen3.5 4B', 'Qwen3.5 9B', 'Llama-3-ELYZA-JP-8B', 'Rinna 3.6B'],
@@ -1268,15 +1166,12 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         content: [
           '<strong>Ollama可在Android的Termux中通过五个步骤运行，无需root权限。</strong>请使用内存6 GB或以上的手机。',
         ],
-        numberedItems: [
-          {
-            title: '从F-Droid或GitHub安装Termux。',
-            whyItMatters: 'Termux的README称Google Play版为实验性版本，并警告不要混用安装来源。',
-          },
-          { title: '更新软件包列表。', whyItMatters: '先更新，pkg才会安装最新的Ollama软件包。' },
-          { title: '安装Ollama。', whyItMatters: 'Termux以软件包形式提供Ollama（撰写时为0.40.3版），无需手动构建。' },
-          { title: '启动Ollama服务。', whyItMatters: '在拉取或运行模型之前，服务必须在后台运行。' },
-          { title: '拉取并运行模型。', whyItMatters: '6 GB手机请使用qwen3.5:4b；qwen3.5:9b需要多得多的内存。' },
+        items: [
+          '**1. 从F-Droid或GitHub安装Termux。**Termux的README称Google Play版为实验性版本，并警告不要混用安装来源。',
+          '**2. 更新软件包列表。**先更新，pkg才会安装最新的Ollama软件包。',
+          '**3. 安装Ollama。**Termux以软件包形式提供Ollama（撰写时为0.40.3版），无需手动构建。',
+          '**4. 启动Ollama服务。**在拉取或运行模型之前，服务必须在后台运行。',
+          '**5. 拉取并运行模型。**6 GB手机请使用qwen3.5:4b；qwen3.5:9b需要多得多的内存。',
         ],
         codeBlock: 'pkg update && pkg upgrade\npkg install ollama\nollama serve &\nollama run qwen3.5:4b',
         codeLanguage: 'bash',
@@ -1332,7 +1227,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     seoTitle: '일본 Android 로컬 LLM 앱 추천 (2026)',
     metaDescription: 'PocketPal AI, MLC Chat, Termux + Ollama로 Android에서 일본어 LLM을 오프라인 실행합니다. Qwen3.5 4B/9B와 Llama-3-ELYZA-JP-8B를 RAM, 설치 방법, APPI 기준으로 비교합니다.',
     publishDate: '2026-05-27',
-    dateModified: '2026-10-17',
+    dateModified: '2026-12-13',
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-04-17',
     current_models_mentioned: ['Qwen3.5 4B', 'Qwen3.5 9B', 'Llama-3-ELYZA-JP-8B', 'Rinna 3.6B'],
@@ -1459,24 +1354,12 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         content: [
           '<strong>Ollama는 Android의 Termux 안에서 루팅 없이 다섯 단계로 실행됩니다.</strong> RAM 6 GB 이상의 스마트폰을 사용하십시오.',
         ],
-        numberedItems: [
-          {
-            title: 'F-Droid 또는 GitHub에서 Termux를 설치합니다.',
-            whyItMatters: 'Termux README는 Google Play 버전을 실험적이라고 하며 설치 출처를 섞지 말라고 경고합니다.',
-          },
-          { title: '패키지 목록을 업데이트합니다.', whyItMatters: '먼저 업데이트해야 pkg가 최신 Ollama 패키지를 설치합니다.' },
-          {
-            title: 'Ollama를 설치합니다.',
-            whyItMatters: 'Termux는 Ollama를 패키지로 제공하므로(작성 시점 버전 0.40.3) 수동 빌드가 필요 없습니다.',
-          },
-          {
-            title: 'Ollama 서버를 시작합니다.',
-            whyItMatters: '모델을 내려받거나 실행하기 전에 서버가 백그라운드에서 실행 중이어야 합니다.',
-          },
-          {
-            title: '모델을 내려받아 실행합니다.',
-            whyItMatters: '6 GB 스마트폰에서는 qwen3.5:4b를 사용하십시오. qwen3.5:9b는 훨씬 많은 메모리가 필요합니다.',
-          },
+        items: [
+          '**1. F-Droid 또는 GitHub에서 Termux를 설치합니다.** Termux README는 Google Play 버전을 실험적이라고 하며 설치 출처를 섞지 말라고 경고합니다.',
+          '**2. 패키지 목록을 업데이트합니다.** 먼저 업데이트해야 pkg가 최신 Ollama 패키지를 설치합니다.',
+          '**3. Ollama를 설치합니다.** Termux는 Ollama를 패키지로 제공하므로(작성 시점 버전 0.40.3) 수동 빌드가 필요 없습니다.',
+          '**4. Ollama 서버를 시작합니다.** 모델을 내려받거나 실행하기 전에 서버가 백그라운드에서 실행 중이어야 합니다.',
+          '**5. 모델을 내려받아 실행합니다.** 6 GB 스마트폰에서는 qwen3.5:4b를 사용하십시오. qwen3.5:9b는 훨씬 많은 메모리가 필요합니다.',
         ],
         codeBlock: 'pkg update && pkg upgrade\npkg install ollama\nollama serve &\nollama run qwen3.5:4b',
         codeLanguage: 'bash',
