@@ -17,13 +17,13 @@ export const app: ToolRecord = {
   categories: ['search-deep-research', 'local-search'],
   interfaces: ['web'],
   locality: 'hybrid', // the metasearch engine runs on your own machine, but each query is forwarded to the upstream search engines (docs: "mixing your queries with searches on other platforms")
-  platforms: ['linux', 'mac', 'win'], // delivered as a container image (Docker or Podman) plus install scripts; the docs page does not list host operating systems, so this is an inference from the container route
+  platforms: ['linux', 'mac', 'win'], // delivered as a container image (Docker or Podman) plus install scripts; utils/searxng.sh targets Debian/Ubuntu, Arch and Fedora; mac and win are an inference from the container route
   worksWith: ['Open WebUI', 'Farfalle', 'Vane'], // front ends that name SearXNG as a search provider (Open WebUI docs, Farfalle review, Vane tile)
   engine: 'external', // contains no language model; results are consumed by whichever LLM front end calls it
   license: 'AGPL-3.0', // GitHub API licence field, 2026-10-24
   price: 'free',
   hardware: { ramGb: null, vramGb: null, cpuOnly: null }, // the docs state no hardware requirement
-  stars: 38794, // GitHub API stargazers_count, 2026-10-24
+  stars: 40476, // GitHub API stargazers_count, 2026-12-13
   addedDate: '2026-10-24',
   status: 'listed',
   uses: ['serve'],
@@ -47,14 +47,14 @@ export const app: ToolRecord = {
   },
   reviewSlug: 'searxng-review',
   pqReview: {
-    date: '2026-10-24',
-    version: '2026.10.24-ef0ec03da',
+    date: '2026-12-13',
+    version: '2026.12.12-24d2ed53d',
     versionSourceUrl: 'https://hub.docker.com/r/searxng/searxng/tags',
   },
   // Comparison attributes: verified against docs.searxng.org on 2026-10-24; a missing key = not stated there, never false.
   compare: { webSearch: true },
   verdict: 'Best for people who already run a local LLM front end and want a self-hosted web-search backend they control; limited by a Docker-based setup, a json setting that is off by default, queries that still reach upstream search engines and privacy claims PromptQuorum could not audit.',
-  lastVerifiedDate: '2026-10-24',
-  lastUpstreamUpdate: '2026-10-24', // GitHub API pushed_at 2026-10-24T08:49Z; newest Docker Hub tag 2026.10.24-ef0ec03da pushed the same day (no GitHub releases exist)
+  lastVerifiedDate: '2026-12-13',
+  lastUpstreamUpdate: '2026-12-12', // GitHub API pushed_at 2026-12-12T12:34Z; Docker Hub tag 2026.12.12-24d2ed53d pushed the same day (no GitHub releases exist)
   lastUpstreamUpdateSource: 'https://github.com/searxng/searxng',
 }
