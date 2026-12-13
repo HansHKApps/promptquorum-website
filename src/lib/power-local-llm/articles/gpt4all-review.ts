@@ -107,7 +107,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         numberedItems: [
           { title: 'March 2023: Initial release and GPT4All-J technical report', whyItMatters: 'The original [GPT4All technical report](https://s3.amazonaws.com/static.nomic.ai/gpt4all/2023_GPT4All_Technical_Report.pdf) and the follow-up [GPT4All-J report](https://static.nomic.ai/gpt4all/2023_GPT4All-J_Technical_Report_2.pdf) describe training an assistant-style chatbot via large-scale data distillation, with the Apache-2-licensed GPT4All-J model released for unrestricted commercial use.' },
           { title: 'June 2023: Docker-based API server added', whyItMatters: 'Introduced an OpenAI-compatible HTTP endpoint for local inference, letting other applications call a locally running model the same way they would call a cloud API. The current app has its own built-in API server instead.' },
-          { title: 'July 2023: LocalDocs reaches stable support', whyItMatters: 'Added the ability to privately and locally chat with your own documents — one of GPT4All\'s most-used features today.' },
+          { title: 'July 2023: LocalDocs reaches stable support', whyItMatters: 'Added the ability to privately and locally chat with your own documents.' },
           { title: 'v3.0.0 — July 2, 2024: Redesigned chat application', whyItMatters: 'A significant UI redesign of the desktop chat app alongside an improved LocalDocs workflow, per the [official GitHub releases page](https://github.com/nomic-ai/gpt4all/releases).' },
           { title: 'v3.4.0 — October 8, 2024: BM25 hybrid search for LocalDocs', whyItMatters: 'Added BM25 hybrid search to LocalDocs and Excel spreadsheet attachment support, improving document-retrieval accuracy.' },
           { title: 'v3.6.0 — December 19, 2024: Built-in JavaScript code interpreter', whyItMatters: 'Added a built-in JavaScript code-interpreter tool plus a dedicated Reasoner model for tool-using workflows.' },
@@ -133,7 +133,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       requirements: {
         id: 'models-and-requirements',
         title: 'Models, GPU Support, and System Requirements',
-        content: '**GPT4All runs on a CPU alone, but the CPU must support AVX or AVX2, and each model needs its own amount of RAM.** The table follows the project’s [system requirements file](https://github.com/nomic-ai/gpt4all/blob/main/gpt4all-chat/system_requirements.md).',
+        content: '**GPT4All needs no graphics card, but its processor has to support AVX or AVX2, and RAM needs differ from model to model.** The table follows the project’s [system requirements file](https://github.com/nomic-ai/gpt4all/blob/main/gpt4all-chat/system_requirements.md).',
         columns: ['Component', 'Minimum', 'Recommended'],
         rows: [
           { 'Component': 'Windows/Linux CPU', 'Minimum': 'Core i3-2100 or AMD FX-4100', 'Recommended': 'Ryzen 5 3600 or Core i7-10700' },
@@ -169,7 +169,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         subsections: [
           {
             title: 'Download a model and chat fully offline',
-            content: 'Open GPT4All\'s built-in model list, pick a model sized for your hardware (a smaller model is the safer starting point on a CPU-only laptop), and download it. Once the download finishes, you can turn off your internet connection entirely and keep chatting — the model runs locally through GPT4All\'s bundled llama.cpp-based engine, so no request ever leaves your machine.',
+            content: 'Open GPT4All\'s built-in model list, pick a model sized for your hardware (a smaller model is the safer starting point on a CPU-only laptop), and download it. Once the download finishes, you can turn off your internet connection entirely and keep chatting — the model runs locally through GPT4All\'s bundled llama.cpp-based engine, so your prompts are processed there rather than by a cloud provider.',
           },
           {
             title: 'Use LocalDocs to chat with your own PDFs or text files',
@@ -263,7 +263,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**[Enchanted](https://github.com/gluonfield/enchanted)** — an open-source native Mac/iOS client built specifically for [Ollama](https://ollama.com); narrower in platform scope than GPT4All but native to Apple platforms. See the [Enchanted review](/power-local-llm/enchanted-review).',
           '**[BoltAI](https://boltai.com)** — a native macOS AI assistant app with deep OS-level integration (system-wide shortcuts, app integrations) alongside local and cloud model support; see the [BoltAI review](/power-local-llm/boltai-review).',
           '**[AnythingLLM](https://anythingllm.com)** — a document-chat and RAG-focused app; if retrieval over your own documents is the main feature you need beyond what LocalDocs offers, see the [AnythingLLM vs. PrivateGPT vs. Open WebUI RAG comparison](/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag).',
-          '**[Open WebUI](https://openwebui.com)** — a self-hosted, browser-based chat interface typically run alongside Ollama; unlike GPT4All, it is deployed as a web app (often in a container) rather than a native desktop client you install directly.',
+          '**[Open WebUI](https://openwebui.com)** — a self-hosted, browser-based chat interface typically run alongside Ollama; unlike GPT4All, it is usually deployed as a web app (often in a container) rather than a native desktop client you install directly.',
         ],
         note: 'This is not an exhaustive list of local-first chat clients — see the [Local LLM Software Directory](/directory) for the full, regularly updated catalog, including GPT4All\'s own directory entry.',
       },
@@ -439,7 +439,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         numberedItems: [
           { title: 'März 2023: Erstveröffentlichung und GPT4All-J-Technikbericht', whyItMatters: 'Der ursprüngliche [GPT4All-Technikbericht](https://s3.amazonaws.com/static.nomic.ai/gpt4all/2023_GPT4All_Technical_Report.pdf) und der nachfolgende [GPT4All-J-Bericht](https://static.nomic.ai/gpt4all/2023_GPT4All-J_Technical_Report_2.pdf) beschreiben das Training eines assistentenartigen Chatbots durch groß angelegte Daten-Distillation, mit dem unter Apache-2 lizenzierten GPT4All-J-Modell für uneingeschränkte kommerzielle Nutzung.' },
           { title: 'Juni 2023: Docker-basierter API-Server hinzugefügt', whyItMatters: 'Führte einen OpenAI-kompatiblen HTTP-Endpunkt für lokale Inferenz ein, sodass andere Anwendungen ein lokal laufendes Modell genauso aufrufen können wie eine Cloud-API. Die aktuelle App hat stattdessen einen eigenen eingebauten API-Server.' },
-          { title: 'Juli 2023: LocalDocs erreicht stabile Unterstützung', whyItMatters: 'Fügte die Möglichkeit hinzu, privat und lokal mit eigenen Dokumenten zu chatten — heute eine der meistgenutzten Funktionen von GPT4All.' },
+          { title: 'Juli 2023: LocalDocs erreicht stabile Unterstützung', whyItMatters: 'Fügte die Möglichkeit hinzu, privat und lokal mit eigenen Dokumenten zu chatten.' },
           { title: 'v3.0.0 — 2. Juli 2024: Neu gestaltete Chat-Anwendung', whyItMatters: 'Eine bedeutende UI-Überarbeitung der Desktop-Chat-App zusammen mit einem verbesserten LocalDocs-Workflow, laut der [offiziellen GitHub-Releases-Seite](https://github.com/nomic-ai/gpt4all/releases).' },
           { title: 'v3.4.0 — 8. Oktober 2024: BM25-Hybridsuche für LocalDocs', whyItMatters: 'Fügte BM25-Hybridsuche zu LocalDocs sowie Unterstützung für Excel-Tabellenanhänge hinzu und verbesserte damit die Trefferqualität bei Dokumenten.' },
           { title: 'v3.6.0 — 19. Dezember 2024: Eingebauter JavaScript-Code-Interpreter', whyItMatters: 'Fügte ein eingebautes JavaScript-Code-Interpreter-Werkzeug sowie ein dediziertes Reasoner-Modell für werkzeugnutzende Workflows hinzu.' },
@@ -501,7 +501,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         subsections: [
           {
             title: 'Ein Modell herunterladen und vollständig offline chatten',
-            content: 'Öffnen Sie GPT4Alls eingebaute Modellliste, wählen Sie ein für Ihre Hardware passendes Modell (auf einem reinen CPU-Laptop ist ein kleineres Modell der sicherere Einstieg) und laden Sie es herunter. Sobald der Download abgeschlossen ist, können Sie Ihre Internetverbindung vollständig deaktivieren und weiterchatten — das Modell läuft lokal über GPT4Alls eingebaute, auf llama.cpp basierende Engine, sodass keine Anfrage Ihren Rechner verlässt.',
+            content: 'Öffnen Sie GPT4Alls eingebaute Modellliste, wählen Sie ein für Ihre Hardware passendes Modell (auf einem reinen CPU-Laptop ist ein kleineres Modell der sicherere Einstieg) und laden Sie es herunter. Sobald der Download abgeschlossen ist, können Sie Ihre Internetverbindung vollständig deaktivieren und weiterchatten — das Modell läuft lokal über GPT4Alls eingebaute, auf llama.cpp basierende Engine, sodass Ihre Eingaben dort und nicht bei einem Cloud-Anbieter verarbeitet werden.',
           },
           {
             title: 'LocalDocs nutzen, um mit eigenen PDFs oder Textdateien zu chatten',
@@ -595,7 +595,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**[Enchanted](https://github.com/gluonfield/enchanted)** — ein quelloffener, nativer Mac/iOS-Client, speziell für [Ollama](https://ollama.com) gebaut; im Plattformumfang enger als GPT4All, aber nativ für Apple-Plattformen. Siehe die [Enchanted Review](/de/power-local-llm/enchanted-review).',
           '**[BoltAI](https://boltai.com)** — eine native macOS-KI-Assistenten-App mit tiefer Betriebssystem-Integration (systemweite Shortcuts, App-Integrationen) neben lokaler und Cloud-Modell-Unterstützung; siehe die [BoltAI Review](/de/power-local-llm/boltai-review).',
           '**[AnythingLLM](https://anythingllm.com)** — eine auf Dokumenten-Chat und RAG fokussierte App; wenn Retrieval über eigene Dokumente über das hinaus, was LocalDocs bietet, Ihre Hauptfunktion ist, siehe den [Vergleich AnythingLLM vs. PrivateGPT vs. Open WebUI RAG](/de/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag).',
-          '**[Open WebUI](https://openwebui.com)** — eine selbst gehostete, browserbasierte Chat-Oberfläche, typischerweise zusammen mit Ollama betrieben; anders als GPT4All wird sie als Web-App (oft in einem Container) bereitgestellt, statt als nativer Desktop-Client, den Sie direkt installieren.',
+          '**[Open WebUI](https://openwebui.com)** — eine selbst gehostete, browserbasierte Chat-Oberfläche, typischerweise zusammen mit Ollama betrieben; anders als GPT4All wird sie meist als Web-App (oft in einem Container) bereitgestellt, statt als nativer Desktop-Client, den Sie direkt installieren.',
         ],
         note: 'Dies ist keine erschöpfende Liste lokal-first Chat-Clients — siehe das [lokale KI-Software-Verzeichnis](/de/directory) für den vollständigen, regelmäßig aktualisierten Katalog, einschließlich GPT4Alls eigenem Verzeichniseintrag.',
       },
@@ -771,7 +771,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         numberedItems: [
           { title: 'Mars 2023 : première version et rapport technique GPT4All-J', whyItMatters: 'Le [rapport technique GPT4All original](https://s3.amazonaws.com/static.nomic.ai/gpt4all/2023_GPT4All_Technical_Report.pdf) et le [rapport GPT4All-J](https://static.nomic.ai/gpt4all/2023_GPT4All-J_Technical_Report_2.pdf) qui a suivi décrivent l\'entraînement d\'un chatbot de type assistant par distillation de données à grande échelle, avec le modèle GPT4All-J sous licence Apache-2 publié pour un usage commercial sans restriction.' },
           { title: 'Juin 2023 : ajout du serveur API basé sur Docker', whyItMatters: 'A introduit un point de terminaison HTTP compatible OpenAI pour l\'inférence locale, permettant à d\'autres applications d\'appeler un modèle en cours d\'exécution locale comme elles appelleraient une API cloud. L\'application actuelle dispose à la place de son propre serveur API intégré.' },
-          { title: 'Juillet 2023 : LocalDocs atteint un support stable', whyItMatters: 'A ajouté la possibilité de discuter en privé et localement avec ses propres documents — l\'une des fonctionnalités les plus utilisées de GPT4All aujourd\'hui.' },
+          { title: 'Juillet 2023 : LocalDocs atteint un support stable', whyItMatters: 'A ajouté la possibilité de discuter en privé et localement avec ses propres documents.' },
           { title: 'v3.0.0 — 2 juillet 2024 : application de chat repensée', whyItMatters: 'Une refonte importante de l\'interface de l\'application de chat de bureau, accompagnée d\'un flux LocalDocs amélioré, selon la [page officielle des releases GitHub](https://github.com/nomic-ai/gpt4all/releases).' },
           { title: 'v3.4.0 — 8 octobre 2024 : recherche hybride BM25 pour LocalDocs', whyItMatters: 'A ajouté la recherche hybride BM25 à LocalDocs ainsi que la prise en charge des pièces jointes de tableurs Excel, améliorant la pertinence de la recherche documentaire.' },
           { title: 'v3.6.0 — 19 décembre 2024 : interpréteur JavaScript intégré', whyItMatters: 'A ajouté un outil d\'interprétation de code JavaScript intégré, ainsi qu\'un modèle Reasoner dédié pour les flux utilisant des outils.' },
@@ -833,7 +833,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         subsections: [
           {
             title: 'Télécharger un modèle et discuter entièrement hors ligne',
-            content: 'Ouvrez la liste de modèles intégrée de GPT4All, choisissez un modèle adapté à votre matériel (un modèle plus petit est le point de départ le plus sûr sur un ordinateur portable uniquement CPU), et téléchargez-le. Une fois le téléchargement terminé, vous pouvez couper entièrement votre connexion internet et continuer à discuter — le modèle s\'exécute localement via le moteur intégré de GPT4All basé sur llama.cpp, si bien qu\'aucune requête ne quitte votre machine.',
+            content: 'Ouvrez la liste de modèles intégrée de GPT4All, choisissez un modèle adapté à votre matériel (un modèle plus petit est le point de départ le plus sûr sur un ordinateur portable uniquement CPU), et téléchargez-le. Une fois le téléchargement terminé, vous pouvez couper entièrement votre connexion internet et continuer à discuter — le modèle s\'exécute localement via le moteur intégré de GPT4All basé sur llama.cpp, vos requêtes y sont donc traitées, et non par un fournisseur cloud.',
           },
           {
             title: 'Utiliser LocalDocs pour discuter avec vos propres PDF ou fichiers texte',
@@ -927,7 +927,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**[Enchanted](https://github.com/gluonfield/enchanted)** — un client natif Mac/iOS open source construit spécifiquement pour [Ollama](https://ollama.com) ; plus restreint que GPT4All en termes de plateformes mais natif aux plateformes Apple. Voir la [revue d\'Enchanted](/fr/power-local-llm/enchanted-review).',
           '**[BoltAI](https://boltai.com)** — une application d\'assistant IA native pour macOS avec une intégration profonde au niveau du système d\'exploitation (raccourcis à l\'échelle du système, intégrations d\'applications) aux côtés du support de modèles locaux et cloud ; voir la [revue de BoltAI](/fr/power-local-llm/boltai-review).',
           '**[AnythingLLM](https://anythingllm.com)** — une application axée sur le chat documentaire et le RAG ; si la recherche dans vos propres documents au-delà de ce qu\'offre LocalDocs est la fonctionnalité principale dont vous avez besoin, voir le [comparatif AnythingLLM vs. PrivateGPT vs. Open WebUI RAG](/fr/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag).',
-          '**[Open WebUI](https://openwebui.com)** — une interface de chat auto-hébergée et basée sur navigateur, généralement exécutée aux côtés d\'Ollama ; contrairement à GPT4All, elle se déploie comme une application web (souvent dans un conteneur) plutôt que comme un client de bureau natif que vous installez directement.',
+          '**[Open WebUI](https://openwebui.com)** — une interface de chat auto-hébergée et basée sur navigateur, généralement exécutée aux côtés d\'Ollama ; contrairement à GPT4All, elle se déploie généralement comme une application web (souvent dans un conteneur) plutôt que comme un client de bureau natif que vous installez directement.',
         ],
         note: 'Ceci n\'est pas une liste exhaustive des clients de chat local-first — consultez le [répertoire des logiciels d\'IA locale](/fr/directory) pour le catalogue complet, régulièrement mis à jour, incluant l\'entrée propre de GPT4All dans le répertoire.',
       },
@@ -1103,7 +1103,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         numberedItems: [
           { title: 'Marzo de 2023: primera versión e informe técnico de GPT4All-J', whyItMatters: 'El [informe técnico original de GPT4All](https://s3.amazonaws.com/static.nomic.ai/gpt4all/2023_GPT4All_Technical_Report.pdf) y el posterior [informe de GPT4All-J](https://static.nomic.ai/gpt4all/2023_GPT4All-J_Technical_Report_2.pdf) describen el entrenamiento de un chatbot tipo asistente mediante destilación de datos a gran escala, con el modelo GPT4All-J bajo licencia Apache-2 publicado para uso comercial sin restricciones.' },
           { title: 'Junio de 2023: se añade el servidor API basado en Docker', whyItMatters: 'Introdujo un endpoint HTTP compatible con OpenAI para inferencia local, permitiendo que otras aplicaciones llamaran a un modelo local igual que llamarían a una API en la nube. La app actual tiene en su lugar su propio servidor API integrado.' },
-          { title: 'Julio de 2023: LocalDocs alcanza soporte estable', whyItMatters: 'Añadió la posibilidad de chatear de forma privada y local con tus propios documentos — hoy una de las funciones más usadas de GPT4All.' },
+          { title: 'Julio de 2023: LocalDocs alcanza soporte estable', whyItMatters: 'Añadió la posibilidad de chatear de forma privada y local con tus propios documentos.' },
           { title: 'v3.0.0 — 2 de julio de 2024: aplicación de chat rediseñada', whyItMatters: 'Un rediseño importante de la interfaz de la app de chat de escritorio junto con un flujo de LocalDocs mejorado, según la [página oficial de releases en GitHub](https://github.com/nomic-ai/gpt4all/releases).' },
           { title: 'v3.4.0 — 8 de octubre de 2024: búsqueda híbrida BM25 para LocalDocs', whyItMatters: 'Añadió búsqueda híbrida BM25 a LocalDocs y soporte para adjuntar hojas de cálculo de Excel, mejorando la precisión de la recuperación de documentos.' },
           { title: 'v3.6.0 — 19 de diciembre de 2024: intérprete de JavaScript integrado', whyItMatters: 'Añadió una herramienta integrada de intérprete de código JavaScript, junto con un modelo Reasoner dedicado para flujos de trabajo que usan herramientas.' },
@@ -1165,7 +1165,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         subsections: [
           {
             title: 'Descargar un modelo y chatear totalmente sin conexión',
-            content: 'Abre la lista de modelos integrada de GPT4All, elige un modelo acorde a tu hardware (un modelo más pequeño es el punto de partida más seguro en un portátil solo con CPU), y descárgalo. Cuando termine la descarga, puedes apagar por completo tu conexión a internet y seguir chateando — el modelo se ejecuta localmente mediante el motor integrado de GPT4All basado en llama.cpp, así que ninguna solicitud sale de tu equipo.',
+            content: 'Abre la lista de modelos integrada de GPT4All, elige un modelo acorde a tu hardware (un modelo más pequeño es el punto de partida más seguro en un portátil solo con CPU), y descárgalo. Cuando termine la descarga, puedes apagar por completo tu conexión a internet y seguir chateando — el modelo se ejecuta localmente mediante el motor integrado de GPT4All basado en llama.cpp, así que tus peticiones se procesan ahí y no en un proveedor en la nube.',
           },
           {
             title: 'Usar LocalDocs para chatear con tus propios PDF o archivos de texto',
@@ -1259,7 +1259,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**[Enchanted](https://github.com/gluonfield/enchanted)** — un cliente nativo de código abierto para Mac/iOS construido específicamente para [Ollama](https://ollama.com); más limitado que GPT4All en alcance de plataformas pero nativo en plataformas de Apple. Ver la [reseña de Enchanted](/es/power-local-llm/enchanted-review).',
           '**[BoltAI](https://boltai.com)** — una app nativa de asistente de IA para macOS con integración profunda a nivel de sistema operativo (atajos de todo el sistema, integraciones de apps) junto a soporte de modelos locales y en la nube; ver la [reseña de BoltAI](/es/power-local-llm/boltai-review).',
           '**[AnythingLLM](https://anythingllm.com)** — una app centrada en chat con documentos y RAG; si la recuperación sobre tus propios documentos más allá de lo que ofrece LocalDocs es la función principal que necesitas, ver el [comparativo AnythingLLM vs. PrivateGPT vs. Open WebUI RAG](/es/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag).',
-          '**[Open WebUI](https://openwebui.com)** — una interfaz de chat autoalojada y basada en navegador, normalmente ejecutada junto a Ollama; a diferencia de GPT4All, se despliega como una app web (a menudo en un contenedor) en lugar de como un cliente de escritorio nativo que instalas directamente.',
+          '**[Open WebUI](https://openwebui.com)** — una interfaz de chat autoalojada y basada en navegador, normalmente ejecutada junto a Ollama; a diferencia de GPT4All, suele desplegarse como una app web (a menudo en un contenedor) en lugar de como un cliente de escritorio nativo que instalas directamente.',
         ],
         note: 'Esta no es una lista exhaustiva de clientes de chat local-first — consulta el [directorio de software de IA local](/es/directory) para el catálogo completo, actualizado con regularidad, incluida la propia entrada de GPT4All en el directorio.',
       },
@@ -1435,7 +1435,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         numberedItems: [
           { title: 'Março de 2023: lançamento inicial e relatório técnico do GPT4All-J', whyItMatters: 'O [relatório técnico original do GPT4All](https://s3.amazonaws.com/static.nomic.ai/gpt4all/2023_GPT4All_Technical_Report.pdf) e o [relatório do GPT4All-J](https://static.nomic.ai/gpt4all/2023_GPT4All-J_Technical_Report_2.pdf) que veio a seguir descrevem o treinamento de um chatbot no estilo assistente via destilação de dados em larga escala, com o modelo GPT4All-J sob licença Apache-2 lançado para uso comercial irrestrito.' },
           { title: 'Junho de 2023: adição do servidor de API baseado em Docker', whyItMatters: 'Introduziu um endpoint HTTP compatível com OpenAI para inferência local, permitindo que outros aplicativos chamassem um modelo rodando localmente do mesmo jeito que chamariam uma API na nuvem. O app atual tem, no lugar dele, um servidor de API próprio integrado.' },
-          { title: 'Julho de 2023: LocalDocs alcança suporte estável', whyItMatters: 'Adicionou a capacidade de conversar de forma privada e local com seus próprios documentos — hoje um dos recursos mais usados do GPT4All.' },
+          { title: 'Julho de 2023: LocalDocs alcança suporte estável', whyItMatters: 'Adicionou a capacidade de conversar de forma privada e local com seus próprios documentos.' },
           { title: 'v3.0.0 — 2 de julho de 2024: aplicativo de chat redesenhado', whyItMatters: 'Um redesenho significativo da interface do app de chat de desktop, junto com um fluxo de LocalDocs aprimorado, segundo a [página oficial de releases no GitHub](https://github.com/nomic-ai/gpt4all/releases).' },
           { title: 'v3.4.0 — 8 de outubro de 2024: busca híbrida BM25 para o LocalDocs', whyItMatters: 'Adicionou busca híbrida BM25 ao LocalDocs e suporte a anexos de planilhas Excel, melhorando a precisão da recuperação de documentos.' },
           { title: 'v3.6.0 — 19 de dezembro de 2024: interpretador de JavaScript integrado', whyItMatters: 'Adicionou uma ferramenta integrada de interpretação de código JavaScript, além de um modelo Reasoner dedicado para fluxos de trabalho que usam ferramentas.' },
@@ -1497,7 +1497,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         subsections: [
           {
             title: 'Baixar um modelo e conversar totalmente offline',
-            content: 'Abra a lista de modelos integrada do GPT4All, escolha um modelo do tamanho adequado ao seu hardware (um modelo menor é o ponto de partida mais seguro em um notebook só com CPU) e baixe-o. Assim que o download terminar, você pode desligar completamente sua conexão com a internet e continuar conversando — o modelo roda localmente por meio do motor integrado do GPT4All baseado em llama.cpp, então nenhuma solicitação sai do seu computador.',
+            content: 'Abra a lista de modelos integrada do GPT4All, escolha um modelo do tamanho adequado ao seu hardware (um modelo menor é o ponto de partida mais seguro em um notebook só com CPU) e baixe-o. Assim que o download terminar, você pode desligar completamente sua conexão com a internet e continuar conversando — o modelo roda localmente por meio do motor integrado do GPT4All baseado em llama.cpp, então seus prompts são processados nele, e não por um provedor na nuvem.',
           },
           {
             title: 'Usar o LocalDocs para conversar com seus próprios PDFs ou arquivos de texto',
@@ -1591,7 +1591,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**[Enchanted](https://github.com/gluonfield/enchanted)** — um cliente nativo de código aberto para Mac/iOS construído especificamente para o [Ollama](https://ollama.com); mais restrito que o GPT4All em escopo de plataformas, mas nativo nas plataformas da Apple. Veja a [análise do Enchanted](/pt/power-local-llm/enchanted-review).',
           '**[BoltAI](https://boltai.com)** — um app assistente de IA nativo para macOS com integração profunda no nível do sistema operacional (atalhos em todo o sistema, integrações com apps) ao lado de suporte a modelos locais e na nuvem; veja a [análise do BoltAI](/pt/power-local-llm/boltai-review).',
           '**[AnythingLLM](https://anythingllm.com)** — um app focado em chat com documentos e RAG; se a busca sobre seus próprios documentos além do que o LocalDocs oferece é o recurso principal de que você precisa, veja a [comparação AnythingLLM vs. PrivateGPT vs. Open WebUI RAG](/pt/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag).',
-          '**[Open WebUI](https://openwebui.com)** — uma interface de chat autoinstalada e baseada em navegador, geralmente executada junto com o Ollama; diferente do GPT4All, ela é implantada como um app web (frequentemente em um contêiner) em vez de um cliente de desktop nativo que você instala diretamente.',
+          '**[Open WebUI](https://openwebui.com)** — uma interface de chat autoinstalada e baseada em navegador, geralmente executada junto com o Ollama; diferente do GPT4All, ela costuma ser implantada como um app web (frequentemente em um contêiner) em vez de um cliente de desktop nativo que você instala diretamente.',
         ],
         note: 'Esta não é uma lista exaustiva de clientes de chat local-first — consulte o [Diretório de Software de IA Local](/pt/directory) para o catálogo completo, atualizado regularmente, incluindo a própria entrada do GPT4All no diretório.',
       },
@@ -1767,7 +1767,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         numberedItems: [
           { title: '2023年3月：初回リリースとGPT4All-Jテクニカルレポート', whyItMatters: '[GPT4Allの当初のテクニカルレポート](https://s3.amazonaws.com/static.nomic.ai/gpt4all/2023_GPT4All_Technical_Report.pdf)と、続く[GPT4All-Jレポート](https://static.nomic.ai/gpt4all/2023_GPT4All-J_Technical_Report_2.pdf)は、大規模なデータ蒸留によるアシスタント型チャットボットの学習を記述しており、Apache-2ライセンスのGPT4All-Jモデルは商用利用に制限なく公開された。' },
           { title: '2023年6月：DockerベースのAPIサーバー追加', whyItMatters: 'ローカル推論向けのOpenAI互換HTTPエンドポイントを導入し、他のアプリケーションがローカルで実行中のモデルをクラウドAPIと同じように呼び出せるようにした。現在のアプリには、代わりに独自の内蔵APIサーバーがあります。' },
-          { title: '2023年7月：LocalDocsが安定サポートに到達', whyItMatters: '自分のドキュメントとプライベートかつローカルにチャットできる機能を追加 — 現在GPT4Allで最もよく使われる機能の一つ。' },
+          { title: '2023年7月：LocalDocsが安定サポートに到達', whyItMatters: '自分のドキュメントとプライベートかつローカルにチャットできる機能を追加。' },
           { title: 'v3.0.0 — 2024年7月2日：チャットアプリケーションを再設計', whyItMatters: '[公式GitHubリリースページ](https://github.com/nomic-ai/gpt4all/releases)によると、デスクトップチャットアプリのUIの大幅な刷新と、改良されたLocalDocsワークフローを実現。' },
           { title: 'v3.4.0 — 2024年10月8日：LocalDocs向けBM25ハイブリッド検索', whyItMatters: 'LocalDocsにBM25ハイブリッド検索を追加し、Excelスプレッドシートの添付にも対応。ドキュメント検索の精度が向上した。' },
           { title: 'v3.6.0 — 2024年12月19日：内蔵JavaScriptコードインタプリタ', whyItMatters: '内蔵のJavaScriptコードインタプリタツールと、ツール使用ワークフロー向けの専用Reasonerモデルを追加。' },
@@ -1829,7 +1829,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         subsections: [
           {
             title: 'モデルをダウンロードして完全オフラインでチャットする',
-            content: 'GPT4Allの内蔵モデルリストを開き、自分のハードウェアに見合ったモデルを選んで（CPUのみのノートPCなら小さめのモデルから始めるのが安全）ダウンロードします。ダウンロードが完了したら、インターネット接続を完全に切ってもチャットを続けられます — モデルはGPT4Allの内蔵llama.cppベースエンジンを通じてローカルで実行されるため、リクエストが自分のコンピューターの外に出ることはありません。',
+            content: 'GPT4Allの内蔵モデルリストを開き、自分のハードウェアに見合ったモデルを選んで（CPUのみのノートPCなら小さめのモデルから始めるのが安全）ダウンロードします。ダウンロードが完了したら、インターネット接続を完全に切ってもチャットを続けられます — モデルはGPT4Allの内蔵llama.cppベースエンジンを通じてローカルで実行されるため、入力内容はクラウド事業者ではなく手元のコンピューターで処理されます。',
           },
           {
             title: 'LocalDocsを使って自分のPDFやテキストファイルとチャットする',
@@ -1923,7 +1923,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**[Enchanted](https://github.com/gluonfield/enchanted)** — [Ollama](https://ollama.com)専用に構築された、オープンソースのネイティブMac/iOSクライアント。プラットフォーム範囲はGPT4Allより狭いが、Appleプラットフォームにネイティブ対応。[Enchantedレビュー](/ja/power-local-llm/enchanted-review)を参照。',
           '**[BoltAI](https://boltai.com)** — システム全体のショートカットやアプリ統合など、OSレベルで深く統合されたmacOSネイティブのAIアシスタントアプリ。ローカルおよびクラウドモデル対応も併せ持つ。[BoltAIレビュー](/ja/power-local-llm/boltai-review)を参照。',
           '**[AnythingLLM](https://anythingllm.com)** — ドキュメントチャットとRAGに重点を置いたアプリ。LocalDocsが提供する以上の、自分のドキュメントに対する検索が主な必要機能であれば、[AnythingLLM vs. PrivateGPT vs. Open WebUI RAG比較](/ja/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag)を参照。',
-          '**[Open WebUI](https://openwebui.com)** — 通常はOllamaと一緒に実行される、セルフホスト型のブラウザベースチャットインターフェース。GPT4Allとは異なり、直接インストールするネイティブなデスクトップクライアントではなく、（多くの場合コンテナ内で）ウェブアプリとしてデプロイされる。',
+          '**[Open WebUI](https://openwebui.com)** — 通常はOllamaと一緒に実行される、セルフホスト型のブラウザベースチャットインターフェース。GPT4Allとは異なり、直接インストールするネイティブなデスクトップクライアントではなく、（多くの場合コンテナ内で）ウェブアプリとしてデプロイするのが一般的。',
         ],
         note: 'これはローカルファーストなチャットクライアントの網羅的なリストではありません — GPT4All自身のディレクトリエントリーを含む、定期的に更新される完全なカタログは[ローカルLLMソフトウェアディレクトリ](/ja/directory)を参照してください。',
       },
@@ -2099,7 +2099,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         numberedItems: [
           { title: '2023年3月：首次发布及GPT4All-J技术报告', whyItMatters: '[GPT4All最初的技术报告](https://s3.amazonaws.com/static.nomic.ai/gpt4all/2023_GPT4All_Technical_Report.pdf)以及随后的[GPT4All-J报告](https://static.nomic.ai/gpt4all/2023_GPT4All-J_Technical_Report_2.pdf)描述了通过大规模数据蒸馏训练助手式聊天机器人的过程，采用Apache-2许可证的GPT4All-J模型被发布用于不受限制的商业用途。' },
           { title: '2023年6月：新增基于Docker的API服务器', whyItMatters: '引入了用于本地推理的兼容OpenAI的HTTP端点，使其他应用能够像调用云端API一样调用本地运行的模型。当前版本的应用改用自带的内置API服务器。' },
-          { title: '2023年7月：LocalDocs达到稳定支持', whyItMatters: '新增了私密、本地地与自己文档对话的能力——这是当今GPT4All使用最多的功能之一。' },
+          { title: '2023年7月：LocalDocs达到稳定支持', whyItMatters: '新增了私密、本地地与自己文档对话的能力。' },
           { title: 'v3.0.0 — 2024年7月2日：重新设计聊天应用程序', whyItMatters: '根据[官方GitHub发布页面](https://github.com/nomic-ai/gpt4all/releases)，桌面聊天应用的界面进行了重大改版，并改进了LocalDocs工作流程。' },
           { title: 'v3.4.0 — 2024年10月8日：为LocalDocs新增BM25混合搜索', whyItMatters: '为LocalDocs新增了BM25混合搜索，并支持Excel电子表格附件，提高了文档检索的准确性。' },
           { title: 'v3.6.0 — 2024年12月19日：内置JavaScript代码解释器', whyItMatters: '新增了内置的JavaScript代码解释器工具，以及专用于工具调用工作流的Reasoner模型。' },
@@ -2161,7 +2161,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         subsections: [
           {
             title: '下载模型并完全离线对话',
-            content: '打开GPT4All的内置模型列表，选择一个适合你硬件的模型（在仅有CPU的笔记本电脑上，较小的模型是更稳妥的起点），然后下载它。下载完成后，你可以完全关闭互联网连接并继续对话——模型通过GPT4All内置的基于llama.cpp的引擎在本地运行，因此没有任何请求会离开你的电脑。',
+            content: '打开GPT4All的内置模型列表，选择一个适合你硬件的模型（在仅有CPU的笔记本电脑上，较小的模型是更稳妥的起点），然后下载它。下载完成后，你可以完全关闭互联网连接并继续对话——模型通过GPT4All内置的基于llama.cpp的引擎在本地运行，因此你的输入在本机处理，而不是由云服务商处理。',
           },
           {
             title: '使用LocalDocs与自己的PDF或文本文件对话',
@@ -2255,7 +2255,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**[Enchanted](https://github.com/gluonfield/enchanted)** — 一款专为[Ollama](https://ollama.com)打造的开源原生Mac/iOS客户端；平台范围比GPT4All更窄，但原生支持Apple平台。参见[Enchanted评测](/zh/power-local-llm/enchanted-review)。',
           '**[BoltAI](https://boltai.com)** — 一款原生macOS AI助手应用，具有深度的操作系统级集成（系统级快捷键、应用集成），同时支持本地和云端模型；参见[BoltAI评测](/zh/power-local-llm/boltai-review)。',
           '**[AnythingLLM](https://anythingllm.com)** — 一款专注于文档对话和RAG的应用；如果你需要的主要功能是超出LocalDocs所提供的、对自己文档的检索，参见[AnythingLLM vs. PrivateGPT vs. Open WebUI RAG对比](/zh/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag)。',
-          '**[Open WebUI](https://openwebui.com)** — 一款通常与Ollama搭配运行的自托管、基于浏览器的聊天界面；与GPT4All不同，它作为Web应用部署（通常在容器中），而非你直接安装的原生桌面客户端。',
+          '**[Open WebUI](https://openwebui.com)** — 一款通常与Ollama搭配运行的自托管、基于浏览器的聊天界面；与GPT4All不同，它通常作为Web应用部署（通常在容器中），而非你直接安装的原生桌面客户端。',
         ],
         note: '这不是本地优先聊天客户端的详尽列表——完整且定期更新的目录（包括GPT4All自己的目录条目）请参阅[本地LLM软件目录](/zh/directory)。',
       },
@@ -2431,7 +2431,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         numberedItems: [
           { title: 'مارس 2023: الإصدار الأولي وتقرير GPT4All-J التقني', whyItMatters: 'يصف [التقرير التقني الأصلي لـ GPT4All](https://s3.amazonaws.com/static.nomic.ai/gpt4all/2023_GPT4All_Technical_Report.pdf) وتقرير [GPT4All-J](https://static.nomic.ai/gpt4all/2023_GPT4All-J_Technical_Report_2.pdf) الذي تلاه تدريب روبوت دردشة على نمط المساعد عبر تقطير بيانات على نطاق واسع، مع إصدار نموذج GPT4All-J المرخّص بموجب Apache-2 للاستخدام التجاري دون قيود.' },
           { title: 'يونيو 2023: إضافة خادم API قائم على Docker', whyItMatters: 'أدخل نقطة نهاية HTTP متوافقة مع OpenAI للاستدلال المحلي، ما سمح للتطبيقات الأخرى باستدعاء نموذج يعمل محليًا بالطريقة نفسها التي تستدعي بها واجهة برمجة تطبيقات سحابية. أما التطبيق الحالي فيتضمن بدلًا منه خادم API مدمجًا خاصًا به.' },
-          { title: 'يوليو 2023: وصول LocalDocs إلى دعم مستقر', whyItMatters: 'أضاف القدرة على الدردشة بشكل خاص ومحلي مع مستنداتك الخاصة — إحدى أكثر ميزات GPT4All استخدامًا اليوم.' },
+          { title: 'يوليو 2023: وصول LocalDocs إلى دعم مستقر', whyItMatters: 'أضاف القدرة على الدردشة بشكل خاص ومحلي مع مستنداتك الخاصة.' },
           { title: 'الإصدار v3.0.0 — 2 يوليو 2024: إعادة تصميم تطبيق الدردشة', whyItMatters: 'وفقًا لـ [صفحة الإصدارات الرسمية على GitHub](https://github.com/nomic-ai/gpt4all/releases)، تضمّن إعادة تصميم كبيرة لواجهة تطبيق الدردشة على سطح المكتب مع تحسين سير عمل LocalDocs.' },
           { title: 'الإصدار v3.4.0 — 8 أكتوبر 2024: بحث BM25 الهجين لـ LocalDocs', whyItMatters: 'أضاف بحث BM25 الهجين إلى LocalDocs ودعم إرفاق جداول بيانات Excel، ما حسّن دقة استرجاع المستندات.' },
           { title: 'الإصدار v3.6.0 — 19 ديسمبر 2024: مفسّر JavaScript مدمج', whyItMatters: 'أضاف أداة مفسّر شيفرة JavaScript مدمجة، إلى جانب نموذج Reasoner مخصص لسير عمل استخدام الأدوات.' },
@@ -2493,7 +2493,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         subsections: [
           {
             title: 'تنزيل نموذج والدردشة دون إنترنت بالكامل',
-            content: 'افتح قائمة النماذج المدمجة في GPT4All، واختر نموذجًا مناسبًا لجهازك (نموذج أصغر هو نقطة البداية الأكثر أمانًا على حاسوب محمول يعتمد على CPU فقط)، وقم بتنزيله. بمجرد اكتمال التنزيل، يمكنك إيقاف اتصالك بالإنترنت تمامًا ومواصلة الدردشة — يعمل النموذج محليًا عبر محرك GPT4All المدمج القائم على llama.cpp، لذا لا يغادر أي طلب جهازك.',
+            content: 'افتح قائمة النماذج المدمجة في GPT4All، واختر نموذجًا مناسبًا لجهازك (نموذج أصغر هو نقطة البداية الأكثر أمانًا على حاسوب محمول يعتمد على CPU فقط)، وقم بتنزيله. بمجرد اكتمال التنزيل، يمكنك إيقاف اتصالك بالإنترنت تمامًا ومواصلة الدردشة — يعمل النموذج محليًا عبر محرك GPT4All المدمج القائم على llama.cpp، لذا تُعالَج طلباتك على جهازك لا لدى مزوّد سحابي.',
           },
           {
             title: 'استخدام LocalDocs للدردشة مع ملفات PDF أو النصوص الخاصة بك',
@@ -2587,7 +2587,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**[Enchanted](https://github.com/gluonfield/enchanted)** — عميل أصلي مفتوح المصدر لأجهزة Mac/iOS مبني خصيصًا لـ [Ollama](https://ollama.com)؛ نطاقه أضيق من GPT4All من حيث المنصات، لكنه أصلي لمنصات Apple. راجع [مراجعة Enchanted](/ar/power-local-llm/enchanted-review).',
           '**[BoltAI](https://boltai.com)** — تطبيق مساعد ذكاء اصطناعي أصلي لنظام macOS يتميز بتكامل عميق على مستوى نظام التشغيل (اختصارات على مستوى النظام، تكاملات مع التطبيقات) إلى جانب دعم النماذج المحلية والسحابية؛ راجع [مراجعة BoltAI](/ar/power-local-llm/boltai-review).',
           '**[AnythingLLM](https://anythingllm.com)** — تطبيق يركّز على الدردشة مع المستندات وRAG؛ إذا كان الاسترجاع من مستنداتك الخاصة، بما يتجاوز ما يوفره LocalDocs، هو الميزة الرئيسية التي تحتاجها، راجع [مقارنة AnythingLLM مقابل PrivateGPT مقابل Open WebUI RAG](/ar/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag).',
-          '**[Open WebUI](https://openwebui.com)** — واجهة دردشة مستضافة ذاتيًا وقائمة على المتصفح، تُشغَّل عادةً إلى جانب Ollama؛ وعلى عكس GPT4All، يُنشر كتطبيق ويب (غالبًا داخل حاوية) بدلًا من عميل سطح مكتب أصلي تقوم بتثبيته مباشرة.',
+          '**[Open WebUI](https://openwebui.com)** — واجهة دردشة مستضافة ذاتيًا وقائمة على المتصفح، تُشغَّل عادةً إلى جانب Ollama؛ وعلى عكس GPT4All، يُنشر عادةً كتطبيق ويب (غالبًا داخل حاوية) بدلًا من عميل سطح مكتب أصلي تقوم بتثبيته مباشرة.',
         ],
         note: 'هذه ليست قائمة شاملة لعملاء الدردشة المحلية الأولى — راجع [دليل برمجيات نماذج الذكاء الاصطناعي المحلية](/ar/directory) للاطلاع على الكتالوج الكامل والمحدَّث بانتظام، بما في ذلك إدخال GPT4All الخاص في الدليل.',
       },
@@ -2763,7 +2763,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         numberedItems: [
           { title: '2023년 3월: 초기 릴리스 및 GPT4All-J 기술 보고서', whyItMatters: '[GPT4All의 최초 기술 보고서](https://s3.amazonaws.com/static.nomic.ai/gpt4all/2023_GPT4All_Technical_Report.pdf)와 이어진 [GPT4All-J 보고서](https://static.nomic.ai/gpt4all/2023_GPT4All-J_Technical_Report_2.pdf)는 대규모 데이터 증류를 통한 어시스턴트형 챗봇 학습을 설명하며, Apache-2 라이선스의 GPT4All-J 모델은 제한 없는 상업적 이용을 위해 공개되었습니다.' },
           { title: '2023년 6월: Docker 기반 API 서버 추가', whyItMatters: '로컬 추론을 위한 OpenAI 호환 HTTP 엔드포인트를 도입하여, 다른 애플리케이션이 로컬에서 실행 중인 모델을 클라우드 API처럼 호출할 수 있게 했습니다. 현재 앱에는 대신 자체 내장 API 서버가 있습니다.' },
-          { title: '2023년 7월: LocalDocs가 안정적인 지원에 도달', whyItMatters: '자신의 문서와 비공개로 로컬에서 대화할 수 있는 기능을 추가했습니다 — 오늘날 GPT4All에서 가장 많이 사용되는 기능 중 하나입니다.' },
+          { title: '2023년 7월: LocalDocs가 안정적인 지원에 도달', whyItMatters: '자신의 문서와 비공개로 로컬에서 대화할 수 있는 기능을 추가했습니다.' },
           { title: 'v3.0.0 — 2024년 7월 2일: 채팅 애플리케이션 재설계', whyItMatters: '[공식 GitHub 릴리스 페이지](https://github.com/nomic-ai/gpt4all/releases)에 따르면, 데스크톱 채팅 앱의 UI를 대대적으로 개편하고 LocalDocs 워크플로도 개선했습니다.' },
           { title: 'v3.4.0 — 2024년 10월 8일: LocalDocs용 BM25 하이브리드 검색', whyItMatters: 'LocalDocs에 BM25 하이브리드 검색을 추가하고 Excel 스프레드시트 첨부를 지원하여 문서 검색 정확도를 개선했습니다.' },
           { title: 'v3.6.0 — 2024년 12월 19일: 내장 JavaScript 코드 인터프리터', whyItMatters: '내장 JavaScript 코드 인터프리터 도구와 도구 사용 워크플로 전용 Reasoner 모델을 추가했습니다.' },
@@ -2825,7 +2825,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         subsections: [
           {
             title: '모델을 다운로드하고 완전히 오프라인으로 대화하기',
-            content: 'GPT4All의 내장 모델 목록을 열고 자신의 하드웨어에 맞는 모델을 선택한 뒤(CPU만 있는 노트북이라면 더 작은 모델로 시작하는 것이 더 안전), 다운로드합니다. 다운로드가 완료되면 인터넷 연결을 완전히 끊고도 계속 대화할 수 있습니다 — 모델은 GPT4All의 내장 llama.cpp 기반 엔진을 통해 로컬에서 실행되므로, 어떤 요청도 컴퓨터를 벗어나지 않습니다.',
+            content: 'GPT4All의 내장 모델 목록을 열고 자신의 하드웨어에 맞는 모델을 선택한 뒤(CPU만 있는 노트북이라면 더 작은 모델로 시작하는 것이 더 안전), 다운로드합니다. 다운로드가 완료되면 인터넷 연결을 완전히 끊고도 계속 대화할 수 있습니다 — 모델은 GPT4All의 내장 llama.cpp 기반 엔진을 통해 로컬에서 실행되므로, 입력 내용은 클라우드 업체가 아니라 사용자의 컴퓨터에서 처리됩니다.',
           },
           {
             title: 'LocalDocs를 사용해 자신의 PDF나 텍스트 파일과 대화하기',
@@ -2919,7 +2919,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**[Enchanted](https://github.com/gluonfield/enchanted)** — [Ollama](https://ollama.com) 전용으로 만들어진 오픈소스 네이티브 Mac/iOS 클라이언트입니다. 플랫폼 범위는 GPT4All보다 좁지만 Apple 플랫폼에 네이티브로 작동합니다. [Enchanted 리뷰](/ko/power-local-llm/enchanted-review)를 참고하십시오.',
           '**[BoltAI](https://boltai.com)** — 시스템 전역 단축키, 앱 통합 등 OS 수준의 깊은 통합을 갖춘 macOS 네이티브 AI 어시스턴트 앱으로, 로컬 및 클라우드 모델 지원도 함께 제공합니다. [BoltAI 리뷰](/ko/power-local-llm/boltai-review)를 참고하십시오.',
           '**[AnythingLLM](https://anythingllm.com)** — 문서 채팅과 RAG에 중점을 둔 앱입니다. LocalDocs가 제공하는 것 이상으로 자신의 문서에 대한 검색이 필요한 주요 기능이라면, [AnythingLLM vs. PrivateGPT vs. Open WebUI RAG 비교](/ko/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag)를 참고하십시오.',
-          '**[Open WebUI](https://openwebui.com)** — 일반적으로 Ollama와 함께 실행되는 셀프 호스팅 브라우저 기반 채팅 인터페이스입니다. GPT4All과 달리, 직접 설치하는 네이티브 데스크톱 클라이언트가 아니라 (흔히 컨테이너 안에서) 웹 앱으로 배포됩니다.',
+          '**[Open WebUI](https://openwebui.com)** — 일반적으로 Ollama와 함께 실행되는 셀프 호스팅 브라우저 기반 채팅 인터페이스입니다. GPT4All과 달리, 직접 설치하는 네이티브 데스크톱 클라이언트가 아니라 (흔히 컨테이너 안에서) 주로 웹 앱으로 배포됩니다.',
         ],
         note: '이는 로컬 우선 채팅 클라이언트의 망라적인 목록이 아닙니다 — GPT4All 자체의 디렉터리 항목을 포함해 정기적으로 업데이트되는 전체 카탈로그는 [로컬 LLM 소프트웨어 디렉터리](/ko/directory)를 참고하십시오.',
       },
