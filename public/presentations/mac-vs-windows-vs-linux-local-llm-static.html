@@ -6,7 +6,7 @@
     <title>Mac vs Windows vs Linux for Local LLMs 2026 | PromptQuorum</title>
     <meta name="description" content="Choose the best OS for local LLMs: macOS M5, Windows RTX 5090, or Linux servers. Compare speed, cost, and setup complexity." />
     <meta property="og:title" content="Mac vs Windows vs Linux for Local LLMs 2026 — PromptQuorum" />
-    <meta property="og:description" content="RTX 5090 at 290.0 tok/s on a 7B model (developer-reported); GPU-only 3-year cost from $769." />
+    <meta property="og:description" content="RTX 5090 at 290.0 tok/s on a 7B model (developer-reported); GPU-only 3-year cost from $891 (new RTX 5060 Ti, 3 Dec 2026)." />
     <meta property="og:type" content="website" />
     <link rel="canonical" href="https://www.promptquorum.com/local-llms/mac-vs-windows-vs-linux-local-llm" />
 
@@ -414,8 +414,8 @@
                         type: 'list',
                         h2: 'Key Metrics at a Glance',
                         items: [
-                            '<strong>macOS M5 Max (128GB):</strong> holds 70B at Q8, silent',
-                            '<strong>RTX 5090 (32GB):</strong> 290.0 tok/s on a 7B Q4_0 model (developer-reported, not Windows-specific), about $4,500–4,700 new (InsiderLLM, 2026-10-15)',
+                            '<strong>macOS M5 Max (128GB):</strong> holds 70B at Q8',
+                            '<strong>RTX 5090 (32GB):</strong> 290.0 tok/s on a 7B Q4_0 model (developer-reported, not Windows-specific), lowest tracked new price $6,499 (Tom’s Hardware, 3 Dec 2026)',
                             '<strong>Windows and Linux:</strong> same GPU options; no sourced speed comparison here'
                         ]
                     },
@@ -424,7 +424,7 @@
                         h2: 'Why Choose Each OS?',
                         items: [
                             'macOS: Zero GPU cost, simplest setup (6 min), if you own a Mac',
-                            'Windows: Industry standard GPU support, NVIDIA CUDA ecosystem mature',
+                            'Windows: widely used GPU support, mature NVIDIA CUDA ecosystem',
                             'Linux: A common choice for 24/7 servers'
                         ]
                     },
@@ -452,14 +452,14 @@
                         items: [
                             'Mac mini M5 Pro 64GB: $2,700 (US list, per Daring Fireball)',
                             'Mac Studio M5 Max 128GB: $5,100 (US list, per Daring Fireball)',
-                            'RTX 5090 (GPU only): about $4,500–4,700 new (InsiderLLM, 2026-10-15)',
-                            'RTX 5060 Ti (GPU only): from $679 (Wccftech, 2026-01-27)'
+                            'RTX 5090 (GPU only): $6,499 new (lowest, Tom’s Hardware, 3 Dec 2026)',
+                            'RTX 5060 Ti (GPU only): $799 new (lowest, Tom’s Hardware, 3 Dec 2026)'
                         ]
                     },
                     {
                         type: 'comparison',
                         h2: 'M5 Max vs RTX 5090 Trade-off',
-                        line1: 'M5 Max: 4× more memory, silent, turnkey',
+                        line1: 'M5 Max: 4× more memory, turnkey',
                         line2: 'RTX 5090: 575 W board power, needs a desktop PC',
                         tip: '💡 Choose M5 for 70B capacity + convenience. Choose RTX for speed on smaller models.'
                     },
@@ -467,7 +467,7 @@
                         type: 'list',
                         h2: 'CUDA, ROCm & Apple Metal',
                         items: [
-                            'CUDA: Available Windows/Linux only, not macOS. Industry standard.',
+                            'CUDA: Available Windows/Linux only, not macOS. Widely supported.',
                             'ROCm: AMD support; supported cards differ between Linux and Windows',
                             'Apple Metal: macOS only, newer, fewer libraries than CUDA'
                         ]
@@ -495,7 +495,7 @@
                             'Assuming macOS can’t run big models. It depends on unified memory: 64GB can hold 70B at Q4.',
                             'Buying Windows specifically for LLMs. If you have a Mac, use it; GPU cost dominates.',
                             'Thinking Linux is only for servers. Linux suits home servers and mini PCs.',
-                            'Forgetting NVIDIA dominance. CUDA is the standard; alternatives are smaller ecosystems.'
+                            'Overlooking ecosystem differences. CUDA is widely supported.'
                         ]
                     },
                     {
@@ -503,9 +503,9 @@
                         h2: '3-Year Total Cost of Ownership',
                         items: [
                             'Mac mini M5 Pro 64GB: $2,720 (US list $2,700 plus estimated electricity)',
-                            'RTX 5060 Ti (GPU only): $769 over 3 years',
+                            'RTX 5060 Ti new (GPU only): $891 over 3 years',
                             'RTX 4090 used (GPU only, median): $3,136',
-                            'RTX 5090 new (GPU only): $4,853–5,053'
+                            'RTX 5090 (GPU only): $6,852 new · $6,353 used (median sold)'
                         ]
                     },
                     {
@@ -539,8 +539,8 @@
                         type: 'list',
                         h2: 'Wichtigste Metriken auf einen Blick',
                         items: [
-                            '<strong>macOS M5 Max (128 GB):</strong> hält 70B in Q8, lautlos',
-                            '<strong>RTX 5090 (32 GB):</strong> 290,0 tok/s bei 7B Q4_0 (von Entwicklern gemeldet, nicht Windows-spezifisch), neu etwa 4.500–4.700 $ (InsiderLLM, 2026-10-15)',
+                            '<strong>macOS M5 Max (128 GB):</strong> hält 70B in Q8',
+                            '<strong>RTX 5090 (32 GB):</strong> 290,0 tok/s bei 7B Q4_0 (von Entwicklern gemeldet, nicht Windows-spezifisch), niedrigster erfasster Neupreis 6.499 $ (Tom’s Hardware, 03.12.2026)',
                             '<strong>Windows und Linux:</strong> gleiche GPU-Auswahl; hier kein belegter Tempovergleich'
                         ]
                     },
@@ -549,7 +549,7 @@
                         h2: 'Warum jedes Betriebssystem wählen?',
                         items: [
                             'macOS: Null GPU-Kosten, einfachste Einrichtung (6 Min), falls Sie einen Mac haben',
-                            'Windows: Industrie-Standard-GPU-Unterstützung, reifer NVIDIA CUDA-Ökosystem',
+                            'Windows: weit verbreitete GPU-Unterstützung, ausgereiftes NVIDIA-CUDA-Ökosystem',
                             'Linux: Eine gängige Wahl für 24/7-Server'
                         ]
                     },
@@ -577,14 +577,14 @@
                         items: [
                             'Mac mini M5 Pro 64 GB: 2.700 $ (US-Liste laut Daring Fireball)',
                             'Mac Studio M5 Max 128 GB: 5.100 $ (US-Liste laut Daring Fireball)',
-                            'RTX 5090 (nur GPU): neu etwa 4.500–4.700 $ (InsiderLLM, 2026-10-15)',
-                            'RTX 5060 Ti (nur GPU): ab 679 $ (Wccftech, 2026-01-27)'
+                            'RTX 5090 (nur GPU): neu ab 6.499 $ (Tom’s Hardware, 03.12.2026)',
+                            'RTX 5060 Ti (nur GPU): neu ab 799 $ (Tom’s Hardware, 03.12.2026)'
                         ]
                     },
                     {
                         type: 'comparison',
                         h2: 'M5 Max vs RTX 5090 Kompromiss',
-                        line1: 'M5 Max: 4× mehr Speicher, lautlos, schlüsselfertig',
+                        line1: 'M5 Max: 4× mehr Speicher, schlüsselfertig',
                         line2: 'RTX 5090: 575 W Boardleistung, Desktop-PC nötig',
                         tip: '💡 Wählen Sie M5 für 70B-Kapazität + Komfort. Wählen Sie RTX für Tempo bei kleineren Modellen.'
                     },
@@ -592,7 +592,7 @@
                         type: 'list',
                         h2: 'CUDA, ROCm & Apple Metal',
                         items: [
-                            'CUDA: Nur Windows/Linux verfügbar, nicht macOS. Branchenstandard.',
+                            'CUDA: Nur Windows/Linux verfügbar, nicht macOS. Breit unterstützt.',
                             'ROCm: AMD-Unterstützung; unterstützte Karten unterscheiden sich zwischen Linux und Windows',
                             'Apple Metal: Nur macOS, neu, weniger Bibliotheken als CUDA'
                         ]
@@ -620,7 +620,7 @@
                             'Annehmen, dass macOS keine großen Modelle ausführt. Es hängt vom Unified Memory ab: 64 GB fassen 70B in Q4.',
                             'Windows speziell für LLMs kaufen. Falls Sie einen Mac haben, verwenden Sie ihn; GPU-Kosten dominieren.',
                             'Denken Sie, Linux ist nur für Server. Linux eignet sich auch für Heimserver und Mini-PCs.',
-                            'NVIDIA-Dominanz vergessen. CUDA ist der Standard; Alternativen sind kleinere Ökosysteme.'
+                            'Unterschiede der Ökosysteme übersehen. CUDA wird breit unterstützt.'
                         ]
                     },
                     {
@@ -628,9 +628,9 @@
                         h2: '3-Jahres-Gesamtkostenanalyse',
                         items: [
                             'Mac mini M5 Pro 64 GB: 2.720 $ (US-Liste 2.700 $ plus geschätzter Strom)',
-                            'RTX 5060 Ti (nur GPU): 769 $ über 3 Jahre',
+                            'RTX 5060 Ti neu (nur GPU): 891 $ über 3 Jahre',
                             'RTX 4090 gebraucht (nur GPU, Median): 3.136 $',
-                            'RTX 5090 neu (nur GPU): 4.853–5.053 $'
+                            'RTX 5090 (nur GPU): neu 6.852 $ · gebraucht 6.353 $ (Verkaufs-Median)'
                         ]
                     },
                     {
@@ -664,8 +664,8 @@
                         type: 'list',
                         h2: 'Métriques clés en un coup d\'œil',
                         items: [
-                            '<strong>macOS M5 Max (128 Go) :</strong> accueille le 70B en Q8, silencieux',
-                            '<strong>RTX 5090 (32 Go) :</strong> 290,0 jetons/s sur 7B Q4_0 (rapporté par des développeurs, non spécifique à Windows), environ 4 500–4 700 $ neuve (InsiderLLM, 2026-10-15)',
+                            '<strong>macOS M5 Max (128 Go) :</strong> accueille le 70B en Q8',
+                            '<strong>RTX 5090 (32 Go) :</strong> 290,0 jetons/s sur 7B Q4_0 (rapporté par des développeurs, non spécifique à Windows), prix neuf suivi le plus bas : 6 499 $ (Tom’s Hardware, 03/12/2026)',
                             '<strong>Windows et Linux :</strong> mêmes GPU possibles ; aucune comparaison de vitesse sourcée ici'
                         ]
                     },
@@ -702,14 +702,14 @@
                         items: [
                             'Mac mini M5 Pro 64 Go : 2 700 $ (prix US, selon Daring Fireball)',
                             'Mac Studio M5 Max 128 Go : 5 100 $ (prix US, selon Daring Fireball)',
-                            'RTX 5090 (GPU seul) : environ 4 500–4 700 $ neuve (InsiderLLM, 2026-10-15)',
-                            'RTX 5060 Ti (GPU seul) : à partir de 679 $ (Wccftech, 2026-01-27)'
+                            'RTX 5090 (GPU seul) : neuve dès 6 499 $ (Tom’s Hardware, 03/12/2026)',
+                            'RTX 5060 Ti (GPU seul) : neuve dès 799 $ (Tom’s Hardware, 03/12/2026)'
                         ]
                     },
                     {
                         type: 'comparison',
                         h2: 'Compromis M5 Max vs RTX 5090',
-                        line1: 'M5 Max : 4× plus de mémoire, silencieux, clé en main',
+                        line1: 'M5 Max : 4× plus de mémoire, clé en main',
                         line2: 'RTX 5090 : 575 W de puissance carte, PC de bureau requis',
                         tip: '💡 Choisissez M5 pour la capacité 70B + le confort. Choisissez RTX pour la vitesse sur de plus petits modèles.'
                     },
@@ -745,7 +745,7 @@
                             'Supposer que macOS ne peut pas exécuter de grands modèles. Tout dépend de la mémoire unifiée : 64 Go accueillent le 70B en Q4.',
                             'Acheter Windows spécifiquement pour les LLM. Si vous avez un Mac, utilisez-le ; les coûts GPU dominent.',
                             'Penser que Linux est uniquement pour les serveurs. Linux convient aussi aux serveurs domestiques et mini-PC.',
-                            'Oublier la domination NVIDIA. CUDA est la norme ; les alternatives sont des écosystèmes plus petits.'
+                            'Négliger les différences d’écosystème. CUDA est largement pris en charge.'
                         ]
                     },
                     {
@@ -753,9 +753,9 @@
                         h2: 'Coût total de propriété 3 ans',
                         items: [
                             'Mac mini M5 Pro 64 Go : 2 720 $ (prix US 2 700 $ plus électricité estimée)',
-                            'RTX 5060 Ti (GPU seul) : 769 $ sur 3 ans',
+                            'RTX 5060 Ti neuve (GPU seul) : 891 $ sur 3 ans',
                             'RTX 4090 d\'occasion (GPU seul, médiane) : 3 136 $',
-                            'RTX 5090 neuve (GPU seul) : 4 853–5 053 $'
+                            'RTX 5090 (GPU seul) : neuve 6 852 $ · occasion 6 353 $ (médiane vendue)'
                         ]
                     },
                     {
@@ -789,8 +789,8 @@
                         type: 'list',
                         h2: '主要メトリクス一覧',
                         items: [
-                            '<strong>macOS M5 Max (128GB):</strong> 70Bを Q8 で保持可能、無音',
-                            '<strong>RTX 5090 (32GB):</strong> 7B Q4_0 で 290.0 tok/s（開発者報告値、Windows 限定の値ではない）、新品は約 $4,500～4,700（InsiderLLM、2026-10-15）',
+                            '<strong>macOS M5 Max (128GB):</strong> 70Bを Q8 で保持可能',
+                            '<strong>RTX 5090 (32GB):</strong> 7B Q4_0 で 290.0 tok/s（開発者報告値、Windows 限定の値ではない）、追跡された新品最安値は $6,499（Tom’s Hardware、2026年12月3日）',
                             '<strong>Windows と Linux:</strong> 使える GPU は同じ。ここに出典付きの速度比較はありません'
                         ]
                     },
@@ -799,7 +799,7 @@
                         h2: '各OSを選択する理由',
                         items: [
                             'macOS: GPU追加費用ゼロ、最も簡単なセットアップ (6分)、既にMacを所有している場合',
-                            'Windows: 業界標準のGPUサポート、成熟したNVIDIA CUDAエコシステム',
+                            'Windows: 広く使われるGPUサポート、成熟したNVIDIA CUDAエコシステム',
                             'Linux: 24時間稼働サーバーでよく選ばれる'
                         ]
                     },
@@ -827,14 +827,14 @@
                         items: [
                             'Mac mini M5 Pro 64GB: $2,700（米国定価、Daring Fireball による）',
                             'Mac Studio M5 Max 128GB: $5,100（米国定価、Daring Fireball による）',
-                            'RTX 5090（GPUのみ）: 新品は約 $4,500～4,700（InsiderLLM、2026-10-15）',
-                            'RTX 5060 Ti（GPUのみ）: $679から（Wccftech、2026-01-27）'
+                            'RTX 5090（GPUのみ）: 新品最安 $6,499（Tom’s Hardware、2026年12月3日）',
+                            'RTX 5060 Ti（GPUのみ）: 新品最安 $799（Tom’s Hardware、2026年12月3日）'
                         ]
                     },
                     {
                         type: 'comparison',
                         h2: 'M5 Max vs RTX 5090 トレードオフ',
-                        line1: 'M5 Max: メモリ 4倍、無音、ターンキー',
+                        line1: 'M5 Max: メモリ 4倍、ターンキー',
                         line2: 'RTX 5090: ボード電力 575 W、デスクトップ PC が必要',
                         tip: '💡 70Bの容量と手軽さなら M5、小さなモデルを高速で動かすなら RTX。'
                     },
@@ -842,7 +842,7 @@
                         type: 'list',
                         h2: 'CUDA、ROCm & Apple Metal',
                         items: [
-                            'CUDA: Windows/Linux のみ、macOS 非対応。業界標準。',
+                            'CUDA: Windows/Linux のみ、macOS 非対応。幅広く対応。',
                             'ROCm: AMD 対応。対応カードは Linux と Windows で異なる',
                             'Apple Metal: macOS のみ、新技術、CUDA より少ないライブラリ'
                         ]
@@ -870,7 +870,7 @@
                             'macOS は大規模モデルを実行できないと思い込む。ユニファイドメモリ次第で、64GB なら 70B を Q4 で保持できます。',
                             'LLM 用に Windows を購入する。Mac を所持している場合は使用；GPU コストが支配的。',
                             'Linux はサーバー専用だと思う。Linux は自宅サーバーやミニ PC にも向いています。',
-                            'NVIDIA の市場支配力を忘れる。CUDA が標準；代替手段は小さいエコシステム。'
+                            'エコシステムの違いを見落とす。CUDA は幅広く対応されている。'
                         ]
                     },
                     {
@@ -878,9 +878,9 @@
                         h2: '3年総所有コスト分析',
                         items: [
                             'Mac mini M5 Pro 64GB: $2,720（米国定価 $2,700 + 推定電気代）',
-                            'RTX 5060 Ti（GPUのみ）: 3年で $769',
+                            'RTX 5060 Ti 新品（GPUのみ）: 3年で $891',
                             'RTX 4090 中古（GPUのみ、中央値）: $3,136',
-                            'RTX 5090 新品（GPUのみ）: $4,853～5,053'
+                            'RTX 5090（GPUのみ）: 新品 $6,852・中古 $6,353（落札中央値）'
                         ]
                     },
                     {
@@ -915,7 +915,7 @@
                         h2: '关键指标概览',
                         items: [
                             '<strong>macOS M5 Max (128GB):</strong> 可容纳 Q8 的 70B，无声',
-                            '<strong>RTX 5090 (32GB):</strong> 7B Q4_0 上 290.0 tok/s（开发者报告值，并非 Windows 专属），新品约 $4,500–4,700（InsiderLLM，2026-10-15）',
+                            '<strong>RTX 5090 (32GB):</strong> 7B Q4_0 上 290.0 tok/s（开发者报告值，并非 Windows 专属），追踪到的新品最低价 $6,499（Tom’s Hardware，2026年12月3日）',
                             '<strong>Windows 与 Linux：</strong>可用 GPU 相同；此处没有带来源的速度对比'
                         ]
                     },
@@ -924,7 +924,7 @@
                         h2: '为什么选择各个操作系统？',
                         items: [
                             'macOS：GPU成本为零、设置最简单 (6分钟)、如果已经拥有Mac',
-                            'Windows：行业标准GPU支持、成熟的NVIDIA CUDA生态系统',
+                            'Windows：常用的GPU支持、成熟的NVIDIA CUDA生态系统',
                             'Linux：24/7 服务器的常见选择'
                         ]
                     },
@@ -952,8 +952,8 @@
                         items: [
                             'Mac mini M5 Pro 64GB：$2,700（美国标价，据 Daring Fireball）',
                             'Mac Studio M5 Max 128GB：$5,100（美国标价，据 Daring Fireball）',
-                            'RTX 5090（仅GPU）：新品约 $4,500–4,700（InsiderLLM，2026-10-15）',
-                            'RTX 5060 Ti（仅GPU）：$679 起（Wccftech，2026-01-27）'
+                            'RTX 5090（仅GPU）：新品最低价 $6,499（Tom’s Hardware，2026年12月3日）',
+                            'RTX 5060 Ti（仅GPU）：新品最低价 $799（Tom’s Hardware，2026年12月3日）'
                         ]
                     },
                     {
@@ -967,7 +967,7 @@
                         type: 'list',
                         h2: 'CUDA、ROCm & Apple Metal',
                         items: [
-                            'CUDA：仅Windows/Linux，macOS不支持。行业标准。',
+                            'CUDA：仅Windows/Linux，macOS不支持。支持广泛。',
                             'ROCm：AMD支持；Linux 与 Windows 支持的显卡不同',
                             'Apple Metal：仅macOS，较新技术，库比CUDA少'
                         ]
@@ -1003,9 +1003,9 @@
                         h2: '3年总拥有成本分析',
                         items: [
                             'Mac mini M5 Pro 64GB：$2,720（美国标价 $2,700 加估算电费）',
-                            'RTX 5060 Ti（仅GPU）：3年 $769',
+                            'RTX 5060 Ti 新品（仅GPU）：3年 $891',
                             'RTX 4090 二手（仅GPU，中位数）：$3,136',
-                            'RTX 5090 新品（仅GPU）：$4,853–5,053'
+                            'RTX 5090（仅GPU）：新品 $6,852 · 二手 $6,353（成交中位数）'
                         ]
                     },
                     {
