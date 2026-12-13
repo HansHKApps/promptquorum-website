@@ -1,15 +1,11 @@
 // Excire Foto Review: Local AI Photo and Video Manager for Windows and Mac
 // Slug: excire-foto-review
 // Companion to: immich-review, photoprism-review, ente-photos-review
-// Sources (all read 2026-10-28, no hands-on testing): excire.com product page, shop page, trial page, the 2027 launch post (published 15 June 2026, available from 16 June 2026) and news page,
-// support.excire.com (download article for version 5.0.2, version comparison), the Excire website privacy statement (excire.com/en/datenschutzerklaerung/, covers the website, not in-app
-// behaviour) and HTTP headers of the three 5.0.2 installers on excire.com (Last-Modified 15 July 2026). The request came from the site owner (link from localhosted.com), not from Excire:
-// no maker comment exists and there is no founder-review badge.
-// Last upstream update 2026-07-15 (105 days before 2026-10-28) => stale warning ON in all 9 locales (leadAnswerBlock + callout); crosses 180 days on 2027-01-11.
-// Prices: the shop page shows none. $249 (EUR 229) list and the limited-time introductory $219 (EUR 199) come from Excire's own launch post (June 2026) and are attributed as such;
-// DE/FR/ES use Excire's own EUR figure, JA/ZH/PT/AR/KO keep the USD figure with a note (geo-translation currency rules; no invented local prices).
-// Not stated by Excire and NOT claimed: offline use after activation, GPU needs, the AI models used, in-app interface languages. No affiliate links.
+// Sources (read 2026-12-13, no hands-on testing): excire.com product, shop, trial and news pages, the 2027 launch post, the 9 November 2026 update post, support.excire.com download
+// article (version 5.1.1), the FastSpring checkout (EUR 229), the website privacy statement, installer HTTP headers (Last-Modified 18 November 2026); upgrade prices from photoworkout.com.
+// No maker comment, no founder-review badge, no affiliate links. Not stated by Excire and NOT claimed: offline use after activation, GPU needs, the AI models used.
 
+import { authorPerson } from '@/lib/author'
 import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
 
@@ -18,21 +14,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-28',
-    dateModified: '2026-10-28',
+    dateModified: '2026-12-13',
     next_refresh_due: '2027-04-28',
     theme: 'Image & Video Generation',
     heroImage: '/images/excire-foto-review-hero-en.webp',
     title: 'Excire Foto Review: Local AI Photo Manager for Windows and Mac',
     seoTitle: 'Excire Foto Review: Local AI Photo Manager, Win and Mac',
     intro:
-      'Excire Foto is a closed-source photo and video manager for Windows and macOS whose AI search, people search, text recognition and culling run on your own computer, according to its maker in Germany. It is sold as a one-time purchase and needs an Excire account and an activation code. This review reflects Excire\'s website, shop, trial page, support articles and privacy statement as checked on 28 October 2026; the current release is Excire Foto 2027, version 5.0.2.',
+      'Excire Foto is a closed-source photo and video manager for Windows and macOS whose AI search, people search, text recognition and culling run on your own computer, according to its maker in Germany. It is sold as a one-time purchase and needs an Excire account and an activation code. The current release is Excire Foto 2027, version 5.1.1; the installers are dated 18 November 2026. This review is based on the maker\'s published information.',
     metaDescription:
       'Excire Foto review: Windows and Mac photo manager that, per its maker, runs AI search and text recognition locally. One-time purchase, 14-day trial.',
     twitterDescription:
-      'Excire Foto review: a one-time-purchase photo manager for Windows and Mac whose AI search and culling run locally, per its maker. Requirements, activation, privacy, and why it carries a stale warning.',
+      'Excire Foto review: a one-time-purchase photo and video manager for Windows and Mac whose AI search and culling run locally, per its maker. Version 5.1 video search, price, requirements and privacy.',
     audience:
       'Photographers on Windows or Mac who want AI search and culling without uploading their library to a cloud service, and who need to know what the sources confirm, what activation involves and whether the product is still being updated.',
-    readTime: '8 min read',
+    readTime: '9 min read',
     educationalLevel: 'Beginner',
     affiliateDisclosure: false,
     primaryTerm: 'Excire Foto review',
@@ -47,20 +43,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: [],
     current_hardware_mentioned: ['Apple silicon'],
     leadAnswerBlock:
-      '**Warning: the newest Excire Foto 2027 installers (version 5.0.2) date from 15 July 2026, and Excire publishes no changelog, so the product has shown no update for more than three months and may be unmaintained — check before relying on it.** **Excire Foto is a closed-source photo and video manager for Windows 11 and macOS 12 or later that, according to Excire, analyses your library locally with AI search, people search, text recognition and culling.** It is a one-time purchase with a 14-day trial, and it needs an Excire account and activation code.',
+      '**Excire Foto is a closed-source photo and video manager for Windows 11 and macOS 12 or later that, according to Excire, analyses your library locally with AI search, people search, text recognition and culling.** It is a one-time purchase (€229 at Excire\'s checkout on 13 December 2026) with a 14-day trial, and it needs an Excire account and activation code. The free 5.1 update added search inside videos.',
     quickAnswerTop: {
       en: {
         question: 'Does Excire Foto keep your photos on your own computer?',
         answer:
           'Per Excire, yes: its product page says "Everything runs locally, your photos stay on your computer" and that no data is sent to external parties. Activation needs an Excire account and a code, optional cloud sharing is separate, and Excire does not say whether the app works offline after activation. PromptQuorum has not inspected network traffic.',
         bullets: [
-          'Closed source, one-time purchase with no subscription; the shop page shows no price, and Excire\'s launch post gives a $249 (€229) list price.',
+          'Closed source, one-time purchase with no subscription; €229 at Excire\'s checkout on 13 December 2026, $249 list price per Excire.',
           'Windows 11 (x86, 64-bit) and macOS 12 or later, Apple silicon and Intel; 8 GB RAM minimum, 16 GB recommended.',
-          'Features: free-text search, people search, scene and object recognition, text recognition, auto-keywording, duplicate search and culling.',
+          'Features: free-text, people and text search, auto-keywording, duplicate search, culling and, since 5.1, search inside videos.',
           '14-day trial that needs no payment method; a major version is a paid upgrade at a discount.',
-          'Newest installers date from 15 July 2026: stale warning applies.',
+          'Current version 5.1.1, installers dated 18 November 2026; interface in German and English.',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -96,20 +92,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          'Maintenance: the version 5.0.2 installers on excire.com were last modified on 15 July 2026 and no changelog is published, so a stale-project warning applies.',
+          'Maintenance: Excire announced a free major update on 9 November 2026, and the version 5.1.1 installers are dated 18 November 2026.',
           'Maker: Pattern Recognition Company GmbH in Lübeck, Germany, which trades as Excire; the product launched as Excire Foto 2027 on 16 June 2026.',
           'Setup: a normal installer for Windows or macOS, then activation with an Excire account and an activation code, or the 14-day trial.',
-          'Cost: one-time purchase; Excire\'s launch post lists $249 (€229), and major versions are paid upgrades with a discount.',
+          'Cost: one-time purchase, €229 at checkout on 13 December 2026 ($249 list price); major versions are paid upgrades with a discount.',
           'Scope: photo and video management with AI search and culling; there is no chat or language-model assistant.',
         ],
         callouts: [
           {
-            type: 'warning',
-            text: 'Stale-project warning: the version 5.0.2 installers date from 15 July 2026 and Excire publishes no release notes, so the app has shown no update for more than three months. It may be unmaintained; confirm it runs on your operating system before you buy.',
+            type: 'note',
+            text: 'New in the free [5.1 update](https://excire.com/en/excire-foto-2027-video-search-reverse-geocoding-update/): videos are searchable by content, a result opens at the matching moment, single frames can be saved as photos, and existing GPS data can be turned into city and country names.',
           },
           {
             type: 'note',
-            text: 'This review is based on Excire\'s website, shop, trial page, support articles and privacy statement, checked on 28 October 2026. PromptQuorum has not installed Excire Foto, so search quality, speed and accuracy are not assessed.',
+            text: 'This review is based on Excire\'s website, shop, trial page, update posts, support articles and privacy statement. PromptQuorum has not installed Excire Foto, so search quality, speed and accuracy are not assessed.',
           },
         ],
       },
@@ -118,7 +114,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'What Is Excire Foto?',
         content: [
           '**Excire Foto is a standalone photo and video management program for Windows and macOS that adds AI search and selection tools to a local photo library.** Excire states that everything runs on your computer and that the program does not send data to external parties. Excire Foto 2027 was announced on 15 June 2026 and became available on 16 June 2026.',
-          'The maker is Pattern Recognition Company GmbH in Lübeck, Germany. Excire also sells Excire Search, a separate plugin for Adobe Lightroom Classic, and an Excire Foto Office Edition for Windows 11 on a subscription; this review covers the consumer product Excire Foto 2027. Excire\'s news page lists a TIPA World Award entry dated 17 April 2026 and an EISA award entry dated 18 September 2026; PromptQuorum did not check those awards with the award bodies.',
+          'The maker is Pattern Recognition Company GmbH in Lübeck, Germany. Excire also sells Excire Search, a separate plugin for Adobe Lightroom Classic, and an Excire Foto Office Edition for Windows 11 on a subscription; this review covers the consumer product Excire Foto 2027. On 9 November 2026 Excire announced a free major update for Excire Foto 2027 owners. Its news page lists a TIPA World Award entry dated 17 April 2026 and an EISA award entry dated 18 September 2026; PromptQuorum did not check those awards with the award bodies.',
         ],
       },
       getIt: {
@@ -131,13 +127,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { 'Option': 'Product page', 'How to get it': '[excire.com/en/excire-foto](https://excire.com/en/excire-foto/)' },
           { 'Option': 'Free trial', 'How to get it': '[14-day trial](https://excire.com/en/trial/), no payment method required' },
-          { 'Option': 'Buy', 'How to get it': '[Excire shop](https://excire.com/en/shop/): one-time purchase; the shop page shows no price' },
+          { 'Option': 'Buy', 'How to get it': '[Excire shop](https://excire.com/en/shop/): one-time purchase; checkout showed €229 on 13 December 2026' },
           { 'Option': 'Windows', 'How to get it': 'Installer .exe for Windows 11, linked from the [download article](https://support.excire.com/portal/en/kb/articles/download-excire-foto-2027-16-6-2026)' },
           { 'Option': 'Mac', 'How to get it': 'Separate Apple silicon and Intel .dmg downloads, same download article' },
           { 'Option': 'Privacy statement', 'How to get it': '[Excire privacy statement](https://excire.com/en/datenschutzerklaerung/): covers the website, not in-app behaviour' },
           { 'Option': 'Source code', 'How to get it': 'None: proprietary software' },
         ],
-        note: 'Version reviewed: Excire Foto 2027, version 5.0.2. The launch post lists a regular price of $249 (€229) and a limited-time introductory price of $219 (€199) for new customers; the shop page shows no price, so confirm the current price at checkout. Excire Foto 2025 and older versions are still listed in the shop.',
+        note: 'Version reviewed: Excire Foto 2027, version 5.1.1. Price: €229 at Excire\'s checkout on 13 December 2026; Excire\'s [launch post](https://excire.com/en/excire-foto-2027-is-here/) gives $249 as the regular US price. [PhotoWorkout](https://www.photoworkout.com/?p=155339) lists the upgrade price as $79 for owners of the 2025 release and $99 for owners of the 2024 one. Taxes and currency can differ by country.',
       },
       requirements: {
         id: 'requirements',
@@ -155,6 +151,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Item': 'Disk space', 'What the sources say': 'About 900 MB per 100,000 photos for databases, and about 25 GB for previews at the highest quality with RAW files' },
           { 'Item': 'GPU', 'What the sources say': 'No GPU requirement is listed' },
           { 'Item': 'Windows HEIC', 'What the sources say': 'HEIC files need the Microsoft HEIF and HEVC extensions to display' },
+          { 'Item': 'App language', 'What the sources say': 'German and English (shop page)' },
         ],
         note: 'These minimums come from Excire\'s shop and product pages; PromptQuorum did not measure analysis time or memory use on any hardware.',
       },
@@ -187,7 +184,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'key-features',
         title: 'Key Features',
         content: [
-          '**Every item below comes from Excire\'s product page, launch post or version comparison; none has been tested by PromptQuorum.**',
+          '**Every item below comes from Excire\'s product page, launch post or version comparison; none has been tested by PromptQuorum.** The video and place-name items come from the November update post.',
         ],
         items: [
           '**Search.** Free-text content search, similar-image search, people search, scene and object recognition, and a combined search and filter bar.',
@@ -196,6 +193,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Culling.** Sharpness checks, a smart selection, a survey view for comparing images, a 3×3 grid and focus peaking.',
           '**Library.** Collections, ratings, colour labels, flags, metadata editing, a world map view, a timeline graph and RAW support.',
           '**Sharing.** Collection sharing through Dropbox, Google Drive, Microsoft OneDrive and Nextcloud.',
+          '**Video search.** Since 5.1, frames from each video are indexed, a search result opens at the matching moment, and a frame can be saved as a photo.',
+          '**Place names.** Reverse geocoding adds city and country from GPS data already in a file; it does not guess a location from the picture.',
         ],
         note: 'Excire\'s version comparison lists text recognition, the map view and the timeline graph as new in Excire Foto 2027 and absent from the 2025 and 2024 versions.',
       },
@@ -210,6 +209,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**People.** Faces are found and grouped so you can search for and name people, and write person names to files when saving metadata.',
           '**Text in images.** New in 2027; existing photos must be analysed again before their text can be searched.',
           '**Where it runs.** Excire says all processing happens locally on your computer with no cloud dependency and that photos are not uploaded for analysis.',
+          '**Videos.** Excire picks representative frames for the AI search; you can add or remove frames without changing the video file.',
         ],
         note: 'These are Excire\'s own statements. PromptQuorum did not test search relevance, face-grouping accuracy, text recognition in other languages or speed.',
       },
@@ -218,7 +218,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Data Flow and Privacy',
         content: [
           '**Excire\'s product page says "Everything runs locally, your photos stay on your computer" and "Excire Foto does not send any data to external parties".** In the product FAQ, Excire answers "No" to whether photos are uploaded for analysis and says it does not use a cloud solution.',
-          'Three things reach outside according to the sources. Activation needs an Excire user account and an activation code; the website privacy statement says activation codes are generated by the provider 10Duke and that registration stores name, email address, password, a hardware identifier, the product name and a timestamp. Checkout runs through FastSpring. Cloud sharing through Dropbox, Google Drive, OneDrive or Nextcloud sends the shared photos to those services when you use it. The privacy statement covers the website, and it does not describe update checks, crash reports or what the program does on a network after activation.',
+          'Three things reach outside according to the sources. Activation needs an Excire user account and an activation code; the website privacy statement says activation codes are generated by the provider 10Duke and that registration processes data such as name, email address, address fields, password, a hardware identifier, the product name and a timestamp. Checkout runs through FastSpring. Cloud sharing through Dropbox, Google Drive, OneDrive or Nextcloud sends the shared photos to those services when you use it. The privacy statement covers the website, and it does not describe update checks, crash reports or what the program does on a network after activation.',
         ],
         callouts: [
           {
@@ -240,11 +240,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'who-should-not-use',
         title: 'What We Could Not Verify',
         items: [
-          '**Maintenance.** The 5.0.2 installers date from 15 July 2026 and no changelog exists, so it is unclear whether further updates are planned.',
+          '**Changelog.** Excire publishes update posts, but we found no dated changelog for version 5.1.1; the date comes from the installer files.',
           '**AI quality.** Search relevance, face grouping, text recognition and speed were not tested.',
           '**Offline use.** Excire\'s [activation article](https://support.excire.com/portal/en/kb/articles/how-do-i-activate-my-excire-software-after-purchase) says the code is entered only once and that afterwards logging in to (and staying logged in to) your Excire account activates the software; it does not say whether this works without an internet connection.',
-          '**Price.** The shop page shows no price; the figures come from Excire\'s launch post and may have changed.',
-          '**Languages and GPU.** The app\'s interface languages and any GPU benefit are not listed in the sources read.',
+          '**Price elsewhere.** €229 is what the checkout showed us; other countries, taxes or promotions can change the amount.',
+          '**GPU and AI models.** No GPU requirement or benefit and no model names are listed in the sources read.',
         ],
       },
       vsAlternatives: {
@@ -252,13 +252,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         itemHeadings: true,
         title: 'Competitors and Alternatives',
         content: [
-          'The directory has three photo-library tools with a review; all three list an AGPL-3.0 licence, unlike the closed-source Excire Foto.',
+          'Immich, PhotoPrism and Ente Photos list an AGPL-3.0 licence; Mylio Photos and Tonfotos are closed source like Excire Foto.',
         ],
         columns: ['App', 'Platforms', 'Price / license', 'Key difference'],
         rows: [
           { 'App': '[Immich](/power-local-llm/immich-review)', 'Platforms': 'Server (Docker), phone apps, browser', 'Price / license': 'Free / AGPL-3.0', 'Key difference': 'Self-hosted server with phone backup; setup needs Docker, and it is open source' },
           { 'App': '[PhotoPrism](/power-local-llm/photoprism-review)', 'Platforms': 'Server (Docker), browser', 'Price / license': 'Free Community / AGPL-3.0', 'Key difference': 'Self-hosted web app with built-in AI labels, not a desktop program' },
           { 'App': '[Ente Photos](/power-local-llm/ente-photos-review)', 'Platforms': 'iOS, Android, desktop, web', 'Price / license': 'Free 10 GB, paid plans / AGPL-3.0', 'Key difference': 'Encrypted cloud storage with on-device AI; no local library manager' },
+          { 'App': '[Mylio Photos](/power-local-llm/mylio-photos-review)', 'Platforms': 'Windows, Mac, iOS, Android', 'Price / license': 'Free download, paid subscription / closed source', 'Key difference': 'Syncs one library across computers and phones' },
+          { 'App': '[Tonfotos](/power-local-llm/tonfotos-review)', 'Platforms': 'Windows, macOS, Linux', 'Price / license': 'Free tier or one-time licence / closed source', 'Key difference': 'Runs on Linux too; free tier limits tagged people' },
         ],
         note: 'Confirm each app\'s current price, license and platforms on its own page.',
       },
@@ -276,7 +278,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'How much does Excire Foto cost?',
-            a: 'The shop page shows no price. Excire\'s June 2026 launch post lists a regular price of $249 (€229) and a limited-time introductory price of $219 (€199); a trial is free for 14 days.',
+            a: '€229 at Excire\'s checkout on 13 December 2026; Excire lists $249 as the regular US price. It is a one-time purchase, and the trial is free for 14 days.',
           },
           {
             q: 'Do I have to pay for updates?',
@@ -288,7 +290,31 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Is the project still maintained?',
-            a: 'Unclear. The installers for version 5.0.2 were last modified on 15 July 2026 and Excire publishes no changelog, so treat it as possibly unmaintained and check the support site before buying.',
+            a: 'Yes, as of the latest check: Excire announced a free update on 9 November 2026, and the version 5.1.1 installers are dated 18 November 2026.',
+          },
+          {
+            q: 'Which languages does Excire Foto support?',
+            a: 'Excire’s shop page lists German and English as the supported languages of Excire Foto 2027. Other interface languages are not listed.',
+          },
+          {
+            q: 'Can Excire Foto search videos?',
+            a: 'Yes, since the free 5.1 update. Excire says it indexes frames from each video, supports text, people, keyword, similarity and visible-text search, and opens the video at the match. PromptQuorum has not tested it.',
+          },
+          {
+            q: 'What are the drawbacks of Excire Foto?',
+            a: 'It is closed source, needs an Excire account and activation, is a photo manager rather than a retouching editor, offers German and English only, and major versions cost extra. Excire does not state offline behaviour after activation.',
+          },
+          {
+            q: 'What does the upgrade from Excire Foto 2025 cost?',
+            a: 'According to PhotoWorkout, 2025 owners pay $79 and 2024 owners pay $99. Excire’s shop sends previous paying users their discount code; check the amount there.',
+          },
+          {
+            q: 'Do I need Excire Foto or Excire Search?',
+            a: 'Excire Foto is a standalone program. Excire Search is a plugin for Adobe Lightroom Classic. Excire says their databases are independent, so photos must be analysed separately in each.',
+          },
+          {
+            q: 'Is there a free version of Excire Foto?',
+            a: 'Excire lists no permanent free version, only a 14-day trial without a payment method. It says the 5.1 update lets you try the program again. Download installers from Excire only.',
           },
         ],
       },
@@ -296,19 +322,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'Verdict',
         content:
-          'Excire Foto offers AI search, people search, text recognition and culling that run on your own computer, for a one-time purchase with a 14-day trial, according to its maker. Against that, it is closed source, it requires an Excire account and activation code, its offline behaviour after activation is not stated, major versions are paid upgrades, the shop page shows no price, and the newest installers date from 15 July 2026, which triggers a stale-project warning. It suits Windows 11 and macOS photographers who value a local, subscription-free tool and will run the trial first; anyone who needs a maintained, open-source or self-hosted solution should look elsewhere.',
+          'Excire Foto offers AI search, people search, text recognition, video search and culling that run on your own computer, for a one-time purchase with a 14-day trial, according to its maker. Against that, it is closed source, it requires an Excire account and activation code, its offline behaviour after activation is not stated, the interface is German or English only, and major versions are paid upgrades. It suits Windows 11 and macOS photographers who value a local, subscription-free tool and will run the trial first; anyone who needs an open-source or self-hosted solution should look elsewhere.',
       },
       sources: {
         id: 'sources',
         title: 'Sources',
         items: [
-          '[Excire Foto product page](https://excire.com/en/excire-foto/) — features, local-processing statements, activation and upgrade policy, checked 28 October 2026.',
-          '[Excire shop](https://excire.com/en/shop/) — system requirements and purchase models, checked 28 October 2026.',
-          '[Excire trial page](https://excire.com/en/trial/) — 14-day trial terms, checked 28 October 2026.',
-          '[Excire Foto 2027 launch post](https://excire.com/en/excire-foto-2027-is-here/) — release date, new features and list price, published 15 June 2026.',
-          '[Excire news](https://excire.com/en/news/) — award entries, checked 28 October 2026.',
-          '[Excire support download article](https://support.excire.com/portal/en/kb/articles/download-excire-foto-2027-16-6-2026) — version 5.0.2 and installers, checked 28 October 2026.',
-          '[Excire privacy statement](https://excire.com/en/datenschutzerklaerung/) — website data processing, activation provider and checkout, checked 28 October 2026.',
+          '[Excire Foto product page](https://excire.com/en/excire-foto/) — features, local-processing statements, activation and upgrade policy.',
+          '[Excire shop](https://excire.com/en/shop/) — current version, languages, system requirements and checkout.',
+          '[Excire trial page](https://excire.com/en/trial/) — 14-day trial terms.',
+          '[Excire Foto 2027 launch post](https://excire.com/en/excire-foto-2027-is-here/) — release date and regular price, 15 June 2026.',
+          '[Excire update post](https://excire.com/en/excire-foto-2027-video-search-reverse-geocoding-update/) — video search and reverse geocoding, 9 November 2026.',
+          '[Excire news](https://excire.com/en/news/) — update and award entries.',
+          '[Excire support download article](https://support.excire.com/portal/en/kb/articles/download-excire-foto-2027-16-6-2026) — version 5.1.1 and installers.',
+          '[Excire privacy statement](https://excire.com/en/datenschutzerklaerung/) — website data processing, activation provider and checkout.',
+          '[PhotoWorkout review](https://www.photoworkout.com/?p=155339) — third-party source for upgrade prices.',
         ],
       },
       relatedReading: {
@@ -327,12 +355,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       '@type': 'TechArticle',
       headline: 'Excire Foto Review: Local AI Photo Manager for Windows and Mac',
       description:
-        'Excire Foto review: a closed-source Windows and Mac photo manager with local AI search, people search, text recognition and culling. Requirements, activation, privacy and a stale-project warning.',
+        'Excire Foto review: a closed-source Windows and Mac photo and video manager with local AI search, people search, text recognition and culling. Version 5.1, price, requirements and privacy.',
       url: 'https://www.promptquorum.com/power-local-llm/excire-foto-review',
       inLanguage: 'en',
       datePublished: '2026-10-28',
-      dateModified: '2026-10-28',
-      author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
+      dateModified: '2026-12-13',
+      author: authorPerson(),
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       educationalLevel: 'Beginner',
       proficiencyLevel: 'Beginner',
@@ -360,21 +388,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-28',
-    dateModified: '2026-10-28',
+    dateModified: '2026-12-13',
     next_refresh_due: '2027-04-28',
     theme: 'Image & Video Generation',
     heroImage: '/images/excire-foto-review-hero-de.webp',
     title: 'Excire-Foto-Rezension: lokaler KI-Fotomanager für Windows und Mac',
     seoTitle: 'Excire-Foto-Rezension: lokaler KI-Fotomanager, Win und Mac',
     intro:
-      'Excire Foto ist ein nicht quelloffener Foto- und Video-Manager für Windows und macOS, dessen KI-Suche, Personensuche, Texterkennung und Bildauswahl laut dem deutschen Hersteller auf Ihrem eigenen Computer laufen. Verkauft wird er als Einmalkauf, und er benötigt ein Excire-Konto sowie einen Aktivierungscode. Diese Rezension gibt Website, Shop, Testseite, Support-Artikel und Datenschutzerklärung von Excire so wieder, wie sie am 28. Oktober 2026 geprüft wurden; aktuell ist Excire Foto 2027, Version 5.0.2.',
+      'Excire Foto ist ein nicht quelloffener Foto- und Video-Manager für Windows und macOS, dessen KI-Suche, Personensuche, Texterkennung und Bildauswahl laut dem deutschen Hersteller auf Ihrem eigenen Computer laufen. Verkauft wird er als Einmalkauf, und er benötigt ein Excire-Konto sowie einen Aktivierungscode. Aktuell ist Excire Foto 2027, Version 5.1.1; die Installationsdateien sind vom 18. November 2026. Diese Rezension beruht auf den veröffentlichten Angaben des Herstellers.',
     metaDescription:
       'Excire-Foto-Rezension: Foto-Manager für Windows und Mac, dessen KI-Suche und Texterkennung laut Hersteller lokal laufen. Einmalkauf, 14 Tage testen.',
     twitterDescription:
-      'Excire-Foto-Rezension: ein Foto-Manager im Einmalkauf für Windows und Mac, dessen KI-Suche und Bildauswahl laut Hersteller lokal laufen. Anforderungen, Aktivierung, Datenschutz und warum eine Veraltet-Warnung gilt.',
+      'Excire-Foto-Rezension: Foto- und Video-Manager im Einmalkauf für Windows und Mac, dessen KI-Suche laut Hersteller lokal läuft. Videosuche in Version 5.1, Preis, Anforderungen und Datenschutz.',
     audience:
       'Fotografinnen und Fotografen unter Windows oder Mac, die KI-Suche und Bildauswahl wollen, ohne ihre Bibliothek bei einem Cloud-Dienst hochzuladen, und die wissen müssen, was die Quellen bestätigen, was die Aktivierung bedeutet und ob das Produkt noch aktualisiert wird.',
-    readTime: '8 Min. Lesezeit',
+    readTime: '9 Min. Lesezeit',
     educationalLevel: 'Beginner',
     affiliateDisclosure: false,
     primaryTerm: 'Excire Foto Rezension',
@@ -389,20 +417,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: [],
     current_hardware_mentioned: ['Apple silicon'],
     leadAnswerBlock:
-      '**Warnung: Die neuesten Installationsdateien von Excire Foto 2027 (Version 5.0.2) stammen vom 15. Juli 2026, und Excire veröffentlicht kein Änderungsprotokoll; das Produkt wurde also seit mehr als drei Monaten nicht erkennbar aktualisiert und wird möglicherweise nicht mehr gepflegt — prüfen Sie das, bevor Sie sich darauf verlassen.** **Excire Foto ist ein nicht quelloffener Foto- und Video-Manager für Windows 11 und macOS 12 oder neuer, der Ihre Bibliothek laut Excire lokal mit KI-Suche, Personensuche, Texterkennung und Bildauswahl analysiert.** Er wird einmalig bezahlt, bietet 14 Tage Testzeit und benötigt ein Excire-Konto und einen Aktivierungscode.',
+      '**Excire Foto ist ein nicht quelloffener Foto- und Video-Manager für Windows 11 und macOS 12 oder neuer, der Ihre Bibliothek laut Excire lokal mit KI-Suche, Personensuche, Texterkennung und Bildauswahl analysiert.** Er wird einmalig bezahlt (229 € an Excires Kasse am 13. Dezember 2026), bietet 14 Tage Testzeit und benötigt ein Excire-Konto und einen Aktivierungscode. Das kostenlose Update 5.1 brachte die Suche in Videos.',
     quickAnswerTop: {
       de: {
         question: 'Bleiben Ihre Fotos bei Excire Foto auf Ihrem eigenen Computer?',
         answer:
           'Laut Excire ja: Die Produktseite sagt „Everything runs locally, your photos stay on your computer“ und dass keine Daten an Dritte gesendet werden. Die Aktivierung braucht ein Excire-Konto und einen Code, das Teilen über die Cloud ist optional und getrennt, und Excire sagt nicht, ob die App nach der Aktivierung offline funktioniert. PromptQuorum hat den Netzwerkverkehr nicht geprüft.',
         bullets: [
-          'Nicht quelloffen, Einmalkauf ohne Abo; die Shop-Seite nennt keinen Preis, Excires Launch-Beitrag nennt 249 US-Dollar (229 €) Listenpreis.',
+          'Nicht quelloffen, Einmalkauf ohne Abo; 229 € an Excires Kasse am 13. Dezember 2026, laut Excire 249 US-Dollar US-Listenpreis.',
           'Windows 11 (x86, 64-Bit) und macOS 12 oder neuer, Apple Silicon und Intel; mindestens 8 GB RAM, empfohlen 16 GB.',
-          'Funktionen: Freitextsuche, Personensuche, Szenen- und Objekterkennung, Texterkennung, automatische Verschlagwortung, Duplikatsuche und Bildauswahl.',
+          'Funktionen: Freitext-, Personen- und Textsuche, Verschlagwortung, Duplikatsuche, Bildauswahl und seit 5.1 Suche in Videos.',
           '14 Tage Testversion ohne Zahlungsmittel; eine neue Hauptversion ist ein kostenpflichtiges Upgrade mit Rabatt.',
-          'Die neuesten Installationsdateien stammen vom 15. Juli 2026: Es gilt eine Veraltet-Warnung.',
+          'Aktuelle Version 5.1.1, Installationsdateien vom 18. November 2026; Oberfläche auf Deutsch und Englisch.',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -438,20 +466,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          'Pflege: Die Installationsdateien der Version 5.0.2 auf excire.com wurden zuletzt am 15. Juli 2026 geändert, ein Änderungsprotokoll gibt es nicht; daher gilt eine Veraltet-Warnung.',
+          'Pflege: Excire hat am 9. November 2026 ein großes kostenloses Update angekündigt, die Installer der Version 5.1.1 sind vom 18. November 2026.',
           'Hersteller: Pattern Recognition Company GmbH in Lübeck, die unter dem Namen Excire auftritt; das Produkt erschien am 16. Juni 2026 als Excire Foto 2027.',
           'Einrichtung: ein normales Installationsprogramm für Windows oder macOS, danach Aktivierung mit Excire-Konto und Aktivierungscode oder die 14-Tage-Testversion.',
-          'Kosten: Einmalkauf; Excires Launch-Beitrag nennt 249 US-Dollar (229 €), neue Hauptversionen sind kostenpflichtige Upgrades mit Rabatt.',
+          'Kosten: Einmalkauf, 229 € an der Kasse am 13. Dezember 2026 (249 US-Dollar Listenpreis); neue Hauptversionen sind kostenpflichtige Upgrades mit Rabatt.',
           'Umfang: Foto- und Videoverwaltung mit KI-Suche und Bildauswahl; einen Chat oder Sprachmodell-Assistenten gibt es nicht.',
         ],
         callouts: [
           {
-            type: 'warning',
-            text: 'Veraltet-Warnung: Die Installationsdateien der Version 5.0.2 stammen vom 15. Juli 2026, und Excire veröffentlicht keine Versionshinweise; die App wurde also seit mehr als drei Monaten nicht erkennbar aktualisiert. Möglicherweise wird sie nicht mehr gepflegt; prüfen Sie vor dem Kauf, ob sie auf Ihrem Betriebssystem läuft.',
+            type: 'note',
+            text: 'Neu im kostenlosen [Update 5.1](https://excire.com/en/excire-foto-2027-video-search-reverse-geocoding-update/): Videos lassen sich nach Inhalt durchsuchen, ein Treffer öffnet die passende Stelle, Einzelbilder lassen sich als Foto speichern, und vorhandene GPS-Daten werden zu Orts- und Ländernamen.',
           },
           {
             type: 'note',
-            text: 'Diese Rezension beruht auf Website, Shop, Testseite, Support-Artikeln und Datenschutzerklärung von Excire, geprüft am 28. Oktober 2026. PromptQuorum hat Excire Foto nicht installiert; Suchqualität, Geschwindigkeit und Genauigkeit sind daher nicht bewertet.',
+            text: 'Diese Rezension beruht auf Website, Shop, Testseite, Update-Beiträgen, Support-Artikeln und Datenschutzerklärung von Excire. PromptQuorum hat Excire Foto nicht installiert; Suchqualität, Geschwindigkeit und Genauigkeit sind daher nicht bewertet.',
           },
         ],
       },
@@ -460,7 +488,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Was ist Excire Foto?',
         content: [
           '**Excire Foto ist ein eigenständiges Programm zur Foto- und Videoverwaltung für Windows und macOS, das einer lokalen Fotobibliothek KI-Suche und Auswahlwerkzeuge hinzufügt.** Excire gibt an, dass alles auf Ihrem Computer läuft und das Programm keine Daten an Dritte sendet. Excire Foto 2027 wurde am 15. Juni 2026 angekündigt und ist seit dem 16. Juni 2026 erhältlich.',
-          'Hersteller ist die Pattern Recognition Company GmbH in Lübeck. Excire verkauft außerdem Excire Search, ein getrenntes Plug-in für Adobe Lightroom Classic, und eine Excire Foto Office Edition für Windows 11 im Abo; diese Rezension behandelt das Verbraucherprodukt Excire Foto 2027. Die Nachrichtenseite von Excire nennt einen TIPA-World-Award-Eintrag vom 17. April 2026 und einen EISA-Award-Eintrag vom 18. September 2026; PromptQuorum hat diese Auszeichnungen nicht bei den Preisvergebern geprüft.',
+          'Hersteller ist die Pattern Recognition Company GmbH in Lübeck. Excire verkauft außerdem Excire Search, ein getrenntes Plug-in für Adobe Lightroom Classic, und eine Excire Foto Office Edition für Windows 11 im Abo; diese Rezension behandelt das Verbraucherprodukt Excire Foto 2027. Am 9. November 2026 kündigte Excire ein großes kostenloses Update für Besitzer von Excire Foto 2027 an. Die Nachrichtenseite nennt einen TIPA-World-Award-Eintrag vom 17. April 2026 und einen EISA-Award-Eintrag vom 18. September 2026; PromptQuorum hat diese Auszeichnungen nicht bei den Preisvergebern geprüft.',
         ],
       },
       getIt: {
@@ -473,13 +501,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { 'Option': 'Produktseite', 'So erhalten Sie es': '[excire.com/en/excire-foto](https://excire.com/en/excire-foto/)' },
           { 'Option': 'Kostenlose Testversion', 'So erhalten Sie es': '[14-Tage-Test](https://excire.com/en/trial/), kein Zahlungsmittel nötig' },
-          { 'Option': 'Kaufen', 'So erhalten Sie es': '[Excire-Shop](https://excire.com/en/shop/): Einmalkauf; die Shop-Seite nennt keinen Preis' },
+          { 'Option': 'Kaufen', 'So erhalten Sie es': '[Excire-Shop](https://excire.com/en/shop/): Einmalkauf; an der Kasse standen am 13. Dezember 2026 229 €' },
           { 'Option': 'Windows', 'So erhalten Sie es': 'Installer (.exe) für Windows 11, verlinkt im [Download-Artikel](https://support.excire.com/portal/en/kb/articles/download-excire-foto-2027-16-6-2026)' },
           { 'Option': 'Mac', 'So erhalten Sie es': 'Getrennte .dmg-Downloads für Apple Silicon und Intel, im selben Download-Artikel' },
           { 'Option': 'Datenschutzerklärung', 'So erhalten Sie es': '[Datenschutzerklärung von Excire](https://excire.com/en/datenschutzerklaerung/): betrifft die Website, nicht das Verhalten der App' },
           { 'Option': 'Quellcode', 'So erhalten Sie es': 'Keiner: proprietäre Software' },
         ],
-        note: 'Geprüfte Version: Excire Foto 2027, Version 5.0.2. Der Launch-Beitrag nennt einen regulären Preis von 249 US-Dollar (229 €) und einen zeitlich begrenzten Einführungspreis von 219 US-Dollar (199 €) für Neukunden; die Shop-Seite zeigt keinen Preis, prüfen Sie den aktuellen Preis daher an der Kasse. Excire Foto 2025 und ältere Versionen stehen weiterhin im Shop.',
+        note: 'Geprüfte Version: Excire Foto 2027, Version 5.1.1. Preis: 229 € an Excires Kasse am 13. Dezember 2026; der [Launch-Beitrag](https://excire.com/en/excire-foto-2027-is-here/) nennt 249 US-Dollar als regulären US-Preis. [PhotoWorkout](https://www.photoworkout.com/?p=155339) nennt Upgrades für 79 US-Dollar von Excire Foto 2025 und 99 US-Dollar von 2024. Steuern und Währung können je nach Land abweichen.',
       },
       requirements: {
         id: 'requirements',
@@ -497,6 +525,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Punkt': 'Speicherplatz', 'Was die Quellen sagen': 'Etwa 900 MB je 100.000 Fotos für Datenbanken und etwa 25 GB für Vorschauen in höchster Qualität mit RAW-Dateien' },
           { 'Punkt': 'GPU', 'Was die Quellen sagen': 'Es wird keine GPU-Anforderung genannt' },
           { 'Punkt': 'HEIC unter Windows', 'Was die Quellen sagen': 'HEIC-Dateien benötigen zur Anzeige die Microsoft-Erweiterungen HEIF und HEVC' },
+          { 'Punkt': 'Sprache der App', 'Was die Quellen sagen': 'Deutsch und Englisch (Shop-Seite)' },
         ],
         note: 'Diese Mindestanforderungen stammen aus den Shop- und Produktseiten von Excire; PromptQuorum hat weder Analysezeit noch Speicherbedarf auf einer Hardware gemessen.',
       },
@@ -529,7 +558,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'key-features',
         title: 'Wichtige Funktionen',
         content: [
-          '**Alle folgenden Punkte stammen von Excires Produktseite, Launch-Beitrag oder Versionsvergleich; PromptQuorum hat keinen davon getestet.**',
+          '**Alle folgenden Punkte stammen von Excires Produktseite, Launch-Beitrag oder Versionsvergleich; PromptQuorum hat keinen davon getestet.** Die Punkte zu Video und Ortsnamen stammen aus dem Update-Beitrag vom November.',
         ],
         items: [
           '**Suche.** Freitext-Inhaltssuche, Suche nach ähnlichen Bildern, Personensuche, Szenen- und Objekterkennung sowie eine kombinierte Such- und Filterleiste.',
@@ -538,6 +567,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Bildauswahl.** Schärfeprüfung, eine intelligente Auswahl, eine Übersichtsansicht zum Vergleichen, ein 3×3-Raster und Focus Peaking.',
           '**Bibliothek.** Sammlungen, Bewertungen, Farbmarkierungen, Flaggen, Metadaten-Bearbeitung, eine Weltkarte, ein Zeitleistendiagramm und RAW-Unterstützung.',
           '**Teilen.** Teilen von Sammlungen über Dropbox, Google Drive, Microsoft OneDrive und Nextcloud.',
+          '**Videosuche.** Seit 5.1 werden Einzelbilder jedes Videos indexiert, ein Treffer öffnet die passende Stelle, und ein Bild lässt sich als Foto speichern.',
+          '**Ortsnamen.** Reverse Geocoding ergänzt Stadt und Land aus vorhandenen GPS-Daten; aus dem Bildinhalt wird kein Ort geraten.',
         ],
         note: 'Excires Versionsvergleich führt Texterkennung, Kartenansicht und Zeitleistendiagramm als neu in Excire Foto 2027 und als nicht enthalten in den Versionen 2025 und 2024.',
       },
@@ -552,6 +583,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Personen.** Gesichter werden gefunden und gruppiert, sodass Sie nach Personen suchen, sie benennen und Namen beim Speichern der Metadaten in Dateien schreiben können.',
           '**Text in Bildern.** Neu in 2027; vorhandene Fotos müssen erneut analysiert werden, bevor ihr Text durchsuchbar ist.',
           '**Wo es läuft.** Excire sagt, die gesamte Verarbeitung geschehe lokal auf Ihrem Computer ohne Cloud-Abhängigkeit, und Fotos würden nicht zur Analyse hochgeladen.',
+          '**Videos.** Excire wählt repräsentative Einzelbilder für die KI-Suche; Sie können Bilder hinzufügen oder entfernen, ohne die Videodatei zu ändern.',
         ],
         note: 'Dies sind Excires eigene Angaben. PromptQuorum hat weder Suchrelevanz noch Genauigkeit der Gesichtsgruppierung, Texterkennung in anderen Sprachen oder Geschwindigkeit getestet.',
       },
@@ -560,7 +592,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Datenfluss und Datenschutz',
         content: [
           '**Excires Produktseite sagt „Everything runs locally, your photos stay on your computer“ und „Excire Foto does not send any data to external parties“.** In den Produkt-FAQ antwortet Excire mit „No“ auf die Frage, ob Fotos zur Analyse hochgeladen werden, und sagt, es nutze keine Cloud-Lösung.',
-          'Drei Dinge reichen laut den Quellen nach außen. Die Aktivierung braucht ein Excire-Benutzerkonto und einen Aktivierungscode; die Datenschutzerklärung der Website sagt, Aktivierungscodes erzeuge der Anbieter 10Duke, und die Registrierung speichere Name, E-Mail-Adresse, Passwort, eine Hardware-Kennung, den Produktnamen und einen Zeitstempel. Die Kasse läuft über FastSpring. Das Teilen über Dropbox, Google Drive, OneDrive oder Nextcloud sendet die geteilten Fotos an diese Dienste, sobald Sie es nutzen. Die Datenschutzerklärung betrifft die Website; sie beschreibt weder Update-Prüfungen noch Absturzberichte noch das Netzwerkverhalten des Programms nach der Aktivierung.',
+          'Drei Dinge reichen laut den Quellen nach außen. Die Aktivierung braucht ein Excire-Benutzerkonto und einen Aktivierungscode; laut Datenschutzerklärung der Website erzeugt der Anbieter 10Duke die Aktivierungscodes, und die Registrierung verarbeitet unter anderem Name, E-Mail-Adresse, Adressfelder, Passwort, eine Hardware-Kennung, den Produktnamen und einen Zeitstempel. Die Kasse läuft über FastSpring. Das Teilen über Dropbox, Google Drive, OneDrive oder Nextcloud sendet die geteilten Fotos an diese Dienste, sobald Sie es nutzen. Die Datenschutzerklärung betrifft die Website; sie beschreibt weder Update-Prüfungen noch Absturzberichte noch das Netzwerkverhalten nach der Aktivierung.',
         ],
         callouts: [
           {
@@ -582,11 +614,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'who-should-not-use',
         title: 'Was wir nicht überprüfen konnten',
         items: [
-          '**Pflege.** Die Installer der Version 5.0.2 stammen vom 15. Juli 2026, ein Änderungsprotokoll gibt es nicht; ob weitere Updates geplant sind, bleibt unklar.',
+          '**Änderungsprotokoll.** Excire veröffentlicht Update-Beiträge, ein datiertes Änderungsprotokoll zu 5.1.1 haben wir nicht gefunden; das Datum stammt von den Installationsdateien.',
           '**KI-Qualität.** Suchrelevanz, Gesichtsgruppierung, Texterkennung und Geschwindigkeit wurden nicht getestet.',
           '**Offline-Nutzung.** Laut dem [Aktivierungsartikel](https://support.excire.com/portal/en/kb/articles/how-do-i-activate-my-excire-software-after-purchase) von Excire wird der Code nur einmal eingegeben, danach genügt die Anmeldung beim Excire-Konto (angemeldet bleiben), um die Software zu aktivieren; ob das ohne Internetverbindung funktioniert, sagt Excire nicht.',
-          '**Preis.** Die Shop-Seite nennt keinen Preis; die Zahlen stammen aus Excires Launch-Beitrag und können sich geändert haben.',
-          '**Sprachen und GPU.** Oberflächensprachen der App und ein möglicher GPU-Nutzen werden in den gelesenen Quellen nicht genannt.',
+          '**Preis anderswo.** 229 € zeigte uns die Kasse; Land, Steuern oder Aktionen können den Betrag ändern.',
+          '**GPU und KI-Modelle.** Weder GPU-Anforderung noch GPU-Nutzen oder Modellnamen werden in den gelesenen Quellen genannt.',
         ],
       },
       vsAlternatives: {
@@ -594,13 +626,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         itemHeadings: true,
         title: 'Alternativen und Konkurrenz',
         content: [
-          'Das Verzeichnis enthält drei Foto-Bibliotheken mit Rezension; alle drei nennen eine AGPL-3.0-Lizenz, anders als das nicht quelloffene Excire Foto.',
+          'Immich, PhotoPrism und Ente Photos nennen eine AGPL-3.0-Lizenz; Mylio Photos und Tonfotos sind wie Excire Foto nicht quelloffen.',
         ],
         columns: ['App', 'Plattformen', 'Preis / Lizenz', 'Hauptunterschied'],
         rows: [
           { 'App': '[Immich](/de/power-local-llm/immich-review)', 'Plattformen': 'Server (Docker), Handy-Apps, Browser', 'Preis / Lizenz': 'Kostenlos / AGPL-3.0', 'Hauptunterschied': 'Selbst gehosteter Server mit Handy-Backup; Einrichtung per Docker, Open Source' },
           { 'App': '[PhotoPrism](/de/power-local-llm/photoprism-review)', 'Plattformen': 'Server (Docker), Browser', 'Preis / Lizenz': 'Community kostenlos / AGPL-3.0', 'Hauptunterschied': 'Selbst gehostete Web-App mit integrierten KI-Labels, kein Desktop-Programm' },
           { 'App': '[Ente Photos](/de/power-local-llm/ente-photos-review)', 'Plattformen': 'iOS, Android, Desktop, Web', 'Preis / Lizenz': '10 GB kostenlos, Bezahlpläne / AGPL-3.0', 'Hauptunterschied': 'Verschlüsselter Cloud-Speicher mit KI auf dem Gerät; kein lokaler Bibliotheksmanager' },
+          { 'App': '[Mylio Photos](/de/power-local-llm/mylio-photos-review)', 'Plattformen': 'Windows, Mac, iOS, Android', 'Preis / Lizenz': 'Gratis-Download, Abo / nicht quelloffen', 'Hauptunterschied': 'Gleicht eine Bibliothek über Rechner und Handys ab' },
+          { 'App': '[Tonfotos](/de/power-local-llm/tonfotos-review)', 'Plattformen': 'Windows, macOS, Linux', 'Preis / Lizenz': 'Gratisstufe oder Einmallizenz / nicht quelloffen', 'Hauptunterschied': 'Auch für Linux; Gratisstufe begrenzt markierte Personen' },
         ],
         note: 'Prüfen Sie Preis, Lizenz und Plattformen jeder App auf ihrer eigenen Seite.',
       },
@@ -618,7 +652,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Was kostet Excire Foto?',
-            a: 'Die Shop-Seite nennt keinen Preis. Excires Launch-Beitrag vom Juni 2026 nennt einen regulären Preis von 249 US-Dollar (229 €) und einen zeitlich begrenzten Einführungspreis von 219 US-Dollar (199 €); die Testversion ist 14 Tage kostenlos.',
+            a: '229 € an Excires Kasse am 13. Dezember 2026; als regulären US-Preis nennt Excire 249 US-Dollar. Es ist ein Einmalkauf, die Testversion ist 14 Tage kostenlos.',
           },
           {
             q: 'Muss ich für Updates bezahlen?',
@@ -630,7 +664,31 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Wird das Projekt noch gepflegt?',
-            a: 'Unklar. Die Installer der Version 5.0.2 wurden zuletzt am 15. Juli 2026 geändert, und Excire veröffentlicht kein Änderungsprotokoll; behandeln Sie es als möglicherweise nicht mehr gepflegt und prüfen Sie vor dem Kauf die Support-Seite.',
+            a: 'Ja, nach letztem Stand: Excire hat am 9. November 2026 ein kostenloses Update angekündigt, und die Installer der Version 5.1.1 sind vom 18. November 2026.',
+          },
+          {
+            q: 'Welche Sprachen unterstützt Excire Foto?',
+            a: 'Die Shop-Seite nennt Deutsch und Englisch als unterstützte Sprachen von Excire Foto 2027. Weitere Oberflächensprachen sind nicht aufgeführt.',
+          },
+          {
+            q: 'Kann Excire Foto Videos durchsuchen?',
+            a: 'Ja, seit dem kostenlosen Update 5.1. Laut Excire werden Einzelbilder jedes Videos indexiert, Text-, Personen-, Schlagwort-, Ähnlichkeits- und Schriftsuche funktionieren, und das Video öffnet an der Fundstelle. PromptQuorum hat das nicht getestet.',
+          },
+          {
+            q: 'Was spricht gegen Excire Foto?',
+            a: 'Es ist nicht quelloffen, braucht ein Excire-Konto und eine Aktivierung, ist kein Werkzeug für die Bildretusche, gibt es nur auf Deutsch und Englisch, und neue Hauptversionen kosten extra. Zum Offline-Verhalten nach der Aktivierung sagt Excire nichts.',
+          },
+          {
+            q: 'Was kostet das Upgrade von Excire Foto 2025?',
+            a: 'PhotoWorkout nennt 79 US-Dollar von Excire Foto 2025 und 99 US-Dollar von 2024. Bisherige zahlende Nutzer erhalten ihren Rabattcode über Excires Shop; prüfen Sie den Betrag dort.',
+          },
+          {
+            q: 'Was unterscheidet Excire Foto von Excire Search?',
+            a: 'Excire Foto ist ein eigenständiges Programm, Excire Search ein Plug-in für Adobe Lightroom Classic. Laut Excire sind die Datenbanken unabhängig, Fotos müssen also in jedem Produkt getrennt analysiert werden.',
+          },
+          {
+            q: 'Gibt es eine kostenlose Version von Excire Foto?',
+            a: 'Excire nennt keine dauerhaft kostenlose Version, nur eine 14-Tage-Testversion ohne Zahlungsmittel, die sich laut Excire mit Update 5.1 erneut nutzen lässt. Laden Sie Installationsdateien nur bei Excire.',
           },
         ],
       },
@@ -638,19 +696,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'Fazit',
         content:
-          'Excire Foto bietet laut Hersteller KI-Suche, Personensuche, Texterkennung und Bildauswahl auf Ihrem eigenen Computer, im Einmalkauf und mit 14 Tagen Testzeit. Dagegen steht: nicht quelloffen, Excire-Konto und Aktivierungscode sind Pflicht, das Offline-Verhalten nach der Aktivierung ist nicht angegeben, Hauptversionen sind kostenpflichtige Upgrades, die Shop-Seite nennt keinen Preis, und die neuesten Installer stammen vom 15. Juli 2026, was eine Veraltet-Warnung auslöst. Geeignet für Fotografen unter Windows 11 und macOS, die ein lokales Werkzeug ohne Abo schätzen und zuerst die Testversion nutzen; wer eine gepflegte, quelloffene oder selbst gehostete Lösung braucht, sollte sich anderswo umsehen.',
+          'Excire Foto bietet laut Hersteller KI-Suche, Personensuche, Texterkennung, Videosuche und Bildauswahl auf Ihrem eigenen Computer, im Einmalkauf und mit 14 Tagen Testzeit. Dagegen steht: nicht quelloffen, Excire-Konto und Aktivierungscode sind Pflicht, das Offline-Verhalten nach der Aktivierung ist nicht angegeben, die Oberfläche gibt es nur auf Deutsch und Englisch, und Hauptversionen sind kostenpflichtige Upgrades. Geeignet für Fotografen unter Windows 11 und macOS, die ein lokales Werkzeug ohne Abo schätzen und zuerst testen; wer eine quelloffene oder selbst gehostete Lösung braucht, sollte sich anderswo umsehen.',
       },
       sources: {
         id: 'sources',
         title: 'Quellen',
         items: [
-          '[Excire-Foto-Produktseite](https://excire.com/en/excire-foto/) — Funktionen, Aussagen zur lokalen Verarbeitung, Aktivierung und Upgrade-Regeln, geprüft am 28. Oktober 2026.',
-          '[Excire-Shop](https://excire.com/en/shop/) — Systemanforderungen und Kaufmodelle, geprüft am 28. Oktober 2026.',
-          '[Excire-Testseite](https://excire.com/en/trial/) — Bedingungen der 14-Tage-Testversion, geprüft am 28. Oktober 2026.',
-          '[Launch-Beitrag zu Excire Foto 2027](https://excire.com/en/excire-foto-2027-is-here/) — Erscheinungsdatum, neue Funktionen und Listenpreis, veröffentlicht am 15. Juni 2026.',
-          '[Excire-Neuigkeiten](https://excire.com/en/news/) — Einträge zu Auszeichnungen, geprüft am 28. Oktober 2026.',
-          '[Download-Artikel im Excire-Support](https://support.excire.com/portal/en/kb/articles/download-excire-foto-2027-16-6-2026) — Version 5.0.2 und Installer, geprüft am 28. Oktober 2026.',
-          '[Datenschutzerklärung von Excire](https://excire.com/en/datenschutzerklaerung/) — Datenverarbeitung der Website, Aktivierungsanbieter und Kasse, geprüft am 28. Oktober 2026.',
+          '[Excire-Foto-Produktseite](https://excire.com/en/excire-foto/) — Funktionen, lokale Verarbeitung, Aktivierung und Upgrade-Regeln.',
+          '[Excire-Shop](https://excire.com/en/shop/) — aktuelle Version, Sprachen, Systemanforderungen und Kasse.',
+          '[Excire-Testseite](https://excire.com/en/trial/) — Bedingungen der 14-Tage-Testversion.',
+          '[Launch-Beitrag zu Excire Foto 2027](https://excire.com/en/excire-foto-2027-is-here/) — Erscheinungsdatum und regulärer Preis, 15. Juni 2026.',
+          '[Update-Beitrag von Excire](https://excire.com/en/excire-foto-2027-video-search-reverse-geocoding-update/) — Videosuche und Reverse Geocoding, 9. November 2026.',
+          '[Excire-Neuigkeiten](https://excire.com/en/news/) — Einträge zu Updates und Auszeichnungen.',
+          '[Download-Artikel im Excire-Support](https://support.excire.com/portal/en/kb/articles/download-excire-foto-2027-16-6-2026) — Version 5.1.1 und Installer.',
+          '[Datenschutzerklärung von Excire](https://excire.com/en/datenschutzerklaerung/) — Datenverarbeitung der Website, Aktivierungsanbieter und Kasse.',
+          '[PhotoWorkout-Rezension](https://www.photoworkout.com/?p=155339) — Drittquelle für die Upgrade-Preise.',
         ],
       },
       relatedReading: {
@@ -670,21 +730,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-28',
-    dateModified: '2026-10-28',
+    dateModified: '2026-12-13',
     next_refresh_due: '2027-04-28',
     theme: 'Image & Video Generation',
     heroImage: '/images/excire-foto-review-hero-es.webp',
     title: 'Reseña de Excire Foto: gestor de fotos con IA local para Windows y Mac',
     seoTitle: 'Reseña de Excire Foto: gestor de fotos con IA local',
     intro:
-      'Excire Foto es un gestor de fotos y vídeos de código cerrado para Windows y macOS cuya búsqueda con IA, búsqueda de personas, reconocimiento de texto y selección de imágenes se ejecutan en tu propio ordenador, según su fabricante alemán. Se vende como pago único y requiere una cuenta de Excire y un código de activación. Esta reseña recoge el sitio web, la tienda, la página de prueba, los artículos de soporte y la declaración de privacidad de Excire tal como se comprobaron el 28 de octubre de 2026; la versión actual es Excire Foto 2027, versión 5.0.2.',
+      'Excire Foto es un gestor de fotos y vídeos de código cerrado para Windows y macOS cuya búsqueda por IA, búsqueda de personas, reconocimiento de texto y selección se ejecutan en tu propio ordenador, según su fabricante en Alemania. Se vende como pago único y requiere una cuenta de Excire y un código de activación. La versión actual es Excire Foto 2027, 5.1.1; los instaladores son del 18 de noviembre de 2026. Esta reseña se basa en la información publicada por el fabricante.',
     metaDescription:
       'Reseña de Excire Foto: gestor de fotos para Windows y Mac con búsqueda con IA y reconocimiento de texto en local, según su fabricante. Pago único.',
     twitterDescription:
-      'Reseña de Excire Foto: un gestor de fotos de pago único para Windows y Mac cuya búsqueda con IA y selección se ejecutan en local, según su fabricante. Requisitos, activación, privacidad y por qué lleva un aviso de proyecto desactualizado.',
+      'Reseña de Excire Foto: gestor de fotos y vídeos de pago único para Windows y Mac con búsqueda por IA local, según su fabricante. Búsqueda en vídeos de la 5.1, precio, requisitos y privacidad.',
     audience:
       'Fotógrafos con Windows o Mac que quieren búsqueda con IA y selección de imágenes sin subir su biblioteca a un servicio en la nube, y que necesitan saber qué confirman las fuentes, qué implica la activación y si el producto sigue actualizándose.',
-    readTime: '8 min de lectura',
+    readTime: '9 min de lectura',
     educationalLevel: 'Beginner',
     affiliateDisclosure: false,
     primaryTerm: 'reseña Excire Foto',
@@ -699,20 +759,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: [],
     current_hardware_mentioned: ['Apple silicon'],
     leadAnswerBlock:
-      '**Aviso: los instaladores más recientes de Excire Foto 2027 (versión 5.0.2) son del 15 de julio de 2026 y Excire no publica registro de cambios, así que el producto lleva más de tres meses sin una actualización visible y puede estar abandonado: compruébalo antes de depender de él.** **Excire Foto es un gestor de fotos y vídeos de código cerrado para Windows 11 y macOS 12 o posterior que, según Excire, analiza tu biblioteca en local con búsqueda por IA, búsqueda de personas, reconocimiento de texto y selección de imágenes.** Es de pago único, tiene una prueba de 14 días y requiere una cuenta de Excire y un código de activación.',
+      '**Excire Foto es un gestor de fotos y vídeos de código cerrado para Windows 11 y macOS 12 o posterior que, según Excire, analiza tu biblioteca en local con búsqueda por IA, búsqueda de personas, reconocimiento de texto y selección.** Es un pago único (229 € en la caja de Excire el 13 de diciembre de 2026), con prueba de 14 días, y necesita una cuenta de Excire y un código de activación. La actualización gratuita 5.1 añadió la búsqueda dentro de vídeos.',
     quickAnswerTop: {
       es: {
         question: '¿Excire Foto mantiene tus fotos en tu propio ordenador?',
         answer:
           'Según Excire, sí: su página de producto dice «Everything runs locally, your photos stay on your computer» y que no se envían datos a terceros. La activación requiere una cuenta de Excire y un código, compartir en la nube es una función opcional aparte, y Excire no indica si la app funciona sin conexión tras la activación. PromptQuorum no ha inspeccionado el tráfico de red.',
         bullets: [
-          'Código cerrado y pago único sin suscripción; la página de la tienda no muestra precio y la publicación de lanzamiento de Excire indica un precio de lista de $249 (€229).',
+          'Código cerrado, pago único sin suscripción; 229 € en la caja de Excire el 13 de diciembre de 2026 y 249 USD de precio de lista según Excire.',
           'Windows 11 (x86, 64 bits) y macOS 12 o posterior, Apple silicon e Intel; mínimo 8 GB de RAM, 16 GB recomendados.',
-          'Funciones: búsqueda de texto libre, búsqueda de personas, reconocimiento de escenas y objetos, reconocimiento de texto, palabras clave automáticas, búsqueda de duplicados y selección de imágenes.',
+          'Funciones: búsqueda libre, de personas y de texto, palabras clave, duplicados, selección y, desde la 5.1, búsqueda en vídeos.',
           'Prueba de 14 días sin método de pago; una versión principal nueva es una actualización de pago con descuento.',
-          'Los instaladores más recientes son del 15 de julio de 2026: se aplica el aviso de proyecto desactualizado.',
+          'Versión actual 5.1.1, instaladores del 18 de noviembre de 2026; interfaz en alemán e inglés.',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -748,20 +808,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          'Mantenimiento: los instaladores de la versión 5.0.2 en excire.com se modificaron por última vez el 15 de julio de 2026 y no hay registro de cambios, por lo que se aplica un aviso de proyecto desactualizado.',
+          'Mantenimiento: Excire anunció una gran actualización gratuita el 9 de noviembre de 2026 y los instaladores 5.1.1 son del 18 de noviembre de 2026.',
           'Fabricante: Pattern Recognition Company GmbH, en Lübeck (Alemania), que opera con el nombre Excire; el producto salió como Excire Foto 2027 el 16 de junio de 2026.',
           'Instalación: un instalador normal para Windows o macOS y después activación con cuenta de Excire y código de activación, o la prueba de 14 días.',
-          'Coste: pago único; la publicación de lanzamiento de Excire indica $249 (€229) y las versiones principales son actualizaciones de pago con descuento.',
+          'Coste: pago único, 229 € en la caja el 13 de diciembre de 2026 (249 USD de lista); las versiones mayores son actualizaciones de pago con descuento.',
           'Alcance: gestión de fotos y vídeos con búsqueda por IA y selección de imágenes; no hay chat ni asistente de modelo de lenguaje.',
         ],
         callouts: [
           {
-            type: 'warning',
-            text: 'Aviso de proyecto desactualizado: los instaladores de la versión 5.0.2 son del 15 de julio de 2026 y Excire no publica notas de versión, así que la app lleva más de tres meses sin una actualización visible. Puede estar abandonada; comprueba que funciona en tu sistema operativo antes de comprar.',
+            type: 'note',
+            text: 'Novedad de la [actualización gratuita 5.1](https://excire.com/en/excire-foto-2027-video-search-reverse-geocoding-update/): los vídeos se buscan por contenido, el resultado se abre en el momento exacto, un fotograma se guarda como foto y los datos GPS se convierten en ciudad y país.',
           },
           {
             type: 'note',
-            text: 'Esta reseña se basa en el sitio web, la tienda, la página de prueba, los artículos de soporte y la declaración de privacidad de Excire, consultados el 28 de octubre de 2026. PromptQuorum no ha instalado Excire Foto, por lo que no se evalúan la calidad de la búsqueda, la velocidad ni la precisión.',
+            text: 'Esta reseña se basa en la web, la tienda, la página de prueba, las entradas sobre actualizaciones, los artículos de soporte y la declaración de privacidad de Excire. PromptQuorum no ha instalado Excire Foto, así que no valora la calidad de búsqueda, la velocidad ni la precisión.',
           },
         ],
       },
@@ -770,7 +830,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '¿Qué es Excire Foto?',
         content: [
           '**Excire Foto es un programa independiente de gestión de fotos y vídeos para Windows y macOS que añade búsqueda con IA y herramientas de selección a una biblioteca de fotos local.** Excire afirma que todo se ejecuta en tu ordenador y que el programa no envía datos a terceros. Excire Foto 2027 se anunció el 15 de junio de 2026 y está disponible desde el 16 de junio de 2026.',
-          'El fabricante es Pattern Recognition Company GmbH, en Lübeck. Excire también vende Excire Search, un complemento aparte para Adobe Lightroom Classic, y una Excire Foto Office Edition para Windows 11 por suscripción; esta reseña trata el producto para consumidores Excire Foto 2027. La página de noticias de Excire muestra una entrada del premio TIPA World Award con fecha 17 de abril de 2026 y una del premio EISA con fecha 18 de septiembre de 2026; PromptQuorum no comprobó esos premios con los organismos que los conceden.',
+          'El fabricante es Pattern Recognition Company GmbH, de Lübeck (Alemania). Excire también vende Excire Search, un complemento para Adobe Lightroom Classic, y una Excire Foto Office Edition para Windows 11 por suscripción; esta reseña trata el producto de consumo Excire Foto 2027. El 9 de noviembre de 2026 Excire anunció una gran actualización gratuita para quienes tienen Excire Foto 2027. Su página de noticias cita un premio TIPA World (17 de abril de 2026) y un premio EISA (18 de septiembre de 2026); PromptQuorum no los comprobó con las entidades que los otorgan.',
         ],
       },
       getIt: {
@@ -783,13 +843,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { 'Opción': 'Página del producto', 'Cómo conseguirlo': '[excire.com/en/excire-foto](https://excire.com/en/excire-foto/)' },
           { 'Opción': 'Prueba gratuita', 'Cómo conseguirlo': '[Prueba de 14 días](https://excire.com/en/trial/), sin método de pago' },
-          { 'Opción': 'Comprar', 'Cómo conseguirlo': '[Tienda de Excire](https://excire.com/en/shop/): pago único; la página no muestra precio' },
+          { 'Opción': 'Comprar', 'Cómo conseguirlo': '[Tienda de Excire](https://excire.com/en/shop/): pago único; la caja mostraba 229 € el 13 de diciembre de 2026' },
           { 'Opción': 'Windows', 'Cómo conseguirlo': 'Instalador .exe para Windows 11, enlazado en el [artículo de descarga](https://support.excire.com/portal/en/kb/articles/download-excire-foto-2027-16-6-2026)' },
           { 'Opción': 'Mac', 'Cómo conseguirlo': 'Descargas .dmg separadas para Apple silicon e Intel, en el mismo artículo de descarga' },
           { 'Opción': 'Declaración de privacidad', 'Cómo conseguirlo': '[Declaración de privacidad de Excire](https://excire.com/en/datenschutzerklaerung/): cubre el sitio web, no el comportamiento de la app' },
           { 'Opción': 'Código fuente', 'Cómo conseguirlo': 'Ninguno: software propietario' },
         ],
-        note: 'Versión revisada: Excire Foto 2027, versión 5.0.2. La publicación de lanzamiento indica un precio regular de $249 (€229) y un precio de lanzamiento temporal de $219 (€199) para clientes nuevos; la página de la tienda no muestra precio, así que confirma el precio actual al pagar. Excire Foto 2025 y versiones anteriores siguen en la tienda.',
+        note: 'Versión reseñada: Excire Foto 2027, 5.1.1. Precio: 229 € en la caja de Excire el 13 de diciembre de 2026; la [entrada de lanzamiento](https://excire.com/en/excire-foto-2027-is-here/) da 249 USD como precio regular en EE. UU. [PhotoWorkout](https://www.photoworkout.com/?p=155339) indica actualizaciones por 79 USD desde Excire Foto 2025 y 99 USD desde 2024. Impuestos y moneda pueden variar según el país.',
       },
       requirements: {
         id: 'requirements',
@@ -807,6 +867,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Elemento': 'Espacio en disco', 'Qué dicen las fuentes': 'Unos 900 MB por cada 100.000 fotos para las bases de datos y unos 25 GB para vistas previas en máxima calidad con RAW' },
           { 'Elemento': 'GPU', 'Qué dicen las fuentes': 'No se indica ningún requisito de GPU' },
           { 'Elemento': 'HEIC en Windows', 'Qué dicen las fuentes': 'Los archivos HEIC necesitan las extensiones HEIF y HEVC de Microsoft para mostrarse' },
+          { 'Elemento': 'Idioma de la app', 'Qué dicen las fuentes': 'Alemán e inglés (tienda)' },
         ],
         note: 'Estos mínimos proceden de la tienda y de la página del producto de Excire; PromptQuorum no midió el tiempo de análisis ni el uso de memoria en ningún equipo.',
       },
@@ -839,7 +900,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'key-features',
         title: 'Funciones principales',
         content: [
-          '**Todo lo siguiente procede de la página de producto, la publicación de lanzamiento o la comparación de versiones de Excire; PromptQuorum no ha probado nada.**',
+          '**Todo lo siguiente procede de la página de producto, la publicación de lanzamiento o la comparación de versiones de Excire; PromptQuorum no ha probado nada.** Los puntos sobre vídeo y lugares proceden de la entrada de actualización de noviembre.',
         ],
         items: [
           '**Búsqueda.** Búsqueda de contenido en texto libre, búsqueda de imágenes similares, búsqueda de personas, reconocimiento de escenas y objetos y una barra combinada de búsqueda y filtros.',
@@ -848,6 +909,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Selección.** Comprobación de nitidez, una selección inteligente, una vista de comparación, una cuadrícula 3×3 y focus peaking.',
           '**Biblioteca.** Colecciones, valoraciones, etiquetas de color, banderas, edición de metadatos, un mapa mundial, un gráfico de línea de tiempo y compatibilidad con RAW.',
           '**Compartir.** Colecciones compartidas mediante Dropbox, Google Drive, Microsoft OneDrive y Nextcloud.',
+          '**Búsqueda en vídeos.** Desde la 5.1 se indexan fotogramas de cada vídeo, el resultado se abre en el momento exacto y un fotograma puede guardarse como foto.',
+          '**Nombres de lugar.** La geocodificación inversa añade ciudad y país a partir del GPS del archivo; no adivina el lugar por la imagen.',
         ],
         note: 'La comparación de versiones de Excire indica que el reconocimiento de texto, la vista de mapa y el gráfico de línea de tiempo son novedades de Excire Foto 2027 y no figuran en las versiones 2025 y 2024.',
       },
@@ -862,6 +925,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Personas.** Se detectan y agrupan los rostros para que puedas buscar y nombrar personas y escribir nombres de personas en los archivos al guardar los metadatos.',
           '**Texto en imágenes.** Novedad de 2027; las fotos existentes deben analizarse de nuevo antes de poder buscar su texto.',
           '**Dónde se ejecuta.** Excire dice que todo el procesamiento ocurre en local en tu ordenador, sin dependencia de la nube, y que las fotos no se suben para su análisis.',
+          '**Vídeos.** Excire elige fotogramas representativos para la búsqueda por IA; puedes añadir o quitar fotogramas sin cambiar el archivo.',
         ],
         note: 'Son afirmaciones de la propia Excire. PromptQuorum no probó la relevancia de la búsqueda, la precisión de la agrupación de rostros, el reconocimiento de texto en otros idiomas ni la velocidad.',
       },
@@ -870,7 +934,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Flujo de datos y privacidad',
         content: [
           '**La página de producto de Excire dice «Everything runs locally, your photos stay on your computer» y «Excire Foto does not send any data to external parties».** En las preguntas frecuentes del producto, Excire responde «No» a si las fotos se suben para su análisis y dice que no usa una solución en la nube.',
-          'Según las fuentes, tres cosas salen al exterior. La activación requiere una cuenta de usuario de Excire y un código de activación; la declaración de privacidad del sitio web dice que los códigos los genera el proveedor 10Duke y que el registro almacena nombre, correo electrónico, contraseña, un identificador de hardware, el nombre del producto y una marca de tiempo. El pago se procesa con FastSpring. Compartir mediante Dropbox, Google Drive, OneDrive o Nextcloud envía las fotos compartidas a esos servicios cuando lo usas. La declaración de privacidad cubre el sitio web; no describe comprobaciones de actualizaciones, informes de fallos ni el comportamiento de red del programa tras la activación.',
+          'Según las fuentes, tres cosas salen al exterior. La activación requiere una cuenta de Excire y un código; la declaración de privacidad de la web dice que el proveedor 10Duke genera los códigos y que el registro trata datos como nombre, correo, campos de dirección, contraseña, un identificador de hardware, el nombre del producto y una marca de tiempo. El pago se hace con FastSpring. Compartir mediante Dropbox, Google Drive, OneDrive o Nextcloud envía las fotos compartidas a esos servicios cuando lo usas. La declaración cubre la web y no describe comprobaciones de actualizaciones, informes de fallos ni el comportamiento en red tras la activación.',
         ],
         callouts: [
           {
@@ -892,11 +956,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'who-should-not-use',
         title: 'Lo que no pudimos verificar',
         items: [
-          '**Mantenimiento.** Los instaladores de la 5.0.2 son del 15 de julio de 2026 y no hay registro de cambios, así que no está claro si hay más actualizaciones previstas.',
+          '**Registro de cambios.** Excire publica entradas sobre actualizaciones, pero no hallamos un registro fechado de la 5.1.1; la fecha procede de los instaladores.',
           '**Calidad de la IA.** No se probaron la relevancia de la búsqueda, la agrupación de rostros, el reconocimiento de texto ni la velocidad.',
           '**Uso sin conexión.** Según el [artículo de activación](https://support.excire.com/portal/en/kb/articles/how-do-i-activate-my-excire-software-after-purchase) de Excire, el código se introduce una sola vez y después basta con iniciar sesión en tu cuenta de Excire (y mantenerla iniciada) para activar el software; no dice si eso funciona sin conexión a internet.',
-          '**Precio.** La página de la tienda no muestra precio; las cifras proceden de la publicación de lanzamiento de Excire y pueden haber cambiado.',
-          '**Idiomas y GPU.** Los idiomas de la interfaz y cualquier beneficio de la GPU no figuran en las fuentes leídas.',
+          '**Precio en otros sitios.** 229 € es lo que nos mostró la caja; país, impuestos u ofertas pueden cambiarlo.',
+          '**GPU y modelos de IA.** Las fuentes leídas no indican requisito ni ventaja de GPU ni nombres de modelos.',
         ],
       },
       vsAlternatives: {
@@ -904,13 +968,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         itemHeadings: true,
         title: 'Competidores y alternativas',
         content: [
-          'El directorio tiene tres herramientas de biblioteca de fotos con reseña; las tres indican una licencia AGPL-3.0, a diferencia de Excire Foto, de código cerrado.',
+          'Immich, PhotoPrism y Ente Photos declaran licencia AGPL-3.0; Mylio Photos y Tonfotos son de código cerrado, como Excire Foto.',
         ],
         columns: ['App', 'Plataformas', 'Precio / licencia', 'Diferencia clave'],
         rows: [
           { 'App': '[Immich](/es/power-local-llm/immich-review)', 'Plataformas': 'Servidor (Docker), apps móviles, navegador', 'Precio / licencia': 'Gratis / AGPL-3.0', 'Diferencia clave': 'Servidor autoalojado con copia desde el móvil; se instala con Docker y es de código abierto' },
           { 'App': '[PhotoPrism](/es/power-local-llm/photoprism-review)', 'Plataformas': 'Servidor (Docker), navegador', 'Precio / licencia': 'Community gratis / AGPL-3.0', 'Diferencia clave': 'Aplicación web autoalojada con etiquetas de IA integradas, no es un programa de escritorio' },
           { 'App': '[Ente Photos](/es/power-local-llm/ente-photos-review)', 'Plataformas': 'iOS, Android, escritorio, web', 'Precio / licencia': '10 GB gratis, planes de pago / AGPL-3.0', 'Diferencia clave': 'Almacenamiento cifrado en la nube con IA en el dispositivo; no es un gestor de biblioteca local' },
+          { 'App': '[Mylio Photos](/es/power-local-llm/mylio-photos-review)', 'Plataformas': 'Windows, Mac, iOS, Android', 'Precio / licencia': 'Descarga gratis, suscripción / código cerrado', 'Diferencia clave': 'Sincroniza una biblioteca entre ordenadores y móviles' },
+          { 'App': '[Tonfotos](/es/power-local-llm/tonfotos-review)', 'Plataformas': 'Windows, macOS, Linux', 'Precio / licencia': 'Nivel gratis o licencia única / código cerrado', 'Diferencia clave': 'También en Linux; el nivel gratis limita personas etiquetadas' },
         ],
         note: 'Confirma el precio, la licencia y las plataformas actuales de cada app en su propia página.',
       },
@@ -928,7 +994,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '¿Cuánto cuesta Excire Foto?',
-            a: 'La página de la tienda no muestra precio. La publicación de lanzamiento de Excire de junio de 2026 indica un precio regular de $249 (€229) y un precio de lanzamiento temporal de $219 (€199); la prueba es gratuita durante 14 días.',
+            a: '229 € en la caja de Excire el 13 de diciembre de 2026; Excire indica 249 USD como precio regular en EE. UU. Es un pago único y la prueba es gratuita durante 14 días.',
           },
           {
             q: '¿Tengo que pagar las actualizaciones?',
@@ -940,7 +1006,31 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '¿El proyecto sigue mantenido?',
-            a: 'No está claro. Los instaladores de la versión 5.0.2 se modificaron por última vez el 15 de julio de 2026 y Excire no publica registro de cambios; considéralo posiblemente abandonado y consulta el sitio de soporte antes de comprar.',
+            a: 'Sí, según la última comprobación: Excire anunció una actualización gratuita el 9 de noviembre de 2026 y los instaladores 5.1.1 son del 18 de noviembre de 2026.',
+          },
+          {
+            q: '¿En qué idiomas está Excire Foto?',
+            a: 'La tienda de Excire indica alemán e inglés para Excire Foto 2027. No figuran otros idiomas de interfaz.',
+          },
+          {
+            q: '¿Excire Foto busca en vídeos?',
+            a: 'Sí, desde la actualización gratuita 5.1. Según Excire, indexa fotogramas de cada vídeo, admite búsqueda por texto, personas, palabras clave, similitud y texto visible, y abre el vídeo en el punto hallado. PromptQuorum no lo ha probado.',
+          },
+          {
+            q: '¿Cuáles son los inconvenientes de Excire Foto?',
+            a: 'Es de código cerrado, necesita cuenta y activación, no es un editor de retoque, solo está en alemán e inglés y las versiones mayores se pagan aparte. Excire no indica cómo funciona sin conexión tras activarlo.',
+          },
+          {
+            q: '¿Cuánto cuesta actualizar desde Excire Foto 2025?',
+            a: 'PhotoWorkout indica 79 USD desde Excire Foto 2025 y 99 USD desde 2024. La tienda de Excire envía el código de descuento a quienes ya pagaron; comprueba allí el importe.',
+          },
+          {
+            q: '¿En qué se diferencian Excire Foto y Excire Search?',
+            a: 'Excire Foto es un programa independiente; Excire Search es un complemento de Adobe Lightroom Classic. Según Excire, sus bases de datos son independientes y las fotos se analizan por separado.',
+          },
+          {
+            q: '¿Hay una versión gratuita de Excire Foto?',
+            a: 'Excire no ofrece una versión gratuita permanente, solo una prueba de 14 días sin método de pago, que con la 5.1 puede repetirse. Descarga los instaladores solo desde Excire.',
           },
         ],
       },
@@ -948,19 +1038,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'Veredicto',
         content:
-          'Excire Foto ofrece, según su fabricante, búsqueda con IA, búsqueda de personas, reconocimiento de texto y selección de imágenes en tu propio ordenador, con pago único y 14 días de prueba. En contra: es de código cerrado, exige una cuenta de Excire y un código de activación, no indica su comportamiento sin conexión tras la activación, las versiones principales son actualizaciones de pago, la tienda no muestra precio y los instaladores más recientes son del 15 de julio de 2026, lo que activa un aviso de proyecto desactualizado. Encaja con fotógrafos de Windows 11 y macOS que valoran una herramienta local sin suscripción y que probarán antes la versión de prueba; quien necesite una solución mantenida, de código abierto o autoalojada debería buscar en otro sitio.',
+          'Excire Foto ofrece, según su fabricante, búsqueda por IA, de personas, reconocimiento de texto, búsqueda en vídeos y selección en tu propio ordenador, con pago único y 14 días de prueba. En contra: código cerrado, cuenta y código de activación obligatorios, no se indica su comportamiento sin conexión, interfaz solo en alemán e inglés y versiones mayores de pago. Encaja con fotógrafos en Windows 11 y macOS que quieran una herramienta local sin suscripción y la prueben antes; quien necesite código abierto o autoalojado debe mirar otra opción.',
       },
       sources: {
         id: 'sources',
         title: 'Fuentes',
         items: [
-          '[Página de producto de Excire Foto](https://excire.com/en/excire-foto/) — funciones, afirmaciones sobre procesamiento local, activación y política de actualizaciones, consultada el 28 de octubre de 2026.',
-          '[Tienda de Excire](https://excire.com/en/shop/) — requisitos del sistema y modelos de compra, consultada el 28 de octubre de 2026.',
-          '[Página de prueba de Excire](https://excire.com/en/trial/) — condiciones de la prueba de 14 días, consultada el 28 de octubre de 2026.',
-          '[Publicación de lanzamiento de Excire Foto 2027](https://excire.com/en/excire-foto-2027-is-here/) — fecha de lanzamiento, novedades y precio de lista, publicada el 15 de junio de 2026.',
-          '[Noticias de Excire](https://excire.com/en/news/) — entradas sobre premios, consultadas el 28 de octubre de 2026.',
-          '[Artículo de descarga del soporte de Excire](https://support.excire.com/portal/en/kb/articles/download-excire-foto-2027-16-6-2026) — versión 5.0.2 e instaladores, consultado el 28 de octubre de 2026.',
-          '[Declaración de privacidad de Excire](https://excire.com/en/datenschutzerklaerung/) — tratamiento de datos del sitio web, proveedor de activación y pago, consultada el 28 de octubre de 2026.',
+          '[Ficha de Excire Foto](https://excire.com/en/excire-foto/) — funciones, procesamiento local, activación y política de actualizaciones.',
+          '[Tienda de Excire](https://excire.com/en/shop/) — versión actual, idiomas, requisitos y caja.',
+          '[Página de prueba de Excire](https://excire.com/en/trial/) — condiciones de la prueba de 14 días.',
+          '[Entrada de lanzamiento de Excire Foto 2027](https://excire.com/en/excire-foto-2027-is-here/) — fecha y precio regular, 15 de junio de 2026.',
+          '[Entrada de la actualización de Excire](https://excire.com/en/excire-foto-2027-video-search-reverse-geocoding-update/) — búsqueda en vídeos y geocodificación inversa, 9 de noviembre de 2026.',
+          '[Noticias de Excire](https://excire.com/en/news/) — actualizaciones y premios.',
+          '[Artículo de descarga del soporte de Excire](https://support.excire.com/portal/en/kb/articles/download-excire-foto-2027-16-6-2026) — versión 5.1.1 e instaladores.',
+          '[Declaración de privacidad de Excire](https://excire.com/en/datenschutzerklaerung/) — datos de la web, proveedor de activación y pago.',
+          '[Reseña de PhotoWorkout](https://www.photoworkout.com/?p=155339) — fuente externa de los precios de actualización.',
         ],
       },
       relatedReading: {
@@ -980,21 +1072,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-28',
-    dateModified: '2026-10-28',
+    dateModified: '2026-12-13',
     next_refresh_due: '2027-04-28',
     theme: 'Image & Video Generation',
     heroImage: '/images/excire-foto-review-hero-fr.webp',
     title: 'Test d’Excire Foto : gestionnaire de photos IA local pour Windows et Mac',
     seoTitle: 'Test d’Excire Foto : gestionnaire de photos IA local',
     intro:
-      'Excire Foto est un gestionnaire de photos et de vidéos à code source fermé pour Windows et macOS, dont la recherche par IA, la recherche de personnes, la reconnaissance de texte et le tri des images s’exécutent sur votre propre ordinateur, selon son éditeur allemand. Il est vendu en achat unique et exige un compte Excire et un code d’activation. Ce test reflète le site web, la boutique, la page d’essai, les articles d’assistance et la déclaration de confidentialité d’Excire tels que vérifiés le 28 octobre 2026 ; la version actuelle est Excire Foto 2027, version 5.0.2.',
+      'Excire Foto est un gestionnaire de photos et de vidéos propriétaire pour Windows et macOS dont la recherche par IA, la recherche de personnes, la reconnaissance de texte et le tri s’exécutent sur votre ordinateur, selon son éditeur allemand. Il est vendu en achat unique et exige un compte Excire et un code d’activation. La version actuelle est Excire Foto 2027, 5.1.1 ; les installateurs datent du 18 novembre 2026. Ce test repose sur les informations publiées par l’éditeur.',
     metaDescription:
       'Test d’Excire Foto : gestionnaire de photos Windows et Mac dont la recherche IA et la reconnaissance de texte sont locales, selon l’éditeur. Achat unique.',
     twitterDescription:
-      'Test d’Excire Foto : un gestionnaire de photos en achat unique pour Windows et Mac dont la recherche IA et le tri s’exécutent en local, selon son éditeur. Prérequis, activation, confidentialité et avertissement de projet inactif.',
+      'Test d’Excire Foto : gestionnaire de photos et de vidéos en achat unique pour Windows et Mac, avec recherche par IA locale selon l’éditeur. Recherche vidéo de la 5.1, prix, prérequis et confidentialité.',
     audience:
       'Photographes sous Windows ou Mac qui veulent une recherche IA et un tri des images sans envoyer leur photothèque vers un service cloud, et qui doivent savoir ce que confirment les sources, ce qu’implique l’activation et si le produit est encore mis à jour.',
-    readTime: '8 min de lecture',
+    readTime: '9 min de lecture',
     educationalLevel: 'Beginner',
     affiliateDisclosure: false,
     primaryTerm: 'test Excire Foto',
@@ -1009,20 +1101,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: [],
     current_hardware_mentioned: ['Apple silicon'],
     leadAnswerBlock:
-      '**Avertissement : les installateurs les plus récents d’Excire Foto 2027 (version 5.0.2) datent du 15 juillet 2026 et Excire ne publie pas de journal des modifications ; le produit n’a donc montré aucune mise à jour depuis plus de trois mois et n’est peut-être plus maintenu — vérifiez avant de vous y fier.** **Excire Foto est un gestionnaire de photos et de vidéos à code source fermé pour Windows 11 et macOS 12 ou ultérieur qui, selon Excire, analyse votre photothèque en local avec recherche IA, recherche de personnes, reconnaissance de texte et tri des images.** Il s’achète une seule fois, propose un essai de 14 jours et exige un compte Excire et un code d’activation.',
+      '**Excire Foto est un gestionnaire de photos et de vidéos propriétaire pour Windows 11 et macOS 12 ou plus récent qui, selon Excire, analyse votre bibliothèque en local avec recherche par IA, recherche de personnes, reconnaissance de texte et tri.** C’est un achat unique (229 € à la caisse d’Excire le 13 décembre 2026), avec 14 jours d’essai, qui exige un compte Excire et un code d’activation. La mise à jour gratuite 5.1 a ajouté la recherche dans les vidéos.',
     quickAnswerTop: {
       fr: {
         question: 'Excire Foto garde-t-il vos photos sur votre propre ordinateur ?',
         answer:
           'Selon Excire, oui : sa page produit indique « Everything runs locally, your photos stay on your computer » et qu’aucune donnée n’est envoyée à des tiers. L’activation exige un compte Excire et un code, le partage cloud est une fonction facultative distincte, et Excire ne dit pas si l’application fonctionne hors ligne après l’activation. PromptQuorum n’a pas inspecté le trafic réseau.',
         bullets: [
-          'Code fermé et achat unique sans abonnement ; la page de la boutique n’affiche pas de prix et l’annonce de lancement d’Excire indique un prix catalogue de 249 $ (229 €).',
+          'Propriétaire, achat unique sans abonnement ; 229 € à la caisse d’Excire le 13 décembre 2026, et 249 USD de prix catalogue selon Excire.',
           'Windows 11 (x86, 64 bits) et macOS 12 ou ultérieur, Apple silicon et Intel ; 8 Go de RAM minimum, 16 Go recommandés.',
-          'Fonctions : recherche en texte libre, recherche de personnes, reconnaissance de scènes et d’objets, reconnaissance de texte, mots-clés automatiques, recherche de doublons et tri des images.',
+          'Fonctions : recherche libre, de personnes et de texte, mots-clés, doublons, tri et, depuis la 5.1, recherche dans les vidéos.',
           'Essai de 14 jours sans moyen de paiement ; une nouvelle version majeure est une mise à niveau payante avec remise.',
-          'Les installateurs les plus récents datent du 15 juillet 2026 : l’avertissement de projet inactif s’applique.',
+          'Version actuelle 5.1.1, installateurs du 18 novembre 2026 ; interface en allemand et en anglais.',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -1058,20 +1150,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          'Maintenance : les installateurs de la version 5.0.2 sur excire.com ont été modifiés pour la dernière fois le 15 juillet 2026 et aucun journal des modifications n’existe ; un avertissement de projet inactif s’applique donc.',
+          'Suivi : Excire a annoncé une grande mise à jour gratuite le 9 novembre 2026, et les installateurs 5.1.1 datent du 18 novembre 2026.',
           'Éditeur : Pattern Recognition Company GmbH, à Lübeck (Allemagne), qui exerce sous le nom Excire ; le produit est sorti sous le nom d’Excire Foto 2027 le 16 juin 2026.',
           'Installation : un installateur classique pour Windows ou macOS, puis activation avec un compte Excire et un code d’activation, ou l’essai de 14 jours.',
-          'Coût : achat unique ; l’annonce de lancement d’Excire indique 249 $ (229 €) et les versions majeures sont des mises à niveau payantes avec remise.',
+          'Coût : achat unique, 229 € à la caisse le 13 décembre 2026 (249 USD au catalogue) ; les versions majeures sont des mises à niveau payantes avec remise.',
           'Périmètre : gestion de photos et de vidéos avec recherche IA et tri des images ; il n’y a ni chat ni assistant à modèle de langage.',
         ],
         callouts: [
           {
-            type: 'warning',
-            text: 'Avertissement de projet inactif : les installateurs de la version 5.0.2 datent du 15 juillet 2026 et Excire ne publie pas de notes de version ; l’application n’a donc montré aucune mise à jour depuis plus de trois mois. Elle n’est peut-être plus maintenue ; vérifiez qu’elle fonctionne sur votre système d’exploitation avant d’acheter.',
+            type: 'note',
+            text: 'Nouveautés de la [mise à jour gratuite 5.1](https://excire.com/en/excire-foto-2027-video-search-reverse-geocoding-update/) : recherche dans les vidéos par contenu, ouverture au bon moment, enregistrement d’une image en photo et conversion des données GPS en noms de ville et de pays.',
           },
           {
             type: 'note',
-            text: 'Ce test repose sur le site web, la boutique, la page d’essai, les articles d’assistance et la déclaration de confidentialité d’Excire, consultés le 28 octobre 2026. PromptQuorum n’a pas installé Excire Foto ; la qualité de la recherche, la vitesse et la précision ne sont donc pas évaluées.',
+            text: 'Ce test repose sur le site, la boutique, la page d’essai, les billets de mise à jour, les articles d’assistance et la déclaration de confidentialité d’Excire. PromptQuorum n’a pas installé Excire Foto : la qualité de recherche, la vitesse et la précision ne sont pas évaluées.',
           },
         ],
       },
@@ -1080,7 +1172,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Qu’est-ce qu’Excire Foto ?',
         content: [
           '**Excire Foto est un logiciel autonome de gestion de photos et de vidéos pour Windows et macOS qui ajoute recherche IA et outils de sélection à une photothèque locale.** Excire affirme que tout s’exécute sur votre ordinateur et que le logiciel n’envoie aucune donnée à des tiers. Excire Foto 2027 a été annoncé le 15 juin 2026 et est disponible depuis le 16 juin 2026.',
-          'L’éditeur est Pattern Recognition Company GmbH, à Lübeck. Excire vend aussi Excire Search, un module distinct pour Adobe Lightroom Classic, et une Excire Foto Office Edition pour Windows 11 sur abonnement ; ce test porte sur le produit grand public Excire Foto 2027. La page d’actualités d’Excire mentionne une entrée du prix TIPA World Award datée du 17 avril 2026 et une entrée du prix EISA datée du 18 septembre 2026 ; PromptQuorum n’a pas vérifié ces distinctions auprès des organismes qui les décernent.',
+          'L’éditeur est Pattern Recognition Company GmbH, à Lübeck (Allemagne). Excire vend aussi Excire Search, un module pour Adobe Lightroom Classic, et une Excire Foto Office Edition pour Windows 11 par abonnement ; ce test porte sur le produit grand public Excire Foto 2027. Le 9 novembre 2026, Excire a annoncé une grande mise à jour gratuite pour les détenteurs d’Excire Foto 2027. Sa page d’actualités cite un prix TIPA World (17 avril 2026) et un prix EISA (18 septembre 2026) ; PromptQuorum ne les a pas vérifiés auprès des organismes.',
         ],
       },
       getIt: {
@@ -1093,13 +1185,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { 'Option': 'Page produit', 'Comment l’obtenir': '[excire.com/en/excire-foto](https://excire.com/en/excire-foto/)' },
           { 'Option': 'Essai gratuit', 'Comment l’obtenir': '[Essai de 14 jours](https://excire.com/en/trial/), sans moyen de paiement' },
-          { 'Option': 'Acheter', 'Comment l’obtenir': '[Boutique Excire](https://excire.com/en/shop/) : achat unique ; la page n’affiche pas de prix' },
+          { 'Option': 'Acheter', 'Comment l’obtenir': '[Boutique Excire](https://excire.com/en/shop/) : achat unique ; la caisse affichait 229 € le 13 décembre 2026' },
           { 'Option': 'Windows', 'Comment l’obtenir': 'Installateur .exe pour Windows 11, lié dans l’[article de téléchargement](https://support.excire.com/portal/en/kb/articles/download-excire-foto-2027-16-6-2026)' },
           { 'Option': 'Mac', 'Comment l’obtenir': 'Téléchargements .dmg distincts pour Apple silicon et Intel, dans le même article' },
           { 'Option': 'Confidentialité', 'Comment l’obtenir': '[Déclaration de confidentialité d’Excire](https://excire.com/en/datenschutzerklaerung/) : elle couvre le site web, pas le comportement de l’application' },
           { 'Option': 'Code source', 'Comment l’obtenir': 'Aucun : logiciel propriétaire' },
         ],
-        note: 'Version testée : Excire Foto 2027, version 5.0.2. L’annonce de lancement indique un prix normal de 249 $ (229 €) et un prix de lancement temporaire de 219 $ (199 €) pour les nouveaux clients ; la page de la boutique n’affiche aucun prix, confirmez donc le prix actuel à la caisse. Excire Foto 2025 et les versions plus anciennes figurent toujours dans la boutique.',
+        note: 'Version testée : Excire Foto 2027, 5.1.1. Prix : 229 € à la caisse d’Excire le 13 décembre 2026 ; le [billet de lancement](https://excire.com/en/excire-foto-2027-is-here/) donne 249 USD comme prix normal aux États-Unis. [PhotoWorkout](https://www.photoworkout.com/?p=155339) indique des mises à niveau à 79 USD depuis Excire Foto 2025 et 99 USD depuis 2024. Taxes et devise peuvent varier selon le pays.',
       },
       requirements: {
         id: 'requirements',
@@ -1117,6 +1209,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Élément': 'Espace disque', 'Ce que disent les sources': 'Environ 900 Mo pour 100 000 photos pour les bases de données et environ 25 Go pour les aperçus en qualité maximale avec RAW' },
           { 'Élément': 'GPU', 'Ce que disent les sources': 'Aucune exigence de GPU n’est indiquée' },
           { 'Élément': 'HEIC sous Windows', 'Ce que disent les sources': 'Les fichiers HEIC exigent les extensions Microsoft HEIF et HEVC pour s’afficher' },
+          { 'Élément': 'Langue de l’app', 'Ce que disent les sources': 'Allemand et anglais (boutique)' },
         ],
         note: 'Ces minimums proviennent de la boutique et de la page produit d’Excire ; PromptQuorum n’a mesuré ni le temps d’analyse ni l’utilisation de la mémoire sur aucun matériel.',
       },
@@ -1149,7 +1242,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'key-features',
         title: 'Fonctions principales',
         content: [
-          '**Tout ce qui suit provient de la page produit, de l’annonce de lancement ou du comparatif des versions d’Excire ; PromptQuorum n’en a testé aucun point.**',
+          '**Tout ce qui suit provient de la page produit, de l’annonce de lancement ou du comparatif des versions d’Excire ; PromptQuorum n’en a testé aucun point.** Les points sur la vidéo et les lieux viennent du billet de mise à jour de novembre.',
         ],
         items: [
           '**Recherche.** Recherche de contenu en texte libre, recherche d’images similaires, recherche de personnes, reconnaissance de scènes et d’objets et barre combinée de recherche et de filtres.',
@@ -1158,6 +1251,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Tri des images.** Contrôle de la netteté, sélection intelligente, vue de comparaison, grille 3×3 et focus peaking.',
           '**Photothèque.** Collections, notes, étiquettes de couleur, drapeaux, édition des métadonnées, carte du monde, graphique chronologique et prise en charge du RAW.',
           '**Partage.** Partage de collections via Dropbox, Google Drive, Microsoft OneDrive et Nextcloud.',
+          '**Recherche vidéo.** Depuis la 5.1, des images de chaque vidéo sont indexées, le résultat s’ouvre au bon moment et une image peut être enregistrée en photo.',
+          '**Noms de lieux.** Le géocodage inverse ajoute ville et pays à partir du GPS du fichier ; il ne devine pas le lieu d’après l’image.',
         ],
         note: 'Le comparatif des versions d’Excire présente la reconnaissance de texte, la vue carte et le graphique chronologique comme nouveautés d’Excire Foto 2027, absentes des versions 2025 et 2024.',
       },
@@ -1172,6 +1267,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Personnes.** Les visages sont détectés et regroupés pour que vous puissiez rechercher et nommer des personnes, et écrire leurs noms dans les fichiers lors de l’enregistrement des métadonnées.',
           '**Texte dans les images.** Nouveauté de 2027 ; les photos existantes doivent être analysées à nouveau avant que leur texte soit consultable.',
           '**Où cela s’exécute.** Excire affirme que tout le traitement a lieu en local sur votre ordinateur, sans dépendance au cloud, et que les photos ne sont pas envoyées pour analyse.',
+          '**Vidéos.** Excire choisit des images représentatives pour la recherche par IA ; vous pouvez en ajouter ou en retirer sans modifier le fichier.',
         ],
         note: 'Il s’agit des déclarations d’Excire elle-même. PromptQuorum n’a testé ni la pertinence de la recherche, ni la précision du regroupement des visages, ni la reconnaissance de texte dans d’autres langues, ni la vitesse.',
       },
@@ -1180,7 +1276,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Flux de données et confidentialité',
         content: [
           '**La page produit d’Excire indique « Everything runs locally, your photos stay on your computer » et « Excire Foto does not send any data to external parties ».** Dans la FAQ du produit, Excire répond « No » à la question de savoir si les photos sont envoyées pour analyse et dit ne pas utiliser de solution cloud.',
-          'Selon les sources, trois éléments sortent de l’ordinateur. L’activation exige un compte utilisateur Excire et un code d’activation ; la déclaration de confidentialité du site web indique que les codes sont générés par le prestataire 10Duke et que l’inscription enregistre le nom, l’adresse e-mail, le mot de passe, un identifiant matériel, le nom du produit et un horodatage. Le paiement passe par FastSpring. Le partage via Dropbox, Google Drive, OneDrive ou Nextcloud envoie les photos partagées à ces services quand vous l’utilisez. La déclaration de confidentialité couvre le site web ; elle ne décrit ni les vérifications de mises à jour, ni les rapports de plantage, ni le comportement réseau du logiciel après l’activation.',
+          'Selon les sources, trois choses sortent de l’ordinateur. L’activation exige un compte Excire et un code ; la déclaration de confidentialité du site indique que le prestataire 10Duke génère les codes et que l’inscription traite notamment le nom, l’adresse e-mail, des champs d’adresse, le mot de passe, un identifiant matériel, le nom du produit et un horodatage. Le paiement passe par FastSpring. Le partage via Dropbox, Google Drive, OneDrive ou Nextcloud envoie les photos partagées à ces services lorsque vous l’utilisez. La déclaration couvre le site et ne décrit ni les vérifications de mise à jour, ni les rapports de plantage, ni le comportement réseau après activation.',
         ],
         callouts: [
           {
@@ -1202,11 +1298,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'who-should-not-use',
         title: 'Ce que nous n’avons pas pu vérifier',
         items: [
-          '**Maintenance.** Les installateurs de la 5.0.2 datent du 15 juillet 2026 et aucun journal des modifications n’existe ; on ne sait pas si d’autres mises à jour sont prévues.',
+          '**Journal des modifications.** Excire publie des billets de mise à jour, mais nous n’avons pas trouvé de journal daté pour la 5.1.1 ; la date vient des installateurs.',
           '**Qualité de l’IA.** La pertinence de la recherche, le regroupement des visages, la reconnaissance de texte et la vitesse n’ont pas été testés.',
           '**Usage hors ligne.** Selon l’[article d’activation](https://support.excire.com/portal/en/kb/articles/how-do-i-activate-my-excire-software-after-purchase) d’Excire, le code n’est saisi qu’une fois, puis il suffit de se connecter à votre compte Excire (et d’y rester connecté) pour activer le logiciel ; Excire ne dit pas si cela fonctionne sans connexion internet.',
-          '**Prix.** La page de la boutique n’affiche aucun prix ; les chiffres proviennent de l’annonce de lancement d’Excire et ont pu changer.',
-          '**Langues et GPU.** Les langues de l’interface et tout avantage lié au GPU ne figurent pas dans les sources lues.',
+          '**Prix ailleurs.** 229 € est le montant affiché par la caisse ; pays, taxes ou promotions peuvent le modifier.',
+          '**GPU et modèles d’IA.** Les sources lues n’indiquent ni exigence ni apport d’un GPU, ni noms de modèles.',
         ],
       },
       vsAlternatives: {
@@ -1214,13 +1310,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         itemHeadings: true,
         title: 'Concurrents et alternatives',
         content: [
-          'L’annuaire compte trois outils de photothèque avec test ; tous trois indiquent une licence AGPL-3.0, contrairement à Excire Foto, à code fermé.',
+          'Immich, PhotoPrism et Ente Photos affichent une licence AGPL-3.0 ; Mylio Photos et Tonfotos sont propriétaires, comme Excire Foto.',
         ],
         columns: ['Application', 'Plateformes', 'Prix / licence', 'Différence clé'],
         rows: [
           { 'Application': '[Immich](/fr/power-local-llm/immich-review)', 'Plateformes': 'Serveur (Docker), applis mobiles, navigateur', 'Prix / licence': 'Gratuit / AGPL-3.0', 'Différence clé': 'Serveur auto-hébergé avec sauvegarde depuis le téléphone ; installation via Docker, open source' },
           { 'Application': '[PhotoPrism](/fr/power-local-llm/photoprism-review)', 'Plateformes': 'Serveur (Docker), navigateur', 'Prix / licence': 'Community gratuite / AGPL-3.0', 'Différence clé': 'Application web auto-hébergée avec étiquettes IA intégrées, pas un logiciel de bureau' },
           { 'Application': '[Ente Photos](/fr/power-local-llm/ente-photos-review)', 'Plateformes': 'iOS, Android, bureau, web', 'Prix / licence': '10 Go gratuits, offres payantes / AGPL-3.0', 'Différence clé': 'Stockage cloud chiffré avec IA sur l’appareil ; pas de gestionnaire de photothèque local' },
+          { 'Application': '[Mylio Photos](/fr/power-local-llm/mylio-photos-review)', 'Plateformes': 'Windows, Mac, iOS, Android', 'Prix / licence': 'Téléchargement gratuit, abonnement / propriétaire', 'Différence clé': 'Synchronise une bibliothèque entre ordinateurs et mobiles' },
+          { 'Application': '[Tonfotos](/fr/power-local-llm/tonfotos-review)', 'Plateformes': 'Windows, macOS, Linux', 'Prix / licence': 'Offre gratuite ou licence unique / propriétaire', 'Différence clé': 'Aussi sous Linux ; l’offre gratuite limite les personnes' },
         ],
         note: 'Vérifiez le prix, la licence et les plateformes actuels de chaque application sur sa propre page.',
       },
@@ -1238,7 +1336,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Combien coûte Excire Foto ?',
-            a: 'La page de la boutique n’affiche aucun prix. L’annonce de lancement d’Excire de juin 2026 indique un prix normal de 249 $ (229 €) et un prix de lancement temporaire de 219 $ (199 €) ; l’essai est gratuit pendant 14 jours.',
+            a: '229 € à la caisse d’Excire le 13 décembre 2026 ; Excire indique 249 USD comme prix normal aux États-Unis. C’est un achat unique, avec un essai gratuit de 14 jours.',
           },
           {
             q: 'Dois-je payer les mises à jour ?',
@@ -1250,7 +1348,31 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Le projet est-il encore maintenu ?',
-            a: 'Ce n’est pas clair. Les installateurs de la version 5.0.2 ont été modifiés pour la dernière fois le 15 juillet 2026 et Excire ne publie pas de journal des modifications ; considérez-le comme peut-être non maintenu et consultez le site d’assistance avant d’acheter.',
+            a: 'Oui, au dernier contrôle : Excire a annoncé une mise à jour gratuite le 9 novembre 2026 et les installateurs 5.1.1 datent du 18 novembre 2026.',
+          },
+          {
+            q: 'En quelles langues Excire Foto est-il disponible ?',
+            a: 'La boutique d’Excire indique l’allemand et l’anglais pour Excire Foto 2027. Aucune autre langue d’interface n’est mentionnée.',
+          },
+          {
+            q: 'Excire Foto sait-il chercher dans les vidéos ?',
+            a: 'Oui, depuis la mise à jour gratuite 5.1. Selon Excire, des images de chaque vidéo sont indexées pour la recherche par texte, personnes, mots-clés, similarité et texte visible, et la vidéo s’ouvre au bon endroit. PromptQuorum ne l’a pas testé.',
+          },
+          {
+            q: 'Quels sont les inconvénients d’Excire Foto ?',
+            a: 'Il est propriétaire, exige un compte et une activation, n’est pas un outil de retouche, n’existe qu’en allemand et en anglais, et les versions majeures sont payantes. Excire n’indique pas le comportement hors ligne après activation.',
+          },
+          {
+            q: 'Combien coûte la mise à niveau depuis Excire Foto 2025 ?',
+            a: 'PhotoWorkout indique 79 USD depuis Excire Foto 2025 et 99 USD depuis 2024. La boutique d’Excire envoie le code de remise aux anciens clients payants ; vérifiez le montant.',
+          },
+          {
+            q: 'Quelle différence entre Excire Foto et Excire Search ?',
+            a: 'Excire Foto est un programme autonome ; Excire Search est un module pour Adobe Lightroom Classic. Selon Excire, les bases de données sont indépendantes : les photos sont analysées séparément.',
+          },
+          {
+            q: 'Existe-t-il une version gratuite d’Excire Foto ?',
+            a: 'Excire ne propose pas de version gratuite permanente, seulement un essai de 14 jours sans moyen de paiement, renouvelable avec la 5.1. Téléchargez les installateurs uniquement chez Excire.',
           },
         ],
       },
@@ -1258,19 +1380,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'Verdict',
         content:
-          'Excire Foto propose, selon son éditeur, recherche IA, recherche de personnes, reconnaissance de texte et tri des images sur votre propre ordinateur, en achat unique avec 14 jours d’essai. En face : code fermé, compte Excire et code d’activation obligatoires, fonctionnement hors ligne après activation non précisé, versions majeures payantes, aucun prix sur la page de la boutique, et des installateurs récents datant du 15 juillet 2026, ce qui déclenche un avertissement de projet inactif. Il convient aux photographes sous Windows 11 et macOS qui apprécient un outil local sans abonnement et qui commenceront par l’essai ; qui veut une solution maintenue, open source ou auto-hébergée doit chercher ailleurs.',
+          'Excire Foto propose, selon son éditeur, recherche par IA, recherche de personnes, reconnaissance de texte, recherche vidéo et tri sur votre ordinateur, en achat unique avec 14 jours d’essai. En face : logiciel propriétaire, compte et code d’activation obligatoires, fonctionnement hors ligne non précisé, interface en allemand ou anglais seulement et versions majeures payantes. Il convient aux photographes sous Windows 11 et macOS qui veulent un outil local sans abonnement et l’essaient d’abord ; pour de l’open source ou de l’auto-hébergement, cherchez ailleurs.',
       },
       sources: {
         id: 'sources',
         title: 'Sources',
         items: [
-          '[Page produit d’Excire Foto](https://excire.com/en/excire-foto/) — fonctions, déclarations sur le traitement local, activation et politique de mises à niveau, consultée le 28 octobre 2026.',
-          '[Boutique Excire](https://excire.com/en/shop/) — configuration requise et modèles d’achat, consultée le 28 octobre 2026.',
-          '[Page d’essai d’Excire](https://excire.com/en/trial/) — conditions de l’essai de 14 jours, consultée le 28 octobre 2026.',
-          '[Annonce de lancement d’Excire Foto 2027](https://excire.com/en/excire-foto-2027-is-here/) — date de sortie, nouveautés et prix catalogue, publiée le 15 juin 2026.',
-          '[Actualités d’Excire](https://excire.com/en/news/) — entrées sur les distinctions, consultées le 28 octobre 2026.',
-          '[Article de téléchargement de l’assistance Excire](https://support.excire.com/portal/en/kb/articles/download-excire-foto-2027-16-6-2026) — version 5.0.2 et installateurs, consulté le 28 octobre 2026.',
-          '[Déclaration de confidentialité d’Excire](https://excire.com/en/datenschutzerklaerung/) — traitement des données du site web, prestataire d’activation et paiement, consultée le 28 octobre 2026.',
+          '[Page produit Excire Foto](https://excire.com/en/excire-foto/) — fonctions, traitement local, activation et mises à niveau.',
+          '[Boutique Excire](https://excire.com/en/shop/) — version actuelle, langues, prérequis et caisse.',
+          '[Page d’essai Excire](https://excire.com/en/trial/) — conditions de l’essai de 14 jours.',
+          '[Billet de lancement d’Excire Foto 2027](https://excire.com/en/excire-foto-2027-is-here/) — date et prix normal, 15 juin 2026.',
+          '[Billet de mise à jour Excire](https://excire.com/en/excire-foto-2027-video-search-reverse-geocoding-update/) — recherche vidéo et géocodage inverse, 9 novembre 2026.',
+          '[Actualités Excire](https://excire.com/en/news/) — mises à jour et prix.',
+          '[Article de téléchargement de l’assistance Excire](https://support.excire.com/portal/en/kb/articles/download-excire-foto-2027-16-6-2026) — version 5.1.1 et installateurs.',
+          '[Déclaration de confidentialité Excire](https://excire.com/en/datenschutzerklaerung/) — données du site, prestataire d’activation et paiement.',
+          '[Test de PhotoWorkout](https://www.photoworkout.com/?p=155339) — source tierce pour les prix de mise à niveau.',
         ],
       },
       relatedReading: {
@@ -1290,21 +1414,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-28',
-    dateModified: '2026-10-28',
+    dateModified: '2026-12-13',
     next_refresh_due: '2027-04-28',
     theme: 'Image & Video Generation',
     heroImage: '/images/excire-foto-review-hero-ja.webp',
     title: 'Excire Fotoレビュー：WindowsとMac向けのローカルAI写真管理ソフト',
     seoTitle: 'Excire Fotoレビュー：ローカルAI写真管理ソフト',
     intro:
-      'Excire Fotoは、WindowsとmacOS向けのクローズドソースの写真・動画管理ソフトで、AI検索、人物検索、文字認識、ベストショット選別は、ドイツの開発元によると自分のコンピューター上で動作します。買い切り型で販売されており、Excireアカウントとアクティベーションコードが必要です。このレビューは、2026年10月28日に確認したExcireのウェブサイト、ショップ、試用ページ、サポート記事、プライバシーに関する声明を反映しています。現行版はExcire Foto 2027、バージョン5.0.2です。',
+      'Excire FotoはWindowsとmacOS向けのクローズドソースの写真・動画管理ソフトです。ドイツの開発元によれば、AI検索、人物検索、文字認識、写真選別は自分のコンピューター上で動作します。買い切りで、Excireアカウントとアクティベーションコードが必要です。現行版はExcire Foto 2027のバージョン5.1.1で、インストーラーの日付は2026年11月18日です。本レビューは開発元の公開情報に基づきます。',
     metaDescription:
       'Excire Fotoレビュー：AI検索と文字認識がローカルで動作するとされる、Windows/Mac向けの写真管理ソフト。買い切り型、14日間の試用あり。',
     twitterDescription:
-      'Excire Fotoレビュー：AI検索と選別がローカルで動作するとされる、Windows/Mac向けの買い切り型写真管理ソフト。動作要件、アクティベーション、プライバシー、更新停止の警告について。',
+      'Excire Fotoレビュー：開発元によればAI検索がローカルで動くWindows/Mac向け買い切り写真・動画管理ソフト。5.1の動画内検索、価格、動作要件、プライバシー。',
     audience:
       'ライブラリをクラウドにアップロードせずにAI検索や選別を使いたいWindows/Macの写真家のうち、情報源が確認している点、アクティベーションの内容、製品がまだ更新されているかを知りたい方。',
-    readTime: '8分で読める',
+    readTime: '9分で読めます',
     educationalLevel: 'Beginner',
     affiliateDisclosure: false,
     primaryTerm: 'Excire Foto レビュー',
@@ -1319,20 +1443,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: [],
     current_hardware_mentioned: ['Apple silicon'],
     leadAnswerBlock:
-      '**警告：Excire Foto 2027（バージョン5.0.2）の最新インストーラーは2026年7月15日付で、Excireは変更履歴を公開していません。3か月以上更新が確認できず、開発が止まっている可能性があります。頼る前に確認してください。** **Excire Fotoは、Windows 11とmacOS 12以降向けのクローズドソースの写真・動画管理ソフトで、Excireによると、AI検索、人物検索、文字認識、ベストショット選別でライブラリをローカルに解析します。** 買い切り型で14日間の試用があり、Excireアカウントとアクティベーションコードが必要です。',
+      '**Excire Fotoは、Windows 11とmacOS 12以降向けのクローズドソース写真・動画管理ソフトです。Excireによれば、AI検索、人物検索、文字認識、写真選別でライブラリをローカル解析します。** 買い切り（2026年12月13日時点のExcireの決済画面で229ユーロ、米ドル定価は249ドル）で14日間の試用があり、Excireアカウントとアクティベーションコードが必要です。無料の5.1アップデートで動画内検索が追加されました。',
     quickAnswerTop: {
       ja: {
         question: 'Excire Fotoは写真を自分のコンピューターの中にとどめますか？',
         answer:
           'Excireによれば、はい。製品ページには「Everything runs locally, your photos stay on your computer」とあり、第三者にデータを送らないとされています。アクティベーションにはExcireアカウントとコードが必要で、クラウド共有は別の任意機能です。アクティベーション後にオフラインで動くかどうかは、Excireは述べていません。PromptQuorumはネットワーク通信を検査していません。',
         bullets: [
-          'クローズドソースの買い切り型でサブスクリプションなし。ショップページに価格表示はなく、Excireの発売告知には定価249ドルとあります。',
+          'クローズドソースの買い切りでサブスクリプションなし。2026年12月13日の決済画面では229ユーロ、Excireの米ドル定価は249ドル。',
           'Windows 11（x86、64ビット）とmacOS 12以降（Apple siliconとIntel）。メモリは最低8GB、推奨16GBです。',
-          '機能：自由文検索、人物検索、シーン・物体認識、文字認識、自動キーワード付け、重複検索、ベストショット選別。',
+          '機能：自由文・人物・文字検索、自動キーワード付け、重複検索、写真選別、5.1からは動画内検索。',
           '支払い方法不要の14日間試用。新しいメジャーバージョンは割引付きの有料アップグレードです。',
-          '最新インストーラーは2026年7月15日付のため、更新停止の警告が当てはまります。',
+          '現行版は5.1.1（インストーラーは2026年11月18日付）。画面表示はドイツ語と英語。',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -1368,20 +1492,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          'メンテナンス：excire.com上のバージョン5.0.2のインストーラーは2026年7月15日に最後に更新され、変更履歴はないため、更新停止の警告が当てはまります。',
+          '保守状況：Excireは2026年11月9日に大型の無料アップデートを告知し、5.1.1のインストーラーは2026年11月18日付です。',
           '開発元：ドイツ・リューベックのPattern Recognition Company GmbH（Excireの名称で事業展開）。製品はExcire Foto 2027として2026年6月16日に発売されました。',
           '導入：WindowsまたはmacOS向けの通常のインストーラーで、そのあとExcireアカウントとアクティベーションコードで有効化するか、14日間の試用を使います。',
-          '費用：買い切り型。Excireの発売告知には249ドルとあり、メジャーバージョンは割引付きの有料アップグレードです。',
+          '費用：買い切り。2026年12月13日の決済画面で229ユーロ（米ドル定価249ドル）。メジャー版は割引付きの有料アップグレードです。',
           '範囲：AI検索と選別を備えた写真・動画管理ソフトで、チャットや言語モデルのアシスタントはありません。',
         ],
         callouts: [
           {
-            type: 'warning',
-            text: '更新停止の警告：バージョン5.0.2のインストーラーは2026年7月15日付で、Excireはリリースノートを公開していないため、3か月以上更新が確認できません。開発が止まっている可能性があります。購入前にお使いのOSで動作するか確認してください。',
+            type: 'note',
+            text: '無料の[5.1アップデート](https://excire.com/en/excire-foto-2027-video-search-reverse-geocoding-update/)の新機能：動画を内容で検索でき、結果は該当場面から開き、フレームを写真として保存でき、GPS情報から都市名と国名を付けられます。',
           },
           {
             type: 'note',
-            text: 'このレビューは、2026年10月28日に確認したExcireのウェブサイト、ショップ、試用ページ、サポート記事、プライバシーに関する声明に基づいています。PromptQuorumはExcire Fotoをインストールしていないため、検索品質、速度、精度は評価していません。',
+            text: '本レビューはExcireのウェブサイト、ショップ、試用ページ、アップデート記事、サポート記事、プライバシー声明に基づきます。PromptQuorumはExcire Fotoをインストールしていないため、検索精度、速度、正確さは評価していません。',
           },
         ],
       },
@@ -1390,7 +1514,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Excire Fotoとは',
         content: [
           '**Excire Fotoは、WindowsとmacOS向けの単体の写真・動画管理ソフトで、ローカルの写真ライブラリにAI検索と選別ツールを加えます。** Excireは、すべてがコンピューター上で動作し、第三者にデータを送らないと述べています。Excire Foto 2027は2026年6月15日に発表され、2026年6月16日から入手できます。',
-          '開発元はリューベックのPattern Recognition Company GmbHです。Excireは、Adobe Lightroom Classic用の別プラグインであるExcire Searchと、Windows 11向けでサブスクリプション型のExcire Foto Office Editionも販売しています。このレビューが扱うのは個人向けのExcire Foto 2027です。Excireのニュースページには、2026年4月17日付のTIPA World Awardと2026年9月18日付のEISA Awardの記載がありますが、PromptQuorumは授与団体への確認は行っていません。',
+          '開発元はドイツ・リューベックのPattern Recognition Company GmbHです。ExcireはAdobe Lightroom Classic用プラグインのExcire Search、Windows 11向けサブスクリプション版のExcire Foto Office Editionも販売しています。本レビューの対象は一般向けのExcire Foto 2027です。2026年11月9日、ExcireはExcire Foto 2027の所有者向けに大型の無料アップデートを告知しました。ニュースページには2026年4月17日のTIPA World Awardと2026年9月18日のEISA賞の記事がありますが、PromptQuorumは授賞団体での確認をしていません。',
         ],
       },
       getIt: {
@@ -1403,13 +1527,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { '項目': '製品ページ', '入手方法': '[excire.com/en/excire-foto](https://excire.com/en/excire-foto/)' },
           { '項目': '無料試用', '入手方法': '[14日間の試用](https://excire.com/en/trial/)、支払い方法は不要' },
-          { '項目': '購入', '入手方法': '[Excireショップ](https://excire.com/en/shop/)：買い切り型。ページに価格表示なし' },
+          { '項目': '購入', '入手方法': '[Excireショップ](https://excire.com/en/shop/)：買い切り。2026年12月13日の決済画面は229ユーロ' },
           { '項目': 'Windows', '入手方法': 'Windows 11向けの.exeインストーラー（[ダウンロード記事](https://support.excire.com/portal/en/kb/articles/download-excire-foto-2027-16-6-2026)からリンク）' },
           { '項目': 'Mac', '入手方法': 'Apple silicon用とIntel用の別々の.dmg（同じダウンロード記事）' },
           { '項目': 'プライバシー', '入手方法': '[Excireのプライバシーに関する声明](https://excire.com/en/datenschutzerklaerung/)：対象はウェブサイトで、アプリの動作ではない' },
           { '項目': 'ソースコード', '入手方法': 'なし：プロプライエタリソフトウェア' },
         ],
-        note: '確認したバージョン：Excire Foto 2027、バージョン5.0.2。発売告知には、通常価格249ドルと、新規顧客向けの期間限定の導入価格219ドルが記載されています。ショップページには価格表示がないため、現在の価格は決済時に確認してください。米ドル表記のままで、日本での価格は異なる場合があります。Excire Foto 2025以前のバージョンもショップに残っています。',
+        note: 'レビュー対象：Excire Foto 2027 バージョン5.1.1。価格：2026年12月13日のExcireの決済画面で229ユーロ。[発売記事](https://excire.com/en/excire-foto-2027-is-here/)は米国の通常価格を249ドルとしています。[PhotoWorkout](https://www.photoworkout.com/?p=155339)によるとアップグレードは2025版から79ドル、2024版から99ドルです。税や通貨は国により異なります。',
       },
       requirements: {
         id: 'requirements',
@@ -1427,6 +1551,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '項目': 'ディスク容量', '情報源の記載': 'データベースは10万枚あたり約900MB、RAWを含む最高画質のプレビューは約25GB' },
           { '項目': 'GPU', '情報源の記載': 'GPU要件の記載なし' },
           { '項目': 'WindowsのHEIC', '情報源の記載': 'HEICファイルの表示にはMicrosoftのHEIFおよびHEVC拡張機能が必要' },
+          { '項目': 'アプリの言語', '情報源の記載': 'ドイツ語と英語（ショップ掲載）' },
         ],
         note: 'これらの最低要件はExcireのショップと製品ページによるものです。PromptQuorumは、どのハードウェアでも解析時間やメモリ使用量を測定していません。',
       },
@@ -1459,7 +1584,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'key-features',
         title: '主な機能',
         content: [
-          '**以下はすべてExcireの製品ページ、発売告知、バージョン比較に基づくもので、PromptQuorumが試したものはありません。**',
+          '**以下はすべてExcireの製品ページ、発売告知、バージョン比較に基づくもので、PromptQuorumが試したものはありません。**動画と地名の項目は11月のアップデート記事に基づきます。',
         ],
         items: [
           '**検索。** 自由文による内容検索、類似画像検索、人物検索、シーン・物体認識、検索とフィルターを一体にしたバー。',
@@ -1468,6 +1593,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**選別。** シャープネスのチェック、スマート選択、比較用のサーベイビュー、3×3グリッド、フォーカスピーキング。',
           '**ライブラリ。** コレクション、レーティング、カラーラベル、フラグ、メタデータ編集、世界地図ビュー、タイムライングラフ、RAW対応。',
           '**共有。** Dropbox、Google Drive、Microsoft OneDrive、Nextcloudを通じたコレクションの共有。',
+          '**動画内検索。** 5.1から各動画のフレームが索引化され、結果は該当場面から開き、フレームを写真として保存できます。',
+          '**地名の付与。** 逆ジオコーディングはファイル内のGPS情報から都市と国を追加します。画像から場所を推測するものではありません。',
         ],
         note: 'Excireのバージョン比較では、文字認識、地図ビュー、タイムライングラフはExcire Foto 2027の新機能で、2025版と2024版にはないとされています。',
       },
@@ -1482,6 +1609,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**人物。** 顔が検出されてまとめられ、人物の検索や名前付けができ、メタデータ保存時に人物名をファイルに書き込めます。',
           '**画像内の文字。** 2027年版の新機能です。文字を検索するには、既存の写真を再解析する必要があります。',
           '**実行場所。** Excireは、すべての処理はクラウドに依存せずコンピューター上でローカルに行われ、写真は解析のためにアップロードされないと述べています。',
+          '**動画。** ExcireがAI検索用の代表フレームを選びます。動画ファイルを変えずにフレームを追加・削除できます。',
         ],
         note: 'これらはExcire自身の説明です。PromptQuorumは、検索の関連性、顔のグループ化の精度、他言語の文字認識、速度を検証していません。',
       },
@@ -1490,7 +1618,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'データの流れとプライバシー',
         content: [
           '**Excireの製品ページには「Everything runs locally, your photos stay on your computer」「Excire Foto does not send any data to external parties」とあります。** 製品のFAQでは、写真が解析のためにアップロードされるかという問いに「No」と答え、クラウドのソリューションは使っていないとしています。',
-          '情報源によると、外部とやり取りするのは次の3点です。アクティベーションにはExcireユーザーアカウントとアクティベーションコードが必要で、ウェブサイトのプライバシーに関する声明は、コードを提供事業者の10Duke社が生成し、登録時に氏名、メールアドレス、パスワード、ハードウェア識別子、製品名、タイムスタンプが保存されると述べています。決済はFastSpringを通じて行われます。Dropbox、Google Drive、OneDrive、Nextcloudでの共有は、利用時に共有した写真をそれらのサービスへ送ります。このプライバシーに関する声明の対象はウェブサイトで、アップデート確認、クラッシュレポート、アクティベーション後のネットワーク動作については記載がありません。',
+          '情報源によると外部に出るのは3点です。アクティベーションにはExcireアカウントとコードが必要で、ウェブサイトのプライバシー声明は、コードを事業者10Dukeが発行し、登録では氏名、メールアドレス、住所欄、パスワード、ハードウェア識別子、製品名、タイムスタンプなどを処理するとしています。決済はFastSpringです。Dropbox、Google Drive、OneDrive、Nextcloudでの共有は、利用時に共有した写真を各サービスへ送ります。声明はウェブサイトが対象で、更新確認、クラッシュ報告、認証後の通信については記載がありません。',
         ],
         callouts: [
           {
@@ -1512,11 +1640,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'who-should-not-use',
         title: '確認できなかった点',
         items: [
-          '**メンテナンス。** 5.0.2のインストーラーは2026年7月15日付で変更履歴がなく、今後の更新予定があるかは不明です。',
+          '**変更履歴。** Excireはアップデート記事を公開していますが、5.1.1の日付入り変更履歴は見つかりませんでした。日付はインストーラーから取っています。',
           '**AIの品質。** 検索の関連性、顔のグループ化、文字認識、速度は検証していません。',
           '**オフライン利用。** Excireの[アクティベーション記事](https://support.excire.com/portal/en/kb/articles/how-do-i-activate-my-excire-software-after-purchase)によると、コードの入力は一度だけで、その後はExcireアカウントにログインし続けることでソフトウェアが有効化されます。これがインターネット接続なしで機能するかどうかは述べられていません。',
-          '**価格。** ショップページに価格表示はなく、数値はExcireの発売告知によるもので、変更されている可能性があります。',
-          '**言語とGPU。** アプリの表示言語とGPUによる効果は、読んだ情報源に記載がありません。',
+          '**他地域の価格。** 229ユーロは当方に表示された金額です。国、税、セールで変わる場合があります。',
+          '**GPUとAIモデル。** GPUの要件や効果、モデル名は確認した情報源に記載がありません。',
         ],
       },
       vsAlternatives: {
@@ -1524,13 +1652,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         itemHeadings: true,
         title: '競合と代替ツール',
         content: [
-          'ディレクトリには、レビュー付きの写真ライブラリツールが3つあり、いずれもクローズドソースのExcire Fotoと違ってAGPL-3.0ライセンスです。',
+          'Immich、PhotoPrism、Ente PhotosはAGPL-3.0を掲げています。Mylio PhotosとTonfotosはExcire Fotoと同じくクローズドソースです。',
         ],
         columns: ['アプリ', '対応プラットフォーム', '価格／ライセンス', '主な違い'],
         rows: [
           { 'アプリ': '[Immich](/ja/power-local-llm/immich-review)', '対応プラットフォーム': 'サーバー（Docker）、スマホアプリ、ブラウザ', '価格／ライセンス': '無料／AGPL-3.0', '主な違い': 'スマホのバックアップ付きセルフホストサーバー。Dockerでの導入が必要でオープンソース' },
           { 'アプリ': '[PhotoPrism](/ja/power-local-llm/photoprism-review)', '対応プラットフォーム': 'サーバー（Docker）、ブラウザ', '価格／ライセンス': 'Community版は無料／AGPL-3.0', '主な違い': 'AIラベルを内蔵するセルフホスト型のウェブアプリで、デスクトップソフトではない' },
           { 'アプリ': '[Ente Photos](/ja/power-local-llm/ente-photos-review)', '対応プラットフォーム': 'iOS、Android、デスクトップ、ウェブ', '価格／ライセンス': '10GBまで無料、有料プランあり／AGPL-3.0', '主な違い': '端末上のAIを使う暗号化クラウドストレージ。ローカルのライブラリ管理ソフトではない' },
+          { 'アプリ': '[Mylio Photos](/ja/power-local-llm/mylio-photos-review)', '対応プラットフォーム': 'Windows、Mac、iOS、Android', '価格／ライセンス': '無料DL・有料サブスク／非公開ソース', '主な違い': 'PCとスマホでライブラリを同期' },
+          { 'アプリ': '[Tonfotos](/ja/power-local-llm/tonfotos-review)', '対応プラットフォーム': 'Windows、macOS、Linux', '価格／ライセンス': '無料版または買い切り／非公開ソース', '主な違い': 'Linux対応。無料版は人物タグ数に制限' },
         ],
         note: '各アプリの最新の価格、ライセンス、対応プラットフォームは、それぞれの公式ページで確認してください。',
       },
@@ -1548,7 +1678,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Excire Fotoの価格はいくらですか？',
-            a: 'ショップページに価格表示はありません。Excireの2026年6月の発売告知には、通常価格249ドルと期間限定の導入価格219ドルが記載されています。米ドル表記のままで、日本での価格は異なる場合があります。試用は14日間無料です。',
+            a: '2026年12月13日のExcireの決済画面で229ユーロ、Excireが示す米国の通常価格は249ドルです。買い切りで、試用は14日間無料です。',
           },
           {
             q: 'アップデートは有料ですか？',
@@ -1560,7 +1690,31 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'プロジェクトはまだメンテナンスされていますか？',
-            a: '不明です。バージョン5.0.2のインストーラーは2026年7月15日に最後に更新され、Excireは変更履歴を公開していません。開発が止まっている可能性があるものとして扱い、購入前にサポートサイトを確認してください。',
+            a: 'はい（直近の確認時点）。Excireは2026年11月9日に無料アップデートを告知し、5.1.1のインストーラーは2026年11月18日付です。',
+          },
+          {
+            q: 'Excire Fotoは何語に対応していますか？',
+            a: 'Excireのショップには、Excire Foto 2027の対応言語としてドイツ語と英語が掲載されています。日本語の画面表示は記載されていません。',
+          },
+          {
+            q: 'Excire Fotoは動画を検索できますか？',
+            a: 'はい、無料の5.1アップデート以降です。Excireによると各動画のフレームを索引化し、文章、人物、キーワード、類似、画面内文字で検索でき、該当場面から再生します。PromptQuorumは未検証です。',
+          },
+          {
+            q: 'Excire Fotoの欠点は何ですか？',
+            a: 'クローズドソースで、アカウントと認証が必要、レタッチ用の編集ソフトではなく、画面はドイツ語と英語のみ、メジャー版は有料です。認証後のオフライン動作は明記されていません。',
+          },
+          {
+            q: 'Excire Foto 2025からのアップグレードはいくらですか？',
+            a: 'PhotoWorkoutによると2025版から79ドル、2024版から99ドルです。有料の旧版ユーザーにはExcireのショップで割引コードが案内されるので、金額はそこで確認してください。',
+          },
+          {
+            q: 'Excire FotoとExcire Searchの違いは？',
+            a: 'Excire Fotoは単体ソフト、Excire SearchはAdobe Lightroom Classic用プラグインです。Excireによるとデータベースは別なので、写真はそれぞれで解析が必要です。',
+          },
+          {
+            q: 'Excire Fotoに無料版はありますか？',
+            a: '恒久的な無料版は掲載されておらず、支払い方法なしの14日間試用のみです。5.1で再度試せるとExcireは述べています。インストーラーはExcireから入手してください。',
           },
         ],
       },
@@ -1568,19 +1722,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: '総評',
         content:
-          'Excire Fotoは、開発元によると、AI検索、人物検索、文字認識、ベストショット選別を自分のコンピューター上で、買い切り型と14日間の試用で提供します。一方で、クローズドソースであること、Excireアカウントとアクティベーションコードが必須であること、アクティベーション後のオフライン動作が不明であること、メジャーバージョンが有料アップグレードであること、ショップページに価格表示がないこと、最新のインストーラーが2026年7月15日付で更新停止の警告に該当することが挙げられます。サブスクリプションなしのローカルなツールを重視し、まず試用版を試すWindows 11・macOSの写真家に向いています。メンテナンスされた、オープンソースの、またはセルフホスト型のソリューションが必要な方は、他を探すのがよいでしょう。',
+          '開発元によればExcire Fotoは、AI検索、人物検索、文字認識、動画内検索、写真選別を自分のコンピューターで行え、買い切りで14日間試せます。一方、クローズドソースで、Excireアカウントとコードが必須、認証後のオフライン動作は不明、画面はドイツ語と英語のみ、メジャー版は有料です。サブスクなしのローカルツールを求め、まず試用するWindows 11・macOSの写真ユーザーに向きます。オープンソースや自前サーバーが必要なら他を検討してください。',
       },
       sources: {
         id: 'sources',
         title: '情報源',
         items: [
-          '[Excire Foto 製品ページ](https://excire.com/en/excire-foto/) — 機能、ローカル処理に関する説明、アクティベーションとアップグレード方針。2026年10月28日確認。',
-          '[Excireショップ](https://excire.com/en/shop/) — システム要件と購入形態。2026年10月28日確認。',
-          '[Excire試用ページ](https://excire.com/en/trial/) — 14日間試用の条件。2026年10月28日確認。',
-          '[Excire Foto 2027 発売告知](https://excire.com/en/excire-foto-2027-is-here/) — 発売日、新機能、定価。2026年6月15日公開。',
-          '[Excireニュース](https://excire.com/en/news/) — 受賞に関する記載。2026年10月28日確認。',
-          '[Excireサポートのダウンロード記事](https://support.excire.com/portal/en/kb/articles/download-excire-foto-2027-16-6-2026) — バージョン5.0.2とインストーラー。2026年10月28日確認。',
-          '[Excireのプライバシーに関する声明](https://excire.com/en/datenschutzerklaerung/) — ウェブサイトのデータ処理、アクティベーション事業者、決済。2026年10月28日確認。',
+          '[Excire Foto製品ページ](https://excire.com/en/excire-foto/) — 機能、ローカル処理、認証、アップグレード方針。',
+          '[Excireショップ](https://excire.com/en/shop/) — 現行版、対応言語、動作要件、決済。',
+          '[Excire試用ページ](https://excire.com/en/trial/) — 14日間試用の条件。',
+          '[Excire Foto 2027発売記事](https://excire.com/en/excire-foto-2027-is-here/) — 発売日と通常価格（2026年6月15日）。',
+          '[Excireアップデート記事](https://excire.com/en/excire-foto-2027-video-search-reverse-geocoding-update/) — 動画内検索と逆ジオコーディング（2026年11月9日）。',
+          '[Excireニュース](https://excire.com/en/news/) — アップデートと受賞の記事。',
+          '[Excireサポートのダウンロード記事](https://support.excire.com/portal/en/kb/articles/download-excire-foto-2027-16-6-2026) — バージョン5.1.1とインストーラー。',
+          '[Excireプライバシー声明](https://excire.com/en/datenschutzerklaerung/) — ウェブサイトのデータ処理、認証事業者、決済。',
+          '[PhotoWorkoutのレビュー](https://www.photoworkout.com/?p=155339) — アップグレード価格の第三者情報。',
         ],
       },
       relatedReading: {
@@ -1600,21 +1756,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-28',
-    dateModified: '2026-10-28',
+    dateModified: '2026-12-13',
     next_refresh_due: '2027-04-28',
     theme: 'Image & Video Generation',
     heroImage: '/images/excire-foto-review-hero-pt.webp',
     title: 'Análise do Excire Foto: gerenciador de fotos com IA local para Windows e Mac',
     seoTitle: 'Análise do Excire Foto: gerenciador de fotos com IA local',
     intro:
-      'O Excire Foto é um gerenciador de fotos e vídeos de código fechado para Windows e macOS cuja busca com IA, busca de pessoas, reconhecimento de texto e seleção de imagens rodam no seu próprio computador, segundo o fabricante alemão. Ele é vendido como compra única e exige uma conta Excire e um código de ativação. Esta análise reflete o site, a loja, a página de teste, os artigos de suporte e a declaração de privacidade da Excire conforme verificados em 28 de outubro de 2026; a versão atual é o Excire Foto 2027, versão 5.0.2.',
+      'O Excire Foto é um gerenciador de fotos e vídeos de código fechado para Windows e macOS cuja busca por IA, busca de pessoas, reconhecimento de texto e seleção rodam no seu próprio computador, segundo a fabricante alemã. É vendido em compra única e exige uma conta Excire e um código de ativação. A versão atual é o Excire Foto 2027, 5.1.1; os instaladores são de 18 de novembro de 2026. Esta análise se baseia nas informações publicadas pela fabricante.',
     metaDescription:
       'Análise do Excire Foto: gerenciador de fotos para Windows e Mac com busca por IA e reconhecimento de texto locais, segundo o fabricante. Compra única.',
     twitterDescription:
-      'Análise do Excire Foto: um gerenciador de fotos de compra única para Windows e Mac cuja busca com IA e seleção rodam localmente, segundo o fabricante. Requisitos, ativação, privacidade e por que há um aviso de projeto desatualizado.',
+      'Análise do Excire Foto: gerenciador de fotos e vídeos de compra única para Windows e Mac com busca por IA local, segundo a fabricante. Busca em vídeos da 5.1, preço, requisitos e privacidade.',
     audience:
       'Fotógrafos com Windows ou Mac que querem busca com IA e seleção de imagens sem enviar a biblioteca para um serviço na nuvem, e que precisam saber o que as fontes confirmam, o que a ativação envolve e se o produto ainda recebe atualizações.',
-    readTime: '8 min de leitura',
+    readTime: '9 min de leitura',
     educationalLevel: 'Beginner',
     affiliateDisclosure: false,
     primaryTerm: 'análise Excire Foto',
@@ -1629,20 +1785,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: [],
     current_hardware_mentioned: ['Apple silicon'],
     leadAnswerBlock:
-      '**Aviso: os instaladores mais recentes do Excire Foto 2027 (versão 5.0.2) são de 15 de julho de 2026 e a Excire não publica changelog; o produto está há mais de três meses sem atualização visível e pode estar abandonado — verifique antes de depender dele.** **O Excire Foto é um gerenciador de fotos e vídeos de código fechado para Windows 11 e macOS 12 ou posterior que, segundo a Excire, analisa sua biblioteca localmente com busca por IA, busca de pessoas, reconhecimento de texto e seleção de imagens.** A compra é única, há um teste de 14 dias e são exigidos uma conta Excire e um código de ativação.',
+      '**O Excire Foto é um gerenciador de fotos e vídeos de código fechado para Windows 11 e macOS 12 ou mais recente que, segundo a Excire, analisa sua biblioteca localmente com busca por IA, busca de pessoas, reconhecimento de texto e seleção.** É uma compra única (229 € no checkout da Excire em 13 de dezembro de 2026; preço de tabela de US$ 249), com teste de 14 dias, e exige conta Excire e código de ativação. A atualização gratuita 5.1 adicionou a busca dentro de vídeos.',
     quickAnswerTop: {
       pt: {
         question: 'O Excire Foto mantém suas fotos no seu próprio computador?',
         answer:
           'Segundo a Excire, sim: a página do produto diz "Everything runs locally, your photos stay on your computer" e que nenhum dado é enviado a terceiros. A ativação exige uma conta Excire e um código, o compartilhamento na nuvem é um recurso opcional separado, e a Excire não diz se o app funciona offline após a ativação. A PromptQuorum não inspecionou o tráfego de rede.',
         bullets: [
-          'Código fechado e compra única sem assinatura; a página da loja não mostra preço, e o anúncio de lançamento da Excire informa um preço de tabela de US$ 249.',
+          'Código fechado, compra única sem assinatura; 229 € no checkout em 13 de dezembro de 2026 e US$ 249 de tabela segundo a Excire.',
           'Windows 11 (x86, 64 bits) e macOS 12 ou posterior, Apple silicon e Intel; mínimo de 8 GB de RAM, 16 GB recomendados.',
-          'Recursos: busca em texto livre, busca de pessoas, reconhecimento de cenas e objetos, reconhecimento de texto, palavras-chave automáticas, busca de duplicatas e seleção de imagens.',
+          'Recursos: busca livre, de pessoas e de texto, palavras-chave, duplicatas, seleção e, desde a 5.1, busca em vídeos.',
           'Teste de 14 dias sem forma de pagamento; uma nova versão principal é uma atualização paga com desconto.',
-          'Os instaladores mais recentes são de 15 de julho de 2026: aplica-se o aviso de projeto desatualizado.',
+          'Versão atual 5.1.1, instaladores de 18 de novembro de 2026; interface em alemão e inglês.',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -1678,20 +1834,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          'Manutenção: os instaladores da versão 5.0.2 em excire.com foram modificados pela última vez em 15 de julho de 2026 e não há changelog, então vale um aviso de projeto desatualizado.',
+          'Manutenção: a Excire anunciou uma grande atualização gratuita em 9 de novembro de 2026, e os instaladores 5.1.1 são de 18 de novembro de 2026.',
           'Fabricante: Pattern Recognition Company GmbH, em Lübeck (Alemanha), que atua sob o nome Excire; o produto foi lançado como Excire Foto 2027 em 16 de junho de 2026.',
           'Instalação: um instalador comum para Windows ou macOS, depois ativação com conta Excire e código de ativação, ou o teste de 14 dias.',
-          'Custo: compra única; o anúncio de lançamento da Excire informa US$ 249 e as versões principais são atualizações pagas com desconto.',
+          'Custo: compra única, 229 € no checkout em 13 de dezembro de 2026 (US$ 249 de tabela); versões principais são upgrades pagos com desconto.',
           'Escopo: gerenciamento de fotos e vídeos com busca por IA e seleção de imagens; não há chat nem assistente de modelo de linguagem.',
         ],
         callouts: [
           {
-            type: 'warning',
-            text: 'Aviso de projeto desatualizado: os instaladores da versão 5.0.2 são de 15 de julho de 2026 e a Excire não publica notas de versão; o app está há mais de três meses sem atualização visível. Ele pode estar abandonado; confirme que funciona no seu sistema operacional antes de comprar.',
+            type: 'note',
+            text: 'Novidades da [atualização gratuita 5.1](https://excire.com/en/excire-foto-2027-video-search-reverse-geocoding-update/): vídeos pesquisáveis pelo conteúdo, resultado aberto no momento certo, quadro salvo como foto e dados de GPS convertidos em cidade e país.',
           },
           {
             type: 'note',
-            text: 'Esta análise baseia-se no site, na loja, na página de teste, nos artigos de suporte e na declaração de privacidade da Excire, consultados em 28 de outubro de 2026. A PromptQuorum não instalou o Excire Foto, portanto qualidade da busca, velocidade e precisão não foram avaliadas.',
+            text: 'Esta análise se baseia no site, na loja, na página de teste, nos textos sobre atualizações, nos artigos de suporte e na declaração de privacidade da Excire. O PromptQuorum não instalou o Excire Foto, portanto não avalia qualidade da busca, velocidade nem precisão.',
           },
         ],
       },
@@ -1700,7 +1856,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'O que é o Excire Foto?',
         content: [
           '**O Excire Foto é um programa independente de gerenciamento de fotos e vídeos para Windows e macOS que acrescenta busca por IA e ferramentas de seleção a uma biblioteca local de fotos.** A Excire afirma que tudo roda no seu computador e que o programa não envia dados a terceiros. O Excire Foto 2027 foi anunciado em 15 de junho de 2026 e está disponível desde 16 de junho de 2026.',
-          'O fabricante é a Pattern Recognition Company GmbH, de Lübeck. A Excire também vende o Excire Search, um plugin separado para o Adobe Lightroom Classic, e uma Excire Foto Office Edition para Windows 11 por assinatura; esta análise trata do produto para consumidores, o Excire Foto 2027. A página de notícias da Excire mostra uma entrada do prêmio TIPA World Award de 17 de abril de 2026 e uma do prêmio EISA de 18 de setembro de 2026; a PromptQuorum não verificou esses prêmios com as entidades que os concedem.',
+          'A fabricante é a Pattern Recognition Company GmbH, de Lübeck (Alemanha). A Excire também vende o Excire Search, um plugin para o Adobe Lightroom Classic, e a Excire Foto Office Edition para Windows 11 por assinatura; esta análise trata do produto de consumo Excire Foto 2027. Em 9 de novembro de 2026, a Excire anunciou uma grande atualização gratuita para donos do Excire Foto 2027. Sua página de notícias cita um prêmio TIPA World (17 de abril de 2026) e um prêmio EISA (18 de setembro de 2026); o PromptQuorum não os conferiu com as entidades.',
         ],
       },
       getIt: {
@@ -1713,13 +1869,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { 'Opção': 'Página do produto', 'Onde obter': '[excire.com/en/excire-foto](https://excire.com/en/excire-foto/)' },
           { 'Opção': 'Teste gratuito', 'Onde obter': '[Teste de 14 dias](https://excire.com/en/trial/), sem forma de pagamento' },
-          { 'Opção': 'Comprar', 'Onde obter': '[Loja da Excire](https://excire.com/en/shop/): compra única; a página não mostra preço' },
+          { 'Opção': 'Comprar', 'Onde obter': '[Loja da Excire](https://excire.com/en/shop/): compra única; o checkout mostrava 229 € em 13 de dezembro de 2026' },
           { 'Opção': 'Windows', 'Onde obter': 'Instalador .exe para Windows 11, linkado no [artigo de download](https://support.excire.com/portal/en/kb/articles/download-excire-foto-2027-16-6-2026)' },
           { 'Opção': 'Mac', 'Onde obter': 'Downloads .dmg separados para Apple silicon e Intel, no mesmo artigo de download' },
           { 'Opção': 'Privacidade', 'Onde obter': '[Declaração de privacidade da Excire](https://excire.com/en/datenschutzerklaerung/): cobre o site, não o comportamento do app' },
           { 'Opção': 'Código-fonte', 'Onde obter': 'Nenhum: software proprietário' },
         ],
-        note: 'Versão analisada: Excire Foto 2027, versão 5.0.2. O anúncio de lançamento informa um preço regular de US$ 249 e um preço promocional temporário de US$ 219 para novos clientes; a página da loja não mostra preço, então confirme o preço atual no checkout. Os preços no Brasil podem variar bastante devido a impostos de importação. O Excire Foto 2025 e versões anteriores continuam na loja.',
+        note: 'Versão analisada: Excire Foto 2027, 5.1.1. Preço: 229 € no checkout da Excire em 13 de dezembro de 2026; o [texto de lançamento](https://excire.com/en/excire-foto-2027-is-here/) informa US$ 249 como preço regular nos EUA. A [PhotoWorkout](https://www.photoworkout.com/?p=155339) informa upgrades por US$ 79 a partir do Excire Foto 2025 e US$ 99 a partir do 2024. Impostos e moeda variam conforme o país.',
       },
       requirements: {
         id: 'requirements',
@@ -1737,6 +1893,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Item': 'Espaço em disco', 'O que dizem as fontes': 'Cerca de 900 MB por 100.000 fotos para os bancos de dados e cerca de 25 GB para prévias em qualidade máxima com RAW' },
           { 'Item': 'GPU', 'O que dizem as fontes': 'Nenhum requisito de GPU é informado' },
           { 'Item': 'HEIC no Windows', 'O que dizem as fontes': 'Arquivos HEIC precisam das extensões HEIF e HEVC da Microsoft para serem exibidos' },
+          { 'Item': 'Idioma do app', 'O que dizem as fontes': 'Alemão e inglês (loja)' },
         ],
         note: 'Esses mínimos vêm da loja e da página do produto da Excire; a PromptQuorum não mediu o tempo de análise nem o uso de memória em nenhum hardware.',
       },
@@ -1769,7 +1926,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'key-features',
         title: 'Principais recursos',
         content: [
-          '**Tudo o que segue vem da página do produto, do anúncio de lançamento ou da comparação de versões da Excire; a PromptQuorum não testou nenhum item.**',
+          '**Tudo o que segue vem da página do produto, do anúncio de lançamento ou da comparação de versões da Excire; a PromptQuorum não testou nenhum item.** Os itens sobre vídeo e lugares vêm do texto de atualização de novembro.',
         ],
         items: [
           '**Busca.** Busca de conteúdo em texto livre, busca de imagens semelhantes, busca de pessoas, reconhecimento de cenas e objetos e uma barra combinada de busca e filtros.',
@@ -1778,6 +1935,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Seleção.** Verificação de nitidez, seleção inteligente, visão de comparação, grade 3×3 e focus peaking.',
           '**Biblioteca.** Coleções, avaliações, rótulos de cor, bandeiras, edição de metadados, mapa-múndi, gráfico de linha do tempo e suporte a RAW.',
           '**Compartilhamento.** Compartilhamento de coleções por Dropbox, Google Drive, Microsoft OneDrive e Nextcloud.',
+          '**Busca em vídeos.** Desde a 5.1, quadros de cada vídeo são indexados, o resultado abre no momento certo e um quadro pode ser salvo como foto.',
+          '**Nomes de lugares.** A geocodificação reversa adiciona cidade e país a partir do GPS do arquivo; não adivinha o local pela imagem.',
         ],
         note: 'A comparação de versões da Excire lista reconhecimento de texto, mapa e gráfico de linha do tempo como novidades do Excire Foto 2027, ausentes nas versões 2025 e 2024.',
       },
@@ -1792,6 +1951,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Pessoas.** Rostos são detectados e agrupados para que você pesquise e nomeie pessoas e grave nomes nos arquivos ao salvar os metadados.',
           '**Texto em imagens.** Novidade de 2027; fotos existentes precisam ser analisadas de novo antes de seu texto poder ser pesquisado.',
           '**Onde roda.** A Excire diz que todo o processamento acontece localmente no seu computador, sem dependência da nuvem, e que as fotos não são enviadas para análise.',
+          '**Vídeos.** A Excire escolhe quadros representativos para a busca por IA; você pode adicionar ou remover quadros sem alterar o arquivo.',
         ],
         note: 'Estas são declarações da própria Excire. A PromptQuorum não testou relevância da busca, precisão do agrupamento de rostos, reconhecimento de texto em outros idiomas nem velocidade.',
       },
@@ -1800,7 +1960,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Fluxo de dados e privacidade',
         content: [
           '**A página do produto da Excire diz "Everything runs locally, your photos stay on your computer" e "Excire Foto does not send any data to external parties".** No FAQ do produto, a Excire responde "No" à pergunta sobre fotos serem enviadas para análise e diz que não usa uma solução na nuvem.',
-          'Segundo as fontes, três coisas saem do computador. A ativação exige uma conta de usuário Excire e um código de ativação; a declaração de privacidade do site diz que os códigos são gerados pelo provedor 10Duke e que o cadastro armazena nome, e-mail, senha, um identificador de hardware, o nome do produto e um carimbo de data e hora. O checkout passa pela FastSpring. O compartilhamento via Dropbox, Google Drive, OneDrive ou Nextcloud envia as fotos compartilhadas a esses serviços quando você o usa. A declaração de privacidade cobre o site; ela não descreve verificações de atualização, relatórios de falha nem o comportamento de rede do programa após a ativação.',
+          'Segundo as fontes, três coisas saem para fora. A ativação exige conta Excire e código; a declaração de privacidade do site diz que o provedor 10Duke gera os códigos e que o registro processa dados como nome, e-mail, campos de endereço, senha, identificador de hardware, nome do produto e carimbo de data e hora. O pagamento passa pela FastSpring. Compartilhar por Dropbox, Google Drive, OneDrive ou Nextcloud envia as fotos compartilhadas a esses serviços quando você usa o recurso. A declaração cobre o site e não descreve verificações de atualização, relatórios de falha nem o comportamento de rede após a ativação.',
         ],
         callouts: [
           {
@@ -1822,11 +1982,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'who-should-not-use',
         title: 'O que não conseguimos verificar',
         items: [
-          '**Manutenção.** Os instaladores da 5.0.2 são de 15 de julho de 2026 e não há changelog; não está claro se há novas atualizações planejadas.',
+          '**Registro de mudanças.** A Excire publica textos sobre atualizações, mas não encontramos um registro datado da 5.1.1; a data vem dos instaladores.',
           '**Qualidade da IA.** Relevância da busca, agrupamento de rostos, reconhecimento de texto e velocidade não foram testados.',
           '**Uso offline.** Segundo o [artigo de ativação](https://support.excire.com/portal/en/kb/articles/how-do-i-activate-my-excire-software-after-purchase) da Excire, o código é inserido apenas uma vez e depois basta entrar na sua conta Excire (e permanecer conectado) para ativar o software; a Excire não diz se isso funciona sem conexão com a internet.',
-          '**Preço.** A página da loja não mostra preço; os valores vêm do anúncio de lançamento da Excire e podem ter mudado.',
-          '**Idiomas e GPU.** Os idiomas da interface e qualquer ganho com GPU não constam nas fontes lidas.',
+          '**Preço em outros lugares.** 229 € foi o que o checkout nos mostrou; país, impostos ou promoções podem mudar o valor.',
+          '**GPU e modelos de IA.** As fontes lidas não informam exigência nem ganho de GPU, nem nomes de modelos.',
         ],
       },
       vsAlternatives: {
@@ -1834,13 +1994,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         itemHeadings: true,
         title: 'Concorrentes e alternativas',
         content: [
-          'O diretório tem três ferramentas de biblioteca de fotos com análise; as três indicam licença AGPL-3.0, ao contrário do Excire Foto, de código fechado.',
+          'Immich, PhotoPrism e Ente Photos declaram licença AGPL-3.0; Mylio Photos e Tonfotos são de código fechado, como o Excire Foto.',
         ],
         columns: ['App', 'Plataformas', 'Preço / licença', 'Diferença principal'],
         rows: [
           { 'App': '[Immich](/pt/power-local-llm/immich-review)', 'Plataformas': 'Servidor (Docker), apps móveis, navegador', 'Preço / licença': 'Grátis / AGPL-3.0', 'Diferença principal': 'Servidor auto-hospedado com backup do celular; instalação via Docker, código aberto' },
           { 'App': '[PhotoPrism](/pt/power-local-llm/photoprism-review)', 'Plataformas': 'Servidor (Docker), navegador', 'Preço / licença': 'Community grátis / AGPL-3.0', 'Diferença principal': 'App web auto-hospedado com rótulos de IA integrados, não é um programa de desktop' },
           { 'App': '[Ente Photos](/pt/power-local-llm/ente-photos-review)', 'Plataformas': 'iOS, Android, desktop, web', 'Preço / licença': '10 GB grátis, planos pagos / AGPL-3.0', 'Diferença principal': 'Armazenamento criptografado na nuvem com IA no dispositivo; não é um gerenciador de biblioteca local' },
+          { 'App': '[Mylio Photos](/pt/power-local-llm/mylio-photos-review)', 'Plataformas': 'Windows, Mac, iOS, Android', 'Preço / licença': 'Download grátis, assinatura / código fechado', 'Diferença principal': 'Sincroniza uma biblioteca entre computadores e celulares' },
+          { 'App': '[Tonfotos](/pt/power-local-llm/tonfotos-review)', 'Plataformas': 'Windows, macOS, Linux', 'Preço / licença': 'Plano grátis ou licença única / código fechado', 'Diferença principal': 'Também no Linux; plano grátis limita pessoas marcadas' },
         ],
         note: 'Confirme o preço, a licença e as plataformas atuais de cada app na própria página.',
       },
@@ -1858,7 +2020,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Quanto custa o Excire Foto?',
-            a: 'A página da loja não mostra preço. O anúncio de lançamento da Excire de junho de 2026 informa um preço regular de US$ 249 e um preço promocional temporário de US$ 219; o teste é gratuito por 14 dias. Os preços no Brasil podem variar bastante devido a impostos de importação.',
+            a: '229 € no checkout da Excire em 13 de dezembro de 2026; a Excire informa US$ 249 como preço regular nos EUA. É compra única, com teste grátis de 14 dias.',
           },
           {
             q: 'Preciso pagar pelas atualizações?',
@@ -1870,7 +2032,31 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'O projeto ainda é mantido?',
-            a: 'Não está claro. Os instaladores da versão 5.0.2 foram modificados pela última vez em 15 de julho de 2026 e a Excire não publica changelog; trate-o como possivelmente abandonado e consulte o site de suporte antes de comprar.',
+            a: 'Sim, na última verificação: a Excire anunciou uma atualização gratuita em 9 de novembro de 2026, e os instaladores 5.1.1 são de 18 de novembro de 2026.',
+          },
+          {
+            q: 'Em quais idiomas o Excire Foto está disponível?',
+            a: 'A loja da Excire lista alemão e inglês para o Excire Foto 2027. Não há indicação de interface em português.',
+          },
+          {
+            q: 'O Excire Foto pesquisa vídeos?',
+            a: 'Sim, desde a atualização gratuita 5.1. Segundo a Excire, quadros de cada vídeo são indexados para busca por texto, pessoas, palavras-chave, semelhança e texto visível, e o vídeo abre no trecho encontrado. O PromptQuorum não testou.',
+          },
+          {
+            q: 'Quais são as desvantagens do Excire Foto?',
+            a: 'É de código fechado, exige conta e ativação, não é um editor de retoque, só tem alemão e inglês e versões principais são pagas. A Excire não informa o comportamento offline após a ativação.',
+          },
+          {
+            q: 'Quanto custa o upgrade do Excire Foto 2025?',
+            a: 'A PhotoWorkout informa US$ 79 a partir do Excire Foto 2025 e US$ 99 a partir do 2024. A loja da Excire envia o código de desconto a quem já pagou; confira o valor lá.',
+          },
+          {
+            q: 'Qual a diferença entre Excire Foto e Excire Search?',
+            a: 'O Excire Foto é um programa independente; o Excire Search é um plugin do Adobe Lightroom Classic. Segundo a Excire, os bancos de dados são separados e as fotos são analisadas em cada um.',
+          },
+          {
+            q: 'Existe versão gratuita do Excire Foto?',
+            a: 'A Excire não lista versão gratuita permanente, só um teste de 14 dias sem forma de pagamento, que pode ser repetido com a 5.1. Baixe os instaladores apenas da Excire.',
           },
         ],
       },
@@ -1878,19 +2064,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'Veredicto',
         content:
-          'O Excire Foto oferece, segundo o fabricante, busca por IA, busca de pessoas, reconhecimento de texto e seleção de imagens no seu próprio computador, com compra única e 14 dias de teste. Em contrapartida: é de código fechado, exige conta Excire e código de ativação, não informa o funcionamento offline após a ativação, as versões principais são atualizações pagas, a loja não mostra preço e os instaladores mais recentes são de 15 de julho de 2026, o que aciona um aviso de projeto desatualizado. Serve para fotógrafos de Windows 11 e macOS que valorizam uma ferramenta local sem assinatura e que farão o teste primeiro; quem precisa de uma solução mantida, de código aberto ou auto-hospedada deve procurar em outro lugar.',
+          'Segundo a fabricante, o Excire Foto oferece busca por IA, busca de pessoas, reconhecimento de texto, busca em vídeos e seleção no seu próprio computador, em compra única e com 14 dias de teste. Contra: código fechado, conta e código de ativação obrigatórios, comportamento offline não informado, interface só em alemão e inglês e versões principais pagas. Serve a fotógrafos no Windows 11 e macOS que querem uma ferramenta local sem assinatura e testam antes; quem precisa de código aberto ou hospedagem própria deve procurar outra.',
       },
       sources: {
         id: 'sources',
         title: 'Fontes',
         items: [
-          '[Página do produto Excire Foto](https://excire.com/en/excire-foto/) — recursos, declarações sobre processamento local, ativação e política de atualizações, consultada em 28 de outubro de 2026.',
-          '[Loja da Excire](https://excire.com/en/shop/) — requisitos de sistema e modelos de compra, consultada em 28 de outubro de 2026.',
-          '[Página de teste da Excire](https://excire.com/en/trial/) — condições do teste de 14 dias, consultada em 28 de outubro de 2026.',
-          '[Anúncio de lançamento do Excire Foto 2027](https://excire.com/en/excire-foto-2027-is-here/) — data de lançamento, novidades e preço de tabela, publicado em 15 de junho de 2026.',
-          '[Notícias da Excire](https://excire.com/en/news/) — entradas sobre prêmios, consultadas em 28 de outubro de 2026.',
-          '[Artigo de download do suporte da Excire](https://support.excire.com/portal/en/kb/articles/download-excire-foto-2027-16-6-2026) — versão 5.0.2 e instaladores, consultado em 28 de outubro de 2026.',
-          '[Declaração de privacidade da Excire](https://excire.com/en/datenschutzerklaerung/) — tratamento de dados do site, provedor de ativação e checkout, consultada em 28 de outubro de 2026.',
+          '[Página do Excire Foto](https://excire.com/en/excire-foto/) — recursos, processamento local, ativação e política de upgrade.',
+          '[Loja da Excire](https://excire.com/en/shop/) — versão atual, idiomas, requisitos e checkout.',
+          '[Página de teste da Excire](https://excire.com/en/trial/) — condições do teste de 14 dias.',
+          '[Texto de lançamento do Excire Foto 2027](https://excire.com/en/excire-foto-2027-is-here/) — data e preço regular, 15 de junho de 2026.',
+          '[Texto da atualização da Excire](https://excire.com/en/excire-foto-2027-video-search-reverse-geocoding-update/) — busca em vídeos e geocodificação reversa, 9 de novembro de 2026.',
+          '[Notícias da Excire](https://excire.com/en/news/) — atualizações e prêmios.',
+          '[Artigo de download do suporte da Excire](https://support.excire.com/portal/en/kb/articles/download-excire-foto-2027-16-6-2026) — versão 5.1.1 e instaladores.',
+          '[Declaração de privacidade da Excire](https://excire.com/en/datenschutzerklaerung/) — dados do site, provedor de ativação e pagamento.',
+          '[Análise da PhotoWorkout](https://www.photoworkout.com/?p=155339) — fonte terceira dos preços de upgrade.',
         ],
       },
       relatedReading: {
@@ -1910,21 +2098,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-28',
-    dateModified: '2026-10-28',
+    dateModified: '2026-12-13',
     next_refresh_due: '2027-04-28',
     theme: 'Image & Video Generation',
     heroImage: '/images/excire-foto-review-hero-ar.webp',
     title: 'مراجعة Excire Foto: مدير صور بذكاء اصطناعي محلي',
     seoTitle: 'مراجعة Excire Foto: مدير صور بذكاء اصطناعي محلي',
     intro:
-      'Excire Foto برنامج مغلق المصدر لإدارة الصور والفيديو على Windows وmacOS، ويعمل بحثه بالذكاء الاصطناعي والبحث عن الأشخاص والتعرف على النص وانتقاء الصور على حاسوبك الخاص بحسب الشركة الألمانية المطوّرة. يُباع بدفعة واحدة ويتطلب حساب Excire ورمز تفعيل. تعكس هذه المراجعة موقع Excire ومتجرها وصفحة التجربة ومقالات الدعم وبيان الخصوصية كما جرى التحقق منها في 28 أكتوبر 2026؛ والإصدار الحالي هو Excire Foto 2027، الإصدار 5.0.2.',
+      'Excire Foto برنامج مغلق المصدر لإدارة الصور والفيديو على Windows وmacOS، وتقول الشركة الألمانية المطوّرة إن البحث بالذكاء الاصطناعي والبحث عن الأشخاص والتعرف على النص وانتقاء الصور تعمل على حاسوبك. يُباع بشراء لمرة واحدة ويتطلب حساب Excire ورمز تفعيل. الإصدار الحالي Excire Foto 2027 رقم 5.1.1، وملفات التثبيت مؤرخة 18 نوفمبر 2026. تستند هذه المراجعة إلى المعلومات التي تنشرها الشركة.',
     metaDescription:
       'مراجعة Excire Foto: مدير صور لـWindows وMac يعمل بحثه بالذكاء الاصطناعي وتعرفه على النص محليًا بحسب الشركة. شراء مرة واحدة وتجربة 14 يومًا.',
     twitterDescription:
-      'مراجعة Excire Foto: برنامج لإدارة الصور بدفعة واحدة على Windows وMac يعمل بحثه بالذكاء الاصطناعي وانتقاء الصور محليًا بحسب الشركة. المتطلبات والتفعيل والخصوصية وسبب تحذير توقف التحديثات.',
+      'مراجعة Excire Foto: برنامج صور وفيديو بشراء لمرة واحدة على Windows وMac مع بحث محلي بالذكاء الاصطناعي بحسب المطوّر. البحث في الفيديو في 5.1 والسعر والمتطلبات والخصوصية.',
     audience:
       'المصورون على Windows أو Mac الذين يريدون البحث بالذكاء الاصطناعي وانتقاء الصور دون رفع مكتبتهم إلى خدمة سحابية، ويحتاجون إلى معرفة ما تؤكده المصادر وما يتطلبه التفعيل وهل ما زال المنتج يُحدَّث.',
-    readTime: '8 دقائق للقراءة',
+    readTime: 'قراءة 9 دقائق',
     educationalLevel: 'Beginner',
     affiliateDisclosure: false,
     primaryTerm: 'مراجعة Excire Foto',
@@ -1939,20 +2127,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: [],
     current_hardware_mentioned: ['Apple silicon'],
     leadAnswerBlock:
-      '**تحذير: أحدث ملفات تثبيت Excire Foto 2027 (الإصدار 5.0.2) تعود إلى 15 يوليو 2026 ولا تنشر Excire سجل تغييرات، أي أن المنتج لم يُظهر تحديثًا منذ أكثر من ثلاثة أشهر وقد يكون متوقفًا عن الصيانة — تحقق قبل الاعتماد عليه.** **Excire Foto برنامج مغلق المصدر لإدارة الصور والفيديو على Windows 11 وmacOS 12 أو أحدث، وهو يحلل مكتبتك محليًا بحسب Excire عبر البحث بالذكاء الاصطناعي والبحث عن الأشخاص والتعرف على النص وانتقاء الصور.** يُشترى مرة واحدة وتتوفر له تجربة 14 يومًا، ويتطلب حساب Excire ورمز تفعيل.',
+      '**Excire Foto برنامج مغلق المصدر لإدارة الصور والفيديو على Windows 11 وmacOS 12 أو أحدث، وبحسب Excire فإنه يحلّل مكتبتك محليًا بالبحث بالذكاء الاصطناعي والبحث عن الأشخاص والتعرف على النص وانتقاء الصور.** شراؤه لمرة واحدة (229 يورو في صفحة الدفع لدى Excire يوم 13 ديسمبر 2026، والسعر المعلن بالدولار 249)، مع تجربة 14 يومًا، ويتطلب حساب Excire ورمز تفعيل. وأضاف التحديث المجاني 5.1 البحث داخل الفيديو.',
     quickAnswerTop: {
       ar: {
         question: 'هل يُبقي Excire Foto صورك على حاسوبك الخاص؟',
         answer:
           'بحسب Excire نعم: تقول صفحة المنتج "Everything runs locally, your photos stay on your computer" وإنه لا تُرسل بيانات إلى أطراف خارجية. يتطلب التفعيل حساب Excire ورمزًا، والمشاركة السحابية ميزة اختيارية منفصلة، ولا تذكر Excire هل يعمل التطبيق دون اتصال بعد التفعيل. لم تفحص PromptQuorum حركة الشبكة.',
         bullets: [
-          'مغلق المصدر وشراء مرة واحدة دون اشتراك؛ لا تعرض صفحة المتجر سعرًا، ويذكر إعلان إطلاق Excire سعرًا معلنًا قدره $249.',
+          'مغلق المصدر، شراء لمرة واحدة بلا اشتراك؛ 229 يورو في صفحة الدفع يوم 13 ديسمبر 2026 و249 دولارًا سعرًا معلنًا بحسب Excire.',
           'Windows 11 (x86، 64 بت) وmacOS 12 أو أحدث، بمعالجات Apple silicon وIntel؛ الحد الأدنى 8 GB من الذاكرة والموصى به 16 GB.',
-          'الميزات: بحث بنص حر، والبحث عن الأشخاص، والتعرف على المشاهد والأجسام، والتعرف على النص، وكلمات مفتاحية تلقائية، والبحث عن المكررات، وانتقاء الصور.',
+          'المزايا: بحث حر وعن الأشخاص والنص، وكلمات مفتاحية، وكشف المكررات، وانتقاء الصور، ومنذ 5.1 البحث داخل الفيديو.',
           'تجربة 14 يومًا دون وسيلة دفع؛ والإصدار الرئيسي الجديد ترقية مدفوعة بخصم.',
-          'أحدث ملفات التثبيت تعود إلى 15 يوليو 2026: ينطبق تحذير المشروع غير المحدَّث.',
+          'الإصدار الحالي 5.1.1، وملفات التثبيت بتاريخ 18 نوفمبر 2026؛ الواجهة بالألمانية والإنجليزية.',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -1988,20 +2176,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          'الصيانة: عُدّلت ملفات تثبيت الإصدار 5.0.2 على excire.com آخر مرة في 15 يوليو 2026 ولا يوجد سجل تغييرات، لذا ينطبق تحذير المشروع غير المحدَّث.',
+          'الصيانة: أعلنت Excire تحديثًا مجانيًا كبيرًا في 9 نوفمبر 2026، وملفات تثبيت 5.1.1 بتاريخ 18 نوفمبر 2026.',
           'الجهة المطوّرة: شركة Pattern Recognition Company GmbH في لوبيك بألمانيا وتعمل باسم Excire؛ وصدر المنتج باسم Excire Foto 2027 في 16 يونيو 2026.',
           'الإعداد: ملف تثبيت عادي لنظام Windows أو macOS، ثم التفعيل بحساب Excire ورمز التفعيل أو استخدام تجربة 14 يومًا.',
-          'التكلفة: شراء مرة واحدة؛ يذكر إعلان إطلاق Excire مبلغ $249، والإصدارات الرئيسية ترقيات مدفوعة بخصم.',
+          'التكلفة: شراء لمرة واحدة، 229 يورو في صفحة الدفع يوم 13 ديسمبر 2026 (249 دولارًا سعرًا معلنًا)؛ والإصدارات الرئيسية ترقيات مدفوعة بخصم.',
           'النطاق: إدارة الصور والفيديو مع بحث بالذكاء الاصطناعي وانتقاء للصور؛ لا توجد محادثة ولا مساعد بنموذج لغوي.',
         ],
         callouts: [
           {
-            type: 'warning',
-            text: 'تحذير المشروع غير المحدَّث: ملفات تثبيت الإصدار 5.0.2 تعود إلى 15 يوليو 2026 ولا تنشر Excire ملاحظات إصدار، أي أن التطبيق لم يُظهر تحديثًا منذ أكثر من ثلاثة أشهر. قد يكون متوقفًا عن الصيانة؛ تأكد من أنه يعمل على نظام التشغيل لديك قبل الشراء.',
+            type: 'note',
+            text: 'جديد [التحديث المجاني 5.1](https://excire.com/en/excire-foto-2027-video-search-reverse-geocoding-update/): البحث في الفيديو حسب المحتوى، وفتح النتيجة عند اللحظة المطابقة، وحفظ لقطة كصورة، وتحويل بيانات GPS إلى اسم المدينة والبلد.',
           },
           {
             type: 'note',
-            text: 'تستند هذه المراجعة إلى موقع Excire ومتجرها وصفحة التجربة ومقالات الدعم وبيان الخصوصية، كما جرى التحقق منها في 28 أكتوبر 2026. لم تثبّت PromptQuorum برنامج Excire Foto، لذا لم تُقيَّم جودة البحث والسرعة والدقة.',
+            text: 'تستند هذه المراجعة إلى موقع Excire ومتجرها وصفحة التجربة ومنشورات التحديث ومقالات الدعم وبيان الخصوصية. لم يثبّت PromptQuorum برنامج Excire Foto، لذا لا يقيّم جودة البحث أو السرعة أو الدقة.',
           },
         ],
       },
@@ -2010,7 +2198,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'ما هو Excire Foto؟',
         content: [
           '**Excire Foto برنامج مستقل لإدارة الصور والفيديو على Windows وmacOS يضيف بحثًا بالذكاء الاصطناعي وأدوات انتقاء إلى مكتبة صور محلية.** تقول Excire إن كل شيء يعمل على حاسوبك وإن البرنامج لا يرسل بيانات إلى أطراف خارجية. أُعلن عن Excire Foto 2027 في 15 يونيو 2026 وهو متاح منذ 16 يونيو 2026.',
-          'الجهة المطوّرة هي Pattern Recognition Company GmbH في لوبيك. وتبيع Excire أيضًا Excire Search وهو إضافة منفصلة لبرنامج Adobe Lightroom Classic، ونسخة Excire Foto Office Edition لنظام Windows 11 بالاشتراك؛ وتتناول هذه المراجعة المنتج الموجّه للأفراد Excire Foto 2027. تعرض صفحة أخبار Excire مدخلًا عن جائزة TIPA World Award بتاريخ 17 أبريل 2026 ومدخلًا عن جائزة EISA بتاريخ 18 سبتمبر 2026؛ ولم تتحقق PromptQuorum من هذه الجوائز لدى الجهات المانحة.',
+          'المطوّر هو Pattern Recognition Company GmbH في لوبيك بألمانيا. تبيع Excire أيضًا Excire Search، وهي إضافة منفصلة لـ Adobe Lightroom Classic، ونسخة Excire Foto Office Edition لنظام Windows 11 بالاشتراك؛ وتتناول هذه المراجعة المنتج الموجّه للأفراد Excire Foto 2027. في 9 نوفمبر 2026 أعلنت Excire تحديثًا مجانيًا كبيرًا لمالكي Excire Foto 2027. وتذكر صفحة أخبارها جائزة TIPA World بتاريخ 17 أبريل 2026 وجائزة EISA بتاريخ 18 سبتمبر 2026؛ ولم يتحقق PromptQuorum منهما لدى الجهات المانحة.',
         ],
       },
       getIt: {
@@ -2023,13 +2211,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { 'الخيار': 'صفحة المنتج', 'مصدر الحصول عليه': '[excire.com/en/excire-foto](https://excire.com/en/excire-foto/)' },
           { 'الخيار': 'تجربة مجانية', 'مصدر الحصول عليه': '[تجربة 14 يومًا](https://excire.com/en/trial/)، دون وسيلة دفع' },
-          { 'الخيار': 'الشراء', 'مصدر الحصول عليه': '[متجر Excire](https://excire.com/en/shop/): شراء مرة واحدة؛ لا تعرض الصفحة سعرًا' },
+          { 'الخيار': 'الشراء', 'مصدر الحصول عليه': '[متجر Excire](https://excire.com/en/shop/): شراء لمرة واحدة؛ أظهرت صفحة الدفع 229 يورو يوم 13 ديسمبر 2026' },
           { 'الخيار': 'Windows', 'مصدر الحصول عليه': 'ملف تثبيت .exe لنظام Windows 11، رابطه في [مقال التنزيل](https://support.excire.com/portal/en/kb/articles/download-excire-foto-2027-16-6-2026)' },
           { 'الخيار': 'Mac', 'مصدر الحصول عليه': 'ملفا .dmg منفصلان لـ Apple silicon وIntel في مقال التنزيل نفسه' },
           { 'الخيار': 'الخصوصية', 'مصدر الحصول عليه': '[بيان خصوصية Excire](https://excire.com/en/datenschutzerklaerung/): يغطي الموقع لا سلوك التطبيق' },
           { 'الخيار': 'الشفرة المصدرية', 'مصدر الحصول عليه': 'لا توجد: برنامج احتكاري' },
         ],
-        note: 'الإصدار الذي رُوجع: Excire Foto 2027، الإصدار 5.0.2. يذكر إعلان الإطلاق سعرًا اعتياديًا قدره $249 وسعر إطلاق محدود المدة قدره $219 للعملاء الجدد؛ ولا تعرض صفحة المتجر سعرًا، فتأكد من السعر الحالي عند الدفع. وقد تختلف الأسعار في بلدك حسب السوق والضرائب. ما زال Excire Foto 2025 والإصدارات الأقدم مدرجة في المتجر.',
+        note: 'الإصدار المُراجَع: Excire Foto 2027 رقم 5.1.1. السعر: 229 يورو في صفحة الدفع يوم 13 ديسمبر 2026؛ ويذكر [منشور الإطلاق](https://excire.com/en/excire-foto-2027-is-here/) 249 دولارًا سعرًا عاديًا في الولايات المتحدة. ويذكر [PhotoWorkout](https://www.photoworkout.com/?p=155339) أن الترقية من Excire Foto 2025 بسعر 79 دولارًا ومن 2024 بسعر 99 دولارًا. قد تختلف الضرائب والعملة حسب البلد.',
       },
       requirements: {
         id: 'requirements',
@@ -2047,6 +2235,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'البند': 'مساحة القرص', 'ما تقوله المصادر': 'نحو 900 MB لكل 100,000 صورة لقواعد البيانات، ونحو 25 GB للمعاينات بأعلى جودة مع ملفات RAW' },
           { 'البند': 'GPU', 'ما تقوله المصادر': 'لا يُذكر أي شرط لبطاقة الرسوميات' },
           { 'البند': 'HEIC على Windows', 'ما تقوله المصادر': 'تحتاج ملفات HEIC إلى امتدادي HEIF وHEVC من Microsoft لعرضها' },
+          { 'البند': 'لغة البرنامج', 'ما تقوله المصادر': 'الألمانية والإنجليزية (صفحة المتجر)' },
         ],
         note: 'هذه الحدود الدنيا من متجر Excire وصفحة منتجها؛ ولم تقِس PromptQuorum زمن التحليل أو استهلاك الذاكرة على أي جهاز.',
       },
@@ -2079,7 +2268,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'key-features',
         title: 'الميزات الرئيسية',
         content: [
-          '**كل ما يلي من صفحة منتج Excire أو إعلان الإطلاق أو مقارنة الإصدارات؛ ولم تختبر PromptQuorum أيًّا منه.**',
+          '**كل ما يلي من صفحة منتج Excire أو إعلان الإطلاق أو مقارنة الإصدارات؛ ولم تختبر PromptQuorum أيًّا منه.** أما بندا الفيديو وأسماء الأماكن فمن منشور تحديث نوفمبر.',
         ],
         items: [
           '**البحث.** بحث بنص حر في المحتوى، والبحث عن صور مشابهة، والبحث عن الأشخاص، والتعرف على المشاهد والأجسام، وشريط موحّد للبحث والتصفية.',
@@ -2088,6 +2277,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**الانتقاء.** فحص الحدّة، وتحديد ذكي، وعرض مسح للمقارنة، وشبكة 3×3، وتمييز التركيز (focus peaking).',
           '**المكتبة.** مجموعات وتقييمات وتسميات لونية وأعلام وتحرير البيانات الوصفية وخريطة العالم ومخطط زمني ودعم RAW.',
           '**المشاركة.** مشاركة المجموعات عبر Dropbox وGoogle Drive وMicrosoft OneDrive وNextcloud.',
+          '**البحث في الفيديو.** منذ 5.1 تُفهرس لقطات من كل فيديو، وتُفتح النتيجة عند اللحظة المطابقة، ويمكن حفظ اللقطة صورةً.',
+          '**أسماء الأماكن.** يضيف الترميز الجغرافي العكسي المدينة والبلد من بيانات GPS الموجودة في الملف، ولا يخمّن المكان من الصورة.',
         ],
         note: 'تعدّ مقارنة الإصدارات لدى Excire التعرف على النص وعرض الخريطة والمخطط الزمني جديدةً في Excire Foto 2027 وغير موجودة في إصداري 2025 و2024.',
       },
@@ -2102,6 +2293,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**الأشخاص.** تُكتشف الوجوه وتُجمَّع لتبحث عن الأشخاص وتسمّيهم، وتكتب أسماء الأشخاص في الملفات عند حفظ البيانات الوصفية.',
           '**النص في الصور.** جديد في 2027؛ وتحتاج الصور الموجودة إلى تحليل جديد قبل أن يصبح نصها قابلًا للبحث.',
           '**أين يعمل.** تقول Excire إن المعالجة كلها تجري محليًا على حاسوبك دون اعتماد على السحابة، وإن الصور لا تُرفع للتحليل.',
+          '**الفيديو.** تختار Excire لقطات ممثِّلة للبحث بالذكاء الاصطناعي؛ ويمكنك إضافتها أو حذفها دون تغيير ملف الفيديو.',
         ],
         note: 'هذه أقوال Excire نفسها. لم تختبر PromptQuorum صلة نتائج البحث ولا دقة تجميع الوجوه ولا التعرف على النص بلغات أخرى ولا السرعة.',
       },
@@ -2110,7 +2302,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'تدفق البيانات والخصوصية',
         content: [
           '**تقول صفحة منتج Excire "Everything runs locally, your photos stay on your computer" و"Excire Foto does not send any data to external parties".** وفي الأسئلة الشائعة للمنتج تجيب Excire بـ "No" عن سؤال رفع الصور للتحليل وتقول إنها لا تستخدم حلًا سحابيًا.',
-          'بحسب المصادر، تخرج ثلاثة أشياء إلى الخارج. يتطلب التفعيل حساب مستخدم Excire ورمز تفعيل؛ ويقول بيان خصوصية الموقع إن رموز التفعيل يولّدها المزوّد 10Duke وإن التسجيل يخزّن الاسم وعنوان البريد الإلكتروني وكلمة المرور ومعرّف الجهاز واسم المنتج وطابعًا زمنيًا. ويجري الدفع عبر FastSpring. وتُرسل المشاركة عبر Dropbox أو Google Drive أو OneDrive أو Nextcloud الصور المشاركة إلى تلك الخدمات عند استخدامها. ويغطي بيان الخصوصية الموقع، ولا يصف فحوصات التحديث ولا تقارير الأعطال ولا سلوك البرنامج على الشبكة بعد التفعيل.',
+          'بحسب المصادر، تخرج ثلاثة أمور إلى الشبكة. يتطلب التفعيل حساب Excire ورمزًا؛ ويذكر بيان خصوصية الموقع أن المزوّد 10Duke يُنشئ رموز التفعيل، وأن التسجيل يعالج بيانات منها الاسم والبريد الإلكتروني وحقول العنوان وكلمة المرور ومعرّف العتاد واسم المنتج والطابع الزمني. ويتم الدفع عبر FastSpring. وعند استخدام المشاركة عبر Dropbox أو Google Drive أو OneDrive أو Nextcloud تُرسل الصور المشاركة إلى تلك الخدمات. يغطي البيان الموقع، ولا يصف فحص التحديثات أو تقارير الأعطال أو سلوك البرنامج على الشبكة بعد التفعيل.',
         ],
         callouts: [
           {
@@ -2132,11 +2324,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'who-should-not-use',
         title: 'ما لم نتمكن من التحقق منه',
         items: [
-          '**الصيانة.** ملفات تثبيت 5.0.2 تعود إلى 15 يوليو 2026 ولا يوجد سجل تغييرات، ومن غير الواضح هل هناك تحديثات أخرى مخططة.',
+          '**سجل التغييرات.** تنشر Excire منشورات عن التحديثات، لكننا لم نجد سجلًا مؤرخًا للإصدار 5.1.1؛ والتاريخ مأخوذ من ملفات التثبيت.',
           '**جودة الذكاء الاصطناعي.** لم تُختبر صلة نتائج البحث ولا تجميع الوجوه ولا التعرف على النص ولا السرعة.',
           '**الاستخدام دون اتصال.** بحسب [مقال التفعيل](https://support.excire.com/portal/en/kb/articles/how-do-i-activate-my-excire-software-after-purchase) لدى Excire، يُدخَل الرمز مرة واحدة فقط ثم يكفي تسجيل الدخول إلى حساب Excire (مع البقاء مسجلًا) لتفعيل البرنامج؛ ولا تذكر Excire هل يعمل ذلك دون اتصال بالإنترنت.',
-          '**السعر.** لا تعرض صفحة المتجر سعرًا؛ والأرقام من إعلان إطلاق Excire وقد تكون تغيّرت.',
-          '**اللغات وبطاقة الرسوميات.** لغات واجهة التطبيق وأي فائدة من GPU غير مذكورة في المصادر التي قُرئت.',
+          '**السعر في أماكن أخرى.** 229 يورو هو ما عرضته لنا صفحة الدفع؛ وقد يتغير بالبلد أو الضرائب أو العروض.',
+          '**المعالج الرسومي ونماذج الذكاء الاصطناعي.** لا تذكر المصادر المقروءة اشتراط GPU أو فائدته ولا أسماء النماذج.',
         ],
       },
       vsAlternatives: {
@@ -2144,13 +2336,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         itemHeadings: true,
         title: 'المنافسون والبدائل',
         content: [
-          'يضم الدليل ثلاث أدوات لمكتبات الصور لها مراجعات، وكلها تذكر ترخيص AGPL-3.0 بخلاف Excire Foto المغلق المصدر.',
+          'تذكر Immich وPhotoPrism وEnte Photos رخصة AGPL-3.0؛ أما Mylio Photos وTonfotos فمغلقا المصدر مثل Excire Foto.',
         ],
         columns: ['التطبيق', 'المنصات', 'السعر / الرخصة', 'الفرق الأبرز'],
         rows: [
           { 'التطبيق': '[Immich](/ar/power-local-llm/immich-review)', 'المنصات': 'خادم (Docker) وتطبيقات هاتف ومتصفح', 'السعر / الرخصة': 'مجاني / AGPL-3.0', 'الفرق الأبرز': 'خادم ذاتي الاستضافة مع نسخ احتياطي من الهاتف؛ يتطلب Docker ومفتوح المصدر' },
           { 'التطبيق': '[PhotoPrism](/ar/power-local-llm/photoprism-review)', 'المنصات': 'خادم (Docker) ومتصفح', 'السعر / الرخصة': 'Community مجاني / AGPL-3.0', 'الفرق الأبرز': 'تطبيق ويب ذاتي الاستضافة بتسميات ذكاء اصطناعي مدمجة، وليس برنامج سطح مكتب' },
           { 'التطبيق': '[Ente Photos](/ar/power-local-llm/ente-photos-review)', 'المنصات': 'iOS وAndroid وسطح المكتب والويب', 'السعر / الرخصة': '10 GB مجانًا وخطط مدفوعة / AGPL-3.0', 'الفرق الأبرز': 'تخزين سحابي مشفّر مع ذكاء اصطناعي على الجهاز؛ وليس مدير مكتبة محلية' },
+          { 'التطبيق': '[Mylio Photos](/ar/power-local-llm/mylio-photos-review)', 'المنصات': 'Windows وMac وiOS وAndroid', 'السعر / الرخصة': 'تنزيل مجاني واشتراك مدفوع / مغلق المصدر', 'الفرق الأبرز': 'يزامن مكتبة واحدة بين الحواسيب والهواتف' },
+          { 'التطبيق': '[Tonfotos](/ar/power-local-llm/tonfotos-review)', 'المنصات': 'Windows وmacOS وLinux', 'السعر / الرخصة': 'فئة مجانية أو رخصة لمرة واحدة / مغلق المصدر', 'الفرق الأبرز': 'يعمل على Linux؛ المجانية تقيّد عدد الأشخاص' },
         ],
         note: 'تأكد من السعر والرخصة والمنصات الحالية لكل تطبيق في صفحته الخاصة.',
       },
@@ -2168,7 +2362,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'كم يكلف Excire Foto؟',
-            a: 'لا تعرض صفحة المتجر سعرًا. يذكر إعلان إطلاق Excire في يونيو 2026 سعرًا اعتياديًا قدره $249 وسعر إطلاق محدود المدة قدره $219؛ والتجربة مجانية لمدة 14 يومًا. وقد تختلف الأسعار في بلدك حسب السوق والضرائب.',
+            a: '229 يورو في صفحة الدفع لدى Excire يوم 13 ديسمبر 2026، وتذكر Excire 249 دولارًا سعرًا عاديًا في الولايات المتحدة. الشراء لمرة واحدة والتجربة مجانية 14 يومًا.',
           },
           {
             q: 'هل أدفع مقابل التحديثات؟',
@@ -2180,7 +2374,31 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'هل ما زال المشروع تحت الصيانة؟',
-            a: 'غير واضح. عُدّلت ملفات تثبيت الإصدار 5.0.2 آخر مرة في 15 يوليو 2026 ولا تنشر Excire سجل تغييرات؛ فعامله على أنه قد يكون متوقفًا عن الصيانة وراجع موقع الدعم قبل الشراء.',
+            a: 'نعم بحسب آخر تحقق: أعلنت Excire تحديثًا مجانيًا في 9 نوفمبر 2026، وملفات تثبيت 5.1.1 بتاريخ 18 نوفمبر 2026.',
+          },
+          {
+            q: 'ما اللغات التي يدعمها Excire Foto؟',
+            a: 'تذكر صفحة المتجر الألمانية والإنجليزية لغتَي Excire Foto 2027، ولا تُدرج واجهة عربية.',
+          },
+          {
+            q: 'هل يبحث Excire Foto في الفيديو؟',
+            a: 'نعم منذ التحديث المجاني 5.1. تقول Excire إنها تفهرس لقطات من كل فيديو للبحث بالنص والأشخاص والكلمات المفتاحية والتشابه والنص الظاهر، وتفتح الفيديو عند موضع النتيجة. لم يختبر PromptQuorum ذلك.',
+          },
+          {
+            q: 'ما عيوب Excire Foto؟',
+            a: 'مغلق المصدر، ويتطلب حسابًا وتفعيلًا، وليس محررًا لتنقيح الصور، ولا تتوفر واجهته إلا بالألمانية والإنجليزية، والإصدارات الرئيسية مدفوعة. ولا تذكر Excire سلوكه دون اتصال بعد التفعيل.',
+          },
+          {
+            q: 'كم تكلفة الترقية من Excire Foto 2025؟',
+            a: 'يذكر PhotoWorkout أنها 79 دولارًا من 2025 و99 دولارًا من 2024. ويحصل العملاء السابقون على رمز الخصم عبر متجر Excire؛ تحقق من المبلغ هناك.',
+          },
+          {
+            q: 'ما الفرق بين Excire Foto وExcire Search؟',
+            a: 'Excire Foto برنامج مستقل، وExcire Search إضافة لـ Adobe Lightroom Classic. وتقول Excire إن قاعدتَي البيانات منفصلتان، فيجب تحليل الصور في كل منهما.',
+          },
+          {
+            q: 'هل توجد نسخة مجانية من Excire Foto؟',
+            a: 'لا تعرض Excire نسخة مجانية دائمة، بل تجربة 14 يومًا دون وسيلة دفع، ويمكن تكرارها مع 5.1 بحسب Excire. نزّل ملفات التثبيت من Excire فقط.',
           },
         ],
       },
@@ -2188,19 +2406,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'الخلاصة',
         content:
-          'يقدّم Excire Foto بحسب الشركة المطوّرة بحثًا بالذكاء الاصطناعي وبحثًا عن الأشخاص وتعرفًا على النص وانتقاءً للصور على حاسوبك الخاص، بشراء مرة واحدة وتجربة 14 يومًا. في المقابل: هو مغلق المصدر، ويتطلب حساب Excire ورمز تفعيل، ولم يُذكر سلوكه دون اتصال بعد التفعيل، والإصدارات الرئيسية ترقيات مدفوعة، ولا تعرض صفحة المتجر سعرًا، وأحدث ملفات التثبيت تعود إلى 15 يوليو 2026، ما يفعّل تحذير المشروع غير المحدَّث. يناسب مصوري Windows 11 وmacOS الذين يقدّرون أداة محلية بلا اشتراك وسيبدؤون بالتجربة؛ ومن يحتاج حلًا مُصانًا أو مفتوح المصدر أو ذاتي الاستضافة فعليه البحث في مكان آخر.',
+          'يقدّم Excire Foto، بحسب مطوّره، البحث بالذكاء الاصطناعي وعن الأشخاص والتعرف على النص والبحث في الفيديو وانتقاء الصور على حاسوبك، بشراء لمرة واحدة وتجربة 14 يومًا. في المقابل: مغلق المصدر، ويشترط حسابًا ورمز تفعيل، وسلوكه دون اتصال غير مذكور، والواجهة بالألمانية أو الإنجليزية فقط، والإصدارات الرئيسية مدفوعة. يناسب المصورين على Windows 11 وmacOS الذين يريدون أداة محلية بلا اشتراك ويجرّبونها أولًا؛ ومن يحتاج إلى حل مفتوح المصدر أو مستضاف ذاتيًا فليبحث عن غيره.',
       },
       sources: {
         id: 'sources',
         title: 'المصادر',
         items: [
-          '[صفحة منتج Excire Foto](https://excire.com/en/excire-foto/) — الميزات وأقوال المعالجة المحلية والتفعيل وسياسة الترقية، تم التحقق في 28 أكتوبر 2026.',
-          '[متجر Excire](https://excire.com/en/shop/) — متطلبات النظام ونماذج الشراء، تم التحقق في 28 أكتوبر 2026.',
-          '[صفحة تجربة Excire](https://excire.com/en/trial/) — شروط تجربة 14 يومًا، تم التحقق في 28 أكتوبر 2026.',
-          '[إعلان إطلاق Excire Foto 2027](https://excire.com/en/excire-foto-2027-is-here/) — تاريخ الإصدار والميزات الجديدة والسعر المعلن، نُشر في 15 يونيو 2026.',
-          '[أخبار Excire](https://excire.com/en/news/) — مداخل الجوائز، تم التحقق في 28 أكتوبر 2026.',
-          '[مقال التنزيل في دعم Excire](https://support.excire.com/portal/en/kb/articles/download-excire-foto-2027-16-6-2026) — الإصدار 5.0.2 وملفات التثبيت، تم التحقق في 28 أكتوبر 2026.',
-          '[بيان خصوصية Excire](https://excire.com/en/datenschutzerklaerung/) — معالجة بيانات الموقع ومزوّد التفعيل والدفع، تم التحقق في 28 أكتوبر 2026.',
+          '[صفحة منتج Excire Foto](https://excire.com/en/excire-foto/) — المزايا والمعالجة المحلية والتفعيل وسياسة الترقية.',
+          '[متجر Excire](https://excire.com/en/shop/) — الإصدار الحالي واللغات والمتطلبات والدفع.',
+          '[صفحة تجربة Excire](https://excire.com/en/trial/) — شروط التجربة لمدة 14 يومًا.',
+          '[منشور إطلاق Excire Foto 2027](https://excire.com/en/excire-foto-2027-is-here/) — تاريخ الإصدار والسعر العادي، 15 يونيو 2026.',
+          '[منشور تحديث Excire](https://excire.com/en/excire-foto-2027-video-search-reverse-geocoding-update/) — البحث في الفيديو والترميز الجغرافي العكسي، 9 نوفمبر 2026.',
+          '[أخبار Excire](https://excire.com/en/news/) — التحديثات والجوائز.',
+          '[مقال التنزيل في دعم Excire](https://support.excire.com/portal/en/kb/articles/download-excire-foto-2027-16-6-2026) — الإصدار 5.1.1 وملفات التثبيت.',
+          '[بيان خصوصية Excire](https://excire.com/en/datenschutzerklaerung/) — بيانات الموقع ومزوّد التفعيل والدفع.',
+          '[مراجعة PhotoWorkout](https://www.photoworkout.com/?p=155339) — مصدر خارجي لأسعار الترقية.',
         ],
       },
       relatedReading: {
@@ -2220,21 +2440,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-28',
-    dateModified: '2026-10-28',
+    dateModified: '2026-12-13',
     next_refresh_due: '2027-04-28',
     theme: 'Image & Video Generation',
     heroImage: '/images/excire-foto-review-hero-zh.webp',
     title: 'Excire Foto 评测：适用于 Windows 和 Mac 的本地 AI 照片管理软件',
     seoTitle: 'Excire Foto 评测：本地 AI 照片管理软件',
     intro:
-      'Excire Foto 是适用于 Windows 和 macOS 的闭源照片与视频管理软件，据德国开发商称，其 AI 搜索、人物搜索、文字识别和选片功能都在你自己的电脑上运行。它采用一次性购买方式，需要 Excire 账户和激活码。本评测反映了 2026 年 10 月 28 日核对的 Excire 官网、商店、试用页面、支持文章和隐私声明；当前版本为 Excire Foto 2027，版本号 5.0.2。',
+      'Excire Foto 是一款面向 Windows 和 macOS 的闭源照片与视频管理软件。据其德国开发商介绍，AI 搜索、人物搜索、文字识别和选片都在你自己的电脑上运行。软件为一次性购买，需要 Excire 账户和激活码。当前版本是 Excire Foto 2027 的 5.1.1，安装包日期为 2026年11月18日。本评测基于开发商公开的信息。',
     metaDescription:
       'Excire Foto 评测：据开发商称，AI 搜索和文字识别在本地运行的 Windows 和 Mac 照片管理软件。一次性购买，提供 14 天试用。',
     twitterDescription:
-      'Excire Foto 评测：一款据称 AI 搜索和选片在本地运行的 Windows/Mac 一次性购买照片管理软件。系统要求、激活、隐私，以及为何带有停止更新警告。',
+      'Excire Foto 评测：一次性购买的 Windows/Mac 照片与视频管理软件，开发商称 AI 搜索在本地运行。5.1 视频内搜索、价格、系统要求与隐私。',
     audience:
       '使用 Windows 或 Mac、希望在不把照片库上传到云服务的前提下使用 AI 搜索和选片的摄影师，并且需要了解资料来源确认了什么、激活涉及什么，以及产品是否仍在更新。',
-    readTime: '阅读约8分钟',
+    readTime: '阅读约9分钟',
     educationalLevel: 'Beginner',
     affiliateDisclosure: false,
     primaryTerm: 'Excire Foto 评测',
@@ -2249,20 +2469,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: [],
     current_hardware_mentioned: ['Apple silicon'],
     leadAnswerBlock:
-      '**警告：Excire Foto 2027（版本 5.0.2）的最新安装程序日期为 2026 年 7 月 15 日，且 Excire 未发布更新日志，该产品已超过三个月没有可见更新，可能已无人维护——依赖它之前请先核实。** **Excire Foto 是适用于 Windows 11 和 macOS 12 及更高版本的闭源照片与视频管理软件，据 Excire 称，它在本地用 AI 搜索、人物搜索、文字识别和选片功能分析你的照片库。** 它是一次性购买，提供 14 天试用，需要 Excire 账户和激活码。',
+      '**Excire Foto 是面向 Windows 11 和 macOS 12 及以上版本的闭源照片与视频管理软件；据 Excire 称，它在本地用 AI 搜索、人物搜索、文字识别和选片功能分析你的图库。** 一次性购买（2026年12月13日 Excire 结账页显示 229 欧元，美元标价 249 美元），提供 14 天试用，需要 Excire 账户和激活码。免费的 5.1 更新增加了视频内搜索。',
     quickAnswerTop: {
       zh: {
         question: 'Excire Foto 会把照片保留在你自己的电脑上吗？',
         answer:
           '据 Excire 称，是的：其产品页写着“Everything runs locally, your photos stay on your computer”，并称不会向第三方发送数据。激活需要 Excire 账户和激活码，云端共享是另一项可选功能，Excire 没有说明激活后应用能否离线运行。PromptQuorum 未检查网络流量。',
         bullets: [
-          '闭源，一次性购买，无订阅；商店页面未显示价格，Excire 的发布文章给出的标价为 $249。',
+          '闭源，一次性购买、无订阅；2026年12月13日结账页为 229 欧元，Excire 的美元标价为 249 美元。',
           'Windows 11（x86，64 位）和 macOS 12 及更高版本，支持 Apple silicon 与 Intel；内存最低 8 GB，推荐 16 GB。',
-          '功能：自由文本搜索、人物搜索、场景与物体识别、文字识别、自动关键词、重复项搜索和选片。',
+          '功能：自由文本、人物和文字搜索、自动关键词、查重、选片，5.1 起支持视频内搜索。',
           '14 天试用，无需支付方式；新的大版本为有折扣的付费升级。',
-          '最新安装程序日期为 2026 年 7 月 15 日：适用停止更新警告。',
+          '当前版本 5.1.1，安装包日期 2026年11月18日；界面为德语和英语。',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -2298,20 +2518,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          '维护情况：excire.com 上 5.0.2 版本的安装程序最后修改于 2026 年 7 月 15 日，且没有更新日志，因此适用停止更新警告。',
+          '维护情况：Excire 于 2026年11月9日发布大型免费更新公告，5.1.1 安装包日期为 2026年11月18日。',
           '开发商：位于德国吕贝克的 Pattern Recognition Company GmbH，以 Excire 名义运营；产品于 2026 年 6 月 16 日以 Excire Foto 2027 发布。',
           '安装：Windows 或 macOS 的常规安装程序，然后用 Excire 账户和激活码激活，或使用 14 天试用。',
-          '费用：一次性购买；Excire 的发布文章给出 $249，大版本为有折扣的付费升级。',
+          '费用：一次性购买，2026年12月13日结账页为 229 欧元（美元标价 249 美元）；大版本升级需付费并有折扣。',
           '范围：带 AI 搜索和选片功能的照片与视频管理软件，没有聊天或语言模型助手。',
         ],
         callouts: [
           {
-            type: 'warning',
-            text: '停止更新警告：5.0.2 版本的安装程序日期为 2026 年 7 月 15 日，Excire 未发布版本说明，该应用已超过三个月没有可见更新。它可能已无人维护；购买前请确认它能在你的操作系统上运行。',
+            type: 'note',
+            text: '免费 [5.1 更新](https://excire.com/en/excire-foto-2027-video-search-reverse-geocoding-update/)新增：按内容搜索视频，结果直接跳到对应时刻，单帧可另存为照片，并可把已有 GPS 数据转换为城市和国家名称。',
           },
           {
             type: 'note',
-            text: '本评测基于 2026 年 10 月 28 日核对的 Excire 官网、商店、试用页面、支持文章和隐私声明。PromptQuorum 未安装 Excire Foto，因此未评估搜索质量、速度和准确度。',
+            text: '本评测基于 Excire 的网站、商店、试用页面、更新文章、支持文章和隐私声明。PromptQuorum 未安装 Excire Foto，因此不评价搜索质量、速度和准确度。',
           },
         ],
       },
@@ -2320,7 +2540,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Excire Foto 是什么？',
         content: [
           '**Excire Foto 是适用于 Windows 和 macOS 的独立照片与视频管理程序，为本地照片库增加 AI 搜索和选片工具。** Excire 称一切都在你的电脑上运行，程序不会向第三方发送数据。Excire Foto 2027 于 2026 年 6 月 15 日公布，自 2026 年 6 月 16 日起可用。',
-          '开发商是位于吕贝克的 Pattern Recognition Company GmbH。Excire 还销售 Excire Search（Adobe Lightroom Classic 的独立插件）和面向 Windows 11 的订阅制 Excire Foto Office Edition；本评测针对面向个人用户的 Excire Foto 2027。Excire 的新闻页列有日期为 2026 年 4 月 17 日的 TIPA World Award 条目和 2026 年 9 月 18 日的 EISA 奖条目；PromptQuorum 未向颁奖机构核实这些奖项。',
+          '开发商是位于德国吕贝克的 Pattern Recognition Company GmbH。Excire 还销售 Adobe Lightroom Classic 插件 Excire Search，以及面向 Windows 11 的订阅版 Excire Foto Office Edition；本评测针对消费版 Excire Foto 2027。2026年11月9日，Excire 宣布为 Excire Foto 2027 用户提供大型免费更新。其新闻页面列有 2026年4月17日的 TIPA World Award 和 2026年9月18日的 EISA 奖项；PromptQuorum 未向颁奖机构核实。',
         ],
       },
       getIt: {
@@ -2333,13 +2553,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { '选项': '产品页', '获取方式': '[excire.com/en/excire-foto](https://excire.com/en/excire-foto/)' },
           { '选项': '免费试用', '获取方式': '[14 天试用](https://excire.com/en/trial/)，无需支付方式' },
-          { '选项': '购买', '获取方式': '[Excire 商店](https://excire.com/en/shop/)：一次性购买；页面未显示价格' },
+          { '选项': '购买', '获取方式': '[Excire 商店](https://excire.com/en/shop/)：一次性购买；2026年12月13日结账页显示 229 欧元' },
           { '选项': 'Windows', '获取方式': '适用于 Windows 11 的 .exe 安装程序，链接见[下载文章](https://support.excire.com/portal/en/kb/articles/download-excire-foto-2027-16-6-2026)' },
           { '选项': 'Mac', '获取方式': 'Apple silicon 与 Intel 各有独立的 .dmg 下载，见同一篇下载文章' },
           { '选项': '隐私声明', '获取方式': '[Excire 隐私声明](https://excire.com/en/datenschutzerklaerung/)：涵盖网站，不涵盖应用内行为' },
           { '选项': '源代码', '获取方式': '无：专有软件' },
         ],
-        note: '评测版本：Excire Foto 2027，版本号 5.0.2。发布文章给出常规价格 $249，以及面向新客户的限时推出价 $219；商店页面未显示价格，请在结账时确认当前价格。Excire Foto 2025 及更早版本仍在商店中列出。',
+        note: '评测版本：Excire Foto 2027 版本 5.1.1。价格：2026年12月13日 Excire 结账页为 229 欧元；[发布文章](https://excire.com/en/excire-foto-2027-is-here/)给出的美国常规价为 249 美元。[PhotoWorkout](https://www.photoworkout.com/?p=155339) 称从 Excire Foto 2025 升级为 79 美元，从 2024 升级为 99 美元。税费和货币因国家而异。',
       },
       requirements: {
         id: 'requirements',
@@ -2357,6 +2577,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '项目': '磁盘空间', '来源说明': '数据库约每 10 万张照片 900 MB，含 RAW 的最高画质预览约 25 GB' },
           { '项目': 'GPU', '来源说明': '未列出 GPU 要求' },
           { '项目': 'Windows 上的 HEIC', '来源说明': 'HEIC 文件需要 Microsoft 的 HEIF 和 HEVC 扩展才能显示' },
+          { '项目': '软件语言', '来源说明': '德语和英语（商店页面）' },
         ],
         note: '这些最低要求来自 Excire 的商店和产品页面；PromptQuorum 未在任何硬件上测量分析时间或内存占用。',
       },
@@ -2389,7 +2610,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'key-features',
         title: '主要功能',
         content: [
-          '**以下各项均来自 Excire 的产品页、发布文章或版本对比；PromptQuorum 均未测试。**',
+          '**以下各项均来自 Excire 的产品页、发布文章或版本对比；PromptQuorum 均未测试。**视频和地名两项来自 11 月的更新文章。',
         ],
         items: [
           '**搜索。** 自由文本内容搜索、相似图片搜索、人物搜索、场景与物体识别，以及合并搜索与筛选的栏。',
@@ -2398,6 +2619,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**选片。** 清晰度检查、智能选择、用于比较的对比视图、3×3 网格和对焦峰值。',
           '**照片库。** 收藏集、评分、颜色标签、旗标、元数据编辑、世界地图视图、时间线图和 RAW 支持。',
           '**共享。** 通过 Dropbox、Google Drive、Microsoft OneDrive 和 Nextcloud 共享收藏集。',
+          '**视频搜索。** 5.1 起为每段视频的画面建立索引，结果直接跳到对应时刻，单帧可另存为照片。',
+          '**地名。** 反向地理编码根据文件中已有的 GPS 数据补充城市和国家，不会凭画面猜测地点。',
         ],
         note: 'Excire 的版本对比把文字识别、地图视图和时间线图列为 Excire Foto 2027 的新功能，2025 和 2024 版本中没有。',
       },
@@ -2412,6 +2635,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**人物。** 检测并归并人脸，便于按人物搜索和命名，并在保存元数据时把人名写入文件。',
           '**图片中的文字。** 2027 版新增；现有照片需要重新分析后，其中的文字才能被搜索。',
           '**运行位置。** Excire 称所有处理都在你的电脑上本地完成、不依赖云，照片不会为分析而上传。',
+          '**视频。** Excire 挑选代表性画面供 AI 搜索；可增删画面，不改动视频文件。',
         ],
         note: '以上是 Excire 自己的说法。PromptQuorum 未测试搜索相关性、人脸归并准确度、其他语言的文字识别或速度。',
       },
@@ -2420,7 +2644,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '数据流向与隐私',
         content: [
           '**Excire 产品页写着“Everything runs locally, your photos stay on your computer”和“Excire Foto does not send any data to external parties”。** 在产品常见问题中，Excire 对“照片是否会上传分析”回答“No”，并称不使用云方案。',
-          '据资料，有三项会与外部发生联系。激活需要 Excire 用户账户和激活码；网站隐私声明称激活码由服务商 10Duke 生成，注册时会保存姓名、电子邮件地址、密码、硬件标识符、产品名称和时间戳。结账通过 FastSpring 进行。通过 Dropbox、Google Drive、OneDrive 或 Nextcloud 共享时，会在你使用该功能时把共享的照片发送到这些服务。该隐私声明涵盖网站，没有描述更新检查、崩溃报告或激活后程序的联网行为。',
+          '据资料，有三类数据会对外传输。激活需要 Excire 账户和激活码；网站隐私声明称激活码由服务商 10Duke 生成，注册会处理姓名、邮箱、地址字段、密码、硬件标识、产品名称和时间戳等数据。结账通过 FastSpring。使用 Dropbox、Google Drive、OneDrive 或 Nextcloud 分享时，所分享的照片会发送到这些服务。该声明针对网站，未说明更新检查、崩溃报告或激活后的联网行为。',
         ],
         callouts: [
           {
@@ -2442,11 +2666,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'who-should-not-use',
         title: '我们未能核实的内容',
         items: [
-          '**维护情况。** 5.0.2 的安装程序日期为 2026 年 7 月 15 日，且没有更新日志，尚不清楚是否还有后续更新计划。',
+          '**更新日志。** Excire 发布更新文章，但我们未找到 5.1.1 带日期的更新日志；日期取自安装包。',
           '**AI 质量。** 搜索相关性、人脸归并、文字识别和速度均未测试。',
           '**离线使用。** 据 Excire 的[激活文章](https://support.excire.com/portal/en/kb/articles/how-do-i-activate-my-excire-software-after-purchase)，激活码只需输入一次，之后登录 Excire 账户（并保持登录）即可激活软件；Excire 没有说明这在没有互联网连接时能否工作。',
-          '**价格。** 商店页面未显示价格；数字来自 Excire 的发布文章，可能已变动。',
-          '**语言与 GPU。** 所读资料中未列出应用的界面语言和 GPU 带来的好处。',
+          '**其他地区价格。** 229 欧元是结账页向我们显示的金额；国家、税费或促销可能使其不同。',
+          '**GPU 与 AI 模型。** 所读资料未列出 GPU 要求或收益，也未公布模型名称。',
         ],
       },
       vsAlternatives: {
@@ -2454,13 +2678,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         itemHeadings: true,
         title: '竞品与替代方案',
         content: [
-          '目录中有三款带评测的照片库工具，它们都标注 AGPL-3.0 许可证，与闭源的 Excire Foto 不同。',
+          'Immich、PhotoPrism 和 Ente Photos 标注 AGPL-3.0 许可；Mylio Photos 和 Tonfotos 与 Excire Foto 一样是闭源软件。',
         ],
         columns: ['应用', '平台', '价格 / 许可证', '主要区别'],
         rows: [
           { '应用': '[Immich](/zh/power-local-llm/immich-review)', '平台': '服务器（Docker）、手机应用、浏览器', '价格 / 许可证': '免费 / AGPL-3.0', '主要区别': '带手机备份的自托管服务器；需用 Docker 部署，开源' },
           { '应用': '[PhotoPrism](/zh/power-local-llm/photoprism-review)', '平台': '服务器（Docker）、浏览器', '价格 / 许可证': 'Community 版免费 / AGPL-3.0', '主要区别': '内置 AI 标签的自托管网页应用，不是桌面程序' },
           { '应用': '[Ente Photos](/zh/power-local-llm/ente-photos-review)', '平台': 'iOS、Android、桌面、网页', '价格 / 许可证': '10 GB 免费，另有付费方案 / AGPL-3.0', '主要区别': '带设备端 AI 的加密云存储；不是本地照片库管理软件' },
+          { '应用': '[Mylio Photos](/zh/power-local-llm/mylio-photos-review)', '平台': 'Windows、Mac、iOS、Android', '价格 / 许可证': '免费下载、付费订阅 / 闭源', '主要区别': '在电脑和手机间同步图库' },
+          { '应用': '[Tonfotos](/zh/power-local-llm/tonfotos-review)', '平台': 'Windows、macOS、Linux', '价格 / 许可证': '免费档或一次性授权 / 闭源', '主要区别': '支持 Linux；免费档限制人物标记数' },
         ],
         note: '请在各应用自己的页面确认其当前价格、许可证和平台。',
       },
@@ -2478,7 +2704,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Excire Foto 多少钱？',
-            a: '商店页面未显示价格。Excire 2026 年 6 月的发布文章给出常规价格 $249 和限时推出价 $219；试用免费 14 天。',
+            a: '2026年12月13日 Excire 结账页为 229 欧元，Excire 给出的美国常规价为 249 美元。一次性购买，可免费试用 14 天。',
           },
           {
             q: '更新需要付费吗？',
@@ -2490,7 +2716,31 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '这个项目还在维护吗？',
-            a: '不确定。5.0.2 版本的安装程序最后修改于 2026 年 7 月 15 日，Excire 未发布更新日志；请把它视为可能无人维护，购买前先查看支持网站。',
+            a: '是（以最近一次核查为准）：Excire 于 2026年11月9日公布免费更新，5.1.1 安装包日期为 2026年11月18日。',
+          },
+          {
+            q: 'Excire Foto 支持哪些语言？',
+            a: 'Excire 商店页面列出 Excire Foto 2027 支持德语和英语，未列出中文界面。',
+          },
+          {
+            q: 'Excire Foto 能搜索视频吗？',
+            a: '可以，自免费 5.1 更新起。Excire 称会为视频画面建立索引，支持文本、人物、关键词、相似图和画面文字搜索，并跳到匹配处播放。PromptQuorum 未测试。',
+          },
+          {
+            q: 'Excire Foto 有哪些缺点？',
+            a: '闭源，需要账户和激活，不是修图软件，界面只有德语和英语，大版本升级另行收费。Excire 未说明激活后能否离线使用。',
+          },
+          {
+            q: '从 Excire Foto 2025 升级多少钱？',
+            a: 'PhotoWorkout 称从 2025 版升级为 79 美元，从 2024 版为 99 美元。付费老用户可在 Excire 商店获取折扣码，请以那里的金额为准。',
+          },
+          {
+            q: 'Excire Foto 和 Excire Search 有何区别？',
+            a: 'Excire Foto 是独立软件，Excire Search 是 Adobe Lightroom Classic 插件。Excire 称两者数据库独立，照片需分别分析。',
+          },
+          {
+            q: 'Excire Foto 有免费版吗？',
+            a: 'Excire 未提供永久免费版，只有无需支付方式的 14 天试用；Excire 称 5.1 发布后可再次试用。请只从 Excire 下载安装包。',
           },
         ],
       },
@@ -2498,19 +2748,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: '结论',
         content:
-          '据开发商称，Excire Foto 在你自己的电脑上提供 AI 搜索、人物搜索、文字识别和选片功能，一次性购买并提供 14 天试用。另一方面，它是闭源的，必须有 Excire 账户和激活码，激活后的离线行为未说明，大版本为付费升级，商店页面未显示价格，最新安装程序日期为 2026 年 7 月 15 日，因此触发停止更新警告。它适合重视本地、无订阅工具并会先试用的 Windows 11 和 macOS 摄影师；需要持续维护、开源或自托管方案的人应另寻他处。',
+          '据开发商介绍，Excire Foto 在你自己的电脑上提供 AI 搜索、人物搜索、文字识别、视频搜索和选片，一次性购买并可试用 14 天。不足之处：闭源，必须使用 Excire 账户和激活码，激活后的离线行为未说明，界面仅德语和英语，大版本升级收费。适合想要本地、无订阅工具并愿意先试用的 Windows 11 和 macOS 摄影用户；需要开源或自托管方案的用户应另寻。',
       },
       sources: {
         id: 'sources',
         title: '来源',
         items: [
-          '[Excire Foto 产品页](https://excire.com/en/excire-foto/) — 功能、本地处理说明、激活与升级政策，2026 年 10 月 28 日核对。',
-          '[Excire 商店](https://excire.com/en/shop/) — 系统要求与购买方式，2026 年 10 月 28 日核对。',
-          '[Excire 试用页面](https://excire.com/en/trial/) — 14 天试用条款，2026 年 10 月 28 日核对。',
-          '[Excire Foto 2027 发布文章](https://excire.com/en/excire-foto-2027-is-here/) — 发布日期、新功能和标价，发布于 2026 年 6 月 15 日。',
-          '[Excire 新闻](https://excire.com/en/news/) — 奖项条目，2026 年 10 月 28 日核对。',
-          '[Excire 支持下载文章](https://support.excire.com/portal/en/kb/articles/download-excire-foto-2027-16-6-2026) — 5.0.2 版本与安装程序，2026 年 10 月 28 日核对。',
-          '[Excire 隐私声明](https://excire.com/en/datenschutzerklaerung/) — 网站数据处理、激活服务商与结账，2026 年 10 月 28 日核对。',
+          '[Excire Foto 产品页](https://excire.com/en/excire-foto/) — 功能、本地处理、激活与升级政策。',
+          '[Excire 商店](https://excire.com/en/shop/) — 当前版本、语言、系统要求与结账。',
+          '[Excire 试用页面](https://excire.com/en/trial/) — 14 天试用条款。',
+          '[Excire Foto 2027 发布文章](https://excire.com/en/excire-foto-2027-is-here/) — 发布日期与常规价（2026年6月15日）。',
+          '[Excire 更新文章](https://excire.com/en/excire-foto-2027-video-search-reverse-geocoding-update/) — 视频搜索与反向地理编码（2026年11月9日）。',
+          '[Excire 新闻](https://excire.com/en/news/) — 更新与获奖信息。',
+          '[Excire 支持中心下载文章](https://support.excire.com/portal/en/kb/articles/download-excire-foto-2027-16-6-2026) — 版本 5.1.1 与安装包。',
+          '[Excire 隐私声明](https://excire.com/en/datenschutzerklaerung/) — 网站数据处理、激活服务商与结账。',
+          '[PhotoWorkout 评测](https://www.photoworkout.com/?p=155339) — 升级价格的第三方来源。',
         ],
       },
       relatedReading: {
@@ -2530,21 +2782,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-28',
-    dateModified: '2026-10-28',
+    dateModified: '2026-12-13',
     next_refresh_due: '2027-04-28',
     theme: 'Image & Video Generation',
     heroImage: '/images/excire-foto-review-hero-ko.webp',
     title: 'Excire Foto 리뷰: Windows·Mac용 로컬 AI 사진 관리 프로그램',
     seoTitle: 'Excire Foto 리뷰: 로컬 AI 사진 관리 (Win/Mac)',
     intro:
-      'Excire Foto는 Windows와 macOS용 비공개 소스 사진·동영상 관리 프로그램으로, 독일 개발사에 따르면 AI 검색, 인물 검색, 텍스트 인식, 사진 선별 기능이 사용자의 컴퓨터에서 실행됩니다. 일회성 구매로 판매되며 Excire 계정과 활성화 코드가 필요합니다. 이 리뷰는 2026년 10월 28일에 확인한 Excire의 웹사이트, 상점, 체험판 페이지, 지원 문서, 개인정보 처리방침을 반영하며, 현재 버전은 Excire Foto 2027(버전 5.0.2)입니다.',
+      'Excire Foto는 Windows와 macOS용 비공개 소스 사진·동영상 관리 소프트웨어입니다. 독일 개발사에 따르면 AI 검색, 인물 검색, 텍스트 인식, 사진 선별이 내 컴퓨터에서 실행됩니다. 일회성 구매이며 Excire 계정과 활성화 코드가 필요합니다. 현재 버전은 Excire Foto 2027 5.1.1이고 설치 파일 날짜는 2026년 11월 18일입니다. 이 리뷰는 개발사가 공개한 정보를 바탕으로 합니다.',
     metaDescription:
       'Excire Foto 리뷰: 개발사에 따르면 AI 검색과 텍스트 인식이 로컬에서 실행되는 Windows·Mac용 사진 관리 프로그램. 일회성 구매, 14일 체험판.',
     twitterDescription:
-      'Excire Foto 리뷰: AI 검색과 선별이 로컬에서 실행된다는 Windows·Mac용 일회성 구매 사진 관리 프로그램. 요구 사항, 활성화, 개인정보, 업데이트 중단 경고.',
+      'Excire Foto 리뷰: 개발사에 따르면 AI 검색이 로컬에서 실행되는 Windows/Mac용 일회성 구매 사진·동영상 관리 소프트웨어. 5.1 동영상 검색, 가격, 요구 사양, 개인정보.',
     audience:
       '라이브러리를 클라우드에 올리지 않고 AI 검색과 사진 선별을 쓰고 싶은 Windows·Mac 사용 사진가 중, 출처가 확인한 내용과 활성화 과정, 그리고 제품이 아직 업데이트되는지를 알아야 하는 분.',
-    readTime: '8분 읽기',
+    readTime: '읽는 데 9분',
     educationalLevel: 'Beginner',
     affiliateDisclosure: false,
     primaryTerm: 'Excire Foto 리뷰',
@@ -2559,20 +2811,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: [],
     current_hardware_mentioned: ['Apple silicon'],
     leadAnswerBlock:
-      '**경고: Excire Foto 2027(버전 5.0.2)의 최신 설치 파일은 2026년 7월 15일자이며 Excire는 변경 내역을 공개하지 않습니다. 3개월 넘게 업데이트가 확인되지 않아 유지보수가 중단되었을 수 있으니, 의존하기 전에 확인하십시오.** **Excire Foto는 Windows 11과 macOS 12 이상용 비공개 소스 사진·동영상 관리 프로그램으로, Excire에 따르면 AI 검색, 인물 검색, 텍스트 인식, 사진 선별로 라이브러리를 로컬에서 분석합니다.** 일회성 구매이며 14일 체험판이 있고, Excire 계정과 활성화 코드가 필요합니다.',
+      '**Excire Foto는 Windows 11과 macOS 12 이상을 위한 비공개 소스 사진·동영상 관리 소프트웨어로, Excire에 따르면 AI 검색, 인물 검색, 텍스트 인식, 사진 선별로 라이브러리를 로컬에서 분석합니다.** 일회성 구매(2026년 12월 13일 Excire 결제 화면 229유로, 달러 정가 249달러)이며 14일 체험이 있고 Excire 계정과 활성화 코드가 필요합니다. 무료 5.1 업데이트로 동영상 내부 검색이 추가되었습니다.',
     quickAnswerTop: {
       ko: {
         question: 'Excire Foto는 사진을 내 컴퓨터 안에만 보관합니까?',
         answer:
           'Excire에 따르면 그렇습니다. 제품 페이지에 "Everything runs locally, your photos stay on your computer"라고 적혀 있고 외부에 데이터를 보내지 않는다고 합니다. 활성화에는 Excire 계정과 코드가 필요하고, 클라우드 공유는 별도의 선택 기능이며, 활성화 후 오프라인으로 동작하는지는 Excire가 밝히지 않습니다. PromptQuorum은 네트워크 트래픽을 검사하지 않았습니다.',
         bullets: [
-          '비공개 소스, 구독 없는 일회성 구매입니다. 상점 페이지에는 가격이 없고, Excire의 출시 안내에는 정가 $249가 적혀 있습니다.',
+          '비공개 소스, 구독 없는 일회성 구매; 2026년 12월 13일 결제 화면 229유로, Excire가 밝힌 달러 정가 249달러.',
           'Windows 11(x86, 64비트)과 macOS 12 이상(Apple silicon·Intel), 메모리 최소 8 GB, 권장 16 GB입니다.',
-          '기능: 자유 텍스트 검색, 인물 검색, 장면·객체 인식, 텍스트 인식, 자동 키워드, 중복 검색, 사진 선별.',
+          '기능: 자유 텍스트·인물·글자 검색, 자동 키워드, 중복 검색, 사진 선별, 5.1부터 동영상 내부 검색.',
           '결제 수단 없이 14일 체험할 수 있으며, 새 메이저 버전은 할인이 적용되는 유료 업그레이드입니다.',
-          '최신 설치 파일이 2026년 7월 15일자이므로 업데이트 중단 경고가 적용됩니다.',
+          '현재 버전 5.1.1, 설치 파일은 2026년 11월 18일자; 화면 언어는 독일어와 영어.',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -2608,20 +2860,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          '유지보수: excire.com의 버전 5.0.2 설치 파일은 2026년 7월 15일에 마지막으로 수정되었고 변경 내역이 없어, 업데이트 중단 경고가 적용됩니다.',
+          '유지보수: Excire는 2026년 11월 9일 대규모 무료 업데이트를 발표했고 5.1.1 설치 파일은 2026년 11월 18일자입니다.',
           '개발사: 독일 뤼베크의 Pattern Recognition Company GmbH이며 Excire라는 이름으로 활동합니다. 제품은 2026년 6월 16일 Excire Foto 2027로 출시되었습니다.',
           '설치: Windows 또는 macOS용 일반 설치 프로그램을 실행한 뒤 Excire 계정과 활성화 코드로 활성화하거나 14일 체험판을 사용합니다.',
-          '비용: 일회성 구매입니다. Excire의 출시 안내에는 $249가 적혀 있고, 메이저 버전은 할인이 적용되는 유료 업그레이드입니다.',
+          '비용: 일회성 구매, 2026년 12월 13일 결제 화면 229유로(달러 정가 249달러); 주요 버전은 할인된 유료 업그레이드입니다.',
           '범위: AI 검색과 사진 선별을 갖춘 사진·동영상 관리 프로그램이며 채팅이나 언어 모델 어시스턴트는 없습니다.',
         ],
         callouts: [
           {
-            type: 'warning',
-            text: '업데이트 중단 경고: 버전 5.0.2 설치 파일은 2026년 7월 15일자이고 Excire는 릴리스 노트를 공개하지 않아, 3개월 넘게 업데이트가 확인되지 않습니다. 유지보수가 중단되었을 수 있으니 구매 전에 사용하는 운영 체제에서 동작하는지 확인하십시오.',
+            type: 'note',
+            text: '무료 [5.1 업데이트](https://excire.com/en/excire-foto-2027-video-search-reverse-geocoding-update/) 새 기능: 동영상을 내용으로 검색하고, 결과를 해당 장면부터 열며, 프레임을 사진으로 저장하고, GPS 정보를 도시·국가 이름으로 바꿉니다.',
           },
           {
             type: 'note',
-            text: '이 리뷰는 2026년 10월 28일에 확인한 Excire의 웹사이트, 상점, 체험판 페이지, 지원 문서, 개인정보 처리방침에 근거합니다. PromptQuorum은 Excire Foto를 설치하지 않았으므로 검색 품질, 속도, 정확도는 평가하지 않았습니다.',
+            text: '이 리뷰는 Excire의 웹사이트, 상점, 체험 페이지, 업데이트 게시물, 지원 문서, 개인정보 처리방침을 바탕으로 합니다. PromptQuorum은 Excire Foto를 설치하지 않았으므로 검색 품질, 속도, 정확도는 평가하지 않습니다.',
           },
         ],
       },
@@ -2630,7 +2882,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Excire Foto란?',
         content: [
           '**Excire Foto는 Windows와 macOS용 독립 실행형 사진·동영상 관리 프로그램으로, 로컬 사진 라이브러리에 AI 검색과 선별 도구를 더합니다.** Excire는 모든 처리가 사용자의 컴퓨터에서 이루어지며 프로그램이 외부에 데이터를 보내지 않는다고 밝힙니다. Excire Foto 2027은 2026년 6월 15일에 발표되었고 2026년 6월 16일부터 구입할 수 있습니다.',
-          '개발사는 뤼베크의 Pattern Recognition Company GmbH입니다. Excire는 Adobe Lightroom Classic용 별도 플러그인인 Excire Search와, Windows 11용 구독형 Excire Foto Office Edition도 판매합니다. 이 리뷰는 개인용 제품인 Excire Foto 2027을 다룹니다. Excire의 뉴스 페이지에는 2026년 4월 17일자 TIPA World Award 항목과 2026년 9월 18일자 EISA 어워드 항목이 있으나, PromptQuorum은 수여 기관에 이를 확인하지 않았습니다.',
+          '개발사는 독일 뤼베크의 Pattern Recognition Company GmbH입니다. Excire는 Adobe Lightroom Classic용 플러그인 Excire Search와 Windows 11용 구독형 Excire Foto Office Edition도 판매합니다. 이 리뷰의 대상은 일반 사용자용 Excire Foto 2027입니다. 2026년 11월 9일 Excire는 Excire Foto 2027 소유자를 위한 대규모 무료 업데이트를 발표했습니다. 뉴스 페이지에는 2026년 4월 17일 TIPA World Award와 2026년 9월 18일 EISA 수상 소식이 있으나 PromptQuorum은 시상 기관에 확인하지 않았습니다.',
         ],
       },
       getIt: {
@@ -2643,13 +2895,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { '옵션': '제품 페이지', '입수 방법': '[excire.com/en/excire-foto](https://excire.com/en/excire-foto/)' },
           { '옵션': '무료 체험', '입수 방법': '[14일 체험판](https://excire.com/en/trial/), 결제 수단 불필요' },
-          { '옵션': '구매', '입수 방법': '[Excire 상점](https://excire.com/en/shop/): 일회성 구매, 페이지에 가격 표시 없음' },
+          { '옵션': '구매', '입수 방법': '[Excire 상점](https://excire.com/en/shop/): 일회성 구매; 2026년 12월 13일 결제 화면 229유로' },
           { '옵션': 'Windows', '입수 방법': 'Windows 11용 .exe 설치 파일, [다운로드 문서](https://support.excire.com/portal/en/kb/articles/download-excire-foto-2027-16-6-2026)에 링크됨' },
           { '옵션': 'Mac', '입수 방법': 'Apple silicon용과 Intel용 .dmg가 따로 있으며 같은 다운로드 문서에 있음' },
           { '옵션': '개인정보', '입수 방법': '[Excire 개인정보 처리방침](https://excire.com/en/datenschutzerklaerung/): 웹사이트가 대상이며 앱 동작은 다루지 않음' },
           { '옵션': '소스 코드', '입수 방법': '없음: 독점 소프트웨어' },
         ],
-        note: '확인한 버전: Excire Foto 2027, 버전 5.0.2. 출시 안내에는 정가 $249와 신규 고객 대상 기간 한정 도입가 $219가 적혀 있습니다. 상점 페이지에는 가격이 없으므로 결제 시 현재 가격을 확인하십시오. 가격은 미국 달러 기준 그대로이며 한국에서의 가격은 다를 수 있습니다. Excire Foto 2025 이전 버전도 상점에 남아 있습니다.',
+        note: '리뷰 버전: Excire Foto 2027 5.1.1. 가격: 2026년 12월 13일 Excire 결제 화면 229유로; [출시 게시물](https://excire.com/en/excire-foto-2027-is-here/)은 미국 정가를 249달러로 안내합니다. [PhotoWorkout](https://www.photoworkout.com/?p=155339)에 따르면 업그레이드는 2025 버전에서 79달러, 2024 버전에서 99달러입니다. 세금과 통화는 국가마다 다를 수 있습니다.',
       },
       requirements: {
         id: 'requirements',
@@ -2667,6 +2919,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '항목': '디스크 공간', '출처의 설명': '데이터베이스는 사진 10만 장당 약 900 MB, RAW 포함 최고 화질 미리보기는 약 25 GB' },
           { '항목': 'GPU', '출처의 설명': 'GPU 요구 사항은 제시되지 않음' },
           { '항목': 'Windows의 HEIC', '출처의 설명': 'HEIC 파일을 표시하려면 Microsoft HEIF·HEVC 확장이 필요함' },
+          { '항목': '앱 언어', '출처의 설명': '독일어와 영어(상점 페이지)' },
         ],
         note: '이 최소 사양은 Excire의 상점과 제품 페이지에서 가져왔으며, PromptQuorum은 어떤 하드웨어에서도 분석 시간이나 메모리 사용량을 측정하지 않았습니다.',
       },
@@ -2699,7 +2952,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'key-features',
         title: '주요 기능',
         content: [
-          '**아래 항목은 모두 Excire의 제품 페이지, 출시 안내, 버전 비교에서 가져온 것이며 PromptQuorum이 테스트한 것은 없습니다.**',
+          '**아래 항목은 모두 Excire의 제품 페이지, 출시 안내, 버전 비교에서 가져온 것이며 PromptQuorum이 테스트한 것은 없습니다.** 동영상과 지명 항목은 11월 업데이트 게시물에서 가져왔습니다.',
         ],
         items: [
           '**검색.** 자유 텍스트 내용 검색, 유사 이미지 검색, 인물 검색, 장면·객체 인식, 검색과 필터를 합친 바.',
@@ -2708,6 +2961,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**선별.** 선명도 확인, 스마트 선택, 비교용 서베이 뷰, 3×3 격자, 포커스 피킹.',
           '**라이브러리.** 컬렉션, 별점, 색상 라벨, 플래그, 메타데이터 편집, 세계 지도 보기, 타임라인 그래프, RAW 지원.',
           '**공유.** Dropbox, Google Drive, Microsoft OneDrive, Nextcloud를 통한 컬렉션 공유.',
+          '**동영상 검색.** 5.1부터 각 동영상의 프레임을 색인하고, 결과를 해당 장면부터 열며, 프레임을 사진으로 저장할 수 있습니다.',
+          '**지명.** 역지오코딩은 파일의 GPS 정보로 도시와 국가를 추가하며, 화면을 보고 장소를 추측하지는 않습니다.',
         ],
         note: 'Excire의 버전 비교는 텍스트 인식, 지도 보기, 타임라인 그래프를 Excire Foto 2027의 새 기능으로 보며 2025·2024 버전에는 없다고 표시합니다.',
       },
@@ -2722,6 +2977,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**인물.** 얼굴을 찾아 묶어 인물을 검색하고 이름을 붙일 수 있으며, 메타데이터를 저장할 때 인물 이름을 파일에 기록할 수 있습니다.',
           '**이미지 속 글자.** 2027 버전의 새 기능이며, 글자를 검색하려면 기존 사진을 다시 분석해야 합니다.',
           '**실행 위치.** Excire는 모든 처리가 클라우드 의존 없이 컴퓨터에서 로컬로 이루어지며 사진을 분석용으로 업로드하지 않는다고 밝힙니다.',
+          '**동영상.** Excire가 AI 검색용 대표 프레임을 고르며, 동영상 파일을 바꾸지 않고 프레임을 추가하거나 뺄 수 있습니다.',
         ],
         note: '이는 Excire 자체의 설명입니다. PromptQuorum은 검색 관련성, 얼굴 묶기 정확도, 다른 언어의 텍스트 인식, 속도를 테스트하지 않았습니다.',
       },
@@ -2730,7 +2986,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '데이터 흐름과 개인정보',
         content: [
           '**Excire의 제품 페이지에는 "Everything runs locally, your photos stay on your computer"와 "Excire Foto does not send any data to external parties"라고 적혀 있습니다.** 제품 FAQ에서 Excire는 사진이 분석을 위해 업로드되느냐는 질문에 "No"라고 답하고 클라우드 솔루션을 쓰지 않는다고 밝힙니다.',
-          '출처에 따르면 외부로 나가는 것은 세 가지입니다. 활성화에는 Excire 사용자 계정과 활성화 코드가 필요하며, 웹사이트 개인정보 처리방침은 활성화 코드를 제공업체 10Duke가 생성하고 가입 시 이름, 이메일 주소, 비밀번호, 하드웨어 식별자, 제품 이름, 타임스탬프가 저장된다고 밝힙니다. 결제는 FastSpring을 통해 이루어집니다. Dropbox, Google Drive, OneDrive, Nextcloud를 통한 공유는 사용할 때 공유한 사진을 해당 서비스로 보냅니다. 이 개인정보 처리방침은 웹사이트를 다루며, 업데이트 확인, 충돌 보고서, 활성화 후 프로그램의 네트워크 동작은 설명하지 않습니다.',
+          '자료에 따르면 세 가지가 외부로 나갑니다. 활성화에는 Excire 계정과 코드가 필요하며, 웹사이트 개인정보 처리방침은 10Duke가 코드를 발급하고 등록 시 이름, 이메일, 주소 항목, 비밀번호, 하드웨어 식별자, 제품명, 시각 정보 등을 처리한다고 밝힙니다. 결제는 FastSpring을 거칩니다. Dropbox, Google Drive, OneDrive, Nextcloud 공유를 사용하면 공유한 사진이 해당 서비스로 전송됩니다. 이 방침은 웹사이트에 관한 것이며 업데이트 확인, 오류 보고, 활성화 이후의 네트워크 동작은 설명하지 않습니다.',
         ],
         callouts: [
           {
@@ -2752,11 +3008,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'who-should-not-use',
         title: '확인하지 못한 사항',
         items: [
-          '**유지보수.** 5.0.2 설치 파일은 2026년 7월 15일자이고 변경 내역이 없어, 추가 업데이트 계획이 있는지 알 수 없습니다.',
+          '**변경 기록.** Excire는 업데이트 게시물을 내지만 5.1.1의 날짜가 있는 변경 기록은 찾지 못했습니다. 날짜는 설치 파일 기준입니다.',
           '**AI 품질.** 검색 관련성, 얼굴 묶기, 텍스트 인식, 속도는 테스트하지 않았습니다.',
           '**오프라인 사용.** Excire의 [활성화 문서](https://support.excire.com/portal/en/kb/articles/how-do-i-activate-my-excire-software-after-purchase)에 따르면 코드는 한 번만 입력하며, 이후에는 Excire 계정에 로그인(로그인 상태 유지)하면 소프트웨어가 활성화됩니다. 인터넷 연결 없이 이것이 동작하는지는 밝히지 않습니다.',
-          '**가격.** 상점 페이지에는 가격이 없으며, 수치는 Excire의 출시 안내에서 가져온 것이라 바뀌었을 수 있습니다.',
-          '**언어와 GPU.** 앱의 표시 언어와 GPU 이점은 읽은 출처에 나와 있지 않습니다.',
+          '**다른 지역 가격.** 229유로는 저희에게 표시된 금액이며 국가, 세금, 할인에 따라 달라질 수 있습니다.',
+          '**GPU와 AI 모델.** 확인한 자료에는 GPU 요구 사항이나 이점, 모델 이름이 없습니다.',
         ],
       },
       vsAlternatives: {
@@ -2764,13 +3020,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         itemHeadings: true,
         title: '경쟁 제품과 대안',
         content: [
-          '디렉터리에는 리뷰가 있는 사진 라이브러리 도구가 세 가지 있으며, 비공개 소스인 Excire Foto와 달리 모두 AGPL-3.0 라이선스를 표기합니다.',
+          'Immich, PhotoPrism, Ente Photos는 AGPL-3.0 라이선스를 표기합니다. Mylio Photos와 Tonfotos는 Excire Foto처럼 비공개 소스입니다.',
         ],
         columns: ['앱', '플랫폼', '가격 / 라이선스', '핵심 차이점'],
         rows: [
           { '앱': '[Immich](/ko/power-local-llm/immich-review)', '플랫폼': '서버(Docker), 모바일 앱, 브라우저', '가격 / 라이선스': '무료 / AGPL-3.0', '핵심 차이점': '휴대폰 백업이 있는 셀프 호스팅 서버. Docker로 설치하며 오픈소스' },
           { '앱': '[PhotoPrism](/ko/power-local-llm/photoprism-review)', '플랫폼': '서버(Docker), 브라우저', '가격 / 라이선스': 'Community 무료 / AGPL-3.0', '핵심 차이점': 'AI 라벨을 내장한 셀프 호스팅 웹 앱이며 데스크톱 프로그램이 아님' },
           { '앱': '[Ente Photos](/ko/power-local-llm/ente-photos-review)', '플랫폼': 'iOS, Android, 데스크톱, 웹', '가격 / 라이선스': '10 GB 무료, 유료 요금제 / AGPL-3.0', '핵심 차이점': '기기 내 AI를 쓰는 암호화 클라우드 저장소이며 로컬 라이브러리 관리 프로그램이 아님' },
+          { '앱': '[Mylio Photos](/ko/power-local-llm/mylio-photos-review)', '플랫폼': 'Windows, Mac, iOS, Android', '가격 / 라이선스': '무료 다운로드, 유료 구독 / 비공개 소스', '핵심 차이점': '컴퓨터와 휴대폰 간 라이브러리 동기화' },
+          { '앱': '[Tonfotos](/ko/power-local-llm/tonfotos-review)', '플랫폼': 'Windows, macOS, Linux', '가격 / 라이선스': '무료 등급 또는 일회성 라이선스 / 비공개 소스', '핵심 차이점': 'Linux 지원; 무료 등급은 인물 태그 수 제한' },
         ],
         note: '각 앱의 현재 가격, 라이선스, 플랫폼은 해당 앱의 공식 페이지에서 확인하십시오.',
       },
@@ -2788,7 +3046,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Excire Foto의 가격은 얼마입니까?',
-            a: '상점 페이지에는 가격이 없습니다. Excire의 2026년 6월 출시 안내에는 정가 $249와 기간 한정 도입가 $219가 적혀 있으며, 체험판은 14일 동안 무료입니다. 가격은 미국 달러 기준 그대로이며 한국에서의 가격은 다를 수 있습니다.',
+            a: '2026년 12월 13일 Excire 결제 화면에서 229유로이며, Excire가 안내하는 미국 정가는 249달러입니다. 일회성 구매이고 14일 무료 체험이 있습니다.',
           },
           {
             q: '업데이트는 유료입니까?',
@@ -2800,7 +3058,31 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '프로젝트는 아직 유지보수되고 있습니까?',
-            a: '불분명합니다. 버전 5.0.2 설치 파일은 2026년 7월 15일에 마지막으로 수정되었고 Excire는 변경 내역을 공개하지 않으므로, 유지보수가 중단되었을 수 있는 것으로 보고 구매 전에 지원 사이트를 확인하십시오.',
+            a: '네(마지막 확인 기준). Excire는 2026년 11월 9일 무료 업데이트를 발표했고 5.1.1 설치 파일은 2026년 11월 18일자입니다.',
+          },
+          {
+            q: 'Excire Foto는 어떤 언어를 지원하나요?',
+            a: 'Excire 상점은 Excire Foto 2027의 지원 언어로 독일어와 영어를 안내합니다. 한국어 화면은 안내되어 있지 않습니다.',
+          },
+          {
+            q: 'Excire Foto로 동영상을 검색할 수 있나요?',
+            a: '네, 무료 5.1 업데이트부터 가능합니다. Excire에 따르면 동영상 프레임을 색인해 문장, 인물, 키워드, 유사 이미지, 화면 속 글자로 검색하고 해당 장면부터 재생합니다. PromptQuorum은 시험하지 않았습니다.',
+          },
+          {
+            q: 'Excire Foto의 단점은 무엇인가요?',
+            a: '비공개 소스이고, 계정과 활성화가 필요하며, 보정용 편집기가 아니고, 화면은 독일어와 영어뿐이며, 주요 버전은 유료입니다. 활성화 후 오프라인 동작은 명시되어 있지 않습니다.',
+          },
+          {
+            q: 'Excire Foto 2025에서 업그레이드하는 비용은?',
+            a: 'PhotoWorkout에 따르면 2025 버전에서 79달러, 2024 버전에서 99달러입니다. 기존 유료 사용자는 Excire 상점에서 할인 코드를 받으므로 금액은 거기서 확인하세요.',
+          },
+          {
+            q: 'Excire Foto와 Excire Search의 차이는?',
+            a: 'Excire Foto는 독립 프로그램이고 Excire Search는 Adobe Lightroom Classic 플러그인입니다. Excire에 따르면 데이터베이스가 서로 독립적이라 사진을 각각 분석해야 합니다.',
+          },
+          {
+            q: 'Excire Foto 무료 버전이 있나요?',
+            a: '영구 무료 버전은 없고 결제 수단 없이 쓰는 14일 체험만 있습니다. Excire는 5.1 이후 다시 체험할 수 있다고 밝힙니다. 설치 파일은 Excire에서만 받으세요.',
           },
         ],
       },
@@ -2808,19 +3090,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: '결론',
         content:
-          'Excire Foto는 개발사에 따르면 AI 검색, 인물 검색, 텍스트 인식, 사진 선별을 내 컴퓨터에서 일회성 구매와 14일 체험판으로 제공합니다. 반면 비공개 소스이고, Excire 계정과 활성화 코드가 필수이며, 활성화 후 오프라인 동작은 밝혀져 있지 않고, 메이저 버전은 유료 업그레이드이며, 상점 페이지에 가격이 없고, 최신 설치 파일이 2026년 7월 15일자여서 업데이트 중단 경고가 적용됩니다. 구독 없는 로컬 도구를 중시하고 먼저 체험판을 써 볼 Windows 11·macOS 사진가에게 적합하며, 꾸준히 유지보수되는 오픈소스나 셀프 호스팅 솔루션이 필요한 분은 다른 선택지를 찾아보십시오.',
+          '개발사에 따르면 Excire Foto는 AI 검색, 인물 검색, 텍스트 인식, 동영상 검색, 사진 선별을 내 컴퓨터에서 제공하며 일회성 구매에 14일 체험이 있습니다. 반면 비공개 소스이고, Excire 계정과 코드가 필수이며, 활성화 후 오프라인 동작이 명시되지 않았고, 화면은 독일어와 영어뿐이며, 주요 버전은 유료입니다. 구독 없는 로컬 도구를 원하고 먼저 체험할 Windows 11·macOS 사진 사용자에게 맞습니다. 오픈소스나 자체 호스팅이 필요하면 다른 도구를 찾으세요.',
       },
       sources: {
         id: 'sources',
         title: '출처',
         items: [
-          '[Excire Foto 제품 페이지](https://excire.com/en/excire-foto/) — 기능, 로컬 처리 설명, 활성화와 업그레이드 정책. 2026년 10월 28일 확인.',
-          '[Excire 상점](https://excire.com/en/shop/) — 시스템 요구 사항과 구매 방식. 2026년 10월 28일 확인.',
-          '[Excire 체험판 페이지](https://excire.com/en/trial/) — 14일 체험판 조건. 2026년 10월 28일 확인.',
-          '[Excire Foto 2027 출시 안내](https://excire.com/en/excire-foto-2027-is-here/) — 출시일, 새 기능, 정가. 2026년 6월 15일 게시.',
-          '[Excire 뉴스](https://excire.com/en/news/) — 수상 관련 항목. 2026년 10월 28일 확인.',
-          '[Excire 지원 다운로드 문서](https://support.excire.com/portal/en/kb/articles/download-excire-foto-2027-16-6-2026) — 버전 5.0.2와 설치 파일. 2026년 10월 28일 확인.',
-          '[Excire 개인정보 처리방침](https://excire.com/en/datenschutzerklaerung/) — 웹사이트 데이터 처리, 활성화 제공업체, 결제. 2026년 10월 28일 확인.',
+          '[Excire Foto 제품 페이지](https://excire.com/en/excire-foto/) — 기능, 로컬 처리, 활성화, 업그레이드 정책.',
+          '[Excire 상점](https://excire.com/en/shop/) — 현재 버전, 언어, 요구 사양, 결제.',
+          '[Excire 체험 페이지](https://excire.com/en/trial/) — 14일 체험 조건.',
+          '[Excire Foto 2027 출시 게시물](https://excire.com/en/excire-foto-2027-is-here/) — 출시일과 정가(2026년 6월 15일).',
+          '[Excire 업데이트 게시물](https://excire.com/en/excire-foto-2027-video-search-reverse-geocoding-update/) — 동영상 검색과 역지오코딩(2026년 11월 9일).',
+          '[Excire 뉴스](https://excire.com/en/news/) — 업데이트와 수상 소식.',
+          '[Excire 지원 다운로드 문서](https://support.excire.com/portal/en/kb/articles/download-excire-foto-2027-16-6-2026) — 버전 5.1.1과 설치 파일.',
+          '[Excire 개인정보 처리방침](https://excire.com/en/datenschutzerklaerung/) — 웹사이트 데이터, 활성화 업체, 결제.',
+          '[PhotoWorkout 리뷰](https://www.photoworkout.com/?p=155339) — 업그레이드 가격의 제3자 출처.',
         ],
       },
       relatedReading: {
