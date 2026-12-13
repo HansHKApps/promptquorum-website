@@ -1,0 +1,628 @@
+
+## 2026-12-13 (vs origin/main)
+- An FGV study found none of 7 cloud AI platforms met all 14 LGPD checks. Local LLMs keep inference data in Brazil. What the LGPD requires and where local AI helps.
+- **In a 2025 study by FGV Direito Rio, none of seven popular cloud AI services (ChatGPT, Gemini, Claude, Copilot, Grok, DeepSeek and Meta AI) met all 14 LGPD checks applied to their privacy policies.** Only one of them named a legal mechanism for sending data abroad. Running large language models loc
+- What Local AI Does Not Cover
+- Running an LLM locally helps significantly with one major LGPD requirement — data residency — because with cloud features switched off, prompts and documents stay on your infrastructure at inference time, so there is no international data transfer. But it does not make you automatically compliant: y
+- A 2025 FGV study: none of 7 cloud AI platforms met all 14 LGPD checks
+- **LGPD** (Lei nº 13.709/2018) is Brazil\'s data protection law, in force since September 2020, with sanctions enforceable since August 2021; the regulator is the **ANPD**, a regulatory agency since 2026.
+- A 2025 **FGV study** found that none of seven cloud AI platforms (ChatGPT, Gemini, Claude, Copilot, Grok, DeepSeek, Meta AI) met all 14 checks of their privacy policies.
+- The widest gap in that study: only **one of seven** policies named a legal mechanism for international data transfers.
+- Running LLMs **locally keeps data in-country** at inference time, so that step needs no transfer route.
+- The LGPD (Lei Geral de Proteção de Dados, Lei nº 13.709/2018) is Brazil\'s general data protection law. It took effect in September 2020, with administrative sanctions enforceable from August 2021. The regulator is the ANPD, which Law 15.352/2026 turned into a regulatory agency, the Agência Nacional
+- Core obligations relevant to AI use: a lawful basis for every processing activity, data-subject rights (access, correction, deletion, portability), data minimization, clear and accessible information about the processing, and limits on international data transfers.
+- A separate AI bill (PL 2338/2023) has passed the Senate and is still pending in the Chamber of Deputies, so it is not law yet.
+- The Center for Technology and Society at FGV Direito Rio checked the privacy policies of ChatGPT, Gemini, Claude, Copilot, Grok, DeepSeek and Meta AI against 14 yes/no LGPD questions. None got 14 out of 14. Gemini, Claude and Meta AI scored highest with 11 each.
+- Grok and DeepSeek had no privacy policy in Portuguese. Only Claude listed all data-subject rights, and only Gemini and Meta AI named a data protection officer. The LGPD asks for clear information, and ANPD\'s transfer regulation requires the transfer notice to be in Portuguese. The ANPD has also pub
+- Data location is the second issue. A prompt sent to a cloud AI service is often processed outside Brazil, and Art. 33 allows such transfers only through listed routes, for example an adequacy decision, ANPD\'s standard contractual clauses (Resolution 19/2024) or specific consent. Since January 2026 
+- The table reports the study\'s findings from 2025. Vendors may have changed their policies since, and PromptQuorum has not re-checked them. This is not legal advice.
+- Source: [FGV Direito Rio study (PDF, in Portuguese)](https://portal.fgv.br/sites/default/files/uploads/cartilha-ia-generativa.pdf). It assessed published privacy documents, not the services\' technical behaviour, and is academic research, not a ruling.
+- Running an LLM locally means inference happens on hardware you control — a laptop, a workstation, or an on-premise server. The prompts you send, the documents you feed in, and the responses generated stay on your infrastructure, as long as cloud features are switched off. There is no international d
+- For a quick local setup, Ollama runs downloaded models with a single command on Windows, macOS or Linux. Ollama also offers cloud models and web search that do send data off your machine; [switch them off](https://docs.ollama.com/faq) with `OLLAMA_NO_CLOUD=1`. llama.cpp suits CPU-only servers and ai
+- Local AI is not a complete compliance solution on its own. You still need a lawful basis for processing personal data, a way to honour data-subject rights for data stored in logs or databases, a retention policy and internal governance. What local inference removes is the cross-border transfer at th
+- What Local AI Does Not Cover
+- These duties apply whether the model runs in a data center abroad or on a machine in your office:
+- **Data protection officer (encarregado):** Art. 41 requires controllers to appoint one and publish the contact details. [ANPD Resolution 2/2022](https://www.gov.br/anpd/pt-br/acesso-a-informacao/institucional/atos-normativos/regulamentacoes_anpd/resolucao-cd-anpd-no-2-de-27-de-janeiro-de-2022) exemp
+- **Security incidents:** where an incident may cause relevant risk or damage, notify the ANPD and the people affected. The general deadline under Resolution 15/2024 is three business days; small agents get longer.
+- **Impact report (RIPD):** the ANPD can require a data protection impact report (Art. 38).
+- **Automated decisions:** people can ask for a review of decisions made solely by automated processing that affect their interests (Art. 20).
+- **Copies of data:** chat histories, logs and RAG vector databases can hold personal data. Include them in access and deletion requests.
+- **Runtime — Ollama (recommended):** one-command install and model management on Windows, macOS, or Linux. A simple starting point for most teams.
+- **Model: Qwen3 8B.** A 5.2 GB download from a family that its maker says covers up to 119 languages. `ollama run qwen3:8b`.
+- **Model: Qwen3 14B.** A 9.3 GB download for cards with about 12 GB of VRAM. `ollama run qwen3:14b`.
+- **Model: Llama 3.1 8B.** Portuguese is one of its eight official languages; 4.9 GB download. `ollama run llama3.1:8b`.
+- **Model: Maritaca S5 Nano.** An open-weight model made in Brazil, 2.8 GB at Q4_K_M. See the [model card](https://huggingface.co/maritaca-ai/S5-nano).
+- **Hardware:** small models run on CPU alone, but slowly; a GPU with 8 GB of VRAM holds the 8B downloads. PromptQuorum has not benchmarked these models in Portuguese.
+- You still publish your own
+- Art. 33 applies if abroad
+- Transfer mechanism to document
+- No transfer to document for inference
+- No — not by itself. It helps significantly with data residency, because, with cloud features switched off, data stays on your infrastructure at inference time. But you still need a lawful basis for processing, data-subject rights processes, data-retention policies, and a DPO where required. This is 
+- Not automatically. Using cloud AI is not banned, but the company must meet the LGPD: a lawful basis, clear information and, for data sent abroad, a valid Art. 33 transfer route. The risk is higher with sensitive personal data. Assess it with your DPO.
+- Everything involved in inference: the prompts you send, any documents you feed the model, and the responses it generates. With cloud features switched off, none of this leaves your machine or server during processing.
+- Usually yes. Art. 41 requires controllers to appoint a data protection officer whether processing is local or in the cloud. ANPD Resolution 2/2022 exempts qualifying small-scale agents, not for high-risk processing, and they must still offer a contact channel. Confirm your case with counsel.
+- A practical first choice is Qwen3 8B, a 5.2 GB download in Ollama. Maritaca AI\'s S5 Nano is an open-weight model made in Brazil. Sabiá-3 has no downloadable weights, so it does not run locally. PromptQuorum has not benchmarked these models in Portuguese. See our guide to local LLMs for Brazilian Po
+- Yes, for small models. Qwen3 8B is a 5.2 GB download and fits on many laptops with 16 GB of RAM, but it is much slower on CPU alone than on a GPU. PromptQuorum has not measured it, so test it on your own hardware.
+- The ANPD is Brazil\'s data protection authority, created to oversee and enforce the LGPD. Law 15.352/2026 turned it into a regulatory agency, the Agência Nacional de Proteção de Dados. Official guidance is at [gov.br/anpd](https://www.gov.br/anpd).
+- They share a structure: data-subject rights, a required lawful basis and limits on international transfers. LGPD fines reach up to 2% of revenue in Brazil, capped at R$ 50 million per infraction. The GDPR\'s upper tier is higher: up to €20 million or 4% of worldwide annual turnover.
+- Can Brazilian personal data be sent to the EU?
+- Yes, more easily since January 2026: ANPD Resolution 32/2026 recognizes the EU and EEA as providing adequate protection, so no extra transfer tool is needed for that step. Other LGPD duties still apply, and the decision does not cover the United States.
+- How fast must a data breach be reported?
+- Under ANPD Resolution 15/2024, the general deadline is three business days once the controller knows personal data was affected, when the incident may cause relevant risk or damage. Both the ANPD and the people affected are notified. Small-scale agents get double the time. Local systems are covered 
+- [Best Local LLMs for Brazilian Portuguese (2026)](/local-llms/best-local-llms-portuguese-language-2026) — Which models handle PT-BR and how to run them
+- FGV Direito Rio, Center for Technology and Society. Luca Belli et al., [IA Generativa e LGPD (PDF)](https://portal.fgv.br/sites/default/files/uploads/cartilha-ia-generativa.pdf), 2025
+- Brazil. [LGPD, Lei nº 13.709/2018, consolidated text](https://www2.camara.leg.br/legin/fed/lei/2018/lei-13709-14-agosto-2018-787077-normaatualizada-pl.html) and [Lei nº 15.352/2026](https://www2.camara.leg.br/legin/fed/lei/2026/lei-15352-25-fevereiro-2026-798731-publicacaooriginal-178208-pl.html)
+- ANPD. [Resolution 19/2024 on international transfers](https://www.gov.br/anpd/pt-br/acesso-a-informacao/institucional/atos-normativos/regulamentacoes_anpd/resolucao-cd-anpd-no-19-de-23-de-agosto-de-2024), [Resolution 32/2026 on EU adequacy](https://www.gov.br/anpd/pt-br/centrais-de-conteudo/outros-d
+- Ollama, [FAQ on local and cloud processing](https://docs.ollama.com/faq)
+- An FGV study found none of 7 cloud AI platforms met all 14 LGPD checks. Local LLMs keep inference data in Brazil. What the LGPD requires and where local AI helps.
+- No — not by itself. It helps significantly with data residency, because, with cloud features switched off, data stays on your infrastructure at inference time. But you still need a lawful basis for processing, data-subject rights processes, data-retention policies, and a DPO where required. This is 
+- Not automatically. Using cloud AI is not banned, but the company must meet the LGPD: a lawful basis, clear information and, for data sent abroad, a valid Art. 33 transfer route. The risk is higher with sensitive personal data. Assess it with your DPO.
+- Everything involved in inference: the prompts you send, any documents you feed the model, and the responses it generates. With cloud features switched off, none of this leaves your machine or server during processing.
+- Usually yes. Art. 41 requires controllers to appoint a data protection officer whether processing is local or in the cloud. ANPD Resolution 2/2022 exempts qualifying small-scale agents, not for high-risk processing, and they must still offer a contact channel. Confirm your case with counsel.
+- A practical first choice is Qwen3 8B, a 5.2 GB download in Ollama. Maritaca AI\'s S5 Nano is an open-weight model made in Brazil. Sabiá-3 has no downloadable weights, so it does not run locally. PromptQuorum has not benchmarked these models in Portuguese. See our guide to local LLMs for Brazilian Po
+- Yes, for small models. Qwen3 8B is a 5.2 GB download and fits on many laptops with 16 GB of RAM, but it is much slower on CPU alone than on a GPU. PromptQuorum has not measured it, so test it on your own hardware.
+- The ANPD is Brazil\'s data protection authority, created to oversee and enforce the LGPD. Law 15.352/2026 turned it into a regulatory agency, the Agência Nacional de Proteção de Dados. Official guidance is at [gov.br/anpd](https://www.gov.br/anpd).
+- They share a structure: data-subject rights, a required lawful basis and limits on international transfers. LGPD fines reach up to 2% of revenue in Brazil, capped at R$ 50 million per infraction. The GDPR\'s upper tier is higher: up to €20 million or 4% of worldwide annual turnover.
+- Can Brazilian personal data be sent to the EU?
+- Yes, more easily since January 2026: ANPD Resolution 32/2026 recognizes the EU and EEA as providing adequate protection, so no extra transfer tool is needed for that step. Other LGPD duties still apply, and the decision does not cover the United States.
+- How fast must a data breach be reported?
+- Under ANPD Resolution 15/2024, the general deadline is three business days once the controller knows personal data was affected, when the incident may cause relevant risk or damage. Both the ANPD and the people affected are notified. Small-scale agents get double the time. Local systems are covered 
+- Estudo da FGV: nenhuma de 7 plataformas de IA na nuvem cumpriu os 14 critérios da LGPD. LLMs locais mantêm a inferência no Brasil. O que a lei exige e onde a IA local ajuda.
+- **Em um estudo de 2025 da FGV Direito Rio, nenhum de sete serviços populares de IA na nuvem (ChatGPT, Gemini, Claude, Copilot, Grok, DeepSeek e Meta AI) atendeu aos 14 critérios da LGPD aplicados às políticas de privacidade.** Apenas um deles informava um mecanismo legal para enviar dados ao exterio
+- O que a IA local não resolve
+- Rodar um LLM localmente ajuda muito com uma grande exigência da LGPD — a manutenção dos dados no país — porque, com os recursos de nuvem desativados, os prompts e documentos ficam na sua infraestrutura no momento da inferência, então não há transferência internacional de dados. Mas isso não torna vo
+- Estudo da FGV de 2025: nenhuma das 7 plataformas de IA cumpriu os 14 critérios
+- A **LGPD** (Lei nº 13.709/2018) é a lei brasileira de proteção de dados, em vigor desde setembro de 2020, com sanções aplicáveis desde agosto de 2021; o regulador é a **ANPD**, agência reguladora desde 2026.
+- Um **estudo da FGV** de 2025 constatou que nenhuma de sete plataformas de IA na nuvem (ChatGPT, Gemini, Claude, Copilot, Grok, DeepSeek, Meta AI) atendeu aos 14 critérios aplicados às políticas de privacidade.
+- A maior lacuna no estudo: só **uma das sete** políticas informava um mecanismo legal para transferências internacionais de dados.
+- Rodar LLMs **localmente mantém os dados no país** no momento da inferência, e essa etapa dispensa um mecanismo de transferência.
+- A LGPD (Lei Geral de Proteção de Dados, Lei nº 13.709/2018) é a lei geral de proteção de dados do Brasil. Entrou em vigor em setembro de 2020, com sanções administrativas aplicáveis desde agosto de 2021. O regulador é a ANPD, que a Lei nº 15.352/2026 transformou em agência reguladora, a Agência Naci
+- Obrigações centrais relevantes para o uso de IA: base legal para cada atividade de tratamento, direitos do titular (acesso, correção, eliminação, portabilidade), minimização de dados, informação clara e acessível sobre o tratamento e limites às transferências internacionais.
+- Um projeto de lei específico sobre IA (PL 2338/2023) foi aprovado no Senado e ainda tramita na Câmara dos Deputados, portanto ainda não é lei.
+- O Centro de Tecnologia e Sociedade da FGV Direito Rio avaliou as políticas de privacidade de ChatGPT, Gemini, Claude, Copilot, Grok, DeepSeek e Meta AI com 14 perguntas de sim ou não baseadas na LGPD. Nenhuma atingiu 14 de 14. Gemini, Claude e Meta AI tiveram a maior pontuação, 11 cada.
+- Grok e DeepSeek não tinham política de privacidade em português. Só o Claude listava todos os direitos do titular, e só Gemini e Meta AI identificavam o encarregado. A LGPD exige informação clara, e o regulamento de transferência da ANPD exige que o aviso sobre a transferência esteja em português. A
+- A localização dos dados é o segundo ponto. Um prompt enviado a uma IA na nuvem muitas vezes é processado fora do Brasil, e o art. 33 só permite essa transferência pelas vias listadas, como decisão de adequação, cláusulas-padrão contratuais da ANPD (Resolução nº 19/2024) ou consentimento específico. 
+- A tabela reproduz os resultados do estudo, de 2025. Os fornecedores podem ter mudado suas políticas desde então, e a PromptQuorum não as verificou novamente. Isto não é aconselhamento jurídico.
+- Base do art. 33 informada?
+- Critérios atendidos (de 14)
+- Base do art. 33 informada?
+- Critérios atendidos (de 14)
+- Base do art. 33 informada?
+- Critérios atendidos (de 14)
+- Base do art. 33 informada?
+- Critérios atendidos (de 14)
+- Base do art. 33 informada?
+- Critérios atendidos (de 14)
+- Base do art. 33 informada?
+- Critérios atendidos (de 14)
+- Base do art. 33 informada?
+- Critérios atendidos (de 14)
+- Base do art. 33 informada?
+- Critérios atendidos (de 14)
+- Fonte: [estudo da FGV Direito Rio (PDF)](https://portal.fgv.br/sites/default/files/uploads/cartilha-ia-generativa.pdf). Avaliou documentos de privacidade publicados, não o funcionamento técnico dos serviços, e é pesquisa acadêmica, não uma decisão.
+- Rodar um LLM localmente significa que a inferência acontece em hardware que você controla — um notebook, uma estação de trabalho ou um servidor on-premise. Os prompts que você envia, os documentos que você fornece e as respostas geradas ficam na sua infraestrutura, desde que os recursos de nuvem est
+- Para começar rápido, o Ollama roda modelos baixados com um único comando no Windows, macOS ou Linux. O Ollama também oferece modelos em nuvem e busca na web, que enviam dados para fora da sua máquina; [desative-os](https://docs.ollama.com/faq) com `OLLAMA_NO_CLOUD=1`. O llama.cpp serve a servidores 
+- A IA local não é, por si só, uma solução completa de conformidade. Você ainda precisa de base legal para tratar dados pessoais, de um modo de atender aos direitos do titular sobre dados guardados em logs ou bancos de dados, de uma política de retenção e de governança interna. A inferência local elim
+- O que a IA local não resolve
+- Estas obrigações valem tanto para um modelo em um data center no exterior quanto para uma máquina no seu escritório:
+- **Encarregado (DPO):** o art. 41 exige que o controlador o indique e divulgue o contato. A [Resolução CD/ANPD nº 2/2022](https://www.gov.br/anpd/pt-br/acesso-a-informacao/institucional/atos-normativos/regulamentacoes_anpd/resolucao-cd-anpd-no-2-de-27-de-janeiro-de-2022) dispensa agentes de pequeno p
+- **Incidentes de segurança:** se o incidente puder causar risco ou dano relevante, comunique a ANPD e os titulares. O prazo geral da Resolução nº 15/2024 é de três dias úteis; agentes de pequeno porte têm prazo maior.
+- **Relatório de impacto (RIPD):** a ANPD pode exigir o relatório de impacto à proteção de dados (art. 38).
+- **Decisões automatizadas:** o titular pode pedir a revisão de decisões tomadas unicamente por tratamento automatizado que afetem seus interesses (art. 20).
+- **Cópias dos dados:** históricos de chat, logs e bancos vetoriais de RAG podem conter dados pessoais. Inclua-os nos pedidos de acesso e eliminação.
+- **Runtime — Ollama (recomendado):** instalação e gerenciamento de modelos com um comando no Windows, macOS ou Linux. Um ponto de partida simples para a maioria das equipes.
+- **Modelo: Qwen3 8B.** Download de 5,2 GB, de uma família que, segundo o fabricante, cobre até 119 idiomas. `ollama run qwen3:8b`.
+- **Modelo: Qwen3 14B.** Download de 9,3 GB para placas com cerca de 12 GB de VRAM. `ollama run qwen3:14b`.
+- **Modelo: Llama 3.1 8B.** O português é um dos oito idiomas oficiais; download de 4,9 GB. `ollama run llama3.1:8b`.
+- **Modelo: Maritaca S5 Nano.** Modelo de pesos abertos feito no Brasil, 2,8 GB em Q4_K_M. Veja o [cartão do modelo](https://huggingface.co/maritaca-ai/S5-nano).
+- **Hardware:** modelos pequenos rodam só na CPU, mas devagar; uma GPU com 8 GB de VRAM comporta os downloads de 8B. A PromptQuorum não testou esses modelos em português.
+- Em geral, servidores no exterior
+- Art. 33 se for ao exterior
+- Documentação da transferência
+- Sem transferência na inferência
+- Não — não por si só. Ajuda muito com a residência de dados, porque, com os recursos de nuvem desativados, os dados ficam na sua infraestrutura no momento da inferência. Mas você ainda precisa de uma base legal para o tratamento, de processos para os direitos do titular, de políticas de retenção de d
+- Não automaticamente. Usar IA na nuvem não é proibido, mas a empresa precisa cumprir a LGPD: base legal, informação clara e, para dados enviados ao exterior, uma via de transferência válida do art. 33. O risco é maior com dados pessoais sensíveis. Avalie com seu DPO.
+- Tudo que está envolvido na inferência: os prompts que você envia, quaisquer documentos que você fornece ao modelo e as respostas que ele gera. Com os recursos de nuvem desativados, nada disso sai da sua máquina ou servidor durante o processamento.
+- Em regra, sim. O art. 41 exige que o controlador indique um encarregado, seja o processamento local ou na nuvem. A Resolução CD/ANPD nº 2/2022 dispensa agentes de pequeno porte, salvo em tratamento de alto risco, que ainda precisam oferecer um canal de contato. Confirme o seu caso com assessoria jur
+- Uma primeira escolha prática é o Qwen3 8B, um download de 5,2 GB no Ollama. O S5 Nano da Maritaca AI é um modelo de pesos abertos feito no Brasil. O Sabiá-3 não tem pesos para download, portanto não roda localmente. A PromptQuorum não testou esses modelos em português. Veja nosso guia de LLMs locais
+- Sim, para modelos pequenos. O Qwen3 8B é um download de 5,2 GB e cabe em muitos notebooks com 16 GB de RAM, mas só na CPU é bem mais lento do que em uma GPU. A PromptQuorum não mediu; teste no seu hardware.
+- A ANPD é a autoridade de proteção de dados do Brasil, criada para supervisionar e fiscalizar a LGPD. A Lei nº 15.352/2026 a transformou em agência reguladora, a Agência Nacional de Proteção de Dados. A orientação oficial está em [gov.br/anpd](https://www.gov.br/anpd).
+- Elas compartilham uma estrutura: direitos do titular, base legal obrigatória e limites às transferências internacionais. As multas da LGPD chegam a 2% do faturamento no Brasil, limitadas a R$ 50 milhões por infração. A faixa máxima do GDPR é maior: até € 20 milhões ou 4% do faturamento anual mundial
+- Posso enviar dados pessoais do Brasil para a UE?
+- Sim, com mais facilidade desde janeiro de 2026: a Resolução CD/ANPD nº 32/2026 reconhece a UE e o EEE como tendo proteção adequada, sem necessidade de outro instrumento de transferência nessa etapa. As demais obrigações da LGPD continuam, e a decisão não abrange os Estados Unidos.
+- Em quanto tempo um incidente de dados deve ser comunicado?
+- Pela Resolução CD/ANPD nº 15/2024, o prazo geral é de três dias úteis a partir do momento em que o controlador sabe que dados pessoais foram afetados, quando o incidente puder causar risco ou dano relevante. Comunica-se a ANPD e os titulares. Agentes de pequeno porte têm prazo em dobro. Sistemas loc
+- [Melhores LLMs Locais para Português Brasileiro (2026)](/pt/local-llms/best-local-llms-portuguese-language-2026) — Quais modelos lidam com PT-BR e como rodá-los
+- FGV Direito Rio, Centro de Tecnologia e Sociedade. Luca Belli et al., [IA Generativa e LGPD (PDF)](https://portal.fgv.br/sites/default/files/uploads/cartilha-ia-generativa.pdf), 2025
+- Brasil. [LGPD, Lei nº 13.709/2018, texto atualizado](https://www2.camara.leg.br/legin/fed/lei/2018/lei-13709-14-agosto-2018-787077-normaatualizada-pl.html) e [Lei nº 15.352/2026](https://www2.camara.leg.br/legin/fed/lei/2026/lei-15352-25-fevereiro-2026-798731-publicacaooriginal-178208-pl.html)
+- ANPD. [Resolução nº 19/2024 (transferência internacional)](https://www.gov.br/anpd/pt-br/acesso-a-informacao/institucional/atos-normativos/regulamentacoes_anpd/resolucao-cd-anpd-no-19-de-23-de-agosto-de-2024), [Resolução nº 32/2026 (adequação da UE)](https://www.gov.br/anpd/pt-br/centrais-de-conteud
+- Ollama, [FAQ sobre processamento local e em nuvem](https://docs.ollama.com/faq)
+- Estudo da FGV: nenhuma de 7 plataformas de IA na nuvem cumpriu os 14 critérios da LGPD. LLMs locais mantêm a inferência no Brasil. O que a lei exige e onde a IA local ajuda.
+- Não — não por si só. Ajuda muito com a residência de dados, porque, com os recursos de nuvem desativados, os dados ficam na sua infraestrutura no momento da inferência. Mas você ainda precisa de uma base legal para o tratamento, de processos para os direitos do titular, de políticas de retenção de d
+- Não automaticamente. Usar IA na nuvem não é proibido, mas a empresa precisa cumprir a LGPD: base legal, informação clara e, para dados enviados ao exterior, uma via de transferência válida do art. 33. O risco é maior com dados pessoais sensíveis. Avalie com seu DPO.
+- Tudo que está envolvido na inferência: os prompts que você envia, quaisquer documentos que você fornece ao modelo e as respostas que ele gera. Com os recursos de nuvem desativados, nada disso sai da sua máquina ou servidor durante o processamento.
+- Em regra, sim. O art. 41 exige que o controlador indique um encarregado, seja o processamento local ou na nuvem. A Resolução CD/ANPD nº 2/2022 dispensa agentes de pequeno porte, salvo em tratamento de alto risco, que ainda precisam oferecer um canal de contato. Confirme o seu caso com assessoria jur
+- Uma primeira escolha prática é o Qwen3 8B, um download de 5,2 GB no Ollama. O S5 Nano da Maritaca AI é um modelo de pesos abertos feito no Brasil. O Sabiá-3 não tem pesos para download, portanto não roda localmente. A PromptQuorum não testou esses modelos em português. Veja nosso guia de LLMs locais
+- Sim, para modelos pequenos. O Qwen3 8B é um download de 5,2 GB e cabe em muitos notebooks com 16 GB de RAM, mas só na CPU é bem mais lento do que em uma GPU. A PromptQuorum não mediu; teste no seu hardware.
+- A ANPD é a autoridade de proteção de dados do Brasil, criada para supervisionar e fiscalizar a LGPD. A Lei nº 15.352/2026 a transformou em agência reguladora, a Agência Nacional de Proteção de Dados. A orientação oficial está em [gov.br/anpd](https://www.gov.br/anpd).
+- Elas compartilham uma estrutura: direitos do titular, base legal obrigatória e limites às transferências internacionais. As multas da LGPD chegam a 2% do faturamento no Brasil, limitadas a R$ 50 milhões por infração. A faixa máxima do GDPR é maior: até € 20 milhões ou 4% do faturamento anual mundial
+- Posso enviar dados pessoais do Brasil para a UE?
+- Sim, com mais facilidade desde janeiro de 2026: a Resolução CD/ANPD nº 32/2026 reconhece a UE e o EEE como tendo proteção adequada, sem necessidade de outro instrumento de transferência nessa etapa. As demais obrigações da LGPD continuam, e a decisão não abrange os Estados Unidos.
+- Em quanto tempo um incidente de dados deve ser comunicado?
+- Pela Resolução CD/ANPD nº 15/2024, o prazo geral é de três dias úteis a partir do momento em que o controlador sabe que dados pessoais foram afetados, quando o incidente puder causar risco ou dano relevante. Comunica-se a ANPD e os titulares. Agentes de pequeno porte têm prazo em dobro. Sistemas loc
+- FGV-Studie: Keine von 7 Cloud-KI-Plattformen erfüllte alle 14 LGPD-Prüfpunkte. Lokale LLMs halten die Inferenz in Brasilien. Was die LGPD verlangt und wo lokale KI hilft.
+- **In einer Studie der FGV Direito Rio von 2025 erfüllte keiner von sieben bekannten Cloud-KI-Diensten (ChatGPT, Gemini, Claude, Copilot, Grok, DeepSeek und Meta AI) alle 14 LGPD-Prüfpunkte zu den Datenschutzerklärungen.** Nur einer nannte einen Rechtsmechanismus für die Übermittlung ins Ausland. Wen
+- Was lokale KI nicht abdeckt
+- Der lokale Betrieb eines LLM hilft erheblich bei einer zentralen LGPD-Anforderung — der Datenlokalisierung — weil Prompts und Dokumente bei abgeschalteten Cloud-Funktionen zur Inferenzzeit auf Ihrer Infrastruktur bleiben, sodass keine internationale Datenübermittlung stattfindet. Aber er macht Sie n
+- FGV-Studie 2025: Keine von 7 Cloud-KI-Plattformen erfüllte alle 14 LGPD-Prüfpunkte
+- Die **LGPD** (Lei nº 13.709/2018) ist Brasiliens Datenschutzgesetz, in Kraft seit September 2020, mit seit August 2021 vollstreckbaren Sanktionen; Aufsicht ist die **ANPD**, seit 2026 eine Regulierungsbehörde.
+- Eine **FGV-Studie** von 2025 ergab, dass keine von sieben Cloud-KI-Plattformen (ChatGPT, Gemini, Claude, Copilot, Grok, DeepSeek, Meta AI) alle 14 Prüfpunkte zu den Datenschutzerklärungen erfüllte.
+- Die größte Lücke in der Studie: Nur **eine von sieben** Erklärungen nannte einen Rechtsmechanismus für internationale Datenübermittlungen.
+- Der lokale Betrieb von LLMs **hält Daten zur Inferenzzeit im Land** sodass dieser Schritt keinen Übermittlungsweg braucht.
+- Die LGPD (Lei Geral de Proteção de Dados, Lei nº 13.709/2018) ist das allgemeine Datenschutzgesetz Brasiliens. Sie trat im September 2020 in Kraft, Verwaltungssanktionen sind seit August 2021 vollstreckbar. Aufsicht ist die ANPD, die das Gesetz 15.352/2026 zur Regulierungsbehörde machte, der Agência
+- Die LGPD gilt für jede Organisation, die personenbezogene Daten von Personen in Brasilien verarbeitet, unabhängig davon, wo die Organisation selbst ansässig ist. Wie die DSGVO der EU hat sie eine extraterritoriale Reichweite. Für deutsche Unternehmen ist die LGPD ähnlich wie die DSGVO aufgebaut, sod
+- Kernpflichten mit Relevanz für den KI-Einsatz: eine Rechtsgrundlage für jede Verarbeitungstätigkeit, Betroffenenrechte (Auskunft, Berichtigung, Löschung, Übertragbarkeit), Datenminimierung, klare und zugängliche Informationen zur Verarbeitung und Grenzen für internationale Übermittlungen.
+- Ein eigener KI-Gesetzentwurf (PL 2338/2023) hat den Senat passiert und liegt noch in der Abgeordnetenkammer, ist also noch kein Gesetz.
+- Das Center for Technology and Society der FGV Direito Rio prüfte die Datenschutzerklärungen von ChatGPT, Gemini, Claude, Copilot, Grok, DeepSeek und Meta AI anhand von 14 Ja/Nein-Fragen zur LGPD. Keine erreichte 14 von 14. Gemini, Claude und Meta AI lagen mit je 11 vorn.
+- Grok und DeepSeek hatten keine Datenschutzerklärung auf Portugiesisch. Nur Claude führte alle Betroffenenrechte auf, und nur Gemini und Meta AI nannten einen Datenschutzbeauftragten. Die LGPD verlangt klare Informationen, und die Übermittlungsverordnung der ANPD verlangt den Hinweis zur Übermittlung
+- Der zweite Punkt ist der Datenstandort. Ein Prompt an einen Cloud-KI-Dienst wird oft außerhalb Brasiliens verarbeitet, und Art. 33 erlaubt solche Übermittlungen nur auf den genannten Wegen, etwa per Angemessenheitsbeschluss, mit den Standardvertragsklauseln der ANPD (Resolution 19/2024) oder mit aus
+- Die Tabelle gibt die Befunde der Studie von 2025 wieder. Anbieter können ihre Erklärungen seitdem geändert haben, und PromptQuorum hat sie nicht erneut geprüft. Dies ist keine Rechtsberatung.
+- Erklärung auf Portugiesisch?
+- Erklärung auf Portugiesisch?
+- Erklärung auf Portugiesisch?
+- Erklärung auf Portugiesisch?
+- Erklärung auf Portugiesisch?
+- Erklärung auf Portugiesisch?
+- Erklärung auf Portugiesisch?
+- Erklärung auf Portugiesisch?
+- Quelle: [Studie der FGV Direito Rio (PDF, Portugiesisch)](https://portal.fgv.br/sites/default/files/uploads/cartilha-ia-generativa.pdf). Geprüft wurden veröffentlichte Datenschutzdokumente, nicht das technische Verhalten der Dienste; es ist akademische Forschung, keine behördliche Entscheidung.
+- Ein LLM lokal zu betreiben bedeutet, dass die Inferenz auf von Ihnen kontrollierter Hardware stattfindet — einem Laptop, einer Workstation oder einem On-Premise-Server. Die Prompts, die Sie senden, die Dokumente, die Sie einspeisen, und die erzeugten Antworten bleiben auf Ihrer Infrastruktur, solang
+- Für den schnellen Start führt Ollama heruntergeladene Modelle mit einem Befehl unter Windows, macOS oder Linux aus. Ollama bietet auch Cloud-Modelle und Websuche, die Daten von Ihrem Rechner senden; [schalten Sie diese ab](https://docs.ollama.com/faq) mit `OLLAMA_NO_CLOUD=1`. llama.cpp eignet sich f
+- Lokale KI ist für sich allein keine vollständige Konformitätslösung. Sie benötigen weiterhin eine Rechtsgrundlage für die Verarbeitung personenbezogener Daten, einen Weg, Betroffenenrechte für Daten in Logs oder Datenbanken zu erfüllen, eine Aufbewahrungsrichtlinie und interne Governance. Lokale Inf
+- Was lokale KI nicht abdeckt
+- Diese Pflichten gelten, egal ob das Modell in einem Rechenzentrum im Ausland oder auf einem Rechner in Ihrem Büro läuft:
+- **Datenschutzbeauftragter (encarregado):** Art. 41 verlangt, dass Verantwortliche einen benennen und seine Kontaktdaten veröffentlichen. Die [ANPD-Resolution 2/2022](https://www.gov.br/anpd/pt-br/acesso-a-informacao/institucional/atos-normativos/regulamentacoes_anpd/resolucao-cd-anpd-no-2-de-27-de-j
+- **Sicherheitsvorfälle:** Kann ein Vorfall ein relevantes Risiko oder einen Schaden verursachen, sind ANPD und Betroffene zu informieren. Die allgemeine Frist nach Resolution 15/2024 beträgt drei Werktage; kleine Akteure haben mehr Zeit.
+- **Folgenabschätzung (RIPD):** Die ANPD kann einen Datenschutz-Folgenabschätzungsbericht verlangen (Art. 38).
+- **Automatisierte Entscheidungen:** Betroffene können die Überprüfung von Entscheidungen verlangen, die allein automatisiert getroffen wurden und ihre Interessen berühren (Art. 20).
+- **Datenkopien:** Chatverläufe, Logs und RAG-Vektordatenbanken können personenbezogene Daten enthalten. Beziehen Sie sie in Auskunfts- und Löschanfragen ein.
+- **Laufzeit — Ollama (empfohlen):** Installation und Modellverwaltung mit einem Befehl unter Windows, macOS oder Linux. Ein einfacher Ausgangspunkt für die meisten Teams.
+- **Modell: Qwen3 8B.** 5,2 GB Download aus einer Familie, die laut Hersteller bis zu 119 Sprachen abdeckt. `ollama run qwen3:8b`.
+- **Modell: Qwen3 14B.** 9,3 GB Download für Karten mit rund 12 GB VRAM. `ollama run qwen3:14b`.
+- **Modell: Llama 3.1 8B.** Portugiesisch ist eine der acht offiziellen Sprachen; 4,9 GB Download. `ollama run llama3.1:8b`.
+- **Modell: Maritaca S5 Nano.** Ein Open-Weight-Modell aus Brasilien, 2,8 GB bei Q4_K_M. Siehe die [Modellkarte](https://huggingface.co/maritaca-ai/S5-nano).
+- **Hardware:** Kleine Modelle laufen rein auf der CPU, aber langsam; eine GPU mit 8 GB VRAM fasst die 8B-Downloads. PromptQuorum hat diese Modelle nicht auf Portugiesisch getestet.
+- Eigenen veröffentlichen Sie selbst
+- Dokumentation der Übermittlung
+- Mechanismus zu dokumentieren
+- Keine Übermittlung bei Inferenz
+- Nein — nicht für sich allein. Es hilft erheblich bei der Datenlokalisierung, weil Daten bei abgeschalteten Cloud-Funktionen zur Inferenzzeit auf Ihrer Infrastruktur bleiben. Aber Sie benötigen weiterhin eine Rechtsgrundlage für die Verarbeitung, Prozesse für Betroffenenrechte, Aufbewahrungsrichtlini
+- Nicht automatisch. Cloud-KI ist nicht verboten, aber das Unternehmen muss die LGPD erfüllen: Rechtsgrundlage, klare Information und für Daten ins Ausland einen gültigen Übermittlungsweg nach Art. 33. Bei sensiblen Daten ist das Risiko höher. Bewerten Sie es mit Ihrem Datenschutzbeauftragten.
+- Alles, was an der Inferenz beteiligt ist: die Prompts, die Sie senden, alle Dokumente, die Sie dem Modell zuführen, und die erzeugten Antworten. Bei abgeschalteten Cloud-Funktionen verlässt nichts davon während der Verarbeitung Ihre Maschine oder Ihren Server.
+- In der Regel ja. Art. 41 verlangt von Verantwortlichen einen Datenschutzbeauftragten, ob lokal oder in der Cloud verarbeitet wird. Die ANPD-Resolution 2/2022 befreit kleine Akteure, nicht bei risikoreicher Verarbeitung; sie müssen dennoch einen Kontaktkanal anbieten. Klären Sie Ihren Fall mit einem 
+- Eine praktische erste Wahl ist Qwen3 8B, ein 5,2-GB-Download in Ollama. S5 Nano von Maritaca AI ist ein Open-Weight-Modell aus Brasilien. Für Sabiá-3 gibt es keine herunterladbaren Gewichte, es läuft also nicht lokal. PromptQuorum hat diese Modelle nicht auf Portugiesisch getestet. Siehe unseren Lei
+- Ja, für kleine Modelle. Qwen3 8B ist ein 5,2-GB-Download und passt auf viele Laptops mit 16 GB RAM, ist auf der CPU allein aber deutlich langsamer als auf einer GPU. PromptQuorum hat es nicht gemessen; testen Sie auf Ihrer Hardware.
+- Die ANPD ist Brasiliens Datenschutzbehörde zur Überwachung und Durchsetzung der LGPD. Das Gesetz 15.352/2026 machte sie zur Regulierungsbehörde, der Agência Nacional de Proteção de Dados. Offizielle Hinweise unter [gov.br/anpd](https://www.gov.br/anpd).
+- LGPD und DSGVO sind ähnlich aufgebaut: Betroffenenrechte, erforderliche Rechtsgrundlage und Grenzen für internationale Übermittlungen. LGPD-Bußgelder erreichen bis zu 2 % des Umsatzes in Brasilien, gedeckelt auf R$ 50 Millionen pro Verstoß. Die obere Stufe der DSGVO liegt höher: bis zu 20 Millionen 
+- Verarbeitet ein deutscher Mittelständler personenbezogene Daten von Personen in Brasilien, etwa über eine Tochtergesellschaft, einen Online-Shop oder lokale Kunden, kann die LGPD unabhängig vom Firmensitz gelten. Praktisch heißt das: klare Datenschutzinformationen (für die Übermittlung auf Portugies
+- Dürfen personenbezogene Daten aus Brasilien in die EU übermittelt werden?
+- Ja, seit Januar 2026 einfacher: Die ANPD-Resolution 32/2026 erkennt EU und EWR als angemessen an, sodass für diesen Schritt kein weiteres Übermittlungsinstrument nötig ist. Die übrigen LGPD-Pflichten bleiben, und der Beschluss erfasst die Vereinigten Staaten nicht.
+- Wie schnell muss ein Datenschutzvorfall gemeldet werden?
+- Nach der ANPD-Resolution 15/2024 gilt allgemein eine Frist von drei Werktagen, sobald der Verantwortliche weiß, dass personenbezogene Daten betroffen sind, und der Vorfall ein relevantes Risiko oder einen Schaden verursachen kann. Informiert werden ANPD und Betroffene. Kleine Akteure haben die doppe
+- [Beste lokale LLMs für brasilianisches Portugiesisch (2026)](/de/local-llms/best-local-llms-portuguese-language-2026) — Welche Modelle mit PT-BR umgehen und wie man sie betreibt
+- FGV Direito Rio, Center for Technology and Society. Luca Belli et al., [IA Generativa e LGPD (PDF)](https://portal.fgv.br/sites/default/files/uploads/cartilha-ia-generativa.pdf), 2025
+- Brasilien. [LGPD, Lei nº 13.709/2018, konsolidierter Text](https://www2.camara.leg.br/legin/fed/lei/2018/lei-13709-14-agosto-2018-787077-normaatualizada-pl.html) und [Lei nº 15.352/2026](https://www2.camara.leg.br/legin/fed/lei/2026/lei-15352-25-fevereiro-2026-798731-publicacaooriginal-178208-pl.htm
+- ANPD. [Resolution 19/2024 zu internationalen Übermittlungen](https://www.gov.br/anpd/pt-br/acesso-a-informacao/institucional/atos-normativos/regulamentacoes_anpd/resolucao-cd-anpd-no-19-de-23-de-agosto-de-2024), [Resolution 32/2026 zur EU-Angemessenheit](https://www.gov.br/anpd/pt-br/centrais-de-con
+- Ollama, [FAQ zu lokaler und Cloud-Verarbeitung](https://docs.ollama.com/faq)
+- FGV-Studie: Keine von 7 Cloud-KI-Plattformen erfüllte alle 14 LGPD-Prüfpunkte. Lokale LLMs halten die Inferenz in Brasilien. Was die LGPD verlangt und wo lokale KI hilft.
+- Nein — nicht für sich allein. Es hilft erheblich bei der Datenlokalisierung, weil Daten bei abgeschalteten Cloud-Funktionen zur Inferenzzeit auf Ihrer Infrastruktur bleiben. Aber Sie benötigen weiterhin eine Rechtsgrundlage für die Verarbeitung, Prozesse für Betroffenenrechte, Aufbewahrungsrichtlini
+- Nicht automatisch. Cloud-KI ist nicht verboten, aber das Unternehmen muss die LGPD erfüllen: Rechtsgrundlage, klare Information und für Daten ins Ausland einen gültigen Übermittlungsweg nach Art. 33. Bei sensiblen Daten ist das Risiko höher. Bewerten Sie es mit Ihrem Datenschutzbeauftragten.
+- Alles, was an der Inferenz beteiligt ist: die Prompts, die Sie senden, alle Dokumente, die Sie dem Modell zuführen, und die erzeugten Antworten. Bei abgeschalteten Cloud-Funktionen verlässt nichts davon während der Verarbeitung Ihre Maschine oder Ihren Server.
+- In der Regel ja. Art. 41 verlangt von Verantwortlichen einen Datenschutzbeauftragten, ob lokal oder in der Cloud verarbeitet wird. Die ANPD-Resolution 2/2022 befreit kleine Akteure, nicht bei risikoreicher Verarbeitung; sie müssen dennoch einen Kontaktkanal anbieten. Klären Sie Ihren Fall mit einem 
+- Eine praktische erste Wahl ist Qwen3 8B, ein 5,2-GB-Download in Ollama. S5 Nano von Maritaca AI ist ein Open-Weight-Modell aus Brasilien. Für Sabiá-3 gibt es keine herunterladbaren Gewichte, es läuft also nicht lokal. PromptQuorum hat diese Modelle nicht auf Portugiesisch getestet. Siehe unseren Lei
+- Ja, für kleine Modelle. Qwen3 8B ist ein 5,2-GB-Download und passt auf viele Laptops mit 16 GB RAM, ist auf der CPU allein aber deutlich langsamer als auf einer GPU. PromptQuorum hat es nicht gemessen; testen Sie auf Ihrer Hardware.
+- Die ANPD ist Brasiliens Datenschutzbehörde zur Überwachung und Durchsetzung der LGPD. Das Gesetz 15.352/2026 machte sie zur Regulierungsbehörde, der Agência Nacional de Proteção de Dados. Offizielle Hinweise unter [gov.br/anpd](https://www.gov.br/anpd).
+- LGPD und DSGVO sind ähnlich aufgebaut: Betroffenenrechte, erforderliche Rechtsgrundlage und Grenzen für internationale Übermittlungen. LGPD-Bußgelder erreichen bis zu 2 % des Umsatzes in Brasilien, gedeckelt auf R$ 50 Millionen pro Verstoß. Die obere Stufe der DSGVO liegt höher: bis zu 20 Millionen 
+- Verarbeitet ein deutscher Mittelständler personenbezogene Daten von Personen in Brasilien, etwa über eine Tochtergesellschaft, einen Online-Shop oder lokale Kunden, kann die LGPD unabhängig vom Firmensitz gelten. Praktisch heißt das: klare Datenschutzinformationen (für die Übermittlung auf Portugies
+- Dürfen personenbezogene Daten aus Brasilien in die EU übermittelt werden?
+- Ja, seit Januar 2026 einfacher: Die ANPD-Resolution 32/2026 erkennt EU und EWR als angemessen an, sodass für diesen Schritt kein weiteres Übermittlungsinstrument nötig ist. Die übrigen LGPD-Pflichten bleiben, und der Beschluss erfasst die Vereinigten Staaten nicht.
+- Wie schnell muss ein Datenschutzvorfall gemeldet werden?
+- Nach der ANPD-Resolution 15/2024 gilt allgemein eine Frist von drei Werktagen, sobald der Verantwortliche weiß, dass personenbezogene Daten betroffen sind, und der Vorfall ein relevantes Risiko oder einen Schaden verursachen kann. Informiert werden ANPD und Betroffene. Kleine Akteure haben die doppe
+- Estudio de la FGV: ninguna de 7 plataformas de IA en la nube cumplió los 14 criterios de la LGPD. Los LLMs locales mantienen la inferencia en Brasil. Qué exige la ley.
+- **En un estudio de 2025 de la FGV Direito Rio, ninguno de siete servicios populares de IA en la nube (ChatGPT, Gemini, Claude, Copilot, Grok, DeepSeek y Meta AI) cumplió los 14 criterios de la LGPD aplicados a sus políticas de privacidad.** Solo uno indicaba un mecanismo legal para enviar datos al e
+- Lo que la IA local no cubre
+- Ejecutar un LLM localmente ayuda mucho con un requisito clave de la LGPD — la residencia de datos — porque, con las funciones en la nube desactivadas, los prompts y documentos permanecen en tu infraestructura en el momento de la inferencia, así que no hay transferencia internacional de datos. Pero n
+- Estudio de la FGV de 2025: ninguna de 7 plataformas de IA cumplió los 14 criterios
+- La **LGPD** (Lei nº 13.709/2018) es la ley de protección de datos de Brasil, vigente desde septiembre de 2020, con sanciones aplicables desde agosto de 2021; el regulador es la **ANPD**, agencia reguladora desde 2026.
+- Un **estudio de la FGV** de 2025 halló que ninguna de siete plataformas de IA en la nube (ChatGPT, Gemini, Claude, Copilot, Grok, DeepSeek, Meta AI) cumplió los 14 criterios aplicados a sus políticas de privacidad.
+- La mayor brecha del estudio: solo **una de siete** políticas indicaba un mecanismo legal para las transferencias internacionales de datos.
+- Ejecutar LLMs **localmente mantiene los datos en el país** en el momento de la inferencia, de modo que ese paso no necesita un mecanismo de transferencia.
+- La LGPD (Lei Geral de Proteção de Dados, Lei nº 13.709/2018) es la ley general de protección de datos de Brasil. Entró en vigor en septiembre de 2020, con sanciones administrativas aplicables desde agosto de 2021. El regulador es la ANPD, que la Ley 15.352/2026 convirtió en agencia reguladora, la Ag
+- Obligaciones centrales relevantes para el uso de IA: una base legal para cada actividad de tratamiento, derechos del titular (acceso, corrección, eliminación, portabilidad), minimización de datos, información clara y accesible sobre el tratamiento y límites a las transferencias internacionales.
+- Un proyecto de ley específico sobre IA (PL 2338/2023) fue aprobado por el Senado y sigue pendiente en la Cámara de Diputados, por lo que aún no es ley.
+- El Centro de Tecnología y Sociedad de la FGV Direito Rio revisó las políticas de privacidad de ChatGPT, Gemini, Claude, Copilot, Grok, DeepSeek y Meta AI con 14 preguntas de sí o no basadas en la LGPD. Ninguna logró 14 de 14. Gemini, Claude y Meta AI obtuvieron la puntuación más alta, 11 cada una.
+- Grok y DeepSeek no tenían política de privacidad en portugués. Solo Claude enumeraba todos los derechos del titular, y solo Gemini y Meta AI identificaban a un delegado de protección de datos. La LGPD exige información clara, y el reglamento de transferencias de la ANPD exige que el aviso sobre la t
+- El segundo punto es la ubicación de los datos. Un prompt enviado a una IA en la nube suele procesarse fuera de Brasil, y el art. 33 solo permite esa transferencia por las vías previstas, como una decisión de adecuación, las cláusulas contractuales tipo de la ANPD (Resolución 19/2024) o el consentimi
+- La tabla recoge los resultados del estudio, de 2025. Los proveedores pueden haber cambiado sus políticas desde entonces, y PromptQuorum no las ha revisado de nuevo. Esto no es asesoramiento legal.
+- ¿Indica base del art. 33?
+- Criterios cumplidos (de 14)
+- ¿Indica base del art. 33?
+- Criterios cumplidos (de 14)
+- ¿Indica base del art. 33?
+- Criterios cumplidos (de 14)
+- ¿Indica base del art. 33?
+- Criterios cumplidos (de 14)
+- ¿Indica base del art. 33?
+- Criterios cumplidos (de 14)
+- ¿Indica base del art. 33?
+- Criterios cumplidos (de 14)
+- ¿Indica base del art. 33?
+- Criterios cumplidos (de 14)
+- ¿Indica base del art. 33?
+- Criterios cumplidos (de 14)
+- Fuente: [estudio de la FGV Direito Rio (PDF, en portugués)](https://portal.fgv.br/sites/default/files/uploads/cartilha-ia-generativa.pdf). Evaluó documentos de privacidad publicados, no el funcionamiento técnico de los servicios, y es investigación académica, no una resolución.
+- Ejecutar un LLM localmente significa que la inferencia ocurre en hardware que tú controlas — una laptop, una estación de trabajo o un servidor on-premise. Los prompts que envías, los documentos que introduces y las respuestas generadas permanecen en tu infraestructura, siempre que las funciones en l
+- Para empezar rápido, Ollama ejecuta modelos descargados con un solo comando en Windows, macOS o Linux. Ollama también ofrece modelos en la nube y búsqueda web, que sí envían datos fuera de tu equipo; [desactívalos](https://docs.ollama.com/faq) con `OLLAMA_NO_CLOUD=1`. llama.cpp sirve para servidores
+- La IA local no es, por sí sola, una solución completa de cumplimiento. Aún necesitas una base legal para tratar datos personales, una forma de atender los derechos del titular sobre datos guardados en logs o bases de datos, una política de retención y gobernanza interna. La inferencia local elimina 
+- Lo que la IA local no cubre
+- Estas obligaciones se aplican tanto si el modelo funciona en un centro de datos extranjero como en un equipo de tu oficina:
+- **Delegado de protección de datos (encarregado):** el art. 41 exige que el responsable lo designe y publique su contacto. La [Resolución 2/2022 de la ANPD](https://www.gov.br/anpd/pt-br/acesso-a-informacao/institucional/atos-normativos/regulamentacoes_anpd/resolucao-cd-anpd-no-2-de-27-de-janeiro-de-
+- **Incidentes de seguridad:** si un incidente puede causar un riesgo o daño relevante, avisa a la ANPD y a los afectados. El plazo general de la Resolución 15/2024 es de tres días hábiles; los pequeños agentes tienen más.
+- **Informe de impacto (RIPD):** la ANPD puede exigir un informe de impacto sobre la protección de datos (art. 38).
+- **Decisiones automatizadas:** las personas pueden pedir la revisión de decisiones tomadas únicamente de forma automatizada que afecten a sus intereses (art. 20).
+- **Copias de los datos:** los historiales de chat, los logs y las bases vectoriales de RAG pueden contener datos personales. Inclúyelos en las solicitudes de acceso y eliminación.
+- **Runtime — Ollama (recomendado):** instalación y gestión de modelos con un comando en Windows, macOS o Linux. Un punto de partida sencillo para la mayoría de los equipos.
+- **Modelo: Qwen3 8B.** Descarga de 5.2 GB, de una familia que, según su creador, cubre hasta 119 idiomas. `ollama run qwen3:8b`.
+- **Modelo: Qwen3 14B.** Descarga de 9.3 GB para tarjetas con unos 12 GB de VRAM. `ollama run qwen3:14b`.
+- **Modelo: Llama 3.1 8B.** El portugués es uno de sus ocho idiomas oficiales; descarga de 4.9 GB. `ollama run llama3.1:8b`.
+- **Modelo: Maritaca S5 Nano.** Modelo de pesos abiertos hecho en Brasil, 2.8 GB en Q4_K_M. Consulta la [ficha del modelo](https://huggingface.co/maritaca-ai/S5-nano).
+- **Hardware:** los modelos pequeños funcionan solo con CPU, pero despacio; una GPU con 8 GB de VRAM admite las descargas de 8B. PromptQuorum no ha probado estos modelos en portugués.
+- Normalmente servidores en el extranjero
+- Documentación de la transferencia
+- Sin transferencia en la inferencia
+- No — no por sí solo. Ayuda mucho con la residencia de datos, porque, con las funciones en la nube desactivadas, los datos permanecen en tu infraestructura en el momento de la inferencia. Pero aún necesitas una base legal para el tratamiento, procesos para los derechos del titular, políticas de reten
+- No automáticamente. Usar IA en la nube no está prohibido, pero la empresa debe cumplir la LGPD: base legal, información clara y, para datos enviados al extranjero, una vía válida del art. 33. El riesgo es mayor con datos sensibles. Evalúalo con tu DPO.
+- Todo lo relacionado con la inferencia: los prompts que envías, cualquier documento que introduces al modelo y las respuestas que genera. Con las funciones en la nube desactivadas, nada de esto sale de tu máquina o servidor durante el procesamiento.
+- Por regla general, sí. El art. 41 exige al responsable designar un delegado de protección de datos, se procese en local o en la nube. La Resolución 2/2022 de la ANPD exime a pequeños agentes, no en tratamientos de alto riesgo, que aun así deben ofrecer un canal de contacto. Confirma tu caso con ases
+- Una primera opción práctica es Qwen3 8B, una descarga de 5.2 GB en Ollama. S5 Nano de Maritaca AI es un modelo de pesos abiertos hecho en Brasil. Sabiá-3 no tiene pesos descargables, así que no funciona en local. PromptQuorum no ha probado estos modelos en portugués. Consulta nuestra guía de LLMs lo
+- Sí, para modelos pequeños. Qwen3 8B es una descarga de 5.2 GB y cabe en muchos portátiles con 16 GB de RAM, pero solo con CPU es mucho más lento que con GPU. PromptQuorum no lo ha medido; pruébalo en tu hardware.
+- La ANPD es la autoridad de protección de datos de Brasil, creada para supervisar y aplicar la LGPD. La Ley 15.352/2026 la convirtió en agencia reguladora, la Agência Nacional de Proteção de Dados. La orientación oficial está en [gov.br/anpd](https://www.gov.br/anpd).
+- Comparten una estructura: derechos del titular, base legal obligatoria y límites a las transferencias internacionales. Las multas de la LGPD llegan hasta el 2% de los ingresos en Brasil, con un tope de R$ 50 millones por infracción. El tramo máximo del GDPR es mayor: hasta 20 millones de euros o el 
+- ¿Se pueden enviar datos personales de Brasil a la UE?
+- Sí, con más facilidad desde enero de 2026: la Resolución 32/2026 de la ANPD reconoce a la UE y el EEE como adecuados, sin necesidad de otro instrumento de transferencia en ese paso. Las demás obligaciones de la LGPD siguen vigentes y la decisión no abarca Estados Unidos.
+- ¿En qué plazo hay que notificar una brecha de datos?
+- Según la Resolución 15/2024 de la ANPD, el plazo general es de tres días hábiles desde que el responsable sabe que se han afectado datos personales, cuando el incidente pueda causar un riesgo o daño relevante. Se avisa a la ANPD y a los afectados. Los pequeños agentes tienen el doble de plazo. Tambi
+- [Mejores LLMs locales para portugués brasileño (2026)](/es/local-llms/best-local-llms-portuguese-language-2026) — Qué modelos manejan PT-BR y cómo ejecutarlos
+- FGV Direito Rio, Centro de Tecnología y Sociedad. Luca Belli et al., [IA Generativa e LGPD (PDF)](https://portal.fgv.br/sites/default/files/uploads/cartilha-ia-generativa.pdf), 2025
+- Brasil. [LGPD, Lei nº 13.709/2018, texto consolidado](https://www2.camara.leg.br/legin/fed/lei/2018/lei-13709-14-agosto-2018-787077-normaatualizada-pl.html) y [Lei nº 15.352/2026](https://www2.camara.leg.br/legin/fed/lei/2026/lei-15352-25-fevereiro-2026-798731-publicacaooriginal-178208-pl.html)
+- ANPD. [Resolución 19/2024 sobre transferencias internacionales](https://www.gov.br/anpd/pt-br/acesso-a-informacao/institucional/atos-normativos/regulamentacoes_anpd/resolucao-cd-anpd-no-19-de-23-de-agosto-de-2024), [Resolución 32/2026 de adecuación de la UE](https://www.gov.br/anpd/pt-br/centrais-de
+- Ollama, [FAQ sobre procesamiento local y en la nube](https://docs.ollama.com/faq)
+- Estudio de la FGV: ninguna de 7 plataformas de IA en la nube cumplió los 14 criterios de la LGPD. Los LLMs locales mantienen la inferencia en Brasil. Qué exige la ley.
+- No — no por sí solo. Ayuda mucho con la residencia de datos, porque, con las funciones en la nube desactivadas, los datos permanecen en tu infraestructura en el momento de la inferencia. Pero aún necesitas una base legal para el tratamiento, procesos para los derechos del titular, políticas de reten
+- No automáticamente. Usar IA en la nube no está prohibido, pero la empresa debe cumplir la LGPD: base legal, información clara y, para datos enviados al extranjero, una vía válida del art. 33. El riesgo es mayor con datos sensibles. Evalúalo con tu DPO.
+- Todo lo relacionado con la inferencia: los prompts que envías, cualquier documento que introduces al modelo y las respuestas que genera. Con las funciones en la nube desactivadas, nada de esto sale de tu máquina o servidor durante el procesamiento.
+- Por regla general, sí. El art. 41 exige al responsable designar un delegado de protección de datos, se procese en local o en la nube. La Resolución 2/2022 de la ANPD exime a pequeños agentes, no en tratamientos de alto riesgo, que aun así deben ofrecer un canal de contacto. Confirma tu caso con ases
+- Una primera opción práctica es Qwen3 8B, una descarga de 5.2 GB en Ollama. S5 Nano de Maritaca AI es un modelo de pesos abiertos hecho en Brasil. Sabiá-3 no tiene pesos descargables, así que no funciona en local. PromptQuorum no ha probado estos modelos en portugués. Consulta nuestra guía de LLMs lo
+- Sí, para modelos pequeños. Qwen3 8B es una descarga de 5.2 GB y cabe en muchos portátiles con 16 GB de RAM, pero solo con CPU es mucho más lento que con GPU. PromptQuorum no lo ha medido; pruébalo en tu hardware.
+- La ANPD es la autoridad de protección de datos de Brasil, creada para supervisar y aplicar la LGPD. La Ley 15.352/2026 la convirtió en agencia reguladora, la Agência Nacional de Proteção de Dados. La orientación oficial está en [gov.br/anpd](https://www.gov.br/anpd).
+- Comparten una estructura: derechos del titular, base legal obligatoria y límites a las transferencias internacionales. Las multas de la LGPD llegan hasta el 2% de los ingresos en Brasil, con un tope de R$ 50 millones por infracción. El tramo máximo del GDPR es mayor: hasta 20 millones de euros o el 
+- ¿Se pueden enviar datos personales de Brasil a la UE?
+- Sí, con más facilidad desde enero de 2026: la Resolución 32/2026 de la ANPD reconoce a la UE y el EEE como adecuados, sin necesidad de otro instrumento de transferencia en ese paso. Las demás obligaciones de la LGPD siguen vigentes y la decisión no abarca Estados Unidos.
+- ¿En qué plazo hay que notificar una brecha de datos?
+- Según la Resolución 15/2024 de la ANPD, el plazo general es de tres días hábiles desde que el responsable sabe que se han afectado datos personales, cuando el incidente pueda causar un riesgo o daño relevante. Se avisa a la ANPD y a los afectados. Los pequeños agentes tienen el doble de plazo. Tambi
+- Étude FGV : aucune des 7 plateformes d\'IA cloud n\'a rempli les 14 critères LGPD. Les LLM locaux gardent l\'inférence au Brésil. Ce qu\'exige la loi et où l\'IA locale aide.
+- **Dans une étude de 2025 de la FGV Direito Rio, aucun des sept services d\'IA cloud populaires (ChatGPT, Gemini, Claude, Copilot, Grok, DeepSeek et Meta AI) n\'a rempli les 14 critères LGPD appliqués à leurs politiques de confidentialité.** Un seul indiquait un mécanisme juridique pour envoyer des d
+- Ce que l\'IA locale ne couvre pas
+- Exécuter un LLM localement aide considérablement pour une exigence majeure de la LGPD — la résidence des données — car, fonctions cloud désactivées, les prompts et documents restent sur votre infrastructure au moment de l\'inférence, donc il n\'y a pas de transfert international de données. Mais cel
+- Étude FGV 2025 : aucune des 7 plateformes d\'IA cloud n\'a rempli les 14 critères LGPD
+- La **LGPD** (Lei nº 13.709/2018) est la loi brésilienne de protection des données, en vigueur depuis septembre 2020, avec des sanctions applicables depuis août 2021 ; le régulateur est l\'**ANPD**, agence de régulation depuis 2026.
+- Une **étude de la FGV** de 2025 a constaté qu\'aucune des sept plateformes d\'IA cloud (ChatGPT, Gemini, Claude, Copilot, Grok, DeepSeek, Meta AI) ne remplissait les 14 critères appliqués à leurs politiques de confidentialité.
+- La plus grande lacune de l\'étude : **une seule politique sur sept** indiquait un mécanisme juridique pour les transferts internationaux de données.
+- Exécuter des LLM **localement garde les données dans le pays** au moment de l\'inférence, de sorte que cette étape ne nécessite aucun mécanisme de transfert.
+- La LGPD (Lei Geral de Proteção de Dados, Lei nº 13.709/2018) est la loi générale brésilienne sur la protection des données. Elle est entrée en vigueur en septembre 2020, les sanctions administratives étant applicables depuis août 2021. Le régulateur est l\'ANPD, que la loi 15.352/2026 a transformée 
+- Obligations centrales pour l\'usage de l\'IA : une base légale pour chaque traitement, les droits des personnes concernées (accès, rectification, suppression, portabilité), la minimisation des données, une information claire et accessible sur le traitement et des limites aux transferts internationau
+- Un projet de loi distinct sur l\'IA (PL 2338/2023) a été adopté par le Sénat et reste en attente à la Chambre des députés ; ce n\'est donc pas encore une loi.
+- Le Center for Technology and Society de la FGV Direito Rio a examiné les politiques de confidentialité de ChatGPT, Gemini, Claude, Copilot, Grok, DeepSeek et Meta AI avec 14 questions fermées tirées de la LGPD. Aucune n\'a obtenu 14 sur 14. Gemini, Claude et Meta AI ont le meilleur score, 11 chacune
+- Grok et DeepSeek n\'avaient pas de politique de confidentialité en portugais. Seul Claude énumérait tous les droits des personnes concernées, et seuls Gemini et Meta AI désignaient un délégué à la protection des données. La LGPD exige une information claire, et le règlement de l\'ANPD sur les transf
+- La localisation des données est le second point. Un prompt envoyé à une IA cloud est souvent traité hors du Brésil, et l\'art. 33 n\'autorise ce transfert que par les voies prévues : décision d\'adéquation, clauses contractuelles types de l\'ANPD (résolution 19/2024) ou consentement spécifique, par 
+- Le tableau reprend les résultats de l\'étude de 2025. Les fournisseurs ont pu modifier leurs politiques depuis, et PromptQuorum ne les a pas revérifiées. Ceci n\'est pas un conseil juridique.
+- Critères remplis (sur 14)
+- Critères remplis (sur 14)
+- Critères remplis (sur 14)
+- Critères remplis (sur 14)
+- Critères remplis (sur 14)
+- Critères remplis (sur 14)
+- Critères remplis (sur 14)
+- Critères remplis (sur 14)
+- Source : [étude de la FGV Direito Rio (PDF, en portugais)](https://portal.fgv.br/sites/default/files/uploads/cartilha-ia-generativa.pdf). Elle a évalué les documents de confidentialité publiés, pas le fonctionnement technique des services ; c\'est une recherche universitaire, pas une décision.
+- Exécuter un LLM localement signifie que l\'inférence se déroule sur du matériel que vous contrôlez — un ordinateur portable, une station de travail ou un serveur sur site. Les prompts que vous envoyez, les documents que vous fournissez et les réponses générées restent sur votre infrastructure, tant 
+- Pour démarrer vite, Ollama exécute les modèles téléchargés d\'une seule commande sous Windows, macOS ou Linux. Ollama propose aussi des modèles cloud et la recherche web, qui envoient des données hors de votre machine ; [désactivez-les](https://docs.ollama.com/faq) avec `OLLAMA_NO_CLOUD=1`. llama.cp
+- L\'IA locale n\'est pas à elle seule une solution de conformité complète. Il vous faut toujours une base légale pour traiter des données personnelles, un moyen d\'honorer les droits des personnes sur les données conservées dans des logs ou des bases, une politique de conservation et une gouvernance 
+- Ce que l\'IA locale ne couvre pas
+- Ces obligations s\'appliquent, que le modèle tourne dans un centre de données à l\'étranger ou sur une machine de votre bureau :
+- **Délégué à la protection des données (encarregado) :** l\'art. 41 impose au responsable d\'en désigner un et de publier ses coordonnées. La [résolution 2/2022 de l\'ANPD](https://www.gov.br/anpd/pt-br/acesso-a-informacao/institucional/atos-normativos/regulamentacoes_anpd/resolucao-cd-anpd-no-2-de-2
+- **Incidents de sécurité :** si un incident peut causer un risque ou un dommage important, informez l\'ANPD et les personnes concernées. Le délai général de la résolution 15/2024 est de trois jours ouvrés ; les petits acteurs ont plus de temps.
+- **Rapport d\'impact (RIPD) :** l\'ANPD peut exiger un rapport d\'impact sur la protection des données (art. 38).
+- **Décisions automatisées :** les personnes peuvent demander la révision des décisions prises uniquement de façon automatisée qui touchent leurs intérêts (art. 20).
+- **Copies de données :** historiques de chat, logs et bases vectorielles RAG peuvent contenir des données personnelles. Incluez-les dans les demandes d\'accès et de suppression.
+- **Runtime — Ollama (recommandé) :** installation et gestion des modèles en une commande sous Windows, macOS ou Linux. Un point de départ simple pour la plupart des équipes.
+- **Modèle : Qwen3 8B.** Téléchargement de 5.2 GB, d\'une famille qui couvre jusqu\'à 119 langues selon son éditeur. `ollama run qwen3:8b`.
+- **Modèle : Qwen3 14B.** Téléchargement de 9.3 GB, pour les cartes d\'environ 12 GB de VRAM. `ollama run qwen3:14b`.
+- **Modèle : Llama 3.1 8B.** Le portugais est l\'une de ses huit langues officielles ; téléchargement de 4.9 GB. `ollama run llama3.1:8b`.
+- **Modèle : Maritaca S5 Nano.** Modèle à poids ouverts conçu au Brésil, 2.8 GB en Q4_K_M. Voir la [fiche du modèle](https://huggingface.co/maritaca-ai/S5-nano).
+- **Matériel :** les petits modèles tournent sur CPU seul, mais lentement ; un GPU de 8 GB de VRAM accueille les modèles 8B. PromptQuorum n\'a pas testé ces modèles en portugais.
+- Le plus souvent à l\'étranger
+- Notice de confidentialité
+- Vous publiez toujours la vôtre
+- Documentation du transfert
+- Aucun transfert à l\'inférence
+- Non — pas à lui seul. Cela aide considérablement pour la résidence des données, car, fonctions cloud désactivées, les données restent sur votre infrastructure au moment de l\'inférence. Mais vous avez toujours besoin d\'une base légale pour le traitement, de processus pour les droits des personnes c
+- Pas automatiquement. L\'IA cloud n\'est pas interdite, mais l\'entreprise doit respecter la LGPD : base légale, information claire et, pour les données envoyées à l\'étranger, une voie de transfert valable au titre de l\'art. 33. Le risque est plus élevé avec des données sensibles. Évaluez-le avec v
+- Tout ce qui est impliqué dans l\'inférence : les prompts que vous envoyez, tous les documents que vous fournissez au modèle et les réponses qu\'il génère. Fonctions cloud désactivées, rien de cela ne quitte votre machine ou votre serveur pendant le traitement.
+- En règle générale, oui. L\'art. 41 impose au responsable de désigner un délégué à la protection des données, que le traitement soit local ou dans le cloud. La résolution 2/2022 de l\'ANPD en dispense les petites structures, sauf traitement à haut risque ; elles doivent tout de même offrir un canal d
+- Un premier choix pratique est Qwen3 8B, un téléchargement de 5.2 GB dans Ollama. S5 Nano de Maritaca AI est un modèle à poids ouverts conçu au Brésil. Sabiá-3 n\'a pas de poids téléchargeables : il ne fonctionne donc pas en local. PromptQuorum n\'a pas testé ces modèles en portugais. Voir notre guid
+- Oui, pour les petits modèles. Qwen3 8B pèse 5.2 GB et tient sur beaucoup d\'ordinateurs portables de 16 GB de RAM, mais il est bien plus lent sur CPU seul que sur GPU. PromptQuorum ne l\'a pas mesuré : testez sur votre matériel.
+- L\'ANPD est l\'autorité brésilienne de protection des données, chargée de surveiller et d\'appliquer la LGPD. La loi 15.352/2026 en a fait une agence de régulation, l\'Agência Nacional de Proteção de Dados. Orientations officielles sur [gov.br/anpd](https://www.gov.br/anpd).
+- Elles partagent une structure : droits des personnes, base légale obligatoire et limites aux transferts internationaux. Les amendes LGPD atteignent 2 % du chiffre d\'affaires au Brésil, plafonnées à R$ 50 millions par infraction. Le palier supérieur du RGPD est plus élevé : jusqu\'à 20 millions d\'e
+- Peut-on envoyer des données personnelles du Brésil vers l\'UE ?
+- Oui, plus facilement depuis janvier 2026 : la résolution 32/2026 de l\'ANPD reconnaît l\'UE et l\'EEE comme adéquats, sans autre instrument de transfert pour cette étape. Les autres obligations LGPD demeurent, et la décision ne couvre pas les États-Unis.
+- Dans quel délai faut-il signaler une violation de données ?
+- Selon la résolution 15/2024 de l\'ANPD, le délai général est de trois jours ouvrés dès que le responsable sait que des données personnelles sont touchées, lorsque l\'incident peut causer un risque ou un dommage important. L\'ANPD et les personnes concernées sont informées. Les petits acteurs dispose
+- [Meilleurs LLM locaux pour le portugais brésilien (2026)](/fr/local-llms/best-local-llms-portuguese-language-2026) — Quels modèles gèrent le PT-BR et comment les exécuter
+- FGV Direito Rio, Center for Technology and Society. Luca Belli et al., [IA Generativa e LGPD (PDF)](https://portal.fgv.br/sites/default/files/uploads/cartilha-ia-generativa.pdf), 2025
+- Brésil. [LGPD, Lei nº 13.709/2018, texte consolidé](https://www2.camara.leg.br/legin/fed/lei/2018/lei-13709-14-agosto-2018-787077-normaatualizada-pl.html) et [Lei nº 15.352/2026](https://www2.camara.leg.br/legin/fed/lei/2026/lei-15352-25-fevereiro-2026-798731-publicacaooriginal-178208-pl.html)
+- ANPD. [Résolution 19/2024 sur les transferts internationaux](https://www.gov.br/anpd/pt-br/acesso-a-informacao/institucional/atos-normativos/regulamentacoes_anpd/resolucao-cd-anpd-no-19-de-23-de-agosto-de-2024), [résolution 32/2026 d\'adéquation de l\'UE](https://www.gov.br/anpd/pt-br/centrais-de-co
+- Ollama, [FAQ sur le traitement local et cloud](https://docs.ollama.com/faq)
+- Étude FGV : aucune des 7 plateformes d\'IA cloud n\'a rempli les 14 critères LGPD. Les LLM locaux gardent l\'inférence au Brésil. Ce qu\'exige la loi et où l\'IA locale aide.
+- Non — pas à lui seul. Cela aide considérablement pour la résidence des données, car, fonctions cloud désactivées, les données restent sur votre infrastructure au moment de l\'inférence. Mais vous avez toujours besoin d\'une base légale pour le traitement, de processus pour les droits des personnes c
+- Pas automatiquement. L\'IA cloud n\'est pas interdite, mais l\'entreprise doit respecter la LGPD : base légale, information claire et, pour les données envoyées à l\'étranger, une voie de transfert valable au titre de l\'art. 33. Le risque est plus élevé avec des données sensibles. Évaluez-le avec v
+- Tout ce qui est impliqué dans l\'inférence : les prompts que vous envoyez, tous les documents que vous fournissez au modèle et les réponses qu\'il génère. Fonctions cloud désactivées, rien de cela ne quitte votre machine ou votre serveur pendant le traitement.
+- En règle générale, oui. L\'art. 41 impose au responsable de désigner un délégué à la protection des données, que le traitement soit local ou dans le cloud. La résolution 2/2022 de l\'ANPD en dispense les petites structures, sauf traitement à haut risque ; elles doivent tout de même offrir un canal d
+- Un premier choix pratique est Qwen3 8B, un téléchargement de 5.2 GB dans Ollama. S5 Nano de Maritaca AI est un modèle à poids ouverts conçu au Brésil. Sabiá-3 n\'a pas de poids téléchargeables : il ne fonctionne donc pas en local. PromptQuorum n\'a pas testé ces modèles en portugais. Voir notre guid
+- Oui, pour les petits modèles. Qwen3 8B pèse 5.2 GB et tient sur beaucoup d\'ordinateurs portables de 16 GB de RAM, mais il est bien plus lent sur CPU seul que sur GPU. PromptQuorum ne l\'a pas mesuré : testez sur votre matériel.
+- L\'ANPD est l\'autorité brésilienne de protection des données, chargée de surveiller et d\'appliquer la LGPD. La loi 15.352/2026 en a fait une agence de régulation, l\'Agência Nacional de Proteção de Dados. Orientations officielles sur [gov.br/anpd](https://www.gov.br/anpd).
+- Elles partagent une structure : droits des personnes, base légale obligatoire et limites aux transferts internationaux. Les amendes LGPD atteignent 2 % du chiffre d\'affaires au Brésil, plafonnées à R$ 50 millions par infraction. Le palier supérieur du RGPD est plus élevé : jusqu\'à 20 millions d\'e
+- Peut-on envoyer des données personnelles du Brésil vers l\'UE ?
+- Oui, plus facilement depuis janvier 2026 : la résolution 32/2026 de l\'ANPD reconnaît l\'UE et l\'EEE comme adéquats, sans autre instrument de transfert pour cette étape. Les autres obligations LGPD demeurent, et la décision ne couvre pas les États-Unis.
+- Dans quel délai faut-il signaler une violation de données ?
+- Selon la résolution 15/2024 de l\'ANPD, le délai général est de trois jours ouvrés dès que le responsable sait que des données personnelles sont touchées, lorsque l\'incident peut causer un risque ou un dommage important. L\'ANPD et les personnes concernées sont informées. Les petits acteurs dispose
+- FGV調査では、クラウドAI7社のいずれもLGPDの14項目をすべて満たしませんでした。ローカルLLMなら推論データはブラジル国内に。法の要件とローカルAIが役立つ範囲を解説。
+- **FGV Direito Rioの2025年の調査では、主要なクラウドAI7サービス（ChatGPT、Gemini、Claude、Copilot、Grok、DeepSeek、Meta AI）のいずれも、プライバシーポリシーに対するLGPDの14項目をすべて満たしませんでした。** 国外へデータを送る法的根拠を明記していたのは1社だけでした。LLMをローカルで実行すると、推論時のプロンプトと文書は自社ハードウェアに留まるため、この工程に国際移転は発生しません。本ガイドではLGPD（Lei nº 13.709/2018）の要件、クラウドAIで論点となる点、ローカルLLMが役立つ範囲を説明します。
+- 2025年のFGV調査：クラウドAI7社のいずれも14項目をすべては満たさず
+- **LGPD**（Lei nº 13.709/2018）はブラジルのデータ保護法で、2020年9月に施行、制裁は2021年8月から適用されています。規制当局は**ANPD**で、2026年から規制機関となりました。
+- 2025年の**FGV調査**では、クラウドAI7社（ChatGPT、Gemini、Claude、Copilot、Grok、DeepSeek、Meta AI）のいずれも、プライバシーポリシーの14項目をすべて満たしませんでした。
+- 調査で最大の欠落：国際データ移転の法的根拠を示していたのは**7社中1社**だけでした。
+- LLMを**ローカルで実行すると推論時にデータが国内にとどまり**、この段階では移転の手段が不要になります。
+- LGPD（Lei Geral de Proteção de Dados、Lei nº 13.709/2018）はブラジルの一般データ保護法です。2020年9月に施行され、行政制裁は2021年8月から執行可能となりました。規制当局はANPDで、法律15.352/2026により規制機関（Agência Nacional de Proteção de Dados）となりました。
+- AI利用に関わる主な義務：処理ごとの適法な根拠、データ主体の権利（アクセス、訂正、削除、ポータビリティ）、データ最小化、処理に関する明確でアクセスしやすい情報提供、国際移転の制限。
+- AIに関する別の法案（PL 2338/2023）は上院を通過しましたが下院で審議中で、まだ法律ではありません。
+- FGV Direito Rioのテクノロジー・社会センターは、ChatGPT、Gemini、Claude、Copilot、Grok、DeepSeek、Meta AIのプライバシーポリシーを、LGPDに基づく14の「はい／いいえ」項目で確認しました。14項目すべてを満たしたものはありません。最高はGemini、Claude、Meta AIの各11項目です。
+- GrokとDeepSeekはポルトガル語のプライバシーポリシーがありませんでした。データ主体の権利をすべて列挙したのはClaudeだけで、データ保護責任者を明記したのはGeminiとMeta AIだけです。LGPDは明確な情報提供を求め、ANPDの移転規則は移転の説明をポルトガル語にすることを義務づけています。ANPDは[生成AIに関する予備調査](https://fpf.org/blog/brazils-anpd-preliminary-study-on-generative-ai-highlights-the-dual-nature-of-data-protection-law-balan
+- もう一つの論点はデータの所在地です。クラウドAIに送ったプロンプトはブラジル国外で処理されることが多く、第33条は、十分性認定、ANPDの標準契約条項（決議19/2024）、個別の同意など列挙された手段でのみ移転を認めます。2026年1月からEUとEEAは十分な保護水準と認められました（決議32/2026）。米国は対象外です。ブラジル国内で処理する事業者もあり、例えばMaritaca AIは[国内で実行するとするAPIモデル](https://www.maritaca.ai/en/blog/inferencia-no-brasil/)を提供しています。
+- 下の表は2025年の調査結果です。各社はその後ポリシーを変更した可能性があり、PromptQuorumは再確認していません。法的助言ではありません。
+- 出典：[FGV Direito Rioの調査（PDF、ポルトガル語）](https://portal.fgv.br/sites/default/files/uploads/cartilha-ia-generativa.pdf)。公開されたプライバシー文書を評価したもので、サービスの技術的な挙動は対象外です。学術研究であり、行政判断ではありません。
+- LLMをローカルで実行するとは、推論を自分が管理するハードウェア — ノートパソコン、ワークステーション、またはオンプレミスサーバー — で行うことを意味します。送信するプロンプト、入力するドキュメント、生成される応答は、クラウド機能を無効にしていれば自社インフラ内にとどまります。推論時に国際的なデータ移転がなく、これによりクラウドAIにおけるLGPDの主な摩擦点が解消されます。
+- 手早く始めるには、Ollamaでダウンロードしたモデルをコマンド1つでWindows、macOS、Linux上で実行できます。OllamaにはクラウドモデルとWeb検索もあり、これらは端末の外へデータを送ります。`OLLAMA_NO_CLOUD=1`で[無効化](https://docs.ollama.com/faq)してください。CPUのみのサーバーやエアギャップ環境にはllama.cppが適しています。
+- ローカルAIだけでは準拠は完結しません。個人データ処理の適法な根拠、ログやデータベースに残るデータについて権利行使に応じる仕組み、保存ポリシー、社内ガバナンスは引き続き必要です。ローカル推論で不要になるのはこの工程の越境移転であり、その他のLGPD上の義務は残ります。
+- 次の義務は、モデルが海外のデータセンターで動いても、社内の端末で動いても同じです。
+- **データ保護責任者（encarregado）：** 第41条は管理者に任命と連絡先の公表を求めます。[ANPD決議2/2022](https://www.gov.br/anpd/pt-br/acesso-a-informacao/institucional/atos-normativos/regulamentacoes_anpd/resolucao-cd-anpd-no-2-de-27-de-janeiro-de-2022)は小規模事業者を免除しますが、高リスク処理は除きます。
+- **セキュリティ事故：** 重大なリスクや損害が生じうる場合は、ANPDと本人に通知します。決議15/2024の原則の期限は3営業日で、小規模事業者には猶予があります。
+- **影響評価報告（RIPD）：** ANPDはデータ保護影響評価報告書の提出を求めることができます（第38条）。
+- **自動化された決定：** 利益に影響する完全自動の決定について、本人は見直しを請求できます（第20条）。
+- **データの複製：** チャット履歴、ログ、RAGのベクトルデータベースにも個人データが含まれ得ます。アクセス請求や削除請求の対象に含めてください。
+- **ランタイム — Ollama（推奨）：** Windows、macOS、Linuxでワンコマンドのインストールとモデル管理。ほとんどのチームにとって手軽な出発点です。
+- **モデル：Qwen3 8B。** 5.2 GBのダウンロード。開発元によると、このファミリーは最大119言語に対応します。`ollama run qwen3:8b`。
+- **モデル：Qwen3 14B。** 9.3 GBのダウンロード。VRAM約12 GBのカード向けです。`ollama run qwen3:14b`。
+- **モデル：Llama 3.1 8B。** ポルトガル語は公式対応8言語の1つ。4.9 GB。`ollama run llama3.1:8b`。
+- **モデル：Maritaca S5 Nano。** ブラジル製のオープンウェイトモデル。Q4_K_Mで2.8 GB。[モデルカード](https://huggingface.co/maritaca-ai/S5-nano)を参照。
+- **ハードウェア：** 小型モデルはCPUのみでも動きますが低速です。VRAM 8 GBのGPUなら8Bモデルを載せられます。PromptQuorumはこれらのモデルをポルトガル語で検証していません。
+- 自動的に違法にはなりません。クラウドAIは禁止されていませんが、企業はLGPDを守る必要があります。適法な根拠、明確な情報提供、国外へ送るデータには第33条の有効な移転手段が必要です。機微な個人データではリスクが高くなります。DPOと評価してください。
+- 原則として必要です。第41条は、処理がローカルでもクラウドでも、管理者にデータ保護責任者の任命を求めます。ANPD決議2/2022は小規模事業者を免除しますが高リスク処理は除き、その場合も連絡窓口は必要です。自社の状況は専門家に確認してください。
+- 実用的な第一候補はQwen3 8Bで、Ollamaで5.2 GBです。Maritaca AIのS5 Nanoはブラジル製のオープンウェイトモデルです。Sabiá-3はダウンロードできる重みがないため、ローカルでは動きません。PromptQuorumはこれらをポルトガル語で検証していません。ブラジルポルトガル語向けローカルLLMのガイドをご覧ください。
+- 小型モデルなら可能です。Qwen3 8Bは5.2 GBで、RAM 16 GBの多くのノートPCに収まりますが、CPUのみではGPUよりかなり低速です。PromptQuorumは計測していないため、お使いの端末で試してください。
+- ANPDはLGPDを監督・執行するブラジルのデータ保護当局です。法律15.352/2026により規制機関（Agência Nacional de Proteção de Dados）となりました。公式ガイダンスは[gov.br/anpd](https://www.gov.br/anpd)にあります。
+- 構造は共通で、データ主体の権利、適法な根拠の要件、国際移転の制限があります。LGPDの制裁金はブラジルでの売上高の最大2%、違反1件あたりR$ 5,000万が上限です。GDPRの上位区分はより高く、最大2,000万ユーロまたは全世界年間売上高の4%です。
+- はい。2026年1月から容易になりました。ANPD決議32/2026はEUとEEAを十分な保護水準と認めており、この移転に追加の手段は不要です。その他のLGPD上の義務は残り、米国は対象外です。
+- ANPD決議15/2024では、個人データに影響があると管理者が知ってから原則3営業日以内です（重大なリスクや損害が生じうる場合）。ANPDと本人の双方に通知します。小規模事業者は期限が2倍です。ローカルのシステムも対象です。
+- [ブラジルポルトガル語向けの最良のローカルLLM（2026）](/ja/local-llms/best-local-llms-portuguese-language-2026) — どのモデルがPT-BRに対応し、どう実行するか
+- FGV Direito Rio, Center for Technology and Society。Luca Belli他、[IA Generativa e LGPD（PDF）](https://portal.fgv.br/sites/default/files/uploads/cartilha-ia-generativa.pdf)、2025
+- ブラジル。[LGPD（Lei nº 13.709/2018）現行条文](https://www2.camara.leg.br/legin/fed/lei/2018/lei-13709-14-agosto-2018-787077-normaatualizada-pl.html)、[Lei nº 15.352/2026](https://www2.camara.leg.br/legin/fed/lei/2026/lei-15352-25-fevereiro-2026-798731-publicacaooriginal-178208-pl.html)
+- ANPD。[国際移転に関する決議19/2024](https://www.gov.br/anpd/pt-br/acesso-a-informacao/institucional/atos-normativos/regulamentacoes_anpd/resolucao-cd-anpd-no-19-de-23-de-agosto-de-2024)、[EU十分性に関する決議32/2026](https://www.gov.br/anpd/pt-br/centrais-de-conteudo/outros-documentos-e-publicacoes-institucionais/resolu
+- Ollama、[ローカル処理とクラウド処理のFAQ](https://docs.ollama.com/faq)
+- FGV調査では、クラウドAI7社のいずれもLGPDの14項目をすべて満たしませんでした。ローカルLLMなら推論データはブラジル国内に。法の要件とローカルAIが役立つ範囲を解説。
+- 自動的に違法にはなりません。クラウドAIは禁止されていませんが、企業はLGPDを守る必要があります。適法な根拠、明確な情報提供、国外へ送るデータには第33条の有効な移転手段が必要です。機微な個人データではリスクが高くなります。DPOと評価してください。
+- 原則として必要です。第41条は、処理がローカルでもクラウドでも、管理者にデータ保護責任者の任命を求めます。ANPD決議2/2022は小規模事業者を免除しますが高リスク処理は除き、その場合も連絡窓口は必要です。自社の状況は専門家に確認してください。
+- 実用的な第一候補はQwen3 8Bで、Ollamaで5.2 GBです。Maritaca AIのS5 Nanoはブラジル製のオープンウェイトモデルです。Sabiá-3はダウンロードできる重みがないため、ローカルでは動きません。PromptQuorumはこれらをポルトガル語で検証していません。ブラジルポルトガル語向けローカルLLMのガイドをご覧ください。
+- 小型モデルなら可能です。Qwen3 8Bは5.2 GBで、RAM 16 GBの多くのノートPCに収まりますが、CPUのみではGPUよりかなり低速です。PromptQuorumは計測していないため、お使いの端末で試してください。
+- ANPDはLGPDを監督・執行するブラジルのデータ保護当局です。法律15.352/2026により規制機関（Agência Nacional de Proteção de Dados）となりました。公式ガイダンスは[gov.br/anpd](https://www.gov.br/anpd)にあります。
+- 構造は共通で、データ主体の権利、適法な根拠の要件、国際移転の制限があります。LGPDの制裁金はブラジルでの売上高の最大2%、違反1件あたりR$ 5,000万が上限です。GDPRの上位区分はより高く、最大2,000万ユーロまたは全世界年間売上高の4%です。
+- はい。2026年1月から容易になりました。ANPD決議32/2026はEUとEEAを十分な保護水準と認めており、この移転に追加の手段は不要です。その他のLGPD上の義務は残り、米国は対象外です。
+- ANPD決議15/2024では、個人データに影響があると管理者が知ってから原則3営業日以内です（重大なリスクや損害が生じうる場合）。ANPDと本人の双方に通知します。小規模事業者は期限が2倍です。ローカルのシステムも対象です。
+- FGV研究发现，7个云端AI平台无一满足全部14项LGPD检查项。本地LLM让推理数据留在巴西境内。了解法律要求以及本地AI能帮到哪里。
+- **在FGV Direito Rio于2025年发布的研究中，七个主流云端AI服务（ChatGPT、Gemini、Claude、Copilot、Grok、DeepSeek和Meta AI）的隐私政策无一满足全部14项LGPD检查项。** 其中只有一个写明了向境外传输数据的法律机制。在本地运行大语言模型，推理时提示词和文档留在您自己的硬件上，因此这一步不涉及跨境传输。本指南说明LGPD（Lei nº 13.709/2018）的要求、云端AI的疑问所在以及本地LLM能帮到哪里。本文仅供参考，不是法律建议。
+- 在本地运行 LLM 对 LGPD 的一项主要要求 — 数据本地化 — 有很大帮助，因为在关闭云端功能的情况下，提示词和文档在推理时保留在您的基础设施上，因此不存在跨境数据传输。但这不会让您自动合规：您仍然需要处理的合法依据、数据主体权利处理流程、数据保留政策，以及在必要时的 DPO。本文为信息性内容，而非法律建议 — 请就您的具体情况咨询律师或 DPO。
+- 2025年FGV研究：7个云端AI平台无一满足全部14项LGPD检查项
+- **LGPD**（Lei nº 13.709/2018）是巴西的数据保护法，2020年9月生效，处罚自2021年8月起可执行；监管机构是**ANPD**，2026年起成为监管局。
+- 2025年的一项**FGV研究**发现，七个云端AI平台（ChatGPT、Gemini、Claude、Copilot、Grok、DeepSeek、Meta AI）的隐私政策无一满足全部14项检查项。
+- 研究中最大的缺口：**七家中只有一家**的政策写明了国际数据传输的法律机制。
+- 在本地运行 LLM 可在推理时**将数据保留在境内**，因此这一环节无需传输机制。
+- LGPD（Lei Geral de Proteção de Dados，Lei nº 13.709/2018）是巴西的一般数据保护法。它于2020年9月生效，行政处罚自2021年8月起可执行。监管机构是ANPD，第15.352/2026号法律将其改为监管局（Agência Nacional de Proteção de Dados）。
+- 与AI使用相关的核心义务：每项处理活动都需有合法依据、数据主体权利（访问、更正、删除、可携带）、数据最小化、以清晰易得的方式告知处理情况，以及对跨境传输的限制。
+- 另一项专门的AI法案（PL 2338/2023）已获参议院通过，目前仍在众议院审议，尚未成为法律。
+- FGV Direito Rio的技术与社会中心用14个基于LGPD的是非题检查了ChatGPT、Gemini、Claude、Copilot、Grok、DeepSeek和Meta AI的隐私政策。没有一家达到14/14。得分最高的是Gemini、Claude和Meta AI，各11项。
+- Grok和DeepSeek没有葡萄牙语隐私政策。只有Claude列出了全部数据主体权利，只有Gemini和Meta AI指明了数据保护负责人。LGPD要求信息清晰，ANPD的跨境传输规定要求传输说明使用葡萄牙语。ANPD还发布过[一份生成式AI初步研究](https://fpf.org/blog/brazils-anpd-preliminary-study-on-generative-ai-highlights-the-dual-nature-of-data-protection-law-balancing-rights-with-technological-innovation/)。
+- 第二个问题是数据所在地。发送给云端AI的提示词往往在巴西境外处理，而第33条只允许通过列明的途径传输，例如充分性认定、ANPD标准合同条款（第19/2024号决议）或专门同意。自2026年1月起，欧盟和欧洲经济区被认定为具有充分保护水平（第32/2026号决议）；该决定不包括美国。也有服务商在巴西境内处理数据，例如Maritaca AI[提供其称在巴西运行的API模型](https://www.maritaca.ai/en/blog/inferencia-no-brasil/)。
+- 下表为该研究2025年的结果。此后各厂商可能已修改政策，PromptQuorum未重新核查。本文不是法律建议。
+- 来源：[FGV Direito Rio研究（PDF，葡萄牙语）](https://portal.fgv.br/sites/default/files/uploads/cartilha-ia-generativa.pdf)。该研究评估的是公开的隐私文件，而非服务的技术行为；属于学术研究，并非裁决。
+- 在本地运行 LLM 意味着推理发生在您控制的硬件上 — 一台笔记本电脑、一台工作站或一台本地服务器。您发送的提示词、输入的文档以及生成的回复保留在您的基础设施上（前提是关闭云端功能）。推理时没有跨境数据传输，这消除了云端 AI 在 LGPD 方面的一个主要摩擦点。
+- 想快速上手，可用Ollama在Windows、macOS或Linux上一条命令运行已下载的模型。Ollama也提供云端模型和网页搜索，它们会把数据发出本机；请用`OLLAMA_NO_CLOUD=1`[将其关闭](https://docs.ollama.com/faq)。llama.cpp适合纯CPU服务器和隔离（air-gapped）环境。
+- 仅靠本地AI并不能完成合规。您仍需要处理个人数据的合法依据、对日志或数据库中数据响应数据主体权利的办法、保留政策和内部治理。本地推理免除的是这一步的跨境传输，而不是LGPD的其他义务。
+- 无论模型运行在境外数据中心还是办公室里的电脑上，以下义务都适用：
+- **数据保护负责人（encarregado）：** 第41条要求控制者任命并公开联系方式。[ANPD第2/2022号决议](https://www.gov.br/anpd/pt-br/acesso-a-informacao/institucional/atos-normativos/regulamentacoes_anpd/resolucao-cd-anpd-no-2-de-27-de-janeiro-de-2022)豁免小型处理主体，但高风险处理除外。
+- **安全事件：** 若事件可能造成重大风险或损害，须通知ANPD和当事人。第15/2024号决议的一般期限为三个工作日；小型主体期限更长。
+- **影响报告（RIPD）：** ANPD可要求提交数据保护影响报告（第38条）。
+- **自动化决策：** 对仅由自动化处理作出且影响其利益的决定，当事人可要求复核（第20条）。
+- **数据副本：** 聊天记录、日志和RAG向量数据库都可能含个人数据，应纳入访问和删除请求。
+- **运行时 — Ollama（推荐）：** 在 Windows、macOS 或 Linux 上用一条命令完成安装和模型管理。对大多数团队而言是简单的起点。
+- **模型：Qwen3 8B。** 下载5.2 GB；开发方称该系列覆盖多达119种语言。`ollama run qwen3:8b`。
+- **模型：Qwen3 14B。** 下载9.3 GB，适合约12 GB显存的显卡。`ollama run qwen3:14b`。
+- **模型：Llama 3.1 8B。** 葡萄牙语是其八种官方语言之一；下载4.9 GB。`ollama run llama3.1:8b`。
+- **模型：Maritaca S5 Nano。** 巴西开发的开放权重模型，Q4_K_M为2.8 GB。见[模型卡](https://huggingface.co/maritaca-ai/S5-nano)。
+- **硬件：** 小模型可仅用CPU运行，但较慢；8 GB显存的GPU可容纳8B模型。PromptQuorum未用葡萄牙语测试过这些模型。
+- 不会 — 单凭它本身不会。它对数据本地化有很大帮助，因为在关闭云端功能的情况下，数据在推理时保留在您的基础设施上。但您仍然需要处理的合法依据、数据主体处理流程、数据保留政策，以及必要时的 DPO。本文为信息性内容，而非法律建议。
+- 并非自动违法。云端AI未被禁止，但公司必须遵守LGPD：合法依据、清晰告知，以及向境外发送数据时符合第33条的有效途径。涉及敏感个人数据时风险更高。请与DPO评估。
+- 推理涉及的一切：您发送的提示词、您输入给模型的任何文档，以及它生成的回复。关闭云端功能后，这些在处理过程中都不会离开您的机器或服务器。
+- 一般需要。第41条要求控制者任命数据保护负责人，无论在本地还是云端处理。ANPD第2/2022号决议豁免小型处理主体（高风险处理除外），但仍须提供联系渠道。请向法律顾问确认您的情况。
+- 实用的首选是Qwen3 8B，在Ollama中下载5.2 GB。Maritaca AI的S5 Nano是巴西开发的开放权重模型。Sabiá-3没有可下载的权重，无法本地运行。PromptQuorum未用葡萄牙语测试过这些模型。请参阅我们的巴西葡萄牙语本地LLM指南。
+- 小模型可以。Qwen3 8B下载量5.2 GB，许多16 GB内存的笔记本电脑装得下，但纯CPU运行比GPU慢得多。PromptQuorum未做过测量，请在自己的硬件上测试。
+- ANPD是负责监督和执行LGPD的巴西数据保护机构。第15.352/2026号法律将其改为监管局（Agência Nacional de Proteção de Dados）。官方指南见[gov.br/anpd](https://www.gov.br/anpd)。
+- 两者结构相似：数据主体权利、必须有合法依据、限制跨境传输。LGPD罚款最高为在巴西营业额的2%，每项违规上限R$ 5000万。GDPR最高档更高：最高2000万欧元或全球年营业额的4%。
+- 可以，2026年1月起更为简便：ANPD第32/2026号决议认定欧盟和欧洲经济区具有充分保护水平，这一步无需其他传输工具。LGPD的其他义务仍然适用，且该决定不包括美国。
+- 依ANPD第15/2024号决议，当事件可能造成重大风险或损害时，控制者在得知个人数据受影响后一般须在三个工作日内通知ANPD和当事人。小型主体期限加倍。本地系统同样适用。
+- [面向巴西葡萄牙语的最佳本地 LLM（2026）](/zh/local-llms/best-local-llms-portuguese-language-2026) — 哪些模型能处理 PT-BR以及如何运行它们
+- FGV Direito Rio, Center for Technology and Society。Luca Belli等，[IA Generativa e LGPD（PDF）](https://portal.fgv.br/sites/default/files/uploads/cartilha-ia-generativa.pdf)，2025
+- 巴西。[LGPD（Lei nº 13.709/2018）现行文本](https://www2.camara.leg.br/legin/fed/lei/2018/lei-13709-14-agosto-2018-787077-normaatualizada-pl.html)与[Lei nº 15.352/2026](https://www2.camara.leg.br/legin/fed/lei/2026/lei-15352-25-fevereiro-2026-798731-publicacaooriginal-178208-pl.html)
+- ANPD。[关于国际传输的第19/2024号决议](https://www.gov.br/anpd/pt-br/acesso-a-informacao/institucional/atos-normativos/regulamentacoes_anpd/resolucao-cd-anpd-no-19-de-23-de-agosto-de-2024)、[关于欧盟充分性的第32/2026号决议](https://www.gov.br/anpd/pt-br/centrais-de-conteudo/outros-documentos-e-publicacoes-institucionais/reso
+- Ollama，[本地与云端处理常见问题](https://docs.ollama.com/faq)
+- FGV研究发现，7个云端AI平台无一满足全部14项LGPD检查项。本地LLM让推理数据留在巴西境内。了解法律要求以及本地AI能帮到哪里。
+- 不会 — 单凭它本身不会。它对数据本地化有很大帮助，因为在关闭云端功能的情况下，数据在推理时保留在您的基础设施上。但您仍然需要处理的合法依据、数据主体处理流程、数据保留政策，以及必要时的 DPO。本文为信息性内容，而非法律建议。
+- 并非自动违法。云端AI未被禁止，但公司必须遵守LGPD：合法依据、清晰告知，以及向境外发送数据时符合第33条的有效途径。涉及敏感个人数据时风险更高。请与DPO评估。
+- 推理涉及的一切：您发送的提示词、您输入给模型的任何文档，以及它生成的回复。关闭云端功能后，这些在处理过程中都不会离开您的机器或服务器。
+- 一般需要。第41条要求控制者任命数据保护负责人，无论在本地还是云端处理。ANPD第2/2022号决议豁免小型处理主体（高风险处理除外），但仍须提供联系渠道。请向法律顾问确认您的情况。
+- 实用的首选是Qwen3 8B，在Ollama中下载5.2 GB。Maritaca AI的S5 Nano是巴西开发的开放权重模型。Sabiá-3没有可下载的权重，无法本地运行。PromptQuorum未用葡萄牙语测试过这些模型。请参阅我们的巴西葡萄牙语本地LLM指南。
+- 小模型可以。Qwen3 8B下载量5.2 GB，许多16 GB内存的笔记本电脑装得下，但纯CPU运行比GPU慢得多。PromptQuorum未做过测量，请在自己的硬件上测试。
+- ANPD是负责监督和执行LGPD的巴西数据保护机构。第15.352/2026号法律将其改为监管局（Agência Nacional de Proteção de Dados）。官方指南见[gov.br/anpd](https://www.gov.br/anpd)。
+- 两者结构相似：数据主体权利、必须有合法依据、限制跨境传输。LGPD罚款最高为在巴西营业额的2%，每项违规上限R$ 5000万。GDPR最高档更高：最高2000万欧元或全球年营业额的4%。
+- 可以，2026年1月起更为简便：ANPD第32/2026号决议认定欧盟和欧洲经济区具有充分保护水平，这一步无需其他传输工具。LGPD的其他义务仍然适用，且该决定不包括美国。
+- 依ANPD第15/2024号决议，当事件可能造成重大风险或损害时，控制者在得知个人数据受影响后一般须在三个工作日内通知ANPD和当事人。小型主体期限加倍。本地系统同样适用。
+- دراسة FGV: لم تستوفِ أي من 7 منصات ذكاء اصطناعي سحابية معايير LGPD الـ14 كلها. نماذج LLM المحلية تُبقي الاستدلال في البرازيل. ما يفرضه القانون وأين يفيد ذلك.
+- **في دراسة أصدرتها FGV Direito Rio عام 2025، لم تستوفِ أي من سبع خدمات ذكاء اصطناعي سحابية شائعة (ChatGPT وGemini وClaude وCopilot وGrok وDeepSeek وMeta AI) معايير LGPD الأربعة عشر المطبقة على سياسات الخصوصية.** ولم تذكر سوى واحدة منها آلية قانونية لنقل البيانات إلى الخارج. تشغيل النماذج اللغوية محل
+- ما لا يغطيه الذكاء الاصطناعي المحلي
+- يساعد تشغيل LLM محليًا بشكل كبير في أحد المتطلبات الرئيسية لـ LGPD — إقامة البيانات — لأن المطالبات والمستندات تبقى، عند إيقاف الميزات السحابية، على بنيتك التحتية وقت الاستدلال، فلا يوجد نقل دولي للبيانات. لكنه لا يجعلك ممتثلاً تلقائيًا: لا تزال بحاجة إلى أساس قانوني للمعالجة، وعمليات لحقوق أصحاب ال
+- دراسة FGV لعام 2025: لم تستوفِ أي من 7 منصات سحابية معايير LGPD الـ14 كلها
+- **LGPD** (Lei nº 13.709/2018) هو قانون حماية البيانات في البرازيل، نافذ منذ سبتمبر 2020، والجزاءات قابلة للتطبيق منذ أغسطس 2021؛ والجهة المنظِّمة هي **ANPD**، التي صارت هيئة تنظيمية منذ 2026.
+- وجدت **دراسة FGV** لعام 2025 أن أيًا من سبع منصات سحابية (ChatGPT وGemini وClaude وCopilot وGrok وDeepSeek وMeta AI) لم تستوفِ المعايير الأربعة عشر كلها في سياسات خصوصيتها.
+- أكبر ثغرة في الدراسة: **سياسة واحدة فقط من سبع** ذكرت آلية قانونية لنقل البيانات دوليًا.
+- إن تشغيل نماذج LLM **محليًا يُبقي البيانات داخل البلد** وقت الاستدلال، فلا تحتاج هذه الخطوة إلى آلية نقل.
+- إن LGPD (Lei Geral de Proteção de Dados، Lei nº 13.709/2018) هو القانون العام لحماية البيانات في البرازيل. دخل حيز التنفيذ في سبتمبر 2020، وأصبحت الجزاءات الإدارية قابلة للتنفيذ منذ أغسطس 2021. والجهة المنظِّمة هي ANPD، التي حوّلها القانون 15.352/2026 إلى هيئة تنظيمية هي Agência Nacional de Proteção
+- الالتزامات الأساسية المتصلة باستخدام الذكاء الاصطناعي: أساس قانوني لكل نشاط معالجة، وحقوق أصحاب البيانات (الوصول والتصحيح والحذف وقابلية النقل)، وتقليل البيانات، ومعلومات واضحة وميسّرة عن المعالجة، وقيود على النقل الدولي.
+- وهناك مشروع قانون مستقل للذكاء الاصطناعي (PL 2338/2023) أقرّه مجلس الشيوخ ولا يزال معلقًا في مجلس النواب، أي أنه لم يصبح قانونًا بعد.
+- فحص مركز التكنولوجيا والمجتمع في FGV Direito Rio سياسات خصوصية ChatGPT وGemini وClaude وCopilot وGrok وDeepSeek وMeta AI بأربعة عشر سؤالًا بنعم أو لا مستمدة من LGPD. لم تحقق أي منها 14 من 14. وحققت Gemini وClaude وMeta AI أعلى نتيجة بواقع 11 لكل منها.
+- لم تكن لدى Grok وDeepSeek سياسة خصوصية بالبرتغالية. وحده Claude سرد جميع حقوق أصحاب البيانات، ووحدهما Gemini وMeta AI سمّيا مسؤول حماية البيانات. يطلب LGPD معلومات واضحة، وتشترط لائحة النقل الصادرة عن ANPD أن يكون إشعار النقل بالبرتغالية. كما نشرت ANPD [دراسة أولية عن الذكاء الاصطناعي التوليدي](http
+- المسألة الثانية هي مكان البيانات. كثيرًا ما تُعالَج المطالبة المرسلة إلى خدمة سحابية خارج البرازيل، ولا تسمح المادة 33 بهذا النقل إلا بالطرق المحددة، مثل قرار الملاءمة أو البنود التعاقدية النموذجية لـ ANPD (القرار 19/2024) أو الموافقة الخاصة. ومنذ يناير 2026 يُعد الاتحاد الأوروبي والمنطقة الاقتصادية
+- يعرض الجدول نتائج الدراسة لعام 2025. ربما غيّر المزوّدون سياساتهم منذ ذلك الحين، ولم تُعِد PromptQuorum فحصها. هذه ليست استشارة قانونية.
+- المعايير المستوفاة (من 14)
+- المعايير المستوفاة (من 14)
+- المعايير المستوفاة (من 14)
+- المعايير المستوفاة (من 14)
+- المعايير المستوفاة (من 14)
+- المعايير المستوفاة (من 14)
+- المعايير المستوفاة (من 14)
+- المعايير المستوفاة (من 14)
+- المصدر: [دراسة FGV Direito Rio (ملف PDF بالبرتغالية)](https://portal.fgv.br/sites/default/files/uploads/cartilha-ia-generativa.pdf). قيّمت وثائق الخصوصية المنشورة لا السلوك التقني للخدمات، وهي بحث أكاديمي وليست حكمًا.
+- يعني تشغيل LLM محليًا أن الاستدلال يحدث على أجهزة تتحكم فيها — حاسوب محمول أو محطة عمل أو خادم داخل المؤسسة (on-premise). فالمطالبات التي ترسلها والمستندات التي تُدخلها والردود التي تُنتَج تبقى على بنيتك التحتية ما دامت الميزات السحابية متوقفة. لا يوجد نقل دولي للبيانات وقت الاستدلال، مما يزيل إحدى 
+- للبدء سريعًا، يشغّل Ollama النماذج المنزَّلة بأمر واحد على Windows أو macOS أو Linux. ويوفّر Ollama أيضًا نماذج سحابية وبحثًا على الويب ترسل البيانات خارج جهازك؛ [عطّلها](https://docs.ollama.com/faq) عبر `OLLAMA_NO_CLOUD=1`. أما llama.cpp فيناسب الخوادم المعتمدة على المعالج وحده والبيئات المعزولة.
+- الذكاء الاصطناعي المحلي ليس بمفرده حلًا كاملًا للامتثال. ما زلت بحاجة إلى أساس قانوني لمعالجة البيانات الشخصية، ووسيلة للوفاء بحقوق أصحابها فيما يُحفظ في السجلات أو قواعد البيانات، وسياسة احتفاظ وحوكمة داخلية. الاستدلال المحلي يزيل النقل عبر الحدود في هذه الخطوة، لا بقية التزاماتك بموجب LGPD.
+- ما لا يغطيه الذكاء الاصطناعي المحلي
+- تسري هذه الالتزامات سواء عمل النموذج في مركز بيانات بالخارج أو على جهاز في مكتبك:
+- **مسؤول حماية البيانات (encarregado):** تُلزم المادة 41 المتحكمين بتعيينه ونشر بيانات الاتصال به. ويُعفي [قرار ANPD رقم 2/2022](https://www.gov.br/anpd/pt-br/acesso-a-informacao/institucional/atos-normativos/regulamentacoes_anpd/resolucao-cd-anpd-no-2-de-27-de-janeiro-de-2022) صغار الجهات، باستثناء 
+- **الحوادث الأمنية:** إذا كان الحادث قد يسبب خطرًا أو ضررًا معتبرًا، فأبلغ ANPD والمتأثرين. المهلة العامة في القرار 15/2024 ثلاثة أيام عمل، ولصغار الجهات مهلة أطول.
+- **تقرير الأثر (RIPD):** يمكن لـ ANPD أن تطلب تقرير أثر على حماية البيانات (المادة 38).
+- **القرارات الآلية:** يحق للأشخاص طلب مراجعة القرارات المتخذة بمعالجة آلية وحدها وتمس مصالحهم (المادة 20).
+- **نسخ البيانات:** قد تحتوي سجلات المحادثات والسجلات التقنية وقواعد متجهات RAG على بيانات شخصية. أدرجها في طلبات الوصول والحذف.
+- **بيئة التشغيل — Ollama (مُوصى به):** تثبيت وإدارة النماذج بأمر واحد على Windows أو macOS أو Linux. نقطة انطلاق بسيطة لمعظم الفِرق.
+- **النموذج: Qwen3 8B.** تنزيل بحجم 5.2 GB من عائلة يقول مطوّرها إنها تغطي حتى 119 لغة. `ollama run qwen3:8b`.
+- **النموذج: Qwen3 14B.** تنزيل بحجم 9.3 GB للبطاقات التي تملك نحو 12 GB من VRAM. `ollama run qwen3:14b`.
+- **النموذج: Llama 3.1 8B.** البرتغالية إحدى لغاته الرسمية الثماني؛ تنزيل بحجم 4.9 GB. `ollama run llama3.1:8b`.
+- **النموذج: Maritaca S5 Nano.** نموذج مفتوح الأوزان صُنع في البرازيل، بحجم 2.8 GB بصيغة Q4_K_M. راجع [بطاقة النموذج](https://huggingface.co/maritaca-ai/S5-nano).
+- **العتاد:** تعمل النماذج الصغيرة على المعالج وحده لكن ببطء؛ وتتسع وحدة GPU بذاكرة 8 GB لنماذج 8B. لم تختبر PromptQuorum هذه النماذج بالبرتغالية.
+- المادة 33 عند النقل للخارج
+- لا — ليس بمفرده. إنه يساعد بشكل كبير في إقامة البيانات، لأن البيانات تبقى، عند إيقاف الميزات السحابية، على بنيتك التحتية وقت الاستدلال. لكنك لا تزال بحاجة إلى أساس قانوني للمعالجة، وعمليات لحقوق أصحاب البيانات، وسياسات للاحتفاظ بالبيانات، ومسؤول حماية بيانات عند الاقتضاء. هذا دليل إرشادي وليس استشار
+- ليس تلقائيًا. الذكاء الاصطناعي السحابي غير محظور، لكن على الشركة الالتزام بـ LGPD: أساس قانوني، ومعلومات واضحة، وطريق نقل صحيح وفق المادة 33 للبيانات المرسلة إلى الخارج. ويرتفع الخطر مع البيانات الحساسة. قيّم ذلك مع مسؤول حماية البيانات.
+- كل ما يتعلق بالاستدلال: المطالبات التي ترسلها، وأي مستندات تُدخلها إلى النموذج، والردود التي يُنتجها. عند إيقاف الميزات السحابية، لا يغادر أي من ذلك جهازك أو خادمك أثناء المعالجة.
+- نعم في الغالب. تُلزم المادة 41 المتحكمين بتعيين مسؤول حماية بيانات سواء كانت المعالجة محلية أو سحابية. ويُعفي قرار ANPD رقم 2/2022 صغار الجهات، باستثناء المعالجة عالية المخاطر، وعليها مع ذلك توفير قناة اتصال. تأكد من حالتك مع مستشار قانوني.
+- خيار أول عملي هو Qwen3 8B، تنزيل بحجم 5.2 GB في Ollama. ونموذج S5 Nano من Maritaca AI مفتوح الأوزان ومصنوع في البرازيل. أما Sabiá-3 فلا أوزان قابلة للتنزيل له، لذا لا يعمل محليًا. لم تختبر PromptQuorum هذه النماذج بالبرتغالية. راجع دليلنا للنماذج المحلية للبرتغالية البرازيلية.
+- نعم للنماذج الصغيرة. تنزيل Qwen3 8B بحجم 5.2 GB ويتسع على كثير من الحواسيب المحمولة بذاكرة 16 GB، لكنه أبطأ بكثير على المعالج وحده مقارنة بوحدة GPU. لم تقسه PromptQuorum، فجرّبه على جهازك.
+- ANPD هي هيئة حماية البيانات في البرازيل المكلفة بالإشراف على LGPD وإنفاذه. وقد حوّلها القانون 15.352/2026 إلى هيئة تنظيمية هي Agência Nacional de Proteção de Dados. الإرشادات الرسمية على [gov.br/anpd](https://www.gov.br/anpd).
+- يتشابه القانونان في البنية: حقوق أصحاب البيانات، واشتراط أساس قانوني، وقيود على النقل الدولي. تصل غرامات LGPD إلى 2% من الإيرادات في البرازيل بحد أقصى R$ 50 مليون لكل مخالفة. والشريحة العليا في GDPR أعلى: حتى 20 مليون يورو أو 4% من الإيرادات السنوية العالمية.
+- هل يمكن نقل البيانات الشخصية من البرازيل إلى الاتحاد الأوروبي؟
+- نعم، وبسهولة أكبر منذ يناير 2026: يعترف قرار ANPD رقم 32/2026 بأن الاتحاد الأوروبي والمنطقة الاقتصادية الأوروبية يوفران حماية ملائمة، فلا حاجة إلى أداة نقل إضافية لهذه الخطوة. وتبقى بقية التزامات LGPD، ولا يشمل القرار الولايات المتحدة.
+- ما المهلة للإبلاغ عن خرق البيانات؟
+- وفق قرار ANPD رقم 15/2024، المهلة العامة ثلاثة أيام عمل من علم المتحكم بتأثر بيانات شخصية، إذا كان الحادث قد يسبب خطرًا أو ضررًا معتبرًا. يُبلَّغ كل من ANPD والمتأثرين. ولصغار الجهات ضعف المهلة. ويشمل ذلك الأنظمة المحلية.
+- [أفضل نماذج LLM المحلية للبرتغالية البرازيلية (2026)](/ar/local-llms/best-local-llms-portuguese-language-2026) — أي النماذج تتعامل مع PT-BR وكيفية تشغيلها
+- FGV Direito Rio, Center for Technology and Society. Luca Belli وآخرون، [IA Generativa e LGPD (PDF)](https://portal.fgv.br/sites/default/files/uploads/cartilha-ia-generativa.pdf)، 2025
+- البرازيل. [LGPD (Lei nº 13.709/2018) النص المحدَّث](https://www2.camara.leg.br/legin/fed/lei/2018/lei-13709-14-agosto-2018-787077-normaatualizada-pl.html) و[Lei nº 15.352/2026](https://www2.camara.leg.br/legin/fed/lei/2026/lei-15352-25-fevereiro-2026-798731-publicacaooriginal-178208-pl.html)
+- ANPD. [القرار 19/2024 بشأن النقل الدولي](https://www.gov.br/anpd/pt-br/acesso-a-informacao/institucional/atos-normativos/regulamentacoes_anpd/resolucao-cd-anpd-no-19-de-23-de-agosto-de-2024) و[القرار 32/2026 بشأن ملاءمة الاتحاد الأوروبي](https://www.gov.br/anpd/pt-br/centrais-de-conteudo/outros-docu
+- Ollama، [أسئلة شائعة عن المعالجة المحلية والسحابية](https://docs.ollama.com/faq)
+- دراسة FGV: لم تستوفِ أي من 7 منصات ذكاء اصطناعي سحابية معايير LGPD الـ14 كلها. نماذج LLM المحلية تُبقي الاستدلال في البرازيل. ما يفرضه القانون وأين يفيد ذلك.
+- لا — ليس بمفرده. إنه يساعد بشكل كبير في إقامة البيانات، لأن البيانات تبقى، عند إيقاف الميزات السحابية، على بنيتك التحتية وقت الاستدلال. لكنك لا تزال بحاجة إلى أساس قانوني للمعالجة، وعمليات لحقوق أصحاب البيانات، وسياسات للاحتفاظ بالبيانات، ومسؤول حماية بيانات عند الاقتضاء. هذا دليل إرشادي وليس استشار
+- ليس تلقائيًا. الذكاء الاصطناعي السحابي غير محظور، لكن على الشركة الالتزام بـ LGPD: أساس قانوني، ومعلومات واضحة، وطريق نقل صحيح وفق المادة 33 للبيانات المرسلة إلى الخارج. ويرتفع الخطر مع البيانات الحساسة. قيّم ذلك مع مسؤول حماية البيانات.
+- كل ما يتعلق بالاستدلال: المطالبات التي ترسلها، وأي مستندات تُدخلها إلى النموذج، والردود التي يُنتجها. عند إيقاف الميزات السحابية، لا يغادر أي من ذلك جهازك أو خادمك أثناء المعالجة.
+- نعم في الغالب. تُلزم المادة 41 المتحكمين بتعيين مسؤول حماية بيانات سواء كانت المعالجة محلية أو سحابية. ويُعفي قرار ANPD رقم 2/2022 صغار الجهات، باستثناء المعالجة عالية المخاطر، وعليها مع ذلك توفير قناة اتصال. تأكد من حالتك مع مستشار قانوني.
+- خيار أول عملي هو Qwen3 8B، تنزيل بحجم 5.2 GB في Ollama. ونموذج S5 Nano من Maritaca AI مفتوح الأوزان ومصنوع في البرازيل. أما Sabiá-3 فلا أوزان قابلة للتنزيل له، لذا لا يعمل محليًا. لم تختبر PromptQuorum هذه النماذج بالبرتغالية. راجع دليلنا للنماذج المحلية للبرتغالية البرازيلية.
+- نعم للنماذج الصغيرة. تنزيل Qwen3 8B بحجم 5.2 GB ويتسع على كثير من الحواسيب المحمولة بذاكرة 16 GB، لكنه أبطأ بكثير على المعالج وحده مقارنة بوحدة GPU. لم تقسه PromptQuorum، فجرّبه على جهازك.
+- ANPD هي هيئة حماية البيانات في البرازيل المكلفة بالإشراف على LGPD وإنفاذه. وقد حوّلها القانون 15.352/2026 إلى هيئة تنظيمية هي Agência Nacional de Proteção de Dados. الإرشادات الرسمية على [gov.br/anpd](https://www.gov.br/anpd).
+- يتشابه القانونان في البنية: حقوق أصحاب البيانات، واشتراط أساس قانوني، وقيود على النقل الدولي. تصل غرامات LGPD إلى 2% من الإيرادات في البرازيل بحد أقصى R$ 50 مليون لكل مخالفة. والشريحة العليا في GDPR أعلى: حتى 20 مليون يورو أو 4% من الإيرادات السنوية العالمية.
+- هل يمكن نقل البيانات الشخصية من البرازيل إلى الاتحاد الأوروبي؟
+- نعم، وبسهولة أكبر منذ يناير 2026: يعترف قرار ANPD رقم 32/2026 بأن الاتحاد الأوروبي والمنطقة الاقتصادية الأوروبية يوفران حماية ملائمة، فلا حاجة إلى أداة نقل إضافية لهذه الخطوة. وتبقى بقية التزامات LGPD، ولا يشمل القرار الولايات المتحدة.
+- ما المهلة للإبلاغ عن خرق البيانات؟
+- وفق قرار ANPD رقم 15/2024، المهلة العامة ثلاثة أيام عمل من علم المتحكم بتأثر بيانات شخصية، إذا كان الحادث قد يسبب خطرًا أو ضررًا معتبرًا. يُبلَّغ كل من ANPD والمتأثرين. ولصغار الجهات ضعف المهلة. ويشمل ذلك الأنظمة المحلية.
+- FGV 연구: 클라우드 AI 7곳 중 LGPD 14개 점검 항목을 모두 충족한 곳은 없었습니다. 로컬 LLM은 추론 데이터를 브라질 내에 둡니다. 법 요건과 로컬 AI의 역할.
+- **FGV Direito Rio의 2025년 연구에서 주요 클라우드 AI 서비스 7곳(ChatGPT, Gemini, Claude, Copilot, Grok, DeepSeek, Meta AI) 중 개인정보 처리방침에 적용한 LGPD 14개 점검 항목을 모두 충족한 곳은 없었습니다.** 데이터를 해외로 보내는 법적 수단을 명시한 곳은 한 곳뿐이었습니다. 대규모 언어 모델을 로컬에서 실행하면 추론 시 프롬프트와 문서가 자체 하드웨어에 남으므로 이 단계에는 국제 이전이 없습니다. 이 가이드는 LGPD(Lei nº 13.709/2018)의 
+- LLM을 로컬에서 실행하는 것은 LGPD의 한 가지 주요 요구 사항 — 데이터 거주 — 에 크게 도움이 됩니다. 클라우드 기능을 끄면 추론 시 프롬프트와 문서가 인프라에 남으므로 국제 데이터 이전이 발생하지 않기 때문입니다. 그러나 이것이 자동으로 규정 준수를 보장하지는 않습니다: 여전히 처리를 위한 적법한 근거, 정보주체 권리 처리 절차, 데이터 보존 정책, 그리고 필요한 경우 DPO가 필요합니다. 이는 정보 제공용이며 법률 자문이 아닙니다 — 귀하의 상황에 대해서는 변호사나 DPO에게 문의하십시오.
+- 2025년 FGV 연구: 클라우드 AI 7곳 중 14개 항목을 모두 충족한 곳은 없음
+- **LGPD**(Lei nº 13.709/2018)는 브라질의 데이터 보호법으로 2020년 9월 시행되었고 제재는 2021년 8월부터 집행됩니다. 규제 기관은 **ANPD**이며 2026년부터 규제청입니다.
+- 2025년 **FGV 연구**에 따르면 클라우드 AI 7곳(ChatGPT, Gemini, Claude, Copilot, Grok, DeepSeek, Meta AI) 중 처리방침의 14개 항목을 모두 충족한 곳은 없었습니다.
+- 연구에서 가장 큰 공백: 국제 데이터 이전의 법적 수단을 밝힌 처리방침은 **7곳 중 1곳**뿐이었습니다.
+- LLM을 **로컬에서 실행하면 추론 시 데이터가 국내에 유지**되어 이 단계에는 이전 수단이 필요 없습니다.
+- LGPD(Lei Geral de Proteção de Dados, Lei nº 13.709/2018)는 브라질의 일반 데이터 보호법입니다. 2020년 9월에 발효되었으며 행정 제재는 2021년 8월부터 집행 가능합니다. 규제 기관은 ANPD이며, 법률 15.352/2026에 따라 규제청(Agência Nacional de Proteção de Dados)이 되었습니다.
+- AI 사용과 관련된 핵심 의무: 모든 처리에 대한 적법한 근거, 정보주체 권리(열람, 정정, 삭제, 이동), 데이터 최소화, 처리에 관한 명확하고 접근하기 쉬운 안내, 국제 이전 제한.
+- 별도의 AI 법안(PL 2338/2023)은 상원을 통과했으나 하원에 계류 중이며 아직 법률이 아닙니다.
+- FGV Direito Rio의 기술사회센터는 ChatGPT, Gemini, Claude, Copilot, Grok, DeepSeek, Meta AI의 개인정보 처리방침을 LGPD에 근거한 예/아니요 질문 14개로 점검했습니다. 14개를 모두 충족한 곳은 없었습니다. 최고점은 Gemini, Claude, Meta AI의 각 11개입니다.
+- Grok과 DeepSeek는 포르투갈어 처리방침이 없었습니다. 정보주체 권리를 모두 나열한 것은 Claude뿐이고, 개인정보 보호책임자를 명시한 것은 Gemini와 Meta AI뿐이었습니다. LGPD는 명확한 안내를 요구하며, ANPD의 이전 규정은 이전 안내를 포르투갈어로 하도록 요구합니다. ANPD는 [생성형 AI 예비 연구](https://fpf.org/blog/brazils-anpd-preliminary-study-on-generative-ai-highlights-the-dual-nature-of-data-protection
+- 두 번째 쟁점은 데이터 위치입니다. 클라우드 AI로 보낸 프롬프트는 브라질 밖에서 처리되는 경우가 많고, 제33조는 적정성 결정, ANPD 표준계약조항(결의 19/2024), 별도 동의 등 정해진 방법으로만 이전을 허용합니다. 2026년 1월부터 EU와 EEA는 적정한 것으로 인정됩니다(결의 32/2026). 미국은 포함되지 않습니다. 브라질 내에서 처리하는 업체도 있어, 예를 들어 Maritaca AI는 [브라질에서 실행한다고 밝힌 API 모델](https://www.maritaca.ai/en/blog/inferencia-no-b
+- 아래 표는 2025년 연구 결과입니다. 이후 업체들이 방침을 바꿨을 수 있으며 PromptQuorum은 다시 확인하지 않았습니다. 법률 자문이 아닙니다.
+- 출처: [FGV Direito Rio 연구(PDF, 포르투갈어)](https://portal.fgv.br/sites/default/files/uploads/cartilha-ia-generativa.pdf). 서비스의 기술적 동작이 아닌 공개된 개인정보 문서를 평가한 학술 연구이며, 당국의 판단이 아닙니다.
+- LLM을 로컬에서 실행한다는 것은 추론이 귀하가 통제하는 하드웨어 — 노트북, 워크스테이션, 또는 온프레미스 서버 — 에서 이루어진다는 것을 의미합니다. 귀하가 보내는 프롬프트, 입력하는 문서, 생성되는 응답은 클라우드 기능을 끈 상태라면 인프라에 남습니다. 추론 시 국제 데이터 이전이 없으며, 이는 클라우드 AI에서 LGPD의 주요 마찰점 하나를 제거합니다.
+- 빠르게 시작하려면 Ollama로 내려받은 모델을 Windows, macOS, Linux에서 명령 하나로 실행합니다. Ollama에는 데이터를 기기 밖으로 보내는 클라우드 모델과 웹 검색도 있으니 `OLLAMA_NO_CLOUD=1`로 [끄십시오](https://docs.ollama.com/faq). CPU 전용 서버나 에어갭 환경에는 llama.cpp가 알맞습니다.
+- 로컬 AI만으로 규정 준수가 끝나지는 않습니다. 개인정보 처리의 적법한 근거, 로그나 데이터베이스에 남은 데이터에 대한 권리 요청 처리, 보존 정책, 내부 거버넌스가 여전히 필요합니다. 로컬 추론이 없애는 것은 이 단계의 국경 간 이전이며 다른 LGPD 의무는 남습니다.
+- 모델이 해외 데이터센터에서 돌든 사무실 컴퓨터에서 돌든 다음 의무는 같습니다:
+- **개인정보 보호책임자(encarregado):** 제41조는 컨트롤러가 지정하고 연락처를 공개하도록 요구합니다. [ANPD 결의 2/2022](https://www.gov.br/anpd/pt-br/acesso-a-informacao/institucional/atos-normativos/regulamentacoes_anpd/resolucao-cd-anpd-no-2-de-27-de-janeiro-de-2022)는 소규모 주체를 면제하지만 고위험 처리는 제외입니다.
+- **보안 사고:** 사고가 상당한 위험이나 피해를 일으킬 수 있으면 ANPD와 당사자에게 알립니다. 결의 15/2024의 일반 기한은 3영업일이며 소규모 주체는 더 깁니다.
+- **영향평가 보고서(RIPD):** ANPD는 데이터 보호 영향 보고서를 요구할 수 있습니다(제38조).
+- **자동화된 결정:** 자신의 이익에 영향을 주는 전적으로 자동화된 결정에 대해 재검토를 요청할 수 있습니다(제20조).
+- **데이터 사본:** 채팅 기록, 로그, RAG 벡터 데이터베이스에도 개인정보가 있을 수 있습니다. 열람·삭제 요청 대상에 포함하십시오.
+- **런타임 — Ollama(권장):** Windows, macOS 또는 Linux에서 단일 명령으로 설치 및 모델 관리. 대부분의 팀에 간편한 출발점입니다.
+- **모델: Qwen3 8B.** 5.2 GB 다운로드. 개발사에 따르면 이 제품군은 최대 119개 언어를 지원합니다. `ollama run qwen3:8b`.
+- **모델: Qwen3 14B.** 9.3 GB 다운로드로 VRAM 약 12 GB 카드에 맞습니다. `ollama run qwen3:14b`.
+- **모델: Llama 3.1 8B.** 포르투갈어는 공식 지원 8개 언어 중 하나이며 4.9 GB입니다. `ollama run llama3.1:8b`.
+- **모델: Maritaca S5 Nano.** 브라질에서 만든 오픈 웨이트 모델로 Q4_K_M 기준 2.8 GB입니다. [모델 카드](https://huggingface.co/maritaca-ai/S5-nano)를 참고하십시오.
+- **하드웨어:** 소형 모델은 CPU만으로도 돌지만 느립니다. VRAM 8 GB GPU면 8B 모델이 들어갑니다. PromptQuorum은 이 모델들을 포르투갈어로 테스트하지 않았습니다.
+- 아니요 — 그 자체만으로는 아닙니다. 클라우드 기능을 끄면 데이터가 추론 시 인프라에 남으므로 데이터 거주에 크게 도움이 됩니다. 그러나 여전히 처리를 위한 적법한 근거, 정보주체 권리 처리 절차, 데이터 보존 정책, 그리고 필요한 경우 DPO가 필요합니다. 이는 정보 제공용이며 법률 자문이 아닙니다.
+- 자동으로 불법은 아닙니다. 클라우드 AI는 금지되어 있지 않지만 회사는 LGPD를 지켜야 합니다. 적법한 근거, 명확한 안내, 해외로 보내는 데이터에는 제33조의 유효한 이전 방법이 필요합니다. 민감 정보는 위험이 더 큽니다. DPO와 평가하십시오.
+- 추론에 관련된 모든 것: 귀하가 보내는 프롬프트, 모델에 입력하는 모든 문서, 그리고 모델이 생성하는 응답입니다. 클라우드 기능을 끄면 이 중 어느 것도 처리 중에 귀하의 머신이나 서버를 벗어나지 않습니다.
+- 대체로 필요합니다. 제41조는 처리가 로컬이든 클라우드든 컨트롤러에게 개인정보 보호책임자 지정을 요구합니다. ANPD 결의 2/2022는 소규모 주체를 면제하지만 고위험 처리는 제외이며, 면제되어도 연락 창구는 필요합니다. 자신의 경우는 법률 자문으로 확인하십시오.
+- 실용적인 첫 선택은 Qwen3 8B이며 Ollama에서 5.2 GB입니다. Maritaca AI의 S5 Nano는 브라질에서 만든 오픈 웨이트 모델입니다. Sabiá-3는 내려받을 가중치가 없어 로컬에서 실행되지 않습니다. PromptQuorum은 이 모델들을 포르투갈어로 테스트하지 않았습니다. 브라질 포르투갈어용 로컬 LLM 가이드를 참고하십시오.
+- 소형 모델은 가능합니다. Qwen3 8B는 5.2 GB라 16 GB RAM 노트북 상당수에 올라가지만, CPU만으로는 GPU보다 훨씬 느립니다. PromptQuorum은 측정하지 않았으니 직접 시험해 보십시오.
+- ANPD는 LGPD를 감독하고 집행하는 브라질의 데이터 보호 당국입니다. 법률 15.352/2026에 따라 규제청(Agência Nacional de Proteção de Dados)이 되었습니다. 공식 안내는 [gov.br/anpd](https://www.gov.br/anpd)에 있습니다.
+- 구조는 비슷합니다. 정보주체 권리, 적법한 근거 요건, 국제 이전 제한이 있습니다. LGPD 과징금은 브라질 매출의 최대 2%이며 위반 건당 R$ 5천만이 상한입니다. GDPR의 상위 구간은 더 높아 최대 2천만 유로 또는 전 세계 연간 매출의 4%입니다.
+- 브라질의 개인정보를 EU로 보낼 수 있습니까?
+- 예. 2026년 1월부터 더 쉬워졌습니다. ANPD 결의 32/2026은 EU와 EEA를 적정한 보호 수준으로 인정하므로 이 단계에 추가 이전 수단이 필요 없습니다. 다른 LGPD 의무는 그대로이며 미국은 포함되지 않습니다.
+- ANPD 결의 15/2024에 따르면 상당한 위험이나 피해를 일으킬 수 있는 사고의 일반 기한은 컨트롤러가 개인정보가 영향받았음을 안 때부터 3영업일입니다. ANPD와 당사자 모두에게 알립니다. 소규모 주체는 기한이 두 배입니다. 로컬 시스템도 대상입니다.
+- [브라질 포르투갈어를 위한 최고의 로컬 LLM (2026)](/ko/local-llms/best-local-llms-portuguese-language-2026) — 어떤 모델이 PT-BR을 처리하며 어떻게 실행하는가
+- FGV Direito Rio, Center for Technology and Society. Luca Belli 외, [IA Generativa e LGPD(PDF)](https://portal.fgv.br/sites/default/files/uploads/cartilha-ia-generativa.pdf), 2025
+- 브라질. [LGPD(Lei nº 13.709/2018) 현행 조문](https://www2.camara.leg.br/legin/fed/lei/2018/lei-13709-14-agosto-2018-787077-normaatualizada-pl.html) 및 [Lei nº 15.352/2026](https://www2.camara.leg.br/legin/fed/lei/2026/lei-15352-25-fevereiro-2026-798731-publicacaooriginal-178208-pl.html)
+- ANPD. [국제 이전에 관한 결의 19/2024](https://www.gov.br/anpd/pt-br/acesso-a-informacao/institucional/atos-normativos/regulamentacoes_anpd/resolucao-cd-anpd-no-19-de-23-de-agosto-de-2024), [EU 적정성에 관한 결의 32/2026](https://www.gov.br/anpd/pt-br/centrais-de-conteudo/outros-documentos-e-publicacoes-institucionai
+- Ollama, [로컬 및 클라우드 처리 FAQ](https://docs.ollama.com/faq)
+- FGV 연구: 클라우드 AI 7곳 중 LGPD 14개 점검 항목을 모두 충족한 곳은 없었습니다. 로컬 LLM은 추론 데이터를 브라질 내에 둡니다. 법 요건과 로컬 AI의 역할.
+- 아니요 — 그 자체만으로는 아닙니다. 클라우드 기능을 끄면 데이터가 추론 시 인프라에 남으므로 데이터 거주에 크게 도움이 됩니다. 그러나 여전히 처리를 위한 적법한 근거, 정보주체 권리 처리 절차, 데이터 보존 정책, 그리고 필요한 경우 DPO가 필요합니다. 이는 정보 제공용이며 법률 자문이 아닙니다.
+- 자동으로 불법은 아닙니다. 클라우드 AI는 금지되어 있지 않지만 회사는 LGPD를 지켜야 합니다. 적법한 근거, 명확한 안내, 해외로 보내는 데이터에는 제33조의 유효한 이전 방법이 필요합니다. 민감 정보는 위험이 더 큽니다. DPO와 평가하십시오.
+- 추론에 관련된 모든 것: 귀하가 보내는 프롬프트, 모델에 입력하는 모든 문서, 그리고 모델이 생성하는 응답입니다. 클라우드 기능을 끄면 이 중 어느 것도 처리 중에 귀하의 머신이나 서버를 벗어나지 않습니다.
+- 대체로 필요합니다. 제41조는 처리가 로컬이든 클라우드든 컨트롤러에게 개인정보 보호책임자 지정을 요구합니다. ANPD 결의 2/2022는 소규모 주체를 면제하지만 고위험 처리는 제외이며, 면제되어도 연락 창구는 필요합니다. 자신의 경우는 법률 자문으로 확인하십시오.
+- 실용적인 첫 선택은 Qwen3 8B이며 Ollama에서 5.2 GB입니다. Maritaca AI의 S5 Nano는 브라질에서 만든 오픈 웨이트 모델입니다. Sabiá-3는 내려받을 가중치가 없어 로컬에서 실행되지 않습니다. PromptQuorum은 이 모델들을 포르투갈어로 테스트하지 않았습니다. 브라질 포르투갈어용 로컬 LLM 가이드를 참고하십시오.
+- 소형 모델은 가능합니다. Qwen3 8B는 5.2 GB라 16 GB RAM 노트북 상당수에 올라가지만, CPU만으로는 GPU보다 훨씬 느립니다. PromptQuorum은 측정하지 않았으니 직접 시험해 보십시오.
+- ANPD는 LGPD를 감독하고 집행하는 브라질의 데이터 보호 당국입니다. 법률 15.352/2026에 따라 규제청(Agência Nacional de Proteção de Dados)이 되었습니다. 공식 안내는 [gov.br/anpd](https://www.gov.br/anpd)에 있습니다.
+- 구조는 비슷합니다. 정보주체 권리, 적법한 근거 요건, 국제 이전 제한이 있습니다. LGPD 과징금은 브라질 매출의 최대 2%이며 위반 건당 R$ 5천만이 상한입니다. GDPR의 상위 구간은 더 높아 최대 2천만 유로 또는 전 세계 연간 매출의 4%입니다.
+- 브라질의 개인정보를 EU로 보낼 수 있습니까?
+- 예. 2026년 1월부터 더 쉬워졌습니다. ANPD 결의 32/2026은 EU와 EEA를 적정한 보호 수준으로 인정하므로 이 단계에 추가 이전 수단이 필요 없습니다. 다른 LGPD 의무는 그대로이며 미국은 포함되지 않습니다.
+- ANPD 결의 15/2024에 따르면 상당한 위험이나 피해를 일으킬 수 있는 사고의 일반 기한은 컨트롤러가 개인정보가 영향받았음을 안 때부터 3영업일입니다. ANPD와 당사자 모두에게 알립니다. 소규모 주체는 기한이 두 배입니다. 로컬 시스템도 대상입니다.
