@@ -98,7 +98,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       headToHead: {
         id: 'head-to-head',
         title: 'LM Studio vs GPT4All vs Jan: Who Wins Head to Head?',
-        content: '**LM Studio beats GPT4All on model access and update pace; GPT4All keeps an MIT licence. Jan beats both on openness and privacy defaults.**',
+        content: '**LM Studio is updated more recently than GPT4All; GPT4All is MIT-licensed. Jan and GPT4All publish their source code, LM Studio does not.**',
         items: [
           '**LM Studio vs GPT4All** — LM Studio searches Hugging Face from its built-in browser and released 0.4.31 on 9 December 2026 ([changelog](https://lmstudio.ai/changelog/lmstudio)). GPT4All is MIT-licensed and lists 16 GB RAM as its minimum (8 GB for 3B-parameter models) in its [system requirements](https://github.com/nomic-ai/gpt4all/blob/main/gpt4all-chat/system_requirements.md); its latest release is v3.10.0 from 25 February 2025. Choose LM Studio unless the MIT licence decides it.',
           '**LM Studio vs Jan** — LM Studio is closed source, although its privacy policy states there is no telemetry; it runs GGUF models and, on Apple Silicon, MLX models. Jan is Apache 2.0, collects analytics only if you opt in and released v0.8.8 on 28 October 2026. Choose Jan when open source matters more than LM Studio’s model browser and controls.',
@@ -133,7 +133,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       privacyTelemetry: {
         id: 'privacy-telemetry',
         title: 'Do These Apps Send Data Anywhere?',
-        content: '**Privacy posture is where Jan pulls ahead.** Each app handles telemetry differently:',
+        content: '**The main privacy difference is what you can audit: Jan and GPT4All publish their source code.** Each app handles telemetry differently:',
         items: [
           '**LM Studio** — Its privacy policy states no telemetry or user-specific tracking. Update checks send app version, OS and IP address; model search and downloads send anonymized search queries. Chats and documents stay on the device.',
           '**Jan** — No telemetry by default. Optional anonymous analytics (PostHog EU) only if you allow it at first launch. Source code is auditable on GitHub (Apache 2.0).',
@@ -413,7 +413,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       headToHead: {
         id: 'head-to-head',
         title: 'LM Studio vs GPT4All vs Jan: Wer gewinnt im direkten Vergleich?',
-        content: '**LM Studio schlägt GPT4All bei Modellzugang und Update-Tempo; GPT4All behält eine MIT-Lizenz. Jan schlägt beide bei Offenheit und Datenschutz-Voreinstellungen.**',
+        content: '**LM Studio wurde zuletzt aktueller gepflegt als GPT4All; GPT4All steht unter MIT-Lizenz. Jan und GPT4All legen ihren Quellcode offen, LM Studio nicht.**',
         items: [
           '**LM Studio vs GPT4All** — LM Studio durchsucht Hugging Face im eingebauten Browser und hat am 9. Dezember 2026 Version 0.4.31 veröffentlicht ([Changelog](https://lmstudio.ai/changelog/lmstudio)). GPT4All steht unter MIT-Lizenz und nennt in seinen [Systemanforderungen](https://github.com/nomic-ai/gpt4all/blob/main/gpt4all-chat/system_requirements.md) 16 GB RAM als Minimum (8 GB für 3B-Modelle); sein jüngstes Release ist v3.10.0 vom 25. Februar 2025. Wählen Sie LM Studio, es sei denn, die MIT-Lizenz gibt den Ausschlag.',
           '**LM Studio vs Jan** — LM Studio ist Closed Source, laut Datenschutzerklärung aber ohne Telemetrie; es führt GGUF-Modelle und auf Apple Silicon auch MLX-Modelle aus. Jan steht unter Apache 2.0, erfasst Analytics nur mit Zustimmung und hat am 28. Oktober 2026 v0.8.8 veröffentlicht. Wählen Sie Jan, wenn Open Source wichtiger ist als Modell-Browser und Einstellungen von LM Studio.',
@@ -448,7 +448,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       privacyTelemetry: {
         id: 'privacy-telemetry',
         title: 'Senden diese Apps Daten irgendwohin?',
-        content: '**Beim Datenschutz hat Jan die datenschutzfreundlicheren Standardeinstellungen.** Jede App geht mit Telemetrie anders um:',
+        content: '**Der wichtigste Unterschied beim Datenschutz ist die Prüfbarkeit: Jan und GPT4All legen ihren Quellcode offen.** Jede App geht mit Telemetrie anders um:',
         items: [
           '**LM Studio** — Laut Datenschutzerklärung keine Telemetrie und kein nutzerbezogenes Tracking. Update-Prüfungen übermitteln App-Version, Betriebssystem und IP-Adresse; Modellsuche und Downloads übermitteln anonymisierte Suchanfragen. Chats und Dokumente bleiben auf dem Gerät.',
           '**Jan** — Standardmäßig keine Telemetrie. Optionale anonyme Analytics (PostHog EU) nur, wenn Sie beim ersten Start zustimmen. Quellcode auf GitHub einsehbar (Apache 2.0).',
@@ -734,7 +734,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       headToHead: {
         id: 'head-to-head',
         title: 'LM Studio vs GPT4All vs Jan : qui l\'emporte en duel ?',
-        content: '**LM Studio devance GPT4All en accès aux modèles et en rythme de mises à jour ; GPT4All garde une licence MIT. Jan devance les deux en ouverture et en réglages par défaut côté vie privée.**',
+        content: '**LM Studio a été mis à jour plus récemment que GPT4All ; GPT4All est sous licence MIT. Jan et GPT4All publient leur code source, pas LM Studio.**',
         items: [
           '**LM Studio vs GPT4All** — LM Studio cherche dans Hugging Face depuis son navigateur intégré et a publié la 0.4.31 le 9 décembre 2026 ([journal](https://lmstudio.ai/changelog/lmstudio)). GPT4All est sous licence MIT et indique dans ses [exigences système](https://github.com/nomic-ai/gpt4all/blob/main/gpt4all-chat/system_requirements.md) 16 Go de RAM minimum (8 Go pour les modèles 3B) ; sa dernière version est la v3.10.0 du 25 février 2025. Choisissez LM Studio, sauf si la licence MIT tranche.',
           '**LM Studio vs Jan** — LM Studio est propriétaire, même si sa politique de confidentialité indique l’absence de télémétrie ; il exécute des modèles GGUF et, sur Apple Silicon, MLX. Jan est sous Apache 2.0, ne collecte des statistiques qu’avec votre accord et a publié la v0.8.8 le 28 octobre 2026. Choisissez Jan quand l’open source compte plus que le navigateur de modèles et les réglages de LM Studio.',
@@ -769,7 +769,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       privacyTelemetry: {
         id: 'privacy-telemetry',
         title: 'Ces apps envoient-elles des données quelque part ?',
-        content: '**Sur la confidentialité, Jan prend la tête.** Chaque app gère la télémétrie différemment :',
+        content: '**La principale différence côté vie privée est ce que vous pouvez auditer : Jan et GPT4All publient leur code source.** Chaque app gère la télémétrie différemment :',
         items: [
           '**LM Studio** — Sa politique de confidentialité indique ni télémétrie ni suivi propre à l\'utilisateur. Les vérifications de mise à jour envoient version de l\'app, OS et adresse IP ; la recherche et le téléchargement de modèles envoient des requêtes anonymisées. Conversations et documents restent sur l\'appareil.',
           '**Jan** — Aucune télémétrie par défaut. Analytique anonyme optionnelle (PostHog EU) uniquement si vous l\'autorisez au premier lancement. Code source auditable sur GitHub (Apache 2.0).',
@@ -1048,7 +1048,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       headToHead: {
         id: 'head-to-head',
         title: 'LM Studio vs GPT4All vs Jan：直接対決の勝者は？',
-        content: '**LM Studioはモデルへのアクセスと更新ペースでGPT4Allを上回り、GPT4AllはMITライセンスを維持しています。Janはオープン性とプライバシーのデフォルト設定で両者を上回ります。**',
+        content: '**LM StudioはGPT4Allより最近まで更新されており、GPT4AllはMITライセンスです。JanとGPT4Allはソースコードを公開していますが、LM Studioは公開していません。**',
         items: [
           '**LM Studio vs GPT4All** — LM Studioは内蔵ブラウザからHugging Faceを検索でき、2026年12月9日に0.4.31を公開しました（[変更履歴](https://lmstudio.ai/changelog/lmstudio)）。GPT4AllはMITライセンスで、[システム要件](https://github.com/nomic-ai/gpt4all/blob/main/gpt4all-chat/system_requirements.md)の最小RAMは16 GB（3Bモデルは8 GB）、最新リリースは2025年2月25日のv3.10.0です。MITライセンスが決め手でなければLM Studioを選んでください。',
           '**LM Studio vs Jan** — LM Studioはクローズドソースですが、プライバシーポリシーではテレメトリなしとされています。GGUFモデルに加え、Apple SiliconではMLXモデルも動きます。JanはApache 2.0で、利用分析は同意した場合のみ。2026年10月28日にv0.8.8を公開しました。LM Studioのモデルブラウザや設定よりオープンソースを重視するならJanを選んでください。',
@@ -1083,7 +1083,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       privacyTelemetry: {
         id: 'privacy-telemetry',
         title: 'これらのアプリはどこかにデータを送りますか？',
-        content: '**プライバシー姿勢ではJanが頭一つ抜けています。** 各アプリのテレメトリの扱いは異なります：',
+        content: '**プライバシー面の主な違いは監査できるかどうかです。JanとGPT4Allはソースコードを公開しています。** 各アプリのテレメトリの扱いは異なります：',
         items: [
           '**LM Studio** — プライバシーポリシーではテレメトリやユーザー固有のトラッキングなしと明記。アップデート確認ではアプリのバージョン、OS、IPアドレス、モデル検索・ダウンロードでは匿名化された検索クエリが送信されます。チャットとドキュメントは端末内に留まります。',
           '**Jan** — デフォルトでテレメトリなし。匿名の利用分析（PostHog EU）は初回起動時に許可した場合のみ。GitHubでソースコード閲覧可能（Apache 2.0）。',
@@ -1373,7 +1373,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       headToHead: {
         id: 'head-to-head',
         title: 'LM Studio、GPT4All与Jan正面对比：谁胜出？',
-        content: '**LM Studio在模型获取和更新节奏上胜过GPT4All；GPT4All保留MIT许可证。Jan在开放性和隐私默认设置上胜过另外两款。**',
+        content: '**LM Studio的更新时间比GPT4All新；GPT4All采用MIT许可证。Jan和GPT4All公开源代码，LM Studio不公开。**',
         items: [
           '**LM Studio vs GPT4All** — LM Studio可在内置浏览器中搜索Hugging Face，并于2026年12月9日发布0.4.31（[更新日志](https://lmstudio.ai/changelog/lmstudio)）。GPT4All采用MIT许可证，[系统要求](https://github.com/nomic-ai/gpt4all/blob/main/gpt4all-chat/system_requirements.md)列出的最低内存为16 GB（3B模型为8 GB），最新版本是2025年2月25日的v3.10.0。除非MIT许可证是决定因素，否则选LM Studio。',
           '**LM Studio vs Jan** — LM Studio是闭源软件，不过其隐私政策称没有遥测；它可运行GGUF模型，在Apple Silicon上还可运行MLX模型。Jan采用Apache 2.0许可证，仅在你同意时收集使用分析，并于2026年10月28日发布v0.8.8。如果开源比LM Studio的模型浏览器和设置更重要，就选Jan。',
@@ -1408,7 +1408,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       privacyTelemetry: {
         id: 'privacy-telemetry',
         title: '这些应用会把数据发到哪里吗？',
-        content: '**在隐私态度上Jan更胜一筹。** 每款应用对遥测的处理方式不同：',
+        content: '**隐私方面的主要区别在于能否审查代码：Jan和GPT4All公开源代码。** 各应用处理遥测的方式不同：',
         items: [
           '**LM Studio**——隐私政策称无遥测、无针对用户的跟踪。检查更新会发送应用版本、操作系统和IP地址；模型搜索和下载会发送匿名化的搜索查询。聊天和文档保留在设备上。',
           '**Jan**——默认无遥测。仅在首次启动时同意后才启用匿名使用分析(PostHog EU)。源代码在GitHub上可审计（Apache 2.0）。',
@@ -1696,7 +1696,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       headToHead: {
         id: 'head-to-head',
         title: 'LM Studio vs GPT4All vs Jan: ¿quién gana cara a cara?',
-        content: '**LM Studio supera a GPT4All en acceso a modelos y ritmo de actualizaciones; GPT4All conserva una licencia MIT. Jan supera a ambas en apertura y privacidad por defecto.**',
+        content: '**LM Studio se ha actualizado más recientemente que GPT4All; GPT4All tiene licencia MIT. Jan y GPT4All publican su código fuente; LM Studio no.**',
         items: [
           '**LM Studio vs GPT4All** — LM Studio busca en Hugging Face desde su navegador integrado y publicó la 0.4.31 el 9 de diciembre de 2026 ([historial de cambios](https://lmstudio.ai/changelog/lmstudio)). GPT4All tiene licencia MIT y en sus [requisitos del sistema](https://github.com/nomic-ai/gpt4all/blob/main/gpt4all-chat/system_requirements.md) indica 16 GB de RAM como mínimo (8 GB para modelos de 3B); su última versión es la v3.10.0 del 25 de febrero de 2025. Elige LM Studio salvo que la licencia MIT sea decisiva.',
           '**LM Studio vs Jan** — LM Studio es de código cerrado, aunque su política de privacidad indica que no hay telemetría; ejecuta modelos GGUF y, en Apple Silicon, MLX. Jan usa Apache 2.0, solo recoge analíticas si das tu consentimiento y publicó la v0.8.8 el 28 de octubre de 2026. Elige Jan si el código abierto pesa más que el navegador de modelos y los ajustes de LM Studio.',
@@ -1731,7 +1731,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       privacyTelemetry: {
         id: 'privacy-telemetry',
         title: '¿Estas apps envían datos a algún lugar?',
-        content: '**En privacidad, Jan toma la delantera.** Cada app gestiona la telemetría de forma diferente:',
+        content: '**La principal diferencia de privacidad es lo que puedes auditar: Jan y GPT4All publican su código fuente.** Cada app gestiona la telemetría de forma distinta:',
         items: [
           '**LM Studio** — Su política de privacidad indica que no hay telemetría ni seguimiento específico del usuario. Las comprobaciones de actualización envían versión de la app, SO y dirección IP; la búsqueda y descarga de modelos envían consultas anonimizadas. Chats y documentos permanecen en el dispositivo.',
           '**Jan** — Sin telemetría por defecto. Analítica anónima opcional (PostHog EU) solo si la permites al primer inicio. Código fuente auditable en GitHub (Apache 2.0).',
@@ -1990,7 +1990,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       headToHead: {
         id: 'head-to-head',
         title: 'LM Studio vs GPT4All vs Jan: 직접 비교하면 누가 이깁니까?',
-        content: '**LM Studio는 모델 접근성과 업데이트 속도에서 GPT4All을 앞서고, GPT4All은 MIT 라이선스를 유지합니다. Jan은 개방성과 개인정보 보호 기본값에서 둘 다 앞섭니다.**',
+        content: '**LM Studio는 GPT4All보다 최근에 업데이트되었고, GPT4All은 MIT 라이선스입니다. Jan과 GPT4All은 소스 코드를 공개하지만 LM Studio는 그렇지 않습니다.**',
         items: [
           '**LM Studio vs GPT4All** — LM Studio는 내장 브라우저에서 Hugging Face를 검색하며 2026년 12월 9일에 0.4.31을 출시했습니다([변경 기록](https://lmstudio.ai/changelog/lmstudio)). GPT4All은 MIT 라이선스이고 [시스템 요구 사항](https://github.com/nomic-ai/gpt4all/blob/main/gpt4all-chat/system_requirements.md)의 최소 RAM은 16 GB(3B 모델은 8 GB)이며, 최신 릴리스는 2025년 2월 25일의 v3.10.0입니다. MIT 라이선스가 결정 요인이 아니라면 LM Studio를 고르세요.',
           '**LM Studio vs Jan** — LM Studio는 비공개 소스이지만 개인정보 처리방침에는 텔레메트리가 없다고 되어 있습니다. GGUF 모델과, Apple Silicon에서는 MLX 모델도 실행합니다. Jan은 Apache 2.0이며 동의한 경우에만 사용 분석을 수집하고, 2026년 10월 28일에 v0.8.8을 출시했습니다. LM Studio의 모델 브라우저와 설정보다 오픈소스가 중요하면 Jan을 고르세요.',
@@ -2025,7 +2025,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       privacyTelemetry: {
         id: 'privacy-telemetry',
         title: '이 앱들은 데이터를 어디로 보냅니까?',
-        content: '**개인정보 보호에서는 Jan이 선두입니다.** 각 앱은 텔레메트리를 다르게 처리합니다:',
+        content: '**개인정보 보호에서 가장 큰 차이는 검증 가능 여부입니다. Jan과 GPT4All은 소스 코드를 공개합니다.** 앱마다 텔레메트리 처리 방식이 다릅니다:',
         items: [
           '**LM Studio** — 개인정보 처리방침상 텔레메트리와 사용자별 추적이 없습니다. 업데이트 확인 시 앱 버전, OS, IP 주소가, 모델 검색·다운로드 시 익명화된 검색어가 전송됩니다. 채팅과 문서는 기기에 남습니다.',
           '**Jan** — 기본적으로 텔레메트리 없음. 익명 사용 분석(PostHog EU)은 첫 실행 때 허용한 경우에만 사용됩니다. GitHub에서 소스 코드 감사 가능(Apache 2.0).',
@@ -2284,7 +2284,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       headToHead: {
         id: 'head-to-head',
         title: 'LM Studio vs GPT4All vs Jan: quem vence frente a frente?',
-        content: '**O LM Studio supera o GPT4All em acesso a modelos e ritmo de atualização; o GPT4All mantém a licença MIT. O Jan supera os dois em abertura e padrões de privacidade.**',
+        content: '**O LM Studio foi atualizado mais recentemente que o GPT4All; o GPT4All tem licença MIT. Jan e GPT4All publicam o código-fonte; o LM Studio não.**',
         items: [
           '**LM Studio vs GPT4All** — O LM Studio pesquisa o Hugging Face no navegador integrado e lançou a 0.4.31 em 9 de dezembro de 2026 ([changelog](https://lmstudio.ai/changelog/lmstudio)). O GPT4All tem licença MIT e informa nos [requisitos de sistema](https://github.com/nomic-ai/gpt4all/blob/main/gpt4all-chat/system_requirements.md) 16 GB de RAM como mínimo (8 GB para modelos de 3B); a última versão é a v3.10.0, de 25 de fevereiro de 2025. Escolha o LM Studio, a menos que a licença MIT seja decisiva.',
           '**LM Studio vs Jan** — O LM Studio é de código fechado, embora a política de privacidade informe que não há telemetria; ele roda modelos GGUF e, no Apple Silicon, MLX. O Jan usa Apache 2.0, só coleta análises com seu consentimento e lançou a v0.8.8 em 28 de outubro de 2026. Escolha o Jan se o código aberto pesar mais que o navegador de modelos e os ajustes do LM Studio.',
@@ -2319,7 +2319,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       privacyTelemetry: {
         id: 'privacy-telemetry',
         title: 'Esses apps enviam dados para algum lugar?',
-        content: '**É na postura de privacidade que o Jan se destaca.** Cada app gerencia a telemetria de forma diferente:',
+        content: '**A principal diferença de privacidade é o que você pode auditar: Jan e GPT4All publicam o código-fonte.** Cada app lida com a telemetria de um jeito:',
         items: [
           '**LM Studio** — Sua política de privacidade afirma não haver telemetria nem rastreamento específico do usuário. Verificações de atualização enviam versão do app, SO e endereço IP; busca e download de modelos enviam consultas anonimizadas. Chats e documentos ficam no dispositivo.',
           '**Jan** — Sem telemetria por padrão. Analytics anônimo opcional (PostHog EU) só se você permitir na primeira execução. O código-fonte é auditável no GitHub (Apache 2.0).',
@@ -2578,7 +2578,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       headToHead: {
         id: 'head-to-head',
         title: 'LM Studio مقابل GPT4All مقابل Jan: من يفوز وجهاً لوجه؟',
-        content: '**LM Studio يتفوق على GPT4All في الوصول إلى النماذج ووتيرة التحديث؛ ويحتفظ GPT4All بترخيص MIT. أما Jan فيتفوق على الاثنين في الانفتاح وإعدادات الخصوصية الافتراضية.**',
+        content: '**حُدّث LM Studio في وقت أحدث من GPT4All، وGPT4All برخصة MIT. وينشر Jan وGPT4All شيفرتهما المصدرية، بخلاف LM Studio.**',
         items: [
           '**LM Studio مقابل GPT4All** — يبحث LM Studio في Hugging Face من متصفحه المدمج، وأصدر 0.4.31 في 9 ديسمبر 2026 ([سجل التغييرات](https://lmstudio.ai/changelog/lmstudio)). أما GPT4All فبرخصة MIT، وتذكر [متطلبات النظام](https://github.com/nomic-ai/gpt4all/blob/main/gpt4all-chat/system_requirements.md) حداً أدنى 16 GB من الذاكرة (8 GB لنماذج 3B)، وأحدث إصداراته v3.10.0 بتاريخ 25 فبراير 2025. اختر LM Studio ما لم تكن رخصة MIT هي الحاسمة.',
           '**LM Studio مقابل Jan** — LM Studio مغلق المصدر، مع أن سياسة الخصوصية تذكر عدم وجود تتبّع عن بُعد؛ ويشغّل نماذج GGUF، وعلى Apple Silicon نماذج MLX أيضاً. Jan برخصة Apache 2.0، ولا يجمع تحليلات إلا بموافقتك، وأصدر v0.8.8 في 28 أكتوبر 2026. اختر Jan إن كان المصدر المفتوح أهم لديك من متصفح النماذج والإعدادات في LM Studio.',
@@ -2613,7 +2613,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       privacyTelemetry: {
         id: 'privacy-telemetry',
         title: 'هل هذه التطبيقات ترسل بيانات إلى أي مكان؟',
-        content: '**في الخصوصية، Jan يأخذ الصدارة.** كل تطبيق يتعامل مع القياس عن بُعد بشكل مختلف:',
+        content: '**الفرق الأهم في الخصوصية هو ما يمكنك تدقيقه: Jan وGPT4All ينشران شيفرتهما المصدرية.** ويتعامل كل تطبيق مع التتبّع عن بُعد بطريقة مختلفة:',
         items: [
           '**LM Studio** — تنص سياسة الخصوصية على عدم وجود قياس عن بُعد أو تتبّع خاص بالمستخدم. فحص التحديثات يرسل إصدار التطبيق ونظام التشغيل وعنوان IP؛ والبحث عن النماذج وتنزيلها يرسلان استعلامات بحث مجهولة الهوية. تبقى المحادثات والمستندات على الجهاز.',
           '**Jan** — بلا قياس عن بُعد افتراضياً. تحليلات مجهولة اختيارية (PostHog EU) فقط إذا سمحت بها عند أول تشغيل. الشفرة المصدرية قابلة للتدقيق على GitHub (Apache 2.0).',
