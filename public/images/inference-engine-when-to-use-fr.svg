@@ -1,77 +1,43 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 475"><metadata><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/"><rdf:Description rdf:about=""><dc:creator>PromptQuorum</dc:creator><dc:rights>© 2025 PromptQuorum. All rights reserved.</dc:rights><dc:source>https://www.promptquorum.com</dc:source></rdf:Description></rdf:RDF></metadata>
-  <defs>
-    <style>
-      .header-text { font-family: system-ui, -apple-system, sans-serif; font-size: 15px; font-weight: 700; }
-      .item-text { font-family: system-ui, -apple-system, sans-serif; font-size: 13px; font-weight: 500; }
-      .footer-text { font-family: system-ui, -apple-system, sans-serif; font-size: 11px; }
-    </style>
-    <filter id="shadow" x="-50%" y="-50%" width="200%" height="200%">
-      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-opacity="0.08"/>
-    </filter>
-  </defs>
-  <rect width="900" height="475" fill="#FFFFFF"/>
-
-  <!-- llama.cpp -->
-  <g>
-    <rect x="15" y="20" width="283" height="40" fill="#6750A4" rx="8"/>
-    <text x="156" y="46" class="header-text" fill="#FFFFFF" text-anchor="middle">Choisir llama.cpp</text>
-    <rect x="15" y="70" width="283" height="355" fill="#F7F2FA" stroke="#E8DEF8" stroke-width="1.5" rx="8" filter="url(#shadow)"/>
-    <text x="30" y="106" class="item-text" fill="#34A853" font-size="16">✓</text>
-    <text x="55" y="106" class="item-text" fill="#1C1B1F">Mac ou appareil CPU uniquement</text>
-    <text x="30" y="156" class="item-text" fill="#34A853" font-size="16">✓</text>
-    <text x="55" y="151" class="item-text" fill="#1C1B1F">Via Ollama</text>
-    <text x="55" y="167" class="item-text" fill="#1C1B1F">(même backend C++)</text>
-    <text x="30" y="206" class="item-text" fill="#34A853" font-size="16">✓</text>
-    <text x="55" y="201" class="item-text" fill="#1C1B1F">Configuration développeur</text>
-    <text x="55" y="217" class="item-text" fill="#1C1B1F">mono-utilisateur</text>
-    <text x="30" y="256" class="item-text" fill="#34A853" font-size="16">✓</text>
-    <text x="55" y="251" class="item-text" fill="#1C1B1F">Docker / systemd</text>
-    <text x="55" y="267" class="item-text" fill="#1C1B1F">ou CI/CD</text>
-    <text x="30" y="306" class="item-text" fill="#34A853" font-size="16">✓</text>
-    <text x="55" y="301" class="item-text" fill="#1C1B1F">VRAM limité ou</text>
-    <text x="55" y="317" class="item-text" fill="#1C1B1F">pas de GPU NVIDIA</text>
-  </g>
-
-  <!-- vLLM -->
-  <g>
-    <rect x="308" y="20" width="284" height="40" fill="#7D5260" rx="8"/>
-    <text x="450" y="46" class="header-text" fill="#FFFFFF" text-anchor="middle">Choisir vLLM</text>
-    <rect x="308" y="70" width="284" height="355" fill="#F7F2FA" stroke="#E8DEF8" stroke-width="1.5" rx="8" filter="url(#shadow)"/>
-    <text x="323" y="106" class="item-text" fill="#34A853" font-size="16">✓</text>
-    <text x="348" y="106" class="item-text" fill="#1C1B1F">GPU NVIDIA disponible (CUDA)</text>
-    <text x="323" y="156" class="item-text" fill="#34A853" font-size="16">✓</text>
-    <text x="348" y="151" class="item-text" fill="#1C1B1F">50+ utilisateurs API</text>
-    <text x="348" y="167" class="item-text" fill="#1C1B1F">simultanés requis</text>
-    <text x="323" y="206" class="item-text" fill="#34A853" font-size="16">✓</text>
-    <text x="348" y="201" class="item-text" fill="#1C1B1F">Construction d'un service</text>
-    <text x="348" y="217" class="item-text" fill="#1C1B1F">API de production</text>
-    <text x="323" y="256" class="item-text" fill="#34A853" font-size="16">✓</text>
-    <text x="348" y="256" class="item-text" fill="#1C1B1F">Débit maximal prioritaire</text>
-    <text x="323" y="306" class="item-text" fill="#34A853" font-size="16">✓</text>
-    <text x="348" y="301" class="item-text" fill="#1C1B1F">Serveur Linux ou</text>
-    <text x="348" y="317" class="item-text" fill="#1C1B1F">GPU cloud</text>
-  </g>
-
-  <!-- Text-Generation-WebUI -->
-  <g>
-    <rect x="602" y="20" width="283" height="40" fill="#49454F" rx="8"/>
-    <text x="743" y="38" class="header-text" fill="#FFFFFF" text-anchor="middle">Choisir</text>
-    <text x="743" y="56" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle">Text-Generation-WebUI</text>
-    <rect x="602" y="70" width="283" height="355" fill="#F7F2FA" stroke="#E8DEF8" stroke-width="1.5" rx="8" filter="url(#shadow)"/>
-    <text x="617" y="106" class="item-text" fill="#34A853" font-size="16">✓</text>
-    <text x="642" y="106" class="item-text" fill="#1C1B1F">Aucune expérience CLI requise</text>
-    <text x="617" y="156" class="item-text" fill="#34A853" font-size="16">✓</text>
-    <text x="642" y="151" class="item-text" fill="#1C1B1F">Ajustement fin LoRA</text>
-    <text x="642" y="167" class="item-text" fill="#1C1B1F">dans le navigateur</text>
-    <text x="617" y="206" class="item-text" fill="#34A853" font-size="16">✓</text>
-    <text x="642" y="201" class="item-text" fill="#1C1B1F">Comparer plusieurs</text>
-    <text x="642" y="217" class="item-text" fill="#1C1B1F">backends de modèles</text>
-    <text x="617" y="256" class="item-text" fill="#34A853" font-size="16">✓</text>
-    <text x="642" y="256" class="item-text" fill="#1C1B1F">Recherche &amp; expérimentation</text>
-    <text x="617" y="306" class="item-text" fill="#34A853" font-size="16">✓</text>
-    <text x="642" y="301" class="item-text" fill="#1C1B1F">Interface de chat</text>
-    <text x="642" y="317" class="item-text" fill="#1C1B1F">intégrée souhaitée</text>
-  </g>
-
-  <text x="450" y="458" class="footer-text" fill="#79747E" text-anchor="middle">Les trois outils sont open source et auto-hébergés. Aucune clé API requise.</text>
-<text x="892" y="470" font-family="system-ui,sans-serif" font-size="9" fill="#BBBBBB" text-anchor="end">promptquorum.com</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 435"><metadata><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/"><rdf:Description rdf:about=""><dc:creator>PromptQuorum</dc:creator><dc:rights>© 2026 PromptQuorum. All rights reserved.</dc:rights><dc:source>https://www.promptquorum.com</dc:source></rdf:Description></rdf:RDF></metadata><style>.t{font-family:system-ui,-apple-system,sans-serif}</style><rect width="900" height="435" fill="#FFFFFF"/>
+<rect x="15" y="20" width="283" height="40" fill="#6750A4" rx="8"/>
+<text x="156.5" y="46" class="t" font-size="15" font-weight="700" fill="#FFFFFF" text-anchor="middle">Choisir llama.cpp</text>
+<rect x="15" y="70" width="283" height="300" fill="#F7F2FA" stroke="#E8DEF8" stroke-width="1.5" rx="8"/>
+<text x="37" y="115" class="t" font-size="16" font-weight="400" fill="#34A853" text-anchor="middle">✓</text>
+<text x="164.5" y="114.0" class="t" font-size="13" font-weight="400" fill="#1C1B1F" text-anchor="middle">Un utilisateur</text>
+<text x="37" y="171" class="t" font-size="16" font-weight="400" fill="#34A853" text-anchor="middle">✓</text>
+<text x="164.5" y="170.0" class="t" font-size="13" font-weight="400" fill="#1C1B1F" text-anchor="middle">CPU, Mac ou petit GPU</text>
+<text x="37" y="227" class="t" font-size="16" font-weight="400" fill="#34A853" text-anchor="middle">✓</text>
+<text x="164.5" y="226.0" class="t" font-size="13" font-weight="400" fill="#1C1B1F" text-anchor="middle">Chat web intégré</text>
+<text x="37" y="283" class="t" font-size="16" font-weight="400" fill="#34A853" text-anchor="middle">✓</text>
+<text x="164.5" y="282.0" class="t" font-size="13" font-weight="400" fill="#1C1B1F" text-anchor="middle">Fichiers GGUF</text>
+<text x="37" y="339" class="t" font-size="16" font-weight="400" fill="#34A853" text-anchor="middle">✓</text>
+<text x="164.5" y="338.0" class="t" font-size="13" font-weight="400" fill="#1C1B1F" text-anchor="middle">Aussi via Ollama</text>
+<rect x="308" y="20" width="284" height="40" fill="#7D5260" rx="8"/>
+<text x="450.0" y="46" class="t" font-size="15" font-weight="700" fill="#FFFFFF" text-anchor="middle">Choisir vLLM</text>
+<rect x="308" y="70" width="284" height="300" fill="#F7F2FA" stroke="#E8DEF8" stroke-width="1.5" rx="8"/>
+<text x="330" y="115" class="t" font-size="16" font-weight="400" fill="#34A853" text-anchor="middle">✓</text>
+<text x="458.0" y="114.0" class="t" font-size="13" font-weight="400" fill="#1C1B1F" text-anchor="middle">Requêtes simultanées</text>
+<text x="330" y="171" class="t" font-size="16" font-weight="400" fill="#34A853" text-anchor="middle">✓</text>
+<text x="458.0" y="170.0" class="t" font-size="13" font-weight="400" fill="#1C1B1F" text-anchor="middle">Service d’API</text>
+<text x="330" y="227" class="t" font-size="16" font-weight="400" fill="#34A853" text-anchor="middle">✓</text>
+<text x="458.0" y="226.0" class="t" font-size="13" font-weight="400" fill="#1C1B1F" text-anchor="middle">GPU CUDA, ROCm, Intel</text>
+<text x="330" y="283" class="t" font-size="16" font-weight="400" fill="#34A853" text-anchor="middle">✓</text>
+<text x="458.0" y="282.0" class="t" font-size="13" font-weight="400" fill="#1C1B1F" text-anchor="middle">Modèles Hugging Face</text>
+<text x="330" y="339" class="t" font-size="16" font-weight="400" fill="#34A853" text-anchor="middle">✓</text>
+<text x="458.0" y="338.0" class="t" font-size="13" font-weight="400" fill="#1C1B1F" text-anchor="middle">Mac : vLLM-Metal</text>
+<rect x="602" y="20" width="283" height="40" fill="#49454F" rx="8"/>
+<text x="743.5" y="46" class="t" font-size="15" font-weight="700" fill="#FFFFFF" text-anchor="middle">Choisir Text-Generation-WebUI</text>
+<rect x="602" y="70" width="283" height="300" fill="#F7F2FA" stroke="#E8DEF8" stroke-width="1.5" rx="8"/>
+<text x="624" y="115" class="t" font-size="16" font-weight="400" fill="#34A853" text-anchor="middle">✓</text>
+<text x="751.5" y="114.0" class="t" font-size="13" font-weight="400" fill="#1C1B1F" text-anchor="middle">Entraînement LoRA</text>
+<text x="624" y="171" class="t" font-size="16" font-weight="400" fill="#34A853" text-anchor="middle">✓</text>
+<text x="751.5" y="170.0" class="t" font-size="13" font-weight="400" fill="#1C1B1F" text-anchor="middle">Comparer les backends</text>
+<text x="624" y="227" class="t" font-size="16" font-weight="400" fill="#34A853" text-anchor="middle">✓</text>
+<text x="751.5" y="226.0" class="t" font-size="13" font-weight="400" fill="#1C1B1F" text-anchor="middle">Réglages avancés</text>
+<text x="624" y="283" class="t" font-size="16" font-weight="400" fill="#34A853" text-anchor="middle">✓</text>
+<text x="751.5" y="282.0" class="t" font-size="13" font-weight="400" fill="#1C1B1F" text-anchor="middle">Application de bureau</text>
+<text x="624" y="339" class="t" font-size="16" font-weight="400" fill="#34A853" text-anchor="middle">✓</text>
+<text x="751.5" y="338.0" class="t" font-size="13" font-weight="400" fill="#1C1B1F" text-anchor="middle">Sans mise à jour (août 2026)</text>
+<text x="450" y="400" class="t" font-size="12" font-weight="400" fill="#49454F" text-anchor="middle">Open source et auto-hébergé. Aucune clé d’API cloud requise.</text>
+<text x="450" y="422" class="t" font-size="11" font-weight="400" fill="#79747E" text-anchor="middle">promptquorum.com</text>
+</svg>
