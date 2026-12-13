@@ -21,42 +21,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "heroImage": "/images/local-llm-on-laptop-ram-tiers-hero-en.webp",
     "twitterDescription": "Local LLM on a laptop: 8 GB RAM runs a 3B–4B model at an est. 15–30 tok/s, 16 GB runs 8B at an est. 8–15 tok/s. Estimates from memory bandwidth, not lab tests.",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-13",
     "leadAnswerBlock": "**You can run a local LLM on a laptop: 8 GB RAM fits a 3B–4B model at an estimated 15–30 tok/s, and 16 GB fits 8B models at an estimated 8–15 tok/s on CPU. Apple Silicon is faster. Speeds are PromptQuorum estimates derived from memory bandwidth, not lab measurements.**",
-    "comparisonTable": {
-      "columns": [
-        "Setup",
-        "Model Size",
-        "Speed",
-        "Experience"
-      ],
-      "rows": [
-        {
-          "Setup": "8 GB RAM, CPU",
-          "Model Size": "3B–4B",
-          "Speed": "est. 15–30 tok/s",
-          "Experience": "Chat, summaries, simple coding"
-        },
-        {
-          "Setup": "16 GB RAM, CPU",
-          "Model Size": "8B–9B",
-          "Speed": "est. 8–15 tok/s",
-          "Experience": "General use with multitasking"
-        },
-        {
-          "Setup": "Apple Silicon (M3 to M5), 16 GB",
-          "Model Size": "8B",
-          "Speed": "est. 13–26 tok/s",
-          "Experience": "More memory bandwidth than typical laptop RAM"
-        },
-        {
-          "Setup": "GPU laptop (RTX 4060, 8 GB VRAM)",
-          "Model Size": "8B",
-          "Speed": "est. 34–44 tok/s",
-          "Experience": "Fast if the model fits VRAM; high heat and power draw"
-        }
-      ]
-    },
     "audience": "Beginners running their first local LLM on consumer hardware",
     "readTime": "8 min read",
     "educationalLevel": "Beginner",
@@ -335,7 +301,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Yes -- with the right model size.** A laptop with 8 GB RAM runs a 3B–4B model at Q4_K_M at an estimated 15–30 tok/s on dual-channel RAM (Llama 3.2 3B: 18–30, Phi-4-mini: 15–25). An Apple Silicon laptop with 16 GB runs an 8B model at an estimated 13–26 tok/s depending on the chip. That is slower than most cloud APIs but fast enough to read along.",
           "The practical ceiling on an 8 GB laptop is a 3B–4B model; 7B–8B files (4.4–5.2 GB) leave little room for the operating system and a browser. A 14B model at Q4_K_M (Qwen3 14B: 9.3 GB file) fits a 16 GB machine only with a short context and other apps closed. On a Mac, macOS needs at least 8 GB, so a 16 GB Mac has about 8 GB left and a 14B model does not fit.",
           "Speeds here are PromptQuorum estimates derived from memory bandwidth, not lab measurements. For tiers below 8 GB and the full bandwidth rule, see **[Fastest Local LLMs for Low-End PCs](/local-llms/fastest-local-llms-low-end-pcs)**; for laptops without a GPU, see **[Best CPU-Only Local LLMs 2026](/local-llms/best-cpu-only-llm)**."
-        ]
+        ],
+        columns: [
+'Setup',
+'Model Size',
+'Speed',
+'Experience'],
+        rows: [
+{ Setup: '8 GB RAM, CPU', 'Model Size': '3B–4B', Speed: 'est. 15–30 tok/s', Experience: 'Chat, summaries, simple coding' },
+{ Setup: '16 GB RAM, CPU', 'Model Size': '8B–9B', Speed: 'est. 8–15 tok/s', Experience: 'General use with multitasking' },
+{ Setup: 'Apple Silicon (M3 to M5), 16 GB', 'Model Size': '8B', Speed: 'est. 13–26 tok/s', Experience: 'More memory bandwidth than typical laptop RAM' },
+{ Setup: 'GPU laptop (RTX 4060, 8 GB VRAM)', 'Model Size': '8B', Speed: 'est. 34–44 tok/s', Experience: 'Fast if the model fits VRAM; high heat and power draw' }],
       },
       "rag": {
         "id": "rag-laptop",
@@ -779,7 +755,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "description": "Run local LLMs on laptops with 8 GB or 16 GB RAM or Apple Silicon. Covers model picks (Llama 3.2 3B, Phi-4-mini, Qwen3 8B), speed estimates from memory bandwidth, thermals, battery and Q4_K_M quantization.",
       "url": "https://www.promptquorum.com/local-llms/local-llm-on-laptop",
       "datePublished": "2026-04-04",
-      "dateModified": "2026-12-11",
+      "dateModified": "2026-12-13",
       "author": {
         "@type": "Person",
         "name": "Hans Kuepper",
@@ -1072,42 +1048,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "heroImage": "/images/local-llm-on-laptop-ram-tiers-hero-de.webp",
     "twitterDescription": "Lokales LLM auf dem Laptop: 8 GB RAM schaffen ein 3B–4B-Modell mit gesch. 15–30 tok/s, 16 GB ein 8B-Modell mit gesch. 8–15 tok/s. Schätzungen aus der Speicherbandbreite, keine Labortests.",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-13",
     "leadAnswerBlock": "**Sie können ein lokales LLM auf einem Laptop ausführen: 8 GB RAM reichen für ein 3B–4B-Modell mit geschätzten 15–30 tok/s, 16 GB für 8B-Modelle mit geschätzten 8–15 tok/s auf der CPU. Apple Silicon ist schneller. Die Geschwindigkeiten sind PromptQuorum-Schätzungen aus der Speicherbandbreite, keine Labormessungen.**",
-    "comparisonTable": {
-      "columns": [
-        "Setup",
-        "Modellgröße",
-        "Geschwindigkeit",
-        "Praxis"
-      ],
-      "rows": [
-        {
-          "Setup": "8 GB RAM, CPU",
-          "Modellgröße": "3B–4B",
-          "Geschwindigkeit": "gesch. 15–30 tok/s",
-          "Praxis": "Chat, Zusammenfassungen, einfaches Coding"
-        },
-        {
-          "Setup": "16 GB RAM, CPU",
-          "Modellgröße": "8B–9B",
-          "Geschwindigkeit": "gesch. 8–15 tok/s",
-          "Praxis": "Allgemeine Nutzung mit Multitasking"
-        },
-        {
-          "Setup": "Apple Silicon (M3 bis M5), 16 GB",
-          "Modellgröße": "8B",
-          "Geschwindigkeit": "gesch. 13–26 tok/s",
-          "Praxis": "Mehr Speicherbandbreite als typischer Laptop-RAM"
-        },
-        {
-          "Setup": "GPU-Laptop (RTX 4060, 8 GB VRAM)",
-          "Modellgröße": "8B",
-          "Geschwindigkeit": "gesch. 34–44 tok/s",
-          "Praxis": "Schnell, wenn das Modell in den VRAM passt; hohe Hitze und Leistungsaufnahme"
-        }
-      ]
-    },
     "audience": "Einsteiger, die ihr erstes lokales LLM auf Standard-Hardware ausführen",
     "readTime": "8 Min. Lesezeit",
     "educationalLevel": "Beginner",
@@ -1288,7 +1230,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Ja – mit der passenden Modellgröße.** Ein Laptop mit 8 GB RAM führt ein 3B–4B-Modell mit Q4_K_M bei Dual-Channel-RAM mit geschätzten 15–30 tok/s aus (Llama 3.2 3B: 18–30, Phi-4-mini: 15–25). Ein Apple-Silicon-Laptop mit 16 GB schafft ein 8B-Modell je nach Chip mit geschätzten 13–26 tok/s. Das ist langsamer als die meisten Cloud-APIs, aber schnell genug zum Mitlesen.",
           "Die praktische Obergrenze auf einem Laptop mit 8 GB ist ein 3B–4B-Modell; 7B–8B-Dateien (4,4–5,2 GB) lassen kaum Platz für Betriebssystem und Browser. Ein 14B-Modell mit Q4_K_M (Qwen3 14B: 9,3 GB große Datei) passt nur mit kurzem Kontext und geschlossenen Apps auf einen Rechner mit 16 GB. Auf einem Mac braucht macOS mindestens 8 GB, ein Mac mit 16 GB hat also nur etwa 8 GB übrig, und ein 14B-Modell passt nicht.",
           "Die Geschwindigkeiten hier sind PromptQuorum-Schätzungen aus der Speicherbandbreite, keine Labormessungen. Zu Stufen unter 8 GB und zur vollständigen Bandbreitenregel siehe **[Schnellste lokale LLMs für Low-End-PCs](/de/local-llms/fastest-local-llms-low-end-pcs)**; für Laptops ohne GPU siehe **[Beste reine CPU-LLMs 2026](/de/local-llms/best-cpu-only-llm)**."
-        ]
+        ],
+        columns: [
+'Setup',
+'Modellgröße',
+'Geschwindigkeit',
+'Praxis'],
+        rows: [
+{ Setup: '8 GB RAM, CPU', 'Modellgröße': '3B–4B', Geschwindigkeit: 'gesch. 15–30 tok/s', Praxis: 'Chat, Zusammenfassungen, einfaches Coding' },
+{ Setup: '16 GB RAM, CPU', 'Modellgröße': '8B–9B', Geschwindigkeit: 'gesch. 8–15 tok/s', Praxis: 'Allgemeine Nutzung mit Multitasking' },
+{ Setup: 'Apple Silicon (M3 bis M5), 16 GB', 'Modellgröße': '8B', Geschwindigkeit: 'gesch. 13–26 tok/s', Praxis: 'Mehr Speicherbandbreite als typischer Laptop-RAM' },
+{ Setup: 'GPU-Laptop (RTX 4060, 8 GB VRAM)', 'Modellgröße': '8B', Geschwindigkeit: 'gesch. 34–44 tok/s', Praxis: 'Schnell, wenn das Modell in den VRAM passt; hohe Hitze und Leistungsaufnahme' }],
       },
       "rag": {
         "id": "rag-laptop",
@@ -1732,7 +1684,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "description": "Lokale LLMs auf Laptops mit 8 GB oder 16 GB RAM oder Apple Silicon ausführen. Mit Modellempfehlungen (Llama 3.2 3B, Phi-4-mini, Qwen3 8B), Geschwindigkeitsschätzungen aus der Speicherbandbreite, Thermik, Akku und Q4_K_M-Quantisierung.",
       "url": "https://www.promptquorum.com/de/local-llms/local-llm-on-laptop",
       "datePublished": "2026-04-04",
-      "dateModified": "2026-12-11",
+      "dateModified": "2026-12-13",
       "author": {
         "@type": "Person",
         "name": "Hans Kuepper",
@@ -2025,42 +1977,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "heroImage": "/images/local-llm-on-laptop-ram-tiers-hero-fr.webp",
     "twitterDescription": "LLM local sur portable : 8 GB de RAM font tourner un modèle 3B–4B à 15–30 tok/s est., 16 GB un 8B à 8–15 tok/s est. Estimations tirées de la bande passante mémoire, pas de tests en labo.",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-13",
     "leadAnswerBlock": "**Oui, un LLM local tourne sur un portable : 8 GB de RAM suffisent pour un modèle 3B–4B à 15–30 tok/s estimés, 16 GB pour un 8B à 8–15 tok/s estimés sur CPU. Apple Silicon est plus rapide. Estimations PromptQuorum issues de la bande passante, pas de mesures de labo.**",
-    "comparisonTable": {
-      "columns": [
-        "Configuration",
-        "Taille du modèle",
-        "Vitesse",
-        "Expérience"
-      ],
-      "rows": [
-        {
-          "Configuration": "8 GB RAM, CPU",
-          "Taille du modèle": "3B–4B",
-          "Vitesse": "15–30 tok/s est.",
-          "Expérience": "Chat, résumés, code simple"
-        },
-        {
-          "Configuration": "16 GB RAM, CPU",
-          "Taille du modèle": "8B–9B",
-          "Vitesse": "8–15 tok/s est.",
-          "Expérience": "Usage général avec multitâche"
-        },
-        {
-          "Configuration": "Apple Silicon (M3 à M5), 16 GB",
-          "Taille du modèle": "8B",
-          "Vitesse": "13–26 tok/s est.",
-          "Expérience": "Plus de bande passante mémoire que la RAM d'un portable classique"
-        },
-        {
-          "Configuration": "Portable GPU (RTX 4060, 8 GB VRAM)",
-          "Taille du modèle": "8B",
-          "Vitesse": "34–44 tok/s est.",
-          "Expérience": "Rapide si le modèle tient en VRAM ; chaleur et consommation élevées"
-        }
-      ]
-    },
     "audience": "Débutants qui font tourner un premier LLM local sur du matériel grand public",
     "readTime": "8 min de lecture",
     "educationalLevel": "Beginner",
@@ -2241,7 +2159,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Oui -- avec la bonne taille de modèle.** Un portable de 8 GB de RAM fait tourner un modèle 3B–4B en Q4_K_M à 15–30 tok/s estimés en RAM dual-channel (Llama 3.2 3B : 18–30, Phi-4-mini : 15–25). Un portable Apple Silicon de 16 GB fait tourner un modèle 8B à 13–26 tok/s estimés selon la puce. C'est plus lent que la plupart des API cloud, mais assez rapide pour lire au fil de l'eau.",
           "Le plafond pratique d'un portable de 8 GB est un modèle 3B–4B ; les fichiers 7B–8B (4.4–5.2 GB) laissent peu de place au système et à un navigateur. Un modèle 14B en Q4_K_M (Qwen3 14B : fichier de 9.3 GB) ne tient sur une machine de 16 GB qu'avec un contexte court et les autres applications fermées. Sur un Mac, macOS a besoin d'au moins 8 GB : un Mac de 16 GB en garde environ 8 GB et un modèle 14B n'y tient pas.",
           "Les vitesses ci-dessus sont des estimations PromptQuorum dérivées de la bande passante mémoire, pas des mesures de laboratoire. Pour les paliers sous 8 GB et la règle complète de bande passante, voir **[LLM locaux les plus rapides pour PC d'entrée de gamme](/fr/local-llms/fastest-local-llms-low-end-pcs)** ; pour les portables sans GPU, voir **[Meilleurs LLM locaux CPU seul 2026](/fr/local-llms/best-cpu-only-llm)**."
-        ]
+        ],
+        columns: [
+'Configuration',
+'Taille du modèle',
+'Vitesse',
+'Expérience'],
+        rows: [
+{ Configuration: '8 GB RAM, CPU', 'Taille du modèle': '3B–4B', Vitesse: '15–30 tok/s est.', 'Expérience': 'Chat, résumés, code simple' },
+{ Configuration: '16 GB RAM, CPU', 'Taille du modèle': '8B–9B', Vitesse: '8–15 tok/s est.', 'Expérience': 'Usage général avec multitâche' },
+{ Configuration: 'Apple Silicon (M3 à M5), 16 GB', 'Taille du modèle': '8B', Vitesse: '13–26 tok/s est.', 'Expérience': 'Plus de bande passante mémoire que la RAM d\'un portable classique' },
+{ Configuration: 'Portable GPU (RTX 4060, 8 GB VRAM)', 'Taille du modèle': '8B', Vitesse: '34–44 tok/s est.', 'Expérience': 'Rapide si le modèle tient en VRAM ; chaleur et consommation élevées' }],
       },
       "rag": {
         "id": "rag-laptop",
@@ -2685,7 +2613,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "description": "Faites tourner des LLM locaux sur des portables de 8 GB ou 16 GB de RAM ou Apple Silicon. Choix de modèles (Llama 3.2 3B, Phi-4-mini, Qwen3 8B), vitesses estimées d'après la bande passante mémoire, chaleur, batterie et quantification Q4_K_M.",
       "url": "https://www.promptquorum.com/fr/local-llms/local-llm-on-laptop",
       "datePublished": "2026-04-04",
-      "dateModified": "2026-12-11",
+      "dateModified": "2026-12-13",
       "author": {
         "@type": "Person",
         "name": "Hans Kuepper",
@@ -2978,42 +2906,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "heroImage": "/images/local-llm-on-laptop-ram-tiers-hero-ja.webp",
     "twitterDescription": "ノートPCのローカルLLM：RAM 8 GBなら3B–4Bモデルが推定15–30 tok/s、16 GBなら8Bが推定8–15 tok/s。数値はメモリ帯域からの推定で、実測ではありません。",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-13",
     "leadAnswerBlock": "**ノートPCでローカルLLMは動きます。8 GB RAMなら3B–4Bで推定15–30 tok/s、16 GBなら8Bで推定8–15 tok/s（CPU）。PromptQuorumの推定値で実測ではありません。**",
-    "comparisonTable": {
-      "columns": [
-        "構成",
-        "モデルサイズ",
-        "速度",
-        "使い心地"
-      ],
-      "rows": [
-        {
-          "構成": "8 GB RAM、CPU",
-          "モデルサイズ": "3B–4B",
-          "速度": "推定15–30 tok/s",
-          "使い心地": "チャット、要約、簡単なコーディング"
-        },
-        {
-          "構成": "16 GB RAM、CPU",
-          "モデルサイズ": "8B–9B",
-          "速度": "推定8–15 tok/s",
-          "使い心地": "マルチタスクしながらの一般用途"
-        },
-        {
-          "構成": "Apple Silicon（M3〜M5）、16 GB",
-          "モデルサイズ": "8B",
-          "速度": "推定13–26 tok/s",
-          "使い心地": "一般的なノートPCのRAMよりメモリ帯域が広い"
-        },
-        {
-          "構成": "GPU搭載ノートPC（RTX 4060、VRAM 8 GB）",
-          "モデルサイズ": "8B",
-          "速度": "推定34–44 tok/s",
-          "使い心地": "モデルがVRAMに収まれば高速。発熱と消費電力は大きい"
-        }
-      ]
-    },
     "audience": "一般的なPCで初めてローカルLLMを動かす初心者",
     "readTime": "8分で読める",
     "educationalLevel": "Beginner",
@@ -3194,7 +3088,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**はい。ただし、適切なサイズのモデルを選ぶことが条件です。** RAM 8 GBのノートPCでは、Q4_K_Mの3B–4Bモデルがデュアルチャネル RAMで推定15–30 tok/sで動きます（Llama 3.2 3B：18–30、Phi-4-mini：15–25）。16 GBのApple Siliconノートなら、チップによって8Bモデルが推定13–26 tok/sで動きます。多くのクラウドAPIより遅いものの、読みながら使える速さです。",
           "8 GBのノートPCで現実的な上限は3B–4Bモデルです。7B–8Bのファイル（4.4–5.2 GB）では、OSとブラウザに回すメモリがほとんど残りません。Q4_K_Mの14Bモデル（Qwen3 14B：ファイル9.3 GB）は、コンテキストを短くして他のアプリを閉じた場合に限り、16 GBのマシンに収まります。Macの場合、macOSが少なくとも8 GBを必要とするため、16 GBのMacで使えるのは約8 GBで、14Bモデルは収まりません。",
           "ここでの速度は、メモリ帯域から導いたPromptQuorumの推定値で、実測ではありません。8 GB未満の構成と帯域の考え方の全体は **[低スペックPC向け最速ローカルLLM](/ja/local-llms/fastest-local-llms-low-end-pcs)** を、GPUのないノートPCについては **[CPUのみで動くおすすめローカルLLM 2026](/ja/local-llms/best-cpu-only-llm)** を参照してください。"
-        ]
+        ],
+        columns: [
+'構成',
+'モデルサイズ',
+'速度',
+'使い心地'],
+        rows: [
+{ '構成': '8 GB RAM、CPU', 'モデルサイズ': '3B–4B', '速度': '推定15–30 tok/s', '使い心地': 'チャット、要約、簡単なコーディング' },
+{ '構成': '16 GB RAM、CPU', 'モデルサイズ': '8B–9B', '速度': '推定8–15 tok/s', '使い心地': 'マルチタスクしながらの一般用途' },
+{ '構成': 'Apple Silicon（M3〜M5）、16 GB', 'モデルサイズ': '8B', '速度': '推定13–26 tok/s', '使い心地': '一般的なノートPCのRAMよりメモリ帯域が広い' },
+{ '構成': 'GPU搭載ノートPC（RTX 4060、VRAM 8 GB）', 'モデルサイズ': '8B', '速度': '推定34–44 tok/s', '使い心地': 'モデルがVRAMに収まれば高速。発熱と消費電力は大きい' }],
       },
       "rag": {
         "id": "rag-laptop",
@@ -3638,7 +3542,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "description": "RAM 8 GBまたは16 GB、もしくはApple SiliconのノートPCでローカルLLMを動かす方法を解説。モデルの選び方（Llama 3.2 3B、Phi-4-mini、Qwen3 8B）、メモリ帯域から求めた速度の推定、発熱、バッテリー、Q4_K_M量子化を扱います。",
       "url": "https://www.promptquorum.com/ja/local-llms/local-llm-on-laptop",
       "datePublished": "2026-04-04",
-      "dateModified": "2026-12-11",
+      "dateModified": "2026-12-13",
       "author": {
         "@type": "Organization",
         "name": "PromptQuorum"
@@ -3930,42 +3834,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "heroImage": "/images/local-llm-on-laptop-ram-tiers-hero-zh.webp",
     "twitterDescription": "笔记本电脑运行本地LLM：8 GB内存跑3B–4B模型估算15–30 tok/s，16 GB跑8B模型估算8–15 tok/s。数据按内存带宽估算，非实验室测试。",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-13",
     "leadAnswerBlock": "**笔记本电脑可以运行本地LLM：8 GB内存跑3B–4B模型，估算15–30 tok/s；16 GB跑8B模型，估算8–15 tok/s。均为PromptQuorum估算，非实验室实测。**",
-    "comparisonTable": {
-      "columns": [
-        "配置",
-        "模型规模",
-        "速度",
-        "使用体验"
-      ],
-      "rows": [
-        {
-          "配置": "8 GB内存，CPU",
-          "模型规模": "3B–4B",
-          "速度": "估算 15–30 tok/s",
-          "使用体验": "聊天、摘要、简单编程"
-        },
-        {
-          "配置": "16 GB内存，CPU",
-          "模型规模": "8B–9B",
-          "速度": "估算 8–15 tok/s",
-          "使用体验": "多任务下的日常使用"
-        },
-        {
-          "配置": "Apple Silicon（M3至M5），16 GB",
-          "模型规模": "8B",
-          "速度": "估算 13–26 tok/s",
-          "使用体验": "内存带宽高于常见笔记本电脑内存"
-        },
-        {
-          "配置": "游戏本（RTX 4060，8 GB VRAM）",
-          "模型规模": "8B",
-          "速度": "估算 34–44 tok/s",
-          "使用体验": "模型装得进VRAM时很快；发热和功耗高"
-        }
-      ]
-    },
     "audience": "首次在消费级硬件上运行本地LLM的新手",
     "readTime": "阅读约8分钟",
     "educationalLevel": "Beginner",
@@ -4146,7 +4016,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**可以——关键是选对模型规模。** 8 GB内存的笔记本电脑可运行Q4_K_M量化的3B–4B模型，在双通道内存上估算为15–30 tok/s（Llama 3.2 3B：18–30，Phi-4-mini：15–25）。16 GB的Apple Silicon笔记本电脑运行8B模型，视芯片不同估算为13–26 tok/s。这比大多数云API慢，但足以边生成边阅读。",
           "8 GB笔记本电脑的实际上限是3B–4B模型；7B–8B的文件（4.4–5.2 GB）会让操作系统和浏览器几乎没有余量。Q4_K_M量化的14B模型（Qwen3 14B：文件9.3 GB）只有在上下文较短且关闭其他应用时才能装进16 GB的机器。在Mac上，macOS至少需要8 GB，因此16 GB的Mac只剩约8 GB，装不下14B模型。",
           "这里的速度是PromptQuorum根据内存带宽得出的估算，并非实验室实测。8 GB以下的档位和完整的带宽规则，请参见**[低配电脑上最快的本地LLM](/zh/local-llms/fastest-local-llms-low-end-pcs)**；没有GPU的笔记本电脑，请参见**[最佳纯CPU本地LLM 2026](/zh/local-llms/best-cpu-only-llm)**。"
-        ]
+        ],
+        columns: [
+'配置',
+'模型规模',
+'速度',
+'使用体验'],
+        rows: [
+{ '配置': '8 GB内存，CPU', '模型规模': '3B–4B', '速度': '估算 15–30 tok/s', '使用体验': '聊天、摘要、简单编程' },
+{ '配置': '16 GB内存，CPU', '模型规模': '8B–9B', '速度': '估算 8–15 tok/s', '使用体验': '多任务下的日常使用' },
+{ '配置': 'Apple Silicon（M3至M5），16 GB', '模型规模': '8B', '速度': '估算 13–26 tok/s', '使用体验': '内存带宽高于常见笔记本电脑内存' },
+{ '配置': '游戏本（RTX 4060，8 GB VRAM）', '模型规模': '8B', '速度': '估算 34–44 tok/s', '使用体验': '模型装得进VRAM时很快；发热和功耗高' }],
       },
       "rag": {
         "id": "rag-laptop",
@@ -4590,7 +4470,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "description": "在8 GB或16 GB内存或Apple Silicon的笔记本电脑上运行本地LLM。涵盖模型选择（Llama 3.2 3B、Phi-4-mini、Qwen3 8B）、按内存带宽得出的速度估算、散热、电池以及Q4_K_M量化。",
       "url": "https://www.promptquorum.com/zh/local-llms/local-llm-on-laptop",
       "datePublished": "2026-04-04",
-      "dateModified": "2026-12-11",
+      "dateModified": "2026-12-13",
       "author": {
         "@type": "Organization",
         "name": "PromptQuorum"
@@ -4882,42 +4762,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "heroImage": "/images/local-llm-on-laptop-ram-tiers-hero-es.webp",
     "twitterDescription": "LLM local en un portátil: 8 GB de RAM ejecutan un modelo de 3B–4B a unos 15–30 tok/s est., y 16 GB uno de 8B a unos 8–15 tok/s est. Estimaciones por ancho de banda, no pruebas de laboratorio.",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-13",
     "leadAnswerBlock": "**Un portátil con 8 GB de RAM ejecuta un modelo de 3B–4B a unos 15–30 tok/s estimados; con 16 GB, uno de 8B a unos 8–15 tok/s estimados en CPU. Apple Silicon es más rápido. Estimaciones de PromptQuorum según el ancho de banda de memoria, no mediciones de laboratorio.**",
-    "comparisonTable": {
-      "columns": [
-        "Configuración",
-        "Tamaño del modelo",
-        "Velocidad",
-        "Experiencia"
-      ],
-      "rows": [
-        {
-          "Configuración": "8 GB de RAM, CPU",
-          "Tamaño del modelo": "3B–4B",
-          "Velocidad": "est. 15–30 tok/s",
-          "Experiencia": "Chat, resúmenes, programación sencilla"
-        },
-        {
-          "Configuración": "16 GB de RAM, CPU",
-          "Tamaño del modelo": "8B–9B",
-          "Velocidad": "est. 8–15 tok/s",
-          "Experiencia": "Uso general con multitarea"
-        },
-        {
-          "Configuración": "Apple Silicon (M3 a M5), 16 GB",
-          "Tamaño del modelo": "8B",
-          "Velocidad": "est. 13–26 tok/s",
-          "Experiencia": "Más ancho de banda de memoria que la RAM típica de un portátil"
-        },
-        {
-          "Configuración": "Portátil con GPU (RTX 4060, 8 GB de VRAM)",
-          "Tamaño del modelo": "8B",
-          "Velocidad": "est. 34–44 tok/s",
-          "Experiencia": "Rápido si el modelo cabe en la VRAM; mucho calor y consumo"
-        }
-      ]
-    },
     "audience": "Principiantes que ejecutan su primer LLM local en hardware de consumo",
     "readTime": "8 min de lectura",
     "educationalLevel": "Beginner",
@@ -5098,7 +4944,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Sí, con el tamaño de modelo adecuado.** Un portátil con 8 GB de RAM ejecuta un modelo de 3B–4B en Q4_K_M a unos 15–30 tok/s estimados con RAM de doble canal (Llama 3.2 3B: 18–30, Phi-4-mini: 15–25). Un portátil con Apple Silicon y 16 GB ejecuta un modelo de 8B a unos 13–26 tok/s estimados según el chip. Es más lento que la mayoría de las API en la nube, pero suficientemente rápido para ir leyendo mientras se genera.",
           "El techo práctico en un portátil de 8 GB es un modelo de 3B–4B; los archivos de 7B–8B (4.4–5.2 GB) dejan poco espacio para el sistema operativo y un navegador. Un modelo de 14B en Q4_K_M (Qwen3 14B: archivo de 9.3 GB) cabe en un equipo de 16 GB solo con un contexto corto y las demás aplicaciones cerradas. En un Mac, macOS necesita al menos 8 GB, así que un Mac de 16 GB tiene unos 8 GB libres y un modelo de 14B no cabe.",
           "Las velocidades de aquí son estimaciones de PromptQuorum derivadas del ancho de banda de memoria, no mediciones de laboratorio. Para los niveles por debajo de 8 GB y la regla completa del ancho de banda, consulta **[LLMs locales más rápidos para PCs de gama baja](/es/local-llms/fastest-local-llms-low-end-pcs)**; para portátiles sin GPU, consulta **[Mejores LLMs locales solo con CPU 2026](/es/local-llms/best-cpu-only-llm)**."
-        ]
+        ],
+        columns: [
+'Configuración',
+'Tamaño del modelo',
+'Velocidad',
+'Experiencia'],
+        rows: [
+{ 'Configuración': '8 GB de RAM, CPU', 'Tamaño del modelo': '3B–4B', Velocidad: 'est. 15–30 tok/s', Experiencia: 'Chat, resúmenes, programación sencilla' },
+{ 'Configuración': '16 GB de RAM, CPU', 'Tamaño del modelo': '8B–9B', Velocidad: 'est. 8–15 tok/s', Experiencia: 'Uso general con multitarea' },
+{ 'Configuración': 'Apple Silicon (M3 a M5), 16 GB', 'Tamaño del modelo': '8B', Velocidad: 'est. 13–26 tok/s', Experiencia: 'Más ancho de banda de memoria que la RAM típica de un portátil' },
+{ 'Configuración': 'Portátil con GPU (RTX 4060, 8 GB de VRAM)', 'Tamaño del modelo': '8B', Velocidad: 'est. 34–44 tok/s', Experiencia: 'Rápido si el modelo cabe en la VRAM; mucho calor y consumo' }],
       },
       "rag": {
         "id": "rag-laptop",
@@ -5542,7 +5398,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "description": "Ejecuta LLMs locales en portátiles con 8 GB o 16 GB de RAM o Apple Silicon. Incluye modelos recomendados (Llama 3.2 3B, Phi-4-mini, Qwen3 8B), velocidades estimadas según el ancho de banda de memoria, térmica, batería y cuantización Q4_K_M.",
       "url": "https://www.promptquorum.com/es/local-llms/local-llm-on-laptop",
       "datePublished": "2026-04-04",
-      "dateModified": "2026-12-11",
+      "dateModified": "2026-12-13",
       "author": {
         "@type": "Person",
         "name": "Hans Kuepper",
@@ -5835,42 +5691,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "heroImage": "/images/local-llm-on-laptop-ram-tiers-hero-pt.webp",
     "twitterDescription": "LLM local em notebook: 8 GB de RAM rodam um modelo 3B–4B a est. 15–30 tok/s, 16 GB rodam 8B a est. 8–15 tok/s. Estimativas pela largura de banda, não testes de laboratório.",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-13",
     "leadAnswerBlock": "**Um notebook roda um LLM local: 8 GB de RAM comportam um modelo 3B–4B a 15–30 tok/s (est.) e 16 GB comportam modelos 8B a 8–15 tok/s (est.) na CPU. O Apple Silicon é mais rápido. Velocidades são estimativas da PromptQuorum pela largura de banda, não medições de laboratório.**",
-    "comparisonTable": {
-      "columns": [
-        "Configuração",
-        "Tamanho do modelo",
-        "Velocidade",
-        "Experiência"
-      ],
-      "rows": [
-        {
-          "Configuração": "8 GB de RAM, CPU",
-          "Tamanho do modelo": "3B–4B",
-          "Velocidade": "est. 15–30 tok/s",
-          "Experiência": "Chat, resumos, código simples"
-        },
-        {
-          "Configuração": "16 GB de RAM, CPU",
-          "Tamanho do modelo": "8B–9B",
-          "Velocidade": "est. 8–15 tok/s",
-          "Experiência": "Uso geral com multitarefa"
-        },
-        {
-          "Configuração": "Apple Silicon (M3 a M5), 16 GB",
-          "Tamanho do modelo": "8B",
-          "Velocidade": "est. 13–26 tok/s",
-          "Experiência": "Mais largura de banda que a RAM de um notebook comum"
-        },
-        {
-          "Configuração": "Notebook com GPU (RTX 4060, 8 GB de VRAM)",
-          "Tamanho do modelo": "8B",
-          "Velocidade": "est. 34–44 tok/s",
-          "Experiência": "Rápido se o modelo couber na VRAM; muito calor e consumo de energia"
-        }
-      ]
-    },
     "audience": "Iniciantes rodando o primeiro LLM local em hardware de consumo",
     "readTime": "8 min de leitura",
     "educationalLevel": "Beginner",
@@ -6051,7 +5873,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Sim -- com o tamanho de modelo certo.** Um notebook com 8 GB de RAM roda um modelo 3B–4B em Q4_K_M a cerca de 15–30 tok/s estimados com RAM dual-channel (Llama 3.2 3B: 18–30, Phi-4-mini: 15–25). Um notebook Apple Silicon com 16 GB roda um modelo 8B a 13–26 tok/s estimados, dependendo do chip. Isso é mais lento que a maioria das APIs na nuvem, mas rápido o bastante para acompanhar a leitura.",
           "O teto prático em um notebook de 8 GB é um modelo 3B–4B; arquivos de modelos 7B–8B (4.4–5.2 GB) deixam pouca folga para o sistema operacional e o navegador. Um modelo 14B em Q4_K_M (Qwen3 14B: arquivo de 9.3 GB) cabe em uma máquina de 16 GB apenas com contexto curto e outros aplicativos fechados. Em um Mac, o macOS precisa de pelo menos 8 GB, então um Mac de 16 GB fica com cerca de 8 GB livres e um modelo 14B não cabe.",
           "As velocidades aqui são estimativas da PromptQuorum derivadas da largura de banda da memória, não medições de laboratório. Para faixas abaixo de 8 GB e a regra completa de largura de banda, veja **[LLMs locais mais rápidos para PCs básicos](/pt/local-llms/fastest-local-llms-low-end-pcs)**; para notebooks sem GPU, veja **[Melhores LLMs Locais Somente CPU 2026](/pt/local-llms/best-cpu-only-llm)**."
-        ]
+        ],
+        columns: [
+'Configuração',
+'Tamanho do modelo',
+'Velocidade',
+'Experiência'],
+        rows: [
+{ 'Configuração': '8 GB de RAM, CPU', 'Tamanho do modelo': '3B–4B', Velocidade: 'est. 15–30 tok/s', 'Experiência': 'Chat, resumos, código simples' },
+{ 'Configuração': '16 GB de RAM, CPU', 'Tamanho do modelo': '8B–9B', Velocidade: 'est. 8–15 tok/s', 'Experiência': 'Uso geral com multitarefa' },
+{ 'Configuração': 'Apple Silicon (M3 a M5), 16 GB', 'Tamanho do modelo': '8B', Velocidade: 'est. 13–26 tok/s', 'Experiência': 'Mais largura de banda que a RAM de um notebook comum' },
+{ 'Configuração': 'Notebook com GPU (RTX 4060, 8 GB de VRAM)', 'Tamanho do modelo': '8B', Velocidade: 'est. 34–44 tok/s', 'Experiência': 'Rápido se o modelo couber na VRAM; muito calor e consumo de energia' }],
       },
       "rag": {
         "id": "rag-laptop",
@@ -6495,7 +6327,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "description": "Rode LLMs locais em notebooks com 8 GB ou 16 GB de RAM ou Apple Silicon. Inclui escolhas de modelos (Llama 3.2 3B, Phi-4-mini, Qwen3 8B), estimativas de velocidade pela largura de banda da memória, temperatura, bateria e quantização Q4_K_M.",
       "url": "https://www.promptquorum.com/pt/local-llms/local-llm-on-laptop",
       "datePublished": "2026-04-04",
-      "dateModified": "2026-12-11",
+      "dateModified": "2026-12-13",
       "author": {
         "@type": "Person",
         "name": "Hans Kuepper",
@@ -6788,42 +6620,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "heroImage": "/images/local-llm-on-laptop-ram-tiers-hero-ar.webp",
     "twitterDescription": "LLM محلي على حاسوب محمول: ذاكرة 8 GB تشغّل نموذج 3B–4B بسرعة تقديرية 15–30 tok/s، و16 GB تشغّل 8B بسرعة تقديرية 8–15 tok/s. تقديرات من عرض نطاق الذاكرة، لا اختبارات مخبرية.",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-13",
     "leadAnswerBlock": "**يمكنك تشغيل LLM محلي على حاسوب محمول: ذاكرة RAM بحجم 8 GB تتسع لنموذج 3B–4B بسرعة تقديرية 15–30 tok/s، و16 GB تتسع لنماذج 8B بسرعة تقديرية 8–15 tok/s على CPU. شرائح Apple Silicon أسرع. السرعات تقديرات من PromptQuorum مشتقة من عرض نطاق الذاكرة، وليست قياسات مخبرية.**",
-    "comparisonTable": {
-      "columns": [
-        "الإعداد",
-        "حجم النموذج",
-        "السرعة",
-        "التجربة"
-      ],
-      "rows": [
-        {
-          "الإعداد": "8 GB RAM، CPU",
-          "حجم النموذج": "3B–4B",
-          "السرعة": "تقديري 15–30 tok/s",
-          "التجربة": "محادثة وتلخيص وبرمجة بسيطة"
-        },
-        {
-          "الإعداد": "16 GB RAM، CPU",
-          "حجم النموذج": "8B–9B",
-          "السرعة": "تقديري 8–15 tok/s",
-          "التجربة": "استخدام عام مع تعدد المهام"
-        },
-        {
-          "الإعداد": "Apple Silicon (من M3 إلى M5)، 16 GB",
-          "حجم النموذج": "8B",
-          "السرعة": "تقديري 13–26 tok/s",
-          "التجربة": "عرض نطاق ذاكرة أكبر من ذاكرة الحواسيب المحمولة المعتادة"
-        },
-        {
-          "الإعداد": "حاسوب محمول بـ GPU (RTX 4060، ذاكرة VRAM بحجم 8 GB)",
-          "حجم النموذج": "8B",
-          "السرعة": "تقديري 34–44 tok/s",
-          "التجربة": "سريع إذا اتسع النموذج في VRAM؛ حرارة واستهلاك طاقة مرتفعان"
-        }
-      ]
-    },
     "audience": "المبتدئون الذين يشغّلون أول LLM محلي على عتاد استهلاكي",
     "readTime": "8 دقائق للقراءة",
     "educationalLevel": "Beginner",
@@ -7004,7 +6802,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**نعم -- مع اختيار حجم النموذج المناسب.** الحاسوب المحمول بذاكرة 8 GB يشغّل نموذج 3B–4B بتكميم Q4_K_M بسرعة تقديرية 15–30 tok/s على ذاكرة ثنائية القناة (Llama 3.2 3B: 18–30، Phi-4-mini: 15–25). وحاسوب Apple Silicon بذاكرة 16 GB يشغّل نموذج 8B بسرعة تقديرية 13–26 tok/s بحسب الشريحة. هذا أبطأ من معظم واجهات API السحابية، لكنه سريع بما يكفي لمتابعة القراءة أثناء التوليد.",
           "السقف العملي على حاسوب محمول بذاكرة 8 GB هو نموذج 3B–4B؛ أما ملفات 7B–8B (بحجم 4.4–5.2 GB) فتترك مساحة ضيقة لنظام التشغيل والمتصفح. ونموذج 14B بتكميم Q4_K_M (Qwen3 14B: ملف بحجم 9.3 GB) يتسع في جهاز بذاكرة 16 GB فقط مع سياق قصير وإغلاق التطبيقات الأخرى. أما على جهاز Mac فيحتاج macOS إلى 8 GB على الأقل، لذا يبقى في جهاز Mac بذاكرة 16 GB نحو 8 GB فقط ولا يتسع نموذج 14B.",
           "السرعات هنا تقديرات من PromptQuorum مشتقة من عرض نطاق الذاكرة، وليست قياسات مخبرية. للفئات الأقل من 8 GB وللقاعدة الكاملة لعرض النطاق راجع **[أسرع نماذج LLM المحلية للحواسيب منخفضة المواصفات](/ar/local-llms/fastest-local-llms-low-end-pcs)**؛ وللحواسيب المحمولة بلا GPU راجع **[أفضل نماذج LLM المحلية على CPU فقط 2026](/ar/local-llms/best-cpu-only-llm)**."
-        ]
+        ],
+        columns: [
+'الإعداد',
+'حجم النموذج',
+'السرعة',
+'التجربة'],
+        rows: [
+{ 'الإعداد': '8 GB RAM، CPU', 'حجم النموذج': '3B–4B', 'السرعة': 'تقديري 15–30 tok/s', 'التجربة': 'محادثة وتلخيص وبرمجة بسيطة' },
+{ 'الإعداد': '16 GB RAM، CPU', 'حجم النموذج': '8B–9B', 'السرعة': 'تقديري 8–15 tok/s', 'التجربة': 'استخدام عام مع تعدد المهام' },
+{ 'الإعداد': 'Apple Silicon (من M3 إلى M5)، 16 GB', 'حجم النموذج': '8B', 'السرعة': 'تقديري 13–26 tok/s', 'التجربة': 'عرض نطاق ذاكرة أكبر من ذاكرة الحواسيب المحمولة المعتادة' },
+{ 'الإعداد': 'حاسوب محمول بـ GPU (RTX 4060، ذاكرة VRAM بحجم 8 GB)', 'حجم النموذج': '8B', 'السرعة': 'تقديري 34–44 tok/s', 'التجربة': 'سريع إذا اتسع النموذج في VRAM؛ حرارة واستهلاك طاقة مرتفعان' }],
       },
       "rag": {
         "id": "rag-laptop",
@@ -7448,7 +7256,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "description": "شغّل نماذج LLM محلية على حواسيب محمولة بذاكرة 8 GB أو 16 GB أو بشرائح Apple Silicon. يغطي اختيار النماذج (Llama 3.2 3B وPhi-4-mini وQwen3 8B)، وتقديرات السرعة من عرض نطاق الذاكرة، والحرارة والبطارية وتكميم Q4_K_M.",
       "url": "https://www.promptquorum.com/ar/local-llms/local-llm-on-laptop",
       "datePublished": "2026-04-04",
-      "dateModified": "2026-12-11",
+      "dateModified": "2026-12-13",
       "author": {
         "@type": "Organization",
         "name": "PromptQuorum"
@@ -7740,42 +7548,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "heroImage": "/images/local-llm-on-laptop-ram-tiers-hero-ko.webp",
     "twitterDescription": "노트북 로컬 LLM: RAM 8 GB는 3B–4B 모델을 추정 15–30 tok/s, 16 GB는 8B를 추정 8–15 tok/s로 실행합니다. 메모리 대역폭 기반 추정이며 실측이 아닙니다.",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-13",
     "leadAnswerBlock": "**노트북에서 로컬 LLM을 실행할 수 있습니다. 8 GB는 3B–4B 모델 추정 15–30 tok/s, 16 GB는 8B 모델 추정 8–15 tok/s(CPU)입니다. 추정치이며 실측이 아닙니다.**",
-    "comparisonTable": {
-      "columns": [
-        "구성",
-        "모델 크기",
-        "속도",
-        "사용 느낌"
-      ],
-      "rows": [
-        {
-          "구성": "RAM 8 GB, CPU",
-          "모델 크기": "3B–4B",
-          "속도": "추정 15–30 tok/s",
-          "사용 느낌": "채팅, 요약, 간단한 코딩"
-        },
-        {
-          "구성": "RAM 16 GB, CPU",
-          "모델 크기": "8B–9B",
-          "속도": "추정 8–15 tok/s",
-          "사용 느낌": "멀티태스킹과 병행하는 일반 용도"
-        },
-        {
-          "구성": "Apple Silicon (M3~M5), 16 GB",
-          "모델 크기": "8B",
-          "속도": "추정 13–26 tok/s",
-          "사용 느낌": "일반 노트북 RAM보다 넓은 메모리 대역폭"
-        },
-        {
-          "구성": "GPU 노트북 (RTX 4060, VRAM 8 GB)",
-          "모델 크기": "8B",
-          "속도": "추정 34–44 tok/s",
-          "사용 느낌": "모델이 VRAM에 들어가면 빠름. 발열과 전력 소비 큼"
-        }
-      ]
-    },
     "audience": "소비자용 하드웨어에서 처음으로 로컬 LLM을 실행해 보는 입문자",
     "readTime": "8분 읽기",
     "educationalLevel": "Beginner",
@@ -7956,7 +7730,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**네, 모델 크기만 알맞게 고르면 됩니다.** RAM 8 GB 노트북은 Q4_K_M 3B–4B 모델을 듀얼 채널 RAM에서 추정 15–30 tok/s로 실행합니다(Llama 3.2 3B: 18–30, Phi-4-mini: 15–25). 16 GB Apple Silicon 노트북은 칩에 따라 8B 모델을 추정 13–26 tok/s로 실행합니다. 대부분의 클라우드 API보다는 느리지만 읽으면서 따라가기에는 충분히 빠릅니다.",
           "8 GB 노트북의 현실적인 상한은 3B–4B 모델입니다. 7B–8B 파일(4.4–5.2 GB)은 운영체제와 브라우저를 위한 여유가 거의 남지 않습니다. Q4_K_M 14B 모델(Qwen3 14B: 파일 9.3 GB)은 컨텍스트를 짧게 하고 다른 앱을 닫은 경우에만 16 GB 기기에 들어갑니다. Mac에서는 macOS가 최소 8 GB를 필요로 하므로 16 GB Mac에는 약 8 GB만 남아 14B 모델이 들어가지 않습니다.",
           "여기의 속도는 메모리 대역폭에서 산출한 PromptQuorum의 추정치이며 실험실 측정값이 아닙니다. 8 GB 미만 구간과 전체 대역폭 법칙은 **[저사양 PC용 가장 빠른 로컬 LLM](/ko/local-llms/fastest-local-llms-low-end-pcs)**을, GPU가 없는 노트북은 **[CPU 전용 최고의 로컬 LLM 2026](/ko/local-llms/best-cpu-only-llm)**을 참고하십시오."
-        ]
+        ],
+        columns: [
+'구성',
+'모델 크기',
+'속도',
+'사용 느낌'],
+        rows: [
+{ '구성': 'RAM 8 GB, CPU', '모델 크기': '3B–4B', '속도': '추정 15–30 tok/s', '사용 느낌': '채팅, 요약, 간단한 코딩' },
+{ '구성': 'RAM 16 GB, CPU', '모델 크기': '8B–9B', '속도': '추정 8–15 tok/s', '사용 느낌': '멀티태스킹과 병행하는 일반 용도' },
+{ '구성': 'Apple Silicon (M3~M5), 16 GB', '모델 크기': '8B', '속도': '추정 13–26 tok/s', '사용 느낌': '일반 노트북 RAM보다 넓은 메모리 대역폭' },
+{ '구성': 'GPU 노트북 (RTX 4060, VRAM 8 GB)', '모델 크기': '8B', '속도': '추정 34–44 tok/s', '사용 느낌': '모델이 VRAM에 들어가면 빠름. 발열과 전력 소비 큼' }],
       },
       "rag": {
         "id": "rag-laptop",
@@ -8400,7 +8184,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "description": "RAM 8 GB 또는 16 GB 노트북과 Apple Silicon에서 로컬 LLM을 실행하는 방법. 모델 추천(Llama 3.2 3B, Phi-4-mini, Qwen3 8B), 메모리 대역폭 기반 속도 추정, 발열, 배터리, Q4_K_M 양자화를 다룹니다.",
       "url": "https://www.promptquorum.com/ko/local-llms/local-llm-on-laptop",
       "datePublished": "2026-04-04",
-      "dateModified": "2026-12-11",
+      "dateModified": "2026-12-13",
       "author": {
         "@type": "Organization",
         "name": "PromptQuorum"

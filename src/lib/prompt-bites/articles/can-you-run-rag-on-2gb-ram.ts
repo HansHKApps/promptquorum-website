@@ -7,7 +7,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     theme: 'Quick Answers',
     heroImage: '/images/can-you-run-rag-on-2gb-ram-overview-hero-en.webp',
     title: 'Can You Run RAG on 2 GB RAM?',
-    dateModified: '2026-10-17',
+    dateModified: '2026-12-13',
     seoTitle: 'Local RAG on a 2 GB RAM Laptop: What Fits (2026)',
     metaDescription: 'Local RAG on a 2 GB RAM laptop works with Llama 3.2 1B (~810 MB) and MiniLM-L6-v2 in ~1.3–1.5 GB. Needs terminal-only Linux; 7B+ needs 8 GB.',
     publishDate: '2026-05-18',
@@ -76,9 +76,9 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       body1: {
         title: 'Yes — But Only Tiny Setups Work',
         content: [
-          'At 2 GB RAM, the only viable RAG pipeline uses a 1B-class LLM (Llama 3.2 1B or Qwen3 0.6B) with a lightweight embedding model (MiniLM-L6-v2 at ~80 MB) and a flat-file or in-memory vector store. This works — but only for small personal document sets (under ~200 pages).',
-          'The table below shows the RAM footprint of each RAG component at minimum viable settings.',
-        ],
+'At 2 GB RAM, the only viable RAG pipeline uses a 1B-class LLM (Llama 3.2 1B or Qwen3 0.6B) with a lightweight embedding model (MiniLM-L6-v2 at ~80 MB) and a flat-file or in-memory vector store. This works — but only for small personal document sets (under ~200 pages).',
+'The table below shows the RAM footprint of each RAG component at minimum viable settings.',
+'This configuration fits a Raspberry Pi 4 (2 GB variant) or any low-power device with 2 GB RAM. Retrieval quality is limited by MiniLM-L6\'s 384-dim embeddings, which are effective for short-passage matching but degrade on multi-page documents.'],
         columns: ['Component', 'Memory Use', 'Notes'],
         rows: [
           { 'Component': 'LLM (Llama 3.2 1B Q4_K_M)', 'Memory Use': '~810 MB', 'Notes': 'Smallest usable instruction-tuned model' },
@@ -86,9 +86,6 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           { 'Component': 'Vector store (Chroma in-memory)', 'Memory Use': '~150 MB', 'Notes': 'Scales with corpus size' },
           { 'Component': 'Python runtime + framework overhead', 'Memory Use': '~300 MB', 'Notes': 'LangChain or bare llama-index' },
           { 'Component': 'Total minimum', 'Memory Use': '~1.3–1.5 GB', 'Notes': 'Leaves ~500 MB for OS on a 2 GB device' },
-        ],
-        content2: [
-          'This configuration fits a Raspberry Pi 4 (2 GB variant) or any low-power device with 2 GB RAM. Retrieval quality is limited by MiniLM-L6\'s 384-dim embeddings, which are effective for short-passage matching but degrade on multi-page documents.',
         ],
       },
       body2: {
@@ -101,17 +98,14 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       body3: {
         title: 'Laptop with 2 GB RAM: What the OS Leaves You',
         content: [
-          '<strong>On a 2 GB laptop the operating system, not the RAG stack, decides whether it fits.</strong> Windows 11 officially requires at least 4 GB RAM, so a 2 GB laptop usually runs a lightweight Linux distribution or an older Windows version. A terminal-only Linux session leaves most of the 2 GB free; a desktop with a browser open can leave less than 1 GB.',
-          'Run the pipeline from the command line with llama.cpp, close the browser, and enable zram or swap as a safety net — swap prevents crashes but makes generation very slow.',
-        ],
+'<strong>On a 2 GB laptop the operating system, not the RAG stack, decides whether it fits.</strong> Windows 11 officially requires at least 4 GB RAM, so a 2 GB laptop usually runs a lightweight Linux distribution or an older Windows version. A terminal-only Linux session leaves most of the 2 GB free; a desktop with a browser open can leave less than 1 GB.',
+'Run the pipeline from the command line with llama.cpp, close the browser, and enable zram or swap as a safety net — swap prevents crashes but makes generation very slow.',
+'Qwen3 0.6B (~520 MB download in Ollama, Q4_K_M) saves roughly 290 MB over Llama 3.2 1B, but its answers are typically weaker, so test it on your own documents before relying on it.'],
         columns: ['Laptop setup', 'RAM left for RAG', 'Fits?'],
         rows: [
           { 'Laptop setup': 'Linux, terminal only', 'RAM left for RAG': 'Most of 2 GB', 'Fits?': 'Yes: 1B model + MiniLM' },
           { 'Laptop setup': 'Lightweight Linux desktop', 'RAM left for RAG': 'Often ~1 GB', 'Fits?': 'Tight: Qwen3 0.6B only' },
           { 'Laptop setup': 'Windows 10 or 11', 'RAM left for RAG': 'Under 1 GB', 'Fits?': 'No: use a 4 GB+ device' },
-        ],
-        content2: [
-          'Qwen3 0.6B (~520 MB download in Ollama, Q4_K_M) saves roughly 290 MB over Llama 3.2 1B, but its answers are typically weaker, so test it on your own documents before relying on it.',
         ],
       },
       faq: {
@@ -150,7 +144,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     seoTitle: 'Lokales RAG auf Laptop mit 2 GB RAM: Was passt (2026)',
     metaDescription: 'Lokales RAG auf einem Laptop mit 2 GB RAM klappt mit Llama 3.2 1B (~810 MB) und MiniLM-L6-v2 in ~1,3–1,5 GB. Nur mit Linux im Terminal; 7B+ braucht 8 GB.',
     publishDate: '2026-05-18',
-    dateModified: '2026-10-17',
+    dateModified: '2026-12-13',
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-04-17',
     quickAnswerTop: {
@@ -169,9 +163,9 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       body1: {
         title: 'Ja — Aber Nur Minimale Setups Funktionieren',
         content: [
-          'Mit 2 GB RAM verwendet die einzig funktionsfähige RAG-Pipeline ein LLM der 1B-Klasse (Llama 3.2 1B oder Qwen3 0.6B) mit einem leichtgewichtigen Embedding-Modell (MiniLM-L6-v2 mit ~80 MB) und einem Flat-File- oder In-Memory-Vektorspeicher. Das funktioniert — aber nur für kleine persönliche Dokumentensammlungen (unter ~200 Seiten).',
-          'Die Tabelle unten zeigt den RAM-Bedarf jeder RAG-Komponente bei minimalen Einstellungen.',
-        ],
+'Mit 2 GB RAM verwendet die einzig funktionsfähige RAG-Pipeline ein LLM der 1B-Klasse (Llama 3.2 1B oder Qwen3 0.6B) mit einem leichtgewichtigen Embedding-Modell (MiniLM-L6-v2 mit ~80 MB) und einem Flat-File- oder In-Memory-Vektorspeicher. Das funktioniert — aber nur für kleine persönliche Dokumentensammlungen (unter ~200 Seiten).',
+'Die Tabelle unten zeigt den RAM-Bedarf jeder RAG-Komponente bei minimalen Einstellungen.',
+'Diese Konfiguration passt auf einen Raspberry Pi 4 (2-GB-Variante) oder jedes andere stromsparende Gerät mit 2 GB RAM. Die Abrufqualität ist durch MiniLM-L6\'s 384-dim-Embeddings begrenzt, die für kurze Passagen effektiv sind, bei mehrseitigen Dokumenten jedoch nachlassen.'],
         columns: ['Komponente', 'Speicherbedarf', 'Hinweise'],
         rows: [
           { 'Komponente': 'LLM (Llama 3.2 1B Q4_K_M)', 'Speicherbedarf': '~810 MB', 'Hinweise': 'Kleinstes nutzbares instruction-tuned Modell' },
@@ -179,9 +173,6 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           { 'Komponente': 'Vektorspeicher (Chroma in-memory)', 'Speicherbedarf': '~150 MB', 'Hinweise': 'Skaliert mit Korpusgröße' },
           { 'Komponente': 'Python-Laufzeit + Framework-Overhead', 'Speicherbedarf': '~300 MB', 'Hinweise': 'LangChain oder bare llama-index' },
           { 'Komponente': 'Gesamtminimum', 'Speicherbedarf': '~1,3–1,5 GB', 'Hinweise': 'Lässt ~500 MB für das Betriebssystem auf einem 2-GB-Gerät' },
-        ],
-        content2: [
-          'Diese Konfiguration passt auf einen Raspberry Pi 4 (2-GB-Variante) oder jedes andere stromsparende Gerät mit 2 GB RAM. Die Abrufqualität ist durch MiniLM-L6\'s 384-dim-Embeddings begrenzt, die für kurze Passagen effektiv sind, bei mehrseitigen Dokumenten jedoch nachlassen.',
         ],
       },
       body2: {
@@ -194,17 +185,14 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       body3: {
         title: 'Laptop mit 2 GB RAM: Was das Betriebssystem übrig lässt',
         content: [
-          '<strong>Auf einem 2-GB-Laptop entscheidet das Betriebssystem, nicht der RAG-Stack, ob es passt.</strong> Windows 11 verlangt offiziell mindestens 4 GB RAM; ein Laptop mit 2 GB läuft daher meist mit einer schlanken Linux-Distribution oder einem älteren Windows. Eine reine Terminal-Sitzung unter Linux lässt den Großteil der 2 GB frei, ein Desktop mit offenem Browser oft weniger als 1 GB.',
-          'Starte die Pipeline über die Kommandozeile mit llama.cpp, schließe den Browser und aktiviere zram oder Swap als Sicherheitsnetz — Swap verhindert Abstürze, macht die Generierung aber sehr langsam.',
-        ],
+'<strong>Auf einem 2-GB-Laptop entscheidet das Betriebssystem, nicht der RAG-Stack, ob es passt.</strong> Windows 11 verlangt offiziell mindestens 4 GB RAM; ein Laptop mit 2 GB läuft daher meist mit einer schlanken Linux-Distribution oder einem älteren Windows. Eine reine Terminal-Sitzung unter Linux lässt den Großteil der 2 GB frei, ein Desktop mit offenem Browser oft weniger als 1 GB.',
+'Starte die Pipeline über die Kommandozeile mit llama.cpp, schließe den Browser und aktiviere zram oder Swap als Sicherheitsnetz — Swap verhindert Abstürze, macht die Generierung aber sehr langsam.',
+'Qwen3 0.6B (~520 MB Download in Ollama, Q4_K_M) spart rund 290 MB gegenüber Llama 3.2 1B, liefert aber meist schwächere Antworten — teste es vor dem Einsatz mit eigenen Dokumenten.'],
         columns: ['Laptop-Setup', 'Freier RAM für RAG', 'Passt es?'],
         rows: [
           { 'Laptop-Setup': 'Linux, nur Terminal', 'Freier RAM für RAG': 'Großteil der 2 GB', 'Passt es?': 'Ja: 1B-Modell + MiniLM' },
           { 'Laptop-Setup': 'Schlanker Linux-Desktop', 'Freier RAM für RAG': 'Oft ~1 GB', 'Passt es?': 'Knapp: nur Qwen3 0.6B' },
           { 'Laptop-Setup': 'Windows 10 oder 11', 'Freier RAM für RAG': 'Unter 1 GB', 'Passt es?': 'Nein: Gerät mit 4 GB+ nutzen' },
-        ],
-        content2: [
-          'Qwen3 0.6B (~520 MB Download in Ollama, Q4_K_M) spart rund 290 MB gegenüber Llama 3.2 1B, liefert aber meist schwächere Antworten — teste es vor dem Einsatz mit eigenen Dokumenten.',
         ],
       },
       faq: {
@@ -243,7 +231,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     seoTitle: 'RAG local sur un portable avec 2 Go de RAM (2026)',
     metaDescription: 'Le RAG local sur un portable avec 2 Go de RAM fonctionne avec Llama 3.2 1B (~810 Mo) et MiniLM-L6-v2 en ~1,3–1,5 Go. Linux en terminal ; 7B+ exige 8 Go.',
     publishDate: '2026-05-18',
-    dateModified: '2026-10-17',
+    dateModified: '2026-12-13',
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-04-17',
     quickAnswerTop: {
@@ -262,9 +250,9 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       body1: {
         title: 'Oui — Mais Uniquement les Configurations Minimales Fonctionnent',
         content: [
-          'Avec 2 Go de RAM, le seul pipeline RAG viable utilise un LLM de classe 1B (Llama 3.2 1B ou Qwen3 0.6B) avec un modèle d\'embedding léger (MiniLM-L6-v2 à ~80 Mo) et un vector store en mémoire ou fichier plat. Cela fonctionne — mais uniquement pour de petites collections de documents personnels (moins de ~200 pages).',
-          'Le tableau ci-dessous montre l\'empreinte RAM de chaque composant RAG avec les paramètres minimaux.',
-        ],
+'Avec 2 Go de RAM, le seul pipeline RAG viable utilise un LLM de classe 1B (Llama 3.2 1B ou Qwen3 0.6B) avec un modèle d\'embedding léger (MiniLM-L6-v2 à ~80 Mo) et un vector store en mémoire ou fichier plat. Cela fonctionne — mais uniquement pour de petites collections de documents personnels (moins de ~200 pages).',
+'Le tableau ci-dessous montre l\'empreinte RAM de chaque composant RAG avec les paramètres minimaux.',
+'Cette configuration convient à un Raspberry Pi 4 (variante 2 Go) ou tout appareil basse consommation avec 2 Go de RAM. La qualité de récupération est limitée par les embeddings à 384 dimensions de MiniLM-L6, efficaces pour les passages courts mais dégradés sur les documents multi-pages.'],
         columns: ['Composant', 'Utilisation mémoire', 'Notes'],
         rows: [
           { 'Composant': 'LLM (Llama 3.2 1B Q4_K_M)', 'Utilisation mémoire': '~810 Mo', 'Notes': 'Plus petit modèle instruction-tuned utilisable' },
@@ -272,9 +260,6 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           { 'Composant': 'Vector store (Chroma en mémoire)', 'Utilisation mémoire': '~150 Mo', 'Notes': 'Évolue avec la taille du corpus' },
           { 'Composant': 'Environnement Python + overhead framework', 'Utilisation mémoire': '~300 Mo', 'Notes': 'LangChain ou llama-index minimal' },
           { 'Composant': 'Total minimum', 'Utilisation mémoire': '~1,3–1,5 Go', 'Notes': 'Laisse ~500 Mo pour l\'OS sur un appareil de 2 Go' },
-        ],
-        content2: [
-          'Cette configuration convient à un Raspberry Pi 4 (variante 2 Go) ou tout appareil basse consommation avec 2 Go de RAM. La qualité de récupération est limitée par les embeddings à 384 dimensions de MiniLM-L6, efficaces pour les passages courts mais dégradés sur les documents multi-pages.',
         ],
       },
       body2: {
@@ -287,17 +272,14 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       body3: {
         title: 'Portable avec 2 Go de RAM : ce que l\'OS laisse',
         content: [
-          '<strong>Sur un portable de 2 Go, c\'est le système d\'exploitation, et non la pile RAG, qui décide si cela tient.</strong> Windows 11 exige officiellement au moins 4 Go de RAM ; un portable de 2 Go tourne donc généralement sous une distribution Linux légère ou un Windows plus ancien. Une session Linux en terminal seul laisse l\'essentiel des 2 Go libres ; un bureau avec un navigateur ouvert peut en laisser moins de 1 Go.',
-          'Lancez le pipeline en ligne de commande avec llama.cpp, fermez le navigateur et activez zram ou le swap comme filet de sécurité — le swap évite les plantages mais ralentit fortement la génération.',
-        ],
+'<strong>Sur un portable de 2 Go, c\'est le système d\'exploitation, et non la pile RAG, qui décide si cela tient.</strong> Windows 11 exige officiellement au moins 4 Go de RAM ; un portable de 2 Go tourne donc généralement sous une distribution Linux légère ou un Windows plus ancien. Une session Linux en terminal seul laisse l\'essentiel des 2 Go libres ; un bureau avec un navigateur ouvert peut en laisser moins de 1 Go.',
+'Lancez le pipeline en ligne de commande avec llama.cpp, fermez le navigateur et activez zram ou le swap comme filet de sécurité — le swap évite les plantages mais ralentit fortement la génération.',
+'Qwen3 0.6B (~520 Mo à télécharger dans Ollama, Q4_K_M) économise environ 290 Mo par rapport à Llama 3.2 1B, mais ses réponses sont généralement moins bonnes ; testez-le sur vos propres documents avant de vous y fier.'],
         columns: ['Configuration', 'RAM libre pour RAG', 'Ça tient ?'],
         rows: [
           { 'Configuration': 'Linux, terminal seul', 'RAM libre pour RAG': 'L\'essentiel des 2 Go', 'Ça tient ?': 'Oui : modèle 1B + MiniLM' },
           { 'Configuration': 'Bureau Linux léger', 'RAM libre pour RAG': 'Souvent ~1 Go', 'Ça tient ?': 'Juste : Qwen3 0.6B seul' },
           { 'Configuration': 'Windows 10 ou 11', 'RAM libre pour RAG': 'Moins de 1 Go', 'Ça tient ?': 'Non : appareil 4 Go+' },
-        ],
-        content2: [
-          'Qwen3 0.6B (~520 Mo à télécharger dans Ollama, Q4_K_M) économise environ 290 Mo par rapport à Llama 3.2 1B, mais ses réponses sont généralement moins bonnes ; testez-le sur vos propres documents avant de vous y fier.',
         ],
       },
       faq: {
@@ -336,7 +318,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     seoTitle: '2 GB RAM ノートPCでローカルRAG：動く構成 (2026)',
     metaDescription: '2 GB RAMのノートPCでもLlama 3.2 1B（~810 MB）とMiniLM-L6-v2で~1.3–1.5 GBのローカルRAGが可能。Linuxのターミナル利用が前提。7B+は8 GB必須。',
     publishDate: '2026-05-18',
-    dateModified: '2026-10-17',
+    dateModified: '2026-12-13',
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-04-17',
     quickAnswerTop: {
@@ -355,9 +337,9 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       body1: {
         title: 'はい — ただし最小限のセットアップのみ機能します',
         content: [
-          '2 GB RAMでは、唯一実用的なRAGパイプラインは1BクラスのLLM（Llama 3.2 1BまたはQwen3 0.6B）と軽量な埋め込みモデル（MiniLM-L6-v2、~80 MB）とフラットファイルまたはインメモリベクターストアを組み合わせたものです。これは機能します — ただし小規模な個人ドキュメントセット（~200ページ未満）限定です。',
-          '以下の表は最小限の設定における各RAGコンポーネントのRAM使用量を示しています。',
-        ],
+'2 GB RAMでは、唯一実用的なRAGパイプラインは1BクラスのLLM（Llama 3.2 1BまたはQwen3 0.6B）と軽量な埋め込みモデル（MiniLM-L6-v2、~80 MB）とフラットファイルまたはインメモリベクターストアを組み合わせたものです。これは機能します — ただし小規模な個人ドキュメントセット（~200ページ未満）限定です。',
+'以下の表は最小限の設定における各RAGコンポーネントのRAM使用量を示しています。',
+'この構成はRaspberry Pi 4（2 GB版）または2 GB RAMを持つ省電力デバイスに適しています。MiniLM-L6の384次元Embeddingsによる検索品質は短いパッセージのマッチングには効果的ですが、複数ページにわたるドキュメントでは低下します。'],
         columns: ['コンポーネント', 'メモリ使用量', '備考'],
         rows: [
           { 'コンポーネント': 'LLM（Llama 3.2 1B Q4_K_M）', 'メモリ使用量': '~810 MB', '備考': '最小の実用的なinstruction-tunedモデル' },
@@ -365,9 +347,6 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           { 'コンポーネント': 'ベクターストア（Chroma in-memory）', 'メモリ使用量': '~150 MB', '備考': 'コーパスサイズに合わせてスケール' },
           { 'コンポーネント': 'Pythonランタイム + フレームワークオーバーヘッド', 'メモリ使用量': '~300 MB', '備考': 'LangChainまたは最小限のllama-index' },
           { 'コンポーネント': '合計最小値', 'メモリ使用量': '~1.3–1.5 GB', '備考': '2 GBデバイスのOSに~500 MBを残す' },
-        ],
-        content2: [
-          'この構成はRaspberry Pi 4（2 GB版）または2 GB RAMを持つ省電力デバイスに適しています。MiniLM-L6の384次元Embeddingsによる検索品質は短いパッセージのマッチングには効果的ですが、複数ページにわたるドキュメントでは低下します。',
         ],
       },
       body2: {
@@ -380,17 +359,14 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       body3: {
         title: '2 GB RAMのノートPC：OSが残すメモリ',
         content: [
-          '<strong>2 GBのノートPCでは、RAGスタックではなくOSが収まるかどうかを決めます。</strong> Windows 11は公式に4 GB以上のRAMを要求するため、2 GBのノートPCでは通常、軽量Linuxディストリビューションか古いWindowsを使います。ターミナルのみのLinuxなら2 GBの大半が空き、ブラウザを開いたデスクトップでは1 GB未満になることがあります。',
-          'llama.cppでコマンドラインからパイプラインを実行し、ブラウザを閉じ、保険としてzramまたはスワップを有効にしてください。スワップはクラッシュを防ぎますが、生成は非常に遅くなります。',
-        ],
+'<strong>2 GBのノートPCでは、RAGスタックではなくOSが収まるかどうかを決めます。</strong> Windows 11は公式に4 GB以上のRAMを要求するため、2 GBのノートPCでは通常、軽量Linuxディストリビューションか古いWindowsを使います。ターミナルのみのLinuxなら2 GBの大半が空き、ブラウザを開いたデスクトップでは1 GB未満になることがあります。',
+'llama.cppでコマンドラインからパイプラインを実行し、ブラウザを閉じ、保険としてzramまたはスワップを有効にしてください。スワップはクラッシュを防ぎますが、生成は非常に遅くなります。',
+'Qwen3 0.6B（Ollamaで約520 MBのダウンロード、Q4_K_M）はLlama 3.2 1Bより約290 MB節約できますが、回答品質は一般に劣るため、自分のドキュメントで試してから使ってください。'],
         columns: ['ノートPCの構成', 'RAG用の空きRAM', '収まる？'],
         rows: [
           { 'ノートPCの構成': 'Linux（ターミナルのみ）', 'RAG用の空きRAM': '2 GBの大半', '収まる？': '可：1Bモデル + MiniLM' },
           { 'ノートPCの構成': '軽量Linuxデスクトップ', 'RAG用の空きRAM': '多くは~1 GB', '収まる？': '厳しい：Qwen3 0.6Bのみ' },
           { 'ノートPCの構成': 'Windows 10/11', 'RAG用の空きRAM': '1 GB未満', '収まる？': '不可：4 GB以上の端末へ' },
-        ],
-        content2: [
-          'Qwen3 0.6B（Ollamaで約520 MBのダウンロード、Q4_K_M）はLlama 3.2 1Bより約290 MB節約できますが、回答品質は一般に劣るため、自分のドキュメントで試してから使ってください。',
         ],
       },
       faq: {
@@ -429,7 +405,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     seoTitle: 'RAG local em notebook com 2 GB de RAM: o que cabe (2026)',
     metaDescription: 'RAG local em notebook com 2 GB de RAM funciona com Llama 3.2 1B (~810 MB) e MiniLM-L6-v2 em ~1,3–1,5 GB. Requer Linux no terminal; 7B+ exige 8 GB.',
     publishDate: '2026-05-18',
-    dateModified: '2026-10-17',
+    dateModified: '2026-12-13',
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-04-17',
     quickAnswerTop: {
@@ -448,9 +424,9 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       body1: {
         title: 'Sim — Mas Apenas as Configurações Mínimas Funcionam',
         content: [
-          'Com 2 GB de RAM, o único pipeline RAG viável usa um LLM da classe 1B (Llama 3.2 1B ou Qwen3 0.6B) com um modelo de embeddings leve (MiniLM-L6-v2 a ~80 MB) e um vector store em memória ou arquivo plano. Isso funciona — mas apenas para conjuntos pequenos de documentos pessoais (menos de ~200 páginas).',
-          'A tabela abaixo mostra o uso de RAM de cada componente RAG na configuração mínima viável.',
-        ],
+'Com 2 GB de RAM, o único pipeline RAG viável usa um LLM da classe 1B (Llama 3.2 1B ou Qwen3 0.6B) com um modelo de embeddings leve (MiniLM-L6-v2 a ~80 MB) e um vector store em memória ou arquivo plano. Isso funciona — mas apenas para conjuntos pequenos de documentos pessoais (menos de ~200 páginas).',
+'A tabela abaixo mostra o uso de RAM de cada componente RAG na configuração mínima viável.',
+'Essa configuração cabe em um Raspberry Pi 4 (variante de 2 GB) ou qualquer dispositivo de baixo consumo com 2 GB de RAM. A qualidade da recuperação é limitada pelos embeddings de 384 dimensões do MiniLM-L6, eficazes para passagens curtas mas que degradam em documentos de várias páginas.'],
         columns: ['Componente', 'Uso de memória', 'Notas'],
         rows: [
           { 'Componente': 'LLM (Llama 3.2 1B Q4_K_M)', 'Uso de memória': '~810 MB', 'Notas': 'O menor modelo instruction-tuned utilizável' },
@@ -458,9 +434,6 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           { 'Componente': 'Vector store (Chroma em memória)', 'Uso de memória': '~150 MB', 'Notas': 'Escala com o tamanho do corpus' },
           { 'Componente': 'Runtime Python + overhead do framework', 'Uso de memória': '~300 MB', 'Notas': 'LangChain ou llama-index mínimo' },
           { 'Componente': 'Total mínimo', 'Uso de memória': '~1,3–1,5 GB', 'Notas': 'Deixa ~500 MB para o SO em um dispositivo de 2 GB' },
-        ],
-        content2: [
-          'Essa configuração cabe em um Raspberry Pi 4 (variante de 2 GB) ou qualquer dispositivo de baixo consumo com 2 GB de RAM. A qualidade da recuperação é limitada pelos embeddings de 384 dimensões do MiniLM-L6, eficazes para passagens curtas mas que degradam em documentos de várias páginas.',
         ],
       },
       body2: {
@@ -473,17 +446,14 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       body3: {
         title: 'Notebook com 2 GB de RAM: o que o SO deixa livre',
         content: [
-          '<strong>Em um notebook de 2 GB, o sistema operacional, e não a stack de RAG, decide se cabe.</strong> O Windows 11 exige oficialmente pelo menos 4 GB de RAM; por isso, um notebook de 2 GB costuma rodar uma distribuição Linux leve ou um Windows mais antigo. Uma sessão Linux só com terminal deixa a maior parte dos 2 GB livre; um desktop com navegador aberto pode deixar menos de 1 GB.',
-          'Execute o pipeline pela linha de comando com llama.cpp, feche o navegador e ative zram ou swap como rede de segurança — o swap evita travamentos, mas deixa a geração muito lenta.',
-        ],
+'<strong>Em um notebook de 2 GB, o sistema operacional, e não a stack de RAG, decide se cabe.</strong> O Windows 11 exige oficialmente pelo menos 4 GB de RAM; por isso, um notebook de 2 GB costuma rodar uma distribuição Linux leve ou um Windows mais antigo. Uma sessão Linux só com terminal deixa a maior parte dos 2 GB livre; um desktop com navegador aberto pode deixar menos de 1 GB.',
+'Execute o pipeline pela linha de comando com llama.cpp, feche o navegador e ative zram ou swap como rede de segurança — o swap evita travamentos, mas deixa a geração muito lenta.',
+'O Qwen3 0.6B (~520 MB de download no Ollama, Q4_K_M) economiza cerca de 290 MB em relação ao Llama 3.2 1B, mas as respostas costumam ser mais fracas; teste com seus próprios documentos antes de confiar nele.'],
         columns: ['Config. do notebook', 'RAM livre para RAG', 'Cabe?'],
         rows: [
           { 'Config. do notebook': 'Linux, só terminal', 'RAM livre para RAG': 'Maior parte dos 2 GB', 'Cabe?': 'Sim: modelo 1B + MiniLM' },
           { 'Config. do notebook': 'Desktop Linux leve', 'RAM livre para RAG': 'Geralmente ~1 GB', 'Cabe?': 'Apertado: só Qwen3 0.6B' },
           { 'Config. do notebook': 'Windows 10 ou 11', 'RAM livre para RAG': 'Menos de 1 GB', 'Cabe?': 'Não: use aparelho com 4 GB+' },
-        ],
-        content2: [
-          'O Qwen3 0.6B (~520 MB de download no Ollama, Q4_K_M) economiza cerca de 290 MB em relação ao Llama 3.2 1B, mas as respostas costumam ser mais fracas; teste com seus próprios documentos antes de confiar nele.',
         ],
       },
       faq: {
@@ -522,7 +492,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     seoTitle: 'RAG local en un portátil con 2 GB de RAM: qué cabe (2026)',
     metaDescription: 'El RAG local en un portátil con 2 GB de RAM funciona con Llama 3.2 1B (~810 MB) y MiniLM-L6-v2 en ~1,3–1,5 GB. Requiere Linux en terminal; 7B+ necesita 8 GB.',
     publishDate: '2026-05-18',
-    dateModified: '2026-10-17',
+    dateModified: '2026-12-13',
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-04-17',
     quickAnswerTop: {
@@ -541,9 +511,9 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       body1: {
         title: 'Sí — Pero Solo las Configuraciones Mínimas Funcionan',
         content: [
-          'Con 2 GB de RAM, el único pipeline RAG viable usa un LLM de clase 1B (Llama 3.2 1B o Qwen3 0.6B) con un modelo de embeddings ligero (MiniLM-L6-v2 a ~80 MB) y un vector store en memoria o archivo plano. Esto funciona — pero solo para conjuntos pequeños de documentos personales (menos de ~200 páginas).',
-          'La tabla siguiente muestra el uso de RAM de cada componente RAG con la configuración mínima viable.',
-        ],
+'Con 2 GB de RAM, el único pipeline RAG viable usa un LLM de clase 1B (Llama 3.2 1B o Qwen3 0.6B) con un modelo de embeddings ligero (MiniLM-L6-v2 a ~80 MB) y un vector store en memoria o archivo plano. Esto funciona — pero solo para conjuntos pequeños de documentos personales (menos de ~200 páginas).',
+'La tabla siguiente muestra el uso de RAM de cada componente RAG con la configuración mínima viable.',
+'Esta configuración cabe en una Raspberry Pi 4 (variante de 2 GB) o cualquier dispositivo de bajo consumo con 2 GB de RAM. La calidad de recuperación está limitada por los embeddings de 384 dimensiones de MiniLM-L6, efectivos para pasajes cortos pero que se degradan en documentos de varias páginas.'],
         columns: ['Componente', 'Uso de memoria', 'Notas'],
         rows: [
           { 'Componente': 'LLM (Llama 3.2 1B Q4_K_M)', 'Uso de memoria': '~810 MB', 'Notas': 'El modelo instruction-tuned más pequeño utilizable' },
@@ -551,9 +521,6 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           { 'Componente': 'Vector store (Chroma en memoria)', 'Uso de memoria': '~150 MB', 'Notas': 'Escala con el tamaño del corpus' },
           { 'Componente': 'Runtime de Python + overhead del framework', 'Uso de memoria': '~300 MB', 'Notas': 'LangChain o llama-index mínimo' },
           { 'Componente': 'Total mínimo', 'Uso de memoria': '~1.3–1.5 GB', 'Notas': 'Deja ~500 MB para el SO en un dispositivo de 2 GB' },
-        ],
-        content2: [
-          'Esta configuración cabe en una Raspberry Pi 4 (variante de 2 GB) o cualquier dispositivo de bajo consumo con 2 GB de RAM. La calidad de recuperación está limitada por los embeddings de 384 dimensiones de MiniLM-L6, efectivos para pasajes cortos pero que se degradan en documentos de varias páginas.',
         ],
       },
       body2: {
@@ -566,17 +533,14 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       body3: {
         title: 'Portátil con 2 GB de RAM: lo que deja el SO',
         content: [
-          '<strong>En un portátil de 2 GB, el sistema operativo, y no la pila RAG, decide si cabe.</strong> Windows 11 exige oficialmente al menos 4 GB de RAM, así que un portátil de 2 GB suele usar una distribución Linux ligera o un Windows más antiguo. Una sesión Linux solo con terminal deja libre la mayor parte de los 2 GB; un escritorio con el navegador abierto puede dejar menos de 1 GB.',
-          'Ejecuta el pipeline desde la línea de comandos con llama.cpp, cierra el navegador y activa zram o swap como red de seguridad: el swap evita cierres inesperados, pero hace la generación muy lenta.',
-        ],
+'<strong>En un portátil de 2 GB, el sistema operativo, y no la pila RAG, decide si cabe.</strong> Windows 11 exige oficialmente al menos 4 GB de RAM, así que un portátil de 2 GB suele usar una distribución Linux ligera o un Windows más antiguo. Una sesión Linux solo con terminal deja libre la mayor parte de los 2 GB; un escritorio con el navegador abierto puede dejar menos de 1 GB.',
+'Ejecuta el pipeline desde la línea de comandos con llama.cpp, cierra el navegador y activa zram o swap como red de seguridad: el swap evita cierres inesperados, pero hace la generación muy lenta.',
+'Qwen3 0.6B (~520 MB de descarga en Ollama, Q4_K_M) ahorra unos 290 MB frente a Llama 3.2 1B, pero sus respuestas suelen ser más débiles; pruébalo con tus propios documentos antes de confiar en él.'],
         columns: ['Configuración', 'RAM libre para RAG', '¿Cabe?'],
         rows: [
           { 'Configuración': 'Linux, solo terminal', 'RAM libre para RAG': 'Casi todos los 2 GB', '¿Cabe?': 'Sí: modelo 1B + MiniLM' },
           { 'Configuración': 'Escritorio Linux ligero', 'RAM libre para RAG': 'A menudo ~1 GB', '¿Cabe?': 'Justo: solo Qwen3 0.6B' },
           { 'Configuración': 'Windows 10 u 11', 'RAM libre para RAG': 'Menos de 1 GB', '¿Cabe?': 'No: usa equipo con 4 GB+' },
-        ],
-        content2: [
-          'Qwen3 0.6B (~520 MB de descarga en Ollama, Q4_K_M) ahorra unos 290 MB frente a Llama 3.2 1B, pero sus respuestas suelen ser más débiles; pruébalo con tus propios documentos antes de confiar en él.',
         ],
       },
       faq: {
@@ -615,7 +579,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     seoTitle: '2 GB 内存笔记本本地 RAG：能装下什么 (2026)',
     metaDescription: '2 GB 内存笔记本可用 Llama 3.2 1B（~810 MB）与 MiniLM-L6-v2 运行本地 RAG（~1.3–1.5 GB）。需 Linux 终端环境；7B+ 需 8 GB。',
     publishDate: '2026-05-18',
-    dateModified: '2026-10-17',
+    dateModified: '2026-12-13',
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-04-17',
     quickAnswerTop: {
@@ -634,9 +598,9 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       body1: {
         title: '可以 — 但只有最小配置能正常工作',
         content: [
-          '在 2 GB 内存下，唯一可行的 RAG 管道是使用 1B 级 LLM（Llama 3.2 1B 或 Qwen3 0.6B）配合轻量级嵌入模型（MiniLM-L6-v2，~80 MB）和文件或内存向量数据库。这可行——但仅适用于小型个人文档集（~200 页以下）。',
-          '下表显示了最小可行设置下每个 RAG 组件的内存占用。',
-        ],
+'在 2 GB 内存下，唯一可行的 RAG 管道是使用 1B 级 LLM（Llama 3.2 1B 或 Qwen3 0.6B）配合轻量级嵌入模型（MiniLM-L6-v2，~80 MB）和文件或内存向量数据库。这可行——但仅适用于小型个人文档集（~200 页以下）。',
+'下表显示了最小可行设置下每个 RAG 组件的内存占用。',
+'该配置适用于 Raspberry Pi 4（2 GB 版本）或任何拥有 2 GB 内存的低功耗设备。检索质量受限于 MiniLM-L6 的 384 维 Embeddings，对短段落匹配有效，但在多页文档上效果下降。'],
         columns: ['组件', '内存占用', '说明'],
         rows: [
           { '组件': 'LLM（Llama 3.2 1B Q4_K_M）', '内存占用': '~810 MB', '说明': '最小可用的 instruction-tuned 模型' },
@@ -644,9 +608,6 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           { '组件': '向量数据库（Chroma 内存模式）', '内存占用': '~150 MB', '说明': '随语料库大小增长' },
           { '组件': 'Python 运行时 + 框架开销', '内存占用': '~300 MB', '说明': 'LangChain 或精简版 llama-index' },
           { '组件': '总最低要求', '内存占用': '~1.3–1.5 GB', '说明': '2 GB 设备上为系统保留 ~500 MB' },
-        ],
-        content2: [
-          '该配置适用于 Raspberry Pi 4（2 GB 版本）或任何拥有 2 GB 内存的低功耗设备。检索质量受限于 MiniLM-L6 的 384 维 Embeddings，对短段落匹配有效，但在多页文档上效果下降。',
         ],
       },
       body2: {
@@ -659,17 +620,14 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       body3: {
         title: '2 GB 内存笔记本：操作系统留给你多少',
         content: [
-          '<strong>在 2 GB 笔记本上，能否装下取决于操作系统，而不是 RAG 组件。</strong> Windows 11 官方要求至少 4 GB 内存，因此 2 GB 笔记本通常运行轻量 Linux 发行版或较旧的 Windows。仅用终端的 Linux 会话能让大部分 2 GB 保持空闲；打开浏览器的桌面环境可能只剩不到 1 GB。',
-          '请用 llama.cpp 在命令行运行管道，关闭浏览器，并启用 zram 或交换分区作为保险——交换能避免崩溃，但会让生成变得非常慢。',
-        ],
+'<strong>在 2 GB 笔记本上，能否装下取决于操作系统，而不是 RAG 组件。</strong> Windows 11 官方要求至少 4 GB 内存，因此 2 GB 笔记本通常运行轻量 Linux 发行版或较旧的 Windows。仅用终端的 Linux 会话能让大部分 2 GB 保持空闲；打开浏览器的桌面环境可能只剩不到 1 GB。',
+'请用 llama.cpp 在命令行运行管道，关闭浏览器，并启用 zram 或交换分区作为保险——交换能避免崩溃，但会让生成变得非常慢。',
+'Qwen3 0.6B（Ollama 下载约 520 MB，Q4_K_M）比 Llama 3.2 1B 少占约 290 MB，但回答质量通常较弱；请先用自己的文档测试再依赖它。'],
         columns: ['笔记本配置', '可用于 RAG 的内存', '装得下吗？'],
         rows: [
           { '笔记本配置': 'Linux，仅终端', '可用于 RAG 的内存': '大部分 2 GB', '装得下吗？': '可以：1B 模型 + MiniLM' },
           { '笔记本配置': '轻量 Linux 桌面', '可用于 RAG 的内存': '通常约 1 GB', '装得下吗？': '紧张：仅 Qwen3 0.6B' },
           { '笔记本配置': 'Windows 10 或 11', '可用于 RAG 的内存': '不足 1 GB', '装得下吗？': '不行：换 4 GB+ 设备' },
-        ],
-        content2: [
-          'Qwen3 0.6B（Ollama 下载约 520 MB，Q4_K_M）比 Llama 3.2 1B 少占约 290 MB，但回答质量通常较弱；请先用自己的文档测试再依赖它。',
         ],
       },
       faq: {
@@ -708,7 +666,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     seoTitle: 'RAG محلي على لابتوب بذاكرة 2 GB: ما الذي يعمل (2026)',
     metaDescription: 'يعمل RAG محلي على لابتوب بذاكرة 2 GB باستخدام Llama 3.2 1B (~810 MB) وMiniLM-L6-v2 بإجمالي ~1.3-1.5 GB. يتطلب Linux عبر الطرفية؛ نماذج 7B+ تحتاج 8 GB.',
     publishDate: '2026-05-18',
-    dateModified: '2026-10-17',
+    dateModified: '2026-12-13',
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-04-17',
     quickAnswerTop: {
@@ -727,9 +685,9 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       body1: {
         title: 'نعم — لكن فقط الإعدادات الدنيا تعمل',
         content: [
-          'على 2 GB RAM، الأنبوب الوحيد الصالح لـ RAG يستخدم نموذج LLM من فئة 1B (Llama 3.2 1B أو Qwen3 0.6B) مع نموذج تضمين خفيف (MiniLM-L6-v2 بحجم ~80 MB) ومخزن متجهات في الذاكرة أو ملف مسطّح. هذا يعمل — لكن فقط لمجموعات الوثائق الشخصية الصغيرة (أقل من ~200 صفحة).',
-          'يوضّح الجدول أدناه استخدام الذاكرة لكل مكوّن من مكوّنات RAG في الإعدادات الدنيا.',
-        ],
+'على 2 GB RAM، الأنبوب الوحيد الصالح لـ RAG يستخدم نموذج LLM من فئة 1B (Llama 3.2 1B أو Qwen3 0.6B) مع نموذج تضمين خفيف (MiniLM-L6-v2 بحجم ~80 MB) ومخزن متجهات في الذاكرة أو ملف مسطّح. هذا يعمل — لكن فقط لمجموعات الوثائق الشخصية الصغيرة (أقل من ~200 صفحة).',
+'يوضّح الجدول أدناه استخدام الذاكرة لكل مكوّن من مكوّنات RAG في الإعدادات الدنيا.',
+'يتناسب هذا الإعداد مع Raspberry Pi 4 (الإصدار 2 GB) أو أي جهاز منخفض الاستهلاك بذاكرة 2 GB. تُقيَّد جودة الاسترجاع بتضمينات MiniLM-L6 ذات الأبعاد 384، وهي فعّالة لمطابقة الفقرات القصيرة لكنها تتراجع مع الوثائق المتعددة الصفحات.'],
         columns: ['المكوّن', 'استخدام الذاكرة', 'ملاحظات'],
         rows: [
           { 'المكوّن': 'نموذج LLM (Llama 3.2 1B Q4_K_M)', 'استخدام الذاكرة': '~810 MB', 'ملاحظات': 'أصغر نموذج instruction-tuned صالح للاستخدام' },
@@ -737,9 +695,6 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           { 'المكوّن': 'مخزن المتجهات (Chroma في الذاكرة)', 'استخدام الذاكرة': '~150 MB', 'ملاحظات': 'يتوسّع مع حجم المجموعة' },
           { 'المكوّن': 'وقت تشغيل Python + عبء الإطار', 'استخدام الذاكرة': '~300 MB', 'ملاحظات': 'LangChain أو llama-index المبسّط' },
           { 'المكوّن': 'الحدّ الأدنى الإجمالي', 'استخدام الذاكرة': '~1.3-1.5 GB', 'ملاحظات': 'يترك ~500 MB لنظام التشغيل على جهاز 2 GB' },
-        ],
-        content2: [
-          'يتناسب هذا الإعداد مع Raspberry Pi 4 (الإصدار 2 GB) أو أي جهاز منخفض الاستهلاك بذاكرة 2 GB. تُقيَّد جودة الاسترجاع بتضمينات MiniLM-L6 ذات الأبعاد 384، وهي فعّالة لمطابقة الفقرات القصيرة لكنها تتراجع مع الوثائق المتعددة الصفحات.',
         ],
       },
       body2: {
@@ -752,17 +707,14 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       body3: {
         title: 'لابتوب بذاكرة 2 GB: ما الذي يتركه نظام التشغيل',
         content: [
-          '<strong>على لابتوب بذاكرة 2 GB، نظام التشغيل — وليس مكدّس RAG — هو الذي يحدد ما إذا كان الأمر ممكنًا.</strong> يتطلب Windows 11 رسميًا 4 GB من الذاكرة على الأقل، لذا يعمل لابتوب 2 GB عادةً بتوزيعة Linux خفيفة أو إصدار Windows أقدم. جلسة Linux عبر الطرفية فقط تترك معظم الـ 2 GB فارغة، أما سطح مكتب مع متصفح مفتوح فقد يترك أقل من 1 GB.',
-          'شغّل الأنبوب من سطر الأوامر باستخدام llama.cpp، وأغلق المتصفح، وفعّل zram أو مساحة التبادل كشبكة أمان — التبادل يمنع الانهيار لكنه يجعل التوليد بطيئًا جدًا.',
-        ],
+'<strong>على لابتوب بذاكرة 2 GB، نظام التشغيل — وليس مكدّس RAG — هو الذي يحدد ما إذا كان الأمر ممكنًا.</strong> يتطلب Windows 11 رسميًا 4 GB من الذاكرة على الأقل، لذا يعمل لابتوب 2 GB عادةً بتوزيعة Linux خفيفة أو إصدار Windows أقدم. جلسة Linux عبر الطرفية فقط تترك معظم الـ 2 GB فارغة، أما سطح مكتب مع متصفح مفتوح فقد يترك أقل من 1 GB.',
+'شغّل الأنبوب من سطر الأوامر باستخدام llama.cpp، وأغلق المتصفح، وفعّل zram أو مساحة التبادل كشبكة أمان — التبادل يمنع الانهيار لكنه يجعل التوليد بطيئًا جدًا.',
+'يوفّر Qwen3 0.6B (تنزيل ~520 MB في Ollama، Q4_K_M) نحو 290 MB مقارنةً بـ Llama 3.2 1B، لكن إجاباته عادةً أضعف؛ جرّبه على وثائقك قبل الاعتماد عليه.'],
         columns: ['إعداد اللابتوب', 'الذاكرة المتبقية لـ RAG', 'هل يناسب؟'],
         rows: [
           { 'إعداد اللابتوب': 'Linux، طرفية فقط', 'الذاكرة المتبقية لـ RAG': 'معظم الـ 2 GB', 'هل يناسب؟': 'نعم: نموذج 1B + MiniLM' },
           { 'إعداد اللابتوب': 'سطح مكتب Linux خفيف', 'الذاكرة المتبقية لـ RAG': 'غالبًا ~1 GB', 'هل يناسب؟': 'ضيق: Qwen3 0.6B فقط' },
           { 'إعداد اللابتوب': 'Windows 10 أو 11', 'الذاكرة المتبقية لـ RAG': 'أقل من 1 GB', 'هل يناسب؟': 'لا: استخدم جهازًا بسعة 4 GB+' },
-        ],
-        content2: [
-          'يوفّر Qwen3 0.6B (تنزيل ~520 MB في Ollama، Q4_K_M) نحو 290 MB مقارنةً بـ Llama 3.2 1B، لكن إجاباته عادةً أضعف؛ جرّبه على وثائقك قبل الاعتماد عليه.',
         ],
       },
       faq: {
@@ -801,7 +753,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     seoTitle: '2 GB RAM 노트북 로컬 RAG: 가능한 구성 (2026)',
     metaDescription: '2 GB RAM 노트북에서도 Llama 3.2 1B(~810 MB)와 MiniLM-L6-v2로 로컬 RAG가 가능합니다(~1.3-1.5 GB). Linux 터미널 환경 필요, 7B+는 8 GB 필요.',
     publishDate: '2026-05-18',
-    dateModified: '2026-10-17',
+    dateModified: '2026-12-13',
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-04-17',
     targetKeywords: [
@@ -856,9 +808,9 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       body1: {
         title: '예 — 최소 구성만 동작합니다',
         content: [
-          '2 GB RAM에서 유일하게 실용적인 RAG 파이프라인은 1B급 LLM(Llama 3.2 1B 또는 Qwen3 0.6B)과 경량 임베딩 모델(MiniLM-L6-v2, ~80 MB), 플랫 파일 또는 인메모리 벡터 스토어를 사용합니다. 이 구성은 동작하지만 소규모 개인 문서 세트(~200페이지 미만)에만 적합합니다.',
-          '아래 표는 최소 실행 가능 설정에서 각 RAG 구성 요소의 메모리 사용량을 보여줍니다.',
-        ],
+'2 GB RAM에서 유일하게 실용적인 RAG 파이프라인은 1B급 LLM(Llama 3.2 1B 또는 Qwen3 0.6B)과 경량 임베딩 모델(MiniLM-L6-v2, ~80 MB), 플랫 파일 또는 인메모리 벡터 스토어를 사용합니다. 이 구성은 동작하지만 소규모 개인 문서 세트(~200페이지 미만)에만 적합합니다.',
+'아래 표는 최소 실행 가능 설정에서 각 RAG 구성 요소의 메모리 사용량을 보여줍니다.',
+'이 구성은 Raspberry Pi 4(2 GB 모델) 또는 2 GB RAM을 갖춘 저전력 장치에서 실행됩니다. 검색 품질은 MiniLM-L6의 384차원 임베딩에 의해 제한되며, 짧은 문단 매칭에는 효과적이지만 다중 페이지 문서에서는 성능이 저하됩니다.'],
         columns: ['구성 요소', '메모리 사용량', '비고'],
         rows: [
           { '구성 요소': 'LLM (Llama 3.2 1B Q4_K_M)', '메모리 사용량': '~810 MB', '비고': '사용 가능한 가장 작은 instruction-tuned 모델' },
@@ -866,9 +818,6 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           { '구성 요소': '벡터 스토어 (Chroma 인메모리)', '메모리 사용량': '~150 MB', '비고': '코퍼스 크기에 따라 확장됨' },
           { '구성 요소': 'Python 런타임 + 프레임워크 오버헤드', '메모리 사용량': '~300 MB', '비고': 'LangChain 또는 최소 llama-index' },
           { '구성 요소': '최소 합계', '메모리 사용량': '~1.3-1.5 GB', '비고': '2 GB 장치에서 OS에 ~500 MB 여유' },
-        ],
-        content2: [
-          '이 구성은 Raspberry Pi 4(2 GB 모델) 또는 2 GB RAM을 갖춘 저전력 장치에서 실행됩니다. 검색 품질은 MiniLM-L6의 384차원 임베딩에 의해 제한되며, 짧은 문단 매칭에는 효과적이지만 다중 페이지 문서에서는 성능이 저하됩니다.',
         ],
       },
       body2: {
@@ -881,17 +830,14 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       body3: {
         title: '2 GB RAM 노트북: OS가 남기는 메모리',
         content: [
-          '<strong>2 GB 노트북에서는 RAG 스택이 아니라 운영체제가 들어맞는지를 결정합니다.</strong> Windows 11은 공식적으로 최소 4 GB RAM을 요구하므로, 2 GB 노트북은 보통 경량 Linux 배포판이나 이전 Windows를 사용합니다. 터미널만 쓰는 Linux 세션은 2 GB 대부분을 비워 두지만, 브라우저를 연 데스크톱은 1 GB 미만이 남을 수 있습니다.',
-          'llama.cpp로 명령줄에서 파이프라인을 실행하고, 브라우저를 닫고, 안전망으로 zram 또는 스왑을 켜십시오. 스왑은 충돌을 막지만 생성 속도를 크게 떨어뜨립니다.',
-        ],
+'<strong>2 GB 노트북에서는 RAG 스택이 아니라 운영체제가 들어맞는지를 결정합니다.</strong> Windows 11은 공식적으로 최소 4 GB RAM을 요구하므로, 2 GB 노트북은 보통 경량 Linux 배포판이나 이전 Windows를 사용합니다. 터미널만 쓰는 Linux 세션은 2 GB 대부분을 비워 두지만, 브라우저를 연 데스크톱은 1 GB 미만이 남을 수 있습니다.',
+'llama.cpp로 명령줄에서 파이프라인을 실행하고, 브라우저를 닫고, 안전망으로 zram 또는 스왑을 켜십시오. 스왑은 충돌을 막지만 생성 속도를 크게 떨어뜨립니다.',
+'Qwen3 0.6B(Ollama 다운로드 ~520 MB, Q4_K_M)는 Llama 3.2 1B보다 약 290 MB를 절약하지만 답변 품질은 대체로 떨어지므로, 의존하기 전에 직접 가진 문서로 테스트하십시오.'],
         columns: ['노트북 구성', 'RAG용 여유 RAM', '들어가나요?'],
         rows: [
           { '노트북 구성': 'Linux, 터미널만', 'RAG용 여유 RAM': '2 GB 대부분', '들어가나요?': '예: 1B 모델 + MiniLM' },
           { '노트북 구성': '경량 Linux 데스크톱', 'RAG용 여유 RAM': '대개 ~1 GB', '들어가나요?': '빠듯함: Qwen3 0.6B만' },
           { '노트북 구성': 'Windows 10 또는 11', 'RAG용 여유 RAM': '1 GB 미만', '들어가나요?': '아니요: 4 GB+ 기기 사용' },
-        ],
-        content2: [
-          'Qwen3 0.6B(Ollama 다운로드 ~520 MB, Q4_K_M)는 Llama 3.2 1B보다 약 290 MB를 절약하지만 답변 품질은 대체로 떨어지므로, 의존하기 전에 직접 가진 문서로 테스트하십시오.',
         ],
       },
       faq: {

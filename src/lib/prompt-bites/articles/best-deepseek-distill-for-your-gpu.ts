@@ -78,13 +78,14 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           { 'GPU (VRAM)': 'RTX 4090 24GB', 'Best Distill': 'DeepSeek-R1-Distill-Qwen-32B', 'Ollama Command': 'ollama run deepseek-r1:32b', 'Expected tok/s': '~30–40' },
           { 'GPU (VRAM)': 'Dual-GPU / 48 GB', 'Best Distill': 'DeepSeek-R1-Distill-Llama-70B', 'Ollama Command': 'ollama run deepseek-r1:70b', 'Expected tok/s': '~12–18' },
         ],
-        note: 'Tags and sizes checked against the [Ollama model page](https://ollama.com/library/deepseek-r1): `deepseek-r1:8b` is DeepSeek-R1-0528-Qwen3-8B (5.2 GB); 14b is 9.0 GB, 32b is 20 GB, 70b is 43 GB. The 32B is the largest tag that fits a 24 GB card; on 12 or 16 GB it spills into system RAM.',
         affiliateLinks: [
           { productName: 'NVIDIA RTX 3060 12GB', productCategory: 'GPU', label: 'RTX 3060 12GB on Amazon (product link · disclosed)', url: 'https://www.amazon.com/s?k=RTX+3060+12GB' },
           { productName: 'NVIDIA RTX 4060 Ti 16GB', productCategory: 'GPU', label: 'RTX 4060 Ti 16GB on Amazon (product link · disclosed)', url: 'https://www.amazon.com/s?k=RTX+4060+Ti+16GB' },
           { productName: 'NVIDIA RTX 4070', productCategory: 'GPU', label: 'RTX 4070 on Amazon (product link · disclosed)', url: 'https://www.amazon.com/s?k=RTX+4070' },
           { productName: 'NVIDIA RTX 4090 24GB', productCategory: 'GPU', label: 'RTX 4090 24GB on Amazon (product link · disclosed)', url: 'https://www.amazon.com/s?k=RTX+4090+24GB' },
         ],
+        callouts: [
+{ type: 'note', text: 'Tags and sizes checked against the <a href="https://ollama.com/library/deepseek-r1" class="text-primary hover:underline">Ollama model page</a>: <code>deepseek-r1:8b</code> is DeepSeek-R1-0528-Qwen3-8B (5.2 GB); 14b is 9.0 GB, 32b is 20 GB, 70b is 43 GB. The 32B is the largest tag that fits a 24 GB card; on 12 or 16 GB it spills into system RAM.' }],
       },
       howToRead: {
         id: 'how-to-read',
@@ -204,13 +205,14 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           { 'GPU (VRAM)': 'RTX 4090 24GB', 'Beste Distill': 'DeepSeek-R1-Distill-Qwen-32B', 'Ollama-Befehl': 'ollama run deepseek-r1:32b', 'Erwartete tok/s': '~30–40' },
           { 'GPU (VRAM)': 'Dual-GPU / 48 GB', 'Beste Distill': 'DeepSeek-R1-Distill-Llama-70B', 'Ollama-Befehl': 'ollama run deepseek-r1:70b', 'Erwartete tok/s': '~12–18' },
         ],
-        note: 'Tags und Größen wurden anhand der [Ollama-Modellseite](https://ollama.com/library/deepseek-r1) geprüft: `deepseek-r1:8b` ist DeepSeek-R1-0528-Qwen3-8B (5.2 GB); 14b hat 9.0 GB, 32b 20 GB, 70b 43 GB. Die 32B ist der größte Tag, der auf eine 24-GB-Karte passt; auf 12 oder 16 GB läuft sie in den System-RAM über.',
         affiliateLinks: [
           { productName: 'NVIDIA RTX 3060 12GB', productCategory: 'GPU', label: 'RTX 3060 12GB bei Amazon (Produktlink · gekennzeichnet)', url: 'https://www.amazon.com/s?k=RTX+3060+12GB' },
           { productName: 'NVIDIA RTX 4060 Ti 16GB', productCategory: 'GPU', label: 'RTX 4060 Ti 16GB bei Amazon (Produktlink · gekennzeichnet)', url: 'https://www.amazon.com/s?k=RTX+4060+Ti+16GB' },
           { productName: 'NVIDIA RTX 4070', productCategory: 'GPU', label: 'RTX 4070 bei Amazon (Produktlink · gekennzeichnet)', url: 'https://www.amazon.com/s?k=RTX+4070' },
           { productName: 'NVIDIA RTX 4090 24GB', productCategory: 'GPU', label: 'RTX 4090 24GB bei Amazon (Produktlink · gekennzeichnet)', url: 'https://www.amazon.com/s?k=RTX+4090+24GB' },
         ],
+        callouts: [
+{ type: 'note', text: 'Tags und Größen wurden anhand der <a href="https://ollama.com/library/deepseek-r1" class="text-primary hover:underline">Ollama-Modellseite</a> geprüft: <code>deepseek-r1:8b</code> ist DeepSeek-R1-0528-Qwen3-8B (5.2 GB); 14b hat 9.0 GB, 32b 20 GB, 70b 43 GB. Die 32B ist der größte Tag, der auf eine 24-GB-Karte passt; auf 12 oder 16 GB läuft sie in den System-RAM über.' }],
       },
       howToRead: {
         id: 'how-to-read',
@@ -330,13 +332,14 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           { 'GPU (VRAM)': 'RTX 4090 24GB', 'Meilleure distillation': 'DeepSeek-R1-Distill-Qwen-32B', 'Commande Ollama': 'ollama run deepseek-r1:32b', 'tok/s attendus': '~30–40' },
           { 'GPU (VRAM)': 'Double GPU / 48 Go', 'Meilleure distillation': 'DeepSeek-R1-Distill-Llama-70B', 'Commande Ollama': 'ollama run deepseek-r1:70b', 'tok/s attendus': '~12–18' },
         ],
-        note: 'Tags et tailles vérifiés sur la [page du modèle Ollama](https://ollama.com/library/deepseek-r1) : `deepseek-r1:8b` est DeepSeek-R1-0528-Qwen3-8B (5.2 Go) ; 14b fait 9.0 Go, 32b 20 Go, 70b 43 Go. La 32B est le plus grand tag qui tient sur une carte de 24 Go ; sur 12 ou 16 Go, elle déborde dans la RAM système.',
         affiliateLinks: [
           { productName: 'NVIDIA RTX 3060 12GB', productCategory: 'GPU', label: 'RTX 3060 12GB sur Amazon (lien produit · divulgué)', url: 'https://www.amazon.com/s?k=RTX+3060+12GB' },
           { productName: 'NVIDIA RTX 4060 Ti 16GB', productCategory: 'GPU', label: 'RTX 4060 Ti 16GB sur Amazon (lien produit · divulgué)', url: 'https://www.amazon.com/s?k=RTX+4060+Ti+16GB' },
           { productName: 'NVIDIA RTX 4070', productCategory: 'GPU', label: 'RTX 4070 sur Amazon (lien produit · divulgué)', url: 'https://www.amazon.com/s?k=RTX+4070' },
           { productName: 'NVIDIA RTX 4090 24GB', productCategory: 'GPU', label: 'RTX 4090 24GB sur Amazon (lien produit · divulgué)', url: 'https://www.amazon.com/s?k=RTX+4090+24GB' },
         ],
+        callouts: [
+{ type: 'note', text: 'Tags et tailles vérifiés sur la <a href="https://ollama.com/library/deepseek-r1" class="text-primary hover:underline">page du modèle Ollama</a> : <code>deepseek-r1:8b</code> est DeepSeek-R1-0528-Qwen3-8B (5.2 Go) ; 14b fait 9.0 Go, 32b 20 Go, 70b 43 Go. La 32B est le plus grand tag qui tient sur une carte de 24 Go ; sur 12 ou 16 Go, elle déborde dans la RAM système.' }],
       },
       howToRead: {
         id: 'how-to-read',
@@ -456,13 +459,14 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           { 'GPU (VRAM)': 'RTX 4090 24GB', '最適なDistill': 'DeepSeek-R1-Distill-Qwen-32B', 'Ollamaコマンド': 'ollama run deepseek-r1:32b', '予想tok/s': '~30–40' },
           { 'GPU (VRAM)': 'デュアルGPU / 48 GB', '最適なDistill': 'DeepSeek-R1-Distill-Llama-70B', 'Ollamaコマンド': 'ollama run deepseek-r1:70b', '予想tok/s': '~12–18' },
         ],
-        note: 'タグとサイズは[Ollamaのモデルページ](https://ollama.com/library/deepseek-r1)で確認済みです：`deepseek-r1:8b`はDeepSeek-R1-0528-Qwen3-8B（5.2 GB）、14bは9.0 GB、32bは20 GB、70bは43 GBです。32Bは24 GBカードに収まる最大のタグで、12 GBまたは16 GBではシステムRAMにあふれます。',
         affiliateLinks: [
           { productName: 'NVIDIA RTX 3060 12GB', productCategory: 'GPU', label: 'AmazonでRTX 3060 12GB（製品リンク・開示済み）', url: 'https://www.amazon.com/s?k=RTX+3060+12GB' },
           { productName: 'NVIDIA RTX 4060 Ti 16GB', productCategory: 'GPU', label: 'AmazonでRTX 4060 Ti 16GB（製品リンク・開示済み）', url: 'https://www.amazon.com/s?k=RTX+4060+Ti+16GB' },
           { productName: 'NVIDIA RTX 4070', productCategory: 'GPU', label: 'AmazonでRTX 4070（製品リンク・開示済み）', url: 'https://www.amazon.com/s?k=RTX+4070' },
           { productName: 'NVIDIA RTX 4090 24GB', productCategory: 'GPU', label: 'AmazonでRTX 4090 24GB（製品リンク・開示済み）', url: 'https://www.amazon.com/s?k=RTX+4090+24GB' },
         ],
+        callouts: [
+{ type: 'note', text: 'タグとサイズは<a href="https://ollama.com/library/deepseek-r1" class="text-primary hover:underline">Ollamaのモデルページ</a>で確認済みです：<code>deepseek-r1:8b</code>はDeepSeek-R1-0528-Qwen3-8B（5.2 GB）、14bは9.0 GB、32bは20 GB、70bは43 GBです。32Bは24 GBカードに収まる最大のタグで、12 GBまたは16 GBではシステムRAMにあふれます。' }],
       },
       howToRead: {
         id: 'how-to-read',
@@ -582,13 +586,14 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           { 'GPU (VRAM)': 'RTX 4090 24GB', '最佳蒸馏': 'DeepSeek-R1-Distill-Qwen-32B', 'Ollama 命令': 'ollama run deepseek-r1:32b', '预期 tok/s': '~30–40' },
           { 'GPU (VRAM)': '双 GPU / 48 GB', '最佳蒸馏': 'DeepSeek-R1-Distill-Llama-70B', 'Ollama 命令': 'ollama run deepseek-r1:70b', '预期 tok/s': '~12–18' },
         ],
-        note: '标签和大小已对照 [Ollama 模型页面](https://ollama.com/library/deepseek-r1)核对：`deepseek-r1:8b` 即 DeepSeek-R1-0528-Qwen3-8B（5.2 GB）；14b 为 9.0 GB，32b 为 20 GB，70b 为 43 GB。32B 是能装入 24 GB 显卡的最大标签；在 12 GB 或 16 GB 上会溢出到系统内存。',
         affiliateLinks: [
           { productName: 'NVIDIA RTX 3060 12GB', productCategory: 'GPU', label: '在 Amazon 上购买 RTX 3060 12GB（产品链接·已披露）', url: 'https://www.amazon.com/s?k=RTX+3060+12GB' },
           { productName: 'NVIDIA RTX 4060 Ti 16GB', productCategory: 'GPU', label: '在 Amazon 上购买 RTX 4060 Ti 16GB（产品链接·已披露）', url: 'https://www.amazon.com/s?k=RTX+4060+Ti+16GB' },
           { productName: 'NVIDIA RTX 4070', productCategory: 'GPU', label: '在 Amazon 上购买 RTX 4070（产品链接·已披露）', url: 'https://www.amazon.com/s?k=RTX+4070' },
           { productName: 'NVIDIA RTX 4090 24GB', productCategory: 'GPU', label: '在 Amazon 上购买 RTX 4090 24GB（产品链接·已披露）', url: 'https://www.amazon.com/s?k=RTX+4090+24GB' },
         ],
+        callouts: [
+{ type: 'note', text: '标签和大小已对照 <a href="https://ollama.com/library/deepseek-r1" class="text-primary hover:underline">Ollama 模型页面</a>核对：<code>deepseek-r1:8b</code> 即 DeepSeek-R1-0528-Qwen3-8B（5.2 GB）；14b 为 9.0 GB，32b 为 20 GB，70b 为 43 GB。32B 是能装入 24 GB 显卡的最大标签；在 12 GB 或 16 GB 上会溢出到系统内存。' }],
       },
       howToRead: {
         id: 'how-to-read',
@@ -708,13 +713,14 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           { 'GPU (VRAM)': 'RTX 4090 24GB', 'Mejor destilación': 'DeepSeek-R1-Distill-Qwen-32B', 'Comando Ollama': 'ollama run deepseek-r1:32b', 'tok/s esperados': '~30–40' },
           { 'GPU (VRAM)': 'Doble GPU / 48 GB', 'Mejor destilación': 'DeepSeek-R1-Distill-Llama-70B', 'Comando Ollama': 'ollama run deepseek-r1:70b', 'tok/s esperados': '~12–18' },
         ],
-        note: 'Etiquetas y tamaños verificados en la [página del modelo en Ollama](https://ollama.com/library/deepseek-r1): `deepseek-r1:8b` es DeepSeek-R1-0528-Qwen3-8B (5.2 GB); 14b pesa 9.0 GB, 32b 20 GB y 70b 43 GB. La 32B es la etiqueta más grande que cabe en una tarjeta de 24 GB; con 12 o 16 GB se desborda a la RAM del sistema.',
         affiliateLinks: [
           { productName: 'NVIDIA RTX 3060 12GB', productCategory: 'GPU', label: 'RTX 3060 12GB en Amazon (enlace de producto · divulgado)', url: 'https://www.amazon.com/s?k=RTX+3060+12GB' },
           { productName: 'NVIDIA RTX 4060 Ti 16GB', productCategory: 'GPU', label: 'RTX 4060 Ti 16GB en Amazon (enlace de producto · divulgado)', url: 'https://www.amazon.com/s?k=RTX+4060+Ti+16GB' },
           { productName: 'NVIDIA RTX 4070', productCategory: 'GPU', label: 'RTX 4070 en Amazon (enlace de producto · divulgado)', url: 'https://www.amazon.com/s?k=RTX+4070' },
           { productName: 'NVIDIA RTX 4090 24GB', productCategory: 'GPU', label: 'RTX 4090 24GB en Amazon (enlace de producto · divulgado)', url: 'https://www.amazon.com/s?k=RTX+4090+24GB' },
         ],
+        callouts: [
+{ type: 'note', text: 'Etiquetas y tamaños verificados en la <a href="https://ollama.com/library/deepseek-r1" class="text-primary hover:underline">página del modelo en Ollama</a>: <code>deepseek-r1:8b</code> es DeepSeek-R1-0528-Qwen3-8B (5.2 GB); 14b pesa 9.0 GB, 32b 20 GB y 70b 43 GB. La 32B es la etiqueta más grande que cabe en una tarjeta de 24 GB; con 12 o 16 GB se desborda a la RAM del sistema.' }],
       },
       howToRead: {
         id: 'how-to-read',
@@ -834,13 +840,14 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           { 'GPU (VRAM)': 'RTX 4090 24GB', 'Melhor destilação': 'DeepSeek-R1-Distill-Qwen-32B', 'Comando Ollama': 'ollama run deepseek-r1:32b', 'tok/s esperado': '~30–40' },
           { 'GPU (VRAM)': 'GPU duplo / 48 GB', 'Melhor destilação': 'DeepSeek-R1-Distill-Llama-70B', 'Comando Ollama': 'ollama run deepseek-r1:70b', 'tok/s esperado': '~12–18' },
         ],
-        note: 'Tags e tamanhos conferidos na [página do modelo no Ollama](https://ollama.com/library/deepseek-r1): `deepseek-r1:8b` é a DeepSeek-R1-0528-Qwen3-8B (5.2 GB); a 14b tem 9.0 GB, a 32b 20 GB e a 70b 43 GB. A 32B é a maior tag que cabe em uma placa de 24 GB; com 12 ou 16 GB ela transborda para a RAM do sistema.',
         affiliateLinks: [
           { productName: 'NVIDIA RTX 3060 12GB', productCategory: 'GPU', label: 'RTX 3060 12GB na Amazon (link de produto · divulgado)', url: 'https://www.amazon.com/s?k=RTX+3060+12GB' },
           { productName: 'NVIDIA RTX 4060 Ti 16GB', productCategory: 'GPU', label: 'RTX 4060 Ti 16GB na Amazon (link de produto · divulgado)', url: 'https://www.amazon.com/s?k=RTX+4060+Ti+16GB' },
           { productName: 'NVIDIA RTX 4070', productCategory: 'GPU', label: 'RTX 4070 na Amazon (link de produto · divulgado)', url: 'https://www.amazon.com/s?k=RTX+4070' },
           { productName: 'NVIDIA RTX 4090 24GB', productCategory: 'GPU', label: 'RTX 4090 24GB na Amazon (link de produto · divulgado)', url: 'https://www.amazon.com/s?k=RTX+4090+24GB' },
         ],
+        callouts: [
+{ type: 'note', text: 'Tags e tamanhos conferidos na <a href="https://ollama.com/library/deepseek-r1" class="text-primary hover:underline">página do modelo no Ollama</a>: <code>deepseek-r1:8b</code> é a DeepSeek-R1-0528-Qwen3-8B (5.2 GB); a 14b tem 9.0 GB, a 32b 20 GB e a 70b 43 GB. A 32B é a maior tag que cabe em uma placa de 24 GB; com 12 ou 16 GB ela transborda para a RAM do sistema.' }],
       },
       howToRead: {
         id: 'how-to-read',
@@ -960,13 +967,14 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           { 'GPU (VRAM)': 'RTX 4090 24GB', 'أفضل نموذج مقطّر': 'DeepSeek-R1-Distill-Qwen-32B', 'أمر Ollama': 'ollama run deepseek-r1:32b', 'tok/s المتوقع': '~30–40' },
           { 'GPU (VRAM)': 'كرتان / 48 GB', 'أفضل نموذج مقطّر': 'DeepSeek-R1-Distill-Llama-70B', 'أمر Ollama': 'ollama run deepseek-r1:70b', 'tok/s المتوقع': '~12–18' },
         ],
-        note: 'جرى التحقق من الوسوم والأحجام على [صفحة النموذج في Ollama](https://ollama.com/library/deepseek-r1): الوسم `deepseek-r1:8b` هو DeepSeek-R1-0528-Qwen3-8B (5.2 GB)؛ وحجم 14b هو 9.0 GB، و32b هو 20 GB، و70b هو 43 GB. يُعدّ 32B أكبر وسم يتسع في كرت 24 GB؛ وعلى 12 أو 16 GB يفيض إلى ذاكرة النظام.',
         affiliateLinks: [
           { productName: 'NVIDIA RTX 3060 12GB', productCategory: 'GPU', label: 'RTX 3060 12GB على Amazon (رابط منتج · مُفصح عنه)', url: 'https://www.amazon.com/s?k=RTX+3060+12GB' },
           { productName: 'NVIDIA RTX 4060 Ti 16GB', productCategory: 'GPU', label: 'RTX 4060 Ti 16GB على Amazon (رابط منتج · مُفصح عنه)', url: 'https://www.amazon.com/s?k=RTX+4060+Ti+16GB' },
           { productName: 'NVIDIA RTX 4070', productCategory: 'GPU', label: 'RTX 4070 على Amazon (رابط منتج · مُفصح عنه)', url: 'https://www.amazon.com/s?k=RTX+4070' },
           { productName: 'NVIDIA RTX 4090 24GB', productCategory: 'GPU', label: 'RTX 4090 24GB على Amazon (رابط منتج · مُفصح عنه)', url: 'https://www.amazon.com/s?k=RTX+4090+24GB' },
         ],
+        callouts: [
+{ type: 'note', text: 'جرى التحقق من الوسوم والأحجام على <a href="https://ollama.com/library/deepseek-r1" class="text-primary hover:underline">صفحة النموذج في Ollama</a>: الوسم <code>deepseek-r1:8b</code> هو DeepSeek-R1-0528-Qwen3-8B (5.2 GB)؛ وحجم 14b هو 9.0 GB، و32b هو 20 GB، و70b هو 43 GB. يُعدّ 32B أكبر وسم يتسع في كرت 24 GB؛ وعلى 12 أو 16 GB يفيض إلى ذاكرة النظام.' }],
       },
       howToRead: {
         id: 'how-to-read',
@@ -1086,13 +1094,14 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           { 'GPU (VRAM)': 'RTX 4090 24GB', '최적 디스틸': 'DeepSeek-R1-Distill-Qwen-32B', 'Ollama 명령어': 'ollama run deepseek-r1:32b', '예상 tok/s': '~30–40' },
           { 'GPU (VRAM)': '듀얼 GPU / 48 GB', '최적 디스틸': 'DeepSeek-R1-Distill-Llama-70B', 'Ollama 명령어': 'ollama run deepseek-r1:70b', '예상 tok/s': '~12–18' },
         ],
-        note: '태그와 크기는 [Ollama 모델 페이지](https://ollama.com/library/deepseek-r1)에서 확인했습니다: `deepseek-r1:8b`는 DeepSeek-R1-0528-Qwen3-8B(5.2 GB)이며, 14b는 9.0 GB, 32b는 20 GB, 70b는 43 GB입니다. 32B는 24 GB 카드에 들어가는 가장 큰 태그이며, 12 GB나 16 GB에서는 시스템 RAM으로 넘칩니다.',
         affiliateLinks: [
           { productName: 'NVIDIA RTX 3060 12GB', productCategory: 'GPU', label: 'Amazon에서 RTX 3060 12GB (제품 링크 · 고지됨)', url: 'https://www.amazon.com/s?k=RTX+3060+12GB' },
           { productName: 'NVIDIA RTX 4060 Ti 16GB', productCategory: 'GPU', label: 'Amazon에서 RTX 4060 Ti 16GB (제품 링크 · 고지됨)', url: 'https://www.amazon.com/s?k=RTX+4060+Ti+16GB' },
           { productName: 'NVIDIA RTX 4070', productCategory: 'GPU', label: 'Amazon에서 RTX 4070 (제품 링크 · 고지됨)', url: 'https://www.amazon.com/s?k=RTX+4070' },
           { productName: 'NVIDIA RTX 4090 24GB', productCategory: 'GPU', label: 'Amazon에서 RTX 4090 24GB (제품 링크 · 고지됨)', url: 'https://www.amazon.com/s?k=RTX+4090+24GB' },
         ],
+        callouts: [
+{ type: 'note', text: '태그와 크기는 <a href="https://ollama.com/library/deepseek-r1" class="text-primary hover:underline">Ollama 모델 페이지</a>에서 확인했습니다: <code>deepseek-r1:8b</code>는 DeepSeek-R1-0528-Qwen3-8B(5.2 GB)이며, 14b는 9.0 GB, 32b는 20 GB, 70b는 43 GB입니다. 32B는 24 GB 카드에 들어가는 가장 큰 태그이며, 12 GB나 16 GB에서는 시스템 RAM으로 넘칩니다.' }],
       },
       howToRead: {
         id: 'how-to-read',

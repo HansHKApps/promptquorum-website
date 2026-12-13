@@ -12,7 +12,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     seoTitle: 'GDPR-Compliant Local LLM Setup with Qwen 2026 | PromptQuorum',
     metaDescription: 'Step-by-step guide to running Qwen3 14B locally for GDPR compliance: Ollama install, network isolation, disk encryption, and Article 30 audit trail.',
     publishDate: '2026-05-22',
-    dateModified: '2026-08-29',
+    dateModified: '2026-12-13',
     readTime: '9 min read',
     educationalLevel: 'Intermediate',
     audience: 'DPOs, IT leads, and legal ops teams setting up a GDPR-compliant local LLM stack',
@@ -216,7 +216,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       relatedReading: {
         id: 'related-reading',
-        heading: 'Related Reading',
         items: [
           '[GDPR Risk Comparison for LLM Providers 2026](/local-llms/gdpr-llm-risk-comparison-2026) -- GDPR risk comparison for LLM providers',
           '[Qwen Local Deployment Guide 2026](/local-llms/qwen-local-deployment-guide-2026) -- Qwen local deployment guide',
@@ -224,6 +223,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Enterprise Compliance with Local LLMs](/local-llms/enterprise-compliance-local-llms) -- enterprise compliance with local LLMs',
           '[Air-Gapped On-Prem Local LLM Setup](/local-llms/on-prem-air-gapped-local-llm) -- air-gapped local LLM setup',
         ],
+        title: 'Related Reading',
       },
     },
   },
@@ -237,7 +237,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     seoTitle: 'DSGVO-konformes lokales LLM mit Qwen 2026 | PromptQuorum',
     metaDescription: 'Qwen lokal DSGVO-konform einrichten 2026: Anleitung für datenschutzkonforme KI. Ollama, Verschlüsselung und Zugriffskontrolle für Unternehmen.',
     publishDate: '2026-05-22',
-    dateModified: '2026-08-29',
+    dateModified: '2026-12-13',
     readTime: '9 Min. Lesezeit',
     sections: {
       tldr: {
@@ -322,7 +322,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       relatedReading: {
         id: 'related-reading',
-        heading: 'Weiterführende Artikel',
         items: [
           '[GDPR-Risikoverteilung für LLM-Anbieter 2026](/de/local-llms/gdpr-llm-risk-comparison-2026) -- GDPR risk comparison for LLM providers',
           '[Qwen lokaler Deployment-Guide 2026](/de/local-llms/qwen-local-deployment-guide-2026) -- Qwen local deployment guide',
@@ -330,6 +329,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Enterprise Compliance mit lokalen LLMs](/de/local-llms/enterprise-compliance-local-llms) -- enterprise compliance with local LLMs',
           '[On-Prem Air-Gapped LLM-Setup](/de/local-llms/on-prem-air-gapped-local-llm) -- air-gapped local LLM setup',
         ],
+        title: 'Weiterführende Artikel',
       },
     },
   },
@@ -343,7 +343,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     seoTitle: 'Configuration LLM local conforme RGPD avec Qwen 2026 | PromptQuorum',
     metaDescription: 'Guide étape par étape pour faire tourner Qwen3 14B localement en conformité RGPD : installation Ollama, isolation réseau, chiffrement disque, journal Article 30.',
     publishDate: '2026-05-22',
-    dateModified: '2026-08-29',
+    dateModified: '2026-12-13',
     readTime: '9 min de lecture',
     sections: {
       tldr: {
@@ -428,7 +428,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       relatedReading: {
         id: 'related-reading',
-        heading: 'Lectures recommandées',
         items: [
           '[Comparaison des risques GDPR pour les fournisseurs LLM 2026](/fr/local-llms/gdpr-llm-risk-comparison-2026) -- GDPR risk comparison for LLM providers',
           '[Guide de déploiement local Qwen 2026](/fr/local-llms/qwen-local-deployment-guide-2026) -- Qwen local deployment guide',
@@ -436,6 +435,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Conformité entreprise avec les LLM locaux](/fr/local-llms/enterprise-compliance-local-llms) -- enterprise compliance with local LLMs',
           '[Configuration LLM local on-premise isolé du réseau](/fr/local-llms/on-prem-air-gapped-local-llm) -- air-gapped local LLM setup',
         ],
+        title: 'Lectures recommandées',
       },
     },
   },
@@ -449,7 +449,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     seoTitle: 'QwenでGDPR準拠ローカルLLM構築 2026 | PromptQuorum',
     metaDescription: 'Qwen3 14BをGDPR準拠でローカル実行するステップバイステップガイド：Ollamaインストール、ネットワーク分離、ディスク暗号化、第30条監査証跡。',
     publishDate: '2026-05-22',
-    dateModified: '2026-08-29',
+    dateModified: '2026-12-13',
     readTime: '9分で読める',
     sections: {
       tldr: {
@@ -534,7 +534,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       relatedReading: {
         id: 'related-reading',
-        heading: '関連記事',
         items: [
           '[LLMプロバイダーのGDPRリスク比較2026](/ja/local-llms/gdpr-llm-risk-comparison-2026) -- GDPR risk comparison for LLM providers',
           '[Qwen ローカルデプロイメントガイド 2026](/ja/local-llms/qwen-local-deployment-guide-2026) -- Qwen local deployment guide',
@@ -542,6 +541,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[ローカルLLMによる企業コンプライアンス](/ja/local-llms/enterprise-compliance-local-llms) -- enterprise compliance with local LLMs',
           '[エアギャップ型オンプレミスLLMセットアップ](/ja/local-llms/on-prem-air-gapped-local-llm) -- air-gapped local LLM setup',
         ],
+        title: '関連記事',
       },
     },
   },
@@ -555,7 +555,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     seoTitle: 'Configuración local de Qwen conforme al RGPD 2026',
     metaDescription: 'Guía paso a paso para ejecutar Qwen3 14B en local con RGPD: Ollama, aislamiento de red, cifrado de disco y registro de auditoría del Artículo 30.',
     publishDate: '2026-05-22',
-    dateModified: '2026-08-29',
+    dateModified: '2026-12-13',
     readTime: '9 min de lectura',
     sections: {
       tldr: {
@@ -680,7 +680,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       relatedReading: {
         id: 'related-reading',
-        heading: 'Lecturas relacionadas',
         items: [
           '[Comparación de riesgos GDPR para proveedores LLM 2026](/es/local-llms/gdpr-llm-risk-comparison-2026) -- GDPR risk comparison for LLM providers',
           '[Guía de despliegue local de Qwen 2026](/es/local-llms/qwen-local-deployment-guide-2026) -- Qwen local deployment guide',
@@ -688,6 +687,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Cumplimiento empresarial con LLMs locales](/es/local-llms/enterprise-compliance-local-llms) -- enterprise compliance with local LLMs',
           '[Configuración LLM local en instalaciones aisladas de la red](/es/local-llms/on-prem-air-gapped-local-llm) -- air-gapped local LLM setup',
         ],
+        title: 'Lecturas relacionadas',
       },
     },
     schema: {
@@ -698,7 +698,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       url: 'https://www.promptquorum.com/es/local-llms/qwen-local-gdpr-setup-guide-2026',
       inLanguage: 'es',
       datePublished: '2026-05-22',
-      dateModified: '2026-08-29',
+      dateModified: '2026-12-13',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       'proficiencyLevel': 'Intermediate',
@@ -714,7 +714,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     seoTitle: 'إعداد ⁨Qwen3 14B⁩ محليًا بامتثال ⁨GDPR 2026⁩',
     metaDescription: '⁨Qwen3 14B⁩ يعمل بـ ⁨12 GB VRAM⁩ عبر ⁨Ollama⁩ مع صفر نقل للبيانات. خطوات عزل الشبكة وتشفير القرص وسجل المادة ⁨30⁩ لامتثال ⁨GDPR⁩ الكامل.',
     publishDate: '2026-05-22',
-    dateModified: '2026-08-29',
+    dateModified: '2026-12-13',
     readTime: '9 دقائق قراءة',
     sections: {
       tldr: {
@@ -839,7 +839,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       relatedReading: {
         id: 'related-reading',
-        heading: 'قراءات ذات صلة',
         items: [
           '[مقارنة مخاطر GDPR لمزودي LLM 2026](/ar/local-llms/gdpr-llm-risk-comparison-2026) -- GDPR risk comparison for LLM providers',
           '[دليل نشر Qwen المحلي 2026](/ar/local-llms/qwen-local-deployment-guide-2026) -- Qwen local deployment guide',
@@ -847,6 +846,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[امتثال المؤسسات مع نماذج LLM المحلية](/ar/local-llms/enterprise-compliance-local-llms) -- enterprise compliance with local LLMs',
           '[إعداد LLM المحلي المعزول داخلياً](/ar/local-llms/on-prem-air-gapped-local-llm) -- air-gapped local LLM setup',
         ],
+        title: 'قراءات ذات صلة',
       },
     },
     schema: {
@@ -857,7 +857,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       url: 'https://www.promptquorum.com/ar/local-llms/qwen-local-gdpr-setup-guide-2026',
       inLanguage: 'ar',
       datePublished: '2026-05-22',
-      dateModified: '2026-08-29',
+      dateModified: '2026-12-13',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       'proficiencyLevel': 'Intermediate',
@@ -873,7 +873,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     seoTitle: '使用Qwen构建GDPR合规本地LLM 2026 | PromptQuorum',
     metaDescription: '本地GDPR合规运行Qwen3 14B的步骤指南：Ollama安装、网络隔离、磁盘加密、第30条审计追踪。',
     publishDate: '2026-05-22',
-    dateModified: '2026-08-29',
+    dateModified: '2026-12-13',
     readTime: '9分钟阅读',
     sections: {
       tldr: {
@@ -958,7 +958,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       relatedReading: {
         id: 'related-reading',
-        heading: '相关阅读',
         items: [
           '[LLM提供商GDPR风险比较2026](/zh/local-llms/gdpr-llm-risk-comparison-2026) -- GDPR risk comparison for LLM providers',
           '[Qwen本地部署指南2026](/zh/local-llms/qwen-local-deployment-guide-2026) -- Qwen local deployment guide',
@@ -966,6 +965,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[本地LLM企业合规](/zh/local-llms/enterprise-compliance-local-llms) -- enterprise compliance with local LLMs',
           '[隔离内网本地LLM部署](/zh/local-llms/on-prem-air-gapped-local-llm) -- air-gapped local LLM setup',
         ],
+        title: '相关阅读',
       },
     },
   },
@@ -979,7 +979,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     seoTitle: 'Configuração local do Qwen em conformidade com o GDPR 2026',
     metaDescription: 'Guia passo a passo para rodar o Qwen3 14B localmente com GDPR/LGPD: Ollama, isolamento de rede, criptografia de disco e registro de auditoria do Artigo 30.',
     publishDate: '2026-05-22',
-    dateModified: '2026-08-29',
+    dateModified: '2026-12-13',
     readTime: '9 min de leitura',
     quickAnswerTop: {
       pt: {
@@ -1116,7 +1116,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       relatedReading: {
         id: 'related-reading',
-        heading: 'Leitura Relacionada',
         items: [
           '[Comparação de Riscos GDPR para Provedores LLM 2026](/pt/local-llms/gdpr-llm-risk-comparison-2026) -- GDPR risk comparison for LLM providers',
           '[Guia de Implantação Local do Qwen 2026](/pt/local-llms/qwen-local-deployment-guide-2026) -- Qwen local deployment guide',
@@ -1124,6 +1123,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Conformidade empresarial com LLMs locais](/pt/local-llms/enterprise-compliance-local-llms) -- enterprise compliance with local LLMs',
           '[Configuração LLM local on-premise com air-gap](/pt/local-llms/on-prem-air-gapped-local-llm) -- air-gapped local LLM setup',
         ],
+        title: 'Leitura Relacionada',
       },
     },
     schema: {
@@ -1134,7 +1134,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       url: 'https://www.promptquorum.com/pt/local-llms/qwen-local-gdpr-setup-guide-2026',
       inLanguage: 'pt-BR',
       datePublished: '2026-05-22',
-      dateModified: '2026-08-29',
+      dateModified: '2026-12-13',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       'proficiencyLevel': 'Intermediate',
@@ -1150,7 +1150,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     seoTitle: 'Qwen으로 GDPR 준수 로컬 LLM 설정하기 2026 | PromptQuorum',
     metaDescription: 'Ollama 설치, 네트워크 격리, 디스크 암호화, Article 30 감사 추적을 포함한 GDPR 준수 Qwen3 14B 로컬 실행 단계별 가이드.',
     publishDate: '2026-05-22',
-    dateModified: '2026-08-29',
+    dateModified: '2026-12-13',
     readTime: '9분 읽기',
     educationalLevel: 'Intermediate',
     audience: 'GDPR 준수 로컬 LLM 환경을 구성하는 DPO, IT 책임자, 법무 운영 팀',
@@ -1314,7 +1314,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       relatedReading: {
         id: 'related-reading',
-        heading: '관련 읽을거리',
         items: [
           '[LLM 제공업체 GDPR 위험 비교 2026](/ko/local-llms/gdpr-llm-risk-comparison-2026) -- GDPR risk comparison for LLM providers',
           '[Qwen 로컬 배포 가이드 2026](/ko/local-llms/qwen-local-deployment-guide-2026) -- Qwen local deployment guide',
@@ -1322,6 +1321,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[로컬 LLM을 이용한 기업 컴플라이언스](/ko/local-llms/enterprise-compliance-local-llms) -- enterprise compliance with local LLMs',
           '[에어갭 온프레미스 로컬 LLM 설정](/ko/local-llms/on-prem-air-gapped-local-llm) -- air-gapped local LLM setup',
         ],
+        title: '관련 읽을거리',
       },
     },
   },

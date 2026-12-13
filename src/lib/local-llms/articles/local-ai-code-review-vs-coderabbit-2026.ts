@@ -28,7 +28,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     leadAnswerBlock: '**Go local if code privacy matters more than catching every bug, you already run a local LLM setup, or you review low-stakes personal repos — pair Qwen2.5-Coder 32B (20 GB VRAM, Apache 2.0) with the open-source PR-Agent harness and a git hook, for $0/month. Go with CodeRabbit if you need production-grade review quality, want it working in five minutes, or review proprietary client code — it starts at $24/developer/month and is free forever on public repositories.** There is no clean local clone of CodeRabbit; the local path means assembling a model, a review harness, and a hook yourself.',
     quickAnswerTop: {
       question: 'Can a local LLM replace CodeRabbit for AI code review?',
-      answer: '**Partially.** A self-hosted Qwen2.5-Coder 32B model driving the open-source PR-Agent harness catches roughly 88% of the bugs a 7B model would miss and costs nothing beyond hardware you may already own — but it lags CodeRabbit\'s frontier-model-backed review on complex, multi-file diffs, and it takes an afternoon of setup rather than a five-minute signup. There is no single open-source product that replicates CodeRabbit feature-for-feature; the "local" option is several pieces assembled, not one install.',
+      answer: '**Partially.** A self-hosted Qwen2.5-Coder 32B model driving the open-source PR-Agent harness catches roughly 88% of injected bugs in PromptQuorum\'s internal testing (a 7B model manages about 60%) and costs nothing beyond hardware you may already own — but it lags CodeRabbit\'s frontier-model-backed review on complex, multi-file diffs, and it takes an afternoon of setup rather than a five-minute signup. There is no single open-source product that replicates CodeRabbit feature-for-feature; the "local" option is several pieces assembled, not one install.',
       bullets: [
         '**Local wins on:** privacy (code never leaves your machine), cost ($0/month after hardware), and full control over the review prompt',
         '**CodeRabbit wins on:** setup time (minutes, not an afternoon), review quality on complex diffs, and zero maintenance burden',
@@ -79,7 +79,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           '**No clean local clone of CodeRabbit exists.** Going local means assembling a coding model + a review harness + a git hook, not installing one competitor app.',
-          '**Minimum viable local model:** Qwen2.5-Coder 32B, 20 GB VRAM/RAM at Q4_K_M, Apache 2.0 licence — catches roughly 88% of injected bugs in internal benchmarking one tier down (Qwen2.5-Coder 7B, 5 GB) manages closer to 60%.',
+          '**Minimum viable local model:** Qwen2.5-Coder 32B, 20 GB VRAM/RAM at Q4_K_M, Apache 2.0 licence — catches roughly 88% of injected bugs in PromptQuorum\'s internal testing; one tier down (Qwen2.5-Coder 7B, 5 GB) manages closer to 60%.',
           '**Review harness:** PR-Agent (Apache 2.0), donated by Qodo to the community in 2026 and now maintained under the-pr-agent org — self-hostable via CLI, Docker, or GitHub Actions.',
           '**Honest limitation:** local coding models still trail frontier cloud models on complex, multi-file diff review — treat local as "good enough for most PRs," not a like-for-like swap.',
           '**CodeRabbit pricing (verified 2026-09-01):** Essentials $24/dev/month, Team $48, Advanced $72 (all annual billing), Enterprise custom with self-hosting; free forever on public repositories, 14-day trial on every paid tier.',
@@ -151,7 +151,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Building a Local Code Review Pipeline',
         content: '**The local setup today is three pieces: a self-hosted coding model, an open-source review harness, and a hook that runs it on every diff — not one app you install.** Be clear-eyed about that going in: this is assembly work, not a product purchase.',
         items: [
-          '**The model:** Qwen2.5-Coder 32B (Alibaba, Apache 2.0) is the practical baseline — it needs roughly 20 GB VRAM or unified memory at Q4_K_M quantization and catches around 88% of injected bugs in the benchmarking behind our [local LLMs for code review guide](/local-llms/best-local-llms-code-review). On tighter hardware, Qwen2.5-Coder 7B (about 5 GB) is usable for lint-level feedback but manages closer to 60% accuracy — treat it as a first pass, not a gate.',
+          '**The model:** Qwen2.5-Coder 32B (Alibaba, Apache 2.0) is the practical baseline — it needs roughly 20 GB VRAM or unified memory at Q4_K_M quantization and catches around 88% of injected bugs in PromptQuorum\'s internal testing (model options: [local LLMs for code review guide](/local-llms/best-local-llms-code-review)). On tighter hardware, Qwen2.5-Coder 7B (about 5 GB) is usable for lint-level feedback but manages closer to 60% accuracy — treat it as a first pass, not a gate.',
           '**The harness:** [PR-Agent](https://github.com/The-PR-Agent/pr-agent) is an open-source (Apache 2.0), self-hostable PR review agent — originally built by Qodo/CodiumAI, donated to the community in 2026 and now maintained under the community-owned The-PR-Agent GitHub organisation. It runs via CLI, Docker, GitHub Actions, or a webhook, and it will call any OpenAI-compatible endpoint — including a local Ollama or vLLM server.',
           '**The wiring:** point PR-Agent\'s model configuration at your local inference server\'s OpenAI-compatible API (Ollama and vLLM both expose one), then trigger it from a git pre-commit hook for local-only feedback, or from a GitHub Actions/GitLab CI step so it comments on every pull request the way CodeRabbit does.',
           '**A realistic minimum spec:** one GPU with 20+ GB VRAM (an RTX 4090 or better) or an Apple Silicon Mac with 32+ GB unified memory. Below that, drop to Qwen2.5-Coder 7B and accept the lower accuracy — or skip local review for anything security-sensitive.',
@@ -311,7 +311,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[CodeRabbit pricing](https://www.coderabbit.ai/pricing) — Essentials, Team, Advanced and Enterprise tiers, the 14-day trial, and free access for public repositories — verified 2026-09-01.',
           '[PR-Agent (community-maintained)](https://github.com/The-PR-Agent/pr-agent) — Apache 2.0-licensed, self-hostable PR review agent, donated by Qodo to the community in 2026.',
-          '[Best Local LLMs for Code Review (PromptQuorum)](/local-llms/best-local-llms-code-review) — Ranked comparison of Qwen3-Coder, Llama 3.3, and DeepSeek-R1 for local code review, including the 88% bug-catch figure for Qwen2.5-Coder 32B cited on this page.',
+          '[Best Local LLMs for Code Review (PromptQuorum)](/local-llms/best-local-llms-code-review) — Ranked comparison of Qwen3-Coder, Llama 3.3, and DeepSeek-R1 for local code review.',
           '[CodeRabbit vs Greptile vs Qodo (PromptQuorum)](/local-llms/best-ai-code-review-tools) — The full three-way cloud comparison this page defers to rather than re-litigating.',
         ],
       },
@@ -332,7 +332,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       headline: 'Local AI Code Review vs. CodeRabbit: Is DIY Worth It?',
       description: 'Whether a self-hosted Qwen2.5-Coder 32B + PR-Agent pipeline can replace CodeRabbit for AI code review — honest trade-offs, verified pricing, and a use-case-based recommendation.',
       datePublished: '2026-09-01',
-      dateModified: '2026-09-01',
+      dateModified: '2026-12-13',
       url: 'https://www.promptquorum.com/local-llms/local-ai-code-review-vs-coderabbit',
       inLanguage: 'en',
       proficiencyLevel: 'Advanced',
@@ -463,7 +463,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     leadAnswerBlock: '**Setzen Sie auf lokal, wenn Code-Datenschutz wichtiger ist als jeden letzten Bug zu finden, Sie bereits ein lokales LLM-Setup betreiben oder Sie risikoarme private Repositories prüfen — kombinieren Sie Qwen2.5-Coder 32B (20 GB VRAM, Apache 2.0) mit dem Open-Source-Harness PR-Agent und einem Git-Hook, für 0 $/Monat. Setzen Sie auf CodeRabbit, wenn Sie produktionsreife Review-Qualität brauchen, es in fünf Minuten laufen soll oder Sie proprietären Kundencode prüfen — es beginnt bei 24 $/Entwickler/Monat und ist auf öffentlichen Repositories für immer kostenlos.** Es gibt keinen sauberen lokalen Klon von CodeRabbit; der lokale Weg bedeutet, Modell, Review-Harness und Hook selbst zusammenzustellen.',
     quickAnswerTop: {
       question: 'Kann ein lokales LLM CodeRabbit bei der KI-Code-Review ersetzen?',
-      answer: '**Teilweise.** Ein selbst gehostetes Qwen3-Coder-32B-Modell, das den Open-Source-Harness PR-Agent antreibt, findet rund 88 % der Bugs, die ein 7B-Modell übersehen würde, und kostet nichts außer der Hardware, die Sie möglicherweise bereits besitzen — liegt aber bei komplexen Diffs mit mehreren Dateien hinter CodeRabbits von Frontier-Modellen gestützter Review zurück, und es braucht einen Nachmittag Einrichtung statt einer Fünf-Minuten-Anmeldung. Es gibt kein einzelnes Open-Source-Produkt, das CodeRabbit Funktion für Funktion nachbildet; die „lokale" Option besteht aus mehreren zusammengesetzten Teilen, nicht aus einer Installation.',
+      answer: '**Teilweise.** Ein selbst gehostetes Qwen2.5-Coder-32B-Modell, das den Open-Source-Harness PR-Agent antreibt, findet in internen Tests von PromptQuorum rund 88 % der eingeschleusten Bugs (ein 7B-Modell etwa 60 %) und kostet nichts außer der Hardware, die Sie möglicherweise bereits besitzen — liegt aber bei komplexen Diffs mit mehreren Dateien hinter CodeRabbits von Frontier-Modellen gestützter Review zurück, und es braucht einen Nachmittag Einrichtung statt einer Fünf-Minuten-Anmeldung. Es gibt kein einzelnes Open-Source-Produkt, das CodeRabbit Funktion für Funktion nachbildet; die „lokale" Option besteht aus mehreren zusammengesetzten Teilen, nicht aus einer Installation.',
       bullets: [
         '**Lokal gewinnt bei:** Datenschutz (Code verlässt nie Ihren Rechner), Kosten (0 $/Monat nach der Hardware) und voller Kontrolle über den Review-Prompt',
         '**CodeRabbit gewinnt bei:** Einrichtungszeit (Minuten statt eines Nachmittags), Review-Qualität bei komplexen Diffs und null Wartungsaufwand',
@@ -514,7 +514,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           '**Es gibt keinen sauberen lokalen Klon von CodeRabbit.** Lokal zu gehen bedeutet, ein Coding-Modell + einen Review-Harness + einen Git-Hook zusammenzustellen, nicht eine einzelne konkurrierende App zu installieren.',
-          '**Minimal funktionsfähiges lokales Modell:** Qwen2.5-Coder 32B, 20 GB VRAM/RAM bei Q4_K_M, Apache-2.0-Lizenz — findet in internen Benchmarks rund 88 % der eingeschleusten Bugs; eine Stufe darunter (Qwen2.5-Coder 7B, 5 GB) schafft eher 60 %.',
+          '**Minimal funktionsfähiges lokales Modell:** Qwen2.5-Coder 32B, 20 GB VRAM/RAM bei Q4_K_M, Apache-2.0-Lizenz — findet in internen Tests von PromptQuorum rund 88 % der eingeschleusten Bugs; eine Stufe darunter (Qwen2.5-Coder 7B, 5 GB) schafft eher 60 %.',
           '**Review-Harness:** PR-Agent (Apache 2.0), 2026 von Qodo an die Community gespendet und inzwischen unter der Organisation the-pr-agent gepflegt — selbst hostbar über CLI, Docker oder GitHub Actions.',
           '**Ehrliche Einschränkung:** Lokale Coding-Modelle liegen bei komplexer Multi-Datei-Diff-Review weiterhin hinter Frontier-Cloud-Modellen zurück — behandeln Sie lokal als „gut genug für die meisten PRs", nicht als gleichwertigen Ersatz.',
           '**CodeRabbit-Preise (verifiziert am 01.09.2026):** Essentials 24 $/Entwickler/Monat, Team 48 $, Advanced 72 $ (alle jährlich abgerechnet), Enterprise mit individuellem Preis und Self-Hosting; auf öffentlichen Repositories für immer kostenlos, 14-tägige Testphase in jeder bezahlten Stufe.',
@@ -586,7 +586,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Eine lokale Code-Review-Pipeline aufbauen',
         content: '**Das lokale Setup besteht heute aus drei Teilen: einem selbst gehosteten Coding-Modell, einem Open-Source-Review-Harness und einem Hook, der ihn bei jedem Diff auslöst — nicht aus einer App, die Sie installieren.** Seien Sie sich das von Anfang an klar: Das ist Montagearbeit, kein Produktkauf.',
         items: [
-          '**Das Modell:** Qwen2.5-Coder 32B (Alibaba, Apache 2.0) ist die praktische Basis — es braucht etwa 20 GB VRAM oder Unified Memory bei Q4_K_M-Quantisierung und findet rund 88 % der eingeschleusten Bugs in den Benchmarks hinter unserem [Leitfaden zu lokalen LLMs für Code-Review](/de/local-llms/best-local-llms-code-review). Auf knapperer Hardware ist Qwen2.5-Coder 7B (etwa 5 GB) für Feedback auf Lint-Niveau brauchbar, schafft aber eher 60 % Genauigkeit — behandeln Sie es als ersten Durchgang, nicht als Freigabe-Gate.',
+          '**Das Modell:** Qwen2.5-Coder 32B (Alibaba, Apache 2.0) ist die praktische Basis — es braucht etwa 20 GB VRAM oder Unified Memory bei Q4_K_M-Quantisierung und findet rund 88 % der eingeschleusten Bugs in internen Tests von PromptQuorum (Modellauswahl: [Leitfaden zu lokalen LLMs für Code-Review](/de/local-llms/best-local-llms-code-review)). Auf knapperer Hardware ist Qwen2.5-Coder 7B (etwa 5 GB) für Feedback auf Lint-Niveau brauchbar, schafft aber eher 60 % Genauigkeit — behandeln Sie es als ersten Durchgang, nicht als Freigabe-Gate.',
           '**Der Harness:** [PR-Agent](https://github.com/The-PR-Agent/pr-agent) ist ein Open-Source-Agent (Apache 2.0) für PR-Reviews, der sich selbst hosten lässt — ursprünglich von Qodo/CodiumAI gebaut, 2026 an die Community gespendet und inzwischen unter der community-eigenen GitHub-Organisation The-PR-Agent gepflegt. Er läuft über CLI, Docker, GitHub Actions oder einen Webhook und ruft jeden OpenAI-kompatiblen Endpunkt auf — auch einen lokalen Ollama- oder vLLM-Server.',
           '**Die Verdrahtung:** Richten Sie die Modellkonfiguration von PR-Agent auf die OpenAI-kompatible API Ihres lokalen Inferenzservers aus (sowohl Ollama als auch vLLM stellen eine bereit), und lösen Sie ihn dann über einen Git-Pre-Commit-Hook für rein lokales Feedback aus, oder über einen GitHub-Actions-/GitLab-CI-Schritt, sodass er wie CodeRabbit jeden Pull Request kommentiert.',
           '**Eine realistische Mindestausstattung:** eine GPU mit 20+ GB VRAM (eine RTX 4090 oder besser) oder ein Apple-Silicon-Mac mit 32+ GB Unified Memory. Darunter wechseln Sie zu Qwen2.5-Coder 7B und akzeptieren die geringere Genauigkeit — oder verzichten Sie bei sicherheitskritischem Code auf lokale Review.',
@@ -769,7 +769,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       headline: 'Lokale KI-Code-Review vs. CodeRabbit: Lohnt sich Selbstbau?',
       description: 'Ob eine selbst gehostete Qwen3-Coder-32B + PR-Agent-Pipeline CodeRabbit für KI-Code-Review ersetzen kann — ehrliche Kompromisse, verifizierte Preise und eine anwendungsfallbasierte Empfehlung.',
       datePublished: '2026-09-01',
-      dateModified: '2026-09-01',
+      dateModified: '2026-12-13',
       url: 'https://www.promptquorum.com/de/local-llms/local-ai-code-review-vs-coderabbit',
       inLanguage: 'de',
       proficiencyLevel: 'Advanced',
@@ -916,7 +916,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     leadAnswerBlock: '**Ve con lo local si la privacidad del código te importa más que detectar hasta el último error, ya tienes un montaje de LLM local en marcha, o revisas repositorios personales de bajo riesgo — combina Qwen2.5-Coder 32B (20 GB de VRAM, Apache 2.0) con el harness open source PR-Agent y un git hook, por 0 $/mes. Ve con CodeRabbit si necesitas calidad de revisión de nivel producción, quieres tenerlo funcionando en cinco minutos, o revisas código propietario de clientes — empieza en 24 $/desarrollador/mes y es gratis para siempre en repositorios públicos.** No existe un clon local limpio de CodeRabbit; la vía local significa ensamblar tú mismo un modelo, un harness de revisión y un hook.',
     quickAnswerTop: {
       question: '¿Puede un LLM local reemplazar a CodeRabbit en la revisión de código con IA?',
-      answer: '**Parcialmente.** Un modelo Qwen2.5-Coder 32B autoalojado que impulsa el harness open source PR-Agent detecta aproximadamente el 88% de los errores que un modelo de 7B pasaría por alto, y no cuesta nada más allá del hardware que ya podrías tener — pero se queda por detrás de la revisión de CodeRabbit, respaldada por modelos de frontera, en diffs complejos con varios archivos, y requiere una tarde de configuración en lugar de un registro de cinco minutos. No existe un único producto open source que replique a CodeRabbit función por función; la opción "local" son varias piezas ensambladas, no una sola instalación.',
+      answer: '**Parcialmente.** Un modelo Qwen2.5-Coder 32B autoalojado que impulsa el harness open source PR-Agent detecta en las pruebas internas de PromptQuorum aproximadamente el 88% de los errores inyectados (un modelo de 7B, cerca del 60%) y no cuesta nada más allá del hardware que ya podrías tener — pero se queda por detrás de la revisión de CodeRabbit, respaldada por modelos de frontera, en diffs complejos con varios archivos, y requiere una tarde de configuración en lugar de un registro de cinco minutos. No existe un único producto open source que replique a CodeRabbit función por función; la opción "local" son varias piezas ensambladas, no una sola instalación.',
       bullets: [
         '**Lo local gana en:** privacidad (el código nunca sale de tu máquina), costo (0 $/mes tras el hardware), y control total sobre el prompt de revisión',
         '**CodeRabbit gana en:** tiempo de configuración (minutos, no una tarde), calidad de revisión en diffs complejos, y cero carga de mantenimiento',
@@ -1039,7 +1039,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Cómo construir un pipeline de revisión de código local',
         content: '**El montaje local hoy son tres piezas: un modelo de código autoalojado, un harness de revisión open source, y un hook que lo ejecuta en cada diff — no una sola app que instalas.** Ten esto claro desde el principio: esto es trabajo de ensamblaje, no una compra de producto.',
         items: [
-          '**El modelo:** Qwen2.5-Coder 32B (Alibaba, Apache 2.0) es la base práctica — necesita aproximadamente 20 GB de VRAM o memoria unificada en cuantización Q4_K_M y detecta alrededor del 88% de los errores inyectados en las pruebas detrás de nuestra [guía de LLM locales para revisión de código](/es/local-llms/best-local-llms-code-review). En hardware más ajustado, Qwen2.5-Coder 7B (unos 5 GB) sirve para feedback a nivel de lint pero se queda más cerca del 60% de precisión — trátalo como una primera pasada, no como un filtro definitivo.',
+          '**El modelo:** Qwen2.5-Coder 32B (Alibaba, Apache 2.0) es la base práctica — necesita aproximadamente 20 GB de VRAM o memoria unificada en cuantización Q4_K_M y detecta alrededor del 88% de los errores inyectados en las pruebas internas de PromptQuorum (modelos: [guía de LLM locales para revisión de código](/es/local-llms/best-local-llms-code-review)). En hardware más ajustado, Qwen2.5-Coder 7B (unos 5 GB) sirve para feedback a nivel de lint pero se queda más cerca del 60% de precisión — trátalo como una primera pasada, no como un filtro definitivo.',
           '**El harness:** [PR-Agent](https://github.com/The-PR-Agent/pr-agent) es un agente de revisión de PR open source (Apache 2.0) y autoalojable — construido originalmente por Qodo/CodiumAI, donado a la comunidad en 2026 y ahora mantenido bajo la organización de GitHub The-PR-Agent, propiedad de la comunidad. Se ejecuta vía CLI, Docker, GitHub Actions o un webhook, y llama a cualquier endpoint compatible con OpenAI — incluido un servidor local de Ollama o vLLM.',
           '**La conexión:** apunta la configuración de modelo de PR-Agent a la API compatible con OpenAI de tu servidor de inferencia local (tanto Ollama como vLLM exponen una), y luego actívalo desde un hook de pre-commit de git para feedback solo local, o desde un paso de GitHub Actions/GitLab CI para que comente en cada pull request, igual que hace CodeRabbit.',
           '**Una especificación mínima realista:** una GPU con 20+ GB de VRAM (una RTX 4090 o mejor) o un Mac con Apple Silicon con 32+ GB de memoria unificada. Por debajo de eso, baja a Qwen2.5-Coder 7B y acepta la menor precisión — o evita la revisión local para cualquier cosa sensible en seguridad.',
@@ -1199,7 +1199,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Precios de CodeRabbit](https://www.coderabbit.ai/pricing) — Niveles Essentials, Team, Advanced y Enterprise, la prueba de 14 días, y el acceso gratuito para repositorios públicos — verificado el 2026-09-01.',
           '[PR-Agent (mantenido por la comunidad)](https://github.com/The-PR-Agent/pr-agent) — Agente de revisión de PR con licencia Apache 2.0 y autoalojable, donado por Qodo a la comunidad en 2026.',
-          '[Mejores LLM locales para revisión de código (PromptQuorum)](/es/local-llms/best-local-llms-code-review) — Comparación clasificada de Qwen3-Coder, Llama 3.3 y DeepSeek-R1 para revisión de código local, incluida la cifra del 88% de detección de errores para Qwen2.5-Coder 32B citada en esta página.',
+          '[Mejores LLM locales para revisión de código (PromptQuorum)](/es/local-llms/best-local-llms-code-review) — Comparación clasificada de Qwen3-Coder, Llama 3.3 y DeepSeek-R1 para revisión de código local.',
           '[CodeRabbit vs Greptile vs Qodo (PromptQuorum)](/es/local-llms/best-ai-code-review-tools) — La comparación completa en la nube a tres bandas a la que remite esta página en lugar de repetirla.',
         ],
       },
@@ -1220,7 +1220,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       headline: 'Revisión de código con IA local vs. CodeRabbit: ¿vale la pena hacerlo tú mismo?',
       description: 'Si un pipeline autoalojado de Qwen2.5-Coder 32B + PR-Agent puede reemplazar a CodeRabbit para la revisión de código con IA — compromisos honestos, precios verificados y una recomendación según el caso de uso.',
       datePublished: '2026-09-01',
-      dateModified: '2026-09-01',
+      dateModified: '2026-12-13',
       url: 'https://www.promptquorum.com/es/local-llms/local-ai-code-review-vs-coderabbit',
       inLanguage: 'es',
       proficiencyLevel: 'Advanced',
@@ -1351,7 +1351,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     leadAnswerBlock: '**Optez pour le local si la confidentialité du code compte plus que détecter chaque bug, si vous exploitez déjà un montage LLM local, ou si vous relisez des dépôts personnels à faible enjeu — associez Qwen2.5-Coder 32B (20 Go de VRAM, Apache 2.0) au harness open source PR-Agent et à un hook git, pour 0 $/mois. Optez pour CodeRabbit si vous avez besoin d\'une qualité de revue digne de la production, si vous voulez que ce soit opérationnel en cinq minutes, ou si vous relisez du code client propriétaire — à partir de 24 $/développeur/mois, et gratuit à vie sur les dépôts publics.** Il n\'existe pas de clone local propre de CodeRabbit ; la voie locale signifie assembler vous-même un modèle, un harness de revue et un hook.',
     quickAnswerTop: {
       question: 'Un LLM local peut-il remplacer CodeRabbit pour la revue de code IA ?',
-      answer: '**Partiellement.** Un modèle Qwen2.5-Coder 32B auto-hébergé pilotant le harness open source PR-Agent détecte environ 88 % des bugs qu\'un modèle 7B laisserait passer, et ne coûte rien au-delà du matériel que vous possédez peut-être déjà — mais il reste en retrait face à la revue de CodeRabbit, adossée à des modèles de pointe, sur les diffs complexes multi-fichiers, et demande une après-midi de configuration plutôt qu\'une inscription de cinq minutes. Aucun produit open source unique ne réplique CodeRabbit fonctionnalité par fonctionnalité ; l\'option « locale » est un assemblage de plusieurs pièces, pas une seule installation.',
+      answer: '**Partiellement.** Un modèle Qwen2.5-Coder 32B auto-hébergé pilotant le harness open source PR-Agent détecte environ 88 % des bugs injectés dans les tests internes de PromptQuorum (un modèle 7B : environ 60 %) et ne coûte rien au-delà du matériel que vous possédez peut-être déjà — mais il reste en retrait face à la revue de CodeRabbit, adossée à des modèles de pointe, sur les diffs complexes multi-fichiers, et demande une après-midi de configuration plutôt qu\'une inscription de cinq minutes. Aucun produit open source unique ne réplique CodeRabbit fonctionnalité par fonctionnalité ; l\'option « locale » est un assemblage de plusieurs pièces, pas une seule installation.',
       bullets: [
         '**Le local l\'emporte sur :** la confidentialité (le code ne quitte jamais votre machine), le coût (0 $/mois après le matériel), et le contrôle total du prompt de revue',
         '**CodeRabbit l\'emporte sur :** le temps de configuration (des minutes, pas une après-midi), la qualité de revue sur les diffs complexes, et une charge de maintenance nulle',
@@ -1474,7 +1474,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Construire un pipeline de revue de code local',
         content: '**Le montage local aujourd\'hui, ce sont trois pièces : un modèle de code auto-hébergé, un harness de revue open source, et un hook qui l\'exécute sur chaque diff — pas une app unique à installer.** Soyez lucide dès le départ : c\'est du travail d\'assemblage, pas un achat de produit.',
         items: [
-          '**Le modèle :** Qwen2.5-Coder 32B (Alibaba, Apache 2.0) est la base pratique — il faut environ 20 Go de VRAM ou de mémoire unifiée en quantization Q4_K_M, et il détecte environ 88 % des bugs injectés dans les tests derrière notre [guide des LLM locaux pour la revue de code](/fr/local-llms/best-local-llms-code-review). Sur du matériel plus limité, Qwen2.5-Coder 7B (environ 5 Go) convient pour un retour de niveau lint mais approche plutôt les 60 % de précision — traitez-le comme une première passe, pas comme un filtre définitif.',
+          '**Le modèle :** Qwen2.5-Coder 32B (Alibaba, Apache 2.0) est la base pratique — il faut environ 20 Go de VRAM ou de mémoire unifiée en quantization Q4_K_M, et il détecte environ 88 % des bugs injectés dans les tests internes de PromptQuorum (choix des modèles : [guide des LLM locaux pour la revue de code](/fr/local-llms/best-local-llms-code-review)). Sur du matériel plus limité, Qwen2.5-Coder 7B (environ 5 Go) convient pour un retour de niveau lint mais approche plutôt les 60 % de précision — traitez-le comme une première passe, pas comme un filtre définitif.',
           '**Le harness :** [PR-Agent](https://github.com/The-PR-Agent/pr-agent) est un agent de revue de PR open source (Apache 2.0) et auto-hébergeable — construit à l\'origine par Qodo/CodiumAI, donné à la communauté en 2026 et désormais maintenu sous l\'organisation GitHub The-PR-Agent, propriété de la communauté. Il tourne via CLI, Docker, GitHub Actions ou un webhook, et appelle n\'importe quel endpoint compatible OpenAI — y compris un serveur Ollama ou vLLM local.',
           '**Le câblage :** pointez la configuration de modèle de PR-Agent vers l\'API compatible OpenAI de votre serveur d\'inférence local (Ollama comme vLLM en exposent une), puis déclenchez-le depuis un hook git pre-commit pour un retour purement local, ou depuis une étape GitHub Actions/GitLab CI pour qu\'il commente chaque pull request, comme le fait CodeRabbit.',
           '**Une configuration minimale réaliste :** un GPU avec 20+ Go de VRAM (une RTX 4090 ou mieux) ou un Mac Apple Silicon avec 32+ Go de mémoire unifiée. En dessous, passez à Qwen2.5-Coder 7B et acceptez la précision plus faible — ou renoncez à la revue locale pour tout ce qui est sensible côté sécurité.',
@@ -1634,7 +1634,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Tarifs CodeRabbit](https://www.coderabbit.ai/pricing) — Paliers Essentials, Team, Advanced et Enterprise, l\'essai de 14 jours, et l\'accès gratuit pour les dépôts publics — vérifié le 2026-09-01.',
           '[PR-Agent (maintenu par la communauté)](https://github.com/The-PR-Agent/pr-agent) — Agent de revue de PR sous licence Apache 2.0, auto-hébergeable, donné à la communauté par Qodo en 2026.',
-          '[Meilleurs LLM locaux pour la revue de code (PromptQuorum)](/fr/local-llms/best-local-llms-code-review) — Comparatif classé de Qwen3-Coder, Llama 3.3 et DeepSeek-R1 pour la revue de code locale, incluant le chiffre de 88 % de détection de bugs pour Qwen2.5-Coder 32B cité sur cette page.',
+          '[Meilleurs LLM locaux pour la revue de code (PromptQuorum)](/fr/local-llms/best-local-llms-code-review) — Comparatif classé de Qwen3-Coder, Llama 3.3 et DeepSeek-R1 pour la revue de code locale.',
           '[CodeRabbit vs Greptile vs Qodo (PromptQuorum)](/fr/local-llms/best-ai-code-review-tools) — Le comparatif cloud à trois complet vers lequel cette page renvoie plutôt que de le refaire.',
         ],
       },
@@ -1655,7 +1655,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       headline: 'Revue de code IA locale vs CodeRabbit : le DIY en vaut-il la peine ?',
       description: 'Si un pipeline auto-hébergé Qwen2.5-Coder 32B + PR-Agent peut remplacer CodeRabbit pour la revue de code IA — arbitrages honnêtes, tarifs vérifiés, et une recommandation par cas d\'usage.',
       datePublished: '2026-09-01',
-      dateModified: '2026-09-01',
+      dateModified: '2026-12-13',
       url: 'https://www.promptquorum.com/fr/local-llms/local-ai-code-review-vs-coderabbit',
       inLanguage: 'fr',
       proficiencyLevel: 'Advanced',
@@ -1786,7 +1786,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     leadAnswerBlock: '**コードのプライバシーがバグ検出率より重要、すでにローカルLLM環境がある、あるいは低リスクの個人リポジトリをレビューするならローカル一択です。Qwen2.5-Coder 32B（20GB VRAM、Apache 2.0）とオープンソースのPR-Agentハーネス、gitフックを組み合わせれば月0ドルで運用できます。本番品質のレビューが必要、5分で動かしたい、または顧客の非公開コードをレビューするならCodeRabbitです。月24ドル/開発者から、パブリックリポジトリなら永久無料です。** CodeRabbitをそのまま置き換えるローカルのクローンは存在しません。ローカルの道を選ぶとは、モデル・レビューハーネス・フックを自分で組み立てることを意味します。',
     quickAnswerTop: {
       question: 'ローカルLLMはAIコードレビューでCodeRabbitを代替できますか？',
-      answer: '**部分的には可能です。** 自社運用のQwen2.5-Coder 32Bモデルでオープンソースのハーネス、PR-Agentを動かすと、7Bモデルが見逃すバグの約88%を検出でき、すでに持っているハードウェア以外に費用はかかりません。ただし複雑なマルチファイル差分では、フロンティアモデルに支えられたCodeRabbitのレビューに劣りますし、5分の登録ではなく半日の構築作業が必要です。CodeRabbitを機能単位でそのまま再現するオープンソース製品は1つも存在せず、「ローカル」という選択肢は複数のパーツを自分で組み立てたものです。',
+      answer: '**部分的には可能です。** 自社運用のQwen2.5-Coder 32Bモデルでオープンソースのハーネス、PR-Agentを動かすと、PromptQuorumの社内テストでは注入したバグの約88%を検出でき（7Bモデルはおよそ60%）、すでに持っているハードウェア以外に費用はかかりません。ただし複雑なマルチファイル差分では、フロンティアモデルに支えられたCodeRabbitのレビューに劣りますし、5分の登録ではなく半日の構築作業が必要です。CodeRabbitを機能単位でそのまま再現するオープンソース製品は1つも存在せず、「ローカル」という選択肢は複数のパーツを自分で組み立てたものです。',
       bullets: [
         '**ローカルが勝る点：** プライバシー（コードが自分のマシンから出ない）、コスト（ハードウェア以外は月0ドル）、レビュープロンプトの完全な制御',
         '**CodeRabbitが勝る点：** 構築時間（半日ではなく数分）、複雑な差分でのレビュー品質、メンテナンス負荷ゼロ',
@@ -1837,7 +1837,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           '**CodeRabbitをそのまま置き換えるローカルのクローンは存在しません。** ローカルへ行くとは、コーディングモデル＋レビューハーネス＋gitフックを組み立てることであり、1つの競合アプリをインストールすることではありません。',
-          '**最小構成のローカルモデル：** Qwen2.5-Coder 32B、Q4_K_MでVRAM/RAM 20GB、Apache 2.0ライセンス——社内ベンチマークでは注入したバグの約88%を検出。1段階小さいQwen2.5-Coder 7B（5GB）はおよそ60%にとどまります。',
+          '**最小構成のローカルモデル：** Qwen2.5-Coder 32B、Q4_K_MでVRAM/RAM 20GB、Apache 2.0ライセンス——PromptQuorumの社内テストでは注入したバグの約88%を検出。1段階小さいQwen2.5-Coder 7B（5GB）はおよそ60%にとどまります。',
           '**レビューハーネス：** PR-Agent（Apache 2.0）。2026年にQodoからコミュニティへ寄贈され、現在はthe-pr-agent組織のもとで保守されています——CLI、Docker、GitHub Actionsで自社運用可能です。',
           '**正直な限界：** ローカルのコーディングモデルは、複雑なマルチファイル差分のレビューでは依然としてフロンティアのクラウドモデルに及びません。ローカルは「ほとんどのPRには十分」であって、同等の置き換えではないと捉えてください。',
           '**CodeRabbitの料金（2026年9月1日確認）：** Essentials 月24ドル/開発者、Team 48ドル、Advanced 72ドル（いずれも年払い）、Enterpriseは自社運用込みの個別見積もり。パブリックリポジトリは永久無料、有料プランはすべて14日間トライアル付き。',
@@ -1909,7 +1909,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'ローカルコードレビューパイプラインの構築',
         content: '**今日のローカル構成は3つのパーツです。自社運用のコーディングモデル、オープンソースのレビューハーネス、そしてすべての差分で実行するフック——1つのアプリをインストールするのではありません。** 最初からはっきりさせておきましょう。これは組み立て作業であり、製品の購入ではありません。',
         items: [
-          '**モデル：** Qwen2.5-Coder 32B（Alibaba、Apache 2.0）が実用的な基準です——Q4_K_M量子化でVRAMまたは統合メモリが約20GB必要で、[コードレビュー向けローカルLLMガイド](/ja/local-llms/best-local-llms-code-review)のベンチマークでは注入したバグの約88%を検出します。ハードウェアが限られる場合、Qwen2.5-Coder 7B（約5GB）はlintレベルのフィードバックには使えますが、精度はおよそ60%にとどまります——最終ゲートではなく一次チェックとして扱ってください。',
+          '**モデル：** Qwen2.5-Coder 32B（Alibaba、Apache 2.0）が実用的な基準です——Q4_K_M量子化でVRAMまたは統合メモリが約20GB必要で、PromptQuorumの社内テストでは注入したバグの約88%を検出します（モデルの選択肢は[コードレビュー向けローカルLLMガイド](/ja/local-llms/best-local-llms-code-review)を参照）。ハードウェアが限られる場合、Qwen2.5-Coder 7B（約5GB）はlintレベルのフィードバックには使えますが、精度はおよそ60%にとどまります——最終ゲートではなく一次チェックとして扱ってください。',
           '**ハーネス：** [PR-Agent](https://github.com/The-PR-Agent/pr-agent)はオープンソース（Apache 2.0）で自社運用可能なPRレビューエージェントです——もともとQodo/CodiumAIが構築し、2026年にコミュニティへ寄贈され、現在はコミュニティ所有のThe-PR-Agent GitHub組織のもとで保守されています。CLI、Docker、GitHub Actions、またはWebhookで動作し、ローカルのOllamaやvLLMサーバーを含む、OpenAI互換のエンドポイントを何でも呼び出せます。',
           '**配線：** PR-Agentのモデル設定を、ローカル推論サーバーのOpenAI互換API（OllamaとvLLMのどちらも提供しています）へ向け、gitのpre-commitフックからローカル限定のフィードバックとしてトリガーするか、GitHub Actions/GitLab CIのステップから、CodeRabbitと同じようにすべてのプルリクエストにコメントさせます。',
           '**現実的な最小スペック：** VRAM 20GB以上のGPU（RTX 4090以上）、またはユニファイドメモリ32GB以上のApple Siliconマシン。それ未満ならQwen2.5-Coder 7Bに落とし、精度の低下を受け入れるか、セキュリティ上重要なものについてはローカルレビューを見送ってください。',
@@ -2069,7 +2069,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[CodeRabbitの料金](https://www.coderabbit.ai/pricing)：Essentials・Team・Advanced・Enterpriseの各プラン、14日間トライアル、パブリックリポジトリの無料アクセス——2026年9月1日確認。',
           '[PR-Agent（コミュニティ保守）](https://github.com/The-PR-Agent/pr-agent)：Apache 2.0ライセンスの自社運用可能なPRレビューエージェント。2026年にQodoからコミュニティへ寄贈。',
-          '[コードレビュー向けベストローカルLLM（PromptQuorum）](/ja/local-llms/best-local-llms-code-review)：コードレビュー向けQwen3-Coder、Llama 3.3、DeepSeek-R1のランキング比較。本ページで引用したQwen2.5-Coder 32Bの88%というバグ検出率の出典を含む。',
+          '[コードレビュー向けベストローカルLLM（PromptQuorum）](/ja/local-llms/best-local-llms-code-review)：コードレビュー向けQwen3-Coder、Llama 3.3、DeepSeek-R1のランキング比較。',
           '[CodeRabbit vs Greptile vs Qodo（PromptQuorum）](/ja/local-llms/best-ai-code-review-tools)：本ページが再論するのではなく参照する、3社によるクラウド比較の全体。',
         ],
       },
@@ -2090,7 +2090,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       headline: 'ローカルAIコードレビュー vs CodeRabbit：自作は割に合うか？',
       description: '自社運用のQwen2.5-Coder 32B + PR-Agentパイプラインで、AIコードレビューにおいてCodeRabbitを代替できるか——正直なトレードオフ、確認済みの料金、ユースケース別の推奨。',
       datePublished: '2026-09-01',
-      dateModified: '2026-09-01',
+      dateModified: '2026-12-13',
       url: 'https://www.promptquorum.com/ja/local-llms/local-ai-code-review-vs-coderabbit',
       inLanguage: 'ja',
       proficiencyLevel: 'Advanced',
@@ -2221,7 +2221,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     leadAnswerBlock: '**如果代码隐私比抓住每一个 bug 更重要，你已经在运行本地 LLM 环境，或者只审查低风险的个人仓库，就选本地方案——把 Qwen2.5-Coder 32B（20 GB VRAM，Apache 2.0）与开源的 PR-Agent 审查框架和一个 git 钩子组合起来，每月 0 美元。如果你需要生产级的审查质量、想要五分钟内就能用起来，或者要审查客户的专有代码，就选 CodeRabbit——起价每位开发者每月 24 美元，公开仓库永久免费。** 市面上没有干净利落的 CodeRabbit 本地克隆版；走本地路线意味着你要自己组装模型、审查框架和钩子。',
     quickAnswerTop: {
       question: '本地 LLM 能在 AI 代码审查上替代 CodeRabbit 吗？',
-      answer: '**部分可以。** 用自托管的 Qwen2.5-Coder 32B 模型驱动开源的 PR-Agent 审查框架，能发现大约 88% 的、7B 模型会漏掉的 bug，除了你可能本来就有的硬件外不产生任何费用——但在复杂的多文件差异上，它仍不及 CodeRabbit 那种由前沿模型支撑的审查，而且需要一个下午的搭建时间，而不是五分钟的注册。没有任何单一的开源产品能逐项复刻 CodeRabbit 的功能；「本地」这个选项是把好几块拼装起来，而不是安装一个东西。',
+      answer: '**部分可以。** 用自托管的 Qwen2.5-Coder 32B 模型驱动开源的 PR-Agent 审查框架，在 PromptQuorum 的内部测试中能发现大约 88% 被注入的 bug（7B 模型约 60%），除了你可能本来就有的硬件外不产生任何费用——但在复杂的多文件差异上，它仍不及 CodeRabbit 那种由前沿模型支撑的审查，而且需要一个下午的搭建时间，而不是五分钟的注册。没有任何单一的开源产品能逐项复刻 CodeRabbit 的功能；「本地」这个选项是把好几块拼装起来，而不是安装一个东西。',
       bullets: [
         '**本地方案的优势：** 隐私（代码不离开你的机器）、成本（硬件之外每月 0 美元）、对审查提示词的完全掌控',
         '**CodeRabbit 的优势：** 搭建时间（几分钟而非一个下午）、复杂差异上的审查质量，以及零维护负担',
@@ -2272,7 +2272,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           '**不存在干净利落的 CodeRabbit 本地克隆版。** 走本地路线意味着组装一个编程模型 + 一个审查框架 + 一个 git 钩子，而不是安装一个竞品应用。',
-          '**最小可用的本地模型：** Qwen2.5-Coder 32B，Q4_K_M 量化下需要 20 GB VRAM/RAM，Apache 2.0 许可证——在内部基准测试中能发现大约 88% 被注入的 bug；低一档的 Qwen2.5-Coder 7B（5 GB）大约只能达到 60%。',
+          '**最小可用的本地模型：** Qwen2.5-Coder 32B，Q4_K_M 量化下需要 20 GB VRAM/RAM，Apache 2.0 许可证——在 PromptQuorum 的内部测试中能发现大约 88% 被注入的 bug；低一档的 Qwen2.5-Coder 7B（5 GB）大约只能达到 60%。',
           '**审查框架：** PR-Agent（Apache 2.0），由 Qodo 于 2026 年捐赠给社区，现由 the-pr-agent 组织维护——可通过 CLI、Docker 或 GitHub Actions 自托管。',
           '**诚实地说：** 在复杂的多文件差异审查上，本地编程模型仍落后于前沿云端模型——把本地方案当作「对多数 PR 来说够用」，而不是等价替代品。',
           '**CodeRabbit 定价（2026 年 9 月 1 日核实）：** Essentials 每位开发者每月 24 美元，Team 48 美元，Advanced 72 美元（均为按年付费），Enterprise 定制报价并支持自托管；公开仓库永久免费，每个付费层级均提供 14 天试用。',
@@ -2344,7 +2344,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '搭建本地代码审查流水线',
         content: '**目前的本地方案由三部分组成：一个自托管的编程模型、一个开源审查框架，以及一个在每次差异上运行它的钩子——而不是一个你直接安装的应用。** 在开始之前要看清楚这一点：这是组装工作，不是购买产品。',
         items: [
-          '**模型：** Qwen2.5-Coder 32B（阿里巴巴，Apache 2.0）是实用的基准选择——在 Q4_K_M 量化下大约需要 20 GB VRAM 或统一内存，在我们[代码审查最佳本地 LLM 指南](/zh/local-llms/best-local-llms-code-review)背后的基准测试中，能发现大约 88% 被注入的 bug。硬件更紧张时，Qwen2.5-Coder 7B（约 5 GB）可用于 lint 级别的反馈，但准确率大约只有 60%——把它当作初步检查，而不是最终把关。',
+          '**模型：** Qwen2.5-Coder 32B（阿里巴巴，Apache 2.0）是实用的基准选择——在 Q4_K_M 量化下大约需要 20 GB VRAM 或统一内存，在 PromptQuorum 的内部测试中能发现大约 88% 被注入的 bug（模型选择见[代码审查最佳本地 LLM 指南](/zh/local-llms/best-local-llms-code-review)）。硬件更紧张时，Qwen2.5-Coder 7B（约 5 GB）可用于 lint 级别的反馈，但准确率大约只有 60%——把它当作初步检查，而不是最终把关。',
           '**框架：** [PR-Agent](https://github.com/The-PR-Agent/pr-agent) 是一个开源（Apache 2.0）、可自托管的 PR 审查代理——最初由 Qodo/CodiumAI 构建，于 2026 年捐赠给社区，现在由社区拥有的 The-PR-Agent GitHub 组织维护。它可以通过 CLI、Docker、GitHub Actions 或 webhook 运行，并能调用任何兼容 OpenAI 接口的端点——包括本地的 Ollama 或 vLLM 服务器。',
           '**连接：** 把 PR-Agent 的模型配置指向你本地推理服务器的 OpenAI 兼容 API（Ollama 和 vLLM 都提供这样的接口），然后通过 git 的 pre-commit 钩子触发它以获得仅限本地的反馈，或者通过 GitHub Actions/GitLab CI 步骤触发，让它像 CodeRabbit 一样对每个拉取请求发表评论。',
           '**现实的最低配置：** 一块 20 GB 以上 VRAM 的 GPU（RTX 4090 或更高），或一台 32 GB 以上统一内存的 Apple Silicon Mac。低于这个配置，就退而使用 Qwen2.5-Coder 7B 并接受更低的准确率——或者对任何安全敏感的内容跳过本地审查。',
@@ -2504,7 +2504,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[CodeRabbit 定价](https://www.coderabbit.ai/pricing)：Essentials、Team、Advanced 和 Enterprise 各层级、14 天试用，以及公开仓库的免费访问——于 2026 年 9 月 1 日核实。',
           '[PR-Agent（社区维护）](https://github.com/The-PR-Agent/pr-agent)：Apache 2.0 许可证、可自托管的 PR 审查代理，由 Qodo 于 2026 年捐赠给社区。',
-          '[代码审查最佳本地 LLM（PromptQuorum）](/zh/local-llms/best-local-llms-code-review)：针对本地代码审查的 Qwen3-Coder、Llama 3.3 和 DeepSeek-R1 排行对比，包含本页引用的 Qwen2.5-Coder 32B 88% bug 发现率数据的出处。',
+          '[代码审查最佳本地 LLM（PromptQuorum）](/zh/local-llms/best-local-llms-code-review)：针对本地代码审查的 Qwen3-Coder、Llama 3.3 和 DeepSeek-R1 排行对比。',
           '[CodeRabbit vs Greptile vs Qodo（PromptQuorum）](/zh/local-llms/best-ai-code-review-tools)：本页参照而非重复讨论的完整三方云端对比。',
         ],
       },
@@ -2525,7 +2525,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       headline: '本地 AI 代码审查 vs CodeRabbit：自己动手值得吗？',
       description: '一套自托管的 Qwen2.5-Coder 32B + PR-Agent 流水线能否在 AI 代码审查上替代 CodeRabbit——诚实的权衡、核实过的价格，以及基于使用场景的推荐。',
       datePublished: '2026-09-01',
-      dateModified: '2026-09-01',
+      dateModified: '2026-12-13',
       url: 'https://www.promptquorum.com/zh/local-llms/local-ai-code-review-vs-coderabbit',
       inLanguage: 'zh',
       proficiencyLevel: 'Advanced',
@@ -2656,7 +2656,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     leadAnswerBlock: '**Vá de local se a privacidade do código importa mais do que pegar o último bug, você já tem um setup de LLM local rodando, ou revisa repositórios pessoais de baixo risco — combine o Qwen2.5-Coder 32B (20GB de VRAM, Apache 2.0) com o harness open source PR-Agent e um git hook, por $0/mês. Vá de CodeRabbit se precisa de qualidade de revisão nível produção, quer funcionando em cinco minutos, ou revisa código proprietário de clientes — começa em $24/desenvolvedor/mês e é gratuito para sempre em repositórios públicos.** Não existe um clone local limpo do CodeRabbit; o caminho local significa montar você mesmo um modelo, um harness de revisão e um hook.',
     quickAnswerTop: {
       question: 'Um LLM local pode substituir o CodeRabbit na revisão de código com IA?',
-      answer: '**Parcialmente.** Um modelo Qwen2.5-Coder 32B self-hosted rodando o harness open source PR-Agent detecta cerca de 88% dos bugs que um modelo de 7B deixaria passar, e não custa nada além do hardware que você talvez já tenha — mas fica atrás da revisão do CodeRabbit, apoiada em modelos de fronteira, em diffs complexos com vários arquivos, e exige uma tarde de configuração em vez de um cadastro de cinco minutos. Não existe um único produto open source que replique o CodeRabbit função por função; a opção "local" são várias peças montadas, não uma instalação única.',
+      answer: '**Parcialmente.** Um modelo Qwen2.5-Coder 32B self-hosted rodando o harness open source PR-Agent detecta, nos testes internos da PromptQuorum, cerca de 88% dos bugs injetados (um modelo de 7B, cerca de 60%) e não custa nada além do hardware que você talvez já tenha — mas fica atrás da revisão do CodeRabbit, apoiada em modelos de fronteira, em diffs complexos com vários arquivos, e exige uma tarde de configuração em vez de um cadastro de cinco minutos. Não existe um único produto open source que replique o CodeRabbit função por função; a opção "local" são várias peças montadas, não uma instalação única.',
       bullets: [
         '**O local ganha em:** privacidade (o código nunca sai da sua máquina), custo ($0/mês além do hardware) e controle total sobre o prompt de revisão',
         '**O CodeRabbit ganha em:** tempo de configuração (minutos, não uma tarde), qualidade de revisão em diffs complexos e zero carga de manutenção',
@@ -2779,7 +2779,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Como montar um pipeline de revisão de código local',
         content: '**O setup local hoje são três peças: um modelo de código self-hosted, um harness de revisão open source e um hook que o executa em cada diff — não um único app que você instala.** Deixe isso claro desde o início: isso é trabalho de montagem, não uma compra de produto.',
         items: [
-          '**O modelo:** Qwen2.5-Coder 32B (Alibaba, Apache 2.0) é a base prática — precisa de cerca de 20GB de VRAM ou memória unificada em quantização Q4_K_M e detecta cerca de 88% dos bugs injetados nos testes por trás do nosso [guia de LLMs locais para revisão de código](/pt/local-llms/best-local-llms-code-review). Em hardware mais limitado, o Qwen2.5-Coder 7B (cerca de 5GB) serve para feedback nível lint mas fica mais perto de 60% de precisão — trate-o como uma primeira passada, não como um filtro definitivo.',
+          '**O modelo:** Qwen2.5-Coder 32B (Alibaba, Apache 2.0) é a base prática — precisa de cerca de 20GB de VRAM ou memória unificada em quantização Q4_K_M e detecta cerca de 88% dos bugs injetados nos testes internos da PromptQuorum (opções de modelo: [guia de LLMs locais para revisão de código](/pt/local-llms/best-local-llms-code-review)). Em hardware mais limitado, o Qwen2.5-Coder 7B (cerca de 5GB) serve para feedback nível lint mas fica mais perto de 60% de precisão — trate-o como uma primeira passada, não como um filtro definitivo.',
           '**O harness:** [PR-Agent](https://github.com/The-PR-Agent/pr-agent) é um agente de revisão de PR open source (Apache 2.0) e self-hostable — construído originalmente pela Qodo/CodiumAI, doado à comunidade em 2026 e agora mantido sob a organização The-PR-Agent no GitHub, de propriedade da comunidade. Roda via CLI, Docker, GitHub Actions ou um webhook, e chama qualquer endpoint compatível com OpenAI — incluindo um servidor local do Ollama ou vLLM.',
           '**A conexão:** aponte a configuração de modelo do PR-Agent para a API compatível com OpenAI do seu servidor de inferência local (tanto Ollama quanto vLLM expõem uma), e então dispare a partir de um hook de pre-commit do git para feedback só local, ou a partir de uma etapa do GitHub Actions/GitLab CI para comentar em cada pull request, como o CodeRabbit faz.',
           '**Uma especificação mínima realista:** uma GPU com 20+ GB de VRAM (uma RTX 4090 ou melhor) ou um Mac com Apple Silicon com 32+ GB de memória unificada. Abaixo disso, desça para o Qwen2.5-Coder 7B e aceite a precisão menor — ou evite revisão local para qualquer coisa sensível em segurança.',
@@ -2939,7 +2939,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Preços do CodeRabbit](https://www.coderabbit.ai/pricing) — Níveis Essentials, Team, Advanced e Enterprise, o teste de 14 dias, e o acesso gratuito para repositórios públicos — verificado em 2026-09-01.',
           '[PR-Agent (mantido pela comunidade)](https://github.com/The-PR-Agent/pr-agent) — Agente de revisão de PR com licença Apache 2.0 e self-hostable, doado pela Qodo à comunidade em 2026.',
-          '[Melhores LLMs locais para revisão de código (PromptQuorum)](/pt/local-llms/best-local-llms-code-review) — Comparação ranqueada de Qwen3-Coder, Llama 3.3 e DeepSeek-R1 para revisão de código local, incluindo o número de 88% de detecção de bugs para o Qwen2.5-Coder 32B citado nesta página.',
+          '[Melhores LLMs locais para revisão de código (PromptQuorum)](/pt/local-llms/best-local-llms-code-review) — Comparação ranqueada de Qwen3-Coder, Llama 3.3 e DeepSeek-R1 para revisão de código local.',
           '[CodeRabbit vs Greptile vs Qodo (PromptQuorum)](/pt/local-llms/best-ai-code-review-tools) — A comparação completa em nuvem entre os três para a qual esta página remete em vez de repeti-la.',
         ],
       },
@@ -2960,7 +2960,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       headline: 'Revisão de código com IA local vs. CodeRabbit: vale a pena fazer você mesmo?',
       description: 'Se um pipeline self-hosted de Qwen2.5-Coder 32B + PR-Agent pode substituir o CodeRabbit para revisão de código com IA — trocas honestas, preços verificados e uma recomendação por caso de uso.',
       datePublished: '2026-09-01',
-      dateModified: '2026-09-01',
+      dateModified: '2026-12-13',
       url: 'https://www.promptquorum.com/pt/local-llms/local-ai-code-review-vs-coderabbit',
       inLanguage: 'pt-BR',
       proficiencyLevel: 'Advanced',
@@ -3091,7 +3091,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     leadAnswerBlock: '**اختر المحلي إذا كانت خصوصية الكود أهم من اكتشاف آخر خطأ، ولديك بالفعل إعداد LLM محلي يعمل، أو تراجع مستودعات شخصية منخفضة المخاطر — اجمع بين Qwen2.5-Coder 32B (20 جيجابايت من VRAM، رخصة Apache 2.0) وأداة المراجعة مفتوحة المصدر PR-Agent وhook من git، مقابل 0 دولار شهريًا. اختر CodeRabbit إذا كنت تحتاج جودة مراجعة بمستوى الإنتاج، وتريدها تعمل خلال خمس دقائق، أو تراجع كودًا مملوكًا لعملاء — يبدأ من 24 دولارًا لكل مطور شهريًا ومجاني إلى الأبد في المستودعات العامة.** لا يوجد نسخة محلية نظيفة من CodeRabbit؛ المسار المحلي يعني تجميع نموذج وأداة مراجعة وhook بنفسك.',
     quickAnswerTop: {
       question: 'هل يمكن لنموذج LLM محلي أن يحل محل CodeRabbit في مراجعة الكود بالذكاء الاصطناعي؟',
-      answer: '**جزئيًا.** يكتشف نموذج Qwen2.5-Coder 32B ذاتي الاستضافة الذي يشغّل أداة PR-Agent مفتوحة المصدر نحو 88% من الأخطاء التي قد يفوتها نموذج بحجم 7B، ولا يكلف شيئًا سوى العتاد الذي قد تملكه بالفعل — لكنه يتأخر عن مراجعة CodeRabbit المدعومة بنماذج متطورة في الفروقات (diffs) المعقدة متعددة الملفات، ويتطلب فترة بعد ظهر كاملة للإعداد بدلًا من تسجيل خمس دقائق. لا يوجد منتج واحد مفتوح المصدر يحاكي CodeRabbit وظيفة بوظيفة؛ الخيار "المحلي" هو عدة أجزاء مجمّعة، وليس تثبيتًا واحدًا.',
+      answer: '**جزئيًا.** يكتشف نموذج Qwen2.5-Coder 32B ذاتي الاستضافة الذي يشغّل أداة PR-Agent مفتوحة المصدر نحو 88% من الأخطاء المحقونة في اختبارات PromptQuorum الداخلية (ونحو 60% لنموذج بحجم 7B)، ولا يكلف شيئًا سوى العتاد الذي قد تملكه بالفعل — لكنه يتأخر عن مراجعة CodeRabbit المدعومة بنماذج متطورة في الفروقات (diffs) المعقدة متعددة الملفات، ويتطلب فترة بعد ظهر كاملة للإعداد بدلًا من تسجيل خمس دقائق. لا يوجد منتج واحد مفتوح المصدر يحاكي CodeRabbit وظيفة بوظيفة؛ الخيار "المحلي" هو عدة أجزاء مجمّعة، وليس تثبيتًا واحدًا.',
       bullets: [
         '**يتفوق المحلي في:** الخصوصية (الكود لا يغادر جهازك أبدًا)، التكلفة (0 دولار شهريًا بخلاف العتاد)، والتحكم الكامل في موجّه المراجعة',
         '**يتفوق CodeRabbit في:** وقت الإعداد (دقائق وليس بعد ظهر كاملًا)، جودة المراجعة في الفروقات المعقدة، وانعدام عبء الصيانة',
@@ -3214,7 +3214,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'كيفية بناء خط أنابيب مراجعة كود محلي',
         content: '**الإعداد المحلي اليوم هو ثلاثة أجزاء: نموذج كود ذاتي الاستضافة، وأداة مراجعة مفتوحة المصدر، وhook يشغّلها عند كل فرق (diff) — وليس تطبيقًا واحدًا تثبّته.** كن واضحًا حيال ذلك من البداية: هذا عمل تجميع، وليس شراء منتج.',
         items: [
-          '**النموذج:** Qwen2.5-Coder 32B (Alibaba، رخصة Apache 2.0) هو الأساس العملي — يحتاج نحو 20 جيجابايت من VRAM أو ذاكرة موحدة بتكميم Q4_K_M ويكتشف نحو 88% من الأخطاء المحقونة في الاختبارات وراء [دليلنا لنماذج LLM المحلية لمراجعة الكود](/ar/local-llms/best-local-llms-code-review). على عتاد أضيق، يصلح Qwen2.5-Coder 7B (نحو 5 جيجابايت) لتعليقات بمستوى linting لكنه يقترب أكثر من دقة 60% — عامله كتمريرة أولى، لا كمرشح مراجعة نهائي.',
+          '**النموذج:** Qwen2.5-Coder 32B (Alibaba، رخصة Apache 2.0) هو الأساس العملي — يحتاج نحو 20 جيجابايت من VRAM أو ذاكرة موحدة بتكميم Q4_K_M ويكتشف نحو 88% من الأخطاء المحقونة في اختبارات PromptQuorum الداخلية (خيارات النماذج: [دليلنا لنماذج LLM المحلية لمراجعة الكود](/ar/local-llms/best-local-llms-code-review)). على عتاد أضيق، يصلح Qwen2.5-Coder 7B (نحو 5 جيجابايت) لتعليقات بمستوى linting لكنه يقترب أكثر من دقة 60% — عامله كتمريرة أولى، لا كمرشح مراجعة نهائي.',
           '**الأداة:** [PR-Agent](https://github.com/The-PR-Agent/pr-agent) هو وكيل مراجعة طلبات سحب مفتوح المصدر (Apache 2.0) وقابل للاستضافة الذاتية — بُني أصلًا من قبل Qodo/CodiumAI، وتبرعت به للمجتمع في 2026 ويُصان الآن تحت منظمة The-PR-Agent على GitHub المملوكة للمجتمع. يعمل عبر CLI أو Docker أو GitHub Actions أو webhook، ويستدعي أي نقطة نهاية متوافقة مع OpenAI — بما في ذلك خادم Ollama أو vLLM محلي.',
           '**الربط:** وجّه إعداد نموذج PR-Agent إلى واجهة برمجة التطبيقات المتوافقة مع OpenAI الخاصة بخادم الاستدلال المحلي لديك (يعرض كل من Ollama وvLLM واحدة)، ثم فعّله من hook من نوع pre-commit في git لتعليقات محلية فقط، أو من خطوة في GitHub Actions/GitLab CI للتعليق على كل طلب سحب، تمامًا كما يفعل CodeRabbit.',
           '**مواصفة دنيا واقعية:** بطاقة رسومات بذاكرة 20+ جيجابايت VRAM (RTX 4090 أو أفضل) أو جهاز Mac بمعالج Apple Silicon وذاكرة موحدة 32+ جيجابايت. دون ذلك، انتقل إلى Qwen2.5-Coder 7B وتقبّل الدقة الأقل — أو تجنّب المراجعة المحلية لأي شيء حساس أمنيًا.',
@@ -3374,7 +3374,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[أسعار CodeRabbit](https://www.coderabbit.ai/pricing) — مستويات Essentials وTeam وAdvanced وEnterprise، وتجربة الـ14 يومًا، والوصول المجاني للمستودعات العامة — تم التحقق منه في 2026-09-01.',
           '[PR-Agent (يصونه المجتمع)](https://github.com/The-PR-Agent/pr-agent) — وكيل مراجعة طلبات سحب برخصة Apache 2.0 وقابل للاستضافة الذاتية، تبرعت به Qodo للمجتمع في 2026.',
-          '[أفضل نماذج LLM محلية لمراجعة الكود (PromptQuorum)](/ar/local-llms/best-local-llms-code-review) — مقارنة مرتبة بين Qwen3-Coder وLlama 3.3 وDeepSeek-R1 لمراجعة الكود المحلية، تشمل رقم 88% لاكتشاف الأخطاء في Qwen2.5-Coder 32B المذكور في هذه الصفحة.',
+          '[أفضل نماذج LLM محلية لمراجعة الكود (PromptQuorum)](/ar/local-llms/best-local-llms-code-review) — مقارنة مرتبة بين Qwen3-Coder وLlama 3.3 وDeepSeek-R1 لمراجعة الكود المحلية.',
           '[CodeRabbit مقابل Greptile مقابل Qodo (PromptQuorum)](/ar/local-llms/best-ai-code-review-tools) — المقارنة السحابية الثلاثية الكاملة التي تحيل إليها هذه الصفحة بدلًا من تكرارها.',
         ],
       },
@@ -3395,7 +3395,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       headline: 'مراجعة الكود بالذكاء الاصطناعي المحلي مقابل CodeRabbit: هل يستحق القيام بها بنفسك؟',
       description: 'ما إذا كان خط أنابيب ذاتي الاستضافة من Qwen2.5-Coder 32B + PR-Agent يمكن أن يحل محل CodeRabbit لمراجعة الكود بالذكاء الاصطناعي — مقايضات صادقة، أسعار تم التحقق منها، وتوصية حسب حالة الاستخدام.',
       datePublished: '2026-09-01',
-      dateModified: '2026-09-01',
+      dateModified: '2026-12-13',
       url: 'https://www.promptquorum.com/ar/local-llms/local-ai-code-review-vs-coderabbit',
       inLanguage: 'ar',
       proficiencyLevel: 'Advanced',
@@ -3526,7 +3526,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     leadAnswerBlock: '**코드의 프라이버시가 마지막 버그 하나를 잡는 것보다 중요하거나, 이미 로컬 LLM 구성을 운영 중이거나, 위험도가 낮은 개인 저장소를 리뷰한다면 로컬을 선택하십시오 — Qwen2.5-Coder 32B(20GB VRAM, Apache 2.0)와 오픈소스 하네스 PR-Agent, git hook을 조합하면 월 $0입니다. 프로덕션급 리뷰 품질이 필요하거나, 5분 안에 작동시키고 싶거나, 고객의 독점 코드를 리뷰한다면 CodeRabbit을 선택하십시오 — 개발자당 월 $24부터 시작하며 퍼블릭 저장소에서는 영구 무료입니다.** CodeRabbit을 그대로 복제한 깔끔한 로컬 대안은 없습니다. 로컬 경로는 모델과 리뷰 하네스, hook을 직접 조립하는 것을 의미합니다.',
     quickAnswerTop: {
       question: '로컬 LLM이 AI 코드 리뷰에서 CodeRabbit을 대체할 수 있을까요?',
-      answer: '**부분적으로 가능합니다.** 오픈소스 하네스 PR-Agent를 구동하는 셀프 호스팅 Qwen2.5-Coder 32B 모델은 7B 모델이 놓칠 버그의 약 88%를 잡아내며, 이미 보유하고 있을지 모를 하드웨어 외에는 비용이 들지 않습니다 — 하지만 여러 파일에 걸친 복잡한 diff에서는 프론티어 모델 기반 CodeRabbit의 리뷰에 뒤처지며, 5분짜리 가입 대신 반나절의 설정 작업이 필요합니다. CodeRabbit을 기능 단위로 그대로 복제하는 단일 오픈소스 제품은 존재하지 않습니다. "로컬" 옵션은 여러 부품을 조립한 것이지 단일 설치가 아닙니다.',
+      answer: '**부분적으로 가능합니다.** 오픈소스 하네스 PR-Agent를 구동하는 셀프 호스팅 Qwen2.5-Coder 32B 모델은 PromptQuorum 내부 테스트에서 주입된 버그의 약 88%를 잡아내며(7B 모델은 약 60%), 이미 보유하고 있을지 모를 하드웨어 외에는 비용이 들지 않습니다 — 하지만 여러 파일에 걸친 복잡한 diff에서는 프론티어 모델 기반 CodeRabbit의 리뷰에 뒤처지며, 5분짜리 가입 대신 반나절의 설정 작업이 필요합니다. CodeRabbit을 기능 단위로 그대로 복제하는 단일 오픈소스 제품은 존재하지 않습니다. "로컬" 옵션은 여러 부품을 조립한 것이지 단일 설치가 아닙니다.',
       bullets: [
         '**로컬이 앞서는 부분:** 프라이버시(코드가 절대 내 기기를 떠나지 않음), 비용(하드웨어 외 월 $0), 리뷰 프롬프트에 대한 완전한 제어',
         '**CodeRabbit이 앞서는 부분:** 설정 시간(반나절이 아니라 몇 분), 복잡한 diff에서의 리뷰 품질, 유지보수 부담 제로',
@@ -3577,7 +3577,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           '**CodeRabbit을 그대로 복제한 깔끔한 로컬 대안은 없습니다.** 로컬 경로는 코드 모델 + 리뷰 하네스 + git hook을 조립하는 것이지, 경쟁 앱 하나를 설치하는 것이 아닙니다.',
-          '**최소 실행 가능한 로컬 모델:** Qwen2.5-Coder 32B, Q4_K_M 양자화 기준 20GB VRAM/RAM 필요, Apache 2.0 라이선스 — 내부 테스트에서 주입된 버그의 약 88%를 탐지합니다. 한 단계 아래(Qwen2.5-Coder 7B, 약 5GB)는 약 60%에 더 가깝습니다.',
+          '**최소 실행 가능한 로컬 모델:** Qwen2.5-Coder 32B, Q4_K_M 양자화 기준 20GB VRAM/RAM 필요, Apache 2.0 라이선스 — PromptQuorum 내부 테스트에서 주입된 버그의 약 88%를 탐지합니다. 한 단계 아래(Qwen2.5-Coder 7B, 약 5GB)는 약 60%에 더 가깝습니다.',
           '**리뷰 하네스:** PR-Agent(Apache 2.0)는 Qodo가 2026년 커뮤니티에 기부했으며 현재 the-pr-agent 조직 아래에서 관리됩니다 — CLI, Docker, GitHub Actions를 통해 셀프 호스팅 가능합니다.',
           '**정직한 한계:** 로컬 코드 모델은 여러 파일에 걸친 복잡한 diff 리뷰에서 여전히 클라우드 프론티어 모델에 뒤처집니다 — 로컬을 동등한 대체재가 아니라 "대부분의 PR에 충분히 좋은" 수준으로 대하십시오.',
           '**CodeRabbit 가격(2026-09-01 기준 확인):** Essentials 개발자당 월 $24, Team $48, Advanced $72(모두 연간 결제), Enterprise는 맞춤 가격이며 셀프 호스팅 옵션 제공. 퍼블릭 저장소는 영구 무료, 모든 유료 등급에서 14일 체험 제공.',
@@ -3649,7 +3649,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '로컬 코드 리뷰 파이프라인 구축 방법',
         content: '**오늘날의 로컬 구성은 세 가지 부품으로 이루어집니다: 셀프 호스팅 코드 모델, 오픈소스 리뷰 하네스, 그리고 모든 diff에서 이를 실행하는 hook — 설치하는 단일 앱이 아닙니다.** 처음부터 이 점을 분명히 하십시오: 이것은 제품 구매가 아니라 조립 작업입니다.',
         items: [
-          '**모델:** Qwen2.5-Coder 32B(Alibaba, Apache 2.0)가 실용적인 기준선입니다 — Q4_K_M 양자화 기준 약 20GB의 VRAM 또는 통합 메모리가 필요하며, 저희의 [코드 리뷰용 로컬 LLM 가이드](/ko/local-llms/best-local-llms-code-review) 뒤에 있는 테스트에서 주입된 버그의 약 88%를 탐지합니다. 더 제한적인 하드웨어에서는 Qwen2.5-Coder 7B(약 5GB)가 린트 수준의 피드백에는 쓸 만하지만 정확도는 약 60%에 더 가깝습니다 — 최종 필터가 아니라 1차 검토로 취급하십시오.',
+          '**모델:** Qwen2.5-Coder 32B(Alibaba, Apache 2.0)가 실용적인 기준선입니다 — Q4_K_M 양자화 기준 약 20GB의 VRAM 또는 통합 메모리가 필요하며, PromptQuorum 내부 테스트에서 주입된 버그의 약 88%를 탐지합니다(모델 선택은 [코드 리뷰용 로컬 LLM 가이드](/ko/local-llms/best-local-llms-code-review) 참조). 더 제한적인 하드웨어에서는 Qwen2.5-Coder 7B(약 5GB)가 린트 수준의 피드백에는 쓸 만하지만 정확도는 약 60%에 더 가깝습니다 — 최종 필터가 아니라 1차 검토로 취급하십시오.',
           '**하네스:** [PR-Agent](https://github.com/The-PR-Agent/pr-agent)는 오픈소스(Apache 2.0)이며 셀프 호스팅 가능한 PR 리뷰 에이전트입니다 — 원래 Qodo/CodiumAI가 만들었고 2026년 커뮤니티에 기부되었으며 현재 커뮤니티 소유의 The-PR-Agent GitHub 조직 아래에서 관리됩니다. CLI, Docker, GitHub Actions 또는 webhook을 통해 실행되며, OpenAI 호환 엔드포인트라면 무엇이든 호출할 수 있습니다 — 로컬 Ollama나 vLLM 서버도 포함됩니다.',
           '**연결:** PR-Agent의 모델 설정을 로컬 추론 서버의 OpenAI 호환 API로 지정한 다음(Ollama와 vLLM 모두 이를 노출합니다), 로컬 전용 피드백을 위해서는 git pre-commit hook에서, CodeRabbit처럼 모든 풀 리퀘스트에 코멘트를 달려면 GitHub Actions/GitLab CI 단계에서 트리거하십시오.',
           '**현실적인 최소 사양:** 20GB 이상의 VRAM을 갖춘 GPU(RTX 4090 이상) 또는 32GB 이상의 통합 메모리를 갖춘 Apple Silicon Mac. 이보다 낮다면 Qwen2.5-Coder 7B로 내려가서 낮은 정확도를 감수하거나, 보안에 민감한 작업에는 로컬 리뷰를 피하십시오.',
@@ -3809,7 +3809,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[CodeRabbit 가격](https://www.coderabbit.ai/pricing) — Essentials, Team, Advanced, Enterprise 등급, 14일 체험, 퍼블릭 저장소 무료 이용 — 2026-09-01 기준 확인.',
           '[PR-Agent(커뮤니티 관리)](https://github.com/The-PR-Agent/pr-agent) — Apache 2.0 라이선스의 셀프 호스팅 가능한 PR 리뷰 에이전트로, Qodo가 2026년 커뮤니티에 기부했습니다.',
-          '[코드 리뷰를 위한 최고의 로컬 LLM (PromptQuorum)](/ko/local-llms/best-local-llms-code-review) — 로컬 코드 리뷰를 위한 Qwen3-Coder, Llama 3.3, DeepSeek-R1의 순위 비교로, 이 페이지에서 인용한 Qwen2.5-Coder 32B의 88% 버그 탐지 수치를 포함합니다.',
+          '[코드 리뷰를 위한 최고의 로컬 LLM (PromptQuorum)](/ko/local-llms/best-local-llms-code-review) — 로컬 코드 리뷰를 위한 Qwen3-Coder, Llama 3.3, DeepSeek-R1의 순위 비교입니다.',
           '[CodeRabbit 대 Greptile 대 Qodo (PromptQuorum)](/ko/local-llms/best-ai-code-review-tools) — 이 페이지가 반복하는 대신 참조하는 완전한 3자 클라우드 비교.',
         ],
       },
@@ -3830,7 +3830,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       headline: '로컬 AI 코드 리뷰 대 CodeRabbit: 직접 구축할 가치가 있을까?',
       description: '셀프 호스팅 Qwen2.5-Coder 32B + PR-Agent 파이프라인이 AI 코드 리뷰에서 CodeRabbit을 대체할 수 있는지 — 정직한 트레이드오프, 확인된 가격, 사용 사례별 추천.',
       datePublished: '2026-09-01',
-      dateModified: '2026-09-01',
+      dateModified: '2026-12-13',
       url: 'https://www.promptquorum.com/ko/local-llms/local-ai-code-review-vs-coderabbit',
       inLanguage: 'ko',
       proficiencyLevel: 'Advanced',

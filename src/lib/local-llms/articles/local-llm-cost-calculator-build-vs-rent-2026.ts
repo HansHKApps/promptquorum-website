@@ -19,7 +19,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     affiliateDisclosure: true,
     affiliatePage: true,
     publishDate: '2026-05-26',
-    dateModified: '2026-11-28',
+    dateModified: '2026-12-13',
     leadAnswerBlock: '**Local hardware or a rented cloud GPU: the cheaper option depends mainly on your hours per month. Enter your own numbers in the calculator below for the break-even.**',
     quickAnswerTop: {
       question: 'Is it cheaper to build a local LLM server or rent cloud GPU?',
@@ -240,7 +240,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       relatedReading: {
         id: 'related-reading',
-        heading: 'Related Reading',
         items: [
           '[Local LLM vs Cloud GPU: What Is Cheaper?](/local-llms/local-llm-vs-cloud-gpu-cost) -- break-even hours and cost per token',
           '[RunPod vs Vast.ai vs Lambda Labs for LLM Inference 2026](/local-llms/cloud-gpu-rental-comparison-2026) -- hourly prices, billing and regions',
@@ -251,6 +250,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Apple Silicon Local LLM Guide 2026](/local-llms/apple-silicon-local-llm-guide-2026) -- Macs with unified memory',
           'Rent instead of buy: [compare cloud GPU providers](/power-local-llm/best-cloud-gpu-providers), [RunPod review](/power-local-llm/runpod-review), [Vast.ai review](/power-local-llm/vast-ai-review), [Clore.ai review](/power-local-llm/clore-ai-review) and [GPU server hosting providers](/power-local-llm/gpu-server-hosting-cudo-cherry-database-mart)',
         ],
+        title: 'Related Reading',
       },
       sources: {
         id: 'sources',
@@ -276,7 +276,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     educationalLevel: 'Intermediate',
     affiliateDisclosure: true,
     publishDate: '2026-05-26',
-    dateModified: '2026-11-28',
+    dateModified: '2026-12-13',
     leadAnswerBlock: '**Lokale Hardware oder gemietete Cloud-GPU: Was günstiger ist, hängt vor allem von Ihren Stunden pro Monat ab. Geben Sie im Rechner unten Ihre eigenen Zahlen ein.**',
     quickAnswerTop: {
       question: 'Ist es günstiger, eine lokale LLM-Workstation zu bauen oder Cloud-GPUs zu mieten?',
@@ -485,7 +485,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       relatedReading: {
         id: 'related-reading',
-        heading: 'Weiterführende Artikel',
         items: [
           '[Lokale LLM vs Cloud-GPU Kostenvergleich](/de/local-llms/local-llm-vs-cloud-gpu-cost) -- Break-even-Stunden und Kosten pro Token',
           '[Cloud-GPU-Mietvergleich 2026](/de/local-llms/cloud-gpu-rental-comparison-2026) -- Stundenpreise, Abrechnung und Regionen',
@@ -496,6 +495,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Apple Silicon Local LLM Guide 2026](/de/local-llms/apple-silicon-local-llm-guide-2026) -- Macs mit Unified Memory',
           'Mieten statt kaufen: [Cloud-GPU-Anbieter vergleichen](/de/power-local-llm/best-cloud-gpu-providers), [RunPod-Bewertung](/de/power-local-llm/runpod-review), [Vast.ai-Bewertung](/de/power-local-llm/vast-ai-review), [Clore.ai-Bewertung](/de/power-local-llm/clore-ai-review) und [GPU-Server-Hosting-Anbieter](/de/power-local-llm/gpu-server-hosting-cudo-cherry-database-mart)',
         ],
+        title: 'Weiterführende Artikel',
       },
       sources: {
         id: 'sources',
@@ -521,7 +521,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     educationalLevel: 'Intermediate',
     affiliateDisclosure: true,
     publishDate: '2026-05-26',
-    dateModified: '2026-11-28',
+    dateModified: '2026-12-13',
     leadAnswerBlock: '**Matériel local ou GPU cloud loué : le moins cher dépend surtout de vos heures par mois. Saisissez vos propres chiffres dans le calculateur ci-dessous.**',
     quickAnswerTop: {
       question: 'Est-il moins cher de construire un serveur LLM local ou de louer un GPU cloud ?',
@@ -730,7 +730,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       relatedReading: {
         id: 'related-reading',
-        heading: 'Lectures recommandées',
         items: [
           '[Comparaison coûts LLM local vs GPU cloud](/fr/local-llms/local-llm-vs-cloud-gpu-cost) -- heures de rentabilité et coût par token',
           '[Comparaison location GPU cloud 2026](/fr/local-llms/cloud-gpu-rental-comparison-2026) -- prix horaires, facturation et régions',
@@ -741,6 +740,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Guide Apple Silicon pour LLM local 2026](/fr/local-llms/apple-silicon-local-llm-guide-2026) -- Mac à mémoire unifiée',
           'Louer plutôt qu\'acheter : [comparer les fournisseurs de GPU cloud](/fr/power-local-llm/best-cloud-gpu-providers), [avis sur RunPod](/fr/power-local-llm/runpod-review), [avis sur Vast.ai](/fr/power-local-llm/vast-ai-review), [avis sur Clore.ai](/fr/power-local-llm/clore-ai-review) et [hébergeurs de serveurs GPU](/fr/power-local-llm/gpu-server-hosting-cudo-cherry-database-mart)',
         ],
+        title: 'Lectures recommandées',
       },
       sources: {
         id: 'sources',
@@ -766,7 +766,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     educationalLevel: 'Intermediate',
     affiliateDisclosure: true,
     publishDate: '2026-05-26',
-    dateModified: '2026-11-28',
+    dateModified: '2026-12-13',
     leadAnswerBlock: '**ローカルGPUかクラウドGPUのどちらが安いかは、月間の利用時間で決まります。下の計算機に自分の数値を入れて損益分岐を確認してください。**',
     quickAnswerTop: {
       question: 'ローカルLLMサーバーを構築するのとクラウドGPUを借りるのはどちらが安いですか？',
@@ -975,7 +975,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       relatedReading: {
         id: 'related-reading',
-        heading: '関連記事',
         items: [
           '[ローカルLLM vs クラウドGPUコスト比較](/ja/local-llms/local-llm-vs-cloud-gpu-cost) -- 損益分岐時間とトークン単価',
           '[クラウドGPUレンタル比較2026](/ja/local-llms/cloud-gpu-rental-comparison-2026) -- 時間単価、課金、リージョン',
@@ -986,6 +985,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Apple Siliconローカルllmガイド2026](/ja/local-llms/apple-silicon-local-llm-guide-2026) -- 統合メモリのMac',
           '購入ではなくレンタル：[クラウドGPUプロバイダーを比較](/ja/power-local-llm/best-cloud-gpu-providers)、[RunPodレビュー](/ja/power-local-llm/runpod-review)、[Vast.aiレビュー](/ja/power-local-llm/vast-ai-review)、[Clore.aiレビュー](/ja/power-local-llm/clore-ai-review)、[GPUサーバーホスティング事業者](/ja/power-local-llm/gpu-server-hosting-cudo-cherry-database-mart)',
         ],
+        title: '関連記事',
       },
       sources: {
         id: 'sources',
@@ -1011,7 +1011,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     educationalLevel: 'Intermediate',
     affiliateDisclosure: true,
     publishDate: '2026-05-26',
-    dateModified: '2026-11-28',
+    dateModified: '2026-12-13',
     leadAnswerBlock: '**Hardware local o GPU en la nube alquilada: lo más barato depende sobre todo de tus horas al mes. Introduce tus propios números en la calculadora de abajo.**',
     quickAnswerTop: {
       question: '¿Es más barato construir un servidor LLM local o alquilar GPU en el cloud?',
@@ -1220,7 +1220,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       relatedReading: {
         id: 'related-reading',
-        heading: 'Lecturas relacionadas',
         items: [
           '[Comparación de costos LLM local vs GPU en la nube](/es/local-llms/local-llm-vs-cloud-gpu-cost) -- horas de equilibrio y costo por token',
           '[Comparación de alquiler de GPU en la nube 2026](/es/local-llms/cloud-gpu-rental-comparison-2026) -- precios por hora, facturación y regiones',
@@ -1231,6 +1230,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Guía Apple Silicon para LLM local 2026](/es/local-llms/apple-silicon-local-llm-guide-2026) -- Mac con memoria unificada',
           'Alquilar en lugar de comprar: [comparar proveedores de GPU en la nube](/es/power-local-llm/best-cloud-gpu-providers), [reseña de RunPod](/es/power-local-llm/runpod-review), [reseña de Vast.ai](/es/power-local-llm/vast-ai-review), [reseña de Clore.ai](/es/power-local-llm/clore-ai-review) y [proveedores de alojamiento de servidores GPU](/es/power-local-llm/gpu-server-hosting-cudo-cherry-database-mart)',
         ],
+        title: 'Lecturas relacionadas',
       },
       sources: {
         id: 'sources',
@@ -1256,7 +1256,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     educationalLevel: 'Intermediate',
     affiliateDisclosure: true,
     publishDate: '2026-05-26',
-    dateModified: '2026-11-28',
+    dateModified: '2026-12-13',
     leadAnswerBlock: '**عتاد محلي أم وحدة GPU سحابية مستأجرة: الأرخص منهما يعتمد غالباً على عدد ساعات استخدامك شهرياً. أدخل أرقامك الخاصة في الحاسبة أدناه لمعرفة نقطة التعادل لديك.**',
     quickAnswerTop: {
       question: 'هل بناء خادم LLM محلي أرخص أم استئجار GPU في السحابة؟',
@@ -1465,7 +1465,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       relatedReading: {
         id: 'related-reading',
-        heading: 'قراءات ذات صلة',
         items: [
           '[مقارنة تكلفة LLM المحلي مقابل GPU السحابي](/ar/local-llms/local-llm-vs-cloud-gpu-cost) -- ساعات التعادل والتكلفة لكل token',
           '[مقارنة استئجار GPU السحابي 2026](/ar/local-llms/cloud-gpu-rental-comparison-2026) -- الأسعار بالساعة والفوترة والمناطق',
@@ -1476,6 +1475,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[دليل Apple Silicon لـ LLM المحلي 2026](/ar/local-llms/apple-silicon-local-llm-guide-2026) -- أجهزة Mac بذاكرة موحّدة',
           'الاستئجار بدلاً من الشراء: [المقارنة بين مزودي GPU السحابية](/ar/power-local-llm/best-cloud-gpu-providers)، [مراجعة RunPod](/ar/power-local-llm/runpod-review)، [مراجعة Vast.ai](/ar/power-local-llm/vast-ai-review)، [مراجعة Clore.ai](/ar/power-local-llm/clore-ai-review)، [مزودي استضافة خوادم GPU](/ar/power-local-llm/gpu-server-hosting-cudo-cherry-database-mart)',
         ],
+        title: 'قراءات ذات صلة',
       },
       sources: {
         id: 'sources',
@@ -1501,7 +1501,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     educationalLevel: 'Intermediate',
     affiliateDisclosure: true,
     publishDate: '2026-05-26',
-    dateModified: '2026-11-28',
+    dateModified: '2026-12-13',
     leadAnswerBlock: '**本地硬件还是租用云GPU更便宜，主要取决于你每月的使用小时数。请在下方计算器中输入自己的数据，查看盈亏平衡点。**',
     quickAnswerTop: {
       question: '自建本地LLM服务器和租用云GPU哪个更便宜？',
@@ -1710,7 +1710,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       relatedReading: {
         id: 'related-reading',
-        heading: '相关阅读',
         items: [
           '[本地LLM与云GPU成本比较](/zh/local-llms/local-llm-vs-cloud-gpu-cost) — 盈亏平衡小时数与每token成本',
           '[云GPU租用比较2026](/zh/local-llms/cloud-gpu-rental-comparison-2026) — 每小时价格、计费与区域',
@@ -1721,6 +1720,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Apple Silicon本地LLM指南2026](/zh/local-llms/apple-silicon-local-llm-guide-2026) — 统一内存的Mac',
           '租用而非购买：[对比云GPU提供商](/zh/power-local-llm/best-cloud-gpu-providers)、[RunPod评测](/zh/power-local-llm/runpod-review)、[Vast.ai评测](/zh/power-local-llm/vast-ai-review)、[Clore.ai评测](/zh/power-local-llm/clore-ai-review)和[GPU服务器托管提供商](/zh/power-local-llm/gpu-server-hosting-cudo-cherry-database-mart)',
         ],
+        title: '相关阅读',
       },
       sources: {
         id: 'sources',
@@ -1746,7 +1746,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     educationalLevel: 'Intermediate',
     affiliateDisclosure: true,
     publishDate: '2026-05-26',
-    dateModified: '2026-11-28',
+    dateModified: '2026-12-13',
     leadAnswerBlock: '**Hardware local ou GPU na nuvem alugada: o mais barato depende sobretudo das suas horas por mês. Informe os seus próprios números na calculadora abaixo.**',
     quickAnswerTop: {
       question: 'É mais barato montar um servidor de LLM local ou alugar GPU na nuvem?',
@@ -1955,7 +1955,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       relatedReading: {
         id: 'related-reading',
-        heading: 'Leitura Relacionada',
         items: [
           '[Comparação de Custos: LLM Local vs GPU na Nuvem](/pt/local-llms/local-llm-vs-cloud-gpu-cost) -- horas de equilíbrio e custo por token',
           '[Comparação de Aluguel de GPU na Nuvem 2026](/pt/local-llms/cloud-gpu-rental-comparison-2026) -- preços por hora, cobrança e regiões',
@@ -1966,6 +1965,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Guia de Apple Silicon para LLM Local 2026](/pt/local-llms/apple-silicon-local-llm-guide-2026) -- Macs com memória unificada',
           'Alugar em vez de comprar: [comparar provedores de GPU na nuvem](/pt/power-local-llm/best-cloud-gpu-providers), [análise do RunPod](/pt/power-local-llm/runpod-review), [análise do Vast.ai](/pt/power-local-llm/vast-ai-review), [análise do Clore.ai](/pt/power-local-llm/clore-ai-review) e [provedores de hospedagem de servidores GPU](/pt/power-local-llm/gpu-server-hosting-cudo-cherry-database-mart)',
         ],
+        title: 'Leitura Relacionada',
       },
       sources: {
         id: 'sources',
@@ -1991,7 +1991,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     educationalLevel: 'Intermediate',
     affiliateDisclosure: true,
     publishDate: '2026-05-26',
-    dateModified: '2026-11-28',
+    dateModified: '2026-12-13',
     leadAnswerBlock: '**로컬 GPU와 클라우드 GPU 중 무엇이 저렴한지는 월 사용 시간이 좌우합니다. 아래 계산기에 직접 숫자를 넣어 손익분기를 확인하십시오.**',
     quickAnswerTop: {
       question: '로컬 LLM 서버를 직접 구축하는 것과 클라우드 GPU를 렌탈하는 것 중 어느 쪽이 더 저렴합니까?',
@@ -2200,7 +2200,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       relatedReading: {
         id: 'related-reading',
-        heading: '관련 읽을거리',
         items: [
           '[로컬 LLM vs 클라우드 GPU 비용 비교](/ko/local-llms/local-llm-vs-cloud-gpu-cost) -- 손익분기 시간과 token당 비용',
           '[클라우드 GPU 렌탈 비교 2026](/ko/local-llms/cloud-gpu-rental-comparison-2026) -- 시간당 가격, 과금, 리전',
@@ -2211,6 +2210,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Apple Silicon 로컬 LLM 가이드 2026](/ko/local-llms/apple-silicon-local-llm-guide-2026) -- 통합 메모리 Mac',
           '구매 대신 대여: [클라우드 GPU 제공업체 비교](/ko/power-local-llm/best-cloud-gpu-providers), [RunPod 리뷰](/ko/power-local-llm/runpod-review), [Vast.ai 리뷰](/ko/power-local-llm/vast-ai-review), [Clore.ai 리뷰](/ko/power-local-llm/clore-ai-review), [GPU 서버 호스팅 제공업체](/ko/power-local-llm/gpu-server-hosting-cudo-cherry-database-mart)',
         ],
+        title: '관련 읽을거리',
       },
       sources: {
         id: 'sources',

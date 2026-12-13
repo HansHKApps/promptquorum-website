@@ -7,7 +7,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     theme: 'Quick Answers',
     heroImage: '/images/best-local-llm-16gb-ram-laptop-overview-hero-en.webp',
     title: 'Best Local LLM for a 16 GB RAM Laptop (2026)?',
-    dateModified: '2026-12-11',
+    dateModified: '2026-12-13',
     seoTitle: 'Best Local LLM for 16GB RAM Laptop 2026: Qwen3.5, Gemma 4',
     metaDescription: 'Best local LLMs for a 16 GB laptop: Qwen3.5 9B (all-rounder), Gemma 4 12B (strongest that fits), Qwen3.5 4B for weak machines. Sizes and CPU speeds.',
     publishDate: '2026-05-18',
@@ -93,9 +93,9 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       body1: {
         title: 'Qwen3.5 9B Is the Best 16 GB Laptop Pick',
         content: [
-          'On a 16 GB RAM laptop without a discrete GPU, Qwen3.5 9B at 4-bit quantization is the best all-round local LLM. Ollama lists the download at 6.6–7.6 GB, which leaves roughly 8–9 GB for the OS and other applications. It accepts text and images and has a 256K-token native context window; on 16 GB, set a context of 8K–16K tokens so the context cache does not push you into swap.',
-          'Run it with ollama run qwen3.5:9b, or ollama run gemma4:12b for Gemma 4 12B. The table lists the models worth considering on a 16 GB laptop. Speeds are estimates, not PromptQuorum measurements: CPU token speed is roughly memory bandwidth divided by model file size, and dual-channel laptop memory delivers roughly 50–90 GB/s.',
-        ],
+'On a 16 GB RAM laptop without a discrete GPU, Qwen3.5 9B at 4-bit quantization is the best all-round local LLM. Ollama lists the download at 6.6–7.6 GB, which leaves roughly 8–9 GB for the OS and other applications. It accepts text and images and has a 256K-token native context window; on 16 GB, set a context of 8K–16K tokens so the context cache does not push you into swap.',
+'Run it with ollama run qwen3.5:9b, or ollama run gemma4:12b for Gemma 4 12B. The table lists the models worth considering on a 16 GB laptop. Speeds are estimates, not PromptQuorum measurements: CPU token speed is roughly memory bandwidth divided by model file size, and dual-channel laptop memory delivers roughly 50–90 GB/s.',
+'Gemma 4 12B is the practical ceiling for 16 GB: its 7.7–8.0 GB download fits with headroom but runs slower on CPU, which suits quality-first, non-interactive tasks such as document analysis and batch summarization. Gemma 4 E4B (6.6 GB) adds audio input for multimodal use. For coding on 16 GB, use Qwen3.5 9B or Gemma 4 12B: Qwen3-Coder is a 30B model (19 GB download) and needs a 32 GB machine. Both Qwen3.5 9B and Gemma 4 12B are listed under the Apache 2.0 license on Ollama; Gemma 4 12B was released on June 3, 2026 per Google\'s release notes.'],
         columns: ['Model', 'Download (Q4)', 'Speed (best for)'],
         rows: [
           { 'Model': 'Qwen3.5 9B', 'Download (Q4)': '6.6–7.6 GB', 'Speed (best for)': '~6–12 tok/s — best all-rounder' },
@@ -103,9 +103,6 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           { 'Model': 'Qwen3.5 4B', 'Download (Q4)': '3.3–4.0 GB', 'Speed (best for)': '~12–20 tok/s — 8 GB / weak CPUs' },
           { 'Model': 'Phi-4-mini', 'Download (Q4)': '~2.5 GB', 'Speed (best for)': '~15–25 tok/s — speed first' },
           { 'Model': 'Qwen3 8B', 'Download (Q4)': '~5.2 GB', 'Speed (best for)': '~8–15 tok/s — older, still solid' },
-        ],
-        content2: [
-          'Gemma 4 12B is the practical ceiling for 16 GB: its 7.7–8.0 GB download fits with headroom but runs slower on CPU, which suits quality-first, non-interactive tasks such as document analysis and batch summarization. Gemma 4 E4B (6.6 GB) adds audio input for multimodal use. For coding on 16 GB, use Qwen3.5 9B or Gemma 4 12B: Qwen3-Coder is a 30B model (19 GB download) and needs a 32 GB machine. Both Qwen3.5 9B and Gemma 4 12B are listed under the Apache 2.0 license on Ollama; Gemma 4 12B was released on June 3, 2026 per Google\'s release notes.',
         ],
       },
       body2: {
@@ -164,7 +161,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     theme: 'Quick Answers',
     heroImage: '/images/best-local-llm-16gb-ram-laptop-overview-hero-de.webp',
     title: 'Bestes lokales LLM für einen 16-GB-RAM-Laptop (2026)?',
-    dateModified: '2026-12-11',
+    dateModified: '2026-12-13',
     seoTitle: 'Bestes lokales LLM 16 GB Laptop 2026: Qwen3.5, Gemma 4',
     metaDescription: 'Beste lokale LLMs für einen 16-GB-Laptop: Qwen3.5 9B (Allrounder), Gemma 4 12B (stärkstes, das passt), Qwen3.5 4B für schwache Rechner. Größen, CPU-Tempo.',
     publishDate: '2026-05-18',
@@ -199,9 +196,9 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       body1: {
         title: 'Qwen3.5 9B Ist die Beste Wahl für den 16-GB-Laptop',
         content: [
-          'Auf einem 16-GB-RAM-Laptop ohne dedizierte GPU ist Qwen3.5 9B in 4-Bit-Quantisierung das beste Allround-LLM. Ollama gibt den Download mit 6,6–7,6 GB an, sodass etwa 8–9 GB für das Betriebssystem und andere Anwendungen bleiben. Es verarbeitet Text und Bilder und hat ein natives Kontextfenster von 256K Tokens; setzen Sie auf 16 GB einen Kontext von 8K–16K Tokens, damit der Kontext-Cache nicht in den Swap drängt.',
-          'Starten Sie es mit ollama run qwen3.5:9b, für Gemma 4 12B mit ollama run gemma4:12b. Die Tabelle zeigt die Modelle, die auf einem 16-GB-Laptop in Frage kommen. Die Geschwindigkeiten sind Schätzwerte, keine Messungen von PromptQuorum: Die Token-Rate auf der CPU entspricht grob der Speicherbandbreite geteilt durch die Modellgröße, und Dual-Channel-Laptopspeicher liefert etwa 50–90 GB/s.',
-        ],
+'Auf einem 16-GB-RAM-Laptop ohne dedizierte GPU ist Qwen3.5 9B in 4-Bit-Quantisierung das beste Allround-LLM. Ollama gibt den Download mit 6,6–7,6 GB an, sodass etwa 8–9 GB für das Betriebssystem und andere Anwendungen bleiben. Es verarbeitet Text und Bilder und hat ein natives Kontextfenster von 256K Tokens; setzen Sie auf 16 GB einen Kontext von 8K–16K Tokens, damit der Kontext-Cache nicht in den Swap drängt.',
+'Starten Sie es mit ollama run qwen3.5:9b, für Gemma 4 12B mit ollama run gemma4:12b. Die Tabelle zeigt die Modelle, die auf einem 16-GB-Laptop in Frage kommen. Die Geschwindigkeiten sind Schätzwerte, keine Messungen von PromptQuorum: Die Token-Rate auf der CPU entspricht grob der Speicherbandbreite geteilt durch die Modellgröße, und Dual-Channel-Laptopspeicher liefert etwa 50–90 GB/s.',
+'Gemma 4 12B ist die praktische Obergrenze für 16 GB: Der Download von 7,7–8,0 GB passt mit Reserve, läuft auf der CPU aber langsamer — geeignet für qualitätsorientierte, nicht-interaktive Aufgaben wie Dokumentenanalyse und Batch-Zusammenfassungen. Gemma 4 E4B (6,6 GB) ergänzt Audio-Eingabe für multimodale Nutzung. Fürs Coding auf 16 GB nutzen Sie Qwen3.5 9B oder Gemma 4 12B: Qwen3-Coder ist ein 30B-Modell (19 GB Download) und braucht einen Rechner mit 32 GB. Qwen3.5 9B und Gemma 4 12B sind bei Ollama beide unter der Apache-2.0-Lizenz aufgeführt; Gemma 4 12B erschien laut Googles Release Notes am 3. Juni 2026.'],
         columns: ['Modell', 'Download (Q4)', 'Tempo (am besten für)'],
         rows: [
           { 'Modell': 'Qwen3.5 9B', 'Download (Q4)': '6,6–7,6 GB', 'Tempo (am besten für)': '~6–12 tok/s — bester Allrounder' },
@@ -209,9 +206,6 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           { 'Modell': 'Qwen3.5 4B', 'Download (Q4)': '3,3–4,0 GB', 'Tempo (am besten für)': '~12–20 tok/s — 8 GB / schwache CPUs' },
           { 'Modell': 'Phi-4-mini', 'Download (Q4)': '~2,5 GB', 'Tempo (am besten für)': '~15–25 tok/s — Tempo zuerst' },
           { 'Modell': 'Qwen3 8B', 'Download (Q4)': '~5,2 GB', 'Tempo (am besten für)': '~8–15 tok/s — älter, weiter solide' },
-        ],
-        content2: [
-          'Gemma 4 12B ist die praktische Obergrenze für 16 GB: Der Download von 7,7–8,0 GB passt mit Reserve, läuft auf der CPU aber langsamer — geeignet für qualitätsorientierte, nicht-interaktive Aufgaben wie Dokumentenanalyse und Batch-Zusammenfassungen. Gemma 4 E4B (6,6 GB) ergänzt Audio-Eingabe für multimodale Nutzung. Fürs Coding auf 16 GB nutzen Sie Qwen3.5 9B oder Gemma 4 12B: Qwen3-Coder ist ein 30B-Modell (19 GB Download) und braucht einen Rechner mit 32 GB. Qwen3.5 9B und Gemma 4 12B sind bei Ollama beide unter der Apache-2.0-Lizenz aufgeführt; Gemma 4 12B erschien laut Googles Release Notes am 3. Juni 2026.',
         ],
       },
       body2: {
@@ -270,7 +264,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     theme: 'Quick Answers',
     heroImage: '/images/best-local-llm-16gb-ram-laptop-overview-hero-fr.webp',
     title: 'Meilleur LLM local pour un laptop avec 16 Go de RAM (2026) ?',
-    dateModified: '2026-12-11',
+    dateModified: '2026-12-13',
     seoTitle: 'Meilleur LLM local laptop 16 Go 2026 : Qwen3.5, Gemma 4',
     metaDescription: 'Meilleurs LLM locaux pour laptop 16 Go : Qwen3.5 9B (polyvalent), Gemma 4 12B (le plus puissant qui tient), Qwen3.5 4B pour machines faibles. Tailles, CPU.',
     publishDate: '2026-05-18',
@@ -305,9 +299,9 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       body1: {
         title: 'Qwen3.5 9B Est le Meilleur Choix Pour un Laptop 16 Go',
         content: [
-          'Sur un laptop 16 Go de RAM sans GPU dédié, Qwen3.5 9B en quantisation 4 bits est le meilleur LLM local polyvalent. Ollama indique un téléchargement de 6,6–7,6 Go, ce qui laisse environ 8–9 Go pour le système et les autres applications. Il accepte texte et images et offre une fenêtre de contexte native de 256K tokens ; sur 16 Go, réglez un contexte de 8K–16K tokens pour que le cache de contexte ne vous pousse pas vers le swap.',
-          'Lancez-le avec ollama run qwen3.5:9b, ou ollama run gemma4:12b pour Gemma 4 12B. Le tableau présente les modèles à considérer sur un laptop 16 Go. Les vitesses sont des estimations, pas des mesures de PromptQuorum : la vitesse CPU vaut grossièrement la bande passante mémoire divisée par la taille du fichier du modèle, et la mémoire double canal d\'un laptop fournit environ 50–90 Go/s.',
-        ],
+'Sur un laptop 16 Go de RAM sans GPU dédié, Qwen3.5 9B en quantisation 4 bits est le meilleur LLM local polyvalent. Ollama indique un téléchargement de 6,6–7,6 Go, ce qui laisse environ 8–9 Go pour le système et les autres applications. Il accepte texte et images et offre une fenêtre de contexte native de 256K tokens ; sur 16 Go, réglez un contexte de 8K–16K tokens pour que le cache de contexte ne vous pousse pas vers le swap.',
+'Lancez-le avec ollama run qwen3.5:9b, ou ollama run gemma4:12b pour Gemma 4 12B. Le tableau présente les modèles à considérer sur un laptop 16 Go. Les vitesses sont des estimations, pas des mesures de PromptQuorum : la vitesse CPU vaut grossièrement la bande passante mémoire divisée par la taille du fichier du modèle, et la mémoire double canal d\'un laptop fournit environ 50–90 Go/s.',
+'Gemma 4 12B est le plafond pratique pour 16 Go : son téléchargement de 7,7–8,0 Go tient avec de la marge, mais il est plus lent sur CPU, ce qui convient aux tâches non interactives axées qualité (analyse de documents, résumé par lots). Gemma 4 E4B (6,6 Go) ajoute l\'entrée audio pour un usage multimodal. Pour le Coding sur 16 Go, utilisez Qwen3.5 9B ou Gemma 4 12B : Qwen3-Coder est un modèle 30B (19 Go à télécharger) et demande une machine de 32 Go. Qwen3.5 9B et Gemma 4 12B sont tous deux répertoriés sous licence Apache 2.0 sur Ollama ; Gemma 4 12B est sorti le 3 juin 2026 selon les notes de version de Google.'],
         columns: ['Modèle', 'Téléchargement (Q4)', 'Vitesse (meilleur usage)'],
         rows: [
           { 'Modèle': 'Qwen3.5 9B', 'Téléchargement (Q4)': '6,6–7,6 Go', 'Vitesse (meilleur usage)': '~6–12 tok/s — meilleur polyvalent' },
@@ -315,9 +309,6 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           { 'Modèle': 'Qwen3.5 4B', 'Téléchargement (Q4)': '3,3–4,0 Go', 'Vitesse (meilleur usage)': '~12–20 tok/s — 8 Go / CPU faibles' },
           { 'Modèle': 'Phi-4-mini', 'Téléchargement (Q4)': '~2,5 Go', 'Vitesse (meilleur usage)': '~15–25 tok/s — vitesse avant tout' },
           { 'Modèle': 'Qwen3 8B', 'Téléchargement (Q4)': '~5,2 Go', 'Vitesse (meilleur usage)': '~8–15 tok/s — plus ancien, solide' },
-        ],
-        content2: [
-          'Gemma 4 12B est le plafond pratique pour 16 Go : son téléchargement de 7,7–8,0 Go tient avec de la marge, mais il est plus lent sur CPU, ce qui convient aux tâches non interactives axées qualité (analyse de documents, résumé par lots). Gemma 4 E4B (6,6 Go) ajoute l\'entrée audio pour un usage multimodal. Pour le Coding sur 16 Go, utilisez Qwen3.5 9B ou Gemma 4 12B : Qwen3-Coder est un modèle 30B (19 Go à télécharger) et demande une machine de 32 Go. Qwen3.5 9B et Gemma 4 12B sont tous deux répertoriés sous licence Apache 2.0 sur Ollama ; Gemma 4 12B est sorti le 3 juin 2026 selon les notes de version de Google.',
         ],
       },
       body2: {
@@ -376,7 +367,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     theme: 'Quick Answers',
     heroImage: '/images/best-local-llm-16gb-ram-laptop-overview-hero-ja.webp',
     title: '16 GB RAM ラップトップに最適なローカル LLM は？（2026）',
-    dateModified: '2026-12-11',
+    dateModified: '2026-12-13',
     seoTitle: '16GBノートのローカルLLM：Qwen3.5・Gemma 4',
     metaDescription: '16 GB ラップトップに最適なローカル LLM：Qwen3.5 9B（オールラウンダー）、Gemma 4 12B（収まる最強）、非力なマシンには Qwen3.5 4B。サイズと CPU 速度。',
     publishDate: '2026-05-18',
@@ -411,9 +402,9 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       body1: {
         title: 'Qwen3.5 9B が 16 GB ラップトップの最良の選択',
         content: [
-          '専用 GPU のない 16 GB RAM ラップトップでは、4 ビット量子化の Qwen3.5 9B が最良のオールラウンド・ローカル LLM です。Ollama のダウンロードサイズは 6.6～7.6 GB で、OS と他のアプリに約 8～9 GB が残ります。テキストと画像を扱え、ネイティブ 256K トークンのコンテキストを持ちます。16 GB ではコンテキストを 8K～16K トークンに設定し、コンテキストキャッシュでスワップが発生しないようにしてください。',
-          'ollama run qwen3.5:9b で起動できます。Gemma 4 12B は ollama run gemma4:12b です。下の表は 16 GB ラップトップで検討に値するモデルです。速度は推定値であり、PromptQuorum の実測ではありません。CPU のトークン速度はおおむね「メモリ帯域 ÷ モデルのファイルサイズ」で、デュアルチャネルのノート用メモリは約 50～90 GB/s です。',
-        ],
+'専用 GPU のない 16 GB RAM ラップトップでは、4 ビット量子化の Qwen3.5 9B が最良のオールラウンド・ローカル LLM です。Ollama のダウンロードサイズは 6.6～7.6 GB で、OS と他のアプリに約 8～9 GB が残ります。テキストと画像を扱え、ネイティブ 256K トークンのコンテキストを持ちます。16 GB ではコンテキストを 8K～16K トークンに設定し、コンテキストキャッシュでスワップが発生しないようにしてください。',
+'ollama run qwen3.5:9b で起動できます。Gemma 4 12B は ollama run gemma4:12b です。下の表は 16 GB ラップトップで検討に値するモデルです。速度は推定値であり、PromptQuorum の実測ではありません。CPU のトークン速度はおおむね「メモリ帯域 ÷ モデルのファイルサイズ」で、デュアルチャネルのノート用メモリは約 50～90 GB/s です。',
+'Gemma 4 12B は 16 GB の実用的な上限です。7.7～8.0 GB のダウンロードで余裕を持って収まりますが、CPU では低速になるため、文書分析やバッチ要約のような品質重視の非対話型タスク向けです。Gemma 4 E4B（6.6 GB）は音声入力にも対応し、マルチモーダル用途に向いています。16 GB での Coding には Qwen3.5 9B か Gemma 4 12B を使ってください。Qwen3-Coder は 30B モデル（ダウンロード 19 GB）で、32 GB のマシンが必要です。 Ollama では Qwen3.5 9B と Gemma 4 12B はどちらも Apache 2.0 ライセンスと表示されています。Gemma 4 12B は Google のリリースノートによると 2026 年 6 月 3 日に公開されました。'],
         columns: ['モデル', 'ダウンロード（Q4）', '速度（最適用途）'],
         rows: [
           { 'モデル': 'Qwen3.5 9B', 'ダウンロード（Q4）': '6.6–7.6 GB', '速度（最適用途）': '~6–12 tok/s — 最良のオールラウンダー' },
@@ -421,9 +412,6 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           { 'モデル': 'Qwen3.5 4B', 'ダウンロード（Q4）': '3.3–4.0 GB', '速度（最適用途）': '~12–20 tok/s — 8 GB／非力な CPU' },
           { 'モデル': 'Phi-4-mini', 'ダウンロード（Q4）': '~2.5 GB', '速度（最適用途）': '~15–25 tok/s — 速度優先' },
           { 'モデル': 'Qwen3 8B', 'ダウンロード（Q4）': '~5.2 GB', '速度（最適用途）': '~8–15 tok/s — 旧世代だが堅実' },
-        ],
-        content2: [
-          'Gemma 4 12B は 16 GB の実用的な上限です。7.7～8.0 GB のダウンロードで余裕を持って収まりますが、CPU では低速になるため、文書分析やバッチ要約のような品質重視の非対話型タスク向けです。Gemma 4 E4B（6.6 GB）は音声入力にも対応し、マルチモーダル用途に向いています。16 GB での Coding には Qwen3.5 9B か Gemma 4 12B を使ってください。Qwen3-Coder は 30B モデル（ダウンロード 19 GB）で、32 GB のマシンが必要です。 Ollama では Qwen3.5 9B と Gemma 4 12B はどちらも Apache 2.0 ライセンスと表示されています。Gemma 4 12B は Google のリリースノートによると 2026 年 6 月 3 日に公開されました。',
         ],
       },
       body2: {
@@ -482,7 +470,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     theme: 'Quick Answers',
     heroImage: '/images/best-local-llm-16gb-ram-laptop-overview-hero-es.webp',
     title: '¿Qué LLM Local es Mejor para un Laptop con 16 GB de RAM (2026)?',
-    dateModified: '2026-12-11',
+    dateModified: '2026-12-13',
     seoTitle: 'Mejor LLM local para laptop 16 GB 2026: Qwen3.5, Gemma 4',
     metaDescription: 'Mejores LLM locales para laptop de 16 GB: Qwen3.5 9B (todoterreno), Gemma 4 12B (el más potente que cabe), Qwen3.5 4B para equipos débiles. Tamaños y CPU.',
     publishDate: '2026-05-18',
@@ -517,9 +505,9 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       body1: {
         title: 'Qwen3.5 9B es la Mejor Elección para el Laptop de 16 GB',
         content: [
-          'En un laptop con 16 GB de RAM sin GPU dedicada, Qwen3.5 9B con cuantización de 4 bits es el mejor LLM local todoterreno. Ollama indica una descarga de 6,6–7,6 GB, lo que deja unos 8–9 GB para el sistema y otras aplicaciones. Acepta texto e imágenes y tiene una ventana de contexto nativa de 256K tokens; con 16 GB, fija un contexto de 8K–16K tokens para que la caché de contexto no te lleve al swap.',
-          'Ejecútalo con ollama run qwen3.5:9b, o con ollama run gemma4:12b para Gemma 4 12B. La tabla muestra los modelos que vale la pena considerar en un laptop de 16 GB. Las velocidades son estimaciones, no mediciones de PromptQuorum: la velocidad en CPU equivale aproximadamente al ancho de banda de memoria dividido por el tamaño del archivo del modelo, y la memoria de doble canal de un laptop ofrece unos 50–90 GB/s.',
-        ],
+'En un laptop con 16 GB de RAM sin GPU dedicada, Qwen3.5 9B con cuantización de 4 bits es el mejor LLM local todoterreno. Ollama indica una descarga de 6,6–7,6 GB, lo que deja unos 8–9 GB para el sistema y otras aplicaciones. Acepta texto e imágenes y tiene una ventana de contexto nativa de 256K tokens; con 16 GB, fija un contexto de 8K–16K tokens para que la caché de contexto no te lleve al swap.',
+'Ejecútalo con ollama run qwen3.5:9b, o con ollama run gemma4:12b para Gemma 4 12B. La tabla muestra los modelos que vale la pena considerar en un laptop de 16 GB. Las velocidades son estimaciones, no mediciones de PromptQuorum: la velocidad en CPU equivale aproximadamente al ancho de banda de memoria dividido por el tamaño del archivo del modelo, y la memoria de doble canal de un laptop ofrece unos 50–90 GB/s.',
+'Gemma 4 12B es el techo práctico para 16 GB: su descarga de 7,7–8,0 GB cabe con margen, pero va más lento en CPU, lo que encaja con tareas no interactivas centradas en la calidad, como el análisis de documentos y los resúmenes por lotes. Gemma 4 E4B (6,6 GB) añade entrada de audio para uso multimodal. Para programación con 16 GB, usa Qwen3.5 9B o Gemma 4 12B: Qwen3-Coder es un modelo de 30B (19 GB de descarga) y necesita un equipo de 32 GB. Qwen3.5 9B y Gemma 4 12B figuran ambos con la licencia Apache 2.0 en Ollama; Gemma 4 12B se lanzó el 3 de junio de 2026, según las notas de versión de Google.'],
         columns: ['Modelo', 'Descarga (Q4)', 'Velocidad (mejor para)'],
         rows: [
           { 'Modelo': 'Qwen3.5 9B', 'Descarga (Q4)': '6,6–7,6 GB', 'Velocidad (mejor para)': '~6–12 tok/s — mejor todoterreno' },
@@ -527,9 +515,6 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           { 'Modelo': 'Qwen3.5 4B', 'Descarga (Q4)': '3,3–4,0 GB', 'Velocidad (mejor para)': '~12–20 tok/s — 8 GB / CPU débiles' },
           { 'Modelo': 'Phi-4-mini', 'Descarga (Q4)': '~2,5 GB', 'Velocidad (mejor para)': '~15–25 tok/s — velocidad primero' },
           { 'Modelo': 'Qwen3 8B', 'Descarga (Q4)': '~5,2 GB', 'Velocidad (mejor para)': '~8–15 tok/s — más antiguo, sólido' },
-        ],
-        content2: [
-          'Gemma 4 12B es el techo práctico para 16 GB: su descarga de 7,7–8,0 GB cabe con margen, pero va más lento en CPU, lo que encaja con tareas no interactivas centradas en la calidad, como el análisis de documentos y los resúmenes por lotes. Gemma 4 E4B (6,6 GB) añade entrada de audio para uso multimodal. Para programación con 16 GB, usa Qwen3.5 9B o Gemma 4 12B: Qwen3-Coder es un modelo de 30B (19 GB de descarga) y necesita un equipo de 32 GB. Qwen3.5 9B y Gemma 4 12B figuran ambos con la licencia Apache 2.0 en Ollama; Gemma 4 12B se lanzó el 3 de junio de 2026, según las notas de versión de Google.',
         ],
       },
       body2: {
@@ -588,7 +573,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     theme: 'Quick Answers',
     heroImage: '/images/best-local-llm-16gb-ram-laptop-overview-hero-pt.webp',
     title: 'Qual é o Melhor LLM Local para um Notebook com 16 GB de RAM (2026)?',
-    dateModified: '2026-12-11',
+    dateModified: '2026-12-13',
     seoTitle: 'Melhor LLM local em notebook 16 GB 2026: Qwen3.5, Gemma 4',
     metaDescription: 'Melhores LLMs locais para notebook de 16 GB: Qwen3.5 9B (generalista), Gemma 4 12B (o mais forte que cabe), Qwen3.5 4B para máquinas fracas. Tamanhos, CPU.',
     publishDate: '2026-05-18',
@@ -623,9 +608,9 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       body1: {
         title: 'Qwen3.5 9B é a Melhor Escolha para o Notebook de 16 GB',
         content: [
-          'Em um notebook com 16 GB de RAM sem GPU dedicada, o Qwen3.5 9B com quantização de 4 bits é o melhor LLM local generalista. O Ollama indica um download de 6,6–7,6 GB, o que deixa cerca de 8–9 GB para o sistema e outros aplicativos. Ele aceita texto e imagens e tem janela de contexto nativa de 256K tokens; com 16 GB, defina um contexto de 8K–16K tokens para que o cache de contexto não force o uso de swap.',
-          'Execute com ollama run qwen3.5:9b, ou com ollama run gemma4:12b para o Gemma 4 12B. A tabela mostra os modelos que valem a pena considerar em um notebook de 16 GB. As velocidades são estimativas, não medições da PromptQuorum: a velocidade na CPU equivale aproximadamente à largura de banda da memória dividida pelo tamanho do arquivo do modelo, e a memória dual-channel de um notebook entrega cerca de 50–90 GB/s.',
-        ],
+'Em um notebook com 16 GB de RAM sem GPU dedicada, o Qwen3.5 9B com quantização de 4 bits é o melhor LLM local generalista. O Ollama indica um download de 6,6–7,6 GB, o que deixa cerca de 8–9 GB para o sistema e outros aplicativos. Ele aceita texto e imagens e tem janela de contexto nativa de 256K tokens; com 16 GB, defina um contexto de 8K–16K tokens para que o cache de contexto não force o uso de swap.',
+'Execute com ollama run qwen3.5:9b, ou com ollama run gemma4:12b para o Gemma 4 12B. A tabela mostra os modelos que valem a pena considerar em um notebook de 16 GB. As velocidades são estimativas, não medições da PromptQuorum: a velocidade na CPU equivale aproximadamente à largura de banda da memória dividida pelo tamanho do arquivo do modelo, e a memória dual-channel de um notebook entrega cerca de 50–90 GB/s.',
+'O Gemma 4 12B é o teto prático para 16 GB: o download de 7,7–8,0 GB cabe com margem, mas fica mais lento na CPU, o que serve para tarefas não interativas focadas em qualidade, como análise de documentos e resumos em lote. O Gemma 4 E4B (6,6 GB) acrescenta entrada de áudio para uso multimodal. Para programar com 16 GB, use o Qwen3.5 9B ou o Gemma 4 12B: o Qwen3-Coder é um modelo de 30B (19 GB de download) e exige uma máquina de 32 GB. O Qwen3.5 9B e o Gemma 4 12B constam ambos com a licença Apache 2.0 no Ollama; o Gemma 4 12B foi lançado em 3 de junho de 2026, segundo as notas de versão do Google.'],
         columns: ['Modelo', 'Download (Q4)', 'Velocidade (melhor para)'],
         rows: [
           { 'Modelo': 'Qwen3.5 9B', 'Download (Q4)': '6,6–7,6 GB', 'Velocidade (melhor para)': '~6–12 tok/s — melhor generalista' },
@@ -633,9 +618,6 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           { 'Modelo': 'Qwen3.5 4B', 'Download (Q4)': '3,3–4,0 GB', 'Velocidade (melhor para)': '~12–20 tok/s — 8 GB / CPUs fracas' },
           { 'Modelo': 'Phi-4-mini', 'Download (Q4)': '~2,5 GB', 'Velocidade (melhor para)': '~15–25 tok/s — velocidade primeiro' },
           { 'Modelo': 'Qwen3 8B', 'Download (Q4)': '~5,2 GB', 'Velocidade (melhor para)': '~8–15 tok/s — mais antigo, sólido' },
-        ],
-        content2: [
-          'O Gemma 4 12B é o teto prático para 16 GB: o download de 7,7–8,0 GB cabe com margem, mas fica mais lento na CPU, o que serve para tarefas não interativas focadas em qualidade, como análise de documentos e resumos em lote. O Gemma 4 E4B (6,6 GB) acrescenta entrada de áudio para uso multimodal. Para programar com 16 GB, use o Qwen3.5 9B ou o Gemma 4 12B: o Qwen3-Coder é um modelo de 30B (19 GB de download) e exige uma máquina de 32 GB. O Qwen3.5 9B e o Gemma 4 12B constam ambos com a licença Apache 2.0 no Ollama; o Gemma 4 12B foi lançado em 3 de junho de 2026, segundo as notas de versão do Google.',
         ],
       },
       body2: {
@@ -694,7 +676,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     theme: 'Quick Answers',
     heroImage: '/images/best-local-llm-16gb-ram-laptop-overview-hero-ar.webp',
     title: 'ما أفضل نموذج لغوي كبير محلي لحاسب محمول بـ⁨16⁩ جيجابايت ⁨RAM⁩؟ (⁨2026⁩)',
-    dateModified: '2026-12-11',
+    dateModified: '2026-12-13',
     seoTitle: 'أفضل LLM محلي لحاسب 16 جيجابايت 2026: Qwen3.5 وGemma 4',
     metaDescription: 'أفضل نماذج LLM المحلية لحاسب محمول بذاكرة 16 جيجابايت: Qwen3.5 9B (شامل) وGemma 4 12B (الأقوى الذي يتسع) وQwen3.5 4B للأجهزة الضعيفة. الأحجام والسرعة.',
     publishDate: '2026-05-18',
@@ -729,9 +711,9 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       body1: {
         title: 'Qwen3.5 9B هو الاختيار الأفضل لحاسب 16 جيجابايت',
         content: [
-          'على حاسب محمول بذاكرة 16 جيجابايت وبدون معالج رسومات مخصص، يُعدّ Qwen3.5 9B بتكميم 4 بت أفضل LLM محلي شامل. تُدرج Ollama حجم التنزيل بين 6.6 و7.6 جيجابايت، ما يترك نحو 8–9 جيجابايت لنظام التشغيل والتطبيقات الأخرى. يقبل النصوص والصور ولديه نافذة سياق أصلية بطول 256K رمز؛ وعلى 16 جيجابايت اضبط السياق على 8K–16K رمز حتى لا تدفعك ذاكرة السياق المؤقتة إلى استخدام swap.',
-          'شغّله بالأمر ollama run qwen3.5:9b، أو ollama run gemma4:12b لـ Gemma 4 12B. يعرض الجدول النماذج التي تستحق النظر على حاسب 16 جيجابايت. السرعات تقديرية وليست قياسات من PromptQuorum: سرعة الرموز على المعالج تساوي تقريباً عرض نطاق الذاكرة مقسوماً على حجم ملف النموذج، وتوفّر ذاكرة الحواسب المحمولة ثنائية القناة نحو 50–90 جيجابايت/ث.',
-        ],
+'على حاسب محمول بذاكرة 16 جيجابايت وبدون معالج رسومات مخصص، يُعدّ Qwen3.5 9B بتكميم 4 بت أفضل LLM محلي شامل. تُدرج Ollama حجم التنزيل بين 6.6 و7.6 جيجابايت، ما يترك نحو 8–9 جيجابايت لنظام التشغيل والتطبيقات الأخرى. يقبل النصوص والصور ولديه نافذة سياق أصلية بطول 256K رمز؛ وعلى 16 جيجابايت اضبط السياق على 8K–16K رمز حتى لا تدفعك ذاكرة السياق المؤقتة إلى استخدام swap.',
+'شغّله بالأمر ollama run qwen3.5:9b، أو ollama run gemma4:12b لـ Gemma 4 12B. يعرض الجدول النماذج التي تستحق النظر على حاسب 16 جيجابايت. السرعات تقديرية وليست قياسات من PromptQuorum: سرعة الرموز على المعالج تساوي تقريباً عرض نطاق الذاكرة مقسوماً على حجم ملف النموذج، وتوفّر ذاكرة الحواسب المحمولة ثنائية القناة نحو 50–90 جيجابايت/ث.',
+'يُعدّ Gemma 4 12B الحد العملي لسعة 16 جيجابايت: يتسع تنزيله البالغ 7.7–8.0 جيجابايت بهامش جيد، لكنه أبطأ على المعالج، ما يناسب المهام غير التفاعلية التي تُقدّم الجودة، مثل تحليل المستندات والتلخيص الدفعي. ويضيف Gemma 4 E4B (6.6 جيجابايت) إدخال الصوت للاستخدام متعدد الوسائط. وللبرمجة على 16 جيجابايت استخدم Qwen3.5 9B أو Gemma 4 12B: فـ Qwen3-Coder نموذج 30B (تنزيل 19 جيجابايت) ويحتاج إلى جهاز بذاكرة 32 جيجابايت. يُدرج Ollama كلاً من Qwen3.5 9B وGemma 4 12B برخصة Apache 2.0؛ وصدر Gemma 4 12B في 3 يونيو 2026 وفق ملاحظات إصدار Google.'],
         columns: ['النموذج', 'التنزيل (Q4)', 'السرعة (الأفضل لـ)'],
         rows: [
           { 'النموذج': 'Qwen3.5 9B', 'التنزيل (Q4)': '6.6–7.6 GB', 'السرعة (الأفضل لـ)': '~6–12 tok/s — أفضل نموذج شامل' },
@@ -739,9 +721,6 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           { 'النموذج': 'Qwen3.5 4B', 'التنزيل (Q4)': '3.3–4.0 GB', 'السرعة (الأفضل لـ)': '~12–20 tok/s — 8 GB / معالجات ضعيفة' },
           { 'النموذج': 'Phi-4-mini', 'التنزيل (Q4)': '~2.5 GB', 'السرعة (الأفضل لـ)': '~15–25 tok/s — السرعة أولاً' },
           { 'النموذج': 'Qwen3 8B', 'التنزيل (Q4)': '~5.2 GB', 'السرعة (الأفضل لـ)': '~8–15 tok/s — أقدم لكنه متين' },
-        ],
-        content2: [
-          'يُعدّ Gemma 4 12B الحد العملي لسعة 16 جيجابايت: يتسع تنزيله البالغ 7.7–8.0 جيجابايت بهامش جيد، لكنه أبطأ على المعالج، ما يناسب المهام غير التفاعلية التي تُقدّم الجودة، مثل تحليل المستندات والتلخيص الدفعي. ويضيف Gemma 4 E4B (6.6 جيجابايت) إدخال الصوت للاستخدام متعدد الوسائط. وللبرمجة على 16 جيجابايت استخدم Qwen3.5 9B أو Gemma 4 12B: فـ Qwen3-Coder نموذج 30B (تنزيل 19 جيجابايت) ويحتاج إلى جهاز بذاكرة 32 جيجابايت. يُدرج Ollama كلاً من Qwen3.5 9B وGemma 4 12B برخصة Apache 2.0؛ وصدر Gemma 4 12B في 3 يونيو 2026 وفق ملاحظات إصدار Google.',
         ],
       },
       body2: {
@@ -800,7 +779,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     theme: 'Quick Answers',
     heroImage: '/images/best-local-llm-16gb-ram-laptop-overview-hero-zh.webp',
     title: '16 GB 内存笔记本最适合哪款本地 LLM？（2026）',
-    dateModified: '2026-12-11',
+    dateModified: '2026-12-13',
     seoTitle: '16 GB笔记本本地LLM：Qwen3.5、Gemma 4',
     metaDescription: '16 GB 笔记本最佳本地 LLM：Qwen3.5 9B（全能）、Gemma 4 12B（能装下的最强）、弱机选 Qwen3.5 4B。含模型大小与 CPU 速度。',
     publishDate: '2026-05-18',
@@ -835,9 +814,9 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       body1: {
         title: 'Qwen3.5 9B 是 16 GB 笔记本的最佳选择',
         content: [
-          '在没有独立 GPU 的 16 GB 内存笔记本上，4 位量化的 Qwen3.5 9B 是最佳全能本地 LLM。Ollama 标注的下载大小为 6.6–7.6 GB，为操作系统和其他应用留下约 8–9 GB。它支持文本和图像输入，原生上下文窗口为 256K 词元；在 16 GB 上请将上下文设为 8K–16K 词元，避免上下文缓存把系统推入交换。',
-          '使用 ollama run qwen3.5:9b 运行；Gemma 4 12B 则使用 ollama run gemma4:12b。下表列出了 16 GB 笔记本上值得考虑的模型。速度为估算值，并非 PromptQuorum 实测：CPU 上的词元速度大致等于内存带宽除以模型文件大小，双通道笔记本内存约为 50–90 GB/s。',
-        ],
+'在没有独立 GPU 的 16 GB 内存笔记本上，4 位量化的 Qwen3.5 9B 是最佳全能本地 LLM。Ollama 标注的下载大小为 6.6–7.6 GB，为操作系统和其他应用留下约 8–9 GB。它支持文本和图像输入，原生上下文窗口为 256K 词元；在 16 GB 上请将上下文设为 8K–16K 词元，避免上下文缓存把系统推入交换。',
+'使用 ollama run qwen3.5:9b 运行；Gemma 4 12B 则使用 ollama run gemma4:12b。下表列出了 16 GB 笔记本上值得考虑的模型。速度为估算值，并非 PromptQuorum 实测：CPU 上的词元速度大致等于内存带宽除以模型文件大小，双通道笔记本内存约为 50–90 GB/s。',
+'Gemma 4 12B 是 16 GB 的实际上限：7.7–8.0 GB 的下载大小可留有余量，但在 CPU 上较慢，适合文档分析、批量摘要等注重质量的非交互任务。Gemma 4 E4B（6.6 GB）增加了音频输入，适合多模态用途。16 GB 上的编程请使用 Qwen3.5 9B 或 Gemma 4 12B：Qwen3-Coder 是 30B 模型（下载 19 GB），需要 32 GB 的机器。 Ollama 上 Qwen3.5 9B 和 Gemma 4 12B 均标注为 Apache 2.0 许可；据 Google 发布说明，Gemma 4 12B 于 2026 年 6 月 3 日发布。'],
         columns: ['模型', '下载大小（Q4）', '速度（最适用途）'],
         rows: [
           { '模型': 'Qwen3.5 9B', '下载大小（Q4）': '6.6–7.6 GB', '速度（最适用途）': '~6–12 tok/s——最佳全能' },
@@ -845,9 +824,6 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           { '模型': 'Qwen3.5 4B', '下载大小（Q4）': '3.3–4.0 GB', '速度（最适用途）': '~12–20 tok/s——8 GB／弱 CPU' },
           { '模型': 'Phi-4-mini', '下载大小（Q4）': '~2.5 GB', '速度（最适用途）': '~15–25 tok/s——速度优先' },
           { '模型': 'Qwen3 8B', '下载大小（Q4）': '~5.2 GB', '速度（最适用途）': '~8–15 tok/s——较旧但可靠' },
-        ],
-        content2: [
-          'Gemma 4 12B 是 16 GB 的实际上限：7.7–8.0 GB 的下载大小可留有余量，但在 CPU 上较慢，适合文档分析、批量摘要等注重质量的非交互任务。Gemma 4 E4B（6.6 GB）增加了音频输入，适合多模态用途。16 GB 上的编程请使用 Qwen3.5 9B 或 Gemma 4 12B：Qwen3-Coder 是 30B 模型（下载 19 GB），需要 32 GB 的机器。 Ollama 上 Qwen3.5 9B 和 Gemma 4 12B 均标注为 Apache 2.0 许可；据 Google 发布说明，Gemma 4 12B 于 2026 年 6 月 3 日发布。',
         ],
       },
       body2: {
@@ -906,7 +882,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     theme: 'Quick Answers',
     heroImage: '/images/best-local-llm-16gb-ram-laptop-overview-hero-ko.webp',
     title: '16 GB RAM 노트북에 가장 적합한 로컬 LLM은 무엇입니까? (2026)',
-    dateModified: '2026-12-11',
+    dateModified: '2026-12-13',
     seoTitle: '16 GB 노트북 로컬 LLM: Qwen3.5, Gemma 4',
     metaDescription: '16 GB 노트북 최적 로컬 LLM: Qwen3.5 9B(범용), Gemma 4 12B(들어가는 가장 강력한 모델), 저사양 기기는 Qwen3.5 4B. 모델 크기와 CPU 속도 정리.',
     publishDate: '2026-05-18',
@@ -965,9 +941,9 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       body1: {
         title: 'Qwen3.5 9B — 16 GB 노트북의 최선택',
         content: [
-          '독립 GPU가 없는 16 GB RAM 노트북에서 4비트 양자화된 Qwen3.5 9B는 최고의 범용 로컬 LLM입니다. Ollama의 다운로드 크기는 6.6–7.6 GB로, 운영체제와 다른 애플리케이션에 약 8–9 GB가 남습니다. 텍스트와 이미지를 입력받으며 네이티브 컨텍스트 창은 256K 토큰입니다. 16 GB에서는 컨텍스트 캐시 때문에 스왑이 발생하지 않도록 컨텍스트를 8K–16K 토큰으로 설정하십시오.',
-          'ollama run qwen3.5:9b로 실행하고, Gemma 4 12B는 ollama run gemma4:12b로 실행합니다. 아래 표는 16 GB 노트북에서 고려할 만한 모델입니다. 속도는 추정치이며 PromptQuorum의 실측값이 아닙니다. CPU 토큰 속도는 대략 메모리 대역폭을 모델 파일 크기로 나눈 값이며, 듀얼 채널 노트북 메모리는 약 50–90 GB/s를 제공합니다.',
-        ],
+'독립 GPU가 없는 16 GB RAM 노트북에서 4비트 양자화된 Qwen3.5 9B는 최고의 범용 로컬 LLM입니다. Ollama의 다운로드 크기는 6.6–7.6 GB로, 운영체제와 다른 애플리케이션에 약 8–9 GB가 남습니다. 텍스트와 이미지를 입력받으며 네이티브 컨텍스트 창은 256K 토큰입니다. 16 GB에서는 컨텍스트 캐시 때문에 스왑이 발생하지 않도록 컨텍스트를 8K–16K 토큰으로 설정하십시오.',
+'ollama run qwen3.5:9b로 실행하고, Gemma 4 12B는 ollama run gemma4:12b로 실행합니다. 아래 표는 16 GB 노트북에서 고려할 만한 모델입니다. 속도는 추정치이며 PromptQuorum의 실측값이 아닙니다. CPU 토큰 속도는 대략 메모리 대역폭을 모델 파일 크기로 나눈 값이며, 듀얼 채널 노트북 메모리는 약 50–90 GB/s를 제공합니다.',
+'Gemma 4 12B는 16 GB의 실질적인 상한입니다. 7.7–8.0 GB 다운로드는 여유 있게 들어가지만 CPU에서 더 느려, 문서 분석이나 일괄 요약처럼 품질을 우선하는 비대화형 작업에 적합합니다. Gemma 4 E4B(6.6 GB)는 오디오 입력이 추가되어 멀티모달 용도에 맞습니다. 16 GB에서 코딩에는 Qwen3.5 9B 또는 Gemma 4 12B를 사용하십시오. Qwen3-Coder는 30B 모델(다운로드 19 GB)이라 32 GB 기기가 필요합니다. Ollama에서 Qwen3.5 9B와 Gemma 4 12B는 모두 Apache 2.0 라이선스로 표시되며, Gemma 4 12B는 Google 릴리스 노트에 따르면 2026년 6월 3일에 출시되었습니다.'],
         columns: ['모델', '다운로드 (Q4)', '속도 (최적 용도)'],
         rows: [
           { '모델': 'Qwen3.5 9B', '다운로드 (Q4)': '6.6–7.6 GB', '속도 (최적 용도)': '~6–12 tok/s — 최고의 범용' },
@@ -975,9 +951,6 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           { '모델': 'Qwen3.5 4B', '다운로드 (Q4)': '3.3–4.0 GB', '속도 (최적 용도)': '~12–20 tok/s — 8 GB / 약한 CPU' },
           { '모델': 'Phi-4-mini', '다운로드 (Q4)': '~2.5 GB', '속도 (최적 용도)': '~15–25 tok/s — 속도 우선' },
           { '모델': 'Qwen3 8B', '다운로드 (Q4)': '~5.2 GB', '속도 (최적 용도)': '~8–15 tok/s — 구형이지만 견고' },
-        ],
-        content2: [
-          'Gemma 4 12B는 16 GB의 실질적인 상한입니다. 7.7–8.0 GB 다운로드는 여유 있게 들어가지만 CPU에서 더 느려, 문서 분석이나 일괄 요약처럼 품질을 우선하는 비대화형 작업에 적합합니다. Gemma 4 E4B(6.6 GB)는 오디오 입력이 추가되어 멀티모달 용도에 맞습니다. 16 GB에서 코딩에는 Qwen3.5 9B 또는 Gemma 4 12B를 사용하십시오. Qwen3-Coder는 30B 모델(다운로드 19 GB)이라 32 GB 기기가 필요합니다. Ollama에서 Qwen3.5 9B와 Gemma 4 12B는 모두 Apache 2.0 라이선스로 표시되며, Gemma 4 12B는 Google 릴리스 노트에 따르면 2026년 6월 3일에 출시되었습니다.',
         ],
       },
       body2: {

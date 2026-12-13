@@ -174,7 +174,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             { Factor: 'Breach responsibility', 'Local LLM': 'A breach of your own server is your responsibility.', 'Cloud API': 'Duties are shared by contract; you stay responsible as controller or covered entity.' },
           ],
           columns: ['Factor', 'Local LLM', 'Cloud API'],
-          callout: 'If on-premises is too restrictive, [EU cloud GPU providers with GDPR terms →](/local-llms/eu-cloud-gpu-gdpr-2026) are a middle path when you need cloud scale.',
+        callouts: [
+{ type: 'tip', text: 'If on-premises is too restrictive, [EU cloud GPU providers with GDPR terms →](/local-llms/eu-cloud-gpu-gdpr-2026) are a middle path when you need cloud scale.' }],
         },
         selfaudit: {
           id: 'privacy-audit',
@@ -231,7 +232,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             { q: 'How do I audit a local AI setup for data privacy?', a: 'List every place prompts and files are stored or sent, turn off cloud features and telemetry, bind the server to localhost, encrypt disks and backups, then watch outbound traffic while sending a test prompt. Repeat after updates.' },
             { q: 'What does a local LLM cost to run?', a: 'There is no per-token fee. You pay for hardware, electricity and administration time. The amount depends mainly on the GPU or memory your model needs, so size the model first.' },
             { q: 'Which model should I use for medical data?', a: 'Llama 3.3 70B or gpt-oss-120b are possible options for medical text. PromptQuorum has not tested them for clinical use. Validate output on your own cases and keep a clinician in the loop.' },
-            { q: 'Are open-weight models legal for commercial use?', a: 'Often yes, but read each licence. gpt-oss and Mistral Small 3.2 use Apache 2.0. Llama 3.3 uses the Llama Community License, which has extra conditions, including for services with more than 700 million monthly users.' },
+            { q: 'Are open-weight models legal for commercial use?', a: 'Often yes, but read each licence. gpt-oss and Mistral Small 3.2 use Apache 2.0. Llama 3.3 uses the Llama Community License, which has extra conditions; for example, a company with more than 700 million monthly active users when Llama 3.3 was released must request a separate license from Meta.' },
             { q: 'Can I run a local LLM on a Mac or laptop?', a: 'Yes, if it has enough memory. A 16 GB machine suits small models. The default Llama 3.3 70B download is 43 GB, so plan for 64 GB of unified memory or more.' },
             { q: 'What is the difference between offline and air-gapped?', a: 'An offline machine has no internet access but may still be on a local network. An air-gapped machine has no network connection to other systems; data moves only on removable media.' },
             { q: 'Do I need a data protection officer for a local LLM?', a: 'The model does not decide this. GDPR Article 37 requires one for certain organisations, for example with large-scale processing of health data. In Germany, § 38 BDSG adds cases such as 20 or more people regularly processing personal data.' },
@@ -441,7 +442,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             { Factor: 'Responsabilidad por brecha', 'LLM local': 'Una brecha en tu propio servidor es responsabilidad tuya.', 'API en la nube': 'Las obligaciones se reparten por contrato; sigues siendo responsable del tratamiento o entidad cubierta.' },
           ],
           columns: ['Factor', 'LLM local', 'API en la nube'],
-          callout: 'Si el despliegue local es demasiado restrictivo, los [proveedores de GPU en la nube de la UE con condiciones GDPR →](/es/local-llms/eu-cloud-gpu-gdpr-2026) son una vía intermedia cuando necesitas escala.',
+        callouts: [
+{ type: 'tip', text: 'Si el despliegue local es demasiado restrictivo, los [proveedores de GPU en la nube de la UE con condiciones GDPR →](/es/local-llms/eu-cloud-gpu-gdpr-2026) son una vía intermedia cuando necesitas escala.' }],
         },
         selfaudit: {
           id: 'privacy-audit',
@@ -498,7 +500,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             { q: '¿Cómo audito la privacidad de datos de una IA local?', a: 'Enumera dónde se guardan o envían prompts y archivos, desactiva funciones en la nube y telemetría, limita el servidor a localhost, cifra discos y copias y vigila el tráfico saliente mientras envías un prompt de prueba. Repítelo tras las actualizaciones.' },
             { q: '¿Cuánto cuesta usar un LLM local?', a: 'No hay cargo por token. Pagas hardware, electricidad y tiempo de administración. La cifra depende sobre todo de la GPU o memoria que necesite el modelo, así que dimensiona primero el modelo.' },
             { q: '¿Qué modelo uso para datos médicos?', a: 'Llama 3.3 70B o gpt-oss-120b son opciones posibles para texto médico. PromptQuorum no los ha probado para uso clínico. Valida los resultados con tus casos y mantén a un profesional sanitario en el proceso.' },
-            { q: '¿Es legal el uso comercial de modelos de pesos abiertos?', a: 'A menudo sí, pero lee cada licencia. gpt-oss y Mistral Small 3.2 usan Apache 2.0. Llama 3.3 usa la Llama Community License, con condiciones adicionales, también para servicios con más de 700 millones de usuarios mensuales.' },
+            { q: '¿Es legal el uso comercial de modelos de pesos abiertos?', a: 'A menudo sí, pero lee cada licencia. gpt-oss y Mistral Small 3.2 usan Apache 2.0. Llama 3.3 usa la Llama Community License, con condiciones adicionales: quien tuviera más de 700 millones de usuarios activos mensuales al publicarse Llama 3.3 debe pedir una licencia aparte a Meta.' },
             { q: '¿Puedo ejecutar un LLM local en un Mac o portátil?', a: 'Sí, con memoria suficiente. Un equipo de 16 GB sirve para modelos pequeños. La descarga por defecto de Llama 3.3 70B ocupa 43 GB, así que prevé 64 GB de memoria unificada o más.' },
             { q: '¿Qué diferencia hay entre offline y air-gapped?', a: 'Una máquina offline no tiene internet, pero puede seguir en una red local. Una air-gapped no tiene conexión de red con otros sistemas; los datos solo se mueven en soportes extraíbles.' },
             { q: '¿Necesito un delegado de protección de datos para un LLM local?', a: 'No lo decide el modelo. El artículo 37 del GDPR lo exige a ciertas organizaciones, por ejemplo con datos de salud a gran escala. En Alemania, el § 38 BDSG añade casos como 20 o más personas tratando datos personales de forma habitual.' },
@@ -706,7 +708,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             { Factor: 'المسؤولية عن التسرب', 'LLM local': 'أي تسرب من خادمك مسؤوليتك.', 'API en la nube': 'تُقسَّم الواجبات تعاقديًا، وتبقى مسؤولًا بصفتك المتحكم أو الجهة المشمولة.' },
           ],
           columns: ['Factor', 'LLM local', 'API en la nube'],
-          callout: 'إذا كان النشر المحلي مقيِّدًا جدًا، فإن [مزوّدي GPU السحابي في الاتحاد الأوروبي بشروط GDPR ←](/ar/local-llms/eu-cloud-gpu-gdpr-2026) خيار وسط عند الحاجة إلى التوسع.',
+        callouts: [
+{ type: 'tip', text: 'إذا كان النشر المحلي مقيِّدًا جدًا، فإن [مزوّدي GPU السحابي في الاتحاد الأوروبي بشروط GDPR ←](/ar/local-llms/eu-cloud-gpu-gdpr-2026) خيار وسط عند الحاجة إلى التوسع.' }],
         },
         selfaudit: {
           id: 'privacy-audit',
@@ -763,7 +766,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             { q: 'كيف أدقّق خصوصية البيانات في ذكاء اصطناعي محلي؟', a: 'احصر أماكن حفظ المطالبات والملفات أو إرسالها، وأوقف الميزات السحابية والقياس عن بعد، واحصر الخادم في localhost، وشفّر الأقراص والنسخ الاحتياطية، ثم راقب البيانات الخارجة أثناء إرسال مطالبة اختبار. كرّر بعد التحديثات.' },
             { q: 'كم تكلفة تشغيل LLM محلي؟', a: 'لا رسوم لكل رمز. تدفع ثمن العتاد والكهرباء ووقت الإدارة. ويعتمد المبلغ أساسًا على GPU أو الذاكرة التي يحتاجها النموذج، فحدّد النموذج أولًا.' },
             { q: 'أي نموذج أستخدم للبيانات الطبية؟', a: 'يعد Llama 3.3 70B أو gpt-oss-120b خيارين ممكنين للنصوص الطبية. لم تختبرهما PromptQuorum للاستخدام السريري. تحقق من النتائج على حالاتك وأبقِ الطبيب صاحب القرار.' },
-            { q: 'هل يجوز استخدام النماذج مفتوحة الأوزان تجاريًا؟', a: 'غالبًا نعم، لكن اقرأ كل ترخيص. gpt-oss وMistral Small 3.2 بترخيص Apache 2.0. أما Llama 3.3 فبترخيص Llama Community License مع شروط إضافية، منها للخدمات التي يتجاوز مستخدموها 700 مليون شهريًا.' },
+            { q: 'هل يجوز استخدام النماذج مفتوحة الأوزان تجاريًا؟', a: 'غالبًا نعم، لكن اقرأ كل ترخيص. gpt-oss وMistral Small 3.2 بترخيص Apache 2.0. أما Llama 3.3 فبترخيص Llama Community License مع شروط إضافية: من تجاوز 700 مليون مستخدم نشط شهريًا عند إصدار Llama 3.3 عليه طلب ترخيص منفصل من Meta.' },
             { q: 'هل يمكن تشغيل LLM محلي على Mac أو حاسوب محمول؟', a: 'نعم إذا كانت الذاكرة كافية. جهاز بسعة 16 GB يناسب النماذج الصغيرة. تنزيل Llama 3.3 70B الافتراضي حجمه 43 GB، فخطط لذاكرة موحدة 64 GB أو أكثر.' },
             { q: 'ما الفرق بين "دون اتصال" و"معزول" (air-gapped)؟', a: 'الجهاز دون اتصال لا يملك إنترنت لكنه قد يبقى على شبكة محلية. الجهاز المعزول لا يملك أي اتصال شبكي بأنظمة أخرى، وتنتقل البيانات بوسائط قابلة للإزالة فقط.' },
             { q: 'هل أحتاج إلى مسؤول حماية بيانات لـ LLM محلي؟', a: 'النموذج لا يحدد ذلك. تشترط المادة 37 من GDPR تعيينه على جهات معينة، مثل من يعالج بيانات صحية على نطاق واسع. ويضيف § 38 BDSG الألماني حالات، منها وجود 20 شخصًا أو أكثر يعالجون بيانات شخصية بانتظام.' },
@@ -972,7 +975,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             { Fator: 'Responsabilidade por vazamento', 'LLM local': 'Um vazamento no seu servidor é sua responsabilidade.', 'API em nuvem': 'Deveres são divididos por contrato; você segue como controlador ou entidade coberta.' },
           ],
           columns: ['Fator', 'LLM local', 'API em nuvem'],
-          callout: 'Se o ambiente próprio for restritivo demais, [provedores de GPU em nuvem da UE com termos GDPR →](/pt/local-llms/eu-cloud-gpu-gdpr-2026) são um meio-termo quando você precisa de escala.',
+        callouts: [
+{ type: 'tip', text: 'Se o ambiente próprio for restritivo demais, [provedores de GPU em nuvem da UE com termos GDPR →](/pt/local-llms/eu-cloud-gpu-gdpr-2026) são um meio-termo quando você precisa de escala.' }],
         },
         selfaudit: {
           id: 'privacy-audit',
@@ -1029,7 +1033,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             { q: 'Como auditar a privacidade de dados de uma IA local?', a: 'Liste onde prompts e arquivos são guardados ou enviados, desligue recursos de nuvem e telemetria, limite o servidor ao localhost, criptografe discos e backups e observe o tráfego de saída enquanto envia um prompt de teste. Repita após atualizações.' },
             { q: 'Quanto custa manter um LLM local?', a: 'Não há cobrança por token. Você paga hardware, energia e tempo de administração. O valor depende principalmente da GPU ou memória que o modelo exige; dimensione primeiro o modelo.' },
             { q: 'Qual modelo usar para dados médicos?', a: 'Llama 3.3 70B ou gpt-oss-120b são opções possíveis para textos médicos. A PromptQuorum não os testou para uso clínico. Valide os resultados com seus casos e mantenha um profissional de saúde no processo.' },
-            { q: 'Modelos de pesos abertos podem ser usados comercialmente?', a: 'Em muitos casos sim, mas leia cada licença. gpt-oss e Mistral Small 3.2 usam Apache 2.0. Llama 3.3 usa a Llama Community License, com condições extras, inclusive para serviços com mais de 700 milhões de usuários mensais.' },
+            { q: 'Modelos de pesos abertos podem ser usados comercialmente?', a: 'Em muitos casos sim, mas leia cada licença. gpt-oss e Mistral Small 3.2 usam Apache 2.0. Llama 3.3 usa a Llama Community License, com condições extras: quem tinha mais de 700 milhões de usuários ativos mensais no lançamento do Llama 3.3 precisa pedir uma licença separada à Meta.' },
             { q: 'Dá para rodar um LLM local em Mac ou notebook?', a: 'Sim, com memória suficiente. Uma máquina de 16 GB serve para modelos pequenos. O download padrão do Llama 3.3 70B tem 43 GB, então planeje 64 GB de memória unificada ou mais.' },
             { q: 'Qual a diferença entre offline e air-gapped?', a: 'Uma máquina offline não tem internet, mas pode continuar em uma rede local. Uma air-gapped não tem conexão de rede com outros sistemas; os dados só passam por mídia removível.' },
             { q: 'Preciso de um encarregado de proteção de dados para um LLM local?', a: 'Não é o modelo que decide. O artigo 37 do GDPR o exige de certas organizações, por exemplo com dados de saúde em larga escala. No Brasil, a LGPD tem regras próprias sobre o encarregado.' },
@@ -1226,7 +1230,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             { Facteur: 'Responsabilité en cas de fuite', 'LLM local': 'Une fuite sur votre serveur relève de votre responsabilité.', 'API cloud': 'Les obligations sont partagées par contrat ; vous restez responsable du traitement ou entité couverte.' },
           ],
           columns: ['Facteur', 'LLM local', 'API cloud'],
-          callout: 'Si le sur site est trop contraignant, les [fournisseurs de GPU cloud de l\'UE avec conditions RGPD →](/fr/local-llms/eu-cloud-gpu-gdpr-2026) offrent une voie intermédiaire pour passer à l\'échelle.',
+        callouts: [
+{ type: 'tip', text: 'Si le sur site est trop contraignant, les [fournisseurs de GPU cloud de l\'UE avec conditions RGPD →](/fr/local-llms/eu-cloud-gpu-gdpr-2026) offrent une voie intermédiaire pour passer à l\'échelle.' }],
         },
         selfaudit: {
           id: 'privacy-audit',
@@ -1283,7 +1288,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             { q: 'Comment auditer la confidentialité d\'une IA locale ?', a: 'Listez où les prompts et fichiers sont stockés ou envoyés, désactivez le cloud et la télémétrie, limitez le serveur à localhost, chiffrez disques et sauvegardes, puis observez le trafic sortant pendant un prompt test. Recommencez après les mises à jour.' },
             { q: 'Combien coûte un LLM local à l\'usage ?', a: 'Il n\'y a pas de coût par token. Vous payez le matériel, l\'électricité et le temps d\'administration. Le montant dépend surtout du GPU ou de la mémoire requis : dimensionnez d\'abord le modèle.' },
             { q: 'Quel modèle pour des données médicales ?', a: 'Llama 3.3 70B ou gpt-oss-120b sont des options possibles pour du texte médical. PromptQuorum ne les a pas testés pour un usage clinique. Validez les résultats sur vos cas et gardez un soignant dans la boucle.' },
-            { q: 'Les modèles à poids ouverts sont-ils autorisés pour un usage commercial ?', a: 'Souvent oui, mais lisez chaque licence. gpt-oss et Mistral Small 3.2 sont sous Apache 2.0. Llama 3.3 relève de la Llama Community License, avec des conditions supplémentaires, notamment au-delà de 700 millions d\'utilisateurs mensuels.' },
+            { q: 'Les modèles à poids ouverts sont-ils autorisés pour un usage commercial ?', a: 'Souvent oui, mais lisez chaque licence. gpt-oss et Mistral Small 3.2 sont sous Apache 2.0. Llama 3.3 relève de la Llama Community License, avec des conditions supplémentaires : au-delà de 700 millions d\'utilisateurs actifs mensuels à la sortie de Llama 3.3, il faut demander une licence distincte à Meta.' },
             { q: 'Peut-on exécuter un LLM local sur un Mac ou un portable ?', a: 'Oui, avec assez de mémoire. Une machine de 16 Go convient aux petits modèles. Le téléchargement par défaut de Llama 3.3 70B pèse 43 Go : prévoyez au moins 64 Go de mémoire unifiée.' },
             { q: 'Quelle différence entre hors ligne et air-gapped ?', a: 'Une machine hors ligne n\'a pas internet mais peut rester sur un réseau local. Une machine air-gapped n\'a aucune connexion réseau avec d\'autres systèmes ; les données passent uniquement par des supports amovibles.' },
             { q: 'Faut-il un délégué à la protection des données pour un LLM local ?', a: 'Ce n\'est pas le modèle qui le décide. L\'article 37 du RGPD l\'impose à certains organismes, par exemple pour des données de santé à grande échelle. En Allemagne, le § 38 BDSG ajoute des cas, comme 20 personnes ou plus traitant régulièrement des données personnelles.' },
@@ -1480,7 +1485,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             { 'ファクター': '漏えい時の責任', 'ローカルLLM': '自社サーバーの漏えいは自社の責任です。', 'クラウドAPI': '義務は契約で分担しますが、管理者や対象事業体としての責任は残ります。' },
           ],
           columns: ['ファクター', 'ローカルLLM', 'クラウドAPI'],
-          callout: 'オンプレミスが制約になる場合は、[GDPR条件を備えたEUのクラウドGPU事業者 →](/ja/local-llms/eu-cloud-gpu-gdpr-2026)が規模を確保する中間の選択肢です。',
+        callouts: [
+{ type: 'tip', text: 'オンプレミスが制約になる場合は、[GDPR条件を備えたEUのクラウドGPU事業者 →](/ja/local-llms/eu-cloud-gpu-gdpr-2026)が規模を確保する中間の選択肢です。' }],
         },
         selfaudit: {
           id: 'privacy-audit',
@@ -1537,7 +1543,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             { q: 'ローカルAIのデータプライバシーはどう監査しますか？', a: 'プロンプトとファイルの保存先や送信先を洗い出し、クラウド機能とテレメトリを無効にし、サーバーをlocalhostに限定し、ディスクとバックアップを暗号化して、テストプロンプト送信中の外向き通信を確認します。更新後は繰り返します。' },
             { q: 'ローカルLLMの運用費はいくらですか？', a: 'トークン課金はありません。ハードウェア、電気代、管理の時間がかかります。金額は主にモデルが必要とするGPUやメモリで決まるため、先にモデルを選んで見積もってください。' },
             { q: '医療データにはどのモデルを使いますか？', a: 'Llama 3.3 70Bやgpt-oss-120bは医療テキストの候補です。PromptQuorumは臨床用途で検証していません。自分の事例で確認し、医療従事者が判断してください。' },
-            { q: 'オープンウェイトモデルは商用利用できますか？', a: '多くは可能ですがライセンスを確認してください。gpt-ossとMistral Small 3.2はApache 2.0です。Llama 3.3はLlama Community Licenseで、月間利用者が7億人を超えるサービスなどに追加条件があります。' },
+            { q: 'オープンウェイトモデルは商用利用できますか？', a: '多くは可能ですがライセンスを確認してください。gpt-ossとMistral Small 3.2はApache 2.0です。Llama 3.3はLlama Community Licenseで追加条件があり、Llama 3.3の公開時点で月間アクティブユーザーが7億人を超えていた場合はMetaに別途ライセンスを申請する必要があります。' },
             { q: 'MacやノートPCでローカルLLMは動きますか？', a: 'メモリが足りれば動きます。16 GBの機種は小型モデル向けです。Llama 3.3 70Bの標準ダウンロードは43 GBなので、64 GB以上の統合メモリを見込んでください。' },
             { q: 'オフラインとエアギャップの違いは何ですか？', a: 'オフライン機はインターネットに接続しませんが、LANには残ることがあります。エアギャップ機は他のシステムとネットワーク接続がなく、データは外部メディアだけで移動します。' },
             { q: 'ローカルLLMにはデータ保護責任者が必要ですか？', a: 'モデルの種類で決まるものではありません。GDPR第37条は大規模な健康データ処理などの組織に義務付けます。ドイツでは§38 BDSGが、常時20人以上が個人データを扱う場合などを追加しています。' },
@@ -1707,7 +1713,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             { '因素': '泄露责任', '本地LLM': '自有服务器发生泄露，由您承担责任。', '云API': '义务按合同分担，但您作为控制者或受管实体仍需负责。' },
           ],
           columns: ['因素', '本地LLM', '云API'],
-          callout: '如果本地部署限制过多，[提供 GDPR 条款的欧盟云 GPU 服务商 →](/zh/local-llms/eu-cloud-gpu-gdpr-2026) 是需要扩展规模时的折中方案。',
+        callouts: [
+{ type: 'tip', text: '如果本地部署限制过多，[提供 GDPR 条款的欧盟云 GPU 服务商 →](/zh/local-llms/eu-cloud-gpu-gdpr-2026) 是需要扩展规模时的折中方案。' }],
         },
         selfaudit: {
           id: 'privacy-audit',
@@ -1764,7 +1771,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             { q: '如何审计本地 AI 的数据隐私？', a: '列出提示词和文件存放或发送的所有位置，关闭云功能和遥测，让服务器只监听 localhost，加密磁盘和备份，然后在发送测试提示词时观察出站流量。更新后重复检查。' },
             { q: '运行本地 LLM 要花多少钱？', a: '没有按 token 收费。您需要支付硬件、电费和运维时间。金额主要取决于模型所需的 GPU 或内存，因此应先确定模型。' },
             { q: '医疗数据应使用哪个模型？', a: 'Llama 3.3 70B 或 gpt-oss-120b 是处理医学文本的可选方案。PromptQuorum 未测试过它们的临床用途。请用自己的案例验证，并由医务人员把关。' },
-            { q: '开放权重模型可以商用吗？', a: '很多可以，但要逐一阅读许可证。gpt-oss 和 Mistral Small 3.2 采用 Apache 2.0。Llama 3.3 采用 Llama Community License，附带条件，例如针对月活超过 7 亿的服务。' },
+            { q: '开放权重模型可以商用吗？', a: '很多可以，但要逐一阅读许可证。gpt-oss 和 Mistral Small 3.2 采用 Apache 2.0。Llama 3.3 采用 Llama Community License，并附带额外条件：若在 Llama 3.3 发布时月活跃用户超过 7 亿，须向 Meta 另行申请许可。' },
             { q: '能在 Mac 或笔记本上运行本地 LLM 吗？', a: '内存足够就可以。16 GB 机器适合小模型。Llama 3.3 70B 默认下载为 43 GB，建议配备 64 GB 或以上统一内存。' },
             { q: '离线和气隙有什么区别？', a: '离线机器没有互联网，但可能仍在局域网内。气隙机器与其他系统没有任何网络连接，数据只能通过移动介质传递。' },
             { q: '本地 LLM 需要数据保护官吗？', a: '这不由模型决定。GDPR 第 37 条要求某些组织任命，例如大规模处理健康数据的机构。德国 § 38 BDSG 另有规定，如通常有 20 人以上经常处理个人数据。' },
@@ -1976,7 +1983,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             { Faktor: 'Verantwortung bei Pannen', 'Lokales LLM': 'Eine Panne auf dem eigenen Server liegt in Ihrer Verantwortung.', 'Cloud-API': 'Pflichten werden vertraglich geteilt; Sie bleiben Verantwortlicher bzw. Covered Entity.' },
           ],
           content: 'Direkter Vergleich der beiden Betriebsmodelle.',
-          callout: 'Wenn der Betrieb im eigenen Haus zu einschränkend ist, sind [EU-Cloud-GPU-Anbieter mit DSGVO-Bedingungen →](/de/local-llms/eu-cloud-gpu-gdpr-2026) ein Mittelweg für mehr Skalierung.',
+        callouts: [
+{ type: 'tip', text: 'Wenn der Betrieb im eigenen Haus zu einschränkend ist, sind [EU-Cloud-GPU-Anbieter mit DSGVO-Bedingungen →](/de/local-llms/eu-cloud-gpu-gdpr-2026) ein Mittelweg für mehr Skalierung.' }],
         },
         selfaudit: {
           id: 'privacy-audit',
@@ -2035,7 +2043,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             { q: 'Wie prüfe ich den Datenschutz meiner lokalen KI?', a: 'Listen Sie auf, wo Prompts und Dateien gespeichert oder gesendet werden, schalten Sie Cloud-Funktionen und Telemetrie ab, binden Sie den Server an localhost, verschlüsseln Sie Datenträger und Backups und beobachten Sie den ausgehenden Verkehr bei einem Test-Prompt. Nach Updates wiederholen.' },
             { q: 'Was kostet der Betrieb eines lokalen LLM?', a: 'Es fällt keine Gebühr pro Token an. Sie bezahlen Hardware, Strom und Administration. Die Höhe hängt vor allem davon ab, welche GPU oder wie viel Speicher das Modell braucht; bestimmen Sie deshalb zuerst das Modell.' },
             { q: 'Welches Modell eignet sich für medizinische Daten?', a: 'Llama 3.3 70B oder gpt-oss-120b sind mögliche Optionen für medizinische Texte. PromptQuorum hat sie nicht für den klinischen Einsatz getestet. Prüfen Sie Ergebnisse an eigenen Fällen und lassen Sie Fachpersonal entscheiden.' },
-            { q: 'Ist die kommerzielle Nutzung von Open-Weight-Modellen erlaubt?', a: 'Oft ja, aber lesen Sie jede Lizenz. gpt-oss und Mistral Small 3.2 stehen unter Apache 2.0. Llama 3.3 nutzt die Llama Community License mit Zusatzbedingungen, auch für Dienste mit mehr als 700 Millionen monatlich aktiven Nutzern.' },
+            { q: 'Ist die kommerzielle Nutzung von Open-Weight-Modellen erlaubt?', a: 'Oft ja, aber lesen Sie jede Lizenz. gpt-oss und Mistral Small 3.2 stehen unter Apache 2.0. Llama 3.3 nutzt die Llama Community License mit Zusatzbedingungen: Wer beim Erscheinen von Llama 3.3 mehr als 700 Millionen monatlich aktive Nutzer hatte, muss bei Meta eine eigene Lizenz beantragen.' },
             { q: 'Läuft ein lokales LLM auf Mac oder Laptop?', a: 'Ja, bei genügend Speicher. Ein Gerät mit 16 GB eignet sich für kleine Modelle. Der Standard-Download von Llama 3.3 70B ist 43 GB groß; planen Sie mindestens 64 GB gemeinsamen Speicher ein.' },
             { q: 'Was unterscheidet "offline" von "Air-Gapped"?', a: 'Ein Offline-Rechner hat kein Internet, kann aber noch im lokalen Netz hängen. Ein Air-Gapped-Rechner hat keine Netzwerkverbindung zu anderen Systemen; Daten wandern nur über Wechseldatenträger.' },
             { q: 'Brauche ich für ein lokales LLM einen Datenschutzbeauftragten?', a: 'Das entscheidet nicht das Modell. Art. 37 DSGVO verlangt ihn für bestimmte Organisationen, etwa bei umfangreicher Verarbeitung von Gesundheitsdaten. § 38 BDSG nennt zusätzliche Fälle, z. B. wenn in der Regel mindestens 20 Personen ständig personenbezogene Daten automatisiert verarbeiten.' },
@@ -2264,7 +2272,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             { '항목': '유출 책임', '로컬 LLM': '자체 서버의 유출은 사용자의 책임입니다.', '클라우드 API': '의무는 계약으로 나누지만 컨트롤러 또는 적용 대상 기관의 책임은 남습니다.' },
           ],
           columns: ['항목', '로컬 LLM', '클라우드 API'],
-          callout: '온프레미스가 너무 제한적이면 [GDPR 조건을 갖춘 EU 클라우드 GPU 제공업체 →](/ko/local-llms/eu-cloud-gpu-gdpr-2026)가 확장이 필요할 때의 절충안입니다.',
+        callouts: [
+{ type: 'tip', text: '온프레미스가 너무 제한적이면 [GDPR 조건을 갖춘 EU 클라우드 GPU 제공업체 →](/ko/local-llms/eu-cloud-gpu-gdpr-2026)가 확장이 필요할 때의 절충안입니다.' }],
         },
         selfaudit: {
           id: 'privacy-audit',
@@ -2321,7 +2330,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             { q: '로컬 AI의 데이터 프라이버시는 어떻게 감사합니까?', a: '프롬프트와 파일이 저장되거나 전송되는 곳을 정리하고, 클라우드 기능과 텔레메트리를 끄고, 서버를 localhost로 제한하며, 디스크와 백업을 암호화한 뒤 테스트 프롬프트를 보내면서 외부 통신을 관찰합니다. 업데이트 후 반복합니다.' },
             { q: '로컬 LLM 운영 비용은 얼마입니까?', a: '토큰당 요금은 없습니다. 하드웨어, 전기료, 관리 시간이 듭니다. 금액은 주로 모델에 필요한 GPU나 메모리에 달려 있으므로 모델부터 정하십시오.' },
             { q: '의료 데이터에는 어떤 모델을 사용해야 합니까?', a: 'Llama 3.3 70B 또는 gpt-oss-120b가 의료 텍스트용 후보입니다. PromptQuorum은 임상 용도로 시험하지 않았습니다. 자체 사례로 검증하고 의료진이 판단하게 하십시오.' },
-            { q: '오픈 웨이트 모델을 상업적으로 사용할 수 있습니까?', a: '대체로 가능하지만 라이선스를 각각 확인하십시오. gpt-oss와 Mistral Small 3.2는 Apache 2.0입니다. Llama 3.3은 Llama Community License이며 월간 사용자 7억 명 초과 서비스 등에 추가 조건이 있습니다.' },
+            { q: '오픈 웨이트 모델을 상업적으로 사용할 수 있습니까?', a: '대체로 가능하지만 라이선스를 각각 확인하십시오. gpt-oss와 Mistral Small 3.2는 Apache 2.0입니다. Llama 3.3은 Llama Community License이며 추가 조건이 있습니다. Llama 3.3 출시 시점에 월간 활성 사용자가 7억 명을 넘었다면 Meta에 별도 라이선스를 요청해야 합니다.' },
             { q: 'Mac이나 노트북에서 로컬 LLM을 실행할 수 있습니까?', a: '메모리가 충분하면 가능합니다. 16 GB 기기는 소형 모델에 적합합니다. Llama 3.3 70B 기본 다운로드는 43 GB이므로 통합 메모리 64 GB 이상을 고려하십시오.' },
             { q: '오프라인과 에어갭의 차이는 무엇입니까?', a: '오프라인 기기는 인터넷이 없지만 로컬 네트워크에는 연결될 수 있습니다. 에어갭 기기는 다른 시스템과 네트워크 연결이 없으며 데이터는 이동식 매체로만 옮깁니다.' },
             { q: '로컬 LLM에 데이터 보호 책임자가 필요합니까?', a: '모델이 결정하는 문제가 아닙니다. GDPR 제37조는 대규모 건강 데이터 처리 등 특정 조직에 지정을 요구합니다. 독일 § 38 BDSG는 통상 20명 이상이 개인정보를 처리하는 경우 등을 추가합니다.' },

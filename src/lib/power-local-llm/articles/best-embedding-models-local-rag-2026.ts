@@ -308,7 +308,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'note',
-            text: 'These numbers assume the embedding model owns the GPU. If a chat model (Llama 3.1 8B Q4_K_M occupies ~5 GB) is already loaded, the embedder competes for VRAM and throughput drops 30–50% from contention. On a 12 GB card you can either index or chat — not both at full speed simultaneously.',
+            text: 'These numbers assume the embedding model owns the GPU. If a chat model (Llama 3.1 8B Q4_K_M occupies ~5 GB) is already loaded, the embedder competes for VRAM and embedding throughput usually drops (by how much depends on your setup). On a 12 GB card you can either index or chat — not both at full speed simultaneously.',
           },
         ],
       },
@@ -468,7 +468,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'note',
-            text: 'For a 5,000-page corpus (~5M tokens at 1,000 tokens per page), OpenAI charges ~$0.65 per full re-index — trivial. The real cost is data egress: every chunk leaves your machine, and many compliance regimes simply do not allow it. Self-hosted embedding is a privacy and control choice first, a cost choice second.',
+            text: 'For a 5,000-page corpus (~5M tokens at 1,000 tokens per page), OpenAI charges ~$0.65 per full re-index — trivial. The real cost is data egress: every chunk leaves your machine, and some contracts or internal policies do not allow that, so check yours. Self-hosted embedding is a privacy and control choice first, a cost choice second.',
           },
         ],
       },
@@ -497,7 +497,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Mistake 3: Picking an English-only embedder for a multilingual corpus.** bge-large-en-v1.5 is the best English embedder in the test and one of the worst on Japanese or Chinese content. The "best embedder" answer is corpus-dependent — measure on your data.',
           '**Mistake 4: Ignoring the license.** jina-embeddings-v3 ships under CC BY-NC for the open weights. If you ship it inside a paid product without the commercial licence, you have a legal problem. Always re-verify the licence at integration time.',
           '**Mistake 5: Benchmarking on too-small a corpus.** All six models look great on 100 documents. Differences become decisive past ~5,000 chunks where the recall ceiling of weaker embedders shows up. Test on at least 5,000 chunks of your actual content.',
-          '**Mistake 6: Forgetting that switching embedders forces a full re-index.** No local RAG platform supports incremental migration. Every embedder swap costs 30–90 minutes per 5,000 pages on consumer hardware. Pick once, swap deliberately.',
+          '**Mistake 6: Forgetting that switching embedders forces a full re-index.** Vectors from different models are not comparable, so plan to re-index everything. Every embedder swap costs 30–90 minutes per 5,000 pages on consumer hardware. Pick once, swap deliberately.',
         ],
       },
       faq: {
@@ -1055,7 +1055,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'note',
-            text: 'Para un corpus de 5.000 páginas (~5M tokens a 1.000 tokens por página), OpenAI cobra ~$0,65 por reindexación completa — trivial. El costo real es la salida de datos: cada chunk sale de tu máquina, y muchos regímenes de cumplimiento sencillamente no lo permiten. El embedding autoalojado es primero una decisión de privacidad y control, y segundo una decisión de costo.',
+            text: 'Para un corpus de 5.000 páginas (~5M tokens a 1.000 tokens por página), OpenAI cobra ~$0,65 por reindexación completa — trivial. El costo real es la salida de datos: cada chunk sale de tu máquina, y algunos contratos o políticas internas no lo permiten, así que revisa los tuyos. El embedding autoalojado es primero una decisión de privacidad y control, y segundo una decisión de costo.',
           },
         ],
       },
@@ -1084,7 +1084,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Error 3: Elegir un embedder solo en inglés para un corpus multilingüe.** bge-large-en-v1.5 es el mejor embedder en inglés en la prueba y uno de los peores en contenido en japonés o chino. La respuesta sobre el "mejor embedder" depende del corpus — mide en tus propios datos.',
           '**Error 4: Ignorar la licencia.** jina-embeddings-v3 se distribuye bajo CC BY-NC para los pesos abiertos. Si lo incluyes en un producto de pago sin la licencia comercial, tienes un problema legal. Siempre reverifica la licencia en el momento de la integración.',
           '**Error 5: Hacer benchmark en un corpus demasiado pequeño.** Los seis modelos se ven bien en 100 documentos. Las diferencias se vuelven decisivas a partir de ~5.000 chunks, donde aparece el techo de recall de los embedders más débiles. Prueba con al menos 5.000 chunks de tu contenido real.',
-          '**Error 6: Olvidar que cambiar de embedder obliga a una reindexación completa.** Ninguna plataforma de RAG local soporta migración incremental. Cada cambio de embedder cuesta entre 30 y 90 minutos por cada 5.000 páginas en hardware de consumo. Elige una vez, cambia deliberadamente.',
+          '**Error 6: Olvidar que cambiar de embedder obliga a una reindexación completa.** Los vectores de modelos distintos no son comparables, así que planifica reindexarlo todo. Cada cambio de embedder cuesta entre 30 y 90 minutos por cada 5.000 páginas en hardware de consumo. Elige una vez, cambia deliberadamente.',
         ],
       },
       faq: {
@@ -1495,7 +1495,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'note',
-            text: 'Esses números assumem que o modelo de embedding é o único a usar a GPU. Se já estiver carregado um modelo de chat (Llama 3.1 8B Q4_K_M ocupa ~5 GB), o embedder compete por VRAM e o desempenho cai entre 30 e 50% pela contenção. Em uma placa de 12 GB, você pode indexar ou conversar, mas não as duas coisas a plena velocidade simultaneamente.',
+            text: 'Esses números assumem que o modelo de embedding é o único a usar a GPU. Se já estiver carregado um modelo de chat (Llama 3.1 8B Q4_K_M ocupa ~5 GB), o embedder compete por VRAM e o desempenho costuma cair pela contenção (quanto depende do seu setup). Em uma placa de 12 GB, você pode indexar ou conversar, mas não as duas coisas a plena velocidade simultaneamente.',
           },
         ],
       },
@@ -1655,7 +1655,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'note',
-            text: 'Para um corpus de 5.000 páginas (~5M tokens a 1.000 tokens por página), a OpenAI cobra ~$0,65 por reindexação completa — trivial. O custo real é a saída de dados: cada chunk sai da sua máquina, e muitos regimes de conformidade simplesmente não o permitem. O embedding auto-hospedado é primeiro uma decisão de privacidade e controle, e segundo uma decisão de custo.',
+            text: 'Para um corpus de 5.000 páginas (~5M tokens a 1.000 tokens por página), a OpenAI cobra ~$0,65 por reindexação completa — trivial. O custo real é a saída de dados: cada chunk sai da sua máquina, e alguns contratos ou políticas internas não o permitem, então verifique os seus. O embedding auto-hospedado é primeiro uma decisão de privacidade e controle, e segundo uma decisão de custo.',
           },
         ],
       },
@@ -1684,7 +1684,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Erro 3: Escolher um embedder só em inglês para um corpus multilíngue.** bge-large-en-v1.5 é o melhor embedder em inglês no teste e um dos piores em conteúdo em japonês ou chinês. A resposta sobre o "melhor embedder" depende do corpus — meça nos seus próprios dados.',
           '**Erro 4: Ignorar a licença.** jina-embeddings-v3 é distribuído sob CC BY-NC para os pesos abertos. Se você o incluir em um produto pago sem a licença comercial, você tem um problema jurídico. Sempre reverifique a licença no momento da integração.',
           '**Erro 5: Fazer benchmark em um corpus pequeno demais.** Os seis modelos parecem ótimos em 100 documentos. As diferenças se tornam decisivas a partir de ~5.000 chunks, onde aparece o teto de recall dos embedders mais fracos. Teste com pelo menos 5.000 chunks do seu conteúdo real.',
-          '**Erro 6: Esquecer que trocar de embedder obriga a uma reindexação completa.** Nenhuma plataforma de RAG local suporta migração incremental. Cada troca de embedder custa entre 30 e 90 minutos por cada 5.000 páginas em hardware de consumo. Escolha uma vez, troque deliberadamente.',
+          '**Erro 6: Esquecer que trocar de embedder obriga a uma reindexação completa.** Vetores de modelos diferentes não são comparáveis, então planeje reindexar tudo. Cada troca de embedder custa entre 30 e 90 minutos por cada 5.000 páginas em hardware de consumo. Escolha uma vez, troque deliberadamente.',
         ],
       },
       faq: {
@@ -2095,7 +2095,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'note',
-            text: 'Diese Zahlen gehen davon aus, dass das Embedding-Modell die GPU besitzt. Wenn ein Chat-Modell (Llama 3.1 8B Q4_K_M nimmt etwa 5 GB in Anspruch) bereits geladen ist, konkurriert der Embedder um VRAM und der Durchsatz sinkt um 30–50% durch Contention. Auf einer 12-GB-Karte können Sie entweder indizieren oder chatten — nicht beides gleichzeitig mit voller Geschwindigkeit.',
+            text: 'Diese Zahlen gehen davon aus, dass das Embedding-Modell die GPU besitzt. Wenn ein Chat-Modell (Llama 3.1 8B Q4_K_M nimmt etwa 5 GB in Anspruch) bereits geladen ist, konkurriert der Embedder um VRAM und der Durchsatz sinkt dabei meist (wie stark, hängt vom Setup ab). Auf einer 12-GB-Karte können Sie entweder indizieren oder chatten — nicht beides gleichzeitig mit voller Geschwindigkeit.',
           },
         ],
       },
@@ -2255,7 +2255,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'note',
-            text: 'Für einen 5.000-Seiten-Corpus (~5 Mio. Token bei 1.000 Token pro Seite) berechnet OpenAI ~$0,65 pro vollständiger Neuindexierung — trivial. Die echte Kosten ist Daten-Egress: jeder Chunk verlässt Ihren Computer, und viele Compliance-Regime erlauben es einfach nicht. Selbst gehostete Einbettung ist eine Datenschutz- und Kontrollentscheidung zuerst, eine Kostenentscheidung zweite.',
+            text: 'Für einen 5.000-Seiten-Corpus (~5 Mio. Token bei 1.000 Token pro Seite) berechnet OpenAI ~$0,65 pro vollständiger Neuindexierung — trivial. Die echte Kosten ist Daten-Egress: jeder Chunk verlässt Ihren Computer, und manche Verträge oder internen Richtlinien erlauben das nicht; prüfen Sie Ihre. Selbst gehostete Einbettung ist eine Datenschutz- und Kontrollentscheidung zuerst, eine Kostenentscheidung zweite.',
           },
         ],
       },
@@ -2284,7 +2284,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Fehler 3: Einen reinen Englisch-Embedder für einen mehrsprachigen Corpus wählen.** bge-large-en-v1.5 ist der beste Englisch-Embedder im Test und einer der schlechtesten bei Japanisch- oder Chinesisch-Inhalten. Die „beste Embedder"-Antwort ist corpus-abhängig — messen Sie auf Ihren Daten.',
           '**Fehler 4: Die Lizenz ignorieren.** jina-embeddings-v3 wird unter CC BY-NC für die Open Weights ausgeliefert. Wenn Sie es ohne die kommerzielle Lizenz in einem bezahlten Produkt ausliefern, haben Sie ein Rechtsproblem. Überprüfen Sie die Lizenz immer zur Integrations-Zeit.',
           '**Fehler 5: Auf einem zu kleinen Corpus benchmarken.** Alle sechs Modelle sehen auf 100 Dokumenten großartig aus. Unterschiede werden über ~5.000 Chunks hinweg entscheidend, wo die Recall-Obergrenze schwächerer Embedder auftaucht. Testen Sie auf mindestens 5.000 Chunks Ihres tatsächlichen Inhalts.',
-          '**Fehler 6: Vergessen, dass der Wechsel des Embedders einen vollständigen Neuindex erzwingt.** Keine lokale RAG-Plattform unterstützt inkrementelle Migration. Jeder Embedder-Austausch kostet 30–90 Minuten pro 5.000 Seiten auf Consumer-Hardware. Wählen Sie einmal, tauschen Sie bewusst.',
+          '**Fehler 6: Vergessen, dass der Wechsel des Embedders einen vollständigen Neuindex erzwingt.** Vektoren verschiedener Modelle sind nicht vergleichbar, planen Sie also eine vollständige Neuindexierung ein. Jeder Embedder-Austausch kostet 30–90 Minuten pro 5.000 Seiten auf Consumer-Hardware. Wählen Sie einmal, tauschen Sie bewusst.',
         ],
       },
       faq: {
@@ -2670,7 +2670,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'note',
-            text: "Chiffres supposent embedder propriétaire GPU. Modèle chat (Llama 3.1 8B Q4_K_M ~5 GB) déjà chargé : embedder en contention, débit baisse 30–50%. Carte 12 GB : indexer OU chatter — pas les deux pleine vitesse.",
+            text: "Chiffres supposent embedder propriétaire GPU. Modèle chat (Llama 3.1 8B Q4_K_M ~5 GB) déjà chargé : embedder en contention, le débit baisse généralement (l’ampleur dépend de la configuration). Carte 12 GB : indexer OU chatter — pas les deux pleine vitesse.",
           },
         ],
       },
@@ -2825,7 +2825,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'note',
-            text: 'Corpus 5K pages (~5M tokens, 1K tokens/page) : OpenAI ~$0,65 full ré-index — trivial. Vrai coût : data egress — chaque chunk quitte machine, compliance régimes refusent souvent. Auto-hébergement priorité privacité et contrôle, deuxième priorité coût.',
+            text: 'Corpus 5K pages (~5M tokens, 1K tokens/page) : OpenAI ~$0,65 full ré-index — trivial. Le vrai coût est la sortie des données : chaque chunk quitte la machine, et certains contrats ou règles internes l’interdisent, vérifiez les vôtres. L’auto-hébergement est d’abord un choix de confidentialité et de contrôle, ensuite un choix de coût.',
           },
         ],
       },
@@ -2853,7 +2853,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Erreur 3 : Embedder anglophone seul pour corpus mélangé.** bge-large-en-v1.5 meilleur anglophone, pire sur japonais/chinois. « Meilleur » est corpus-dépendant — mesurez votre data.",
           "**Erreur 4 : Ignorer licence.** jina-embeddings-v3 CC BY-NC open weights. Produit payant sans licence commercial = problème légal. Vérifier toujours intégration.",
           "**Erreur 5 : Benchmark corpus trop petit.** Six modèles tous excellents 100 docs. Différences deviennent décisives >5K chunks où ceiling recall faibles embedders remonte. Tester ≥5K chunks votre contenu.",
-          "**Erreur 6 : Oublier changement embedder force full ré-index.** Zéro plateforme RAG supporte migration incrémentale. Budget 30–90 min par 5K pages. Choisir une fois, swap délibérément.",
+          "**Erreur 6 : Oublier changement embedder force full ré-index.** Les vecteurs de modèles différents ne sont pas comparables : prévoyez de tout réindexer. Budget 30–90 min par 5K pages. Choisir une fois, swap délibérément.",
         ],
       },
       faq: {
@@ -3253,7 +3253,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'note',
-            text: 'これらの番号は、埋め込みモデルがGPUを所有することを前提としています。チャットモデル（Llama 3.1 8B Q4_K_M約5GB占有）が既に読み込まれている場合、エンベッダーはVRAMと競合し、スループットは競合による30〜50%低下します。12GBカードでは、インデックス化またはチャット—同時にその両方をできません。',
+            text: 'これらの番号は、埋め込みモデルがGPUを所有することを前提としています。チャットモデル（Llama 3.1 8B Q4_K_M約5GB占有）が既に読み込まれている場合、エンベッダーはVRAMと競合し、競合によりスループットは通常低下します（低下幅は構成によります）。12GBカードでは、インデックス化またはチャット—同時にその両方をできません。',
           },
         ],
       },
@@ -3412,7 +3412,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'note',
-            text: '5,000ページコーパス（1ページあたり1,000トークン～5Mトークン）の場合、OpenAIは完全な再インデックスあたり～$0.65を請求します—些細なこと。本当のコストはデータ出口：すべてのチャンクはあなたのマシンを離れ、多くのコンプライアンス体制は単にそれを許可しません。セルフホスト埋め込みは第2のコスト選択肢、最初のプライバシーと制御選択肢です。',
+            text: '5,000ページコーパス（1ページあたり1,000トークン～5Mトークン）の場合、OpenAIは完全な再インデックスあたり～$0.65を請求します—些細なこと。本当のコストはデータ出口：すべてのチャンクはあなたのマシンを離れ、契約や社内規定で認められない場合もあるため、確認してください。セルフホスト埋め込みは第2のコスト選択肢、最初のプライバシーと制御選択肢です。',
           },
         ],
       },
@@ -3441,7 +3441,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**ミス3：多言語コーパスの英語のみエンベッダーを選択します。** bge-large-en-v1.5はテストの最高の英語エンベッダーで、日本語または中国語コンテンツの最悪の1つです。「最高のエンベッダー」の回答はコーパス依存です—データでメジャーしてください。',
           '**ミス4：ライセンスを無視します。** jina-embeddings-v3はオープンウェイトのCC BY-NCで出荷。商用ライセンスなしで有料製品内で出荷した場合、法的問題があります。統合時に常にライセンスを再確認してください。',
           '**ミス5：あまりにも小さなコーパスでベンチマークします。** 6つのモデルすべて100ドキュメントに見えます。違いは～5,000チャンク過ぎて決定的になり、弱いエンベッダーのリコール天井が現れる場所。実際のコンテンツの少なくとも5,000チャンクでテストしてください。',
-          '**ミス6：エンベッダーの切り替えが完全な再インデックスを強制することを忘れてください。** ローカルRAGプラットフォームは増分移行をサポートしません。すべてのエンベッダースワップはコンシューマーハードウェアで5,000ページあたり30〜90分かかります。一度選択し、慎重にスワップしてください。',
+          '**ミス6：エンベッダーを切り替えると全件の再インデックスが必要になることを忘れる。** 異なるモデルのベクトルは比較できないため、全件の再インデックスを前提にしてください。すべてのエンベッダースワップはコンシューマーハードウェアで5,000ページあたり30〜90分かかります。一度選択し、慎重にスワップしてください。',
         ],
       },
       faq: {
@@ -3841,7 +3841,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: "note",
-            text: "这些数字假设嵌入模型拥有GPU。如果聊天模型（Llama 3.1 8B Q4_K_M占约5 GB）已经加载，嵌入器与VRAM竞争，吞吐量从竞争降低30–50%。在12 GB卡上，您可以索引或聊天——不能同时两者以全速进行。",
+            text: "这些数字假设嵌入模型拥有GPU。如果聊天模型（Llama 3.1 8B Q4_K_M占约5 GB）已经加载，嵌入器与VRAM竞争，吞吐量通常会因竞争而下降（降幅取决于具体配置）。在12 GB卡上，您可以索引或聊天——不能同时两者以全速进行。",
           },
         ],
       },
@@ -4000,7 +4000,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: "note",
-            text: "对于5,000页语料库（每页1,000令牌~5M令牌），OpenAI每次完整重新索引收费~$0.65——微不足道。真正的成本是数据出口：所有块都离开您的机器，许多合规制度根本不允许它。自托管嵌入是首先是隐私和控制选择，其次是成本选择。",
+            text: "对于5,000页语料库（每页1,000令牌~5M令牌），OpenAI每次完整重新索引收费~$0.65——微不足道。真正的成本是数据出口：所有块都离开您的机器，某些合同或内部政策不允许这样做，请核对您的规定。自托管嵌入是首先是隐私和控制选择，其次是成本选择。",
           },
         ],
       },
@@ -4029,7 +4029,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**错误3：为多语言语料库选择纯英文嵌入器。** bge-large-en-v1.5是测试中最好的英文嵌入器，也是日文或中文内容最差的之一。最好的嵌入器答案取决于语料库——在您的数据上测试。",
           "**错误4：忽略许可证。** jina-embeddings-v3以开源权重的CC BY-NC出货。如果您在付费产品内运送它而没有商业许可证，您有法律问题。在集成时始终重新验证许可证。",
           "**错误5：在太小的语料库上进行基准测试。** 所有六个模型在100个文档上看起来都很棒。差异在~5,000块后变得决定性，这是较弱嵌入器的recall上限显示的地方。在至少5,000块的您的实际内容上测试。",
-          "**错误6：忘记切换嵌入器强制完整重新索引。** 没有本地RAG平台支持增量迁移。每个嵌入器交换在消费级硬件上每5,000页成本30–90分钟。一次选择，谨慎交换。",
+          "**错误6：忘记切换嵌入器强制完整重新索引。** 不同模型生成的向量不可比较，请按全部重新索引来计划。每个嵌入器交换在消费级硬件上每5,000页成本30–90分钟。一次选择，谨慎交换。",
         ],
       },
       faq: {
@@ -4426,7 +4426,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'note',
-            text: 'تفترض هذه الأرقام أن نموذج التضمين هو المستخدم الوحيد لوحدة المعالجة الرسومية. إذا كان نموذج دردشة محمَّلاً بالفعل (Llama 3.1 8B Q4_K_M يشغل ~5 GB)، يتنافس المُضمِّن على VRAM وتنخفض الإنتاجية 30–50% بسبب التنافس. على بطاقة 12 GB، يمكنك إما الفهرسة أو الدردشة — وليس كلاهما بأقصى سرعة في آن واحد.',
+            text: 'تفترض هذه الأرقام أن نموذج التضمين هو المستخدم الوحيد لوحدة المعالجة الرسومية. إذا كان نموذج دردشة محمَّلاً بالفعل (Llama 3.1 8B Q4_K_M يشغل ~5 GB)، يتنافس المُضمِّن على VRAM وتنخفض الإنتاجية عادةً بسبب التنافس (ويتوقف المقدار على إعدادك). على بطاقة 12 GB، يمكنك إما الفهرسة أو الدردشة — وليس كلاهما بأقصى سرعة في آن واحد.',
           },
         ],
       },
@@ -4589,7 +4589,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'note',
-            text: 'لمجموعة من 5000 صفحة (نحو 5 ملايين رمز بمعدل 1000 رمز للصفحة) تتقاضى OpenAI نحو $0.65 لكل إعادة فهرسة كاملة. الكلفة الحقيقية هي خروج البيانات: كل جزء يغادر جهازك، وكثير من أنظمة الامتثال لا تسمح بذلك. التضمين المستضاف ذاتياً خيار خصوصية وتحكم أولاً ثم خيار كلفة.',
+            text: 'لمجموعة من 5000 صفحة (نحو 5 ملايين رمز بمعدل 1000 رمز للصفحة) تتقاضى OpenAI نحو $0.65 لكل إعادة فهرسة كاملة. الكلفة الحقيقية هي خروج البيانات: كل جزء يغادر جهازك، وبعض العقود أو السياسات الداخلية لا تسمح بذلك، فتحقق مما يخصك. التضمين المستضاف ذاتياً خيار خصوصية وتحكم أولاً ثم خيار كلفة.',
           },
         ],
       },
@@ -4616,7 +4616,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**الخطأ 3: مضمِّن إنجليزي فقط لمجموعة متعددة اللغات.** bge-large-en-v1.5 من الأفضل في الإنجليزية ومن الأسوأ على اليابانية والصينية. قِس على بياناتك.',
           '**الخطأ 4: تجاهل الترخيص.** أوزان jina-embeddings-v3 المفتوحة بترخيص CC BY-NC، وشحنها في منتج مدفوع دون ترخيص تجاري مشكلة قانونية. تحقق من الترخيص عند الدمج.',
           '**الخطأ 5: الاختبار على مجموعة صغيرة جداً.** تبدو النماذج الستة ممتازة على 100 وثيقة، وتتضح الفروق بعد نحو 5000 جزء. اختبر على 5000 جزء على الأقل من محتواك.',
-          '**الخطأ 6: نسيان أن تبديل المضمِّن يفرض إعادة فهرسة كاملة.** لا تدعم أي منصة RAG محلية الترحيل التدريجي. كل تبديل يكلف 30–90 دقيقة لكل 5000 صفحة. اختر مرة واحدة وبدّل عن قصد.',
+          '**الخطأ 6: نسيان أن تبديل المضمِّن يفرض إعادة فهرسة كاملة.** متجهات النماذج المختلفة غير قابلة للمقارنة، لذا خطط لإعادة فهرسة كل شيء. كل تبديل يكلف 30–90 دقيقة لكل 5000 صفحة. اختر مرة واحدة وبدّل عن قصد.',
         ],
       },
       faq: {
@@ -5029,7 +5029,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'note',
-            text: '이 수치는 임베딩 모델이 GPU를 단독으로 사용한다고 가정합니다. 채팅 모델이 이미 로드되어 있다면(Llama 3.1 8B Q4_K_M은 약 5 GB 점유), 임베더가 VRAM을 두고 경쟁하며 경합으로 인해 성능이 30–50% 하락합니다. 12 GB 카드에서는 인덱싱이나 채팅 중 하나만 전속력으로 할 수 있으며, 동시에 둘 다는 불가능합니다.',
+            text: '이 수치는 임베딩 모델이 GPU를 단독으로 사용한다고 가정합니다. 채팅 모델이 이미 로드되어 있다면(Llama 3.1 8B Q4_K_M은 약 5 GB 점유), 임베더가 VRAM을 두고 경쟁하며 경합으로 인해 성능이 대개 하락합니다(하락 폭은 구성에 따라 다릅니다). 12 GB 카드에서는 인덱싱이나 채팅 중 하나만 전속력으로 할 수 있으며, 동시에 둘 다는 불가능합니다.',
           },
         ],
       },
@@ -5188,7 +5188,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'note',
-            text: '5,000페이지 코퍼스(페이지당 1,000 토큰으로 약 5M 토큰)의 경우 OpenAI는 전체 재인덱싱당 약 $0.65를 청구합니다 — 미미한 수준입니다. 실제 비용은 데이터 유출입니다. 모든 청크가 기기 밖으로 나가며, 많은 컴플라이언스 체제에서는 단순히 허용하지 않습니다. 셀프 호스팅 임베딩은 첫째로 프라이버시와 제어에 관한 결정이며, 둘째로 비용에 관한 결정입니다.',
+            text: '5,000페이지 코퍼스(페이지당 1,000 토큰으로 약 5M 토큰)의 경우 OpenAI는 전체 재인덱싱당 약 $0.65를 청구합니다 — 미미한 수준입니다. 실제 비용은 데이터 유출입니다. 모든 청크가 기기 밖으로 나가며, 일부 계약이나 내부 정책은 이를 허용하지 않으므로 확인하십시오. 셀프 호스팅 임베딩은 첫째로 프라이버시와 제어에 관한 결정이며, 둘째로 비용에 관한 결정입니다.',
           },
         ],
       },
@@ -5217,7 +5217,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**실수 3: 다국어 코퍼스에 영어 전용 임베더 선택.** bge-large-en-v1.5는 테스트에서 최고의 영어 임베더이면서 일본어나 중국어 콘텐츠에서 가장 성능이 낮은 모델 중 하나입니다. "최고의 임베더"에 대한 답은 코퍼스에 따라 다릅니다 — 자신의 데이터로 측정하십시오.',
           '**실수 4: 라이선스 무시.** jina-embeddings-v3는 오픈 웨이트에 대해 CC BY-NC로 배포됩니다. 상업 라이선스 없이 유료 제품에 포함하면 법적 문제가 됩니다. 통합 시점에 항상 라이선스를 다시 확인하십시오.',
           '**실수 5: 너무 작은 코퍼스에서 벤치마크 수행.** 6개 모델 모두 100개 문서에서 좋아 보입니다. 차이는 약 5,000 청크 이상에서 결정적이 됩니다. 이 지점에서 약한 임베더의 recall 한계가 나타납니다. 실제 콘텐츠의 최소 5,000 청크로 테스트하십시오.',
-          '**실수 6: 임베더 변경 시 전체 재인덱싱이 필요하다는 사실 망각.** 어떤 로컬 RAG 플랫폼도 증분 마이그레이션을 지원하지 않습니다. 임베더 변경 시마다 소비자 하드웨어에서 5,000페이지당 30–90분이 소요됩니다. 한 번 선택하고, 신중하게 변경하십시오.',
+          '**실수 6: 임베더 변경 시 전체 재인덱싱이 필요하다는 사실 망각.** 서로 다른 모델의 벡터는 비교할 수 없으므로 전체 재인덱싱을 계획하십시오. 임베더 변경 시마다 소비자 하드웨어에서 5,000페이지당 30–90분이 소요됩니다. 한 번 선택하고, 신중하게 변경하십시오.',
         ],
       },
       faq: {

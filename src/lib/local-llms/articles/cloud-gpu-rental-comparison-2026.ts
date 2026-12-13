@@ -9,7 +9,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "metaDescription": "RunPod vs Vast.ai vs Lambda Labs for LLM inference: RTX 4090, RTX 5090, A100 and H100 hourly prices, billing and regions compared, read 22 November 2026.",
     "intro": "Renting a cloud GPU needs no upfront purchase and bills by the second or minute. This guide compares RunPod, Vast.ai and Lambda Labs for LLM inference on price, billing, regions and published security statements, using list prices and offers read on 22 November 2026. For the full provider hub, see the [best cloud GPU providers](/power-local-llm/best-cloud-gpu-providers), the [RunPod review](/power-local-llm/runpod-review) and the [Vast.ai review](/power-local-llm/vast-ai-review).",
     "publishDate": "2026-05-17",
-    "dateModified": "2026-11-22",
+    "dateModified": "2026-12-13",
     "designSkin": "hub",
     "theme": "Cost & Comparisons",
     "freshness_tier": "monthly",
@@ -221,8 +221,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Keep personal data off hosts you cannot vet, such as peer-to-peer or interruptible offers",
           "Record your provider choice in your own records of processing"
         ],
-        "note": "This is general information, not legal advice. Ask your data protection officer or a lawyer about your own situation.",
-        "callout": "For EU-based providers, see the [EU GDPR cloud GPU comparison](/local-llms/eu-cloud-gpu-gdpr-2026)."
+        callouts: [
+{ type: 'note', text: 'This is general information, not legal advice. Ask your data protection officer or a lawyer about your own situation.' },
+{ type: 'tip', text: 'For EU-based providers, see the [EU GDPR cloud GPU comparison](/local-llms/eu-cloud-gpu-gdpr-2026).' }],
       },
       "contrarian": {
         "id": "when-not-cloud",
@@ -327,7 +328,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "metaDescription": "RunPod, Vast.ai und Lambda Labs für LLM-Inferenz: Stundenpreise für RTX 4090, 5090, A100 und H100, Abrechnung und Regionen, Stand 22. November 2026.",
     "intro": "Eine Cloud-GPU zu mieten erfordert keinen Kauf und wird sekunden- oder minutengenau abgerechnet. Dieser Leitfaden vergleicht RunPod, Vast.ai und Lambda Labs für LLM-Inferenz nach Preis, Abrechnung, Regionen und veröffentlichten Sicherheitsangaben, auf Basis der am 22. November 2026 gelesenen Listenpreise und Angebote. Den vollständigen Anbieter-Überblick finden Sie unter [beste Cloud-GPU-Anbieter](/de/power-local-llm/best-cloud-gpu-providers), in der [RunPod-Bewertung](/de/power-local-llm/runpod-review) und in der [Vast.ai-Bewertung](/de/power-local-llm/vast-ai-review).",
     "publishDate": "2026-05-17",
-    "dateModified": "2026-11-22",
+    "dateModified": "2026-12-13",
     "designSkin": "hub",
     "theme": "Cost & Comparisons",
     "freshness_tier": "monthly",
@@ -532,8 +533,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Halten Sie personenbezogene Daten von Hosts fern, die Sie nicht prüfen können, etwa Peer-to-Peer- oder unterbrechbaren Angeboten",
           "Halten Sie Ihre Anbieterwahl in Ihrem eigenen Verzeichnis von Verarbeitungstätigkeiten fest"
         ],
-        "note": "Dies sind allgemeine Informationen und keine Rechtsberatung. Wenden Sie sich für Ihren eigenen Fall an Ihren Datenschutzbeauftragten oder einen Rechtsanwalt.",
-        "callout": "EU-basierte Anbieter finden Sie im [Vergleich zu EU-Cloud-GPU und DSGVO](/de/local-llms/eu-cloud-gpu-gdpr-2026)."
+        callouts: [
+{ type: 'note', text: 'Dies sind allgemeine Informationen und keine Rechtsberatung. Wenden Sie sich für Ihren eigenen Fall an Ihren Datenschutzbeauftragten oder einen Rechtsanwalt.' },
+{ type: 'tip', text: 'EU-basierte Anbieter finden Sie im [Vergleich zu EU-Cloud-GPU und DSGVO](/de/local-llms/eu-cloud-gpu-gdpr-2026).' }],
       },
       "contrarian": {
         "id": "when-not-cloud",
@@ -638,7 +640,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "metaDescription": "RunPod, Vast.ai et Lambda Labs pour l'inférence LLM : prix horaires RTX 4090, 5090, A100 et H100, facturation et régions, relevés le 22 novembre 2026.",
     "intro": "Louer un GPU cloud n'exige aucun achat et se facture à la seconde ou à la minute. Ce guide compare RunPod, Vast.ai et Lambda Labs pour l'inférence LLM selon le prix, la facturation, les régions et les déclarations de sécurité publiées, à partir des prix catalogue et des offres relevés le 22 novembre 2026. Pour le panorama complet des fournisseurs, consultez les [meilleurs fournisseurs de GPU cloud](/fr/power-local-llm/best-cloud-gpu-providers), l'[avis sur RunPod](/fr/power-local-llm/runpod-review) et l'[avis sur Vast.ai](/fr/power-local-llm/vast-ai-review).",
     "publishDate": "2026-05-17",
-    "dateModified": "2026-11-22",
+    "dateModified": "2026-12-13",
     "designSkin": "hub",
     "theme": "Cost & Comparisons",
     "freshness_tier": "monthly",
@@ -843,8 +845,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Gardez les données personnelles hors des hôtes que vous ne pouvez pas évaluer, comme les offres en pair à pair ou interruptibles",
           "Consignez votre choix de fournisseur dans votre propre registre des traitements"
         ],
-        "note": "Ces informations sont générales et ne constituent pas un conseil juridique. Pour votre cas, adressez-vous à votre délégué à la protection des données ou à un avocat.",
-        "callout": "Pour les fournisseurs établis dans l'UE, consultez le [comparatif GPU cloud UE et RGPD](/fr/local-llms/eu-cloud-gpu-gdpr-2026)."
+        callouts: [
+{ type: 'note', text: 'Ces informations sont générales et ne constituent pas un conseil juridique. Pour votre cas, adressez-vous à votre délégué à la protection des données ou à un avocat.' },
+{ type: 'tip', text: 'Pour les fournisseurs établis dans l\'UE, consultez le [comparatif GPU cloud UE et RGPD](/fr/local-llms/eu-cloud-gpu-gdpr-2026).' }],
       },
       "contrarian": {
         "id": "when-not-cloud",
@@ -949,7 +952,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "metaDescription": "RunPod, Vast.ai y Lambda Labs para inferencia LLM: precios por hora de RTX 4090, 5090, A100 y H100, facturación y regiones, al 22 de noviembre de 2026.",
     "intro": "Alquilar una GPU en la nube no exige comprar nada y se factura por segundo o por minuto. Esta guía compara RunPod, Vast.ai y Lambda Labs para inferencia LLM según precio, facturación, regiones y declaraciones de seguridad publicadas, con precios de lista y ofertas consultados el 22 de noviembre de 2026. Para ver el centro completo de proveedores, consulta los [mejores proveedores de GPU en la nube](/es/power-local-llm/best-cloud-gpu-providers), la [reseña de RunPod](/es/power-local-llm/runpod-review) y la [reseña de Vast.ai](/es/power-local-llm/vast-ai-review).",
     "publishDate": "2026-05-17",
-    "dateModified": "2026-11-22",
+    "dateModified": "2026-12-13",
     "designSkin": "hub",
     "theme": "Cost & Comparisons",
     "freshness_tier": "monthly",
@@ -1154,8 +1157,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Mantén los datos personales fuera de hosts que no puedas evaluar, como las ofertas entre pares o interrumpibles",
           "Documenta tu elección de proveedor en tu propio registro de actividades de tratamiento"
         ],
-        "note": "Esta es información general y no constituye asesoramiento legal. Consulta con tu delegado de protección de datos o con un abogado sobre tu propio caso.",
-        "callout": "Para proveedores con sede en la UE, consulta la [comparativa de GPU cloud en la UE y RGPD](/es/local-llms/eu-cloud-gpu-gdpr-2026)."
+        callouts: [
+{ type: 'note', text: 'Esta es información general y no constituye asesoramiento legal. Consulta con tu delegado de protección de datos o con un abogado sobre tu propio caso.' },
+{ type: 'tip', text: 'Para proveedores con sede en la UE, consulta la [comparativa de GPU cloud en la UE y RGPD](/es/local-llms/eu-cloud-gpu-gdpr-2026).' }],
       },
       "contrarian": {
         "id": "when-not-cloud",
@@ -1260,7 +1264,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "metaDescription": "RunPod, Vast.ai e Lambda Labs para inferência de LLM: preços por hora de RTX 4090, 5090, A100 e H100, cobrança e regiões, em 22 de novembro de 2026.",
     "intro": "Alugar uma GPU na nuvem não exige compra e é cobrado por segundo ou por minuto. Este guia compara RunPod, Vast.ai e Lambda Labs para inferência de LLM por preço, cobrança, regiões e declarações de segurança publicadas, com preços de tabela e ofertas lidos em 22 de novembro de 2026. Para ver o hub completo de provedores, consulte os [melhores provedores de GPU na nuvem](/pt/power-local-llm/best-cloud-gpu-providers), a [análise do RunPod](/pt/power-local-llm/runpod-review) e a [análise do Vast.ai](/pt/power-local-llm/vast-ai-review).",
     "publishDate": "2026-05-17",
-    "dateModified": "2026-11-22",
+    "dateModified": "2026-12-13",
     "designSkin": "hub",
     "theme": "Cost & Comparisons",
     "freshness_tier": "monthly",
@@ -1465,8 +1469,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Mantenha dados pessoais longe de hosts que você não consegue avaliar, como ofertas peer-to-peer ou interrompíveis",
           "Registre a escolha do provedor no seu próprio registro de operações de tratamento"
         ],
-        "note": "Estas são informações gerais e não constituem aconselhamento jurídico. Consulte seu encarregado de proteção de dados ou um advogado sobre o seu caso.",
-        "callout": "Para provedores com sede na UE, veja o [comparativo de GPU cloud na UE e GDPR](/pt/local-llms/eu-cloud-gpu-gdpr-2026)."
+        callouts: [
+{ type: 'note', text: 'Estas são informações gerais e não constituem aconselhamento jurídico. Consulte seu encarregado de proteção de dados ou um advogado sobre o seu caso.' },
+{ type: 'tip', text: 'Para provedores com sede na UE, veja o [comparativo de GPU cloud na UE e GDPR](/pt/local-llms/eu-cloud-gpu-gdpr-2026).' }],
       },
       "contrarian": {
         "id": "when-not-cloud",
@@ -1571,7 +1576,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "metaDescription": "RunPod・Vast.ai・Lambda LabsのGPUレンタル料金を比較。RTX 4090・5090・A100・H100の時間単価、課金方式、リージョンを2026年11月22日時点で確認しました。",
     "intro": "クラウドGPUのレンタルは購入が不要で、秒単位または分単位で課金されます。このガイドでは、2026年11月22日に確認した定価とオファーをもとに、RunPod、Vast.ai、Lambda LabsをLLM推論向けに、料金・課金方式・リージョン・公開されているセキュリティ関連の記載で比較します。プロバイダーの全体像は、[おすすめクラウドGPUプロバイダー](/ja/power-local-llm/best-cloud-gpu-providers)、[RunPodレビュー](/ja/power-local-llm/runpod-review)、[Vast.aiレビュー](/ja/power-local-llm/vast-ai-review)をご覧ください。",
     "publishDate": "2026-05-17",
-    "dateModified": "2026-11-22",
+    "dateModified": "2026-12-13",
     "designSkin": "hub",
     "theme": "Cost & Comparisons",
     "freshness_tier": "monthly",
@@ -1776,8 +1781,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "個人データは、ピアツーピアや中断可能オファーなど、確認できないホストに置かないでください",
           "プロバイダーの選定を自社の処理活動の記録に残します"
         ],
-        "note": "これは一般的な情報であり、法的助言ではありません。ご自身のケースについては、データ保護責任者または弁護士にご相談ください。",
-        "callout": "EUに拠点を置くプロバイダーについては、[EUのクラウドGPUとGDPRの比較](/ja/local-llms/eu-cloud-gpu-gdpr-2026)をご覧ください。"
+        callouts: [
+{ type: 'note', text: 'これは一般的な情報であり、法的助言ではありません。ご自身のケースについては、データ保護責任者または弁護士にご相談ください。' },
+{ type: 'tip', text: 'EUに拠点を置くプロバイダーについては、[EUのクラウドGPUとGDPRの比較](/ja/local-llms/eu-cloud-gpu-gdpr-2026)をご覧ください。' }],
       },
       "contrarian": {
         "id": "when-not-cloud",
@@ -1882,7 +1888,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "metaDescription": "对比RunPod、Vast.ai和Lambda Labs用于LLM推理的GPU租赁价格：RTX 4090、5090、A100、H100每小时价格、计费方式与区域，数据读取于2026年11月22日。",
     "intro": "租用云GPU无需购买硬件，按秒或按分钟计费。本指南基于2026年11月22日读取的标价和报价，从价格、计费方式、区域和已公开的安全声明几个方面，对比RunPod、Vast.ai和Lambda Labs用于LLM推理的情况。完整的提供商总览请见[最佳云GPU提供商](/zh/power-local-llm/best-cloud-gpu-providers)，以及[RunPod评测](/zh/power-local-llm/runpod-review)和[Vast.ai评测](/zh/power-local-llm/vast-ai-review)。",
     "publishDate": "2026-05-17",
-    "dateModified": "2026-11-22",
+    "dateModified": "2026-12-13",
     "designSkin": "hub",
     "theme": "Cost & Comparisons",
     "freshness_tier": "monthly",
@@ -2087,8 +2093,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "不要把个人数据放在你无法核实的主机上，例如点对点或可中断报价",
           "把你对服务商的选择记录在自己的处理活动记录中"
         ],
-        "note": "以上为一般性信息，不构成法律建议。就你自己的情况，请咨询数据保护负责人或律师。",
-        "callout": "关于欧盟本地服务商，请参阅[欧盟云GPU与GDPR对比](/zh/local-llms/eu-cloud-gpu-gdpr-2026)。"
+        callouts: [
+{ type: 'note', text: '以上为一般性信息，不构成法律建议。就你自己的情况，请咨询数据保护负责人或律师。' },
+{ type: 'tip', text: '关于欧盟本地服务商，请参阅[欧盟云GPU与GDPR对比](/zh/local-llms/eu-cloud-gpu-gdpr-2026)。' }],
       },
       "contrarian": {
         "id": "when-not-cloud",
@@ -2193,7 +2200,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "metaDescription": "مقارنة ⁨RunPod⁩ و⁨Vast.ai⁩ و⁨Lambda Labs⁩ لاستدلال ⁨LLM⁩: أسعار الساعة لبطاقات ⁨RTX 4090⁩ و⁨A100⁩ و⁨H100⁩ والفوترة والمناطق، 22 نوفمبر 2026.",
     "intro": "استئجار ⁨GPU⁩ سحابية لا يتطلب شراءً ويُحاسَب بالثانية أو بالدقيقة. يقارن هذا الدليل ⁨RunPod⁩ و⁨Vast.ai⁩ و⁨Lambda Labs⁩ لاستدلال ⁨LLM⁩ من حيث السعر والفوترة والمناطق وبيانات الأمان المنشورة، اعتماداً على أسعار القوائم والعروض المقروءة في 22 نوفمبر 2026. للاطلاع على المركز الكامل للمزودين، راجع [أفضل مزودي GPU السحابية](/ar/power-local-llm/best-cloud-gpu-providers) و[مراجعة RunPod](/ar/power-local-llm/runpod-review) و[مراجعة Vast.ai](/ar/power-local-llm/vast-ai-review).",
     "publishDate": "2026-05-17",
-    "dateModified": "2026-11-22",
+    "dateModified": "2026-12-13",
     "designSkin": "hub",
     "theme": "Cost & Comparisons",
     "freshness_tier": "monthly",
@@ -2398,8 +2405,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "أبقِ البيانات الشخصية بعيداً عن مضيفين لا يمكنك التحقق منهم، مثل العروض من نظير إلى نظير أو القابلة للمقاطعة",
           "دوّن اختيارك للمزوّد في سجل أنشطة المعالجة لديك"
         ],
-        "note": "هذه معلومات عامة وليست استشارة قانونية. اسأل مسؤول حماية البيانات لديك أو محامياً عن حالتك الخاصة.",
-        "callout": "للاطلاع على المزوّدين المقيمين في الاتحاد الأوروبي، راجع [مقارنة ⁨GPU⁩ السحابية في الاتحاد الأوروبي و⁨GDPR⁩](/ar/local-llms/eu-cloud-gpu-gdpr-2026)."
+        callouts: [
+{ type: 'note', text: 'هذه معلومات عامة وليست استشارة قانونية. اسأل مسؤول حماية البيانات لديك أو محامياً عن حالتك الخاصة.' },
+{ type: 'tip', text: 'للاطلاع على المزوّدين المقيمين في الاتحاد الأوروبي، راجع [مقارنة ⁨GPU⁩ السحابية في الاتحاد الأوروبي و⁨GDPR⁩](/ar/local-llms/eu-cloud-gpu-gdpr-2026).' }],
       },
       "contrarian": {
         "id": "when-not-cloud",
@@ -2504,7 +2512,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "metaDescription": "RunPod, Vast.ai, Lambda Labs의 LLM 추론용 GPU 렌탈 가격 비교. RTX 4090·5090·A100·H100 시간당 요금과 과금, 리전(2026년 11월 22일 기준).",
     "intro": "클라우드 GPU 렌탈은 구매가 필요 없고 초 단위 또는 분 단위로 과금됩니다. 이 가이드는 2026년 11월 22일에 확인한 정가와 오퍼를 바탕으로 RunPod, Vast.ai, Lambda Labs를 LLM 추론 기준으로 가격, 과금 방식, 리전, 공개된 보안 관련 기재 사항으로 비교합니다. 전체 제공업체 허브는 [추천 클라우드 GPU 제공업체](/ko/power-local-llm/best-cloud-gpu-providers), [RunPod 리뷰](/ko/power-local-llm/runpod-review), [Vast.ai 리뷰](/ko/power-local-llm/vast-ai-review)에서 확인하실 수 있습니다.",
     "publishDate": "2026-05-17",
-    "dateModified": "2026-11-22",
+    "dateModified": "2026-12-13",
     "designSkin": "hub",
     "theme": "Cost & Comparisons",
     "freshness_tier": "monthly",
@@ -2709,8 +2717,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "피어 투 피어나 중단 가능 오퍼처럼 검증할 수 없는 호스트에는 개인정보를 두지 마십시오",
           "제공업체 선택을 자체 처리 활동 기록에 남기십시오"
         ],
-        "note": "이는 일반 정보이며 법률 자문이 아닙니다. 본인의 사안은 개인정보 보호책임자나 변호사와 상담하십시오.",
-        "callout": "EU에 기반을 둔 제공업체는 [EU 클라우드 GPU와 GDPR 비교](/ko/local-llms/eu-cloud-gpu-gdpr-2026)를 참고하십시오."
+        callouts: [
+{ type: 'note', text: '이는 일반 정보이며 법률 자문이 아닙니다. 본인의 사안은 개인정보 보호책임자나 변호사와 상담하십시오.' },
+{ type: 'tip', text: 'EU에 기반을 둔 제공업체는 [EU 클라우드 GPU와 GDPR 비교](/ko/local-llms/eu-cloud-gpu-gdpr-2026)를 참고하십시오.' }],
       },
       "contrarian": {
         "id": "when-not-cloud",

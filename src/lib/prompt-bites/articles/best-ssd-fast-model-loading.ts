@@ -10,7 +10,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     seoTitle: 'Best SSD for Local AI Models & LLMs 2026: Gen4 vs Gen5',
     metaDescription: 'Best SSD for local AI models and LLMs: PCIe Gen4 NVMe (Samsung 990 Pro) loads a 7B model in ~1 sec. Gen5 costs about the same — 2026 buying guide.',
     publishDate: '2026-05-22',
-    dateModified: '2026-12-11',
+    dateModified: '2026-12-13',
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-06-11',
     current_models_mentioned: [],
@@ -59,12 +59,11 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       bestPick: {
         id: 'best-pick',
         title: 'Best Pick: Samsung 990 Pro 2 TB (PCIe Gen4 NVMe)',
-        avoidIf: "you already have a fast NVMe drive with room to spare. An SSD upgrade doesn't increase generation speed, so it isn't worth buying purely to make inference feel faster.",
         content: [
-          '<strong>The Samsung 990 Pro 2 TB is the best SSD for fast LLM model loading: its ~7,450 MB/s rated sequential read pulls a 14B Q4 model (~9 GB) into RAM in a few seconds, versus 15+ seconds on a SATA SSD and over a minute on a hard drive.</strong> If the Samsung is meaningfully more expensive when you check, buy the WD Black SN850X 2 TB instead — both are PCIe Gen4 drives with near-identical real-world performance for this job.',
-          "PCIe Gen4 NVMe is the sweet spot for most builds. If your motherboard has a PCIe 5.0 M.2 slot (Intel 700-series, AMD X670E/B650E, or newer) and a Gen5 drive such as the Samsung 9100 Pro is priced the same as or less than a Gen4 drive — which has happened repeatedly in 2026 given how volatile SSD pricing has been — it's a fine buy. Don't upgrade your motherboard just to get Gen5 for LLM loading; the real-world load-time gain over Gen4 is smaller than the sequential-read spec numbers imply.",
-          'Buy 2 TB or larger. A handful of quantized models (7B, 8B, 13B, 14B, in more than one quantization) fills 1 TB quickly. 2 TB leaves room for the OS, frameworks, and a dozen models without constantly deleting and re-downloading. If you maintain a larger model library, see our NAS and storage guide linked below for 4 TB+ and network-storage setups.',
-        ],
+'<strong>The Samsung 990 Pro 2 TB is the best SSD for fast LLM model loading: its ~7,450 MB/s rated sequential read pulls a 14B Q4 model (~9 GB) into RAM in a few seconds, versus 15+ seconds on a SATA SSD and over a minute on a hard drive.</strong> If the Samsung is meaningfully more expensive when you check, buy the WD Black SN850X 2 TB instead — both are PCIe Gen4 drives with near-identical real-world performance for this job.',
+'PCIe Gen4 NVMe is the sweet spot for most builds. If your motherboard has a PCIe 5.0 M.2 slot (Intel 700-series, AMD X670E/B650E, or newer) and a Gen5 drive such as the Samsung 9100 Pro is priced the same as or less than a Gen4 drive — which has happened repeatedly in 2026 given how volatile SSD pricing has been — it\'s a fine buy. Don\'t upgrade your motherboard just to get Gen5 for LLM loading; the real-world load-time gain over Gen4 is smaller than the sequential-read spec numbers imply.',
+'Buy 2 TB or larger. A handful of quantized models (7B, 8B, 13B, 14B, in more than one quantization) fills 1 TB quickly. 2 TB leaves room for the OS, frameworks, and a dozen models without constantly deleting and re-downloading. If you maintain a larger model library, see our NAS and storage guide linked below for 4 TB+ and network-storage setups.',
+'**Skip it if** you already have a fast NVMe drive with room to spare. An SSD upgrade doesn\'t increase generation speed, so it isn\'t worth buying purely to make inference feel faster.'],
         affiliateLinks: [
           {
             url: 'https://www.amazon.com/s?k=Samsung+990+Pro+2TB',
@@ -191,7 +190,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     seoTitle: 'Beste SSD für lokale KI-Modelle 2026: Gen4 oder Gen5?',
     metaDescription: 'Beste SSD für lokale KI-Modelle: Eine PCIe-Gen4-NVMe wie die Samsung 990 Pro lädt ein 7B-Modell in rund 1 Sekunde. Gen4 und Gen5 im Vergleich 2026.',
     publishDate: '2026-05-22',
-    dateModified: '2026-12-11',
+    dateModified: '2026-12-13',
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-06-11',
     current_models_mentioned: [],
@@ -240,12 +239,11 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       bestPick: {
         id: 'best-pick',
         title: 'Beste Wahl: Samsung 990 Pro 2 TB (PCIe-Gen4-NVMe)',
-        avoidIf: 'Sie bereits eine schnelle NVMe mit freiem Platz besitzen. Ein SSD-Upgrade erhöht nicht die Generierungsgeschwindigkeit, daher lohnt es sich nicht, allein deswegen zu kaufen.',
         content: [
-          '<strong>Die Samsung 990 Pro 2 TB ist die beste SSD für schnelles LLM-Modell-Laden: Ihre laut Datenblatt ~7.450 MB/s sequenzielle Leserate zieht ein 14B-Q4-Modell (~9 GB) in wenigen Sekunden in den RAM — gegenüber 15+ Sekunden auf einer SATA-SSD und über einer Minute auf einer HDD.</strong> Ist die Samsung beim Preisvergleich deutlich teurer, greifen Sie stattdessen zur WD Black SN850X 2 TB — beide sind PCIe-Gen4-Laufwerke mit nahezu identischer Praxisleistung für diesen Zweck.',
-          'PCIe-Gen4-NVMe ist der Sweetspot für die meisten Systeme. Hat Ihr Mainboard einen PCIe-5.0-M.2-Slot (Intel 700er-Reihe, AMD X670E/B650E oder neuer) und kostet ein Gen5-Laufwerk wie die Samsung 9100 Pro dasselbe oder weniger als ein Gen4-Laufwerk — was 2026 angesichts der schwankenden SSD-Preise wiederholt vorkam —, ist das eine gute Wahl. Rüsten Sie Ihr Mainboard aber nicht extra für Gen5 auf: Der reale Zeitgewinn gegenüber Gen4 beim Modell-Laden ist kleiner, als die Leseraten-Datenblätter suggerieren.',
-          'Kaufen Sie 2 TB oder mehr. Eine Handvoll quantisierter Modelle (7B, 8B, 13B, 14B in mehreren Quantisierungen) füllt 1 TB schnell. 2 TB lassen Platz für das OS, Frameworks und ein Dutzend Modelle, ohne ständig Downloads zu löschen und neu zu holen. Für eine größere Modellsammlung siehe unseren NAS- und Storage-Guide unten für 4-TB-Setups und Netzwerkspeicher.',
-        ],
+'<strong>Die Samsung 990 Pro 2 TB ist die beste SSD für schnelles LLM-Modell-Laden: Ihre laut Datenblatt ~7.450 MB/s sequenzielle Leserate zieht ein 14B-Q4-Modell (~9 GB) in wenigen Sekunden in den RAM — gegenüber 15+ Sekunden auf einer SATA-SSD und über einer Minute auf einer HDD.</strong> Ist die Samsung beim Preisvergleich deutlich teurer, greifen Sie stattdessen zur WD Black SN850X 2 TB — beide sind PCIe-Gen4-Laufwerke mit nahezu identischer Praxisleistung für diesen Zweck.',
+'PCIe-Gen4-NVMe ist der Sweetspot für die meisten Systeme. Hat Ihr Mainboard einen PCIe-5.0-M.2-Slot (Intel 700er-Reihe, AMD X670E/B650E oder neuer) und kostet ein Gen5-Laufwerk wie die Samsung 9100 Pro dasselbe oder weniger als ein Gen4-Laufwerk — was 2026 angesichts der schwankenden SSD-Preise wiederholt vorkam —, ist das eine gute Wahl. Rüsten Sie Ihr Mainboard aber nicht extra für Gen5 auf: Der reale Zeitgewinn gegenüber Gen4 beim Modell-Laden ist kleiner, als die Leseraten-Datenblätter suggerieren.',
+'Kaufen Sie 2 TB oder mehr. Eine Handvoll quantisierter Modelle (7B, 8B, 13B, 14B in mehreren Quantisierungen) füllt 1 TB schnell. 2 TB lassen Platz für das OS, Frameworks und ein Dutzend Modelle, ohne ständig Downloads zu löschen und neu zu holen. Für eine größere Modellsammlung siehe unseren NAS- und Storage-Guide unten für 4-TB-Setups und Netzwerkspeicher.',
+'**Nicht nötig, wenn** Sie bereits eine schnelle NVMe mit freiem Platz besitzen. Ein SSD-Upgrade erhöht nicht die Generierungsgeschwindigkeit, daher lohnt es sich nicht, allein deswegen zu kaufen.'],
         affiliateLinks: [
           {
             url: 'https://www.amazon.de/s?k=Samsung+990+Pro+2TB',
@@ -372,7 +370,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     seoTitle: 'Meilleur SSD pour l’IA locale en 2026 : Gen4 ou Gen5 ?',
     metaDescription: 'Meilleur SSD pour vos modèles d’IA locale : un NVMe PCIe Gen4 comme le Samsung 990 Pro charge un modèle 7B en environ 1 seconde. Gen4 et Gen5 comparés.',
     publishDate: '2026-05-22',
-    dateModified: '2026-12-11',
+    dateModified: '2026-12-13',
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-06-11',
     current_models_mentioned: [],
@@ -421,12 +419,11 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       bestPick: {
         id: 'best-pick',
         title: 'Meilleur choix : Samsung 990 Pro 2 TB (NVMe PCIe Gen4)',
-        avoidIf: "vous possédez déjà un NVMe rapide avec de la place disponible. Un SSD plus rapide n'augmente pas la vitesse de génération, ce n'est donc pas un achat justifié pour cette seule raison.",
         content: [
-          "<strong>Le Samsung 990 Pro 2 TB est le meilleur SSD pour charger rapidement les modèles LLM : sa lecture séquentielle annoncée à ~7 450 Mo/s charge un modèle 14B Q4 (~9 Go) en RAM en quelques secondes, contre 15 s et plus sur un SSD SATA et plus d'une minute sur un disque dur.</strong> Si le Samsung est nettement plus cher au moment de l'achat, prenez plutôt le WD Black SN850X 2 TB — les deux sont des disques PCIe Gen4 aux performances quasi identiques pour cet usage.",
-          "Le NVMe PCIe Gen4 est le point d'équilibre pour la plupart des configurations. Si votre carte mère dispose d'un slot PCIe 5.0 M.2 (Intel série 700, AMD X670E/B650E ou plus récent) et qu'un disque Gen5 comme le Samsung 9100 Pro est au même prix ou moins cher qu'un disque Gen4 — ce qui s'est produit à plusieurs reprises en 2026 vu la volatilité des prix des SSD —, c'est un bon achat. Ne changez pas de carte mère uniquement pour le Gen5 : le gain réel de temps de chargement par rapport au Gen4 est plus faible que ce que suggèrent les chiffres de lecture séquentielle.",
-          "Achetez 2 TB ou plus. Quelques modèles quantifiés (7B, 8B, 13B, 14B en plusieurs quantifications) remplissent vite 1 TB. 2 TB laissent la place pour l'OS, les frameworks et une douzaine de modèles sans devoir supprimer et retélécharger constamment. Pour une bibliothèque de modèles plus large, consultez notre guide NAS et stockage ci-dessous pour les configurations 4 TB et le stockage réseau.",
-        ],
+'<strong>Le Samsung 990 Pro 2 TB est le meilleur SSD pour charger rapidement les modèles LLM : sa lecture séquentielle annoncée à ~7 450 Mo/s charge un modèle 14B Q4 (~9 Go) en RAM en quelques secondes, contre 15 s et plus sur un SSD SATA et plus d\'une minute sur un disque dur.</strong> Si le Samsung est nettement plus cher au moment de l\'achat, prenez plutôt le WD Black SN850X 2 TB — les deux sont des disques PCIe Gen4 aux performances quasi identiques pour cet usage.',
+'Le NVMe PCIe Gen4 est le point d\'équilibre pour la plupart des configurations. Si votre carte mère dispose d\'un slot PCIe 5.0 M.2 (Intel série 700, AMD X670E/B650E ou plus récent) et qu\'un disque Gen5 comme le Samsung 9100 Pro est au même prix ou moins cher qu\'un disque Gen4 — ce qui s\'est produit à plusieurs reprises en 2026 vu la volatilité des prix des SSD —, c\'est un bon achat. Ne changez pas de carte mère uniquement pour le Gen5 : le gain réel de temps de chargement par rapport au Gen4 est plus faible que ce que suggèrent les chiffres de lecture séquentielle.',
+'Achetez 2 TB ou plus. Quelques modèles quantifiés (7B, 8B, 13B, 14B en plusieurs quantifications) remplissent vite 1 TB. 2 TB laissent la place pour l\'OS, les frameworks et une douzaine de modèles sans devoir supprimer et retélécharger constamment. Pour une bibliothèque de modèles plus large, consultez notre guide NAS et stockage ci-dessous pour les configurations 4 TB et le stockage réseau.',
+'**À éviter si** vous possédez déjà un NVMe rapide avec de la place disponible. Un SSD plus rapide n\'augmente pas la vitesse de génération, ce n\'est donc pas un achat justifié pour cette seule raison.'],
         affiliateLinks: [
           {
             url: 'https://www.amazon.fr/s?k=Samsung+990+Pro+2TB',
@@ -553,7 +550,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     seoTitle: 'ローカルAIモデル向けSSD 2026：Gen4かGen5か',
     metaDescription: 'ローカルAIモデル向けのSSDは、Samsung 990 ProなどのPCIe Gen4 NVMeがおすすめ。7Bモデルを約1秒で読み込めます。Gen5との違いと容量の選び方を解説。',
     publishDate: '2026-05-22',
-    dateModified: '2026-12-11',
+    dateModified: '2026-12-13',
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-06-11',
     current_models_mentioned: [],
@@ -602,12 +599,11 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       bestPick: {
         id: 'best-pick',
         title: 'ベストピック：Samsung 990 Pro 2 TB(PCIe Gen4 NVMe)',
-        avoidIf: 'すでに空き容量のある高速NVMeを持っている場合はスキップしてください。SSDのアップグレードは生成速度を上げないため、それだけを目的に買う価値はありません。',
         content: [
-          '<strong>Samsung 990 Pro 2 TBはLLMモデル高速読み込みに最適なSSDです。定格シーケンシャルリード約7,450 MB/秒で14B Q4モデル(約9 GB)を数秒でRAMにロードします。</strong>同じモデルでSATA SSD(約550 MB/秒)は15秒以上、HDDだと1分以上かかります。',
-          '価格を確認してSamsungの方が明らかに高い場合は、代わりにWD Black SN850X 2 TBを選んでください。どちらもPCIe Gen4ドライブで、この用途では実質的に同等の性能です。PCIe Gen4 NVMeがほとんどの構成にとってのスイートスポットです。マザーボードにPCIe 5.0 M.2スロット(Intel 700シリーズ、AMD X670E/B650E以降)があり、Samsung 9100ProのようなGen5ドライブがGen4ドライブと同価格かそれ以下であれば(2026年はSSD価格の変動が激しく、これは何度も起きています)、Gen5も良い選択です。ただしLLM読み込みのためだけにマザーボードを買い替える必要はありません。実際の読み込み時間の差はシーケンシャルリードのスペック値が示唆するほど大きくないためです。',
-          '2 TB以上を購入してください。量子化済みの7B、8B、13B、14Bを複数量子化で揃えると1 TBはすぐ埋まります。2 TBあればOS、フレームワーク、十数モデルをダウンロードの削除・再取得なしに保持できます。より大きなモデルライブラリを運用する場合は、下記のNAS・ストレージガイドで4TB以上やネットワークストレージの構成を確認してください。',
-        ],
+'<strong>Samsung 990 Pro 2 TBはLLMモデル高速読み込みに最適なSSDです。定格シーケンシャルリード約7,450 MB/秒で14B Q4モデル(約9 GB)を数秒でRAMにロードします。</strong>同じモデルでSATA SSD(約550 MB/秒)は15秒以上、HDDだと1分以上かかります。',
+'価格を確認してSamsungの方が明らかに高い場合は、代わりにWD Black SN850X 2 TBを選んでください。どちらもPCIe Gen4ドライブで、この用途では実質的に同等の性能です。PCIe Gen4 NVMeがほとんどの構成にとってのスイートスポットです。マザーボードにPCIe 5.0 M.2スロット(Intel 700シリーズ、AMD X670E/B650E以降)があり、Samsung 9100ProのようなGen5ドライブがGen4ドライブと同価格かそれ以下であれば(2026年はSSD価格の変動が激しく、これは何度も起きています)、Gen5も良い選択です。ただしLLM読み込みのためだけにマザーボードを買い替える必要はありません。実際の読み込み時間の差はシーケンシャルリードのスペック値が示唆するほど大きくないためです。',
+'2 TB以上を購入してください。量子化済みの7B、8B、13B、14Bを複数量子化で揃えると1 TBはすぐ埋まります。2 TBあればOS、フレームワーク、十数モデルをダウンロードの削除・再取得なしに保持できます。より大きなモデルライブラリを運用する場合は、下記のNAS・ストレージガイドで4TB以上やネットワークストレージの構成を確認してください。',
+'すでに空き容量のある高速NVMeを持っている場合はスキップしてください。SSDのアップグレードは生成速度を上げないため、それだけを目的に買う価値はありません。'],
         affiliateLinks: [
           {
             url: 'https://www.amazon.co.jp/s?k=Samsung+990+Pro+2TB',
@@ -734,7 +730,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     seoTitle: '本地AI模型SSD推荐2026：Gen4还是Gen5？',
     metaDescription: '本地AI模型SSD推荐：三星990 Pro等PCIe Gen4 NVMe固态硬盘约1秒即可加载一个7B模型。本文对比Gen4与Gen5的实际差异，说明该选多大容量，以及为什么固态硬盘不会提升生成速度。',
     publishDate: '2026-05-22',
-    dateModified: '2026-12-11',
+    dateModified: '2026-12-13',
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-06-11',
     current_models_mentioned: [],
@@ -783,12 +779,11 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       bestPick: {
         id: 'best-pick',
         title: '最佳选择:Samsung 990 Pro 2 TB(PCIe Gen4 NVMe)',
-        avoidIf: '如果你已经有空间充足的高速NVMe，可以跳过。SSD升级不会提高生成速度，仅为此目的购买不值得。',
         content: [
-          '<strong>Samsung 990 Pro 2 TB是LLM快速模型加载的最佳SSD:其额定顺序读取约7,450 MB/秒，可把14B Q4模型(~9 GB)在数秒内拉入RAM。</strong>相比之下，SATA SSD(~550 MB/秒)同样模型需要15秒以上，机械硬盘则超过1分钟。',
-          '如果比价时Samsung明显更贵，改买WD Black SN850X 2 TB即可——两者都是PCIe Gen4硬盘，在这项任务上实际性能几乎相同。PCIe Gen4 NVMe是大多数装机的甜点。如果主板有PCIe 5.0 M.2插槽（Intel 700系列、AMD X670E/B650E或更新平台），且Samsung 9100 Pro这类Gen5硬盘价格与Gen4持平或更低——2026年SSD价格剧烈波动，这种情况反复出现——那么选Gen5也没问题。但不要仅为了LLM加载换主板去上Gen5：相比Gen4的实际加载时间收益，比顺序读取参数暗示的要小。',
-          '买2 TB或更大。攒一组量化模型(7B、8B、13B、14B多档量化)后,1 TB很快就满。2 TB留出OS、框架与十几个模型的空间，不用反复删除重下。如果你维护更大的模型库，请参见下方NAS与存储指南，了解4TB以上和网络存储方案。',
-        ],
+'<strong>Samsung 990 Pro 2 TB是LLM快速模型加载的最佳SSD:其额定顺序读取约7,450 MB/秒，可把14B Q4模型(~9 GB)在数秒内拉入RAM。</strong>相比之下，SATA SSD(~550 MB/秒)同样模型需要15秒以上，机械硬盘则超过1分钟。',
+'如果比价时Samsung明显更贵，改买WD Black SN850X 2 TB即可——两者都是PCIe Gen4硬盘，在这项任务上实际性能几乎相同。PCIe Gen4 NVMe是大多数装机的甜点。如果主板有PCIe 5.0 M.2插槽（Intel 700系列、AMD X670E/B650E或更新平台），且Samsung 9100 Pro这类Gen5硬盘价格与Gen4持平或更低——2026年SSD价格剧烈波动，这种情况反复出现——那么选Gen5也没问题。但不要仅为了LLM加载换主板去上Gen5：相比Gen4的实际加载时间收益，比顺序读取参数暗示的要小。',
+'买2 TB或更大。攒一组量化模型(7B、8B、13B、14B多档量化)后,1 TB很快就满。2 TB留出OS、框架与十几个模型的空间，不用反复删除重下。如果你维护更大的模型库，请参见下方NAS与存储指南，了解4TB以上和网络存储方案。',
+'如果你已经有空间充足的高速NVMe，可以跳过。SSD升级不会提高生成速度，仅为此目的购买不值得。'],
         affiliateLinks: [
           {
             url: 'https://search.jd.com/Search?keyword=Samsung+990+Pro+2TB',
@@ -918,7 +913,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     seoTitle: 'Melhor SSD para modelos de IA local 2026: Gen4 ou Gen5?',
     metaDescription: 'O melhor SSD para modelos de IA local: um NVMe PCIe Gen4 como o Samsung 990 Pro carrega um modelo 7B em cerca de 1 segundo. Compare Gen4 e Gen5 em 2026.',
     publishDate: '2026-05-22',
-    dateModified: '2026-12-11',
+    dateModified: '2026-12-13',
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-06-11',
     current_models_mentioned: [],
@@ -967,12 +962,11 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       bestPick: {
         id: 'best-pick',
         title: 'Melhor opção: Samsung 990 Pro 2 TB (PCIe Gen4 NVMe)',
-        avoidIf: 'você já tem uma NVMe rápida com espaço sobrando. Um upgrade de SSD não aumenta a velocidade de geração, então não vale a pena comprar só por esse motivo.',
         content: [
-          '<strong>O Samsung 990 Pro 2 TB é o melhor SSD para carregamento rápido de modelos LLM: sua velocidade de leitura sequencial nominal de ~7.450 MB/s carrega um modelo 14B Q4 (~9 GB) na RAM em poucos segundos, contra 15+ segundos em um SSD SATA e mais de um minuto em um HD.</strong> Se o Samsung estiver significativamente mais caro na hora de comprar, opte pelo WD Black SN850X 2 TB — ambos são unidades PCIe Gen4 com desempenho prático quase idêntico para essa finalidade.',
-          'PCIe Gen4 NVMe é o ponto ideal para a maioria das configurações. Se a sua placa-mãe tem um slot PCIe 5.0 M.2 (Intel série 700, AMD X670E/B650E ou mais recente) e uma unidade Gen5 como o Samsung 9100 Pro está com preço igual ou menor que uma unidade Gen4 — o que aconteceu repetidamente em 2026 dada a volatilidade dos preços de SSD —, é uma boa compra. Não troque de placa-mãe só para ter Gen5 no carregamento de LLM: o ganho real de tempo sobre o Gen4 é menor do que os números de leitura sequencial sugerem.',
-          'Compre 2 TB ou mais. Alguns modelos quantizados (7B, 8B, 13B, 14B em múltiplas quantizações) preenchem 1 TB rapidamente. 2 TB deixam espaço para o SO, frameworks e uma dúzia de modelos sem precisar apagar e baixar de novo o tempo todo. Para uma biblioteca de modelos maior, veja nosso guia de NAS e armazenamento abaixo, com opções de 4 TB+ e armazenamento em rede.',
-        ],
+'<strong>O Samsung 990 Pro 2 TB é o melhor SSD para carregamento rápido de modelos LLM: sua velocidade de leitura sequencial nominal de ~7.450 MB/s carrega um modelo 14B Q4 (~9 GB) na RAM em poucos segundos, contra 15+ segundos em um SSD SATA e mais de um minuto em um HD.</strong> Se o Samsung estiver significativamente mais caro na hora de comprar, opte pelo WD Black SN850X 2 TB — ambos são unidades PCIe Gen4 com desempenho prático quase idêntico para essa finalidade.',
+'PCIe Gen4 NVMe é o ponto ideal para a maioria das configurações. Se a sua placa-mãe tem um slot PCIe 5.0 M.2 (Intel série 700, AMD X670E/B650E ou mais recente) e uma unidade Gen5 como o Samsung 9100 Pro está com preço igual ou menor que uma unidade Gen4 — o que aconteceu repetidamente em 2026 dada a volatilidade dos preços de SSD —, é uma boa compra. Não troque de placa-mãe só para ter Gen5 no carregamento de LLM: o ganho real de tempo sobre o Gen4 é menor do que os números de leitura sequencial sugerem.',
+'Compre 2 TB ou mais. Alguns modelos quantizados (7B, 8B, 13B, 14B em múltiplas quantizações) preenchem 1 TB rapidamente. 2 TB deixam espaço para o SO, frameworks e uma dúzia de modelos sem precisar apagar e baixar de novo o tempo todo. Para uma biblioteca de modelos maior, veja nosso guia de NAS e armazenamento abaixo, com opções de 4 TB+ e armazenamento em rede.',
+'**Dispensável se** você já tem uma NVMe rápida com espaço sobrando. Um upgrade de SSD não aumenta a velocidade de geração, então não vale a pena comprar só por esse motivo.'],
         affiliateLinks: [
           {
             url: 'https://www.amazon.com.br/s?k=Samsung+990+Pro+2TB',
@@ -1099,7 +1093,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     seoTitle: 'Mejor SSD para modelos de IA local 2026: ¿Gen4 o Gen5?',
     metaDescription: 'El mejor SSD para modelos de IA local: un NVMe PCIe Gen4 como el Samsung 990 Pro carga un modelo 7B en cerca de 1 segundo. Comparamos Gen4 y Gen5 en 2026.',
     publishDate: '2026-05-22',
-    dateModified: '2026-12-11',
+    dateModified: '2026-12-13',
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-06-11',
     current_models_mentioned: [],
@@ -1148,12 +1142,11 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       bestPick: {
         id: 'best-pick',
         title: 'Mejor opción: Samsung 990 Pro 2 TB (PCIe Gen4 NVMe)',
-        avoidIf: 'ya tienes un NVMe rápido con espacio libre. Un upgrade de SSD no aumenta la velocidad de generación, así que no merece la pena comprarlo solo por eso.',
         content: [
-          '<strong>El Samsung 990 Pro 2 TB es el mejor SSD para carga rápida de modelos LLM: su lectura secuencial nominal de ~7.450 MB/s carga un modelo 14B Q4 (~9 GB) en RAM en pocos segundos, frente a 15+ segundos en un SSD SATA y más de un minuto en un disco duro.</strong> Si el Samsung sale notablemente más caro al comparar precios, elige el WD Black SN850X 2 TB en su lugar — ambos son unidades PCIe Gen4 con un rendimiento práctico casi idéntico para este uso.',
-          'PCIe Gen4 NVMe es el punto óptimo para la mayoría de configuraciones. Si tu placa base tiene un slot PCIe 5.0 M.2 (Intel serie 700, AMD X670E/B650E o más nueva) y una unidad Gen5 como el Samsung 9100 Pro cuesta igual o menos que una Gen4 — algo que ha pasado repetidamente en 2026 dada la volatilidad de los precios de SSD —, es una buena compra. No cambies de placa base solo para tener Gen5 en la carga de LLM: la ganancia real de tiempo frente a Gen4 es menor de lo que sugieren las cifras de lectura secuencial.',
-          'Compra 2 TB o más. Unos pocos modelos cuantizados (7B, 8B, 13B, 14B en varias cuantizaciones) llenan 1 TB rápido. 2 TB dejan espacio para el sistema operativo, frameworks y una docena de modelos sin tener que borrar y volver a descargar constantemente. Para una biblioteca de modelos más grande, consulta nuestra guía de NAS y almacenamiento más abajo, con opciones de 4 TB+ y almacenamiento en red.',
-        ],
+'<strong>El Samsung 990 Pro 2 TB es el mejor SSD para carga rápida de modelos LLM: su lectura secuencial nominal de ~7.450 MB/s carga un modelo 14B Q4 (~9 GB) en RAM en pocos segundos, frente a 15+ segundos en un SSD SATA y más de un minuto en un disco duro.</strong> Si el Samsung sale notablemente más caro al comparar precios, elige el WD Black SN850X 2 TB en su lugar — ambos son unidades PCIe Gen4 con un rendimiento práctico casi idéntico para este uso.',
+'PCIe Gen4 NVMe es el punto óptimo para la mayoría de configuraciones. Si tu placa base tiene un slot PCIe 5.0 M.2 (Intel serie 700, AMD X670E/B650E o más nueva) y una unidad Gen5 como el Samsung 9100 Pro cuesta igual o menos que una Gen4 — algo que ha pasado repetidamente en 2026 dada la volatilidad de los precios de SSD —, es una buena compra. No cambies de placa base solo para tener Gen5 en la carga de LLM: la ganancia real de tiempo frente a Gen4 es menor de lo que sugieren las cifras de lectura secuencial.',
+'Compra 2 TB o más. Unos pocos modelos cuantizados (7B, 8B, 13B, 14B en varias cuantizaciones) llenan 1 TB rápido. 2 TB dejan espacio para el sistema operativo, frameworks y una docena de modelos sin tener que borrar y volver a descargar constantemente. Para una biblioteca de modelos más grande, consulta nuestra guía de NAS y almacenamiento más abajo, con opciones de 4 TB+ y almacenamiento en red.',
+'**No lo compres si** ya tienes un NVMe rápido con espacio libre. Un upgrade de SSD no aumenta la velocidad de generación, así que no merece la pena comprarlo solo por eso.'],
         affiliateLinks: [
           {
             url: 'https://www.amazon.es/s?k=Samsung+990+Pro+2TB',
@@ -1280,7 +1273,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     seoTitle: 'أفضل SSD لنماذج الذكاء الاصطناعي المحلي 2026',
     metaDescription: 'أفضل SSD لنماذج الذكاء الاصطناعي المحلي: قرص PCIe Gen4 NVMe مثل Samsung 990 Pro يحمّل نموذج 7B في نحو ثانية واحدة. مقارنة بين Gen4 وGen5 والسعة.',
     publishDate: '2026-05-22',
-    dateModified: '2026-12-11',
+    dateModified: '2026-12-13',
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-06-11',
     current_models_mentioned: [],
@@ -1329,12 +1322,11 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       bestPick: {
         id: 'best-pick',
         title: 'الاختيار الأفضل: Samsung 990 Pro 2 TB (PCIe Gen4 NVMe)',
-        avoidIf: 'كنت تملك بالفعل محرك NVMe سريعًا وبه مساحة فارغة. ترقية SSD لا تزيد سرعة التوليد، فلا يستحق شراؤها لهذا الغرض وحده.',
         content: [
-          '<strong>يُعدّ Samsung 990 Pro 2 TB أفضل SSD لتحميل نماذج LLM بسرعة: قراءته التسلسلية المعلنة ~7,450 MB/s تنقل نموذج 14B Q4 (~9 GB) إلى الذاكرة في ثوانٍ معدودة، مقابل 15 ثانية أو أكثر على SSD SATA وأكثر من دقيقة على قرص صلب.</strong> إذا كان سعر Samsung أعلى بشكل ملحوظ عند المقارنة، اختر WD Black SN850X 2 TB بدلًا منه — كلاهما محركا PCIe Gen4 بأداء عملي متطابق تقريبًا لهذا الغرض.',
-          'PCIe Gen4 NVMe هو النقطة المثلى لمعظم الأجهزة. إذا كانت لوحتك الأم تحتوي فتحة PCIe 5.0 M.2 (Intel سلسلة 700، AMD X670E/B650E أو أحدث) وكان محرك Gen5 مثل Samsung 9100 Pro بسعر مساوٍ أو أقل من محرك Gen4 — وهو ما تكرر حدوثه في 2026 نظرًا لتقلب أسعار SSD — فهو خيار جيد. لا تُرقِّ لوحتك الأم فقط للحصول على Gen5 لتحميل LLM؛ فالمكسب الفعلي في وقت التحميل مقارنةً بـ Gen4 أصغر مما توحي به أرقام القراءة التسلسلية.',
-          'اشترِ 2 TB أو أكبر. بعد تجميع عدد من النماذج المُكمَّمة (7B، 8B، 13B، 14B بكميات متعددة)، يمتلئ 1 TB بسرعة. 2 TB يترك مساحة لنظام التشغيل والأطر البرمجية وعشرات النماذج دون الحاجة لحذف التنزيلات وإعادتها باستمرار. لمكتبة نماذج أكبر، راجع دليل NAS والتخزين أدناه لإعدادات 4 TB فأكثر والتخزين الشبكي.',
-        ],
+'<strong>يُعدّ Samsung 990 Pro 2 TB أفضل SSD لتحميل نماذج LLM بسرعة: قراءته التسلسلية المعلنة ~7,450 MB/s تنقل نموذج 14B Q4 (~9 GB) إلى الذاكرة في ثوانٍ معدودة، مقابل 15 ثانية أو أكثر على SSD SATA وأكثر من دقيقة على قرص صلب.</strong> إذا كان سعر Samsung أعلى بشكل ملحوظ عند المقارنة، اختر WD Black SN850X 2 TB بدلًا منه — كلاهما محركا PCIe Gen4 بأداء عملي متطابق تقريبًا لهذا الغرض.',
+'PCIe Gen4 NVMe هو النقطة المثلى لمعظم الأجهزة. إذا كانت لوحتك الأم تحتوي فتحة PCIe 5.0 M.2 (Intel سلسلة 700، AMD X670E/B650E أو أحدث) وكان محرك Gen5 مثل Samsung 9100 Pro بسعر مساوٍ أو أقل من محرك Gen4 — وهو ما تكرر حدوثه في 2026 نظرًا لتقلب أسعار SSD — فهو خيار جيد. لا تُرقِّ لوحتك الأم فقط للحصول على Gen5 لتحميل LLM؛ فالمكسب الفعلي في وقت التحميل مقارنةً بـ Gen4 أصغر مما توحي به أرقام القراءة التسلسلية.',
+'اشترِ 2 TB أو أكبر. بعد تجميع عدد من النماذج المُكمَّمة (7B، 8B، 13B، 14B بكميات متعددة)، يمتلئ 1 TB بسرعة. 2 TB يترك مساحة لنظام التشغيل والأطر البرمجية وعشرات النماذج دون الحاجة لحذف التنزيلات وإعادتها باستمرار. لمكتبة نماذج أكبر، راجع دليل NAS والتخزين أدناه لإعدادات 4 TB فأكثر والتخزين الشبكي.',
+'**تجاوزه إذا** كنت تملك بالفعل محرك NVMe سريعًا وبه مساحة فارغة. ترقية SSD لا تزيد سرعة التوليد، فلا يستحق شراؤها لهذا الغرض وحده.'],
         affiliateLinks: [
           {
             url: 'https://www.amazon.com/s?k=Samsung+990+Pro+2TB',
@@ -1461,7 +1453,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     seoTitle: '로컬 AI 모델용 SSD 추천 2026: Gen4와 Gen5',
     metaDescription: '로컬 AI 모델용 SSD는 Samsung 990 Pro 같은 PCIe Gen4 NVMe를 추천합니다. 7B 모델을 약 1초에 불러옵니다. Gen5와의 차이와 필요한 용량을 정리했습니다.',
     publishDate: '2026-05-22',
-    dateModified: '2026-12-11',
+    dateModified: '2026-12-13',
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-06-11',
     current_models_mentioned: [],
@@ -1522,16 +1514,15 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       bestPick: {
         id: 'best-pick',
         title: '추천 제품: Samsung 990 Pro 2 TB(PCIe Gen4 NVMe)',
-        avoidIf: '이미 여유 공간이 있는 빠른 NVMe를 보유하고 있다면 건너뛰십시오. SSD 업그레이드는 생성 속도를 높이지 않으므로, 그 목적만으로 구매할 가치는 없습니다.',
         snippetBlocks: [
           { type: 'one-sentence', text: 'Samsung 990 Pro 2 TB는 공식 순차 읽기 속도 약 7,450 MB/s로 14B Q4 모델(약 9 GB)을 몇 초 만에 RAM에 올리는 LLM 로딩 최적화 SSD입니다.' },
           { type: 'plain-terms', text: 'PCIe Gen4 NVMe SSD는 SATA SSD보다 최대 10배 빠르게 대형 AI 모델 파일을 읽어 로컬 LLM의 시작 대기 시간을 크게 줄입니다.' },
         ],
         content: [
-          '<strong>Samsung 990 Pro 2 TB는 공식 순차 읽기 속도 약 7,450 MB/s로 14B Q4 모델(약 9 GB)을 몇 초 만에 RAM에 로딩하기 때문에 LLM 빠른 로딩을 위한 최고의 SSD입니다.</strong> 같은 모델 기준으로 SATA SSD(약 550 MB/s)는 15초 이상, 구형 HDD는 1분 이상 소요됩니다.',
-          '비교했을 때 Samsung 제품이 눈에 띄게 비싸다면 대신 WD Black SN850X 2 TB를 구매하십시오 — 둘 다 PCIe Gen4 드라이브로 이 용도에서는 실질적으로 동일한 성능을 보입니다. 대부분의 구성에는 PCIe Gen4 NVMe가 최적의 선택입니다. 메인보드에 PCIe 5.0 M.2 슬롯(Intel 700시리즈, AMD X670E/B650E 이상)이 있고 Samsung 9100 Pro 같은 Gen5 드라이브가 Gen4 드라이브와 같거나 더 저렴하다면 — 2026년 SSD 가격 변동성을 고려하면 실제로 자주 있는 일입니다 — 좋은 선택입니다. 다만 LLM 로딩을 위해서만 메인보드를 Gen5용으로 바꿀 필요는 없습니다. 실제 로딩 시간 이득은 순차 읽기 스펙 수치가 암시하는 것보다 작습니다.',
-          '2 TB 이상을 구매하십시오. 양자화된 모델 여러 개(7B, 8B, 13B, 14B의 다양한 양자화 버전)를 쌓다 보면 1 TB는 금세 부족해집니다. 2 TB면 OS, 프레임워크, 십여 개의 모델을 다운로드를 계속 지우고 다시 받는 일 없이 보관할 수 있습니다. 더 큰 모델 라이브러리를 운영한다면 아래 NAS 및 스토리지 가이드에서 4TB 이상 및 네트워크 스토리지 구성을 확인하십시오.',
-        ],
+'<strong>Samsung 990 Pro 2 TB는 공식 순차 읽기 속도 약 7,450 MB/s로 14B Q4 모델(약 9 GB)을 몇 초 만에 RAM에 로딩하기 때문에 LLM 빠른 로딩을 위한 최고의 SSD입니다.</strong> 같은 모델 기준으로 SATA SSD(약 550 MB/s)는 15초 이상, 구형 HDD는 1분 이상 소요됩니다.',
+'비교했을 때 Samsung 제품이 눈에 띄게 비싸다면 대신 WD Black SN850X 2 TB를 구매하십시오 — 둘 다 PCIe Gen4 드라이브로 이 용도에서는 실질적으로 동일한 성능을 보입니다. 대부분의 구성에는 PCIe Gen4 NVMe가 최적의 선택입니다. 메인보드에 PCIe 5.0 M.2 슬롯(Intel 700시리즈, AMD X670E/B650E 이상)이 있고 Samsung 9100 Pro 같은 Gen5 드라이브가 Gen4 드라이브와 같거나 더 저렴하다면 — 2026년 SSD 가격 변동성을 고려하면 실제로 자주 있는 일입니다 — 좋은 선택입니다. 다만 LLM 로딩을 위해서만 메인보드를 Gen5용으로 바꿀 필요는 없습니다. 실제 로딩 시간 이득은 순차 읽기 스펙 수치가 암시하는 것보다 작습니다.',
+'2 TB 이상을 구매하십시오. 양자화된 모델 여러 개(7B, 8B, 13B, 14B의 다양한 양자화 버전)를 쌓다 보면 1 TB는 금세 부족해집니다. 2 TB면 OS, 프레임워크, 십여 개의 모델을 다운로드를 계속 지우고 다시 받는 일 없이 보관할 수 있습니다. 더 큰 모델 라이브러리를 운영한다면 아래 NAS 및 스토리지 가이드에서 4TB 이상 및 네트워크 스토리지 구성을 확인하십시오.',
+'이미 여유 공간이 있는 빠른 NVMe를 보유하고 있다면 건너뛰십시오. SSD 업그레이드는 생성 속도를 높이지 않으므로, 그 목적만으로 구매할 가치는 없습니다.'],
         affiliateLinks: [
           {
             url: 'https://www.amazon.co.kr/s?k=Samsung+990+Pro+2TB',
