@@ -1,0 +1,243 @@
+
+## 2026-12-13 (vs origin/main)
+- **⚠️ Warning: Linguist has had no update since 4 September 2026 (latest release 7.1.0), so it may be unmaintained — check that it works for you before relying on it.** **Linguist is a free, open-source translator extension for Chrome and Firefox that is local only when you choose it:** the built-in 
+- The Chrome Web Store offers version 7.1.0, Firefox Add-ons version 7.0.5; other browsers need a manual install from GitHub Releases.
+- Maintenance: version 7.1.0 was released on 7 August 2026, and the newest change on the main branch dates from 4 September 2026, more than three months ago.
+- Gaps: the built-in offline translator lists only 11 languages, telemetry arrived in 7.1.0, and Firefox Add-ons still offers 7.0.5.
+- PromptQuorum found no separate privacy-policy page on the website. Firefox Add-ons lists version 7.0.5, behind the 7.1.0 release on GitHub and the Chrome Web Store. On Android, the README describes Firefox Nightly with a custom add-on collection, or a Chromium browser that supports extensions.
+- 11 in the Bergamot source: EN, FR, DE, ES, IT, PT, RU, CS, ET, BG, UK
+- Chrome Web Store 7.1.0; Firefox Add-ons 7.0.5
+- 200,000 users; 4.3 from 382 ratings
+- **The offline translator is Bergamot, built in since version 5.0.** The documentation says you pick it as the translation module on the preferences page, and the website says translation then happens on the device and works without a connection. The README names the browsermt Bergamot project. The s
+- **Known problem on Chromium.** An [open issue](https://github.com/translate-tools/linguist/issues/623) reports that Bergamot page translation in version 7.1.0 stalls in Chromium browsers, Chrome included, with a message-size error; Firefox is described as not affected. The maintainer replied on 19 O
+- **Telemetry arrived in version 7.1.0.** The release notes say it collects basic interaction events and translator errors and "does not collect any personal data or texts". The source code in the repository sends event names such as page translation changed or settings updated, a random ID stored in 
+- Opt-in; the default is a Google translator, and the source lists only 11 offline languages.
+- Version 7.1.0 shipped on 7 August 2026 with a new default translator.
+- No main-branch change since 4 September 2026; 7.1.0 added telemetry and its Microsoft translator no longer works.
+- **Anyone who needs zero telemetry.** Version 7.1.0 added it, and no switch for it was found in the preferences code.
+- **Readers who need offline Japanese, Chinese, Korean or Arabic.** Those languages are not in the built-in translator\'s list.
+- Which languages does the offline translator support?
+- The source code of version 7.1.0 lists 11 for Bergamot: English, French, German, Spanish, Italian, Portuguese, Russian, Czech, Estonian, Bulgarian and Ukrainian. The 130 languages in the README cover the extension with its other translation services.
+- Which version of the Linguist extension do Chrome and Firefox offer?
+- The Chrome Web Store offers 7.1.0 and Firefox Add-ons offers 7.0.5. An [open issue](https://github.com/translate-tools/linguist/issues/620) says Mozilla\'s review asked for a consent screen for telemetry.
+- Can I turn off the telemetry in Linguist?
+- PromptQuorum found no switch for it in the preferences code of the repository. An open pull request says telemetry cannot currently be made optional.
+- Can Linguist use Yandex Translate?
+- Yes, the website lists Yandex as a built-in service, and the release notes of version 7.0.5 record a fix for it. It is a cloud service, so the text goes to Yandex.
+- Linguist is a good fit if you read foreign-language sites in Chrome or Firefox and want a free, open-source translator where you decide whether the text goes to a cloud service, runs through Bergamot on your device or goes to a server you run. Version 7.1.0 documents the offline route, but no code h
+- [Chrome Web Store listing](https://chromewebstore.google.com/detail/gbefmodhlophhakmoecijeppjblibmie) — version, users, rating and data declaration.
+- [GitHub issues](https://github.com/translate-tools/linguist/issues) — the open reports on Bergamot in Chromium and the Firefox consent screen.
+- **⚠️ Warnung: Linguist hat seit dem 4. September 2026 kein Update mehr erhalten (neueste Version 7.1.0) und wird möglicherweise nicht mehr gepflegt – prüfen Sie vor dem Einsatz, ob die Erweiterung bei Ihnen funktioniert.** **Linguist ist eine kostenlose Open-Source-Übersetzer-Erweiterung für Chrome 
+- Der Chrome Web Store bietet Version 7.1.0, Firefox-Add-ons Version 7.0.5; andere Browser brauchen eine manuelle Installation aus den GitHub Releases.
+- Pflege: Version 7.1.0 erschien am 7. August 2026, die neueste Änderung im Hauptzweig stammt vom 4. September 2026 und ist damit mehr als drei Monate alt.
+- Lücken: Der eingebaute Offline-Übersetzer führt nur 11 Sprachen, mit 7.1.0 kam Telemetrie, und Firefox-Add-ons bietet noch 7.0.5 an.
+- PromptQuorum fand auf der Website keine eigene Datenschutzerklärung. Firefox-Add-ons führt die Version 7.0.5 und liegt damit hinter dem Release 7.1.0 auf GitHub und im Chrome Web Store zurück. Unter Android beschreibt die README Firefox Nightly mit einer eigenen Add-on-Sammlung oder einen Chromium-B
+- 11 laut Bergamot-Quellcode: EN, FR, DE, ES, IT, PT, RU, CS, ET, BG, UK
+- Chrome Web Store 7.1.0; Firefox-Add-ons 7.0.5
+- Eintrag im Chrome Web Store
+- 200.000 Nutzer; 4,3 bei 382 Bewertungen
+- **Der Offline-Übersetzer ist Bergamot und seit Version 5.0 eingebaut.** Laut Dokumentation wählen Sie ihn auf der Einstellungsseite als Übersetzungsmodul, und laut Website erfolgt die Übersetzung dann auf dem Gerät und funktioniert ohne Verbindung. Die README nennt das Projekt Bergamot von browsermt
+- **Bekanntes Problem unter Chromium.** Ein [offenes Issue](https://github.com/translate-tools/linguist/issues/623) berichtet, dass die Bergamot-Seitenübersetzung in Version 7.1.0 in Chromium-Browsern, auch in Chrome, mit einem Fehler zur Nachrichtengröße hängen bleibt; Firefox gilt als nicht betroffe
+- **Telemetrie kam mit Version 7.1.0.** Laut Versionshinweisen erfasst sie grundlegende Interaktionsereignisse und Übersetzerfehler und „erfasst keine personenbezogenen Daten oder Texte“. Der Quellcode im Repository sendet Ereignisnamen wie „Seitenübersetzung geändert“ oder „Einstellungen aktualisiert
+- Optional; der Standard ist ein Google-Übersetzer, und der Quellcode führt nur 11 Offline-Sprachen auf.
+- Öffentlicher Code und Releases
+- Version 7.1.0 erschien am 7. August 2026 mit neuem Standardübersetzer.
+- Keine Änderung im Hauptzweig seit dem 4. September 2026; 7.1.0 brachte Telemetrie, und der Microsoft-Übersetzer darin funktioniert nicht mehr.
+- **Alle, die keinerlei Telemetrie wollen.** Version 7.1.0 brachte sie, und im Einstellungscode fand sich dafür kein Schalter.
+- **Alle, die Japanisch, Chinesisch, Koreanisch oder Arabisch offline brauchen.** Diese Sprachen stehen nicht in der Liste des eingebauten Übersetzers.
+- Welche Sprachen unterstützt der Offline-Übersetzer?
+- Der Quellcode von Version 7.1.0 führt für Bergamot 11 auf: Englisch, Französisch, Deutsch, Spanisch, Italienisch, Portugiesisch, Russisch, Tschechisch, Estnisch, Bulgarisch und Ukrainisch. Die 130 Sprachen der README beziehen sich auf die Erweiterung mit ihren anderen Übersetzungsdiensten.
+- Welche Version der Linguist-Erweiterung gibt es für Chrome und Firefox?
+- Der Chrome Web Store bietet 7.1.0, Firefox-Add-ons 7.0.5. Laut einem [offenen Issue](https://github.com/translate-tools/linguist/issues/620) hat die Prüfung von Mozilla einen Zustimmungsdialog für die Telemetrie verlangt.
+- Kann ich die Telemetrie in Linguist abschalten?
+- PromptQuorum fand im Einstellungscode des Repositorys keinen Schalter dafür. Ein offener Pull Request schreibt, die Telemetrie lasse sich derzeit nicht optional machen.
+- Kann Linguist Yandex Translate nutzen?
+- Ja, die Website führt Yandex als eingebauten Dienst, und die Versionshinweise zu 7.0.5 vermerken eine Korrektur dafür. Es ist ein Cloud-Dienst, der Text geht also an Yandex.
+- Linguist passt, wenn Sie fremdsprachige Seiten in Chrome oder Firefox lesen und einen kostenlosen Open-Source-Übersetzer möchten, bei dem Sie entscheiden, ob der Text an einen Cloud-Dienst geht, über Bergamot auf Ihrem Gerät läuft oder an einen Server geht, den Sie selbst betreiben. Version 7.1.0 do
+- [Eintrag im Chrome Web Store](https://chromewebstore.google.com/detail/gbefmodhlophhakmoecijeppjblibmie) — Version, Nutzer, Bewertung und Datenangabe.
+- [GitHub Issues](https://github.com/translate-tools/linguist/issues) — die offenen Meldungen zu Bergamot unter Chromium und zum Firefox-Zustimmungsdialog.
+- **⚠️ Avertissement : Linguist n\'a reçu aucune mise à jour depuis le 4 septembre 2026 (dernière version 7.1.0) et n\'est peut-être plus maintenu — vérifiez qu\'il fonctionne chez vous avant de vous y fier.** **Linguist est une extension de traduction gratuite et open source pour Chrome et Firefox qu
+- Le Chrome Web Store propose la version 7.1.0, Firefox Add-ons la version 7.0.5 ; les autres navigateurs demandent une installation manuelle depuis GitHub Releases.
+- Maintenance : la version 7.1.0 est sortie le 7 août 2026 et le dernier changement de la branche principale date du 4 septembre 2026, soit plus de trois mois.
+- Lacunes : le traducteur hors ligne intégré ne liste que 11 langues, la télémétrie est arrivée avec la 7.1.0 et Firefox Add-ons propose encore la 7.0.5.
+- PromptQuorum n\'a trouvé aucune page de politique de confidentialité distincte sur le site. Firefox Add-ons affiche la version 7.0.5, en retard sur la 7.1.0 publiée sur GitHub et le Chrome Web Store. Sous Android, le README décrit Firefox Nightly avec une collection de modules personnalisée, ou un n
+- 11 dans le code de Bergamot : EN, FR, DE, ES, IT, PT, RU, CS, ET, BG, UK
+- Chrome Web Store 7.1.0 ; Firefox Add-ons 7.0.5
+- 200 000 utilisateurs ; 4,3 sur 382 notes
+- Dernier changement de code
+- **Le traducteur hors ligne est Bergamot, intégré depuis la version 5.0.** Selon la documentation, vous le choisissez comme module de traduction dans la page des préférences, et selon le site la traduction se fait alors sur l\'appareil et fonctionne sans connexion. Le README cite le projet Bergamot d
+- **Problème connu sous Chromium.** Un [ticket ouvert](https://github.com/translate-tools/linguist/issues/623) signale que la traduction de page avec Bergamot en version 7.1.0 se bloque dans les navigateurs Chromium, Chrome compris, avec une erreur de taille de message ; Firefox est décrit comme non c
+- **La télémétrie est arrivée avec la version 7.1.0.** Selon les notes de version, elle recueille des événements d\'interaction de base et les erreurs de traducteur et « ne collecte aucune donnée personnelle ni aucun texte ». Le code source du dépôt envoie des noms d\'événements comme page translation
+- Facultatif ; le choix par défaut est un traducteur Google, et le code ne liste que 11 langues hors ligne.
+- La version 7.1.0 est sortie le 7 août 2026 avec un nouveau traducteur par défaut.
+- Aucun changement sur la branche principale depuis le 4 septembre 2026 ; la 7.1.0 ajoute la télémétrie et son traducteur Microsoft ne fonctionne plus.
+- **Ceux qui ne veulent aucune télémétrie.** La version 7.1.0 l\'a ajoutée, et aucun interrupteur n\'a été trouvé dans le code des préférences.
+- **Ceux qui ont besoin du japonais, du chinois, du coréen ou de l\'arabe hors ligne.** Ces langues ne figurent pas dans la liste du traducteur intégré.
+- Quelles langues le traducteur hors ligne prend-il en charge ?
+- Le code source de la version 7.1.0 en liste 11 pour Bergamot : anglais, français, allemand, espagnol, italien, portugais, russe, tchèque, estonien, bulgare et ukrainien. Les 130 langues du README concernent l\'extension avec ses autres services de traduction.
+- Quelle version de l\'extension Linguist proposent Chrome et Firefox ?
+- Le Chrome Web Store propose la 7.1.0 et Firefox Add-ons la 7.0.5. Un [ticket ouvert](https://github.com/translate-tools/linguist/issues/620) indique que la relecture de Mozilla a demandé un écran de consentement pour la télémétrie.
+- Peut-on désactiver la télémétrie de Linguist ?
+- PromptQuorum n\'a trouvé aucun interrupteur dans le code des préférences du dépôt. Une pull request ouverte indique que la télémétrie ne peut pas être rendue facultative pour l\'instant.
+- Linguist peut-il utiliser Yandex Translate ?
+- Oui, le site cite Yandex parmi les services intégrés, et les notes de la version 7.0.5 mentionnent une correction le concernant. C\'est un service cloud, le texte est donc envoyé à Yandex.
+- Linguist convient si vous lisez des sites en langue étrangère dans Chrome ou Firefox et voulez un traducteur gratuit et open source où vous décidez si le texte va vers un service cloud, passe par Bergamot sur votre appareil ou part vers un serveur que vous gérez. La version 7.1.0 documente la voie h
+- [Fiche Chrome Web Store](https://chromewebstore.google.com/detail/gbefmodhlophhakmoecijeppjblibmie) — version, utilisateurs, note et déclaration sur les données.
+- [Tickets GitHub](https://github.com/translate-tools/linguist/issues) — les signalements ouverts sur Bergamot sous Chromium et l\'écran de consentement Firefox.
+- **⚠️ 警告：Linguistは2026年9月4日以降更新がなく（最新版は7.1.0）、メンテナンスされていない可能性があります。頼る前に、お使いの環境で動くか確認してください。****Linguistは、ChromeとFirefox向けの無料オープンソース翻訳拡張で、ローカル動作になるのは利用者が選んだときだけです。**内蔵のBergamot翻訳はお使いの端末で動きますが、初期状態の翻訳はGoogleの無料サービスです。外国語サイトを読み、設定を1つ変えてもよい人に向いています。
+- Chrome ウェブストアは7.1.0、Firefox Add-onsは7.0.5を配布しています。その他のブラウザはGitHub Releasesから手動でインストールします。
+- 開発状況：バージョン7.1.0は2026年8月7日に公開され、メインブランチの最新の変更は2026年9月4日で、3か月以上前です。
+- 弱点：内蔵オフライン翻訳の対応言語は11のみで、7.1.0でテレメトリが加わり、Firefox Add-onsはまだ7.0.5です。
+- PromptQuorumはサイト上に独立したプライバシーポリシーのページを見つけられませんでした。Firefox Add-onsの掲載版は7.0.5で、GitHubとChrome ウェブストアの7.1.0より遅れています。Androidについては、READMEがカスタムアドオンコレクションを使うFirefox Nightly、または拡張機能に対応するChromium系ブラウザを案内しています。
+- Bergamotのソースで11：EN、FR、DE、ES、IT、PT、RU、CS、ET、BG、UK
+- Chrome ウェブストア 7.1.0、Firefox Add-ons 7.0.5
+- **オフライン翻訳はBergamotで、バージョン5.0から内蔵されています。**ドキュメントによると設定ページで翻訳モジュールとして選び、サイトによると翻訳は端末上で行われ、接続なしでも動きます。READMEはbrowsermtのBergamotプロジェクトを挙げています。バージョン7.1.0のソースコードが挙げる対応言語は11です：英語、フランス語、ドイツ語、スペイン語、イタリア語、ポルトガル語、ロシア語、チェコ語、エストニア語、ブルガリア語、ウクライナ語。日本語、中国語、韓国語、アラビア語は含まれません。コードはモデル一覧とモデルファイルをbergamot.s3.amazonaws.co
+- **Chromiumでの既知の問題。** [未解決のIssue](https://github.com/translate-tools/linguist/issues/623)は、バージョン7.1.0のBergamotによるページ翻訳が、Chromeを含むChromium系ブラウザでメッセージサイズのエラーにより停止すると報告しています。Firefoxは影響なしとされています。メンテナーは2026年10月19日に返信し、再現手順を尋ねました。PromptQuorumはこれをテストしていません。発生した場合は別の翻訳モジュールかローカルサーバーを使います。クラウドのモジュールはテキストを外部に送
+- **テレメトリはバージョン7.1.0で追加されました。**リリースノートによると、基本的な操作イベントと翻訳エンジンのエラーを収集し、「個人データやテキストは収集しない」とされています。リポジトリのソースコードは、ページ翻訳の変更や設定の更新といったイベント名、拡張機能内に保存されるランダムなID、ブラウザの言語、ユーザーエージェントを、events.vitonsky.netのサーバーに送信します。サイトとREADMEは今もユーザーデータを収集しないと述べており、両者の説明は整合していません。リポジトリの設定画面のコードには停止用のスイッチがなく、Firefoxの同意画面を追加する[未マージの
+- 任意設定。既定はGoogle翻訳で、ソースが挙げるオフライン対応言語は11のみです。
+- バージョン7.1.0は2026年8月7日に公開され、既定の翻訳が変わりました。
+- 2026年9月4日以降メインブランチに変更がありません。7.1.0でテレメトリが加わり、Microsoft翻訳は動きません。
+- **テレメトリを一切望まない人。** 7.1.0で追加され、設定画面のコードに停止用のスイッチは見つかりませんでした。
+- **日本語・中国語・韓国語・アラビア語をオフラインで翻訳したい人。** これらは内蔵翻訳の対応言語一覧にありません。
+- バージョン7.1.0のソースコードがBergamot用に挙げるのは11言語です：英語、フランス語、ドイツ語、スペイン語、イタリア語、ポルトガル語、ロシア語、チェコ語、エストニア語、ブルガリア語、ウクライナ語。日本語はありません。READMEの130言語は、他の翻訳サービスを含む拡張全体の数です。
+- ChromeとFirefoxのLinguist拡張はどのバージョンですか？
+- Chrome ウェブストアは7.1.0、Firefox Add-onsは7.0.5です。[未解決のIssue](https://github.com/translate-tools/linguist/issues/620)によると、Mozillaの審査でテレメトリの同意画面が求められました。
+- PromptQuorumはリポジトリの設定画面のコードに停止用のスイッチを見つけられませんでした。未マージのプルリクエストには、現状では任意にできないと書かれています。
+- はい。サイトはYandexを内蔵サービスに挙げており、7.0.5のリリースノートにはその修正が記載されています。クラウドサービスなので、テキストはYandexに送られます。
+- ChromeやFirefoxで外国語サイトを読み、テキストをクラウドに送るか、端末上のBergamotで処理するか、自分で動かすサーバーに送るかを自分で決められる、無料のオープンソース翻訳を求めるなら、Linguistは適しています。バージョン7.1.0ではオフラインの手順が文書化されていますが、2026年9月4日以降メインブランチにコードの追加はありません。
+- [Chrome ウェブストアの掲載](https://chromewebstore.google.com/detail/gbefmodhlophhakmoecijeppjblibmie) — バージョン、ユーザー数、評価、データに関する申告。
+- [GitHubのIssue](https://github.com/translate-tools/linguist/issues) — ChromiumでのBergamotとFirefox同意画面に関する未解決の報告。
+- **⚠️ 警告：Linguist自2026年9月4日以来没有更新（最新版本7.1.0），可能已无人维护——依赖它之前请先确认它在你的环境中可用。****Linguist是一款适用于Chrome和Firefox的免费开源翻译扩展，只有在你主动选择时才在本地运行：**内置的Bergamot翻译器在你的设备上运行，而开箱即用的翻译器是Google的免费服务。它适合阅读外语网站、并愿意修改一项设置的读者。
+- Chrome应用商店提供7.1.0版，Firefox附加组件商店提供7.0.5版；其他浏览器需从GitHub Releases手动安装。
+- 维护情况：7.1.0版于2026年8月7日发布，主分支最新一次改动是2026年9月4日，距今已超过三个月。
+- 不足：内置离线翻译器只列出11种语言，7.1.0加入了遥测，Firefox附加组件商店仍是7.0.5。
+- PromptQuorum在网站上没有找到单独的隐私政策页面。Firefox附加组件商店列出的是7.0.5版，落后于GitHub和Chrome应用商店的7.1.0版。在Android上，README介绍的是使用自定义附加组件合集的Firefox Nightly，或支持扩展的Chromium浏览器。
+- Bergamot源码列出11种：EN、FR、DE、ES、IT、PT、RU、CS、ET、BG、UK
+- Chrome应用商店 7.1.0；Firefox附加组件 7.0.5
+- **离线翻译器是Bergamot，自5.0版本起内置。**文档称在偏好设置页面把它选为翻译模块，官网称此后翻译在设备上进行，无需联网。README提到了browsermt的Bergamot项目。7.1.0版源代码为它列出11种语言：英语、法语、德语、西班牙语、意大利语、葡萄牙语、俄语、捷克语、爱沙尼亚语、保加利亚语和乌克兰语；不包括日语、中文、韩语和阿拉伯语。代码从bergamot.s3.amazonaws.com获取模型列表和模型文件，并将文件保存在浏览器中，因此首次使用请保持联网。PromptQuorum没有测试离线质量，也没有测试断网启动。
+- **Chromium上的已知问题。** 一个[未关闭的Issue](https://github.com/translate-tools/linguist/issues/623)报告称，7.1.0版用Bergamot翻译网页时，在包括Chrome在内的Chromium浏览器上会因消息大小错误而卡住；据称Firefox不受影响。维护者于2026年10月19日回复，询问复现步骤。PromptQuorum没有测试过。如果遇到，可改用其他翻译模块或本地服务器；云端模块会把文本发送出去。
+- **遥测是随7.1.0版本加入的。**发布说明称它收集基本的交互事件和翻译器错误，并且“不收集任何个人数据或文本”。仓库中的源代码会把页面翻译变更、设置更新等事件名称、保存在扩展中的随机ID、浏览器语言和用户代理发送到events.vitonsky.net的服务器。官网和README仍称扩展不收集用户数据，这两种说法并不一致。仓库中的设置页代码没有关闭它的开关，一个为Firefox添加同意界面的[未合并拉取请求](https://github.com/translate-tools/linguist/pull/621)称目前无法将遥测设为可选。Chrome应用商店页面写明开发者不会收集或使用你
+- 需手动开启；默认是Google翻译器，源码只列出11种离线语言。
+- 7.1.0版于2026年8月7日发布，更换了默认翻译器。
+- 自2026年9月4日以来主分支无改动；7.1.0加入遥测，其中的Microsoft翻译器已失效。
+- **完全不接受遥测的人。** 7.1.0版加入了遥测，设置页代码中没有找到关闭开关。
+- **需要离线翻译日语、中文、韩语或阿拉伯语的人。** 这些语言不在内置翻译器的列表中。
+- 7.1.0版源代码为Bergamot列出11种：英语、法语、德语、西班牙语、意大利语、葡萄牙语、俄语、捷克语、爱沙尼亚语、保加利亚语和乌克兰语，不含中文。README中的130种语言指的是包含其他翻译服务的整个扩展。
+- Chrome和Firefox上的Linguist扩展是哪个版本？
+- Chrome应用商店为7.1.0，Firefox附加组件商店为7.0.5。一个[未关闭的Issue](https://github.com/translate-tools/linguist/issues/620)显示，Mozilla的审核要求为遥测添加同意界面。
+- PromptQuorum在仓库的设置页代码中没有找到关闭开关。一个未合并的拉取请求称目前无法将遥测设为可选。
+- 可以，网站将Yandex列为内置服务，7.0.5版发布说明记录了对它的修复。它是云服务，文本会发送给Yandex。
+- 如果你在Chrome或Firefox中阅读外语网站，并希望有一款免费开源的翻译器，由你决定文本发送给云服务、通过设备上的Bergamot处理，还是发送到你自己运行的服务器，Linguist是合适的选择。7.1.0版的离线用法有文档说明，但自2026年9月4日以来主分支没有任何代码更新。
+- [Chrome应用商店页面](https://chromewebstore.google.com/detail/gbefmodhlophhakmoecijeppjblibmie) — 版本、用户数、评分和数据声明。
+- [GitHub Issues](https://github.com/translate-tools/linguist/issues) — 关于Chromium上Bergamot和Firefox同意界面的未关闭报告。
+- **⚠️ Advertencia: Linguist no recibe actualizaciones desde el 4 de septiembre de 2026 (última versión 7.1.0) y puede que ya no tenga mantenimiento; comprueba que te funciona antes de depender de ella.** **Linguist es una extensión de traducción gratuita y de código abierto para Chrome y Firefox que 
+- Chrome Web Store ofrece la versión 7.1.0 y Firefox Add-ons la 7.0.5; otros navegadores requieren instalación manual desde GitHub Releases.
+- Mantenimiento: la versión 7.1.0 salió el 7 de agosto de 2026 y el cambio más reciente de la rama principal es del 4 de septiembre de 2026, hace más de tres meses.
+- Carencias: el traductor sin conexión integrado solo lista 11 idiomas, la telemetría llegó con la 7.1.0 y Firefox Add-ons sigue ofreciendo la 7.0.5.
+- PromptQuorum no encontró en el sitio una página aparte de política de privacidad. Firefox Add-ons muestra la versión 7.0.5, por detrás de la 7.1.0 publicada en GitHub y en Chrome Web Store. En Android, el README describe Firefox Nightly con una colección de complementos propia, o un navegador Chromi
+- 11 en el código de Bergamot: EN, FR, DE, ES, IT, PT, RU, CS, ET, BG, UK
+- Chrome Web Store 7.1.0; Firefox Add-ons 7.0.5
+- Ficha de Chrome Web Store
+- 200.000 usuarios; 4,3 con 382 valoraciones
+- **El traductor sin conexión es Bergamot, integrado desde la versión 5.0.** Según la documentación, se elige como módulo de traducción en la página de preferencias, y según el sitio la traducción se hace entonces en el dispositivo y funciona sin conexión. El README nombra el proyecto Bergamot de brow
+- **Problema conocido en Chromium.** Una [incidencia abierta](https://github.com/translate-tools/linguist/issues/623) informa de que la traducción de páginas con Bergamot en la versión 7.1.0 se queda bloqueada en navegadores Chromium, Chrome incluido, con un error de tamaño de mensaje; Firefox se desc
+- **La telemetría llegó con la versión 7.1.0.** Según las notas de versión, recoge eventos básicos de interacción y errores de traductor y «no recopila datos personales ni textos». El código fuente del repositorio envía nombres de eventos como page translation changed o settings updated, un identifica
+- Opcional; el predeterminado es un traductor de Google y el código solo lista 11 idiomas sin conexión.
+- Código y versiones públicos
+- La versión 7.1.0 salió el 7 de agosto de 2026 con un nuevo traductor predeterminado.
+- Sin cambios en la rama principal desde el 4 de septiembre de 2026; la 7.1.0 añadió telemetría y su traductor de Microsoft ya no funciona.
+- **Quien no quiera ninguna telemetría.** La versión 7.1.0 la añadió y no se encontró ningún interruptor en el código de preferencias.
+- **Quien necesite japonés, chino, coreano o árabe sin conexión.** Esos idiomas no están en la lista del traductor integrado.
+- ¿Qué idiomas admite el traductor sin conexión?
+- El código fuente de la versión 7.1.0 lista 11 para Bergamot: inglés, francés, alemán, español, italiano, portugués, ruso, checo, estonio, búlgaro y ucraniano. Los 130 idiomas del README se refieren a la extensión con sus demás servicios de traducción.
+- ¿Qué versión de la extensión Linguist ofrecen Chrome y Firefox?
+- Chrome Web Store ofrece la 7.1.0 y Firefox Add-ons la 7.0.5. Una [incidencia abierta](https://github.com/translate-tools/linguist/issues/620) indica que la revisión de Mozilla pidió una pantalla de consentimiento para la telemetría.
+- ¿Se puede desactivar la telemetría de Linguist?
+- PromptQuorum no encontró ningún interruptor en el código de preferencias del repositorio. Una pull request abierta dice que por ahora la telemetría no puede hacerse opcional.
+- ¿Linguist puede usar Yandex Translate como traductor de páginas web?
+- Sí, el sitio cita Yandex entre los servicios integrados y las notas de la versión 7.0.5 recogen una corrección para él. Es un servicio en la nube, así que el texto se envía a Yandex.
+- Linguist encaja si lees sitios en otros idiomas en Chrome o Firefox y quieres un traductor gratuito y de código abierto donde decides si el texto va a un servicio en la nube, pasa por Bergamot en tu dispositivo o va a un servidor que ejecutas tú. La versión 7.1.0 documenta la vía sin conexión, pero 
+- [Ficha de Chrome Web Store](https://chromewebstore.google.com/detail/gbefmodhlophhakmoecijeppjblibmie) — versión, usuarios, valoración y declaración sobre datos.
+- [Incidencias de GitHub](https://github.com/translate-tools/linguist/issues) — los avisos abiertos sobre Bergamot en Chromium y la pantalla de consentimiento de Firefox.
+- **⚠️ Aviso: o Linguist não recebe atualizações desde 4 de setembro de 2026 (última versão 7.1.0) e pode não ter mais manutenção — verifique se ele funciona para você antes de depender dele.** **O Linguist é uma extensão de tradução gratuita e de código aberto para Chrome e Firefox que só é local qua
+- A Chrome Web Store oferece a versão 7.1.0 e o Firefox Add-ons a 7.0.5; outros navegadores exigem instalação manual pelo GitHub Releases.
+- Manutenção: a versão 7.1.0 saiu em 7 de agosto de 2026, e a mudança mais recente no branch principal é de 4 de setembro de 2026, há mais de três meses.
+- Lacunas: o tradutor offline integrado lista apenas 11 idiomas, a telemetria chegou na 7.1.0 e o Firefox Add-ons ainda oferece a 7.0.5.
+- A PromptQuorum não encontrou no site uma página separada de política de privacidade. O Firefox Add-ons mostra a versão 7.0.5, atrás da 7.1.0 publicada no GitHub e na Chrome Web Store. No Android, o README descreve o Firefox Nightly com uma coleção de complementos própria, ou um navegador Chromium co
+- 11 no código do Bergamot: EN, FR, DE, ES, IT, PT, RU, CS, ET, BG, UK
+- Chrome Web Store 7.1.0; Firefox Add-ons 7.0.5
+- Página na Chrome Web Store
+- 200.000 usuários; 4,3 em 382 avaliações
+- **O tradutor offline é o Bergamot, integrado desde a versão 5.0.** Segundo a documentação, você o escolhe como módulo de tradução na página de preferências, e segundo o site a tradução passa então a ocorrer no dispositivo e funciona sem conexão. O README cita o projeto Bergamot da browsermt. O códig
+- **Problema conhecido no Chromium.** Uma [issue aberta](https://github.com/translate-tools/linguist/issues/623) relata que a tradução de páginas com Bergamot na versão 7.1.0 trava em navegadores Chromium, incluindo o Chrome, com um erro de tamanho de mensagem; o Firefox é descrito como não afetado. O
+- **A telemetria chegou com a versão 7.1.0.** Segundo as notas de versão, ela coleta eventos básicos de interação e erros de tradutores e «não coleta dados pessoais nem textos». O código-fonte no repositório envia nomes de eventos como page translation changed ou settings updated, um identificador ale
+- Opcional; o padrão é um tradutor do Google, e o código lista apenas 11 idiomas offline.
+- Código e versões públicos
+- A versão 7.1.0 saiu em 7 de agosto de 2026 com um novo tradutor padrão.
+- Sem mudanças no branch principal desde 4 de setembro de 2026; a 7.1.0 adicionou telemetria e seu tradutor da Microsoft não funciona mais.
+- **Quem não quer nenhuma telemetria.** A versão 7.1.0 a adicionou, e nenhuma opção para desativá-la foi encontrada no código de preferências.
+- **Quem precisa de japonês, chinês, coreano ou árabe offline.** Esses idiomas não estão na lista do tradutor integrado.
+- Quais idiomas o tradutor offline suporta?
+- O código-fonte da versão 7.1.0 lista 11 para o Bergamot: inglês, francês, alemão, espanhol, italiano, português, russo, tcheco, estoniano, búlgaro e ucraniano. Os 130 idiomas do README se referem à extensão com seus outros serviços de tradução.
+- Qual versão da extensão Linguist o Chrome e o Firefox oferecem?
+- A Chrome Web Store oferece a 7.1.0 e o Firefox Add-ons a 7.0.5. Uma [issue aberta](https://github.com/translate-tools/linguist/issues/620) informa que a revisão da Mozilla pediu uma tela de consentimento para a telemetria.
+- Dá para desativar a telemetria do Linguist?
+- A PromptQuorum não encontrou nenhuma opção no código de preferências do repositório. Uma pull request aberta diz que por enquanto a telemetria não pode ser tornada opcional.
+- O Linguist pode usar o Yandex Translate?
+- Sim, o site cita o Yandex entre os serviços integrados, e as notas da versão 7.0.5 registram uma correção para ele. É um serviço em nuvem, então o texto é enviado ao Yandex.
+- O Linguist serve se você lê sites em outros idiomas no Chrome ou no Firefox e quer um tradutor gratuito e de código aberto em que você decide se o texto vai para um serviço na nuvem, passa pelo Bergamot no seu dispositivo ou vai para um servidor que você executa. A versão 7.1.0 documenta o caminho o
+- [Página na Chrome Web Store](https://chromewebstore.google.com/detail/gbefmodhlophhakmoecijeppjblibmie) — versão, usuários, nota e declaração sobre dados.
+- [Issues no GitHub](https://github.com/translate-tools/linguist/issues) — os relatos abertos sobre o Bergamot no Chromium e a tela de consentimento do Firefox.
+- **⚠️ تحذير: لم يحصل Linguist على أي تحديث منذ 4 سبتمبر 2026 (أحدث إصدار 7.1.0)، وقد لا يكون قيد الصيانة — تأكد من أنه يعمل لديك قبل الاعتماد عليه.** **Linguist إضافة ترجمة مجانية ومفتوحة المصدر لـ Chrome وFirefox لا تعمل محليًا إلا إذا اخترت ذلك:** مترجم Bergamot المدمج يعمل على جهازك، أما المترجم ا
+- يقدم متجر Chrome الإلكتروني الإصدار 7.1.0 ومتجر إضافات Firefox الإصدار 7.0.5؛ أما المتصفحات الأخرى فتحتاج إلى تثبيت يدوي من GitHub Releases.
+- الصيانة: صدر الإصدار 7.1.0 في 7 أغسطس 2026، ويعود أحدث تغيير في الفرع الرئيسي إلى 4 سبتمبر 2026، أي منذ أكثر من ثلاثة أشهر.
+- النواقص: المترجم المدمج دون اتصال يسرد 11 لغة فقط، وأضيف القياس عن بُعد في 7.1.0، ولا يزال متجر إضافات Firefox يقدم 7.0.5.
+- لم تعثر PromptQuorum على صفحة مستقلة لسياسة الخصوصية في الموقع. يعرض متجر إضافات Firefox الإصدار 7.0.5، متأخرًا عن الإصدار 7.1.0 على GitHub ومتجر Chrome الإلكتروني. على Android يصف ملف README استخدام Firefox Nightly مع مجموعة إضافات مخصصة، أو متصفح Chromium يدعم الإضافات.
+- 11 في شيفرة Bergamot: ‏EN وFR وDE وES وIT وPT وRU وCS وET وBG وUK
+- متجر Chrome: ‏7.1.0؛ إضافات Firefox: ‏7.0.5
+- 200,000 مستخدم؛ 4.3 من 382 تقييمًا
+- **المترجم الذي يعمل دون اتصال هو Bergamot، وهو مدمج منذ الإصدار 5.0.** تقول الوثائق إنك تختاره وحدةَ ترجمة من صفحة التفضيلات، ويقول الموقع إن الترجمة تجري حينئذ على الجهاز وتعمل دون اتصال. ويذكر README مشروع Bergamot التابع لـ browsermt. تسرد الشيفرة المصدرية للإصدار 7.1.0 له 11 لغة: الإنجليزية والف
+- **مشكلة معروفة في Chromium.** يفيد [بلاغ مفتوح](https://github.com/translate-tools/linguist/issues/623) بأن ترجمة الصفحات عبر Bergamot في الإصدار 7.1.0 تتوقف في متصفحات Chromium، ومنها Chrome، بخطأ في حجم الرسالة؛ ويوصف Firefox بأنه غير متأثر. رد القائم على المشروع في 19 أكتوبر 2026 وطلب خطوات إعادة
+- **وصل القياس عن بُعد مع الإصدار 7.1.0.** تقول ملاحظات الإصدار إنه يجمع أحداث تفاعل أساسية وأخطاء المترجمات و«لا يجمع أي بيانات شخصية أو نصوص». وترسل الشيفرة المصدرية في المستودع أسماء أحداث مثل تغيّر ترجمة الصفحة وتحديث الإعدادات، ومعرّفًا عشوائيًا مخزّنًا في الإضافة، ولغة المتصفح ووكيل المستخدم إلى
+- اختياري؛ الافتراضي مترجم Google، ولا تسرد الشيفرة سوى 11 لغة دون اتصال.
+- صدر الإصدار 7.1.0 في 7 أغسطس 2026 بمترجم افتراضي جديد.
+- لا تغيير في الفرع الرئيسي منذ 4 سبتمبر 2026؛ أضاف 7.1.0 القياس عن بُعد ولم يعد مترجم Microsoft فيه يعمل.
+- **من لا يريد أي قياس عن بُعد.** أضافه الإصدار 7.1.0، ولم يُعثر في شيفرة الإعدادات على مفتاح لإيقافه.
+- **من يحتاج إلى اليابانية أو الصينية أو الكورية أو العربية دون اتصال.** هذه اللغات ليست في قائمة المترجم المدمج.
+- ما اللغات التي يدعمها المترجم دون اتصال؟
+- تسرد الشيفرة المصدرية للإصدار 7.1.0 لمترجم Bergamot ‏11 لغة: الإنجليزية والفرنسية والألمانية والإسبانية والإيطالية والبرتغالية والروسية والتشيكية والإستونية والبلغارية والأوكرانية، وليست العربية منها. أما اللغات الـ130 في ملف README فتخص الإضافة مع خدمات الترجمة الأخرى.
+- ما إصدار إضافة Linguist في Chrome وFirefox؟
+- يقدم متجر Chrome الإصدار 7.1.0 ومتجر إضافات Firefox الإصدار 7.0.5. ويشير [بلاغ مفتوح](https://github.com/translate-tools/linguist/issues/620) إلى أن مراجعة Mozilla طلبت شاشة موافقة على القياس عن بُعد.
+- هل يمكن إيقاف القياس عن بُعد في Linguist؟
+- لم تعثر PromptQuorum على مفتاح لذلك في شيفرة الإعدادات بالمستودع. ويذكر طلب دمج مفتوح أنه لا يمكن حاليًا جعله اختياريًا.
+- هل يستطيع Linguist استخدام Yandex Translate؟
+- نعم، يذكر الموقع Yandex ضمن الخدمات المدمجة، وتسجل ملاحظات الإصدار 7.0.5 إصلاحًا له. وهي خدمة سحابية، لذا يُرسل النص إلى Yandex.
+- يناسبك Linguist إذا كنت تقرأ مواقع أجنبية في Chrome أو Firefox وتريد مترجمًا مجانيًا ومفتوح المصدر تقرر فيه هل يذهب النص إلى خدمة سحابية أم يُعالَج عبر Bergamot على جهازك أم يُرسل إلى خادم تشغّله بنفسك. يوثق الإصدار 7.1.0 طريقة العمل دون اتصال، لكن لم تصل أي شيفرة إلى الفرع الرئيسي منذ 4 سبتمبر 2026
+- [صفحة متجر Chrome](https://chromewebstore.google.com/detail/gbefmodhlophhakmoecijeppjblibmie) — الإصدار وعدد المستخدمين والتقييم والإفصاح عن البيانات.
+- [بلاغات GitHub](https://github.com/translate-tools/linguist/issues) — البلاغات المفتوحة عن Bergamot في Chromium وشاشة الموافقة في Firefox.
+- **⚠️ 경고: Linguist는 2026년 9월 4일 이후 업데이트가 없어(최신 버전 7.1.0) 유지보수가 중단되었을 수 있습니다. 의존하기 전에 사용 환경에서 작동하는지 확인하십시오.** **Linguist는 Chrome·Firefox용 무료 오픈 소스 번역 확장으로, 사용자가 선택할 때만 로컬로 동작합니다.** 내장 Bergamot 번역기는 사용자의 기기에서 실행되지만, 처음부터 켜져 있는 번역기는 Google의 무료 서비스입니다. 외국어 사이트를 읽으면서 설정 하나를 바꿀 의향이 있는 사람에게 맞습니다.
+- Chrome 웹 스토어는 7.1.0, Firefox 부가 기능은 7.0.5를 제공합니다. 다른 브라우저는 GitHub Releases에서 수동으로 설치해야 합니다.
+- 유지보수: 7.1.0 버전은 2026년 8월 7일에 출시되었고, 메인 브랜치의 가장 최근 변경은 2026년 9월 4일로 3개월이 넘었습니다.
+- 한계: 내장 오프라인 번역기는 11개 언어만 지원 목록에 있고, 7.1.0에서 원격 측정이 추가되었으며, Firefox 부가 기능은 아직 7.0.5입니다.
+- PromptQuorum은 웹사이트에서 별도의 개인정보처리방침 페이지를 찾지 못했습니다. Firefox 부가 기능에 등록된 버전은 7.0.5로, GitHub와 Chrome 웹 스토어의 7.1.0보다 뒤처져 있습니다. Android의 경우 README는 사용자 지정 부가 기능 모음을 사용하는 Firefox Nightly 또는 확장 프로그램을 지원하는 Chromium 브라우저를 안내합니다.
+- Bergamot 소스 기준 11개: EN, FR, DE, ES, IT, PT, RU, CS, ET, BG, UK
+- Chrome 웹 스토어 7.1.0, Firefox 부가 기능 7.0.5
+- 사용자 200,000명, 평가 382개에 4.3점
+- **오프라인 번역기는 Bergamot이며 5.0 버전부터 내장되어 있습니다.** 문서에 따르면 환경설정 페이지에서 번역 모듈로 선택하고, 웹사이트에 따르면 그러면 번역이 기기에서 이루어져 연결 없이도 작동합니다. README는 browsermt의 Bergamot 프로젝트를 언급합니다. 7.1.0 버전의 소스 코드에는 이 번역기의 언어가 11개로 나와 있습니다. 영어, 프랑스어, 독일어, 스페인어, 이탈리아어, 포르투갈어, 러시아어, 체코어, 에스토니아어, 불가리아어, 우크라이나어이며, 일본어, 중국어, 한국어, 아랍어는 없습니다. 
+- **Chromium의 알려진 문제.** [미해결 이슈](https://github.com/translate-tools/linguist/issues/623)는 7.1.0 버전의 Bergamot 페이지 번역이 Chrome을 포함한 Chromium 브라우저에서 메시지 크기 오류로 멈춘다고 보고합니다. Firefox는 영향이 없는 것으로 설명됩니다. 관리자는 2026년 10월 19일에 답변하며 재현 절차를 물었습니다. PromptQuorum은 이를 테스트하지 않았습니다. 문제가 생기면 다른 번역 모듈이나 로컬 서버를 쓸 수 있으며, 클라우
+- **원격 측정은 7.1.0 버전에서 도입되었습니다.** 릴리스 노트는 기본적인 상호작용 이벤트와 번역기 오류를 수집하며 “개인 데이터나 텍스트는 수집하지 않는다”고 밝힙니다. 저장소의 소스 코드는 페이지 번역 변경, 설정 업데이트 같은 이벤트 이름, 확장 안에 저장된 무작위 ID, 브라우저 언어, 사용자 에이전트를 events.vitonsky.net 서버로 보냅니다. 웹사이트와 README는 여전히 사용자 데이터를 수집하지 않는다고 하며, 두 설명은 서로 조정되어 있지 않습니다. 저장소의 설정 화면 코드에는 이를 끄는 스위치가 없으
+- 직접 켜야 합니다. 기본값은 Google 번역기이고, 소스의 오프라인 언어는 11개뿐입니다.
+- 7.1.0 버전이 2026년 8월 7일에 새 기본 번역기와 함께 출시되었습니다.
+- 2026년 9월 4일 이후 메인 브랜치 변경이 없습니다. 7.1.0에서 원격 측정이 추가되었고 Microsoft 번역기는 작동하지 않습니다.
+- **원격 측정을 전혀 원하지 않는 사용자.** 7.1.0에서 추가되었고, 설정 화면 코드에서 끄는 스위치를 찾지 못했습니다.
+- **일본어, 중국어, 한국어, 아랍어를 오프라인으로 번역해야 하는 사용자.** 이 언어들은 내장 번역기 목록에 없습니다.
+- 7.1.0 버전 소스 코드에 Bergamot용으로 나온 언어는 11개입니다. 영어, 프랑스어, 독일어, 스페인어, 이탈리아어, 포르투갈어, 러시아어, 체코어, 에스토니아어, 불가리아어, 우크라이나어이며 한국어는 없습니다. README의 130개 언어는 다른 번역 서비스를 포함한 확장 전체를 말합니다.
+- Chrome과 Firefox의 Linguist 확장은 어떤 버전입니까?
+- Chrome 웹 스토어는 7.1.0, Firefox 부가 기능은 7.0.5입니다. [미해결 이슈](https://github.com/translate-tools/linguist/issues/620)에 따르면 Mozilla 심사에서 원격 측정 동의 화면을 요청했습니다.
+- Linguist의 원격 측정을 끌 수 있습니까?
+- PromptQuorum은 저장소의 설정 화면 코드에서 끄는 스위치를 찾지 못했습니다. 미병합 풀 리퀘스트에는 현재 선택 사항으로 만들 수 없다고 적혀 있습니다.
+- Linguist에서 Yandex 번역을 쓸 수 있습니까?
+- 예. 웹사이트는 Yandex를 내장 서비스로 안내하며, 7.0.5 릴리스 노트에는 관련 수정이 기록되어 있습니다. 클라우드 서비스이므로 텍스트가 Yandex로 전송됩니다.
+- Chrome이나 Firefox에서 외국어 사이트를 읽고, 텍스트를 클라우드로 보낼지 기기의 Bergamot으로 처리할지 직접 운영하는 서버로 보낼지 스스로 정할 수 있는 무료 오픈 소스 번역기를 원한다면 Linguist가 맞습니다. 7.1.0 버전은 오프라인 사용법이 문서화되어 있지만, 2026년 9월 4일 이후 메인 브랜치에 추가된 코드가 없습니다.
+- [Chrome 웹 스토어 등록 정보](https://chromewebstore.google.com/detail/gbefmodhlophhakmoecijeppjblibmie) — 버전, 사용자 수, 평점, 데이터 관련 고지.
+- [GitHub 이슈](https://github.com/translate-tools/linguist/issues) — Chromium의 Bergamot와 Firefox 동의 화면에 관한 미해결 보고.

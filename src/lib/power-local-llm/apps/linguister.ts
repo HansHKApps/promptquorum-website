@@ -2,7 +2,7 @@
 // Added 2026-11-13 at the owner's request. Facts verified 2026-11-13 against linguister.io (home, docs/guides/OfflineTranslation, docs/CustomTranslator),
 // the GitHub API/README/LICENSE/package.json of translate-tools/linguist (1,084 stars, homepage linguister.io) and the Firefox Add-ons API listing.
 // Latest release v7.1.0 (not a pre-release) published 2026-08-07T18:01:24Z; newest commit on the default branch 2026-09-04T14:59:55Z (GitHub API pushed_at 2026-09-08).
-// Release assets: chrome.zip, chromium.zip, firefox.zip, firefox-standalone.zip, linguist.crx, linguist.xpi. The 3-month stale warning is OFF (70 days since 2026-09-04).
+// Release assets: chrome.zip, chromium.zip, firefox.zip, firefox-standalone.zip, linguist.crx, linguist.xpi. Re-checked 2026-12-13: 3-month stale warning ON (no main-branch commit since 2026-09-04). Chrome Web Store 7.1.0, Firefox Add-ons still 7.0.5.
 // Product name is "Linguist" (website domain linguister.io, the owner calls it Linguister); other tools share the name Linguist.
 // Locality = hybrid: the built-in Bergamot offline translator (since 5.0) runs on the device when selected on the preferences page and works without a connection;
 // local servers (LibreTranslate via Docker, Ollama) attach through custom translator modules. The v7.1.0 release notes say the DEFAULT translator is a free Google
@@ -27,7 +27,7 @@ export const app: ToolRecord = {
   license: 'Open source (GPL-3.0 per package.json, BSD-3-Clause per LICENSE file)',
   price: 'free', // website: "free and open-source", donations requested; no paid plan found
   hardware: { ramGb: null, vramGb: null, cpuOnly: null, variesByModel: true }, // no requirement stated for the extension; a local LibreTranslate server may use an NVIDIA GPU (guide)
-  stars: 1084, // GitHub API read 2026-11-13
+  stars: 1093, // GitHub API read 2026-12-13
   addedDate: '2026-11-13',
   status: 'listed',
   uses: ['docs'],
@@ -52,12 +52,12 @@ export const app: ToolRecord = {
   // The translation segment has no comparison attributes yet (documents-research has none), so no `compare` block.
   reviewSlug: 'linguister-review',
   pqReview: {
-    date: '2026-11-13',
+    date: '2026-12-13',
     version: '7.1.0',
     versionSourceUrl: 'https://github.com/translate-tools/linguist/releases/latest',
   },
-  verdict: 'Best for Chrome and Firefox users who read foreign-language sites and want a free, open-source translator where they choose between cloud services, the built-in Bergamot offline translator and a local server such as LibreTranslate or Ollama; limited by a Google translator as the default, telemetry added in 7.1.0 next to a site that says it collects no user data, disagreeing license files, no image translation, and offline quality and language coverage that PromptQuorum did not test.',
-  lastVerifiedDate: '2026-11-13',
-  lastUpstreamUpdate: '2026-09-04', // GitHub: newer of release v7.1.0 (2026-08-07) and the newest commit on the default branch (2026-09-04T14:59:55Z); read 2026-11-13
+  verdict: 'Best for Chrome and Firefox users who read foreign-language sites and want a free, open-source translator where they choose between cloud services, the built-in Bergamot offline translator and a local server such as LibreTranslate or Ollama; limited by a Google translator as the default, telemetry added in 7.1.0 next to a site that says it collects no user data, disagreeing license files, no image translation, and an offline translator limited to 11 languages in the source code; no main-branch change since 4 September 2026, and offline quality that PromptQuorum did not test.',
+  lastVerifiedDate: '2026-12-13',
+  lastUpstreamUpdate: '2026-09-04', // GitHub: newer of release v7.1.0 (2026-08-07) and the newest commit on the default branch (2026-09-04T14:59:55Z); read again 2026-12-13
   lastUpstreamUpdateSource: 'https://github.com/translate-tools/linguist',
 }

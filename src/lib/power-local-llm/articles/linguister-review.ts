@@ -3,7 +3,8 @@
 // Companion to: on-device-ai-translator-review, translate-books-with-llms-review, sablate-review
 // Facts verified 2026-11-13 against linguister.io (home, docs/guides/OfflineTranslation), the GitHub repo translate-tools/linguist (README, LICENSE, package.json,
 // releases v7.1.0 of 2026-08-07, commits to main up to 2026-09-04, telemetry source in src/lib/telemetry) and the Firefox Add-ons API listing (listed version 7.0.5).
-// Not hands-on tested. Stale-project warning is OFF (70 days since the last update on 2026-09-04).
+// Re-verified 2026-12-13 (GitHub, Chrome Web Store, Firefox Add-ons API, linguister.io, Bergamot source). Not hands-on tested.
+// Stale-project warning is ON (no main-branch change since 2026-09-04).
 
 import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
@@ -13,7 +14,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-11-13',
-    dateModified: '2026-11-13',
+    dateModified: '2026-12-13',
     next_refresh_due: '2027-05-13',
     theme: 'Productivity & Knowledge Tools',
     heroImage: '/images/linguister-review-hero-en.webp',
@@ -41,7 +42,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Firefox',
       'NVIDIA GPU (optional, for a local LibreTranslate server)',
     ],
-    leadAnswerBlock: '**Linguist is a free, open-source translator extension for Chrome and Firefox that is local only when you choose it:** the built-in Bergamot translator runs on your device, while the out-of-the-box translator is a free Google service. It suits readers of foreign-language sites who are willing to change one setting.',
+    leadAnswerBlock: '**⚠️ Warning: Linguist has had no update since 4 September 2026 (latest release 7.1.0), so it may be unmaintained — check that it works for you before relying on it.** **Linguist is a free, open-source translator extension for Chrome and Firefox that is local only when you choose it:** the built-in Bergamot translator runs on your device, while the out-of-the-box translator is a free Google service. It suits readers of foreign-language sites who are willing to change one setting.',
     quickAnswerTop: {
       en: {
         question: 'Does Linguist translate on my device?',
@@ -51,9 +52,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Reads original and translated text aloud and keeps a history plus a personal dictionary that the site says works offline.',
           'Custom translators connect cloud services such as ChatGPT, DeepL, DeepSeek and Gemini, or local ones such as Ollama and LibreTranslate.',
           "Image translation is not offered, by the maker's own choice.",
-          'Chrome and Firefox from the stores; other browsers by manual install from GitHub Releases.',
+          'The Chrome Web Store offers version 7.1.0, Firefox Add-ons version 7.0.5; other browsers need a manual install from GitHub Releases.',
         ],
-        updatedDate: '2026-11-13',
+        updatedDate: '2026-12-13',
       },
     },
     toc: [
@@ -141,8 +142,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Local claim: the Bergamot offline translator is built in and opt-in; local servers connect through custom translator modules; every cloud choice sends text out.',
           'License and maker: open source, developed by Robert Vitonsky per the LICENSE file, code in the GitHub organization translate-tools.',
           'Price: free per the website, which asks for donations.',
-          'Maintenance: version 7.1.0 was released on 7 August 2026 and the main branch was last updated on 4 September 2026, so the project is still being developed.',
-          'Gaps: no image translation, telemetry added in 7.1.0 although the site says it collects no user data, and a Firefox listing that showed an older version.',
+          'Maintenance: version 7.1.0 was released on 7 August 2026, and the newest change on the main branch dates from 4 September 2026, more than three months ago.',
+          'Gaps: the built-in offline translator lists only 11 languages, telemetry arrived in 7.1.0, and Firefox Add-ons still offers 7.0.5.',
         ],
       },
       getItLinguist: {
@@ -181,7 +182,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Get It': '[github.com/translate-tools/linguist](https://github.com/translate-tools/linguist) — open source',
           },
         ],
-        note: 'PromptQuorum found no separate privacy-policy page on the website. The Firefox listing showed version 7.0.5 when checked on 13 November 2026, so a store version can trail the GitHub release. On Android, the README describes Firefox Nightly with a custom add-on collection.',
+        note: 'PromptQuorum found no separate privacy-policy page on the website. Firefox Add-ons lists version 7.0.5, behind the 7.1.0 release on GitHub and the Chrome Web Store. On Android, the README describes Firefox Nightly with a custom add-on collection, or a Chromium browser that supports extensions.',
       },
       atAGlance: {
         id: 'at-a-glance',
@@ -222,6 +223,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             Attribute: 'Telemetry',
             Linguist: 'Added in 7.1.0; the maker says no personal data or texts',
+          },
+          {
+            'Attribute': 'Offline languages',
+            'Linguist': '11 in the Bergamot source: EN, FR, DE, ES, IT, PT, RU, CS, ET, BG, UK',
+          },
+          {
+            'Attribute': 'Store versions',
+            'Linguist': 'Chrome Web Store 7.1.0; Firefox Add-ons 7.0.5',
+          },
+          {
+            'Attribute': 'Chrome Web Store listing',
+            'Linguist': '200,000 users; 4.3 from 382 ratings',
+          },
+          {
+            'Attribute': 'Last code change',
+            'Linguist': '4 September 2026',
           },
         ],
         note: 'A missing statement on the site means unknown, not unsupported.',
@@ -279,9 +296,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'translators-offline',
         title: 'Translators and Offline Mode',
         content: [
-          '**The offline translator is Bergamot, built in since version 5.0.** The documentation says you pick it as the translation module on the preferences page, and the website says translation then happens on the device and works without a connection. The README names the browsermt Bergamot project. PromptQuorum did not check which language pairs it covers or how its quality compares with cloud services.',
+          '**The offline translator is Bergamot, built in since version 5.0.** The documentation says you pick it as the translation module on the preferences page, and the website says translation then happens on the device and works without a connection. The README names the browsermt Bergamot project. The source code of version 7.1.0 lists 11 languages for it: English, French, German, Spanish, Italian, Portuguese, Russian, Czech, Estonian, Bulgarian and Ukrainian; Japanese, Chinese, Korean and Arabic are not among them. The code fetches the model list and model files from bergamot.s3.amazonaws.com and stores the files in the browser, so plan the first use while connected. PromptQuorum has not tested offline quality or a start without a connection.',
           '**Local servers are the second route.** A custom translator module connects Linguist to any service you deploy. The guide shows LibreTranslate in Docker, where models download on first start and an NVIDIA GPU is optional, and the website names Ollama. Cloud services such as ChatGPT, DeepL, DeepSeek and Gemini connect the same way and receive the text.',
           '**Default behaviour.** Per the 7.1.0 release notes, the default is a free Google translator with automatic fallback to another translator when the preferred one is down; the notes say the fallback is not switched on for users of Bergamot or a custom service. No RAM or GPU requirement is stated for the extension itself.',
+          '**Known problem on Chromium.** An [open issue](https://github.com/translate-tools/linguist/issues/623) reports that Bergamot page translation in version 7.1.0 stalls in Chromium browsers, Chrome included, with a message-size error; Firefox is described as not affected. The maintainer replied on 19 October 2026 and asked for steps to reproduce it. PromptQuorum has not tested this. If it happens, another translation module or a local server is the fallback; a cloud module sends the text out.',
         ],
       },
       privacy: {
@@ -289,7 +307,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Privacy, License and Cost',
         content: [
           '**What leaves your machine depends on the translator you pick.** With a cloud translator, including the default, the text of the page or selection goes to that provider. With Bergamot or a server you run, the website says the text stays on your device or network.',
-          '**Telemetry arrived in version 7.1.0.** The release notes say it collects basic interaction events and translator errors and "does not collect any personal data or texts". The source code in the repository sends event names such as page translation changed or settings updated, a random ID stored in the extension, the browser language and the user agent to a server at events.vitonsky.net. The website and README still say the extension collects no user data, and the two statements are not reconciled. PromptQuorum found no off switch in the release notes and did not look for one in the app.',
+          '**Telemetry arrived in version 7.1.0.** The release notes say it collects basic interaction events and translator errors and "does not collect any personal data or texts". The source code in the repository sends event names such as page translation changed or settings updated, a random ID stored in the extension, the browser language and the user agent to a server at events.vitonsky.net. The website and README still say the extension collects no user data, and the two statements are not reconciled. The preferences code in the repository contains no switch for it, and an [open pull request](https://github.com/translate-tools/linguist/pull/621) for a Firefox consent screen says telemetry cannot currently be made optional. The Chrome Web Store listing states that the developer will not collect or use your data.',
           '**Permissions, license and cost.** The Firefox listing for version 7.0.5 shows access to all websites, which page translation needs, plus storage, tabs, context menus and scripting. The repository LICENSE file is BSD-3-Clause while package.json and the Firefox listing say GPL-3.0; the difference is unresolved. The extension is free and the website asks for donations.',
         ],
       },
@@ -306,7 +324,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             Benefit: 'Built-in offline translator',
             'What it means in real use': 'Pages and text can be translated on the device, even without a connection.',
-            'Limitation / caveat': 'Opt-in; the default is a Google translator, and offline language coverage and quality were not checked.',
+            'Limitation / caveat': 'Opt-in; the default is a Google translator, and the source lists only 11 offline languages.',
           },
           {
             Benefit: 'Your choice of backend',
@@ -329,9 +347,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Limitation / caveat': 'PromptQuorum found no sync feature described.',
           },
           {
-            Benefit: 'Active development',
-            'What it means in real use': 'Version 7.1.0 shipped on 7 August 2026.',
-            'Limitation / caveat': 'It added telemetry, and the release notes say its Microsoft translator no longer works.',
+            Benefit: 'Public code and releases',
+            'What it means in real use': 'Version 7.1.0 shipped on 7 August 2026 with a new default translator.',
+            'Limitation / caveat': 'No main-branch change since 4 September 2026; 7.1.0 added telemetry and its Microsoft translator no longer works.',
           },
         ],
       },
@@ -389,9 +407,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Who Should Not Use Linguist',
         items: [
           '**Anyone who wants local processing out of the box.** A fresh install uses a Google translator.',
-          '**Anyone who needs zero telemetry.** Version 7.1.0 added it, and no off switch was found in the notes.',
+          '**Anyone who needs zero telemetry.** Version 7.1.0 added it, and no switch for it was found in the preferences code.',
           '**People who need to translate text in images.** The website says this is not supported.',
           '**Users of other browsers.** Outside Chrome and Firefox it needs a manual developer-mode install.',
+          '**Readers who need offline Japanese, Chinese, Korean or Arabic.** Those languages are not in the built-in translator\'s list.',
         ],
       },
       faq: {
@@ -418,13 +437,29 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'Who makes Linguist?',
             a: 'The code is in the GitHub organization translate-tools; the LICENSE file names Robert Vitonsky and the documentation footer names PrimeBits.',
           },
+          {
+            q: 'Which languages does the offline translator support?',
+            a: 'The source code of version 7.1.0 lists 11 for Bergamot: English, French, German, Spanish, Italian, Portuguese, Russian, Czech, Estonian, Bulgarian and Ukrainian. The 130 languages in the README cover the extension with its other translation services.',
+          },
+          {
+            q: 'Which version of the Linguist extension do Chrome and Firefox offer?',
+            a: 'The Chrome Web Store offers 7.1.0 and Firefox Add-ons offers 7.0.5. An [open issue](https://github.com/translate-tools/linguist/issues/620) says Mozilla\'s review asked for a consent screen for telemetry.',
+          },
+          {
+            q: 'Can I turn off the telemetry in Linguist?',
+            a: 'PromptQuorum found no switch for it in the preferences code of the repository. An open pull request says telemetry cannot currently be made optional.',
+          },
+          {
+            q: 'Can Linguist use Yandex Translate?',
+            a: 'Yes, the website lists Yandex as a built-in service, and the release notes of version 7.0.5 record a fix for it. It is a cloud service, so the text goes to Yandex.',
+          },
         ],
       },
       verdict: {
         id: 'verdict',
         title: 'Verdict',
         content: [
-          'Linguist is a good fit if you read foreign-language sites in Chrome or Firefox and want a free, open-source translator where you decide whether the text goes to a cloud service, runs through Bergamot on your device or goes to a server you run. Version 7.1.0 is recent and the offline route is documented.',
+          'Linguist is a good fit if you read foreign-language sites in Chrome or Firefox and want a free, open-source translator where you decide whether the text goes to a cloud service, runs through Bergamot on your device or goes to a server you run. Version 7.1.0 documents the offline route, but no code has reached the main branch since 4 September 2026.',
           'The caveats are the default and the data: a fresh install uses Google, telemetry arrived in 7.1.0 next to a site that says it collects no user data, and the license files disagree. Switch the translation module before relying on it for private text.',
         ],
       },
@@ -437,6 +472,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[GitHub repository](https://github.com/translate-tools/linguist) — README, LICENSE file and source code.',
           '[GitHub Releases](https://github.com/translate-tools/linguist/releases) — packages and the version 7.1.0 release notes.',
           '[Firefox Add-ons listing](https://addons.mozilla.org/addon/linguist-translator/) — listed version, permissions and license.',
+          '[Chrome Web Store listing](https://chromewebstore.google.com/detail/gbefmodhlophhakmoecijeppjblibmie) — version, users, rating and data declaration.',
+          '[GitHub issues](https://github.com/translate-tools/linguist/issues) — the open reports on Bergamot in Chromium and the Firefox consent screen.',
         ],
       },
       relatedReading: {
@@ -455,7 +492,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-11-13',
-    dateModified: '2026-11-13',
+    dateModified: '2026-12-13',
     next_refresh_due: '2027-05-13',
     theme: 'Productivity & Knowledge Tools',
     heroImage: '/images/linguister-review-hero-de.webp',
@@ -483,7 +520,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Firefox',
       'NVIDIA-GPU (optional, für einen lokalen LibreTranslate-Server)',
     ],
-    leadAnswerBlock: '**Linguist ist eine kostenlose Open-Source-Übersetzer-Erweiterung für Chrome und Firefox, die nur dann lokal arbeitet, wenn Sie es auswählen:** Der eingebaute Bergamot-Übersetzer läuft auf Ihrem Gerät, der werksseitige Übersetzer ist dagegen ein kostenloser Google-Dienst. Sie eignet sich für Leser fremdsprachiger Seiten, die bereit sind, eine Einstellung zu ändern.',
+    leadAnswerBlock: '**⚠️ Warnung: Linguist hat seit dem 4. September 2026 kein Update mehr erhalten (neueste Version 7.1.0) und wird möglicherweise nicht mehr gepflegt – prüfen Sie vor dem Einsatz, ob die Erweiterung bei Ihnen funktioniert.** **Linguist ist eine kostenlose Open-Source-Übersetzer-Erweiterung für Chrome und Firefox, die nur dann lokal arbeitet, wenn Sie es auswählen:** Der eingebaute Bergamot-Übersetzer läuft auf Ihrem Gerät, der werksseitige Übersetzer ist dagegen ein kostenloser Google-Dienst. Sie eignet sich für Leser fremdsprachiger Seiten, die bereit sind, eine Einstellung zu ändern.',
     quickAnswerTop: {
       de: {
         question: 'Übersetzt Linguist auf meinem Gerät?',
@@ -493,9 +530,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Liest Original und Übersetzung vor und führt einen Verlauf sowie ein persönliches Wörterbuch, das laut Website offline funktioniert.',
           'Eigene Übersetzer binden Cloud-Dienste wie ChatGPT, DeepL, DeepSeek und Gemini oder lokale wie Ollama und LibreTranslate an.',
           'Bildübersetzung gibt es nicht, auf ausdrücklichen Wunsch der Entwickler.',
-          'Chrome und Firefox aus den Stores; andere Browser per manueller Installation aus den GitHub Releases.',
+          'Der Chrome Web Store bietet Version 7.1.0, Firefox-Add-ons Version 7.0.5; andere Browser brauchen eine manuelle Installation aus den GitHub Releases.',
         ],
-        updatedDate: '2026-11-13',
+        updatedDate: '2026-12-13',
       },
     },
     toc: [
@@ -583,8 +620,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Lokale Aussage: Der Bergamot-Offline-Übersetzer ist eingebaut und optional; lokale Server werden über eigene Übersetzermodule angebunden; jede Cloud-Wahl schickt Text nach außen.',
           'Lizenz und Hersteller: Open Source, entwickelt von Robert Vitonsky laut LICENSE-Datei, Code in der GitHub-Organisation translate-tools.',
           'Preis: laut Website kostenlos, mit Bitte um Spenden.',
-          'Pflege: Version 7.1.0 erschien am 7. August 2026 und der Hauptzweig wurde zuletzt am 4. September 2026 aktualisiert, das Projekt wird also weiterentwickelt.',
-          'Lücken: keine Bildübersetzung, Telemetrie seit 7.1.0, obwohl die Website angibt, keine Nutzerdaten zu erheben, und ein Firefox-Eintrag mit älterer Version.',
+          'Pflege: Version 7.1.0 erschien am 7. August 2026, die neueste Änderung im Hauptzweig stammt vom 4. September 2026 und ist damit mehr als drei Monate alt.',
+          'Lücken: Der eingebaute Offline-Übersetzer führt nur 11 Sprachen, mit 7.1.0 kam Telemetrie, und Firefox-Add-ons bietet noch 7.0.5 an.',
         ],
       },
       getItLinguist: {
@@ -623,7 +660,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             Bezugsquelle: '[github.com/translate-tools/linguist](https://github.com/translate-tools/linguist) — Open Source',
           },
         ],
-        note: 'PromptQuorum fand auf der Website keine eigene Datenschutzerklärung. Der Firefox-Eintrag zeigte bei der Prüfung am 13. November 2026 die Version 7.0.5, ein Store-Stand kann also hinter dem GitHub-Release zurückliegen. Unter Android beschreibt die README Firefox Nightly mit einer eigenen Add-on-Sammlung.',
+        note: 'PromptQuorum fand auf der Website keine eigene Datenschutzerklärung. Firefox-Add-ons führt die Version 7.0.5 und liegt damit hinter dem Release 7.1.0 auf GitHub und im Chrome Web Store zurück. Unter Android beschreibt die README Firefox Nightly mit einer eigenen Add-on-Sammlung oder einen Chromium-Browser mit Erweiterungsunterstützung.',
       },
       atAGlance: {
         id: 'at-a-glance',
@@ -664,6 +701,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             Merkmal: 'Telemetrie',
             Linguist: 'Seit 7.1.0; laut Hersteller keine personenbezogenen Daten oder Texte',
+          },
+          {
+            'Merkmal': 'Offline-Sprachen',
+            'Linguist': '11 laut Bergamot-Quellcode: EN, FR, DE, ES, IT, PT, RU, CS, ET, BG, UK',
+          },
+          {
+            'Merkmal': 'Store-Versionen',
+            'Linguist': 'Chrome Web Store 7.1.0; Firefox-Add-ons 7.0.5',
+          },
+          {
+            'Merkmal': 'Eintrag im Chrome Web Store',
+            'Linguist': '200.000 Nutzer; 4,3 bei 382 Bewertungen',
+          },
+          {
+            'Merkmal': 'Letzte Codeänderung',
+            'Linguist': '4. September 2026',
           },
         ],
         note: 'Eine fehlende Angabe auf der Website bedeutet unbekannt, nicht nicht unterstützt.',
@@ -721,9 +774,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'translators-offline',
         title: 'Übersetzer und Offline-Modus',
         content: [
-          '**Der Offline-Übersetzer ist Bergamot und seit Version 5.0 eingebaut.** Laut Dokumentation wählen Sie ihn auf der Einstellungsseite als Übersetzungsmodul, und laut Website erfolgt die Übersetzung dann auf dem Gerät und funktioniert ohne Verbindung. Die README nennt das Projekt Bergamot von browsermt. PromptQuorum hat nicht geprüft, welche Sprachpaare er abdeckt und wie seine Qualität im Vergleich zu Cloud-Diensten ausfällt.',
+          '**Der Offline-Übersetzer ist Bergamot und seit Version 5.0 eingebaut.** Laut Dokumentation wählen Sie ihn auf der Einstellungsseite als Übersetzungsmodul, und laut Website erfolgt die Übersetzung dann auf dem Gerät und funktioniert ohne Verbindung. Die README nennt das Projekt Bergamot von browsermt. Der Quellcode von Version 7.1.0 führt dafür 11 Sprachen auf: Englisch, Französisch, Deutsch, Spanisch, Italienisch, Portugiesisch, Russisch, Tschechisch, Estnisch, Bulgarisch und Ukrainisch; Japanisch, Chinesisch, Koreanisch und Arabisch fehlen. Der Code lädt die Modellliste und die Modelldateien von bergamot.s3.amazonaws.com und speichert die Dateien im Browser, planen Sie die erste Nutzung also mit Verbindung ein. PromptQuorum hat weder die Offline-Qualität noch einen Start ohne Verbindung getestet.',
           '**Lokale Server sind der zweite Weg.** Ein benutzerdefiniertes Übersetzermodul verbindet Linguist mit jedem Dienst, den Sie selbst bereitstellen. Die Anleitung zeigt LibreTranslate in Docker, wobei die Modelle beim ersten Start geladen werden und eine NVIDIA-GPU optional ist, und die Website nennt Ollama. Cloud-Dienste wie ChatGPT, DeepL, DeepSeek und Gemini werden auf dieselbe Weise angebunden und erhalten den Text.',
           '**Standardverhalten.** Laut Versionshinweisen zu 7.1.0 ist der Standard ein kostenloser Google-Übersetzer mit automatischem Wechsel zu einem anderen Übersetzer, wenn der bevorzugte ausfällt; für Nutzer von Bergamot oder eines eigenen Dienstes ist dieser Wechsel laut Hinweisen nicht aktiviert. Für die Erweiterung selbst ist keine RAM- oder GPU-Anforderung angegeben.',
+          '**Bekanntes Problem unter Chromium.** Ein [offenes Issue](https://github.com/translate-tools/linguist/issues/623) berichtet, dass die Bergamot-Seitenübersetzung in Version 7.1.0 in Chromium-Browsern, auch in Chrome, mit einem Fehler zur Nachrichtengröße hängen bleibt; Firefox gilt als nicht betroffen. Der Maintainer antwortete am 19. Oktober 2026 und fragte nach Schritten zur Reproduktion. PromptQuorum hat das nicht getestet. Tritt es auf, bleibt ein anderes Übersetzungsmodul oder ein lokaler Server; ein Cloud-Modul schickt den Text nach außen.',
         ],
       },
       privacy: {
@@ -731,7 +785,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Datenschutz, Lizenz und Kosten',
         content: [
           '**Was Ihren Rechner verlässt, hängt vom gewählten Übersetzer ab.** Bei einem Cloud-Übersetzer, auch dem Standard, geht der Text der Seite oder Auswahl an diesen Anbieter. Bei Bergamot oder einem eigenen Server bleibt der Text laut Website auf Ihrem Gerät oder in Ihrem Netzwerk.',
-          '**Telemetrie kam mit Version 7.1.0.** Laut Versionshinweisen erfasst sie grundlegende Interaktionsereignisse und Übersetzerfehler und „erfasst keine personenbezogenen Daten oder Texte“. Der Quellcode im Repository sendet Ereignisnamen wie „Seitenübersetzung geändert“ oder „Einstellungen aktualisiert“, eine zufällige, in der Erweiterung gespeicherte ID, die Browsersprache und den User-Agent an einen Server unter events.vitonsky.net. Website und README sagen weiterhin, die Erweiterung erhebe keine Nutzerdaten; beide Aussagen sind nicht in Einklang gebracht. PromptQuorum fand in den Versionshinweisen keinen Schalter zum Abschalten und suchte in der App nicht danach.',
+          '**Telemetrie kam mit Version 7.1.0.** Laut Versionshinweisen erfasst sie grundlegende Interaktionsereignisse und Übersetzerfehler und „erfasst keine personenbezogenen Daten oder Texte“. Der Quellcode im Repository sendet Ereignisnamen wie „Seitenübersetzung geändert“ oder „Einstellungen aktualisiert“, eine zufällige, in der Erweiterung gespeicherte ID, die Browsersprache und den User-Agent an einen Server unter events.vitonsky.net. Website und README sagen weiterhin, die Erweiterung erhebe keine Nutzerdaten; beide Aussagen sind nicht in Einklang gebracht. Der Einstellungscode im Repository enthält dafür keinen Schalter, und ein [offener Pull Request](https://github.com/translate-tools/linguist/pull/621) für einen Firefox-Zustimmungsdialog schreibt, die Telemetrie lasse sich derzeit nicht optional machen. Der Eintrag im Chrome Web Store gibt an, der Entwickler werde Ihre Daten nicht erheben oder nutzen.',
           '**Berechtigungen, Lizenz und Kosten.** Der Firefox-Eintrag für Version 7.0.5 zeigt Zugriff auf alle Websites, den die Seitenübersetzung braucht, sowie Speicher, Tabs, Kontextmenüs und Skripte. Die LICENSE-Datei im Repository ist BSD-3-Clause, während package.json und der Firefox-Eintrag GPL-3.0 nennen; der Unterschied ist ungeklärt. Die Erweiterung ist kostenlos, die Website bittet um Spenden.',
         ],
       },
@@ -748,7 +802,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             Vorteil: 'Eingebauter Offline-Übersetzer',
             'Was das im Alltag bedeutet': 'Seiten und Text lassen sich auf dem Gerät übersetzen, auch ohne Verbindung.',
-            'Einschränkung / Hinweis': 'Optional; der Standard ist ein Google-Übersetzer, Sprachabdeckung und Qualität offline wurden nicht geprüft.',
+            'Einschränkung / Hinweis': 'Optional; der Standard ist ein Google-Übersetzer, und der Quellcode führt nur 11 Offline-Sprachen auf.',
           },
           {
             Vorteil: 'Freie Wahl des Übersetzungsdienstes',
@@ -771,9 +825,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Einschränkung / Hinweis': 'PromptQuorum fand keine beschriebene Synchronisierung.',
           },
           {
-            Vorteil: 'Aktive Entwicklung',
-            'Was das im Alltag bedeutet': 'Version 7.1.0 erschien am 7. August 2026.',
-            'Einschränkung / Hinweis': 'Sie brachte Telemetrie, und laut Versionshinweisen funktioniert der Microsoft-Übersetzer darin nicht mehr.',
+            Vorteil: 'Öffentlicher Code und Releases',
+            'Was das im Alltag bedeutet': 'Version 7.1.0 erschien am 7. August 2026 mit neuem Standardübersetzer.',
+            'Einschränkung / Hinweis': 'Keine Änderung im Hauptzweig seit dem 4. September 2026; 7.1.0 brachte Telemetrie, und der Microsoft-Übersetzer darin funktioniert nicht mehr.',
           },
         ],
       },
@@ -831,9 +885,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Für wen Linguist nicht geeignet ist',
         items: [
           '**Alle, die lokale Verarbeitung ab Werk wollen.** Eine frische Installation nutzt einen Google-Übersetzer.',
-          '**Alle, die keinerlei Telemetrie wollen.** Version 7.1.0 brachte sie, und in den Hinweisen fand sich kein Schalter zum Abschalten.',
+          '**Alle, die keinerlei Telemetrie wollen.** Version 7.1.0 brachte sie, und im Einstellungscode fand sich dafür kein Schalter.',
           '**Alle, die Text in Bildern übersetzen müssen.** Die Website sagt, das werde nicht unterstützt.',
           '**Nutzer anderer Browser.** Außerhalb von Chrome und Firefox ist eine manuelle Installation im Entwicklermodus nötig.',
+          '**Alle, die Japanisch, Chinesisch, Koreanisch oder Arabisch offline brauchen.** Diese Sprachen stehen nicht in der Liste des eingebauten Übersetzers.',
         ],
       },
       faq: {
@@ -860,13 +915,29 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'Wer entwickelt Linguist?',
             a: 'Der Code liegt in der GitHub-Organisation translate-tools; die LICENSE-Datei nennt Robert Vitonsky und die Dokumentation im Fußbereich PrimeBits.',
           },
+          {
+            q: 'Welche Sprachen unterstützt der Offline-Übersetzer?',
+            a: 'Der Quellcode von Version 7.1.0 führt für Bergamot 11 auf: Englisch, Französisch, Deutsch, Spanisch, Italienisch, Portugiesisch, Russisch, Tschechisch, Estnisch, Bulgarisch und Ukrainisch. Die 130 Sprachen der README beziehen sich auf die Erweiterung mit ihren anderen Übersetzungsdiensten.',
+          },
+          {
+            q: 'Welche Version der Linguist-Erweiterung gibt es für Chrome und Firefox?',
+            a: 'Der Chrome Web Store bietet 7.1.0, Firefox-Add-ons 7.0.5. Laut einem [offenen Issue](https://github.com/translate-tools/linguist/issues/620) hat die Prüfung von Mozilla einen Zustimmungsdialog für die Telemetrie verlangt.',
+          },
+          {
+            q: 'Kann ich die Telemetrie in Linguist abschalten?',
+            a: 'PromptQuorum fand im Einstellungscode des Repositorys keinen Schalter dafür. Ein offener Pull Request schreibt, die Telemetrie lasse sich derzeit nicht optional machen.',
+          },
+          {
+            q: 'Kann Linguist Yandex Translate nutzen?',
+            a: 'Ja, die Website führt Yandex als eingebauten Dienst, und die Versionshinweise zu 7.0.5 vermerken eine Korrektur dafür. Es ist ein Cloud-Dienst, der Text geht also an Yandex.',
+          },
         ],
       },
       verdict: {
         id: 'verdict',
         title: 'Fazit',
         content: [
-          'Linguist passt, wenn Sie fremdsprachige Seiten in Chrome oder Firefox lesen und einen kostenlosen Open-Source-Übersetzer möchten, bei dem Sie entscheiden, ob der Text an einen Cloud-Dienst geht, über Bergamot auf Ihrem Gerät läuft oder an einen Server geht, den Sie selbst betreiben. Version 7.1.0 ist aktuell und der Offline-Weg ist dokumentiert.',
+          'Linguist passt, wenn Sie fremdsprachige Seiten in Chrome oder Firefox lesen und einen kostenlosen Open-Source-Übersetzer möchten, bei dem Sie entscheiden, ob der Text an einen Cloud-Dienst geht, über Bergamot auf Ihrem Gerät läuft oder an einen Server geht, den Sie selbst betreiben. Version 7.1.0 dokumentiert den Offline-Weg, doch seit dem 4. September 2026 ist kein Code mehr in den Hauptzweig gelangt.',
           'Die Vorbehalte betreffen Standard und Daten: Eine frische Installation nutzt Google, Telemetrie kam mit 7.1.0 neben einer Website, die keine Erhebung von Nutzerdaten angibt, und die Lizenzdateien widersprechen sich. Stellen Sie das Übersetzungsmodul um, bevor Sie sich bei privatem Text darauf verlassen.',
         ],
       },
@@ -879,6 +950,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[GitHub-Repository](https://github.com/translate-tools/linguist) — README, LICENSE-Datei und Quellcode.',
           '[GitHub Releases](https://github.com/translate-tools/linguist/releases) — Pakete und die Versionshinweise zu 7.1.0.',
           '[Eintrag bei Firefox-Add-ons](https://addons.mozilla.org/addon/linguist-translator/) — gelistete Version, Berechtigungen und Lizenz.',
+          '[Eintrag im Chrome Web Store](https://chromewebstore.google.com/detail/gbefmodhlophhakmoecijeppjblibmie) — Version, Nutzer, Bewertung und Datenangabe.',
+          '[GitHub Issues](https://github.com/translate-tools/linguist/issues) — die offenen Meldungen zu Bergamot unter Chromium und zum Firefox-Zustimmungsdialog.',
         ],
       },
       relatedReading: {
@@ -897,7 +970,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-11-13',
-    dateModified: '2026-11-13',
+    dateModified: '2026-12-13',
     next_refresh_due: '2027-05-13',
     theme: 'Productivity & Knowledge Tools',
     heroImage: '/images/linguister-review-hero-fr.webp',
@@ -925,7 +998,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Firefox',
       'GPU NVIDIA (facultatif, pour un serveur LibreTranslate local)',
     ],
-    leadAnswerBlock: "**Linguist est une extension de traduction gratuite et open source pour Chrome et Firefox qui n'est locale que si vous le choisissez :** le traducteur Bergamot intégré tourne sur votre appareil, alors que le traducteur actif dès l'installation est un service Google gratuit. Elle convient aux lecteurs de sites en langue étrangère prêts à changer un réglage.",
+    leadAnswerBlock: '**⚠️ Avertissement : Linguist n\'a reçu aucune mise à jour depuis le 4 septembre 2026 (dernière version 7.1.0) et n\'est peut-être plus maintenu — vérifiez qu\'il fonctionne chez vous avant de vous y fier.** **Linguist est une extension de traduction gratuite et open source pour Chrome et Firefox qui n\'est locale que si vous le choisissez :** le traducteur Bergamot intégré tourne sur votre appareil, alors que le traducteur actif dès l\'installation est un service Google gratuit. Elle convient aux lecteurs de sites en langue étrangère prêts à changer un réglage.',
     quickAnswerTop: {
       fr: {
         question: 'Linguist traduit-il sur mon appareil ?',
@@ -935,9 +1008,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Lit à voix haute le texte d'origine et sa traduction, et tient un historique ainsi qu'un dictionnaire personnel qui, selon le site, fonctionne hors ligne.",
           'Des traducteurs personnalisés relient des services cloud comme ChatGPT, DeepL, DeepSeek et Gemini, ou des services locaux comme Ollama et LibreTranslate.',
           "La traduction d'images n'est pas proposée, par choix des auteurs.",
-          'Chrome et Firefox depuis les boutiques ; les autres navigateurs par installation manuelle depuis les GitHub Releases.',
+          'Le Chrome Web Store propose la version 7.1.0, Firefox Add-ons la version 7.0.5 ; les autres navigateurs demandent une installation manuelle depuis GitHub Releases.',
         ],
-        updatedDate: '2026-11-13',
+        updatedDate: '2026-12-13',
       },
     },
     toc: [
@@ -1025,8 +1098,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Affirmation locale : le traducteur hors ligne Bergamot est intégré et facultatif ; les serveurs locaux se branchent par des modules de traduction personnalisés ; tout choix cloud envoie le texte à l'extérieur.",
           "Licence et auteur : open source, développé par Robert Vitonsky selon le fichier LICENSE, code dans l'organisation GitHub translate-tools.",
           'Prix : gratuit selon le site, qui sollicite des dons.',
-          'Maintenance : la version 7.1.0 est sortie le 7 août 2026 et la branche principale a été mise à jour le 4 septembre 2026, le projet reste donc développé.',
-          "Lacunes : pas de traduction d'images, télémétrie ajoutée en 7.1.0 alors que le site dit ne collecter aucune donnée d'utilisateur, et une fiche Firefox qui affichait une version plus ancienne.",
+          'Maintenance : la version 7.1.0 est sortie le 7 août 2026 et le dernier changement de la branche principale date du 4 septembre 2026, soit plus de trois mois.',
+          'Lacunes : le traducteur hors ligne intégré ne liste que 11 langues, la télémétrie est arrivée avec la 7.1.0 et Firefox Add-ons propose encore la 7.0.5.',
         ],
       },
       getItLinguist: {
@@ -1065,7 +1138,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Où la trouver': '[github.com/translate-tools/linguist](https://github.com/translate-tools/linguist) — open source',
           },
         ],
-        note: "PromptQuorum n'a trouvé aucune page de politique de confidentialité distincte sur le site. La fiche Firefox affichait la version 7.0.5 lors de la vérification du 13 novembre 2026 : la version d'une boutique peut donc être en retard sur la version GitHub. Sur Android, le README décrit Firefox Nightly avec une collection de modules personnalisée.",
+        note: 'PromptQuorum n\'a trouvé aucune page de politique de confidentialité distincte sur le site. Firefox Add-ons affiche la version 7.0.5, en retard sur la 7.1.0 publiée sur GitHub et le Chrome Web Store. Sous Android, le README décrit Firefox Nightly avec une collection de modules personnalisée, ou un navigateur Chromium acceptant les extensions.',
       },
       atAGlance: {
         id: 'at-a-glance',
@@ -1106,6 +1179,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             Attribut: 'Télémétrie',
             Linguist: "Ajoutée en 7.1.0 ; selon l'auteur, ni données personnelles ni textes",
+          },
+          {
+            'Attribut': 'Langues hors ligne',
+            'Linguist': '11 dans le code de Bergamot : EN, FR, DE, ES, IT, PT, RU, CS, ET, BG, UK',
+          },
+          {
+            'Attribut': 'Versions des boutiques',
+            'Linguist': 'Chrome Web Store 7.1.0 ; Firefox Add-ons 7.0.5',
+          },
+          {
+            'Attribut': 'Fiche Chrome Web Store',
+            'Linguist': '200 000 utilisateurs ; 4,3 sur 382 notes',
+          },
+          {
+            'Attribut': 'Dernier changement de code',
+            'Linguist': '4 septembre 2026',
           },
         ],
         note: 'Une information absente du site signifie inconnue, pas non prise en charge.',
@@ -1163,9 +1252,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'translators-offline',
         title: 'Traducteurs et mode hors ligne',
         content: [
-          "**Le traducteur hors ligne est Bergamot, intégré depuis la version 5.0.** Selon la documentation, vous le choisissez comme module de traduction dans la page des préférences, et selon le site la traduction se fait alors sur l'appareil et fonctionne sans connexion. Le README cite le projet Bergamot de browsermt. PromptQuorum n'a pas vérifié quelles paires de langues il couvre ni comment sa qualité se compare à celle des services cloud.",
+          '**Le traducteur hors ligne est Bergamot, intégré depuis la version 5.0.** Selon la documentation, vous le choisissez comme module de traduction dans la page des préférences, et selon le site la traduction se fait alors sur l\'appareil et fonctionne sans connexion. Le README cite le projet Bergamot de browsermt. Le code source de la version 7.1.0 liste pour lui 11 langues : anglais, français, allemand, espagnol, italien, portugais, russe, tchèque, estonien, bulgare et ukrainien ; le japonais, le chinois, le coréen et l\'arabe n\'y figurent pas. Le code récupère la liste et les fichiers de modèles sur bergamot.s3.amazonaws.com puis stocke les fichiers dans le navigateur : prévoyez la première utilisation avec une connexion. PromptQuorum n\'a testé ni la qualité hors ligne ni un démarrage sans connexion.',
           "**Les serveurs locaux sont la seconde voie.** Un module de traduction personnalisé relie Linguist à n'importe quel service que vous déployez. Le guide montre LibreTranslate sous Docker, où les modèles se téléchargent au premier démarrage et où un GPU NVIDIA est facultatif, et le site cite Ollama. Des services cloud comme ChatGPT, DeepL, DeepSeek et Gemini se branchent de la même façon et reçoivent le texte.",
           "**Comportement par défaut.** Selon les notes de la version 7.1.0, le traducteur par défaut est un traducteur Google gratuit avec bascule automatique vers un autre traducteur quand le préféré est en panne ; les notes précisent que cette bascule n'est pas activée pour les utilisateurs de Bergamot ou d'un service personnalisé. Aucune exigence de RAM ou de GPU n'est indiquée pour l'extension elle-même.",
+          '**Problème connu sous Chromium.** Un [ticket ouvert](https://github.com/translate-tools/linguist/issues/623) signale que la traduction de page avec Bergamot en version 7.1.0 se bloque dans les navigateurs Chromium, Chrome compris, avec une erreur de taille de message ; Firefox est décrit comme non concerné. Le mainteneur a répondu le 19 octobre 2026 en demandant les étapes pour le reproduire. PromptQuorum ne l\'a pas testé. Dans ce cas, il reste un autre module de traduction ou un serveur local ; un module cloud envoie le texte à l\'extérieur.',
         ],
       },
       privacy: {
@@ -1173,7 +1263,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Confidentialité, licence et coût',
         content: [
           '**Ce qui quitte votre machine dépend du traducteur choisi.** Avec un traducteur cloud, y compris celui par défaut, le texte de la page ou de la sélection part chez ce fournisseur. Avec Bergamot ou un serveur que vous gérez, le site indique que le texte reste sur votre appareil ou votre réseau.',
-          "**La télémétrie est arrivée avec la version 7.1.0.** Selon les notes de version, elle recueille des événements d'interaction de base et les erreurs de traducteur et « ne collecte aucune donnée personnelle ni aucun texte ». Le code source du dépôt envoie des noms d'événements comme page translation changed ou settings updated, un identifiant aléatoire stocké dans l'extension, la langue du navigateur et l'agent utilisateur à un serveur à l'adresse events.vitonsky.net. Le site et le README affirment toujours que l'extension ne collecte aucune donnée d'utilisateur ; ces deux affirmations ne sont pas conciliées. PromptQuorum n'a trouvé aucun interrupteur dans les notes de version et n'en a pas cherché dans l'application.",
+          '**La télémétrie est arrivée avec la version 7.1.0.** Selon les notes de version, elle recueille des événements d\'interaction de base et les erreurs de traducteur et « ne collecte aucune donnée personnelle ni aucun texte ». Le code source du dépôt envoie des noms d\'événements comme page translation changed ou settings updated, un identifiant aléatoire stocké dans l\'extension, la langue du navigateur et l\'agent utilisateur à un serveur à l\'adresse events.vitonsky.net. Le site et le README affirment toujours que l\'extension ne collecte aucune donnée d\'utilisateur ; ces deux affirmations ne sont pas conciliées. Le code des préférences du dépôt ne contient aucun interrupteur pour elle, et une [pull request ouverte](https://github.com/translate-tools/linguist/pull/621) sur un écran de consentement Firefox indique que la télémétrie ne peut pas être rendue facultative pour l\'instant. La fiche du Chrome Web Store indique que le développeur ne collectera ni n\'utilisera vos données.',
           "**Autorisations, licence et coût.** La fiche Firefox de la version 7.0.5 montre un accès à tous les sites web, nécessaire à la traduction de pages, ainsi que le stockage, les onglets, les menus contextuels et les scripts. Le fichier LICENSE du dépôt est BSD-3-Clause alors que package.json et la fiche Firefox indiquent GPL-3.0 ; l'écart n'est pas résolu. L'extension est gratuite et le site sollicite des dons.",
         ],
       },
@@ -1190,7 +1280,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             Avantage: 'Traducteur hors ligne intégré',
             "Ce que cela donne à l'usage": "Pages et texte peuvent être traduits sur l'appareil, même sans connexion.",
-            'Limite / réserve': "Facultatif ; le traducteur par défaut est celui de Google, et la couverture des langues et la qualité hors ligne n'ont pas été vérifiées.",
+            'Limite / réserve': 'Facultatif ; le choix par défaut est un traducteur Google, et le code ne liste que 11 langues hors ligne.',
           },
           {
             Avantage: 'Choix du service de traduction',
@@ -1213,9 +1303,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Limite / réserve': "PromptQuorum n'a trouvé aucune synchronisation décrite.",
           },
           {
-            Avantage: 'Développement actif',
-            "Ce que cela donne à l'usage": 'La version 7.1.0 est sortie le 7 août 2026.',
-            'Limite / réserve': 'Elle a ajouté la télémétrie, et selon les notes de version son traducteur Microsoft ne fonctionne plus.',
+            Avantage: 'Code et versions publics',
+            "Ce que cela donne à l'usage": 'La version 7.1.0 est sortie le 7 août 2026 avec un nouveau traducteur par défaut.',
+            'Limite / réserve': 'Aucun changement sur la branche principale depuis le 4 septembre 2026 ; la 7.1.0 ajoute la télémétrie et son traducteur Microsoft ne fonctionne plus.',
           },
         ],
       },
@@ -1273,9 +1363,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: "Pour qui Linguist n'est pas adaptée",
         items: [
           "**Ceux qui veulent un traitement local dès l'installation.** Une installation neuve utilise un traducteur Google.",
-          "**Ceux qui ne veulent aucune télémétrie.** La version 7.1.0 l'a ajoutée, et aucun interrupteur n'a été trouvé dans les notes.",
+          '**Ceux qui ne veulent aucune télémétrie.** La version 7.1.0 l\'a ajoutée, et aucun interrupteur n\'a été trouvé dans le code des préférences.',
           "**Ceux qui doivent traduire du texte dans des images.** Le site indique que ce n'est pas pris en charge.",
           "**Les utilisateurs d'autres navigateurs.** En dehors de Chrome et Firefox, une installation manuelle en mode développeur est nécessaire.",
+          '**Ceux qui ont besoin du japonais, du chinois, du coréen ou de l\'arabe hors ligne.** Ces langues ne figurent pas dans la liste du traducteur intégré.',
         ],
       },
       faq: {
@@ -1302,13 +1393,29 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'Qui développe Linguist ?',
             a: "Le code est dans l'organisation GitHub translate-tools ; le fichier LICENSE nomme Robert Vitonsky et le pied de page de la documentation nomme PrimeBits.",
           },
+          {
+            q: 'Quelles langues le traducteur hors ligne prend-il en charge ?',
+            a: 'Le code source de la version 7.1.0 en liste 11 pour Bergamot : anglais, français, allemand, espagnol, italien, portugais, russe, tchèque, estonien, bulgare et ukrainien. Les 130 langues du README concernent l\'extension avec ses autres services de traduction.',
+          },
+          {
+            q: 'Quelle version de l\'extension Linguist proposent Chrome et Firefox ?',
+            a: 'Le Chrome Web Store propose la 7.1.0 et Firefox Add-ons la 7.0.5. Un [ticket ouvert](https://github.com/translate-tools/linguist/issues/620) indique que la relecture de Mozilla a demandé un écran de consentement pour la télémétrie.',
+          },
+          {
+            q: 'Peut-on désactiver la télémétrie de Linguist ?',
+            a: 'PromptQuorum n\'a trouvé aucun interrupteur dans le code des préférences du dépôt. Une pull request ouverte indique que la télémétrie ne peut pas être rendue facultative pour l\'instant.',
+          },
+          {
+            q: 'Linguist peut-il utiliser Yandex Translate ?',
+            a: 'Oui, le site cite Yandex parmi les services intégrés, et les notes de la version 7.0.5 mentionnent une correction le concernant. C\'est un service cloud, le texte est donc envoyé à Yandex.',
+          },
         ],
       },
       verdict: {
         id: 'verdict',
         title: 'Verdict',
         content: [
-          'Linguist convient si vous lisez des sites en langue étrangère dans Chrome ou Firefox et voulez un traducteur gratuit et open source où vous décidez si le texte va vers un service cloud, passe par Bergamot sur votre appareil ou part vers un serveur que vous gérez. La version 7.1.0 est récente et la voie hors ligne est documentée.',
+          'Linguist convient si vous lisez des sites en langue étrangère dans Chrome ou Firefox et voulez un traducteur gratuit et open source où vous décidez si le texte va vers un service cloud, passe par Bergamot sur votre appareil ou part vers un serveur que vous gérez. La version 7.1.0 documente la voie hors ligne, mais aucun code n\'est arrivé sur la branche principale depuis le 4 septembre 2026.',
           "Les réserves tiennent au réglage par défaut et aux données : une installation neuve utilise Google, la télémétrie est arrivée en 7.1.0 à côté d'un site qui dit ne collecter aucune donnée d'utilisateur, et les fichiers de licence se contredisent. Changez le module de traduction avant de vous y fier pour du texte privé.",
         ],
       },
@@ -1321,6 +1428,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Dépôt GitHub](https://github.com/translate-tools/linguist) — README, fichier LICENSE et code source.',
           '[GitHub Releases](https://github.com/translate-tools/linguist/releases) — paquets et notes de la version 7.1.0.',
           '[Fiche des modules Firefox](https://addons.mozilla.org/addon/linguist-translator/) — version listée, autorisations et licence.',
+          '[Fiche Chrome Web Store](https://chromewebstore.google.com/detail/gbefmodhlophhakmoecijeppjblibmie) — version, utilisateurs, note et déclaration sur les données.',
+          '[Tickets GitHub](https://github.com/translate-tools/linguist/issues) — les signalements ouverts sur Bergamot sous Chromium et l\'écran de consentement Firefox.',
         ],
       },
       relatedReading: {
@@ -1339,7 +1448,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-11-13',
-    dateModified: '2026-11-13',
+    dateModified: '2026-12-13',
     next_refresh_due: '2027-05-13',
     theme: 'Productivity & Knowledge Tools',
     heroImage: '/images/linguister-review-hero-ja.webp',
@@ -1367,7 +1476,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Firefox',
       'NVIDIA GPU（任意、ローカルのLibreTranslateサーバー用）',
     ],
-    leadAnswerBlock: '**Linguistは、ChromeとFirefox向けの無料オープンソース翻訳拡張で、ローカル動作になるのは利用者が選んだときだけです。**内蔵のBergamot翻訳はお使いの端末で動きますが、初期状態の翻訳はGoogleの無料サービスです。外国語サイトを読み、設定を1つ変えてもよい人に向いています。',
+    leadAnswerBlock: '**⚠️ 警告：Linguistは2026年9月4日以降更新がなく（最新版は7.1.0）、メンテナンスされていない可能性があります。頼る前に、お使いの環境で動くか確認してください。****Linguistは、ChromeとFirefox向けの無料オープンソース翻訳拡張で、ローカル動作になるのは利用者が選んだときだけです。**内蔵のBergamot翻訳はお使いの端末で動きますが、初期状態の翻訳はGoogleの無料サービスです。外国語サイトを読み、設定を1つ変えてもよい人に向いています。',
     quickAnswerTop: {
       ja: {
         question: 'Linguistは自分の端末で翻訳しますか？',
@@ -1377,9 +1486,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '原文と訳文を読み上げ、履歴と個人辞書を保存します。サイトによると辞書はオフラインでも使えます。',
           'カスタム翻訳でChatGPT、DeepL、DeepSeek、Geminiなどのクラウドや、Ollama、LibreTranslateなどのローカルサービスに接続できます。',
           '画像内の文字の翻訳は、開発者の方針により提供されていません。',
-          'ChromeとFirefoxはストアから導入、他のブラウザはGitHub Releasesから手動で導入します。',
+          'Chrome ウェブストアは7.1.0、Firefox Add-onsは7.0.5を配布しています。その他のブラウザはGitHub Releasesから手動でインストールします。',
         ],
-        updatedDate: '2026-11-13',
+        updatedDate: '2026-12-13',
       },
     },
     toc: [
@@ -1467,8 +1576,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'ローカルの主張：Bergamotオフライン翻訳は内蔵で任意選択、ローカルサーバーはカスタム翻訳モジュールで接続、クラウドを選べばテキストは外部に送られます。',
           'ライセンスと開発元：オープンソース。LICENSEファイルによると開発者はRobert Vitonsky、コードはGitHub組織translate-toolsにあります。',
           '価格：公式サイトによると無料で、寄付を呼びかけています。',
-          'メンテナンス：バージョン7.1.0は2026年8月7日に公開され、メインブランチは2026年9月4日に更新されたため、開発は続いています。',
-          '不足点：画像翻訳なし、サイトはユーザーデータを収集しないと述べる一方で7.1.0でテレメトリを追加、Firefoxのページに表示された版が古いこと。',
+          '開発状況：バージョン7.1.0は2026年8月7日に公開され、メインブランチの最新の変更は2026年9月4日で、3か月以上前です。',
+          '弱点：内蔵オフライン翻訳の対応言語は11のみで、7.1.0でテレメトリが加わり、Firefox Add-onsはまだ7.0.5です。',
         ],
       },
       getItLinguist: {
@@ -1507,7 +1616,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '入手先': '[github.com/translate-tools/linguist](https://github.com/translate-tools/linguist) — オープンソース',
           },
         ],
-        note: 'PromptQuorumは、公式サイトに独立したプライバシーポリシーのページを見つけられませんでした。2026年11月13日の確認時、Firefoxのページはバージョン7.0.5を表示しており、ストアの版がGitHubのリリースより遅れることがあります。 AndroidについてREADMEは、Firefox Nightlyとカスタムアドオンコレクションの利用を説明しています。',
+        note: 'PromptQuorumはサイト上に独立したプライバシーポリシーのページを見つけられませんでした。Firefox Add-onsの掲載版は7.0.5で、GitHubとChrome ウェブストアの7.1.0より遅れています。Androidについては、READMEがカスタムアドオンコレクションを使うFirefox Nightly、または拡張機能に対応するChromium系ブラウザを案内しています。',
       },
       atAGlance: {
         id: 'at-a-glance',
@@ -1548,6 +1657,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             '項目': 'テレメトリ',
             Linguist: '7.1.0で追加。開発者は個人データやテキストは収集しないと説明',
+          },
+          {
+            '項目': 'オフライン対応言語',
+            'Linguist': 'Bergamotのソースで11：EN、FR、DE、ES、IT、PT、RU、CS、ET、BG、UK',
+          },
+          {
+            '項目': 'ストアの版',
+            'Linguist': 'Chrome ウェブストア 7.1.0、Firefox Add-ons 7.0.5',
+          },
+          {
+            '項目': 'Chrome ウェブストアの掲載',
+            'Linguist': 'ユーザー200,000人、382件の評価で4.3',
+          },
+          {
+            '項目': '最後のコード変更',
+            'Linguist': '2026年9月4日',
           },
         ],
         note: 'サイトに記載がない項目は、未対応ではなく不明という意味です。',
@@ -1605,9 +1730,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'translators-offline',
         title: '翻訳エンジンとオフラインモード',
         content: [
-          '**オフライン翻訳はBergamotで、バージョン5.0から内蔵されています。**ドキュメントによると設定ページで翻訳モジュールとして選び、サイトによると翻訳は端末上で行われ、接続なしでも動きます。READMEはbrowsermtのBergamotプロジェクトを挙げています。対応する言語ペアや、クラウドサービスとの品質比較は、PromptQuorumは確認していません。',
+          '**オフライン翻訳はBergamotで、バージョン5.0から内蔵されています。**ドキュメントによると設定ページで翻訳モジュールとして選び、サイトによると翻訳は端末上で行われ、接続なしでも動きます。READMEはbrowsermtのBergamotプロジェクトを挙げています。バージョン7.1.0のソースコードが挙げる対応言語は11です：英語、フランス語、ドイツ語、スペイン語、イタリア語、ポルトガル語、ロシア語、チェコ語、エストニア語、ブルガリア語、ウクライナ語。日本語、中国語、韓国語、アラビア語は含まれません。コードはモデル一覧とモデルファイルをbergamot.s3.amazonaws.comから取得し、ファイルをブラウザに保存するため、初回は接続した状態で使ってください。PromptQuorumはオフラインの品質も、接続なしでの起動もテストしていません。',
           '**第二の道はローカルサーバーです。**カスタム翻訳モジュールを使えば、自分で用意した任意のサービスにLinguistを接続できます。ガイドはDocker上のLibreTranslateを例に挙げ、モデルは初回起動時にダウンロードされ、NVIDIA GPUは任意です。サイトはOllamaにも触れています。ChatGPT、DeepL、DeepSeek、Geminiといったクラウドサービスも同じ方法で接続でき、テキストはそれらに送られます。',
           '**既定の動作。**7.1.0のリリースノートによると、既定はGoogleの無料翻訳で、優先する翻訳が停止した場合は別の翻訳に自動で切り替わります。ただしBergamotやカスタムサービスの利用者には、この切り替えは有効にならないと記されています。拡張機能自体のRAMやGPUの要件は記載されていません。',
+          '**Chromiumでの既知の問題。** [未解決のIssue](https://github.com/translate-tools/linguist/issues/623)は、バージョン7.1.0のBergamotによるページ翻訳が、Chromeを含むChromium系ブラウザでメッセージサイズのエラーにより停止すると報告しています。Firefoxは影響なしとされています。メンテナーは2026年10月19日に返信し、再現手順を尋ねました。PromptQuorumはこれをテストしていません。発生した場合は別の翻訳モジュールかローカルサーバーを使います。クラウドのモジュールはテキストを外部に送ります。',
         ],
       },
       privacy: {
@@ -1615,7 +1741,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'プライバシー・ライセンス・費用',
         content: [
           '**端末の外に出るものは、選んだ翻訳エンジンで決まります。**既定を含むクラウド翻訳では、ページや選択範囲のテキストがその提供元に送られます。Bergamotや自分で動かすサーバーでは、サイトによるとテキストは端末や自分のネットワークにとどまります。',
-          '**テレメトリはバージョン7.1.0で追加されました。**リリースノートによると、基本的な操作イベントと翻訳エンジンのエラーを収集し、「個人データやテキストは収集しない」とされています。リポジトリのソースコードは、ページ翻訳の変更や設定の更新といったイベント名、拡張機能内に保存されるランダムなID、ブラウザの言語、ユーザーエージェントを、events.vitonsky.netのサーバーに送信します。サイトとREADMEは今もユーザーデータを収集しないと述べており、両者の説明は整合していません。PromptQuorumはリリースノートにオフにする設定を見つけられず、アプリ内でも確認していません。',
+          '**テレメトリはバージョン7.1.0で追加されました。**リリースノートによると、基本的な操作イベントと翻訳エンジンのエラーを収集し、「個人データやテキストは収集しない」とされています。リポジトリのソースコードは、ページ翻訳の変更や設定の更新といったイベント名、拡張機能内に保存されるランダムなID、ブラウザの言語、ユーザーエージェントを、events.vitonsky.netのサーバーに送信します。サイトとREADMEは今もユーザーデータを収集しないと述べており、両者の説明は整合していません。リポジトリの設定画面のコードには停止用のスイッチがなく、Firefoxの同意画面を追加する[未マージのプルリクエスト](https://github.com/translate-tools/linguist/pull/621)には、現状ではテレメトリを任意にできないと書かれています。Chrome ウェブストアの掲載には、開発者はデータを収集も利用もしないと記載されています。',
           '**権限、ライセンス、費用。**バージョン7.0.5のFirefoxのページには、ページ翻訳に必要なすべてのウェブサイトへのアクセスに加え、ストレージ、タブ、コンテキストメニュー、スクリプトが表示されています。リポジトリのLICENSEファイルはBSD-3-Clauseですが、package.jsonとFirefoxのページはGPL-3.0としており、違いは解消されていません。拡張機能は無料で、公式サイトは寄付を呼びかけています。',
         ],
       },
@@ -1632,7 +1758,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             'メリット': '内蔵のオフライン翻訳',
             '実際の使い勝手': 'ページやテキストを端末上で、接続がなくても翻訳できます。',
-            '制限・注意点': '任意選択で、既定はGoogle翻訳です。オフラインの対応言語と品質は未確認です。',
+            '制限・注意点': '任意設定。既定はGoogle翻訳で、ソースが挙げるオフライン対応言語は11のみです。',
           },
           {
             'メリット': '翻訳エンジンを選べる',
@@ -1655,9 +1781,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '制限・注意点': '同期機能の説明は見つかりませんでした。',
           },
           {
-            'メリット': '活発な開発',
-            '実際の使い勝手': 'バージョン7.1.0は2026年8月7日に公開されました。',
-            '制限・注意点': 'テレメトリが追加され、リリースノートによると内蔵のMicrosoft翻訳は動作しなくなりました。',
+            'メリット': '公開されたコードとリリース',
+            '実際の使い勝手': 'バージョン7.1.0は2026年8月7日に公開され、既定の翻訳が変わりました。',
+            '制限・注意点': '2026年9月4日以降メインブランチに変更がありません。7.1.0でテレメトリが加わり、Microsoft翻訳は動きません。',
           },
         ],
       },
@@ -1715,9 +1841,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Linguistが向いていない人',
         items: [
           '**最初からローカル処理を求める人。**インストール直後はGoogle翻訳を使います。',
-          '**テレメトリを一切望まない人。**7.1.0で追加され、リリースノートにはオフにする設定が見つかりませんでした。',
+          '**テレメトリを一切望まない人。** 7.1.0で追加され、設定画面のコードに停止用のスイッチは見つかりませんでした。',
           '**画像内の文字を翻訳したい人。**公式サイトは非対応としています。',
           '**他のブラウザを使う人。**ChromeとFirefox以外では、開発者モードでの手動インストールが必要です。',
+          '**日本語・中国語・韓国語・アラビア語をオフラインで翻訳したい人。** これらは内蔵翻訳の対応言語一覧にありません。',
         ],
       },
       faq: {
@@ -1744,13 +1871,29 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'Linguistは誰が作っていますか？',
             a: 'コードはGitHub組織translate-toolsにあり、LICENSEファイルはRobert Vitonsky、ドキュメントのフッターはPrimeBitsを挙げています。',
           },
+          {
+            q: 'オフライン翻訳はどの言語に対応していますか？',
+            a: 'バージョン7.1.0のソースコードがBergamot用に挙げるのは11言語です：英語、フランス語、ドイツ語、スペイン語、イタリア語、ポルトガル語、ロシア語、チェコ語、エストニア語、ブルガリア語、ウクライナ語。日本語はありません。READMEの130言語は、他の翻訳サービスを含む拡張全体の数です。',
+          },
+          {
+            q: 'ChromeとFirefoxのLinguist拡張はどのバージョンですか？',
+            a: 'Chrome ウェブストアは7.1.0、Firefox Add-onsは7.0.5です。[未解決のIssue](https://github.com/translate-tools/linguist/issues/620)によると、Mozillaの審査でテレメトリの同意画面が求められました。',
+          },
+          {
+            q: 'Linguistのテレメトリは停止できますか？',
+            a: 'PromptQuorumはリポジトリの設定画面のコードに停止用のスイッチを見つけられませんでした。未マージのプルリクエストには、現状では任意にできないと書かれています。',
+          },
+          {
+            q: 'LinguistでYandex翻訳は使えますか？',
+            a: 'はい。サイトはYandexを内蔵サービスに挙げており、7.0.5のリリースノートにはその修正が記載されています。クラウドサービスなので、テキストはYandexに送られます。',
+          },
         ],
       },
       verdict: {
         id: 'verdict',
         title: '結論',
         content: [
-          'ChromeやFirefoxで外国語サイトを読み、テキストをクラウドに送るか、端末上のBergamotで処理するか、自分で動かすサーバーに送るかを自分で決められる、無料のオープンソース翻訳を求めるなら、Linguistは適しています。バージョン7.1.0は新しく、オフラインの手順も文書化されています。',
+          'ChromeやFirefoxで外国語サイトを読み、テキストをクラウドに送るか、端末上のBergamotで処理するか、自分で動かすサーバーに送るかを自分で決められる、無料のオープンソース翻訳を求めるなら、Linguistは適しています。バージョン7.1.0ではオフラインの手順が文書化されていますが、2026年9月4日以降メインブランチにコードの追加はありません。',
           '注意点は既定の設定とデータです。インストール直後はGoogleを使い、サイトがユーザーデータを収集しないと述べる一方で7.1.0でテレメトリが追加され、ライセンスファイルの記載も食い違っています。プライベートなテキストに使う前に、翻訳モジュールを切り替えてください。',
         ],
       },
@@ -1763,6 +1906,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[GitHubリポジトリ](https://github.com/translate-tools/linguist) — README、LICENSEファイル、ソースコード。',
           '[GitHub Releases](https://github.com/translate-tools/linguist/releases) — パッケージとバージョン7.1.0のリリースノート。',
           '[Firefoxアドオンのページ](https://addons.mozilla.org/addon/linguist-translator/) — 掲載バージョン、権限、ライセンス。',
+          '[Chrome ウェブストアの掲載](https://chromewebstore.google.com/detail/gbefmodhlophhakmoecijeppjblibmie) — バージョン、ユーザー数、評価、データに関する申告。',
+          '[GitHubのIssue](https://github.com/translate-tools/linguist/issues) — ChromiumでのBergamotとFirefox同意画面に関する未解決の報告。',
         ],
       },
       relatedReading: {
@@ -1781,7 +1926,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-11-13',
-    dateModified: '2026-11-13',
+    dateModified: '2026-12-13',
     next_refresh_due: '2027-05-13',
     theme: 'Productivity & Knowledge Tools',
     heroImage: '/images/linguister-review-hero-zh.webp',
@@ -1809,7 +1954,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Firefox',
       'NVIDIA GPU（可选，用于本地LibreTranslate服务器）',
     ],
-    leadAnswerBlock: '**Linguist是一款适用于Chrome和Firefox的免费开源翻译扩展，只有在你主动选择时才在本地运行：**内置的Bergamot翻译器在你的设备上运行，而开箱即用的翻译器是Google的免费服务。它适合阅读外语网站、并愿意修改一项设置的读者。',
+    leadAnswerBlock: '**⚠️ 警告：Linguist自2026年9月4日以来没有更新（最新版本7.1.0），可能已无人维护——依赖它之前请先确认它在你的环境中可用。****Linguist是一款适用于Chrome和Firefox的免费开源翻译扩展，只有在你主动选择时才在本地运行：**内置的Bergamot翻译器在你的设备上运行，而开箱即用的翻译器是Google的免费服务。它适合阅读外语网站、并愿意修改一项设置的读者。',
     quickAnswerTop: {
       zh: {
         question: 'Linguist会在我的设备上翻译吗？',
@@ -1819,9 +1964,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '可朗读原文和译文，并保存历史记录和个人词典；官网称词典可离线使用。',
           '自定义翻译器可接入ChatGPT、DeepL、DeepSeek、Gemini等云服务，或Ollama、LibreTranslate等本地服务。',
           '不提供图片内文字的翻译，这是开发者的有意选择。',
-          'Chrome和Firefox可从应用商店安装；其他浏览器需从GitHub Releases手动安装。',
+          'Chrome应用商店提供7.1.0版，Firefox附加组件商店提供7.0.5版；其他浏览器需从GitHub Releases手动安装。',
         ],
-        updatedDate: '2026-11-13',
+        updatedDate: '2026-12-13',
       },
     },
     toc: [
@@ -1909,8 +2054,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '本地说法：Bergamot离线翻译器已内置且需手动选择；本地服务器通过自定义翻译模块接入；任何云端选项都会把文本发送出去。',
           '许可证与开发者：开源，据LICENSE文件由Robert Vitonsky开发，代码位于GitHub组织translate-tools。',
           '价格：官网称免费，并呼吁捐赠。',
-          '维护：7.1.0版本于2026年8月7日发布，主分支最近一次更新是2026年9月4日，项目仍在开发。',
-          '不足：不支持图片翻译；官网称不收集用户数据，7.1.0却新增了遥测；Firefox页面显示的是较旧版本。',
+          '维护情况：7.1.0版于2026年8月7日发布，主分支最新一次改动是2026年9月4日，距今已超过三个月。',
+          '不足：内置离线翻译器只列出11种语言，7.1.0加入了遥测，Firefox附加组件商店仍是7.0.5。',
         ],
       },
       getItLinguist: {
@@ -1949,7 +2094,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '获取方式': '[github.com/translate-tools/linguist](https://github.com/translate-tools/linguist) — 开源',
           },
         ],
-        note: 'PromptQuorum在官网上没有找到单独的隐私政策页面。2026年11月13日检查时，Firefox页面显示的是7.0.5版本，因此商店版本可能落后于GitHub发布版本。 关于Android，README介绍了通过Firefox Nightly和自定义附加组件集合安装。',
+        note: 'PromptQuorum在网站上没有找到单独的隐私政策页面。Firefox附加组件商店列出的是7.0.5版，落后于GitHub和Chrome应用商店的7.1.0版。在Android上，README介绍的是使用自定义附加组件合集的Firefox Nightly，或支持扩展的Chromium浏览器。',
       },
       atAGlance: {
         id: 'at-a-glance',
@@ -1990,6 +2135,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             '属性': '遥测',
             Linguist: '7.1.0新增；开发者称不含个人数据或文本',
+          },
+          {
+            '属性': '离线语言',
+            'Linguist': 'Bergamot源码列出11种：EN、FR、DE、ES、IT、PT、RU、CS、ET、BG、UK',
+          },
+          {
+            '属性': '商店版本',
+            'Linguist': 'Chrome应用商店 7.1.0；Firefox附加组件 7.0.5',
+          },
+          {
+            '属性': 'Chrome应用商店页面',
+            'Linguist': '200,000名用户；382个评分，4.3分',
+          },
+          {
+            '属性': '最后一次代码改动',
+            'Linguist': '2026年9月4日',
           },
         ],
         note: '官网上没有提到的内容意味着未知，而不是不支持。',
@@ -2047,9 +2208,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'translators-offline',
         title: '翻译器与离线模式',
         content: [
-          '**离线翻译器是Bergamot，自5.0版本起内置。**文档称在偏好设置页面把它选为翻译模块，官网称此后翻译在设备上进行，无需联网。README提到了browsermt的Bergamot项目。PromptQuorum没有核实它支持哪些语言对，也没有比较其质量与云服务的差异。',
+          '**离线翻译器是Bergamot，自5.0版本起内置。**文档称在偏好设置页面把它选为翻译模块，官网称此后翻译在设备上进行，无需联网。README提到了browsermt的Bergamot项目。7.1.0版源代码为它列出11种语言：英语、法语、德语、西班牙语、意大利语、葡萄牙语、俄语、捷克语、爱沙尼亚语、保加利亚语和乌克兰语；不包括日语、中文、韩语和阿拉伯语。代码从bergamot.s3.amazonaws.com获取模型列表和模型文件，并将文件保存在浏览器中，因此首次使用请保持联网。PromptQuorum没有测试离线质量，也没有测试断网启动。',
           '**第二条路是本地服务器。**自定义翻译模块可把Linguist连接到你部署的任何服务。指南以Docker中的LibreTranslate为例，模型在首次启动时下载，NVIDIA GPU为可选；官网还提到了Ollama。ChatGPT、DeepL、DeepSeek和Gemini等云服务以同样方式接入，并会收到文本。',
           '**默认行为。**据7.1.0发布说明，默认是Google的免费翻译器，当首选翻译器不可用时会自动切换到另一个；发布说明称，使用Bergamot或自定义服务的用户不会启用这种切换。扩展本身没有标明内存或GPU要求。',
+          '**Chromium上的已知问题。** 一个[未关闭的Issue](https://github.com/translate-tools/linguist/issues/623)报告称，7.1.0版用Bergamot翻译网页时，在包括Chrome在内的Chromium浏览器上会因消息大小错误而卡住；据称Firefox不受影响。维护者于2026年10月19日回复，询问复现步骤。PromptQuorum没有测试过。如果遇到，可改用其他翻译模块或本地服务器；云端模块会把文本发送出去。',
         ],
       },
       privacy: {
@@ -2057,7 +2219,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '隐私、许可与费用',
         content: [
           '**哪些内容离开你的设备，取决于你选择的翻译器。**使用云端翻译器（包括默认翻译器）时，网页或所选内容的文本会发送给该服务商。使用Bergamot或你自己运行的服务器时，官网称文本留在你的设备或网络内。',
-          '**遥测是随7.1.0版本加入的。**发布说明称它收集基本的交互事件和翻译器错误，并且“不收集任何个人数据或文本”。仓库中的源代码会把页面翻译变更、设置更新等事件名称、保存在扩展中的随机ID、浏览器语言和用户代理发送到events.vitonsky.net的服务器。官网和README仍称扩展不收集用户数据，这两种说法并不一致。PromptQuorum在发布说明中没有找到关闭开关，也没有在应用内查找。',
+          '**遥测是随7.1.0版本加入的。**发布说明称它收集基本的交互事件和翻译器错误，并且“不收集任何个人数据或文本”。仓库中的源代码会把页面翻译变更、设置更新等事件名称、保存在扩展中的随机ID、浏览器语言和用户代理发送到events.vitonsky.net的服务器。官网和README仍称扩展不收集用户数据，这两种说法并不一致。仓库中的设置页代码没有关闭它的开关，一个为Firefox添加同意界面的[未合并拉取请求](https://github.com/translate-tools/linguist/pull/621)称目前无法将遥测设为可选。Chrome应用商店页面写明开发者不会收集或使用你的数据。',
           '**权限、许可证与费用。**7.0.5版本的Firefox页面显示可访问所有网站（网页翻译所需），以及存储、标签页、右键菜单和脚本权限。仓库的LICENSE文件是BSD-3-Clause，而package.json和Firefox页面写的是GPL-3.0，差异尚未厘清。扩展免费，官网呼吁捐赠。',
         ],
       },
@@ -2074,7 +2236,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             '优势': '内置离线翻译器',
             '实际使用中的意义': '网页和文本可在设备上翻译，即使没有网络。',
-            '局限 / 注意事项': '需手动选择，默认是Google翻译器；离线语言覆盖范围和质量未核实。',
+            '局限 / 注意事项': '需手动开启；默认是Google翻译器，源码只列出11种离线语言。',
           },
           {
             '优势': '可自选翻译后端',
@@ -2097,9 +2259,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '局限 / 注意事项': 'PromptQuorum没有找到同步功能的说明。',
           },
           {
-            '优势': '开发活跃',
-            '实际使用中的意义': '7.1.0版本于2026年8月7日发布。',
-            '局限 / 注意事项': '它新增了遥测，据发布说明，其中的Microsoft翻译器已无法使用。',
+            '优势': '公开的代码和版本',
+            '实际使用中的意义': '7.1.0版于2026年8月7日发布，更换了默认翻译器。',
+            '局限 / 注意事项': '自2026年9月4日以来主分支无改动；7.1.0加入遥测，其中的Microsoft翻译器已失效。',
           },
         ],
       },
@@ -2157,9 +2319,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '不适合使用Linguist的人',
         items: [
           '**希望开箱即用就在本地处理的人。**刚安装时使用的是Google翻译器。',
-          '**完全不想要遥测的人。**7.1.0新增了遥测，发布说明中未找到关闭开关。',
+          '**完全不接受遥测的人。** 7.1.0版加入了遥测，设置页代码中没有找到关闭开关。',
           '**需要翻译图片内文字的人。**官网称不支持。',
           '**使用其他浏览器的用户。**在Chrome和Firefox之外，需要在开发者模式下手动安装。',
+          '**需要离线翻译日语、中文、韩语或阿拉伯语的人。** 这些语言不在内置翻译器的列表中。',
         ],
       },
       faq: {
@@ -2186,13 +2349,29 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: '谁在开发Linguist？',
             a: '代码位于GitHub组织translate-tools；LICENSE文件署名Robert Vitonsky，文档页脚署名PrimeBits。',
           },
+          {
+            q: '离线翻译器支持哪些语言？',
+            a: '7.1.0版源代码为Bergamot列出11种：英语、法语、德语、西班牙语、意大利语、葡萄牙语、俄语、捷克语、爱沙尼亚语、保加利亚语和乌克兰语，不含中文。README中的130种语言指的是包含其他翻译服务的整个扩展。',
+          },
+          {
+            q: 'Chrome和Firefox上的Linguist扩展是哪个版本？',
+            a: 'Chrome应用商店为7.1.0，Firefox附加组件商店为7.0.5。一个[未关闭的Issue](https://github.com/translate-tools/linguist/issues/620)显示，Mozilla的审核要求为遥测添加同意界面。',
+          },
+          {
+            q: '可以关闭Linguist的遥测吗？',
+            a: 'PromptQuorum在仓库的设置页代码中没有找到关闭开关。一个未合并的拉取请求称目前无法将遥测设为可选。',
+          },
+          {
+            q: 'Linguist能使用Yandex翻译吗？',
+            a: '可以，网站将Yandex列为内置服务，7.0.5版发布说明记录了对它的修复。它是云服务，文本会发送给Yandex。',
+          },
         ],
       },
       verdict: {
         id: 'verdict',
         title: '结论',
         content: [
-          '如果你在Chrome或Firefox中阅读外语网站，并希望有一款免费开源的翻译器，由你决定文本发送给云服务、通过设备上的Bergamot处理，还是发送到你自己运行的服务器，Linguist是合适的选择。7.1.0版本较新，离线方案也有文档说明。',
+          '如果你在Chrome或Firefox中阅读外语网站，并希望有一款免费开源的翻译器，由你决定文本发送给云服务、通过设备上的Bergamot处理，还是发送到你自己运行的服务器，Linguist是合适的选择。7.1.0版的离线用法有文档说明，但自2026年9月4日以来主分支没有任何代码更新。',
           '需要注意的是默认设置和数据：刚安装时使用Google，7.1.0新增了遥测，而官网称不收集用户数据，许可证文件的说法也不一致。在用它处理隐私文本之前，请先切换翻译模块。',
         ],
       },
@@ -2205,6 +2384,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[GitHub仓库](https://github.com/translate-tools/linguist) — README、LICENSE文件和源代码。',
           '[GitHub Releases](https://github.com/translate-tools/linguist/releases) — 安装包和7.1.0版本发布说明。',
           '[Firefox附加组件页面](https://addons.mozilla.org/addon/linguist-translator/) — 所列版本、权限和许可证。',
+          '[Chrome应用商店页面](https://chromewebstore.google.com/detail/gbefmodhlophhakmoecijeppjblibmie) — 版本、用户数、评分和数据声明。',
+          '[GitHub Issues](https://github.com/translate-tools/linguist/issues) — 关于Chromium上Bergamot和Firefox同意界面的未关闭报告。',
         ],
       },
       relatedReading: {
@@ -2223,7 +2404,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-11-13',
-    dateModified: '2026-11-13',
+    dateModified: '2026-12-13',
     next_refresh_due: '2027-05-13',
     theme: 'Productivity & Knowledge Tools',
     heroImage: '/images/linguister-review-hero-es.webp',
@@ -2251,7 +2432,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Firefox',
       'GPU NVIDIA (opcional, para un servidor LibreTranslate local)',
     ],
-    leadAnswerBlock: '**Linguist es una extensión de traducción gratuita y de código abierto para Chrome y Firefox que solo es local si tú lo eliges:** el traductor Bergamot integrado se ejecuta en tu dispositivo, mientras que el traductor activo desde la instalación es un servicio gratuito de Google. Encaja con quienes leen sitios en otros idiomas y están dispuestos a cambiar un ajuste.',
+    leadAnswerBlock: '**⚠️ Advertencia: Linguist no recibe actualizaciones desde el 4 de septiembre de 2026 (última versión 7.1.0) y puede que ya no tenga mantenimiento; comprueba que te funciona antes de depender de ella.** **Linguist es una extensión de traducción gratuita y de código abierto para Chrome y Firefox que solo es local si tú lo eliges:** el traductor Bergamot integrado se ejecuta en tu dispositivo, mientras que el traductor activo desde la instalación es un servicio gratuito de Google. Encaja con quienes leen sitios en otros idiomas y están dispuestos a cambiar un ajuste.',
     quickAnswerTop: {
       es: {
         question: '¿Linguist traduce en mi dispositivo?',
@@ -2261,9 +2442,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Lee en voz alta el original y la traducción y guarda un historial y un diccionario personal que, según el sitio, funciona sin conexión.',
           'Los traductores personalizados conectan servicios en la nube como ChatGPT, DeepL, DeepSeek y Gemini, o locales como Ollama y LibreTranslate.',
           'No ofrece traducción de imágenes, por decisión de sus autores.',
-          'Chrome y Firefox desde las tiendas; otros navegadores mediante instalación manual desde GitHub Releases.',
+          'Chrome Web Store ofrece la versión 7.1.0 y Firefox Add-ons la 7.0.5; otros navegadores requieren instalación manual desde GitHub Releases.',
         ],
-        updatedDate: '2026-11-13',
+        updatedDate: '2026-12-13',
       },
     },
     toc: [
@@ -2351,8 +2532,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Afirmación local: el traductor sin conexión Bergamot viene integrado y es opcional; los servidores locales se conectan con módulos de traductor personalizados; cualquier opción en la nube envía el texto fuera.',
           'Licencia y autor: código abierto, desarrollado por Robert Vitonsky según el archivo LICENSE, con el código en la organización de GitHub translate-tools.',
           'Precio: gratis según el sitio, que pide donaciones.',
-          'Mantenimiento: la versión 7.1.0 salió el 7 de agosto de 2026 y la rama principal se actualizó por última vez el 4 de septiembre de 2026, así que el proyecto sigue en desarrollo.',
-          'Carencias: sin traducción de imágenes, telemetría añadida en 7.1.0 aunque el sitio dice no recopilar datos de usuario, y una ficha de Firefox que mostraba una versión anterior.',
+          'Mantenimiento: la versión 7.1.0 salió el 7 de agosto de 2026 y el cambio más reciente de la rama principal es del 4 de septiembre de 2026, hace más de tres meses.',
+          'Carencias: el traductor sin conexión integrado solo lista 11 idiomas, la telemetría llegó con la 7.1.0 y Firefox Add-ons sigue ofreciendo la 7.0.5.',
         ],
       },
       getItLinguist: {
@@ -2391,7 +2572,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Dónde conseguirla': '[github.com/translate-tools/linguist](https://github.com/translate-tools/linguist) — código abierto',
           },
         ],
-        note: 'PromptQuorum no encontró una página de política de privacidad aparte en el sitio. La ficha de Firefox mostraba la versión 7.0.5 al comprobarla el 13 de noviembre de 2026, así que la versión de una tienda puede ir por detrás de la de GitHub. En Android, el README describe Firefox Nightly con una colección de complementos personalizada.',
+        note: 'PromptQuorum no encontró en el sitio una página aparte de política de privacidad. Firefox Add-ons muestra la versión 7.0.5, por detrás de la 7.1.0 publicada en GitHub y en Chrome Web Store. En Android, el README describe Firefox Nightly con una colección de complementos propia, o un navegador Chromium que admita extensiones.',
       },
       atAGlance: {
         id: 'at-a-glance',
@@ -2432,6 +2613,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             Atributo: 'Telemetría',
             Linguist: 'Añadida en 7.1.0; según el autor, sin datos personales ni textos',
+          },
+          {
+            'Atributo': 'Idiomas sin conexión',
+            'Linguist': '11 en el código de Bergamot: EN, FR, DE, ES, IT, PT, RU, CS, ET, BG, UK',
+          },
+          {
+            'Atributo': 'Versiones en las tiendas',
+            'Linguist': 'Chrome Web Store 7.1.0; Firefox Add-ons 7.0.5',
+          },
+          {
+            'Atributo': 'Ficha de Chrome Web Store',
+            'Linguist': '200.000 usuarios; 4,3 con 382 valoraciones',
+          },
+          {
+            'Atributo': 'Último cambio de código',
+            'Linguist': '4 de septiembre de 2026',
           },
         ],
         note: 'Un dato que falta en el sitio significa desconocido, no no compatible.',
@@ -2489,9 +2686,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'translators-offline',
         title: 'Traductores y modo sin conexión',
         content: [
-          '**El traductor sin conexión es Bergamot, integrado desde la versión 5.0.** Según la documentación, se elige como módulo de traducción en la página de preferencias, y según el sitio la traducción se hace entonces en el dispositivo y funciona sin conexión. El README nombra el proyecto Bergamot de browsermt. PromptQuorum no comprobó qué pares de idiomas cubre ni cómo se compara su calidad con la de los servicios en la nube.',
+          '**El traductor sin conexión es Bergamot, integrado desde la versión 5.0.** Según la documentación, se elige como módulo de traducción en la página de preferencias, y según el sitio la traducción se hace entonces en el dispositivo y funciona sin conexión. El README nombra el proyecto Bergamot de browsermt. El código fuente de la versión 7.1.0 lista 11 idiomas para él: inglés, francés, alemán, español, italiano, portugués, ruso, checo, estonio, búlgaro y ucraniano; el japonés, el chino, el coreano y el árabe no figuran. El código descarga la lista y los archivos de los modelos desde bergamot.s3.amazonaws.com y guarda los archivos en el navegador, así que haz el primer uso con conexión. PromptQuorum no ha probado la calidad sin conexión ni un arranque sin red.',
           '**Los servidores locales son la segunda vía.** Un módulo de traductor personalizado conecta Linguist con cualquier servicio que despliegues. La guía muestra LibreTranslate en Docker, donde los modelos se descargan en el primer inicio y una GPU NVIDIA es opcional, y el sitio nombra Ollama. Servicios en la nube como ChatGPT, DeepL, DeepSeek y Gemini se conectan igual y reciben el texto.',
           '**Comportamiento por defecto.** Según las notas de la versión 7.1.0, el predeterminado es un traductor gratuito de Google con cambio automático a otro traductor cuando el preferido falla; las notas dicen que ese cambio no se activa para quienes usan Bergamot o un servicio personalizado. No se indica ningún requisito de RAM ni de GPU para la propia extensión.',
+          '**Problema conocido en Chromium.** Una [incidencia abierta](https://github.com/translate-tools/linguist/issues/623) informa de que la traducción de páginas con Bergamot en la versión 7.1.0 se queda bloqueada en navegadores Chromium, Chrome incluido, con un error de tamaño de mensaje; Firefox se describe como no afectado. El responsable respondió el 19 de octubre de 2026 pidiendo los pasos para reproducirlo. PromptQuorum no lo ha probado. Si te ocurre, quedan otro módulo de traducción o un servidor local; un módulo en la nube envía el texto fuera.',
         ],
       },
       privacy: {
@@ -2499,7 +2697,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Privacidad, licencia y coste',
         content: [
           '**Lo que sale de tu equipo depende del traductor que elijas.** Con un traductor en la nube, incluido el predeterminado, el texto de la página o de la selección va a ese proveedor. Con Bergamot o un servidor que tú ejecutas, el sitio dice que el texto se queda en tu dispositivo o tu red.',
-          '**La telemetría llegó con la versión 7.1.0.** Según las notas de versión, recoge eventos básicos de interacción y errores de traductor y «no recopila datos personales ni textos». El código fuente del repositorio envía nombres de eventos como page translation changed o settings updated, un identificador aleatorio guardado en la extensión, el idioma del navegador y el agente de usuario a un servidor en events.vitonsky.net. El sitio y el README siguen diciendo que la extensión no recopila datos de usuario, y ambas afirmaciones no están conciliadas. PromptQuorum no encontró ningún interruptor en las notas de versión y no lo buscó en la aplicación.',
+          '**La telemetría llegó con la versión 7.1.0.** Según las notas de versión, recoge eventos básicos de interacción y errores de traductor y «no recopila datos personales ni textos». El código fuente del repositorio envía nombres de eventos como page translation changed o settings updated, un identificador aleatorio guardado en la extensión, el idioma del navegador y el agente de usuario a un servidor en events.vitonsky.net. El sitio y el README siguen diciendo que la extensión no recopila datos de usuario, y ambas afirmaciones no están conciliadas. El código de preferencias del repositorio no contiene ningún interruptor para ella, y una [pull request abierta](https://github.com/translate-tools/linguist/pull/621) sobre una pantalla de consentimiento para Firefox dice que por ahora la telemetría no puede hacerse opcional. La ficha de Chrome Web Store declara que el desarrollador no recopilará ni usará tus datos.',
           '**Permisos, licencia y coste.** La ficha de Firefox de la versión 7.0.5 muestra acceso a todos los sitios web, que la traducción de páginas necesita, además de almacenamiento, pestañas, menús contextuales y scripts. El archivo LICENSE del repositorio es BSD-3-Clause mientras que package.json y la ficha de Firefox dicen GPL-3.0; la diferencia no está resuelta. La extensión es gratuita y el sitio pide donaciones.',
         ],
       },
@@ -2516,7 +2714,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             Ventaja: 'Traductor sin conexión integrado',
             'Qué significa en el uso real': 'Páginas y texto pueden traducirse en el dispositivo, incluso sin conexión.',
-            'Limitación / advertencia': 'Opcional; el predeterminado es un traductor de Google, y la cobertura de idiomas y la calidad sin conexión no se comprobaron.',
+            'Limitación / advertencia': 'Opcional; el predeterminado es un traductor de Google y el código solo lista 11 idiomas sin conexión.',
           },
           {
             Ventaja: 'Elección del servicio de traducción',
@@ -2539,9 +2737,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Limitación / advertencia': 'PromptQuorum no encontró ninguna sincronización descrita.',
           },
           {
-            Ventaja: 'Desarrollo activo',
-            'Qué significa en el uso real': 'La versión 7.1.0 salió el 7 de agosto de 2026.',
-            'Limitación / advertencia': 'Añadió telemetría, y según las notas de versión su traductor de Microsoft ya no funciona.',
+            Ventaja: 'Código y versiones públicos',
+            'Qué significa en el uso real': 'La versión 7.1.0 salió el 7 de agosto de 2026 con un nuevo traductor predeterminado.',
+            'Limitación / advertencia': 'Sin cambios en la rama principal desde el 4 de septiembre de 2026; la 7.1.0 añadió telemetría y su traductor de Microsoft ya no funciona.',
           },
         ],
       },
@@ -2599,9 +2797,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Quién no debería usar Linguist',
         items: [
           '**Quien quiera procesamiento local desde el principio.** Una instalación nueva usa un traductor de Google.',
-          '**Quien no quiera ninguna telemetría.** La versión 7.1.0 la añadió y en las notas no se encontró ningún interruptor.',
+          '**Quien no quiera ninguna telemetría.** La versión 7.1.0 la añadió y no se encontró ningún interruptor en el código de preferencias.',
           '**Quien necesite traducir texto dentro de imágenes.** El sitio dice que no es compatible.',
           '**Usuarios de otros navegadores.** Fuera de Chrome y Firefox hace falta una instalación manual en modo desarrollador.',
+          '**Quien necesite japonés, chino, coreano o árabe sin conexión.** Esos idiomas no están en la lista del traductor integrado.',
         ],
       },
       faq: {
@@ -2628,13 +2827,29 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: '¿Quién hace Linguist?',
             a: 'El código está en la organización de GitHub translate-tools; el archivo LICENSE nombra a Robert Vitonsky y el pie de la documentación nombra a PrimeBits.',
           },
+          {
+            q: '¿Qué idiomas admite el traductor sin conexión?',
+            a: 'El código fuente de la versión 7.1.0 lista 11 para Bergamot: inglés, francés, alemán, español, italiano, portugués, ruso, checo, estonio, búlgaro y ucraniano. Los 130 idiomas del README se refieren a la extensión con sus demás servicios de traducción.',
+          },
+          {
+            q: '¿Qué versión de la extensión Linguist ofrecen Chrome y Firefox?',
+            a: 'Chrome Web Store ofrece la 7.1.0 y Firefox Add-ons la 7.0.5. Una [incidencia abierta](https://github.com/translate-tools/linguist/issues/620) indica que la revisión de Mozilla pidió una pantalla de consentimiento para la telemetría.',
+          },
+          {
+            q: '¿Se puede desactivar la telemetría de Linguist?',
+            a: 'PromptQuorum no encontró ningún interruptor en el código de preferencias del repositorio. Una pull request abierta dice que por ahora la telemetría no puede hacerse opcional.',
+          },
+          {
+            q: '¿Linguist puede usar Yandex Translate como traductor de páginas web?',
+            a: 'Sí, el sitio cita Yandex entre los servicios integrados y las notas de la versión 7.0.5 recogen una corrección para él. Es un servicio en la nube, así que el texto se envía a Yandex.',
+          },
         ],
       },
       verdict: {
         id: 'verdict',
         title: 'Veredicto',
         content: [
-          'Linguist encaja si lees sitios en otros idiomas en Chrome o Firefox y quieres un traductor gratuito y de código abierto donde decides si el texto va a un servicio en la nube, pasa por Bergamot en tu dispositivo o va a un servidor que ejecutas tú. La versión 7.1.0 es reciente y la vía sin conexión está documentada.',
+          'Linguist encaja si lees sitios en otros idiomas en Chrome o Firefox y quieres un traductor gratuito y de código abierto donde decides si el texto va a un servicio en la nube, pasa por Bergamot en tu dispositivo o va a un servidor que ejecutas tú. La versión 7.1.0 documenta la vía sin conexión, pero no ha llegado código a la rama principal desde el 4 de septiembre de 2026.',
           'Las reservas son el valor predeterminado y los datos: una instalación nueva usa Google, la telemetría llegó con 7.1.0 junto a un sitio que dice no recopilar datos de usuario, y los archivos de licencia se contradicen. Cambia el módulo de traducción antes de fiarte de ella para texto privado.',
         ],
       },
@@ -2647,6 +2862,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Repositorio de GitHub](https://github.com/translate-tools/linguist) — README, archivo LICENSE y código fuente.',
           '[GitHub Releases](https://github.com/translate-tools/linguist/releases) — paquetes y notas de la versión 7.1.0.',
           '[Ficha de complementos de Firefox](https://addons.mozilla.org/addon/linguist-translator/) — versión listada, permisos y licencia.',
+          '[Ficha de Chrome Web Store](https://chromewebstore.google.com/detail/gbefmodhlophhakmoecijeppjblibmie) — versión, usuarios, valoración y declaración sobre datos.',
+          '[Incidencias de GitHub](https://github.com/translate-tools/linguist/issues) — los avisos abiertos sobre Bergamot en Chromium y la pantalla de consentimiento de Firefox.',
         ],
       },
       relatedReading: {
@@ -2665,7 +2882,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-11-13',
-    dateModified: '2026-11-13',
+    dateModified: '2026-12-13',
     next_refresh_due: '2027-05-13',
     theme: 'Productivity & Knowledge Tools',
     heroImage: '/images/linguister-review-hero-pt.webp',
@@ -2693,7 +2910,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Firefox',
       'GPU NVIDIA (opcional, para um servidor LibreTranslate local)',
     ],
-    leadAnswerBlock: '**O Linguist é uma extensão de tradução gratuita e de código aberto para Chrome e Firefox que só é local quando você escolhe:** o tradutor Bergamot integrado roda no seu dispositivo, enquanto o tradutor ativo logo após a instalação é um serviço gratuito do Google. Serve a quem lê sites em outros idiomas e aceita mudar uma configuração.',
+    leadAnswerBlock: '**⚠️ Aviso: o Linguist não recebe atualizações desde 4 de setembro de 2026 (última versão 7.1.0) e pode não ter mais manutenção — verifique se ele funciona para você antes de depender dele.** **O Linguist é uma extensão de tradução gratuita e de código aberto para Chrome e Firefox que só é local quando você escolhe:** o tradutor Bergamot integrado roda no seu dispositivo, enquanto o tradutor ativo logo após a instalação é um serviço gratuito do Google. Serve a quem lê sites em outros idiomas e aceita mudar uma configuração.',
     quickAnswerTop: {
       pt: {
         question: 'O Linguist traduz no meu dispositivo?',
@@ -2703,9 +2920,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Lê em voz alta o original e a tradução e mantém um histórico e um dicionário pessoal que, segundo o site, funciona offline.',
           'Tradutores personalizados conectam serviços na nuvem como ChatGPT, DeepL, DeepSeek e Gemini, ou locais como Ollama e LibreTranslate.',
           'Não oferece tradução de imagens, por escolha dos próprios autores.',
-          'Chrome e Firefox pelas lojas; outros navegadores por instalação manual a partir do GitHub Releases.',
+          'A Chrome Web Store oferece a versão 7.1.0 e o Firefox Add-ons a 7.0.5; outros navegadores exigem instalação manual pelo GitHub Releases.',
         ],
-        updatedDate: '2026-11-13',
+        updatedDate: '2026-12-13',
       },
     },
     toc: [
@@ -2793,8 +3010,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Afirmação local: o tradutor offline Bergamot vem integrado e é opcional; servidores locais se conectam por módulos de tradutor personalizados; qualquer escolha na nuvem envia o texto para fora.',
           'Licença e autor: código aberto, desenvolvido por Robert Vitonsky segundo o arquivo LICENSE, com o código na organização do GitHub translate-tools.',
           'Preço: gratuito segundo o site, que pede doações.',
-          'Manutenção: a versão 7.1.0 saiu em 7 de agosto de 2026 e o ramo principal foi atualizado pela última vez em 4 de setembro de 2026, então o projeto continua em desenvolvimento.',
-          'Lacunas: sem tradução de imagens, telemetria adicionada na 7.1.0 embora o site diga não coletar dados de usuários, e uma página do Firefox que mostrava uma versão mais antiga.',
+          'Manutenção: a versão 7.1.0 saiu em 7 de agosto de 2026, e a mudança mais recente no branch principal é de 4 de setembro de 2026, há mais de três meses.',
+          'Lacunas: o tradutor offline integrado lista apenas 11 idiomas, a telemetria chegou na 7.1.0 e o Firefox Add-ons ainda oferece a 7.0.5.',
         ],
       },
       getItLinguist: {
@@ -2833,7 +3050,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Onde obter': '[github.com/translate-tools/linguist](https://github.com/translate-tools/linguist) — código aberto',
           },
         ],
-        note: 'O PromptQuorum não encontrou uma página de política de privacidade separada no site. A página do Firefox mostrava a versão 7.0.5 na verificação de 13 de novembro de 2026, então a versão de uma loja pode ficar atrás da do GitHub. No Android, o README descreve o Firefox Nightly com uma coleção de extensões personalizada.',
+        note: 'A PromptQuorum não encontrou no site uma página separada de política de privacidade. O Firefox Add-ons mostra a versão 7.0.5, atrás da 7.1.0 publicada no GitHub e na Chrome Web Store. No Android, o README descreve o Firefox Nightly com uma coleção de complementos própria, ou um navegador Chromium com suporte a extensões.',
       },
       atAGlance: {
         id: 'at-a-glance',
@@ -2874,6 +3091,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             Atributo: 'Telemetria',
             Linguist: 'Adicionada na 7.1.0; segundo o autor, sem dados pessoais nem textos',
+          },
+          {
+            'Atributo': 'Idiomas offline',
+            'Linguist': '11 no código do Bergamot: EN, FR, DE, ES, IT, PT, RU, CS, ET, BG, UK',
+          },
+          {
+            'Atributo': 'Versões nas lojas',
+            'Linguist': 'Chrome Web Store 7.1.0; Firefox Add-ons 7.0.5',
+          },
+          {
+            'Atributo': 'Página na Chrome Web Store',
+            'Linguist': '200.000 usuários; 4,3 em 382 avaliações',
+          },
+          {
+            'Atributo': 'Última mudança no código',
+            'Linguist': '4 de setembro de 2026',
           },
         ],
         note: 'Uma informação ausente no site significa desconhecido, não sem suporte.',
@@ -2931,9 +3164,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'translators-offline',
         title: 'Tradutores e modo offline',
         content: [
-          '**O tradutor offline é o Bergamot, integrado desde a versão 5.0.** Segundo a documentação, você o escolhe como módulo de tradução na página de preferências, e segundo o site a tradução passa então a ocorrer no dispositivo e funciona sem conexão. O README cita o projeto Bergamot da browsermt. O PromptQuorum não verificou quais pares de idiomas ele cobre nem como sua qualidade se compara à dos serviços na nuvem.',
+          '**O tradutor offline é o Bergamot, integrado desde a versão 5.0.** Segundo a documentação, você o escolhe como módulo de tradução na página de preferências, e segundo o site a tradução passa então a ocorrer no dispositivo e funciona sem conexão. O README cita o projeto Bergamot da browsermt. O código-fonte da versão 7.1.0 lista 11 idiomas para ele: inglês, francês, alemão, espanhol, italiano, português, russo, tcheco, estoniano, búlgaro e ucraniano; japonês, chinês, coreano e árabe não estão entre eles. O código baixa a lista e os arquivos de modelos de bergamot.s3.amazonaws.com e guarda os arquivos no navegador, então faça o primeiro uso com conexão. A PromptQuorum não testou a qualidade offline nem uma inicialização sem conexão.',
           '**Servidores locais são o segundo caminho.** Um módulo de tradutor personalizado conecta o Linguist a qualquer serviço que você implante. O guia mostra o LibreTranslate no Docker, em que os modelos são baixados na primeira inicialização e uma GPU NVIDIA é opcional, e o site cita o Ollama. Serviços na nuvem como ChatGPT, DeepL, DeepSeek e Gemini se conectam do mesmo jeito e recebem o texto.',
           '**Comportamento padrão.** Segundo as notas da versão 7.1.0, o padrão é um tradutor gratuito do Google com troca automática para outro tradutor quando o preferido está fora do ar; as notas dizem que essa troca não é ativada para quem usa o Bergamot ou um serviço personalizado. Nenhum requisito de RAM ou GPU é indicado para a extensão em si.',
+          '**Problema conhecido no Chromium.** Uma [issue aberta](https://github.com/translate-tools/linguist/issues/623) relata que a tradução de páginas com Bergamot na versão 7.1.0 trava em navegadores Chromium, incluindo o Chrome, com um erro de tamanho de mensagem; o Firefox é descrito como não afetado. O mantenedor respondeu em 19 de outubro de 2026 pedindo os passos para reproduzir. A PromptQuorum não testou isso. Se acontecer, restam outro módulo de tradução ou um servidor local; um módulo em nuvem envia o texto para fora.',
         ],
       },
       privacy: {
@@ -2941,7 +3175,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Privacidade, licença e custo',
         content: [
           '**O que sai do seu computador depende do tradutor escolhido.** Com um tradutor na nuvem, inclusive o padrão, o texto da página ou da seleção vai para esse provedor. Com o Bergamot ou um servidor que você executa, o site diz que o texto fica no seu dispositivo ou na sua rede.',
-          '**A telemetria chegou com a versão 7.1.0.** Segundo as notas de versão, ela coleta eventos básicos de interação e erros de tradutores e «não coleta dados pessoais nem textos». O código-fonte no repositório envia nomes de eventos como page translation changed ou settings updated, um identificador aleatório guardado na extensão, o idioma do navegador e o user agent para um servidor em events.vitonsky.net. O site e o README ainda dizem que a extensão não coleta dados de usuários, e as duas afirmações não foram conciliadas. O PromptQuorum não encontrou um interruptor nas notas de versão e não o procurou no aplicativo.',
+          '**A telemetria chegou com a versão 7.1.0.** Segundo as notas de versão, ela coleta eventos básicos de interação e erros de tradutores e «não coleta dados pessoais nem textos». O código-fonte no repositório envia nomes de eventos como page translation changed ou settings updated, um identificador aleatório guardado na extensão, o idioma do navegador e o user agent para um servidor em events.vitonsky.net. O site e o README ainda dizem que a extensão não coleta dados de usuários, e as duas afirmações não foram conciliadas. O código de preferências do repositório não contém nenhuma opção para desativá-la, e uma [pull request aberta](https://github.com/translate-tools/linguist/pull/621) sobre uma tela de consentimento no Firefox diz que por enquanto a telemetria não pode ser tornada opcional. A página da Chrome Web Store declara que o desenvolvedor não coletará nem usará seus dados.',
           '**Permissões, licença e custo.** A página do Firefox para a versão 7.0.5 mostra acesso a todos os sites, necessário para a tradução de páginas, além de armazenamento, abas, menus de contexto e scripts. O arquivo LICENSE do repositório é BSD-3-Clause, enquanto o package.json e a página do Firefox dizem GPL-3.0; a diferença não está resolvida. A extensão é gratuita e o site pede doações.',
         ],
       },
@@ -2958,7 +3192,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             Vantagem: 'Tradutor offline integrado',
             'O que significa na prática': 'Páginas e texto podem ser traduzidos no dispositivo, mesmo sem conexão.',
-            'Limitação / ressalva': 'Opcional; o padrão é um tradutor do Google, e a cobertura de idiomas e a qualidade offline não foram verificadas.',
+            'Limitação / ressalva': 'Opcional; o padrão é um tradutor do Google, e o código lista apenas 11 idiomas offline.',
           },
           {
             Vantagem: 'Escolha do serviço de tradução',
@@ -2981,9 +3215,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Limitação / ressalva': 'O PromptQuorum não encontrou sincronização descrita.',
           },
           {
-            Vantagem: 'Desenvolvimento ativo',
-            'O que significa na prática': 'A versão 7.1.0 saiu em 7 de agosto de 2026.',
-            'Limitação / ressalva': 'Ela adicionou telemetria, e segundo as notas de versão seu tradutor da Microsoft não funciona mais.',
+            Vantagem: 'Código e versões públicos',
+            'O que significa na prática': 'A versão 7.1.0 saiu em 7 de agosto de 2026 com um novo tradutor padrão.',
+            'Limitação / ressalva': 'Sem mudanças no branch principal desde 4 de setembro de 2026; a 7.1.0 adicionou telemetria e seu tradutor da Microsoft não funciona mais.',
           },
         ],
       },
@@ -3041,9 +3275,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Para quem o Linguist não serve',
         items: [
           '**Quem quer processamento local já na instalação.** Uma instalação nova usa um tradutor do Google.',
-          '**Quem não quer nenhuma telemetria.** A versão 7.1.0 a adicionou e nenhum interruptor foi encontrado nas notas.',
+          '**Quem não quer nenhuma telemetria.** A versão 7.1.0 a adicionou, e nenhuma opção para desativá-la foi encontrada no código de preferências.',
           '**Quem precisa traduzir texto dentro de imagens.** O site diz que isso não é suportado.',
           '**Usuários de outros navegadores.** Fora do Chrome e do Firefox é preciso uma instalação manual no modo desenvolvedor.',
+          '**Quem precisa de japonês, chinês, coreano ou árabe offline.** Esses idiomas não estão na lista do tradutor integrado.',
         ],
       },
       faq: {
@@ -3070,13 +3305,29 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'Quem faz o Linguist?',
             a: 'O código está na organização do GitHub translate-tools; o arquivo LICENSE cita Robert Vitonsky e o rodapé da documentação cita a PrimeBits.',
           },
+          {
+            q: 'Quais idiomas o tradutor offline suporta?',
+            a: 'O código-fonte da versão 7.1.0 lista 11 para o Bergamot: inglês, francês, alemão, espanhol, italiano, português, russo, tcheco, estoniano, búlgaro e ucraniano. Os 130 idiomas do README se referem à extensão com seus outros serviços de tradução.',
+          },
+          {
+            q: 'Qual versão da extensão Linguist o Chrome e o Firefox oferecem?',
+            a: 'A Chrome Web Store oferece a 7.1.0 e o Firefox Add-ons a 7.0.5. Uma [issue aberta](https://github.com/translate-tools/linguist/issues/620) informa que a revisão da Mozilla pediu uma tela de consentimento para a telemetria.',
+          },
+          {
+            q: 'Dá para desativar a telemetria do Linguist?',
+            a: 'A PromptQuorum não encontrou nenhuma opção no código de preferências do repositório. Uma pull request aberta diz que por enquanto a telemetria não pode ser tornada opcional.',
+          },
+          {
+            q: 'O Linguist pode usar o Yandex Translate?',
+            a: 'Sim, o site cita o Yandex entre os serviços integrados, e as notas da versão 7.0.5 registram uma correção para ele. É um serviço em nuvem, então o texto é enviado ao Yandex.',
+          },
         ],
       },
       verdict: {
         id: 'verdict',
         title: 'Veredito',
         content: [
-          'O Linguist serve se você lê sites em outros idiomas no Chrome ou no Firefox e quer um tradutor gratuito e de código aberto em que você decide se o texto vai para um serviço na nuvem, passa pelo Bergamot no seu dispositivo ou vai para um servidor que você executa. A versão 7.1.0 é recente e o caminho offline está documentado.',
+          'O Linguist serve se você lê sites em outros idiomas no Chrome ou no Firefox e quer um tradutor gratuito e de código aberto em que você decide se o texto vai para um serviço na nuvem, passa pelo Bergamot no seu dispositivo ou vai para um servidor que você executa. A versão 7.1.0 documenta o caminho offline, mas nenhum código chegou ao branch principal desde 4 de setembro de 2026.',
           'As ressalvas são o padrão e os dados: uma instalação nova usa o Google, a telemetria chegou com a 7.1.0 ao lado de um site que diz não coletar dados de usuários, e os arquivos de licença se contradizem. Troque o módulo de tradução antes de confiar nela para texto privado.',
         ],
       },
@@ -3089,6 +3340,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Repositório do GitHub](https://github.com/translate-tools/linguist) — README, arquivo LICENSE e código-fonte.',
           '[GitHub Releases](https://github.com/translate-tools/linguist/releases) — pacotes e notas da versão 7.1.0.',
           '[Página de extensões do Firefox](https://addons.mozilla.org/addon/linguist-translator/) — versão listada, permissões e licença.',
+          '[Página na Chrome Web Store](https://chromewebstore.google.com/detail/gbefmodhlophhakmoecijeppjblibmie) — versão, usuários, nota e declaração sobre dados.',
+          '[Issues no GitHub](https://github.com/translate-tools/linguist/issues) — os relatos abertos sobre o Bergamot no Chromium e a tela de consentimento do Firefox.',
         ],
       },
       relatedReading: {
@@ -3107,7 +3360,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-11-13',
-    dateModified: '2026-11-13',
+    dateModified: '2026-12-13',
     next_refresh_due: '2027-05-13',
     theme: 'Productivity & Knowledge Tools',
     heroImage: '/images/linguister-review-hero-ar.webp',
@@ -3135,7 +3388,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Firefox',
       'معالج رسومات NVIDIA (اختياري، لخادم LibreTranslate محلي)',
     ],
-    leadAnswerBlock: '**Linguist إضافة ترجمة مجانية ومفتوحة المصدر لـ Chrome وFirefox لا تعمل محليًا إلا إذا اخترت ذلك:** مترجم Bergamot المدمج يعمل على جهازك، أما المترجم الافتراضي فهو خدمة Google مجانية. تناسب قراء المواقع الأجنبية الراغبين في تغيير إعداد واحد.',
+    leadAnswerBlock: '**⚠️ تحذير: لم يحصل Linguist على أي تحديث منذ 4 سبتمبر 2026 (أحدث إصدار 7.1.0)، وقد لا يكون قيد الصيانة — تأكد من أنه يعمل لديك قبل الاعتماد عليه.** **Linguist إضافة ترجمة مجانية ومفتوحة المصدر لـ Chrome وFirefox لا تعمل محليًا إلا إذا اخترت ذلك:** مترجم Bergamot المدمج يعمل على جهازك، أما المترجم الافتراضي فهو خدمة Google مجانية. تناسب قراء المواقع الأجنبية الراغبين في تغيير إعداد واحد.',
     quickAnswerTop: {
       ar: {
         question: 'هل يترجم Linguist على جهازي؟',
@@ -3145,9 +3398,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'يقرأ النص الأصلي والمترجم بصوت عالٍ ويحتفظ بسجل وقاموس شخصي يعمل دون اتصال بحسب الموقع.',
           'تربط المترجمات المخصصة خدمات سحابية مثل ChatGPT وDeepL وDeepSeek وGemini، أو خدمات محلية مثل Ollama وLibreTranslate.',
           'لا يوفر ترجمة الصور، بقرار من مطوريه.',
-          'Chrome وFirefox من المتجرين؛ والمتصفحات الأخرى بتثبيت يدوي من GitHub Releases.',
+          'يقدم متجر Chrome الإلكتروني الإصدار 7.1.0 ومتجر إضافات Firefox الإصدار 7.0.5؛ أما المتصفحات الأخرى فتحتاج إلى تثبيت يدوي من GitHub Releases.',
         ],
-        updatedDate: '2026-11-13',
+        updatedDate: '2026-12-13',
       },
     },
     toc: [
@@ -3235,8 +3488,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'الادعاء المحلي: مترجم Bergamot المدمج اختياري؛ وتُربط الخوادم المحلية عبر وحدات مترجم مخصصة؛ وأي خيار سحابي يرسل النص إلى الخارج.',
           'الترخيص والمطور: مفتوح المصدر، طوّره Robert Vitonsky بحسب ملف LICENSE، والشيفرة في منظمة GitHub باسم translate-tools.',
           'السعر: مجاني بحسب الموقع الذي يطلب التبرعات.',
-          'الصيانة: صدر الإصدار 7.1.0 في 7 أغسطس 2026 وحُدّث الفرع الرئيسي آخر مرة في 4 سبتمبر 2026، فالمشروع ما زال قيد التطوير.',
-          'الثغرات: لا ترجمة للصور، وأُضيف قياس عن بُعد في 7.1.0 رغم قول الموقع إنه لا يجمع بيانات المستخدمين، وصفحة Firefox عرضت إصدارًا أقدم.',
+          'الصيانة: صدر الإصدار 7.1.0 في 7 أغسطس 2026، ويعود أحدث تغيير في الفرع الرئيسي إلى 4 سبتمبر 2026، أي منذ أكثر من ثلاثة أشهر.',
+          'النواقص: المترجم المدمج دون اتصال يسرد 11 لغة فقط، وأضيف القياس عن بُعد في 7.1.0، ولا يزال متجر إضافات Firefox يقدم 7.0.5.',
         ],
       },
       getItLinguist: {
@@ -3275,7 +3528,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'مصدر الحصول': '[github.com/translate-tools/linguist](https://github.com/translate-tools/linguist) — مفتوح المصدر',
           },
         ],
-        note: 'لم يجد PromptQuorum صفحة سياسة خصوصية منفصلة على الموقع. وعرضت صفحة Firefox الإصدار 7.0.5 عند الفحص في 13 نوفمبر 2026، لذا قد يتأخر إصدار المتجر عن إصدار GitHub. وعلى Android يصف README استخدام Firefox Nightly مع مجموعة إضافات مخصصة.',
+        note: 'لم تعثر PromptQuorum على صفحة مستقلة لسياسة الخصوصية في الموقع. يعرض متجر إضافات Firefox الإصدار 7.0.5، متأخرًا عن الإصدار 7.1.0 على GitHub ومتجر Chrome الإلكتروني. على Android يصف ملف README استخدام Firefox Nightly مع مجموعة إضافات مخصصة، أو متصفح Chromium يدعم الإضافات.',
       },
       atAGlance: {
         id: 'at-a-glance',
@@ -3316,6 +3569,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             'الخاصية': 'القياس عن بُعد',
             Linguist: 'أُضيف في 7.1.0؛ ويقول المطور إنه لا يشمل بيانات شخصية أو نصوصًا',
+          },
+          {
+            'الخاصية': 'لغات دون اتصال',
+            'Linguist': '11 في شيفرة Bergamot: ‏EN وFR وDE وES وIT وPT وRU وCS وET وBG وUK',
+          },
+          {
+            'الخاصية': 'إصدارات المتاجر',
+            'Linguist': 'متجر Chrome: ‏7.1.0؛ إضافات Firefox: ‏7.0.5',
+          },
+          {
+            'الخاصية': 'صفحة متجر Chrome',
+            'Linguist': '200,000 مستخدم؛ 4.3 من 382 تقييمًا',
+          },
+          {
+            'الخاصية': 'آخر تغيير في الشيفرة',
+            'Linguist': '4 سبتمبر 2026',
           },
         ],
         note: 'غياب المعلومة عن الموقع يعني أنها غير معروفة، لا أنها غير مدعومة.',
@@ -3373,9 +3642,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'translators-offline',
         title: 'المترجمات والوضع دون اتصال',
         content: [
-          '**المترجم الذي يعمل دون اتصال هو Bergamot، وهو مدمج منذ الإصدار 5.0.** تقول الوثائق إنك تختاره وحدةَ ترجمة من صفحة التفضيلات، ويقول الموقع إن الترجمة تجري حينئذ على الجهاز وتعمل دون اتصال. ويذكر README مشروع Bergamot التابع لـ browsermt. لم يتحقق PromptQuorum من أزواج اللغات التي يغطيها ولا من مقارنة جودته بالخدمات السحابية.',
+          '**المترجم الذي يعمل دون اتصال هو Bergamot، وهو مدمج منذ الإصدار 5.0.** تقول الوثائق إنك تختاره وحدةَ ترجمة من صفحة التفضيلات، ويقول الموقع إن الترجمة تجري حينئذ على الجهاز وتعمل دون اتصال. ويذكر README مشروع Bergamot التابع لـ browsermt. تسرد الشيفرة المصدرية للإصدار 7.1.0 له 11 لغة: الإنجليزية والفرنسية والألمانية والإسبانية والإيطالية والبرتغالية والروسية والتشيكية والإستونية والبلغارية والأوكرانية؛ ولا تشمل اليابانية أو الصينية أو الكورية أو العربية. تجلب الشيفرة قائمة النماذج وملفاتها من bergamot.s3.amazonaws.com وتحفظ الملفات في المتصفح، لذا اجعل أول استخدام مع وجود اتصال. لم تختبر PromptQuorum جودة الترجمة دون اتصال ولا التشغيل دون اتصال.',
           '**الخوادم المحلية هي الطريق الثاني.** تربط وحدة مترجم مخصصة Linguist بأي خدمة تنشرها بنفسك. يعرض الدليل LibreTranslate داخل Docker، حيث تُنزَّل النماذج عند أول تشغيل ومعالج رسومات NVIDIA اختياري، ويذكر الموقع Ollama. وتُربط الخدمات السحابية مثل ChatGPT وDeepL وDeepSeek وGemini بالطريقة نفسها وتتلقى النص.',
           '**السلوك الافتراضي.** بحسب ملاحظات الإصدار 7.1.0 الافتراضي هو مترجم Google مجاني مع تحويل تلقائي إلى مترجم آخر حين يتعطل المفضل؛ وتقول الملاحظات إن هذا التحويل لا يُفعَّل لمستخدمي Bergamot أو خدمة مخصصة. ولا يُذكر أي متطلب للذاكرة أو لمعالج الرسومات للإضافة نفسها.',
+          '**مشكلة معروفة في Chromium.** يفيد [بلاغ مفتوح](https://github.com/translate-tools/linguist/issues/623) بأن ترجمة الصفحات عبر Bergamot في الإصدار 7.1.0 تتوقف في متصفحات Chromium، ومنها Chrome، بخطأ في حجم الرسالة؛ ويوصف Firefox بأنه غير متأثر. رد القائم على المشروع في 19 أكتوبر 2026 وطلب خطوات إعادة إنتاج المشكلة. لم تختبر PromptQuorum ذلك. إذا حدثت، يبقى خيار وحدة ترجمة أخرى أو خادم محلي؛ أما الوحدة السحابية فترسل النص إلى الخارج.',
         ],
       },
       privacy: {
@@ -3383,7 +3653,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'الخصوصية والترخيص والتكلفة',
         content: [
           '**ما يغادر جهازك يعتمد على المترجم الذي تختاره.** مع مترجم سحابي، ومنه الافتراضي، يذهب نص الصفحة أو التحديد إلى ذلك المزوّد. ومع Bergamot أو خادم تشغّله بنفسك يقول الموقع إن النص يبقى على جهازك أو شبكتك.',
-          '**وصل القياس عن بُعد مع الإصدار 7.1.0.** تقول ملاحظات الإصدار إنه يجمع أحداث تفاعل أساسية وأخطاء المترجمات و«لا يجمع أي بيانات شخصية أو نصوص». وترسل الشيفرة المصدرية في المستودع أسماء أحداث مثل تغيّر ترجمة الصفحة وتحديث الإعدادات، ومعرّفًا عشوائيًا مخزّنًا في الإضافة، ولغة المتصفح ووكيل المستخدم إلى خادم على events.vitonsky.net. ولا يزال الموقع وREADME يقولان إن الإضافة لا تجمع بيانات المستخدمين، والعبارتان غير متسقتين. لم يجد PromptQuorum مفتاح إيقاف في ملاحظات الإصدار ولم يبحث عنه في التطبيق.',
+          '**وصل القياس عن بُعد مع الإصدار 7.1.0.** تقول ملاحظات الإصدار إنه يجمع أحداث تفاعل أساسية وأخطاء المترجمات و«لا يجمع أي بيانات شخصية أو نصوص». وترسل الشيفرة المصدرية في المستودع أسماء أحداث مثل تغيّر ترجمة الصفحة وتحديث الإعدادات، ومعرّفًا عشوائيًا مخزّنًا في الإضافة، ولغة المتصفح ووكيل المستخدم إلى خادم على events.vitonsky.net. ولا يزال الموقع وREADME يقولان إن الإضافة لا تجمع بيانات المستخدمين، والعبارتان غير متسقتين. لا تتضمن شيفرة الإعدادات في المستودع أي مفتاح لإيقافه، ويذكر [طلب دمج مفتوح](https://github.com/translate-tools/linguist/pull/621) بشأن شاشة موافقة في Firefox أنه لا يمكن حاليًا جعل القياس عن بُعد اختياريًا. وتنص صفحة متجر Chrome على أن المطور لن يجمع بياناتك أو يستخدمها.',
           '**الأذونات والترخيص والتكلفة.** تعرض صفحة Firefox للإصدار 7.0.5 صلاحية الوصول إلى كل المواقع التي تحتاجها ترجمة الصفحات، إضافة إلى التخزين والعلامات والقوائم السياقية والنصوص البرمجية. ملف LICENSE في المستودع هو BSD-3-Clause بينما يذكر package.json وصفحة Firefox الرخصة GPL-3.0؛ والفرق لم يُحسم. الإضافة مجانية ويطلب الموقع التبرعات.',
         ],
       },
@@ -3400,7 +3670,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             'الميزة': 'مترجم مدمج يعمل دون اتصال',
             'ما تعنيه في الاستخدام الفعلي': 'يمكن ترجمة الصفحات والنصوص على الجهاز حتى دون اتصال.',
-            'القيد / تنبيه': 'اختياري؛ والافتراضي مترجم Google، ولم تُفحص تغطية اللغات ولا الجودة دون اتصال.',
+            'القيد / تنبيه': 'اختياري؛ الافتراضي مترجم Google، ولا تسرد الشيفرة سوى 11 لغة دون اتصال.',
           },
           {
             'الميزة': 'حرية اختيار الخدمة',
@@ -3423,9 +3693,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'القيد / تنبيه': 'لم يجد PromptQuorum ميزة مزامنة موصوفة.',
           },
           {
-            'الميزة': 'تطوير نشط',
-            'ما تعنيه في الاستخدام الفعلي': 'صدر الإصدار 7.1.0 في 7 أغسطس 2026.',
-            'القيد / تنبيه': 'أضاف قياسًا عن بُعد، وتقول ملاحظات الإصدار إن مترجم Microsoft فيه لم يعد يعمل.',
+            'الميزة': 'شيفرة وإصدارات علنية',
+            'ما تعنيه في الاستخدام الفعلي': 'صدر الإصدار 7.1.0 في 7 أغسطس 2026 بمترجم افتراضي جديد.',
+            'القيد / تنبيه': 'لا تغيير في الفرع الرئيسي منذ 4 سبتمبر 2026؛ أضاف 7.1.0 القياس عن بُعد ولم يعد مترجم Microsoft فيه يعمل.',
           },
         ],
       },
@@ -3483,9 +3753,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'لمن لا يناسب Linguist',
         items: [
           '**من يريد معالجة محلية منذ البداية.** تستخدم النسخة المثبتة حديثًا مترجم Google.',
-          '**من لا يريد أي قياس عن بُعد.** أضافه الإصدار 7.1.0 ولم يُعثر على مفتاح إيقاف في الملاحظات.',
+          '**من لا يريد أي قياس عن بُعد.** أضافه الإصدار 7.1.0، ولم يُعثر في شيفرة الإعدادات على مفتاح لإيقافه.',
           '**من يحتاج إلى ترجمة النص داخل الصور.** يقول الموقع إن ذلك غير مدعوم.',
           '**مستخدمو المتصفحات الأخرى.** خارج Chrome وFirefox يلزم تثبيت يدوي في وضع المطور.',
+          '**من يحتاج إلى اليابانية أو الصينية أو الكورية أو العربية دون اتصال.** هذه اللغات ليست في قائمة المترجم المدمج.',
         ],
       },
       faq: {
@@ -3512,13 +3783,29 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'من يصنع Linguist؟',
             a: 'الشيفرة في منظمة GitHub باسم translate-tools؛ ويذكر ملف LICENSE اسم Robert Vitonsky وتذكر تذييلة الوثائق اسم PrimeBits.',
           },
+          {
+            q: 'ما اللغات التي يدعمها المترجم دون اتصال؟',
+            a: 'تسرد الشيفرة المصدرية للإصدار 7.1.0 لمترجم Bergamot ‏11 لغة: الإنجليزية والفرنسية والألمانية والإسبانية والإيطالية والبرتغالية والروسية والتشيكية والإستونية والبلغارية والأوكرانية، وليست العربية منها. أما اللغات الـ130 في ملف README فتخص الإضافة مع خدمات الترجمة الأخرى.',
+          },
+          {
+            q: 'ما إصدار إضافة Linguist في Chrome وFirefox؟',
+            a: 'يقدم متجر Chrome الإصدار 7.1.0 ومتجر إضافات Firefox الإصدار 7.0.5. ويشير [بلاغ مفتوح](https://github.com/translate-tools/linguist/issues/620) إلى أن مراجعة Mozilla طلبت شاشة موافقة على القياس عن بُعد.',
+          },
+          {
+            q: 'هل يمكن إيقاف القياس عن بُعد في Linguist؟',
+            a: 'لم تعثر PromptQuorum على مفتاح لذلك في شيفرة الإعدادات بالمستودع. ويذكر طلب دمج مفتوح أنه لا يمكن حاليًا جعله اختياريًا.',
+          },
+          {
+            q: 'هل يستطيع Linguist استخدام Yandex Translate؟',
+            a: 'نعم، يذكر الموقع Yandex ضمن الخدمات المدمجة، وتسجل ملاحظات الإصدار 7.0.5 إصلاحًا له. وهي خدمة سحابية، لذا يُرسل النص إلى Yandex.',
+          },
         ],
       },
       verdict: {
         id: 'verdict',
         title: 'الخلاصة',
         content: [
-          'يناسبك Linguist إذا كنت تقرأ مواقع أجنبية في Chrome أو Firefox وتريد مترجمًا مجانيًا ومفتوح المصدر تقرر فيه هل يذهب النص إلى خدمة سحابية أم يُعالَج عبر Bergamot على جهازك أم يُرسل إلى خادم تشغّله بنفسك. الإصدار 7.1.0 حديث والمسار دون اتصال موثق.',
+          'يناسبك Linguist إذا كنت تقرأ مواقع أجنبية في Chrome أو Firefox وتريد مترجمًا مجانيًا ومفتوح المصدر تقرر فيه هل يذهب النص إلى خدمة سحابية أم يُعالَج عبر Bergamot على جهازك أم يُرسل إلى خادم تشغّله بنفسك. يوثق الإصدار 7.1.0 طريقة العمل دون اتصال، لكن لم تصل أي شيفرة إلى الفرع الرئيسي منذ 4 سبتمبر 2026.',
           'التحفظات تخص الإعداد الافتراضي والبيانات: النسخة المثبتة حديثًا تستخدم Google، ووصل القياس عن بُعد مع 7.1.0 إلى جانب موقع يقول إنه لا يجمع بيانات المستخدمين، وملفا الترخيص متعارضان. بدّل وحدة الترجمة قبل الاعتماد عليه مع نصوص خاصة.',
         ],
       },
@@ -3531,6 +3818,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[مستودع GitHub](https://github.com/translate-tools/linguist) — README وملف LICENSE والشيفرة المصدرية.',
           '[GitHub Releases](https://github.com/translate-tools/linguist/releases) — الحزم وملاحظات الإصدار 7.1.0.',
           '[صفحة إضافات Firefox](https://addons.mozilla.org/addon/linguist-translator/) — الإصدار المعروض والأذونات والترخيص.',
+          '[صفحة متجر Chrome](https://chromewebstore.google.com/detail/gbefmodhlophhakmoecijeppjblibmie) — الإصدار وعدد المستخدمين والتقييم والإفصاح عن البيانات.',
+          '[بلاغات GitHub](https://github.com/translate-tools/linguist/issues) — البلاغات المفتوحة عن Bergamot في Chromium وشاشة الموافقة في Firefox.',
         ],
       },
       relatedReading: {
@@ -3549,7 +3838,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-11-13',
-    dateModified: '2026-11-13',
+    dateModified: '2026-12-13',
     next_refresh_due: '2027-05-13',
     theme: 'Productivity & Knowledge Tools',
     heroImage: '/images/linguister-review-hero-ko.webp',
@@ -3577,7 +3866,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Firefox',
       'NVIDIA GPU(선택, 로컬 LibreTranslate 서버용)',
     ],
-    leadAnswerBlock: '**Linguist는 Chrome·Firefox용 무료 오픈 소스 번역 확장으로, 사용자가 선택할 때만 로컬로 동작합니다.** 내장 Bergamot 번역기는 사용자의 기기에서 실행되지만, 처음부터 켜져 있는 번역기는 Google의 무료 서비스입니다. 외국어 사이트를 읽으면서 설정 하나를 바꿀 의향이 있는 사람에게 맞습니다.',
+    leadAnswerBlock: '**⚠️ 경고: Linguist는 2026년 9월 4일 이후 업데이트가 없어(최신 버전 7.1.0) 유지보수가 중단되었을 수 있습니다. 의존하기 전에 사용 환경에서 작동하는지 확인하십시오.** **Linguist는 Chrome·Firefox용 무료 오픈 소스 번역 확장으로, 사용자가 선택할 때만 로컬로 동작합니다.** 내장 Bergamot 번역기는 사용자의 기기에서 실행되지만, 처음부터 켜져 있는 번역기는 Google의 무료 서비스입니다. 외국어 사이트를 읽으면서 설정 하나를 바꿀 의향이 있는 사람에게 맞습니다.',
     quickAnswerTop: {
       ko: {
         question: 'Linguist는 내 기기에서 번역하나요?',
@@ -3587,9 +3876,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '원문과 번역문을 소리 내어 읽어 주고, 기록과 개인 사전을 저장합니다. 사이트에 따르면 사전은 오프라인에서도 작동합니다.',
           '사용자 지정 번역기로 ChatGPT, DeepL, DeepSeek, Gemini 같은 클라우드 서비스나 Ollama, LibreTranslate 같은 로컬 서비스를 연결할 수 있습니다.',
           '이미지 속 글자 번역은 개발자의 방침에 따라 제공되지 않습니다.',
-          'Chrome과 Firefox는 스토어에서 설치하고, 다른 브라우저는 GitHub Releases에서 수동으로 설치합니다.',
+          'Chrome 웹 스토어는 7.1.0, Firefox 부가 기능은 7.0.5를 제공합니다. 다른 브라우저는 GitHub Releases에서 수동으로 설치해야 합니다.',
         ],
-        updatedDate: '2026-11-13',
+        updatedDate: '2026-12-13',
       },
     },
     toc: [
@@ -3677,8 +3966,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '로컬 주장: Bergamot 오프라인 번역기는 내장되어 있고 선택형이며, 로컬 서버는 사용자 지정 번역 모듈로 연결하고, 클라우드를 고르면 텍스트가 외부로 나갑니다.',
           '라이선스와 개발사: 오픈 소스이며, LICENSE 파일에 따르면 개발자는 Robert Vitonsky이고 코드는 GitHub 조직 translate-tools에 있습니다.',
           '가격: 웹사이트에 따르면 무료이며 기부를 요청합니다.',
-          '유지 관리: 7.1.0 버전이 2026년 8월 7일에 나왔고 메인 브랜치는 2026년 9월 4일에 마지막으로 업데이트되어, 프로젝트는 계속 개발되고 있습니다.',
-          '한계: 이미지 번역 없음, 사이트는 사용자 데이터를 수집하지 않는다고 하지만 7.1.0에서 원격 측정이 추가되었고, Firefox 페이지에는 더 오래된 버전이 표시되었습니다.',
+          '유지보수: 7.1.0 버전은 2026년 8월 7일에 출시되었고, 메인 브랜치의 가장 최근 변경은 2026년 9월 4일로 3개월이 넘었습니다.',
+          '한계: 내장 오프라인 번역기는 11개 언어만 지원 목록에 있고, 7.1.0에서 원격 측정이 추가되었으며, Firefox 부가 기능은 아직 7.0.5입니다.',
         ],
       },
       getItLinguist: {
@@ -3717,7 +4006,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '받는 곳': '[github.com/translate-tools/linguist](https://github.com/translate-tools/linguist) — 오픈 소스',
           },
         ],
-        note: 'PromptQuorum은 웹사이트에서 별도의 개인정보 처리방침 페이지를 찾지 못했습니다. 2026년 11월 13일 확인 시 Firefox 페이지는 7.0.5 버전을 표시했으므로, 스토어 버전이 GitHub 릴리스보다 늦을 수 있습니다. Android의 경우 README는 Firefox Nightly와 사용자 지정 부가 기능 컬렉션을 설명합니다.',
+        note: 'PromptQuorum은 웹사이트에서 별도의 개인정보처리방침 페이지를 찾지 못했습니다. Firefox 부가 기능에 등록된 버전은 7.0.5로, GitHub와 Chrome 웹 스토어의 7.1.0보다 뒤처져 있습니다. Android의 경우 README는 사용자 지정 부가 기능 모음을 사용하는 Firefox Nightly 또는 확장 프로그램을 지원하는 Chromium 브라우저를 안내합니다.',
       },
       atAGlance: {
         id: 'at-a-glance',
@@ -3758,6 +4047,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             '항목': '원격 측정',
             Linguist: '7.1.0에서 추가. 개발자는 개인 데이터나 텍스트는 수집하지 않는다고 설명',
+          },
+          {
+            '항목': '오프라인 언어',
+            'Linguist': 'Bergamot 소스 기준 11개: EN, FR, DE, ES, IT, PT, RU, CS, ET, BG, UK',
+          },
+          {
+            '항목': '스토어 버전',
+            'Linguist': 'Chrome 웹 스토어 7.1.0, Firefox 부가 기능 7.0.5',
+          },
+          {
+            '항목': 'Chrome 웹 스토어 등록 정보',
+            'Linguist': '사용자 200,000명, 평가 382개에 4.3점',
+          },
+          {
+            '항목': '마지막 코드 변경',
+            'Linguist': '2026년 9월 4일',
           },
         ],
         note: '사이트에 언급이 없는 항목은 미지원이 아니라 알 수 없다는 뜻입니다.',
@@ -3815,9 +4120,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'translators-offline',
         title: '번역기와 오프라인 모드',
         content: [
-          '**오프라인 번역기는 Bergamot이며 5.0 버전부터 내장되어 있습니다.** 문서에 따르면 환경설정 페이지에서 번역 모듈로 선택하고, 웹사이트에 따르면 그러면 번역이 기기에서 이루어져 연결 없이도 작동합니다. README는 browsermt의 Bergamot 프로젝트를 언급합니다. 어떤 언어 쌍을 지원하는지, 품질이 클라우드 서비스와 어떻게 비교되는지는 PromptQuorum이 확인하지 않았습니다.',
+          '**오프라인 번역기는 Bergamot이며 5.0 버전부터 내장되어 있습니다.** 문서에 따르면 환경설정 페이지에서 번역 모듈로 선택하고, 웹사이트에 따르면 그러면 번역이 기기에서 이루어져 연결 없이도 작동합니다. README는 browsermt의 Bergamot 프로젝트를 언급합니다. 7.1.0 버전의 소스 코드에는 이 번역기의 언어가 11개로 나와 있습니다. 영어, 프랑스어, 독일어, 스페인어, 이탈리아어, 포르투갈어, 러시아어, 체코어, 에스토니아어, 불가리아어, 우크라이나어이며, 일본어, 중국어, 한국어, 아랍어는 없습니다. 코드는 bergamot.s3.amazonaws.com에서 모델 목록과 모델 파일을 받아 파일을 브라우저에 저장하므로, 처음에는 연결된 상태에서 사용하십시오. PromptQuorum은 오프라인 품질이나 연결 없이 시작하는 경우를 테스트하지 않았습니다.',
           '**두 번째 길은 로컬 서버입니다.** 사용자 지정 번역 모듈은 직접 배포한 모든 서비스에 Linguist를 연결합니다. 가이드는 Docker의 LibreTranslate를 예로 들며, 모델은 처음 시작할 때 내려받고 NVIDIA GPU는 선택 사항입니다. 웹사이트는 Ollama도 언급합니다. ChatGPT, DeepL, DeepSeek, Gemini 같은 클라우드 서비스도 같은 방식으로 연결되며 텍스트를 받습니다.',
           '**기본 동작.** 7.1.0 릴리스 노트에 따르면 기본값은 Google의 무료 번역기이고, 선호하는 번역기가 멈추면 다른 번역기로 자동 전환됩니다. 다만 Bergamot이나 사용자 지정 서비스를 쓰는 사용자에게는 이 전환이 켜지지 않는다고 적혀 있습니다. 확장 자체의 RAM이나 GPU 요구 사항은 명시되어 있지 않습니다.',
+          '**Chromium의 알려진 문제.** [미해결 이슈](https://github.com/translate-tools/linguist/issues/623)는 7.1.0 버전의 Bergamot 페이지 번역이 Chrome을 포함한 Chromium 브라우저에서 메시지 크기 오류로 멈춘다고 보고합니다. Firefox는 영향이 없는 것으로 설명됩니다. 관리자는 2026년 10월 19일에 답변하며 재현 절차를 물었습니다. PromptQuorum은 이를 테스트하지 않았습니다. 문제가 생기면 다른 번역 모듈이나 로컬 서버를 쓸 수 있으며, 클라우드 모듈은 텍스트를 외부로 보냅니다.',
         ],
       },
       privacy: {
@@ -3825,7 +4131,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '개인정보 보호, 라이선스, 비용',
         content: [
           '**내 컴퓨터를 떠나는 것은 선택한 번역기에 따라 다릅니다.** 기본값을 포함한 클라우드 번역기를 쓰면 페이지나 선택 영역의 텍스트가 해당 제공업체로 전송됩니다. Bergamot이나 직접 운영하는 서버를 쓰면 웹사이트에 따라 텍스트는 내 기기나 네트워크에 머뭅니다.',
-          '**원격 측정은 7.1.0 버전에서 도입되었습니다.** 릴리스 노트는 기본적인 상호작용 이벤트와 번역기 오류를 수집하며 “개인 데이터나 텍스트는 수집하지 않는다”고 밝힙니다. 저장소의 소스 코드는 페이지 번역 변경, 설정 업데이트 같은 이벤트 이름, 확장 안에 저장된 무작위 ID, 브라우저 언어, 사용자 에이전트를 events.vitonsky.net 서버로 보냅니다. 웹사이트와 README는 여전히 사용자 데이터를 수집하지 않는다고 하며, 두 설명은 서로 조정되어 있지 않습니다. PromptQuorum은 릴리스 노트에서 끄는 스위치를 찾지 못했고 앱에서 찾아보지도 않았습니다.',
+          '**원격 측정은 7.1.0 버전에서 도입되었습니다.** 릴리스 노트는 기본적인 상호작용 이벤트와 번역기 오류를 수집하며 “개인 데이터나 텍스트는 수집하지 않는다”고 밝힙니다. 저장소의 소스 코드는 페이지 번역 변경, 설정 업데이트 같은 이벤트 이름, 확장 안에 저장된 무작위 ID, 브라우저 언어, 사용자 에이전트를 events.vitonsky.net 서버로 보냅니다. 웹사이트와 README는 여전히 사용자 데이터를 수집하지 않는다고 하며, 두 설명은 서로 조정되어 있지 않습니다. 저장소의 설정 화면 코드에는 이를 끄는 스위치가 없으며, Firefox 동의 화면에 관한 [미병합 풀 리퀘스트](https://github.com/translate-tools/linguist/pull/621)에는 현재 원격 측정을 선택 사항으로 만들 수 없다고 적혀 있습니다. Chrome 웹 스토어 등록 정보에는 개발자가 데이터를 수집하거나 사용하지 않는다고 되어 있습니다.',
           '**권한, 라이선스, 비용.** 7.0.5 버전의 Firefox 페이지에는 페이지 번역에 필요한 모든 웹사이트 접근 권한과 함께 저장소, 탭, 컨텍스트 메뉴, 스크립트 권한이 표시됩니다. 저장소의 LICENSE 파일은 BSD-3-Clause이지만 package.json과 Firefox 페이지는 GPL-3.0이라고 하며, 차이는 해소되지 않았습니다. 확장은 무료이고 웹사이트는 기부를 요청합니다.',
         ],
       },
@@ -3842,7 +4148,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             '장점': '내장 오프라인 번역기',
             '실제 사용에서의 의미': '연결이 없어도 기기에서 페이지와 텍스트를 번역할 수 있습니다.',
-            '한계 / 주의점': '선택형이며 기본값은 Google 번역기입니다. 오프라인 지원 언어와 품질은 확인하지 않았습니다.',
+            '한계 / 주의점': '직접 켜야 합니다. 기본값은 Google 번역기이고, 소스의 오프라인 언어는 11개뿐입니다.',
           },
           {
             '장점': '번역 엔진 선택',
@@ -3865,9 +4171,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '한계 / 주의점': '동기화 기능에 대한 설명은 찾지 못했습니다.',
           },
           {
-            '장점': '활발한 개발',
-            '실제 사용에서의 의미': '7.1.0 버전이 2026년 8월 7일에 나왔습니다.',
-            '한계 / 주의점': '원격 측정이 추가되었고, 릴리스 노트에 따르면 내장 Microsoft 번역기는 작동하지 않게 되었습니다.',
+            '장점': '공개된 코드와 릴리스',
+            '실제 사용에서의 의미': '7.1.0 버전이 2026년 8월 7일에 새 기본 번역기와 함께 출시되었습니다.',
+            '한계 / 주의점': '2026년 9월 4일 이후 메인 브랜치 변경이 없습니다. 7.1.0에서 원격 측정이 추가되었고 Microsoft 번역기는 작동하지 않습니다.',
           },
         ],
       },
@@ -3925,9 +4231,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Linguist을 쓰지 말아야 할 사용자',
         items: [
           '**처음부터 로컬 처리를 원하는 사람.** 새로 설치하면 Google 번역기를 씁니다.',
-          '**원격 측정이 전혀 없기를 바라는 사람.** 7.1.0에서 추가되었고 릴리스 노트에서 끄는 스위치를 찾지 못했습니다.',
+          '**원격 측정을 전혀 원하지 않는 사용자.** 7.1.0에서 추가되었고, 설정 화면 코드에서 끄는 스위치를 찾지 못했습니다.',
           '**이미지 속 텍스트를 번역해야 하는 사람.** 웹사이트는 지원하지 않는다고 밝힙니다.',
           '**다른 브라우저 사용자.** Chrome과 Firefox 외에는 개발자 모드에서 수동으로 설치해야 합니다.',
+          '**일본어, 중국어, 한국어, 아랍어를 오프라인으로 번역해야 하는 사용자.** 이 언어들은 내장 번역기 목록에 없습니다.',
         ],
       },
       faq: {
@@ -3954,13 +4261,29 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'Linguist는 누가 만드나요?',
             a: '코드는 GitHub 조직 translate-tools에 있으며, LICENSE 파일은 Robert Vitonsky를, 문서 하단은 PrimeBits를 표시합니다.',
           },
+          {
+            q: '오프라인 번역기는 어떤 언어를 지원합니까?',
+            a: '7.1.0 버전 소스 코드에 Bergamot용으로 나온 언어는 11개입니다. 영어, 프랑스어, 독일어, 스페인어, 이탈리아어, 포르투갈어, 러시아어, 체코어, 에스토니아어, 불가리아어, 우크라이나어이며 한국어는 없습니다. README의 130개 언어는 다른 번역 서비스를 포함한 확장 전체를 말합니다.',
+          },
+          {
+            q: 'Chrome과 Firefox의 Linguist 확장은 어떤 버전입니까?',
+            a: 'Chrome 웹 스토어는 7.1.0, Firefox 부가 기능은 7.0.5입니다. [미해결 이슈](https://github.com/translate-tools/linguist/issues/620)에 따르면 Mozilla 심사에서 원격 측정 동의 화면을 요청했습니다.',
+          },
+          {
+            q: 'Linguist의 원격 측정을 끌 수 있습니까?',
+            a: 'PromptQuorum은 저장소의 설정 화면 코드에서 끄는 스위치를 찾지 못했습니다. 미병합 풀 리퀘스트에는 현재 선택 사항으로 만들 수 없다고 적혀 있습니다.',
+          },
+          {
+            q: 'Linguist에서 Yandex 번역을 쓸 수 있습니까?',
+            a: '예. 웹사이트는 Yandex를 내장 서비스로 안내하며, 7.0.5 릴리스 노트에는 관련 수정이 기록되어 있습니다. 클라우드 서비스이므로 텍스트가 Yandex로 전송됩니다.',
+          },
         ],
       },
       verdict: {
         id: 'verdict',
         title: '결론',
         content: [
-          'Chrome이나 Firefox에서 외국어 사이트를 읽고, 텍스트를 클라우드로 보낼지 기기의 Bergamot으로 처리할지 직접 운영하는 서버로 보낼지 스스로 정할 수 있는 무료 오픈 소스 번역기를 원한다면 Linguist가 맞습니다. 7.1.0 버전은 최신이고 오프라인 경로도 문서화되어 있습니다.',
+          'Chrome이나 Firefox에서 외국어 사이트를 읽고, 텍스트를 클라우드로 보낼지 기기의 Bergamot으로 처리할지 직접 운영하는 서버로 보낼지 스스로 정할 수 있는 무료 오픈 소스 번역기를 원한다면 Linguist가 맞습니다. 7.1.0 버전은 오프라인 사용법이 문서화되어 있지만, 2026년 9월 4일 이후 메인 브랜치에 추가된 코드가 없습니다.',
           '주의할 점은 기본값과 데이터입니다. 새로 설치하면 Google을 쓰고, 사이트가 사용자 데이터를 수집하지 않는다고 하는 가운데 7.1.0에서 원격 측정이 추가되었으며, 라이선스 파일의 내용도 서로 다릅니다. 민감한 텍스트에 쓰기 전에 번역 모듈을 바꾸세요.',
         ],
       },
@@ -3973,6 +4296,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[GitHub 저장소](https://github.com/translate-tools/linguist) — README, LICENSE 파일, 소스 코드.',
           '[GitHub Releases](https://github.com/translate-tools/linguist/releases) — 패키지와 7.1.0 버전 릴리스 노트.',
           '[Firefox 부가 기능 페이지](https://addons.mozilla.org/addon/linguist-translator/) — 표시된 버전, 권한, 라이선스.',
+          '[Chrome 웹 스토어 등록 정보](https://chromewebstore.google.com/detail/gbefmodhlophhakmoecijeppjblibmie) — 버전, 사용자 수, 평점, 데이터 관련 고지.',
+          '[GitHub 이슈](https://github.com/translate-tools/linguist/issues) — Chromium의 Bergamot와 Firefox 동의 화면에 관한 미해결 보고.',
         ],
       },
       relatedReading: {
