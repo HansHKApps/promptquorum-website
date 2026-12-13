@@ -1,0 +1,737 @@
+
+## 2026-12-13 (vs origin/main)
+- A local AI workstation is a compact one-box system with 128 GB or more of unified memory on a 256-bit bus, built to run 100B-class models that no 32–64 GB mini PC can load. The field has NVIDIA GB10 (DGX Spark), AMD Strix Halo (Ryzen AI Max+ 395 and PRO 495), NVIDIA\'s newer Windows-based RTX Spark 
+- **Buy AMD Strix Halo for the cheapest 128 GB entry and x86/Windows compatibility; buy the DGX Spark if CUDA, throughput or two-box clustering matter more than price.** An independent vLLM test found the Spark faster in all 18 scenarios at batch size 64, by roughly 2–13× in 16 of them, so the AMD adv
+- For the lowest 128 GB price, take an AMD Ryzen AI Max+ 395 machine such as the AMD Ryzen AI Halo, Minisforum MS-S1 MAX or GMKtec EVO-X2. For more than 128 GB, look at the 192 GB Framework Desktop, Ryzen AI Halo or GMKtec EVO-X5 Pro, at roughly the price of a Spark. Choose the Spark itself when CUDA,
+- Most memory: 192 GB on Ryzen AI Max 400 systems (Framework, AMD, GMKtec and others)
+- Faster in StorageReview\'s serving test: the DGX Spark
+- Four Platforms, Different Trade-offs
+- Software, GPU Memory and Clustering
+- RTX Spark Is a Different Product
+- AMD Strix Halo workstations undercut the NVIDIA DGX Spark on 128 GB entry price and offer 192 GB, but in the one independent test we found the Spark is faster in every scenario at batch size 64.
+- StorageReview\'s vLLM serving test favours the Spark in all 18 cases at batch size 64; a user\'s single-stream test shows generation speeds much closer.
+- Four Platforms, Different Trade-offs
+- **The real competition is between platforms, not between brands.** Most of the AMD machines share one processor and differ in cooling, power limits, connectivity, firmware, warranty and price.
+- Up to 128 GB LPDDR5X (unified)
+- Windows 11 with a Blackwell GPU and CUDA
+- Arm CPU; bandwidth not listed on NVIDIA\'s product page; no independent head-to-head found
+- Spark figures are from NVIDIA\'s product page; Intel figures are from NanoReview\'s spec database. The 192 GB PRO 495 bandwidth is not stated by Framework or AMD in the sources we read; the 256-bit bus at 8533 MT/s works out to roughly 273 GB/s by arithmetic, which we have not seen independently mea
+- Ryzen AI Max+ PRO 495 with 192 GB of LPDDR5X-8533 in a 4.5 L case, offered as a DIY Edition or pre-built with Fedora. Framework opened pre-orders on 30 September 2026 for one batch only, with first shipments expected in November. On December 12, 2026, Framework\'s European store showed batches 1 and
+- Sold in pre-order batches; check which batch is open
+- HP\'s own US price is above the boutique 128 GB / 2 TB prices we found
+- Ryzen AI Max+ 395 with 128 GB LPDDR5x-8000, dual 10GbE, USB4 v2 and a PCIe x16 expansion slot, with 2U rack-mount support. On December 13, 2026, its US store listed the 128 GB / 2 TB model on sale at $3,959. The 192 GB MS-S1 MAX-P495 was listed there as sold out.
+- **Every figure below is a US price from the stated source on the date given in the source note; none is converted from another currency.** Memory shortages have raised prices repeatedly in 2026, and several lines conflict between sellers, so treat the table as a snapshot and open the vendor page bef
+- 2 TB SSD; Micro Center price as reported by HotHardware, 2026-06-13
+- Reported by HotHardware and BornCity (2026-10) for Micro Center stores; not confirmed on a retailer page
+- Phoronix, 2026-09-30; on 2026-12-12 Framework\'s EU store showed batch 3 (December) out of stock
+- Quoted by Phoronix, 2026-09-30
+- $3,959 sale / $4,949 regular
+- Minisforum US store, 2026-12-13; 128 GB / 2 TB; 4 TB $4,199 / $5,249
+- Minisforum MS-S1 MAX P495
+- Minisforum US store, 2026-12-13: sold out; a 495 (non-PRO) version from $6,599 for 2027, also sold out
+- GMKtec store, 2026-12-13; 1 TB and 2 TB sale prices (regular $3,999.99)
+- GMKtec store, 2026-12-13; 192 GB
+- Corsair US store, 2026-12-13; 1 TB; regular $4,799.99
+- Beelink store, 2026-12-13; 2 TB; regular $4,699
+- Beelink store, 2026-12-13; Ryzen AI Max+ 495, 2 TB; regular $7,699
+- US price not verified; Bosgame\'s store showed €2,939.95 for 128 GB / 2 TB on 2026-12-13
+- MSI EdgeMesa N AI+ (RTX Spark)
+- The Next Web, 2026-11-18; MSI EdgeMesa N AI+, 64 GB and 128 GB
+- We could not verify the MSI PRO MAX EDGE AI+ 11M, so it is not listed. Prices that were not on a vendor page we opened ourselves are attributed to the publication that reported them. Framework\'s European configurator on 2026-12-13 showed the 128 GB DIY system from €3,889 (out of stock) and PRO 400 
+- **The only head-to-head we found with published numbers is StorageReview\'s Ryzen AI Halo vs. DGX Spark test, and the Spark won every case at batch size 64.** It ran vLLM online serving on Linux across six models. The Spark led by roughly 2–13× in 16 of the 18 scenarios and by about 11–12% in the ot
+- StorageReview\'s headline figures are multi-request serving throughput at batch size 64. At batch size 1 the Halo was slightly ahead on Mistral Small 3.1 (9 vs. 8 tokens per second), so the ratios above do not describe single-user chat; see the next section. AMD\'s own published comparisons, includi
+- Single-User Speed: Closer on Generation, Not on Prompts
+- **One Framework Community user measured gpt-oss-120B in llama.cpp on both platforms: text generation was close, prompt processing was not.** Figures are tokens per second at an empty context.
+- Source: [Framework Community thread](https://community.frame.work/t/dgx-spark-vs-strix-halo-initial-impressions/77055), posted October 22, 2025. These are one user\'s runs, not controlled lab tests; an earlier Spark run in the same post was lower (1,816 and 45), and software has changed since. Promp
+- Software, GPU Memory and Clustering
+- **The Spark ships as a CUDA appliance; Strix Halo is a PC whose memory and backend settings you manage yourself.**
+- **Operating system:** the DGX Spark runs NVIDIA\'s DGX OS (Linux); Strix Halo machines run Windows or Linux, with ROCm or Vulkan as the GPU backend.
+- **GPU memory on Linux:** [AMD\'s ROCm guide](https://rocm.docs.amd.com/en/latest/how-to/system-optimization/strixhalo.html) advises a small dedicated VRAM setting in BIOS (for example 0.5 GB). The shared pool defaults to about half of RAM and can be raised with the amd-ttm tool, followed by a reboot
+- **GPU memory on Windows:** [Corsair lists up to 96 GB of VRAM](https://www.corsair.com/us/en/c/ai-workstations) for its 128 GB workstation.
+- **Two boxes:** [NVIDIA](https://www.nvidia.com/en-us/products/workstations/dgx-spark/) rates two linked 128 GB Sparks for models of up to 400B parameters over ConnectX-7; the Ryzen AI Halo has a single 10GbE port.
+- **Fine-tuning:** NVIDIA states up to 70B parameters on one Spark; we found no comparable AMD vendor claim.
+- RTX Spark Is a Different Product from DGX Spark
+- **RTX Spark is NVIDIA\'s chip for Windows laptops and compact desktops; ASUS, Dell and MSI began selling desktops on November 18, 2026.** The top configuration has a 20-core Arm-based Grace CPU, a Blackwell GPU with 6,144 CUDA cores and up to 128 GB of unified memory, and [NVIDIA says](https://blogs
+- [The Next Web](https://thenextweb.com/news/nvidia-rtx-spark-compact-desktops-asus-dell-msi-local-ai) reports $4,399 (64 GB) and $7,499 (128 GB) for the MSI EdgeMesa N AI+, and from $4,499 for the ASUS ProArt GR1X. Unlike the DGX Spark it runs Windows 11 rather than DGX OS. We have found no independe
+- **More than 128 GB:** Framework Desktop 192GB, the 192 GB Ryzen AI Halo, the [GMKtec EVO-X5 Pro](/local-llms/gmktec-evo-x5-pro-local-ai-workstation) or a 192 GB Beelink GTR9 Pro, at a price near a Spark\'s; stock and pre-order status differ.
+- Treating every Strix Halo box as a different processor. Check cooling, power limits, ports and warranty instead of the spec-sheet chip name.
+- No, in the independent test we found. StorageReview measured the Spark ahead in all 18 vLLM serving scenarios at batch size 64, though two decode-heavy runs were within about 12%.
+- Is there a DGX Spark successor?
+- We found no announced successor. In October 2026 NVIDIA added a 64 GB GB10 configuration sold by partners from $4,999; RTX Spark is a separate Windows product line.
+- What is the difference between DGX Spark and RTX Spark?
+- DGX Spark is a Linux developer box on the GB10 chip with ConnectX-7 networking. RTX Spark is NVIDIA\'s Windows 11 chip for laptops and compact desktops, with up to 128 GB of unified memory.
+- Are the HP, Dell and ASUS GB10 boxes different from a DGX Spark?
+- They use the same GB10 platform. ServeTheHome lists the 64 GB partner models under the Acer, ASUS, Dell, Gigabyte, HP and MSI brands; compare storage, price and support.
+- How much of the memory can the GPU use on Strix Halo?
+- It depends on the OS and settings. Corsair lists up to 96 GB of VRAM on Windows for its 128 GB model; on Linux the shared limit can be raised with AMD\'s amd-ttm tool.
+- https://blogs.nvidia.com/blog/rtx-spark-desktop-local-ai-available-now/
+- NVIDIA Blog: RTX Spark compact desktops
+- Announcement of the ASUS, Dell and MSI desktops, published 2026-11-18.
+- https://www.nvidia.com/en-us/products/rtx-spark/
+- Desktop and laptop configurations.
+- https://thenextweb.com/news/nvidia-rtx-spark-compact-desktops-asus-dell-msi-local-ai
+- The Next Web: RTX Spark mini PCs
+- RTX Spark desktop prices.
+- https://community.frame.work/t/dgx-spark-vs-strix-halo-initial-impressions/77055
+- Framework Community: DGX Spark vs. Strix Halo
+- User-measured llama.cpp figures on both platforms.
+- https://rocm.docs.amd.com/en/latest/how-to/system-optimization/strixhalo.html
+- AMD ROCm: Ryzen AI Max system optimization
+- Memory and kernel settings for Ryzen AI Max.
+- https://www.corsair.com/us/en/c/ai-workstations
+- Price and configuration of the AI Workstation 300.
+- https://www.bee-link.com/products/beelink-gtr9-pro-amd-ryzen-ai-max-395
+- GTR9 Pro prices and configurations.
+- https://www.gmktec.com/products/amd-ryzen%E2%84%A2-ai-max-395-evo-x2-ai-mini-pc
+- EVO-X2 and EVO-X5 Pro prices.
+- https://frame.work/products/desktop-diy-amd-aimax300/configuration/new
+- Framework Desktop DIY configurator
+- Euro prices for the Framework Desktop.
+- Eine lokale KI-Workstation ist ein kompaktes Ein-Gehäuse-System mit 128 GB oder mehr Unified Memory an einem 256-Bit-Speicherbus, gebaut für Modelle der 100B-Klasse, die kein Mini-PC mit 32–64 GB laden kann. Zur Wahl stehen NVIDIA GB10 (DGX Spark), AMD Strix Halo (Ryzen AI Max+ 395 und PRO 495), NVI
+- **Kaufen Sie AMD Strix Halo für den günstigsten Einstieg mit 128 GB und x86-/Windows-Kompatibilität; kaufen Sie die DGX Spark, wenn CUDA, Durchsatz oder das Koppeln zweier Geräte wichtiger sind als der Preis.** Ein unabhängiger vLLM-Test sah die Spark in allen 18 Szenarien bei Batch-Größe 64 vorn, i
+- Für den niedrigsten Preis bei 128 GB nehmen Sie einen Rechner mit AMD Ryzen AI Max+ 395, etwa den AMD Ryzen AI Halo, den Minisforum MS-S1 MAX oder den GMKtec EVO-X2. Für mehr als 128 GB kommen Framework Desktop, Ryzen AI Halo oder GMKtec EVO-X5 Pro mit je 192 GB infrage, etwa zum Preis einer Spark. 
+- Größter Speicher: 192 GB bei Ryzen-AI-Max-400-Systemen (Framework, AMD, GMKtec u. a.)
+- Im Serving-Test von StorageReview schneller: die DGX Spark
+- Vier Plattformen, verschiedene Kompromisse
+- Tempo für einen einzelnen Nutzer
+- Software, GPU-Speicher und Clustering
+- RTX Spark ist ein anderes Produkt
+- AMD-Strix-Halo-Workstations unterbieten die NVIDIA DGX Spark beim Einstiegspreis mit 128 GB und bieten bis zu 192 GB, doch im einzigen unabhängigen Test, den wir gefunden haben, ist die Spark in jedem Szenario bei Batch-Größe 64 schneller.
+- Der vLLM-Serving-Test von StorageReview sieht die Spark in allen 18 Fällen bei Batch-Größe 64 vorn; im Einzelnutzer-Test eines Anwenders liegen die Generierungswerte deutlich näher beieinander.
+- Vier Plattformen, verschiedene Kompromisse
+- **Der eigentliche Wettbewerb findet zwischen Plattformen statt, nicht zwischen Marken.** Die meisten AMD-Geräte teilen sich einen Prozessor und unterscheiden sich bei Kühlung, Leistungsgrenzen, Anschlüssen, Firmware, Garantie und Preis.
+- Bis zu 128 GB LPDDR5X (Unified)
+- Windows 11 mit Blackwell-GPU und CUDA
+- Arm-CPU; Bandbreite nicht auf NVIDIAs Produktseite; kein unabhängiger Direktvergleich gefunden
+- Die Spark-Angaben stammen von der Produktseite von NVIDIA, die Intel-Angaben aus der Spezifikationsdatenbank von NanoReview. Die Bandbreite des 192-GB-PRO-495 nennen Framework und AMD in den von uns gelesenen Quellen nicht; der 256-Bit-Bus bei 8533 MT/s ergibt rechnerisch etwa 273 GB/s, was wir nirg
+- Ryzen AI Max+ PRO 495 mit 192 GB LPDDR5X-8533 in einem 4,5-Liter-Gehäuse, erhältlich als DIY Edition oder vorkonfektioniert mit Fedora. Framework hat am 30. September 2026 Vorbestellungen für nur eine Charge geöffnet; die ersten Auslieferungen werden im November erwartet. Am 12. Dezember 2026 zeigte
+- Verkauf in Vorbestell-Chargen; prüfen Sie, welche Charge offen ist
+- Der US-Preis von HP selbst liegt über den Boutique-Preisen für 128 GB / 2 TB, die wir gefunden haben
+- Ryzen AI Max+ 395 mit 128 GB LPDDR5x-8000, zwei 10GbE-Anschlüssen, USB4 v2 und einem PCIe-x16-Erweiterungssteckplatz, mit Unterstützung für 2U-Rackmontage. Am 13. Dezember 2026 bot der US-Shop das Modell mit 128 GB / 2 TB für 3.959 $ im Angebot an. Der MS-S1 MAX-P495 mit 192 GB war dort als ausverka
+- **Jede Angabe unten ist ein US-Preis aus der genannten Quelle mit dem im Quellenhinweis genannten Stand; keine ist aus einer anderen Währung umgerechnet.** Speicherknappheit hat die Preise 2026 mehrfach angehoben, und mehrere Zeilen widersprechen sich zwischen Anbietern; betrachten Sie die Tabelle d
+- 2-TB-SSD; Micro-Center-Preis laut HotHardware, 2026-06-13
+- Laut HotHardware und BornCity (2026-10) für Micro-Center-Filialen; auf keiner Händlerseite bestätigt
+- Phoronix, 2026-09-30; am 2026-12-12 war im EU-Shop von Framework Charge 3 (Dezember) ausverkauft
+- Von Phoronix genannt, 2026-09-30
+- 3.959 $ Angebot / 4.949 $ regulär
+- US-Shop von Minisforum, 2026-12-13; 128 GB / 2 TB; 4 TB 4.199 $ / 5.249 $
+- Minisforum MS-S1 MAX P495
+- US-Shop von Minisforum, 2026-12-13: ausverkauft; Version mit 495 (ohne PRO) ab 6.599 $ für 2027, ebenfalls ausverkauft
+- 3.499,99 $ bis 3.649,99 $
+- Shop von GMKtec, 2026-12-13; Angebotspreise für 1 TB und 2 TB (regulär 3.999,99 $)
+- Shop von GMKtec, 2026-12-13; 192 GB
+- US-Shop von Corsair, 2026-12-13; 1 TB; regulär 4.799,99 $
+- Shop von Beelink, 2026-12-13; 2 TB; regulär 4.699 $
+- Shop von Beelink, 2026-12-13; Ryzen AI Max+ 495, 2 TB; regulär 7.699 $
+- US-Preis nicht verifiziert; der Bosgame-Shop zeigte am 2026-12-13 2.939,95 € für 128 GB / 2 TB
+- MSI EdgeMesa N AI+ (RTX Spark)
+- The Next Web, 2026-11-18; MSI EdgeMesa N AI+, 64 GB und 128 GB
+- Den MSI PRO MAX EDGE AI+ 11M konnten wir nicht verifizieren, daher ist er nicht aufgeführt. Preise, die nicht auf einer von uns selbst geöffneten Herstellerseite standen, sind der Publikation zugeordnet, die sie gemeldet hat. Der europäische Konfigurator von Framework zeigte am 2026-12-13 das 128-GB
+- **Der einzige Direktvergleich mit veröffentlichten Zahlen, den wir gefunden haben, ist der Test von StorageReview zu Ryzen AI Halo vs. DGX Spark, und die Spark gewann bei Batch-Größe 64 jeden Fall.** Er nutzte vLLM-Online-Serving unter Linux über sechs Modelle. Die Spark lag in 16 der 18 Szenarien u
+- Die Hauptwerte von StorageReview messen den Durchsatz mehrerer gleichzeitiger Anfragen bei Batch-Größe 64. Bei Batch-Größe 1 lag der Halo mit Mistral Small 3.1 leicht vorn (9 gegenüber 8 Token pro Sekunde); die Faktoren oben beschreiben also nicht den Einzelnutzer-Chat, siehe nächsten Abschnitt. Die
+- Einzelnutzer-Tempo: beim Generieren nah beieinander, beim Prompt nicht
+- **Ein Nutzer der Framework Community hat gpt-oss-120B mit llama.cpp auf beiden Plattformen gemessen: Die Textgenerierung lag nah beieinander, die Prompt-Verarbeitung nicht.** Angaben in Token pro Sekunde bei leerem Kontext.
+- Quelle: [Thread der Framework Community](https://community.frame.work/t/dgx-spark-vs-strix-halo-initial-impressions/77055) vom 22. Oktober 2025. Es sind Läufe eines einzelnen Nutzers, keine kontrollierten Labortests; ein früherer Spark-Lauf im selben Beitrag lag niedriger (1.816 und 45), und die Sof
+- Software, GPU-Speicher und Clustering
+- **Die Spark kommt als fertiges CUDA-Gerät; Strix Halo ist ein PC, dessen Speicher- und Backend-Einstellungen Sie selbst verwalten.**
+- **Betriebssystem:** Die DGX Spark läuft mit NVIDIAs DGX OS (Linux); Strix-Halo-Geräte mit Windows oder Linux und ROCm oder Vulkan als GPU-Backend.
+- **GPU-Speicher unter Linux:** Der [ROCm-Leitfaden von AMD](https://rocm.docs.amd.com/en/latest/how-to/system-optimization/strixhalo.html) rät zu einer kleinen dedizierten VRAM-Einstellung im BIOS (etwa 0,5 GB). Der gemeinsame Pool umfasst standardmäßig rund die Hälfte des RAM und lässt sich mit dem 
+- **GPU-Speicher unter Windows:** [Corsair nennt bis zu 96 GB VRAM](https://www.corsair.com/us/en/c/ai-workstations) für seine 128-GB-Workstation.
+- **Zwei Geräte:** [NVIDIA](https://www.nvidia.com/en-us/products/workstations/dgx-spark/) gibt für zwei gekoppelte Spark mit je 128 GB über ConnectX-7 Modelle bis 400B Parameter an; der Ryzen AI Halo hat nur einen 10GbE-Anschluss.
+- **Fine-Tuning:** NVIDIA nennt bis zu 70B Parameter auf einer Spark; eine vergleichbare Herstellerangabe von AMD haben wir nicht gefunden.
+- RTX Spark ist ein anderes Produkt als DGX Spark
+- **RTX Spark ist NVIDIAs Chip für Windows-Notebooks und Kompakt-Desktops; ASUS, Dell und MSI verkaufen die Desktops seit dem 18. November 2026.** Die größte Konfiguration hat eine Arm-basierte Grace-CPU mit 20 Kernen, eine Blackwell-GPU mit 6.144 CUDA-Kernen und bis zu 128 GB Unified Memory; [laut NV
+- [The Next Web](https://thenextweb.com/news/nvidia-rtx-spark-compact-desktops-asus-dell-msi-local-ai) meldet 4.399 $ (64 GB) und 7.499 $ (128 GB) für den MSI EdgeMesa N AI+ und ab 4.499 $ für den ASUS ProArt GR1X. Anders als die DGX Spark läuft er mit Windows 11 statt DGX OS. Einen unabhängigen Test 
+- **Mehr als 128 GB:** Framework Desktop 192GB, der Ryzen AI Halo mit 192 GB, der [GMKtec EVO-X5 Pro](/de/local-llms/gmktec-evo-x5-pro-local-ai-workstation) oder ein Beelink GTR9 Pro mit 192 GB, zu einem Preis nahe dem einer Spark; Lager- und Vorbestellstatus unterscheiden sich.
+- Jedes Strix-Halo-Gerät für einen anderen Prozessor halten. Prüfen Sie stattdessen Kühlung, Leistungsgrenzen, Anschlüsse und Garantie statt des Chipnamens im Datenblatt.
+- Nein, im unabhängigen Test, den wir gefunden haben. StorageReview maß die Spark bei Batch-Größe 64 in allen 18 vLLM-Serving-Szenarien vorn, wobei zwei Decode-lastige Läufe innerhalb von etwa 12 % lagen.
+- Gibt es einen Nachfolger der DGX Spark?
+- Wir haben keinen angekündigten Nachfolger gefunden. Im Oktober 2026 hat NVIDIA eine GB10-Konfiguration mit 64 GB ergänzt, die Partner ab 4.999 $ verkaufen; RTX Spark ist eine eigene Windows-Produktlinie.
+- Was ist der Unterschied zwischen DGX Spark und RTX Spark?
+- DGX Spark ist ein Linux-Entwicklergerät mit GB10-Chip und ConnectX-7-Netzwerk. RTX Spark ist NVIDIAs Windows-11-Chip für Notebooks und Kompakt-Desktops mit bis zu 128 GB Unified Memory.
+- Unterscheiden sich die GB10-Geräte von HP, Dell und ASUS von einer DGX Spark?
+- Sie nutzen dieselbe GB10-Plattform. Die 64-GB-Partnersysteme kommen laut ServeTheHome von Acer, ASUS, Dell, Gigabyte, HP und MSI; vergleichen Sie also Speicherplatz, Preis und Support.
+- Wie viel Speicher kann die GPU bei Strix Halo nutzen?
+- Das hängt von Betriebssystem und Einstellungen ab. Corsair nennt unter Windows bis zu 96 GB VRAM für sein 128-GB-Modell; unter Linux lässt sich die Grenze mit AMDs Tool amd-ttm anheben.
+- https://blogs.nvidia.com/blog/rtx-spark-desktop-local-ai-available-now/
+- NVIDIA Blog: RTX Spark compact desktops
+- Ankündigung der Desktops von ASUS, Dell und MSI vom 2026-11-18.
+- https://www.nvidia.com/en-us/products/rtx-spark/
+- Konfigurationen für Desktop und Notebook.
+- https://thenextweb.com/news/nvidia-rtx-spark-compact-desktops-asus-dell-msi-local-ai
+- The Next Web: RTX Spark mini PCs
+- Preise der RTX-Spark-Desktops.
+- https://community.frame.work/t/dgx-spark-vs-strix-halo-initial-impressions/77055
+- Framework Community: DGX Spark vs. Strix Halo
+- Von einem Nutzer gemessene llama.cpp-Werte auf beiden Plattformen.
+- https://rocm.docs.amd.com/en/latest/how-to/system-optimization/strixhalo.html
+- AMD ROCm: Ryzen AI Max system optimization
+- Speicher- und Kernel-Einstellungen für Ryzen AI Max.
+- https://www.corsair.com/us/en/c/ai-workstations
+- Preis und Ausstattung der AI Workstation 300.
+- https://www.bee-link.com/products/beelink-gtr9-pro-amd-ryzen-ai-max-395
+- Preise und Varianten des GTR9 Pro.
+- https://www.gmktec.com/products/amd-ryzen%E2%84%A2-ai-max-395-evo-x2-ai-mini-pc
+- Preise für EVO-X2 und EVO-X5 Pro.
+- https://frame.work/products/desktop-diy-amd-aimax300/configuration/new
+- Framework Desktop DIY configurator
+- Europreise für das Framework Desktop.
+- Une station de travail IA locale est un système compact tout-en-un doté d'au moins 128 Go de mémoire unifiée sur un bus de 256 bits, conçu pour exécuter des modèles de classe 100B qu'aucun mini-PC de 32 à 64 Go ne peut charger. On y trouve NVIDIA GB10 (DGX Spark), AMD Strix Halo (Ryzen AI Max+ 395 e
+- **Choisissez AMD Strix Halo pour l'entrée de gamme la moins chère en 128 Go et la compatibilité x86/Windows ; choisissez le DGX Spark si CUDA, le débit ou le clustering de deux machines comptent plus que le prix.** Un test vLLM indépendant a donné le Spark plus rapide dans les 18 scénarios avec un l
+- Pour le prix le plus bas en 128 Go, prenez une machine AMD Ryzen AI Max+ 395 comme l'AMD Ryzen AI Halo, le Minisforum MS-S1 MAX ou le GMKtec EVO-X2. Au-delà de 128 Go, regardez le Framework Desktop, le Ryzen AI Halo ou le GMKtec EVO-X5 Pro en 192 Go, à un prix proche de celui d\'un Spark. Choisissez
+- Le plus de mémoire : 192 Go sur les systèmes Ryzen AI Max 400 (Framework, AMD, GMKtec, etc.)
+- Plus rapide au test de service de StorageReview : le DGX Spark
+- Quatre plateformes, des compromis différents
+- Vitesse pour un seul utilisateur
+- Logiciel, mémoire GPU et clustering
+- RTX Spark est un autre produit
+- Les stations AMD Strix Halo sont moins chères que le NVIDIA DGX Spark en entrée de gamme 128 Go et proposent 192 Go, mais dans le seul test indépendant que nous avons trouvé, le Spark est plus rapide dans tous les scénarios avec un lot de 64.
+- Le test de service vLLM de StorageReview favorise le Spark dans les 18 cas avec un lot de 64 ; le test mono-utilisateur d\'un particulier montre des vitesses de génération bien plus proches.
+- Quatre plateformes, des compromis différents
+- **La vraie concurrence oppose des plateformes, pas des marques.** La plupart des machines AMD partagent un même processeur et diffèrent par le refroidissement, les limites de puissance, la connectique, le firmware, la garantie et le prix.
+- Jusqu\'à 128 Go de LPDDR5X (unifiée)
+- Windows 11 avec GPU Blackwell et CUDA
+- CPU Arm ; bande passante absente de la page NVIDIA ; aucun duel indépendant trouvé
+- Ryzen AI Max+ PRO 495 avec 192 Go de LPDDR5X-8533 dans un boîtier de 4,5 L, proposé en édition DIY ou monté avec Fedora. Framework a ouvert les précommandes le 30 septembre 2026 pour un seul lot, avec des premières livraisons attendues en novembre. Le 12 décembre 2026, la boutique européenne de Fram
+- Vendu par lots en précommande ; vérifiez le lot ouvert
+- Le prix américain de HP dépasse les prix 128 Go / 2 To des petits constructeurs que nous avons trouvés
+- Ryzen AI Max+ 395 avec 128 Go de LPDDR5x-8000, double 10GbE, USB4 v2 et un emplacement d'extension PCIe x16, avec prise en charge du montage en rack 2U. Le 13 décembre 2026, sa boutique américaine proposait le modèle 128 Go / 2 To en promotion à $3,959. La MS-S1 MAX-P495 de 192 Go y était affichée c
+- **Chaque chiffre ci-dessous est un prix américain tiré de la source indiquée, à la date indiquée dans la note de source ; aucun n'est converti depuis une autre devise.** Les pénuries de mémoire ont fait monter les prix à plusieurs reprises en 2026 et plusieurs lignes se contredisent selon les vendeu
+- SSD 2 To ; prix Micro Center rapporté par HotHardware, 2026-06-13
+- Rapporté par HotHardware et BornCity (2026-10) pour Micro Center ; non confirmé chez un revendeur
+- Phoronix, 2026-09-30 ; le 2026-12-12, lot 3 (décembre) en rupture sur la boutique UE de Framework
+- Cité par Phoronix, 2026-09-30
+- $3,959 promo / $4,949 normal
+- Boutique US de Minisforum, 2026-12-13 ; 128 Go / 2 To ; 4 To $4,199 / $5,249
+- Minisforum MS-S1 MAX P495
+- Boutique US de Minisforum, 2026-12-13 : épuisé ; version 495 (non PRO) dès $6,599 pour 2027, épuisée aussi
+- Boutique GMKtec, 2026-12-13 ; promos 1 To et 2 To (prix normal $3,999.99)
+- Boutique GMKtec, 2026-12-13 ; 192 Go
+- Boutique US de Corsair, 2026-12-13 ; 1 To ; prix normal $4,799.99
+- Boutique Beelink, 2026-12-13 ; 2 To ; prix normal $4,699
+- Boutique Beelink, 2026-12-13 ; Ryzen AI Max+ 495, 2 To ; prix normal $7,699
+- Prix US non vérifié ; la boutique Bosgame affichait 2 939,95 € pour 128 Go / 2 To le 2026-12-13
+- MSI EdgeMesa N AI+ (RTX Spark)
+- The Next Web, 2026-11-18 ; MSI EdgeMesa N AI+, 64 Go et 128 Go
+- Nous n'avons pas pu vérifier le MSI PRO MAX EDGE AI+ 11M, il n'est donc pas listé. Les prix qui ne figuraient pas sur une page de constructeur que nous avons ouverte nous-mêmes sont attribués à la publication qui les a rapportés. Le configurateur européen de Framework affichait le 2026-12-13 le syst
+- **Le seul duel direct avec des chiffres publiés que nous ayons trouvé est le test Ryzen AI Halo contre DGX Spark de StorageReview, et le Spark a gagné dans tous les cas avec un lot de 64.** Il a exécuté du service en ligne vLLM sous Linux sur six modèles. Le Spark menait d'environ 2 à 13× dans 16 de
+- Les chiffres principaux de StorageReview mesurent le débit de service multi-requêtes avec un lot de 64. Avec un lot de 1, le Halo était légèrement devant sur Mistral Small 3.1 (9 contre 8 tokens par seconde) : les rapports ci-dessus ne décrivent donc pas le chat d\'un seul utilisateur, voir la secti
+- Un seul utilisateur : génération proche, pas le traitement du prompt
+- **Un membre de la Framework Community a mesuré gpt-oss-120B avec llama.cpp sur les deux plateformes : la génération de texte était proche, pas le traitement du prompt.** Valeurs en tokens par seconde, contexte vide.
+- Source : [fil de la Framework Community](https://community.frame.work/t/dgx-spark-vs-strix-halo-initial-impressions/77055), publié le 22 octobre 2025. Ce sont les essais d\'un seul utilisateur, pas des tests de laboratoire contrôlés ; un premier essai sur le Spark dans le même message était plus bas
+- Logiciel, mémoire GPU et clustering
+- **Le Spark est un appareil CUDA prêt à l\'emploi ; un Strix Halo est un PC dont vous gérez vous-même la mémoire et le backend.**
+- **Système d\'exploitation :** le DGX Spark fonctionne sous DGX OS de NVIDIA (Linux) ; les machines Strix Halo sous Windows ou Linux, avec ROCm ou Vulkan.
+- **Mémoire GPU sous Linux :** le [guide ROCm d\'AMD](https://rocm.docs.amd.com/en/latest/how-to/system-optimization/strixhalo.html) conseille une petite VRAM dédiée dans le BIOS (par exemple 0,5 Go). La mémoire partagée vaut par défaut environ la moitié de la RAM et s\'augmente avec l\'outil amd-ttm,
+- **Mémoire GPU sous Windows :** [Corsair annonce jusqu\'à 96 Go de VRAM](https://www.corsair.com/us/en/c/ai-workstations) pour sa station de 128 Go.
+- **Deux boîtiers :** [NVIDIA](https://www.nvidia.com/en-us/products/workstations/dgx-spark/) annonce des modèles jusqu\'à 400B paramètres pour deux Spark de 128 Go reliés en ConnectX-7 ; le Ryzen AI Halo n\'a qu\'un port 10GbE.
+- **Fine-tuning :** NVIDIA annonce jusqu\'à 70B paramètres sur un Spark ; nous n\'avons trouvé aucune annonce comparable d\'AMD.
+- RTX Spark est un produit différent du DGX Spark
+- **RTX Spark est la puce de NVIDIA pour les portables et mini-PC Windows ; ASUS, Dell et MSI vendent ces mini-PC depuis le 18 novembre 2026.** La configuration haute comprend un CPU Grace Arm à 20 cœurs, un GPU Blackwell à 6 144 cœurs CUDA et jusqu\'à 128 Go de mémoire unifiée ; [selon NVIDIA](https:
+- [The Next Web](https://thenextweb.com/news/nvidia-rtx-spark-compact-desktops-asus-dell-msi-local-ai) indique $4,399 (64 Go) et $7,499 (128 Go) pour le MSI EdgeMesa N AI+, et à partir de $4,499 pour l\'ASUS ProArt GR1X. Contrairement au DGX Spark, il tourne sous Windows 11 et non DGX OS. Nous n\'avon
+- **Plus de 128 Go :** Framework Desktop 192GB, le Ryzen AI Halo 192 Go, le [GMKtec EVO-X5 Pro](/fr/local-llms/gmktec-evo-x5-pro-local-ai-workstation) ou un Beelink GTR9 Pro 192 Go, à un prix proche de celui d\'un Spark ; stock et précommandes varient.
+- Traiter chaque machine Strix Halo comme un processeur différent. Vérifiez le refroidissement, les limites de puissance, les ports et la garantie plutôt que le nom de la puce sur la fiche technique.
+- Non, dans le test indépendant que nous avons trouvé. StorageReview a mesuré le Spark en tête dans les 18 scénarios de service vLLM avec un lot de 64, bien que deux exécutions à décodage dominant soient restées à environ 12 % près.
+- Le DGX Spark a-t-il un successeur ?
+- Nous n\'avons trouvé aucun successeur annoncé. En octobre 2026, NVIDIA a ajouté une configuration GB10 de 64 Go vendue par ses partenaires à partir de $4,999 ; RTX Spark est une gamme Windows distincte.
+- Quelle différence entre DGX Spark et RTX Spark ?
+- Le DGX Spark est une machine de développement Linux à puce GB10 avec réseau ConnectX-7. RTX Spark est la puce Windows 11 de NVIDIA pour portables et mini-PC, avec jusqu\'à 128 Go de mémoire unifiée.
+- Les boîtiers GB10 de HP, Dell et ASUS diffèrent-ils d\'un DGX Spark ?
+- Ils reposent sur la même plateforme GB10. Les partenaires des modèles 64 Go sont, selon ServeTheHome, Acer, ASUS, Dell, Gigabyte, HP et MSI : comparez stockage, prix et support.
+- Quelle part de la mémoire le GPU peut-il utiliser sur Strix Halo ?
+- Cela dépend du système et des réglages. Corsair annonce jusqu\'à 96 Go de VRAM sous Windows pour son modèle 128 Go ; sous Linux, l\'outil amd-ttm d\'AMD permet de relever la limite.
+- https://blogs.nvidia.com/blog/rtx-spark-desktop-local-ai-available-now/
+- NVIDIA Blog: RTX Spark compact desktops
+- Annonce des mini-PC ASUS, Dell et MSI, publiée le 2026-11-18.
+- https://www.nvidia.com/en-us/products/rtx-spark/
+- Configurations de bureau et portables.
+- https://thenextweb.com/news/nvidia-rtx-spark-compact-desktops-asus-dell-msi-local-ai
+- The Next Web: RTX Spark mini PCs
+- Prix des mini-PC RTX Spark.
+- https://community.frame.work/t/dgx-spark-vs-strix-halo-initial-impressions/77055
+- Framework Community: DGX Spark vs. Strix Halo
+- Mesures llama.cpp d\'un utilisateur sur les deux plateformes.
+- https://rocm.docs.amd.com/en/latest/how-to/system-optimization/strixhalo.html
+- AMD ROCm: Ryzen AI Max system optimization
+- Réglages mémoire et noyau pour Ryzen AI Max.
+- https://www.corsair.com/us/en/c/ai-workstations
+- Prix et configuration de l\'AI Workstation 300.
+- https://www.bee-link.com/products/beelink-gtr9-pro-amd-ryzen-ai-max-395
+- Prix et variantes du GTR9 Pro.
+- https://www.gmktec.com/products/amd-ryzen%E2%84%A2-ai-max-395-evo-x2-ai-mini-pc
+- Prix des EVO-X2 et EVO-X5 Pro.
+- https://frame.work/products/desktop-diy-amd-aimax300/configuration/new
+- Framework Desktop DIY configurator
+- Prix en euros du Framework Desktop.
+- ローカルAIワークステーションとは、256ビットバス上に128GB以上のユニファイドメモリを搭載し、32〜64GBのmini PCでは読み込めない100B級モデルを動かせる、コンパクトな一体型システムです。選択肢はNVIDIA GB10（DGX Spark）、AMD Strix Halo（Ryzen AI Max+ 395とPRO 495）、NVIDIAのより新しいWindowsベースのRTX Spark、そして出遅れているIntel Panther Lakeです。メモリの選択肢、x86互換性、導入価格ではAMDが優位で、実測スループット、CUDA、クラスタリングではNVIDIAが優位です。夏
+- **128GBを最も安く手に入れたい、またはx86/Windows互換性が必要ならAMD Strix Halo、価格よりCUDA、スループット、2台クラスタリングを重視するならDGX Sparkを選んでください。** 独立したvLLMテストでは、バッチサイズ64の18シナリオすべてでSparkが上回り、うち16ケースでは約2〜13倍の差がありました。つまりAMDの強みは速度ではなく、ドルあたりの容量です。これらのマシンは、32〜64GBの一般的なIntel Core Ultra搭載mini PCとは別のクラスです。
+- 128GBを最も安く手に入れたいなら、AMD Ryzen AI Halo、Minisforum MS-S1 MAX、GMKtec EVO-X2などのAMD Ryzen AI Max+ 395搭載機を選んでください。128GBを超えるなら、192GBのFramework Desktop、Ryzen AI Halo、GMKtec EVO-X5 Proが候補で、価格はSparkと同程度です。CUDA、ファインチューニング、2台の接続が購入の決め手なら、Spark自体を選んでください。
+- 最大メモリ: Ryzen AI Max 400搭載機で192GB（Framework、AMD、GMKtecなど）
+- StorageReviewのサービングテストで高速: DGX Spark
+- AMD Strix Haloワークステーションは128GBの導入価格でNVIDIA DGX Sparkを下回り、192GBも選べますが、確認できた唯一の独立テストでは、バッチサイズ64の全シナリオでSparkのほうが高速でした。
+- StorageReviewのvLLMサービングテストでは、バッチサイズ64の18ケースすべてでSparkが優位でした。あるユーザーの単一ストリーム測定では、生成速度の差はずっと小さくなっています。
+- **本当の競争は、ブランド間ではなくプラットフォーム間にあります。** AMD搭載機の多くは同じプロセッサを共有しており、違いは冷却、電力制限、接続性、ファームウェア、保証、価格にあります。
+- Blackwell GPUとCUDAを備えたWindows 11
+- Arm CPU。帯域幅はNVIDIAの製品ページに記載なし。独立した直接比較は未確認
+- Sparkの数値はNVIDIAの製品ページ、Intelの数値はNanoReviewのスペックデータベースによるものです。192GB版PRO 495の帯域幅は、確認した情報源ではFrameworkもAMDも明記していません。8533MT/sの256ビットバスから計算すると約273GB/sになりますが、独立した実測値は確認していません。RTX Sparkの情報はNVIDIAの製品ページとブログに基づきます。
+- Ryzen AI Max+ PRO 495に192GBのLPDDR5X-8533を組み合わせた4.5Lのケースで、DIY EditionまたはFedora搭載の完成品として提供されます。Frameworkは2026年9月30日に1バッチ限定の予約受付を開始し、初回出荷は11月の見込みです。2026年12月12日時点のFramework欧州ストアでは、バッチ1と2は出荷済み、12月のバッチ3は在庫切れと表示されていました。PRO 495構成にはオープンなPCIe x4スロットがあり、USB4とPCIeによるクラスタリングに対応します。
+- 予約バッチでの販売。受付中のバッチを確認してください
+- HP自身の米国価格は、確認したブティック系の128GB/2TB価格よりも高い
+- Ryzen AI Max+ 395に128GBのLPDDR5x-8000、デュアル10GbE、USB4 v2、PCIe x16拡張スロットを備え、2Uラックマウントにも対応します。2026年12月13日時点で、米国ストアは128GB/2TBモデルを$3,959のセール価格で掲載していました。192GBのMS-S1 MAX-P495は売り切れと表示されていました。
+- **以下の数値はすべて、情報源メモに記した日付の米国価格で、他の通貨からの換算ではありません。** 2026年はメモリ不足により価格が繰り返し上昇しており、販売店間で食い違う行もあります。この表はスナップショットとして扱い、注文前に必ずベンダーのページを確認してください。欧州や日本の価格は異なります。表の下の注に、確認できたユーロ価格2件を記載しています。
+- 2TB SSD。Micro Center価格はHotHardware報道（2026-06-13）
+- HotHardwareとBornCityがMicro Center店舗向けとして報道（2026-10）。小売店ページでは未確認
+- Phoronix（2026-09-30）。2026-12-12時点でFramework欧州ストアのバッチ3（12月）は在庫切れ
+- Minisforum米国ストア（2026-12-13）の128GB/2TB。4TBは$4,199 / $5,249
+- Minisforum MS-S1 MAX P495
+- Minisforum米国ストア（2026-12-13）で売り切れ。495（非PRO）版は2027年向けに$6,599からで、同じく売り切れ
+- GMKtecストア（2026-12-13）。1TBと2TBのセール価格（通常$3,999.99）
+- GMKtecストア（2026-12-13）。192GB
+- Corsair米国ストア（2026-12-13）。1TB。通常$4,799.99
+- Beelinkストア（2026-12-13）。2TB。通常$4,699
+- Beelinkストア（2026-12-13）。Ryzen AI Max+ 495、2TB。通常$7,699
+- 米国価格は未確認。Bosgameストアは2026-12-13時点で128GB/2TBを€2,939.95と表示
+- MSI EdgeMesa N AI+ (RTX Spark)
+- The Next Web（2026-11-18）。MSI EdgeMesa N AI+、64GBと128GB
+- MSI PRO MAX EDGE AI+ 11Mは確認が取れなかったため、掲載していません。当サイトが自ら開いたベンダーページに載っていない価格は、報道した媒体名を明記しています。Frameworkの欧州向け構成ページでは、2026-12-13時点で128GBのDIYシステムが€3,889から（在庫切れ）、PRO 400シリーズの予約が€7,659からでした。
+- **数値が公開されている直接比較で確認できたのは、StorageReviewによるRyzen AI HaloとDGX Sparkのテストのみで、バッチサイズ64の全ケースでSparkが勝ちました。** 6つのモデルを使い、Linux上でvLLMオンラインサービングを実行したものです。Sparkは18シナリオのうち16で約2〜13倍の差をつけ、残り2つ（いずれも小型の密モデルでデコード中心の実行）では約11〜12%の差でした。最大の差が出たのは、プリフィル中心の処理と、Blackwellハードウェア向きのFP4モデルです。
+- StorageReviewの主な数値は、バッチサイズ64での複数リクエストのサービングスループットです。バッチサイズ1ではMistral Small 3.1でHaloがわずかに上回った（毎秒9対8トークン）ため、上の倍率は1ユーザーのチャットには当てはまりません。次のセクションをご覧ください。AMD自身が公表している比較（Intelとの比較を含む）はベンダーによるテストであり、独立したベンチマークではありません。
+- 1ユーザー時の速度：生成は近く、プロンプト処理は差がある
+- **Framework Communityの1人のユーザーが、両プラットフォームでllama.cppのgpt-oss-120Bを測定しました。テキスト生成は近く、プロンプト処理は差がありました。**数値は空のコンテキストでの毎秒トークン数です。
+- 出典：[Framework Communityのスレッド](https://community.frame.work/t/dgx-spark-vs-strix-halo-initial-impressions/77055)（2025年10月22日投稿）。1人のユーザーによる測定で、管理された試験ではありません。同じ投稿内のSparkの初回測定は低く（1,816と45）、その後ソフトウェアも変化しています。PromptQuorumはどちらの機種もテストしていません。
+- **SparkはCUDAのアプライアンスとして届きます。Strix Haloはメモリとバックエンドの設定を自分で管理するPCです。**
+- **OS:** DGX SparkはNVIDIAのDGX OS（Linux）で動作します。Strix Halo機はWindowsかLinuxで、GPUバックエンドはROCmかVulkanです。
+- **LinuxのGPUメモリ:** [AMDのROCmガイド](https://rocm.docs.amd.com/en/latest/how-to/system-optimization/strixhalo.html)は、BIOSの専用VRAMを小さく（例：0.5GB）することを勧めています。共有プールの既定はRAMの約半分で、amd-ttmツールで増やし再起動します。一部の古いカーネルは非対応です。
+- **WindowsのGPUメモリ:** [Corsairは128GBのワークステーションでVRAM最大96GBと記載しています](https://www.corsair.com/us/en/c/ai-workstations)。
+- **2台構成:** [NVIDIA](https://www.nvidia.com/en-us/products/workstations/dgx-spark/)は、128GBのSpark2台をConnectX-7で接続すると最大400Bパラメータのモデルに対応するとしています。Ryzen AI Haloの10GbEは1ポートです。
+- **ファインチューニング:** NVIDIAはSpark1台で最大70Bパラメータとしています。AMDによる同様の説明は見つかりませんでした。
+- RTX SparkはDGX Sparkとは別の製品
+- **RTX SparkはWindowsのノートPCと小型デスクトップ向けのNVIDIA製チップで、ASUS、Dell、MSIは2026年11月18日からデスクトップを販売しています。**最上位構成は20コアのArmベースGrace CPU、6,144基のCUDAコアを持つBlackwell GPU、最大128GBのユニファイドメモリです。[NVIDIAによると](https://blogs.nvidia.com/blog/rtx-spark-desktop-local-ai-available-now/)、最大120Bパラメータのローカルモデルを実行できます。
+- [The Next Web](https://thenextweb.com/news/nvidia-rtx-spark-compact-desktops-asus-dell-msi-local-ai)は、MSI EdgeMesa N AI+を$4,399（64GB）と$7,499（128GB）、ASUS ProArt GR1Xを$4,499からと報じています。DGX Sparkと違い、DGX OSではなくWindows 11で動作します。Strix Haloとの独立した比較テストは見つからず、PromptQuorumもテストしていません。
+- **128GB超:** Framework Desktop 192GB、192GB版Ryzen AI Halo、[GMKtec EVO-X5 Pro](/ja/local-llms/gmktec-evo-x5-pro-local-ai-workstation)、または192GBのBeelink GTR9 Pro。価格はSparkに近く、在庫や予約の状況は機種ごとに異なります。
+- Strix Halo機をそれぞれ別のプロセッサとして扱うこと。スペックシート上のチップ名ではなく、冷却、電力制限、ポート、保証を確認してください。
+- 確認できた独立テストでは、いいえ。StorageReviewの測定では、バッチサイズ64のvLLMサービング18シナリオすべてでSparkが上回りました。ただし、デコード中心の2つの実行では差は約12%以内でした。
+- 発表された後継機は見つかりませんでした。2026年10月にNVIDIAは、パートナーが$4,999から販売する64GBのGB10構成を追加しました。RTX Sparkは別のWindows製品ラインです。
+- DGX SparkとRTX Sparkの違いは何ですか？
+- DGX SparkはGB10チップとConnectX-7ネットワークを備えたLinux開発機です。RTX SparkはノートPCと小型デスクトップ向けのNVIDIAのWindows 11用チップで、ユニファイドメモリは最大128GBです。
+- HP、Dell、ASUSのGB10機はDGX Sparkと違いますか？
+- 同じGB10プラットフォームです。ServeTheHomeによると64GBのパートナー機はAcer、ASUS、Dell、Gigabyte、HP、MSIから出ます。ストレージ、価格、サポートを比較してください。
+- Strix HaloではGPUがメモリをどれだけ使えますか？
+- OSと設定によります。CorsairはWindowsで128GBモデルのVRAMを最大96GBとしています。Linuxでは、AMDのamd-ttmツールで上限を引き上げられます。
+- https://blogs.nvidia.com/blog/rtx-spark-desktop-local-ai-available-now/
+- NVIDIA Blog: RTX Spark compact desktops
+- ASUS、Dell、MSIのデスクトップ発表（2026-11-18公開）。
+- https://www.nvidia.com/en-us/products/rtx-spark/
+- https://thenextweb.com/news/nvidia-rtx-spark-compact-desktops-asus-dell-msi-local-ai
+- The Next Web: RTX Spark mini PCs
+- https://community.frame.work/t/dgx-spark-vs-strix-halo-initial-impressions/77055
+- Framework Community: DGX Spark vs. Strix Halo
+- 両プラットフォームでのユーザー測定llama.cpp数値。
+- https://rocm.docs.amd.com/en/latest/how-to/system-optimization/strixhalo.html
+- AMD ROCm: Ryzen AI Max system optimization
+- https://www.corsair.com/us/en/c/ai-workstations
+- AI Workstation 300の価格と構成。
+- https://www.bee-link.com/products/beelink-gtr9-pro-amd-ryzen-ai-max-395
+- https://www.gmktec.com/products/amd-ryzen%E2%84%A2-ai-max-395-evo-x2-ai-mini-pc
+- https://frame.work/products/desktop-diy-amd-aimax300/configuration/new
+- Framework Desktop DIY configurator
+- 本地AI工作站是一类紧凑的单机系统：配备128 GB或更多统一内存（256位总线），专为运行32–64 GB迷你主机无法加载的百B级模型而设计。可选平台包括NVIDIA GB10（DGX Spark）、AMD Strix Halo（Ryzen AI Max+ 395与PRO 495）、NVIDIA较新的Windows平台RTX Spark，以及仍在场外观望的Intel Panther Lake。AMD胜在内存选项、x86兼容性和入门价格；NVIDIA胜在实测吞吐量、CUDA和多机互联。自夏季以来，内存涨价推高了多项价格，因此下方价格表为每一行都标注了来源。
+- **想要最便宜的128 GB入门配置和x86/Windows兼容性，选AMD Strix Halo；如果CUDA、吞吐量或双机互联比价格更重要，选DGX Spark。** 一项独立的vLLM测试显示，Spark在批量64下的全部18个场景中都更快，其中16个场景领先约2–13倍，因此AMD的优势在于每美元的容量，而不是速度。这类机器与配备32–64 GB内存的普通Intel Core Ultra迷你主机不属于同一级别。
+- 想要最低的128 GB价格，选AMD Ryzen AI Max+ 395机型，例如AMD Ryzen AI Halo、Minisforum MS-S1 MAX或GMKtec EVO-X2。需要超过128 GB内存时，可看192 GB的Framework Desktop、Ryzen AI Halo或GMKtec EVO-X5 Pro，价格与Spark大致相当。如果CUDA、微调或连接两台机器是购买的决定因素，那就直接选Spark。
+- 内存最大：Ryzen AI Max 400系统的192 GB（Framework、AMD、GMKtec等）
+- StorageReview服务测试中更快：DGX Spark
+- AMD Strix Halo工作站在128 GB入门价格上低于NVIDIA DGX Spark，并提供192 GB选项，但在我们找到的唯一一项独立测试中，Spark在批量64下的所有场景中都更快。
+- StorageReview的vLLM服务测试中，批量64下全部18个场景Spark都占优；一位用户的单流测试显示生成速度接近得多。
+- **真正的竞争发生在平台之间，而不是品牌之间。** 大多数AMD机器共用同一颗处理器，区别在于散热、功耗限制、连接性、固件、保修和价格。
+- Windows 11，配Blackwell GPU和CUDA
+- Arm CPU；NVIDIA产品页未列带宽；未找到独立对比测试
+- Spark的数据来自NVIDIA产品页面；Intel的数据来自NanoReview规格数据库。在我们阅读的来源中，Framework和AMD都没有给出192 GB PRO 495的带宽；按256位总线、8533 MT/s计算约为273 GB/s，这是算术推算，我们没有看到独立实测。RTX Spark数据来自NVIDIA产品页和博客。
+- 搭载Ryzen AI Max+ PRO 495和192 GB LPDDR5X-8533，机身容积4.5升，提供DIY版或预装Fedora的整机版。Framework于2026年9月30日开放预订，仅限一个批次，预计11月开始首批发货。2026年12月12日，Framework欧洲商店显示第1、2批已发货，12月的第3批缺货。PRO 495配置带有一个开放的PCIe x4插槽，支持USB4和PCIe互联。
+- HP自己的美国售价高于我们找到的精品品牌128 GB / 2 TB价格
+- Ryzen AI Max+ 395搭配128 GB LPDDR5x-8000，配备双10GbE、USB4 v2和PCIe x16扩展插槽，支持2U机架安装。2026年12月13日，其美国商店以$3,959特价销售128 GB / 2 TB型号。192 GB的MS-S1 MAX-P495在该店显示售罄。
+- **以下每个数字都是来源说明所注日期的美国价格；均未从其他货币换算。** 2026年内存短缺已多次推高价格，且若干条目在不同卖家之间互相矛盾，因此请把此表视为一个快照，下单前先打开厂商页面。欧洲价格有所不同；表格下方注释给出了我们读到的两个欧元价格。
+- 2 TB SSD；Micro Center价格据HotHardware报道，2026-06-13
+- HotHardware和BornCity报道（2026-10）称在Micro Center门店销售；未在零售商页面确认
+- Phoronix，2026-09-30；2026-12-12 Framework欧盟商店第3批（12月）缺货
+- Minisforum美国商店，2026-12-13；128 GB / 2 TB；4 TB为$4,199 / $5,249
+- Minisforum MS-S1 MAX P495
+- Minisforum美国商店，2026-12-13：售罄；495（非PRO）版面向2027年，$6,599起，同样售罄
+- GMKtec商店，2026-12-13；1 TB与2 TB特价（原价$3,999.99）
+- GMKtec商店，2026-12-13；192 GB
+- Corsair美国商店，2026-12-13；1 TB；原价$4,799.99
+- Beelink商店，2026-12-13；2 TB；原价$4,699
+- Beelink商店，2026-12-13；Ryzen AI Max+ 495，2 TB；原价$7,699
+- 美国价格未核实；Bosgame商店在2026-12-13显示128 GB / 2 TB为€2,939.95
+- MSI EdgeMesa N AI+ (RTX Spark)
+- The Next Web，2026-11-18；MSI EdgeMesa N AI+，64 GB与128 GB
+- 我们无法核实MSI PRO MAX EDGE AI+ 11M，因此未列入。凡不是来自我们亲自打开的厂商页面的价格，均归于报道该价格的媒体。Framework欧洲配置页在2026-12-13显示：128 GB DIY整机€3,889起（缺货），PRO 400系列预订€7,659起。
+- **我们找到的唯一一项有公开数据的正面对比，是StorageReview对Ryzen AI Halo与DGX Spark的测试，结果是批量64下Spark赢下了每一个场景。** 测试在Linux上对六个模型运行vLLM在线服务。在18个场景中，Spark在16个场景领先约2–13倍，在另外两个场景领先约11–12%，这两个都是较小稠密模型的解码密集型运行。差距最大的出现在预填充密集型任务和适合Blackwell硬件的FP4模型上。
+- StorageReview的主要数字是批量64下的多请求服务吞吐量。批量为1时，Halo在Mistral Small 3.1上略微领先（每秒9对8个token），因此上述倍数并不代表单用户聊天，请见下一节。AMD自己发布的对比（包括与Intel的对比）属于厂商测试，不是独立基准测试。
+- **一位Framework Community用户在两个平台上用llama.cpp运行gpt-oss-120B：文本生成速度接近，提示处理速度则不然。**数值为空上下文下的每秒token数。
+- 来源：[Framework Community帖子](https://community.frame.work/t/dgx-spark-vs-strix-halo-initial-impressions/77055)，发布于2025年10月22日。这是单个用户的运行结果，并非受控实验室测试；同帖中Spark较早一次运行更低（1,816和45），此后软件也有变化。PromptQuorum未测试过任何一款机器。
+- **Spark作为CUDA一体设备出厂；Strix Halo是一台需要自行管理内存和后端设置的PC。**
+- **操作系统：** DGX Spark运行NVIDIA的DGX OS（Linux）；Strix Halo机器运行Windows或Linux，GPU后端为ROCm或Vulkan。
+- **Linux下的GPU内存：** [AMD的ROCm指南](https://rocm.docs.amd.com/en/latest/how-to/system-optimization/strixhalo.html)建议在BIOS中只保留少量专用显存（如0.5 GB）。共享池默认约为内存的一半，可用amd-ttm工具调高并重启。部分旧内核不受支持。
+- **Windows下的GPU内存：** [Corsair标注其128 GB工作站最多96 GB显存](https://www.corsair.com/us/en/c/ai-workstations)。
+- **两台机器：** [NVIDIA](https://www.nvidia.com/en-us/products/workstations/dgx-spark/)称两台128 GB Spark经ConnectX-7互联可支持最多400B参数的模型；Ryzen AI Halo只有一个10GbE端口。
+- **微调：** NVIDIA称单台Spark最多70B参数；我们未找到AMD的类似厂商说法。
+- RTX Spark与DGX Spark是不同的产品
+- **RTX Spark是NVIDIA面向Windows笔记本和紧凑型台式机的芯片；ASUS、Dell和MSI自2026年11月18日起销售台式机。**顶配为20核Arm架构Grace CPU、6,144个CUDA核心的Blackwell GPU和最高128 GB统一内存；[NVIDIA称](https://blogs.nvidia.com/blog/rtx-spark-desktop-local-ai-available-now/)可运行最多120B参数的本地模型。
+- [The Next Web](https://thenextweb.com/news/nvidia-rtx-spark-compact-desktops-asus-dell-msi-local-ai)报道MSI EdgeMesa N AI+为$4,399（64 GB）和$7,499（128 GB），ASUS ProArt GR1X从$4,499起。与DGX Spark不同，它运行Windows 11而非DGX OS。我们未找到它与Strix Halo的独立对比测试，PromptQuorum也未测试过它。
+- **超过128 GB：** Framework Desktop 192GB、192 GB版Ryzen AI Halo、[GMKtec EVO-X5 Pro](/zh/local-llms/gmktec-evo-x5-pro-local-ai-workstation)或192 GB的Beelink GTR9 Pro，价格接近Spark；库存与预订状态各不相同。
+- 把每台Strix Halo机器当作不同的处理器。请查看散热、功耗限制、接口和保修，而不是规格表上的芯片名称。
+- 在我们找到的独立测试中并非如此。StorageReview测得Spark在批量64下的全部18个vLLM服务场景中领先，不过其中两个解码密集型运行的差距在约12%以内。
+- 我们没有找到已发布的后续机型。2026年10月，NVIDIA增加了由合作伙伴销售的64 GB GB10配置，$4,999起；RTX Spark是另一条Windows产品线。
+- DGX Spark和RTX Spark有什么区别？
+- DGX Spark是基于GB10芯片、带ConnectX-7网络的Linux开发机。RTX Spark是NVIDIA面向笔记本和紧凑型台式机的Windows 11芯片，统一内存最高128 GB。
+- HP、Dell、ASUS的GB10机器与DGX Spark不同吗？
+- 它们使用同一GB10平台。ServeTheHome称64 GB合作伙伴机型来自Acer、ASUS、Dell、Gigabyte、HP和MSI，请比较存储、价格和支持。
+- 取决于操作系统和设置。Corsair称其128 GB型号在Windows上最多96 GB显存；Linux上可用AMD的amd-ttm工具提高上限。
+- https://blogs.nvidia.com/blog/rtx-spark-desktop-local-ai-available-now/
+- NVIDIA Blog: RTX Spark compact desktops
+- ASUS、Dell、MSI台式机发布，2026-11-18。
+- https://www.nvidia.com/en-us/products/rtx-spark/
+- https://thenextweb.com/news/nvidia-rtx-spark-compact-desktops-asus-dell-msi-local-ai
+- The Next Web: RTX Spark mini PCs
+- https://community.frame.work/t/dgx-spark-vs-strix-halo-initial-impressions/77055
+- Framework Community: DGX Spark vs. Strix Halo
+- https://rocm.docs.amd.com/en/latest/how-to/system-optimization/strixhalo.html
+- AMD ROCm: Ryzen AI Max system optimization
+- https://www.corsair.com/us/en/c/ai-workstations
+- https://www.bee-link.com/products/beelink-gtr9-pro-amd-ryzen-ai-max-395
+- https://www.gmktec.com/products/amd-ryzen%E2%84%A2-ai-max-395-evo-x2-ai-mini-pc
+- https://frame.work/products/desktop-diy-amd-aimax300/configuration/new
+- Framework Desktop DIY configurator
+- Una estación de trabajo de IA local es un sistema compacto, todo en una caja, con 128 GB o más de memoria unificada en un bus de 256 bits, pensado para ejecutar modelos de clase 100B que ningún mini PC de 32–64 GB puede cargar. El panorama incluye NVIDIA GB10 (DGX Spark), AMD Strix Halo (Ryzen AI Ma
+- **Compra AMD Strix Halo para la entrada más barata a 128 GB y la compatibilidad con x86/Windows; compra la DGX Spark si CUDA, el rendimiento o el clustering de dos cajas importan más que el precio.** Una prueba independiente con vLLM encontró a la Spark más rápida en los 18 escenarios con lote 64, a
+- Para el precio más bajo a 128 GB, elige un equipo AMD Ryzen AI Max+ 395 como el AMD Ryzen AI Halo, el Minisforum MS-S1 MAX o el GMKtec EVO-X2. Para más de 128 GB, mira el Framework Desktop, el Ryzen AI Halo o el GMKtec EVO-X5 Pro de 192 GB, a un precio parecido al de una Spark. Elige la propia Spark
+- Más memoria: 192 GB en equipos Ryzen AI Max 400 (Framework, AMD, GMKtec y otros)
+- Más rápida en la prueba de servicio de StorageReview: la DGX Spark
+- Cuatro plataformas, distintos compromisos
+- Velocidad para un solo usuario
+- Software, memoria de GPU y clustering
+- RTX Spark es otro producto
+- Las estaciones AMD Strix Halo se quedan por debajo de la NVIDIA DGX Spark en precio de entrada a 128 GB y ofrecen 192 GB, pero en la única prueba independiente que encontramos la Spark es más rápida en todos los escenarios con lote 64.
+- La prueba de servicio con vLLM de StorageReview favorece a la Spark en los 18 casos con lote 64; la prueba de un solo flujo de un usuario muestra velocidades de generación mucho más parecidas.
+- Cuatro plataformas, distintos compromisos
+- **La competencia real es entre plataformas, no entre marcas.** La mayoría de los equipos AMD comparten un procesador y se diferencian en refrigeración, límites de potencia, conectividad, firmware, garantía y precio.
+- Hasta 128 GB LPDDR5X (unificada)
+- Windows 11 con GPU Blackwell y CUDA
+- CPU Arm; NVIDIA no indica el ancho de banda; no hallamos comparativa independiente
+- Las cifras de la Spark proceden de la página de producto de NVIDIA; las de Intel, de la base de datos de especificaciones de NanoReview. Ni Framework ni AMD indican el ancho de banda del PRO 495 de 192 GB en las fuentes que leímos; el bus de 256 bits a 8533 MT/s da aproximadamente 273 GB/s por aritm
+- Ryzen AI Max+ PRO 495 con 192 GB de LPDDR5X-8533 en una caja de 4.5 L, disponible como DIY Edition o premontado con Fedora. Framework abrió las reservas el 30 de septiembre de 2026 para un único lote, con los primeros envíos previstos para noviembre. El 12 de diciembre de 2026, la tienda europea de 
+- Se vende por lotes de reserva; comprueba qué lote está abierto
+- El precio propio de HP en EE. UU. está por encima de los precios boutique de 128 GB / 2 TB que encontramos
+- Ryzen AI Max+ 395 con 128 GB de LPDDR5x-8000, doble 10GbE, USB4 v2 y una ranura de expansión PCIe x16, con compatibilidad de montaje en rack 2U. El 13 de diciembre de 2026, su tienda de EE. UU. ofrecía el modelo de 128 GB / 2 TB en oferta a $3,959. El MS-S1 MAX-P495 de 192 GB figuraba allí como agot
+- **Cada cifra de abajo es un precio de EE. UU. de la fuente indicada, en la fecha que indica la nota de la fuente; ninguna está convertida de otra moneda.** La escasez de memoria ha subido los precios varias veces en 2026 y varias líneas entran en conflicto entre vendedores, así que trata la tabla co
+- SSD de 2 TB; precio de Micro Center según HotHardware, 2026-06-13
+- Según HotHardware y BornCity (2026-10) para Micro Center; no confirmado en un distribuidor
+- Phoronix, 2026-09-30; el 2026-12-12 el lote 3 (diciembre) estaba agotado en la tienda UE
+- Citado por Phoronix, 2026-09-30
+- $3,959 oferta / $4,949 normal
+- Tienda de EE. UU. de Minisforum, 2026-12-13; 128 GB / 2 TB; 4 TB $4,199 / $5,249
+- Minisforum MS-S1 MAX P495
+- Tienda de Minisforum, 2026-12-13: agotado; versión 495 (no PRO) desde $6,599 para 2027, también agotada
+- Tienda GMKtec, 2026-12-13; ofertas de 1 TB y 2 TB (precio normal $3,999.99)
+- Tienda GMKtec, 2026-12-13; 192 GB
+- Tienda de EE. UU. de Corsair, 2026-12-13; 1 TB; precio normal $4,799.99
+- Tienda Beelink, 2026-12-13; 2 TB; precio normal $4,699
+- Tienda Beelink, 2026-12-13; Ryzen AI Max+ 495, 2 TB; precio normal $7,699
+- Precio en EE. UU. sin verificar; la tienda de Bosgame mostraba €2,939.95 (128 GB / 2 TB) el 2026-12-13
+- MSI EdgeMesa N AI+ (RTX Spark)
+- The Next Web, 2026-11-18; MSI EdgeMesa N AI+, 64 GB y 128 GB
+- No pudimos verificar el MSI PRO MAX EDGE AI+ 11M, por lo que no figura en la lista. Los precios que no estaban en una página de fabricante que abrimos nosotros mismos se atribuyen a la publicación que los informó. El configurador europeo de Framework mostraba el 2026-12-13 el sistema DIY de 128 GB d
+- **El único enfrentamiento directo con cifras publicadas que encontramos es la prueba de StorageReview del Ryzen AI Halo frente a la DGX Spark, y la Spark ganó en todos los casos con lote 64.** Ejecutó servicio online con vLLM en Linux sobre seis modelos. La Spark lideró por aproximadamente 2–13× en 
+- Las cifras principales de StorageReview miden el rendimiento de servicio con múltiples solicitudes y lote 64. Con lote 1, el Halo iba ligeramente por delante en Mistral Small 3.1 (9 frente a 8 tokens por segundo), así que las proporciones anteriores no describen el chat de un solo usuario; consulta 
+- Un solo usuario: generación parecida, el prompt no
+- **Un usuario de Framework Community midió gpt-oss-120B con llama.cpp en ambas plataformas: la generación de texto fue parecida y el procesamiento del prompt no.** Cifras en tokens por segundo con el contexto vacío.
+- Fuente: [hilo de Framework Community](https://community.frame.work/t/dgx-spark-vs-strix-halo-initial-impressions/77055), publicado el 22 de octubre de 2025. Son ejecuciones de un solo usuario, no pruebas de laboratorio controladas; una ejecución anterior en la Spark en el mismo mensaje fue menor (1,
+- Software, memoria de GPU y clustering
+- **La Spark llega como un equipo CUDA listo; un Strix Halo es un PC cuya memoria y backend gestionas tú.**
+- **Sistema operativo:** la DGX Spark usa DGX OS de NVIDIA (Linux); los equipos Strix Halo usan Windows o Linux, con ROCm o Vulkan.
+- **Memoria de GPU en Linux:** la [guía ROCm de AMD](https://rocm.docs.amd.com/en/latest/how-to/system-optimization/strixhalo.html) aconseja poca VRAM dedicada en la BIOS (por ejemplo 0.5 GB). La memoria compartida es por defecto cerca de la mitad de la RAM y se amplía con la herramienta amd-ttm y un 
+- **Memoria de GPU en Windows:** [Corsair indica hasta 96 GB de VRAM](https://www.corsair.com/us/en/c/ai-workstations) en su estación de 128 GB.
+- **Dos equipos:** [NVIDIA](https://www.nvidia.com/en-us/products/workstations/dgx-spark/) indica modelos de hasta 400B parámetros con dos Spark de 128 GB unidas por ConnectX-7; el Ryzen AI Halo tiene un solo puerto 10GbE.
+- **Fine-tuning:** NVIDIA indica hasta 70B parámetros en una Spark; no hallamos una afirmación comparable de AMD.
+- RTX Spark es un producto distinto de DGX Spark
+- **RTX Spark es el chip de NVIDIA para portátiles y mini PC con Windows; ASUS, Dell y MSI venden esos equipos desde el 18 de noviembre de 2026.** La configuración superior lleva una CPU Grace Arm de 20 núcleos, una GPU Blackwell con 6,144 núcleos CUDA y hasta 128 GB de memoria unificada; [según NVIDI
+- [The Next Web](https://thenextweb.com/news/nvidia-rtx-spark-compact-desktops-asus-dell-msi-local-ai) indica $4,399 (64 GB) y $7,499 (128 GB) para el MSI EdgeMesa N AI+, y desde $4,499 para el ASUS ProArt GR1X. A diferencia de la DGX Spark, usa Windows 11 y no DGX OS. No hallamos ninguna prueba indep
+- **Más de 128 GB:** Framework Desktop 192GB, el Ryzen AI Halo de 192 GB, el [GMKtec EVO-X5 Pro](/es/local-llms/gmktec-evo-x5-pro-local-ai-workstation) o un Beelink GTR9 Pro de 192 GB, a un precio cercano al de una Spark; el stock y las reservas varían.
+- Tratar cada caja Strix Halo como un procesador distinto. Fíjate en la refrigeración, los límites de potencia, los puertos y la garantía en lugar del nombre del chip en la ficha técnica.
+- No, en la prueba independiente que encontramos. StorageReview midió a la Spark por delante en los 18 escenarios de servicio con vLLM con lote 64, aunque dos ejecuciones con mucha decodificación quedaron dentro de un 12% aproximadamente.
+- ¿Tiene sucesor la DGX Spark?
+- No hallamos ningún sucesor anunciado. En octubre de 2026 NVIDIA añadió una configuración GB10 de 64 GB que venden sus socios desde $4,999; RTX Spark es una línea Windows aparte.
+- ¿En qué se diferencian DGX Spark y RTX Spark?
+- DGX Spark es un equipo de desarrollo Linux con chip GB10 y red ConnectX-7. RTX Spark es el chip Windows 11 de NVIDIA para portátiles y mini PC, con hasta 128 GB de memoria unificada.
+- ¿Difieren los equipos GB10 de HP, Dell y ASUS de una DGX Spark?
+- Usan la misma plataforma GB10. Según ServeTheHome, los sistemas de 64 GB de los socios vienen de Acer, ASUS, Dell, Gigabyte, HP y MSI; compara almacenamiento, precio y soporte.
+- ¿Cuánta memoria puede usar la GPU en Strix Halo?
+- Depende del sistema y los ajustes. Corsair indica hasta 96 GB de VRAM en Windows en su modelo de 128 GB; en Linux la herramienta amd-ttm de AMD permite subir el límite.
+- https://blogs.nvidia.com/blog/rtx-spark-desktop-local-ai-available-now/
+- NVIDIA Blog: RTX Spark compact desktops
+- Anuncio de los equipos de ASUS, Dell y MSI, publicado el 2026-11-18.
+- https://www.nvidia.com/en-us/products/rtx-spark/
+- Configuraciones de sobremesa y portátil.
+- https://thenextweb.com/news/nvidia-rtx-spark-compact-desktops-asus-dell-msi-local-ai
+- The Next Web: RTX Spark mini PCs
+- Precios de los equipos RTX Spark.
+- https://community.frame.work/t/dgx-spark-vs-strix-halo-initial-impressions/77055
+- Framework Community: DGX Spark vs. Strix Halo
+- Cifras de llama.cpp medidas por un usuario en ambas plataformas.
+- https://rocm.docs.amd.com/en/latest/how-to/system-optimization/strixhalo.html
+- AMD ROCm: Ryzen AI Max system optimization
+- Ajustes de memoria y kernel para Ryzen AI Max.
+- https://www.corsair.com/us/en/c/ai-workstations
+- Precio y configuración de la AI Workstation 300.
+- https://www.bee-link.com/products/beelink-gtr9-pro-amd-ryzen-ai-max-395
+- Precios y variantes del GTR9 Pro.
+- https://www.gmktec.com/products/amd-ryzen%E2%84%A2-ai-max-395-evo-x2-ai-mini-pc
+- Precios del EVO-X2 y del EVO-X5 Pro.
+- https://frame.work/products/desktop-diy-amd-aimax300/configuration/new
+- Framework Desktop DIY configurator
+- Precios en euros del Framework Desktop.
+- Uma workstation de IA local é um sistema compacto, em uma única caixa, com 128 GB ou mais de memória unificada em barramento de 256 bits, feito para rodar modelos da classe de 100B que nenhum mini PC de 32 a 64 GB consegue carregar. O cenário inclui NVIDIA GB10 (DGX Spark), AMD Strix Halo (Ryzen AI 
+- **Compre AMD Strix Halo para a entrada mais barata em 128 GB e compatibilidade com x86/Windows; compre o DGX Spark se CUDA, throughput ou clustering de duas caixas pesarem mais que o preço.** Um teste independente com vLLM encontrou o Spark mais rápido em todos os 18 cenários em batch 64, por cerca 
+- Para o menor preço em 128 GB, escolha uma máquina AMD Ryzen AI Max+ 395, como o AMD Ryzen AI Halo, o Minisforum MS-S1 MAX ou o GMKtec EVO-X2. Para mais de 128 GB, veja o Framework Desktop, o Ryzen AI Halo ou o GMKtec EVO-X5 Pro de 192 GB, a um preço próximo ao de um Spark. Escolha o próprio Spark qu
+- Mais memória: 192 GB em sistemas Ryzen AI Max 400 (Framework, AMD, GMKtec e outros)
+- Mais rápido no teste de serving da StorageReview: o DGX Spark
+- Quatro plataformas, diferentes concessões
+- Velocidade para um único usuário
+- Software, memória da GPU e clustering
+- RTX Spark é outro produto
+- As workstations AMD Strix Halo custam menos que o NVIDIA DGX Spark na entrada de 128 GB e oferecem 192 GB, mas no único teste independente que encontramos o Spark é mais rápido em todos os cenários em batch 64.
+- O teste de serving com vLLM da StorageReview favorece o Spark nos 18 casos em batch 64; o teste de fluxo único de um usuário mostra velocidades de geração bem mais próximas.
+- Quatro plataformas, diferentes concessões
+- **A competição real é entre plataformas, não entre marcas.** A maioria das máquinas AMD compartilha um único processador e se diferencia em refrigeração, limites de potência, conectividade, firmware, garantia e preço.
+- Até 128 GB LPDDR5X (unificada)
+- Windows 11 com GPU Blackwell e CUDA
+- CPU Arm; a NVIDIA não informa a largura de banda; sem comparação independente
+- Os números do Spark vêm da página de produto da NVIDIA; os da Intel vêm do banco de dados de especificações da NanoReview. A largura de banda do PRO 495 de 192 GB não é informada pela Framework nem pela AMD nas fontes que lemos; o barramento de 256 bits a 8533 MT/s resulta em cerca de 273 GB/s por c
+- Ryzen AI Max+ PRO 495 com 192 GB de LPDDR5X-8533 em um gabinete de 4.5 L, oferecido como DIY Edition ou pré-montado com Fedora. A Framework abriu as pré-encomendas em 30 de setembro de 2026 para um único lote, com as primeiras remessas previstas para novembro. Em 12 de dezembro de 2026, a loja europ
+- Vendido em lotes de pré-encomenda; veja qual lote está aberto
+- O preço da própria HP nos EUA fica acima dos preços boutique de 128 GB / 2 TB que encontramos
+- Ryzen AI Max+ 395 com 128 GB de LPDDR5x-8000, 10GbE duplo, USB4 v2 e um slot de expansão PCIe x16, com suporte a montagem em rack 2U. Em 13 de dezembro de 2026, a loja dos EUA oferecia o modelo de 128 GB / 2 TB em promoção por $3,959. O MS-S1 MAX-P495 de 192 GB aparecia ali como esgotado.
+- **Todos os valores abaixo são preços dos EUA, da fonte indicada, na data indicada na nota de fonte; nenhum foi convertido de outra moeda.** A escassez de memória elevou os preços repetidas vezes em 2026 e várias linhas divergem entre vendedores, então trate a tabela como um retrato do momento e abra
+- SSD de 2 TB; preço da Micro Center segundo a HotHardware, 2026-06-13
+- Segundo HotHardware e BornCity (2026-10) para a Micro Center; não confirmado em varejista
+- Phoronix, 2026-09-30; em 2026-12-12 o lote 3 (dezembro) estava esgotado na loja da UE
+- Citado pela Phoronix, 2026-09-30
+- $3,959 promo / $4,949 normal
+- Loja dos EUA da Minisforum, 2026-12-13; 128 GB / 2 TB; 4 TB $4,199 / $5,249
+- Minisforum MS-S1 MAX P495
+- Loja da Minisforum, 2026-12-13: esgotado; versão 495 (não PRO) a partir de $6,599 para 2027, também esgotada
+- Loja GMKtec, 2026-12-13; promoções de 1 TB e 2 TB (preço normal $3,999.99)
+- Loja GMKtec, 2026-12-13; 192 GB
+- Loja dos EUA da Corsair, 2026-12-13; 1 TB; preço normal $4,799.99
+- Loja Beelink, 2026-12-13; 2 TB; preço normal $4,699
+- Loja Beelink, 2026-12-13; Ryzen AI Max+ 495, 2 TB; preço normal $7,699
+- Preço nos EUA não verificado; a loja da Bosgame mostrava €2,939.95 (128 GB / 2 TB) em 2026-12-13
+- MSI EdgeMesa N AI+ (RTX Spark)
+- The Next Web, 2026-11-18; MSI EdgeMesa N AI+, 64 GB e 128 GB
+- Não conseguimos verificar o MSI PRO MAX EDGE AI+ 11M, por isso ele não está listado. Os preços que não estavam em uma página de fabricante aberta por nós são atribuídos à publicação que os reportou. O configurador europeu da Framework mostrava em 2026-12-13 o sistema DIY de 128 GB a partir de 3.889 
+- **O único confronto direto com números publicados que encontramos é o teste Ryzen AI Halo vs. DGX Spark da StorageReview, e o Spark venceu todos os casos em batch 64.** Ele rodou serving online com vLLM no Linux, com seis modelos. O Spark liderou por cerca de 2 a 13 vezes em 16 dos 18 cenários e por
+- Os números principais da StorageReview medem o throughput de serving com várias requisições em batch 64. Em batch 1, o Halo ficou ligeiramente à frente no Mistral Small 3.1 (9 contra 8 tokens por segundo), então as proporções acima não descrevem o chat de um único usuário; veja a próxima seção. As c
+- Usuário único: geração próxima, prompt nem tanto
+- **Um usuário da Framework Community mediu o gpt-oss-120B com llama.cpp nas duas plataformas: a geração de texto ficou próxima e o processamento do prompt, não.** Valores em tokens por segundo com o contexto vazio.
+- Fonte: [tópico da Framework Community](https://community.frame.work/t/dgx-spark-vs-strix-halo-initial-impressions/77055), publicado em 22 de outubro de 2025. São execuções de um único usuário, não testes de laboratório controlados; uma execução anterior no Spark na mesma postagem foi menor (1,816 e 
+- Software, memória da GPU e clustering
+- **O Spark chega como um aparelho CUDA pronto; um Strix Halo é um PC cuja memória e backend você mesmo gerencia.**
+- **Sistema operacional:** o DGX Spark roda o DGX OS da NVIDIA (Linux); máquinas Strix Halo rodam Windows ou Linux, com ROCm ou Vulkan.
+- **Memória da GPU no Linux:** o [guia ROCm da AMD](https://rocm.docs.amd.com/en/latest/how-to/system-optimization/strixhalo.html) recomenda pouca VRAM dedicada na BIOS (por exemplo 0.5 GB). A memória compartilhada é por padrão cerca de metade da RAM e pode ser ampliada com a ferramenta amd-ttm, segui
+- **Memória da GPU no Windows:** [a Corsair informa até 96 GB de VRAM](https://www.corsair.com/us/en/c/ai-workstations) na estação de 128 GB.
+- **Duas máquinas:** a [NVIDIA](https://www.nvidia.com/en-us/products/workstations/dgx-spark/) indica modelos de até 400B parâmetros com dois Spark de 128 GB ligados por ConnectX-7; o Ryzen AI Halo tem uma única porta 10GbE.
+- **Fine-tuning:** a NVIDIA indica até 70B parâmetros em um Spark; não encontramos afirmação comparável da AMD.
+- RTX Spark é um produto diferente do DGX Spark
+- **A RTX Spark é o chip da NVIDIA para notebooks e mini PCs com Windows; ASUS, Dell e MSI vendem os desktops desde 18 de novembro de 2026.** A configuração superior tem CPU Grace Arm de 20 núcleos, GPU Blackwell com 6,144 núcleos CUDA e até 128 GB de memória unificada; [segundo a NVIDIA](https://blog
+- A [The Next Web](https://thenextweb.com/news/nvidia-rtx-spark-compact-desktops-asus-dell-msi-local-ai) informa $4,399 (64 GB) e $7,499 (128 GB) para o MSI EdgeMesa N AI+, e a partir de $4,499 para o ASUS ProArt GR1X. Diferente do DGX Spark, ele roda Windows 11, não o DGX OS. Não encontramos teste in
+- **Mais de 128 GB:** Framework Desktop 192GB, o Ryzen AI Halo de 192 GB, o [GMKtec EVO-X5 Pro](/pt/local-llms/gmktec-evo-x5-pro-local-ai-workstation) ou um Beelink GTR9 Pro de 192 GB, a um preço próximo ao de um Spark; estoque e pré-encomenda variam.
+- Tratar cada caixa Strix Halo como um processador diferente. Verifique refrigeração, limites de potência, portas e garantia em vez do nome do chip na ficha técnica.
+- Não, no teste independente que encontramos. A StorageReview mediu o Spark à frente nos 18 cenários de serving com vLLM em batch 64, embora duas execuções com carga predominante de decode tenham ficado a cerca de 12%.
+- O DGX Spark tem sucessor?
+- Não encontramos sucessor anunciado. Em outubro de 2026 a NVIDIA adicionou uma configuração GB10 de 64 GB vendida por parceiros a partir de $4,999; a RTX Spark é uma linha Windows separada.
+- Qual a diferença entre DGX Spark e RTX Spark?
+- O DGX Spark é uma máquina de desenvolvimento Linux com chip GB10 e rede ConnectX-7. A RTX Spark é o chip Windows 11 da NVIDIA para notebooks e mini PCs, com até 128 GB de memória unificada.
+- As máquinas GB10 da HP, Dell e ASUS diferem de um DGX Spark?
+- Usam a mesma plataforma GB10. Segundo a ServeTheHome, os sistemas de 64 GB dos parceiros vêm de Acer, ASUS, Dell, Gigabyte, HP e MSI; compare armazenamento, preço e suporte.
+- Quanta memória a GPU pode usar no Strix Halo?
+- Depende do sistema e das configurações. A Corsair informa até 96 GB de VRAM no Windows em seu modelo de 128 GB; no Linux, a ferramenta amd-ttm da AMD permite elevar o limite.
+- https://blogs.nvidia.com/blog/rtx-spark-desktop-local-ai-available-now/
+- NVIDIA Blog: RTX Spark compact desktops
+- Anúncio dos desktops da ASUS, Dell e MSI, publicado em 2026-11-18.
+- https://www.nvidia.com/en-us/products/rtx-spark/
+- Configurações de desktop e notebook.
+- https://thenextweb.com/news/nvidia-rtx-spark-compact-desktops-asus-dell-msi-local-ai
+- The Next Web: RTX Spark mini PCs
+- Preços dos desktops RTX Spark.
+- https://community.frame.work/t/dgx-spark-vs-strix-halo-initial-impressions/77055
+- Framework Community: DGX Spark vs. Strix Halo
+- Números de llama.cpp medidos por um usuário nas duas plataformas.
+- https://rocm.docs.amd.com/en/latest/how-to/system-optimization/strixhalo.html
+- AMD ROCm: Ryzen AI Max system optimization
+- Ajustes de memória e kernel para Ryzen AI Max.
+- https://www.corsair.com/us/en/c/ai-workstations
+- Preço e configuração da AI Workstation 300.
+- https://www.bee-link.com/products/beelink-gtr9-pro-amd-ryzen-ai-max-395
+- Preços e variantes do GTR9 Pro.
+- https://www.gmktec.com/products/amd-ryzen%E2%84%A2-ai-max-395-evo-x2-ai-mini-pc
+- Preços do EVO-X2 e do EVO-X5 Pro.
+- https://frame.work/products/desktop-diy-amd-aimax300/configuration/new
+- Framework Desktop DIY configurator
+- Preços em euros do Framework Desktop.
+- محطة عمل الذكاء الاصطناعي المحلي هي جهاز مدمج في صندوق واحد بذاكرة موحدة بسعة 128 GB أو أكثر على ناقل بعرض 256 بت، صُمم لتشغيل نماذج من فئة 100B لا يستطيع أي كمبيوتر مصغر بذاكرة 32–64 GB تحميلها. يضم المجال NVIDIA GB10 (في DGX Spark) وAMD Strix Halo (شريحتا Ryzen AI Max+ 395 وPRO 495) وRTX Spark الأ
+- **اشترِ AMD Strix Halo لأرخص مدخل بذاكرة 128 GB وللتوافق مع x86/Windows؛ واشترِ DGX Spark إذا كانت CUDA أو الإنتاجية أو ربط جهازين أهم من السعر.** وجد اختبار vLLM مستقل أن Spark أسرع في جميع السيناريوهات الـ18 بحجم دفعة 64، بنحو 2–13 ضعفًا في 16 منها، لذا فميزة AMD هي السعة مقابل كل دولار وليست السر
+- لأقل سعر بذاكرة 128 GB، اختر جهازًا بشريحة AMD Ryzen AI Max+ 395 مثل AMD Ryzen AI Halo أو Minisforum MS-S1 MAX أو GMKtec EVO-X2. وللحصول على أكثر من 128 GB، انظر إلى Framework Desktop أو Ryzen AI Halo أو GMKtec EVO-X5 Pro بذاكرة 192 GB، بسعر يقارب سعر Spark. اختر Spark نفسه عندما تحسم CUDA أو الضبط 
+- الأكثر ذاكرة: 192 GB في أنظمة Ryzen AI Max 400 (Framework وAMD وGMKtec وغيرها)
+- الأسرع في اختبار الخدمة من StorageReview: DGX Spark
+- أربع منصات بمقايضات مختلفة
+- البرمجيات وذاكرة GPU وربط الأجهزة
+- تتفوق محطات عمل AMD Strix Halo على NVIDIA DGX Spark في سعر الدخول بذاكرة 128 GB وتوفر 192 GB، لكن في الاختبار المستقل الوحيد الذي وجدناه كان Spark أسرع في كل سيناريو بحجم دفعة 64.
+- يرجّح اختبار خدمة vLLM من StorageReview كفة Spark في الحالات الـ18 كلها بحجم دفعة 64؛ أما اختبار مستخدم واحد لتدفق منفرد فيُظهر سرعات توليد أقرب بكثير.
+- أربع منصات بمقايضات مختلفة
+- **المنافسة الحقيقية بين المنصّات، لا بين العلامات التجارية.** تتشارك معظم أجهزة AMD معالجًا واحدًا وتختلف في التبريد وحدود الطاقة والاتصال والبرنامج الثابت والضمان والسعر.
+- حتى 128 GB من LPDDR5X (موحدة)
+- Windows 11 مع GPU Blackwell وCUDA
+- معالج Arm؛ عرض النطاق غير مذكور لدى NVIDIA؛ لم نجد مقارنة مستقلة
+- أرقام Spark من صفحة منتج NVIDIA؛ وأرقام Intel من قاعدة مواصفات NanoReview. لم تذكر Framework ولا AMD عرض النطاق الترددي لطراز PRO 495 بذاكرة 192 GB في المصادر التي قرأناها؛ والناقل بعرض 256 بت عند 8533 MT/s يعطي حسابيًا نحو 273 GB/s، ولم نرَ هذا الرقم مقيسًا بشكل مستقل. أرقام RTX Spark من صفحة منتج 
+- شريحة Ryzen AI Max+ PRO 495 مع 192 GB من LPDDR5X-8533 في هيكل بسعة 4.5 L، متاح بإصدار DIY أو مجمّعًا مسبقًا مع Fedora. فتحت Framework الطلب المسبق في 30 سبتمبر 2026 لدفعة واحدة فقط، مع توقع أولى الشحنات في نوفمبر. في 12 ديسمبر 2026 أظهر متجر Framework الأوروبي أن الدفعتين 1 و2 شُحنتا وأن الدفعة 3 في
+- يُباع على دفعات طلب مسبق؛ تحقق من الدفعة المتاحة
+- سعر HP في الولايات المتحدة أعلى من أسعار أجهزة البوتيك بفئة 128 GB / 2 TB التي وجدناها
+- شريحة Ryzen AI Max+ 395 مع 128 GB من LPDDR5x-8000 وشبكتَي 10GbE وUSB4 v2 وفتحة توسعة PCIe x16، مع دعم التركيب في رف 2U. في 13 ديسمبر 2026 عرض متجرها الأمريكي طراز 128 GB / 2 TB بسعر مخفّض $3,959. وكان MS-S1 MAX-P495 بذاكرة 192 GB معروضًا هناك على أنه نافد.
+- **كل رقم أدناه سعر أمريكي من المصدر المذكور بالتاريخ المذكور في ملاحظة المصدر؛ ولا شيء منه محوَّل من عملة أخرى.** رفعت نقائص الذاكرة الأسعار مرارًا في 2026، وتتعارض عدة أسطر بين البائعين، فاعتبر الجدول لقطة آنية وافتح صفحة المصنّع قبل الطلب. الأسعار الأوروبية تختلف؛ وتذكر الملاحظة أسفل الجدول سعرين 
+- SSD بسعة 2 TB؛ سعر Micro Center وفق HotHardware، 2026-06-13
+- وفق HotHardware وBornCity (2026-10) لمتاجر Micro Center؛ غير مؤكد لدى بائع تجزئة
+- Phoronix، 2026-09-30؛ في 2026-12-12 كانت الدفعة 3 (ديسمبر) نافدة في متجر Framework الأوروبي
+- نقلته Phoronix، 2026-09-30
+- $3,959 مخفّض / $4,949 العادي
+- متجر Minisforum الأمريكي، 2026-12-13؛ 128 GB / 2 TB؛ 4 TB بسعر $4,199 / $5,249
+- Minisforum MS-S1 MAX P495
+- متجر Minisforum، 2026-12-13: نافد؛ نسخة 495 (غير PRO) من $6,599 لعام 2027، نافدة أيضًا
+- متجر GMKtec، 2026-12-13؛ أسعار مخفّضة لطرازي 1 TB و2 TB (السعر العادي $3,999.99)
+- متجر GMKtec، 2026-12-13؛ 192 GB
+- متجر Corsair الأمريكي، 2026-12-13؛ 1 TB؛ السعر العادي $4,799.99
+- متجر Beelink، 2026-12-13؛ 2 TB؛ السعر العادي $4,699
+- متجر Beelink، 2026-12-13؛ Ryzen AI Max+ 495، 2 TB؛ السعر العادي $7,699
+- السعر الأمريكي غير مؤكد؛ عرض متجر Bosgame €2,939.95 (128 GB / 2 TB) في 2026-12-13
+- MSI EdgeMesa N AI+ (RTX Spark)
+- The Next Web، 2026-11-18؛ MSI EdgeMesa N AI+، بذاكرة 64 GB و128 GB
+- لم نستطع التحقق من MSI PRO MAX EDGE AI+ 11M، لذا لم يُدرج. الأسعار التي لم تكن على صفحة مصنّع فتحناها بأنفسنا تُنسب إلى المطبوعة التي أوردتها. أظهر مُكوّن Framework الأوروبي في 2026-12-13 نظام DIY بذاكرة 128 GB من 3,889 € (نافد) وطلبات مسبقة لسلسلة PRO 400 من 7,659 €.
+- **المواجهة المباشرة الوحيدة التي وجدنا لها أرقامًا منشورة هي اختبار StorageReview لـRyzen AI Halo مقابل DGX Spark، وقد فاز فيه Spark في كل حالة بحجم دفعة 64.** شغّل الاختبار خدمة vLLM عبر الإنترنت على لينكس على ستة نماذج. تقدّم Spark بنحو 2–13 ضعفًا في 16 من 18 سيناريو، وبنحو 11–12% في السيناريوهين 
+- تقيس أرقام StorageReview الرئيسية إنتاجية خدمة طلبات متعددة بحجم دفعة 64. وعند حجم دفعة 1 تقدّم Halo قليلًا في Mistral Small 3.1 (9 مقابل 8 رموز في الثانية)، لذا لا تصف النسب أعلاه محادثة المستخدم الواحد؛ انظر القسم التالي. أما المقارنات التي تنشرها AMD بنفسها، ومنها المقارنات مع Intel، فهي اختبارات
+- مستخدم واحد: التوليد متقارب ومعالجة الطلب ليست كذلك
+- **قاس أحد أعضاء Framework Community نموذج gpt-oss-120B في llama.cpp على المنصتين: كانت سرعة توليد النص متقاربة، أما معالجة الطلب فلا.** الأرقام بالرموز في الثانية عند سياق فارغ.
+- المصدر: [موضوع Framework Community](https://community.frame.work/t/dgx-spark-vs-strix-halo-initial-impressions/77055) المنشور في 22 أكتوبر 2025. هذه تشغيلات مستخدم واحد وليست اختبارات مختبرية مضبوطة؛ وكان تشغيل أسبق لـSpark في المنشور نفسه أقل (1,816 و45)، وقد تغيرت البرمجيات منذئذ. لم تختبر PromptQ
+- البرمجيات وذاكرة GPU وربط الأجهزة
+- **يصل Spark جهاز CUDA جاهزًا؛ أما Strix Halo فحاسوب تدير أنت إعدادات ذاكرته وواجهته الخلفية.**
+- **نظام التشغيل:** يعمل DGX Spark بنظام DGX OS من NVIDIA (لينكس)؛ وتعمل أجهزة Strix Halo بويندوز أو لينكس مع ROCm أو Vulkan.
+- **ذاكرة GPU على لينكس:** ينصح [دليل ROCm من AMD](https://rocm.docs.amd.com/en/latest/how-to/system-optimization/strixhalo.html) بتخصيص VRAM صغير في BIOS (مثل 0.5 GB). تبلغ الذاكرة المشتركة افتراضيًا نحو نصف الـRAM ويمكن رفعها بأداة amd-ttm ثم إعادة التشغيل. بعض الأنوية القديمة غير مدعومة.
+- **ذاكرة GPU على ويندوز:** [تذكر Corsair حتى 96 GB من VRAM](https://www.corsair.com/us/en/c/ai-workstations) في محطتها بذاكرة 128 GB.
+- **جهازان:** تحدد [NVIDIA](https://www.nvidia.com/en-us/products/workstations/dgx-spark/) نماذج حتى 400B معامل لجهازي Spark بذاكرة 128 GB مربوطين عبر ConnectX-7؛ ولدى Ryzen AI Halo منفذ 10GbE واحد.
+- **الضبط الدقيق:** تذكر NVIDIA حتى 70B معامل على Spark واحد؛ ولم نجد ادعاءً مماثلًا من AMD.
+- RTX Spark منتج مختلف عن DGX Spark
+- **RTX Spark هي شريحة NVIDIA لحواسيب Windows المحمولة والمكتبية المدمجة؛ وتبيع ASUS وDell وMSI الأجهزة المكتبية منذ 18 نوفمبر 2026.** يضم الإعداد الأعلى معالج Grace من Arm بـ20 نواة وGPU Blackwell بـ6,144 نواة CUDA وحتى 128 GB من الذاكرة الموحدة؛ [وتقول NVIDIA](https://blogs.nvidia.com/blog/rtx-spark
+- تذكر [The Next Web](https://thenextweb.com/news/nvidia-rtx-spark-compact-desktops-asus-dell-msi-local-ai) سعر $4,399 (64 GB) و$7,499 (128 GB) لجهاز MSI EdgeMesa N AI+، ومن $4,499 لجهاز ASUS ProArt GR1X. وعلى خلاف DGX Spark يعمل بنظام Windows 11 لا DGX OS. لم نجد اختبارًا مستقلًا له أمام Strix Halo، 
+- **أكثر من 128 GB:** Framework Desktop 192GB أو Ryzen AI Halo بذاكرة 192 GB أو [GMKtec EVO-X5 Pro](/ar/local-llms/gmktec-evo-x5-pro-local-ai-workstation) أو Beelink GTR9 Pro بذاكرة 192 GB، بسعر يقارب سعر Spark؛ وتختلف حالة المخزون والطلب المسبق.
+- التعامل مع كل صندوق Strix Halo على أنه معالج مختلف. تحقق من التبريد وحدود الطاقة والمنافذ والضمان بدل اسم الشريحة في ورقة المواصفات.
+- لا، بحسب الاختبار المستقل الذي وجدناه. قاست StorageReview تقدّم Spark في جميع سيناريوهات خدمة vLLM الـ18 بحجم دفعة 64، رغم أن تشغيلين يعتمدان على فك الترميز (decode) كانا ضمن نحو 12%.
+- هل يوجد جهاز خليفة لـDGX Spark؟
+- لم نجد خليفة معلنًا. في أكتوبر 2026 أضافت NVIDIA إعداد GB10 بذاكرة 64 GB يبيعه الشركاء من $4,999؛ أما RTX Spark فخط منتجات Windows منفصل.
+- ما الفرق بين DGX Spark وRTX Spark؟
+- DGX Spark جهاز تطوير بنظام لينكس بشريحة GB10 وشبكة ConnectX-7. أما RTX Spark فشريحة NVIDIA لأجهزة Windows 11 المحمولة والمكتبية المدمجة بذاكرة موحدة حتى 128 GB.
+- هل تختلف أجهزة GB10 من HP وDell وASUS عن DGX Spark؟
+- تستخدم منصة GB10 نفسها. وتقول ServeTheHome إن أنظمة الشركاء بذاكرة 64 GB تأتي من Acer وASUS وDell وGigabyte وHP وMSI، فقارن التخزين والسعر والدعم.
+- كم من الذاكرة يمكن لـGPU استخدامه على Strix Halo؟
+- يعتمد ذلك على نظام التشغيل والإعدادات. تذكر Corsair حتى 96 GB من VRAM على ويندوز لطرازها بذاكرة 128 GB؛ وعلى لينكس ترفع أداة amd-ttm من AMD الحد.
+- https://blogs.nvidia.com/blog/rtx-spark-desktop-local-ai-available-now/
+- NVIDIA Blog: RTX Spark compact desktops
+- إعلان أجهزة ASUS وDell وMSI المكتبية، المنشور في 2026-11-18.
+- https://www.nvidia.com/en-us/products/rtx-spark/
+- إعدادات المكتبي والمحمول.
+- https://thenextweb.com/news/nvidia-rtx-spark-compact-desktops-asus-dell-msi-local-ai
+- The Next Web: RTX Spark mini PCs
+- أسعار أجهزة RTX Spark المكتبية.
+- https://community.frame.work/t/dgx-spark-vs-strix-halo-initial-impressions/77055
+- Framework Community: DGX Spark vs. Strix Halo
+- أرقام llama.cpp قاسها مستخدم على المنصتين.
+- https://rocm.docs.amd.com/en/latest/how-to/system-optimization/strixhalo.html
+- AMD ROCm: Ryzen AI Max system optimization
+- إعدادات الذاكرة والنواة لشرائح Ryzen AI Max.
+- https://www.corsair.com/us/en/c/ai-workstations
+- سعر وإعداد AI Workstation 300.
+- https://www.bee-link.com/products/beelink-gtr9-pro-amd-ryzen-ai-max-395
+- https://www.gmktec.com/products/amd-ryzen%E2%84%A2-ai-max-395-evo-x2-ai-mini-pc
+- أسعار EVO-X2 وEVO-X5 Pro.
+- https://frame.work/products/desktop-diy-amd-aimax300/configuration/new
+- Framework Desktop DIY configurator
+- أسعار Framework Desktop باليورو.
+- 로컬 AI 워크스테이션은 256비트 버스에 128GB 이상의 통합 메모리를 갖춘 소형 일체형 시스템으로, 32~64GB 미니 PC로는 불러올 수 없는 100B급 모델을 실행하기 위해 만들어졌습니다. 이 분야에는 NVIDIA GB10(DGX Spark), AMD Strix Halo(Ryzen AI Max+ 395 및 PRO 495), NVIDIA의 더 새로운 Windows 기반 RTX Spark, 그리고 아직 관망 단계인 Intel Panther Lake가 있습니다. AMD는 메모리 선택지, x86 호환성, 진입 가격에서 앞서고, N
+- **가장 저렴한 128GB 진입과 x86/Windows 호환성이 중요하다면 AMD Strix Halo를, 가격보다 CUDA, 처리량, 2대 클러스터링이 중요하다면 DGX Spark를 구매하십시오.** 독립적인 vLLM 테스트에서 Spark는 배치 64의 18개 시나리오 모두에서 더 빨랐고, 그중 16개에서는 대략 2~13배 앞섰습니다. 따라서 AMD의 강점은 속도가 아니라 달러당 용량입니다. 이 기기들은 32~64GB를 탑재한 일반 Intel Core Ultra 미니 PC와는 별개의 범주입니다.
+- 128GB를 가장 낮은 가격에 원한다면 AMD Ryzen AI Halo, Minisforum MS-S1 MAX, GMKtec EVO-X2 같은 AMD Ryzen AI Max+ 395 기기를 선택하십시오. 128GB를 넘는 메모리가 필요하다면 192GB Framework Desktop, Ryzen AI Halo, GMKtec EVO-X5 Pro를 살펴보십시오. 가격은 Spark와 비슷합니다. CUDA, 파인튜닝, 2대 연결이 구매를 좌우한다면 Spark 자체를 선택하십시오.
+- 최대 메모리: Ryzen AI Max 400 시스템의 192GB(Framework, AMD, GMKtec 등)
+- StorageReview 서빙 테스트에서 더 빠름: DGX Spark
+- AMD Strix Halo 워크스테이션은 128GB 진입 가격에서 NVIDIA DGX Spark보다 저렴하고 192GB도 제공하지만, 저희가 찾은 유일한 독립 테스트에서는 배치 64의 모든 시나리오에서 Spark가 더 빨랐습니다.
+- StorageReview의 vLLM 서빙 테스트에서는 배치 64의 18개 사례 모두 Spark가 우세했으며, 한 사용자의 단일 스트림 측정에서는 생성 속도 차이가 훨씬 작았습니다.
+- **실질적인 경쟁은 브랜드 사이가 아니라 플랫폼 사이에서 벌어집니다.** AMD 기기 대부분은 하나의 프로세서를 공유하며 냉각, 전력 제한, 연결성, 펌웨어, 보증, 가격에서 차이가 납니다.
+- Blackwell GPU와 CUDA를 갖춘 Windows 11
+- Arm CPU. NVIDIA 제품 페이지에 대역폭 미기재, 독립 직접 비교 미확인
+- Spark 수치는 NVIDIA 제품 페이지, Intel 수치는 NanoReview 사양 데이터베이스에서 가져왔습니다. 192GB PRO 495의 대역폭은 저희가 읽은 자료에서 Framework나 AMD가 명시하지 않았습니다. 8533 MT/s의 256비트 버스로 계산하면 약 273 GB/s이지만, 독립적으로 측정된 값은 확인하지 못했습니다. RTX Spark 정보는 NVIDIA 제품 페이지와 블로그에서 가져왔습니다.
+- 4.5L 케이스에 LPDDR5X-8533 192GB를 탑재한 Ryzen AI Max+ PRO 495 기기로, DIY Edition 또는 Fedora가 설치된 완제품으로 제공됩니다. Framework는 2026년 9월 30일에 단일 배치에 한해 사전 주문을 시작했으며, 첫 출하는 11월로 예상됩니다. 2026년 12월 12일 Framework 유럽 스토어에는 1·2차 배치가 출하 완료, 12월 3차 배치는 품절로 표시되었습니다. PRO 495 구성에는 개방형 PCIe x4 슬롯이 있으며 USB4와 PCIe 클러스터링을 지원합니다.
+- 사전 주문 배치로 판매. 현재 접수 중인 배치 확인 필요
+- HP의 미국 가격은 저희가 찾은 부티크 128GB / 2TB 가격보다 높음
+- LPDDR5x-8000 128GB를 탑재한 Ryzen AI Max+ 395 기기로, 듀얼 10GbE, USB4 v2, PCIe x16 확장 슬롯을 갖추었고 2U 랙 마운트를 지원합니다. 2026년 12월 13일 미국 스토어는 128GB / 2TB 모델을 $3,959에 할인 판매했습니다. 192GB MS-S1 MAX-P495는 품절로 표시되었습니다.
+- **아래 수치는 모두 출처 메모에 적힌 날짜의 미국 가격이며, 다른 통화에서 환산한 값은 없습니다.** 2026년에 메모리 부족으로 가격이 여러 차례 올랐고 판매처 간 수치가 상충하는 항목도 있으므로, 표는 스냅샷으로 보시고 주문 전에 벤더 페이지를 확인하십시오. 유럽 및 국내 가격은 다르며, 표 아래 주석에 확인한 유로 가격 두 건을 적었습니다.
+- 2TB SSD. Micro Center 가격은 HotHardware 보도, 2026-06-13
+- HotHardware와 BornCity가 Micro Center 매장용으로 보도(2026-10), 판매처 페이지 미확인
+- Phoronix, 2026-09-30. 2026-12-12 Framework 유럽 스토어의 3차(12월) 배치는 품절
+- Minisforum 미국 스토어, 2026-12-13, 128GB / 2TB. 4TB는 $4,199 / $5,249
+- Minisforum MS-S1 MAX P495
+- Minisforum 미국 스토어, 2026-12-13: 품절. 495(비PRO) 버전은 2027년용 $6,599부터, 역시 품절
+- GMKtec 스토어, 2026-12-13. 1TB·2TB 할인가(정상가 $3,999.99)
+- GMKtec 스토어, 2026-12-13, 192GB
+- Corsair 미국 스토어, 2026-12-13, 1TB, 정상가 $4,799.99
+- Beelink 스토어, 2026-12-13, 2TB, 정상가 $4,699
+- Beelink 스토어, 2026-12-13, Ryzen AI Max+ 495, 2TB, 정상가 $7,699
+- 미국 가격 미확인. Bosgame 스토어는 2026-12-13에 128GB / 2TB를 €2,939.95로 표시
+- MSI EdgeMesa N AI+ (RTX Spark)
+- The Next Web, 2026-11-18. MSI EdgeMesa N AI+, 64GB 및 128GB
+- MSI PRO MAX EDGE AI+ 11M은 확인할 수 없어 목록에 넣지 않았습니다. 저희가 직접 연 벤더 페이지에 없던 가격은 이를 보도한 매체의 것으로 표기했습니다. Framework 유럽 구성 페이지에는 2026-12-13 기준 128GB DIY 시스템이 €3,889부터(품절), PRO 400 시리즈 사전 주문이 €7,659부터로 표시되었습니다.
+- **저희가 찾은 수치가 공개된 유일한 직접 비교는 StorageReview의 Ryzen AI Halo 대 DGX Spark 테스트이며, 배치 64의 모든 사례에서 Spark가 이겼습니다.** 이 테스트는 Linux에서 여섯 개 모델에 대해 vLLM 온라인 서빙을 실행했습니다. 18개 시나리오 중 16개에서 Spark가 대략 2~13배 앞섰고, 나머지 두 개에서는 약 11~12% 앞섰으며 두 경우 모두 작은 dense 모델의 디코드 중심 실행이었습니다. 가장 큰 격차는 프리필 중심 작업과 Blackwell 하드웨어에 적합한 FP4 모
+- StorageReview의 주요 수치는 배치 64의 다중 요청 서빙 처리량입니다. 배치 1에서는 Mistral Small 3.1에서 Halo가 약간 앞섰으므로(초당 9 대 8 토큰) 위의 배수는 단일 사용자 채팅을 설명하지 않습니다. 다음 섹션을 참조하십시오. Intel과의 비교를 포함한 AMD 자체 공개 비교는 벤더 테스트이며 독립 벤치마크가 아닙니다.
+- 단일 사용자 속도: 생성은 비슷, 프롬프트 처리는 차이
+- **Framework Community의 한 사용자가 두 플랫폼에서 llama.cpp로 gpt-oss-120B를 측정했습니다. 텍스트 생성 속도는 비슷했고 프롬프트 처리 속도는 그렇지 않았습니다.** 수치는 빈 컨텍스트에서의 초당 토큰입니다.
+- 출처: [Framework Community 게시글](https://community.frame.work/t/dgx-spark-vs-strix-halo-initial-impressions/77055), 2025년 10월 22일 게시. 통제된 실험이 아닌 한 사용자의 실행 결과입니다. 같은 글의 앞선 Spark 실행은 더 낮았고(1,816과 45) 이후 소프트웨어도 바뀌었습니다. PromptQuorum은 두 기기 모두 테스트하지 않았습니다.
+- **Spark는 완성된 CUDA 장치로 제공되며, Strix Halo는 메모리와 백엔드 설정을 직접 관리하는 PC입니다.**
+- **운영체제:** DGX Spark는 NVIDIA의 DGX OS(Linux)로 동작하고, Strix Halo 기기는 Windows 또는 Linux에서 ROCm이나 Vulkan을 사용합니다.
+- **Linux의 GPU 메모리:** [AMD ROCm 가이드](https://rocm.docs.amd.com/en/latest/how-to/system-optimization/strixhalo.html)는 BIOS의 전용 VRAM을 작게(예: 0.5GB) 두라고 권합니다. 공유 풀은 기본적으로 RAM의 약 절반이며 amd-ttm 도구로 늘린 뒤 재부팅합니다. 일부 오래된 커널은 지원되지 않습니다.
+- **Windows의 GPU 메모리:** [Corsair는 128GB 워크스테이션의 VRAM을 최대 96GB로 표기](https://www.corsair.com/us/en/c/ai-workstations)합니다.
+- **두 대 연결:** [NVIDIA](https://www.nvidia.com/en-us/products/workstations/dgx-spark/)는 128GB Spark 두 대를 ConnectX-7로 연결하면 최대 400B 파라미터 모델을 지원한다고 밝힙니다. Ryzen AI Halo의 10GbE 포트는 하나입니다.
+- **파인튜닝:** NVIDIA는 Spark 한 대에서 최대 70B 파라미터라고 밝힙니다. AMD의 비슷한 주장은 찾지 못했습니다.
+- RTX Spark는 DGX Spark와 다른 제품
+- **RTX Spark는 Windows 노트북과 소형 데스크톱용 NVIDIA 칩이며, ASUS, Dell, MSI는 2026년 11월 18일부터 데스크톱을 판매합니다.** 최상위 구성은 Arm 기반 20코어 Grace CPU, CUDA 코어 6,144개의 Blackwell GPU, 최대 128GB 통합 메모리입니다. [NVIDIA에 따르면](https://blogs.nvidia.com/blog/rtx-spark-desktop-local-ai-available-now/) 최대 120B 파라미터의 로컬 모델을 실행합니다.
+- [The Next Web](https://thenextweb.com/news/nvidia-rtx-spark-compact-desktops-asus-dell-msi-local-ai)은 MSI EdgeMesa N AI+를 $4,399(64GB)와 $7,499(128GB), ASUS ProArt GR1X를 $4,499부터로 보도했습니다. DGX Spark와 달리 DGX OS가 아닌 Windows 11로 동작합니다. Strix Halo와의 독립 비교 테스트는 찾지 못했으며 PromptQuorum도 테스트하지 않았습니다.
+- **128GB 이상이 필요하다면:** Framework Desktop 192GB, 192GB Ryzen AI Halo, [GMKtec EVO-X5 Pro](/ko/local-llms/gmktec-evo-x5-pro-local-ai-workstation) 또는 192GB Beelink GTR9 Pro. 가격은 Spark에 가깝고 재고와 사전 주문 상태는 다릅니다.
+- Strix Halo 기기마다 다른 프로세서로 취급하는 것. 사양서의 칩 이름 대신 냉각, 전력 제한, 포트, 보증을 확인하십시오.
+- 아니요. 저희가 찾은 독립 테스트에서는 그렇지 않았습니다. StorageReview는 배치 64의 vLLM 서빙 18개 시나리오 모두에서 Spark가 앞선다고 측정했으며, 디코드 중심의 두 실행은 약 12% 이내였습니다.
+- 발표된 후속 모델은 찾지 못했습니다. 2026년 10월 NVIDIA는 파트너가 $4,999부터 판매하는 64GB GB10 구성을 추가했습니다. RTX Spark는 별도의 Windows 제품군입니다.
+- DGX Spark와 RTX Spark는 무엇이 다릅니까?
+- DGX Spark는 GB10 칩과 ConnectX-7 네트워크를 갖춘 Linux 개발 장비입니다. RTX Spark는 최대 128GB 통합 메모리의 노트북·소형 데스크톱용 NVIDIA Windows 11 칩입니다.
+- HP, Dell, ASUS의 GB10 기기는 DGX Spark와 다릅니까?
+- 같은 GB10 플랫폼을 사용합니다. ServeTheHome에 따르면 64GB 파트너 시스템은 Acer, ASUS, Dell, Gigabyte, HP, MSI에서 나오므로 저장 용량, 가격, 지원을 비교하십시오.
+- Strix Halo에서 GPU는 메모리를 얼마나 쓸 수 있습니까?
+- 운영체제와 설정에 따라 다릅니다. Corsair는 128GB 모델에서 Windows 기준 VRAM 최대 96GB라고 밝힙니다. Linux에서는 AMD의 amd-ttm 도구로 한도를 높일 수 있습니다.
+- https://blogs.nvidia.com/blog/rtx-spark-desktop-local-ai-available-now/
+- NVIDIA Blog: RTX Spark compact desktops
+- ASUS, Dell, MSI 데스크톱 발표, 2026-11-18 게시.
+- https://www.nvidia.com/en-us/products/rtx-spark/
+- https://thenextweb.com/news/nvidia-rtx-spark-compact-desktops-asus-dell-msi-local-ai
+- The Next Web: RTX Spark mini PCs
+- https://community.frame.work/t/dgx-spark-vs-strix-halo-initial-impressions/77055
+- Framework Community: DGX Spark vs. Strix Halo
+- 두 플랫폼에서 사용자가 측정한 llama.cpp 수치.
+- https://rocm.docs.amd.com/en/latest/how-to/system-optimization/strixhalo.html
+- AMD ROCm: Ryzen AI Max system optimization
+- https://www.corsair.com/us/en/c/ai-workstations
+- AI Workstation 300 가격과 구성.
+- https://www.bee-link.com/products/beelink-gtr9-pro-amd-ryzen-ai-max-395
+- https://www.gmktec.com/products/amd-ryzen%E2%84%A2-ai-max-395-evo-x2-ai-mini-pc
+- https://frame.work/products/desktop-diy-amd-aimax300/configuration/new
+- Framework Desktop DIY configurator

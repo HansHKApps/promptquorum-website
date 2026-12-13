@@ -1,0 +1,491 @@
+
+## 2026-12-13 (vs origin/main)
+- @/lib/power-local-llm/app-facts
+- shell-gpt ([github.com/TheR1D/shell_gpt](https://github.com/TheR1D/shell_gpt)), commonly run as the `sgpt` command, is a free, open-source Python CLI tool for generating and optionally executing shell commands, writing code snippets, and chatting with an AI model directly from the terminal. Built by
+-  GitHub stars. This review covers what it does, its built-in safety confirmation step, and where it fits next to fuller coding agents.
+- shell-gpt (sgpt) is a free, open-source CLI with 
+- + GitHub stars for AI-generated shell commands and code. Here is how its safety confirmation works, and what it is not for.
+- **Warning: shell-gpt has had no update since 2 July 2026 (latest release 1.5.1, 6 May 2026), so it may be unmaintained — check before relying on it.** **shell-gpt (run as the `sgpt` command) is a free, open-source Python CLI tool that generates shell commands, code, and chat responses from an AI mod
+- shell-gpt is a free, open-source (MIT) command-line tool that generates shell commands and code from natural-language prompts. In shell mode it shows the command and asks "[E]xecute, [M]odify, [D]escribe, [A]bort" before running it. Functions you install for the model run without that prompt. You br
+- Shell mode asks for confirmation before running a command; installed function calls run without that prompt
+-  GitHub stars and 970+ forks as of this review
+- Set Up API Key and Ollama
+- shell-gpt (the `sgpt` command) is a free, open-source (MIT) Python CLI tool by TheR1D, started in January 2023, that generates shell commands and code from natural-language prompts and asks for confirmation in shell mode before running a command.
+- Generates OS-aware shell commands, code snippets, and chat responses; shell mode asks before it runs a command
+-  GitHub stars and 970+ forks as of this review
+- Warning: shell-gpt has had no update since 2 July 2026 (latest release 1.5.1, 6 May 2026), so it may be unmaintained — check before relying on it.
+-  GitHub stars and 970+ forks, as of this review
+- Shell mode (`--shell`/`-s`): generates an OS-aware shell command for your request, then prompts "[E]xecute, [M]odify, [D]escribe, [A]bort" before running anything
+- Shell integration: a hotkey (default Ctrl+L) can be installed via `sgpt --install-integration` to bring an AI-generated command suggestion directly into your terminal prompt. The hotkey works in Bash and Zsh and places the command on your input line; it runs only when you press Enter.
+- Function calling: install default functions with `sgpt --install-functions` or define your own; the model can then run them, including shell commands, without the confirmation prompt
+- How to Use shell-gpt: Everyday Commands
+- **Type `sgpt` followed by your request; add `-s` for a shell command, `-d` to explain a command, or `-c` for code only.**
+- Pipe text in: `git diff | sgpt "Generate git commit message, for my changes"`
+- Keep context with `--chat <name>`, or open an interactive session with `--repl temp`
+- `--no-interaction` prints a shell command without the confirmation menu, for piping into another tool
+- A Docker image is published as `ghcr.io/ther1d/shell_gpt`
+- sgpt -s "find all json files in current folder"\nsgpt -d "ls -lhS"\nsgpt -c "solve fizz buzz problem using python"\nsgpt --install-integration
+- Set Up shell-gpt: API Key and Local Ollama
+- **By default, shell-gpt calls the OpenAI API with the model `gpt-5.4-mini` and asks for your API key on first run; for Ollama you add the LiteLLM extra and change five settings.**
+- The key is read from the `OPENAI_API_KEY` environment variable or stored in `~/.config/shell_gpt/.sgptrc`; OpenAI bills API use separately
+- For Ollama, run `ollama pull gemma4:e4b` and `pip install "shell-gpt[litellm]"`, then edit `.sgptrc` as shown below
+- The project\'s Ollama guide puts `gemma4:e4b` at about 10–12 GB of RAM; PromptQuorum has not tested this setup
+- The README warns that shell-gpt is not optimized for local models and may not work as expected
+- DEFAULT_MODEL=ollama/gemma4:e4b\nOPENAI_USE_FUNCTIONS=false\nUSE_LITELLM=true\nAPI_BASE_URL=http://localhost:11434\nOPENAI_API_KEY=0
+- **shell-gpt\'s own README explicitly warns that an LLM "might execute destructive commands, so please use it at your own risk," Shell mode asks you to confirm a generated command before it runs.**
+- Default behavior: shell mode always shows the generated command and asks "[E]xecute, [M]odify, [D]escribe, [A]bort" — it does not silently auto-run commands out of the box. This prompt covers shell mode only. If you install the default functions, the model can execute commands through function calli
+- A Python command-line tool (`sgpt`) for Linux, macOS, and Windows; version 1.5.1 needs Python 3.10 or later.
+- Not a safe choice for unattended, non-interactive automation involving potentially destructive commands — its safety design depends on a human reviewing the "[E]xecute, [M]odify, [D]escribe, [A]bort" prompt each time
+- shell-gpt\'s shell mode always shows the generated command and requires you to choose "[E]xecute, [M]odify, [D]escribe, [A]bort" — it does not silently run commands by default.
+- **shell-gpt is often compared to aichat and tgpt, along with plain ChatGPT/Claude CLI wrappers and GitHub Copilot CLI.**
+- [tgpt review](/power-local-llm/tgpt-review)
+- [aichat review](/power-local-llm/aichat-review)
+- It requires an explicit "[E]xecute, [M]odify, [D]escribe, [A]bort" confirmation before running a command generated in shell mode, and its own README warns that an LLM might generate destructive commands. This review found no documented real-world incident of it executing something destructive, but t
+- Running `sgpt --install-integration` sets up a hotkey (default Ctrl+L) that brings an AI-generated command suggestion directly into your terminal prompt line. The hotkey works in Bash and Zsh and places the command on your input line; it runs only when you press Enter.
+- Do I need an API key for shell-gpt?
+- For the default OpenAI setup, yes: shell-gpt asks for the key on first run, or reads `OPENAI_API_KEY`. With a local Ollama model the project guide sets `OPENAI_API_KEY=0`.
+- Does shell-gpt work on Windows?
+- Yes. The README lists Linux, macOS, and Windows, including PowerShell and CMD. The Ctrl+L shell integration is for Bash and Zsh only.
+- Is shell-gpt still maintained?
+- The repository is not archived, but it has had no update since 2 July 2026 and the latest release is 1.5.1 from 6 May 2026. Check the GitHub repository before relying on it.
+- The official, MIT-licensed source code repository, with over 
+- https://github.com/TheR1D/shell_gpt#readme
+- Commands, options, configuration settings and the risk warning.
+- https://github.com/TheR1D/shell_gpt/wiki/Ollama
+- The project wiki page for running shell-gpt with local models.
+- https://github.com/TheR1D/shell_gpt/releases
+- Release history, including version 1.5.1.
+- [tgpt Review](/power-local-llm/tgpt-review) — a terminal AI chat tool to compare with shell-gpt.
+- [aichat Review](/power-local-llm/aichat-review) — a multi-provider terminal AI tool.
+- [Ollama Review](/power-local-llm/ollama-review) — the local model runtime used in the setup above.
+- shell-gpt ([github.com/TheR1D/shell_gpt](https://github.com/TheR1D/shell_gpt)), meist über den `sgpt`-Befehl aufgerufen, ist ein kostenloses, quelloffenes Python-CLI-Tool zum Generieren und optionalen Ausführen von Shell-Befehlen, zum Schreiben von Code-Schnipseln und zum Chatten mit einem KI-Modell
+-  GitHub-Stars. Diese Review beschreibt, was es tut, seinen eingebauten Sicherheits-Bestätigungsschritt und wie es sich neben vollwertigeren Coding-Agenten einordnet.
+- shell-gpt (sgpt) ist ein kostenloses, quelloffenes CLI mit über 
+-  GitHub-Stars für KI-generierte Shell-Befehle und Code. So funktioniert die Sicherheitsbestätigung, und dafür ist es nicht gedacht.
+- **Warnung: shell-gpt hat seit dem 2. Juli 2026 kein Update mehr erhalten (neueste Version 1.5.1 vom 6. Mai 2026) und wird möglicherweise nicht mehr gepflegt — prüfen Sie das, bevor Sie sich darauf verlassen.** **shell-gpt (aufgerufen über den `sgpt`-Befehl) ist ein kostenloses, quelloffenes Python-C
+- shell-gpt ist ein kostenloses, quelloffenes (MIT) Kommandozeilen-Tool, das aus Eingaben in natürlicher Sprache Shell-Befehle und Code erzeugt. Im Shell-Modus zeigt es den Befehl an und fragt vor der Ausführung "[E]xecute, [M]odify, [D]escribe, [A]bort" ab. Funktionen, die Sie für das Modell installi
+- Der Shell-Modus fragt vor der Ausführung nach; installierte Funktionsaufrufe laufen ohne diese Abfrage
+-  GitHub-Stars und 970+ Forks zum Zeitpunkt dieser Review
+- API-Schlüssel und Ollama einrichten
+- shell-gpt (der Befehl `sgpt`) ist ein kostenloses, quelloffenes (MIT) Python-CLI-Tool von TheR1D, gestartet im Januar 2023, das aus Eingaben in natürlicher Sprache Shell-Befehle und Code erzeugt und im Shell-Modus vor der Ausführung eines Befehls nachfragt.
+- Erzeugt auf das Betriebssystem abgestimmte Shell-Befehle, Code-Schnipsel und Chat-Antworten; der Shell-Modus fragt vor der Ausführung nach
+-  GitHub-Stars und 970+ Forks zum Zeitpunkt dieser Review
+- Warnung: shell-gpt hat seit dem 2. Juli 2026 kein Update mehr erhalten (neueste Version 1.5.1 vom 6. Mai 2026) und wird möglicherweise nicht mehr gepflegt — prüfen Sie das, bevor Sie sich darauf verlassen.
+-  GitHub-Stars und 970+ Forks, zum Zeitpunkt dieser Review
+- Shell-Modus (`--shell`/`-s`): generiert einen betriebssystembewussten Shell-Befehl für Ihre Anfrage und fragt dann "[E]xecute, [M]odify, [D]escribe, [A]bort" (Ausführen/Ändern/Beschreiben/Abbrechen), bevor irgendetwas ausgeführt wird
+- Shell-Integration: eine Hotkey (Standard Strg+L) kann über `sgpt --install-integration` installiert werden, um einen KI-generierten Befehlsvorschlag direkt in Ihre Terminal-Eingabezeile zu bringen. Das Tastenkürzel funktioniert in Bash und Zsh und setzt den Befehl in Ihre Eingabezeile; ausgeführt wi
+- Funktionsaufrufe: Standardfunktionen mit `sgpt --install-functions` installieren oder eigene definieren; das Modell kann sie dann ohne Bestätigungsabfrage ausführen, auch Shell-Befehle
+- shell-gpt benutzen: Befehle für den Alltag
+- **Geben Sie `sgpt` und Ihre Anfrage ein; `-s` erzeugt einen Shell-Befehl, `-d` erklärt einen Befehl und `-c` liefert nur Code.**
+- Text per Pipe übergeben: `git diff | sgpt "Generate git commit message, for my changes"`
+- Mit `--chat <name>` bleibt der Kontext erhalten, `--repl temp` öffnet eine interaktive Sitzung
+- `--no-interaction` gibt einen Shell-Befehl ohne Bestätigungsmenü aus, etwa zur Weitergabe an ein anderes Tool
+- Ein Docker-Image ist unter `ghcr.io/ther1d/shell_gpt` veröffentlicht
+- sgpt -s "find all json files in current folder"\nsgpt -d "ls -lhS"\nsgpt -c "solve fizz buzz problem using python"\nsgpt --install-integration
+- shell-gpt einrichten: API-Schlüssel und lokales Ollama
+- **Standardmäßig ruft shell-gpt die OpenAI-API mit dem Modell `gpt-5.4-mini` auf und fragt beim ersten Start nach Ihrem API-Schlüssel; für Ollama installieren Sie das LiteLLM-Extra und ändern fünf Einstellungen.**
+- Der Schlüssel wird aus der Umgebungsvariable `OPENAI_API_KEY` gelesen oder in `~/.config/shell_gpt/.sgptrc` gespeichert; OpenAI rechnet die API-Nutzung gesondert ab
+- Für Ollama führen Sie `ollama pull gemma4:e4b` und `pip install "shell-gpt[litellm]"` aus und bearbeiten dann `.sgptrc` wie unten gezeigt
+- Die Ollama-Anleitung des Projekts veranschlagt für `gemma4:e4b` etwa 10–12 GB RAM; PromptQuorum hat diese Einrichtung nicht getestet
+- Das README warnt, dass shell-gpt nicht für lokale Modelle optimiert ist und möglicherweise nicht wie erwartet funktioniert
+- DEFAULT_MODEL=ollama/gemma4:e4b\nOPENAI_USE_FUNCTIONS=false\nUSE_LITELLM=true\nAPI_BASE_URL=http://localhost:11434\nOPENAI_API_KEY=0
+- **shell-gpts eigenes README warnt ausdrücklich, dass ein LLM "möglicherweise destruktive Befehle ausführt, also nutzen Sie es auf eigenes Risiko" ("might execute destructive commands, so please use it at your own risk"). Im Shell-Modus bestätigen Sie einen generierten Befehl, bevor er ausgeführt wir
+- Standardverhalten: Der Shell-Modus zeigt immer den generierten Befehl an und fragt "[E]xecute, [M]odify, [D]escribe, [A]bort" — er führt Befehle nicht standardmäßig stillschweigend automatisch aus. Diese Abfrage gilt nur für den Shell-Modus. Wenn Sie die Standardfunktionen installieren, kann das Mod
+- Ein Python-Kommandozeilen-Tool (`sgpt`) für Linux, macOS und Windows; Version 1.5.1 benötigt Python 3.10 oder neuer.
+- Keine sichere Wahl für unbeaufsichtigte, nicht-interaktive Automatisierung mit potenziell destruktiven Befehlen — sein Sicherheitsdesign hängt davon ab, dass ein Mensch die "[E]xecute, [M]odify, [D]escribe, [A]bort"-Abfrage jedes Mal prüft
+- Der Shell-Modus von shell-gpt zeigt immer den generierten Befehl an und verlangt, dass Sie zwischen "[E]xecute, [M]odify, [D]escribe, [A]bort" wählen — er führt Befehle standardmäßig nicht stillschweigend aus.
+- **shell-gpt wird häufig mit aichat und tgpt verglichen, zusammen mit einfachen ChatGPT/Claude-CLI-Wrappern und GitHub Copilot CLI.**
+- [tgpt Review](/de/power-local-llm/tgpt-review)
+- [aichat Review](/de/power-local-llm/aichat-review)
+- Es erfordert eine explizite "[E]xecute, [M]odify, [D]escribe, [A]bort"-Bestätigung, bevor ein im Shell-Modus generierter Befehl ausgeführt wird, und sein eigenes README warnt, dass ein LLM destruktive Befehle generieren könnte. Diese Review fand keinen dokumentierten realen Vorfall, bei dem es tatsä
+- Das Ausführen von `sgpt --install-integration` richtet eine Hotkey (Standard Strg+L) ein, die einen KI-generierten Befehlsvorschlag direkt in Ihre Terminal-Eingabezeile bringt. Das Tastenkürzel funktioniert in Bash und Zsh und setzt den Befehl in Ihre Eingabezeile; ausgeführt wird er erst, wenn Sie 
+- Brauche ich für shell-gpt einen API-Schlüssel?
+- Für die Standardeinrichtung mit OpenAI ja: shell-gpt fragt beim ersten Start danach oder liest `OPENAI_API_KEY`. Für ein lokales Ollama-Modell setzt die Projektanleitung `OPENAI_API_KEY=0`.
+- Läuft shell-gpt unter Windows?
+- Ja. Das README nennt Linux, macOS und Windows, einschließlich PowerShell und CMD. Die Shell-Integration mit Strg+L gibt es nur für Bash und Zsh.
+- Wird shell-gpt noch gepflegt?
+- Das Repository ist nicht archiviert, hat aber seit dem 2. Juli 2026 kein Update mehr erhalten; die neueste Version ist 1.5.1 vom 6. Mai 2026. Prüfen Sie das GitHub-Repository, bevor Sie sich darauf verlassen.
+- Das offizielle, MIT-lizenzierte Quellcode-Repository mit über 
+- https://github.com/TheR1D/shell_gpt#readme
+- Befehle, Optionen, Konfiguration und die Risikowarnung.
+- https://github.com/TheR1D/shell_gpt/wiki/Ollama
+- Anleitung zur Ollama-Einrichtung
+- Die Wiki-Seite des Projekts zum Betrieb von shell-gpt mit lokalen Modellen.
+- https://github.com/TheR1D/shell_gpt/releases
+- Versionsverlauf einschließlich 1.5.1.
+- [tgpt Review](/de/power-local-llm/tgpt-review) — ein Terminal-KI-Chat-Tool zum Vergleich mit shell-gpt.
+- [aichat Review](/de/power-local-llm/aichat-review) — ein Terminal-KI-Tool für viele Anbieter.
+- [Ollama Review](/de/power-local-llm/ollama-review) — die Laufzeit für lokale Modelle aus der Anleitung oben.
+- shell-gpt ([github.com/TheR1D/shell_gpt](https://github.com/TheR1D/shell_gpt)), généralement exécuté via la commande `sgpt`, est un outil CLI Python gratuit et open source pour générer et éventuellement exécuter des commandes shell, écrire des extraits de code, et discuter avec un modèle d\'IA direc
+-  étoiles GitHub. Cet avis couvre ce qu\'il fait, son étape de confirmation de sécurité intégrée, et sa place face à des agents de codage plus complets.
+- shell-gpt (sgpt) est un CLI gratuit et open source avec 
+- + étoiles GitHub pour des commandes shell et du code générés par IA. Voici comment sa confirmation de sécurité fonctionne, et ce à quoi il ne sert pas.
+- **Avertissement : shell-gpt n’a reçu aucune mise à jour depuis le 2 juillet 2026 (dernière version 1.5.1 du 6 mai 2026) et n’est peut-être plus maintenu — vérifiez avant de vous y fier.** **shell-gpt (exécuté via la commande `sgpt`) est un outil CLI Python gratuit et open source qui génère des comma
+- shell-gpt est un outil en ligne de commande gratuit et open source (MIT) qui génère des commandes shell et du code à partir de demandes en langage naturel. En mode shell, il affiche la commande et demande "[E]xecute, [M]odify, [D]escribe, [A]bort" avant de l’exécuter. Les fonctions que vous installe
+- Le mode shell demande confirmation avant d’exécuter ; les fonctions installées s’exécutent sans cette demande
+-  étoiles GitHub et 970+ forks au moment de cet avis
+- Configurer la clé API et Ollama
+- shell-gpt (la commande `sgpt`) est un outil CLI Python gratuit et open source (MIT) de TheR1D, lancé en janvier 2023, qui génère des commandes shell et du code à partir du langage naturel et demande confirmation en mode shell avant d’exécuter une commande.
+- Génère des commandes shell adaptées au système, des extraits de code et des réponses ; le mode shell demande avant d’exécuter
+-  étoiles GitHub et 970+ forks au moment de cet avis
+- Avertissement : shell-gpt n’a reçu aucune mise à jour depuis le 2 juillet 2026 (dernière version 1.5.1 du 6 mai 2026) et n’est peut-être plus maintenu — vérifiez avant de vous y fier.
+-  étoiles GitHub et 970+ forks, au moment de cet avis
+- Mode shell (`--shell`/`-s`) : génère une commande shell adaptée au système d\'exploitation pour votre demande, puis affiche "[E]xecute, [M]odify, [D]escribe, [A]bort" avant d\'exécuter quoi que ce soit
+- Intégration shell : un raccourci clavier (Ctrl+L par défaut) peut être installé via `sgpt --install-integration` pour intégrer une suggestion de commande générée par IA directement dans votre invite de terminal. Le raccourci fonctionne avec Bash et Zsh et place la commande sur votre ligne de saisie 
+- Appels de fonctions : installez les fonctions par défaut avec `sgpt --install-functions` ou définissez les vôtres ; le modèle peut alors les exécuter, commandes shell comprises, sans demander confirmation
+- Utiliser shell-gpt : les commandes courantes
+- **Saisissez `sgpt` suivi de votre demande ; ajoutez `-s` pour une commande shell, `-d` pour expliquer une commande ou `-c` pour du code seul.**
+- Transmettre du texte par pipe : `git diff | sgpt "Generate git commit message, for my changes"`
+- Gardez le contexte avec `--chat <name>`, ou ouvrez une session interactive avec `--repl temp`
+- `--no-interaction` affiche la commande sans menu de confirmation, pour l’envoyer vers un autre outil
+- Une image Docker est publiée sous `ghcr.io/ther1d/shell_gpt`
+- sgpt -s "find all json files in current folder"\nsgpt -d "ls -lhS"\nsgpt -c "solve fizz buzz problem using python"\nsgpt --install-integration
+- Configurer shell-gpt : clé API et Ollama en local
+- **Par défaut, shell-gpt appelle l’API OpenAI avec le modèle `gpt-5.4-mini` et demande votre clé au premier lancement ; pour Ollama, ajoutez l’extra LiteLLM et modifiez cinq réglages.**
+- La clé est lue dans la variable `OPENAI_API_KEY` ou enregistrée dans `~/.config/shell_gpt/.sgptrc` ; OpenAI facture l’usage de l’API séparément
+- Pour Ollama, lancez `ollama pull gemma4:e4b` et `pip install "shell-gpt[litellm]"`, puis modifiez `.sgptrc` comme ci-dessous
+- Le guide Ollama du projet indique environ 10–12 GB de RAM pour `gemma4:e4b` ; PromptQuorum n’a pas testé cette configuration
+- Le README prévient que shell-gpt n’est pas optimisé pour les modèles locaux et peut ne pas fonctionner comme prévu
+- DEFAULT_MODEL=ollama/gemma4:e4b\nOPENAI_USE_FUNCTIONS=false\nUSE_LITELLM=true\nAPI_BASE_URL=http://localhost:11434\nOPENAI_API_KEY=0
+- **Le propre README de shell-gpt avertit explicitement qu\'un LLM "peut exécuter des commandes destructrices, donc utilisez-le à vos risques" ("might execute destructive commands, so please use it at your own risk"). En mode shell, vous confirmez la commande générée avant son exécution.**
+- Comportement par défaut : le mode shell affiche toujours la commande générée et demande "[E]xecute, [M]odify, [D]escribe, [A]bort" — il n\'exécute pas automatiquement et silencieusement les commandes par défaut. Cette demande ne concerne que le mode shell. Si vous installez les fonctions par défaut,
+- Un outil Python en ligne de commande (`sgpt`) pour Linux, macOS et Windows ; la version 1.5.1 exige Python 3.10 ou plus récent.
+- Pas un choix sûr pour une automatisation non surveillée et non interactive impliquant des commandes potentiellement destructrices — sa conception de sécurité repose sur la vérification humaine de l\'invite "[E]xecute, [M]odify, [D]escribe, [A]bort" à chaque fois
+- Le mode shell de shell-gpt affiche toujours la commande générée et exige de choisir "[E]xecute, [M]odify, [D]escribe, [A]bort" — il n\'exécute pas les commandes silencieusement par défaut.
+- **shell-gpt est souvent comparé à aichat et tgpt, ainsi qu\'à de simples wrappers CLI ChatGPT/Claude et à GitHub Copilot CLI.**
+- [avis tgpt](/fr/power-local-llm/tgpt-review)
+- [avis aichat](/fr/power-local-llm/aichat-review)
+- Il exige une confirmation explicite "[E]xecute, [M]odify, [D]escribe, [A]bort" avant d\'exécuter une commande générée en mode shell, et son propre README avertit qu\'un LLM pourrait générer des commandes destructrices. Cet avis n\'a trouvé aucun incident réel documenté d\'exécution destructrice, mai
+- Exécuter `sgpt --install-integration` configure un raccourci clavier (Ctrl+L par défaut) qui intègre une suggestion de commande générée par IA directement dans votre ligne d\'invite de terminal. Le raccourci fonctionne avec Bash et Zsh et place la commande sur votre ligne de saisie ; elle ne s’exécu
+- Faut-il une clé API pour shell-gpt ?
+- Avec la configuration OpenAI par défaut, oui : shell-gpt la demande au premier lancement ou lit `OPENAI_API_KEY`. Pour un modèle Ollama local, le guide du projet indique `OPENAI_API_KEY=0`.
+- shell-gpt fonctionne-t-il sous Windows ?
+- Oui. Le README cite Linux, macOS et Windows, dont PowerShell et CMD. L’intégration Ctrl+L ne concerne que Bash et Zsh.
+- shell-gpt est-il encore maintenu ?
+- Le dépôt n’est pas archivé, mais il n’a reçu aucune mise à jour depuis le 2 juillet 2026 et la dernière version est la 1.5.1 du 6 mai 2026. Consultez le dépôt GitHub avant de vous y fier.
+- Le dépôt de code source officiel, sous licence MIT, avec plus de 
+- https://github.com/TheR1D/shell_gpt#readme
+- Commandes, options, réglages et avertissement sur les risques.
+- https://github.com/TheR1D/shell_gpt/wiki/Ollama
+- Guide de configuration Ollama
+- La page wiki du projet pour utiliser shell-gpt avec des modèles locaux.
+- https://github.com/TheR1D/shell_gpt/releases
+- Historique des versions, dont la 1.5.1.
+- [Avis tgpt](/fr/power-local-llm/tgpt-review) — un outil de chat IA en terminal à comparer avec shell-gpt.
+- [Avis aichat](/fr/power-local-llm/aichat-review) — un outil IA en terminal multi-fournisseurs.
+- [Avis Ollama](/fr/power-local-llm/ollama-review) — le moteur de modèles locaux utilisé ci-dessus.
+- shell-gpt（[github.com/TheR1D/shell_gpt](https://github.com/TheR1D/shell_gpt)）は、`sgpt`コマンドとして実行されることが多い、無料でオープンソースのPython製CLIツールです。シェルコマンドの生成と任意実行、コードスニペットの記述、ターミナルから直接AIモデルとチャットする機能を提供します。TheR1Dという名で知られる開発者によって構築され、
+- 以上のGitHubスターを獲得しています。このレビューでは、その機能、組み込みの安全確認ステップ、より本格的なコーディングエージェントとの位置づけの違いを解説します。
+- shell-gpt（sgpt）は、AI生成のシェルコマンドとコードのための、
+- 以上のGitHubスターを持つ無料オープンソースCLIです。安全確認の仕組みと、向いていない用途を解説します。
+- **警告：shell-gptは2026年7月2日以降更新がありません（最新リリースは2026年5月6日の1.5.1）。メンテナンスが止まっている可能性があるため、利用前に確認してください。** **shell-gpt（`sgpt`コマンドとして実行）は、AIモデルからシェルコマンド、コード、チャット応答をターミナルで直接生成する無料・オープンソースのPython製CLIツールで、シェルモードで生成されたコマンドを実行する前に「[E]xecute, [M]odify, [D]escribe, [A]bort」（実行/修正/説明/中止）という確認ステップがあります。** IDE拡張機能でも自律的な
+- shell-gptは、自然言語の指示からシェルコマンドやコードを生成する無料のオープンソース（MIT）コマンドラインツールです。シェルモードではコマンドを表示し、実行前に「[E]xecute, [M]odify, [D]escribe, [A]bort」を尋ねます。モデル用にインストールした関数は、この確認なしで実行されます。APIキーは自分で用意し（既定はOpenAI）、ローカルモデルはOllamaとLiteLLM経由で使えます。
+- シェルモードは実行前に確認します。インストールした関数の呼び出しは確認なしで実行されます
+- shell-gpt（`sgpt`コマンド）は、TheR1Dが2023年1月に開始した無料のオープンソース（MIT）Python製CLIツールです。自然言語からシェルコマンドやコードを生成し、シェルモードでは実行前に確認を求めます。
+- OSに合わせたシェルコマンド、コード、チャット応答を生成します。シェルモードは実行前に確認します
+- 警告：shell-gptは2026年7月2日以降更新がありません（最新リリースは2026年5月6日の1.5.1）。メンテナンスが止まっている可能性があるため、利用前に確認してください。
+- シェルモード（`--shell`/`-s`）：リクエストに対してOSに応じたシェルコマンドを生成し、実行前に「[E]xecute, [M]odify, [D]escribe, [A]bort」（実行/修正/説明/中止）を尋ねる
+- シェル統合：`sgpt --install-integration`によってホットキー（デフォルトCtrl+L）をインストールでき、AI生成のコマンド候補をターミナルのプロンプトに直接表示できる。このホットキーはBashとZshで使え、コマンドを入力行に配置します。Enterを押すまで実行されません。
+- 関数呼び出し：`sgpt --install-functions`で既定の関数を追加するか独自に定義できます。追加後はシェルコマンドを含め、モデルが確認なしで実行できます
+- **`sgpt`に続けて依頼を入力します。`-s`はシェルコマンド、`-d`はコマンドの説明、`-c`はコードのみを出力します。**
+- パイプで入力：`git diff | sgpt "Generate git commit message, for my changes"`
+- `--chat <name>`で文脈を保持し、`--repl temp`で対話セッションを開きます
+- `--no-interaction`は確認メニューなしでコマンドを出力し、他のツールへ渡せます
+- Dockerイメージは`ghcr.io/ther1d/shell_gpt`で公開されています
+- sgpt -s "find all json files in current folder"\nsgpt -d "ls -lhS"\nsgpt -c "solve fizz buzz problem using python"\nsgpt --install-integration
+- shell-gptの設定：APIキーとローカルのOllama
+- **shell-gptは既定で`gpt-5.4-mini`モデルを使いOpenAI APIを呼び出し、初回起動時にAPIキーを尋ねます。OllamaではLiteLLMの追加パッケージを入れ、5つの設定を変更します。**
+- キーは環境変数`OPENAI_API_KEY`から読み込むか、`~/.config/shell_gpt/.sgptrc`に保存されます。APIの利用料はOpenAIから別途請求されます
+- Ollamaの場合は`ollama pull gemma4:e4b`と`pip install "shell-gpt[litellm]"`を実行し、下記のとおり`.sgptrc`を編集します
+- プロジェクトのOllamaガイドでは`gemma4:e4b`に約10～12 GBのRAMが必要とされています。PromptQuorumはこの構成をテストしていません
+- READMEは、shell-gptはローカルモデル向けに最適化されておらず、期待どおりに動かない場合があると注意しています
+- DEFAULT_MODEL=ollama/gemma4:e4b\nOPENAI_USE_FUNCTIONS=false\nUSE_LITELLM=true\nAPI_BASE_URL=http://localhost:11434\nOPENAI_API_KEY=0
+- **shell-gpt自身のREADMEは、LLMが「破壊的なコマンドを実行する可能性があるため、自己責任で使用してください」（"might execute destructive commands, so please use it at your own risk"）と明示的に警告しています。シェルモードでは、生成されたコマンドを実行前に確認します。**
+- デフォルトの動作：シェルモードは常に生成されたコマンドを表示し「[E]xecute, [M]odify, [D]escribe, [A]bort」を尋ねる — デフォルトではコマンドを黙って自動実行しない。この確認はシェルモードだけのものです。既定の関数をインストールすると、モデルは関数呼び出しで確認なしにコマンドを実行できます。`OPENAI_USE_FUNCTIONS=false`で無効にできます。
+- Linux、macOS、Windows向けのPython製コマンドラインツール（`sgpt`）です。バージョン1.5.1にはPython 3.10以降が必要です。
+- 破壊的な可能性のあるコマンドを伴う無人・非対話的な自動化には安全な選択肢ではない — その安全設計は、毎回「[E]xecute, [M]odify, [D]escribe, [A]bort」プロンプトを人が確認することに依存している
+- shell-gptのシェルモードは常に生成されたコマンドを表示し、「[E]xecute, [M]odify, [D]escribe, [A]bort」の選択を求めます — デフォルトでコマンドを黙って実行することはありません。
+- **shell-gptは、aichatやtgpt、単純なChatGPT/Claude CLIラッパー、GitHub Copilot CLIとよく比較されます。**
+- [tgpt レビュー](/ja/power-local-llm/tgpt-review)
+- [aichat レビュー](/ja/power-local-llm/aichat-review)
+- シェルモードで生成されたコマンドを実行する前に「[E]xecute, [M]odify, [D]escribe, [A]bort」という明示的な確認が必要で、公式READMEはLLMが破壊的なコマンドを生成する可能性があると警告しています。このレビューでは、実際に破壊的な操作を行った裏付けのある事例は見つかりませんでしたが、これは安全性の保証ではありません — 確認前に生成された各コマンドを注意深く読んでください。この確認はシェルモードだけのものです。既定の関数をインストールすると、モデルは関数呼び出しで確認なしにコマンドを実行できます。`OPENAI_USE_FUNCTIONS=false`
+- `sgpt --install-integration`を実行すると、AI生成のコマンド候補をターミナルのプロンプト行に直接表示するホットキー（デフォルトCtrl+L）が設定されます。このホットキーはBashとZshで使え、コマンドを入力行に配置します。Enterを押すまで実行されません。
+- 既定のOpenAI構成では必要です。初回起動時に尋ねられるか、`OPENAI_API_KEY`が読み込まれます。ローカルのOllamaモデルでは、プロジェクトのガイドは`OPENAI_API_KEY=0`を指定します。
+- はい。READMEはLinux、macOS、Windows（PowerShellとCMDを含む）を挙げています。Ctrl+Lのシェル統合はBashとZshのみです。
+- shell-gptは今もメンテナンスされていますか？
+- リポジトリはアーカイブされていませんが、2026年7月2日以降更新がなく、最新リリースは2026年5月6日の1.5.1です。利用前にGitHubリポジトリを確認してください。
+- 以上のスターを持つ、MITライセンスの公式ソースコードリポジトリ。
+- https://github.com/TheR1D/shell_gpt#readme
+- コマンド、オプション、設定項目とリスクの注意書き。
+- https://github.com/TheR1D/shell_gpt/wiki/Ollama
+- ローカルモデルでshell-gptを使うためのプロジェクトのWikiページ。
+- https://github.com/TheR1D/shell_gpt/releases
+- [tgpt レビュー](/ja/power-local-llm/tgpt-review) — shell-gptと比較できるターミナルAIチャットツール。
+- [aichat レビュー](/ja/power-local-llm/aichat-review) — 複数プロバイダー対応のターミナルAIツール。
+- [Ollama レビュー](/ja/power-local-llm/ollama-review) — 上の設定で使うローカルモデル実行環境。
+- shell-gpt([github.com/TheR1D/shell_gpt](https://github.com/TheR1D/shell_gpt))通常以`sgpt`命令运行,是一款免费、开源的Python命令行工具,用于生成并可选执行shell命令、编写代码片段,以及直接在终端中与AI模型对话。它由化名为TheR1D的维护者开发,已获得超过
+- 个GitHub星标。本评测介绍它的功能、内置的安全确认步骤,以及它与更完整的编码代理相比处于什么位置。
+- + GitHub星标的免费开源CLI工具,用于生成AI生成的shell命令和代码。以下是其安全确认机制的工作原理,以及它不适合的用途。
+- **警告:shell-gpt自2026年7月2日以来没有任何更新(最新版本为2026年5月6日的1.5.1),可能已无人维护,依赖它之前请先确认。** **shell-gpt(以`sgpt`命令运行)是一款免费、开源的Python命令行工具,可直接在终端中从AI模型生成shell命令、代码和聊天回复,在执行shell模式生成的命令前会有"[E]xecute, [M]odify, [D]escribe, [A]bort"(执行/修改/描述/中止)确认步骤。** 它不是IDE扩展或自主编码代理——而是一款轻量级的终端生产力工具,需自带API密钥(bring-your-own-API-key),默认
+- shell-gpt是一款免费开源(MIT)的命令行工具,可根据自然语言提示生成shell命令和代码。在shell模式下,它会显示命令并在执行前询问"[E]xecute, [M]odify, [D]escribe, [A]bort"。您为模型安装的函数则无需该确认即可运行。需自备API密钥(默认使用OpenAI);本地模型通过Ollama和LiteLLM接入。
+- shell模式在执行前会请求确认;已安装的函数调用则无需确认即可运行
+- shell-gpt(`sgpt`命令)是TheR1D于2023年1月启动的免费开源(MIT)Python命令行工具,根据自然语言生成shell命令和代码,并在shell模式下执行命令前请求确认。
+- 生成适配操作系统的shell命令、代码片段和对话回复;shell模式在执行前会询问
+- 警告:shell-gpt自2026年7月2日以来没有任何更新(最新版本为2026年5月6日的1.5.1),可能已无人维护,依赖它之前请先确认。
+- Shell模式(`--shell`/`-s`):为你的请求生成适配操作系统的shell命令,随后在执行任何操作前提示"[E]xecute, [M]odify, [D]escribe, [A]bort"
+- Shell集成:可通过`sgpt --install-integration`安装快捷键(默认Ctrl+L),直接将AI生成的命令建议带入你的终端提示符。该快捷键适用于Bash和Zsh,会把命令放到输入行,按下回车后才会执行。
+- 函数调用:用`sgpt --install-functions`安装默认函数或自行定义;之后模型可以不经确认直接运行它们,包括shell命令
+- **输入`sgpt`加您的需求;`-s`生成shell命令,`-d`解释命令,`-c`只输出代码。**
+- 通过管道传入文本:`git diff | sgpt "Generate git commit message, for my changes"`
+- 用`--chat <name>`保留上下文,或用`--repl temp`开启交互会话
+- `--no-interaction`不显示确认菜单,直接输出命令,便于传给其他工具
+- 官方Docker镜像发布在`ghcr.io/ther1d/shell_gpt`
+- sgpt -s "find all json files in current folder"\nsgpt -d "ls -lhS"\nsgpt -c "solve fizz buzz problem using python"\nsgpt --install-integration
+- 配置shell-gpt:API密钥与本地Ollama
+- **shell-gpt默认使用`gpt-5.4-mini`模型调用OpenAI API,并在首次运行时要求输入API密钥;使用Ollama时需安装LiteLLM扩展并修改五项设置。**
+- 密钥从环境变量`OPENAI_API_KEY`读取,或保存在`~/.config/shell_gpt/.sgptrc`;API用量由OpenAI另行计费
+- 使用Ollama时,运行`ollama pull gemma4:e4b`和`pip install "shell-gpt[litellm]"`,再按下文修改`.sgptrc`
+- 项目的Ollama指南称`gemma4:e4b`约需10–12 GB内存;PromptQuorum未测试过该配置
+- README提醒:shell-gpt并未针对本地模型优化,可能无法按预期工作
+- DEFAULT_MODEL=ollama/gemma4:e4b\nOPENAI_USE_FUNCTIONS=false\nUSE_LITELLM=true\nAPI_BASE_URL=http://localhost:11434\nOPENAI_API_KEY=0
+- **shell-gpt自身的README明确警告,LLM"可能执行破坏性命令,因此请自行承担使用风险"("might execute destructive commands, so please use it at your own risk")。在shell模式下,生成的命令需经你确认后才会运行。**
+- 默认行为:shell模式始终会显示生成的命令并询问"[E]xecute, [M]odify, [D]escribe, [A]bort"——默认情况下不会静默自动运行命令。该确认仅适用于shell模式。如果安装了默认函数,模型可以通过函数调用不经询问就执行命令;设置`OPENAI_USE_FUNCTIONS=false`可关闭此功能。
+- 适用于Linux、macOS和Windows的Python命令行工具(`sgpt`);1.5.1版本需要Python 3.10或更高版本。
+- 不适合涉及潜在破坏性命令的无人值守、非交互式自动化场景——其安全设计依赖于每次都由人工审查"[E]xecute, [M]odify, [D]escribe, [A]bort"提示
+- shell-gpt的shell模式始终会显示生成的命令,并要求你选择"[E]xecute, [M]odify, [D]escribe, [A]bort"——默认情况下它不会静默运行命令。
+- **shell-gpt常与aichat和tgpt相提并论,此外还有普通的ChatGPT/Claude CLI封装工具以及GitHub Copilot CLI。**
+- [tgpt 评测](/zh/power-local-llm/tgpt-review)
+- [aichat 评测](/zh/power-local-llm/aichat-review)
+- 在执行shell模式生成的命令前,它需要明确的"[E]xecute, [M]odify, [D]escribe, [A]bort"确认,其官方README也警告LLM可能会生成破坏性命令。本评测未发现有据可查的实际破坏性事件,但这并非安全性保证——确认前请仔细阅读每一条生成的命令。该确认仅适用于shell模式。如果安装了默认函数,模型可以通过函数调用不经询问就执行命令;设置`OPENAI_USE_FUNCTIONS=false`可关闭此功能。
+- 运行`sgpt --install-integration`会设置一个快捷键(默认Ctrl+L),将AI生成的命令建议直接带入你的终端提示行。该快捷键适用于Bash和Zsh,会把命令放到输入行,按下回车后才会执行。
+- 默认的OpenAI配置需要:首次运行时会要求输入,或读取`OPENAI_API_KEY`。使用本地Ollama模型时,项目指南将其设为`OPENAI_API_KEY=0`。
+- 可以。README列出了Linux、macOS和Windows,包括PowerShell和CMD。Ctrl+L的shell集成仅支持Bash和Zsh。
+- 该仓库未归档,但自2026年7月2日以来没有更新,最新版本是2026年5月6日的1.5.1。依赖它之前请查看GitHub仓库。
+- https://github.com/TheR1D/shell_gpt#readme
+- https://github.com/TheR1D/shell_gpt/wiki/Ollama
+- 项目Wiki中关于用本地模型运行shell-gpt的页面。
+- https://github.com/TheR1D/shell_gpt/releases
+- [tgpt 评测](/zh/power-local-llm/tgpt-review) — 可与shell-gpt对比的终端AI聊天工具。
+- [aichat 评测](/zh/power-local-llm/aichat-review) — 支持多家提供商的终端AI工具。
+- [Ollama 评测](/zh/power-local-llm/ollama-review) — 上述配置使用的本地模型运行环境。
+- shell-gpt ([github.com/TheR1D/shell_gpt](https://github.com/TheR1D/shell_gpt)), que normalmente se ejecuta como el comando `sgpt`, es una herramienta CLI de Python gratuita y de código abierto para generar y, opcionalmente, ejecutar comandos de shell, escribir fragmentos de código y chatear con un m
+-  estrellas en GitHub. Esta reseña cubre qué hace, su paso de confirmación de seguridad integrado, y su lugar frente a agentes de codificación más completos.
+- shell-gpt (sgpt) es un CLI gratuito y de código abierto con 
+- + estrellas en GitHub para comandos de shell y código generados por IA. Así funciona su confirmación de seguridad, y para qué no sirve.
+- **Advertencia: shell-gpt no ha recibido ninguna actualización desde el 2 de julio de 2026 (última versión 1.5.1, del 6 de mayo de 2026), así que puede que ya no se mantenga; compruébalo antes de depender de él.** **shell-gpt (ejecutado como el comando `sgpt`) es una herramienta CLI de Python gratuit
+- shell-gpt es una herramienta de línea de comandos gratuita y de código abierto (MIT) que genera comandos de shell y código a partir de peticiones en lenguaje natural. En modo shell muestra el comando y pregunta "[E]xecute, [M]odify, [D]escribe, [A]bort" antes de ejecutarlo. Las funciones que instale
+- El modo shell pide confirmación antes de ejecutar; las funciones instaladas se ejecutan sin esa pregunta
+-  estrellas en GitHub y 970+ forks al momento de esta reseña
+- shell-gpt (el comando `sgpt`) es una herramienta CLI en Python, gratuita y de código abierto (MIT), de TheR1D, iniciada en enero de 2023, que genera comandos de shell y código a partir de lenguaje natural y pide confirmación en modo shell antes de ejecutar un comando.
+- Genera comandos adaptados a tu sistema, fragmentos de código y respuestas; el modo shell pregunta antes de ejecutar
+-  estrellas en GitHub y 970+ forks al momento de esta reseña
+- Advertencia: shell-gpt no ha recibido ninguna actualización desde el 2 de julio de 2026 (última versión 1.5.1, del 6 de mayo de 2026), así que puede que ya no se mantenga; compruébalo antes de depender de él.
+-  estrellas en GitHub y 970+ forks, al momento de esta reseña
+- Modo shell (`--shell`/`-s`): genera un comando de shell según tu sistema operativo para tu solicitud, y luego pregunta "[E]xecute, [M]odify, [D]escribe, [A]bort" antes de ejecutar nada
+- Integración con shell: se puede instalar un atajo de teclado (por defecto Ctrl+L) mediante `sgpt --install-integration` para traer una sugerencia de comando generada por IA directamente a tu línea de comandos de terminal. El atajo funciona en Bash y Zsh y coloca el comando en tu línea de entrada; so
+- Llamadas a funciones: instala las predeterminadas con `sgpt --install-functions` o define las tuyas; el modelo puede ejecutarlas, incluidos comandos de shell, sin pedir confirmación
+- Cómo usar shell-gpt: comandos del día a día
+- **Escribe `sgpt` y tu petición; añade `-s` para un comando de shell, `-d` para explicar un comando o `-c` para obtener solo código.**
+- Pasa texto por tubería: `git diff | sgpt "Generate git commit message, for my changes"`
+- Conserva el contexto con `--chat <name>` o abre una sesión interactiva con `--repl temp`
+- `--no-interaction` imprime el comando sin menú de confirmación, para enviarlo a otra herramienta
+- Hay una imagen de Docker publicada en `ghcr.io/ther1d/shell_gpt`
+- sgpt -s "find all json files in current folder"\nsgpt -d "ls -lhS"\nsgpt -c "solve fizz buzz problem using python"\nsgpt --install-integration
+- Configurar shell-gpt: clave de API y Ollama local
+- **Por defecto, shell-gpt llama a la API de OpenAI con el modelo `gpt-5.4-mini` y pide tu clave en el primer uso; para Ollama añades el extra de LiteLLM y cambias cinco ajustes.**
+- La clave se lee de la variable `OPENAI_API_KEY` o se guarda en `~/.config/shell_gpt/.sgptrc`; OpenAI cobra aparte el uso de la API
+- Para Ollama, ejecuta `ollama pull gemma4:e4b` y `pip install "shell-gpt[litellm]"` y edita `.sgptrc` como se muestra abajo
+- La guía de Ollama del proyecto indica unos 10–12 GB de RAM para `gemma4:e4b`; PromptQuorum no ha probado esta configuración
+- El README advierte que shell-gpt no está optimizado para modelos locales y puede no funcionar como esperas
+- DEFAULT_MODEL=ollama/gemma4:e4b\nOPENAI_USE_FUNCTIONS=false\nUSE_LITELLM=true\nAPI_BASE_URL=http://localhost:11434\nOPENAI_API_KEY=0
+- **El propio README de shell-gpt advierte explícitamente que un LLM "podría ejecutar comandos destructivos, así que úsalo bajo tu propio riesgo" ("might execute destructive commands, so please use it at your own risk"). En modo shell, confirmas el comando generado antes de que se ejecute.**
+- Comportamiento por defecto: el modo shell siempre muestra el comando generado y pregunta "[E]xecute, [M]odify, [D]escribe, [A]bort" — no ejecuta comandos automáticamente y en silencio por defecto. Esta pregunta solo cubre el modo shell. Si instalas las funciones predeterminadas, el modelo puede ejec
+- Herramienta de línea de comandos en Python (`sgpt`) para Linux, macOS y Windows; la versión 1.5.1 requiere Python 3.10 o posterior.
+- No es una opción segura para automatización desatendida y no interactiva con comandos potencialmente destructivos — su diseño de seguridad depende de que un humano revise el aviso "[E]xecute, [M]odify, [D]escribe, [A]bort" cada vez
+- El modo shell de shell-gpt siempre muestra el comando generado y requiere que elijas "[E]xecute, [M]odify, [D]escribe, [A]bort" — no ejecuta comandos en silencio por defecto.
+- **shell-gpt se compara a menudo con aichat y tgpt, junto con simples envoltorios (wrappers) de CLI para ChatGPT/Claude y GitHub Copilot CLI.**
+- [reseña de tgpt](/es/power-local-llm/tgpt-review)
+- [reseña de aichat](/es/power-local-llm/aichat-review)
+- Requiere una confirmación explícita "[E]xecute, [M]odify, [D]escribe, [A]bort" antes de ejecutar un comando generado en modo shell, y su propio README advierte que un LLM podría generar comandos destructivos. Esta reseña no encontró ningún incidente real documentado de que haya ejecutado algo destru
+- Ejecutar `sgpt --install-integration` configura un atajo de teclado (por defecto Ctrl+L) que trae una sugerencia de comando generada por IA directamente a la línea de comandos de tu terminal. El atajo funciona en Bash y Zsh y coloca el comando en tu línea de entrada; solo se ejecuta cuando pulsas In
+- ¿Necesito una clave de API para shell-gpt?
+- Con la configuración predeterminada de OpenAI, sí: la pide en el primer uso o lee `OPENAI_API_KEY`. Con un modelo local de Ollama, la guía del proyecto usa `OPENAI_API_KEY=0`.
+- ¿shell-gpt funciona en Windows?
+- Sí. El README menciona Linux, macOS y Windows, incluidos PowerShell y CMD. La integración con Ctrl+L es solo para Bash y Zsh.
+- ¿shell-gpt se sigue manteniendo?
+- El repositorio no está archivado, pero no se actualiza desde el 2 de julio de 2026 y la última versión es la 1.5.1, del 6 de mayo de 2026. Revisa el repositorio de GitHub antes de depender de él.
+- El repositorio de código fuente oficial, con licencia MIT, con más de 
+- https://github.com/TheR1D/shell_gpt#readme
+- Comandos, opciones, ajustes y la advertencia de riesgo.
+- https://github.com/TheR1D/shell_gpt/wiki/Ollama
+- Guía de configuración con Ollama
+- La página wiki del proyecto para usar shell-gpt con modelos locales.
+- https://github.com/TheR1D/shell_gpt/releases
+- Historial de versiones, incluida la 1.5.1.
+- [Reseña de tgpt](/es/power-local-llm/tgpt-review) — una herramienta de chat con IA en la terminal para comparar con shell-gpt.
+- [Reseña de aichat](/es/power-local-llm/aichat-review) — herramienta de IA en la terminal con varios proveedores.
+- [Reseña de Ollama](/es/power-local-llm/ollama-review) — el motor de modelos locales usado en la configuración.
+- shell-gpt ([github.com/TheR1D/shell_gpt](https://github.com/TheR1D/shell_gpt)), geralmente executado como o comando `sgpt`, é uma ferramenta de CLI em Python gratuita e de código aberto para gerar e, opcionalmente, executar comandos de shell, escrever trechos de código e conversar com um modelo de I
+-  estrelas no GitHub. Esta análise cobre o que ela faz, sua etapa de confirmação de segurança embutida, e como ela se posiciona em relação a agentes de codificação mais completos.
+- shell-gpt (sgpt) é um CLI gratuito e de código aberto com mais de 
+-  estrelas no GitHub para comandos de shell e código gerados por IA. Veja como funciona a confirmação de segurança e para que não serve.
+- **Aviso: o shell-gpt não recebe atualizações desde 2 de julho de 2026 (última versão 1.5.1, de 6 de maio de 2026), então pode não ter mais manutenção; verifique antes de depender dele.** **shell-gpt (executado como o comando `sgpt`) é uma ferramenta de CLI em Python gratuita e de código aberto que g
+- shell-gpt é uma ferramenta de linha de comando gratuita e de código aberto (MIT) que gera comandos de shell e código a partir de pedidos em linguagem natural. No modo shell, ela mostra o comando e pergunta "[E]xecute, [M]odify, [D]escribe, [A]bort" antes de executar. As funções que você instala para
+- O modo shell pede confirmação antes de executar; funções instaladas rodam sem essa pergunta
+-  estrelas no GitHub e 970+ forks no momento desta análise
+- shell-gpt (o comando `sgpt`) é uma ferramenta CLI em Python, gratuita e de código aberto (MIT), de TheR1D, iniciada em janeiro de 2023, que gera comandos de shell e código a partir de linguagem natural e pede confirmação no modo shell antes de executar um comando.
+- Gera comandos adaptados ao sistema, trechos de código e respostas; o modo shell pergunta antes de executar
+-  estrelas no GitHub e 970+ forks no momento desta análise
+- Aviso: o shell-gpt não recebe atualizações desde 2 de julho de 2026 (última versão 1.5.1, de 6 de maio de 2026), então pode não ter mais manutenção; verifique antes de depender dele.
+-  estrelas no GitHub e 970+ forks, no momento desta análise
+- Modo shell (`--shell`/`-s`): gera um comando de shell adequado ao sistema operacional para seu pedido, e então pergunta "[E]xecute, [M]odify, [D]escribe, [A]bort" antes de executar qualquer coisa
+- Integração com o shell: um atalho de teclado (Ctrl+L por padrão) pode ser instalado via `sgpt --install-integration` para trazer uma sugestão de comando gerada por IA direto para a linha de comando do seu terminal. O atalho funciona no Bash e no Zsh e coloca o comando na sua linha de entrada; ele só
+- Chamadas de função: instale as padrão com `sgpt --install-functions` ou crie as suas; o modelo pode executá-las, inclusive comandos de shell, sem pedir confirmação
+- Como usar o shell-gpt: comandos do dia a dia
+- **Digite `sgpt` e o seu pedido; use `-s` para um comando de shell, `-d` para explicar um comando ou `-c` para receber só código.**
+- Envie texto por pipe: `git diff | sgpt "Generate git commit message, for my changes"`
+- Mantenha o contexto com `--chat <name>` ou abra uma sessão interativa com `--repl temp`
+- `--no-interaction` imprime o comando sem o menu de confirmação, para passar a outra ferramenta
+- Há uma imagem Docker publicada em `ghcr.io/ther1d/shell_gpt`
+- sgpt -s "find all json files in current folder"\nsgpt -d "ls -lhS"\nsgpt -c "solve fizz buzz problem using python"\nsgpt --install-integration
+- Como configurar o shell-gpt: chave de API e Ollama local
+- **Por padrão, o shell-gpt chama a API da OpenAI com o modelo `gpt-5.4-mini` e pede a sua chave no primeiro uso; para usar o Ollama, instale o extra do LiteLLM e altere cinco configurações.**
+- A chave é lida da variável `OPENAI_API_KEY` ou salva em `~/.config/shell_gpt/.sgptrc`; a OpenAI cobra o uso da API à parte
+- Para o Ollama, rode `ollama pull gemma4:e4b` e `pip install "shell-gpt[litellm]"` e edite o `.sgptrc` como abaixo
+- O guia do projeto para Ollama indica cerca de 10–12 GB de RAM para `gemma4:e4b`; a PromptQuorum não testou essa configuração
+- O README avisa que o shell-gpt não é otimizado para modelos locais e pode não funcionar como esperado
+- DEFAULT_MODEL=ollama/gemma4:e4b\nOPENAI_USE_FUNCTIONS=false\nUSE_LITELLM=true\nAPI_BASE_URL=http://localhost:11434\nOPENAI_API_KEY=0
+- **O próprio README do shell-gpt adverte explicitamente que um LLM "pode executar comandos destrutivos, então use por sua conta e risco" ("might execute destructive commands, so please use it at your own risk"). No modo shell, você confirma o comando gerado antes que ele seja executado.**
+- Comportamento padrão: o modo shell sempre mostra o comando gerado e pergunta "[E]xecute, [M]odify, [D]escribe, [A]bort" — ele não executa comandos automaticamente e em silêncio por padrão. Essa pergunta vale só para o modo shell. Se você instalar as funções padrão, o modelo pode executar comandos po
+- Ferramenta de linha de comando em Python (`sgpt`) para Linux, macOS e Windows; a versão 1.5.1 exige Python 3.10 ou mais recente.
+- Não é uma escolha segura para automação não supervisionada e não interativa envolvendo comandos potencialmente destrutivos — seu design de segurança depende de um humano revisar o aviso "[E]xecute, [M]odify, [D]escribe, [A]bort" a cada vez
+- O modo shell do shell-gpt sempre mostra o comando gerado e exige que você escolha "[E]xecute, [M]odify, [D]escribe, [A]bort" — por padrão, ele não executa comandos em silêncio.
+- **O shell-gpt é frequentemente comparado ao aichat e ao tgpt, junto com wrappers simples de CLI para ChatGPT/Claude e o GitHub Copilot CLI.**
+- [análise do tgpt](/pt/power-local-llm/tgpt-review)
+- [análise do aichat](/pt/power-local-llm/aichat-review)
+- Ele exige uma confirmação explícita "[E]xecute, [M]odify, [D]escribe, [A]bort" antes de executar um comando gerado no modo shell, e seu próprio README adverte que um LLM pode gerar comandos destrutivos. Esta análise não encontrou nenhum incidente real documentado dele executando algo destrutivo, mas
+- Executar `sgpt --install-integration` configura um atalho de teclado (Ctrl+L por padrão) que traz uma sugestão de comando gerada por IA direto para a linha de comando do seu terminal. O atalho funciona no Bash e no Zsh e coloca o comando na sua linha de entrada; ele só roda quando você aperta Enter.
+- Preciso de uma chave de API para o shell-gpt?
+- Na configuração padrão com a OpenAI, sim: ele pede a chave no primeiro uso ou lê `OPENAI_API_KEY`. Com um modelo local no Ollama, o guia do projeto usa `OPENAI_API_KEY=0`.
+- O shell-gpt funciona no Windows?
+- Sim. O README cita Linux, macOS e Windows, incluindo PowerShell e CMD. A integração com Ctrl+L é só para Bash e Zsh.
+- O shell-gpt ainda recebe manutenção?
+- O repositório não está arquivado, mas não é atualizado desde 2 de julho de 2026 e a última versão é a 1.5.1, de 6 de maio de 2026. Confira o repositório no GitHub antes de depender dele.
+- O repositório oficial de código-fonte, licenciado sob MIT, com mais de 
+- https://github.com/TheR1D/shell_gpt#readme
+- Comandos, opções, configurações e o alerta de risco.
+- https://github.com/TheR1D/shell_gpt/wiki/Ollama
+- Guia de configuração com Ollama
+- A página wiki do projeto para rodar o shell-gpt com modelos locais.
+- https://github.com/TheR1D/shell_gpt/releases
+- Histórico de versões, incluindo a 1.5.1.
+- [Análise do tgpt](/pt/power-local-llm/tgpt-review) — ferramenta de chat com IA no terminal para comparar com o shell-gpt.
+- [Análise do aichat](/pt/power-local-llm/aichat-review) — ferramenta de IA no terminal com vários provedores.
+- [Análise do Ollama](/pt/power-local-llm/ollama-review) — o executor de modelos locais usado na configuração.
+- shell-gpt ([github.com/TheR1D/shell_gpt](https://github.com/TheR1D/shell_gpt))، الذي يُشغَّل عادة عبر أمر `sgpt`، هو أداة سطر أوامر Python مجانية ومفتوحة المصدر لتوليد أوامر shell وتنفيذها اختياريًا، وكتابة مقتطفات الكود، والدردشة مع نموذج ذكاء اصطناعي مباشرة من الطرفية. طوّره مطوّر معروف باسم TheR1
+-  نجمة على GitHub. تتناول هذه المراجعة ما تفعله الأداة، وخطوة تأكيد الأمان المدمجة فيها، وموقعها مقارنة بوكلاء البرمجة الأكثر اكتمالًا.
+- shell-gpt (sgpt) أداة سطر أوامر مجانية ومفتوحة المصدر بأكثر من 
+-  نجمة على GitHub لأوامر shell والكود المُولَّد بالذكاء الاصطناعي. إليك كيف تعمل خطوة تأكيد الأمان، وما لا تصلح له الأداة.
+- **تحذير: لم يتلقَّ shell-gpt أي تحديث منذ 2 يوليو 2026 (أحدث إصدار 1.5.1 بتاريخ 6 مايو 2026)، لذا قد يكون بلا صيانة؛ تحقّق من ذلك قبل الاعتماد عليه.** **shell-gpt (يُشغَّل عبر أمر `sgpt`) هو أداة سطر أوامر Python مجانية ومفتوحة المصدر تولّد أوامر shell والكود وردود الدردشة من نموذج ذكاء اصطناعي مباش
+- shell-gpt أداة سطر أوامر مجانية ومفتوحة المصدر (MIT) تولّد أوامر الصدفة والكود من طلبات باللغة الطبيعية. في وضع الصدفة تعرض الأمر وتسأل "[E]xecute, [M]odify, [D]escribe, [A]bort" قبل تنفيذه. أما الدوال التي تثبّتها للنموذج فتعمل من دون هذا السؤال. تستخدم مفتاح API خاصًا بك (OpenAI افتراضيًا)، وتعمل 
+- وضع الصدفة يطلب التأكيد قبل التنفيذ، أما استدعاءات الدوال المثبّتة فتعمل من دون هذا السؤال
+-  نجمة على GitHub وأكثر من 970 نسخة متفرعة (forks) حتى وقت هذه المراجعة
+- shell-gpt (الأمر `sgpt`) أداة CLI مجانية ومفتوحة المصدر (MIT) بلغة Python من TheR1D، بدأت في يناير 2023، تولّد أوامر الصدفة والكود من اللغة الطبيعية وتطلب التأكيد في وضع الصدفة قبل تنفيذ الأمر.
+- تولّد أوامر صدفة تناسب نظام التشغيل ومقاطع كود وردود دردشة، ويسأل وضع الصدفة قبل التنفيذ
+-  نجمة على GitHub وأكثر من 970 نسخة متفرعة حتى وقت هذه المراجعة
+- تحذير: لم يتلقَّ shell-gpt أي تحديث منذ 2 يوليو 2026 (أحدث إصدار 1.5.1 بتاريخ 6 مايو 2026)، لذا قد يكون بلا صيانة؛ تحقّق من ذلك قبل الاعتماد عليه.
+-  نجمة على GitHub وأكثر من 970 نسخة متفرعة، حتى وقت هذه المراجعة
+- وضع shell (`--shell`/`-s`): يولّد أمر shell مراعيًا لنظام التشغيل لطلبك، ثم يسأل "[E]xecute, [M]odify, [D]escribe, [A]bort" قبل تنفيذ أي شيء
+- تكامل الطرفية: يمكن تثبيت اختصار لوحة مفاتيح (Ctrl+L افتراضيًا) عبر `sgpt --install-integration` لجلب اقتراح أمر مُولَّد بالذكاء الاصطناعي مباشرة إلى سطر أوامر طرفيتك. يعمل الاختصار في Bash وZsh ويضع الأمر في سطر الإدخال، ولا يُنفَّذ إلا عند الضغط على Enter.
+- استدعاء الدوال: ثبّت الدوال الافتراضية عبر `sgpt --install-functions` أو عرّف دوالك، وعندها يستطيع النموذج تشغيلها، بما فيها أوامر الصدفة، من دون طلب تأكيد
+- كيفية استخدام shell-gpt: أوامر يومية
+- **اكتب `sgpt` متبوعًا بطلبك؛ أضف `-s` لأمر صدفة، أو `-d` لشرح أمر، أو `-c` للحصول على الكود فقط.**
+- مرّر النص عبر الأنبوب: `git diff | sgpt "Generate git commit message, for my changes"`
+- احتفظ بالسياق عبر `--chat <name>` أو افتح جلسة تفاعلية عبر `--repl temp`
+- يطبع `--no-interaction` الأمر من دون قائمة التأكيد لتمريره إلى أداة أخرى
+- تُنشر صورة Docker على `ghcr.io/ther1d/shell_gpt`
+- sgpt -s "find all json files in current folder"\nsgpt -d "ls -lhS"\nsgpt -c "solve fizz buzz problem using python"\nsgpt --install-integration
+- إعداد shell-gpt: مفتاح API وOllama المحلي
+- **يستدعي shell-gpt افتراضيًا واجهة OpenAI بالنموذج `gpt-5.4-mini` ويطلب مفتاحك عند التشغيل الأول؛ ولاستخدام Ollama تضيف حزمة LiteLLM الإضافية وتغيّر خمسة إعدادات.**
+- يُقرأ المفتاح من متغير البيئة `OPENAI_API_KEY` أو يُحفظ في `~/.config/shell_gpt/.sgptrc`، وتحاسب OpenAI على استخدام API بشكل منفصل
+- مع Ollama نفّذ `ollama pull gemma4:e4b` و`pip install "shell-gpt[litellm]"` ثم عدّل `.sgptrc` كما يظهر أدناه
+- يذكر دليل Ollama في المشروع أن `gemma4:e4b` يحتاج إلى نحو 10–12 GB من الذاكرة؛ ولم تختبر PromptQuorum هذا الإعداد
+- ينبّه ملف README إلى أن shell-gpt غير محسَّن للنماذج المحلية وقد لا يعمل كما هو متوقع
+- DEFAULT_MODEL=ollama/gemma4:e4b\nOPENAI_USE_FUNCTIONS=false\nUSE_LITELLM=true\nAPI_BASE_URL=http://localhost:11434\nOPENAI_API_KEY=0
+- **يحذّر ملف README الخاص بـ shell-gpt صراحة من أن نموذج LLM "قد ينفّذ أوامر مدمّرة، لذا استخدمه على مسؤوليتك الخاصة" ("might execute destructive commands, so please use it at your own risk"). وفي وضع الصدفة تؤكد الأمر المُولَّد قبل تنفيذه.**
+- السلوك الافتراضي: يعرض وضع shell دائمًا الأمر المُولَّد ويسأل "[E]xecute, [M]odify, [D]escribe, [A]bort" — ولا يشغّل الأوامر تلقائيًا وبصمت افتراضيًا. هذا السؤال يخص وضع الصدفة فقط. إذا ثبّتَّ الدوال الافتراضية، يمكن للنموذج تنفيذ الأوامر عبر استدعاء الدوال من دون سؤال، ويوقف `OPENAI_USE_FUNCTIONS=f
+- أداة سطر أوامر بلغة Python (`sgpt`) لأنظمة Linux وmacOS وWindows، ويتطلب الإصدار 1.5.1 لغة Python 3.10 أو أحدث.
+- ليس خيارًا آمنًا للأتمتة غير المراقَبة وغير التفاعلية التي تتضمن أوامر ذات احتمال تدميري — يعتمد تصميمه الأمني على مراجعة إنسان لمطالبة "[E]xecute, [M]odify, [D]escribe, [A]bort" في كل مرة
+- يعرض وضع shell في shell-gpt دائمًا الأمر المُولَّد ويطلب منك اختيار "[E]xecute, [M]odify, [D]escribe, [A]bort" — ولا يشغّل الأوامر بصمت افتراضيًا.
+- **كثيرًا ما تتم مقارنة shell-gpt بـ aichat وtgpt، إلى جانب أغلفة CLI بسيطة لـ ChatGPT/Claude وGitHub Copilot CLI.**
+- [مراجعة tgpt](/ar/power-local-llm/tgpt-review)
+- [مراجعة aichat](/ar/power-local-llm/aichat-review)
+- يتطلب تأكيدًا صريحًا "[E]xecute, [M]odify, [D]escribe, [A]bort" قبل تنفيذ أمر مُولَّد في وضع الصدفة، ويحذّر ملف README الخاص به من أن نموذج LLM قد يولّد أوامر مدمّرة. لم تجد هذه المراجعة أي حادثة واقعية موثقة لتنفيذه شيئًا مدمّرًا، لكن هذا ليس ضمانًا للأمان — اقرأ كل أمر مُولَّد بعناية قبل تأكيده. ه
+- يؤدي تشغيل `sgpt --install-integration` إلى إعداد اختصار لوحة مفاتيح (Ctrl+L افتراضيًا) يجلب اقتراح أمر مُولَّد بالذكاء الاصطناعي مباشرة إلى سطر أوامر طرفيتك. يعمل الاختصار في Bash وZsh ويضع الأمر في سطر الإدخال، ولا يُنفَّذ إلا عند الضغط على Enter.
+- هل أحتاج إلى مفتاح API لاستخدام shell-gpt؟
+- نعم مع إعداد OpenAI الافتراضي: تطلبه الأداة عند التشغيل الأول أو تقرأ `OPENAI_API_KEY`. ومع نموذج Ollama المحلي يضبطه دليل المشروع على `OPENAI_API_KEY=0`.
+- هل يعمل shell-gpt على Windows؟
+- نعم. يذكر ملف README أنظمة Linux وmacOS وWindows، بما فيها PowerShell وCMD. أما تكامل Ctrl+L فخاص بـ Bash وZsh.
+- هل لا يزال shell-gpt يُصان؟
+- المستودع غير مؤرشف، لكنه لم يُحدَّث منذ 2 يوليو 2026، وأحدث إصدار هو 1.5.1 بتاريخ 6 مايو 2026. راجع مستودع GitHub قبل الاعتماد عليه.
+- المستودع الرسمي للكود المصدري، مرخّص بموجب MIT، بأكثر من 
+- https://github.com/TheR1D/shell_gpt#readme
+- ملف README لأداة shell-gpt
+- الأوامر والخيارات والإعدادات والتحذير من المخاطر.
+- https://github.com/TheR1D/shell_gpt/wiki/Ollama
+- صفحة ويكي المشروع لتشغيل shell-gpt بنماذج محلية.
+- https://github.com/TheR1D/shell_gpt/releases
+- سجل الإصدارات، ومنها 1.5.1.
+- [مراجعة tgpt](/ar/power-local-llm/tgpt-review) — أداة دردشة بالذكاء الاصطناعي في الطرفية للمقارنة مع shell-gpt.
+- [مراجعة aichat](/ar/power-local-llm/aichat-review) — أداة طرفية تدعم عدة مزوّدين.
+- [مراجعة Ollama](/ar/power-local-llm/ollama-review) — بيئة تشغيل النماذج المحلية المستخدمة في الإعداد.
+- shell-gpt([github.com/TheR1D/shell_gpt](https://github.com/TheR1D/shell_gpt))는 보통 `sgpt` 명령으로 실행되며, 셸 명령을 생성하고 선택적으로 실행하거나 코드 스니펫을 작성하고 터미널에서 직접 AI 모델과 대화할 수 있는 무료 오픈소스 Python CLI 도구입니다. TheR1D라는 이름으로 알려진 메인테이너가 만들었으며, GitHub 스타 
+- 개 이상을 기록하고 있습니다. 이 리뷰에서는 이 도구가 무엇을 하는지, 내장된 안전 확인 단계는 어떻게 작동하는지, 그리고 더 완전한 코딩 에이전트와 비교했을 때 어디에 위치하는지 다룹니다.
+- shell-gpt(sgpt)는 GitHub 스타 
+- 개 이상을 보유한 무료 오픈소스 CLI로, AI가 생성한 셸 명령과 코드를 다룹니다. 안전 확인 방식과 적합하지 않은 용도를 설명합니다.
+- **경고: shell-gpt는 2026년 7월 2일 이후 업데이트가 없습니다(최신 릴리스는 2026년 5월 6일의 1.5.1). 유지보수가 중단되었을 수 있으므로 사용 전에 확인하십시오.** **shell-gpt(`sgpt` 명령으로 실행)는 AI 모델로부터 셸 명령, 코드, 채팅 응답을 터미널에서 직접 생성하는 무료 오픈소스 Python CLI 도구로, 셸 모드에서 생성된 명령을 실행하기 전 "[E]xecute, [M]odify, [D]escribe, [A]bort"(실행/수정/설명/중단) 확인 단계를 거칩니다.** IDE 확장 
+- shell-gpt는 자연어 요청으로 셸 명령과 코드를 생성하는 무료 오픈소스(MIT) 명령줄 도구입니다. 셸 모드에서는 명령을 보여 주고 실행 전에 "[E]xecute, [M]odify, [D]escribe, [A]bort"를 묻습니다. 모델용으로 설치한 함수는 이 확인 없이 실행됩니다. API 키는 직접 준비하며(기본값 OpenAI), 로컬 모델은 Ollama와 LiteLLM을 통해 사용합니다.
+- 셸 모드는 실행 전에 확인을 요청하지만, 설치한 함수 호출은 확인 없이 실행됩니다
+- shell-gpt(`sgpt` 명령)는 TheR1D가 2023년 1월에 시작한 무료 오픈소스(MIT) Python CLI 도구로, 자연어로 셸 명령과 코드를 생성하며 셸 모드에서는 명령 실행 전에 확인을 요청합니다.
+- 운영체제에 맞는 셸 명령, 코드 조각, 대화 응답을 생성하며 셸 모드는 실행 전에 확인합니다
+- 경고: shell-gpt는 2026년 7월 2일 이후 업데이트가 없습니다(최신 릴리스는 2026년 5월 6일의 1.5.1). 유지보수가 중단되었을 수 있으므로 사용 전에 확인하십시오.
+- 규모: 이 리뷰 시점 기준 GitHub 스타 
+- 셸 모드(`--shell`/`-s`): 요청에 맞춰 운영체제에 적합한 셸 명령을 생성한 뒤, 무언가 실행하기 전에 "[E]xecute, [M]odify, [D]escribe, [A]bort"를 묻습니다
+- 셸 통합: `sgpt --install-integration`으로 단축키(기본값 Ctrl+L)를 설치하면 AI가 생성한 명령 제안을 터미널 프롬프트에 직접 가져올 수 있습니다. 이 단축키는 Bash와 Zsh에서 작동하며 명령을 입력 줄에 넣습니다. Enter를 눌러야 실행됩니다.
+- 함수 호출: `sgpt --install-functions`로 기본 함수를 설치하거나 직접 정의할 수 있으며, 이후 모델은 셸 명령을 포함해 확인 없이 실행할 수 있습니다
+- **`sgpt` 뒤에 요청을 입력합니다. `-s`는 셸 명령, `-d`는 명령 설명, `-c`는 코드만 출력합니다.**
+- 파이프로 입력: `git diff | sgpt "Generate git commit message, for my changes"`
+- `--chat <name>`으로 문맥을 유지하거나 `--repl temp`로 대화형 세션을 엽니다
+- `--no-interaction`은 확인 메뉴 없이 명령을 출력해 다른 도구로 넘길 수 있습니다
+- Docker 이미지는 `ghcr.io/ther1d/shell_gpt`에 게시되어 있습니다
+- sgpt -s "find all json files in current folder"\nsgpt -d "ls -lhS"\nsgpt -c "solve fizz buzz problem using python"\nsgpt --install-integration
+- shell-gpt 설정: API 키와 로컬 Ollama
+- **shell-gpt는 기본적으로 `gpt-5.4-mini` 모델로 OpenAI API를 호출하며 첫 실행 때 API 키를 묻습니다. Ollama를 쓰려면 LiteLLM 추가 패키지를 설치하고 설정 다섯 개를 바꿉니다.**
+- 키는 `OPENAI_API_KEY` 환경 변수에서 읽거나 `~/.config/shell_gpt/.sgptrc`에 저장되며, API 사용료는 OpenAI가 별도로 청구합니다
+- Ollama를 쓰려면 `ollama pull gemma4:e4b`와 `pip install "shell-gpt[litellm]"`을 실행한 뒤 아래와 같이 `.sgptrc`를 수정합니다
+- 프로젝트의 Ollama 안내서는 `gemma4:e4b`에 약 10–12 GB의 RAM이 필요하다고 밝힙니다. PromptQuorum은 이 구성을 테스트하지 않았습니다
+- README는 shell-gpt가 로컬 모델에 최적화되어 있지 않아 예상대로 작동하지 않을 수 있다고 안내합니다
+- DEFAULT_MODEL=ollama/gemma4:e4b\nOPENAI_USE_FUNCTIONS=false\nUSE_LITELLM=true\nAPI_BASE_URL=http://localhost:11434\nOPENAI_API_KEY=0
+- **shell-gpt 자체 README는 LLM이 "파괴적인 명령을 실행할 수 있으므로 자기 책임하에 사용하라"("might execute destructive commands, so please use it at your own risk")고 명시적으로 경고합니다. 셸 모드에서는 생성된 명령을 실행하기 전에 확인합니다.**
+- 기본 동작: 셸 모드는 항상 생성된 명령을 표시하고 "[E]xecute, [M]odify, [D]escribe, [A]bort"를 묻습니다 — 기본적으로 명령을 자동으로 조용히 실행하지 않습니다. 이 확인은 셸 모드에만 적용됩니다. 기본 함수를 설치하면 모델이 함수 호출로 묻지 않고 명령을 실행할 수 있으며, `OPENAI_USE_FUNCTIONS=false`로 끌 수 있습니다.
+- Linux, macOS, Windows용 Python 명령줄 도구(`sgpt`)이며, 1.5.1 버전은 Python 3.10 이상이 필요합니다.
+- 파괴적일 가능성이 있는 명령을 포함하는 무인·비대화형 자동화에는 안전한 선택이 아닙니다 — 이 안전 설계는 매번 사람이 "[E]xecute, [M]odify, [D]escribe, [A]bort" 프롬프트를 검토하는 데 의존합니다
+- shell-gpt의 셸 모드는 항상 생성된 명령을 표시하며 "[E]xecute, [M]odify, [D]escribe, [A]bort" 중 선택하도록 요구합니다 — 기본적으로 명령을 조용히 실행하지 않습니다.
+- **shell-gpt는 aichat, tgpt와 자주 비교되며, 단순한 ChatGPT/Claude CLI 래퍼 및 GitHub Copilot CLI와도 비교됩니다.**
+- [tgpt 리뷰](/ko/power-local-llm/tgpt-review)
+- [aichat 리뷰](/ko/power-local-llm/aichat-review)
+- 셸 모드에서 생성된 명령을 실행하기 전 명시적인 "[E]xecute, [M]odify, [D]escribe, [A]bort" 확인이 필요하며, 자체 README는 LLM이 파괴적인 명령을 생성할 수 있다고 경고합니다. 이 리뷰는 실제로 파괴적인 작업을 실행했다는 문서화된 사례를 발견하지 못했지만, 이것이 안전을 보장하지는 않습니다 — 확인하기 전에 생성된 각 명령을 주의 깊게 읽으세요. 이 확인은 셸 모드에만 적용됩니다. 기본 함수를 설치하면 모델이 함수 호출로 묻지 않고 명령을 실행할 수 있으며, `OPENAI_USE_FUNCTI
+- `sgpt --install-integration`을 실행하면 단축키(기본값 Ctrl+L)가 설정되어 AI가 생성한 명령 제안을 터미널 프롬프트 줄에 직접 가져올 수 있습니다. 이 단축키는 Bash와 Zsh에서 작동하며 명령을 입력 줄에 넣습니다. Enter를 눌러야 실행됩니다.
+- shell-gpt를 쓰려면 API 키가 필요한가요?
+- 기본 OpenAI 구성에서는 필요합니다. 첫 실행 때 입력을 요청하거나 `OPENAI_API_KEY`를 읽습니다. 로컬 Ollama 모델의 경우 프로젝트 안내서는 `OPENAI_API_KEY=0`으로 설정합니다.
+- shell-gpt는 Windows에서 작동하나요?
+- 네. README에는 PowerShell과 CMD를 포함해 Linux, macOS, Windows가 명시되어 있습니다. Ctrl+L 셸 통합은 Bash와 Zsh만 지원합니다.
+- 저장소는 보관 처리되지 않았지만 2026년 7월 2일 이후 업데이트가 없으며 최신 릴리스는 2026년 5월 6일의 1.5.1입니다. 사용 전에 GitHub 저장소를 확인하십시오.
+- 개 이상을 보유한 공식 MIT 라이선스 소스 코드 저장소입니다.
+- https://github.com/TheR1D/shell_gpt#readme
+- https://github.com/TheR1D/shell_gpt/wiki/Ollama
+- 로컬 모델로 shell-gpt를 실행하는 프로젝트 위키 페이지.
+- https://github.com/TheR1D/shell_gpt/releases
+- [tgpt 리뷰](/ko/power-local-llm/tgpt-review) — shell-gpt와 비교해 볼 터미널 AI 채팅 도구.
+- [aichat 리뷰](/ko/power-local-llm/aichat-review) — 여러 제공업체를 지원하는 터미널 AI 도구.
+- [Ollama 리뷰](/ko/power-local-llm/ollama-review) — 위 설정에서 사용하는 로컬 모델 실행 환경.

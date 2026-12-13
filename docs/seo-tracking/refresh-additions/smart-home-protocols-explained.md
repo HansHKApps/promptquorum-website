@@ -1,0 +1,340 @@
+
+## 2026-12-13 (vs origin/main)
+- Zigbee: 2.4 GHz open mesh with a large device ecosystem; needs a coordinator
+- Versions: Matter 1.6.1, Thread 1.4, Zigbee 4.0 (with sub-GHz Suzi), and Z-Wave Long Range; Zigbee 4.0 is backward compatible with Zigbee 3.0, and Z-Wave LR keeps Z-Wave backward compatibility
+- **Zigbee is an open 2.4 GHz low-power mesh protocol with a large range of affordable devices.** It needs a coordinator (a USB stick or hub) and relays through mains-powered devices.
+- Zigbee 4.0 adds sub-GHz operation (branded Suzi) and Zigbee Direct onboarding and stays backward compatible with Zigbee 3.0; sub-GHz needs new hardware, and Suzi product certification is open.
+- The Z-Wave Alliance gives Z-Wave Long Range (LR) a range of up to 1.5 miles (about 2.4 km) as a best case; expect less with walls. LR supports up to 4,000 nodes in a star topology to the hub instead of hopping.
+- Thread 1.4 adds credential sharing so border routers can join an existing Thread network instead of forming a separate one; cross-brand behavior still depends on each platform. The Thread Group has also approved work on sub-GHz Thread, which is still in development.
+- Matter 1.6.1 is a maintenance release published in September 2026; Matter 1.5 added cameras. Whether your hub supports a release depends on its own software updates.
+- Wireless Standards: Which Frequency Does Each Use?
+- **Zigbee and Thread use 2.4 GHz, Z-Wave uses sub-GHz bands, and Matter has no frequency of its own because it runs over Thread, Wi-Fi, or Ethernet.** Zigbee 4.0 also defines sub-GHz operation in the 800 MHz (Europe) and 900 MHz (North America) bands.
+- 2.4 GHz; Suzi: 800/900 MHz
+- Sub-GHz, differs by region
+- Uses Thread, Wi-Fi or Ethernet
+- Z-Wave hardware is region-specific (for example about 868 MHz in Europe and 908 MHz in the US), so buy devices and a controller for your region.
+- Proprietary radios and app-only Wi-Fi devices work with the maker\'s hub or app unless another platform adds support for them.
+- A Matter bridge can make Zigbee or Z-Wave devices visible to Matter apps without replacing them.
+- Zigbee, Z-Wave or Thread for Sensors?
+- **No single protocol is best for every sensor: pick the one your hub already supports, then decide by range and device choice.** You can run several in one home if the hub has the radios.
+- **Zigbee:** a large choice of motion, contact, leak, and temperature sensors at low cost.
+- **Z-Wave:** sub-GHz signals suit thick walls and distant spots such as a gate or an outbuilding.
+- **Thread:** a fit for new Matter-over-Thread sensors; you need a Thread border router.
+- **Mesh density:** battery sensors usually do not relay for others; mains-powered plugs, switches, and bulbs do.
+- Radios: Zigbee, Z-Wave, and a Thread border router, built in or as USB add-ons, cover the low-power protocols in this guide; a Matter controller ties them together.
+- **Choose Zigbee for a large choice of affordable devices, Z-Wave for sub-GHz range and less interference, and Matter-over-Thread for cross-brand interoperability.** A hub like Home Assistant can speak all of them with the right radios.
+- Zigbee offers a large, affordable device selection on the 2.4 GHz band; Z-Wave uses sub-GHz frequencies with less interference and good range. Choose Zigbee for device choice and Z-Wave for reliability in congested 2.4 GHz environments.
+- Is Zigbee, Z-Wave, or Thread better for smart home sensors?
+- None wins in every case. Zigbee offers a large choice of low-cost sensors, Z-Wave suits thick walls and longer distances, and Thread suits new Matter-over-Thread sensors. Start with the radio your hub already has.
+- What frequency does Matter use?
+- Matter has no frequency of its own. It runs over Thread (2.4 GHz), Wi-Fi (the bands your device and router support), or wired Ethernet.
+- Which speakers and hubs have a built-in Thread border router?
+- Apple lists HomePod mini, HomePod (2nd generation) and Apple TV 4K (2nd generation, and the 3rd generation Wi-Fi + Ethernet model). Google lists Nest Hub (2nd gen), Nest Hub Max, Google TV Streamer (4K) and Nest Wifi Pro; Nest Audio and Nest Mini are Matter hubs without a Thread border router.
+- Does adding more Thread devices make the network more stable?
+- It can, if the added devices are mains-powered ones that act as routers and relay traffic. Battery-powered devices such as most sensors usually do not relay, so they add no coverage.
+- [Matter 1.6 announcement](https://csa-iot.org/newsroom/matter-1-6-enables-more-intuitive-setup-multi-ecosystem-experiences-and-context-driven-control/) — Connectivity Standards Alliance
+- [Matter 1.5 announcement](https://csa-iot.org/newsroom/matter-1-5-introduces-cameras-closures-and-enhanced-energy-management-capabilities/) — Connectivity Standards Alliance
+- [Zigbee 4.0 and Suzi announcement](https://csa-iot.org/newsroom/the-connectivity-standards-alliance-announces-zigbee-4-0-and-suzi-empowering-the-next-generation-of-secure-interoperable-iot-devices/) — Connectivity Standards Alliance
+- [All about Z-Wave Long Range](https://z-wavealliance.org/all-about-z-wave-long-range/) — Z-Wave Alliance
+- [Thread Group news on Thread and sub-GHz work](https://www.threadgroup.org/newsroom/press-release/thread-group-appoints-ann-olivo-as-its-new-president) — Thread Group
+- [Thread border router support on Apple devices](https://support.apple.com/102078) — Apple
+- [Matter and Thread support on Google devices](https://developers.home.google.com/matter/supported-devices) — Google
+- Zigbee: شبكة شبكية مفتوحة بـ 2.4 GHz بمنظومة أجهزة واسعة؛ يحتاج منسقًا
+- الإصدارات: Matter 1.6.1 وThread 1.4 وZigbee 4.0 (مع Suzi في النطاق دون الجيجاهرتز) وZ-Wave Long Range؛ Zigbee 4.0 متوافق مع Zigbee 3.0، ويحافظ Z-Wave LR على التوافق مع Z-Wave
+- **Zigbee بروتوكول شبكي مفتوح منخفض الطاقة بـ 2.4 GHz مع تشكيلة كبيرة من الأجهزة الميسورة.** يحتاج منسقًا (عصا USB أو مركز) ويمرر الإشارات عبر الأجهزة المتصلة بالكهرباء.
+- يضيف Zigbee 4.0 التشغيل في النطاق دون الجيجاهرتز (بعلامة Suzi) وإعداد Zigbee Direct، ويظل متوافقًا مع Zigbee 3.0؛ ويتطلب النطاق دون الجيجاهرتز عتادًا جديدًا، وقد فُتح اعتماد منتجات Suzi.
+- يذكر تحالف Z-Wave لـ Z-Wave Long Range (LR) مدى يصل إلى 1.5 ميل (نحو 2.4 كم) في أفضل الأحوال، ويقل مع وجود الجدران. يدعم LR حتى 4,000 عقدة بطوبولوجيا نجمية نحو المحور بدلًا من القفزات.
+- يضيف Thread 1.4 مشاركة بيانات الاعتماد ليتمكن موجّه الحدود من الانضمام إلى شبكة Thread قائمة بدلًا من إنشاء شبكة منفصلة؛ ولا يزال السلوك بين العلامات التجارية يعتمد على كل منصة. كما وافقت Thread Group على العمل على Thread دون الجيجاهرتز، وهو قيد التطوير.
+- Matter 1.6.1 إصدار صيانة نُشر في سبتمبر 2026، وأضاف Matter 1.5 دعم الكاميرات. ويتوقف دعم محورك لأي إصدار على تحديثاته البرمجية.
+- المعايير اللاسلكية: ما التردد الذي يستخدمه كل منها؟
+- **يستخدم Zigbee وThread نطاق 2.4 GHz، ويستخدم Z-Wave نطاقات دون GHz، أما Matter فلا تردد خاصًا به لأنه يعمل عبر Thread أو Wi-Fi أو Ethernet.** ويعرّف Zigbee 4.0 أيضًا التشغيل دون الجيجاهرتز في نطاقي 800 MHz (أوروبا) و900 MHz (أمريكا الشمالية).
+- 2.4 GHz؛ Suzi: 800/900 MHz
+- دون GHz، يختلف حسب المنطقة
+- عبر Thread أو Wi-Fi أو Ethernet
+- تختلف ترددات عتاد Z-Wave حسب المنطقة (نحو 868 MHz في أوروبا و908 MHz في الولايات المتحدة)، فاشترِ الأجهزة والمتحكم المناسبين لمنطقتك.
+- تعمل الأنظمة اللاسلكية الخاصة وأجهزة Wi-Fi المقيدة بتطبيق مع محور الشركة أو تطبيقها، ما لم تدعمها منصة أخرى.
+- يمكن لجسر Matter إظهار أجهزة Zigbee أو Z-Wave في تطبيقات Matter دون استبدالها.
+- Zigbee أم Z-Wave أم Thread للحساسات؟
+- **لا يوجد بروتوكول هو الأفضل لكل حساس: ابدأ بما يدعمه محورك، ثم قرر حسب المدى وتنوع الأجهزة.** ويمكنك الجمع بين عدة بروتوكولات عند توفر أجهزة الراديو المناسبة.
+- **Zigbee:** تشكيلة كبيرة من حساسات الحركة والأبواب والتسرب والحرارة بتكلفة منخفضة.
+- **Z-Wave:** تناسب إشارة دون GHz الجدران السميكة والأماكن البعيدة مثل البوابة أو الملحق.
+- **Thread:** يناسب حساسات Matter-over-Thread الجديدة، وتحتاج إلى موجه حدودي Thread.
+- **كثافة الشبكة:** لا تعيد حساسات البطارية الإرسال عادةً، بينما تفعل المقابس والمفاتيح والمصابيح المتصلة بالكهرباء.
+- أجهزة الراديو: Zigbee وZ-Wave وموجّه حدود Thread، مدمجة أو كإضافات USB، تغطي البروتوكولات منخفضة الطاقة في هذا الدليل؛ ويربطها متحكّم Matter.
+- **اختر Zigbee لتشكيلة كبيرة من الأجهزة الميسورة، وZ-Wave للمدى دون GHz والتداخل الأقل، وMatter-over-Thread للتشغيل المتبادل بين العلامات التجارية.** يستطيع مركز مثل Home Assistant التعامل معها جميعًا عند توفر أجهزة الراديو المناسبة.
+- يوفر Zigbee تشكيلة كبيرة من الأجهزة الميسورة على نطاق 2.4 GHz؛ ويستخدم Z-Wave ترددات دون GHz بتداخل أقل ومدى جيد. اختر Zigbee لتنوع الأجهزة وZ-Wave للموثوقية في بيئات 2.4 GHz المزدحمة.
+- أيهما أفضل لحساسات المنزل الذكي: Zigbee أم Z-Wave أم Thread؟
+- لا يتفوق أي منها في كل الحالات. يوفر Zigbee حساسات رخيصة كثيرة، ويناسب Z-Wave الجدران السميكة والمسافات الأطول، ويناسب Thread حساسات Matter-over-Thread الجديدة. ابدأ بالراديو الموجود في محورك.
+- ما التردد الذي يستخدمه Matter؟
+- لا تردد خاصًا بـ Matter. فهو يعمل عبر Thread (2.4 GHz) أو Wi-Fi (النطاقات التي يدعمها الجهاز والموجّه) أو Ethernet السلكي.
+- أي السماعات والمحاور تتضمن موجه حدودي Thread مدمجًا؟
+- تذكر Apple: HomePod mini وHomePod (الجيل الثاني) وApple TV 4K (الجيل الثاني، وطراز الجيل الثالث Wi-Fi + Ethernet). وتذكر Google: Nest Hub (الجيل الثاني) وNest Hub Max وGoogle TV Streamer (4K) وNest Wifi Pro؛ أما Nest Audio وNest Mini فهما محورا Matter دون موجه حدودي Thread.
+- هل تزيد إضافة أجهزة Thread من استقرار الشبكة؟
+- قد يحدث ذلك إذا كانت الأجهزة المضافة متصلة بالكهرباء وتعمل كموجّهات تعيد الإرسال. أما أجهزة البطارية كمعظم الحساسات فلا تعيد الإرسال عادةً، فلا توسّع التغطية.
+- [إعلان Matter 1.6 (بالإنجليزية)](https://csa-iot.org/newsroom/matter-1-6-enables-more-intuitive-setup-multi-ecosystem-experiences-and-context-driven-control/) — Connectivity Standards Alliance
+- [إعلان Matter 1.5 (بالإنجليزية)](https://csa-iot.org/newsroom/matter-1-5-introduces-cameras-closures-and-enhanced-energy-management-capabilities/) — Connectivity Standards Alliance
+- [إعلان Zigbee 4.0 وSuzi (بالإنجليزية)](https://csa-iot.org/newsroom/the-connectivity-standards-alliance-announces-zigbee-4-0-and-suzi-empowering-the-next-generation-of-secure-interoperable-iot-devices/) — Connectivity Standards Alliance
+- [نظرة على Z-Wave Long Range (بالإنجليزية)](https://z-wavealliance.org/all-about-z-wave-long-range/) — Z-Wave Alliance
+- [بيان Thread Group حول Thread ودون الجيجاهرتز (بالإنجليزية)](https://www.threadgroup.org/newsroom/press-release/thread-group-appoints-ann-olivo-as-its-new-president) — Thread Group
+- [دعم Thread في أجهزة Apple](https://support.apple.com/ar-ae/102078) — Apple
+- [دعم Matter وThread في أجهزة Google](https://developers.home.google.com/matter/supported-devices?hl=ar) — Google
+- Zigbee: 2.4 GHz offenes Mesh mit großer Geräteauswahl; benötigt einen Koordinator
+- Versionen: Matter 1.6.1, Thread 1.4, Zigbee 4.0 (mit Sub-GHz-Suzi) und Z-Wave Long Range; Zigbee 4.0 ist abwärtskompatibel zu Zigbee 3.0, und Z-Wave LR bleibt abwärtskompatibel zu Z-Wave
+- **Zigbee ist ein offenes, stromsparendes 2.4-GHz-Mesh-Protokoll mit großer Auswahl an erschwinglichen Geräten.** Es benötigt einen Koordinator (einen USB-Stick oder Hub) und leitet über netzbetriebene Geräte weiter.
+- Zigbee 4.0 ergänzt Sub-GHz-Betrieb (Marke Suzi) und die Einrichtung über Zigbee Direct und bleibt abwärtskompatibel zu Zigbee 3.0; Sub-GHz erfordert neue Hardware, die Suzi-Produktzertifizierung ist eröffnet.
+- Die Z-Wave Alliance nennt für Z-Wave Long Range (LR) bis zu 1,5 Meilen (rund 2,4 km) Reichweite als Bestfall; mit Wänden ist weniger zu erwarten. LR unterstützt bis zu 4.000 Knoten in einer Sterntopologie zum Hub statt Weiterleitung über Hops.
+- Thread 1.4 bringt Credential Sharing, damit Border-Router einem bestehenden Thread-Netzwerk beitreten können, statt ein separates zu bilden; das markenübergreifende Verhalten hängt weiterhin von der jeweiligen Plattform ab. Die Thread Group hat außerdem Arbeiten an Thread im Sub-GHz-Band beschlossen
+- Matter 1.6.1 ist ein Wartungsrelease vom September 2026; Matter 1.5 brachte Kameras. Ob Ihr Hub eine Version unterstützt, hängt von seinen eigenen Software-Updates ab.
+- Smart-Home-Funkstandards: Welche Frequenz nutzt welcher?
+- **Zigbee und Thread funken auf 2.4 GHz, Z-Wave in Sub-GHz-Bändern, und Matter hat keine eigene Frequenz, weil es über Thread, WLAN oder Ethernet läuft.** Zigbee 4.0 definiert zusätzlich Sub-GHz-Betrieb im 800-MHz-Band (Europa) und 900-MHz-Band (Nordamerika).
+- 2.4 GHz; Suzi: 800/900 MHz
+- Nutzt Thread, WLAN, Ethernet
+- Vom Hersteller festgelegt
+- Z-Wave-Hardware ist regionsgebunden (in Europa etwa 868 MHz, in den USA etwa 908 MHz): Kaufen Sie Geräte und Controller für Ihre Region.
+- Proprietäre Funksysteme und reine App-WLAN-Geräte funktionieren mit Hub oder App des Herstellers, sofern keine andere Plattform sie unterstützt.
+- Eine Matter-Bridge kann Zigbee- oder Z-Wave-Geräte in Matter-Apps sichtbar machen, ohne dass Sie sie ersetzen.
+- Zigbee, Z-Wave oder Thread für Sensoren?
+- **Kein Protokoll ist für jeden Sensor das beste: Nehmen Sie das, was Ihr Hub bereits unterstützt, und entscheiden Sie dann nach Reichweite und Geräteauswahl.** Mit den passenden Funkmodulen können Sie mehrere parallel betreiben.
+- **Zigbee:** große Auswahl an günstigen Bewegungs-, Tür-/Fenster-, Wasser- und Temperatursensoren.
+- **Z-Wave:** Sub-GHz-Funk eignet sich für dicke Wände und entfernte Stellen wie Tor oder Nebengebäude.
+- **Thread:** passend für neue Matter-über-Thread-Sensoren; Sie brauchen einen Thread-Border-Router.
+- **Mesh-Dichte:** Batteriesensoren leiten meist nicht für andere weiter; netzbetriebene Steckdosen, Schalter und Lampen schon.
+- Funkmodule: Zigbee, Z-Wave und ein Thread-Border-Router – eingebaut oder als USB-Erweiterung – decken die stromsparenden Protokolle dieses Leitfadens ab; ein Matter-Controller verbindet sie.
+- **Wählen Sie Zigbee für eine große Auswahl erschwinglicher Geräte, Z-Wave für Sub-GHz-Reichweite und weniger Störungen und Matter-über-Thread für markenübergreifende Interoperabilität.** Ein Hub wie Home Assistant kann mit den passenden Funkmodulen alle sprechen.
+- Zigbee bietet eine große, günstige Geräteauswahl im 2.4-GHz-Band; Z-Wave nutzt Sub-GHz-Frequenzen mit weniger Störungen und guter Reichweite. Wählen Sie Zigbee für die Geräteauswahl und Z-Wave für Zuverlässigkeit in überlasteten 2.4-GHz-Umgebungen.
+- Ist Zigbee, Z-Wave oder Thread besser für Smart-Home-Sensoren?
+- Keines gewinnt in jedem Fall. Zigbee bietet viele günstige Sensoren, Z-Wave eignet sich für dicke Wände und größere Entfernungen, Thread für neue Matter-über-Thread-Sensoren. Beginnen Sie mit dem Funk, den Ihr Hub schon hat.
+- Auf welcher Frequenz funkt Matter?
+- Matter hat keine eigene Frequenz. Es läuft über Thread (2.4 GHz), WLAN (die Bänder, die Gerät und Router unterstützen) oder kabelgebundenes Ethernet.
+- Welche Lautsprecher und Hubs haben einen Thread-Border-Router eingebaut?
+- Apple nennt HomePod mini, HomePod (2. Generation) und Apple TV 4K (2. Generation sowie das Modell der 3. Generation mit Wi-Fi + Ethernet). Google nennt Nest Hub (2. Gen.), Nest Hub Max, Google TV Streamer (4K) und Nest Wifi Pro; Nest Audio und Nest Mini sind Matter-Hubs ohne Thread-Border-Router.
+- Wird das Netz stabiler, wenn man mehr Thread-Geräte hinzufügt?
+- Das kann es, wenn die neuen Geräte netzbetrieben sind, als Router arbeiten und Daten weiterleiten. Batteriegeräte wie die meisten Sensoren leiten meist nicht weiter und vergrößern die Abdeckung nicht.
+- [Ankündigung Matter 1.6 (Englisch)](https://csa-iot.org/newsroom/matter-1-6-enables-more-intuitive-setup-multi-ecosystem-experiences-and-context-driven-control/) — Connectivity Standards Alliance
+- [Ankündigung Matter 1.5 (Englisch)](https://csa-iot.org/newsroom/matter-1-5-introduces-cameras-closures-and-enhanced-energy-management-capabilities/) — Connectivity Standards Alliance
+- [Ankündigung Zigbee 4.0 und Suzi (Englisch)](https://csa-iot.org/newsroom/the-connectivity-standards-alliance-announces-zigbee-4-0-and-suzi-empowering-the-next-generation-of-secure-interoperable-iot-devices/) — Connectivity Standards Alliance
+- [Überblick Z-Wave Long Range (Englisch)](https://z-wavealliance.org/all-about-z-wave-long-range/) — Z-Wave Alliance
+- [Thread-Group-Meldung zu Thread und Sub-GHz (Englisch)](https://www.threadgroup.org/newsroom/press-release/thread-group-appoints-ann-olivo-as-its-new-president) — Thread Group
+- [Thread-Border-Router bei Apple-Geräten](https://support.apple.com/de-de/102078) — Apple
+- [Matter- und Thread-Unterstützung bei Google-Geräten](https://developers.home.google.com/matter/supported-devices?hl=de) — Google
+- Zigbee: mesh abierto de 2.4 GHz con un amplio ecosistema de dispositivos; necesita un coordinador
+- Versiones: Matter 1.6.1, Thread 1.4, Zigbee 4.0 (con Suzi en sub-GHz) y Z-Wave Long Range; Zigbee 4.0 es compatible con Zigbee 3.0 y Z-Wave LR mantiene la compatibilidad con Z-Wave
+- **Zigbee es un protocolo mesh abierto de 2.4 GHz y bajo consumo con una gran variedad de dispositivos asequibles.** Necesita un coordinador (un stick USB o un hub) y retransmite a través de dispositivos con alimentación de red.
+- Zigbee 4.0 añade funcionamiento en sub-GHz (marca Suzi) y la incorporación con Zigbee Direct, y sigue siendo compatible con Zigbee 3.0; el sub-GHz requiere hardware nuevo y la certificación de productos Suzi ya está abierta.
+- La Z-Wave Alliance indica para Z-Wave Long Range (LR) un alcance de hasta 1.5 millas (unos 2,4 km) en el mejor caso; con paredes cabe esperar menos. LR admite hasta 4.000 nodos en topología de estrella hacia el hub en lugar de saltos.
+- Thread 1.4 añade el uso compartido de credenciales para que los border routers se unan a una red Thread existente en lugar de crear otra; el comportamiento entre marcas sigue dependiendo de cada plataforma. El Thread Group también ha aprobado trabajar en Thread sub-GHz, aún en desarrollo.
+- Matter 1.6.1 es una versión de mantenimiento publicada en septiembre de 2026; Matter 1.5 añadió cámaras. Que tu hub admita una versión depende de sus propias actualizaciones de software.
+- Estándares inalámbricos: ¿qué frecuencia usa cada uno?
+- **Zigbee y Thread usan 2.4 GHz, Z-Wave usa bandas sub-GHz y Matter no tiene frecuencia propia porque funciona sobre Thread, Wi-Fi o Ethernet.** Zigbee 4.0 define además funcionamiento sub-GHz en las bandas de 800 MHz (Europa) y 900 MHz (Norteamérica).
+- 2.4 GHz; Suzi: 800/900 MHz
+- Usa Thread, Wi-Fi o Ethernet
+- El hardware Z-Wave depende de la región (unos 868 MHz en Europa y 908 MHz en EE. UU.): compra dispositivos y controlador para la tuya.
+- Las radios propietarias y los dispositivos Wi-Fi solo con app funcionan con el hub o la app del fabricante, salvo que otra plataforma los admita.
+- Un puente Matter puede mostrar dispositivos Zigbee o Z-Wave en apps Matter sin sustituirlos.
+- ¿Zigbee, Z-Wave o Thread para sensores?
+- **Ningún protocolo es el mejor para todos los sensores: usa el que tu hub ya admite y decide después por alcance y oferta de dispositivos.** Con las radios adecuadas puedes combinar varios.
+- **Zigbee:** amplia oferta de sensores de movimiento, contacto, fugas y temperatura a bajo coste.
+- **Z-Wave:** la señal sub-GHz va bien con paredes gruesas y puntos alejados como una verja o un anexo.
+- **Thread:** encaja con sensores nuevos Matter-sobre-Thread; necesitas un border router Thread.
+- **Densidad de la malla:** los sensores a batería no suelen retransmitir; los enchufes, interruptores y bombillas conectados a la red sí.
+- Radios: Zigbee, Z-Wave y un border router Thread, integrados o como complementos USB, cubren los protocolos de bajo consumo de esta guía; un controlador Matter los une.
+- **Elige Zigbee por la amplia oferta de dispositivos asequibles, Z-Wave por el alcance sub-GHz y menos interferencias, y Matter-sobre-Thread por la interoperabilidad entre marcas.** Un hub como Home Assistant puede hablarlos todos con las radios adecuadas.
+- Zigbee ofrece una amplia selección de dispositivos asequibles en la banda de 2.4 GHz; Z-Wave usa frecuencias sub-GHz con menos interferencias y buen alcance. Elige Zigbee por variedad de dispositivos y Z-Wave por fiabilidad en entornos de 2.4 GHz congestionados.
+- ¿Qué es mejor para sensores: Zigbee, Z-Wave o Thread?
+- Ninguno gana en todos los casos. Zigbee ofrece muchos sensores económicos, Z-Wave va bien con paredes gruesas y distancias largas, y Thread con sensores nuevos Matter-sobre-Thread. Empieza por la radio que tu hub ya tiene.
+- ¿Qué frecuencia usa Matter?
+- Matter no tiene frecuencia propia. Funciona sobre Thread (2.4 GHz), Wi-Fi (las bandas que admitan el dispositivo y el router) o Ethernet por cable.
+- ¿Qué altavoces y hubs tienen un border router Thread integrado?
+- Apple indica HomePod mini, HomePod (2.ª generación) y Apple TV 4K (2.ª generación y el modelo de 3.ª generación con Wi-Fi + Ethernet). Google indica Nest Hub (2.ª gen.), Nest Hub Max, Google TV Streamer (4K) y Nest Wifi Pro; Nest Audio y Nest Mini son hubs Matter sin border router Thread.
+- ¿Añadir más dispositivos Thread hace la red más estable?
+- Puede hacerlo si los nuevos se alimentan de la red, actúan como routers y retransmiten. Los dispositivos a batería, como la mayoría de sensores, no suelen retransmitir y no amplían la cobertura.
+- [Anuncio de Matter 1.6 (en inglés)](https://csa-iot.org/newsroom/matter-1-6-enables-more-intuitive-setup-multi-ecosystem-experiences-and-context-driven-control/) — Connectivity Standards Alliance
+- [Anuncio de Matter 1.5 (en inglés)](https://csa-iot.org/newsroom/matter-1-5-introduces-cameras-closures-and-enhanced-energy-management-capabilities/) — Connectivity Standards Alliance
+- [Anuncio de Zigbee 4.0 y Suzi](https://csa-iot.org/es/newsroom/the-connectivity-standards-alliance-announces-zigbee-4-0/) — Connectivity Standards Alliance
+- [Todo sobre Z-Wave Long Range (en inglés)](https://z-wavealliance.org/all-about-z-wave-long-range/) — Z-Wave Alliance
+- [Noticia del Thread Group sobre Thread y sub-GHz (en inglés)](https://www.threadgroup.org/newsroom/press-release/thread-group-appoints-ann-olivo-as-its-new-president) — Thread Group
+- [Compatibilidad Thread en dispositivos Apple](https://support.apple.com/es-es/102078) — Apple
+- [Compatibilidad Matter y Thread en dispositivos Google](https://developers.home.google.com/matter/supported-devices?hl=es) — Google
+- Zigbee: 폭넓은 기기 생태계를 가진 2.4 GHz 개방형 메시, 코디네이터 필요
+- 버전: Matter 1.6.1, Thread 1.4, Zigbee 4.0(서브 GHz Suzi 포함), Z-Wave Long Range. Zigbee 4.0은 Zigbee 3.0과 하위 호환되며, Z-Wave LR도 Z-Wave와의 하위 호환을 유지합니다
+- **Zigbee는 저렴한 기기 선택지가 풍부한 개방형 2.4 GHz 저전력 메시 프로토콜입니다.** 코디네이터(USB 스틱 또는 허브)가 필요하며 유선 전원 기기를 통해 중계합니다.
+- Zigbee 4.0은 서브 GHz 동작(브랜드명 Suzi)과 Zigbee Direct 등록을 추가하고 Zigbee 3.0과 하위 호환을 유지합니다. 서브 GHz에는 새 하드웨어가 필요하며, Suzi 제품 인증은 접수가 시작되었습니다.
+- Z-Wave Alliance는 Z-Wave Long Range(LR)의 도달 거리를 최상의 조건에서 최대 1.5마일(약 2.4 km)로 제시합니다. 벽이 있으면 더 짧아집니다. LR은 홉 대신 허브로 직접 연결되는 스타 토폴로지로 최대 4,000개 노드를 지원합니다.
+- Thread 1.4는 자격 증명 공유를 추가해 보더 라우터가 별도 네트워크를 만들지 않고 기존 Thread 네트워크에 참여할 수 있게 합니다. 브랜드 간 동작은 여전히 각 플랫폼에 따라 다릅니다. Thread Group은 서브 GHz Thread 작업도 승인했으며 현재 개발 중입니다.
+- Matter 1.6.1은 2026년 9월에 공개된 유지보수 릴리스이며, Matter 1.5에서 카메라가 추가되었습니다. 사용 중인 허브의 지원 여부는 해당 허브의 소프트웨어 업데이트에 달려 있습니다.
+- 무선 표준별 주파수: 각각 무엇을 사용합니까?
+- **Zigbee와 Thread는 2.4 GHz를, Z-Wave는 서브 GHz 대역을 사용하며, Matter는 Thread, Wi-Fi, Ethernet 위에서 동작하므로 자체 주파수가 없습니다.** Zigbee 4.0은 800 MHz(유럽)와 900 MHz(북미) 대역의 서브 GHz 동작도 정의합니다.
+- 2.4 GHz, Suzi: 800/900 MHz
+- Z-Wave 하드웨어는 지역별로 주파수가 다릅니다(예: 유럽 약 868 MHz, 미국 약 908 MHz). 거주 지역용 기기와 컨트롤러를 구입하십시오.
+- 독자 무선 방식과 전용 앱만 쓰는 Wi-Fi 기기는 다른 플랫폼이 지원하지 않는 한 제조사의 허브나 앱으로 사용합니다.
+- Matter 브리지를 사용하면 Zigbee나 Z-Wave 기기를 교체하지 않고 Matter 앱에서 볼 수 있습니다.
+- 센서에는 Zigbee, Z-Wave, Thread 중 무엇이 좋습니까?
+- **모든 센서에 가장 좋은 단일 프로토콜은 없습니다. 먼저 허브가 이미 지원하는 것을 고른 뒤 범위와 기기 선택지로 판단하십시오.** 알맞은 무선 모듈이 있으면 여러 개를 함께 쓸 수 있습니다.
+- **Zigbee:** 동작, 문열림, 누수, 온도 센서를 저렴하게 폭넓게 고를 수 있습니다.
+- **Z-Wave:** 서브 GHz 신호는 두꺼운 벽이나 대문, 별채처럼 먼 곳에 적합합니다.
+- **Thread:** 새 Matter-over-Thread 센서에 적합하며 Thread 보더 라우터가 필요합니다.
+- **메시 밀도:** 배터리 센서는 대개 중계하지 않으며, 전원에 연결된 플러그, 스위치, 전구는 중계합니다.
+- 무선 모듈: Zigbee, Z-Wave, Thread 보더 라우터(내장 또는 USB 추가)가 이 가이드의 저전력 프로토콜을 다루며, Matter 컨트롤러가 이를 묶어 줍니다.
+- **저렴한 기기 선택지가 풍부한 쪽을 원하면 Zigbee, 서브 GHz 범위와 적은 간섭을 원하면 Z-Wave, 브랜드 간 상호 운용성을 원하면 Matter-over-Thread를 선택하십시오.** Home Assistant 같은 허브는 알맞은 무선 모듈이 있으면 이 모두를 지원합니다.
+- Zigbee는 2.4 GHz 대역에서 저렴한 기기 선택지가 풍부합니다. Z-Wave는 간섭이 적고 범위가 좋은 서브 GHz 주파수를 사용합니다. 기기 선택지를 위해서는 Zigbee를, 2.4 GHz 혼잡 환경에서의 신뢰성을 위해서는 Z-Wave를 선택하십시오.
+- 스마트홈 센서에는 Zigbee, Z-Wave, Thread 중 무엇이 더 좋습니까?
+- 모든 경우에 앞서는 것은 없습니다. Zigbee는 저렴한 센서가 많고, Z-Wave는 두꺼운 벽과 먼 거리에 적합하며, Thread는 새 Matter-over-Thread 센서에 적합합니다. 허브에 이미 있는 무선부터 시작하십시오.
+- Matter에는 자체 주파수가 없습니다. Thread(2.4 GHz), Wi-Fi(기기와 공유기가 지원하는 대역) 또는 유선 Ethernet 위에서 동작합니다.
+- Thread 보더 라우터가 내장된 스피커와 허브는 무엇입니까?
+- Apple은 HomePod mini, HomePod(2세대), Apple TV 4K(2세대 및 3세대 Wi-Fi + Ethernet 모델)를 안내합니다. Google은 Nest Hub(2세대), Nest Hub Max, Google TV Streamer(4K), Nest Wifi Pro를 안내하며, Nest Audio와 Nest Mini는 Thread 보더 라우터가 없는 Matter 허브입니다.
+- Thread 기기를 늘리면 네트워크가 더 안정적이 됩니까?
+- 추가하는 기기가 전원에 연결되어 라우터로서 통신을 중계한다면 그럴 수 있습니다. 대부분의 센서 같은 배터리 기기는 대개 중계하지 않으므로 범위가 넓어지지 않습니다.
+- [Matter 1.6 발표(영문)](https://csa-iot.org/newsroom/matter-1-6-enables-more-intuitive-setup-multi-ecosystem-experiences-and-context-driven-control/) — Connectivity Standards Alliance
+- [Matter 1.5 발표(영문)](https://csa-iot.org/newsroom/matter-1-5-introduces-cameras-closures-and-enhanced-energy-management-capabilities/) — Connectivity Standards Alliance
+- [Zigbee 4.0 및 Suzi 발표(영문)](https://csa-iot.org/newsroom/the-connectivity-standards-alliance-announces-zigbee-4-0-and-suzi-empowering-the-next-generation-of-secure-interoperable-iot-devices/) — Connectivity Standards Alliance
+- [Z-Wave Long Range 소개(영문)](https://z-wavealliance.org/all-about-z-wave-long-range/) — Z-Wave Alliance
+- [Thread와 서브 GHz 관련 Thread Group 발표(영문)](https://www.threadgroup.org/newsroom/press-release/thread-group-appoints-ann-olivo-as-its-new-president) — Thread Group
+- [Apple 기기의 Thread 보더 라우터 지원](https://support.apple.com/ko-kr/102078) — Apple
+- [Google 기기의 Matter 및 Thread 지원](https://developers.home.google.com/matter/supported-devices?hl=ko) — Google
+- Zigbee : mesh ouvert 2.4 GHz avec un large écosystème d\'appareils ; nécessite un coordinateur
+- Versions : Matter 1.6.1, Thread 1.4, Zigbee 4.0 (avec Suzi en sub-GHz) et Z-Wave Long Range ; Zigbee 4.0 est rétrocompatible avec Zigbee 3.0 et Z-Wave LR conserve la compatibilité Z-Wave
+- **Zigbee est un protocole mesh ouvert 2.4 GHz basse consommation avec une large gamme d\'appareils abordables.** Il nécessite un coordinateur (une clé USB ou un hub) et relaie via les appareils alimentés sur secteur.
+- Zigbee 4.0 ajoute le fonctionnement sub-GHz (marque Suzi) et l\'appairage Zigbee Direct, et reste rétrocompatible avec Zigbee 3.0 ; le sub-GHz nécessite du nouveau matériel et la certification des produits Suzi est ouverte.
+- La Z-Wave Alliance indique pour Z-Wave Long Range (LR) une portée allant jusqu\'à 1,5 mile (environ 2,4 km) au mieux ; avec des murs, attendez moins. LR gère jusqu\'à 4 000 nœuds en topologie en étoile vers le hub plutôt que par sauts.
+- Thread 1.4 ajoute le partage d\'identifiants afin que les routeurs de bordure rejoignent un réseau Thread existant au lieu d\'en créer un autre ; le comportement entre marques dépend encore de chaque plateforme. Le Thread Group a aussi approuvé des travaux sur Thread en sub-GHz, encore en cours.
+- Matter 1.6.1 est une version de maintenance publiée en septembre 2026 ; Matter 1.5 a ajouté les caméras. La prise en charge par votre hub dépend de ses propres mises à jour logicielles.
+- Protocoles radio : quelle fréquence utilise chacun ?
+- **Zigbee et Thread utilisent le 2.4 GHz, Z-Wave les bandes sub-GHz, et Matter n\'a pas de fréquence propre car il fonctionne sur Thread, Wi-Fi ou Ethernet.** Zigbee 4.0 définit aussi un fonctionnement sub-GHz dans les bandes 800 MHz (Europe) et 900 MHz (Amérique du Nord).
+- 2.4 GHz ; Suzi : 800/900 MHz
+- Routeur de bordure Thread
+- Via Thread, Wi-Fi ou Ethernet
+- Hub ou appli du fabricant
+- Le matériel Z-Wave dépend de la région (environ 868 MHz en Europe, 908 MHz aux États-Unis) : achetez appareils et contrôleur pour la vôtre.
+- Les radios propriétaires et les appareils Wi-Fi limités à une appli fonctionnent avec le hub ou l\'appli du fabricant, sauf si une autre plateforme les prend en charge.
+- Un pont Matter peut rendre des appareils Zigbee ou Z-Wave visibles dans les applis Matter sans les remplacer.
+- Zigbee, Z-Wave ou Thread pour les capteurs ?
+- **Aucun protocole n\'est le meilleur pour tous les capteurs : prenez celui que votre hub gère déjà, puis décidez selon la portée et le choix d\'appareils.** Avec les bonnes radios, vous pouvez en combiner plusieurs.
+- **Zigbee :** un large choix de capteurs de mouvement, d\'ouverture, de fuite et de température à petit prix.
+- **Z-Wave :** le sub-GHz convient aux murs épais et aux points éloignés comme un portail ou une dépendance.
+- **Thread :** adapté aux nouveaux capteurs Matter-sur-Thread ; il faut un routeur de bordure Thread.
+- **Densité du mesh :** les capteurs sur pile ne relaient généralement pas ; les prises, interrupteurs et ampoules sur secteur, oui.
+- Radios : Zigbee, Z-Wave et un routeur de bordure Thread, intégrés ou en clés USB, couvrent les protocoles basse consommation de ce guide ; un contrôleur Matter les relie.
+- **Choisissez Zigbee pour un large choix d\'appareils abordables, Z-Wave pour la portée sub-GHz et moins d\'interférences, et Matter-sur-Thread pour l\'interopérabilité entre marques.** Un hub comme Home Assistant peut tous les parler avec les bonnes radios.
+- Zigbee offre un large choix d\'appareils abordables sur la bande 2.4 GHz ; Z-Wave utilise des fréquences sub-GHz avec moins d\'interférences et une bonne portée. Choisissez Zigbee pour le choix d\'appareils et Z-Wave pour la fiabilité dans des environnements 2.4 GHz encombrés.
+- Zigbee, Z-Wave ou Thread : que choisir pour des capteurs ?
+- Aucun ne l\'emporte dans tous les cas. Zigbee propose beaucoup de capteurs abordables, Z-Wave convient aux murs épais et aux grandes distances, Thread aux nouveaux capteurs Matter-sur-Thread. Commencez par la radio que votre hub possède déjà.
+- Quelle fréquence utilise Matter ?
+- Matter n\'a pas de fréquence propre. Il fonctionne sur Thread (2.4 GHz), en Wi-Fi (les bandes gérées par l\'appareil et le routeur) ou en Ethernet filaire.
+- Quelles enceintes et quels hubs intègrent un routeur de bordure Thread ?
+- Apple cite HomePod mini, HomePod (2e génération) et Apple TV 4K (2e génération et le modèle de 3e génération Wi-Fi + Ethernet). Google cite Nest Hub (2e gén.), Nest Hub Max, Google TV Streamer (4K) et Nest Wifi Pro ; Nest Audio et Nest Mini sont des hubs Matter sans routeur de bordure Thread.
+- Ajouter des appareils Thread rend-il le réseau plus stable ?
+- C\'est possible si les nouveaux appareils sont alimentés sur secteur, font office de routeurs et relaient le trafic. Les appareils sur pile, comme la plupart des capteurs, ne relaient généralement pas et n\'étendent pas la couverture.
+- [Annonce Matter 1.6 (en anglais)](https://csa-iot.org/newsroom/matter-1-6-enables-more-intuitive-setup-multi-ecosystem-experiences-and-context-driven-control/) — Connectivity Standards Alliance
+- [Annonce Matter 1.5 (en anglais)](https://csa-iot.org/newsroom/matter-1-5-introduces-cameras-closures-and-enhanced-energy-management-capabilities/) — Connectivity Standards Alliance
+- [Annonce Zigbee 4.0 et Suzi](https://csa-iot.org/fr/newsroom/the-connectivity-standards-alliance-announces-zigbee-4-0-and-suzi-empowering-the-next-generation-of-secure-interoperable-iot-devices/) — Connectivity Standards Alliance
+- [Présentation de Z-Wave Long Range (en anglais)](https://z-wavealliance.org/all-about-z-wave-long-range/) — Z-Wave Alliance
+- [Communiqué du Thread Group sur Thread et le sub-GHz (en anglais)](https://www.threadgroup.org/newsroom/press-release/thread-group-appoints-ann-olivo-as-its-new-president) — Thread Group
+- [Prise en charge de Thread sur les appareils Apple](https://support.apple.com/fr-fr/102078) — Apple
+- [Prise en charge de Matter et Thread sur les appareils Google](https://developers.home.google.com/matter/supported-devices?hl=fr) — Google
+- Zigbee：幅広い機器エコシステムを持つ 2.4 GHz のオープンなメッシュ；コーディネーターが必要
+- バージョン：Matter 1.6.1、Thread 1.4、Zigbee 4.0（Sub-GHzのSuzi対応）、Z-Wave Long Range。Zigbee 4.0はZigbee 3.0と後方互換性があり、Z-Wave LRもZ-Waveとの後方互換性を保ちます
+- **Zigbee は、手頃な機器が豊富にそろう、オープンな 2.4 GHz 低消費電力メッシュプロトコルです。** コーディネーター（USB スティックまたはハブ）が必要で、電源接続機器を介して中継します。
+- Zigbee 4.0はSub-GHz動作（Suzi）とZigbee Direct方式のセットアップを追加し、Zigbee 3.0との後方互換性を維持します。Sub-GHzには新しいハードウェアが必要で、Suzi製品の認証はすでに受け付けています。
+- Z-Wave Allianceは、Z-Wave Long Range（LR）の到達距離を最良条件で最大1.5マイル（約2.4 km）としています。壁がある環境ではこれより短くなります。LRはホップではなくハブへのスター型で、最大4,000ノードをサポートします。
+- Thread 1.4は認証情報の共有を追加し、ボーダールーターが別のネットワークを作らず既存のThreadネットワークに参加できます。ブランド間の動作は引き続き各プラットフォームに依存します。Thread GroupはSub-GHz版Threadの作業も承認しており、現在開発中です。
+- Matter 1.6.1は2026年9月公開のメンテナンスリリースで、Matter 1.5ではカメラが追加されました。お使いのハブの対応は、そのハブのソフトウェア更新次第です。
+- **Zigbee と Thread は 2.4 GHz、Z-Wave はサブ GHz 帯を使います。Matter は Thread、Wi-Fi、Ethernet 上で動くため、独自の周波数はありません。** Zigbee 4.0 は 800 MHz 帯（欧州）と 900 MHz 帯（北米）のサブ GHz 動作も定義しています。
+- 2.4 GHz、Suzi は 800/900 MHz
+- Thread・Wi-Fi・Ethernet を利用
+- Z-Wave 機器は地域ごとに周波数が異なります（欧州は約 868 MHz、米国は約 908 MHz など）。お住まいの地域向けの機器とコントローラーを購入してください。
+- 独自無線やアプリ専用の Wi-Fi 機器は、他のプラットフォームが対応しない限り、メーカーのハブやアプリで使います。
+- Matter ブリッジを使うと、Zigbee や Z-Wave の機器を買い替えずに Matter アプリから扱えます。
+- センサーには Zigbee・Z-Wave・Thread のどれ？
+- **すべてのセンサーに最適なプロトコルはありません。まずハブが対応している無線を選び、次に到達距離と機器の選択肢で判断しましょう。** 対応する無線があれば複数を併用できます。
+- **Zigbee：**人感、開閉、水漏れ、温度のセンサーが低価格で豊富にそろいます。
+- **Z-Wave：**サブ GHz の電波は、厚い壁や門・離れのような遠い場所に向いています。
+- **Thread：**新しい Matter-over-Thread センサー向けです。Thread ボーダールーターが必要です。
+- **メッシュの密度：**電池式センサーは通常中継しません。電源接続のプラグ、スイッチ、電球は中継します。
+- 無線：Zigbee、Z-Wave、Threadボーダールーター（内蔵またはUSB追加）で本ガイドの低消費電力プロトコルをカバーでき、Matterコントローラーがそれらをまとめます。
+- **手頃な機器の豊富さなら Zigbee、サブ GHz の到達距離と少ない干渉なら Z-Wave、ブランドをまたぐ相互運用なら Matter-over-Thread を選びましょう。** Home Assistant のようなハブは、対応する無線があればこれらすべてを扱えます。
+- Zigbee は 2.4 GHz 帯で手頃な機器が豊富です。Z-Wave はサブ GHz の周波数を使い、干渉が少なく到達距離が良好です。機器の選択肢なら Zigbee、混雑した 2.4 GHz 環境での信頼性なら Z-Wave を選びましょう。
+- スマートホームのセンサーには Zigbee、Z-Wave、Thread のどれが良いですか？
+- どれか一つが常に優れているわけではありません。Zigbee は安価なセンサーが豊富で、Z-Wave は厚い壁や長い距離に向き、Thread は新しい Matter-over-Thread センサー向けです。まずはハブが持っている無線から始めましょう。
+- Matter に独自の周波数はありません。Thread（2.4 GHz）、Wi-Fi（機器とルーターが対応する帯域）、有線の Ethernet 上で動作します。
+- Thread ボーダールーターを内蔵するスピーカーやハブはどれですか？
+- Apple は HomePod mini、HomePod（第2世代）、Apple TV 4K（第2世代と、第3世代の Wi-Fi + Ethernet モデル）を挙げています。Google は Nest Hub（第2世代）、Nest Hub Max、Google TV Streamer（4K）、Nest Wifi Pro を挙げています。Nest Audio と Nest Mini は Thread ボーダールーターを持たない Matter ハブです。
+- Thread 機器を増やすとネットワークは安定しますか？
+- 追加する機器が電源接続で、ルーターとして通信を中継するなら安定する場合があります。多くのセンサーのような電池式機器は通常中継しないため、カバー範囲は広がりません。
+- [Matter 1.6 の発表（英語）](https://csa-iot.org/newsroom/matter-1-6-enables-more-intuitive-setup-multi-ecosystem-experiences-and-context-driven-control/) — Connectivity Standards Alliance
+- [Matter 1.5 の発表（英語）](https://csa-iot.org/newsroom/matter-1-5-introduces-cameras-closures-and-enhanced-energy-management-capabilities/) — Connectivity Standards Alliance
+- [Zigbee 4.0 と Suzi の発表](https://csa-iot.org/ja/newsroom/the-connectivity-standards-alliance-announces-zigbee-4-0-and-suzi-empowering-the-next-generation-of-secure-interoperable-iot-devices/) — Connectivity Standards Alliance
+- [Z-Wave Long Range の概要（英語）](https://z-wavealliance.org/all-about-z-wave-long-range/) — Z-Wave Alliance
+- [Thread とサブ GHz に関する Thread Group の発表（英語）](https://www.threadgroup.org/newsroom/press-release/thread-group-appoints-ann-olivo-as-its-new-president) — Thread Group
+- [Apple 製品の Thread ボーダールーター対応](https://support.apple.com/ja-jp/102078) — Apple
+- [Google 製品の Matter・Thread 対応](https://developers.home.google.com/matter/supported-devices?hl=ja) — Google
+- Zigbee: mesh aberto de 2.4 GHz com um amplo ecossistema de dispositivos; precisa de um coordenador
+- Versões: Matter 1.6.1, Thread 1.4, Zigbee 4.0 (com Suzi em sub-GHz) e Z-Wave Long Range; o Zigbee 4.0 é compatível com o Zigbee 3.0, e o Z-Wave LR mantém a compatibilidade com o Z-Wave
+- **O Zigbee é um protocolo mesh aberto de 2.4 GHz e baixo consumo com grande variedade de dispositivos acessíveis.** Precisa de um coordenador (um pen drive USB ou hub) e retransmite por meio de dispositivos ligados à tomada.
+- O Zigbee 4.0 adiciona operação em sub-GHz (marca Suzi) e a configuração via Zigbee Direct, e continua compatível com o Zigbee 3.0; o sub-GHz exige hardware novo, e a certificação de produtos Suzi já está aberta.
+- A Z-Wave Alliance informa para o Z-Wave Long Range (LR) alcance de até 1,5 milha (cerca de 2,4 km) no melhor caso; com paredes, espere menos. O LR suporta até 4.000 nós em topologia em estrela até o hub em vez de saltos.
+- O Thread 1.4 adiciona o compartilhamento de credenciais para que border routers entrem em uma rede Thread existente em vez de criar outra; o comportamento entre marcas ainda depende de cada plataforma. O Thread Group também aprovou trabalhos em Thread sub-GHz, ainda em desenvolvimento.
+- O Matter 1.6.1 é uma versão de manutenção publicada em setembro de 2026; o Matter 1.5 adicionou câmeras. O suporte do seu hub depende das atualizações de software dele.
+- Padrões sem fio: qual frequência cada um usa?
+- **Zigbee e Thread usam 2.4 GHz, o Z-Wave usa faixas sub-GHz, e o Matter não tem frequência própria porque roda sobre Thread, Wi-Fi ou Ethernet.** O Zigbee 4.0 também define operação sub-GHz nas faixas de 800 MHz (Europa) e 900 MHz (América do Norte).
+- 2.4 GHz; Suzi: 800/900 MHz
+- Sub-GHz, varia por região
+- Usa Thread, Wi-Fi ou Ethernet
+- O hardware Z-Wave varia por região (cerca de 868 MHz na Europa e 908 MHz nos EUA): compre dispositivos e controlador para a sua.
+- Rádios proprietários e dispositivos Wi-Fi presos a um app funcionam com o hub ou app do fabricante, a menos que outra plataforma os suporte.
+- Uma ponte Matter pode exibir dispositivos Zigbee ou Z-Wave em apps Matter sem substituí-los.
+- Zigbee, Z-Wave ou Thread para sensores?
+- **Nenhum protocolo é o melhor para todo sensor: use o que seu hub já suporta e depois decida pelo alcance e pela variedade de dispositivos.** Com os rádios certos, dá para combinar vários.
+- **Zigbee:** grande variedade de sensores de movimento, contato, vazamento e temperatura a baixo custo.
+- **Z-Wave:** o sinal sub-GHz serve para paredes grossas e pontos distantes, como um portão ou edícula.
+- **Thread:** indicado para sensores novos Matter-sobre-Thread; você precisa de um border router Thread.
+- **Densidade da malha:** sensores a bateria em geral não retransmitem; tomadas, interruptores e lâmpadas ligados à rede retransmitem.
+- Rádios: Zigbee, Z-Wave e um border router Thread, embutidos ou como adaptadores USB, cobrem os protocolos de baixo consumo deste guia; um controlador Matter os une.
+- **Escolha o Zigbee pela grande variedade de dispositivos acessíveis, o Z-Wave pelo alcance sub-GHz e menos interferência, e o Matter-sobre-Thread pela interoperabilidade entre marcas.** Um hub como o Home Assistant pode falar todos com os rádios certos.
+- O Zigbee oferece grande variedade de dispositivos acessíveis na faixa de 2.4 GHz; o Z-Wave usa frequências sub-GHz com menos interferência e bom alcance. Escolha o Zigbee pela variedade de dispositivos e o Z-Wave pela confiabilidade em ambientes de 2.4 GHz congestionados.
+- Zigbee, Z-Wave ou Thread: qual é melhor para sensores?
+- Nenhum vence em todos os casos. O Zigbee tem muitos sensores baratos, o Z-Wave serve para paredes grossas e distâncias maiores, e o Thread para sensores novos Matter-sobre-Thread. Comece pelo rádio que seu hub já tem.
+- Qual frequência o Matter usa?
+- O Matter não tem frequência própria. Ele roda sobre Thread (2.4 GHz), Wi-Fi (as faixas que o dispositivo e o roteador suportam) ou Ethernet cabeada.
+- Quais caixas de som e hubs têm border router Thread integrado?
+- A Apple lista HomePod mini, HomePod (2ª geração) e Apple TV 4K (2ª geração e o modelo de 3ª geração Wi-Fi + Ethernet). O Google lista Nest Hub (2ª geração), Nest Hub Max, Google TV Streamer (4K) e Nest Wifi Pro; Nest Audio e Nest Mini são hubs Matter sem border router Thread.
+- Adicionar mais dispositivos Thread deixa a rede mais estável?
+- Pode deixar, se os novos forem ligados à rede elétrica, atuarem como roteadores e retransmitirem. Dispositivos a bateria, como a maioria dos sensores, em geral não retransmitem e não ampliam a cobertura.
+- [Anúncio do Matter 1.6 (em inglês)](https://csa-iot.org/newsroom/matter-1-6-enables-more-intuitive-setup-multi-ecosystem-experiences-and-context-driven-control/) — Connectivity Standards Alliance
+- [Anúncio do Matter 1.5 (em inglês)](https://csa-iot.org/newsroom/matter-1-5-introduces-cameras-closures-and-enhanced-energy-management-capabilities/) — Connectivity Standards Alliance
+- [Anúncio do Zigbee 4.0 e Suzi](https://csa-iot.org/pt/newsroom/the-connectivity-standards-alliance-announces-zigbee-4-0-and-suzi-empowering-the-next-generation-of-secure-interoperable-iot-devices/) — Connectivity Standards Alliance
+- [Tudo sobre o Z-Wave Long Range (em inglês)](https://z-wavealliance.org/all-about-z-wave-long-range/) — Z-Wave Alliance
+- [Comunicado do Thread Group sobre Thread e sub-GHz (em inglês)](https://www.threadgroup.org/newsroom/press-release/thread-group-appoints-ann-olivo-as-its-new-president) — Thread Group
+- [Suporte a Thread em dispositivos Apple](https://support.apple.com/pt-br/102078) — Apple
+- [Suporte a Matter e Thread em dispositivos Google](https://developers.home.google.com/matter/supported-devices?hl=pt-br) — Google
+- Zigbee：设备生态丰富的 2.4 GHz 开放网状；需要一个协调器
+- 版本：Matter 1.6.1、Thread 1.4、Zigbee 4.0（含 Sub-GHz 的 Suzi）和 Z-Wave Long Range；Zigbee 4.0 向后兼容 Zigbee 3.0，Z-Wave LR 保持与 Z-Wave 向后兼容
+- **Zigbee 是一种开放的 2.4 GHz 低功耗网状协议，实惠设备选择丰富。** 它需要一个协调器（USB 接收器或中枢），并通过市电供电设备中继。
+- Zigbee 4.0 新增 Sub-GHz 运行（品牌名 Suzi）和 Zigbee Direct 入网方式，并保持与 Zigbee 3.0 向后兼容；Sub-GHz 需要新硬件，Suzi 产品认证已经开放。
+- Z-Wave Alliance 给出的 Z-Wave Long Range（LR）最佳情况覆盖距离最高 1.5 英里（约 2.4 公里）；有墙体时会更短。LR 采用到网关的星形拓扑而非多跳转发，最多支持 4,000 个节点。
+- Thread 1.4 新增凭据共享，使边界路由器可加入现有 Thread 网络，而不是另建一个；跨品牌的实际表现仍取决于各平台。Thread Group 还批准了 Sub-GHz 版 Thread 的工作，目前仍在开发中。
+- Matter 1.6.1 是 2026 年 9 月发布的维护版本；Matter 1.5 新增了摄像头支持。你的中枢是否支持某一版本，取决于它自身的软件更新。
+- **Zigbee 和 Thread 使用 2.4 GHz，Z-Wave 使用亚 GHz 频段，Matter 运行在 Thread、Wi-Fi 或以太网之上，没有自己的频率。** Zigbee 4.0 还定义了 800 MHz（欧洲）和 900 MHz（北美）频段的亚 GHz 运行。
+- Z-Wave 硬件按地区区分频率（例如欧洲约 868 MHz，美国约 908 MHz），请购买适用于你所在地区的设备和控制器。
+- 专有无线和仅支持自家应用的 Wi-Fi 设备只能配合厂商的网关或应用使用，除非其他平台提供支持。
+- Matter 桥接器可让 Zigbee 或 Z-Wave 设备出现在 Matter 应用中，无需更换设备。
+- 传感器该选 Zigbee、Z-Wave 还是 Thread？
+- **没有哪种协议对所有传感器都最好：先用中枢已经支持的协议，再按覆盖范围和设备选择来决定。** 只要配有相应无线模块，可以同时使用多种。
+- **Zigbee：**人体移动、门窗、漏水和温度传感器选择丰富且价格低。
+- **Z-Wave：**亚 GHz 信号适合厚墙和远处位置，例如院门或附属建筑。
+- **Thread：**适合新的 Matter-over-Thread 传感器；需要 Thread 边界路由器。
+- **网状密度：**电池传感器通常不为其他设备中继；接市电的插座、开关和灯泡会中继。
+- 无线模块：Zigbee、Z-Wave 和 Thread 边界路由器（内置或 USB 扩展）可覆盖本指南的低功耗协议；Matter 控制器将它们连接起来。
+- **想要丰富的实惠设备就选 Zigbee，想要亚 GHz 覆盖与更少干扰就选 Z-Wave，想要跨品牌互操作就选 Matter-over-Thread。** 像 Home Assistant 这样的中枢在配上相应无线模块后能支持全部。
+- Zigbee 在 2.4 GHz 频段提供丰富而实惠的设备选择；Z-Wave 使用亚 GHz 频率，干扰更少、覆盖更好。看重设备选择就选 Zigbee，看重在拥堵的 2.4 GHz 环境中的可靠性就选 Z-Wave。
+- 智能家居传感器用 Zigbee、Z-Wave 还是 Thread 更好？
+- 没有哪一种在所有情况下都胜出。Zigbee 低价传感器很多，Z-Wave 适合厚墙和较远距离，Thread 适合新的 Matter-over-Thread 传感器。先从中枢已有的无线协议开始。
+- Matter 没有自己的频率。它运行在 Thread（2.4 GHz）、Wi-Fi（设备和路由器支持的频段）或有线以太网之上。
+- Apple 列出了 HomePod mini、HomePod（第 2 代）以及 Apple TV 4K（第 2 代，和第 3 代 Wi-Fi + 以太网型号）。Google 列出了 Nest Hub（第 2 代）、Nest Hub Max、Google TV Streamer（4K）和 Nest Wifi Pro；Nest Audio 和 Nest Mini 是不带 Thread 边界路由器的 Matter 中枢。
+- 如果新增的是接市电、充当路由器并转发数据的设备，可能会更稳定。多数传感器等电池设备通常不转发，因此不会扩大覆盖。
+- [Matter 1.6 发布公告（英文）](https://csa-iot.org/newsroom/matter-1-6-enables-more-intuitive-setup-multi-ecosystem-experiences-and-context-driven-control/) — Connectivity Standards Alliance
+- [Matter 1.5 发布公告（英文）](https://csa-iot.org/newsroom/matter-1-5-introduces-cameras-closures-and-enhanced-energy-management-capabilities/) — Connectivity Standards Alliance
+- [Zigbee 4.0 与 Suzi 发布公告](https://csa-iot.org/zh-CN/newsroom/the-connectivity-standards-alliance-announces-zigbee-4-0-and-suzi-empowering-the-next-generation-of-secure-interoperable-iot-devices/) — Connectivity Standards Alliance
+- [Z-Wave Long Range 介绍（英文）](https://z-wavealliance.org/all-about-z-wave-long-range/) — Z-Wave Alliance
+- [Thread Group 关于 Thread 与亚 GHz 的公告（英文）](https://www.threadgroup.org/newsroom/press-release/thread-group-appoints-ann-olivo-as-its-new-president) — Thread Group
+- [Apple 设备的 Thread 边界路由器支持](https://support.apple.com/zh-cn/102078) — Apple
+- [Google 设备的 Matter 与 Thread 支持](https://developers.home.google.com/matter/supported-devices?hl=zh-cn) — Google

@@ -27,7 +27,7 @@ export const app: ToolRecord = {
     appStore: 'https://apps.apple.com/us/app/layla/id6456886656',
   },
   installEffort: 'installer',
-  installEvidence: 'App Store and Google Play listings plus layla-network.ai/download checked 2026-10-30: paid store installs (US App Store $19.99, iOS 16.4+) and a direct APK with a free, feature-limited version from the developer\'s site; v7.6.0 on both stores',
+  installEvidence: 'App Store and Google Play listings plus layla-network.ai/download checked 2026-10-30: paid store installs (US App Store $19.99, iOS 16.4+) and a direct APK with a free, feature-limited version from the developer\'s site; v7.6.0 on both stores; re-checked 2026-12-13: App Store v7.8.1, Google Play v7.8.2 (updated 2026-11-29), US price $19.99, layla-network.ai/download offers the free APK and the free Layla (Cloud) iOS app',
   tagline: {
     en: 'Android-first local LLM app',
     de: 'Android-first App für lokale LLMs',
@@ -39,11 +39,11 @@ export const app: ToolRecord = {
     ar: 'تطبيق نماذج لغوية محلية موجَّه لـAndroid',
     ko: 'Android 중심 로컬 LLM 앱',
   },
-  pqReview: { date: '2026-10-30', version: '7.6.0', versionSourceUrl: 'https://apps.apple.com/us/app/layla/id6456886656' },
+  pqReview: { date: '2026-12-13', version: '7.8.1', versionSourceUrl: 'https://apps.apple.com/us/app/layla/id6456886656' },
   reviewSlug: 'layla-review', // dedicated PromptQuorum review — pinned to #1 in the article index
   // Comparison attributes: each value verified against the project's official README/site on 2026-09-20; a missing key = not stated there, never false.
   compare: { offline: true },
   lastVerifiedDate: null, // TODO: not derivable from source article
-  lastUpstreamUpdate: '2026-10-19', // Google Play "Updated on Oct 19, 2026" (v7.6.0), read 2026-10-30; App Store lists 7.6.0 too
+  lastUpstreamUpdate: '2026-11-29', // Google Play "Updated on Nov 29, 2026" (v7.8.2) and App Store v7.8.1 released 2026-11-29, read 2026-12-13
   lastUpstreamUpdateSource: 'https://play.google.com/store/apps/details?id=com.layla',
 }

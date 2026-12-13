@@ -1,8 +1,8 @@
 // Trilium Notes Review: Free Hierarchical Notes With Optional AI
 // Slug: trilium-notes-review
 // Companion to: logseq-review, siyuan-review, tolaria-review, hillnote-review
-// Sources: triliumnotes.org, docs.triliumnotes.org (LLM, server and Docker pages), github.com/TriliumNext/Trilium (Releases v0.106.1 of 2026-10-23),
-// all checked 2026-11-03 — no hands-on testing.
+// Sources: triliumnotes.org, the User Guide in github.com/TriliumNext/Trilium (AI, privacy, mobile, Docker pages), GitHub releases (v0.108.1 of 2026-12-11)
+// and security advisories. Refreshed 2026-12-13. No hands-on testing.
 
 import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
@@ -12,7 +12,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-11-03",
-    "dateModified": "2026-11-03",
+    "dateModified": "2026-12-13",
     "next_refresh_due": "2027-05-03",
     "theme": "Productivity & Knowledge Tools",
     "heroImage": "/images/trilium-notes-review-hero-en.webp",
@@ -22,7 +22,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "metaDescription": "Trilium Notes review: free AGPL-3.0 hierarchical notes for Mac, Windows, Linux and your own server, with optional AI via Ollama, LM Studio or cloud.",
     "twitterDescription": "Trilium Notes review: free open-source notes on your desktop or your own server, with optional AI through Ollama, LM Studio or cloud providers. What the sources confirm and what they do not.",
     "audience": "Note-takers and self-hosters who want to know what Trilium Notes costs, how it installs, what its optional AI can touch and which claims the sources leave open.",
-    "readTime": "6 min read",
+    "readTime": "8 min read",
     "educationalLevel": "Beginner",
     "affiliateDisclosure": false,
     "primaryTerm": "Trilium Notes review",
@@ -33,7 +33,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "self-hosted notes app",
       "open source knowledge base app",
       "trilium ai chat",
-      "trilium notes docker"
+      "trilium notes docker",
+      "trilium notes alternatives",
+      "is trilium notes safe",
+      "trilium notes android"
     ],
     "current_models_mentioned": [
       "Claude",
@@ -46,17 +49,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Windows PC",
       "Linux PC"
     ],
-    "leadAnswerBlock": "**Trilium Notes (version 0.106.1, released on 23 October 2026) is a free, AGPL-3.0 note-taking app and personal knowledge base for Mac, Windows, Linux and a self-hosted server, with an optional AI assistant that is off until you switch it on.** The decisive caveat is that the AI can read and edit your notes with no permission layer, so the provider you pick decides where your notes go.",
+    "leadAnswerBlock": "**Trilium Notes (version 0.108.1, released on 11 December 2026) is a free, AGPL-3.0 note-taking app and personal knowledge base for Mac, Windows, Linux, Android and a self-hosted server, with an optional AI assistant that is off until you switch it on.** The decisive caveat is that the AI works on your real notes: the provider you pick decides where note content goes, and the approval setting decides what runs without asking you.",
     "quickAnswerTop": {
       "en": {
         "question": "Can Trilium Notes use a local model such as Ollama?",
-        "answer": "Yes, per the docs: once the AI integration is enabled, Ollama and LM Studio are supported providers, and a local provider keeps every message on the machine running the model. The integration does nothing until you enable it and configure a provider.",
+        "answer": "Yes, per the docs: once the AI integration is enabled, Ollama and LM Studio are supported providers, and nothing leaves the machine running the model. The integration does nothing until you enable it and configure a provider.",
         "bullets": [
-          "Any OpenAI-compatible endpoint can be added as a custom provider, such as OpenRouter, Groq or Mistral.",
-          "A built-in MCP server, off by default, lets an outside agent such as Claude Code work with your database through an ETAPI token.",
-          "Web search and note access are on by default per chat once the AI is enabled, and can be switched off in the model selector; web search sends the model's search terms to the provider's own search infrastructure."
+          "Any OpenAI-compatible endpoint can be added as a custom provider, such as Groq, Mistral or Together.",
+          "By default the chat asks before the AI changes a note; read-only calls run on their own unless you choose Always ask.",
+          "Ollama and LM Studio models have no built-in web search; adding a search provider such as SearXNG sends the search terms to that service."
         ],
-        "updatedDate": "2026-11"
+        "updatedDate": "2026-12"
       }
     },
     "toc": [
@@ -133,16 +136,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Maintenance: version 0.106.1 was released on 23 October 2026 and the repository was updated on 3 November 2026, so no stale-project warning applies.",
+          "Maintenance: version 0.108.1 was released on 11 December 2026 and the repository was updated on 12 December 2026, so no stale-project warning applies.",
           "Cost: free, with no paid tiers, accounts or feature paywalls according to the maker.",
-          "AI: optional and off by default, with local providers (Ollama, LM Studio), cloud providers and a built-in MCP server.",
-          "Mobile: no official phone app; the server offers a browser and installable web app, and an unofficial Android app exists.",
-          "Safety: the AI note tools have no permission management, so an assistant could delete or reshuffle notes."
+          "AI: optional and off by default, with local providers (Ollama, LM Studio), cloud and subscription providers and a built-in MCP server.",
+          "Mobile: an official Android app since version 0.108.0; we found no official iPhone download, so iPhone users need the browser or a third-party app.",
+          "Safety: AI tool calls can require approval, but the Don't ask mode and external MCP assistants are not held back by Trilium."
         ],
         "callouts": [
           {
             "type": "note",
-            "text": "This review is based on triliumnotes.org, the documentation, the GitHub releases and repository data, checked on 3 November 2026. PromptQuorum has not installed, run or benchmarked the app, so speed, stability and answer quality are not assessed."
+            "text": "This review is based on triliumnotes.org, the documentation, the GitHub releases, security advisories and repository data. PromptQuorum has not installed, run or benchmarked the app, so speed, stability and answer quality are not assessed."
           }
         ]
       },
@@ -151,14 +154,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "What Is Trilium Notes?",
         "content": [
           "**Trilium Notes is a note-taking app built around a tree of notes, where one note can be placed in several branches of the tree.** The maintainers are Elian Doran and the community, building on the earlier work of zadam, whom the site credits for 2017 to 2024; the current repository is TriliumNext/Trilium.",
-          "The site lists note types for text, Markdown, code, spreadsheets, canvas, Mermaid diagrams, mind maps and files, plus calendar, table, Kanban, geomap, presentation and dashboard views, labels and relations, note revisions, a web clipper and a REST API. Scripting uses frontend and backend JavaScript."
+          "The site lists note types for text, Markdown, code, spreadsheets, canvas, Mermaid diagrams, mind maps and files, plus calendar, table, Kanban, geomap, presentation and dashboard views, labels and relations, note revisions, a web clipper and a REST API. Scripting uses frontend and backend JavaScript.",
+          "Recent releases changed a lot. Version 0.107.0 turned text notes into a block editor with embedded and quoted notes and added approval prompts for AI tool calls; version 0.108.0 added handwriting notes (beta), a tablet layout, a Vim mode, collapsible headings and the first stable Android app."
         ]
       },
       "getIt": {
         "id": "get-it",
         "title": "Get It",
         "content": [
-          "**Trilium Notes is free to download for Mac, Windows and Linux, and the same project also runs as a server you host yourself; the installers are hosted on GitHub Releases.**"
+          "**Trilium Notes is free to download for Mac, Windows, Linux and Android, and the same project also runs as a server you host yourself; the installers are on GitHub Releases.**"
         ],
         "columns": [
           "Option",
@@ -175,7 +179,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Option": "Linux",
-            "How to get it": "[Trilium Notes on GitHub Releases](https://github.com/TriliumNext/Trilium/releases/latest), x64 or ARM64 AppImage, .deb, .rpm or Flatpak"
+            "How to get it": "[Trilium Notes on GitHub Releases](https://github.com/TriliumNext/Trilium/releases/latest), x64 or ARM64 AppImage, .deb, .rpm or zip; also on [Flathub](https://flathub.org/en/apps/org.triliumnotes.Trilium)"
           },
           {
             "Option": "Server (Docker)",
@@ -186,8 +190,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "How to get it": "Third-party [PikaPods](https://www.pikapods.com/pods?run=trilium-next) hosting; no official cloud version yet"
           },
           {
-            "Option": "Phone",
-            "How to get it": "No official app; use the server in a browser or as a PWA. Unofficial: TriliumDroid (Android)"
+            "Option": "Android",
+            "How to get it": "[Google Play](https://play.google.com/store/apps/details?id=org.triliumnotes.trilium) or APK from GitHub Releases"
+          },
+          {
+            "Option": "iPhone",
+            "How to get it": "No official download found; browser, PWA or the third-party [Trinote](https://apps.apple.com/us/app/trinote/id6761228249)"
           },
           {
             "Option": "Price",
@@ -206,7 +214,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "How to get it": "[GitHub, AGPL-3.0](https://github.com/TriliumNext/Trilium)"
           }
         ],
-        "note": "Version reviewed: 0.106.1 (23 October 2026). That release is a security update for the server and Docker images, so anyone running the server should be on it. The Docker documentation warns against the `latest` tag because it can move you to a new minor version and disturb sync; pin a version tag instead."
+        "note": "Version reviewed: 0.108.1 (11 December 2026), a maintenance release with two security fixes. Devices on different versions may not sync, so update server and clients together. The Docker documentation warns against the `latest` tag because it can move you to a new minor version; pin a version tag instead."
       },
       "requirements": {
         "id": "requirements",
@@ -237,7 +245,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "What the sources say": "None; the maker states there are no accounts"
           }
         ],
-        "note": "The standard Docker container needs root privileges per the docs; a rootless image exists. Putting the server on the open internet needs the HTTPS and authentication settings the docs describe."
+        "note": "The Docker container starts as root and then runs Trilium as an unprivileged user; since 0.107.0 it can also run without root. Putting the server on the open internet needs the HTTPS and authentication settings the docs describe."
       },
       "gettingStarted": {
         "id": "getting-started",
@@ -252,7 +260,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "title": "Pin a version",
-            "whyItMatters": "For Docker, use a specific version tag instead of latest so an automatic upgrade cannot break sync."
+            "whyItMatters": "For Docker, use a specific version tag instead of latest, and keep the server and every desktop and mobile client on versions that sync with each other."
           },
           {
             "title": "Sync if you run a server",
@@ -260,7 +268,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "title": "Enable AI only if you want it",
-            "whyItMatters": "The AI integration does nothing until you enable it and configure a provider; pick Ollama or LM Studio to keep notes on your machine."
+            "whyItMatters": "The AI integration does nothing until you enable it and configure a provider; pick Ollama or LM Studio to keep notes on your machine, and check the permission mode in the Tools menu."
           }
         ]
       },
@@ -275,7 +283,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Search.** Fuzzy title search and full-text search, including OCR text from images and PDFs.",
           "**Protected notes.** Selected notes can be encrypted; everything else is stored unencrypted by default.",
           "**Publishing and access.** A note subtree can be published as a read-only website (server only), with TOTP multi-factor sign-in and OpenID Connect.",
-          "**AI chat and tools.** Chat with your notes, an assistant that can search and edit through built-in note tools, and an MCP server for outside agents."
+          "**AI chat and tools.** Chat with your notes, an assistant that can search and edit through built-in note tools with approval prompts, and an MCP server for outside agents.",
+          "**Import and handwriting.** Imports from OneNote, Notion, Evernote, Google Keep, Obsidian and others; handwriting notes are in beta."
         ],
         "note": "The AI privacy page says a local model may handle tool calls less reliably than a cloud model; the sources give no performance figures."
       },
@@ -283,13 +292,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "privacy",
         "title": "Data Flow and Privacy",
         "content": [
-          "**Your notes are stored in a local SQLite database, unencrypted unless you mark a note as protected; protected notes use AES-128-CBC.** With the AI off, nothing is sent anywhere by the AI feature. The docs say the provider you choose determines where your notes go. The privacy policy says Trilium Notes collects and sends no data from your installation and has no analytics or telemetry; the app periodically queries the GitHub releases page to check for a newer stable version, and downloads spelling dictionaries as needed.",
-          "With a cloud provider (Anthropic, OpenAI, Google, DeepSeek or a custom OpenAI-compatible endpoint) note content you expose goes to that provider; with Ollama or LM Studio the AI privacy page says every message stays on the machine running the model. Web search, when enabled, sends the model's search terms to the provider's own search infrastructure. Attachments are sent to the provider without pre-processing such as OCR. The note tools have no permission management, so a model could delete notes or clutter your tree; deleted notes can be restored and edits create revisions, but attribute changes have no history. The built-in MCP server is off by default; when enabled, an ETAPI token gives the same full read and write access to your notes as the REST API."
+          "**Your notes are stored in a SQLite database, unencrypted unless you mark a note as protected; protected notes use AES-128-CBC.** The privacy policy says Trilium Notes collects no data from your installation and has no analytics, telemetry or crash reporting. Desktop and server versions periodically ask GitHub whether a newer stable version exists, which you can turn off, and the desktop app downloads spelling dictionaries as needed. Sync, geo maps, web views and AI contact other services when you use them.",
+          "The AI sends nothing until you send a message, apart from your API key when a provider's model list is fetched. With a cloud or subscription provider, the note content you expose goes to that provider; with Ollama or LM Studio the AI privacy page says nothing leaves the machine running the model. Before a tool runs, the chat can ask you to allow or deny it: Ask before changes is the starting mode, in which reads and searches run without asking, and Don't ask lets changes run too. The label #excludeFromLlm hides a note from the AI chat tools and the MCP server, and protected notes are treated like any other note while your protected session is unlocked. The MCP server is off by default; when enabled, an ETAPI token gives full read and write access, and Trilium does not ask you to approve calls made by the external assistant.",
+          "Web search, when on, sends the model's search terms to the model provider's search or to the search service you added. Attachments you add go to the provider without pre-processing such as OCR. Deleted notes can be restored and edits create revisions, but attribute changes have no history."
         ],
         "callouts": [
           {
             "type": "note",
-            "text": "These are the maker's statements, not audit results, and PromptQuorum has not inspected network traffic. The privacy policy names no operator, contact address or last-updated date."
+            "text": "These are the maker's statements, not audit results, and PromptQuorum has not inspected network traffic. The privacy policy names no company or person as operator and shows no last-updated date; questions go to GitHub issues."
           }
         ]
       },
@@ -308,9 +318,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "**Performance.** Speed with large databases, memory use and local-model answer quality are untested.",
           "**Privacy statements.** The policy and the AI privacy page are the maker's declarations; network traffic, link previews and the web clipper were not examined.",
-          "**Mobile.** There is no official phone app, and the unofficial Android app was not examined.",
+          "**Mobile.** The Android app was not tested, and we found no official iPhone download.",
           "**Requirements.** No minimum OS, RAM or disk figures are published for the desktop app.",
-          "**AI safety limits.** The docs state there is no permission management for note tools, and how reliably a model stays within a request is untested."
+          "**AI safety limits.** Approval prompts and the exclusion label are described in the docs; how reliably they hold and how well a model stays within a request is untested."
         ]
       },
       "vsAlternatives": {
@@ -327,7 +337,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "App": "[Logseq](/power-local-llm/logseq-review)",
             "Platforms": "Mac, Windows, Linux, iPhone, Android, web",
-            "Price / license": "Free / AGPL-3.0",
+            "Price / license": "Free; paid sync optional / AGPL-3.0",
             "Key difference": "Open-source outliner; AI only through an optional MCP server"
           },
           {
@@ -341,6 +351,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Platforms": "Mac, Windows, Linux",
             "Price / license": "Free / AGPL-3.0-or-later",
             "Key difference": "Markdown files in a Git-backed vault"
+          },
+          {
+            "App": "[Joplin](https://joplinapp.org)",
+            "Platforms": "Mac, Windows, Linux, iPhone, Android",
+            "Price / license": "Free; paid cloud optional / open source",
+            "Key difference": "Markdown notes with sync and end-to-end encryption"
+          },
+          {
+            "App": "[Obsidian](https://obsidian.md)",
+            "Platforms": "Mac, Windows, Linux, iPhone, Android",
+            "Price / license": "Free; paid sync optional / proprietary",
+            "Key difference": "Local Markdown files with links and plugins"
           }
         ],
         "note": "Confirm each app's current price, license and platforms on its own page before choosing."
@@ -351,7 +373,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "faqs": [
           {
             "q": "Is there an official Trilium Notes app for iPhone or Android?",
-            "a": "No. The server includes a mobile web frontend that you can install as a web app (PWA), and the community maintains an unofficial Android app called TriliumDroid, which the site says works offline."
+            "a": "For Android, yes: version 0.108.0 brought the first stable release, on Google Play and as an APK on GitHub. It keeps a full copy of your notes, works offline and syncs with a server of the same version. We found no official iPhone download; use the server in a browser or as a web app, or a third-party client such as Trinote."
           },
           {
             "q": "Is Trilium Notes the same as the original Trilium by zadam?",
@@ -359,30 +381,48 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Which AI providers does Trilium Notes support?",
-            "a": "Anthropic, OpenAI, Google (Gemini) and DeepSeek with API keys, Claude Code as the only subscription-based option the docs list at present, Ollama and LM Studio locally, and any OpenAI-compatible endpoint such as OpenRouter, Groq or Mistral."
+            "a": "Anthropic, OpenAI, Google Gemini, DeepSeek and OpenRouter with API keys; the subscription options Claude Code, GitHub Copilot, Google Antigravity and OpenAI Codex; Ollama and LM Studio locally; and any OpenAI-compatible endpoint such as Groq or Mistral."
           },
           {
             "q": "How often is Trilium Notes released?",
-            "a": "The GitHub releases show 0.104.1 on 25 July, 0.105.0 on 19 August, 0.106.0 on 25 September and 0.106.1 on 23 October 2026, so roughly one release a month."
+            "a": "The GitHub releases show 0.106.0 on 25 September, 0.106.1 on 23 October, 0.107.0 on 8 November, 0.108.0 on 29 November and 0.108.1 on 11 December 2026."
+          },
+          {
+            "q": "Is Trilium Notes safe to use?",
+            "a": "Run the current release. The project publishes security advisories on GitHub, and several flaws, some rated high, were fixed in 0.107.0; 0.108.1 fixes two more issues of limited reach. Notes are unencrypted unless protected, and an internet-facing server needs HTTPS and strong sign-in settings. PromptQuorum has not audited the app."
+          },
+          {
+            "q": "What are alternatives to Trilium Notes?",
+            "a": "Joplin if you want mobile apps and end-to-end encrypted sync, Obsidian for local Markdown files (it is not open source), Logseq for an open-source outliner, SiYuan for block references and Tolaria for Markdown files in a Git vault."
+          },
+          {
+            "q": "How do you get started with Trilium Notes?",
+            "a": "Download the desktop app from GitHub Releases, or run the server with Docker if you want browser access and sync. Create notes in the tree; turn on AI in Options only if you want it."
+          },
+          {
+            "q": "Can Trilium Notes import notes from other apps?",
+            "a": "Yes, according to the project: it imports from OneNote, Notion, Evernote, Google Keep, Obsidian and other apps, and supports Markdown import and export. PromptQuorum has not tested how complete the imports are."
           }
         ]
       },
       "verdict": {
         "id": "verdict",
         "title": "Verdict",
-        "content": "Trilium Notes offers a free, AGPL-3.0 tree-based knowledge base for Mac, Windows, Linux and your own server, with optional AI through Ollama, LM Studio or cloud providers, and it ships about one release a month. Against that, the privacy policy names no operator or contact, there is no official phone app, the AI note tools have no permission management, and speed and answer quality are untested. It suits self-hosters and tree-and-relations note-takers who keep the AI off or pointed at a local model; anyone who needs audited privacy claims should treat the documentation as a declaration, not proof."
+        "content": "Trilium Notes offers a free, AGPL-3.0 tree-based knowledge base for Mac, Windows, Linux, Android and your own server, with optional AI through Ollama, LM Studio or cloud providers, and it has shipped several releases since September. Against that, the privacy policy names no operator, we found no official iPhone app, AI access to your notes needs care with the permission mode, and speed and answer quality are untested. It suits self-hosters and tree-and-relations note-takers who keep the AI off or pointed at a local model; anyone who needs audited privacy claims should treat the documentation as a declaration, not proof."
       },
       "sources": {
         "id": "sources",
         "title": "Sources",
         "items": [
-          "[Trilium Notes website](https://triliumnotes.org) — features, platforms, license and AI summary, checked 3 November 2026.",
-          "[Trilium Notes AI documentation](https://docs.triliumnotes.org/user-guide/llm) — providers, MCP server and warnings, checked 3 November 2026.",
-          "[Trilium Notes privacy policy](https://docs.triliumnotes.org/user-guide/misc/privacy-policy) — data collection, telemetry and update checks, checked 3 November 2026.",
-          "[Trilium Notes AI privacy page](https://docs.triliumnotes.org/user-guide/llm/Privacy) — data sent per provider type, web search and MCP, checked 3 November 2026.",
-          "[Trilium Notes server documentation](https://docs.triliumnotes.org/user-guide/setup/server) — install options and configuration, checked 3 November 2026.",
-          "[Trilium Notes Docker documentation](https://docs.triliumnotes.org/user-guide/setup/server/installation/docker) — image, port and warnings, checked 3 November 2026.",
-          "[Trilium Notes on GitHub](https://github.com/TriliumNext/Trilium) — releases, assets and license, checked 3 November 2026."
+          "[Trilium Notes website](https://triliumnotes.org) — features, platforms, license and AI summary.",
+          "[Trilium Notes AI documentation](https://docs.triliumnotes.org/user-guide/llm) — providers, MCP server and warnings.",
+          "[Trilium Notes privacy policy](https://docs.triliumnotes.org/user-guide/misc/privacy-policy) — data collection, telemetry and update checks.",
+          "[Trilium Notes AI privacy page](https://docs.triliumnotes.org/user-guide/llm/Privacy) — data sent per provider type, web search and MCP.",
+          "[Trilium Notes server documentation](https://docs.triliumnotes.org/user-guide/setup/server) — install options and configuration.",
+          "[Trilium Notes Docker documentation](https://docs.triliumnotes.org/user-guide/setup/server/installation/docker) — image, port and warnings.",
+          "[Trilium Notes on GitHub](https://github.com/TriliumNext/Trilium) — releases, assets and license.",
+          "[Trilium Notes releases](https://github.com/TriliumNext/Trilium/releases) — version dates and release notes.",
+          "[Trilium Notes security advisories](https://github.com/TriliumNext/Trilium/security/advisories) — published flaws and fixed versions."
         ]
       },
       "relatedReading": {
@@ -404,7 +444,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "url": "https://www.promptquorum.com/power-local-llm/trilium-notes-review",
       "inLanguage": "en",
       "datePublished": "2026-11-03",
-      "dateModified": "2026-11-03",
+      "dateModified": "2026-12-13",
       "author": {
         "@type": "Person",
         "name": "Hans Kuepper",
@@ -473,7 +513,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-11-03",
-    "dateModified": "2026-11-03",
+    "dateModified": "2026-12-13",
     "next_refresh_due": "2027-05-03",
     "theme": "Productivity & Knowledge Tools",
     "heroImage": "/images/trilium-notes-review-hero-de.webp",
@@ -483,7 +523,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "metaDescription": "Trilium-Notes-Rezension: kostenlose Notizen (AGPL-3.0) für Mac, Windows, Linux und eigenen Server, mit optionaler KI über Ollama, LM Studio oder Cloud.",
     "twitterDescription": "Trilium-Notes-Rezension: kostenlose quelloffene Notizen auf Ihrem Desktop oder eigenen Server, mit optionaler KI über Ollama, LM Studio oder Cloud-Anbieter. Was die Quellen bestätigen und was nicht.",
     "audience": "Notizen-Schreiber und Selbst-Hoster, die wissen wollen, was Trilium Notes kostet, wie es sich installiert, worauf die optionale KI zugreifen kann und welche Aussagen die Quellen offenlassen.",
-    "readTime": "6 Min. Lesezeit",
+    "readTime": "8 Min. Lesezeit",
     "educationalLevel": "Beginner",
     "affiliateDisclosure": false,
     "primaryTerm": "Trilium Notes Rezension",
@@ -494,7 +534,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "selbst gehostete notiz app",
       "quelloffene wissensdatenbank app",
       "trilium ki chat",
-      "trilium notes docker"
+      "trilium notes docker",
+      "trilium notes android"
     ],
     "current_models_mentioned": [
       "Claude",
@@ -507,17 +548,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Windows PC",
       "Linux PC"
     ],
-    "leadAnswerBlock": "**Trilium Notes (Version 0.106.1, veröffentlicht am 23. Oktober 2026) ist eine kostenlose Notiz-App und persönliche Wissensdatenbank unter AGPL-3.0 für Mac, Windows, Linux und einen selbst gehosteten Server, mit einem optionalen KI-Assistenten, der erst nach dem Einschalten aktiv wird.** Der entscheidende Vorbehalt: Die KI kann Ihre Notizen ohne Berechtigungsebene lesen und bearbeiten, daher entscheidet der gewählte Anbieter, wohin Ihre Notizen gehen.",
+    "leadAnswerBlock": "**Trilium Notes (Version 0.108.1, veröffentlicht am 11. Dezember 2026) ist eine kostenlose Notiz-App und persönliche Wissensdatenbank unter AGPL-3.0 für Mac, Windows, Linux, Android und einen selbst gehosteten Server, mit einem optionalen KI-Assistenten, der erst nach dem Einschalten aktiv wird.** Der entscheidende Vorbehalt: Die KI arbeitet mit Ihren echten Notizen. Der gewählte Anbieter bestimmt, wohin Notizinhalte gehen, und die Freigabeeinstellung, was ohne Rückfrage läuft.",
     "quickAnswerTop": {
       "de": {
         "question": "Kann Trilium Notes ein lokales Modell wie Ollama nutzen?",
-        "answer": "Ja, laut Dokumentation: Sobald die KI-Integration aktiviert ist, sind Ollama und LM Studio unterstützte Anbieter, und ein lokaler Anbieter hält jede Nachricht auf dem Rechner, auf dem das Modell läuft. Die Integration tut nichts, bis Sie sie aktivieren und einen Anbieter einrichten.",
+        "answer": "Ja, laut Dokumentation: Sobald die KI-Integration aktiviert ist, sind Ollama und LM Studio unterstützte Anbieter, und nichts verlässt den Rechner, auf dem das Modell läuft. Die Integration tut nichts, bis Sie sie aktivieren und einen Anbieter einrichten.",
         "bullets": [
-          "Jeder OpenAI-kompatible Endpunkt lässt sich als eigener Anbieter hinzufügen, etwa OpenRouter, Groq oder Mistral.",
-          "Ein eingebauter MCP-Server, standardmäßig aus, lässt einen externen Agenten wie Claude Code über ein ETAPI-Token mit Ihrer Datenbank arbeiten.",
-          "Websuche und Notizzugriff sind nach dem Aktivieren der KI pro Chat standardmäßig an und lassen sich in der Modellauswahl abschalten; die Websuche sendet die Suchbegriffe des Modells an die eigene Suchinfrastruktur des Anbieters."
+          "Jeder OpenAI-kompatible Endpunkt lässt sich als eigener Anbieter hinzufügen, etwa Groq, Mistral oder Together.",
+          "Standardmäßig fragt der Chat, bevor die KI eine Notiz ändert; reine Lesezugriffe laufen ohne Rückfrage, außer Sie wählen „Immer fragen“.",
+          "Ollama- und LM-Studio-Modelle haben keine eingebaute Websuche; ein Suchanbieter wie SearXNG erhält dann die Suchbegriffe."
         ],
-        "updatedDate": "2026-11"
+        "updatedDate": "2026-12"
       }
     },
     "toc": [
@@ -594,16 +635,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Pflege: Version 0.106.1 erschien am 23. Oktober 2026 und das Repository wurde am 3. November 2026 aktualisiert; eine Warnung vor veralteten Projekten entfällt.",
+          "Pflege: Version 0.108.1 erschien am 11. Dezember 2026 und das Repository wurde am 12. Dezember 2026 aktualisiert; eine Warnung vor veralteten Projekten entfällt.",
           "Kosten: kostenlos, laut Hersteller ohne kostenpflichtige Tarife, Konten oder Funktionssperren.",
-          "KI: optional und standardmäßig aus, mit lokalen Anbietern (Ollama, LM Studio), Cloud-Anbietern und einem eingebauten MCP-Server.",
-          "Mobil: keine offizielle Handy-App; der Server bietet Browser und installierbare Web-App, und es gibt eine inoffizielle Android-App.",
-          "Sicherheit: Die KI-Notizwerkzeuge haben keine Berechtigungsverwaltung, ein Assistent könnte Notizen löschen oder umsortieren."
+          "KI: optional und standardmäßig aus, mit lokalen Anbietern (Ollama, LM Studio), Cloud- und Abo-Anbietern und einem eingebauten MCP-Server.",
+          "Mobil: seit Version 0.108.0 eine offizielle Android-App; einen offiziellen iPhone-Download fanden wir nicht, dort bleiben Browser oder Drittanbieter-App.",
+          "Sicherheit: KI-Werkzeugaufrufe können eine Freigabe verlangen, doch der Modus „Nicht fragen“ und externe MCP-Assistenten werden von Trilium nicht gebremst."
         ],
         "callouts": [
           {
             "type": "note",
-            "text": "Diese Rezension stützt sich auf triliumnotes.org, die Dokumentation, die GitHub-Releases und Repository-Daten, geprüft am 3. November 2026. PromptQuorum hat die App weder installiert noch ausgeführt oder gemessen; Geschwindigkeit, Stabilität und Antwortqualität werden daher nicht bewertet."
+            "text": "Diese Rezension stützt sich auf triliumnotes.org, die Dokumentation, die GitHub-Releases, Sicherheitshinweise und Repository-Daten. PromptQuorum hat die App weder installiert noch ausgeführt oder gemessen; Geschwindigkeit, Stabilität und Antwortqualität werden daher nicht bewertet."
           }
         ]
       },
@@ -612,14 +653,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Was ist Trilium Notes?",
         "content": [
           "**Trilium Notes ist eine Notiz-App um einen Baum aus Notizen, in dem eine Notiz in mehreren Zweigen des Baums stehen kann.** Die Betreuer sind Elian Doran und die Community, aufbauend auf der früheren Arbeit von zadam, dem die Website die Jahre 2017 bis 2024 zuschreibt; das aktuelle Repository ist TriliumNext/Trilium.",
-          "Die Website nennt Notiztypen für Text, Markdown, Code, Tabellenkalkulationen, Canvas, Mermaid-Diagramme, Mind-Maps und Dateien, dazu Kalender-, Tabellen-, Kanban-, Geomap-, Präsentations- und Dashboard-Ansichten, Labels und Relationen, Notizversionen, einen Web-Clipper und eine REST-API. Skripte nutzen JavaScript im Frontend und Backend."
+          "Die Website nennt Notiztypen für Text, Markdown, Code, Tabellenkalkulationen, Canvas, Mermaid-Diagramme, Mind-Maps und Dateien, dazu Kalender-, Tabellen-, Kanban-, Geomap-, Präsentations- und Dashboard-Ansichten, Labels und Relationen, Notizversionen, einen Web-Clipper und eine REST-API. Skripte nutzen JavaScript im Frontend und Backend.",
+          "Die letzten Releases haben viel geändert. Version 0.107.0 machte Textnotizen zu einem Blockeditor mit eingebetteten und zitierten Notizen und führte Freigabeabfragen für KI-Werkzeugaufrufe ein; Version 0.108.0 brachte Handschrift-Notizen (Beta), ein Tablet-Layout, einen Vim-Modus, einklappbare Überschriften und die erste stabile Android-App."
         ]
       },
       "getIt": {
         "id": "get-it",
         "title": "Bezugsquelle",
         "content": [
-          "**Trilium Notes ist für Mac, Windows und Linux kostenlos herunterladbar, und dasselbe Projekt läuft auch als Server, den Sie selbst hosten; die Installer liegen auf GitHub Releases.**"
+          "**Trilium Notes ist für Mac, Windows, Linux und Android kostenlos herunterladbar, und dasselbe Projekt läuft auch als Server, den Sie selbst hosten; die Installer liegen auf GitHub Releases.**"
         ],
         "columns": [
           "Option",
@@ -636,7 +678,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Option": "Linux",
-            "Bezug": "[Trilium Notes auf GitHub Releases](https://github.com/TriliumNext/Trilium/releases/latest), x64- oder ARM64-AppImage, .deb, .rpm oder Flatpak"
+            "Bezug": "[Trilium Notes auf GitHub Releases](https://github.com/TriliumNext/Trilium/releases/latest), x64- oder ARM64-AppImage, .deb, .rpm oder .zip; auch auf [Flathub](https://flathub.org/en/apps/org.triliumnotes.Trilium)"
           },
           {
             "Option": "Server (Docker)",
@@ -647,8 +689,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Bezug": "Hosting durch [PikaPods](https://www.pikapods.com/pods?run=trilium-next); noch keine offizielle Cloud-Version"
           },
           {
-            "Option": "Handy",
-            "Bezug": "Keine offizielle App; Server im Browser oder als PWA. Inoffiziell: TriliumDroid (Android)"
+            "Option": "Android",
+            "Bezug": "[Google Play](https://play.google.com/store/apps/details?id=org.triliumnotes.trilium) oder APK von GitHub Releases"
+          },
+          {
+            "Option": "iPhone",
+            "Bezug": "Kein offizieller Download gefunden; Browser, PWA oder das Drittanbieter-[Trinote](https://apps.apple.com/us/app/trinote/id6761228249)"
           },
           {
             "Option": "Preis",
@@ -667,7 +713,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Bezug": "[GitHub, AGPL-3.0](https://github.com/TriliumNext/Trilium)"
           }
         ],
-        "note": "Geprüfte Version: 0.106.1 (23. Oktober 2026). Dieses Release ist ein Sicherheitsupdate für die Server- und Docker-Images, wer den Server betreibt, sollte es also einspielen. Die Docker-Dokumentation rät vom Tag `latest` ab, weil es Sie auf eine neue Nebenversion heben und die Synchronisierung stören kann; legen Sie stattdessen ein Versions-Tag fest."
+        "note": "Geprüfte Version: 0.108.1 (11. Dezember 2026), ein Wartungsrelease mit zwei Sicherheitskorrekturen. Unterschiedliche Versionen synchronisieren eventuell nicht, aktualisieren Sie also Server und Clients gemeinsam. Die Docker-Dokumentation rät vom Tag `latest` ab, weil es Sie auf eine neue Nebenversion heben kann; legen Sie ein Versions-Tag fest."
       },
       "requirements": {
         "id": "requirements",
@@ -698,7 +744,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Was die Quellen sagen": "Keines; der Hersteller gibt an, dass es keine Konten gibt"
           }
         ],
-        "note": "Der Standard-Docker-Container braucht laut Dokumentation Root-Rechte; ein Rootless-Image existiert. Wer den Server ins offene Internet stellt, braucht die in der Dokumentation beschriebenen HTTPS- und Authentifizierungseinstellungen."
+        "note": "Der Docker-Container startet als Root und führt Trilium dann als unprivilegierten Nutzer aus; seit 0.107.0 kann er auch ganz ohne Root laufen. Wer den Server ins offene Internet stellt, braucht die in der Dokumentation beschriebenen HTTPS- und Anmeldeeinstellungen."
       },
       "gettingStarted": {
         "id": "getting-started",
@@ -713,7 +759,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "title": "Version festlegen",
-            "whyItMatters": "Nutzen Sie bei Docker ein bestimmtes Versions-Tag statt latest, damit ein automatisches Upgrade den Sync nicht stört."
+            "whyItMatters": "Nutzen Sie bei Docker ein bestimmtes Versions-Tag statt latest, und halten Sie Server sowie alle Desktop- und Mobil-Clients auf Versionen, die miteinander synchronisieren."
           },
           {
             "title": "Bei Serverbetrieb synchronisieren",
@@ -721,7 +767,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "title": "KI nur bei Bedarf aktivieren",
-            "whyItMatters": "Die KI-Integration tut nichts, bis Sie sie aktivieren und einen Anbieter einrichten; wählen Sie Ollama oder LM Studio, damit die Notizen auf Ihrem Rechner bleiben."
+            "whyItMatters": "Die KI-Integration tut nichts, bis Sie sie aktivieren und einen Anbieter einrichten; mit Ollama oder LM Studio bleiben die Notizen auf Ihrem Rechner. Prüfen Sie den Berechtigungsmodus im Menü „Tools“."
           }
         ]
       },
@@ -736,7 +782,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Suche.** Unscharfe Titelsuche und Volltextsuche, einschließlich OCR-Text aus Bildern und PDFs.",
           "**Geschützte Notizen.** Ausgewählte Notizen lassen sich verschlüsseln; alles andere wird standardmäßig unverschlüsselt gespeichert.",
           "**Veröffentlichen und Zugriff.** Ein Notizzweig lässt sich als schreibgeschützte Website veröffentlichen (nur Server), mit TOTP-Mehrfaktoranmeldung und OpenID Connect.",
-          "**KI-Chat und Werkzeuge.** Chat mit Ihren Notizen, ein Assistent, der über eingebaute Notizwerkzeuge suchen und bearbeiten kann, und ein MCP-Server für externe Agenten."
+          "**KI-Chat und Werkzeuge.** Chat mit Ihren Notizen, ein Assistent, der über eingebaute Notizwerkzeuge mit Freigabeabfragen suchen und bearbeiten kann, und ein MCP-Server für externe Agenten.",
+          "**Import und Handschrift.** Importe aus OneNote, Notion, Evernote, Google Keep, Obsidian und anderen Apps; Handschrift-Notizen sind noch Beta."
         ],
         "note": "Die KI-Datenschutzseite sagt, ein lokales Modell kommt mit Werkzeugaufrufen möglicherweise weniger zuverlässig zurecht als ein Cloud-Modell; Leistungszahlen nennen die Quellen nicht."
       },
@@ -744,13 +791,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "privacy",
         "title": "Datenfluss und Datenschutz",
         "content": [
-          "**Ihre Notizen liegen in einer lokalen SQLite-Datenbank, unverschlüsselt, sofern Sie eine Notiz nicht als geschützt markieren; geschützte Notizen nutzen AES-128-CBC.** Bei ausgeschalteter KI sendet die KI-Funktion nichts irgendwohin. Laut Dokumentation bestimmt der gewählte Anbieter, wohin Ihre Notizen gehen. Die Datenschutzerklärung besagt, dass Trilium Notes keine Daten Ihrer Installation erhebt oder sendet und weder Analyse noch Telemetrie enthält; die App fragt regelmäßig die GitHub-Releases-Seite ab, um nach einer neueren stabilen Version zu suchen, und lädt bei Bedarf Rechtschreibwörterbücher herunter.",
-          "Bei einem Cloud-Anbieter (Anthropic, OpenAI, Google, DeepSeek oder einem eigenen OpenAI-kompatiblen Endpunkt) gehen die freigegebenen Notizinhalte an diesen Anbieter; bei Ollama oder LM Studio bleibt laut KI-Datenschutzseite jede Nachricht auf dem Rechner, auf dem das Modell läuft. Die Websuche sendet, sofern aktiviert, die Suchbegriffe des Modells an die eigene Suchinfrastruktur des Anbieters. Anhänge werden ohne Vorverarbeitung wie OCR an den Anbieter gesendet. Die Notizwerkzeuge haben keine Berechtigungsverwaltung, ein Modell könnte also Notizen löschen oder den Baum unübersichtlich machen; gelöschte Notizen lassen sich wiederherstellen und Änderungen erzeugen Versionen, doch Änderungen an Attributen haben keinen Verlauf. Der eingebaute MCP-Server ist standardmäßig aus; wenn aktiviert, gewährt ein ETAPI-Token denselben vollen Lese- und Schreibzugriff auf Ihre Notizen wie die REST-API."
+          "**Ihre Notizen liegen in einer SQLite-Datenbank, unverschlüsselt, sofern Sie eine Notiz nicht als geschützt markieren; geschützte Notizen nutzen AES-128-CBC.** Laut Datenschutzerklärung erhebt Trilium Notes keine Daten Ihrer Installation und enthält weder Analyse noch Telemetrie oder Absturzberichte. Desktop- und Server-Version fragen regelmäßig bei GitHub nach einer neueren stabilen Version, was sich abschalten lässt, und die Desktop-App lädt bei Bedarf Rechtschreibwörterbücher. Sync, Geokarten, Web-Ansichten und KI kontaktieren andere Dienste, wenn Sie sie nutzen.",
+          "Die KI sendet nichts, bis Sie eine Nachricht senden, abgesehen vom API-Schlüssel beim Abruf der Modellliste eines Anbieters. Bei Cloud- oder Abo-Anbietern gehen die freigegebenen Notizinhalte an diesen Anbieter; bei Ollama oder LM Studio verlässt laut KI-Datenschutzseite nichts den Rechner, auf dem das Modell läuft. Vor einem Werkzeugaufruf kann der Chat um Erlaubnis bitten: Start ist der Modus „Vor Änderungen fragen“, in dem Lesen und Suchen ohne Rückfrage laufen, „Nicht fragen“ lässt auch Änderungen durch. Das Label #excludeFromLlm verbirgt eine Notiz vor den KI-Werkzeugen und dem MCP-Server; geschützte Notizen werden bei entsperrter Sitzung wie jede andere behandelt. Der MCP-Server ist standardmäßig aus; aktiviert gewährt ein ETAPI-Token vollen Lese- und Schreibzugriff, und Trilium fragt bei Aufrufen des externen Assistenten nicht nach.",
+          "Ist die Websuche aktiv, gehen die Suchbegriffe des Modells an die Suche des Modellanbieters oder an den von Ihnen hinzugefügten Suchdienst. Angehängte Dateien gehen ohne Vorverarbeitung wie OCR an den Anbieter. Gelöschte Notizen lassen sich wiederherstellen und Änderungen erzeugen Versionen, doch Attributänderungen haben keinen Verlauf."
         ],
         "callouts": [
           {
             "type": "note",
-            "text": "Das sind Aussagen des Herstellers, keine Prüfergebnisse, und PromptQuorum hat den Netzwerkverkehr nicht untersucht. Die Datenschutzerklärung nennt keinen Betreiber, keine Kontaktadresse und kein Datum der letzten Aktualisierung."
+            "text": "Das sind Aussagen des Herstellers, keine Prüfergebnisse, und PromptQuorum hat den Netzwerkverkehr nicht untersucht. Die Datenschutzerklärung nennt weder Firma noch Person als Betreiber und kein Stand-Datum; Fragen gehen an die GitHub-Issues."
           }
         ]
       },
@@ -769,9 +817,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "**Leistung.** Geschwindigkeit bei großen Datenbanken, Speicherverbrauch und die Qualität lokaler Modellantworten sind ungetestet.",
           "**Datenschutzaussagen.** Die Erklärung und die KI-Datenschutzseite sind Angaben des Herstellers; Netzwerkverkehr, Linkvorschauen und der Web-Clipper wurden nicht untersucht.",
-          "**Mobil.** Es gibt keine offizielle Handy-App, und die inoffizielle Android-App wurde nicht untersucht.",
+          "**Mobil.** Die Android-App wurde nicht getestet, und einen offiziellen iPhone-Download fanden wir nicht.",
           "**Anforderungen.** Für die Desktop-App sind keine Mindestwerte zu Betriebssystem, RAM oder Speicherplatz veröffentlicht.",
-          "**Grenzen der KI-Sicherheit.** Laut Dokumentation gibt es keine Berechtigungsverwaltung für Notizwerkzeuge, und wie zuverlässig ein Modell innerhalb einer Anfrage bleibt, ist ungetestet."
+          "**Grenzen der KI-Sicherheit.** Freigabeabfragen und Ausschluss-Label sind dokumentiert; wie zuverlässig sie greifen und ob ein Modell innerhalb der Anfrage bleibt, ist ungetestet."
         ]
       },
       "vsAlternatives": {
@@ -788,7 +836,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "App": "[Logseq](/de/power-local-llm/logseq-review)",
             "Plattformen": "Mac, Windows, Linux, iPhone, Android, Web",
-            "Preis / Lizenz": "Gratis / AGPL-3.0",
+            "Preis / Lizenz": "Gratis; bezahlter Sync optional / AGPL-3.0",
             "Hauptunterschied": "Quelloffener Outliner; KI nur über optionalen MCP-Server"
           },
           {
@@ -802,6 +850,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Plattformen": "Mac, Windows, Linux",
             "Preis / Lizenz": "Gratis / AGPL-3.0-or-later",
             "Hauptunterschied": "Markdown-Dateien in einem Git-gestützten Vault"
+          },
+          {
+            "App": "[Joplin](https://joplinapp.org)",
+            "Plattformen": "Mac, Windows, Linux, iPhone, Android",
+            "Preis / Lizenz": "Gratis; bezahlte Cloud optional / Open Source",
+            "Hauptunterschied": "Markdown-Notizen mit Sync und Ende-zu-Ende-Verschlüsselung"
+          },
+          {
+            "App": "[Obsidian](https://obsidian.md)",
+            "Plattformen": "Mac, Windows, Linux, iPhone, Android",
+            "Preis / Lizenz": "Gratis; bezahlter Sync optional / proprietär",
+            "Hauptunterschied": "Lokale Markdown-Dateien mit Links und Plugins"
           }
         ],
         "note": "Prüfen Sie Preis, Lizenz und Plattformen jeder App vor der Entscheidung auf deren eigener Seite."
@@ -812,7 +872,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "faqs": [
           {
             "q": "Gibt es eine offizielle Trilium-Notes-App für iPhone oder Android?",
-            "a": "Nein. Der Server enthält ein mobiles Web-Frontend, das sich als Web-App (PWA) installieren lässt, und die Community pflegt eine inoffizielle Android-App namens TriliumDroid, die laut Website offline funktioniert."
+            "a": "Für Android ja: Version 0.108.0 brachte das erste stabile Release, bei Google Play und als APK auf GitHub. Die App hält eine vollständige Kopie Ihrer Notizen, funktioniert offline und synchronisiert mit einem Server derselben Version. Einen offiziellen iPhone-Download fanden wir nicht; nutzen Sie den Server im Browser oder als Web-App oder einen Drittanbieter-Client wie Trinote."
           },
           {
             "q": "Ist Trilium Notes dasselbe wie das ursprüngliche Trilium von zadam?",
@@ -820,30 +880,48 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Welche KI-Anbieter unterstützt Trilium Notes?",
-            "a": "Anthropic, OpenAI, Google (Gemini) und DeepSeek mit API-Schlüsseln, Claude Code als derzeit einzige in der Dokumentation genannte abonnementbasierte Option, Ollama und LM Studio lokal sowie jeden OpenAI-kompatiblen Endpunkt wie OpenRouter, Groq oder Mistral."
+            "a": "Anthropic, OpenAI, Google Gemini, DeepSeek und OpenRouter mit API-Schlüsseln; die Abo-Optionen Claude Code, GitHub Copilot, Google Antigravity und OpenAI Codex; Ollama und LM Studio lokal; dazu jeden OpenAI-kompatiblen Endpunkt wie Groq oder Mistral."
           },
           {
             "q": "Wie oft erscheint Trilium Notes?",
-            "a": "Die GitHub-Releases zeigen 0.104.1 am 25. Juli, 0.105.0 am 19. August, 0.106.0 am 25. September und 0.106.1 am 23. Oktober 2026, also etwa ein Release pro Monat."
+            "a": "Die GitHub-Releases zeigen 0.106.0 am 25. September, 0.106.1 am 23. Oktober, 0.107.0 am 8. November, 0.108.0 am 29. November und 0.108.1 am 11. Dezember 2026."
+          },
+          {
+            "q": "Ist Trilium Notes sicher?",
+            "a": "Nutzen Sie das aktuelle Release. Das Projekt veröffentlicht Sicherheitshinweise auf GitHub; mehrere Lücken, einige als hoch eingestuft, wurden in 0.107.0 geschlossen, 0.108.1 behebt zwei weitere Probleme mit begrenzter Reichweite. Notizen sind ohne Schutzmarkierung unverschlüsselt, und ein öffentlich erreichbarer Server braucht HTTPS und sichere Anmeldung. PromptQuorum hat die App nicht geprüft."
+          },
+          {
+            "q": "Welche Alternativen zu Trilium Notes gibt es?",
+            "a": "Joplin, wenn Sie Mobil-Apps und Ende-zu-Ende-verschlüsselten Sync wollen, Obsidian für lokale Markdown-Dateien (nicht Open Source), Logseq als quelloffenen Outliner, SiYuan für Blockverweise und Tolaria für Markdown-Dateien in einem Git-Vault."
+          },
+          {
+            "q": "Wie beginnt man mit Trilium Notes?",
+            "a": "Laden Sie die Desktop-App von GitHub Releases, oder betreiben Sie den Server per Docker, wenn Sie Browserzugriff und Sync wollen. Legen Sie Notizen im Baum an; die KI schalten Sie in den Optionen nur bei Bedarf ein."
+          },
+          {
+            "q": "Kann Trilium Notes Notizen aus anderen Apps importieren?",
+            "a": "Laut Projekt ja: aus OneNote, Notion, Evernote, Google Keep, Obsidian und weiteren Apps, dazu Markdown-Import und -Export. Wie vollständig die Importe sind, hat PromptQuorum nicht getestet."
           }
         ]
       },
       "verdict": {
         "id": "verdict",
         "title": "Fazit",
-        "content": "Trilium Notes bietet eine kostenlose, baumbasierte Wissensdatenbank unter AGPL-3.0 für Mac, Windows, Linux und den eigenen Server, mit optionaler KI über Ollama, LM Studio oder Cloud-Anbieter, und veröffentlicht etwa ein Release pro Monat. Dagegen nennt die Datenschutzerklärung keinen Betreiber und keinen Kontakt, es gibt keine offizielle Handy-App, die KI-Notizwerkzeuge haben keine Berechtigungsverwaltung, und Geschwindigkeit sowie Antwortqualität sind ungetestet. Die App passt zu Selbst-Hostern und Notizen-Schreibern, die Bäume und Relationen mögen und die KI ausgeschaltet lassen oder auf ein lokales Modell richten; wer geprüfte Datenschutzangaben braucht, sollte die Dokumentation als Aussage, nicht als Beweis lesen."
+        "content": "Trilium Notes bietet eine kostenlose, baumbasierte Wissensdatenbank unter AGPL-3.0 für Mac, Windows, Linux, Android und den eigenen Server, mit optionaler KI über Ollama, LM Studio oder Cloud-Anbieter, und hat seit September mehrere Releases veröffentlicht. Dagegen nennt die Datenschutzerklärung keinen Betreiber, wir fanden keine offizielle iPhone-App, der KI-Zugriff auf Ihre Notizen verlangt Sorgfalt beim Berechtigungsmodus, und Geschwindigkeit und Antwortqualität sind ungetestet. Die App passt zu Selbst-Hostern und Notizen-Schreibern, die Bäume und Relationen mögen und die KI ausgeschaltet lassen oder auf ein lokales Modell richten; wer geprüfte Datenschutzangaben braucht, sollte die Dokumentation als Aussage, nicht als Beweis lesen."
       },
       "sources": {
         "id": "sources",
         "title": "Quellen",
         "items": [
-          "[Trilium-Notes-Website](https://triliumnotes.org) — Funktionen, Plattformen, Lizenz und KI-Überblick, geprüft am 3. November 2026.",
-          "[Trilium-Notes-KI-Dokumentation](https://docs.triliumnotes.org/user-guide/llm) — Anbieter, MCP-Server und Warnhinweise, geprüft am 3. November 2026.",
-          "[Trilium-Notes-Datenschutzerklärung](https://docs.triliumnotes.org/user-guide/misc/privacy-policy) — Datenerhebung, Telemetrie und Update-Prüfungen, geprüft am 3. November 2026.",
-          "[Trilium-Notes-KI-Datenschutzseite](https://docs.triliumnotes.org/user-guide/llm/Privacy) — gesendete Daten je Anbietertyp, Websuche und MCP, geprüft am 3. November 2026.",
-          "[Trilium-Notes-Server-Dokumentation](https://docs.triliumnotes.org/user-guide/setup/server) — Installationsoptionen und Konfiguration, geprüft am 3. November 2026.",
-          "[Trilium-Notes-Docker-Dokumentation](https://docs.triliumnotes.org/user-guide/setup/server/installation/docker) — Image, Port und Warnhinweise, geprüft am 3. November 2026.",
-          "[Trilium Notes auf GitHub](https://github.com/TriliumNext/Trilium) — Releases, Dateien und Lizenz, geprüft am 3. November 2026."
+          "[Trilium-Notes-Website](https://triliumnotes.org) — Funktionen, Plattformen, Lizenz und KI-Überblick.",
+          "[Trilium-Notes-KI-Dokumentation](https://docs.triliumnotes.org/user-guide/llm) — Anbieter, MCP-Server und Warnhinweise.",
+          "[Trilium-Notes-Datenschutzerklärung](https://docs.triliumnotes.org/user-guide/misc/privacy-policy) — Datenerhebung, Telemetrie und Update-Prüfungen.",
+          "[Trilium-Notes-KI-Datenschutzseite](https://docs.triliumnotes.org/user-guide/llm/Privacy) — gesendete Daten je Anbietertyp, Websuche und MCP.",
+          "[Trilium-Notes-Server-Dokumentation](https://docs.triliumnotes.org/user-guide/setup/server) — Installationsoptionen und Konfiguration.",
+          "[Trilium-Notes-Docker-Dokumentation](https://docs.triliumnotes.org/user-guide/setup/server/installation/docker) — Image, Port und Warnhinweise.",
+          "[Trilium Notes auf GitHub](https://github.com/TriliumNext/Trilium) — Releases, Dateien und Lizenz.",
+          "[Trilium-Notes-Releases](https://github.com/TriliumNext/Trilium/releases) — Versionsdaten und Release-Notizen.",
+          "[Trilium-Notes-Sicherheitshinweise](https://github.com/TriliumNext/Trilium/security/advisories) — veröffentlichte Lücken und korrigierte Versionen."
         ]
       },
       "relatedReading": {
@@ -862,7 +940,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-11-03",
-    "dateModified": "2026-11-03",
+    "dateModified": "2026-12-13",
     "next_refresh_due": "2027-05-03",
     "theme": "Productivity & Knowledge Tools",
     "heroImage": "/images/trilium-notes-review-hero-es.webp",
@@ -872,7 +950,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "metaDescription": "Reseña de Trilium Notes: notas jerárquicas gratis (AGPL-3.0) para Mac, Windows, Linux y tu servidor, con IA opcional vía Ollama, LM Studio o nube.",
     "twitterDescription": "Reseña de Trilium Notes: notas de código abierto gratis en tu escritorio o en tu servidor, con IA opcional mediante Ollama, LM Studio o proveedores en la nube. Qué confirman las fuentes y qué no.",
     "audience": "Personas que toman notas y que autoalojan servicios y quieren saber cuánto cuesta Trilium Notes, cómo se instala, a qué puede acceder su IA opcional y qué afirmaciones dejan abiertas las fuentes.",
-    "readTime": "6 min de lectura",
+    "readTime": "8 min de lectura",
     "educationalLevel": "Beginner",
     "affiliateDisclosure": false,
     "primaryTerm": "reseña de Trilium Notes",
@@ -883,7 +961,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "app de notas autoalojada",
       "base de conocimiento de código abierto",
       "trilium ia chat",
-      "trilium notes docker"
+      "trilium notes docker",
+      "trilium notes android",
+      "logseq vs trilium"
     ],
     "current_models_mentioned": [
       "Claude",
@@ -896,17 +976,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Windows PC",
       "Linux PC"
     ],
-    "leadAnswerBlock": "**Trilium Notes (versión 0.106.1, publicada el 23 de octubre de 2026) es una app de notas y base de conocimiento personal gratuita y con licencia AGPL-3.0 para Mac, Windows, Linux y un servidor autoalojado, con un asistente de IA opcional que permanece apagado hasta que lo activas.** La advertencia decisiva es que la IA puede leer y editar tus notas sin una capa de permisos, así que el proveedor que elijas decide adónde van tus notas.",
+    "leadAnswerBlock": "**Trilium Notes (versión 0.108.1, publicada el 11 de diciembre de 2026) es una app de notas y base de conocimiento personal gratuita y con licencia AGPL-3.0 para Mac, Windows, Linux, Android y un servidor autoalojado, con un asistente de IA opcional que está desactivado hasta que lo enciendes.** La salvedad decisiva: la IA trabaja con tus notas reales. El proveedor que elijas decide adónde va su contenido y el modo de permisos decide qué se ejecuta sin preguntarte.",
     "quickAnswerTop": {
       "es": {
         "question": "¿Trilium Notes puede usar un modelo local como Ollama?",
-        "answer": "Sí, según la documentación: una vez activada la integración de IA, Ollama y LM Studio son proveedores compatibles, y un proveedor local mantiene cada mensaje en el equipo que ejecuta el modelo. La integración no hace nada hasta que la activas y configuras un proveedor.",
+        "answer": "Sí, según la documentación: una vez activada la integración de IA, Ollama y LM Studio son proveedores compatibles y nada sale del equipo que ejecuta el modelo. La integración no hace nada hasta que la activas y configuras un proveedor.",
         "bullets": [
-          "Cualquier endpoint compatible con OpenAI puede añadirse como proveedor personalizado, por ejemplo OpenRouter, Groq o Mistral.",
-          "Un servidor MCP integrado, desactivado por defecto, permite que un agente externo, como Claude Code, trabaje con tu base de datos mediante un token de ETAPI.",
-          "La búsqueda web y el acceso a las notas están activados por defecto en cada chat una vez habilitada la IA, y se pueden desactivar en el selector de modelo; la búsqueda web envía los términos de búsqueda del modelo a la infraestructura de búsqueda del propio proveedor."
+          "Puedes añadir como proveedor propio cualquier endpoint compatible con OpenAI, como Groq, Mistral o Together.",
+          "Por defecto el chat pregunta antes de que la IA cambie una nota; las lecturas se ejecutan solas salvo que elijas preguntar siempre.",
+          "Los modelos de Ollama y LM Studio no tienen búsqueda web integrada; si añades un buscador como SearXNG, este recibe los términos."
         ],
-        "updatedDate": "2026-11"
+        "updatedDate": "2026-12"
       }
     },
     "toc": [
@@ -983,16 +1063,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Mantenimiento: la versión 0.106.1 se publicó el 23 de octubre de 2026 y el repositorio se actualizó el 3 de noviembre de 2026, así que no se aplica ninguna advertencia de proyecto abandonado.",
-          "Coste: gratis, sin planes de pago, cuentas ni funciones bloqueadas, según el creador.",
-          "IA: opcional y desactivada por defecto, con proveedores locales (Ollama, LM Studio), proveedores en la nube y un servidor MCP integrado.",
-          "Móvil: no hay app oficial para teléfono; el servidor ofrece navegador y una app web instalable, y existe una app no oficial para Android.",
-          "Seguridad: las herramientas de notas de la IA no tienen gestión de permisos, así que un asistente podría borrar o reordenar notas."
+          "Mantenimiento: la versión 0.108.1 se publicó el 11 de diciembre de 2026 y el repositorio se actualizó el 12 de diciembre de 2026, así que no se aplica ninguna advertencia de proyecto abandonado.",
+          "Coste: gratis, sin planes de pago, cuentas ni funciones bloqueadas según el creador.",
+          "IA: opcional y desactivada por defecto, con proveedores locales (Ollama, LM Studio), en la nube y por suscripción, y un servidor MCP integrado.",
+          "Móvil: app oficial para Android desde la versión 0.108.0; no encontramos descarga oficial para iPhone, donde queda el navegador o una app de terceros.",
+          "Seguridad: las herramientas de IA pueden pedir aprobación, pero Trilium no frena el modo de no preguntar ni a los asistentes externos por MCP."
         ],
         "callouts": [
           {
             "type": "note",
-            "text": "Esta reseña se basa en triliumnotes.org, la documentación, las versiones de GitHub y los datos del repositorio, consultados el 3 de noviembre de 2026. PromptQuorum no ha instalado, ejecutado ni medido la app, así que no se evalúan la velocidad, la estabilidad ni la calidad de las respuestas."
+            "text": "Esta reseña se basa en triliumnotes.org, la documentación, las versiones de GitHub, los avisos de seguridad y los datos del repositorio. PromptQuorum no ha instalado, ejecutado ni medido la app, así que no evalúa velocidad, estabilidad ni calidad de las respuestas."
           }
         ]
       },
@@ -1001,14 +1081,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "¿Qué es Trilium Notes?",
         "content": [
           "**Trilium Notes es una app de notas construida en torno a un árbol de notas, donde una misma nota puede colocarse en varias ramas del árbol.** Los mantenedores son Elian Doran y la comunidad, que continúan el trabajo anterior de zadam, a quien el sitio atribuye los años 2017 a 2024; el repositorio actual es TriliumNext/Trilium.",
-          "El sitio enumera tipos de nota para texto, Markdown, código, hojas de cálculo, lienzo, diagramas Mermaid, mapas mentales y archivos, además de vistas de calendario, tabla, Kanban, mapa geográfico, presentación y panel, etiquetas y relaciones, revisiones de notas, un web clipper y una API REST. Los scripts usan JavaScript de frontend y de backend."
+          "El sitio enumera tipos de nota para texto, Markdown, código, hojas de cálculo, lienzo, diagramas Mermaid, mapas mentales y archivos, además de vistas de calendario, tabla, Kanban, mapa geográfico, presentación y panel, etiquetas y relaciones, revisiones de notas, un web clipper y una API REST. Los scripts usan JavaScript de frontend y de backend.",
+          "Las últimas versiones cambiaron mucho. La 0.107.0 convirtió las notas de texto en un editor de bloques con notas incrustadas y citadas, y añadió la aprobación de llamadas de la IA; la 0.108.0 sumó notas manuscritas (beta), diseño para tablet, modo Vim, encabezados plegables y la primera app estable para Android."
         ]
       },
       "getIt": {
         "id": "get-it",
         "title": "Cómo conseguirla",
         "content": [
-          "**Trilium Notes se descarga gratis para Mac, Windows y Linux, y el mismo proyecto también funciona como servidor que alojas tú; los instaladores están en GitHub Releases.**"
+          "**Trilium Notes se descarga gratis para Mac, Windows, Linux y Android, y el mismo proyecto funciona además como servidor que alojas tú; los instaladores están en GitHub Releases.**"
         ],
         "columns": [
           "Opción",
@@ -1025,7 +1106,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Opción": "Linux",
-            "Cómo conseguirla": "[Trilium Notes en GitHub Releases](https://github.com/TriliumNext/Trilium/releases/latest), AppImage, .deb, .rpm o Flatpak para x64 o ARM64"
+            "Cómo conseguirla": "[Trilium Notes en GitHub Releases](https://github.com/TriliumNext/Trilium/releases/latest), AppImage, .deb, .rpm o .zip para x64 o ARM64; también en [Flathub](https://flathub.org/en/apps/org.triliumnotes.Trilium)"
           },
           {
             "Opción": "Servidor (Docker)",
@@ -1036,8 +1117,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Cómo conseguirla": "Alojamiento de terceros en [PikaPods](https://www.pikapods.com/pods?run=trilium-next); aún no hay nube oficial"
           },
           {
-            "Opción": "Teléfono",
-            "Cómo conseguirla": "Sin app oficial; usa el servidor en el navegador o como PWA. No oficial: TriliumDroid (Android)"
+            "Opción": "Android",
+            "Cómo conseguirla": "[Google Play](https://play.google.com/store/apps/details?id=org.triliumnotes.trilium) o APK desde GitHub Releases"
+          },
+          {
+            "Opción": "iPhone",
+            "Cómo conseguirla": "Sin descarga oficial hallada; navegador, PWA o [Trinote](https://apps.apple.com/us/app/trinote/id6761228249), de terceros"
           },
           {
             "Opción": "Precio",
@@ -1056,7 +1141,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Cómo conseguirla": "[GitHub, AGPL-3.0](https://github.com/TriliumNext/Trilium)"
           }
         ],
-        "note": "Versión revisada: 0.106.1 (23 de octubre de 2026). Esa versión es una actualización de seguridad para el servidor y las imágenes de Docker, así que quien ejecute el servidor debería usarla. La documentación de Docker desaconseja la etiqueta `latest` porque puede llevarte a una nueva versión menor y alterar la sincronización; fija una etiqueta de versión concreta."
+        "note": "Versión revisada: 0.108.1 (11 de diciembre de 2026), una versión de mantenimiento con dos correcciones de seguridad. Las versiones distintas pueden no sincronizar, así que actualiza servidor y clientes a la vez. La documentación de Docker desaconseja la etiqueta `latest` porque puede saltar de versión menor; fija una etiqueta."
       },
       "requirements": {
         "id": "requirements",
@@ -1087,7 +1172,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Qué dicen las fuentes": "Ninguna; el creador afirma que no hay cuentas"
           }
         ],
-        "note": "Según la documentación, el contenedor Docker estándar necesita privilegios de root; existe una imagen sin root. Exponer el servidor a internet exige los ajustes de HTTPS y autenticación que describe la documentación."
+        "note": "El contenedor Docker arranca como root y después ejecuta Trilium como usuario sin privilegios; desde la 0.107.0 también puede funcionar sin root. Exponer el servidor a internet exige los ajustes de HTTPS y autenticación de la documentación."
       },
       "gettingStarted": {
         "id": "getting-started",
@@ -1102,7 +1187,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "title": "Fija una versión",
-            "whyItMatters": "En Docker, usa una etiqueta de versión concreta en lugar de latest para que una actualización automática no rompa la sincronización."
+            "whyItMatters": "Con Docker, usa una etiqueta de versión concreta en lugar de latest y mantén el servidor y todos los clientes de escritorio y móvil en versiones que sincronicen entre sí."
           },
           {
             "title": "Sincroniza si usas un servidor",
@@ -1110,7 +1195,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "title": "Activa la IA solo si la quieres",
-            "whyItMatters": "La integración de IA no hace nada hasta que la activas y configuras un proveedor; elige Ollama o LM Studio para que las notas se queden en tu equipo."
+            "whyItMatters": "La integración de IA no hace nada hasta que la activas y configuras un proveedor; con Ollama o LM Studio las notas se quedan en tu equipo. Revisa el modo de permisos en el menú de herramientas."
           }
         ]
       },
@@ -1125,7 +1210,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Búsqueda.** Búsqueda aproximada por título y búsqueda de texto completo, incluido el texto OCR de imágenes y PDF.",
           "**Notas protegidas.** Se pueden cifrar notas concretas; todo lo demás se guarda sin cifrar por defecto.",
           "**Publicación y acceso.** Un subárbol de notas puede publicarse como sitio web de solo lectura (solo con servidor), con inicio de sesión multifactor TOTP y OpenID Connect.",
-          "**Chat de IA y herramientas.** Chat con tus notas, un asistente que puede buscar y editar mediante herramientas de notas integradas y un servidor MCP para agentes externos."
+          "**Chat y herramientas de IA.** Conversar con tus notas, un asistente que busca y edita mediante herramientas con solicitud de aprobación y un servidor MCP para agentes externos.",
+          "**Importación y escritura a mano.** Importa desde OneNote, Notion, Evernote, Google Keep, Obsidian y otras apps; las notas manuscritas están en beta."
         ],
         "note": "La página de privacidad de la IA indica que un modelo local puede gestionar las llamadas a herramientas con menos fiabilidad que un modelo en la nube; las fuentes no dan cifras de rendimiento."
       },
@@ -1133,13 +1219,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "privacy",
         "title": "Flujo de datos y privacidad",
         "content": [
-          "**Tus notas se guardan en una base de datos SQLite local, sin cifrar salvo que marques una nota como protegida; las notas protegidas usan AES-128-CBC.** Con la IA apagada, la función de IA no envía nada a ningún sitio. La documentación indica que el proveedor que elijas determina adónde van tus notas. La política de privacidad dice que Trilium Notes no recopila ni envía datos de tu instalación y que no tiene analítica ni telemetría; la app consulta periódicamente la página de versiones de GitHub para comprobar si hay una versión estable más reciente y descarga diccionarios de corrección ortográfica cuando hacen falta.",
-          "Con un proveedor en la nube (Anthropic, OpenAI, Google, DeepSeek o un endpoint personalizado compatible con OpenAI), el contenido de las notas que expongas va a ese proveedor; con Ollama o LM Studio la página de privacidad de la IA dice que cada mensaje se queda en el equipo que ejecuta el modelo. La búsqueda web, cuando está activada, envía los términos de búsqueda del modelo a la infraestructura de búsqueda del propio proveedor. Los adjuntos se envían al proveedor sin preprocesar, por ejemplo sin OCR. Las herramientas de notas no tienen gestión de permisos, así que un modelo podría borrar notas o desordenar tu árbol; las notas borradas se pueden restaurar y las ediciones crean revisiones, pero los cambios de atributos no tienen historial. El servidor MCP integrado está desactivado por defecto; cuando se activa, un token de ETAPI da el mismo acceso completo de lectura y escritura a tus notas que la API REST."
+          "**Tus notas se guardan en una base de datos SQLite, sin cifrar salvo que marques una nota como protegida; las protegidas usan AES-128-CBC.** La política de privacidad dice que Trilium Notes no recopila datos de tu instalación y no tiene analítica, telemetría ni informes de fallos. Las versiones de escritorio y servidor preguntan periódicamente a GitHub si hay una versión estable nueva, algo que puedes desactivar, y la de escritorio descarga diccionarios cuando hacen falta. La sincronización, los mapas, las vistas web y la IA contactan otros servicios cuando los usas.",
+          "La IA no envía nada hasta que mandas un mensaje, salvo tu clave de API al consultar la lista de modelos de un proveedor. Con un proveedor en la nube o por suscripción, el contenido que expongas llega a ese proveedor; con Ollama o LM Studio, la página de privacidad de la IA dice que nada sale del equipo que ejecuta el modelo. Antes de ejecutar una herramienta, el chat puede pedirte permiso: el modo inicial pregunta antes de los cambios y deja leer y buscar sin preguntar, y el modo de no preguntar permite también los cambios. La etiqueta #excludeFromLlm oculta una nota a las herramientas de IA y al servidor MCP, y las notas protegidas se tratan como cualquier otra mientras la sesión protegida esté abierta. El servidor MCP viene desactivado; si lo activas, un token ETAPI da acceso total de lectura y escritura y Trilium no pide aprobar las llamadas del asistente externo.",
+          "Con la búsqueda web activada, los términos del modelo van a la búsqueda de su proveedor o al buscador que hayas añadido. Los adjuntos llegan al proveedor sin preprocesado como OCR. Las notas borradas se pueden recuperar y las ediciones crean revisiones, pero los cambios de atributos no tienen historial."
         ],
         "callouts": [
           {
             "type": "note",
-            "text": "Estas son afirmaciones del creador, no resultados de una auditoría, y PromptQuorum no ha inspeccionado el tráfico de red. La política de privacidad no nombra a ningún responsable, dirección de contacto ni fecha de última actualización."
+            "text": "Son afirmaciones del creador, no resultados de auditoría, y PromptQuorum no ha inspeccionado el tráfico de red. La política de privacidad no nombra empresa ni persona responsable ni fecha de actualización; las consultas van a las incidencias de GitHub."
           }
         ]
       },
@@ -1158,9 +1245,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "**Rendimiento.** La velocidad con bases de datos grandes, el uso de memoria y la calidad de las respuestas con modelos locales no se han probado.",
           "**Declaraciones de privacidad.** La política y la página de privacidad de la IA son declaraciones del creador; no se examinaron el tráfico de red, las vistas previas de enlaces ni el web clipper.",
-          "**Móvil.** No hay app oficial para teléfono, y la app no oficial para Android no se examinó.",
+          "**Móvil.** La app de Android no se probó y no encontramos descarga oficial para iPhone.",
           "**Requisitos.** No se publican cifras mínimas de sistema operativo, RAM ni disco para la app de escritorio.",
-          "**Límites de seguridad de la IA.** La documentación afirma que las herramientas de notas no tienen gestión de permisos, y no se probó con qué fiabilidad un modelo se ciñe a lo que se le pide."
+          "**Límites de seguridad de la IA.** La aprobación y la etiqueta de exclusión están documentadas; no se ha probado con qué fiabilidad funcionan ni si un modelo se ciñe a la petición."
         ]
       },
       "vsAlternatives": {
@@ -1177,7 +1264,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "App": "[Logseq](/es/power-local-llm/logseq-review)",
             "Plataformas": "Mac, Windows, Linux, iPhone, Android, web",
-            "Precio / licencia": "Gratis / AGPL-3.0",
+            "Precio / licencia": "Gratis; sync de pago opcional / AGPL-3.0",
             "Diferencia clave": "Outliner de código abierto; IA solo mediante un servidor MCP opcional"
           },
           {
@@ -1191,6 +1278,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Plataformas": "Mac, Windows, Linux",
             "Precio / licencia": "Gratis / AGPL-3.0-or-later",
             "Diferencia clave": "Archivos Markdown en una bóveda respaldada por Git"
+          },
+          {
+            "App": "[Joplin](https://joplinapp.org)",
+            "Plataformas": "Mac, Windows, Linux, iPhone, Android",
+            "Precio / licencia": "Gratis; nube de pago opcional / código abierto",
+            "Diferencia clave": "Notas Markdown con sync y cifrado de extremo a extremo"
+          },
+          {
+            "App": "[Obsidian](https://obsidian.md)",
+            "Plataformas": "Mac, Windows, Linux, iPhone, Android",
+            "Precio / licencia": "Gratis; sync de pago opcional / propietaria",
+            "Diferencia clave": "Archivos Markdown locales con enlaces y plugins"
           }
         ],
         "note": "Confirma el precio, la licencia y las plataformas actuales de cada app en su propia página antes de elegir."
@@ -1201,7 +1300,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "faqs": [
           {
             "q": "¿Hay una app oficial de Trilium Notes para iPhone o Android?",
-            "a": "No. El servidor incluye un frontend web móvil que puedes instalar como app web (PWA), y la comunidad mantiene una app no oficial para Android llamada TriliumDroid, que según el sitio funciona sin conexión."
+            "a": "Para Android, sí: la versión 0.108.0 trajo la primera edición estable, en Google Play y como APK en GitHub. Guarda una copia completa de tus notas, funciona sin conexión y sincroniza con un servidor de la misma versión. No encontramos descarga oficial para iPhone; usa el servidor en el navegador o como app web, o un cliente de terceros como Trinote."
           },
           {
             "q": "¿Trilium Notes es lo mismo que el Trilium original de zadam?",
@@ -1209,30 +1308,48 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "¿Qué proveedores de IA admite Trilium Notes?",
-            "a": "Anthropic, OpenAI, Google (Gemini) y DeepSeek con claves de API, Claude Code como única opción por suscripción que la documentación menciona por ahora, Ollama y LM Studio en local, y cualquier endpoint compatible con OpenAI, como OpenRouter, Groq o Mistral."
+            "a": "Anthropic, OpenAI, Google Gemini, DeepSeek y OpenRouter con claves de API; las opciones por suscripción Claude Code, GitHub Copilot, Google Antigravity y OpenAI Codex; Ollama y LM Studio en local; y cualquier endpoint compatible con OpenAI como Groq o Mistral."
           },
           {
             "q": "¿Cada cuánto se publica una versión de Trilium Notes?",
-            "a": "Las versiones de GitHub muestran la 0.104.1 el 25 de julio, la 0.105.0 el 19 de agosto, la 0.106.0 el 25 de septiembre y la 0.106.1 el 23 de octubre de 2026, es decir, aproximadamente una al mes."
+            "a": "Las versiones de GitHub muestran la 0.106.0 el 25 de septiembre, la 0.106.1 el 23 de octubre, la 0.107.0 el 8 de noviembre, la 0.108.0 el 29 de noviembre y la 0.108.1 el 11 de diciembre de 2026."
+          },
+          {
+            "q": "¿Es seguro usar Trilium Notes?",
+            "a": "Usa la versión actual. El proyecto publica avisos de seguridad en GitHub; varios fallos, algunos de gravedad alta, se corrigieron en la 0.107.0, y la 0.108.1 arregla otros dos de alcance limitado. Las notas no protegidas no están cifradas y un servidor expuesto necesita HTTPS y un acceso seguro. PromptQuorum no ha auditado la app."
+          },
+          {
+            "q": "¿Qué alternativas hay a Trilium Notes?",
+            "a": "Joplin si quieres apps móviles y sincronización cifrada de extremo a extremo, Obsidian para archivos Markdown locales (no es de código abierto), Logseq como outliner abierto, SiYuan para referencias a bloques y Tolaria para Markdown en un repositorio Git."
+          },
+          {
+            "q": "¿Cómo se empieza a usar Trilium Notes?",
+            "a": "Descarga la app de escritorio desde GitHub Releases o ejecuta el servidor con Docker si quieres acceso por navegador y sincronización. Crea notas en el árbol y activa la IA en las opciones solo si la quieres."
+          },
+          {
+            "q": "¿Puede Trilium Notes importar notas de otras apps?",
+            "a": "Sí, según el proyecto: importa de OneNote, Notion, Evernote, Google Keep, Obsidian y otras apps, y admite importar y exportar Markdown. PromptQuorum no ha probado si las importaciones son completas."
           }
         ]
       },
       "verdict": {
         "id": "verdict",
         "title": "Veredicto",
-        "content": "Trilium Notes ofrece una base de conocimiento en árbol gratuita y con licencia AGPL-3.0 para Mac, Windows, Linux y tu propio servidor, con IA opcional mediante Ollama, LM Studio o proveedores en la nube, y publica aproximadamente una versión al mes. En contra, la política de privacidad no nombra a ningún responsable ni contacto, no hay app oficial para teléfono, las herramientas de notas de la IA no tienen gestión de permisos y la velocidad y la calidad de las respuestas no se han probado. Encaja con quienes autoalojan y con quienes toman notas con árboles y relaciones y mantienen la IA apagada o apuntando a un modelo local; quien necesite afirmaciones de privacidad auditadas debería tratar la documentación como una declaración, no como una prueba."
+        "content": "Trilium Notes ofrece una base de conocimiento en árbol, gratuita y AGPL-3.0, para Mac, Windows, Linux, Android y tu propio servidor, con IA opcional mediante Ollama, LM Studio o proveedores en la nube, y ha publicado varias versiones desde septiembre. En contra: la política de privacidad no nombra responsable, no encontramos app oficial para iPhone, el acceso de la IA a tus notas exige cuidar el modo de permisos y la velocidad y la calidad de las respuestas no se han probado. Encaja con quien autoaloja y prefiere árboles y relaciones, y deja la IA apagada o apuntando a un modelo local; quien necesite privacidad auditada debe leer la documentación como declaración, no como prueba."
       },
       "sources": {
         "id": "sources",
         "title": "Fuentes",
         "items": [
-          "[Sitio web de Trilium Notes](https://triliumnotes.org) — funciones, plataformas, licencia y resumen de IA, consultado el 3 de noviembre de 2026.",
-          "[Documentación de IA de Trilium Notes](https://docs.triliumnotes.org/user-guide/llm) — proveedores, servidor MCP y advertencias, consultado el 3 de noviembre de 2026.",
-          "[Política de privacidad de Trilium Notes](https://docs.triliumnotes.org/user-guide/misc/privacy-policy) — recopilación de datos, telemetría y comprobaciones de actualizaciones, consultado el 3 de noviembre de 2026.",
-          "[Página de privacidad de la IA de Trilium Notes](https://docs.triliumnotes.org/user-guide/llm/Privacy) — datos enviados según el tipo de proveedor, búsqueda web y MCP, consultado el 3 de noviembre de 2026.",
-          "[Documentación del servidor de Trilium Notes](https://docs.triliumnotes.org/user-guide/setup/server) — opciones de instalación y configuración, consultado el 3 de noviembre de 2026.",
-          "[Documentación de Docker de Trilium Notes](https://docs.triliumnotes.org/user-guide/setup/server/installation/docker) — imagen, puerto y advertencias, consultado el 3 de noviembre de 2026.",
-          "[Trilium Notes en GitHub](https://github.com/TriliumNext/Trilium) — versiones, archivos y licencia, consultado el 3 de noviembre de 2026."
+          "[Sitio web de Trilium Notes](https://triliumnotes.org) — funciones, plataformas, licencia y resumen de IA.",
+          "[Documentación de IA de Trilium Notes](https://docs.triliumnotes.org/user-guide/llm) — proveedores, servidor MCP y advertencias.",
+          "[Política de privacidad de Trilium Notes](https://docs.triliumnotes.org/user-guide/misc/privacy-policy) — recopilación de datos, telemetría y comprobaciones de actualizaciones.",
+          "[Página de privacidad de la IA de Trilium Notes](https://docs.triliumnotes.org/user-guide/llm/Privacy) — datos enviados según el tipo de proveedor, búsqueda web y MCP.",
+          "[Documentación del servidor de Trilium Notes](https://docs.triliumnotes.org/user-guide/setup/server) — opciones de instalación y configuración.",
+          "[Documentación de Docker de Trilium Notes](https://docs.triliumnotes.org/user-guide/setup/server/installation/docker) — imagen, puerto y advertencias.",
+          "[Trilium Notes en GitHub](https://github.com/TriliumNext/Trilium) — versiones, archivos y licencia.",
+          "[Versiones de Trilium Notes](https://github.com/TriliumNext/Trilium/releases) — fechas y notas de cada versión.",
+          "[Avisos de seguridad de Trilium Notes](https://github.com/TriliumNext/Trilium/security/advisories) — fallos publicados y versiones corregidas."
         ]
       },
       "relatedReading": {
@@ -1251,7 +1368,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-11-03",
-    "dateModified": "2026-11-03",
+    "dateModified": "2026-12-13",
     "next_refresh_due": "2027-05-03",
     "theme": "Productivity & Knowledge Tools",
     "heroImage": "/images/trilium-notes-review-hero-fr.webp",
@@ -1261,7 +1378,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "metaDescription": "Test de Trilium Notes : notes hiérarchiques gratuites (AGPL-3.0) pour Mac, Windows, Linux et serveur, avec IA facultative via Ollama, LM Studio ou cloud.",
     "twitterDescription": "Test de Trilium Notes : notes open source gratuites sur votre ordinateur ou votre serveur, avec IA facultative via Ollama, LM Studio ou le cloud. Ce que les sources confirment ou non.",
     "audience": "Utilisateurs de notes et auto-hébergeurs qui veulent savoir ce que coûte Trilium Notes, comment l’installer, ce que son IA facultative peut toucher et quelles affirmations les sources laissent ouvertes.",
-    "readTime": "6 min de lecture",
+    "readTime": "8 min de lecture",
     "educationalLevel": "Beginner",
     "affiliateDisclosure": false,
     "primaryTerm": "test Trilium Notes",
@@ -1272,7 +1389,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "appli de notes auto-hébergée",
       "base de connaissances open source",
       "trilium ia chat",
-      "trilium notes docker"
+      "trilium notes docker",
+      "trilium notes android",
+      "trilium mcp"
     ],
     "current_models_mentioned": [
       "Claude",
@@ -1285,17 +1404,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Windows PC",
       "Linux PC"
     ],
-    "leadAnswerBlock": "**Trilium Notes (version 0.106.1, publiée le 23 octobre 2026) est une appli de notes et une base de connaissances personnelle gratuite sous licence AGPL-3.0 pour Mac, Windows, Linux et serveur auto-hébergé, avec un assistant IA facultatif désactivé tant que vous ne l’activez pas.** La réserve décisive : l’IA peut lire et modifier vos notes sans aucune couche d’autorisation, de sorte que le fournisseur choisi détermine où vont vos notes.",
+    "leadAnswerBlock": "**Trilium Notes (version 0.108.1, publiée le 11 décembre 2026) est une appli de notes et une base de connaissances personnelle gratuite sous licence AGPL-3.0 pour Mac, Windows, Linux, Android et un serveur auto-hébergé, avec un assistant IA facultatif désactivé tant que vous ne l’activez pas.** La réserve décisive : l’IA travaille sur vos vraies notes. Le fournisseur choisi détermine où va leur contenu, et le mode d’autorisation ce qui s’exécute sans vous consulter.",
     "quickAnswerTop": {
       "fr": {
         "question": "Trilium Notes peut-il utiliser un modèle local comme Ollama ?",
-        "answer": "Oui, selon la documentation : une fois l’intégration IA activée, Ollama et LM Studio sont des fournisseurs pris en charge, et un fournisseur local garde chaque message sur la machine qui exécute le modèle. L’intégration ne fait rien tant que vous ne l’activez pas et ne configurez pas de fournisseur.",
+        "answer": "Oui, selon la documentation : une fois l’intégration IA activée, Ollama et LM Studio sont pris en charge, et rien ne quitte la machine qui exécute le modèle. L’intégration ne fait rien tant que vous ne l’activez pas et ne configurez pas un fournisseur.",
         "bullets": [
-          "Tout point d’accès compatible OpenAI peut être ajouté comme fournisseur personnalisé, par exemple OpenRouter, Groq ou Mistral.",
-          "Un serveur MCP intégré, désactivé par défaut, permet à un agent externe comme Claude Code de travailler avec votre base de données via un jeton ETAPI.",
-          "La recherche web et l’accès aux notes sont activés par défaut dans chaque conversation une fois l’IA activée, et peuvent être désactivés dans le sélecteur de modèle ; la recherche web envoie les termes de recherche du modèle à l’infrastructure de recherche propre au fournisseur."
+          "Tout point d’accès compatible OpenAI peut être ajouté comme fournisseur, par exemple Groq, Mistral ou Together.",
+          "Par défaut, le chat demande avant que l’IA modifie une note ; les lectures passent seules, sauf si vous choisissez de toujours demander.",
+          "Les modèles Ollama et LM Studio n’ont pas de recherche web intégrée ; un moteur ajouté comme SearXNG reçoit les termes."
         ],
-        "updatedDate": "2026-11"
+        "updatedDate": "2026-12"
       }
     },
     "toc": [
@@ -1372,16 +1491,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Maintenance : la version 0.106.1 est sortie le 23 octobre 2026 et le dépôt a été mis à jour le 3 novembre 2026, donc aucun avertissement de projet inactif ne s’applique.",
-          "Coût : gratuit, sans offre payante, sans compte ni fonction verrouillée selon le créateur.",
-          "IA : facultative et désactivée par défaut, avec des fournisseurs locaux (Ollama, LM Studio), des fournisseurs cloud et un serveur MCP intégré.",
-          "Mobile : pas d’appli officielle pour téléphone ; le serveur offre un navigateur et une appli web installable, et une appli Android non officielle existe.",
-          "Sécurité : les outils de notes de l’IA n’ont aucune gestion des autorisations, un assistant pourrait donc supprimer ou réorganiser des notes."
+          "Maintenance : la version 0.108.1 est sortie le 11 décembre 2026 et le dépôt a été mis à jour le 12 décembre 2026, donc aucun avertissement de projet inactif ne s’applique.",
+          "Coût : gratuit, sans offre payante, compte ni fonction verrouillée selon l’éditeur.",
+          "IA : facultative et désactivée par défaut, avec fournisseurs locaux (Ollama, LM Studio), cloud et par abonnement, et un serveur MCP intégré.",
+          "Mobile : appli Android officielle depuis la version 0.108.0 ; aucun téléchargement iPhone officiel trouvé, il reste le navigateur ou une appli tierce.",
+          "Sécurité : les outils IA peuvent exiger une validation, mais Trilium ne bride ni le mode sans demande ni les assistants externes via MCP."
         ],
         "callouts": [
           {
             "type": "note",
-            "text": "Ce test repose sur triliumnotes.org, la documentation, les versions GitHub et les données du dépôt, consultés le 3 novembre 2026. PromptQuorum n’a ni installé, ni exécuté, ni mesuré l’appli : la vitesse, la stabilité et la qualité des réponses ne sont pas évaluées."
+            "text": "Ce test repose sur triliumnotes.org, la documentation, les versions GitHub, les avis de sécurité et les données du dépôt. PromptQuorum n’a ni installé, ni exécuté, ni mesuré l’appli : vitesse, stabilité et qualité des réponses ne sont pas évaluées."
           }
         ]
       },
@@ -1390,14 +1509,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Qu’est-ce que Trilium Notes ?",
         "content": [
           "**Trilium Notes est une appli de notes construite autour d’une arborescence, où une même note peut être placée dans plusieurs branches.** Les mainteneurs sont Elian Doran et la communauté, qui prolongent le travail de zadam, que le site mentionne pour 2017 à 2024 ; le dépôt actuel est TriliumNext/Trilium.",
-          "Le site cite des types de notes pour le texte, le Markdown, le code, les tableurs, le canevas, les diagrammes Mermaid, les cartes mentales et les fichiers, ainsi que des vues calendrier, tableau, Kanban, carte géographique, présentation et tableau de bord, des étiquettes et des relations, l’historique des révisions, un web clipper et une API REST. Le scripting utilise du JavaScript côté interface et côté serveur."
+          "Le site cite des types de notes pour le texte, le Markdown, le code, les tableurs, le canevas, les diagrammes Mermaid, les cartes mentales et les fichiers, ainsi que des vues calendrier, tableau, Kanban, carte géographique, présentation et tableau de bord, des étiquettes et des relations, l’historique des révisions, un web clipper et une API REST. Le scripting utilise du JavaScript côté interface et côté serveur.",
+          "Les dernières versions ont beaucoup changé. La 0.107.0 a fait des notes texte un éditeur par blocs avec notes intégrées et citées, et ajouté la validation des appels d’outils IA ; la 0.108.0 a apporté les notes manuscrites (bêta), une mise en page tablette, un mode Vim, des titres repliables et la première appli Android stable."
         ]
       },
       "getIt": {
         "id": "get-it",
         "title": "Où l’obtenir",
         "content": [
-          "**Trilium Notes se télécharge gratuitement pour Mac, Windows et Linux, et le même projet fonctionne aussi comme serveur que vous hébergez vous-même ; les installateurs sont hébergés sur GitHub Releases.**"
+          "**Trilium Notes se télécharge gratuitement pour Mac, Windows, Linux et Android, et le même projet fonctionne aussi en serveur que vous hébergez ; les installateurs sont sur GitHub Releases.**"
         ],
         "columns": [
           "Option",
@@ -1414,7 +1534,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Option": "Linux",
-            "Comment l’obtenir": "[Trilium Notes sur GitHub Releases](https://github.com/TriliumNext/Trilium/releases/latest), AppImage, .deb, .rpm ou Flatpak x64 ou ARM64"
+            "Comment l’obtenir": "[Trilium Notes sur GitHub Releases](https://github.com/TriliumNext/Trilium/releases/latest), AppImage, .deb, .rpm ou .zip en x64 ou ARM64 ; aussi sur [Flathub](https://flathub.org/en/apps/org.triliumnotes.Trilium)"
           },
           {
             "Option": "Serveur (Docker)",
@@ -1425,8 +1545,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Comment l’obtenir": "Hébergement tiers [PikaPods](https://www.pikapods.com/pods?run=trilium-next) ; pas encore de version cloud officielle"
           },
           {
-            "Option": "Téléphone",
-            "Comment l’obtenir": "Pas d’appli officielle ; serveur dans un navigateur ou en PWA. Non officielle : TriliumDroid (Android)"
+            "Option": "Android",
+            "Comment l’obtenir": "[Google Play](https://play.google.com/store/apps/details?id=org.triliumnotes.trilium) ou APK sur GitHub Releases"
+          },
+          {
+            "Option": "iPhone",
+            "Comment l’obtenir": "Aucun téléchargement officiel trouvé ; navigateur, PWA ou [Trinote](https://apps.apple.com/us/app/trinote/id6761228249) (tiers)"
           },
           {
             "Option": "Prix",
@@ -1445,7 +1569,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Comment l’obtenir": "[GitHub, AGPL-3.0](https://github.com/TriliumNext/Trilium)"
           }
         ],
-        "note": "Version testée : 0.106.1 (23 octobre 2026). Cette version est une mise à jour de sécurité pour le serveur et les images Docker : quiconque exécute le serveur doit l’installer. La documentation Docker déconseille la balise `latest`, qui peut vous faire passer à une nouvelle version mineure et perturber la synchro ; épinglez plutôt une balise de version."
+        "note": "Version examinée : 0.108.1 (11 décembre 2026), une version de maintenance avec deux correctifs de sécurité. Des versions différentes peuvent ne pas se synchroniser : mettez à jour serveur et clients ensemble. La doc Docker déconseille l’étiquette `latest`, qui peut changer de version mineure ; fixez une étiquette."
       },
       "requirements": {
         "id": "requirements",
@@ -1461,7 +1585,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Élément": "Bureau",
-            "Ce que disent les sources": "Versions Mac (Apple silicon et Intel), Windows (x64 et ARM64), Linux (x64 et ARM64) sur GitHub Releases"
+            "Ce que disent les sources": "Versions Mac (Apple silicon et Intel), Windows (x64 et ARM64) et Linux (x64 et ARM64) sur GitHub Releases"
           },
           {
             "Élément": "Serveur",
@@ -1476,7 +1600,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Ce que disent les sources": "Aucun ; le créateur indique qu’il n’y a pas de comptes"
           }
         ],
-        "note": "Selon la doc, le conteneur Docker standard exige les droits root ; une image sans root existe. Exposer le serveur sur internet demande les réglages HTTPS et d’authentification décrits dans la doc."
+        "note": "Le conteneur Docker démarre en root puis exécute Trilium avec un utilisateur non privilégié ; depuis la 0.107.0, il peut aussi tourner sans root. Exposer le serveur sur internet demande les réglages HTTPS et d’authentification de la documentation."
       },
       "gettingStarted": {
         "id": "getting-started",
@@ -1491,7 +1615,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "title": "Épingler une version",
-            "whyItMatters": "Avec Docker, utilisez une balise de version précise plutôt que latest, pour qu’une mise à jour automatique ne casse pas la synchro."
+            "whyItMatters": "Avec Docker, utilisez une étiquette de version précise plutôt que latest et gardez le serveur et tous les clients de bureau et mobiles sur des versions qui se synchronisent entre elles."
           },
           {
             "title": "Synchroniser si vous avez un serveur",
@@ -1499,7 +1623,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "title": "N’activer l’IA que si vous la voulez",
-            "whyItMatters": "L’intégration IA ne fait rien tant que vous ne l’activez pas et ne configurez pas de fournisseur ; choisissez Ollama ou LM Studio pour garder les notes sur votre machine."
+            "whyItMatters": "L’intégration IA ne fait rien tant que vous ne l’activez pas et ne configurez pas un fournisseur ; avec Ollama ou LM Studio, les notes restent sur votre machine. Vérifiez le mode d’autorisation dans le menu des outils."
           }
         ]
       },
@@ -1514,7 +1638,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Recherche.** Recherche approximative dans les titres et recherche plein texte, y compris le texte issu de la reconnaissance de caractères (OCR) des images et des PDF.",
           "**Notes protégées.** Certaines notes peuvent être chiffrées ; tout le reste est stocké sans chiffrement par défaut.",
           "**Publication et accès.** Une sous-arborescence de notes peut être publiée comme site en lecture seule (serveur uniquement), avec connexion multifacteur TOTP et OpenID Connect.",
-          "**Chat IA et outils.** Chat avec vos notes, assistant capable de chercher et de modifier via des outils de notes intégrés, et serveur MCP pour des agents externes."
+          "**Chat et outils IA.** Discuter avec vos notes, un assistant qui cherche et modifie via des outils avec demande de validation, et un serveur MCP pour des agents externes.",
+          "**Import et écriture manuscrite.** Import depuis OneNote, Notion, Evernote, Google Keep, Obsidian et d’autres applis ; les notes manuscrites sont en bêta."
         ],
         "note": "La page confidentialité IA indique qu’un modèle local peut gérer les appels d’outils moins fiablement qu’un modèle cloud ; les sources ne donnent aucun chiffre de performance."
       },
@@ -1522,13 +1647,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "privacy",
         "title": "Flux de données et confidentialité",
         "content": [
-          "**Vos notes sont stockées dans une base SQLite locale, sans chiffrement sauf si vous marquez une note comme protégée ; les notes protégées utilisent AES-128-CBC.** Avec l’IA désactivée, la fonction IA n’envoie rien nulle part. La doc indique que le fournisseur choisi détermine où vont vos notes. La politique de confidentialité indique que Trilium Notes ne collecte ni n’envoie aucune donnée depuis votre installation et n’a ni analytique ni télémétrie ; l’appli interroge périodiquement la page des versions GitHub pour détecter une version stable plus récente, et télécharge des dictionnaires orthographiques selon les besoins.",
-          "Avec un fournisseur cloud (Anthropic, OpenAI, Google, DeepSeek ou un point d’accès compatible OpenAI personnalisé), le contenu de notes que vous exposez part chez ce fournisseur ; avec Ollama ou LM Studio, la page confidentialité IA indique que chaque message reste sur la machine qui exécute le modèle. La recherche web, lorsqu’elle est activée, envoie les termes de recherche du modèle à l’infrastructure de recherche propre au fournisseur. Les pièces jointes sont envoyées au fournisseur sans prétraitement tel que l’OCR. Les outils de notes n’ont aucune gestion des autorisations : un modèle pourrait supprimer des notes ou encombrer votre arborescence ; les notes supprimées peuvent être restaurées et les modifications créent des révisions, mais les changements d’attributs n’ont pas d’historique. Le serveur MCP intégré est désactivé par défaut ; une fois activé, un jeton ETAPI donne le même accès complet en lecture et en écriture à vos notes que l’API REST."
+          "**Vos notes sont stockées dans une base SQLite, non chiffrées sauf si vous marquez une note comme protégée ; les notes protégées utilisent AES-128-CBC.** La politique de confidentialité indique que Trilium Notes ne collecte aucune donnée de votre installation, sans analyse d’audience, télémétrie ni rapport de plantage. Les versions bureau et serveur demandent régulièrement à GitHub s’il existe une version stable plus récente, ce que vous pouvez désactiver, et la version bureau télécharge les dictionnaires nécessaires. Synchronisation, cartes, vues web et IA contactent d’autres services quand vous les utilisez.",
+          "L’IA n’envoie rien tant que vous n’envoyez pas de message, hormis votre clé API pour récupérer la liste des modèles d’un fournisseur. Avec un fournisseur cloud ou par abonnement, le contenu exposé lui est transmis ; avec Ollama ou LM Studio, la page confidentialité IA indique que rien ne quitte la machine qui exécute le modèle. Avant un appel d’outil, le chat peut demander votre accord : le mode initial demande avant les modifications et laisse lire et chercher sans question, et le mode sans demande autorise aussi les modifications. L’étiquette #excludeFromLlm masque une note aux outils IA et au serveur MCP, et les notes protégées sont traitées comme les autres tant que la session protégée est ouverte. Le serveur MCP est désactivé par défaut ; activé, un jeton ETAPI donne un accès complet en lecture et écriture, et Trilium ne fait pas valider les appels de l’assistant externe.",
+          "Quand la recherche web est active, les termes du modèle sont envoyés à la recherche de son fournisseur ou au moteur que vous avez ajouté. Les pièces jointes partent chez le fournisseur sans prétraitement tel que l’OCR. Les notes supprimées sont récupérables et les modifications créent des révisions, mais les changements d’attributs n’ont pas d’historique."
         ],
         "callouts": [
           {
             "type": "note",
-            "text": "Ce sont des déclarations du créateur, pas des résultats d’audit, et PromptQuorum n’a pas inspecté le trafic réseau. La politique de confidentialité ne nomme ni exploitant, ni adresse de contact, ni date de dernière mise à jour."
+            "text": "Ce sont des déclarations de l’éditeur, pas des résultats d’audit, et PromptQuorum n’a pas inspecté le trafic réseau. La politique ne nomme ni société ni personne responsable et n’affiche pas de date de mise à jour ; les questions passent par les tickets GitHub."
           }
         ]
       },
@@ -1547,9 +1673,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "**Performances.** La vitesse avec de grandes bases, l’utilisation de la mémoire et la qualité des réponses des modèles locaux n’ont pas été testées.",
           "**Déclarations de confidentialité.** La politique et la page confidentialité IA sont des déclarations du créateur ; le trafic réseau, les aperçus de liens et le web clipper n’ont pas été examinés.",
-          "**Mobile.** Il n’existe pas d’appli officielle pour téléphone, et l’appli Android non officielle n’a pas été examinée.",
+          "**Mobile.** L’appli Android n’a pas été testée et nous n’avons trouvé aucun téléchargement iPhone officiel.",
           "**Configuration.** Aucune valeur minimale de système, de RAM ou de disque n’est publiée pour l’appli de bureau.",
-          "**Limites de sécurité de l’IA.** La doc indique qu’il n’y a aucune gestion des autorisations pour les outils de notes, et la fiabilité avec laquelle un modèle reste dans le cadre d’une demande n’a pas été testée."
+          "**Limites de sécurité de l’IA.** La validation et l’étiquette d’exclusion sont documentées ; leur fiabilité et le respect de la demande par un modèle n’ont pas été testés."
         ]
       },
       "vsAlternatives": {
@@ -1566,7 +1692,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "Appli": "[Logseq](/fr/power-local-llm/logseq-review)",
             "Plateformes": "Mac, Windows, Linux, iPhone, Android, web",
-            "Prix / licence": "Gratuit / AGPL-3.0",
+            "Prix / licence": "Gratuit ; sync payante en option / AGPL-3.0",
             "Différence clé": "Outliner open source ; IA seulement via un serveur MCP facultatif"
           },
           {
@@ -1580,6 +1706,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Plateformes": "Mac, Windows, Linux",
             "Prix / licence": "Gratuit / AGPL-3.0-or-later",
             "Différence clé": "Fichiers Markdown dans un coffre géré par Git"
+          },
+          {
+            "Appli": "[Joplin](https://joplinapp.org)",
+            "Plateformes": "Mac, Windows, Linux, iPhone, Android",
+            "Prix / licence": "Gratuit ; cloud payant en option / open source",
+            "Différence clé": "Notes Markdown avec sync et chiffrement de bout en bout"
+          },
+          {
+            "Appli": "[Obsidian](https://obsidian.md)",
+            "Plateformes": "Mac, Windows, Linux, iPhone, Android",
+            "Prix / licence": "Gratuit ; sync payante en option / propriétaire",
+            "Différence clé": "Fichiers Markdown locaux avec liens et extensions"
           }
         ],
         "note": "Vérifiez le prix, la licence et les plateformes de chaque appli sur sa propre page avant de choisir."
@@ -1590,38 +1728,56 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "faqs": [
           {
             "q": "Existe-t-il une appli Trilium Notes officielle pour iPhone ou Android ?",
-            "a": "Non. Le serveur inclut une interface web mobile que vous pouvez installer comme appli web (PWA), et la communauté maintient une appli Android non officielle, TriliumDroid, qui d’après le site fonctionne hors ligne."
+            "a": "Pour Android, oui : la version 0.108.0 a apporté la première version stable, sur Google Play et en APK sur GitHub. Elle conserve une copie complète de vos notes, fonctionne hors ligne et se synchronise avec un serveur de même version. Nous n’avons trouvé aucun téléchargement iPhone officiel ; utilisez le serveur dans un navigateur ou en appli web, ou un client tiers comme Trinote."
           },
           {
             "q": "Trilium Notes est-il le même projet que le Trilium d’origine de zadam ?",
-            "a": "Il prolonge ce projet : le site mentionne zadam pour 2017 à 2024, puis Elian Doran et la communauté à partir de 2024. Le dépôt à utiliser est TriliumNext/Trilium."
+            "a": "Il s’appuie sur ce projet : le site attribue à zadam les années 2017 à 2024 et à Elian Doran et la communauté la suite depuis 2024. Le dépôt à utiliser est TriliumNext/Trilium."
           },
           {
             "q": "Quels fournisseurs d’IA Trilium Notes prend-il en charge ?",
-            "a": "Anthropic, OpenAI, Google (Gemini) et DeepSeek avec des clés d’API, Claude Code comme seule option par abonnement que la documentation cite pour l’instant, Ollama et LM Studio en local, et tout point d’accès compatible OpenAI comme OpenRouter, Groq ou Mistral."
+            "a": "Anthropic, OpenAI, Google Gemini, DeepSeek et OpenRouter avec clés API ; les abonnements Claude Code, GitHub Copilot, Google Antigravity et OpenAI Codex ; Ollama et LM Studio en local ; et tout point d’accès compatible OpenAI comme Groq ou Mistral."
           },
           {
-            "q": "À quel rythme Trilium Notes publie-t-il des versions ?",
-            "a": "Les versions GitHub montrent 0.104.1 le 25 juillet, 0.105.0 le 19 août, 0.106.0 le 25 septembre et 0.106.1 le 23 octobre 2026, soit environ une version par mois."
+            "q": "À quelle fréquence Trilium Notes publie-t-il des versions ?",
+            "a": "Les versions GitHub affichent la 0.106.0 le 25 septembre, la 0.106.1 le 23 octobre, la 0.107.0 le 8 novembre, la 0.108.0 le 29 novembre et la 0.108.1 le 11 décembre 2026."
+          },
+          {
+            "q": "Trilium Notes est-il sûr ?",
+            "a": "Utilisez la version actuelle. Le projet publie des avis de sécurité sur GitHub ; plusieurs failles, dont certaines classées élevées, ont été corrigées dans la 0.107.0, et la 0.108.1 en corrige deux autres de portée limitée. Les notes non protégées ne sont pas chiffrées, et un serveur exposé exige HTTPS et une connexion sûre. PromptQuorum n’a pas audité l’appli."
+          },
+          {
+            "q": "Quelles sont les alternatives à Trilium Notes ?",
+            "a": "Joplin si vous voulez des applis mobiles et une synchronisation chiffrée de bout en bout, Obsidian pour des fichiers Markdown locaux (pas open source), Logseq comme outliner libre, SiYuan pour les références de blocs et Tolaria pour du Markdown dans un dépôt Git."
+          },
+          {
+            "q": "Comment débuter avec Trilium Notes ?",
+            "a": "Téléchargez l’appli de bureau sur GitHub Releases, ou lancez le serveur avec Docker pour l’accès navigateur et la synchronisation. Créez vos notes dans l’arborescence et n’activez l’IA dans les options que si vous la voulez."
+          },
+          {
+            "q": "Trilium Notes peut-il importer des notes d’autres applis ?",
+            "a": "Oui, selon le projet : il importe depuis OneNote, Notion, Evernote, Google Keep, Obsidian et d’autres, et gère l’import et l’export Markdown. PromptQuorum n’a pas testé si les imports sont complets."
           }
         ]
       },
       "verdict": {
         "id": "verdict",
         "title": "Verdict",
-        "content": "Trilium Notes propose une base de connaissances arborescente gratuite sous AGPL-3.0 pour Mac, Windows, Linux et votre propre serveur, avec IA facultative via Ollama, LM Studio ou des fournisseurs cloud, et publie environ une version par mois. En contrepartie, la politique de confidentialité ne nomme ni exploitant ni contact, il n’y a pas d’appli officielle pour téléphone, les outils de notes de l’IA n’ont aucune gestion des autorisations, et la vitesse comme la qualité des réponses n’ont pas été testées. L’appli convient aux auto-hébergeurs et aux adeptes des arborescences et des relations qui laissent l’IA désactivée ou la dirigent vers un modèle local ; qui exige des garanties de confidentialité auditées doit considérer la documentation comme une déclaration, pas comme une preuve."
+        "content": "Trilium Notes propose une base de connaissances arborescente gratuite, sous AGPL-3.0, pour Mac, Windows, Linux, Android et votre serveur, avec une IA facultative via Ollama, LM Studio ou des fournisseurs cloud, et plusieurs versions publiées depuis septembre. En contrepartie, la politique de confidentialité ne nomme aucun responsable, nous n’avons trouvé aucune appli iPhone officielle, l’accès de l’IA à vos notes demande d’être attentif au mode d’autorisation, et vitesse comme qualité des réponses ne sont pas testées. Il convient aux auto-hébergeurs et aux adeptes des arborescences qui laissent l’IA éteinte ou la pointent vers un modèle local ; qui exige une confidentialité auditée doit lire la documentation comme une déclaration, pas une preuve."
       },
       "sources": {
         "id": "sources",
         "title": "Sources",
         "items": [
-          "[Site web de Trilium Notes](https://triliumnotes.org) — fonctions, plateformes, licence et résumé de l’IA, consulté le 3 novembre 2026.",
-          "[Documentation IA de Trilium Notes](https://docs.triliumnotes.org/user-guide/llm) — fournisseurs, serveur MCP et avertissements, consultée le 3 novembre 2026.",
-          "[Politique de confidentialité de Trilium Notes](https://docs.triliumnotes.org/user-guide/misc/privacy-policy) — collecte de données, télémétrie et vérifications de mise à jour, consultée le 3 novembre 2026.",
-          "[Page confidentialité IA de Trilium Notes](https://docs.triliumnotes.org/user-guide/llm/Privacy) — données envoyées par type de fournisseur, recherche web et MCP, consultée le 3 novembre 2026.",
-          "[Documentation serveur de Trilium Notes](https://docs.triliumnotes.org/user-guide/setup/server) — options d’installation et configuration, consultée le 3 novembre 2026.",
-          "[Documentation Docker de Trilium Notes](https://docs.triliumnotes.org/user-guide/setup/server/installation/docker) — image, port et avertissements, consultée le 3 novembre 2026.",
-          "[Trilium Notes sur GitHub](https://github.com/TriliumNext/Trilium) — versions, fichiers et licence, consultés le 3 novembre 2026."
+          "[Site web de Trilium Notes](https://triliumnotes.org) — fonctions, plateformes, licence et résumé de l’IA.",
+          "[Documentation IA de Trilium Notes](https://docs.triliumnotes.org/user-guide/llm) — fournisseurs, serveur MCP et avertissements.",
+          "[Politique de confidentialité de Trilium Notes](https://docs.triliumnotes.org/user-guide/misc/privacy-policy) — collecte de données, télémétrie et vérifications de mise à jour.",
+          "[Page confidentialité IA de Trilium Notes](https://docs.triliumnotes.org/user-guide/llm/Privacy) — données envoyées par type de fournisseur, recherche web et MCP.",
+          "[Documentation serveur de Trilium Notes](https://docs.triliumnotes.org/user-guide/setup/server) — options d’installation et configuration.",
+          "[Documentation Docker de Trilium Notes](https://docs.triliumnotes.org/user-guide/setup/server/installation/docker) — image, port et avertissements.",
+          "[Trilium Notes sur GitHub](https://github.com/TriliumNext/Trilium) — versions, fichiers et licence.",
+          "[Versions de Trilium Notes](https://github.com/TriliumNext/Trilium/releases) — dates et notes de version.",
+          "[Avis de sécurité de Trilium Notes](https://github.com/TriliumNext/Trilium/security/advisories) — failles publiées et versions corrigées."
         ]
       },
       "relatedReading": {
@@ -1640,7 +1796,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-11-03",
-    "dateModified": "2026-11-03",
+    "dateModified": "2026-12-13",
     "next_refresh_due": "2027-05-03",
     "theme": "Productivity & Knowledge Tools",
     "heroImage": "/images/trilium-notes-review-hero-ja.webp",
@@ -1650,7 +1806,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "metaDescription": "Trilium Notesのレビュー。Mac・Windows・Linuxと自前サーバーで使える無料のAGPL-3.0階層型ノート。Ollama、LM Studio、クラウド経由の任意のAIに対応。",
     "twitterDescription": "Trilium Notesレビュー：デスクトップや自前サーバーで使える無料のオープンソースノートと、Ollama、LM Studio、クラウド経由の任意のAI。情報源が確認していること、していないこと。",
     "audience": "Trilium Notesの費用、インストール方法、任意のAIが触れる範囲、情報源が確認していない主張を知りたいノート利用者とセルフホスト派の方。",
-    "readTime": "6分で読める",
+    "readTime": "8分で読める",
     "educationalLevel": "Beginner",
     "affiliateDisclosure": false,
     "primaryTerm": "Trilium Notes レビュー",
@@ -1661,7 +1817,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "セルフホスト ノートアプリ",
       "オープンソース ナレッジベース アプリ",
       "trilium ai チャット",
-      "trilium notes docker"
+      "trilium notes docker",
+      "trilium notes 使い方",
+      "triliumnext"
     ],
     "current_models_mentioned": [
       "Claude",
@@ -1674,17 +1832,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Windows PC",
       "Linux PC"
     ],
-    "leadAnswerBlock": "**Trilium Notes（バージョン0.106.1、2026年10月23日公開）は、Mac、Windows、Linux、セルフホストサーバー向けの無料のAGPL-3.0ノートアプリ兼個人ナレッジベースで、任意のAIアシスタントは自分でオンにするまで無効です。**最大の注意点は、AIが権限の仕組みなしでノートを読み書きできることです。そのため、どのプロバイダーを選ぶかでノートの行き先が決まります。",
+    "leadAnswerBlock": "**Trilium Notes（バージョン0.108.1、2026年12月11日公開）は、Mac、Windows、Linux、Android、自前サーバーで使える無料のAGPL-3.0ノートアプリ兼個人ナレッジベースです。任意のAIアシスタントは、有効にするまで動きません。** 重要な注意点は、AIが実際のノートを扱うことです。ノートの送信先は選ぶプロバイダーで決まり、確認なしで実行される範囲は権限モードで決まります。",
     "quickAnswerTop": {
       "ja": {
         "question": "Trilium NotesでOllamaなどのローカルモデルは使えますか？",
-        "answer": "はい、ドキュメントによると使えます。AI連携を有効にすると、OllamaとLM Studioが対応プロバイダーとなり、ローカルプロバイダーならすべてのメッセージがモデルを動かすマシン上にとどまるとされています。AI連携は、有効にしてプロバイダーを設定するまで何もしません。",
+        "answer": "はい。ドキュメントによると、AI連携を有効にすればOllamaとLM Studioを利用でき、モデルを動かすマシンの外には何も出ません。有効化してプロバイダーを設定するまで、連携は何もしません。",
         "bullets": [
-          "OpenRouter、Groq、MistralなどOpenAI互換のエンドポイントは、カスタムプロバイダーとして追加できます。",
-          "内蔵のMCPサーバーは初期状態ではオフで、有効にすると、Claude Codeなどの外部エージェントがETAPIトークン経由でデータベースを操作できます。",
-          "AIを有効にすると、Web検索とノートアクセスはチャットごとに初期状態でオンで、モデル選択画面でオフにできます。Web検索では、モデルの検索語がプロバイダー自身の検索基盤に送られます。"
+          "Groq、Mistral、TogetherなどのOpenAI互換エンドポイントも独自プロバイダーとして追加できます。",
+          "初期設定では、AIがノートを変更する前にチャットが確認します。「常に確認」にしない限り、読み取りは確認なしで実行されます。",
+          "OllamaとLM Studioのモデルには内蔵Web検索がありません。SearXNGなどの検索サービスを追加すると、検索語はそのサービスに送られます。"
         ],
-        "updatedDate": "2026-11"
+        "updatedDate": "2026-12"
       }
     },
     "toc": [
@@ -1761,16 +1919,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "メンテナンス：バージョン0.106.1は2026年10月23日に公開され、リポジトリは2026年11月3日に更新されたため、更新停止の警告は付きません。",
-          "費用：開発者によると無料で、有料プラン、アカウント、機能の有料制限はありません。",
-          "AI：任意で、初期状態ではオフです。ローカルプロバイダー（Ollama、LM Studio）、クラウドプロバイダー、内蔵のMCPサーバーに対応します。",
-          "モバイル：公式のスマートフォンアプリはありません。サーバーがブラウザとインストール可能なWebアプリを提供し、非公式のAndroidアプリがあります。",
-          "安全性：AIのノートツールには権限管理がないため、アシスタントがノートを削除したり並べ替えたりする可能性があります。"
+          "メンテナンス：バージョン0.108.1は2026年12月11日公開、リポジトリは2026年12月12日に更新されており、停滞警告の対象外です。",
+          "費用：無料。開発元によると有料プラン、アカウント、機能制限はありません。",
+          "AI：任意で初期状態はオフ。ローカル（Ollama、LM Studio）、クラウド、サブスクリプション型のプロバイダーと内蔵MCPサーバーがあります。",
+          "モバイル：0.108.0から公式Androidアプリがあります。公式のiPhone版ダウンロードは確認できず、ブラウザか他社製アプリを使います。",
+          "安全性：AIのツール実行は承認制にできますが、「確認しない」モードや外部MCPアシスタントはTrilium側で止めません。"
         ],
         "callouts": [
           {
             "type": "note",
-            "text": "このレビューは、2026年11月3日に確認したtriliumnotes.org、ドキュメント、GitHubのリリースとリポジトリのデータに基づきます。PromptQuorumはアプリをインストール・実行・計測していないため、速度、安定性、回答品質は評価していません。"
+            "text": "本レビューはtriliumnotes.org、ドキュメント、GitHubのリリース、セキュリティ勧告、リポジトリ情報に基づきます。PromptQuorumはアプリをインストール・実行・計測していないため、速度、安定性、回答品質は評価していません。"
           }
         ]
       },
@@ -1779,14 +1937,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Trilium Notesとは",
         "content": [
           "**Trilium Notesは、ノートのツリーを軸に作られたノートアプリで、1つのノートをツリーの複数の枝に置けます。**メンテナーはElian Doranとコミュニティで、サイトが2017年から2024年の担当として挙げるzadamの先行作業を土台にしています。現在のリポジトリはTriliumNext/Triliumです。",
-          "サイトによると、ノートの種類はテキスト、Markdown、コード、スプレッドシート、キャンバス、Mermaid図、マインドマップ、ファイルで、カレンダー、テーブル、カンバン、地図、プレゼンテーション、ダッシュボードの表示、ラベルとリレーション、ノートのリビジョン、Webクリッパー、REST APIも備えます。スクリプトはフロントエンドとバックエンドのJavaScriptで書きます。"
+          "サイトによると、ノートの種類はテキスト、Markdown、コード、スプレッドシート、キャンバス、Mermaid図、マインドマップ、ファイルで、カレンダー、テーブル、カンバン、地図、プレゼンテーション、ダッシュボードの表示、ラベルとリレーション、ノートのリビジョン、Webクリッパー、REST APIも備えます。スクリプトはフロントエンドとバックエンドのJavaScriptで書きます。",
+          "最近のリリースで大きく変わりました。0.107.0でテキストノートはノートの埋め込みや引用ができるブロックエディタになり、AIのツール実行の承認が加わりました。0.108.0では手書きノート（ベータ）、タブレット向けレイアウト、Vimモード、見出しの折りたたみ、初の安定版Androidアプリが追加されました。"
         ]
       },
       "getIt": {
         "id": "get-it",
         "title": "入手方法",
         "content": [
-          "**Trilium NotesはMac、Windows、Linux向けに無料でダウンロードでき、同じプロジェクトを自分でホストするサーバーとしても動かせます。インストーラーはGitHub Releasesに置かれています。**"
+          "**Trilium NotesはMac、Windows、Linux、Android向けに無料でダウンロードでき、同じプロジェクトを自前サーバーとしても運用できます。インストーラーはGitHub Releasesにあります。**"
         ],
         "columns": [
           "項目",
@@ -1803,7 +1962,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "項目": "Linux",
-            "入手方法": "[GitHub ReleasesのTrilium Notes](https://github.com/TriliumNext/Trilium/releases/latest)、x64またはARM64用のAppImage、.deb、.rpm、Flatpak"
+            "入手方法": "[GitHub ReleasesのTrilium Notes](https://github.com/TriliumNext/Trilium/releases/latest)、x64／ARM64のAppImage、.deb、.rpm、.zip。[Flathub](https://flathub.org/en/apps/org.triliumnotes.Trilium)でも配布"
           },
           {
             "項目": "サーバー（Docker）",
@@ -1814,8 +1973,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "入手方法": "第三者の[PikaPods](https://www.pikapods.com/pods?run=trilium-next)ホスティング。公式のクラウド版はまだなし"
           },
           {
-            "項目": "スマートフォン",
-            "入手方法": "公式アプリなし。サーバーをブラウザかPWAで利用。非公式：TriliumDroid（Android）"
+            "項目": "Android",
+            "入手方法": "[Google Play](https://play.google.com/store/apps/details?id=org.triliumnotes.trilium)、またはGitHub ReleasesのAPK"
+          },
+          {
+            "項目": "iPhone",
+            "入手方法": "公式版は未確認。ブラウザ、PWA、または他社製の[Trinote](https://apps.apple.com/us/app/trinote/id6761228249)"
           },
           {
             "項目": "価格",
@@ -1834,7 +1997,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "入手方法": "[GitHub、AGPL-3.0](https://github.com/TriliumNext/Trilium)"
           }
         ],
-        "note": "確認したバージョン：0.106.1（2026年10月23日）。このリリースはサーバーとDockerイメージ向けのセキュリティ更新のため、サーバーを動かしている場合はこのバージョンにしておく必要があります。Dockerのドキュメントは、latestタグだと新しいマイナーバージョンに移って同期が乱れる可能性があるとして推奨していません。バージョンタグを固定してください。"
+        "note": "確認したバージョン：0.108.1（2026年12月11日）。セキュリティ修正2件を含む保守リリースです。バージョンが異なると同期できないことがあるため、サーバーとクライアントはまとめて更新してください。Dockerのドキュメントは`latest`タグを避け、バージョンタグの固定を勧めています。"
       },
       "requirements": {
         "id": "requirements",
@@ -1850,7 +2013,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "項目": "デスクトップ",
-            "情報源の記載": "GitHub Releasesに、Mac（Apple siliconとIntel）、Windows（x64とARM64）、Linux（x64とARM64）のビルドあり"
+            "情報源の記載": "Mac（AppleシリコンとIntel）、Windows（x64とARM64）、Linux（x64とARM64）版をGitHub Releasesで配布"
           },
           {
             "項目": "サーバー",
@@ -1865,7 +2028,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "情報源の記載": "不要。開発者はアカウントがないと述べています"
           }
         ],
-        "note": "ドキュメントによると、標準のDockerコンテナは動作にroot権限が必要です。rootlessイメージもあります。サーバーをインターネットに公開する場合は、ドキュメントが説明するHTTPSと認証の設定が必要です。"
+        "note": "Dockerコンテナはrootで起動し、Triliumは非特権ユーザーで実行します。0.107.0からはrootなしでも動かせます。インターネットに公開する場合は、ドキュメントにあるHTTPSと認証の設定が必要です。"
       },
       "gettingStarted": {
         "id": "getting-started",
@@ -1880,7 +2043,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "title": "バージョンを固定する",
-            "whyItMatters": "Dockerでは、自動アップグレードで同期が壊れないよう、latestではなく特定のバージョンタグを使います。"
+            "whyItMatters": "Dockerではlatestではなく特定のバージョンタグを使い、サーバーとすべてのデスクトップ・モバイル端末を同期できるバージョンに揃えます。"
           },
           {
             "title": "サーバーを動かす場合は同期する",
@@ -1888,7 +2051,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "title": "AIは使いたい場合だけ有効にする",
-            "whyItMatters": "AI連携は、有効にしてプロバイダーを設定するまで何もしません。ノートをマシン上に留めたいなら、OllamaかLM Studioを選びます。"
+            "whyItMatters": "AI連携は有効化してプロバイダーを設定するまで何もしません。OllamaかLM Studioならノートは手元に残ります。ツールメニューの権限モードも確認してください。"
           }
         ]
       },
@@ -1903,7 +2066,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**検索。**あいまいなタイトル検索と全文検索に対応し、画像やPDFのOCRテキストも対象です。",
           "**保護ノート。**選んだノートは暗号化できます。それ以外は初期状態で暗号化されずに保存されます。",
           "**公開とアクセス。**ノートのサブツリーを読み取り専用のWebサイトとして公開でき（サーバーのみ）、TOTPの多要素認証とOpenID Connectによるサインインに対応します。",
-          "**AIチャットとツール。**ノートとのチャット、内蔵のノートツールで検索・編集できるアシスタント、外部エージェント向けのMCPサーバーがあります。"
+          "**AIチャットとツール。** ノートとの対話、承認を求めるノートツールで検索・編集するアシスタント、外部エージェント向けのMCPサーバー。",
+          "**インポートと手書き。** OneNote、Notion、Evernote、Google Keep、Obsidianなどから取り込めます。手書きノートはベータ版です。"
         ],
         "note": "AIプライバシーページによると、ローカルモデルはクラウドモデルよりツール呼び出しの信頼性が低い場合があります。情報源に性能の数値はありません。"
       },
@@ -1911,13 +2075,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "privacy",
         "title": "データの流れとプライバシー",
         "content": [
-          "**ノートはローカルのSQLiteデータベースに保存され、保護ノートに指定しない限り暗号化されません。保護ノートはAES-128-CBCを使います。**AIをオフにしている間、AI機能がデータをどこかへ送ることはありません。ドキュメントによると、選んだプロバイダーがノートの行き先を決めます。プライバシーポリシーによると、Trilium Notesはインストール環境からデータを収集・送信せず、アナリティクスやテレメトリもありません。ただしアプリは新しい安定版を確認するため定期的にGitHubのリリースページへ問い合わせ、スペルチェック辞書を必要に応じてダウンロードします。",
-          "クラウドプロバイダー（Anthropic、OpenAI、Google、DeepSeek、またはカスタムのOpenAI互換エンドポイント）を使うと、公開したノートの内容はそのプロバイダーに送られます。OllamaやLM Studioなら、AIプライバシーページによるとすべてのメッセージはモデルを動かすマシン上にとどまります。Web検索を有効にすると、モデルの検索語がプロバイダー自身の検索基盤に送られます。添付ファイルは、OCRなどの前処理なしでプロバイダーに送られます。ノートツールには権限管理がないため、モデルがノートを削除したりツリーを散らかしたりする可能性があります。削除したノートは復元でき、編集はリビジョンを残しますが、属性の変更には履歴がありません。内蔵のMCPサーバーは初期状態ではオフで、有効にするとETAPIトークンによってREST APIと同じ完全な読み書きアクセスがノートに与えられます。"
+          "**ノートはSQLiteデータベースに保存され、保護を指定しない限り暗号化されません。保護ノートはAES-128-CBCを使います。** プライバシーポリシーによると、Trilium Notesはインストール環境からデータを収集せず、解析、テレメトリ、クラッシュ報告もありません。デスクトップ版とサーバー版は新しい安定版の有無を定期的にGitHubに確認し（オフにできます）、デスクトップ版は必要に応じてスペル辞書を取得します。同期、地図、Webビュー、AIは使うと他のサービスに接続します。",
+          "AIは、モデル一覧の取得時にAPIキーを送る以外、メッセージを送るまで何も送信しません。クラウドやサブスクリプション型では、公開したノート内容がそのプロバイダーに渡ります。OllamaやLM Studioでは、AIプライバシーのページによるとモデルを動かすマシンから何も出ません。ツール実行前にチャットで許可・拒否を選べます。初期モードは変更前に確認し、読み取りと検索は確認なしで、「確認しない」では変更も自動で実行されます。#excludeFromLlmラベルを付けたノートはAIツールとMCPサーバーから隠れます。保護ノートは、保護セッションが解除されている間は通常のノートと同じ扱いです。MCPサーバーは初期状態でオフです。有効にするとETAPIトークンで読み書きのフルアクセスになり、外部アシスタントの呼び出しにTriliumは承認を求めません。",
+          "Web検索を有効にすると、モデルの検索語はモデル提供元の検索か、追加した検索サービスに送られます。添付ファイルはOCRなどの前処理なしでプロバイダーに送られます。削除したノートは復元でき、編集は履歴が残りますが、属性の変更には履歴がありません。"
         ],
         "callouts": [
           {
             "type": "note",
-            "text": "これらは開発者の説明であり、監査結果ではありません。PromptQuorumはネットワーク通信を検査していません。プライバシーポリシーには、運営者、連絡先、最終更新日の記載がありません。"
+            "text": "これらは開発元の説明で監査結果ではなく、PromptQuorumは通信内容を調べていません。ポリシーには運営者となる企業・個人名や更新日の記載がなく、質問はGitHubのIssuesで受け付けています。"
           }
         ]
       },
@@ -1936,9 +2101,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "**性能。**大規模なデータベースでの速度、メモリ使用量、ローカルモデルの回答品質は未検証です。",
           "**プライバシーに関する記述。**ポリシーとAIプライバシーページは開発者の申告であり、ネットワーク通信、リンクプレビュー、Webクリッパーは検証していません。",
-          "**モバイル。**公式のスマートフォンアプリはなく、非公式のAndroidアプリも調べていません。",
+          "**モバイル。** Androidアプリは未検証で、公式のiPhone版ダウンロードは確認できませんでした。",
           "**動作要件。**デスクトップアプリの最低OS、RAM、ディスク容量は公表されていません。",
-          "**AIの安全の限界。**ドキュメントはノートツールに権限管理がないと明記しており、モデルが依頼の範囲内にどれだけ確実に収まるかは未検証です。"
+          "**AIの安全面の限界。** 承認と除外ラベルはドキュメントに記載がありますが、確実に効くか、モデルが依頼の範囲を守るかは未検証です。"
         ]
       },
       "vsAlternatives": {
@@ -1955,7 +2120,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "アプリ": "[Logseq](/ja/power-local-llm/logseq-review)",
             "対応環境": "Mac、Windows、Linux、iPhone、Android、Web",
-            "価格／ライセンス": "無料／AGPL-3.0",
+            "価格／ライセンス": "無料、有料同期は任意 / AGPL-3.0",
             "主な違い": "オープンソースのアウトライナー。AIは任意のMCPサーバー経由のみ"
           },
           {
@@ -1969,6 +2134,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "対応環境": "Mac、Windows、Linux",
             "価格／ライセンス": "無料／AGPL-3.0-or-later",
             "主な違い": "Git管理のVaultにMarkdownファイルを保存"
+          },
+          {
+            "アプリ": "[Joplin](https://joplinapp.org)",
+            "対応環境": "Mac、Windows、Linux、iPhone、Android",
+            "価格／ライセンス": "無料、有料クラウドは任意 / オープンソース",
+            "主な違い": "同期とエンドツーエンド暗号化があるMarkdownノート"
+          },
+          {
+            "アプリ": "[Obsidian](https://obsidian.md)",
+            "対応環境": "Mac、Windows、Linux、iPhone、Android",
+            "価格／ライセンス": "無料、有料同期は任意 / プロプライエタリ",
+            "主な違い": "リンクとプラグインがあるローカルMarkdownファイル"
           }
         ],
         "note": "選ぶ前に、各アプリの現在の価格、ライセンス、対応環境を、それぞれのページで確認してください。"
@@ -1978,39 +2155,57 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "よくある質問",
         "faqs": [
           {
-            "q": "iPhoneやAndroid向けのTrilium Notes公式アプリはありますか？",
-            "a": "ありません。サーバーにはモバイル用のWebフロントエンドが含まれ、Webアプリ（PWA）としてインストールできます。また、コミュニティが非公式のAndroidアプリTriliumDroidを提供しており、サイトによるとオフラインで動作します。"
+            "q": "iPhoneやAndroid向けの公式Trilium Notesアプリはありますか？",
+            "a": "Androidはあります。0.108.0で初の安定版が出て、Google PlayとGitHubのAPKで入手できます。ノートの完全なコピーを端末に持ち、オフラインで使え、同じバージョンのサーバーと同期します。iPhone版の公式ダウンロードは確認できませんでした。ブラウザやWebアプリでサーバーを使うか、Trinoteなどの他社製クライアントを使います。"
           },
           {
-            "q": "Trilium Notesは、zadamによる元のTriliumと同じものですか？",
-            "a": "そのプロジェクトを土台にしています。サイトは2017年から2024年をzadamに、2024年以降をElian Doranとコミュニティに帰しています。使うべきリポジトリはTriliumNext/Triliumです。"
+            "q": "Trilium Notesはzadam氏の元のTriliumと同じですか？",
+            "a": "そのプロジェクトを引き継いだものです。公式サイトは2017年から2024年をzadam氏、2024年以降をElian Doran氏とコミュニティとしています。使うリポジトリはTriliumNext/Triliumです。"
           },
           {
-            "q": "Trilium Notesはどのチャットプロバイダーに対応していますか？",
-            "a": "APIキーを使うAnthropic、OpenAI、Google（Gemini）、DeepSeek、現時点でドキュメントが挙げる唯一のサブスクリプション型であるClaude Code、ローカルのOllamaとLM Studio、そしてOpenRouter、Groq、MistralなどOpenAI互換のエンドポイントです。"
+            "q": "Trilium Notesはどのプロバイダーに対応していますか？",
+            "a": "APIキーでAnthropic、OpenAI、Google Gemini、DeepSeek、OpenRouter、サブスクリプションでClaude Code、GitHub Copilot、Google Antigravity、OpenAI Codex、ローカルでOllamaとLM Studio、さらにGroqやMistralなどのOpenAI互換エンドポイントです。"
           },
           {
-            "q": "Trilium Notesはどのくらいの頻度でリリースされますか？",
-            "a": "GitHubのリリースでは、0.104.1が7月25日、0.105.0が8月19日、0.106.0が9月25日、0.106.1が2026年10月23日で、おおむね月に1回です。"
+            "q": "Trilium Notesはどのくらいの頻度で更新されますか？",
+            "a": "GitHubでは、2026年9月25日に0.106.0、10月23日に0.106.1、11月8日に0.107.0、11月29日に0.108.0、12月11日に0.108.1が公開されています。"
+          },
+          {
+            "q": "Trilium Notesは安全ですか？",
+            "a": "最新版を使ってください。プロジェクトはGitHubでセキュリティ勧告を公開しており、深刻度「高」を含む複数の脆弱性が0.107.0で、影響が限定的な2件が0.108.1で修正されました。保護していないノートは暗号化されず、公開サーバーにはHTTPSと堅牢なログイン設定が必要です。PromptQuorumは監査していません。"
+          },
+          {
+            "q": "Trilium Notesの代替アプリは？",
+            "a": "モバイルアプリとエンドツーエンド暗号化同期ならJoplin、ローカルのMarkdownファイルならObsidian（オープンソースではありません）、オープンソースのアウトライナーならLogseq、ブロック参照ならSiYuan、Git管理のMarkdownならTolariaです。"
+          },
+          {
+            "q": "Trilium Notesの使い方は？",
+            "a": "GitHub Releasesからデスクトップ版を入れるか、ブラウザ利用と同期をしたい場合はDockerでサーバーを動かします。ツリーにノートを作り、AIは必要な場合だけオプションで有効にします。"
+          },
+          {
+            "q": "他のアプリからノートを取り込めますか？",
+            "a": "プロジェクトによると、OneNote、Notion、Evernote、Google Keep、Obsidianなどから取り込め、Markdownの入出力にも対応します。取り込みがどこまで完全かは、PromptQuorumは検証していません。"
           }
         ]
       },
       "verdict": {
         "id": "verdict",
         "title": "総評",
-        "content": "Trilium Notesは、Mac、Windows、Linux、自前サーバー向けの無料のAGPL-3.0ツリー型ナレッジベースで、Ollama、LM Studio、クラウドプロバイダー経由の任意のAIに対応し、おおむね月に1回リリースされています。一方で、プライバシーポリシーに運営者や連絡先の記載がなく、公式のスマートフォンアプリもなく、AIのノートツールに権限管理がなく、速度と回答品質は未検証です。AIをオフにするかローカルモデルに向けて使うセルフホスト派や、ツリーとリレーションでノートを取る方に向いています。監査済みのプライバシー保証が必要な方は、ドキュメントを証拠ではなく申告として扱ってください。"
+        "content": "Trilium Notesは、Mac、Windows、Linux、Android、自前サーバーで使える無料でAGPL-3.0のツリー型ナレッジベースで、Ollama、LM Studio、クラウドによる任意のAIがあり、9月以降も複数のリリースが出ています。一方で、プライバシーポリシーに運営者名がなく、公式のiPhoneアプリは確認できず、AIにノートを触らせるには権限モードへの注意が必要で、速度と回答品質は未検証です。ツリーと関係性を好むセルフホスト利用者で、AIをオフかローカルモデル向けにする人に向きます。監査済みのプライバシー保証が必要な場合、ドキュメントは証明ではなく表明として読んでください。"
       },
       "sources": {
         "id": "sources",
         "title": "情報源",
         "items": [
-          "[Trilium Notesのウェブサイト](https://triliumnotes.org) — 機能、対応環境、ライセンス、AIの概要。2026年11月3日確認。",
-          "[Trilium NotesのAIドキュメント](https://docs.triliumnotes.org/user-guide/llm) — プロバイダー、MCPサーバー、注意事項。2026年11月3日確認。",
-          "[Trilium Notesのプライバシーポリシー](https://docs.triliumnotes.org/user-guide/misc/privacy-policy) — データ収集、テレメトリ、更新確認。2026年11月3日確認。",
-          "[Trilium NotesのAIプライバシーページ](https://docs.triliumnotes.org/user-guide/llm/Privacy) — プロバイダー種別ごとの送信データ、Web検索、MCP。2026年11月3日確認。",
-          "[Trilium Notesのサーバードキュメント](https://docs.triliumnotes.org/user-guide/setup/server) — インストール方法と設定。2026年11月3日確認。",
-          "[Trilium NotesのDockerドキュメント](https://docs.triliumnotes.org/user-guide/setup/server/installation/docker) — イメージ、ポート、注意事項。2026年11月3日確認。",
-          "[GitHubのTrilium Notes](https://github.com/TriliumNext/Trilium) — リリース、アセット、ライセンス。2026年11月3日確認。"
+          "[Trilium Notesのウェブサイト](https://triliumnotes.org) — 機能、対応環境、ライセンス、AIの概要。",
+          "[Trilium NotesのAIドキュメント](https://docs.triliumnotes.org/user-guide/llm) — プロバイダー、MCPサーバー、注意事項。",
+          "[Trilium Notesのプライバシーポリシー](https://docs.triliumnotes.org/user-guide/misc/privacy-policy) — データ収集、テレメトリ、更新確認。",
+          "[Trilium NotesのAIプライバシーページ](https://docs.triliumnotes.org/user-guide/llm/Privacy) — プロバイダー種別ごとの送信データ、Web検索、MCP。",
+          "[Trilium Notesのサーバードキュメント](https://docs.triliumnotes.org/user-guide/setup/server) — インストール方法と設定。",
+          "[Trilium NotesのDockerドキュメント](https://docs.triliumnotes.org/user-guide/setup/server/installation/docker) — イメージ、ポート、注意事項。",
+          "[GitHubのTrilium Notes](https://github.com/TriliumNext/Trilium) — リリース、アセット、ライセンス。",
+          "[Trilium Notesのリリース](https://github.com/TriliumNext/Trilium/releases) — 各バージョンの公開日とリリースノート。",
+          "[Trilium Notesのセキュリティ勧告](https://github.com/TriliumNext/Trilium/security/advisories) — 公開された脆弱性と修正版。"
         ]
       },
       "relatedReading": {
@@ -2029,7 +2224,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-11-03",
-    "dateModified": "2026-11-03",
+    "dateModified": "2026-12-13",
     "next_refresh_due": "2027-05-03",
     "theme": "Productivity & Knowledge Tools",
     "heroImage": "/images/trilium-notes-review-hero-pt.webp",
@@ -2039,7 +2234,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "metaDescription": "Análise do Trilium Notes: notas hierárquicas grátis (AGPL-3.0) para Mac, Windows, Linux e servidor próprio, com IA opcional via Ollama, LM Studio ou nuvem.",
     "twitterDescription": "Análise do Trilium Notes: notas de código aberto grátis no computador ou no seu servidor, com IA opcional via Ollama, LM Studio ou provedores na nuvem. O que as fontes confirmam e o que não confirmam.",
     "audience": "Pessoas que anotam e quem hospeda os próprios serviços e querem saber quanto custa o Trilium Notes, como ele se instala, o que a IA opcional pode acessar e que afirmações as fontes deixam em aberto.",
-    "readTime": "6 min de leitura",
+    "readTime": "8 min de leitura",
     "educationalLevel": "Beginner",
     "affiliateDisclosure": false,
     "primaryTerm": "análise do Trilium Notes",
@@ -2063,17 +2258,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Windows PC",
       "Linux PC"
     ],
-    "leadAnswerBlock": "**O Trilium Notes (versão 0.106.1, lançada em 23 de outubro de 2026) é um app de notas e base de conhecimento pessoal gratuito, sob AGPL-3.0, para Mac, Windows, Linux e servidor próprio, com um assistente de IA opcional que fica desligado até você ativá-lo.** O alerta decisivo é que a IA pode ler e editar as suas notas sem nenhuma camada de permissões, então o provedor escolhido define para onde as notas vão.",
+    "leadAnswerBlock": "**O Trilium Notes (versão 0.108.1, lançada em 11 de dezembro de 2026) é um app de notas e base de conhecimento pessoal gratuito, sob licença AGPL-3.0, para Mac, Windows, Linux, Android e servidor próprio, com um assistente de IA opcional que fica desligado até você ativar.** A ressalva decisiva: a IA trabalha com suas notas reais. O provedor escolhido define para onde vai o conteúdo, e o modo de permissão define o que roda sem perguntar.",
     "quickAnswerTop": {
       "pt": {
         "question": "O Trilium Notes consegue usar um modelo local, como o Ollama?",
-        "answer": "Sim, segundo a documentação: com a integração de IA ativada, Ollama e LM Studio são provedores compatíveis e um provedor local mantém cada mensagem na máquina que executa o modelo. A integração não faz nada até você ativá-la e configurar um provedor.",
+        "answer": "Sim, segundo a documentação: com a integração de IA ativada, Ollama e LM Studio são provedores compatíveis e nada sai da máquina que executa o modelo. A integração não faz nada até você ativá-la e configurar um provedor.",
         "bullets": [
-          "Qualquer endpoint compatível com a API da OpenAI pode entrar como provedor personalizado, como OpenRouter, Groq ou Mistral.",
-          "Um servidor MCP embutido, desligado por padrão, permite que um agente externo, como o Claude Code, trabalhe com o seu banco de dados por meio de um token ETAPI.",
-          "Busca na web e acesso às notas vêm ativados por padrão em cada chat depois que a IA é ligada, e podem ser desligados no seletor de modelo; a busca na web envia os termos de busca do modelo à infraestrutura de busca do próprio provedor."
+          "Qualquer endpoint compatível com OpenAI pode ser adicionado como provedor, como Groq, Mistral ou Together.",
+          "Por padrão, o chat pergunta antes de a IA alterar uma nota; leituras rodam sozinhas, a menos que você escolha perguntar sempre.",
+          "Modelos do Ollama e do LM Studio não têm busca web própria; um buscador adicionado, como o SearXNG, recebe os termos."
         ],
-        "updatedDate": "2026-11"
+        "updatedDate": "2026-12"
       }
     },
     "toc": [
@@ -2150,16 +2345,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Manutenção: a versão 0.106.1 foi lançada em 23 de outubro de 2026 e o repositório foi atualizado em 3 de novembro de 2026, então não há aviso de projeto parado.",
-          "Custo: gratuito, sem planos pagos, contas nem recursos bloqueados, segundo o criador.",
-          "IA: opcional e desligada por padrão, com provedores locais (Ollama, LM Studio), provedores na nuvem e um servidor MCP embutido.",
-          "Celular: não há app oficial; o servidor oferece acesso pelo navegador e um app web instalável, e existe um app Android não oficial.",
-          "Segurança: as ferramentas de notas da IA não têm gerenciamento de permissões, então um assistente poderia apagar ou reorganizar notas."
+          "Manutenção: a versão 0.108.1 saiu em 11 de dezembro de 2026 e o repositório foi atualizado em 12 de dezembro de 2026, então não há aviso de projeto parado.",
+          "Custo: gratuito, sem planos pagos, contas ou recursos bloqueados, segundo o criador.",
+          "IA: opcional e desligada por padrão, com provedores locais (Ollama, LM Studio), na nuvem e por assinatura, além de um servidor MCP embutido.",
+          "Celular: app oficial para Android desde a versão 0.108.0; não encontramos download oficial para iPhone, onde resta o navegador ou um app de terceiros.",
+          "Segurança: as ferramentas de IA podem exigir aprovação, mas o Trilium não barra o modo sem perguntar nem assistentes externos via MCP."
         ],
         "callouts": [
           {
             "type": "note",
-            "text": "Esta análise se baseia em triliumnotes.org, na documentação, nas versões do GitHub e nos dados do repositório, conferidos em 3 de novembro de 2026. A PromptQuorum não instalou, executou nem mediu o desempenho do app, então velocidade, estabilidade e qualidade das respostas não foram avaliadas."
+            "text": "Esta análise se baseia em triliumnotes.org, na documentação, nas versões do GitHub, nos avisos de segurança e nos dados do repositório. O PromptQuorum não instalou, executou nem mediu o app, por isso não avalia velocidade, estabilidade ou qualidade das respostas."
           }
         ]
       },
@@ -2168,14 +2363,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "O que é o Trilium Notes?",
         "content": [
           "**O Trilium Notes é um app de notas construído em torno de uma árvore de notas, em que uma mesma nota pode ser colocada em vários ramos da árvore.** Os mantenedores são Elian Doran e a comunidade, que se baseiam no trabalho anterior de zadam, a quem o site atribui o período de 2017 a 2024; o repositório atual é o TriliumNext/Trilium.",
-          "O site lista tipos de nota para texto, Markdown, código, planilhas, canvas, diagramas Mermaid, mapas mentais e arquivos, além de visões de calendário, tabela, Kanban, mapa, apresentação e painel, rótulos e relações, revisões de notas, um web clipper e uma API REST. Os scripts usam JavaScript no frontend e no backend."
+          "O site lista tipos de nota para texto, Markdown, código, planilhas, canvas, diagramas Mermaid, mapas mentais e arquivos, além de visões de calendário, tabela, Kanban, mapa, apresentação e painel, rótulos e relações, revisões de notas, um web clipper e uma API REST. Os scripts usam JavaScript no frontend e no backend.",
+          "As últimas versões mudaram bastante. A 0.107.0 transformou as notas de texto em um editor de blocos com notas incorporadas e citadas e trouxe a aprovação das chamadas de IA; a 0.108.0 adicionou notas manuscritas (beta), layout para tablet, modo Vim, títulos recolhíveis e o primeiro app estável para Android."
         ]
       },
       "getIt": {
         "id": "get-it",
         "title": "Onde obter",
         "content": [
-          "**O Trilium Notes pode ser baixado de graça para Mac, Windows e Linux, e o mesmo projeto também roda como um servidor que você hospeda; os instaladores ficam no GitHub Releases.**"
+          "**O Trilium Notes pode ser baixado de graça para Mac, Windows, Linux e Android, e o mesmo projeto também roda como servidor que você hospeda; os instaladores estão no GitHub Releases.**"
         ],
         "columns": [
           "Opção",
@@ -2192,7 +2388,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Opção": "Linux",
-            "Como obter": "[Trilium Notes no GitHub Releases](https://github.com/TriliumNext/Trilium/releases/latest), AppImage, .deb, .rpm ou Flatpak para x64 ou ARM64"
+            "Como obter": "[Trilium Notes no GitHub Releases](https://github.com/TriliumNext/Trilium/releases/latest), AppImage, .deb, .rpm ou .zip em x64 ou ARM64; também no [Flathub](https://flathub.org/en/apps/org.triliumnotes.Trilium)"
           },
           {
             "Opção": "Servidor (Docker)",
@@ -2203,8 +2399,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Como obter": "Hospedagem de terceiros [PikaPods](https://www.pikapods.com/pods?run=trilium-next); ainda sem nuvem oficial"
           },
           {
-            "Opção": "Celular",
-            "Como obter": "Sem app oficial; use o servidor no navegador ou como PWA. Não oficial: TriliumDroid (Android)"
+            "Opção": "Android",
+            "Como obter": "[Google Play](https://play.google.com/store/apps/details?id=org.triliumnotes.trilium) ou APK no GitHub Releases"
+          },
+          {
+            "Opção": "iPhone",
+            "Como obter": "Sem download oficial encontrado; navegador, PWA ou o [Trinote](https://apps.apple.com/us/app/trinote/id6761228249), de terceiros"
           },
           {
             "Opção": "Preço",
@@ -2223,7 +2423,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Como obter": "[GitHub, AGPL-3.0](https://github.com/TriliumNext/Trilium)"
           }
         ],
-        "note": "Versão analisada: 0.106.1 (23 de outubro de 2026). Essa versão é uma atualização de segurança para o servidor e as imagens Docker, então quem roda o servidor deve estar nela. A documentação do Docker desaconselha a tag `latest`, porque ela pode levar você a uma nova versão secundária e atrapalhar a sincronização; fixe uma tag de versão."
+        "note": "Versão analisada: 0.108.1 (11 de dezembro de 2026), uma versão de manutenção com duas correções de segurança. Versões diferentes podem não sincronizar, então atualize servidor e clientes juntos. A documentação do Docker desaconselha a tag `latest`, que pode pular de versão menor; fixe uma tag."
       },
       "requirements": {
         "id": "requirements",
@@ -2239,7 +2439,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Item": "Computador",
-            "O que as fontes dizem": "Versões para Mac (Apple silicon e Intel), Windows (x64 e ARM64) e Linux (x64 e ARM64) no GitHub Releases"
+            "O que as fontes dizem": "Builds para Mac (Apple silicon e Intel), Windows (x64 e ARM64) e Linux (x64 e ARM64) no GitHub Releases"
           },
           {
             "Item": "Servidor",
@@ -2254,7 +2454,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "O que as fontes dizem": "Nenhuma; o criador afirma que não há contas"
           }
         ],
-        "note": "O contêiner Docker padrão exige privilégios de root, segundo a documentação; existe uma imagem sem root. Expor o servidor à internet exige as configurações de HTTPS e autenticação descritas na documentação."
+        "note": "O contêiner Docker inicia como root e depois executa o Trilium como usuário sem privilégios; desde a 0.107.0 também pode rodar sem root. Expor o servidor à internet exige os ajustes de HTTPS e autenticação da documentação."
       },
       "gettingStarted": {
         "id": "getting-started",
@@ -2269,7 +2469,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "title": "Fixe uma versão",
-            "whyItMatters": "No Docker, use uma tag de versão específica em vez de latest, para que uma atualização automática não quebre a sincronização."
+            "whyItMatters": "No Docker, use uma tag de versão específica em vez de latest e mantenha o servidor e todos os clientes de desktop e celular em versões que sincronizem entre si."
           },
           {
             "title": "Sincronize se rodar um servidor",
@@ -2277,7 +2477,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "title": "Ative a IA só se quiser",
-            "whyItMatters": "A integração de IA não faz nada até você ativá-la e configurar um provedor; escolha Ollama ou LM Studio para manter as notas na sua máquina."
+            "whyItMatters": "A integração de IA não faz nada até você ativá-la e configurar um provedor; com Ollama ou LM Studio as notas ficam na sua máquina. Confira o modo de permissão no menu de ferramentas."
           }
         ]
       },
@@ -2292,7 +2492,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Busca.** Busca aproximada por título e busca em texto completo, incluindo texto extraído por OCR de imagens e PDFs.",
           "**Notas protegidas.** Notas selecionadas podem ser criptografadas; todo o resto é armazenado sem criptografia por padrão.",
           "**Publicação e acesso.** Uma subárvore de notas pode ser publicada como site somente leitura (apenas no servidor), com login em duas etapas por TOTP e OpenID Connect.",
-          "**Chat de IA e ferramentas.** Chat com as suas notas, um assistente que pode buscar e editar por meio de ferramentas de notas embutidas e um servidor MCP para agentes externos."
+          "**Chat e ferramentas de IA.** Conversa com suas notas, um assistente que busca e edita por ferramentas com pedido de aprovação e um servidor MCP para agentes externos.",
+          "**Importação e escrita à mão.** Importa de OneNote, Notion, Evernote, Google Keep, Obsidian e outros apps; as notas manuscritas estão em beta."
         ],
         "note": "A página de privacidade da IA diz que um modelo local pode lidar com chamadas de ferramentas de forma menos confiável do que um modelo na nuvem; as fontes não trazem números de desempenho."
       },
@@ -2300,13 +2501,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "privacy",
         "title": "Fluxo de dados e privacidade",
         "content": [
-          "**As suas notas ficam em um banco de dados SQLite local, sem criptografia, a menos que você marque uma nota como protegida; as notas protegidas usam AES-128-CBC.** Com a IA desligada, a função de IA não envia nada a lugar nenhum. A documentação diz que o provedor escolhido determina para onde as notas vão. A política de privacidade diz que o Trilium Notes não coleta nem envia dados da sua instalação e não tem análises nem telemetria; o app consulta periodicamente a página de versões do GitHub para verificar se há uma versão estável mais nova e baixa dicionários de ortografia conforme necessário.",
-          "Com um provedor na nuvem (Anthropic, OpenAI, Google, DeepSeek ou um endpoint personalizado compatível com a API da OpenAI), o conteúdo das notas que você expõe vai para esse provedor; com Ollama ou LM Studio, a página de privacidade da IA diz que cada mensagem permanece na máquina que executa o modelo. A busca na web, quando ativada, envia os termos de busca do modelo à infraestrutura de busca do próprio provedor. Os anexos são enviados ao provedor sem pré-processamento, como OCR. As ferramentas de notas não têm gerenciamento de permissões, então um modelo poderia apagar notas ou bagunçar a sua árvore; notas apagadas podem ser restauradas e as edições criam revisões, mas alterações de atributos não têm histórico. O servidor MCP embutido vem desligado por padrão; quando ativado, um token ETAPI dá o mesmo acesso total de leitura e escrita às suas notas que a API REST."
+          "**Suas notas ficam em um banco SQLite, sem criptografia a menos que você marque uma nota como protegida; as protegidas usam AES-128-CBC.** A política de privacidade diz que o Trilium Notes não coleta dados da sua instalação e não tem análise de uso, telemetria ou relatórios de falha. As versões desktop e servidor consultam periodicamente o GitHub por uma versão estável nova, o que pode ser desligado, e a versão desktop baixa dicionários quando necessário. Sincronização, mapas, visualizações web e IA contatam outros serviços quando usados.",
+          "A IA não envia nada até você mandar uma mensagem, exceto sua chave de API ao buscar a lista de modelos de um provedor. Com provedor na nuvem ou por assinatura, o conteúdo exposto vai para esse provedor; com Ollama ou LM Studio, a página de privacidade da IA diz que nada sai da máquina que executa o modelo. Antes de uma ferramenta rodar, o chat pode pedir sua permissão: o modo inicial pergunta antes de alterações e permite ler e buscar sem perguntar, e o modo sem perguntar libera também as alterações. A etiqueta #excludeFromLlm esconde uma nota das ferramentas de IA e do servidor MCP, e notas protegidas são tratadas como as demais enquanto a sessão protegida estiver aberta. O servidor MCP vem desligado; ligado, um token ETAPI dá acesso total de leitura e escrita, e o Trilium não pede aprovação para chamadas do assistente externo.",
+          "Com a busca na web ativada, os termos do modelo vão para a busca do provedor do modelo ou para o buscador que você adicionou. Os anexos vão ao provedor sem pré-processamento como OCR. Notas apagadas podem ser restauradas e edições geram revisões, mas mudanças de atributos não têm histórico."
         ],
         "callouts": [
           {
             "type": "note",
-            "text": "Estas são declarações do criador, não resultados de auditoria, e a PromptQuorum não inspecionou o tráfego de rede. A política de privacidade não nomeia um operador, um endereço de contato nem uma data de atualização."
+            "text": "São declarações do criador, não resultados de auditoria, e o PromptQuorum não inspecionou o tráfego de rede. A política não nomeia empresa ou pessoa responsável nem data de atualização; dúvidas vão para as issues do GitHub."
           }
         ]
       },
@@ -2325,9 +2527,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "**Desempenho.** Velocidade com bancos de dados grandes, uso de memória e qualidade das respostas de modelos locais não foram testados.",
           "**Declarações de privacidade.** A política e a página de privacidade da IA são declarações do criador; o tráfego de rede, as prévias de links e o web clipper não foram examinados.",
-          "**Celular.** Não há app oficial para celular, e o app Android não oficial não foi examinado.",
+          "**Celular.** O app Android não foi testado e não encontramos download oficial para iPhone.",
           "**Requisitos.** Não há requisitos mínimos de SO, RAM ou disco publicados para o app de computador.",
-          "**Limites de segurança da IA.** A documentação afirma que não há gerenciamento de permissões para as ferramentas de notas, e não foi testado com que confiabilidade um modelo se mantém dentro do pedido."
+          "**Limites de segurança da IA.** A aprovação e a etiqueta de exclusão estão documentadas; não foi testado se funcionam de forma confiável nem se um modelo se atém ao pedido."
         ]
       },
       "vsAlternatives": {
@@ -2344,7 +2546,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "App": "[Logseq](/pt/power-local-llm/logseq-review)",
             "Plataformas": "Mac, Windows, Linux, iPhone, Android, web",
-            "Preço / licença": "Grátis / AGPL-3.0",
+            "Preço / licença": "Grátis; sync pago opcional / AGPL-3.0",
             "Diferença principal": "Outliner de código aberto; IA só por um servidor MCP opcional"
           },
           {
@@ -2358,6 +2560,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Plataformas": "Mac, Windows, Linux",
             "Preço / licença": "Grátis / AGPL-3.0-or-later",
             "Diferença principal": "Arquivos Markdown em um cofre com Git"
+          },
+          {
+            "App": "[Joplin](https://joplinapp.org)",
+            "Plataformas": "Mac, Windows, Linux, iPhone, Android",
+            "Preço / licença": "Grátis; nuvem paga opcional / código aberto",
+            "Diferença principal": "Notas Markdown com sync e criptografia de ponta a ponta"
+          },
+          {
+            "App": "[Obsidian](https://obsidian.md)",
+            "Plataformas": "Mac, Windows, Linux, iPhone, Android",
+            "Preço / licença": "Grátis; sync pago opcional / proprietário",
+            "Diferença principal": "Arquivos Markdown locais com links e plugins"
           }
         ],
         "note": "Confirme o preço, a licença e as plataformas de cada app na página dele antes de escolher."
@@ -2368,38 +2582,56 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "faqs": [
           {
             "q": "Existe um app oficial do Trilium Notes para iPhone ou Android?",
-            "a": "Não. O servidor inclui um frontend web para celular que você pode instalar como app web (PWA), e a comunidade mantém um app Android não oficial chamado TriliumDroid, que o site diz funcionar offline."
+            "a": "Para Android, sim: a versão 0.108.0 trouxe o primeiro lançamento estável, no Google Play e como APK no GitHub. O app guarda uma cópia completa das notas, funciona offline e sincroniza com um servidor da mesma versão. Não encontramos download oficial para iPhone; use o servidor no navegador ou como app web, ou um cliente de terceiros como o Trinote."
           },
           {
-            "q": "O Trilium Notes é o mesmo Trilium original de zadam?",
-            "a": "Ele se baseia nesse projeto: o site atribui a zadam o período de 2017 a 2024 e a Elian Doran e à comunidade a partir de 2024. O repositório a usar é o TriliumNext/Trilium."
+            "q": "O Trilium Notes é o mesmo que o Trilium original do zadam?",
+            "a": "Ele se baseia nesse projeto: o site atribui a zadam os anos de 2017 a 2024 e a Elian Doran e à comunidade o período a partir de 2024. O repositório a usar é TriliumNext/Trilium."
           },
           {
-            "q": "Quais provedores de IA o Trilium Notes aceita?",
-            "a": "Anthropic, OpenAI, Google (Gemini) e DeepSeek com chaves de API, o Claude Code como única opção por assinatura que a documentação cita por ora, Ollama e LM Studio localmente e qualquer endpoint compatível com a API da OpenAI, como OpenRouter, Groq ou Mistral."
+            "q": "Quais provedores de IA o Trilium Notes suporta?",
+            "a": "Anthropic, OpenAI, Google Gemini, DeepSeek e OpenRouter com chaves de API; as opções por assinatura Claude Code, GitHub Copilot, Google Antigravity e OpenAI Codex; Ollama e LM Studio localmente; e qualquer endpoint compatível com OpenAI, como Groq ou Mistral."
           },
           {
-            "q": "Com que frequência o Trilium Notes recebe versões novas?",
-            "a": "As versões do GitHub mostram a 0.104.1 em 25 de julho, a 0.105.0 em 19 de agosto, a 0.106.0 em 25 de setembro e a 0.106.1 em 23 de outubro de 2026, ou seja, cerca de uma por mês."
+            "q": "Com que frequência o Trilium Notes é lançado?",
+            "a": "As versões do GitHub mostram a 0.106.0 em 25 de setembro, a 0.106.1 em 23 de outubro, a 0.107.0 em 8 de novembro, a 0.108.0 em 29 de novembro e a 0.108.1 em 11 de dezembro de 2026."
+          },
+          {
+            "q": "O Trilium Notes é seguro?",
+            "a": "Use a versão atual. O projeto publica avisos de segurança no GitHub; várias falhas, algumas de gravidade alta, foram corrigidas na 0.107.0, e a 0.108.1 corrige mais duas de alcance limitado. Notas não protegidas não são criptografadas, e um servidor exposto precisa de HTTPS e login seguro. O PromptQuorum não auditou o app."
+          },
+          {
+            "q": "Quais são as alternativas ao Trilium Notes?",
+            "a": "Joplin, se você quer apps de celular e sincronização criptografada de ponta a ponta; Obsidian para arquivos Markdown locais (não é código aberto); Logseq como outliner aberto; SiYuan para referências de blocos; e Tolaria para Markdown em um repositório Git."
+          },
+          {
+            "q": "Como começar a usar o Trilium Notes?",
+            "a": "Baixe o app de desktop no GitHub Releases ou rode o servidor com Docker se quiser acesso pelo navegador e sincronização. Crie notas na árvore e ative a IA nas opções só se quiser."
+          },
+          {
+            "q": "O Trilium Notes importa notas de outros apps?",
+            "a": "Segundo o projeto, sim: importa de OneNote, Notion, Evernote, Google Keep, Obsidian e outros, com importação e exportação em Markdown. O PromptQuorum não testou se as importações são completas."
           }
         ]
       },
       "verdict": {
         "id": "verdict",
         "title": "Veredito",
-        "content": "O Trilium Notes oferece uma base de conhecimento em árvore, gratuita e sob AGPL-3.0, para Mac, Windows, Linux e servidor próprio, com IA opcional via Ollama, LM Studio ou provedores na nuvem, e lança cerca de uma versão por mês. Em contrapartida, a política de privacidade não nomeia operador nem contato, não há app oficial para celular, as ferramentas de notas da IA não têm gerenciamento de permissões, e a velocidade e a qualidade das respostas não foram testadas. Serve para quem hospeda os próprios serviços e para quem gosta de árvores e relações e mantém a IA desligada ou apontada para um modelo local; quem precisa de afirmações de privacidade auditadas deve tratar a documentação como uma declaração, não como prova."
+        "content": "O Trilium Notes oferece uma base de conhecimento em árvore, gratuita e AGPL-3.0, para Mac, Windows, Linux, Android e seu próprio servidor, com IA opcional via Ollama, LM Studio ou provedores na nuvem, e lançou várias versões desde setembro. Em contrapartida, a política de privacidade não nomeia responsável, não encontramos app oficial para iPhone, o acesso da IA às notas pede atenção ao modo de permissão, e velocidade e qualidade das respostas não foram testadas. Serve a quem hospeda o próprio servidor e gosta de árvores e relações, mantendo a IA desligada ou apontada para um modelo local; quem precisa de privacidade auditada deve ler a documentação como declaração, não como prova."
       },
       "sources": {
         "id": "sources",
         "title": "Fontes",
         "items": [
-          "[Site do Trilium Notes](https://triliumnotes.org) — recursos, plataformas, licença e resumo da IA, conferido em 3 de novembro de 2026.",
-          "[Documentação de IA do Trilium Notes](https://docs.triliumnotes.org/user-guide/llm) — provedores, servidor MCP e avisos, conferido em 3 de novembro de 2026.",
-          "[Política de privacidade do Trilium Notes](https://docs.triliumnotes.org/user-guide/misc/privacy-policy) — coleta de dados, telemetria e verificações de atualização, conferido em 3 de novembro de 2026.",
-          "[Página de privacidade da IA do Trilium Notes](https://docs.triliumnotes.org/user-guide/llm/Privacy) — dados enviados por tipo de provedor, busca na web e MCP, conferido em 3 de novembro de 2026.",
-          "[Documentação do servidor do Trilium Notes](https://docs.triliumnotes.org/user-guide/setup/server) — opções de instalação e configuração, conferido em 3 de novembro de 2026.",
-          "[Documentação do Docker do Trilium Notes](https://docs.triliumnotes.org/user-guide/setup/server/installation/docker) — imagem, porta e avisos, conferido em 3 de novembro de 2026.",
-          "[Trilium Notes no GitHub](https://github.com/TriliumNext/Trilium) — versões, arquivos e licença, conferido em 3 de novembro de 2026."
+          "[Site do Trilium Notes](https://triliumnotes.org) — recursos, plataformas, licença e resumo da IA.",
+          "[Documentação de IA do Trilium Notes](https://docs.triliumnotes.org/user-guide/llm) — provedores, servidor MCP e avisos.",
+          "[Política de privacidade do Trilium Notes](https://docs.triliumnotes.org/user-guide/misc/privacy-policy) — coleta de dados, telemetria e verificações de atualização.",
+          "[Página de privacidade da IA do Trilium Notes](https://docs.triliumnotes.org/user-guide/llm/Privacy) — dados enviados por tipo de provedor, busca na web e MCP.",
+          "[Documentação do servidor do Trilium Notes](https://docs.triliumnotes.org/user-guide/setup/server) — opções de instalação e configuração.",
+          "[Documentação do Docker do Trilium Notes](https://docs.triliumnotes.org/user-guide/setup/server/installation/docker) — imagem, porta e avisos.",
+          "[Trilium Notes no GitHub](https://github.com/TriliumNext/Trilium) — versões, arquivos e licença.",
+          "[Versões do Trilium Notes](https://github.com/TriliumNext/Trilium/releases) — datas e notas de cada versão.",
+          "[Avisos de segurança do Trilium Notes](https://github.com/TriliumNext/Trilium/security/advisories) — falhas publicadas e versões corrigidas."
         ]
       },
       "relatedReading": {
@@ -2418,7 +2650,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-11-03",
-    "dateModified": "2026-11-03",
+    "dateModified": "2026-12-13",
     "next_refresh_due": "2027-05-03",
     "theme": "Productivity & Knowledge Tools",
     "heroImage": "/images/trilium-notes-review-hero-ar.webp",
@@ -2428,7 +2660,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "metaDescription": "مراجعة Trilium Notes: ملاحظات مجانية بترخيص AGPL-3.0 لأجهزة Mac وWindows وLinux وخادمك، مع ذكاء اصطناعي اختياري عبر Ollama أو LM Studio أو السحابة.",
     "twitterDescription": "مراجعة Trilium Notes: ملاحظات مفتوحة المصدر ومجانية على سطح مكتبك أو خادمك الخاص، مع ذكاء اصطناعي اختياري عبر Ollama أو LM Studio أو مزوّدين سحابيين. ما تؤكده المصادر وما لا تؤكده.",
     "audience": "من يدوّنون الملاحظات ويستضيفون خدماتهم بأنفسهم ويريدون معرفة كلفة Trilium Notes، وطريقة تثبيته، وما يستطيع ذكاؤه الاصطناعي الاختياري الوصول إليه، وأي ادعاءات تتركها المصادر مفتوحة.",
-    "readTime": "6 دقائق للقراءة",
+    "readTime": "8 دقائق للقراءة",
     "educationalLevel": "Beginner",
     "affiliateDisclosure": false,
     "primaryTerm": "مراجعة Trilium Notes",
@@ -2452,17 +2684,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Windows PC",
       "Linux PC"
     ],
-    "leadAnswerBlock": "**Trilium Notes (الإصدار 0.106.1، صدر في 23 أكتوبر 2026) تطبيق مجاني بترخيص AGPL-3.0 لتدوين الملاحظات وبناء قاعدة معرفة شخصية على Mac وWindows وLinux وخادم مستضاف ذاتيًا، مع مساعد ذكاء اصطناعي اختياري يبقى متوقفًا حتى تفعّله.** والتحفظ الحاسم أن الذكاء الاصطناعي يستطيع قراءة ملاحظاتك وتعديلها دون طبقة صلاحيات، فالمزوّد الذي تختاره هو الذي يحدد أين تذهب ملاحظاتك.",
+    "leadAnswerBlock": "**Trilium Notes (الإصدار 0.108.1، صدر في 11 ديسمبر 2026) تطبيق ملاحظات وقاعدة معرفة شخصية مجاني برخصة AGPL-3.0 لأنظمة Mac وWindows وLinux وAndroid ولخادم تستضيفه بنفسك، مع مساعد ذكاء اصطناعي اختياري يبقى معطلاً حتى تفعّله.** التحفظ الأهم أن الذكاء الاصطناعي يعمل على ملاحظاتك الفعلية: المزوّد الذي تختاره يحدد وجهة المحتوى، ووضع الأذونات يحدد ما يُنفَّذ دون سؤالك.",
     "quickAnswerTop": {
       "ar": {
         "question": "هل يستطيع Trilium Notes استخدام نموذج محلي مثل Ollama؟",
-        "answer": "نعم، بحسب الوثائق: بعد تفعيل تكامل الذكاء الاصطناعي يكون Ollama وLM Studio من المزوّدين المدعومين، ويُبقي المزوّد المحلي كل رسالة على الجهاز الذي يشغّل النموذج. ولا يفعل التكامل شيئًا حتى تفعّله وتضبط مزوّدًا.",
+        "answer": "نعم، وفق الوثائق: بعد تفعيل تكامل الذكاء الاصطناعي يكون Ollama وLM Studio مدعومين، ولا يغادر أي شيء الجهاز الذي يشغّل النموذج. ولا يفعل التكامل شيئاً حتى تفعّله وتضبط مزوّداً.",
         "bullets": [
-          "يمكن إضافة أي نقطة نهاية متوافقة مع OpenAI مزوّدًا مخصصًا، مثل OpenRouter أو Groq أو Mistral.",
-          "يتيح خادم MCP مدمج، وهو متوقف افتراضيًا، لوكيل خارجي مثل Claude Code العمل مع قاعدة بياناتك عبر رمز ETAPI.",
-          "يكون البحث على الويب والوصول إلى الملاحظات مفعّلين افتراضيًا لكل محادثة بعد تفعيل الذكاء الاصطناعي، ويمكن إيقافهما من محدد النموذج؛ ويرسل البحث على الويب عبارات بحث النموذج إلى البنية التحتية للبحث لدى المزوّد نفسه."
+          "يمكن إضافة أي نقطة وصول متوافقة مع OpenAI كمزوّد مخصص، مثل Groq أو Mistral أو Together.",
+          "افتراضياً تسأل المحادثة قبل أن يغيّر الذكاء الاصطناعي ملاحظة، أما القراءة فتُنفَّذ دون سؤال ما لم تختر السؤال دائماً.",
+          "نماذج Ollama وLM Studio بلا بحث ويب مدمج، وإضافة محرك مثل SearXNG ترسل إليه عبارات البحث."
         ],
-        "updatedDate": "2026-11"
+        "updatedDate": "2026-12"
       }
     },
     "toc": [
@@ -2539,16 +2771,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "الصيانة: صدر الإصدار 0.106.1 في 23 أكتوبر 2026 وحُدّث المستودع في 3 نوفمبر 2026، فلا ينطبق تحذير المشروع المتوقف.",
-          "التكلفة: مجاني، بلا خطط مدفوعة أو حسابات أو ميزات مقيّدة بالدفع بحسب المطوّر.",
-          "الذكاء الاصطناعي: اختياري ومتوقف افتراضيًا، مع مزوّدين محليين (Ollama وLM Studio) ومزوّدين سحابيين وخادم MCP مدمج.",
-          "الهاتف: لا يوجد تطبيق رسمي للهاتف؛ يوفّر الخادم متصفحًا وتطبيق ويب قابلًا للتثبيت، ويوجد تطبيق Android غير رسمي.",
-          "الأمان: أدوات الملاحظات في الذكاء الاصطناعي بلا إدارة صلاحيات، فقد يحذف المساعد ملاحظات أو يعيد ترتيبها."
+          "الصيانة: صدر الإصدار 0.108.1 في 11 ديسمبر 2026 وحُدِّث المستودع في 12 ديسمبر 2026، لذا لا ينطبق تحذير المشروع المتوقف.",
+          "التكلفة: مجاني، دون خطط مدفوعة أو حسابات أو ميزات محجوبة وفق المطوّر.",
+          "الذكاء الاصطناعي: اختياري ومعطّل افتراضياً، مع مزوّدين محليين (Ollama وLM Studio) وسحابيين وبالاشتراك، وخادم MCP مدمج.",
+          "الجوال: تطبيق Android رسمي منذ الإصدار 0.108.0، ولم نجد تنزيلاً رسمياً لـ iPhone، فيبقى المتصفح أو تطبيق من طرف ثالث.",
+          "الأمان: يمكن اشتراط الموافقة على أدوات الذكاء الاصطناعي، لكن Trilium لا يقيّد وضع عدم السؤال ولا المساعدين الخارجيين عبر MCP."
         ],
         "callouts": [
           {
             "type": "note",
-            "text": "تستند هذه المراجعة إلى triliumnotes.org والوثائق وإصدارات GitHub وبيانات المستودع، وقد روجعت في 3 نوفمبر 2026. لم تثبّت PromptQuorum التطبيق ولم تشغّله ولم تقِس أداءه، لذلك لا تُقيَّم السرعة ولا الاستقرار ولا جودة الإجابات."
+            "text": "تستند هذه المراجعة إلى triliumnotes.org والوثائق وإصدارات GitHub ونشرات الأمان وبيانات المستودع. لم يثبّت PromptQuorum التطبيق ولم يشغّله أو يقِسه، لذا لا تقييم للسرعة أو الاستقرار أو جودة الإجابات."
           }
         ]
       },
@@ -2557,14 +2789,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "ما هو Trilium Notes؟",
         "content": [
           "**Trilium Notes تطبيق لتدوين الملاحظات مبني على شجرة من الملاحظات، يمكن فيها وضع الملاحظة الواحدة في عدة فروع.** المسؤولون عنه هم Elian Doran والمجتمع، بناءً على عمل zadam السابق الذي يذكره الموقع للفترة من 2017 إلى 2024؛ والمستودع الحالي هو TriliumNext/Trilium.",
-          "يذكر الموقع أنواع ملاحظات للنص وMarkdown والشيفرة وجداول البيانات واللوحات (canvas) ومخططات Mermaid والخرائط الذهنية والملفات، إضافة إلى عروض التقويم والجدول وKanban والخريطة الجغرافية والعرض التقديمي ولوحة المعلومات، والوسوم والعلاقات، وإصدارات الملاحظات، ومقصّ الويب، وREST API. وتعتمد البرمجة النصية على JavaScript للواجهة الأمامية والخلفية."
+          "يذكر الموقع أنواع ملاحظات للنص وMarkdown والشيفرة وجداول البيانات واللوحات (canvas) ومخططات Mermaid والخرائط الذهنية والملفات، إضافة إلى عروض التقويم والجدول وKanban والخريطة الجغرافية والعرض التقديمي ولوحة المعلومات، والوسوم والعلاقات، وإصدارات الملاحظات، ومقصّ الويب، وREST API. وتعتمد البرمجة النصية على JavaScript للواجهة الأمامية والخلفية.",
+          "غيّرت الإصدارات الأخيرة الكثير. حوّل الإصدار 0.107.0 الملاحظات النصية إلى محرر كتل يتيح تضمين ملاحظات أخرى واقتباسها، وأضاف الموافقة على استدعاءات أدوات الذكاء الاصطناعي. وأضاف 0.108.0 ملاحظات الكتابة اليدوية (تجريبية) وتخطيطاً للأجهزة اللوحية ووضع Vim وعناوين قابلة للطي وأول تطبيق Android مستقر."
         ]
       },
       "getIt": {
         "id": "get-it",
         "title": "كيف تحصل عليه",
         "content": [
-          "**يمكن تنزيل Trilium Notes مجانًا لأجهزة Mac وWindows وLinux، ويعمل المشروع نفسه أيضًا خادمًا تستضيفه بنفسك؛ والمثبّتات مستضافة على GitHub Releases.**"
+          "**يمكن تنزيل Trilium Notes مجاناً لأنظمة Mac وWindows وLinux وAndroid، ويعمل المشروع نفسه خادماً تستضيفه بنفسك؛ وتوجد ملفات التثبيت في GitHub Releases.**"
         ],
         "columns": [
           "الخيار",
@@ -2581,7 +2814,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "الخيار": "Linux",
-            "مصدر الحصول عليه": "[Trilium Notes على GitHub Releases](https://github.com/TriliumNext/Trilium/releases/latest)، AppImage أو .deb أو .rpm أو Flatpak لـ x64 أو ARM64"
+            "مصدر الحصول عليه": "[Trilium Notes على GitHub Releases](https://github.com/TriliumNext/Trilium/releases/latest)، AppImage أو .deb أو .rpm أو Flatpak لـ x64 أو ARM64، AppImage أو .deb أو .rpm أو .zip لمعمارية x64 أو ARM64، ومتاح أيضاً على [Flathub](https://flathub.org/en/apps/org.triliumnotes.Trilium)"
           },
           {
             "الخيار": "الخادم (Docker)",
@@ -2592,8 +2825,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "مصدر الحصول عليه": "استضافة [PikaPods](https://www.pikapods.com/pods?run=trilium-next) من طرف ثالث؛ لا توجد نسخة سحابية رسمية بعد"
           },
           {
-            "الخيار": "الهاتف",
-            "مصدر الحصول عليه": "لا يوجد تطبيق رسمي؛ استخدم الخادم في المتصفح أو PWA. غير رسمي: TriliumDroid (Android)"
+            "الخيار": "Android",
+            "مصدر الحصول عليه": "[Google Play](https://play.google.com/store/apps/details?id=org.triliumnotes.trilium) أو ملف APK من GitHub Releases"
+          },
+          {
+            "الخيار": "iPhone",
+            "مصدر الحصول عليه": "لم نجد تنزيلاً رسمياً؛ المتصفح أو PWA أو [Trinote](https://apps.apple.com/us/app/trinote/id6761228249) من طرف ثالث"
           },
           {
             "الخيار": "السعر",
@@ -2612,7 +2849,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "مصدر الحصول عليه": "[GitHub، ترخيص AGPL-3.0](https://github.com/TriliumNext/Trilium)"
           }
         ],
-        "note": "الإصدار الذي روجع: 0.106.1 (23 أكتوبر 2026). هذا الإصدار تحديث أمني لصور الخادم وDocker، فعلى من يشغّل الخادم أن يكون عليه. تحذّر وثائق Docker من وسم `latest` لأنه قد ينقلك إلى إصدار فرعي جديد ويربك المزامنة؛ فثبّت وسم إصدار محددًا."
+        "note": "الإصدار المراجَع: 0.108.1 (11 ديسمبر 2026)، إصدار صيانة يتضمن إصلاحين أمنيين. قد لا تتزامن الإصدارات المختلفة، فحدّث الخادم والعملاء معاً. تنصح وثائق Docker بتجنب الوسم `latest` لأنه قد ينقلك إلى إصدار فرعي جديد؛ ثبّت وسماً محدداً."
       },
       "requirements": {
         "id": "requirements",
@@ -2628,7 +2865,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "البند": "سطح المكتب",
-            "ما تقوله المصادر": "إصدارات لأجهزة Mac (Apple silicon وIntel) وWindows (x64 وARM64) وLinux (x64 وARM64) على GitHub Releases"
+            "ما تقوله المصادر": "إصدارات Mac (Apple silicon وIntel) وWindows (x64 وARM64) وLinux (x64 وARM64) في GitHub Releases"
           },
           {
             "البند": "الخادم",
@@ -2643,7 +2880,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "ما تقوله المصادر": "لا يوجد؛ يذكر المطوّر أنه لا توجد حسابات"
           }
         ],
-        "note": "تحتاج حاوية Docker القياسية إلى صلاحيات الجذر بحسب الوثائق؛ وتوجد صورة بدون جذر. أما تشغيل الخادم على الإنترنت العام فيتطلب إعدادات HTTPS والمصادقة التي تصفها الوثائق."
+        "note": "تبدأ حاوية Docker بصلاحيات root ثم تشغّل Trilium بمستخدم غير مميز، ومنذ 0.107.0 يمكن تشغيلها دون root. يتطلب عرض الخادم على الإنترنت إعدادات HTTPS والمصادقة المذكورة في الوثائق."
       },
       "gettingStarted": {
         "id": "getting-started",
@@ -2658,7 +2895,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "title": "ثبّت إصدارًا محددًا",
-            "whyItMatters": "مع Docker استخدم وسم إصدار محددًا بدل latest حتى لا تؤدي ترقية تلقائية إلى إرباك المزامنة."
+            "whyItMatters": "في Docker استخدم وسم إصدار محدداً بدل latest، وأبقِ الخادم وجميع أجهزة سطح المكتب والجوال على إصدارات تتزامن فيما بينها."
           },
           {
             "title": "زامن إذا شغّلت خادمًا",
@@ -2666,7 +2903,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "title": "فعّل الذكاء الاصطناعي إن أردته فقط",
-            "whyItMatters": "لا يفعل تكامل الذكاء الاصطناعي شيئًا حتى تفعّله وتضبط مزوّدًا؛ اختر Ollama أو LM Studio لإبقاء الملاحظات على جهازك."
+            "whyItMatters": "لا يفعل تكامل الذكاء الاصطناعي شيئاً حتى تفعّله وتضبط مزوّداً؛ ومع Ollama أو LM Studio تبقى الملاحظات على جهازك. راجع وضع الأذونات في قائمة الأدوات."
           }
         ]
       },
@@ -2681,7 +2918,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**البحث.** بحث تقريبي في العناوين وبحث في النص الكامل، يشمل نص OCR من الصور وملفات PDF.",
           "**الملاحظات المحمية.** يمكن تشفير ملاحظات محددة؛ وكل ما عداها مخزّن دون تشفير افتراضيًا.",
           "**النشر والوصول.** يمكن نشر شجرة فرعية من الملاحظات موقعًا للقراءة فقط (على الخادم فقط)، مع تسجيل دخول متعدد العوامل عبر TOTP وOpenID Connect.",
-          "**دردشة الذكاء الاصطناعي وأدواته.** دردشة مع ملاحظاتك، ومساعد يستطيع البحث والتعديل عبر أدوات ملاحظات مدمجة، وخادم MCP للوكلاء الخارجيين."
+          "**محادثة الذكاء الاصطناعي وأدواته.** محادثة ملاحظاتك، ومساعد يبحث ويعدّل عبر أدوات تطلب الموافقة، وخادم MCP للوكلاء الخارجيين.",
+          "**الاستيراد والكتابة اليدوية.** استيراد من OneNote وNotion وEvernote وGoogle Keep وObsidian وغيرها؛ وملاحظات الكتابة اليدوية تجريبية."
         ],
         "note": "تقول صفحة خصوصية الذكاء الاصطناعي إن النموذج المحلي قد يتعامل مع استدعاءات الأدوات بموثوقية أقل من النموذج السحابي؛ ولا تقدّم المصادر أرقام أداء."
       },
@@ -2689,13 +2927,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "privacy",
         "title": "تدفق البيانات والخصوصية",
         "content": [
-          "**تُخزَّن ملاحظاتك في قاعدة بيانات SQLite محلية، دون تشفير ما لم تضع علامة «محمية» على ملاحظة؛ وتستخدم الملاحظات المحمية AES-128-CBC.** ومع إيقاف الذكاء الاصطناعي لا ترسل ميزته أي شيء إلى أي مكان. وتقول الوثائق إن المزوّد الذي تختاره هو الذي يحدد أين تذهب ملاحظاتك. وتقول سياسة الخصوصية إن Trilium Notes لا يجمع ولا يرسل أي بيانات من تثبيتك وليس فيه تحليلات ولا قياس عن بُعد؛ ويستعلم التطبيق دوريًا عن صفحة إصدارات GitHub للتحقق من وجود إصدار مستقر أحدث، وينزّل قواميس التدقيق الإملائي عند الحاجة.",
-          "مع مزوّد سحابي (Anthropic أو OpenAI أو Google أو DeepSeek أو نقطة نهاية مخصصة متوافقة مع OpenAI) يذهب محتوى الملاحظات الذي تتيحه إلى ذلك المزوّد؛ ومع Ollama أو LM Studio تقول صفحة خصوصية الذكاء الاصطناعي إن كل رسالة تبقى على الجهاز الذي يشغّل النموذج. وعند تفعيل البحث على الويب تُرسل عبارات بحث النموذج إلى البنية التحتية للبحث لدى المزوّد نفسه. وتُرسل المرفقات إلى المزوّد دون معالجة مسبقة مثل OCR. وأدوات الملاحظات بلا إدارة صلاحيات، فقد يحذف النموذج ملاحظات أو يزحم شجرتك؛ ويمكن استعادة الملاحظات المحذوفة وتنشئ التعديلات إصدارات، لكن تغييرات السمات (attributes) بلا سجل. وخادم MCP المدمج متوقف افتراضيًا؛ وعند تفعيله يمنح رمز ETAPI الوصول الكامل نفسه للقراءة والكتابة إلى ملاحظاتك كما تمنحه واجهة REST API."
+          "**تُحفظ ملاحظاتك في قاعدة بيانات SQLite دون تشفير ما لم تعلّم ملاحظة بأنها محمية، وتستخدم المحمية AES-128-CBC.** تقول سياسة الخصوصية إن Trilium Notes لا يجمع أي بيانات من تثبيتك وليس فيه تحليلات أو قياس عن بُعد أو تقارير أعطال. يسأل إصدارا سطح المكتب والخادم GitHub دورياً عن إصدار مستقر أحدث، ويمكن إيقاف ذلك، وينزّل إصدار سطح المكتب قواميس الإملاء عند الحاجة. تتصل المزامنة والخرائط وعروض الويب والذكاء الاصطناعي بخدمات أخرى عند استخدامها.",
+          "لا يرسل الذكاء الاصطناعي شيئاً حتى ترسل رسالة، باستثناء مفتاح API عند جلب قائمة نماذج المزوّد. مع مزوّد سحابي أو بالاشتراك يذهب المحتوى الذي تتيحه إليه، ومع Ollama أو LM Studio تقول صفحة خصوصية الذكاء الاصطناعي إنه لا شيء يغادر الجهاز الذي يشغّل النموذج. قبل تشغيل أداة يمكن للمحادثة أن تطلب إذنك: الوضع الابتدائي يسأل قبل التغييرات ويترك القراءة والبحث دون سؤال، ووضع عدم السؤال يمرر التغييرات أيضاً. يخفي الوسم #excludeFromLlm الملاحظة عن أدوات الذكاء الاصطناعي وخادم MCP، وتُعامل الملاحظات المحمية كغيرها ما دامت الجلسة المحمية مفتوحة. خادم MCP معطّل افتراضياً، وعند تفعيله يمنح رمز ETAPI وصولاً كاملاً للقراءة والكتابة ولا يطلب Trilium موافقتك على استدعاءات المساعد الخارجي.",
+          "عند تفعيل البحث على الويب تُرسل عبارات بحث النموذج إلى بحث مزوّد النموذج أو إلى خدمة البحث التي أضفتها. تذهب المرفقات إلى المزوّد دون معالجة مسبقة مثل OCR. يمكن استعادة الملاحظات المحذوفة وتُنشئ التعديلات نسخاً سابقة، لكن تغييرات السمات بلا سجل."
         ],
         "callouts": [
           {
             "type": "note",
-            "text": "هذه إفادات من المطوّر وليست نتائج تدقيق، ولم تفحص PromptQuorum حركة الشبكة. ولا تذكر سياسة الخصوصية جهة مشغِّلة ولا عنوان تواصل ولا تاريخ آخر تحديث."
+            "text": "هذه تصريحات المطوّر لا نتائج تدقيق، ولم يفحص PromptQuorum حركة الشبكة. لا تسمي السياسة شركة أو شخصاً مشغّلاً ولا تاريخ تحديث؛ وتُطرح الأسئلة عبر GitHub Issues."
           }
         ]
       },
@@ -2714,9 +2953,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "**الأداء.** السرعة مع قواعد البيانات الكبيرة واستهلاك الذاكرة وجودة إجابات النماذج المحلية لم تُختبر.",
           "**إفادات الخصوصية.** السياسة وصفحة خصوصية الذكاء الاصطناعي إقرارات من المطوّر؛ ولم تُفحص حركة الشبكة ولا معاينات الروابط ولا أداة مقصّ الويب.",
-          "**الهاتف.** لا يوجد تطبيق رسمي للهاتف، ولم يُفحص تطبيق Android غير الرسمي.",
+          "**الجوال.** لم يُختبر تطبيق Android، ولم نجد تنزيلاً رسمياً لـ iPhone.",
           "**المتطلبات.** لا تُنشر حدود دنيا لنظام التشغيل أو الذاكرة أو القرص لتطبيق سطح المكتب.",
-          "**حدود أمان الذكاء الاصطناعي.** تذكر الوثائق أنه لا توجد إدارة صلاحيات لأدوات الملاحظات، ولم يُختبر مدى التزام النموذج بحدود الطلب."
+          "**حدود أمان الذكاء الاصطناعي.** الموافقة ووسم الاستبعاد موثقان، لكن لم يُختبر مدى موثوقيتهما ولا التزام النموذج بالطلب."
         ]
       },
       "vsAlternatives": {
@@ -2733,7 +2972,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "التطبيق": "[Logseq](/ar/power-local-llm/logseq-review)",
             "المنصات": "Mac وWindows وLinux وiPhone وAndroid وويب",
-            "السعر / الترخيص": "مجاني / AGPL-3.0",
+            "السعر / الترخيص": "مجاني؛ مزامنة مدفوعة اختيارية / AGPL-3.0",
             "الفرق الرئيسي": "أداة مخطط هرمي مفتوحة المصدر؛ الذكاء الاصطناعي عبر خادم MCP اختياري فقط"
           },
           {
@@ -2747,6 +2986,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "المنصات": "Mac وWindows وLinux",
             "السعر / الترخيص": "مجاني / AGPL-3.0-or-later",
             "الفرق الرئيسي": "ملفات Markdown في خزنة مدعومة بـ Git"
+          },
+          {
+            "التطبيق": "[Joplin](https://joplinapp.org)",
+            "المنصات": "Mac وWindows وLinux وiPhone وAndroid",
+            "السعر / الترخيص": "مجاني؛ سحابة مدفوعة اختيارية / مفتوح المصدر",
+            "الفرق الرئيسي": "ملاحظات Markdown مع مزامنة وتشفير طرفي"
+          },
+          {
+            "التطبيق": "[Obsidian](https://obsidian.md)",
+            "المنصات": "Mac وWindows وLinux وiPhone وAndroid",
+            "السعر / الترخيص": "مجاني؛ مزامنة مدفوعة اختيارية / مغلق المصدر",
+            "الفرق الرئيسي": "ملفات Markdown محلية مع روابط وإضافات"
           }
         ],
         "note": "تحقق من السعر الحالي والترخيص والمنصات لكل تطبيق في صفحته الخاصة قبل الاختيار."
@@ -2756,39 +3007,57 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "الأسئلة الشائعة",
         "faqs": [
           {
-            "q": "هل يوجد تطبيق رسمي لـ Trilium Notes على iPhone أو Android؟",
-            "a": "لا. يتضمن الخادم واجهة ويب للجوال يمكن تثبيتها تطبيق ويب (PWA)، ويصون المجتمع تطبيق Android غير رسمي اسمه TriliumDroid، يقول الموقع إنه يعمل دون اتصال."
+            "q": "هل يوجد تطبيق Trilium Notes رسمي لـ iPhone أو Android؟",
+            "a": "لنظام Android نعم: قدّم الإصدار 0.108.0 أول إصدار مستقر، على Google Play وكملف APK على GitHub. يحتفظ بنسخة كاملة من ملاحظاتك ويعمل دون اتصال ويتزامن مع خادم بالإصدار نفسه. لم نجد تنزيلاً رسمياً لـ iPhone؛ استخدم الخادم في المتصفح أو كتطبيق ويب، أو عميلاً من طرف ثالث مثل Trinote."
           },
           {
-            "q": "هل Trilium Notes هو نفسه Trilium الأصلي من zadam؟",
-            "a": "إنه يبني على ذلك المشروع: يذكر الموقع zadam للفترة من 2017 إلى 2024، وElian Doran والمجتمع منذ 2024. والمستودع الذي ينبغي استخدامه هو TriliumNext/Trilium."
+            "q": "هل Trilium Notes هو نفسه Trilium الأصلي لـ zadam؟",
+            "a": "هو مبني على ذلك المشروع: ينسب الموقع السنوات 2017 إلى 2024 إلى zadam، ومنذ 2024 إلى Elian Doran والمجتمع. المستودع المستخدم هو TriliumNext/Trilium."
           },
           {
             "q": "ما مزوّدو الذكاء الاصطناعي الذين يدعمهم Trilium Notes؟",
-            "a": "Anthropic وOpenAI وGoogle (Gemini) وDeepSeek بمفاتيح API، وClaude Code بوصفه الخيار الوحيد القائم على الاشتراك الذي تذكره الوثائق حاليًا، وOllama وLM Studio محليًا، وأي نقطة نهاية متوافقة مع OpenAI مثل OpenRouter أو Groq أو Mistral."
+            "a": "Anthropic وOpenAI وGoogle Gemini وDeepSeek وOpenRouter بمفاتيح API؛ وخيارات الاشتراك Claude Code وGitHub Copilot وGoogle Antigravity وOpenAI Codex؛ وOllama وLM Studio محلياً؛ وأي نقطة وصول متوافقة مع OpenAI مثل Groq أو Mistral."
           },
           {
             "q": "كم مرة يصدر Trilium Notes؟",
-            "a": "تُظهر إصدارات GitHub الإصدار 0.104.1 في 25 يوليو، و0.105.0 في 19 أغسطس، و0.106.0 في 25 سبتمبر، و0.106.1 في 23 أكتوبر 2026، أي نحو إصدار واحد كل شهر."
+            "a": "تُظهر إصدارات GitHub: 0.106.0 في 25 سبتمبر، و0.106.1 في 23 أكتوبر، و0.107.0 في 8 نوفمبر، و0.108.0 في 29 نوفمبر، و0.108.1 في 11 ديسمبر 2026."
+          },
+          {
+            "q": "هل Trilium Notes آمن؟",
+            "a": "استخدم الإصدار الحالي. ينشر المشروع نشرات أمنية على GitHub، وأُصلحت في 0.107.0 عدة ثغرات بعضها مصنف عالي الخطورة، ويصلح 0.108.1 مشكلتين أخريين محدودتي الأثر. الملاحظات غير المحمية غير مشفرة، والخادم المعروض للإنترنت يحتاج HTTPS وتسجيل دخول محكماً. لم يدقق PromptQuorum التطبيق."
+          },
+          {
+            "q": "ما بدائل Trilium Notes؟",
+            "a": "Joplin إن أردت تطبيقات جوال ومزامنة مشفرة طرفياً، وObsidian لملفات Markdown محلية (ليس مفتوح المصدر)، وLogseq كمخطط مفتوح المصدر، وSiYuan للإحالات إلى الكتل، وTolaria لملفات Markdown في مستودع Git."
+          },
+          {
+            "q": "كيف تبدأ باستخدام Trilium Notes؟",
+            "a": "نزّل تطبيق سطح المكتب من GitHub Releases، أو شغّل الخادم عبر Docker إن أردت الوصول من المتصفح والمزامنة. أنشئ الملاحظات في الشجرة، ولا تفعّل الذكاء الاصطناعي في الخيارات إلا إن أردته."
+          },
+          {
+            "q": "هل يستورد Trilium Notes ملاحظات من تطبيقات أخرى؟",
+            "a": "نعم وفق المشروع: من OneNote وNotion وEvernote وGoogle Keep وObsidian وغيرها، مع استيراد وتصدير Markdown. لم يختبر PromptQuorum مدى اكتمال الاستيراد."
           }
         ]
       },
       "verdict": {
         "id": "verdict",
         "title": "الخلاصة",
-        "content": "يقدّم Trilium Notes قاعدة معرفة مجانية بترخيص AGPL-3.0 على شكل شجرة لأجهزة Mac وWindows وLinux وخادمك الخاص، مع ذكاء اصطناعي اختياري عبر Ollama أو LM Studio أو مزوّدين سحابيين، ويصدر نحو إصدار كل شهر. في المقابل لا تذكر سياسة الخصوصية جهة مشغِّلة ولا جهة اتصال، ولا يوجد تطبيق رسمي للهاتف، وأدوات الملاحظات في الذكاء الاصطناعي بلا إدارة صلاحيات، والسرعة وجودة الإجابات لم تُختبرا. يناسب من يستضيفون خدماتهم بأنفسهم ومن يفضّلون الأشجار والعلاقات في الملاحظات ويُبقون الذكاء الاصطناعي متوقفًا أو موجّهًا إلى نموذج محلي؛ ومن يحتاج إلى ادعاءات خصوصية مدقَّقة فعليه أن يعدّ الوثائق إقرارًا لا دليلًا."
+        "content": "يقدم Trilium Notes قاعدة معرفة شجرية مجانية برخصة AGPL-3.0 لأنظمة Mac وWindows وLinux وAndroid وخادمك، مع ذكاء اصطناعي اختياري عبر Ollama أو LM Studio أو مزوّدي السحابة، وقد صدرت عنه عدة إصدارات منذ سبتمبر. في المقابل لا تسمي سياسة الخصوصية مشغّلاً، ولم نجد تطبيق iPhone رسمياً، ويتطلب وصول الذكاء الاصطناعي إلى ملاحظاتك الانتباه لوضع الأذونات، ولم تُختبر السرعة وجودة الإجابات. يناسب من يستضيف بنفسه ويفضّل الأشجار والعلاقات ويُبقي الذكاء الاصطناعي معطلاً أو موجهاً إلى نموذج محلي؛ ومن يحتاج خصوصية مدققة فليقرأ الوثائق بوصفها تصريحاً لا دليلاً."
       },
       "sources": {
         "id": "sources",
         "title": "المصادر",
         "items": [
-          "[موقع Trilium Notes](https://triliumnotes.org) — الميزات والمنصات والترخيص وملخص الذكاء الاصطناعي، روجع في 3 نوفمبر 2026.",
-          "[وثائق الذكاء الاصطناعي في Trilium Notes](https://docs.triliumnotes.org/user-guide/llm) — المزوّدون وخادم MCP والتحذيرات، روجعت في 3 نوفمبر 2026.",
-          "[سياسة الخصوصية في Trilium Notes](https://docs.triliumnotes.org/user-guide/misc/privacy-policy) — جمع البيانات والقياس عن بُعد وفحوص التحديث، روجعت في 3 نوفمبر 2026.",
-          "[صفحة خصوصية الذكاء الاصطناعي في Trilium Notes](https://docs.triliumnotes.org/user-guide/llm/Privacy) — البيانات المرسلة بحسب نوع المزوّد والبحث على الويب وMCP، روجعت في 3 نوفمبر 2026.",
-          "[وثائق خادم Trilium Notes](https://docs.triliumnotes.org/user-guide/setup/server) — خيارات التثبيت والإعدادات، روجعت في 3 نوفمبر 2026.",
-          "[وثائق Docker في Trilium Notes](https://docs.triliumnotes.org/user-guide/setup/server/installation/docker) — الصورة والمنفذ والتحذيرات، روجعت في 3 نوفمبر 2026.",
-          "[Trilium Notes على GitHub](https://github.com/TriliumNext/Trilium) — الإصدارات والملفات والترخيص، روجع في 3 نوفمبر 2026."
+          "[موقع Trilium Notes](https://triliumnotes.org) — الميزات والمنصات والترخيص وملخص الذكاء الاصطناعي.",
+          "[وثائق الذكاء الاصطناعي في Trilium Notes](https://docs.triliumnotes.org/user-guide/llm) — المزوّدون وخادم MCP والتحذيرات.",
+          "[سياسة الخصوصية في Trilium Notes](https://docs.triliumnotes.org/user-guide/misc/privacy-policy) — جمع البيانات والقياس عن بُعد وفحوص التحديث.",
+          "[صفحة خصوصية الذكاء الاصطناعي في Trilium Notes](https://docs.triliumnotes.org/user-guide/llm/Privacy) — البيانات المرسلة بحسب نوع المزوّد والبحث على الويب وMCP.",
+          "[وثائق خادم Trilium Notes](https://docs.triliumnotes.org/user-guide/setup/server) — خيارات التثبيت والإعدادات.",
+          "[وثائق Docker في Trilium Notes](https://docs.triliumnotes.org/user-guide/setup/server/installation/docker) — الصورة والمنفذ والتحذيرات.",
+          "[Trilium Notes على GitHub](https://github.com/TriliumNext/Trilium) — الإصدارات والملفات والترخيص.",
+          "[إصدارات Trilium Notes](https://github.com/TriliumNext/Trilium/releases) — تواريخ الإصدارات وملاحظاتها.",
+          "[نشرات أمان Trilium Notes](https://github.com/TriliumNext/Trilium/security/advisories) — الثغرات المنشورة والإصدارات المُصلَحة."
         ]
       },
       "relatedReading": {
@@ -2807,7 +3076,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-11-03",
-    "dateModified": "2026-11-03",
+    "dateModified": "2026-12-13",
     "next_refresh_due": "2027-05-03",
     "theme": "Productivity & Knowledge Tools",
     "heroImage": "/images/trilium-notes-review-hero-zh.webp",
@@ -2817,7 +3086,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "metaDescription": "Trilium Notes 评测：免费 AGPL-3.0 层级笔记，支持 Mac、Windows、Linux 和自托管服务器，可选通过 Ollama、LM Studio 或云端使用 AI，未实测。",
     "twitterDescription": "Trilium Notes 评测：免费开源笔记，可用于桌面端或你自己的服务器，可选通过 Ollama、LM Studio 或云端提供商使用 AI。资料证实了什么，没有证实什么。",
     "audience": "想了解 Trilium Notes 费用、安装方式、可选 AI 能接触哪些内容，以及哪些说法资料没有证实的笔记用户和自托管用户。",
-    "readTime": "阅读约6分钟",
+    "readTime": "阅读约8分钟",
     "educationalLevel": "Beginner",
     "affiliateDisclosure": false,
     "primaryTerm": "Trilium Notes 评测",
@@ -2841,17 +3110,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Windows PC",
       "Linux PC"
     ],
-    "leadAnswerBlock": "**Trilium Notes（0.106.1 版，2026 年 10 月 23 日发布）是面向 Mac、Windows、Linux 和自托管服务器的免费 AGPL-3.0 笔记应用与个人知识库，带有一个在你开启之前保持关闭的可选 AI 助手。**关键提醒是：AI 可以在没有权限层的情况下读取和编辑你的笔记，所以你选择的提供商决定了笔记的去向。",
+    "leadAnswerBlock": "**Trilium Notes（版本 0.108.1，2026年12月11日发布）是一款免费、采用 AGPL-3.0 许可的笔记应用和个人知识库，支持 Mac、Windows、Linux、Android 和自托管服务器，附带可选的 AI 助手，需手动开启后才会工作。** 关键提醒是：AI 操作的是您的真实笔记。笔记内容发往哪里取决于所选提供商，哪些操作无需询问取决于权限模式。",
     "quickAnswerTop": {
       "zh": {
         "question": "Trilium Notes 可以使用 Ollama 这样的本地模型吗？",
-        "answer": "据文档，可以：启用 AI 集成后，Ollama 和 LM Studio 是受支持的提供商，本地提供商会把每条消息都保留在运行模型的那台机器上。在你启用并配置提供商之前，该集成不会执行任何操作。",
+        "answer": "可以。文档称，启用 AI 集成后即支持 Ollama 和 LM Studio，任何内容都不会离开运行模型的机器。未启用并配置提供商之前，该集成不做任何事。",
         "bullets": [
-          "任何兼容 OpenAI 的端点都可以作为自定义提供商添加，例如 OpenRouter、Groq 或 Mistral。",
-          "内置的 MCP 服务器默认关闭，启用后允许 Claude Code 等外部智能体通过 ETAPI 令牌操作你的数据库。",
-          "启用 AI 后，网页搜索和笔记访问默认按对话开启，可在模型选择器中关闭；网页搜索会把模型的搜索词发送给提供商自己的搜索基础设施。"
+          "任何兼容 OpenAI 的端点（如 Groq、Mistral、Together）都可作为自定义提供商添加。",
+          "默认情况下，AI 修改笔记前聊天会先询问；除非选择“始终询问”，只读操作会直接执行。",
+          "Ollama 和 LM Studio 模型没有内置网页搜索；添加 SearXNG 等搜索服务后，搜索词会发给该服务。"
         ],
-        "updatedDate": "2026-11"
+        "updatedDate": "2026-12"
       }
     },
     "toc": [
@@ -2928,16 +3197,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "维护情况：0.106.1 版于 2026 年 10 月 23 日发布，代码仓库于 2026 年 11 月 3 日更新，因此不适用停更警告。",
-          "费用：据开发者所述免费，没有付费套餐、账号或功能付费墙。",
-          "AI：可选且默认关闭，支持本地提供商（Ollama、LM Studio）、云端提供商和内置 MCP 服务器。",
-          "手机端：没有官方手机应用；服务器提供浏览器访问和可安装的网页应用，另有非官方的 Android 应用。",
-          "安全：AI 的笔记工具没有权限管理，因此助手可能删除或打乱笔记。"
+          "维护情况：0.108.1 于2026年12月11日发布，仓库于2026年12月12日更新，因此无需显示停更警告。",
+          "费用：免费；开发方称没有付费档位、账户或功能锁。",
+          "AI：可选且默认关闭，支持本地（Ollama、LM Studio）、云端和订阅类提供商，并内置 MCP 服务器。",
+          "移动端：自 0.108.0 起有官方 Android 应用；我们未找到官方 iPhone 下载，iPhone 用户需用浏览器或第三方应用。",
+          "安全：AI 工具调用可要求批准，但“不询问”模式和外部 MCP 助手不受 Trilium 拦截。"
         ],
         "callouts": [
           {
             "type": "note",
-            "text": "本评测基于 triliumnotes.org、官方文档、GitHub 发布版本和仓库数据，核查于 2026 年 11 月 3 日。PromptQuorum 没有安装、运行或测试该应用，因此不评估速度、稳定性和回答质量。"
+            "text": "本评测依据 triliumnotes.org、官方文档、GitHub 发布记录、安全公告和仓库数据。PromptQuorum 未安装、运行或测试该应用，因此不评价速度、稳定性和回答质量。"
           }
         ]
       },
@@ -2946,14 +3215,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Trilium Notes 是什么？",
         "content": [
           "**Trilium Notes 是一款围绕笔记树构建的笔记应用，同一条笔记可以放在树的多个分支中。**维护者是 Elian Doran 和社区，在 zadam 早期工作的基础上继续开发，网站将 2017 年至 2024 年的工作归功于 zadam；当前的代码仓库是 TriliumNext/Trilium。",
-          "网站列出的笔记类型包括文本、Markdown、代码、电子表格、画布、Mermaid 图表、思维导图和文件，以及日历、表格、看板、地理地图、演示文稿和仪表盘视图，此外还有标签与关系、笔记修订、网页剪藏和 REST API。脚本功能使用前端和后端 JavaScript。"
+          "网站列出的笔记类型包括文本、Markdown、代码、电子表格、画布、Mermaid 图表、思维导图和文件，以及日历、表格、看板、地理地图、演示文稿和仪表盘视图，此外还有标签与关系、笔记修订、网页剪藏和 REST API。脚本功能使用前端和后端 JavaScript。",
+          "近期版本变化很大。0.107.0 把文本笔记变成支持嵌入和引用其他笔记的块编辑器，并加入 AI 工具调用审批；0.108.0 增加了手写笔记（测试版）、平板布局、Vim 模式、可折叠标题以及首个稳定版 Android 应用。"
         ]
       },
       "getIt": {
         "id": "get-it",
         "title": "获取方式",
         "content": [
-          "**Trilium Notes 可在 Mac、Windows 和 Linux 上免费下载，同一个项目也可以作为你自己托管的服务器运行；安装包托管在 GitHub Releases。**"
+          "**Trilium Notes 可免费下载 Mac、Windows、Linux 和 Android 版本，同一项目也可作为自托管服务器运行；安装包在 GitHub Releases 上。**"
         ],
         "columns": [
           "选项",
@@ -2970,7 +3240,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "选项": "Linux",
-            "获取方式": "[GitHub Releases 上的 Trilium Notes](https://github.com/TriliumNext/Trilium/releases/latest)，x64 或 ARM64 版 AppImage、.deb、.rpm 或 Flatpak"
+            "获取方式": "[GitHub Releases 上的 Trilium Notes](https://github.com/TriliumNext/Trilium/releases/latest)，x64 或 ARM64 的 AppImage、.deb、.rpm 或 .zip；另在 [Flathub](https://flathub.org/en/apps/org.triliumnotes.Trilium) 提供"
           },
           {
             "选项": "服务器（Docker）",
@@ -2981,8 +3251,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "获取方式": "第三方 [PikaPods](https://www.pikapods.com/pods?run=trilium-next) 托管；暂无官方云版本"
           },
           {
-            "选项": "手机",
-            "获取方式": "无官方应用；可在浏览器或以 PWA 使用服务器。非官方：TriliumDroid（Android）"
+            "选项": "Android",
+            "获取方式": "[Google Play](https://play.google.com/store/apps/details?id=org.triliumnotes.trilium)，或 GitHub Releases 上的 APK"
+          },
+          {
+            "选项": "iPhone",
+            "获取方式": "未找到官方下载；可用浏览器、PWA 或第三方 [Trinote](https://apps.apple.com/us/app/trinote/id6761228249)"
           },
           {
             "选项": "价格",
@@ -3001,7 +3275,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "获取方式": "[GitHub，AGPL-3.0](https://github.com/TriliumNext/Trilium)"
           }
         ],
-        "note": "核查的版本：0.106.1（2026 年 10 月 23 日）。该版本是服务器和 Docker 镜像的安全更新，因此运行服务器的用户应升级到该版本。Docker 文档提醒不要使用 `latest` 标签，因为它可能让你升级到新的次要版本并扰乱同步；请固定一个版本标签。"
+        "note": "评测版本：0.108.1（2026年12月11日），含两项安全修复的维护版本。版本不一致可能无法同步，请同时更新服务器和客户端。Docker 文档建议不要使用 `latest` 标签，以免跳到新的次版本，应固定版本标签。"
       },
       "requirements": {
         "id": "requirements",
@@ -3017,7 +3291,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "项目": "桌面端",
-            "资料中的说法": "GitHub Releases 提供 Mac（Apple silicon 和 Intel）、Windows（x64 和 ARM64）、Linux（x64 和 ARM64）版本"
+            "资料中的说法": "GitHub Releases 提供 Mac（Apple 芯片和 Intel）、Windows（x64 和 ARM64）、Linux（x64 和 ARM64）版本"
           },
           {
             "项目": "服务器",
@@ -3032,7 +3306,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "资料中的说法": "无需账号；开发者称没有账号体系"
           }
         ],
-        "note": "据文档，标准 Docker 容器需要 root 权限；另有无 root 镜像。若将服务器暴露在公网，需要使用文档所述的 HTTPS 和身份验证设置。"
+        "note": "Docker 容器以 root 启动，再以非特权用户运行 Trilium；自 0.107.0 起也可完全不用 root 运行。将服务器暴露到公网需按文档设置 HTTPS 和身份验证。"
       },
       "gettingStarted": {
         "id": "getting-started",
@@ -3047,7 +3321,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "title": "固定版本",
-            "whyItMatters": "使用 Docker 时，请指定具体的版本标签而不是 latest，以免自动升级破坏同步。"
+            "whyItMatters": "使用 Docker 时请固定具体版本标签而非 latest，并让服务器与所有桌面和移动客户端保持在可相互同步的版本。"
           },
           {
             "title": "运行服务器时开启同步",
@@ -3055,7 +3329,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "title": "只在需要时启用 AI",
-            "whyItMatters": "在你启用并配置提供商之前，AI 集成不会执行任何操作；选择 Ollama 或 LM Studio 可让笔记留在你的机器上。"
+            "whyItMatters": "AI 集成在启用并配置提供商之前不做任何事；选 Ollama 或 LM Studio 可让笔记留在本机。请在工具菜单中检查权限模式。"
           }
         ]
       },
@@ -3070,7 +3344,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**搜索。**支持模糊标题搜索和全文搜索，包括图片和 PDF 中经 OCR 识别的文字。",
           "**受保护笔记。**可对选定的笔记加密；其余笔记默认不加密存储。",
           "**发布与访问。**可将笔记子树发布为只读网站（仅限服务器），支持 TOTP 多重验证登录和 OpenID Connect。",
-          "**AI 聊天与工具。**可与笔记对话，助手可通过内置笔记工具搜索和编辑，并提供供外部智能体使用的 MCP 服务器。"
+          "**AI 聊天与工具。** 与笔记对话；助手通过带审批提示的笔记工具搜索和编辑；另有面向外部代理的 MCP 服务器。",
+          "**导入与手写。** 可从 OneNote、Notion、Evernote、Google Keep、Obsidian 等导入；手写笔记为测试版。"
         ],
         "note": "AI 隐私页面称，本地模型处理工具调用时可能不如云端模型可靠；资料没有给出性能数据。"
       },
@@ -3078,13 +3353,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "privacy",
         "title": "数据流向与隐私",
         "content": [
-          "**你的笔记保存在本地 SQLite 数据库中，除非标记为受保护笔记，否则不加密；受保护笔记使用 AES-128-CBC。**关闭 AI 时，AI 功能不会向任何地方发送数据。文档称，你选择的提供商决定笔记的去向。隐私政策称，Trilium Notes 不会从你的安装中收集或发送任何数据，也没有分析或遥测；应用会定期查询 GitHub 发布页面以检查是否有更新的稳定版本，并按需下载拼写词典。",
-          "使用云端提供商（Anthropic、OpenAI、Google、DeepSeek 或自定义的兼容 OpenAI 的端点）时，你开放的笔记内容会发送给该提供商；使用 Ollama 或 LM Studio 时，AI 隐私页面称每条消息都留在运行模型的那台机器上。启用网页搜索后，会把模型的搜索词发送给提供商自己的搜索基础设施。附件会在未经 OCR 等预处理的情况下发送给提供商。笔记工具没有权限管理，因此模型可能删除笔记或弄乱你的笔记树；已删除的笔记可以恢复，编辑会生成修订，但属性的更改没有历史记录。内置的 MCP 服务器默认关闭；启用后，ETAPI 令牌授予的笔记读写权限与 REST API 相同，范围完整。"
+          "**笔记保存在 SQLite 数据库中，除非标记为受保护，否则不加密；受保护笔记使用 AES-128-CBC。** 隐私政策称 Trilium Notes 不收集您安装环境的任何数据，没有分析、遥测或崩溃报告。桌面版和服务器版会定期向 GitHub 查询是否有新的稳定版（可关闭），桌面版按需下载拼写词典。同步、地图、网页视图和 AI 仅在您使用时联系其他服务。",
+          "在您发送消息之前，AI 不发送任何内容，仅在获取提供商模型列表时发送 API 密钥。使用云端或订阅提供商时，您开放的笔记内容会发给该提供商；使用 Ollama 或 LM Studio 时，AI 隐私页面称任何内容都不离开运行模型的机器。工具运行前，聊天可要求您允许或拒绝：初始模式为“更改前询问”，读取和搜索无需询问；“不询问”模式下更改也会直接执行。带 #excludeFromLlm 标签的笔记对 AI 工具和 MCP 服务器隐藏；受保护会话解锁期间，受保护笔记与普通笔记同样处理。MCP 服务器默认关闭；启用后 ETAPI 令牌拥有完整读写权限，Trilium 不会要求您批准外部助手的调用。",
+          "开启网页搜索后，模型的搜索词会发给模型提供商的搜索功能或您添加的搜索服务。附件不经 OCR 等预处理直接发给提供商。删除的笔记可以恢复，编辑会生成历史版本，但属性变更没有历史记录。"
         ],
         "callouts": [
           {
             "type": "note",
-            "text": "这些是开发者的说法，不是审计结果，PromptQuorum 没有检查网络流量。该隐私政策没有写明运营方、联系地址或最后更新日期。"
+            "text": "以上是开发方的声明而非审计结果，PromptQuorum 未检查网络流量。隐私政策未写明运营公司或个人，也没有更新日期；问题需通过 GitHub Issues 提出。"
           }
         ]
       },
@@ -3103,9 +3379,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "**性能。**大型数据库下的速度、内存占用和本地模型的回答质量均未测试。",
           "**隐私声明。**隐私政策和 AI 隐私页面是开发者的声明；网络流量、链接预览和网页剪藏均未检查。",
-          "**手机端。**没有官方手机应用，非官方的 Android 应用也未检查。",
+          "**移动端。** Android 应用未经测试，我们也未找到官方 iPhone 下载。",
           "**系统要求。**没有公布桌面应用的最低操作系统、内存或磁盘空间数字。",
-          "**AI 安全限制。**文档称笔记工具没有权限管理，模型能否可靠地不超出请求范围未经测试。"
+          "**AI 安全边界。** 审批和排除标签在文档中有说明，其可靠性以及模型是否只做您要求的事尚未测试。"
         ]
       },
       "vsAlternatives": {
@@ -3122,7 +3398,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "应用": "[Logseq](/zh/power-local-llm/logseq-review)",
             "平台": "Mac、Windows、Linux、iPhone、Android、网页",
-            "价格 / 许可": "免费 / AGPL-3.0",
+            "价格 / 许可": "免费；付费同步可选 / AGPL-3.0",
             "主要区别": "开源大纲笔记；AI 仅通过可选 MCP 服务器"
           },
           {
@@ -3136,6 +3412,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "平台": "Mac、Windows、Linux",
             "价格 / 许可": "免费 / AGPL-3.0-or-later",
             "主要区别": "Markdown 文件保存在 Git 管理的库中"
+          },
+          {
+            "应用": "[Joplin](https://joplinapp.org)",
+            "平台": "Mac、Windows、Linux、iPhone、Android",
+            "价格 / 许可": "免费；付费云服务可选 / 开源",
+            "主要区别": "支持同步和端到端加密的 Markdown 笔记"
+          },
+          {
+            "应用": "[Obsidian](https://obsidian.md)",
+            "平台": "Mac、Windows、Linux、iPhone、Android",
+            "价格 / 许可": "免费；付费同步可选 / 闭源",
+            "主要区别": "带链接和插件的本地 Markdown 文件"
           }
         ],
         "note": "选择之前，请在各应用自己的页面确认其当前价格、许可证和支持平台。"
@@ -3146,38 +3434,56 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "faqs": [
           {
             "q": "Trilium Notes 有官方的 iPhone 或 Android 应用吗？",
-            "a": "没有。服务器包含移动网页前端，可以作为网页应用（PWA）安装；社区维护着一个名为 TriliumDroid 的非官方 Android 应用，网站称它可离线使用。"
+            "a": "Android 有：0.108.0 带来首个稳定版，可从 Google Play 或 GitHub 的 APK 安装。它在设备上保存完整的笔记副本，可离线使用，并与同版本服务器同步。我们未找到官方 iPhone 下载；请在浏览器或网页应用中使用服务器，或使用 Trinote 等第三方客户端。"
           },
           {
-            "q": "Trilium Notes 和 zadam 的原版 Trilium 是同一个项目吗？",
-            "a": "它是在那个项目的基础上继续开发的：网站将 2017 年至 2024 年的工作归功于 zadam，2024 年起由 Elian Doran 和社区维护。应使用的代码仓库是 TriliumNext/Trilium。"
+            "q": "Trilium Notes 和 zadam 最初的 Trilium 是同一个吗？",
+            "a": "它建立在该项目基础上：官网将2017至2024年归于 zadam，2024年起归于 Elian Doran 和社区。应使用的仓库是 TriliumNext/Trilium。"
           },
           {
             "q": "Trilium Notes 支持哪些 AI 提供商？",
-            "a": "使用 API 密钥的 Anthropic、OpenAI、Google（Gemini）和 DeepSeek，文档目前列出的唯一订阅式选项 Claude Code，本地的 Ollama 和 LM Studio，以及任何兼容 OpenAI 的端点，例如 OpenRouter、Groq 或 Mistral。"
+            "a": "使用 API 密钥的 Anthropic、OpenAI、Google Gemini、DeepSeek 和 OpenRouter；订阅类的 Claude Code、GitHub Copilot、Google Antigravity 和 OpenAI Codex；本地的 Ollama 和 LM Studio；以及 Groq、Mistral 等兼容 OpenAI 的端点。"
           },
           {
-            "q": "Trilium Notes 多久发布一次版本？",
-            "a": "GitHub 发布记录显示：2026 年 7 月 25 日 0.104.1、8 月 19 日 0.105.0、9 月 25 日 0.106.0、10 月 23 日 0.106.1，大约每月一个版本。"
+            "q": "Trilium Notes 多久发布一次新版本？",
+            "a": "GitHub 发布记录显示：0.106.0（2026年9月25日）、0.106.1（10月23日）、0.107.0（11月8日）、0.108.0（11月29日）、0.108.1（12月11日）。"
+          },
+          {
+            "q": "Trilium Notes 安全吗？",
+            "a": "请使用当前版本。项目在 GitHub 发布安全公告，多个漏洞（部分评为高危）已在 0.107.0 修复，0.108.1 又修复了两个影响有限的问题。未受保护的笔记不加密，公网服务器需要 HTTPS 和可靠的登录设置。PromptQuorum 未对该应用做过审计。"
+          },
+          {
+            "q": "Trilium Notes 有哪些替代品？",
+            "a": "需要移动应用和端到端加密同步可选 Joplin；本地 Markdown 文件可选 Obsidian（非开源）；开源大纲工具可选 Logseq；块引用可选 SiYuan；Git 管理的 Markdown 可选 Tolaria。"
+          },
+          {
+            "q": "如何开始使用 Trilium Notes？",
+            "a": "从 GitHub Releases 下载桌面应用；若需要浏览器访问和同步，可用 Docker 运行服务器。在树状结构中建立笔记，AI 仅在需要时到选项中开启。"
+          },
+          {
+            "q": "Trilium Notes 能从其他应用导入笔记吗？",
+            "a": "项目称可以：支持从 OneNote、Notion、Evernote、Google Keep、Obsidian 等导入，并支持 Markdown 导入导出。PromptQuorum 未测试导入是否完整。"
           }
         ]
       },
       "verdict": {
         "id": "verdict",
         "title": "结论",
-        "content": "Trilium Notes 提供免费的 AGPL-3.0 树状知识库，支持 Mac、Windows、Linux 和你自己的服务器，可选通过 Ollama、LM Studio 或云端提供商使用 AI，并且大约每月发布一个版本。另一方面，隐私政策没有写明运营方或联系方式，没有官方手机应用，AI 的笔记工具没有权限管理，速度和回答质量未经测试。适合让 AI 保持关闭或只连接本地模型的自托管用户，以及喜欢树结构和关系的笔记用户；需要经过审计的隐私保证的人，应把文档当作声明而不是证明。"
+        "content": "Trilium Notes 提供免费、AGPL-3.0 的树状知识库，支持 Mac、Windows、Linux、Android 和自有服务器，可选通过 Ollama、LM Studio 或云端使用 AI，9月以来已发布多个版本。不足在于：隐私政策未写明运营者，我们未找到官方 iPhone 应用，让 AI 访问笔记时需留意权限模式，速度和回答质量也未经测试。它适合偏好树状结构和关系的自托管用户，并让 AI 保持关闭或指向本地模型；需要经审计隐私保证的人应把文档视为声明而非证明。"
       },
       "sources": {
         "id": "sources",
         "title": "资料来源",
         "items": [
-          "[Trilium Notes 网站](https://triliumnotes.org) — 功能、平台、许可证和 AI 概述，核查于 2026 年 11 月 3 日。",
-          "[Trilium Notes AI 文档](https://docs.triliumnotes.org/user-guide/llm) — 提供商、MCP 服务器和警告，核查于 2026 年 11 月 3 日。",
-          "[Trilium Notes 隐私政策](https://docs.triliumnotes.org/user-guide/misc/privacy-policy) — 数据收集、遥测和更新检查，核查于 2026 年 11 月 3 日。",
-          "[Trilium Notes AI 隐私页面](https://docs.triliumnotes.org/user-guide/llm/Privacy) — 各类提供商接收的数据、网页搜索和 MCP，核查于 2026 年 11 月 3 日。",
-          "[Trilium Notes 服务器文档](https://docs.triliumnotes.org/user-guide/setup/server) — 安装方式和配置，核查于 2026 年 11 月 3 日。",
-          "[Trilium Notes Docker 文档](https://docs.triliumnotes.org/user-guide/setup/server/installation/docker) — 镜像、端口和警告，核查于 2026 年 11 月 3 日。",
-          "[GitHub 上的 Trilium Notes](https://github.com/TriliumNext/Trilium) — 发布版本、文件和许可证，核查于 2026 年 11 月 3 日。"
+          "[Trilium Notes 网站](https://triliumnotes.org) — 功能、平台、许可证和 AI 概述。",
+          "[Trilium Notes AI 文档](https://docs.triliumnotes.org/user-guide/llm) — 提供商、MCP 服务器和警告。",
+          "[Trilium Notes 隐私政策](https://docs.triliumnotes.org/user-guide/misc/privacy-policy) — 数据收集、遥测和更新检查。",
+          "[Trilium Notes AI 隐私页面](https://docs.triliumnotes.org/user-guide/llm/Privacy) — 各类提供商接收的数据、网页搜索和 MCP。",
+          "[Trilium Notes 服务器文档](https://docs.triliumnotes.org/user-guide/setup/server) — 安装方式和配置。",
+          "[Trilium Notes Docker 文档](https://docs.triliumnotes.org/user-guide/setup/server/installation/docker) — 镜像、端口和警告。",
+          "[GitHub 上的 Trilium Notes](https://github.com/TriliumNext/Trilium) — 发布版本、文件和许可证。",
+          "[Trilium Notes 发布记录](https://github.com/TriliumNext/Trilium/releases) — 版本日期与发布说明。",
+          "[Trilium Notes 安全公告](https://github.com/TriliumNext/Trilium/security/advisories) — 已公开的漏洞与修复版本。"
         ]
       },
       "relatedReading": {
@@ -3196,7 +3502,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-11-03",
-    "dateModified": "2026-11-03",
+    "dateModified": "2026-12-13",
     "next_refresh_due": "2027-05-03",
     "theme": "Productivity & Knowledge Tools",
     "heroImage": "/images/trilium-notes-review-hero-ko.webp",
@@ -3206,7 +3512,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "metaDescription": "Trilium Notes 리뷰: Mac, Windows, Linux, 자체 서버용 무료 AGPL-3.0 계층형 노트. Ollama, LM Studio, 클라우드 기반 선택형 AI.",
     "twitterDescription": "Trilium Notes 리뷰: 데스크톱이나 자체 서버에서 쓰는 무료 오픈소스 노트와 Ollama, LM Studio, 클라우드 기반 선택형 AI. 출처가 확인한 것과 확인하지 못한 것.",
     "audience": "Trilium Notes의 비용, 설치 방식, 선택형 AI가 접근할 수 있는 범위, 출처가 확인하지 못한 주장이 무엇인지 알고 싶은 노트 사용자와 셀프 호스팅 사용자.",
-    "readTime": "6분 읽기",
+    "readTime": "8분 읽기",
     "educationalLevel": "Beginner",
     "affiliateDisclosure": false,
     "primaryTerm": "Trilium Notes 리뷰",
@@ -3217,7 +3523,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "셀프 호스팅 노트 앱",
       "오픈소스 지식 베이스 앱",
       "trilium ai 채팅",
-      "trilium notes docker"
+      "trilium notes docker",
+      "triliumnext notes"
     ],
     "current_models_mentioned": [
       "Claude",
@@ -3230,17 +3537,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Windows PC",
       "Linux PC"
     ],
-    "leadAnswerBlock": "**Trilium Notes(버전 0.106.1, 2026년 10월 23일 출시)는 Mac, Windows, Linux, 자체 호스팅 서버용 무료 AGPL-3.0 노트 앱이자 개인 지식 베이스이며, 켜기 전까지는 꺼져 있는 선택형 AI 어시스턴트를 갖추고 있습니다.** 가장 중요한 주의점은 AI가 권한 계층 없이 노트를 읽고 편집할 수 있으므로, 어떤 제공업체를 고르느냐에 따라 노트가 가는 곳이 정해진다는 것입니다.",
+    "leadAnswerBlock": "**Trilium Notes(버전 0.108.1, 2026년 12월 11일 출시)는 Mac, Windows, Linux, Android와 자체 호스팅 서버용 무료 AGPL-3.0 노트 앱이자 개인 지식 베이스이며, 선택형 AI 도우미는 직접 켜기 전까지 작동하지 않습니다.** 핵심 유의점은 AI가 실제 노트를 다룬다는 것입니다. 노트 내용의 전송처는 선택한 제공업체가, 묻지 않고 실행되는 범위는 권한 모드가 정합니다.",
     "quickAnswerTop": {
       "ko": {
         "question": "Trilium Notes에서 Ollama 같은 로컬 모델을 쓸 수 있습니까?",
-        "answer": "문서에 따르면 쓸 수 있습니다. AI 통합을 켜면 Ollama와 LM Studio가 지원 제공업체이며, 로컬 제공업체는 모든 메시지를 모델이 실행되는 기기 안에 둡니다. AI 통합은 켜고 제공업체를 설정하기 전까지 아무 일도 하지 않습니다.",
+        "answer": "가능합니다. 문서에 따르면 AI 통합을 켜면 Ollama와 LM Studio를 지원하며, 모델을 실행하는 컴퓨터 밖으로는 아무것도 나가지 않습니다. 켜고 제공업체를 설정하기 전에는 아무 동작도 하지 않습니다.",
         "bullets": [
-          "OpenAI 호환 엔드포인트는 OpenRouter, Groq, Mistral 같은 사용자 지정 제공업체로 추가할 수 있습니다.",
-          "내장 MCP 서버는 기본적으로 꺼져 있으며, 켜면 Claude Code 같은 외부 에이전트가 ETAPI 토큰으로 데이터베이스를 다룰 수 있습니다.",
-          "AI를 켜면 웹 검색과 노트 접근은 채팅마다 기본적으로 켜져 있으며 모델 선택기에서 끌 수 있습니다. 웹 검색은 모델의 검색어를 제공업체 자체의 검색 인프라로 보냅니다."
+          "Groq, Mistral, Together 같은 OpenAI 호환 엔드포인트를 사용자 지정 제공업체로 추가할 수 있습니다.",
+          "기본적으로 AI가 노트를 바꾸기 전에 채팅이 확인하며, '항상 묻기'를 선택하지 않으면 읽기는 바로 실행됩니다.",
+          "Ollama와 LM Studio 모델에는 내장 웹 검색이 없으며, SearXNG 같은 검색 서비스를 추가하면 검색어가 그 서비스로 전송됩니다."
         ],
-        "updatedDate": "2026-11"
+        "updatedDate": "2026-12"
       }
     },
     "toc": [
@@ -3317,16 +3624,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "유지보수: 버전 0.106.1은 2026년 10월 23일에 출시되었고 저장소는 2026년 11월 3일에 업데이트되어 업데이트 중단 경고는 해당되지 않습니다.",
-          "비용: 개발자에 따르면 무료이며, 유료 등급, 계정, 기능 유료화가 없습니다.",
-          "AI: 선택 사항이며 기본적으로 꺼져 있고, 로컬 제공업체(Ollama, LM Studio), 클라우드 제공업체, 내장 MCP 서버를 지원합니다.",
-          "모바일: 공식 휴대폰 앱은 없으며, 서버는 브라우저와 설치 가능한 웹 앱을 제공하고 비공식 Android 앱이 있습니다.",
-          "안전: AI 노트 도구에는 권한 관리가 없으므로 어시스턴트가 노트를 삭제하거나 재배치할 수 있습니다."
+          "유지 관리: 0.108.1은 2026년 12월 11일에 출시되었고 저장소는 2026년 12월 12일에 갱신되어 방치 경고 대상이 아닙니다.",
+          "비용: 무료입니다. 개발사에 따르면 유료 요금제, 계정, 기능 제한이 없습니다.",
+          "AI: 선택 사항이며 기본값은 꺼짐입니다. 로컬(Ollama, LM Studio), 클라우드, 구독형 제공업체와 내장 MCP 서버를 지원합니다.",
+          "모바일: 0.108.0부터 공식 Android 앱이 있습니다. 공식 iPhone 다운로드는 찾지 못해 브라우저나 타사 앱을 써야 합니다.",
+          "안전: AI 도구 실행에 승인을 요구할 수 있지만, '묻지 않음' 모드와 외부 MCP 도우미는 Trilium이 막지 않습니다."
         ],
         "callouts": [
           {
             "type": "note",
-            "text": "이 리뷰는 2026년 11월 3일에 확인한 triliumnotes.org, 문서, GitHub 릴리스, 저장소 데이터를 바탕으로 합니다. PromptQuorum은 앱을 설치·실행·측정하지 않았으므로 속도, 안정성, 답변 품질은 평가하지 않습니다."
+            "text": "이 리뷰는 triliumnotes.org, 공식 문서, GitHub 릴리스, 보안 권고, 저장소 데이터를 바탕으로 합니다. PromptQuorum은 앱을 설치, 실행, 측정하지 않았으므로 속도, 안정성, 답변 품질은 평가하지 않습니다."
           }
         ]
       },
@@ -3335,14 +3642,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Trilium Notes란?",
         "content": [
           "**Trilium Notes는 노트 트리를 중심으로 만든 노트 앱이며, 하나의 노트를 트리의 여러 가지에 둘 수 있습니다.** 관리자는 Elian Doran과 커뮤니티이며, 사이트가 2017년부터 2024년까지의 공으로 표기하는 zadam의 이전 작업을 바탕으로 합니다. 현재 저장소는 TriliumNext/Trilium입니다.",
-          "사이트는 텍스트, Markdown, 코드, 스프레드시트, 캔버스, Mermaid 다이어그램, 마인드맵, 파일 노트 유형과 캘린더, 표, 칸반, 지도, 프레젠테이션, 대시보드 보기, 레이블과 관계, 노트 수정 이력, 웹 클리퍼, REST API를 소개합니다. 스크립팅은 프런트엔드·백엔드 JavaScript를 사용합니다."
+          "사이트는 텍스트, Markdown, 코드, 스프레드시트, 캔버스, Mermaid 다이어그램, 마인드맵, 파일 노트 유형과 캘린더, 표, 칸반, 지도, 프레젠테이션, 대시보드 보기, 레이블과 관계, 노트 수정 이력, 웹 클리퍼, REST API를 소개합니다. 스크립팅은 프런트엔드·백엔드 JavaScript를 사용합니다.",
+          "최근 릴리스에서 많이 바뀌었습니다. 0.107.0은 텍스트 노트를 다른 노트를 삽입·인용할 수 있는 블록 편집기로 바꾸고 AI 도구 실행 승인을 추가했습니다. 0.108.0은 필기 노트(베타), 태블릿 레이아웃, Vim 모드, 접을 수 있는 제목, 첫 정식 Android 앱을 추가했습니다."
         ]
       },
       "getIt": {
         "id": "get-it",
         "title": "설치 방법",
         "content": [
-          "**Trilium Notes는 Mac, Windows, Linux용으로 무료로 내려받을 수 있으며, 같은 프로젝트를 직접 호스팅하는 서버로도 실행할 수 있습니다. 설치 파일은 GitHub Releases에서 제공됩니다.**"
+          "**Trilium Notes는 Mac, Windows, Linux, Android용으로 무료 다운로드할 수 있고, 같은 프로젝트를 직접 호스팅하는 서버로도 운영할 수 있습니다. 설치 파일은 GitHub Releases에 있습니다.**"
         ],
         "columns": [
           "옵션",
@@ -3359,7 +3667,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "옵션": "Linux",
-            "입수 방법": "[GitHub Releases의 Trilium Notes](https://github.com/TriliumNext/Trilium/releases/latest), x64 또는 ARM64용 AppImage, .deb, .rpm, Flatpak"
+            "입수 방법": "[GitHub Releases의 Trilium Notes](https://github.com/TriliumNext/Trilium/releases/latest), x64 또는 ARM64 AppImage, .deb, .rpm, .zip. [Flathub](https://flathub.org/en/apps/org.triliumnotes.Trilium)에서도 배포"
           },
           {
             "옵션": "서버(Docker)",
@@ -3370,8 +3678,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "입수 방법": "서드파티 [PikaPods](https://www.pikapods.com/pods?run=trilium-next) 호스팅, 공식 클라우드 버전은 아직 없음"
           },
           {
-            "옵션": "휴대폰",
-            "입수 방법": "공식 앱 없음, 서버를 브라우저나 PWA로 사용. 비공식: TriliumDroid(Android)"
+            "옵션": "Android",
+            "입수 방법": "[Google Play](https://play.google.com/store/apps/details?id=org.triliumnotes.trilium) 또는 GitHub Releases의 APK"
+          },
+          {
+            "옵션": "iPhone",
+            "입수 방법": "공식 다운로드를 찾지 못함. 브라우저, PWA 또는 타사 [Trinote](https://apps.apple.com/us/app/trinote/id6761228249)"
           },
           {
             "옵션": "가격",
@@ -3390,7 +3702,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "입수 방법": "[GitHub, AGPL-3.0](https://github.com/TriliumNext/Trilium)"
           }
         ],
-        "note": "리뷰한 버전: 0.106.1(2026년 10월 23일). 이 릴리스는 서버와 Docker 이미지용 보안 업데이트이므로, 서버를 운영하는 경우 이 버전이어야 합니다. Docker 문서는 `latest` 태그가 새 마이너 버전으로 옮겨 가 동기화를 방해할 수 있다고 경고하므로, 특정 버전 태그를 고정해서 사용하십시오."
+        "note": "검토 버전: 0.108.1(2026년 12월 11일). 보안 수정 2건이 포함된 유지보수 릴리스입니다. 버전이 다르면 동기화되지 않을 수 있으므로 서버와 클라이언트를 함께 업데이트하십시오. Docker 문서는 `latest` 태그를 피하고 버전 태그를 고정하라고 안내합니다."
       },
       "requirements": {
         "id": "requirements",
@@ -3406,7 +3718,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "항목": "데스크톱",
-            "출처의 기재 내용": "GitHub Releases의 Mac(Apple silicon 및 Intel), Windows(x64 및 ARM64), Linux(x64 및 ARM64) 빌드"
+            "출처의 기재 내용": "Mac(Apple 실리콘·Intel), Windows(x64·ARM64), Linux(x64·ARM64) 빌드를 GitHub Releases에서 배포"
           },
           {
             "항목": "서버",
@@ -3421,7 +3733,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "출처의 기재 내용": "없음, 개발자는 계정이 없다고 밝힘"
           }
         ],
-        "note": "문서에 따르면 표준 Docker 컨테이너에는 root 권한이 필요하며, 루트리스 이미지도 있습니다. 서버를 인터넷에 공개하려면 문서가 설명하는 HTTPS 및 인증 설정이 필요합니다."
+        "note": "Docker 컨테이너는 root로 시작한 뒤 권한 없는 사용자로 Trilium을 실행하며, 0.107.0부터는 root 없이도 실행할 수 있습니다. 서버를 인터넷에 공개하려면 문서의 HTTPS 및 인증 설정이 필요합니다."
       },
       "gettingStarted": {
         "id": "getting-started",
@@ -3436,7 +3748,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "title": "버전 고정하기",
-            "whyItMatters": "Docker에서는 자동 업그레이드로 동기화가 깨지지 않도록 latest 대신 특정 버전 태그를 사용하십시오."
+            "whyItMatters": "Docker에서는 latest 대신 특정 버전 태그를 사용하고, 서버와 모든 데스크톱·모바일 클라이언트를 서로 동기화되는 버전으로 맞추십시오."
           },
           {
             "title": "서버를 운영한다면 동기화하기",
@@ -3444,7 +3756,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "title": "원할 때만 AI 켜기",
-            "whyItMatters": "AI 통합은 켜고 제공업체를 설정하기 전까지 아무 일도 하지 않으며, 노트를 내 컴퓨터에 두려면 Ollama나 LM Studio를 고르십시오."
+            "whyItMatters": "AI 통합은 켜고 제공업체를 설정하기 전까지 아무 동작도 하지 않습니다. Ollama나 LM Studio를 고르면 노트가 내 컴퓨터에 남습니다. 도구 메뉴의 권한 모드도 확인하십시오."
           }
         ]
       },
@@ -3459,7 +3771,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**검색.** 퍼지 제목 검색과 전체 텍스트 검색을 지원하며, 이미지와 PDF의 OCR 텍스트도 포함됩니다.",
           "**보호된 노트.** 선택한 노트를 암호화할 수 있으며, 나머지는 기본적으로 암호화되지 않은 상태로 저장됩니다.",
           "**게시와 접근.** 노트 하위 트리를 읽기 전용 웹사이트로 게시할 수 있고(서버 전용), TOTP 다중 인증과 OpenID Connect 로그인을 지원합니다.",
-          "**AI 채팅과 도구.** 노트와의 채팅, 내장 노트 도구로 검색하고 편집하는 어시스턴트, 외부 에이전트용 MCP 서버를 제공합니다."
+          "**AI 채팅과 도구.** 노트와 대화하고, 승인을 묻는 노트 도구로 검색·편집하는 도우미와 외부 에이전트용 MCP 서버를 제공합니다.",
+          "**가져오기와 필기.** OneNote, Notion, Evernote, Google Keep, Obsidian 등에서 가져올 수 있으며 필기 노트는 베타입니다."
         ],
         "note": "AI 개인정보 페이지는 로컬 모델이 클라우드 모델보다 도구 호출을 덜 안정적으로 처리할 수 있다고 밝히며, 출처에는 성능 수치가 없습니다."
       },
@@ -3467,13 +3780,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "privacy",
         "title": "데이터 흐름과 개인정보",
         "content": [
-          "**노트는 로컬 SQLite 데이터베이스에 저장되며, 보호된 노트로 표시하지 않으면 암호화되지 않습니다. 보호된 노트는 AES-128-CBC를 사용합니다.** AI를 끄면 AI 기능이 어디로도 데이터를 보내지 않습니다. 문서에 따르면 어떤 제공업체를 고르느냐에 따라 노트가 가는 곳이 정해집니다. 개인정보 처리방침은 Trilium Notes가 설치 환경에서 어떤 데이터도 수집하거나 전송하지 않으며 분석이나 텔레메트리가 없다고 밝힙니다. 앱은 새 안정 버전을 확인하려고 GitHub 릴리스 페이지를 주기적으로 조회하고, 필요에 따라 맞춤법 사전을 내려받습니다.",
-          "클라우드 제공업체(Anthropic, OpenAI, Google, DeepSeek 또는 사용자 지정 OpenAI 호환 엔드포인트)를 쓰면 노출한 노트 내용이 해당 제공업체로 전송되며, Ollama나 LM Studio를 쓰면 AI 개인정보 페이지에 따라 모든 메시지가 모델이 실행되는 기기 안에 머뭅니다. 웹 검색을 켜면 모델의 검색어가 제공업체 자체의 검색 인프라로 전송됩니다. 첨부 파일은 OCR 같은 사전 처리 없이 제공업체로 전송됩니다. 노트 도구에는 권한 관리가 없으므로 모델이 노트를 삭제하거나 트리를 어지럽힐 수 있습니다. 삭제된 노트는 복원할 수 있고 편집은 수정 이력을 남기지만, 속성 변경에는 이력이 없습니다. 내장 MCP 서버는 기본적으로 꺼져 있으며, 켜면 ETAPI 토큰이 REST API와 같은 전체 읽기·쓰기 권한을 노트에 부여합니다."
+          "**노트는 SQLite 데이터베이스에 저장되며, 보호 노트로 지정하지 않으면 암호화되지 않습니다. 보호 노트는 AES-128-CBC를 사용합니다.** 개인정보처리방침에 따르면 Trilium Notes는 설치 환경의 데이터를 수집하지 않으며 분석, 원격 측정, 오류 보고가 없습니다. 데스크톱·서버 버전은 새 안정 버전이 있는지 GitHub에 주기적으로 확인하며(끌 수 있음), 데스크톱 버전은 필요할 때 맞춤법 사전을 내려받습니다. 동기화, 지도, 웹 보기, AI는 사용할 때 다른 서비스에 접속합니다.",
+          "AI는 제공업체의 모델 목록을 가져올 때 API 키를 보내는 것 외에는 메시지를 보내기 전까지 아무것도 전송하지 않습니다. 클라우드나 구독형 제공업체를 쓰면 공개한 노트 내용이 해당 업체로 갑니다. Ollama나 LM Studio의 경우 AI 개인정보 페이지는 모델을 실행하는 컴퓨터 밖으로 아무것도 나가지 않는다고 밝힙니다. 도구 실행 전 채팅에서 허용·거부를 선택할 수 있습니다. 초기 모드는 변경 전에 묻고 읽기와 검색은 묻지 않으며, '묻지 않음'에서는 변경도 바로 실행됩니다. #excludeFromLlm 라벨이 붙은 노트는 AI 도구와 MCP 서버에서 숨겨지고, 보호 세션이 잠금 해제된 동안 보호 노트는 일반 노트처럼 처리됩니다. MCP 서버는 기본적으로 꺼져 있으며, 켜면 ETAPI 토큰이 전체 읽기·쓰기 권한을 갖고 Trilium은 외부 도우미의 호출에 승인을 요구하지 않습니다.",
+          "웹 검색을 켜면 모델의 검색어가 모델 제공업체의 검색이나 추가한 검색 서비스로 전송됩니다. 첨부 파일은 OCR 같은 전처리 없이 제공업체로 전송됩니다. 삭제한 노트는 복구할 수 있고 편집은 이전 버전이 남지만, 속성 변경에는 기록이 없습니다."
         ],
         "callouts": [
           {
             "type": "note",
-            "text": "이는 개발자의 설명이며 감사 결과가 아니고, PromptQuorum은 네트워크 트래픽을 검사하지 않았습니다. 개인정보 처리방침에는 운영 주체, 연락처, 최종 수정일이 나와 있지 않습니다."
+            "text": "이는 개발사의 설명이며 감사 결과가 아닙니다. PromptQuorum은 네트워크 트래픽을 확인하지 않았습니다. 방침에는 운영 회사나 개인, 갱신 날짜가 없으며 문의는 GitHub Issues로 받습니다."
           }
         ]
       },
@@ -3492,9 +3806,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "**성능.** 대용량 데이터베이스에서의 속도, 메모리 사용량, 로컬 모델 답변 품질은 테스트하지 않았습니다.",
           "**개인정보 관련 설명.** 방침과 AI 개인정보 페이지는 개발자의 선언이며, 네트워크 트래픽, 링크 미리보기, 웹 클리퍼는 검토하지 않았습니다.",
-          "**모바일.** 공식 휴대폰 앱이 없으며, 비공식 Android 앱은 살펴보지 않았습니다.",
+          "**모바일.** Android 앱은 테스트하지 않았고, 공식 iPhone 다운로드는 찾지 못했습니다.",
           "**요구 사항.** 데스크톱 앱의 최소 운영체제, RAM, 디스크 수치는 공개되어 있지 않습니다.",
-          "**AI 안전 한계.** 문서는 노트 도구에 권한 관리가 없다고 밝히며, 모델이 요청 범위를 얼마나 안정적으로 지키는지는 테스트하지 않았습니다."
+          "**AI 안전의 한계.** 승인과 제외 라벨은 문서에 있지만, 얼마나 확실히 작동하는지와 모델이 요청 범위를 지키는지는 테스트하지 않았습니다."
         ]
       },
       "vsAlternatives": {
@@ -3511,7 +3825,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "앱": "[Logseq](/ko/power-local-llm/logseq-review)",
             "플랫폼": "Mac, Windows, Linux, iPhone, Android, 웹",
-            "가격 / 라이선스": "무료 / AGPL-3.0",
+            "가격 / 라이선스": "무료, 유료 동기화 선택 / AGPL-3.0",
             "핵심 차이": "오픈소스 아웃라이너, AI는 선택형 MCP 서버로만"
           },
           {
@@ -3525,6 +3839,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "플랫폼": "Mac, Windows, Linux",
             "가격 / 라이선스": "무료 / AGPL-3.0-or-later",
             "핵심 차이": "Git 기반 보관함에 Markdown 파일 저장"
+          },
+          {
+            "앱": "[Joplin](https://joplinapp.org)",
+            "플랫폼": "Mac, Windows, Linux, iPhone, Android",
+            "가격 / 라이선스": "무료, 유료 클라우드 선택 / 오픈소스",
+            "핵심 차이": "동기화와 종단간 암호화를 지원하는 Markdown 노트"
+          },
+          {
+            "앱": "[Obsidian](https://obsidian.md)",
+            "플랫폼": "Mac, Windows, Linux, iPhone, Android",
+            "가격 / 라이선스": "무료, 유료 동기화 선택 / 비공개 소스",
+            "핵심 차이": "링크와 플러그인을 지원하는 로컬 Markdown 파일"
           }
         ],
         "note": "선택하기 전에 각 앱의 현재 가격, 라이선스, 지원 플랫폼을 해당 앱 페이지에서 확인하십시오."
@@ -3535,38 +3861,56 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "faqs": [
           {
             "q": "iPhone이나 Android용 공식 Trilium Notes 앱이 있습니까?",
-            "a": "없습니다. 서버에는 웹 앱(PWA)으로 설치할 수 있는 모바일 웹 프런트엔드가 포함되어 있고, 커뮤니티가 TriliumDroid라는 비공식 Android 앱을 운영하며 사이트는 이 앱이 오프라인에서 작동한다고 밝힙니다."
+            "a": "Android용은 있습니다. 0.108.0에서 첫 정식 버전이 나왔고 Google Play와 GitHub의 APK로 설치합니다. 노트 전체 사본을 기기에 보관해 오프라인에서 쓸 수 있고 같은 버전의 서버와 동기화합니다. 공식 iPhone 다운로드는 찾지 못했습니다. 브라우저나 웹 앱으로 서버를 쓰거나 Trinote 같은 타사 클라이언트를 이용하십시오."
           },
           {
-            "q": "Trilium Notes는 zadam의 원래 Trilium과 같은 프로젝트입니까?",
-            "a": "그 프로젝트를 바탕으로 합니다. 사이트는 2017년부터 2024년까지의 공을 zadam에게, 2024년부터는 Elian Doran과 커뮤니티에게 돌립니다. 사용할 저장소는 TriliumNext/Trilium입니다."
+            "q": "Trilium Notes는 zadam의 원래 Trilium과 같은 것입니까?",
+            "a": "그 프로젝트를 이어받았습니다. 사이트는 2017~2024년을 zadam, 2024년부터를 Elian Doran과 커뮤니티로 밝힙니다. 사용할 저장소는 TriliumNext/Trilium입니다."
           },
           {
             "q": "Trilium Notes는 어떤 AI 제공업체를 지원합니까?",
-            "a": "API 키를 쓰는 Anthropic, OpenAI, Google(Gemini), DeepSeek, 현재 문서에 나온 유일한 구독형인 Claude Code, 로컬의 Ollama와 LM Studio, 그리고 OpenRouter, Groq, Mistral 같은 모든 OpenAI 호환 엔드포인트를 지원합니다."
+            "a": "API 키를 쓰는 Anthropic, OpenAI, Google Gemini, DeepSeek, OpenRouter, 구독형 Claude Code, GitHub Copilot, Google Antigravity, OpenAI Codex, 로컬 Ollama와 LM Studio, 그리고 Groq나 Mistral 같은 OpenAI 호환 엔드포인트입니다."
           },
           {
-            "q": "Trilium Notes는 얼마나 자주 릴리스됩니까?",
-            "a": "GitHub 릴리스에는 2026년 7월 25일 0.104.1, 8월 19일 0.105.0, 9월 25일 0.106.0, 10월 23일 0.106.1이 있어 대략 한 달에 한 번 릴리스됩니다."
+            "q": "Trilium Notes는 얼마나 자주 출시됩니까?",
+            "a": "GitHub 릴리스에는 2026년 9월 25일 0.106.0, 10월 23일 0.106.1, 11월 8일 0.107.0, 11월 29일 0.108.0, 12월 11일 0.108.1이 있습니다."
+          },
+          {
+            "q": "Trilium Notes는 안전합니까?",
+            "a": "최신 버전을 사용하십시오. 프로젝트는 GitHub에 보안 권고를 게시하며, 높음 등급을 포함한 여러 취약점이 0.107.0에서, 영향이 제한적인 2건이 0.108.1에서 수정되었습니다. 보호하지 않은 노트는 암호화되지 않고, 공개 서버에는 HTTPS와 안전한 로그인 설정이 필요합니다. PromptQuorum은 이 앱을 감사하지 않았습니다."
+          },
+          {
+            "q": "Trilium Notes의 대안은 무엇입니까?",
+            "a": "모바일 앱과 종단간 암호화 동기화가 필요하면 Joplin, 로컬 Markdown 파일이면 Obsidian(오픈소스 아님), 오픈소스 아웃라이너는 Logseq, 블록 참조는 SiYuan, Git 저장소의 Markdown은 Tolaria입니다."
+          },
+          {
+            "q": "Trilium Notes는 어떻게 시작합니까?",
+            "a": "GitHub Releases에서 데스크톱 앱을 내려받거나, 브라우저 접속과 동기화가 필요하면 Docker로 서버를 실행합니다. 트리에 노트를 만들고 AI는 필요할 때만 옵션에서 켜십시오."
+          },
+          {
+            "q": "다른 앱의 노트를 가져올 수 있습니까?",
+            "a": "프로젝트에 따르면 OneNote, Notion, Evernote, Google Keep, Obsidian 등에서 가져올 수 있고 Markdown 가져오기·내보내기를 지원합니다. 가져오기가 얼마나 완전한지는 PromptQuorum이 테스트하지 않았습니다."
           }
         ]
       },
       "verdict": {
         "id": "verdict",
         "title": "총평",
-        "content": "Trilium Notes는 Mac, Windows, Linux, 자체 서버용 무료 AGPL-3.0 트리형 지식 베이스를 제공하고, Ollama, LM Studio, 클라우드 제공업체를 통한 선택형 AI를 지원하며, 대략 한 달에 한 번 릴리스됩니다. 반면 개인정보 처리방침에 운영 주체와 연락처가 없고, 공식 휴대폰 앱이 없으며, AI 노트 도구에 권한 관리가 없고, 속도와 답변 품질은 테스트하지 않았습니다. AI를 끄거나 로컬 모델에만 연결해 쓰는 셀프 호스팅 사용자와 트리·관계 중심 노트 사용자에게 적합하며, 감사를 거친 개인정보 보호 근거가 필요한 분은 문서를 증거가 아닌 개발자의 설명으로 보아야 합니다."
+        "content": "Trilium Notes는 Mac, Windows, Linux, Android와 자체 서버에서 쓰는 무료 AGPL-3.0 트리형 지식 베이스로, Ollama, LM Studio, 클라우드를 통한 선택형 AI를 제공하며 9월 이후 여러 버전을 출시했습니다. 반면 개인정보처리방침에 운영 주체가 없고, 공식 iPhone 앱을 찾지 못했으며, AI에 노트를 맡길 때는 권한 모드에 주의해야 하고, 속도와 답변 품질은 테스트하지 않았습니다. 트리와 관계 구조를 선호하는 자체 호스팅 사용자가 AI를 끄거나 로컬 모델로 쓰는 경우에 맞습니다. 감사된 개인정보 보장이 필요하면 문서를 증거가 아닌 선언으로 읽어야 합니다."
       },
       "sources": {
         "id": "sources",
         "title": "출처",
         "items": [
-          "[Trilium Notes 웹사이트](https://triliumnotes.org) — 기능, 플랫폼, 라이선스, AI 요약. 2026년 11월 3일 확인.",
-          "[Trilium Notes AI 문서](https://docs.triliumnotes.org/user-guide/llm) — 제공업체, MCP 서버, 경고. 2026년 11월 3일 확인.",
-          "[Trilium Notes 개인정보 처리방침](https://docs.triliumnotes.org/user-guide/misc/privacy-policy) — 데이터 수집, 텔레메트리, 업데이트 확인. 2026년 11월 3일 확인.",
-          "[Trilium Notes AI 개인정보 페이지](https://docs.triliumnotes.org/user-guide/llm/Privacy) — 제공업체 유형별 전송 데이터, 웹 검색, MCP. 2026년 11월 3일 확인.",
-          "[Trilium Notes 서버 문서](https://docs.triliumnotes.org/user-guide/setup/server) — 설치 옵션과 구성. 2026년 11월 3일 확인.",
-          "[Trilium Notes Docker 문서](https://docs.triliumnotes.org/user-guide/setup/server/installation/docker) — 이미지, 포트, 경고. 2026년 11월 3일 확인.",
-          "[GitHub의 Trilium Notes](https://github.com/TriliumNext/Trilium) — 릴리스, 파일, 라이선스. 2026년 11월 3일 확인."
+          "[Trilium Notes 웹사이트](https://triliumnotes.org) — 기능, 플랫폼, 라이선스, AI 요약.",
+          "[Trilium Notes AI 문서](https://docs.triliumnotes.org/user-guide/llm) — 제공업체, MCP 서버, 경고.",
+          "[Trilium Notes 개인정보 처리방침](https://docs.triliumnotes.org/user-guide/misc/privacy-policy) — 데이터 수집, 텔레메트리, 업데이트 확인.",
+          "[Trilium Notes AI 개인정보 페이지](https://docs.triliumnotes.org/user-guide/llm/Privacy) — 제공업체 유형별 전송 데이터, 웹 검색, MCP.",
+          "[Trilium Notes 서버 문서](https://docs.triliumnotes.org/user-guide/setup/server) — 설치 옵션과 구성.",
+          "[Trilium Notes Docker 문서](https://docs.triliumnotes.org/user-guide/setup/server/installation/docker) — 이미지, 포트, 경고.",
+          "[GitHub의 Trilium Notes](https://github.com/TriliumNext/Trilium) — 릴리스, 파일, 라이선스.",
+          "[Trilium Notes 릴리스](https://github.com/TriliumNext/Trilium/releases) — 버전별 날짜와 릴리스 노트.",
+          "[Trilium Notes 보안 권고](https://github.com/TriliumNext/Trilium/security/advisories) — 공개된 취약점과 수정 버전."
         ]
       },
       "relatedReading": {

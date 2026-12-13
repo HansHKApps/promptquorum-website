@@ -1,47 +1,35 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 255" width="800" height="255">
-  <rect width="800" height="255" fill="#FFFFFF"/>
-  <text font-family="system-ui,-apple-system,sans-serif" font-size="20" font-weight="700" fill="#1C1B1F" text-anchor="middle" x="400" y="28">&#xbf;Qu&#xe9; modelo descargar primero? &#x2014; Gu&#xed;a por RAM (2026)</text>
-  <text font-family="system-ui,-apple-system,sans-serif" font-size="13" fill="#49454F" text-anchor="middle" x="400" y="47">Empieza con el modelo m&#xe1;s grande que tu equipo ejecute con fluidez &#xb7; Q4_K_M para todos</text>
-  <!-- Col headers -->
-  <text font-family="system-ui,-apple-system,sans-serif" font-size="12" font-weight="700" fill="#79747E" x="32" y="70">RAM</text>
-  <text font-family="system-ui,-apple-system,sans-serif" font-size="12" font-weight="700" fill="#79747E" x="155" y="70">Modelo recomendado</text>
-  <text font-family="system-ui,-apple-system,sans-serif" font-size="12" font-weight="700" fill="#79747E" x="430" y="70">Descarga</text>
-  <text font-family="system-ui,-apple-system,sans-serif" font-size="12" font-weight="700" fill="#79747E" x="520" y="70">Velocidad</text>
-  <!-- Header divider -->
-  <line x1="16" y1="78" x2="784" y2="78" stroke="#E8DEF8" stroke-width="1.5"/>
-  <!-- Row 1 -->
-  <rect x="16" y="80" width="768" height="30" fill="#F7F2FA" rx="2"/>
-  <text font-family="system-ui,-apple-system,sans-serif" font-size="13" font-weight="700" fill="#FFFFFF" x="32" y="99">
-    <tspan fill="#6750A4">≤8 GB</tspan>
-  </text>
-  <rect x="20" y="82" width="108" height="26" fill="#6750A4" rx="4"/>
-  <text font-family="system-ui,-apple-system,sans-serif" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle" x="74" y="99">≤8 GB</text>
-  <text font-family="system-ui,-apple-system,sans-serif" font-size="13" font-weight="600" fill="#1C1B1F" x="155" y="99">Phi-4 Mini 3.8B</text>
-  <text font-family="system-ui,-apple-system,sans-serif" font-size="13" fill="#1C1B1F" x="430" y="99">~2.7 GB</text>
-  <text font-family="system-ui,-apple-system,sans-serif" font-size="13" font-weight="700" fill="#34A853" x="520" y="99">15&#x2013;30 tok/s (Apple Si.)</text>
-  <!-- Divider -->
-  <line x1="16" y1="110" x2="784" y2="110" stroke="#F7F2FA" stroke-width="1"/>
-  <!-- Row 2 -->
-  <text font-family="system-ui,-apple-system,sans-serif" font-size="13" fill="#1C1B1F" x="32" y="128">8&#x2013;16 GB</text>
-  <text font-family="system-ui,-apple-system,sans-serif" font-size="13" font-weight="600" fill="#1C1B1F" x="155" y="128">Llama 3.2 3B o Qwen3 8B</text>
-  <text font-family="system-ui,-apple-system,sans-serif" font-size="13" fill="#1C1B1F" x="430" y="128">2&#x2013;5 GB</text>
-  <text font-family="system-ui,-apple-system,sans-serif" font-size="13" font-weight="700" fill="#34A853" x="520" y="128">20&#x2013;40 tok/s (Apple Si.)</text>
-  <!-- Divider -->
-  <line x1="16" y1="140" x2="784" y2="140" stroke="#F7F2FA" stroke-width="1"/>
-  <!-- Row 3 -->
-  <text font-family="system-ui,-apple-system,sans-serif" font-size="13" fill="#1C1B1F" x="32" y="158">16&#x2013;32 GB</text>
-  <text font-family="system-ui,-apple-system,sans-serif" font-size="13" font-weight="600" fill="#1C1B1F" x="155" y="158">Qwen3 14B</text>
-  <text font-family="system-ui,-apple-system,sans-serif" font-size="13" fill="#1C1B1F" x="430" y="158">~8.9 GB</text>
-  <text font-family="system-ui,-apple-system,sans-serif" font-size="13" fill="#1C1B1F" x="520" y="158">15&#x2013;25 tok/s (Apple Si.)</text>
-  <!-- Divider -->
-  <line x1="16" y1="170" x2="784" y2="170" stroke="#F7F2FA" stroke-width="1"/>
-  <!-- Row 4 -->
-  <text font-family="system-ui,-apple-system,sans-serif" font-size="13" fill="#1C1B1F" x="32" y="188">32+ GB / 24 GB VRAM</text>
-  <text font-family="system-ui,-apple-system,sans-serif" font-size="13" font-weight="600" fill="#1C1B1F" x="155" y="188">Llama 3.3 70B</text>
-  <text font-family="system-ui,-apple-system,sans-serif" font-size="13" font-weight="700" fill="#F4B400" x="430" y="188">~40 GB</text>
-  <text font-family="system-ui,-apple-system,sans-serif" font-size="13" fill="#1C1B1F" x="520" y="188">10&#x2013;20 tok/s</text>
-  <!-- Footer divider -->
-  <line x1="16" y1="200" x2="784" y2="200" stroke="#E8DEF8" stroke-width="1.5"/>
-  <!-- Footer -->
-  <text font-family="system-ui,-apple-system,sans-serif" font-size="11" fill="#79747E" text-anchor="middle" x="400" y="218">Morado = empieza aqu&#xed; para la mayor&#xed;a de usuarios &#xb7; Todos los modelos disponibles gratis en Hugging Face &#xb7; promptquorum.com</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 265" width="800" height="265">
+  <rect width="800" height="265" fill="#FFFFFF"/>
+  <text font-family="system-ui,-apple-system,sans-serif" fill="#1C1B1F" font-weight="700" text-anchor="middle" font-size="20" x="400" y="28">¿Qué modelo descargar primero? Según la memoria</text>
+  <text font-family="system-ui,-apple-system,sans-serif" fill="#49454F" font-weight="400" text-anchor="middle" font-size="13" x="400" y="47">Empieza con uno pequeño y sube si las respuestas no bastan</text>
+  <text font-family="system-ui,-apple-system,sans-serif" fill="#79747E" font-weight="700" font-size="12" x="28" y="70">Memoria disponible</text>
+  <text font-family="system-ui,-apple-system,sans-serif" fill="#79747E" font-weight="700" font-size="12" x="178" y="70">Primer modelo</text>
+  <text font-family="system-ui,-apple-system,sans-serif" fill="#79747E" font-weight="700" font-size="12" x="400" y="70">Tamaño de descarga</text>
+  <text font-family="system-ui,-apple-system,sans-serif" fill="#79747E" font-weight="700" font-size="12" x="532" y="70">Qué esperar</text>
+  <rect x="16" y="78" width="768" height="1.5" fill="#E8DEF8"/>
+  <rect x="16" y="80" width="768" height="36" fill="#F7F2FA" rx="2"/>
+  <rect x="22" y="84" width="142" height="28" fill="#6750A4" rx="4"/>
+  <text font-family="system-ui,-apple-system,sans-serif" fill="#FFFFFF" font-weight="700" font-size="13" x="28" y="103">8 GB o menos</text>
+  <text font-family="system-ui,-apple-system,sans-serif" fill="#1C1B1F" font-weight="600" font-size="12.8" x="178" y="103">Phi-4 Mini 3.8B o Llama 3.2 3B</text>
+  <text font-family="system-ui,-apple-system,sans-serif" fill="#1C1B1F" font-weight="400" font-size="13" x="400" y="103">unos 2–2.5 GB</text>
+  <text font-family="system-ui,-apple-system,sans-serif" fill="#1C1B1F" font-weight="400" font-size="11.4" x="532" y="103">Preguntas cortas, borradores, resúmenes</text>
+  <rect x="16" y="117" width="768" height="1" fill="#F1ECF6"/>
+  <text font-family="system-ui,-apple-system,sans-serif" fill="#1C1B1F" font-weight="700" font-size="13" x="28" y="141">16 GB</text>
+  <text font-family="system-ui,-apple-system,sans-serif" fill="#1C1B1F" font-weight="600" font-size="13" x="178" y="141">Qwen3 8B</text>
+  <text font-family="system-ui,-apple-system,sans-serif" fill="#1C1B1F" font-weight="400" font-size="13" x="400" y="141">unos 5 GB</text>
+  <text font-family="system-ui,-apple-system,sans-serif" fill="#1C1B1F" font-weight="400" font-size="13" x="532" y="141">Chat general y redacción</text>
+  <rect x="16" y="155" width="768" height="1" fill="#F1ECF6"/>
+  <text font-family="system-ui,-apple-system,sans-serif" fill="#1C1B1F" font-weight="700" font-size="13" x="28" y="179">16–32 GB</text>
+  <text font-family="system-ui,-apple-system,sans-serif" fill="#1C1B1F" font-weight="600" font-size="13" x="178" y="179">Qwen3 14B o gpt-oss 20B</text>
+  <text font-family="system-ui,-apple-system,sans-serif" fill="#1C1B1F" font-weight="400" font-size="13" x="400" y="179">unos 9–14 GB</text>
+  <text font-family="system-ui,-apple-system,sans-serif" fill="#1C1B1F" font-weight="400" font-size="13" x="532" y="171.85">Mejores respuestas;</text>
+  <text font-family="system-ui,-apple-system,sans-serif" fill="#1C1B1F" font-weight="400" font-size="13" x="532" y="186.15">lento en un PC sin GPU</text>
+  <rect x="16" y="193" width="768" height="1" fill="#F1ECF6"/>
+  <text font-family="system-ui,-apple-system,sans-serif" fill="#1C1B1F" font-weight="700" font-size="13" x="28" y="209.85">Mac 32 GB+</text>
+  <text font-family="system-ui,-apple-system,sans-serif" fill="#1C1B1F" font-weight="700" font-size="13" x="28" y="224.15">o 24 GB VRAM</text>
+  <text font-family="system-ui,-apple-system,sans-serif" fill="#1C1B1F" font-weight="600" font-size="13" x="178" y="217">Qwen3.8 27B</text>
+  <text font-family="system-ui,-apple-system,sans-serif" fill="#1C1B1F" font-weight="400" font-size="13" x="400" y="217">unos 18 GB</text>
+  <text font-family="system-ui,-apple-system,sans-serif" fill="#1C1B1F" font-weight="400" font-size="11.4" x="532" y="217">Modelo mayor para código y razonamiento</text>
+  <rect x="16" y="234" width="768" height="1.5" fill="#E8DEF8"/>
+  <text font-family="system-ui,-apple-system,sans-serif" fill="#79747E" font-weight="400" text-anchor="middle" font-size="11" x="400" y="252">Morado = primera opción pequeña · Tamaños de la biblioteca de Ollama · promptquorum.com</text>
 </svg>

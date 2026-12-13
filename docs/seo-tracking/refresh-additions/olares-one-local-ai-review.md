@@ -1,0 +1,365 @@
+
+## 2026-12-13 (vs origin/main)
+- Olares One Review: RTX 5090 Mobile AI Box, $4,699
+- Olares lists it at $4,699 during its holiday sale, which ends on 2027-01-04; the regular price is $4,999. This page collects the manufacturer-published specifications, the figures Olares sent us by email — labelled as vendor claims and checked against Olares' own product page — and a PromptQuorum re
+- Olares One review: RTX 5090 Mobile 24 GB, 96 GB DDR5, $4,699 holiday price (regular $4,999). Specs, vendor claims, benchmarks and no affiliate links.
+- Olares One: RTX 5090 Mobile (24 GB), Core Ultra 9 275HX, 96 GB DDR5, $4,699 holiday price. Specs, vendor benchmarks and an independent, non-affiliate verdict.
+- **The Olares One is a compact AI desktop with an RTX 5090 Mobile (24 GB GDDR7), 96 GB DDR5 and a 2 TB SSD; the official Olares page shows $4,699 in a holiday sale that ends on 2027-01-04 (regular price $4,999).** PromptQuorum's reading of the published specs: mid-size models (about 30B-class at 4-bi
+- It is a strong, ready-made box if you want 24 GB of fast GDDR7 VRAM in a small quiet chassis and prefer a packaged OS over assembling a PC. For 70B models, the 24 GB of VRAM is the limit: part of the model sits in system RAM, so speed drops sharply. Olares publishes benchmarks for several models, bu
+- Price on olares.com/one: $4,699 in a holiday sale that ends on 2027-01-04; regular price $4,999
+- The Olares One is a compact desktop AI computer with an RTX 5090 Mobile (24 GB GDDR7), 96 GB DDR5 and Olares OS, with a regular price of $4,999 ($4,699 in the holiday sale until 2027-01-04).
+- You need independently measured benchmarks before buying — Olares' figures are its own tests, and we have not tested a unit
+- $4,699 holiday sale price (regular $4,999)
+- Olares One: Intel Core Ultra 9 275HX, RTX 5090 Mobile with 24 GB GDDR7, 96 GB DDR5-5600 (upgradable to 128 GB), 2 TB NVMe — specifications from olares.com/one
+- Olares publishes its own benchmarks, for example 93 tokens/s for Qwen3.8-27B on a single request; see the benchmarks section
+- Price on olares.com/one: $4,699 in the holiday sale (save $300, ends 2027-01-04); regular price $4,999
+- **The Olares One is a well-specified, compact box for people who want a ready-made local-AI desktop and accept a price of $4,699 in the holiday sale or $4,999 regular.** Its 24 GB of GDDR7 VRAM suits mid-size models and fast prompt processing; its 96 GB of DDR5 adds capacity for 70B models, but capa
+- **This is not an affiliate page.** PromptQuorum has no affiliate agreement with Olares, receives no commission, fee or payment for this page, and adds no affiliate parameters to any link. The Olares One page was written after Olares contacted us with product information; Olares itself called its ema
+- **Manufacturer-published specifications, taken from olares.com/one.** The price on that page is listed under Where to Buy.
+- No Llama 3 70B figure; the published benchmarks cover other models
+- Benchmarks Olares Publishes
+- **Olares has published its own test results on its [benchmark site](https://www.olares.com/benchmarks/hardware/olares-one).** These are vendor measurements from November 2026, single request, using speculative decoding; PromptQuorum has not reproduced them.
+- Speed depends on the model and the engine; these results do not show how fast a dense 70B model runs.
+- **Published hands-on reports exist, but they are few and at least two used hardware supplied by Olares.** PromptQuorum has not tested a unit and has not verified these observations.
+- [DB Tech](https://dbtechreviews.com/2025/11/14/olares-one-review-this-3k-personal-ai-server-with-rtx-5090-mobile-changes-everything/) (sponsored with a unit from Olares, no cash payment) reports about 125–130 tokens/s with GPT-OSS:20B
+- [Mickhat](https://mickhat.xyz/blog/olares-one-daily-use/) (unit provided free and kept) used it for a week with Windows: audible under full load, a brief peak near 105 °C, then 82–84 °C
+- [Caschy's Blog](https://stadt-bremerhaven.de/olares-one-ein-erster-eindruck-vom-lokalen-ki-rechner/) (first impression, in German) found the hardware well thought out but the software and its administration still rough in places
+- **Prices and promotions change — [check the live shop page](https://shop.olares.com/products/olares-one).** Price as of 2026-12-13, from olares.com/one (single configuration).
+- $4,699 USD, $300 off, no code needed, ends 2027-01-04
+- In-stock orders: generally within 2 business days ([policy](https://shop.olares.com/policies/shipping-policy))
+- 2-year limited hardware warranty from delivery ([policy](https://shop.olares.com/pages/warranty-policy))
+- Sales final; 7-day DOA exchange; 14-day EU withdrawal ([policy](https://shop.olares.com/policies/refund-policy))
+- Confirm the final price, shipping, taxes and import duties at checkout before ordering.
+- $4,699 holiday sale price (regular $4,999)
+- **Manufacturer-published:** specifications, noise figures, prices and benchmarks from olares.com, and the shop's shipping, warranty and refund policies.
+- **Third-party reports:** hands-on impressions published by others, with the source named and any free hardware noted.
+- olares.com/one shows $4,699 USD in a holiday sale that ends on 2027-01-04; the regular price is $4,999. There is one configuration.
+- Why do some reviews say the Olares One costs $2,999?
+- $2,999 was the Kickstarter campaign price announced in late 2025. The retail price is now $4,999, or $4,699 during the holiday sale.
+- Can the Olares One run Windows?
+- Yes. Olares documents a Windows virtual machine, which uses the Intel integrated graphics, and a native install on a second SSD or in place of Olares OS, which can use the RTX 5090 Mobile.
+- Can two Olares One units be clustered?
+- Yes, according to Olares, using command-line steps. A cluster adds memory and throughput for larger or parallel workloads; it does not double the speed of a single task.
+- What warranty and return terms apply?
+- Olares states a 2-year limited hardware warranty, final sales with a 7-day exchange for units defective on arrival, and a 14-day withdrawal right for EU orders.
+- مراجعة Olares One: جهاز ذكاء اصطناعي ببطاقة RTX 5090 Mobile، $4,699
+- تعرضه Olares بسعر $4,699 خلال تخفيضات العطلات التي تنتهي في 2027-01-04، وسعره العادي $4,999. تجمع هذه الصفحة المواصفات التي نشرتها الشركة المصنّعة، والأرقام التي أرسلتها لنا Olares عبر البريد الإلكتروني — وهي موسومة بأنها ادعاءات من الشركة المصنّعة (vendor claims) ومقارنة بصفحة المنتج الرسمية لدى Ol
+- مراجعة Olares One: ‏RTX 5090 Mobile ‏24 GB وذاكرة 96 GB DDR5 بسعر تخفيض $4,699 (العادي $4,999). المواصفات والادعاءات والاختبارات، بلا عمولة.
+- Olares One: بطاقة RTX 5090 Mobile (24 GB)، ومعالج Core Ultra 9 275HX، وذاكرة 96 GB DDR5، بسعر تخفيض $4,699. المواصفات واختبارات الشركة وحكم مستقل بلا عمولات.
+- **Olares One حاسوب مكتبي مدمج للذكاء الاصطناعي ببطاقة RTX 5090 Mobile (بذاكرة 24 GB GDDR7) وذاكرة 96 GB DDR5 ووحدة تخزين SSD سعتها 2 TB؛ وتعرض صفحة Olares الرسمية سعر $4,699 ضمن تخفيضات العطلات حتى 2027-01-04 (السعر العادي $4,999).** قراءة PromptQuorum للمواصفات المنشورة: النماذج متوسطة الحجم (نحو ف
+- إنه جهاز جاهز قوي إذا كنت تريد 24 GB من ذاكرة VRAM السريعة من نوع GDDR7 في هيكل صغير وهادئ وتفضّل نظام تشغيل مُعدًّا مسبقًا على تجميع حاسوب بنفسك. أما مع نماذج 70B فتشكّل سعة 24 GB من VRAM الحدّ الفاصل: يبقى جزء من النموذج في ذاكرة النظام فتنخفض السرعة بشدة. تنشر Olares نتائج اختبارات أداء لعدة نماذ
+- السعر على olares.com/one: ‏$4,699 ضمن تخفيضات العطلات حتى 2027-01-04، والسعر العادي $4,999
+- Olares One حاسوب مكتبي مدمج للذكاء الاصطناعي ببطاقة RTX 5090 Mobile (بذاكرة 24 GB GDDR7) وذاكرة 96 GB DDR5 ونظام Olares OS، وسعره العادي $4,999 ($4,699 ضمن تخفيضات العطلات حتى 2027-01-04).
+- كنت تحتاج إلى اختبارات أداء مقيسة بشكل مستقل قبل الشراء — أرقام Olares اختباراتها الخاصة، ولم نختبر أي وحدة
+- $4,699 holiday sale price (regular $4,999)
+- Olares One: معالج Intel Core Ultra 9 275HX، وبطاقة RTX 5090 Mobile بذاكرة 24 GB GDDR7، وذاكرة 96 GB DDR5-5600 (قابلة للترقية إلى 128 GB)، وتخزين 2 TB NVMe — المواصفات من olares.com/one
+- تنشر Olares اختباراتها الخاصة، مثل 93 tokens/s لنموذج Qwen3.8-27B في طلب واحد؛ راجع قسم اختبارات الأداء
+- السعر على olares.com/one: ‏$4,699 ضمن تخفيضات العطلات (توفير $300 حتى 2027-01-04)، والسعر العادي $4,999
+- **Olares One جهاز مدمج جيد المواصفات لمن يريد حاسوبًا مكتبيًا جاهزًا للذكاء الاصطناعي المحلي ويقبل سعر $4,699 ضمن تخفيضات العطلات أو $4,999 كسعر عادي.** تناسب ذاكرته البالغة 24 GB من VRAM نوع GDDR7 النماذج متوسطة الحجم والمعالجة السريعة للمطالبات؛ وتضيف ذاكرة DDR5 البالغة 96 GB سعةً لنماذج 70B، لكن 
+- **مواصفات نشرتها الشركة المصنّعة على olares.com/one.** السعر الوارد في تلك الصفحة مذكور في قسم «أين تشتري».
+- لا رقم لنموذج Llama 3 70B؛ الاختبارات المنشورة تخص نماذج أخرى
+- اختبارات الأداء التي تنشرها Olares
+- **نشرت Olares نتائج اختباراتها على [موقع اختبارات الأداء](https://www.olares.com/benchmarks/hardware/olares-one).** هذه قياسات الشركة المصنّعة في نوفمبر 2026، بطلب واحد ومع فك الترميز التخميني؛ ولم تُعِد PromptQuorum إنتاجها.
+- تعتمد السرعة على النموذج والمحرك؛ ولا توضح هذه النتائج سرعة نموذج 70B كثيف.
+- **توجد تقارير استخدام منشورة، لكنها قليلة، واثنان منها على الأقل استخدما جهازًا قدّمته Olares.** لم تختبر PromptQuorum أي وحدة ولم تتحقق من هذه الملاحظات.
+- [DB Tech](https://dbtechreviews.com/2025/11/14/olares-one-review-this-3k-personal-ai-server-with-rtx-5090-mobile-changes-everything/) (برعاية من Olares بتقديم جهاز، دون مقابل نقدي) يذكر نحو 125–130 tokens/s مع GPT-OSS:20B
+- [Mickhat](https://mickhat.xyz/blog/olares-one-daily-use/) (جهاز قُدّم مجانًا واحتفظ به) استخدمه أسبوعًا مع Windows: صوت مسموع تحت الحمل الكامل، وذروة قصيرة قرب 105 °C ثم 82–84 °C
+- [Caschy's Blog](https://stadt-bremerhaven.de/olares-one-ein-erster-eindruck-vom-lokalen-ki-rechner/) (انطباع أول بالألمانية) يرى العتاد مدروسًا، لكن البرمجيات وإدارتها ما زالت خشنة في عدة مواضع
+- **الأسعار والعروض تتغير — [راجع صفحة المتجر](https://shop.olares.com/products/olares-one).** السعر بتاريخ 2026-12-13 من olares.com/one (تكوين واحد).
+- $4,699 USD، خصم $300، بلا رمز، حتى 2027-01-04
+- الطلبات المتوفرة: عادةً خلال يومي عمل ([السياسة](https://shop.olares.com/policies/shipping-policy))
+- ضمان محدود على العتاد لمدة سنتين من التسليم ([السياسة](https://shop.olares.com/pages/warranty-policy))
+- البيع نهائي؛ استبدال العيب عند الوصول خلال 7 أيام؛ 14 يومًا للعدول في الاتحاد الأوروبي ([السياسة](https://shop.olares.com/policies/refund-policy))
+- تأكد من السعر النهائي والشحن والضرائب ورسوم الاستيراد عند الدفع قبل الطلب.
+- $4,699 holiday sale price (regular $4,999)
+- **ما تنشره الشركة المصنّعة:** المواصفات وأرقام الضجيج والأسعار واختبارات الأداء من olares.com، وسياسات الشحن والضمان والاسترداد في المتجر.
+- **تقارير أطراف أخرى:** انطباعات استخدام نشرها آخرون، مع ذكر المصدر وما إذا كان الجهاز مُقدَّمًا مجانًا.
+- تعرض olares.com/one سعر $4,699 USD ضمن تخفيضات العطلات حتى 2027-01-04، والسعر العادي $4,999. يوجد تكوين واحد.
+- لماذا تذكر بعض المراجعات أن سعر Olares One هو $2,999؟
+- كان $2,999 سعر حملة Kickstarter المعلن في أواخر 2025. سعر البيع الآن $4,999، أو $4,699 خلال تخفيضات العطلات.
+- هل يمكن تشغيل Windows على Olares One؟
+- نعم. توثّق Olares آلة Windows افتراضية تستخدم رسوميات Intel المدمجة، وتثبيتًا أصليًا على SSD ثانٍ أو بدلًا من Olares OS يمكنه استخدام RTX 5090 Mobile.
+- هل يمكن ربط جهازين من Olares One في عنقود؟
+- نعم بحسب Olares، عبر سطر الأوامر. يزيد العنقود الذاكرة والإنتاجية الإجمالية للأحمال الأكبر أو المتوازية، ولا يضاعف سرعة المهمة الواحدة.
+- تذكر Olares ضمانًا محدودًا على العتاد لمدة سنتين، وبيعًا نهائيًا مع استبدال خلال 7 أيام للأجهزة المعيبة عند الوصول، وحق العدول خلال 14 يومًا لطلبات الاتحاد الأوروبي.
+- Olares One im Test: RTX-5090-Mobile-KI-Box, $4,699
+- Olares führt ihn im Holiday Sale, der am 2027-01-04 endet, für $4,699; der reguläre Preis ist $4,999. Diese Seite trägt die vom Hersteller veröffentlichten Spezifikationen zusammen, die Zahlen, die Olares uns per E-Mail geschickt hat – als Herstellerangaben gekennzeichnet und mit der eigenen Produkt
+- Olares One im Test: RTX 5090 Mobile 24 GB, 96 GB DDR5, $4,699 im Holiday Sale (regulär $4,999). Daten, Herstellerangaben, Benchmarks, ohne Affiliate-Links.
+- Olares One: RTX 5090 Mobile (24 GB), Core Ultra 9 275HX, 96 GB DDR5, $4,699 im Holiday Sale. Spezifikationen, Hersteller-Benchmarks und ein unabhängiges Fazit ohne Affiliate-Links.
+- **Der Olares One ist ein kompakter KI-Desktop mit RTX 5090 Mobile (24 GB GDDR7), 96 GB DDR5 und 2-TB-SSD; die offizielle Olares-Seite zeigt $4,699 im Holiday Sale bis 2027-01-04 (regulär $4,999).** Die Einschätzung von PromptQuorum anhand der veröffentlichten Spezifikationen: Mittelgroße Modelle (et
+- Er ist eine starke, fertig konfigurierte Box, wenn Sie 24 GB schnellen GDDR7-VRAM in einem kleinen, leisen Gehäuse wollen und ein fertiges Betriebssystem dem Selbstbau eines PCs vorziehen. Bei 70B-Modellen ist der 24-GB-VRAM die Grenze: Ein Teil des Modells liegt im Arbeitsspeicher, dadurch sinkt di
+- Preis auf olares.com/one: $4,699 im Holiday Sale bis 2027-01-04; regulär $4,999
+- Der Olares One ist ein kompakter KI-Desktop mit RTX 5090 Mobile (24 GB GDDR7), 96 GB DDR5 und Olares OS; der reguläre Preis ist $4,999 ($4,699 im Holiday Sale bis 2027-01-04).
+- Sie vor dem Kauf unabhängig gemessene Benchmarks brauchen – die Werte von Olares sind eigene Tests, und wir haben kein Gerät getestet
+- $4,699 holiday sale price (regular $4,999)
+- Olares One: Intel Core Ultra 9 275HX, RTX 5090 Mobile mit 24 GB GDDR7, 96 GB DDR5-5600 (auf 128 GB erweiterbar), 2 TB NVMe – Spezifikationen von olares.com/one
+- Olares veröffentlicht eigene Benchmarks, etwa 93 Tokens/s für Qwen3.8-27B bei einer einzelnen Anfrage; siehe Abschnitt Benchmarks
+- Preis auf olares.com/one: $4,699 im Holiday Sale ($300 Ersparnis, endet 2027-01-04); regulär $4,999
+- **Der Olares One ist eine gut ausgestattete, kompakte Box für Menschen, die einen fertigen Desktop für lokale KI wollen und einen Preis von $4,699 im Holiday Sale oder $4,999 regulär akzeptieren.** Seine 24 GB GDDR7-VRAM eignen sich für mittelgroße Modelle und schnelle Prompt-Verarbeitung; die 96 GB
+- **Vom Hersteller veröffentlichte Spezifikationen von olares.com/one.** Den dort genannten Preis finden Sie unter den Bezugsquellen.
+- Kein Wert für Llama 3 70B; die veröffentlichten Benchmarks betreffen andere Modelle
+- Von Olares veröffentlichte Benchmarks
+- **Olares hat eigene Testergebnisse auf seiner [Benchmark-Seite](https://www.olares.com/benchmarks/hardware/olares-one) veröffentlicht.** Es sind Herstellermessungen vom November 2026, einzelne Anfrage, mit Speculative Decoding; PromptQuorum hat sie nicht nachgestellt.
+- Das Tempo hängt von Modell und Engine ab; diese Werte zeigen nicht, wie schnell ein dichtes 70B-Modell läuft.
+- **Es gibt veröffentlichte Praxisberichte, aber nur wenige, und mindestens zwei nutzten von Olares gestellte Hardware.** PromptQuorum hat kein Gerät getestet und diese Beobachtungen nicht überprüft.
+- [DB Tech](https://dbtechreviews.com/2025/11/14/olares-one-review-this-3k-personal-ai-server-with-rtx-5090-mobile-changes-everything/) (von Olares mit einem Gerät gesponsert, keine Barzahlung) berichtet etwa 125–130 Tokens/s mit GPT-OSS:20B
+- [Mickhat](https://mickhat.xyz/blog/olares-one-daily-use/) (Gerät kostenlos erhalten und behalten) nutzte es eine Woche mit Windows: unter Volllast hörbar, kurze Spitze nahe 105 °C, danach 82–84 °C
+- [Caschys Blog](https://stadt-bremerhaven.de/olares-one-ein-erster-eindruck-vom-lokalen-ki-rechner/) (erster Eindruck) findet die Hardware durchdacht, Software und Verwaltung aber an mehreren Stellen noch holprig
+- **Preise und Aktionen ändern sich – [prüfen Sie die aktuelle Shop-Seite](https://shop.olares.com/products/olares-one).** Preisstand 2026-12-13 laut olares.com/one (einzige Konfiguration).
+- $4,699 USD, $300 Nachlass, ohne Code, endet 2027-01-04
+- Lagerware: in der Regel innerhalb von 2 Werktagen ([Richtlinie](https://shop.olares.com/policies/shipping-policy))
+- 2 Jahre beschränkte Hardware-Garantie ab Lieferung ([Richtlinie](https://shop.olares.com/pages/warranty-policy))
+- Verkauf endgültig; 7 Tage DOA-Tausch; 14 Tage EU-Widerruf ([Richtlinie](https://shop.olares.com/policies/refund-policy))
+- Prüfen Sie vor der Bestellung an der Kasse Endpreis, Versand, Steuern und Einfuhrabgaben.
+- $4,699 holiday sale price (regular $4,999)
+- **Vom Hersteller veröffentlicht:** Spezifikationen, Lärmwerte, Preise und Benchmarks von olares.com sowie die Versand-, Garantie- und Erstattungsrichtlinien des Shops.
+- **Berichte Dritter:** veröffentlichte Praxiseindrücke anderer, mit genannter Quelle und Hinweis auf kostenlos gestellte Hardware.
+- olares.com/one zeigt $4,699 USD im Holiday Sale bis 2027-01-04; der reguläre Preis ist $4,999. Es gibt eine Konfiguration.
+- Warum nennen manche Tests $2,999 als Preis für den Olares One?
+- $2,999 war der Preis der Kickstarter-Kampagne, angekündigt Ende 2025. Der Verkaufspreis liegt jetzt bei $4,999 beziehungsweise $4,699 im Holiday Sale.
+- Läuft Windows auf dem Olares One?
+- Ja. Olares dokumentiert eine Windows-VM, die die integrierte Intel-Grafik nutzt, sowie eine native Installation auf einer zweiten SSD oder anstelle von Olares OS, die die RTX 5090 Mobile nutzen kann.
+- Lassen sich zwei Olares One zu einem Cluster verbinden?
+- Laut Olares ja, über Befehle in der Kommandozeile. Ein Cluster erhöht Speicher und Durchsatz für größere oder parallele Aufgaben; eine einzelne Aufgabe wird nicht doppelt so schnell.
+- Welche Garantie- und Rückgabebedingungen gelten?
+- Olares nennt 2 Jahre beschränkte Hardware-Garantie, endgültigen Verkauf mit 7-tägigem Tausch bei Defekt ab Lieferung und 14 Tage Widerrufsrecht für EU-Bestellungen.
+- Olares One: análisis del mini PC de IA con RTX 5090 Mobile, $4,699
+- Olares lo ofrece por $4,699 en su oferta navideña, que termina el 2027-01-04; el precio normal es $4,999. Esta página reúne las especificaciones publicadas por el fabricante, las cifras que Olares nos envió por correo electrónico —señaladas como afirmaciones del fabricante y contrastadas con la prop
+- Olares One: RTX 5090 Mobile 24 GB, 96 GB DDR5, $4,699 en oferta (normal $4,999). Especificaciones, afirmaciones del fabricante, benchmarks y sin afiliación.
+- Olares One: RTX 5090 Mobile (24 GB), Core Ultra 9 275HX, 96 GB DDR5, $4,699 en oferta. Especificaciones, benchmarks del fabricante y un veredicto independiente, sin afiliación.
+- **El Olares One es un sobremesa de IA compacto con una RTX 5090 Mobile (24 GB GDDR7), 96 GB DDR5 y un SSD de 2 TB; la página oficial de Olares muestra $4,699 en una oferta navideña hasta el 2027-01-04 (precio normal $4,999).** Lectura de PromptQuorum de las especificaciones publicadas: los modelos d
+- Es un equipo sólido y listo para usar si quieres 24 GB de VRAM GDDR7 rápida en un chasis pequeño y silencioso, y prefieres un sistema operativo ya preparado a montar un PC por piezas. Con modelos de 70B, los 24 GB de VRAM son el límite: parte del modelo se aloja en la RAM del sistema y la velocidad 
+- Precio en olares.com/one: $4,699 en oferta navideña hasta el 2027-01-04; precio normal $4,999
+- El Olares One es un sobremesa compacto para IA con RTX 5090 Mobile (24 GB GDDR7), 96 GB DDR5 y Olares OS; su precio normal es $4,999 ($4,699 en la oferta navideña hasta el 2027-01-04).
+- Necesitas benchmarks medidos de forma independiente antes de comprar: las cifras de Olares son pruebas propias y no hemos probado ninguna unidad
+- $4,699 holiday sale price (regular $4,999)
+- Olares One: Intel Core Ultra 9 275HX, RTX 5090 Mobile con 24 GB GDDR7, 96 GB DDR5-5600 (ampliables a 128 GB), 2 TB NVMe — especificaciones de olares.com/one
+- Olares publica benchmarks propios, por ejemplo 93 tokens/s con Qwen3.8-27B en una sola petición; consulta la sección de benchmarks
+- Precio en olares.com/one: $4,699 en la oferta navideña (ahorro de $300, termina el 2027-01-04); precio normal $4,999
+- **El Olares One es un equipo compacto y bien equipado para quien quiere un sobremesa de IA local listo para usar y acepta un precio de $4,699 en oferta o $4,999 normal.** Sus 24 GB de VRAM GDDR7 sirven para modelos de tamaño medio y un procesamiento rápido de prompts; sus 96 GB de DDR5 añaden capaci
+- **Especificaciones publicadas por el fabricante en olares.com/one.** El precio de esa página figura en Dónde comprar.
+- Sin cifra para Llama 3 70B; los benchmarks publicados son de otros modelos
+- Benchmarks publicados por Olares
+- **Olares ha publicado sus propios resultados en su [web de benchmarks](https://www.olares.com/benchmarks/hardware/olares-one).** Son mediciones del fabricante de noviembre de 2026, una sola petición, con decodificación especulativa; PromptQuorum no las ha reproducido.
+- La velocidad depende del modelo y del motor; estas cifras no indican lo rápido que va un modelo 70B denso.
+- **Hay informes de uso publicados, pero son pocos y al menos dos usaron hardware cedido por Olares.** PromptQuorum no ha probado ninguna unidad ni ha verificado estas observaciones.
+- [DB Tech](https://dbtechreviews.com/2025/11/14/olares-one-review-this-3k-personal-ai-server-with-rtx-5090-mobile-changes-everything/) (patrocinado con una unidad de Olares, sin pago en efectivo) informa de unos 125–130 tokens/s con GPT-OSS:20B
+- [Mickhat](https://mickhat.xyz/blog/olares-one-daily-use/) (unidad gratuita que conservó) lo usó una semana con Windows: audible a plena carga, un pico breve cercano a 105 °C y después 82–84 °C
+- [Caschy's Blog](https://stadt-bremerhaven.de/olares-one-ein-erster-eindruck-vom-lokalen-ki-rechner/) (primera impresión, en alemán) ve el hardware bien pensado, pero el software y su administración aún ásperos en varios puntos
+- **Los precios y promociones cambian: [consulta la página de la tienda](https://shop.olares.com/products/olares-one).** Precio a fecha 2026-12-13 según olares.com/one (una sola configuración).
+- $4,699 USD, $300 de rebaja, sin código, termina el 2027-01-04
+- Pedidos en stock: normalmente en 2 días hábiles ([política](https://shop.olares.com/policies/shipping-policy))
+- Garantía limitada de hardware de 2 años desde la entrega ([política](https://shop.olares.com/pages/warranty-policy))
+- Venta final; cambio DOA en 7 días; desistimiento UE de 14 días ([política](https://shop.olares.com/policies/refund-policy))
+- Confirma el precio final, el envío, los impuestos y los aranceles al pagar, antes de pedir.
+- $4,699 holiday sale price (regular $4,999)
+- **Publicado por el fabricante:** especificaciones, cifras de ruido, precios y benchmarks de olares.com, y las políticas de envío, garantía y reembolso de la tienda.
+- **Informes de terceros:** impresiones de uso publicadas por otros, con la fuente y el aviso de hardware gratuito.
+- olares.com/one muestra $4,699 USD en una oferta navideña que termina el 2027-01-04; el precio normal es $4,999. Hay una sola configuración.
+- ¿Por qué algunas reseñas dicen que el Olares One cuesta $2,999?
+- $2,999 fue el precio de la campaña de Kickstarter anunciada a finales de 2025. El precio de venta es ahora $4,999, o $4,699 durante la oferta navideña.
+- ¿Puede el Olares One ejecutar Windows?
+- Sí. Olares documenta una máquina virtual con Windows, que usa los gráficos integrados de Intel, y una instalación nativa en un segundo SSD o en lugar de Olares OS, que puede usar la RTX 5090 Mobile.
+- ¿Se pueden unir dos Olares One en un clúster?
+- Según Olares, sí, mediante la línea de comandos. El clúster suma memoria y rendimiento total para cargas mayores o paralelas; no duplica la velocidad de una sola tarea.
+- ¿Qué garantía y devoluciones se aplican?
+- Olares indica garantía limitada de hardware de 2 años, venta final con cambio en 7 días si llega defectuoso y derecho de desistimiento de 14 días para pedidos en la UE.
+- Olares One : mini-PC IA RTX 5090 Mobile, $4,699
+- Olares le propose à $4,699 pendant sa vente des fêtes, qui se termine le 2027-01-04 ; le prix normal est de $4,999. Cette page rassemble les spécifications publiées par le fabricant, les chiffres qu'Olares nous a envoyés par e-mail — présentés comme des affirmations du fabricant et confrontés à la p
+- Test Olares One : RTX 5090 Mobile 24 GB, 96 GB DDR5, $4,699 en promo (normal $4,999). Fiche, affirmations du fabricant, benchmarks, sans affiliation.
+- Olares One : RTX 5090 Mobile (24 GB), Core Ultra 9 275HX, 96 GB DDR5, $4,699 en promo. Spécifications, benchmarks du fabricant et avis indépendant, sans affiliation.
+- **L'Olares One est un PC de bureau IA compact avec une RTX 5090 Mobile (24 GB GDDR7), 96 GB de DDR5 et un SSD de 2 TB ; la page officielle d'Olares affiche $4,699 pendant la vente des fêtes jusqu'au 2027-01-04 (prix normal $4,999).** Lecture de PromptQuorum des spécifications publiées : les modèles 
+- C'est une machine solide et prête à l'emploi si vous voulez 24 GB de VRAM GDDR7 rapide dans un petit boîtier silencieux et préférez un système packagé à l'assemblage d'un PC. Pour les modèles 70B, les 24 GB de VRAM sont la limite : une partie du modèle reste dans la RAM système, et la vitesse chute 
+- Prix sur olares.com/one : $4,699 pendant la vente des fêtes jusqu'au 2027-01-04 ; prix normal $4,999
+- L'Olares One est un ordinateur IA de bureau compact avec RTX 5090 Mobile (24 GB GDDR7), 96 GB de DDR5 et Olares OS ; prix normal $4,999 ($4,699 pendant la vente des fêtes jusqu'au 2027-01-04).
+- Vous voulez des benchmarks mesurés de façon indépendante avant d'acheter — les chiffres d'Olares sont ses propres tests et nous n'avons testé aucun exemplaire
+- $4,699 holiday sale price (regular $4,999)
+- Olares One : Intel Core Ultra 9 275HX, RTX 5090 Mobile avec 24 GB GDDR7, 96 GB DDR5-5600 (extensibles à 128 GB), NVMe de 2 TB — spécifications tirées de olares.com/one
+- Olares publie ses propres benchmarks, par exemple 93 tokens/s avec Qwen3.8-27B sur une seule requête ; voir la section benchmarks
+- Prix sur olares.com/one : $4,699 pendant la vente des fêtes ($300 d'économie, jusqu'au 2027-01-04) ; prix normal $4,999
+- **L'Olares One est une machine compacte bien dotée, pour ceux qui veulent un PC IA local prêt à l'emploi et acceptent un prix de $4,699 en promotion ou $4,999 au tarif normal.** Ses 24 GB de VRAM GDDR7 conviennent aux modèles de taille moyenne et au traitement rapide des prompts ; ses 96 GB de DDR5 
+- **Spécifications publiées par le fabricant sur olares.com/one.** Le prix affiché sur cette page figure dans Où acheter.
+- Aucun chiffre pour Llama 3 70B ; les benchmarks publiés portent sur d'autres modèles
+- Benchmarks publiés par Olares
+- **Olares a publié ses propres résultats sur son [site de benchmarks](https://www.olares.com/benchmarks/hardware/olares-one).** Il s'agit de mesures du fabricant de novembre 2026, une seule requête, avec décodage spéculatif ; PromptQuorum ne les a pas reproduites.
+- La vitesse dépend du modèle et du moteur ; ces chiffres n'indiquent pas la vitesse d'un modèle 70B dense.
+- Ce que d'autres rapportent
+- **Des retours d'usage sont publiés, mais ils sont rares et au moins deux utilisaient un matériel fourni par Olares.** PromptQuorum n'a testé aucun exemplaire et n'a pas vérifié ces observations.
+- [DB Tech](https://dbtechreviews.com/2025/11/14/olares-one-review-this-3k-personal-ai-server-with-rtx-5090-mobile-changes-everything/) (sponsorisé par Olares avec un exemplaire, sans paiement en argent) rapporte environ 125–130 tokens/s avec GPT-OSS:20B
+- [Mickhat](https://mickhat.xyz/blog/olares-one-daily-use/) (exemplaire offert et conservé) l'a utilisé une semaine sous Windows : audible à pleine charge, pic bref proche de 105 °C, puis 82–84 °C
+- [Caschy's Blog](https://stadt-bremerhaven.de/olares-one-ein-erster-eindruck-vom-lokalen-ki-rechner/) (première impression, en allemand) juge le matériel bien conçu, mais le logiciel et son administration encore rugueux par endroits
+- **Les prix et promotions changent — [consultez la page de la boutique](https://shop.olares.com/products/olares-one).** Prix au 2026-12-13 d'après olares.com/one (configuration unique).
+- $4,699 USD, $300 de remise, sans code, jusqu'au 2027-01-04
+- Articles en stock : en général sous 2 jours ouvrés ([politique](https://shop.olares.com/policies/shipping-policy))
+- Garantie matérielle limitée de 2 ans à compter de la livraison ([politique](https://shop.olares.com/pages/warranty-policy))
+- Vente définitive ; échange DOA 7 jours ; rétractation UE 14 jours ([politique](https://shop.olares.com/policies/refund-policy))
+- Vérifiez au paiement le prix final, la livraison, les taxes et les droits d'importation avant de commander.
+- $4,699 holiday sale price (regular $4,999)
+- **Publié par le fabricant :** spécifications, niveaux sonores, prix et benchmarks d'olares.com, ainsi que les politiques de livraison, de garantie et de remboursement de la boutique.
+- **Retours de tiers :** impressions d'usage publiées par d'autres, avec la source et la mention du matériel offert.
+- olares.com/one affiche $4,699 USD pendant la vente des fêtes jusqu'au 2027-01-04 ; le prix normal est de $4,999. Il existe une seule configuration.
+- Pourquoi certains tests annoncent-ils $2,999 pour l'Olares One ?
+- $2,999 était le prix de la campagne Kickstarter annoncée fin 2025. Le prix de vente est désormais de $4,999, ou $4,699 pendant la vente des fêtes.
+- L'Olares One peut-il faire tourner Windows ?
+- Oui. Olares documente une machine virtuelle Windows, qui utilise le circuit graphique Intel intégré, et une installation native sur un second SSD ou à la place d'Olares OS, qui peut utiliser la RTX 5090 Mobile.
+- Peut-on mettre deux Olares One en cluster ?
+- Oui selon Olares, en ligne de commande. Le cluster ajoute de la mémoire et du débit pour des charges plus grandes ou parallèles ; il ne double pas la vitesse d'une seule tâche.
+- Quelles conditions de garantie et de retour ?
+- Olares indique une garantie matérielle limitée de 2 ans, une vente définitive avec échange sous 7 jours en cas de défaut à la livraison et un droit de rétractation de 14 jours pour l'UE.
+- Olares One レビュー：RTX 5090 Mobile搭載AIボックス、$4,699
+- Olares Oneは、コンパクトなデスクトップ型AIコンピューターです（容積はOlares自身の公表値で3.5 L）。ノートPC向けのNVIDIA RTX 5090 Mobile（24 GB GDDR7）、Intel Core Ultra 9 275HX、96 GB DDR5-5600（Olaresによると128 GBまで増設可能）、2 TB NVMe SSDを搭載し、Olares OSで動作します。Olaresはホリデーセール（2027-01-04まで）で$4,699としており、通常価格は$4,999です。本ページでは、メーカーが公開している仕様、Olaresがメールで送ってきた数値（ベン
+- Olares Oneレビュー：RTX 5090 Mobile 24 GB、DDR5 96 GB、セール価格$4,699（通常$4,999）。仕様、ベンダー主張、ベンチマーク。アフィリエイトなし。
+- Olares One：RTX 5090 Mobile（24 GB）、Core Ultra 9 275HX、96 GB DDR5、セール価格$4,699。仕様、メーカーのベンチマーク、アフィリエイトに依存しない評価。
+- **Olares Oneは、RTX 5090 Mobile（24 GB GDDR7）、96 GB DDR5、2 TB SSDを搭載したコンパクトなAIデスクトップで、公式のOlaresページでは2027-01-04までのホリデーセール価格が$4,699です（通常$4,999）。** 公開仕様に基づくPromptQuorumの見立てでは、中規模モデル（4ビットで約30Bクラス）はVRAMに収まり、70Bモデルはシステムメモリへの部分オフロードを伴う場合にのみ動作します。Olaresはより高速な70Bの数値と、より低い騒音値をメールで送ってきましたが、どちらも製品ページには記載がないため、未検証の
+- 小型で静かな筐体に高速なGDDR7のVRAMを24 GB載せたい人、PCを自作するよりパッケージ化されたOSを選びたい人にとっては、完成度の高いボックスです。70Bモデルでは24 GBのVRAMが限界となり、モデルの一部がシステムメモリに置かれるため、速度は大きく落ちます。Olaresは複数モデルのベンチマークを公開していますが、70Bモデルのものはありません。
+- olares.com/oneの価格：2027-01-04までのホリデーセールで$4,699、通常$4,999
+- Olares OneはRTX 5090 Mobile（24 GB GDDR7）、96 GB DDR5、Olares OSを備えた小型デスクトップAIコンピューターで、通常価格は$4,999です（2027-01-04までのホリデーセールは$4,699）。
+- 購入前に独立して測定されたベンチマークが必要な場合（Olaresの数値は自社テストで、私たちは実機をテストしていません）
+- $4,699 holiday sale price (regular $4,999)
+- Olares One：Intel Core Ultra 9 275HX、24 GB GDDR7のRTX 5090 Mobile、96 GB DDR5-5600（128 GBまで増設可能）、2 TB NVMe — 仕様はolares.com/oneより
+- Olaresは自社ベンチマークを公開しています。例：Qwen3.8-27Bの単一リクエストで93 tokens/s。ベンチマークの節を参照してください
+- olares.com/oneの価格：ホリデーセール$4,699（$300引き、2027-01-04まで）、通常$4,999
+- **Olares Oneは、完成品のローカルAIデスクトップを求め、セール価格$4,699または通常価格$4,999を受け入れられる人に向けた、仕様の充実したコンパクトなボックスです。** 24 GBのGDDR7 VRAMは中規模モデルと高速なプロンプト処理に向いています。96 GBのDDR5は70Bモデルのための容量を加えますが、容量は速度ではありません — システムメモリに置かれたレイヤーはDDR5の帯域幅で動作します。最大の魅力は利便性とサイズであり、VRAM 1 GBあたりの価格ではありません。私たちは実機をテストしていないため、本ページは公開仕様の読み解きとして扱ってください。また、
+- **olares.com/oneでメーカーが公開している仕様です。** 同ページの価格は「購入先と現在の価格」に記載しています。
+- Llama 3 70Bの数値なし。公開ベンチマークは別のモデルが対象
+- **Olaresは自社の[ベンチマークサイト](https://www.olares.com/benchmarks/hardware/olares-one)でテスト結果を公開しています。** 2026年11月のメーカー測定で、単一リクエスト、投機的デコーディング使用です。PromptQuorumは再現していません。
+- 速度はモデルとエンジンによって変わります。この結果は、密な70Bモデルの速度を示すものではありません。
+- **公開されている使用レポートは少数で、少なくとも2件はOlaresが提供した機器を使っています。** PromptQuorumは実機をテストしておらず、これらの内容を検証していません。
+- [DB Tech](https://dbtechreviews.com/2025/11/14/olares-one-review-this-3k-personal-ai-server-with-rtx-5090-mobile-changes-everything/)（Olaresが機器を提供するスポンサー形式、金銭の支払いなし）はGPT-OSS:20Bで約125〜130 tokens/sと報告
+- [Mickhat](https://mickhat.xyz/blog/olares-one-daily-use/)（無償提供で返却不要）はWindowsで1週間使用：フルロードで動作音が聞こえ、一時的に105 °C近く、その後82〜84 °C
+- [Caschy's Blog](https://stadt-bremerhaven.de/olares-one-ein-erster-eindruck-vom-lokalen-ki-rechner/)（ドイツ語の第一印象）は、ハードウェアはよく考えられているが、ソフトウェアと管理操作は粗い部分があると指摘
+- **価格やキャンペーンは変わります。[ショップページを確認してください](https://shop.olares.com/products/olares-one)。** 2026-12-13時点のolares.com/oneの価格です（構成は1種類）。
+- $4,699 USD（$300引き、コード不要、2027-01-04まで）
+- 在庫品は通常2営業日以内に発送（[配送ポリシー](https://shop.olares.com/policies/shipping-policy)）
+- 配達日から2年間の限定ハードウェア保証（[保証ポリシー](https://shop.olares.com/pages/warranty-policy)）
+- 原則返品不可。初期不良は7日以内に交換。EUは14日の撤回権（[返金ポリシー](https://shop.olares.com/policies/refund-policy)）
+- 注文前に、決済画面で最終価格、送料、税金、輸入関税を確認してください。
+- $4,699 holiday sale price (regular $4,999)
+- **メーカー公開情報：** olares.comの仕様、騒音値、価格、ベンチマーク、およびショップの配送・保証・返金ポリシー。
+- **第三者の報告：** 他者が公開した使用感。出典と、無償提供機の有無を明記します。
+- olares.com/oneでは2027-01-04までのホリデーセール価格が$4,699 USDで、通常価格は$4,999です。構成は1種類です。
+- Olares Oneが$2,999と書いているレビューがあるのはなぜですか？
+- $2,999は2025年末に発表されたKickstarterキャンペーンの価格です。現在の販売価格は$4,999、ホリデーセール中は$4,699です。
+- Olares OneでWindowsは動きますか？
+- はい。Olaresは、Intel内蔵グラフィックスを使うWindows仮想マシンと、2台目のSSDまたはOlares OSを置き換えてのネイティブインストール（RTX 5090 Mobileを利用可能）を案内しています。
+- Olares Oneを2台でクラスタにできますか？
+- Olaresによるとコマンドライン操作で可能です。大きなモデルや並列処理向けにメモリと総スループットが増えますが、1つの作業の速度が2倍になるわけではありません。
+- Olaresは2年間の限定ハードウェア保証、原則返品不可（初期不良は7日以内に交換）、EUの注文は14日間の撤回権があるとしています。
+- Olares One 리뷰: RTX 5090 Mobile AI 박스, $4,699
+- Olares One은 노트북급 NVIDIA RTX 5090 Mobile(24 GB GDDR7), Intel Core Ultra 9 275HX, 96 GB DDR5-5600(Olares에 따르면 128 GB까지 업그레이드 가능), 2 TB NVMe SSD를 탑재하고 Olares OS로 구동되는 소형 데스크톱 AI 컴퓨터입니다(Olares 자체 수치 기준 3.5 L). Olares는 2027-01-04에 끝나는 홀리데이 세일에서 $4,699에 판매하며, 정상가는 $4,999입니다. 이 페이지는 제조사가 공개한 사양, Olares가 이메
+- Olares One(올라레스 원) 리뷰: RTX 5090 Mobile 24 GB, DDR5 96 GB, 세일가 $4,699(정상가 $4,999). 사양, 공급사 주장, 벤치마크, 비제휴.
+- Olares One: RTX 5090 Mobile(24 GB), Core Ultra 9 275HX, 96 GB DDR5, 세일가 $4,699. 사양, 제조사 벤치마크, 독립적인 비제휴 평가.
+- **Olares One은 RTX 5090 Mobile(24 GB GDDR7), 96 GB DDR5, 2 TB SSD를 갖춘 소형 AI 데스크톱이며, 공식 Olares 페이지에는 2027-01-04까지의 홀리데이 세일 가격 $4,699가 표시되어 있습니다(정상가 $4,999).** 공개된 사양에 대한 PromptQuorum의 해석: 중간 규모 모델(4비트 기준 약 30B급)은 VRAM에 들어가지만, 70B 모델은 시스템 RAM으로 일부를 오프로드해야만 실행됩니다. Olares는 더 빠른 70B 수치와 더 낮은 소음 수치를 이메일로 보
+- 작고 조용한 본체에 빠른 GDDR7 VRAM 24 GB를 원하고, PC를 직접 조립하기보다 패키지된 OS를 선호한다면 완성도 높은 완제품입니다. 70B 모델의 경우 24 GB VRAM이 한계입니다. 모델 일부가 시스템 RAM에 올라가므로 속도가 크게 떨어집니다. Olares는 여러 모델의 벤치마크를 공개하지만 70B 모델의 수치는 없습니다.
+- olares.com/one 가격: 2027-01-04까지 홀리데이 세일 $4,699, 정상가 $4,999
+- Olares One(올라레스 원)은 RTX 5090 Mobile(24 GB GDDR7), 96 GB DDR5, Olares OS를 갖춘 소형 데스크톱 AI 컴퓨터이며, 정상가는 $4,999입니다(2027-01-04까지 홀리데이 세일 $4,699).
+- 구매 전에 독립적으로 측정한 벤치마크가 필요한 경우 — Olares 수치는 자체 테스트이며 저희는 실제 제품을 테스트하지 않았습니다
+- $4,699 holiday sale price (regular $4,999)
+- Olares One: Intel Core Ultra 9 275HX, 24 GB GDDR7의 RTX 5090 Mobile, 96 GB DDR5-5600(128 GB까지 업그레이드 가능), 2 TB NVMe. 사양은 olares.com/one 기준
+- Olares는 자체 벤치마크를 공개합니다. 예: Qwen3.8-27B 단일 요청 93 tokens/s. 벤치마크 항목을 참조하십시오
+- olares.com/one 가격: 홀리데이 세일 $4,699($300 할인, 2027-01-04까지), 정상가 $4,999
+- **Olares One은 완제품 로컬 AI 데스크톱을 원하고 세일가 $4,699 또는 정상가 $4,999를 받아들일 수 있는 사람에게 잘 갖춰진 소형 박스입니다.** 24 GB GDDR7 VRAM은 중간 규모 모델과 빠른 프롬프트 처리에 적합하고, 96 GB DDR5는 70B 모델을 위한 용량을 더해 주지만, 용량이 곧 속도는 아닙니다. 시스템 RAM에 놓인 레이어는 DDR5 대역폭으로 실행됩니다. 이 제품의 가장 강력한 근거는 편의성과 크기이지, VRAM GB당 가격이 아닙니다. 저희는 제품을 테스트하지 않았으므로 이 글은 공개된
+- **olares.com/one에 제조사가 공개한 사양입니다.** 해당 페이지의 가격은 구매처 및 현재 가격 항목에 있습니다.
+- Llama 3 70B 수치 없음. 공개 벤치마크는 다른 모델 대상
+- **Olares는 자체 [벤치마크 사이트](https://www.olares.com/benchmarks/hardware/olares-one)에 테스트 결과를 공개했습니다.** 2026년 11월 제조사 측정치로, 단일 요청에 speculative decoding을 사용했으며 PromptQuorum은 재현하지 않았습니다.
+- 속도는 모델과 엔진에 따라 다릅니다. 이 결과는 dense 70B 모델의 속도를 보여주지 않습니다.
+- **공개된 실사용 보고는 있지만 적으며, 그중 최소 두 건은 Olares가 제공한 기기를 사용했습니다.** PromptQuorum은 실제 제품을 테스트하지 않았고 이 내용을 검증하지 않았습니다.
+- [DB Tech](https://dbtechreviews.com/2025/11/14/olares-one-review-this-3k-personal-ai-server-with-rtx-5090-mobile-changes-everything/)(Olares가 기기를 제공한 협찬, 현금 지급 없음)는 GPT-OSS:20B에서 약 125–130 tokens/s를 보고
+- [Mickhat](https://mickhat.xyz/blog/olares-one-daily-use/)(무상 제공 후 보유)는 Windows로 일주일 사용: 최대 부하에서 소음이 들리고, 잠시 105 °C 부근까지 오른 뒤 82–84 °C
+- [Caschy's Blog](https://stadt-bremerhaven.de/olares-one-ein-erster-eindruck-vom-lokalen-ki-rechner/)(독일어 첫인상)는 하드웨어는 잘 설계되었으나 소프트웨어와 관리 방식은 곳곳이 아직 거칠다고 평가
+- **가격과 행사는 바뀝니다. [쇼핑몰 페이지를 확인하십시오](https://shop.olares.com/products/olares-one).** 2026-12-13 기준 olares.com/one 가격입니다(단일 구성).
+- $4,699 USD, $300 할인, 코드 불필요, 2027-01-04까지
+- 재고 상품은 보통 영업일 2일 이내 발송([배송 정책](https://shop.olares.com/policies/shipping-policy))
+- 수령일부터 2년 제한 하드웨어 보증([보증 정책](https://shop.olares.com/pages/warranty-policy))
+- 원칙적 반품 불가, 초기 불량 7일 교환, EU 14일 철회([환불 정책](https://shop.olares.com/policies/refund-policy))
+- 주문 전에 결제 단계에서 최종 가격, 배송비, 세금, 수입 관세를 확인하십시오.
+- $4,699 holiday sale price (regular $4,999)
+- **제조사 공개 정보:** olares.com의 사양, 소음 수치, 가격, 벤치마크와 쇼핑몰의 배송·보증·환불 정책.
+- **제3자 보고:** 다른 사람이 공개한 사용 소감으로, 출처와 무상 제공 여부를 밝힙니다.
+- olares.com/one에는 2027-01-04까지의 홀리데이 세일 가격 $4,699 USD가 표시되어 있으며 정상가는 $4,999입니다. 구성은 한 가지입니다.
+- 일부 리뷰에서 Olares One이 $2,999라고 하는 이유는 무엇입니까?
+- $2,999는 2025년 말에 발표된 Kickstarter 캠페인 가격입니다. 현재 판매가는 $4,999이며, 홀리데이 세일 중에는 $4,699입니다.
+- Olares One에서 Windows를 실행할 수 있습니까?
+- 예. Olares는 Intel 내장 그래픽을 쓰는 Windows 가상 머신과, 두 번째 SSD 또는 Olares OS를 대체하는 네이티브 설치(RTX 5090 Mobile 사용 가능)를 안내합니다.
+- Olares One 두 대를 클러스터로 구성할 수 있습니까?
+- Olares에 따르면 명령줄 작업으로 가능합니다. 더 큰 모델이나 병렬 작업을 위해 메모리와 총 처리량이 늘지만, 단일 작업의 속도가 두 배가 되지는 않습니다.
+- Olares는 2년 제한 하드웨어 보증, 원칙적 반품 불가(초기 불량은 7일 내 교환), EU 주문의 14일 철회권을 안내합니다.
+- Review do Olares One: mini PC de IA com RTX 5090 Mobile, $4,699
+- A Olares o oferece por $4,699 na promoção de fim de ano, que termina em 2027-01-04; o preço normal é $4,999. Esta página reúne as especificações publicadas pelo fabricante, os números que a Olares nos enviou por e-mail — identificados como declarações do fabricante e conferidos com a própria página 
+- Review do Olares One: RTX 5090 Mobile 24 GB, 96 GB DDR5, $4,699 em promoção (normal $4,999). Specs, declarações do fabricante, benchmarks, sem afiliação.
+- Olares One: RTX 5090 Mobile (24 GB), Core Ultra 9 275HX, 96 GB de DDR5, $4,699 em promoção. Especificações, benchmarks do fabricante e veredito independente, sem afiliação.
+- **O Olares One é um desktop de IA compacto com RTX 5090 Mobile (24 GB de GDDR7), 96 GB de DDR5 e SSD de 2 TB; a página oficial da Olares mostra $4,699 na promoção de fim de ano até 2027-01-04 (preço normal $4,999).** Leitura do PromptQuorum das especificações publicadas: modelos de porte médio (cerc
+- É uma máquina forte e pronta para uso se você quer 24 GB de VRAM GDDR7 rápida em um gabinete pequeno e silencioso e prefere um sistema operacional já empacotado a montar um PC. Para modelos de 70B, os 24 GB de VRAM são o limite: parte do modelo fica na RAM do sistema, e a velocidade cai bastante. A 
+- Preço em olares.com/one: $4,699 na promoção de fim de ano até 2027-01-04; preço normal $4,999
+- O Olares One é um desktop de IA compacto com RTX 5090 Mobile (24 GB GDDR7), 96 GB de DDR5 e Olares OS; o preço normal é $4,999 ($4,699 na promoção de fim de ano até 2027-01-04).
+- Você precisa de benchmarks medidos de forma independente antes de comprar — os números da Olares são testes próprios e não testamos nenhuma unidade
+- $4,699 holiday sale price (regular $4,999)
+- Olares One: Intel Core Ultra 9 275HX, RTX 5090 Mobile com 24 GB de GDDR7, 96 GB de DDR5-5600 (expansível para 128 GB), NVMe de 2 TB — especificações de olares.com/one
+- A Olares publica benchmarks próprios, por exemplo 93 tokens/s com o Qwen3.8-27B em uma única requisição; veja a seção de benchmarks
+- Preço em olares.com/one: $4,699 na promoção de fim de ano (economia de $300, até 2027-01-04); preço normal $4,999
+- **O Olares One é uma máquina compacta e bem especificada para quem quer um desktop de IA local pronto para uso e aceita um preço de $4,699 na promoção ou $4,999 normal.** Seus 24 GB de VRAM GDDR7 atendem bem a modelos de porte médio e ao processamento rápido de prompts; seus 96 GB de DDR5 acrescenta
+- **Especificações publicadas pelo fabricante em olares.com/one.** O preço dessa página está em Onde comprar.
+- Sem número para o Llama 3 70B; os benchmarks publicados são de outros modelos
+- Benchmarks publicados pela Olares
+- **A Olares publicou resultados próprios em seu [site de benchmarks](https://www.olares.com/benchmarks/hardware/olares-one).** São medições do fabricante de novembro de 2026, uma única requisição, com decodificação especulativa; o PromptQuorum não as reproduziu.
+- A velocidade depende do modelo e do motor; esses números não mostram a rapidez de um modelo 70B denso.
+- **Há relatos de uso publicados, mas são poucos e pelo menos dois usaram hardware cedido pela Olares.** O PromptQuorum não testou nenhuma unidade nem verificou essas observações.
+- [DB Tech](https://dbtechreviews.com/2025/11/14/olares-one-review-this-3k-personal-ai-server-with-rtx-5090-mobile-changes-everything/) (patrocinado com uma unidade da Olares, sem pagamento em dinheiro) relata cerca de 125–130 tokens/s com o GPT-OSS:20B
+- [Mickhat](https://mickhat.xyz/blog/olares-one-daily-use/) (unidade gratuita que ficou com ele) usou por uma semana com Windows: audível em carga máxima, pico breve perto de 105 °C e depois 82–84 °C
+- [Caschy's Blog](https://stadt-bremerhaven.de/olares-one-ein-erster-eindruck-vom-lokalen-ki-rechner/) (primeira impressão, em alemão) considera o hardware bem pensado, mas o software e a administração ainda ásperos em alguns pontos
+- **Preços e promoções mudam — [confira a página da loja](https://shop.olares.com/products/olares-one).** Preço em 2026-12-13 segundo olares.com/one (configuração única).
+- $4,699 USD, $300 de desconto, sem cupom, até 2027-01-04
+- Pedidos em estoque: geralmente em 2 dias úteis ([política](https://shop.olares.com/policies/shipping-policy))
+- Garantia limitada de hardware de 2 anos a partir da entrega ([política](https://shop.olares.com/pages/warranty-policy))
+- Venda final; troca DOA em 7 dias; arrependimento na UE em 14 dias ([política](https://shop.olares.com/policies/refund-policy))
+- Confirme no checkout o preço final, o frete, os impostos e as taxas de importação antes de pedir.
+- $4,699 holiday sale price (regular $4,999)
+- **Publicado pelo fabricante:** especificações, níveis de ruído, preços e benchmarks do olares.com e as políticas de envio, garantia e reembolso da loja.
+- **Relatos de terceiros:** impressões de uso publicadas por outros, com a fonte e o aviso de hardware gratuito.
+- O olares.com/one mostra $4,699 USD na promoção de fim de ano até 2027-01-04; o preço normal é $4,999. Há uma única configuração.
+- Por que alguns reviews dizem que o Olares One custa $2,999?
+- $2,999 era o preço da campanha no Kickstarter anunciada no fim de 2025. O preço de venda agora é $4,999, ou $4,699 na promoção de fim de ano.
+- O Olares One roda Windows?
+- Sim. A Olares documenta uma máquina virtual Windows, que usa os gráficos integrados da Intel, e uma instalação nativa em um segundo SSD ou no lugar do Olares OS, que pode usar a RTX 5090 Mobile.
+- Dá para montar um cluster com dois Olares One?
+- Segundo a Olares, sim, pela linha de comando. O cluster soma memória e capacidade total para cargas maiores ou paralelas; não dobra a velocidade de uma única tarefa.
+- Quais são a garantia e as regras de devolução?
+- A Olares informa garantia limitada de hardware de 2 anos, venda final com troca em 7 dias se chegar com defeito e 14 dias de arrependimento para pedidos na UE.
+- Olares One 评测：RTX 5090 Mobile AI 主机，$4,699
+- Olares One 是一台紧凑型桌面 AI 计算机（体积 3.5 L，为 Olares 自己公布的数据），搭载笔记本级 NVIDIA RTX 5090 Mobile（24 GB GDDR7）、Intel Core Ultra 9 275HX、96 GB DDR5-5600（据 Olares 称可升级至 128 GB）和 2 TB NVMe SSD，运行 Olares OS。Olares 在节日促销（至 2027-01-04）期间标价 $4,699，原价为 $4,999。本页汇总了厂商公布的规格、Olares 通过电子邮件发给我们的数据（标注为“厂商声明”，并已对照 Olares 自己的产品页
+- Olares One 评测：RTX 5090 Mobile 24 GB、96 GB DDR5、促销价 $4,699（原价 $4,999）。规格、厂商声明、基准测试，无联盟链接。
+- Olares One：RTX 5090 Mobile（24 GB）、Core Ultra 9 275HX、96 GB DDR5，促销价 $4,699。规格、厂商基准测试，以及独立、非联盟的结论。
+- **Olares One 是一台紧凑型 AI 桌面主机，配备 RTX 5090 Mobile（24 GB GDDR7）、96 GB DDR5 和 2 TB SSD；Olares 官方页面显示节日促销价 $4,699，至 2027-01-04（原价 $4,999）。** PromptQuorum 对已公布规格的判断：中等规模模型（约 30B 级、4 bit）可以放进显存，而 70B 模型只能通过部分卸载到系统内存来运行。Olares 通过邮件发给我们更快的 70B 数据和更低的噪音数值，但二者都没有出现在其产品页上，因此我们将其作为未经验证的厂商声明展示。本页不是联盟页面——PromptQuor
+- 如果你想要在小巧安静的机箱里获得 24 GB 高速 GDDR7 显存，并且更愿意用一体化系统而不是自己组装电脑，它是一台实力不错的开箱即用主机。对于 70B 模型，24 GB 显存是瓶颈：模型的一部分会放在系统内存中，速度会大幅下降。Olares 公布了多个模型的基准测试，但没有 70B 模型的数据。
+- olares.com/one 价格：节日促销价 $4,699（至 2027-01-04），原价 $4,999
+- Olares One 是一台紧凑型桌面 AI 计算机，配备 RTX 5090 Mobile（24 GB GDDR7）、96 GB DDR5 和 Olares OS，原价 $4,999（节日促销价 $4,699，至 2027-01-04）。
+- 你在购买前需要独立测得的基准数据——Olares 的数字是其自测结果，我们没有测试过实机
+- $4,699 holiday sale price (regular $4,999)
+- Olares One：Intel Core Ultra 9 275HX、24 GB GDDR7 的 RTX 5090 Mobile、96 GB DDR5-5600（可升级至 128 GB）、2 TB NVMe——规格来自 olares.com/one
+- Olares 公布了自测基准，例如 Qwen3.8-27B 单请求 93 tokens/s；详见基准测试一节
+- olares.com/one 价格：节日促销价 $4,699（立省 $300，至 2027-01-04），原价 $4,999
+- **Olares One 是一台规格扎实的紧凑型主机，适合想要开箱即用的本地 AI 桌面主机、并能接受促销价 $4,699 或原价 $4,999 的人。** 它的 24 GB GDDR7 显存适合中等规模模型和快速的提示词处理；96 GB DDR5 为 70B 模型提供了容量，但容量不等于速度——放在系统内存里的层只能按 DDR5 的带宽运行。它最有力的理由是便利性和体积，而不是每 GB 显存的价格。我们没有测试过实机，因此请将本文视为对已公布规格的解读；任何基准测试数据——无论来自 Olares 还是我们——在独立测试确认之前，都应视为未经验证。
+- **以下为厂商在 olares.com/one 公布的规格。** 该页面的价格见“购买渠道与当前价格”。
+- 没有 Llama 3 70B 数据；已公布的基准测试针对其他模型
+- **Olares 在其[基准测试网站](https://www.olares.com/benchmarks/hardware/olares-one)上公布了自测结果。** 这些是厂商于 2026 年 11 月测得的数据，单请求并使用推测解码；PromptQuorum 未复现。
+- 速度取决于模型和推理引擎；这些结果并不能说明稠密 70B 模型的运行速度。
+- **公开的实际使用报告数量很少，其中至少两份使用了 Olares 提供的设备。** PromptQuorum 没有测试过实机，也未核实这些观察。
+- [DB Tech](https://dbtechreviews.com/2025/11/14/olares-one-review-this-3k-personal-ai-server-with-rtx-5090-mobile-changes-everything/)（Olares 以赠送设备方式赞助，未支付现金）称运行 GPT-OSS:20B 约 125–130 tokens/s
+- [Mickhat](https://mickhat.xyz/blog/olares-one-daily-use/)（免费获得并保留设备）在 Windows 下使用一周：满载时可听到风扇声，短暂接近 105 °C，随后为 82–84 °C
+- [Caschy's Blog](https://stadt-bremerhaven.de/olares-one-ein-erster-eindruck-vom-lokalen-ki-rechner/)（德文初步印象）认为硬件设计周到，但软件及管理操作在多处仍较粗糙
+- **价格和促销会变动——[请查看商店页面](https://shop.olares.com/products/olares-one)。** 价格截至 2026-12-13，来自 olares.com/one（单一配置）。
+- $4,699 USD，立减 $300，无需优惠码，至 2027-01-04
+- 现货订单一般在 2 个工作日内发货（[配送政策](https://shop.olares.com/policies/shipping-policy)）
+- 自收货日起 2 年有限硬件保修（[保修政策](https://shop.olares.com/pages/warranty-policy)）
+- 售出不退；到货故障 7 天内换货；欧盟订单 14 天撤回权（[退款政策](https://shop.olares.com/policies/refund-policy)）
+- 下单前请在结账页确认最终价格、运费、税费和进口关税。
+- $4,699 holiday sale price (regular $4,999)
+- **厂商公布：** olares.com 的规格、噪音数据、价格和基准测试，以及商店的配送、保修和退款政策。
+- **第三方报告：** 他人发布的实际使用感受，注明来源以及是否为免费提供的设备。
+- olares.com/one 显示节日促销价 $4,699 USD，至 2027-01-04；原价 $4,999。只有一种配置。
+- 为什么有些评测说 Olares One 售价 $2,999？
+- $2,999 是 2025 年底公布的 Kickstarter 众筹价格。现在的零售价为 $4,999，节日促销期间为 $4,699。
+- Olares One 能运行 Windows 吗？
+- 可以。Olares 文档介绍了两种方式：Windows 虚拟机（使用 Intel 核显），以及在第二块 SSD 上或替换 Olares OS 进行原生安装（可使用 RTX 5090 Mobile）。
+- Olares 称可以，需用命令行操作。集群可为更大或并行的任务增加内存和总吞吐量，但单个任务的速度不会翻倍。
+- Olares 标明 2 年有限硬件保修；售出不退，到货故障可在 7 天内换货；欧盟订单有 14 天撤回权。

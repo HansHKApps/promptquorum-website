@@ -6,7 +6,7 @@
     <title>Tokens, Costs & Limits: The Economics of AI Prompting | PromptQuorum</title>
     <meta name="description" content="Every AI API call is measured and billed in tokens — the unit that controls both what the model can process and how much you pay." />
     <meta property="og:title" content="Tokens, Costs & Limits: The Economics of AI Prompting — PromptQuorum" />
-    <meta property="og:description" content="Learn token costs, pricing, rate limits, and strategies to reduce LLM API spending by 30–50×." />
+    <meta property="og:description" content="Learn token costs, pricing, rate limits, and strategies to reduce LLM API spending." />
     <meta property="og:type" content="website" />
     <link rel="canonical" href="https://www.promptquorum.com/prompt-engineering/tokens-costs-limits-economics-of-ai-prompting" />
 
@@ -424,7 +424,7 @@
                             '≈ 3–4 characters or ¾ of an English word',
                             'Example: "ChatGPT" = 2 tokens, "Hello, how are you?" ≈ 5–6 tokens',
                             'You are billed for every token in AND every token out',
-                            'Other languages tokenize 20–40% less efficiently than English'
+                            'Other languages often need more tokens than English'
                         ]
                     },
                     {
@@ -432,10 +432,10 @@
                         h2: 'How Token Counting Works',
                         intro: 'Every element of your API call counts toward your bill.',
                         items: [
-                            'System prompt: Counted on every API call (300-token prompt = ~$0.0015 per call)',
+                            'System prompt: Counted on every API call (300-token prompt = ~$0.0006 per call at $2.00 per 1M)',
                             'Full conversation history: Included on every request (re-billed each turn)',
-                            'Attached files & images: 100–2,000 tokens per file depending on size',
-                            'Model output: Counted in full at output rates (usually 2–5× higher than input)',
+                            'Attached files & images: about 1,300 tokens per 1000×1000 image, 1,500–3,000 per PDF page (Claude)',
+                            'Model output: Counted in full at output rates (usually 5–8× higher than input)',
                             '5-turn research conversation = 1,250 tokens. Turn 6 re-bills all 1,250 + new output'
                         ]
                     },
@@ -444,12 +444,12 @@
                         h2: 'AI Model Pricing per Million Tokens 2026',
                         columns: ['Model', 'Input ($/1M)', 'Output ($/1M)'],
                         rows: [
-                            { Model: 'GPT-5.6', 'Input ($/1M)': '$5.00', 'Output ($/1M)': '$15.00' },
-                            { Model: 'Claude Opus 4.8', 'Input ($/1M)': '$3.00', 'Output ($/1M)': '$15.00' },
-                            { Model: 'Gemini 3.1 Pro', 'Input ($/1M)': '$3.50', 'Output ($/1M)': '$10.50' },
-                            { Model: 'GPT-5.6 mini', 'Input ($/1M)': '$0.15', 'Output ($/1M)': '$0.60' },
-                            { Model: 'Claude Haiku 4.5', 'Input ($/1M)': '$0.25', 'Output ($/1M)': '$1.25' },
-                            { Model: 'Gemini 3.5 Flash', 'Input ($/1M)': '$0.075', 'Output ($/1M)': '$0.30' }
+                            { Model: 'GPT-6.2 Sol', 'Input ($/1M)': '$2.00', 'Output ($/1M)': '$10.00' },
+                            { Model: 'Claude Opus 5.5', 'Input ($/1M)': '$4.00', 'Output ($/1M)': '$20.00' },
+                            { Model: 'Gemini 4 Carbon', 'Input ($/1M)': '$4.00', 'Output ($/1M)': '$20.00' },
+                            { Model: 'GPT-6 Luna', 'Input ($/1M)': '$0.10', 'Output ($/1M)': '$0.50' },
+                            { Model: 'Claude Haiku 5.5', 'Input ($/1M)': '$0.10', 'Output ($/1M)': '$0.50' },
+                            { Model: 'Gemini 3.5 Flash-Lite', 'Input ($/1M)': '$0.30', 'Output ($/1M)': '$2.50' }
                         ]
                     },
                     {
@@ -459,32 +459,32 @@
                         items: [
                             'Requests per minute (RPM): Number of API calls in 60 seconds',
                             'Tokens per minute (TPM): Total token throughput limit',
-                            'Free tier: 3–15 RPM, 40k–100k TPM',
-                            'Paid tier 1: 500 RPM, 200k–500k TPM',
-                            'Enterprise: 3,000+ RPM, millions of TPM'
+                            'Published examples (Dec 2026), vary by model and tier:',
+                            'OpenAI Build tier, GPT Sol: 5,000 RPM, 1M TPM',
+                            'Anthropic Start tier, Opus 5.5: 4,000 RPM, 2M input TPM'
                         ]
                     },
                     {
                         type: 'list',
-                        h2: 'How to Cut LLM API Costs 30–50×',
+                        h2: 'How to Cut LLM API Costs',
                         intro: 'Tested: 500-token system prompt → 200-token = 18% savings. Same output quality.',
                         items: [
                             '<strong>Trim context aggressively:</strong> Don\'t repeat what model already knows',
                             '<strong>Use explicit length constraints:</strong> "Answer in 3 bullets" or "Maximum 100 words"',
                             '<strong>Avoid padding in prompts:</strong> Every filler word costs money',
-                            '<strong>Example cost impact:</strong> 42 extra tokens × 100 calls/day × 30 days × $0.005/1M = $0.63/month saved'
+                            '<strong>Example cost impact:</strong> 42 extra tokens × 100 calls/day × 30 days × $2.00/1M = $0.25/month saved'
                         ]
                     },
                     {
                         type: 'table',
                         h2: 'Choosing the Right Model for the Task',
-                        columns: ['Task Type', 'Best Model', 'Cost vs GPT-5.6'],
+                        columns: ['Task Type', 'Best Model', 'Cost vs GPT-6.2 Sol'],
                         rows: [
-                            { 'Task Type': 'Simple classification', 'Best Model': 'GPT-5.6 mini or Haiku', 'Cost vs GPT-5.6': '33× cheaper' },
-                            { 'Task Type': 'Short Q&A', 'Best Model': 'GPT-5.6 mini or Haiku', 'Cost vs GPT-5.6': '10–33× cheaper' },
-                            { 'Task Type': 'Complex analysis / code', 'Best Model': 'GPT-5.6 or Claude Opus 4.8', 'Cost vs GPT-5.6': 'baseline' },
-                            { 'Task Type': 'Long-form writing', 'Best Model': 'Claude Opus 4.8', 'Cost vs GPT-5.6': 'baseline' },
-                            { 'Task Type': 'High-volume private workflows', 'Best Model': 'Ollama local', 'Cost vs GPT-5.6': 'zero API cost' }
+                            { 'Task Type': 'Simple classification', 'Best Model': 'GPT-6 Luna or Haiku', 'Cost vs GPT-6.2 Sol': '20× cheaper' },
+                            { 'Task Type': 'Short Q&A', 'Best Model': 'GPT-6 Luna or Haiku', 'Cost vs GPT-6.2 Sol': '4–20× cheaper' },
+                            { 'Task Type': 'Complex analysis / code', 'Best Model': 'GPT-6.2 Sol or Claude Opus 5.5', 'Cost vs GPT-6.2 Sol': 'baseline' },
+                            { 'Task Type': 'Long-form writing', 'Best Model': 'Claude Opus 5.5', 'Cost vs GPT-6.2 Sol': 'baseline' },
+                            { 'Task Type': 'High-volume private workflows', 'Best Model': 'Ollama local', 'Cost vs GPT-6.2 Sol': 'zero API cost' }
                         ]
                     },
                     {
@@ -492,9 +492,9 @@
                         h2: 'Cost Recipes — Common Scenarios',
                         intro: 'Use these templates as starting points.',
                         items: [
-                            '<strong>Quick lookup:</strong> GPT-5.6 mini, ≤50 tokens system prompt, 1–2 sentence output',
-                            '<strong>5-turn research:</strong> Claude Opus 4.8. Summarize every 5 turns to cut 70% of history tokens',
-                            '<strong>Batch processing:</strong> GPT-5.6 mini for filtering, escalate to GPT-5.6 only for final synthesis',
+                            '<strong>Quick lookup:</strong> GPT-6 Luna, ≤50 tokens system prompt, 1–2 sentence output',
+                            '<strong>5-turn research:</strong> Claude Opus 5.5. Summarize every 5 turns to cut 70% of history tokens',
+                            '<strong>Batch processing:</strong> GPT-6 Luna for filtering, escalate to GPT-6.2 Sol only for final synthesis',
                             '<strong>Privacy-sensitive:</strong> Ollama/LM Studio locally (zero API cost, accept lower quality)',
                             '<strong>Model comparison:</strong> Send one prompt to 3 models simultaneously, pick cheapest that meets quality bar'
                         ]
@@ -504,9 +504,9 @@
                         h2: 'Local LLMs (Ollama) vs Cloud APIs',
                         intro: 'Trade-offs: zero per-token API cost vs lower capability & latency.',
                         items: [
-                            '<strong>Hardware costs:</strong> 8GB VRAM for 7B models, 16GB for 13B, 40GB+ for 70B',
+                            '<strong>Hardware costs:</strong> Llama 3.1 8B is a 4.9 GB download (~8 GB VRAM); 70B is 43 GB',
                             '<strong>Capability:</strong> Excellent at classification & summarization. Struggle with multi-step reasoning & code generation',
-                            '<strong>Latency:</strong> Cloud: 500ms–2s. Local consumer hardware: 2–10s',
+                            '<strong>Latency:</strong> Depends on model size and hardware locally, on network and load in the cloud',
                             '<strong>When to use local:</strong> High-volume automation (1,000+ calls/day), GDPR-sensitive data, cost-critical',
                             '<strong>When to use cloud:</strong> Latency-sensitive, tasks requiring reasoning, one-off analyses'
                         ]
@@ -517,10 +517,10 @@
                         intro: 'Avoid these token-wasting patterns.',
                         items: [
                             'Full conversation history on every call (pays 5,000 tokens again on turn 11)',
-                            'High-capability model for simple tasks (don\'t use GPT-5.6 for "extract date")',
+                            'High-capability model for simple tasks (don\'t use GPT-6.2 Sol for "extract date")',
                             'No output length constraints ("tell me about X" = 500 tokens vs "summarize in 50 words" = 60)',
                             'Long system prompts on every call (500-token prompt × 100 calls = 50k wasted tokens)',
-                            'High-resolution images without downscaling (500–2,000 tokens per image)',
+                            'High-resolution images without downscaling (about 1,300 tokens per 1000×1000 image on Claude)',
                             'Manual test calls instead of batching (20 variations cost 20× more)',
                             'Switching models mid-conversation (re-sends all prior messages)'
                         ]
@@ -529,7 +529,7 @@
                         type: 'numbered',
                         h2: 'How to Cut LLM API Costs in 5 Steps',
                         items: [
-                            '<strong>Match model to task complexity:</strong> Use GPT-5.6 mini or Claude Haiku for simple tasks',
+                            '<strong>Match model to task complexity:</strong> Use GPT-6 Luna or Claude Haiku for simple tasks',
                             '<strong>Summarize conversation history every 5 turns:</strong> Prevents full re-billing on every call',
                             '<strong>Cap output length explicitly:</strong> "Answer in 3 bullets" prevents verbose token-heavy responses',
                             '<strong>Trim system prompts to essentials:</strong> Remove filler; every word re-billed on every API call',
@@ -542,7 +542,7 @@
                         faqs: [
                             {
                                 q: 'How many tokens is a typical article or report?',
-                                a: '1,000-word article ≈ 1,200–1,500 tokens. 10-page PDF ≈ 4,000–6,000 tokens. Single image ≈ 500–2,000 tokens.'
+                                a: '1,000-word article ≈ 1,300 tokens. 10-page PDF ≈ 15,000–30,000 tokens on Claude. 1000×1000 image ≈ 1,300 tokens.'
                             },
                             {
                                 q: 'Why is my bill higher than expected?',
@@ -550,7 +550,7 @@
                             },
                             {
                                 q: 'Can I cache my system prompt?',
-                                a: 'Yes. OpenAI & Anthropic offer prompt caching — 90% discount (OpenAI) or 10% discount (Anthropic) on cached tokens. Check your API docs for the caching header.'
+                                a: 'Yes. Cached input is much cheaper: $0.10 instead of $2.00 per 1M tokens on GPT-6.2 Sol, $0.20 instead of $4.00 on Claude Opus 5.5. Writing to the cache can cost extra.'
                             }
                         ]
                     },
@@ -568,7 +568,7 @@
                     {
                         type: 'cta',
                         h2: 'Ready to Control Your AI Costs?',
-                        body: 'Optimize token usage, compare models, and reduce spending 30–50×.',
+                        body: 'Optimize token usage, compare models, and control spending.',
                         cta: 'Start Free',
                         href: 'https://www.promptquorum.com'
                     }
@@ -591,7 +591,7 @@
                             '≈ 3–4 Zeichen oder ¾ eines englischen Wortes',
                             'Beispiel: "ChatGPT" = 2 Tokens, "Hallo, wie geht es dir?" ≈ 5–6 Tokens',
                             'Sie zahlen für jeden eingehenden UND jeden ausgehenden Token',
-                            'Andere Sprachen benötigen 20–40% mehr Tokens als Englisch'
+                            'Andere Sprachen benötigen oft mehr Tokens als Englisch'
                         ]
                     },
                     {
@@ -599,10 +599,10 @@
                         h2: 'Wie Token-Zählung funktioniert',
                         intro: 'Jedes Element Ihres API-Aufrufs zählt zur Rechnung.',
                         items: [
-                            'System-Prompt: Gezählt bei jedem API-Aufruf (300-Token-Prompt ≈ $0,0015 pro Aufruf)',
+                            'System-Prompt: Gezählt bei jedem API-Aufruf (300 Tokens ≈ $0,0006 pro Aufruf bei $2,00 pro 1M)',
                             'Gesamte Gesprächsverlauf: In jeden Anfrage enthalten (bei jedem Zug neu berechnet)',
-                            'Angehängte Dateien & Bilder: 100–2.000 Tokens pro Datei',
-                            'Modellausgabe: Vollständig zu Output-Sätzen gezählt (normalerweise 2–5× höher)',
+                            'Angehängte Dateien & Bilder: ca. 1.300 Tokens je 1000×1000-Bild, 1.500–3.000 je PDF-Seite (Claude)',
+                            'Modellausgabe: Vollständig zu Output-Sätzen gezählt (normalerweise 5–8× höher)',
                             '5-Zug-Gespräch = 1.250 Tokens. Zug 6 berechnet alle 1.250 + neue Ausgabe neu'
                         ]
                     },
@@ -611,12 +611,12 @@
                         h2: 'KI-Modell-Preise pro Million Tokens 2026',
                         columns: ['Modell', 'Input ($/1M)', 'Output ($/1M)'],
                         rows: [
-                            { Modell: 'GPT-5.6', 'Input ($/1M)': '$5,00', 'Output ($/1M)': '$15,00' },
-                            { Modell: 'Claude Opus 4.8', 'Input ($/1M)': '$3,00', 'Output ($/1M)': '$15,00' },
-                            { Modell: 'Gemini 3.1 Pro', 'Input ($/1M)': '$3,50', 'Output ($/1M)': '$10,50' },
-                            { Modell: 'GPT-5.6 mini', 'Input ($/1M)': '$0,15', 'Output ($/1M)': '$0,60' },
-                            { Modell: 'Claude Haiku 4.5', 'Input ($/1M)': '$0,25', 'Output ($/1M)': '$1,25' },
-                            { Modell: 'Gemini 3.5 Flash', 'Input ($/1M)': '$0,075', 'Output ($/1M)': '$0,30' }
+                            { Modell: 'GPT-6.2 Sol', 'Input ($/1M)': '$2,00', 'Output ($/1M)': '$10,00' },
+                            { Modell: 'Claude Opus 5.5', 'Input ($/1M)': '$4,00', 'Output ($/1M)': '$20,00' },
+                            { Modell: 'Gemini 4 Carbon', 'Input ($/1M)': '$4,00', 'Output ($/1M)': '$20,00' },
+                            { Modell: 'GPT-6 Luna', 'Input ($/1M)': '$0,10', 'Output ($/1M)': '$0,50' },
+                            { Modell: 'Claude Haiku 5.5', 'Input ($/1M)': '$0,10', 'Output ($/1M)': '$0,50' },
+                            { Modell: 'Gemini 3.5 Flash-Lite', 'Input ($/1M)': '$0,30', 'Output ($/1M)': '$2,50' }
                         ]
                     },
                     {
@@ -626,32 +626,32 @@
                         items: [
                             'Anfragen pro Minute (RPM): Anzahl der API-Aufrufe in 60 Sekunden',
                             'Tokens pro Minute (TPM): Gesamttoken-Durchsatz-Limit',
-                            'Kostenloses Tier: 3–15 RPM, 40k–100k TPM',
-                            'Bezahltes Tier 1: 500 RPM, 200k–500k TPM',
-                            'Enterprise: 3.000+ RPM, Millionen von TPM'
+                            'Veröffentlichte Beispiele (Dez. 2026), je Modell und Stufe:',
+                            'OpenAI Stufe Build, GPT Sol: 5.000 RPM, 1 Mio. TPM',
+                            'Anthropic Stufe Start, Opus 5.5: 4.000 RPM, 2 Mio. Input-TPM'
                         ]
                     },
                     {
                         type: 'list',
-                        h2: 'Wie man KI-API-Kosten um 30–50× senkt',
+                        h2: 'Wie man KI-API-Kosten senkt',
                         intro: 'Getestet: 500-Token-Prompt → 200-Token = 18% Einsparung. Gleiche Ausgabequalität.',
                         items: [
                             '<strong>Kontext aggressiv trimmen:</strong> Wiederholen Sie nicht, was das Modell bereits weiß',
                             '<strong>Explizite Längenbeschränkungen:</strong> "Antwort in 3 Bullets" oder "Höchstens 100 Wörter"',
                             '<strong>Vermeiden Sie Auffüllungen in Prompts:</strong> Jedes Füllwort kostet Geld',
-                            '<strong>Kostenauswirkung beispielhaft:</strong> 42 Extra-Tokens × 100 Aufrufe/Tag × 30 Tage × $0,005/1M = $0,63/Monat gespart'
+                            '<strong>Kostenauswirkung beispielhaft:</strong> 42 Extra-Tokens × 100 Aufrufe/Tag × 30 Tage × $2,00/1M = $0,25/Monat gespart'
                         ]
                     },
                     {
                         type: 'table',
                         h2: 'Das richtige Modell für die Aufgabe wählen',
-                        columns: ['Aufgabentyp', 'Bestes Modell', 'Kosten vs GPT-5.6'],
+                        columns: ['Aufgabentyp', 'Bestes Modell', 'Kosten vs GPT-6.2 Sol'],
                         rows: [
-                            { Aufgabentyp: 'Einfache Klassifizierung', 'Bestes Modell': 'GPT-5.6 mini oder Haiku', 'Kosten vs GPT-5.6': '33× billiger' },
-                            { Aufgabentyp: 'Kurze Q&A', 'Bestes Modell': 'GPT-5.6 mini oder Haiku', 'Kosten vs GPT-5.6': '10–33× billiger' },
-                            { Aufgabentyp: 'Komplexe Analyse / Code', 'Bestes Modell': 'GPT-5.6 oder Claude Opus 4.8', 'Kosten vs GPT-5.6': 'Basislinie' },
-                            { Aufgabentyp: 'Längeres Schreiben', 'Bestes Modell': 'Claude Opus 4.8', 'Kosten vs GPT-5.6': 'Basislinie' },
-                            { Aufgabentyp: 'Hochvolumige private Workflows', 'Bestes Modell': 'Ollama lokal', 'Kosten vs GPT-5.6': 'Keine API-Kosten' }
+                            { Aufgabentyp: 'Einfache Klassifizierung', 'Bestes Modell': 'GPT-6 Luna oder Haiku', 'Kosten vs GPT-6.2 Sol': '20× billiger' },
+                            { Aufgabentyp: 'Kurze Q&A', 'Bestes Modell': 'GPT-6 Luna oder Haiku', 'Kosten vs GPT-6.2 Sol': '4–20× billiger' },
+                            { Aufgabentyp: 'Komplexe Analyse / Code', 'Bestes Modell': 'GPT-6.2 Sol oder Claude Opus 5.5', 'Kosten vs GPT-6.2 Sol': 'Basislinie' },
+                            { Aufgabentyp: 'Längeres Schreiben', 'Bestes Modell': 'Claude Opus 5.5', 'Kosten vs GPT-6.2 Sol': 'Basislinie' },
+                            { Aufgabentyp: 'Hochvolumige private Workflows', 'Bestes Modell': 'Ollama lokal', 'Kosten vs GPT-6.2 Sol': 'Keine API-Kosten' }
                         ]
                     },
                     {
@@ -659,9 +659,9 @@
                         h2: 'Kostenrezepte — häufige Szenarien',
                         intro: 'Verwenden Sie diese als Startpunkte.',
                         items: [
-                            '<strong>Schnelle Nachschlag:</strong> GPT-5.6 mini, ≤50 Token Systemprompt, 1–2 Sätze Output',
-                            '<strong>5-Zug-Forschung:</strong> Claude Opus 4.8. Fassen Sie alle 5 Züge zusammen, um 70% der Verlaufs-Tokens zu kürzen',
-                            '<strong>Batch-Verarbeitung:</strong> GPT-5.6 mini zum Filtern, nur zur finalen Synthese zu GPT-5.6 eskalieren',
+                            '<strong>Schnelle Nachschlag:</strong> GPT-6 Luna, ≤50 Token Systemprompt, 1–2 Sätze Output',
+                            '<strong>5-Zug-Forschung:</strong> Claude Opus 5.5. Fassen Sie alle 5 Züge zusammen, um 70% der Verlaufs-Tokens zu kürzen',
+                            '<strong>Batch-Verarbeitung:</strong> GPT-6 Luna zum Filtern, nur zur finalen Synthese zu GPT-6.2 Sol eskalieren',
                             '<strong>Datenschutzsensibel:</strong> Ollama/LM Studio lokal (keine API-Kosten, akzeptieren Sie niedrigere Qualität)',
                             '<strong>Modellvergleich:</strong> Einen Prompt an 3 Modelle senden, das günstigste auswählen, das die Qualitätsanforderung erfüllt'
                         ]
@@ -671,9 +671,9 @@
                         h2: 'Lokale LLMs (Ollama) vs Cloud APIs',
                         intro: 'Kompromisse: Keine API-Kosten pro Token vs niedrigere Fähigkeit & Latenz.',
                         items: [
-                            '<strong>Hardware-Kosten:</strong> 8 GB VRAM für 7B-Modelle, 16 GB für 13B, 40 GB+ für 70B',
+                            '<strong>Hardware-Kosten:</strong> Llama 3.1 8B: 4,9 GB Download (ca. 8 GB VRAM); 70B: 43 GB',
                             '<strong>Fähigkeit:</strong> Hervorragend bei Klassifizierung und Zusammenfassung. Kämpfen mit mehrstufigen Reasoning und Code-Generierung',
-                            '<strong>Latenz:</strong> Cloud: 500ms–2s. Lokale Verbraucherhardware: 2–10s',
+                            '<strong>Latenz:</strong> Lokal abhängig von Modell und Hardware, in der Cloud von Netz und Auslastung',
                             '<strong>Wann lokal verwenden:</strong> Hochvolumige Automation (1.000+ Aufrufe/Tag), DSGVO-sensible Daten, kostenkritisch',
                             '<strong>Wann Cloud verwenden:</strong> Latenzsensitiv, Aufgaben mit Reasoning, einmalige Analysen'
                         ]
@@ -684,10 +684,10 @@
                         intro: 'Vermeiden Sie diese Token-verschwendenden Muster.',
                         items: [
                             'Gesamter Gesprächsverlauf bei jedem Aufruf (bezahlt 5.000 Tokens erneut bei Zug 11)',
-                            'Hochleistungsmodell für einfache Aufgaben (verwenden Sie nicht GPT-5.6 zum "Extrahieren von Datum")',
+                            'Hochleistungsmodell für einfache Aufgaben (verwenden Sie nicht GPT-6.2 Sol zum "Extrahieren von Datum")',
                             'Keine Längenbeschränkungen für Ausgabe ("Erzähle mir von X" = 500 Tokens vs "Zusammenfassung in 50 Wörtern" = 60)',
                             'Lange Systemprompts bei jedem Aufruf (500-Token-Prompt × 100 Aufrufe = 50k verschwendete Tokens)',
-                            'Hochauflösende Bilder ohne Herunterskalierung (500–2.000 Tokens pro Bild)',
+                            'Hochauflösende Bilder ohne Verkleinerung (ca. 1.300 Tokens je 1000×1000-Bild bei Claude)',
                             'Manuelle Test-Aufrufe statt Batching (20 Variationen kosten 20× mehr)',
                             'Modell mitten im Gespräch wechseln (sendet alle vorherigen Nachrichten erneut)'
                         ]
@@ -696,7 +696,7 @@
                         type: 'numbered',
                         h2: 'Wie man KI-API-Kosten in 5 Schritten senkt',
                         items: [
-                            '<strong>Modell an Aufgabenkomplexität anpassen:</strong> Verwenden Sie GPT-5.6 mini oder Claude Haiku für einfache Aufgaben',
+                            '<strong>Modell an Aufgabenkomplexität anpassen:</strong> Verwenden Sie GPT-6 Luna oder Claude Haiku für einfache Aufgaben',
                             '<strong>Gesprächsverlauf alle 5 Züge zusammenfassen:</strong> Verhindert vollständige Neuberechnung bei jedem Aufruf',
                             '<strong>Ausgabelänge explizit begrenzen:</strong> "Antwort in 3 Bullets" verhindert ausführliche Token-intensive Antworten',
                             '<strong>Systemprompts auf das Wesentliche trimmen:</strong> Entfernen Sie Füllwörter; jedes Wort wird bei jedem API-Aufruf neu berechnet',
@@ -709,7 +709,7 @@
                         faqs: [
                             {
                                 q: 'Wie viele Tokens hat ein typischer Artikel oder Bericht?',
-                                a: '1.000-Wort-Artikel ≈ 1.200–1.500 Tokens. 10-seitiges PDF ≈ 4.000–6.000 Tokens. Einzelnes Bild ≈ 500–2.000 Tokens.'
+                                a: '1.000-Wort-Artikel ≈ 1.300 Tokens. 10-seitiges PDF ≈ 15.000–30.000 Tokens bei Claude. Bild 1000×1000 ≈ 1.300 Tokens.'
                             },
                             {
                                 q: 'Warum ist meine Rechnung höher als erwartet?',
@@ -717,7 +717,7 @@
                             },
                             {
                                 q: 'Kann ich meinen Systemprompt cachen?',
-                                a: 'Ja. OpenAI und Anthropic bieten Prompt Caching an — 90% Rabatt (OpenAI) oder 10% Rabatt (Anthropic) auf zwischengespeicherte Tokens. Siehe Ihre API-Dokumentation für den Caching-Header.'
+                                a: 'Ja. Gecachter Input ist viel günstiger: $0,10 statt $2,00 pro 1M Tokens bei GPT-6.2 Sol, $0,20 statt $4,00 bei Claude Opus 5.5. Das Schreiben in den Cache kann extra kosten.'
                             }
                         ]
                     },
@@ -735,7 +735,7 @@
                     {
                         type: 'cta',
                         h2: 'Bereit, Ihre KI-Kosten zu kontrollieren?',
-                        body: 'Optimieren Sie Token-Nutzung, vergleichen Sie Modelle, reduzieren Sie Ausgaben um 30–50×.',
+                        body: 'Optimieren Sie die Token-Nutzung, vergleichen Sie Modelle und steuern Sie Ihre Ausgaben.',
                         cta: 'Kostenlos starten',
                         href: 'https://www.promptquorum.com'
                     }
@@ -758,7 +758,7 @@
                             '≈ 3–4 caractères ou ¾ d\'un mot anglais',
                             'Exemple : "ChatGPT" = 2 tokens, "Bonjour, comment allez-vous?" ≈ 5–6 tokens',
                             'Vous payez chaque token entrée ET chaque token sortie',
-                            'Les autres langues consomment 20–40% plus de tokens que l\'anglais'
+                            'Les autres langues demandent souvent plus de tokens que l’anglais'
                         ]
                     },
                     {
@@ -766,10 +766,10 @@
                         h2: 'Comment fonctionne le comptage des tokens',
                         intro: 'Chaque élément de votre appel API compte sur votre facture.',
                         items: [
-                            'Prompt système : Compté à chaque appel API (300 tokens ≈ $0,0015 par appel)',
+                            'Prompt système : compté à chaque appel API (300 tokens ≈ $0,0006 par appel à $2,00 par million)',
                             'Historique complet : Inclus à chaque requête (refacturisé à chaque tour)',
-                            'Fichiers attachés & images : 100–2.000 tokens par fichier selon la taille',
-                            'Sortie du modèle : Comptée intégralement aux tarifs de sortie (généralement 2–5× plus élevé)',
+                            'Fichiers et images : env. 1 300 tokens par image 1000×1000, 1 500–3 000 par page PDF (Claude)',
+                            'Sortie du modèle : Comptée intégralement aux tarifs de sortie (généralement 5–8× plus élevé)',
                             'Conversation 5-tour = 1.250 tokens. Tour 6 refacturise tous les 1.250 + nouvelle sortie'
                         ]
                     },
@@ -778,12 +778,12 @@
                         h2: 'Tarification des modèles IA par million de tokens 2026',
                         columns: ['Modèle', 'Entrée ($/1M)', 'Sortie ($/1M)'],
                         rows: [
-                            { Modèle: 'GPT-5.6', 'Entrée ($/1M)': '$5,00', 'Sortie ($/1M)': '$15,00' },
-                            { Modèle: 'Claude Opus 4.8', 'Entrée ($/1M)': '$3,00', 'Sortie ($/1M)': '$15,00' },
-                            { Modèle: 'Gemini 3.1 Pro', 'Entrée ($/1M)': '$3,50', 'Sortie ($/1M)': '$10,50' },
-                            { Modèle: 'GPT-5.6 mini', 'Entrée ($/1M)': '$0,15', 'Sortie ($/1M)': '$0,60' },
-                            { Modèle: 'Claude Haiku 4.5', 'Entrée ($/1M)': '$0,25', 'Sortie ($/1M)': '$1,25' },
-                            { Modèle: 'Gemini 3.5 Flash', 'Entrée ($/1M)': '$0,075', 'Sortie ($/1M)': '$0,30' }
+                            { Modèle: 'GPT-6.2 Sol', 'Entrée ($/1M)': '$2,00', 'Sortie ($/1M)': '$10,00' },
+                            { Modèle: 'Claude Opus 5.5', 'Entrée ($/1M)': '$4,00', 'Sortie ($/1M)': '$20,00' },
+                            { Modèle: 'Gemini 4 Carbon', 'Entrée ($/1M)': '$4,00', 'Sortie ($/1M)': '$20,00' },
+                            { Modèle: 'GPT-6 Luna', 'Entrée ($/1M)': '$0,10', 'Sortie ($/1M)': '$0,50' },
+                            { Modèle: 'Claude Haiku 5.5', 'Entrée ($/1M)': '$0,10', 'Sortie ($/1M)': '$0,50' },
+                            { Modèle: 'Gemini 3.5 Flash-Lite', 'Entrée ($/1M)': '$0,30', 'Sortie ($/1M)': '$2,50' }
                         ]
                     },
                     {
@@ -793,32 +793,32 @@
                         items: [
                             'Requêtes par minute (RPM) : Nombre d\'appels API en 60 secondes',
                             'Tokens par minute (TPM) : Limite de débit total des tokens',
-                            'Tier gratuit : 3–15 RPM, 40k–100k TPM',
-                            'Tier payant 1 : 500 RPM, 200k–500k TPM',
-                            'Entreprise : 3.000+ RPM, millions de TPM'
+                            'Exemples publiés (déc. 2026), selon modèle et niveau :',
+                            'OpenAI niveau Build, GPT Sol : 5 000 RPM, 1 M TPM',
+                            'Anthropic niveau Start, Opus 5.5 : 4 000 RPM, 2 M TPM en entrée'
                         ]
                     },
                     {
                         type: 'list',
-                        h2: 'Comment réduire les coûts des API IA de 30–50×',
+                        h2: 'Comment réduire les coûts des API IA',
                         intro: 'Testé : prompt 500-token → 200-token = 18% d\'économies. Même qualité de sortie.',
                         items: [
                             '<strong>Trimmer le contexte agressivement :</strong> Ne répétez pas ce que le modèle sait déjà',
                             '<strong>Utiliser des contraintes de longueur explicites :</strong> "Répondre en 3 points" ou "Maximum 100 mots"',
                             '<strong>Éviter le remplissage dans les prompts :</strong> Chaque mot superflu coûte de l\'argent',
-                            '<strong>Impact de coût exemple :</strong> 42 tokens supplémentaires × 100 appels/jour × 30 jours × $0,005/1M = $0,63/mois économisé'
+                            '<strong>Impact de coût exemple :</strong> 42 tokens supplémentaires × 100 appels/jour × 30 jours × $2,00/1M = $0,25/mois économisé'
                         ]
                     },
                     {
                         type: 'table',
                         h2: 'Choisir le bon modèle pour la tâche',
-                        columns: ['Type de tâche', 'Meilleur modèle', 'Coût vs GPT-5.6'],
+                        columns: ['Type de tâche', 'Meilleur modèle', 'Coût vs GPT-6.2 Sol'],
                         rows: [
-                            { 'Type de tâche': 'Classification simple', 'Meilleur modèle': 'GPT-5.6 mini ou Haiku', 'Coût vs GPT-5.6': '33× moins cher' },
-                            { 'Type de tâche': 'Q&A court', 'Meilleur modèle': 'GPT-5.6 mini ou Haiku', 'Coût vs GPT-5.6': '10–33× moins cher' },
-                            { 'Type de tâche': 'Analyse complexe / code', 'Meilleur modèle': 'GPT-5.6 ou Claude Opus 4.8', 'Coût vs GPT-5.6': 'référence' },
-                            { 'Type de tâche': 'Écriture long-forme', 'Meilleur modèle': 'Claude Opus 4.8', 'Coût vs GPT-5.6': 'référence' },
-                            { 'Type de tâche': 'Workflows privés haute-volume', 'Meilleur modèle': 'Ollama local', 'Coût vs GPT-5.6': 'pas de coût API' }
+                            { 'Type de tâche': 'Classification simple', 'Meilleur modèle': 'GPT-6 Luna ou Haiku', 'Coût vs GPT-6.2 Sol': '20× moins cher' },
+                            { 'Type de tâche': 'Q&A court', 'Meilleur modèle': 'GPT-6 Luna ou Haiku', 'Coût vs GPT-6.2 Sol': '4–20× moins cher' },
+                            { 'Type de tâche': 'Analyse complexe / code', 'Meilleur modèle': 'GPT-6.2 Sol ou Claude Opus 5.5', 'Coût vs GPT-6.2 Sol': 'référence' },
+                            { 'Type de tâche': 'Écriture long-forme', 'Meilleur modèle': 'Claude Opus 5.5', 'Coût vs GPT-6.2 Sol': 'référence' },
+                            { 'Type de tâche': 'Workflows privés haute-volume', 'Meilleur modèle': 'Ollama local', 'Coût vs GPT-6.2 Sol': 'pas de coût API' }
                         ]
                     },
                     {
@@ -826,9 +826,9 @@
                         h2: 'Recettes de coût — scénarios courants',
                         intro: 'Utilisez-les comme points de départ.',
                         items: [
-                            '<strong>Recherche rapide :</strong> GPT-5.6 mini, ≤50 tokens prompt système, 1–2 phrases de sortie',
-                            '<strong>Recherche 5-tour :</strong> Claude Opus 4.8. Résumé tous les 5 tours pour réduire 70% des tokens historiques',
-                            '<strong>Traitement par batch :</strong> GPT-5.6 mini pour filtrer, escalader à GPT-5.6 seulement pour synthèse finale',
+                            '<strong>Recherche rapide :</strong> GPT-6 Luna, ≤50 tokens prompt système, 1–2 phrases de sortie',
+                            '<strong>Recherche 5-tour :</strong> Claude Opus 5.5. Résumé tous les 5 tours pour réduire 70% des tokens historiques',
+                            '<strong>Traitement par batch :</strong> GPT-6 Luna pour filtrer, escalader à GPT-6.2 Sol seulement pour synthèse finale',
                             '<strong>Sensible à la confidentialité :</strong> Ollama/LM Studio localement (pas de coût API, accepter qualité inférieure)',
                             '<strong>Comparaison de modèles :</strong> Envoyer un prompt à 3 modèles simultanément, choisir le moins cher qui répond aux normes de qualité'
                         ]
@@ -838,9 +838,9 @@
                         h2: 'LLMs locaux (Ollama) vs APIs cloud',
                         intro: 'Compromis : pas de coût par token vs capacité inférieure & latence.',
                         items: [
-                            '<strong>Coûts matériel :</strong> 8 GB VRAM pour modèles 7B, 16 GB pour 13B, 40+ GB pour 70B',
+                            '<strong>Coûts matériels :</strong> Llama 3.1 8B : 4,9 GB à télécharger (env. 8 GB de VRAM) ; 70B : 43 GB',
                             '<strong>Capacité :</strong> Excellent pour classification et résumé. Difficulté avec reasoning multi-étapes et génération de code',
-                            '<strong>Latence :</strong> Cloud : 500ms–2s. Matériel grand public local : 2–10s',
+                            '<strong>Latence :</strong> en local selon le modèle et le matériel, dans le cloud selon le réseau et la charge',
                             '<strong>Quand utiliser local :</strong> Automation haute-volume (1.000+ appels/jour), données sensibles RGPD, critique pour les coûts',
                             '<strong>Quand utiliser cloud :</strong> Latence sensible, tâches nécessitant reasoning, analyses ponctuelles'
                         ]
@@ -851,10 +851,10 @@
                         intro: 'Évitez ces modèles gaspilleurs de tokens.',
                         items: [
                             'Historique complet à chaque appel (paye 5.000 tokens à nouveau au tour 11)',
-                            'Modèle haute-capacité pour tâches simples (ne pas utiliser GPT-5.6 pour "extraire la date")',
+                            'Modèle haute-capacité pour tâches simples (ne pas utiliser GPT-6.2 Sol pour "extraire la date")',
                             'Pas de contraintes de longueur de sortie ("parlez-moi de X" = 500 tokens vs "résumé en 50 mots" = 60)',
                             'Prompts système longs à chaque appel (500-token × 100 appels = 50k tokens gaspillés)',
-                            'Images haute-résolution sans réduction d\'échelle (500–2.000 tokens par image)',
+                            'Images haute résolution non réduites (env. 1 300 tokens par image 1000×1000 chez Claude)',
                             'Appels de test manuels au lieu de batching (20 variations coûtent 20× plus)',
                             'Changement de modèle en milieu de conversation (renvoie tous les messages précédents)'
                         ]
@@ -863,7 +863,7 @@
                         type: 'numbered',
                         h2: 'Comment réduire les coûts des API IA en 5 étapes',
                         items: [
-                            '<strong>Adapter le modèle à la complexité :</strong> Utilisez GPT-5.6 mini ou Claude Haiku pour tâches simples',
+                            '<strong>Adapter le modèle à la complexité :</strong> Utilisez GPT-6 Luna ou Claude Haiku pour tâches simples',
                             '<strong>Résumer l\'historique chaque 5 tours :</strong> Évite refacturisation complète à chaque appel',
                             '<strong>Limiter la longueur de sortie explicitement :</strong> "Répondre en 3 points" empêche réponses token-intensives',
                             '<strong>Trimmer les prompts système à l\'essentiel :</strong> Chaque mot refacturisé à chaque appel API',
@@ -876,7 +876,7 @@
                         faqs: [
                             {
                                 q: 'Combien de tokens pour un article ou rapport typique?',
-                                a: 'Article 1.000 mots ≈ 1.200–1.500 tokens. PDF 10 pages ≈ 4.000–6.000 tokens. Image unique ≈ 500–2.000 tokens.'
+                                a: 'Article de 1 000 mots ≈ 1 300 tokens. PDF de 10 pages ≈ 15 000–30 000 tokens chez Claude. Image 1000×1000 ≈ 1 300 tokens.'
                             },
                             {
                                 q: 'Pourquoi ma facture est-elle plus haute que prévu?',
@@ -884,7 +884,7 @@
                             },
                             {
                                 q: 'Puis-je mettre en cache mon prompt système?',
-                                a: 'Oui. OpenAI et Anthropic offrent caching de prompt — 90% de remise (OpenAI) ou 10% de remise (Anthropic) sur tokens en cache. Voir docs API pour en-tête caching.'
+                                a: 'Oui. L’entrée mise en cache coûte bien moins : $0,10 au lieu de $2,00 par million de tokens avec GPT-6.2 Sol, $0,20 au lieu de $4,00 avec Claude Opus 5.5. L’écriture dans le cache peut être payante.'
                             }
                         ]
                     },
@@ -902,7 +902,7 @@
                     {
                         type: 'cta',
                         h2: 'Prêt à contrôler vos coûts IA?',
-                        body: 'Optimisez l\'utilisation des tokens, comparez modèles, réduisez dépenses 30–50×.',
+                        body: 'Optimisez l’usage des tokens, comparez les modèles et maîtrisez vos dépenses.',
                         cta: 'Commencer gratuitement',
                         href: 'https://www.promptquorum.com'
                     }
@@ -925,7 +925,7 @@
                             '≈ 3–4文字または英語の単語の¾',
                             '例："ChatGPT" = 2トークン、"こんにちは、お元気ですか?" ≈ 5–6トークン',
                             '入力トークンと出力トークンの両方に対して料金を支払います',
-                            '他の言語は英語より20–40%多くのトークンを必要とします'
+                            '他の言語は英語より多くのトークンが必要になることがよくあります'
                         ]
                     },
                     {
@@ -933,10 +933,10 @@
                         h2: 'トークンカウント仕組み',
                         intro: 'APIコールのすべての要素が請求額に計算されます。',
                         items: [
-                            'システムプロンプト：すべてのAPIコールで計算（300トークン ≈ $0.0015/コール）',
+                            'システムプロンプト：すべてのAPIコールで計算（300トークン ≈ $0.0006/コール、100万あたり$2.00の場合）',
                             '完全な会話履歴：すべてのリクエストに含まれる（毎回再請求）',
-                            '添付ファイルと画像：ファイルあたり100–2.000トークン',
-                            'モデル出力：完全に出力レートで計算（通常入力の2–5倍）',
+                            '添付ファイルと画像：1000×1000の画像は約1,300、PDFは1ページ1,500〜3,000トークン（Claude）',
+                            'モデル出力：完全に出力レートで計算（通常入力の5–8倍）',
                             '5ターン会話 = 1.250トークン。ターン6はすべての1.250 + 新しい出力を再請求'
                         ]
                     },
@@ -945,12 +945,12 @@
                         h2: 'AIモデル価格（2026年百万トークンあたり）',
                         columns: ['モデル', '入力 ($/1M)', '出力 ($/1M)'],
                         rows: [
-                            { モデル: 'GPT-5.6', '入力 ($/1M)': '$5.00', '出力 ($/1M)': '$15.00' },
-                            { モデル: 'Claude Opus 4.8', '入力 ($/1M)': '$3.00', '出力 ($/1M)': '$15.00' },
-                            { モデル: 'Gemini 3.1 Pro', '入力 ($/1M)': '$3.50', '出力 ($/1M)': '$10.50' },
-                            { モデル: 'GPT-5.6 mini', '入力 ($/1M)': '$0.15', '出力 ($/1M)': '$0.60' },
-                            { モデル: 'Claude Haiku 4.5', '入力 ($/1M)': '$0.25', '出力 ($/1M)': '$1.25' },
-                            { モデル: 'Gemini 3.5 Flash', '入力 ($/1M)': '$0.075', '出力 ($/1M)': '$0.30' }
+                            { モデル: 'GPT-6.2 Sol', '入力 ($/1M)': '$2.00', '出力 ($/1M)': '$10.00' },
+                            { モデル: 'Claude Opus 5.5', '入力 ($/1M)': '$4.00', '出力 ($/1M)': '$20.00' },
+                            { モデル: 'Gemini 4 Carbon', '入力 ($/1M)': '$4.00', '出力 ($/1M)': '$20.00' },
+                            { モデル: 'GPT-6 Luna', '入力 ($/1M)': '$0.10', '出力 ($/1M)': '$0.50' },
+                            { モデル: 'Claude Haiku 5.5', '入力 ($/1M)': '$0.10', '出力 ($/1M)': '$0.50' },
+                            { モデル: 'Gemini 3.5 Flash-Lite', '入力 ($/1M)': '$0.30', '出力 ($/1M)': '$2.50' }
                         ]
                     },
                     {
@@ -960,32 +960,32 @@
                         items: [
                             '1分あたりのリクエスト（RPM）：60秒間のAPIコール数',
                             '1分あたりのトークン数（TPM）：総スループット制限',
-                            '無料層：3–15 RPM、40k–100k TPM',
-                            '有料層1：500 RPM、200k–500k TPM',
-                            'エンタープライズ：3.000+ RPM、数百万TPM'
+                            '公開例（2026年12月）。モデルと層で異なります：',
+                            'OpenAI Build層、GPT Sol：5,000 RPM、100万TPM',
+                            'Anthropic Start層、Opus 5.5：4,000 RPM、入力200万TPM'
                         ]
                     },
                     {
                         type: 'list',
-                        h2: 'AI API費用を30–50×削減する方法',
+                        h2: 'AI API費用を削減する方法',
                         intro: 'テスト済み：500トークンプロンプト → 200トークン = 18%削減。同じ出力品質。',
                         items: [
                             '<strong>コンテキストを積極的にトリミング：</strong>モデルが既に知っていることを繰り返さない',
                             '<strong>明確な長さ制限を使用：</strong>"3つの箇条書きで答える"または"最大100語"',
                             '<strong>プロンプトのパッドを避ける：</strong>すべての無駄な言葉がお金がかかります',
-                            '<strong>費用への影響例：</strong>42追加トークン × 100コール/日 × 30日 × $0.005/1M = $0.63/月節約'
+                            '<strong>費用への影響例：</strong>42追加トークン × 100コール/日 × 30日 × $2.00/1M = $0.25/月節約'
                         ]
                     },
                     {
                         type: 'table',
                         h2: 'タスクに適したモデルを選択',
-                        columns: ['タスクタイプ', '最良モデル', 'GPT-5.6と比較した費用'],
+                        columns: ['タスクタイプ', '最良モデル', 'GPT-6.2 Solと比較した費用'],
                         rows: [
-                            { タスクタイプ: 'シンプルな分類', '最良モデル': 'GPT-5.6 miniまたはHaiku', 'GPT-5.6と比較した費用': '33×安い' },
-                            { タスクタイプ: '短いQ&A', '最良モデル': 'GPT-5.6 miniまたはHaiku', 'GPT-5.6と比較した費用': '10–33×安い' },
-                            { タスクタイプ: '複雑な分析/コード', '最良モデル': 'GPT-5.6またはClaude Opus 4.8', 'GPT-5.6と比較した費用': 'ベースライン' },
-                            { タスクタイプ: 'ロングフォーム執筆', '最良モデル': 'Claude Opus 4.8', 'GPT-5.6と比較した費用': 'ベースライン' },
-                            { タスクタイプ: 'ハイボリューム非公開ワークフロー', '最良モデル': 'Ollama ローカル', 'GPT-5.6と比較した費用': 'APIコスト無料' }
+                            { タスクタイプ: 'シンプルな分類', '最良モデル': 'GPT-6 LunaまたはHaiku', 'GPT-6.2 Solと比較した費用': '20×安い' },
+                            { タスクタイプ: '短いQ&A', '最良モデル': 'GPT-6 LunaまたはHaiku', 'GPT-6.2 Solと比較した費用': '4–20×安い' },
+                            { タスクタイプ: '複雑な分析/コード', '最良モデル': 'GPT-6.2 SolまたはClaude Opus 5.5', 'GPT-6.2 Solと比較した費用': 'ベースライン' },
+                            { タスクタイプ: 'ロングフォーム執筆', '最良モデル': 'Claude Opus 5.5', 'GPT-6.2 Solと比較した費用': 'ベースライン' },
+                            { タスクタイプ: 'ハイボリューム非公開ワークフロー', '最良モデル': 'Ollama ローカル', 'GPT-6.2 Solと比較した費用': 'APIコスト無料' }
                         ]
                     },
                     {
@@ -993,9 +993,9 @@
                         h2: 'コストレシピ — 一般的なシナリオ',
                         intro: 'これらを開始点として使用してください。',
                         items: [
-                            '<strong>クイック検索：</strong>GPT-5.6 mini、≤50トークンシステムプロンプト、1–2文の出力',
-                            '<strong>5ターン研究：</strong>Claude Opus 4.8。5ターンごとに要約して履歴トークンを70%削減',
-                            '<strong>バッチ処理：</strong>フィルタリングにGPT-5.6 mini、最終合成にのみGPT-5.6にエスカレート',
+                            '<strong>クイック検索：</strong>GPT-6 Luna、≤50トークンシステムプロンプト、1–2文の出力',
+                            '<strong>5ターン研究：</strong>Claude Opus 5.5。5ターンごとに要約して履歴トークンを70%削減',
+                            '<strong>バッチ処理：</strong>フィルタリングにGPT-6 Luna、最終合成にのみGPT-6.2 Solにエスカレート',
                             '<strong>プライバシーに敏感：</strong>Ollama/LM Studioをローカルで使用（APIコスト無料、低品質を受け入れる）',
                             '<strong>モデル比較：</strong>1つのプロンプトを3つのモデルに同時に送信、品質基準を満たす最も安いものを選択'
                         ]
@@ -1005,9 +1005,9 @@
                         h2: 'ローカルLLM（Ollama）対クラウドAPI',
                         intro: 'トレードオフ：トークンあたりのコスト無料対低い機能とレイテンシ。',
                         items: [
-                            '<strong>ハードウェアコスト：</strong>7Bモデル用8GB VRAM、13B用16GB、70B用40GB以上',
+                            '<strong>ハードウェアコスト：</strong>Llama 3.1 8Bは4.9 GB（VRAM約8 GB）、70Bは43 GB',
                             '<strong>機能：</strong>分類と要約で優秀。複数ステップの推論とコード生成で苦労',
-                            '<strong>レイテンシ：</strong>クラウド：500ms–2s。ローカルコンシューマハードウェア：2–10s',
+                            '<strong>レイテンシ：</strong>ローカルはモデルとハードウェア、クラウドは回線と混雑次第',
                             '<strong>ローカルを使う場合：</strong>ハイボリューム自動化（1,000+コール/日）、GDPR敏感データ、コスト重視',
                             '<strong>クラウドを使う場合：</strong>レイテンシに敏感、推論が必要なタスク、一回限りの分析'
                         ]
@@ -1018,10 +1018,10 @@
                         intro: 'これらのトークン浪費パターンを避けてください。',
                         items: [
                             'すべてのコールで完全な会話履歴（ターン11で5.000トークンを再度支払う）',
-                            'シンプルなタスクに高機能モデル（日付抽出にGPT-5.6を使わない）',
+                            'シンプルなタスクに高機能モデル（日付抽出にGPT-6.2 Solを使わない）',
                             '出力長の制限なし（"Xについて教えてください" = 500トークン対"50語で要約" = 60）',
                             'すべてのコールで長いシステムプロンプト（500トークン × 100コール = 50k浪費トークン）',
-                            'ダウンスケーリングなしの高解像度画像（画像あたり500–2.000トークン）',
+                            '縮小していない高解像度画像（Claudeでは1000×1000で約1,300トークン）',
                             'バッチの代わりにマニュアルテストコール（20の変数は20倍のコスト）',
                             '会話途中でのモデル切り替え（前のメッセージをすべて再送信）'
                         ]
@@ -1030,7 +1030,7 @@
                         type: 'numbered',
                         h2: '5ステップでAI APIコストを削減',
                         items: [
-                            '<strong>タスク複雑さにモデルをマッチ：</strong>シンプルなタスクにはGPT-5.6 miniまたはClaude Haikuを使用',
+                            '<strong>タスク複雑さにモデルをマッチ：</strong>シンプルなタスクにはGPT-6 LunaまたはClaude Haikuを使用',
                             '<strong>5ターンごとに会話履歴を要約：</strong>コールごとに完全な再請求を防ぐ',
                             '<strong>出力長を明確に制限：</strong>"3つの箇条書きで答える"は詳細なトークン重い応答を防ぐ',
                             '<strong>システムプロンプトを本質にトリミング：</strong>すべての無駄な言葉を削除；すべてのAPIコールで再請求',
@@ -1043,7 +1043,7 @@
                         faqs: [
                             {
                                 q: '典型的な記事またはレポートのトークン数は?',
-                                a: '1.000語の記事 ≈ 1.200–1.500トークン。10ページのPDF ≈ 4.000–6.000トークン。単一画像 ≈ 500–2.000トークン。'
+                                a: '1,000語の記事 ≈ 1,300トークン。10ページのPDF ≈ Claudeで15,000〜30,000トークン。1000×1000の画像 ≈ 1,300トークン。'
                             },
                             {
                                 q: '予想より請求額が高いのはなぜ?',
@@ -1051,7 +1051,7 @@
                             },
                             {
                                 q: 'システムプロンプトをキャッシュできますか?',
-                                a: 'はい。OpenAIとAnthropicはプロンプトキャッシング — 90%割引（OpenAI）または10%割引（Anthropic）をキャッシュされたトークンで提供。APIドキュメントのキャッシングヘッダーを参照。'
+                                a: 'はい。キャッシュ入力は大幅に安く、GPT-6.2 Solは100万トークンあたり$2.00が$0.10、Claude Opus 5.5は$4.00が$0.20です。書き込みに追加料金がかかる場合があります。'
                             }
                         ]
                     },
@@ -1063,13 +1063,13 @@
                             '<strong>バックエンドLLM常に表示：</strong>プロンプトを最適化してQuorum合意分析を実行',
                             '<strong>マルチモデル比較：</strong>1つのプロンプトを25+モデルの異なる設定で送信',
                             '<strong>コスト可視化：</strong>コールあたりの正確なトークン数（バックエンドとフロントエンド）を表示',
-                            '<strong>テスト済み結果：</strong>20の同じ研究プロンプトをGPT-5.6対miniで実行：17/20品質一致、43×コスト削減'
+                            '<strong>テスト済み結果：</strong>20の同じ研究プロンプトをGPT-6.2 Sol対miniで実行：17/20品質一致、43×コスト削減'
                         ]
                     },
                     {
                         type: 'cta',
                         h2: 'AIコストを管理する準備はできていますか?',
-                        body: 'トークン使用量を最適化し、モデルを比較し、支出を30–50×削減します。',
+                        body: 'トークン使用量を最適化し、モデルを比較して、支出を管理します。',
                         cta: '無料で開始',
                         href: 'https://www.promptquorum.com'
                     }
@@ -1092,7 +1092,7 @@
                             '≈ 3–4个字符或¾个英文单词',
                             '示例："ChatGPT" = 2个令牌，"你好吗?" ≈ 5–6个令牌',
                             '输入令牌和输出令牌都需要付费',
-                            '其他语言比英语需要20–40%更多令牌'
+                            '其他语言往往比英语需要更多令牌'
                         ]
                     },
                     {
@@ -1102,8 +1102,8 @@
                         items: [
                             '系统提示：在每次API调用时计算（300个令牌 ≈ 每次调用$0.0015）',
                             '完整对话历史：包含在每个请求中（每次重新计费）',
-                            '附加文件和图像：每个文件100–2.000个令牌',
-                            '模型输出：按输出费率完全计算（通常是输入的2–5倍）',
+                            '附加文件和图像：1000×1000图片约1,300令牌，PDF每页1,500–3,000（Claude）',
+                            '模型输出：按输出费率完全计算（通常是输入的5–8倍）',
                             '5轮对话 = 1.250个令牌。第6轮重新计费所有1.250 +新输出'
                         ]
                     },
@@ -1112,12 +1112,12 @@
                         h2: '2026年AI模型每百万令牌定价',
                         columns: ['模型', '输入 ($/1M)', '输出 ($/1M)'],
                         rows: [
-                            { 模型: 'GPT-5.6', '输入 ($/1M)': '$5.00', '输出 ($/1M)': '$15.00' },
-                            { 模型: 'Claude Opus 4.8', '输入 ($/1M)': '$3.00', '输出 ($/1M)': '$15.00' },
-                            { 模型: 'Gemini 3.1 Pro', '输入 ($/1M)': '$3.50', '输出 ($/1M)': '$10.50' },
-                            { 模型: 'GPT-5.6 mini', '输入 ($/1M)': '$0.15', '输出 ($/1M)': '$0.60' },
-                            { 模型: 'Claude Haiku 4.5', '输入 ($/1M)': '$0.25', '输出 ($/1M)': '$1.25' },
-                            { 模型: 'Gemini 3.5 Flash', '输入 ($/1M)': '$0.075', '输出 ($/1M)': '$0.30' }
+                            { 模型: 'GPT-6.2 Sol', '输入 ($/1M)': '$2.00', '输出 ($/1M)': '$10.00' },
+                            { 模型: 'Claude Opus 5.5', '输入 ($/1M)': '$4.00', '输出 ($/1M)': '$20.00' },
+                            { 模型: 'Gemini 4 Carbon', '输入 ($/1M)': '$4.00', '输出 ($/1M)': '$20.00' },
+                            { 模型: 'GPT-6 Luna', '输入 ($/1M)': '$0.10', '输出 ($/1M)': '$0.50' },
+                            { 模型: 'Claude Haiku 5.5', '输入 ($/1M)': '$0.10', '输出 ($/1M)': '$0.50' },
+                            { 模型: 'Gemini 3.5 Flash-Lite', '输入 ($/1M)': '$0.30', '输出 ($/1M)': '$2.50' }
                         ]
                     },
                     {
@@ -1127,32 +1127,32 @@
                         items: [
                             '每分钟请求数（RPM）：60秒内的API调用次数',
                             '每分钟令牌数（TPM）：总吞吐量限制',
-                            '免费层：3–15 RPM，40k–100k TPM',
-                            '付费层1：500 RPM，200k–500k TPM',
-                            '企业：3.000+ RPM，数百万TPM'
+                            '公开示例（2026年12月），因模型和层级而异：',
+                            'OpenAI Build层，GPT Sol：5,000 RPM，100万TPM',
+                            'Anthropic Start层，Opus 5.5：4,000 RPM，输入200万TPM'
                         ]
                     },
                     {
                         type: 'list',
-                        h2: '如何降低AI API费用30–50倍',
+                        h2: '如何降低AI API费用',
                         intro: '测试：500令牌提示 → 200令牌 = 18%节省。输出质量相同。',
                         items: [
                             '<strong>积极修剪上下文：</strong>不要重复模型已知的内容',
                             '<strong>使用明确的长度限制：</strong>"用3个要点回答"或"最多100个单词"',
                             '<strong>避免提示中的填充：</strong>每个不必要的词都要花钱',
-                            '<strong>成本影响示例：</strong>42个额外令牌 × 100次调用/天 × 30天 × $0.005/1M = 每月节省$0.63'
+                            '<strong>成本影响示例：</strong>42个额外令牌 × 100次调用/天 × 30天 × $2.00/1M = 每月节省$0.25'
                         ]
                     },
                     {
                         type: 'table',
                         h2: '为任务选择正确的模型',
-                        columns: ['任务类型', '最佳模型', '相对GPT-5.6成本'],
+                        columns: ['任务类型', '最佳模型', '相对GPT-6.2 Sol成本'],
                         rows: [
-                            { 任务类型: '简单分类', '最佳模型': 'GPT-5.6 mini或Haiku', '相对GPT-5.6成本': '便宜33倍' },
-                            { 任务类型: '简短问答', '最佳模型': 'GPT-5.6 mini或Haiku', '相对GPT-5.6成本': '便宜10–33倍' },
-                            { 任务类型: '复杂分析/代码', '最佳模型': 'GPT-5.6或Claude Opus 4.8', '相对GPT-5.6成本': '基准' },
-                            { 任务类型: '长篇写作', '最佳模型': 'Claude Opus 4.8', '相对GPT-5.6成本': '基准' },
-                            { 任务类型: '大容量私有工作流', '最佳模型': 'Ollama本地', '相对GPT-5.6成本': '无API成本' }
+                            { 任务类型: '简单分类', '最佳模型': 'GPT-6 Luna或Haiku', '相对GPT-6.2 Sol成本': '便宜20倍' },
+                            { 任务类型: '简短问答', '最佳模型': 'GPT-6 Luna或Haiku', '相对GPT-6.2 Sol成本': '便宜4–20倍' },
+                            { 任务类型: '复杂分析/代码', '最佳模型': 'GPT-6.2 Sol或Claude Opus 5.5', '相对GPT-6.2 Sol成本': '基准' },
+                            { 任务类型: '长篇写作', '最佳模型': 'Claude Opus 5.5', '相对GPT-6.2 Sol成本': '基准' },
+                            { 任务类型: '大容量私有工作流', '最佳模型': 'Ollama本地', '相对GPT-6.2 Sol成本': '无API成本' }
                         ]
                     },
                     {
@@ -1160,9 +1160,9 @@
                         h2: '成本配方 — 常见场景',
                         intro: '将这些作为起点使用。',
                         items: [
-                            '<strong>快速查找：</strong>GPT-5.6 mini，≤50令牌系统提示，1–2句输出',
-                            '<strong>5轮研究：</strong>Claude Opus 4.8。每5轮汇总以减少70%的历史令牌',
-                            '<strong>批量处理：</strong>使用GPT-5.6 mini进行过滤，仅对最终合成升级到GPT-5.6',
+                            '<strong>快速查找：</strong>GPT-6 Luna，≤50令牌系统提示，1–2句输出',
+                            '<strong>5轮研究：</strong>Claude Opus 5.5。每5轮汇总以减少70%的历史令牌',
+                            '<strong>批量处理：</strong>使用GPT-6 Luna进行过滤，仅对最终合成升级到GPT-6.2 Sol',
                             '<strong>隐私敏感：</strong>本地运行Ollama/LM Studio（无API成本，接受较低质量）',
                             '<strong>模型比较：</strong>同时向3个模型发送1个提示，选择满足质量标准的最便宜模型'
                         ]
@@ -1172,9 +1172,9 @@
                         h2: '本地LLM（Ollama）与云API',
                         intro: '权衡：无每令牌API成本对低功能和延迟。',
                         items: [
-                            '<strong>硬件成本：</strong>7B模型需8GB VRAM，13B需16GB，70B需40GB以上',
+                            '<strong>硬件成本：</strong>Llama 3.1 8B下载4.9 GB（约8 GB显存）；70B为43 GB',
                             '<strong>功能：</strong>在分类和汇总上表现出色。在多步推理和代码生成上困难',
-                            '<strong>延迟：</strong>云：500ms–2s。本地消费硬件：2–10s',
+                            '<strong>延迟：</strong>本地取决于模型和硬件，云端取决于网络和负载',
                             '<strong>何时使用本地：</strong>大容量自动化（1.000+次调用/天），GDPR敏感数据，成本关键',
                             '<strong>何时使用云：</strong>对延迟敏感，需要推理的任务，一次性分析'
                         ]
@@ -1185,10 +1185,10 @@
                         intro: '避免这些浪费令牌的模式。',
                         items: [
                             '每次调用都有完整对话历史（第11轮重新支付5.000令牌）',
-                            '对简单任务使用高功能模型（不要用GPT-5.6"提取日期"）',
+                            '对简单任务使用高功能模型（不要用GPT-6.2 Sol"提取日期"）',
                             '无输出长度约束（"告诉我X" = 500令牌对"50个词汇总" = 60）',
                             '每次调用都有长系统提示（500令牌 × 100次调用 = 50k浪费令牌）',
-                            '未按比例缩小的高分辨率图像（每张500–2.000令牌）',
+                            '未缩小的高分辨率图像（Claude上1000×1000约1,300令牌）',
                             '手动测试调用而不是批处理（20个变量成本增加20倍）',
                             '在对话途中切换模型（重新发送所有之前的消息）'
                         ]
@@ -1197,7 +1197,7 @@
                         type: 'numbered',
                         h2: '5步降低AI API费用',
                         items: [
-                            '<strong>将模型与任务复杂性匹配：</strong>对简单任务使用GPT-5.6 mini或Claude Haiku',
+                            '<strong>将模型与任务复杂性匹配：</strong>对简单任务使用GPT-6 Luna或Claude Haiku',
                             '<strong>每5轮汇总对话历史：</strong>防止每次调用完整重新计费',
                             '<strong>明确限制输出长度：</strong>"用3个要点回答"防止详细的令牌密集型响应',
                             '<strong>将系统提示修剪至必需：</strong>删除填充词；每个词都在每次API调用时重新计费',
@@ -1210,7 +1210,7 @@
                         faqs: [
                             {
                                 q: '典型文章或报告的令牌数是多少?',
-                                a: '1.000字文章 ≈ 1.200–1.500令牌。10页PDF ≈ 4.000–6.000令牌。单个图像 ≈ 500–2.000令牌。'
+                                a: '1,000词文章 ≈ 1,300令牌。10页PDF在Claude上 ≈ 15,000–30,000令牌。1000×1000图片 ≈ 1,300令牌。'
                             },
                             {
                                 q: '为什么我的账单高于预期?',
@@ -1218,7 +1218,7 @@
                             },
                             {
                                 q: '我能缓存系统提示吗?',
-                                a: '是的。OpenAI和Anthropic提供提示缓存 — 90%折扣（OpenAI）或10%折扣（Anthropic）缓存令牌。检查API文档的缓存标头。'
+                                a: '是的。缓存输入便宜得多：GPT-6.2 Sol每百万令牌由$2.00降为$0.10，Claude Opus 5.5由$4.00降为$0.20。写入缓存可能另收费。'
                             }
                         ]
                     },
@@ -1230,13 +1230,13 @@
                             '<strong>后端LLM始终可见：</strong>优化您的提示并运行Quorum共识分析',
                             '<strong>多模型比较：</strong>在25+个模型上以不同设置发送一个提示',
                             '<strong>成本可见性：</strong>查看每次调用的确切令牌数（后端和前端）',
-                            '<strong>测试结果：</strong>20个相同研究提示在GPT-5.6对mini：17/20质量匹配，43倍成本降低'
+                            '<strong>测试结果：</strong>20个相同研究提示在GPT-6.2 Sol对mini：17/20质量匹配，43倍成本降低'
                         ]
                     },
                     {
                         type: 'cta',
                         h2: '准备好控制您的AI成本?',
-                        body: '优化令牌使用，比较模型，降低支出30–50倍。',
+                        body: '优化令牌使用，比较模型，控制支出。',
                         cta: '免费开始',
                         href: 'https://www.promptquorum.com'
                     }

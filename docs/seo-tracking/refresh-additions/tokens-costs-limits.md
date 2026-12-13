@@ -1,0 +1,990 @@
+
+## 2026-12-13 (vs origin/main)
+- Input and output token costs for major AI models, list prices as of 2026-12-13
+- Input: $4.00/1M tokens. Output: $20.00/1M tokens.
+- Use GPT-6 Luna or Gemini 3.5 Flash-Lite — 4–20× cheaper per token than GPT-6.2 Sol. Claude Haiku 5.5 is 20× cheaper. Test accuracy on your own examples.
+- **A token is the smallest unit of text an AI model processes, approximately 3–4 characters or ¾ of an English word.** In English text, "ChatGPT" counts as 2 tokens, and "Hello, how are you?" is roughly 5–6 tokens. Other languages often need more tokens for the same content, and each model tokenizes 
+- You pay separately for input tokens and output tokens — output tokens typically cost 5–8× more. So long verbose outputs are where costs spike.
+- **Attached files or images:** The cost depends on size. Anthropic documents about 1,300 tokens for a 1,000×1,000 px image (up to about 4,800 for large images on its newest models) and typically 1,500–3,000 tokens per PDF page.
+- **Model output:** The generated response is counted in full at output token rates (usually 5–8× higher than input rates).
+- Prices vary widely with model capability. All figures below are public list prices in USD as of December 13, 2026. In this list, output tokens cost 5–8× more than input tokens, which is where costs add up fastest. The model choice is the biggest cost lever — see [how to pick between GPT-6, Claude, a
+- Gemini 3.8 Flash costs $0.75 / $3.75 until 31 December 2026 and $1.50 / $7.50 from 1 January 2027. Claude Haiku 5.5 costs $0.10 / $0.50 for prompts up to 100,000 tokens and $0.50 / $2.50 above that. The GPT rates apply to requests up to 272,000 input tokens. Gemini 4 Argon is deprecated: from 15 Dec
+- Check current rates: [OpenAI pricing](https://developers.openai.com/api/docs/pricing) · [Anthropic pricing](https://platform.claude.com/docs/en/about-claude/pricing) · [Google pricing](https://aistudio.google.com/docs/pricing)
+- **Three things change the bill beyond the list price.** Prompt caching: repeated input read from cache is much cheaper (GPT-6.2 Sol $0.10, Claude Opus 5.5 $0.20 per 1M tokens), while writing to the cache can cost extra. Batch processing: OpenAI and Anthropic list these models at half price for batch
+- Google [Gemini 4 Carbon](https://gemini.google.com)
+- Anthropic [Claude Sonnet 5.5](https://www.anthropic.com/claude)
+- OpenAI [GPT-6.3 Astra](https://developers.openai.com/api/docs/pricing)
+- **Published examples:** OpenAI lists 5,000 requests and 1,000,000 tokens per minute for GPT Sol models on its Build tier. Anthropic lists 4,000 requests, 2,000,000 input tokens and 400,000 output tokens per minute for Claude Opus 5.5 on its Start tier. Google shows your Gemini limits in AI Studio. C
+- **Hardware costs:** The Llama 3.1 8B download in Ollama is 4.9 GB and fits a GPU with about 8 GB of VRAM; the 70B download is 43 GB. GPU memory is the limiting factor.
+- **Latency trade-off:** Local speed depends on model size and your hardware; cloud speed depends on the network and provider load. Measure both with your own prompts.
+- **EU / GDPR** If your prompts contain personal data and you send them to a cloud AI API, GDPR rules on processors (Article 28, data processing agreement) and, for transfers outside the EU, on international transfers can apply. That work is part of the cost of an API call and does not appear in price
+- With a local model via Ollama, prompts are processed on your own hardware, so no AI provider receives them. Your other GDPR duties still apply. At high volume, local inference can be economically competitive despite the hardware cost.
+- German organizations that work with BSI IT-Grundschutz can use API token logs when documenting data flows. Whether that is sufficient depends on your own assessment.
+- **Japan** Japanese text is often split into more tokens than English text with the same meaning, but the difference depends on the model\'s tokenizer. Count your own Japanese samples with each model, including local models such as Qwen3, before you budget.
+- **China** China\'s Data Security Law (数据安全法) and related rules can restrict sending business data abroad, so get legal advice before using a foreign cloud API. Local inference, for example with Qwen3 (Alibaba), keeps the data on your own servers.
+- **"Long research task (5–10 turns)":** Use Claude Opus 5.5. After every 5 turns, replace the history with a summary. Example: 20,000 input and 4,000 output tokens on Opus 5.5 cost about $0.16.
+- **"Comparing outputs across models":** Send one prompt to GPT-6.2 Sol, Claude Opus 5.5 and GPT-6 Luna, compare quality and cost, and pick the cheapest model that meets your bar. With 500 input and 500 output tokens per model, this costs under $0.02.
+- **Forgetting image tokens:** A 1,000×1,000 px image is about 1,300 tokens on Claude, and large images can reach about 4,800. Downscale images or crop to the relevant region before uploading.
+- **Testing many variations at full price:** 20 variations cost about 20× one call. Test on a small sample, and use a batch API (half price at OpenAI and Anthropic) when results can wait.
+- **Switching models mid-conversation:** Each API call resends the history, and a new model cannot use the old model\'s prompt cache, so the first call after a switch pays the uncached rate.
+- A token is the smallest unit of text an AI model processes — approximately 3–4 characters or ¾ of an English word. "ChatGPT" counts as 2 tokens. You are billed for every input token and every output token, with output tokens typically costing 5–8× more than input tokens.
+- Rate limits cap requests per minute (RPM) and tokens per minute (TPM); they differ by provider, model and tier. Examples: OpenAI lists 5,000 RPM and 1,000,000 TPM for GPT Sol models on its Build tier; Anthropic lists 4,000 RPM and 2,000,000 input TPM for Claude Opus 5.5 on its Start tier. To stay be
+- A 1,000-word article is roughly 1,300 tokens in English. Anthropic documents 1,500–3,000 tokens per PDF page, so a 10-page PDF can reach 15,000–30,000 tokens there. A 1,000×1,000 px image is about 1,300 tokens on Claude. Other providers count differently.
+- There is no fixed number. As a rule of thumb for English, a short question is under 30 tokens, a paragraph about 100 and a prompt with examples a few hundred. System prompt, chat history and attached documents come on top and can reach thousands. The API response reports the exact count.
+- 3,000 tokens is roughly 2,250 English words, about four to five pages. In a prompt this usually means a long system prompt, conversation history or an attached document.
+- A 1,000-word prompt is roughly 1,300 tokens in English. Other languages often need more. The exact number depends on the words used and on the model\'s tokenizer.
+- Yes, if the prompt is reused often. Trimming 500 tokens to 300 saves $0.0004 per call on GPT-6.2 Sol, or $146 a year at 1,000 calls per day. Output limits and model choice matter more: GPT-6 Luna costs 20× less per token than GPT-6.2 Sol.
+- How much does one AI token cost?
+- APIs price tokens per million. At $2.00 per 1M input tokens (GPT-6.2 Sol), 1,000 tokens cost $0.002. At $0.10 (GPT-6 Luna), 1,000 tokens cost $0.0001. Output tokens cost more.
+- Do longer prompts use more tokens and cost more?
+- Yes. Input is billed per token, so a prompt twice as long costs about twice as much in input, on every call. Phrasing matters too: filler and repeated context add tokens. The length of the reply often matters even more, because output costs more per token.
+- What does a limit of 6,000 tokens per minute mean?
+- Your account can push about 6,000 tokens per minute through that model. Two requests of 3,000 tokens use it up, and further calls get an error (HTTP 429) until capacity returns. Shorten prompts, set a realistic maximum output length and spread requests out.
+- Do different models count tokens differently?
+- Yes. Each model family has its own tokenizer. Anthropic states that Claude 4.7 and later models produce about 30% more tokens for the same text than earlier Claude models. Compare cost per completed task, not only price per token.
+- Which AI model has the lowest price per token?
+- Of the models in the table above, GPT-6 Luna and Claude Haiku 5.5 (prompts up to 100,000 tokens) have the lowest list price: $0.10 input and $0.50 output per 1M tokens. Local models have no per-token fee but need hardware and power. PromptQuorum has not tested which model needs the fewest tokens for
+- How should I price an AI product when token cost per request is unpredictable?
+- Billing per token follows your API cost closely. Billing per request or per result is easier for customers but leaves the variation with you. Measure usage on real requests, price from a high percentile instead of the average, cap output length and set usage limits. There is no standard margin on to
+- What is ChatGPT\'s token limit?
+- OpenAI\'s [pricing page](https://chatgpt.com/pricing) lists context windows by plan: Instant models have 27K tokens on Free, 54K on Go and Plus and 128K on Pro; reasoning models have 256K on Go and Plus and 400K on Pro. Part of the window is reserved for system instructions. In the API, GPT-6.2 Sol 
+- [OpenAI API pricing](https://developers.openai.com/api/docs/pricing)
+- [Anthropic Claude pricing](https://platform.claude.com/docs/en/about-claude/pricing)
+- [Google Gemini API pricing](https://aistudio.google.com/docs/pricing)
+- [OpenAI rate limits](https://developers.openai.com/api/docs/guides/rate-limits)
+- [Anthropic rate limits](https://platform.claude.com/docs/en/api/rate-limits)
+- [Anthropic: image token cost](https://platform.claude.com/docs/en/build-with-claude/vision)
+- [Anthropic: PDF token cost](https://platform.claude.com/docs/en/build-with-claude/pdf-support)
+- [ChatGPT plans and context windows](https://chatgpt.com/pricing)
+- [Llama 3.1 in the Ollama library](https://ollama.com/library/llama3.1)
+- Nutzen Sie GPT-6 Luna oder Gemini 3.5 Flash-Lite – pro Token 4- bis 20-mal günstiger als GPT-6.2 Sol. Claude Haiku 5.5 ist 20-mal günstiger. Prüfen Sie die Genauigkeit an eigenen Beispielen.
+- **Ein Token ist die kleinste Texteinheit, die ein KI-Modell verarbeitet — etwa 3–4 Zeichen oder ¾ eines englischen Wortes.** Im Englischen zählt „ChatGPT" als 2 Tokens, und „Hallo, wie geht es dir?" sind etwa 5–6 Tokens. Andere Sprachen benötigen für denselben Inhalt oft mehr Tokens, und jedes Model
+- Sie zahlen getrennt für Input- und Output-Tokens — Output-Tokens kosten typischerweise 5–8× mehr. Lange ausführliche Ausgaben sind der Ort, wo die Kosten explodieren.
+- **Angehängte Dateien oder Bilder:** Die Kosten hängen von der Größe ab. Anthropic nennt etwa 1.300 Tokens für ein Bild mit 1.000×1.000 px (bei großen Bildern auf den neuesten Modellen bis etwa 4.800) und typischerweise 1.500–3.000 Tokens pro PDF-Seite.
+- **Modellausgabe:** Die generierte Antwort wird vollständig zu Output-Token-Raten gezählt (typischerweise 5–8× höher als Input-Raten).
+- Die Preise hängen stark von der Modellleistung ab. Alle Angaben unten sind öffentliche Listenpreise in US-Dollar, Stand 13. Dezember 2026. In dieser Liste kosten Output-Tokens das 5- bis 8-Fache der Input-Tokens – dort summieren sich die Kosten am schnellsten. Die Modellwahl ist der größte Kostenheb
+- Gemini 3.8 Flash kostet bis zum 31. Dezember 2026 $0,75 / $3,75 und ab dem 1. Januar 2027 $1,50 / $7,50. Claude Haiku 5.5 kostet bei Prompts bis 100.000 Tokens $0,10 / $0,50, darüber $0,50 / $2,50. Die GPT-Preise gelten für Anfragen bis 272.000 Input-Tokens. Gemini 4 Argon ist abgekündigt: Ab dem 15
+- Aktuelle Preise prüfen: [OpenAI-Preise](https://developers.openai.com/api/docs/pricing) · [Anthropic-Preise](https://platform.claude.com/docs/en/about-claude/pricing) · [Google-Preise](https://aistudio.google.com/docs/pricing)
+- **Drei Dinge verändern die Rechnung über den Listenpreis hinaus.** Prompt-Caching: Wiederholter Input aus dem Cache ist viel günstiger (GPT-6.2 Sol $0,10, Claude Opus 5.5 $0,20 pro 1M Tokens), das Schreiben in den Cache kann extra kosten. Batch-Verarbeitung: OpenAI und Anthropic berechnen für diese 
+- Google [Gemini 4 Carbon](https://gemini.google.com)
+- Anthropic [Claude Sonnet 5.5](https://www.anthropic.com/claude)
+- OpenAI [GPT-6.3 Astra](https://developers.openai.com/api/docs/pricing)
+- **Veröffentlichte Beispiele:** OpenAI nennt für GPT-Sol-Modelle in der Stufe Build 5.000 Anfragen und 1.000.000 Tokens pro Minute. Anthropic nennt für Claude Opus 5.5 in der Stufe Start 4.000 Anfragen, 2.000.000 Input- und 400.000 Output-Tokens pro Minute. Google zeigt Ihre Gemini-Limits im AI Studi
+- **Hardware-Kosten:** Der Download von Llama 3.1 8B in Ollama ist 4,9 GB groß und passt auf eine GPU mit etwa 8 GB VRAM; die 70B-Variante umfasst 43 GB. Der GPU-Speicher ist der begrenzende Faktor.
+- **Abwägung bei der Latenz:** Lokal hängt das Tempo von Modellgröße und Hardware ab, in der Cloud von Netzwerk und Auslastung des Anbieters. Messen Sie beides mit Ihren eigenen Prompts.
+- **EU / DSGVO** Enthalten Ihre Prompts personenbezogene Daten und senden Sie diese an eine Cloud-KI-API, können die DSGVO-Regeln zur Auftragsverarbeitung (Artikel 28, Vertrag) und bei Übermittlungen außerhalb der EU die Regeln für Drittlandtransfers greifen. Dieser Aufwand gehört zu den Kosten eines 
+- Mit einem lokalen Modell über Ollama werden die Prompts auf Ihrer eigenen Hardware verarbeitet, sodass kein KI-Anbieter sie erhält. Ihre übrigen DSGVO-Pflichten bleiben bestehen. Bei hohem Volumen kann lokale Inferenz trotz der Hardwarekosten wirtschaftlich konkurrenzfähig sein.
+- Deutsche Organisationen, die mit dem BSI IT-Grundschutz arbeiten, können Token-Protokolle der API bei der Dokumentation von Datenflüssen nutzen. Ob das ausreicht, müssen Sie selbst bewerten.
+- **Japan** Japanischer Text wird oft in mehr Tokens zerlegt als englischer Text gleichen Inhalts; wie groß der Unterschied ist, hängt vom Tokenizer des Modells ab. Zählen Sie vor der Budgetplanung eigene japanische Beispiele mit jedem Modell, auch mit lokalen wie Qwen3.
+- **China** Chinas Datensicherheitsgesetz (数据安全法) und verwandte Regeln können die Übermittlung von Geschäftsdaten ins Ausland einschränken; holen Sie vor der Nutzung einer ausländischen Cloud-API Rechtsrat ein. Lokale Inferenz, etwa mit Qwen3 (Alibaba), belässt die Daten auf Ihren Servern.
+- **„Lange Rechercheaufgabe (5–10 Runden)":** Nutzen Sie Claude Opus 5.5. Ersetzen Sie nach jeweils 5 Runden den Verlauf durch eine Zusammenfassung. Beispiel: 20.000 Input- und 4.000 Output-Tokens kosten auf Opus 5.5 etwa $0,16.
+- **„Ausgaben mehrerer Modelle vergleichen":** Senden Sie einen Prompt an GPT-6.2 Sol, Claude Opus 5.5 und GPT-6 Luna, vergleichen Sie Qualität und Kosten und wählen Sie das günstigste Modell, das Ihren Anspruch erfüllt. Bei je 500 Input- und Output-Tokens kostet das unter $0,02.
+- **Bild-Tokens vergessen:** Ein Bild mit 1.000×1.000 px hat bei Claude etwa 1.300 Tokens, große Bilder bis etwa 4.800. Verkleinern Sie Bilder oder schneiden Sie sie vor dem Hochladen auf den relevanten Ausschnitt zu.
+- **Viele Varianten zum vollen Preis testen:** 20 Varianten kosten etwa das 20-Fache eines Aufrufs. Testen Sie an einer kleinen Stichprobe und nutzen Sie eine Batch-API (bei OpenAI und Anthropic halber Preis), wenn die Ergebnisse warten können.
+- **Modellwechsel mitten im Gespräch:** Jeder API-Aufruf sendet den Verlauf erneut, und ein neues Modell kann den Prompt-Cache des alten nicht nutzen. Der erste Aufruf nach dem Wechsel kostet daher den Preis ohne Cache.
+- Ein Token ist die kleinste Texteinheit, die ein KI-Modell verarbeitet — etwa 3–4 Zeichen oder ¾ eines englischen Wortes. „ChatGPT" zählt als 2 Tokens. Sie werden für jeden Input-Token und jeden Output-Token abgerechnet, wobei Output-Tokens typischerweise 5–8× mehr kosten als Input-Tokens.
+- Rate Limits begrenzen Anfragen pro Minute (RPM) und Tokens pro Minute (TPM); sie unterscheiden sich nach Anbieter, Modell und Stufe. Beispiele: OpenAI nennt für GPT-Sol-Modelle in der Stufe Build 5.000 RPM und 1.000.000 TPM, Anthropic für Claude Opus 5.5 in der Stufe Start 4.000 RPM und 2.000.000 In
+- Ein Artikel mit 1.000 Wörtern hat im Englischen rund 1.300 Tokens. Anthropic nennt 1.500–3.000 Tokens pro PDF-Seite, ein 10-seitiges PDF kann dort also 15.000–30.000 Tokens erreichen. Ein Bild mit 1.000×1.000 px hat bei Claude etwa 1.300 Tokens. Andere Anbieter zählen anders.
+- Eine feste Zahl gibt es nicht. Als Faustregel für Englisch: Eine kurze Frage hat unter 30 Tokens, ein Absatz etwa 100, ein Prompt mit Beispielen einige Hundert. System-Prompt, Chatverlauf und Dokumente kommen hinzu und können Tausende erreichen. Die API-Antwort nennt die genaue Zahl.
+- 3.000 Tokens entsprechen grob 2.250 englischen Wörtern, also etwa vier bis fünf Seiten. In einem Prompt bedeutet das meist einen langen System-Prompt, Gesprächsverlauf oder ein angehängtes Dokument.
+- Ein Prompt mit 1.000 Wörtern hat im Englischen rund 1.300 Tokens. Andere Sprachen brauchen oft mehr. Die genaue Zahl hängt von der Wortwahl und dem Tokenizer des Modells ab.
+- Ja, wenn der Prompt oft wiederverwendet wird. Die Kürzung von 500 auf 300 Tokens spart bei GPT-6.2 Sol $0,0004 pro Aufruf, bei 1.000 Aufrufen täglich $146 im Jahr. Längenbegrenzung der Ausgabe und Modellwahl wirken stärker: GPT-6 Luna kostet pro Token ein Zwanzigstel von GPT-6.2 Sol.
+- Wie viel kostet ein KI-Token?
+- APIs rechnen pro Million Tokens ab. Bei $2,00 pro 1M Input-Tokens (GPT-6.2 Sol) kosten 1.000 Tokens $0,002, bei $0,10 (GPT-6 Luna) $0,0001. Output-Tokens sind teurer.
+- Verbrauchen längere Prompts mehr Tokens und kosten sie mehr?
+- Ja. Input wird pro Token berechnet, ein doppelt so langer Prompt kostet beim Input also etwa doppelt so viel – bei jedem Aufruf. Auch die Formulierung zählt: Füllwörter und wiederholter Kontext erhöhen die Tokenzahl. Die Antwortlänge wiegt oft schwerer, weil Output pro Token teurer ist.
+- Was bedeutet ein Limit von 6.000 Tokens pro Minute?
+- Ihr Konto kann bei diesem Modell rund 6.000 Tokens pro Minute verarbeiten lassen. Zwei Anfragen mit je 3.000 Tokens schöpfen das aus, weitere Aufrufe erhalten einen Fehler (HTTP 429), bis wieder Kapazität frei ist. Kürzen Sie Prompts, setzen Sie eine realistische maximale Ausgabelänge und verteilen 
+- Zählen verschiedene Modelle Tokens unterschiedlich?
+- Ja. Jede Modellfamilie hat ihren eigenen Tokenizer. Laut Anthropic erzeugen Claude 4.7 und neuere Modelle für denselben Text etwa 30 % mehr Tokens als ältere Claude-Modelle. Vergleichen Sie die Kosten pro erledigter Aufgabe, nicht nur den Preis pro Token.
+- Welches KI-Modell hat den niedrigsten Preis pro Token?
+- Von den Modellen in der Tabelle oben haben GPT-6 Luna und Claude Haiku 5.5 (Prompts bis 100.000 Tokens) den niedrigsten Listenpreis: $0,10 Input und $0,50 Output pro 1M Tokens. Lokale Modelle haben keine Token-Gebühr, brauchen aber Hardware und Strom. PromptQuorum hat nicht getestet, welches Modell 
+- Wie bepreise ich ein KI-Produkt, wenn die Token-Kosten pro Anfrage schwanken?
+- Die Abrechnung pro Token folgt Ihren API-Kosten eng. Abrechnung pro Anfrage oder Ergebnis ist für Kunden einfacher, das Schwankungsrisiko bleibt aber bei Ihnen. Messen Sie den Verbrauch echter Anfragen, kalkulieren Sie mit einem hohen Perzentil statt dem Durchschnitt, begrenzen Sie die Ausgabelänge 
+- Wie hoch ist das Token-Limit von ChatGPT?
+- Die [Preisseite](https://chatgpt.com/pricing) von OpenAI nennt Kontextfenster je Tarif: Instant-Modelle 27K Tokens in Free, 54K in Go und Plus, 128K in Pro; Reasoning-Modelle 256K in Go und Plus, 400K in Pro. Ein Teil ist für Systemanweisungen reserviert. In der API hat GPT-6.2 Sol ein Kontextfenste
+- [OpenAI API pricing](https://developers.openai.com/api/docs/pricing)
+- [Anthropic Claude pricing](https://platform.claude.com/docs/en/about-claude/pricing)
+- [Google Gemini API pricing](https://aistudio.google.com/docs/pricing)
+- [OpenAI rate limits](https://developers.openai.com/api/docs/guides/rate-limits)
+- [Anthropic rate limits](https://platform.claude.com/docs/en/api/rate-limits)
+- [Anthropic: image token cost](https://platform.claude.com/docs/en/build-with-claude/vision)
+- [Anthropic: PDF token cost](https://platform.claude.com/docs/en/build-with-claude/pdf-support)
+- [ChatGPT plans and context windows](https://chatgpt.com/pricing)
+- [Llama 3.1 in the Ollama library](https://ollama.com/library/llama3.1)
+- Usa GPT-6 Luna o Gemini 3.5 Flash-Lite: cuestan por token entre 4 y 20 veces menos que GPT-6.2 Sol. Claude Haiku 5.5 cuesta 20 veces menos. Comprueba la precisión con tus propios ejemplos.
+- **Un token es la unidad de texto más pequeña que procesa un modelo de IA, aproximadamente 3–4 caracteres o ¾ de una palabra en inglés.** En texto inglés, "ChatGPT" cuenta como 2 tokens, y "Hello, how are you?" son aproximadamente 5–6 tokens. Otros idiomas suelen necesitar más tokens para el mismo co
+- Pagas por separado los tokens de input y de output — los tokens de output cuestan típicamente 5–8× más.
+- **Archivos o imágenes adjuntos:** el coste depende del tamaño. Anthropic documenta unos 1.300 tokens para una imagen de 1.000×1.000 px (hasta unos 4.800 para imágenes grandes en sus modelos más nuevos) y normalmente 1.500–3.000 tokens por página de PDF.
+- **Output del modelo:** La respuesta generada se cuenta íntegramente a tasas de tokens de output (generalmente 5–8× más altas que las tasas de input).
+- Los precios varían mucho según la capacidad del modelo. Todas las cifras son precios de lista públicos en dólares a 13 de diciembre de 2026. En esta lista, los tokens de salida cuestan de 5 a 8 veces más que los de entrada, y ahí es donde el coste se acumula antes. La elección del modelo es la palan
+- Gemini 3.8 Flash cuesta $0.75 / $3.75 hasta el 31 de diciembre de 2026 y $1.50 / $7.50 desde el 1 de enero de 2027. Claude Haiku 5.5 cuesta $0.10 / $0.50 con prompts de hasta 100.000 tokens y $0.50 / $2.50 por encima. Las tarifas de GPT se aplican a peticiones de hasta 272.000 tokens de entrada. Gem
+- Consulta las tarifas actuales: [precios de OpenAI](https://developers.openai.com/api/docs/pricing) · [precios de Anthropic](https://platform.claude.com/docs/en/about-claude/pricing) · [precios de Google](https://aistudio.google.com/docs/pricing)
+- **Tres cosas cambian la factura más allá del precio de lista.** Caché de prompts: la entrada repetida leída de la caché es mucho más barata (GPT-6.2 Sol $0.10, Claude Opus 5.5 $0.20 por 1M de tokens), aunque escribir en la caché puede costar extra. Procesamiento por lotes: OpenAI y Anthropic cobran 
+- Google [Gemini 4 Carbon](https://gemini.google.com)
+- Anthropic [Claude Sonnet 5.5](https://www.anthropic.com/claude)
+- OpenAI [GPT-6.3 Astra](https://developers.openai.com/api/docs/pricing)
+- **Ejemplos publicados:** OpenAI indica 5.000 peticiones y 1.000.000 de tokens por minuto para los modelos GPT Sol en el nivel Build. Anthropic indica 4.000 peticiones, 2.000.000 de tokens de entrada y 400.000 de salida por minuto para Claude Opus 5.5 en el nivel Start. Google muestra tus límites de 
+- **Costes de hardware:** la descarga de Llama 3.1 8B en Ollama ocupa 4,9 GB y cabe en una GPU con unos 8 GB de VRAM; la de 70B ocupa 43 GB. La memoria de la GPU es el factor limitante.
+- **Latencia:** en local, la velocidad depende del tamaño del modelo y de tu hardware; en la nube, de la red y la carga del proveedor. Mide ambas con tus propios prompts.
+- **UE / RGPD** Si tus prompts contienen datos personales y los envías a una API de IA en la nube, pueden aplicarse las reglas del RGPD sobre encargados del tratamiento (artículo 28, contrato) y, si salen de la UE, las de transferencias internacionales. Ese trabajo forma parte del coste de cada llamad
+- Con un modelo local mediante Ollama, los prompts se procesan en tu propio hardware, así que ningún proveedor de IA los recibe. Tus demás obligaciones del RGPD siguen vigentes. Con mucho volumen, la inferencia local puede ser económicamente competitiva pese al coste del hardware.
+- Las organizaciones alemanas que trabajan con BSI IT-Grundschutz pueden usar los registros de tokens de la API al documentar flujos de datos. Que baste o no depende de tu propia evaluación.
+- **Japón** El texto japonés suele dividirse en más tokens que el texto inglés con el mismo significado, pero la diferencia depende del tokenizador del modelo. Antes de presupuestar, cuenta tus propios ejemplos en japonés con cada modelo, incluidos los locales como Qwen3.
+- **China** La Ley de Seguridad de Datos de China (数据安全法) y normas relacionadas pueden restringir el envío de datos empresariales al extranjero; pide asesoramiento legal antes de usar una API en la nube extranjera. La inferencia local, por ejemplo con Qwen3 (Alibaba), mantiene los datos en tus servido
+- **"Investigación larga (5–10 turnos)":** usa Claude Opus 5.5. Cada 5 turnos, sustituye el historial por un resumen. Ejemplo: 20.000 tokens de entrada y 4.000 de salida en Opus 5.5 cuestan unos $0.16.
+- **"Comparar respuestas entre modelos":** envía un prompt a GPT-6.2 Sol, Claude Opus 5.5 y GPT-6 Luna, compara calidad y coste y elige el más barato que cumpla tu nivel. Con 500 tokens de entrada y 500 de salida por modelo cuesta menos de $0.02.
+- **Olvidar los tokens de imagen:** una imagen de 1.000×1.000 px son unos 1.300 tokens en Claude, y las grandes pueden llegar a unos 4.800. Reduce o recorta las imágenes antes de subirlas.
+- **Probar muchas variantes a precio completo:** 20 variantes cuestan unas 20 veces una llamada. Prueba con una muestra pequeña y usa una API por lotes (mitad de precio en OpenAI y Anthropic) cuando los resultados puedan esperar.
+- **Cambiar de modelo en mitad de la conversación:** cada llamada vuelve a enviar el historial y el modelo nuevo no puede usar la caché del anterior, así que la primera llamada tras el cambio paga la tarifa sin caché.
+- Un token es la unidad de texto más pequeña que procesa un modelo de IA — aproximadamente 3–4 caracteres o ¾ de una palabra en inglés. "ChatGPT" cuenta como 2 tokens. Se te cobra por cada token de entrada y cada token de salida, y los tokens de salida suelen costar 5–8× más que los de entrada.
+- Los límites de tasa fijan peticiones por minuto (RPM) y tokens por minuto (TPM) y varían según proveedor, modelo y nivel. Ejemplos: OpenAI indica 5.000 RPM y 1.000.000 TPM para los modelos GPT Sol en el nivel Build; Anthropic, 4.000 RPM y 2.000.000 TPM de entrada para Claude Opus 5.5 en el nivel Sta
+- Un artículo de 1.000 palabras son unos 1.300 tokens en inglés. Anthropic documenta 1.500–3.000 tokens por página de PDF, así que un PDF de 10 páginas puede llegar a 15.000–30.000 tokens. Una imagen de 1.000×1.000 px son unos 1.300 tokens en Claude. Otros proveedores cuentan de otra forma.
+- No hay una cifra fija. Como regla orientativa en inglés, una pregunta corta tiene menos de 30 tokens, un párrafo unos 100 y un prompt con ejemplos unos cientos. El prompt de sistema, el historial y los documentos se suman y pueden llegar a miles. La respuesta de la API da el recuento exacto.
+- 3.000 tokens son aproximadamente 2.250 palabras en inglés, unas cuatro o cinco páginas. En un prompt suele significar un prompt de sistema largo, historial o un documento adjunto.
+- Un prompt de 1.000 palabras son aproximadamente 1.300 tokens en inglés. Otros idiomas suelen necesitar más. La cifra exacta depende de las palabras usadas y del tokenizador del modelo.
+- Sí, si el prompt se reutiliza a menudo. Recortar de 500 a 300 tokens ahorra $0.0004 por llamada en GPT-6.2 Sol, o $146 al año con 1.000 llamadas diarias. Limitar la salida y elegir bien el modelo pesan más: GPT-6 Luna cuesta por token 20 veces menos que GPT-6.2 Sol.
+- ¿Cuánto cuesta un token de IA?
+- Las API cobran por millón de tokens. A $2.00 por 1M de tokens de entrada (GPT-6.2 Sol), 1.000 tokens cuestan $0.002; a $0.10 (GPT-6 Luna), $0.0001. Los tokens de salida son más caros.
+- ¿Los prompts más largos usan más tokens y cuestan más?
+- Sí. La entrada se cobra por token, así que un prompt el doble de largo cuesta aproximadamente el doble en entrada, en cada llamada. La redacción también cuenta: el relleno y el contexto repetido suman tokens. La longitud de la respuesta suele pesar más, porque la salida es más cara por token.
+- ¿Qué significa un límite de 6.000 tokens por minuto?
+- Tu cuenta puede procesar unos 6.000 tokens por minuto con ese modelo. Dos peticiones de 3.000 tokens lo agotan y las siguientes reciben un error (HTTP 429) hasta que haya capacidad. Acorta los prompts, fija una longitud máxima de salida realista y espacia las peticiones.
+- ¿Cuentan los tokens igual todos los modelos?
+- No. Cada familia de modelos tiene su tokenizador. Anthropic indica que Claude 4.7 y posteriores producen alrededor de un 30 % más de tokens para el mismo texto que los Claude anteriores. Compara el coste por tarea completada, no solo el precio por token.
+- ¿Cuál es la IA que gasta menos y cuesta menos por token?
+- De los modelos de la tabla, GPT-6 Luna y Claude Haiku 5.5 (prompts de hasta 100.000 tokens) tienen el precio de lista más bajo: $0.10 de entrada y $0.50 de salida por 1M de tokens. Los modelos locales no cobran por token, pero requieren hardware y electricidad. PromptQuorum no ha probado qué modelo 
+- ¿Cómo pongo precio a un producto de IA si el coste en tokens por petición es impredecible?
+- Cobrar por token sigue de cerca tu coste de API. Cobrar por petición o por resultado es más fácil para el cliente, pero la variación la asumes tú. Mide el consumo de peticiones reales, calcula con un percentil alto en vez de la media, limita la salida y fija límites de uso. No existe un margen están
+- ¿Cuál es el límite de tokens de ChatGPT?
+- La [página de precios](https://chatgpt.com/pricing) de OpenAI indica ventanas de contexto por plan: modelos Instant, 27K tokens en Free, 54K en Go y Plus y 128K en Pro; modelos de razonamiento, 256K en Go y Plus y 400K en Pro. Una parte se reserva para instrucciones del sistema. En la API, GPT-6.2 S
+- [OpenAI API pricing](https://developers.openai.com/api/docs/pricing)
+- [Anthropic Claude pricing](https://platform.claude.com/docs/en/about-claude/pricing)
+- [Google Gemini API pricing](https://aistudio.google.com/docs/pricing)
+- [OpenAI rate limits](https://developers.openai.com/api/docs/guides/rate-limits)
+- [Anthropic rate limits](https://platform.claude.com/docs/en/api/rate-limits)
+- [Anthropic: image token cost](https://platform.claude.com/docs/en/build-with-claude/vision)
+- [Anthropic: PDF token cost](https://platform.claude.com/docs/en/build-with-claude/pdf-support)
+- [ChatGPT plans and context windows](https://chatgpt.com/pricing)
+- [Llama 3.1 in the Ollama library](https://ollama.com/library/llama3.1)
+- استخدم GPT-6 Luna أو Gemini 3.5 Flash-Lite — سعر الرمز أرخص من GPT-6.2 Sol بمقدار 4–20 ضعفًا. وClaude Haiku 5.5 أرخص بعشرين ضعفًا. تحقق من الدقة بأمثلتك الخاصة.
+- **الرمز هو أصغر وحدة نصية يعالجها نموذج الذكاء الاصطناعي — نحو 3–4 أحرف أو ¾ من كلمة إنجليزية.** في النص الإنجليزي، تُعدّ "ChatGPT" رمزَين، و"Hello, how are you?" نحو 5–6 رموز. كثيرًا ما تحتاج اللغات الأخرى إلى رموز أكثر للمحتوى نفسه، ويقسّم كل نموذج النص بطريقته. يُحتسب عليك كل رمز في طلبك (مدخلات)
+- تدفع بشكل منفصل لرموز المدخلات والمخرجات — رموز المخرجات تكلف عادةً 5–8 أضعاف أكثر.
+- **الملفات أو الصور المرفقة:** تعتمد التكلفة على الحجم. توثّق Anthropic نحو 1,300 رمز لصورة بحجم 1,000×1,000 بكسل (وحتى نحو 4,800 للصور الكبيرة في أحدث نماذجها)، وعادةً 1,500–3,000 رمز لكل صفحة PDF.
+- **مخرجات النموذج:** الإجابة المُنتجة تُعدّ كاملةً بمعدلات رموز المخرجات (عادةً 5–8 أضعاف أعلى من معدلات المدخلات).
+- تختلف الأسعار كثيرًا حسب قدرة النموذج. جميع الأرقام أدناه أسعار معلنة بالدولار حتى 13 ديسمبر 2026. في هذه القائمة تكلف رموز المخرجات من 5 إلى 8 أضعاف رموز المدخلات، وهنا تتراكم التكلفة أسرع. اختيار النموذج هو أكبر وسيلة للتحكم في التكلفة — راجع [كيف تختار بين GPT-6 وClaude وGemini](/ar/prompt-engine
+- تبلغ تكلفة Gemini 3.8 Flash $0.75 / $3.75 حتى 31 ديسمبر 2026 و$1.50 / $7.50 من 1 يناير 2027. وتكلفة Claude Haiku 5.5 هي $0.10 / $0.50 للأوامر حتى 100,000 رمز و$0.50 / $2.50 فوق ذلك. تسري أسعار GPT على الطلبات حتى 272,000 رمز إدخال. أُوقف دعم Gemini 4 Argon: اعتبارًا من 15 ديسمبر 2026 تحوّل Google طل
+- تحقق من الأسعار الحالية: [أسعار OpenAI](https://developers.openai.com/api/docs/pricing) · [أسعار Anthropic](https://platform.claude.com/docs/en/about-claude/pricing) · [أسعار Google](https://aistudio.google.com/docs/pricing)
+- **ثلاثة أمور تغيّر الفاتورة إلى جانب السعر المعلن.** التخزين المؤقت للأوامر: المدخلات المتكررة المقروءة من الذاكرة المؤقتة أرخص كثيرًا (GPT-6.2 Sol ‏$0.10 وClaude Opus 5.5 ‏$0.20 لكل مليون رمز)، وقد تكون للكتابة فيها تكلفة إضافية. المعالجة على دفعات: تحتسب OpenAI وAnthropic نصف السعر لهذه النماذج. ا
+- Google [Gemini 4 Carbon](https://gemini.google.com)
+- Anthropic [Claude Sonnet 5.5](https://www.anthropic.com/claude)
+- OpenAI [GPT-6.3 Astra](https://developers.openai.com/api/docs/pricing)
+- **أمثلة منشورة:** تذكر OpenAI ‏5,000 طلب و1,000,000 رمز في الدقيقة لنماذج GPT Sol في مستوى Build. وتذكر Anthropic ‏4,000 طلب و2,000,000 رمز إدخال و400,000 رمز إخراج في الدقيقة لـ Claude Opus 5.5 في مستوى Start. وتعرض Google حدود Gemini الخاصة بك في AI Studio. راجع صفحة حسابك لأن الحدود تختلف حسب الن
+- **تكاليف العتاد:** حجم تنزيل Llama 3.1 8B في Ollama هو 4.9 GB ويتسع له معالج رسومي بذاكرة VRAM نحو 8 GB؛ وحجم إصدار 70B هو 43 GB. ذاكرة المعالج الرسومي هي العامل المحدِّد.
+- **زمن الاستجابة:** تعتمد السرعة محليًا على حجم النموذج وعتادك، وفي السحابة على الشبكة وحمل المزود. قِس الاثنين بأوامرك الخاصة.
+- **الاتحاد الأوروبي / GDPR** إذا احتوت أوامرك على بيانات شخصية وأرسلتها إلى API ذكاء اصطناعي سحابية، فقد تنطبق قواعد GDPR الخاصة بمعالج البيانات (المادة 28، اتفاقية معالجة)، وعند النقل خارج الاتحاد قواعد النقل الدولي. هذا العمل جزء من تكلفة كل استدعاء ولا يظهر في جداول الأسعار.
+- مع نموذج محلي عبر Ollama تُعالَج الأوامر على عتادك الخاص، فلا يستلمها أي مزود ذكاء اصطناعي. وتبقى التزاماتك الأخرى بموجب GDPR سارية. ومع الحجم الكبير قد يكون الاستدلال المحلي مجديًا اقتصاديًا رغم تكلفة العتاد.
+- يمكن للمؤسسات الألمانية التي تعمل وفق BSI IT-Grundschutz استخدام سجلات رموز API عند توثيق تدفقات البيانات. ويعود تقدير كفايتها إلى تقييمكم.
+- **اليابان** كثيرًا ما يُقسَّم النص الياباني إلى رموز أكثر من النص الإنجليزي المماثل في المعنى، لكن الفرق يعتمد على أداة الترميز في النموذج. قبل وضع الميزانية، احسب عيناتك اليابانية في كل نموذج، ومنها النماذج المحلية مثل Qwen3.
+- **الصين** قد يقيّد قانون أمن البيانات الصيني (数据安全法) والقواعد المرتبطة به إرسال بيانات الأعمال إلى الخارج، فاستشر مختصًا قانونيًا قبل استخدام API سحابية أجنبية. الاستدلال المحلي، مثلًا باستخدام Qwen3 (علي بابا)، يُبقي البيانات على خوادمك.
+- **"مهمة بحث طويلة (5–10 جولات)":** استخدم Claude Opus 5.5 واستبدل السجل بملخص كل 5 جولات. مثال: 20,000 رمز إدخال و4,000 رمز إخراج على Opus 5.5 تكلف نحو $0.16.
+- **"مقارنة مخرجات النماذج":** أرسل الأمر نفسه إلى GPT-6.2 Sol وClaude Opus 5.5 وGPT-6 Luna، وقارن الجودة والتكلفة واختر الأرخص الذي يحقق معيارك. مع 500 رمز إدخال و500 إخراج لكل نموذج تكون التكلفة أقل من $0.02.
+- **نسيان رموز الصور:** صورة بحجم 1,000×1,000 بكسل تعادل نحو 1,300 رمز في Claude، وقد تبلغ الصور الكبيرة نحو 4,800. صغّر الصور أو اقتصّها قبل رفعها.
+- **اختبار صيغ كثيرة بالسعر الكامل:** 20 صيغة تكلف نحو 20 ضعف استدعاء واحد. اختبر على عينة صغيرة، واستخدم API الدفعات (نصف السعر لدى OpenAI وAnthropic) عندما يمكن للنتائج الانتظار.
+- **تبديل النموذج في منتصف المحادثة:** كل استدعاء يعيد إرسال السجل، ولا يستطيع النموذج الجديد استخدام الذاكرة المؤقتة للسابق، فيُحتسب أول استدعاء بعد التبديل بالسعر غير المخزّن.
+- الرمز هو أصغر وحدة نصية يعالجها نموذج الذكاء الاصطناعي — نحو 3–4 أحرف أو ¾ من كلمة إنجليزية. تُعدّ "ChatGPT" رمزَين. يُحتسب عليك كل رمز مدخل وكل رمز مخرج، وعادةً ما تكلف رموز المخرجات 5–8 أضعاف رموز المدخلات.
+- حدود المعدل تقيّد الطلبات في الدقيقة (RPM) والرموز في الدقيقة (TPM)، وتختلف حسب المزود والنموذج والمستوى. أمثلة: تذكر OpenAI ‏5,000 RPM و1,000,000 TPM لنماذج GPT Sol في مستوى Build، وتذكر Anthropic ‏4,000 RPM و2,000,000 TPM إدخال لـ Claude Opus 5.5 في مستوى Start. وزّع الطلبات، وأرسل غير العاجل على 
+- مقال إنجليزي من 1,000 كلمة يعادل نحو 1,300 رمز. توثّق Anthropic ‏1,500–3,000 رمز لكل صفحة PDF، فقد يبلغ ملف من 10 صفحات 15,000–30,000 رمز. وصورة 1,000×1,000 بكسل نحو 1,300 رمز في Claude. ويختلف العد لدى المزودين الآخرين.
+- لا يوجد رقم ثابت. تقديرًا للإنجليزية: السؤال القصير أقل من 30 رمزًا، والفقرة نحو 100، والأمر المتضمن أمثلة بضع مئات. ويضاف إليها أمر النظام وسجل المحادثة والمستندات وقد تبلغ الآلاف. وتبيّن استجابة API العدد الدقيق.
+- 3,000 رمز تعادل نحو 2,250 كلمة إنجليزية، أي أربع إلى خمس صفحات. ويعني ذلك في الأمر عادةً أمر نظام طويلًا أو سجل محادثة أو مستندًا مرفقًا.
+- أمر من 1,000 كلمة يعادل نحو 1,300 رمز بالإنجليزية. وكثيرًا ما تحتاج اللغات الأخرى إلى أكثر. يعتمد العدد الدقيق على الكلمات وأداة الترميز في النموذج.
+- نعم إذا كان الأمر يُعاد استخدامه كثيرًا. تقليصه من 500 إلى 300 رمز يوفر $0.0004 لكل استدعاء على GPT-6.2 Sol، أي $146 سنويًا عند 1,000 استدعاء يوميًا. وتحديد طول المخرجات واختيار النموذج أكبر أثرًا: سعر الرمز في GPT-6 Luna يساوي جزءًا من عشرين من GPT-6.2 Sol.
+- كم يكلف رمز الذكاء الاصطناعي الواحد؟
+- تُسعَّر واجهات API لكل مليون رمز. بسعر $2.00 لكل مليون رمز إدخال (GPT-6.2 Sol) تكلف 1,000 رمز $0.002، وبسعر $0.10 (GPT-6 Luna) تكلف $0.0001. ورموز المخرجات أغلى.
+- هل تستهلك الأوامر الأطول رموزًا أكثر وتكلف أكثر؟
+- نعم. تُحتسب المدخلات لكل رمز، فالأمر الأطول بمرتين يكلف نحو ضعف تكلفة الإدخال في كل استدعاء. وتؤثر الصياغة أيضًا: الحشو والسياق المكرر يزيدان الرموز. وكثيرًا ما يكون طول الرد أكثر تأثيرًا لأن رمز المخرجات أغلى.
+- ماذا يعني حد 6,000 رمز في الدقيقة؟
+- يمكن لحسابك معالجة نحو 6,000 رمز في الدقيقة على ذلك النموذج. طلبان بحجم 3,000 رمز يستنفدانه، وتتلقى الاستدعاءات التالية خطأ (HTTP 429) حتى تعود السعة. قصّر الأوامر، وحدد حدًا واقعيًا لطول المخرجات، ووزّع الطلبات.
+- هل تعدّ النماذج المختلفة الرموز بطرق مختلفة؟
+- نعم. لكل عائلة نماذج أداة ترميز خاصة. تذكر Anthropic أن Claude 4.7 وما بعده ينتج نحو 30% رموزًا أكثر للنص نفسه مقارنة بإصدارات Claude السابقة. قارن تكلفة المهمة المنجزة، لا سعر الرمز وحده.
+- ما نموذج الذكاء الاصطناعي الأقل سعرًا للرمز؟
+- من بين نماذج الجدول، يملك GPT-6 Luna وClaude Haiku 5.5 (للأوامر حتى 100,000 رمز) أدنى سعر معلن: $0.10 للإدخال و$0.50 للإخراج لكل مليون رمز. النماذج المحلية بلا رسوم للرمز لكنها تحتاج عتادًا وكهرباء. لم يختبر PromptQuorum أي نموذج يحتاج أقل عدد من الرموز لمهمتك.
+- كيف أسعّر منتج ذكاء اصطناعي إذا كانت تكلفة الرموز لكل طلب غير متوقعة؟
+- الفوترة بالرمز تتبع تكلفة API عن قرب. أما الفوترة بالطلب أو بالنتيجة فأسهل على العميل لكن التقلب يقع عليك. قِس استهلاك طلبات حقيقية، وسعّر على أساس مئين مرتفع لا المتوسط، وحدد طول المخرجات وحدود الاستخدام. لا يوجد هامش ربح قياسي على تكلفة الرموز.
+- تعرض [صفحة الأسعار](https://chatgpt.com/pricing) لدى OpenAI نوافذ السياق حسب الخطة: نماذج Instant بحجم 27K رمز في Free و54K في Go وPlus و128K في Pro؛ ونماذج الاستدلال 256K في Go وPlus و400K في Pro. ويُحجز جزء لتعليمات النظام. وفي API تبلغ نافذة GPT-6.2 Sol ‏1,050,000 رمز.
+- [OpenAI API pricing](https://developers.openai.com/api/docs/pricing)
+- [Anthropic Claude pricing](https://platform.claude.com/docs/en/about-claude/pricing)
+- [Google Gemini API pricing](https://aistudio.google.com/docs/pricing)
+- [OpenAI rate limits](https://developers.openai.com/api/docs/guides/rate-limits)
+- [Anthropic rate limits](https://platform.claude.com/docs/en/api/rate-limits)
+- [Anthropic: image token cost](https://platform.claude.com/docs/en/build-with-claude/vision)
+- [Anthropic: PDF token cost](https://platform.claude.com/docs/en/build-with-claude/pdf-support)
+- [ChatGPT plans and context windows](https://chatgpt.com/pricing)
+- [Llama 3.1 in the Ollama library](https://ollama.com/library/llama3.1)
+- Use GPT-6 Luna ou Gemini 3.5 Flash-Lite — por token, de 4 a 20 vezes mais baratos que o GPT-6.2 Sol. O Claude Haiku 5.5 é 20 vezes mais barato. Teste a precisão com seus próprios exemplos.
+- **Um token é a menor unidade de texto que um modelo de IA processa — aproximadamente 3–4 caracteres ou ¾ de uma palavra em inglês.** Em texto inglês, "ChatGPT" conta como 2 tokens, e "Hello, how are you?" são aproximadamente 5–6 tokens. Outros idiomas costumam precisar de mais tokens para o mesmo co
+- Você paga separadamente por tokens de entrada e de saída — tokens de saída geralmente custam 5–8× mais.
+- **Arquivos ou imagens anexados:** o custo depende do tamanho. A Anthropic documenta cerca de 1.300 tokens para uma imagem de 1.000×1.000 px (até cerca de 4.800 para imagens grandes nos modelos mais novos) e normalmente 1.500–3.000 tokens por página de PDF.
+- **Saída do modelo:** A resposta gerada é contada integralmente nas taxas de tokens de saída (geralmente 5–8× mais altas que as taxas de entrada).
+- Os preços variam muito conforme a capacidade do modelo. Todos os valores abaixo são preços de tabela públicos em dólares em 13 de dezembro de 2026. Nesta lista, tokens de saída custam de 5 a 8 vezes mais que os de entrada, e é aí que o custo cresce mais rápido. A escolha do modelo é a maior alavanca
+- O Gemini 3.8 Flash custa $0.75 / $3.75 até 31 de dezembro de 2026 e $1.50 / $7.50 a partir de 1º de janeiro de 2027. O Claude Haiku 5.5 custa $0.10 / $0.50 em prompts de até 100.000 tokens e $0.50 / $2.50 acima disso. As tarifas do GPT valem para requisições de até 272.000 tokens de entrada. O Gemin
+- Confira as tarifas atuais: [preços da OpenAI](https://developers.openai.com/api/docs/pricing) · [preços da Anthropic](https://platform.claude.com/docs/en/about-claude/pricing) · [preços do Google](https://aistudio.google.com/docs/pricing)
+- **Três coisas mudam a conta além do preço de tabela.** Cache de prompts: a entrada repetida lida do cache é bem mais barata (GPT-6.2 Sol $0.10, Claude Opus 5.5 $0.20 por 1M de tokens), mas gravar no cache pode custar extra. Processamento em lote: OpenAI e Anthropic cobram metade do preço desses mode
+- Google [Gemini 4 Carbon](https://gemini.google.com)
+- Anthropic [Claude Sonnet 5.5](https://www.anthropic.com/claude)
+- OpenAI [GPT-6.3 Astra](https://developers.openai.com/api/docs/pricing)
+- **Exemplos publicados:** a OpenAI lista 5.000 requisições e 1.000.000 de tokens por minuto para modelos GPT Sol no nível Build. A Anthropic lista 4.000 requisições, 2.000.000 de tokens de entrada e 400.000 de saída por minuto para o Claude Opus 5.5 no nível Start. O Google mostra seus limites do Gem
+- **Custos de hardware:** o download do Llama 3.1 8B no Ollama tem 4,9 GB e cabe em uma placa de vídeo com cerca de 8 GB de VRAM; o de 70B tem 43 GB. A memória da GPU é o fator limitante.
+- **Latência:** localmente, a velocidade depende do tamanho do modelo e do seu hardware; na nuvem, da rede e da carga do provedor. Meça as duas com os seus próprios prompts.
+- **Brasil / LGPD e UE / GDPR** Se os seus prompts contêm dados pessoais e são enviados a uma API de IA na nuvem, podem se aplicar as regras da LGPD (ou do GDPR, na UE) sobre operadores, contratos e transferência internacional. Esse trabalho faz parte do custo de cada chamada e não aparece nas tabelas
+- Com um modelo local via Ollama, os prompts são processados no seu próprio hardware, então nenhum provedor de IA os recebe. As demais obrigações de proteção de dados continuam valendo. Com alto volume, a inferência local pode ser economicamente competitiva apesar do custo do hardware.
+- Organizações alemãs que seguem o BSI IT-Grundschutz podem usar os registros de tokens da API ao documentar fluxos de dados. Se isso basta depende da sua própria avaliação.
+- **Japão** O texto em japonês costuma ser dividido em mais tokens que o texto em inglês com o mesmo sentido, mas a diferença depende do tokenizador do modelo. Antes de orçar, conte seus próprios exemplos em japonês em cada modelo, inclusive locais como o Qwen3.
+- **China** A Lei de Segurança de Dados da China (数据安全法) e normas relacionadas podem restringir o envio de dados empresariais ao exterior; busque orientação jurídica antes de usar uma API estrangeira na nuvem. A inferência local, por exemplo com Qwen3 (Alibaba), mantém os dados nos seus servidores.
+- **"Pesquisa longa (5–10 turnos)":** use o Claude Opus 5.5. A cada 5 turnos, substitua o histórico por um resumo. Exemplo: 20.000 tokens de entrada e 4.000 de saída no Opus 5.5 custam cerca de $0.16.
+- **"Comparar respostas entre modelos":** envie um prompt ao GPT-6.2 Sol, ao Claude Opus 5.5 e ao GPT-6 Luna, compare qualidade e custo e escolha o mais barato que atenda ao seu nível. Com 500 tokens de entrada e 500 de saída por modelo, custa menos de $0.02.
+- **Esquecer os tokens de imagem:** uma imagem de 1.000×1.000 px tem cerca de 1.300 tokens no Claude, e imagens grandes chegam a cerca de 4.800. Reduza ou recorte as imagens antes de enviar.
+- **Testar muitas variações a preço cheio:** 20 variações custam cerca de 20 vezes uma chamada. Teste em uma amostra pequena e use uma API em lote (metade do preço na OpenAI e na Anthropic) quando os resultados puderem esperar.
+- **Trocar de modelo no meio da conversa:** cada chamada reenvia o histórico, e o novo modelo não pode usar o cache do anterior, então a primeira chamada após a troca paga a tarifa sem cache.
+- Um token é a menor unidade de texto que um modelo de IA processa — aproximadamente 3–4 caracteres ou ¾ de uma palavra em inglês. Você é cobrado por cada token de entrada e cada token de saída, com tokens de saída geralmente custando 5–8× mais.
+- Os limites de taxa restringem requisições por minuto (RPM) e tokens por minuto (TPM) e variam por provedor, modelo e nível. Exemplos: a OpenAI lista 5.000 RPM e 1.000.000 TPM para modelos GPT Sol no nível Build; a Anthropic, 4.000 RPM e 2.000.000 TPM de entrada para o Claude Opus 5.5 no nível Start.
+- Um artigo de 1.000 palavras tem cerca de 1.300 tokens em inglês. A Anthropic documenta 1.500–3.000 tokens por página de PDF, então um PDF de 10 páginas pode chegar a 15.000–30.000 tokens. Uma imagem de 1.000×1.000 px tem cerca de 1.300 tokens no Claude. Outros provedores contam de forma diferente.
+- Não há um número fixo. Como regra prática em inglês, uma pergunta curta tem menos de 30 tokens, um parágrafo cerca de 100 e um prompt com exemplos algumas centenas. Prompt de sistema, histórico e documentos se somam e podem chegar a milhares. A resposta da API informa a contagem exata.
+- 3.000 tokens equivalem a cerca de 2.250 palavras em inglês, umas quatro a cinco páginas. Em um prompt, isso costuma indicar um prompt de sistema longo, histórico ou um documento anexado.
+- Um prompt de 1.000 palavras tem cerca de 1.300 tokens em inglês. Outros idiomas costumam precisar de mais. O número exato depende das palavras e do tokenizador do modelo.
+- Sim, se o prompt for muito reutilizado. Reduzir de 500 para 300 tokens economiza $0.0004 por chamada no GPT-6.2 Sol, ou $146 por ano com 1.000 chamadas por dia. Limitar a saída e escolher bem o modelo pesam mais: o GPT-6 Luna custa por token 20 vezes menos que o GPT-6.2 Sol.
+- Quanto custa um token de IA?
+- As APIs cobram por milhão de tokens. A $2.00 por 1M de tokens de entrada (GPT-6.2 Sol), 1.000 tokens custam $0.002; a $0.10 (GPT-6 Luna), $0.0001. Tokens de saída são mais caros.
+- Prompts mais longos usam mais tokens e custam mais?
+- Sim. A entrada é cobrada por token, então um prompt com o dobro do tamanho custa cerca do dobro na entrada, em toda chamada. A redação também conta: enchimento e contexto repetido somam tokens. O tamanho da resposta costuma pesar mais, porque a saída é mais cara por token.
+- O que significa um limite de 6.000 tokens por minuto?
+- Sua conta consegue processar cerca de 6.000 tokens por minuto nesse modelo. Duas requisições de 3.000 tokens esgotam o limite, e as seguintes recebem erro (HTTP 429) até haver capacidade. Encurte os prompts, defina um tamanho máximo de saída realista e espace as requisições.
+- Modelos diferentes contam tokens de forma diferente?
+- Sim. Cada família de modelos tem seu tokenizador. A Anthropic informa que o Claude 4.7 e posteriores geram cerca de 30% mais tokens para o mesmo texto que os Claude anteriores. Compare o custo por tarefa concluída, não só o preço por token.
+- Qual modelo de IA tem o menor preço por token?
+- Entre os modelos da tabela, GPT-6 Luna e Claude Haiku 5.5 (prompts de até 100.000 tokens) têm o menor preço de tabela: $0.10 de entrada e $0.50 de saída por 1M de tokens. Modelos locais não cobram por token, mas exigem hardware e energia. O PromptQuorum não testou qual modelo gasta menos tokens na s
+- Como precificar um produto de IA quando o custo em tokens por requisição é imprevisível?
+- Cobrar por token acompanha de perto o seu custo de API. Cobrar por requisição ou por resultado é mais simples para o cliente, mas a variação fica com você. Meça o consumo de requisições reais, calcule com um percentil alto em vez da média, limite a saída e defina limites de uso. Não existe margem pa
+- Qual é o limite de tokens do ChatGPT?
+- A [página de preços](https://chatgpt.com/pricing) da OpenAI lista janelas de contexto por plano: modelos Instant, 27K tokens no Free, 54K no Go e Plus e 128K no Pro; modelos de raciocínio, 256K no Go e Plus e 400K no Pro. Parte é reservada para instruções do sistema. Na API, o GPT-6.2 Sol tem janela
+- [OpenAI API pricing](https://developers.openai.com/api/docs/pricing)
+- [Anthropic Claude pricing](https://platform.claude.com/docs/en/about-claude/pricing)
+- [Google Gemini API pricing](https://aistudio.google.com/docs/pricing)
+- [OpenAI rate limits](https://developers.openai.com/api/docs/guides/rate-limits)
+- [Anthropic rate limits](https://platform.claude.com/docs/en/api/rate-limits)
+- [Anthropic: image token cost](https://platform.claude.com/docs/en/build-with-claude/vision)
+- [Anthropic: PDF token cost](https://platform.claude.com/docs/en/build-with-claude/pdf-support)
+- [ChatGPT plans and context windows](https://chatgpt.com/pricing)
+- [Llama 3.1 in the Ollama library](https://ollama.com/library/llama3.1)
+- Chaque prompt consomme des tokens, l’unité qui fixe les coûts et limites de l’IA. Comptage, prix GPT-6, Claude et Gemini, et option LLM local.
+- Utilisez GPT-6 Luna ou Gemini 3.5 Flash-Lite — 4 à 20 fois moins chers par token que GPT-6.2 Sol. Claude Haiku 5.5 est 20 fois moins cher. Vérifiez la précision sur vos propres exemples.
+- **Un token est la plus petite unité de texte qu\'un modèle d\'IA traite — environ 3–4 caractères ou ¾ d\'un mot anglais.** En anglais, « ChatGPT » compte comme 2 tokens, et « Hello, how are you? » représente environ 5–6 tokens. Les autres langues demandent souvent plus de tokens pour le même contenu
+- Vous payez séparément pour les tokens d\'entrée et de sortie — les tokens de sortie coûtent généralement 5–8× plus. Les longues sorties verbales sont l\'endroit où les coûts explosent.
+- **Fichiers ou images joints :** le coût dépend de la taille. Anthropic indique environ 1 300 tokens pour une image de 1 000×1 000 px (jusqu’à environ 4 800 pour les grandes images sur ses modèles les plus récents) et généralement 1 500 à 3 000 tokens par page de PDF.
+- **Sortie du modèle :** La réponse générée est comptabilisée complètement aux taux de tokens de sortie (généralement 5–8× plus qu\'aux taux d\'entrée).
+- Les prix varient fortement selon les capacités du modèle. Tous les montants ci-dessous sont des prix catalogue publics en dollars au 13 décembre 2026. Dans cette liste, les tokens de sortie coûtent 5 à 8 fois plus que les tokens d’entrée : c’est là que la facture monte le plus vite. Le choix du modè
+- Gemini 3.8 Flash coûte $0.75 / $3.75 jusqu’au 31 décembre 2026 et $1.50 / $7.50 à partir du 1er janvier 2027. Claude Haiku 5.5 coûte $0.10 / $0.50 pour les prompts jusqu’à 100 000 tokens et $0.50 / $2.50 au-delà. Les tarifs GPT s’appliquent aux requêtes jusqu’à 272 000 tokens d’entrée. Gemini 4 Argo
+- Vérifiez les tarifs en vigueur : [prix OpenAI](https://developers.openai.com/api/docs/pricing) · [prix Anthropic](https://platform.claude.com/docs/en/about-claude/pricing) · [prix Google](https://aistudio.google.com/docs/pricing)
+- **Trois éléments modifient la facture au-delà du prix catalogue.** Mise en cache des prompts : l’entrée répétée lue depuis le cache coûte bien moins (GPT-6.2 Sol $0.10, Claude Opus 5.5 $0.20 par million de tokens), mais l’écriture dans le cache peut être payante. Traitement par lots : OpenAI et Anth
+- Google [Gemini 4 Carbon](https://gemini.google.com)
+- Anthropic [Claude Sonnet 5.5](https://www.anthropic.com/claude)
+- OpenAI [GPT-6.3 Astra](https://developers.openai.com/api/docs/pricing)
+- **Exemples publiés :** OpenAI indique 5 000 requêtes et 1 000 000 de tokens par minute pour les modèles GPT Sol au niveau Build. Anthropic indique 4 000 requêtes, 2 000 000 de tokens d’entrée et 400 000 de sortie par minute pour Claude Opus 5.5 au niveau Start. Google affiche vos limites Gemini dans
+- **Coûts matériels :** le téléchargement de Llama 3.1 8B dans Ollama pèse 4,9 GB et tient sur un GPU d’environ 8 GB de VRAM ; la version 70B pèse 43 GB. La mémoire du GPU est le facteur limitant.
+- **Latence :** en local, la vitesse dépend de la taille du modèle et de votre matériel ; dans le cloud, du réseau et de la charge du fournisseur. Mesurez les deux avec vos propres prompts.
+- **UE / RGPD** Si vos prompts contiennent des données personnelles et que vous les envoyez à une API d’IA dans le cloud, les règles du RGPD sur la sous-traitance (article 28, contrat) et, hors UE, sur les transferts internationaux peuvent s’appliquer. Ce travail fait partie du coût d’un appel et n’ap
+- Avec un modèle local via Ollama, les prompts sont traités sur votre propre matériel : aucun fournisseur d’IA ne les reçoit. Vos autres obligations RGPD demeurent. À fort volume, l’inférence locale peut être économiquement compétitive malgré le coût du matériel. La CNIL publie des recommandations sur
+- Les organisations allemandes qui travaillent avec le BSI IT-Grundschutz peuvent utiliser les journaux de tokens de l’API pour documenter les flux de données. À vous d’évaluer si cela suffit.
+- **Japon** Le texte japonais est souvent découpé en plus de tokens que le texte anglais de même sens, mais l’écart dépend du tokeniseur du modèle. Avant de budgéter, comptez vos propres exemples japonais avec chaque modèle, y compris local comme Qwen3.
+- **Chine** La loi chinoise sur la sécurité des données (数据安全法) et les règles associées peuvent restreindre l’envoi de données d’entreprise à l’étranger ; demandez un avis juridique avant d’utiliser une API cloud étrangère. L’inférence locale, par exemple avec Qwen3 (Alibaba), garde les données sur vo
+- **« Longue recherche (5 à 10 tours) » :** utilisez Claude Opus 5.5. Tous les 5 tours, remplacez l’historique par un résumé. Exemple : 20 000 tokens d’entrée et 4 000 de sortie sur Opus 5.5 coûtent environ $0.16.
+- **« Comparer les réponses de plusieurs modèles » :** envoyez un prompt à GPT-6.2 Sol, Claude Opus 5.5 et GPT-6 Luna, comparez qualité et coût, puis retenez le moins cher qui atteint votre niveau d’exigence. Avec 500 tokens en entrée et 500 en sortie par modèle, cela coûte moins de $0.02.
+- **Oublier les tokens d’image :** une image de 1 000×1 000 px représente environ 1 300 tokens chez Claude, les grandes images jusqu’à environ 4 800. Réduisez ou recadrez les images avant l’envoi.
+- **Tester beaucoup de variantes au plein tarif :** 20 variantes coûtent environ 20 fois un appel. Testez sur un petit échantillon et utilisez une API par lots (moitié prix chez OpenAI et Anthropic) quand les résultats peuvent attendre.
+- **Changer de modèle en cours de conversation :** chaque appel renvoie l’historique, et le nouveau modèle ne peut pas utiliser le cache de l’ancien ; le premier appel après le changement paie donc le tarif sans cache.
+- Un token est la plus petite unité de texte qu\'un modèle d\'IA traite — environ 3–4 caractères ou ¾ d\'un mot anglais. « ChatGPT » compte comme 2 tokens. Vous êtes facturé pour chaque token d\'entrée et chaque token de sortie, les tokens de sortie coûtant généralement 5–8× plus que les tokens d\'ent
+- Les limites de débit plafonnent les requêtes par minute (RPM) et les tokens par minute (TPM) ; elles varient selon le fournisseur, le modèle et le niveau. Exemples : OpenAI indique 5 000 RPM et 1 000 000 TPM pour les modèles GPT Sol au niveau Build, Anthropic 4 000 RPM et 2 000 000 TPM en entrée pou
+- Un article de 1 000 mots représente environ 1 300 tokens en anglais. Anthropic indique 1 500 à 3 000 tokens par page de PDF : un PDF de 10 pages peut donc atteindre 15 000 à 30 000 tokens. Une image de 1 000×1 000 px représente environ 1 300 tokens chez Claude. Les autres fournisseurs comptent diffé
+- Il n’y a pas de chiffre fixe. À titre indicatif en anglais, une question courte fait moins de 30 tokens, un paragraphe environ 100 et un prompt avec exemples quelques centaines. Prompt système, historique et documents s’ajoutent et peuvent atteindre des milliers. La réponse de l’API donne le compte 
+- 3 000 tokens correspondent à environ 2 250 mots anglais, soit quatre à cinq pages. Dans un prompt, cela signale souvent un long prompt système, un historique ou un document joint.
+- Un prompt de 1 000 mots représente environ 1 300 tokens en anglais. Les autres langues en demandent souvent davantage. Le chiffre exact dépend des mots et du tokeniseur du modèle.
+- Oui, si le prompt est souvent réutilisé. Passer de 500 à 300 tokens économise $0.0004 par appel avec GPT-6.2 Sol, soit $146 par an à 1 000 appels par jour. Limiter la sortie et bien choisir le modèle pèsent davantage : GPT-6 Luna coûte 20 fois moins par token que GPT-6.2 Sol.
+- Combien coûte un token d’IA ?
+- Les API facturent au million de tokens. À $2.00 par million de tokens d’entrée (GPT-6.2 Sol), 1 000 tokens coûtent $0.002 ; à $0.10 (GPT-6 Luna), $0.0001. Les tokens de sortie coûtent plus cher.
+- Les prompts plus longs consomment-ils plus de tokens et coûtent-ils plus cher ?
+- Oui. L’entrée est facturée au token : un prompt deux fois plus long coûte environ deux fois plus en entrée, à chaque appel. La formulation compte aussi : remplissage et contexte répété ajoutent des tokens. La longueur de la réponse pèse souvent davantage, car la sortie coûte plus par token.
+- Que signifie une limite de 6 000 tokens par minute ?
+- Votre compte peut faire traiter environ 6 000 tokens par minute à ce modèle. Deux requêtes de 3 000 tokens l’épuisent et les suivantes reçoivent une erreur (HTTP 429) jusqu’au retour de capacité. Raccourcissez les prompts, fixez une longueur de sortie maximale réaliste et espacez les requêtes.
+- Les modèles comptent-ils les tokens différemment ?
+- Oui. Chaque famille de modèles a son tokeniseur. Selon Anthropic, Claude 4.7 et les modèles suivants produisent environ 30 % de tokens en plus pour le même texte que les Claude antérieurs. Comparez le coût par tâche accomplie, pas seulement le prix au token.
+- Quel modèle d’IA a le prix au token le plus bas ?
+- Parmi les modèles du tableau, GPT-6 Luna et Claude Haiku 5.5 (prompts jusqu’à 100 000 tokens) ont le prix catalogue le plus bas : $0.10 en entrée et $0.50 en sortie par million de tokens. Les modèles locaux n’ont pas de frais au token mais demandent du matériel et de l’électricité. PromptQuorum n’a 
+- Comment fixer le prix d’un produit d’IA quand le coût en tokens par requête est imprévisible ?
+- La facturation au token suit de près votre coût d’API. La facturation à la requête ou au résultat est plus simple pour le client, mais vous portez la variation. Mesurez la consommation de requêtes réelles, calculez sur un percentile élevé plutôt que sur la moyenne, limitez la sortie et fixez des pla
+- Quelle est la limite de tokens de ChatGPT ?
+- La [page tarifaire](https://chatgpt.com/pricing) d’OpenAI indique des fenêtres de contexte par offre : modèles Instant, 27K tokens en Free, 54K en Go et Plus, 128K en Pro ; modèles de raisonnement, 256K en Go et Plus et 400K en Pro. Une partie est réservée aux instructions système. Via l’API, GPT-6.
+- [OpenAI API pricing](https://developers.openai.com/api/docs/pricing)
+- [Anthropic Claude pricing](https://platform.claude.com/docs/en/about-claude/pricing)
+- [Google Gemini API pricing](https://aistudio.google.com/docs/pricing)
+- [OpenAI rate limits](https://developers.openai.com/api/docs/guides/rate-limits)
+- [Anthropic rate limits](https://platform.claude.com/docs/en/api/rate-limits)
+- [Anthropic: image token cost](https://platform.claude.com/docs/en/build-with-claude/vision)
+- [Anthropic: PDF token cost](https://platform.claude.com/docs/en/build-with-claude/pdf-support)
+- [ChatGPT plans and context windows](https://chatgpt.com/pricing)
+- [Llama 3.1 in the Ollama library](https://ollama.com/library/llama3.1)
+- プロンプトはすべてトークンを消費し、AIの費用と上限を左右します。トークンの数え方、GPT-6・Claude・Geminiの料金、ローカルLLMという選択肢を解説します。
+- GPT-6 LunaまたはGemini 3.5 Flash-Liteを使ってください。トークン単価はGPT-6.2 Solより4〜20倍安価です。Claude Haiku 5.5は20倍安価です。精度はご自身の例で確認してください。
+- **トークンはAIモデルが処理するテキストの最小単位であり、約3〜4文字または英単語の3/4です。** 英語では、「ChatGPT」は2トークンとカウントされ、「Hello, how are you?」は約5〜6トークンです。他の言語では同じ内容により多くのトークンが必要になることが多く、分割の仕方はモデルごとに異なります。プロンプト（入力）のすべてのトークンと、モデルが出力するすべてのトークンについて課金されます。トークンを理解することは、[プロンプトエンジニアリングとは何か](/prompt-engineering/what-is-prompt-engineering)の基礎です。これは、
+- 入力トークンと出力トークンに対して個別に支払います。出力トークンは通常5〜8倍の費用がかかります。長い冗長な出力がコストが急増する場所です。
+- **添付ファイルや画像：** 費用はサイズで決まります。Anthropicの資料では、1,000×1,000 pxの画像は約1,300トークン（最新モデルの大きな画像では最大約4,800）、PDFは通常1ページ1,500〜3,000トークンです。
+- **モデル出力：** 生成された応答は出力トークンレート（通常は入力レートより5〜8倍高い）で完全にカウントされます。
+- 価格はモデルの性能によって大きく異なります。以下はすべて2026年12月13日時点の公開定価（米ドル）です。この一覧では出力トークンが入力トークンの5〜8倍で、コストはここで最も速く膨らみます。最大のコスト要因はモデル選びです。[GPT-6、Claude、Geminiの選び方](/ja/prompt-engineering/gpt-claude-or-gemini-how-to-pick-the-right-model)をご覧ください。
+- Gemini 3.8 Flashは2026年12月31日まで$0.75 / $3.75、2027年1月1日から$1.50 / $7.50です。Claude Haiku 5.5は10万トークンまでのプロンプトで$0.10 / $0.50、それを超えると$0.50 / $2.50です。GPTの料金は入力27万2,000トークンまでのリクエストに適用されます。Gemini 4 Argonは非推奨となり、2026年12月15日からリクエストはGemini 4 Carbonに振り向けられます。
+- 最新の料金はこちらでご確認ください：[OpenAIの料金](https://developers.openai.com/api/docs/pricing) · [Anthropicの料金](https://platform.claude.com/docs/en/about-claude/pricing) · [Googleの料金](https://aistudio.google.com/docs/pricing)
+- **定価以外にも請求額を左右する要素が3つあります。** プロンプトキャッシュ：キャッシュから読む繰り返し入力は大幅に安くなります（100万トークンあたりGPT-6.2 Solは$0.10、Claude Opus 5.5は$0.20）。ただしキャッシュへの書き込みには追加料金がかかる場合があります。バッチ処理：OpenAIとAnthropicはこれらのモデルをバッチで半額にしています。推論：思考トークンは出力として課金されます。APIの各応答には使用トークン数が示されます。
+- Google [Gemini 4 Carbon](https://gemini.google.com)
+- Anthropic [Claude Sonnet 5.5](https://www.anthropic.com/claude)
+- OpenAI [GPT-6.3 Astra](https://developers.openai.com/api/docs/pricing)
+- **公開されている例：** OpenAIはBuild層のGPT Solモデルを毎分5,000リクエスト・100万トークンとしています。AnthropicはStart層のClaude Opus 5.5を毎分4,000リクエスト、入力200万トークン、出力40万トークンとしています。GoogleはGeminiの上限をAI Studioに表示します。上限はモデルと層で異なるため、ご自身のアカウントページで確認してください。
+- **ハードウェア費用：** OllamaのLlama 3.1 8Bはダウンロードサイズが4.9 GBで、VRAM約8 GBのGPUに収まります。70B版は43 GBです。GPUメモリが制約になります。
+- **応答速度のトレードオフ：** ローカルの速度はモデルの大きさとハードウェア、クラウドの速度は回線と提供元の混雑状況に左右されます。ご自身のプロンプトで両方を測ってください。
+- **EU / GDPR** 個人データを含むプロンプトをクラウドのAI APIに送る場合、処理者に関するGDPRの規定（第28条、データ処理契約）や、EU域外への移転では国際移転の規定が適用される可能性があります。この対応もAPI利用のコストですが、料金表には現れません。
+- Ollamaでローカルモデルを使うと、プロンプトは自社のハードウェアで処理され、AI提供事業者には渡りません。その他のGDPR上の義務は残ります。利用量が多ければ、ハードウェア費用を含めてもローカル推論が経済的に見合う場合があります。
+- BSI IT-Grundschutzを採用するドイツの組織は、データフローの文書化にAPIのトークンログを利用できます。それで十分かどうかは自社で評価する必要があります。
+- **日本** 日本語は同じ意味の英語より多くのトークンに分割されることがよくありますが、その差はモデルのトークナイザーによります。予算を組む前に、Qwen3などのローカルモデルを含め、各モデルで自社の日本語サンプルを数えてください。個人情報を扱う場合は、個人情報保護法（APPI）の確認も必要です。
+- **中国** 中国のデータセキュリティ法（数据安全法）や関連規則により、業務データの国外送信が制限される場合があります。海外のクラウドAPIを使う前に法務の助言を受けてください。Qwen3（アリババ）などのローカル推論なら、データは自社サーバーに留まります。
+- **「長い調査タスク（5〜10ターン）」：** Claude Opus 5.5を使い、5ターンごとに履歴を要約に置き換えます。例：Opus 5.5で入力2万・出力4,000トークンなら約$0.16です。
+- **「モデル間の出力比較」：** 同じプロンプトをGPT-6.2 Sol、Claude Opus 5.5、GPT-6 Lunaに送り、品質と費用を比べて、基準を満たす最も安いモデルを選びます。各モデル入力500・出力500トークンなら$0.02未満です。
+- **画像トークンを忘れる：** Claudeでは1,000×1,000 pxの画像が約1,300トークン、大きな画像は約4,800に達します。アップロード前に縮小するか、必要な範囲に切り抜いてください。
+- **多数のバリエーションを定価で試す：** 20通り試せば1回の約20倍の費用です。まず少量で試し、結果を急がない場合はバッチAPI（OpenAIとAnthropicは半額）を使ってください。
+- **会話の途中でモデルを切り替える：** APIは毎回履歴を再送し、新しいモデルは前のモデルのプロンプトキャッシュを使えないため、切り替え直後の呼び出しはキャッシュなしの料金になります。
+- トークンはAIモデルが処理するテキストの最小単位で、約3〜4文字または英単語の¾に相当します。「ChatGPT」は2トークンとしてカウントされます。すべての入力トークンと出力トークンに対して課金され、出力トークンは通常入力トークンより5〜8倍高くなります。
+- レート制限は毎分のリクエスト数（RPM）とトークン数（TPM）の上限で、提供元、モデル、層によって異なります。例：OpenAIはBuild層のGPT Solモデルで5,000 RPM・100万TPM、AnthropicはStart層のClaude Opus 5.5で4,000 RPM・入力200万TPMです。リクエストを分散し、急がない処理はバッチにするか、上の層に移行してください。
+- 1,000語の英語記事は約1,300トークンです。AnthropicはPDF1ページあたり1,500〜3,000トークンとしているため、10ページのPDFは15,000〜30,000トークンになることがあります。1,000×1,000 pxの画像はClaudeで約1,300トークンです。他社の数え方は異なります。
+- 決まった数はありません。英語の目安では、短い質問は30トークン未満、1段落は約100、例を含むプロンプトは数百です。システムプロンプト、会話履歴、添付文書が加わると数千になることもあります。正確な数はAPIの応答でわかります。
+- 3,000トークンは英語で約2,250語、4〜5ページ分です。プロンプトでは、長いシステムプロンプト、会話履歴、添付文書が含まれていることが多いです。
+- 1,000語のプロンプトは英語で約1,300トークンです。他の言語ではより多くなることがよくあります。正確な数は使う語とモデルのトークナイザーによります。
+- はい、繰り返し使うプロンプトなら効果があります。500トークンを300に削ると、GPT-6.2 Solでは1回$0.0004、1日1,000回で年間$146の節約です。出力の長さ制限とモデル選びはさらに効きます。GPT-6 Lunaのトークン単価はGPT-6.2 Solの20分の1です。
+- APIは100万トークン単位で課金します。入力100万トークンが$2.00（GPT-6.2 Sol）なら1,000トークンは$0.002、$0.10（GPT-6 Luna）なら$0.0001です。出力トークンはより高価です。
+- はい。入力はトークン単位の課金なので、2倍の長さのプロンプトは呼び出しのたびに入力費用が約2倍になります。言い回しも影響し、冗長な表現や繰り返しの文脈はトークンを増やします。出力は単価が高いため、応答の長さの影響がさらに大きいこともあります。
+- そのモデルで毎分約6,000トークンまで処理できるという意味です。3,000トークンのリクエスト2件で使い切り、以降は容量が戻るまでエラー（HTTP 429）になります。プロンプトを短くし、最大出力長を現実的に設定し、リクエストを分散してください。
+- はい。モデルの系統ごとにトークナイザーが異なります。Anthropicによると、Claude 4.7以降のモデルは、同じ文章でそれ以前のClaudeより約30%多いトークンになります。トークン単価だけでなく、タスク1件あたりの費用で比べてください。
+- 上の表では、GPT-6 LunaとClaude Haiku 5.5（10万トークンまでのプロンプト）が最も低い定価で、100万トークンあたり入力$0.10、出力$0.50です。ローカルモデルはトークン課金がありませんが、ハードウェアと電気代が必要です。どのモデルがお客様のタスクで最も少ないトークンで済むかは、PromptQuorumではテストしていません。
+- リクエストごとのトークン費用が読めないAI製品は、どう価格設定すべきですか？
+- トークン課金はAPI費用にほぼ連動します。リクエスト単位や成果単位は顧客にわかりやすい一方、変動は自社が負います。実際のリクエストで消費量を測り、平均ではなく高いパーセンタイルで見積もり、出力長と利用上限を設定してください。トークン費用に対する標準的な利益率はありません。
+- OpenAIの[料金ページ](https://chatgpt.com/pricing)は、プラン別のコンテキストウィンドウを示しています。InstantモデルはFreeが27K、GoとPlusが54K、Proが128K、推論モデルはGoとPlusが256K、Proが400Kトークンです。一部はシステム指示用に確保されます。APIのGPT-6.2 Solは105万トークンです。
+- [OpenAI API pricing](https://developers.openai.com/api/docs/pricing)
+- [Anthropic Claude pricing](https://platform.claude.com/docs/en/about-claude/pricing)
+- [Google Gemini API pricing](https://aistudio.google.com/docs/pricing)
+- [OpenAI rate limits](https://developers.openai.com/api/docs/guides/rate-limits)
+- [Anthropic rate limits](https://platform.claude.com/docs/en/api/rate-limits)
+- [Anthropic: image token cost](https://platform.claude.com/docs/en/build-with-claude/vision)
+- [Anthropic: PDF token cost](https://platform.claude.com/docs/en/build-with-claude/pdf-support)
+- [ChatGPT plans and context windows](https://chatgpt.com/pricing)
+- [Llama 3.1 in the Ollama library](https://ollama.com/library/llama3.1)
+- 每个提示都会消耗令牌，它决定AI的费用和限额。本文讲解令牌计数、GPT-6、Claude和Gemini的价格，以及本地LLM方案。
+- 使用GPT-6 Luna或Gemini 3.5 Flash-Lite——令牌单价比GPT-6.2 Sol便宜4–20倍。Claude Haiku 5.5便宜20倍。请用自己的示例检验准确度。
+- **令牌是AI模型处理的最小文本单位，大约3-4个字符或3/4个英文单词。** 在英文文本中，"ChatGPT"计为2个令牌，"Hello, how are you?"大约是5-6个令牌。其他语言表达相同内容往往需要更多令牌，而且每个模型的切分方式不同。您需要为提示（输入）中的每个令牌和模型输出的每个令牌付费。理解令牌对于了解[什么是提示工程](/prompt-engineering/what-is-prompt-engineering)——构造输入以获得可靠输出的实践——是基础。
+- 您为输入令牌和输出令牌分别付费——输出令牌费用通常是输入的5-8倍。长冗长的输出是成本飙升的地方。
+- **附加文件或图片：** 费用取决于大小。Anthropic文档显示，一张1,000×1,000像素的图片约1,300令牌（其最新模型处理大图最多约4,800），PDF通常每页1,500–3,000令牌。
+- **模型输出：** 生成的响应以输出令牌速率（通常比输入速率高5-8倍）完全计算。
+- 价格因模型能力差异很大。以下均为截至2026年12月13日的公开目录价（美元）。在这份清单中，输出令牌价格是输入令牌的5–8倍，费用也主要在这里累积。选择模型是最大的成本杠杆——参见[如何在GPT-6、Claude和Gemini之间选择](/zh/prompt-engineering/gpt-claude-or-gemini-how-to-pick-the-right-model)。
+- Gemini 3.8 Flash在2026年12月31日前为$0.75 / $3.75，2027年1月1日起为$1.50 / $7.50。Claude Haiku 5.5在提示不超过100,000令牌时为$0.10 / $0.50，超过后为$0.50 / $2.50。GPT价格适用于输入不超过272,000令牌的请求。Gemini 4 Argon已弃用：自2026年12月15日起，Google会将其请求转到Gemini 4 Carbon。
+- 查看最新价格：[OpenAI价格](https://developers.openai.com/api/docs/pricing) · [Anthropic价格](https://platform.claude.com/docs/en/about-claude/pricing) · [Google价格](https://aistudio.google.com/docs/pricing)
+- **除目录价外，还有三点影响账单。** 提示缓存：从缓存读取的重复输入便宜得多（每百万令牌GPT-6.2 Sol为$0.10，Claude Opus 5.5为$0.20），但写入缓存可能另收费。批处理：OpenAI和Anthropic对这些模型的批处理收半价。推理：思考令牌按输出计费。每次API响应都会报告所用令牌数。
+- Google [Gemini 4 Carbon](https://gemini.google.com)
+- Anthropic [Claude Sonnet 5.5](https://www.anthropic.com/claude)
+- OpenAI [GPT-6.3 Astra](https://developers.openai.com/api/docs/pricing)
+- **公开示例：** OpenAI列出Build层GPT Sol模型每分钟5,000次请求、1,000,000令牌。Anthropic列出Start层Claude Opus 5.5每分钟4,000次请求、2,000,000输入令牌和400,000输出令牌。Google在AI Studio中显示您的Gemini限额。限额因模型和层级而异，请查看账户页面。
+- **硬件成本：** Ollama中的Llama 3.1 8B下载大小为4.9 GB，可放入约8 GB显存的GPU；70B版本为43 GB。GPU显存是限制因素。
+- **延迟权衡：** 本地速度取决于模型大小和硬件，云端速度取决于网络和服务商负载。请用自己的提示实测两者。
+- **欧盟 / GDPR** 如果提示中含有个人数据并发送到云端AI API，可能适用GDPR关于处理者的规定（第28条，数据处理协议），向欧盟以外传输时还可能适用跨境传输规定。这部分工作也是API调用成本的一部分，但不会出现在价目表中。
+- 通过Ollama使用本地模型时，提示在您自己的硬件上处理，AI服务商不会收到。您的其他GDPR义务仍然适用。在调用量大时，即使计入硬件成本，本地推理在经济上也可能有竞争力。
+- 采用BSI IT-Grundschutz的德国组织可以在记录数据流时使用API的令牌日志。是否足够需要自行评估。
+- **日本** 同样含义的日语文本常被切分成比英语更多的令牌，但差距取决于模型的分词器。做预算前，请用各模型（包括Qwen3等本地模型）统计自己的日语样本。
+- **中国** 《数据安全法》及相关规定可能限制业务数据出境，使用境外云API前请咨询法律顾问。使用Qwen3（阿里巴巴）等进行本地推理，数据留在自己的服务器上。
+- **“长时间研究任务（5–10轮）”：** 使用Claude Opus 5.5，每5轮用摘要替换历史。示例：在Opus 5.5上20,000输入和4,000输出令牌约$0.16。
+- **“跨模型比较输出”：** 将同一提示发给GPT-6.2 Sol、Claude Opus 5.5和GPT-6 Luna，比较质量和费用，选择达标且最便宜的模型。每个模型500输入、500输出令牌时，总费用低于$0.02。
+- **忽略图片令牌：** 在Claude上，一张1,000×1,000像素的图片约1,300令牌，大图可达约4,800。上传前请缩小图片或裁剪到相关区域。
+- **按原价测试大量变体：** 测试20个变体约花费单次调用的20倍。先用小样本测试；结果不急时使用批处理API（OpenAI和Anthropic为半价）。
+- **对话中途切换模型：** 每次API调用都会重发历史，新模型无法使用旧模型的提示缓存，因此切换后的首次调用按未缓存价格计费。
+- 令牌是AI模型处理的最小文本单位，大约3-4个字符或3/4个英文单词。"ChatGPT"计为2个令牌。您需要为每个输入令牌和每个输出令牌付费，输出令牌通常比输入令牌贵5-8倍。
+- 速率限制规定每分钟请求数（RPM）和每分钟令牌数（TPM），因服务商、模型和层级而异。示例：OpenAI列出Build层GPT Sol模型为5,000 RPM、1,000,000 TPM；Anthropic列出Start层Claude Opus 5.5为4,000 RPM、2,000,000输入TPM。请错开请求、把不急的任务放进批处理，或升级层级。
+- 一篇1,000词的英文文章约1,300令牌。Anthropic文档显示PDF每页1,500–3,000令牌，因此10页PDF可达15,000–30,000令牌。一张1,000×1,000像素的图片在Claude上约1,300令牌。其他服务商的计数方式不同。
+- 没有固定数字。按英文经验值，简短问题不到30令牌，一段约100，带示例的提示几百。系统提示、对话历史和附件另计，可能达到数千。API响应会给出准确数量。
+- 3,000令牌大约相当于2,250个英文单词，四到五页。在提示中通常意味着很长的系统提示、对话历史或附件文档。
+- 1,000词的提示在英语中约1,300令牌，其他语言往往更多。确切数量取决于用词和模型的分词器。
+- 有，前提是该提示被频繁复用。把500令牌精简到300，在GPT-6.2 Sol上每次节省$0.0004，每天1,000次调用时每年节省$146。限制输出长度和选对模型影响更大：GPT-6 Luna的令牌单价是GPT-6.2 Sol的二十分之一。
+- API按每百万令牌计费。输入价格为每百万$2.00（GPT-6.2 Sol）时，1,000令牌花费$0.002；$0.10（GPT-6 Luna）时为$0.0001。输出令牌更贵。
+- 是的。输入按令牌计费，长一倍的提示每次调用的输入费用约翻倍。措辞也有影响：废话和重复的上下文会增加令牌。由于输出单价更高，回复长度往往影响更大。
+- 您的账户在该模型上每分钟约可处理6,000令牌。两个3,000令牌的请求就会用完，之后的调用会报错（HTTP 429），直到容量恢复。请缩短提示、设置合理的最大输出长度并错开请求。
+- 不同。每个模型系列都有自己的分词器。Anthropic表示，Claude 4.7及之后的模型对同一文本产生的令牌比早期Claude多约30%。应比较完成一项任务的费用，而不只是单价。
+- 在上表的模型中，GPT-6 Luna和Claude Haiku 5.5（提示不超过100,000令牌）目录价最低：每百万令牌输入$0.10、输出$0.50。本地模型不按令牌收费，但需要硬件和电力。PromptQuorum未测试哪个模型完成您的任务用令牌最少。
+- 每次请求的令牌成本无法预测时，AI产品该如何定价？
+- 按令牌计费与API成本最贴近。按请求或按结果计费对客户更简单，但波动由您承担。请测量真实请求的用量，按较高百分位而非平均值定价，限制输出长度并设置用量上限。令牌成本没有标准加价率。
+- OpenAI的[价格页面](https://chatgpt.com/pricing)按套餐列出上下文窗口：Instant模型Free为27K、Go和Plus为54K、Pro为128K；推理模型Go和Plus为256K、Pro为400K令牌。其中一部分预留给系统指令。API中GPT-6.2 Sol的上下文窗口为1,050,000令牌。
+- [OpenAI API pricing](https://developers.openai.com/api/docs/pricing)
+- [Anthropic Claude pricing](https://platform.claude.com/docs/en/about-claude/pricing)
+- [Google Gemini API pricing](https://aistudio.google.com/docs/pricing)
+- [OpenAI rate limits](https://developers.openai.com/api/docs/guides/rate-limits)
+- [Anthropic rate limits](https://platform.claude.com/docs/en/api/rate-limits)
+- [Anthropic: image token cost](https://platform.claude.com/docs/en/build-with-claude/vision)
+- [Anthropic: PDF token cost](https://platform.claude.com/docs/en/build-with-claude/pdf-support)
+- [ChatGPT plans and context windows](https://chatgpt.com/pricing)
+- [Llama 3.1 in the Ollama library](https://ollama.com/library/llama3.1)
+- 주요 AI 모델의 입력 및 출력 토큰 비용 (2026-12-13 기준 정가)
+- Input: $4.00/1M tokens. Output: $20.00/1M tokens.
+- GPT-6 Luna 또는 Gemini 3.5 Flash-Lite를 사용하십시오. 토큰 단가가 GPT-6.2 Sol보다 4~20배 저렴합니다. Claude Haiku 5.5는 20배 저렴합니다. 정확도는 직접 만든 예시로 확인하십시오.
+- 토큰은 AI 모델이 처리하는 가장 작은 텍스트 단위로, 영어에서 약 3~4자 또는 단어의 ¾에 해당합니다. 입력 토큰과 출력 토큰 모두 청구되며, 출력 토큰은 일반적으로 5~8배 더 비쌉니다. 작업에 맞는 모델을 선택하면 비용을 10~50배 절감할 수 있습니다.
+- **토큰은 AI 모델이 처리하는 가장 작은 텍스트 단위로, 약 3~4자 또는 영어 단어의 ¾에 해당합니다.** 영어 텍스트에서 "ChatGPT"는 2개의 토큰으로 계산되며, "Hello, how are you?"는 약 5~6개의 토큰입니다. 다른 언어는 같은 내용에 더 많은 토큰이 필요한 경우가 많고, 모델마다 토큰을 나누는 방식도 다릅니다. 프롬프트(입력)의 모든 토큰과 모델이 출력하는 모든 토큰에 대해 요금이 청구됩니다. 토큰을 이해하는 것은 [프롬프트 엔지니어링이란 무엇인가](/ko/prompt-engineering/what-
+- 입력 토큰과 출력 토큰에 대해 별도로 요금이 청구됩니다. 출력 토큰은 일반적으로 5~8배 더 비쌉니다. 긴 상세 출력에서 비용이 급등합니다.
+- **첨부 파일 및 이미지:** 비용은 크기에 따라 다릅니다. Anthropic 문서에 따르면 1,000×1,000 px 이미지는 약 1,300토큰(최신 모델의 큰 이미지는 최대 약 4,800), PDF는 보통 페이지당 1,500~3,000토큰입니다.
+- **모델 출력:** 생성된 응답은 출력 토큰 요금으로 전부 계산됩니다 (일반적으로 입력 요금의 5~8배).
+- 가격은 모델 성능에 따라 크게 다릅니다. 아래 수치는 모두 2026년 12월 13일 기준 공개 정가(미국 달러)입니다. 이 목록에서 출력 토큰은 입력 토큰보다 5~8배 비싸며, 비용은 여기에서 가장 빠르게 쌓입니다. 가장 큰 비용 절감 수단은 모델 선택입니다. [GPT-6, Claude, Gemini 중에서 고르는 방법](/ko/prompt-engineering/gpt-claude-or-gemini-how-to-pick-the-right-model)을 참고하십시오.
+- Gemini 3.8 Flash는 2026년 12월 31일까지 $0.75 / $3.75, 2027년 1월 1일부터 $1.50 / $7.50입니다. Claude Haiku 5.5는 10만 토큰 이하 프롬프트에서 $0.10 / $0.50, 초과 시 $0.50 / $2.50입니다. GPT 요금은 입력 27만 2,000토큰 이하 요청에 적용됩니다. Gemini 4 Argon은 지원이 중단되며, 2026년 12월 15일부터 해당 요청은 Gemini 4 Carbon으로 전달됩니다.
+- 최신 요금 확인: [OpenAI 요금](https://developers.openai.com/api/docs/pricing) · [Anthropic 요금](https://platform.claude.com/docs/en/about-claude/pricing) · [Google 요금](https://aistudio.google.com/docs/pricing)
+- **정가 외에 청구액을 바꾸는 요소가 세 가지 있습니다.** 프롬프트 캐싱: 캐시에서 읽는 반복 입력은 훨씬 저렴합니다(100만 토큰당 GPT-6.2 Sol $0.10, Claude Opus 5.5 $0.20). 다만 캐시에 쓰는 비용이 추가될 수 있습니다. 배치 처리: OpenAI와 Anthropic은 이 모델들의 배치 요금을 절반으로 책정합니다. 추론: 사고 토큰은 출력으로 청구됩니다. 모든 API 응답에는 사용한 토큰 수가 표시됩니다.
+- Google [Gemini 4 Carbon](https://gemini.google.com)
+- Anthropic [Claude Sonnet 5.5](https://www.anthropic.com/claude)
+- OpenAI [GPT-6.3 Astra](https://developers.openai.com/api/docs/pricing)
+- **공개된 예시:** OpenAI는 Build 등급의 GPT Sol 모델에 분당 요청 5,000건, 100만 토큰을 안내합니다. Anthropic은 Start 등급의 Claude Opus 5.5에 분당 요청 4,000건, 입력 200만 토큰, 출력 40만 토큰을 안내합니다. Google은 AI Studio에서 Gemini 한도를 보여 줍니다. 한도는 모델과 등급에 따라 다르므로 계정 페이지를 확인하십시오.
+- **하드웨어 비용:** Ollama의 Llama 3.1 8B 다운로드 크기는 4.9 GB이며 VRAM 약 8 GB GPU에 들어갑니다. 70B 버전은 43 GB입니다. GPU 메모리가 제약 요인입니다.
+- **지연 시간:** 로컬 속도는 모델 크기와 하드웨어에, 클라우드 속도는 네트워크와 제공업체 부하에 좌우됩니다. 직접 만든 프롬프트로 둘 다 측정하십시오.
+- **EU / GDPR** 프롬프트에 개인 데이터가 포함되어 클라우드 AI API로 전송되면, 처리자에 관한 GDPR 규정(제28조, 데이터 처리 계약)과 EU 외 전송 시 국외 이전 규정이 적용될 수 있습니다. 이 작업도 API 호출 비용의 일부이지만 가격표에는 나타나지 않습니다.
+- Ollama로 로컬 모델을 사용하면 프롬프트가 자체 하드웨어에서 처리되어 AI 제공업체에 전달되지 않습니다. 그 밖의 GDPR 의무는 그대로 적용됩니다. 사용량이 많으면 하드웨어 비용을 감안해도 로컬 추론이 경제성을 가질 수 있습니다.
+- BSI IT-Grundschutz를 적용하는 독일 조직은 데이터 흐름을 문서화할 때 API 토큰 로그를 활용할 수 있습니다. 충분한지는 자체 평가가 필요합니다.
+- **일본** 일본어는 같은 뜻의 영어보다 더 많은 토큰으로 나뉘는 경우가 많지만, 차이는 모델의 토크나이저에 따라 다릅니다. 예산을 세우기 전에 Qwen3 같은 로컬 모델을 포함해 각 모델에서 일본어 샘플을 직접 세어 보십시오.
+- **중국** 중국의 데이터 보안법(数据安全法)과 관련 규정은 업무 데이터의 국외 전송을 제한할 수 있으므로, 해외 클라우드 API를 쓰기 전에 법률 자문을 받으십시오. Qwen3(알리바바) 등을 이용한 로컬 추론은 데이터를 자체 서버에 둡니다.
+- **"긴 리서치 작업(5~10턴)":** Claude Opus 5.5를 사용하고 5턴마다 기록을 요약으로 바꾸십시오. 예: Opus 5.5에서 입력 2만, 출력 4,000토큰은 약 $0.16입니다.
+- **"모델 간 출력 비교":** 같은 프롬프트를 GPT-6.2 Sol, Claude Opus 5.5, GPT-6 Luna에 보내 품질과 비용을 비교하고 기준을 충족하는 가장 저렴한 모델을 고르십시오. 모델당 입력 500, 출력 500토큰이면 $0.02 미만입니다.
+- **이미지 토큰 간과:** Claude에서 1,000×1,000 px 이미지는 약 1,300토큰이며 큰 이미지는 약 4,800토큰까지 올라갑니다. 업로드 전에 크기를 줄이거나 필요한 영역만 자르십시오.
+- **많은 변형을 정가로 테스트:** 20가지 변형은 호출 한 번의 약 20배 비용입니다. 작은 샘플로 먼저 시험하고, 결과가 급하지 않으면 배치 API(OpenAI와 Anthropic은 절반 요금)를 사용하십시오.
+- **대화 중 모델 전환:** API 호출마다 기록이 다시 전송되며 새 모델은 이전 모델의 프롬프트 캐시를 쓸 수 없으므로, 전환 직후 첫 호출은 캐시 없는 요금이 적용됩니다.
+- 토큰은 AI 모델이 처리하는 가장 작은 텍스트 단위입니다. 약 3~4자 또는 영어 단어의 ¾에 해당합니다. "ChatGPT"는 2개의 토큰으로 계산됩니다. 모든 입력 토큰과 출력 토큰에 대해 요금이 청구되며, 출력 토큰은 일반적으로 입력 토큰보다 5~8배 더 비쌉니다.
+- 요청 속도 제한은 분당 요청 수(RPM)와 분당 토큰 수(TPM)의 상한이며 제공업체, 모델, 등급에 따라 다릅니다. 예: OpenAI는 Build 등급 GPT Sol 모델에 5,000 RPM, 100만 TPM을, Anthropic은 Start 등급 Claude Opus 5.5에 4,000 RPM, 입력 200만 TPM을 안내합니다. 요청을 분산하고, 급하지 않은 작업은 배치로 보내거나 상위 등급으로 올리십시오.
+- 영어 1,000단어 글은 약 1,300토큰입니다. Anthropic은 PDF 페이지당 1,500~3,000토큰으로 안내하므로 10페이지 PDF는 15,000~30,000토큰이 될 수 있습니다. 1,000×1,000 px 이미지는 Claude에서 약 1,300토큰입니다. 다른 제공업체는 다르게 계산합니다.
+- 정해진 수는 없습니다. 영어 기준 대략적으로 짧은 질문은 30토큰 미만, 한 단락은 약 100토큰, 예시가 있는 프롬프트는 수백 토큰입니다. 시스템 프롬프트, 대화 기록, 첨부 문서가 더해지면 수천에 이를 수 있습니다. 정확한 수는 API 응답에 표시됩니다.
+- 3,000토큰은 영어 약 2,250단어, 4~5페이지 분량입니다. 프롬프트에서는 보통 긴 시스템 프롬프트, 대화 기록 또는 첨부 문서를 뜻합니다.
+- 1,000단어 프롬프트는 영어에서 약 1,300토큰입니다. 다른 언어는 더 많은 경우가 흔합니다. 정확한 수는 단어 선택과 모델의 토크나이저에 따라 다릅니다.
+- 네, 자주 재사용하는 프롬프트라면 그렇습니다. 500토큰을 300으로 줄이면 GPT-6.2 Sol에서 호출당 $0.0004, 하루 1,000회면 연간 $146가 절약됩니다. 출력 길이 제한과 모델 선택의 효과가 더 큽니다. GPT-6 Luna의 토큰 단가는 GPT-6.2 Sol의 20분의 1입니다.
+- API는 100만 토큰 단위로 요금을 매깁니다. 입력 100만 토큰이 $2.00(GPT-6.2 Sol)이면 1,000토큰은 $0.002, $0.10(GPT-6 Luna)이면 $0.0001입니다. 출력 토큰은 더 비쌉니다.
+- 그렇습니다. 입력은 토큰 단위로 청구되므로 두 배 긴 프롬프트는 호출할 때마다 입력 비용이 약 두 배입니다. 표현 방식도 영향을 줍니다. 군더더기와 반복되는 맥락은 토큰을 늘립니다. 출력은 단가가 높아 응답 길이의 영향이 더 큰 경우가 많습니다.
+- 해당 모델에서 분당 약 6,000토큰까지 처리할 수 있다는 뜻입니다. 3,000토큰 요청 두 건이면 소진되며, 이후 호출은 용량이 돌아올 때까지 오류(HTTP 429)를 받습니다. 프롬프트를 줄이고, 최대 출력 길이를 현실적으로 설정하고, 요청을 분산하십시오.
+- 그렇습니다. 모델 계열마다 토크나이저가 다릅니다. Anthropic에 따르면 Claude 4.7 이후 모델은 같은 텍스트에 대해 이전 Claude보다 약 30% 많은 토큰을 만듭니다. 토큰 단가뿐 아니라 작업 한 건당 비용을 비교하십시오.
+- 토큰당 가격이 가장 낮은 AI 모델은 무엇입니까?
+- 위 표의 모델 중 GPT-6 Luna와 Claude Haiku 5.5(10만 토큰 이하 프롬프트)의 정가가 가장 낮습니다. 100만 토큰당 입력 $0.10, 출력 $0.50입니다. 로컬 모델은 토큰 요금이 없지만 하드웨어와 전기가 필요합니다. 어떤 모델이 해당 작업에 가장 적은 토큰을 쓰는지는 PromptQuorum에서 테스트하지 않았습니다.
+- 요청당 토큰 비용을 예측하기 어려운 AI 제품은 가격을 어떻게 정해야 합니까?
+- 토큰 과금은 API 비용을 거의 그대로 따라갑니다. 요청이나 결과 단위 과금은 고객에게 단순하지만 변동 위험은 판매자가 집니다. 실제 요청의 사용량을 측정하고, 평균이 아닌 높은 백분위수로 책정하며, 출력 길이와 사용 한도를 설정하십시오. 토큰 비용에 대한 표준 마진은 없습니다.
+- OpenAI [요금 페이지](https://chatgpt.com/pricing)는 요금제별 컨텍스트 창을 안내합니다. Instant 모델은 Free 27K, Go와 Plus 54K, Pro 128K이며, 추론 모델은 Go와 Plus 256K, Pro 400K 토큰입니다. 일부는 시스템 지시용으로 예약됩니다. API의 GPT-6.2 Sol은 1,050,000토큰입니다.
+- [OpenAI API pricing](https://developers.openai.com/api/docs/pricing)
+- [Anthropic Claude pricing](https://platform.claude.com/docs/en/about-claude/pricing)
+- [Google Gemini API pricing](https://aistudio.google.com/docs/pricing)
+- [OpenAI rate limits](https://developers.openai.com/api/docs/guides/rate-limits)
+- [Anthropic rate limits](https://platform.claude.com/docs/en/api/rate-limits)
+- [Anthropic: image token cost](https://platform.claude.com/docs/en/build-with-claude/vision)
+- [Anthropic: PDF token cost](https://platform.claude.com/docs/en/build-with-claude/pdf-support)
+- [ChatGPT plans and context windows](https://chatgpt.com/pricing)
+- [Llama 3.1 in the Ollama library](https://ollama.com/library/llama3.1)
+
+## 2026-12-13 (vs origin/main)
+- Input and output token costs for major AI models, list prices as of 2026-12-13
+- Input: $4.00/1M tokens. Output: $20.00/1M tokens.
+- Use GPT-6 Luna or Gemini 3.5 Flash-Lite — 4–20× cheaper per token than GPT-6.2 Sol. Claude Haiku 5.5 is 20× cheaper. Test accuracy on your own examples.
+- **A token is the smallest unit of text an AI model processes, approximately 3–4 characters or ¾ of an English word.** In English text, "ChatGPT" counts as 2 tokens, and "Hello, how are you?" is roughly 5–6 tokens. Other languages often need more tokens for the same content, and each model tokenizes 
+- You pay separately for input tokens and output tokens — output tokens typically cost 5–8× more. So long verbose outputs are where costs spike.
+- **Attached files or images:** The cost depends on size. Anthropic documents about 1,300 tokens for a 1,000×1,000 px image (up to about 4,800 for large images on its newest models) and typically 1,500–3,000 tokens per PDF page.
+- **Model output:** The generated response is counted in full at output token rates (usually 5–8× higher than input rates).
+- Prices vary widely with model capability. All figures below are public list prices in USD as of December 13, 2026. In this list, output tokens cost 5–8× more than input tokens, which is where costs add up fastest. The model choice is the biggest cost lever — see [how to pick between GPT-6, Claude, a
+- Gemini 3.8 Flash costs $0.75 / $3.75 until 31 December 2026 and $1.50 / $7.50 from 1 January 2027. Claude Haiku 5.5 costs $0.10 / $0.50 for prompts up to 100,000 tokens and $0.50 / $2.50 above that. The GPT rates apply to requests up to 272,000 input tokens. Gemini 4 Argon is deprecated: from 15 Dec
+- Check current rates: [OpenAI pricing](https://developers.openai.com/api/docs/pricing) · [Anthropic pricing](https://platform.claude.com/docs/en/about-claude/pricing) · [Google pricing](https://aistudio.google.com/docs/pricing)
+- **Three things change the bill beyond the list price.** Prompt caching: repeated input read from cache is much cheaper (GPT-6.2 Sol $0.10, Claude Opus 5.5 $0.20 per 1M tokens), while writing to the cache can cost extra. Batch processing: OpenAI and Anthropic list these models at half price for batch
+- Google [Gemini 4 Carbon](https://gemini.google.com)
+- Anthropic [Claude Sonnet 5.5](https://www.anthropic.com/claude)
+- OpenAI [GPT-6.3 Astra](https://developers.openai.com/api/docs/pricing)
+- **Published examples:** OpenAI lists 5,000 requests and 1,000,000 tokens per minute for GPT Sol models on its Build tier. Anthropic lists 4,000 requests, 2,000,000 input tokens and 400,000 output tokens per minute for Claude Opus 5.5 on its Start tier. Google shows your Gemini limits in AI Studio. C
+- **Not every task requires OpenAI GPT-6.2 Sol or Anthropic Claude Opus.** Simple classification, factual Q&A, and many automated tasks often run well on cheaper models — and the cost difference is large.
+- **Hardware costs:** The Llama 3.1 8B download in Ollama is 4.9 GB and fits a GPU with about 8 GB of VRAM; the 70B download is 43 GB. GPU memory is the limiting factor.
+- **Latency trade-off:** Local speed depends on model size and your hardware; cloud speed depends on the network and provider load. Measure both with your own prompts.
+- **EU / GDPR** If your prompts contain personal data and you send them to a cloud AI API, GDPR rules on processors (Article 28, data processing agreement) and, for transfers outside the EU, on international transfers can apply. That work is part of the cost of an API call and does not appear in price
+- With a local model via Ollama, prompts are processed on your own hardware, so no AI provider receives them. Your other GDPR duties still apply. At high volume, local inference can be economically competitive despite the hardware cost.
+- German organizations that work with BSI IT-Grundschutz can use API token logs when documenting data flows. Whether that is sufficient depends on your own assessment.
+- **Japan** Japanese text is often split into more tokens than English text with the same meaning, but the difference depends on the model\'s tokenizer. Count your own Japanese samples with each model, including local models such as Qwen3, before you budget.
+- **China** China\'s Data Security Law (数据安全法) and related rules can restrict sending business data abroad, so get legal advice before using a foreign cloud API. Local inference, for example with Qwen3 (Alibaba), keeps the data on your own servers.
+- **"Long research task (5–10 turns)":** Use Claude Opus 5.5. After every 5 turns, replace the history with a summary. Example: 20,000 input and 4,000 output tokens on Opus 5.5 cost about $0.16.
+- **"Privacy-sensitive workflow":** Route to Ollama or LM Studio running locally. Manage context window: 4k–8k tokens for 8GB VRAM, 16k–32k for 16GB. Zero API costs. Accept slightly lower quality in exchange for keeping data on your own hardware.
+- **"Comparing outputs across models":** Send one prompt to GPT-6.2 Sol, Claude Opus 5.5 and GPT-6 Luna, compare quality and cost, and pick the cheapest model that meets your bar. With 500 input and 500 output tokens per model, this costs under $0.02.
+- **Forgetting image tokens:** A 1,000×1,000 px image is about 1,300 tokens on Claude, and large images can reach about 4,800. Downscale images or crop to the relevant region before uploading.
+- **Testing many variations at full price:** 20 variations cost about 20× one call. Test on a small sample, and use a batch API (half price at OpenAI and Anthropic) when results can wait.
+- **Switching models mid-conversation:** Each API call resends the history, and a new model cannot use the old model\'s prompt cache, so the first call after a switch pays the uncached rate.
+- A token is the smallest unit of text an AI model processes — approximately 3–4 characters or ¾ of an English word. "ChatGPT" counts as 2 tokens. You are billed for every input token and every output token, with output tokens typically costing 5–8× more than input tokens.
+- Rate limits cap requests per minute (RPM) and tokens per minute (TPM); they differ by provider, model and tier. Examples: OpenAI lists 5,000 RPM and 1,000,000 TPM for GPT Sol models on its Build tier; Anthropic lists 4,000 RPM and 2,000,000 input TPM for Claude Opus 5.5 on its Start tier. To stay be
+- A 1,000-word article is roughly 1,300 tokens in English. Anthropic documents 1,500–3,000 tokens per PDF page, so a 10-page PDF can reach 15,000–30,000 tokens there. A 1,000×1,000 px image is about 1,300 tokens on Claude. Other providers count differently.
+- There is no fixed number. As a rule of thumb for English, a short question is under 30 tokens, a paragraph about 100 and a prompt with examples a few hundred. System prompt, chat history and attached documents come on top and can reach thousands. The API response reports the exact count.
+- 3,000 tokens is roughly 2,250 English words, about four to five pages. In a prompt this usually means a long system prompt, conversation history or an attached document.
+- A 1,000-word prompt is roughly 1,300 tokens in English. Other languages often need more. The exact number depends on the words used and on the model\'s tokenizer.
+- Yes, if the prompt is reused often. Trimming 500 tokens to 300 saves $0.0004 per call on GPT-6.2 Sol, or $146 a year at 1,000 calls per day. Output limits and model choice matter more: GPT-6 Luna costs 20× less per token than GPT-6.2 Sol.
+- How much does one AI token cost?
+- APIs price tokens per million. At $2.00 per 1M input tokens (GPT-6.2 Sol), 1,000 tokens cost $0.002. At $0.10 (GPT-6 Luna), 1,000 tokens cost $0.0001. Output tokens cost more.
+- Do longer prompts use more tokens and cost more?
+- Yes. Input is billed per token, so a prompt twice as long costs about twice as much in input, on every call. Phrasing matters too: filler and repeated context add tokens. The length of the reply often matters even more, because output costs more per token.
+- What does a limit of 6,000 tokens per minute mean?
+- Your account can push about 6,000 tokens per minute through that model. Two requests of 3,000 tokens use it up, and further calls get an error (HTTP 429) until capacity returns. Shorten prompts, set a realistic maximum output length and spread requests out.
+- Do different models count tokens differently?
+- Yes. Each model family has its own tokenizer. Anthropic states that Claude 4.7 and later models produce about 30% more tokens for the same text than earlier Claude models. Compare cost per completed task, not only price per token.
+- Which AI model has the lowest price per token?
+- Of the models in the table above, GPT-6 Luna and Claude Haiku 5.5 (prompts up to 100,000 tokens) have the lowest list price: $0.10 input and $0.50 output per 1M tokens. Local models have no per-token fee but need hardware and power. PromptQuorum has not tested which model needs the fewest tokens for
+- How should I price an AI product when token cost per request is unpredictable?
+- Billing per token follows your API cost closely. Billing per request or per result is easier for customers but leaves the variation with you. Measure usage on real requests, price from a high percentile instead of the average, cap output length and set usage limits. There is no standard margin on to
+- What is ChatGPT\'s token limit?
+- OpenAI\'s [pricing page](https://chatgpt.com/pricing) lists context windows by plan: Instant models have 27K tokens on Free, 54K on Go and Plus and 128K on Pro; reasoning models have 256K on Go and Plus and 400K on Pro. Part of the window is reserved for system instructions. In the API, GPT-6.2 Sol 
+- [OpenAI API pricing](https://developers.openai.com/api/docs/pricing)
+- [Anthropic Claude pricing](https://platform.claude.com/docs/en/about-claude/pricing)
+- [Google Gemini API pricing](https://aistudio.google.com/docs/pricing)
+- [OpenAI rate limits](https://developers.openai.com/api/docs/guides/rate-limits)
+- [Anthropic rate limits](https://platform.claude.com/docs/en/api/rate-limits)
+- [Anthropic: image token cost](https://platform.claude.com/docs/en/build-with-claude/vision)
+- [Anthropic: PDF token cost](https://platform.claude.com/docs/en/build-with-claude/pdf-support)
+- [ChatGPT plans and context windows](https://chatgpt.com/pricing)
+- [Llama 3.1 in the Ollama library](https://ollama.com/library/llama3.1)
+- Nutzen Sie GPT-6 Luna oder Gemini 3.5 Flash-Lite – pro Token 4- bis 20-mal günstiger als GPT-6.2 Sol. Claude Haiku 5.5 ist 20-mal günstiger. Prüfen Sie die Genauigkeit an eigenen Beispielen.
+- **Ein Token ist die kleinste Texteinheit, die ein KI-Modell verarbeitet — etwa 3–4 Zeichen oder ¾ eines englischen Wortes.** Im Englischen zählt „ChatGPT" als 2 Tokens, und „Hallo, wie geht es dir?" sind etwa 5–6 Tokens. Andere Sprachen benötigen für denselben Inhalt oft mehr Tokens, und jedes Model
+- Sie zahlen getrennt für Input- und Output-Tokens — Output-Tokens kosten typischerweise 5–8× mehr. Lange ausführliche Ausgaben sind der Ort, wo die Kosten explodieren.
+- **Angehängte Dateien oder Bilder:** Die Kosten hängen von der Größe ab. Anthropic nennt etwa 1.300 Tokens für ein Bild mit 1.000×1.000 px (bei großen Bildern auf den neuesten Modellen bis etwa 4.800) und typischerweise 1.500–3.000 Tokens pro PDF-Seite.
+- **Modellausgabe:** Die generierte Antwort wird vollständig zu Output-Token-Raten gezählt (typischerweise 5–8× höher als Input-Raten).
+- Die Preise hängen stark von der Modellleistung ab. Alle Angaben unten sind öffentliche Listenpreise in US-Dollar, Stand 13. Dezember 2026. In dieser Liste kosten Output-Tokens das 5- bis 8-Fache der Input-Tokens – dort summieren sich die Kosten am schnellsten. Die Modellwahl ist der größte Kostenheb
+- Gemini 3.8 Flash kostet bis zum 31. Dezember 2026 $0,75 / $3,75 und ab dem 1. Januar 2027 $1,50 / $7,50. Claude Haiku 5.5 kostet bei Prompts bis 100.000 Tokens $0,10 / $0,50, darüber $0,50 / $2,50. Die GPT-Preise gelten für Anfragen bis 272.000 Input-Tokens. Gemini 4 Argon ist abgekündigt: Ab dem 15
+- Aktuelle Preise prüfen: [OpenAI-Preise](https://developers.openai.com/api/docs/pricing) · [Anthropic-Preise](https://platform.claude.com/docs/en/about-claude/pricing) · [Google-Preise](https://aistudio.google.com/docs/pricing)
+- **Drei Dinge verändern die Rechnung über den Listenpreis hinaus.** Prompt-Caching: Wiederholter Input aus dem Cache ist viel günstiger (GPT-6.2 Sol $0,10, Claude Opus 5.5 $0,20 pro 1M Tokens), das Schreiben in den Cache kann extra kosten. Batch-Verarbeitung: OpenAI und Anthropic berechnen für diese 
+- Google [Gemini 4 Carbon](https://gemini.google.com)
+- Anthropic [Claude Sonnet 5.5](https://www.anthropic.com/claude)
+- OpenAI [GPT-6.3 Astra](https://developers.openai.com/api/docs/pricing)
+- **Veröffentlichte Beispiele:** OpenAI nennt für GPT-Sol-Modelle in der Stufe Build 5.000 Anfragen und 1.000.000 Tokens pro Minute. Anthropic nennt für Claude Opus 5.5 in der Stufe Start 4.000 Anfragen, 2.000.000 Input- und 400.000 Output-Tokens pro Minute. Google zeigt Ihre Gemini-Limits im AI Studi
+- **Nicht jede Aufgabe erfordert OpenAI GPT-6.2 Sol oder Anthropic Claude Opus.** Einfache Klassifizierung, faktische Q&A und viele automatisierte Aufgaben funktionieren oft gut auf günstigeren Modellen — und der Kostenunterschied ist groß.
+- **Hardware-Kosten:** Der Download von Llama 3.1 8B in Ollama ist 4,9 GB groß und passt auf eine GPU mit etwa 8 GB VRAM; die 70B-Variante umfasst 43 GB. Der GPU-Speicher ist der begrenzende Faktor.
+- **Abwägung bei der Latenz:** Lokal hängt das Tempo von Modellgröße und Hardware ab, in der Cloud von Netzwerk und Auslastung des Anbieters. Messen Sie beides mit Ihren eigenen Prompts.
+- **EU / DSGVO** Enthalten Ihre Prompts personenbezogene Daten und senden Sie diese an eine Cloud-KI-API, können die DSGVO-Regeln zur Auftragsverarbeitung (Artikel 28, Vertrag) und bei Übermittlungen außerhalb der EU die Regeln für Drittlandtransfers greifen. Dieser Aufwand gehört zu den Kosten eines 
+- Mit einem lokalen Modell über Ollama werden die Prompts auf Ihrer eigenen Hardware verarbeitet, sodass kein KI-Anbieter sie erhält. Ihre übrigen DSGVO-Pflichten bleiben bestehen. Bei hohem Volumen kann lokale Inferenz trotz der Hardwarekosten wirtschaftlich konkurrenzfähig sein.
+- Deutsche Organisationen, die mit dem BSI IT-Grundschutz arbeiten, können Token-Protokolle der API bei der Dokumentation von Datenflüssen nutzen. Ob das ausreicht, müssen Sie selbst bewerten.
+- **Japan** Japanischer Text wird oft in mehr Tokens zerlegt als englischer Text gleichen Inhalts; wie groß der Unterschied ist, hängt vom Tokenizer des Modells ab. Zählen Sie vor der Budgetplanung eigene japanische Beispiele mit jedem Modell, auch mit lokalen wie Qwen3.
+- **China** Chinas Datensicherheitsgesetz (数据安全法) und verwandte Regeln können die Übermittlung von Geschäftsdaten ins Ausland einschränken; holen Sie vor der Nutzung einer ausländischen Cloud-API Rechtsrat ein. Lokale Inferenz, etwa mit Qwen3 (Alibaba), belässt die Daten auf Ihren Servern.
+- **„Lange Rechercheaufgabe (5–10 Runden)":** Nutzen Sie Claude Opus 5.5. Ersetzen Sie nach jeweils 5 Runden den Verlauf durch eine Zusammenfassung. Beispiel: 20.000 Input- und 4.000 Output-Tokens kosten auf Opus 5.5 etwa $0,16.
+- **„Datenschutzsensitiver Workflow":** Route zu Ollama oder LM Studio, die lokal ausgeführt werden. Verwalten Sie Kontextfenster: 4k–8k Tokens für 8GB VRAM, 16k–32k für 16GB. Null API-Kosten. Akzeptieren Sie dafür etwas niedrigere Qualität; die Daten bleiben auf Ihrer Hardware.
+- **„Ausgaben mehrerer Modelle vergleichen":** Senden Sie einen Prompt an GPT-6.2 Sol, Claude Opus 5.5 und GPT-6 Luna, vergleichen Sie Qualität und Kosten und wählen Sie das günstigste Modell, das Ihren Anspruch erfüllt. Bei je 500 Input- und Output-Tokens kostet das unter $0,02.
+- **Bild-Tokens vergessen:** Ein Bild mit 1.000×1.000 px hat bei Claude etwa 1.300 Tokens, große Bilder bis etwa 4.800. Verkleinern Sie Bilder oder schneiden Sie sie vor dem Hochladen auf den relevanten Ausschnitt zu.
+- **Viele Varianten zum vollen Preis testen:** 20 Varianten kosten etwa das 20-Fache eines Aufrufs. Testen Sie an einer kleinen Stichprobe und nutzen Sie eine Batch-API (bei OpenAI und Anthropic halber Preis), wenn die Ergebnisse warten können.
+- **Modellwechsel mitten im Gespräch:** Jeder API-Aufruf sendet den Verlauf erneut, und ein neues Modell kann den Prompt-Cache des alten nicht nutzen. Der erste Aufruf nach dem Wechsel kostet daher den Preis ohne Cache.
+- Ein Token ist die kleinste Texteinheit, die ein KI-Modell verarbeitet — etwa 3–4 Zeichen oder ¾ eines englischen Wortes. „ChatGPT" zählt als 2 Tokens. Sie werden für jeden Input-Token und jeden Output-Token abgerechnet, wobei Output-Tokens typischerweise 5–8× mehr kosten als Input-Tokens.
+- GPT-6.2 Sol kostet $2,00 pro 1M Input-Tokens und $10,00 pro 1M Output-Tokens. GPT-6 Luna kostet $0,10 pro 1M Input und $0,50 pro 1M Output — ~20× günstiger für Aufgaben, die nicht die volle GPT-6.2-Sol-Leistung benötigen.
+- Rate Limits begrenzen Anfragen pro Minute (RPM) und Tokens pro Minute (TPM); sie unterscheiden sich nach Anbieter, Modell und Stufe. Beispiele: OpenAI nennt für GPT-Sol-Modelle in der Stufe Build 5.000 RPM und 1.000.000 TPM, Anthropic für Claude Opus 5.5 in der Stufe Start 4.000 RPM und 2.000.000 In
+- Ein Artikel mit 1.000 Wörtern hat im Englischen rund 1.300 Tokens. Anthropic nennt 1.500–3.000 Tokens pro PDF-Seite, ein 10-seitiges PDF kann dort also 15.000–30.000 Tokens erreichen. Ein Bild mit 1.000×1.000 px hat bei Claude etwa 1.300 Tokens. Andere Anbieter zählen anders.
+- Eine feste Zahl gibt es nicht. Als Faustregel für Englisch: Eine kurze Frage hat unter 30 Tokens, ein Absatz etwa 100, ein Prompt mit Beispielen einige Hundert. System-Prompt, Chatverlauf und Dokumente kommen hinzu und können Tausende erreichen. Die API-Antwort nennt die genaue Zahl.
+- 3.000 Tokens entsprechen grob 2.250 englischen Wörtern, also etwa vier bis fünf Seiten. In einem Prompt bedeutet das meist einen langen System-Prompt, Gesprächsverlauf oder ein angehängtes Dokument.
+- Ein Prompt mit 1.000 Wörtern hat im Englischen rund 1.300 Tokens. Andere Sprachen brauchen oft mehr. Die genaue Zahl hängt von der Wortwahl und dem Tokenizer des Modells ab.
+- Mit 1 Million Tokens: 2.000–6.667 Prompts, wenn jeder Prompt durchschnittlich 150–500 Tokens hat. GPT-6-Luna-Prompts (~300 Tokens) = ~3.333 Prompts. GPT-6.2 Sol-Prompts (~500 Tokens) = ~2.000 Prompts. Die tatsächliche Anzahl hängt von Prompt-Größe und Ausgabelänge ab.
+- Ja, wenn der Prompt oft wiederverwendet wird. Die Kürzung von 500 auf 300 Tokens spart bei GPT-6.2 Sol $0,0004 pro Aufruf, bei 1.000 Aufrufen täglich $146 im Jahr. Längenbegrenzung der Ausgabe und Modellwahl wirken stärker: GPT-6 Luna kostet pro Token ein Zwanzigstel von GPT-6.2 Sol.
+- Wie viel kostet ein KI-Token?
+- APIs rechnen pro Million Tokens ab. Bei $2,00 pro 1M Input-Tokens (GPT-6.2 Sol) kosten 1.000 Tokens $0,002, bei $0,10 (GPT-6 Luna) $0,0001. Output-Tokens sind teurer.
+- Verbrauchen längere Prompts mehr Tokens und kosten sie mehr?
+- Ja. Input wird pro Token berechnet, ein doppelt so langer Prompt kostet beim Input also etwa doppelt so viel – bei jedem Aufruf. Auch die Formulierung zählt: Füllwörter und wiederholter Kontext erhöhen die Tokenzahl. Die Antwortlänge wiegt oft schwerer, weil Output pro Token teurer ist.
+- Was bedeutet ein Limit von 6.000 Tokens pro Minute?
+- Ihr Konto kann bei diesem Modell rund 6.000 Tokens pro Minute verarbeiten lassen. Zwei Anfragen mit je 3.000 Tokens schöpfen das aus, weitere Aufrufe erhalten einen Fehler (HTTP 429), bis wieder Kapazität frei ist. Kürzen Sie Prompts, setzen Sie eine realistische maximale Ausgabelänge und verteilen 
+- Zählen verschiedene Modelle Tokens unterschiedlich?
+- Ja. Jede Modellfamilie hat ihren eigenen Tokenizer. Laut Anthropic erzeugen Claude 4.7 und neuere Modelle für denselben Text etwa 30 % mehr Tokens als ältere Claude-Modelle. Vergleichen Sie die Kosten pro erledigter Aufgabe, nicht nur den Preis pro Token.
+- Welches KI-Modell hat den niedrigsten Preis pro Token?
+- Von den Modellen in der Tabelle oben haben GPT-6 Luna und Claude Haiku 5.5 (Prompts bis 100.000 Tokens) den niedrigsten Listenpreis: $0,10 Input und $0,50 Output pro 1M Tokens. Lokale Modelle haben keine Token-Gebühr, brauchen aber Hardware und Strom. PromptQuorum hat nicht getestet, welches Modell 
+- Wie bepreise ich ein KI-Produkt, wenn die Token-Kosten pro Anfrage schwanken?
+- Die Abrechnung pro Token folgt Ihren API-Kosten eng. Abrechnung pro Anfrage oder Ergebnis ist für Kunden einfacher, das Schwankungsrisiko bleibt aber bei Ihnen. Messen Sie den Verbrauch echter Anfragen, kalkulieren Sie mit einem hohen Perzentil statt dem Durchschnitt, begrenzen Sie die Ausgabelänge 
+- Wie hoch ist das Token-Limit von ChatGPT?
+- Die [Preisseite](https://chatgpt.com/pricing) von OpenAI nennt Kontextfenster je Tarif: Instant-Modelle 27K Tokens in Free, 54K in Go und Plus, 128K in Pro; Reasoning-Modelle 256K in Go und Plus, 400K in Pro. Ein Teil ist für Systemanweisungen reserviert. In der API hat GPT-6.2 Sol ein Kontextfenste
+- [OpenAI API pricing](https://developers.openai.com/api/docs/pricing)
+- [Anthropic Claude pricing](https://platform.claude.com/docs/en/about-claude/pricing)
+- [Google Gemini API pricing](https://aistudio.google.com/docs/pricing)
+- [OpenAI rate limits](https://developers.openai.com/api/docs/guides/rate-limits)
+- [Anthropic rate limits](https://platform.claude.com/docs/en/api/rate-limits)
+- [Anthropic: image token cost](https://platform.claude.com/docs/en/build-with-claude/vision)
+- [Anthropic: PDF token cost](https://platform.claude.com/docs/en/build-with-claude/pdf-support)
+- [ChatGPT plans and context windows](https://chatgpt.com/pricing)
+- [Llama 3.1 in the Ollama library](https://ollama.com/library/llama3.1)
+- Usa GPT-6 Luna o Gemini 3.5 Flash-Lite: cuestan por token entre 4 y 20 veces menos que GPT-6.2 Sol. Claude Haiku 5.5 cuesta 20 veces menos. Comprueba la precisión con tus propios ejemplos.
+- **Un token es la unidad de texto más pequeña que procesa un modelo de IA, aproximadamente 3–4 caracteres o ¾ de una palabra en inglés.** En texto inglés, "ChatGPT" cuenta como 2 tokens, y "Hello, how are you?" son aproximadamente 5–6 tokens. Otros idiomas suelen necesitar más tokens para el mismo co
+- Pagas por separado los tokens de input y de output — los tokens de output cuestan típicamente 5–8× más.
+- **Archivos o imágenes adjuntos:** el coste depende del tamaño. Anthropic documenta unos 1.300 tokens para una imagen de 1.000×1.000 px (hasta unos 4.800 para imágenes grandes en sus modelos más nuevos) y normalmente 1.500–3.000 tokens por página de PDF.
+- **Output del modelo:** La respuesta generada se cuenta íntegramente a tasas de tokens de output (generalmente 5–8× más altas que las tasas de input).
+- Los precios varían mucho según la capacidad del modelo. Todas las cifras son precios de lista públicos en dólares a 13 de diciembre de 2026. En esta lista, los tokens de salida cuestan de 5 a 8 veces más que los de entrada, y ahí es donde el coste se acumula antes. La elección del modelo es la palan
+- Gemini 3.8 Flash cuesta $0.75 / $3.75 hasta el 31 de diciembre de 2026 y $1.50 / $7.50 desde el 1 de enero de 2027. Claude Haiku 5.5 cuesta $0.10 / $0.50 con prompts de hasta 100.000 tokens y $0.50 / $2.50 por encima. Las tarifas de GPT se aplican a peticiones de hasta 272.000 tokens de entrada. Gem
+- Consulta las tarifas actuales: [precios de OpenAI](https://developers.openai.com/api/docs/pricing) · [precios de Anthropic](https://platform.claude.com/docs/en/about-claude/pricing) · [precios de Google](https://aistudio.google.com/docs/pricing)
+- **Tres cosas cambian la factura más allá del precio de lista.** Caché de prompts: la entrada repetida leída de la caché es mucho más barata (GPT-6.2 Sol $0.10, Claude Opus 5.5 $0.20 por 1M de tokens), aunque escribir en la caché puede costar extra. Procesamiento por lotes: OpenAI y Anthropic cobran 
+- Google [Gemini 4 Carbon](https://gemini.google.com)
+- Anthropic [Claude Sonnet 5.5](https://www.anthropic.com/claude)
+- OpenAI [GPT-6.3 Astra](https://developers.openai.com/api/docs/pricing)
+- **Ejemplos publicados:** OpenAI indica 5.000 peticiones y 1.000.000 de tokens por minuto para los modelos GPT Sol en el nivel Build. Anthropic indica 4.000 peticiones, 2.000.000 de tokens de entrada y 400.000 de salida por minuto para Claude Opus 5.5 en el nivel Start. Google muestra tus límites de 
+- **Costes de hardware:** la descarga de Llama 3.1 8B en Ollama ocupa 4,9 GB y cabe en una GPU con unos 8 GB de VRAM; la de 70B ocupa 43 GB. La memoria de la GPU es el factor limitante.
+- **Latencia:** en local, la velocidad depende del tamaño del modelo y de tu hardware; en la nube, de la red y la carga del proveedor. Mide ambas con tus propios prompts.
+- **UE / RGPD** Si tus prompts contienen datos personales y los envías a una API de IA en la nube, pueden aplicarse las reglas del RGPD sobre encargados del tratamiento (artículo 28, contrato) y, si salen de la UE, las de transferencias internacionales. Ese trabajo forma parte del coste de cada llamad
+- Con un modelo local mediante Ollama, los prompts se procesan en tu propio hardware, así que ningún proveedor de IA los recibe. Tus demás obligaciones del RGPD siguen vigentes. Con mucho volumen, la inferencia local puede ser económicamente competitiva pese al coste del hardware.
+- Las organizaciones alemanas que trabajan con BSI IT-Grundschutz pueden usar los registros de tokens de la API al documentar flujos de datos. Que baste o no depende de tu propia evaluación.
+- **Japón** El texto japonés suele dividirse en más tokens que el texto inglés con el mismo significado, pero la diferencia depende del tokenizador del modelo. Antes de presupuestar, cuenta tus propios ejemplos en japonés con cada modelo, incluidos los locales como Qwen3.
+- **China** La Ley de Seguridad de Datos de China (数据安全法) y normas relacionadas pueden restringir el envío de datos empresariales al extranjero; pide asesoramiento legal antes de usar una API en la nube extranjera. La inferencia local, por ejemplo con Qwen3 (Alibaba), mantiene los datos en tus servido
+- **"Investigación larga (5–10 turnos)":** usa Claude Opus 5.5. Cada 5 turnos, sustituye el historial por un resumen. Ejemplo: 20.000 tokens de entrada y 4.000 de salida en Opus 5.5 cuestan unos $0.16.
+- **"Comparar respuestas entre modelos":** envía un prompt a GPT-6.2 Sol, Claude Opus 5.5 y GPT-6 Luna, compara calidad y coste y elige el más barato que cumpla tu nivel. Con 500 tokens de entrada y 500 de salida por modelo cuesta menos de $0.02.
+- **Olvidar los tokens de imagen:** una imagen de 1.000×1.000 px son unos 1.300 tokens en Claude, y las grandes pueden llegar a unos 4.800. Reduce o recorta las imágenes antes de subirlas.
+- **Probar muchas variantes a precio completo:** 20 variantes cuestan unas 20 veces una llamada. Prueba con una muestra pequeña y usa una API por lotes (mitad de precio en OpenAI y Anthropic) cuando los resultados puedan esperar.
+- **Cambiar de modelo en mitad de la conversación:** cada llamada vuelve a enviar el historial y el modelo nuevo no puede usar la caché del anterior, así que la primera llamada tras el cambio paga la tarifa sin caché.
+- Un token es la unidad de texto más pequeña que procesa un modelo de IA — aproximadamente 3–4 caracteres o ¾ de una palabra en inglés. "ChatGPT" cuenta como 2 tokens. Se te cobra por cada token de entrada y cada token de salida, y los tokens de salida suelen costar 5–8× más que los de entrada.
+- Los límites de tasa fijan peticiones por minuto (RPM) y tokens por minuto (TPM) y varían según proveedor, modelo y nivel. Ejemplos: OpenAI indica 5.000 RPM y 1.000.000 TPM para los modelos GPT Sol en el nivel Build; Anthropic, 4.000 RPM y 2.000.000 TPM de entrada para Claude Opus 5.5 en el nivel Sta
+- Un artículo de 1.000 palabras son unos 1.300 tokens en inglés. Anthropic documenta 1.500–3.000 tokens por página de PDF, así que un PDF de 10 páginas puede llegar a 15.000–30.000 tokens. Una imagen de 1.000×1.000 px son unos 1.300 tokens en Claude. Otros proveedores cuentan de otra forma.
+- No hay una cifra fija. Como regla orientativa en inglés, una pregunta corta tiene menos de 30 tokens, un párrafo unos 100 y un prompt con ejemplos unos cientos. El prompt de sistema, el historial y los documentos se suman y pueden llegar a miles. La respuesta de la API da el recuento exacto.
+- 3.000 tokens son aproximadamente 2.250 palabras en inglés, unas cuatro o cinco páginas. En un prompt suele significar un prompt de sistema largo, historial o un documento adjunto.
+- Un prompt de 1.000 palabras son aproximadamente 1.300 tokens en inglés. Otros idiomas suelen necesitar más. La cifra exacta depende de las palabras usadas y del tokenizador del modelo.
+- Sí, si el prompt se reutiliza a menudo. Recortar de 500 a 300 tokens ahorra $0.0004 por llamada en GPT-6.2 Sol, o $146 al año con 1.000 llamadas diarias. Limitar la salida y elegir bien el modelo pesan más: GPT-6 Luna cuesta por token 20 veces menos que GPT-6.2 Sol.
+- ¿Cuánto cuesta un token de IA?
+- Las API cobran por millón de tokens. A $2.00 por 1M de tokens de entrada (GPT-6.2 Sol), 1.000 tokens cuestan $0.002; a $0.10 (GPT-6 Luna), $0.0001. Los tokens de salida son más caros.
+- ¿Los prompts más largos usan más tokens y cuestan más?
+- Sí. La entrada se cobra por token, así que un prompt el doble de largo cuesta aproximadamente el doble en entrada, en cada llamada. La redacción también cuenta: el relleno y el contexto repetido suman tokens. La longitud de la respuesta suele pesar más, porque la salida es más cara por token.
+- ¿Qué significa un límite de 6.000 tokens por minuto?
+- Tu cuenta puede procesar unos 6.000 tokens por minuto con ese modelo. Dos peticiones de 3.000 tokens lo agotan y las siguientes reciben un error (HTTP 429) hasta que haya capacidad. Acorta los prompts, fija una longitud máxima de salida realista y espacia las peticiones.
+- ¿Cuentan los tokens igual todos los modelos?
+- No. Cada familia de modelos tiene su tokenizador. Anthropic indica que Claude 4.7 y posteriores producen alrededor de un 30 % más de tokens para el mismo texto que los Claude anteriores. Compara el coste por tarea completada, no solo el precio por token.
+- ¿Cuál es la IA que gasta menos y cuesta menos por token?
+- De los modelos de la tabla, GPT-6 Luna y Claude Haiku 5.5 (prompts de hasta 100.000 tokens) tienen el precio de lista más bajo: $0.10 de entrada y $0.50 de salida por 1M de tokens. Los modelos locales no cobran por token, pero requieren hardware y electricidad. PromptQuorum no ha probado qué modelo 
+- ¿Cómo pongo precio a un producto de IA si el coste en tokens por petición es impredecible?
+- Cobrar por token sigue de cerca tu coste de API. Cobrar por petición o por resultado es más fácil para el cliente, pero la variación la asumes tú. Mide el consumo de peticiones reales, calcula con un percentil alto en vez de la media, limita la salida y fija límites de uso. No existe un margen están
+- ¿Cuál es el límite de tokens de ChatGPT?
+- La [página de precios](https://chatgpt.com/pricing) de OpenAI indica ventanas de contexto por plan: modelos Instant, 27K tokens en Free, 54K en Go y Plus y 128K en Pro; modelos de razonamiento, 256K en Go y Plus y 400K en Pro. Una parte se reserva para instrucciones del sistema. En la API, GPT-6.2 S
+- [OpenAI API pricing](https://developers.openai.com/api/docs/pricing)
+- [Anthropic Claude pricing](https://platform.claude.com/docs/en/about-claude/pricing)
+- [Google Gemini API pricing](https://aistudio.google.com/docs/pricing)
+- [OpenAI rate limits](https://developers.openai.com/api/docs/guides/rate-limits)
+- [Anthropic rate limits](https://platform.claude.com/docs/en/api/rate-limits)
+- [Anthropic: image token cost](https://platform.claude.com/docs/en/build-with-claude/vision)
+- [Anthropic: PDF token cost](https://platform.claude.com/docs/en/build-with-claude/pdf-support)
+- [ChatGPT plans and context windows](https://chatgpt.com/pricing)
+- [Llama 3.1 in the Ollama library](https://ollama.com/library/llama3.1)
+- استخدم GPT-6 Luna أو Gemini 3.5 Flash-Lite — سعر الرمز أرخص من GPT-6.2 Sol بمقدار 4–20 ضعفًا. وClaude Haiku 5.5 أرخص بعشرين ضعفًا. تحقق من الدقة بأمثلتك الخاصة.
+- **الرمز هو أصغر وحدة نصية يعالجها نموذج الذكاء الاصطناعي — نحو 3–4 أحرف أو ¾ من كلمة إنجليزية.** في النص الإنجليزي، تُعدّ "ChatGPT" رمزَين، و"Hello, how are you?" نحو 5–6 رموز. كثيرًا ما تحتاج اللغات الأخرى إلى رموز أكثر للمحتوى نفسه، ويقسّم كل نموذج النص بطريقته. يُحتسب عليك كل رمز في طلبك (مدخلات)
+- تدفع بشكل منفصل لرموز المدخلات والمخرجات — رموز المخرجات تكلف عادةً 5–8 أضعاف أكثر.
+- **الملفات أو الصور المرفقة:** تعتمد التكلفة على الحجم. توثّق Anthropic نحو 1,300 رمز لصورة بحجم 1,000×1,000 بكسل (وحتى نحو 4,800 للصور الكبيرة في أحدث نماذجها)، وعادةً 1,500–3,000 رمز لكل صفحة PDF.
+- **مخرجات النموذج:** الإجابة المُنتجة تُعدّ كاملةً بمعدلات رموز المخرجات (عادةً 5–8 أضعاف أعلى من معدلات المدخلات).
+- تختلف الأسعار كثيرًا حسب قدرة النموذج. جميع الأرقام أدناه أسعار معلنة بالدولار حتى 13 ديسمبر 2026. في هذه القائمة تكلف رموز المخرجات من 5 إلى 8 أضعاف رموز المدخلات، وهنا تتراكم التكلفة أسرع. اختيار النموذج هو أكبر وسيلة للتحكم في التكلفة — راجع [كيف تختار بين GPT-6 وClaude وGemini](/ar/prompt-engine
+- تبلغ تكلفة Gemini 3.8 Flash $0.75 / $3.75 حتى 31 ديسمبر 2026 و$1.50 / $7.50 من 1 يناير 2027. وتكلفة Claude Haiku 5.5 هي $0.10 / $0.50 للأوامر حتى 100,000 رمز و$0.50 / $2.50 فوق ذلك. تسري أسعار GPT على الطلبات حتى 272,000 رمز إدخال. أُوقف دعم Gemini 4 Argon: بدءًا من 15 ديسمبر 2026 تحوّل Google طلبات
+- تحقق من الأسعار الحالية: [أسعار OpenAI](https://developers.openai.com/api/docs/pricing) · [أسعار Anthropic](https://platform.claude.com/docs/en/about-claude/pricing) · [أسعار Google](https://aistudio.google.com/docs/pricing)
+- **ثلاثة أمور تغيّر الفاتورة إلى جانب السعر المعلن.** التخزين المؤقت للأوامر: المدخلات المتكررة المقروءة من الذاكرة المؤقتة أرخص كثيرًا (GPT-6.2 Sol ‏$0.10 وClaude Opus 5.5 ‏$0.20 لكل مليون رمز)، وقد تكون للكتابة فيها تكلفة إضافية. المعالجة على دفعات: تحتسب OpenAI وAnthropic نصف السعر لهذه النماذج. ا
+- Google [Gemini 4 Carbon](https://gemini.google.com)
+- Anthropic [Claude Sonnet 5.5](https://www.anthropic.com/claude)
+- OpenAI [GPT-6.3 Astra](https://developers.openai.com/api/docs/pricing)
+- **أمثلة منشورة:** تذكر OpenAI ‏5,000 طلب و1,000,000 رمز في الدقيقة لنماذج GPT Sol في مستوى Build. وتذكر Anthropic ‏4,000 طلب و2,000,000 رمز إدخال و400,000 رمز إخراج في الدقيقة لـ Claude Opus 5.5 في مستوى Start. وتعرض Google حدود Gemini الخاصة بك في AI Studio. راجع صفحة حسابك لأن الحدود تختلف حسب الن
+- **تكاليف العتاد:** حجم تنزيل Llama 3.1 8B في Ollama هو 4.9 GB ويتسع له معالج رسومي بذاكرة VRAM نحو 8 GB؛ وحجم إصدار 70B هو 43 GB. ذاكرة المعالج الرسومي هي العامل المحدِّد.
+- **زمن الاستجابة:** تعتمد السرعة محليًا على حجم النموذج وعتادك، وفي السحابة على الشبكة وحمل المزود. قِس الاثنين بأوامرك الخاصة.
+- **الاتحاد الأوروبي / GDPR** إذا احتوت أوامرك على بيانات شخصية وأرسلتها إلى API ذكاء اصطناعي سحابية، فقد تنطبق قواعد GDPR الخاصة بمعالج البيانات (المادة 28، اتفاقية معالجة)، وعند النقل خارج الاتحاد قواعد النقل الدولي. هذا العمل جزء من تكلفة كل استدعاء ولا يظهر في جداول الأسعار. هذه معلومات عامة وليست
+- مع نموذج محلي عبر Ollama تُعالَج الأوامر على عتادك الخاص، فلا يستلمها أي مزود ذكاء اصطناعي. وتبقى التزاماتك الأخرى بموجب GDPR سارية. ومع الحجم الكبير قد يكون الاستدلال المحلي مجديًا اقتصاديًا رغم تكلفة العتاد.
+- يمكن للمؤسسات الألمانية التي تعمل وفق BSI IT-Grundschutz استخدام سجلات رموز API عند توثيق تدفقات البيانات. ويعود تقدير كفايتها إلى تقييمكم.
+- **اليابان** كثيرًا ما يُقسَّم النص الياباني إلى رموز أكثر من النص الإنجليزي المماثل في المعنى، لكن الفرق يعتمد على أداة الترميز في النموذج. قبل وضع الميزانية، احسب عيناتك اليابانية في كل نموذج، ومنها النماذج المحلية مثل Qwen3.
+- **الصين** قد يقيّد قانون أمن البيانات الصيني (数据安全法) والقواعد المرتبطة به إرسال بيانات الأعمال إلى الخارج، فاستشر مختصًا قانونيًا قبل استخدام API سحابية أجنبية. الاستدلال المحلي، مثلًا باستخدام Qwen3 (علي بابا)، يُبقي البيانات على خوادمك.
+- **"مهمة بحث طويلة (5–10 جولات)":** استخدم Claude Opus 5.5 واستبدل السجل بملخص كل 5 جولات. مثال: 20,000 رمز إدخال و4,000 رمز إخراج على Opus 5.5 تكلف نحو $0.16.
+- **"مقارنة مخرجات النماذج":** أرسل الأمر نفسه إلى GPT-6.2 Sol وClaude Opus 5.5 وGPT-6 Luna، وقارن الجودة والتكلفة واختر الأرخص الذي يحقق معيارك. مع 500 رمز إدخال و500 إخراج لكل نموذج تكون التكلفة أقل من $0.02.
+- **نسيان رموز الصور:** صورة بحجم 1,000×1,000 بكسل تعادل نحو 1,300 رمز في Claude، وقد تبلغ الصور الكبيرة نحو 4,800. صغّر الصور أو اقتصّها قبل رفعها.
+- **اختبار صيغ كثيرة بالسعر الكامل:** 20 صيغة تكلف نحو 20 ضعف استدعاء واحد. اختبر على عينة صغيرة، واستخدم API الدفعات (نصف السعر لدى OpenAI وAnthropic) عندما يمكن للنتائج الانتظار.
+- **تبديل النموذج في منتصف المحادثة:** كل استدعاء يعيد إرسال السجل، ولا يستطيع النموذج الجديد استخدام الذاكرة المؤقتة للسابق، فيُحتسب أول استدعاء بعد التبديل بالسعر غير المخزّن.
+- الرمز هو أصغر وحدة نصية يعالجها نموذج الذكاء الاصطناعي — نحو 3–4 أحرف أو ¾ من كلمة إنجليزية. تُعدّ "ChatGPT" رمزَين. يُحتسب عليك كل رمز مدخل وكل رمز مخرج، وعادةً ما تكلف رموز المخرجات 5–8 أضعاف رموز المدخلات.
+- حدود المعدل تقيّد الطلبات في الدقيقة (RPM) والرموز في الدقيقة (TPM)، وتختلف حسب المزود والنموذج والمستوى. أمثلة: تذكر OpenAI ‏5,000 RPM و1,000,000 TPM لنماذج GPT Sol في مستوى Build، وتذكر Anthropic ‏4,000 RPM و2,000,000 TPM إدخال لـ Claude Opus 5.5 في مستوى Start. وزّع الطلبات، وأرسل غير العاجل على 
+- مقال إنجليزي من 1,000 كلمة يعادل نحو 1,300 رمز. توثّق Anthropic ‏1,500–3,000 رمز لكل صفحة PDF، فقد يبلغ ملف من 10 صفحات 15,000–30,000 رمز. وصورة 1,000×1,000 بكسل نحو 1,300 رمز في Claude. ويختلف العد لدى المزودين الآخرين.
+- لا يوجد رقم ثابت. تقديرًا للإنجليزية: السؤال القصير أقل من 30 رمزًا، والفقرة نحو 100، والأمر المتضمن أمثلة بضع مئات. ويضاف إليها أمر النظام وسجل المحادثة والمستندات وقد تبلغ الآلاف. وتبيّن استجابة API العدد الدقيق.
+- 3,000 رمز تعادل نحو 2,250 كلمة إنجليزية، أي أربع إلى خمس صفحات. ويعني ذلك في الأمر عادةً أمر نظام طويلًا أو سجل محادثة أو مستندًا مرفقًا.
+- أمر من 1,000 كلمة يعادل نحو 1,300 رمز بالإنجليزية. وكثيرًا ما تحتاج اللغات الأخرى إلى أكثر. يعتمد العدد الدقيق على الكلمات وأداة الترميز في النموذج.
+- نعم إذا كان الأمر يُعاد استخدامه كثيرًا. تقليصه من 500 إلى 300 رمز يوفر $0.0004 لكل استدعاء على GPT-6.2 Sol، أي $146 سنويًا عند 1,000 استدعاء يوميًا. وتحديد طول المخرجات واختيار النموذج أكبر أثرًا: سعر الرمز في GPT-6 Luna يساوي جزءًا من عشرين من GPT-6.2 Sol.
+- كم يكلف رمز الذكاء الاصطناعي الواحد؟
+- تُسعَّر واجهات API لكل مليون رمز. بسعر $2.00 لكل مليون رمز إدخال (GPT-6.2 Sol) تكلف 1,000 رمز $0.002، وبسعر $0.10 (GPT-6 Luna) تكلف $0.0001. ورموز المخرجات أغلى.
+- هل تستهلك الأوامر الأطول رموزًا أكثر وتكلف أكثر؟
+- نعم. تُحتسب المدخلات لكل رمز، فالأمر الأطول بمرتين يكلف نحو ضعف تكلفة الإدخال في كل استدعاء. وتؤثر الصياغة أيضًا: الحشو والسياق المكرر يزيدان الرموز. وكثيرًا ما يكون طول الرد أكثر تأثيرًا لأن رمز المخرجات أغلى.
+- ماذا يعني حد 6,000 رمز في الدقيقة؟
+- يمكن لحسابك معالجة نحو 6,000 رمز في الدقيقة على ذلك النموذج. طلبان بحجم 3,000 رمز يستنفدانه، وتتلقى الاستدعاءات التالية خطأ (HTTP 429) حتى تعود السعة. قصّر الأوامر، وحدد حدًا واقعيًا لطول المخرجات، ووزّع الطلبات.
+- هل تعدّ النماذج المختلفة الرموز بطرق مختلفة؟
+- نعم. لكل عائلة نماذج أداة ترميز خاصة. تذكر Anthropic أن Claude 4.7 وما بعده ينتج نحو 30% رموزًا أكثر للنص نفسه مقارنة بإصدارات Claude السابقة. قارن تكلفة المهمة المنجزة، لا سعر الرمز وحده.
+- ما نموذج الذكاء الاصطناعي الأقل سعرًا للرمز؟
+- من بين نماذج الجدول، يملك GPT-6 Luna وClaude Haiku 5.5 (للأوامر حتى 100,000 رمز) أدنى سعر معلن: $0.10 للإدخال و$0.50 للإخراج لكل مليون رمز. النماذج المحلية بلا رسوم للرمز لكنها تحتاج عتادًا وكهرباء. لم يختبر PromptQuorum أي نموذج يحتاج أقل عدد من الرموز لمهمتك.
+- كيف أسعّر منتج ذكاء اصطناعي إذا كانت تكلفة الرموز لكل طلب غير متوقعة؟
+- الفوترة بالرمز تتبع تكلفة API عن قرب. أما الفوترة بالطلب أو بالنتيجة فأسهل على العميل لكن التقلب يقع عليك. قِس استهلاك طلبات حقيقية، وسعّر على أساس مئين مرتفع لا المتوسط، وحدد طول المخرجات وحدود الاستخدام. لا يوجد هامش ربح قياسي على تكلفة الرموز.
+- تعرض [صفحة الأسعار](https://chatgpt.com/pricing) لدى OpenAI نوافذ السياق حسب الخطة: نماذج Instant بحجم 27K رمز في Free و54K في Go وPlus و128K في Pro؛ ونماذج الاستدلال 256K في Go وPlus و400K في Pro. ويُحجز جزء لتعليمات النظام. وفي API تبلغ نافذة GPT-6.2 Sol ‏1,050,000 رمز.
+- [OpenAI API pricing](https://developers.openai.com/api/docs/pricing)
+- [Anthropic Claude pricing](https://platform.claude.com/docs/en/about-claude/pricing)
+- [Google Gemini API pricing](https://aistudio.google.com/docs/pricing)
+- [OpenAI rate limits](https://developers.openai.com/api/docs/guides/rate-limits)
+- [Anthropic rate limits](https://platform.claude.com/docs/en/api/rate-limits)
+- [Anthropic: image token cost](https://platform.claude.com/docs/en/build-with-claude/vision)
+- [Anthropic: PDF token cost](https://platform.claude.com/docs/en/build-with-claude/pdf-support)
+- [ChatGPT plans and context windows](https://chatgpt.com/pricing)
+- [Llama 3.1 in the Ollama library](https://ollama.com/library/llama3.1)
+- Use GPT-6 Luna ou Gemini 3.5 Flash-Lite — por token, de 4 a 20 vezes mais baratos que o GPT-6.2 Sol. O Claude Haiku 5.5 é 20 vezes mais barato. Teste a precisão com seus próprios exemplos.
+- **Um token é a menor unidade de texto que um modelo de IA processa — aproximadamente 3–4 caracteres ou ¾ de uma palavra em inglês.** Em texto inglês, "ChatGPT" conta como 2 tokens, e "Hello, how are you?" são aproximadamente 5–6 tokens. Outros idiomas costumam precisar de mais tokens para o mesmo co
+- Você paga separadamente por tokens de entrada e de saída — tokens de saída geralmente custam 5–8× mais.
+- **Arquivos ou imagens anexados:** o custo depende do tamanho. A Anthropic documenta cerca de 1.300 tokens para uma imagem de 1.000×1.000 px (até cerca de 4.800 para imagens grandes nos modelos mais novos) e normalmente 1.500–3.000 tokens por página de PDF.
+- **Saída do modelo:** A resposta gerada é contada integralmente nas taxas de tokens de saída (geralmente 5–8× mais altas que as taxas de entrada).
+- Os preços variam muito conforme a capacidade do modelo. Todos os valores abaixo são preços de tabela públicos em dólares em 13 de dezembro de 2026. Nesta lista, tokens de saída custam de 5 a 8 vezes mais que os de entrada, e é aí que o custo cresce mais rápido. A escolha do modelo é a maior alavanca
+- O Gemini 3.8 Flash custa $0.75 / $3.75 até 31 de dezembro de 2026 e $1.50 / $7.50 a partir de 1º de janeiro de 2027. O Claude Haiku 5.5 custa $0.10 / $0.50 em prompts de até 100.000 tokens e $0.50 / $2.50 acima disso. As tarifas do GPT valem para requisições de até 272.000 tokens de entrada. O Gemin
+- Confira as tarifas atuais: [preços da OpenAI](https://developers.openai.com/api/docs/pricing) · [preços da Anthropic](https://platform.claude.com/docs/en/about-claude/pricing) · [preços do Google](https://aistudio.google.com/docs/pricing)
+- **Três coisas mudam a conta além do preço de tabela.** Cache de prompts: a entrada repetida lida do cache é bem mais barata (GPT-6.2 Sol $0.10, Claude Opus 5.5 $0.20 por 1M de tokens), mas gravar no cache pode custar extra. Processamento em lote: OpenAI e Anthropic cobram metade do preço desses mode
+- Google [Gemini 4 Carbon](https://gemini.google.com)
+- Anthropic [Claude Sonnet 5.5](https://www.anthropic.com/claude)
+- OpenAI [GPT-6.3 Astra](https://developers.openai.com/api/docs/pricing)
+- **Exemplos publicados:** a OpenAI lista 5.000 requisições e 1.000.000 de tokens por minuto para modelos GPT Sol no nível Build. A Anthropic lista 4.000 requisições, 2.000.000 de tokens de entrada e 400.000 de saída por minuto para o Claude Opus 5.5 no nível Start. O Google mostra seus limites do Gem
+- **Nem toda tarefa requer OpenAI GPT-6.2 Sol ou Anthropic Claude Opus.** Classificação simples, Q&A factual e muitas tarefas automatizadas costumam funcionar bem em modelos mais baratos.
+- **Custos de hardware:** o download do Llama 3.1 8B no Ollama tem 4,9 GB e cabe em uma placa de vídeo com cerca de 8 GB de VRAM; o de 70B tem 43 GB. A memória da GPU é o fator limitante.
+- **Latência:** localmente, a velocidade depende do tamanho do modelo e do seu hardware; na nuvem, da rede e da carga do provedor. Meça as duas com os seus próprios prompts.
+- **Brasil / LGPD e UE / GDPR** Se os seus prompts contêm dados pessoais e são enviados a uma API de IA na nuvem, podem se aplicar as regras da LGPD (ou do GDPR, na UE) sobre operadores, contratos e transferência internacional. Esse trabalho faz parte do custo de cada chamada e não aparece nas tabelas
+- Com um modelo local via Ollama, os prompts são processados no seu próprio hardware, então nenhum provedor de IA os recebe. As demais obrigações de proteção de dados continuam valendo. Com alto volume, a inferência local pode ser economicamente competitiva apesar do custo do hardware.
+- Organizações alemãs que seguem o BSI IT-Grundschutz podem usar os registros de tokens da API ao documentar fluxos de dados. Se isso basta depende da sua própria avaliação.
+- **Japão** O texto em japonês costuma ser dividido em mais tokens que o texto em inglês com o mesmo sentido, mas a diferença depende do tokenizador do modelo. Antes de orçar, conte seus próprios exemplos em japonês em cada modelo, inclusive locais como o Qwen3.
+- **China** A Lei de Segurança de Dados da China (数据安全法) e normas relacionadas podem restringir o envio de dados empresariais ao exterior; busque orientação jurídica antes de usar uma API estrangeira na nuvem. A inferência local, por exemplo com Qwen3 (Alibaba), mantém os dados nos seus servidores.
+- **"Pesquisa longa (5–10 turnos)":** use o Claude Opus 5.5. A cada 5 turnos, substitua o histórico por um resumo. Exemplo: 20.000 tokens de entrada e 4.000 de saída no Opus 5.5 custam cerca de $0.16.
+- **"Fluxo de trabalho sensível à privacidade":** Direcione para Ollama ou LM Studio rodando localmente. Gerencie a janela de contexto: 4k–8k tokens para 8 GB de VRAM, 16k–32k para 16 GB. Custo zero de API. Aceite qualidade ligeiramente menor para manter os dados no seu próprio hardware.
+- **"Comparar respostas entre modelos":** envie um prompt ao GPT-6.2 Sol, ao Claude Opus 5.5 e ao GPT-6 Luna, compare qualidade e custo e escolha o mais barato que atenda ao seu nível. Com 500 tokens de entrada e 500 de saída por modelo, custa menos de $0.02.
+- **Esquecer os tokens de imagem:** uma imagem de 1.000×1.000 px tem cerca de 1.300 tokens no Claude, e imagens grandes chegam a cerca de 4.800. Reduza ou recorte as imagens antes de enviar.
+- **Testar muitas variações a preço cheio:** 20 variações custam cerca de 20 vezes uma chamada. Teste em uma amostra pequena e use uma API em lote (metade do preço na OpenAI e na Anthropic) quando os resultados puderem esperar.
+- **Trocar de modelo no meio da conversa:** cada chamada reenvia o histórico, e o novo modelo não pode usar o cache do anterior, então a primeira chamada após a troca paga a tarifa sem cache.
+- Um token é a menor unidade de texto que um modelo de IA processa — aproximadamente 3–4 caracteres ou ¾ de uma palavra em inglês. Você é cobrado por cada token de entrada e cada token de saída, com tokens de saída geralmente custando 5–8× mais.
+- Os limites de taxa restringem requisições por minuto (RPM) e tokens por minuto (TPM) e variam por provedor, modelo e nível. Exemplos: a OpenAI lista 5.000 RPM e 1.000.000 TPM para modelos GPT Sol no nível Build; a Anthropic, 4.000 RPM e 2.000.000 TPM de entrada para o Claude Opus 5.5 no nível Start.
+- Um artigo de 1.000 palavras tem cerca de 1.300 tokens em inglês. A Anthropic documenta 1.500–3.000 tokens por página de PDF, então um PDF de 10 páginas pode chegar a 15.000–30.000 tokens. Uma imagem de 1.000×1.000 px tem cerca de 1.300 tokens no Claude. Outros provedores contam de forma diferente.
+- Não há um número fixo. Como regra prática em inglês, uma pergunta curta tem menos de 30 tokens, um parágrafo cerca de 100 e um prompt com exemplos algumas centenas. Prompt de sistema, histórico e documentos se somam e podem chegar a milhares. A resposta da API informa a contagem exata.
+- 3.000 tokens equivalem a cerca de 2.250 palavras em inglês, umas quatro a cinco páginas. Em um prompt, isso costuma indicar um prompt de sistema longo, histórico ou um documento anexado.
+- Um prompt de 1.000 palavras tem cerca de 1.300 tokens em inglês. Outros idiomas costumam precisar de mais. O número exato depende das palavras e do tokenizador do modelo.
+- Sim, se o prompt for muito reutilizado. Reduzir de 500 para 300 tokens economiza $0.0004 por chamada no GPT-6.2 Sol, ou $146 por ano com 1.000 chamadas por dia. Limitar a saída e escolher bem o modelo pesam mais: o GPT-6 Luna custa por token 20 vezes menos que o GPT-6.2 Sol.
+- Quanto custa um token de IA?
+- As APIs cobram por milhão de tokens. A $2.00 por 1M de tokens de entrada (GPT-6.2 Sol), 1.000 tokens custam $0.002; a $0.10 (GPT-6 Luna), $0.0001. Tokens de saída são mais caros.
+- Prompts mais longos usam mais tokens e custam mais?
+- Sim. A entrada é cobrada por token, então um prompt com o dobro do tamanho custa cerca do dobro na entrada, em toda chamada. A redação também conta: enchimento e contexto repetido somam tokens. O tamanho da resposta costuma pesar mais, porque a saída é mais cara por token.
+- O que significa um limite de 6.000 tokens por minuto?
+- Sua conta consegue processar cerca de 6.000 tokens por minuto nesse modelo. Duas requisições de 3.000 tokens esgotam o limite, e as seguintes recebem erro (HTTP 429) até haver capacidade. Encurte os prompts, defina um tamanho máximo de saída realista e espace as requisições.
+- Modelos diferentes contam tokens de forma diferente?
+- Sim. Cada família de modelos tem seu tokenizador. A Anthropic informa que o Claude 4.7 e posteriores geram cerca de 30% mais tokens para o mesmo texto que os Claude anteriores. Compare o custo por tarefa concluída, não só o preço por token.
+- Qual modelo de IA tem o menor preço por token?
+- Entre os modelos da tabela, GPT-6 Luna e Claude Haiku 5.5 (prompts de até 100.000 tokens) têm o menor preço de tabela: $0.10 de entrada e $0.50 de saída por 1M de tokens. Modelos locais não cobram por token, mas exigem hardware e energia. O PromptQuorum não testou qual modelo gasta menos tokens na s
+- Como precificar um produto de IA quando o custo em tokens por requisição é imprevisível?
+- Cobrar por token acompanha de perto o seu custo de API. Cobrar por requisição ou por resultado é mais simples para o cliente, mas a variação fica com você. Meça o consumo de requisições reais, calcule com um percentil alto em vez da média, limite a saída e defina limites de uso. Não existe margem pa
+- Qual é o limite de tokens do ChatGPT?
+- A [página de preços](https://chatgpt.com/pricing) da OpenAI lista janelas de contexto por plano: modelos Instant, 27K tokens no Free, 54K no Go e Plus e 128K no Pro; modelos de raciocínio, 256K no Go e Plus e 400K no Pro. Parte é reservada para instruções do sistema. Na API, o GPT-6.2 Sol tem janela
+- [OpenAI API pricing](https://developers.openai.com/api/docs/pricing)
+- [Anthropic Claude pricing](https://platform.claude.com/docs/en/about-claude/pricing)
+- [Google Gemini API pricing](https://aistudio.google.com/docs/pricing)
+- [OpenAI rate limits](https://developers.openai.com/api/docs/guides/rate-limits)
+- [Anthropic rate limits](https://platform.claude.com/docs/en/api/rate-limits)
+- [Anthropic: image token cost](https://platform.claude.com/docs/en/build-with-claude/vision)
+- [Anthropic: PDF token cost](https://platform.claude.com/docs/en/build-with-claude/pdf-support)
+- [ChatGPT plans and context windows](https://chatgpt.com/pricing)
+- [Llama 3.1 in the Ollama library](https://ollama.com/library/llama3.1)
+- Chaque prompt consomme des tokens, l’unité qui fixe les coûts et limites de l’IA. Comptage, prix GPT-6, Claude et Gemini, et option LLM local.
+- Utilisez GPT-6 Luna ou Gemini 3.5 Flash-Lite — 4 à 20 fois moins chers par token que GPT-6.2 Sol. Claude Haiku 5.5 est 20 fois moins cher. Vérifiez la précision sur vos propres exemples.
+- **Un token est la plus petite unité de texte qu\'un modèle d\'IA traite — environ 3–4 caractères ou ¾ d\'un mot anglais.** En anglais, « ChatGPT » compte comme 2 tokens, et « Hello, how are you? » représente environ 5–6 tokens. Les autres langues demandent souvent plus de tokens pour le même contenu
+- Vous payez séparément pour les tokens d\'entrée et de sortie — les tokens de sortie coûtent généralement 5–8× plus. Les longues sorties verbales sont l\'endroit où les coûts explosent.
+- **Fichiers ou images joints :** le coût dépend de la taille. Anthropic indique environ 1 300 tokens pour une image de 1 000×1 000 px (jusqu’à environ 4 800 pour les grandes images sur ses modèles les plus récents) et généralement 1 500 à 3 000 tokens par page de PDF.
+- **Sortie du modèle :** La réponse générée est comptabilisée complètement aux taux de tokens de sortie (généralement 5–8× plus qu\'aux taux d\'entrée).
+- Les prix varient fortement selon les capacités du modèle. Tous les montants ci-dessous sont des prix catalogue publics en dollars au 13 décembre 2026. Dans cette liste, les tokens de sortie coûtent 5 à 8 fois plus que les tokens d’entrée : c’est là que la facture monte le plus vite. Le choix du modè
+- Gemini 3.8 Flash coûte $0.75 / $3.75 jusqu’au 31 décembre 2026 et $1.50 / $7.50 à partir du 1er janvier 2027. Claude Haiku 5.5 coûte $0.10 / $0.50 pour les prompts jusqu’à 100 000 tokens et $0.50 / $2.50 au-delà. Les tarifs GPT s’appliquent aux requêtes jusqu’à 272 000 tokens d’entrée. Gemini 4 Argo
+- Vérifiez les tarifs en vigueur : [prix OpenAI](https://developers.openai.com/api/docs/pricing) · [prix Anthropic](https://platform.claude.com/docs/en/about-claude/pricing) · [prix Google](https://aistudio.google.com/docs/pricing)
+- **Trois éléments modifient la facture au-delà du prix catalogue.** Mise en cache des prompts : l’entrée répétée lue depuis le cache coûte bien moins (GPT-6.2 Sol $0.10, Claude Opus 5.5 $0.20 par million de tokens), mais l’écriture dans le cache peut être payante. Traitement par lots : OpenAI et Anth
+- Google [Gemini 4 Carbon](https://gemini.google.com)
+- Anthropic [Claude Sonnet 5.5](https://www.anthropic.com/claude)
+- OpenAI [GPT-6.3 Astra](https://developers.openai.com/api/docs/pricing)
+- **Exemples publiés :** OpenAI indique 5 000 requêtes et 1 000 000 de tokens par minute pour les modèles GPT Sol au niveau Build. Anthropic indique 4 000 requêtes, 2 000 000 de tokens d’entrée et 400 000 de sortie par minute pour Claude Opus 5.5 au niveau Start. Google affiche vos limites Gemini dans
+- **Chaque tâche ne nécessite pas OpenAI GPT-6.2 Sol ou Anthropic Claude Opus.** La classification simple, les Q&A factuels et de nombreuses tâches automatisées fonctionnent souvent bien sur des modèles moins chers — et la différence de coûts est importante.
+- **Coûts matériels :** le téléchargement de Llama 3.1 8B dans Ollama pèse 4,9 GB et tient sur un GPU d’environ 8 GB de VRAM ; la version 70B pèse 43 GB. La mémoire du GPU est le facteur limitant.
+- **Latence :** en local, la vitesse dépend de la taille du modèle et de votre matériel ; dans le cloud, du réseau et de la charge du fournisseur. Mesurez les deux avec vos propres prompts.
+- **UE / RGPD** Si vos prompts contiennent des données personnelles et que vous les envoyez à une API d’IA dans le cloud, les règles du RGPD sur la sous-traitance (article 28, contrat) et, hors UE, sur les transferts internationaux peuvent s’appliquer. Ce travail fait partie du coût d’un appel et n’ap
+- Avec un modèle local via Ollama, les prompts sont traités sur votre propre matériel : aucun fournisseur d’IA ne les reçoit. Vos autres obligations RGPD demeurent. À fort volume, l’inférence locale peut être économiquement compétitive malgré le coût du matériel. La CNIL publie des recommandations sur
+- Les organisations allemandes qui travaillent avec le BSI IT-Grundschutz peuvent utiliser les journaux de tokens de l’API pour documenter les flux de données. À vous d’évaluer si cela suffit.
+- **Japon** Le texte japonais est souvent découpé en plus de tokens que le texte anglais de même sens, mais l’écart dépend du tokeniseur du modèle. Avant de budgéter, comptez vos propres exemples japonais avec chaque modèle, y compris local comme Qwen3.
+- **Chine** La loi chinoise sur la sécurité des données (数据安全法) et les règles associées peuvent restreindre l’envoi de données d’entreprise à l’étranger ; demandez un avis juridique avant d’utiliser une API cloud étrangère. L’inférence locale, par exemple avec Qwen3 (Alibaba), garde les données sur vo
+- **« Longue recherche (5 à 10 tours) » :** utilisez Claude Opus 5.5. Tous les 5 tours, remplacez l’historique par un résumé. Exemple : 20 000 tokens d’entrée et 4 000 de sortie sur Opus 5.5 coûtent environ $0.16.
+- **« Workflow sensible à la confidentialité »:** Routez vers Ollama ou LM Studio s\'exécutant localement. Gérez la fenêtre de contexte : 4k–8k tokens pour 8GB VRAM, 16k–32k pour 16GB. Coûts API nuls. Acceptez une qualité légèrement inférieure ; les données restent sur votre matériel.
+- **« Comparer les réponses de plusieurs modèles » :** envoyez un prompt à GPT-6.2 Sol, Claude Opus 5.5 et GPT-6 Luna, comparez qualité et coût, puis retenez le moins cher qui atteint votre niveau d’exigence. Avec 500 tokens en entrée et 500 en sortie par modèle, cela coûte moins de $0.02.
+- **Oublier les tokens d’image :** une image de 1 000×1 000 px représente environ 1 300 tokens chez Claude, les grandes images jusqu’à environ 4 800. Réduisez ou recadrez les images avant l’envoi.
+- **Tester beaucoup de variantes au plein tarif :** 20 variantes coûtent environ 20 fois un appel. Testez sur un petit échantillon et utilisez une API par lots (moitié prix chez OpenAI et Anthropic) quand les résultats peuvent attendre.
+- **Changer de modèle en cours de conversation :** chaque appel renvoie l’historique, et le nouveau modèle ne peut pas utiliser le cache de l’ancien ; le premier appel après le changement paie donc le tarif sans cache.
+- Un token est la plus petite unité de texte qu\'un modèle d\'IA traite — environ 3–4 caractères ou ¾ d\'un mot anglais. « ChatGPT » compte comme 2 tokens. Vous êtes facturé pour chaque token d\'entrée et chaque token de sortie, les tokens de sortie coûtant généralement 5–8× plus que les tokens d\'ent
+- Les limites de débit plafonnent les requêtes par minute (RPM) et les tokens par minute (TPM) ; elles varient selon le fournisseur, le modèle et le niveau. Exemples : OpenAI indique 5 000 RPM et 1 000 000 TPM pour les modèles GPT Sol au niveau Build, Anthropic 4 000 RPM et 2 000 000 TPM en entrée pou
+- Un article de 1 000 mots représente environ 1 300 tokens en anglais. Anthropic indique 1 500 à 3 000 tokens par page de PDF : un PDF de 10 pages peut donc atteindre 15 000 à 30 000 tokens. Une image de 1 000×1 000 px représente environ 1 300 tokens chez Claude. Les autres fournisseurs comptent diffé
+- Il n’y a pas de chiffre fixe. À titre indicatif en anglais, une question courte fait moins de 30 tokens, un paragraphe environ 100 et un prompt avec exemples quelques centaines. Prompt système, historique et documents s’ajoutent et peuvent atteindre des milliers. La réponse de l’API donne le compte 
+- 3 000 tokens correspondent à environ 2 250 mots anglais, soit quatre à cinq pages. Dans un prompt, cela signale souvent un long prompt système, un historique ou un document joint.
+- Un prompt de 1 000 mots représente environ 1 300 tokens en anglais. Les autres langues en demandent souvent davantage. Le chiffre exact dépend des mots et du tokeniseur du modèle.
+- Oui, si le prompt est souvent réutilisé. Passer de 500 à 300 tokens économise $0.0004 par appel avec GPT-6.2 Sol, soit $146 par an à 1 000 appels par jour. Limiter la sortie et bien choisir le modèle pèsent davantage : GPT-6 Luna coûte 20 fois moins par token que GPT-6.2 Sol.
+- Combien coûte un token d’IA ?
+- Les API facturent au million de tokens. À $2.00 par million de tokens d’entrée (GPT-6.2 Sol), 1 000 tokens coûtent $0.002 ; à $0.10 (GPT-6 Luna), $0.0001. Les tokens de sortie coûtent plus cher.
+- Les prompts plus longs consomment-ils plus de tokens et coûtent-ils plus cher ?
+- Oui. L’entrée est facturée au token : un prompt deux fois plus long coûte environ deux fois plus en entrée, à chaque appel. La formulation compte aussi : remplissage et contexte répété ajoutent des tokens. La longueur de la réponse pèse souvent davantage, car la sortie coûte plus par token.
+- Que signifie une limite de 6 000 tokens par minute ?
+- Votre compte peut faire traiter environ 6 000 tokens par minute à ce modèle. Deux requêtes de 3 000 tokens l’épuisent et les suivantes reçoivent une erreur (HTTP 429) jusqu’au retour de capacité. Raccourcissez les prompts, fixez une longueur de sortie maximale réaliste et espacez les requêtes.
+- Les modèles comptent-ils les tokens différemment ?
+- Oui. Chaque famille de modèles a son tokeniseur. Selon Anthropic, Claude 4.7 et les modèles suivants produisent environ 30 % de tokens en plus pour le même texte que les Claude antérieurs. Comparez le coût par tâche accomplie, pas seulement le prix au token.
+- Quel modèle d’IA a le prix au token le plus bas ?
+- Parmi les modèles du tableau, GPT-6 Luna et Claude Haiku 5.5 (prompts jusqu’à 100 000 tokens) ont le prix catalogue le plus bas : $0.10 en entrée et $0.50 en sortie par million de tokens. Les modèles locaux n’ont pas de frais au token mais demandent du matériel et de l’électricité. PromptQuorum n’a 
+- Comment fixer le prix d’un produit d’IA quand le coût en tokens par requête est imprévisible ?
+- La facturation au token suit de près votre coût d’API. La facturation à la requête ou au résultat est plus simple pour le client, mais vous portez la variation. Mesurez la consommation de requêtes réelles, calculez sur un percentile élevé plutôt que sur la moyenne, limitez la sortie et fixez des pla
+- Quelle est la limite de tokens de ChatGPT ?
+- La [page tarifaire](https://chatgpt.com/pricing) d’OpenAI indique des fenêtres de contexte par offre : modèles Instant, 27K tokens en Free, 54K en Go et Plus, 128K en Pro ; modèles de raisonnement, 256K en Go et Plus et 400K en Pro. Une partie est réservée aux instructions système. Via l’API, GPT-6.
+- [OpenAI API pricing](https://developers.openai.com/api/docs/pricing)
+- [Anthropic Claude pricing](https://platform.claude.com/docs/en/about-claude/pricing)
+- [Google Gemini API pricing](https://aistudio.google.com/docs/pricing)
+- [OpenAI rate limits](https://developers.openai.com/api/docs/guides/rate-limits)
+- [Anthropic rate limits](https://platform.claude.com/docs/en/api/rate-limits)
+- [Anthropic: image token cost](https://platform.claude.com/docs/en/build-with-claude/vision)
+- [Anthropic: PDF token cost](https://platform.claude.com/docs/en/build-with-claude/pdf-support)
+- [ChatGPT plans and context windows](https://chatgpt.com/pricing)
+- [Llama 3.1 in the Ollama library](https://ollama.com/library/llama3.1)
+- プロンプトはすべてトークンを消費し、AIの費用と上限を左右します。トークンの数え方、GPT-6・Claude・Geminiの料金、ローカルLLMという選択肢を解説します。
+- GPT-6 LunaまたはGemini 3.5 Flash-Liteを使ってください。トークン単価はGPT-6.2 Solより4〜20倍安価です。Claude Haiku 5.5は20倍安価です。精度はご自身の例で確認してください。
+- **トークンはAIモデルが処理するテキストの最小単位であり、約3〜4文字または英単語の3/4です。** 英語では、「ChatGPT」は2トークンとカウントされ、「Hello, how are you?」は約5〜6トークンです。他の言語では同じ内容により多くのトークンが必要になることが多く、分割の仕方はモデルごとに異なります。プロンプト（入力）のすべてのトークンと、モデルが出力するすべてのトークンについて課金されます。トークンを理解することは、[プロンプトエンジニアリングとは何か](/prompt-engineering/what-is-prompt-engineering)の基礎です。これは、
+- 入力トークンと出力トークンに対して個別に支払います。出力トークンは通常5〜8倍の費用がかかります。長い冗長な出力がコストが急増する場所です。
+- **添付ファイルや画像：** 費用はサイズで決まります。Anthropicの資料では、1,000×1,000 pxの画像は約1,300トークン（最新モデルの大きな画像では最大約4,800）、PDFは通常1ページ1,500〜3,000トークンです。
+- **モデル出力：** 生成された応答は出力トークンレート（通常は入力レートより5〜8倍高い）で完全にカウントされます。
+- 価格はモデルの性能によって大きく異なります。以下はすべて2026年12月13日時点の公開定価（米ドル）です。この一覧では出力トークンが入力トークンの5〜8倍で、コストはここで最も速く膨らみます。最大のコスト要因はモデル選びです。[GPT-6、Claude、Geminiの選び方](/ja/prompt-engineering/gpt-claude-or-gemini-how-to-pick-the-right-model)をご覧ください。
+- Gemini 3.8 Flashは2026年12月31日まで$0.75 / $3.75、2027年1月1日から$1.50 / $7.50です。Claude Haiku 5.5は10万トークンまでのプロンプトで$0.10 / $0.50、それを超えると$0.50 / $2.50です。GPTの料金は入力27万2,000トークンまでのリクエストに適用されます。Gemini 4 Argonは非推奨となり、2026年12月15日からリクエストはGemini 4 Carbonに振り向けられます。
+- 最新の料金はこちらでご確認ください：[OpenAIの料金](https://developers.openai.com/api/docs/pricing) · [Anthropicの料金](https://platform.claude.com/docs/en/about-claude/pricing) · [Googleの料金](https://aistudio.google.com/docs/pricing)
+- **定価以外にも請求額を左右する要素が3つあります。** プロンプトキャッシュ：キャッシュから読む繰り返し入力は大幅に安くなります（100万トークンあたりGPT-6.2 Solは$0.10、Claude Opus 5.5は$0.20）。ただしキャッシュへの書き込みには追加料金がかかる場合があります。バッチ処理：OpenAIとAnthropicはこれらのモデルをバッチで半額にしています。推論：思考トークンは出力として課金されます。APIの各応答には使用トークン数が示されます。
+- Google [Gemini 4 Carbon](https://gemini.google.com)
+- Anthropic [Claude Sonnet 5.5](https://www.anthropic.com/claude)
+- OpenAI [GPT-6.3 Astra](https://developers.openai.com/api/docs/pricing)
+- **公開されている例：** OpenAIはBuild層のGPT Solモデルを毎分5,000リクエスト・100万トークンとしています。AnthropicはStart層のClaude Opus 5.5を毎分4,000リクエスト、入力200万トークン、出力40万トークンとしています。GoogleはGeminiの上限をAI Studioに表示します。上限はモデルと層で異なるため、ご自身のアカウントページで確認してください。
+- **すべてのタスクがOpenAI GPT-6.2 SolまたはAnthropicクロードOpusを必要とするわけではありません。** 単純な分類、事実的なQ&A、および多くの自動タスクは安いモデルでも十分に実行できることが多く、コストの差は大きくなります。
+- **ハードウェア費用：** OllamaのLlama 3.1 8Bはダウンロードサイズが4.9 GBで、VRAM約8 GBのGPUに収まります。70B版は43 GBです。GPUメモリが制約になります。
+- **応答速度のトレードオフ：** ローカルの速度はモデルの大きさとハードウェア、クラウドの速度は回線と提供元の混雑状況に左右されます。ご自身のプロンプトで両方を測ってください。
+- **EU / GDPR** 個人データを含むプロンプトをクラウドのAI APIに送る場合、処理者に関するGDPRの規定（第28条、データ処理契約）や、EU域外への移転では国際移転の規定が適用される可能性があります。この対応もAPI利用のコストですが、料金表には現れません。これは一般的な情報であり、法的助言ではありません。
+- Ollamaでローカルモデルを使うと、プロンプトは自社のハードウェアで処理され、AI提供事業者には渡りません。その他のGDPR上の義務は残ります。利用量が多ければ、ハードウェア費用を含めてもローカル推論が経済的に見合う場合があります。
+- BSI IT-Grundschutzを採用するドイツの組織は、データフローの文書化にAPIのトークンログを利用できます。それで十分かどうかは自社で評価する必要があります。
+- **日本** 日本語は同じ意味の英語より多くのトークンに分割されることがよくありますが、その差はモデルのトークナイザーによります。予算を組む前に、Qwen3などのローカルモデルを含め、各モデルで自社の日本語サンプルを数えてください。個人情報を扱う場合は、個人情報保護法（APPI）の確認も必要です。
+- **中国** 中国のデータセキュリティ法（数据安全法）や関連規則により、業務データの国外送信が制限される場合があります。海外のクラウドAPIを使う前に法務の助言を受けてください。Qwen3（アリババ）などのローカル推論なら、データは自社サーバーに留まります。
+- **「長い調査タスク（5〜10ターン）」：** Claude Opus 5.5を使い、5ターンごとに履歴を要約に置き換えます。例：Opus 5.5で入力2万・出力4,000トークンなら約$0.16です。
+- **「プライバシーに敏感なワークフロー」：** OllamaまたはLM Studioをローカルで実行するようにルーティングします。コンテキストウィンドウ：8GB VRAM用4k〜8kトークン、16GB用16k〜32k。ゼロAPIコスト。データを自分のハードウェアに保つ代わりに、やや低い品質を受け入れます。
+- **「モデル間の出力比較」：** 同じプロンプトをGPT-6.2 Sol、Claude Opus 5.5、GPT-6 Lunaに送り、品質と費用を比べて、基準を満たす最も安いモデルを選びます。各モデル入力500・出力500トークンなら$0.02未満です。
+- **画像トークンを忘れる：** Claudeでは1,000×1,000 pxの画像が約1,300トークン、大きな画像は約4,800に達します。アップロード前に縮小するか、必要な範囲に切り抜いてください。
+- **多数のバリエーションを定価で試す：** 20通り試せば1回の約20倍の費用です。まず少量で試し、結果を急がない場合はバッチAPI（OpenAIとAnthropicは半額）を使ってください。
+- **会話の途中でモデルを切り替える：** APIは毎回履歴を再送し、新しいモデルは前のモデルのプロンプトキャッシュを使えないため、切り替え直後の呼び出しはキャッシュなしの料金になります。
+- トークンはAIモデルが処理するテキストの最小単位で、約3〜4文字または英単語の¾に相当します。「ChatGPT」は2トークンとしてカウントされます。すべての入力トークンと出力トークンに対して課金され、出力トークンは通常入力トークンより5〜8倍高くなります。
+- レート制限は毎分のリクエスト数（RPM）とトークン数（TPM）の上限で、提供元、モデル、層によって異なります。例：OpenAIはBuild層のGPT Solモデルで5,000 RPM・100万TPM、AnthropicはStart層のClaude Opus 5.5で4,000 RPM・入力200万TPMです。リクエストを分散し、急がない処理はバッチにするか、上の層に移行してください。
+- 1,000語の英語記事は約1,300トークンです。AnthropicはPDF1ページあたり1,500〜3,000トークンとしているため、10ページのPDFは15,000〜30,000トークンになることがあります。1,000×1,000 pxの画像はClaudeで約1,300トークンです。他社の数え方は異なります。
+- 決まった数はありません。英語の目安では、短い質問は30トークン未満、1段落は約100、例を含むプロンプトは数百です。システムプロンプト、会話履歴、添付文書が加わると数千になることもあります。正確な数はAPIの応答でわかります。
+- 3,000トークンは英語で約2,250語、4〜5ページ分です。プロンプトでは、長いシステムプロンプト、会話履歴、添付文書が含まれていることが多いです。
+- 1,000語のプロンプトは英語で約1,300トークンです。他の言語ではより多くなることがよくあります。正確な数は使う語とモデルのトークナイザーによります。
+- はい、繰り返し使うプロンプトなら効果があります。500トークンを300に削ると、GPT-6.2 Solでは1回$0.0004、1日1,000回で年間$146の節約です。出力の長さ制限とモデル選びはさらに効きます。GPT-6 Lunaのトークン単価はGPT-6.2 Solの20分の1です。
+- APIは100万トークン単位で課金します。入力100万トークンが$2.00（GPT-6.2 Sol）なら1,000トークンは$0.002、$0.10（GPT-6 Luna）なら$0.0001です。出力トークンはより高価です。
+- はい。入力はトークン単位の課金なので、2倍の長さのプロンプトは呼び出しのたびに入力費用が約2倍になります。言い回しも影響し、冗長な表現や繰り返しの文脈はトークンを増やします。出力は単価が高いため、応答の長さの影響がさらに大きいこともあります。
+- そのモデルで毎分約6,000トークンまで処理できるという意味です。3,000トークンのリクエスト2件で使い切り、以降は容量が戻るまでエラー（HTTP 429）になります。プロンプトを短くし、最大出力長を現実的に設定し、リクエストを分散してください。
+- はい。モデルの系統ごとにトークナイザーが異なります。Anthropicによると、Claude 4.7以降のモデルは、同じ文章でそれ以前のClaudeより約30%多いトークンになります。トークン単価だけでなく、タスク1件あたりの費用で比べてください。
+- 上の表では、GPT-6 LunaとClaude Haiku 5.5（10万トークンまでのプロンプト）が最も低い定価で、100万トークンあたり入力$0.10、出力$0.50です。ローカルモデルはトークン課金がありませんが、ハードウェアと電気代が必要です。どのモデルがお客様のタスクで最も少ないトークンで済むかは、PromptQuorumではテストしていません。
+- リクエストごとのトークン費用が読めないAI製品は、どう価格設定すべきですか？
+- トークン課金はAPI費用にほぼ連動します。リクエスト単位や成果単位は顧客にわかりやすい一方、変動は自社が負います。実際のリクエストで消費量を測り、平均ではなく高いパーセンタイルで見積もり、出力長と利用上限を設定してください。トークン費用に対する標準的な利益率はありません。
+- OpenAIの[料金ページ](https://chatgpt.com/pricing)は、プラン別のコンテキストウィンドウを示しています。InstantモデルはFreeが27K、GoとPlusが54K、Proが128K、推論モデルはGoとPlusが256K、Proが400Kトークンです。一部はシステム指示用に確保されます。APIのGPT-6.2 Solは105万トークンです。
+- [OpenAI API pricing](https://developers.openai.com/api/docs/pricing)
+- [Anthropic Claude pricing](https://platform.claude.com/docs/en/about-claude/pricing)
+- [Google Gemini API pricing](https://aistudio.google.com/docs/pricing)
+- [OpenAI rate limits](https://developers.openai.com/api/docs/guides/rate-limits)
+- [Anthropic rate limits](https://platform.claude.com/docs/en/api/rate-limits)
+- [Anthropic: image token cost](https://platform.claude.com/docs/en/build-with-claude/vision)
+- [Anthropic: PDF token cost](https://platform.claude.com/docs/en/build-with-claude/pdf-support)
+- [ChatGPT plans and context windows](https://chatgpt.com/pricing)
+- [Llama 3.1 in the Ollama library](https://ollama.com/library/llama3.1)
+- 每个提示都会消耗令牌，它决定AI的费用和限额。本文讲解令牌计数、GPT-6、Claude和Gemini的价格，以及本地LLM方案。
+- 使用GPT-6 Luna或Gemini 3.5 Flash-Lite——令牌单价比GPT-6.2 Sol便宜4–20倍。Claude Haiku 5.5便宜20倍。请用自己的示例检验准确度。
+- **令牌是AI模型处理的最小文本单位，大约3-4个字符或3/4个英文单词。** 在英文文本中，"ChatGPT"计为2个令牌，"Hello, how are you?"大约是5-6个令牌。其他语言表达相同内容往往需要更多令牌，而且每个模型的切分方式不同。您需要为提示（输入）中的每个令牌和模型输出的每个令牌付费。理解令牌对于了解[什么是提示工程](/prompt-engineering/what-is-prompt-engineering)——构造输入以获得可靠输出的实践——是基础。
+- 您为输入令牌和输出令牌分别付费——输出令牌费用通常是输入的5-8倍。长冗长的输出是成本飙升的地方。
+- **附加文件或图片：** 费用取决于大小。Anthropic文档显示，一张1,000×1,000像素的图片约1,300令牌（其最新模型处理大图最多约4,800），PDF通常每页1,500–3,000令牌。
+- **模型输出：** 生成的响应以输出令牌速率（通常比输入速率高5-8倍）完全计算。
+- 价格因模型能力差异很大。以下均为截至2026年12月13日的公开目录价（美元）。在这份清单中，输出令牌价格是输入令牌的5–8倍，费用也主要在这里累积。选择模型是最大的成本杠杆——参见[如何在GPT-6、Claude和Gemini之间选择](/zh/prompt-engineering/gpt-claude-or-gemini-how-to-pick-the-right-model)。
+- Gemini 3.8 Flash在2026年12月31日前为$0.75 / $3.75，2027年1月1日起为$1.50 / $7.50。Claude Haiku 5.5在提示不超过100,000令牌时为$0.10 / $0.50，超过后为$0.50 / $2.50。GPT价格适用于输入不超过272,000令牌的请求。Gemini 4 Argon已弃用：自2026年12月15日起，Google会将其请求转到Gemini 4 Carbon。
+- 查看最新价格：[OpenAI价格](https://developers.openai.com/api/docs/pricing) · [Anthropic价格](https://platform.claude.com/docs/en/about-claude/pricing) · [Google价格](https://aistudio.google.com/docs/pricing)
+- **除目录价外，还有三点影响账单。** 提示缓存：从缓存读取的重复输入便宜得多（每百万令牌GPT-6.2 Sol为$0.10，Claude Opus 5.5为$0.20），但写入缓存可能另收费。批处理：OpenAI和Anthropic对这些模型的批处理收半价。推理：思考令牌按输出计费。每次API响应都会报告所用令牌数。
+- Google [Gemini 4 Carbon](https://gemini.google.com)
+- Anthropic [Claude Sonnet 5.5](https://www.anthropic.com/claude)
+- OpenAI [GPT-6.3 Astra](https://developers.openai.com/api/docs/pricing)
+- **公开示例：** OpenAI列出Build层GPT Sol模型每分钟5,000次请求、1,000,000令牌。Anthropic列出Start层Claude Opus 5.5每分钟4,000次请求、2,000,000输入令牌和400,000输出令牌。Google在AI Studio中显示您的Gemini限额。限额因模型和层级而异，请查看账户页面。
+- **并非每项任务都需要OpenAI GPT-6.2 Sol或Anthropic Claude Opus。** 简单分类、事实性问答和许多自动化任务在更便宜的模型上往往也能很好地运行——成本差异很大。
+- **硬件成本：** Ollama中的Llama 3.1 8B下载大小为4.9 GB，可放入约8 GB显存的GPU；70B版本为43 GB。GPU显存是限制因素。
+- **延迟权衡：** 本地速度取决于模型大小和硬件，云端速度取决于网络和服务商负载。请用自己的提示实测两者。
+- **欧盟 / GDPR** 如果提示中含有个人数据并发送到云端AI API，可能适用GDPR关于处理者的规定（第28条，数据处理协议），向欧盟以外传输时还可能适用跨境传输规定。这部分工作也是API调用成本的一部分，但不会出现在价目表中。本内容为一般信息，不构成法律建议。
+- 通过Ollama使用本地模型时，提示在您自己的硬件上处理，AI服务商不会收到。您的其他GDPR义务仍然适用。在调用量大时，即使计入硬件成本，本地推理在经济上也可能有竞争力。
+- 采用BSI IT-Grundschutz的德国组织可以在记录数据流时使用API的令牌日志。是否足够需要自行评估。
+- **日本** 同样含义的日语文本常被切分成比英语更多的令牌，但差距取决于模型的分词器。做预算前，请用各模型（包括Qwen3等本地模型）统计自己的日语样本。
+- **中国** 《数据安全法》及相关规定可能限制业务数据出境，使用境外云API前请咨询法律顾问。使用Qwen3（阿里巴巴）等进行本地推理，数据留在自己的服务器上。
+- **“长时间研究任务（5–10轮）”：** 使用Claude Opus 5.5，每5轮用摘要替换历史。示例：在Opus 5.5上20,000输入和4,000输出令牌约$0.16。
+- **"隐私敏感工作流"：** 路由到本地运行的Ollama或LM Studio。管理上下文窗口：8GB VRAM为4k-8k令牌，16GB为16k-32k。零API成本。接受稍低的质量，换取数据保留在自己的硬件上。
+- **“跨模型比较输出”：** 将同一提示发给GPT-6.2 Sol、Claude Opus 5.5和GPT-6 Luna，比较质量和费用，选择达标且最便宜的模型。每个模型500输入、500输出令牌时，总费用低于$0.02。
+- **忽略图片令牌：** 在Claude上，一张1,000×1,000像素的图片约1,300令牌，大图可达约4,800。上传前请缩小图片或裁剪到相关区域。
+- **按原价测试大量变体：** 测试20个变体约花费单次调用的20倍。先用小样本测试；结果不急时使用批处理API（OpenAI和Anthropic为半价）。
+- **对话中途切换模型：** 每次API调用都会重发历史，新模型无法使用旧模型的提示缓存，因此切换后的首次调用按未缓存价格计费。
+- 令牌是AI模型处理的最小文本单位，大约3-4个字符或3/4个英文单词。"ChatGPT"计为2个令牌。您需要为每个输入令牌和每个输出令牌付费，输出令牌通常比输入令牌贵5-8倍。
+- 速率限制规定每分钟请求数（RPM）和每分钟令牌数（TPM），因服务商、模型和层级而异。示例：OpenAI列出Build层GPT Sol模型为5,000 RPM、1,000,000 TPM；Anthropic列出Start层Claude Opus 5.5为4,000 RPM、2,000,000输入TPM。请错开请求、把不急的任务放进批处理，或升级层级。
+- 一篇1,000词的英文文章约1,300令牌。Anthropic文档显示PDF每页1,500–3,000令牌，因此10页PDF可达15,000–30,000令牌。一张1,000×1,000像素的图片在Claude上约1,300令牌。其他服务商的计数方式不同。
+- 没有固定数字。按英文经验值，简短问题不到30令牌，一段约100，带示例的提示几百。系统提示、对话历史和附件另计，可能达到数千。API响应会给出准确数量。
+- 3,000令牌大约相当于2,250个英文单词，四到五页。在提示中通常意味着很长的系统提示、对话历史或附件文档。
+- 1,000词的提示在英语中约1,300令牌，其他语言往往更多。确切数量取决于用词和模型的分词器。
+- 有，前提是该提示被频繁复用。把500令牌精简到300，在GPT-6.2 Sol上每次节省$0.0004，每天1,000次调用时每年节省$146。限制输出长度和选对模型影响更大：GPT-6 Luna的令牌单价是GPT-6.2 Sol的二十分之一。
+- API按每百万令牌计费。输入价格为每百万$2.00（GPT-6.2 Sol）时，1,000令牌花费$0.002；$0.10（GPT-6 Luna）时为$0.0001。输出令牌更贵。
+- 是的。输入按令牌计费，长一倍的提示每次调用的输入费用约翻倍。措辞也有影响：废话和重复的上下文会增加令牌。由于输出单价更高，回复长度往往影响更大。
+- 您的账户在该模型上每分钟约可处理6,000令牌。两个3,000令牌的请求就会用完，之后的调用会报错（HTTP 429），直到容量恢复。请缩短提示、设置合理的最大输出长度并错开请求。
+- 不同。每个模型系列都有自己的分词器。Anthropic表示，Claude 4.7及之后的模型对同一文本产生的令牌比早期Claude多约30%。应比较完成一项任务的费用，而不只是单价。
+- 在上表的模型中，GPT-6 Luna和Claude Haiku 5.5（提示不超过100,000令牌）目录价最低：每百万令牌输入$0.10、输出$0.50。本地模型不按令牌收费，但需要硬件和电力。PromptQuorum未测试哪个模型完成您的任务用令牌最少。
+- 每次请求的令牌成本无法预测时，AI产品该如何定价？
+- 按令牌计费与API成本最贴近。按请求或按结果计费对客户更简单，但波动由您承担。请测量真实请求的用量，按较高百分位而非平均值定价，限制输出长度并设置用量上限。令牌成本没有标准加价率。
+- OpenAI的[价格页面](https://chatgpt.com/pricing)按套餐列出上下文窗口：Instant模型Free为27K、Go和Plus为54K、Pro为128K；推理模型Go和Plus为256K、Pro为400K令牌。其中一部分预留给系统指令。API中GPT-6.2 Sol的上下文窗口为1,050,000令牌。
+- [OpenAI API pricing](https://developers.openai.com/api/docs/pricing)
+- [Anthropic Claude pricing](https://platform.claude.com/docs/en/about-claude/pricing)
+- [Google Gemini API pricing](https://aistudio.google.com/docs/pricing)
+- [OpenAI rate limits](https://developers.openai.com/api/docs/guides/rate-limits)
+- [Anthropic rate limits](https://platform.claude.com/docs/en/api/rate-limits)
+- [Anthropic: image token cost](https://platform.claude.com/docs/en/build-with-claude/vision)
+- [Anthropic: PDF token cost](https://platform.claude.com/docs/en/build-with-claude/pdf-support)
+- [ChatGPT plans and context windows](https://chatgpt.com/pricing)
+- [Llama 3.1 in the Ollama library](https://ollama.com/library/llama3.1)
+- 주요 AI 모델의 입력 및 출력 토큰 비용 (2026-12-13 기준 정가)
+- Input: $4.00/1M tokens. Output: $20.00/1M tokens.
+- GPT-6 Luna 또는 Gemini 3.5 Flash-Lite를 사용하십시오. 토큰 단가가 GPT-6.2 Sol보다 4~20배 저렴합니다. Claude Haiku 5.5는 20배 저렴합니다. 정확도는 직접 만든 예시로 확인하십시오.
+- 토큰은 AI 모델이 처리하는 가장 작은 텍스트 단위로, 영어에서 약 3~4자 또는 단어의 ¾에 해당합니다. 입력 토큰과 출력 토큰 모두 청구되며, 출력 토큰은 일반적으로 5~8배 더 비쌉니다. 작업에 맞는 모델을 선택하면 비용을 10~50배 절감할 수 있습니다.
+- **토큰은 AI 모델이 처리하는 가장 작은 텍스트 단위로, 약 3~4자 또는 영어 단어의 ¾에 해당합니다.** 영어 텍스트에서 "ChatGPT"는 2개의 토큰으로 계산되며, "Hello, how are you?"는 약 5~6개의 토큰입니다. 다른 언어는 같은 내용에 더 많은 토큰이 필요한 경우가 많고, 모델마다 토큰을 나누는 방식도 다릅니다. 프롬프트(입력)의 모든 토큰과 모델이 출력하는 모든 토큰에 대해 요금이 청구됩니다. 토큰을 이해하는 것은 [프롬프트 엔지니어링이란 무엇인가](/ko/prompt-engineering/what-
+- 입력 토큰과 출력 토큰에 대해 별도로 요금이 청구됩니다. 출력 토큰은 일반적으로 5~8배 더 비쌉니다. 긴 상세 출력에서 비용이 급등합니다.
+- **첨부 파일 및 이미지:** 비용은 크기에 따라 다릅니다. Anthropic 문서에 따르면 1,000×1,000 px 이미지는 약 1,300토큰(최신 모델의 큰 이미지는 최대 약 4,800), PDF는 보통 페이지당 1,500~3,000토큰입니다.
+- **모델 출력:** 생성된 응답은 출력 토큰 요금으로 전부 계산됩니다 (일반적으로 입력 요금의 5~8배).
+- 가격은 모델 성능에 따라 크게 다릅니다. 아래 수치는 모두 2026년 12월 13일 기준 공개 정가(미국 달러)입니다. 이 목록에서 출력 토큰은 입력 토큰보다 5~8배 비싸며, 비용은 여기에서 가장 빠르게 쌓입니다. 가장 큰 비용 절감 수단은 모델 선택입니다. [GPT-6, Claude, Gemini 중에서 고르는 방법](/ko/prompt-engineering/gpt-claude-or-gemini-how-to-pick-the-right-model)을 참고하십시오.
+- Gemini 3.8 Flash는 2026년 12월 31일까지 $0.75 / $3.75, 2027년 1월 1일부터 $1.50 / $7.50입니다. Claude Haiku 5.5는 10만 토큰 이하 프롬프트에서 $0.10 / $0.50, 초과 시 $0.50 / $2.50입니다. GPT 요금은 입력 27만 2,000토큰 이하 요청에 적용됩니다. Gemini 4 Argon은 지원이 중단되며, 2026년 12월 15일부터 해당 요청은 Gemini 4 Carbon으로 전달됩니다.
+- 최신 요금 확인: [OpenAI 요금](https://developers.openai.com/api/docs/pricing) · [Anthropic 요금](https://platform.claude.com/docs/en/about-claude/pricing) · [Google 요금](https://aistudio.google.com/docs/pricing)
+- **정가 외에 청구액을 바꾸는 요소가 세 가지 있습니다.** 프롬프트 캐싱: 캐시에서 읽는 반복 입력은 훨씬 저렴합니다(100만 토큰당 GPT-6.2 Sol $0.10, Claude Opus 5.5 $0.20). 다만 캐시에 쓰는 비용이 추가될 수 있습니다. 배치 처리: OpenAI와 Anthropic은 이 모델들의 배치 요금을 절반으로 책정합니다. 추론: 사고 토큰은 출력으로 청구됩니다. 모든 API 응답에는 사용한 토큰 수가 표시됩니다.
+- Google [Gemini 4 Carbon](https://gemini.google.com)
+- Anthropic [Claude Sonnet 5.5](https://www.anthropic.com/claude)
+- OpenAI [GPT-6.3 Astra](https://developers.openai.com/api/docs/pricing)
+- **공개된 예시:** OpenAI는 Build 등급의 GPT Sol 모델에 분당 요청 5,000건, 100만 토큰을 안내합니다. Anthropic은 Start 등급의 Claude Opus 5.5에 분당 요청 4,000건, 입력 200만 토큰, 출력 40만 토큰을 안내합니다. Google은 AI Studio에서 Gemini 한도를 보여 줍니다. 한도는 모델과 등급에 따라 다르므로 계정 페이지를 확인하십시오.
+- **모든 작업에 OpenAI GPT-6.2 Sol나 Anthropic Claude Opus가 필요하지는 않습니다.** 간단한 분류, 사실 기반 질의응답, 많은 자동화 작업은 더 저렴한 모델에서도 잘 실행되는 경우가 많습니다. 비용 차이는 큽니다.
+- **하드웨어 비용:** Ollama의 Llama 3.1 8B 다운로드 크기는 4.9 GB이며 VRAM 약 8 GB GPU에 들어갑니다. 70B 버전은 43 GB입니다. GPU 메모리가 제약 요인입니다.
+- **지연 시간:** 로컬 속도는 모델 크기와 하드웨어에, 클라우드 속도는 네트워크와 제공업체 부하에 좌우됩니다. 직접 만든 프롬프트로 둘 다 측정하십시오.
+- **EU / GDPR** 프롬프트에 개인 데이터가 포함되어 클라우드 AI API로 전송되면, 처리자에 관한 GDPR 규정(제28조, 데이터 처리 계약)과 EU 외 전송 시 국외 이전 규정이 적용될 수 있습니다. 이 작업도 API 호출 비용의 일부이지만 가격표에는 나타나지 않습니다. 이는 일반 정보이며 법률 자문이 아닙니다.
+- Ollama로 로컬 모델을 사용하면 프롬프트가 자체 하드웨어에서 처리되어 AI 제공업체에 전달되지 않습니다. 그 밖의 GDPR 의무는 그대로 적용됩니다. 사용량이 많으면 하드웨어 비용을 감안해도 로컬 추론이 경제성을 가질 수 있습니다.
+- BSI IT-Grundschutz를 적용하는 독일 조직은 데이터 흐름을 문서화할 때 API 토큰 로그를 활용할 수 있습니다. 충분한지는 자체 평가가 필요합니다.
+- **일본** 일본어는 같은 뜻의 영어보다 더 많은 토큰으로 나뉘는 경우가 많지만, 차이는 모델의 토크나이저에 따라 다릅니다. 예산을 세우기 전에 Qwen3 같은 로컬 모델을 포함해 각 모델에서 일본어 샘플을 직접 세어 보십시오.
+- **중국** 중국의 데이터 보안법(数据安全法)과 관련 규정은 업무 데이터의 국외 전송을 제한할 수 있으므로, 해외 클라우드 API를 쓰기 전에 법률 자문을 받으십시오. Qwen3(알리바바) 등을 이용한 로컬 추론은 데이터를 자체 서버에 둡니다.
+- **"긴 리서치 작업(5~10턴)":** Claude Opus 5.5를 사용하고 5턴마다 기록을 요약으로 바꾸십시오. 예: Opus 5.5에서 입력 2만, 출력 4,000토큰은 약 $0.16입니다.
+- **"개인정보 보호 민감 워크플로":** 로컬에서 실행되는 Ollama 또는 LM Studio로 라우팅하십시오. 컨텍스트 윈도우 관리: 8GB VRAM의 경우 4k~8k 토큰, 16GB의 경우 16k~32k. API 비용 없음. 데이터를 자체 하드웨어에 두는 대신 약간 낮은 품질을 허용하십시오.
+- **"모델 간 출력 비교":** 같은 프롬프트를 GPT-6.2 Sol, Claude Opus 5.5, GPT-6 Luna에 보내 품질과 비용을 비교하고 기준을 충족하는 가장 저렴한 모델을 고르십시오. 모델당 입력 500, 출력 500토큰이면 $0.02 미만입니다.
+- **이미지 토큰 간과:** Claude에서 1,000×1,000 px 이미지는 약 1,300토큰이며 큰 이미지는 약 4,800토큰까지 올라갑니다. 업로드 전에 크기를 줄이거나 필요한 영역만 자르십시오.
+- **많은 변형을 정가로 테스트:** 20가지 변형은 호출 한 번의 약 20배 비용입니다. 작은 샘플로 먼저 시험하고, 결과가 급하지 않으면 배치 API(OpenAI와 Anthropic은 절반 요금)를 사용하십시오.
+- **대화 중 모델 전환:** API 호출마다 기록이 다시 전송되며 새 모델은 이전 모델의 프롬프트 캐시를 쓸 수 없으므로, 전환 직후 첫 호출은 캐시 없는 요금이 적용됩니다.
+- 토큰은 AI 모델이 처리하는 가장 작은 텍스트 단위입니다. 약 3~4자 또는 영어 단어의 ¾에 해당합니다. "ChatGPT"는 2개의 토큰으로 계산됩니다. 모든 입력 토큰과 출력 토큰에 대해 요금이 청구되며, 출력 토큰은 일반적으로 입력 토큰보다 5~8배 더 비쌉니다.
+- 요청 속도 제한은 분당 요청 수(RPM)와 분당 토큰 수(TPM)의 상한이며 제공업체, 모델, 등급에 따라 다릅니다. 예: OpenAI는 Build 등급 GPT Sol 모델에 5,000 RPM, 100만 TPM을, Anthropic은 Start 등급 Claude Opus 5.5에 4,000 RPM, 입력 200만 TPM을 안내합니다. 요청을 분산하고, 급하지 않은 작업은 배치로 보내거나 상위 등급으로 올리십시오.
+- 영어 1,000단어 글은 약 1,300토큰입니다. Anthropic은 PDF 페이지당 1,500~3,000토큰으로 안내하므로 10페이지 PDF는 15,000~30,000토큰이 될 수 있습니다. 1,000×1,000 px 이미지는 Claude에서 약 1,300토큰입니다. 다른 제공업체는 다르게 계산합니다.
+- 정해진 수는 없습니다. 영어 기준 대략적으로 짧은 질문은 30토큰 미만, 한 단락은 약 100토큰, 예시가 있는 프롬프트는 수백 토큰입니다. 시스템 프롬프트, 대화 기록, 첨부 문서가 더해지면 수천에 이를 수 있습니다. 정확한 수는 API 응답에 표시됩니다.
+- 3,000토큰은 영어 약 2,250단어, 4~5페이지 분량입니다. 프롬프트에서는 보통 긴 시스템 프롬프트, 대화 기록 또는 첨부 문서를 뜻합니다.
+- 1,000단어 프롬프트는 영어에서 약 1,300토큰입니다. 다른 언어는 더 많은 경우가 흔합니다. 정확한 수는 단어 선택과 모델의 토크나이저에 따라 다릅니다.
+- 네, 자주 재사용하는 프롬프트라면 그렇습니다. 500토큰을 300으로 줄이면 GPT-6.2 Sol에서 호출당 $0.0004, 하루 1,000회면 연간 $146가 절약됩니다. 출력 길이 제한과 모델 선택의 효과가 더 큽니다. GPT-6 Luna의 토큰 단가는 GPT-6.2 Sol의 20분의 1입니다.
+- API는 100만 토큰 단위로 요금을 매깁니다. 입력 100만 토큰이 $2.00(GPT-6.2 Sol)이면 1,000토큰은 $0.002, $0.10(GPT-6 Luna)이면 $0.0001입니다. 출력 토큰은 더 비쌉니다.
+- 그렇습니다. 입력은 토큰 단위로 청구되므로 두 배 긴 프롬프트는 호출할 때마다 입력 비용이 약 두 배입니다. 표현 방식도 영향을 줍니다. 군더더기와 반복되는 맥락은 토큰을 늘립니다. 출력은 단가가 높아 응답 길이의 영향이 더 큰 경우가 많습니다.
+- 해당 모델에서 분당 약 6,000토큰까지 처리할 수 있다는 뜻입니다. 3,000토큰 요청 두 건이면 소진되며, 이후 호출은 용량이 돌아올 때까지 오류(HTTP 429)를 받습니다. 프롬프트를 줄이고, 최대 출력 길이를 현실적으로 설정하고, 요청을 분산하십시오.
+- 그렇습니다. 모델 계열마다 토크나이저가 다릅니다. Anthropic에 따르면 Claude 4.7 이후 모델은 같은 텍스트에 대해 이전 Claude보다 약 30% 많은 토큰을 만듭니다. 토큰 단가뿐 아니라 작업 한 건당 비용을 비교하십시오.
+- 토큰당 가격이 가장 낮은 AI 모델은 무엇입니까?
+- 위 표의 모델 중 GPT-6 Luna와 Claude Haiku 5.5(10만 토큰 이하 프롬프트)의 정가가 가장 낮습니다. 100만 토큰당 입력 $0.10, 출력 $0.50입니다. 로컬 모델은 토큰 요금이 없지만 하드웨어와 전기가 필요합니다. 어떤 모델이 해당 작업에 가장 적은 토큰을 쓰는지는 PromptQuorum에서 테스트하지 않았습니다.
+- 요청당 토큰 비용을 예측하기 어려운 AI 제품은 가격을 어떻게 정해야 합니까?
+- 토큰 과금은 API 비용을 거의 그대로 따라갑니다. 요청이나 결과 단위 과금은 고객에게 단순하지만 변동 위험은 판매자가 집니다. 실제 요청의 사용량을 측정하고, 평균이 아닌 높은 백분위수로 책정하며, 출력 길이와 사용 한도를 설정하십시오. 토큰 비용에 대한 표준 마진은 없습니다.
+- OpenAI [요금 페이지](https://chatgpt.com/pricing)는 요금제별 컨텍스트 창을 안내합니다. Instant 모델은 Free 27K, Go와 Plus 54K, Pro 128K이며, 추론 모델은 Go와 Plus 256K, Pro 400K 토큰입니다. 일부는 시스템 지시용으로 예약됩니다. API의 GPT-6.2 Sol은 1,050,000토큰입니다.
+- [OpenAI API pricing](https://developers.openai.com/api/docs/pricing)
+- [Anthropic Claude pricing](https://platform.claude.com/docs/en/about-claude/pricing)
+- [Google Gemini API pricing](https://aistudio.google.com/docs/pricing)
+- [OpenAI rate limits](https://developers.openai.com/api/docs/guides/rate-limits)
+- [Anthropic rate limits](https://platform.claude.com/docs/en/api/rate-limits)
+- [Anthropic: image token cost](https://platform.claude.com/docs/en/build-with-claude/vision)
+- [Anthropic: PDF token cost](https://platform.claude.com/docs/en/build-with-claude/pdf-support)
+- [ChatGPT plans and context windows](https://chatgpt.com/pricing)
+- [Llama 3.1 in the Ollama library](https://ollama.com/library/llama3.1)

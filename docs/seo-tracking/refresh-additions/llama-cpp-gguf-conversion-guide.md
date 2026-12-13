@@ -1,0 +1,293 @@
+
+## 2026-12-13 (vs origin/main)
+- Run llama.cpp\'s convert_hf_to_gguf.py against a Hugging Face-format model directory with an output type such as f16 or bf16 (full precision). The script itself only quantizes to q8_0, so for levels like Q4_K_M run llama-quantize on the resulting file afterward. The .gguf output loads directly in ll
+- If a conversion fails, check the source model folder and the supported-architecture list first
+- Can llama.cpp Run Safetensors Directly?
+- No. llama.cpp runs GGUF files, so a safetensors model has to be converted first. A [pull request to add safetensors loading](https://github.com/ggml-org/llama.cpp/pull/17580) was closed without being merged.
+- The conversion script does read safetensors directly, so no intermediate format is needed between the download and the GGUF file.
+- The commands follow the llama.cpp documentation; PromptQuorum has not tested them on every operating system.
+- The [llama.cpp quantize documentation](https://github.com/ggml-org/llama.cpp/blob/master/tools/quantize/README.md) lists example disk and memory sizes by model size. Keep room for the source files, the full-precision GGUF and the quantized file at the same time.
+- **1. Prepare the source model:** the conversion script expects a Hugging Face-format folder with the weight files (safetensors, or PyTorch .bin if no safetensors are present) plus the config and tokenizer files. Download the whole repository, not only the weights: missing tokenizer or config files s
+- **2. Run the conversion script with an output type:** python convert_hf_to_gguf.py ../my-model --outfile model-f16.gguf --outtype f16 produces a full-precision GGUF file; install the Python dependencies from the repository\'s requirements.txt first. The accepted output types are f32, f16, bf16, q8_0
+- **3. Quantize separately for more control (optional but recommended):** starting from the f16 or bf16 GGUF file, run llama-quantize model-f16.gguf model-Q4_K_M.gguf Q4_K_M to produce a quantized variant. Repeat with other types (Q5_K_M, Q6_K, Q8_0) from the same full-precision file to compare qualit
+- **Windows:** activate the environment with .venv\\Scripts\\activate instead of the source line. You do not have to compile llama-quantize: the [prebuilt Windows archives](https://github.com/ggml-org/llama.cpp/releases) include llama-quantize.exe.
+- git clone https://github.com/ggml-org/llama.cpp\ncd llama.cpp\npython3 -m venv .venv\nsource .venv/bin/activate\npip install -r requirements.txt\npython3 convert_hf_to_gguf.py ../my-model --outfile model-f16.gguf --outtype f16\ncmake -B build\ncmake --build build --config Release\n./build/bin/llama-
+- Check these causes first when a conversion stops with an error.
+- **Unrecognized architecture:** the script supports a fixed list of model architectures. Run python3 convert_hf_to_gguf.py --print-supported-models to see it, and update your llama.cpp copy for newer models.
+- **Legacy PyTorch .bin checkpoints:** the script reads pytorch_model .bin files when a folder has no safetensors. Because .bin files are pickle-based, only convert files from a source you trust, and prefer safetensors.
+- **Process killed for lack of memory:** the script computes tensors lazily by default. If it still runs out of memory, add --use-temp-file. llama-quantize loads models fully into memory, so plan RAM and disk for that step.
+- **Tokenizer class TokenizersBackend does not exist:** llama.cpp\'s requirements install Transformers 4, while some newer models were saved with Transformers 5. The llama.cpp docs say you can upgrade with pip install -U transformers.
+- Online, Without a Full Download, Ollama, and Back
+- **Convert online:** the [GGUF-my-repo space](https://huggingface.co/spaces/ggml-org/gguf-my-repo) converts and quantizes a model from the Hugging Face Hub without local setup. It runs on Hugging Face, not on your machine.
+- **Without downloading the weights first:** the script has an experimental --remote flag. Pass a Hugging Face repository name instead of a folder; gated repositories need an HF_TOKEN.
+- **Load the result in Ollama:** create a Modelfile with the line FROM /path/to/model-Q4_K_M.gguf, then run ollama create my-model. Ollama also documents [importing a safetensors folder directly](https://github.com/ollama/ollama/blob/main/docs/import.mdx), but it does not quantize GGUF files during im
+- **GGUF back to safetensors:** llama.cpp has no script for this direction. [Hugging Face Transformers](https://huggingface.co/docs/transformers/v4.57.6/en/gguf) can load supported GGUF files with the gguf_file argument and save them with save_pretrained(); precision lost in quantization does not come
+- Convert to f16 or bf16 first if you want to compare several quantization levels. The conversion script only offers a few output types, while llama-quantize offers many more, and you can create several variants from one full-precision file without converting again.
+- Download the complete model repository so the folder holds the .safetensors weight files plus config.json and the tokenizer files, then run python convert_hf_to_gguf.py ../my-model --outfile model-f16.gguf --outtype f16. The script reads safetensors directly, so no intermediate format is needed. Run
+- Can llama.cpp run safetensors files directly?
+- No. llama.cpp loads GGUF files. Convert the Hugging Face folder with convert_hf_to_gguf.py, then run the resulting .gguf file.
+- Can I convert safetensors to GGUF online?
+- Yes. The ggml-org GGUF-my-repo space on Hugging Face converts and quantizes models from the Hub without local setup. The work runs on Hugging Face, so use local conversion for files that must stay on your machine.
+- How do I convert safetensors to GGUF on Windows?
+- Clone llama.cpp, create a Python virtual environment, activate it with .venv\\Scripts\\activate, install requirements.txt and run convert_hf_to_gguf.py. The prebuilt Windows archive from the llama.cpp releases page includes llama-quantize.exe for quantizing.
+- Can I convert a GGUF file back to safetensors?
+- Partly. Hugging Face Transformers can load supported GGUF files and save them with save_pretrained(). Precision removed by quantization is not restored, so keep the original safetensors files.
+- Führen Sie convert_hf_to_gguf.py von llama.cpp gegen ein Modellverzeichnis im Hugging-Face-Format mit einem Ausgabetyp wie f16 oder bf16 (volle Präzision) aus. Das Skript selbst quantisiert nur nach q8_0; für Stufen wie Q4_K_M führen Sie anschließend llama-quantize auf der entstandenen Datei aus. Di
+- Wenn eine Konvertierung fehlschlägt, prüfen Sie zuerst den Quellmodellordner und die Liste der unterstützten Architekturen
+- Kann llama.cpp safetensors direkt ausführen?
+- Nein. llama.cpp führt GGUF-Dateien aus, ein safetensors-Modell muss also zuerst konvertiert werden. Ein [Pull Request für das Laden von safetensors](https://github.com/ggml-org/llama.cpp/pull/17580) wurde geschlossen, ohne übernommen zu werden.
+- Das Konvertierungsskript liest safetensors jedoch direkt, zwischen Download und GGUF-Datei ist kein Zwischenformat nötig.
+- Die Befehle folgen der llama.cpp-Dokumentation; PromptQuorum hat sie nicht auf jedem Betriebssystem getestet.
+- Die [Quantisierungs-Dokumentation von llama.cpp](https://github.com/ggml-org/llama.cpp/blob/master/tools/quantize/README.md) nennt Beispielwerte für Speicherplatz und Arbeitsspeicher nach Modellgröße. Halten Sie gleichzeitig Platz für die Quelldateien, die GGUF-Datei in voller Präzision und die quan
+- **1. Quellmodell vorbereiten:** Das Konvertierungsskript erwartet einen Ordner im Hugging-Face-Format mit den Gewichtsdateien (safetensors, oder PyTorch-.bin, wenn keine safetensors vorhanden sind) sowie den Konfigurations- und Tokenizer-Dateien. Laden Sie das ganze Repository herunter, nicht nur di
+- **2. Konvertierungsskript mit einem Ausgabetyp ausführen:** python convert_hf_to_gguf.py ../my-model --outfile model-f16.gguf --outtype f16 erzeugt eine GGUF-Datei in voller Präzision; installieren Sie zuvor die Python-Abhängigkeiten aus der requirements.txt des Repositorys. Zulässige Ausgabetypen s
+- **3. Separat quantisieren für mehr Kontrolle (optional, aber empfohlen):** Führen Sie ausgehend von der f16- oder bf16-GGUF-Datei llama-quantize model-f16.gguf model-Q4_K_M.gguf Q4_K_M aus, um eine quantisierte Variante zu erzeugen. Wiederholen Sie dies mit weiteren Typen (Q5_K_M, Q6_K, Q8_0) aus de
+- **Windows:** Aktivieren Sie die Umgebung mit .venv\\Scripts\\activate statt mit der source-Zeile. llama-quantize müssen Sie nicht selbst kompilieren: Die [fertigen Windows-Archive](https://github.com/ggml-org/llama.cpp/releases) enthalten llama-quantize.exe.
+- git clone https://github.com/ggml-org/llama.cpp\ncd llama.cpp\npython3 -m venv .venv\nsource .venv/bin/activate\npip install -r requirements.txt\npython3 convert_hf_to_gguf.py ../my-model --outfile model-f16.gguf --outtype f16\ncmake -B build\ncmake --build build --config Release\n./build/bin/llama-
+- Prüfen Sie zuerst diese Ursachen, wenn eine Konvertierung mit einem Fehler abbricht.
+- **Nicht erkannte Architektur:** Das Skript unterstützt eine feste Liste von Modellarchitekturen. Mit python3 convert_hf_to_gguf.py --print-supported-models zeigen Sie sie an; für neuere Modelle aktualisieren Sie Ihre llama.cpp-Kopie.
+- **Ältere PyTorch-.bin-Checkpoints:** Das Skript liest pytorch_model-.bin-Dateien, wenn ein Ordner keine safetensors enthält. Da .bin-Dateien auf Pickle basieren, konvertieren Sie nur Dateien aus vertrauenswürdiger Quelle und bevorzugen Sie safetensors.
+- **Prozess wegen Speichermangel beendet:** Das Skript berechnet Tensoren standardmäßig verzögert (lazy). Reicht der Speicher trotzdem nicht, ergänzen Sie --use-temp-file. llama-quantize lädt Modelle vollständig in den Arbeitsspeicher; planen Sie RAM und Speicherplatz für diesen Schritt ein.
+- **Tokenizer class TokenizersBackend does not exist:** Die Abhängigkeiten von llama.cpp installieren Transformers 4, manche neuere Modelle wurden jedoch mit Transformers 5 gespeichert. Laut llama.cpp-Dokumentation können Sie mit pip install -U transformers aktualisieren.
+- Online, ohne vollen Download, Ollama und zurück
+- **Online konvertieren:** Der [Space GGUF-my-repo](https://huggingface.co/spaces/ggml-org/gguf-my-repo) konvertiert und quantisiert ein Modell vom Hugging Face Hub ohne lokale Einrichtung. Er läuft bei Hugging Face, nicht auf Ihrem Rechner.
+- **Ohne die Gewichte vorher herunterzuladen:** Das Skript hat die experimentelle Option --remote. Geben Sie statt eines Ordners den Namen eines Hugging-Face-Repositorys an; für zugangsbeschränkte Repositorys ist ein HF_TOKEN nötig.
+- **Ergebnis in Ollama laden:** Legen Sie ein Modelfile mit der Zeile FROM /path/to/model-Q4_K_M.gguf an und führen Sie ollama create my-model aus. Ollama dokumentiert auch den [direkten Import eines safetensors-Ordners](https://github.com/ollama/ollama/blob/main/docs/import.mdx), quantisiert GGUF-Dat
+- **GGUF zurück nach safetensors:** llama.cpp hat dafür kein Skript. [Hugging Face Transformers](https://huggingface.co/docs/transformers/v4.57.6/en/gguf) kann unterstützte GGUF-Dateien mit dem Argument gguf_file laden und mit save_pretrained() speichern; durch Quantisierung verlorene Genauigkeit komm
+- Konvertieren Sie zuerst zu f16 oder bf16, wenn Sie mehrere Quantisierungsstufen vergleichen möchten. Das Konvertierungsskript bietet nur wenige Ausgabetypen, llama-quantize deutlich mehr, und aus einer Datei in voller Präzision erzeugen Sie mehrere Varianten, ohne erneut zu konvertieren.
+- Laden Sie das vollständige Modell-Repository herunter, sodass der Ordner die .safetensors-Gewichtsdateien sowie config.json und die Tokenizer-Dateien enthält, und führen Sie dann python convert_hf_to_gguf.py ../my-model --outfile model-f16.gguf --outtype f16 aus. Das Skript liest safetensors direkt 
+- Kann llama.cpp safetensors-Dateien direkt ausführen?
+- Nein. llama.cpp lädt GGUF-Dateien. Konvertieren Sie den Hugging-Face-Ordner mit convert_hf_to_gguf.py und starten Sie dann die erzeugte .gguf-Datei.
+- Kann ich safetensors online in GGUF konvertieren?
+- Ja. Der Space GGUF-my-repo von ggml-org auf Hugging Face konvertiert und quantisiert Modelle aus dem Hub ohne lokale Einrichtung. Die Verarbeitung läuft bei Hugging Face; für Dateien, die auf Ihrem Rechner bleiben müssen, konvertieren Sie lokal.
+- Wie konvertiere ich safetensors unter Windows in GGUF?
+- Klonen Sie llama.cpp, legen Sie eine virtuelle Python-Umgebung an, aktivieren Sie sie mit .venv\\Scripts\\activate, installieren Sie requirements.txt und führen Sie convert_hf_to_gguf.py aus. Das fertige Windows-Archiv von der Release-Seite von llama.cpp enthält llama-quantize.exe zum Quantisieren.
+- Kann ich eine GGUF-Datei zurück in safetensors konvertieren?
+- Teilweise. Hugging Face Transformers kann unterstützte GGUF-Dateien laden und mit save_pretrained() speichern. Durch Quantisierung entfernte Genauigkeit wird nicht wiederhergestellt, behalten Sie also die ursprünglichen safetensors-Dateien.
+- Exécutez convert_hf_to_gguf.py de llama.cpp sur un répertoire de modèle au format Hugging Face avec un type de sortie tel que f16 ou bf16 (pleine précision). Le script ne quantifie lui-même qu\'en q8_0 ; pour des niveaux comme Q4_K_M, exécutez ensuite llama-quantize sur le fichier obtenu. Le fichier
+- Si une conversion échoue, vérifiez d\'abord le dossier du modèle source et la liste des architectures prises en charge
+- llama.cpp peut-il exécuter des safetensors ?
+- Non. llama.cpp exécute des fichiers GGUF, un modèle safetensors doit donc d\'abord être converti. Une [pull request ajoutant le chargement des safetensors](https://github.com/ggml-org/llama.cpp/pull/17580) a été fermée sans être intégrée.
+- Le script de conversion lit en revanche les safetensors directement : aucun format intermédiaire n\'est nécessaire entre le téléchargement et le fichier GGUF.
+- Les commandes suivent la documentation de llama.cpp ; PromptQuorum ne les a pas testées sur tous les systèmes d\'exploitation.
+- La [documentation de quantification de llama.cpp](https://github.com/ggml-org/llama.cpp/blob/master/tools/quantize/README.md) donne des exemples d\'espace disque et de mémoire selon la taille du modèle. Gardez de la place à la fois pour les fichiers source, le GGUF en pleine précision et le fichier 
+- **1. Préparer le modèle source :** le script de conversion attend un dossier au format Hugging Face avec les fichiers de poids (safetensors, ou .bin PyTorch en l\'absence de safetensors) ainsi que les fichiers de configuration et de tokenizer. Téléchargez tout le dépôt, pas seulement les poids : un 
+- **2. Exécuter le script de conversion avec un type de sortie :** python convert_hf_to_gguf.py ../my-model --outfile model-f16.gguf --outtype f16 produit un fichier GGUF en pleine précision ; installez d\'abord les dépendances Python listées dans le requirements.txt du dépôt. Les types de sortie acce
+- **3. Quantifier séparément pour plus de contrôle (facultatif mais recommandé) :** à partir du fichier GGUF f16 ou bf16, exécutez llama-quantize model-f16.gguf model-Q4_K_M.gguf Q4_K_M pour produire une variante quantifiée. Répétez avec d\'autres types (Q5_K_M, Q6_K, Q8_0) à partir du même fichier en
+- **Windows :** activez l\'environnement avec .venv\\Scripts\\activate à la place de la ligne source. Vous n\'avez pas à compiler llama-quantize : les [archives Windows précompilées](https://github.com/ggml-org/llama.cpp/releases) contiennent llama-quantize.exe.
+- git clone https://github.com/ggml-org/llama.cpp\ncd llama.cpp\npython3 -m venv .venv\nsource .venv/bin/activate\npip install -r requirements.txt\npython3 convert_hf_to_gguf.py ../my-model --outfile model-f16.gguf --outtype f16\ncmake -B build\ncmake --build build --config Release\n./build/bin/llama-
+- Vérifiez d\'abord ces causes lorsqu\'une conversion s\'arrête sur une erreur.
+- **Architecture non reconnue :** le script prend en charge une liste définie d\'architectures. Affichez-la avec python3 convert_hf_to_gguf.py --print-supported-models et mettez à jour votre copie de llama.cpp pour les modèles récents.
+- **Anciens checkpoints PyTorch .bin :** le script lit les fichiers pytorch_model .bin quand un dossier ne contient pas de safetensors. Les fichiers .bin reposant sur pickle, ne convertissez que des fichiers de source fiable et préférez safetensors.
+- **Processus tué par manque de mémoire :** le script calcule les tenseurs de façon différée par défaut. Si la mémoire manque encore, ajoutez --use-temp-file. llama-quantize charge les modèles entièrement en mémoire : prévoyez la RAM et le disque pour cette étape.
+- **Tokenizer class TokenizersBackend does not exist :** les dépendances de llama.cpp installent Transformers 4, alors que certains modèles récents ont été enregistrés avec Transformers 5. La documentation de llama.cpp indique que vous pouvez mettre à jour avec pip install -U transformers.
+- En ligne, sans tout télécharger, Ollama et retour
+- **Convertir en ligne :** l\'[espace GGUF-my-repo](https://huggingface.co/spaces/ggml-org/gguf-my-repo) convertit et quantifie un modèle du Hugging Face Hub sans installation locale. Il s\'exécute chez Hugging Face, pas sur votre machine.
+- **Sans télécharger les poids au préalable :** le script propose l\'option expérimentale --remote. Indiquez un nom de dépôt Hugging Face à la place d\'un dossier ; les dépôts à accès restreint exigent un HF_TOKEN.
+- **Charger le résultat dans Ollama :** créez un Modelfile avec la ligne FROM /path/to/model-Q4_K_M.gguf, puis lancez ollama create my-model. Ollama documente aussi l\'[import direct d\'un dossier safetensors](https://github.com/ollama/ollama/blob/main/docs/import.mdx), mais ne quantifie pas les fichi
+- **De GGUF vers safetensors :** llama.cpp n\'a pas de script pour ce sens. [Hugging Face Transformers](https://huggingface.co/docs/transformers/v4.57.6/en/gguf) peut charger les fichiers GGUF pris en charge avec l\'argument gguf_file et les enregistrer avec save_pretrained() ; la précision perdue à l
+- Convertissez d\'abord en f16 ou bf16 si vous voulez comparer plusieurs niveaux de quantification. Le script de conversion ne propose que quelques types de sortie, llama-quantize bien davantage, et vous créez plusieurs variantes à partir d\'un seul fichier en pleine précision sans reconvertir.
+- Téléchargez le dépôt complet du modèle afin que le dossier contienne les fichiers de poids .safetensors ainsi que config.json et les fichiers du tokenizer, puis exécutez python convert_hf_to_gguf.py ../my-model --outfile model-f16.gguf --outtype f16. Le script lit directement les safetensors, aucun 
+- llama.cpp peut-il exécuter directement des fichiers safetensors ?
+- Non. llama.cpp charge des fichiers GGUF. Convertissez le dossier Hugging Face avec convert_hf_to_gguf.py, puis exécutez le fichier .gguf obtenu.
+- Peut-on convertir safetensors en GGUF en ligne ?
+- Oui. L\'espace GGUF-my-repo de ggml-org sur Hugging Face convertit et quantifie des modèles du Hub sans installation locale. Le traitement se fait chez Hugging Face : convertissez en local les fichiers qui doivent rester sur votre machine.
+- Comment convertir safetensors en GGUF sous Windows ?
+- Clonez llama.cpp, créez un environnement virtuel Python, activez-le avec .venv\\Scripts\\activate, installez requirements.txt et lancez convert_hf_to_gguf.py. L\'archive Windows précompilée de la page des versions de llama.cpp contient llama-quantize.exe pour quantifier.
+- Peut-on reconvertir un fichier GGUF en safetensors ?
+- En partie. Hugging Face Transformers peut charger les fichiers GGUF pris en charge et les enregistrer avec save_pretrained(). La précision retirée par la quantification n\'est pas restaurée : conservez les fichiers safetensors d\'origine.
+- <strong>llama.cppのconvert_hf_to_gguf.pyスクリプトでモデルをGGUFに変換します。このスクリプトは変換元モデルの重みとメタデータを読み込み、単一ファイル形式のGGUFに書き出します。</strong> Hugging Face形式のモデルディレクトリに対してフル精度の出力タイプ(f16またはbf16)でスクリプトを実行し、必要に応じて結果をllama-quantizeで量子化すると、llama.cpp、Ollama、LM Studioで読み込める.ggufファイルが得られます。
+- Hugging Face形式のモデルディレクトリに対して、llama.cppのconvert_hf_to_gguf.pyをf16やbf16(フル精度)などの出力タイプで実行します。スクリプト自体が量子化できるのはq8_0のみなので、Q4_K_Mのようなレベルが必要な場合は、生成されたファイルに対して続けてllama-quantizeを実行します。出力された.ggufファイルは、llama.cpp、Ollama、LM Studioで直接読み込めます。llama.cpp本体が読み込むのはGGUFファイルで、safetensorsは読み込みません。
+- 変換に失敗した場合は、まず変換元モデルのフォルダと対応アーキテクチャの一覧を確認してください
+- llama.cppはsafetensorsを直接実行できますか?
+- できません。llama.cppが実行するのはGGUFファイルのため、safetensors形式のモデルは先に変換する必要があります。[safetensors読み込みを追加するプルリクエスト](https://github.com/ggml-org/llama.cpp/pull/17580)は、マージされずにクローズされました。
+- 一方、変換スクリプトはsafetensorsを直接読み込むため、ダウンロードからGGUFまでの間に中間形式は不要です。
+- コマンドはllama.cppの公式ドキュメントに沿っています。PromptQuorumはすべてのOSで検証したわけではありません。
+- [llama.cppの量子化ドキュメント](https://github.com/ggml-org/llama.cpp/blob/master/tools/quantize/README.md)には、モデル規模ごとのディスク容量とメモリの例が掲載されています。変換元ファイル、フル精度のGGUF、量子化後のファイルを同時に置ける容量を確保してください。
+- **1. 変換元モデルを準備する:** 変換スクリプトには、重みファイル(safetensors。safetensorsがない場合はPyTorchの.bin)と設定ファイル、トークナイザーファイルがそろったHugging Face形式のフォルダが必要です。重みだけでなくリポジトリ全体をダウンロードしてください。トークナイザーや設定ファイルが欠けていると変換は止まります。
+- **2. 出力タイプを指定して変換スクリプトを実行する:** python convert_hf_to_gguf.py ../my-model --outfile model-f16.gguf --outtype f16 はフル精度のGGUFファイルを生成します。事前に、リポジトリのrequirements.txtにあるPython依存パッケージをインストールしてください。指定できる出力タイプはf32、f16、bf16、q8_0、tq1_0、tq2_0、auto(デフォルト。最も忠実度の高い16ビット型を自動選択)です。一般的な量子化はq8_0のみのため、変換時に量子化するよりも、先にf16ま
+- **3. より細かい制御のために別途量子化する(任意だが推奨):** f16またはbf16のGGUFファイルを起点に、llama-quantize model-f16.gguf model-Q4_K_M.gguf Q4_K_M を実行して量子化バリアントを生成します。同じフル精度ファイルから他のタイプ(Q5_K_M、Q6_K、Q8_0)でも繰り返せば、変換をやり直すことなく品質とサイズのトレードオフを比較できます。任意の--imatrixファイルを使うと、低ビット幅での精度低下を抑えられる場合があります。型の名前になじみがない場合は、[Q4_K_Mの意味](/prompt-bites/what
+- **Windows:** sourceの行の代わりに.venv\\Scripts\\activateで仮想環境を有効にします。llama-quantizeを自分でビルドする必要はありません。[ビルド済みのWindows用アーカイブ](https://github.com/ggml-org/llama.cpp/releases)にllama-quantize.exeが含まれています。
+- git clone https://github.com/ggml-org/llama.cpp\ncd llama.cpp\npython3 -m venv .venv\nsource .venv/bin/activate\npip install -r requirements.txt\npython3 convert_hf_to_gguf.py ../my-model --outfile model-f16.gguf --outtype f16\ncmake -B build\ncmake --build build --config Release\n./build/bin/llama-
+- 変換がエラーで止まった場合は、まず次の原因を確認してください。
+- **認識されないアーキテクチャ:** スクリプトが対応するアーキテクチャは決まっています。python3 convert_hf_to_gguf.py --print-supported-modelsで一覧を表示し、新しいモデルにはllama.cppを更新してください。
+- **旧式のPyTorch .binチェックポイント:** フォルダにsafetensorsがない場合、スクリプトはpytorch_modelの.binファイルを読み込みます。.binはpickle形式のため、信頼できる入手元のファイルだけを変換し、safetensorsを優先してください。
+- **メモリ不足でプロセスが強制終了:** スクリプトは既定でテンソルを遅延計算します。それでも不足する場合は--use-temp-fileを追加してください。llama-quantizeはモデル全体をメモリに読み込むため、この工程のRAMとディスク容量を見込んでください。
+- **非対応の--outtype:** convert_hf_to_gguf.pyにQ4_K_MなどのK-quantタイプを渡すと、無効な選択肢として拒否されます。先にf16またはbf16へ変換し、その結果をllama-quantizeで量子化してください。
+- **Tokenizer class TokenizersBackend does not exist:** llama.cppの依存関係はTransformers 4をインストールしますが、新しいモデルにはTransformers 5で保存されたものがあります。llama.cppのドキュメントでは、pip install -U transformersで更新できるとされています。
+- オンライン変換、--remote、Ollama、逆変換
+- **オンラインで変換:** [GGUF-my-repo](https://huggingface.co/spaces/ggml-org/gguf-my-repo)は、Hugging Face Hubのモデルをローカル環境の準備なしで変換・量子化します。処理はお使いのマシンではなくHugging Face上で行われます。
+- **重みを先にダウンロードしない方法:** 実験的な--remoteオプションがあります。フォルダの代わりにHugging Faceのリポジトリ名を指定します。アクセス制限付きリポジトリにはHF_TOKENが必要です。
+- **Ollamaで読み込む:** FROM /path/to/model-Q4_K_M.ggufという行を書いたModelfileを作り、ollama create my-modelを実行します。Ollamaは[safetensorsフォルダの直接インポート](https://github.com/ollama/ollama/blob/main/docs/import.mdx)も案内していますが、GGUFファイルはインポート時に量子化しません。
+- **GGUFからsafetensorsへ戻す:** llama.cppにこの方向のスクリプトはありません。[Hugging Face Transformers](https://huggingface.co/docs/transformers/v4.57.6/en/gguf)は対応するGGUFファイルをgguf_file引数で読み込み、save_pretrained()で保存できます。量子化で失われた精度は戻りません。
+- 複数の量子化レベルを比較したい場合は、先にf16かbf16に変換してください。変換スクリプトの出力タイプは少数ですが、llama-quantizeにははるかに多くのタイプがあり、1つのフル精度ファイルから変換をやり直さずに複数のバリアントを作れます。
+- .safetensorsの重みファイルに加えてconfig.jsonとトークナイザーファイルがフォルダに揃うよう、モデルのリポジトリ全体をダウンロードし、python convert_hf_to_gguf.py ../my-model --outfile model-f16.gguf --outtype f16 を実行します。スクリプトはsafetensorsを直接読み込むため、中間形式は不要です。ファイルを小さくしたい場合は、結果にllama-quantizeを実行してください。
+- 変換元モデルがbfloat16で公開されている場合はbf16を使うと、その形式の数値範囲を保てます。それ以外では通常f16が選ばれます。デフォルトのautoは最も忠実度の高い16ビット型を自動で選ぶため、--outtypeを省略しても問題ないことが多いです。
+- 変換は無料です。llama.cppはオープンソースで、スクリプトはローカルで動作するため、かかるのはディスク容量とRAMだけです。所要時間は一定ではなく、スクリプトが重みを読み込んで書き直す処理のため、モデルサイズとディスク速度によって変わります。llama-quantizeによる量子化は、それに加わる2回目の処理です。
+- llama.cppはsafetensorsファイルを直接実行できますか?
+- できません。llama.cppが読み込むのはGGUFファイルです。Hugging Face形式のフォルダをconvert_hf_to_gguf.pyで変換し、できた.ggufファイルを実行してください。
+- safetensorsをオンラインでGGUFに変換できますか?
+- できます。Hugging Face上のggml-orgのGGUF-my-repoスペースは、Hubのモデルをローカル準備なしで変換・量子化します。処理はHugging Face上で行われるため、手元のマシンから出せないファイルはローカルで変換してください。
+- WindowsでsafetensorsをGGUFに変換するには?
+- llama.cppをクローンし、Pythonの仮想環境を作って.venv\\Scripts\\activateで有効にし、requirements.txtをインストールしてconvert_hf_to_gguf.pyを実行します。llama.cppのリリースページにあるビルド済みWindows用アーカイブには、量子化用のllama-quantize.exeが含まれます。
+- GGUFファイルをsafetensorsに戻せますか?
+- 部分的に可能です。Hugging Face Transformersは対応するGGUFファイルを読み込み、save_pretrained()で保存できます。量子化で削られた精度は復元されないため、元のsafetensorsファイルは保管してください。
+- 对 Hugging Face 格式的模型目录运行 llama.cpp 的 convert_hf_to_gguf.py,并指定 f16 或 bf16(全精度)等输出类型。脚本本身只能量化为 q8_0,因此若需要 Q4_K_M 等级别,请在转换后对生成的文件运行 llama-quantize。输出的 .gguf 文件可直接在 llama.cpp、Ollama 或 LM Studio 中加载。llama.cpp本身加载的是GGUF文件,而不是safetensors。
+- llama.cpp能直接运行safetensors吗?
+- 不能。llama.cpp运行的是GGUF文件,因此safetensors模型需要先转换。一个[添加safetensors加载功能的拉取请求](https://github.com/ggml-org/llama.cpp/pull/17580)已关闭且未合并。
+- 不过转换脚本可以直接读取safetensors,从下载到生成GGUF之间不需要任何中间格式。
+- 这些命令依据llama.cpp文档编写;PromptQuorum并未在所有操作系统上测试过。
+- [llama.cpp的量化文档](https://github.com/ggml-org/llama.cpp/blob/master/tools/quantize/README.md)按模型规模列出了磁盘和内存占用示例。请同时为源文件、全精度GGUF和量化后的文件预留空间。
+- **1. 准备源模型:** 转换脚本需要一个Hugging Face格式的文件夹,包含权重文件(safetensors;没有safetensors时为PyTorch的.bin)以及配置和分词器文件。请下载整个仓库,而不只是权重:缺少分词器或配置文件会使转换中断。
+- **2. 指定输出类型并运行转换脚本:** python convert_hf_to_gguf.py ../my-model --outfile model-f16.gguf --outtype f16 会生成全精度的 GGUF 文件;请先安装仓库 requirements.txt 中列出的 Python 依赖。可接受的输出类型有 f32、f16、bf16、q8_0、tq1_0、tq2_0 和 auto(默认值,自动选择保真度最高的 16 位类型)。只有 q8_0 属于常规量化,因此在转换时量化的可控性不如先转换为 f16 或 bf16。
+- **3. 单独量化以获得更多控制(可选但推荐):** 从 f16 或 bf16 的 GGUF 文件出发,运行 llama-quantize model-f16.gguf model-Q4_K_M.gguf Q4_K_M 生成量化版本。可用同一份全精度文件重复生成其他类型(Q5_K_M、Q6_K、Q8_0),无需重新转换即可比较质量与体积的取舍。可选的 --imatrix 文件有助于降低低比特宽度下的精度损失。不熟悉这些类型名称?请看[Q4_K_M是什么意思](/prompt-bites/what-is-q4-k-m-quantization)。
+- **Windows:** 用.venv\\Scripts\\activate激活环境,代替source那一行。无需自己编译llama-quantize:[预编译的Windows压缩包](https://github.com/ggml-org/llama.cpp/releases)已包含llama-quantize.exe。
+- git clone https://github.com/ggml-org/llama.cpp\ncd llama.cpp\npython3 -m venv .venv\nsource .venv/bin/activate\npip install -r requirements.txt\npython3 convert_hf_to_gguf.py ../my-model --outfile model-f16.gguf --outtype f16\ncmake -B build\ncmake --build build --config Release\n./build/bin/llama-
+- **无法识别的架构:** 脚本只支持固定列表中的模型架构。运行python3 convert_hf_to_gguf.py --print-supported-models查看列表;较新的模型请先更新llama.cpp。
+- **旧版PyTorch .bin检查点:** 当文件夹中没有safetensors时,脚本会读取pytorch_model的.bin文件。.bin基于pickle,因此只转换来源可信的文件,并优先使用safetensors。
+- **进程因内存不足被终止:** 脚本默认以惰性方式计算张量。如果内存仍不够,请加上--use-temp-file。llama-quantize会把模型完整载入内存,请为这一步预留内存和磁盘空间。
+- **Tokenizer class TokenizersBackend does not exist:** llama.cpp的依赖安装的是Transformers 4,而一些较新的模型是用Transformers 5保存的。llama.cpp文档指出可以用pip install -U transformers升级。
+- **在线转换:** [GGUF-my-repo空间](https://huggingface.co/spaces/ggml-org/gguf-my-repo)可转换并量化Hugging Face Hub上的模型,无需本地配置。处理在Hugging Face上进行,而不是在你的电脑上。
+- **无需先下载权重:** 脚本提供实验性的--remote参数。传入Hugging Face仓库名称代替文件夹;受限仓库需要HF_TOKEN。
+- **在Ollama中加载结果:** 创建一个包含FROM /path/to/model-Q4_K_M.gguf这一行的Modelfile,然后运行ollama create my-model。Ollama文档也说明可以[直接导入safetensors文件夹](https://github.com/ollama/ollama/blob/main/docs/import.mdx),但导入GGUF文件时不会进行量化。
+- **GGUF转回safetensors:** llama.cpp没有这个方向的脚本。[Hugging Face Transformers](https://huggingface.co/docs/transformers/v4.57.6/en/gguf)可以用gguf_file参数加载受支持的GGUF文件,再用save_pretrained()保存;量化中丢失的精度无法找回。
+- 如果想比较多个量化级别,请先转换为f16或bf16。转换脚本只提供少数几种输出类型,llama-quantize提供的类型多得多,而且可以从同一个全精度文件生成多个版本,无需重新转换。
+- 下载完整的模型仓库,使文件夹中包含 .safetensors 权重文件以及 config.json 和分词器文件,然后运行 python convert_hf_to_gguf.py ../my-model --outfile model-f16.gguf --outtype f16。脚本直接读取 safetensors,无需中间格式。若想得到更小的文件,请对结果运行 llama-quantize。
+- llama.cpp能直接运行safetensors文件吗?
+- 不能。llama.cpp加载的是GGUF文件。请用convert_hf_to_gguf.py转换Hugging Face文件夹,再运行生成的.gguf文件。
+- 可以在线把safetensors转换为GGUF吗?
+- 可以。Hugging Face上ggml-org的GGUF-my-repo空间可转换并量化Hub上的模型,无需本地配置。处理在Hugging Face上进行,必须留在本机的文件请在本地转换。
+- 如何在Windows上把safetensors转换为GGUF?
+- 克隆llama.cpp,创建Python虚拟环境,用.venv\\Scripts\\activate激活,安装requirements.txt,然后运行convert_hf_to_gguf.py。llama.cpp发布页面的预编译Windows压缩包包含用于量化的llama-quantize.exe。
+- 部分可以。Hugging Face Transformers可以加载受支持的GGUF文件,并用save_pretrained()保存。量化去掉的精度不会恢复,因此请保留原始safetensors文件。
+- Ejecuta convert_hf_to_gguf.py de llama.cpp sobre un directorio de modelo en formato Hugging Face con un tipo de salida como f16 o bf16 (precisión completa). El propio script solo cuantiza a q8_0; para niveles como Q4_K_M, ejecuta después llama-quantize sobre el archivo resultante. El archivo .gguf s
+- Si una conversión falla, revisa primero la carpeta del modelo de origen y la lista de arquitecturas compatibles
+- ¿Puede llama.cpp ejecutar safetensors?
+- No. llama.cpp ejecuta archivos GGUF, así que un modelo safetensors debe convertirse primero. Una [pull request para añadir la carga de safetensors](https://github.com/ggml-org/llama.cpp/pull/17580) se cerró sin fusionarse.
+- El script de conversión sí lee safetensors directamente, por lo que no hace falta ningún formato intermedio entre la descarga y el archivo GGUF.
+- Los comandos siguen la documentación de llama.cpp; PromptQuorum no los ha probado en todos los sistemas operativos.
+- La [documentación de cuantización de llama.cpp](https://github.com/ggml-org/llama.cpp/blob/master/tools/quantize/README.md) da ejemplos de disco y memoria según el tamaño del modelo. Reserva espacio a la vez para los archivos de origen, el GGUF en precisión completa y el archivo cuantizado.
+- **1. Prepara el modelo de origen:** el script de conversión espera una carpeta en formato Hugging Face con los archivos de pesos (safetensors, o .bin de PyTorch si no hay safetensors) más los archivos de configuración y del tokenizador. Descarga el repositorio completo, no solo los pesos: si faltan 
+- **2. Ejecutar el script de conversión con un tipo de salida:** python convert_hf_to_gguf.py ../my-model --outfile model-f16.gguf --outtype f16 produce un archivo GGUF de precisión completa; instala antes las dependencias de Python del requirements.txt del repositorio. Los tipos de salida aceptados s
+- **3. Cuantizar por separado para tener más control (opcional pero recomendado):** a partir del archivo GGUF f16 o bf16, ejecuta llama-quantize model-f16.gguf model-Q4_K_M.gguf Q4_K_M para producir una variante cuantizada. Repite con otros tipos (Q5_K_M, Q6_K, Q8_0) desde el mismo archivo de precisió
+- **Windows:** activa el entorno con .venv\\Scripts\\activate en lugar de la línea source. No tienes que compilar llama-quantize: los [archivos precompilados para Windows](https://github.com/ggml-org/llama.cpp/releases) incluyen llama-quantize.exe.
+- git clone https://github.com/ggml-org/llama.cpp\ncd llama.cpp\npython3 -m venv .venv\nsource .venv/bin/activate\npip install -r requirements.txt\npython3 convert_hf_to_gguf.py ../my-model --outfile model-f16.gguf --outtype f16\ncmake -B build\ncmake --build build --config Release\n./build/bin/llama-
+- Revisa primero estas causas cuando una conversión se detenga con un error.
+- **Arquitectura no reconocida:** el script admite una lista fija de arquitecturas. Muéstrala con python3 convert_hf_to_gguf.py --print-supported-models y actualiza tu copia de llama.cpp para modelos recientes.
+- **Checkpoints .bin antiguos de PyTorch:** el script lee archivos pytorch_model .bin cuando la carpeta no tiene safetensors. Como los .bin usan pickle, convierte solo archivos de una fuente de confianza y prefiere safetensors.
+- **Proceso terminado por falta de memoria:** el script calcula los tensores de forma diferida por defecto. Si aun así falta memoria, añade --use-temp-file. llama-quantize carga los modelos completos en memoria, así que prevé RAM y disco para ese paso.
+- **Tokenizer class TokenizersBackend does not exist:** los requisitos de llama.cpp instalan Transformers 4, pero algunos modelos recientes se guardaron con Transformers 5. La documentación de llama.cpp indica que puedes actualizar con pip install -U transformers.
+- En línea, sin descargar todo, Ollama y vuelta
+- **Convertir en línea:** el [espacio GGUF-my-repo](https://huggingface.co/spaces/ggml-org/gguf-my-repo) convierte y cuantiza un modelo del Hugging Face Hub sin instalación local. Se ejecuta en Hugging Face, no en tu equipo.
+- **Sin descargar antes los pesos:** el script tiene la opción experimental --remote. Indica el nombre de un repositorio de Hugging Face en lugar de una carpeta; los repositorios restringidos necesitan un HF_TOKEN.
+- **Cargar el resultado en Ollama:** crea un Modelfile con la línea FROM /path/to/model-Q4_K_M.gguf y ejecuta ollama create my-model. Ollama también documenta la [importación directa de una carpeta safetensors](https://github.com/ollama/ollama/blob/main/docs/import.mdx), pero no cuantiza archivos GGUF
+- **De GGUF a safetensors:** llama.cpp no tiene script para este sentido. [Hugging Face Transformers](https://huggingface.co/docs/transformers/v4.57.6/en/gguf) puede cargar archivos GGUF compatibles con el argumento gguf_file y guardarlos con save_pretrained(); la precisión perdida al cuantizar no se 
+- Convierte primero a f16 o bf16 si quieres comparar varios niveles de cuantización. El script de conversión ofrece pocos tipos de salida, llama-quantize muchos más, y puedes crear varias variantes a partir de un solo archivo en precisión completa sin volver a convertir.
+- Descarga el repositorio completo del modelo para que la carpeta contenga los archivos de pesos .safetensors junto con config.json y los archivos del tokenizador, y ejecuta python convert_hf_to_gguf.py ../my-model --outfile model-f16.gguf --outtype f16. El script lee safetensors directamente, por lo 
+- ¿Puede llama.cpp ejecutar archivos safetensors directamente?
+- No. llama.cpp carga archivos GGUF. Convierte la carpeta de Hugging Face con convert_hf_to_gguf.py y ejecuta el archivo .gguf resultante.
+- ¿Puedo convertir safetensors a GGUF en línea?
+- Sí. El espacio GGUF-my-repo de ggml-org en Hugging Face convierte y cuantiza modelos del Hub sin instalación local. El trabajo se ejecuta en Hugging Face; convierte en local los archivos que deban quedarse en tu equipo.
+- ¿Cómo convierto safetensors a GGUF en Windows?
+- Clona llama.cpp, crea un entorno virtual de Python, actívalo con .venv\\Scripts\\activate, instala requirements.txt y ejecuta convert_hf_to_gguf.py. El archivo precompilado para Windows de la página de versiones de llama.cpp incluye llama-quantize.exe para cuantizar.
+- ¿Puedo convertir un archivo GGUF de vuelta a safetensors?
+- En parte. Hugging Face Transformers puede cargar archivos GGUF compatibles y guardarlos con save_pretrained(). La precisión eliminada al cuantizar no se restaura, así que conserva los archivos safetensors originales.
+- Execute o convert_hf_to_gguf.py do llama.cpp em um diretório de modelo no formato Hugging Face com um tipo de saída como f16 ou bf16 (precisão total). O próprio script só quantiza para q8_0; para níveis como Q4_K_M, execute o llama-quantize no arquivo gerado em seguida. O arquivo .gguf carrega diret
+- Se uma conversão falhar, confira primeiro a pasta do modelo de origem e a lista de arquiteturas compatíveis
+- O llama.cpp executa safetensors diretamente?
+- Não. O llama.cpp executa arquivos GGUF, então um modelo safetensors precisa ser convertido antes. Um [pull request para carregar safetensors](https://github.com/ggml-org/llama.cpp/pull/17580) foi fechado sem ser incorporado.
+- Já o script de conversão lê safetensors diretamente, sem formato intermediário entre o download e o arquivo GGUF.
+- Os comandos seguem a documentação do llama.cpp; a PromptQuorum não os testou em todos os sistemas operacionais.
+- A [documentação de quantização do llama.cpp](https://github.com/ggml-org/llama.cpp/blob/master/tools/quantize/README.md) traz exemplos de disco e memória por tamanho de modelo. Reserve espaço ao mesmo tempo para os arquivos de origem, o GGUF em precisão total e o arquivo quantizado.
+- **1. Prepare o modelo de origem:** o script de conversão espera uma pasta no formato Hugging Face com os arquivos de pesos (safetensors, ou .bin do PyTorch se não houver safetensors), além dos arquivos de configuração e do tokenizador. Baixe o repositório inteiro, não só os pesos: arquivos de tokeni
+- **2. Executar o script de conversão com um tipo de saída:** python convert_hf_to_gguf.py ../my-model --outfile model-f16.gguf --outtype f16 produz um arquivo GGUF de precisão total; instale antes as dependências Python do requirements.txt do repositório. Os tipos de saída aceitos são f32, f16, bf16,
+- **3. Quantizar separadamente para ter mais controle (opcional, mas recomendado):** a partir do arquivo GGUF f16 ou bf16, execute llama-quantize model-f16.gguf model-Q4_K_M.gguf Q4_K_M para produzir uma variante quantizada. Repita com outros tipos (Q5_K_M, Q6_K, Q8_0) a partir do mesmo arquivo de pre
+- **Windows:** ative o ambiente com .venv\\Scripts\\activate no lugar da linha source. Você não precisa compilar o llama-quantize: os [pacotes prontos para Windows](https://github.com/ggml-org/llama.cpp/releases) incluem o llama-quantize.exe.
+- git clone https://github.com/ggml-org/llama.cpp\ncd llama.cpp\npython3 -m venv .venv\nsource .venv/bin/activate\npip install -r requirements.txt\npython3 convert_hf_to_gguf.py ../my-model --outfile model-f16.gguf --outtype f16\ncmake -B build\ncmake --build build --config Release\n./build/bin/llama-
+- Confira primeiro estas causas quando uma conversão parar com erro.
+- **Arquitetura não reconhecida:** o script aceita uma lista fixa de arquiteturas. Veja-a com python3 convert_hf_to_gguf.py --print-supported-models e atualize sua cópia do llama.cpp para modelos recentes.
+- **Checkpoints .bin antigos do PyTorch:** o script lê arquivos pytorch_model .bin quando a pasta não tem safetensors. Como os .bin usam pickle, converta apenas arquivos de fonte confiável e prefira safetensors.
+- **Processo encerrado por falta de memória:** o script calcula os tensores de forma adiada por padrão. Se ainda faltar memória, adicione --use-temp-file. O llama-quantize carrega os modelos inteiros na memória, então reserve RAM e disco para essa etapa.
+- **Tokenizer class TokenizersBackend does not exist:** os requisitos do llama.cpp instalam o Transformers 4, mas alguns modelos recentes foram salvos com o Transformers 5. A documentação do llama.cpp informa que você pode atualizar com pip install -U transformers.
+- Online, sem baixar tudo, Ollama e o caminho de volta
+- **Converter online:** o [espaço GGUF-my-repo](https://huggingface.co/spaces/ggml-org/gguf-my-repo) converte e quantiza um modelo do Hugging Face Hub sem instalação local. Ele roda no Hugging Face, não no seu computador.
+- **Sem baixar os pesos antes:** o script tem a opção experimental --remote. Informe o nome de um repositório do Hugging Face em vez de uma pasta; repositórios restritos exigem um HF_TOKEN.
+- **Carregar o resultado no Ollama:** crie um Modelfile com a linha FROM /path/to/model-Q4_K_M.gguf e execute ollama create my-model. O Ollama também documenta a [importação direta de uma pasta safetensors](https://github.com/ollama/ollama/blob/main/docs/import.mdx), mas não quantiza arquivos GGUF na 
+- **De GGUF para safetensors:** o llama.cpp não tem script para esse sentido. O [Hugging Face Transformers](https://huggingface.co/docs/transformers/v4.57.6/en/gguf) pode carregar arquivos GGUF compatíveis com o argumento gguf_file e salvá-los com save_pretrained(); a precisão perdida na quantização n
+- Converta primeiro para f16 ou bf16 se quiser comparar vários níveis de quantização. O script de conversão oferece poucos tipos de saída, o llama-quantize muitos mais, e você cria várias variantes a partir de um único arquivo em precisão total sem converter de novo.
+- Baixe o repositório completo do modelo para que a pasta contenha os arquivos de pesos .safetensors junto com o config.json e os arquivos do tokenizador, e então execute python convert_hf_to_gguf.py ../my-model --outfile model-f16.gguf --outtype f16. O script lê safetensors diretamente, então não é p
+- O llama.cpp executa arquivos safetensors diretamente?
+- Não. O llama.cpp carrega arquivos GGUF. Converta a pasta do Hugging Face com convert_hf_to_gguf.py e execute o arquivo .gguf gerado.
+- Posso converter safetensors para GGUF online?
+- Sim. O espaço GGUF-my-repo da ggml-org no Hugging Face converte e quantiza modelos do Hub sem instalação local. O processamento acontece no Hugging Face; converta localmente os arquivos que precisam ficar no seu computador.
+- Como converter safetensors para GGUF no Windows?
+- Clone o llama.cpp, crie um ambiente virtual Python, ative-o com .venv\\Scripts\\activate, instale o requirements.txt e execute convert_hf_to_gguf.py. O pacote pronto para Windows na página de versões do llama.cpp inclui o llama-quantize.exe para quantizar.
+- Posso converter um arquivo GGUF de volta para safetensors?
+- Em parte. O Hugging Face Transformers pode carregar arquivos GGUF compatíveis e salvá-los com save_pretrained(). A precisão removida pela quantização não é restaurada, por isso guarde os safetensors originais.
+- شغّل convert_hf_to_gguf.py من llama.cpp على مجلد نموذج بصيغة Hugging Face مع نوع إخراج مثل f16 أو bf16 (دقة كاملة). السكربت نفسه لا يكمّم إلا إلى q8_0، لذا لمستويات مثل Q4_K_M شغّل llama-quantize على الملف الناتج بعد ذلك. يُحمَّل ملف .gguf الناتج مباشرة في llama.cpp أو Ollama أو LM Studio. أما llama
+- إذا فشل التحويل، فتحقق أولًا من مجلد النموذج المصدر ومن قائمة البنى المدعومة
+- هل يشغّل llama.cpp ملفات safetensors مباشرة؟
+- لا. يشغّل llama.cpp ملفات GGUF، لذا يجب تحويل نموذج safetensors أولًا. وقد أُغلق [طلب دمج لإضافة تحميل safetensors](https://github.com/ggml-org/llama.cpp/pull/17580) دون دمجه.
+- لكن سكربت التحويل يقرأ safetensors مباشرة، فلا حاجة إلى صيغة وسيطة بين التنزيل وملف GGUF.
+- تتبع الأوامر توثيق llama.cpp، ولم تختبرها PromptQuorum على كل أنظمة التشغيل.
+- يعرض [توثيق التكميم في llama.cpp](https://github.com/ggml-org/llama.cpp/blob/master/tools/quantize/README.md) أمثلة لمساحة القرص والذاكرة حسب حجم النموذج. وفّر مساحة تتسع معًا لملفات المصدر وملف GGUF كامل الدقة والملف المكمَّم.
+- **1. جهّز النموذج المصدر:** يتوقع سكربت التحويل مجلدًا بصيغة Hugging Face يضم ملفات الأوزان (safetensors، أو ملفات .bin من PyTorch إن لم توجد safetensors) إضافة إلى ملفات الإعداد والمرمّز (tokenizer). نزّل المستودع كاملًا لا الأوزان وحدها، فغياب ملفات المرمّز أو الإعداد يوقف التحويل.
+- **2. تشغيل سكربت التحويل مع نوع إخراج:** الأمر python convert_hf_to_gguf.py ../my-model --outfile model-f16.gguf --outtype f16 ينتج ملف GGUF كامل الدقة؛ ثبّت أولًا اعتماديات Python الواردة في ملف requirements.txt الخاص بالمستودع. أنواع الإخراج المقبولة هي f32 وf16 وbf16 وq8_0 وtq1_0 وtq2_0 وauto (ال
+- **3. التكميم بشكل منفصل لتحكم أكبر (اختياري لكنه موصى به):** انطلاقًا من ملف GGUF بصيغة f16 أو bf16، شغّل llama-quantize model-f16.gguf model-Q4_K_M.gguf Q4_K_M لإنتاج نسخة مكمّمة. كرّر ذلك بأنواع أخرى (Q5_K_M وQ6_K وQ8_0) من الملف كامل الدقة نفسه لمقارنة المفاضلة بين الجودة والحجم دون إعادة التحويل
+- **Windows:** فعّل البيئة بالأمر .venv\\Scripts\\activate بدل سطر source. لا تحتاج إلى بناء llama-quantize بنفسك، إذ تتضمن [حزم Windows الجاهزة](https://github.com/ggml-org/llama.cpp/releases) الملف llama-quantize.exe.
+- git clone https://github.com/ggml-org/llama.cpp\ncd llama.cpp\npython3 -m venv .venv\nsource .venv/bin/activate\npip install -r requirements.txt\npython3 convert_hf_to_gguf.py ../my-model --outfile model-f16.gguf --outtype f16\ncmake -B build\ncmake --build build --config Release\n./build/bin/llama-
+- تحقق من هذه الأسباب أولًا عندما يتوقف التحويل بخطأ.
+- **بنية غير معروفة:** يدعم السكربت قائمة محددة من بنى النماذج. اعرضها بالأمر python3 convert_hf_to_gguf.py --print-supported-models، وحدّث نسخة llama.cpp للنماذج الأحدث.
+- **ملفات .bin القديمة من PyTorch:** يقرأ السكربت ملفات pytorch_model من نوع .bin عندما يخلو المجلد من safetensors. ولأن هذه الملفات تعتمد على pickle، فلا تحوّل إلا ملفات من مصدر موثوق، وفضّل safetensors.
+- **إنهاء العملية بسبب نقص الذاكرة:** يحسب السكربت الموترات حسابًا مؤجلًا افتراضيًا. وإذا ظلت الذاكرة غير كافية فأضف --use-temp-file. يحمّل llama-quantize النماذج كاملة في الذاكرة، فخطط للذاكرة والقرص لهذه الخطوة.
+- **Tokenizer class TokenizersBackend does not exist:** تثبّت متطلبات llama.cpp الإصدار 4 من Transformers، بينما حُفظت بعض النماذج الأحدث بالإصدار 5. ويذكر توثيق llama.cpp أنه يمكنك الترقية بالأمر pip install -U transformers.
+- التحويل عبر الإنترنت وOllama والعودة
+- **التحويل عبر الإنترنت:** تحوّل [مساحة GGUF-my-repo](https://huggingface.co/spaces/ggml-org/gguf-my-repo) نموذجًا من Hugging Face Hub وتكمّمه دون إعداد محلي. وهي تعمل على Hugging Face لا على جهازك.
+- **دون تنزيل الأوزان أولًا:** يوفّر السكربت خيارًا تجريبيًا هو --remote. مرّر اسم مستودع على Hugging Face بدل المجلد، وتتطلب المستودعات المقيّدة HF_TOKEN.
+- **تحميل الناتج في Ollama:** أنشئ ملف Modelfile يحوي السطر FROM /path/to/model-Q4_K_M.gguf ثم نفّذ ollama create my-model. ويوثّق Ollama أيضًا [استيراد مجلد safetensors مباشرة](https://github.com/ollama/ollama/blob/main/docs/import.mdx)، لكنه لا يكمّم ملفات GGUF أثناء الاستيراد.
+- **من GGUF إلى safetensors:** لا يتضمن llama.cpp سكربتًا لهذا الاتجاه. يستطيع [Hugging Face Transformers](https://huggingface.co/docs/transformers/v4.57.6/en/gguf) تحميل ملفات GGUF المدعومة بالوسيط gguf_file وحفظها بالدالة save_pretrained()، لكن الدقة المفقودة في التكميم لا تعود.
+- حوّل أولًا إلى f16 أو bf16 إذا أردت مقارنة عدة مستويات تكميم. لا يوفّر سكربت التحويل سوى أنواع إخراج قليلة، بينما يوفّر llama-quantize أنواعًا أكثر بكثير، ويمكنك إنشاء عدة نسخ من ملف واحد كامل الدقة دون إعادة التحويل.
+- نزّل مستودع النموذج كاملًا بحيث يحتوي المجلد على ملفات الأوزان .safetensors إضافة إلى config.json وملفات المحلّل اللغوي (tokenizer)، ثم شغّل python convert_hf_to_gguf.py ../my-model --outfile model-f16.gguf --outtype f16. يقرأ السكربت safetensors مباشرة، فلا حاجة إلى صيغة وسيطة. شغّل llama-quantize 
+- هل يشغّل llama.cpp ملفات safetensors مباشرة؟
+- لا. يحمّل llama.cpp ملفات GGUF. حوّل مجلد Hugging Face بالسكربت convert_hf_to_gguf.py ثم شغّل ملف .gguf الناتج.
+- هل يمكنني تحويل safetensors إلى GGUF عبر الإنترنت؟
+- نعم. تحوّل مساحة GGUF-my-repo التابعة لـ ggml-org على Hugging Face نماذج Hub وتكمّمها دون إعداد محلي. تجري المعالجة على Hugging Face، فحوّل محليًا الملفات التي يجب أن تبقى على جهازك.
+- كيف أحوّل safetensors إلى GGUF على Windows؟
+- انسخ مستودع llama.cpp، وأنشئ بيئة Python افتراضية، وفعّلها بالأمر .venv\\Scripts\\activate، وثبّت requirements.txt، ثم شغّل convert_hf_to_gguf.py. تتضمن حزمة Windows الجاهزة في صفحة إصدارات llama.cpp الملف llama-quantize.exe للتكميم.
+- هل يمكنني إعادة تحويل ملف GGUF إلى safetensors؟
+- جزئيًا. يستطيع Hugging Face Transformers تحميل ملفات GGUF المدعومة وحفظها بالدالة save_pretrained(). ولا تُستعاد الدقة التي أزالها التكميم، لذا احتفظ بملفات safetensors الأصلية.
+- Hugging Face 형식의 모델 디렉터리에 대해 llama.cpp의 convert_hf_to_gguf.py를 f16 또는 bf16(전체 정밀도) 같은 출력 유형으로 실행합니다. 스크립트 자체가 양자화할 수 있는 것은 q8_0뿐이므로, Q4_K_M 같은 수준이 필요하면 생성된 파일에 이어서 llama-quantize를 실행합니다. 출력된 .gguf 파일은 llama.cpp, Ollama, LM Studio에서 바로 불러올 수 있습니다. llama.cpp 자체는 safetensors가 아니라 GGUF 파일을 불러옵니다.
+- 변환에 실패하면 먼저 원본 모델 폴더와 지원 아키텍처 목록을 확인하십시오
+- llama.cpp가 safetensors를 직접 실행합니까?
+- 아닙니다. llama.cpp는 GGUF 파일을 실행하므로 safetensors 모델은 먼저 변환해야 합니다. [safetensors 로딩을 추가하려던 풀 리퀘스트](https://github.com/ggml-org/llama.cpp/pull/17580)는 병합되지 않고 닫혔습니다.
+- 다만 변환 스크립트는 safetensors를 직접 읽으므로 다운로드와 GGUF 파일 사이에 중간 형식이 필요 없습니다.
+- 명령어는 llama.cpp 문서를 따른 것이며, PromptQuorum이 모든 운영체제에서 테스트하지는 않았습니다.
+- [llama.cpp 양자화 문서](https://github.com/ggml-org/llama.cpp/blob/master/tools/quantize/README.md)는 모델 규모별 디스크 및 메모리 예시를 제시합니다. 원본 파일, 전체 정밀도 GGUF, 양자화 파일을 동시에 둘 공간을 확보하십시오.
+- **1. 원본 모델 준비:** 변환 스크립트에는 가중치 파일(safetensors, safetensors가 없으면 PyTorch .bin)과 설정 파일, 토크나이저 파일이 있는 Hugging Face 형식 폴더가 필요합니다. 가중치만이 아니라 저장소 전체를 내려받으십시오. 토크나이저나 설정 파일이 없으면 변환이 중단됩니다.
+- **2. 출력 유형을 지정해 변환 스크립트 실행:** python convert_hf_to_gguf.py ../my-model --outfile model-f16.gguf --outtype f16은 전체 정밀도 GGUF 파일을 생성합니다. 먼저 저장소의 requirements.txt에 있는 Python 의존성을 설치하세요. 허용되는 출력 유형은 f32, f16, bf16, q8_0, tq1_0, tq2_0, auto(기본값, 충실도가 가장 높은 16비트 유형을 자동 선택)입니다. 일반적인 양자화는 q8_0뿐이므로, 변환 중에 양자화
+- **3. 더 세밀한 제어를 위해 따로 양자화(선택 사항이지만 권장):** f16 또는 bf16 GGUF 파일에서 시작해 llama-quantize model-f16.gguf model-Q4_K_M.gguf Q4_K_M를 실행하면 양자화된 변형이 만들어집니다. 같은 전체 정밀도 파일에서 다른 유형(Q5_K_M, Q6_K, Q8_0)으로도 반복하면 변환을 다시 하지 않고도 품질과 크기의 트레이드오프를 비교할 수 있습니다. 선택 사항인 --imatrix 파일은 낮은 비트 폭에서의 정확도 손실을 줄이는 데 도움이 될 수 있습니다. 타입 이
+- **Windows:** source 줄 대신 .venv\\Scripts\\activate로 가상 환경을 활성화합니다. llama-quantize를 직접 빌드할 필요는 없습니다. [미리 빌드된 Windows 압축 파일](https://github.com/ggml-org/llama.cpp/releases)에 llama-quantize.exe가 들어 있습니다.
+- git clone https://github.com/ggml-org/llama.cpp\ncd llama.cpp\npython3 -m venv .venv\nsource .venv/bin/activate\npip install -r requirements.txt\npython3 convert_hf_to_gguf.py ../my-model --outfile model-f16.gguf --outtype f16\ncmake -B build\ncmake --build build --config Release\n./build/bin/llama-
+- 변환이 오류로 멈추면 먼저 다음 원인을 확인하십시오.
+- **인식할 수 없는 아키텍처:** 스크립트는 정해진 모델 아키텍처 목록만 지원합니다. python3 convert_hf_to_gguf.py --print-supported-models로 목록을 확인하고, 최신 모델은 llama.cpp를 업데이트한 뒤 변환하십시오.
+- **구형 PyTorch .bin 체크포인트:** 폴더에 safetensors가 없으면 스크립트는 pytorch_model .bin 파일을 읽습니다. .bin은 pickle 기반이므로 신뢰할 수 있는 출처의 파일만 변환하고 safetensors를 우선하십시오.
+- **메모리 부족으로 프로세스 종료:** 스크립트는 기본적으로 텐서를 지연 계산합니다. 그래도 메모리가 부족하면 --use-temp-file을 추가하십시오. llama-quantize는 모델 전체를 메모리에 올리므로 이 단계의 RAM과 디스크를 확보하십시오.
+- **지원되지 않는 --outtype:** convert_hf_to_gguf.py에 Q4_K_M 같은 K-quant 유형을 전달하면 잘못된 선택지로 거부됩니다. 먼저 f16 또는 bf16으로 변환한 다음 결과를 llama-quantize로 양자화하세요.
+- **Tokenizer class TokenizersBackend does not exist:** llama.cpp의 요구 사항은 Transformers 4를 설치하지만, 일부 최신 모델은 Transformers 5로 저장되었습니다. llama.cpp 문서에 따르면 pip install -U transformers로 업그레이드할 수 있습니다.
+- 온라인 변환, 부분 다운로드, Ollama, 역변환
+- **온라인 변환:** [GGUF-my-repo 스페이스](https://huggingface.co/spaces/ggml-org/gguf-my-repo)는 로컬 설정 없이 Hugging Face Hub의 모델을 변환하고 양자화합니다. 사용자의 컴퓨터가 아니라 Hugging Face에서 실행됩니다.
+- **가중치를 먼저 내려받지 않기:** 스크립트에는 실험적 옵션 --remote가 있습니다. 폴더 대신 Hugging Face 저장소 이름을 지정하며, 접근 제한 저장소에는 HF_TOKEN이 필요합니다.
+- **Ollama에서 불러오기:** FROM /path/to/model-Q4_K_M.gguf 줄이 있는 Modelfile을 만들고 ollama create my-model을 실행합니다. Ollama는 [safetensors 폴더 직접 가져오기](https://github.com/ollama/ollama/blob/main/docs/import.mdx)도 문서화하고 있지만, GGUF 파일은 가져올 때 양자화하지 않습니다.
+- **GGUF를 safetensors로 되돌리기:** llama.cpp에는 이 방향의 스크립트가 없습니다. [Hugging Face Transformers](https://huggingface.co/docs/transformers/v4.57.6/en/gguf)는 지원되는 GGUF 파일을 gguf_file 인자로 불러와 save_pretrained()로 저장할 수 있습니다. 양자화로 잃은 정밀도는 돌아오지 않습니다.
+- 여러 양자화 수준을 비교하려면 먼저 f16 또는 bf16으로 변환하십시오. 변환 스크립트의 출력 타입은 몇 가지뿐이지만 llama-quantize는 훨씬 많은 타입을 제공하며, 전체 정밀도 파일 하나로 다시 변환하지 않고 여러 버전을 만들 수 있습니다.
+- 폴더에 .safetensors 가중치 파일과 config.json, 토크나이저 파일이 모두 들어 있도록 모델 저장소 전체를 내려받은 뒤 python convert_hf_to_gguf.py ../my-model --outfile model-f16.gguf --outtype f16를 실행합니다. 스크립트가 safetensors를 직접 읽으므로 중간 형식이 필요 없습니다. 더 작은 파일이 필요하면 결과에 llama-quantize를 실행하세요.
+- 원본 모델이 bfloat16으로 공개되었다면 해당 형식의 수치 범위를 유지하는 bf16을 사용하고, 그 외에는 보통 f16을 선택합니다. 기본값 auto는 충실도가 가장 높은 16비트 유형을 알아서 고르므로 --outtype을 생략해도 괜찮은 경우가 많습니다.
+- 변환은 무료입니다. llama.cpp는 오픈 소스이고 스크립트는 로컬에서 실행되므로 드는 것은 디스크 공간과 RAM뿐입니다. 정해진 소요 시간은 없습니다. 스크립트가 가중치를 읽고 다시 쓰기 때문에 모델 크기와 디스크 속도에 따라 달라지며, llama-quantize로 양자화하는 것은 그 위에 더해지는 두 번째 단계입니다.
+- llama.cpp가 safetensors 파일을 직접 실행할 수 있습니까?
+- 아닙니다. llama.cpp는 GGUF 파일을 불러옵니다. convert_hf_to_gguf.py로 Hugging Face 폴더를 변환한 뒤 생성된 .gguf 파일을 실행하십시오.
+- safetensors를 온라인에서 GGUF로 변환할 수 있습니까?
+- 가능합니다. Hugging Face의 ggml-org GGUF-my-repo 스페이스는 로컬 설정 없이 Hub 모델을 변환하고 양자화합니다. 작업은 Hugging Face에서 실행되므로 내 컴퓨터에만 두어야 하는 파일은 로컬에서 변환하십시오.
+- Windows에서 safetensors를 GGUF로 어떻게 변환합니까?
+- llama.cpp를 클론하고 Python 가상 환경을 만든 뒤 .venv\\Scripts\\activate로 활성화하고 requirements.txt를 설치한 다음 convert_hf_to_gguf.py를 실행합니다. llama.cpp 릴리스 페이지의 Windows용 압축 파일에는 양자화용 llama-quantize.exe가 있습니다.
+- GGUF 파일을 safetensors로 되돌릴 수 있습니까?
+- 부분적으로 가능합니다. Hugging Face Transformers는 지원되는 GGUF 파일을 불러와 save_pretrained()로 저장할 수 있습니다. 양자화로 제거된 정밀도는 복원되지 않으므로 원본 safetensors 파일을 보관하십시오.

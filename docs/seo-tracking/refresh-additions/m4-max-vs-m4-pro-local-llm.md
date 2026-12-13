@@ -1,0 +1,303 @@
+
+## 2026-12-13 (vs origin/main)
+- M4 Max vs M4 Pro for local LLMs: 546 vs 273 GB/s memory bandwidth and up to 128GB vs 64GB unified memory. Specs, speed ceilings and which to buy.
+- <strong>The Apple M4 Max is better than the M4 Pro for local LLMs: up to 546 GB/s memory bandwidth versus 273 GB/s.</strong> Once a model fits in memory, token generation is limited mainly by bandwidth. The M4 Max also reaches 128 GB of unified memory, while the M4 Pro stops at 64 GB (48 GB in the M
+- How Fast Are M4 Pro and M4 Max With Local LLMs?
+- The M4 Max is the better chip for local LLMs: 410 or 546 GB/s memory bandwidth against 273 GB/s on the M4 Pro, and up to 128GB of unified memory against 64GB. The M4 Pro is the cheaper choice if half the speed is acceptable.
+- M4 Pro memory bandwidth: 273 GB/s. M4 Max: 410 GB/s (14-core CPU) or 546 GB/s (16-core CPU).
+- Memory ceiling: M4 Pro 64 GB (Mac mini) or 48 GB (MacBook Pro); M4 Max 128 GB.
+- A 70B model at 4-bit (about 40 GB) fits on a 64 GB M4 Pro, but its bandwidth ceiling is half that of the 546 GB/s M4 Max.
+- Apple\'s current Macs use newer chips: M5 Pro and M5 Max in the MacBook Pro, M6 and M5 Pro in the Mac mini, M5 Max and M5 Ultra in the Mac Studio. M4 Pro and M4 Max are now mainly a used or refurbished purchase.
+- M4 Pro bandwidth is 273 GB/s; M4 Max bandwidth is 410 GB/s or 546 GB/s, depending on the configuration
+- M4 Pro tops out at 64 GB of unified memory in the Mac mini and 48 GB in the MacBook Pro; M4 Max reaches 128 GB
+- For any model both chips can load, the M4 Max has a 1.5x to 2x higher bandwidth ceiling
+- The M4 Pro is the value pick if your model fits your memory size minus about 8 GB for macOS and you accept lower speed
+- <strong>Pick the M4 Max for local LLMs if the budget allows: its memory bandwidth of up to 546 GB/s is double the M4 Pro\'s 273 GB/s.</strong> That makes the same model faster, not only larger models possible.
+- The M4 Max with the 16-core CPU goes to 128 GB of unified memory. The M4 Pro stops at 64 GB in the Mac mini and 48 GB in the MacBook Pro, so large models with long context are a Max job.
+- The M4 Pro is the better value if your model fits: about 40 GB usable on a 48 GB machine or 56 GB on a 64 GB Mac mini, assuming 8 GB stays with macOS. Check that the lower speed is enough for your work before you save the money.
+- <strong>Current lineup:</strong> Apple ships M5 Pro and M5 Max in the MacBook Pro since March 2026, and M6, M5 Pro, M5 Max and M5 Ultra in the Mac mini and Mac Studio. US Apple Store starting prices on December 13, 2026: Mac mini M6 $899, Mac mini M5 Pro $1,699, Mac Studio M5 Max $2,499, Mac Studio 
+- Memory bandwidth is the main difference: 273 GB/s on the M4 Pro, 410 GB/s on the M4 Max with 14-core CPU and 546 GB/s with 16-core CPU. Check the CPU core count of a used M4 Max before you pay.
+- Memory size is the second difference. The 14-core M4 Max comes with 36 GB only, which is less than a 48 GB or 64 GB M4 Pro. 128 GB needs the 16-core M4 Max.
+- The M5 Pro (307 GB/s) and M5 Max (460 or 614 GB/s) are the current successors, so compare them too if you buy new.
+- How Fast Are M4 Pro and M4 Max With Local LLMs?
+- Dividing bandwidth by the model file size gives a rough upper limit for tokens per second. It is arithmetic, not a measurement: real speed is lower, and PromptQuorum has not tested these machines.
+- Community llama.cpp results for LLaMA 7B at Q4_0 report about 50 tokens/s on the M4 Pro (20-core GPU), 70 on the M4 Max with 32 GPU cores and 83 with 40 GPU cores ([llama.cpp Apple Silicon table](https://github.com/ggml-org/llama.cpp/discussions/4167)). There the gap is about 1.6x, not 2x.
+- What is the memory bandwidth of the M4 Pro and M4 Max?
+- The M4 Pro has 273 GB/s. The M4 Max has 410 GB/s with the 14-core CPU and 32-core GPU, or 546 GB/s with the 16-core CPU and 40-core GPU. These are Apple\'s published figures.
+- Can an M4 Pro run a 70B model?
+- Only with 64 GB, which Apple offered in the Mac mini. A 70B model at 4-bit needs about 40 GB, so it loads, but 273 GB/s limits it to under 7 tokens per second. On a 48 GB machine it is too tight to be practical.
+- Yes, for models up to about 32B at Q4 the M4 Pro is a solid, cheaper choice. The M4 Max matters if you want more tokens per second or need more than 64 GB of memory.
+- At US launch, a Mac mini with M4 Pro started at $1,399 (24 GB) and a Mac Studio with M4 Max at $1,999 (36 GB), a $600 gap with different memory sizes. Apple\'s current pages list newer chips, so used prices vary by seller and memory size.
+- [MacBook Pro M4 Pro and M4 Max tech specs (Apple)](https://support.apple.com/en-us/121553)
+- [Mac mini (2024) tech specs (Apple)](https://support.apple.com/en-us/121555)
+- [Mac Studio (2025) tech specs (Apple)](https://support.apple.com/en-us/122211)
+- [New Mac mini and Mac Studio announcement (Apple Newsroom)](https://www.apple.com/newsroom/2026/09/the-new-mac-mini-and-mac-studio-are-available-today/)
+- [llama.cpp performance on Apple Silicon (community results)](https://github.com/ggml-org/llama.cpp/discussions/4167)
+- مقارنة M4 Max مع M4 Pro للنماذج المحلية LLM: عرض نطاق 546 مقابل 273 GB/s، وذاكرة موحدة حتى 128GB مقابل 64GB، مع المواصفات ونصيحة الشراء.
+- <strong>شريحة Apple M4 Max أفضل من M4 Pro لتشغيل LLM محليًا: حتى 546 GB/s من عرض نطاق الذاكرة مقابل 273 GB/s.</strong> عندما يستوعب النموذج في الذاكرة يعتمد توليد الرموز أساسًا على عرض النطاق. كما تصل M4 Max إلى 128 GB من الذاكرة الموحدة، بينما تقف M4 Pro عند 64 GB (و48 GB في MacBook Pro).
+- ما سرعة M4 Pro وM4 Max مع النماذج المحلية؟
+- M4 Max هي الشريحة الأفضل لتشغيل LLM محليًا: 410 أو 546 GB/s مقابل 273 GB/s في M4 Pro، وذاكرة موحدة حتى 128GB مقابل 64GB. وتبقى M4 Pro الخيار الأرخص إذا كانت نصف السرعة كافية.
+- عرض نطاق M4 Pro: ‏273 GB/s. أما M4 Max فـ410 GB/s (معالج 14 نواة) أو 546 GB/s (معالج 16 نواة).
+- حد الذاكرة: ‏M4 Pro ‏64 GB (Mac mini) أو 48 GB (MacBook Pro)، وM4 Max ‏128 GB.
+- نموذج 70B بتكميم 4 بت (نحو 40 GB) يستوعبه M4 Pro بسعة 64 GB، لكن حد عرض نطاقه نصف حد M4 Max بسرعة 546 GB/s.
+- تستخدم أجهزة Mac الحالية شرائح أحدث: M5 Pro وM5 Max في MacBook Pro، وM6 وM5 Pro في Mac mini، وM5 Max وM5 Ultra في Mac Studio. أصبحت M4 Pro وM4 Max خيارًا للشراء المستعمل أو المجدد غالبًا.
+- عرض نطاق M4 Pro هو 273 GB/s، ونطاق M4 Max هو 410 أو 546 GB/s حسب التكوين
+- تصل M4 Pro إلى 64 GB من الذاكرة الموحدة في Mac mini وإلى 48 GB في MacBook Pro، وتصل M4 Max إلى 128 GB
+- في أي نموذج تحمّله الشريحتان يكون حد عرض النطاق في M4 Max أعلى بمقدار 1.5 إلى 2 مرة
+- M4 Pro هي خيار القيمة إذا استوعب النموذج في الذاكرة بعد طرح نحو 8 GB لنظام macOS وكانت السرعة الأقل كافية
+- <strong>اختر M4 Max للنماذج المحلية إذا سمحت الميزانية: عرض نطاقها حتى 546 GB/s، أي ضعف 273 GB/s في M4 Pro.</strong> فتعمل النماذج نفسها أسرع، لا النماذج الأكبر وحدها.
+- تصل M4 Max بمعالج 16 نواة إلى 128 GB من الذاكرة الموحدة. أما M4 Pro فتقف عند 64 GB في Mac mini و48 GB في MacBook Pro، فالنماذج الكبيرة ذات السياق الطويل من نصيب Max.
+- M4 Pro أوفر إذا استوعبت نموذجك: نحو 40 GB قابلة للاستخدام مع 48 GB، أو 56 GB في Mac mini بسعة 64 GB، بعد ترك 8 GB لنظام macOS. تأكد أولًا من أن السرعة الأقل تكفي عملك.
+- <strong>التشكيلة الحالية:</strong> تشحن آبل M5 Pro وM5 Max في MacBook Pro منذ مارس 2026، وM6 وM5 Pro وM5 Max وM5 Ultra في Mac mini وMac Studio. أسعار البداية المعلنة في الإمارات عند الإطلاق في 22 سبتمبر 2026: ‏Mac mini M6 بـ3,799 د.إ، وMac mini M5 Pro بـ7,299 د.إ، وMac Studio M5 Max بـ10,499 د.إ، وM
+- الفرق الرئيسي هو عرض نطاق الذاكرة: 273 GB/s في M4 Pro، و410 GB/s في M4 Max بمعالج 14 نواة، و546 GB/s مع 16 نواة. تحقق من عدد أنوية M4 Max المستعمل قبل الدفع.
+- الفرق الثاني هو سعة الذاكرة. تأتي M4 Max ذات 14 نواة بسعة 36 GB فقط، وهي أقل من M4 Pro بسعة 48 أو 64 GB. ولسعة 128 GB تلزم M4 Max ذات 16 نواة.
+- الخلفاء الحاليون هم M5 Pro ‏(307 GB/s) وM5 Max ‏(460 أو 614 GB/s)، فقارنهم أيضًا إذا كنت تشتري جديدًا.
+- ما سرعة M4 Pro وM4 Max مع النماذج المحلية؟
+- قسمة عرض النطاق على حجم ملف النموذج تعطي حدًا أعلى تقريبيًا للرموز في الثانية. هذه عملية حسابية وليست قياسًا: السرعة الفعلية أقل، ولم تختبر PromptQuorum هذه الأجهزة.
+- تُظهر نتائج مجتمع llama.cpp لنموذج LLaMA 7B بصيغة Q4_0 نحو 50 رمزًا في الثانية على M4 Pro (20 نواة GPU)، و70 على M4 Max بـ32 نواة، و83 بـ40 نواة ([جدول llama.cpp لـApple Silicon](https://github.com/ggml-org/llama.cpp/discussions/4167)). الفارق هنا نحو 1.6 مرة لا مرتين.
+- ما عرض نطاق الذاكرة في M4 Pro وM4 Max؟
+- يبلغ في M4 Pro ‏273 GB/s. وفي M4 Max ‏410 GB/s مع معالج 14 نواة ومعالج رسوميات 32 نواة، أو 546 GB/s مع 16 نواة و40 نواة رسوميات. هذه أرقام آبل المنشورة.
+- هل يستطيع M4 Pro تشغيل نموذج 70B؟
+- فقط بسعة 64 GB التي قدمتها آبل في Mac mini. يحتاج نموذج 70B بتكميم 4 بت إلى نحو 40 GB فيُحمَّل، لكن 273 GB/s تحده بأقل من 7 رموز في الثانية. ومع 48 GB يصبح الهامش ضيقًا جدًا.
+- نعم، للنماذج حتى نحو 32B بصيغة Q4 تُعد M4 Pro خيارًا متينًا وأرخص. وتهم M4 Max إذا أردت رموزًا أكثر في الثانية أو أكثر من 64 GB من الذاكرة.
+- عند الإطلاق في الولايات المتحدة بدأ Mac mini بشريحة M4 Pro من 1,399 دولارًا (24 GB) وMac Studio بشريحة M4 Max من 1,999 دولارًا (36 GB)، بفارق 600 دولار مع اختلاف سعة الذاكرة. تبيع آبل الآن شرائح أحدث، وتختلف أسعار المستعمل حسب البائع والذاكرة.
+- [مواصفات MacBook Pro بشريحتي M4 Pro وM4 Max (آبل)](https://support.apple.com/en-us/121553)
+- [مواصفات Mac mini (2024) (آبل)](https://support.apple.com/en-us/121555)
+- [مواصفات Mac Studio (2025) (آبل)](https://support.apple.com/en-us/122211)
+- [إعلان Mac mini وMac Studio الجديدين (Apple Newsroom)](https://www.apple.com/newsroom/2026/09/the-new-mac-mini-and-mac-studio-are-available-today/)
+- [أداء llama.cpp على Apple Silicon (نتائج المجتمع)](https://github.com/ggml-org/llama.cpp/discussions/4167)
+- M4 Max vs. M4 Pro für lokale LLMs: 546 vs. 273 GB/s Speicherbandbreite, bis zu 128 GB vs. 64 GB Unified Memory. Daten, Tempo-Grenzen, Kaufrat.
+- <strong>Der Apple M4 Max ist für lokale LLMs besser als der M4 Pro: bis zu 546 GB/s Speicherbandbreite gegenüber 273 GB/s.</strong> Passt ein Modell in den Speicher, begrenzt vor allem die Bandbreite die Token-Erzeugung. Außerdem reicht der M4 Max bis 128 GB Unified Memory, der M4 Pro bis 64 GB (im 
+- Wie schnell sind M4 Pro und M4 Max mit lokalen LLMs?
+- Der M4 Max ist der bessere Chip für lokale LLMs: 410 oder 546 GB/s Speicherbandbreite gegenüber 273 GB/s beim M4 Pro und bis zu 128 GB Unified Memory gegenüber 64 GB. Der M4 Pro ist die günstigere Wahl, wenn das halbe Tempo genügt.
+- Speicherbandbreite M4 Pro: 273 GB/s. M4 Max: 410 GB/s (14-Kern-CPU) oder 546 GB/s (16-Kern-CPU).
+- Speichergrenze: M4 Pro 64 GB (Mac mini) bzw. 48 GB (MacBook Pro), M4 Max 128 GB.
+- Ein 70B-Modell in 4 Bit (rund 40 GB) passt auf einen M4 Pro mit 64 GB, die Bandbreitengrenze ist aber halb so hoch wie beim M4 Max mit 546 GB/s.
+- Apples aktuelle Macs nutzen neuere Chips: M5 Pro und M5 Max im MacBook Pro, M6 und M5 Pro im Mac mini, M5 Max und M5 Ultra im Mac Studio. M4 Pro und M4 Max sind inzwischen vor allem ein Gebraucht- oder Refurbished-Kauf.
+- Die Speicherbandbreite des M4 Pro beträgt 273 GB/s, die des M4 Max 410 oder 546 GB/s je nach Konfiguration
+- Der M4 Pro endet bei 64 GB Unified Memory im Mac mini und 48 GB im MacBook Pro, der M4 Max reicht bis 128 GB
+- Bei jedem Modell, das beide Chips laden, hat der M4 Max eine 1,5- bis 2-fach höhere Bandbreitengrenze
+- Der M4 Pro ist die Preis-Leistungs-Wahl, wenn Ihr Modell in den Speicher abzüglich rund 8 GB für macOS passt und das geringere Tempo reicht
+- <strong>Wählen Sie für lokale LLMs den M4 Max, wenn das Budget reicht: Seine Bandbreite von bis zu 546 GB/s ist doppelt so hoch wie die 273 GB/s des M4 Pro.</strong> So laufen dieselben Modelle schneller, nicht nur größere.
+- Der M4 Max mit 16-Kern-CPU reicht bis 128 GB Unified Memory. Der M4 Pro endet bei 64 GB im Mac mini und 48 GB im MacBook Pro, große Modelle mit langem Kontext sind also Sache des Max.
+- Der M4 Pro ist die bessere Wahl für das Geld, wenn Ihr Modell passt: rund 40 GB nutzbar bei 48 GB oder 56 GB beim Mac mini mit 64 GB, wenn 8 GB für macOS bleiben. Prüfen Sie vorher, ob das geringere Tempo für Ihre Arbeit reicht.
+- <strong>Aktuelles Angebot:</strong> Apple liefert seit März 2026 M5 Pro und M5 Max im MacBook Pro sowie M6, M5 Pro, M5 Max und M5 Ultra im Mac mini und Mac Studio. Startpreise im deutschen Apple Store am 13. Dezember 2026: Mac mini M6 1.049 €, Mac mini M5 Pro 1.999 €, Mac Studio M5 Max 2.999 €, Mac 
+- Die Speicherbandbreite ist der Hauptunterschied: 273 GB/s beim M4 Pro, 410 GB/s beim M4 Max mit 14-Kern-CPU und 546 GB/s mit 16-Kern-CPU. Prüfen Sie beim gebrauchten M4 Max die CPU-Kernzahl, bevor Sie zahlen.
+- Die Speichergröße ist der zweite Unterschied. Der M4 Max mit 14 Kernen hat nur 36 GB, weniger als ein M4 Pro mit 48 oder 64 GB. 128 GB erfordern den M4 Max mit 16 Kernen.
+- Die aktuellen Nachfolger sind M5 Pro (307 GB/s) und M5 Max (460 oder 614 GB/s). Vergleichen Sie diese mit, wenn Sie neu kaufen.
+- Wie schnell sind M4 Pro und M4 Max mit lokalen LLMs?
+- Bandbreite geteilt durch die Modelldateigröße ergibt eine grobe Obergrenze für Token pro Sekunde. Das ist eine Rechnung, keine Messung: Das reale Tempo liegt darunter, und PromptQuorum hat diese Geräte nicht getestet.
+- Community-Ergebnisse von llama.cpp für LLaMA 7B in Q4_0 nennen rund 50 Token/s beim M4 Pro (20-Kern-GPU), 70 beim M4 Max mit 32 und 83 mit 40 GPU-Kernen ([llama.cpp-Tabelle zu Apple Silicon](https://github.com/ggml-org/llama.cpp/discussions/4167)). Dort beträgt der Abstand etwa das 1,6-Fache, nicht 
+- Wie hoch ist die Speicherbandbreite von M4 Pro und M4 Max?
+- Der M4 Pro hat 273 GB/s. Der M4 Max hat 410 GB/s mit 14-Kern-CPU und 32-Kern-GPU oder 546 GB/s mit 16-Kern-CPU und 40-Kern-GPU. Das sind die Angaben von Apple.
+- Kann ein M4 Pro ein 70B-Modell ausführen?
+- Nur mit 64 GB, die Apple im Mac mini anbot. Ein 70B-Modell in 4 Bit braucht rund 40 GB, es lädt also, aber 273 GB/s begrenzen es auf unter 7 Token pro Sekunde. Mit 48 GB ist es zu knapp für den Alltag.
+- Ja, für Modelle bis etwa 32B in Q4 ist der M4 Pro eine solide, günstigere Wahl. Der M4 Max zählt, wenn Sie mehr Token pro Sekunde oder mehr als 64 GB Speicher brauchen.
+- Zum US-Start kostete ein Mac mini mit M4 Pro ab 1.399 US-Dollar (24 GB), ein Mac Studio mit M4 Max ab 1.999 US-Dollar (36 GB): 600 US-Dollar Abstand bei unterschiedlichem Speicher. Apple führt inzwischen neuere Chips, Gebrauchtpreise hängen von Anbieter und Speicher ab.
+- [Technische Daten MacBook Pro mit M4 Pro und M4 Max (Apple)](https://support.apple.com/en-us/121553)
+- [Technische Daten Mac mini (2024) (Apple)](https://support.apple.com/en-us/121555)
+- [Technische Daten Mac Studio (2025) (Apple)](https://support.apple.com/en-us/122211)
+- [Ankündigung neuer Mac mini und Mac Studio (Apple Newsroom)](https://www.apple.com/newsroom/2026/09/the-new-mac-mini-and-mac-studio-are-available-today/)
+- [llama.cpp-Leistung auf Apple Silicon (Community-Ergebnisse)](https://github.com/ggml-org/llama.cpp/discussions/4167)
+- M4 Max vs M4 Pro para LLMs locales: 546 frente a 273 GB/s y hasta 128 GB frente a 64 GB de memoria unificada. Datos, velocidad y cuál comprar.
+- <strong>El Apple M4 Max es mejor que el M4 Pro para LLMs locales: hasta 546 GB/s de ancho de banda de memoria frente a 273 GB/s.</strong> Cuando el modelo cabe en memoria, la generación de tokens depende sobre todo del ancho de banda. Además, el M4 Max llega a 128 GB de memoria unificada y el M4 Pro
+- ¿Qué velocidad dan el M4 Pro y el M4 Max con LLMs locales?
+- El M4 Max es el mejor chip para LLMs locales: 410 o 546 GB/s de ancho de banda frente a 273 GB/s del M4 Pro, y hasta 128 GB de memoria unificada frente a 64 GB. El M4 Pro es la opción económica si la mitad de velocidad te basta.
+- Ancho de banda del M4 Pro: 273 GB/s. M4 Max: 410 GB/s (CPU de 14 núcleos) o 546 GB/s (CPU de 16 núcleos).
+- Límite de memoria: M4 Pro 64 GB (Mac mini) o 48 GB (MacBook Pro); M4 Max 128 GB.
+- Un modelo 70B en 4 bits (unos 40 GB) cabe en un M4 Pro de 64 GB, pero su límite de ancho de banda es la mitad que el del M4 Max de 546 GB/s.
+- Los Mac actuales de Apple usan chips más nuevos: M5 Pro y M5 Max en el MacBook Pro, M6 y M5 Pro en el Mac mini, M5 Max y M5 Ultra en el Mac Studio. El M4 Pro y el M4 Max son ya sobre todo una compra usada o reacondicionada.
+- El ancho de banda del M4 Pro es de 273 GB/s; el del M4 Max es de 410 o 546 GB/s según la configuración
+- El M4 Pro llega como máximo a 64 GB de memoria unificada en el Mac mini y 48 GB en el MacBook Pro; el M4 Max alcanza 128 GB
+- En cualquier modelo que carguen ambos chips, el M4 Max tiene un límite de ancho de banda entre 1,5 y 2 veces mayor
+- El M4 Pro es la mejor compra por precio si tu modelo cabe en la memoria menos unos 8 GB para macOS y aceptas menos velocidad
+- <strong>Elige el M4 Max para LLMs locales si el presupuesto lo permite: su ancho de banda de hasta 546 GB/s duplica los 273 GB/s del M4 Pro.</strong> Así los mismos modelos van más rápido, no solo caben modelos mayores.
+- El M4 Max con CPU de 16 núcleos llega a 128 GB de memoria unificada. El M4 Pro se queda en 64 GB en el Mac mini y 48 GB en el MacBook Pro, así que los modelos grandes con contexto largo son cosa del Max.
+- El M4 Pro es mejor compra si tu modelo cabe: unos 40 GB utilizables con 48 GB, o 56 GB en un Mac mini de 64 GB, dejando 8 GB a macOS. Comprueba antes que la velocidad menor te sirve.
+- <strong>Gama actual:</strong> Apple monta M5 Pro y M5 Max en el MacBook Pro desde marzo de 2026, y M6, M5 Pro, M5 Max y M5 Ultra en el Mac mini y el Mac Studio. Precios de partida en la Apple Store de España a 13 de diciembre de 2026: Mac mini M6 1.069 €, Mac mini M5 Pro 2.019 €, Mac Studio M5 Max 3
+- El ancho de banda de memoria es la diferencia principal: 273 GB/s en el M4 Pro, 410 GB/s en el M4 Max con CPU de 14 núcleos y 546 GB/s con 16. Revisa los núcleos de un M4 Max usado antes de pagar.
+- El tamaño de memoria es la segunda diferencia. El M4 Max de 14 núcleos solo existe con 36 GB, menos que un M4 Pro de 48 o 64 GB. Para 128 GB hace falta el M4 Max de 16 núcleos.
+- Los sucesores actuales son el M5 Pro (307 GB/s) y el M5 Max (460 o 614 GB/s): compáralos también si compras nuevo.
+- ¿Qué velocidad dan el M4 Pro y el M4 Max con LLMs locales?
+- Dividir el ancho de banda entre el tamaño del archivo del modelo da un límite aproximado de tokens por segundo. Es un cálculo, no una medición: la velocidad real es menor y PromptQuorum no ha probado estos equipos.
+- Los resultados de la comunidad de llama.cpp para LLaMA 7B en Q4_0 indican unos 50 tokens/s en el M4 Pro (GPU de 20 núcleos), 70 en el M4 Max con 32 núcleos de GPU y 83 con 40 ([tabla de llama.cpp para Apple Silicon](https://github.com/ggml-org/llama.cpp/discussions/4167)). Ahí la ventaja es de unas 
+- ¿Cuál es el ancho de banda de memoria del M4 Pro y del M4 Max?
+- El M4 Pro tiene 273 GB/s. El M4 Max tiene 410 GB/s con CPU de 14 núcleos y GPU de 32, o 546 GB/s con CPU de 16 y GPU de 40. Son las cifras publicadas por Apple.
+- ¿Puede un M4 Pro ejecutar un modelo 70B?
+- Solo con 64 GB, que Apple ofreció en el Mac mini. Un 70B en 4 bits necesita unos 40 GB, así que carga, pero 273 GB/s lo limitan a menos de 7 tokens por segundo. Con 48 GB queda demasiado justo.
+- Sí, para modelos de hasta unos 32B en Q4 el M4 Pro es una opción sólida y más barata. El M4 Max importa si quieres más tokens por segundo o más de 64 GB de memoria.
+- En el lanzamiento en EE. UU., el Mac mini con M4 Pro partía de 1.399 $ (24 GB) y el Mac Studio con M4 Max de 1.999 $ (36 GB): 600 $ de diferencia con memorias distintas. Apple ofrece ya chips más nuevos; el precio de segunda mano depende del vendedor y la memoria.
+- [Especificaciones del MacBook Pro con M4 Pro y M4 Max (Apple)](https://support.apple.com/en-us/121553)
+- [Especificaciones del Mac mini (2024) (Apple)](https://support.apple.com/en-us/121555)
+- [Especificaciones del Mac Studio (2025) (Apple)](https://support.apple.com/en-us/122211)
+- [Anuncio de los nuevos Mac mini y Mac Studio (Apple Newsroom)](https://www.apple.com/newsroom/2026/09/the-new-mac-mini-and-mac-studio-are-available-today/)
+- [Rendimiento de llama.cpp en Apple Silicon (resultados de la comunidad)](https://github.com/ggml-org/llama.cpp/discussions/4167)
+- M4 Max vs M4 Pro pour les LLM locaux : 546 contre 273 Go/s, et jusqu\'à 128 Go contre 64 Go de mémoire unifiée. Caractéristiques et choix.
+- <strong>L\'Apple M4 Max est meilleur que le M4 Pro pour les LLM locaux : jusqu\'à 546 Go/s de bande passante mémoire contre 273 Go/s.</strong> Quand un modèle tient en mémoire, la génération de tokens dépend surtout de la bande passante. Le M4 Max monte aussi à 128 Go de mémoire unifiée, contre 64 G
+- Quelle vitesse pour les LLM locaux sur M4 Pro et M4 Max ?
+- Le M4 Max est la meilleure puce pour les LLM locaux : 410 ou 546 Go/s de bande passante contre 273 Go/s pour le M4 Pro, et jusqu\'à 128 Go de mémoire unifiée contre 64 Go. Le M4 Pro est le choix économique si la moitié de la vitesse suffit.
+- Bande passante du M4 Pro : 273 Go/s. M4 Max : 410 Go/s (CPU 14 cœurs) ou 546 Go/s (CPU 16 cœurs).
+- Plafond mémoire : M4 Pro 64 Go (Mac mini) ou 48 Go (MacBook Pro), M4 Max 128 Go.
+- Un modèle 70B en 4 bits (environ 40 Go) tient sur un M4 Pro de 64 Go, mais son plafond de bande passante vaut la moitié de celui du M4 Max à 546 Go/s.
+- Les Mac actuels d\'Apple utilisent des puces plus récentes : M5 Pro et M5 Max dans le MacBook Pro, M6 et M5 Pro dans le Mac mini, M5 Max et M5 Ultra dans le Mac Studio. M4 Pro et M4 Max sont surtout un achat d\'occasion ou reconditionné.
+- La bande passante du M4 Pro est de 273 Go/s ; celle du M4 Max de 410 ou 546 Go/s selon la configuration
+- Le M4 Pro plafonne à 64 Go de mémoire unifiée dans le Mac mini et 48 Go dans le MacBook Pro ; le M4 Max atteint 128 Go
+- Pour tout modèle que les deux puces chargent, le plafond de bande passante du M4 Max est 1,5 à 2 fois plus élevé
+- Le M4 Pro offre le meilleur rapport qualité-prix si votre modèle tient dans la mémoire moins environ 8 Go pour macOS et si la vitesse plus faible suffit
+- <strong>Choisissez le M4 Max pour les LLM locaux si le budget le permet : sa bande passante atteint 546 Go/s, le double des 273 Go/s du M4 Pro.</strong> Les mêmes modèles tournent plus vite, pas seulement des modèles plus grands.
+- Le M4 Max à CPU 16 cœurs monte à 128 Go de mémoire unifiée. Le M4 Pro s\'arrête à 64 Go dans le Mac mini et 48 Go dans le MacBook Pro : les grands modèles à long contexte reviennent au Max.
+- Le M4 Pro est le meilleur achat si votre modèle tient : environ 40 Go utilisables sur 48 Go, ou 56 Go sur un Mac mini de 64 Go, en réservant 8 Go à macOS. Vérifiez que la vitesse vous suffit avant d\'économiser.
+- <strong>Gamme actuelle :</strong> Apple livre les M5 Pro et M5 Max dans le MacBook Pro depuis mars 2026, et les M6, M5 Pro, M5 Max et M5 Ultra dans le Mac mini et le Mac Studio. Prix de départ sur l\'Apple Store français au 13 décembre 2026 : Mac mini M6 1 049 €, Mac mini M5 Pro 1 999 €, Mac Studio 
+- La bande passante mémoire est la différence principale : 273 Go/s sur le M4 Pro, 410 Go/s sur le M4 Max à CPU 14 cœurs et 546 Go/s à 16 cœurs. Vérifiez le nombre de cœurs d\'un M4 Max d\'occasion avant de payer.
+- La taille mémoire est la deuxième différence. Le M4 Max 14 cœurs n\'existe qu\'avec 36 Go, moins qu\'un M4 Pro de 48 ou 64 Go. Les 128 Go exigent le M4 Max 16 cœurs.
+- Les successeurs actuels sont le M5 Pro (307 Go/s) et le M5 Max (460 ou 614 Go/s) : comparez-les aussi si vous achetez neuf.
+- Quelle vitesse pour les LLM locaux sur M4 Pro et M4 Max ?
+- Diviser la bande passante par la taille du fichier du modèle donne un plafond approximatif en tokens par seconde. C\'est un calcul, pas une mesure : la vitesse réelle est inférieure, et PromptQuorum n\'a pas testé ces machines.
+- Les résultats communautaires de llama.cpp pour LLaMA 7B en Q4_0 indiquent environ 50 tokens/s sur M4 Pro (GPU 20 cœurs), 70 sur M4 Max à 32 cœurs GPU et 83 à 40 cœurs ([tableau llama.cpp pour Apple Silicon](https://github.com/ggml-org/llama.cpp/discussions/4167)). L\'écart y est d\'environ 1,6 fois,
+- Environ 5 Go (8B, 4 bits)
+- Environ 20 Go (32B, 4 bits)
+- Environ 40 Go (70B, 4 bits)
+- Quelle est la bande passante mémoire du M4 Pro et du M4 Max ?
+- Le M4 Pro offre 273 Go/s. Le M4 Max offre 410 Go/s avec le CPU 14 cœurs et le GPU 32 cœurs, ou 546 Go/s avec le CPU 16 cœurs et le GPU 40 cœurs. Ce sont les chiffres publiés par Apple.
+- Un M4 Pro peut-il exécuter un modèle 70B ?
+- Seulement avec 64 Go, proposés par Apple sur le Mac mini. Un 70B en 4 bits demande environ 40 Go : il se charge, mais 273 Go/s le limitent à moins de 7 tokens par seconde. Avec 48 Go, c\'est trop juste en pratique.
+- Oui, pour des modèles jusqu\'à environ 32B en Q4, le M4 Pro est un choix solide et moins cher. Le M4 Max compte si vous voulez plus de tokens par seconde ou plus de 64 Go de mémoire.
+- Au lancement aux États-Unis, le Mac mini M4 Pro débutait à 1 399 $ (24 Go) et le Mac Studio M4 Max à 1 999 $ (36 Go), soit 600 $ d\'écart avec des mémoires différentes. Apple propose désormais des puces plus récentes ; les prix d\'occasion varient selon le vendeur et la mémoire.
+- [Caractéristiques du MacBook Pro M4 Pro et M4 Max (Apple)](https://support.apple.com/en-us/121553)
+- [Caractéristiques du Mac mini (2024) (Apple)](https://support.apple.com/en-us/121555)
+- [Caractéristiques du Mac Studio (2025) (Apple)](https://support.apple.com/en-us/122211)
+- [Annonce des nouveaux Mac mini et Mac Studio (Apple Newsroom)](https://www.apple.com/newsroom/2026/09/the-new-mac-mini-and-mac-studio-are-available-today/)
+- [Performances de llama.cpp sur Apple Silicon (résultats communautaires)](https://github.com/ggml-org/llama.cpp/discussions/4167)
+- M4 MaxとM4 ProのローカルLLM比較。メモリ帯域は546GB/s対273GB/s、統合メモリは最大128GB対64GB。仕様、速度の上限、選び方を解説します。
+- <strong>ローカルLLMにはApple M4 ProよりM4 Maxが適しています。メモリ帯域は最大546GB/sで、M4 Proは273GB/sです。</strong>モデルがメモリに収まれば、トークン生成は主に帯域で決まります。統合メモリもM4 Maxは最大128GB、M4 Proは64GB（MacBook Proでは48GB）までです。
+- M4 ProとM4 MaxのローカルLLM速度はどれくらいですか？
+- ローカルLLMにはM4 Maxが有利です。メモリ帯域はM4 Proの273GB/sに対して410または546GB/s、統合メモリは64GBに対して最大128GBです。速度が半分でもよいなら、M4 Proが安価な選択肢です。
+- M4 Proのメモリ帯域は273GB/s。M4 Maxは410GB/s（14コアCPU）または546GB/s（16コアCPU）です。
+- メモリ上限はM4 Proが64GB（Mac mini）または48GB（MacBook Pro）、M4 Maxが128GBです。
+- 4ビットの70Bモデル（約40GB）は64GBのM4 Proに収まりますが、帯域の上限は546GB/sのM4 Maxの半分です。
+- 現行のMacはより新しいチップを搭載しています。MacBook ProはM5 Pro/M5 Max、Mac miniはM6/M5 Pro、Mac StudioはM5 Max/M5 Ultraです。M4 ProとM4 Maxは主に中古や整備済み品として選ぶ製品です。
+- M4 Proのメモリ帯域は273GB/s、M4 Maxは構成により410GB/sまたは546GB/sです
+- M4 Proの統合メモリはMac miniで最大64GB、MacBook Proで最大48GB、M4 Maxは最大128GBです
+- 両チップが読み込めるモデルでは、M4 Maxの帯域上限は1.5〜2倍です
+- モデルが「搭載メモリからmacOS分の約8GBを引いた容量」に収まり、速度が低くてもよいならM4 Proがお得です
+- <strong>予算が許すならローカルLLMにはM4 Maxを選びましょう。帯域は最大546GB/sで、M4 Proの273GB/sの2倍です。</strong>大きなモデルが動くだけでなく、同じモデルも速くなります。
+- 16コアCPUのM4 Maxは統合メモリ128GBまで選べます。M4 ProはMac miniで64GB、MacBook Proで48GBが上限なので、長いコンテキストの大型モデルはMax向きです。
+- モデルが収まるならM4 Proが割安です。macOSに8GB残すと、48GB機で約40GB、64GBのMac miniで約56GBが使えます。節約する前に、低い速度で作業が足りるか確認してください。
+- <strong>現行ラインナップ:</strong> AppleはMacBook Proに2026年3月からM5 Pro/M5 Maxを、Mac miniとMac StudioにM6、M5 Pro、M5 Max、M5 Ultraを搭載しています。2026年12月13日時点の日本のApple Storeの開始価格（税込）: M6のMac mini 149,800円、M5 ProのMac mini 299,800円、M5 MaxのMac Studio 419,800円、M5 UltraのMac Studio 949,800円。詳しくは<a href="/ja/local-llms/m5-pro-m
+- 最大の違いはメモリ帯域です。M4 Proは273GB/s、14コアCPUのM4 Maxは410GB/s、16コアCPUは546GB/sです。中古のM4 Maxは購入前にCPUコア数を確認してください。
+- 2つ目の違いはメモリ容量です。14コアのM4 Maxは36GBのみで、48GBや64GBのM4 Proより少なくなります。128GBには16コアのM4 Maxが必要です。
+- 現行の後継はM5 Pro（307GB/s）とM5 Max（460または614GB/s）です。新品を買うならこれらも比較してください。
+- M4 ProとM4 MaxのローカルLLM速度はどれくらいですか？
+- 帯域をモデルのファイルサイズで割ると、トークン毎秒のおおよその上限になります。これは計算値であって実測ではありません。実際の速度はこれより低く、PromptQuorumはこれらの機種をテストしていません。
+- llama.cppのコミュニティ結果（LLaMA 7B、Q4_0）では、M4 Pro（20コアGPU）が約50トークン/秒、M4 Maxは32コアGPUで70、40コアGPUで83です（[llama.cppのApple Silicon一覧](https://github.com/ggml-org/llama.cpp/discussions/4167)）。この例の差は2倍ではなく約1.6倍です。
+- M4 ProとM4 Maxのメモリ帯域はどれくらいですか？
+- M4 Proは273GB/sです。M4 Maxは14コアCPU・32コアGPUで410GB/s、16コアCPU・40コアGPUで546GB/sです。いずれもAppleの公表値です。
+- AppleがMac miniで提供した64GB構成なら読み込めます。4ビットの70Bは約40GB必要で、273GB/sのため毎秒7トークン未満が上限です。48GBでは余裕がなく実用的ではありません。
+- はい。Q4で約32BまでならM4 Proは堅実で手頃な選択です。より多いトークン毎秒や64GBを超えるメモリが必要ならM4 Maxです。
+- 米国の発売時、M4 ProのMac miniは1,399ドル（24GB）から、M4 MaxのMac Studioは1,999ドル（36GB）からで、メモリ容量が異なる条件で600ドルの差でした。Appleは現在より新しいチップを販売しており、中古価格は販売元とメモリ容量で変わります。
+- [M4 Pro/M4 Max搭載MacBook Proの仕様（Apple）](https://support.apple.com/en-us/121553)
+- [Mac mini（2024）の仕様（Apple）](https://support.apple.com/en-us/121555)
+- [Mac Studio（2025）の仕様（Apple）](https://support.apple.com/en-us/122211)
+- [新しいMac miniとMac Studioの発表（Apple Newsroom）](https://www.apple.com/newsroom/2026/09/the-new-mac-mini-and-mac-studio-are-available-today/)
+- [Apple Siliconでのllama.cpp性能（コミュニティ結果）](https://github.com/ggml-org/llama.cpp/discussions/4167)
+- M4 Max와 M4 Pro 로컬 LLM 비교: 메모리 대역폭 546GB/s 대 273GB/s, 통합 메모리 최대 128GB 대 64GB. 사양, 속도 한계, 선택 기준을 정리합니다.
+- <strong>로컬 LLM에는 Apple M4 Pro보다 M4 Max가 낫습니다. 메모리 대역폭은 최대 546GB/s이고 M4 Pro는 273GB/s입니다.</strong> 모델이 메모리에 올라가면 토큰 생성 속도는 주로 대역폭에 좌우됩니다. 통합 메모리도 M4 Max는 최대 128GB, M4 Pro는 64GB(MacBook Pro에서는 48GB)까지입니다.
+- M4 Pro와 M4 Max는 로컬 LLM에서 얼마나 빠릅니까?
+- 로컬 LLM에는 M4 Max가 유리합니다. 메모리 대역폭은 M4 Pro의 273GB/s 대비 410 또는 546GB/s이고, 통합 메모리는 64GB 대비 최대 128GB입니다. 속도가 절반이어도 괜찮다면 M4 Pro가 더 저렴한 선택입니다.
+- M4 Pro 메모리 대역폭: 273GB/s. M4 Max: 410GB/s(14코어 CPU) 또는 546GB/s(16코어 CPU).
+- 메모리 한계: M4 Pro 64GB(Mac mini) 또는 48GB(MacBook Pro), M4 Max 128GB.
+- 4비트 70B 모델(약 40GB)은 64GB M4 Pro에 올라가지만 대역폭 상한은 546GB/s M4 Max의 절반입니다.
+- 현재 판매되는 Mac은 더 새로운 칩을 씁니다. MacBook Pro는 M5 Pro/M5 Max, Mac mini는 M6/M5 Pro, Mac Studio는 M5 Max/M5 Ultra입니다. M4 Pro와 M4 Max는 이제 주로 중고나 리퍼비시로 구매합니다.
+- M4 Pro의 메모리 대역폭은 273GB/s, M4 Max는 구성에 따라 410 또는 546GB/s입니다
+- M4 Pro의 통합 메모리는 Mac mini에서 최대 64GB, MacBook Pro에서 48GB이고 M4 Max는 128GB까지입니다
+- 두 칩이 모두 올릴 수 있는 모델이라면 M4 Max의 대역폭 상한이 1.5~2배 높습니다
+- 모델이 메모리에서 macOS용 약 8GB를 뺀 용량에 맞고 낮은 속도도 괜찮다면 M4 Pro가 가성비 선택입니다
+- <strong>예산이 된다면 로컬 LLM에는 M4 Max를 선택하십시오. 대역폭이 최대 546GB/s로 M4 Pro 273GB/s의 두 배입니다.</strong> 더 큰 모델뿐 아니라 같은 모델도 더 빨라집니다.
+- 16코어 CPU M4 Max는 통합 메모리 128GB까지 선택할 수 있습니다. M4 Pro는 Mac mini 64GB, MacBook Pro 48GB가 한계이므로 긴 컨텍스트의 대형 모델은 Max의 몫입니다.
+- 모델이 들어간다면 M4 Pro가 더 경제적입니다. macOS에 8GB를 남기면 48GB 기기에서 약 40GB, 64GB Mac mini에서 약 56GB를 쓸 수 있습니다. 낮은 속도로 충분한지 먼저 확인하십시오.
+- <strong>현재 라인업:</strong> Apple은 2026년 3월부터 MacBook Pro에 M5 Pro/M5 Max를, Mac mini와 Mac Studio에 M6, M5 Pro, M5 Max, M5 Ultra를 탑재하고 있습니다. 2026년 12월 13일 한국 Apple Store 시작가: M6 Mac mini 1,499,000원, M5 Pro Mac mini 2,990,000원, M5 Max Mac Studio 4,290,000원, M5 Ultra Mac Studio 9,490,000원. <a href="/ko/loca
+- 가장 큰 차이는 메모리 대역폭입니다. M4 Pro는 273GB/s, 14코어 CPU M4 Max는 410GB/s, 16코어는 546GB/s입니다. 중고 M4 Max는 구매 전에 CPU 코어 수를 확인하십시오.
+- 두 번째 차이는 메모리 용량입니다. 14코어 M4 Max는 36GB만 있어 48GB나 64GB M4 Pro보다 적습니다. 128GB는 16코어 M4 Max가 필요합니다.
+- 현행 후속 칩은 M5 Pro(307GB/s)와 M5 Max(460 또는 614GB/s)이므로 새 제품을 산다면 함께 비교하십시오.
+- M4 Pro와 M4 Max는 로컬 LLM에서 얼마나 빠릅니까?
+- 대역폭을 모델 파일 크기로 나누면 초당 토큰 수의 대략적인 상한이 나옵니다. 계산값일 뿐 측정값이 아닙니다. 실제 속도는 더 낮으며 PromptQuorum은 이 기기들을 테스트하지 않았습니다.
+- llama.cpp 커뮤니티의 LLaMA 7B Q4_0 결과는 M4 Pro(20코어 GPU) 약 50 토큰/초, M4 Max 32코어 GPU 70, 40코어 GPU 83입니다([llama.cpp Apple Silicon 표](https://github.com/ggml-org/llama.cpp/discussions/4167)). 여기서 격차는 2배가 아니라 약 1.6배입니다.
+- M4 Pro와 M4 Max의 메모리 대역폭은 얼마입니까?
+- M4 Pro는 273GB/s입니다. M4 Max는 14코어 CPU·32코어 GPU 구성에서 410GB/s, 16코어 CPU·40코어 GPU 구성에서 546GB/s입니다. Apple이 공개한 수치입니다.
+- M4 Pro로 70B 모델을 실행할 수 있습니까?
+- Apple이 Mac mini에서 제공한 64GB 구성에서만 가능합니다. 4비트 70B는 약 40GB가 필요해 올라가지만 273GB/s 때문에 초당 7토큰 미만이 상한입니다. 48GB에서는 여유가 없어 실용적이지 않습니다.
+- 예. Q4 약 32B까지라면 M4 Pro는 탄탄하고 저렴한 선택입니다. 초당 토큰이 더 필요하거나 64GB를 넘는 메모리가 필요하면 M4 Max가 맞습니다.
+- 미국 출시 당시 M4 Pro Mac mini는 1,399달러(24GB)부터, M4 Max Mac Studio는 1,999달러(36GB)부터였습니다. 메모리 용량이 다른 조건에서 600달러 차이입니다. Apple은 현재 더 새로운 칩을 판매하며 중고 가격은 판매자와 메모리 용량에 따라 다릅니다.
+- [M4 Pro·M4 Max MacBook Pro 기술 사양 (Apple)](https://support.apple.com/en-us/121553)
+- [Mac mini(2024) 기술 사양 (Apple)](https://support.apple.com/en-us/121555)
+- [Mac Studio(2025) 기술 사양 (Apple)](https://support.apple.com/en-us/122211)
+- [새 Mac mini와 Mac Studio 발표 (Apple Newsroom)](https://www.apple.com/newsroom/2026/09/the-new-mac-mini-and-mac-studio-are-available-today/)
+- [Apple Silicon에서의 llama.cpp 성능 (커뮤니티 결과)](https://github.com/ggml-org/llama.cpp/discussions/4167)
+- M4 Max vs M4 Pro para LLMs locais: 546 contra 273 GB/s e até 128 GB contra 64 GB de memória unificada. Dados, velocidade e qual comprar.
+- <strong>O Apple M4 Max é melhor que o M4 Pro para LLMs locais: até 546 GB/s de largura de banda de memória contra 273 GB/s.</strong> Quando o modelo cabe na memória, a geração de tokens depende principalmente da largura de banda. O M4 Max também chega a 128 GB de memória unificada, e o M4 Pro a 64 G
+- Qual a velocidade do M4 Pro e do M4 Max com LLMs locais?
+- O M4 Max é o melhor chip para LLMs locais: 410 ou 546 GB/s de largura de banda contra 273 GB/s do M4 Pro, e até 128 GB de memória unificada contra 64 GB. O M4 Pro é a opção mais barata se metade da velocidade bastar.
+- Largura de banda do M4 Pro: 273 GB/s. M4 Max: 410 GB/s (CPU de 14 núcleos) ou 546 GB/s (CPU de 16 núcleos).
+- Limite de memória: M4 Pro 64 GB (Mac mini) ou 48 GB (MacBook Pro); M4 Max 128 GB.
+- Um modelo 70B em 4 bits (cerca de 40 GB) cabe em um M4 Pro de 64 GB, mas o limite de largura de banda é metade do M4 Max de 546 GB/s.
+- Os Macs atuais da Apple usam chips mais novos: M5 Pro e M5 Max no MacBook Pro, M6 e M5 Pro no Mac mini, M5 Max e M5 Ultra no Mac Studio. O M4 Pro e o M4 Max são hoje principalmente uma compra usada ou recondicionada.
+- A largura de banda do M4 Pro é de 273 GB/s; a do M4 Max é de 410 ou 546 GB/s, conforme a configuração
+- O M4 Pro vai no máximo a 64 GB de memória unificada no Mac mini e 48 GB no MacBook Pro; o M4 Max chega a 128 GB
+- Em qualquer modelo que os dois chips carreguem, o M4 Max tem um limite de largura de banda de 1,5 a 2 vezes maior
+- O M4 Pro é a escolha de custo-benefício se o modelo couber na memória menos cerca de 8 GB para o macOS e a velocidade menor bastar
+- <strong>Escolha o M4 Max para LLMs locais se o orçamento permitir: sua largura de banda de até 546 GB/s é o dobro dos 273 GB/s do M4 Pro.</strong> Os mesmos modelos rodam mais rápido, não apenas cabem modelos maiores.
+- O M4 Max com CPU de 16 núcleos chega a 128 GB de memória unificada. O M4 Pro para em 64 GB no Mac mini e 48 GB no MacBook Pro, então modelos grandes com contexto longo ficam para o Max.
+- O M4 Pro compensa mais se o modelo couber: cerca de 40 GB utilizáveis com 48 GB, ou 56 GB em um Mac mini de 64 GB, reservando 8 GB para o macOS. Confira antes se a velocidade menor atende.
+- <strong>Linha atual:</strong> a Apple usa M5 Pro e M5 Max no MacBook Pro desde março de 2026, e M6, M5 Pro, M5 Max e M5 Ultra no Mac mini e no Mac Studio. Preços iniciais na Apple Store do Brasil em 13 de dezembro de 2026: Mac mini M6 R$ 10.799, Mac mini M5 Pro R$ 18.999, Mac Studio M5 Max R$ 30.999
+- A largura de banda de memória é a principal diferença: 273 GB/s no M4 Pro, 410 GB/s no M4 Max com CPU de 14 núcleos e 546 GB/s com 16. Confira os núcleos de um M4 Max usado antes de pagar.
+- O tamanho da memória é a segunda diferença. O M4 Max de 14 núcleos só existe com 36 GB, menos que um M4 Pro de 48 ou 64 GB. Para 128 GB é preciso o M4 Max de 16 núcleos.
+- Os sucessores atuais são o M5 Pro (307 GB/s) e o M5 Max (460 ou 614 GB/s): compare-os também se for comprar novo.
+- Qual a velocidade do M4 Pro e do M4 Max com LLMs locais?
+- Dividir a largura de banda pelo tamanho do arquivo do modelo dá um teto aproximado de tokens por segundo. É uma conta, não uma medição: a velocidade real é menor, e a PromptQuorum não testou esses equipamentos.
+- Resultados da comunidade do llama.cpp para LLaMA 7B em Q4_0 indicam cerca de 50 tokens/s no M4 Pro (GPU de 20 núcleos), 70 no M4 Max com 32 núcleos de GPU e 83 com 40 ([tabela do llama.cpp para Apple Silicon](https://github.com/ggml-org/llama.cpp/discussions/4167)). Ali a diferença é de cerca de 1,6
+- Cerca de 5 GB (8B, 4 bits)
+- Cerca de 20 GB (32B, 4 bits)
+- Cerca de 40 GB (70B, 4 bits)
+- Qual é a largura de banda de memória do M4 Pro e do M4 Max?
+- O M4 Pro tem 273 GB/s. O M4 Max tem 410 GB/s com CPU de 14 núcleos e GPU de 32, ou 546 GB/s com CPU de 16 e GPU de 40. São os números publicados pela Apple.
+- Um M4 Pro consegue rodar um modelo 70B?
+- Só com 64 GB, que a Apple ofereceu no Mac mini. Um 70B em 4 bits precisa de cerca de 40 GB, então carrega, mas 273 GB/s o limitam a menos de 7 tokens por segundo. Com 48 GB fica apertado demais.
+- Sim, para modelos até cerca de 32B em Q4 o M4 Pro é uma escolha sólida e mais barata. O M4 Max importa se você quer mais tokens por segundo ou mais de 64 GB de memória.
+- No lançamento nos EUA, o Mac mini com M4 Pro começava em US$ 1.399 (24 GB) e o Mac Studio com M4 Max em US$ 1.999 (36 GB): US$ 600 de diferença com memórias distintas. A Apple já oferece chips mais novos; o preço de usado varia com o vendedor e a memória.
+- [Especificações do MacBook Pro com M4 Pro e M4 Max (Apple)](https://support.apple.com/en-us/121553)
+- [Especificações do Mac mini (2024) (Apple)](https://support.apple.com/en-us/121555)
+- [Especificações do Mac Studio (2025) (Apple)](https://support.apple.com/en-us/122211)
+- [Anúncio dos novos Mac mini e Mac Studio (Apple Newsroom)](https://www.apple.com/newsroom/2026/09/the-new-mac-mini-and-mac-studio-are-available-today/)
+- [Desempenho do llama.cpp em Apple Silicon (resultados da comunidade)](https://github.com/ggml-org/llama.cpp/discussions/4167)
+- M4 Max 与 M4 Pro 本地 LLM 对比：内存带宽 546 GB/s 对 273 GB/s，统一内存最高 128GB 对 64GB。规格、速度上限与选购建议。
+- <strong>跑本地 LLM，Apple M4 Max 优于 M4 Pro：内存带宽最高 546 GB/s，M4 Pro 为 273 GB/s。</strong>模型装入内存后，token 生成速度主要受带宽限制。M4 Max 的统一内存最高 128 GB，M4 Pro 最高 64 GB（MacBook Pro 上为 48 GB）。
+- M4 Pro 和 M4 Max 跑本地 LLM 有多快？
+- M4 Max 是更适合本地 LLM 的芯片：内存带宽为 410 或 546 GB/s，M4 Pro 为 273 GB/s；统一内存最高 128GB，M4 Pro 为 64GB。如果能接受约一半的速度，M4 Pro 更省钱。
+- M4 Pro 内存带宽：273 GB/s。M4 Max：410 GB/s（14 核 CPU）或 546 GB/s（16 核 CPU）。
+- 内存上限：M4 Pro 为 64 GB（Mac mini）或 48 GB（MacBook Pro），M4 Max 为 128 GB。
+- 4 位量化的 70B 模型（约 40 GB）能装进 64 GB 的 M4 Pro，但带宽上限只有 546 GB/s 版 M4 Max 的一半。
+- 苹果现售 Mac 使用更新的芯片：MacBook Pro 为 M5 Pro 和 M5 Max，Mac mini 为 M6 和 M5 Pro，Mac Studio 为 M5 Max 和 M5 Ultra。M4 Pro 和 M4 Max 现在主要是二手或翻新购买。
+- M4 Pro 的内存带宽为 273 GB/s，M4 Max 视配置为 410 或 546 GB/s
+- M4 Pro 的统一内存在 Mac mini 上最高 64 GB、在 MacBook Pro 上最高 48 GB，M4 Max 可达 128 GB
+- 对两款芯片都能加载的模型，M4 Max 的带宽上限高 1.5 到 2 倍
+- 如果模型能放进“内存减去约 8 GB（留给 macOS）”，且可以接受较低速度，M4 Pro 性价比更高
+- <strong>预算允许时，本地 LLM 请选 M4 Max：带宽最高 546 GB/s，是 M4 Pro 273 GB/s 的两倍。</strong>不仅能跑更大的模型，同一模型也更快。
+- 16 核 CPU 的 M4 Max 可选到 128 GB 统一内存。M4 Pro 在 Mac mini 上止于 64 GB、在 MacBook Pro 上止于 48 GB，长上下文的大模型更适合 Max。
+- 只要模型装得下，M4 Pro 更划算：留 8 GB 给 macOS，48 GB 机型约可用 40 GB，64 GB 的 Mac mini 约 56 GB。省钱之前先确认较低的速度够用。
+- <strong>现售产品线：</strong>苹果自 2026 年 3 月起在 MacBook Pro 上使用 M5 Pro 和 M5 Max，Mac mini 与 Mac Studio 使用 M6、M5 Pro、M5 Max 和 M5 Ultra。2026 年 12 月 13 日中国大陆 Apple Store 起售价：M6 Mac mini RMB 6,999，M5 Pro Mac mini RMB 12,999，M5 Max Mac Studio RMB 19,999，M5 Ultra Mac Studio RMB 46,999。详见<a href="/zh/local-llms/m5-
+- 最主要的差异是内存带宽：M4 Pro 为 273 GB/s，14 核 CPU 的 M4 Max 为 410 GB/s，16 核为 546 GB/s。买二手 M4 Max 前请核对 CPU 核心数。
+- 第二个差异是内存容量。14 核 M4 Max 只有 36 GB，少于 48 GB 或 64 GB 的 M4 Pro。要 128 GB 需选 16 核 M4 Max。
+- 现行继任者是 M5 Pro（307 GB/s）和 M5 Max（460 或 614 GB/s），购买新机时应一并比较。
+- M4 Pro 和 M4 Max 跑本地 LLM 有多快？
+- 用带宽除以模型文件大小，可得到每秒 token 数的大致上限。这是算术推算而非实测：实际速度更低，PromptQuorum 未测试过这些机器。
+- llama.cpp 社区对 LLaMA 7B（Q4_0）的结果显示：M4 Pro（20 核 GPU）约 50 token/秒，M4 Max 32 核 GPU 约 70，40 核约 83（[llama.cpp Apple Silicon 汇总表](https://github.com/ggml-org/llama.cpp/discussions/4167)）。此处差距约 1.6 倍，而非 2 倍。
+- M4 Pro 和 M4 Max 的内存带宽是多少？
+- M4 Pro 为 273 GB/s。M4 Max 在 14 核 CPU、32 核 GPU 配置下为 410 GB/s，在 16 核 CPU、40 核 GPU 配置下为 546 GB/s。以上为苹果公布的数据。
+- 只有 64 GB 版本可以，苹果在 Mac mini 上提供过。4 位量化的 70B 约需 40 GB，能加载，但 273 GB/s 将其限制在每秒 7 个 token 以下。48 GB 则过于紧张，不实用。
+- 可以。对 Q4 下最高约 32B 的模型，M4 Pro 是稳妥且更便宜的选择。如果想要更多每秒 token 或超过 64 GB 内存，再选 M4 Max。
+- 美国首发时，M4 Pro 版 Mac mini 起价 1,399 美元（24 GB），M4 Max 版 Mac Studio 起价 1,999 美元（36 GB），内存不同的前提下相差 600 美元。苹果现已销售更新的芯片，二手价格因卖家和内存容量而异。
+- [搭载 M4 Pro 和 M4 Max 的 MacBook Pro 技术规格（Apple）](https://support.apple.com/en-us/121553)
+- [Mac mini（2024）技术规格（Apple）](https://support.apple.com/en-us/121555)
+- [Mac Studio（2025）技术规格（Apple）](https://support.apple.com/en-us/122211)
+- [新款 Mac mini 与 Mac Studio 发布公告（Apple Newsroom）](https://www.apple.com/newsroom/2026/09/the-new-mac-mini-and-mac-studio-are-available-today/)
+- [llama.cpp 在 Apple Silicon 上的性能（社区结果）](https://github.com/ggml-org/llama.cpp/discussions/4167)

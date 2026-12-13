@@ -17,7 +17,7 @@ export const app: ToolRecord = {
   license: 'Apache 2.0',
   price: 'freemium',
   hardware: { ramGb: null, vramGb: null, cpuOnly: null }, // Node.js visual LangChain workflow builder, no inference engine of its own — hardware floor is entirely the connected model backend's, no fixed minimum on flowiseai.com/docs, checked 2026-09-13
-  stars: 55414,
+  stars: 55615,
   addedDate: '2026-09-04',
   status: 'listed',
   uses: ['build'],
@@ -34,13 +34,13 @@ export const app: ToolRecord = {
     ko: '시각적 LangChain 워크플로 빌더',
   },
   reviewSlug: 'flowise-ai-visual-workflow-builder-review', // dedicated PromptQuorum review — pinned to #1 in the article index
-  pqReview: { date: '2026-09-25', version: 'v3.1.4', versionSourceUrl: 'https://github.com/FlowiseAI/Flowise/releases/tag/flowise%403.1.4' },
+  pqReview: { date: '2026-12-13', version: 'v3.1.4', versionSourceUrl: 'https://github.com/FlowiseAI/Flowise/releases/tag/flowise%403.1.4' },
   // Comparison attributes: each value verified against the project's official README/site on 2026-09-25; a missing key = not stated there, never false.
   // localLlm confirmed via the dedicated Ollama integration page: https://docs.flowiseai.com/integrations/langchain/llms/ollama
   compare: { visualBuilder: true, localLlm: true, agents: true, multiVector: true, dockerDeploy: true, apiServer: true },
   // GitHub repo archived 2026-08-10 (per its review; GitHub API archived=true, checked 2026-09-21)
   upstreamStatus: { state: 'archived', since: '2026-08-10' },
-  lastVerifiedDate: '2026-09-25',
+  lastVerifiedDate: '2026-12-13',
   lastUpstreamUpdate: '2026-08-13', // GitHub API (latest release or push, whichever is newer), read 2026-10-16
   lastUpstreamUpdateSource: 'https://github.com/FlowiseAI/Flowise',
 }

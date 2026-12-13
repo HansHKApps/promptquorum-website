@@ -8,10 +8,12 @@
 // PRICE: App Store is a paid download (US $3.99, DE/ES/FR 3,99 €, JP ¥600, KR ₩6,600, BR R$ 24,90 per the lookup API) while Google Play shows
 // no price, the GitHub releases carry free APKs and the website says "free, no paid tiers" -> recorded as freemium (free path exists, iOS pays).
 // LOCALITY = hybrid: client for the user's own Open WebUI/LibreChat/Hermes server or provider endpoints; Apple On-Device (iOS 26) runs on the phone.
-// Mac: the README describes Conduit Desktop (Apple Silicon, desktop-v tags) but none of the 100 newest GitHub releases carries a desktop tag
-// (checked 2026-11-17), so 'mac' is NOT listed in platforms.
+// Desktop: Conduit Desktop releases (desktop-v tags) exist for macOS, Windows and Linux since 2026-11-22.
 // HQ country: not clear. The privacy policy, the App Store listing (no seller address), the website and cogwheel.app name no company, address,
 // governing law or authority, and the project has no impressum -> hqCountry/hqCountrySource left unset (owner decision pending).
+// Re-check 2026-12-13: app v4.3.4 (GitHub/Play, 2026-12-08; App Store 4.3.2), Conduit Desktop 0.2.3 (2026-12-09) released for macOS/Windows/Linux
+// (so 'mac' is now listed), Google Play price 0. The Play developer details name India (Tunap Paul); hqCountry left unset for the owner.
+// Last upstream update now 2026-12-12 (pushed_at).
 // Stars: GitHub API 2472 on 2026-11-17.
 // Last upstream update: 2026-11-17 (GitHub pushed_at; latest release 2026-11-11) -> NOT stale (3-month rule).
 
@@ -21,15 +23,15 @@ export const app: ToolRecord = {
   slug: 'conduit',
   name: 'Conduit',
   categories: ['general-chat-clients', 'voice-assistants'],
-  interfaces: ['mobile'],
+  interfaces: ['mobile', 'desktop'],
   locality: 'hybrid', // your own Open WebUI / LibreChat / Hermes server or provider endpoints; Apple On-Device model on iOS 26 (README, privacy policy)
-  platforms: ['ios', 'android'],
+  platforms: ['ios', 'android', 'mac', 'win', 'linux'],
   worksWith: ['Open WebUI', 'Ollama', 'LM Studio', 'OpenRouter', 'LibreChat', 'Hermes Agent'],
   engine: 'both', // Apple's on-device model runs on the phone; every other backend is an external server or provider
   license: 'GPL-3.0',
-  price: 'freemium', // App Store paid ($3.99 US); Google Play listed without a price; free GitHub APKs; website says free with no paid tiers
+  price: 'freemium', // App Store paid ($3.99 US); free on Google Play and as GitHub APKs/desktop installers; website: no subscription or premium tier
   hardware: { ramGb: null, vramGb: null, cpuOnly: null, variesByModel: true }, // models run on the server/provider; no minimum stated
-  stars: 2472,
+  stars: 2612,
   addedDate: '2026-11-17',
   status: 'listed',
   uses: ['chat', 'phone'],
@@ -59,12 +61,12 @@ export const app: ToolRecord = {
   compare: { offline: true, visionInput: true, voice: true, customLlm: true },
   reviewSlug: 'conduit-review',
   pqReview: {
-    date: '2026-11-17',
-    version: '4.3.1',
-    versionSourceUrl: 'https://github.com/cogwheel0/conduit/releases/tag/v4.3.1',
+    date: '2026-12-13',
+    version: '4.3.4',
+    versionSourceUrl: 'https://github.com/cogwheel0/conduit/releases/tag/v4.3.4',
   },
-  verdict: 'Best for people who already self-host Open WebUI or run their own model endpoints and want a native, GPL-3.0 phone client that copes with reverse-proxy sign-in, if they accept that its performance and voice quality are untested, that the iOS version is paid while the site says free, and that the maker is an individual with no stated company or country.',
-  lastVerifiedDate: '2026-11-17',
-  lastUpstreamUpdate: '2026-11-17', // GitHub pushed_at 2026-11-17T17:47Z (API, 2026-11-17); latest release v4.3.1 published 2026-11-11
-  lastUpstreamUpdateSource: 'https://github.com/cogwheel0/conduit (last push 2026-11-17; latest release v4.3.1 2026-11-11)',
+  verdict: 'Best for people who already self-host Open WebUI or run their own model endpoints and want a native, GPL-3.0 phone client that copes with reverse-proxy sign-in, if they accept that its performance and voice quality are untested, that the iOS version is a paid download, and that the maker is an individual.',
+  lastVerifiedDate: '2026-12-13',
+  lastUpstreamUpdate: '2026-12-12', // GitHub pushed_at 2026-12-12 (API, 2026-12-13); latest app release v4.3.4 2026-12-08, desktop-v0.2.3 2026-12-09
+  lastUpstreamUpdateSource: 'https://github.com/cogwheel0/conduit (last push 2026-12-12; latest release v4.3.4 2026-12-08)',
 }

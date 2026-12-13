@@ -1,0 +1,381 @@
+
+## 2026-12-13 (vs origin/main)
+- **Cloud cameras upload your footage to a vendor and often lock AI detection and video history behind a subscription.** That means your home video lives on someone else\'s servers and some features can stop if you cancel.
+- **Frigate ingests camera streams, runs AI detection locally to identify people, vehicles, and objects, and can keep only the clips that matter.** It exposes events and snapshots to Home Assistant.
+- A low-overhead motion check runs first, and object detection looks only where something moved; you can also record 24/7.
+- Face recognition and license plate recognition are built in since 0.16 and run locally; semantic search needs at least 8 GB RAM and a CPU with AVX and AVX2. Face data is sensitive: check the law before using it.
+- The web interface has community translations, and events can also feed openHAB, Node-RED or other systems over MQTT.
+- Frigate is MIT-licensed ([license](https://github.com/blakeblackshear/frigate/blob/dev/LICENSE)). [Release 0.18.4](https://github.com/blakeblackshear/frigate/releases/tag/v0.18.4) of 6 December 2026 fixes a critical authentication bypass affecting 0.17.0 and later, so update older installs.
+- Local AI camera architecture: an RTSP camera feed goes to Frigate, which runs AI detection on an Intel iGPU, Hailo module or GPU, then saves clips locally and sends alerts to Home Assistant.
+- **Intel iGPU or NPU (OpenVINO):** works on 6th-generation or newer Intel CPUs; per the docs, an N100 mini PC can handle several 1080p cameras with low to medium activity without an extra accelerator.
+- **AMD GPU or Apple Silicon:** ROCm on AMD GPUs and the Neural Engine on M1 or newer Macs are also supported ([recommended hardware](https://docs.frigate.video/frigate/hardware/)).
+- **Operating system:** Frigate runs as a Docker container or a Home Assistant App; Windows is not officially supported.
+- **Use wired PoE cameras that provide an H.264 RTSP stream plus a low-resolution substream; in the [Frigate documentation](https://docs.frigate.video/frigate/hardware/) the maintainer recommends Dahua and Hikvision.** Larger sensors matter more than higher resolution, especially at night.
+- **Avoid Wi-Fi cameras:** their streams are less reliable for continuous detection.
+- Run Frigate as a Home Assistant App (formerly add-on) or Docker container and point it at your camera RTSP streams.
+- Set up an MQTT broker, enable MQTT in Frigate, then install the Frigate integration through HACS.
+- Use the camera and detection entities in automations and dashboards.
+- Four-step Frigate setup: run Frigate, configure a detector with zones, set up MQTT and the Home Assistant integration, then automate alerts and dashboards.
+- **Use Frigate detection events to send snapshot notifications and trigger automations from Home Assistant.** Phone push normally passes through Apple or Google services; [Local Push](https://companion.home-assistant.io/docs/notifications/notification-local) avoids that, but only while connected on y
+- **Frigate replaces recurring cloud-camera fees with a one-time hardware cost (host, optional accelerator, storage).** Whether that is cheaper depends on your hardware, electricity use and the cloud plan you replace.
+- **Privacy:** detection still runs locally; only images you choose to submit are sent to Frigate+, and new base models are published twice a year.
+- **Business use:** your own sites are covered; offering Frigate+ models as a service to others needs a commercial license.
+- No. The Frigate documentation no longer recommends Google Coral for new installations, except for very low-power setups. An Intel iGPU with the OpenVINO detector, a Hailo-8 module or an NVIDIA GPU are the usual alternatives. CPU-only detection is not recommended. Frigate+ plans to remove its legacy 
+- Detection, recording and viewing on your home network keep working without internet. Phone push notifications usually need internet unless you use Home Assistant Local Push at home, and remote viewing needs connectivity.
+- The Frigate documentation recommends wired PoE cameras and its maintainer names Dahua and Hikvision, with H.264 streams and a separate substream for detection. Larger sensors help more than extra resolution, and Wi-Fi cameras are best avoided.
+- Yes. Frigate is open-source software under the MIT license, with no per-camera or subscription fee. Only the optional Frigate+ model service costs money, at $50 per year, and you pay for your own hardware.
+- Which systems does Frigate run on?
+- Frigate runs as a Docker container or a Home Assistant App. Windows is not officially supported; on Macs with M1 or newer, the documentation recommends the lighter container runtime.
+- Which languages does the Frigate interface support?
+- The web interface has community translations, including English, German, Spanish, French, Japanese, Korean, Brazilian Portuguese, Simplified Chinese and Arabic.
+- Does Frigate recognize faces and license plates?
+- Yes. Both are built in since version 0.16 and run locally, with or without Frigate+. Face and plate data is personal data, so check the rules that apply where you live.
+- No. The Frigate documentation no longer recommends Google Coral for new installations, except for very low-power setups. An Intel iGPU with the OpenVINO detector, a Hailo-8 module or an NVIDIA GPU are the usual alternatives. CPU-only detection is not recommended. Frigate+ plans to remove its legacy 
+- Detection, recording and viewing on your home network keep working without internet. Phone push notifications usually need internet unless you use Home Assistant Local Push at home, and remote viewing needs connectivity.
+- Frigate works with cameras that provide an RTSP stream, which covers most IP and PoE cameras. Wired PoE cameras give the most reliable streams for continuous detection.
+- No. Frigate is open-source and runs on your hardware with no subscription. You pay a one-time cost for a detection accelerator and storage instead of recurring cloud fees.
+- Frigate is free, open-source network video recorder software that runs AI object and person detection locally on RTSP camera streams and integrates with Home Assistant. It records clips to your own storage with no cloud.
+- Frigate is free. The optional Frigate+ model service costs $50 per year. Your real cost is hardware: a host, a detector if needed, and storage.
+- The Frigate documentation recommends wired PoE cameras and its maintainer names Dahua and Hikvision, with H.264 streams and a separate substream for detection. Larger sensors help more than extra resolution, and Wi-Fi cameras are best avoided.
+- Yes. Frigate is open-source software under the MIT license, with no per-camera or subscription fee. Only the optional Frigate+ model service costs money, at $50 per year, and you pay for your own hardware.
+- Which systems does Frigate run on?
+- Frigate runs as a Docker container or a Home Assistant App. Windows is not officially supported; on Macs with M1 or newer, the documentation recommends the lighter container runtime.
+- Which languages does the Frigate interface support?
+- The web interface has community translations, including English, German, Spanish, French, Japanese, Korean, Brazilian Portuguese, Simplified Chinese and Arabic.
+- Does Frigate recognize faces and license plates?
+- Yes. Both are built in since version 0.16 and run locally, with or without Frigate+. Face and plate data is personal data, so check the rules that apply where you live.
+- **ترفع الكاميرات السحابية لقطاتك إلى مورِّد وغالبًا ما تحجب الكشف بالذكاء الاصطناعي وسجل الفيديو خلف اشتراك.** هذا يعني أن فيديو منزلك يعيش على خوادم شخص آخر وقد تتوقف بعض الميزات إذا ألغيت الاشتراك.
+- **يستقبل Frigate تدفقات الكاميرا ويشغّل الكشف بالذكاء الاصطناعي محليًا للتعرف على الأشخاص والمركبات والأشياء، ويمكنه الاحتفاظ بالمقاطع المهمة فقط.** ويتيح الأحداث واللقطات لـ Home Assistant.
+- يعمل أولًا فحص حركة خفيف، ثم يفحص كشف الأشياء المناطق المتحركة فقط؛ ويمكنك أيضًا التسجيل على مدار الساعة.
+- التعرف على الوجوه ولوحات السيارات مدمج منذ 0.16 ويعمل محليًا؛ ويتطلب البحث الدلالي 8 GB من RAM على الأقل ومعالجًا يدعم AVX وAVX2. بيانات الوجوه حساسة: راجع القانون قبل استخدامها.
+- تتوفر لواجهة الويب ترجمة عربية من المجتمع، ويمكن تمرير الأحداث عبر MQTT إلى openHAB أو Node-RED أو أنظمة أخرى.
+- يصدر Frigate برخصة MIT ([الرخصة](https://github.com/blakeblackshear/frigate/blob/dev/LICENSE)). ويعالج [الإصدار 0.18.4](https://github.com/blakeblackshear/frigate/releases/tag/v0.18.4) بتاريخ 6 ديسمبر 2026 ثغرة حرجة لتجاوز المصادقة تؤثر في 0.17.0 وما بعده، لذا حدّث التثبيتات الأقدم.
+- بنية كاميرا الذكاء الاصطناعي المحلي: يذهب تدفق RTSP إلى Frigate الذي يشغّل الكشف على Intel iGPU أو وحدة Hailo أو GPU، ثم يحفظ المقاطع محليًا ويرسل التنبيهات إلى Home Assistant.
+- **Intel iGPU أو NPU ‏(OpenVINO):** يعمل على معالجات Intel من الجيل السادس فما بعد؛ ووفق الوثائق يستطيع جهاز مصغر بمعالج N100 معالجة عدة كاميرات 1080p بنشاط منخفض إلى متوسط دون مُسرِّع إضافي.
+- **GPU من AMD أو Apple Silicon:** يُدعم أيضًا ROCm على معالجات AMD الرسومية والمحرك العصبي في أجهزة Mac بشريحة M1 فما بعد ([العتاد الموصى به](https://docs.frigate.video/frigate/hardware/)).
+- **نظام التشغيل:** يعمل Frigate كحاوية Docker أو كتطبيق Home Assistant؛ ولا يدعم Windows رسميًا.
+- **استخدم كاميرات PoE سلكية توفر تدفق RTSP بصيغة H.264 مع تدفق فرعي منخفض الدقة؛ وفي [وثائق Frigate](https://docs.frigate.video/frigate/hardware/) يوصي مشرف المشروع بعلامتي Dahua وHikvision.** المستشعر الأكبر أهم من الدقة الأعلى، خاصة ليلًا.
+- **تجنّب كاميرات Wi-Fi:** تدفقاتها أقل موثوقية للكشف المستمر.
+- شغّل Frigate كتطبيق Home Assistant (الإضافة سابقًا) أو كحاوية Docker ووجّهه إلى تدفقات RTSP لكاميراتك.
+- أعدّ وسيط MQTT وفعّل MQTT في Frigate، ثم ثبّت تكامل Frigate عبر HACS.
+- استخدم كيانات الكاميرا والكشف في الأتمتة ولوحات التحكم.
+- إعداد Frigate بأربع خطوات: تشغيل Frigate، ضبط الكاشف والمناطق، إعداد MQTT وتكامل Home Assistant، ثم أتمتة التنبيهات ولوحات التحكم.
+- **استخدم أحداث الكشف في Frigate لإرسال إشعارات مع لقطة من Home Assistant وتشغيل الأتمتة.** تمر إشعارات الهاتف عادةً عبر خدمات Apple أو Google؛ ويتجنب [Local Push](https://companion.home-assistant.io/docs/notifications/notification-local) ذلك، لكن فقط أثناء الاتصال بشبكة منزلك.
+- **يستبدل Frigate الرسوم المتكررة للكاميرات السحابية بتكلفة عتاد لمرة واحدة (مضيف ومُسرِّع اختياري وتخزين).** ويتوقف كونه أرخص على عتادك واستهلاك الكهرباء والخطة السحابية التي تستبدلها.
+- **الخصوصية:** يظل الكشف محليًا؛ ولا تُرسل إلى Frigate+ إلا الصور التي تختار إرسالها، وتُنشر نماذج أساسية جديدة مرتين سنويًا.
+- **الاستخدام التجاري:** مواقعك الخاصة مشمولة؛ أما تقديم نماذج Frigate+ كخدمة للغير فيتطلب رخصة تجارية.
+- لا. لم تعد وثائق Frigate توصي بـ Google Coral للتركيبات الجديدة، باستثناء الإعدادات منخفضة الطاقة جدًا. البدائل المعتادة هي Intel iGPU مع كاشف OpenVINO، أو وحدة Hailo-8، أو GPU من NVIDIA. لا يُوصى بالكشف بالمعالج المركزي فقط. يعتزم Frigate+ إزالة نموذج mobiledet القديم في 2027، لذا على مستخدمي Coral
+- يستمر الكشف والتسجيل والمشاهدة على شبكة المنزل دون إنترنت. وتحتاج إشعارات الهاتف عادةً إلى الإنترنت ما لم تستخدم Local Push من Home Assistant في المنزل، كما تتطلب المشاهدة عن بُعد اتصالًا.
+- توصي وثائق Frigate بكاميرات PoE سلكية، ويذكر مشرف المشروع Dahua وHikvision، بتدفقات H.264 وتدفق فرعي منفصل للكشف. المستشعر الأكبر يفيد أكثر من الدقة الإضافية، ويُفضَّل تجنب كاميرات Wi-Fi.
+- نعم. Frigate برنامج مفتوح المصدر برخصة MIT، دون رسوم لكل كاميرا ولا اشتراك. المدفوع فقط خدمة النماذج الاختيارية Frigate+ بسعر 50 دولارًا سنويًا، وعليك توفير العتاد.
+- على أي الأنظمة يعمل Frigate؟
+- يعمل Frigate كحاوية Docker أو كتطبيق Home Assistant. ولا يدعم Windows رسميًا؛ وعلى أجهزة Mac بشريحة M1 فما بعد توصي الوثائق ببيئة تشغيل الحاويات lighter.
+- هل يتوفر Frigate بالعربية؟
+- نعم. تتوفر لواجهة الويب ترجمة عربية من المجتمع. أما الوثائق فهي بالإنجليزية في الأساس.
+- هل يتعرف Frigate على الوجوه ولوحات السيارات؟
+- نعم. الميزتان مدمجتان منذ الإصدار 0.16 وتعملان محليًا مع Frigate+ أو بدونه. وهي بيانات شخصية، فراجع القواعد السارية حيث تقيم.
+- لا. لم تعد وثائق Frigate توصي بـ Google Coral للتركيبات الجديدة، باستثناء الإعدادات منخفضة الطاقة جدًا. البدائل المعتادة هي Intel iGPU مع كاشف OpenVINO، أو وحدة Hailo-8، أو GPU من NVIDIA. لا يُوصى بالكشف بالمعالج المركزي فقط. يعتزم Frigate+ إزالة نموذج mobiledet القديم في 2027، لذا على مستخدمي Coral
+- يستمر الكشف والتسجيل والمشاهدة على شبكة المنزل دون إنترنت. وتحتاج إشعارات الهاتف عادةً إلى الإنترنت ما لم تستخدم Local Push من Home Assistant في المنزل، كما تتطلب المشاهدة عن بُعد اتصالًا.
+- يعمل Frigate مع الكاميرات التي توفر تدفق RTSP، وهو ما يشمل معظم كاميرات IP وPoE. توفر الكاميرات السلكية PoE أكثر التدفقات موثوقية للكشف المستمر.
+- لا. Frigate مفتوح المصدر ويعمل على جهازك دون اشتراك. تدفع تكلفة مرة واحدة لمُعجِّل الكشف والتخزين بدلًا من الرسوم السحابية المتكررة.
+- Frigate برنامج مجاني ومفتوح المصدر لتسجيل الفيديو عبر الشبكة، يُشغِّل الكشف بالذكاء الاصطناعي عن الأشخاص والأشياء محليًا على تدفقات كاميرات RTSP ويتكامل مع Home Assistant. يحفظ المقاطع على تخزينك الخاص دون سحابة.
+- Frigate مجاني. وخدمة النماذج الاختيارية Frigate+ تكلف 50 دولارًا سنويًا. التكلفة الحقيقية هي الأجهزة: مضيف، وكاشف عند الحاجة، وتخزين.
+- توصي وثائق Frigate بكاميرات PoE سلكية، ويذكر مشرف المشروع Dahua وHikvision، بتدفقات H.264 وتدفق فرعي منفصل للكشف. المستشعر الأكبر يفيد أكثر من الدقة الإضافية، ويُفضَّل تجنب كاميرات Wi-Fi.
+- نعم. Frigate برنامج مفتوح المصدر برخصة MIT، دون رسوم لكل كاميرا ولا اشتراك. المدفوع فقط خدمة النماذج الاختيارية Frigate+ بسعر 50 دولارًا سنويًا، وعليك توفير العتاد.
+- على أي الأنظمة يعمل Frigate؟
+- يعمل Frigate كحاوية Docker أو كتطبيق Home Assistant. ولا يدعم Windows رسميًا؛ وعلى أجهزة Mac بشريحة M1 فما بعد توصي الوثائق ببيئة تشغيل الحاويات lighter.
+- هل يتوفر Frigate بالعربية؟
+- نعم. تتوفر لواجهة الويب ترجمة عربية من المجتمع. أما الوثائق فهي بالإنجليزية في الأساس.
+- هل يتعرف Frigate على الوجوه ولوحات السيارات؟
+- نعم. الميزتان مدمجتان منذ الإصدار 0.16 وتعملان محليًا مع Frigate+ أو بدونه. وهي بيانات شخصية، فراجع القواعد السارية حيث تقيم.
+- **Cloud-Kameras laden Ihre Aufnahmen zu einem Hersteller hoch und sperren KI-Erkennung und Videoverlauf oft hinter einem Abonnement.** Das bedeutet, Ihr Heimvideo liegt auf fremden Servern und einige Funktionen können entfallen, wenn Sie kündigen.
+- **Frigate nimmt Kamerastreams auf, führt lokal KI-Erkennung aus, um Personen, Fahrzeuge und Objekte zu identifizieren, und kann nur die relevanten Clips aufbewahren.** Es stellt Ereignisse und Schnappschüsse Home Assistant bereit.
+- Zuerst läuft eine ressourcenschonende Bewegungserkennung, die Objekterkennung prüft nur bewegte Bereiche; auch Daueraufnahme rund um die Uhr ist möglich.
+- Gesichts- und Kennzeichenerkennung sind seit 0.16 integriert und laufen lokal; die semantische Suche braucht mindestens 8 GB RAM und eine CPU mit AVX und AVX2. Gesichtsdaten sind sensibel: Prüfen Sie vorher die Rechtslage.
+- Die Weboberfläche gibt es auch auf Deutsch (Community-Übersetzung), und Ereignisse lassen sich per MQTT auch an openHAB, Node-RED oder andere Systeme übergeben.
+- Frigate steht unter der MIT-Lizenz ([Lizenz](https://github.com/blakeblackshear/frigate/blob/dev/LICENSE)). [Version 0.18.4](https://github.com/blakeblackshear/frigate/releases/tag/v0.18.4) vom 6. Dezember 2026 schließt eine kritische Umgehung der Authentifizierung ab 0.17.0 – aktualisieren Sie älte
+- Lokale KI-Kamera-Architektur: Ein RTSP-Kamera-Feed geht an Frigate, das die KI-Erkennung auf Intel-iGPU, Hailo-Modul oder GPU ausführt, Clips lokal speichert und Alarme an Home Assistant sendet.
+- **Intel-iGPU oder NPU (OpenVINO):** läuft auf Intel-CPUs ab der 6. Generation; laut Dokumentation schafft ein N100-Mini-PC mehrere 1080p-Kameras mit geringer bis mittlerer Aktivität ohne zusätzlichen Beschleuniger.
+- **AMD-GPU oder Apple Silicon:** ROCm auf AMD-GPUs und die Neural Engine von Macs ab M1 werden ebenfalls unterstützt ([empfohlene Hardware](https://docs.frigate.video/frigate/hardware/)).
+- **Betriebssystem:** Frigate läuft als Docker-Container oder Home-Assistant-App; Windows wird nicht offiziell unterstützt.
+- **Nutzen Sie kabelgebundene PoE-Kameras mit H.264-RTSP-Stream und einem Substream in niedriger Auflösung; in der [Frigate-Dokumentation](https://docs.frigate.video/frigate/hardware/) empfiehlt der Entwickler Dahua und Hikvision.** Ein größerer Sensor zählt mehr als eine höhere Auflösung, besonders n
+- **WLAN-Kameras meiden:** Ihre Streams sind für dauerhafte Erkennung weniger zuverlässig.
+- Betreiben Sie Frigate als Home-Assistant-App (früher Add-on) oder Docker-Container und richten Sie es auf die RTSP-Streams Ihrer Kameras.
+- Richten Sie einen MQTT-Broker ein, aktivieren Sie MQTT in Frigate und installieren Sie die Frigate-Integration über HACS.
+- Nutzen Sie die Kamera- und Erkennungs-Entitäten in Automatisierungen und Dashboards.
+- Frigate-Einrichtung in vier Schritten: Frigate starten, Detektor mit Zonen konfigurieren, MQTT und Home-Assistant-Integration einrichten, dann Alarme und Dashboards automatisieren.
+- **Mit den Erkennungsereignissen von Frigate senden Sie aus Home Assistant Benachrichtigungen mit Schnappschuss und lösen Automatisierungen aus.** Push aufs Smartphone läuft normalerweise über Dienste von Apple oder Google; [Local Push](https://companion.home-assistant.io/docs/notifications/notificat
+- **Frigate ersetzt wiederkehrende Cloud-Kamera-Gebühren durch einmalige Hardwarekosten (Host, optionaler Beschleuniger, Speicher).** Ob das günstiger ist, hängt von Ihrer Hardware, dem Stromverbrauch und dem ersetzten Cloud-Tarif ab.
+- **Datenschutz:** Die Erkennung läuft weiterhin lokal; an Frigate+ gehen nur Bilder, die Sie selbst einsenden. Neue Basismodelle erscheinen zweimal pro Jahr.
+- **Gewerbliche Nutzung:** Eigene Standorte sind abgedeckt; wer Frigate+-Modelle als Dienstleistung für andere anbietet, braucht eine kommerzielle Lizenz.
+- Nein. Die Frigate-Dokumentation empfiehlt Google Coral für Neuinstallationen nicht mehr, außer für sehr stromsparende Setups. Übliche Alternativen sind eine Intel-iGPU mit dem OpenVINO-Detektor, ein Hailo-8-Modul oder eine NVIDIA-GPU. Reine CPU-Erkennung wird nicht empfohlen. Frigate+ will das älter
+- Erkennung, Aufnahme und Ansicht im Heimnetz funktionieren ohne Internet. Push-Nachrichten aufs Smartphone brauchen meist Internet, außer Sie nutzen zu Hause Local Push von Home Assistant; Fernzugriff braucht eine Verbindung.
+- Die Frigate-Dokumentation empfiehlt kabelgebundene PoE-Kameras, der Entwickler nennt Dahua und Hikvision, mit H.264-Streams und separatem Substream für die Erkennung. Größere Sensoren helfen mehr als zusätzliche Auflösung; WLAN-Kameras meidet man besser.
+- Ja. Frigate ist Open-Source-Software unter der MIT-Lizenz, ohne Gebühr pro Kamera und ohne Abo. Nur der optionale Modelldienst Frigate+ kostet 50 $ pro Jahr; die Hardware zahlen Sie selbst.
+- Auf welchen Systemen läuft Frigate?
+- Frigate läuft als Docker-Container oder Home-Assistant-App. Windows wird nicht offiziell unterstützt; auf Macs ab M1 empfiehlt die Dokumentation die Container-Laufzeit lighter.
+- Gibt es Frigate auf Deutsch?
+- Ja. Die Weboberfläche von Frigate hat eine deutsche Community-Übersetzung. Die Dokumentation ist überwiegend englisch.
+- Erkennt Frigate Gesichter und Kennzeichen?
+- Ja. Beides ist seit Version 0.16 integriert und läuft lokal, mit oder ohne Frigate+. Gesichts- und Kennzeichendaten sind personenbezogene Daten; prüfen Sie die bei Ihnen geltenden Regeln.
+- Nein. Die Frigate-Dokumentation empfiehlt Google Coral für Neuinstallationen nicht mehr, außer für sehr stromsparende Setups. Übliche Alternativen sind eine Intel-iGPU mit dem OpenVINO-Detektor, ein Hailo-8-Modul oder eine NVIDIA-GPU. Reine CPU-Erkennung wird nicht empfohlen. Frigate+ will das älter
+- Erkennung, Aufnahme und Ansicht im Heimnetz funktionieren ohne Internet. Push-Nachrichten aufs Smartphone brauchen meist Internet, außer Sie nutzen zu Hause Local Push von Home Assistant; Fernzugriff braucht eine Verbindung.
+- Frigate funktioniert mit Kameras, die einen RTSP-Stream bereitstellen, was die meisten IP- und PoE-Kameras abdeckt. Kabelgebundene PoE-Kameras liefern die zuverlässigsten Streams für kontinuierliche Erkennung.
+- Nein. Frigate ist quelloffen und läuft auf Ihrer Hardware ohne Abonnement. Sie zahlen einmalige Kosten für einen Erkennungs-Beschleuniger und Speicher statt wiederkehrender Cloud-Gebühren.
+- Frigate ist kostenlose, quelloffene Netzwerk-Videorekorder-Software, die KI-Objekt- und Personenerkennung lokal auf RTSP-Kamerastreams ausführt und sich in Home Assistant integriert. Sie speichert Clips auf Ihrem eigenen Speicher, ohne Cloud.
+- Frigate ist kostenlos. Der optionale Modelldienst Frigate+ kostet 50 $ pro Jahr. Die eigentlichen Kosten entstehen bei der Hardware: Host, bei Bedarf ein Detektor und Speicher.
+- Die Frigate-Dokumentation empfiehlt kabelgebundene PoE-Kameras, der Entwickler nennt Dahua und Hikvision, mit H.264-Streams und separatem Substream für die Erkennung. Größere Sensoren helfen mehr als zusätzliche Auflösung; WLAN-Kameras meidet man besser.
+- Ja. Frigate ist Open-Source-Software unter der MIT-Lizenz, ohne Gebühr pro Kamera und ohne Abo. Nur der optionale Modelldienst Frigate+ kostet 50 $ pro Jahr; die Hardware zahlen Sie selbst.
+- Auf welchen Systemen läuft Frigate?
+- Frigate läuft als Docker-Container oder Home-Assistant-App. Windows wird nicht offiziell unterstützt; auf Macs ab M1 empfiehlt die Dokumentation die Container-Laufzeit lighter.
+- Gibt es Frigate auf Deutsch?
+- Ja. Die Weboberfläche von Frigate hat eine deutsche Community-Übersetzung. Die Dokumentation ist überwiegend englisch.
+- Erkennt Frigate Gesichter und Kennzeichen?
+- Ja. Beides ist seit Version 0.16 integriert und läuft lokal, mit oder ohne Frigate+. Gesichts- und Kennzeichendaten sind personenbezogene Daten; prüfen Sie die bei Ihnen geltenden Regeln.
+- **Las cámaras en la nube suben tus grabaciones a un fabricante y a menudo bloquean la detección con IA y el historial de vídeo tras una suscripción.** Eso significa que tu vídeo del hogar vive en los servidores de otro y algunas funciones pueden dejar de estar disponibles si cancelas.
+- **Frigate ingiere los streams de cámara, ejecuta detección con IA en local para identificar personas, vehículos y objetos, y puede conservar solo los clips que importan.** Expone eventos y capturas a Home Assistant.
+- Primero se ejecuta una detección de movimiento ligera y la detección de objetos revisa solo las zonas con movimiento; también puedes grabar las 24 horas.
+- El reconocimiento facial y de matrículas viene integrado desde la 0.16 y funciona en local; la búsqueda semántica requiere al menos 8 GB de RAM y una CPU con AVX y AVX2. Los datos faciales son sensibles: revisa la ley antes de usarlos.
+- La interfaz web está disponible en español (traducción comunitaria) y los eventos también pueden enviarse por MQTT a openHAB, Node-RED u otros sistemas.
+- Frigate tiene licencia MIT ([licencia](https://github.com/blakeblackshear/frigate/blob/dev/LICENSE)). La [versión 0.18.4](https://github.com/blakeblackshear/frigate/releases/tag/v0.18.4) del 6 de diciembre de 2026 corrige una omisión crítica de autenticación que afecta a la 0.17.0 y posteriores: act
+- Arquitectura de cámara con IA local: un stream RTSP va a Frigate, que ejecuta la detección con IA en una iGPU de Intel, un módulo Hailo o una GPU, guarda clips en local y avisa a Home Assistant.
+- **iGPU o NPU de Intel (OpenVINO):** funciona en CPU Intel de 6.ª generación o posterior; según la documentación, un mini PC N100 puede con varias cámaras 1080p de actividad baja o media sin acelerador adicional.
+- **GPU AMD o Apple Silicon:** también se admiten ROCm en GPU AMD y el Neural Engine de los Mac con M1 o posterior ([hardware recomendado](https://docs.frigate.video/frigate/hardware/)).
+- **Sistema operativo:** Frigate funciona como contenedor Docker o como App de Home Assistant; Windows no tiene soporte oficial.
+- **Usa cámaras PoE cableadas con un flujo RTSP H.264 más un subflujo de baja resolución; en la [documentación de Frigate](https://docs.frigate.video/frigate/hardware/) el responsable del proyecto recomienda Dahua y Hikvision.** Un sensor más grande importa más que una resolución mayor, sobre todo de 
+- **Evita las cámaras Wi-Fi:** sus flujos son menos fiables para la detección continua.
+- Ejecuta Frigate como App de Home Assistant (antes complemento) o contenedor Docker y apúntalo a los streams RTSP de tus cámaras.
+- Configura un broker MQTT, activa MQTT en Frigate e instala la integración de Frigate mediante HACS.
+- Usa las entidades de cámara y detección en automatizaciones y paneles.
+- Configuración de Frigate en cuatro pasos: ejecuta Frigate, configura el detector con zonas, prepara MQTT y la integración de Home Assistant y automatiza alertas y paneles.
+- **Usa los eventos de detección de Frigate para enviar desde Home Assistant notificaciones con captura y disparar automatizaciones.** Las notificaciones push al móvil suelen pasar por servicios de Apple o Google; [Local Push](https://companion.home-assistant.io/docs/notifications/notification-local) 
+- **Frigate sustituye las cuotas recurrentes de las cámaras en la nube por un coste de hardware único (equipo, acelerador opcional y almacenamiento).** Que salga más barato depende de tu hardware, del consumo eléctrico y del plan en la nube que sustituyas.
+- **Privacidad:** la detección sigue siendo local; a Frigate+ solo se envían las imágenes que tú decidas subir, y los modelos base nuevos se publican dos veces al año.
+- **Uso comercial:** tus propios locales están cubiertos; ofrecer modelos de Frigate+ como servicio a terceros requiere una licencia comercial.
+- No. La documentación de Frigate ya no recomienda Google Coral para instalaciones nuevas, salvo para montajes de muy bajo consumo. Una iGPU de Intel con el detector OpenVINO, un módulo Hailo-8 o una GPU NVIDIA son las alternativas habituales. La detección solo con CPU no se recomienda. Frigate+ prevé
+- La detección, la grabación y la visualización en tu red local siguen funcionando sin internet. Las notificaciones push al móvil suelen necesitar internet salvo que uses Local Push de Home Assistant en casa, y el acceso remoto requiere conexión.
+- La documentación de Frigate recomienda cámaras PoE cableadas y su responsable cita Dahua y Hikvision, con flujos H.264 y un subflujo aparte para la detección. Un sensor más grande ayuda más que más resolución, y conviene evitar las cámaras Wi-Fi.
+- Sí. Frigate es software de código abierto con licencia MIT, sin cuotas por cámara ni suscripción. Solo cuesta dinero el servicio opcional de modelos Frigate+, 50 $ al año, y el hardware lo pones tú.
+- ¿En qué sistemas funciona Frigate?
+- Frigate funciona como contenedor Docker o como App de Home Assistant. Windows no tiene soporte oficial; en Mac con M1 o posterior la documentación recomienda el entorno de contenedores lighter.
+- ¿Frigate está en español?
+- Sí. La interfaz web de Frigate tiene una traducción comunitaria al español. La documentación está principalmente en inglés.
+- ¿Frigate reconoce caras y matrículas?
+- Sí. Ambas funciones vienen integradas desde la versión 0.16 y se ejecutan en local, con o sin Frigate+. Son datos personales: revisa las normas que se aplican donde vives.
+- No. La documentación de Frigate ya no recomienda Google Coral para instalaciones nuevas, salvo para montajes de muy bajo consumo. Una iGPU de Intel con el detector OpenVINO, un módulo Hailo-8 o una GPU NVIDIA son las alternativas habituales. La detección solo con CPU no se recomienda. Frigate+ prevé
+- La detección, la grabación y la visualización en tu red local siguen funcionando sin internet. Las notificaciones push al móvil suelen necesitar internet salvo que uses Local Push de Home Assistant en casa, y el acceso remoto requiere conexión.
+- Frigate funciona con cámaras que proporcionan un stream RTSP, lo que cubre la mayoría de las cámaras IP y PoE. Las cámaras PoE con cable dan los streams más fiables para la detección continua.
+- No. Frigate es de código abierto y corre en tu hardware sin suscripción. Pagas un coste único por un acelerador de detección y almacenamiento en lugar de cuotas recurrentes en la nube.
+- Frigate es un software de grabación de vídeo en red gratuito y de código abierto que ejecuta detección de objetos y personas con IA en local sobre flujos RTSP y se integra con Home Assistant. Guarda los clips en tu propio almacenamiento, sin nube.
+- Frigate es gratuito. El servicio opcional de modelos Frigate+ cuesta 50 $ al año. El coste real es el hardware: un equipo, un detector si hace falta y almacenamiento.
+- La documentación de Frigate recomienda cámaras PoE cableadas y su responsable cita Dahua y Hikvision, con flujos H.264 y un subflujo aparte para la detección. Un sensor más grande ayuda más que más resolución, y conviene evitar las cámaras Wi-Fi.
+- Sí. Frigate es software de código abierto con licencia MIT, sin cuotas por cámara ni suscripción. Solo cuesta dinero el servicio opcional de modelos Frigate+, 50 $ al año, y el hardware lo pones tú.
+- ¿En qué sistemas funciona Frigate?
+- Frigate funciona como contenedor Docker o como App de Home Assistant. Windows no tiene soporte oficial; en Mac con M1 o posterior la documentación recomienda el entorno de contenedores lighter.
+- ¿Frigate está en español?
+- Sí. La interfaz web de Frigate tiene una traducción comunitaria al español. La documentación está principalmente en inglés.
+- ¿Frigate reconoce caras y matrículas?
+- Sí. Ambas funciones vienen integradas desde la versión 0.16 y se ejecutan en local, con o sin Frigate+. Son datos personales: revisa las normas que se aplican donde vives.
+- **클라우드 카메라는 영상을 제조사에 업로드하고 종종 AI 감지와 비디오 기록을 구독 뒤에 잠급니다.** 이는 가정 비디오가 다른 사람의 서버에 저장되며 구독을 취소하면 일부 기능이 중지될 수 있다는 것을 의미합니다.
+- **Frigate는 카메라 스트림을 받아 로컬에서 AI 감지로 사람, 차량, 물체를 식별하며, 중요한 클립만 보관할 수도 있습니다.** 이벤트와 스냅샷은 Home Assistant에 제공됩니다.
+- 먼저 가벼운 움직임 감지를 실행하고, 객체 감지는 움직임이 있는 영역만 살펴봅니다. 24시간 상시 녹화도 가능합니다.
+- 얼굴 인식과 번호판 인식은 0.16부터 내장되어 로컬에서 실행됩니다. 시맨틱 검색에는 8 GB 이상의 RAM과 AVX·AVX2를 지원하는 CPU가 필요합니다. 얼굴 정보는 민감하므로 사용 전에 법규를 확인하세요.
+- 웹 인터페이스는 커뮤니티 한국어 번역을 제공하며, 이벤트는 MQTT로 openHAB, Node-RED 등에도 전달할 수 있습니다.
+- Frigate는 MIT 라이선스입니다([라이선스](https://github.com/blakeblackshear/frigate/blob/dev/LICENSE)). 2026년 12월 6일 출시된 [0.18.4](https://github.com/blakeblackshear/frigate/releases/tag/v0.18.4)는 0.17.0 이상에 영향을 주는 심각한 인증 우회 취약점을 수정하므로 이전 설치는 업데이트하세요.
+- 로컬 AI 카메라 구조: RTSP 영상이 Frigate로 전달되고 Intel iGPU, Hailo 모듈 또는 GPU에서 AI 감지를 실행한 뒤 클립을 로컬에 저장하고 Home Assistant에 알립니다.
+- **Intel iGPU 또는 NPU(OpenVINO):** 6세대 이상 Intel CPU에서 작동합니다. 공식 문서에 따르면 N100 미니 PC는 추가 가속기 없이 활동량이 낮거나 중간인 1080p 카메라 여러 대를 처리할 수 있습니다.
+- **AMD GPU 또는 Apple Silicon:** AMD GPU의 ROCm과 M1 이상 Mac의 Neural Engine도 지원합니다([권장 하드웨어](https://docs.frigate.video/frigate/hardware/)).
+- **운영체제:** Frigate는 Docker 컨테이너 또는 Home Assistant App으로 실행됩니다. Windows는 공식 지원되지 않습니다.
+- **H.264 RTSP 스트림과 저해상도 서브스트림을 제공하는 유선 PoE 카메라를 사용하세요. [Frigate 문서](https://docs.frigate.video/frigate/hardware/)에서 관리자는 Dahua와 Hikvision을 권장합니다.** 특히 야간에는 높은 해상도보다 큰 센서가 더 중요합니다.
+- **Wi-Fi 카메라 피하기:** 지속 감지에는 스트림 신뢰성이 떨어집니다.
+- Frigate를 Home Assistant App(이전의 애드온) 또는 Docker 컨테이너로 실행하고 카메라 RTSP 스트림을 지정합니다.
+- MQTT 브로커를 준비해 Frigate에서 MQTT를 활성화한 뒤 HACS로 Frigate 통합을 설치합니다.
+- 카메라 및 감지 엔티티를 자동화와 대시보드에서 사용합니다.
+- 4단계 Frigate 설정: Frigate 실행, 감지기와 구역 구성, MQTT와 Home Assistant 통합 준비, 알림과 대시보드 자동화.
+- **Frigate 감지 이벤트로 Home Assistant에서 스냅샷 알림을 보내고 자동화를 실행할 수 있습니다.** 휴대폰 푸시 알림은 보통 Apple이나 Google 서비스를 거칩니다. [Local Push](https://companion.home-assistant.io/docs/notifications/notification-local)는 이를 피하지만 집 네트워크에 연결된 동안에만 작동합니다.
+- **Frigate는 반복적인 클라우드 카메라 비용을 일회성 하드웨어 비용(호스트, 선택형 가속기, 저장소)으로 바꿉니다.** 더 저렴한지는 하드웨어, 전기 사용량, 대체하는 클라우드 요금제에 따라 다릅니다.
+- **개인정보:** 감지는 계속 로컬에서 실행되며 직접 제출한 이미지만 Frigate+로 전송됩니다. 새 기본 모델은 연 2회 공개됩니다.
+- **업무용:** 본인 사업장은 포함되며, Frigate+ 모델을 타인에게 서비스로 제공하려면 상용 라이선스가 필요합니다.
+- 아니요. Frigate 문서는 전력 소모가 매우 낮은 구성을 제외하고 신규 설치에 Google Coral을 더 이상 권장하지 않습니다. 일반적인 대안은 OpenVINO 감지기를 쓰는 Intel iGPU, Hailo-8 모듈, NVIDIA GPU입니다. CPU만으로 하는 감지는 권장되지 않습니다. Frigate+는 2027년에 구형 mobiledet 모델을 제거할 예정이므로 Coral 사용자는 yolov9 edgetpu 변형을 요청하세요.
+- 감지, 녹화, 집 네트워크에서의 시청은 인터넷 없이도 작동합니다. 휴대폰 푸시 알림은 집에서 Home Assistant Local Push를 쓰는 경우가 아니면 보통 인터넷이 필요하며, 원격 시청에도 연결이 필요합니다.
+- Frigate 문서는 유선 PoE 카메라를 권장하며 관리자는 Dahua와 Hikvision을 꼽습니다. H.264 스트림과 감지용 별도 서브스트림이 필요합니다. 추가 해상도보다 큰 센서가 더 도움이 되며 Wi-Fi 카메라는 피하는 것이 좋습니다.
+- 네. MIT 라이선스의 오픈소스 소프트웨어로, 카메라별 요금이나 구독료가 없습니다. 선택형 모델 서비스 Frigate+만 연 $50이며 하드웨어는 직접 준비해야 합니다.
+- Docker 컨테이너 또는 Home Assistant App으로 실행됩니다. Windows는 공식 지원되지 않으며, M1 이상 Mac에서는 문서가 lighter 컨테이너 런타임을 권장합니다.
+- 네. 웹 인터페이스에 커뮤니티 한국어 번역이 있습니다. 공식 문서는 주로 영어입니다.
+- 네. 두 기능 모두 0.16 버전부터 내장되어 Frigate+ 여부와 관계없이 로컬에서 실행됩니다. 개인정보에 해당하므로 거주 지역의 규정을 확인하세요.
+- 아니요. Frigate 문서는 전력 소모가 매우 낮은 구성을 제외하고 신규 설치에 Google Coral을 더 이상 권장하지 않습니다. 일반적인 대안은 OpenVINO 감지기를 쓰는 Intel iGPU, Hailo-8 모듈, NVIDIA GPU입니다. CPU만으로 하는 감지는 권장되지 않습니다. Frigate+는 2027년에 구형 mobiledet 모델을 제거할 예정이므로 Coral 사용자는 yolov9 edgetpu 변형을 요청하세요.
+- 감지, 녹화, 집 네트워크에서의 시청은 인터넷 없이도 작동합니다. 휴대폰 푸시 알림은 집에서 Home Assistant Local Push를 쓰는 경우가 아니면 보통 인터넷이 필요하며, 원격 시청에도 연결이 필요합니다.
+- RTSP 스트림을 제공하는 카메라와 작동하며 대부분의 IP 및 PoE 카메라가 해당됩니다. 유선 PoE 카메라가 지속적인 감지를 위해 가장 신뢰할 수 있는 스트림을 제공합니다.
+- 아니오. Frigate는 오픈 소스이며 구독 없이 하드웨어에서 실행됩니다. 반복적인 클라우드 비용 대신 감지 가속기와 스토리지에 일회성 비용을 지불합니다.
+- Frigate는 무료 오픈소스 네트워크 비디오 레코더 소프트웨어로, RTSP 카메라 스트림에서 로컬로 AI 객체 및 사람 감지를 실행하고 Home Assistant와 통합됩니다. 클립은 클라우드 없이 사용자의 저장소에 기록됩니다.
+- Frigate는 무료입니다. 선택 사항인 모델 서비스 Frigate+는 연 $50입니다. 실제 비용은 하드웨어로, 호스트와 필요 시 감지기, 저장소입니다.
+- Frigate 문서는 유선 PoE 카메라를 권장하며 관리자는 Dahua와 Hikvision을 꼽습니다. H.264 스트림과 감지용 별도 서브스트림이 필요합니다. 추가 해상도보다 큰 센서가 더 도움이 되며 Wi-Fi 카메라는 피하는 것이 좋습니다.
+- 네. MIT 라이선스의 오픈소스 소프트웨어로, 카메라별 요금이나 구독료가 없습니다. 선택형 모델 서비스 Frigate+만 연 $50이며 하드웨어는 직접 준비해야 합니다.
+- Docker 컨테이너 또는 Home Assistant App으로 실행됩니다. Windows는 공식 지원되지 않으며, M1 이상 Mac에서는 문서가 lighter 컨테이너 런타임을 권장합니다.
+- 네. 웹 인터페이스에 커뮤니티 한국어 번역이 있습니다. 공식 문서는 주로 영어입니다.
+- 네. 두 기능 모두 0.16 버전부터 내장되어 Frigate+ 여부와 관계없이 로컬에서 실행됩니다. 개인정보에 해당하므로 거주 지역의 규정을 확인하세요.
+- **Les caméras cloud téléversent vos images vers un fabricant et verrouillent souvent la détection IA et l\'historique vidéo derrière un abonnement.** Cela signifie que votre vidéo domestique vit sur les serveurs d\'un tiers et que certaines fonctions peuvent cesser si vous résiliez.
+- **Frigate ingère les flux de caméra, exécute la détection IA en local pour identifier personnes, véhicules et objets, et peut ne conserver que les clips pertinents.** Il expose les événements et les captures à Home Assistant.
+- Une détection de mouvement légère s\'exécute d\'abord, puis la détection d\'objets n\'examine que les zones en mouvement ; l\'enregistrement 24 h/24 est aussi possible.
+- La reconnaissance faciale et de plaques est intégrée depuis la 0.16 et fonctionne en local ; la recherche sémantique demande au moins 8 Go de RAM et un CPU avec AVX et AVX2. Les données faciales sont sensibles : vérifiez la loi avant de les utiliser.
+- L\'interface web existe en français (traduction communautaire) et les événements peuvent aussi alimenter openHAB, Node-RED ou d\'autres systèmes via MQTT.
+- Frigate est sous licence MIT ([licence](https://github.com/blakeblackshear/frigate/blob/dev/LICENSE)). La [version 0.18.4](https://github.com/blakeblackshear/frigate/releases/tag/v0.18.4) du 6 décembre 2026 corrige un contournement critique de l\'authentification affectant la 0.17.0 et les suivantes
+- Architecture de caméra IA locale : un flux RTSP va vers Frigate, qui exécute la détection IA sur un iGPU Intel, un module Hailo ou un GPU, enregistre les clips en local et alerte Home Assistant.
+- **iGPU ou NPU Intel (OpenVINO) :** fonctionne sur les CPU Intel de 6e génération ou plus récents ; selon la documentation, un mini PC N100 gère plusieurs caméras 1080p à activité faible ou moyenne sans accélérateur supplémentaire.
+- **GPU AMD ou Apple Silicon :** ROCm sur les GPU AMD et le Neural Engine des Mac M1 ou plus récents sont aussi pris en charge ([matériel recommandé](https://docs.frigate.video/frigate/hardware/)).
+- **Système d\'exploitation :** Frigate fonctionne en conteneur Docker ou en App Home Assistant ; Windows n\'est pas officiellement pris en charge.
+- **Utilisez des caméras PoE filaires avec un flux RTSP H.264 et un sous-flux basse résolution ; dans la [documentation de Frigate](https://docs.frigate.video/frigate/hardware/), le mainteneur recommande Dahua et Hikvision.** Un grand capteur compte davantage qu\'une résolution plus élevée, surtout la
+- **Évitez les caméras Wi-Fi :** leurs flux sont moins fiables pour une détection continue.
+- Exécutez Frigate en App Home Assistant (ex-module complémentaire) ou en conteneur Docker et pointez-le vers les flux RTSP de vos caméras.
+- Mettez en place un broker MQTT, activez MQTT dans Frigate, puis installez l\'intégration Frigate via HACS.
+- Utilisez les entités de caméra et de détection dans vos automatisations et tableaux de bord.
+- Configuration de Frigate en quatre étapes : lancer Frigate, configurer le détecteur et les zones, mettre en place MQTT et l\'intégration Home Assistant, puis automatiser alertes et tableaux de bord.
+- **Utilisez les événements de détection de Frigate pour envoyer depuis Home Assistant des notifications avec capture et déclencher des automatisations.** Les notifications push sur téléphone passent normalement par les services d\'Apple ou de Google ; [Local Push](https://companion.home-assistant.io/
+- **Frigate remplace les frais récurrents des caméras cloud par un coût matériel unique (hôte, accélérateur facultatif, stockage).** Que ce soit moins cher dépend de votre matériel, de la consommation électrique et de l\'abonnement cloud remplacé.
+- **Confidentialité :** la détection reste locale ; seules les images que vous choisissez d\'envoyer vont à Frigate+, et de nouveaux modèles de base sont publiés deux fois par an.
+- **Usage professionnel :** vos propres sites sont couverts ; proposer des modèles Frigate+ comme service à des tiers nécessite une licence commerciale.
+- Non. La documentation de Frigate ne recommande plus Google Coral pour les nouvelles installations, sauf pour les montages à très faible consommation. Un iGPU Intel avec le détecteur OpenVINO, un module Hailo-8 ou un GPU NVIDIA sont les alternatives courantes. La détection par CPU seul n\'est pas rec
+- La détection, l\'enregistrement et la consultation sur votre réseau local fonctionnent sans internet. Les notifications push sur téléphone nécessitent généralement internet, sauf avec Local Push de Home Assistant à domicile, et l\'accès à distance exige une connexion.
+- La documentation de Frigate recommande des caméras PoE filaires et son mainteneur cite Dahua et Hikvision, avec des flux H.264 et un sous-flux distinct pour la détection. Un grand capteur aide plus qu\'une résolution supplémentaire, et mieux vaut éviter les caméras Wi-Fi.
+- Oui. Frigate est un logiciel open source sous licence MIT, sans frais par caméra ni abonnement. Seul le service de modèles facultatif Frigate+ est payant, à 50 $ par an, et le matériel reste à votre charge.
+- Sur quels systèmes fonctionne Frigate ?
+- Frigate fonctionne en conteneur Docker ou en App Home Assistant. Windows n\'est pas officiellement pris en charge ; sur les Mac M1 ou plus récents, la documentation recommande l\'environnement de conteneurs lighter.
+- Frigate existe-t-il en français ?
+- Oui. L\'interface web de Frigate dispose d\'une traduction communautaire en français. La documentation est principalement en anglais.
+- Frigate reconnaît-il les visages et les plaques ?
+- Oui. Les deux sont intégrés depuis la version 0.16 et fonctionnent en local, avec ou sans Frigate+. Il s\'agit de données personnelles : vérifiez les règles applicables chez vous.
+- Non. La documentation de Frigate ne recommande plus Google Coral pour les nouvelles installations, sauf pour les montages à très faible consommation. Un iGPU Intel avec le détecteur OpenVINO, un module Hailo-8 ou un GPU NVIDIA sont les alternatives courantes. La détection par CPU seul n\'est pas rec
+- La détection, l\'enregistrement et la consultation sur votre réseau local fonctionnent sans internet. Les notifications push sur téléphone nécessitent généralement internet, sauf avec Local Push de Home Assistant à domicile, et l\'accès à distance exige une connexion.
+- Frigate fonctionne avec les caméras fournissant un flux RTSP, ce qui couvre la plupart des caméras IP et PoE. Les caméras PoE filaires donnent les flux les plus fiables pour une détection continue.
+- Non. Frigate est open source et tourne sur votre matériel sans abonnement. Vous payez un coût unique pour un accélérateur de détection et du stockage au lieu de frais cloud récurrents.
+- Frigate est un logiciel d\'enregistreur vidéo réseau gratuit et open source qui exécute la détection d\'objets et de personnes par IA en local sur des flux RTSP et s\'intègre à Home Assistant. Il enregistre les clips sur votre propre stockage, sans cloud.
+- Frigate est gratuit. Le service de modèles optionnel Frigate+ coûte 50 $ par an. Le vrai coût est le matériel : un hôte, un détecteur si nécessaire et du stockage.
+- La documentation de Frigate recommande des caméras PoE filaires et son mainteneur cite Dahua et Hikvision, avec des flux H.264 et un sous-flux distinct pour la détection. Un grand capteur aide plus qu\'une résolution supplémentaire, et mieux vaut éviter les caméras Wi-Fi.
+- Oui. Frigate est un logiciel open source sous licence MIT, sans frais par caméra ni abonnement. Seul le service de modèles facultatif Frigate+ est payant, à 50 $ par an, et le matériel reste à votre charge.
+- Sur quels systèmes fonctionne Frigate ?
+- Frigate fonctionne en conteneur Docker ou en App Home Assistant. Windows n\'est pas officiellement pris en charge ; sur les Mac M1 ou plus récents, la documentation recommande l\'environnement de conteneurs lighter.
+- Frigate existe-t-il en français ?
+- Oui. L\'interface web de Frigate dispose d\'une traduction communautaire en français. La documentation est principalement en anglais.
+- Frigate reconnaît-il les visages et les plaques ?
+- Oui. Les deux sont intégrés depuis la version 0.16 et fonctionnent en local, avec ou sans Frigate+. Il s\'agit de données personnelles : vérifiez les règles applicables chez vous.
+- **クラウドカメラはあなたの映像をメーカーにアップロードし、AI検出や映像履歴をしばしばサブスクの背後に閉じ込めます。** つまり、あなたの家の映像は他者のサーバー上にあり、解約すると一部の機能が使えなくなることがあります。
+- **Frigate はカメラの映像を取り込み、ローカルでAI検出を実行して人物・車両・物体を識別し、必要なクリップだけを残すこともできます。** イベントとスナップショットは Home Assistant に公開されます。
+- まず軽量な動き検出を行い、物体検出は動きのあった領域だけを調べます。24時間の常時録画も可能です。
+- 顔認識とナンバープレート認識は0.16以降に内蔵され、ローカルで動きます。セマンティック検索には8 GB以上のRAMとAVX・AVX2対応CPUが必要です。顔データは慎重に扱うべき情報なので、利用前に法律を確認してください。
+- Web画面には有志による日本語翻訳があり、イベントはMQTTで openHAB や Node-RED などにも渡せます。
+- Frigate はMITライセンスです（[ライセンス](https://github.com/blakeblackshear/frigate/blob/dev/LICENSE)）。2026年12月6日の[0.18.4](https://github.com/blakeblackshear/frigate/releases/tag/v0.18.4)は、0.17.0以降に影響する重大な認証回避の脆弱性を修正しているため、古い環境は更新してください。
+- ローカルAIカメラの構成：RTSP映像が Frigate に送られ、Intel iGPU・Hailo モジュール・GPU でAI検出を行い、クリップをローカル保存して Home Assistant に通知します。
+- **Intel iGPU または NPU（OpenVINO）：** 第6世代以降の Intel CPU で動作します。公式ドキュメントによると、N100のミニPCは追加アクセラレーターなしで、動きが少〜中程度の1080pカメラ数台を処理できます。
+- **AMD GPU または Apple Silicon：** AMD GPU の ROCm と、M1以降の Mac の Neural Engine にも対応します（[推奨ハードウェア](https://docs.frigate.video/frigate/hardware/)）。
+- **対応OS：** Frigate は Docker コンテナまたは Home Assistant の App として動きます。Windows は公式にはサポートされていません。
+- **H.264 の RTSP ストリームと低解像度のサブストリームを出せる有線PoEカメラを使ってください。[Frigate のドキュメント](https://docs.frigate.video/frigate/hardware/)では、開発者が Dahua と Hikvision を推奨しています。** 特に夜間は、高解像度よりも大きなセンサーが重要です。
+- **Wi-Fi カメラは避ける：** 継続検出にはストリームの信頼性が劣ります。
+- Frigate を Home Assistant の App（旧アドオン）または Docker コンテナとして動かし、カメラの RTSP ストリームを指定します。
+- MQTTブローカーを用意して Frigate で MQTT を有効にし、HACS から Frigate 統合をインストールします。
+- カメラと検出のエンティティを自動化やダッシュボードで使います。
+- Frigate の4ステップ設定：Frigate を起動し、検出器とゾーンを設定し、MQTT と Home Assistant 統合を用意して、通知やダッシュボードを自動化します。
+- **Frigate の検出イベントを使い、Home Assistant からスナップショット付きの通知を送り、自動化を実行できます。** スマートフォンのプッシュ通知は通常 Apple や Google のサービスを経由します。[Local Push](https://companion.home-assistant.io/docs/notifications/notification-local)なら避けられますが、自宅ネットワークに接続している間に限られます。
+- **Frigate はクラウドカメラの継続料金を、一度きりのハードウェア費用（ホスト、任意のアクセラレーター、ストレージ）に置き換えます。** 安くなるかどうかは、機器、電気代、置き換えるクラウドプランによります。
+- **プライバシー：** 検出は引き続きローカルで行われ、Frigate+ に送られるのは自分で提出した画像だけです。新しいベースモデルは年2回公開されます。
+- **業務利用：** 自社の拠点は対象内です。Frigate+ のモデルを他者向けサービスとして提供するには商用ライセンスが必要です。
+- いいえ。Frigate のドキュメントは、消費電力が非常に低い構成を除き、新規インストールでの Google Coral を推奨しなくなりました。一般的な代替は、OpenVINO 検出器を使う Intel iGPU、Hailo-8 モジュール、NVIDIA GPU です。CPUのみでの検出は推奨されません。Frigate+ は旧モデル mobiledet を2027年に削除する予定のため、Coral 利用者は yolov9 の edgetpu 版を依頼してください。
+- 検出、録画、自宅ネットワーク内での視聴はインターネットなしでも動きます。スマートフォンへのプッシュ通知は、自宅で Home Assistant の Local Push を使う場合を除き通常インターネットが必要で、外出先からの視聴にも接続が必要です。
+- Frigate のドキュメントは有線PoEカメラを推奨し、開発者は Dahua と Hikvision を挙げています。H.264 ストリームと検出用の別サブストリームがあるものを選び、解像度よりセンサーの大きさを重視してください。Wi-Fi カメラは避けるのが無難です。
+- はい。MITライセンスのオープンソースソフトで、カメラごとの料金やサブスクはありません。有料なのは任意のモデルサービス Frigate+（年額$50）だけで、ハードウェアは自分で用意します。
+- Docker コンテナまたは Home Assistant の App として動きます。Windows は公式サポート外で、M1以降の Mac ではコンテナ実行環境の lighter が推奨されています。
+- はい。Web画面には有志による日本語翻訳があります。公式ドキュメントは主に英語です。
+- Frigate は顔やナンバープレートを認識できますか？
+- はい。どちらもバージョン0.16以降に内蔵され、Frigate+ の有無にかかわらずローカルで動きます。個人情報にあたるため、お住まいの地域のルールを確認してください。
+- いいえ。Frigate のドキュメントは、消費電力が非常に低い構成を除き、新規インストールでの Google Coral を推奨しなくなりました。一般的な代替は、OpenVINO 検出器を使う Intel iGPU、Hailo-8 モジュール、NVIDIA GPU です。CPUのみでの検出は推奨されません。Frigate+ は旧モデル mobiledet を2027年に削除する予定のため、Coral 利用者は yolov9 の edgetpu 版を依頼してください。
+- 検出、録画、自宅ネットワーク内での視聴はインターネットなしでも動きます。スマートフォンへのプッシュ通知は、自宅で Home Assistant の Local Push を使う場合を除き通常インターネットが必要で、外出先からの視聴にも接続が必要です。
+- Frigate は RTSP ストリームを提供するカメラで動き、これは大半の IP・PoE カメラを網羅します。有線 PoE カメラが継続的な検出に最も信頼できるストリームを提供します。
+- いいえ。Frigate はオープンソースで、サブスクなしであなたのハードウェアで動きます。継続的なクラウド料金の代わりに、検出アクセラレーターとストレージに一度きりの費用を払います。
+- Frigate は無料のオープンソース ネットワークビデオレコーダーで、RTSP カメラのストリームに対してローカルでAIの物体・人物検出を行い、Home Assistant と統合します。クリップはクラウドを使わず、ご自身のストレージに保存されます。
+- Frigate は無料です。オプションのモデルサービス Frigate+ は年額$50です。実際の費用はハードウェアで、ホスト、必要に応じた検出器、ストレージが対象です。
+- Frigate のドキュメントは有線PoEカメラを推奨し、開発者は Dahua と Hikvision を挙げています。H.264 ストリームと検出用の別サブストリームがあるものを選び、解像度よりセンサーの大きさを重視してください。Wi-Fi カメラは避けるのが無難です。
+- はい。MITライセンスのオープンソースソフトで、カメラごとの料金やサブスクはありません。有料なのは任意のモデルサービス Frigate+（年額$50）だけで、ハードウェアは自分で用意します。
+- Docker コンテナまたは Home Assistant の App として動きます。Windows は公式サポート外で、M1以降の Mac ではコンテナ実行環境の lighter が推奨されています。
+- はい。Web画面には有志による日本語翻訳があります。公式ドキュメントは主に英語です。
+- Frigate は顔やナンバープレートを認識できますか？
+- はい。どちらもバージョン0.16以降に内蔵され、Frigate+ の有無にかかわらずローカルで動きます。個人情報にあたるため、お住まいの地域のルールを確認してください。
+- **Câmeras na nuvem enviam suas gravações a um fabricante e muitas vezes bloqueiam a detecção com IA e o histórico de vídeo atrás de uma assinatura.** Isso significa que o vídeo do seu lar vive nos servidores de outra pessoa e alguns recursos podem parar se você cancelar.
+- **O Frigate recebe os streams das câmeras, executa detecção com IA localmente para identificar pessoas, veículos e objetos, e pode manter apenas os clipes que importam.** Ele expõe eventos e capturas ao Home Assistant.
+- Primeiro roda uma detecção de movimento leve, e a detecção de objetos analisa só as áreas com movimento; também dá para gravar 24 horas por dia.
+- O reconhecimento facial e de placas é integrado desde a 0.16 e roda localmente; a busca semântica exige pelo menos 8 GB de RAM e uma CPU com AVX e AVX2. Dados faciais são sensíveis: consulte a lei antes de usar.
+- A interface web tem tradução da comunidade para o português do Brasil, e os eventos também podem ir por MQTT para openHAB, Node-RED ou outros sistemas.
+- O Frigate usa a licença MIT ([licença](https://github.com/blakeblackshear/frigate/blob/dev/LICENSE)). A [versão 0.18.4](https://github.com/blakeblackshear/frigate/releases/tag/v0.18.4), de 6 de dezembro de 2026, corrige uma falha crítica de desvio de autenticação que afeta a 0.17.0 e posteriores: at
+- Arquitetura de câmera com IA local: um stream RTSP vai para o Frigate, que executa a detecção em uma iGPU Intel, módulo Hailo ou GPU, salva clipes localmente e envia alertas ao Home Assistant.
+- **iGPU ou NPU Intel (OpenVINO):** funciona em CPUs Intel de 6ª geração ou mais novas; segundo a documentação, um mini PC N100 dá conta de várias câmeras 1080p com atividade baixa ou média sem acelerador extra.
+- **GPU AMD ou Apple Silicon:** ROCm em GPUs AMD e o Neural Engine de Macs com M1 ou mais novos também são suportados ([hardware recomendado](https://docs.frigate.video/frigate/hardware/)).
+- **Sistema operacional:** o Frigate roda como contêiner Docker ou App do Home Assistant; o Windows não tem suporte oficial.
+- **Use câmeras PoE com fio que ofereçam um stream RTSP H.264 e um substream de baixa resolução; na [documentação do Frigate](https://docs.frigate.video/frigate/hardware/), o mantenedor recomenda Dahua e Hikvision.** Um sensor maior importa mais que uma resolução maior, principalmente à noite.
+- **Evite câmeras Wi-Fi:** os streams são menos confiáveis para detecção contínua.
+- Execute o Frigate como App do Home Assistant (antes complemento) ou contêiner Docker e aponte-o para os streams RTSP das câmeras.
+- Configure um broker MQTT, ative o MQTT no Frigate e instale a integração do Frigate pelo HACS.
+- Use as entidades de câmera e de detecção em automações e painéis.
+- Configuração do Frigate em quatro passos: execute o Frigate, configure o detector com zonas, prepare o MQTT e a integração do Home Assistant e automatize alertas e painéis.
+- **Use os eventos de detecção do Frigate para enviar, pelo Home Assistant, notificações com captura e disparar automações.** As notificações push no celular normalmente passam por serviços da Apple ou do Google; o [Local Push](https://companion.home-assistant.io/docs/notifications/notification-local)
+- **O Frigate substitui as taxas recorrentes das câmeras na nuvem por um custo de hardware único (host, acelerador opcional e armazenamento).** Se sai mais barato depende do seu hardware, do consumo de energia e do plano na nuvem substituído.
+- **Privacidade:** a detecção continua local; só as imagens que você escolher enviar vão para o Frigate+, e novos modelos base saem duas vezes por ano.
+- **Uso comercial:** os seus próprios locais estão cobertos; oferecer modelos do Frigate+ como serviço a terceiros exige licença comercial.
+- Não. A documentação do Frigate não recomenda mais o Google Coral para instalações novas, exceto para montagens de consumo muito baixo. Uma iGPU Intel com o detector OpenVINO, um módulo Hailo-8 ou uma GPU NVIDIA são as alternativas habituais. A detecção apenas com CPU não é recomendada. O Frigate+ pr
+- A detecção, a gravação e a visualização na rede de casa continuam funcionando sem internet. Notificações push no celular geralmente precisam de internet, a menos que você use o Local Push do Home Assistant em casa, e o acesso remoto exige conexão.
+- A documentação do Frigate recomenda câmeras PoE com fio e o mantenedor cita Dahua e Hikvision, com streams H.264 e um substream separado para detecção. Um sensor maior ajuda mais que resolução extra, e é melhor evitar câmeras Wi-Fi.
+- Sim. O Frigate é um software de código aberto com licença MIT, sem taxa por câmera nem assinatura. Só o serviço opcional de modelos Frigate+ é pago, US$ 50 por ano, e o hardware é por sua conta.
+- Em quais sistemas o Frigate roda?
+- O Frigate roda como contêiner Docker ou App do Home Assistant. O Windows não tem suporte oficial; em Macs com M1 ou mais novos, a documentação recomenda o ambiente de contêineres lighter.
+- O Frigate tem versão em português?
+- Sim. A interface web do Frigate tem tradução da comunidade para o português do Brasil. A documentação é principalmente em inglês.
+- O Frigate reconhece rostos e placas?
+- Sim. Os dois recursos são integrados desde a versão 0.16 e rodam localmente, com ou sem Frigate+. São dados pessoais: consulte as regras válidas onde você mora.
+- Não. A documentação do Frigate não recomenda mais o Google Coral para instalações novas, exceto para montagens de consumo muito baixo. Uma iGPU Intel com o detector OpenVINO, um módulo Hailo-8 ou uma GPU NVIDIA são as alternativas habituais. A detecção apenas com CPU não é recomendada. O Frigate+ pr
+- A detecção, a gravação e a visualização na rede de casa continuam funcionando sem internet. Notificações push no celular geralmente precisam de internet, a menos que você use o Local Push do Home Assistant em casa, e o acesso remoto exige conexão.
+- O Frigate funciona com câmeras que fornecem um stream RTSP, o que cobre a maioria das câmeras IP e PoE. Câmeras PoE com fio dão os streams mais confiáveis para detecção contínua.
+- Não. O Frigate é de código aberto e roda no seu hardware sem assinatura. Você paga um custo único por um acelerador de detecção e armazenamento em vez de taxas recorrentes na nuvem.
+- O Frigate é um software de gravação de vídeo em rede gratuito e de código aberto que executa detecção de objetos e pessoas com IA localmente em streams RTSP e se integra ao Home Assistant. Ele grava os clipes no seu próprio armazenamento, sem nuvem.
+- O Frigate é gratuito. O serviço opcional de modelos Frigate+ custa US$ 50 por ano. O custo real é o hardware: um host, um detector se necessário e armazenamento.
+- A documentação do Frigate recomenda câmeras PoE com fio e o mantenedor cita Dahua e Hikvision, com streams H.264 e um substream separado para detecção. Um sensor maior ajuda mais que resolução extra, e é melhor evitar câmeras Wi-Fi.
+- Sim. O Frigate é um software de código aberto com licença MIT, sem taxa por câmera nem assinatura. Só o serviço opcional de modelos Frigate+ é pago, US$ 50 por ano, e o hardware é por sua conta.
+- Em quais sistemas o Frigate roda?
+- O Frigate roda como contêiner Docker ou App do Home Assistant. O Windows não tem suporte oficial; em Macs com M1 ou mais novos, a documentação recomenda o ambiente de contêineres lighter.
+- O Frigate tem versão em português?
+- Sim. A interface web do Frigate tem tradução da comunidade para o português do Brasil. A documentação é principalmente em inglês.
+- O Frigate reconhece rostos e placas?
+- Sim. Os dois recursos são integrados desde a versão 0.16 e rodam localmente, com ou sem Frigate+. São dados pessoais: consulte as regras válidas onde você mora.
+- **云端摄像头把你的录像上传到厂商，并常常把 AI 检测和视频历史锁在订阅之后。** 这意味着你家的视频存在别人的服务器上，取消订阅后部分功能可能停用。
+- **Frigate 接入摄像头流，在本地运行 AI 检测以识别人、车辆和物体，并可只保留重要的片段。** 它把事件和快照提供给 Home Assistant。
+- 先运行开销很低的移动检测，物体检测只查看有动静的区域；也支持 24 小时连续录像。
+- 人脸识别和车牌识别自 0.16 起内置并在本地运行；语义搜索至少需要 8 GB 内存和支持 AVX、AVX2 的 CPU。人脸数据属于敏感信息，使用前请确认当地法律。
+- 网页界面提供社区翻译的简体中文，事件还可通过 MQTT 传给 openHAB、Node-RED 等系统。
+- Frigate 采用 MIT 许可证（[许可证](https://github.com/blakeblackshear/frigate/blob/dev/LICENSE)）。2026 年 12 月 6 日发布的 [0.18.4](https://github.com/blakeblackshear/frigate/releases/tag/v0.18.4) 修复了影响 0.17.0 及以上版本的严重认证绕过漏洞，请更新旧版本。
+- 本地 AI 摄像头架构：RTSP 画面传给 Frigate，在 Intel 核显、Hailo 模块或 GPU 上运行 AI 检测，片段保存在本地，并向 Home Assistant 发送告警。
+- **Intel 核显或 NPU（OpenVINO）：** 适用于第 6 代及更新的 Intel CPU；官方文档称，N100 迷你主机无需额外加速器即可处理数路活动量低到中等的 1080p 摄像头。
+- **AMD GPU 或 Apple Silicon：** 同样支持 AMD GPU 上的 ROCm 以及 M1 及更新 Mac 的神经网络引擎（[推荐硬件](https://docs.frigate.video/frigate/hardware/)）。
+- **操作系统：** Frigate 以 Docker 容器或 Home Assistant App 方式运行；官方不支持 Windows。
+- **请使用提供 H.264 RTSP 流和低分辨率子码流的有线 PoE 摄像头；[Frigate 文档](https://docs.frigate.video/frigate/hardware/)中，项目维护者推荐大华（Dahua）和海康威视（Hikvision）。** 尤其在夜间，更大的传感器比更高的分辨率更重要。
+- **避免 Wi-Fi 摄像头：** 其码流用于持续检测时可靠性较低。
+- 以 Home Assistant App（原加载项）或 Docker 容器运行 Frigate，并指向摄像头的 RTSP 流。
+- 搭建 MQTT 代理，在 Frigate 中启用 MQTT，然后通过 HACS 安装 Frigate 集成。
+- Frigate 四步配置：运行 Frigate，配置检测器与区域，搭建 MQTT 和 Home Assistant 集成，再自动化告警与仪表盘。
+- **可利用 Frigate 的检测事件，从 Home Assistant 发送带快照的通知并触发自动化。** 手机推送通常经由 Apple 或 Google 的服务；[Local Push](https://companion.home-assistant.io/docs/notifications/notification-local) 可避免这一点，但仅在连接家庭网络时有效。
+- **Frigate 用一次性硬件成本（主机、可选加速器、存储）取代云端摄像头的持续费用。** 是否更省钱取决于你的硬件、用电量以及所替代的云端套餐。
+- **隐私：** 检测仍在本地进行，只有你主动提交的图片会发送到 Frigate+；新的基础模型每年发布两次。
+- **商业使用：** 自有场所在订阅范围内；把 Frigate+ 模型作为服务提供给他人需要商业许可。
+- 不需要。Frigate 文档不再建议新安装使用 Google Coral，功耗极低的方案除外。常见替代方案是搭配 OpenVINO 检测器的 Intel 核显、Hailo-8 模块或 NVIDIA GPU。不建议仅用 CPU 检测。Frigate+ 计划在 2027 年移除旧版 mobiledet 模型，Coral 用户应申请 yolov9 的 edgetpu 版本。
+- 检测、录像和家庭网络内的查看在断网时仍可使用。手机推送通知通常需要互联网（在家使用 Home Assistant 的 Local Push 除外），远程查看也需要联网。
+- Frigate 文档推荐有线 PoE 摄像头，维护者点名大华和海康威视，需有 H.264 码流和单独的检测子码流。更大的传感器比更高的分辨率更有帮助，最好避免 Wi-Fi 摄像头。
+- 是的。Frigate 是采用 MIT 许可证的开源软件，不按摄像头收费，也无需订阅。只有可选的模型服务 Frigate+ 收费，每年 $50，硬件需自备。
+- Frigate 以 Docker 容器或 Home Assistant App 方式运行。官方不支持 Windows；在 M1 及更新的 Mac 上，文档推荐使用 lighter 容器运行环境。
+- 有。Frigate 网页界面提供社区翻译的简体中文，项目还有中文版 README；完整文档以英文为主。
+- 能。两项功能自 0.16 版起内置，无论是否订阅 Frigate+ 都在本地运行。这些属于个人信息，请确认所在地的相关规定。
+- 不需要。Frigate 文档不再建议新安装使用 Google Coral，功耗极低的方案除外。常见替代方案是搭配 OpenVINO 检测器的 Intel 核显、Hailo-8 模块或 NVIDIA GPU。不建议仅用 CPU 检测。Frigate+ 计划在 2027 年移除旧版 mobiledet 模型，Coral 用户应申请 yolov9 的 edgetpu 版本。
+- 检测、录像和家庭网络内的查看在断网时仍可使用。手机推送通知通常需要互联网（在家使用 Home Assistant 的 Local Push 除外），远程查看也需要联网。
+- Frigate 兼容提供 RTSP 流的摄像头，这涵盖了大多数 IP 和 PoE 摄像头。有线 PoE 摄像头为持续检测提供最可靠的流。
+- 没有。Frigate 是开源的，在你的硬件上运行，无订阅。你为检测加速器和存储支付一次性费用，而不是持续的云端费用。
+- Frigate 是免费的开源网络录像机软件，在 RTSP 摄像头流上本地执行 AI 物体与人物检测，并与 Home Assistant 集成。它把录像片段保存在你自己的存储上，无需云端。
+- Frigate 免费。可选的模型服务 Frigate+ 每年 $50。真正的成本是硬件：主机、按需选配的检测器以及存储。
+- Frigate 文档推荐有线 PoE 摄像头，维护者点名大华和海康威视，需有 H.264 码流和单独的检测子码流。更大的传感器比更高的分辨率更有帮助，最好避免 Wi-Fi 摄像头。
+- 是的。Frigate 是采用 MIT 许可证的开源软件，不按摄像头收费，也无需订阅。只有可选的模型服务 Frigate+ 收费，每年 $50，硬件需自备。
+- Frigate 以 Docker 容器或 Home Assistant App 方式运行。官方不支持 Windows；在 M1 及更新的 Mac 上，文档推荐使用 lighter 容器运行环境。
+- 有。Frigate 网页界面提供社区翻译的简体中文，项目还有中文版 README；完整文档以英文为主。
+- 能。两项功能自 0.16 版起内置，无论是否订阅 Frigate+ 都在本地运行。这些属于个人信息，请确认所在地的相关规定。

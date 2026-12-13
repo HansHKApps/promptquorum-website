@@ -1,0 +1,720 @@
+
+## 2026-12-13 (vs origin/main)
+- LM Studio, Jan, and GPT4All are three widely used beginner-friendly desktop apps for running local LLMs in 2026. LM Studio has a built-in Hugging Face model browser and many controls, Jan is open source with a privacy-first design, and GPT4All has a built-in LocalDocs feature but has had no release 
+- **LM Studio wins for power users — built-in model browser, many controls. Jan wins for privacy-conscious users — open source, no telemetry by default. GPT4All has had no release since February 2025, so prefer Jan for a maintained app. All three are free.**
+- Pick LM Studio if you want a built-in Hugging Face model browser and many controls. Pick Jan if you want a clean UI, fully open-source code, and no telemetry by default. Pick GPT4All only if you have an older PC (8 GB RAM, no GPU) and accept that it has had no release since February 2025.
+- LM Studio — model browser and many controls; best for power users
+- Jan — fully open source, no telemetry by default; best for privacy-first users
+- LM Studio has a built-in Hugging Face model browser and many controls — wins for power users.
+- GPT4All may no longer be maintained: no update since 27 May 2025 (latest release v3.10.0, 25 February 2025). Check the [release page](https://github.com/nomic-ai/gpt4all/releases) before relying on it. LM Studio was last updated on 9 December 2026 (0.4.31) and Jan on 23 November 2026 (repository; la
+- Free locally; optional cloud $20 or $100/mo
+- **LM Studio vs GPT4All** — LM Studio searches Hugging Face from its built-in browser and released 0.4.31 on 9 December 2026 ([changelog](https://lmstudio.ai/changelog/lmstudio)). GPT4All is MIT-licensed and lists 16 GB RAM as its minimum (8 GB for 3B-parameter models) in its [system requirements](ht
+- **LM Studio vs Jan** — LM Studio is closed source, although its privacy policy states there is no telemetry; it runs GGUF models and, on Apple Silicon, MLX models. Jan is Apache 2.0, collects analytics only if you opt in and released v0.8.8 on 28 October 2026. Choose Jan when open source matters mor
+- I want a built-in Hugging Face model browser and many controls
+- **LM Studio** — The built-in search pulls from Hugging Face. It runs GGUF models and, on Apple Silicon, MLX models.
+- **Jan** — Suggested models in the app, plus Hugging Face import for others.
+- **GPT4All** — A short featured catalog of popular models, plus manual GGUF files for anything else.
+- You can bring your own GGUF files: LM Studio with the [`lms import` command](https://lmstudio.ai/docs/cli/local-models/import), Jan through its model import, GPT4All through its models folder.
+- **Most users should start with LM Studio.** It has a built-in Hugging Face model browser and many controls. Jan is the pick if open-source code and privacy matter most; GPT4All only if you accept its maintenance status.
+- Maintenance status: GPT4All\'s latest release is v3.10.0 from 25 February 2025 and its repository was last updated on 27 May 2025. It still installs on supported hardware, but newer models may be missing from its built-in catalog and fixes made after v3.10.0 are not in any release. Prefer Jan if you
+- You can install all three side by side; they read the same GGUF format, so you can reuse downloaded models.
+- All three apps are free to install and use locally, at home and at work. Jan and GPT4All are open source (Apache 2.0 and MIT); LM Studio is proprietary. LM Studio also sells optional cloud plans for its Bionic agent: Bionic+ at $20 and Pro at $100 a month ([pricing](https://lmstudio.ai/pricing), lis
+- For most people who want a built-in model browser and regular updates, yes. LM Studio searches Hugging Face in the app and is updated regularly. GPT4All is the better fit only on machines with very little RAM or when you need an MIT-licensed code base.
+- GPT4All has published no release since v3.10.0 on 25 February 2025, and the last push to its main repository was on 27 May 2025 (GitHub). It may no longer be maintained. LM Studio released 0.4.31 on 9 December 2026, and Jan’s repository was last updated on 23 November 2026.
+- LM Studio has more controls and MLX support. Jan is open source (Apache 2.0), has no telemetry by default and also connects to cloud providers and MCP servers. Pick LM Studio for model search and controls, and Jan when open source or privacy defaults matter more.
+- LM Studio and Jan are both current. LM Studio released 0.4.28 on 31 October, 0.4.29 on 25 November, 0.4.30 on 5 December and 0.4.31 on 9 December 2026. Jan’s latest release is v0.8.8 from 28 October 2026, with work continuing in its repository on 23 November 2026. GPT4All’s latest release is v3.10.0
+- Yes, all three load standard GGUF files, but their folder layouts differ. LM Studio’s [`lms import` command](https://lmstudio.ai/docs/cli/local-models/import) can copy, hard-link or symlink an existing file, which avoids a second copy.
+- No. All three run on CPU only, on Apple Silicon Macs, on AMD GPUs, and on NVIDIA GPUs. CPU-only inference is slower but usable for chat with smaller models like Phi-4 Mini. On Intel Macs the picture is different: LM Studio does not support them, and Jan runs no local models on them since v0.8.5.
+- For comparison, yes: all three load GGUF files. Disk use stays low only if the apps share the same files. For daily use, pick one and stick with it, because chat history does not move between apps.
+- Which of the three apps has an interface in your language?
+- LM Studio offers many interface languages, including English, German, French, Spanish, Portuguese, Japanese, Chinese, Korean and Arabic ([language settings](https://lmstudio.ai/docs/app/user-interface/languages)). Jan’s source code includes translations for German, French, Spanish, Brazilian Portugu
+- Official release notes, used for releases 0.4.26 (13 October) to 0.4.31 (9 December 2026).
+- Release list showing v0.8.8 (28 October 2026) as the latest release.
+- Vendor page listing 16 GB RAM as the minimum (8 GB for 3B-parameter models).
+- Official page recommending 16 GB+ RAM on macOS and at least 16 GB on Windows.
+- Official page listing 8 GB RAM as the minimum (16 GB recommended).
+- Official policy stating the app has no telemetry or user-specific tracking.
+- Official page describing opt-in analytics via PostHog EU and no tracking of chats or files.
+- https://lmstudio.ai/pricing
+- Official plans for the optional Bionic cloud features.
+- https://docs.jan.ai/desktop/install/mac
+- Official page on Apple Silicon and Intel Mac support.
+- https://lmstudio.ai/docs/app/user-interface/languages
+- LM Studio: Interface languages
+- Official list of interface languages.
+- [LM Studio vs Jan AI](/local-llms/lm-studio-vs-jan-ai) — the two-app comparison in more detail.
+- LM Studio, Jan und GPT4All sind 2026 drei verbreitete, anfängerfreundliche Desktop-Apps für lokale LLMs. LM Studio bietet einen eingebauten Hugging-Face-Modell-Browser und viele Einstellungen, Jan ist quelloffen mit Fokus auf Datenschutz, und GPT4All bringt LocalDocs mit, wurde aber seit Februar 202
+- **LM Studio gewinnt bei Power-Usern — eingebauter Hugging-Face-Modell-Browser, viele Einstellungen. Jan gewinnt bei Datenschutz — Open Source, standardmäßig keine Telemetrie. GPT4All hat seit Februar 2025 kein Release mehr; für eine gepflegte App empfiehlt sich Jan. Alle drei sind kostenlos.**
+- Wählen Sie LM Studio, wenn Sie einen eingebauten Hugging-Face-Modell-Browser und viele Einstellungen wollen. Wählen Sie Jan für eine saubere Oberfläche, vollständig quelloffenen Code und standardmäßig keine Telemetrie. Wählen Sie GPT4All nur für einen älteren PC (8 GB RAM, keine GPU) und nur, wenn S
+- LM Studio — Modell-Browser für Hugging Face und viele Einstellungen; ideal für Power-User
+- Jan — vollständig Open Source, standardmäßig keine Telemetrie; ideal für datenschutzbewusste Nutzer
+- LM Studio hat einen eingebauten Hugging-Face-Modell-Browser und viele Einstellungen — ideal für Power-User.
+- GPT4All wird möglicherweise nicht mehr gepflegt: seit dem 27. Mai 2025 kein Update (letztes Release v3.10.0 vom 25. Februar 2025). Prüfen Sie die [Release-Seite](https://github.com/nomic-ai/gpt4all/releases), bevor Sie sich darauf verlassen. LM Studio wurde zuletzt am 9. Dezember 2026 aktualisiert (
+- Lokal gratis; Cloud optional 20 oder 100 $/Monat
+- **LM Studio vs GPT4All** — LM Studio durchsucht Hugging Face im eingebauten Browser und hat am 9. Dezember 2026 Version 0.4.31 veröffentlicht ([Changelog](https://lmstudio.ai/changelog/lmstudio)). GPT4All steht unter MIT-Lizenz und nennt in seinen [Systemanforderungen](https://github.com/nomic-ai/gp
+- **LM Studio vs Jan** — LM Studio ist Closed Source, laut Datenschutzerklärung aber ohne Telemetrie; es führt GGUF-Modelle und auf Apple Silicon auch MLX-Modelle aus. Jan steht unter Apache 2.0, erfasst Analytics nur mit Zustimmung und hat am 28. Oktober 2026 v0.8.8 veröffentlicht. Wählen Sie Jan, we
+- Ich möchte einen eingebauten Hugging-Face-Modell-Browser und viele Einstellungen
+- **LM Studio** — Die eingebaute Suche greift auf Hugging Face zu. Es führt GGUF-Modelle und auf Apple Silicon auch MLX-Modelle aus.
+- **Jan** — Vorgeschlagene Modelle in der App, weitere per Import von Hugging Face.
+- **GPT4All** — Kurzer Katalog populärer Modelle, alles andere als eigene GGUF-Datei.
+- Eigene GGUF-Dateien sind möglich: in LM Studio mit dem [Befehl `lms import`](https://lmstudio.ai/docs/cli/local-models/import), in Jan über den Modell-Import, in GPT4All über den Modellordner.
+- Nicht in Mindestanforderungen
+- **Die meisten sollten mit LM Studio starten.** Es hat einen eingebauten Hugging-Face-Modell-Browser und viele Einstellungen. Jan ist die Wahl, wenn quelloffener Code und Datenschutz am wichtigsten sind; GPT4All nur, wenn Sie seinen Wartungsstatus akzeptieren.
+- Wartungsstatus: Das jüngste Release von GPT4All ist v3.10.0 vom 25. Februar 2025, das Repository wurde zuletzt am 27. Mai 2025 aktualisiert. Die App lässt sich auf unterstützter Hardware weiterhin installieren, neuere Modelle können im eingebauten Katalog aber fehlen, und Korrekturen nach v3.10.0 st
+- Sie können alle drei parallel installieren; sie lesen dasselbe GGUF-Format, sodass Sie geladene Modelle weiterverwenden können.
+- Alle drei Apps lassen sich kostenlos installieren und lokal nutzen, privat wie beruflich. Jan und GPT4All sind quelloffen (Apache 2.0 bzw. MIT), LM Studio ist proprietär. LM Studio verkauft außerdem optionale Cloud-Tarife für seinen Agenten Bionic: Bionic+ für 20 US-Dollar und Pro für 100 US-Dollar 
+- Für die meisten Nutzer, die einen eingebauten Modell-Browser und regelmäßige Updates wollen, ja. LM Studio durchsucht Hugging Face direkt in der App und wird regelmäßig aktualisiert. GPT4All passt nur auf Rechnern mit sehr wenig RAM besser oder wenn Sie eine MIT-lizenzierte Codebasis brauchen.
+- GPT4All hat seit v3.10.0 am 25. Februar 2025 kein Release veröffentlicht, der letzte Push ins Haupt-Repository war am 27. Mai 2025 (GitHub). Möglicherweise wird die App nicht mehr gepflegt. LM Studio hat am 9. Dezember 2026 Version 0.4.31 veröffentlicht, das Repository von Jan wurde zuletzt am 23. N
+- LM Studio bringt mehr Einstellungen und MLX-Unterstützung mit. Jan ist Open Source (Apache 2.0), hat standardmäßig keine Telemetrie und verbindet sich auch mit Cloud-Anbietern und MCP-Servern. Wählen Sie LM Studio für Modellsuche und Einstellungen und Jan, wenn Open Source oder Datenschutz-Voreinste
+- LM Studio und Jan sind beide aktuell. LM Studio veröffentlichte 0.4.28 am 31. Oktober, 0.4.29 am 25. November, 0.4.30 am 5. Dezember und 0.4.31 am 9. Dezember 2026. Das jüngste Release von Jan ist v0.8.8 vom 28. Oktober 2026, im Repository wurde noch am 23. November 2026 gearbeitet. Das jüngste Rele
+- Ja, alle drei laden Standard-GGUF-Dateien, ihre Ordnerstrukturen unterscheiden sich jedoch. Der [Befehl `lms import`](https://lmstudio.ai/docs/cli/local-models/import) von LM Studio kann eine vorhandene Datei kopieren oder per Hardlink bzw. Symlink einbinden, sodass keine zweite Kopie nötig ist.
+- Nein. Alle drei laufen nur mit CPU, auf Apple-Silicon-Macs, auf AMD-GPUs und auf NVIDIA-GPUs. Reine CPU-Inferenz ist langsamer, aber für Chats mit kleineren Modellen wie Phi-4 Mini nutzbar. Auf Intel-Macs gilt: LM Studio unterstützt sie nicht, und Jan führt dort seit v0.8.5 keine lokalen Modelle aus
+- Zum Vergleichen ja: Alle drei laden GGUF-Dateien. Der Speicherbedarf bleibt nur dann niedrig, wenn die Apps dieselben Dateien nutzen. Für den Alltag wählen Sie eine App, denn der Chatverlauf wandert nicht mit.
+- Welche der drei Apps gibt es mit deutscher Oberfläche?
+- LM Studio bietet viele Oberflächensprachen, darunter Deutsch, Englisch, Französisch, Spanisch, Portugiesisch, Japanisch, Chinesisch, Koreanisch und Arabisch ([Spracheinstellungen](https://lmstudio.ai/docs/app/user-interface/languages)). Der Quellcode von Jan enthält unter anderem Übersetzungen für D
+- Offizielle Release Notes zu den Versionen 0.4.26 (13. Oktober) bis 0.4.31 (9. Dezember 2026).
+- Release-Liste mit v0.8.8 (28. Oktober 2026) als jüngstem Release.
+- Herstellerseite mit 16 GB RAM als Minimum (8 GB für 3B-Modelle).
+- Offizielle Seite: 16 GB+ RAM auf macOS und mindestens 16 GB unter Windows empfohlen.
+- Offizielle Seite mit 8 GB RAM als Minimum (16 GB empfohlen).
+- Offizielle Erklärung: keine Telemetrie und kein nutzerspezifisches Tracking.
+- Offizielle Seite zu Opt-in-Analytics über PostHog EU ohne Tracking von Chats oder Dateien.
+- https://lmstudio.ai/pricing
+- Offizielle Tarife für die optionalen Cloud-Funktionen von Bionic.
+- https://docs.jan.ai/desktop/install/mac
+- Offizielle Seite zur Unterstützung von Apple Silicon und Intel-Macs.
+- https://lmstudio.ai/docs/app/user-interface/languages
+- LM Studio: Oberflächensprachen
+- Offizielle Liste der Oberflächensprachen.
+- LM Studio, Jan et GPT4All sont trois applications de bureau répandues et accessibles aux débutants pour exécuter des LLM locaux en 2026. LM Studio offre un navigateur de modèles Hugging Face intégré et de nombreux réglages, Jan est open source avec une approche axée sur la confidentialité, et GPT4Al
+- **LM Studio gagne pour les utilisateurs avancés — navigateur de modèles intégré, nombreux réglages. Jan gagne pour la confidentialité — open source, sans télémétrie par défaut. GPT4All n\'a plus de version depuis février 2025 : préférez Jan pour une app maintenue. Tous gratuits.**
+- Choisissez LM Studio pour un navigateur de modèles Hugging Face intégré et de nombreux réglages. Choisissez Jan pour une interface claire, un code entièrement open source et pas de télémétrie par défaut. Choisissez GPT4All seulement pour un ancien PC (8 Go de RAM, sans GPU) en acceptant qu\'il n\'a 
+- Jan — entièrement open source, sans télémétrie par défaut ; idéal pour la confidentialité
+- LM Studio a un navigateur de modèles Hugging Face intégré et de nombreux réglages — idéal pour les utilisateurs avancés.
+- GPT4All n\'est peut-être plus maintenu : aucune mise à jour depuis le 27 mai 2025 (dernière version v3.10.0, 25 février 2025). Vérifiez la [page des versions](https://github.com/nomic-ai/gpt4all/releases) avant de vous y fier. LM Studio a été mis à jour le 9 décembre 2026 (0.4.31) et Jan le 23 novem
+- Gratuit en local ; cloud en option 20 ou 100 $/mois
+- **LM Studio vs GPT4All** — LM Studio cherche dans Hugging Face depuis son navigateur intégré et a publié la 0.4.31 le 9 décembre 2026 ([journal](https://lmstudio.ai/changelog/lmstudio)). GPT4All est sous licence MIT et indique dans ses [exigences système](https://github.com/nomic-ai/gpt4all/blob/mai
+- **LM Studio vs Jan** — LM Studio est propriétaire, même si sa politique de confidentialité indique l’absence de télémétrie ; il exécute des modèles GGUF et, sur Apple Silicon, MLX. Jan est sous Apache 2.0, ne collecte des statistiques qu’avec votre accord et a publié la v0.8.8 le 28 octobre 2026. Ch
+- Je veux un navigateur de modèles Hugging Face intégré et de nombreux réglages
+- **LM Studio** — La recherche intégrée interroge Hugging Face. Il exécute des modèles GGUF et, sur Apple Silicon, MLX.
+- **Jan** — Des modèles proposés dans l’app, et l’import depuis Hugging Face pour les autres.
+- **GPT4All** — Un court catalogue de modèles populaires, et des fichiers GGUF ajoutés à la main pour le reste.
+- Vous pouvez apporter vos fichiers GGUF : dans LM Studio avec la [commande `lms import`](https://lmstudio.ai/docs/cli/local-models/import), dans Jan via l’import de modèles, dans GPT4All via son dossier de modèles.
+- **La plupart des utilisateurs devraient commencer par LM Studio.** Il offre un navigateur de modèles Hugging Face intégré et de nombreux réglages. Jan est le choix si le code open source et la confidentialité priment ; GPT4All seulement si vous acceptez son état de maintenance.
+- État de maintenance : la dernière version de GPT4All est la v3.10.0 du 25 février 2025 et son dépôt a été mis à jour pour la dernière fois le 27 mai 2025. L\'application s\'installe toujours sur du matériel pris en charge, mais des modèles récents peuvent manquer à son catalogue intégré et les corre
+- Vous pouvez installer les trois côte à côte ; elles lisent le même format GGUF, vous pouvez donc réutiliser les modèles téléchargés.
+- Les trois apps s’installent et s’utilisent gratuitement en local, à la maison comme au travail. Jan et GPT4All sont open source (Apache 2.0 et MIT) ; LM Studio est propriétaire. LM Studio vend aussi des formules cloud facultatives pour son agent Bionic : Bionic+ à 20 $ et Pro à 100 $ par mois ([tari
+- Pour la plupart des gens qui veulent un navigateur de modèles intégré et des mises à jour régulières, oui. LM Studio interroge Hugging Face depuis l’app et est mise à jour régulièrement. GPT4All convient mieux seulement sur des machines avec très peu de RAM ou si vous avez besoin d\'une base de code
+- GPT4All n’a publié aucune version depuis la v3.10.0 du 25 février 2025, et le dernier push dans son dépôt principal date du 27 mai 2025 (GitHub). L’app n’est peut-être plus maintenue. LM Studio a publié la 0.4.31 le 9 décembre 2026 et le dépôt de Jan a été mis à jour le 23 novembre 2026.
+- LM Studio propose plus de réglages et la prise en charge de MLX. Jan est open source (Apache 2.0), n\'a pas de télémétrie par défaut et se connecte aussi à des fournisseurs cloud et à des serveurs MCP. Choisissez LM Studio pour la recherche de modèles et les réglages, et Jan quand l\'open source ou 
+- LM Studio et Jan sont tous deux à jour. LM Studio a publié la 0.4.28 le 31 octobre, la 0.4.29 le 25 novembre, la 0.4.30 le 5 décembre et la 0.4.31 le 9 décembre 2026. La dernière version de Jan est la v0.8.8 du 28 octobre 2026, et son dépôt recevait encore des changements le 23 novembre 2026. La der
+- Oui, les trois chargent des fichiers GGUF standard, mais leurs dossiers sont organisés différemment. La [commande `lms import`](https://lmstudio.ai/docs/cli/local-models/import) de LM Studio peut copier un fichier existant ou le lier (lien physique ou symbolique), ce qui évite une seconde copie.
+- Non. Les trois fonctionnent sur CPU seul, sur Mac Apple Silicon, avec des GPU AMD et NVIDIA. L\'inférence sur CPU seul est plus lente mais utilisable pour discuter avec de petits modèles comme Phi-4 Mini. Sur les Mac Intel, c’est différent : LM Studio ne les prend pas en charge et Jan n’y exécute pl
+- Pour comparer, oui : les trois chargent des GGUF. L’espace disque ne reste limité que si les apps partagent les mêmes fichiers. Au quotidien, choisissez-en une, car l’historique des discussions ne suit pas.
+- Laquelle des trois apps a une interface en français ?
+- LM Studio propose de nombreuses langues d’interface, dont le français, l’anglais, l’allemand, l’espagnol, le portugais, le japonais, le chinois, le coréen et l’arabe ([réglages de langue](https://lmstudio.ai/docs/app/user-interface/languages)). Le code source de Jan contient des traductions pour le 
+- Notes de version officielles, utilisées pour les versions 0.4.26 (13 octobre) à 0.4.31 (9 décembre 2026).
+- Liste des versions, avec la v0.8.8 (28 octobre 2026) comme dernière version.
+- Page de l\'éditeur indiquant 16 Go de RAM minimum (8 Go pour les modèles 3B).
+- Page officielle recommandant 16 Go+ de RAM sur macOS et au moins 16 Go sous Windows.
+- Page officielle indiquant 8 Go de RAM minimum (16 Go conseillés).
+- Politique officielle indiquant l\'absence de télémétrie et de suivi propre à l\'utilisateur.
+- Page officielle décrivant des statistiques sur opt-in via PostHog EU et aucun suivi des discussions ou fichiers.
+- https://lmstudio.ai/pricing
+- Formules officielles des fonctions cloud facultatives de Bionic.
+- https://docs.jan.ai/desktop/install/mac
+- Jan : installation sur macOS
+- Page officielle sur la prise en charge des Mac Apple Silicon et Intel.
+- https://lmstudio.ai/docs/app/user-interface/languages
+- LM Studio : langues d’interface
+- Liste officielle des langues d’interface.
+- LM Studio、Jan、GPT4Allは、2026年にローカルLLMを動かすための初心者向けデスクトップアプリとして広く使われる3つです。LM Studioは内蔵のHugging Faceモデルブラウザと豊富な設定、Janはプライバシー重視のオープンソース、GPT4AllはLocalDocsを内蔵する一方で2025年2月以降リリースがありません。
+- **LM Studioは上級者向けで内蔵のHugging Faceモデルブラウザと豊富な設定、Janはプライバシー重視でオープンソース・デフォルトでテレメトリなし。GPT4Allは2025年2月以降リリースがないため、メンテナンスされたアプリならJanがおすすめです。3つとも無料です。**
+- Jan — 完全オープンソース、デフォルトでテレメトリなし。プライバシー重視ユーザー向け
+- LM Studioは内蔵のHugging Faceモデルブラウザと豊富な設定を備え、上級者向けです。
+- GPT4Allはメンテナンスされていない可能性があります。2025年5月27日以降、更新がありません（最新リリースは2025年2月25日のv3.10.0）。利用する前に[リリースページ](https://github.com/nomic-ai/gpt4all/releases)を確認してください。最終更新は、LM Studioが2026年12月9日（0.4.31）、Janが2026年11月23日（リポジトリ。最新リリースは2026年10月28日のv0.8.8）です。
+- ローカルは無料。クラウドは任意で月20または100ドル
+- **LM Studio vs GPT4All** — LM Studioは内蔵ブラウザからHugging Faceを検索でき、2026年12月9日に0.4.31を公開しました（[変更履歴](https://lmstudio.ai/changelog/lmstudio)）。GPT4AllはMITライセンスで、[システム要件](https://github.com/nomic-ai/gpt4all/blob/main/gpt4all-chat/system_requirements.md)の最小RAMは16 GB（3Bモデルは8 GB）、最新リリースは2025年2月25日のv3.10.0です。MI
+- **LM Studio vs Jan** — LM Studioはクローズドソースですが、プライバシーポリシーではテレメトリなしとされています。GGUFモデルに加え、Apple SiliconではMLXモデルも動きます。JanはApache 2.0で、利用分析は同意した場合のみ。2026年10月28日にv0.8.8を公開しました。LM Studioのモデルブラウザや設定よりオープンソースを重視するならJanを選んでください。
+- 内蔵のHugging Faceモデルブラウザと豊富な設定がほしい
+- **LM Studio** — 内蔵検索はHugging Faceを参照します。GGUFモデルに加え、Apple SiliconではMLXモデルも動きます。
+- **Jan** — アプリ内のおすすめモデルに加え、その他はHugging Faceからインポートできます。
+- **GPT4All** — 人気モデルの短いカタログと、その他は手動で追加するGGUFファイルです。
+- 手持ちのGGUFファイルも使えます。LM Studioは[`lms import`コマンド](https://lmstudio.ai/docs/cli/local-models/import)、Janはモデルのインポート、GPT4Allはモデルフォルダを使います。
+- **多くの人はまずLM Studioから始めるのがおすすめです。** 内蔵のHugging Faceモデルブラウザと豊富な設定を備えています。オープンソースとプライバシーを最優先するならJan、GPT4Allはメンテナンス状況を受け入れられる場合に限ります。
+- メンテナンス状況：GPT4Allの最新リリースは2025年2月25日のv3.10.0で、リポジトリの最終更新は2025年5月27日です。対応ハードウェアには今もインストールできますが、内蔵カタログに新しいモデルがない場合があり、v3.10.0より後の修正はどのリリースにも含まれていません。メンテナンスされたオープンソースアプリが必要ならJanを、MITライセンスやLocalDocsを重視するならGPT4Allを選んでください。
+- 3つを並行してインストールできます。同じGGUF形式を読むため、ダウンロード済みのモデルを再利用できます。
+- 3つとも、個人でも仕事でも無料でインストールしてローカル利用できます。JanとGPT4Allはオープンソース（Apache 2.0とMIT）、LM Studioはプロプライエタリです。LM StudioはエージェントBionic向けの任意のクラウドプランも販売しています。Bionic+が月20ドル、Proが月100ドルです（[料金](https://lmstudio.ai/pricing)、2026年12月13日時点の表示価格）。ローカルモデルには不要です。
+- アプリ内モデルブラウザと定期的な更新を求めるほとんどの人にとってはそうです。LM StudioはアプリからHugging Faceを検索でき、定期的に更新されています。GPT4Allが適しているのは、RAMが非常に少ないマシンか、MITライセンスのコードベースが必要な場合に限られます。
+- GPT4Allは2025年2月25日のv3.10.0以降リリースがなく、メインリポジトリへの最後のプッシュは2025年5月27日です（GitHub）。メンテナンスされていない可能性があります。LM Studioは2026年12月9日に0.4.31を公開し、Janのリポジトリは2026年11月23日に更新されています。
+- LM Studioは設定が多く、MLXにも対応します。Janはオープンソース（Apache 2.0）で、デフォルトのテレメトリがなく、クラウドプロバイダーやMCPサーバーにも接続できます。モデル検索と設定ならLM Studio、オープンソースやプライバシーのデフォルト設定を重視するならJanを選んでください。
+- LM StudioとJanはどちらも最新の状態が保たれています。LM Studioは2026年に0.4.28（10月31日）、0.4.29（11月25日）、0.4.30（12月5日）、0.4.31（12月9日）を公開しました。Janの最新リリースは2026年10月28日のv0.8.8で、11月23日もリポジトリで開発が続いていました。GPT4Allの最新リリースは2025年2月25日のv3.10.0です。
+- はい。3つとも標準のGGUFファイルを読み込めますが、フォルダ構成は異なります。LM Studioの[`lms import`コマンド](https://lmstudio.ai/docs/cli/local-models/import)は、既存ファイルのコピー、ハードリンク、シンボリックリンクに対応しているため、二重保存を避けられます。
+- いいえ。3つともCPUのみ、Apple Siliconマック、AMD GPU、NVIDIA GPUで動作します。CPUのみの推論は遅くなりますが、Phi-4 Miniのような小型モデルとのチャットには十分実用的です。 Intel Macは別で、LM Studioは非対応、Janはv0.8.5以降Intel Macでローカルモデルを実行できません。
+- 比較が目的なら有効です。3つともGGUFを読み込めます。ただしディスク消費が抑えられるのは同じファイルを共有した場合だけです。日常利用は1つに絞ってください。チャット履歴はアプリ間で引き継がれません。
+- LM Studio・Jan・GPT4Allは日本語に対応していますか？
+- LM Studioは日本語を含む多くの表示言語を選べます（[言語設定](https://lmstudio.ai/docs/app/user-interface/languages)）。Janのソースコードには、日本語、中国語、韓国語、ドイツ語、フランス語などの翻訳が含まれています（アラビア語はありません）。GPT4Allに同梱されているのは英語、スペイン語（メキシコ）、イタリア語、ブラジルポルトガル語、ルーマニア語、中国語で、日本語の画面はありません。
+- 公式リリースノート。0.4.26（10月13日）〜0.4.31（2026年12月9日）の確認に使用。
+- v0.8.8（2026年10月28日）が最新であることを示すリリース一覧。
+- 最小RAMを16 GB（3Bモデルは8 GB）とするメーカーのページ。
+- macOSで16 GB以上、Windowsで少なくとも16 GBのRAMを推奨する公式ページ。
+- 最小RAMを8 GB（推奨16 GB）とする公式ページ。
+- テレメトリやユーザー固有のトラッキングがないと記載した公式ポリシー。
+- PostHog EUによるオプトイン方式の分析と、チャットやファイルを追跡しないことを説明する公式ページ。
+- https://lmstudio.ai/pricing
+- https://docs.jan.ai/desktop/install/mac
+- Apple SiliconとIntel Macの対応状況を示す公式ページ。
+- https://lmstudio.ai/docs/app/user-interface/languages
+- LM Studio、Jan和GPT4All是2026年运行本地LLM的三款常见、对新手友好的桌面应用。LM Studio拥有内置的Hugging Face模型浏览器和丰富的设置，Jan是注重隐私的开源应用，GPT4All内置LocalDocs，但自2025年2月以来没有新版本。
+- **LM Studio适合进阶用户——内置模型浏览器、设置丰富;Jan适合注重隐私的用户——开源、默认无遥测。GPT4All自2025年2月后再无新版本,需要持续维护的应用请选Jan。三者均免费。**
+- 想要内置的Hugging Face模型浏览器和丰富的设置，选LM Studio。想要简洁界面、完全开源代码和默认无遥测，选Jan。只有在使用旧电脑（8 GB内存、无GPU）并接受其自2025年2月以来没有新版本时，才选GPT4All。
+- LM Studio拥有内置的Hugging Face模型浏览器和丰富的设置——适合进阶用户。
+- GPT4All可能已停止维护：自2025年5月27日起没有任何更新（最新版本为2025年2月25日的v3.10.0）。使用前请先查看[发布页面](https://github.com/nomic-ai/gpt4all/releases)。LM Studio最近更新于2026年12月9日（0.4.31），Jan最近更新于2026年11月23日（代码仓库；最新版本为2026年10月28日的v0.8.8）。
+- **LM Studio vs GPT4All** — LM Studio可在内置浏览器中搜索Hugging Face，并于2026年12月9日发布0.4.31（[更新日志](https://lmstudio.ai/changelog/lmstudio)）。GPT4All采用MIT许可证，[系统要求](https://github.com/nomic-ai/gpt4all/blob/main/gpt4all-chat/system_requirements.md)列出的最低内存为16 GB（3B模型为8 GB），最新版本是2025年2月25日的v3.10.0。除非MIT许可证是决定因素，否则选L
+- **LM Studio vs Jan** — LM Studio是闭源软件，不过其隐私政策称没有遥测；它可运行GGUF模型，在Apple Silicon上还可运行MLX模型。Jan采用Apache 2.0许可证，仅在你同意时收集使用分析，并于2026年10月28日发布v0.8.8。如果开源比LM Studio的模型浏览器和设置更重要，就选Jan。
+- 我想要内置的Hugging Face模型浏览器和丰富的设置
+- **LM Studio** — 内置搜索直接查询Hugging Face。可运行GGUF模型，在Apple Silicon上还可运行MLX模型。
+- **Jan** — 应用内提供推荐模型，其他模型可从Hugging Face导入。
+- **GPT4All** — 提供简短的热门模型目录，其他模型需手动添加GGUF文件。
+- 也可以使用自己的GGUF文件：LM Studio用[`lms import`命令](https://lmstudio.ai/docs/cli/local-models/import)，Jan用模型导入功能，GPT4All放入其模型文件夹。
+- **大多数用户应先从LM Studio开始。** 它拥有内置的Hugging Face模型浏览器和丰富的设置。若最看重开源代码与隐私，选Jan；鉴于维护状态，GPT4All仅适合能接受其维护状态的用户。
+- 维护状态：GPT4All最新版本是2025年2月25日的v3.10.0，代码仓库最后更新于2025年5月27日。它仍可安装在受支持的硬件上，但内置目录可能缺少较新的模型，v3.10.0之后的修复也没有包含在任何版本中。需要持续维护的开源应用请选Jan；更看重MIT许可证或LocalDocs时再选GPT4All。
+- 三款应用可以同时安装；它们读取相同的GGUF格式，已下载的模型可以重复使用。
+- 三款应用都可免费安装并在本地使用，个人和工作均可。Jan和GPT4All开源（Apache 2.0和MIT），LM Studio为专有软件。LM Studio还为其智能体Bionic提供可选云端套餐：Bionic+每月20美元，Pro每月100美元（[价格页](https://lmstudio.ai/pricing)，2026年12月13日的标价）。运行本地模型不需要这些套餐。
+- GPT4All自2025年2月25日的v3.10.0之后没有发布新版本，主仓库最后一次推送是2025年5月27日（GitHub），可能已停止维护。LM Studio于2026年12月9日发布0.4.31，Jan的仓库于2026年11月23日更新。
+- LM Studio和Jan都在持续更新。LM Studio在2026年先后发布0.4.28（10月31日）、0.4.29（11月25日）、0.4.30（12月5日）和0.4.31（12月9日）。Jan最新版本是2026年10月28日的v0.8.8，仓库在11月23日仍有更新。GPT4All最新版本是2025年2月25日的v3.10.0。
+- 可以，三者都能读取标准GGUF文件，但文件夹结构不同。LM Studio的[`lms import`命令](https://lmstudio.ai/docs/cli/local-models/import)支持复制、硬链接或符号链接现有文件，可避免重复存储。
+- 不需要。三款应用都能仅用CPU、在Apple Silicon Mac、AMD GPU和NVIDIA GPU上运行。纯CPU推理较慢，但搭配Phi-4 Mini等较小模型聊天仍可使用。 Intel Mac情况不同：LM Studio不支持，Jan自v0.8.5起无法在其上运行本地模型。
+- 如果是为了比较，可以：三者都能读取GGUF。只有共用同一批文件，磁盘占用才会低。日常使用建议固定一款，因为聊天记录无法在应用间迁移。
+- LM Studio提供多种界面语言，包括中文、英语、日语、韩语、德语、法语和阿拉伯语（[语言设置](https://lmstudio.ai/docs/app/user-interface/languages)）。Jan的源代码包含简体中文、繁体中文、日语、韩语、德语、法语等翻译，但没有阿拉伯语。GPT4All自带英语、西班牙语（墨西哥）、意大利语、巴西葡萄牙语、罗马尼亚语，以及简体和繁体中文。
+- 官方发布说明，用于确认0.4.26（10月13日）至0.4.31（2026年12月9日）。
+- 发布列表，显示v0.8.8（2026年10月28日）为最新版本。
+- 厂商页面，最低内存为16 GB（3B模型为8 GB）。
+- 官方页面，macOS推荐16 GB以上内存，Windows至少16 GB。
+- 官方页面，说明通过PostHog EU进行需用户同意的分析，且不跟踪聊天或文件。
+- https://lmstudio.ai/pricing
+- https://docs.jan.ai/desktop/install/mac
+- 关于Apple Silicon和Intel Mac支持情况的官方页面。
+- https://lmstudio.ai/docs/app/user-interface/languages
+- LM Studio, Jan y GPT4All son tres apps de escritorio extendidas y accesibles para ejecutar LLM locales en 2026. LM Studio tiene el navegador de modelos integrado más grande y más ajustes, Jan es de código abierto con un diseño centrado en la privacidad, y GPT4All integra LocalDocs pero no ha publica
+- Jan — completamente open source, sin telemetría por defecto; ideal para usuarios que priorizan la privacidad
+- Es posible que GPT4All ya no se mantenga: no tiene actualizaciones desde el 27 de mayo de 2025 (última versión v3.10.0, 25 de febrero de 2025). Revisa la [página de versiones](https://github.com/nomic-ai/gpt4all/releases) antes de depender de él. LM Studio se actualizó el 9 de diciembre de 2026 (0.4
+- Gratis en local; nube opcional 20 o 100 US$/mes
+- **LM Studio vs GPT4All** — LM Studio busca en Hugging Face desde su navegador integrado y publicó la 0.4.31 el 9 de diciembre de 2026 ([historial de cambios](https://lmstudio.ai/changelog/lmstudio)). GPT4All tiene licencia MIT y en sus [requisitos del sistema](https://github.com/nomic-ai/gpt4all/blo
+- **LM Studio vs Jan** — LM Studio es de código cerrado, aunque su política de privacidad indica que no hay telemetría; ejecuta modelos GGUF y, en Apple Silicon, MLX. Jan usa Apache 2.0, solo recoge analíticas si das tu consentimiento y publicó la v0.8.8 el 28 de octubre de 2026. Elige Jan si el códig
+- **LM Studio** — La búsqueda integrada consulta Hugging Face. Ejecuta modelos GGUF y, en Apple Silicon, MLX.
+- **Jan** — Modelos sugeridos en la app e importación desde Hugging Face para el resto.
+- **GPT4All** — Un catálogo corto de modelos populares y archivos GGUF añadidos a mano para lo demás.
+- Puedes usar tus propios archivos GGUF: en LM Studio con el [comando `lms import`](https://lmstudio.ai/docs/cli/local-models/import), en Jan con la importación de modelos y en GPT4All desde su carpeta de modelos.
+- Estado de mantenimiento: la última versión de GPT4All es la v3.10.0 del 25 de febrero de 2025 y su repositorio se actualizó por última vez el 27 de mayo de 2025. Aún se instala en hardware compatible, pero su catálogo integrado puede carecer de modelos recientes y las correcciones posteriores a la v
+- Puedes instalar las tres a la vez; leen el mismo formato GGUF, así que puedes reutilizar los modelos descargados.
+- Las tres apps se instalan y se usan gratis en local, en casa y en el trabajo. Jan y GPT4All son de código abierto (Apache 2.0 y MIT); LM Studio es propietario. LM Studio también vende planes en la nube opcionales para su agente Bionic: Bionic+ por 20 US$ y Pro por 100 US$ al mes ([precios](https://l
+- GPT4All no publica ninguna versión desde la v3.10.0 del 25 de febrero de 2025, y el último push a su repositorio principal fue el 27 de mayo de 2025 (GitHub). Es posible que ya no se mantenga. LM Studio publicó la 0.4.31 el 9 de diciembre de 2026 y el repositorio de Jan se actualizó el 23 de noviemb
+- LM Studio y Jan están al día. LM Studio publicó la 0.4.28 el 31 de octubre, la 0.4.29 el 25 de noviembre, la 0.4.30 el 5 de diciembre y la 0.4.31 el 9 de diciembre de 2026. La última versión de Jan es la v0.8.8 del 28 de octubre de 2026, y su repositorio seguía activo el 23 de noviembre de 2026. La 
+- Sí, las tres cargan archivos GGUF estándar, pero organizan sus carpetas de forma distinta. El [comando `lms import`](https://lmstudio.ai/docs/cli/local-models/import) de LM Studio puede copiar un archivo existente o enlazarlo (enlace duro o simbólico), lo que evita una segunda copia.
+- No. Las tres funcionan solo con CPU, en Mac con Apple Silicon, con GPU AMD y con GPU NVIDIA. La inferencia solo con CPU es más lenta pero utilizable para chatear con modelos pequeños como Phi-4 Mini. En los Mac con Intel es distinto: LM Studio no los admite y Jan no ejecuta modelos locales en ellos 
+- Para comparar, sí: las tres cargan GGUF. El uso de disco solo se mantiene bajo si comparten los mismos archivos. Para el día a día elige una, porque el historial de chat no se traslada.
+- ¿Cuál de las tres apps tiene interfaz en español?
+- LM Studio ofrece muchos idiomas de interfaz, entre ellos español, inglés, alemán, francés, portugués, japonés, chino, coreano y árabe ([ajustes de idioma](https://lmstudio.ai/docs/app/user-interface/languages)). El código fuente de Jan incluye traducciones al español, alemán, francés, portugués de B
+- Notas de versión oficiales, usadas para las versiones 0.4.26 (13 de octubre) a 0.4.31 (9 de diciembre de 2026).
+- Lista de versiones con la v0.8.8 (28 de octubre de 2026) como la más reciente.
+- Página del fabricante con 16 GB de RAM como mínimo (8 GB para modelos de 3B).
+- Página oficial que recomienda 16 GB+ de RAM en macOS y al menos 16 GB en Windows.
+- Página oficial con 8 GB de RAM como mínimo (16 GB recomendados).
+- Política oficial que indica que no hay telemetría ni seguimiento por usuario.
+- Página oficial sobre analíticas con consentimiento vía PostHog EU y sin seguimiento de chats ni archivos.
+- https://lmstudio.ai/pricing
+- Planes oficiales de las funciones en la nube opcionales de Bionic.
+- https://docs.jan.ai/desktop/install/mac
+- Jan: instalación en macOS
+- Página oficial sobre la compatibilidad con Mac Apple Silicon e Intel.
+- https://lmstudio.ai/docs/app/user-interface/languages
+- LM Studio: idiomas de interfaz
+- Lista oficial de idiomas de interfaz.
+- LM Studio, Jan, GPT4All은 2026년 로컬 LLM 실행을 위한 대표적인 초보자 친화 데스크톱 앱입니다. LM Studio는 내장 Hugging Face 모델 브라우저와 다양한 설정을, Jan은 프라이버시 중심의 오픈소스를, GPT4All은 LocalDocs를 내장하고 있지만 2025년 2월 이후 새 릴리스가 없습니다.
+- **LM Studio는 파워 유저에게 최적 — 내장 Hugging Face 모델 브라우저와 다양한 설정. Jan은 프라이버시 중시 사용자에게 최적 — 오픈소스, 기본 설정에서 텔레메트리 없음. GPT4All은 2025년 2월 이후 새 릴리스가 없으므로 유지 관리되는 앱은 Jan을 권장합니다. 세 앱 모두 무료입니다.**
+- 내장 Hugging Face 모델 브라우저와 다양한 설정을 원하면 LM Studio를 고르세요. 깔끔한 UI, 완전 오픈소스 코드, 기본 설정에서 텔레메트리 없음을 원하면 Jan을 고르세요. GPT4All은 오래된 PC(RAM 8 GB, GPU 없음)이면서 2025년 2월 이후 새 릴리스가 없다는 점을 감수할 때만 고르세요.
+- LM Studio — 내장 모델 브라우저와 다양한 설정, 파워 유저에게 적합
+- Jan — 완전 오픈소스, 기본 설정에서 텔레메트리 없음; 개인정보를 중시하는 사용자에게 적합
+- LM Studio는 내장 Hugging Face 모델 브라우저와 다양한 설정을 갖춰 파워 유저에게 적합합니다.
+- GPT4All은 더 이상 유지 관리되지 않을 수 있습니다. 2025년 5월 27일 이후 업데이트가 없습니다(최신 릴리스는 2025년 2월 25일의 v3.10.0). 사용하기 전에 [릴리스 페이지](https://github.com/nomic-ai/gpt4all/releases)를 확인하세요. 마지막 업데이트는 LM Studio가 2026년 12월 9일(0.4.31), Jan이 2026년 11월 23일(저장소, 최신 릴리스는 2026년 10월 28일의 v0.8.8)입니다.
+- 로컬 무료, 클라우드는 선택 시 월 20 또는 100달러
+- **LM Studio vs GPT4All** — LM Studio는 내장 브라우저에서 Hugging Face를 검색하며 2026년 12월 9일에 0.4.31을 출시했습니다([변경 기록](https://lmstudio.ai/changelog/lmstudio)). GPT4All은 MIT 라이선스이고 [시스템 요구 사항](https://github.com/nomic-ai/gpt4all/blob/main/gpt4all-chat/system_requirements.md)의 최소 RAM은 16 GB(3B 모델은 8 GB)이며, 최신 릴리스는 
+- **LM Studio vs Jan** — LM Studio는 비공개 소스이지만 개인정보 처리방침에는 텔레메트리가 없다고 되어 있습니다. GGUF 모델과, Apple Silicon에서는 MLX 모델도 실행합니다. Jan은 Apache 2.0이며 동의한 경우에만 사용 분석을 수집하고, 2026년 10월 28일에 v0.8.8을 출시했습니다. LM Studio의 모델 브라우저와 설정보다 오픈소스가 중요하면 Jan을 고르세요.
+- 내장 Hugging Face 모델 브라우저와 다양한 설정을 원합니다
+- **LM Studio** — 내장 검색이 Hugging Face를 조회합니다. GGUF 모델과, Apple Silicon에서는 MLX 모델도 실행합니다.
+- **Jan** — 앱의 추천 모델과, 그 밖의 모델은 Hugging Face에서 가져오기.
+- **GPT4All** — 인기 모델의 짧은 카탈로그와, 나머지는 직접 추가하는 GGUF 파일.
+- 직접 가진 GGUF 파일도 사용할 수 있습니다. LM Studio는 [`lms import` 명령](https://lmstudio.ai/docs/cli/local-models/import), Jan은 모델 가져오기, GPT4All은 모델 폴더를 씁니다.
+- **대부분의 사용자는 LM Studio로 시작하는 것이 좋습니다.** 내장 Hugging Face 모델 브라우저와 다양한 설정을 갖추고 있습니다. 오픈소스와 프라이버시가 가장 중요하면 Jan, GPT4All은 유지 관리 상태를 감수할 수 있을 때만 권합니다.
+- 유지 관리 상태: GPT4All의 최신 릴리스는 2025년 2월 25일의 v3.10.0이며 저장소의 마지막 업데이트는 2025년 5월 27일입니다. 지원 하드웨어에는 여전히 설치되지만 내장 카탈로그에 최신 모델이 없을 수 있고, v3.10.0 이후의 수정 사항은 어떤 릴리스에도 포함되어 있지 않습니다. 유지 관리되는 오픈소스 앱을 원하면 Jan을, MIT 라이선스나 LocalDocs가 더 중요하면 GPT4All을 고르세요.
+- 세 앱을 함께 설치할 수 있습니다. 같은 GGUF 형식을 읽으므로 내려받은 모델을 다시 쓸 수 있습니다.
+- 세 앱 모두 개인용과 업무용으로 무료 설치해 로컬에서 사용할 수 있습니다. Jan과 GPT4All은 오픈소스(Apache 2.0, MIT)이고 LM Studio는 비공개 소프트웨어입니다. LM Studio는 에이전트 Bionic용 선택형 클라우드 요금제도 판매합니다. Bionic+는 월 20달러, Pro는 월 100달러입니다([가격](https://lmstudio.ai/pricing), 2026년 12월 13일 표시가). 로컬 모델에는 필요 없습니다.
+- GPT4All은 2025년 2월 25일 v3.10.0 이후 릴리스가 없고, 메인 저장소의 마지막 푸시는 2025년 5월 27일입니다(GitHub). 더 이상 유지 관리되지 않을 수 있습니다. LM Studio는 2026년 12월 9일 0.4.31을 출시했고, Jan 저장소는 2026년 11월 23일에 업데이트되었습니다.
+- LM Studio와 Jan은 모두 계속 업데이트됩니다. LM Studio는 2026년에 0.4.28(10월 31일), 0.4.29(11월 25일), 0.4.30(12월 5일), 0.4.31(12월 9일)을 출시했습니다. Jan의 최신 릴리스는 2026년 10월 28일의 v0.8.8이며 11월 23일에도 저장소에서 작업이 이어졌습니다. GPT4All의 최신 릴리스는 2025년 2월 25일의 v3.10.0입니다.
+- 네, 세 앱 모두 표준 GGUF 파일을 불러오지만 폴더 구조가 다릅니다. LM Studio의 [`lms import` 명령](https://lmstudio.ai/docs/cli/local-models/import)은 기존 파일을 복사하거나 하드 링크·심볼릭 링크로 연결할 수 있어 중복 저장을 피할 수 있습니다.
+- 아니요. 세 앱 모두 CPU만으로, Apple Silicon Mac, AMD GPU, NVIDIA GPU에서 실행됩니다. CPU 전용 추론은 더 느리지만 Phi-4 Mini 같은 작은 모델과의 채팅에는 충분히 쓸 만합니다. Intel Mac은 다릅니다. LM Studio는 지원하지 않고, Jan은 v0.8.5부터 Intel Mac에서 로컬 모델을 실행하지 않습니다.
+- 비교 목적이라면 좋습니다. 세 앱 모두 GGUF를 불러옵니다. 같은 파일을 공유해야만 디스크 사용량이 적게 유지됩니다. 일상용으로는 하나를 정하세요. 채팅 기록은 앱 간에 옮겨지지 않습니다.
+- 세 앱 중 한국어 인터페이스를 지원하는 것은 무엇인가요?
+- LM Studio는 한국어를 포함한 여러 인터페이스 언어를 제공합니다([언어 설정](https://lmstudio.ai/docs/app/user-interface/languages)). Jan의 소스 코드에는 한국어, 일본어, 중국어, 독일어, 프랑스어 등의 번역이 있으며 아랍어는 없습니다. GPT4All에는 영어, 스페인어(멕시코), 이탈리아어, 브라질 포르투갈어, 루마니아어, 중국어가 포함되어 있고 한국어 화면은 없습니다.
+- 공식 릴리스 노트. 0.4.26(10월 13일)부터 0.4.31(2026년 12월 9일)까지 확인에 사용.
+- v0.8.8(2026년 10월 28일)이 최신임을 보여 주는 릴리스 목록.
+- 최소 RAM을 16 GB(3B 모델은 8 GB)로 안내하는 제조사 페이지.
+- macOS에서 16 GB 이상, Windows에서 최소 16 GB RAM을 권장하는 공식 페이지.
+- 최소 RAM 8 GB(권장 16 GB)를 안내하는 공식 페이지.
+- 텔레메트리와 사용자별 추적이 없다고 밝힌 공식 방침.
+- PostHog EU를 통한 동의 기반 분석과 채팅·파일 비추적을 설명하는 공식 페이지.
+- https://lmstudio.ai/pricing
+- 선택형 Bionic 클라우드 기능의 공식 요금제.
+- https://docs.jan.ai/desktop/install/mac
+- Apple Silicon 및 Intel Mac 지원에 관한 공식 페이지.
+- https://lmstudio.ai/docs/app/user-interface/languages
+- LM Studio, Jan e GPT4All são três apps de desktop bastante usados e amigáveis para iniciantes para rodar LLMs locais em 2026. O LM Studio tem um navegador de modelos do Hugging Face integrado e muitos ajustes, o Jan é de código aberto com foco em privacidade, e o GPT4All integra o LocalDocs, mas não
+- **LM Studio vence para usuários avançados — navegador de modelos integrado, muitos ajustes. Jan vence em privacidade — código aberto, sem telemetria por padrão. O GPT4All não tem versão nova desde fevereiro de 2025: prefira o Jan para um app mantido. Todos são gratuitos.**
+- Escolha o LM Studio se quer um navegador de modelos do Hugging Face integrado e muitos ajustes. Escolha o Jan se quer uma interface limpa, código totalmente aberto e sem telemetria por padrão. Escolha o GPT4All só se tem um PC antigo (8 GB de RAM, sem GPU) e aceita que ele não lança versão nova desd
+- Jan — totalmente open source, sem telemetria por padrão; ideal para usuários que priorizam a privacidade
+- O LM Studio tem um navegador de modelos do Hugging Face integrado e muitos ajustes — ideal para usuários avançados.
+- O GPT4All pode não estar mais sendo mantido: não há atualização desde 27 de maio de 2025 (última versão v3.10.0, de 25 de fevereiro de 2025). Confira a [página de versões](https://github.com/nomic-ai/gpt4all/releases) antes de depender dele. O LM Studio foi atualizado em 9 de dezembro de 2026 (0.4.3
+- Grátis localmente; nuvem opcional US$ 20 ou 100/mês
+- **LM Studio vs GPT4All** — O LM Studio pesquisa o Hugging Face no navegador integrado e lançou a 0.4.31 em 9 de dezembro de 2026 ([changelog](https://lmstudio.ai/changelog/lmstudio)). O GPT4All tem licença MIT e informa nos [requisitos de sistema](https://github.com/nomic-ai/gpt4all/blob/main/gpt4al
+- **LM Studio vs Jan** — O LM Studio é de código fechado, embora a política de privacidade informe que não há telemetria; ele roda modelos GGUF e, no Apple Silicon, MLX. O Jan usa Apache 2.0, só coleta análises com seu consentimento e lançou a v0.8.8 em 28 de outubro de 2026. Escolha o Jan se o código
+- Quero um navegador de modelos do Hugging Face integrado e muitos ajustes
+- **LM Studio** — A busca integrada consulta o Hugging Face. Ele roda modelos GGUF e, no Apple Silicon, MLX.
+- **Jan** — Modelos sugeridos no app e importação do Hugging Face para os demais.
+- **GPT4All** — Um catálogo curto de modelos populares e arquivos GGUF adicionados manualmente para o resto.
+- Você pode usar seus próprios arquivos GGUF: no LM Studio com o [comando `lms import`](https://lmstudio.ai/docs/cli/local-models/import), no Jan pela importação de modelos e no GPT4All pela pasta de modelos.
+- **A maioria deve começar pelo LM Studio.** Ele tem um navegador de modelos do Hugging Face integrado e muitos ajustes. O Jan é a escolha se código aberto e privacidade importam mais; o GPT4All só se você aceitar seu status de manutenção.
+- Estado de manutenção: a última versão do GPT4All é a v3.10.0, de 25 de fevereiro de 2025, e o repositório foi atualizado pela última vez em 27 de maio de 2025. Ele ainda instala em hardware compatível, mas o catálogo integrado pode não ter modelos recentes, e correções feitas após a v3.10.0 não estã
+- Você pode instalar os três lado a lado; eles leem o mesmo formato GGUF, então dá para reaproveitar os modelos baixados.
+- Os três apps podem ser instalados e usados localmente de graça, em casa e no trabalho. Jan e GPT4All são de código aberto (Apache 2.0 e MIT); o LM Studio é proprietário. O LM Studio também vende planos opcionais em nuvem para o agente Bionic: Bionic+ por US$ 20 e Pro por US$ 100 ao mês ([preços](htt
+- Para a maioria das pessoas que querem um navegador de modelos integrado grande e atualizações regulares, sim. O LM Studio tem um navegador de modelos integrado e é atualizado com regularidade. O GPT4All é a melhor opção apenas em máquinas com muito pouca RAM ou quando você precisa de uma base de cód
+- O GPT4All não lança versão desde a v3.10.0, de 25 de fevereiro de 2025, e o último push no repositório principal foi em 27 de maio de 2025 (GitHub). Pode não estar mais sendo mantido. O LM Studio lançou a 0.4.31 em 9 de dezembro de 2026, e o repositório do Jan foi atualizado em 23 de novembro de 202
+- O LM Studio tem mais ajustes e suporte a MLX. O Jan é open source (Apache 2.0), não tem telemetria por padrão e também se conecta a provedores de nuvem e servidores MCP. Escolha o LM Studio pelo tamanho da biblioteca, e o Jan quando open source ou padrões de privacidade importarem mais.
+- LM Studio e Jan estão em dia. O LM Studio lançou a 0.4.28 em 31 de outubro, a 0.4.29 em 25 de novembro, a 0.4.30 em 5 de dezembro e a 0.4.31 em 9 de dezembro de 2026. A última versão do Jan é a v0.8.8, de 28 de outubro de 2026, e o repositório ainda recebia trabalho em 23 de novembro de 2026. A últi
+- Sim, os três carregam arquivos GGUF padrão, mas organizam as pastas de formas diferentes. O [comando `lms import`](https://lmstudio.ai/docs/cli/local-models/import) do LM Studio pode copiar um arquivo existente ou vinculá-lo (hard link ou link simbólico), evitando uma segunda cópia.
+- Não. Os três rodam só com CPU, em Macs com Apple Silicon, com GPUs AMD e com GPUs NVIDIA. A inferência só com CPU é mais lenta, mas utilizável para conversar com modelos menores como o Phi-4 Mini. Em Macs com Intel é diferente: o LM Studio não os suporta, e o Jan não roda modelos locais neles desde 
+- Para comparar, sim: os três carregam GGUF. O uso de disco só fica baixo se os apps compartilharem os mesmos arquivos. No dia a dia, escolha um, porque o histórico de conversas não migra.
+- Qual dos três apps tem interface em português?
+- O LM Studio oferece muitos idiomas de interface, incluindo português do Brasil e de Portugal, inglês, espanhol, alemão, francês, japonês, chinês, coreano e árabe ([configurações de idioma](https://lmstudio.ai/docs/app/user-interface/languages)). O código-fonte do Jan inclui traduções para português 
+- Notas de versão oficiais, usadas para as versões 0.4.26 (13 de outubro) a 0.4.31 (9 de dezembro de 2026).
+- Lista de versões com a v0.8.8 (28 de outubro de 2026) como a mais recente.
+- Página do fabricante com 16 GB de RAM como mínimo (8 GB para modelos de 3B).
+- Página oficial que recomenda 16 GB+ de RAM no macOS e pelo menos 16 GB no Windows.
+- Página oficial com 8 GB de RAM como mínimo (16 GB recomendados).
+- Política oficial que indica ausência de telemetria e de rastreamento por usuário.
+- Página oficial sobre análises com consentimento via PostHog EU e sem rastreamento de chats ou arquivos.
+- https://lmstudio.ai/pricing
+- Planos oficiais dos recursos opcionais em nuvem do Bionic.
+- https://docs.jan.ai/desktop/install/mac
+- Página oficial sobre suporte a Macs Apple Silicon e Intel.
+- https://lmstudio.ai/docs/app/user-interface/languages
+- LM Studio: idiomas da interface
+- Lista oficial de idiomas da interface.
+- LM Studio وJan وGPT4All من أشهر تطبيقات سطح المكتب الملائمة للمبتدئين لتشغيل نماذج LLM محلياً في 2026. يتميز LM Studio بمتصفح نماذج Hugging Face مدمج وإعدادات كثيرة، وJan مفتوح المصدر بتصميم يركّز على الخصوصية، وGPT4All يضم LocalDocs لكنه بلا إصدار جديد منذ فبراير 2025.
+- **LM Studio الأفضل للمستخدمين المتقدمين — متصفح نماذج مدمج وإعدادات كثيرة. Jan الأفضل للخصوصية — مفتوح المصدر وبلا تتبّع افتراضياً. GPT4All لا إصدار جديد منه منذ فبراير 2025، لذا فضّل Jan لتطبيق مُصان. الثلاثة مجانية.**
+- اختر LM Studio إن أردت متصفح نماذج مدمج وإعدادات كثيرة. واختر Jan إن أردت واجهة نظيفة وشفرة مفتوحة بالكامل وبلا تتبّع افتراضياً. واختر GPT4All فقط إن كان جهازك قديماً (8 GB RAM، بلا GPU) وتقبل أنه بلا إصدار جديد منذ فبراير 2025.
+- يتميز LM Studio بمتصفح نماذج Hugging Face مدمج وإعدادات كثيرة — الأنسب للمستخدمين المتقدمين.
+- ربما لم يعد GPT4All يحظى بالصيانة: لا يوجد أي تحديث منذ 27 مايو 2025 (أحدث إصدار v3.10.0 بتاريخ 25 فبراير 2025). تحقّق من [صفحة الإصدارات](https://github.com/nomic-ai/gpt4all/releases) قبل الاعتماد عليه. آخر تحديث لـ LM Studio كان في 9 ديسمبر 2026 (0.4.31)، ولـ Jan في 23 نوفمبر 2026 (المستودع؛ أحدث 
+- مجاني محلياً؛ سحابة اختيارية بـ 20 أو 100 دولار شهرياً
+- **LM Studio مقابل GPT4All** — يبحث LM Studio في Hugging Face من متصفحه المدمج، وأصدر 0.4.31 في 9 ديسمبر 2026 ([سجل التغييرات](https://lmstudio.ai/changelog/lmstudio)). أما GPT4All فبرخصة MIT، وتذكر [متطلبات النظام](https://github.com/nomic-ai/gpt4all/blob/main/gpt4all-chat/system_requirements.md) حد
+- **LM Studio مقابل Jan** — LM Studio مغلق المصدر، مع أن سياسة الخصوصية تذكر عدم وجود تتبّع عن بُعد؛ ويشغّل نماذج GGUF، وعلى Apple Silicon نماذج MLX أيضاً. Jan برخصة Apache 2.0، ولا يجمع تحليلات إلا بموافقتك، وأصدر v0.8.8 في 28 أكتوبر 2026. اختر Jan إن كان المصدر المفتوح أهم لديك من متصفح النماذج والإ
+- أريد متصفح نماذج مدمج وإعدادات كثيرة
+- **LM Studio** — البحث المدمج يستعلم من Hugging Face. ويشغّل نماذج GGUF، وعلى Apple Silicon نماذج MLX أيضاً.
+- **Jan** — نماذج مقترحة داخل التطبيق، واستيراد من Hugging Face لغيرها.
+- **GPT4All** — فهرس قصير للنماذج الشائعة، وملفات GGUF تُضاف يدوياً لما سواها.
+- يمكنك استخدام ملفات GGUF الخاصة بك: في LM Studio عبر [الأمر `lms import`](https://lmstudio.ai/docs/cli/local-models/import)، وفي Jan عبر استيراد النماذج، وفي GPT4All عبر مجلد النماذج.
+- **على معظم المستخدمين البدء بـ LM Studio.** فهو يملك متصفح نماذج مدمج وإعدادات كثيرة. وJan هو الخيار إذا كان المصدر المفتوح والخصوصية الأهم؛ أما GPT4All فلا يُختار إلا إذا قبلت حالة صيانته.
+- حالة الصيانة: أحدث إصدار من GPT4All هو v3.10.0 بتاريخ 25 فبراير 2025، وآخر تحديث لمستودعه كان في 27 مايو 2025. لا يزال قابلاً للتثبيت على العتاد المدعوم، لكن فهرسه المدمج قد يفتقر إلى النماذج الأحدث، والإصلاحات اللاحقة لـ v3.10.0 غير متاحة في أي إصدار. اختر Jan إن أردت تطبيقاً مفتوح المصدر يحظى بالص
+- يمكنك تثبيت التطبيقات الثلاثة معاً؛ فهي تقرأ صيغة GGUF نفسها، ويمكنك إعادة استخدام النماذج المنزّلة.
+- يمكن تثبيت التطبيقات الثلاثة واستخدامها محلياً مجاناً في المنزل والعمل. Jan وGPT4All مفتوحا المصدر (Apache 2.0 وMIT)، أما LM Studio فمغلق المصدر. ويبيع LM Studio أيضاً خططاً سحابية اختيارية لوكيله Bionic: خطة Bionic+ بـ 20 دولاراً وخطة Pro بـ 100 دولار شهرياً ([الأسعار](https://lmstudio.ai/pricing)،
+- لمعظم الناس الذين يريدون متصفح نماذج مدمجاً كبيراً وتحديثات منتظمة، نعم. لدى LM Studio متصفح نماذج مدمج ويُحدَّث بانتظام. GPT4All أنسب فقط على الأجهزة ذات ذاكرة RAM قليلة جداً أو حين تحتاج قاعدة شفرة بترخيص MIT.
+- لم يصدر GPT4All أي إصدار منذ v3.10.0 في 25 فبراير 2025، وآخر دفع إلى مستودعه الرئيسي كان في 27 مايو 2025 (GitHub)، وربما لم يعد يحظى بالصيانة. أصدر LM Studio النسخة 0.4.31 في 9 ديسمبر 2026، وحُدّث مستودع Jan في 23 نوفمبر 2026.
+- لدى LM Studio إعدادات أكثر ودعم لـ MLX. Jan مفتوح المصدر (Apache 2.0)، وبلا قياس عن بُعد افتراضياً، ويتصل أيضاً بمزوّدي السحابة وخوادم MCP. اختر LM Studio لحجم المكتبة، واختر Jan حين يهمك المصدر المفتوح أو إعدادات الخصوصية أكثر.
+- كل من LM Studio وJan محدّث. أصدر LM Studio النسخة 0.4.28 في 31 أكتوبر، و0.4.29 في 25 نوفمبر، و0.4.30 في 5 ديسمبر، و0.4.31 في 9 ديسمبر 2026. وأحدث إصدار من Jan هو v0.8.8 بتاريخ 28 أكتوبر 2026، واستمر العمل في مستودعه حتى 23 نوفمبر 2026. أما أحدث إصدار من GPT4All فهو v3.10.0 بتاريخ 25 فبراير 2025.
+- نعم، تحمّل التطبيقات الثلاثة ملفات GGUF القياسية، لكن تنظيم مجلداتها يختلف. يستطيع [الأمر `lms import`](https://lmstudio.ai/docs/cli/local-models/import) في LM Studio نسخ ملف موجود أو ربطه برابط صلب أو رمزي، فتتجنب نسخة ثانية.
+- لا. تعمل الثلاثة بالمعالج فقط، وعلى أجهزة Mac بشرائح Apple Silicon، وبوحدات AMD وNVIDIA. الاستدلال بالمعالج فقط أبطأ لكنه صالح للدردشة مع نماذج أصغر مثل Phi-4 Mini. أما أجهزة Mac بمعالج Intel فالأمر مختلف: LM Studio لا يدعمها، وJan لا يشغّل عليها نماذج محلية منذ v0.8.5.
+- للمقارنة نعم: تحمّل الثلاثة ملفات GGUF. لكن استهلاك القرص يبقى منخفضاً فقط إذا تشاركت التطبيقات الملفات نفسها. للاستخدام اليومي اختر واحداً، لأن سجل المحادثات لا ينتقل بينها.
+- أي التطبيقات الثلاثة يوفر واجهة باللغة العربية؟
+- يقدم LM Studio لغات واجهة كثيرة منها العربية والإنجليزية والألمانية والفرنسية واليابانية والصينية والكورية ([إعدادات اللغة](https://lmstudio.ai/docs/app/user-interface/languages)). وتتضمن شيفرة Jan المصدرية ترجمات للألمانية والفرنسية والإسبانية والبرتغالية البرازيلية واليابانية والصينية والكورية وغي
+- ملاحظات الإصدار الرسمية، استُخدمت للإصدارات من 0.4.26 (13 أكتوبر) إلى 0.4.31 (9 ديسمبر 2026).
+- قائمة إصدارات تُظهر v0.8.8 (28 أكتوبر 2026) أحدث إصدار.
+- صفحة الشركة المطورة التي تذكر 16 GB من الذاكرة كحد أدنى (8 GB لنماذج 3B).
+- صفحة رسمية توصي بـ 16 GB+ من الذاكرة على macOS و16 GB على الأقل على Windows.
+- صفحة رسمية تذكر 8 GB من الذاكرة كحد أدنى (16 GB موصى بها).
+- سياسة رسمية تذكر عدم وجود تتبّع عن بُعد أو تتبّع خاص بالمستخدم.
+- صفحة رسمية تصف التحليلات بموافقة المستخدم عبر PostHog EU وعدم تتبّع المحادثات أو الملفات.
+- https://lmstudio.ai/pricing
+- الخطط الرسمية لميزات Bionic السحابية الاختيارية.
+- https://docs.jan.ai/desktop/install/mac
+- صفحة رسمية عن دعم أجهزة Apple Silicon وIntel.
+- https://lmstudio.ai/docs/app/user-interface/languages
+- القائمة الرسمية للغات الواجهة.
+
+## 2026-12-13 (vs origin/main)
+- LM Studio, Jan, and GPT4All are three widely used beginner-friendly desktop apps for running local LLMs in 2026. LM Studio has a built-in Hugging Face model browser and many controls, Jan is open source with a privacy-first design, and GPT4All has a built-in LocalDocs feature but has had no release 
+- **LM Studio wins for power users — built-in model browser, many controls. Jan wins for privacy-conscious users — open source, no telemetry by default. GPT4All has had no release since February 2025, so prefer Jan for a maintained app. All three are free.**
+- Pick LM Studio if you want a built-in Hugging Face model browser and many controls. Pick Jan if you want a clean UI, fully open-source code, and no telemetry by default. Pick GPT4All only if you have an older PC (8 GB RAM, no GPU) and accept that it has had no release since February 2025.
+- LM Studio — model browser and many controls; best for power users
+- Jan — fully open source, no telemetry by default; best for privacy-first users
+- LM Studio has a built-in Hugging Face model browser and many controls — wins for power users.
+- GPT4All may no longer be maintained: no update since 27 May 2025 (latest release v3.10.0, 25 February 2025). Check the [release page](https://github.com/nomic-ai/gpt4all/releases) before relying on it. LM Studio was last updated on 9 December 2026 (0.4.31) and Jan on 23 November 2026 (repository; la
+- Free locally; optional cloud $20 or $100/mo
+- **LM Studio is updated more recently than GPT4All; GPT4All is MIT-licensed. Jan and GPT4All publish their source code, LM Studio does not.**
+- **LM Studio vs GPT4All** — LM Studio searches Hugging Face from its built-in browser and released 0.4.31 on 9 December 2026 ([changelog](https://lmstudio.ai/changelog/lmstudio)). GPT4All is MIT-licensed and lists 16 GB RAM as its minimum (8 GB for 3B-parameter models) in its [system requirements](ht
+- **LM Studio vs Jan** — LM Studio is closed source, although its privacy policy states there is no telemetry; it runs GGUF models and, on Apple Silicon, MLX models. Jan is Apache 2.0, collects analytics only if you opt in and released v0.8.8 on 28 October 2026. Choose Jan when open source matters mor
+- I want a built-in Hugging Face model browser and many controls
+- **LM Studio** — The built-in search pulls from Hugging Face. It runs GGUF models and, on Apple Silicon, MLX models.
+- **Jan** — Suggested models in the app, plus Hugging Face import for others.
+- **GPT4All** — A short featured catalog of popular models, plus manual GGUF files for anything else.
+- You can bring your own GGUF files: LM Studio with the [`lms import` command](https://lmstudio.ai/docs/cli/local-models/import), Jan through its model import, GPT4All through its models folder.
+- **The main privacy difference is what you can audit: Jan and GPT4All publish their source code.** Each app handles telemetry differently:
+- **Most users should start with LM Studio.** It has a built-in Hugging Face model browser and many controls. Jan is the pick if open-source code and privacy matter most; GPT4All only if you accept its maintenance status.
+- Maintenance status: GPT4All\'s latest release is v3.10.0 from 25 February 2025 and its repository was last updated on 27 May 2025. It still installs on supported hardware, but newer models may be missing from its built-in catalog and fixes made after v3.10.0 are not in any release. Prefer Jan if you
+- You can install all three side by side; they read the same GGUF format, so you can reuse downloaded models.
+- All three apps are free to install and use locally, at home and at work. Jan and GPT4All are open source (Apache 2.0 and MIT); LM Studio is proprietary. LM Studio also sells optional cloud plans for its Bionic agent: Bionic+ at $20 and Pro at $100 a month ([pricing](https://lmstudio.ai/pricing), lis
+- For most people who want a built-in model browser and regular updates, yes. LM Studio searches Hugging Face in the app and is updated regularly. GPT4All is the better fit only on machines with very little RAM or when you need an MIT-licensed code base.
+- GPT4All has published no release since v3.10.0 on 25 February 2025, and the last push to its main repository was on 27 May 2025 (GitHub). It may no longer be maintained. LM Studio released 0.4.31 on 9 December 2026, and Jan’s repository was last updated on 23 November 2026.
+- LM Studio has more controls and MLX support. Jan is open source (Apache 2.0), has no telemetry by default and also connects to cloud providers and MCP servers. Pick LM Studio for model search and controls, and Jan when open source or privacy defaults matter more.
+- LM Studio and Jan are both current. LM Studio released 0.4.28 on 31 October, 0.4.29 on 25 November, 0.4.30 on 5 December and 0.4.31 on 9 December 2026. Jan’s latest release is v0.8.8 from 28 October 2026, with work continuing in its repository on 23 November 2026. GPT4All’s latest release is v3.10.0
+- Yes, all three load standard GGUF files, but their folder layouts differ. LM Studio’s [`lms import` command](https://lmstudio.ai/docs/cli/local-models/import) can copy, hard-link or symlink an existing file, which avoids a second copy.
+- No. All three run on CPU only, on Apple Silicon Macs, on AMD GPUs, and on NVIDIA GPUs. CPU-only inference is slower but usable for chat with smaller models like Phi-4 Mini. On Intel Macs the picture is different: LM Studio does not support them, and Jan runs no local models on them since v0.8.5.
+- For comparison, yes: all three load GGUF files. Disk use stays low only if the apps share the same files. For daily use, pick one and stick with it, because chat history does not move between apps.
+- Which of the three apps has an interface in your language?
+- LM Studio offers many interface languages, including English, German, French, Spanish, Portuguese, Japanese, Chinese, Korean and Arabic ([language settings](https://lmstudio.ai/docs/app/user-interface/languages)). Jan’s source code includes translations for German, French, Spanish, Brazilian Portugu
+- Official release notes, used for releases 0.4.26 (13 October) to 0.4.31 (9 December 2026).
+- Release list showing v0.8.8 (28 October 2026) as the latest release.
+- Vendor page listing 16 GB RAM as the minimum (8 GB for 3B-parameter models).
+- Official page recommending 16 GB+ RAM on macOS and at least 16 GB on Windows.
+- Official page listing 8 GB RAM as the minimum (16 GB recommended).
+- Official policy stating the app has no telemetry or user-specific tracking.
+- Official page describing opt-in analytics via PostHog EU and no tracking of chats or files.
+- https://lmstudio.ai/pricing
+- Official plans for the optional Bionic cloud features.
+- https://docs.jan.ai/desktop/install/mac
+- Official page on Apple Silicon and Intel Mac support.
+- https://lmstudio.ai/docs/app/user-interface/languages
+- LM Studio: Interface languages
+- Official list of interface languages.
+- [LM Studio vs Jan AI](/local-llms/lm-studio-vs-jan-ai) — the two-app comparison in more detail.
+- LM Studio, Jan und GPT4All sind 2026 drei verbreitete, anfängerfreundliche Desktop-Apps für lokale LLMs. LM Studio bietet einen eingebauten Hugging-Face-Modell-Browser und viele Einstellungen, Jan ist quelloffen mit Fokus auf Datenschutz, und GPT4All bringt LocalDocs mit, wurde aber seit Februar 202
+- **LM Studio gewinnt bei Power-Usern — eingebauter Hugging-Face-Modell-Browser, viele Einstellungen. Jan gewinnt bei Datenschutz — Open Source, standardmäßig keine Telemetrie. GPT4All hat seit Februar 2025 kein Release mehr; für eine gepflegte App empfiehlt sich Jan. Alle drei sind kostenlos.**
+- Wählen Sie LM Studio, wenn Sie einen eingebauten Hugging-Face-Modell-Browser und viele Einstellungen wollen. Wählen Sie Jan für eine saubere Oberfläche, vollständig quelloffenen Code und standardmäßig keine Telemetrie. Wählen Sie GPT4All nur für einen älteren PC (8 GB RAM, keine GPU) und nur, wenn S
+- LM Studio — Modell-Browser für Hugging Face und viele Einstellungen; ideal für Power-User
+- Jan — vollständig Open Source, standardmäßig keine Telemetrie; ideal für datenschutzbewusste Nutzer
+- LM Studio hat einen eingebauten Hugging-Face-Modell-Browser und viele Einstellungen — ideal für Power-User.
+- GPT4All wird möglicherweise nicht mehr gepflegt: seit dem 27. Mai 2025 kein Update (letztes Release v3.10.0 vom 25. Februar 2025). Prüfen Sie die [Release-Seite](https://github.com/nomic-ai/gpt4all/releases), bevor Sie sich darauf verlassen. LM Studio wurde zuletzt am 9. Dezember 2026 aktualisiert (
+- Lokal gratis; Cloud optional 20 oder 100 $/Monat
+- **LM Studio wurde zuletzt aktueller gepflegt als GPT4All; GPT4All steht unter MIT-Lizenz. Jan und GPT4All legen ihren Quellcode offen, LM Studio nicht.**
+- **LM Studio vs GPT4All** — LM Studio durchsucht Hugging Face im eingebauten Browser und hat am 9. Dezember 2026 Version 0.4.31 veröffentlicht ([Changelog](https://lmstudio.ai/changelog/lmstudio)). GPT4All steht unter MIT-Lizenz und nennt in seinen [Systemanforderungen](https://github.com/nomic-ai/gp
+- **LM Studio vs Jan** — LM Studio ist Closed Source, laut Datenschutzerklärung aber ohne Telemetrie; es führt GGUF-Modelle und auf Apple Silicon auch MLX-Modelle aus. Jan steht unter Apache 2.0, erfasst Analytics nur mit Zustimmung und hat am 28. Oktober 2026 v0.8.8 veröffentlicht. Wählen Sie Jan, we
+- Ich möchte einen eingebauten Hugging-Face-Modell-Browser und viele Einstellungen
+- **LM Studio** — Die eingebaute Suche greift auf Hugging Face zu. Es führt GGUF-Modelle und auf Apple Silicon auch MLX-Modelle aus.
+- **Jan** — Vorgeschlagene Modelle in der App, weitere per Import von Hugging Face.
+- **GPT4All** — Kurzer Katalog populärer Modelle, alles andere als eigene GGUF-Datei.
+- Eigene GGUF-Dateien sind möglich: in LM Studio mit dem [Befehl `lms import`](https://lmstudio.ai/docs/cli/local-models/import), in Jan über den Modell-Import, in GPT4All über den Modellordner.
+- **Der wichtigste Unterschied beim Datenschutz ist die Prüfbarkeit: Jan und GPT4All legen ihren Quellcode offen.** Jede App geht mit Telemetrie anders um:
+- Nicht in Mindestanforderungen
+- **Die meisten sollten mit LM Studio starten.** Es hat einen eingebauten Hugging-Face-Modell-Browser und viele Einstellungen. Jan ist die Wahl, wenn quelloffener Code und Datenschutz am wichtigsten sind; GPT4All nur, wenn Sie seinen Wartungsstatus akzeptieren.
+- Wartungsstatus: Das jüngste Release von GPT4All ist v3.10.0 vom 25. Februar 2025, das Repository wurde zuletzt am 27. Mai 2025 aktualisiert. Die App lässt sich auf unterstützter Hardware weiterhin installieren, neuere Modelle können im eingebauten Katalog aber fehlen, und Korrekturen nach v3.10.0 st
+- Sie können alle drei parallel installieren; sie lesen dasselbe GGUF-Format, sodass Sie geladene Modelle weiterverwenden können.
+- Alle drei Apps lassen sich kostenlos installieren und lokal nutzen, privat wie beruflich. Jan und GPT4All sind quelloffen (Apache 2.0 bzw. MIT), LM Studio ist proprietär. LM Studio verkauft außerdem optionale Cloud-Tarife für seinen Agenten Bionic: Bionic+ für 20 US-Dollar und Pro für 100 US-Dollar 
+- Für die meisten Nutzer, die einen eingebauten Modell-Browser und regelmäßige Updates wollen, ja. LM Studio durchsucht Hugging Face direkt in der App und wird regelmäßig aktualisiert. GPT4All passt nur auf Rechnern mit sehr wenig RAM besser oder wenn Sie eine MIT-lizenzierte Codebasis brauchen.
+- GPT4All hat seit v3.10.0 am 25. Februar 2025 kein Release veröffentlicht, der letzte Push ins Haupt-Repository war am 27. Mai 2025 (GitHub). Möglicherweise wird die App nicht mehr gepflegt. LM Studio hat am 9. Dezember 2026 Version 0.4.31 veröffentlicht, das Repository von Jan wurde zuletzt am 23. N
+- LM Studio bringt mehr Einstellungen und MLX-Unterstützung mit. Jan ist Open Source (Apache 2.0), hat standardmäßig keine Telemetrie und verbindet sich auch mit Cloud-Anbietern und MCP-Servern. Wählen Sie LM Studio für Modellsuche und Einstellungen und Jan, wenn Open Source oder Datenschutz-Voreinste
+- LM Studio und Jan sind beide aktuell. LM Studio veröffentlichte 0.4.28 am 31. Oktober, 0.4.29 am 25. November, 0.4.30 am 5. Dezember und 0.4.31 am 9. Dezember 2026. Das jüngste Release von Jan ist v0.8.8 vom 28. Oktober 2026, im Repository wurde noch am 23. November 2026 gearbeitet. Das jüngste Rele
+- Ja, alle drei laden Standard-GGUF-Dateien, ihre Ordnerstrukturen unterscheiden sich jedoch. Der [Befehl `lms import`](https://lmstudio.ai/docs/cli/local-models/import) von LM Studio kann eine vorhandene Datei kopieren oder per Hardlink bzw. Symlink einbinden, sodass keine zweite Kopie nötig ist.
+- Nein. Alle drei laufen nur mit CPU, auf Apple-Silicon-Macs, auf AMD-GPUs und auf NVIDIA-GPUs. Reine CPU-Inferenz ist langsamer, aber für Chats mit kleineren Modellen wie Phi-4 Mini nutzbar. Auf Intel-Macs gilt: LM Studio unterstützt sie nicht, und Jan führt dort seit v0.8.5 keine lokalen Modelle aus
+- Zum Vergleichen ja: Alle drei laden GGUF-Dateien. Der Speicherbedarf bleibt nur dann niedrig, wenn die Apps dieselben Dateien nutzen. Für den Alltag wählen Sie eine App, denn der Chatverlauf wandert nicht mit.
+- Welche der drei Apps gibt es mit deutscher Oberfläche?
+- LM Studio bietet viele Oberflächensprachen, darunter Deutsch, Englisch, Französisch, Spanisch, Portugiesisch, Japanisch, Chinesisch, Koreanisch und Arabisch ([Spracheinstellungen](https://lmstudio.ai/docs/app/user-interface/languages)). Der Quellcode von Jan enthält unter anderem Übersetzungen für D
+- Offizielle Release Notes zu den Versionen 0.4.26 (13. Oktober) bis 0.4.31 (9. Dezember 2026).
+- Release-Liste mit v0.8.8 (28. Oktober 2026) als jüngstem Release.
+- Herstellerseite mit 16 GB RAM als Minimum (8 GB für 3B-Modelle).
+- Offizielle Seite: 16 GB+ RAM auf macOS und mindestens 16 GB unter Windows empfohlen.
+- Offizielle Seite mit 8 GB RAM als Minimum (16 GB empfohlen).
+- Offizielle Erklärung: keine Telemetrie und kein nutzerspezifisches Tracking.
+- Offizielle Seite zu Opt-in-Analytics über PostHog EU ohne Tracking von Chats oder Dateien.
+- https://lmstudio.ai/pricing
+- Offizielle Tarife für die optionalen Cloud-Funktionen von Bionic.
+- https://docs.jan.ai/desktop/install/mac
+- Offizielle Seite zur Unterstützung von Apple Silicon und Intel-Macs.
+- https://lmstudio.ai/docs/app/user-interface/languages
+- LM Studio: Oberflächensprachen
+- Offizielle Liste der Oberflächensprachen.
+- LM Studio, Jan et GPT4All sont trois applications de bureau répandues et accessibles aux débutants pour exécuter des LLM locaux en 2026. LM Studio offre un navigateur de modèles Hugging Face intégré et de nombreux réglages, Jan est open source avec une approche axée sur la confidentialité, et GPT4Al
+- **LM Studio gagne pour les utilisateurs avancés — navigateur de modèles intégré, nombreux réglages. Jan gagne pour la confidentialité — open source, sans télémétrie par défaut. GPT4All n\'a plus de version depuis février 2025 : préférez Jan pour une app maintenue. Tous gratuits.**
+- Choisissez LM Studio pour un navigateur de modèles Hugging Face intégré et de nombreux réglages. Choisissez Jan pour une interface claire, un code entièrement open source et pas de télémétrie par défaut. Choisissez GPT4All seulement pour un ancien PC (8 Go de RAM, sans GPU) en acceptant qu\'il n\'a 
+- Jan — entièrement open source, sans télémétrie par défaut ; idéal pour la confidentialité
+- LM Studio a un navigateur de modèles Hugging Face intégré et de nombreux réglages — idéal pour les utilisateurs avancés.
+- GPT4All n\'est peut-être plus maintenu : aucune mise à jour depuis le 27 mai 2025 (dernière version v3.10.0, 25 février 2025). Vérifiez la [page des versions](https://github.com/nomic-ai/gpt4all/releases) avant de vous y fier. LM Studio a été mis à jour le 9 décembre 2026 (0.4.31) et Jan le 23 novem
+- Gratuit en local ; cloud en option 20 ou 100 $/mois
+- **LM Studio a été mis à jour plus récemment que GPT4All ; GPT4All est sous licence MIT. Jan et GPT4All publient leur code source, pas LM Studio.**
+- **LM Studio vs GPT4All** — LM Studio cherche dans Hugging Face depuis son navigateur intégré et a publié la 0.4.31 le 9 décembre 2026 ([journal](https://lmstudio.ai/changelog/lmstudio)). GPT4All est sous licence MIT et indique dans ses [exigences système](https://github.com/nomic-ai/gpt4all/blob/mai
+- **LM Studio vs Jan** — LM Studio est propriétaire, même si sa politique de confidentialité indique l’absence de télémétrie ; il exécute des modèles GGUF et, sur Apple Silicon, MLX. Jan est sous Apache 2.0, ne collecte des statistiques qu’avec votre accord et a publié la v0.8.8 le 28 octobre 2026. Ch
+- Je veux un navigateur de modèles Hugging Face intégré et de nombreux réglages
+- **LM Studio** — La recherche intégrée interroge Hugging Face. Il exécute des modèles GGUF et, sur Apple Silicon, MLX.
+- **Jan** — Des modèles proposés dans l’app, et l’import depuis Hugging Face pour les autres.
+- **GPT4All** — Un court catalogue de modèles populaires, et des fichiers GGUF ajoutés à la main pour le reste.
+- Vous pouvez apporter vos fichiers GGUF : dans LM Studio avec la [commande `lms import`](https://lmstudio.ai/docs/cli/local-models/import), dans Jan via l’import de modèles, dans GPT4All via son dossier de modèles.
+- **La principale différence côté vie privée est ce que vous pouvez auditer : Jan et GPT4All publient leur code source.** Chaque app gère la télémétrie différemment :
+- **La plupart des utilisateurs devraient commencer par LM Studio.** Il offre un navigateur de modèles Hugging Face intégré et de nombreux réglages. Jan est le choix si le code open source et la confidentialité priment ; GPT4All seulement si vous acceptez son état de maintenance.
+- État de maintenance : la dernière version de GPT4All est la v3.10.0 du 25 février 2025 et son dépôt a été mis à jour pour la dernière fois le 27 mai 2025. L\'application s\'installe toujours sur du matériel pris en charge, mais des modèles récents peuvent manquer à son catalogue intégré et les corre
+- Vous pouvez installer les trois côte à côte ; elles lisent le même format GGUF, vous pouvez donc réutiliser les modèles téléchargés.
+- Les trois apps s’installent et s’utilisent gratuitement en local, à la maison comme au travail. Jan et GPT4All sont open source (Apache 2.0 et MIT) ; LM Studio est propriétaire. LM Studio vend aussi des formules cloud facultatives pour son agent Bionic : Bionic+ à 20 $ et Pro à 100 $ par mois ([tari
+- Pour la plupart des gens qui veulent un navigateur de modèles intégré et des mises à jour régulières, oui. LM Studio interroge Hugging Face depuis l’app et est mise à jour régulièrement. GPT4All convient mieux seulement sur des machines avec très peu de RAM ou si vous avez besoin d\'une base de code
+- GPT4All n’a publié aucune version depuis la v3.10.0 du 25 février 2025, et le dernier push dans son dépôt principal date du 27 mai 2025 (GitHub). L’app n’est peut-être plus maintenue. LM Studio a publié la 0.4.31 le 9 décembre 2026 et le dépôt de Jan a été mis à jour le 23 novembre 2026.
+- LM Studio propose plus de réglages et la prise en charge de MLX. Jan est open source (Apache 2.0), n\'a pas de télémétrie par défaut et se connecte aussi à des fournisseurs cloud et à des serveurs MCP. Choisissez LM Studio pour la recherche de modèles et les réglages, et Jan quand l\'open source ou 
+- LM Studio et Jan sont tous deux à jour. LM Studio a publié la 0.4.28 le 31 octobre, la 0.4.29 le 25 novembre, la 0.4.30 le 5 décembre et la 0.4.31 le 9 décembre 2026. La dernière version de Jan est la v0.8.8 du 28 octobre 2026, et son dépôt recevait encore des changements le 23 novembre 2026. La der
+- Oui, les trois chargent des fichiers GGUF standard, mais leurs dossiers sont organisés différemment. La [commande `lms import`](https://lmstudio.ai/docs/cli/local-models/import) de LM Studio peut copier un fichier existant ou le lier (lien physique ou symbolique), ce qui évite une seconde copie.
+- Non. Les trois fonctionnent sur CPU seul, sur Mac Apple Silicon, avec des GPU AMD et NVIDIA. L\'inférence sur CPU seul est plus lente mais utilisable pour discuter avec de petits modèles comme Phi-4 Mini. Sur les Mac Intel, c’est différent : LM Studio ne les prend pas en charge et Jan n’y exécute pl
+- Pour comparer, oui : les trois chargent des GGUF. L’espace disque ne reste limité que si les apps partagent les mêmes fichiers. Au quotidien, choisissez-en une, car l’historique des discussions ne suit pas.
+- Laquelle des trois apps a une interface en français ?
+- LM Studio propose de nombreuses langues d’interface, dont le français, l’anglais, l’allemand, l’espagnol, le portugais, le japonais, le chinois, le coréen et l’arabe ([réglages de langue](https://lmstudio.ai/docs/app/user-interface/languages)). Le code source de Jan contient des traductions pour le 
+- Notes de version officielles, utilisées pour les versions 0.4.26 (13 octobre) à 0.4.31 (9 décembre 2026).
+- Liste des versions, avec la v0.8.8 (28 octobre 2026) comme dernière version.
+- Page de l\'éditeur indiquant 16 Go de RAM minimum (8 Go pour les modèles 3B).
+- Page officielle recommandant 16 Go+ de RAM sur macOS et au moins 16 Go sous Windows.
+- Page officielle indiquant 8 Go de RAM minimum (16 Go conseillés).
+- Politique officielle indiquant l\'absence de télémétrie et de suivi propre à l\'utilisateur.
+- Page officielle décrivant des statistiques sur opt-in via PostHog EU et aucun suivi des discussions ou fichiers.
+- https://lmstudio.ai/pricing
+- Formules officielles des fonctions cloud facultatives de Bionic.
+- https://docs.jan.ai/desktop/install/mac
+- Jan : installation sur macOS
+- Page officielle sur la prise en charge des Mac Apple Silicon et Intel.
+- https://lmstudio.ai/docs/app/user-interface/languages
+- LM Studio : langues d’interface
+- Liste officielle des langues d’interface.
+- LM Studio、Jan、GPT4Allは、2026年にローカルLLMを動かすための初心者向けデスクトップアプリとして広く使われる3つです。LM Studioは内蔵のHugging Faceモデルブラウザと豊富な設定、Janはプライバシー重視のオープンソース、GPT4AllはLocalDocsを内蔵する一方で2025年2月以降リリースがありません。
+- **LM Studioは上級者向けで内蔵のHugging Faceモデルブラウザと豊富な設定、Janはプライバシー重視でオープンソース・デフォルトでテレメトリなし。GPT4Allは2025年2月以降リリースがないため、メンテナンスされたアプリならJanがおすすめです。3つとも無料です。**
+- Jan — 完全オープンソース、デフォルトでテレメトリなし。プライバシー重視ユーザー向け
+- LM Studioは内蔵のHugging Faceモデルブラウザと豊富な設定を備え、上級者向けです。
+- GPT4Allはメンテナンスされていない可能性があります。2025年5月27日以降、更新がありません（最新リリースは2025年2月25日のv3.10.0）。利用する前に[リリースページ](https://github.com/nomic-ai/gpt4all/releases)を確認してください。最終更新は、LM Studioが2026年12月9日（0.4.31）、Janが2026年11月23日（リポジトリ。最新リリースは2026年10月28日のv0.8.8）です。
+- ローカルは無料。クラウドは任意で月20または100ドル
+- **LM StudioはGPT4Allより最近まで更新されており、GPT4AllはMITライセンスです。JanとGPT4Allはソースコードを公開していますが、LM Studioは公開していません。**
+- **LM Studio vs GPT4All** — LM Studioは内蔵ブラウザからHugging Faceを検索でき、2026年12月9日に0.4.31を公開しました（[変更履歴](https://lmstudio.ai/changelog/lmstudio)）。GPT4AllはMITライセンスで、[システム要件](https://github.com/nomic-ai/gpt4all/blob/main/gpt4all-chat/system_requirements.md)の最小RAMは16 GB（3Bモデルは8 GB）、最新リリースは2025年2月25日のv3.10.0です。MI
+- **LM Studio vs Jan** — LM Studioはクローズドソースですが、プライバシーポリシーではテレメトリなしとされています。GGUFモデルに加え、Apple SiliconではMLXモデルも動きます。JanはApache 2.0で、利用分析は同意した場合のみ。2026年10月28日にv0.8.8を公開しました。LM Studioのモデルブラウザや設定よりオープンソースを重視するならJanを選んでください。
+- 内蔵のHugging Faceモデルブラウザと豊富な設定がほしい
+- **LM Studio** — 内蔵検索はHugging Faceを参照します。GGUFモデルに加え、Apple SiliconではMLXモデルも動きます。
+- **Jan** — アプリ内のおすすめモデルに加え、その他はHugging Faceからインポートできます。
+- **GPT4All** — 人気モデルの短いカタログと、その他は手動で追加するGGUFファイルです。
+- 手持ちのGGUFファイルも使えます。LM Studioは[`lms import`コマンド](https://lmstudio.ai/docs/cli/local-models/import)、Janはモデルのインポート、GPT4Allはモデルフォルダを使います。
+- **プライバシー面の主な違いは監査できるかどうかです。JanとGPT4Allはソースコードを公開しています。** 各アプリのテレメトリの扱いは異なります：
+- **多くの人はまずLM Studioから始めるのがおすすめです。** 内蔵のHugging Faceモデルブラウザと豊富な設定を備えています。オープンソースとプライバシーを最優先するならJan、GPT4Allはメンテナンス状況を受け入れられる場合に限ります。
+- メンテナンス状況：GPT4Allの最新リリースは2025年2月25日のv3.10.0で、リポジトリの最終更新は2025年5月27日です。対応ハードウェアには今もインストールできますが、内蔵カタログに新しいモデルがない場合があり、v3.10.0より後の修正はどのリリースにも含まれていません。メンテナンスされたオープンソースアプリが必要ならJanを、MITライセンスやLocalDocsを重視するならGPT4Allを選んでください。
+- 3つを並行してインストールできます。同じGGUF形式を読むため、ダウンロード済みのモデルを再利用できます。
+- 3つとも、個人でも仕事でも無料でインストールしてローカル利用できます。JanとGPT4Allはオープンソース（Apache 2.0とMIT）、LM Studioはプロプライエタリです。LM StudioはエージェントBionic向けの任意のクラウドプランも販売しています。Bionic+が月20ドル、Proが月100ドルです（[料金](https://lmstudio.ai/pricing)、2026年12月13日時点の表示価格）。ローカルモデルには不要です。
+- アプリ内モデルブラウザと定期的な更新を求めるほとんどの人にとってはそうです。LM StudioはアプリからHugging Faceを検索でき、定期的に更新されています。GPT4Allが適しているのは、RAMが非常に少ないマシンか、MITライセンスのコードベースが必要な場合に限られます。
+- GPT4Allは2025年2月25日のv3.10.0以降リリースがなく、メインリポジトリへの最後のプッシュは2025年5月27日です（GitHub）。メンテナンスされていない可能性があります。LM Studioは2026年12月9日に0.4.31を公開し、Janのリポジトリは2026年11月23日に更新されています。
+- LM Studioは設定が多く、MLXにも対応します。Janはオープンソース（Apache 2.0）で、デフォルトのテレメトリがなく、クラウドプロバイダーやMCPサーバーにも接続できます。モデル検索と設定ならLM Studio、オープンソースやプライバシーのデフォルト設定を重視するならJanを選んでください。
+- LM StudioとJanはどちらも最新の状態が保たれています。LM Studioは2026年に0.4.28（10月31日）、0.4.29（11月25日）、0.4.30（12月5日）、0.4.31（12月9日）を公開しました。Janの最新リリースは2026年10月28日のv0.8.8で、11月23日もリポジトリで開発が続いていました。GPT4Allの最新リリースは2025年2月25日のv3.10.0です。
+- はい。3つとも標準のGGUFファイルを読み込めますが、フォルダ構成は異なります。LM Studioの[`lms import`コマンド](https://lmstudio.ai/docs/cli/local-models/import)は、既存ファイルのコピー、ハードリンク、シンボリックリンクに対応しているため、二重保存を避けられます。
+- いいえ。3つともCPUのみ、Apple Siliconマック、AMD GPU、NVIDIA GPUで動作します。CPUのみの推論は遅くなりますが、Phi-4 Miniのような小型モデルとのチャットには十分実用的です。 Intel Macは別で、LM Studioは非対応、Janはv0.8.5以降Intel Macでローカルモデルを実行できません。
+- 比較が目的なら有効です。3つともGGUFを読み込めます。ただしディスク消費が抑えられるのは同じファイルを共有した場合だけです。日常利用は1つに絞ってください。チャット履歴はアプリ間で引き継がれません。
+- LM Studio・Jan・GPT4Allは日本語に対応していますか？
+- LM Studioは日本語を含む多くの表示言語を選べます（[言語設定](https://lmstudio.ai/docs/app/user-interface/languages)）。Janのソースコードには、日本語、中国語、韓国語、ドイツ語、フランス語などの翻訳が含まれています（アラビア語はありません）。GPT4Allに同梱されているのは英語、スペイン語（メキシコ）、イタリア語、ブラジルポルトガル語、ルーマニア語、中国語で、日本語の画面はありません。
+- 公式リリースノート。0.4.26（10月13日）〜0.4.31（2026年12月9日）の確認に使用。
+- v0.8.8（2026年10月28日）が最新であることを示すリリース一覧。
+- 最小RAMを16 GB（3Bモデルは8 GB）とするメーカーのページ。
+- macOSで16 GB以上、Windowsで少なくとも16 GBのRAMを推奨する公式ページ。
+- 最小RAMを8 GB（推奨16 GB）とする公式ページ。
+- テレメトリやユーザー固有のトラッキングがないと記載した公式ポリシー。
+- PostHog EUによるオプトイン方式の分析と、チャットやファイルを追跡しないことを説明する公式ページ。
+- https://lmstudio.ai/pricing
+- https://docs.jan.ai/desktop/install/mac
+- Apple SiliconとIntel Macの対応状況を示す公式ページ。
+- https://lmstudio.ai/docs/app/user-interface/languages
+- LM Studio、Jan和GPT4All是2026年运行本地LLM的三款常见、对新手友好的桌面应用。LM Studio拥有内置的Hugging Face模型浏览器和丰富的设置，Jan是注重隐私的开源应用，GPT4All内置LocalDocs，但自2025年2月以来没有新版本。
+- **LM Studio适合进阶用户——内置模型浏览器、设置丰富;Jan适合注重隐私的用户——开源、默认无遥测。GPT4All自2025年2月后再无新版本,需要持续维护的应用请选Jan。三者均免费。**
+- 想要内置的Hugging Face模型浏览器和丰富的设置，选LM Studio。想要简洁界面、完全开源代码和默认无遥测，选Jan。只有在使用旧电脑（8 GB内存、无GPU）并接受其自2025年2月以来没有新版本时，才选GPT4All。
+- LM Studio拥有内置的Hugging Face模型浏览器和丰富的设置——适合进阶用户。
+- GPT4All可能已停止维护：自2025年5月27日起没有任何更新（最新版本为2025年2月25日的v3.10.0）。使用前请先查看[发布页面](https://github.com/nomic-ai/gpt4all/releases)。LM Studio最近更新于2026年12月9日（0.4.31），Jan最近更新于2026年11月23日（代码仓库；最新版本为2026年10月28日的v0.8.8）。
+- **LM Studio的更新时间比GPT4All新；GPT4All采用MIT许可证。Jan和GPT4All公开源代码，LM Studio不公开。**
+- **LM Studio vs GPT4All** — LM Studio可在内置浏览器中搜索Hugging Face，并于2026年12月9日发布0.4.31（[更新日志](https://lmstudio.ai/changelog/lmstudio)）。GPT4All采用MIT许可证，[系统要求](https://github.com/nomic-ai/gpt4all/blob/main/gpt4all-chat/system_requirements.md)列出的最低内存为16 GB（3B模型为8 GB），最新版本是2025年2月25日的v3.10.0。除非MIT许可证是决定因素，否则选L
+- **LM Studio vs Jan** — LM Studio是闭源软件，不过其隐私政策称没有遥测；它可运行GGUF模型，在Apple Silicon上还可运行MLX模型。Jan采用Apache 2.0许可证，仅在你同意时收集使用分析，并于2026年10月28日发布v0.8.8。如果开源比LM Studio的模型浏览器和设置更重要，就选Jan。
+- 我想要内置的Hugging Face模型浏览器和丰富的设置
+- **LM Studio** — 内置搜索直接查询Hugging Face。可运行GGUF模型，在Apple Silicon上还可运行MLX模型。
+- **Jan** — 应用内提供推荐模型，其他模型可从Hugging Face导入。
+- **GPT4All** — 提供简短的热门模型目录，其他模型需手动添加GGUF文件。
+- 也可以使用自己的GGUF文件：LM Studio用[`lms import`命令](https://lmstudio.ai/docs/cli/local-models/import)，Jan用模型导入功能，GPT4All放入其模型文件夹。
+- **隐私方面的主要区别在于能否审查代码：Jan和GPT4All公开源代码。** 各应用处理遥测的方式不同：
+- **大多数用户应先从LM Studio开始。** 它拥有内置的Hugging Face模型浏览器和丰富的设置。若最看重开源代码与隐私，选Jan；鉴于维护状态，GPT4All仅适合能接受其维护状态的用户。
+- 维护状态：GPT4All最新版本是2025年2月25日的v3.10.0，代码仓库最后更新于2025年5月27日。它仍可安装在受支持的硬件上，但内置目录可能缺少较新的模型，v3.10.0之后的修复也没有包含在任何版本中。需要持续维护的开源应用请选Jan；更看重MIT许可证或LocalDocs时再选GPT4All。
+- 三款应用可以同时安装；它们读取相同的GGUF格式，已下载的模型可以重复使用。
+- 三款应用都可免费安装并在本地使用，个人和工作均可。Jan和GPT4All开源（Apache 2.0和MIT），LM Studio为专有软件。LM Studio还为其智能体Bionic提供可选云端套餐：Bionic+每月20美元，Pro每月100美元（[价格页](https://lmstudio.ai/pricing)，2026年12月13日的标价）。运行本地模型不需要这些套餐。
+- GPT4All自2025年2月25日的v3.10.0之后没有发布新版本，主仓库最后一次推送是2025年5月27日（GitHub），可能已停止维护。LM Studio于2026年12月9日发布0.4.31，Jan的仓库于2026年11月23日更新。
+- LM Studio和Jan都在持续更新。LM Studio在2026年先后发布0.4.28（10月31日）、0.4.29（11月25日）、0.4.30（12月5日）和0.4.31（12月9日）。Jan最新版本是2026年10月28日的v0.8.8，仓库在11月23日仍有更新。GPT4All最新版本是2025年2月25日的v3.10.0。
+- 可以，三者都能读取标准GGUF文件，但文件夹结构不同。LM Studio的[`lms import`命令](https://lmstudio.ai/docs/cli/local-models/import)支持复制、硬链接或符号链接现有文件，可避免重复存储。
+- 不需要。三款应用都能仅用CPU、在Apple Silicon Mac、AMD GPU和NVIDIA GPU上运行。纯CPU推理较慢，但搭配Phi-4 Mini等较小模型聊天仍可使用。 Intel Mac情况不同：LM Studio不支持，Jan自v0.8.5起无法在其上运行本地模型。
+- 如果是为了比较，可以：三者都能读取GGUF。只有共用同一批文件，磁盘占用才会低。日常使用建议固定一款，因为聊天记录无法在应用间迁移。
+- LM Studio提供多种界面语言，包括中文、英语、日语、韩语、德语、法语和阿拉伯语（[语言设置](https://lmstudio.ai/docs/app/user-interface/languages)）。Jan的源代码包含简体中文、繁体中文、日语、韩语、德语、法语等翻译，但没有阿拉伯语。GPT4All自带英语、西班牙语（墨西哥）、意大利语、巴西葡萄牙语、罗马尼亚语，以及简体和繁体中文。
+- 官方发布说明，用于确认0.4.26（10月13日）至0.4.31（2026年12月9日）。
+- 发布列表，显示v0.8.8（2026年10月28日）为最新版本。
+- 厂商页面，最低内存为16 GB（3B模型为8 GB）。
+- 官方页面，macOS推荐16 GB以上内存，Windows至少16 GB。
+- 官方页面，说明通过PostHog EU进行需用户同意的分析，且不跟踪聊天或文件。
+- https://lmstudio.ai/pricing
+- https://docs.jan.ai/desktop/install/mac
+- 关于Apple Silicon和Intel Mac支持情况的官方页面。
+- https://lmstudio.ai/docs/app/user-interface/languages
+- LM Studio, Jan y GPT4All son tres apps de escritorio extendidas y accesibles para ejecutar LLM locales en 2026. LM Studio tiene el navegador de modelos integrado más grande y más ajustes, Jan es de código abierto con un diseño centrado en la privacidad, y GPT4All integra LocalDocs pero no ha publica
+- Jan — completamente open source, sin telemetría por defecto; ideal para usuarios que priorizan la privacidad
+- Es posible que GPT4All ya no se mantenga: no tiene actualizaciones desde el 27 de mayo de 2025 (última versión v3.10.0, 25 de febrero de 2025). Revisa la [página de versiones](https://github.com/nomic-ai/gpt4all/releases) antes de depender de él. LM Studio se actualizó el 9 de diciembre de 2026 (0.4
+- Gratis en local; nube opcional 20 o 100 US$/mes
+- **LM Studio se ha actualizado más recientemente que GPT4All; GPT4All tiene licencia MIT. Jan y GPT4All publican su código fuente; LM Studio no.**
+- **LM Studio vs GPT4All** — LM Studio busca en Hugging Face desde su navegador integrado y publicó la 0.4.31 el 9 de diciembre de 2026 ([historial de cambios](https://lmstudio.ai/changelog/lmstudio)). GPT4All tiene licencia MIT y en sus [requisitos del sistema](https://github.com/nomic-ai/gpt4all/blo
+- **LM Studio vs Jan** — LM Studio es de código cerrado, aunque su política de privacidad indica que no hay telemetría; ejecuta modelos GGUF y, en Apple Silicon, MLX. Jan usa Apache 2.0, solo recoge analíticas si das tu consentimiento y publicó la v0.8.8 el 28 de octubre de 2026. Elige Jan si el códig
+- **LM Studio** — La búsqueda integrada consulta Hugging Face. Ejecuta modelos GGUF y, en Apple Silicon, MLX.
+- **Jan** — Modelos sugeridos en la app e importación desde Hugging Face para el resto.
+- **GPT4All** — Un catálogo corto de modelos populares y archivos GGUF añadidos a mano para lo demás.
+- Puedes usar tus propios archivos GGUF: en LM Studio con el [comando `lms import`](https://lmstudio.ai/docs/cli/local-models/import), en Jan con la importación de modelos y en GPT4All desde su carpeta de modelos.
+- **La principal diferencia de privacidad es lo que puedes auditar: Jan y GPT4All publican su código fuente.** Cada app gestiona la telemetría de forma distinta:
+- Estado de mantenimiento: la última versión de GPT4All es la v3.10.0 del 25 de febrero de 2025 y su repositorio se actualizó por última vez el 27 de mayo de 2025. Aún se instala en hardware compatible, pero su catálogo integrado puede carecer de modelos recientes y las correcciones posteriores a la v
+- Puedes instalar las tres a la vez; leen el mismo formato GGUF, así que puedes reutilizar los modelos descargados.
+- Las tres apps se instalan y se usan gratis en local, en casa y en el trabajo. Jan y GPT4All son de código abierto (Apache 2.0 y MIT); LM Studio es propietario. LM Studio también vende planes en la nube opcionales para su agente Bionic: Bionic+ por 20 US$ y Pro por 100 US$ al mes ([precios](https://l
+- GPT4All no publica ninguna versión desde la v3.10.0 del 25 de febrero de 2025, y el último push a su repositorio principal fue el 27 de mayo de 2025 (GitHub). Es posible que ya no se mantenga. LM Studio publicó la 0.4.31 el 9 de diciembre de 2026 y el repositorio de Jan se actualizó el 23 de noviemb
+- LM Studio y Jan están al día. LM Studio publicó la 0.4.28 el 31 de octubre, la 0.4.29 el 25 de noviembre, la 0.4.30 el 5 de diciembre y la 0.4.31 el 9 de diciembre de 2026. La última versión de Jan es la v0.8.8 del 28 de octubre de 2026, y su repositorio seguía activo el 23 de noviembre de 2026. La 
+- Sí, las tres cargan archivos GGUF estándar, pero organizan sus carpetas de forma distinta. El [comando `lms import`](https://lmstudio.ai/docs/cli/local-models/import) de LM Studio puede copiar un archivo existente o enlazarlo (enlace duro o simbólico), lo que evita una segunda copia.
+- No. Las tres funcionan solo con CPU, en Mac con Apple Silicon, con GPU AMD y con GPU NVIDIA. La inferencia solo con CPU es más lenta pero utilizable para chatear con modelos pequeños como Phi-4 Mini. En los Mac con Intel es distinto: LM Studio no los admite y Jan no ejecuta modelos locales en ellos 
+- Para comparar, sí: las tres cargan GGUF. El uso de disco solo se mantiene bajo si comparten los mismos archivos. Para el día a día elige una, porque el historial de chat no se traslada.
+- ¿Cuál de las tres apps tiene interfaz en español?
+- LM Studio ofrece muchos idiomas de interfaz, entre ellos español, inglés, alemán, francés, portugués, japonés, chino, coreano y árabe ([ajustes de idioma](https://lmstudio.ai/docs/app/user-interface/languages)). El código fuente de Jan incluye traducciones al español, alemán, francés, portugués de B
+- Notas de versión oficiales, usadas para las versiones 0.4.26 (13 de octubre) a 0.4.31 (9 de diciembre de 2026).
+- Lista de versiones con la v0.8.8 (28 de octubre de 2026) como la más reciente.
+- Página del fabricante con 16 GB de RAM como mínimo (8 GB para modelos de 3B).
+- Página oficial que recomienda 16 GB+ de RAM en macOS y al menos 16 GB en Windows.
+- Página oficial con 8 GB de RAM como mínimo (16 GB recomendados).
+- Política oficial que indica que no hay telemetría ni seguimiento por usuario.
+- Página oficial sobre analíticas con consentimiento vía PostHog EU y sin seguimiento de chats ni archivos.
+- https://lmstudio.ai/pricing
+- Planes oficiales de las funciones en la nube opcionales de Bionic.
+- https://docs.jan.ai/desktop/install/mac
+- Jan: instalación en macOS
+- Página oficial sobre la compatibilidad con Mac Apple Silicon e Intel.
+- https://lmstudio.ai/docs/app/user-interface/languages
+- LM Studio: idiomas de interfaz
+- Lista oficial de idiomas de interfaz.
+- LM Studio, Jan, GPT4All은 2026년 로컬 LLM 실행을 위한 대표적인 초보자 친화 데스크톱 앱입니다. LM Studio는 내장 Hugging Face 모델 브라우저와 다양한 설정을, Jan은 프라이버시 중심의 오픈소스를, GPT4All은 LocalDocs를 내장하고 있지만 2025년 2월 이후 새 릴리스가 없습니다.
+- **LM Studio는 파워 유저에게 최적 — 내장 Hugging Face 모델 브라우저와 다양한 설정. Jan은 프라이버시 중시 사용자에게 최적 — 오픈소스, 기본 설정에서 텔레메트리 없음. GPT4All은 2025년 2월 이후 새 릴리스가 없으므로 유지 관리되는 앱은 Jan을 권장합니다. 세 앱 모두 무료입니다.**
+- 내장 Hugging Face 모델 브라우저와 다양한 설정을 원하면 LM Studio를 고르세요. 깔끔한 UI, 완전 오픈소스 코드, 기본 설정에서 텔레메트리 없음을 원하면 Jan을 고르세요. GPT4All은 오래된 PC(RAM 8 GB, GPU 없음)이면서 2025년 2월 이후 새 릴리스가 없다는 점을 감수할 때만 고르세요.
+- LM Studio — 내장 모델 브라우저와 다양한 설정, 파워 유저에게 적합
+- Jan — 완전 오픈소스, 기본 설정에서 텔레메트리 없음; 개인정보를 중시하는 사용자에게 적합
+- LM Studio는 내장 Hugging Face 모델 브라우저와 다양한 설정을 갖춰 파워 유저에게 적합합니다.
+- GPT4All은 더 이상 유지 관리되지 않을 수 있습니다. 2025년 5월 27일 이후 업데이트가 없습니다(최신 릴리스는 2025년 2월 25일의 v3.10.0). 사용하기 전에 [릴리스 페이지](https://github.com/nomic-ai/gpt4all/releases)를 확인하세요. 마지막 업데이트는 LM Studio가 2026년 12월 9일(0.4.31), Jan이 2026년 11월 23일(저장소, 최신 릴리스는 2026년 10월 28일의 v0.8.8)입니다.
+- 로컬 무료, 클라우드는 선택 시 월 20 또는 100달러
+- **LM Studio는 GPT4All보다 최근에 업데이트되었고, GPT4All은 MIT 라이선스입니다. Jan과 GPT4All은 소스 코드를 공개하지만 LM Studio는 그렇지 않습니다.**
+- **LM Studio vs GPT4All** — LM Studio는 내장 브라우저에서 Hugging Face를 검색하며 2026년 12월 9일에 0.4.31을 출시했습니다([변경 기록](https://lmstudio.ai/changelog/lmstudio)). GPT4All은 MIT 라이선스이고 [시스템 요구 사항](https://github.com/nomic-ai/gpt4all/blob/main/gpt4all-chat/system_requirements.md)의 최소 RAM은 16 GB(3B 모델은 8 GB)이며, 최신 릴리스는 
+- **LM Studio vs Jan** — LM Studio는 비공개 소스이지만 개인정보 처리방침에는 텔레메트리가 없다고 되어 있습니다. GGUF 모델과, Apple Silicon에서는 MLX 모델도 실행합니다. Jan은 Apache 2.0이며 동의한 경우에만 사용 분석을 수집하고, 2026년 10월 28일에 v0.8.8을 출시했습니다. LM Studio의 모델 브라우저와 설정보다 오픈소스가 중요하면 Jan을 고르세요.
+- 내장 Hugging Face 모델 브라우저와 다양한 설정을 원합니다
+- **LM Studio** — 내장 검색이 Hugging Face를 조회합니다. GGUF 모델과, Apple Silicon에서는 MLX 모델도 실행합니다.
+- **Jan** — 앱의 추천 모델과, 그 밖의 모델은 Hugging Face에서 가져오기.
+- **GPT4All** — 인기 모델의 짧은 카탈로그와, 나머지는 직접 추가하는 GGUF 파일.
+- 직접 가진 GGUF 파일도 사용할 수 있습니다. LM Studio는 [`lms import` 명령](https://lmstudio.ai/docs/cli/local-models/import), Jan은 모델 가져오기, GPT4All은 모델 폴더를 씁니다.
+- **개인정보 보호에서 가장 큰 차이는 검증 가능 여부입니다. Jan과 GPT4All은 소스 코드를 공개합니다.** 앱마다 텔레메트리 처리 방식이 다릅니다:
+- **대부분의 사용자는 LM Studio로 시작하는 것이 좋습니다.** 내장 Hugging Face 모델 브라우저와 다양한 설정을 갖추고 있습니다. 오픈소스와 프라이버시가 가장 중요하면 Jan, GPT4All은 유지 관리 상태를 감수할 수 있을 때만 권합니다.
+- 유지 관리 상태: GPT4All의 최신 릴리스는 2025년 2월 25일의 v3.10.0이며 저장소의 마지막 업데이트는 2025년 5월 27일입니다. 지원 하드웨어에는 여전히 설치되지만 내장 카탈로그에 최신 모델이 없을 수 있고, v3.10.0 이후의 수정 사항은 어떤 릴리스에도 포함되어 있지 않습니다. 유지 관리되는 오픈소스 앱을 원하면 Jan을, MIT 라이선스나 LocalDocs가 더 중요하면 GPT4All을 고르세요.
+- 세 앱을 함께 설치할 수 있습니다. 같은 GGUF 형식을 읽으므로 내려받은 모델을 다시 쓸 수 있습니다.
+- 세 앱 모두 개인용과 업무용으로 무료 설치해 로컬에서 사용할 수 있습니다. Jan과 GPT4All은 오픈소스(Apache 2.0, MIT)이고 LM Studio는 비공개 소프트웨어입니다. LM Studio는 에이전트 Bionic용 선택형 클라우드 요금제도 판매합니다. Bionic+는 월 20달러, Pro는 월 100달러입니다([가격](https://lmstudio.ai/pricing), 2026년 12월 13일 표시가). 로컬 모델에는 필요 없습니다.
+- GPT4All은 2025년 2월 25일 v3.10.0 이후 릴리스가 없고, 메인 저장소의 마지막 푸시는 2025년 5월 27일입니다(GitHub). 더 이상 유지 관리되지 않을 수 있습니다. LM Studio는 2026년 12월 9일 0.4.31을 출시했고, Jan 저장소는 2026년 11월 23일에 업데이트되었습니다.
+- LM Studio와 Jan은 모두 계속 업데이트됩니다. LM Studio는 2026년에 0.4.28(10월 31일), 0.4.29(11월 25일), 0.4.30(12월 5일), 0.4.31(12월 9일)을 출시했습니다. Jan의 최신 릴리스는 2026년 10월 28일의 v0.8.8이며 11월 23일에도 저장소에서 작업이 이어졌습니다. GPT4All의 최신 릴리스는 2025년 2월 25일의 v3.10.0입니다.
+- 네, 세 앱 모두 표준 GGUF 파일을 불러오지만 폴더 구조가 다릅니다. LM Studio의 [`lms import` 명령](https://lmstudio.ai/docs/cli/local-models/import)은 기존 파일을 복사하거나 하드 링크·심볼릭 링크로 연결할 수 있어 중복 저장을 피할 수 있습니다.
+- 아니요. 세 앱 모두 CPU만으로, Apple Silicon Mac, AMD GPU, NVIDIA GPU에서 실행됩니다. CPU 전용 추론은 더 느리지만 Phi-4 Mini 같은 작은 모델과의 채팅에는 충분히 쓸 만합니다. Intel Mac은 다릅니다. LM Studio는 지원하지 않고, Jan은 v0.8.5부터 Intel Mac에서 로컬 모델을 실행하지 않습니다.
+- 비교 목적이라면 좋습니다. 세 앱 모두 GGUF를 불러옵니다. 같은 파일을 공유해야만 디스크 사용량이 적게 유지됩니다. 일상용으로는 하나를 정하세요. 채팅 기록은 앱 간에 옮겨지지 않습니다.
+- 세 앱 중 한국어 인터페이스를 지원하는 것은 무엇인가요?
+- LM Studio는 한국어를 포함한 여러 인터페이스 언어를 제공합니다([언어 설정](https://lmstudio.ai/docs/app/user-interface/languages)). Jan의 소스 코드에는 한국어, 일본어, 중국어, 독일어, 프랑스어 등의 번역이 있으며 아랍어는 없습니다. GPT4All에는 영어, 스페인어(멕시코), 이탈리아어, 브라질 포르투갈어, 루마니아어, 중국어가 포함되어 있고 한국어 화면은 없습니다.
+- 공식 릴리스 노트. 0.4.26(10월 13일)부터 0.4.31(2026년 12월 9일)까지 확인에 사용.
+- v0.8.8(2026년 10월 28일)이 최신임을 보여 주는 릴리스 목록.
+- 최소 RAM을 16 GB(3B 모델은 8 GB)로 안내하는 제조사 페이지.
+- macOS에서 16 GB 이상, Windows에서 최소 16 GB RAM을 권장하는 공식 페이지.
+- 최소 RAM 8 GB(권장 16 GB)를 안내하는 공식 페이지.
+- 텔레메트리와 사용자별 추적이 없다고 밝힌 공식 방침.
+- PostHog EU를 통한 동의 기반 분석과 채팅·파일 비추적을 설명하는 공식 페이지.
+- https://lmstudio.ai/pricing
+- 선택형 Bionic 클라우드 기능의 공식 요금제.
+- https://docs.jan.ai/desktop/install/mac
+- Apple Silicon 및 Intel Mac 지원에 관한 공식 페이지.
+- https://lmstudio.ai/docs/app/user-interface/languages
+- LM Studio, Jan e GPT4All são três apps de desktop bastante usados e amigáveis para iniciantes para rodar LLMs locais em 2026. O LM Studio tem um navegador de modelos do Hugging Face integrado e muitos ajustes, o Jan é de código aberto com foco em privacidade, e o GPT4All integra o LocalDocs, mas não
+- **LM Studio vence para usuários avançados — navegador de modelos integrado, muitos ajustes. Jan vence em privacidade — código aberto, sem telemetria por padrão. O GPT4All não tem versão nova desde fevereiro de 2025: prefira o Jan para um app mantido. Todos são gratuitos.**
+- Escolha o LM Studio se quer um navegador de modelos do Hugging Face integrado e muitos ajustes. Escolha o Jan se quer uma interface limpa, código totalmente aberto e sem telemetria por padrão. Escolha o GPT4All só se tem um PC antigo (8 GB de RAM, sem GPU) e aceita que ele não lança versão nova desd
+- Jan — totalmente open source, sem telemetria por padrão; ideal para usuários que priorizam a privacidade
+- O LM Studio tem um navegador de modelos do Hugging Face integrado e muitos ajustes — ideal para usuários avançados.
+- O GPT4All pode não estar mais sendo mantido: não há atualização desde 27 de maio de 2025 (última versão v3.10.0, de 25 de fevereiro de 2025). Confira a [página de versões](https://github.com/nomic-ai/gpt4all/releases) antes de depender dele. O LM Studio foi atualizado em 9 de dezembro de 2026 (0.4.3
+- Grátis localmente; nuvem opcional US$ 20 ou 100/mês
+- **O LM Studio foi atualizado mais recentemente que o GPT4All; o GPT4All tem licença MIT. Jan e GPT4All publicam o código-fonte; o LM Studio não.**
+- **LM Studio vs GPT4All** — O LM Studio pesquisa o Hugging Face no navegador integrado e lançou a 0.4.31 em 9 de dezembro de 2026 ([changelog](https://lmstudio.ai/changelog/lmstudio)). O GPT4All tem licença MIT e informa nos [requisitos de sistema](https://github.com/nomic-ai/gpt4all/blob/main/gpt4al
+- **LM Studio vs Jan** — O LM Studio é de código fechado, embora a política de privacidade informe que não há telemetria; ele roda modelos GGUF e, no Apple Silicon, MLX. O Jan usa Apache 2.0, só coleta análises com seu consentimento e lançou a v0.8.8 em 28 de outubro de 2026. Escolha o Jan se o código
+- Quero um navegador de modelos do Hugging Face integrado e muitos ajustes
+- **LM Studio** — A busca integrada consulta o Hugging Face. Ele roda modelos GGUF e, no Apple Silicon, MLX.
+- **Jan** — Modelos sugeridos no app e importação do Hugging Face para os demais.
+- **GPT4All** — Um catálogo curto de modelos populares e arquivos GGUF adicionados manualmente para o resto.
+- Você pode usar seus próprios arquivos GGUF: no LM Studio com o [comando `lms import`](https://lmstudio.ai/docs/cli/local-models/import), no Jan pela importação de modelos e no GPT4All pela pasta de modelos.
+- **A principal diferença de privacidade é o que você pode auditar: Jan e GPT4All publicam o código-fonte.** Cada app lida com a telemetria de um jeito:
+- **A maioria deve começar pelo LM Studio.** Ele tem um navegador de modelos do Hugging Face integrado e muitos ajustes. O Jan é a escolha se código aberto e privacidade importam mais; o GPT4All só se você aceitar seu status de manutenção.
+- Estado de manutenção: a última versão do GPT4All é a v3.10.0, de 25 de fevereiro de 2025, e o repositório foi atualizado pela última vez em 27 de maio de 2025. Ele ainda instala em hardware compatível, mas o catálogo integrado pode não ter modelos recentes, e correções feitas após a v3.10.0 não estã
+- Você pode instalar os três lado a lado; eles leem o mesmo formato GGUF, então dá para reaproveitar os modelos baixados.
+- Os três apps podem ser instalados e usados localmente de graça, em casa e no trabalho. Jan e GPT4All são de código aberto (Apache 2.0 e MIT); o LM Studio é proprietário. O LM Studio também vende planos opcionais em nuvem para o agente Bionic: Bionic+ por US$ 20 e Pro por US$ 100 ao mês ([preços](htt
+- Para a maioria das pessoas que querem um navegador de modelos integrado grande e atualizações regulares, sim. O LM Studio tem um navegador de modelos integrado e é atualizado com regularidade. O GPT4All é a melhor opção apenas em máquinas com muito pouca RAM ou quando você precisa de uma base de cód
+- O GPT4All não lança versão desde a v3.10.0, de 25 de fevereiro de 2025, e o último push no repositório principal foi em 27 de maio de 2025 (GitHub). Pode não estar mais sendo mantido. O LM Studio lançou a 0.4.31 em 9 de dezembro de 2026, e o repositório do Jan foi atualizado em 23 de novembro de 202
+- O LM Studio tem mais ajustes e suporte a MLX. O Jan é open source (Apache 2.0), não tem telemetria por padrão e também se conecta a provedores de nuvem e servidores MCP. Escolha o LM Studio pelo tamanho da biblioteca, e o Jan quando open source ou padrões de privacidade importarem mais.
+- LM Studio e Jan estão em dia. O LM Studio lançou a 0.4.28 em 31 de outubro, a 0.4.29 em 25 de novembro, a 0.4.30 em 5 de dezembro e a 0.4.31 em 9 de dezembro de 2026. A última versão do Jan é a v0.8.8, de 28 de outubro de 2026, e o repositório ainda recebia trabalho em 23 de novembro de 2026. A últi
+- Sim, os três carregam arquivos GGUF padrão, mas organizam as pastas de formas diferentes. O [comando `lms import`](https://lmstudio.ai/docs/cli/local-models/import) do LM Studio pode copiar um arquivo existente ou vinculá-lo (hard link ou link simbólico), evitando uma segunda cópia.
+- Não. Os três rodam só com CPU, em Macs com Apple Silicon, com GPUs AMD e com GPUs NVIDIA. A inferência só com CPU é mais lenta, mas utilizável para conversar com modelos menores como o Phi-4 Mini. Em Macs com Intel é diferente: o LM Studio não os suporta, e o Jan não roda modelos locais neles desde 
+- Para comparar, sim: os três carregam GGUF. O uso de disco só fica baixo se os apps compartilharem os mesmos arquivos. No dia a dia, escolha um, porque o histórico de conversas não migra.
+- Qual dos três apps tem interface em português?
+- O LM Studio oferece muitos idiomas de interface, incluindo português do Brasil e de Portugal, inglês, espanhol, alemão, francês, japonês, chinês, coreano e árabe ([configurações de idioma](https://lmstudio.ai/docs/app/user-interface/languages)). O código-fonte do Jan inclui traduções para português 
+- Notas de versão oficiais, usadas para as versões 0.4.26 (13 de outubro) a 0.4.31 (9 de dezembro de 2026).
+- Lista de versões com a v0.8.8 (28 de outubro de 2026) como a mais recente.
+- Página do fabricante com 16 GB de RAM como mínimo (8 GB para modelos de 3B).
+- Página oficial que recomenda 16 GB+ de RAM no macOS e pelo menos 16 GB no Windows.
+- Página oficial com 8 GB de RAM como mínimo (16 GB recomendados).
+- Política oficial que indica ausência de telemetria e de rastreamento por usuário.
+- Página oficial sobre análises com consentimento via PostHog EU e sem rastreamento de chats ou arquivos.
+- https://lmstudio.ai/pricing
+- Planos oficiais dos recursos opcionais em nuvem do Bionic.
+- https://docs.jan.ai/desktop/install/mac
+- Página oficial sobre suporte a Macs Apple Silicon e Intel.
+- https://lmstudio.ai/docs/app/user-interface/languages
+- LM Studio: idiomas da interface
+- Lista oficial de idiomas da interface.
+- LM Studio وJan وGPT4All من أشهر تطبيقات سطح المكتب الملائمة للمبتدئين لتشغيل نماذج LLM محلياً في 2026. يتميز LM Studio بمتصفح نماذج Hugging Face مدمج وإعدادات كثيرة، وJan مفتوح المصدر بتصميم يركّز على الخصوصية، وGPT4All يضم LocalDocs لكنه بلا إصدار جديد منذ فبراير 2025.
+- **LM Studio الأفضل للمستخدمين المتقدمين — متصفح نماذج مدمج وإعدادات كثيرة. Jan الأفضل للخصوصية — مفتوح المصدر وبلا تتبّع افتراضياً. GPT4All لا إصدار جديد منه منذ فبراير 2025، لذا فضّل Jan لتطبيق مُصان. الثلاثة مجانية.**
+- اختر LM Studio إن أردت متصفح نماذج مدمج وإعدادات كثيرة. واختر Jan إن أردت واجهة نظيفة وشفرة مفتوحة بالكامل وبلا تتبّع افتراضياً. واختر GPT4All فقط إن كان جهازك قديماً (8 GB RAM، بلا GPU) وتقبل أنه بلا إصدار جديد منذ فبراير 2025.
+- يتميز LM Studio بمتصفح نماذج Hugging Face مدمج وإعدادات كثيرة — الأنسب للمستخدمين المتقدمين.
+- ربما لم يعد GPT4All يحظى بالصيانة: لا يوجد أي تحديث منذ 27 مايو 2025 (أحدث إصدار v3.10.0 بتاريخ 25 فبراير 2025). تحقّق من [صفحة الإصدارات](https://github.com/nomic-ai/gpt4all/releases) قبل الاعتماد عليه. آخر تحديث لـ LM Studio كان في 9 ديسمبر 2026 (0.4.31)، ولـ Jan في 23 نوفمبر 2026 (المستودع؛ أحدث 
+- مجاني محلياً؛ سحابة اختيارية بـ 20 أو 100 دولار شهرياً
+- **حُدّث LM Studio في وقت أحدث من GPT4All، وGPT4All برخصة MIT. وينشر Jan وGPT4All شيفرتهما المصدرية، بخلاف LM Studio.**
+- **LM Studio مقابل GPT4All** — يبحث LM Studio في Hugging Face من متصفحه المدمج، وأصدر 0.4.31 في 9 ديسمبر 2026 ([سجل التغييرات](https://lmstudio.ai/changelog/lmstudio)). أما GPT4All فبرخصة MIT، وتذكر [متطلبات النظام](https://github.com/nomic-ai/gpt4all/blob/main/gpt4all-chat/system_requirements.md) حد
+- **LM Studio مقابل Jan** — LM Studio مغلق المصدر، مع أن سياسة الخصوصية تذكر عدم وجود تتبّع عن بُعد؛ ويشغّل نماذج GGUF، وعلى Apple Silicon نماذج MLX أيضاً. Jan برخصة Apache 2.0، ولا يجمع تحليلات إلا بموافقتك، وأصدر v0.8.8 في 28 أكتوبر 2026. اختر Jan إن كان المصدر المفتوح أهم لديك من متصفح النماذج والإ
+- أريد متصفح نماذج مدمج وإعدادات كثيرة
+- **LM Studio** — البحث المدمج يستعلم من Hugging Face. ويشغّل نماذج GGUF، وعلى Apple Silicon نماذج MLX أيضاً.
+- **Jan** — نماذج مقترحة داخل التطبيق، واستيراد من Hugging Face لغيرها.
+- **GPT4All** — فهرس قصير للنماذج الشائعة، وملفات GGUF تُضاف يدوياً لما سواها.
+- يمكنك استخدام ملفات GGUF الخاصة بك: في LM Studio عبر [الأمر `lms import`](https://lmstudio.ai/docs/cli/local-models/import)، وفي Jan عبر استيراد النماذج، وفي GPT4All عبر مجلد النماذج.
+- **الفرق الأهم في الخصوصية هو ما يمكنك تدقيقه: Jan وGPT4All ينشران شيفرتهما المصدرية.** ويتعامل كل تطبيق مع التتبّع عن بُعد بطريقة مختلفة:
+- **على معظم المستخدمين البدء بـ LM Studio.** فهو يملك متصفح نماذج مدمج وإعدادات كثيرة. وJan هو الخيار إذا كان المصدر المفتوح والخصوصية الأهم؛ أما GPT4All فلا يُختار إلا إذا قبلت حالة صيانته.
+- حالة الصيانة: أحدث إصدار من GPT4All هو v3.10.0 بتاريخ 25 فبراير 2025، وآخر تحديث لمستودعه كان في 27 مايو 2025. لا يزال قابلاً للتثبيت على العتاد المدعوم، لكن فهرسه المدمج قد يفتقر إلى النماذج الأحدث، والإصلاحات اللاحقة لـ v3.10.0 غير متاحة في أي إصدار. اختر Jan إن أردت تطبيقاً مفتوح المصدر يحظى بالص
+- يمكنك تثبيت التطبيقات الثلاثة معاً؛ فهي تقرأ صيغة GGUF نفسها، ويمكنك إعادة استخدام النماذج المنزّلة.
+- يمكن تثبيت التطبيقات الثلاثة واستخدامها محلياً مجاناً في المنزل والعمل. Jan وGPT4All مفتوحا المصدر (Apache 2.0 وMIT)، أما LM Studio فمغلق المصدر. ويبيع LM Studio أيضاً خططاً سحابية اختيارية لوكيله Bionic: خطة Bionic+ بـ 20 دولاراً وخطة Pro بـ 100 دولار شهرياً ([الأسعار](https://lmstudio.ai/pricing)،
+- لمعظم الناس الذين يريدون متصفح نماذج مدمجاً كبيراً وتحديثات منتظمة، نعم. لدى LM Studio متصفح نماذج مدمج ويُحدَّث بانتظام. GPT4All أنسب فقط على الأجهزة ذات ذاكرة RAM قليلة جداً أو حين تحتاج قاعدة شفرة بترخيص MIT.
+- لم يصدر GPT4All أي إصدار منذ v3.10.0 في 25 فبراير 2025، وآخر دفع إلى مستودعه الرئيسي كان في 27 مايو 2025 (GitHub)، وربما لم يعد يحظى بالصيانة. أصدر LM Studio النسخة 0.4.31 في 9 ديسمبر 2026، وحُدّث مستودع Jan في 23 نوفمبر 2026.
+- لدى LM Studio إعدادات أكثر ودعم لـ MLX. Jan مفتوح المصدر (Apache 2.0)، وبلا قياس عن بُعد افتراضياً، ويتصل أيضاً بمزوّدي السحابة وخوادم MCP. اختر LM Studio لحجم المكتبة، واختر Jan حين يهمك المصدر المفتوح أو إعدادات الخصوصية أكثر.
+- كل من LM Studio وJan محدّث. أصدر LM Studio النسخة 0.4.28 في 31 أكتوبر، و0.4.29 في 25 نوفمبر، و0.4.30 في 5 ديسمبر، و0.4.31 في 9 ديسمبر 2026. وأحدث إصدار من Jan هو v0.8.8 بتاريخ 28 أكتوبر 2026، واستمر العمل في مستودعه حتى 23 نوفمبر 2026. أما أحدث إصدار من GPT4All فهو v3.10.0 بتاريخ 25 فبراير 2025.
+- نعم، تحمّل التطبيقات الثلاثة ملفات GGUF القياسية، لكن تنظيم مجلداتها يختلف. يستطيع [الأمر `lms import`](https://lmstudio.ai/docs/cli/local-models/import) في LM Studio نسخ ملف موجود أو ربطه برابط صلب أو رمزي، فتتجنب نسخة ثانية.
+- لا. تعمل الثلاثة بالمعالج فقط، وعلى أجهزة Mac بشرائح Apple Silicon، وبوحدات AMD وNVIDIA. الاستدلال بالمعالج فقط أبطأ لكنه صالح للدردشة مع نماذج أصغر مثل Phi-4 Mini. أما أجهزة Mac بمعالج Intel فالأمر مختلف: LM Studio لا يدعمها، وJan لا يشغّل عليها نماذج محلية منذ v0.8.5.
+- للمقارنة نعم: تحمّل الثلاثة ملفات GGUF. لكن استهلاك القرص يبقى منخفضاً فقط إذا تشاركت التطبيقات الملفات نفسها. للاستخدام اليومي اختر واحداً، لأن سجل المحادثات لا ينتقل بينها.
+- أي التطبيقات الثلاثة يوفر واجهة باللغة العربية؟
+- يقدم LM Studio لغات واجهة كثيرة منها العربية والإنجليزية والألمانية والفرنسية واليابانية والصينية والكورية ([إعدادات اللغة](https://lmstudio.ai/docs/app/user-interface/languages)). وتتضمن شيفرة Jan المصدرية ترجمات للألمانية والفرنسية والإسبانية والبرتغالية البرازيلية واليابانية والصينية والكورية وغي
+- ملاحظات الإصدار الرسمية، استُخدمت للإصدارات من 0.4.26 (13 أكتوبر) إلى 0.4.31 (9 ديسمبر 2026).
+- قائمة إصدارات تُظهر v0.8.8 (28 أكتوبر 2026) أحدث إصدار.
+- صفحة الشركة المطورة التي تذكر 16 GB من الذاكرة كحد أدنى (8 GB لنماذج 3B).
+- صفحة رسمية توصي بـ 16 GB+ من الذاكرة على macOS و16 GB على الأقل على Windows.
+- صفحة رسمية تذكر 8 GB من الذاكرة كحد أدنى (16 GB موصى بها).
+- سياسة رسمية تذكر عدم وجود تتبّع عن بُعد أو تتبّع خاص بالمستخدم.
+- صفحة رسمية تصف التحليلات بموافقة المستخدم عبر PostHog EU وعدم تتبّع المحادثات أو الملفات.
+- https://lmstudio.ai/pricing
+- الخطط الرسمية لميزات Bionic السحابية الاختيارية.
+- https://docs.jan.ai/desktop/install/mac
+- صفحة رسمية عن دعم أجهزة Apple Silicon وIntel.
+- https://lmstudio.ai/docs/app/user-interface/languages
+- القائمة الرسمية للغات الواجهة.

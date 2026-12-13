@@ -1,0 +1,545 @@
+
+## 2026-12-13 (vs origin/main)
+- **Warning: GPT4All has had no update since 27 May 2025 (last repository commit; the latest release, v3.10.0, shipped on 25 February 2025), so it may be unmaintained — check that it still works for you before relying on it.** **GPT4All is a free, open-source desktop app (nomic.ai/gpt4all, source at [
+- Runs on Windows (x64 and ARM), macOS Monterey 12.6+ (Apple Silicon recommended), and Ubuntu/Linux x86-64
+- Includes a built-in, OpenAI-compatible local API server, and a Python SDK for developers
+- Models, GPU Support, and System Requirements
+- Includes a built-in, OpenAI-compatible local API server (off by default) that other applications can use as a backend
+- Available on Windows (x64 and ARM), macOS 12.6 or newer, and Ubuntu/Linux x86-64, plus a community-maintained Flathub package
+- Developed by [Nomic AI](https://www.nomic.ai), which also makes the Nomic Embed embedding models
+- Local API server: an OpenAI-compatible HTTP endpoint built into the desktop app, off by default, at `http://localhost:4891/v1`
+- Developer: [Nomic AI](https://www.nomic.ai), a company that also makes the Nomic Embed embedding models and sells a separate paid platform
+- The `gpt4all.io` domain now redirects to Nomic AI\'s own site at [nomic.ai/gpt4all](https://www.nomic.ai/gpt4all), which is the current official homepage and download page. Documentation lives separately at [docs.gpt4all.io](https://docs.gpt4all.io). Nomic AI\'s [pricing page](https://www.nomic.ai/p
+- Introduced an OpenAI-compatible HTTP endpoint for local inference, letting other applications call a locally running model the same way they would call a cloud API. The current app has its own built-in API server instead.
+- Added the ability to privately and locally chat with your own documents.
+- **Built-in local API server** — switch it on under Settings so other tools can call your local model through an OpenAI-compatible HTTP endpoint
+- Models, GPU Support, and System Requirements
+- **GPT4All needs no graphics card, but its processor has to support AVX or AVX2, and RAM needs differ from model to model.** The table follows the project’s [system requirements file](https://github.com/nomic-ai/gpt4all/blob/main/gpt4all-chat/system_requirements.md).
+- Core i3-2100 or AMD FX-4100
+- Ryzen 5 3600 or Core i7-10700
+- 16 GB (8 GB for 3B models)
+- Direct3D 11/12 or OpenGL 2.1
+- GTX 1080 Ti / RTX 2080, 8 GB VRAM
+- Built-in list, examples from the [model file](https://github.com/nomic-ai/gpt4all/blob/main/gpt4all-chat/metadata/models3.json): Llama 3 8B Instruct (4.66 GB download, 8 GB RAM), DeepSeek-R1-Distill-Qwen-7B (4.44 GB, 8 GB RAM), Llama 3.2 3B Instruct (1.92 GB, 4 GB RAM)
+- You can also search Hugging Face for GGUF models in the app. Models that appeared after the last update may not load; PromptQuorum has not tested which ones do
+- GPU acceleration: Metal on Apple Silicon, CUDA on supported NVIDIA cards, and a Vulkan backend for NVIDIA and AMD
+- The Windows ARM build (Snapdragon, Microsoft SQ1/SQ2) runs on the CPU only; Linux is x86-64 only
+- Is GPT4All Safe? Privacy and Security
+- **With a local model, your prompts are processed on your own computer.** That is a privacy property of the design, not a security audit: PromptQuorum has not audited GPT4All and found no independent audit.
+- The app asks at first start whether you opt in to anonymous usage analytics
+- Sharing chats with the GPT4All Datalake is a separate opt-in and is off by default, per the [settings documentation](https://docs.gpt4all.io/gpt4all_desktop/settings.html)
+- With a remote provider (Groq, OpenAI, Mistral AI), your prompts, including any LocalDocs excerpts, are sent to that provider
+- The local API server is off by default and listens on your own computer only (127.0.0.1)
+- With no update since 27 May 2025, newly found flaws in the app or its bundled llama.cpp engine may not get fixed
+- Download installers only from [nomic.ai/gpt4all](https://www.nomic.ai/gpt4all) or [GitHub Releases](https://github.com/nomic-ai/gpt4all/releases), and read the [Nomic privacy policy](https://www.nomic.ai/privacy-policy)
+- Open GPT4All\'s built-in model list, pick a model sized for your hardware (a smaller model is the safer starting point on a CPU-only laptop), and download it. Once the download finishes, you can turn off your internet connection entirely and keep chatting — the model runs locally through GPT4All\'s 
+- In GPT4All, open Settings, then Application, then Advanced, and check “Enable Local API Server”. It listens on `http://localhost:4891/v1` by default and accepts only local connections. Point a tool that expects the OpenAI API format at that address instead of `api.openai.com`, or use the `gpt4all` P
+- Community-maintained package — search "GPT4All" on [Flathub](https://flathub.org/apps/io.gpt4all.gpt4all)
+- Minimum CPU for Windows and Linux: Intel Core i3 2nd Gen or AMD Bulldozer-era or newer. macOS requires Monterey 12.6 or newer, with best performance on Apple Silicon. Linux builds are x86-64 only — this review found no official ARM64 Linux installer, unlike Windows, which does ship an ARM build. As 
+- Nomic AI\'s [pricing page](https://www.nomic.ai/pricing) lists plans for its own platform (Free, Individual at $20 per month, Business at $40 per user per month with a 25-seat minimum, Enterprise on request) and does not mention GPT4All. If your organization\'s legal or compliance review depends on 
+- File and project attachments
+- Built in, OpenAI-compatible (`:4891`)
+- v0.8.8 released 28 October 2026
+- You want a built-in, OpenAI-compatible local API server plus a Python SDK for scripting local inference
+- **[Enchanted](https://github.com/gluonfield/enchanted)** — an open-source native Mac/iOS client built specifically for [Ollama](https://ollama.com); narrower in platform scope than GPT4All but native to Apple platforms. See the [Enchanted review](/power-local-llm/enchanted-review).
+- **[BoltAI](https://boltai.com)** — a native macOS AI assistant app with deep OS-level integration (system-wide shortcuts, app integrations) alongside local and cloud model support; see the [BoltAI review](/power-local-llm/boltai-review).
+- **[Open WebUI](https://openwebui.com)** — a self-hosted, browser-based chat interface typically run alongside Ollama; unlike GPT4All, it is usually deployed as a web app (often in a container) rather than a native desktop client you install directly.
+- Nomic AI\'s [pricing page](https://www.nomic.ai/pricing) lists plans for its own platform (Free, Individual at $20 per month, Business at $40 per user per month with a 25-seat minimum, Enterprise on request) and does not mention GPT4All.
+- Windows (x64 and ARM), macOS (Monterey 12.6 or newer, best on Apple Silicon), and Ubuntu/Linux (x86-64 only), per the [official GitHub README](https://github.com/nomic-ai/gpt4all). A community-maintained Flathub package is also available for Linux.
+- Yes. The desktop app has a built-in, OpenAI-compatible API server. Enable it in Settings; it listens on `http://localhost:4891/v1` and only on your own computer. A Python SDK (`gpt4all` on PyPI) is also available for developers.
+- GPT4All is developed by [Nomic AI](https://www.nomic.ai), a company that also makes the Nomic Embed embedding models. Its copyright notice appears in GPT4All\'s [LICENSE.txt file](https://github.com/nomic-ai/gpt4all/blob/main/LICENSE.txt).
+- Local models process your prompts on your own computer, and usage analytics and chat sharing are opt-in. PromptQuorum has not audited the app. The bigger caveat is maintenance: there has been no update since 27 May 2025, so newly found security flaws may not get fixed.
+- Which languages does the GPT4All interface support?
+- The repository ships interface translations for English, Italian, Brazilian Portuguese, Romanian, Mexican Spanish, Simplified Chinese, and Traditional Chinese. The language of the answers depends on the model you load.
+- Is there a GPT4All app for Android or iPhone, or a Docker image?
+- The official downloads are desktop installers for Windows, macOS, and Linux, with no mobile app. The Docker-based API server from June 2023 is no longer part of the current repository; the API server is now built into the desktop app.
+- Is GPT4All the same as GPT-4 or ChatGPT?
+- No. GPT4All is an app from Nomic AI that runs open-weight models on your computer. GPT-4 and ChatGPT come from OpenAI and run on OpenAI’s servers. You can connect an OpenAI API key in the Remote Providers tab, but it is optional.
+- https://docs.gpt4all.io/gpt4all_api_server/home.html
+- GPT4All API Server documentation
+- How to enable the built-in server, its default port and endpoints.
+- https://github.com/nomic-ai/gpt4all/blob/main/gpt4all-chat/system_requirements.md
+- GPT4All system requirements
+- Minimum and recommended hardware.
+- https://github.com/nomic-ai/gpt4all/tree/main/gpt4all-chat/translations
+- GPT4All interface translations
+- The language files shipped with the app.
+- https://www.nomic.ai/pricing
+- Plans for Nomic’s own platform.
+- **Warnung: GPT4All hat seit dem 27. Mai 2025 kein Update erhalten (letzter Commit im Repository; die neueste Version, v3.10.0, erschien am 25. Februar 2025) und wird möglicherweise nicht mehr gepflegt — prüfen Sie vor dem Einsatz, ob es bei Ihnen weiterhin funktioniert.** **GPT4All ist eine kostenlo
+- Läuft unter Windows (x64 und ARM), macOS Monterey 12.6+ (Apple Silicon empfohlen) und Ubuntu/Linux x86-64
+- Enthält einen eingebauten, OpenAI-kompatiblen lokalen API-Server sowie ein Python-SDK für Entwickler
+- Modelle, GPU-Unterstützung und Systemanforderungen
+- Enthält einen eingebauten, OpenAI-kompatiblen lokalen API-Server (standardmäßig aus), den andere Anwendungen als Backend nutzen können
+- Verfügbar für Windows (x64 und ARM), macOS ab 12.6 und Ubuntu/Linux x86-64, zusätzlich ein Community-gepflegtes Flathub-Paket
+- Entwickelt von [Nomic AI](https://www.nomic.ai), dem Anbieter der Nomic-Embed-Embedding-Modelle
+- Lokaler API-Server: ein in die Desktop-App eingebauter, OpenAI-kompatibler HTTP-Endpunkt, standardmäßig aus, unter `http://localhost:4891/v1`
+- Entwickler: [Nomic AI](https://www.nomic.ai), ein Unternehmen, das auch die Nomic-Embed-Embedding-Modelle entwickelt und eine separate kostenpflichtige Plattform verkauft
+- Die Domain `gpt4all.io` leitet inzwischen auf Nomic AIs eigene Seite [nomic.ai/gpt4all](https://www.nomic.ai/gpt4all) weiter, die aktuelle offizielle Homepage und Download-Seite. Die Dokumentation liegt separat unter [docs.gpt4all.io](https://docs.gpt4all.io). Die [Preisseite von Nomic AI](https://w
+- Führte einen OpenAI-kompatiblen HTTP-Endpunkt für lokale Inferenz ein, sodass andere Anwendungen ein lokal laufendes Modell genauso aufrufen können wie eine Cloud-API. Die aktuelle App hat stattdessen einen eigenen eingebauten API-Server.
+- Fügte die Möglichkeit hinzu, privat und lokal mit eigenen Dokumenten zu chatten.
+- **Eingebauter lokaler API-Server** — in den Einstellungen aktivieren, damit andere Tools Ihr lokales Modell über einen OpenAI-kompatiblen HTTP-Endpunkt aufrufen können
+- Modelle, GPU-Unterstützung und Systemanforderungen
+- **GPT4All läuft auch nur auf der CPU, diese muss aber AVX oder AVX2 unterstützen, und jedes Modell braucht eigenen RAM.** Die Tabelle folgt der [Datei mit den Systemanforderungen](https://github.com/nomic-ai/gpt4all/blob/main/gpt4all-chat/system_requirements.md) des Projekts.
+- Core i3-2100 oder AMD FX-4100
+- Ryzen 5 3600 oder Core i7-10700
+- 16 GB (8 GB für 3B-Modelle)
+- Direct3D 11/12 oder OpenGL 2.1
+- GTX 1080 Ti / RTX 2080, 8 GB VRAM
+- Beispiele aus der eingebauten [Modellliste](https://github.com/nomic-ai/gpt4all/blob/main/gpt4all-chat/metadata/models3.json): Llama 3 8B Instruct (4,66 GB Download, 8 GB RAM), DeepSeek-R1-Distill-Qwen-7B (4,44 GB, 8 GB RAM), Llama 3.2 3B Instruct (1,92 GB, 4 GB RAM)
+- In der App lassen sich auch GGUF-Modelle auf Hugging Face suchen. Modelle, die nach dem letzten Update erschienen sind, laden möglicherweise nicht; PromptQuorum hat nicht getestet, welche funktionieren
+- GPU-Beschleunigung: Metal auf Apple Silicon, CUDA auf unterstützten NVIDIA-Karten und ein Vulkan-Backend für NVIDIA und AMD
+- Der Windows-ARM-Build (Snapdragon, Microsoft SQ1/SQ2) rechnet nur auf der CPU; Linux gibt es nur für x86-64
+- Ist GPT4All sicher? Datenschutz und Sicherheit
+- **Mit einem lokalen Modell werden Ihre Eingaben auf Ihrem eigenen Rechner verarbeitet.** Das ist eine Datenschutz-Eigenschaft der Bauweise, kein Sicherheitsaudit: PromptQuorum hat GPT4All nicht auditiert und kein unabhängiges Audit gefunden.
+- Die App fragt beim ersten Start, ob Sie anonymen Nutzungsstatistiken zustimmen
+- Das Teilen von Chats mit dem GPT4All-Datalake ist eine separate Zustimmung und laut [Einstellungsdokumentation](https://docs.gpt4all.io/gpt4all_desktop/settings.html) standardmäßig aus
+- Bei einem Cloud-Anbieter (Groq, OpenAI, Mistral AI) gehen Ihre Eingaben samt LocalDocs-Auszügen an diesen Anbieter
+- Der lokale API-Server ist standardmäßig aus und nur auf Ihrem eigenen Rechner erreichbar (127.0.0.1)
+- Seit dem 27. Mai 2025 gab es kein Update; neu entdeckte Lücken in der App oder der mitgelieferten llama.cpp-Engine werden möglicherweise nicht behoben
+- Laden Sie Installer nur von [nomic.ai/gpt4all](https://www.nomic.ai/gpt4all) oder den [GitHub-Releases](https://github.com/nomic-ai/gpt4all/releases) und lesen Sie die [Datenschutzerklärung von Nomic](https://www.nomic.ai/privacy-policy)
+- Öffnen Sie GPT4Alls eingebaute Modellliste, wählen Sie ein für Ihre Hardware passendes Modell (auf einem reinen CPU-Laptop ist ein kleineres Modell der sicherere Einstieg) und laden Sie es herunter. Sobald der Download abgeschlossen ist, können Sie Ihre Internetverbindung vollständig deaktivieren un
+- Öffnen Sie in GPT4All die Einstellungen (Settings), dann Application und Advanced, und aktivieren Sie „Enable Local API Server“. Der Server lauscht standardmäßig unter `http://localhost:4891/v1` und nimmt nur lokale Verbindungen an. Richten Sie ein Tool, das das OpenAI-API-Format erwartet, auf diese
+- Community-gepflegtes Paket — suchen Sie "GPT4All" auf [Flathub](https://flathub.org/apps/io.gpt4all.gpt4all)
+- Mindest-CPU für Windows und Linux: Intel Core i3 2. Generation oder AMD Bulldozer-Ära oder neuer. macOS benötigt Monterey 12.6 oder neuer, mit bester Leistung auf Apple Silicon. Linux-Builds sind ausschließlich x86-64 — diese Review fand keinen offiziellen ARM64-Linux-Installer, anders als Windows, 
+- Die [Preisseite von Nomic AI](https://www.nomic.ai/pricing) führt Tarife für die eigene Plattform auf (Free, Individual für 20 $ pro Monat, Business für 40 $ pro Nutzer und Monat ab 25 Plätzen, Enterprise auf Anfrage) und erwähnt GPT4All nicht. Wenn die Rechts- oder Compliance-Prüfung Ihrer Organisa
+- Datei- und Projektanhänge
+- eingebaut, OpenAI-kompatibel (`:4891`)
+- v0.8.8 vom 28. Oktober 2026
+- Sie einen eingebauten, OpenAI-kompatiblen lokalen API-Server plus ein Python-SDK für skriptgesteuerte lokale Inferenz wollen
+- **[Enchanted](https://github.com/gluonfield/enchanted)** — ein quelloffener, nativer Mac/iOS-Client, speziell für [Ollama](https://ollama.com) gebaut; im Plattformumfang enger als GPT4All, aber nativ für Apple-Plattformen. Siehe die [Enchanted Review](/de/power-local-llm/enchanted-review).
+- **[BoltAI](https://boltai.com)** — eine native macOS-KI-Assistenten-App mit tiefer Betriebssystem-Integration (systemweite Shortcuts, App-Integrationen) neben lokaler und Cloud-Modell-Unterstützung; siehe die [BoltAI Review](/de/power-local-llm/boltai-review).
+- **[Open WebUI](https://openwebui.com)** — eine selbst gehostete, browserbasierte Chat-Oberfläche, typischerweise zusammen mit Ollama betrieben; anders als GPT4All wird sie meist als Web-App (oft in einem Container) bereitgestellt, statt als nativer Desktop-Client, den Sie direkt installieren.
+- Die [Preisseite von Nomic AI](https://www.nomic.ai/pricing) führt Tarife für die eigene Plattform auf (Free, Individual für 20 $ pro Monat, Business für 40 $ pro Nutzer und Monat ab 25 Plätzen, Enterprise auf Anfrage) und erwähnt GPT4All nicht.
+- Windows (x64 und ARM), macOS (ab Monterey 12.6, am besten auf Apple Silicon) und Ubuntu/Linux (nur x86-64), laut der [offiziellen GitHub-README](https://github.com/nomic-ai/gpt4all). Für Linux ist zusätzlich ein Community-gepflegtes Flathub-Paket verfügbar.
+- Ja. Die Desktop-App hat einen eingebauten, OpenAI-kompatiblen API-Server. Aktivieren Sie ihn in den Einstellungen; er lauscht unter `http://localhost:4891/v1` und nur auf Ihrem eigenen Rechner. Für Entwickler gibt es zudem ein Python-SDK (`gpt4all` auf PyPI).
+- GPT4All wird von [Nomic AI](https://www.nomic.ai) entwickelt, einem Unternehmen, das auch die Nomic-Embed-Embedding-Modelle baut. Der Copyright-Vermerk steht in der [LICENSE.txt-Datei](https://github.com/nomic-ai/gpt4all/blob/main/LICENSE.txt) von GPT4All.
+- Lokale Modelle verarbeiten Ihre Eingaben auf Ihrem eigenen Rechner, und Nutzungsstatistik sowie Chat-Freigabe sind freiwillig. PromptQuorum hat die App nicht auditiert. Der wichtigere Vorbehalt ist die Pflege: Seit dem 27. Mai 2025 gab es kein Update, neu entdeckte Sicherheitslücken werden also mögl
+- Gibt es GPT4All auf Deutsch?
+- Die Oberfläche hat keine deutsche Übersetzung: Das Repository enthält Englisch, Italienisch, brasilianisches Portugiesisch, Rumänisch, mexikanisches Spanisch sowie vereinfachtes und traditionelles Chinesisch. In welcher Sprache die Antworten kommen, hängt vom geladenen Modell ab; die Qualität auf De
+- Gibt es GPT4All für Android oder iPhone, oder als Docker-Image?
+- Offiziell angeboten werden Desktop-Installer für Windows, macOS und Linux, keine Mobil-App. Der Docker-basierte API-Server von Juni 2023 ist nicht mehr Teil des aktuellen Repositorys; der API-Server ist heute in die Desktop-App eingebaut.
+- Ist GPT4All dasselbe wie GPT-4 oder ChatGPT?
+- Nein. GPT4All ist eine App von Nomic AI, die Modelle mit offenen Gewichten auf Ihrem Rechner ausführt. GPT-4 und ChatGPT stammen von OpenAI und laufen auf OpenAI-Servern. Ein OpenAI-API-Schlüssel lässt sich im Tab „Remote Providers“ optional hinterlegen.
+- https://docs.gpt4all.io/gpt4all_api_server/home.html
+- Dokumentation zum GPT4All-API-Server
+- Aktivierung des eingebauten Servers, Standard-Port und Endpunkte.
+- https://github.com/nomic-ai/gpt4all/blob/main/gpt4all-chat/system_requirements.md
+- Systemanforderungen von GPT4All
+- Minimale und empfohlene Hardware.
+- https://github.com/nomic-ai/gpt4all/tree/main/gpt4all-chat/translations
+- Übersetzungen der GPT4All-Oberfläche
+- Die mit der App ausgelieferten Sprachdateien.
+- https://www.nomic.ai/pricing
+- Tarife für Nomics eigene Plattform.
+- **Avertissement : GPT4All n\'a reçu aucune mise à jour depuis le 27 mai 2025 (dernier commit du dépôt ; la dernière version, v3.10.0, date du 25 février 2025) et peut donc ne plus être maintenu — vérifiez qu\'il fonctionne toujours chez vous avant de vous y fier.** **GPT4All est une application de b
+- Fonctionne sous Windows (x64 et ARM), macOS Monterey 12.6+ (Apple Silicon recommandé) et Ubuntu/Linux x86-64
+- Inclut un serveur API local intégré compatible OpenAI, et un SDK Python pour les développeurs
+- Modèles, GPU et configuration requise
+- Inclut un serveur API local intégré compatible OpenAI (désactivé par défaut), utilisable comme backend par d\'autres applications
+- Disponible sous Windows (x64 et ARM), macOS 12.6 ou plus récent et Ubuntu/Linux x86-64, plus un paquet Flathub maintenu par la communauté
+- Développé par [Nomic AI](https://www.nomic.ai), qui conçoit aussi les modèles d\'embedding Nomic Embed
+- Serveur API local : un point de terminaison HTTP compatible OpenAI intégré à l\'application, désactivé par défaut, sur `http://localhost:4891/v1`
+- Développeur : [Nomic AI](https://www.nomic.ai), une entreprise qui conçoit aussi les modèles d\'embedding Nomic Embed et vend une plateforme payante distincte
+- Le domaine `gpt4all.io` redirige désormais vers le site propre de Nomic AI, [nomic.ai/gpt4all](https://www.nomic.ai/gpt4all), l\'actuelle page d\'accueil et de téléchargement officielle. La documentation se trouve séparément sur [docs.gpt4all.io](https://docs.gpt4all.io). La [page tarifaire de Nomic
+- A introduit un point de terminaison HTTP compatible OpenAI pour l\'inférence locale, permettant à d\'autres applications d\'appeler un modèle en cours d\'exécution locale comme elles appelleraient une API cloud. L\'application actuelle dispose à la place de son propre serveur API intégré.
+- A ajouté la possibilité de discuter en privé et localement avec ses propres documents.
+- **Serveur API local intégré** — activez-le dans les réglages pour que d\'autres outils appellent votre modèle local via un point de terminaison HTTP compatible OpenAI
+- Modèles, GPU et configuration requise
+- **GPT4All fonctionne sur processeur seul, mais celui-ci doit prendre en charge AVX ou AVX2, et chaque modèle demande sa propre quantité de RAM.** Le tableau reprend le [fichier de configuration requise](https://github.com/nomic-ai/gpt4all/blob/main/gpt4all-chat/system_requirements.md) du projet.
+- Core i3-2100 ou AMD FX-4100
+- Ryzen 5 3600 ou Core i7-10700
+- 16 Go (8 Go pour les modèles 3B)
+- Direct3D 11/12 ou OpenGL 2.1
+- GTX 1080 Ti / RTX 2080, 8 Go de VRAM
+- Exemples de la [liste de modèles intégrée](https://github.com/nomic-ai/gpt4all/blob/main/gpt4all-chat/metadata/models3.json) : Llama 3 8B Instruct (4.66 Go, 8 Go de RAM), DeepSeek-R1-Distill-Qwen-7B (4.44 Go, 8 Go de RAM), Llama 3.2 3B Instruct (1.92 Go, 4 Go de RAM)
+- L\'application permet aussi de chercher des modèles GGUF sur Hugging Face. Les modèles parus après la dernière mise à jour peuvent ne pas se charger ; PromptQuorum n\'a pas testé lesquels fonctionnent
+- Accélération GPU : Metal sur Apple Silicon, CUDA sur les cartes NVIDIA compatibles et un backend Vulkan pour NVIDIA et AMD
+- La version Windows ARM (Snapdragon, Microsoft SQ1/SQ2) n\'utilise que le processeur ; Linux est limité à x86-64
+- GPT4All est-il sûr ? Confidentialité et sécurité
+- **Avec un modèle local, vos requêtes sont traitées sur votre propre ordinateur.** C\'est une propriété de confidentialité liée à la conception, pas un audit de sécurité : PromptQuorum n\'a pas audité GPT4All et n\'a trouvé aucun audit indépendant.
+- Au premier démarrage, l\'application demande si vous acceptez les statistiques d\'usage anonymes
+- Le partage des conversations avec le Datalake GPT4All est un consentement distinct, désactivé par défaut selon la [documentation des réglages](https://docs.gpt4all.io/gpt4all_desktop/settings.html)
+- Avec un fournisseur distant (Groq, OpenAI, Mistral AI), vos requêtes, extraits LocalDocs compris, sont envoyées à ce fournisseur
+- Le serveur API local est désactivé par défaut et n\'écoute que sur votre ordinateur (127.0.0.1)
+- Sans mise à jour depuis le 27 mai 2025, les failles nouvellement découvertes dans l\'application ou son moteur llama.cpp intégré pourraient ne pas être corrigées
+- Téléchargez les installateurs uniquement depuis [nomic.ai/gpt4all](https://www.nomic.ai/gpt4all) ou les [versions GitHub](https://github.com/nomic-ai/gpt4all/releases), et lisez la [politique de confidentialité de Nomic](https://www.nomic.ai/privacy-policy)
+- Ouvrez la liste de modèles intégrée de GPT4All, choisissez un modèle adapté à votre matériel (un modèle plus petit est le point de départ le plus sûr sur un ordinateur portable uniquement CPU), et téléchargez-le. Une fois le téléchargement terminé, vous pouvez couper entièrement votre connexion inte
+- Dans GPT4All, ouvrez Settings, puis Application, puis Advanced, et cochez « Enable Local API Server ». Le serveur écoute par défaut sur `http://localhost:4891/v1` et n\'accepte que les connexions locales. Pointez un outil attendant le format de l\'API OpenAI vers cette adresse plutôt que vers `api.o
+- Paquet maintenu par la communauté — recherchez « GPT4All » sur [Flathub](https://flathub.org/apps/io.gpt4all.gpt4all)
+- CPU minimum pour Windows et Linux : Intel Core i3 2e génération ou AMD ère Bulldozer ou plus récent. macOS nécessite Monterey 12.6 ou plus récent, avec les meilleures performances sur Apple Silicon. Les versions Linux sont uniquement x86-64 — cette revue n\'a trouvé aucun installateur Linux ARM64 of
+- La [page tarifaire de Nomic AI](https://www.nomic.ai/pricing) liste des formules pour sa propre plateforme (Free, Individual à 20 $ par mois, Business à 40 $ par utilisateur et par mois avec 25 postes minimum, Enterprise sur demande) et ne mentionne pas GPT4All. Si l\'examen juridique ou de conformi
+- pièces jointes et projets
+- intégré, compatible OpenAI (`:4891`)
+- v0.8.8 publiée le 28 octobre 2026
+- Vous voulez un serveur API local intégré compatible OpenAI, plus un SDK Python pour scripter l\'inférence locale
+- **[Enchanted](https://github.com/gluonfield/enchanted)** — un client natif Mac/iOS open source construit spécifiquement pour [Ollama](https://ollama.com) ; plus restreint que GPT4All en termes de plateformes mais natif aux plateformes Apple. Voir la [revue d\'Enchanted](/fr/power-local-llm/enchanted
+- **[BoltAI](https://boltai.com)** — une application d\'assistant IA native pour macOS avec une intégration profonde au niveau du système d\'exploitation (raccourcis à l\'échelle du système, intégrations d\'applications) aux côtés du support de modèles locaux et cloud ; voir la [revue de BoltAI](/fr/p
+- **[Open WebUI](https://openwebui.com)** — une interface de chat auto-hébergée et basée sur navigateur, généralement exécutée aux côtés d\'Ollama ; contrairement à GPT4All, elle se déploie généralement comme une application web (souvent dans un conteneur) plutôt que comme un client de bureau natif qu
+- La [page tarifaire de Nomic AI](https://www.nomic.ai/pricing) liste des formules pour sa propre plateforme (Free, Individual à 20 $ par mois, Business à 40 $ par utilisateur et par mois avec 25 postes minimum, Enterprise sur demande) et ne mentionne pas GPT4All.
+- Windows (x64 et ARM), macOS (Monterey 12.6 ou plus récent, idéalement sur Apple Silicon) et Ubuntu/Linux (x86-64 uniquement), selon le [README GitHub officiel](https://github.com/nomic-ai/gpt4all). Un paquet Flathub maintenu par la communauté est aussi disponible pour Linux.
+- Oui. L\'application de bureau intègre un serveur API compatible OpenAI. Activez-le dans les réglages ; il écoute sur `http://localhost:4891/v1`, uniquement sur votre ordinateur. Un SDK Python (`gpt4all` sur PyPI) est aussi disponible pour les développeurs.
+- GPT4All est développé par [Nomic AI](https://www.nomic.ai), une entreprise qui conçoit aussi les modèles d\'embedding Nomic Embed. La mention de droits d\'auteur figure dans le [fichier LICENSE.txt](https://github.com/nomic-ai/gpt4all/blob/main/LICENSE.txt) de GPT4All.
+- Les modèles locaux traitent vos requêtes sur votre ordinateur, et les statistiques d\'usage comme le partage des conversations sont facultatifs. PromptQuorum n\'a pas audité l\'application. La réserve principale concerne la maintenance : aucune mise à jour depuis le 27 mai 2025, les nouvelles faille
+- GPT4All est-il disponible en français ?
+- L\'interface n\'a pas de traduction française : le dépôt contient l\'anglais, l\'italien, le portugais du Brésil, le roumain, l\'espagnol du Mexique et le chinois simplifié et traditionnel. La langue des réponses dépend du modèle chargé ; PromptQuorum n\'en a pas testé la qualité en français.
+- Existe-t-il GPT4All pour Android ou iPhone, ou en image Docker ?
+- Les téléchargements officiels sont des installateurs de bureau pour Windows, macOS et Linux, sans application mobile. Le serveur API basé sur Docker de juin 2023 ne fait plus partie du dépôt actuel ; le serveur API est désormais intégré à l\'application.
+- GPT4All est-il la même chose que GPT-4 ou ChatGPT ?
+- Non. GPT4All est une application de Nomic AI qui exécute des modèles à poids ouverts sur votre ordinateur. GPT-4 et ChatGPT viennent d\'OpenAI et tournent sur ses serveurs. Vous pouvez ajouter une clé API OpenAI dans l\'onglet Remote Providers, mais c\'est facultatif.
+- https://docs.gpt4all.io/gpt4all_api_server/home.html
+- Documentation du serveur API de GPT4All
+- Activation du serveur intégré, port par défaut et points de terminaison.
+- https://github.com/nomic-ai/gpt4all/blob/main/gpt4all-chat/system_requirements.md
+- Configuration requise de GPT4All
+- Matériel minimum et recommandé.
+- https://github.com/nomic-ai/gpt4all/tree/main/gpt4all-chat/translations
+- Traductions de l\'interface GPT4All
+- Les fichiers de langue livrés avec l\'application.
+- https://www.nomic.ai/pricing
+- Formules de la plateforme propre de Nomic.
+- **Aviso: GPT4All no ha recibido ninguna actualización desde el 27 de mayo de 2025 (último commit del repositorio; la versión más reciente, v3.10.0, salió el 25 de febrero de 2025), así que puede estar sin mantenimiento — comprueba que sigue funcionando en tu equipo antes de depender de él.** **GPT4A
+- Funciona en Windows (x64 y ARM), macOS Monterey 12.6+ (se recomienda Apple Silicon) y Ubuntu/Linux x86-64
+- Incluye un servidor API local integrado compatible con OpenAI, y un SDK de Python para desarrolladores
+- Modelos, GPU y requisitos del sistema
+- Incluye un servidor API local integrado compatible con OpenAI (desactivado por defecto) que otras aplicaciones pueden usar como backend
+- Disponible en Windows (x64 y ARM), macOS 12.6 o posterior y Ubuntu/Linux x86-64, además de un paquete de Flathub mantenido por la comunidad
+- Desarrollada por [Nomic AI](https://www.nomic.ai), que también crea los modelos de embedding Nomic Embed
+- Servidor API local: un endpoint HTTP compatible con OpenAI integrado en la app, desactivado por defecto, en `http://localhost:4891/v1`
+- Desarrollador: [Nomic AI](https://www.nomic.ai), una empresa que también crea los modelos de embedding Nomic Embed y vende una plataforma de pago aparte
+- El dominio `gpt4all.io` ahora redirige al sitio propio de Nomic AI en [nomic.ai/gpt4all](https://www.nomic.ai/gpt4all), la página de inicio y descarga oficial actual. La documentación vive por separado en [docs.gpt4all.io](https://docs.gpt4all.io). La [página de precios de Nomic AI](https://www.nomi
+- Introdujo un endpoint HTTP compatible con OpenAI para inferencia local, permitiendo que otras aplicaciones llamaran a un modelo local igual que llamarían a una API en la nube. La app actual tiene en su lugar su propio servidor API integrado.
+- Añadió la posibilidad de chatear de forma privada y local con tus propios documentos.
+- **Servidor API local integrado** — actívalo en los ajustes para que otras herramientas llamen a tu modelo local mediante un endpoint HTTP compatible con OpenAI
+- Modelos, GPU y requisitos del sistema
+- **GPT4All funciona solo con CPU, pero esta debe admitir AVX o AVX2, y cada modelo necesita su propia cantidad de RAM.** La tabla sigue el [archivo de requisitos del sistema](https://github.com/nomic-ai/gpt4all/blob/main/gpt4all-chat/system_requirements.md) del proyecto.
+- Core i3-2100 o AMD FX-4100
+- Ryzen 5 3600 o Core i7-10700
+- 16 GB (8 GB para modelos 3B)
+- Direct3D 11/12 u OpenGL 2.1
+- GTX 1080 Ti / RTX 2080, 8 GB VRAM
+- Ejemplos de la [lista de modelos integrada](https://github.com/nomic-ai/gpt4all/blob/main/gpt4all-chat/metadata/models3.json): Llama 3 8B Instruct (descarga de 4.66 GB, 8 GB de RAM), DeepSeek-R1-Distill-Qwen-7B (4.44 GB, 8 GB de RAM), Llama 3.2 3B Instruct (1.92 GB, 4 GB de RAM)
+- En la app también puedes buscar modelos GGUF en Hugging Face. Los modelos posteriores a la última actualización pueden no cargarse; PromptQuorum no ha probado cuáles funcionan
+- Aceleración por GPU: Metal en Apple Silicon, CUDA en tarjetas NVIDIA compatibles y un backend Vulkan para NVIDIA y AMD
+- La versión para Windows ARM (Snapdragon, Microsoft SQ1/SQ2) usa solo la CPU; Linux es solo x86-64
+- ¿Es seguro GPT4All? Privacidad y seguridad
+- **Con un modelo local, tus peticiones se procesan en tu propio equipo.** Es una propiedad de privacidad del diseño, no una auditoría de seguridad: PromptQuorum no ha auditado GPT4All ni ha encontrado una auditoría independiente.
+- La app pregunta en el primer arranque si aceptas estadísticas de uso anónimas
+- Compartir chats con el Datalake de GPT4All es un consentimiento aparte, desactivado por defecto según la [documentación de ajustes](https://docs.gpt4all.io/gpt4all_desktop/settings.html)
+- Con un proveedor remoto (Groq, OpenAI, Mistral AI), tus peticiones, incluidos los fragmentos de LocalDocs, se envían a ese proveedor
+- El servidor API local está desactivado por defecto y solo escucha en tu equipo (127.0.0.1)
+- Sin actualizaciones desde el 27 de mayo de 2025, los fallos nuevos en la app o en su motor llama.cpp integrado pueden quedar sin corregir
+- Descarga los instaladores solo desde [nomic.ai/gpt4all](https://www.nomic.ai/gpt4all) o las [versiones de GitHub](https://github.com/nomic-ai/gpt4all/releases), y lee la [política de privacidad de Nomic](https://www.nomic.ai/privacy-policy)
+- Abre la lista de modelos integrada de GPT4All, elige un modelo acorde a tu hardware (un modelo más pequeño es el punto de partida más seguro en un portátil solo con CPU), y descárgalo. Cuando termine la descarga, puedes apagar por completo tu conexión a internet y seguir chateando — el modelo se eje
+- En GPT4All, abre Settings, luego Application y Advanced, y marca «Enable Local API Server». El servidor escucha por defecto en `http://localhost:4891/v1` y solo acepta conexiones locales. Apunta a esa dirección cualquier herramienta que espere el formato de la API de OpenAI, en lugar de `api.openai.
+- Paquete mantenido por la comunidad — busca "GPT4All" en [Flathub](https://flathub.org/apps/io.gpt4all.gpt4all)
+- CPU mínima para Windows y Linux: Intel Core i3 de 2.ª generación o AMD de la era Bulldozer o posterior. macOS requiere Monterey 12.6 o posterior, con mejor rendimiento en Apple Silicon. Las versiones de Linux son solo x86-64 — esta reseña no encontró un instalador oficial de Linux ARM64, a diferenci
+- La [página de precios de Nomic AI](https://www.nomic.ai/pricing) muestra planes para su propia plataforma (Free, Individual por 20 $ al mes, Business por 40 $ por usuario y mes con un mínimo de 25 puestos, Enterprise a consultar) y no menciona GPT4All. Si la revisión legal o de cumplimiento de tu or
+- integrado, compatible con OpenAI (`:4891`)
+- v0.8.8 del 28 de octubre de 2026
+- Quieres un servidor API local integrado compatible con OpenAI, más un SDK de Python para programar inferencia local
+- **[Enchanted](https://github.com/gluonfield/enchanted)** — un cliente nativo de código abierto para Mac/iOS construido específicamente para [Ollama](https://ollama.com); más limitado que GPT4All en alcance de plataformas pero nativo en plataformas de Apple. Ver la [reseña de Enchanted](/es/power-loc
+- **[BoltAI](https://boltai.com)** — una app nativa de asistente de IA para macOS con integración profunda a nivel de sistema operativo (atajos de todo el sistema, integraciones de apps) junto a soporte de modelos locales y en la nube; ver la [reseña de BoltAI](/es/power-local-llm/boltai-review).
+- **[Open WebUI](https://openwebui.com)** — una interfaz de chat autoalojada y basada en navegador, normalmente ejecutada junto a Ollama; a diferencia de GPT4All, suele desplegarse como una app web (a menudo en un contenedor) en lugar de como un cliente de escritorio nativo que instalas directamente.
+- La [página de precios de Nomic AI](https://www.nomic.ai/pricing) muestra planes para su propia plataforma (Free, Individual por 20 $ al mes, Business por 40 $ por usuario y mes con un mínimo de 25 puestos, Enterprise a consultar) y no menciona GPT4All.
+- Windows (x64 y ARM), macOS (Monterey 12.6 o posterior, mejor en Apple Silicon) y Ubuntu/Linux (solo x86-64), según el [README oficial de GitHub](https://github.com/nomic-ai/gpt4all). También hay disponible un paquete de Flathub mantenido por la comunidad para Linux.
+- Sí. La app de escritorio incluye un servidor API compatible con OpenAI. Actívalo en los ajustes; escucha en `http://localhost:4891/v1` y solo en tu propio equipo. También hay un SDK de Python (`gpt4all` en PyPI) para desarrolladores.
+- GPT4All lo desarrolla [Nomic AI](https://www.nomic.ai), una empresa que también crea los modelos de embedding Nomic Embed. El aviso de copyright figura en el [archivo LICENSE.txt](https://github.com/nomic-ai/gpt4all/blob/main/LICENSE.txt) de GPT4All.
+- Los modelos locales procesan tus peticiones en tu equipo, y las estadísticas de uso y el compartir chats son opcionales. PromptQuorum no ha auditado la app. La principal reserva es el mantenimiento: no hay actualizaciones desde el 27 de mayo de 2025, así que los fallos nuevos pueden quedar sin corre
+- ¿GPT4All está en español?
+- Sí, el repositorio incluye una traducción de la interfaz al español de México, además de inglés, italiano, portugués de Brasil, rumano y chino simplificado y tradicional. El idioma de las respuestas depende del modelo que cargues.
+- ¿Hay GPT4All para Android o iPhone, o como imagen de Docker?
+- Las descargas oficiales son instaladores de escritorio para Windows, macOS y Linux, sin app móvil. El servidor API basado en Docker de junio de 2023 ya no forma parte del repositorio actual; ahora el servidor API está integrado en la app.
+- ¿GPT4All es lo mismo que GPT-4 o ChatGPT?
+- No. GPT4All es una app de Nomic AI que ejecuta modelos de pesos abiertos en tu equipo. GPT-4 y ChatGPT son de OpenAI y funcionan en sus servidores. Puedes añadir una clave API de OpenAI en la pestaña Remote Providers, pero es opcional.
+- https://docs.gpt4all.io/gpt4all_api_server/home.html
+- Documentación del servidor API de GPT4All
+- Cómo activar el servidor integrado, puerto por defecto y endpoints.
+- https://github.com/nomic-ai/gpt4all/blob/main/gpt4all-chat/system_requirements.md
+- Requisitos del sistema de GPT4All
+- Hardware mínimo y recomendado.
+- https://github.com/nomic-ai/gpt4all/tree/main/gpt4all-chat/translations
+- Traducciones de la interfaz de GPT4All
+- Los archivos de idioma incluidos en la app.
+- https://www.nomic.ai/pricing
+- Planes de la plataforma propia de Nomic.
+- **Aviso: o GPT4All não recebe nenhuma atualização desde 27 de maio de 2025 (último commit do repositório; a versão mais recente, v3.10.0, saiu em 25 de fevereiro de 2025), então pode estar sem manutenção — confirme que ele ainda funciona no seu computador antes de depender dele.** **O GPT4All é um a
+- Roda em Windows (x64 e ARM), macOS Monterey 12.6+ (Apple Silicon recomendado) e Ubuntu/Linux x86-64
+- Inclui um servidor de API local integrado compatível com OpenAI, e um SDK Python para desenvolvedores
+- Modelos, GPU e requisitos do sistema
+- Inclui um servidor de API local integrado compatível com OpenAI (desativado por padrão) que outros aplicativos podem usar como backend
+- Disponível em Windows (x64 e ARM), macOS 12.6 ou mais recente e Ubuntu/Linux x86-64, além de um pacote no Flathub mantido pela comunidade
+- Desenvolvido pela [Nomic AI](https://www.nomic.ai), que também cria os modelos de embedding Nomic Embed
+- Servidor de API local: um endpoint HTTP compatível com OpenAI integrado ao app, desativado por padrão, em `http://localhost:4891/v1`
+- Desenvolvedora: [Nomic AI](https://www.nomic.ai), uma empresa que também cria os modelos de embedding Nomic Embed e vende uma plataforma paga separada
+- O domínio `gpt4all.io` agora redireciona para o próprio site da Nomic AI em [nomic.ai/gpt4all](https://www.nomic.ai/gpt4all), a atual página inicial e de download oficial. A documentação fica separada em [docs.gpt4all.io](https://docs.gpt4all.io). A [página de preços da Nomic AI](https://www.nomic.a
+- Introduziu um endpoint HTTP compatível com OpenAI para inferência local, permitindo que outros aplicativos chamassem um modelo rodando localmente do mesmo jeito que chamariam uma API na nuvem. O app atual tem, no lugar dele, um servidor de API próprio integrado.
+- Adicionou a capacidade de conversar de forma privada e local com seus próprios documentos.
+- **Servidor de API local integrado** — ative-o nas configurações para que outras ferramentas chamem seu modelo local por um endpoint HTTP compatível com OpenAI
+- Modelos, GPU e requisitos do sistema
+- **O GPT4All roda só na CPU, mas ela precisa suportar AVX ou AVX2, e cada modelo exige sua própria quantidade de RAM.** A tabela segue o [arquivo de requisitos do sistema](https://github.com/nomic-ai/gpt4all/blob/main/gpt4all-chat/system_requirements.md) do projeto.
+- Core i3-2100 ou AMD FX-4100
+- Ryzen 5 3600 ou Core i7-10700
+- 16 GB (8 GB para modelos 3B)
+- Direct3D 11/12 ou OpenGL 2.1
+- GTX 1080 Ti / RTX 2080, 8 GB VRAM
+- Exemplos da [lista de modelos integrada](https://github.com/nomic-ai/gpt4all/blob/main/gpt4all-chat/metadata/models3.json): Llama 3 8B Instruct (download de 4.66 GB, 8 GB de RAM), DeepSeek-R1-Distill-Qwen-7B (4.44 GB, 8 GB de RAM), Llama 3.2 3B Instruct (1.92 GB, 4 GB de RAM)
+- No app também dá para buscar modelos GGUF no Hugging Face. Modelos lançados depois da última atualização podem não carregar; a PromptQuorum não testou quais funcionam
+- Aceleração por GPU: Metal no Apple Silicon, CUDA em placas NVIDIA compatíveis e um backend Vulkan para NVIDIA e AMD
+- A versão para Windows ARM (Snapdragon, Microsoft SQ1/SQ2) usa apenas a CPU; no Linux há somente x86-64
+- O GPT4All é seguro? Privacidade e segurança
+- **Com um modelo local, seus prompts são processados no seu próprio computador.** Isso é uma propriedade de privacidade do projeto, não uma auditoria de segurança: a PromptQuorum não auditou o GPT4All nem encontrou uma auditoria independente.
+- Na primeira execução, o app pergunta se você aceita estatísticas de uso anônimas
+- Compartilhar conversas com o Datalake do GPT4All é um consentimento separado, desativado por padrão segundo a [documentação de configurações](https://docs.gpt4all.io/gpt4all_desktop/settings.html)
+- Com um provedor remoto (Groq, OpenAI, Mistral AI), seus prompts, inclusive trechos do LocalDocs, são enviados a esse provedor
+- O servidor de API local vem desativado e escuta apenas no seu computador (127.0.0.1)
+- Sem atualizações desde 27 de maio de 2025, falhas recém-descobertas no app ou no motor llama.cpp embutido podem não ser corrigidas
+- Baixe instaladores só em [nomic.ai/gpt4all](https://www.nomic.ai/gpt4all) ou nas [releases do GitHub](https://github.com/nomic-ai/gpt4all/releases) e leia a [política de privacidade da Nomic](https://www.nomic.ai/privacy-policy)
+- Abra a lista de modelos integrada do GPT4All, escolha um modelo do tamanho adequado ao seu hardware (um modelo menor é o ponto de partida mais seguro em um notebook só com CPU) e baixe-o. Assim que o download terminar, você pode desligar completamente sua conexão com a internet e continuar conversan
+- No GPT4All, abra Settings, depois Application e Advanced, e marque “Enable Local API Server”. O servidor escuta por padrão em `http://localhost:4891/v1` e só aceita conexões locais. Aponte para esse endereço uma ferramenta que espere o formato da API da OpenAI, em vez de `api.openai.com`, ou use o p
+- Pacote mantido pela comunidade — busque "GPT4All" no [Flathub](https://flathub.org/apps/io.gpt4all.gpt4all)
+- CPU mínima para Windows e Linux: Intel Core i3 2ª geração ou AMD da era Bulldozer ou mais recente. O macOS exige Monterey 12.6 ou mais recente, com melhor desempenho em Apple Silicon. As versões para Linux são apenas x86-64 — esta análise não encontrou um instalador oficial para Linux ARM64, diferen
+- A [página de preços da Nomic AI](https://www.nomic.ai/pricing) lista planos para a plataforma própria (Free, Individual por US$ 20 por mês, Business por US$ 40 por usuário por mês com mínimo de 25 assentos, Enterprise sob consulta) e não menciona o GPT4All. Se a análise jurídica ou de compliance da 
+- integrado, compatível com OpenAI (`:4891`)
+- v0.8.8 de 28 de outubro de 2026
+- Você quer um servidor de API local integrado compatível com OpenAI, além de um SDK Python para programar inferência local
+- **[Enchanted](https://github.com/gluonfield/enchanted)** — um cliente nativo de código aberto para Mac/iOS construído especificamente para o [Ollama](https://ollama.com); mais restrito que o GPT4All em escopo de plataformas, mas nativo nas plataformas da Apple. Veja a [análise do Enchanted](/pt/powe
+- **[BoltAI](https://boltai.com)** — um app assistente de IA nativo para macOS com integração profunda no nível do sistema operacional (atalhos em todo o sistema, integrações com apps) ao lado de suporte a modelos locais e na nuvem; veja a [análise do BoltAI](/pt/power-local-llm/boltai-review).
+- **[Open WebUI](https://openwebui.com)** — uma interface de chat autoinstalada e baseada em navegador, geralmente executada junto com o Ollama; diferente do GPT4All, ela costuma ser implantada como um app web (frequentemente em um contêiner) em vez de um cliente de desktop nativo que você instala dir
+- A [página de preços da Nomic AI](https://www.nomic.ai/pricing) lista planos para a plataforma própria (Free, Individual por US$ 20 por mês, Business por US$ 40 por usuário por mês com mínimo de 25 assentos, Enterprise sob consulta) e não menciona o GPT4All.
+- Windows (x64 e ARM), macOS (Monterey 12.6 ou mais recente, melhor em Apple Silicon) e Ubuntu/Linux (apenas x86-64), segundo o [README oficial no GitHub](https://github.com/nomic-ai/gpt4all). Um pacote no Flathub mantido pela comunidade também está disponível para Linux.
+- Sim. O app de desktop tem um servidor de API compatível com OpenAI integrado. Ative-o nas configurações; ele escuta em `http://localhost:4891/v1` e apenas no seu computador. Há também um SDK Python (`gpt4all` no PyPI) para desenvolvedores.
+- O GPT4All é desenvolvido pela [Nomic AI](https://www.nomic.ai), uma empresa que também cria os modelos de embedding Nomic Embed. O aviso de direitos autorais está no [arquivo LICENSE.txt](https://github.com/nomic-ai/gpt4all/blob/main/LICENSE.txt) do GPT4All.
+- Modelos locais processam seus prompts no seu computador, e as estatísticas de uso e o compartilhamento de conversas são opcionais. A PromptQuorum não auditou o app. A principal ressalva é a manutenção: não há atualização desde 27 de maio de 2025, então falhas novas podem não ser corrigidas.
+- O GPT4All tem interface em português?
+- Sim, o repositório inclui a tradução da interface para o português do Brasil, além de inglês, italiano, romeno, espanhol do México e chinês simplificado e tradicional. O idioma das respostas depende do modelo carregado.
+- Existe GPT4All para Android ou iPhone, ou imagem Docker?
+- Os downloads oficiais são instaladores de desktop para Windows, macOS e Linux, sem app para celular. O servidor de API baseado em Docker de junho de 2023 não faz mais parte do repositório atual; o servidor de API agora é integrado ao app.
+- O GPT4All é o mesmo que GPT-4 ou ChatGPT?
+- Não. O GPT4All é um app da Nomic AI que roda modelos de pesos abertos no seu computador. GPT-4 e ChatGPT são da OpenAI e rodam nos servidores dela. Você pode adicionar uma chave de API da OpenAI na aba Remote Providers, mas é opcional.
+- https://docs.gpt4all.io/gpt4all_api_server/home.html
+- Documentação do servidor de API do GPT4All
+- Como ativar o servidor integrado, porta padrão e endpoints.
+- https://github.com/nomic-ai/gpt4all/blob/main/gpt4all-chat/system_requirements.md
+- Requisitos de sistema do GPT4All
+- Hardware mínimo e recomendado.
+- https://github.com/nomic-ai/gpt4all/tree/main/gpt4all-chat/translations
+- Traduções da interface do GPT4All
+- Os arquivos de idioma incluídos no app.
+- https://www.nomic.ai/pricing
+- Planos da plataforma própria da Nomic.
+- **警告：GPT4Allは2025年5月27日（リポジトリの最終コミット。最新リリースのv3.10.0は2025年2月25日）以降、更新されていません。メンテナンスが行われていない可能性があるため、利用前にお使いの環境で動作するか確認してください。** **GPT4Allは、内蔵のllama.cppベースエンジンを通じてAIモデルを自分のコンピューター上で完全にローカル実行する無料のオープンソース・デスクトップアプリ（nomic.ai/gpt4all、ソースコードは[github.com/nomic-ai/gpt4all](https://github.com/nomic-ai/gpt4all
+- Windows（x64およびARM）、macOS Monterey 12.6以降（Apple Silicon推奨）、Ubuntu/Linux x86-64で動作
+- 内蔵のOpenAI互換ローカルAPIサーバーと、開発者向けのPython SDKを搭載
+- 内蔵のOpenAI互換ローカルAPIサーバー（初期設定はオフ）を搭載し、他のアプリがバックエンドとして利用可能
+- Windows（x64およびARM）、macOS 12.6以降、Ubuntu/Linux x86-64で利用可能。コミュニティ管理のFlathubパッケージもあり
+- [Nomic AI](https://www.nomic.ai)が開発。同社は埋め込みモデルNomic Embedも手がけています
+- ローカルAPIサーバー：アプリに内蔵されたOpenAI互換HTTPエンドポイント（初期設定はオフ）。アドレスは`http://localhost:4891/v1`
+- 開発元：[Nomic AI](https://www.nomic.ai)。埋め込みモデルNomic Embedを手がけ、別の有料プラットフォームも販売する企業
+- `gpt4all.io`ドメインは現在、Nomic AI自身のサイト[nomic.ai/gpt4all](https://www.nomic.ai/gpt4all)へリダイレクトされており、そこが現在の公式ホームページおよびダウンロードページです。ドキュメントは別途[docs.gpt4all.io](https://docs.gpt4all.io)にあります。Nomic AIの[料金ページ](https://www.nomic.ai/pricing)には自社プラットフォーム向けのプラン（Free、Individual 月額$20、Business 1ユーザーあたり月額$40で最低25席、Ent
+- ローカル推論向けのOpenAI互換HTTPエンドポイントを導入し、他のアプリケーションがローカルで実行中のモデルをクラウドAPIと同じように呼び出せるようにした。現在のアプリには、代わりに独自の内蔵APIサーバーがあります。
+- 自分のドキュメントとプライベートかつローカルにチャットできる機能を追加。
+- **内蔵ローカルAPIサーバー** — 設定で有効にすると、他のツールがOpenAI互換のHTTPエンドポイント経由でローカルモデルを呼び出せます
+- **GPT4AllはCPUだけでも動作しますが、AVXまたはAVX2への対応が必要で、必要なRAMはモデルごとに異なります。** 下の表はプロジェクトの[システム要件ファイル](https://github.com/nomic-ai/gpt4all/blob/main/gpt4all-chat/system_requirements.md)に基づきます。
+- Core i3-2100またはAMD FX-4100
+- Ryzen 5 3600またはCore i7-10700
+- Direct3D 11/12またはOpenGL 2.1
+- GTX 1080 Ti / RTX 2080、VRAM 8 GB
+- [内蔵モデル一覧](https://github.com/nomic-ai/gpt4all/blob/main/gpt4all-chat/metadata/models3.json)の例：Llama 3 8B Instruct（4.66 GB、RAM 8 GB）、DeepSeek-R1-Distill-Qwen-7B（4.44 GB、RAM 8 GB）、Llama 3.2 3B Instruct（1.92 GB、RAM 4 GB）
+- アプリ内からHugging FaceのGGUFモデルも検索できます。最終更新後に登場したモデルは読み込めない場合があります。どれが動くかはPromptQuorumでは検証していません
+- GPU高速化：Apple SiliconではMetal、対応NVIDIAカードではCUDA、NVIDIAとAMD向けにはVulkanバックエンド
+- Windows ARM版（Snapdragon、Microsoft SQ1/SQ2）はCPUのみで動作します。Linux版はx86-64のみです
+- GPT4Allは安全か：プライバシーとセキュリティ
+- **ローカルモデルを使う場合、入力した内容はご自身のコンピューター上で処理されます。** これは設計上のプライバシー特性であり、セキュリティ監査ではありません。PromptQuorumはGPT4Allを監査しておらず、独立した監査も見つけられませんでした。
+- 初回起動時に、匿名の利用統計に同意するかを尋ねられます
+- GPT4All Datalakeへのチャット共有は別の同意項目で、[設定ドキュメント](https://docs.gpt4all.io/gpt4all_desktop/settings.html)によると初期設定はオフです
+- リモートプロバイダー（Groq、OpenAI、Mistral AI）を使うと、LocalDocsの抜粋を含む入力内容がその事業者に送信されます
+- ローカルAPIサーバーは初期設定でオフで、お使いのコンピューター（127.0.0.1）でのみ待ち受けます
+- 2025年5月27日以降更新がないため、アプリや同梱のllama.cppエンジンで新たに見つかる欠陥は修正されない可能性があります
+- インストーラーは[nomic.ai/gpt4all](https://www.nomic.ai/gpt4all)か[GitHubのリリース](https://github.com/nomic-ai/gpt4all/releases)からのみ入手し、[Nomicのプライバシーポリシー](https://www.nomic.ai/privacy-policy)を確認してください
+- GPT4Allの内蔵モデルリストを開き、自分のハードウェアに見合ったモデルを選んで（CPUのみのノートPCなら小さめのモデルから始めるのが安全）ダウンロードします。ダウンロードが完了したら、インターネット接続を完全に切ってもチャットを続けられます — モデルはGPT4Allの内蔵llama.cppベースエンジンを通じてローカルで実行されるため、入力内容はクラウド事業者ではなく手元のコンピューターで処理されます。
+- GPT4AllでSettings、Application、Advancedの順に開き、「Enable Local API Server」にチェックを入れます。サーバーは初期設定で`http://localhost:4891/v1`で待ち受け、ローカル接続のみを受け付けます。OpenAI APIの形式を想定するツールを、`api.openai.com`の代わりにこのアドレスへ向けてください。コードで扱いたい場合はPythonパッケージの`gpt4all`も使えます。
+- コミュニティ管理パッケージ — [Flathub](https://flathub.org/apps/io.gpt4all.gpt4all)で「GPT4All」を検索
+- WindowsおよびLinuxの最低CPU要件：Intel Core i3 第2世代またはAMD Bulldozer世代以降。macOSはMonterey 12.6以降が必要で、Apple Siliconで最良のパフォーマンスを発揮します。Linux版はx86-64のみ対応 — このレビューでは、公式のARM64版Linuxインストーラーは見つかりませんでした（Windowsとは異なり、こちらはARM版を提供しています）。ローカルモデルツール全般と同様、実際の使い勝手はどのモデルを読み込むかにも左右されます。特定モデルのRAM要件は、これら基本的なCPU/OS要件とは別の、モデル固有の制約です
+- Nomic AIの[料金ページ](https://www.nomic.ai/pricing)には自社プラットフォーム向けのプラン（Free、Individual 月額$20、Business 1ユーザーあたり月額$40で最低25席、Enterpriseは要問い合わせ）が掲載されており、GPT4Allには触れていません。組織の法務・コンプライアンス審査が正確なライセンス条件に依存する場合は、本レビューを含む第三者の要約に頼らず、[LICENSE.txtファイル](https://github.com/nomic-ai/gpt4all/blob/main/LICENSE.txt)を自ら読んでくださ
+- 内蔵のOpenAI互換ローカルAPIサーバーと、ローカル推論をスクリプト化するPython SDKが欲しい
+- **[Enchanted](https://github.com/gluonfield/enchanted)** — [Ollama](https://ollama.com)専用に構築された、オープンソースのネイティブMac/iOSクライアント。プラットフォーム範囲はGPT4Allより狭いが、Appleプラットフォームにネイティブ対応。[Enchantedレビュー](/ja/power-local-llm/enchanted-review)を参照。
+- **[BoltAI](https://boltai.com)** — システム全体のショートカットやアプリ統合など、OSレベルで深く統合されたmacOSネイティブのAIアシスタントアプリ。ローカルおよびクラウドモデル対応も併せ持つ。[BoltAIレビュー](/ja/power-local-llm/boltai-review)を参照。
+- **[Open WebUI](https://openwebui.com)** — 通常はOllamaと一緒に実行される、セルフホスト型のブラウザベースチャットインターフェース。GPT4Allとは異なり、直接インストールするネイティブなデスクトップクライアントではなく、（多くの場合コンテナ内で）ウェブアプリとしてデプロイするのが一般的。
+- Nomic AIの[料金ページ](https://www.nomic.ai/pricing)には自社プラットフォーム向けのプラン（Free、Individual 月額$20、Business 1ユーザーあたり月額$40で最低25席、Enterpriseは要問い合わせ）が掲載されており、GPT4Allには触れていません。
+- [公式GitHub README](https://github.com/nomic-ai/gpt4all)によると、Windows（x64およびARM）、macOS（Monterey 12.6以降、Apple Silicon推奨）、Ubuntu/Linux（x86-64のみ）です。Linux向けにコミュニティ管理のFlathubパッケージも利用可能です。
+- はい。デスクトップアプリにOpenAI互換APIサーバーが内蔵されています。設定で有効にすると`http://localhost:4891/v1`で、お使いのコンピューター内からのみ接続できます。開発者向けにPython SDK（PyPIの`gpt4all`）もあります。
+- GPT4Allは[Nomic AI](https://www.nomic.ai)が開発しています。同社は埋め込みモデルNomic Embedも手がけています。著作権表示はGPT4Allの[LICENSE.txtファイル](https://github.com/nomic-ai/gpt4all/blob/main/LICENSE.txt)にあります。
+- ローカルモデルは入力内容をご自身のコンピューターで処理し、利用統計とチャット共有は任意です。PromptQuorumはこのアプリを監査していません。大きな注意点は保守状況です。2025年5月27日以降更新がなく、新たな欠陥が修正されない可能性があります。
+- 画面表示の日本語翻訳はありません。リポジトリにあるのは英語、イタリア語、ブラジルポルトガル語、ルーマニア語、メキシコのスペイン語、簡体字・繁体字中国語です。回答の言語は読み込むモデル次第で、日本語の品質はPromptQuorumでは検証していません。
+- AndroidやiPhone向けのGPT4All、またはDockerイメージはありますか？
+- 公式に配布されているのはWindows、macOS、Linux向けのデスクトップ版インストーラーで、モバイルアプリはありません。2023年6月のDockerベースのAPIサーバーは現在のリポジトリには含まれず、APIサーバーはアプリに内蔵されています。
+- GPT4AllはGPT-4やChatGPTと同じものですか？
+- いいえ。GPT4Allは、公開重みモデルを手元のコンピューターで動かすNomic AIのアプリです。GPT-4とChatGPTはOpenAIのもので、同社のサーバーで動作します。Remote ProvidersタブでOpenAIのAPIキーを追加することもできますが、任意です。
+- https://docs.gpt4all.io/gpt4all_api_server/home.html
+- 内蔵サーバーの有効化、既定ポート、エンドポイント。
+- https://github.com/nomic-ai/gpt4all/blob/main/gpt4all-chat/system_requirements.md
+- https://github.com/nomic-ai/gpt4all/tree/main/gpt4all-chat/translations
+- https://www.nomic.ai/pricing
+- **警告：GPT4All自2025年5月27日（仓库最后一次提交；最新版本v3.10.0发布于2025年2月25日）以来没有任何更新，可能已不再维护——使用前请先确认它在你的设备上仍能正常运行。** **GPT4All是一款免费开源的桌面应用（nomic.ai/gpt4all，源代码位于[github.com/nomic-ai/gpt4all](https://github.com/nomic-ai/gpt4all)），通过内置的llama.cpp引擎完全在你自己的电脑上运行AI模型，并配有可选的LocalDocs功能，让你与自己的文件对话。** 它没有任何付费方案：GitHub仓库采用[MI
+- 可在Windows（x64和ARM）、macOS Monterey 12.6及以上（推荐Apple Silicon）以及Ubuntu/Linux x86-64上运行
+- 内置兼容OpenAI的本地API服务器，以及供开发者使用的Python SDK
+- 内置兼容OpenAI的本地API服务器（默认关闭），可供其他应用作为后端使用
+- 可在Windows（x64和ARM）、macOS 12.6及以上以及Ubuntu/Linux x86-64上使用，另有社区维护的Flathub软件包
+- 由[Nomic AI](https://www.nomic.ai)开发，该公司还推出了嵌入模型Nomic Embed
+- 本地API服务器：内置于桌面应用的兼容OpenAI的HTTP端点，默认关闭，地址为`http://localhost:4891/v1`
+- 开发者：[Nomic AI](https://www.nomic.ai)，该公司还推出嵌入模型Nomic Embed，并销售一个独立的付费平台
+- `gpt4all.io`域名现在会重定向到Nomic AI自己的网站[nomic.ai/gpt4all](https://www.nomic.ai/gpt4all)，这是当前的官方主页和下载页面。文档则单独位于[docs.gpt4all.io](https://docs.gpt4all.io)。Nomic AI的[定价页面](https://www.nomic.ai/pricing)列出的是其自有平台的方案（Free、Individual每月$20、Business每用户每月$40且至少25个席位、Enterprise需询价），并未提及GPT4All。
+- 引入了用于本地推理的兼容OpenAI的HTTP端点，使其他应用能够像调用云端API一样调用本地运行的模型。当前版本的应用改用自带的内置API服务器。
+- **内置本地API服务器** — 在设置中开启后，其他工具即可通过兼容OpenAI的HTTP端点调用你的本地模型
+- **GPT4All可以仅用CPU运行，但CPU必须支持AVX或AVX2，而且每个模型需要的内存各不相同。** 下表依据项目的[系统要求文件](https://github.com/nomic-ai/gpt4all/blob/main/gpt4all-chat/system_requirements.md)。
+- Ryzen 5 3600或Core i7-10700
+- Direct3D 11/12或OpenGL 2.1
+- GTX 1080 Ti / RTX 2080，8 GB显存
+- [内置模型列表](https://github.com/nomic-ai/gpt4all/blob/main/gpt4all-chat/metadata/models3.json)示例：Llama 3 8B Instruct（下载4.66 GB，需8 GB内存）、DeepSeek-R1-Distill-Qwen-7B（4.44 GB，8 GB内存）、Llama 3.2 3B Instruct（1.92 GB，4 GB内存）
+- 应用内还可以搜索Hugging Face上的GGUF模型。最后一次更新之后发布的模型可能无法加载；PromptQuorum未测试哪些可用
+- GPU加速：Apple Silicon使用Metal，受支持的NVIDIA显卡使用CUDA，NVIDIA和AMD另有Vulkan后端
+- Windows ARM版本（Snapdragon、Microsoft SQ1/SQ2）仅使用CPU；Linux版本仅支持x86-64
+- **使用本地模型时，你的输入在自己的电脑上处理。** 这是其设计带来的隐私特性，并不等于安全审计：PromptQuorum没有审计过GPT4All，也未找到独立审计。
+- 向GPT4All Datalake分享对话需另行同意，根据[设置文档](https://docs.gpt4all.io/gpt4all_desktop/settings.html)默认关闭
+- 使用远程服务商（Groq、OpenAI、Mistral AI）时，你的输入（包括LocalDocs摘录）会发送给该服务商
+- 本地API服务器默认关闭，且只在本机监听（127.0.0.1）
+- 自2025年5月27日起没有更新，应用或内置llama.cpp引擎中新发现的漏洞可能不会被修复
+- 请只从[nomic.ai/gpt4all](https://www.nomic.ai/gpt4all)或[GitHub发布页](https://github.com/nomic-ai/gpt4all/releases)下载安装程序，并阅读[Nomic隐私政策](https://www.nomic.ai/privacy-policy)
+- 打开GPT4All的内置模型列表，选择一个适合你硬件的模型（在仅有CPU的笔记本电脑上，较小的模型是更稳妥的起点），然后下载它。下载完成后，你可以完全关闭互联网连接并继续对话——模型通过GPT4All内置的基于llama.cpp的引擎在本地运行，因此你的输入在本机处理，而不是由云服务商处理。
+- 在GPT4All中依次打开Settings、Application、Advanced，勾选“Enable Local API Server”。服务器默认监听`http://localhost:4891/v1`，只接受本机连接。把需要OpenAI API格式的工具指向该地址而不是`api.openai.com`即可；如果更喜欢写代码，也可以直接使用`gpt4all` Python软件包。
+- 社区维护软件包 — 在[Flathub](https://flathub.org/apps/io.gpt4all.gpt4all)搜索"GPT4All"
+- Windows和Linux的最低CPU要求：Intel Core i3第2代或AMD Bulldozer时代及以上。macOS要求Monterey 12.6及以上，在Apple Silicon上性能最佳。Linux版本仅支持x86-64——本评测未发现官方的ARM64 Linux安装程序，这与Windows不同，后者确实提供了ARM版本。与任何本地模型工具一样，实际可用性还取决于你加载的模型：特定模型的内存要求是超出这些基本CPU/操作系统要求之外的、针对该模型的独立约束。项目的系统要求文件将Apple M1列为苹果设备的最低要求，因此在Intel Mac上安装前请先确认。
+- Nomic AI的[定价页面](https://www.nomic.ai/pricing)列出的是其自有平台的方案（Free、Individual每月$20、Business每用户每月$40且至少25个席位、Enterprise需询价），并未提及GPT4All。如果你所在组织的法律或合规审查依赖于确切的许可证条款，请自行阅读[LICENSE.txt文件](https://github.com/nomic-ai/gpt4all/blob/main/LICENSE.txt)，而不要依赖包括本文在内的任何第三方总结。
+- 你想要一个内置的、兼容OpenAI的本地API服务器，加上用于编写本地推理脚本的Python SDK
+- **[Enchanted](https://github.com/gluonfield/enchanted)** — 一款专为[Ollama](https://ollama.com)打造的开源原生Mac/iOS客户端；平台范围比GPT4All更窄，但原生支持Apple平台。参见[Enchanted评测](/zh/power-local-llm/enchanted-review)。
+- **[BoltAI](https://boltai.com)** — 一款原生macOS AI助手应用，具有深度的操作系统级集成（系统级快捷键、应用集成），同时支持本地和云端模型；参见[BoltAI评测](/zh/power-local-llm/boltai-review)。
+- **[Open WebUI](https://openwebui.com)** — 一款通常与Ollama搭配运行的自托管、基于浏览器的聊天界面；与GPT4All不同，它通常作为Web应用部署（通常在容器中），而非你直接安装的原生桌面客户端。
+- Nomic AI的[定价页面](https://www.nomic.ai/pricing)列出的是其自有平台的方案（Free、Individual每月$20、Business每用户每月$40且至少25个席位、Enterprise需询价），并未提及GPT4All。
+- 根据[官方GitHub README](https://github.com/nomic-ai/gpt4all)，支持Windows（x64和ARM）、macOS（Monterey 12.6及以上，推荐Apple Silicon）以及Ubuntu/Linux（仅x86-64）。Linux还有一个社区维护的Flathub软件包可用。
+- 有。桌面应用内置兼容OpenAI的API服务器，在设置中开启后监听`http://localhost:4891/v1`，且仅限本机访问。开发者还可以使用Python SDK（PyPI上的`gpt4all`）。
+- GPT4All由[Nomic AI](https://www.nomic.ai)开发，该公司还推出了嵌入模型Nomic Embed。版权声明见GPT4All的[LICENSE.txt文件](https://github.com/nomic-ai/gpt4all/blob/main/LICENSE.txt)。
+- 本地模型在你的电脑上处理输入，使用统计和对话分享均为自愿。PromptQuorum没有审计过该应用。更需要注意的是维护状况：自2025年5月27日起没有更新，新发现的安全漏洞可能不会被修复。
+- 支持。仓库中包含简体中文和繁体中文的界面翻译，此外还有英语、意大利语、巴西葡萄牙语、罗马尼亚语和墨西哥西班牙语。回答使用什么语言取决于你加载的模型。
+- GPT4All有安卓或iPhone版本，或Docker镜像吗？
+- 官方提供的是Windows、macOS和Linux桌面安装程序，没有手机应用。2023年6月推出的基于Docker的API服务器已不在当前仓库中，如今API服务器内置于桌面应用。
+- GPT4All和GPT-4或ChatGPT是一回事吗？
+- 不是。GPT4All是Nomic AI的应用，在你的电脑上运行开放权重模型。GPT-4和ChatGPT来自OpenAI，运行在OpenAI的服务器上。你可以在Remote Providers标签页添加OpenAI API密钥，但这是可选的。
+- https://docs.gpt4all.io/gpt4all_api_server/home.html
+- https://github.com/nomic-ai/gpt4all/blob/main/gpt4all-chat/system_requirements.md
+- https://github.com/nomic-ai/gpt4all/tree/main/gpt4all-chat/translations
+- https://www.nomic.ai/pricing
+- **تحذير: لم يتلقَّ GPT4All أي تحديث منذ 27 مايو 2025 (آخر إيداع في المستودع؛ وأحدث إصدار v3.10.0 صدر في 25 فبراير 2025)، لذا قد يكون غير مدعوم — تحقق من أنه ما زال يعمل لديك قبل الاعتماد عليه.** **GPT4All هو تطبيق سطح مكتب مجاني ومفتوح المصدر (nomic.ai/gpt4all، والشيفرة المصدرية على [github.com/nomi
+- يعمل على Windows (‏x64 وARM)، وmacOS Monterey 12.6 فأحدث (يُنصح بـ Apple Silicon)، وUbuntu/Linux x86-64
+- يتضمن خادم API محلي مدمج متوافق مع OpenAI، وحزمة تطوير برمجيات Python للمطورين
+- النماذج ودعم GPU ومتطلبات النظام
+- يتضمن خادم API محلي مدمج متوافق مع OpenAI (متوقف افتراضيًا) يمكن للتطبيقات الأخرى استخدامه كخلفية (backend)
+- متاح على Windows (‏x64 وARM)، وmacOS 12.6 فأحدث، وUbuntu/Linux x86-64، بالإضافة إلى حزمة Flathub التي يديرها المجتمع
+- طوّرته [Nomic AI](https://www.nomic.ai)، التي تطوّر أيضًا نماذج التضمين Nomic Embed
+- خادم API محلي: نقطة نهاية HTTP متوافقة مع OpenAI مدمجة في التطبيق، متوقفة افتراضيًا، على العنوان `http://localhost:4891/v1`
+- المطوّر: [Nomic AI](https://www.nomic.ai)، شركة تطوّر أيضًا نماذج التضمين Nomic Embed وتبيع منصة مدفوعة منفصلة
+- يُعاد الآن توجيه نطاق `gpt4all.io` إلى موقع Nomic AI الخاص [nomic.ai/gpt4all](https://www.nomic.ai/gpt4all)، وهو الصفحة الرئيسية وصفحة التنزيل الرسمية الحالية. أما التوثيق فيقيم بشكل منفصل على [docs.gpt4all.io](https://docs.gpt4all.io). تعرض [صفحة أسعار Nomic AI](https://www.nomic.ai/pricing) خططًا 
+- أدخل نقطة نهاية HTTP متوافقة مع OpenAI للاستدلال المحلي، ما سمح للتطبيقات الأخرى باستدعاء نموذج يعمل محليًا بالطريقة نفسها التي تستدعي بها واجهة برمجة تطبيقات سحابية. أما التطبيق الحالي فيتضمن بدلًا منه خادم API مدمجًا خاصًا به.
+- أضاف القدرة على الدردشة بشكل خاص ومحلي مع مستنداتك الخاصة.
+- **خادم API محلي مدمج** — فعّله من الإعدادات لتتمكن أدوات أخرى من استدعاء نموذجك المحلي عبر نقطة نهاية HTTP متوافقة مع OpenAI
+- النماذج ودعم GPU ومتطلبات النظام
+- **يعمل GPT4All على المعالج وحده، لكن يجب أن يدعم المعالج AVX أو AVX2، ولكل نموذج حاجته الخاصة من الذاكرة.** يستند الجدول إلى [ملف متطلبات النظام](https://github.com/nomic-ai/gpt4all/blob/main/gpt4all-chat/system_requirements.md) الخاص بالمشروع.
+- Core i3-2100 أو AMD FX-4100
+- Ryzen 5 3600 أو Core i7-10700
+- Direct3D 11/12 أو OpenGL 2.1
+- GTX 1080 Ti / RTX 2080 مع 8 GB VRAM
+- أمثلة من [قائمة النماذج المدمجة](https://github.com/nomic-ai/gpt4all/blob/main/gpt4all-chat/metadata/models3.json): Llama 3 8B Instruct (تنزيل 4.66 GB وذاكرة 8 GB)، وDeepSeek-R1-Distill-Qwen-7B (‏4.44 GB وذاكرة 8 GB)، وLlama 3.2 3B Instruct (‏1.92 GB وذاكرة 4 GB)
+- يمكنك أيضًا البحث عن نماذج GGUF على Hugging Face من داخل التطبيق. قد لا تُحمَّل النماذج الصادرة بعد آخر تحديث؛ ولم تختبر PromptQuorum أيها يعمل
+- تسريع GPU: ‏Metal على Apple Silicon، وCUDA على بطاقات NVIDIA المدعومة، وخلفية Vulkan لبطاقات NVIDIA وAMD
+- إصدار Windows ARM (‏Snapdragon وMicrosoft SQ1/SQ2) يعمل على المعالج فقط؛ وLinux متاح لـ x86-64 فقط
+- هل GPT4All آمن؟ الخصوصية والأمان
+- **مع النموذج المحلي تُعالَج طلباتك على جهازك.** هذه خاصية خصوصية ناتجة عن التصميم وليست تدقيقًا أمنيًا: لم تدقّق PromptQuorum في GPT4All ولم تجد تدقيقًا مستقلًا.
+- يسألك التطبيق عند التشغيل الأول إن كنت توافق على إحصاءات استخدام مجهولة
+- مشاركة المحادثات مع GPT4All Datalake موافقة منفصلة، ومتوقفة افتراضيًا وفق [توثيق الإعدادات](https://docs.gpt4all.io/gpt4all_desktop/settings.html)
+- عند استخدام مزوّد بعيد (Groq أو OpenAI أو Mistral AI) تُرسَل طلباتك، بما فيها مقتطفات LocalDocs، إلى ذلك المزوّد
+- خادم API المحلي متوقف افتراضيًا ولا يستمع إلا على جهازك (127.0.0.1)
+- لم يصدر أي تحديث منذ 27 مايو 2025، وقد لا تُصلَح الثغرات المكتشفة حديثًا في التطبيق أو محرك llama.cpp المرفق به
+- نزّل برامج التثبيت من [nomic.ai/gpt4all](https://www.nomic.ai/gpt4all) أو [إصدارات GitHub](https://github.com/nomic-ai/gpt4all/releases) فقط، واقرأ [سياسة خصوصية Nomic](https://www.nomic.ai/privacy-policy)
+- افتح قائمة النماذج المدمجة في GPT4All، واختر نموذجًا مناسبًا لجهازك (نموذج أصغر هو نقطة البداية الأكثر أمانًا على حاسوب محمول يعتمد على CPU فقط)، وقم بتنزيله. بمجرد اكتمال التنزيل، يمكنك إيقاف اتصالك بالإنترنت تمامًا ومواصلة الدردشة — يعمل النموذج محليًا عبر محرك GPT4All المدمج القائم على llama.cpp،
+- في GPT4All افتح Settings ثم Application ثم Advanced، وفعّل الخيار «Enable Local API Server». يستمع الخادم افتراضيًا على `http://localhost:4891/v1` ولا يقبل إلا الاتصالات المحلية. وجّه أي أداة تتوقع تنسيق واجهة OpenAI إلى هذا العنوان بدلًا من `api.openai.com`، أو استخدم حزمة Python المسماة `gpt4all` 
+- حزمة يديرها المجتمع — ابحث عن "GPT4All" في [Flathub](https://flathub.org/apps/io.gpt4all.gpt4all)
+- الحد الأدنى للمعالج لأنظمة Windows وLinux: Intel Core i3 الجيل الثاني أو AMD من حقبة Bulldozer أو أحدث. يتطلب macOS نظام Monterey 12.6 أو أحدث، مع أفضل أداء على Apple Silicon. إصدارات Linux مخصصة لـ x86-64 فقط — لم تجد هذه المراجعة أي برنامج تثبيت رسمي لـ Linux ARM64، على عكس Windows الذي يقدم إصدار
+- تعرض [صفحة أسعار Nomic AI](https://www.nomic.ai/pricing) خططًا لمنصتها الخاصة (Free، وIndividual بسعر 20 دولارًا شهريًا، وBusiness بسعر 40 دولارًا لكل مستخدم شهريًا بحد أدنى 25 مقعدًا، وEnterprise عند الطلب) ولا تذكر GPT4All. إذا كانت مراجعة مؤسستك القانونية أو مراجعة الامتثال تعتمد على بنود الترخيص
+- مدمج، متوافق مع OpenAI (`:4891`)
+- صدر v0.8.8 في 28 أكتوبر 2026
+- تريد خادم API محلي مدمجًا متوافقًا مع OpenAI، بالإضافة إلى حزمة Python لكتابة سكربتات الاستدلال المحلي
+- **[Enchanted](https://github.com/gluonfield/enchanted)** — عميل أصلي مفتوح المصدر لأجهزة Mac/iOS مبني خصيصًا لـ [Ollama](https://ollama.com)؛ نطاقه أضيق من GPT4All من حيث المنصات، لكنه أصلي لمنصات Apple. راجع [مراجعة Enchanted](/ar/power-local-llm/enchanted-review).
+- **[BoltAI](https://boltai.com)** — تطبيق مساعد ذكاء اصطناعي أصلي لنظام macOS يتميز بتكامل عميق على مستوى نظام التشغيل (اختصارات على مستوى النظام، تكاملات مع التطبيقات) إلى جانب دعم النماذج المحلية والسحابية؛ راجع [مراجعة BoltAI](/ar/power-local-llm/boltai-review).
+- **[Open WebUI](https://openwebui.com)** — واجهة دردشة مستضافة ذاتيًا وقائمة على المتصفح، تُشغَّل عادةً إلى جانب Ollama؛ وعلى عكس GPT4All، يُنشر عادةً كتطبيق ويب (غالبًا داخل حاوية) بدلًا من عميل سطح مكتب أصلي تقوم بتثبيته مباشرة.
+- تعرض [صفحة أسعار Nomic AI](https://www.nomic.ai/pricing) خططًا لمنصتها الخاصة (Free، وIndividual بسعر 20 دولارًا شهريًا، وBusiness بسعر 40 دولارًا لكل مستخدم شهريًا بحد أدنى 25 مقعدًا، وEnterprise عند الطلب) ولا تذكر GPT4All.
+- وفقًا لـ [ملف README الرسمي على GitHub](https://github.com/nomic-ai/gpt4all)، يدعم GPT4All أنظمة Windows (‏x64 وARM)، وmacOS (‏Monterey 12.6 فأحدث، والأفضل على Apple Silicon)، وUbuntu/Linux (‏x86-64 فقط). تتوفر أيضًا حزمة Flathub يديرها المجتمع لنظام Linux.
+- نعم. يتضمن تطبيق سطح المكتب خادم API مدمجًا متوافقًا مع OpenAI. فعّله من الإعدادات؛ فيستمع على `http://localhost:4891/v1` على جهازك فقط. وتتوفر أيضًا حزمة Python (‏`gpt4all` على PyPI) للمطورين.
+- يطوّر GPT4All شركة [Nomic AI](https://www.nomic.ai)، التي تطوّر أيضًا نماذج التضمين Nomic Embed. ويرد إشعار حقوق النشر في [ملف LICENSE.txt](https://github.com/nomic-ai/gpt4all/blob/main/LICENSE.txt) الخاص بـ GPT4All.
+- تعالج النماذج المحلية طلباتك على جهازك، وإحصاءات الاستخدام ومشاركة المحادثات اختيارية. لم تدقّق PromptQuorum في التطبيق. والتحفظ الأهم هو الصيانة: لا تحديث منذ 27 مايو 2025، لذا قد لا تُصلَح الثغرات الجديدة.
+- هل واجهة GPT4All متوفرة بالعربية؟
+- لا توجد ترجمة عربية للواجهة: يضم المستودع الإنجليزية والإيطالية والبرتغالية البرازيلية والرومانية والإسبانية المكسيكية والصينية المبسطة والتقليدية. أما لغة الإجابات فتعتمد على النموذج الذي تحمّله، ولم تختبر PromptQuorum جودتها بالعربية.
+- هل يتوفر GPT4All لأندرويد أو iPhone، أو كصورة Docker؟
+- التنزيلات الرسمية هي برامج تثبيت لسطح المكتب على Windows وmacOS وLinux، ولا يوجد تطبيق للهاتف. أما خادم API القائم على Docker من يونيو 2023 فلم يعد جزءًا من المستودع الحالي، وصار الخادم مدمجًا في التطبيق.
+- هل GPT4All هو نفسه GPT-4 أو ChatGPT؟
+- لا. GPT4All تطبيق من Nomic AI يشغّل نماذج مفتوحة الأوزان على جهازك. أما GPT-4 وChatGPT فمن OpenAI ويعملان على خوادمها. يمكنك إضافة مفتاح API من OpenAI في تبويب Remote Providers، لكنه اختياري.
+- https://docs.gpt4all.io/gpt4all_api_server/home.html
+- توثيق خادم API في GPT4All
+- تفعيل الخادم المدمج والمنفذ الافتراضي ونقاط النهاية.
+- https://github.com/nomic-ai/gpt4all/blob/main/gpt4all-chat/system_requirements.md
+- العتاد الأدنى والموصى به.
+- https://github.com/nomic-ai/gpt4all/tree/main/gpt4all-chat/translations
+- ملفات اللغات المرفقة بالتطبيق.
+- https://www.nomic.ai/pricing
+- **경고: GPT4All은 2025년 5월 27일(저장소의 마지막 커밋, 최신 릴리스 v3.10.0은 2025년 2월 25일) 이후 업데이트가 없어 더 이상 유지보수되지 않을 수 있습니다. 사용하기 전에 현재 환경에서 계속 작동하는지 확인하십시오.** **GPT4All은 내장된 llama.cpp 기반 엔진을 통해 AI 모델을 사용자의 컴퓨터에서 완전히 로컬로 실행하는 무료 오픈소스 데스크톱 앱(nomic.ai/gpt4all, 소스 코드는 [github.com/nomic-ai/gpt4all](https://github.com/nomi
+- Windows(x64 및 ARM), macOS Monterey 12.6 이상(Apple Silicon 권장), Ubuntu/Linux x86-64에서 실행
+- 내장 OpenAI 호환 로컬 API 서버와 개발자를 위한 Python SDK 탑재
+- 다른 애플리케이션이 백엔드로 쓸 수 있는 내장 OpenAI 호환 로컬 API 서버 탑재(기본값은 꺼짐)
+- Windows(x64 및 ARM), macOS 12.6 이상, Ubuntu/Linux x86-64에서 사용 가능하며 커뮤니티가 관리하는 Flathub 패키지도 있음
+- 임베딩 모델 Nomic Embed도 만드는 [Nomic AI](https://www.nomic.ai)가 개발
+- 로컬 API 서버: 데스크톱 앱에 내장된 OpenAI 호환 HTTP 엔드포인트(기본값은 꺼짐), 주소는 `http://localhost:4891/v1`
+- 개발사: 임베딩 모델 Nomic Embed를 만들고 별도의 유료 플랫폼을 판매하는 [Nomic AI](https://www.nomic.ai)
+- `gpt4all.io` 도메인은 이제 Nomic AI 자체 사이트인 [nomic.ai/gpt4all](https://www.nomic.ai/gpt4all)로 리디렉션되며, 이곳이 현재의 공식 홈페이지이자 다운로드 페이지입니다. 문서는 별도로 [docs.gpt4all.io](https://docs.gpt4all.io)에 있습니다. Nomic AI의 [요금 페이지](https://www.nomic.ai/pricing)에는 자사 플랫폼 요금제(Free, Individual 월 $20, Business 사용자당 월 $40·최소 25석, E
+- 로컬 추론을 위한 OpenAI 호환 HTTP 엔드포인트를 도입하여, 다른 애플리케이션이 로컬에서 실행 중인 모델을 클라우드 API처럼 호출할 수 있게 했습니다. 현재 앱에는 대신 자체 내장 API 서버가 있습니다.
+- 자신의 문서와 비공개로 로컬에서 대화할 수 있는 기능을 추가했습니다.
+- **내장 로컬 API 서버** — 설정에서 켜면 다른 도구가 OpenAI 호환 HTTP 엔드포인트로 로컬 모델을 호출할 수 있음
+- **GPT4All은 CPU만으로도 실행되지만 CPU가 AVX 또는 AVX2를 지원해야 하며, 모델마다 필요한 RAM이 다릅니다.** 아래 표는 프로젝트의 [시스템 요구 사항 파일](https://github.com/nomic-ai/gpt4all/blob/main/gpt4all-chat/system_requirements.md)을 따릅니다.
+- Core i3-2100 또는 AMD FX-4100
+- Ryzen 5 3600 또는 Core i7-10700
+- Direct3D 11/12 또는 OpenGL 2.1
+- GTX 1080 Ti / RTX 2080, VRAM 8 GB
+- [내장 모델 목록](https://github.com/nomic-ai/gpt4all/blob/main/gpt4all-chat/metadata/models3.json) 예시: Llama 3 8B Instruct(다운로드 4.66 GB, RAM 8 GB), DeepSeek-R1-Distill-Qwen-7B(4.44 GB, RAM 8 GB), Llama 3.2 3B Instruct(1.92 GB, RAM 4 GB)
+- 앱에서 Hugging Face의 GGUF 모델도 검색할 수 있습니다. 마지막 업데이트 이후에 나온 모델은 로드되지 않을 수 있으며, 어떤 모델이 작동하는지는 PromptQuorum이 테스트하지 않았습니다
+- GPU 가속: Apple Silicon은 Metal, 지원되는 NVIDIA 카드는 CUDA, NVIDIA와 AMD용 Vulkan 백엔드
+- Windows ARM 빌드(Snapdragon, Microsoft SQ1/SQ2)는 CPU만 사용하며, Linux는 x86-64만 지원합니다
+- **로컬 모델을 사용하면 입력 내용은 사용자의 컴퓨터에서 처리됩니다.** 이는 설계에 따른 개인정보 보호 특성이지 보안 감사가 아닙니다. PromptQuorum은 GPT4All을 감사하지 않았으며 독립적인 감사도 찾지 못했습니다.
+- 앱은 처음 실행할 때 익명 사용 통계에 동의할지 묻습니다
+- GPT4All Datalake에 대화를 공유하는 것은 별도 동의 항목이며, [설정 문서](https://docs.gpt4all.io/gpt4all_desktop/settings.html)에 따르면 기본값은 꺼짐입니다
+- 원격 제공업체(Groq, OpenAI, Mistral AI)를 사용하면 LocalDocs 발췌를 포함한 입력 내용이 해당 업체로 전송됩니다
+- 로컬 API 서버는 기본적으로 꺼져 있으며 사용자의 컴퓨터(127.0.0.1)에서만 대기합니다
+- 2025년 5월 27일 이후 업데이트가 없어, 앱이나 내장 llama.cpp 엔진에서 새로 발견되는 결함이 수정되지 않을 수 있습니다
+- 설치 파일은 [nomic.ai/gpt4all](https://www.nomic.ai/gpt4all) 또는 [GitHub 릴리스](https://github.com/nomic-ai/gpt4all/releases)에서만 받고 [Nomic 개인정보 처리방침](https://www.nomic.ai/privacy-policy)을 확인하십시오
+- GPT4All의 내장 모델 목록을 열고 자신의 하드웨어에 맞는 모델을 선택한 뒤(CPU만 있는 노트북이라면 더 작은 모델로 시작하는 것이 더 안전), 다운로드합니다. 다운로드가 완료되면 인터넷 연결을 완전히 끊고도 계속 대화할 수 있습니다 — 모델은 GPT4All의 내장 llama.cpp 기반 엔진을 통해 로컬에서 실행되므로, 입력 내용은 클라우드 업체가 아니라 사용자의 컴퓨터에서 처리됩니다.
+- GPT4All에서 Settings, Application, Advanced 순으로 열고 "Enable Local API Server"를 선택합니다. 서버는 기본적으로 `http://localhost:4891/v1`에서 대기하며 로컬 연결만 받습니다. OpenAI API 형식을 기대하는 도구를 `api.openai.com` 대신 이 주소로 지정하십시오. 코드로 작업하려면 Python 패키지 `gpt4all`을 사용해도 됩니다.
+- 커뮤니티 관리 패키지 — [Flathub](https://flathub.org/apps/io.gpt4all.gpt4all)에서 "GPT4All" 검색
+- Windows 및 Linux 최소 CPU 요구 사항: Intel Core i3 2세대 또는 AMD Bulldozer 세대 이상. macOS는 Monterey 12.6 이상이 필요하며 Apple Silicon에서 최고의 성능을 발휘합니다. Linux 빌드는 x86-64만 지원합니다 — 이 리뷰에서는 공식 ARM64 Linux 인스톨러를 찾지 못했으며, 이는 ARM 빌드를 제공하는 Windows와 다릅니다. 다른 로컬 모델 도구와 마찬가지로 실제 사용성은 어떤 모델을 불러오는지에도 좌우됩니다. 특정 모델의 RAM 요구 사항은 이러한 기
+- Nomic AI의 [요금 페이지](https://www.nomic.ai/pricing)에는 자사 플랫폼 요금제(Free, Individual 월 $20, Business 사용자당 월 $40·최소 25석, Enterprise 별도 문의)가 안내되어 있으며 GPT4All은 언급되지 않습니다. 조직의 법무 또는 컴플라이언스 검토가 정확한 라이선스 조건에 좌우된다면, 본 리뷰를 포함한 어떤 제3자 요약에도 의존하지 말고 [LICENSE.txt 파일](https://github.com/nomic-ai/gpt4all/blob/main/LICE
+- 내장 OpenAI 호환 로컬 API 서버와 로컬 추론을 스크립팅할 Python SDK를 원한다
+- **[Enchanted](https://github.com/gluonfield/enchanted)** — [Ollama](https://ollama.com) 전용으로 만들어진 오픈소스 네이티브 Mac/iOS 클라이언트입니다. 플랫폼 범위는 GPT4All보다 좁지만 Apple 플랫폼에 네이티브로 작동합니다. [Enchanted 리뷰](/ko/power-local-llm/enchanted-review)를 참고하십시오.
+- **[BoltAI](https://boltai.com)** — 시스템 전역 단축키, 앱 통합 등 OS 수준의 깊은 통합을 갖춘 macOS 네이티브 AI 어시스턴트 앱으로, 로컬 및 클라우드 모델 지원도 함께 제공합니다. [BoltAI 리뷰](/ko/power-local-llm/boltai-review)를 참고하십시오.
+- **[Open WebUI](https://openwebui.com)** — 일반적으로 Ollama와 함께 실행되는 셀프 호스팅 브라우저 기반 채팅 인터페이스입니다. GPT4All과 달리, 직접 설치하는 네이티브 데스크톱 클라이언트가 아니라 (흔히 컨테이너 안에서) 주로 웹 앱으로 배포됩니다.
+- Nomic AI의 [요금 페이지](https://www.nomic.ai/pricing)에는 자사 플랫폼 요금제(Free, Individual 월 $20, Business 사용자당 월 $40·최소 25석, Enterprise 별도 문의)가 안내되어 있으며 GPT4All은 언급되지 않습니다.
+- [공식 GitHub README](https://github.com/nomic-ai/gpt4all)에 따르면 Windows(x64 및 ARM), macOS(Monterey 12.6 이상, Apple Silicon 권장), Ubuntu/Linux(x86-64만 해당)를 지원합니다. Linux용으로는 커뮤니티가 관리하는 Flathub 패키지도 이용할 수 있습니다.
+- 예. 데스크톱 앱에 OpenAI 호환 API 서버가 내장되어 있습니다. 설정에서 켜면 `http://localhost:4891/v1`에서 사용자 컴퓨터에서만 접속할 수 있습니다. 개발자를 위한 Python SDK(PyPI의 `gpt4all`)도 있습니다.
+- GPT4All은 임베딩 모델 Nomic Embed도 만드는 [Nomic AI](https://www.nomic.ai)가 개발합니다. 저작권 표시는 GPT4All의 [LICENSE.txt 파일](https://github.com/nomic-ai/gpt4all/blob/main/LICENSE.txt)에 있습니다.
+- GPT4All은 안전하게 사용할 수 있습니까?
+- 로컬 모델은 입력 내용을 사용자 컴퓨터에서 처리하며, 사용 통계와 대화 공유는 선택 사항입니다. PromptQuorum은 이 앱을 감사하지 않았습니다. 더 큰 주의점은 유지보수입니다. 2025년 5월 27일 이후 업데이트가 없어 새 보안 결함이 수정되지 않을 수 있습니다.
+- 인터페이스에는 한국어 번역이 없습니다. 저장소에는 영어, 이탈리아어, 브라질 포르투갈어, 루마니아어, 멕시코 스페인어, 중국어 간체와 번체가 있습니다. 답변 언어는 불러오는 모델에 따라 다르며, 한국어 품질은 PromptQuorum이 테스트하지 않았습니다.
+- Android나 iPhone용 GPT4All 또는 Docker 이미지가 있습니까?
+- 공식 다운로드는 Windows, macOS, Linux용 데스크톱 설치 파일이며 모바일 앱은 없습니다. 2023년 6월의 Docker 기반 API 서버는 현재 저장소에 포함되어 있지 않고, API 서버는 이제 데스크톱 앱에 내장되어 있습니다.
+- GPT4All은 GPT-4나 ChatGPT와 같은 것입니까?
+- 아닙니다. GPT4All은 공개 가중치 모델을 사용자의 컴퓨터에서 실행하는 Nomic AI의 앱입니다. GPT-4와 ChatGPT는 OpenAI의 것으로 OpenAI 서버에서 실행됩니다. Remote Providers 탭에서 OpenAI API 키를 추가할 수 있지만 선택 사항입니다.
+- https://docs.gpt4all.io/gpt4all_api_server/home.html
+- 내장 서버 켜는 방법, 기본 포트와 엔드포인트.
+- https://github.com/nomic-ai/gpt4all/blob/main/gpt4all-chat/system_requirements.md
+- https://github.com/nomic-ai/gpt4all/tree/main/gpt4all-chat/translations
+- https://www.nomic.ai/pricing

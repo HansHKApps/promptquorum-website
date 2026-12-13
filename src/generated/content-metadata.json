@@ -208,7 +208,7 @@
       ]
     },
     "local-llm-one-click-installers": {
-      "dateModified": "2026-08-30",
+      "dateModified": "2026-12-13",
       "lastFactChecked": null,
       "publishDate": "2026-04-04",
       "hasSections": true,
@@ -226,19 +226,19 @@
       "images": [
         {
           "url": "/images/local-llm-one-click-installers-tool-overview-en.svg",
-          "title": "4 one-click local LLM installers at a glance: Ollama (port 11434, developers), LM Studio (port 1234, beginners), Jan AI (port 1337, privacy users), GPT4All (port 4891, non-technical). All use llama.cpp and GGUF format."
+          "title": "Four local LLM installers at a glance: Ollama (port 11434), LM Studio (port 1234), Jan AI (port 1337) and GPT4All (port 4891), with licence and data-sharing defaults."
         },
         {
           "url": "/images/local-llm-one-click-installers-ollama-install-steps-en.svg",
-          "title": "Ollama installation in 3 steps: visit ollama.com/download, run the .pkg or .exe installer, then run ollama run qwen3.6:27b in the terminal. Ollama installs as a background service and exposes an OpenAI-compatible API at localhost:11434."
+          "title": "Ollama in three steps: download it from ollama.com/download, install it, then run ollama run qwen3:8b in a terminal. The local API is at localhost:11434."
         },
         {
           "url": "/images/local-llm-one-click-installers-comparison-table-en.svg",
-          "title": "Full comparison of Ollama vs LM Studio vs Jan AI vs GPT4All: best use case, interface type, model count, API ports (11434/1234/1337/4891), telemetry status, and open source licence for all four tools."
+          "title": "Comparison of Ollama, LM Studio, Jan AI and GPT4All: use case, interface, model source, API port, data sharing and licence."
         },
         {
           "url": "/images/local-llm-one-click-installers-privacy-ranking-en.svg",
-          "title": "Local LLM privacy ranking: Jan AI (Apache 2.0) and Ollama (MIT) collect no telemetry, GPT4All telemetry is opt-in only, LM Studio (closed source) states it has no telemetry but sends update-check and model-search requests."
+          "title": "What each tool sends: Jan AI analytics are opt-in, Ollama says it does not collect local prompts, GPT4All data sharing is off by default, LM Studio sends update checks and model searches."
         }
       ]
     },
@@ -681,7 +681,7 @@
       "images": []
     },
     "open-weight-vs-open-source-ai-models": {
-      "dateModified": "2026-09-22",
+      "dateModified": "2026-12-13",
       "lastFactChecked": null,
       "publishDate": "2026-09-22",
       "hasSections": true,
@@ -3080,7 +3080,7 @@
       ]
     },
     "mram-in-memory-computing-local-ai-2026": {
-      "dateModified": "2026-11-06",
+      "dateModified": "2026-12-13",
       "lastFactChecked": null,
       "publishDate": "2026-06-15",
       "hasSections": true,
@@ -3472,7 +3472,7 @@
       "images": []
     },
     "local-ai-workstations-strix-halo-vs-dgx-spark": {
-      "dateModified": "2026-10-31",
+      "dateModified": "2026-12-13",
       "lastFactChecked": null,
       "publishDate": "2026-10-31",
       "hasSections": true,
@@ -3544,7 +3544,7 @@
       "images": []
     },
     "hp-z2-mini-g1a-local-ai-workstation": {
-      "dateModified": "2026-10-31",
+      "dateModified": "2026-12-13",
       "lastFactChecked": null,
       "publishDate": "2026-10-31",
       "hasSections": true,
@@ -3820,7 +3820,7 @@
       "images": []
     },
     "tokens-costs-limits": {
-      "dateModified": "2026-10-19",
+      "dateModified": "2026-12-13",
       "lastFactChecked": null,
       "publishDate": "2026-03-22",
       "hasSections": true,
@@ -3973,7 +3973,7 @@
       "images": []
     },
     "ai-code-review": {
-      "dateModified": "2026-10-30",
+      "dateModified": "2026-12-13",
       "lastFactChecked": null,
       "publishDate": "2026-03-24",
       "hasSections": true,
@@ -4090,7 +4090,7 @@
       "images": []
     },
     "ai-limitations-what-llms-cant-do": {
-      "dateModified": "2026-08-29",
+      "dateModified": "2026-12-13",
       "lastFactChecked": null,
       "publishDate": "2026-03-24",
       "hasSections": true,
@@ -4436,8 +4436,8 @@
       "images": []
     },
     "negative-prompting": {
-      "dateModified": "2026-08-31",
-      "lastFactChecked": "2026-07-14",
+      "dateModified": "2026-12-13",
+      "lastFactChecked": "2026-12-13",
       "publishDate": "2026-03-26",
       "hasSections": true,
       "langs": [
@@ -4508,7 +4508,7 @@
       "images": []
     },
     "structured-output-json-mode": {
-      "dateModified": "2026-08-31",
+      "dateModified": "2026-12-13",
       "lastFactChecked": null,
       "publishDate": "2026-03-26",
       "hasSections": true,
@@ -4808,8 +4808,8 @@
       "images": []
     },
     "best-tools-structured-output": {
-      "dateModified": "2026-11-09",
-      "lastFactChecked": "2026-08-31 — library versions, licences, APIs, and documentation URLs re-verified against official repositories, PyPI, and vendor documentation",
+      "dateModified": "2026-12-13",
+      "lastFactChecked": "2026-12-13 — library versions, licences, APIs, model names and documentation URLs checked against official repositories, PyPI and vendor documentation",
       "publishDate": "2026-04-30",
       "hasSections": true,
       "langs": [
@@ -4844,8 +4844,8 @@
       "images": []
     },
     "prompting-across-languages": {
-      "dateModified": "2026-08-29",
-      "lastFactChecked": "2026-04-29",
+      "dateModified": "2026-12-13",
+      "lastFactChecked": "2026-12-13",
       "publishDate": "2026-04-29",
       "hasSections": true,
       "langs": [
@@ -5414,7 +5414,7 @@
       "images": []
     },
     "olares-one-local-ai-review": {
-      "dateModified": "2026-10-31",
+      "dateModified": "2026-12-13",
       "lastFactChecked": null,
       "publishDate": "2026-10-31",
       "hasSections": true,
@@ -5735,7 +5735,7 @@
       ]
     },
     "best-local-llm-apps-android-2026": {
-      "dateModified": "2026-11-17",
+      "dateModified": "2026-12-13",
       "lastFactChecked": null,
       "publishDate": "2026-05-08",
       "hasSections": true,
@@ -5762,7 +5762,7 @@
       ]
     },
     "local-ai-on-android-guide": {
-      "dateModified": "2026-12-12",
+      "dateModified": "2026-12-13",
       "lastFactChecked": null,
       "publishDate": "2026-11-13",
       "hasSections": true,
@@ -5780,7 +5780,7 @@
       "images": []
     },
     "best-local-llm-apps-iphone-2026": {
-      "dateModified": "2026-12-12",
+      "dateModified": "2026-12-13",
       "lastFactChecked": null,
       "publishDate": "2026-05-08",
       "hasSections": true,
@@ -5855,7 +5855,7 @@
       "images": []
     },
     "local-llm-app-alternatives": {
-      "dateModified": "2026-11-10",
+      "dateModified": "2026-12-13",
       "lastFactChecked": null,
       "publishDate": "2026-10-31",
       "hasSections": true,
@@ -6050,7 +6050,7 @@
       "images": []
     },
     "lm-studio-vs-jan-vs-gpt4all-2026": {
-      "dateModified": "2026-11-03",
+      "dateModified": "2026-12-13",
       "lastFactChecked": null,
       "publishDate": "2026-05-07",
       "hasSections": true,
@@ -6068,7 +6068,7 @@
       "images": []
     },
     "local-ai-app-non-technical-users": {
-      "dateModified": "2026-10-28",
+      "dateModified": "2026-12-13",
       "lastFactChecked": null,
       "publishDate": "2026-05-07",
       "hasSections": true,
@@ -6086,11 +6086,11 @@
       "images": [
         {
           "url": "/images/local-ai-app-non-technical-users-which-app-hero-en.webp",
-          "title": "GPT4All 4-step install path: download ~290 MB from gpt4all.io, run installer, pick Llama 3.2 3B (2 GB download), start chatting — fully offline on any 8 GB laptop."
+          "title": "GPT4All 4-step install path: download the installer from gpt4all.io, run it, pick Llama 3.2 3B (about 2 GB), start chatting offline on an 8 GB laptop."
         },
         {
           "url": "/images/local-ai-app-non-technical-users-privacy-comparison-hero-en.webp",
-          "title": "Jan privacy comparison: cloud AI sends prompts to remote servers with analytics SDKs; Jan delivers zero telemetry, auditable source, and fully offline operation after install."
+          "title": "Jan privacy comparison: cloud AI sends prompts to remote servers; Jan runs the model on your computer and collects analytics only if you opt in."
         },
         {
           "url": "/images/local-ai-nontechnical-atomicchat-crossdevice-en.svg",
@@ -6098,7 +6098,7 @@
         },
         {
           "url": "/images/local-ai-nontechnical-msty-ui-features-en.svg",
-          "title": "Msty feature matrix: split chat (unique to Msty) shows two models side-by-side; knowledge stacks (unique) pin documents to workspaces — free for personal use on Windows, macOS, and Linux."
+          "title": "Msty features: split chat shows two models side by side; knowledge stacks group documents for chat. Free version for private use on Windows, macOS, and Linux."
         },
         {
           "url": "/images/local-ai-nontechnical-anythingllm-workspace-en.svg",
@@ -6106,7 +6106,7 @@
         },
         {
           "url": "/images/local-ai-nontechnical-lmstudio-mac-speed-en.svg",
-          "title": "LM Studio model speed on Apple Silicon: Phi-4 Mini achieves 55–70 tok/s on M3 8 GB; Llama 3.1 8B Q4_K_M reaches 35–42 tok/s on M3 Pro 16 GB with custom Metal kernels."
+          "title": "LM Studio on Apple Silicon: approximate download size and suggested Mac memory for four common starter models."
         }
       ]
     },
@@ -6243,7 +6243,7 @@
       "images": []
     },
     "local-llm-with-obsidian-2026": {
-      "dateModified": "2026-08-30",
+      "dateModified": "2026-12-13",
       "lastFactChecked": null,
       "publishDate": "2026-05-08",
       "hasSections": true,
@@ -6261,11 +6261,11 @@
       "images": [
         {
           "url": "/images/local-llm-with-obsidian-2026-plugin-comparison-hero-en.webp",
-          "title": "Plugin comparison across 5 Obsidian LLM tools: Smart Connections is the only one with vault-wide embedding search, Copilot for Obsidian adds vault QA chat, and Text Generator, Local GPT, BMO Chatbot cover generation without vault search."
+          "title": "Comparison of five Obsidian AI plugins: Smart Connections indexes the whole vault, Copilot for Obsidian adds chat and agents, Text Generator runs templates, Local GPT runs actions on selections, and BMO Chatbot offers simple chat."
         },
         {
           "url": "/images/local-llm-with-obsidian-2026-setup-flow-hero-en.webp",
-          "title": "Five-step setup flow for Smart Connections + Copilot for Obsidian: install Ollama and pull llama3.2:3b, start and verify at localhost:11434, index the vault with nomic-embed-text, configure Copilot at the /v1 endpoint, then test vault-aware chat."
+          "title": "Setup flow for Smart Connections and Copilot for Obsidian: install Ollama and pull a model, verify it at localhost:11434, index the vault with Smart Connections, connect Copilot to the /v1 endpoint, then test chat with your notes."
         }
       ]
     },
@@ -6472,7 +6472,7 @@
       ]
     },
     "replace-grammarly-notion-ai-with-local": {
-      "dateModified": "2026-10-19",
+      "dateModified": "2026-12-13",
       "lastFactChecked": null,
       "publishDate": "2026-05-08",
       "hasSections": true,
@@ -6490,7 +6490,7 @@
       "images": [
         {
           "url": "/images/replace-grammarly-notion-ai-with-local-notion-ai-setup-flow-en.svg",
-          "title": "Notion AI replacement setup in Obsidian: install Ollama and pull a model, install Obsidian, add the Copilot plugin pointed at localhost:11434, add Smart Connections for full-vault Q&A, then draft documents and query notes entirely locally."
+          "title": "Notion AI replacement setup in Obsidian: install Ollama and pull a model, install Obsidian, add the Copilot plugin with Ollama as provider, optionally add Miyo for meaning-based vault search, then draft and query notes on your own machine."
         },
         {
           "url": "/images/replace-grammarly-notion-ai-with-local-cost-privacy-overview-en.svg",
@@ -6574,7 +6574,7 @@
       "images": []
     },
     "easiest-local-ai-app-windows-mac-linux": {
-      "dateModified": "2026-09-01",
+      "dateModified": "2026-12-13",
       "lastFactChecked": null,
       "publishDate": "2026-05-07",
       "hasSections": true,
@@ -6592,23 +6592,23 @@
       "images": [
         {
           "url": "/images/easiest-local-ai-app-comparison-table-hero-en.webp",
-          "title": "LM Studio vs Jan vs GPT4All feature comparison: LM Studio offers 50,000+ models, local API, multi-chat, and the best UI; Jan is the open-source alternative (Apache 2.0); GPT4All is the simplest single-window option for pure beginners."
+          "title": "LM Studio vs Jan vs GPT4All at a glance: model access, local API, license, Linux packages and latest release of each app."
         },
         {
           "url": "/images/easiest-local-ai-app-setup-steps-hero-en.webp",
-          "title": "LM Studio 4-step setup: (1) download installer from lmstudio.ai, (2) install and open the app, (3) browse Discover tab and download Q4_K_M model (~2.7–5 GB), (4) open Chat, select model, and start chatting — no terminal required."
+          "title": "LM Studio setup in four steps: download the installer, install and open the app, download a model in the Discover tab, then chat."
         },
         {
           "url": "/images/easiest-local-ai-app-which-app-en.svg",
-          "title": "Which local AI app to install: LM Studio for best UI and API access (50,000+ models); Jan as open-source Apache 2.0 alternative; GPT4All for the simplest single-window beginner experience with ~20 curated models. All three are free and run with no cloud account."
+          "title": "Which app to install: LM Studio for model choice and a developer API, Jan for open source, GPT4All for a plain chat window."
         },
         {
           "url": "/images/easiest-local-ai-app-first-model-guide-en.svg",
-          "title": "First model guide by available RAM: ≤8 GB → Phi-4 Mini 3.8B or Gemma 4 E2B (~2–3 GB, 15–30 tok/s on Apple Silicon); 8–16 GB → Llama 3.2 3B or Qwen3 8B; 16–32 GB → gpt-oss 20B or Qwen3 14B (~9–13 GB); 32 GB+ → Qwen 3.6 27B (~16 GB)."
+          "title": "First model by available memory: 8 GB Phi-4 Mini or Llama 3.2 3B; 16 GB Qwen3 8B; 16–32 GB Qwen3 14B or gpt-oss 20B; 32 GB+ Qwen3.8 27B."
         },
         {
           "url": "/images/easiest-local-ai-app-hardware-guide-en.svg",
-          "title": "Hardware requirements for local AI: Apple Silicon (M1–M5) runs models fastest with unified memory; NVIDIA GPU enables fast Windows/Linux inference; AMD GPU has improving ROCm support; CPU-only Intel/AMD runs 3B–7B models at 5–15 tok/s on any 8 GB laptop."
+          "title": "Hardware overview: Apple Silicon uses Metal and unified memory, NVIDIA cards use CUDA, AMD support depends on the card, and small models also run on the CPU."
         }
       ]
     },
@@ -6921,7 +6921,7 @@
       ]
     },
     "build-local-voice-assistant-2026": {
-      "dateModified": "2026-11-09",
+      "dateModified": "2026-12-13",
       "lastFactChecked": null,
       "publishDate": "2026-05-14",
       "hasSections": true,
@@ -6943,7 +6943,7 @@
         },
         {
           "url": "/images/build-local-voice-assistant-2026-latency-by-hardware-en.svg",
-          "title": "Voice assistant end-to-end latency by hardware tier: Raspberry Pi 5 (8 GB) at 5–8 sec, Mini PC (16 GB RAM) at 3–5 sec, desktop RTX 3060 12 GB at 1–2 sec, and Mac Mini M5 (24 GB) at 1–1.5 sec, the lowest of these tiers."
+          "title": "Voice assistant end-to-end latency by hardware tier: Raspberry Pi 5 (8 GB) at 5–8 sec, Mini PC (16 GB RAM) at 3–5 sec, desktop RTX 3060 12 GB at 1–2 sec, and Mac mini M6 (16 GB) at 1–1.5 sec, the lowest of these tiers."
         }
       ]
     },
@@ -7412,7 +7412,7 @@
       "images": []
     },
     "best-web-hosting-2026": {
-      "dateModified": "2026-11-03",
+      "dateModified": "2026-12-13",
       "lastFactChecked": null,
       "publishDate": "2026-08-30",
       "hasSections": true,
@@ -7574,7 +7574,7 @@
       "images": []
     },
     "flowise-ai-visual-workflow-builder-review": {
-      "dateModified": "2026-09-02",
+      "dateModified": "2026-12-13",
       "lastFactChecked": null,
       "publishDate": "2026-09-02",
       "hasSections": true,
@@ -8492,7 +8492,7 @@
       "images": []
     },
     "msty-review": {
-      "dateModified": "2026-09-05",
+      "dateModified": "2026-12-13",
       "lastFactChecked": null,
       "publishDate": "2026-09-05",
       "hasSections": true,
@@ -8564,7 +8564,7 @@
       "images": []
     },
     "gpt4all-review": {
-      "dateModified": "2026-10-24",
+      "dateModified": "2026-12-13",
       "lastFactChecked": null,
       "publishDate": "2026-09-07",
       "hasSections": true,
@@ -9559,7 +9559,7 @@
       "images": []
     },
     "best-local-tts-mac": {
-      "dateModified": "2026-09-11",
+      "dateModified": "2026-12-13",
       "lastFactChecked": null,
       "publishDate": "2026-09-11",
       "hasSections": true,
@@ -10387,7 +10387,7 @@
       "images": []
     },
     "layla-review": {
-      "dateModified": "2026-10-30",
+      "dateModified": "2026-12-13",
       "lastFactChecked": null,
       "publishDate": "2026-09-06",
       "hasSections": true,
@@ -12151,7 +12151,7 @@
       "images": []
     },
     "conduit-review": {
-      "dateModified": "2026-11-17",
+      "dateModified": "2026-12-13",
       "lastFactChecked": null,
       "publishDate": "2026-11-17",
       "hasSections": true,
@@ -12223,7 +12223,7 @@
       "images": []
     },
     "trilium-notes-review": {
-      "dateModified": "2026-11-03",
+      "dateModified": "2026-12-13",
       "lastFactChecked": null,
       "publishDate": "2026-11-03",
       "hasSections": true,
@@ -12943,7 +12943,7 @@
       "images": []
     },
     "searxng-review": {
-      "dateModified": "2026-10-24",
+      "dateModified": "2026-12-13",
       "lastFactChecked": null,
       "publishDate": "2026-10-24",
       "hasSections": true,
@@ -13555,7 +13555,7 @@
       "images": []
     },
     "ollama-local-ai-review": {
-      "dateModified": "2026-10-02",
+      "dateModified": "2026-12-13",
       "lastFactChecked": null,
       "publishDate": "2026-10-02",
       "hasSections": true,
@@ -13699,7 +13699,7 @@
       "images": []
     },
     "shell-gpt-review": {
-      "dateModified": "2026-09-05",
+      "dateModified": "2026-12-13",
       "lastFactChecked": null,
       "publishDate": "2026-09-05",
       "hasSections": true,
@@ -13843,7 +13843,7 @@
       "images": []
     },
     "diffusionbee-review": {
-      "dateModified": "2026-09-12",
+      "dateModified": "2026-12-13",
       "lastFactChecked": null,
       "publishDate": "2026-09-12",
       "hasSections": true,
@@ -14023,7 +14023,7 @@
       "images": []
     },
     "github-copilot-cli-review": {
-      "dateModified": "2026-09-12",
+      "dateModified": "2026-12-13",
       "lastFactChecked": null,
       "publishDate": "2026-09-12",
       "hasSections": true,
@@ -14131,7 +14131,7 @@
       "images": []
     },
     "odysseus-review": {
-      "dateModified": "2026-11-02",
+      "dateModified": "2026-12-13",
       "lastFactChecked": null,
       "publishDate": "2026-09-12",
       "hasSections": true,
@@ -14959,7 +14959,7 @@
       "images": []
     },
     "browseros-review": {
-      "dateModified": "2026-11-14",
+      "dateModified": "2026-12-13",
       "lastFactChecked": null,
       "publishDate": "2026-11-14",
       "hasSections": true,
@@ -16105,7 +16105,7 @@
       "images": []
     },
     "bestLocalLlmAppsAndroid": {
-      "dateModified": "2026-09-02",
+      "dateModified": "2026-12-13",
       "lastFactChecked": null,
       "publishDate": "2026-05-18",
       "hasSections": true,
@@ -16123,11 +16123,11 @@
       "images": [
         {
           "url": "/images/best-local-llm-apps-android-app-comparison-hero-en.webp",
-          "title": "Best Local LLM Apps for Android -- Setup effort vs model flexibility"
+          "title": "Best Local LLM Apps for Android: setup effort and model flexibility"
         },
         {
           "url": "/images/best-local-llm-apps-android-battery-ram-hero-en.webp",
-          "title": "Battery & RAM by Model Tier -- What Android hardware needs"
+          "title": "RAM by model size: what an Android phone needs"
         }
       ]
     },
@@ -16330,7 +16330,7 @@
       "images": []
     },
     "coStarPromptFramework": {
-      "dateModified": "2026-10-17",
+      "dateModified": "2026-12-13",
       "lastFactChecked": null,
       "publishDate": "2026-05-18",
       "hasSections": true,
@@ -16474,7 +16474,7 @@
       "images": []
     },
     "macMiniM4LocalLlm": {
-      "dateModified": "2026-11-06",
+      "dateModified": "2026-12-13",
       "lastFactChecked": null,
       "publishDate": "2026-05-22",
       "hasSections": true,
@@ -16690,7 +16690,7 @@
       "images": []
     },
     "strixHaloOllamaVulkan": {
-      "dateModified": "2026-08-29",
+      "dateModified": "2026-12-13",
       "lastFactChecked": null,
       "publishDate": "2026-05-23",
       "hasSections": true,
@@ -17140,7 +17140,7 @@
       "images": []
     },
     "bestNpuCopilotPcLocalLlm": {
-      "dateModified": "2026-10-19",
+      "dateModified": "2026-12-13",
       "lastFactChecked": null,
       "publishDate": "2026-07-14",
       "hasSections": true,
@@ -17230,7 +17230,7 @@
       "images": []
     },
     "m4MaxVsM4ProLocalLlm": {
-      "dateModified": "2026-11-06",
+      "dateModified": "2026-12-13",
       "lastFactChecked": null,
       "publishDate": "2026-07-14",
       "hasSections": true,
@@ -17302,7 +17302,7 @@
       "images": []
     },
     "bestEmbeddingModelLocalRag": {
-      "dateModified": "2026-10-17",
+      "dateModified": "2026-12-13",
       "lastFactChecked": null,
       "publishDate": "2026-07-14",
       "hasSections": true,
@@ -17626,7 +17626,7 @@
       "images": []
     },
     "llamaCppGgufConversionGuide": {
-      "dateModified": "2026-10-17",
+      "dateModified": "2026-12-13",
       "lastFactChecked": null,
       "publishDate": "2026-07-15",
       "hasSections": true,
@@ -18150,7 +18150,7 @@
       "images": []
     },
     "history-of-smart-home-technology": {
-      "dateModified": "2026-10-18",
+      "dateModified": "2026-12-13",
       "lastFactChecked": null,
       "publishDate": "2026-06-04",
       "hasSections": true,
@@ -18177,7 +18177,7 @@
       ]
     },
     "smart-home-ecosystems-compared": {
-      "dateModified": "2026-09-02",
+      "dateModified": "2026-12-13",
       "lastFactChecked": null,
       "publishDate": "2026-06-04",
       "hasSections": true,
@@ -18204,7 +18204,7 @@
       ]
     },
     "smart-home-protocols-explained": {
-      "dateModified": "2026-10-18",
+      "dateModified": "2026-12-13",
       "lastFactChecked": null,
       "publishDate": "2026-06-04",
       "hasSections": true,
@@ -18560,7 +18560,7 @@
       "images": []
     },
     "local-ai-security-camera": {
-      "dateModified": "2026-10-19",
+      "dateModified": "2026-12-13",
       "lastFactChecked": null,
       "publishDate": "2026-06-04",
       "hasSections": true,
@@ -18578,11 +18578,11 @@
       "images": [
         {
           "url": "/images/local-ai-security-camera-architecture-en.svg",
-          "title": "Local AI camera architecture: an RTSP camera feed goes to Frigate, which runs AI detection on a Coral TPU or GPU, then saves clips locally and sends alerts to Home Assistant — no cloud round-trip."
+          "title": "Local AI camera architecture: an RTSP camera feed goes to Frigate, which runs AI detection on an Intel iGPU, Hailo module or GPU, then saves clips locally and sends alerts to Home Assistant."
         },
         {
           "url": "/images/local-ai-security-camera-setup-flow-en.svg",
-          "title": "Four-step Frigate setup: run Frigate, configure a Coral TPU or GPU detector with zones, add the Home Assistant integration, then automate alerts and dashboards."
+          "title": "Four-step Frigate setup: run Frigate, configure a detector with zones, set up MQTT and the Home Assistant integration, then automate alerts and dashboards."
         }
       ]
     },
@@ -18794,7 +18794,7 @@
       ]
     },
     "beelink-eq14-local-ai-review": {
-      "dateModified": "2026-10-25",
+      "dateModified": "2026-12-13",
       "lastFactChecked": null,
       "publishDate": "2026-07-03",
       "hasSections": true,
@@ -18812,7 +18812,7 @@
       "images": []
     },
     "gmktec-g3-plus-local-ai-review": {
-      "dateModified": "2026-10-25",
+      "dateModified": "2026-12-13",
       "lastFactChecked": null,
       "publishDate": "2026-07-03",
       "hasSections": true,
@@ -20417,7 +20417,7 @@
       ]
     },
     "kleines-kraftwerk-balcony-solar": {
-      "dateModified": "2026-11-03",
+      "dateModified": "2026-12-13",
       "lastFactChecked": null,
       "publishDate": "2026-07-19",
       "hasSections": true,
@@ -20447,7 +20447,7 @@
         },
         {
           "url": "/images/kleines-kraftwerk-balcony-solar-markets-en.svg",
-          "title": "Shop footer shows Germany and EUR; shipping statement: \"Versand nur innerhalb Deutschlands\"."
+          "title": "Shop footer shows Germany and EUR as the only region."
         },
         {
           "url": "/images/kleines-kraftwerk-balcony-solar-position-en.svg",
@@ -20455,7 +20455,7 @@
         },
         {
           "url": "/images/kleines-kraftwerk-balcony-solar-partners-en.svg",
-          "title": "Anker SOLIX named in the shop and in the ADAC press release."
+          "title": "Anker SOLIX and Hoymiles as named in the shop."
         }
       ]
     },

@@ -1,0 +1,347 @@
+
+## 2026-12-13 (vs origin/main)
+- For most people, PocketPal AI is the place to start: it is free on Google Play, runs GGUF models on the phone and works offline once a model is downloaded. Termux + Ollama is for developers who want Ollama commands on the phone. MLC Chat installs from an APK, not from Google Play, and the app has ha
+- PocketPal AI: install from Google Play, add GGUF models from Hugging Face
+- Termux + Ollama: Ollama commands in a terminal, the most setup
+- MLC Chat: APK install, no app update since ${formatDisplayDate('2024-09-27', 'en')}; check before relying on it
+- ⚠️ MLC Chat has had no app update since ${formatDisplayDate('2024-09-27', 'en')}. It may be unmaintained, so check before you rely on it. The MLC LLM engine behind it is still developed.
+- PocketPal AI is free and MIT-licensed, installs from Google Play and runs GGUF models offline. Last update: ${formatDisplayDate('2026-12-10', 'en')}.
+- Termux + Ollama gives you the Ollama command line on the phone. The Termux <code>ollama</code> package was last updated ${formatDisplayDate('2026-12-11', 'en')}.
+- MLC Chat comes as an APK from MLC's own GitHub releases; its documentation names no Play Store listing. Last app update: ${formatDisplayDate('2024-09-27', 'en')}.
+- RAM rule of thumb: models up to about 1.7B below 6 GB of phone RAM, 3B from 6 GB, 7B from 8 GB.
+- **Three practical ways to run a local LLM on Android are PocketPal AI, Termux with Ollama, and MLC Chat.** After the model download, chat runs on the phone with no API key and no internet connection.
+- <a href="https://github.com/a-ghorbani/pocketpal-ai" target="_blank" rel="noopener noreferrer" class="text-primary hover:underline">PocketPal AI</a> is an open-source (MIT) app by the developer a-ghorbani, not a Hugging Face product. It runs GGUF models with llama.cpp, lists GPU (OpenCL on Adreno) a
+- <a href="https://github.com/termux/termux-app" target="_blank" rel="noopener noreferrer" class="text-primary hover:underline">Termux</a> is a terminal app. Its maintainers recommend F-Droid or GitHub, because the Google Play build is experimental and has missing features. The Termux <code>ollama</co
+- MLC Chat is built by the MLC AI team. The <a href="https://llm.mlc.ai/docs/deploy/android.html" target="_blank" rel="noopener noreferrer" class="text-primary hover:underline">MLC LLM Android docs</a> offer a demo APK and say it is built for the Samsung S23 (Snapdragon 8 Gen 2). The app was last upda
+- ${formatDisplayDate('2026-12-10', 'en')}
+- ${formatDisplayDate('2026-12-11', 'en')}
+- Models built into the app
+- ${formatDisplayDate('2024-09-27', 'en')}
+- Best Local LLM Apps for Android: setup effort and model flexibility
+- **Start with PocketPal AI if this is your first setup.** Move to Termux + Ollama if you want commands, scripts or a local API. Choose MLC Chat only if you accept a sideloaded APK and an app that has not been updated since ${formatDisplayDate('2024-09-27', 'en')}.
+- **Pick the model by your phone\'s RAM.** As a rule of thumb, use models up to about 1.7B below 6 GB RAM, 3B models from 6 GB and 7B models from 8 GB. Ollama download sizes: qwen3:0.6b 0.52 GB, gemma3:1b 0.81 GB, llama3.2:1b 1.32 GB, qwen3:1.7b 1.36 GB, llama3.2:3b 2.02 GB.
+- Speed depends on the chip, the app and the model size, and long sessions drain the battery and warm the phone.
+- Two more free, open-source options: <a href="https://github.com/google-ai-edge/gallery" target="_blank" rel="noopener noreferrer" class="text-primary hover:underline">Google AI Edge Gallery</a> is Google's experimental beta for Android 12 and up, with its own model list and custom model loading (las
+- RAM by model size: what an Android phone needs
+- Not necessarily. The <a href="https://llm.mlc.ai/docs/deploy/android.html" target="_blank" rel="noopener noreferrer" class="text-primary hover:underline">MLC LLM Android docs</a> say the demo APK is built for the Samsung S23 (Snapdragon 8 Gen 2), and that it needs a physical phone with a mobile GPU.
+- Install Termux from F-Droid or GitHub (the Google Play build is experimental). Run <code>pkg update && pkg install ollama</code>, start the server with <code>ollama serve &</code>, then run <code>ollama run llama3.2:1b</code>. Larger models need more RAM. The package is built with a Vulkan backend, 
+- PocketPal AI. It installs from Google Play, lists models to download inside the app and needs no command line. For other chat interfaces see the <a href="/prompt-bites/best-frontend-for-ollama" class="text-primary hover:underline">best Ollama frontend guide</a>.
+- What models does MLC Chat support on Android?
+- The project\'s current Android build configuration lists Phi-3.5 mini, Qwen3 0.6B and 1.7B, Gemma 2 2B, Llama 3.2 3B and Mistral 7B. The demo APK from 2024 can show a different list. Adding other models means building the app yourself.
+- You can add GGUF files from Hugging Face or local storage, including gated repositories with your access token. A model must still fit in your phone\'s RAM and be supported by llama.cpp; on midrange phones start with Q4_K_M or smaller.
+- Can I run uncensored local LLMs on Android?
+- Apps that load your own GGUF files, such as PocketPal AI, SmolChat or Termux + Ollama, let you choose the model. How a model answers depends mainly on the model you pick. Read its license and use rules first.
+- No. The download page at <a href="https://ollama.com/download" target="_blank" rel="noopener noreferrer" class="text-primary hover:underline">ollama.com/download</a> lists macOS, Linux and Windows. On Android you can use the Termux <code>ollama</code> package or another app such as PocketPal AI.
+- Is there LM Studio for Android?
+- No. LM Studio\'s mobile app, Locally, is for iPhone and iPad (<a href="https://lmstudio.ai/blog/locally-lm-link" target="_blank" rel="noopener noreferrer" class="text-primary hover:underline">lmstudio.ai</a>). On Android, use a phone app such as PocketPal AI to run models on the device.
+- Where do I get the APK for a local LLM app?
+- PocketPal AI is on Google Play, with an APK on its GitHub releases. Google AI Edge Gallery is on Google Play, with an APK on GitHub. MLC Chat is an APK from the mlc-ai GitHub releases. Download APKs only from the project\'s own pages.
+- PocketPal AI, Termux + Ollama oder MLC Chat? Lokale LLM-Apps für Android im Vergleich: Installation, RAM-Bedarf, GGUF-Modelle und Stand der Updates.
+- Für die meisten ist PocketPal AI der richtige Einstieg: kostenlos bei Google Play, führt GGUF-Modelle auf dem Handy aus und läuft nach dem Modell-Download offline. Termux + Ollama ist für Entwickler, die Ollama-Befehle auf dem Handy wollen. MLC Chat wird als APK installiert, nicht über Google Play, 
+- PocketPal AI: aus Google Play installieren, GGUF-Modelle von Hugging Face laden
+- Termux + Ollama: Ollama-Befehle im Terminal, höchster Einrichtungsaufwand
+- MLC Chat: APK-Installation, seit dem ${formatDisplayDate('2024-09-27', 'de')} kein App-Update; vorher prüfen
+- ⚠️ MLC Chat hat seit dem ${formatDisplayDate('2024-09-27', 'de')} kein App-Update erhalten. Die App wird möglicherweise nicht mehr gepflegt; prüfen Sie das, bevor Sie sich darauf verlassen. Die zugrunde liegende Engine MLC LLM wird weiterentwickelt.
+- PocketPal AI ist kostenlos, MIT-lizenziert, kommt aus Google Play und führt GGUF-Modelle offline aus. Letztes Update: ${formatDisplayDate('2026-12-10', 'de')}.
+- Termux + Ollama bringt die Ollama-Kommandozeile aufs Handy. Das Termux-Paket <code>ollama</code> wurde zuletzt am ${formatDisplayDate('2026-12-11', 'de')} aktualisiert.
+- MLC Chat gibt es als APK aus den GitHub-Releases von MLC; die Dokumentation nennt keinen Play-Store-Eintrag. Letztes App-Update: ${formatDisplayDate('2024-09-27', 'de')}.
+- Faustregel RAM: Modelle bis etwa 1.7B unter 6 GB Handy-RAM, 3B ab 6 GB, 7B ab 8 GB.
+- **Drei praktische Wege für ein lokales LLM auf Android sind PocketPal AI, Termux mit Ollama und MLC Chat.** Nach dem Modell-Download läuft der Chat auf dem Handy ohne API-Key und ohne Internet.
+- <a href="https://github.com/a-ghorbani/pocketpal-ai" target="_blank" rel="noopener noreferrer" class="text-primary hover:underline">PocketPal AI</a> ist eine Open-Source-App (MIT) des Entwicklers a-ghorbani, kein Produkt von Hugging Face. Sie führt GGUF-Modelle mit llama.cpp aus, nennt für Android G
+- <a href="https://github.com/termux/termux-app" target="_blank" rel="noopener noreferrer" class="text-primary hover:underline">Termux</a> ist eine Terminal-App. Die Maintainer empfehlen F-Droid oder GitHub, weil die Google-Play-Version experimentell ist und Funktionen fehlen. Das Termux-Paket <code>o
+- MLC Chat stammt vom MLC-AI-Team. Die <a href="https://llm.mlc.ai/docs/deploy/android.html" target="_blank" rel="noopener noreferrer" class="text-primary hover:underline">MLC-LLM-Android-Dokumentation</a> bieten eine Demo-APK und geben an, dass sie für das Samsung S23 (Snapdragon 8 Gen 2) gebaut ist.
+- ${formatDisplayDate('2026-12-10', 'de')}
+- ${formatDisplayDate('2026-12-11', 'de')}
+- Mittel (APK-Installation)
+- In die App eingebaute Modelle
+- ${formatDisplayDate('2024-09-27', 'de')}
+- Lokale LLM-Apps für Android: Einrichtungsaufwand und Modellflexibilität
+- **Beginnen Sie mit PocketPal AI, wenn es Ihr erstes Setup ist.** Wechseln Sie zu Termux + Ollama, wenn Sie Befehle, Skripte oder eine lokale API wollen. MLC Chat nur, wenn Sie eine seitlich installierte APK und eine App ohne Update seit dem ${formatDisplayDate('2024-09-27', 'de')} akzeptieren.
+- **Wählen Sie das Modell nach dem RAM Ihres Handys.** Faustregel: Modelle bis etwa 1.7B unter 6 GB RAM, 3B ab 6 GB, 7B ab 8 GB. Ollama-Downloadgrößen: qwen3:0.6b 0,52 GB, gemma3:1b 0,81 GB, llama3.2:1b 1,32 GB, qwen3:1.7b 1,36 GB, llama3.2:3b 2,02 GB.
+- Die Geschwindigkeit hängt von Chip, App und Modellgröße ab; lange Sitzungen kosten Akku und erwärmen das Handy.
+- Zwei weitere kostenlose Open-Source-Optionen: <a href="https://github.com/google-ai-edge/gallery" target="_blank" rel="noopener noreferrer" class="text-primary hover:underline">Google AI Edge Gallery</a> ist Googles experimentelle Beta für Android ab Version 12, mit eigener Modellliste und eigenem M
+- RAM nach Modellgröße: was ein Android-Handy braucht
+- Nicht unbedingt. Laut den <a href="https://llm.mlc.ai/docs/deploy/android.html" target="_blank" rel="noopener noreferrer" class="text-primary hover:underline">MLC-LLM-Android-Dokumentation</a> ist die Demo-APK für das Samsung S23 (Snapdragon 8 Gen 2) gebaut, und braucht ein echtes Handy mit mobiler 
+- Installieren Sie Termux von F-Droid oder GitHub (die Google-Play-Version ist experimentell). Führen Sie <code>pkg update && pkg install ollama</code> aus, starten Sie den Server mit <code>ollama serve &</code> und dann <code>ollama run llama3.2:1b</code>. Größere Modelle brauchen mehr RAM. Das Paket
+- PocketPal AI. Die App kommt aus Google Play, bietet Modelle zum Download direkt in der App und braucht kein Terminal. Weitere Chat-Oberflächen zeigt der <a href="/de/prompt-bites/best-frontend-for-ollama" class="text-primary hover:underline">Leitfaden zu den besten Ollama-Frontends</a>.
+- Welche Modelle unterstützt MLC Chat auf Android?
+- Die aktuelle Android-Build-Konfiguration des Projekts nennt Phi-3.5 mini, Qwen3 0.6B und 1.7B, Gemma 2 2B, Llama 3.2 3B und Mistral 7B. Die Demo-APK von 2024 kann eine andere Liste zeigen. Andere Modelle erfordern, die App selbst zu bauen.
+- Kann ich in PocketPal AI jedes GGUF-Modell laden?
+- Sie können GGUF-Dateien von Hugging Face oder aus dem Speicher hinzufügen, mit Zugriffstoken auch aus zugangsbeschränkten Repositories. Das Modell muss aber ins RAM passen und von llama.cpp unterstützt werden; auf Mittelklasse-Handys mit Q4_K_M oder kleiner beginnen.
+- Kann ich unzensierte lokale LLMs auf Android ausführen?
+- Apps, die eigene GGUF-Dateien laden, etwa PocketPal AI, SmolChat oder Termux + Ollama, lassen Sie das Modell wählen. Wie ein Modell antwortet, hängt vor allem vom gewählten Modell ab. Lesen Sie vorher Lizenz und Nutzungsregeln.
+- Nein. Die Download-Seite <a href="https://ollama.com/download" target="_blank" rel="noopener noreferrer" class="text-primary hover:underline">ollama.com/download</a> nennt macOS, Linux und Windows. Auf Android nutzen Sie das Termux-Paket <code>ollama</code> oder eine App wie PocketPal AI.
+- Gibt es LM Studio für Android?
+- Nein. LM Studios Mobil-App Locally ist für iPhone und iPad (<a href="https://lmstudio.ai/blog/locally-lm-link" target="_blank" rel="noopener noreferrer" class="text-primary hover:underline">lmstudio.ai</a>). Auf Android führen Sie Modelle mit einer Handy-App wie PocketPal AI auf dem Gerät aus.
+- Wo bekomme ich die APK für eine lokale LLM-App?
+- PocketPal AI gibt es bei Google Play und als APK in den GitHub-Releases. Google AI Edge Gallery gibt es bei Google Play und als APK auf GitHub. MLC Chat ist eine APK aus den GitHub-Releases von mlc-ai. Laden Sie APKs nur von den Projektseiten.
+- PocketPal AI, Termux + Ollama ou MLC Chat : applications LLM locales pour Android comparées : installation, RAM, modèles GGUF et dernières mises à jour.
+- Pour la plupart des gens, PocketPal AI est le bon point de départ : gratuite sur Google Play, elle exécute des modèles GGUF sur le téléphone et fonctionne hors ligne une fois le modèle téléchargé. Termux + Ollama s'adresse aux développeurs qui veulent les commandes Ollama sur leur téléphone. MLC Cha
+- PocketPal AI : installation depuis Google Play, modèles GGUF de Hugging Face
+- Termux + Ollama : commandes Ollama dans un terminal, la configuration la plus lourde
+- MLC Chat : installation par APK, sans mise à jour depuis le ${formatDisplayDate('2024-09-27', 'fr')} ; à vérifier
+- ⚠️ MLC Chat n'a reçu aucune mise à jour de l'application depuis le ${formatDisplayDate('2024-09-27', 'fr')}. Elle n'est peut-être plus maintenue : vérifiez avant de vous y fier. Le moteur MLC LLM reste développé.
+- PocketPal AI est gratuite, sous licence MIT, disponible sur Google Play et exécute des modèles GGUF hors ligne. Dernière mise à jour : ${formatDisplayDate('2026-12-10', 'fr')}.
+- Termux + Ollama apporte la ligne de commande Ollama sur le téléphone. Le paquet Termux <code>ollama</code> a été mis à jour le ${formatDisplayDate('2026-12-11', 'fr')}.
+- MLC Chat se distribue en APK via les releases GitHub de MLC ; sa documentation ne mentionne aucune fiche Play Store. Dernière mise à jour : ${formatDisplayDate('2024-09-27', 'fr')}.
+- Règle pratique pour la RAM : jusqu\'à environ 1.7B sous 6 Go, 3B à partir de 6 Go, 7B à partir de 8 Go.
+- **Trois façons pratiques d\'exécuter un LLM local sur Android : PocketPal AI, Termux avec Ollama et MLC Chat.** Après le téléchargement du modèle, la conversation tourne sur le téléphone, sans clé API ni connexion.
+- <a href="https://github.com/a-ghorbani/pocketpal-ai" target="_blank" rel="noopener noreferrer" class="text-primary hover:underline">PocketPal AI</a> est une application open source (MIT) du développeur a-ghorbani, pas un produit Hugging Face. Elle exécute des modèles GGUF avec llama.cpp, indique des
+- <a href="https://github.com/termux/termux-app" target="_blank" rel="noopener noreferrer" class="text-primary hover:underline">Termux</a> est une application terminal. Ses mainteneurs recommandent F-Droid ou GitHub, car la version Google Play est expérimentale et incomplète. Le paquet Termux <code>ol
+- MLC Chat est développée par l'équipe MLC AI. La <a href="https://llm.mlc.ai/docs/deploy/android.html" target="_blank" rel="noopener noreferrer" class="text-primary hover:underline">documentation Android de MLC LLM</a> propose une APK de démonstration et précise qu'elle est compilée pour le Samsung S
+- ${formatDisplayDate('2026-12-10', 'fr')}
+- ${formatDisplayDate('2026-12-11', 'fr')}
+- Modèles intégrés à l\'application
+- ${formatDisplayDate('2024-09-27', 'fr')}
+- Applications LLM locales pour Android : effort d\'installation et choix des modèles
+- **Commencez par PocketPal AI pour une première installation.** Passez à Termux + Ollama si vous voulez des commandes, des scripts ou une API locale. Choisissez MLC Chat seulement si vous acceptez une APK installée à la main et une application sans mise à jour depuis le ${formatDisplayDate('2024-09-2
+- **Choisissez le modèle selon la RAM du téléphone.** Règle pratique : jusqu\'à environ 1.7B sous 6 Go de RAM, 3B à partir de 6 Go, 7B à partir de 8 Go. Tailles de téléchargement Ollama : qwen3:0.6b 0.52 Go, gemma3:1b 0.81 Go, llama3.2:1b 1.32 Go, qwen3:1.7b 1.36 Go, llama3.2:3b 2.02 Go.
+- La vitesse dépend de la puce, de l\'application et de la taille du modèle ; les longues sessions vident la batterie et chauffent le téléphone.
+- Deux autres options gratuites et open source : <a href="https://github.com/google-ai-edge/gallery" target="_blank" rel="noopener noreferrer" class="text-primary hover:underline">Google AI Edge Gallery</a> est la bêta expérimentale de Google pour Android 12 et plus, avec sa liste de modèles et l'impo
+- RAM par taille de modèle : ce qu\'il faut à un téléphone Android
+- Pas forcément. Selon la <a href="https://llm.mlc.ai/docs/deploy/android.html" target="_blank" rel="noopener noreferrer" class="text-primary hover:underline">documentation Android de MLC LLM</a>, l'APK de démonstration est compilée pour le Samsung S23 (Snapdragon 8 Gen 2), exige un vrai téléphone ave
+- Installez Termux depuis F-Droid ou GitHub (la version Google Play est expérimentale). Exécutez <code>pkg update && pkg install ollama</code>, démarrez le serveur avec <code>ollama serve &</code>, puis <code>ollama run llama3.2:1b</code>. Les gros modèles demandent plus de RAM. Le paquet inclut un ba
+- PocketPal AI. Elle s\'installe depuis Google Play, propose des modèles à télécharger dans l\'application et ne demande aucune ligne de commande. Pour d\'autres interfaces, voir le <a href="/fr/prompt-bites/best-frontend-for-ollama" class="text-primary hover:underline">guide des meilleurs frontends O
+- Quels modèles MLC Chat prend-il en charge sur Android ?
+- La configuration de compilation Android actuelle du projet liste Phi-3.5 mini, Qwen3 0.6B et 1.7B, Gemma 2 2B, Llama 3.2 3B et Mistral 7B. L\'APK de 2024 peut afficher une autre liste. Ajouter d\'autres modèles suppose de compiler l\'application.
+- Vous pouvez ajouter des fichiers GGUF depuis Hugging Face ou le stockage local, y compris depuis des dépôts restreints avec votre jeton. Le modèle doit toutefois tenir en RAM et être pris en charge par llama.cpp ; sur un milieu de gamme, commencez par Q4_K_M ou moins.
+- Les applications qui chargent vos propres fichiers GGUF, comme PocketPal AI, SmolChat ou Termux + Ollama, vous laissent choisir le modèle. Sa façon de répondre dépend surtout du modèle choisi. Lisez d\'abord sa licence et ses règles d\'usage.
+- Non. La page <a href="https://ollama.com/download" target="_blank" rel="noopener noreferrer" class="text-primary hover:underline">ollama.com/download</a> propose macOS, Linux et Windows. Sur Android, utilisez le paquet Termux <code>ollama</code> ou une application comme PocketPal AI.
+- LM Studio existe-t-il pour Android ?
+- Non. L\'application mobile de LM Studio, Locally, est destinée à l\'iPhone et à l\'iPad (<a href="https://lmstudio.ai/blog/locally-lm-link" target="_blank" rel="noopener noreferrer" class="text-primary hover:underline">lmstudio.ai</a>). Sur Android, exécutez les modèles sur l\'appareil avec une appl
+- Où trouver l\'APK d\'une application LLM locale ?
+- PocketPal AI est sur Google Play, avec une APK dans ses releases GitHub. Google AI Edge Gallery est sur Google Play, avec une APK sur GitHub. MLC Chat est une APK des releases GitHub de mlc-ai. Ne téléchargez les APK que sur les pages des projets.
+- PocketPal AI、Termux + Ollama、MLC Chatを比較。AndroidのローカルLLMアプリの導入方法、必要RAM、GGUFモデル、更新状況。
+- 多くの人はPocketPal AIから始めるのがおすすめです。Google Playで無料で入手でき、GGUFモデルをスマートフォン上で実行し、モデルのダウンロード後はオフラインで使えます。Termux + Ollamaは端末でOllamaコマンドを使いたい開発者向けです。MLC ChatはGoogle PlayではなくAPKで導入するアプリで、${formatDisplayDate('2024-09-27', 'ja')}以降アプリの更新がありません。
+- PocketPal AI：Google Playから導入し、Hugging FaceのGGUFモデルを追加
+- Termux + Ollama：ターミナルでOllamaコマンド。準備の手間が最も大きい
+- MLC Chat：APKで導入。${formatDisplayDate('2024-09-27', 'ja')}以降アプリ更新なし。利用前に確認を
+- ⚠️ MLC Chatは${formatDisplayDate('2024-09-27', 'ja')}以降、アプリの更新がありません。メンテナンスされていない可能性があるため、利用前に確認してください。基盤のMLC LLMエンジンは開発が続いています。
+- PocketPal AIはMITライセンスの無料アプリで、Google Playから導入でき、GGUFモデルをオフラインで実行します。最終更新：${formatDisplayDate('2026-12-10', 'ja')}。
+- Termux + OllamaはスマートフォンでOllamaのコマンドラインを使えます。Termuxの<code>ollama</code>パッケージの最終更新：${formatDisplayDate('2026-12-11', 'ja')}。
+- MLC ChatはMLCのGitHubリリースからAPKを入手します。公式ドキュメントにPlayストアの掲載は示されていません。アプリの最終更新：${formatDisplayDate('2024-09-27', 'ja')}。
+- RAMの目安：端末RAM6GB未満は1.7B程度まで、6GB以上で3B、8GB以上で7B。
+- **AndroidでローカルLLMを実行する実用的な方法は、PocketPal AI、Termux + Ollama、MLC Chatの3つです。** モデルのダウンロード後は、APIキーもインターネット接続も不要で端末上で会話できます。
+- <a href="https://github.com/a-ghorbani/pocketpal-ai" target="_blank" rel="noopener noreferrer" class="text-primary hover:underline">PocketPal AI</a>は開発者a-ghorbani氏によるオープンソース（MIT）アプリで、Hugging Faceの製品ではありません。llama.cppでGGUFモデルを実行し、AndroidではGPU（AdrenoのOpenCL）とQualcomm Hexagon NPUの経路を掲げています。モデルはHugging F
+- <a href="https://github.com/termux/termux-app" target="_blank" rel="noopener noreferrer" class="text-primary hover:underline">Termux</a>はターミナルアプリです。Google Play版は試験的で機能が欠けるため、開発元はF-DroidかGitHubを推奨しています。Termuxの<code>ollama</code>パッケージはVulkanバックエンド付きでビルドされていますが、GPUが使われるかはチップとドライバー次第で、PromptQuorumは検証してい
+- MLC ChatはMLC AIチームが開発しています。<a href="https://llm.mlc.ai/docs/deploy/android.html" target="_blank" rel="noopener noreferrer" class="text-primary hover:underline">MLC LLMのAndroidドキュメント</a>はデモAPKを提供し、Samsung S23（Snapdragon 8 Gen 2）向けにビルドしていると記載しています。アプリの最終更新：${formatDisplayDate('2024-09-27', 'ja')}。
+- ${formatDisplayDate('2026-12-10', 'ja')}
+- ${formatDisplayDate('2026-12-11', 'ja')}
+- ${formatDisplayDate('2024-09-27', 'ja')}
+- Android向けローカルLLMアプリ：セットアップの手間とモデルの柔軟性
+- **初めてならPocketPal AIから始めてください。** コマンド、スクリプト、ローカルAPIが必要になったらTermux + Ollamaへ。MLC Chatは、APKを手動で入れること、${formatDisplayDate('2024-09-27', 'ja')}以降更新がないことを受け入れる場合のみ選んでください。
+- **モデルは端末のRAMで選びます。** 目安は、RAM6GB未満なら1.7B程度まで、6GB以上で3B、8GB以上で7Bです。Ollamaのダウンロードサイズ：qwen3:0.6b 0.52 GB、gemma3:1b 0.81 GB、llama3.2:1b 1.32 GB、qwen3:1.7b 1.36 GB、llama3.2:3b 2.02 GB。
+- 速度はチップ、アプリ、モデルサイズで変わります。長時間の利用はバッテリーを消費し、端末が熱くなります。
+- ほかにも無料のオープンソースの選択肢が2つあります。<a href="https://github.com/google-ai-edge/gallery" target="_blank" rel="noopener noreferrer" class="text-primary hover:underline">Google AI Edge Gallery</a>はAndroid 12以降向けのGoogleの試験的ベータで、独自のモデル一覧とモデル読み込みに対応します（最終更新：${formatDisplayDate('2026-12-12', 'ja')}）。<a href="https:/
+- モデルサイズ別のRAM：Android端末に必要な容量
+- そうとは限りません。<a href="https://llm.mlc.ai/docs/deploy/android.html" target="_blank" rel="noopener noreferrer" class="text-primary hover:underline">MLC LLMのAndroidドキュメント</a>によると、デモAPKはSamsung S23（Snapdragon 8 Gen 2）向けで、モバイルGPUを持つ実機が必要です。他の検証端末は記載されていません。Adreno GPUでは名前が_1で終わるモデルの初回応答が遅い既知の問題もあります。アプリの最終更新
+- F-DroidかGitHubからTermuxを入れます（Google Play版は試験的）。<code>pkg update && pkg install ollama</code>を実行し、<code>ollama serve &</code>でサーバーを起動してから<code>ollama run llama3.2:1b</code>を実行します。大きいモデルほど多くのRAMが必要です。Vulkanバックエンドは含まれますが、GPU利用は端末次第です。
+- PocketPal AIです。Google Playから導入でき、アプリ内でモデルをダウンロードでき、コマンド操作は不要です。ほかのチャット画面は<a href="/ja/prompt-bites/best-frontend-for-ollama" class="text-primary hover:underline">Ollamaフロントエンドガイド</a>をご覧ください。
+- MLC ChatはAndroidでどのモデルをサポートしていますか？
+- プロジェクトの現在のAndroidビルド設定には、Phi-3.5 mini、Qwen3 0.6Bと1.7B、Gemma 2 2B、Llama 3.2 3B、Mistral 7Bが並んでいます。2024年のデモAPKは一覧が異なる場合があります。他のモデルを追加するには自分でビルドします。
+- Hugging Faceや端末内のGGUFファイルを追加でき、アクセストークンがあればゲート付きリポジトリも使えます。ただしRAMに収まり、llama.cppが対応している必要があります。ミッドレンジ端末ではQ4_K_M以下から始めてください。
+- Androidで無検閲のローカルLLMを実行できますか？
+- PocketPal AI、SmolChat、Termux + Ollamaなど、自分のGGUFファイルを読み込めるアプリではモデルを選べます。回答の傾向は主に選ぶモデルで決まります。先にライセンスと利用規定を確認してください。
+- ありません。<a href="https://ollama.com/download" target="_blank" rel="noopener noreferrer" class="text-primary hover:underline">ollama.com/download</a>のダウンロードはmacOS、Linux、Windowsです。AndroidではTermuxの<code>ollama</code>パッケージか、PocketPal AIなどのアプリを使います。
+- Android版のLM Studioはありますか？
+- ありません。LM Studioのモバイルアプリ「Locally」はiPhoneとiPad向けです（<a href="https://lmstudio.ai/blog/locally-lm-link" target="_blank" rel="noopener noreferrer" class="text-primary hover:underline">lmstudio.ai</a>）。AndroidではPocketPal AIのようなアプリで端末上のモデルを実行します。
+- ローカルLLMアプリのAPKはどこで入手できますか？
+- PocketPal AIはGoogle Playにあり、GitHubリリースにもAPKがあります。Google AI Edge GalleryはGoogle PlayとGitHubのAPKです。MLC Chatはmlc-aiのGitHubリリースのAPKです。APKは各プロジェクトの公式ページから入手してください。
+- 对比 PocketPal AI、Termux + Ollama 和 MLC Chat：Android 本地 LLM 应用的安装方式、内存需求、GGUF 模型与更新情况。
+- 对大多数人来说，建议从 PocketPal AI 开始：它在 Google Play 免费提供，可在手机上运行 GGUF 模型，下载模型后即可离线使用。Termux + Ollama 适合想在手机上用 Ollama 命令的开发者。MLC Chat 需通过 APK 安装，而非 Google Play，且该应用自 ${formatDisplayDate('2024-09-27', 'zh')} 起没有任何更新。
+- PocketPal AI：从 Google Play 安装，添加 Hugging Face 上的 GGUF 模型
+- Termux + Ollama：在终端中使用 Ollama 命令，设置最复杂
+- MLC Chat：APK 安装，自 ${formatDisplayDate('2024-09-27', 'zh')} 起应用无更新，使用前请确认
+- ⚠️ MLC Chat 应用自 ${formatDisplayDate('2024-09-27', 'zh')} 起没有更新，可能已无人维护，使用前请先确认。其底层的 MLC LLM 引擎仍在开发。
+- PocketPal AI 免费、采用 MIT 许可证，可从 Google Play 安装，离线运行 GGUF 模型。最后更新：${formatDisplayDate('2026-12-10', 'zh')}。
+- Termux + Ollama 让手机使用 Ollama 命令行。Termux 的 <code>ollama</code> 软件包最后更新于 ${formatDisplayDate('2026-12-11', 'zh')}。
+- MLC Chat 以 APK 形式在 MLC 的 GitHub 发布页提供，其文档未列出 Play 商店页面。应用最后更新：${formatDisplayDate('2024-09-27', 'zh')}。
+- 内存经验法则：手机内存低于 6 GB 时模型不超过约 1.7B，6 GB 起可用 3B，8 GB 起可用 7B。
+- **在 Android 上运行本地 LLM 的三种实用方式是 PocketPal AI、Termux + Ollama 和 MLC Chat。** 模型下载完成后，对话在手机上运行，无需 API 密钥和网络。
+- <a href="https://github.com/a-ghorbani/pocketpal-ai" target="_blank" rel="noopener noreferrer" class="text-primary hover:underline">PocketPal AI</a> 是开发者 a-ghorbani 的开源应用（MIT），并非 Hugging Face 的产品。它用 llama.cpp 运行 GGUF 模型，在 Android 上列出 GPU（Adreno 的 OpenCL）和高通 Hexagon NPU 路径，可从 Hugging Face 或本地存储添加模型。可
+- <a href="https://github.com/termux/termux-app" target="_blank" rel="noopener noreferrer" class="text-primary hover:underline">Termux</a> 是一款终端应用。由于 Google Play 版本尚属实验性质且功能缺失，维护者推荐使用 F-Droid 或 GitHub 版本。Termux 的 <code>ollama</code> 软件包带有 Vulkan 后端，能否使用手机 GPU 取决于芯片和驱动，PromptQuorum 未做过测试。Termux 最后更新：${
+- MLC Chat 由 MLC AI 团队开发。<a href="https://llm.mlc.ai/docs/deploy/android.html" target="_blank" rel="noopener noreferrer" class="text-primary hover:underline">MLC LLM 的 Android 文档</a> 提供演示版 APK，并说明其针对三星 S23（骁龙 8 Gen 2）构建。应用最后更新：${formatDisplayDate('2024-09-27', 'zh')}。
+- ${formatDisplayDate('2026-12-10', 'zh')}
+- ${formatDisplayDate('2026-12-11', 'zh')}
+- ${formatDisplayDate('2024-09-27', 'zh')}
+- Android 本地 LLM 应用：安装难度与模型灵活性
+- **如果是第一次设置，请从 PocketPal AI 开始。** 需要命令、脚本或本地 API 时再用 Termux + Ollama。只有在接受手动安装 APK 且应用自 ${formatDisplayDate('2024-09-27', 'zh')} 起未更新的情况下，才选择 MLC Chat。
+- **按手机内存选模型。** 经验法则：内存低于 6 GB 用约 1.7B 以内的模型，6 GB 起用 3B，8 GB 起用 7B。Ollama 下载大小：qwen3:0.6b 0.52 GB、gemma3:1b 0.81 GB、llama3.2:1b 1.32 GB、qwen3:1.7b 1.36 GB、llama3.2:3b 2.02 GB。
+- 速度取决于芯片、应用和模型大小；长时间使用会耗电并使手机发热。
+- 另外两个免费开源选择：<a href="https://github.com/google-ai-edge/gallery" target="_blank" rel="noopener noreferrer" class="text-primary hover:underline">Google AI Edge Gallery</a> 是 Google 面向 Android 12 及以上的实验性测试版，有自己的模型列表并支持加载自定义模型（最后更新 ${formatDisplayDate('2026-12-12', 'zh')}）。<a href="https://github.com/shu
+- 按模型大小的内存需求：Android 手机需要多少
+- 不一定。根据 <a href="https://llm.mlc.ai/docs/deploy/android.html" target="_blank" rel="noopener noreferrer" class="text-primary hover:underline">MLC LLM 的 Android 文档</a>，演示版 APK 针对三星 S23（骁龙 8 Gen 2）构建，需要带移动 GPU 的真机，文档未列出其他测试机型。文档还提到，在 Adreno GPU 上，名称以 _1 结尾的模型首次响应较慢。应用最后更新：${formatDisplayDate('2024-09-27
+- 从 F-Droid 或 GitHub 安装 Termux（Google Play 版本为实验性质）。运行 <code>pkg update && pkg install ollama</code>，用 <code>ollama serve &</code> 启动服务，然后运行 <code>ollama run llama3.2:1b</code>。模型越大，需要的内存越多。软件包带 Vulkan 后端，但能否使用 GPU 取决于手机。
+- PocketPal AI。可从 Google Play 安装，在应用内下载模型，无需命令行。其他聊天界面请参阅<a href="/zh/prompt-bites/best-frontend-for-ollama" class="text-primary hover:underline">最佳 Ollama 前端指南</a>。
+- MLC Chat 在 Android 上支持哪些模型？
+- 该项目当前的 Android 构建配置列出 Phi-3.5 mini、Qwen3 0.6B 和 1.7B、Gemma 2 2B、Llama 3.2 3B 以及 Mistral 7B。2024 年的演示版 APK 可能显示不同的列表。添加其他模型需要自行构建应用。
+- 可以在 PocketPal AI 中加载任意 GGUF 模型吗？
+- 可以从 Hugging Face 或本地存储添加 GGUF 文件，凭访问令牌也可使用受限仓库。但模型必须装得进内存且受 llama.cpp 支持；中端手机建议从 Q4_K_M 或更小的量化开始。
+- 能在 Android 上运行无审查的本地 LLM 吗？
+- PocketPal AI、SmolChat 或 Termux + Ollama 这类能加载自有 GGUF 文件的应用，可让您自选模型。回答风格主要取决于所选模型。请先阅读其许可证和使用规定。
+- 有官方的 Android 版 Ollama 应用吗？
+- 没有。<a href="https://ollama.com/download" target="_blank" rel="noopener noreferrer" class="text-primary hover:underline">ollama.com/download</a> 提供 macOS、Linux 和 Windows 下载。Android 上可使用 Termux 的 <code>ollama</code> 软件包或 PocketPal AI 等应用。
+- 没有。LM Studio 的移动应用 Locally 面向 iPhone 和 iPad（<a href="https://lmstudio.ai/blog/locally-lm-link" target="_blank" rel="noopener noreferrer" class="text-primary hover:underline">lmstudio.ai</a>）。在 Android 上可用 PocketPal AI 等应用在设备上运行模型。
+- PocketPal AI 可在 Google Play 获取，其 GitHub 发布页也有 APK。Google AI Edge Gallery 在 Google Play 和 GitHub 提供。MLC Chat 的 APK 在 mlc-ai 的 GitHub 发布页。请只从项目官方页面下载 APK。
+- PocketPal AI, Termux + Ollama o MLC Chat: apps de LLM local para Android comparadas: instalación, RAM, modelos GGUF y fecha de actualización.
+- Para la mayoría, PocketPal AI es por donde empezar: es gratis en Google Play, ejecuta modelos GGUF en el teléfono y funciona sin conexión una vez descargado el modelo. Termux + Ollama es para desarrolladores que quieren los comandos de Ollama en el móvil. MLC Chat se instala con un APK, no desde Goo
+- PocketPal AI: instalación desde Google Play y modelos GGUF de Hugging Face
+- Termux + Ollama: comandos de Ollama en una terminal, la configuración más exigente
+- MLC Chat: instalación por APK, sin actualizaciones desde el ${formatDisplayDate('2024-09-27', 'es')}; compruébalo
+- ⚠️ La app MLC Chat no se actualiza desde el ${formatDisplayDate('2024-09-27', 'es')}. Puede que ya no se mantenga: compruébalo antes de depender de ella. El motor MLC LLM sigue en desarrollo.
+- PocketPal AI es gratis, con licencia MIT, se instala desde Google Play y ejecuta modelos GGUF sin conexión. Última actualización: ${formatDisplayDate('2026-12-10', 'es')}.
+- Termux + Ollama te da la línea de comandos de Ollama en el móvil. El paquete <code>ollama</code> de Termux se actualizó por última vez el ${formatDisplayDate('2026-12-11', 'es')}.
+- MLC Chat se distribuye como APK en los releases de GitHub de MLC; su documentación no menciona ficha en Play Store. Última actualización: ${formatDisplayDate('2024-09-27', 'es')}.
+- Regla práctica de RAM: hasta unos 1.7B con menos de 6 GB, 3B desde 6 GB y 7B desde 8 GB.
+- **Tres formas prácticas de ejecutar un LLM local en Android son PocketPal AI, Termux con Ollama y MLC Chat.** Tras descargar el modelo, el chat se ejecuta en el teléfono sin clave API ni conexión.
+- <a href="https://github.com/a-ghorbani/pocketpal-ai" target="_blank" rel="noopener noreferrer" class="text-primary hover:underline">PocketPal AI</a> es una app de código abierto (MIT) del desarrollador a-ghorbani, no un producto de Hugging Face. Ejecuta modelos GGUF con llama.cpp, indica rutas de GP
+- <a href="https://github.com/termux/termux-app" target="_blank" rel="noopener noreferrer" class="text-primary hover:underline">Termux</a> es una app de terminal. Sus responsables recomiendan F-Droid o GitHub, porque la versión de Google Play es experimental y le faltan funciones. El paquete <code>oll
+- MLC Chat es obra del equipo MLC AI. La <a href="https://llm.mlc.ai/docs/deploy/android.html" target="_blank" rel="noopener noreferrer" class="text-primary hover:underline">documentación de MLC LLM para Android</a> ofrece un APK de demostración e indica que está compilado para el Samsung S23 (Snapdra
+- ${formatDisplayDate('2026-12-10', 'es')}
+- ${formatDisplayDate('2026-12-11', 'es')}
+- Modelos incluidos en la app
+- ${formatDisplayDate('2024-09-27', 'es')}
+- Apps de LLM local para Android: configuración y flexibilidad de modelos
+- **Empieza con PocketPal AI si es tu primera instalación.** Pasa a Termux + Ollama si quieres comandos, scripts o una API local. Elige MLC Chat solo si aceptas instalar un APK a mano y una app sin actualizaciones desde el ${formatDisplayDate('2024-09-27', 'es')}.
+- **Elige el modelo según la RAM del móvil.** Regla práctica: hasta unos 1.7B con menos de 6 GB de RAM, 3B desde 6 GB y 7B desde 8 GB. Tamaños de descarga en Ollama: qwen3:0.6b 0,52 GB, gemma3:1b 0,81 GB, llama3.2:1b 1,32 GB, qwen3:1.7b 1,36 GB, llama3.2:3b 2,02 GB.
+- La velocidad depende del chip, la app y el tamaño del modelo; las sesiones largas gastan batería y calientan el teléfono.
+- Para opciones específicas de Japón con dispositivos Xperia y AQUOS, consulta la <a href="/es/prompt-bites/best-local-llm-apps-japan-android" class="text-primary hover:underline">guía de las mejores apps LLM de Android para Japón</a>.
+- Otras dos opciones gratuitas y de código abierto: <a href="https://github.com/google-ai-edge/gallery" target="_blank" rel="noopener noreferrer" class="text-primary hover:underline">Google AI Edge Gallery</a> es la beta experimental de Google para Android 12 o superior, con su lista de modelos y carg
+- RAM según el tamaño del modelo: lo que necesita un móvil Android
+- ¿Funciona MLC Chat en todos los móviles Android?
+- No necesariamente. Según la <a href="https://llm.mlc.ai/docs/deploy/android.html" target="_blank" rel="noopener noreferrer" class="text-primary hover:underline">documentación de MLC LLM para Android</a>, el APK de demostración está compilado para el Samsung S23 (Snapdragon 8 Gen 2), requiere un telé
+- ¿Cómo instalo Ollama en Android con Termux?
+- Instala Termux desde F-Droid o GitHub (la versión de Google Play es experimental). Ejecuta <code>pkg update && pkg install ollama</code>, arranca el servidor con <code>ollama serve &</code> y luego <code>ollama run llama3.2:1b</code>. Los modelos grandes necesitan más RAM. El paquete lleva backend V
+- ¿Qué app de LLM para Android es mejor para empezar?
+- PocketPal AI. Se instala desde Google Play, ofrece modelos para descargar dentro de la app y no necesita línea de comandos. Para otras interfaces, consulta la <a href="/es/prompt-bites/best-frontend-for-ollama" class="text-primary hover:underline">guía de los mejores frontends de Ollama</a>.
+- ¿Qué modelos admite MLC Chat en Android?
+- La configuración actual de compilación Android del proyecto incluye Phi-3.5 mini, Qwen3 0.6B y 1.7B, Gemma 2 2B, Llama 3.2 3B y Mistral 7B. El APK de 2024 puede mostrar otra lista. Añadir otros modelos exige compilar la app.
+- Puedes añadir archivos GGUF de Hugging Face o del almacenamiento local, también de repositorios restringidos con tu token. El modelo debe caber en la RAM y ser compatible con llama.cpp; en gama media empieza con Q4_K_M o menor.
+- ¿Puedo ejecutar LLM locales sin censura en Android?
+- Las apps que cargan tus propios archivos GGUF, como PocketPal AI, SmolChat o Termux + Ollama, te dejan elegir el modelo. Cómo responde depende sobre todo del modelo elegido. Lee antes su licencia y sus normas de uso.
+- ¿Hay una app oficial de Ollama para Android?
+- No. La página <a href="https://ollama.com/download" target="_blank" rel="noopener noreferrer" class="text-primary hover:underline">ollama.com/download</a> ofrece macOS, Linux y Windows. En Android puedes usar el paquete <code>ollama</code> de Termux o una app como PocketPal AI.
+- ¿Existe LM Studio para Android?
+- No. La app móvil de LM Studio, Locally, es para iPhone y iPad (<a href="https://lmstudio.ai/blog/locally-lm-link" target="_blank" rel="noopener noreferrer" class="text-primary hover:underline">lmstudio.ai</a>). En Android, ejecuta los modelos en el propio teléfono con una app como PocketPal AI.
+- ¿Dónde consigo el APK de una app de LLM local?
+- PocketPal AI está en Google Play y tiene un APK en sus releases de GitHub. Google AI Edge Gallery está en Google Play y en GitHub como APK. MLC Chat es un APK de los releases de GitHub de mlc-ai. Descarga APK solo de las páginas de cada proyecto.
+- PocketPal AI, Termux + Ollama ou MLC Chat: apps de LLM local para Android comparados: instalação, memória RAM, modelos GGUF e data da última atualização.
+- Para a maioria das pessoas, o PocketPal AI é o melhor começo: é grátis no Google Play, roda modelos GGUF no celular e funciona offline depois que o modelo é baixado. Termux + Ollama é para desenvolvedores que querem os comandos do Ollama no celular. O MLC Chat é instalado por APK, não pelo Google Pl
+- PocketPal AI: instale pelo Google Play e adicione modelos GGUF do Hugging Face
+- Termux + Ollama: comandos do Ollama no terminal, a configuração mais trabalhosa
+- MLC Chat: instalação por APK, sem atualização desde ${formatDisplayDate('2024-09-27', 'pt')}; verifique antes
+- ⚠️ O app MLC Chat não é atualizado desde ${formatDisplayDate('2024-09-27', 'pt')}. Ele pode não ter mais manutenção: verifique antes de depender dele. O motor MLC LLM continua em desenvolvimento.
+- O PocketPal AI é grátis, sob licença MIT, instalado pelo Google Play e roda modelos GGUF offline. Última atualização: ${formatDisplayDate('2026-12-10', 'pt')}.
+- Termux + Ollama leva a linha de comando do Ollama para o celular. O pacote <code>ollama</code> do Termux foi atualizado em ${formatDisplayDate('2026-12-11', 'pt')}.
+- O MLC Chat é distribuído como APK nos releases do GitHub da MLC; a documentação não cita página na Play Store. Última atualização: ${formatDisplayDate('2024-09-27', 'pt')}.
+- Regra prática de RAM: até cerca de 1.7B com menos de 6 GB, 3B a partir de 6 GB e 7B a partir de 8 GB.
+- **Três formas práticas de rodar um LLM local no Android são PocketPal AI, Termux com Ollama e MLC Chat.** Depois de baixar o modelo, o chat roda no celular sem chave de API e sem internet.
+- <a href="https://github.com/a-ghorbani/pocketpal-ai" target="_blank" rel="noopener noreferrer" class="text-primary hover:underline">PocketPal AI</a> é um app de código aberto (MIT) do desenvolvedor a-ghorbani, não um produto do Hugging Face. Roda modelos GGUF com llama.cpp, lista caminhos de GPU (Op
+- <a href="https://github.com/termux/termux-app" target="_blank" rel="noopener noreferrer" class="text-primary hover:underline">Termux</a> é um app de terminal. Os mantenedores recomendam o F-Droid ou o GitHub, porque a versão do Google Play é experimental e tem recursos ausentes. O pacote <code>ollam
+- O MLC Chat é feito pela equipe MLC AI. A <a href="https://llm.mlc.ai/docs/deploy/android.html" target="_blank" rel="noopener noreferrer" class="text-primary hover:underline">documentação do MLC LLM para Android</a> oferece um APK de demonstração e informa que ele é compilado para o Samsung S23 (Snap
+- ${formatDisplayDate('2026-12-10', 'pt')}
+- ${formatDisplayDate('2026-12-11', 'pt')}
+- ${formatDisplayDate('2024-09-27', 'pt')}
+- Apps de LLM local para Android: configuração e flexibilidade de modelos
+- **Comece pelo PocketPal AI se for sua primeira instalação.** Passe para Termux + Ollama se quiser comandos, scripts ou uma API local. Escolha o MLC Chat só se aceitar instalar um APK manualmente e um app sem atualização desde ${formatDisplayDate('2024-09-27', 'pt')}.
+- **Escolha o modelo pela RAM do celular.** Regra prática: até cerca de 1.7B com menos de 6 GB de RAM, 3B a partir de 6 GB e 7B a partir de 8 GB. Tamanhos de download no Ollama: qwen3:0.6b 0,52 GB, gemma3:1b 0,81 GB, llama3.2:1b 1,32 GB, qwen3:1.7b 1,36 GB, llama3.2:3b 2,02 GB.
+- A velocidade depende do chip, do app e do tamanho do modelo; sessões longas gastam bateria e esquentam o celular.
+- Para opções específicas do Japão com aparelhos Xperia e AQUOS, veja o <a href="/pt/prompt-bites/best-local-llm-apps-japan-android" class="text-primary hover:underline">guia dos melhores apps de LLM para Android no Japão</a>.
+- Outras duas opções grátis e de código aberto: <a href="https://github.com/google-ai-edge/gallery" target="_blank" rel="noopener noreferrer" class="text-primary hover:underline">Google AI Edge Gallery</a> é o beta experimental do Google para Android 12 ou superior, com lista própria de modelos e carr
+- RAM por tamanho de modelo: o que um celular Android precisa
+- O MLC Chat funciona em todos os celulares Android?
+- Não necessariamente. Segundo a <a href="https://llm.mlc.ai/docs/deploy/android.html" target="_blank" rel="noopener noreferrer" class="text-primary hover:underline">documentação do MLC LLM para Android</a>, o APK de demonstração é compilado para o Samsung S23 (Snapdragon 8 Gen 2), exige um aparelho r
+- Como instalo o Ollama no Android pelo Termux?
+- Instale o Termux pelo F-Droid ou GitHub (a versão do Google Play é experimental). Execute <code>pkg update && pkg install ollama</code>, inicie o servidor com <code>ollama serve &</code> e depois <code>ollama run llama3.2:1b</code>. Modelos maiores precisam de mais RAM. O pacote tem backend Vulkan, 
+- Qual app de LLM para Android é melhor para iniciantes?
+- O PocketPal AI. Ele é instalado pelo Google Play, oferece modelos para baixar dentro do app e não exige linha de comando. Para outras interfaces, veja o <a href="/pt/prompt-bites/best-frontend-for-ollama" class="text-primary hover:underline">guia dos melhores frontends para Ollama</a>.
+- Quais modelos o MLC Chat suporta no Android?
+- A configuração atual de compilação Android do projeto lista Phi-3.5 mini, Qwen3 0.6B e 1.7B, Gemma 2 2B, Llama 3.2 3B e Mistral 7B. O APK de 2024 pode mostrar outra lista. Adicionar outros modelos exige compilar o app.
+- Você pode adicionar arquivos GGUF do Hugging Face ou do armazenamento, inclusive de repositórios restritos com seu token. O modelo precisa caber na RAM e ser suportado pelo llama.cpp; em aparelhos intermediários comece com Q4_K_M ou menor.
+- Apps que carregam seus próprios arquivos GGUF, como PocketPal AI, SmolChat ou Termux + Ollama, deixam você escolher o modelo. A forma de responder depende principalmente do modelo escolhido. Leia antes a licença e as regras de uso.
+- Não. A página <a href="https://ollama.com/download" target="_blank" rel="noopener noreferrer" class="text-primary hover:underline">ollama.com/download</a> oferece macOS, Linux e Windows. No Android, use o pacote <code>ollama</code> do Termux ou um app como o PocketPal AI.
+- Existe LM Studio para Android?
+- Não. O app móvel do LM Studio, o Locally, é para iPhone e iPad (<a href="https://lmstudio.ai/blog/locally-lm-link" target="_blank" rel="noopener noreferrer" class="text-primary hover:underline">lmstudio.ai</a>). No Android, rode os modelos no próprio aparelho com um app como o PocketPal AI.
+- Onde baixo o APK de um app de LLM local?
+- O PocketPal AI está no Google Play e tem APK nos releases do GitHub. O Google AI Edge Gallery está no Google Play e tem APK no GitHub. O MLC Chat é um APK dos releases do GitHub da mlc-ai. Baixe APKs só das páginas dos projetos.
+- مقارنة PocketPal AI وTermux + Ollama وMLC Chat: تطبيقات النماذج المحلية على Android، التثبيت والذاكرة ونماذج GGUF وآخر التحديثات.
+- الأنسب لمعظم المستخدمين البدء بـ PocketPal AI: فهو مجاني على Google Play، ويشغّل نماذج GGUF على الهاتف ويعمل دون اتصال بعد تنزيل النموذج. أما Termux + Ollama فللمطورين الذين يريدون أوامر Ollama على الهاتف. ويُثبَّت MLC Chat من ملف APK وليس من Google Play، ولم يتلقَّ التطبيق أي تحديث منذ ${formatDisp
+- PocketPal AI: ثبّته من Google Play وأضف نماذج GGUF من Hugging Face
+- Termux + Ollama: أوامر Ollama في الطرفية، وأكثرها إعدادًا
+- MLC Chat: تثبيت من APK، بلا تحديث للتطبيق منذ ${formatDisplayDate('2024-09-27', 'ar')}، فتحقق قبل الاعتماد عليه
+- ⚠️ لم يتلقَّ تطبيق MLC Chat أي تحديث منذ ${formatDisplayDate('2024-09-27', 'ar')}. قد لا يكون قيد الصيانة، فتحقق قبل الاعتماد عليه. أما محرك MLC LLM الأساسي فما زال قيد التطوير.
+- PocketPal AI مجاني برخصة MIT، يُثبَّت من Google Play ويشغّل نماذج GGUF دون اتصال. آخر تحديث: ${formatDisplayDate('2026-12-10', 'ar')}.
+- يمنحك Termux + Ollama سطر أوامر Ollama على الهاتف. آخر تحديث لحزمة <code>ollama</code> في Termux: ${formatDisplayDate('2026-12-11', 'ar')}.
+- يتوفر MLC Chat كملف APK في إصدارات MLC على GitHub، ولا تذكر وثائقه صفحة على Play Store. آخر تحديث للتطبيق: ${formatDisplayDate('2024-09-27', 'ar')}.
+- قاعدة تقريبية للذاكرة: نماذج حتى نحو 1.7B لأقل من 6 GB، و3B ابتداءً من 6 GB، و7B ابتداءً من 8 GB.
+- **ثلاث طرق عملية لتشغيل نموذج لغوي محلي على Android هي PocketPal AI وTermux مع Ollama وMLC Chat.** بعد تنزيل النموذج تجري المحادثة على الهاتف دون مفتاح API أو اتصال بالإنترنت.
+- <a href="https://github.com/a-ghorbani/pocketpal-ai" target="_blank" rel="noopener noreferrer" class="text-primary hover:underline">PocketPal AI</a> تطبيق مفتوح المصدر (MIT) للمطوّر a-ghorbani، وليس من منتجات Hugging Face. يشغّل نماذج GGUF عبر llama.cpp، ويذكر مسارين على Android للمعالج الرسومي (Ope
+- <a href="https://github.com/termux/termux-app" target="_blank" rel="noopener noreferrer" class="text-primary hover:underline">Termux</a> تطبيق طرفية. يوصي القائمون عليه بـ F-Droid أو GitHub لأن نسخة Google Play تجريبية وتنقصها مزايا. وتُبنى حزمة <code>ollama</code> في Termux مع واجهة Vulkan، لكن است
+- يطوّر MLC Chat فريق MLC AI. وتوفر <a href="https://llm.mlc.ai/docs/deploy/android.html" target="_blank" rel="noopener noreferrer" class="text-primary hover:underline">وثائق MLC LLM لنظام Android</a> ملف APK تجريبيًا وتذكر أنه مبني لهاتف Samsung S23 (Snapdragon 8 Gen 2). آخر تحديث للتطبيق: ${formatDi
+- ${formatDisplayDate('2026-12-10', 'ar')}
+- ${formatDisplayDate('2026-12-11', 'ar')}
+- ${formatDisplayDate('2024-09-27', 'ar')}
+- تطبيقات النماذج المحلية على Android: جهد الإعداد ومرونة النماذج
+- **ابدأ بـ PocketPal AI إن كان هذا أول إعداد لك.** انتقل إلى Termux + Ollama إذا أردت الأوامر أو النصوص البرمجية أو واجهة API محلية. ولا تختر MLC Chat إلا إذا قبلت تثبيت APK يدويًا وتطبيقًا بلا تحديث منذ ${formatDisplayDate('2024-09-27', 'ar')}.
+- **اختر النموذج حسب ذاكرة هاتفك.** قاعدة تقريبية: حتى نحو 1.7B لأقل من 6 GB من الذاكرة، و3B ابتداءً من 6 GB، و7B ابتداءً من 8 GB. أحجام التنزيل في Ollama: ‏qwen3:0.6b 0.52 GB، ‏gemma3:1b 0.81 GB، ‏llama3.2:1b 1.32 GB، ‏qwen3:1.7b 1.36 GB، ‏llama3.2:3b 2.02 GB.
+- تعتمد السرعة على الشريحة والتطبيق وحجم النموذج، وتستنزف الجلسات الطويلة البطارية وترفع حرارة الهاتف.
+- لخيارات خاصة باليابان وأجهزة Xperia وAQUOS راجع <a href="/ar/prompt-bites/best-local-llm-apps-japan-android" class="text-primary hover:underline">دليل أفضل تطبيقات النماذج على Android في اليابان</a>.
+- خياران آخران مجانيان مفتوحا المصدر: <a href="https://github.com/google-ai-edge/gallery" target="_blank" rel="noopener noreferrer" class="text-primary hover:underline">Google AI Edge Gallery</a> نسخة تجريبية من Google لنظام Android 12 فأحدث، بقائمة نماذج خاصة وتحميل نماذجك (آخر تحديث ${formatDisplayD
+- الذاكرة حسب حجم النموذج: ما يحتاجه هاتف Android
+- هل يعمل MLC Chat على جميع هواتف Android؟
+- ليس بالضرورة. وفق <a href="https://llm.mlc.ai/docs/deploy/android.html" target="_blank" rel="noopener noreferrer" class="text-primary hover:underline">وثائق MLC LLM لنظام Android</a>، ملف APK التجريبي مبني لهاتف Samsung S23 (Snapdragon 8 Gen 2) ويتطلب هاتفًا فعليًا بمعالج رسومي محمول، ولا تذكر أجهزة
+- ثبّت Termux من F-Droid أو GitHub (نسخة Google Play تجريبية). نفّذ <code>pkg update && pkg install ollama</code> ثم شغّل الخادم بـ <code>ollama serve &</code> ثم نفّذ <code>ollama run llama3.2:1b</code>. النماذج الأكبر تحتاج ذاكرة أكثر. تتضمن الحزمة واجهة Vulkan، لكن استخدام معالج الرسوم يعتمد على ها
+- أي تطبيق نماذج لغوية على Android أفضل للمبتدئين؟
+- PocketPal AI. يُثبَّت من Google Play ويعرض نماذج للتنزيل داخل التطبيق ولا يحتاج إلى سطر أوامر. لواجهات محادثة أخرى راجع <a href="/ar/prompt-bites/best-frontend-for-ollama" class="text-primary hover:underline">دليل أفضل واجهات Ollama</a>.
+- ما النماذج التي يدعمها MLC Chat على Android؟
+- تسرد إعدادات البناء الحالية لنسخة Android في المشروع Phi-3.5 mini وQwen3 0.6B و1.7B وGemma 2 2B وLlama 3.2 3B وMistral 7B. وقد تعرض نسخة APK من 2024 قائمة مختلفة. وإضافة نماذج أخرى تتطلب بناء التطبيق بنفسك.
+- يمكنك إضافة ملفات GGUF من Hugging Face أو التخزين المحلي، ومن المستودعات المقيّدة باستخدام رمز الوصول. لكن يجب أن يتسع النموذج في الذاكرة وأن يدعمه llama.cpp، وعلى الهواتف المتوسطة ابدأ بـ Q4_K_M أو أصغر.
+- هل يمكنني تشغيل نماذج محلية غير خاضعة للرقابة على Android؟
+- التطبيقات التي تحمّل ملفات GGUF الخاصة بك، مثل PocketPal AI أو SmolChat أو Termux + Ollama، تتيح لك اختيار النموذج. وطريقة الإجابة تعتمد أساسًا على النموذج المختار. اقرأ رخصته وقواعد استخدامه أولًا.
+- هل يوجد تطبيق Ollama رسمي لنظام Android؟
+- لا. تقدم صفحة <a href="https://ollama.com/download" target="_blank" rel="noopener noreferrer" class="text-primary hover:underline">ollama.com/download</a> نسخ macOS وLinux وWindows. على Android استخدم حزمة <code>ollama</code> في Termux أو تطبيقًا مثل PocketPal AI.
+- هل يتوفر LM Studio على Android؟
+- لا. تطبيق LM Studio المحمول Locally مخصص لـ iPhone وiPad (<a href="https://lmstudio.ai/blog/locally-lm-link" target="_blank" rel="noopener noreferrer" class="text-primary hover:underline">lmstudio.ai</a>). على Android شغّل النماذج على الجهاز بتطبيق مثل PocketPal AI.
+- من أين أحصل على ملف APK لتطبيق نماذج محلية؟
+- PocketPal AI متوفر على Google Play وله ملف APK في إصداراته على GitHub. وGoogle AI Edge Gallery على Google Play وفي GitHub كملف APK. وMLC Chat ملف APK من إصدارات mlc-ai على GitHub. نزّل ملفات APK من صفحات المشاريع فقط.
+- PocketPal AI, Termux + Ollama, MLC Chat 비교. Android 로컬 LLM 앱의 설치 방법, 필요 RAM, GGUF 모델, 업데이트 현황을 정리했습니다.
+- 대부분의 사용자에게는 PocketPal AI로 시작하시기를 권합니다. Google Play에서 무료로 설치할 수 있고, 휴대폰에서 GGUF 모델을 실행하며, 모델을 내려받은 뒤에는 오프라인으로 작동합니다. Termux + Ollama는 휴대폰에서 Ollama 명령을 쓰려는 개발자에게 적합합니다. MLC Chat은 Google Play가 아닌 APK로 설치하며, ${formatDisplayDate('2024-09-27', 'ko')} 이후 앱 업데이트가 없습니다.
+- PocketPal AI: Google Play에서 설치하고 Hugging Face의 GGUF 모델 추가
+- Termux + Ollama: 터미널에서 Ollama 명령 사용, 설정이 가장 복잡함
+- MLC Chat: APK 설치, ${formatDisplayDate('2024-09-27', 'ko')} 이후 업데이트 없음. 사용 전 확인 필요
+- Android에서 로컬 LLM을 실행하려면 대부분 PocketPal AI로 시작하고, 개발자는 Termux + Ollama를 선택하면 됩니다.
+- 로컬 LLM 앱은 인터넷 연결 없이 Android 스마트폰에서 AI 언어 모델을 직접 실행하는 애플리케이션입니다. PocketPal AI는 Google Play에서 설치해 Hugging Face의 GGUF 모델을 고를 수 있고, MLC Chat은 APK로 설치하며, Termux + Ollama는 개발자 수준의 완전한 제어를 제공합니다.
+- Android에서 로컬 LLM을 실행하는 최고의 앱 비교: PocketPal AI, Termux + Ollama, MLC Chat.
+- ⚠️ MLC Chat 앱은 ${formatDisplayDate('2024-09-27', 'ko')} 이후 업데이트가 없습니다. 유지 관리가 중단되었을 수 있으므로 사용 전에 확인하시기 바랍니다. 기반 엔진인 MLC LLM은 계속 개발되고 있습니다.
+- PocketPal AI는 MIT 라이선스의 무료 앱으로, Google Play에서 설치하며 GGUF 모델을 오프라인으로 실행합니다. 최근 업데이트: ${formatDisplayDate('2026-12-10', 'ko')}.
+- Termux + Ollama는 휴대폰에서 Ollama 명령줄을 제공합니다. Termux <code>ollama</code> 패키지의 최근 업데이트: ${formatDisplayDate('2026-12-11', 'ko')}.
+- MLC Chat은 MLC의 GitHub 릴리스에서 APK로 받습니다. 공식 문서에는 Play 스토어 페이지가 안내되어 있지 않습니다. 앱 최근 업데이트: ${formatDisplayDate('2024-09-27', 'ko')}.
+- RAM 경험칙: 휴대폰 RAM 6GB 미만은 약 1.7B까지, 6GB부터 3B, 8GB부터 7B.
+- **Android에서 로컬 LLM을 실행하는 실용적인 방법은 PocketPal AI, Termux + Ollama, MLC Chat의 세 가지입니다.** 모델을 내려받은 뒤에는 API 키나 인터넷 연결 없이 휴대폰에서 대화할 수 있습니다.
+- <a href="https://github.com/a-ghorbani/pocketpal-ai" target="_blank" rel="noopener noreferrer" class="text-primary hover:underline">PocketPal AI</a>는 개발자 a-ghorbani의 오픈 소스(MIT) 앱이며 Hugging Face 제품이 아닙니다. llama.cpp로 GGUF 모델을 실행하고, Android에서는 GPU(Adreno의 OpenCL)와 Qualcomm Hexagon NPU 경로를 안내합니다. 모델은 Hu
+- <a href="https://github.com/termux/termux-app" target="_blank" rel="noopener noreferrer" class="text-primary hover:underline">Termux</a>는 터미널 앱입니다. Google Play 버전은 실험적이고 기능이 빠져 있어 개발자들은 F-Droid나 GitHub를 권장합니다. Termux의 <code>ollama</code> 패키지는 Vulkan 백엔드로 빌드되지만, GPU 사용 여부는 칩과 드라이버에 따라 다르며 PromptQuoru
+- MLC Chat은 MLC AI 팀이 개발합니다. <a href="https://llm.mlc.ai/docs/deploy/android.html" target="_blank" rel="noopener noreferrer" class="text-primary hover:underline">MLC LLM Android 문서</a>는 데모 APK를 제공하며 Samsung S23(Snapdragon 8 Gen 2)용으로 빌드되었다고 안내합니다. 앱 최근 업데이트: ${formatDisplayDate('2024-09-27', 'ko')}.
+- ${formatDisplayDate('2026-12-10', 'ko')}
+- ${formatDisplayDate('2026-12-11', 'ko')}
+- ${formatDisplayDate('2024-09-27', 'ko')}
+- Android 로컬 LLM 앱: 설정 난이도와 모델 유연성
+- **처음 설정하신다면 PocketPal AI로 시작하시기 바랍니다.** 명령, 스크립트, 로컬 API가 필요하면 Termux + Ollama로 넘어가십시오. MLC Chat은 APK 수동 설치와 ${formatDisplayDate('2024-09-27', 'ko')} 이후 업데이트가 없는 점을 받아들일 때만 선택하시기 바랍니다.
+- **휴대폰 RAM에 맞춰 모델을 고르십시오.** 경험칙은 RAM 6GB 미만이면 약 1.7B까지, 6GB부터 3B, 8GB부터 7B입니다. Ollama 다운로드 크기: qwen3:0.6b 0.52 GB, gemma3:1b 0.81 GB, llama3.2:1b 1.32 GB, qwen3:1.7b 1.36 GB, llama3.2:3b 2.02 GB.
+- 속도는 칩, 앱, 모델 크기에 따라 다르며, 오래 사용하면 배터리가 소모되고 휴대폰이 뜨거워집니다.
+- 실제 기기 속도 벤치마크, NPU 데이터, 양자화 비교는 <a href="/ko/power-local-llm/best-local-llm-apps-android-2026" class="text-primary hover:underline">심층 Android LLM 기술 가이드</a>를 참조하시기 바랍니다.
+- Xperia와 AQUOS 기기를 포함한 일본용 앱 선택지는 <a href="/ko/prompt-bites/best-local-llm-apps-japan-android" class="text-primary hover:underline">일본 Android LLM 앱 가이드</a>를 참조하시기 바랍니다.
+- 그 밖의 무료 오픈 소스 선택지 두 가지가 있습니다. <a href="https://github.com/google-ai-edge/gallery" target="_blank" rel="noopener noreferrer" class="text-primary hover:underline">Google AI Edge Gallery</a>는 Android 12 이상을 위한 Google의 실험적 베타로, 자체 모델 목록과 사용자 모델 불러오기를 지원합니다(최근 업데이트 ${formatDisplayDate('2026-12-12', 'ko')
+- 모델 크기별 RAM: Android 휴대폰에 필요한 용량
+- MLC Chat은 모든 Android 휴대폰에서 작동합니까?
+- 반드시 그렇지는 않습니다. <a href="https://llm.mlc.ai/docs/deploy/android.html" target="_blank" rel="noopener noreferrer" class="text-primary hover:underline">MLC LLM Android 문서</a>에 따르면 데모 APK는 Samsung S23(Snapdragon 8 Gen 2)용으로 빌드되었고 모바일 GPU가 있는 실제 기기가 필요하며, 다른 테스트 기기는 안내되어 있지 않습니다. Adreno GPU에서는 이름이 _1로 끝나는
+- F-Droid나 GitHub에서 Termux를 설치하십시오(Google Play 버전은 실험적). <code>pkg update && pkg install ollama</code>를 실행하고 <code>ollama serve &</code>로 서버를 시작한 다음 <code>ollama run llama3.2:1b</code>를 실행합니다. 큰 모델일수록 RAM이 더 필요합니다. Vulkan 백엔드가 포함되지만 GPU 사용은 기기에 따라 다릅니다.
+- PocketPal AI입니다. Google Play에서 설치하고 앱 안에서 모델을 내려받을 수 있으며 명령줄이 필요 없습니다. 다른 채팅 인터페이스는 <a href="/ko/prompt-bites/best-frontend-for-ollama" class="text-primary hover:underline">Ollama 프론트엔드 가이드</a>를 참조하시기 바랍니다.
+- MLC Chat은 Android에서 어떤 모델을 지원합니까?
+- 프로젝트의 현재 Android 빌드 설정에는 Phi-3.5 mini, Qwen3 0.6B와 1.7B, Gemma 2 2B, Llama 3.2 3B, Mistral 7B가 있습니다. 2024년 데모 APK에는 다른 목록이 보일 수 있습니다. 다른 모델을 추가하려면 앱을 직접 빌드해야 합니다.
+- Hugging Face나 내부 저장소의 GGUF 파일을 추가할 수 있고, 액세스 토큰이 있으면 제한 저장소도 사용할 수 있습니다. 다만 모델이 RAM에 들어가고 llama.cpp가 지원해야 합니다. 중급 기기에서는 Q4_K_M 이하부터 시작하시기 바랍니다.
+- PocketPal AI, SmolChat, Termux + Ollama처럼 직접 GGUF 파일을 불러오는 앱에서는 모델을 선택할 수 있습니다. 답변 방식은 주로 선택한 모델에 달려 있습니다. 먼저 라이선스와 이용 규칙을 확인하시기 바랍니다.
+- 없습니다. <a href="https://ollama.com/download" target="_blank" rel="noopener noreferrer" class="text-primary hover:underline">ollama.com/download</a>에서는 macOS, Linux, Windows를 제공합니다. Android에서는 Termux의 <code>ollama</code> 패키지나 PocketPal AI 같은 앱을 사용하시기 바랍니다.
+- Android용 LM Studio가 있습니까?
+- 없습니다. LM Studio의 모바일 앱 Locally는 iPhone과 iPad용입니다(<a href="https://lmstudio.ai/blog/locally-lm-link" target="_blank" rel="noopener noreferrer" class="text-primary hover:underline">lmstudio.ai</a>). Android에서는 PocketPal AI 같은 앱으로 기기에서 모델을 실행하시기 바랍니다.
+- 로컬 LLM 앱의 APK는 어디에서 받습니까?
+- PocketPal AI는 Google Play에 있으며 GitHub 릴리스에도 APK가 있습니다. Google AI Edge Gallery는 Google Play와 GitHub의 APK로 제공됩니다. MLC Chat은 mlc-ai GitHub 릴리스의 APK입니다. APK는 각 프로젝트의 공식 페이지에서만 받으십시오.

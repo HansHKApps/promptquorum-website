@@ -10,7 +10,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-06',
-    dateModified: '2026-10-30',
+    dateModified: '2026-12-13',
     next_refresh_due: '2027-04-30',
     designSkin: 'hub',
     theme: 'Mobile & Edge LLMs',
@@ -57,9 +57,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Core chat runs on-device via GGUF models through llama.cpp; the developer\'s privacy policy says it warns you before any data leaves the device.',
           'Layla Cloud is a separate, optional, opt-in mode that collects anonymized conversation data when enabled — it is off unless you activate it.',
           'Roleplay-focused: persona characters, group conversations, 100+ TTS voices, and local Stable Diffusion 1.5 image generation, per the app store listings.',
-          'App Store rating is 3.8/5 from 33 ratings at review time; some reviewers report unreliable offline features — treat this as user-reported, not independently verified by PromptQuorum.',
+          'US App Store rating is 4.0/5 from 41 ratings and Google Play shows 3.9/5 from 643 reviews; some reviewers report unreliable offline features — user-reported, not verified by PromptQuorum.',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -99,12 +99,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           'Price: [$19.99 one-time purchase](https://apps.apple.com/us/app/layla/id6456886656) on the App Store and Google Play, plus three named in-app plans (each also listed with a yearly price) whose exact contents are not fully detailed in the public listing; the developer\'s site also offers a free, feature-limited APK.',
-          'Version: 7.6.0 is the current release on the App Store and on Google Play, where the last update is listed as 19 October 2026.',
+          'Version: 7.8.1 on the App Store and 7.8.2 on Google Play, which lists the last update as 29 November 2026.',
           'Developer: [Layla Network Pty Ltd](https://www.layla-network.ai), an Australia-registered company; Layla-branded fine-tuned models on Hugging Face are published under the GitHub account [l3utterfly](https://github.com/l3utterfly).',
           'Core chat runs on-device via GGUF models through llama.cpp; the app also supports LiteRT-LM and PTE (ExecuTorch) model backends and local Stable Diffusion 1.5 image generation, per the developer\'s own technical blog posts.',
           'Privacy: per the developer\'s [privacy policy](https://blog.layla-network.ai/privacy), core functionality is designed to run offline and the app warns you before data leaves the device — except for the separate, optional Layla Cloud mode, which is off by default.',
-          'Companion and roleplay focus: customizable personas, group conversations, 100+ voices, and Live2D character animation, distinguishing it from plainer chat apps in this category.',
-          'App Store rating: 3.8/5 from 33 ratings at review time; some reviewers report crashes and unreliable offline behavior — a user-reported concern this review has not independently verified.',
+          'Companion and roleplay focus: customizable personas, group conversations, 100+ voices, and VRM 3D avatars, distinguishing it from plainer chat apps in this category.',
+          'Ratings: 4.0/5 from 41 ratings on the US App Store and 3.9/5 from 643 reviews on Google Play (10,000+ downloads); some reviewers report crashes and unreliable offline behavior — user-reported and not independently verified.',
         ],
         callouts: [
           {
@@ -113,7 +113,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             type: 'note',
-            text: 'This review is based on Layla\'s public privacy policy, the App Store and Google Play listings, the developer\'s own site and technical blog posts, and publicly visible user reviews, re-checked against version 7.6.0. PromptQuorum has not conducted independent hands-on testing or benchmarking of Layla for this review.',
+            text: 'This review is based on Layla\'s public privacy policy, the App Store and Google Play listings, the developer\'s own site and technical blog posts, and publicly visible user reviews, re-checked against version 7.8. PromptQuorum has not conducted independent hands-on testing or benchmarking of Layla for this review.',
           },
         ],
       },
@@ -135,7 +135,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           'Publisher: [Layla Network Pty Ltd](https://www.layla-network.ai), registered in Southport, Queensland, Australia.',
-          'Public launch: around August 2023, per third-party app-directory listings.',
+          'Public launch: August 2023 (the App Store lists 9 August 2023 as the first release).',
           'Model development: Layla-branded open-weight fine-tunes published on Hugging Face under the GitHub account [l3utterfly](https://github.com/l3utterfly).',
           'Related projects: [Layla-Server](https://github.com/l3utterfly/Layla-Server) (connect the app to a self-hosted PC backend over WebRTC) and [Layla SDK](https://github.com/l3utterfly/layla-sdk) (build mini-apps inside Layla), both Apache-2.0 licensed.',
           'Client app source code is not public — unlike PocketPal AI or Maid, Layla\'s app itself is closed source even though some of its underlying models are open-weight.',
@@ -169,7 +169,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             whyItMatters: 'Local chat and image generation do not require a network connection once a model is downloaded. Layla Cloud is a separate, optional mode you must explicitly install or enable — it is not part of the default local experience described above.',
           },
         ],
-        note: 'Some App Store and Google Play reviewers report that offline model loading and custom model import have been unreliable in past versions, particularly on iOS. This review has not independently verified current stability — treat first-time setup as something to test within the platform\'s refund window before relying on the app.',
+        note: 'Some App Store and Google Play reviewers report that offline model loading and custom model import have been unreliable in past versions, particularly on iOS. This review has not independently verified current stability — the developer\'s [terms](https://www.layla-network.ai/terms-and-conditions) say there are no refunds for app purchases or in-app subscriptions (store policies are separate), so try a free version first.',
       },
       modelsSupported: {
         id: 'models-supported',
@@ -218,7 +218,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'Platform': 'Android',
-            'Availability': 'Available on [Google Play](https://play.google.com/store/apps/details?id=com.layla)',
+            'Availability': 'Available on [Google Play](https://play.google.com/store/apps/details?id=com.layla). Requires Android 9 or later.',
             'Notes': 'The developer\'s [download page](https://www.layla-network.ai/download) also offers a direct APK from its own servers, which includes a free version with limited features.',
           },
           {
@@ -232,14 +232,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'pricing',
         title: 'How Much Does Layla Cost?',
         content: [
-          '**Layla costs $19.99 as a one-time purchase on both the [Apple App Store](https://apps.apple.com/us/app/layla/id6456886656) and [Google Play](https://play.google.com/store/apps/details?id=com.layla).** On top of that base purchase, the US App Store listing shows three named in-app plans — Monarch ($4.99), Birdwing ($19.99), and Blue Morpho ($29.99) — each also listed as a yearly plan (Monarch $49.99, Birdwing $169.99, Blue Morpho $249.99). Yearly plan listings suggest recurring billing, so confirm on the purchase screen whether a plan renews. The public listing does not spell out what each plan unlocks (for example, cloud usage credits, premium characters, or additional voices), so confirm that inside the app before purchasing.',
-          'The developer\'s [download page](https://www.layla-network.ai/download) and site FAQ describe a free version with limited features, available as a direct APK for Android and separate from the paid store listings. They give no purchase code or license key for it and do not list which features are limited. Layla Network states that the full app is a one-time purchase, not a subscription.',
+          '**Layla costs $19.99 as a one-time purchase on both the [Apple App Store](https://apps.apple.com/us/app/layla/id6456886656) and [Google Play](https://play.google.com/store/apps/details?id=com.layla).** On top of that base purchase, the US App Store listing shows three named in-app plans — Monarch ($4.99), Birdwing ($19.99), and Blue Morpho ($29.99) — each also listed as a yearly plan (Monarch $49.99, Birdwing $169.99, Blue Morpho $249.99). Yearly plan listings suggest recurring billing, so confirm on the purchase screen whether a plan renews. The public listing does not spell out what each plan unlocks (for example, cloud usage credits, premium characters, or additional voices), so confirm that inside the app before purchasing. Prices as listed in the stores on 13 December 2026.',
+          'The developer\'s [download page](https://www.layla-network.ai/download) and site FAQ describe a free version with limited features, available as a direct APK for Android and separate from the paid store listings. They give no purchase code or license key for it and do not list which features are limited. Layla Network states that the full app is a one-time purchase, not a subscription. On iPhone and iPad, the developer\'s free option is [Layla (Cloud)](https://apps.apple.com/us/app/layla-cloud/id6764344419), which runs on hosted models and needs an internet connection. The developer\'s [terms](https://www.layla-network.ai/terms-and-conditions) state that Layla offers no refunds for app purchases or in-app subscriptions; store refund policies are separate.',
           'Layla Cloud, the separate optional cloud-chat mode, is listed as free to download as its own app on the App Store, with no in-app purchases shown; whether ongoing use of Layla Cloud requires a subscription or credits beyond the free tier is not detailed in the public listing reviewed for this article.',
         ],
         items: [
           '**Base app:** $19.99 one-time purchase on the App Store and Google Play — no subscription required for the base purchase itself.',
           '**In-app plans:** Monarch ($4.99), Birdwing ($19.99), Blue Morpho ($29.99), each also listed as a yearly plan ($49.99, $169.99, $249.99) on the US App Store; exact inclusions not fully detailed publicly.',
-          '**Free/limited version:** A direct APK from the developer\'s [download page](https://www.layla-network.ai/download), with limited features and no purchase code mentioned — separate from the paid store listings.',
+          '**Free/limited version:** A direct APK from the developer\'s [download page](https://www.layla-network.ai/download), with limited features and no purchase code mentioned — separate from the paid store listings. On iPhone and iPad, the developer\'s free option is [Layla (Cloud)](https://apps.apple.com/us/app/layla-cloud/id6764344419), which runs on hosted models and needs an internet connection.',
           '**Layla Cloud:** A separate, free-to-download companion app for cloud-based character chat; its own cost structure beyond the free tier is not detailed in the public listing.',
         ],
       },
@@ -276,10 +276,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Customizable personalities.** Users can create or download AI characters with distinct personas rather than talking to one fixed assistant identity.',
           '**Group conversations.** Multiple characters can participate in the same conversation thread, per the app\'s listing.',
           '**100+ voices.** The app lists a large voice library for text-to-speech character responses.',
-          '**Live2D character animation.** Visual, animated character representations rather than a plain text interface.',
+          '**VRM 3D avatars.** The developer\'s site describes real-time 3D character rendering with expressions and lip-sync.',
           '**Local image generation.** A bundled Stable Diffusion 1.5 pipeline runs on-device for character or scene images, per the developer\'s technical blog posts.',
           '**Programmable agents (Python).** Advanced users can script agent-style behaviors using Python, per the app\'s own description.',
           '**No built-in content filter on local inference.** Because local generation runs entirely on the device\'s own hardware, the developer\'s own materials describe it as having no server-side content moderation layer for that mode — a deliberate design choice, and one that shifts responsibility for appropriate use onto the individual user rather than a hosted moderation system.',
+          '**Use-case modes.** The developer\'s site lists Personal assistant, Basic, Friend, Roleplay, Image generation, Cloud, and Expert setups; Cloud mode sends requests to a hosted provider.',
+          '**Character cards and lorebooks.** You can download community characters from the Character Hub or import Tavern PNG cards and SillyTavern lorebooks, per the developer\'s site.',
+          '**Own server and tools.** Version 7.x release notes list OpenAI-compatible server settings and an MCP Support mini-app; PromptQuorum has not tested these.',
         ],
         note: 'Feature availability, the size of the voice library, and specific model integrations have changed across app versions; confirm current feature availability in-app rather than assuming everything described in older marketing material still applies unchanged.',
       },
@@ -305,7 +308,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           {
             'Benefit': 'Companion and roleplay depth',
-            'What it means in real use': 'Persona characters, group chat, 100+ voices, and Live2D animation go beyond a plain chat interface.',
+            'What it means in real use': 'Persona characters, group chat, 100+ voices, and VRM 3D avatars go beyond a plain chat interface.',
             'Limitation / caveat': 'Readers who just want a straightforward assistant-style chat app may find PocketPal AI or Private LLM simpler to use.',
           },
           {
@@ -341,7 +344,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Users who want a companion/roleplay-style local AI, not a plain assistant.** If persona characters, group conversations, and voice output matter more than a minimal chat UI, Layla\'s feature set is built specifically for that use case.',
           '**Users who want local image generation alongside chat.** The bundled Stable Diffusion 1.5 pipeline lets a single app handle both text and image generation on-device.',
-          '**Users comfortable buying a paid app once rather than using a free tool.** $19.99 buys the base app outright on both major mobile platforms.',
+          '**Users comfortable buying a paid app once rather than using a free tool.** $19.99 buys the base app outright on both major mobile platforms. Purchases are per store and do not carry over between Android and iPhone.',
           '**Users who read privacy policies carefully and are comfortable with an opt-in cloud mode.** Layla\'s local-by-default design with an explicit warning before any data leaves the device may be an acceptable middle ground for readers who do not need a product with zero cloud capability whatsoever.',
         ],
       },
@@ -386,9 +389,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'App': '[Enclave AI](/power-local-llm/enclave-ai-review)',
-            'Platforms': 'See full review for current platform support',
-            'Price': 'See current listing',
-            'Local vs. cloud': 'See full review',
+            'Platforms': 'iPhone/iPad',
+            'Price': 'Free; optional Pro subscription',
+            'Local vs. cloud': 'On-device; optional cloud models with Pro',
             'Key difference': 'Apple-focused on-device assistant with Siri/Shortcuts integration',
           },
           {
@@ -403,7 +406,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Platforms': 'iOS/Mac (open source, GitHub: [guinmoon/LLMFarm](https://github.com/guinmoon/LLMFarm))',
             'Price': 'Free, open source',
             'Local vs. cloud': 'Fully local',
-            'Key difference': 'Was pulled from the App Store and TestFlight per its own GitHub README — verify current availability before relying on it',
+            'Key difference': 'Its GitHub README says the app is temporarily unavailable in TestFlight and the App Store — check before relying on it',
           },
           {
             'App': '[Maid](https://github.com/Mobile-Artificial-Intelligence/maid)',
@@ -414,7 +417,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'App': '[ChatterUI](https://github.com/Vali-98/ChatterUI)',
-            'Platforms': 'Android (build from source)',
+            'Platforms': 'Android (APK on GitHub)',
             'Price': 'Free, open source (AGPL-3.0)',
             'Local vs. cloud': 'Local via GGUF/llama.cpp, or connects to remote APIs if configured',
             'Key difference': 'Character Card v2 support for roleplay, fully open source, more technical setup',
@@ -428,13 +431,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'App': '[AnythingLLM Mobile](https://anythingllm.com/mobile)',
-            'Platforms': 'Android (iOS planned)',
+            'Platforms': 'Android',
             'Price': 'Free, open source',
             'Local vs. cloud': 'On-device via Cactus Compute, or pairs with a self-hosted server',
             'Key difference': 'Designed to pair with a self-hosted AnythingLLM workspace, not a standalone companion app',
           },
         ],
-        note: 'Platform, price, and feature details for third-party apps change frequently — verify current specifics on each app\'s own listing before deciding. LLM Farm\'s App Store availability in particular should be re-checked, since its own GitHub README described it as pulled from the App Store.',
+        note: 'Platform, price, and feature details for third-party apps change frequently — verify current specifics on each app\'s own listing before deciding. LLM Farm in particular should be re-checked, since its GitHub README says it is temporarily unavailable.',
       },
       faq: {
         id: 'faq',
@@ -442,7 +445,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'Is Layla free?',
-            a: 'Partly. The main Layla app is a $19.99 one-time purchase on both the App Store and Google Play, while the developer\'s [download page](https://www.layla-network.ai/download) offers a free, feature-limited version as a direct Android APK. The official pages mention no purchase code or license key, so treat sites promising a free "purchase code" with caution. The US App Store also lists in-app plans (Monarch, Birdwing, Blue Morpho) with monthly and yearly prices. Layla Cloud, a separate app, is free to download on the App Store.',
+            a: 'Partly. The main Layla app is a $19.99 one-time purchase on both the App Store and Google Play, while the developer\'s [download page](https://www.layla-network.ai/download) offers a free, feature-limited version as a direct Android APK. The official pages mention no purchase code or license key, so treat sites promising a free "purchase code" with caution. The US App Store also lists in-app plans (Monarch, Birdwing, Blue Morpho) with monthly and yearly prices. Layla Cloud, a separate app, is free to download on the App Store. On iPhone and iPad, the developer\'s free option is [Layla (Cloud)](https://apps.apple.com/us/app/layla-cloud/id6764344419), which runs on hosted models and needs an internet connection.',
           },
           {
             q: 'Does Layla run completely offline, with no cloud component at all?',
@@ -470,7 +473,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Can Layla connect to a PC or server?',
-            a: 'Yes, through the developer\'s open-source [Layla-Server](https://github.com/l3utterfly/Layla-Server), an Apache-2.0 wrapper around llama-server (or any OpenAI-compatible server) that proxies requests over WebRTC so the Layla app can reach your PC from anywhere. A developer blog post also describes running Layla on Windows via BlueStacks and pointing it at LM Studio through an OpenAI-compatible API. Layla Cloud is a different thing: it is the developer\'s hosted mode, not your own server.',
+            a: 'Yes, through the developer\'s open-source [Layla-Server](https://github.com/l3utterfly/Layla-Server), an Apache-2.0 wrapper around llama-server (or any OpenAI-compatible server) that proxies requests over WebRTC so the Layla app can reach your PC from anywhere. A developer blog post also describes running Layla on Windows via BlueStacks and pointing it at LM Studio through an OpenAI-compatible API. Layla Cloud is a different thing: it is the developer\'s hosted mode, not your own server. Release notes for version 7.x also list settings for OpenAI-compatible servers and an MCP Support mini-app; PromptQuorum has not tested these.',
           },
           {
             q: 'Is Layla open source?',
@@ -482,7 +485,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Is Layla reliable? Do users report problems?',
-            a: 'Layla holds a 3.8/5 rating from 33 ratings on the App Store at review time. Some public App Store reviewers report crashes and unreliable offline features, particularly around custom model import on iOS. This review has not independently verified current app stability — treat these as user-reported observations, and test the app within your platform\'s refund window before relying on it.',
+            a: 'Layla holds 4.0/5 from 41 ratings on the US App Store and 3.9/5 from 643 reviews on Google Play. Some public App Store reviewers report crashes and unreliable offline features, particularly around custom model import on iOS. This review has not verified current stability — treat these as user-reported observations. The developer\'s terms rule out refunds, so try a free version first.',
           },
           {
             q: 'Is the "Layla" AI companion app the same company as the "Layla" AI travel planner acquired by Expedia?',
@@ -492,13 +495,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'How does Layla compare to PocketPal AI or Private LLM?',
             a: 'Layla is a $19.99 paid, closed-source, companion/roleplay-focused app with an optional opt-in cloud mode, available on both Android and iOS. PocketPal AI is free, open source, and has no built-in cloud chat feature at all. Private LLM is a $4.99 paid, closed-source, Apple-only, assistant-style app with a larger curated model library and no cloud fallback per its App Store privacy label. Choose Layla for companion/roleplay depth across both mobile platforms; choose PocketPal AI for a free, fully local, open-source option; choose Private LLM for a polished Apple-only assistant experience.',
           },
+          {
+            q: 'How does Layla work?',
+            a: 'You install the app, let it download a language model (about 4 GB, per the store listing), pick a use-case mode and a character, and then chat. Per the [developer](https://www.layla-network.ai), chatting runs on the phone without a connection once a model is downloaded. Downloading models and using Layla Cloud need the internet.',
+          },
         ],
       },
       verdict: {
         id: 'verdict',
         title: 'Verdict',
         content:
-          'Layla is a genuinely distinctive entry in the mobile local-AI category: it leans into companion and roleplay features — personas, group chat, 100+ voices, and local image generation — that plainer chat apps like PocketPal AI or Private LLM do not attempt, and its $19.99 one-time price covers both Android and iOS from a single purchase. The privacy story is more nuanced than a simple "fully offline" claim: the developer\'s own policy describes a local-by-default core with an explicit warning before any data transmission, but the app also ships an optional Layla Cloud mode that does collect anonymized conversation data once a user turns it on — a meaningfully different design from an app with no cloud path built in at all. Combined with a closed-source client, three in-app purchase tiers whose exact contents are not fully public, and user reports of reliability issues with offline and custom-model features on iOS, Layla suits readers who specifically want its persona/roleplay feature set and are comfortable with that privacy trade-off. Readers who want the strongest available local-only guarantee, full source-code transparency, or the lowest cost should start with [PocketPal AI](/power-local-llm/pocketpal-ai-review) instead.',
+          'Layla is a genuinely distinctive entry in the mobile local-AI category: it leans into companion and roleplay features — personas, group chat, 100+ voices, and local image generation — that plainer chat apps like PocketPal AI or Private LLM do not attempt, and its $19.99 one-time price applies per store (an Android purchase is tied to your Google account, an iPhone purchase to your Apple ID). The privacy story is more nuanced than a simple "fully offline" claim: the developer\'s own policy describes a local-by-default core with an explicit warning before any data transmission, but the app also ships an optional Layla Cloud mode that does collect anonymized conversation data once a user turns it on — a meaningfully different design from an app with no cloud path built in at all. Combined with a closed-source client, three in-app purchase tiers whose exact contents are not fully public, and user reports of reliability issues with offline and custom-model features on iOS, Layla suits readers who specifically want its persona/roleplay feature set and are comfortable with that privacy trade-off. Readers who want the strongest available local-only guarantee, full source-code transparency, or the lowest cost should start with [PocketPal AI](/power-local-llm/pocketpal-ai-review) instead.',
       },
       sources: {
         id: 'sources',
@@ -508,6 +515,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Layla on Google Play](https://play.google.com/store/apps/details?id=com.layla) — Android availability and pricing.',
           '[Layla official site](https://www.layla-network.ai) and [download page](https://www.layla-network.ai/download) — product overview, free APK, restore-purchase notes, and RAM guidance.',
           '[Layla privacy policy](https://blog.layla-network.ai/privacy) — local-vs-cloud data handling, Layla Cloud scope, and data collection disclosures.',
+          '[Layla terms and conditions](https://www.layla-network.ai/terms-and-conditions) — refund policy, fair-use rules for Layla Cloud, and the entertainment-use disclaimer.',
           '[Layla (Cloud) on the App Store](https://apps.apple.com/gb/app/layla-cloud/id6764344419) — the separate optional cloud-mode app listing.',
           '[l3utterfly on GitHub](https://github.com/l3utterfly) and [l3utterfly on Hugging Face](https://huggingface.co/l3utterfly) — Layla-branded model releases and related infrastructure projects ([Layla-Server](https://github.com/l3utterfly/Layla-Server), [Layla SDK](https://github.com/l3utterfly/layla-sdk)).',
         ],
@@ -534,7 +542,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       url: 'https://www.promptquorum.com/power-local-llm/layla-review',
       inLanguage: 'en',
       datePublished: '2026-09-06',
-      dateModified: '2026-10-30',
+      dateModified: '2026-12-13',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       educationalLevel: 'Intermediate',
@@ -562,7 +570,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   de: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-06',
-    dateModified: '2026-10-30',
+    dateModified: '2026-12-13',
     next_refresh_due: '2027-04-30',
     designSkin: 'hub',
     theme: 'Mobile & Edge LLMs',
@@ -570,11 +578,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'Layla-Rezension: KI-Begleiter-App für Android und iOS auf dem Gerät',
     seoTitle: 'Layla AI Rezension: Lokale App, Cloud, Server & Preise',
     intro:
-      'Layla, entwickelt von [Layla Network Pty Ltd](https://www.layla-network.ai) — einem in Australien registrierten Unternehmen, das auf GitHub auch mit dem Entwickler [l3utterfly](https://github.com/l3utterfly) verknüpft ist, der die "Layla"-Familie feinabgestimmter Open-Weight-Modelle veröffentlicht —, ist eine kostenpflichtige App für Android und iOS, die auf einem lokal auf dem Smartphone laufenden persönlichen KI-Begleiter aufbaut, mit Persona-, Rollenspiel- und Charakterfunktionen, die über einen einfachen Chat hinausgehen. Sie kostet [19,99 $ als einmaligen App-Kauf](https://apps.apple.com/us/app/layla/id6456886656) sowohl im App Store als auch bei Google Play; zusätzlich zeigt der App-Store-Eintrag drei benannte In-App-Kauf-Stufen. Laylas Kern-Chat ist so ausgelegt, dass er vollständig auf dem Gerät über GGUF-Modelle mit llama.cpp läuft, doch die App bietet zusätzlich einen optionalen, separat zustimmungspflichtigen Cloud-Modus namens Layla Cloud, der nicht standardmäßig aktiv ist — diese Rezension zeigt genau, was tatsächlich lokal läuft, was nicht, was die App wirklich kostet und für wen sie geeignet ist, basierend auf der eigenen Datenschutzrichtlinie des Entwicklers, den App-Store-Einträgen und öffentlicher Dokumentation statt auf eigenständigen praktischen Tests.',
+      'Layla, entwickelt von [Layla Network Pty Ltd](https://www.layla-network.ai) — einem in Australien registrierten Unternehmen, das auf GitHub auch mit dem Entwickler [l3utterfly](https://github.com/l3utterfly) verknüpft ist, der die "Layla"-Familie feinabgestimmter Open-Weight-Modelle veröffentlicht —, ist eine kostenpflichtige App für Android und iOS, die auf einem lokal auf dem Smartphone laufenden persönlichen KI-Begleiter aufbaut, mit Persona-, Rollenspiel- und Charakterfunktionen, die über einen einfachen Chat hinausgehen. Sie kostet [22,99 € (App Store; Google Play: 21,99 €) als einmaligen App-Kauf](https://apps.apple.com/us/app/layla/id6456886656) sowohl im App Store als auch bei Google Play; zusätzlich zeigt der App-Store-Eintrag drei benannte In-App-Kauf-Stufen. Laylas Kern-Chat ist so ausgelegt, dass er vollständig auf dem Gerät über GGUF-Modelle mit llama.cpp läuft, doch die App bietet zusätzlich einen optionalen, separat zustimmungspflichtigen Cloud-Modus namens Layla Cloud, der nicht standardmäßig aktiv ist — diese Rezension zeigt genau, was tatsächlich lokal läuft, was nicht, was die App wirklich kostet und für wen sie geeignet ist, basierend auf der eigenen Datenschutzrichtlinie des Entwicklers, den App-Store-Einträgen und öffentlicher Dokumentation statt auf eigenständigen praktischen Tests.',
     metaDescription:
-      'Layla-AI-Rezension: 19,99 $ Offline-KI-Begleiter für Android und iPhone. Was lokal läuft, was Layla Cloud und Server tun, Pläne, Gratis-APK, Datenschutz.',
+      'Layla-AI-Rezension: ab 21,99 € Offline-KI-Begleiter für Android und iPhone. Was lokal läuft, was Layla Cloud und Server tun, Pläne, APK, Datenschutz.',
     twitterDescription:
-      'Layla-AI-Rezension: eine lokale KI-Begleiter-App für 19,99 $ (Android und iOS) mit Rollenspiel- und Persona-Funktionen. Was auf dem Gerät läuft, was Layla Cloud sammelt, die kostenlose APK und der Vergleich mit PocketPal AI und Private LLM.',
+      'Layla-AI-Rezension: eine lokale KI-Begleiter-App ab 21,99 € (Android und iOS) mit Rollenspiel- und Persona-Funktionen. Was auf dem Gerät läuft, was Layla Cloud sammelt, die kostenlose APK und der Vergleich mit PocketPal AI und Private LLM.',
     audience:
       'Android- und iOS-Nutzer, die eine kostenpflichtige KI-Begleiter-/Rollenspiel-App auf dem Gerät in Betracht ziehen und genau wissen müssen, was lokal bleibt und was ein optionaler Cloud-Modus sammelt, plus genaue Preise und Zuverlässigkeitshinweise aus öffentlichen App-Store-Bewertungen.',
     readTime: '11 Min. Lesezeit',
@@ -590,6 +598,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'layla ai preise',
       'lokale ki begleiter app',
       'layla vs pocketpal ai',
+      'layla ai erfahrungen',
+      'layla app',
       'layla cloud',
       'layla server',
       'ist layla ai sicher',
@@ -598,20 +608,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: ['Llama2 7B Layla', 'OpenLLaMA 3B v2 Layla', 'Stable Diffusion 1.5'],
     current_hardware_mentioned: ['Android', 'iPhone', 'iPad'],
     leadAnswerBlock:
-      '**Layla ist eine App mit einmaligem Kaufpreis von 19,99 $ für Android und iOS, entwickelt von [Layla Network Pty Ltd](https://www.layla-network.ai), die Sprachmodelle im GGUF-Format auf dem Gerät ausführt, für einen persona-basierten KI-Begleiter mit Rollenspiel-Charakteren, Stimmen und Bildgenerierung.** Laut der eigenen [Datenschutzrichtlinie](https://blog.layla-network.ai/privacy) des Entwicklers ist die Kernfunktion der App darauf ausgelegt, offline zu laufen, und die App zeigt eine Warnung, bevor Daten das Gerät verlassen — Layla bietet aber zusätzlich einen optionalen, separat aktivierten Cloud-Modus namens Layla Cloud, was ein anderes Design ist als bei einer App ohne jegliche Cloud-Komponente wie [PocketPal AI](/de/power-local-llm/pocketpal-ai-review). Leser, die die stärkstmögliche Garantie wollen — ein Produkt, das gar keinen Cloud-Modus zum Aktivieren anbietet —, sollten diesen Unterschied vor dem Kauf sorgfältig abwägen.',
+      '**Layla ist eine App mit einmaligem Kaufpreis von 22,99 € (App Store; Google Play: 21,99 €) für Android und iOS, entwickelt von [Layla Network Pty Ltd](https://www.layla-network.ai), die Sprachmodelle im GGUF-Format auf dem Gerät ausführt, für einen persona-basierten KI-Begleiter mit Rollenspiel-Charakteren, Stimmen und Bildgenerierung.** Laut der eigenen [Datenschutzrichtlinie](https://blog.layla-network.ai/privacy) des Entwicklers ist die Kernfunktion der App darauf ausgelegt, offline zu laufen, und die App zeigt eine Warnung, bevor Daten das Gerät verlassen — Layla bietet aber zusätzlich einen optionalen, separat aktivierten Cloud-Modus namens Layla Cloud, was ein anderes Design ist als bei einer App ohne jegliche Cloud-Komponente wie [PocketPal AI](/de/power-local-llm/pocketpal-ai-review). Leser, die die stärkstmögliche Garantie wollen — ein Produkt, das gar keinen Cloud-Modus zum Aktivieren anbietet —, sollten diesen Unterschied vor dem Kauf sorgfältig abwägen.',
     quickAnswerTop: {
       de: {
         question: 'Ist Layla eine vollständig offline laufende, rein lokale KI-App?',
         answer:
           'Größtenteils, aber nicht vollständig. Laylas Kern-Chat- und Charakterfunktionen sind so ausgelegt, dass sie über GGUF-Modelle auf dem Gerät laufen, und die Datenschutzrichtlinie besagt, dass die App warnt, bevor Daten das Smartphone verlassen. Layla bietet jedoch zusätzlich einen optionalen, separat installierten oder aktivierten Cloud-Modus namens Layla Cloud, der bei Aktivierung anonymisierte Gesprächsdaten sammelt — Layla ist also keine rein lokale App im Sinne mancher Wettbewerber.',
         bullets: [
-          'Einmaliger Kauf für 19,99 $ im [App Store](https://apps.apple.com/us/app/layla/id6456886656) und bei [Google Play](https://play.google.com/store/apps/details?id=com.layla) — plus drei benannte In-App-Kauf-Stufen.',
+          'Einmaliger Kauf für 22,99 € (App Store; Google Play: 21,99 €) im [App Store](https://apps.apple.com/us/app/layla/id6456886656) und bei [Google Play](https://play.google.com/store/apps/details?id=com.layla) — plus drei benannte In-App-Kauf-Stufen.',
           'Der Kern-Chat läuft über GGUF-Modelle mit llama.cpp auf dem Gerät; laut Datenschutzrichtlinie des Entwicklers warnt die App, bevor Daten das Gerät verlassen.',
           'Layla Cloud ist ein separater, optionaler Opt-in-Modus, der bei Aktivierung anonymisierte Gesprächsdaten sammelt — er ist standardmäßig deaktiviert.',
           'Rollenspiel-fokussiert: Persona-Charaktere, Gruppenunterhaltungen, über 100 TTS-Stimmen und lokale Stable-Diffusion-1.5-Bildgenerierung, laut App-Store-Einträgen.',
-          'Die App-Store-Bewertung liegt zum Testzeitpunkt bei 3,8/5 aus 33 Bewertungen; manche Rezensenten berichten von unzuverlässigen Offline-Funktionen — dies ist nutzergemeldet und wurde von PromptQuorum nicht unabhängig überprüft.',
+          'US-App-Store: 4,0/5 aus 41 Bewertungen, Google Play: 3,9/5 aus 643 Rezensionen; manche berichten von unzuverlässigen Offline-Funktionen — nutzergemeldet, nicht von PromptQuorum überprüft.',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -642,7 +652,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         snippetBlocks: [
           {
             type: 'one-sentence',
-            text: 'Layla ist eine App von Layla Network Pty Ltd mit einmaligem Kaufpreis von 19,99 $ für Android und iOS, die Sprachmodelle im GGUF-Format auf dem Gerät für einen persona-basierten KI-Begleiter ausführt und separat einen optionalen Opt-in-Cloud-Modus namens Layla Cloud anbietet.',
+            text: 'Layla ist eine App von Layla Network Pty Ltd mit einmaligem Kaufpreis von 22,99 € (App Store; Google Play: 21,99 €) für Android und iOS, die Sprachmodelle im GGUF-Format auf dem Gerät für einen persona-basierten KI-Begleiter ausführt und separat einen optionalen Opt-in-Cloud-Modus namens Layla Cloud anbietet.',
           },
           {
             type: 'plain-terms',
@@ -650,13 +660,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          'Preis: [19,99 $ einmaliger Kauf](https://apps.apple.com/us/app/layla/id6456886656) im App Store und bei Google Play, plus drei benannte In-App-Pläne (jeweils auch mit Jahrespreis gelistet), deren genauer Inhalt im öffentlichen Eintrag nicht vollständig aufgeschlüsselt ist; die Website des Entwicklers bietet zudem eine kostenlose APK mit eingeschränktem Funktionsumfang an.',
-          'Version: 7.6.0 ist die aktuelle Version im App Store und bei Google Play, wo das letzte Update mit dem 19. Oktober 2026 angegeben ist.',
+          'Preis: [22,99 € (App Store; Google Play: 21,99 €) einmaliger Kauf](https://apps.apple.com/us/app/layla/id6456886656) im App Store und bei Google Play, plus drei benannte In-App-Pläne (jeweils auch mit Jahrespreis gelistet), deren genauer Inhalt im öffentlichen Eintrag nicht vollständig aufgeschlüsselt ist; die Website des Entwicklers bietet zudem eine kostenlose APK mit eingeschränktem Funktionsumfang an.',
+          'Version: 7.8.1 im App Store und 7.8.2 bei Google Play; als letztes Update nennt Google Play den 29. November 2026.',
           'Entwickler: [Layla Network Pty Ltd](https://www.layla-network.ai), ein in Australien registriertes Unternehmen; die Layla-Marken-Feinabstimmungsmodelle auf Hugging Face werden unter dem GitHub-Konto [l3utterfly](https://github.com/l3utterfly) veröffentlicht.',
           'Der Kern-Chat läuft über GGUF-Modelle mit llama.cpp auf dem Gerät; die App unterstützt laut den technischen Blogbeiträgen des Entwicklers zusätzlich LiteRT-LM- und PTE-Modell-Backends (ExecuTorch) sowie lokale Stable-Diffusion-1.5-Bildgenerierung.',
           'Datenschutz: Laut der [Datenschutzrichtlinie](https://blog.layla-network.ai/privacy) des Entwicklers ist die Kernfunktion darauf ausgelegt, offline zu laufen, und die App warnt, bevor Daten das Gerät verlassen — mit Ausnahme des separaten, optionalen Layla-Cloud-Modus, der standardmäßig deaktiviert ist.',
-          'Begleiter- und Rollenspiel-Fokus: individuell anpassbare Personas, Gruppenunterhaltungen, über 100 Stimmen und Live2D-Charakteranimation heben die App von schlichteren Chat-Apps in dieser Kategorie ab.',
-          'App-Store-Bewertung: 3,8/5 aus 33 Bewertungen zum Testzeitpunkt; manche Rezensenten berichten von Abstürzen und unzuverlässigem Offline-Verhalten — ein nutzergemeldetes Anliegen, das diese Rezension nicht unabhängig überprüft hat.',
+          'Begleiter- und Rollenspiel-Fokus: individuell anpassbare Personas, Gruppenunterhaltungen, über 100 Stimmen und VRM-3D-Avatare heben die App von schlichteren Chat-Apps in dieser Kategorie ab.',
+          'Bewertungen: 4,0/5 aus 41 Bewertungen im US-App-Store und 3,9/5 aus 643 Rezensionen bei Google Play (über 10.000 Downloads); manche berichten von Abstürzen und unzuverlässigem Offline-Verhalten — nutzergemeldet und nicht unabhängig überprüft.',
         ],
         callouts: [
           {
@@ -665,7 +675,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             type: 'note',
-            text: 'Diese Rezension basiert auf Laylas öffentlicher Datenschutzrichtlinie, den App-Store- und Google-Play-Einträgen, der eigenen Website und den technischen Blogbeiträgen des Entwicklers sowie öffentlich einsehbaren Nutzerbewertungen, erneut geprüft anhand von Version 7.6.0. PromptQuorum hat für diese Rezension keine eigenständigen praktischen Tests oder Benchmarks von Layla durchgeführt.',
+            text: 'Diese Rezension basiert auf Laylas öffentlicher Datenschutzrichtlinie, den App-Store- und Google-Play-Einträgen, der eigenen Website und den technischen Blogbeiträgen des Entwicklers sowie öffentlich einsehbaren Nutzerbewertungen, erneut geprüft anhand von Version 7.8. PromptQuorum hat für diese Rezension keine eigenständigen praktischen Tests oder Benchmarks von Layla durchgeführt.',
           },
         ],
       },
@@ -687,7 +697,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           'Herausgeber: [Layla Network Pty Ltd](https://www.layla-network.ai), registriert in Southport, Queensland, Australien.',
-          'Öffentlicher Start: um August 2023, laut Drittanbieter-App-Verzeichnissen.',
+          'Öffentlicher Start: August 2023 (der App Store nennt den 9. August 2023 als Erstveröffentlichung).',
           'Modellentwicklung: Layla-Marken-Open-Weight-Feinabstimmungen, veröffentlicht auf Hugging Face unter dem GitHub-Konto [l3utterfly](https://github.com/l3utterfly).',
           'Verwandte Projekte: [Layla-Server](https://github.com/l3utterfly/Layla-Server) (Verbindung der App mit einem selbst gehosteten PC-Backend über WebRTC) und [Layla SDK](https://github.com/l3utterfly/layla-sdk) (Mini-Apps innerhalb von Layla erstellen), beide unter Apache-2.0 lizenziert.',
           'Der Quellcode der Client-App ist nicht öffentlich — anders als bei PocketPal AI oder Maid ist Laylas App selbst Closed Source, auch wenn einige der zugrunde liegenden Modelle Open Weight sind.',
@@ -702,7 +712,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         numberedItems: [
           {
             title: 'App kaufen und installieren',
-            whyItMatters: 'Laden Sie Layla aus dem [App Store](https://apps.apple.com/us/app/layla/id6456886656) (19,99 $) oder bei [Google Play](https://play.google.com/store/apps/details?id=com.layla) (19,99 $) herunter. Auf der [Download-Seite](https://www.layla-network.ai/download) des Entwicklers gibt es zudem eine direkte APK für Android, die eine kostenlose Version mit eingeschränktem Funktionsumfang enthält; welche Funktionen eingeschränkt sind, wird dort nicht aufgeführt. Laden Sie die APK nur von der eigenen Website des Entwicklers herunter — die Seite warnt, dass modifizierte APKs von Drittanbietern Malware enthalten können und keine Updates erhalten.',
+            whyItMatters: 'Laden Sie Layla aus dem [App Store](https://apps.apple.com/us/app/layla/id6456886656) (22,99 €) oder bei [Google Play](https://play.google.com/store/apps/details?id=com.layla) (21,99 €) herunter. Auf der [Download-Seite](https://www.layla-network.ai/download) des Entwicklers gibt es zudem eine direkte APK für Android, die eine kostenlose Version mit eingeschränktem Funktionsumfang enthält; welche Funktionen eingeschränkt sind, wird dort nicht aufgeführt. Laden Sie die APK nur von der eigenen Website des Entwicklers herunter — die Seite warnt, dass modifizierte APKs von Drittanbietern Malware enthalten können und keine Updates erhalten.',
           },
           {
             title: 'App das Standardmodell herunterladen lassen',
@@ -721,7 +731,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             whyItMatters: 'Lokaler Chat und Bildgenerierung benötigen nach dem Herunterladen eines Modells keine Netzwerkverbindung. Layla Cloud ist ein separater, optionaler Modus, den Sie ausdrücklich installieren oder aktivieren müssen — er ist nicht Teil der oben beschriebenen standardmäßigen lokalen Erfahrung.',
           },
         ],
-        note: 'Manche App-Store- und Google-Play-Rezensenten berichten, dass das Laden von Offline-Modellen und der Import eigener Modelle in früheren Versionen unzuverlässig waren, insbesondere unter iOS. Diese Rezension hat die aktuelle Stabilität nicht unabhängig überprüft — testen Sie die Ersteinrichtung innerhalb des Rückgabefensters der jeweiligen Plattform, bevor Sie sich auf die App verlassen.',
+        note: 'Manche App-Store- und Google-Play-Rezensenten berichten, dass das Laden von Offline-Modellen und der Import eigener Modelle in früheren Versionen unzuverlässig waren, insbesondere unter iOS. Diese Rezension hat die aktuelle Stabilität nicht unabhängig überprüft — laut den [Nutzungsbedingungen](https://www.layla-network.ai/terms-and-conditions) des Entwicklers gibt es keine Erstattungen für App-Käufe oder In-App-Abos (Store-Regeln gelten separat), probieren Sie daher zuerst eine kostenlose Version aus.',
       },
       modelsSupported: {
         id: 'models-supported',
@@ -770,7 +780,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'Plattform': 'Android',
-            'Verfügbarkeit': 'Verfügbar bei [Google Play](https://play.google.com/store/apps/details?id=com.layla)',
+            'Verfügbarkeit': 'Verfügbar bei [Google Play](https://play.google.com/store/apps/details?id=com.layla). Erfordert Android 9 oder neuer.',
             'Hinweise': 'Die [Download-Seite](https://www.layla-network.ai/download) des Entwicklers bietet zudem eine direkte APK von den eigenen Servern an, die eine kostenlose Version mit eingeschränktem Funktionsumfang enthält.',
           },
           {
@@ -784,14 +794,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'pricing',
         title: 'Was kostet Layla?',
         content: [
-          '**Layla kostet 19,99 $ als einmaligen Kauf sowohl im [Apple App Store](https://apps.apple.com/us/app/layla/id6456886656) als auch bei [Google Play](https://play.google.com/store/apps/details?id=com.layla).** Zusätzlich zu diesem Basiskauf zeigt der US-App-Store-Eintrag drei benannte In-App-Pläne — Monarch (4,99 $), Birdwing (19,99 $) und Blue Morpho (29,99 $) —, die jeweils auch als Jahresplan gelistet sind (Monarch 49,99 $, Birdwing 169,99 $, Blue Morpho 249,99 $). Die Jahresplan-Einträge deuten auf wiederkehrende Abrechnung hin; prüfen Sie daher auf dem Kaufbildschirm, ob sich ein Plan verlängert. Der öffentliche Eintrag schlüsselt nicht auf, was jeder Plan freischaltet (zum Beispiel Cloud-Nutzungsguthaben, Premium-Charaktere oder zusätzliche Stimmen); bestätigen Sie das vor dem Kauf in der App.',
-          'Die [Download-Seite](https://www.layla-network.ai/download) und die FAQ der Website beschreiben eine kostenlose Version mit eingeschränktem Funktionsumfang, die als direkte APK für Android erhältlich und von den kostenpflichtigen Store-Einträgen getrennt ist. Ein Kaufcode oder Lizenzschlüssel dafür wird nicht genannt, und es wird nicht aufgeführt, welche Funktionen eingeschränkt sind. Layla Network gibt an, dass die Vollversion der App ein einmaliger Kauf und kein Abonnement ist.',
+          '**Layla kostet 22,99 € (App Store; Google Play: 21,99 €) als einmaligen Kauf sowohl im [Apple App Store](https://apps.apple.com/us/app/layla/id6456886656) als auch bei [Google Play](https://play.google.com/store/apps/details?id=com.layla).** Zusätzlich zu diesem Basiskauf zeigt der deutsche App-Store-Eintrag drei benannte In-App-Pläne — Monarch (5,99 €), Birdwing (22,99 €) und Blue Morpho (34,99 €) —, die jeweils auch als Jahresplan gelistet sind (Monarch 59,99 €, Birdwing 199,99 €, Blue Morpho 299,99 €). Die Jahresplan-Einträge deuten auf wiederkehrende Abrechnung hin; prüfen Sie daher auf dem Kaufbildschirm, ob sich ein Plan verlängert. Der öffentliche Eintrag schlüsselt nicht auf, was jeder Plan freischaltet (zum Beispiel Cloud-Nutzungsguthaben, Premium-Charaktere oder zusätzliche Stimmen); bestätigen Sie das vor dem Kauf in der App. Store-Preise, Stand 13. Dezember 2026.',
+          'Die [Download-Seite](https://www.layla-network.ai/download) und die FAQ der Website beschreiben eine kostenlose Version mit eingeschränktem Funktionsumfang, die als direkte APK für Android erhältlich und von den kostenpflichtigen Store-Einträgen getrennt ist. Ein Kaufcode oder Lizenzschlüssel dafür wird nicht genannt, und es wird nicht aufgeführt, welche Funktionen eingeschränkt sind. Layla Network gibt an, dass die Vollversion der App ein einmaliger Kauf und kein Abonnement ist. Auf iPhone und iPad ist die kostenlose Option des Entwicklers [Layla (Cloud)](https://apps.apple.com/us/app/layla-cloud/id6764344419); sie nutzt gehostete Modelle und braucht eine Internetverbindung. Laut den [Nutzungsbedingungen](https://www.layla-network.ai/terms-and-conditions) erstattet Layla weder App-Käufe noch In-App-Abos; die Erstattungsregeln der Stores gelten separat.',
           'Layla Cloud, der separate optionale Cloud-Chat-Modus, wird als eigene App im App Store kostenlos zum Download angeboten, ohne dass In-App-Käufe angezeigt werden; ob die fortlaufende Nutzung von Layla Cloud über die kostenlose Stufe hinaus ein Abonnement oder Guthaben erfordert, ist im für diesen Artikel geprüften öffentlichen Eintrag nicht aufgeschlüsselt.',
         ],
         items: [
-          '**Basis-App:** 19,99 $ einmaliger Kauf im App Store und bei Google Play — für den Basiskauf selbst ist kein Abonnement erforderlich.',
-          '**In-App-Pläne:** Monarch (4,99 $), Birdwing (19,99 $), Blue Morpho (29,99 $), jeweils auch als Jahresplan gelistet (49,99 $, 169,99 $, 249,99 $) im US-App-Store; genauer Inhalt öffentlich nicht vollständig aufgeschlüsselt.',
-          '**Kostenlose/eingeschränkte Version:** Direkte APK von der [Download-Seite](https://www.layla-network.ai/download) des Entwicklers, mit eingeschränktem Funktionsumfang und ohne erwähnten Kaufcode — getrennt von den kostenpflichtigen Store-Einträgen.',
+          '**Basis-App:** 22,99 € (App Store; Google Play: 21,99 €) einmaliger Kauf im App Store und bei Google Play — für den Basiskauf selbst ist kein Abonnement erforderlich.',
+          '**In-App-Pläne:** Monarch (5,99 €), Birdwing (22,99 €), Blue Morpho (34,99 €), jeweils auch als Jahresplan gelistet (59,99 €, 199,99 €, 299,99 €) im deutschen App Store; genauer Inhalt öffentlich nicht vollständig aufgeschlüsselt.',
+          '**Kostenlose/eingeschränkte Version:** Direkte APK von der [Download-Seite](https://www.layla-network.ai/download) des Entwicklers, mit eingeschränktem Funktionsumfang und ohne erwähnten Kaufcode — getrennt von den kostenpflichtigen Store-Einträgen. Auf iPhone und iPad ist die kostenlose Option des Entwicklers [Layla (Cloud)](https://apps.apple.com/us/app/layla-cloud/id6764344419); sie nutzt gehostete Modelle und braucht eine Internetverbindung.',
           '**Layla Cloud:** Eine separate, kostenlos herunterladbare Begleit-App für Cloud-basierten Charakter-Chat; die eigene Kostenstruktur über die kostenlose Stufe hinaus ist im öffentlichen Eintrag nicht aufgeschlüsselt.',
         ],
       },
@@ -828,10 +838,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Individuell anpassbare Persönlichkeiten.** Nutzer können KI-Charaktere mit eigenen Persönlichkeiten erstellen oder herunterladen, statt mit einer einzigen festen Assistenten-Identität zu sprechen.',
           '**Gruppenunterhaltungen.** Laut Eintrag der App können mehrere Charaktere im selben Gesprächsverlauf mitwirken.',
           '**Über 100 Stimmen.** Die App listet eine große Stimmbibliothek für Text-zu-Sprache-Charakterantworten.',
-          '**Live2D-Charakteranimation.** Visuelle, animierte Charakterdarstellungen statt einer reinen Textoberfläche.',
+          '**VRM-3D-Avatare.** Die Website des Entwicklers beschreibt 3D-Charakterdarstellung in Echtzeit mit Mimik und Lippensynchronität.',
           '**Lokale Bildgenerierung.** Eine integrierte Stable-Diffusion-1.5-Pipeline läuft laut den technischen Blogbeiträgen des Entwicklers auf dem Gerät für Charakter- oder Szenenbilder.',
           '**Programmierbare Agenten (Python).** Fortgeschrittene Nutzer können laut eigener Beschreibung der App agentenartiges Verhalten mit Python skripten.',
           '**Kein integrierter Inhaltsfilter bei lokaler Inferenz.** Da die lokale Generierung vollständig auf der eigenen Hardware des Geräts läuft, beschreibt der Entwickler dies in eigenen Materialien als eine Konfiguration ohne serverseitige Moderationsschicht für diesen Modus — eine bewusste Designentscheidung, die die Verantwortung für angemessene Nutzung eher dem einzelnen Nutzer als einem gehosteten Moderationssystem überträgt.',
+          '**Nutzungsmodi.** Die Website des Entwicklers nennt die Einrichtungen Personal Assistant, Basic, Friend, Roleplay, Image Generation, Cloud und Expert; der Cloud-Modus sendet Anfragen an einen gehosteten Anbieter.',
+          '**Charakterkarten und Lorebooks.** Laut Entwickler lassen sich Community-Charaktere aus dem Character Hub laden oder Tavern-PNG-Karten und SillyTavern-Lorebooks importieren.',
+          '**Eigener Server und Werkzeuge.** Die Versionshinweise zu 7.x nennen Einstellungen für OpenAI-kompatible Server und eine Mini-App „MCP Support“; PromptQuorum hat diese nicht getestet.',
         ],
         note: 'Funktionsumfang, Größe der Stimmbibliothek und bestimmte Modellintegrationen haben sich über App-Versionen hinweg geändert; bestätigen Sie die aktuelle Funktionsverfügbarkeit in der App, statt anzunehmen, dass alles in älterem Marketingmaterial Beschriebene unverändert gilt.',
       },
@@ -857,7 +870,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           {
             'Vorteil': 'Begleiter- und Rollenspiel-Tiefe',
-            'Bedeutung in der Praxis': 'Persona-Charaktere, Gruppenchat, über 100 Stimmen und Live2D-Animation gehen über eine reine Chat-Oberfläche hinaus.',
+            'Bedeutung in der Praxis': 'Persona-Charaktere, Gruppenchat, über 100 Stimmen und VRM-3D-Avatare gehen über eine reine Chat-Oberfläche hinaus.',
             'Einschränkung / Hinweis': 'Leser, die einfach einen unkomplizierten Assistenten-Chat wollen, finden PocketPal AI oder Private LLM möglicherweise einfacher zu bedienen.',
           },
           {
@@ -876,7 +889,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Einschränkung / Hinweis': 'Der Quellcode der Client-App selbst ist nicht öffentlich, sodass das Verhalten nicht unabhängig geprüft werden kann wie bei PocketPal AI oder Maid.',
           },
           {
-            'Vorteil': 'Einmaliger Kauf für 19,99 $',
+            'Vorteil': 'Einmaliger Kauf ab 21,99 €',
             'Bedeutung in der Praxis': 'Für die Basis-App ist auf keiner der beiden Stores ein Abonnement erforderlich.',
             'Einschränkung / Hinweis': 'Es gibt drei zusätzliche benannte In-App-Pläne (jeweils auch mit Jahrespreis), deren genauer Inhalt im öffentlichen Eintrag nicht vollständig aufgeschlüsselt ist — prüfen Sie, was genau Sie kaufen und ob es sich verlängert.',
           },
@@ -893,7 +906,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Nutzer, die eine begleiter-/rollenspielartige lokale KI wollen, keinen reinen Assistenten.** Wenn Persona-Charaktere, Gruppenunterhaltungen und Sprachausgabe wichtiger sind als eine minimalistische Chat-Oberfläche, ist Laylas Funktionsumfang genau dafür gebaut.',
           '**Nutzer, die lokale Bildgenerierung zusammen mit Chat wollen.** Die integrierte Stable-Diffusion-1.5-Pipeline lässt eine einzige App sowohl Text- als auch Bildgenerierung auf dem Gerät abwickeln.',
-          '**Nutzer, die bereit sind, eine App einmalig zu kaufen, statt ein kostenloses Tool zu nutzen.** 19,99 $ kaufen die Basis-App auf beiden großen mobilen Plattformen dauerhaft frei.',
+          '**Nutzer, die bereit sind, eine App einmalig zu kaufen, statt ein kostenloses Tool zu nutzen.** Ab 21,99 € gibt es die Basis-App dauerhaft auf beiden großen mobilen Plattformen. Käufe gelten je Store und werden nicht zwischen Android und iPhone übertragen.',
           '**Nutzer, die Datenschutzrichtlinien sorgfältig lesen und mit einem Opt-in-Cloud-Modus einverstanden sind.** Laylas standardmäßig lokales Design mit ausdrücklicher Warnung vor jeder Datenübertragung kann für Leser, die kein Produkt mit null Cloud-Fähigkeit benötigen, ein akzeptabler Mittelweg sein.',
         ],
       },
@@ -902,7 +915,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Für wen sich Layla nicht eignet',
         items: [
           '**Leser, die ein garantiert komponentenfreies Cloud-Produkt benötigen.** Da Layla einen optionalen Cloud-Modus (Layla Cloud) anbietet, der nach Aktivierung anonymisierte Daten sammelt, sollten Leser, die ausdrücklich eine App ohne jemals aktivierbare Cloud-Funktion wollen, [PocketPal AI](/de/power-local-llm/pocketpal-ai-review) wählen, dessen gesamter Open-Source-Code keinen integrierten Cloud-Chat-Pfad hat.',
-          '**Leser, die eine kostenlose oder vollständig quelloffene App wollen.** Layla ist eine kostenpflichtige, Closed-Source-App für 19,99 $; PocketPal AI (kostenlos, MIT-lizenziert) und Maid (kostenlos, MIT-lizenziert) decken diesen Bedarf stattdessen ab.',
+          '**Leser, die eine kostenlose oder vollständig quelloffene App wollen.** Layla ist eine kostenpflichtige, Closed-Source-App ab 21,99 €; PocketPal AI (kostenlos, MIT-lizenziert) und Maid (kostenlos, MIT-lizenziert) decken diesen Bedarf stattdessen ab.',
           '**Leser, die eine schlichte, minimalistische Assistenten-Chat-Oberfläche wollen.** Laylas charakter- und persona-erstes Design bringt Komplexität mit sich, die Nutzer, die nur einen unkomplizierten Frage-Antwort-Chat wollen, möglicherweise nicht wünschen; Private LLM oder PocketPal AI sind eher assistentenartig gestaltet.',
           '**Leser mit Geräten mit weniger RAM oder älterer Hardware.** Die App-Store-Beschreibung richtet sich an Smartphones mit 8 GB+, und laut Website des Entwicklers liegen größere Modelle bei 8 GB oder mehr — höher als bei mehreren konkurrierenden Apps, die kleinere Modelle bequem mit 4 GB unterstützen.',
           '**Leser, die Unternehmens- oder Team-Funktionen benötigen.** Layla ist eine Einzelnutzer-Verbraucher-App ohne Admin-Konsole, gemeinsame Lizenzverwaltung oder Team-Abrechnung; Organisationen sollten stattdessen selbst gehostete, serverseitige lokale-LLM-Infrastruktur in Betracht ziehen.',
@@ -918,7 +931,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             'App': 'Layla',
             'Plattformen': 'Android, iPhone/iPad (laut App-Store-Eintrag auch Mac/Vision Pro)',
-            'Preis': '19,99 $ einmalig, plus benannte IAP-Stufen',
+            'Preis': '22,99 € / 21,99 € (Google Play) einmalig, plus benannte IAP-Stufen',
             'Lokal vs. Cloud': 'Standardmäßig lokal; optionaler Opt-in-Modus Layla Cloud',
             'Wesentlicher Unterschied': 'Begleiter-/Rollenspiel-Fokus: Personas, Gruppenchat, Stimmen, lokale Bildgenerierung',
           },
@@ -932,15 +945,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             'App': 'Private LLM',
             'Plattformen': 'iPhone/iPad/Mac (nur Apple)',
-            'Preis': '4,99 $ einmalig',
+            'Preis': '5,99 € einmalig',
             'Lokal vs. Cloud': 'Vollständig lokal; laut App-Store-Datenschutzlabel kein Cloud-Fallback',
             'Wesentlicher Unterschied': '140+ kuratierte Modelle mit OmniQuant/GPTQ-Quantisierung; assistentenartig statt rollenspiel-erst',
           },
           {
             'App': '[Enclave AI](/de/power-local-llm/enclave-ai-review)',
-            'Plattformen': 'Siehe die vollständige Rezension für aktuelle Plattformunterstützung',
-            'Preis': 'Siehe aktuellen Eintrag',
-            'Lokal vs. Cloud': 'Siehe die vollständige Rezension',
+            'Plattformen': 'iPhone/iPad',
+            'Preis': 'Kostenlos; optionales Pro-Abo',
+            'Lokal vs. Cloud': 'Auf dem Gerät; Cloud-Modelle optional mit Pro',
             'Wesentlicher Unterschied': 'Auf Apple ausgerichteter On-Device-Assistent mit Siri-/Shortcuts-Integration',
           },
           {
@@ -955,7 +968,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Plattformen': 'iOS/Mac (Open Source, GitHub: [guinmoon/LLMFarm](https://github.com/guinmoon/LLMFarm))',
             'Preis': 'Kostenlos, Open Source',
             'Lokal vs. Cloud': 'Vollständig lokal',
-            'Wesentlicher Unterschied': 'Wurde laut eigener GitHub-README aus dem App Store und TestFlight entfernt — aktuelle Verfügbarkeit vor Nutzung prüfen',
+            'Wesentlicher Unterschied': 'Laut GitHub-README derzeit vorübergehend nicht in TestFlight und App Store — vor Nutzung prüfen',
           },
           {
             'App': '[Maid](https://github.com/Mobile-Artificial-Intelligence/maid)',
@@ -966,7 +979,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'App': '[ChatterUI](https://github.com/Vali-98/ChatterUI)',
-            'Plattformen': 'Android (aus Quellcode gebaut)',
+            'Plattformen': 'Android (APK auf GitHub)',
             'Preis': 'Kostenlos, Open Source (AGPL-3.0)',
             'Lokal vs. Cloud': 'Lokal über GGUF/llama.cpp, oder Verbindung zu Remote-APIs bei Konfiguration',
             'Wesentlicher Unterschied': 'Character-Card-v2-Unterstützung für Rollenspiel, vollständig quelloffen, technisch aufwendigere Einrichtung',
@@ -980,13 +993,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'App': '[AnythingLLM Mobile](https://anythingllm.com/mobile)',
-            'Plattformen': 'Android (iOS geplant)',
+            'Plattformen': 'Android',
             'Preis': 'Kostenlos, Open Source',
             'Lokal vs. Cloud': 'Auf dem Gerät über Cactus Compute, oder in Kombination mit einem selbst gehosteten Server',
             'Wesentlicher Unterschied': 'Für die Kombination mit einem selbst gehosteten AnythingLLM-Workspace konzipiert, keine eigenständige Begleiter-App',
           },
         ],
-        note: 'Plattform-, Preis- und Funktionsdetails für Apps von Drittanbietern ändern sich häufig — prüfen Sie vor einer Entscheidung die aktuellen Angaben im jeweiligen App-Eintrag. Insbesondere die App-Store-Verfügbarkeit von LLM Farm sollte erneut geprüft werden, da die eigene GitHub-README die Entfernung aus dem App Store beschrieb.',
+        note: 'Plattform-, Preis- und Funktionsdetails für Apps von Drittanbietern ändern sich häufig — prüfen Sie vor einer Entscheidung die aktuellen Angaben im jeweiligen App-Eintrag. Besonders LLM Farm sollte erneut geprüft werden, da die GitHub-README die App als vorübergehend nicht verfügbar bezeichnet.',
       },
       faq: {
         id: 'faq',
@@ -994,7 +1007,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'Ist Layla kostenlos?',
-            a: 'Teilweise. Die Haupt-App Layla kostet 19,99 $ als einmaligen Kauf sowohl im App Store als auch bei Google Play, während die [Download-Seite](https://www.layla-network.ai/download) des Entwicklers eine kostenlose Version mit eingeschränktem Funktionsumfang als direkte Android-APK anbietet. Die offiziellen Seiten erwähnen keinen Kaufcode und keinen Lizenzschlüssel; seien Sie daher vorsichtig bei Seiten, die einen kostenlosen "Kaufcode" versprechen. Der US-App-Store listet zudem In-App-Pläne (Monarch, Birdwing, Blue Morpho) mit Monats- und Jahrespreisen. Layla Cloud, eine separate App, ist im App Store kostenlos herunterladbar.',
+            a: 'Teilweise. Die Haupt-App Layla kostet 22,99 € (App Store; Google Play: 21,99 €) als einmaligen Kauf sowohl im App Store als auch bei Google Play, während die [Download-Seite](https://www.layla-network.ai/download) des Entwicklers eine kostenlose Version mit eingeschränktem Funktionsumfang als direkte Android-APK anbietet. Die offiziellen Seiten erwähnen keinen Kaufcode und keinen Lizenzschlüssel; seien Sie daher vorsichtig bei Seiten, die einen kostenlosen "Kaufcode" versprechen. Der deutsche App Store listet zudem In-App-Pläne (Monarch, Birdwing, Blue Morpho) mit Monats- und Jahrespreisen. Layla Cloud, eine separate App, ist im App Store kostenlos herunterladbar. Auf iPhone und iPad ist die kostenlose Option des Entwicklers [Layla (Cloud)](https://apps.apple.com/us/app/layla-cloud/id6764344419); sie nutzt gehostete Modelle und braucht eine Internetverbindung.',
           },
           {
             q: 'Läuft Layla vollständig offline, ganz ohne Cloud-Komponente?',
@@ -1022,7 +1035,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Kann Layla sich mit einem PC oder Server verbinden?',
-            a: 'Ja, über den quelloffenen [Layla-Server](https://github.com/l3utterfly/Layla-Server) des Entwicklers, einen Apache-2.0-Wrapper um llama-server (oder jeden OpenAI-kompatiblen Server), der Anfragen über WebRTC weiterleitet, sodass die Layla-App Ihren PC von überall erreichen kann. Ein Blogbeitrag des Entwicklers beschreibt zudem, wie Layla unter Windows über BlueStacks läuft und über eine OpenAI-kompatible API auf LM Studio zugreift. Layla Cloud ist etwas anderes: Es ist der gehostete Modus des Entwicklers, nicht Ihr eigener Server.',
+            a: 'Ja, über den quelloffenen [Layla-Server](https://github.com/l3utterfly/Layla-Server) des Entwicklers, einen Apache-2.0-Wrapper um llama-server (oder jeden OpenAI-kompatiblen Server), der Anfragen über WebRTC weiterleitet, sodass die Layla-App Ihren PC von überall erreichen kann. Ein Blogbeitrag des Entwicklers beschreibt zudem, wie Layla unter Windows über BlueStacks läuft und über eine OpenAI-kompatible API auf LM Studio zugreift. Layla Cloud ist etwas anderes: Es ist der gehostete Modus des Entwicklers, nicht Ihr eigener Server. Die Versionshinweise zu 7.x nennen außerdem Einstellungen für OpenAI-kompatible Server und eine Mini-App „MCP Support“; PromptQuorum hat diese nicht getestet.',
           },
           {
             q: 'Ist Layla Open Source?',
@@ -1034,7 +1047,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Ist Layla zuverlässig? Berichten Nutzer von Problemen?',
-            a: 'Layla hat zum Testzeitpunkt eine Bewertung von 3,8/5 aus 33 Bewertungen im App Store. Manche öffentlichen App-Store-Rezensenten berichten von Abstürzen und unzuverlässigen Offline-Funktionen, insbesondere beim Import eigener Modelle unter iOS. Diese Rezension hat die aktuelle App-Stabilität nicht unabhängig überprüft — betrachten Sie dies als nutzergemeldete Beobachtungen und testen Sie die App innerhalb des Rückgabefensters Ihrer Plattform, bevor Sie sich darauf verlassen.',
+            a: 'Layla hat 4,0/5 aus 41 Bewertungen im US-App-Store und 3,9/5 aus 643 Rezensionen bei Google Play. Manche öffentlichen App-Store-Rezensenten berichten von Abstürzen und unzuverlässigen Offline-Funktionen, besonders beim Import eigener Modelle unter iOS. Diese Rezension hat die aktuelle Stabilität nicht überprüft — betrachten Sie dies als Nutzerberichte. Die Bedingungen des Entwicklers schließen Erstattungen aus, testen Sie daher zuerst eine kostenlose Version.',
           },
           {
             q: 'Ist die KI-Begleiter-App "Layla" dasselbe Unternehmen wie der von Expedia übernommene KI-Reiseplaner "Layla"?',
@@ -1042,7 +1055,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Wie schneidet Layla im Vergleich zu PocketPal AI oder Private LLM ab?',
-            a: 'Layla ist eine kostenpflichtige, Closed-Source-App für 19,99 $ mit Begleiter-/Rollenspiel-Fokus und optionalem Opt-in-Cloud-Modus, verfügbar sowohl für Android als auch iOS. PocketPal AI ist kostenlos, quelloffen und hat überhaupt keine integrierte Cloud-Chat-Funktion. Private LLM ist eine kostenpflichtige (4,99 $), Closed-Source, ausschließlich für Apple verfügbare, assistentenartige App mit einer größeren kuratierten Modellbibliothek und laut App-Store-Datenschutzlabel ohne Cloud-Fallback. Wählen Sie Layla für Begleiter-/Rollenspiel-Tiefe auf beiden mobilen Plattformen; wählen Sie PocketPal AI für eine kostenlose, vollständig lokale, quelloffene Option; wählen Sie Private LLM für eine ausgereifte, ausschließlich für Apple verfügbare Assistenten-Erfahrung.',
+            a: 'Layla ist eine kostenpflichtige, Closed-Source-App ab 21,99 € mit Begleiter-/Rollenspiel-Fokus und optionalem Opt-in-Cloud-Modus, verfügbar sowohl für Android als auch iOS. PocketPal AI ist kostenlos, quelloffen und hat überhaupt keine integrierte Cloud-Chat-Funktion. Private LLM ist eine kostenpflichtige (5,99 €), Closed-Source, ausschließlich für Apple verfügbare, assistentenartige App mit einer größeren kuratierten Modellbibliothek und laut App-Store-Datenschutzlabel ohne Cloud-Fallback. Wählen Sie Layla für Begleiter-/Rollenspiel-Tiefe auf beiden mobilen Plattformen; wählen Sie PocketPal AI für eine kostenlose, vollständig lokale, quelloffene Option; wählen Sie Private LLM für eine ausgereifte, ausschließlich für Apple verfügbare Assistenten-Erfahrung.',
+          },
+          {
+            q: 'Wie funktioniert die Layla-App?',
+            a: 'Sie installieren die App, lassen ein Sprachmodell herunterladen (laut Store-Eintrag etwa 4 GB), wählen Nutzungsmodus und Charakter und chatten dann. Laut [Entwickler](https://www.layla-network.ai) läuft der Chat nach dem Modell-Download ohne Verbindung auf dem Smartphone. Modell-Downloads und Layla Cloud benötigen Internet.',
           },
         ],
       },
@@ -1050,7 +1067,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'Fazit',
         content:
-          'Layla ist ein wirklich eigenständiger Beitrag in der Kategorie mobiler lokaler KI: Die App setzt auf Begleiter- und Rollenspiel-Funktionen — Personas, Gruppenchat, über 100 Stimmen und lokale Bildgenerierung —, an die sich schlichtere Chat-Apps wie PocketPal AI oder Private LLM nicht heranwagen, und der einmalige Kaufpreis von 19,99 $ deckt Android und iOS aus einem einzigen Kauf ab. Das Datenschutzbild ist differenzierter als eine einfache "vollständig offline"-Aussage: Die eigene Richtlinie des Entwicklers beschreibt einen standardmäßig lokalen Kern mit ausdrücklicher Warnung vor jeder Datenübertragung, doch die App bietet zusätzlich einen optionalen Layla-Cloud-Modus, der nach Aktivierung anonymisierte Gesprächsdaten sammelt — ein deutlich anderes Design als bei einer App gänzlich ohne integrierten Cloud-Pfad. Zusammen mit einer Closed-Source-Client-App, drei In-App-Kauf-Stufen, deren genauer Inhalt nicht vollständig öffentlich ist, und Nutzerberichten über Zuverlässigkeitsprobleme bei Offline- und eigenen Modellfunktionen unter iOS eignet sich Layla für Leser, die speziell den Persona-/Rollenspiel-Funktionsumfang wollen und mit dieser Datenschutz-Abwägung einverstanden sind. Leser, die die stärkstmögliche rein lokale Garantie, vollständige Quellcode-Transparenz oder den niedrigsten Preis wollen, sollten stattdessen mit [PocketPal AI](/de/power-local-llm/pocketpal-ai-review) beginnen.',
+          'Layla ist ein wirklich eigenständiger Beitrag in der Kategorie mobiler lokaler KI: Die App setzt auf Begleiter- und Rollenspiel-Funktionen — Personas, Gruppenchat, über 100 Stimmen und lokale Bildgenerierung —, an die sich schlichtere Chat-Apps wie PocketPal AI oder Private LLM nicht heranwagen, und der einmalige Kaufpreis ab 21,99 € gilt je Store (ein Android-Kauf ist an Ihr Google-Konto gebunden, ein iPhone-Kauf an Ihre Apple-ID). Das Datenschutzbild ist differenzierter als eine einfache "vollständig offline"-Aussage: Die eigene Richtlinie des Entwicklers beschreibt einen standardmäßig lokalen Kern mit ausdrücklicher Warnung vor jeder Datenübertragung, doch die App bietet zusätzlich einen optionalen Layla-Cloud-Modus, der nach Aktivierung anonymisierte Gesprächsdaten sammelt — ein deutlich anderes Design als bei einer App gänzlich ohne integrierten Cloud-Pfad. Zusammen mit einer Closed-Source-Client-App, drei In-App-Kauf-Stufen, deren genauer Inhalt nicht vollständig öffentlich ist, und Nutzerberichten über Zuverlässigkeitsprobleme bei Offline- und eigenen Modellfunktionen unter iOS eignet sich Layla für Leser, die speziell den Persona-/Rollenspiel-Funktionsumfang wollen und mit dieser Datenschutz-Abwägung einverstanden sind. Leser, die die stärkstmögliche rein lokale Garantie, vollständige Quellcode-Transparenz oder den niedrigsten Preis wollen, sollten stattdessen mit [PocketPal AI](/de/power-local-llm/pocketpal-ai-review) beginnen.',
       },
       sources: {
         id: 'sources',
@@ -1060,6 +1077,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Layla bei Google Play](https://play.google.com/store/apps/details?id=com.layla) — Verfügbarkeit und Preise für Android.',
           '[Offizielle Layla-Website](https://www.layla-network.ai) und [Download-Seite](https://www.layla-network.ai/download) — Produktübersicht, kostenlose APK, Hinweise zur Kaufwiederherstellung und RAM-Angaben.',
           '[Layla-Datenschutzrichtlinie](https://blog.layla-network.ai/privacy) — Umgang mit lokalen vs. Cloud-Daten, Umfang von Layla Cloud und Angaben zur Datenerfassung.',
+          '[Layla-Nutzungsbedingungen](https://www.layla-network.ai/terms-and-conditions) — Erstattungsregel, Fair-Use-Regeln für Layla Cloud und Hinweis zur Unterhaltungsnutzung.',
           '[Layla (Cloud) im App Store](https://apps.apple.com/gb/app/layla-cloud/id6764344419) — der Eintrag der separaten optionalen Cloud-Modus-App.',
           '[l3utterfly auf GitHub](https://github.com/l3utterfly) und [l3utterfly auf Hugging Face](https://huggingface.co/l3utterfly) — Layla-Marken-Modellveröffentlichungen und verwandte Infrastrukturprojekte ([Layla-Server](https://github.com/l3utterfly/Layla-Server), [Layla SDK](https://github.com/l3utterfly/layla-sdk)).',
         ],
@@ -1069,7 +1087,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Weiterführende Artikel',
         items: [
           '[PocketPal-AI-Rezension](/de/power-local-llm/pocketpal-ai-review) — eine kostenlose, vollständig quelloffene, vollständig lokale Alternative ohne integrierte Cloud-Chat-Funktion.',
-          '[Private-LLM-Rezension](/de/power-local-llm/private-llm-review) — eine 4,99-$-App ausschließlich für Apple mit assistentenartigem Stil und größerer kuratierter Modellbibliothek.',
+          '[Private-LLM-Rezension](/de/power-local-llm/private-llm-review) — eine 5,99-€-App ausschließlich für Apple mit assistentenartigem Stil und größerer kuratierter Modellbibliothek.',
           '[Enclave-AI-Rezension](/de/power-local-llm/enclave-ai-review) — eine weitere auf Apple ausgerichtete On-Device-KI-App zum Vergleich.',
           "[Backyard-AI-Rezension: lokaler KI-Charakter-Chat und Rollenspiel (eingestellt)](/de/power-local-llm/backyard-ai-review-local-roleplay) — Dienst eingestellt; die Rezension erklärt, was passiert ist.",
           '[Beste lokale LLM-Apps für Android 2026](/de/power-local-llm/best-local-llm-apps-android-2026) — der breitere Android-App-Überblick zum Vergleich.',
@@ -1081,7 +1099,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   es: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-06',
-    dateModified: '2026-10-30',
+    dateModified: '2026-12-13',
     next_refresh_due: '2027-04-30',
     designSkin: 'hub',
     theme: 'Mobile & Edge LLMs',
@@ -1089,11 +1107,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'Layla: Análisis: App de Compañero de IA en el Dispositivo para Android e iOS',
     seoTitle: 'Qué es Layla AI: app local, Cloud, Server y precio',
     intro:
-      'Layla, creada por [Layla Network Pty Ltd](https://www.layla-network.ai) —una empresa registrada en Australia también vinculada en GitHub al desarrollador [l3utterfly](https://github.com/l3utterfly), quien publica la familia de modelos de peso abierto ajustados "Layla"—, es una app de pago para Android e iOS centrada en ejecutar un compañero de IA personal de forma local en el teléfono, con funciones de persona, rol y personaje que van más allá del chat simple. Cuesta [$19.99 como compra única](https://apps.apple.com/us/app/layla/id6456886656) tanto en la App Store como en Google Play, y además la ficha de la App Store muestra tres niveles de compra dentro de la app. El chat principal de Layla está diseñado para ejecutarse completamente en el dispositivo mediante modelos GGUF con llama.cpp, pero la app también incluye un modo en la nube opcional y con consentimiento aparte llamado Layla Cloud, que no está activo por defecto. Este análisis explica exactamente qué se ejecuta localmente, qué no, cuánto cuesta realmente y para quién es adecuada, basado en la política de privacidad del propio desarrollador, las fichas de las tiendas de apps y documentación pública, no en pruebas prácticas independientes.',
+      'Layla, creada por [Layla Network Pty Ltd](https://www.layla-network.ai) —una empresa registrada en Australia también vinculada en GitHub al desarrollador [l3utterfly](https://github.com/l3utterfly), quien publica la familia de modelos de peso abierto ajustados "Layla"—, es una app de pago para Android e iOS centrada en ejecutar un compañero de IA personal de forma local en el teléfono, con funciones de persona, rol y personaje que van más allá del chat simple. Cuesta [22,99 € (App Store; Google Play: 21,99 €) como compra única](https://apps.apple.com/us/app/layla/id6456886656) tanto en la App Store como en Google Play, y además la ficha de la App Store muestra tres niveles de compra dentro de la app. El chat principal de Layla está diseñado para ejecutarse completamente en el dispositivo mediante modelos GGUF con llama.cpp, pero la app también incluye un modo en la nube opcional y con consentimiento aparte llamado Layla Cloud, que no está activo por defecto. Este análisis explica exactamente qué se ejecuta localmente, qué no, cuánto cuesta realmente y para quién es adecuada, basado en la política de privacidad del propio desarrollador, las fichas de las tiendas de apps y documentación pública, no en pruebas prácticas independientes.',
     metaDescription:
-      'Qué es Layla AI: app de IA sin conexión para Android y iPhone por $19.99. Qué corre en local, Layla Cloud y Server, planes, APK gratis y privacidad.',
+      'Qué es Layla AI: app de IA sin conexión para Android y iPhone desde 21,99 €. Qué corre en local, Layla Cloud y Server, planes, APK gratis y privacidad.',
     twitterDescription:
-      'Análisis de Layla AI: una app de compañero de IA local para Android e iOS por $19.99, con funciones de rol y persona. Qué se ejecuta en el dispositivo, qué recopila Layla Cloud, el APK gratuito y cómo se compara con PocketPal AI y Private LLM.',
+      'Análisis de Layla AI: una app de compañero de IA local para Android e iOS desde 21,99 €, con funciones de rol y persona. Qué se ejecuta en el dispositivo, qué recopila Layla Cloud, el APK gratuito y cómo se compara con PocketPal AI y Private LLM.',
     audience:
       'Usuarios de Android e iOS que consideran una app de pago de compañero de IA/rol en el dispositivo y necesitan saber con precisión qué permanece local frente a lo que recopila un modo de nube opcional, además de precios exactos y observaciones de fiabilidad de reseñas públicas en las tiendas de apps.',
     readTime: '11 min de lectura',
@@ -1109,6 +1127,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'layla ai precio',
       'app de compañero de ia local',
       'layla vs pocketpal ai',
+      'que es layla app',
+      'layla app como funciona',
+      'layla app iphone',
       'qué es layla app',
       'layla cloud y server',
       'la aplicación layla es confiable',
@@ -1117,20 +1138,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: ['Llama2 7B Layla', 'OpenLLaMA 3B v2 Layla', 'Stable Diffusion 1.5'],
     current_hardware_mentioned: ['Android', 'iPhone', 'iPad'],
     leadAnswerBlock:
-      '**Layla es una app de compañero de IA para Android e iOS, creada por [Layla Network Pty Ltd](https://www.layla-network.ai), que ejecuta modelos de lenguaje GGUF en el dispositivo, con personajes de rol, voces y generación de imágenes. Es de pago ($19.99 como compra única), aunque el sitio del desarrollador ofrece además un APK gratuito con funciones limitadas.** Según la propia [política de privacidad](https://blog.layla-network.ai/privacy) del desarrollador, la funcionalidad principal de la app está diseñada para funcionar sin conexión, y esta muestra una advertencia antes de que cualquier dato salga del dispositivo; sin embargo, Layla también incluye un modo de nube opcional y activado por separado llamado Layla Cloud, algo distinto del diseño totalmente local, sin ningún componente de nube, de una app como [PocketPal AI](/es/power-local-llm/pocketpal-ai-review). Los lectores que buscan la garantía más sólida posible de que "nunca se conecta a un servidor" deben sopesar cuidadosamente esta distinción antes de comprar.',
+      '**Layla es una app de compañero de IA para Android e iOS, creada por [Layla Network Pty Ltd](https://www.layla-network.ai), que ejecuta modelos de lenguaje GGUF en el dispositivo, con personajes de rol, voces y generación de imágenes. Es de pago (22,99 € (App Store; Google Play: 21,99 €) como compra única), aunque el sitio del desarrollador ofrece además un APK gratuito con funciones limitadas.** Según la propia [política de privacidad](https://blog.layla-network.ai/privacy) del desarrollador, la funcionalidad principal de la app está diseñada para funcionar sin conexión, y esta muestra una advertencia antes de que cualquier dato salga del dispositivo; sin embargo, Layla también incluye un modo de nube opcional y activado por separado llamado Layla Cloud, algo distinto del diseño totalmente local, sin ningún componente de nube, de una app como [PocketPal AI](/es/power-local-llm/pocketpal-ai-review). Los lectores que buscan la garantía más sólida posible de que "nunca se conecta a un servidor" deben sopesar cuidadosamente esta distinción antes de comprar.',
     quickAnswerTop: {
       es: {
         question: '¿Es Layla una app de IA completamente sin conexión y solo local?',
         answer:
           'En su mayor parte, pero no del todo. El chat principal y las funciones de personaje de Layla están diseñados para ejecutarse en el dispositivo mediante modelos GGUF, y su política de privacidad indica que la app advierte antes de que cualquier dato salga del teléfono. Sin embargo, Layla también ofrece un modo de nube opcional, activado por separado, llamado Layla Cloud, que sí recopila datos de conversación anonimizados cuando está activo, por lo que Layla no es una app estrictamente solo local como algunos competidores.',
         bullets: [
-          'Compra única de $19.99 en la [App Store](https://apps.apple.com/us/app/layla/id6456886656) y [Google Play](https://play.google.com/store/apps/details?id=com.layla), además de tres niveles de compra dentro de la app.',
+          'Compra única de 22,99 € (App Store; Google Play: 21,99 €) en la [App Store](https://apps.apple.com/us/app/layla/id6456886656) y [Google Play](https://play.google.com/store/apps/details?id=com.layla), además de tres niveles de compra dentro de la app.',
           'El chat principal se ejecuta en el dispositivo mediante modelos GGUF con llama.cpp; la política de privacidad del desarrollador afirma que advierte antes de que cualquier dato salga del dispositivo.',
           'Layla Cloud es un modo separado y opcional que recopila datos de conversación anonimizados cuando está activado; está desactivado a menos que se active.',
           'Enfocada en el rol: personajes de persona, conversaciones grupales, más de 100 voces de texto a voz y generación local de imágenes con Stable Diffusion 1.5, según las fichas de las tiendas de apps.',
-          'La calificación en la App Store es de 3.8/5 sobre 33 valoraciones al momento del análisis; algunas reseñas mencionan funciones sin conexión poco fiables — tratar esto como algo reportado por usuarios, no verificado de forma independiente por PromptQuorum.',
+          'App Store de EE. UU.: 4,0/5 con 41 valoraciones; Google Play: 3,9/5 con 643 reseñas. Algunos usuarios informan de funciones sin conexión poco fiables; PromptQuorum no lo ha verificado.',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -1161,7 +1182,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         snippetBlocks: [
           {
             type: 'one-sentence',
-            text: 'Layla es una app de Android e iOS de compra única por $19.99, creada por Layla Network Pty Ltd, que ejecuta modelos de lenguaje GGUF en el dispositivo para un compañero de IA basado en personas, y ofrece por separado un modo de nube opcional llamado Layla Cloud.',
+            text: 'Layla es una app de Android e iOS de compra única por 22,99 € (App Store; Google Play: 21,99 €), creada por Layla Network Pty Ltd, que ejecuta modelos de lenguaje GGUF en el dispositivo para un compañero de IA basado en personas, y ofrece por separado un modo de nube opcional llamado Layla Cloud.',
           },
           {
             type: 'plain-terms',
@@ -1169,13 +1190,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          'Precio: [compra única de $19.99](https://apps.apple.com/us/app/layla/id6456886656) en la App Store y Google Play, además de tres planes dentro de la app (cada uno con precio anual también) cuyo contenido exacto no se detalla del todo en la ficha pública; el sitio del desarrollador también ofrece un APK gratuito con funciones limitadas.',
-          'Versión: 7.6.0 es la versión actual en la App Store y en Google Play, donde la última actualización figura el 19 de octubre de 2026.',
+          'Precio: [compra única de 22,99 € (App Store; Google Play: 21,99 €)](https://apps.apple.com/us/app/layla/id6456886656) en la App Store y Google Play, además de tres planes dentro de la app (cada uno con precio anual también) cuyo contenido exacto no se detalla del todo en la ficha pública; el sitio del desarrollador también ofrece un APK gratuito con funciones limitadas.',
+          'Versión: 7.8.1 en la App Store y 7.8.2 en Google Play, que indica como última actualización el 29 de noviembre de 2026.',
           'Desarrollador: [Layla Network Pty Ltd](https://www.layla-network.ai), una empresa registrada en Australia; los modelos ajustados de la marca Layla en Hugging Face se publican bajo la cuenta de GitHub [l3utterfly](https://github.com/l3utterfly).',
           'El chat principal se ejecuta en el dispositivo mediante modelos GGUF con llama.cpp; la app también admite backends de modelo LiteRT-LM y PTE (ExecuTorch), además de generación local de imágenes con Stable Diffusion 1.5, según las propias publicaciones técnicas del desarrollador.',
           'Privacidad: según la [política de privacidad](https://blog.layla-network.ai/privacy) del desarrollador, la funcionalidad principal está diseñada para funcionar sin conexión y la app advierte antes de que los datos salgan del dispositivo, excepto en el modo separado y opcional Layla Cloud, que está desactivado por defecto.',
-          'Enfoque de compañero y rol: personas personalizables, conversaciones grupales, más de 100 voces y animación de personajes Live2D, lo que la distingue de apps de chat más simples en esta categoría.',
-          'Calificación en la App Store: 3.8/5 sobre 33 valoraciones al momento del análisis; algunas reseñas mencionan fallos y comportamiento sin conexión poco fiable — una preocupación reportada por usuarios que este análisis no ha verificado de forma independiente.',
+          'Enfoque de compañero y rol: personas personalizables, conversaciones grupales, más de 100 voces y avatares 3D VRM, lo que la distingue de apps de chat más simples en esta categoría.',
+          'Valoraciones: 4,0/5 con 41 valoraciones en la App Store de EE. UU. y 3,9/5 con 643 reseñas en Google Play (más de 10.000 descargas); algunos informan de cierres y un funcionamiento sin conexión poco fiable, algo reportado por usuarios y no verificado.',
         ],
         callouts: [
           {
@@ -1184,7 +1205,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             type: 'note',
-            text: 'Este análisis se basa en la política de privacidad pública de Layla, las fichas de la App Store y Google Play, el propio sitio y las publicaciones técnicas del desarrollador, y reseñas de usuarios visibles públicamente, revisadas de nuevo con la versión 7.6.0. PromptQuorum no ha realizado pruebas prácticas independientes ni evaluaciones comparativas de Layla para este análisis.',
+            text: 'Este análisis se basa en la política de privacidad pública de Layla, las fichas de la App Store y Google Play, el propio sitio y las publicaciones técnicas del desarrollador, y reseñas de usuarios visibles públicamente, revisadas de nuevo con la versión 7.8. PromptQuorum no ha realizado pruebas prácticas independientes ni evaluaciones comparativas de Layla para este análisis.',
           },
         ],
       },
@@ -1206,7 +1227,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           'Editor: [Layla Network Pty Ltd](https://www.layla-network.ai), registrada en Southport, Queensland, Australia.',
-          'Lanzamiento público: alrededor de agosto de 2023, según directorios de apps de terceros.',
+          'Lanzamiento público: agosto de 2023 (la App Store indica el 9 de agosto de 2023 como primera publicación).',
           'Desarrollo de modelos: modelos ajustados de peso abierto de la marca Layla publicados en Hugging Face bajo la cuenta de GitHub [l3utterfly](https://github.com/l3utterfly).',
           'Proyectos relacionados: [Layla-Server](https://github.com/l3utterfly/Layla-Server) (conecta la app con un backend de PC autoalojado mediante WebRTC) y [Layla SDK](https://github.com/l3utterfly/layla-sdk) (crear miniaplicaciones dentro de Layla), ambos con licencia Apache-2.0.',
           'El código fuente de la app del cliente no es público; a diferencia de PocketPal AI o Maid, la propia app de Layla es de código cerrado aunque algunos de sus modelos subyacentes sean de peso abierto.',
@@ -1221,7 +1242,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         numberedItems: [
           {
             title: 'Comprar e instalar la app',
-            whyItMatters: 'Descargue Layla desde la [App Store](https://apps.apple.com/us/app/layla/id6456886656) ($19.99) o [Google Play](https://play.google.com/store/apps/details?id=com.layla) ($19.99). La [página de descarga](https://www.layla-network.ai/download) del desarrollador también ofrece un APK directo para Android que incluye una versión gratuita con funciones limitadas; no indica cuáles son las funciones limitadas. Descargue el APK solo desde el sitio del propio desarrollador: la página advierte de que los APK modificados de terceros pueden contener malware y no reciben actualizaciones.',
+            whyItMatters: 'Descargue Layla desde la [App Store](https://apps.apple.com/us/app/layla/id6456886656) (22,99 €) o [Google Play](https://play.google.com/store/apps/details?id=com.layla) (21,99 €). La [página de descarga](https://www.layla-network.ai/download) del desarrollador también ofrece un APK directo para Android que incluye una versión gratuita con funciones limitadas; no indica cuáles son las funciones limitadas. Descargue el APK solo desde el sitio del propio desarrollador: la página advierte de que los APK modificados de terceros pueden contener malware y no reciben actualizaciones.',
           },
           {
             title: 'Dejar que la app descargue su modelo predeterminado',
@@ -1240,7 +1261,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             whyItMatters: 'El chat local y la generación de imágenes no requieren conexión de red una vez descargado un modelo. Layla Cloud es un modo separado y opcional que hay que instalar o activar explícitamente; no forma parte de la experiencia local predeterminada descrita anteriormente.',
           },
         ],
-        note: 'Algunas reseñas de la App Store y Google Play indican que la carga de modelos sin conexión y la importación de modelos personalizados han sido poco fiables en versiones anteriores, especialmente en iOS. Este análisis no ha verificado de forma independiente la estabilidad actual; pruebe la configuración inicial dentro del plazo de devolución de su plataforma antes de confiar en la app.',
+        note: 'Algunas reseñas de la App Store y Google Play indican que la carga de modelos sin conexión y la importación de modelos personalizados han sido poco fiables en versiones anteriores, especialmente en iOS. Este análisis no ha verificado de forma independiente la estabilidad actual; los [términos](https://www.layla-network.ai/terms-and-conditions) del desarrollador indican que no hay reembolsos por compras de la app ni suscripciones internas (las normas de cada tienda son aparte), así que pruebe antes una versión gratuita.',
       },
       modelsSupported: {
         id: 'models-supported',
@@ -1289,7 +1310,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'Plataforma': 'Android',
-            'Disponibilidad': 'Disponible en [Google Play](https://play.google.com/store/apps/details?id=com.layla)',
+            'Disponibilidad': 'Disponible en [Google Play](https://play.google.com/store/apps/details?id=com.layla). Requiere Android 9 o posterior.',
             'Notas': 'La [página de descarga](https://www.layla-network.ai/download) del desarrollador también ofrece un APK directo desde sus propios servidores, que incluye una versión gratuita con funciones limitadas.',
           },
           {
@@ -1303,14 +1324,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'pricing',
         title: '¿Cuánto cuesta Layla?',
         content: [
-          '**Layla cuesta $19.99 como compra única tanto en la [Apple App Store](https://apps.apple.com/us/app/layla/id6456886656) como en [Google Play](https://play.google.com/store/apps/details?id=com.layla).** Además de esa compra base, la ficha de la App Store de EE. UU. muestra tres planes dentro de la app con nombre propio: Monarch ($4.99), Birdwing ($19.99) y Blue Morpho ($29.99), cada uno listado también como plan anual (Monarch $49.99, Birdwing $169.99, Blue Morpho $249.99). Los planes anuales listados sugieren una facturación recurrente, así que confirme en la pantalla de compra si un plan se renueva. La ficha pública no detalla qué desbloquea cada plan (por ejemplo, créditos de uso en la nube, personajes premium o voces adicionales), por lo que conviene confirmarlo dentro de la app antes de comprar.',
-          'La [página de descarga](https://www.layla-network.ai/download) del desarrollador y las preguntas frecuentes de su sitio describen una versión gratuita con funciones limitadas, disponible como APK directo para Android y separada de las fichas de pago de las tiendas. No dan ningún código de compra ni clave de licencia para ella y no indican cuáles son las funciones limitadas. Layla Network afirma que la app completa es una compra única, no una suscripción.',
+          '**Layla cuesta 22,99 € (App Store; Google Play: 21,99 €) como compra única tanto en la [Apple App Store](https://apps.apple.com/us/app/layla/id6456886656) como en [Google Play](https://play.google.com/store/apps/details?id=com.layla).** Además de esa compra base, la ficha de la App Store española muestra tres planes dentro de la app con nombre propio: Monarch (5,99 €), Birdwing (22,99 €) y Blue Morpho (34,99 €), cada uno listado también como plan anual (Monarch 59,99 €, Birdwing 199,99 €, Blue Morpho 299,99 €). Los planes anuales listados sugieren una facturación recurrente, así que confirme en la pantalla de compra si un plan se renueva. La ficha pública no detalla qué desbloquea cada plan (por ejemplo, créditos de uso en la nube, personajes premium o voces adicionales), por lo que conviene confirmarlo dentro de la app antes de comprar. Precios de las tiendas a 13 de diciembre de 2026.',
+          'La [página de descarga](https://www.layla-network.ai/download) del desarrollador y las preguntas frecuentes de su sitio describen una versión gratuita con funciones limitadas, disponible como APK directo para Android y separada de las fichas de pago de las tiendas. No dan ningún código de compra ni clave de licencia para ella y no indican cuáles son las funciones limitadas. Layla Network afirma que la app completa es una compra única, no una suscripción. En iPhone y iPad, la opción gratuita del desarrollador es [Layla (Cloud)](https://apps.apple.com/us/app/layla-cloud/id6764344419), que usa modelos alojados y necesita conexión a internet. Los [términos](https://www.layla-network.ai/terms-and-conditions) del desarrollador indican que Layla no reembolsa compras de la app ni suscripciones internas; las normas de reembolso de cada tienda son aparte.',
           'Layla Cloud, el modo de chat en la nube opcional y separado, aparece como descarga gratuita como app independiente en la App Store, sin compras dentro de la app visibles; si el uso continuo de Layla Cloud requiere una suscripción o créditos más allá del nivel gratuito no se detalla en la ficha pública revisada para este artículo.',
         ],
         items: [
-          '**App base:** compra única de $19.99 en la App Store y Google Play; no se requiere suscripción para la compra base en sí.',
-          '**Planes dentro de la app:** Monarch ($4.99), Birdwing ($19.99), Blue Morpho ($29.99), cada uno listado también como plan anual ($49.99, $169.99, $249.99) en la App Store de EE. UU.; su contenido exacto no se detalla públicamente por completo.',
-          '**Versión gratuita/limitada:** un APK directo desde la [página de descarga](https://www.layla-network.ai/download) del desarrollador, con funciones limitadas y sin mención de ningún código de compra; separada de las fichas de pago de las tiendas.',
+          '**App base:** compra única de 22,99 € (App Store; Google Play: 21,99 €) en la App Store y Google Play; no se requiere suscripción para la compra base en sí.',
+          '**Planes dentro de la app:** Monarch (5,99 €), Birdwing (22,99 €), Blue Morpho (34,99 €), cada uno listado también como plan anual (59,99 €, 199,99 €, 299,99 €) en la App Store española; su contenido exacto no se detalla públicamente por completo.',
+          '**Versión gratuita/limitada:** un APK directo desde la [página de descarga](https://www.layla-network.ai/download) del desarrollador, con funciones limitadas y sin mención de ningún código de compra; separada de las fichas de pago de las tiendas. En iPhone y iPad, la opción gratuita del desarrollador es [Layla (Cloud)](https://apps.apple.com/us/app/layla-cloud/id6764344419), que usa modelos alojados y necesita conexión a internet.',
           '**Layla Cloud:** una app complementaria separada y gratuita para chat de personajes basado en la nube; su propia estructura de costos más allá del nivel gratuito no se detalla en la ficha pública.',
         ],
       },
@@ -1347,10 +1368,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Personalidades personalizables.** Los usuarios pueden crear o descargar personajes de IA con personas distintas en lugar de hablar con una única identidad de asistente fija.',
           '**Conversaciones grupales.** Según la ficha de la app, varios personajes pueden participar en el mismo hilo de conversación.',
           '**Más de 100 voces.** La app menciona una amplia biblioteca de voces para respuestas de personajes por texto a voz.',
-          '**Animación de personajes Live2D.** Representaciones visuales y animadas de los personajes en lugar de una interfaz de solo texto.',
+          '**Avatares 3D VRM.** La web del desarrollador describe personajes 3D renderizados en tiempo real, con expresiones y sincronización labial.',
           '**Generación local de imágenes.** Una canalización integrada de Stable Diffusion 1.5 se ejecuta en el dispositivo para imágenes de personajes o escenas, según las publicaciones técnicas del desarrollador.',
           '**Agentes programables (Python).** Los usuarios avanzados pueden programar comportamientos tipo agente usando Python, según la propia descripción de la app.',
           '**Sin filtro de contenido integrado en la inferencia local.** Dado que la generación local se ejecuta enteramente en el propio hardware del dispositivo, los materiales del propio desarrollador la describen como carente de una capa de moderación de contenido del lado del servidor para ese modo, una decisión de diseño deliberada que traslada la responsabilidad del uso apropiado al usuario individual en lugar de a un sistema de moderación alojado.',
+          '**Modos de uso.** La web del desarrollador enumera Personal assistant, Basic, Friend, Roleplay, Image generation, Cloud y Expert; el modo Cloud envía las peticiones a un proveedor alojado.',
+          '**Tarjetas de personaje y lorebooks.** Según el desarrollador, puede descargar personajes del Character Hub o importar tarjetas Tavern PNG y lorebooks de SillyTavern.',
+          '**Servidor propio y herramientas.** Las notas de las versiones 7.x mencionan ajustes para servidores compatibles con OpenAI y una mini-app de soporte MCP; PromptQuorum no los ha probado.',
         ],
         note: 'La disponibilidad de funciones, el tamaño de la biblioteca de voces y ciertas integraciones de modelos han cambiado entre versiones de la app; confirme la disponibilidad actual de las funciones dentro de la app en lugar de asumir que todo lo descrito en material de marketing anterior sigue vigente sin cambios.',
       },
@@ -1376,7 +1400,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           {
             'Ventaja': 'Profundidad de compañero y rol',
-            'Qué significa en el uso real': 'Personajes de persona, chat grupal, más de 100 voces y animación Live2D van más allá de una interfaz de chat simple.',
+            'Qué significa en el uso real': 'Personajes de persona, chat grupal, más de 100 voces y avatares 3D VRM van más allá de una interfaz de chat simple.',
             'Limitación / advertencia': 'Los lectores que solo quieren un chat tipo asistente sencillo pueden encontrar PocketPal AI o Private LLM más fáciles de usar.',
           },
           {
@@ -1395,7 +1419,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Limitación / advertencia': 'El código fuente de la propia app cliente es cerrado, por lo que su comportamiento no puede auditarse de forma independiente como el de PocketPal AI o Maid.',
           },
           {
-            'Ventaja': 'Compra única de $19.99',
+            'Ventaja': 'Compra única desde 21,99 €',
             'Qué significa en el uso real': 'No se requiere suscripción para la app base en ninguna de las dos tiendas.',
             'Limitación / advertencia': 'Existen tres planes adicionales dentro de la app (cada uno también con precio anual) cuyo contenido exacto no se detalla del todo en la ficha pública; confirme qué está comprando y si se renueva.',
           },
@@ -1412,7 +1436,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Usuarios que quieren una IA local estilo compañero/rol, no un simple asistente.** Si los personajes de persona, las conversaciones grupales y la salida de voz importan más que una interfaz de chat mínima, el conjunto de funciones de Layla está diseñado específicamente para ese caso de uso.',
           '**Usuarios que quieren generación local de imágenes junto con el chat.** La canalización integrada de Stable Diffusion 1.5 permite que una sola app gestione tanto texto como generación de imágenes en el dispositivo.',
-          '**Usuarios cómodos con pagar una app una sola vez en lugar de usar una herramienta gratuita.** $19.99 compra la app base de forma definitiva en ambas plataformas móviles principales.',
+          '**Usuarios cómodos con pagar una app una sola vez en lugar de usar una herramienta gratuita.** Desde 21,99 € se compra la app base de forma definitiva en ambas plataformas móviles principales. Las compras son por tienda y no se transfieren entre Android y iPhone.',
           '**Usuarios que leen las políticas de privacidad con atención y aceptan un modo de nube opcional.** El diseño local por defecto de Layla, con una advertencia explícita antes de que salgan datos, puede ser un término medio aceptable para lectores que no necesitan un producto sin ninguna capacidad de nube en absoluto.',
         ],
       },
@@ -1421,7 +1445,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Para quién no es Layla',
         items: [
           '**Lectores que necesitan un producto garantizado sin componente de nube.** Dado que Layla incluye un modo de nube opcional (Layla Cloud) que recopila datos anonimizados una vez activado, los lectores que específicamente quieren una app sin función de nube que activar jamás deben elegir [PocketPal AI](/es/power-local-llm/pocketpal-ai-review), cuyo código base totalmente abierto no tiene ningún camino de chat en la nube integrado.',
-          '**Lectores que quieren una app gratuita o totalmente de código abierto.** Layla es una app de pago y código cerrado de $19.99; PocketPal AI (gratis, licencia MIT) y Maid (gratis, licencia MIT) cubren esa necesidad en su lugar.',
+          '**Lectores que quieren una app gratuita o totalmente de código abierto.** Layla es una app de pago y código cerrado desde 21,99 €; PocketPal AI (gratis, licencia MIT) y Maid (gratis, licencia MIT) cubren esa necesidad en su lugar.',
           '**Lectores que quieren una interfaz de chat sencilla y minimalista tipo asistente.** El diseño de Layla centrado en personajes y personas añade complejidad que los usuarios que solo quieren un chat de preguntas y respuestas sencillo pueden no desear; Private LLM o PocketPal AI tienen un formato más de asistente.',
           '**Lectores con dispositivos de poca RAM o antiguos.** La descripción de la App Store apunta a teléfonos de 8 GB+, y el sitio del desarrollador sitúa los modelos más grandes en 8 GB o más; es más que varias apps competidoras que ejecutan modelos más pequeños cómodamente con 4 GB.',
           '**Lectores que necesitan funciones empresariales o de equipo.** Layla es una app de consumo para un solo usuario, sin consola de administración, licencias compartidas ni facturación de equipo; las organizaciones deberían considerar infraestructura de LLM local autoalojada del lado del servidor en su lugar.',
@@ -1437,7 +1461,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             'App': 'Layla',
             'Plataformas': 'Android, iPhone/iPad (también Mac/Vision Pro según la ficha de la App Store)',
-            'Precio': '$19.99 única vez, más niveles de compra dentro de la app con nombre propio',
+            'Precio': '22,99 € / 21,99 € (Google Play) única vez, más niveles de compra dentro de la app con nombre propio',
             'Local vs. nube': 'Local por diseño; modo opcional Layla Cloud activable',
             'Diferencia clave': 'Enfoque de compañero/rol: personas, chat grupal, voces, generación local de imágenes',
           },
@@ -1451,15 +1475,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             'App': 'Private LLM',
             'Plataformas': 'iPhone/iPad/Mac (solo Apple)',
-            'Precio': '$4.99 única vez',
+            'Precio': '5,99 € única vez',
             'Local vs. nube': 'Totalmente local; sin respaldo en la nube, según la etiqueta de privacidad de la App Store',
             'Diferencia clave': 'Más de 140 modelos curados con cuantización OmniQuant/GPTQ; estilo asistente, no centrada en el rol',
           },
           {
             'App': '[Enclave AI](/es/power-local-llm/enclave-ai-review)',
-            'Plataformas': 'Ver el análisis completo para el soporte de plataformas actual',
-            'Precio': 'Ver ficha actual',
-            'Local vs. nube': 'Ver análisis completo',
+            'Plataformas': 'iPhone/iPad',
+            'Precio': 'Gratis; suscripción Pro opcional',
+            'Local vs. nube': 'En el dispositivo; nube opcional con Pro',
             'Diferencia clave': 'Asistente en el dispositivo centrado en Apple con integración de Siri/Shortcuts',
           },
           {
@@ -1474,7 +1498,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Plataformas': 'iOS/Mac (código abierto, GitHub: [guinmoon/LLMFarm](https://github.com/guinmoon/LLMFarm))',
             'Precio': 'Gratis, código abierto',
             'Local vs. nube': 'Totalmente local',
-            'Diferencia clave': 'Fue retirada de la App Store y TestFlight según su propio README de GitHub; verifique la disponibilidad actual antes de confiar en ella',
+            'Diferencia clave': 'Según su README de GitHub, no está disponible temporalmente en TestFlight ni App Store: compruébelo antes de usarla',
           },
           {
             'App': '[Maid](https://github.com/Mobile-Artificial-Intelligence/maid)',
@@ -1485,7 +1509,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'App': '[ChatterUI](https://github.com/Vali-98/ChatterUI)',
-            'Plataformas': 'Android (compilación desde el código fuente)',
+            'Plataformas': 'Android (APK en GitHub)',
             'Precio': 'Gratis, código abierto (AGPL-3.0)',
             'Local vs. nube': 'Local mediante GGUF/llama.cpp, o conexión a APIs remotas si se configura',
             'Diferencia clave': 'Soporte de Character Card v2 para rol, totalmente de código abierto, configuración más técnica',
@@ -1499,13 +1523,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'App': '[AnythingLLM Mobile](https://anythingllm.com/mobile)',
-            'Plataformas': 'Android (iOS planeado)',
+            'Plataformas': 'Android',
             'Precio': 'Gratis, código abierto',
             'Local vs. nube': 'En el dispositivo mediante Cactus Compute, o combinado con un servidor autoalojado',
             'Diferencia clave': 'Diseñada para combinarse con un espacio de trabajo de AnythingLLM autoalojado, no una app de compañero independiente',
           },
         ],
-        note: 'Los detalles de plataforma, precio y funciones de las apps de terceros cambian con frecuencia; verifique las particularidades actuales en la ficha de cada app antes de decidir. La disponibilidad de LLM Farm en la App Store en particular debería reverificarse, ya que su propio README de GitHub la describía como retirada de la App Store.',
+        note: 'Los detalles de plataforma, precio y funciones de apps de terceros cambian con frecuencia: compruebe la ficha de cada app antes de decidir. LLM Farm en particular debe revisarse, ya que su README de GitHub indica que no está disponible temporalmente.',
       },
       faq: {
         id: 'faq',
@@ -1513,7 +1537,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: '¿Es gratis Layla?',
-            a: 'Parcialmente. La app principal Layla cuesta $19.99 como compra única tanto en la App Store como en Google Play, mientras que la [página de descarga](https://www.layla-network.ai/download) del desarrollador ofrece una versión gratuita con funciones limitadas como APK directo para Android. Las páginas oficiales no mencionan ningún código de compra ni clave de licencia, así que desconfíe de los sitios que prometen un "código de compra" gratuito. La App Store de EE. UU. también lista planes dentro de la app (Monarch, Birdwing, Blue Morpho) con precios mensuales y anuales. Layla Cloud, una app independiente, es gratuita de descargar en la App Store.',
+            a: 'Parcialmente. La app principal Layla cuesta 22,99 € (App Store; Google Play: 21,99 €) como compra única tanto en la App Store como en Google Play, mientras que la [página de descarga](https://www.layla-network.ai/download) del desarrollador ofrece una versión gratuita con funciones limitadas como APK directo para Android. Las páginas oficiales no mencionan ningún código de compra ni clave de licencia, así que desconfíe de los sitios que prometen un "código de compra" gratuito. La App Store española también lista planes dentro de la app (Monarch, Birdwing, Blue Morpho) con precios mensuales y anuales. Layla Cloud, una app independiente, es gratuita de descargar en la App Store. En iPhone y iPad, la opción gratuita del desarrollador es [Layla (Cloud)](https://apps.apple.com/us/app/layla-cloud/id6764344419), que usa modelos alojados y necesita conexión a internet.',
           },
           {
             q: '¿Funciona Layla completamente sin conexión, sin ningún componente de nube en absoluto?',
@@ -1541,7 +1565,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '¿Puede Layla conectarse a un PC o a un servidor?',
-            a: 'Sí, mediante [Layla-Server](https://github.com/l3utterfly/Layla-Server), el proyecto de código abierto del desarrollador: un envoltorio con licencia Apache-2.0 en torno a llama-server (o a cualquier servidor compatible con OpenAI) que reenvía las solicitudes mediante WebRTC para que la app Layla pueda llegar a su PC desde cualquier lugar. Una publicación del blog del desarrollador describe además cómo ejecutar Layla en Windows mediante BlueStacks y apuntarla a LM Studio a través de una API compatible con OpenAI. Layla Cloud es otra cosa: es el modo alojado del desarrollador, no su propio servidor.',
+            a: 'Sí, mediante [Layla-Server](https://github.com/l3utterfly/Layla-Server), el proyecto de código abierto del desarrollador: un envoltorio con licencia Apache-2.0 en torno a llama-server (o a cualquier servidor compatible con OpenAI) que reenvía las solicitudes mediante WebRTC para que la app Layla pueda llegar a su PC desde cualquier lugar. Una publicación del blog del desarrollador describe además cómo ejecutar Layla en Windows mediante BlueStacks y apuntarla a LM Studio a través de una API compatible con OpenAI. Layla Cloud es otra cosa: es el modo alojado del desarrollador, no su propio servidor. Las notas de las versiones 7.x también mencionan ajustes para servidores compatibles con OpenAI y una mini-app de soporte MCP; PromptQuorum no los ha probado.',
           },
           {
             q: '¿Es Layla de código abierto?',
@@ -1553,7 +1577,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '¿Es fiable Layla? ¿Reportan problemas los usuarios?',
-            a: 'Layla tiene una calificación de 3.8/5 sobre 33 valoraciones en la App Store al momento del análisis. Algunas reseñas públicas de la App Store mencionan fallos y funciones sin conexión poco fiables, especialmente en la importación de modelos personalizados en iOS. Este análisis no ha verificado de forma independiente la estabilidad actual de la app; trate esto como observaciones reportadas por usuarios y pruebe la app dentro del plazo de devolución de su plataforma antes de confiar en ella.',
+            a: 'Layla tiene 4,0/5 con 41 valoraciones en la App Store de EE. UU. y 3,9/5 con 643 reseñas en Google Play. Algunas reseñas públicas de la App Store informan de cierres y funciones sin conexión poco fiables, sobre todo al importar modelos personalizados en iOS. Este análisis no ha verificado la estabilidad actual: trátelo como observaciones de usuarios. Los términos del desarrollador excluyen reembolsos, así que pruebe antes una versión gratuita.',
           },
           {
             q: '¿Es la app de compañero de IA "Layla" la misma empresa que el planificador de viajes con IA "Layla" adquirido por Expedia?',
@@ -1561,7 +1585,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '¿Cómo se compara Layla con PocketPal AI o Private LLM?',
-            a: 'Layla es una app de pago, de código cerrado, de $19.99, centrada en compañero/rol, con un modo de nube opcional activable, disponible tanto en Android como en iOS. PocketPal AI es gratis, de código abierto y no tiene ninguna función de chat en la nube integrada. Private LLM es una app de pago ($4.99), de código cerrado, exclusiva de Apple, tipo asistente, con una biblioteca de modelos curados más grande y sin respaldo en la nube según su etiqueta de privacidad de la App Store. Elija Layla para profundidad de compañero/rol en ambas plataformas móviles; elija PocketPal AI para una opción gratuita, totalmente local y de código abierto; elija Private LLM para una experiencia de asistente pulida y exclusiva de Apple.',
+            a: 'Layla es una app de pago, de código cerrado, desde 21,99 €, centrada en compañero/rol, con un modo de nube opcional activable, disponible tanto en Android como en iOS. PocketPal AI es gratis, de código abierto y no tiene ninguna función de chat en la nube integrada. Private LLM es una app de pago (5,99 €), de código cerrado, exclusiva de Apple, tipo asistente, con una biblioteca de modelos curados más grande y sin respaldo en la nube según su etiqueta de privacidad de la App Store. Elija Layla para profundidad de compañero/rol en ambas plataformas móviles; elija PocketPal AI para una opción gratuita, totalmente local y de código abierto; elija Private LLM para una experiencia de asistente pulida y exclusiva de Apple.',
+          },
+          {
+            q: '¿Cómo funciona la app Layla?',
+            a: 'Instale la app, deje que descargue un modelo de lenguaje (unos 4 GB, según la ficha de la tienda), elija un modo de uso y un personaje y empiece a chatear. Según el [desarrollador](https://www.layla-network.ai), una vez descargado el modelo el chat funciona en el teléfono sin conexión. Descargar modelos y usar Layla Cloud requiere internet.',
           },
         ],
       },
@@ -1569,7 +1597,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'Veredicto',
         content:
-          'Layla es una entrada genuinamente distintiva en la categoría de IA local móvil: apuesta por funciones de compañero y rol —personas, chat grupal, más de 100 voces y generación local de imágenes— que apps de chat más simples como PocketPal AI o Private LLM no intentan, y su precio único de $19.99 cubre tanto Android como iOS con una sola compra. La historia de privacidad es más matizada que una simple afirmación de "totalmente sin conexión": la propia política del desarrollador describe un núcleo local por defecto con una advertencia explícita antes de cualquier transmisión de datos, pero la app también incluye un modo opcional Layla Cloud que sí recopila datos de conversación anonimizados una vez que el usuario lo activa, un diseño notablemente distinto al de una app sin ningún camino de nube integrado en absoluto. Junto con un cliente de código cerrado, tres niveles de compra dentro de la app cuyo contenido exacto no es del todo público, y reportes de usuarios sobre problemas de fiabilidad en funciones sin conexión y de modelos personalizados en iOS, Layla se adapta a lectores que quieren específicamente su conjunto de funciones de persona/rol y aceptan esa compensación de privacidad. Los lectores que quieran la garantía solo local más sólida disponible, transparencia total del código fuente o el costo más bajo deberían empezar con [PocketPal AI](/es/power-local-llm/pocketpal-ai-review) en su lugar.',
+          'Layla es una entrada genuinamente distintiva en la categoría de IA local móvil: apuesta por funciones de compañero y rol —personas, chat grupal, más de 100 voces y generación local de imágenes— que apps de chat más simples como PocketPal AI o Private LLM no intentan, y su precio único desde 21,99 € se paga en cada tienda (la compra en Android va ligada a su cuenta de Google; la de iPhone, a su Apple ID). La historia de privacidad es más matizada que una simple afirmación de "totalmente sin conexión": la propia política del desarrollador describe un núcleo local por defecto con una advertencia explícita antes de cualquier transmisión de datos, pero la app también incluye un modo opcional Layla Cloud que sí recopila datos de conversación anonimizados una vez que el usuario lo activa, un diseño notablemente distinto al de una app sin ningún camino de nube integrado en absoluto. Junto con un cliente de código cerrado, tres niveles de compra dentro de la app cuyo contenido exacto no es del todo público, y reportes de usuarios sobre problemas de fiabilidad en funciones sin conexión y de modelos personalizados en iOS, Layla se adapta a lectores que quieren específicamente su conjunto de funciones de persona/rol y aceptan esa compensación de privacidad. Los lectores que quieran la garantía solo local más sólida disponible, transparencia total del código fuente o el costo más bajo deberían empezar con [PocketPal AI](/es/power-local-llm/pocketpal-ai-review) en su lugar.',
       },
       sources: {
         id: 'sources',
@@ -1579,6 +1607,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Layla en Google Play](https://play.google.com/store/apps/details?id=com.layla) — disponibilidad y precios para Android.',
           '[Sitio oficial de Layla](https://www.layla-network.ai) y [página de descarga](https://www.layla-network.ai/download) — resumen del producto, APK gratuito, notas sobre la restauración de compras y orientación sobre la RAM.',
           '[Política de privacidad de Layla](https://blog.layla-network.ai/privacy) — manejo de datos local vs. nube, alcance de Layla Cloud y divulgaciones de recopilación de datos.',
+          '[Términos y condiciones de Layla](https://www.layla-network.ai/terms-and-conditions) — política de reembolso, reglas de uso razonable de Layla Cloud y aviso de uso para entretenimiento.',
           '[Layla (Cloud) en la App Store](https://apps.apple.com/gb/app/layla-cloud/id6764344419) — la ficha de la app separada del modo de nube opcional.',
           '[l3utterfly en GitHub](https://github.com/l3utterfly) y [l3utterfly en Hugging Face](https://huggingface.co/l3utterfly) — publicaciones de modelos de la marca Layla y proyectos de infraestructura relacionados ([Layla-Server](https://github.com/l3utterfly/Layla-Server), [Layla SDK](https://github.com/l3utterfly/layla-sdk)).',
         ],
@@ -1588,7 +1617,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Lecturas relacionadas',
         items: [
           '[Análisis de PocketPal AI](/es/power-local-llm/pocketpal-ai-review) — una alternativa gratuita, totalmente de código abierto y totalmente local, sin función de chat en la nube integrada.',
-          '[Análisis de Private LLM](/es/power-local-llm/private-llm-review) — una app de $4.99 exclusiva de Apple, tipo asistente, con una biblioteca de modelos curados más grande.',
+          '[Análisis de Private LLM](/es/power-local-llm/private-llm-review) — una app de 5,99 € exclusiva de Apple, tipo asistente, con una biblioteca de modelos curados más grande.',
           '[Análisis de Enclave AI](/es/power-local-llm/enclave-ai-review) — otra app de IA en el dispositivo centrada en Apple, para comparar.',
           "[Análisis de Backyard AI: chat de personajes de IA local y rol (cerrado)](/es/power-local-llm/backyard-ai-review-local-roleplay) — servicio cerrado; el análisis explica lo que pasó.",
           '[Mejores apps de LLM local para Android en 2026](/es/power-local-llm/best-local-llm-apps-android-2026) — el resumen más amplio de apps para Android, para comparar.',
@@ -1600,7 +1629,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   fr: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-06',
-    dateModified: '2026-10-30',
+    dateModified: '2026-12-13',
     next_refresh_due: '2027-04-30',
     designSkin: 'hub',
     theme: 'Mobile & Edge LLMs',
@@ -1608,11 +1637,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'Layla: Avis — Application de Compagnon IA Local pour Android et iOS',
     seoTitle: 'Layla Avis: App IA Locale, Cloud, Serveur et Prix',
     intro:
-      'Layla, développée par [Layla Network Pty Ltd](https://www.layla-network.ai) — une société enregistrée en Australie également liée sur GitHub au développeur [l3utterfly](https://github.com/l3utterfly), qui publie la famille de modèles à poids ouverts affinés "Layla" —, est une application payante pour Android et iOS conçue autour d\'un compagnon IA personnel fonctionnant localement sur le téléphone, avec des fonctionnalités de persona, de jeu de rôle et de personnage qui vont au-delà du simple chat. Elle coûte [19,99 $ en achat unique](https://apps.apple.com/us/app/layla/id6456886656) sur l\'App Store comme sur Google Play, et la fiche de l\'App Store affiche en plus trois paliers d\'achat intégré nommés. Le chat principal de Layla est conçu pour fonctionner entièrement sur l\'appareil via des modèles GGUF avec llama.cpp, mais l\'application propose également un mode cloud optionnel et activé séparément, appelé Layla Cloud, qui n\'est pas actif par défaut — cet avis détaille précisément ce qui fonctionne réellement en local, ce qui n\'y fonctionne pas, ce que cela coûte réellement et à qui l\'application convient, sur la base de la politique de confidentialité du développeur, des fiches des boutiques d\'applications et de la documentation publique, et non de tests pratiques indépendants.',
+      'Layla, développée par [Layla Network Pty Ltd](https://www.layla-network.ai) — une société enregistrée en Australie également liée sur GitHub au développeur [l3utterfly](https://github.com/l3utterfly), qui publie la famille de modèles à poids ouverts affinés "Layla" —, est une application payante pour Android et iOS conçue autour d\'un compagnon IA personnel fonctionnant localement sur le téléphone, avec des fonctionnalités de persona, de jeu de rôle et de personnage qui vont au-delà du simple chat. Elle coûte [22,99 € (App Store ; Google Play : 21,99 €) en achat unique](https://apps.apple.com/us/app/layla/id6456886656) sur l\'App Store comme sur Google Play, et la fiche de l\'App Store affiche en plus trois paliers d\'achat intégré nommés. Le chat principal de Layla est conçu pour fonctionner entièrement sur l\'appareil via des modèles GGUF avec llama.cpp, mais l\'application propose également un mode cloud optionnel et activé séparément, appelé Layla Cloud, qui n\'est pas actif par défaut — cet avis détaille précisément ce qui fonctionne réellement en local, ce qui n\'y fonctionne pas, ce que cela coûte réellement et à qui l\'application convient, sur la base de la politique de confidentialité du développeur, des fiches des boutiques d\'applications et de la documentation publique, et non de tests pratiques indépendants.',
     metaDescription:
-      'Avis Layla : compagnon IA local à 19,99 $ (achat unique) sur Android et iPhone. Layla Cloud, serveur, formules, APK gratuit limité et confidentialité.',
+      'Avis Layla : compagnon IA local dès 21,99 € (achat unique) sur Android et iPhone. Layla Cloud, serveur, formules, APK gratuit limité et confidentialité.',
     twitterDescription:
-      'Avis Layla : une application de compagnon IA locale à 19,99 $ pour Android et iOS, avec fonctions de jeu de rôle et de persona. Ce qui fonctionne sur l\'appareil, ce que collecte Layla Cloud, l\'APK gratuit, et la comparaison avec PocketPal AI et Private LLM.',
+      'Avis Layla : une application de compagnon IA locale dès 21,99 € pour Android et iOS, avec fonctions de jeu de rôle et de persona. Ce qui fonctionne sur l\'appareil, ce que collecte Layla Cloud, l\'APK gratuit, et la comparaison avec PocketPal AI et Private LLM.',
     audience:
       'Utilisateurs Android et iOS envisageant une application payante de compagnon/jeu de rôle IA locale, qui ont besoin de savoir précisément ce qui reste local par rapport à ce que collecte un mode cloud optionnel, ainsi que les prix exacts et les réserves de fiabilité issues d\'avis publics sur les boutiques d\'applications.',
     readTime: '11 min de lecture',
@@ -1636,20 +1665,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: ['Llama2 7B Layla', 'OpenLLaMA 3B v2 Layla', 'Stable Diffusion 1.5'],
     current_hardware_mentioned: ['Android', 'iPhone', 'iPad'],
     leadAnswerBlock:
-      '**Layla est une application à achat unique de 19,99 $ pour Android et iOS, développée par [Layla Network Pty Ltd](https://www.layla-network.ai), qui exécute des modèles de langage GGUF sur l\'appareil pour un compagnon IA basé sur des personas, avec personnages de jeu de rôle, voix et génération d\'images.** Selon la propre [politique de confidentialité](https://blog.layla-network.ai/privacy) du développeur, la fonctionnalité principale de l\'application est conçue pour fonctionner hors ligne, et celle-ci affiche un avertissement avant que des données ne quittent l\'appareil — mais Layla propose également un mode cloud optionnel et activé séparément, appelé Layla Cloud, ce qui diffère de la conception entièrement locale, sans aucune composante cloud, d\'une application comme [PocketPal AI](/fr/power-local-llm/pocketpal-ai-review). Les lecteurs souhaitant la garantie la plus forte possible qu\'aucune donnée ne touche jamais un serveur devraient bien évaluer cette distinction avant d\'acheter.',
+      '**Layla est une application à achat unique de 22,99 € (App Store ; Google Play : 21,99 €) pour Android et iOS, développée par [Layla Network Pty Ltd](https://www.layla-network.ai), qui exécute des modèles de langage GGUF sur l\'appareil pour un compagnon IA basé sur des personas, avec personnages de jeu de rôle, voix et génération d\'images.** Selon la propre [politique de confidentialité](https://blog.layla-network.ai/privacy) du développeur, la fonctionnalité principale de l\'application est conçue pour fonctionner hors ligne, et celle-ci affiche un avertissement avant que des données ne quittent l\'appareil — mais Layla propose également un mode cloud optionnel et activé séparément, appelé Layla Cloud, ce qui diffère de la conception entièrement locale, sans aucune composante cloud, d\'une application comme [PocketPal AI](/fr/power-local-llm/pocketpal-ai-review). Les lecteurs souhaitant la garantie la plus forte possible qu\'aucune donnée ne touche jamais un serveur devraient bien évaluer cette distinction avant d\'acheter.',
     quickAnswerTop: {
       fr: {
         question: 'Layla est-elle une application IA entièrement hors ligne, uniquement locale ?',
         answer:
           'En grande partie, mais pas totalement. Le chat principal et les fonctions de personnage de Layla sont conçus pour fonctionner sur l\'appareil via des modèles GGUF, et sa politique de confidentialité indique que l\'application avertit avant que des données ne quittent le téléphone. Layla propose toutefois aussi un mode cloud optionnel et activé séparément, appelé Layla Cloud, qui collecte bien des données de conversation anonymisées lorsqu\'il est actif — Layla n\'est donc pas une application strictement locale comme le sont certains concurrents.',
         bullets: [
-          'Achat unique de 19,99 $ sur l\'[App Store](https://apps.apple.com/us/app/layla/id6456886656) et [Google Play](https://play.google.com/store/apps/details?id=com.layla), plus trois paliers d\'achat intégré nommés.',
+          'Achat unique de 22,99 € (App Store ; Google Play : 21,99 €) sur l\'[App Store](https://apps.apple.com/us/app/layla/id6456886656) et [Google Play](https://play.google.com/store/apps/details?id=com.layla), plus trois paliers d\'achat intégré nommés.',
           'Le chat principal fonctionne sur l\'appareil via des modèles GGUF avec llama.cpp ; la politique de confidentialité du développeur indique qu\'un avertissement s\'affiche avant toute sortie de données de l\'appareil.',
           'Layla Cloud est un mode séparé et facultatif qui collecte des données de conversation anonymisées lorsqu\'il est activé — il est désactivé sauf activation explicite.',
           'Axée sur le jeu de rôle : personnages de persona, conversations de groupe, plus de 100 voix TTS et génération locale d\'images via Stable Diffusion 1.5, selon les fiches des boutiques d\'applications.',
-          'La note sur l\'App Store est de 3,8/5 sur 33 évaluations au moment de l\'évaluation ; certains avis signalent des fonctions hors ligne peu fiables — à considérer comme des signalements d\'utilisateurs, non vérifiés de façon indépendante par PromptQuorum.',
+          'App Store US : 4,0/5 sur 41 notes ; Google Play : 3,9/5 sur 643 avis. Certains signalent des fonctions hors ligne peu fiables — signalé par des utilisateurs, non vérifié par PromptQuorum.',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -1680,7 +1709,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         snippetBlocks: [
           {
             type: 'one-sentence',
-            text: 'Layla est une application Android et iOS à achat unique de 19,99 $, développée par Layla Network Pty Ltd, qui exécute des modèles de langage GGUF sur l\'appareil pour un compagnon IA basé sur des personas, avec en plus un mode cloud optionnel appelé Layla Cloud.',
+            text: 'Layla est une application Android et iOS à achat unique de 22,99 € (App Store ; Google Play : 21,99 €), développée par Layla Network Pty Ltd, qui exécute des modèles de langage GGUF sur l\'appareil pour un compagnon IA basé sur des personas, avec en plus un mode cloud optionnel appelé Layla Cloud.',
           },
           {
             type: 'plain-terms',
@@ -1688,13 +1717,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          'Prix : [achat unique de 19,99 $](https://apps.apple.com/us/app/layla/id6456886656) sur l\'App Store et Google Play, plus trois formules d\'achat intégré nommées (chacune aussi proposée avec un prix annuel) dont le contenu exact n\'est pas entièrement détaillé sur la fiche publique ; le site du développeur propose aussi un APK gratuit aux fonctions limitées.',
-          'Version : la version 7.6.0 est la version actuelle sur l\'App Store et sur Google Play, où la dernière mise à jour est indiquée au 19 octobre 2026.',
+          'Prix : [achat unique de 22,99 € (App Store ; Google Play : 21,99 €)](https://apps.apple.com/us/app/layla/id6456886656) sur l\'App Store et Google Play, plus trois formules d\'achat intégré nommées (chacune aussi proposée avec un prix annuel) dont le contenu exact n\'est pas entièrement détaillé sur la fiche publique ; le site du développeur propose aussi un APK gratuit aux fonctions limitées.',
+          'Version : 7.8.1 sur l\'App Store et 7.8.2 sur Google Play, qui indique une dernière mise à jour le 29 novembre 2026.',
           'Développeur : [Layla Network Pty Ltd](https://www.layla-network.ai), une société enregistrée en Australie ; les modèles affinés de la marque Layla sur Hugging Face sont publiés sous le compte GitHub [l3utterfly](https://github.com/l3utterfly).',
           'Le chat principal fonctionne sur l\'appareil via des modèles GGUF avec llama.cpp ; l\'application prend également en charge les backends de modèles LiteRT-LM et PTE (ExecuTorch), ainsi que la génération locale d\'images via Stable Diffusion 1.5, selon les propres billets techniques du développeur.',
           'Confidentialité : selon la [politique de confidentialité](https://blog.layla-network.ai/privacy) du développeur, la fonctionnalité principale est conçue pour fonctionner hors ligne et l\'application avertit avant que des données ne quittent l\'appareil — à l\'exception du mode séparé et optionnel Layla Cloud, désactivé par défaut.',
-          'Orientation compagnon et jeu de rôle : personas personnalisables, conversations de groupe, plus de 100 voix et animation de personnage Live2D, ce qui la distingue des applications de chat plus sobres de cette catégorie.',
-          'Note sur l\'App Store : 3,8/5 sur 33 évaluations au moment de l\'évaluation ; certains avis signalent des plantages et un comportement hors ligne peu fiable — un signalement d\'utilisateurs que cet avis n\'a pas vérifié de façon indépendante.',
+          'Orientation compagnon et jeu de rôle : personas personnalisables, conversations de groupe, plus de 100 voix et avatars 3D VRM, ce qui la distingue des applications de chat plus sobres de cette catégorie.',
+          'Notes : 4,0/5 sur 41 notes sur l\'App Store US et 3,9/5 sur 643 avis sur Google Play (plus de 10 000 téléchargements) ; certains signalent des plantages et un fonctionnement hors ligne peu fiable — signalé par des utilisateurs, non vérifié.',
         ],
         callouts: [
           {
@@ -1703,7 +1732,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             type: 'note',
-            text: 'Cet avis se fonde sur la politique de confidentialité publique de Layla, les fiches App Store et Google Play, le site et les billets techniques du développeur et des avis d\'utilisateurs publiquement visibles, revérifiés par rapport à la version 7.6.0. PromptQuorum n\'a pas réalisé de tests pratiques ni de benchmarks indépendants de Layla pour cet avis.',
+            text: 'Cet avis se fonde sur la politique de confidentialité publique de Layla, les fiches App Store et Google Play, le site et les billets techniques du développeur et des avis d\'utilisateurs publiquement visibles, revérifiés par rapport à la version 7.8. PromptQuorum n\'a pas réalisé de tests pratiques ni de benchmarks indépendants de Layla pour cet avis.',
           },
         ],
       },
@@ -1725,7 +1754,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           'Éditeur : [Layla Network Pty Ltd](https://www.layla-network.ai), enregistrée à Southport, Queensland, Australie.',
-          'Lancement public : vers août 2023, selon des annuaires d\'applications tiers.',
+          'Lancement public : août 2023 (l\'App Store indique le 9 août 2023 comme première publication).',
           'Développement des modèles : modèles à poids ouverts affinés de la marque Layla publiés sur Hugging Face sous le compte GitHub [l3utterfly](https://github.com/l3utterfly).',
           'Projets connexes : [Layla-Server](https://github.com/l3utterfly/Layla-Server) (connecter l\'application à un backend PC auto-hébergé via WebRTC) et [Layla SDK](https://github.com/l3utterfly/layla-sdk) (créer des mini-applications à l\'intérieur de Layla), toutes deux sous licence Apache-2.0.',
           'Le code source de l\'application cliente n\'est pas public — contrairement à PocketPal AI ou Maid, l\'application Layla elle-même est à code source fermé même si certains de ses modèles sous-jacents sont à poids ouverts.',
@@ -1740,7 +1769,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         numberedItems: [
           {
             title: 'Acheter et installer l\'application',
-            whyItMatters: 'Téléchargez Layla depuis l\'[App Store](https://apps.apple.com/us/app/layla/id6456886656) (19,99 $) ou [Google Play](https://play.google.com/store/apps/details?id=com.layla) (19,99 $). La [page de téléchargement](https://www.layla-network.ai/download) du développeur propose aussi un APK direct pour Android, qui inclut une version gratuite aux fonctions limitées ; elle n\'indique pas lesquelles sont limitées. Téléchargez l\'APK uniquement depuis le site du développeur : la page avertit que les APK modifiés provenant de tiers peuvent contenir des malwares et ne reçoivent pas de mises à jour.',
+            whyItMatters: 'Téléchargez Layla depuis l\'[App Store](https://apps.apple.com/us/app/layla/id6456886656) (22,99 €) ou [Google Play](https://play.google.com/store/apps/details?id=com.layla) (21,99 €). La [page de téléchargement](https://www.layla-network.ai/download) du développeur propose aussi un APK direct pour Android, qui inclut une version gratuite aux fonctions limitées ; elle n\'indique pas lesquelles sont limitées. Téléchargez l\'APK uniquement depuis le site du développeur : la page avertit que les APK modifiés provenant de tiers peuvent contenir des malwares et ne reçoivent pas de mises à jour.',
           },
           {
             title: 'Laisser l\'application télécharger son modèle par défaut',
@@ -1759,7 +1788,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             whyItMatters: 'Le chat local et la génération d\'images ne nécessitent pas de connexion réseau une fois un modèle téléchargé. Layla Cloud est un mode séparé et optionnel qu\'il faut explicitement installer ou activer — il ne fait pas partie de l\'expérience locale par défaut décrite ci-dessus.',
           },
         ],
-        note: 'Certains avis App Store et Google Play signalent que le chargement de modèles hors ligne et l\'importation de modèles personnalisés ont été peu fiables dans les versions précédentes, notamment sur iOS. Cet avis n\'a pas vérifié de façon indépendante la stabilité actuelle — testez la configuration initiale pendant le délai de remboursement de votre plateforme avant de vous y fier.',
+        note: 'Certains avis App Store et Google Play signalent que le chargement de modèles hors ligne et l\'importation de modèles personnalisés ont été peu fiables dans les versions précédentes, notamment sur iOS. Cet avis n\'a pas vérifié de façon indépendante la stabilité actuelle — les [conditions](https://www.layla-network.ai/terms-and-conditions) du développeur excluent tout remboursement des achats de l\'application et des abonnements intégrés (les règles des boutiques sont distinctes) ; essayez d\'abord une version gratuite.',
       },
       modelsSupported: {
         id: 'models-supported',
@@ -1808,7 +1837,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'Plateforme': 'Android',
-            'Disponibilité': 'Disponible sur [Google Play](https://play.google.com/store/apps/details?id=com.layla)',
+            'Disponibilité': 'Disponible sur [Google Play](https://play.google.com/store/apps/details?id=com.layla). Nécessite Android 9 ou version ultérieure.',
             'Remarques': 'La [page de téléchargement](https://www.layla-network.ai/download) du développeur propose aussi un APK direct depuis ses propres serveurs, qui inclut une version gratuite aux fonctions limitées.',
           },
           {
@@ -1822,14 +1851,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'pricing',
         title: 'Combien coûte Layla ?',
         content: [
-          '**Layla coûte 19,99 $ en achat unique, aussi bien sur l\'[Apple App Store](https://apps.apple.com/us/app/layla/id6456886656) que sur [Google Play](https://play.google.com/store/apps/details?id=com.layla).** Au-delà de cet achat de base, la fiche de l\'App Store américain affiche trois formules d\'achat intégré nommées — Monarch (4,99 $), Birdwing (19,99 $) et Blue Morpho (29,99 $) —, chacune aussi proposée en formule annuelle (Monarch 49,99 $, Birdwing 169,99 $, Blue Morpho 249,99 $). Les formules annuelles listées suggèrent une facturation récurrente ; vérifiez donc sur l\'écran d\'achat si une formule se renouvelle. La fiche publique ne détaille pas ce que débloque chaque formule (par exemple, des crédits d\'usage cloud, des personnages premium ou des voix supplémentaires) ; confirmez-le dans l\'application avant d\'acheter.',
-          'La [page de téléchargement](https://www.layla-network.ai/download) et la FAQ du site du développeur décrivent une version gratuite aux fonctions limitées, disponible en APK direct pour Android et distincte des fiches payantes des boutiques. Elles ne mentionnent ni code d\'achat ni clé de licence pour celle-ci et n\'indiquent pas quelles fonctions sont limitées. Layla Network indique que l\'application complète est un achat unique, et non un abonnement.',
+          '**Layla coûte 22,99 € (App Store ; Google Play : 21,99 €) en achat unique, aussi bien sur l\'[Apple App Store](https://apps.apple.com/us/app/layla/id6456886656) que sur [Google Play](https://play.google.com/store/apps/details?id=com.layla).** Au-delà de cet achat de base, la fiche de l\'App Store français affiche trois formules d\'achat intégré nommées — Monarch (5,99 €), Birdwing (22,99 €) et Blue Morpho (34,99 €) —, chacune aussi proposée en formule annuelle (Monarch 59,99 €, Birdwing 199,99 €, Blue Morpho 299,99 €). Les formules annuelles listées suggèrent une facturation récurrente ; vérifiez donc sur l\'écran d\'achat si une formule se renouvelle. La fiche publique ne détaille pas ce que débloque chaque formule (par exemple, des crédits d\'usage cloud, des personnages premium ou des voix supplémentaires) ; confirmez-le dans l\'application avant d\'acheter. Prix des boutiques au 13 décembre 2026.',
+          'La [page de téléchargement](https://www.layla-network.ai/download) et la FAQ du site du développeur décrivent une version gratuite aux fonctions limitées, disponible en APK direct pour Android et distincte des fiches payantes des boutiques. Elles ne mentionnent ni code d\'achat ni clé de licence pour celle-ci et n\'indiquent pas quelles fonctions sont limitées. Layla Network indique que l\'application complète est un achat unique, et non un abonnement. Sur iPhone et iPad, l\'option gratuite du développeur est [Layla (Cloud)](https://apps.apple.com/us/app/layla-cloud/id6764344419), qui utilise des modèles hébergés et nécessite une connexion internet. Selon les [conditions](https://www.layla-network.ai/terms-and-conditions), Layla ne rembourse ni les achats de l\'application ni les abonnements intégrés ; les règles de remboursement des boutiques sont distinctes.',
           'Layla Cloud, le mode de chat cloud optionnel et séparé, est proposé au téléchargement gratuit en tant qu\'application distincte sur l\'App Store, sans achat intégré affiché ; la question de savoir si l\'usage continu de Layla Cloud nécessite un abonnement ou des crédits au-delà du palier gratuit n\'est pas détaillée dans la fiche publique consultée pour cet article.',
         ],
         items: [
-          '**Application de base :** achat unique de 19,99 $ sur l\'App Store et Google Play — aucun abonnement requis pour l\'achat de base lui-même.',
-          '**Formules d\'achat intégré :** Monarch (4,99 $), Birdwing (19,99 $), Blue Morpho (29,99 $), chacune aussi proposée en formule annuelle (49,99 $, 169,99 $, 249,99 $) sur l\'App Store américain ; contenu exact non entièrement détaillé publiquement.',
-          '**Version gratuite/limitée :** un APK direct depuis la [page de téléchargement](https://www.layla-network.ai/download) du développeur, aux fonctions limitées et sans code d\'achat mentionné — distinct des fiches payantes des boutiques.',
+          '**Application de base :** achat unique de 22,99 € (App Store ; Google Play : 21,99 €) sur l\'App Store et Google Play — aucun abonnement requis pour l\'achat de base lui-même.',
+          '**Formules d\'achat intégré :** Monarch (5,99 €), Birdwing (22,99 €), Blue Morpho (34,99 €), chacune aussi proposée en formule annuelle (59,99 €, 199,99 €, 299,99 €) sur l\'App Store français ; contenu exact non entièrement détaillé publiquement.',
+          '**Version gratuite/limitée :** un APK direct depuis la [page de téléchargement](https://www.layla-network.ai/download) du développeur, aux fonctions limitées et sans code d\'achat mentionné — distinct des fiches payantes des boutiques. Sur iPhone et iPad, l\'option gratuite du développeur est [Layla (Cloud)](https://apps.apple.com/us/app/layla-cloud/id6764344419), qui utilise des modèles hébergés et nécessite une connexion internet.',
           '**Layla Cloud :** une application compagnon distincte et gratuite au téléchargement pour le chat de personnage basé sur le cloud ; sa propre structure de coûts au-delà du palier gratuit n\'est pas détaillée dans la fiche publique.',
         ],
       },
@@ -1866,10 +1895,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Personnalités personnalisables.** Les utilisateurs peuvent créer ou télécharger des personnages IA avec des personas distincts plutôt que de discuter avec une identité d\'assistant unique et fixe.',
           '**Conversations de groupe.** Selon la fiche de l\'application, plusieurs personnages peuvent participer au même fil de conversation.',
           '**Plus de 100 voix.** L\'application mentionne une large bibliothèque de voix pour les réponses de personnage en synthèse vocale.',
-          '**Animation de personnage Live2D.** Des représentations visuelles et animées des personnages plutôt qu\'une interface purement textuelle.',
+          '**Avatars 3D VRM.** Le site du développeur décrit un rendu 3D en temps réel des personnages, avec expressions et synchronisation labiale.',
           '**Génération locale d\'images.** Un pipeline Stable Diffusion 1.5 intégré fonctionne sur l\'appareil pour les images de personnages ou de scènes, selon les billets techniques du développeur.',
           '**Agents programmables (Python).** Les utilisateurs avancés peuvent scripter des comportements de type agent en Python, selon la propre description de l\'application.',
           '**Aucun filtre de contenu intégré pour l\'inférence locale.** Comme la génération locale s\'exécute entièrement sur le matériel de l\'appareil, les propres documents du développeur la décrivent comme dépourvue de couche de modération de contenu côté serveur pour ce mode — un choix de conception délibéré, qui reporte la responsabilité d\'un usage approprié sur l\'utilisateur individuel plutôt que sur un système de modération hébergé.',
+          '**Modes d\'usage.** Le site du développeur cite Personal assistant, Basic, Friend, Roleplay, Image generation, Cloud et Expert ; le mode Cloud envoie les requêtes à un fournisseur hébergé.',
+          '**Fiches de personnage et lorebooks.** Selon le développeur, vous pouvez télécharger des personnages du Character Hub ou importer des cartes Tavern PNG et des lorebooks SillyTavern.',
+          '**Serveur personnel et outils.** Les notes de version 7.x mentionnent des réglages pour serveurs compatibles OpenAI et une mini-application MCP ; PromptQuorum ne les a pas testés.',
         ],
         note: 'La disponibilité des fonctionnalités, la taille de la bibliothèque de voix et certaines intégrations de modèles ont changé selon les versions de l\'application ; vérifiez la disponibilité actuelle des fonctionnalités dans l\'application plutôt que de supposer que tout ce qui est décrit dans un ancien matériel marketing s\'applique encore sans changement.',
       },
@@ -1895,7 +1927,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           {
             'Avantage': 'Profondeur du compagnon et du jeu de rôle',
-            'Portée en usage réel': 'Personnages de persona, chat de groupe, plus de 100 voix et animation Live2D vont au-delà d\'une simple interface de chat.',
+            'Portée en usage réel': 'Personnages de persona, chat de groupe, plus de 100 voix et avatars 3D VRM vont au-delà d\'une simple interface de chat.',
             'Limite / réserve': 'Les lecteurs souhaitant simplement un chat sobre façon assistant pourraient trouver PocketPal AI ou Private LLM plus simples à utiliser.',
           },
           {
@@ -1914,7 +1946,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Limite / réserve': 'Le code source de l\'application cliente elle-même est fermé, ce qui empêche un audit indépendant de son comportement comme cela serait possible pour PocketPal AI ou Maid.',
           },
           {
-            'Avantage': 'Achat unique de 19,99 $',
+            'Avantage': 'Achat unique dès 21,99 €',
             'Portée en usage réel': 'Aucun abonnement requis pour l\'application de base, sur aucune des deux boutiques.',
             'Limite / réserve': 'Trois formules d\'achat intégré supplémentaires existent (chacune aussi avec un prix annuel), dont le contenu exact n\'est pas entièrement détaillé sur la fiche publique — vérifiez dans l\'application ce que vous achetez exactement et si la formule se renouvelle.',
           },
@@ -1931,7 +1963,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Utilisateurs souhaitant une IA locale de type compagnon/jeu de rôle, et non un simple assistant.** Si les personnages de persona, les conversations de groupe et la sortie vocale comptent davantage qu\'une interface de chat minimale, l\'ensemble des fonctionnalités de Layla est spécifiquement conçu pour ce cas d\'usage.',
           '**Utilisateurs souhaitant la génération locale d\'images en complément du chat.** Le pipeline Stable Diffusion 1.5 intégré permet à une seule application de gérer à la fois le texte et la génération d\'images sur l\'appareil.',
-          '**Utilisateurs à l\'aise avec l\'achat unique d\'une application plutôt qu\'avec un outil gratuit.** 19,99 $ permettent d\'acquérir définitivement l\'application de base sur les deux plateformes mobiles majeures.',
+          '**Utilisateurs à l\'aise avec l\'achat unique d\'une application plutôt qu\'avec un outil gratuit.** À partir de 21,99 €, on peut acquérir définitivement l\'application de base sur les deux plateformes mobiles majeures. Les achats sont propres à chaque boutique et ne passent pas d\'Android à l\'iPhone.',
           '**Utilisateurs lisant attentivement les politiques de confidentialité et acceptant un mode cloud optionnel.** La conception locale par défaut de Layla, avec avertissement explicite avant toute sortie de données, peut constituer un compromis acceptable pour des lecteurs qui n\'ont pas besoin d\'un produit sans aucune capacité cloud du tout.',
         ],
       },
@@ -1940,7 +1972,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'À qui Layla ne convient pas',
         items: [
           '**Lecteurs ayant besoin d\'un produit garanti sans aucune composante cloud.** Layla proposant un mode cloud optionnel (Layla Cloud) qui collecte des données anonymisées une fois activé, les lecteurs souhaitant spécifiquement une application sans jamais aucune fonction cloud à activer devraient plutôt choisir [PocketPal AI](/fr/power-local-llm/pocketpal-ai-review), dont l\'intégralité du code open source ne comporte aucun chemin de chat cloud intégré.',
-          '**Lecteurs souhaitant une application gratuite ou entièrement open source.** Layla est une application payante à code source fermé à 19,99 $ ; PocketPal AI (gratuite, licence MIT) et Maid (gratuite, licence MIT) répondent plutôt à ce besoin.',
+          '**Lecteurs souhaitant une application gratuite ou entièrement open source.** Layla est une application payante à code source fermé dès 21,99 € ; PocketPal AI (gratuite, licence MIT) et Maid (gratuite, licence MIT) répondent plutôt à ce besoin.',
           '**Lecteurs souhaitant une interface de chat simple et minimale façon assistant.** La conception de Layla centrée sur les personnages et les personas ajoute une complexité que les utilisateurs souhaitant un simple chat questions-réponses pourraient ne pas vouloir ; Private LLM ou PocketPal AI sont conçus de façon plus proche d\'un assistant.',
           '**Lecteurs disposant d\'appareils à faible RAM ou anciens.** La description de l\'App Store vise les smartphones de 8 Go ou plus, et le site du développeur place les modèles plus grands à 8 Go ou plus — soit davantage que plusieurs applications concurrentes exécutant confortablement des modèles plus petits avec 4 Go.',
           '**Lecteurs ayant besoin de fonctionnalités d\'entreprise ou d\'équipe.** Layla est une application grand public mono-utilisateur, sans console d\'administration, sans gestion de licences partagées ni facturation d\'équipe ; les organisations devraient plutôt envisager une infrastructure LLM locale auto-hébergée côté serveur.',
@@ -1956,7 +1988,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             'Application': 'Layla',
             'Plateformes': 'Android, iPhone/iPad (également Mac/Vision Pro selon la fiche App Store)',
-            'Prix': '19,99 $ à l\'achat, plus paliers d\'achat intégré nommés',
+            'Prix': '22,99 € / 21,99 € (Google Play) à l\'achat, plus paliers d\'achat intégré nommés',
             'Local vs. cloud': 'Local par conception ; mode optionnel activable Layla Cloud',
             'Différence clé': 'Orientation compagnon/jeu de rôle : personas, chat de groupe, voix, génération locale d\'images',
           },
@@ -1970,15 +2002,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             'Application': 'Private LLM',
             'Plateformes': 'iPhone/iPad/Mac (Apple uniquement)',
-            'Prix': '4,99 $ à l\'achat',
+            'Prix': '5,99 € à l\'achat',
             'Local vs. cloud': 'Entièrement local ; aucun repli cloud, selon l\'étiquette de confidentialité de l\'App Store',
             'Différence clé': 'Plus de 140 modèles sélectionnés avec quantification OmniQuant/GPTQ ; style assistant, pas orienté jeu de rôle',
           },
           {
             'Application': '[Enclave AI](/fr/power-local-llm/enclave-ai-review)',
-            'Plateformes': 'Voir l\'avis complet pour le support de plateformes actuel',
-            'Prix': 'Voir la fiche actuelle',
-            'Local vs. cloud': 'Voir l\'avis complet',
+            'Plateformes': 'iPhone/iPad',
+            'Prix': 'Gratuit ; abonnement Pro en option',
+            'Local vs. cloud': 'Sur l\'appareil ; cloud en option avec Pro',
             'Différence clé': 'Assistant sur l\'appareil centré sur Apple avec intégration Siri/Shortcuts',
           },
           {
@@ -1993,7 +2025,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Plateformes': 'iOS/Mac (open source, GitHub : [guinmoon/LLMFarm](https://github.com/guinmoon/LLMFarm))',
             'Prix': 'Gratuit, open source',
             'Local vs. cloud': 'Entièrement local',
-            'Différence clé': 'A été retirée de l\'App Store et de TestFlight selon son propre README GitHub — vérifiez la disponibilité actuelle avant de vous y fier',
+            'Différence clé': 'Selon son README GitHub, temporairement indisponible sur TestFlight et l\'App Store — à vérifier',
           },
           {
             'Application': '[Maid](https://github.com/Mobile-Artificial-Intelligence/maid)',
@@ -2004,7 +2036,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'Application': '[ChatterUI](https://github.com/Vali-98/ChatterUI)',
-            'Plateformes': 'Android (à compiler depuis les sources)',
+            'Plateformes': 'Android (APK sur GitHub)',
             'Prix': 'Gratuit, open source (AGPL-3.0)',
             'Local vs. cloud': 'Local via GGUF/llama.cpp, ou connexion à des API distantes si configuré',
             'Différence clé': 'Prise en charge de Character Card v2 pour le jeu de rôle, entièrement open source, configuration plus technique',
@@ -2018,13 +2050,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'Application': '[AnythingLLM Mobile](https://anythingllm.com/mobile)',
-            'Plateformes': 'Android (iOS prévu)',
+            'Plateformes': 'Android',
             'Prix': 'Gratuit, open source',
             'Local vs. cloud': 'Sur l\'appareil via Cactus Compute, ou associé à un serveur auto-hébergé',
             'Différence clé': 'Conçue pour être associée à un espace de travail AnythingLLM auto-hébergé, pas une application de compagnon autonome',
           },
         ],
-        note: 'Les détails de plateforme, de prix et de fonctionnalités des applications tierces changent fréquemment — vérifiez les spécificités actuelles sur la fiche de chaque application avant de décider. La disponibilité de LLM Farm sur l\'App Store en particulier devrait être revérifiée, son propre README GitHub la décrivant comme retirée de l\'App Store.',
+        note: 'Les détails de plateforme, de prix et de fonctions des applications tierces changent souvent : vérifiez la fiche de chaque application avant de décider. LLM Farm en particulier doit être revérifiée, son README GitHub l\'indiquant temporairement indisponible.',
       },
       faq: {
         id: 'faq',
@@ -2032,7 +2064,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'Layla est-elle gratuite ?',
-            a: 'En partie. L\'application principale Layla coûte 19,99 $ en achat unique sur l\'App Store comme sur Google Play, tandis que la [page de téléchargement](https://www.layla-network.ai/download) du développeur propose une version gratuite aux fonctions limitées, en APK direct pour Android. Les pages officielles ne mentionnent ni code d\'achat ni clé de licence ; méfiez-vous donc des sites qui promettent un « code d\'achat » gratuit. L\'App Store américain liste aussi des formules d\'achat intégré (Monarch, Birdwing, Blue Morpho) avec des prix mensuels et annuels. Layla Cloud, une application distincte, est gratuite au téléchargement sur l\'App Store.',
+            a: 'En partie. L\'application principale Layla coûte 22,99 € (App Store ; Google Play : 21,99 €) en achat unique sur l\'App Store comme sur Google Play, tandis que la [page de téléchargement](https://www.layla-network.ai/download) du développeur propose une version gratuite aux fonctions limitées, en APK direct pour Android. Les pages officielles ne mentionnent ni code d\'achat ni clé de licence ; méfiez-vous donc des sites qui promettent un « code d\'achat » gratuit. L\'App Store français liste aussi des formules d\'achat intégré (Monarch, Birdwing, Blue Morpho) avec des prix mensuels et annuels. Layla Cloud, une application distincte, est gratuite au téléchargement sur l\'App Store. Sur iPhone et iPad, l\'option gratuite du développeur est [Layla (Cloud)](https://apps.apple.com/us/app/layla-cloud/id6764344419), qui utilise des modèles hébergés et nécessite une connexion internet.',
           },
           {
             q: 'Layla fonctionne-t-elle entièrement hors ligne, sans aucune composante cloud ?',
@@ -2060,7 +2092,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Layla peut-elle se connecter à un PC ou à un serveur ?',
-            a: 'Oui, via le projet open source du développeur, [Layla-Server](https://github.com/l3utterfly/Layla-Server), un wrapper sous licence Apache-2.0 autour de llama-server (ou de tout serveur compatible OpenAI) qui relaie les requêtes via WebRTC afin que l\'application Layla puisse joindre votre PC de n\'importe où. Un billet du blog du développeur décrit aussi l\'exécution de Layla sous Windows via BlueStacks, connectée à LM Studio par une API compatible OpenAI. Layla Cloud est autre chose : c\'est le mode hébergé du développeur, et non votre propre serveur.',
+            a: 'Oui, via le projet open source du développeur, [Layla-Server](https://github.com/l3utterfly/Layla-Server), un wrapper sous licence Apache-2.0 autour de llama-server (ou de tout serveur compatible OpenAI) qui relaie les requêtes via WebRTC afin que l\'application Layla puisse joindre votre PC de n\'importe où. Un billet du blog du développeur décrit aussi l\'exécution de Layla sous Windows via BlueStacks, connectée à LM Studio par une API compatible OpenAI. Layla Cloud est autre chose : c\'est le mode hébergé du développeur, et non votre propre serveur. Les notes de version 7.x mentionnent aussi des réglages pour les serveurs compatibles OpenAI et une mini-application de prise en charge de MCP ; PromptQuorum ne les a pas testés.',
           },
           {
             q: 'Layla est-elle open source ?',
@@ -2072,7 +2104,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Layla est-elle fiable ? Les utilisateurs signalent-ils des problèmes ?',
-            a: 'Layla affiche une note de 3,8/5 sur 33 évaluations sur l\'App Store au moment de l\'évaluation. Certains avis publics sur l\'App Store signalent des plantages et des fonctions hors ligne peu fiables, en particulier lors de l\'import de modèles personnalisés sur iOS. Cet avis n\'a pas vérifié de façon indépendante la stabilité actuelle de l\'application — considérez cela comme des observations signalées par des utilisateurs, et testez l\'application pendant le délai de remboursement de votre plateforme avant de vous y fier.',
+            a: 'Layla obtient 4,0/5 sur 41 notes sur l\'App Store US et 3,9/5 sur 643 avis sur Google Play. Certains avis publics de l\'App Store signalent des plantages et des fonctions hors ligne peu fiables, notamment à l\'import de modèles personnalisés sur iOS. Cet avis n\'a pas vérifié la stabilité actuelle : il s\'agit de retours d\'utilisateurs. Les conditions du développeur excluent les remboursements, essayez donc d\'abord une version gratuite.',
           },
           {
             q: 'L\'application de compagnon IA "Layla" est-elle la même société que le planificateur de voyages IA "Layla" racheté par Expedia ?',
@@ -2080,7 +2112,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Comment Layla se compare-t-elle à PocketPal AI ou Private LLM ?',
-            a: 'Layla est une application payante à code source fermé à 19,99 $, axée sur le compagnon/jeu de rôle, avec un mode cloud optionnel activable, disponible à la fois sur Android et iOS. PocketPal AI est gratuite, open source, et ne comporte aucune fonction de chat cloud intégrée. Private LLM est une application payante (4,99 $), à code source fermé, exclusive à Apple, de style assistant, avec une bibliothèque de modèles sélectionnés plus large et aucun repli cloud selon son étiquette de confidentialité App Store. Choisissez Layla pour la profondeur compagnon/jeu de rôle sur les deux plateformes mobiles ; choisissez PocketPal AI pour une option gratuite, entièrement locale et open source ; choisissez Private LLM pour une expérience assistant soignée et exclusive à Apple.',
+            a: 'Layla est une application payante à code source fermé dès 21,99 €, axée sur le compagnon/jeu de rôle, avec un mode cloud optionnel activable, disponible à la fois sur Android et iOS. PocketPal AI est gratuite, open source, et ne comporte aucune fonction de chat cloud intégrée. Private LLM est une application payante (5,99 €), à code source fermé, exclusive à Apple, de style assistant, avec une bibliothèque de modèles sélectionnés plus large et aucun repli cloud selon son étiquette de confidentialité App Store. Choisissez Layla pour la profondeur compagnon/jeu de rôle sur les deux plateformes mobiles ; choisissez PocketPal AI pour une option gratuite, entièrement locale et open source ; choisissez Private LLM pour une expérience assistant soignée et exclusive à Apple.',
+          },
+          {
+            q: 'Comment fonctionne l\'application Layla ?',
+            a: 'Vous installez l\'application, la laissez télécharger un modèle de langage (environ 4 Go, selon la fiche de la boutique), choisissez un mode d\'usage et un personnage, puis discutez. Selon le [développeur](https://www.layla-network.ai), une fois le modèle téléchargé, le chat fonctionne sur le téléphone sans connexion. Le téléchargement des modèles et Layla Cloud nécessitent internet.',
           },
         ],
       },
@@ -2088,7 +2124,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'Verdict',
         content:
-          'Layla constitue une entrée réellement distinctive dans la catégorie des IA locales mobiles : elle mise sur des fonctionnalités de compagnon et de jeu de rôle — personas, chat de groupe, plus de 100 voix et génération locale d\'images — que des applications de chat plus sobres comme PocketPal AI ou Private LLM ne tentent pas, et son prix unique de 19,99 $ couvre Android comme iOS avec un seul achat. La question de la confidentialité est plus nuancée qu\'une simple affirmation "entièrement hors ligne" : la propre politique du développeur décrit un cœur local par défaut avec un avertissement explicite avant toute transmission de données, mais l\'application propose aussi un mode optionnel Layla Cloud qui collecte bien des données de conversation anonymisées une fois activé par l\'utilisateur — une conception sensiblement différente de celle d\'une application sans aucun chemin cloud intégré. Combiné à un client à code source fermé, à trois paliers d\'achat intégré dont le contenu exact n\'est pas entièrement public, et à des signalements d\'utilisateurs concernant des problèmes de fiabilité des fonctions hors ligne et de modèle personnalisé sur iOS, Layla convient aux lecteurs qui recherchent spécifiquement son ensemble de fonctionnalités persona/jeu de rôle et qui acceptent ce compromis en matière de confidentialité. Les lecteurs souhaitant la garantie locale la plus forte disponible, une transparence totale du code source ou le coût le plus bas devraient plutôt commencer par [PocketPal AI](/fr/power-local-llm/pocketpal-ai-review).',
+          'Layla constitue une entrée réellement distinctive dans la catégorie des IA locales mobiles : elle mise sur des fonctionnalités de compagnon et de jeu de rôle — personas, chat de groupe, plus de 100 voix et génération locale d\'images — que des applications de chat plus sobres comme PocketPal AI ou Private LLM ne tentent pas, et son prix unique dès 21,99 € s\'applique par boutique (un achat Android est lié à votre compte Google, un achat iPhone à votre identifiant Apple). La question de la confidentialité est plus nuancée qu\'une simple affirmation "entièrement hors ligne" : la propre politique du développeur décrit un cœur local par défaut avec un avertissement explicite avant toute transmission de données, mais l\'application propose aussi un mode optionnel Layla Cloud qui collecte bien des données de conversation anonymisées une fois activé par l\'utilisateur — une conception sensiblement différente de celle d\'une application sans aucun chemin cloud intégré. Combiné à un client à code source fermé, à trois paliers d\'achat intégré dont le contenu exact n\'est pas entièrement public, et à des signalements d\'utilisateurs concernant des problèmes de fiabilité des fonctions hors ligne et de modèle personnalisé sur iOS, Layla convient aux lecteurs qui recherchent spécifiquement son ensemble de fonctionnalités persona/jeu de rôle et qui acceptent ce compromis en matière de confidentialité. Les lecteurs souhaitant la garantie locale la plus forte disponible, une transparence totale du code source ou le coût le plus bas devraient plutôt commencer par [PocketPal AI](/fr/power-local-llm/pocketpal-ai-review).',
       },
       sources: {
         id: 'sources',
@@ -2098,6 +2134,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Layla sur Google Play](https://play.google.com/store/apps/details?id=com.layla) — disponibilité et prix pour Android.',
           '[Site officiel de Layla](https://www.layla-network.ai) et [page de téléchargement](https://www.layla-network.ai/download) — présentation du produit, APK gratuit, notes sur la restauration des achats et indications de RAM.',
           '[Politique de confidentialité de Layla](https://blog.layla-network.ai/privacy) — traitement des données local vs. cloud, périmètre de Layla Cloud et informations sur la collecte de données.',
+          '[Conditions générales de Layla](https://www.layla-network.ai/terms-and-conditions) — politique de remboursement, règles d\'usage raisonnable de Layla Cloud et avertissement sur l\'usage de divertissement.',
           '[Layla (Cloud) sur l\'App Store](https://apps.apple.com/gb/app/layla-cloud/id6764344419) — la fiche de l\'application distincte du mode cloud optionnel.',
           '[l3utterfly sur GitHub](https://github.com/l3utterfly) et [l3utterfly sur Hugging Face](https://huggingface.co/l3utterfly) — publications de modèles de la marque Layla et projets d\'infrastructure connexes ([Layla-Server](https://github.com/l3utterfly/Layla-Server), [Layla SDK](https://github.com/l3utterfly/layla-sdk)).',
         ],
@@ -2107,7 +2144,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Lectures complémentaires',
         items: [
           '[Avis PocketPal AI](/fr/power-local-llm/pocketpal-ai-review) — une alternative gratuite, entièrement open source et entièrement locale, sans fonction de chat cloud intégrée.',
-          '[Avis Private LLM](/fr/power-local-llm/private-llm-review) — une application à 4,99 $ exclusive à Apple, de style assistant, avec une bibliothèque de modèles sélectionnés plus large.',
+          '[Avis Private LLM](/fr/power-local-llm/private-llm-review) — une application à 5,99 € exclusive à Apple, de style assistant, avec une bibliothèque de modèles sélectionnés plus large.',
           '[Avis Enclave AI](/fr/power-local-llm/enclave-ai-review) — une autre application IA sur l\'appareil centrée sur Apple, pour comparaison.',
           "[Avis Backyard AI : chat de personnage IA local et jeu de rôle (fermé)](/fr/power-local-llm/backyard-ai-review-local-roleplay) — service fermé ; le test explique ce qui s’est passé.",
           '[Meilleures applications LLM locales pour Android en 2026](/fr/power-local-llm/best-local-llm-apps-android-2026) — le panorama plus large des applications Android, pour comparaison.',
@@ -2119,7 +2156,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   ja: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-06',
-    dateModified: '2026-10-30',
+    dateModified: '2026-12-13',
     next_refresh_due: '2027-04-30',
     designSkin: 'hub',
     theme: 'Mobile & Edge LLMs',
@@ -2127,11 +2164,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'Layla レビュー:Android・iOS向けオンデバイスAIコンパニオンアプリ',
     seoTitle: 'Layla AIレビュー:ローカル・クラウド・サーバーと料金',
     intro:
-      '[Layla Network Pty Ltd](https://www.layla-network.ai)（オーストラリアで登記された企業で、GitHub上では"Layla"ブランドのファインチューニング済みオープンウェイトモデルを公開する開発者[l3utterfly](https://github.com/l3utterfly)とも関連付けられています)が手がけるLaylaは、スマートフォン上でローカルに動作するパーソナルAIコンパニオンを軸に、単なるチャットにとどまらないペルソナ・ロールプレイ・キャラクター機能を備えたAndroidとiOS向けの有料アプリです。App StoreとGoogle Playの両方で[19.99ドルの買い切り](https://apps.apple.com/us/app/layla/id6456886656)で、App Storeの掲載情報にはさらに名前付きのアプリ内課金プランが3種類表示されています。Laylaのコアチャットはllama.cppを使ってGGUFモデルを完全に端末上で動かすよう設計されていますが、アプリには「Layla Cloud」というデフォルトでは有効ではない、別途同意が必要なオプションのクラウドモードも用意されています。本レビューは、実際にローカルで動く部分・動かない部分、実際の料金、そしてどのような読者に向いているかを、独自のハンズオンテストではなく、開発者自身のプライバシーポリシー、アプリストアの掲載情報、公開ドキュメントに基づいて解説します。',
+      '[Layla Network Pty Ltd](https://www.layla-network.ai)（オーストラリアで登記された企業で、GitHub上では"Layla"ブランドのファインチューニング済みオープンウェイトモデルを公開する開発者[l3utterfly](https://github.com/l3utterfly)とも関連付けられています)が手がけるLaylaは、スマートフォン上でローカルに動作するパーソナルAIコンパニオンを軸に、単なるチャットにとどまらないペルソナ・ロールプレイ・キャラクター機能を備えたAndroidとiOS向けの有料アプリです。App StoreとGoogle Playの両方で[¥3,000(App Store。Google Playは¥3,140)の買い切り](https://apps.apple.com/us/app/layla/id6456886656)で、App Storeの掲載情報にはさらに名前付きのアプリ内課金プランが3種類表示されています。Laylaのコアチャットはllama.cppを使ってGGUFモデルを完全に端末上で動かすよう設計されていますが、アプリには「Layla Cloud」というデフォルトでは有効ではない、別途同意が必要なオプションのクラウドモードも用意されています。本レビューは、実際にローカルで動く部分・動かない部分、実際の料金、そしてどのような読者に向いているかを、独自のハンズオンテストではなく、開発者自身のプライバシーポリシー、アプリストアの掲載情報、公開ドキュメントに基づいて解説します。',
     metaDescription:
-      'Layla AIレビュー:Android・iPhone向け19.99ドルのオフラインAIコンパニオンアプリ。ローカルで動く部分、Layla CloudとLayla-Server、プラン、無料APK、プライバシーを解説。',
+      'Layla AIレビュー:Android・iPhone向け¥3,000からのオフラインAIコンパニオンアプリ。ローカルで動く部分、Layla CloudとLayla-Server、プラン、無料APK、プライバシーを解説。',
     twitterDescription:
-      'Layla AIレビュー:ロールプレイ・ペルソナ機能を備えたAndroid・iOS向け19.99ドルのローカルAIコンパニオンアプリ。端末上で動く部分、Layla Cloudが収集するデータ、無料APK、PocketPal AIやPrivate LLMとの比較を解説。',
+      'Layla AIレビュー:ロールプレイ・ペルソナ機能を備えたAndroid・iOS向け¥3,000からのローカルAIコンパニオンアプリ。端末上で動く部分、Layla Cloudが収集するデータ、無料APK、PocketPal AIやPrivate LLMとの比較を解説。',
     audience:
       '有料のオンデバイスAIコンパニオン/ロールプレイアプリを検討しているAndroid・iOSユーザー向け。ローカルに留まる部分とオプションのクラウドモードが収集する内容を正確に把握したい読者、正確な料金、公開アプリストアレビューに基づく信頼性の注意点も扱います。',
     readTime: '11分で読める',
@@ -2155,20 +2192,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: ['Llama2 7B Layla', 'OpenLLaMA 3B v2 Layla', 'Stable Diffusion 1.5'],
     current_hardware_mentioned: ['Android', 'iPhone', 'iPad'],
     leadAnswerBlock:
-      '**Laylaは、[Layla Network Pty Ltd](https://www.layla-network.ai)が開発したAndroid・iOS向けの19.99ドル買い切りアプリで、GGUF形式の言語モデルを端末上で動かし、ロールプレイキャラクター・音声・画像生成を備えたペルソナベースのAIコンパニオンを提供します。** 開発者自身の[プライバシーポリシー](https://blog.layla-network.ai/privacy)によれば、アプリのコア機能はオフラインで動作するよう設計されており、データが端末外に送信される前に警告を表示するとされています。しかしLaylaには「Layla Cloud」という、デフォルトでは無効な、別途有効化が必要なオプションのクラウドモードも搭載されており、これは[PocketPal AI](/ja/power-local-llm/pocketpal-ai-review)のようなクラウドコンポーネントが一切ないアプリの設計とは異なります。「サーバーに一切触れない」という最も強い保証を求める読者は、購入前にこの違いを慎重に検討する必要があります。',
+      '**Laylaは、[Layla Network Pty Ltd](https://www.layla-network.ai)が開発したAndroid・iOS向けの¥3,000(App Store。Google Playは¥3,140)買い切りアプリで、GGUF形式の言語モデルを端末上で動かし、ロールプレイキャラクター・音声・画像生成を備えたペルソナベースのAIコンパニオンを提供します。** 開発者自身の[プライバシーポリシー](https://blog.layla-network.ai/privacy)によれば、アプリのコア機能はオフラインで動作するよう設計されており、データが端末外に送信される前に警告を表示するとされています。しかしLaylaには「Layla Cloud」という、デフォルトでは無効な、別途有効化が必要なオプションのクラウドモードも搭載されており、これは[PocketPal AI](/ja/power-local-llm/pocketpal-ai-review)のようなクラウドコンポーネントが一切ないアプリの設計とは異なります。「サーバーに一切触れない」という最も強い保証を求める読者は、購入前にこの違いを慎重に検討する必要があります。',
     quickAnswerTop: {
       ja: {
         question: 'Laylaは完全オフラインのローカル専用AIアプリですか?',
         answer:
           '概ねそうですが、完全ではありません。Laylaのコアチャットとキャラクター機能はGGUFモデルを使って端末上で動作するよう設計されており、プライバシーポリシーではデータが端末外に出る前に警告すると記載されています。ただしLaylaには「Layla Cloud」という別途インストールまたは有効化が必要なオプションのクラウドモードもあり、有効化すると匿名化された会話データを収集します。そのためLaylaは一部の競合アプリのような厳密にローカル専用のアプリではありません。',
         bullets: [
-          '[App Store](https://apps.apple.com/us/app/layla/id6456886656)と[Google Play](https://play.google.com/store/apps/details?id=com.layla)で19.99ドルの買い切り、加えて名前付きのアプリ内課金プランが3種類。',
+          '[App Store](https://apps.apple.com/us/app/layla/id6456886656)と[Google Play](https://play.google.com/store/apps/details?id=com.layla)で¥3,000(App Store。Google Playは¥3,140)の買い切り、加えて名前付きのアプリ内課金プランが3種類。',
           'コアチャットはllama.cppを使ってGGUFモデルで端末上で動作。開発者のプライバシーポリシーによれば、データが端末外に出る前に警告するとされている。',
           'Layla Cloudは別個のオプションのモードで、有効化すると匿名化された会話データを収集する。デフォルトでは無効。',
           'ロールプレイに重点:ペルソナキャラクター、グループ会話、100種類以上のTTS音声、ローカルStable Diffusion 1.5による画像生成(アプリストアの掲載情報による)。',
-          'レビュー時点でApp Storeの評価は33件のレビューで3.8/5。一部のレビュアーはオフライン機能の不安定さを報告しているが、これはユーザー報告であり、PromptQuorumが独自に検証したものではない。',
+          '米国App Storeは41件で4.0/5、Google Playは643件のレビューで3.9/5です。オフライン機能が不安定との報告もありますが、利用者の声でありPromptQuorumは検証していません。',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -2199,7 +2236,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         snippetBlocks: [
           {
             type: 'one-sentence',
-            text: 'Laylaは、Layla Network Pty Ltdが開発したAndroid・iOS向け19.99ドル買い切りアプリで、GGUF形式の言語モデルを端末上で動かしペルソナベースのAIコンパニオンを提供し、別途「Layla Cloud」というオプションのオプトインクラウドモードも用意している。',
+            text: 'Laylaは、Layla Network Pty Ltdが開発したAndroid・iOS向け¥3,000(App Store。Google Playは¥3,140)買い切りアプリで、GGUF形式の言語モデルを端末上で動かしペルソナベースのAIコンパニオンを提供し、別途「Layla Cloud」というオプションのオプトインクラウドモードも用意している。',
           },
           {
             type: 'plain-terms',
@@ -2207,13 +2244,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          '料金:[App Store](https://apps.apple.com/us/app/layla/id6456886656)とGoogle Playで19.99ドルの買い切り、加えて公開情報では内容が完全には示されていない、名前付きのアプリ内プランが3種類あり(それぞれ年額価格も掲載)、開発者のサイトでは機能が制限された無料APKも提供されている。',
-          'バージョン:7.6.0がApp StoreとGoogle Playの現行リリースで、Google Playでの最終更新は2026年10月19日と表示されている。',
+          '料金:[App Store](https://apps.apple.com/us/app/layla/id6456886656)とGoogle Playで¥3,000(App Store。Google Playは¥3,140)の買い切り、加えて公開情報では内容が完全には示されていない、名前付きのアプリ内プランが3種類あり(それぞれ年額価格も掲載)、開発者のサイトでは機能が制限された無料APKも提供されている。',
+          'バージョン:App Storeは7.8.1、Google Playは7.8.2。Google Playの最終更新日は2026年11月29日です。',
           '開発元:[Layla Network Pty Ltd](https://www.layla-network.ai)というオーストラリアで登記された企業。Hugging Face上のLaylaブランドのファインチューニングモデルはGitHubアカウント[l3utterfly](https://github.com/l3utterfly)の下で公開されている。',
           'コアチャットはllama.cppを使ってGGUFモデルで端末上で動作する。開発者自身の技術ブログ記事によれば、LiteRT-LMおよびPTE(ExecuTorch)モデルバックエンド、ローカルStable Diffusion 1.5による画像生成にも対応している。',
           'プライバシー:開発者の[プライバシーポリシー](https://blog.layla-network.ai/privacy)によれば、コア機能はオフラインで動作するよう設計されており、デフォルトでは無効な別個のオプション「Layla Cloud」モードを除き、データが端末外に出る前に警告する。',
-          'コンパニオン・ロールプレイ重視:カスタマイズ可能なペルソナ、グループ会話、100種類以上の音声、Live2Dキャラクターアニメーションが、このカテゴリのよりシンプルなチャットアプリとの違いとなっている。',
-          'App Store評価:レビュー時点で33件のレビューで3.8/5。一部のレビュアーはクラッシュや不安定なオフライン動作を報告しているが、本レビューはこのユーザー報告を独自に検証していない。',
+          'コンパニオン・ロールプレイ重視:カスタマイズ可能なペルソナ、グループ会話、100種類以上の音声、VRM 3Dアバターが、このカテゴリのよりシンプルなチャットアプリとの違いとなっている。',
+          '評価:米国App Storeは41件で4.0/5、Google Playは643件で3.9/5(ダウンロード数1万以上)。クラッシュやオフライン動作の不安定さを指摘する声もあります(利用者報告で未検証)。',
         ],
         callouts: [
           {
@@ -2222,7 +2259,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             type: 'note',
-            text: '本レビューは、Laylaの公開プライバシーポリシー、App StoreとGoogle Playの掲載情報、開発者自身のサイトと技術ブログ記事、公開されているユーザーレビューに基づき、バージョン7.6.0に照らして再確認したものです。PromptQuorumは本レビューのために独自のハンズオンテストやベンチマークをLaylaに対して実施していません。',
+            text: '本レビューは、Laylaの公開プライバシーポリシー、App StoreとGoogle Playの掲載情報、開発者自身のサイトと技術ブログ記事、公開されているユーザーレビューに基づき、バージョン7.8に照らして再確認したものです。PromptQuorumは本レビューのために独自のハンズオンテストやベンチマークをLaylaに対して実施していません。',
           },
         ],
       },
@@ -2244,7 +2281,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           '発行元:[Layla Network Pty Ltd](https://www.layla-network.ai)、オーストラリア・クイーンズランド州サウスポートに登記。',
-          '公開開始:サードパーティのアプリディレクトリによれば2023年8月頃。',
+          '公開開始:2023年8月(App Storeは初回リリースを2023年8月9日と表示)。',
           'モデル開発:LaylaブランドのオープンウェイトファインチューニングモデルはGitHubアカウント[l3utterfly](https://github.com/l3utterfly)の下でHugging Faceに公開されている。',
           '関連プロジェクト:[Layla-Server](https://github.com/l3utterfly/Layla-Server)(WebRTC経由でアプリを自己ホスト型のPCバックエンドに接続する)、[Layla SDK](https://github.com/l3utterfly/layla-sdk)(Layla内でミニアプリを構築する)。いずれもApache-2.0ライセンス。',
           'クライアントアプリのソースコードは公開されていない — PocketPal AIやMaidと異なり、Laylaのアプリ自体はクローズドソースであり、一部の基盤モデルがオープンウェイトであっても同様。',
@@ -2259,7 +2296,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         numberedItems: [
           {
             title: 'アプリを購入してインストールする',
-            whyItMatters: '[App Store](https://apps.apple.com/us/app/layla/id6456886656)(19.99ドル)または[Google Play](https://play.google.com/store/apps/details?id=com.layla)(19.99ドル)からLaylaをダウンロードします。開発者の[ダウンロードページ](https://www.layla-network.ai/download)では、機能が制限された無料版を含むAndroid向けの直接APKも提供されていますが、どの機能が制限されるかは記載されていません。APKは必ず開発者自身のサイトから入手してください — 同ページは、サードパーティの改造APKにはマルウェアが含まれる可能性があり、更新も受けられないと警告しています。',
+            whyItMatters: '[App Store](https://apps.apple.com/us/app/layla/id6456886656)(¥3,000)または[Google Play](https://play.google.com/store/apps/details?id=com.layla)(¥3,140)からLaylaをダウンロードします。開発者の[ダウンロードページ](https://www.layla-network.ai/download)では、機能が制限された無料版を含むAndroid向けの直接APKも提供されていますが、どの機能が制限されるかは記載されていません。APKは必ず開発者自身のサイトから入手してください — 同ページは、サードパーティの改造APKにはマルウェアが含まれる可能性があり、更新も受けられないと警告しています。',
           },
           {
             title: 'アプリにデフォルトモデルをダウンロードさせる',
@@ -2278,7 +2315,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             whyItMatters: 'モデルをダウンロードした後は、ローカルチャットと画像生成にネットワーク接続は不要です。Layla Cloudは明示的にインストールまたは有効化する必要がある別個のオプションのモードで、上記で説明したデフォルトのローカル体験には含まれていません。',
           },
         ],
-        note: '一部のApp StoreおよびGoogle Playのレビュアーは、過去のバージョンでオフラインのモデル読み込みやカスタムモデルのインポートが不安定だったと報告しており、特にiOSで顕著だとしています。本レビューは現在の安定性を独自に検証していません — アプリに依存する前に、お使いのプラットフォームの返金期間内に初回セットアップをテストしてください。',
+        note: '一部のApp StoreおよびGoogle Playのレビュアーは、過去のバージョンでオフラインのモデル読み込みやカスタムモデルのインポートが不安定だったと報告しており、特にiOSで顕著だとしています。本レビューは現在の安定性を独自に検証していません — 開発者の[利用規約](https://www.layla-network.ai/terms-and-conditions)ではアプリ購入とアプリ内サブスクリプションの返金はないとされています(ストアの規定は別)。まず無料版を試してください。',
       },
       modelsSupported: {
         id: 'models-supported',
@@ -2327,7 +2364,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'プラットフォーム': 'Android',
-            '提供状況': '[Google Play](https://play.google.com/store/apps/details?id=com.layla)で提供',
+            '提供状況': '[Google Play](https://play.google.com/store/apps/details?id=com.layla)で提供。Android 9以降が必要です。',
             '備考': '開発者の[ダウンロードページ](https://www.layla-network.ai/download)でも、Google Playとは別に自社サーバーから直接APKを提供しており、機能が制限された無料版が含まれている。',
           },
           {
@@ -2341,14 +2378,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'pricing',
         title: 'Laylaの料金は?',
         content: [
-          '**Laylaは、[Apple App Store](https://apps.apple.com/us/app/layla/id6456886656)と[Google Play](https://play.google.com/store/apps/details?id=com.layla)の両方で19.99ドルの買い切りです。** この基本購入に加えて、米国App Storeの掲載情報には、Monarch(4.99ドル)、Birdwing(19.99ドル)、Blue Morpho(29.99ドル)という名前付きのアプリ内プランが3種類表示されており、それぞれ年額プラン(Monarch 49.99ドル、Birdwing 169.99ドル、Blue Morpho 249.99ドル)も掲載されています。年額プランの掲載から定期課金である可能性がうかがえるため、購入画面でプランが自動更新されるかを確認してください。各プランが具体的に何を解放するのか(たとえばクラウド利用クレジット、プレミアムキャラクター、追加音声を含むかどうかなど)は公開情報では示されていないため、購入前にアプリ内で確認してください。',
-          '開発者の[ダウンロードページ](https://www.layla-network.ai/download)とサイトのFAQには、機能が制限された無料版が、有料のストア掲載とは別に、Android向けの直接APKとして提供されていると記載されています。この無料版の購入コードやライセンスキーは示されておらず、どの機能が制限されるかも記載されていません。Layla Networkは、フルアプリは定期課金ではなく買い切りだと述べています。',
+          '**Laylaは、[Apple App Store](https://apps.apple.com/us/app/layla/id6456886656)と[Google Play](https://play.google.com/store/apps/details?id=com.layla)の両方で¥3,000(App Store。Google Playは¥3,140)の買い切りです。** この基本購入に加えて、日本のApp Storeの掲載情報には、Monarch(¥700)、Birdwing(¥3,000)、Blue Morpho(¥4,500)という名前付きのアプリ内プランが3種類表示されており、それぞれ年額プラン(Monarch ¥8,000、Birdwing ¥25,000、Blue Morpho ¥40,000)も掲載されています。年額プランの掲載から定期課金である可能性がうかがえるため、購入画面でプランが自動更新されるかを確認してください。各プランが具体的に何を解放するのか(たとえばクラウド利用クレジット、プレミアムキャラクター、追加音声を含むかどうかなど)は公開情報では示されていないため、購入前にアプリ内で確認してください。ストア価格は2026年12月13日時点です。',
+          '開発者の[ダウンロードページ](https://www.layla-network.ai/download)とサイトのFAQには、機能が制限された無料版が、有料のストア掲載とは別に、Android向けの直接APKとして提供されていると記載されています。この無料版の購入コードやライセンスキーは示されておらず、どの機能が制限されるかも記載されていません。Layla Networkは、フルアプリは定期課金ではなく買い切りだと述べています。iPhoneとiPadでは、開発者の無料の選択肢は[Layla (Cloud)](https://apps.apple.com/us/app/layla-cloud/id6764344419)です。ホスト型モデルを使うためインターネット接続が必要です。開発者の[利用規約](https://www.layla-network.ai/terms-and-conditions)は、アプリ購入とアプリ内サブスクリプションの返金を行わないとしています(ストアの返金規定は別)。',
           '別個のオプションのクラウドチャットモードであるLayla Cloudは、App Storeで独立したアプリとして無料でダウンロードでき、アプリ内課金は表示されていないと掲載されています。Layla Cloudの継続利用が無料枠を超えて定期課金やクレジットを必要とするかどうかは、本記事で確認した公開掲載情報では示されていません。',
         ],
         items: [
-          '**基本アプリ:** App StoreとGoogle Playで19.99ドルの買い切り — 基本購入自体には定期課金は不要。',
-          '**アプリ内プラン:** Monarch(4.99ドル)、Birdwing(19.99ドル)、Blue Morpho(29.99ドル)。米国App Storeでは、それぞれ年額プラン(49.99ドル、169.99ドル、249.99ドル)も掲載されている。正確な内容は公開情報では完全には示されていない。',
-          '**無料/機能限定版:** 開発者の[ダウンロードページ](https://www.layla-network.ai/download)から入手できる直接APKで、機能は限定されており、購入コードの記載はない。有料のストア掲載とは別のもの。',
+          '**基本アプリ:** App StoreとGoogle Playで¥3,000(App Store。Google Playは¥3,140)の買い切り — 基本購入自体には定期課金は不要。',
+          '**アプリ内プラン:** Monarch(¥700)、Birdwing(¥3,000)、Blue Morpho(¥4,500)。日本のApp Storeでは、それぞれ年額プラン(¥8,000、¥25,000、¥40,000)も掲載されている。正確な内容は公開情報では完全には示されていない。',
+          '**無料/機能限定版:** 開発者の[ダウンロードページ](https://www.layla-network.ai/download)から入手できる直接APKで、機能は限定されており、購入コードの記載はない。有料のストア掲載とは別のもの。iPhoneとiPadでは、開発者の無料の選択肢は[Layla (Cloud)](https://apps.apple.com/us/app/layla-cloud/id6764344419)です。ホスト型モデルを使うためインターネット接続が必要です。',
           '**Layla Cloud:** クラウドベースのキャラクターチャット向けの、無料でダウンロードできる別個のコンパニオンアプリ。無料枠を超えた独自の費用体系は公開掲載情報では示されていない。',
         ],
       },
@@ -2385,10 +2422,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**カスタマイズ可能なパーソナリティ。** ユーザーは、単一の固定されたアシスタントの人格と話す代わりに、独自のペルソナを持つAIキャラクターを作成またはダウンロードできる。',
           '**グループ会話。** アプリの掲載情報によれば、同じ会話スレッドに複数のキャラクターが参加できる。',
           '**100種類以上の音声。** アプリは、キャラクターの応答をテキスト読み上げする大規模な音声ライブラリを掲載している。',
-          '**Live2Dキャラクターアニメーション。** 単なるテキストインターフェースではなく、視覚的でアニメーション化されたキャラクター表現。',
+          '**VRM 3Dアバター。** 開発者のサイトは、表情とリップシンクを備えたリアルタイム3Dキャラクター描画を説明しています。',
           '**ローカル画像生成。** 開発者の技術ブログ記事によれば、内蔵のStable Diffusion 1.5パイプラインが端末上でキャラクターやシーンの画像を生成する。',
           '**プログラム可能なエージェント(Python)。** アプリ自身の説明によれば、上級ユーザーはPythonを使ってエージェント的な挙動をスクリプトできる。',
           '**ローカル推論に組み込みのコンテンツフィルターがない。** ローカル生成が端末自体のハードウェア上で完全に実行されるため、開発者自身の資料はこのモードにサーバー側のコンテンツモデレーション層がないと説明している。これは意図的な設計上の選択であり、適切な利用の責任をホスト型のモデレーションシステムではなく個々のユーザーに委ねるものである。',
+          '**用途別モード。** 開発者のサイトにはPersonal assistant、Basic、Friend、Roleplay、Image generation、Cloud、Expertが挙げられています。Cloudモードはホスト型プロバイダーにリクエストを送ります。',
+          '**キャラクターカードとロアブック。** 開発者によれば、Character Hubのキャラクターを入手したり、Tavern PNGカードやSillyTavernのロアブックを読み込んだりできます。',
+          '**自前サーバーとツール。** 7.x系のリリースノートには、OpenAI互換サーバー向け設定とMCPサポートのミニアプリが記載されています(PromptQuorumは未検証)。',
         ],
         note: '機能の提供状況、音声ライブラリの規模、特定のモデル統合はアプリのバージョンによって変わってきました。古いマーケティング資料に記載されている内容がすべて変わらず当てはまると仮定せず、アプリ内で現在の機能の提供状況を確認してください。',
       },
@@ -2414,7 +2454,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           {
             '利点': 'コンパニオン・ロールプレイの奥深さ',
-            '実際の利用での意味': 'ペルソナキャラクター、グループチャット、100種類以上の音声、Live2Dアニメーションは、単純なチャットインターフェースを超えるものである。',
+            '実際の利用での意味': 'ペルソナキャラクター、グループチャット、100種類以上の音声、VRM 3Dアバターは、単純なチャットインターフェースを超えるものである。',
             '制約・注意点': 'シンプルなアシスタント風チャットだけを求める読者には、PocketPal AIやPrivate LLMの方が使いやすく感じられる可能性がある。',
           },
           {
@@ -2433,7 +2473,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '制約・注意点': 'クライアントアプリ自体のソースコードは非公開のため、PocketPal AIやMaidのように挙動を独自に監査することはできない。',
           },
           {
-            '利点': '19.99ドルの買い切り',
+            '利点': '¥3,000からの買い切り',
             '実際の利用での意味': 'どちらのストアでも基本アプリに定期課金は不要。',
             '制約・注意点': '公開情報では正確な内容が完全には示されていない、名前付きのアプリ内プランが3種類さらに存在する(それぞれ年額価格もある) — 何を購入するのか、更新されるのかをアプリ内で確認すること。',
           },
@@ -2450,7 +2490,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**単なるアシスタントではなく、コンパニオン/ロールプレイ型のローカルAIを求めるユーザー。** ミニマルなチャットUIよりもペルソナキャラクター、グループ会話、音声出力を重視するなら、Laylaの機能セットはまさにそのユースケース向けに構築されている。',
           '**チャットと併せてローカル画像生成を求めるユーザー。** 内蔵のStable Diffusion 1.5パイプラインにより、単一のアプリでテキストと画像生成の両方を端末上で処理できる。',
-          '**無料ツールではなく一度だけアプリを購入することに抵抗がないユーザー。** 19.99ドルで、両方の主要モバイルプラットフォームで基本アプリを永続的に利用できる。',
+          '**無料ツールではなく一度だけアプリを購入することに抵抗がないユーザー。** ¥3,000からで、両方の主要モバイルプラットフォームで基本アプリを永続的に利用できる。購入はストアごとで、AndroidとiPhoneの間では引き継げません。',
           '**プライバシーポリシーを注意深く読み、オプトインのクラウドモードに抵抗がないユーザー。** データが端末外に出る前に明示的に警告する、デフォルトでローカルなLaylaの設計は、クラウド機能が全くない製品を必要としない読者にとって、許容できる妥協点となり得る。',
         ],
       },
@@ -2459,7 +2499,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Laylaが向いていない人',
         items: [
           '**クラウドコンポーネントが一切ないことが保証された製品を必要とする読者。** Laylaは有効化するとデータを収集する、オプションのクラウドモード(Layla Cloud)を搭載しているため、そもそも一度もオンにできるクラウド機能がないアプリを特に求める読者は、組み込みのクラウドチャット経路が一切ない、オープンソースの全コードを持つ[PocketPal AI](/ja/power-local-llm/pocketpal-ai-review)を選ぶべきである。',
-          '**無料または完全にオープンソースなアプリを求める読者。** Laylaは19.99ドルの有料・クローズドソースアプリであり、PocketPal AI(無料、MITライセンス)やMaid(無料、MITライセンス)がこのニーズをそれぞれカバーする。',
+          '**無料または完全にオープンソースなアプリを求める読者。** Laylaは¥3,000からの有料・クローズドソースアプリであり、PocketPal AI(無料、MITライセンス)やMaid(無料、MITライセンス)がこのニーズをそれぞれカバーする。',
           '**シンプルで最小限のアシスタント風チャットインターフェースを求める読者。** キャラクターとペルソナを最優先するLaylaの設計は、シンプルな一問一答形式のチャットだけを求めるユーザーには不要な複雑さを加える。Private LLMやPocketPal AIの方がよりアシスタントに近い形をしている。',
           '**RAMが少ない、または古いデバイスを使う読者。** App Storeの説明は8GB以上の端末を対象とし、開発者のサイトも大きなモデルには8GB以上を挙げており、4GBで小型モデルを快適に動かせる複数の競合アプリよりも高い基準となっている。',
           '**企業やチーム向け機能を必要とする読者。** Laylaは管理コンソール、共有ライセンス管理、チーム請求のない単一ユーザー向けコンシューマーアプリであり、組織はサーバーサイドの自己ホスト型ローカルLLMインフラを検討すべきである。',
@@ -2475,7 +2515,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             'アプリ': 'Layla',
             'プラットフォーム': 'Android、iPhone/iPad(App Storeの掲載情報によればMac/Vision Proにも対応)',
-            '料金': '19.99ドル買い切り、加えて名前付きのIAPプラン',
+            '料金': '¥3,000 / ¥3,140 (Google Play)買い切り、加えて名前付きのIAPプラン',
             'ローカル vs. クラウド': '設計上ローカル、オプションのオプトインLayla Cloudモード',
             '主な違い': 'コンパニオン/ロールプレイ重視:ペルソナ、グループチャット、音声、ローカル画像生成',
           },
@@ -2489,15 +2529,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             'アプリ': 'Private LLM',
             'プラットフォーム': 'iPhone/iPad/Mac(Apple専用)',
-            '料金': '4.99ドル買い切り',
+            '料金': '¥800買い切り',
             'ローカル vs. クラウド': '完全にローカル、App Storeのプライバシーラベルによればクラウドへのフォールバックなし',
             '主な違い': 'OmniQuant/GPTQ量子化を用いた140以上の厳選モデル。アシスタント寄りでロールプレイ優先ではない',
           },
           {
             'アプリ': '[Enclave AI](/ja/power-local-llm/enclave-ai-review)',
-            'プラットフォーム': '現在のプラットフォーム対応状況は完全レビューを参照',
-            '料金': '現在の掲載情報を参照',
-            'ローカル vs. クラウド': '完全レビューを参照',
+            'プラットフォーム': 'iPhone/iPad',
+            '料金': '無料、任意のProサブスク',
+            'ローカル vs. クラウド': '端末上で実行、Proでクラウドも選択可',
             '主な違い': 'Siri/Shortcuts統合を備えたApple重視のオンデバイスアシスタント',
           },
           {
@@ -2512,7 +2552,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'プラットフォーム': 'iOS/Mac(オープンソース、GitHub:[guinmoon/LLMFarm](https://github.com/guinmoon/LLMFarm))',
             '料金': '無料、オープンソース',
             'ローカル vs. クラウド': '完全にローカル',
-            '主な違い': '自身のGitHub READMEによればApp StoreとTestFlightから削除された — 依存する前に現在の提供状況を確認すること',
+            '主な違い': 'GitHub READMEによればTestFlightとApp Storeで一時的に利用不可。事前に確認を',
           },
           {
             'アプリ': '[Maid](https://github.com/Mobile-Artificial-Intelligence/maid)',
@@ -2523,7 +2563,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'アプリ': '[ChatterUI](https://github.com/Vali-98/ChatterUI)',
-            'プラットフォーム': 'Android(ソースからビルド)',
+            'プラットフォーム': 'Android(GitHubのAPK)',
             '料金': '無料、オープンソース(AGPL-3.0)',
             'ローカル vs. クラウド': 'GGUF/llama.cpp経由でローカル、または設定すればリモートAPIに接続',
             '主な違い': 'ロールプレイ向けのCharacter Card v2対応、完全にオープンソース、より技術的なセットアップ',
@@ -2537,13 +2577,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'アプリ': '[AnythingLLM Mobile](https://anythingllm.com/mobile)',
-            'プラットフォーム': 'Android(iOSは計画中)',
+            'プラットフォーム': 'Android',
             '料金': '無料、オープンソース',
             'ローカル vs. クラウド': 'Cactus Compute経由で端末上、または自己ホスト型サーバーと組み合わせ',
             '主な違い': '自己ホスト型AnythingLLMワークスペースと組み合わせる設計であり、単体のコンパニオンアプリではない',
           },
         ],
-        note: 'サードパーティアプリのプラットフォーム・料金・機能の詳細は頻繁に変わります — 判断する前に各アプリ自身の掲載情報で最新の詳細を確認してください。特にLLM FarmのApp Storeでの提供状況は、その自身のGitHub READMEがApp Storeから削除されたと説明しているため、再確認すべきです。',
+        note: '他社アプリのプラットフォーム、価格、機能は頻繁に変わります。判断前に各アプリの掲載情報を確認してください。特にLLM Farmは、GitHub READMEで一時的に利用不可とされているため要再確認です。',
       },
       faq: {
         id: 'faq',
@@ -2551,7 +2591,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'Laylaは無料ですか?',
-            a: '一部は無料です。メインのLaylaアプリはApp StoreとGoogle Playの両方で19.99ドルの買い切りですが、開発者の[ダウンロードページ](https://www.layla-network.ai/download)では、機能が制限された無料版をAndroid向けの直接APKとして提供しています。公式ページには購入コードやライセンスキーの記載がないため、無料の「購入コード」をうたうサイトには注意してください。米国App Storeには、月額・年額の価格が付いたアプリ内プラン(Monarch、Birdwing、Blue Morpho)も掲載されています。別個のアプリであるLayla Cloudは、App Storeで無料でダウンロードできます。',
+            a: '一部は無料です。メインのLaylaアプリはApp StoreとGoogle Playの両方で¥3,000(App Store。Google Playは¥3,140)の買い切りですが、開発者の[ダウンロードページ](https://www.layla-network.ai/download)では、機能が制限された無料版をAndroid向けの直接APKとして提供しています。公式ページには購入コードやライセンスキーの記載がないため、無料の「購入コード」をうたうサイトには注意してください。日本のApp Storeには、月額・年額の価格が付いたアプリ内プラン(Monarch、Birdwing、Blue Morpho)も掲載されています。別個のアプリであるLayla Cloudは、App Storeで無料でダウンロードできます。iPhoneとiPadでは、開発者の無料の選択肢は[Layla (Cloud)](https://apps.apple.com/us/app/layla-cloud/id6764344419)です。ホスト型モデルを使うためインターネット接続が必要です。',
           },
           {
             q: 'Laylaはクラウドコンポーネントが一切なく完全にオフラインで動作しますか?',
@@ -2579,7 +2619,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'LaylaはPCやサーバーに接続できますか?',
-            a: 'はい。開発者のオープンソースプロジェクト[Layla-Server](https://github.com/l3utterfly/Layla-Server)を使います。これはllama-server(またはOpenAI互換の任意のサーバー)を包むApache-2.0のラッパーで、WebRTC経由でリクエストを中継するため、LaylaアプリからどこからでもPCに接続できます。開発者のブログ記事では、BlueStacks経由でWindows上でLaylaを動かし、OpenAI互換API経由でLM Studioに接続する方法も紹介されています。Layla Cloudは別物で、ご自身のサーバーではなく開発者が提供するホスト型モードです。',
+            a: 'はい。開発者のオープンソースプロジェクト[Layla-Server](https://github.com/l3utterfly/Layla-Server)を使います。これはllama-server(またはOpenAI互換の任意のサーバー)を包むApache-2.0のラッパーで、WebRTC経由でリクエストを中継するため、LaylaアプリからどこからでもPCに接続できます。開発者のブログ記事では、BlueStacks経由でWindows上でLaylaを動かし、OpenAI互換API経由でLM Studioに接続する方法も紹介されています。Layla Cloudは別物で、ご自身のサーバーではなく開発者が提供するホスト型モードです。7.x系のリリースノートには、OpenAI互換サーバー向けの設定やMCPサポートのミニアプリも記載されています(PromptQuorumは未検証)。',
           },
           {
             q: 'Laylaはオープンソースですか?',
@@ -2591,7 +2631,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Laylaは信頼できますか?ユーザーは問題を報告していますか?',
-            a: 'レビュー時点で、LaylaはApp Storeで33件のレビューによる3.8/5の評価を得ています。一部の公開されたApp Storeレビュアーは、特にiOSでのカスタムモデルインポート周りでのクラッシュや不安定なオフライン機能を報告しています。本レビューは現在のアプリの安定性を独自に検証していません — これらをユーザー報告による観察として扱い、依存する前にお使いのプラットフォームの返金期間内にアプリをテストしてください。',
+            a: 'Laylaの評価は、米国App Storeで41件4.0/5、Google Playで643件3.9/5です。App Storeの一部レビューは、特にiOSのカスタムモデル読み込みでクラッシュや不安定なオフライン機能を報告しています。現在の安定性は検証していないため、利用者の報告として扱ってください。開発者の規約は返金を認めていないので、先に無料版を試してください。',
           },
           {
             q: 'AIコンパニオンアプリの「Layla」は、Expediaに買収されたAI旅行プランナーの「Layla」と同じ企業ですか?',
@@ -2599,7 +2639,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'LaylaはPocketPal AIやPrivate LLMとどう比較されますか?',
-            a: 'Laylaは、コンパニオン/ロールプレイに重点を置き、オプションのオプトインクラウドモードを備えた、19.99ドルの有料・クローズドソースアプリで、AndroidとiOSの両方で利用できます。PocketPal AIは無料でオープンソースであり、組み込みのクラウドチャット機能が一切ありません。Private LLMは4.99ドルの有料・クローズドソースでApple専用のアシスタント風アプリで、より大規模な厳選モデルライブラリを持ち、App Storeのプライバシーラベルによればクラウドへのフォールバックはありません。両方のモバイルプラットフォームでコンパニオン/ロールプレイの深さを求めるならLaylaを、無料で完全にローカルなオープンソースの選択肢を求めるならPocketPal AIを、洗練されたApple専用のアシスタント体験を求めるならPrivate LLMを選んでください。',
+            a: 'Laylaは、コンパニオン/ロールプレイに重点を置き、オプションのオプトインクラウドモードを備えた、¥3,000からの有料・クローズドソースアプリで、AndroidとiOSの両方で利用できます。PocketPal AIは無料でオープンソースであり、組み込みのクラウドチャット機能が一切ありません。Private LLMは¥800の有料・クローズドソースでApple専用のアシスタント風アプリで、より大規模な厳選モデルライブラリを持ち、App Storeのプライバシーラベルによればクラウドへのフォールバックはありません。両方のモバイルプラットフォームでコンパニオン/ロールプレイの深さを求めるならLaylaを、無料で完全にローカルなオープンソースの選択肢を求めるならPocketPal AIを、洗練されたApple専用のアシスタント体験を求めるならPrivate LLMを選んでください。',
+          },
+          {
+            q: 'Laylaアプリはどう動きますか?',
+            a: 'アプリをインストールし、言語モデル(ストアの説明では約4GB)をダウンロードしたら、用途モードとキャラクターを選んでチャットします。[開発者](https://www.layla-network.ai)によれば、モデル取得後のチャットは接続なしで端末上で動きます。モデルの取得とLayla Cloudにはインターネットが必要です。',
           },
         ],
       },
@@ -2607,7 +2651,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: '結論',
         content:
-          'Laylaは、モバイルローカルAIというカテゴリにおいて真に独自性のある存在です。ペルソナ、グループチャット、100種類以上の音声、ローカル画像生成といった、PocketPal AIやPrivate LLMのようなよりシンプルなチャットアプリが手を出さないコンパニオン・ロールプレイ機能に力を入れており、19.99ドルの買い切り価格で1回の購入でAndroidとiOSの両方をカバーします。プライバシーに関する実態は、単純な「完全オフライン」という主張よりも複雑です。開発者自身のポリシーは、あらゆるデータ送信前に明示的な警告を伴う、デフォルトでローカルなコアを説明していますが、アプリにはユーザーがオンにすると匿名化された会話データを収集するオプションのLayla Cloudモードも搭載されており、これは組み込みのクラウド経路が一切ないアプリとは実質的に異なる設計です。クローズドソースのクライアント、正確な内容が完全には公開されていない3種類のアプリ内課金プラン、iOSでのオフライン機能とカスタムモデル機能に関する信頼性問題のユーザー報告と合わせて考えると、Laylaは、特にそのペルソナ/ロールプレイ機能セットを求め、そのプライバシー上のトレードオフを受け入れられる読者に向いています。利用可能な最も強いローカル専用の保証、ソースコードの完全な透明性、あるいは最も低いコストを求める読者は、代わりに[PocketPal AI](/ja/power-local-llm/pocketpal-ai-review)から検討を始めるべきです。',
+          'Laylaは、モバイルローカルAIというカテゴリにおいて真に独自性のある存在です。ペルソナ、グループチャット、100種類以上の音声、ローカル画像生成といった、PocketPal AIやPrivate LLMのようなよりシンプルなチャットアプリが手を出さないコンパニオン・ロールプレイ機能に力を入れており、¥3,000からの買い切りで、購入はストアごとです(Androidの購入はGoogleアカウント、iPhoneの購入はApple IDに紐づきます)。プライバシーに関する実態は、単純な「完全オフライン」という主張よりも複雑です。開発者自身のポリシーは、あらゆるデータ送信前に明示的な警告を伴う、デフォルトでローカルなコアを説明していますが、アプリにはユーザーがオンにすると匿名化された会話データを収集するオプションのLayla Cloudモードも搭載されており、これは組み込みのクラウド経路が一切ないアプリとは実質的に異なる設計です。クローズドソースのクライアント、正確な内容が完全には公開されていない3種類のアプリ内課金プラン、iOSでのオフライン機能とカスタムモデル機能に関する信頼性問題のユーザー報告と合わせて考えると、Laylaは、特にそのペルソナ/ロールプレイ機能セットを求め、そのプライバシー上のトレードオフを受け入れられる読者に向いています。利用可能な最も強いローカル専用の保証、ソースコードの完全な透明性、あるいは最も低いコストを求める読者は、代わりに[PocketPal AI](/ja/power-local-llm/pocketpal-ai-review)から検討を始めるべきです。',
       },
       sources: {
         id: 'sources',
@@ -2617,6 +2661,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Google Play上のLayla](https://play.google.com/store/apps/details?id=com.layla) — Androidでの提供状況と料金。',
           '[Layla公式サイト](https://www.layla-network.ai)および[ダウンロードページ](https://www.layla-network.ai/download) — 製品概要、無料APK、購入の復元に関する案内、RAMの目安。',
           '[Laylaプライバシーポリシー](https://blog.layla-network.ai/privacy) — ローカルとクラウドのデータ取り扱い、Layla Cloudの範囲、データ収集に関する開示。',
+          '[Layla利用規約](https://www.layla-network.ai/terms-and-conditions) — 返金方針、Layla Cloudの公正利用ルール、娯楽目的である旨の注意書き。',
           '[App Store上のLayla(Cloud)](https://apps.apple.com/gb/app/layla-cloud/id6764344419) — 別個のオプションのクラウドモードアプリの掲載情報。',
           '[GitHub上のl3utterfly](https://github.com/l3utterfly)および[Hugging Face上のl3utterfly](https://huggingface.co/l3utterfly) — Laylaブランドのモデル公開および関連インフラプロジェクト([Layla-Server](https://github.com/l3utterfly/Layla-Server)、[Layla SDK](https://github.com/l3utterfly/layla-sdk))。',
         ],
@@ -2626,7 +2671,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '関連記事',
         items: [
           '[PocketPal AI レビュー](/ja/power-local-llm/pocketpal-ai-review) — 組み込みのクラウドチャット機能がない、無料で完全にオープンソース・完全にローカルな代替アプリ。',
-          '[Private LLM レビュー](/ja/power-local-llm/private-llm-review) — より大規模な厳選モデルライブラリを持つ、4.99ドルのApple専用アシスタント風アプリ。',
+          '[Private LLM レビュー](/ja/power-local-llm/private-llm-review) — より大規模な厳選モデルライブラリを持つ、¥800のApple専用アシスタント風アプリ。',
           '[Enclave AI レビュー](/ja/power-local-llm/enclave-ai-review) — 比較対象となる、もう一つのApple重視のオンデバイスAIアプリ。',
           "[Backyard AI レビュー:ローカルAIキャラクターチャットとロールプレイ (サービス終了)](/ja/power-local-llm/backyard-ai-review-local-roleplay) — サービスは終了しました。レビューで経緯を説明しています.",
           '[2026年版 Android向けベストローカルLLMアプリ](/ja/power-local-llm/best-local-llm-apps-android-2026) — 比較対象となる、より幅広いAndroidアプリの総まとめ。',
@@ -2638,7 +2683,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   pt: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-06',
-    dateModified: '2026-10-30',
+    dateModified: '2026-12-13',
     next_refresh_due: '2027-04-30',
     designSkin: 'hub',
     theme: 'Mobile & Edge LLMs',
@@ -2646,13 +2691,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'Layla: Análise — App de Companheiro de IA no Dispositivo para Android e iOS',
     seoTitle: 'Layla AI Análise: App Local, Cloud, Servidor e Preço',
     intro:
-      'A Layla, criada pela [Layla Network Pty Ltd](https://www.layla-network.ai) — uma empresa registrada na Austrália também vinculada no GitHub ao desenvolvedor [l3utterfly](https://github.com/l3utterfly), que publica a família de modelos de peso aberto ajustados "Layla" —, é um app pago para Android e iOS voltado para executar um companheiro de IA pessoal localmente no celular, com recursos de persona, roleplay e personagens que vão além do chat simples. Custa [$19,99 em compra única](https://apps.apple.com/us/app/layla/id6456886656) tanto na App Store quanto no Google Play, e a ficha da App Store ainda mostra três níveis de compra dentro do app com nomes próprios. O chat principal da Layla é projetado para rodar inteiramente no dispositivo usando modelos GGUF via llama.cpp, mas o app também traz um modo de nuvem opcional e ativado separadamente, chamado Layla Cloud, que não vem ativado por padrão — esta análise mostra exatamente o que roda localmente, o que não roda, quanto custa de fato e para quem o app é indicado, com base na própria política de privacidade do desenvolvedor, nas fichas das lojas de apps e em documentação pública, e não em testes práticos independentes.',
+      'A Layla, criada pela [Layla Network Pty Ltd](https://www.layla-network.ai) — uma empresa registrada na Austrália também vinculada no GitHub ao desenvolvedor [l3utterfly](https://github.com/l3utterfly), que publica a família de modelos de peso aberto ajustados "Layla" —, é um app pago para Android e iOS voltado para executar um companheiro de IA pessoal localmente no celular, com recursos de persona, roleplay e personagens que vão além do chat simples. Custa [R$ 129,90 (App Store; Google Play: R$ 104,99) em compra única](https://apps.apple.com/us/app/layla/id6456886656) tanto na App Store quanto no Google Play, e a ficha da App Store ainda mostra três níveis de compra dentro do app com nomes próprios. O chat principal da Layla é projetado para rodar inteiramente no dispositivo usando modelos GGUF via llama.cpp, mas o app também traz um modo de nuvem opcional e ativado separadamente, chamado Layla Cloud, que não vem ativado por padrão — esta análise mostra exatamente o que roda localmente, o que não roda, quanto custa de fato e para quem o app é indicado, com base na própria política de privacidade do desenvolvedor, nas fichas das lojas de apps e em documentação pública, e não em testes práticos independentes.',
     metaDescription:
-      'Análise do Layla AI: app offline por $19,99 no Android e iPhone. O que roda local, o Layla Cloud e o Server, planos, APK grátis e privacidade.',
+      'Análise do Layla AI: app offline a partir de R$ 104,99 no Android e iPhone. O que roda local, o Layla Cloud e o Server, planos, APK grátis e privacidade.',
     twitterDescription:
-      'Análise do Layla AI: um aplicativo de companheiro de IA local para Android e iOS por $19,99, com roleplay e persona. O que roda no dispositivo, o que o Layla Cloud coleta, o APK grátis e como se compara ao PocketPal AI e ao Private LLM.',
+      'Análise do Layla AI: um aplicativo de companheiro de IA local para Android e iOS a partir de R$ 104,99, com roleplay e persona. O que roda no dispositivo, o que o Layla Cloud coleta, o APK grátis e como se compara ao PocketPal AI e ao Private LLM.',
     audience:
-      'Usuários de Android e iOS avaliando um app pago de companheiro/roleplay de IA no dispositivo que precisam saber com precisão o que permanece local versus o que um modo de nuvem opcional coleta, além do preço exato e ressalvas de confiabilidade a partir de avaliações públicas nas lojas de apps.',
+      'Usuários de Android e iOS avaliando um app pago de companheiro/roleplay de IA no dispositivo que precisam saber com precisão o que permanece local versus o que um modo de nuvem opcional coleta, além do preço exato e ressalvas de confiabilidaa partir de avaliações públicas nas lojas de apps.',
     readTime: '11 min de leitura',
     educationalLevel: 'Intermediate',
     affiliateDisclosure: false,
@@ -2674,20 +2719,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: ['Llama2 7B Layla', 'OpenLLaMA 3B v2 Layla', 'Stable Diffusion 1.5'],
     current_hardware_mentioned: ['Android', 'iPhone', 'iPad'],
     leadAnswerBlock:
-      '**A Layla é um app de compra única por $19,99 para Android e iOS, criado pela [Layla Network Pty Ltd](https://www.layla-network.ai), que executa modelos de linguagem GGUF no dispositivo para um companheiro de IA baseado em personas, com personagens de roleplay, vozes e geração de imagens.** Segundo a própria [política de privacidade](https://blog.layla-network.ai/privacy) do desenvolvedor, a funcionalidade principal do app é projetada para funcionar offline, e o app exibe um aviso antes de qualquer dado sair do dispositivo — mas a Layla também traz um modo de nuvem opcional e ativado separadamente, chamado Layla Cloud, o que é diferente do design totalmente local, sem nenhum componente de nuvem, de um app como o [PocketPal AI](/pt/power-local-llm/pocketpal-ai-review). Leitores que buscam a garantia mais forte possível de que "nunca toca em um servidor" devem avaliar essa distinção com cuidado antes de comprar.',
+      '**A Layla é um app de compra única por R$ 129,90 (App Store; Google Play: R$ 104,99) para Android e iOS, criado pela [Layla Network Pty Ltd](https://www.layla-network.ai), que executa modelos de linguagem GGUF no dispositivo para um companheiro de IA baseado em personas, com personagens de roleplay, vozes e geração de imagens.** Segundo a própria [política de privacidade](https://blog.layla-network.ai/privacy) do desenvolvedor, a funcionalidade principal do app é projetada para funcionar offline, e o app exibe um aviso antes de qualquer dado sair do dispositivo — mas a Layla também traz um modo de nuvem opcional e ativado separadamente, chamado Layla Cloud, o que é diferente do design totalmente local, sem nenhum componente de nuvem, de um app como o [PocketPal AI](/pt/power-local-llm/pocketpal-ai-review). Leitores que buscam a garantia mais forte possível de que "nunca toca em um servidor" devem avaliar essa distinção com cuidado antes de comprar.',
     quickAnswerTop: {
       pt: {
         question: 'A Layla é um app de IA totalmente offline, apenas local?',
         answer:
           'Em grande parte, mas não totalmente. O chat principal e os recursos de personagem da Layla são projetados para rodar no dispositivo via modelos GGUF, e sua política de privacidade afirma que o app avisa antes que qualquer dado saia do celular. No entanto, a Layla também oferece um modo de nuvem opcional, ativado separadamente, chamado Layla Cloud, que coleta dados de conversa anonimizados quando ativo — portanto, a Layla não é um app estritamente local como alguns concorrentes.',
         bullets: [
-          'Compra única de $19,99 na [App Store](https://apps.apple.com/us/app/layla/id6456886656) e no [Google Play](https://play.google.com/store/apps/details?id=com.layla), além de três níveis de compra dentro do app com nomes próprios.',
+          'Compra única de R$ 129,90 (App Store; Google Play: R$ 104,99) na [App Store](https://apps.apple.com/us/app/layla/id6456886656) e no [Google Play](https://play.google.com/store/apps/details?id=com.layla), além de três níveis de compra dentro do app com nomes próprios.',
           'O chat principal roda no dispositivo via modelos GGUF com llama.cpp; a política de privacidade do desenvolvedor afirma que o app avisa antes que qualquer dado saia do dispositivo.',
           'O Layla Cloud é um modo separado e opcional que coleta dados de conversa anonimizados quando ativado — vem desativado por padrão.',
           'Foco em roleplay: personagens de persona, conversas em grupo, mais de 100 vozes TTS e geração local de imagens com Stable Diffusion 1.5, segundo as fichas das lojas de apps.',
-          'A avaliação na App Store é de 3,8/5 com 33 avaliações no momento desta análise; algumas resenhas mencionam recursos offline pouco confiáveis — trate isso como relato de usuários, não verificado de forma independente pela PromptQuorum.',
+          'App Store dos EUA: 4,0/5 com 41 avaliações; Google Play: 3,9/5 com 643 resenhas. Alguns relatam recursos offline pouco confiáveis — relato de usuários, não verificado pela PromptQuorum.',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -2718,7 +2763,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         snippetBlocks: [
           {
             type: 'one-sentence',
-            text: 'A Layla é um app de Android e iOS de compra única por $19,99, criado pela Layla Network Pty Ltd, que executa modelos de linguagem GGUF no dispositivo para um companheiro de IA baseado em personas, e oferece separadamente um modo de nuvem opcional chamado Layla Cloud.',
+            text: 'A Layla é um app de Android e iOS de compra única por R$ 129,90 (App Store; Google Play: R$ 104,99), criado pela Layla Network Pty Ltd, que executa modelos de linguagem GGUF no dispositivo para um companheiro de IA baseado em personas, e oferece separadamente um modo de nuvem opcional chamado Layla Cloud.',
           },
           {
             type: 'plain-terms',
@@ -2726,13 +2771,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          'Preço: [compra única de $19,99](https://apps.apple.com/us/app/layla/id6456886656) na App Store e no Google Play, além de três planos dentro do app (cada um também listado com preço anual) cujo conteúdo exato não é totalmente detalhado na ficha pública; o site do desenvolvedor também oferece um APK gratuito com recursos limitados.',
-          'Versão: a 7.6.0 é a versão atual na App Store e no Google Play, onde a última atualização consta como 19 de outubro de 2026.',
+          'Preço: [compra única de R$ 129,90 (App Store; Google Play: R$ 104,99)](https://apps.apple.com/us/app/layla/id6456886656) na App Store e no Google Play, além de três planos dentro do app (cada um também listado com preço anual) cujo conteúdo exato não é totalmente detalhado na ficha pública; o site do desenvolvedor também oferece um APK gratuito com recursos limitados.',
+          'Versão: 7.8.1 na App Store e 7.8.2 no Google Play, que indica a última atualização em 29 de novembro de 2026.',
           'Desenvolvedor: [Layla Network Pty Ltd](https://www.layla-network.ai), empresa registrada na Austrália; os modelos ajustados da marca Layla no Hugging Face são publicados sob a conta do GitHub [l3utterfly](https://github.com/l3utterfly).',
           'O chat principal roda no dispositivo via modelos GGUF com llama.cpp; o app também suporta backends de modelo LiteRT-LM e PTE (ExecuTorch), além de geração local de imagens com Stable Diffusion 1.5, segundo os próprios posts técnicos do desenvolvedor.',
           'Privacidade: segundo a [política de privacidade](https://blog.layla-network.ai/privacy) do desenvolvedor, a funcionalidade principal é projetada para funcionar offline e o app avisa antes que dados saiam do dispositivo — exceto no modo separado e opcional Layla Cloud, desativado por padrão.',
-          'Foco em companheiro e roleplay: personas personalizáveis, conversas em grupo, mais de 100 vozes e animação de personagem Live2D distinguem o app de apps de chat mais simples nessa categoria.',
-          'Avaliação na App Store: 3,8/5 com 33 avaliações no momento desta análise; algumas resenhas mencionam travamentos e comportamento offline pouco confiável — uma preocupação relatada por usuários que esta análise não verificou de forma independente.',
+          'Foco em companheiro e roleplay: personas personalizáveis, conversas em grupo, mais de 100 vozes e avatares 3D VRM distinguem o app de apps de chat mais simples nessa categoria.',
+          'Avaliações: 4,0/5 com 41 avaliações na App Store dos EUA e 3,9/5 com 643 resenhas no Google Play (mais de 10.000 downloads); alguns relatam travamentos e funcionamento offline instável — relato de usuários, não verificado.',
         ],
         callouts: [
           {
@@ -2741,7 +2786,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             type: 'note',
-            text: 'Esta análise se baseia na política de privacidade pública da Layla, nas fichas da App Store e do Google Play, no site e nos posts técnicos do próprio desenvolvedor e em avaliações de usuários visíveis publicamente, reverificadas com base na versão 7.6.0. A PromptQuorum não realizou testes práticos nem benchmarks independentes da Layla para esta análise.',
+            text: 'Esta análise se baseia na política de privacidade pública da Layla, nas fichas da App Store e do Google Play, no site e nos posts técnicos do próprio desenvolvedor e em avaliações de usuários visíveis publicamente, reverificadas com base na versão 7.8. A PromptQuorum não realizou testes práticos nem benchmarks independentes da Layla para esta análise.',
           },
         ],
       },
@@ -2763,7 +2808,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           'Editora: [Layla Network Pty Ltd](https://www.layla-network.ai), registrada em Southport, Queensland, Austrália.',
-          'Lançamento público: por volta de agosto de 2023, segundo diretórios de apps de terceiros.',
+          'Lançamento público: agosto de 2023 (a App Store informa 9 de agosto de 2023 como primeiro lançamento).',
           'Desenvolvimento de modelos: modelos de peso aberto ajustados da marca Layla publicados no Hugging Face sob a conta do GitHub [l3utterfly](https://github.com/l3utterfly).',
           'Projetos relacionados: [Layla-Server](https://github.com/l3utterfly/Layla-Server) (conecta o app a um backend de PC auto-hospedado via WebRTC) e [Layla SDK](https://github.com/l3utterfly/layla-sdk) (criar mini-apps dentro da Layla), ambos com licença Apache-2.0.',
           'O código-fonte do app cliente não é público — diferente do PocketPal AI ou do Maid, o próprio app da Layla é de código fechado, mesmo que alguns de seus modelos subjacentes sejam de peso aberto.',
@@ -2778,7 +2823,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         numberedItems: [
           {
             title: 'Comprar e instalar o app',
-            whyItMatters: 'Baixe a Layla pela [App Store](https://apps.apple.com/us/app/layla/id6456886656) ($19,99) ou pelo [Google Play](https://play.google.com/store/apps/details?id=com.layla) ($19,99). A [página de download](https://www.layla-network.ai/download) do desenvolvedor também oferece um APK direto para Android, que inclui uma versão gratuita com recursos limitados; ela não informa quais recursos são limitados. Baixe o APK apenas do site do próprio desenvolvedor — a página avisa que APKs modificados de terceiros podem conter malware e não recebem atualizações.',
+            whyItMatters: 'Baixe a Layla pela [App Store](https://apps.apple.com/us/app/layla/id6456886656) (R$ 129,90) ou pelo [Google Play](https://play.google.com/store/apps/details?id=com.layla) (R$ 104,99). A [página de download](https://www.layla-network.ai/download) do desenvolvedor também oferece um APK direto para Android, que inclui uma versão gratuita com recursos limitados; ela não informa quais recursos são limitados. Baixe o APK apenas do site do próprio desenvolvedor — a página avisa que APKs modificados de terceiros podem conter malware e não recebem atualizações.',
           },
           {
             title: 'Deixar o app baixar o modelo padrão',
@@ -2797,7 +2842,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             whyItMatters: 'O chat local e a geração de imagens não exigem conexão de rede depois que um modelo é baixado. O Layla Cloud é um modo separado e opcional que precisa ser explicitamente instalado ou ativado — não faz parte da experiência local padrão descrita acima.',
           },
         ],
-        note: 'Algumas avaliações na App Store e no Google Play relatam que o carregamento de modelos offline e a importação de modelos personalizados foram pouco confiáveis em versões anteriores, especialmente no iOS. Esta análise não verificou de forma independente a estabilidade atual — teste a configuração inicial dentro do prazo de reembolso da sua plataforma antes de confiar no app.',
+        note: 'Algumas avaliações na App Store e no Google Play relatam que o carregamento de modelos offline e a importação de modelos personalizados foram pouco confiáveis em versões anteriores, especialmente no iOS. Esta análise não verificou de forma independente a estabilidade atual — os [termos](https://www.layla-network.ai/terms-and-conditions) do desenvolvedor dizem que não há reembolso de compras do app nem de assinaturas internas (as regras das lojas são à parte), então experimente antes uma versão gratuita.',
       },
       modelsSupported: {
         id: 'models-supported',
@@ -2846,7 +2891,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'Plataforma': 'Android',
-            'Disponibilidade': 'Disponível no [Google Play](https://play.google.com/store/apps/details?id=com.layla)',
+            'Disponibilidade': 'Disponível no [Google Play](https://play.google.com/store/apps/details?id=com.layla). Exige Android 9 ou mais recente.',
             'Observações': 'A [página de download](https://www.layla-network.ai/download) do desenvolvedor também oferece um APK direto a partir de seus próprios servidores, que inclui uma versão gratuita com recursos limitados.',
           },
           {
@@ -2860,14 +2905,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'pricing',
         title: 'Quanto custa a Layla?',
         content: [
-          '**A Layla custa $19,99 em compra única tanto na [Apple App Store](https://apps.apple.com/us/app/layla/id6456886656) quanto no [Google Play](https://play.google.com/store/apps/details?id=com.layla).** Além dessa compra base, a ficha da App Store dos EUA mostra três planos dentro do app com nomes próprios — Monarch ($4,99), Birdwing ($19,99) e Blue Morpho ($29,99) —, cada um também listado como plano anual (Monarch $49,99, Birdwing $169,99, Blue Morpho $249,99). As listagens de plano anual sugerem cobrança recorrente, então confirme na tela de compra se o plano renova. A ficha pública não detalha o que cada plano desbloqueia (por exemplo, créditos de uso em nuvem, personagens premium ou vozes adicionais), portanto confirme isso dentro do app antes de comprar.',
-          'A [página de download](https://www.layla-network.ai/download) e o FAQ do site do desenvolvedor descrevem uma versão gratuita com recursos limitados, disponível como APK direto para Android e separada das fichas pagas das lojas. Eles não informam código de compra nem chave de licença para ela e não listam quais recursos são limitados. A Layla Network afirma que o app completo é uma compra única, não uma assinatura.',
+          '**A Layla custa R$ 129,90 (App Store; Google Play: R$ 104,99) em compra única tanto na [Apple App Store](https://apps.apple.com/us/app/layla/id6456886656) quanto no [Google Play](https://play.google.com/store/apps/details?id=com.layla).** Além dessa compra base, a ficha da App Store do Brasil mostra três planos dentro do app com nomes próprios — Monarch (R$ 24,90), Birdwing (R$ 99,90) e Blue Morpho (R$ 149,90) —, cada um também listado como plano anual (Monarch R$ 299,90, Birdwing R$ 999,90, Blue Morpho R$ 1.499,90). As listagens de plano anual sugerem cobrança recorrente, então confirme na tela de compra se o plano renova. A ficha pública não detalha o que cada plano desbloqueia (por exemplo, créditos de uso em nuvem, personagens premium ou vozes adicionais), portanto confirme isso dentro do app antes de comprar. Preços das lojas em 13 de dezembro de 2026.',
+          'A [página de download](https://www.layla-network.ai/download) e o FAQ do site do desenvolvedor descrevem uma versão gratuita com recursos limitados, disponível como APK direto para Android e separada das fichas pagas das lojas. Eles não informam código de compra nem chave de licença para ela e não listam quais recursos são limitados. A Layla Network afirma que o app completo é uma compra única, não uma assinatura. No iPhone e iPad, a opção gratuita do desenvolvedor é o [Layla (Cloud)](https://apps.apple.com/us/app/layla-cloud/id6764344419), que usa modelos hospedados e precisa de internet. Os [termos](https://www.layla-network.ai/terms-and-conditions) do desenvolvedor afirmam que a Layla não reembolsa compras do app nem assinaturas internas; as regras de reembolso das lojas são à parte.',
           'O Layla Cloud, o modo de chat em nuvem opcional e separado, aparece como download gratuito como app próprio na App Store, sem compras dentro do app exibidas; se o uso contínuo do Layla Cloud exige assinatura ou créditos além do nível gratuito não é detalhado na ficha pública revisada para este artigo.',
         ],
         items: [
-          '**App base:** compra única de $19,99 na App Store e no Google Play — não é exigida assinatura para a compra base em si.',
-          '**Planos dentro do app:** Monarch ($4,99), Birdwing ($19,99), Blue Morpho ($29,99), cada um também listado como plano anual ($49,99, $169,99, $249,99) na App Store dos EUA; conteúdo exato não totalmente detalhado publicamente.',
-          '**Versão gratuita/limitada:** um APK direto da [página de download](https://www.layla-network.ai/download) do desenvolvedor, com recursos limitados e sem menção a código de compra — separada das fichas pagas das lojas.',
+          '**App base:** compra única de R$ 129,90 (App Store; Google Play: R$ 104,99) na App Store e no Google Play — não é exigida assinatura para a compra base em si.',
+          '**Planos dentro do app:** Monarch (R$ 24,90), Birdwing (R$ 99,90), Blue Morpho (R$ 149,90), cada um também listado como plano anual (R$ 299,90, R$ 999,90, R$ 1.499,90) na App Store do Brasil; conteúdo exato não totalmente detalhado publicamente.',
+          '**Versão gratuita/limitada:** um APK direto da [página de download](https://www.layla-network.ai/download) do desenvolvedor, com recursos limitados e sem menção a código de compra — separada das fichas pagas das lojas. No iPhone e iPad, a opção gratuita do desenvolvedor é o [Layla (Cloud)](https://apps.apple.com/us/app/layla-cloud/id6764344419), que usa modelos hospedados e precisa de internet.',
           '**Layla Cloud:** um app complementar separado e gratuito para chat de personagens baseado em nuvem; sua própria estrutura de custos além do nível gratuito não é detalhada na ficha pública.',
         ],
       },
@@ -2904,10 +2949,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Personalidades personalizáveis.** Os usuários podem criar ou baixar personagens de IA com personas distintas, em vez de conversar com uma única identidade de assistente fixa.',
           '**Conversas em grupo.** Segundo a ficha do app, vários personagens podem participar da mesma conversa.',
           '**Mais de 100 vozes.** O app lista uma grande biblioteca de vozes para respostas de personagem em texto-para-fala.',
-          '**Animação de personagem Live2D.** Representações visuais e animadas de personagens, em vez de uma interface apenas de texto.',
+          '**Avatares 3D VRM.** O site do desenvolvedor descreve personagens 3D renderizados em tempo real, com expressões e sincronia labial.',
           '**Geração local de imagens.** Um pipeline integrado de Stable Diffusion 1.5 roda no dispositivo para imagens de personagens ou cenas, segundo os posts técnicos do desenvolvedor.',
           '**Agentes programáveis (Python).** Usuários avançados podem programar comportamentos estilo agente usando Python, segundo a própria descrição do app.',
           '**Sem filtro de conteúdo embutido na inferência local.** Como a geração local roda inteiramente no próprio hardware do dispositivo, os próprios materiais do desenvolvedor a descrevem como sem uma camada de moderação de conteúdo do lado do servidor para esse modo — uma escolha de design deliberada, que transfere a responsabilidade pelo uso apropriado para o usuário individual, em vez de para um sistema de moderação hospedado.',
+          '**Modos de uso.** O site do desenvolvedor lista Personal assistant, Basic, Friend, Roleplay, Image generation, Cloud e Expert; o modo Cloud envia as solicitações a um provedor hospedado.',
+          '**Cartões de personagem e lorebooks.** Segundo o desenvolvedor, dá para baixar personagens do Character Hub ou importar cartões Tavern PNG e lorebooks do SillyTavern.',
+          '**Servidor próprio e ferramentas.** As notas das versões 7.x citam ajustes para servidores compatíveis com OpenAI e um miniapp de suporte a MCP; a PromptQuorum não os testou.',
         ],
         note: 'A disponibilidade de recursos, o tamanho da biblioteca de vozes e certas integrações de modelo mudaram entre versões do app; confirme a disponibilidade atual dos recursos dentro do app em vez de presumir que tudo descrito em material de marketing antigo ainda se aplica sem mudanças.',
       },
@@ -2933,7 +2981,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           {
             'Vantagem': 'Profundidade de companheiro e roleplay',
-            'O que significa na prática': 'Personagens de persona, chat em grupo, mais de 100 vozes e animação Live2D vão além de uma interface de chat simples.',
+            'O que significa na prática': 'Personagens de persona, chat em grupo, mais de 100 vozes e avatares 3D VRM vão além de uma interface de chat simples.',
             'Limitação / ressalva': 'Leitores que só querem um chat simples estilo assistente podem achar o PocketPal AI ou o Private LLM mais fáceis de usar.',
           },
           {
@@ -2952,7 +3000,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Limitação / ressalva': 'O código-fonte do próprio app cliente é fechado, então seu comportamento não pode ser auditado de forma independente como o do PocketPal AI ou do Maid.',
           },
           {
-            'Vantagem': 'Compra única de $19,99',
+            'Vantagem': 'Compra única a partir de R$ 104,99',
             'O que significa na prática': 'Nenhuma assinatura é exigida para o app base em nenhuma das duas lojas.',
             'Limitação / ressalva': 'Existem três planos adicionais dentro do app (cada um também com preço anual) cujo conteúdo exato não é totalmente detalhado na ficha pública — confirme o que está comprando e se o plano renova.',
           },
@@ -2969,7 +3017,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Usuários que querem uma IA local estilo companheiro/roleplay, não apenas um assistente.** Se personagens de persona, conversas em grupo e saída de voz importam mais do que uma interface de chat mínima, o conjunto de recursos da Layla é construído especificamente para esse caso de uso.',
           '**Usuários que querem geração local de imagens junto com o chat.** O pipeline integrado de Stable Diffusion 1.5 permite que um único app cuide tanto de texto quanto de geração de imagens no dispositivo.',
-          '**Usuários confortáveis em pagar por um app uma única vez em vez de usar uma ferramenta gratuita.** $19,99 compram o app base de forma definitiva nas duas principais plataformas móveis.',
+          '**Usuários confortáveis em pagar por um app uma única vez em vez de usar uma ferramenta gratuita.** A partir de R$ 104,99 é possível comprar o app base de forma definitiva nas duas principais plataformas móveis. As compras são por loja e não passam do Android para o iPhone.',
           '**Usuários que leem políticas de privacidade com atenção e aceitam um modo de nuvem opcional.** O design local por padrão da Layla, com aviso explícito antes de qualquer dado sair do dispositivo, pode ser um meio-termo aceitável para leitores que não precisam de um produto com absolutamente nenhuma capacidade de nuvem.',
         ],
       },
@@ -2978,7 +3026,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Para quem a Layla não é indicada',
         items: [
           '**Leitores que precisam de um produto garantidamente sem componente de nuvem.** Como a Layla traz um modo de nuvem opcional (Layla Cloud) que coleta dados anonimizados uma vez ativado, leitores que especificamente querem um app sem nenhum recurso de nuvem para ativar em algum momento devem escolher o [PocketPal AI](/pt/power-local-llm/pocketpal-ai-review), cujo código totalmente aberto não tem nenhum caminho de chat em nuvem embutido.',
-          '**Leitores que querem um app gratuito ou totalmente open source.** A Layla é um app pago e de código fechado por $19,99; o PocketPal AI (gratuito, licença MIT) e o Maid (gratuito, licença MIT) cobrem essa necessidade em vez disso.',
+          '**Leitores que querem um app gratuito ou totalmente open source.** A Layla é um app pago e de código fechado a partir de R$ 104,99; o PocketPal AI (gratuito, licença MIT) e o Maid (gratuito, licença MIT) cobrem essa necessidade em vez disso.',
           '**Leitores que querem uma interface de chat simples e minimalista estilo assistente.** O design da Layla centrado em personagens e personas adiciona complexidade que usuários que só querem um chat simples de perguntas e respostas podem não desejar; o Private LLM ou o PocketPal AI têm um formato mais de assistente.',
           '**Leitores com dispositivos de pouca RAM ou mais antigos.** A descrição da App Store mira celulares com 8 GB+, e o site do desenvolvedor indica 8 GB ou mais para modelos maiores — mais do que vários apps concorrentes que rodam modelos menores confortavelmente com 4 GB.',
           '**Leitores que precisam de recursos empresariais ou de equipe.** A Layla é um app de consumo para um único usuário, sem console de administração, licenciamento compartilhado ou faturamento de equipe; organizações devem considerar infraestrutura de LLM local auto-hospedada do lado do servidor em vez disso.',
@@ -2994,7 +3042,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             'App': 'Layla',
             'Plataformas': 'Android, iPhone/iPad (também Mac/Vision Pro segundo a ficha da App Store)',
-            'Preço': '$19,99 à vista, mais níveis de compra dentro do app com nomes próprios',
+            'Preço': 'R$ 129,90 / R$ 104,99 (Google Play) à vista, mais níveis de compra dentro do app com nomes próprios',
             'Local vs. nuvem': 'Local por design; modo opcional Layla Cloud ativável',
             'Diferença principal': 'Foco em companheiro/roleplay: personas, chat em grupo, vozes, geração local de imagens',
           },
@@ -3008,15 +3056,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             'App': 'Private LLM',
             'Plataformas': 'iPhone/iPad/Mac (somente Apple)',
-            'Preço': '$4,99 à vista',
+            'Preço': 'R$ 29,90 à vista',
             'Local vs. nuvem': 'Totalmente local; sem fallback em nuvem, segundo o rótulo de privacidade da App Store',
             'Diferença principal': 'Mais de 140 modelos selecionados com quantização OmniQuant/GPTQ; estilo assistente, não focado em roleplay',
           },
           {
             'App': '[Enclave AI](/pt/power-local-llm/enclave-ai-review)',
-            'Plataformas': 'Veja a análise completa para o suporte de plataformas atual',
-            'Preço': 'Veja a ficha atual',
-            'Local vs. nuvem': 'Veja a análise completa',
+            'Plataformas': 'iPhone/iPad',
+            'Preço': 'Grátis; assinatura Pro opcional',
+            'Local vs. nuvem': 'No aparelho; nuvem opcional no Pro',
             'Diferença principal': 'Assistente no dispositivo focado em Apple com integração Siri/Shortcuts',
           },
           {
@@ -3031,7 +3079,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Plataformas': 'iOS/Mac (open source, GitHub: [guinmoon/LLMFarm](https://github.com/guinmoon/LLMFarm))',
             'Preço': 'Gratuito, open source',
             'Local vs. nuvem': 'Totalmente local',
-            'Diferença principal': 'Foi retirado da App Store e do TestFlight segundo seu próprio README no GitHub — verifique a disponibilidade atual antes de confiar nele',
+            'Diferença principal': 'Segundo o README no GitHub, temporariamente indisponível no TestFlight e na App Store — confira antes',
           },
           {
             'App': '[Maid](https://github.com/Mobile-Artificial-Intelligence/maid)',
@@ -3042,7 +3090,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'App': '[ChatterUI](https://github.com/Vali-98/ChatterUI)',
-            'Plataformas': 'Android (compilar a partir do código-fonte)',
+            'Plataformas': 'Android (APK no GitHub)',
             'Preço': 'Gratuito, open source (AGPL-3.0)',
             'Local vs. nuvem': 'Local via GGUF/llama.cpp, ou conecta-se a APIs remotas se configurado',
             'Diferença principal': 'Suporte a Character Card v2 para roleplay, totalmente open source, configuração mais técnica',
@@ -3056,13 +3104,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'App': '[AnythingLLM Mobile](https://anythingllm.com/mobile)',
-            'Plataformas': 'Android (iOS planejado)',
+            'Plataformas': 'Android',
             'Preço': 'Gratuito, open source',
             'Local vs. nuvem': 'No dispositivo via Cactus Compute, ou combinado com um servidor auto-hospedado',
             'Diferença principal': 'Projetado para combinar com um workspace AnythingLLM auto-hospedado, não um app de companheiro independente',
           },
         ],
-        note: 'Detalhes de plataforma, preço e recursos de apps de terceiros mudam com frequência — verifique as especificações atuais na ficha de cada app antes de decidir. A disponibilidade do LLM Farm na App Store, em particular, deve ser reverificada, já que seu próprio README no GitHub o descrevia como retirado da App Store.',
+        note: 'Detalhes de plataforma, preço e recursos de apps de terceiros mudam com frequência: confira a página de cada app antes de decidir. O LLM Farm em especial deve ser rechecado, pois seu README no GitHub diz que está temporariamente indisponível.',
       },
       faq: {
         id: 'faq',
@@ -3070,7 +3118,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'A Layla é gratuita?',
-            a: 'Em parte. O app principal Layla custa $19,99 em compra única tanto na App Store quanto no Google Play, enquanto a [página de download](https://www.layla-network.ai/download) do desenvolvedor oferece uma versão gratuita com recursos limitados como APK direto para Android. As páginas oficiais não mencionam código de compra nem chave de licença, então desconfie de sites que prometem um "código de compra" gratuito. A App Store dos EUA também lista planos dentro do app (Monarch, Birdwing, Blue Morpho) com preços mensais e anuais. O Layla Cloud, um app separado, é gratuito para baixar na App Store.',
+            a: 'Em parte. O app principal Layla custa R$ 129,90 (App Store; Google Play: R$ 104,99) em compra única tanto na App Store quanto no Google Play, enquanto a [página de download](https://www.layla-network.ai/download) do desenvolvedor oferece uma versão gratuita com recursos limitados como APK direto para Android. As páginas oficiais não mencionam código de compra nem chave de licença, então desconfie de sites que prometem um "código de compra" gratuito. A App Store do Brasil também lista planos dentro do app (Monarch, Birdwing, Blue Morpho) com preços mensais e anuais. O Layla Cloud, um app separado, é gratuito para baixar na App Store. No iPhone e iPad, a opção gratuita do desenvolvedor é o [Layla (Cloud)](https://apps.apple.com/us/app/layla-cloud/id6764344419), que usa modelos hospedados e precisa de internet.',
           },
           {
             q: 'A Layla roda completamente offline, sem nenhum componente de nuvem?',
@@ -3098,7 +3146,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'A Layla se conecta a um PC ou servidor?',
-            a: 'Sim, por meio do [Layla-Server](https://github.com/l3utterfly/Layla-Server), projeto open source do desenvolvedor: um wrapper Apache-2.0 em volta do llama-server (ou de qualquer servidor compatível com a OpenAI) que encaminha solicitações via WebRTC para que o app Layla alcance seu PC de qualquer lugar. Um post do blog do desenvolvedor também descreve rodar a Layla no Windows via BlueStacks e apontá-la para o LM Studio por uma API compatível com a OpenAI. O Layla Cloud é outra coisa: é o modo hospedado do desenvolvedor, não o seu próprio servidor.',
+            a: 'Sim, por meio do [Layla-Server](https://github.com/l3utterfly/Layla-Server), projeto open source do desenvolvedor: um wrapper Apache-2.0 em volta do llama-server (ou de qualquer servidor compatível com a OpenAI) que encaminha solicitações via WebRTC para que o app Layla alcance seu PC de qualquer lugar. Um post do blog do desenvolvedor também descreve rodar a Layla no Windows via BlueStacks e apontá-la para o LM Studio por uma API compatível com a OpenAI. O Layla Cloud é outra coisa: é o modo hospedado do desenvolvedor, não o seu próprio servidor. As notas das versões 7.x também citam ajustes para servidores compatíveis com OpenAI e um miniapp de suporte a MCP; a PromptQuorum não os testou.',
           },
           {
             q: 'A Layla é open source?',
@@ -3110,7 +3158,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'A Layla é confiável? Os usuários relatam problemas?',
-            a: 'A Layla tem uma avaliação de 3,8/5 com 33 avaliações na App Store no momento desta análise. Algumas resenhas públicas na App Store relatam travamentos e recursos offline pouco confiáveis, especialmente na importação de modelos personalizados no iOS. Esta análise não verificou de forma independente a estabilidade atual do app — trate isso como observações relatadas por usuários, e teste o app dentro do prazo de reembolso da sua plataforma antes de confiar nele.',
+            a: 'A Layla tem 4,0/5 com 41 avaliações na App Store dos EUA e 3,9/5 com 643 resenhas no Google Play. Algumas resenhas públicas da App Store relatam travamentos e recursos offline instáveis, principalmente na importação de modelos próprios no iOS. Esta análise não verificou a estabilidade atual: trate como relatos de usuários. Os termos do desenvolvedor excluem reembolsos, então experimente antes uma versão gratuita.',
           },
           {
             q: 'O app de companheiro de IA "Layla" é a mesma empresa do planejador de viagens com IA "Layla" adquirido pela Expedia?',
@@ -3118,7 +3166,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Como a Layla se compara ao PocketPal AI ou ao Private LLM?',
-            a: 'A Layla é um app pago, de código fechado, por $19,99, focado em companheiro/roleplay, com um modo de nuvem opcional ativável, disponível tanto no Android quanto no iOS. O PocketPal AI é gratuito, open source, e não tem nenhum recurso de chat em nuvem embutido. O Private LLM é um app pago ($4,99), de código fechado, exclusivo da Apple, estilo assistente, com uma biblioteca de modelos selecionados maior e sem fallback em nuvem segundo seu rótulo de privacidade da App Store. Escolha a Layla para profundidade de companheiro/roleplay nas duas plataformas móveis; escolha o PocketPal AI para uma opção gratuita, totalmente local e open source; escolha o Private LLM para uma experiência de assistente refinada e exclusiva da Apple.',
+            a: 'A Layla é um app pago, de código fechado, a partir de R$ 104,99, focado em companheiro/roleplay, com um modo de nuvem opcional ativável, disponível tanto no Android quanto no iOS. O PocketPal AI é gratuito, open source, e não tem nenhum recurso de chat em nuvem embutido. O Private LLM é um app pago (R$ 29,90), de código fechado, exclusivo da Apple, estilo assistente, com uma biblioteca de modelos selecionados maior e sem fallback em nuvem segundo seu rótulo de privacidade da App Store. Escolha a Layla para profundidade de companheiro/roleplay nas duas plataformas móveis; escolha o PocketPal AI para uma opção gratuita, totalmente local e open source; escolha o Private LLM para uma experiência de assistente refinada e exclusiva da Apple.',
+          },
+          {
+            q: 'Como funciona o app Layla?',
+            a: 'Você instala o app, deixa-o baixar um modelo de linguagem (cerca de 4 GB, segundo a página da loja), escolhe um modo de uso e um personagem e começa a conversar. Segundo o [desenvolvedor](https://www.layla-network.ai), depois de baixado o modelo o chat roda no celular sem conexão. Baixar modelos e usar o Layla Cloud exige internet.',
           },
         ],
       },
@@ -3126,7 +3178,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'Veredito',
         content:
-          'A Layla é uma entrada genuinamente distinta na categoria de IA local móvel: ela aposta em recursos de companheiro e roleplay — personas, chat em grupo, mais de 100 vozes e geração local de imagens — que apps de chat mais simples como o PocketPal AI ou o Private LLM não tentam, e seu preço único de $19,99 cobre tanto Android quanto iOS com uma única compra. A questão da privacidade é mais nuançada do que uma simples afirmação de "totalmente offline": a própria política do desenvolvedor descreve um núcleo local por padrão com aviso explícito antes de qualquer transmissão de dados, mas o app também traz um modo opcional Layla Cloud que coleta dados de conversa anonimizados assim que o usuário o ativa — um design significativamente diferente de um app sem nenhum caminho de nuvem embutido. Somado a um cliente de código fechado, três níveis de compra dentro do app cujo conteúdo exato não é totalmente público, e relatos de usuários sobre problemas de confiabilidade em recursos offline e de modelo personalizado no iOS, a Layla é indicada para leitores que especificamente querem seu conjunto de recursos de persona/roleplay e aceitam essa troca em privacidade. Leitores que querem a garantia apenas-local mais forte disponível, transparência total de código-fonte ou o menor custo devem começar pelo [PocketPal AI](/pt/power-local-llm/pocketpal-ai-review) em vez disso.',
+          'A Layla é uma entrada genuinamente distinta na categoria de IA local móvel: ela aposta em recursos de companheiro e roleplay — personas, chat em grupo, mais de 100 vozes e geração local de imagens — que apps de chat mais simples como o PocketPal AI ou o Private LLM não tentam, e seu preço único a partir de R$ 104,99 vale por loja (a compra no Android fica ligada à conta Google; a do iPhone, ao Apple ID). A questão da privacidade é mais nuançada do que uma simples afirmação de "totalmente offline": a própria política do desenvolvedor descreve um núcleo local por padrão com aviso explícito antes de qualquer transmissão de dados, mas o app também traz um modo opcional Layla Cloud que coleta dados de conversa anonimizados assim que o usuário o ativa — um design significativamente diferente de um app sem nenhum caminho de nuvem embutido. Somado a um cliente de código fechado, três níveis de compra dentro do app cujo conteúdo exato não é totalmente público, e relatos de usuários sobre problemas de confiabilidade em recursos offline e de modelo personalizado no iOS, a Layla é indicada para leitores que especificamente querem seu conjunto de recursos de persona/roleplay e aceitam essa troca em privacidade. Leitores que querem a garantia apenas-local mais forte disponível, transparência total de código-fonte ou o menor custo devem começar pelo [PocketPal AI](/pt/power-local-llm/pocketpal-ai-review) em vez disso.',
       },
       sources: {
         id: 'sources',
@@ -3136,6 +3188,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Layla no Google Play](https://play.google.com/store/apps/details?id=com.layla) — disponibilidade e preço para Android.',
           '[Site oficial da Layla](https://www.layla-network.ai) e [página de download](https://www.layla-network.ai/download) — visão geral do produto, APK gratuito, observações sobre restaurar compras e orientações de RAM.',
           '[Política de privacidade da Layla](https://blog.layla-network.ai/privacy) — tratamento de dados local vs. nuvem, escopo do Layla Cloud e divulgações sobre coleta de dados.',
+          '[Termos e condições da Layla](https://www.layla-network.ai/terms-and-conditions) — política de reembolso, regras de uso justo do Layla Cloud e aviso de uso para entretenimento.',
           '[Layla (Cloud) na App Store](https://apps.apple.com/gb/app/layla-cloud/id6764344419) — a ficha do app separado do modo de nuvem opcional.',
           '[l3utterfly no GitHub](https://github.com/l3utterfly) e [l3utterfly no Hugging Face](https://huggingface.co/l3utterfly) — publicações de modelos da marca Layla e projetos de infraestrutura relacionados ([Layla-Server](https://github.com/l3utterfly/Layla-Server), [Layla SDK](https://github.com/l3utterfly/layla-sdk)).',
         ],
@@ -3145,7 +3198,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Leituras relacionadas',
         items: [
           '[Análise do PocketPal AI](/pt/power-local-llm/pocketpal-ai-review) — uma alternativa gratuita, totalmente open source e totalmente local, sem recurso de chat em nuvem embutido.',
-          '[Análise do Private LLM](/pt/power-local-llm/private-llm-review) — um app de $4,99 exclusivo da Apple, estilo assistente, com uma biblioteca de modelos selecionados maior.',
+          '[Análise do Private LLM](/pt/power-local-llm/private-llm-review) — um app de R$ 29,90 exclusivo da Apple, estilo assistente, com uma biblioteca de modelos selecionados maior.',
           '[Análise do Enclave AI](/pt/power-local-llm/enclave-ai-review) — outro app de IA no dispositivo focado em Apple, para comparação.',
           "[Análise do Backyard AI: chat de personagens de IA local e roleplay (encerrado)](/pt/power-local-llm/backyard-ai-review-local-roleplay) — serviço encerrado; a análise explica o que aconteceu.",
           '[Melhores apps de LLM local para Android em 2026](/pt/power-local-llm/best-local-llm-apps-android-2026) — o panorama mais amplo de apps para Android, para comparação.',
@@ -3157,7 +3210,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   ar: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-06',
-    dateModified: '2026-10-30',
+    dateModified: '2026-12-13',
     next_refresh_due: '2027-04-30',
     designSkin: 'hub',
     theme: 'Mobile & Edge LLMs',
@@ -3167,7 +3220,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     intro:
       'تطبيق Layla، من تطوير [Layla Network Pty Ltd](https://www.layla-network.ai) — شركة مسجّلة في أستراليا ومرتبطة أيضاً على GitHub بالمطوّر [l3utterfly](https://github.com/l3utterfly) الذي ينشر عائلة نماذج "Layla" ذات الأوزان المفتوحة المضبوطة —، هو تطبيق مدفوع لأندرويد و iOS مبني حول تشغيل رفيق ذكاء اصطناعي شخصي محلياً على الهاتف، مع ميزات شخصية (persona) ولعب أدوار وشخصيات تتجاوز الدردشة البسيطة. سعره [19.99 دولاراً كشراء لمرة واحدة](https://apps.apple.com/us/app/layla/id6456886656) على متجر App Store ومتجر Google Play، وتُظهر صفحة App Store أيضاً ثلاث فئات شراء داخل التطبيق باسم محدد. صُمّمت الدردشة الأساسية في Layla لتعمل بالكامل على الجهاز باستخدام نماذج GGUF عبر llama.cpp، لكن التطبيق يتضمن أيضاً وضعاً سحابياً اختيارياً يُفعَّل بشكل منفصل يُسمى Layla Cloud وغير مفعّل افتراضياً — تشرح هذه المراجعة بدقة ما يعمل فعلياً محلياً وما لا يعمل، والتكلفة الحقيقية، ومن يناسبه التطبيق، استناداً إلى سياسة خصوصية المطوّر نفسه وصفحات متاجر التطبيقات والوثائق العامة، وليس إلى اختبارات عملية مستقلة.',
     metaDescription:
-      'مراجعة Layla AI: تطبيق رفيق ذكاء اصطناعي دون اتصال لأندرويد و iPhone بـ 19.99 دولاراً. ما يعمل محلياً، و Layla Cloud والخادم، والخطط، وملف APK المجاني.',
+      'مراجعة Layla AI: تطبيق رفيق ذكاء اصطناعي دون اتصال لأندرويد و iPhone بـ 19.99 دولاراً. ما يعمل محلياً، و Layla Cloud والخادم، والخطط، وملف APK مجاني.',
     twitterDescription:
       'مراجعة Layla AI: تطبيق رفيق ذكاء اصطناعي محلي لأندرويد و iOS بسعر 19.99 دولاراً، مع ميزات لعب أدوار وشخصية. ما يعمل على الجهاز، وما تجمعه Layla Cloud، ونسخة APK المجانية، والمقارنة مع PocketPal AI و Private LLM.',
     audience:
@@ -3204,9 +3257,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'تعمل الدردشة الأساسية على الجهاز عبر نماذج GGUF مع llama.cpp؛ وتنص سياسة خصوصية المطوّر على أنه يحذّر قبل خروج أي بيانات من الجهاز.',
           'Layla Cloud وضع منفصل واختياري يجمع بيانات محادثة مجهولة المصدر عند تفعيله — وهو معطّل ما لم يُفعَّل.',
           'يركّز على لعب الأدوار: شخصيات (persona)، محادثات جماعية، أكثر من 100 صوت تحويل نص إلى كلام، وتوليد صور محلي عبر Stable Diffusion 1.5، وفقاً لصفحات متاجر التطبيقات.',
-          'تقييم التطبيق على App Store هو 3.8 من 5 من 33 تقييماً وقت إعداد المراجعة؛ يذكر بعض المراجعين عدم موثوقية الميزات دون اتصال — يجب التعامل مع هذا كإفادة من المستخدمين لم تتحقق منها PromptQuorum بشكل مستقل.',
+          'التقييم في App Store الأمريكي 4.0 من 5 من 41 تقييماً، وفي Google Play 3.9 من 5 من 643 مراجعة؛ ويذكر بعضهم عدم موثوقية الميزات دون اتصال، وهي إفادات مستخدمين لم تتحقق منها PromptQuorum.',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -3246,12 +3299,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           'السعر: [شراء لمرة واحدة بسعر 19.99 دولاراً](https://apps.apple.com/us/app/layla/id6456886656) على App Store و Google Play، إضافة إلى ثلاث خطط داخل التطبيق (لكل منها سعر سنوي أيضاً) لا يوضّح المحتوى العام تفاصيلها بالكامل؛ ويوفّر موقع المطوّر كذلك ملف APK مجانياً محدود الميزات.',
-          'الإصدار: 7.6.0 هو الإصدار الحالي على App Store وعلى Google Play، حيث يُدرج آخر تحديث بتاريخ 19 أكتوبر 2026.',
+          'الإصدار: 7.8.1 على App Store و 7.8.2 على Google Play، الذي يُدرج آخر تحديث بتاريخ 29 نوفمبر 2026.',
           'المطوّر: [Layla Network Pty Ltd](https://www.layla-network.ai)، شركة مسجّلة في أستراليا؛ تُنشر النماذج المضبوطة بعلامة Layla على Hugging Face تحت حساب GitHub [l3utterfly](https://github.com/l3utterfly).',
           'تعمل الدردشة الأساسية على الجهاز عبر نماذج GGUF مع llama.cpp؛ ويدعم التطبيق أيضاً واجهات نماذج LiteRT-LM و PTE (ExecuTorch)، إضافة إلى توليد الصور المحلي عبر Stable Diffusion 1.5، وفقاً لمنشورات المطوّر التقنية الخاصة.',
           'الخصوصية: وفقاً لسياسة خصوصية المطوّر، صُمّمت الوظيفة الأساسية لتعمل دون اتصال بالإنترنت ويحذّر التطبيق قبل خروج البيانات من الجهاز — باستثناء وضع Layla Cloud المنفصل والاختياري، وهو معطّل افتراضياً.',
-          'التركيز على الرفيق ولعب الأدوار: شخصيات قابلة للتخصيص، محادثات جماعية، أكثر من 100 صوت، ورسوم متحركة للشخصيات بتقنية Live2D، ما يميّزه عن تطبيقات الدردشة الأبسط في هذه الفئة.',
-          'تقييم App Store: 3.8 من 5 من 33 تقييماً وقت إعداد المراجعة؛ يذكر بعض المراجعين تعطلاً وسلوكاً غير موثوق دون اتصال — وهو أمر أفاد به المستخدمون ولم تتحقق منه هذه المراجعة بشكل مستقل.',
+          'التركيز على الرفيق ولعب الأدوار: شخصيات قابلة للتخصيص، محادثات جماعية، أكثر من 100 صوت، وصوراً رمزية ثلاثية الأبعاد بصيغة VRM، ما يميّزه عن تطبيقات الدردشة الأبسط في هذه الفئة.',
+          'التقييمات: 4.0 من 5 من 41 تقييماً في App Store الأمريكي، و3.9 من 5 من 643 مراجعة في Google Play (أكثر من 10,000 تنزيل)؛ يذكر بعض المراجعين تعطلاً وسلوكاً غير موثوق دون اتصال، وهي إفادات لم يتم التحقق منها.',
         ],
         callouts: [
           {
@@ -3260,7 +3313,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             type: 'note',
-            text: 'تستند هذه المراجعة إلى سياسة خصوصية Layla العامة، وصفحات App Store و Google Play، وموقع المطوّر ومنشوراته التقنية الخاصة، ومراجعات المستخدمين المتاحة علناً، وأُعيد التحقق منها مقابل الإصدار 7.6.0. لم تُجرِ PromptQuorum اختبارات عملية أو مقارنات أداء مستقلة على Layla لأجل هذه المراجعة.',
+            text: 'تستند هذه المراجعة إلى سياسة خصوصية Layla العامة، وصفحات App Store و Google Play، وموقع المطوّر ومنشوراته التقنية الخاصة، ومراجعات المستخدمين المتاحة علناً، وأُعيد التحقق منها مقابل الإصدار 7.8. لم تُجرِ PromptQuorum اختبارات عملية أو مقارنات أداء مستقلة على Layla لأجل هذه المراجعة.',
           },
         ],
       },
@@ -3282,7 +3335,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           'الناشر: [Layla Network Pty Ltd](https://www.layla-network.ai)، مسجّلة في ساوثبورت، كوينزلاند، أستراليا.',
-          'الإطلاق العلني: حوالي أغسطس 2023، وفقاً لأدلة تطبيقات تابعة لجهات خارجية.',
+          'الإطلاق العلني: أغسطس 2023 (يذكر App Store أن أول إصدار كان في 9 أغسطس 2023).',
           'تطوير النماذج: نماذج ذات أوزان مفتوحة مضبوطة بعلامة Layla منشورة على Hugging Face تحت حساب GitHub [l3utterfly](https://github.com/l3utterfly).',
           'مشاريع ذات صلة: [Layla-Server](https://github.com/l3utterfly/Layla-Server) (يربط التطبيق بخادم كمبيوتر مُستضاف ذاتياً عبر WebRTC) و[Layla SDK](https://github.com/l3utterfly/layla-sdk) (لإنشاء تطبيقات مصغّرة داخل Layla)، وكلاهما مرخّص بموجب Apache-2.0.',
           'الكود المصدري لتطبيق العميل غير متاح للعامة — على عكس PocketPal AI أو Maid، تطبيق Layla نفسه مغلق المصدر حتى وإن كانت بعض النماذج التي يعتمد عليها ذات أوزان مفتوحة.',
@@ -3316,7 +3369,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             whyItMatters: 'لا تتطلّب الدردشة المحلية وتوليد الصور اتصالاً بالشبكة بعد تنزيل نموذج ما. Layla Cloud وضع منفصل واختياري يجب تثبيته أو تفعيله صراحةً — وهو ليس جزءاً من التجربة المحلية الافتراضية الموصوفة أعلاه.',
           },
         ],
-        note: 'يفيد بعض المراجعين على App Store و Google Play بأن تحميل النماذج دون اتصال واستيراد النماذج المخصّصة كانا غير موثوقين في إصدارات سابقة، خصوصاً على iOS. لم تتحقق هذه المراجعة من الاستقرار الحالي بشكل مستقل — اختبر الإعداد الأولي ضمن فترة استرداد الأموال الخاصة بمنصتك قبل الاعتماد على التطبيق.',
+        note: 'يفيد بعض المراجعين على App Store و Google Play بأن تحميل النماذج دون اتصال واستيراد النماذج المخصّصة كانا غير موثوقين في إصدارات سابقة، خصوصاً على iOS. لم تتحقق هذه المراجعة من الاستقرار الحالي بشكل مستقل — تنص [شروط](https://www.layla-network.ai/terms-and-conditions) المطوّر على عدم استرداد قيمة شراء التطبيق أو الاشتراكات داخله (وسياسات المتاجر منفصلة)، لذا جرّب نسخة مجانية أولاً.',
       },
       modelsSupported: {
         id: 'models-supported',
@@ -3365,7 +3418,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'المنصة': 'Android',
-            'التوفر': 'متاح على [Google Play](https://play.google.com/store/apps/details?id=com.layla)',
+            'التوفر': 'متاح على [Google Play](https://play.google.com/store/apps/details?id=com.layla). يتطلب Android 9 أو أحدث.',
             'ملاحظات': 'تتيح [صفحة التنزيل](https://www.layla-network.ai/download) لدى المطوّر أيضاً ملف APK مباشراً من خوادمه، يتضمن نسخة مجانية محدودة الميزات.',
           },
           {
@@ -3379,14 +3432,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'pricing',
         title: 'كم تكلفة Layla؟',
         content: [
-          '**يبلغ سعر Layla 19.99 دولاراً كشراء لمرة واحدة على كل من [Apple App Store](https://apps.apple.com/us/app/layla/id6456886656) و[Google Play](https://play.google.com/store/apps/details?id=com.layla).** بالإضافة إلى هذا الشراء الأساسي، تُظهر صفحة App Store الأمريكية ثلاث خطط داخل التطبيق — Monarch (4.99 دولاراً)، وBirdwing (19.99 دولاراً)، وBlue Morpho (29.99 دولاراً) — وتُدرج كلاً منها أيضاً كخطة سنوية (Monarch بسعر 49.99 دولاراً، وBirdwing بسعر 169.99 دولاراً، وBlue Morpho بسعر 249.99 دولاراً). تشير قوائم الخطط السنوية إلى فوترة متكررة، لذا تأكد من شاشة الشراء مما إذا كانت الخطة تتجدد. لا توضّح صفحة المتجر العامة ما تفتحه كل خطة (مثلاً رصيد استخدام السحابة أو شخصيات مميّزة أو أصوات إضافية)، لذا تأكد من ذلك داخل التطبيق قبل الشراء.',
-          'تصف [صفحة التنزيل](https://www.layla-network.ai/download) لدى المطوّر والأسئلة الشائعة في موقعه نسخة مجانية محدودة الميزات، متاحة كملف APK مباشر لأندرويد ومنفصلة عن صفحات المتاجر المدفوعة. ولا تذكران رمز شراء أو مفتاح ترخيص لها، ولا تحددان الميزات المحدودة. وتذكر Layla Network أن التطبيق الكامل شراء لمرة واحدة وليس اشتراكاً.',
+          '**يبلغ سعر Layla 19.99 دولاراً كشراء لمرة واحدة على كل من [Apple App Store](https://apps.apple.com/us/app/layla/id6456886656) و[Google Play](https://play.google.com/store/apps/details?id=com.layla).** بالإضافة إلى هذا الشراء الأساسي، تُظهر صفحة App Store الأمريكية ثلاث خطط داخل التطبيق — Monarch (4.99 دولاراً)، وBirdwing (19.99 دولاراً)، وBlue Morpho (29.99 دولاراً) — وتُدرج كلاً منها أيضاً كخطة سنوية (Monarch بسعر 49.99 دولاراً، وBirdwing بسعر 169.99 دولاراً، وBlue Morpho بسعر 249.99 دولاراً). تشير قوائم الخطط السنوية إلى فوترة متكررة، لذا تأكد من شاشة الشراء مما إذا كانت الخطة تتجدد. لا توضّح صفحة المتجر العامة ما تفتحه كل خطة (مثلاً رصيد استخدام السحابة أو شخصيات مميّزة أو أصوات إضافية)، لذا تأكد من ذلك داخل التطبيق قبل الشراء. أسعار المتاجر كما في 13 ديسمبر 2026.',
+          'تصف [صفحة التنزيل](https://www.layla-network.ai/download) لدى المطوّر والأسئلة الشائعة في موقعه نسخة مجانية محدودة الميزات، متاحة كملف APK مباشر لأندرويد ومنفصلة عن صفحات المتاجر المدفوعة. ولا تذكران رمز شراء أو مفتاح ترخيص لها، ولا تحددان الميزات المحدودة. وتذكر Layla Network أن التطبيق الكامل شراء لمرة واحدة وليس اشتراكاً. على iPhone و iPad، خيار المطوّر المجاني هو [Layla (Cloud)](https://apps.apple.com/us/app/layla-cloud/id6764344419)، وهو يعمل بنماذج مستضافة ويحتاج إلى اتصال بالإنترنت. تنص [شروط](https://www.layla-network.ai/terms-and-conditions) المطوّر على أن Layla لا يردّ قيمة شراء التطبيق أو الاشتراكات داخله؛ وسياسات الاسترداد في المتاجر منفصلة.',
           'يظهر Layla Cloud، وضع الدردشة السحابي الاختياري والمنفصل، كتنزيل مجاني كتطبيق مستقل على App Store دون عرض أي عمليات شراء داخل التطبيق؛ أما ما إذا كان الاستخدام المستمر لـ Layla Cloud يتطلّب اشتراكاً أو رصيداً بعد المستوى المجاني فغير موضّح في صفحة المتجر العامة التي جرى الاطلاع عليها لهذا المقال.',
         ],
         items: [
           '**التطبيق الأساسي:** شراء لمرة واحدة بسعر 19.99 دولاراً على App Store و Google Play — لا يُطلب اشتراك للشراء الأساسي نفسه.',
           '**الخطط داخل التطبيق:** Monarch (4.99 دولاراً)، Birdwing (19.99 دولاراً)، Blue Morpho (29.99 دولاراً)، وتُدرج كل منها أيضاً كخطة سنوية (49.99 و169.99 و249.99 دولاراً) على App Store الأمريكي؛ المحتوى الدقيق غير موضّح علناً بالكامل.',
-          '**النسخة المجانية/المحدودة:** ملف APK مباشر من [صفحة التنزيل](https://www.layla-network.ai/download) لدى المطوّر، بميزات محدودة ودون ذكر رمز شراء — منفصل عن صفحات المتاجر المدفوعة.',
+          '**النسخة المجانية/المحدودة:** ملف APK مباشر من [صفحة التنزيل](https://www.layla-network.ai/download) لدى المطوّر، بميزات محدودة ودون ذكر رمز شراء — منفصل عن صفحات المتاجر المدفوعة. على iPhone و iPad، خيار المطوّر المجاني هو [Layla (Cloud)](https://apps.apple.com/us/app/layla-cloud/id6764344419)، وهو يعمل بنماذج مستضافة ويحتاج إلى اتصال بالإنترنت.',
           '**Layla Cloud:** تطبيق مرافق منفصل ومجاني التنزيل لدردشة الشخصيات القائمة على السحابة؛ هيكل تكلفته الخاص بعد المستوى المجاني غير موضّح في صفحة المتجر العامة.',
         ],
       },
@@ -3423,10 +3476,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**شخصيات قابلة للتخصيص.** يمكن للمستخدمين إنشاء أو تنزيل شخصيات ذكاء اصطناعي بهويات مميّزة بدلاً من التحدث إلى هوية مساعد واحدة ثابتة.',
           '**محادثات جماعية.** وفقاً لصفحة التطبيق، يمكن لعدة شخصيات المشاركة في نفس موضوع المحادثة.',
           '**أكثر من 100 صوت.** يذكر التطبيق مكتبة أصوات كبيرة لاستجابات الشخصيات بتحويل النص إلى كلام.',
-          '**رسوم متحركة للشخصيات بتقنية Live2D.** تمثيلات مرئية ومتحركة للشخصيات بدلاً من واجهة نصية فقط.',
+          '**صور رمزية ثلاثية الأبعاد (VRM).** يصف موقع المطوّر عرضاً فورياً لشخصيات ثلاثية الأبعاد مع تعابير الوجه ومزامنة الشفاه.',
           '**توليد صور محلي.** يعمل خط أنابيب Stable Diffusion 1.5 المدمج على الجهاز لتوليد صور الشخصيات أو المشاهد، وفقاً لمنشورات المطوّر التقنية.',
           '**وكلاء قابلون للبرمجة (Python).** يمكن للمستخدمين المتقدمين برمجة سلوكيات شبيهة بالوكلاء باستخدام Python، وفقاً لوصف التطبيق نفسه.',
           '**لا فلتر محتوى مدمج للاستدلال المحلي.** بما أن التوليد المحلي يعمل بالكامل على عتاد الجهاز نفسه، تصف مواد المطوّر نفسه هذا الوضع بأنه بلا طبقة إشراف محتوى من جانب الخادم — وهو خيار تصميم متعمّد ينقل مسؤولية الاستخدام المناسب إلى المستخدم الفرد بدلاً من نظام إشراف مُستضاف.',
+          '**أوضاع الاستخدام.** يسرد موقع المطوّر: Personal assistant وBasic وFriend وRoleplay وImage generation وCloud وExpert؛ ووضع Cloud يرسل الطلبات إلى مزوّد مستضاف.',
+          '**بطاقات الشخصيات وكتب العوالم.** وفقاً للمطوّر، يمكنك تنزيل شخصيات من Character Hub أو استيراد بطاقات Tavern PNG وملفات lorebook من SillyTavern.',
+          '**خادمك الخاص والأدوات.** تذكر ملاحظات إصدارات 7.x إعدادات للخوادم المتوافقة مع OpenAI وتطبيقاً مصغّراً لدعم MCP؛ ولم تختبرها PromptQuorum.',
         ],
         note: 'تغيّرت توفّر الميزات، وحجم مكتبة الأصوات، وبعض تكاملات النماذج عبر إصدارات التطبيق؛ تأكد من توفّر الميزات الحالي داخل التطبيق بدلاً من افتراض أن كل ما وُصف في مواد تسويقية أقدم لا يزال ينطبق دون تغيير.',
       },
@@ -3452,7 +3508,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           {
             'الميزة': 'عمق الرفيق ولعب الأدوار',
-            'ماذا تعني في الاستخدام الفعلي': 'شخصيات، دردشة جماعية، أكثر من 100 صوت، ورسوم متحركة Live2D تتجاوز واجهة دردشة بسيطة.',
+            'ماذا تعني في الاستخدام الفعلي': 'شخصيات، دردشة جماعية، أكثر من 100 صوت، وصور رمزية VRM ثلاثية الأبعاد تتجاوز واجهة دردشة بسيطة.',
             'القيد / التحفّظ': 'القراء الذين يريدون فقط دردشة بسيطة على طراز المساعد قد يجدون PocketPal AI أو Private LLM أسهل استخداماً.',
           },
           {
@@ -3488,7 +3544,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**المستخدمون الذين يريدون ذكاءً اصطناعياً محلياً على طراز الرفيق/لعب الأدوار، لا مساعداً بسيطاً فقط.** إذا كانت شخصيات، محادثات جماعية، ومخرجات صوتية أهم من واجهة دردشة بسيطة، فإن مجموعة ميزات Layla مُصمَّمة تحديداً لهذا الاستخدام.',
           '**المستخدمون الذين يريدون توليد صور محلياً إلى جانب الدردشة.** يتيح خط أنابيب Stable Diffusion 1.5 المدمج لتطبيق واحد التعامل مع النص وتوليد الصور معاً على الجهاز.',
-          '**المستخدمون المرتاحون لشراء تطبيق لمرة واحدة بدلاً من استخدام أداة مجانية.** يشتري مبلغ 19.99 دولاراً التطبيق الأساسي بشكل نهائي على كلا المنصتين الجوّالتين الرئيسيتين.',
+          '**المستخدمون المرتاحون لشراء تطبيق لمرة واحدة بدلاً من استخدام أداة مجانية.** يشتري مبلغ 19.99 دولاراً التطبيق الأساسي بشكل نهائي على كلا المنصتين الجوّالتين الرئيسيتين. عمليات الشراء خاصة بكل متجر ولا تنتقل بين أندرويد و iPhone.',
           '**المستخدمون الذين يقرؤون سياسات الخصوصية بعناية ويرتاحون لوضع سحابي اختياري.** يمكن أن يكون تصميم Layla المحلي افتراضياً، مع تحذير صريح قبل خروج أي بيانات، حلاً وسطاً مقبولاً للقراء الذين لا يحتاجون إلى منتج بلا أي قدرة سحابية على الإطلاق.',
         ],
       },
@@ -3533,9 +3589,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'التطبيق': '[Enclave AI](/ar/power-local-llm/enclave-ai-review)',
-            'المنصات': 'راجع المراجعة الكاملة لدعم المنصات الحالي',
-            'السعر': 'راجع الصفحة الحالية',
-            'محلي مقابل سحابي': 'راجع المراجعة الكاملة',
+            'المنصات': 'iPhone/iPad',
+            'السعر': 'مجاني؛ اشتراك Pro اختياري',
+            'محلي مقابل سحابي': 'على الجهاز؛ نماذج سحابية اختيارية مع Pro',
             'الفرق الرئيسي': 'مساعد على الجهاز موجَّه لأبل مع تكامل Siri/Shortcuts',
           },
           {
@@ -3550,7 +3606,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'المنصات': 'iOS/Mac (مفتوح المصدر، GitHub: [guinmoon/LLMFarm](https://github.com/guinmoon/LLMFarm))',
             'السعر': 'مجاني، مفتوح المصدر',
             'محلي مقابل سحابي': 'محلي بالكامل',
-            'الفرق الرئيسي': 'أُزيل من App Store و TestFlight وفقاً لملف README الخاص به على GitHub — تحقق من التوفر الحالي قبل الاعتماد عليه',
+            'الفرق الرئيسي': 'يذكر ملف README على GitHub أنه غير متاح مؤقتاً في TestFlight و App Store، فتحقق قبل الاعتماد عليه',
           },
           {
             'التطبيق': '[Maid](https://github.com/Mobile-Artificial-Intelligence/maid)',
@@ -3561,7 +3617,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'التطبيق': '[ChatterUI](https://github.com/Vali-98/ChatterUI)',
-            'المنصات': 'أندرويد (يُبنى من الكود المصدري)',
+            'المنصات': 'أندرويد (APK على GitHub)',
             'السعر': 'مجاني، مفتوح المصدر (AGPL-3.0)',
             'محلي مقابل سحابي': 'محلي عبر GGUF/llama.cpp، أو يتصل بواجهات برمجية بعيدة إذا أُعِدَّ',
             'الفرق الرئيسي': 'دعم Character Card v2 للعب الأدوار، مفتوح المصدر بالكامل، إعداد أكثر تقنية',
@@ -3575,13 +3631,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'التطبيق': '[AnythingLLM Mobile](https://anythingllm.com/mobile)',
-            'المنصات': 'أندرويد (iOS مخطَّط له)',
+            'المنصات': 'أندرويد',
             'السعر': 'مجاني، مفتوح المصدر',
             'محلي مقابل سحابي': 'على الجهاز عبر Cactus Compute، أو مقترن بخادم مُستضاف ذاتياً',
             'الفرق الرئيسي': 'مصمَّم للاقتران بمساحة عمل AnythingLLM مُستضافة ذاتياً، وليس تطبيق رفيق مستقلاً',
           },
         ],
-        note: 'تتغيّر تفاصيل المنصة والسعر والميزات للتطبيقات التابعة لجهات خارجية بشكل متكرر — تحقق من التفاصيل الحالية في صفحة كل تطبيق قبل اتخاذ قرار. ينبغي إعادة التحقق تحديداً من توفر LLM Farm على App Store، إذ وصف ملف README الخاص به على GitHub إزالته من App Store.',
+        note: 'تتغير تفاصيل المنصات والأسعار والميزات لتطبيقات الجهات الأخرى كثيراً، فتحقق من صفحة كل تطبيق قبل القرار. ويجب إعادة التحقق من LLM Farm خصوصاً، إذ يذكر ملف README على GitHub أنه غير متاح مؤقتاً.',
       },
       faq: {
         id: 'faq',
@@ -3589,7 +3645,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'هل Layla مجاني؟',
-            a: 'جزئياً. يبلغ سعر تطبيق Layla الرئيسي 19.99 دولاراً كشراء لمرة واحدة على كل من App Store و Google Play، بينما تتيح [صفحة التنزيل](https://www.layla-network.ai/download) لدى المطوّر نسخة مجانية محدودة الميزات كملف APK مباشر لأندرويد. لا تذكر الصفحات الرسمية رمز شراء أو مفتاح ترخيص، لذا تعامل بحذر مع المواقع التي تعد برمز «شراء» مجاني. كما يُدرج App Store الأمريكي خططاً داخل التطبيق (Monarch و Birdwing و Blue Morpho) بأسعار شهرية وسنوية. أما Layla Cloud، وهو تطبيق منفصل، فتنزيله مجاني على App Store.',
+            a: 'جزئياً. يبلغ سعر تطبيق Layla الرئيسي 19.99 دولاراً كشراء لمرة واحدة على كل من App Store و Google Play، بينما تتيح [صفحة التنزيل](https://www.layla-network.ai/download) لدى المطوّر نسخة مجانية محدودة الميزات كملف APK مباشر لأندرويد. لا تذكر الصفحات الرسمية رمز شراء أو مفتاح ترخيص، لذا تعامل بحذر مع المواقع التي تعد برمز «شراء» مجاني. كما يُدرج App Store الأمريكي خططاً داخل التطبيق (Monarch و Birdwing و Blue Morpho) بأسعار شهرية وسنوية. أما Layla Cloud، وهو تطبيق منفصل، فتنزيله مجاني على App Store. على iPhone و iPad، خيار المطوّر المجاني هو [Layla (Cloud)](https://apps.apple.com/us/app/layla-cloud/id6764344419)، وهو يعمل بنماذج مستضافة ويحتاج إلى اتصال بالإنترنت.',
           },
           {
             q: 'هل يعمل Layla بالكامل دون اتصال بالإنترنت، بلا أي مكوّن سحابي؟',
@@ -3617,7 +3673,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'هل يمكن لـ Layla الاتصال بجهاز كمبيوتر أو خادم؟',
-            a: 'نعم، عبر مشروع [Layla-Server](https://github.com/l3utterfly/Layla-Server) مفتوح المصدر من المطوّر، وهو غلاف بترخيص Apache-2.0 حول llama-server (أو أي خادم متوافق مع OpenAI) يمرّر الطلبات عبر WebRTC بحيث يصل تطبيق Layla إلى جهازك من أي مكان. كما تصف مدونة للمطوّر تشغيل Layla على Windows عبر BlueStacks وربطه بـ LM Studio من خلال واجهة برمجية متوافقة مع OpenAI. أما Layla Cloud فمختلف: هو وضع المطوّر المُستضاف، وليس خادمك الخاص.',
+            a: 'نعم، عبر مشروع [Layla-Server](https://github.com/l3utterfly/Layla-Server) مفتوح المصدر من المطوّر، وهو غلاف بترخيص Apache-2.0 حول llama-server (أو أي خادم متوافق مع OpenAI) يمرّر الطلبات عبر WebRTC بحيث يصل تطبيق Layla إلى جهازك من أي مكان. كما تصف مدونة للمطوّر تشغيل Layla على Windows عبر BlueStacks وربطه بـ LM Studio من خلال واجهة برمجية متوافقة مع OpenAI. أما Layla Cloud فمختلف: هو وضع المطوّر المُستضاف، وليس خادمك الخاص. وتذكر ملاحظات إصدارات 7.x أيضاً إعدادات للخوادم المتوافقة مع OpenAI وتطبيقاً مصغّراً لدعم MCP؛ ولم تختبرها PromptQuorum.',
           },
           {
             q: 'هل Layla مفتوح المصدر؟',
@@ -3629,7 +3685,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'هل Layla موثوق؟ هل يبلّغ المستخدمون عن مشاكل؟',
-            a: 'يحمل Layla تقييماً قدره 3.8 من 5 من 33 تقييماً على App Store وقت إعداد المراجعة. يذكر بعض المراجعين العلنيين على App Store تعطلاً وميزات دون اتصال غير موثوقة، خصوصاً حول استيراد النماذج المخصّصة على iOS. لم تتحقق هذه المراجعة من استقرار التطبيق الحالي بشكل مستقل — تعامل مع هذه كملاحظات أفاد بها المستخدمون، واختبر التطبيق ضمن فترة استرداد الأموال الخاصة بمنصتك قبل الاعتماد عليه.',
+            a: 'يحمل Layla تقييم 4.0 من 5 من 41 تقييماً في App Store الأمريكي و3.9 من 5 من 643 مراجعة في Google Play. تذكر بعض المراجعات العلنية على App Store تعطلاً وميزات دون اتصال غير موثوقة، خصوصاً عند استيراد النماذج المخصّصة على iOS. لم تتحقق هذه المراجعة من الاستقرار الحالي، فتعامل معها كإفادات مستخدمين. وشروط المطوّر تستبعد استرداد الأموال، لذا جرّب نسخة مجانية أولاً.',
           },
           {
             q: 'هل تطبيق رفيق الذكاء الاصطناعي "Layla" هو نفس شركة مخطِّط السفر بالذكاء الاصطناعي "Layla" الذي استحوذت عليه Expedia؟',
@@ -3639,13 +3695,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'كيف يُقارن Layla بـ PocketPal AI أو Private LLM؟',
             a: 'Layla تطبيق مدفوع ومغلق المصدر بسعر 19.99 دولاراً، يركّز على الرفيق/لعب الأدوار، مع وضع سحابي اختياري قابل للتفعيل، متاح على كل من أندرويد و iOS. PocketPal AI مجاني ومفتوح المصدر ولا يحتوي على أي ميزة دردشة سحابية مدمجة. Private LLM تطبيق مدفوع (4.99 دولاراً) ومغلق المصدر وحصري لأبل وعلى طراز المساعد، بمكتبة نماذج منتقاة أكبر وبلا احتياط سحابي وفقاً لملصق خصوصية App Store. اختر Layla لعمق الرفيق/لعب الأدوار على كلا المنصتين الجوّالتين؛ اختر PocketPal AI لخيار مجاني ومحلي بالكامل ومفتوح المصدر؛ اختر Private LLM لتجربة مساعد أنيقة وحصرية لأبل.',
           },
+          {
+            q: 'كيف يعمل تطبيق Layla؟',
+            a: 'تثبّت التطبيق وتتركه ينزّل نموذجاً لغوياً (نحو 4 GB وفقاً لصفحة المتجر)، ثم تختار وضع استخدام وشخصية وتبدأ الدردشة. وفقاً [للمطوّر](https://www.layla-network.ai)، تعمل الدردشة على الهاتف دون اتصال بعد تنزيل النموذج. أما تنزيل النماذج واستخدام Layla Cloud فيحتاجان إلى الإنترنت.',
+          },
         ],
       },
       verdict: {
         id: 'verdict',
         title: 'الخلاصة',
         content:
-          'يُعدّ Layla إضافة مميّزة حقاً في فئة الذكاء الاصطناعي المحلي على الجوّال: فهو يراهن على ميزات الرفيق ولعب الأدوار — الشخصيات، الدردشة الجماعية، أكثر من 100 صوت، وتوليد الصور محلياً — التي لا تحاولها تطبيقات دردشة أبسط مثل PocketPal AI أو Private LLM، ويغطي سعره الواحد البالغ 19.99 دولاراً كلاً من أندرويد و iOS بشراء واحد. قصة الخصوصية أكثر دقة من مجرد ادعاء "دون اتصال بالكامل": تصف سياسة المطوّر نفسه نواة محلية افتراضية مع تحذير صريح قبل أي إرسال للبيانات، لكن التطبيق يتضمن أيضاً وضع Layla Cloud الاختياري الذي يجمع بالفعل بيانات محادثة مجهولة المصدر بمجرد أن يفعّله المستخدم — وهو تصميم مختلف جوهرياً عن تطبيق بلا أي مسار سحابي مدمج على الإطلاق. إلى جانب عميل مغلق المصدر، وثلاث فئات شراء داخل التطبيق لا يُنشر محتواها الدقيق بالكامل، وإفادات مستخدمين عن مشاكل موثوقية في ميزات دون اتصال ونماذج مخصّصة على iOS، يناسب Layla القراء الذين يريدون تحديداً مجموعة ميزاته الخاصة بالشخصية/لعب الأدوار ويقبلون هذه المقايضة في الخصوصية. القراء الذين يريدون أقوى ضمان محلي متاح، أو شفافية كاملة للكود المصدري، أو أقل تكلفة يجب أن يبدؤوا بدلاً من ذلك بـ[PocketPal AI](/ar/power-local-llm/pocketpal-ai-review).',
+          'يُعدّ Layla إضافة مميّزة حقاً في فئة الذكاء الاصطناعي المحلي على الجوّال: فهو يراهن على ميزات الرفيق ولعب الأدوار — الشخصيات، الدردشة الجماعية، أكثر من 100 صوت، وتوليد الصور محلياً — التي لا تحاولها تطبيقات دردشة أبسط مثل PocketPal AI أو Private LLM، ويُدفع سعره البالغ 19.99 دولاراً لكل متجر على حدة (شراء أندرويد مرتبط بحساب Google، وشراء iPhone بمعرّف Apple). قصة الخصوصية أكثر دقة من مجرد ادعاء "دون اتصال بالكامل": تصف سياسة المطوّر نفسه نواة محلية افتراضية مع تحذير صريح قبل أي إرسال للبيانات، لكن التطبيق يتضمن أيضاً وضع Layla Cloud الاختياري الذي يجمع بالفعل بيانات محادثة مجهولة المصدر بمجرد أن يفعّله المستخدم — وهو تصميم مختلف جوهرياً عن تطبيق بلا أي مسار سحابي مدمج على الإطلاق. إلى جانب عميل مغلق المصدر، وثلاث فئات شراء داخل التطبيق لا يُنشر محتواها الدقيق بالكامل، وإفادات مستخدمين عن مشاكل موثوقية في ميزات دون اتصال ونماذج مخصّصة على iOS، يناسب Layla القراء الذين يريدون تحديداً مجموعة ميزاته الخاصة بالشخصية/لعب الأدوار ويقبلون هذه المقايضة في الخصوصية. القراء الذين يريدون أقوى ضمان محلي متاح، أو شفافية كاملة للكود المصدري، أو أقل تكلفة يجب أن يبدؤوا بدلاً من ذلك بـ[PocketPal AI](/ar/power-local-llm/pocketpal-ai-review).',
       },
       sources: {
         id: 'sources',
@@ -3655,6 +3715,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Layla على Google Play](https://play.google.com/store/apps/details?id=com.layla) — التوفر والسعر لأندرويد.',
           '[موقع Layla الرسمي](https://www.layla-network.ai) و[صفحة التنزيل](https://www.layla-network.ai/download) — نظرة عامة على المنتج، وملف APK المجاني، وملاحظات استعادة المشتريات، وإرشادات الذاكرة.',
           '[سياسة خصوصية Layla](https://blog.layla-network.ai/privacy) — التعامل مع البيانات المحلية مقابل السحابية، نطاق Layla Cloud، والإفصاحات عن جمع البيانات.',
+          '[شروط وأحكام Layla](https://www.layla-network.ai/terms-and-conditions) — سياسة الاسترداد وقواعد الاستخدام العادل في Layla Cloud وتنبيه الاستخدام للترفيه.',
           '[Layla (Cloud) على App Store](https://apps.apple.com/gb/app/layla-cloud/id6764344419) — صفحة التطبيق المنفصل للوضع السحابي الاختياري.',
           '[l3utterfly على GitHub](https://github.com/l3utterfly) و[l3utterfly على Hugging Face](https://huggingface.co/l3utterfly) — منشورات نماذج بعلامة Layla ومشاريع البنية التحتية ذات الصلة ([Layla-Server](https://github.com/l3utterfly/Layla-Server)، [Layla SDK](https://github.com/l3utterfly/layla-sdk)).',
         ],
@@ -3676,7 +3737,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   zh: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-06',
-    dateModified: '2026-10-30',
+    dateModified: '2026-12-13',
     next_refresh_due: '2027-04-30',
     designSkin: 'hub',
     theme: 'Mobile & Edge LLMs',
@@ -3723,9 +3784,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '核心聊天通过 llama.cpp 使用 GGUF 模型在设备本地运行;开发商的隐私政策称会在任何数据离开设备前发出警告。',
           'Layla Cloud 是一个独立的可选模式,启用后会收集匿名化的对话数据——默认处于关闭状态。',
           '主打角色扮演:人设角色、群组对话、100 多种文本转语音音色,以及通过 Stable Diffusion 1.5 实现的本地图像生成,均见于应用商店页面信息。',
-          '评测时 App Store 评分为 3.8/5(33 条评价);部分评价提到离线功能不够稳定——这属于用户反馈,PromptQuorum 未对此进行独立验证。',
+          '美国 App Store 评分 4.0/5（41 条评分），Google Play 为 3.9/5（643 条评价）。部分用户反映离线功能不稳定——属用户反馈，PromptQuorum 未核实。',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -3765,12 +3826,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           '价格:在 [App Store](https://apps.apple.com/us/app/layla/id6456886656) 和 Google Play 上[一次性付费 19.99 美元](https://apps.apple.com/us/app/layla/id6456886656),另有三档具名的应用内方案(每档另有年度价格),公开页面并未完整说明其具体内容;开发商网站还提供功能受限的免费 APK。',
-          '版本:7.6.0 是 App Store 和 Google Play 上的当前版本,Google Play 上列出的最近一次更新为2026年10月19日。',
+          '版本:App Store 为 7.8.1,Google Play 为 7.8.2;Google Play 显示最后更新于 2026年11月29日。',
           '开发商:[Layla Network Pty Ltd](https://www.layla-network.ai),一家在澳大利亚注册的公司;Hugging Face 上 Layla 品牌的微调模型发布于 GitHub 账号 [l3utterfly](https://github.com/l3utterfly) 名下。',
           '核心聊天通过 llama.cpp 使用 GGUF 模型在设备本地运行;根据开发商自身的技术博客文章,该应用还支持 LiteRT-LM 和 PTE(ExecuTorch)模型后端,以及通过 Stable Diffusion 1.5 实现的本地图像生成。',
           '隐私:根据开发商的[隐私政策](https://blog.layla-network.ai/privacy),核心功能设计为离线运行,应用会在数据离开设备前发出警告——但默认关闭的独立可选模式 Layla Cloud 是例外。',
-          '主打伴侣与角色扮演:可自定义人设、群组对话、100 多种音色和 Live2D 角色动画,使其区别于该类别中更简单的聊天应用。',
-          'App Store 评分:评测时为 3.8/5(33 条评价);部分评价提到崩溃和离线行为不稳定——这是用户反馈的问题,本评测未对此进行独立验证。',
+          '主打伴侣与角色扮演:可自定义人设、群组对话、100 多种音色和 VRM 3D 虚拟形象,使其区别于该类别中更简单的聊天应用。',
+          '评分:美国 App Store 4.0/5(41 条),Google Play 3.9/5(643 条评价,下载量 1 万以上);部分评价提到崩溃和离线表现不稳定——属用户反馈,未经独立核实。',
         ],
         callouts: [
           {
@@ -3779,7 +3840,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             type: 'note',
-            text: '本评测基于 Layla 公开的隐私政策、App Store 和 Google Play 页面信息、开发商自身网站和技术博客文章以及公开可见的用户评价,已对照 7.6.0 版本重新核对。PromptQuorum 未针对本评测对 Layla 进行独立的实测或基准测试。',
+            text: '本评测基于 Layla 公开的隐私政策、App Store 和 Google Play 页面信息、开发商自身网站和技术博客文章以及公开可见的用户评价,已对照 7.8 版本重新核对。PromptQuorum 未针对本评测对 Layla 进行独立的实测或基准测试。',
           },
         ],
       },
@@ -3801,7 +3862,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           '发布方:[Layla Network Pty Ltd](https://www.layla-network.ai),注册于澳大利亚昆士兰州绍斯波特。',
-          '公开发布时间:根据第三方应用目录信息,约在2023年8月。',
+          '公开发布时间:2023年8月(App Store 显示首次发布日期为 2023年8月9日)。',
           '模型开发:Layla 品牌的开放权重微调模型发布于 Hugging Face,归属 GitHub 账号 [l3utterfly](https://github.com/l3utterfly)。',
           '相关项目:[Layla-Server](https://github.com/l3utterfly/Layla-Server)(通过 WebRTC 将应用连接到自托管的 PC 后端)和 [Layla SDK](https://github.com/l3utterfly/layla-sdk)(在 Layla 内构建迷你应用),两者均采用 Apache-2.0 许可。',
           '客户端应用源代码并未公开——与 PocketPal AI 或 Maid 不同,即便部分底层模型是开放权重的,Layla 应用本身仍为闭源。',
@@ -3835,7 +3896,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             whyItMatters: '模型下载完成后,本地聊天和图像生成无需网络连接。Layla Cloud 是一个需要明确安装或启用的独立可选模式——它并不属于上述默认的本地体验。',
           },
         ],
-        note: '部分 App Store 和 Google Play 评价指出,以往版本中离线模型加载和自定义模型导入不够稳定,尤其是在 iOS 上。本评测未对当前的稳定性进行独立验证——在依赖该应用之前,建议在你所在平台的退款期限内测试初始设置。',
+        note: '部分 App Store 和 Google Play 评价指出,以往版本中离线模型加载和自定义模型导入不够稳定,尤其是在 iOS 上。本评测未对当前的稳定性进行独立验证——开发商的[条款](https://www.layla-network.ai/terms-and-conditions)规定,应用购买和应用内订阅均不退款(应用商店政策另计),因此建议先试用免费版本。',
       },
       modelsSupported: {
         id: 'models-supported',
@@ -3884,7 +3945,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             '平台': 'Android',
-            '可用性': '在 [Google Play](https://play.google.com/store/apps/details?id=com.layla) 上提供',
+            '可用性': '在 [Google Play](https://play.google.com/store/apps/details?id=com.layla) 上提供。需要 Android 9 或更高版本。',
             '备注': '开发商的[下载页面](https://www.layla-network.ai/download)也通过自己的服务器提供直接 APK,其中包含功能受限的免费版本。',
           },
           {
@@ -3898,14 +3959,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'pricing',
         title: 'Layla 的价格是多少?',
         content: [
-          '**Layla 在 [Apple App Store](https://apps.apple.com/us/app/layla/id6456886656) 和 [Google Play](https://play.google.com/store/apps/details?id=com.layla) 上均为一次性付费 19.99 美元。** 在这一基础购买之外,美国 App Store 页面还显示了三档具名的应用内方案——Monarch(4.99 美元)、Birdwing(19.99 美元)和 Blue Morpho(29.99 美元)——每档还列有年度方案(Monarch 49.99 美元、Birdwing 169.99 美元、Blue Morpho 249.99 美元)。年度方案的列出表明可能采用定期扣费,请在购买页面确认方案是否会自动续订。公开页面并未说明每档具体解锁的内容(例如云端使用额度、高级角色或额外音色),购买前请在应用内确认。',
-          '开发商的[下载页面](https://www.layla-network.ai/download)和网站常见问题介绍了一个功能受限的免费版本,以 Android 直接下载 APK 的方式提供,与付费商店版本分开。页面未给出该版本的购买码或许可证密钥,也未列出具体受限的功能。Layla Network 表示完整版应用为一次性购买,而非订阅。',
+          '**Layla 在 [Apple App Store](https://apps.apple.com/us/app/layla/id6456886656) 和 [Google Play](https://play.google.com/store/apps/details?id=com.layla) 上均为一次性付费 19.99 美元。** 在这一基础购买之外,美国 App Store 页面还显示了三档具名的应用内方案——Monarch(4.99 美元)、Birdwing(19.99 美元)和 Blue Morpho(29.99 美元)——每档还列有年度方案(Monarch 49.99 美元、Birdwing 169.99 美元、Blue Morpho 249.99 美元)。年度方案的列出表明可能采用定期扣费,请在购买页面确认方案是否会自动续订。公开页面并未说明每档具体解锁的内容(例如云端使用额度、高级角色或额外音色),购买前请在应用内确认。商店价格截至 2026年12月13日。',
+          '开发商的[下载页面](https://www.layla-network.ai/download)和网站常见问题介绍了一个功能受限的免费版本,以 Android 直接下载 APK 的方式提供,与付费商店版本分开。页面未给出该版本的购买码或许可证密钥,也未列出具体受限的功能。Layla Network 表示完整版应用为一次性购买,而非订阅。在 iPhone 和 iPad 上,开发商提供的免费选项是 [Layla (Cloud)](https://apps.apple.com/us/app/layla-cloud/id6764344419),它使用托管模型,需要联网。开发商的[条款](https://www.layla-network.ai/terms-and-conditions)称,Layla 对应用购买和应用内订阅均不退款;应用商店的退款政策另计。',
           'Layla Cloud 作为独立的可选云端聊天模式,在 App Store 中以独立应用形式免费下载,且未显示应用内购买;持续使用 Layla Cloud 是否需要在免费额度之外订阅或消耗额度,本文查阅的公开页面信息中并未说明。',
         ],
         items: [
           '**基础应用:** 在 App Store 和 Google Play 均为一次性付费 19.99 美元——基础购买本身无需订阅。',
           '**应用内方案:** Monarch(4.99 美元)、Birdwing(19.99 美元)、Blue Morpho(29.99 美元),每档另有年度方案(49.99、169.99、249.99 美元),见美国 App Store;具体内容公开信息中未完整说明。',
-          '**免费/受限版本:** 开发商[下载页面](https://www.layla-network.ai/download)提供的直接 APK,功能受限,未提及购买码——与付费商店版本分开。',
+          '**免费/受限版本:** 开发商[下载页面](https://www.layla-network.ai/download)提供的直接 APK,功能受限,未提及购买码——与付费商店版本分开。在 iPhone 和 iPad 上,开发商提供的免费选项是 [Layla (Cloud)](https://apps.apple.com/us/app/layla-cloud/id6764344419),它使用托管模型,需要联网。',
           '**Layla Cloud:** 一款独立且免费下载的伴侣应用,提供基于云端的角色聊天;其在免费额度之外的具体费用结构在公开页面中未说明。',
         ],
       },
@@ -3942,10 +4003,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**可自定义的人格。** 用户可以创建或下载具有独特人设的 AI 角色,而非只能与单一固定的助手身份对话。',
           '**群组对话。** 根据应用页面信息,多个角色可以参与同一个对话线程。',
           '**100 多种音色。** 该应用列出了一个规模庞大的语音库,用于以文本转语音方式生成角色回复。',
-          '**Live2D 角色动画。** 提供可视化、动态的角色呈现,而非单纯的文本界面。',
+          '**VRM 3D 虚拟形象。** 开发商网站介绍了带表情和口型同步的实时 3D 角色渲染。',
           '**本地图像生成。** 根据开发商的技术博客文章,内置的 Stable Diffusion 1.5 管线在设备本地运行,用于生成角色或场景图像。',
           '**可编程代理(Python)。** 根据应用自身描述,高级用户可以使用 Python 编写具有代理性质的行为脚本。',
           '**本地推理未内置内容过滤器。** 由于本地生成完全在设备自身硬件上执行,开发商自身的资料将此模式描述为没有服务器端的内容审核层——这是一项有意的设计选择,将合理使用的责任转移给了个人用户,而非托管式审核系统。',
+          '**使用场景模式。** 开发商网站列出 Personal assistant、Basic、Friend、Roleplay、Image generation、Cloud 和 Expert;Cloud 模式会把请求发送给托管服务商。',
+          '**角色卡与世界书。** 据开发商介绍,可从 Character Hub 下载角色,或导入 Tavern PNG 角色卡和 SillyTavern 世界书。',
+          '**自有服务器与工具。** 7.x 版本更新说明列出了 OpenAI 兼容服务器设置和 MCP 支持小程序;PromptQuorum 未对其进行测试。',
         ],
         note: '功能可用性、语音库规模以及某些模型集成方式在不同应用版本间有所变化;请在应用内确认当前的功能可用情况,而不要假设旧版营销材料中描述的一切都仍无变化地适用。',
       },
@@ -3971,7 +4035,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           {
             '优点': '伴侣与角色扮演的深度',
-            '实际使用中的含义': '人设角色、群组聊天、100 多种音色以及 Live2D 动画,超越了简单的聊天界面。',
+            '实际使用中的含义': '人设角色、群组聊天、100 多种音色以及 VRM 3D 形象,超越了简单的聊天界面。',
             '局限 / 提醒': '只想要简单助手式聊天的读者,可能会觉得 PocketPal AI 或 Private LLM 更易上手。',
           },
           {
@@ -4007,7 +4071,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**希望获得伴侣/角色扮演式本地 AI,而非单纯助手的用户。** 如果比起极简的聊天界面,人设角色、群组对话和语音输出对你更重要,那么 Layla 的功能集正是为这一用例而构建的。',
           '**希望在聊天之外还能进行本地图像生成的用户。** 内置的 Stable Diffusion 1.5 管线让单一应用可以在设备本地同时处理文本和图像生成。',
-          '**能接受一次性付费购买应用、而非使用免费工具的用户。** 19.99 美元即可在两大主流移动平台上永久解锁基础应用。',
+          '**能接受一次性付费购买应用、而非使用免费工具的用户。** 19.99 美元即可在两大主流移动平台上永久解锁基础应用。购买按应用商店区分,无法在 Android 与 iPhone 之间转移。',
           '**仔细阅读隐私政策、并能接受可选云端模式的用户。** Layla 默认本地、在数据外传前明确警告的设计,对于不需要完全没有任何云端能力产品的读者来说,可能是一个可以接受的折中方案。',
         ],
       },
@@ -4052,9 +4116,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             '应用': '[Enclave AI](/zh/power-local-llm/enclave-ai-review)',
-            '平台': '当前平台支持情况请参阅完整评测',
-            '价格': '请参阅当前页面信息',
-            '本地 vs. 云端': '请参阅完整评测',
+            '平台': 'iPhone/iPad',
+            '价格': '免费;可选 Pro 订阅',
+            '本地 vs. 云端': '设备端运行;Pro 可选云端模型',
             '主要区别': '面向 Apple 的设备端助手,支持 Siri/Shortcuts 集成',
           },
           {
@@ -4069,7 +4133,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '平台': 'iOS/Mac(开源,GitHub:[guinmoon/LLMFarm](https://github.com/guinmoon/LLMFarm))',
             '价格': '免费,开源',
             '本地 vs. 云端': '完全本地',
-            '主要区别': '根据其自身 GitHub README,已从 App Store 和 TestFlight 下架——依赖之前请确认当前可用情况',
+            '主要区别': '其 GitHub README 称暂时无法在 TestFlight 和 App Store 获取——使用前请确认',
           },
           {
             '应用': '[Maid](https://github.com/Mobile-Artificial-Intelligence/maid)',
@@ -4080,7 +4144,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             '应用': '[ChatterUI](https://github.com/Vali-98/ChatterUI)',
-            '平台': 'Android(需从源码构建)',
+            '平台': 'Android(GitHub 提供 APK)',
             '价格': '免费,开源(AGPL-3.0)',
             '本地 vs. 云端': '通过 GGUF/llama.cpp 实现本地运行,或在配置后连接远程 API',
             '主要区别': '支持 Character Card v2 角色扮演格式,完全开源,配置更偏技术性',
@@ -4094,13 +4158,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             '应用': '[AnythingLLM Mobile](https://anythingllm.com/mobile)',
-            '平台': 'Android(iOS 计划中)',
+            '平台': 'Android',
             '价格': '免费,开源',
             '本地 vs. 云端': '通过 Cactus Compute 在设备端运行,或与自托管服务器配合使用',
             '主要区别': '设计用于配合自托管的 AnythingLLM 工作空间使用,而非独立的伴侣应用',
           },
         ],
-        note: '第三方应用的平台、价格和功能细节经常变化——在做决定前,请在各应用自身的页面上核实当前的具体信息。LLM Farm 在 App Store 上的可用性尤其需要重新核实,因为其自身 GitHub README 曾说明它已从 App Store 下架。',
+        note: '第三方应用的平台、价格和功能信息经常变化——决定前请查看各应用的页面。LLM Farm 尤其需要复核,因为其 GitHub README 称它暂时不可用。',
       },
       faq: {
         id: 'faq',
@@ -4108,7 +4172,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'Layla 免费吗?',
-            a: '部分免费。Layla 主应用在 App Store 和 Google Play 上均为一次性付费 19.99 美元,而开发商的[下载页面](https://www.layla-network.ai/download)提供功能受限的免费版本,以 Android 直接下载 APK 的方式获得。官方页面未提及购买码或许可证密钥,因此对声称提供免费“购买码”的网站应保持警惕。美国 App Store 还列出了应用内方案(Monarch、Birdwing、Blue Morpho),含月度和年度价格。Layla Cloud 是一款独立应用,可在 App Store 免费下载。',
+            a: '部分免费。Layla 主应用在 App Store 和 Google Play 上均为一次性付费 19.99 美元,而开发商的[下载页面](https://www.layla-network.ai/download)提供功能受限的免费版本,以 Android 直接下载 APK 的方式获得。官方页面未提及购买码或许可证密钥,因此对声称提供免费“购买码”的网站应保持警惕。美国 App Store 还列出了应用内方案(Monarch、Birdwing、Blue Morpho),含月度和年度价格。Layla Cloud 是一款独立应用,可在 App Store 免费下载。在 iPhone 和 iPad 上,开发商提供的免费选项是 [Layla (Cloud)](https://apps.apple.com/us/app/layla-cloud/id6764344419),它使用托管模型,需要联网。',
           },
           {
             q: 'Layla 是否完全离线运行,完全不含任何云端组件?',
@@ -4136,7 +4200,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Layla 可以连接到电脑或服务器吗?',
-            a: '可以,通过开发商的开源项目 [Layla-Server](https://github.com/l3utterfly/Layla-Server)。它是对 llama-server(或任何 OpenAI 兼容服务器)的封装,采用 Apache-2.0 许可,通过 WebRTC 转发请求,使 Layla 应用可以从任何地方访问你的电脑。开发商的一篇博客文章还介绍了通过 BlueStacks 在 Windows 上运行 Layla,并经由 OpenAI 兼容 API 连接 LM Studio。Layla Cloud 则是另一回事:它是开发商托管的模式,而不是你自己的服务器。',
+            a: '可以,通过开发商的开源项目 [Layla-Server](https://github.com/l3utterfly/Layla-Server)。它是对 llama-server(或任何 OpenAI 兼容服务器)的封装,采用 Apache-2.0 许可,通过 WebRTC 转发请求,使 Layla 应用可以从任何地方访问你的电脑。开发商的一篇博客文章还介绍了通过 BlueStacks 在 Windows 上运行 Layla,并经由 OpenAI 兼容 API 连接 LM Studio。Layla Cloud 则是另一回事:它是开发商托管的模式,而不是你自己的服务器。7.x 版本的更新说明还列出了 OpenAI 兼容服务器设置和 MCP 支持小程序;PromptQuorum 未对其进行测试。',
           },
           {
             q: 'Layla 是开源的吗?',
@@ -4148,7 +4212,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Layla 可靠吗?用户是否反馈过问题?',
-            a: '评测时,Layla 在 App Store 上的评分为 3.8/5(33 条评价)。部分公开的 App Store 评价提到崩溃以及不稳定的离线功能,尤其是在 iOS 上导入自定义模型时。本评测未对当前的应用稳定性进行独立验证——请将这些视为用户反馈的观察,并在依赖该应用之前,先在你所在平台的退款期限内进行测试。',
+            a: 'Layla 在美国 App Store 的评分为 4.0/5(41 条评分),在 Google Play 为 3.9/5(643 条评价)。部分公开的 App Store 评价提到崩溃和离线功能不稳定,尤其是在 iOS 上导入自定义模型时。本评测未核实当前稳定性,请视为用户反馈。开发商条款不支持退款,建议先试用免费版本。',
           },
           {
             q: 'AI 伴侣应用"Layla"和被 Expedia 收购的 AI 旅行规划公司"Layla"是同一家公司吗?',
@@ -4158,13 +4222,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'Layla 与 PocketPal AI 或 Private LLM 相比如何?',
             a: 'Layla 是一款售价 19.99 美元的付费闭源应用,主打伴侣/角色扮演,并提供可选的可开启云端模式,同时支持 Android 和 iOS。PocketPal AI 免费且开源,完全不包含任何内置的云端聊天功能。Private LLM 是一款售价 4.99 美元的付费闭源应用,仅限 Apple,偏助手风格,拥有更大规模的精选模型库,根据其 App Store 隐私标签,不含云端回退。如果你想在两大移动平台上获得伴侣/角色扮演的深度体验,可选择 Layla;如果想要免费、完全本地且开源的选项,可选择 PocketPal AI;如果想要精致、仅限 Apple 的助手体验,可选择 Private LLM。',
           },
+          {
+            q: 'Layla 应用是如何工作的?',
+            a: '安装应用后,让它下载语言模型(商店页面称约 4 GB),选择使用模式和角色即可聊天。[开发商](https://www.layla-network.ai)称,模型下载完成后,聊天在手机上无需联网即可运行。下载模型和使用 Layla Cloud 需要联网。',
+          },
         ],
       },
       verdict: {
         id: 'verdict',
         title: '结论',
         content:
-          'Layla 在移动本地 AI 这一类别中确实具有独特性:它押注于人设、群组聊天、100 多种音色和本地图像生成等伴侣与角色扮演功能,而 PocketPal AI 或 Private LLM 这类更简单的聊天应用并未尝试涉足这些领域,而其 19.99 美元的一次性定价,单次购买即可覆盖 Android 和 iOS。隐私方面的实际情况比简单的"完全离线"说法更为复杂:开发商自身的政策描述了一个默认本地的核心,在任何数据传输前都设有明确警告,但该应用同时也提供一个可选的 Layla Cloud 模式,一旦用户开启,确实会收集匿名化的对话数据——这与完全不含内置云端路径的应用相比,是一种实质性不同的设计。再加上闭源客户端、三档具体内容未完全公开的应用内购买选项,以及用户反馈的 iOS 离线功能和自定义模型可靠性问题,Layla 适合那些特别看重其人设/角色扮演功能集、并愿意接受这一隐私权衡的读者。希望获得目前可得的最强纯本地保证、完全的源代码透明度或最低成本的读者,应转而从 [PocketPal AI](/zh/power-local-llm/pocketpal-ai-review) 开始考虑。',
+          'Layla 在移动本地 AI 这一类别中确实具有独特性:它押注于人设、群组聊天、100 多种音色和本地图像生成等伴侣与角色扮演功能,而 PocketPal AI 或 Private LLM 这类更简单的聊天应用并未尝试涉足这些领域,而其 19.99 美元的一次性定价,但需按商店分别购买(Android 购买绑定 Google 账号,iPhone 购买绑定 Apple ID)。隐私方面的实际情况比简单的"完全离线"说法更为复杂:开发商自身的政策描述了一个默认本地的核心,在任何数据传输前都设有明确警告,但该应用同时也提供一个可选的 Layla Cloud 模式,一旦用户开启,确实会收集匿名化的对话数据——这与完全不含内置云端路径的应用相比,是一种实质性不同的设计。再加上闭源客户端、三档具体内容未完全公开的应用内购买选项,以及用户反馈的 iOS 离线功能和自定义模型可靠性问题,Layla 适合那些特别看重其人设/角色扮演功能集、并愿意接受这一隐私权衡的读者。希望获得目前可得的最强纯本地保证、完全的源代码透明度或最低成本的读者,应转而从 [PocketPal AI](/zh/power-local-llm/pocketpal-ai-review) 开始考虑。',
       },
       sources: {
         id: 'sources',
@@ -4174,6 +4242,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Google Play 上的 Layla](https://play.google.com/store/apps/details?id=com.layla) — Android 端的可用性和价格。',
           '[Layla 官方网站](https://www.layla-network.ai)和[下载页面](https://www.layla-network.ai/download) — 产品概览、免费 APK、恢复购买说明和内存配置建议。',
           '[Layla 隐私政策](https://blog.layla-network.ai/privacy) — 本地与云端数据处理方式、Layla Cloud 的范围以及数据收集方面的披露。',
+          '[Layla 条款与条件](https://www.layla-network.ai/terms-and-conditions) — 退款政策、Layla Cloud 合理使用规则以及仅供娱乐的声明。',
           '[App Store 上的 Layla(Cloud)](https://apps.apple.com/gb/app/layla-cloud/id6764344419) — 独立可选云端模式应用的页面信息。',
           '[GitHub 上的 l3utterfly](https://github.com/l3utterfly) 与 [Hugging Face 上的 l3utterfly](https://huggingface.co/l3utterfly) — Layla 品牌模型的发布及相关基础设施项目([Layla-Server](https://github.com/l3utterfly/Layla-Server)、[Layla SDK](https://github.com/l3utterfly/layla-sdk))。',
         ],
@@ -4195,7 +4264,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   ko: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-06',
-    dateModified: '2026-10-30',
+    dateModified: '2026-12-13',
     next_refresh_due: '2027-04-30',
     designSkin: 'hub',
     theme: 'Mobile & Edge LLMs',
@@ -4203,11 +4272,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'Layla 리뷰: Android·iOS용 온디바이스 AI 컴패니언 앱',
     seoTitle: 'Layla AI 리뷰: 로컬·클라우드·서버·요금제 정리',
     intro:
-      'Layla는 [Layla Network Pty Ltd](https://www.layla-network.ai)가 개발했습니다. 이 회사는 호주에 등록되어 있으며, GitHub에서는 "Layla" 브랜드의 파인튜닝된 오픈 웨이트 모델을 공개하는 개발자 [l3utterfly](https://github.com/l3utterfly)와도 연관되어 있습니다. Layla는 스마트폰에서 로컬로 실행되는 개인 AI 컴패니언을 중심으로 설계된 Android·iOS용 유료 앱으로, 단순한 채팅을 넘어선 페르소나·롤플레이·캐릭터 기능을 갖추고 있습니다. App Store와 Google Play 모두에서 [19.99달러 일회성 구매](https://apps.apple.com/us/app/layla/id6456886656)로 제공되며, App Store 페이지에는 이름이 붙은 앱 내 구매 등급 3종도 표시되어 있습니다. Layla의 핵심 채팅 기능은 llama.cpp를 통해 GGUF 모델을 기기에서 완전히 실행하도록 설계되어 있지만, 기본적으로 활성화되어 있지 않고 별도 동의가 필요한 선택적 클라우드 모드인 Layla Cloud도 함께 제공됩니다. 이 리뷰는 자체적인 실사용 테스트가 아니라 개발사 자체의 개인정보 처리방침, 앱스토어 게재 정보, 공개 문서를 근거로 실제로 무엇이 로컬에서 작동하고 무엇이 그렇지 않은지, 실제 비용은 얼마인지, 어떤 독자에게 적합한지를 정확히 다룹니다.',
+      'Layla는 [Layla Network Pty Ltd](https://www.layla-network.ai)가 개발했습니다. 이 회사는 호주에 등록되어 있으며, GitHub에서는 "Layla" 브랜드의 파인튜닝된 오픈 웨이트 모델을 공개하는 개발자 [l3utterfly](https://github.com/l3utterfly)와도 연관되어 있습니다. Layla는 스마트폰에서 로컬로 실행되는 개인 AI 컴패니언을 중심으로 설계된 Android·iOS용 유료 앱으로, 단순한 채팅을 넘어선 페르소나·롤플레이·캐릭터 기능을 갖추고 있습니다. App Store와 Google Play 모두에서 [₩55,000(App Store 기준, Google Play는 ₩50,000) 일회성 구매](https://apps.apple.com/us/app/layla/id6456886656)로 제공되며, App Store 페이지에는 이름이 붙은 앱 내 구매 등급 3종도 표시되어 있습니다. Layla의 핵심 채팅 기능은 llama.cpp를 통해 GGUF 모델을 기기에서 완전히 실행하도록 설계되어 있지만, 기본적으로 활성화되어 있지 않고 별도 동의가 필요한 선택적 클라우드 모드인 Layla Cloud도 함께 제공됩니다. 이 리뷰는 자체적인 실사용 테스트가 아니라 개발사 자체의 개인정보 처리방침, 앱스토어 게재 정보, 공개 문서를 근거로 실제로 무엇이 로컬에서 작동하고 무엇이 그렇지 않은지, 실제 비용은 얼마인지, 어떤 독자에게 적합한지를 정확히 다룹니다.',
     metaDescription:
-      'Layla AI 리뷰: Android·iPhone용 19.99달러 오프라인 AI 앱. 로컬 작동 범위, Layla Cloud·Layla-Server, 요금제, 무료 APK, 개인정보를 정리합니다.',
+      'Layla AI 리뷰: Android·iPhone용 ₩50,000부터 오프라인 AI 앱. 로컬 작동 범위, Layla Cloud·Layla-Server, 요금제, APK, 개인정보를 정리합니다.',
     twitterDescription:
-      'Layla AI 리뷰: 롤플레이 및 페르소나 기능을 갖춘 Android·iOS용 19.99달러 로컬 AI 컴패니언 앱. 기기에서 작동하는 부분, Layla Cloud가 수집하는 항목, 무료 APK, PocketPal AI·Private LLM과의 비교를 다룹니다.',
+      'Layla AI 리뷰: 롤플레이 및 페르소나 기능을 갖춘 Android·iOS용 ₩50,000부터 로컬 AI 컴패니언 앱. 기기에서 작동하는 부분, Layla Cloud가 수집하는 항목, 무료 APK, PocketPal AI·Private LLM과의 비교를 다룹니다.',
     audience:
       '온디바이스 AI 컴패니언·롤플레이 유료 앱을 검토 중이며, 무엇이 로컬에 남고 선택적 클라우드 모드가 무엇을 수집하는지 정확히 알아야 하는 Android·iOS 이용자. 정확한 가격과 공개 앱스토어 리뷰에 근거한 신뢰성 관련 유의사항도 함께 다룹니다.',
     readTime: '11분 읽기',
@@ -4231,20 +4300,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: ['Llama2 7B Layla', 'OpenLLaMA 3B v2 Layla', 'Stable Diffusion 1.5'],
     current_hardware_mentioned: ['Android', 'iPhone', 'iPad'],
     leadAnswerBlock:
-      '**Layla는 [Layla Network Pty Ltd](https://www.layla-network.ai)가 개발한 Android·iOS용 19.99달러 일회성 구매 앱으로, GGUF 형식의 언어 모델을 기기에서 실행하여 롤플레이 캐릭터, 음성, 이미지 생성 기능을 갖춘 페르소나 기반 AI 컴패니언을 제공합니다.** 개발사 자체의 [개인정보 처리방침](https://blog.layla-network.ai/privacy)에 따르면, 앱의 핵심 기능은 오프라인으로 작동하도록 설계되어 있으며 데이터가 기기 밖으로 나가기 전에 경고를 표시한다고 명시되어 있습니다. 다만 Layla는 기본적으로 비활성화되어 있고 별도로 활성화해야 하는 선택적 클라우드 모드인 Layla Cloud도 함께 제공하는데, 이는 [PocketPal AI](/ko/power-local-llm/pocketpal-ai-review)처럼 클라우드 구성 요소가 전혀 없는 앱의 설계와는 다릅니다. "서버에 절대 닿지 않는다"는 가장 강력한 보장을 원하는 독자는 구매 전 이 차이를 신중히 검토해야 합니다.',
+      '**Layla는 [Layla Network Pty Ltd](https://www.layla-network.ai)가 개발한 Android·iOS용 ₩55,000(App Store 기준, Google Play는 ₩50,000) 일회성 구매 앱으로, GGUF 형식의 언어 모델을 기기에서 실행하여 롤플레이 캐릭터, 음성, 이미지 생성 기능을 갖춘 페르소나 기반 AI 컴패니언을 제공합니다.** 개발사 자체의 [개인정보 처리방침](https://blog.layla-network.ai/privacy)에 따르면, 앱의 핵심 기능은 오프라인으로 작동하도록 설계되어 있으며 데이터가 기기 밖으로 나가기 전에 경고를 표시한다고 명시되어 있습니다. 다만 Layla는 기본적으로 비활성화되어 있고 별도로 활성화해야 하는 선택적 클라우드 모드인 Layla Cloud도 함께 제공하는데, 이는 [PocketPal AI](/ko/power-local-llm/pocketpal-ai-review)처럼 클라우드 구성 요소가 전혀 없는 앱의 설계와는 다릅니다. "서버에 절대 닿지 않는다"는 가장 강력한 보장을 원하는 독자는 구매 전 이 차이를 신중히 검토해야 합니다.',
     quickAnswerTop: {
       ko: {
         question: 'Layla는 완전히 오프라인으로만 작동하는 로컬 전용 AI 앱입니까?',
         answer:
           '대체로 그렇지만 완전히 그렇지는 않습니다. Layla의 핵심 채팅과 캐릭터 기능은 GGUF 모델을 통해 기기에서 작동하도록 설계되어 있으며, 개인정보 처리방침에는 데이터가 휴대폰 밖으로 나가기 전에 경고한다고 명시되어 있습니다. 그러나 Layla는 별도로 설치하거나 활성화해야 하는 선택적 클라우드 모드인 Layla Cloud도 제공하며, 이 모드는 활성화되면 익명화된 대화 데이터를 수집합니다. 따라서 Layla는 일부 경쟁 앱처럼 엄격하게 로컬 전용인 앱은 아닙니다.',
         bullets: [
-          '[App Store](https://apps.apple.com/us/app/layla/id6456886656)와 [Google Play](https://play.google.com/store/apps/details?id=com.layla)에서 19.99달러 일회성 구매, 이름이 붙은 앱 내 구매 등급 3종 추가 제공.',
+          '[App Store](https://apps.apple.com/us/app/layla/id6456886656)와 [Google Play](https://play.google.com/store/apps/details?id=com.layla)에서 ₩55,000(App Store 기준, Google Play는 ₩50,000) 일회성 구매, 이름이 붙은 앱 내 구매 등급 3종 추가 제공.',
           '핵심 채팅은 llama.cpp를 사용해 GGUF 모델로 기기에서 작동하며, 개발사의 개인정보 처리방침에 따르면 데이터가 기기 밖으로 나가기 전에 경고한다고 명시되어 있음.',
           'Layla Cloud는 별도의 선택적 모드로, 활성화되면 익명화된 대화 데이터를 수집하며 기본값은 비활성화 상태.',
           '롤플레이 중심: 페르소나 캐릭터, 그룹 대화, 100개 이상의 TTS 음성, Stable Diffusion 1.5를 통한 로컬 이미지 생성(앱스토어 게재 정보 기준).',
-          '리뷰 시점 기준 App Store 평점은 33건의 평가에서 3.8/5; 일부 리뷰는 오프라인 기능의 불안정성을 지적하나, 이는 이용자 제보이며 PromptQuorum이 독립적으로 검증한 사항은 아님.',
+          '미국 App Store 평점은 41건 4.0/5, Google Play는 643개 리뷰 3.9/5입니다. 오프라인 기능이 불안정하다는 후기도 있으나 이용자 보고이며 PromptQuorum은 확인하지 않았습니다.',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -4275,7 +4344,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         snippetBlocks: [
           {
             type: 'one-sentence',
-            text: 'Layla는 Layla Network Pty Ltd가 개발한 Android·iOS용 19.99달러 일회성 구매 앱으로, GGUF 언어 모델을 기기에서 실행하여 페르소나 기반 AI 컴패니언을 제공하며, 별도로 Layla Cloud라는 선택적 옵트인 클라우드 모드도 제공합니다.',
+            text: 'Layla는 Layla Network Pty Ltd가 개발한 Android·iOS용 ₩55,000(App Store 기준, Google Play는 ₩50,000) 일회성 구매 앱으로, GGUF 언어 모델을 기기에서 실행하여 페르소나 기반 AI 컴패니언을 제공하며, 별도로 Layla Cloud라는 선택적 옵트인 클라우드 모드도 제공합니다.',
           },
           {
             type: 'plain-terms',
@@ -4283,13 +4352,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          '가격: [App Store](https://apps.apple.com/us/app/layla/id6456886656)와 Google Play에서 [19.99달러 일회성 구매](https://apps.apple.com/us/app/layla/id6456886656), 이름 붙은 앱 내 요금제 3종 추가(각각 연간 가격도 표시되며 공개 페이지에 정확한 내용이 전부 나와 있지 않음); 개발사 사이트에서는 기능이 제한된 무료 APK도 제공함.',
-          '버전: 7.6.0이 App Store와 Google Play의 현재 릴리스이며, Google Play에는 마지막 업데이트가 2026년 10월 19일로 표시되어 있음.',
+          '가격: [App Store](https://apps.apple.com/us/app/layla/id6456886656)와 Google Play에서 [₩55,000(App Store 기준, Google Play는 ₩50,000) 일회성 구매](https://apps.apple.com/us/app/layla/id6456886656), 이름 붙은 앱 내 요금제 3종 추가(각각 연간 가격도 표시되며 공개 페이지에 정확한 내용이 전부 나와 있지 않음); 개발사 사이트에서는 기능이 제한된 무료 APK도 제공함.',
+          '버전: App Store 7.8.1, Google Play 7.8.2이며 Google Play에 표시된 마지막 업데이트는 2026년 11월 29일입니다.',
           '개발사: [Layla Network Pty Ltd](https://www.layla-network.ai), 호주에 등록된 회사; Hugging Face의 Layla 브랜드 파인튜닝 모델은 GitHub 계정 [l3utterfly](https://github.com/l3utterfly) 명의로 공개됨.',
           '핵심 채팅은 llama.cpp를 사용해 GGUF 모델로 기기에서 작동함; 개발사 자체 기술 블로그 게시물에 따르면 LiteRT-LM 및 PTE(ExecuTorch) 모델 백엔드와 Stable Diffusion 1.5를 통한 로컬 이미지 생성도 지원함.',
           '개인정보: 개발사의 [개인정보 처리방침](https://blog.layla-network.ai/privacy)에 따르면 핵심 기능은 오프라인으로 작동하도록 설계되어 있으며 기본적으로 비활성화된 별도의 선택적 Layla Cloud 모드를 제외하고는 데이터가 기기 밖으로 나가기 전에 경고함.',
-          '컴패니언·롤플레이 중심: 커스터마이즈 가능한 페르소나, 그룹 대화, 100개 이상의 음성, Live2D 캐릭터 애니메이션이 이 카테고리의 더 단순한 채팅 앱들과 차별화되는 요소.',
-          'App Store 평점: 리뷰 시점 기준 33건의 평가에서 3.8/5; 일부 리뷰는 충돌 및 불안정한 오프라인 동작을 지적하며, 이는 이 리뷰가 독립적으로 검증하지 않은 이용자 제보 사항임.',
+          '컴패니언·롤플레이 중심: 커스터마이즈 가능한 페르소나, 그룹 대화, 100개 이상의 음성, VRM 3D 아바타이 이 카테고리의 더 단순한 채팅 앱들과 차별화되는 요소.',
+          '평점: 미국 App Store 41건 4.0/5, Google Play 643개 리뷰 3.9/5(다운로드 1만 회 이상). 일부 리뷰는 충돌과 불안정한 오프라인 동작을 지적합니다(이용자 보고, 미확인).',
         ],
         callouts: [
           {
@@ -4298,7 +4367,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             type: 'note',
-            text: '이 리뷰는 Layla의 공개 개인정보 처리방침, App Store 및 Google Play 게재 정보, 개발사 자체 사이트와 기술 블로그 게시물, 공개적으로 확인 가능한 이용자 리뷰를 근거로 하며 버전 7.6.0을 기준으로 다시 확인되었습니다. PromptQuorum은 이 리뷰를 위해 Layla에 대한 독립적인 실사용 테스트나 벤치마크를 수행하지 않았습니다.',
+            text: '이 리뷰는 Layla의 공개 개인정보 처리방침, App Store 및 Google Play 게재 정보, 개발사 자체 사이트와 기술 블로그 게시물, 공개적으로 확인 가능한 이용자 리뷰를 근거로 하며 버전 7.8을 기준으로 다시 확인되었습니다. PromptQuorum은 이 리뷰를 위해 Layla에 대한 독립적인 실사용 테스트나 벤치마크를 수행하지 않았습니다.',
           },
         ],
       },
@@ -4320,7 +4389,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           '게시자: [Layla Network Pty Ltd](https://www.layla-network.ai), 호주 퀸즐랜드주 사우스포트에 등록.',
-          '공개 출시: 서드파티 앱 디렉터리에 따르면 2023년 8월경.',
+          '공개 출시: 2023년 8월(App Store는 최초 출시일을 2023년 8월 9일로 표시).',
           '모델 개발: Layla 브랜드의 오픈 웨이트 파인튜닝 모델은 GitHub 계정 [l3utterfly](https://github.com/l3utterfly) 명의로 Hugging Face에 공개됨.',
           '관련 프로젝트: [Layla-Server](https://github.com/l3utterfly/Layla-Server)(WebRTC를 통해 앱을 자체 호스팅 PC 백엔드에 연결)와 [Layla SDK](https://github.com/l3utterfly/layla-sdk)(Layla 내에서 미니 앱 제작), 둘 다 Apache-2.0 라이선스.',
           '클라이언트 앱 소스 코드는 공개되지 않음 — PocketPal AI나 Maid와 달리, 일부 기반 모델이 오픈 웨이트임에도 Layla 앱 자체는 클로즈드 소스임.',
@@ -4335,7 +4404,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         numberedItems: [
           {
             title: '앱 구매 및 설치',
-            whyItMatters: '[App Store](https://apps.apple.com/us/app/layla/id6456886656)(19.99달러) 또는 [Google Play](https://play.google.com/store/apps/details?id=com.layla)(19.99달러)에서 Layla를 다운로드합니다. 개발사의 [다운로드 페이지](https://www.layla-network.ai/download)에서는 Android용 직접 APK도 제공하며, 여기에는 기능이 제한된 무료 버전이 포함됩니다. 어떤 기능이 제한되는지는 공개되어 있지 않습니다. APK는 반드시 개발사 자체 사이트에서만 받으세요 — 해당 페이지는 서드파티의 변조(modded) APK에 악성코드가 포함될 수 있고 업데이트도 받지 못한다고 경고합니다.',
+            whyItMatters: '[App Store](https://apps.apple.com/us/app/layla/id6456886656)(₩55,000) 또는 [Google Play](https://play.google.com/store/apps/details?id=com.layla)(₩50,000)에서 Layla를 다운로드합니다. 개발사의 [다운로드 페이지](https://www.layla-network.ai/download)에서는 Android용 직접 APK도 제공하며, 여기에는 기능이 제한된 무료 버전이 포함됩니다. 어떤 기능이 제한되는지는 공개되어 있지 않습니다. APK는 반드시 개발사 자체 사이트에서만 받으세요 — 해당 페이지는 서드파티의 변조(modded) APK에 악성코드가 포함될 수 있고 업데이트도 받지 못한다고 경고합니다.',
           },
           {
             title: '앱이 기본 모델을 다운로드하도록 함',
@@ -4354,7 +4423,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             whyItMatters: '모델을 다운로드한 후에는 로컬 채팅과 이미지 생성에 네트워크 연결이 필요하지 않습니다. Layla Cloud는 명시적으로 설치하거나 활성화해야 하는 별도의 선택적 모드이며, 위에서 설명한 기본 로컬 경험에는 포함되지 않습니다.',
           },
         ],
-        note: '일부 App Store 및 Google Play 리뷰에서는 과거 버전에서 오프라인 모델 로딩과 커스텀 모델 가져오기가 불안정했다고 보고하며, 특히 iOS에서 그렇다고 지적합니다. 이 리뷰는 현재의 안정성을 독립적으로 검증하지 않았습니다 — 앱에 의존하기 전에 해당 플랫폼의 환불 기간 내에 초기 설정을 테스트해 보세요.',
+        note: '일부 App Store 및 Google Play 리뷰에서는 과거 버전에서 오프라인 모델 로딩과 커스텀 모델 가져오기가 불안정했다고 보고하며, 특히 iOS에서 그렇다고 지적합니다. 이 리뷰는 현재의 안정성을 독립적으로 검증하지 않았습니다 — 개발사 [약관](https://www.layla-network.ai/terms-and-conditions)은 앱 구매와 앱 내 구독을 환불하지 않는다고 명시하므로(스토어 정책은 별도) 먼저 무료 버전을 사용해 보세요.',
       },
       modelsSupported: {
         id: 'models-supported',
@@ -4403,7 +4472,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             '플랫폼': 'Android',
-            '제공 여부': '[Google Play](https://play.google.com/store/apps/details?id=com.layla)에서 제공',
+            '제공 여부': '[Google Play](https://play.google.com/store/apps/details?id=com.layla)에서 제공. Android 9 이상이 필요합니다.',
             '참고 사항': '개발사의 [다운로드 페이지](https://www.layla-network.ai/download)에서는 자체 서버의 직접 APK도 제공하며, 여기에는 기능이 제한된 무료 버전이 포함됨.',
           },
           {
@@ -4417,14 +4486,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'pricing',
         title: 'Layla의 가격은?',
         content: [
-          '**Layla는 [Apple App Store](https://apps.apple.com/us/app/layla/id6456886656)와 [Google Play](https://play.google.com/store/apps/details?id=com.layla) 모두에서 19.99달러 일회성 구매로 제공됩니다.** 이 기본 구매 외에도 미국 App Store 페이지에는 Monarch(4.99달러), Birdwing(19.99달러), Blue Morpho(29.99달러)라는 이름이 붙은 앱 내 요금제 3종이 표시되어 있으며, 각각 연간 요금제도 함께 표시됩니다(Monarch 49.99달러, Birdwing 169.99달러, Blue Morpho 249.99달러). 연간 요금제 표기는 정기 결제를 시사하므로, 구매 화면에서 요금제가 자동 갱신되는지 확인하세요. 공개 페이지에서는 각 요금제가 정확히 무엇을 잠금 해제하는지(예: 클라우드 이용 크레딧, 프리미엄 캐릭터, 추가 음성 포함 여부 등) 설명하지 않으므로, 구매 전 앱 내에서 확인하세요.',
-          '개발사의 [다운로드 페이지](https://www.layla-network.ai/download)와 사이트 FAQ에는 기능이 제한된 무료 버전이 Android용 직접 APK로 제공되며 유료 스토어 페이지와는 별개라고 설명되어 있습니다. 이 버전에 대한 구매 코드나 라이선스 키는 안내되어 있지 않고, 어떤 기능이 제한되는지도 공개되어 있지 않습니다. Layla Network는 전체 앱이 구독이 아닌 일회성 구매라고 밝히고 있습니다.',
+          '**Layla는 [Apple App Store](https://apps.apple.com/us/app/layla/id6456886656)와 [Google Play](https://play.google.com/store/apps/details?id=com.layla) 모두에서 ₩55,000(App Store 기준, Google Play는 ₩50,000) 일회성 구매로 제공됩니다.** 이 기본 구매 외에도 한국 App Store 페이지에는 Monarch(₩6,600), Birdwing(₩29,000), Blue Morpho(₩44,000)라는 이름이 붙은 앱 내 요금제 3종이 표시되어 있으며, 각각 연간 요금제도 함께 표시됩니다(Monarch ₩77,000, Birdwing ₩299,000, Blue Morpho ₩449,000). 연간 요금제 표기는 정기 결제를 시사하므로, 구매 화면에서 요금제가 자동 갱신되는지 확인하세요. 공개 페이지에서는 각 요금제가 정확히 무엇을 잠금 해제하는지(예: 클라우드 이용 크레딧, 프리미엄 캐릭터, 추가 음성 포함 여부 등) 설명하지 않으므로, 구매 전 앱 내에서 확인하세요. 스토어 가격은 2026년 12월 13일 기준입니다.',
+          '개발사의 [다운로드 페이지](https://www.layla-network.ai/download)와 사이트 FAQ에는 기능이 제한된 무료 버전이 Android용 직접 APK로 제공되며 유료 스토어 페이지와는 별개라고 설명되어 있습니다. 이 버전에 대한 구매 코드나 라이선스 키는 안내되어 있지 않고, 어떤 기능이 제한되는지도 공개되어 있지 않습니다. Layla Network는 전체 앱이 구독이 아닌 일회성 구매라고 밝히고 있습니다. iPhone과 iPad에서 개발사의 무료 선택지는 [Layla (Cloud)](https://apps.apple.com/us/app/layla-cloud/id6764344419)이며, 호스팅 모델을 사용해 인터넷 연결이 필요합니다. 개발사 [약관](https://www.layla-network.ai/terms-and-conditions)에 따르면 Layla는 앱 구매와 앱 내 구독을 환불하지 않으며, 스토어의 환불 정책은 별도입니다.',
           '별도의 선택적 클라우드 채팅 모드인 Layla Cloud는 App Store에서 독립된 앱으로 무료 다운로드가 가능하며 앱 내 구매는 표시되지 않습니다. Layla Cloud를 계속 사용하는 데 무료 등급을 넘어서는 구독이나 크레딧이 필요한지 여부는 이 글에서 확인한 공개 페이지에 명시되어 있지 않습니다.',
         ],
         items: [
-          '**기본 앱:** App Store와 Google Play에서 19.99달러 일회성 구매 — 기본 구매 자체에는 구독이 필요하지 않음.',
-          '**앱 내 요금제:** Monarch(4.99달러), Birdwing(19.99달러), Blue Morpho(29.99달러), 각각 연간 요금제(49.99달러, 169.99달러, 249.99달러)도 미국 App Store에 표시됨; 정확한 내용은 공개적으로 전부 설명되어 있지 않음.',
-          '**무료/제한 버전:** 개발사 [다운로드 페이지](https://www.layla-network.ai/download)의 직접 APK로 제공되며 기능이 제한되고 구매 코드는 언급되지 않음 — 유료 스토어 페이지와는 별개.',
+          '**기본 앱:** App Store와 Google Play에서 ₩55,000(App Store 기준, Google Play는 ₩50,000) 일회성 구매 — 기본 구매 자체에는 구독이 필요하지 않음.',
+          '**앱 내 요금제:** Monarch(₩6,600), Birdwing(₩29,000), Blue Morpho(₩44,000), 각각 연간 요금제(₩77,000, ₩299,000, ₩449,000)도 한국 App Store에 표시됨; 정확한 내용은 공개적으로 전부 설명되어 있지 않음.',
+          '**무료/제한 버전:** 개발사 [다운로드 페이지](https://www.layla-network.ai/download)의 직접 APK로 제공되며 기능이 제한되고 구매 코드는 언급되지 않음 — 유료 스토어 페이지와는 별개. iPhone과 iPad에서 개발사의 무료 선택지는 [Layla (Cloud)](https://apps.apple.com/us/app/layla-cloud/id6764344419)이며, 호스팅 모델을 사용해 인터넷 연결이 필요합니다.',
           '**Layla Cloud:** 클라우드 기반 캐릭터 채팅을 위한 별도의 무료 다운로드 컴패니언 앱; 무료 등급을 넘어서는 자체 비용 구조는 공개 페이지에 명시되어 있지 않음.',
         ],
       },
@@ -4461,10 +4530,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**커스터마이즈 가능한 개성.** 이용자는 단일하고 고정된 어시스턴트 정체성과 대화하는 대신, 서로 다른 페르소나를 가진 AI 캐릭터를 만들거나 다운로드할 수 있습니다.',
           '**그룹 대화.** 앱 게재 정보에 따르면 여러 캐릭터가 동일한 대화 스레드에 참여할 수 있습니다.',
           '**100개 이상의 음성.** 앱은 텍스트 음성 변환 캐릭터 응답을 위한 대규모 음성 라이브러리를 명시하고 있습니다.',
-          '**Live2D 캐릭터 애니메이션.** 단순한 텍스트 인터페이스가 아니라 시각적이고 애니메이션화된 캐릭터 표현.',
+          '**VRM 3D 아바타.** 개발사 사이트는 표정과 립싱크를 갖춘 실시간 3D 캐릭터 렌더링을 설명합니다.',
           '**로컬 이미지 생성.** 개발사 기술 블로그 게시물에 따르면 내장된 Stable Diffusion 1.5 파이프라인이 캐릭터나 장면 이미지를 위해 기기에서 실행됩니다.',
           '**프로그래밍 가능한 에이전트(Python).** 앱 자체 설명에 따르면 고급 이용자는 Python을 사용해 에이전트 방식의 동작을 스크립트로 작성할 수 있습니다.',
           '**로컬 추론에는 내장 콘텐츠 필터가 없음.** 로컬 생성이 기기 자체 하드웨어에서 전적으로 실행되기 때문에, 개발사 자체 자료는 이 모드에 서버 측 콘텐츠 조정 계층이 없다고 설명합니다 — 이는 의도적인 설계 선택으로, 적절한 사용에 대한 책임을 호스팅된 조정 시스템이 아니라 개별 이용자에게 넘깁니다.',
+          '**용도별 모드.** 개발사 사이트는 Personal assistant, Basic, Friend, Roleplay, Image generation, Cloud, Expert 구성을 안내합니다. Cloud 모드는 요청을 호스팅 제공업체로 보냅니다.',
+          '**캐릭터 카드와 로어북.** 개발사에 따르면 Character Hub의 캐릭터를 내려받거나 Tavern PNG 카드와 SillyTavern 로어북을 가져올 수 있습니다.',
+          '**자체 서버와 도구.** 7.x 릴리스 노트에는 OpenAI 호환 서버 설정과 MCP 지원 미니 앱이 나와 있습니다(PromptQuorum 미테스트).',
         ],
         note: '기능 제공 여부, 음성 라이브러리 규모, 특정 모델 통합은 앱 버전에 따라 변경되어 왔습니다; 이전 마케팅 자료에 설명된 모든 내용이 변함없이 적용된다고 가정하지 말고 앱 내에서 현재 기능 제공 여부를 확인하세요.',
       },
@@ -4490,7 +4562,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           {
             '이점': '컴패니언·롤플레이의 깊이',
-            '실제 사용에서의 의미': '페르소나 캐릭터, 그룹 채팅, 100개 이상의 음성, Live2D 애니메이션은 단순한 채팅 인터페이스를 넘어섭니다.',
+            '실제 사용에서의 의미': '페르소나 캐릭터, 그룹 채팅, 100개 이상의 음성, VRM 3D 아바타은 단순한 채팅 인터페이스를 넘어섭니다.',
             '한계 / 유의사항': '단순한 어시스턴트형 채팅만 원하는 독자는 PocketPal AI나 Private LLM이 더 사용하기 쉽다고 느낄 수 있습니다.',
           },
           {
@@ -4509,7 +4581,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '한계 / 유의사항': '클라이언트 앱 자체의 소스 코드는 비공개여서 PocketPal AI나 Maid처럼 동작을 독립적으로 감사할 수 없습니다.',
           },
           {
-            '이점': '19.99달러 일회성 구매',
+            '이점': '₩50,000부터 일회성 구매',
             '실제 사용에서의 의미': '두 스토어 모두에서 기본 앱에 구독이 필요하지 않습니다.',
             '한계 / 유의사항': '이름 붙은 앱 내 요금제 3종이 추가로 존재하며(각각 연간 가격도 있음) 공개 페이지에서 정확한 내용이 전부 설명되지 않습니다 — 무엇을 구매하는지, 그리고 갱신되는지 앱 내에서 확인하세요.',
           },
@@ -4526,7 +4598,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**단순한 어시스턴트가 아니라 컴패니언/롤플레이형 로컬 AI를 원하는 이용자.** 최소한의 채팅 UI보다 페르소나 캐릭터, 그룹 대화, 음성 출력이 더 중요하다면, Layla의 기능 구성은 바로 이 사용 사례를 위해 만들어졌습니다.',
           '**채팅과 함께 로컬 이미지 생성을 원하는 이용자.** 내장된 Stable Diffusion 1.5 파이프라인을 통해 단일 앱이 기기에서 텍스트와 이미지 생성을 모두 처리할 수 있습니다.',
-          '**무료 도구 대신 앱을 한 번 구매하는 것에 부담이 없는 이용자.** 19.99달러로 두 주요 모바일 플랫폼에서 기본 앱을 영구적으로 이용할 수 있습니다.',
+          '**무료 도구 대신 앱을 한 번 구매하는 것에 부담이 없는 이용자.** ₩50,000부터면 두 주요 모바일 플랫폼에서 기본 앱을 영구적으로 이용할 수 있습니다. 구매는 스토어별이며 Android와 iPhone 간에 이전되지 않습니다.',
           '**개인정보 처리방침을 꼼꼼히 읽고 선택적 클라우드 모드를 받아들일 수 있는 이용자.** 데이터가 기기 밖으로 나가기 전에 명시적으로 경고하는 Layla의 기본 로컬 설계는, 클라우드 기능이 전혀 없는 제품이 필요하지 않은 독자에게는 받아들일 만한 절충안이 될 수 있습니다.',
         ],
       },
@@ -4535,7 +4607,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Layla가 적합하지 않은 이용자',
         items: [
           '**클라우드 구성 요소가 전혀 없다는 보장이 필요한 독자.** Layla는 활성화되면 익명화된 데이터를 수집하는 선택적 클라우드 모드(Layla Cloud)를 제공하므로, 애초에 활성화할 수 있는 클라우드 기능이 전혀 없는 앱을 특별히 원하는 독자는 내장된 클라우드 채팅 경로가 전혀 없는 완전 오픈소스 코드의 [PocketPal AI](/ko/power-local-llm/pocketpal-ai-review)를 선택해야 합니다.',
-          '**무료이거나 완전한 오픈소스 앱을 원하는 독자.** Layla는 19.99달러의 유료 클로즈드 소스 앱입니다; PocketPal AI(무료, MIT 라이선스)와 Maid(무료, MIT 라이선스)가 이러한 요구를 대신 충족합니다.',
+          '**무료이거나 완전한 오픈소스 앱을 원하는 독자.** Layla는 ₩50,000부터의 유료 클로즈드 소스 앱입니다; PocketPal AI(무료, MIT 라이선스)와 Maid(무료, MIT 라이선스)가 이러한 요구를 대신 충족합니다.',
           '**단순하고 미니멀한 어시스턴트형 채팅 인터페이스를 원하는 독자.** 캐릭터와 페르소나를 우선시하는 Layla의 설계는 단순한 질의응답 채팅만 원하는 이용자에게는 필요 없는 복잡성을 더할 수 있습니다; Private LLM이나 PocketPal AI가 더 어시스턴트에 가까운 형태입니다.',
           '**RAM이 적거나 오래된 기기를 사용하는 독자.** App Store 설명은 RAM 8GB 이상의 휴대폰을 대상으로 하고 개발사 사이트도 더 큰 모델에는 8GB 이상을 제시하는데, 이는 4GB로도 작은 모델을 편안하게 실행하는 여러 경쟁 앱보다 높은 기준입니다.',
           '**엔터프라이즈 또는 팀 기능이 필요한 독자.** Layla는 관리 콘솔, 공유 라이선스 관리, 팀 청구 기능이 없는 단일 이용자용 소비자 앱입니다; 조직은 대신 자체 호스팅되는 서버 측 로컬 LLM 인프라를 검토해야 합니다.',
@@ -4551,7 +4623,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             '앱': 'Layla',
             '플랫폼': 'Android, iPhone/iPad(App Store 페이지에 따르면 Mac/Vision Pro도 포함)',
-            '가격': '19.99달러 일회성, 이름 붙은 IAP 등급 추가',
+            '가격': '₩55,000 / ₩50,000 (Google Play) 일회성, 이름 붙은 IAP 등급 추가',
             '로컬 vs. 클라우드': '설계상 로컬; 선택적 옵트인 Layla Cloud 모드',
             '핵심 차이': '컴패니언/롤플레이 중심: 페르소나, 그룹 채팅, 음성, 로컬 이미지 생성',
           },
@@ -4565,15 +4637,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             '앱': 'Private LLM',
             '플랫폼': 'iPhone/iPad/Mac(Apple 전용)',
-            '가격': '4.99달러 일회성',
+            '가격': '₩7,700 일회성',
             '로컬 vs. 클라우드': '완전히 로컬; App Store 개인정보 라벨에 따르면 클라우드 폴백 없음',
             '핵심 차이': 'OmniQuant/GPTQ 양자화를 사용한 140개 이상의 엄선된 모델; 롤플레이보다는 어시스턴트 스타일',
           },
           {
             '앱': '[Enclave AI](/ko/power-local-llm/enclave-ai-review)',
-            '플랫폼': '현재 플랫폼 지원 현황은 전체 리뷰 참조',
-            '가격': '현재 페이지 참조',
-            '로컬 vs. 클라우드': '전체 리뷰 참조',
+            '플랫폼': 'iPhone/iPad',
+            '가격': '무료, 선택형 Pro 구독',
+            '로컬 vs. 클라우드': '기기 내 실행, Pro에서 클라우드 선택 가능',
             '핵심 차이': 'Siri/Shortcuts 통합을 갖춘 Apple 중심 온디바이스 어시스턴트',
           },
           {
@@ -4588,7 +4660,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '플랫폼': 'iOS/Mac(오픈소스, GitHub: [guinmoon/LLMFarm](https://github.com/guinmoon/LLMFarm))',
             '가격': '무료, 오픈소스',
             '로컬 vs. 클라우드': '완전히 로컬',
-            '핵심 차이': '자체 GitHub README에 따르면 App Store 및 TestFlight에서 제외됨 — 의존하기 전에 현재 제공 여부를 확인할 것',
+            '핵심 차이': 'GitHub README에 따르면 TestFlight와 App Store에서 일시적으로 이용 불가 — 먼저 확인하세요',
           },
           {
             '앱': '[Maid](https://github.com/Mobile-Artificial-Intelligence/maid)',
@@ -4599,7 +4671,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             '앱': '[ChatterUI](https://github.com/Vali-98/ChatterUI)',
-            '플랫폼': 'Android(소스에서 빌드)',
+            '플랫폼': 'Android(GitHub APK)',
             '가격': '무료, 오픈소스(AGPL-3.0)',
             '로컬 vs. 클라우드': 'GGUF/llama.cpp를 통해 로컬 실행, 또는 설정 시 원격 API에 연결',
             '핵심 차이': '롤플레이를 위한 Character Card v2 지원, 완전 오픈소스, 더 기술적인 설정',
@@ -4613,13 +4685,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             '앱': '[AnythingLLM Mobile](https://anythingllm.com/mobile)',
-            '플랫폼': 'Android(iOS 계획 중)',
+            '플랫폼': 'Android',
             '가격': '무료, 오픈소스',
             '로컬 vs. 클라우드': 'Cactus Compute를 통해 기기에서 실행, 또는 자체 호스팅 서버와 함께 사용',
             '핵심 차이': '독립형 컴패니언 앱이 아니라 자체 호스팅 AnythingLLM 워크스페이스와 함께 사용하도록 설계됨',
           },
         ],
-        note: '서드파티 앱의 플랫폼, 가격, 기능 세부 사항은 자주 변경됩니다 — 결정하기 전에 각 앱 자체 페이지에서 현재 정보를 확인하세요. 특히 LLM Farm의 App Store 제공 여부는 자체 GitHub README에서 App Store에서 제외되었다고 설명했으므로 재확인해야 합니다.',
+        note: '타사 앱의 플랫폼, 가격, 기능 정보는 자주 바뀌므로 결정하기 전에 각 앱의 게재 정보를 확인하세요. 특히 LLM Farm은 GitHub README에 일시적으로 이용 불가라고 되어 있어 다시 확인해야 합니다.',
       },
       faq: {
         id: 'faq',
@@ -4627,7 +4699,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'Layla는 무료입니까?',
-            a: '부분적으로 그렇습니다. Layla 메인 앱은 App Store와 Google Play 모두에서 19.99달러 일회성 구매이지만, 개발사의 [다운로드 페이지](https://www.layla-network.ai/download)에서는 기능이 제한된 무료 버전을 Android용 직접 APK로 제공합니다. 공식 페이지에는 구매 코드나 라이선스 키가 언급되어 있지 않으므로, 무료 "구매 코드"를 내세우는 사이트는 주의해서 대하세요. 미국 App Store에는 월간·연간 가격이 있는 앱 내 요금제(Monarch, Birdwing, Blue Morpho)도 표시되어 있습니다. 별도 앱인 Layla Cloud는 App Store에서 무료로 다운로드할 수 있습니다.',
+            a: '부분적으로 그렇습니다. Layla 메인 앱은 App Store와 Google Play 모두에서 ₩55,000(App Store 기준, Google Play는 ₩50,000) 일회성 구매이지만, 개발사의 [다운로드 페이지](https://www.layla-network.ai/download)에서는 기능이 제한된 무료 버전을 Android용 직접 APK로 제공합니다. 공식 페이지에는 구매 코드나 라이선스 키가 언급되어 있지 않으므로, 무료 "구매 코드"를 내세우는 사이트는 주의해서 대하세요. 한국 App Store에는 월간·연간 가격이 있는 앱 내 요금제(Monarch, Birdwing, Blue Morpho)도 표시되어 있습니다. 별도 앱인 Layla Cloud는 App Store에서 무료로 다운로드할 수 있습니다. iPhone과 iPad에서 개발사의 무료 선택지는 [Layla (Cloud)](https://apps.apple.com/us/app/layla-cloud/id6764344419)이며, 호스팅 모델을 사용해 인터넷 연결이 필요합니다.',
           },
           {
             q: 'Layla는 클라우드 구성 요소가 전혀 없이 완전히 오프라인으로 작동합니까?',
@@ -4655,7 +4727,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Layla를 PC나 서버에 연결할 수 있습니까?',
-            a: '네. 개발사의 오픈소스 [Layla-Server](https://github.com/l3utterfly/Layla-Server)를 통해 가능합니다. 이는 llama-server(또는 OpenAI 호환 서버)를 감싸는 Apache-2.0 래퍼로, 요청을 WebRTC로 중계하여 Layla 앱이 어디서든 PC에 접속할 수 있게 합니다. 개발사 블로그 게시물에는 BlueStacks를 통해 Windows에서 Layla를 실행하고 OpenAI 호환 API로 LM Studio에 연결하는 방법도 설명되어 있습니다. Layla Cloud는 이와 다릅니다: 이는 개발사가 호스팅하는 모드이며 이용자 자신의 서버가 아닙니다.',
+            a: '네. 개발사의 오픈소스 [Layla-Server](https://github.com/l3utterfly/Layla-Server)를 통해 가능합니다. 이는 llama-server(또는 OpenAI 호환 서버)를 감싸는 Apache-2.0 래퍼로, 요청을 WebRTC로 중계하여 Layla 앱이 어디서든 PC에 접속할 수 있게 합니다. 개발사 블로그 게시물에는 BlueStacks를 통해 Windows에서 Layla를 실행하고 OpenAI 호환 API로 LM Studio에 연결하는 방법도 설명되어 있습니다. Layla Cloud는 이와 다릅니다: 이는 개발사가 호스팅하는 모드이며 이용자 자신의 서버가 아닙니다. 7.x 릴리스 노트에는 OpenAI 호환 서버 설정과 MCP 지원 미니 앱도 나와 있습니다(PromptQuorum 미테스트).',
           },
           {
             q: 'Layla는 오픈소스입니까?',
@@ -4667,7 +4739,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Layla는 신뢰할 만합니까? 이용자들이 문제를 제보합니까?',
-            a: '리뷰 시점 기준 Layla는 App Store에서 33건의 평가로 3.8/5의 평점을 받고 있습니다. 일부 공개된 App Store 리뷰는 충돌과 신뢰할 수 없는 오프라인 기능을 지적하며, 특히 iOS에서 커스텀 모델 가져오기와 관련해 그렇습니다. 이 리뷰는 현재의 앱 안정성을 독립적으로 검증하지 않았습니다 — 이를 이용자가 제보한 관찰 사항으로 간주하고, 앱에 의존하기 전에 해당 플랫폼의 환불 기간 내에 테스트해 보세요.',
+            a: 'Layla의 평점은 미국 App Store 41건 4.0/5, Google Play 643개 리뷰 3.9/5입니다. App Store의 일부 공개 리뷰는 특히 iOS의 커스텀 모델 가져오기에서 충돌과 불안정한 오프라인 기능을 보고합니다. 현재 안정성은 확인하지 않았으므로 이용자 보고로 간주하세요. 개발사 약관상 환불이 없으므로 먼저 무료 버전을 사용해 보세요.',
           },
           {
             q: 'AI 컴패니언 앱 "Layla"는 Expedia가 인수한 AI 여행 플래너 "Layla"와 같은 회사입니까?',
@@ -4675,7 +4747,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Layla는 PocketPal AI나 Private LLM과 비교해 어떻습니까?',
-            a: 'Layla는 컴패니언/롤플레이에 중점을 두고 선택적으로 활성화 가능한 클라우드 모드를 제공하는 19.99달러의 유료 클로즈드 소스 앱으로, Android와 iOS 모두에서 사용 가능합니다. PocketPal AI는 무료이고 오픈소스이며 내장된 클라우드 채팅 기능이 전혀 없습니다. Private LLM은 4.99달러의 유료 클로즈드 소스, Apple 전용, 어시스턴트 스타일 앱으로 더 큰 엄선된 모델 라이브러리를 갖추고 있으며 App Store 개인정보 라벨에 따르면 클라우드 폴백이 없습니다. 두 모바일 플랫폼 모두에서 컴패니언/롤플레이의 깊이를 원한다면 Layla를, 무료이고 완전히 로컬이며 오픈소스인 옵션을 원한다면 PocketPal AI를, 세련되고 Apple 전용인 어시스턴트 경험을 원한다면 Private LLM을 선택하세요.',
+            a: 'Layla는 컴패니언/롤플레이에 중점을 두고 선택적으로 활성화 가능한 클라우드 모드를 제공하는 ₩50,000부터의 유료 클로즈드 소스 앱으로, Android와 iOS 모두에서 사용 가능합니다. PocketPal AI는 무료이고 오픈소스이며 내장된 클라우드 채팅 기능이 전혀 없습니다. Private LLM은 ₩7,700의 유료 클로즈드 소스, Apple 전용, 어시스턴트형 앱으로 더 큰 엄선된 모델 라이브러리를 갖추고 있으며 App Store 개인정보 라벨에 따르면 클라우드 폴백이 없습니다. 두 모바일 플랫폼 모두에서 컴패니언/롤플레이의 깊이를 원한다면 Layla를, 무료이고 완전히 로컬이며 오픈소스인 옵션을 원한다면 PocketPal AI를, 세련되고 Apple 전용인 어시스턴트 경험을 원한다면 Private LLM을 선택하세요.',
+          },
+          {
+            q: 'Layla 앱은 어떻게 작동하나요?',
+            a: '앱을 설치해 언어 모델(스토어 설명 기준 약 4 GB)을 내려받은 뒤 용도 모드와 캐릭터를 고르고 대화합니다. [개발사](https://www.layla-network.ai)에 따르면 모델을 받은 후에는 인터넷 없이 휴대폰에서 대화가 실행됩니다. 모델 다운로드와 Layla Cloud에는 인터넷이 필요합니다.',
           },
         ],
       },
@@ -4683,7 +4759,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: '결론',
         content:
-          'Layla는 모바일 로컬 AI 카테고리에서 진정으로 독특한 위치를 차지합니다: 페르소나, 그룹 채팅, 100개 이상의 음성, 로컬 이미지 생성 같은 컴패니언·롤플레이 기능을 강조하는데, 이는 PocketPal AI나 Private LLM 같은 더 단순한 채팅 앱들이 시도하지 않는 영역이며, 19.99달러라는 단일 가격으로 한 번의 구매만으로 Android와 iOS를 모두 커버합니다. 개인정보 측면의 실제 상황은 단순한 "완전 오프라인" 주장보다 더 미묘합니다: 개발사 자체의 방침은 모든 데이터 전송 전에 명시적인 경고가 있는, 기본적으로 로컬인 핵심을 설명하지만, 앱은 이용자가 활성화하면 익명화된 대화 데이터를 실제로 수집하는 선택적 Layla Cloud 모드도 함께 제공합니다 — 이는 내장된 클라우드 경로가 전혀 없는 앱과는 실질적으로 다른 설계입니다. 클로즈드 소스 클라이언트, 정확한 내용이 완전히 공개되지 않은 세 가지 앱 내 구매 등급, iOS에서의 오프라인 기능과 커스텀 모델 관련 신뢰성 문제에 대한 이용자 제보까지 더하면, Layla는 특별히 페르소나/롤플레이 기능 구성을 원하고 이러한 개인정보 절충을 받아들일 수 있는 독자에게 적합합니다. 이용 가능한 가장 강력한 로컬 전용 보장, 완전한 소스 코드 투명성, 또는 가장 낮은 비용을 원하는 독자는 대신 [PocketPal AI](/ko/power-local-llm/pocketpal-ai-review)부터 검토해야 합니다.',
+          'Layla는 모바일 로컬 AI 카테고리에서 진정으로 독특한 위치를 차지합니다: 페르소나, 그룹 채팅, 100개 이상의 음성, 로컬 이미지 생성 같은 컴패니언·롤플레이 기능을 강조하는데, 이는 PocketPal AI나 Private LLM 같은 더 단순한 채팅 앱들이 시도하지 않는 영역이며, ₩50,000부터이며 스토어별로 따로 구매합니다(Android 구매는 Google 계정, iPhone 구매는 Apple ID에 연결됩니다). 개인정보 측면의 실제 상황은 단순한 "완전 오프라인" 주장보다 더 미묘합니다: 개발사 자체의 방침은 모든 데이터 전송 전에 명시적인 경고가 있는, 기본적으로 로컬인 핵심을 설명하지만, 앱은 이용자가 활성화하면 익명화된 대화 데이터를 실제로 수집하는 선택적 Layla Cloud 모드도 함께 제공합니다 — 이는 내장된 클라우드 경로가 전혀 없는 앱과는 실질적으로 다른 설계입니다. 클로즈드 소스 클라이언트, 정확한 내용이 완전히 공개되지 않은 세 가지 앱 내 구매 등급, iOS에서의 오프라인 기능과 커스텀 모델 관련 신뢰성 문제에 대한 이용자 제보까지 더하면, Layla는 특별히 페르소나/롤플레이 기능 구성을 원하고 이러한 개인정보 절충을 받아들일 수 있는 독자에게 적합합니다. 이용 가능한 가장 강력한 로컬 전용 보장, 완전한 소스 코드 투명성, 또는 가장 낮은 비용을 원하는 독자는 대신 [PocketPal AI](/ko/power-local-llm/pocketpal-ai-review)부터 검토해야 합니다.',
       },
       sources: {
         id: 'sources',
@@ -4693,6 +4769,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Google Play의 Layla](https://play.google.com/store/apps/details?id=com.layla) — Android 제공 여부 및 가격.',
           '[Layla 공식 사이트](https://www.layla-network.ai) 및 [다운로드 페이지](https://www.layla-network.ai/download) — 제품 개요, 무료 APK, 구매 복원 안내, RAM 가이드.',
           '[Layla 개인정보 처리방침](https://blog.layla-network.ai/privacy) — 로컬 대 클라우드 데이터 처리, Layla Cloud의 범위, 데이터 수집 공개 사항.',
+          '[Layla 이용 약관](https://www.layla-network.ai/terms-and-conditions) — 환불 정책, Layla Cloud 공정 이용 규칙, 오락 목적이라는 고지.',
           '[App Store의 Layla(Cloud)](https://apps.apple.com/gb/app/layla-cloud/id6764344419) — 별도의 선택적 클라우드 모드 앱 페이지.',
           '[GitHub의 l3utterfly](https://github.com/l3utterfly) 및 [Hugging Face의 l3utterfly](https://huggingface.co/l3utterfly) — Layla 브랜드 모델 게시 및 관련 인프라 프로젝트([Layla-Server](https://github.com/l3utterfly/Layla-Server), [Layla SDK](https://github.com/l3utterfly/layla-sdk)).',
         ],
@@ -4702,7 +4779,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '관련 읽을거리',
         items: [
           '[PocketPal AI 리뷰](/ko/power-local-llm/pocketpal-ai-review) — 내장 클라우드 채팅 기능이 없는 무료, 완전 오픈소스, 완전 로컬 대안.',
-          '[Private LLM 리뷰](/ko/power-local-llm/private-llm-review) — 더 큰 엄선된 모델 라이브러리를 갖춘 4.99달러의 Apple 전용 어시스턴트 스타일 앱.',
+          '[Private LLM 리뷰](/ko/power-local-llm/private-llm-review) — 더 큰 엄선된 모델 라이브러리를 갖춘 ₩7,700의 Apple 전용 어시스턴트형 앱.',
           '[Enclave AI 리뷰](/ko/power-local-llm/enclave-ai-review) — 비교를 위한 또 다른 Apple 중심 온디바이스 AI 앱.',
           "[Backyard AI 리뷰: 로컬 AI 캐릭터 채팅과 롤플레이 (서비스 종료)](/ko/power-local-llm/backyard-ai-review-local-roleplay) — 서비스가 종료되었습니다. 리뷰에서 경위를 설명합니다.",
           '[2026년 Android 최고의 로컬 LLM 앱](/ko/power-local-llm/best-local-llm-apps-android-2026) — 비교를 위한 더 폭넓은 Android 앱 총정리.',

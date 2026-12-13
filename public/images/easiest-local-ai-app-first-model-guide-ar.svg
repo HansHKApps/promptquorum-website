@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 265" width="800" height="265">
+  <rect width="800" height="265" fill="#FFFFFF"/>
+  <text font-family="system-ui,-apple-system,sans-serif" fill="#1C1B1F" font-weight="700" text-anchor="middle" direction="rtl" font-size="20" x="400" y="28">أي نموذج أنزّل أولاً؟ حسب الذاكرة</text>
+  <text font-family="system-ui,-apple-system,sans-serif" fill="#49454F" font-weight="400" text-anchor="middle" direction="rtl" font-size="13" x="400" y="47">ابدأ بنموذج صغير ثم انتقل لأكبر عند الحاجة</text>
+  <text font-family="system-ui,-apple-system,sans-serif" fill="#79747E" font-weight="700" direction="rtl" font-size="12" x="772" y="70">الذاكرة المتاحة</text>
+  <text font-family="system-ui,-apple-system,sans-serif" fill="#79747E" font-weight="700" direction="rtl" font-size="12" x="622" y="70">أول نموذج</text>
+  <text font-family="system-ui,-apple-system,sans-serif" fill="#79747E" font-weight="700" direction="rtl" font-size="12" x="400" y="70">حجم التنزيل</text>
+  <text font-family="system-ui,-apple-system,sans-serif" fill="#79747E" font-weight="700" direction="rtl" font-size="12" x="268" y="70">ما يمكن توقعه</text>
+  <rect x="16" y="78" width="768" height="1.5" fill="#E8DEF8"/>
+  <rect x="16" y="80" width="768" height="36" fill="#F7F2FA" rx="2"/>
+  <rect x="636" y="84" width="142" height="28" fill="#6750A4" rx="4"/>
+  <text font-family="system-ui,-apple-system,sans-serif" fill="#FFFFFF" font-weight="700" direction="rtl" font-size="13" x="772" y="103">8 GB أو أقل</text>
+  <text font-family="system-ui,-apple-system,sans-serif" fill="#1C1B1F" font-weight="600" direction="rtl" font-size="12.5" x="622" y="103">Phi-4 Mini 3.8B أو Llama 3.2 3B</text>
+  <text font-family="system-ui,-apple-system,sans-serif" fill="#1C1B1F" font-weight="400" direction="rtl" font-size="13" x="400" y="103">نحو 2–2.5 GB</text>
+  <text font-family="system-ui,-apple-system,sans-serif" fill="#1C1B1F" font-weight="400" direction="rtl" font-size="13" x="268" y="103">أسئلة قصيرة ومسودات وملخصات</text>
+  <rect x="16" y="117" width="768" height="1" fill="#F1ECF6"/>
+  <text font-family="system-ui,-apple-system,sans-serif" fill="#1C1B1F" font-weight="700" direction="rtl" font-size="13" x="772" y="141">16 GB</text>
+  <text font-family="system-ui,-apple-system,sans-serif" fill="#1C1B1F" font-weight="600" direction="rtl" font-size="13" x="622" y="141">Qwen3 8B</text>
+  <text font-family="system-ui,-apple-system,sans-serif" fill="#1C1B1F" font-weight="400" direction="rtl" font-size="13" x="400" y="141">نحو 5 GB</text>
+  <text font-family="system-ui,-apple-system,sans-serif" fill="#1C1B1F" font-weight="400" direction="rtl" font-size="13" x="268" y="141">محادثة عامة وكتابة</text>
+  <rect x="16" y="155" width="768" height="1" fill="#F1ECF6"/>
+  <text font-family="system-ui,-apple-system,sans-serif" fill="#1C1B1F" font-weight="700" direction="rtl" font-size="13" x="772" y="179">16–32 GB</text>
+  <text font-family="system-ui,-apple-system,sans-serif" fill="#1C1B1F" font-weight="600" direction="rtl" font-size="13" x="622" y="179">Qwen3 14B أو gpt-oss 20B</text>
+  <text font-family="system-ui,-apple-system,sans-serif" fill="#1C1B1F" font-weight="400" direction="rtl" font-size="13" x="400" y="179">نحو 9–14 GB</text>
+  <text font-family="system-ui,-apple-system,sans-serif" fill="#1C1B1F" font-weight="400" direction="rtl" font-size="12.9" x="268" y="179">إجابات أفضل؛ بطيء دون GPU على الحاسوب</text>
+  <rect x="16" y="193" width="768" height="1" fill="#F1ECF6"/>
+  <text font-family="system-ui,-apple-system,sans-serif" fill="#1C1B1F" font-weight="700" direction="rtl" font-size="13" x="772" y="209.85">Mac بذاكرة 32 GB+</text>
+  <text font-family="system-ui,-apple-system,sans-serif" fill="#1C1B1F" font-weight="700" direction="rtl" font-size="13" x="772" y="224.15">أو 24 GB VRAM</text>
+  <text font-family="system-ui,-apple-system,sans-serif" fill="#1C1B1F" font-weight="600" direction="rtl" font-size="13" x="622" y="217">Qwen3.8 27B</text>
+  <text font-family="system-ui,-apple-system,sans-serif" fill="#1C1B1F" font-weight="400" direction="rtl" font-size="13" x="400" y="217">نحو 18 GB</text>
+  <text font-family="system-ui,-apple-system,sans-serif" fill="#1C1B1F" font-weight="400" direction="rtl" font-size="13" x="268" y="217">نموذج أكبر للبرمجة والاستدلال</text>
+  <rect x="16" y="234" width="768" height="1.5" fill="#E8DEF8"/>
+  <text font-family="system-ui,-apple-system,sans-serif" fill="#79747E" font-weight="400" text-anchor="middle" direction="rtl" font-size="11" x="400" y="252">البنفسجي = خيار أول صغير · الأحجام من مكتبة Ollama · promptquorum.com</text>
+</svg>

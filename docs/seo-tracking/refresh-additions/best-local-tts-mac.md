@@ -1,0 +1,301 @@
+
+## 2026-12-13 (vs origin/main)
+- Most "best local TTS" roundups treat every Mac the same, but Apple Silicon changes which engine actually makes sense. [Piper](/power-local-llm/piper-tts-review) runs entirely on CPU and never touches the GPU at all — on an Apple Silicon Mac or an Intel one, it performs about the same. [Kokoro-82M](h
+- Use Kokoro-82M (via the community mlx-audio project) if you want a local TTS engine that runs through Apple Silicon\'s Metal GPU using Apple\'s own MLX framework — it is small (82 million parameters), Apache-2.0 licensed, and available in quantized variants for lower memory use. Use Piper if you wan
+- XTTS v2: non-commercial CPML license, voice cloning from ~6 seconds of audio, but Metal (MPS) support has a documented GitHub hang report — plan on CPU-only on Mac.
+- **Best for simplicity and Intel compatibility:** [Piper](/power-local-llm/piper-tts-review) — CPU-only by design, so the install is the same whether you are on an M-series chip or an older Intel Mac.
+- **Kokoro is the only engine in this comparison with a genuine, purpose-built Apple Silicon GPU path; the rest are CPU-only by design or because of GPU support problems.** The table below scores each engine on the four factors that actually decide Mac fitness: whether it uses Apple Silicon accelerati
+- Comparable to larger models (model card)
+- ~60–115 MB per voice file
+- **Only Kokoro has a real, purpose-built path to Apple Silicon\'s Metal GPU; Piper skips the GPU entirely by design, and XTTS v2 and Bark both have unreliable or partial GPU support on Mac.** This is the single biggest factor separating these engines on Apple Silicon, and it is easy to assume "runs o
+- **Kokoro-82M runs through Apple\'s own [MLX](https://github.com/ml-explore/mlx) framework via the community project [mlx-audio](https://github.com/Blaizzy/mlx-audio), which requires Apple Silicon and Python 3.11 or newer.** MLX is Apple\'s open-source machine learning framework, built from the groun
+- **XTTS v2\'s Apple Silicon Metal (MPS) support is not dependable.** An issue on the [coqui-ai/TTS GitHub repository](https://github.com/coqui-ai/TTS/issues/3649), titled "Unable to use xtts_v2 with mps device on Apple Silicon," documents that attempting to run XTTS v2 on the MPS device hangs rather 
+- **Bark has experimental Apple Silicon MPS support, gated behind an environment variable.** Setting `SUNO_ENABLE_MPS=True` enables Metal acceleration, per discussion on the [suno-ai/bark GitHub repository](https://github.com/suno-ai/bark), but some PyTorch operators Bark depends on were not implement
+- mlx-audio requires an Apple Silicon Mac (M-series chip) and Python 3.11 or newer; MLX does not run on Intel Macs at all, so this path is Apple-Silicon-only.
+- Run `pip install mlx-audio misaki` in a Python virtual environment. This pulls in MLX itself alongside the audio pipeline; misaki handles Kokoro\'s text processing.
+- The package ships a CLI entry point that downloads the Kokoro-82M weights on first use and synthesizes speech from a text string, for example `mlx_audio.tts.generate --model mlx-community/Kokoro-82M-bf16 --voice af_heart --text "Hello"`. Check the current README, since CLI flags can change between r
+- What Can You Use on a Mac Without MLX?
+- **You do not need MLX to get local speech on a Mac: macOS has built-in system voices, and Kokoro also runs through ONNX Runtime or PyTorch.** These routes matter on Intel Macs and for readers who do not want an Apple-Silicon-only setup.
+- **Built-in macOS voices:** pick or download a voice under System Settings > Accessibility > Read & Speak ([Apple Support](https://support.apple.com/guide/mac-help/mchlp2290/mac)), or save speech from Terminal with `say -o speech.aiff "Hello"`. No model or Python install is needed.
+- **Kokoro on ONNX Runtime:** the community project [kokoro-onnx](https://github.com/thewh1teagle/kokoro-onnx) (MIT) runs Kokoro without MLX or PyTorch. It is a Python package.
+- **More on the MLX route:** see PromptQuorum\'s [mlx-audio review](/power-local-llm/mlx-audio-review).
+- **Piper is unaffected by the Intel/Apple Silicon distinction.** It is CPU-only by design on every platform, so an Intel Mac performs comparably to an Apple Silicon Mac for Piper specifically, hardware generation aside. Recent ONNX Runtime releases ship no Intel Mac builds, so pip installs an older o
+- **Kokoro still runs on an Intel Mac through its official PyTorch weights, just without the MLX acceleration path.** You lose the Apple Silicon-specific Metal route via mlx-audio, but the model itself (82M parameters) is small enough to run acceptably on CPU. PyTorch\'s last Intel Mac builds are in t
+- ❌ **Need guaranteed active maintenance.** Bark\'s public GitHub repository has shown no commits since April 5, 2024; if ongoing fixes and updates matter for your project, Piper (published by the Open Home Foundation with recent releases, although its README says it is looking for maintainers) or Kok
+- It runs, but CPU-only. XTTS v2\'s Metal (MPS) device support has a documented bug report on the coqui-ai/TTS GitHub repository (issue #3649), where attempting MPS device use hangs rather than completing. The issue was closed in 2024 after going stale, without a documented fix. Coqui\'s project does 
+- Partially, and experimentally. Setting the SUNO_ENABLE_MPS=True environment variable enables Metal GPU acceleration for Bark, but some PyTorch operators it depends on have not been implemented for MPS, so some processing steps still fall back to CPU. The variable is not described in Bark\'s README, 
+- Does macOS have free text-to-speech built in?
+- Yes. macOS includes system voices that you can change or download under System Settings > Accessibility > Read & Speak, and the `say` command in Terminal can write speech to an audio file with `-o`. They need no model download through Python. Use one of the engines in this guide when you want a spec
+- How do you run Kokoro\'s PyTorch package on the Mac GPU?
+- The official Kokoro README says Apple Silicon users can set `PYTORCH_ENABLE_MPS_FALLBACK=1` before running their script to enable GPU acceleration; operations MPS does not support then fall back to the CPU. The package also needs espeak-ng, which you can install with Homebrew.
+- Which local TTS setup suits audiobook production on Apple Silicon?
+- For narration in a preset voice, start with Kokoro through mlx-audio. For cloning, XTTS v2 is non-commercial and should be planned as CPU-only on a Mac; mlx-audio also lists other cloning models such as Qwen3-TTS (Apache-2.0). PromptQuorum has not tested them for audiobook production, so render one 
+- Which engine here does speech-to-text on a Mac?
+- None. All four convert text into speech. For the other direction, see PromptQuorum\'s [local speech-to-text comparison](/power-local-llm/local-whisper-stt-comparison).
+- [coqui-ai/TTS GitHub issue #3649](https://github.com/coqui-ai/TTS/issues/3649) — "Unable to use xtts_v2 with mps device on Apple Silicon," documenting the MPS hang.
+- [Kokoro README on GitHub](https://github.com/hexgrad/kokoro) — the MPS fallback setting for Apple Silicon.
+- [kokoro-onnx on GitHub](https://github.com/thewh1teagle/kokoro-onnx) — community ONNX Runtime route for Kokoro.
+- [Apple Support: change the voice your Mac uses to speak text](https://support.apple.com/guide/mac-help/mchlp2290/mac) — built-in system voices.
+- Die meisten „beste lokale TTS"-Übersichten behandeln jeden Mac gleich, doch Apple Silicon verändert, welche Engine tatsächlich sinnvoll ist. [Piper](/de/power-local-llm/piper-tts-review) läuft vollständig auf der CPU und nutzt die GPU überhaupt nicht — auf einem Apple-Silicon-Mac oder einem Intel-Ma
+- Nutzen Sie Kokoro-82M (über das Community-Projekt mlx-audio), wenn Sie eine lokale TTS-Engine wollen, die über die Metal-GPU von Apple Silicon läuft, mit Apples eigenem MLX-Framework — sie ist klein (82 Millionen Parameter), Apache-2.0-lizenziert und in quantisierten Varianten für geringeren Speiche
+- XTTS v2: nicht-kommerzielle CPML-Lizenz, Voice-Cloning aus ~6 Sekunden Audio, doch die Metal-(MPS)-Unterstützung ist in einem GitHub-Bericht als hängend dokumentiert — auf dem Mac nur CPU einplanen.
+- **Am besten für Einfachheit und Intel-Kompatibilität:** [Piper](/de/power-local-llm/piper-tts-review) — von Grund auf nur CPU, sodass die Installation gleich ist, egal ob auf einem M-Series-Chip oder einem älteren Intel-Mac.
+- **Kokoro ist die einzige Engine in diesem Vergleich mit einem echten, speziell gebauten Apple-Silicon-GPU-Pfad; die übrigen sind von Grund auf oder wegen Problemen mit der GPU-Unterstützung auf die CPU angewiesen.** Die Tabelle unten bewertet jede Engine anhand der vier Faktoren, die die Mac-Eignung
+- Mit größeren Modellen vergleichbar (Model-Card)
+- ~60–115 MB pro Stimmdatei
+- **Nur Kokoro hat einen echten, speziell gebauten Pfad zur Metal-GPU von Apple Silicon; Piper überspringt die GPU von Grund auf, und sowohl XTTS v2 als auch Bark haben auf dem Mac unzuverlässige oder nur teilweise GPU-Unterstützung.** Dies ist der einzelne größte Unterschied zwischen diesen Engines a
+- **Kokoro-82M läuft über Apples eigenes [MLX](https://github.com/ml-explore/mlx)-Framework via das Community-Projekt [mlx-audio](https://github.com/Blaizzy/mlx-audio), das Apple Silicon und Python 3.11 oder neuer erfordert.** MLX ist Apples Open-Source-Machine-Learning-Framework, von Grund auf für Me
+- **Die Apple-Silicon-Metal-(MPS)-Unterstützung von XTTS v2 ist nicht verlässlich.** Ein Issue im [coqui-ai/TTS-GitHub-Repository](https://github.com/coqui-ai/TTS/issues/3649), betitelt „Unable to use xtts_v2 with mps device on Apple Silicon", dokumentiert, dass der Versuch, XTTS v2 auf dem MPS-Gerät 
+- **Bark hat experimentelle Apple-Silicon-MPS-Unterstützung, geschützt hinter einer Umgebungsvariable.** Das Setzen von `SUNO_ENABLE_MPS=True` aktiviert Metal-Beschleunigung, laut Diskussion im [suno-ai/bark-GitHub-Repository](https://github.com/suno-ai/bark), doch einige PyTorch-Operatoren, von denen
+- mlx-audio erfordert einen Apple-Silicon-Mac (M-Series-Chip) und Python 3.11 oder neuer; MLX läuft auf Intel-Macs überhaupt nicht, dieser Pfad ist also nur für Apple Silicon.
+- Führen Sie `pip install mlx-audio misaki` in einer Python-Virtual-Environment aus. Das installiert MLX selbst zusammen mit der Audio-Pipeline; misaki übernimmt die Textverarbeitung für Kokoro.
+- Das Paket liefert einen CLI-Einstiegspunkt, der beim ersten Gebrauch die Kokoro-82M-Gewichte herunterlädt und aus einer Textzeichenkette Sprache aus einer Textzeichenkette erzeugt, zum Beispiel `mlx_audio.tts.generate --model mlx-community/Kokoro-82M-bf16 --voice af_heart --text "Hello"`. Prüfen Sie
+- Was können Sie auf dem Mac ohne MLX nutzen?
+- **Für lokale Sprachausgabe auf dem Mac brauchen Sie kein MLX: macOS hat eingebaute Systemstimmen, und Kokoro läuft auch über ONNX Runtime oder PyTorch.** Diese Wege sind für Intel-Macs wichtig und für alle, die kein reines Apple-Silicon-Setup möchten.
+- **Eingebaute macOS-Stimmen:** Wählen oder laden Sie eine Stimme in den Systemeinstellungen unter „Bedienungshilfen“ ([Apple Support](https://support.apple.com/de-de/guide/mac-help/mchlp2290/mac)), oder speichern Sie Sprache im Terminal mit `say -o speech.aiff "Hallo"`. Dafür ist weder ein Modell noc
+- **Kokoro auf ONNX Runtime:** Das Community-Projekt [kokoro-onnx](https://github.com/thewh1teagle/kokoro-onnx) (MIT) führt Kokoro ohne MLX oder PyTorch aus. Es ist ein Python-Paket.
+- **Mehr zum MLX-Weg:** PromptQuorums [mlx-audio-Test](/de/power-local-llm/mlx-audio-review).
+- **Piper ist von der Intel/Apple-Silicon-Unterscheidung unberührt.** Es ist auf jeder Plattform von Grund auf nur CPU, sodass ein Intel-Mac speziell für Piper vergleichbar mit einem Apple-Silicon-Mac abschneidet, Hardware-Generation ausgeklammert. Neuere ONNX-Runtime-Releases liefern keine Intel-Mac-
+- **Kokoro läuft auf einem Intel-Mac weiterhin über seine offiziellen PyTorch-Gewichte, nur ohne den MLX-Beschleunigungspfad.** Sie verlieren den Apple-Silicon-spezifischen Metal-Weg via mlx-audio, doch das Modell selbst (82M Parameter) ist klein genug, um auf der CPU akzeptabel zu laufen. Die letzten
+- ❌ **Benötigen garantierte aktive Pflege.** Barks öffentliches GitHub-Repository zeigt seit dem 5. April 2024 keine Commits mehr; wenn laufende Fixes und Updates für Ihr Projekt wichtig sind, sind Piper (von der Open Home Foundation veröffentlicht, mit aktuellen Releases, wobei das README nach Mainta
+- Es läuft, aber nur mit CPU. Die Metal-(MPS)-Geräteunterstützung von XTTS v2 ist durch einen Fehlerbericht im coqui-ai/TTS-GitHub-Repository (Issue #3649) dokumentiert, bei dem der Versuch, das MPS-Gerät zu nutzen, hängen bleibt, statt abzuschließen. Das Issue wurde 2024 als veraltet und ohne dokumen
+- Teilweise und experimentell. Das Setzen der Umgebungsvariable SUNO_ENABLE_MPS=True aktiviert Metal-GPU-Beschleunigung für Bark, doch einige PyTorch-Operatoren, von denen es abhängt, wurden nicht für MPS implementiert, sodass einige Verarbeitungsschritte weiterhin auf die CPU zurückfallen. Das README
+- Hat macOS eine kostenlose Sprachausgabe eingebaut?
+- Ja. macOS bringt Systemstimmen mit, die Sie in den Systemeinstellungen unter „Bedienungshilfen“ ändern oder laden können, und der Befehl `say` im Terminal schreibt Sprache mit `-o` in eine Audiodatei. Dafür ist kein Modell-Download über Python nötig. Die Engines in diesem Leitfaden lohnen sich, wenn
+- Wie nutzt das PyTorch-Paket von Kokoro die Mac-GPU?
+- Laut dem offiziellen Kokoro-README können Apple-Silicon-Nutzer vor dem Start ihres Skripts `PYTORCH_ENABLE_MPS_FALLBACK=1` setzen, um die GPU-Beschleunigung zu aktivieren; von MPS nicht unterstützte Operationen laufen dann auf der CPU. Zusätzlich braucht das Paket espeak-ng, das Sie mit Homebrew ins
+- Welches lokale TTS-Setup eignet sich für Hörbücher auf Apple Silicon?
+- Für Vorlesen mit einer voreingestellten Stimme beginnen Sie mit Kokoro über mlx-audio. Für Voice-Cloning ist XTTS v2 nicht-kommerziell und auf dem Mac als reiner CPU-Betrieb einzuplanen; mlx-audio führt auch andere Cloning-Modelle wie Qwen3-TTS (Apache-2.0). PromptQuorum hat diese nicht für Hörbuchp
+- Welche Engine hier kann auf dem Mac Sprache in Text umwandeln?
+- Keine. Alle vier wandeln Text in Sprache um. Für die Gegenrichtung siehe PromptQuorums [Vergleich lokaler Speech-to-Text-Tools](/de/power-local-llm/local-whisper-stt-comparison).
+- [coqui-ai/TTS-GitHub-Issue #3649](https://github.com/coqui-ai/TTS/issues/3649) — „Unable to use xtts_v2 with mps device on Apple Silicon", dokumentiert das MPS-Hängen.
+- [Kokoro-README auf GitHub](https://github.com/hexgrad/kokoro) — die MPS-Fallback-Einstellung für Apple Silicon.
+- [kokoro-onnx auf GitHub](https://github.com/thewh1teagle/kokoro-onnx) — Community-Weg für Kokoro über ONNX Runtime.
+- [Apple Support: Systemstimme auf dem Mac ändern](https://support.apple.com/de-de/guide/mac-help/mchlp2290/mac) — eingebaute Stimmen.
+- [Apple-Silicon-Leitfaden für lokale LLMs](/de/local-llms/apple-silicon-local-llm-guide-2026) — Speicherstufen, Metal-GPU-Beschleunigung und Mac-Auswahl für lokale KI über TTS hinaus.
+- [MLX vs. Ollama vs. llama.cpp auf Mac](/de/local-llms/mlx-vs-ollama-vs-llama-cpp-mac) — dasselbe MLX-Framework, das dieser Leitfaden für Kokoro behandelt, erklärt für lokale Sprachmodelle.
+- La plupart des comparatifs « meilleur TTS local » traitent tous les Mac de la même façon, mais Apple Silicon change quel moteur a réellement du sens. [Piper](/fr/power-local-llm/piper-tts-review) tourne entièrement sur le CPU et ne touche jamais le GPU — sur un Mac Apple Silicon ou Intel, il se comp
+- Utilisez Kokoro-82M (via le projet communautaire mlx-audio) si vous voulez un moteur TTS local qui tourne via le GPU Metal d\'Apple Silicon en utilisant le framework MLX d\'Apple — il est petit (82 millions de paramètres), sous licence Apache-2.0, et disponible en variantes quantifiées pour réduire 
+- XTTS v2 : licence CPML non commerciale, clonage vocal à partir de ~6 secondes d\'audio, mais le support Metal (MPS) fait l\'objet d\'un rapport de blocage sur GitHub — CPU uniquement sur Mac.
+- **Meilleur choix pour la simplicité et la compatibilité Intel :** [Piper](/fr/power-local-llm/piper-tts-review) — CPU uniquement par conception, donc l\'installation est la même, que ce soit sur une puce M-series ou un ancien Mac Intel.
+- Comparable à de plus grands modèles (fiche)
+- ~60–115 Mo par fichier de voix
+- **Kokoro-82M tourne via le framework [MLX](https://github.com/ml-explore/mlx) d\'Apple grâce au projet communautaire [mlx-audio](https://github.com/Blaizzy/mlx-audio), qui nécessite Apple Silicon et Python 3.11 ou plus récent.** MLX est le framework de machine learning open source d\'Apple, construi
+- **Le support Apple Silicon Metal (MPS) de XTTS v2 ne fonctionne actuellement pas.** Une issue du [dépôt GitHub coqui-ai/TTS](https://github.com/coqui-ai/TTS/issues/3649), intitulée « Unable to use xtts_v2 with mps device on Apple Silicon », documente que tenter d\'exécuter XTTS v2 sur le périphériqu
+- **Bark dispose d\'un support Apple Silicon MPS expérimental, protégé par une variable d\'environnement.** Définir `SUNO_ENABLE_MPS=True` active l\'accélération Metal, selon les discussions sur le [dépôt GitHub suno-ai/bark](https://github.com/suno-ai/bark), mais certains opérateurs PyTorch dont Bark
+- mlx-audio nécessite un Mac Apple Silicon (puce M-series) et Python 3.11 ou plus récent ; MLX ne tourne pas du tout sur Mac Intel, ce chemin est donc réservé à Apple Silicon.
+- Exécutez `pip install mlx-audio misaki` dans un environnement virtuel Python. Cela entraîne MLX lui-même avec le pipeline audio.
+- Que pouvez-vous utiliser sur Mac sans MLX ?
+- **MLX n\'est pas nécessaire pour une synthèse vocale locale sur Mac : macOS intègre des voix système, et Kokoro tourne aussi via ONNX Runtime ou PyTorch.** Ces voies comptent sur les Mac Intel et pour qui ne veut pas d\'une installation réservée à Apple Silicon.
+- **Voix intégrées à macOS :** choisissez ou téléchargez une voix dans Réglages Système > Accessibilité > Lire et énoncer ([Assistance Apple](https://support.apple.com/fr-fr/guide/mac-help/mchlp2290/mac)), ou enregistrez la voix depuis le Terminal avec `say -o speech.aiff "Bonjour"`. Aucun modèle ni P
+- **Kokoro sur ONNX Runtime :** le projet communautaire [kokoro-onnx](https://github.com/thewh1teagle/kokoro-onnx) (MIT) exécute Kokoro sans MLX ni PyTorch. C\'est un paquet Python.
+- **Plus sur la voie MLX :** le [test de mlx-audio](/fr/power-local-llm/mlx-audio-review) de PromptQuorum.
+- ❌ **Besoin d\'une maintenance active garantie.** Le dépôt GitHub public de Bark n\'affiche aucun commit depuis le 5 avril 2024 ; si les correctifs et mises à jour continus comptent pour votre projet, Piper (publié par l\'Open Home Foundation avec des versions récentes, même si son README cherche des
+- Oui, via le projet communautaire mlx-audio, qui exécute Kokoro-82M via le framework MLX d\'Apple — construit spécifiquement pour Metal sur l\'architecture à mémoire unifiée d\'Apple Silicon. Les poids officiels de Kokoro-82M par hexgrad sont un modèle PyTorch ; le chemin MLX est un portage communaut
+- Il fonctionne, mais uniquement sur CPU. Le support du périphérique Metal (MPS) de XTTS v2 fait l\'objet d\'un rapport de bug documenté sur le dépôt GitHub coqui-ai/TTS (issue #3649), où tenter d\'utiliser le périphérique MPS bloque au lieu de se terminer. L\'issue a été close en 2024 pour inactivité
+- Partiellement, et expérimentalement. Définir la variable d\'environnement SUNO_ENABLE_MPS=True active l\'accélération GPU Metal pour Bark, mais certains opérateurs PyTorch dont il dépend n\'ont pas été implémentés pour MPS, donc certaines étapes de traitement continuent de retomber sur CPU. La varia
+- macOS intègre-t-il une synthèse vocale gratuite ?
+- Oui. macOS fournit des voix système, modifiables ou téléchargeables dans Réglages Système > Accessibilité > Lire et énoncer, et la commande `say` du Terminal peut écrire la parole dans un fichier audio avec `-o`. Aucun modèle n\'est à télécharger via Python. Les moteurs de ce guide servent quand vou
+- Comment utiliser le GPU du Mac avec le paquet PyTorch de Kokoro ?
+- Selon le README officiel de Kokoro, sur Apple Silicon, définissez `PYTORCH_ENABLE_MPS_FALLBACK=1` avant de lancer votre script pour activer l\'accélération GPU ; les opérations non prises en charge par MPS repassent sur le CPU. Le paquet nécessite aussi espeak-ng, installable avec Homebrew.
+- Quelle installation TTS locale convient aux livres audio sur Apple Silicon ?
+- Pour une narration avec une voix prédéfinie, commencez par Kokoro via mlx-audio. Pour le clonage, XTTS v2 est non commercial et doit être prévu sur CPU sur un Mac ; mlx-audio liste aussi d\'autres modèles de clonage comme Qwen3-TTS (Apache-2.0). PromptQuorum ne les a pas testés pour les livres audio
+- Quel moteur présenté ici fait la transcription vocale sur Mac ?
+- Aucun. Les quatre transforment du texte en parole. Pour l\'inverse, voyez le [comparatif de transcription locale](/fr/power-local-llm/local-whisper-stt-comparison) de PromptQuorum.
+- [Issue GitHub coqui-ai/TTS #3649](https://github.com/coqui-ai/TTS/issues/3649) — « Unable to use xtts_v2 with mps device on Apple Silicon », documentant le blocage MPS.
+- [README de Kokoro sur GitHub](https://github.com/hexgrad/kokoro) — le réglage de repli MPS pour Apple Silicon.
+- [kokoro-onnx sur GitHub](https://github.com/thewh1teagle/kokoro-onnx) — voie communautaire ONNX Runtime pour Kokoro.
+- [Assistance Apple : changer la voix de votre Mac](https://support.apple.com/fr-fr/guide/mac-help/mchlp2290/mac) — voix intégrées.
+- [Guide LLM local Apple Silicon](/fr/local-llms/apple-silicon-local-llm-guide-2026) — niveaux de mémoire, accélération GPU Metal et choix de Mac pour l\'IA locale au-delà du TTS.
+- [MLX vs. Ollama vs. llama.cpp sur Mac](/fr/local-llms/mlx-vs-ollama-vs-llama-cpp-mac) — le même framework MLX couvert ici pour Kokoro, expliqué pour les modèles de langage locaux.
+- La mayoría de las comparativas de "mejor TTS local" tratan todos los Mac igual, pero Apple Silicon cambia qué motor tiene realmente sentido. [Piper](/es/power-local-llm/piper-tts-review) corre completamente en la CPU y nunca toca la GPU — en un Mac Apple Silicon o uno Intel, rinde más o menos igual.
+- Usa Kokoro-82M (vía el proyecto comunitario mlx-audio) si quieres un motor TTS local que corra en la GPU Metal de Apple Silicon usando el framework MLX propio de Apple — es pequeño (82 millones de parámetros), con licencia Apache-2.0, y disponible en variantes cuantizadas para menor uso de memoria. 
+- XTTS v2: licencia CPML no comercial, clonación de voz a partir de ~6 segundos de audio, pero el soporte Metal (MPS) tiene un reporte de bloqueo en GitHub — corre solo con CPU en Mac.
+- **Mejor opción para simplicidad y compatibilidad con Intel:** [Piper](/es/power-local-llm/piper-tts-review) — solo-CPU por diseño, así que la instalación es la misma tanto en un chip serie M como en un Mac Intel antiguo.
+- Comparable a modelos más grandes (ficha)
+- ~60–115 MB por archivo de voz
+- **Kokoro-82M corre a través del framework [MLX](https://github.com/ml-explore/mlx) propio de Apple mediante el proyecto comunitario [mlx-audio](https://github.com/Blaizzy/mlx-audio), que requiere Apple Silicon y Python 3.11 o superior.** MLX es el framework de machine learning open source de Apple, 
+- **El soporte de Metal (MPS) de XTTS v2 en Apple Silicon actualmente no funciona.** Un issue del [repositorio de GitHub coqui-ai/TTS](https://github.com/coqui-ai/TTS/issues/3649), titulado "Unable to use xtts_v2 with mps device on Apple Silicon", documenta que intentar correr XTTS v2 en el dispositiv
+- **Bark tiene soporte experimental de Apple Silicon MPS, protegido detrás de una variable de entorno.** Establecer `SUNO_ENABLE_MPS=True` activa la aceleración Metal, según la discusión en el [repositorio de GitHub suno-ai/bark](https://github.com/suno-ai/bark), pero algunos operadores de PyTorch de 
+- mlx-audio requiere un Mac Apple Silicon (chip serie M) y Python 3.11 o superior; MLX no corre en absoluto en Mac Intel, así que esta ruta es exclusiva de Apple Silicon.
+- Ejecuta `pip install mlx-audio misaki` en un entorno virtual de Python. Esto trae MLX en sí junto con el pipeline de audio.
+- ¿Qué puedes usar en un Mac sin MLX?
+- **No necesitas MLX para tener voz local en un Mac: macOS incluye voces del sistema y Kokoro también funciona con ONNX Runtime o PyTorch.** Estas vías importan en Mac Intel y para quien no quiere una instalación exclusiva de Apple Silicon.
+- **Voces integradas de macOS:** elige o descarga una voz en Ajustes del Sistema > Accesibilidad > Lectura y voz ([Soporte de Apple](https://support.apple.com/es-es/guide/mac-help/mchlp2290/mac)), o guarda el habla desde Terminal con `say -o speech.aiff "Hola"`. No hace falta ningún modelo ni Python.
+- **Kokoro sobre ONNX Runtime:** el proyecto comunitario [kokoro-onnx](https://github.com/thewh1teagle/kokoro-onnx) (MIT) ejecuta Kokoro sin MLX ni PyTorch. Es un paquete de Python.
+- **Más sobre la vía MLX:** la [reseña de mlx-audio](/es/power-local-llm/mlx-audio-review) de PromptQuorum.
+- ❌ **Necesitas mantenimiento activo garantizado.** El repositorio público de GitHub de Bark no muestra commits desde el 5 de abril de 2024; si las correcciones y actualizaciones continuas importan para tu proyecto, Piper (publicado por Open Home Foundation con versiones recientes, aunque su README bu
+- Sí, a través del proyecto comunitario mlx-audio, que ejecuta Kokoro-82M vía el framework MLX propio de Apple — construido específicamente para Metal sobre la arquitectura de memoria unificada de Apple Silicon. Los pesos oficiales de Kokoro-82M de hexgrad son un modelo PyTorch; la ruta MLX es un port
+- Funciona, pero solo con CPU. El soporte del dispositivo Metal (MPS) de XTTS v2 tiene un reporte de error documentado en el repositorio de GitHub coqui-ai/TTS (issue #3649), donde intentar usar el dispositivo MPS se cuelga en lugar de completarse. El issue se cerró en 2024 por inactividad, sin una so
+- Parcialmente, y de forma experimental. Establecer la variable de entorno SUNO_ENABLE_MPS=True activa la aceleración por GPU Metal para Bark, pero algunos operadores de PyTorch de los que depende no se han implementado para MPS, así que algunos pasos de procesamiento aún recaen en la CPU. El README d
+- ¿Trae macOS texto a voz gratis integrado?
+- Sí. macOS incluye voces del sistema que puedes cambiar o descargar en Ajustes del Sistema > Accesibilidad > Lectura y voz, y el comando `say` de Terminal puede escribir el habla en un archivo de audio con `-o`. No requiere descargar modelos con Python. Usa los motores de esta guía cuando quieras un 
+- ¿Cómo usar la GPU del Mac con el paquete PyTorch de Kokoro?
+- Según el README oficial de Kokoro, en Apple Silicon puedes definir `PYTORCH_ENABLE_MPS_FALLBACK=1` antes de ejecutar tu script para activar la aceleración por GPU; las operaciones que MPS no admite pasan a la CPU. El paquete también necesita espeak-ng, instalable con Homebrew.
+- ¿Qué configuración de TTS local sirve para audiolibros en Apple Silicon?
+- Para narrar con una voz predefinida, empieza con Kokoro mediante mlx-audio. Para clonar, XTTS v2 es no comercial y en un Mac conviene preverlo en CPU; mlx-audio también lista otros modelos de clonación como Qwen3-TTS (Apache-2.0). PromptQuorum no los ha probado para audiolibros: genera primero un ca
+- ¿Qué motor de esta guía hace voz a texto en un Mac?
+- Ninguno. Los cuatro convierten texto en voz. Para lo contrario, consulta la [comparativa de transcripción local](/es/power-local-llm/local-whisper-stt-comparison) de PromptQuorum.
+- [Issue de GitHub coqui-ai/TTS #3649](https://github.com/coqui-ai/TTS/issues/3649) — "Unable to use xtts_v2 with mps device on Apple Silicon", que documenta el bloqueo de MPS.
+- [README de Kokoro en GitHub](https://github.com/hexgrad/kokoro) — el ajuste de respaldo MPS para Apple Silicon.
+- [kokoro-onnx en GitHub](https://github.com/thewh1teagle/kokoro-onnx) — vía comunitaria ONNX Runtime para Kokoro.
+- [Soporte de Apple: cambiar la voz del Mac](https://support.apple.com/es-es/guide/mac-help/mchlp2290/mac) — voces integradas.
+- [Guía de LLM local para Apple Silicon](/es/local-llms/apple-silicon-local-llm-guide-2026) — niveles de memoria, aceleración de GPU Metal y elección de Mac para IA local más allá del TTS.
+- [MLX vs. Ollama vs. llama.cpp en Mac](/es/local-llms/mlx-vs-ollama-vs-llama-cpp-mac) — el mismo framework MLX cubierto aquí para Kokoro, explicado para modelos de lenguaje locales.
+- A maioria dos comparativos de "melhor TTS local" trata todo Mac da mesma forma, mas o Apple Silicon muda qual mecanismo realmente faz sentido. O [Piper](/pt/power-local-llm/piper-tts-review) roda inteiramente na CPU e nunca toca na GPU — em um Mac Apple Silicon ou em um Intel, o desempenho é parecid
+- Use o Kokoro-82M (via o projeto comunitário mlx-audio) se você quer um mecanismo de TTS local que roda na GPU Metal do Apple Silicon usando o framework MLX da própria Apple — ele é pequeno (82 milhões de parâmetros), licenciado sob Apache-2.0, e disponível em variantes quantizadas para menor uso de 
+- XTTS v2: licença CPML não comercial, clonagem de voz a partir de ~6 segundos de áudio, mas o suporte Metal (MPS) tem um relato de travamento no GitHub — roda somente com CPU no Mac.
+- **Melhor opção para simplicidade e compatibilidade com Intel:** [Piper](/pt/power-local-llm/piper-tts-review) — somente-CPU por design, então a instalação é a mesma, seja em um chip série M ou em um Mac Intel mais antigo.
+- Comparável a modelos maiores (model card)
+- ~60–115 MB por arquivo de voz
+- **O Kokoro-82M roda através do framework [MLX](https://github.com/ml-explore/mlx) da própria Apple, via o projeto comunitário [mlx-audio](https://github.com/Blaizzy/mlx-audio), que exige Apple Silicon e Python 3.11 ou mais recente.** O MLX é o framework de machine learning de código aberto da Apple,
+- **O suporte Apple Silicon Metal (MPS) do XTTS v2 atualmente não funciona.** Uma issue no [repositório coqui-ai/TTS no GitHub](https://github.com/coqui-ai/TTS/issues/3649), intitulada "Unable to use xtts_v2 with mps device on Apple Silicon", documenta que tentar rodar o XTTS v2 no dispositivo MPS tra
+- **O Bark tem suporte Apple Silicon MPS experimental, protegido por uma variável de ambiente.** Definir `SUNO_ENABLE_MPS=True` ativa a aceleração Metal, segundo discussões no [repositório suno-ai/bark no GitHub](https://github.com/suno-ai/bark), mas alguns operadores do PyTorch dos quais o Bark depen
+- O mlx-audio exige um Mac Apple Silicon (chip série M) e Python 3.11 ou mais recente; o MLX não roda em Macs Intel de forma alguma, então esse caminho é exclusivo do Apple Silicon.
+- Execute `pip install mlx-audio misaki` em um ambiente virtual Python. Isso traz o próprio MLX junto com o pipeline de áudio.
+- O que usar no Mac sem MLX?
+- **Você não precisa de MLX para ter voz local no Mac: o macOS tem vozes de sistema integradas, e o Kokoro também roda com ONNX Runtime ou PyTorch.** Esses caminhos importam em Macs Intel e para quem não quer uma instalação exclusiva de Apple Silicon.
+- **Vozes integradas do macOS:** escolha ou baixe uma voz em Ajustes do Sistema > Acessibilidade > Leitura e Fala ([Suporte da Apple](https://support.apple.com/pt-br/guide/mac-help/mchlp2290/mac)), ou salve a fala pelo Terminal com `say -o speech.aiff "Olá"`. Não é preciso modelo nem Python.
+- **Kokoro no ONNX Runtime:** o projeto comunitário [kokoro-onnx](https://github.com/thewh1teagle/kokoro-onnx) (MIT) roda o Kokoro sem MLX nem PyTorch. É um pacote Python.
+- **Mais sobre o caminho MLX:** a [análise do mlx-audio](/pt/power-local-llm/mlx-audio-review) da PromptQuorum.
+- ❌ **Precisa de manutenção ativa garantida.** O repositório público do Bark no GitHub não mostra commits desde 5 de abril de 2024; se correções e atualizações contínuas importam para seu projeto, o Piper (publicado pela Open Home Foundation com versões recentes, embora o README procure mantenedores) 
+- Sim, através do projeto comunitário mlx-audio, que executa o Kokoro-82M via o framework MLX da própria Apple — construído especificamente para Metal na arquitetura de memória unificada do Apple Silicon. Os pesos oficiais do Kokoro-82M da hexgrad são um modelo PyTorch; o caminho MLX é um port da comu
+- Ele roda, mas somente com CPU. O suporte ao dispositivo Metal (MPS) do XTTS v2 tem um relato de erro documentado no repositório coqui-ai/TTS no GitHub (issue #3649), onde tentar usar o dispositivo MPS trava em vez de completar. A issue foi fechada em 2024 por inatividade, sem solução documentada. O 
+- Parcialmente, e de forma experimental. Definir a variável de ambiente SUNO_ENABLE_MPS=True ativa a aceleração de GPU Metal para o Bark, mas alguns operadores do PyTorch dos quais ele depende não foram implementados para MPS, então algumas etapas de processamento ainda recaem na CPU. O README do Bark
+- O macOS tem conversão de texto em voz gratuita integrada?
+- Sim. O macOS traz vozes de sistema que você pode trocar ou baixar em Ajustes do Sistema > Acessibilidade > Leitura e Fala, e o comando `say` do Terminal grava a fala em um arquivo de áudio com `-o`. Não é preciso baixar modelos pelo Python. Use os mecanismos deste guia quando quiser um modelo aberto
+- Como usar a GPU do Mac com o pacote PyTorch do Kokoro?
+- Segundo o README oficial do Kokoro, no Apple Silicon você pode definir `PYTORCH_ENABLE_MPS_FALLBACK=1` antes de executar o script para ativar a aceleração por GPU; operações sem suporte no MPS vão para a CPU. O pacote também precisa do espeak-ng, instalável com o Homebrew.
+- Qual configuração de TTS local serve para audiolivros no Apple Silicon?
+- Para narração com voz pronta, comece com o Kokoro via mlx-audio. Para clonagem, o XTTS v2 é não comercial e no Mac deve ser planejado na CPU; o mlx-audio também lista outros modelos de clonagem, como o Qwen3-TTS (Apache-2.0). A PromptQuorum não testou esses modelos para audiolivros: gere um capítulo
+- Qual mecanismo deste guia faz fala para texto no Mac?
+- Nenhum. Os quatro transformam texto em fala. Para o caminho inverso, veja o [comparativo de transcrição local](/pt/power-local-llm/local-whisper-stt-comparison) da PromptQuorum.
+- [Issue #3649 do coqui-ai/TTS no GitHub](https://github.com/coqui-ai/TTS/issues/3649) — "Unable to use xtts_v2 with mps device on Apple Silicon", que documenta a travada do MPS.
+- [README do Kokoro no GitHub](https://github.com/hexgrad/kokoro) — o ajuste de fallback MPS para Apple Silicon.
+- [kokoro-onnx no GitHub](https://github.com/thewh1teagle/kokoro-onnx) — caminho comunitário ONNX Runtime para o Kokoro.
+- [Suporte da Apple: mudar a voz do Mac](https://support.apple.com/pt-br/guide/mac-help/mchlp2290/mac) — vozes integradas.
+- [Guia de LLM local para Apple Silicon](/pt/local-llms/apple-silicon-local-llm-guide-2026) — níveis de memória, aceleração de GPU Metal e escolha de Mac para IA local além do TTS.
+- [MLX vs. Ollama vs. llama.cpp no Mac](/pt/local-llms/mlx-vs-ollama-vs-llama-cpp-mac) — o mesmo framework MLX coberto aqui para o Kokoro, explicado para modelos de linguagem locais.
+- 「ベストなローカルTTS」比較記事の多くは、どのMacでも同じように扱いますが、Apple Siliconによって実際に理にかなうエンジンは変わります。[Piper](/ja/power-local-llm/piper-tts-review)はすべてCPU上で動作し、GPUには一切触れません — Apple SiliconのMacでもIntel Macでも、性能はほぼ同じです。[Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M)は、コミュニティプロジェクトである[mlx-audio](https://github.com/Blaizzy
+- Apple SiliconのMetal GPUを、Apple自身のMLXフレームワークを使って動かすローカルTTSエンジンが欲しいなら、Kokoro-82M(コミュニティのmlx-audioプロジェクト経由)を使ってください。小型(8200万パラメータ)でApache-2.0ライセンスであり、メモリ使用量を抑えるための量子化バリアントも用意されています。Apple SiliconでもIntelでも同じように動作する、可能な限りシンプルなセットアップが欲しいなら、Piperを使ってください。設計上CPUのみで動作し、Raspberry Piでもリアルタイムで動くように作られています。短い音声サン
+- XTTS v2:非商用のCPMLライセンス、約6秒の音声から声をクローン。ただしMetal(MPS)対応はハングするというGitHubの報告がある — MacではCPUのみで動作。
+- **シンプルさとIntel互換性のベスト:** [Piper](/ja/power-local-llm/piper-tts-review) — 設計上CPUのみなので、M系チップでも古いIntel Macでも、インストール方法は同じです。
+- **Kokoro-82Mは、コミュニティプロジェクトの[mlx-audio](https://github.com/Blaizzy/mlx-audio)を通じて、Apple自身の[MLX](https://github.com/ml-explore/mlx)フレームワーク経由で動作し、Apple SiliconとPython 3.11以降を必要とします。** MLXはAppleのオープンソース機械学習フレームワークで、Apple Siliconの統合メモリアーキテクチャ上のMetalのために一から作られています — これは、言語モデル向けにサイトの[Apple Silicon local LL
+- **XTTS v2のApple SiliconのMetal(MPS)対応は現時点では機能しません。** [coqui-ai/TTS GitHubリポジトリ](https://github.com/coqui-ai/TTS/issues/3649)のissue「Unable to use xtts_v2 with mps device on Apple Silicon」は、MPSデバイスでXTTS v2を実行しようとすると、完了せずにハングすることを記録しています。このissueは2024年6月に非アクティブとして修正の記録なしにクローズされ、その後のコメントではMPSが失敗する、またはCPUよ
+- **Barkには実験的なApple Silicon MPS対応があり、環境変数の背後にあります。** `SUNO_ENABLE_MPS=True`を設定するとMetalアクセラレーションが有効になります([suno-ai/bark GitHubリポジトリ](https://github.com/suno-ai/bark)での議論による)。ただし、Barkが依存する一部のPyTorchオペレーターは当時MPS向けに実装されておらず、それらのステップは部分的にCPUへフォールバックします。Barkは、統合メモリの少ないMacでのメモリ負荷を軽減するためのより小さいモデルを読み込む`SUNO_USE
+- mlx-audioにはApple Silicon Mac(M系チップ)とPython 3.11以降が必要です。MLXはIntel Macでは一切動作しないため、この経路はApple Silicon専用です。
+- Python仮想環境で`pip install mlx-audio misaki`を実行します。これによりMLX自体がオーディオパイプラインと一緒にインストールされます。
+- **Macでローカル音声合成をするのにMLXは必須ではありません。macOSにはシステム音声があり、KokoroはONNX RuntimeやPyTorchでも動きます。** Intel Macや、Apple Silicon専用の構成を避けたい場合に役立ちます。
+- **macOS標準の音声:** システム設定＞アクセシビリティ＞「リーダーと読み上げ」で音声を選択・ダウンロードできます([Appleサポート](https://support.apple.com/ja-jp/guide/mac-help/mchlp2290/mac))。ターミナルでは`say -o speech.aiff "Hello"`で音声を保存できます。モデルもPythonも不要です。
+- **ONNX RuntimeでKokoro:** コミュニティプロジェクトの[kokoro-onnx](https://github.com/thewh1teagle/kokoro-onnx)(MIT)は、MLXやPyTorchなしでKokoroを実行します。Pythonパッケージです。
+- **MLX経路の詳細:** PromptQuorumの[mlx-audioレビュー](/ja/power-local-llm/mlx-audio-review)。
+- ❌ **確実なアクティブメンテナンスが必要な場合。** Barkの公開GitHubリポジトリは2024年4月5日以降コミットがありません。継続的な修正やアップデートがプロジェクトにとって重要なら、Piper(Open Home Foundationが公開し最近もリリースがあるが、READMEではメンテナーを募集中)やKokoro(mlx-audioを中心とした活発に利用されているコミュニティエコシステム)の方が安全な選択です。
+- はい、コミュニティプロジェクトのmlx-audioを通じて可能です。これはAppleのMLXフレームワーク経由でKokoro-82Mを動かします — Apple Siliconの統合メモリアーキテクチャ上のMetal向けに特別に作られたフレームワークです。hexgradによる公式のKokoro-82Mの重みは PyTorchモデルです。MLX経路はコミュニティによる移植であり、公式リリースではなく、Apple Silicon Mac(Intel Macでは使えません)とPython 3.11以降を必要とします。
+- 動きますが、CPUのみです。XTTS v2のMetal(MPS)デバイス対応は、coqui-ai/TTSのGitHubリポジトリに不具合報告(issue #3649、修正の記録なしにクローズ済み)があり、MPSデバイスを使おうとすると完了せずにハングします。Coquiのプロジェクトは、XTTS v2に対するApple SiliconのGPUアクセラレーションを公式にサポートしていないため、どのMacでもCPUのみの性能を想定してください。
+- 部分的に、かつ実験的にです。SUNO_ENABLE_MPS=True環境変数を設定すると、BarkのMetal GPUアクセラレーションが有効になりますが、依存する一部のPyTorchオペレーターがMPS向けに実装されていないため、一部の処理ステップは今もCPUにフォールバックします。この変数はBarkのREADMEに説明がないため、本番向けではなく実験的な機能と考えてください。
+- はい。macOSにはシステム音声があり、システム設定＞アクセシビリティ＞「リーダーと読み上げ」で変更・追加できます。ターミナルの`say`コマンドは`-o`で音声ファイルに書き出せます。Pythonでのモデルのダウンロードは不要です。特定のオープンモデルや声のクローニングが必要なときは、本ガイドのエンジンを使います。
+- KokoroのPyTorch版でMacのGPUを使うには？
+- Kokoro公式READMEによると、Apple Siliconではスクリプト実行前に`PYTORCH_ENABLE_MPS_FALLBACK=1`を設定するとGPUアクセラレーションが有効になり、MPS非対応の処理はCPUで実行されます。espeak-ngも必要で、Homebrewでインストールできます。
+- Apple Siliconでオーディオブックを作るには、どのローカルTTS構成が向いていますか？
+- プリセット音声の朗読なら、mlx-audio経由のKokoroから始めてください。クローニングの場合、XTTS v2は非商用で、MacではCPU動作を前提にします。mlx-audioにはQwen3-TTS(Apache-2.0)などの別のクローニングモデルもあります。PromptQuorumはこれらをオーディオブック用途でテストしていないため、まず1章分を生成して速度と品質を確認してください。
+- ここで紹介するエンジンで、Macの音声認識(文字起こし)ができるのは？
+- ありません。4つはいずれもテキストを音声に変換するものです。逆方向はPromptQuorumの[ローカル音声認識の比較](/ja/power-local-llm/local-whisper-stt-comparison)をご覧ください。
+- [coqui-ai/TTS GitHub issue #3649](https://github.com/coqui-ai/TTS/issues/3649) — 「Unable to use xtts_v2 with mps device on Apple Silicon」、MPSハングを記録。
+- [GitHubのKokoro README](https://github.com/hexgrad/kokoro) — Apple Silicon向けのMPSフォールバック設定。
+- [GitHubのkokoro-onnx](https://github.com/thewh1teagle/kokoro-onnx) — KokoroをONNX Runtimeで動かすコミュニティ版。
+- [Appleサポート: Macの読み上げ音声を変更する](https://support.apple.com/ja-jp/guide/mac-help/mchlp2290/mac) — 標準の音声。
+- [Apple Silicon local LLMガイド](/ja/local-llms/apple-silicon-local-llm-guide-2026) — メモリ階層、Metal GPUアクセラレーション、TTS以外のローカルAI向けのMac選び。
+- [MLX vs. Ollama vs. llama.cpp on Mac](/ja/local-llms/mlx-vs-ollama-vs-llama-cpp-mac) — このガイドがKokoroで扱っているのと同じMLXフレームワークを、ローカル言語モデル向けに解説。
+- 大多数"最佳本地 TTS"横评把每台 Mac 都一视同仁,但 Apple Silicon 实际上改变了哪个引擎才真正划算。[Piper](/zh/power-local-llm/piper-tts-review) 完全在 CPU 上运行,从不触碰 GPU —— 无论是在 Apple Silicon Mac 还是 Intel Mac 上,表现都差不多。[Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) 可以通过社区项目 [mlx-audio](https://github.com/Blaizzy/mlx-audio),经由 Apple 
+- 如果你想要一个通过 Apple 自家 MLX 框架、真正跑在 Apple Silicon Metal GPU 上的本地 TTS 引擎,使用 Kokoro-82M(通过社区 mlx-audio 项目)——它体积小(8200 万参数)、采用 Apache-2.0 许可,并提供量化版本以降低内存占用。如果你想要在任何 Mac(无论 Apple Silicon 还是 Intel)上表现一致、尽可能简单的安装方式,使用 Piper——它在设计上只用 CPU,并且被设计为即使在 Raspberry Pi 上也能实时运行。只有在你特别需要从一段短音频样本克隆声音时才使用 XTTS v2——但要知道,它在 A
+- XTTS v2:非商用 CPML 许可,可从约 6 秒音频克隆声音,但其 Metal(MPS)支持在 GitHub 上有卡死报告 —— 在 Mac 上只用 CPU 运行。
+- **简单性和 Intel 兼容性最佳:** [Piper](/zh/power-local-llm/piper-tts-review) —— 设计上只用 CPU,因此无论是在 M 系列芯片还是老款 Intel Mac 上,安装方式都一样。
+- **Kokoro-82M 通过社区项目 [mlx-audio](https://github.com/Blaizzy/mlx-audio),经由 Apple 自家的 [MLX](https://github.com/ml-explore/mlx) 框架运行,需要 Apple Silicon 和 Python 3.11 或更高版本。** MLX 是 Apple 的开源机器学习框架,从底层为 Apple Silicon 统一内存架构上的 Metal 打造 —— 与本站 [Apple Silicon 本地 LLM 指南](/zh/local-llms/apple-silicon-local-llm-
+- **XTTS v2 的 Apple Silicon Metal(MPS)支持目前并不能正常工作。** [coqui-ai/TTS GitHub 仓库](https://github.com/coqui-ai/TTS/issues/3649) 中的一个 issue,标题为"Unable to use xtts_v2 with mps device on Apple Silicon",记录了在 MPS 设备上尝试运行 XTTS v2 只会卡死而无法完成。该 issue 于 2024 年 6 月因长期无活动被关闭,没有记录修复方案,其后的评论称 MPS 仍会失败或并不比 CPU 快。Coqui 自己
+- **Bark 有实验性的 Apple Silicon MPS 支持,隐藏在一个环境变量背后。** 设置 `SUNO_ENABLE_MPS=True` 可启用 Metal 加速,依据是 [suno-ai/bark GitHub 仓库](https://github.com/suno-ai/bark) 上的讨论,但 Bark 依赖的一部分 PyTorch 算子当时尚未针对 MPS 实现,导致这些步骤部分退回到 CPU。Bark 还支持 `SUNO_USE_SMALL_MODELS=True` 标志,通过加载更小的模型来节省内存。
+- mlx-audio 需要 Apple Silicon Mac(M 系列芯片)和 Python 3.11 或更高版本;MLX 在 Intel Mac 上完全无法运行,因此这条路径仅限 Apple Silicon。
+- 在 Python 虚拟环境中运行 `pip install mlx-audio misaki`。这会连同音频流水线一起拉取 MLX 本体。
+- **在 Mac 上做本地语音合成并不一定需要 MLX:macOS 自带系统声音,Kokoro 也可以通过 ONNX Runtime 或 PyTorch 运行。** 这些途径适合 Intel Mac,以及不想使用仅限 Apple Silicon 方案的读者。
+- **macOS 自带声音:** 在系统设置的“辅助功能”中选择或下载声音([Apple 支持](https://support.apple.com/zh-cn/guide/mac-help/mchlp2290/mac)),或在终端用 `say -o speech.aiff "Hello"` 保存语音。无需模型,也无需 Python。
+- **用 ONNX Runtime 运行 Kokoro:** 社区项目 [kokoro-onnx](https://github.com/thewh1teagle/kokoro-onnx)(MIT)无需 MLX 或 PyTorch 即可运行 Kokoro。它是一个 Python 包。
+- **了解 MLX 方案:** 参见 PromptQuorum 的 [mlx-audio 评测](/zh/power-local-llm/mlx-audio-review)。
+- ❌ **需要有保证的活跃维护。** Bark 的公开 GitHub 仓库自 2024 年 4 月 5 日起没有任何提交;如果持续的修复和更新对你的项目很重要,Piper(由 Open Home Foundation 发布,近期仍有版本更新,但其 README 表示正在寻找维护者)或 Kokoro(围绕 mlx-audio 形成的活跃社区生态)是更安全的选择。
+- 可以,通过社区项目 mlx-audio,它经由 Apple 自家的 MLX 框架运行 Kokoro-82M —— 该框架专为 Apple Silicon 统一内存架构上的 Metal 打造。hexgrad 发布的官方 Kokoro-82M 权重是 PyTorch 模型;MLX 路径是社区移植版本,而非官方发布,需要 Apple Silicon Mac(Intel Mac 无法使用)以及 Python 3.11 或更高版本。
+- 能运行,但只能用 CPU。XTTS v2 的 Metal(MPS)设备支持在 coqui-ai/TTS 的 GitHub 仓库中有故障报告(issue #3649,已在没有记录修复的情况下关闭),尝试使用 MPS 设备只会卡死而无法完成。该 issue 于 2024 年 6 月因长期无活动被关闭,没有记录修复方案,其后的评论称 MPS 仍会失败或并不比 CPU 快。Coqui 的项目没有正式支持 XTTS v2 的 Apple Silicon GPU 加速,因此请预期在任何 Mac 上都只有 CPU 性能。
+- 部分且实验性地有。设置 SUNO_ENABLE_MPS=True 环境变量可启用 Bark 的 Metal GPU 加速,但其依赖的一部分 PyTorch 算子尚未针对 MPS 实现,因此部分处理步骤仍会退回到 CPU。Bark 的 README 并未说明该变量,因此应将其视为实验性功能,而非生产级支持。
+- 是的。macOS 带有系统声音,可在系统设置的“辅助功能”中更换或下载,终端里的 `say` 命令可用 `-o` 将语音写入音频文件,无需通过 Python 下载模型。如果你需要特定的开源模型或声音克隆,再使用本指南中的引擎。
+- 如何让 Kokoro 的 PyTorch 版使用 Mac 的 GPU?
+- 根据 Kokoro 官方 README,Apple Silicon 用户可在运行脚本前设置 `PYTORCH_ENABLE_MPS_FALLBACK=1` 来启用 GPU 加速,MPS 不支持的运算会退回 CPU。该包还需要 espeak-ng,可用 Homebrew 安装。
+- 在 Apple Silicon 上制作有声书,适合哪种本地 TTS 方案?
+- 用预设声音朗读时,先从通过 mlx-audio 运行的 Kokoro 开始。若需克隆声音,XTTS v2 仅限非商用,在 Mac 上应按 CPU 运行规划;mlx-audio 还列有 Qwen3-TTS(Apache-2.0)等其他克隆模型。PromptQuorum 尚未就有声书制作测试过它们,请先生成一章,检查速度和质量。
+- 没有。四款都是把文字转成语音。反向需求请参见 PromptQuorum 的[本地语音转文字对比](/zh/power-local-llm/local-whisper-stt-comparison)。
+- [coqui-ai/TTS GitHub issue #3649](https://github.com/coqui-ai/TTS/issues/3649) —— "Unable to use xtts_v2 with mps device on Apple Silicon",记录了 MPS 卡死问题。
+- [GitHub 上的 Kokoro README](https://github.com/hexgrad/kokoro) —— Apple Silicon 的 MPS 回退设置。
+- [GitHub 上的 kokoro-onnx](https://github.com/thewh1teagle/kokoro-onnx) —— 社区的 ONNX Runtime 运行方式。
+- [Apple 支持:更改 Mac 朗读文本的声音](https://support.apple.com/zh-cn/guide/mac-help/mchlp2290/mac) —— 自带声音。
+- [Apple Silicon 本地 LLM 指南](/zh/local-llms/apple-silicon-local-llm-guide-2026) —— 内存分级、Metal GPU 加速,以及 TTS 之外本地 AI 的 Mac 选购建议。
+- [MLX 对比 Ollama 对比 llama.cpp(Mac 版)](/zh/local-llms/mlx-vs-ollama-vs-llama-cpp-mac) —— 本指南在 Kokoro 上涉及的同一个 MLX 框架,针对本地语言模型的解读。
+- تتعامل معظم مقالات "أفضل TTS محلي" مع كل جهاز Mac بالطريقة نفسها، لكن Apple Silicon يغيّر فعليًا أي محرك يكون منطقيًا. يعمل [Piper](/ar/power-local-llm/piper-tts-review) بالكامل على المعالج CPU ولا يلمس وحدة معالجة الرسومات GPU إطلاقًا — يعمل بأداء متقارب سواء على جهاز Mac بمعالج Apple Silicon أو بم
+- استخدم Kokoro-82M (عبر مشروع المجتمع mlx-audio) إذا أردت محرك TTS محليًا يعمل عبر وحدة GPU من نوع Metal الخاصة بمعالجات Apple Silicon باستخدام إطار عمل MLX الخاص بشركة Apple — فهو صغير الحجم (82 مليون معامل)، ومرخّص بموجب Apache-2.0، ومتوفر بصيغ مُكمَّمة (quantized) لتقليل استهلاك الذاكرة. استخدم Pi
+- XTTS v2: ترخيص CPML غير تجاري، يستنسخ الصوت من نحو 6 ثوانٍ من الصوت، لكن دعمه لـ Metal (MPS) ورد بشأنه بلاغ تعليق على GitHub — يعمل بالمعالج CPU فقط على جهاز Mac.
+- **الأفضل للبساطة والتوافق مع Intel:** [Piper](/ar/power-local-llm/piper-tts-review) — يعمل بالمعالج CPU فقط بحكم التصميم، لذا فإن التثبيت متطابق سواء كنت تستخدم شريحة من سلسلة M أو جهاز Mac أقدم بمعالج Intel.
+- مقارب لنماذج أكبر (بطاقة النموذج)
+- نحو 60-115 ميغابايت لكل ملف صوت
+- **يعمل Kokoro-82M عبر إطار عمل [MLX](https://github.com/ml-explore/mlx) الخاص بشركة Apple من خلال مشروع المجتمع [mlx-audio](https://github.com/Blaizzy/mlx-audio)، الذي يتطلب معالج Apple Silicon وإصدار Python 3.11 أو أحدث.** إطار عمل MLX هو إطار تعلّم آلي مفتوح المصدر من Apple، بُني من الصفر لتقنية M
+- **دعم XTTS v2 لتقنية Metal (MPS) على Apple Silicon لا يعمل حاليًا.** توثّق مشكلة على [مستودع coqui-ai/TTS على GitHub](https://github.com/coqui-ai/TTS/issues/3649)، بعنوان "Unable to use xtts_v2 with mps device on Apple Silicon"، أن محاولة تشغيل XTTS v2 على جهاز MPS تتسبب في التعليق بدلًا من إتمام ال
+- **يمتلك Bark دعمًا تجريبيًا لـ MPS على Apple Silicon، محجوبًا خلف متغيّر بيئي.** يؤدي ضبط `SUNO_ENABLE_MPS=True` إلى تفعيل تسريع Metal، وفق نقاش على [مستودع suno-ai/bark على GitHub](https://github.com/suno-ai/bark)، لكن بعض عمليات PyTorch التي يعتمد عليها Bark لم تكن مُنفَّذة لـ MPS في ذلك الوقت، ما
+- يتطلب mlx-audio جهاز Mac بمعالج Apple Silicon (من سلسلة M) وإصدار Python 3.11 أو أحدث؛ لا يعمل MLX إطلاقًا على أجهزة Intel Mac، لذا فهذا المسار مخصص لمعالج Apple Silicon فقط.
+- شغّل `pip install mlx-audio misaki` داخل بيئة Python افتراضية. سيؤدي هذا إلى تثبيت MLX نفسه إلى جانب خط معالجة الصوت.
+- ما الذي يمكنك استخدامه على Mac دون MLX؟
+- **لا تحتاج إلى MLX للحصول على كلام محلي على Mac: يتضمن macOS أصوات نظام مدمجة، كما يعمل Kokoro عبر ONNX Runtime أو PyTorch.** تفيد هذه الطرق على أجهزة Intel Mac ولمن لا يريد إعدادًا مقتصرًا على Apple Silicon.
+- **أصوات macOS المدمجة:** اختر صوتًا أو نزّله من System Settings > Accessibility ([دعم Apple](https://support.apple.com/guide/mac-help/mchlp2290/mac))، أو احفظ الكلام من Terminal بالأمر `say -o speech.aiff "Hello"`. لا حاجة إلى نموذج أو Python.
+- **Kokoro على ONNX Runtime:** يشغّل مشروع المجتمع [kokoro-onnx](https://github.com/thewh1teagle/kokoro-onnx) (MIT) نموذج Kokoro دون MLX أو PyTorch، وهو حزمة Python.
+- **المزيد عن مسار MLX:** [مراجعة mlx-audio](/ar/power-local-llm/mlx-audio-review) من PromptQuorum.
+- ❌ **تحتاج صيانة نشطة مضمونة.** لم يشهد مستودع Bark العلني على GitHub أي تحديثات منذ 5 أبريل 2024؛ إذا كانت الإصلاحات والتحديثات المستمرة مهمة لمشروعك، فإن Piper (الذي تنشره مؤسسة Open Home Foundation بإصدارات حديثة، مع أن ملف README يبحث عن مشرفين) أو Kokoro (بنظام مجتمعي نشط حول mlx-audio) خيار أكث
+- نعم، عبر مشروع المجتمع mlx-audio، الذي يشغّل Kokoro-82M عبر إطار عمل MLX الخاص بشركة Apple — وهو مبني خصيصًا لتقنية Metal على بنية الذاكرة الموحّدة في معالجات Apple Silicon. أوزان Kokoro-82M الرسمية من hexgrad هي نموذج PyTorch؛ مسار MLX هو منفذ من المجتمع وليس إصدارًا رسميًا، ويتطلب جهاز Mac بمعالج 
+- يعمل، لكن بالمعالج CPU فقط. دعم XTTS v2 لجهاز Metal (MPS) ورد بشأنه بلاغ خطأ على مستودع coqui-ai/TTS على GitHub (المشكلة رقم 3649، أُغلقت دون إصلاح موثّق)، حيث تتسبب محاولة استخدام جهاز MPS في التعليق بدلًا من إتمام العملية. لا يدعم مشروع Coqui رسميًا تسريع GPU على Apple Silicon لـ XTTS v2، لذا توقّ
+- بشكل جزئي وتجريبي. يؤدي ضبط متغيّر البيئة SUNO_ENABLE_MPS=True إلى تفعيل تسريع Metal GPU لـ Bark، لكن بعض عمليات PyTorch التي يعتمد عليها لم تُنفَّذ لـ MPS، لذا لا تزال بعض خطوات المعالجة تتراجع إلى المعالج CPU. لا يصف ملف README الخاص بـ Bark هذا المتغيّر، لذا تعامل مع الدعم على أنه تجريبي وليس جاه
+- هل يتضمن macOS تحويلًا مجانيًا للنص إلى كلام؟
+- نعم. يتضمن macOS أصوات نظام يمكنك تغييرها أو تنزيلها من System Settings > Accessibility، ويكتب أمر `say` في Terminal الكلام إلى ملف صوتي باستخدام `-o`، دون تنزيل نماذج عبر Python. استخدم محركات هذا الدليل عندما تريد نموذجًا مفتوحًا محددًا أو استنساخ الصوت.
+- كيف تستخدم GPU في Mac مع حزمة PyTorch الخاصة بـ Kokoro؟
+- وفقًا لملف README الرسمي لـ Kokoro، يمكن لمستخدمي Apple Silicon ضبط `PYTORCH_ENABLE_MPS_FALLBACK=1` قبل تشغيل السكربت لتفعيل تسريع GPU، وتنتقل العمليات غير المدعومة في MPS إلى CPU. تحتاج الحزمة أيضًا إلى espeak-ng ويمكن تثبيته عبر Homebrew.
+- ما إعداد TTS المحلي المناسب لإنتاج الكتب الصوتية على Apple Silicon؟
+- للسرد بصوت جاهز ابدأ بـ Kokoro عبر mlx-audio. أما للاستنساخ فإن XTTS v2 غير تجاري وينبغي التخطيط لتشغيله على CPU في Mac، ويذكر mlx-audio أيضًا نماذج استنساخ أخرى مثل Qwen3-TTS (Apache-2.0). لم تختبرها PromptQuorum لإنتاج الكتب الصوتية، لذا ولّد فصلًا واحدًا أولًا وتحقق من السرعة والجودة.
+- أي محرك هنا يحوّل الكلام إلى نص على Mac؟
+- لا يوجد. المحركات الأربعة تحوّل النص إلى كلام. للاتجاه المعاكس راجع [مقارنة التعرف على الكلام محليًا](/ar/power-local-llm/local-whisper-stt-comparison) من PromptQuorum.
+- [ملف README الخاص بـ Kokoro على GitHub](https://github.com/hexgrad/kokoro) — إعداد الرجوع في MPS على Apple Silicon.
+- [kokoro-onnx على GitHub](https://github.com/thewh1teagle/kokoro-onnx) — طريق مجتمعي لتشغيل Kokoro عبر ONNX Runtime.
+- [دعم Apple: تغيير صوت قراءة النص على Mac](https://support.apple.com/guide/mac-help/mchlp2290/mac) — الأصوات المدمجة.
+- [دليل نماذج اللغة المحلية على Apple Silicon](/ar/local-llms/apple-silicon-local-llm-guide-2026) — مستويات الذاكرة، وتسريع GPU من نوع Metal، واختيار جهاز Mac للذكاء الاصطناعي المحلي بما يتجاوز TTS.
+- [MLX مقابل Ollama مقابل llama.cpp على Mac](/ar/local-llms/mlx-vs-ollama-vs-llama-cpp-mac) — إطار عمل MLX نفسه الذي يتناوله هذا الدليل بالنسبة لـ Kokoro، مشروحًا لنماذج اللغة المحلية.
+- 대부분의 "최고의 로컬 TTS" 비교 글은 모든 Mac을 동일하게 취급하지만, Apple Silicon에 따라 실제로 어떤 엔진이 적합한지가 달라집니다. [Piper](/ko/power-local-llm/piper-tts-review)는 전적으로 CPU에서 실행되며 GPU를 전혀 사용하지 않습니다 — Apple Silicon Mac에서든 Intel Mac에서든 성능이 거의 동일합니다. [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M)은 커뮤니티 프로젝트인 [mlx-audio](htt
+- Apple의 자체 MLX 프레임워크를 사용해 Apple Silicon의 Metal GPU로 실행되는 로컬 TTS 엔진을 원한다면 Kokoro-82M(커뮤니티 mlx-audio 프로젝트 경유)을 사용하십시오. 크기가 작고(8,200만 파라미터) Apache-2.0 라이선스이며, 메모리 사용량을 줄이기 위한 양자화 변형도 제공됩니다. Apple Silicon과 Intel에서 동일하게 작동하는 가능한 한 간단한 설정을 원한다면 Piper를 사용하십시오. 설계상 CPU로만 작동하며 Raspberry Pi에서도 실시간으로 실행되도록 만들어졌
+- XTTS v2: 비상업적 CPML 라이선스, 약 6초의 오디오로 음성 복제. 다만 Metal(MPS) 지원은 멈춘다는 GitHub 보고가 있음 — Mac에서는 CPU로만 작동.
+- **단순성과 Intel 호환성 면에서 최선:** [Piper](/ko/power-local-llm/piper-tts-review) — 설계상 CPU 전용이므로 M 시리즈 칩이든 오래된 Intel Mac이든 설치 방법이 동일합니다.
+- **Kokoro-82M은 커뮤니티 프로젝트 [mlx-audio](https://github.com/Blaizzy/mlx-audio)를 통해 Apple의 자체 [MLX](https://github.com/ml-explore/mlx) 프레임워크로 실행되며, Apple Silicon과 Python 3.11 이상가 필요합니다.** MLX는 Apple의 오픈소스 머신러닝 프레임워크로, Apple Silicon의 통합 메모리 아키텍처 위에서 Metal을 위해 처음부터 구축되었습니다 — 이는 이 사이트의 [Apple Silicon 로컬 LLM 
+- **XTTS v2의 Apple Silicon Metal(MPS) 지원은 현재 작동하지 않습니다.** [coqui-ai/TTS GitHub 저장소](https://github.com/coqui-ai/TTS/issues/3649)의 이슈("Unable to use xtts_v2 with mps device on Apple Silicon")는 MPS 장치에서 XTTS v2를 실행하려는 시도가 완료되지 않고 멈춰버린다는 사실을 기록하고 있습니다. 이 이슈는 2024년 6월 장기간 비활성 상태로 수정 기록 없이 종료되었으며, 이후 댓글은 M
+- **Bark는 환경 변수 뒤에 실험적인 Apple Silicon MPS 지원을 갖추고 있습니다.** `SUNO_ENABLE_MPS=True`를 설정하면 [suno-ai/bark GitHub 저장소](https://github.com/suno-ai/bark)에서의 논의에 따라 Metal 가속이 활성화되지만, Bark가 의존하는 일부 PyTorch 연산자는 당시 MPS용으로 구현되지 않아 해당 단계들이 부분적으로 CPU로 대체됩니다. Bark는 또한 통합 메모리가 적은 Mac에서 메모리 부담을 줄이도록 더 작은 모델을 불러오는 `SUN
+- mlx-audio는 Apple Silicon Mac(M 시리즈 칩)과 Python 3.11 이상를 필요로 합니다. MLX는 Intel Mac에서는 전혀 실행되지 않으므로, 이 경로는 Apple Silicon 전용입니다.
+- Python 가상 환경에서 `pip install mlx-audio misaki`를 실행합니다. 이 명령은 오디오 파이프라인과 함께 MLX 자체를 함께 가져옵니다.
+- MLX 없이 Mac에서 무엇을 쓸 수 있습니까?
+- **Mac에서 로컬 음성 합성에 MLX가 꼭 필요한 것은 아닙니다. macOS에는 시스템 음성이 내장되어 있고, Kokoro는 ONNX Runtime이나 PyTorch로도 실행됩니다.** Intel Mac이나 Apple Silicon 전용 구성을 원하지 않는 경우에 유용합니다.
+- **macOS 내장 음성:** 시스템 설정 > 손쉬운 사용 > 읽기 및 말하기에서 음성을 선택하거나 내려받을 수 있고([Apple 지원](https://support.apple.com/ko-kr/guide/mac-help/mchlp2290/mac)), 터미널에서 `say -o speech.aiff "Hello"`로 음성을 저장할 수 있습니다. 모델이나 Python은 필요 없습니다.
+- **ONNX Runtime의 Kokoro:** 커뮤니티 프로젝트 [kokoro-onnx](https://github.com/thewh1teagle/kokoro-onnx)(MIT)는 MLX나 PyTorch 없이 Kokoro를 실행합니다. Python 패키지입니다.
+- **MLX 경로 자세히 보기:** PromptQuorum의 [mlx-audio 리뷰](/ko/power-local-llm/mlx-audio-review).
+- ❌ **확실한 활발한 유지보수가 필요한 경우.** Bark의 공개 GitHub 저장소는 2024년 4월 5일 이후 커밋이 없습니다. 지속적인 수정과 업데이트가 프로젝트에 중요하다면 Piper(Open Home Foundation이 배포하며 최근 릴리스가 있지만 README는 관리자를 구하고 있음)나 Kokoro(mlx-audio를 중심으로 활발하게 사용되는 커뮤니티 생태계)가 더 안전한 선택입니다.
+- 네, 커뮤니티 프로젝트 mlx-audio를 통해 가능합니다. 이는 Apple의 MLX 프레임워크를 통해 Kokoro-82M을 실행하며, 이 프레임워크는 Apple Silicon의 통합 메모리 아키텍처 위에서 Metal을 위해 특별히 제작되었습니다. hexgrad가 공개한 공식 Kokoro-82M 가중치는 PyTorch 모델입니다. MLX 경로는 커뮤니티 이식판이지 공식 릴리스가 아니며, Apple Silicon Mac(Intel Mac에서는 사용 불가)과 Python 3.11 이상가 필요합니다.
+- 작동하지만 CPU로만 작동합니다. XTTS v2의 Metal(MPS) 장치 지원은 coqui-ai/TTS GitHub 저장소에 버그 보고(이슈 #3649, 수정 기록 없이 종료)가 있으며, MPS 장치를 사용하려 하면 완료되지 않고 멈춰버립니다. Coqui의 프로젝트는 XTTS v2에 대한 Apple Silicon GPU 가속을 공식적으로 지원하지 않으므로 어떤 Mac에서도 CPU 전용 성능을 예상해야 합니다.
+- 부분적으로, 그리고 실험적으로 가속됩니다. SUNO_ENABLE_MPS=True 환경 변수를 설정하면 Bark의 Metal GPU 가속이 활성화되지만, 의존하는 일부 PyTorch 연산자가 MPS용으로 구현되지 않아 일부 처리 단계는 여전히 CPU로 대체됩니다. Bark README에는 이 변수에 대한 설명이 없으므로 프로덕션용이 아닌 실험적 지원으로 간주하십시오.
+- macOS에는 무료 텍스트 음성 변환이 내장되어 있습니까?
+- 그렇습니다. macOS에는 시스템 음성이 있으며 시스템 설정 > 손쉬운 사용 > 읽기 및 말하기에서 바꾸거나 내려받을 수 있습니다. 터미널의 `say` 명령은 `-o`로 음성을 오디오 파일에 저장합니다. Python으로 모델을 내려받을 필요가 없습니다. 특정 오픈 모델이나 음성 클로닝이 필요할 때 이 가이드의 엔진을 사용하십시오.
+- Kokoro의 PyTorch 패키지에서 Mac GPU를 사용하려면 어떻게 합니까?
+- Kokoro 공식 README에 따르면 Apple Silicon에서는 스크립트 실행 전에 `PYTORCH_ENABLE_MPS_FALLBACK=1`을 설정하면 GPU 가속이 켜지고, MPS가 지원하지 않는 연산은 CPU에서 처리됩니다. 패키지에는 espeak-ng도 필요하며 Homebrew로 설치할 수 있습니다.
+- Apple Silicon에서 오디오북을 만들기에 적합한 로컬 TTS 구성은 무엇입니까?
+- 프리셋 음성 낭독이라면 mlx-audio를 통한 Kokoro로 시작하십시오. 클로닝의 경우 XTTS v2는 비상업용이며 Mac에서는 CPU 실행을 전제해야 합니다. mlx-audio에는 Qwen3-TTS(Apache-2.0) 같은 다른 클로닝 모델도 있습니다. PromptQuorum은 오디오북 제작용으로 이 모델들을 테스트하지 않았으므로 먼저 한 장을 생성해 속도와 품질을 확인하십시오.
+- 여기서 소개한 엔진 중 Mac에서 음성을 텍스트로 바꾸는 것은 무엇입니까?
+- 없습니다. 네 엔진 모두 텍스트를 음성으로 바꿉니다. 반대 방향은 PromptQuorum의 [로컬 음성 인식 비교](/ko/power-local-llm/local-whisper-stt-comparison)를 참조하십시오.
+- [GitHub의 Kokoro README](https://github.com/hexgrad/kokoro) — Apple Silicon용 MPS 폴백 설정.
+- [GitHub의 kokoro-onnx](https://github.com/thewh1teagle/kokoro-onnx) — Kokoro를 ONNX Runtime으로 실행하는 커뮤니티 경로.
+- [Apple 지원: Mac이 텍스트를 읽는 음성 변경](https://support.apple.com/ko-kr/guide/mac-help/mchlp2290/mac) — 내장 음성.
+- [Apple Silicon 로컬 LLM 가이드](/ko/local-llms/apple-silicon-local-llm-guide-2026) — TTS를 넘어선 로컬 AI를 위한 메모리 계층, Metal GPU 가속, Mac 선택.
+- [Mac에서의 MLX 대 Ollama 대 llama.cpp](/ko/local-llms/mlx-vs-ollama-vs-llama-cpp-mac) — 이 가이드가 Kokoro에 대해 다루는 것과 동일한 MLX 프레임워크를 로컬 언어 모델 관점에서 설명합니다.

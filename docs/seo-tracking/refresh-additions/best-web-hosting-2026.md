@@ -1,0 +1,288 @@
+
+## 2026-12-13 (vs origin/main)
+- This page puts the renewal rate right next to the advertised intro rate. We read [Hostinger](https://www.hostinger.com/)\'s US storefront on 2026-12-13, and the number that matters for budgeting past the first term, the renewal rate, sits next to the sticker price below, not in a footnote. If you ar
+- Hostinger Premium price read 2026-12-13: $1.99/mo with a 48-month prepay ($95.52), renewing at $10.99/mo. See the real cost before you sign up.
+- Hosting prices rise at renewal. Here is the one provider whose price we read from its own storefront on 2026-12-13, with both the intro and the renewal number.
+- **Hostinger advertises $1.99/mo for its Premium shared hosting plan, but that price requires a 48-month prepay ($95.52 upfront) and renews at $10.99/mo — a 5.5x jump. It is the only shared-hosting provider on this page whose price was read from the vendor\'s own storefront (2026-12-13).**
+- Hostinger\'s advertised $1.99/mo rate requires a 48-month prepay of $95.52 upfront, and the plan renews at $10.99/mo after that term — a 5.5x increase over the intro rate. That renewal price is the number that matters for budgeting past year one, not the headline rate on the pricing page.
+- Intro rate: $1.99/mo, only with a 48-month prepay ($95.52 charged upfront)
+- Renewal rate: $10.99/mo (5.5x the intro rate)
+- Verified directly on hostinger.com, 2026-12-13
+- **Hostinger is the only provider on this page whose price we read from its own storefront** — $1.99/mo intro rate, but only with a 48-month prepay ($95.52 upfront); the plan renews at $10.99/mo, a 5.5x jump.
+- **The intro price is not the real annual cost.** Budget for the $10.99/mo renewal rate from year five onward, not the $1.99/mo headline figure.
+- **Verified provider:** Hostinger — the only shared-hosting price on this page checked directly, 2026-12-13.
+- **Intro price:** $1.99/mo, available only with a 48-month prepay term.
+- **Upfront charge:** $95.52, billed at signup for the full 48-month term.
+- **Renewal price:** $10.99/mo — a 5.5x increase over the intro rate, applied after the prepaid term ends.
+- **Billing currency:** USD on the US storefront. Hostinger\'s German and French storefronts show the same plan in euros (1.99 EUR per month, 9.99 EUR renewal), and the Brazilian one in reais, so check the storefront for your country before you compare.
+- **Higher plan:** Unlimited is $2.79/mo on the same 48-month prepay ($133.92 upfront) and renews at $16.99/mo.
+- Two rows, both [Hostinger](https://www.hostinger.com/), the only shared-hosting provider re-verified directly for this page (US storefront, checked on hostinger.com on 2026-12-13), and the renewal price sits in the same row as the intro price so nobody has to go digging for it. A hosting price witho
+- Hostinger\'s $1.99/mo shared hosting rate requires a 48-month prepay and renews at $10.99/mo, a 5.5x jump — check the renewal price before you commit.
+- It is like a gym membership that is cheap only if you pay for four years up front, then rises 5.5x once that period ends. The sticker price and the real price are two different numbers.
+- 48 months ($95.52 upfront)
+- 48 months ($133.92 upfront)
+- Shared web hosting like the Hostinger plan on this page bundles a single MySQL database sized to the same disk quota as the rest of the account — enough for a blog or small CMS, not for an application with its own user table, analytics events, or the vector/embedding storage an AI feature needs. For
+- The standard rule is 3-2-1: keep 3 copies of the data, on 2 different types of storage, with 1 copy off-site. A backup that lives only on the same server as the website does not count, since a single provider outage or account issue takes out the site and the backup together. Most shared hosting pla
+- The 3-2-1 backup rule means 3 copies on 2 storage types with 1 copy off-site, and off-site object storage from Backblaze B2, Cloudflare R2, or Wasabi costs roughly $7-15/TB/month (Cloudflare R2 rises to about $18.50 for new subscriptions from 2027).
+- Hostinger\'s $1.99/mo rate works for a small site if you are comfortable prepaying $95.52 for 48 months and budgeting for a $10.99/mo renewal afterward — go in expecting that number, not the headline one. Not willing to lock in four years to get the low rate? Check the live page for the price of a s
+- [Hostinger Pricing](https://www.hostinger.com/) — checked directly on hostinger.com, 2026-12-13: $1.99/mo intro (48-month prepay, $95.52 upfront), $10.99/mo renewal.
+- [Backblaze B2 Pricing](https://www.backblaze.com/cloud-storage/pricing) — read from the vendor\'s pricing page on 2026-12-13: $6.95/TB/month, first 10 GB free, free egress up to 3x stored data.
+- [Cloudflare R2 Pricing](https://developers.cloudflare.com/r2/pricing/) — read from the vendor\'s pricing page on 2026-12-13: $0.015/GB-month standard storage ($0.0185 from 2027-01-01 for new pay-as-you-go subscriptions, from 2027-03-15 for existing ones), zero egress fees, 10 GB free tier.
+- [Wasabi Pricing](https://wasabi.com/pricing/) — read from the vendor\'s pricing page on 2026-12-13: $7.99/TB/month flat pay-as-you-go, no separate egress or API fees.
+- [Neon Pricing](https://neon.com/pricing) — read from the vendor\'s pricing page on 2026-12-13: free tier 100 CU-hours/project/month, 1 GB storage/project, 5 GB egress; paid compute from $0.106/CU-hour.
+- [Supabase Pricing](https://supabase.com/pricing) — read from the vendor\'s pricing page on 2026-12-13: free tier 500 MB database, 1 GB storage, 50,000 MAUs; Pro plan $25/month.
+- The advertised $1.99/mo rate requires a 48-month prepay, charged as $95.52 upfront at signup. After that term, the plan renews at $10.99/mo — a 5.5x increase over the intro rate. Budget for the $10.99/mo figure, not the $1.99/mo headline.
+- No. The $1.99/mo rate is tied to the 48-month prepay term. The page we read on 2026-12-13 displayed the 48-month price; other terms are priced separately, so check the live page for the exact rate on the term you want.
+- Object storage from Backblaze B2 ($6.95/TB/month), Cloudflare R2 (about $15/TB/month, about $18.50 for new subscriptions from 2027, zero egress fees), or Wasabi ($7.99/TB/month flat) — all read from the vendor\'s pricing page on 2026-12-13 — keeps a full backup of a typical small site well under $1/
+- What should I check besides the price?
+- Read four things on the plan page before you pay: how often backups run, how long the refund window is, when support is available and whether a domain is included. On the US page read 2026-12-13, Hostinger lists weekly backups on the entry plan and daily backups on higher plans, a 30-day money-back 
+- Webhosting für den deutschen Markt hat eigene Anbieter und einen eigenen regulatorischen Rahmen — die DSGVO sowie der Referenzstandard BSI-Grundschutz — den ein allgemeiner globaler Hosting-Vergleich nicht abdeckt. Diese Seite behandelt drei Anbieter mit am 13.12.2026 von den Anbieterseiten abgelese
+- Webhosting Kosten 2026: IONOS, ALL-INKL.COM, Hostinger mit Einstiegs- und Verlängerungspreis, geprüft 13.12.2026. IONOS: 11-fach (laut Anbieter).
+- IONOS wirbt mit €1/Monat, verlängert laut Anbieterseite auf €11/Monat — das 11-fache. Drei Webhosting-Anbieter für Deutschland, geprüfte Preise, Stand 13.12.2026.
+- **IONOS wirbt mit €1/Monat für die ersten 12 Monate, verlängert dann zu €11/Monat — das 11-fache. ALL-INKL.COM gibt den ersten Monat kostenlos, danach €4,95/Monat ohne Mindestvertragslaufzeit. Hostinger zeigt auf dem deutschen Shop 1,99 €/Monat bei 48 Monaten Vorauszahlung und verlängert auf 9,99 €/
+- ALL-INKL.COM nennt auf seiner Anbieterseite keinen Preissprung bei der Verlängerung: der erste Monat ist kostenlos, danach €4,95/Monat ohne Mindestvertragslaufzeit. IONOS wirbt mit €1/Monat im ersten Jahr und verlängert laut Anbieterseite (13.12.2026) nach 12 Monaten auf €11/Monat — ein Anstieg um d
+- Hostinger Premium: 1,99 €/Monat Einstieg (48 Monate) / 9,99 €/Monat Verlängerung
+- Laut Anbieterseiten, 13.12.2026
+- **ALL-INKL.COM nennt keinen Verlängerungssprung:** der erste Monat ist kostenlos, danach €4,95/Monat ohne Mindestvertragslaufzeit (laut Anbieterseite, 13.12.2026).
+- **Hostinger zeigt in Deutschland Euro-Preise.** Der Tarif Premium kostet 1,99 €/Monat bei 48 Monaten Vorauszahlung (95,52 € im Voraus) und verlängert sich auf 9,99 €/Monat, also etwa das Fünffache.
+- **Hostinger:** Premium 1,99 €/Monat Einstieg (48-monatige Vorauszahlung, 95,52 € im Voraus), Verlängerung 9,99 €/Monat. Unlimited: 2,79 €/Monat, Verlängerung 16,99 €/Monat.
+- **Alle Preise von den jeweiligen Anbieter-Websites abgelesen, 13.12.2026.**
+- Vier Zeilen, von den jeweiligen Anbieter-Websites abgelesen am 13.12.2026, alle in EUR wie auf dem deutschen Shop angezeigt. [IONOS](https://www.ionos.de/) nennt Preise inklusive MwSt. und 10 € einmalige Einrichtung; [ALL-INKL.COM](https://all-inkl.com/) nennt 19 % MwSt. im Preis; [Hostinger](https:
+- 48 Monate (95,52 € im Voraus)
+- 48 Monate (133,92 € im Voraus)
+- Shared Webhosting wie der IONOS- oder ALL-INKL.COM-Tarif auf dieser Seite bündelt eine einzelne MySQL-Datenbank im selben Speicherkontingent wie der Rest des Kontos — ausreichend für einen Blog oder ein kleines CMS, nicht für eine Anwendung mit eigener Nutzertabelle, Analytics-Ereignissen oder dem V
+- Die Standardregel lautet 3-2-1: 3 Kopien der Daten, auf 2 verschiedenen Speicherarten, mit 1 Kopie außerhalb des Standorts. Ein Backup, das nur auf demselben Server liegt wie die Website, zählt nicht, denn ein Ausfall beim Anbieter oder ein Kontoproblem legt Website und Backup gemeinsam lahm. Die me
+- Die 3-2-1-Backup-Regel bedeutet 3 Kopien auf 2 Speicherarten mit 1 Kopie außerhalb des Standorts, und Offsite-Objektspeicher von Backblaze B2, Cloudflare R2 oder Wasabi kostet etwa $7-15/TB/Monat (Cloudflare R2 steigt für neue Abos ab 2027 auf rund $18,50).
+- [ALL-INKL.COMs](https://all-inkl.com/) Preis von €4,95/Monat ohne Mindestlaufzeit (laut Anbieterseite am 13.12.2026) ist eine naheliegende Option, wenn Sie einen Verlängerungssprung vermeiden wollen; prüfen Sie vor Vertragsschluss die aktuellen Konditionen. Für den niedrigsten beworbenen Preis im er
+- [IONOS Hosting](https://www.ionos.de/) — laut ionos.de, 13.12.2026: Tarif Plus €1/Monat Einstieg (12 Monate), €11/Monat danach; einmalig 10 € Einrichtung; Preise inkl. MwSt.
+- [ALL-INKL.COM Hosting](https://all-inkl.com/) — laut all-inkl.com, 13.12.2026: 1. Monat kostenlos, €4,95/Monat fest, keine Mindestlaufzeit.
+- [Hostinger-Preise](https://www.hostinger.com/) — laut hostinger.com/de, 13.12.2026: Premium 1,99 €/Monat (48 Monate, 95,52 € im Voraus), 9,99 €/Monat Verlängerung; Unlimited 2,79 €/Monat, 16,99 €/Monat Verlängerung.
+- [Backblaze B2 Preise](https://www.backblaze.com/cloud-storage/pricing) — laut Anbieterseite 13.12.2026: $6,95/TB/Monat, erste 10 GB kostenlos, freier Egress bis zum 3-fachen der gespeicherten Daten.
+- [Cloudflare R2 Preise](https://developers.cloudflare.com/r2/pricing/) — laut Anbieterseite 13.12.2026: $0,015/GB-Monat Standard-Speicher ($0,0185 ab 01.01.2027 für neue Pay-as-you-go-Abos, ab 15.03.2027 für bestehende), keine Egress-Gebühren, kostenlose Stufe 10 GB.
+- [Wasabi Preise](https://wasabi.com/pricing/) — laut Anbieterseite 13.12.2026: $7,99/TB/Monat fest, keine separaten Egress- oder API-Gebühren.
+- [Neon Preise](https://neon.com/pricing) — laut Anbieterseite 13.12.2026: kostenlose Stufe 100 CU-Stunden/Projekt/Monat, 1 GB Speicher/Projekt, 5 GB Egress; bezahlte Rechenleistung ab $0,106/CU-Stunde.
+- [Supabase Preise](https://supabase.com/pricing) — laut Anbieterseite 13.12.2026: kostenlose Stufe 500 MB Datenbank, 1 GB Speicher, 50.000 MAUs; Pro-Tarif $25/Monat.
+- Nach den am 13.12.2026 geprüften Anbieterseiten: ALL-INKL.COM ab €4,95/Monat im Tarif PRIVAT (erster Monat kostenlos, keine Mindestlaufzeit), IONOS im Tarif Plus €1/Monat im ersten Jahr und danach €11/Monat (zuzüglich 10 € einmaliger Einrichtung), Hostinger Premium 1,99 €/Monat bei 48 Monaten Voraus
+- ALL-INKL.COM. Laut Anbieterseite am 13.12.2026: erster Monat kostenlos, danach €4,95/Monat ohne Mindestvertragslaufzeit; einen Verlängerungssprung nennt die Seite nicht. Preise können sich ändern — prüfen Sie die aktuelle Anbieterseite.
+- Ja, der deutsche Shop zeigt Euro-Preise: Der Tarif Premium kostet 1,99 €/Monat bei 48 Monaten Vorauszahlung (95,52 € im Voraus) und verlängert sich auf 9,99 €/Monat. Hostinger ist kein deutscher Anbieter; zur Datenresidenz und zum Auftragsverarbeitungsvertrag siehe den Abschnitt Compliance.
+- Objektspeicher von Backblaze B2 ($6,95/TB/Monat), Cloudflare R2 (rund $15/TB/Monat, für neue Abos ab 2027 rund $18,50, keine Egress-Gebühren) oder Wasabi ($7,99/TB/Monat fest) — alle laut Anbieterseite am 13.12.2026 — hält ein vollständiges Backup einer typischen kleinen Website bei Backblaze B2 und
+- Was sollte ich außer dem Preis prüfen?
+- Vier Punkte vor dem Bestellen: wie oft gesichert wird, wie lange die Geld-zurück-Frist läuft, wann der Support erreichbar ist und ob eine Domain enthalten ist. Auf der deutschen Seite, gelesen am 13.12.2026, nennt Hostinger im Einstiegstarif wöchentliche Backups, in höheren Tarifen tägliche, sowie e
+- Gibt es KI-Hosting in Deutschland, und was kostet ein KI-Server?
+- Die hier verglichenen Webhosting-Tarife haben keine GPU und eignen sich nicht, um ein lokales LLM auszuführen. KI-Hosting bedeutet entweder eine gemietete GPU, die nach Stunden abgerechnet wird, oder eine Inferenz-API mit Abrechnung pro Token. Anbieter und Kosten vergleichen wir im [DSGVO-Cloud-GPU-
+- L\'hébergement web pour le marché français a ses propres acteurs, ses propres conventions tarifaires, et un contexte réglementaire spécifique — RGPD et recommandations de la CNIL — qu\'un comparatif mondial générique ne couvre pas. Cette page compare quatre hébergeurs dont les tarifs ont été lus dir
+- Comparatif hébergeur web 2026 : LWS, OVHcloud, o2switch, Hostinger, Infomaniak. Prix d\'appel et de renouvellement lus le 13/12/2026, LWS vs OVH.
+- LWS affiche 1,49€/mois, avec un prix barré de 3,99€/mois (renouvellement non chiffré). Cinq hébergeurs pour le marché français, prix lus au 13/12/2026.
+- **LWS affiche 1,49 € HT/mois la première année, avec un prix barré de 3,99 € HT/mois (renouvellement non chiffré). OVHcloud démarre à 1,59 € HT/mois (Starter, renouvellement 2,59 € HT) et Hostinger à 1,99 €/mois sur 48 mois (renouvellement 9,99 €). o2switch affiche 1,86 € HT/mois, sans renouvellemen
+- LWS affiche 1,49 € HT/mois la première année, avec un prix barré de 3,99 € HT/mois (renouvellement non chiffré). OVHcloud, marque française bien connue, affiche 1,59 € HT/mois pour Starter (renouvellement 2,59 € HT) et 2,99 € HT/mois pour Perso pendant 12 mois (renouvellement 5,99 € HT). Hostinger a
+- Hostinger : Premium 1,99 €/mois sur 48 mois, renouvellement 9,99 €/mois
+- Infomaniak : à partir de 10,91 CHF/mois (13/12/2026)
+- **Infomaniak affichait un prix catalogue** — 10,91 CHF/mois, sans saut annoncé au renouvellement, avec un essai gratuit de 30 jours (page lue le 13/12/2026).
+- **OVHcloud, marque d\'hébergement française bien connue : Starter 1,59 € HT/mois (renouvellement 2,59 € HT), Perso 2,99 € HT/mois pendant 12 mois (renouvellement 5,99 € HT).** Tarifs publics lus sur ovhcloud.com le 13/12/2026.
+- **Infomaniak :** 10,91 CHF/mois en tarif catalogue, sans saut annoncé au renouvellement (page lue le 13/12/2026), essai gratuit 30 jours. Entreprise suisse. 
+- **Hostinger :** Premium 1,99 €/mois (prépaiement 48 mois, 95,52 € à l\'avance), renouvellement 9,99 €/mois ; la boutique française affiche des prix en euros.
+- **OVHcloud :** marque française bien connue ; tarifs publics lus sur ovhcloud.com le 13/12/2026.
+- Quatre hébergeurs, un seul patron dans leurs grilles tarifaires : le prix d\'appel n\'est pas toujours celui que vous payez la deuxième année. [Infomaniak](https://www.infomaniak.com/) est la seule exception annoncée (page lue le 13/12/2026). Tarifs lus directement sur le site de chaque hébergeur le
+- Infomaniak est le seul hébergeur ici dont la page (lue le 13/12/2026) n\'annonce pas de saut au renouvellement ; LWS, OVHcloud et Hostinger affichent un tarif de renouvellement plus élevé ; o2switch ne publie pas le sien.
+- 1,99 €/mois (prépa. 48 mois)
+- L\'hébergement mutualisé, comme les forfaits o2switch, LWS ou Infomaniak de cette page, regroupe une seule base de données MySQL dans le même quota de disque que le reste du compte — suffisant pour un blog ou un petit CMS, pas pour une application avec sa propre table d\'utilisateurs, des événements
+- La règle standard est 3-2-1 : garder 3 copies des données, sur 2 types de stockage différents, avec 1 copie hors site. Une sauvegarde qui ne vit que sur le même serveur que le site ne compte pas, car une panne chez l\'hébergeur ou un problème de compte emporte le site et la sauvegarde ensemble. La p
+- La règle de sauvegarde 3-2-1 signifie 3 copies sur 2 types de stockage avec 1 copie hors site, et le stockage objet hors site de Backblaze B2, Cloudflare R2 ou Wasabi coûte environ 7-15$/To/mois (Cloudflare R2 passe à environ 18,50$ pour les nouveaux abonnements en 2027).
+- [Infomaniak](https://www.infomaniak.com/) est une option si un prix catalogue sans saut annoncé compte plus qu\'un tarif de première année au plus bas — 10,91 CHF/mois sans saut annoncé au renouvellement (page lue le 13/12/2026), et un essai de 30 jours pour tester avant de sortir la carte bancaire.
+- [o2switch](https://www.o2switch.fr/) — lu directement sur o2switch.fr, 13/12/2026 : 1,86 € HT/mois, paiement annuel, offre unique ; le renouvellement est annoncé « au tarif classique » sans montant.
+- [LWS](https://www.lws.fr/) — lu directement sur lws.fr, 13/12/2026 : Perso 1,49 € HT/mois (1,79 € TTC) la première année, prix barré 3,99 € HT/mois ; Starter 3,49 € HT/mois, Performance 6,99 € HT/mois.
+- [Infomaniak](https://www.infomaniak.com/) — lu sur infomaniak.com, 13/12/2026 : 10,91 CHF/mois en tarif catalogue, essai gratuit 30 jours, sans saut annoncé au renouvellement.
+- [Hostinger](https://www.hostinger.com/) — lu directement sur hostinger.com/fr, 13/12/2026 : Premium 1,99 €/mois (48 mois, 95,52 € à l\'avance), 9,99 €/mois au renouvellement ; Unlimited 2,99 €/mois, 16,99 €/mois au renouvellement.
+- OVHcloud ([ovhcloud.com](https://ovhcloud.com)) — marque d\'hébergement française bien connue ; prix lus sur ovhcloud.com le 13/12/2026 (Starter 1,59 € HT/mois, renouvellement 2,59 € HT ; Perso 2,99 € HT/mois pendant 12 mois, renouvellement 5,99 € HT).
+- [Prix Backblaze B2](https://www.backblaze.com/cloud-storage/pricing) — lu sur la page du fournisseur le 13/12/2026 : 6,95$/To/mois, 10 premiers Go gratuits, sortie gratuite jusqu\'à 3x les données stockées.
+- [Prix Cloudflare R2](https://developers.cloudflare.com/r2/pricing/) — lu sur la page du fournisseur le 13/12/2026 : 0,015$/Go/mois en stockage standard (0,0185$ dès le 01/01/2027 pour les nouveaux abonnements à l\'usage, dès le 15/03/2027 pour les existants), aucun frais de sortie, palier gratuit de
+- [Prix Wasabi](https://wasabi.com/pricing/) — lu sur la page du fournisseur le 13/12/2026 : 7,99$/To/mois fixe, sans frais de sortie ou d\'API séparés.
+- [Prix Neon](https://neon.com/pricing) — lu sur la page du fournisseur le 13/12/2026 : palier gratuit 100 heures de calcul/projet/mois, 1 Go de stockage/projet, 5 Go de sortie ; calcul payant à partir de 0,106$/heure.
+- [Prix Supabase](https://supabase.com/pricing) — lu sur la page du fournisseur le 13/12/2026 : palier gratuit 500 Mo de base de données, 1 Go de stockage, 50 000 utilisateurs actifs mensuels ; forfait Pro 25$/mois.
+- Infomaniak, d\'après sa page lue le 13/12/2026 : son tarif de 10,91 CHF/mois est un prix catalogue, sans saut annoncé au renouvellement ; vérifiez les conditions actuelles avant de commander. Un essai gratuit de 30 jours permet aussi de tester le service avant de payer.
+- OVHcloud est une marque d\'hébergement française bien connue ; ses tarifs publics (Starter, Perso) sont lus sur ovhcloud.com le 13/12/2026 et donnés à titre de référence.
+- Selon les relevés (LWS le 13/12/2026, OVHcloud le 13/12/2026), l\'offre d\'entrée d\'OVHcloud (Starter, 1,59 € HT/mois, renouvellement 2,59 € HT/mois) est affichée à 2,59 € HT/mois au renouvellement, alors que LWS (Perso, 1,49 € HT/mois la première année, prix barré 3,99 € HT/mois) ne chiffre pas so
+- LWS facture en euros HT (1,49 € HT/mois la première année, prix barré de 3,99 € HT ; renouvellement non chiffré) sans engagement affiché de 48 mois ; Hostinger propose 1,99 €/mois (Premium) à condition de payer 95,52 € d\'avance pour 48 mois, puis 9,99 €/mois. Sur la durée, le renouvellement compte 
+- Le stockage objet de Backblaze B2 (6,95$/To/mois), Cloudflare R2 (environ 15$/To/mois, environ 18,50$ pour les nouveaux abonnements en 2027, sans frais de sortie) ou Wasabi (7,99$/To/mois fixe) — tous lus sur la page de chaque fournisseur le 13/12/2026 — permet de stocker une sauvegarde complète d\'
+- LWS ou Hostinger : que comparer au-delà du prix ?
+- Regardez la fréquence des sauvegardes, le délai de remboursement et le nom de domaine inclus. Sur les pages lues le 13/12/2026, LWS annonce des sauvegardes journalières automatiques et une offre satisfait ou remboursé de 30 jours ; Hostinger annonce aussi 30 jours, avec des sauvegardes hebdomadaires
+- España y Sudamérica son dos mercados de hosting completamente distintos, con dos marcos legales de protección de datos distintos, y tratarlos como una sola región produce recomendaciones equivocadas. Esta guía los mantiene separados: una tabla para España con [Webempresa](https://www.webempresa.com/
+- Hosting con soporte en español y barato: Hostinger, Raiola, Dinahosting, SiteGround, Webempresa y DonWeb con precios leídos el 13 de diciembre de 2026.
+- España y Sudamérica son dos mercados de hosting distintos con dos leyes de privacidad distintas — esta guía mantiene las tablas y las reglas de cumplimiento separadas. Precios leídos en cada proveedor el 13 de diciembre de 2026 (WNPower, sin verificar).
+- **Precios leídos el 13 de diciembre de 2026 en euros: Hostinger Single 1,49 €/mes a 48 meses (renueva a 6,99 €), Dinahosting desde 2,75 €/mes, SiteGround 2,99 €/mes el primer año (renueva a 15,99 €) y Raiola Networks 8,95 €/mes (soporte 24/7 en español según su página).**
+- Para España, Webempresa (plan Maxi de WordPress, 8,94 €/mes con facturación anual y promoción del 75 %, sin IVA; precio normal 429 €/año) y Nominalia (1,67 € y 6,67 €/mes, sin etiquetar cuál es la renovación). Para Sudamérica, DonWeb atiende Argentina (desde ARS $3.500/mes en promoción a 48 meses, I
+- DonWeb (Argentina): desde ARS $3.500/mes en promoción a 48 meses (regular ARS $6.900/mes, IVA incluido)
+- **España: Nominalia** — su plan WordPress muestra dos precios mensuales, 1,67 € y 6,67 €, y su página no etiqueta cuál es la tarifa de entrada ni cuál la de renovación; presupueste el más alto. Según su página (leída el 13 de diciembre de 2026), su nivel "Microhosting" gratuito viene incluido con la
+- **Argentina: DonWeb** — plan Personal desde ARS $3.500/mes en promoción a 48 meses (ARS $3.900/mes a 12 meses; regular ARS $6.900/mes, IVA incluido). Según su página, al renovar a 1 año el plan Personal pasa a ARS $13.250/mes. El peso argentino es muy volátil: convierta a dólares con el tipo de camb
+- **Perú: WNPower** — la página leída el 13 de diciembre de 2026 muestra precios en pesos argentinos (Start desde AR$3.475/mes en promoción, renovación AR$13.900) y ninguno para Perú, así que no se pudo verificar la cifra anterior (0,96 US$/mes en promoción, 4,37 US$/mes de renovación, leída el 30 de 
+- Dos proveedores tienen precios leídos el 13 de diciembre de 2026 para el mercado español. [Webempresa](https://www.webempresa.com/) muestra su plan Maxi de WordPress a 8,94 €/mes con facturación anual y una promoción del 75 % (precio normal 429 €/año, unos 35,75 €/mes), sin IVA, y su página no indic
+- Cuatro proveedores más, con precios leídos el 13 de diciembre de 2026 en euros. [Hostinger](https://www.hostinger.com/es/hosting-web) muestra el plan Single a 1,49 €/mes con pago anticipado de 48 meses (71,52 € en total) y renovación a 6,99 €/mes; Premium cuesta 1,79 €/mes (renovación 9,99 €) y Unli
+- El 13 de diciembre de 2026, Raiola Networks (8,95 €/mes sin IVA) indicaba soporte 24/7 en español, Dinahosting (desde 2,75 €/mes, renovación 5,45 €) ofrecía soporte 24/7 «en tu idioma», y Hostinger (1,49 €/mes) y SiteGround (2,99 €/mes) tienen renovaciones de 6,99 € y 15,99 €/mes.
+- Sudamérica no es un solo mercado de hosting — cada país que sigue tiene su propio proveedor confirmado, y Colombia no tiene ninguno. Las cifras en pesos argentinos usan una moneda muy volátil: convierta a dólares con el tipo de cambio del día de la compra. [Hosting.cl](https://www.hosting.cl/) en Ch
+- ARS $3.500/mes promo (48 meses)
+- Sin precio en soles (ago.: US$0,96 → 4,37)
+- El hosting compartido, como los planes de Webempresa o Nominalia de esta página, incluye una única base de datos MySQL dentro de la misma cuota de disco que el resto de la cuenta — suficiente para un blog o un CMS pequeño, no para una aplicación con su propia tabla de usuarios, eventos de analítica,
+- La regla estándar es 3-2-1: mantener 3 copias de los datos, en 2 tipos de almacenamiento distintos, con 1 copia fuera del sitio. Una copia de seguridad que vive solo en el mismo servidor que el sitio web no cuenta, porque una caída del proveedor o un problema de cuenta se lleva por delante el sitio 
+- La regla de copias de seguridad 3-2-1 significa 3 copias en 2 tipos de almacenamiento con 1 copia externa, y el almacenamiento de objetos externo de Backblaze B2, Cloudflare R2 o Wasabi cuesta entre US$7 y US$15 por TB al mes (Cloudflare R2 sube a unos US$18,50 para nuevas suscripciones en 2027).
+- España y Sudamérica responden a leyes de privacidad distintas, y mezclarlas produce consejos de cumplimiento incorrectos para el mercado en el que no se está. **España** se rige por el RGPD (Reglamento General de Protección de Datos) de la UE — el mismo marco regulatorio que gobierna las decisiones 
+- Según su propia página, leída el 13 de diciembre de 2026, Raiola Networks ofrece soporte técnico 24/7 en español para España y Latinoamérica (Hosting SSD Inicio, 8,95 €/mes sin IVA, con centros de datos en Madrid). Dinahosting anuncia soporte 24/7 «en tu idioma» y un teléfono gratuito, sin nombrar e
+- Entre los precios leídos el 13 de diciembre de 2026, Hostinger Single es 1,49 €/mes con pago anticipado de 48 meses (71,52 € en total) y renueva a 6,99 €/mes; SiteGround StartUp es 2,99 €/mes sin IVA durante 12 meses y renueva a 15,99 €/mes; Dinahosting Básico y WordPress son 2,75 €/mes con contrato
+- Para un blog o un sitio pequeño basta un plan de hosting compartido o de WordPress. Compare tres cosas antes de contratar: el precio de renovación, cuántos meses se pagan por adelantado y si el soporte responde en su idioma. Los precios leídos el 13 de diciembre de 2026 están en la sección Hosting c
+- Según la página de Nominalia leída el 13 de diciembre de 2026, el nivel "Microhosting" viene incluido gratis con la compra de un dominio y no se vende como plan de hosting independiente; por eso no se compara aquí con los planes de pago.
+- DonWeb es la opción confirmada: el plan Personal cuesta desde ARS $3.500/mes en promoción a 48 meses (ARS $3.900/mes a 12 meses; regular ARS $6.900/mes, IVA incluido), y su página indica que al renovar a 1 año pasa a ARS $13.250/mes. Como el peso argentino es muy volátil, convierta a dólares con el 
+- No del todo. Según la información de su página leída el 30 de agosto de 2026, WNPower es de fundación argentina y su infraestructura funciona sobre AWS en lugar de servidores dedicados en Perú. Sigue siendo la opción identificada para Perú, pero el 13 de diciembre de 2026 su página solo mostraba pre
+- El almacenamiento de objetos de Backblaze B2 (US$6,95/TB al mes), Cloudflare R2 (unos US$15/TB al mes, unos US$18,50 para nuevas suscripciones en 2027, sin tarifas de salida) o Wasabi (US$7,99/TB al mes fijo) — todos leídos en la página de cada proveedor el 13-12-2026 — permite guardar una copia de 
+- Además del precio, ¿qué debo comparar en un hosting?
+- Compare la frecuencia de las copias de seguridad, el plazo de reembolso y el soporte. En las páginas leídas el 13 de diciembre de 2026, Hostinger indica copias semanales en el plan de entrada y diarias en los superiores, con 30 días de reembolso; SiteGround anuncia copias diarias gratuitas; Dinahost
+- [Webempresa](https://www.webempresa.com/) — precio del plan de hosting WordPress, leído en la página de Webempresa el 2026-12-13.
+- [Nominalia](https://www.nominalia.com/) — precios de entrada y renovación, leído directamente en Nominalia el 2026-12-13; la página no etiqueta cuál de los dos precios es el de renovación.
+- [DonWeb](https://www.donweb.com/) — precio de promoción y precio regular en ARS para Argentina, leído directamente en DonWeb el 2026-12-13.
+- [Hosting.cl](https://www.hosting.cl/) — precio anual en CLP para Chile, leído en la página de Hosting.cl el 2026-12-13.
+- [WNPower](https://www.wnpower.com/) — precios de entrada y renovación para Perú, cifras del 2026-08-30, no verificables; el 2026-12-13 la página mostraba solo precios en pesos argentinos (Start AR$3.475, renovación AR$13.900; Pro AR$5.373; Elite AR$11.901, pago anual).
+- [Hostinger](https://www.hostinger.com/es/hosting-web) — planes Single, Premium y Unlimited a 48 meses y sus renovaciones, leídos directamente el 2026-12-13; la página no indica IVA ni idioma de soporte.
+- [Raiola Networks](https://raiolanetworks.com/hosting-web/) — precios mensuales sin IVA, centros de datos en Madrid y soporte 24/7 en español, leídos directamente el 2026-12-13.
+- [Dinahosting](https://dinahosting.com/hosting) — precios con contratación anual y renovación, soporte 24/7 «en tu idioma» y teléfono gratuito, leídos directamente el 2026-12-13.
+- [SiteGround](https://www.siteground.es/hosting-web.htm) — StartUp, GrowBig y GoGeek a 12 meses y sus renovaciones, sin IVA, leídos directamente el 2026-12-13.
+- [Precios de Backblaze B2](https://www.backblaze.com/cloud-storage/pricing) — leído en la página del proveedor el 13-12-2026: US$6,95/TB al mes, primeros 10 GB gratis, salida gratuita hasta 3x los datos almacenados.
+- [Precios de Cloudflare R2](https://developers.cloudflare.com/r2/pricing/) — leído en la página del proveedor el 13-12-2026: US$0,015/GB al mes en almacenamiento estándar (US$0,0185 desde el 01-01-2027 para nuevas suscripciones de pago por uso y desde el 15-03-2027 para las existentes), sin tarifas d
+- [Precios de Wasabi](https://wasabi.com/pricing/) — leído en la página del proveedor el 13-12-2026: US$7,99/TB al mes fijo, sin tarifas separadas de salida o de API.
+- [Precios de Neon](https://neon.com/pricing) — leído en la página del proveedor el 13-12-2026: nivel gratuito 100 horas de cómputo/proyecto/mes, 1 GB de almacenamiento/proyecto, 5 GB de salida; cómputo pago desde US$0,106/hora.
+- [Precios de Supabase](https://supabase.com/pricing) — leído en la página del proveedor el 13-12-2026: nivel gratuito 500 MB de base de datos, 1 GB de almacenamiento, 50.000 usuarios activos mensuales; plan Pro US$25/mes.
+- Este guia compara preços de entrada e de renovação de hospedagem de site no Brasil, em reais, lidos nos sites dos provedores em 13 de dezembro de 2026. [Hostinger](https://www.hostinger.com/br/hospedagem-de-sites), [HostGator Brasil](https://www.hostgator.com.br/), [KingHost](https://www.kinghost.co
+- Hostinger, Locaweb, KingHost e HostGator comparadas em 2026: preço de entrada e de renovação em reais, lidos nos sites em 13/12/2026, e a LGPD.
+- **Em 13 de dezembro de 2026, a Hostinger mostrava R$ 5,99/mês no plano Single (48 meses, R$ 287,52 à vista) e renovação a R$ 23,99/mês. A Locaweb Go custa R$ 5,90/mês no primeiro ciclo e a KingHost Hospedagem I, R$ 5,99/mês.**
+- **A Hostinger mostra preços em reais, mas o valor de entrada exige 48 meses pré-pagos:** o plano Single sai por R$ 5,99/mês e renova a R$ 23,99/mês, cerca de 4 vezes mais (lido em 13/12/2026).
+- **A KingHost (Hospedagem I a R$ 5,99/mês, II a R$ 10,99, III a R$ 15,99) não informa qual período corresponde a cada valor nem o preço de renovação em reais** (lido em 13/12/2026); a página oferece ciclos mensal, anual e bienal e diz que na renovação vale o preço regular. Confirme antes de contratar
+- **Na Locaweb o valor é promocional:** Go R$ 5,90/mês, Hospedagem I R$ 10,90 e II R$ 16,90 no primeiro ciclo, contra R$ 27,90, R$ 42,90 e R$ 67,90 riscados; o pagamento é integral e antecipado e a página não informa o preço de renovação (lido em 13/12/2026).
+- **Na HostGator Brasil, o Plano P sai por R$ 10,09/mês (R$ 361,61 por 3 anos, mais 3 meses grátis), o M por R$ 11,49 e o Turbo por R$ 18,69**; a página lida em 13/12/2026 não informa o preço de renovação.
+- Preços em reais lidos nos sites em 13/12/2026; veja a seção Fontes para saber o que cada página informava e o que não informava.
+- R$ 5,99/mês (Hospedagem I)
+- Não informado (cheio R$ 27,90)
+- A hospedagem compartilhada, como os planos da Hostinger, KingHost ou Locaweb desta página, inclui um único banco de dados MySQL dentro da mesma cota de disco do resto da conta — suficiente para um blog ou um CMS pequeno, não para uma aplicação com tabela de usuários própria, eventos de analytics, ou
+- A regra padrão é 3-2-1: manter 3 cópias dos dados, em 2 tipos diferentes de armazenamento, com 1 cópia fora do local. Um backup que vive só no mesmo servidor do site não conta, porque uma queda do provedor ou um problema de conta derruba o site e o backup juntos. A maioria dos planos de hospedagem c
+- A regra de backup 3-2-1 significa 3 cópias em 2 tipos de armazenamento com 1 cópia externa, e o armazenamento de objetos externo da Backblaze B2, Cloudflare R2 ou Wasabi custa cerca de US$7-15/TB por mês (a Cloudflare R2 sobe para cerca de US$18,50 nas novas assinaturas em 2027).
+- Se você quer um preço em reais com a renovação publicada, a [Hostinger](https://www.hostinger.com/br/hospedagem-de-sites) é a opção da tabela com esse dado — reserve orçamento para o pré-pagamento de 48 meses e para o salto na renovação (de R$ 5,99 para R$ 23,99/mês no plano Single). Compare também 
+- Entre os preços em reais lidos em 13/12/2026, a Locaweb Go (R$ 5,90/mês no primeiro ciclo), a Hostinger Single (R$ 5,99/mês com 48 meses pré-pagos) e a KingHost Hospedagem I (R$ 5,99/mês) ficam praticamente empatadas, seguidas pela HostGator Plano P (R$ 10,09/mês). O mais barato no primeiro mês não 
+- Pelos preços lidos em 13/12/2026, a Hostinger Single tem a entrada menor (R$ 5,99/mês por 48 meses, renovando a R$ 23,99/mês); a HostGator Plano P custa R$ 10,09/mês no contrato de 3 anos e a página não informa a renovação. Compare o prazo de pré-pagamento e o valor de renovação antes de decidir.
+- Sim. A página brasileira lida em 13/12/2026 mostra os planos em reais: Single R$ 5,99/mês (R$ 287,52 por 48 meses), renovando a R$ 23,99/mês. Compare a página de cada provedor antes de contratar.
+- Na página brasileira lida em 13/12/2026, o plano Single custa R$ 5,99/mês vinculado a um pré-pagamento de 48 meses (R$ 287,52 à vista) e a renovação automática é de R$ 23,99/mês pelo mesmo período, cerca de 4 vezes mais. Premium (R$ 9,99/mês) renova a R$ 38,99 e Unlimited (R$ 12,99/mês) a R$ 64,99. 
+- Na página lida em 13/12/2026: Plano P R$ 10,09/mês (R$ 361,61 por 3 anos, mais 3 meses grátis), Plano M R$ 11,49 (R$ 412,17) e Turbo R$ 18,69 (R$ 670,22). O preço de renovação não aparece; confirme antes de contratar.
+- A KingHost mostra Hospedagem I a R$ 5,99/mês, II a R$ 10,99 e III a R$ 15,99, mas não indica qual ciclo (mensal, anual ou bienal) corresponde a cada valor e diz apenas que na renovação será cobrado o preço regular, sem valor em reais (página lida em 13/12/2026). Confirme o custo de renovação diretam
+- Armazenamento de objetos da Backblaze B2 (US$6,95/TB por mês), Cloudflare R2 (cerca de US$15/TB por mês, cerca de US$18,50 nas novas assinaturas em 2027, sem taxas de saída) ou Wasabi (US$7,99/TB por mês fixo) — todos lidos na página de cada provedor em 13/12/2026 — permite guardar um backup complet
+- Além do preço, o que comparar numa hospedagem de site?
+- Compare a frequência do backup, o prazo de reembolso e o que acontece na renovação. Nas páginas lidas em 13/12/2026, a Hostinger informa backup semanal no plano de entrada e diário nos superiores, com 30 dias para pedir reembolso; a KingHost informa backup diário guardado por 7 dias e reembolso em a
+- [Preços da Hostinger](https://www.hostinger.com/br/hospedagem-de-sites) — lidos diretamente na página brasileira em 13/12/2026: Single R$ 5,99/mês (R$ 287,52 por 48 meses), renovação R$ 23,99/mês; Premium R$ 9,99/mês, renovação R$ 38,99; Unlimited R$ 12,99/mês, renovação R$ 64,99.
+- [HostGator Brasil](https://www.hostgator.com.br/hospedagem-de-sites) — lido em 13/12/2026: Plano P R$ 10,09/mês (R$ 361,61 por 3 anos + 3 meses), M R$ 11,49, Turbo R$ 18,69; renovação não informada; até 30 dias de reembolso.
+- [KingHost](https://king.host/hospedagem-de-sites) — lido em 13/12/2026: Hospedagem I R$ 5,99, II R$ 10,99, III R$ 15,99 por mês, ciclos mensal/anual/bienal sem indicar qual valor vale para qual ciclo; renovação ao preço regular, sem valor.
+- [Locaweb](https://www.locaweb.com.br/hospedagem-de-sites/) — lido em 13/12/2026: Go R$ 5,90, Hospedagem I R$ 10,90, II R$ 16,90 por mês no primeiro ciclo (riscados R$ 27,90, R$ 42,90, R$ 67,90), pagamento integral e antecipado; renovação não informada.
+- [Preços da Backblaze B2](https://www.backblaze.com/cloud-storage/pricing) — lido na página do provedor em 13/12/2026: US$6,95/TB por mês, primeiros 10 GB grátis, saída gratuita até 3x os dados armazenados.
+- [Preços da Cloudflare R2](https://developers.cloudflare.com/r2/pricing/) — lido na página do provedor em 13/12/2026: US$0,015/GB por mês em armazenamento padrão (US$0,0185 a partir de 01/01/2027 para novas assinaturas por uso e de 15/03/2027 para as atuais), sem taxas de saída, nível gratuito de 10 
+- [Preços da Wasabi](https://wasabi.com/pricing/) — lido na página do provedor em 13/12/2026: US$7,99/TB por mês fixo, sem taxas separadas de saída ou de API.
+- [Preços da Neon](https://neon.com/pricing) — lido na página do provedor em 13/12/2026: nível gratuito 100 horas de computação/projeto/mês, 1 GB de armazenamento/projeto, 5 GB de saída; computação paga a partir de US$0,106/hora.
+- [Preços da Supabase](https://supabase.com/pricing) — lido na página do provedor em 13/12/2026: nível gratuito 500 MB de banco de dados, 1 GB de armazenamento, 50.000 usuários ativos mensais; plano Pro US$25/mês.
+- **يعرض Hostinger سعرًا تمهيديًا 1.99 دولار شهريًا مع دفع مسبق لمدة 48 شهرًا ويتجدد بسعر 10.99 دولار شهريًا، وتبلغ خطة Personal لدى ArabHosters 37.80 دولار سنويًا (نحو 3.15 دولار شهريًا)؛ وكلاهما يحتسب الفواتير بالدولار الأمريكي على الصفحة العالمية التي قُرئت، لا بعملة الخليج المحلية.**
+- **يعرض Hostinger سعرًا تمهيديًا 1.99 دولار شهريًا يتطلب دفعًا مسبقًا لمدة 48 شهرًا (95.52 دولار مقدمًا) ويتجدد بسعر 10.99 دولار شهريًا** — بزيادة تقارب 5.5 أضعاف (قُرئ من الصفحة العالمية بتاريخ 2026-12-13).
+- **ArabHosters يعرض الأسعار بالدولار الأمريكي (الصفحة التي قُرئت بتاريخ 2026-12-13) وليس بعملة الخليج المحلية**، رغم هويته العربية الشاملة — لا تفترض أن سعر الدفع سيكون بالريال السعودي أو الدرهم الإماراتي دون التحقق أولًا.
+- قُرئ سعر [Hostinger](https://www.hostinger.com/) من صفحته العالمية بتاريخ 2026-12-13 وسعر [ArabHosters](https://www.arabhosters.com/) بتاريخ 2026-12-13؛ أما GoDaddy وNamecheap فمُدرجان للاطلاع فقط ولم تتم إعادة تسعيرهما هذه المرة.
+- 1.99 دولار/شهر (دفع مسبق 48 شهر)
+- تُضمّن الاستضافة المشتركة، مثل خطط Hostinger أو ArabHosters في هذه الصفحة، قاعدة بيانات MySQL واحدة ضمن نفس حصة القرص المخصصة لبقية الحساب — وهذا كافٍ لمدونة أو نظام إدارة محتوى صغير، وليس لتطبيق له جدول مستخدمين خاص أو أحداث تحليلات أو تخزين متجهات/embeddings تحتاجه ميزة ذكاء اصطناعي. لهذا الغرض، ت
+- القاعدة المعيارية هي 3-2-1: الاحتفاظ بثلاث نسخ من البيانات، على نوعين مختلفين من التخزين، مع نسخة واحدة خارج الموقع. لا تُحتسب النسخة الاحتياطية التي تعيش فقط على نفس خادم الموقع، لأن انقطاع خدمة المزود أو مشكلة في الحساب يعطّل الموقع والنسخة الاحتياطية معًا. تتضمن معظم خطط الاستضافة المشتركة، بما ف
+- تعني قاعدة النسخ الاحتياطي 3-2-1 ثلاث نسخ على نوعين من التخزين مع نسخة واحدة خارج الموقع، ويكلف التخزين الكائني خارج الموقع من Backblaze B2 أو Cloudflare R2 أو Wasabi نحو 7-15 دولارًا لكل تيرابايت شهريًا (ويرتفع Cloudflare R2 إلى نحو 18.50 دولار للاشتراكات الجديدة في 2027).
+- نعم، الصفحة العالمية لـHostinger متاحة للقراء في المنطقة. سعره التمهيدي 1.99 دولار شهريًا يتطلب دفعًا مسبقًا لمدة 48 شهرًا (95.52 دولار مقدمًا) ويتجدد بسعر 10.99 دولار شهريًا — بزيادة تقارب 5.5 أضعاف — لذا خطط لسعر التجديد وليس السعر المعلن.
+- يكلف التخزين الكائني من Backblaze B2 (6.95 دولار لكل تيرابايت شهريًا) أو Cloudflare R2 (نحو 15 دولارًا لكل تيرابايت شهريًا، ونحو 18.50 دولار للاشتراكات الجديدة في 2027، دون رسوم نقل خارجي) أو Wasabi (7.99 دولار لكل تيرابايت شهريًا ثابتة) — جميعها قُرئت من صفحة كل مزود بتاريخ 2026-12-13 — أقل بكثير م
+- ما الذي ينبغي مقارنته غير السعر؟
+- قارن تكرار النسخ الاحتياطي، ومدة استرداد المبلغ، وأوقات الدعم الفني، وهل يشمل العرض اسم نطاق. في صفحة Hostinger العالمية التي قُرئت بتاريخ 2026-12-13: نسخ احتياطي أسبوعي في الخطة الأساسية ويومي في الخطط الأعلى، وضمان استرداد خلال 30 يومًا. لم تختبر PromptQuorum هذه الخدمات. احتفظ دائمًا بنسخة خاصة ب
+- [أسعار Hostinger](https://www.hostinger.com/) — قُرئت من الصفحة العالمية لـHostinger (خطة Premium) بتاريخ 2026-12-13. السعر التمهيدي 1.99 دولار شهريًا يتطلب دفعًا مسبقًا لمدة 48 شهرًا؛ ويتجدد بسعر 10.99 دولار شهريًا.
+- [أسعار ArabHosters](https://www.arabhosters.com/) — تم التحقق مباشرة على ArabHosters بتاريخ 2026-12-13. خطة Personal بسعر 37.80 دولار سنويًا، مسعّرة بالدولار الأمريكي.
+- [أسعار Backblaze B2](https://www.backblaze.com/cloud-storage/pricing) — تمت قراءته من صفحة المزود بتاريخ 2026-12-13: 6.95 دولار لكل تيرابايت شهريًا، أول 10 جيجابايت مجانًا، نقل خارجي مجاني حتى 3 أضعاف البيانات المخزنة.
+- [أسعار Cloudflare R2](https://developers.cloudflare.com/r2/pricing/) — تمت قراءته من صفحة المزود بتاريخ 2026-12-13: 0.015 دولار لكل جيجابايت شهريًا للتخزين القياسي (0.0185 دولار من 2027-01-01 للاشتراكات الجديدة بالدفع حسب الاستخدام، ومن 2027-03-15 للحالية)، دون رسوم نقل خارجي، مستوى مجاني بسعة 10 جي
+- [أسعار Wasabi](https://wasabi.com/pricing/) — تمت قراءته من صفحة المزود بتاريخ 2026-12-13: 7.99 دولار لكل تيرابايت شهريًا ثابتة، دون رسوم نقل خارجي أو واجهة برمجية منفصلة.
+- [أسعار Neon](https://neon.com/pricing) — تمت قراءته من صفحة المزود بتاريخ 2026-12-13: مستوى مجاني 100 ساعة حوسبة/مشروع/شهريًا، 1 جيجابايت تخزين/مشروع، 5 جيجابايت نقل خارجي؛ الحوسبة المدفوعة تبدأ من 0.106 دولار لكل ساعة.
+- [أسعار Supabase](https://supabase.com/pricing) — تمت قراءته من صفحة المزود بتاريخ 2026-12-13: مستوى مجاني 500 ميجابايت قاعدة بيانات، 1 جيجابايت تخزين، 50,000 مستخدم نشط شهريًا؛ خطة Pro بسعر 25 دولار شهريًا.
+- 2026年時点で価格を確認できる日本国内のレンタルサーバーは、[Xserver](https://www.xserver.ne.jp/)と[ロリポップ！](https://lolipop.jp/)の2社です。どちらも月額は契約期間で変わり、表示価格だけを見て判断すると誤解を招きます。ロリポップ！の最安「エコノミー」プランは「シンプルなHTMLサイト向け」で、MySQLやWordPress対応の記載がありません。本記事では価格を比較する前に、各プランで「できること・できないこと」を先に示します。価格は2026年12月13日に各社の公式サイトで確認したものです。
+- エックスサーバー（Xserver）とロリポップ！を2026年12月13日の公式価格で比較。36ヶ月契約はXserverが月額990円から、ロリポップ！が月額121円から。契約期間とWordPress対応の違い、APPI対応を解説。
+- Xserver vs ロリポップ！ — ロリポップ！の最安プランにはWordPress対応の記載がないため、本記事では価格より先にプランの機能を比較します。2026年12月に各社公式サイトで確認した最新価格。
+- **Xserverのスタンダードは36ヶ月契約で月額990円（12ヶ月契約は1,100円）で、WordPressに対応しています。ロリポップ！の月額121円（36ヶ月契約）のエコノミープランは「シンプルなHTMLサイトに」とされ、MySQLやWordPress対応の記載がありません — WordPressを使う場合はライト以上かXserverを比較してください。**
+- **本記事で価格を確認した2社のうち、公式ページでWordPress対応を確認できたのはXserverと、ロリポップ！のライト以上です。** Xserverスタンダードは36ヶ月契約で月額990円。ロリポップ！はライトが36ヶ月契約で月額330円から、月額121円のエコノミーはWordPress対応の記載がありません。
+- **契約期間によって月額料金が変わる。** Xserverスタンダードは36ヶ月990円、12ヶ月1,100円、3ヶ月1,320円。ロリポップ！ライトは36ヶ月330円、12ヶ月539円です。
+- **ロリポップ！の月額121円（エコノミー）にはWordPress対応の記載がない。** 公式プラン比較ページでは「シンプルなHTMLサイト向け」とされ、MySQL・WordPress対応の記載がない。最安価格が自分の用途に使えるとは限らないので、プランの仕様を先に確認する。
+- [Xserver](https://www.xserver.ne.jp/)と[ロリポップ！](https://lolipop.jp/)はどちらも月額が契約期間で変わります（2026年12月13日確認）。Xserverは税込で、スタンダードが36ヶ月990円・24ヶ月1,045円・12ヶ月1,100円・6ヶ月1,210円・3ヶ月1,320円、プレミアムは36ヶ月1,980円、ビジネスは36ヶ月3,960円。初期費用0円、10日間の無料お試しがあります。ロリポップ！は36ヶ月契約でエコノミー121円、ライト330円、スタンダード605円、ハイスピード660円、エンタープライズ2,420円（税込・税
+- Xserver（36ヶ月契約で月額990円）はWordPressに対応しているが、ロリポップ！の最安である月額121円のエコノミープランにはMySQL・WordPress対応の記載がない。
+- 990円/月（36ヶ月）、1,100円（12ヶ月）
+- ロリポップ！の月額121円「エコノミー」プランは、公式プラン比較ページで「シンプルなHTMLサイト向け」とされ、MySQL・WordPress対応の記載がありません。WordPressが必要な場合は、エコノミー価格ではなく上位プランとXserverを比較してください。
+- XserverやロリポップのようなプランではMySQLデータベースが1つ、アカウント全体と同じディスク容量の中に含まれています — ブログや小規模なCMSには十分ですが、独自のユーザーテーブルや分析イベント、AI機能に必要なベクトル／embeddingストレージを持つアプリケーションには不十分です。そのためには、ウェブホスティングとは別の製品であるマネージドデータベースが必要です。**[Neon](https://neon.com/pricing)** はサーバーレスPostgres上で動作し、無料枠（プロジェクトあたり月100計算時間、プロジェクトあたり1GBストレージ、5GBの送信量、20
+- 標準的なルールは3-2-1方式です：データのコピーを3つ持ち、2種類の異なるストレージに保存し、そのうち1つはサイト外に置きます。サイトと同じサーバー上にしかないバックアップはカウントされません。プロバイダー側の障害やアカウントの問題が起きれば、サイトとバックアップが同時に失われるためです。本記事のプランを含め、ほとんどの共有ホスティングプランには自動バックアップ機能が含まれていますが、唯一のコピーとして頼る前に、保存期間（何日前まで復元できるか）と、復元がセルフサービスかサポートへの問い合わせが必要かを確認してください。サイト外のコピーには、ギガバイト単位で課金されるオブジェクトストレージが
+- 3-2-1バックアップルールとは、2種類のストレージに3つのコピーを持ち、うち1つをサイト外に置くことを意味し、Backblaze B2・Cloudflare R2・Wasabiのサイト外オブジェクトストレージは1TBあたり月7〜15ドル程度で利用できる（Cloudflare R2の新規契約は2027年から約18.50ドル）。
+- WordPressやデータベース対応が必要な汎用サイトを運用するなら[Xserver](https://www.xserver.ne.jp/)を選び、契約期間ごとの月額を公式ページで確認してから契約を検討してください。[ロリポップ！](https://lolipop.jp/)を選ぶ場合は、WordPressやデータベースが必要ならエコノミーより上位のプランを選んでください — 月額121円のエコノミーは公式ページ上「シンプルなHTMLサイト向け」で、WordPress対応の記載がありません。
+- 本記事で価格を確認した2社では、Xserver（36ヶ月契約で月額990円）と、ロリポップ！のライト以上（36ヶ月契約で月額330円から）がWordPressに使えます。ロリポップ！の月額121円「エコノミー」にはWordPress対応の記載がありません。
+- WordPressやデータベースを使い、毎日の自動バックアップ（過去14日分）も重視するならXserver（エックスサーバー）が向いています。36ヶ月契約のスタンダードは月額990円（税込）、初期費用0円です。費用を抑えるならロリポップ！のライト（36ヶ月で月額330円から）も候補です。月額121円のエコノミーは「シンプルなHTMLサイトに」とされ、WordPress対応の記載がありません。
+- 公式プラン比較ページでは、ロリポップ！の月額121円「エコノミー」は「シンプルなHTMLサイト向け」とされ、MySQL・WordPress対応の記載がありません。WordPressが必要な場合は、ライト以上のプランを選ぶか、Xserverを利用してください。
+- Xserverもロリポップ！も、長い期間をまとめて契約するほど月額が下がる料金体系です。Xserverスタンダードは36ヶ月契約で月額990円、12ヶ月で1,100円、3ヶ月で1,320円です。広告されている低価格は長期契約が条件になります。
+- 時期によって実施されます。本記事の金額は2026年12月13日に公式価格ページで確認した通常価格で、割引キャンペーンは含みません。申し込み前に公式ページで実施状況を確認してください。
+- Backblaze B2（1TBあたり月6.95ドル）、Cloudflare R2（1TBあたり約15ドル、2027年からの新規契約は約18.50ドル、送信量課金なし）、Wasabi（1TBあたり月7.99ドルの固定料金）のオブジェクトストレージは、いずれも2026-12-13時点の各社公式ページの記載で、Backblaze B2とCloudflare R2では一般的な小規模サイトの完全なバックアップを月1ドル未満で保存できます（保存したGB数に応じた課金）。Wasabiは1アカウントあたり1TBのアクティブストレージを最低課金量とするため（月7.99ドル以上）、大きなバックアップ向きです。い
+- 契約期間で比べると、XserverとロリポップのWordPress向けプランはいくらですか？
+- 2026年12月13日に公式サイトで確認した月額は、Xserverスタンダードが36ヶ月990円・12ヶ月1,100円・3ヶ月1,320円、ロリポップ！ライトが36ヶ月330円・12ヶ月539円です。長期契約は総額の前払いになるため、使う期間を決めてから選んでください。PromptQuorumは両サービスの速度や安定性を検証していません。
+- バックアップの保存期間と費用、無料お試しの有無です。公式ページでは、Xserverが毎日の自動バックアップ（Web・メール・MySQLを過去14日分）と10日間の無料お試しを、ロリポップ！が10日間の無料お試しと有料オプションの7世代バックアップを案内しています（2026年12月13日確認）。どちらの場合も、サーバー外に自分のコピーを持ってください。
+- [Xserver](https://www.xserver.ne.jp/) — 契約期間別の通常価格を2026-12-13にXserver公式サイトで確認（36ヶ月契約：スタンダード990円、プレミアム1,980円、ビジネス3,960円。税込）。
+- [ロリポップ！](https://lolipop.jp/) — 契約期間別の月額価格（36ヶ月：エコノミー121円、ライト330円、スタンダード605円、ハイスピード660円、エンタープライズ2,420円）を2026-12-13に公式サイトで確認。税込・税抜の表記はなし。エコノミーは[公式プラン比較ページ](https://lolipop.jp/service/plan/)で「シンプルなHTMLサイトに」とされ、MySQL・WordPress対応の記載がない。
+- [個人情報保護委員会（PPC）：個人情報保護法等](https://www.ppc.go.jp/personalinfo/) — APPIの所管機関による法令・ガイドラインのページ。2026-12-13に確認。
+- [Backblaze B2の価格](https://www.backblaze.com/cloud-storage/pricing) — 2026-12-13時点の公式ページの記載：1TBあたり月6.95ドル、最初の10GBは無料、保存データ量の3倍まで送信無料。
+- [Cloudflare R2の価格](https://developers.cloudflare.com/r2/pricing/) — 2026-12-13時点の公式ページの記載：標準ストレージ1GBあたり月0.015ドル（従量課金の新規契約は2027-01-01、既存契約は2027-03-15から0.0185ドル）、送信課金なし、10GBの無料枠。
+- [Wasabiの価格](https://wasabi.com/pricing/) — 2026-12-13時点の公式ページの記載：1TBあたり月7.99ドルの固定料金、送信量・APIの個別課金なし。
+- [Neonの価格](https://neon.com/pricing) — 2026-12-13時点の公式ページの記載：無料枠はプロジェクトあたり月100計算時間、プロジェクトあたり1GBストレージ、5GBの送信量。有料の計算は1計算時間あたり0.106ドルから。
+- [Supabaseの価格](https://supabase.com/pricing) — 2026-12-13時点の公式ページの記載：無料枠はデータベース500MB、ストレージ1GB、月間アクティブユーザー50,000人。Proプランは月25ドル。
+- 本指南面向全球华语读者，而不仅仅是中国大陆境内的读者——这两类读者面对的服务商和合规规则并不相同，下文会分开讨论。[阿里云](https://www.alibabacloud.com/)和[腾讯云](https://www.tencentcloud.com/)的价格是面向中国大陆用户的参考价格（2026年12月13日读取自官网）；对于中国大陆以外的读者，[Hostinger](https://www.hostinger.com/)是价格已核实的全球预算型选择（2026年12月13日读取自美国站）。活动价格需要在下单前再次确认是否仍然有效。
+- 2026年面向华语读者的网站主机价格：阿里云（99元/年ECS活动价）、腾讯云（每月45元）、Hostinger（需一次预付48个月，每月1.99美元起，续费每月10.99美元）。附PIPL与数据安全法说明。
+- **面向中国大陆用户的主机，阿里云（经济型e ECS，2核2G，99元/年）和腾讯云（轻量应用服务器每月45元，12个月预付459元，约85折）的价格读取自官网（2026年12月13日）。面向全球华语读者的一般受众，Hostinger（预付48个月的每月价1.99美元，续费每月10.99美元，2026年12月13日读取自美国站）是价格已核实的全球预算型选择。活动价格可能调整——下单前请再次确认。**
+- 面向中国大陆用户的主机，阿里云有99元/年的经济型e ECS实例（2核2G、3M固定带宽、40G系统盘，页面标注续费同价至2029年3月31日）；腾讯云的轻量应用服务器为每月45元，12个月预付459元（约85折）。面向中国大陆以外、希望使用全球预算型主机的读者，Hostinger需一次预付48个月，预付期内每月价为1.99美元，续费为每月10.99美元。价格可能变动——下单前请确认实时价格。
+- 阿里云：经济型e ECS 99元/年（约每月8.25元），页面标注续费同价至2029年
+- Hostinger：预付48个月的每月价1.99美元，续费每月10.99美元——涨幅明显
+- **阿里云：经济型e ECS 99元/年**（2核2G、3M固定带宽、40G系统盘），[活动页](https://www.aliyun.com/activity/ecs/99program)标注新老用户同享、续费同价至2029年3月31日（2026年12月13日读取）。
+- **腾讯云：标准每月45元**，同规格轻量应用服务器，12个月预付459元（约85折）（2026年12月13日读取自官网）。
+- **Hostinger是价格已核实的全球预算型选择**，预付48个月的每月价为1.99美元，续费每月10.99美元——涨幅值得提前预算。
+- 阿里云和腾讯云面向大陆用户的价格读取自官网（2026年12月13日）。阿里云的99元/年是经济型e ECS实例（2核2G、3M固定带宽、40G系统盘），活动页标注续费同价至2029年3月31日。腾讯云的每月45元是轻量应用服务器价格，12个月预付459元（约85折）。Hostinger是面向中国大陆以外读者、价格已核实的全球预算型选择：预付48个月的每月价为1.99美元，续费每月10.99美元——这是需要提前预算的实际涨幅。Namecheap和Bluehost是常见的全球替代选择，本文仅将其列为选项，因为本轮未核实二者的现价。华为云在这一领域也有产品，但本轮未核实其价格，因此本文未列出价格或链
+- 阿里云（经济型e ECS 99元/年）和腾讯云（轻量应用服务器每月45元）是面向大陆用户的价格参考（2026年12月13日）；Hostinger（预付48个月的每月价1.99美元，续费10.99美元）是价格已核实的全球预算型选择。
+- 1.99美元/月（预付48个月）→续费10.99美元/月
+- 阿里云99元/年是活动价，适用条件以[活动页](https://www.aliyun.com/activity/ecs/99program)为准。下单前请确认活动是否仍在进行。
+- 像阿里云、腾讯云或Hostinger这样的共享主机方案，会在账户相同的磁盘配额内附带一个MySQL数据库——这对博客或小型CMS来说已经足够，但对于拥有独立用户表、分析事件，或AI功能所需的向量/embedding存储的应用程序则远远不够。这时，托管数据库是一个与网站主机完全独立的产品。**[Neon](https://neon.com/pricing)** 基于无服务器Postgres运行，提供免费套餐——每个项目每月100计算小时、每个项目1GB存储、5GB出站流量，2026-12-13读取自neon.com——闲置时会自动挂起至零成本，超出免费套餐后按使用量计费（计算费用起价为每计算小时
+- 标准规则是3-2-1原则：保留3份数据副本，存放在2种不同类型的存储介质上，其中1份放在异地。仅存放在网站所在服务器上的备份不算数，因为服务商故障或账户问题会同时导致网站和备份一起失效。包括本文提到的方案在内，大多数共享主机方案都包含某种自动备份功能，但在把它当作唯一副本依赖之前，请先确认保留窗口（能回溯恢复多少天前的数据），以及恢复是自助操作还是需要提交工单。对于异地副本，按GB计费的对象存储是标准选择：**[Backblaze B2](https://www.backblaze.com/cloud-storage/pricing)** 收费为每TB每月6.95美元，前10GB免费，出站流量
+- 3-2-1备份原则意味着在2种存储介质上保留3份副本，其中1份放在异地，而Backblaze B2、Cloudflare R2或Wasabi的异地对象存储费用约为每TB每月7-15美元（2027年起Cloudflare R2新订阅约18.50美元）。
+- 如果你的业务面向中国大陆用户，可考虑[阿里云](https://www.alibabacloud.com/)的99元/年ECS实例，或[腾讯云](https://www.tencentcloud.com/)轻量应用服务器（2026年12月13日读取自官网）——使用大陆主机可能减少跨境传输方面的合规问题，但具体仍取决于你的业务，请咨询法律专业人士。如果你运营的是面向全球华语受众、不涉及大陆业务的网站，[Hostinger](https://www.hostinger.com/)是本文价格已核实的预算型选择；Namecheap和Bluehost是常见的替代方案，值得根据其各自的实时现价再作比较。
+- 这取决于你的网站服务于谁。面向中国大陆用户，阿里云（99元/年ECS实例）或腾讯云（标准每月45元）的价格见上文（2026年12月13日读取）。面向不涉及大陆运营的全球华语读者，Hostinger（预付48个月的每月价1.99美元，续费10.99美元）是价格已核实的预算型选择。
+- 活动页（2026年12月13日读取）标注2核2G经济型e实例新老用户同享、续费同价，价格锁定至2029年3月31日。条件和期限以[活动页](https://www.aliyun.com/activity/ecs/99program)为准，下单前请再次确认。
+- Hostinger的现价已确认，预付48个月的每月价为1.99美元，续费每月10.99美元。Namecheap和Bluehost是常见的全球替代选择，但本轮未重新核实二者的具体现价，因此本文不为它们提供具体数字。
+- Backblaze B2（每TB每月6.95美元）、Cloudflare R2（约每TB每月15美元，2027年起新订阅约18.50美元，不收出站流量费）或Wasabi（每TB每月固定7.99美元）的对象存储——均读取自各服务商官网，日期为2026-12-13——在Backblaze B2和Cloudflare R2上，为典型小型网站保存完整备份的费用远低于每月1美元（按存储的GB计费）；Wasabi按每个账户1TB活跃存储设置最低计费（每月至少7.99美元），更适合较大的备份。两者都比因服务商故障丢失唯一副本要便宜得多。
+- 比较备份频率、退款期限和续费价格。以2026年12月13日读取的美国站为例，Hostinger标注入门方案为每周备份、更高方案为每日备份，并提供30天退款保证。PromptQuorum未测试过这些服务。无论选哪家，都应在服务器之外保留一份自己的备份。
+- [阿里云99元活动页](https://www.aliyun.com/activity/ecs/99program) —— 经济型e ECS（2核2G、3M、40G）99元/年，续费同价至2029年3月31日，2026-12-13读取。
+- [腾讯云](https://www.tencentcloud.com/) —— 轻量应用服务器标准价及12个月预付折扣，于2026-12-13读取自腾讯云官网。
+- [Hostinger](https://www.hostinger.com/) —— 预付48个月的每月价与续费价（Premium套餐，美国站美元价格），于2026-12-13读取自Hostinger官网。
+- [Backblaze B2价格](https://www.backblaze.com/cloud-storage/pricing) —— 2026-12-13读取自服务商官网：每TB每月6.95美元，前10GB免费，出站流量在存储量3倍以内免费。
+- [Cloudflare R2价格](https://developers.cloudflare.com/r2/pricing/) —— 2026-12-13读取自服务商官网：标准存储每GB每月0.015美元（新订阅2027-01-01起、现有订阅2027-03-15起为0.0185美元），不收出站流量费，10GB免费额度。
+- [Wasabi价格](https://wasabi.com/pricing/) —— 2026-12-13读取自服务商官网：固定每TB每月7.99美元，不单独收取出站流量或API费用。
+- [Neon价格](https://neon.com/pricing) —— 2026-12-13读取自服务商官网：免费套餐为每项目每月100计算小时、每项目1GB存储、5GB出站流量；付费计算起价为每计算小时0.106美元。
+- [Supabase价格](https://supabase.com/pricing) —— 2026-12-13读取自服务商官网：免费套餐为500MB数据库、1GB存储、每月5万活跃用户；Pro方案每月25美元。
+- **Cafe24(월 450원 시작, 약 0.34달러), 가비아(월 10,450원, 약 7.88달러), 닷홈(월 900원, 약 0.68달러), NHN Hosting(2026-08-30 확인 프로모션가 월 250원부터, 이후 재확인 못 함)은 한국에서 이용되는 호스팅 브랜드입니다. 요금과 적합성만 비교하며, 확인 날짜는 출처 항목에 적었습니다.**
+- **Cafe24(월 450원, 약 0.34달러)는 호스팅과 이커머스 플랫폼을 함께 운영합니다.**
+- **가비아(월 10,450원, 약 7.88달러)는 도메인 등록과 호스팅을 함께 제공하는 업체입니다.**
+- **닷홈(월 900원, 약 0.68달러)은 저가 요금제를 제공하며,** 소규모·취미 프로젝트에 맞을 수 있습니다.
+- **NHN Hosting(프로모션가 월 250원부터, 300MB 티어)은 저가 엔트리 요금제를 제공합니다.** 선택 전에 현재 서비스 내용과 이용자 후기를 직접 확인하시기 바랍니다. 이 가격은 2026-08-30 확인값이며 2026-12-13에는 재확인하지 못했습니다.
+- 각 업체의 가격 페이지에서 2026-12-13에 확인한 가격입니다(NHN Hosting만 2026-08-30 확인값). [Cafe24](https://www.cafe24.com/), [가비아](https://www.gabia.com/), [닷홈](https://www.dothome.co.kr/), [NHN Hosting](https://www.nhncloud.com/)에서 확인했습니다.
+- 월 900원 (1.5G, 설치비 5,000원)
+- Cafe24나 가비아 같은 공유 호스팅 요금제에는 계정 나머지 부분과 동일한 디스크 할당량 안에 MySQL 데이터베이스 하나가 포함되어 있습니다 — 블로그나 소규모 CMS에는 충분하지만, 자체 사용자 테이블, 분석 이벤트, AI 기능에 필요한 벡터/임베딩 저장소를 갖춘 애플리케이션에는 부족합니다. 이런 경우 관리형 데이터베이스는 웹 호스팅과는 별개의 제품입니다. **[Neon](https://neon.com/pricing)**은 서버리스 Postgres 기반으로 운영되며, 무료 티어(프로젝트당 월 100 컴퓨팅 시간, 프로젝트당 1
+- 표준 규칙은 3-2-1입니다: 데이터를 3개 복사본으로 보관하되, 2가지 다른 유형의 저장소에 두고, 그중 1개는 사이트 외부에 둡니다. 웹사이트와 같은 서버에만 있는 백업은 포함되지 않습니다 — 호스팅 업체 장애나 계정 문제가 발생하면 사이트와 백업이 동시에 사라지기 때문입니다. 이 페이지의 요금제를 포함한 대부분의 공유 호스팅 요금제에는 자동 백업 기능이 포함되어 있지만, 유일한 백업본으로 의존하기 전에 보존 기간(며칠 전까지 복원할 수 있는지)과 복원이 셀프서비스인지 아니면 지원 티켓이 필요한지 확인해야 합니다. 사이트 외부 
+- 3-2-1 백업 규칙은 2가지 저장 유형에 3개의 복사본을 두고 그중 1개는 사이트 외부에 둔다는 의미이며, Backblaze B2, Cloudflare R2, Wasabi의 사이트 외부 오브젝트 스토리지 비용은 TB당 월 $7-15 정도입니다(Cloudflare R2 신규 구독은 2027년부터 약 $18.50).
+- 가비아 리눅스 웹호스팅 베이직은 월 10,450원(부가세 포함, 약 7.88달러)부터이며 설치비 11,000원이 별도입니다(2026-12-13 확인). 여기서 비교한 네 업체의 시작 요금 중 가장 높습니다.
+- 네, 그것이 닷홈의 주된 적합 용도입니다. 닷홈의 1.5G 요금제는 월 900원(약 0.68달러, 설치비 5,000원)이며 무료 호스팅도 있어 소규모·취미 프로젝트에 맞을 수 있습니다(2026-12-13 확인).
+- 2026-08-30에 확인한 NHN Hosting 페이지 기준으로 300MB 티어 프로모션가는 월 250원부터이며, 2026-12-13에는 공식 사이트에서 이 상품을 찾지 못해 재확인하지 못했습니다. 선택 전에 현재 서비스 내용과 이용자 후기를 직접 확인하시기 바랍니다.
+- Backblaze B2(TB당 월 $6.95), Cloudflare R2(TB당 약 $15, 2027년 신규 구독은 약 $18.50, 아웃바운드 트래픽 요금 없음), Wasabi(TB당 월 $7.99 고정) 등 오브젝트 스토리지는 모두 2026-12-13 업체 페이지 게재 가격 기준으로, Backblaze B2와 Cloudflare R2에서는 일반적인 소규모 사이트의 전체 백업을 보관하는 데 월 $1 미만이 듭니다(저장한 GB 기준 과금). Wasabi는 계정당 활성 스토리지 1TB를 최소 과금 기준으로 하므로(월 $7.99 이상)
+- 웹 호스팅 추천을 볼 때 가격 말고 무엇을 확인해야 하나요?
+- 설치비, 부가세 포함 여부, 백업과 복원 방법, 갱신 조건을 확인하세요. 2026-12-13 확인 기준으로 가비아는 설치비 11,000원, 닷홈 1.5G 요금제는 설치비 5,000원이 별도입니다. PromptQuorum은 이 업체들의 서비스를 직접 테스트하지 않았습니다. 어느 업체를 고르든 서버 밖에 자체 백업을 두는 것이 좋습니다.
+- [Cafe24 호스팅 요금](https://www.cafe24.com/) — 2026-12-13 Cafe24 호스팅 페이지에서 확인(뉴아우토반 호스팅 월 450원~, 부가세와 계약 기간은 페이지에 표기되지 않음).
+- [가비아 웹호스팅 요금](https://webhosting.gabia.com/service) — 2026-12-13 확인. 리눅스 베이직 월 10,450원(부가세 포함), 설치비 11,000원; 스탠더드 월 22,000원.
+- [닷홈 호스팅 요금](https://www.dothome.co.kr/web/product/price.php) — 2026-12-13 확인. 1.5G 요금제 월 900원(정가 1,000원), 설치비 5,000원; 무료 요금제 0원.
+- [NHN Hosting 요금](https://www.nhncloud.com/) — 2026-08-30에 NHN Hosting에서 확인한 값(300MB 티어 프로모션가 월 250원부터). 2026-12-13에는 NHN Cloud 사이트에서 웹 호스팅 상품 페이지를 찾을 수 없어 재확인하지 못했습니다.
+- [Backblaze B2 요금](https://www.backblaze.com/cloud-storage/pricing) — 2026-12-13 업체 페이지 게재 내용 기준: TB당 월 $6.95, 첫 10GB 무료, 저장 데이터의 3배까지 아웃바운드 트래픽 무료.
+- [Cloudflare R2 요금](https://developers.cloudflare.com/r2/pricing/) — 2026-12-13 업체 페이지 게재 내용 기준: 표준 저장소 GB당 월 $0.015(신규 종량제는 2027-01-01, 기존 구독은 2027-03-15부터 $0.0185), 아웃바운드 트래픽 요금 없음, 10GB 무료 티어.
+- [Wasabi 요금](https://wasabi.com/pricing/) — 2026-12-13 업체 페이지 게재 내용 기준: TB당 월 $7.99 고정, 별도의 아웃바운드 트래픽이나 API 요금 없음.
+- [Neon 요금](https://neon.com/pricing) — 2026-12-13 업체 페이지 게재 내용 기준: 무료 티어는 프로젝트당 월 100 컴퓨팅 시간, 프로젝트당 1GB 저장 공간, 5GB 아웃바운드 트래픽; 유료 컴퓨팅은 시간당 $0.106부터.
+- [Supabase 요금](https://supabase.com/pricing) — 2026-12-13 업체 페이지 게재 내용 기준: 무료 티어는 데이터베이스 500MB, 저장 공간 1GB, 월간 활성 사용자 50,000명; Pro 요금제는 월 $25.

@@ -15,19 +15,20 @@ export const article: Partial<Record<Language, PEArticle>> = {
     twitterDescription: 'Instructor vs Outlines vs Pydantic AI vs BAML vs LangChain vs Marvin — which structured output tool fits your stack? Side-by-side comparison (2026).',
     intro: '**Seven tools are widely used or worth knowing for structured output in 2026: Instructor for Pydantic extraction, Outlines for constrained decoding, Pydantic AI for type-safe agents, BAML for schema-first prompt files, LangChain for unified APIs, Marvin for task-based extraction, and PromptQuorum (our own product) for cross-model testing. Each solves a different workflow bottleneck.**',
     publishDate: '2026-04-30',
-    dateModified: '2026-11-09',
-    lastFactChecked: '2026-08-31 — library versions, licences, APIs, and documentation URLs re-verified against official repositories, PyPI, and vendor documentation',
-    readTime: '11 min read',
+    dateModified: '2026-12-13',
+    lastFactChecked: '2026-12-13 — library versions, licences, APIs, model names and documentation URLs checked against official repositories, PyPI and vendor documentation',
+    readTime: '14 min read',
     educationalLevel: 'Advanced',
     primaryTerm: 'structured output tools for LLMs',
     aboutTopics: ['structured output tools', 'LLM validation libraries', 'schema enforcement'],
     audience: 'Developers building production LLM applications with structured output requirements',
     freshness_tier: 'semi_annual',
-    next_refresh_due: '2027-03-01',
-    last_full_refresh: '2026-08-31',
-    current_models_mentioned: ['GPT-6.2 Astra', 'Claude Opus 5.5', 'Gemini 4 Argon'],
+    next_refresh_due: '2027-06-01',
+    last_full_refresh: '2026-12-13',
+    current_models_mentioned: ['GPT-6.3 Astra', 'Claude Opus 5.5', 'Gemini 4 Carbon'],
     toc: [
       { label: 'Problems Each Tool Solves', anchor: '#which-problem-each-tool-solves' },
+      { label: 'Native Provider APIs', anchor: '#native-structured-output' },
       { label: 'Instructor: Pydantic Extraction', anchor: '#instructor' },
       { label: 'Outlines: Constrained Decoding', anchor: '#outlines' },
       { label: 'Pydantic AI: Type-Safe Agents', anchor: '#pydantic-ai' },
@@ -59,7 +60,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       datePublished: '2026-04-30',
-      dateModified: '2026-11-09',
+      dateModified: '2026-12-13',
       url: 'https://www.promptquorum.com/prompt-engineering/best-tools-structured-output-json',
       inLanguage: 'en',
       proficiencyLevel: 'Advanced',
@@ -95,7 +96,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         { '@type': 'ListItem', position: 4, name: 'BAML', description: 'Schema-first prompt language that compiles typed clients and repairs malformed model output via schema-aligned parsing.' },
         { '@type': 'ListItem', position: 5, name: 'LangChain', description: 'Unified API layer for structured output across OpenAI, Anthropic, Google, and local models.' },
         { '@type': 'ListItem', position: 6, name: 'Marvin', description: 'Task-centric library built on Pydantic AI, exposing extract, cast, classify, and generate helpers.' },
-        { '@type': 'ListItem', position: 7, name: 'PromptQuorum (our own product)', description: 'Cross-model testing platform to validate structured output consistency across GPT, Claude, and Gemini.' }
+        { '@type': 'ListItem', position: 7, name: 'PromptQuorum (our own product)', description: 'Desktop app to compare answers from GPT, Claude, and Gemini side by side.' }
       ]
     },
     sections: {
@@ -105,7 +106,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           {
             type: 'tip',
             label: 'TL;DR',
-            text: 'Use Instructor for Python API extraction with retries. Use Outlines for schema-constrained decoding on local models. Use Pydantic AI for type-safe multi-turn agents. Use BAML when Python, TypeScript, and Go services must share one schema. Use LangChain if you are already in that ecosystem. Use Marvin for one-line extract and classify calls. Use PromptQuorum (our own product) to test structured output consistency across all models before production.'
+            text: 'Use Instructor for Python API extraction with retries. Use Outlines for schema-constrained decoding on local models. Use Pydantic AI for type-safe multi-turn agents. Use BAML when Python, TypeScript, and Go services must share one schema. Use LangChain if you are already in that ecosystem. Use Marvin for one-line extract and classify calls. Use PromptQuorum (our own product) to test structured output consistency across several models before production.'
           }
         ],
         items: [
@@ -115,7 +116,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           '**BAML** puts the schema and prompt in a versioned .baml file and generates typed clients, so polyglot teams share one contract',
           '**LangChain with_structured_output()** unifies structured output across OpenAI, Anthropic, and Google APIs',
           '**Marvin 3.x** sits on top of Pydantic AI and reduces extraction to a single extract or classify call',
-          '**PromptQuorum** (our own product) tests structured output consistency across all models before production deployment'
+          '**PromptQuorum** (our own product) tests structured output consistency across several models before production deployment'
         ]
       },
       whichProblem: {
@@ -125,18 +126,33 @@ export const article: Partial<Record<Language, PEArticle>> = {
           { type: 'in-one-sentence', text: 'Structured-output tools solve three distinct problems — enforcing a schema at generation time, validating the result afterwards, and repairing malformed output — and most stacks need only the first two.' },
           { type: 'in-plain-terms', text: 'Do not shop by feature list. Ask which failure you actually hit: the model ignores your format, or it obeys the format but the values are wrong, or it returns JSON that will not even parse. Each has a different answer.' },
         ],
-        content: '**Structured output requires solving three interdependent problems: schema definition, API enforcement, and validation.** Different tools attack these problems differently. Instructor handles all three in Python with retries. Outlines reduces the need for a separate validation step via constrained decoding. Pydantic AI adds type safety for agents. BAML moves the schema into a compiled file and repairs imperfect output. LangChain wraps provider APIs. Marvin prioritises developer speed. PromptQuorum (our own product) validates consistency across all models.',
+        content: '**Structured output requires solving three interdependent problems: schema definition, API enforcement, and validation.** Different tools attack these problems differently. Instructor handles all three in Python with retries. Outlines reduces the need for a separate validation step via constrained decoding. Pydantic AI adds type safety for agents. BAML moves the schema into a compiled file and repairs imperfect output. LangChain wraps provider APIs. Marvin prioritises developer speed. PromptQuorum (our own product) compares answers across models.',
         columns: ['Problem', 'Instructor', 'Outlines', 'Pydantic AI', 'BAML', 'LangChain', 'Marvin'],
         rows: [
-          { 'Problem': 'Define schema', 'Instructor': 'Pydantic models', 'Outlines': 'JSON Schema / GBNF', 'Pydantic AI': 'Pydantic models', 'BAML': '.baml class files', 'LangChain': 'Tool definitions', 'Marvin': 'Python type hints' },
-          { 'Problem': 'Enforce on API call', 'Instructor': 'Retry + validation', 'Outlines': 'Token-level constraint', 'Pydantic AI': 'Native / tool / prompted', 'BAML': 'Generated prompt + parser', 'LangChain': 'Provider JSON mode', 'Marvin': 'Pydantic AI output types' },
-          { 'Problem': 'Validate response', 'Instructor': 'Automatic', 'Outlines': 'Enforced at generation', 'Pydantic AI': 'Type-checked', 'BAML': 'Schema-aligned parsing', 'LangChain': 'Manual', 'Marvin': 'Automatic' }
+          { 'Problem': 'Define schema', 'Instructor': 'Pydantic models', 'Outlines': 'JSON Schema / GBNF', 'Pydantic AI': 'Pydantic models', 'BAML': '.baml class files', 'LangChain': 'Pydantic / JSON Schema', 'Marvin': 'Python type hints' },
+          { 'Problem': 'Enforce on API call', 'Instructor': 'Retry + validation', 'Outlines': 'Token-level constraint', 'Pydantic AI': 'Native / tool / prompted', 'BAML': 'Generated prompt + parser', 'LangChain': 'Native or tool call', 'Marvin': 'Pydantic AI output types' },
+          { 'Problem': 'Validate response', 'Instructor': 'Automatic', 'Outlines': 'Enforced at generation', 'Pydantic AI': 'Type-checked', 'BAML': 'Schema-aligned parsing', 'LangChain': 'Pydantic validated', 'Marvin': 'Automatic' }
+        ]
+      },
+      nativeApis: {
+        id: 'native-structured-output',
+        title: 'Native Structured Output in Provider APIs',
+        content: '**OpenAI, Claude, Gemini, and Grok accept a JSON schema directly in the API request, and OpenRouter, Ollama, and vLLM offer their own schema options.** With a single provider, where only the shape of the reply matters, a library may be unnecessary. Libraries still help with validation, retries, and switching providers.',
+        columns: ['API', 'How to request it', 'Limit to check'],
+        rows: [
+          { 'API': '[OpenAI](https://developers.openai.com/api/docs/guides/structured-outputs)', 'How to request it': 'text.format json_schema, strict: true', 'Limit to check': 'Part of JSON Schema; check refusals and cut-off replies' },
+          { 'API': '[Claude](https://platform.claude.com/docs/en/build-with-claude/structured-outputs)', 'How to request it': 'output_config.format, or strict tools', 'Limit to check': 'No recursive schemas; first use of a schema is slower' },
+          { 'API': '[Gemini](https://aistudio.google.com/docs/structured-output)', 'How to request it': 'response_format with a JSON schema', 'Limit to check': 'Subset of JSON Schema; length limits are not enforced' },
+          { 'API': '[Grok (xAI)](https://docs.grok.com/developers/model-capabilities/text/structured-outputs)', 'How to request it': 'text.format json_schema, or tool calls', 'Limit to check': 'Supported subset of JSON Schema' },
+          { 'API': '[OpenRouter](https://openrouter.ai/docs/guides/features/structured-outputs)', 'How to request it': 'response_format plus require_parameters', 'Limit to check': 'Support depends on the endpoint, not only the model' },
+          { 'API': '[Ollama](https://docs.ollama.com/capabilities/structured-outputs)', 'How to request it': 'format field with a JSON schema', 'Limit to check': 'Local models; Ollama Cloud does not support it' },
+          { 'API': '[vLLM](https://docs.vllm.ai/en/latest/features/structured_outputs.html)', 'How to request it': 'structured_outputs extra body field', 'Limit to check': 'Backends xgrammar or guidance; guided_json removed' }
         ]
       },
       instructor: {
         id: 'instructor',
         title: 'Instructor: Pydantic Extraction',
-        content: '**Instructor is a widely used structured output library. It wraps any LLM API — OpenAI GPT-6.2 Astra, Claude Opus 5.5, Gemini 4 Argon, Ollama, vLLM — and returns validated Pydantic models instead of raw text.** Instructor retries automatically when validation fails; you still need to handle the case where retries are exhausted.',
+        content: '**Instructor is a widely used structured output library. It wraps any LLM API — OpenAI GPT-6.3 Astra, Claude Opus 5.5, Gemini 4 Carbon, Ollama, vLLM — and returns validated Pydantic models instead of raw text.** Instructor retries automatically when validation fails; you still need to handle the case where retries are exhausted.',
         items: [
           'Works with every major provider (OpenAI, Anthropic, Google, Groq, Mistral) and local models via Ollama or vLLM',
           'Pydantic v2 schemas: type hints, validation rules, docstring descriptions embedded in schema',
@@ -146,7 +162,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           'Pricing: Free (no additional cost beyond LLM API calls)'
         ],
         codeLanguage: 'python',
-        codeBlock: 'import instructor\nfrom pydantic import BaseModel\nfrom openai import OpenAI\n\nclass User(BaseModel):\n    name: str\n    age: int\n\nclient = instructor.from_openai(OpenAI())\nuser = client.chat.completions.create(\n    model="gpt-5.6",\n    response_model=User,\n    messages=[{"role": "user", "content": "Extract: John is 25 years old"}]\n)\n# user.name == "John", user.age == 25'
+        codeBlock: 'import instructor\nfrom pydantic import BaseModel\n\nclass User(BaseModel):\n    name: str\n    age: int\n\nclient = instructor.from_provider("openai/gpt-6-luna")\nuser = client.chat.completions.create(\n    response_model=User,\n    reasoning_effort="none",\n    messages=[{"role": "user", "content": "Extract: John is 25 years old"}]\n)\n# user.name == "John", user.age == 25'
       },
       outlines: {
         id: 'outlines',
@@ -154,7 +170,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         content: '**Outlines enforces schema compliance at token generation time via constrained decoding. Instead of generating tokens then validating, Outlines limits valid tokens at each step to match your schema.** This removes most structural parse failures, though values still need validation and truncation or grammar limits can still break output. That is why it is a common choice for local models.',
         items: [
           'Local backends: transformers, llama.cpp, MLX, and any Hugging Face model',
-          'Server backends: vLLM, Ollama, and NVIDIA NIM',
+          'Server backends: vLLM, Ollama, and SGLang',
           'Hosted APIs are supported too (OpenAI, Gemini), so the same code moves between local and cloud',
           'Schemas as Pydantic models, JSON Schema, regex patterns, literal choices, or context-free grammars',
           'Strong structural compliance at generation time — still validate values, and watch for truncation or grammar limits',
@@ -164,7 +180,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       pydanticAi: {
         id: 'pydantic-ai',
         title: 'Pydantic AI: Type-Safe Agents',
-        content: '**Pydantic AI is the agent framework from the team behind Pydantic itself. It combines Pydantic models with first-class support for multi-turn agent conversations, adding full type safety to agent loops while enforcing structured output on each turn.** It is past its 2.x line and used in production, not an experiment.',
+        content: '**Pydantic AI is the agent framework from the team behind Pydantic itself. It combines Pydantic models with first-class support for multi-turn agent conversations, adding full type safety to agent loops while enforcing structured output on each turn.** It is on the 2.x line and intended for production use.',
         items: [
           'Pydantic v2 type system — full IDE support and static type checking on what an agent returns',
           'Three output modes: provider-native structured output, tool calls, and prompted JSON as a fallback',
@@ -181,7 +197,8 @@ export const article: Partial<Record<Language, PEArticle>> = {
         content: '**BAML takes the opposite approach to the Python libraries: the schema and the prompt live in a versioned .baml file, and a compiler generates a typed client for your language.** Its schema-aligned parser repairs the mistakes models actually make — markdown fences around JSON, trailing commas, unquoted keys, reasoning text before the object — instead of throwing an error and burning a retry.',
         items: [
           'Schema and prompt live together in .baml files, versioned and reviewed like any other source',
-          'Generates typed clients for Python and TypeScript natively, plus Go, Java, Ruby, PHP, Rust, and C# via generated OpenAPI clients',
+          'Documented client setups for Python, TypeScript, Go, Ruby, Rust, and Elixir; other languages through an OpenAPI-based REST API',
+          'BoundaryML now offers BAML v1, a separate full programming language, in public beta; this section describes the .baml prompt language (v0)',
           'Schema-aligned parsing (SAP) recovers valid objects from imperfect model output rather than failing',
           'Works with models that have no native tool-use or JSON mode at all',
           'Type-safe streaming — partial objects arrive typed, so you can render fields as they generate',
@@ -217,14 +234,14 @@ export const article: Partial<Record<Language, PEArticle>> = {
       promptquorum: {
         id: 'promptquorum',
         title: 'PromptQuorum: Cross-Model Testing',
-        content: '**PromptQuorum is our own product, and it is not a structured output library itself, but a testing platform for validating structured output consistency across models.** Run the same prompt against GPT-6.2 Astra, Claude Opus 5.5, Gemini 4 Argon, and many other models simultaneously. Measure schema compliance, latency, and cost per model.',
+        content: '**PromptQuorum is our own product, and it is not a structured output library itself, but a desktop app for comparing answers across models.** Send one prompt that asks for your schema to GPT-6.3 Astra, Claude Opus 5.5, Gemini 4 Carbon, and other models at once, then compare the answers side by side.',
         items: [
-          'Multi-model dispatch in a single API call — test one prompt against many models',
-          'Structured output compliance metrics — pass rate, latency, cost per model',
-          'Identify models that hallucinate on your schema — avoid deploying to unreliable models',
-          'Consensus mode — find agreements between independent model runs',
-          'Works with Instructor, Outlines, Pydantic AI, BAML, LangChain, or raw LLM APIs',
-          'Free tier available, enterprise pricing for high-volume testing'
+          'One prompt goes to several cloud or local models at once',
+          'Compare field names, types, and values across the answers side by side',
+          'Consensus analysis flags contradictions and likely hallucinations between answers',
+          'Bring your own API keys or use a local LLM; prompts sent to cloud providers are processed by them',
+          'Schema validation itself stays in your code, for example with Instructor or Pydantic',
+          'Desktop app for macOS, Windows, and Linux, free during the public beta'
         ]
       },
       comparison: {
@@ -235,10 +252,10 @@ export const article: Partial<Record<Language, PEArticle>> = {
           { 'Tool': '[Instructor](https://python.useinstructor.com)', 'Best For': 'Python APIs + retries', 'Schema Format': 'Pydantic models', 'Language': 'Python, TS, Ruby, Go, Elixir, Rust', 'Local Models': 'Yes (Ollama, vLLM)', 'Licence': 'MIT, free', 'Learning Curve (editorial assessment)': 'Low' },
           { 'Tool': '[Outlines](https://dottxt.ai)', 'Best For': 'Local model deployment', 'Schema Format': 'Pydantic, JSON Schema, regex, CFG', 'Language': 'Python', 'Local Models': 'Yes (native)', 'Licence': 'Apache 2.0, free', 'Learning Curve (editorial assessment)': 'Medium' },
           { 'Tool': '[Pydantic AI](https://ai.pydantic.dev)', 'Best For': 'Type-safe agents', 'Schema Format': 'Pydantic models', 'Language': 'Python', 'Local Models': 'Yes (Ollama)', 'Licence': 'MIT, free', 'Learning Curve (editorial assessment)': 'Low' },
-          { 'Tool': '[BAML](https://boundaryml.com)', 'Best For': 'Polyglot teams, flaky models', 'Schema Format': '.baml class files', 'Language': 'Python, TS + 6 via OpenAPI', 'Local Models': 'Yes (OpenAI-compatible)', 'Licence': 'Apache 2.0, paid observability', 'Learning Curve (editorial assessment)': 'Medium' },
-          { 'Tool': '[LangChain](https://langchain.com)', 'Best For': 'Chains + agents', 'Schema Format': 'Tool definitions', 'Language': 'Python, JS', 'Local Models': 'Yes', 'Licence': 'MIT, free', 'Learning Curve (editorial assessment)': 'Medium' },
+          { 'Tool': '[BAML](https://boundaryml.com)', 'Best For': 'Polyglot teams, flaky models', 'Schema Format': '.baml class files', 'Language': 'Python, TS, Go, Ruby, Rust + REST', 'Local Models': 'Yes (OpenAI-compatible)', 'Licence': 'Apache 2.0, paid observability', 'Learning Curve (editorial assessment)': 'Medium' },
+          { 'Tool': '[LangChain](https://langchain.com)', 'Best For': 'Chains + agents', 'Schema Format': 'Pydantic / TypedDict / JSON Schema', 'Language': 'Python, JS', 'Local Models': 'Yes', 'Licence': 'MIT, free', 'Learning Curve (editorial assessment)': 'Medium' },
           { 'Tool': '[Marvin](https://github.com/PrefectHQ/marvin)', 'Best For': 'Fast extract + classify', 'Schema Format': 'Type hints', 'Language': 'Python', 'Local Models': 'Yes', 'Licence': 'Apache 2.0, free', 'Learning Curve (editorial assessment)': 'Very low' },
-          { 'Tool': '[PromptQuorum](https://www.promptquorum.com) (our own product)', 'Best For': 'Multi-model testing', 'Schema Format': 'API-agnostic', 'Language': 'API-first', 'Local Models': 'Via OpenAI proxy', 'Licence': 'Free tier + enterprise', 'Learning Curve (editorial assessment)': 'Low' }
+          { 'Tool': '[PromptQuorum](https://www.promptquorum.com) (our own product)', 'Best For': 'Multi-model testing', 'Schema Format': 'Any (in the prompt)', 'Language': 'Desktop app', 'Local Models': 'Yes', 'Licence': 'Free public beta', 'Learning Curve (editorial assessment)': 'Low' }
         ]
       },
       decision: {
@@ -262,7 +279,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           '**Define your output schema** — Create a Pydantic model (Python), a .baml class (BAML), a TypeScript interface, or JSON Schema describing the fields, types, and constraints you want the LLM to return.',
           '**Choose a library** — Instructor for Python APIs, Outlines for local models, Pydantic AI for agents, BAML for polyglot teams, LangChain if already in use, Marvin for one-line extraction.',
           '**Install and wrap your LLM call** — `pip install instructor` (Python), then pass your schema to the API call. Instructor handles validation and retries.',
-          '**Test with PromptQuorum (our own product)** — Deploy to PromptQuorum and run your prompt against GPT, Claude, and Gemini. Measure schema compliance per model.',
+          '**Compare models with PromptQuorum (our own product)** — Run your prompt against GPT, Claude, and Gemini side by side, then validate each answer against your schema.',
           '**Refine schema based on failures** — If a model fails validation, add examples to your prompt or adjust schema constraints. Iterate until all models pass.'
         ]
       },
@@ -272,23 +289,23 @@ export const article: Partial<Record<Language, PEArticle>> = {
         mistakes: [
           {
             mistake: 'Treating every JSON mode as a schema guarantee',
-            problem: 'Plain JSON mode (response_format json_object, Anthropic JSON control) only guarantees the reply is valid JSON — not that it matches your fields or types. Strict schema modes go further and guarantee the shape, but neither guarantees the values are correct: a well-formed object can still contain an invented price or a hallucinated date.',
-            fix: 'Layer validation on top regardless: Instructor, Outlines, Pydantic AI, or BAML. Enforce business rules in Pydantic validators, not in the schema alone. Test with PromptQuorum (our own product) to catch compliance failures per model.'
+            problem: 'Plain JSON mode (response_format json_object) only guarantees the reply is valid JSON — not that it matches your fields or types. Strict schema modes go further and guarantee the shape, but neither guarantees the values are correct: a well-formed object can still contain an invented price or a hallucinated date.',
+            fix: 'Layer validation on top regardless: Instructor, Outlines, Pydantic AI, or BAML. Enforce business rules in Pydantic validators, not in the schema alone. Use PromptQuorum (our own product) to compare answers across models and spot those that break your format.'
           },
           {
             mistake: 'Designing schemas that are too strict',
             problem: 'Overly constrained schemas (tiny enum lists, very specific regex patterns) cause LLMs to fail validation frequently. High retry counts waste tokens and money.',
-            fix: 'Use PromptQuorum (our own product) to test schema strictness across models. Loosen constraints until your target compliance rate is met. Use optional fields instead of required ones when possible.'
+            fix: 'Run your schema on each target model and count validation failures. Loosen constraints until the failure rate is acceptable, and use optional fields where possible. PromptQuorum (our own product) helps you compare the answers side by side.'
           },
           {
             mistake: 'Not testing local vs. API model differences',
-            problem: 'Outlines on llama.cpp behaves differently than Instructor on GPT-6.2 Astra. Schema compliance rates differ per model. Building only for a frontier API model, then deploying to a small local one, causes production failures.',
+            problem: 'Outlines on llama.cpp behaves differently than Instructor on GPT-6.3 Astra. Schema compliance rates differ per model. Building only for a frontier API model, then deploying to a small local one, causes production failures.',
             fix: 'Test all intended model backends early. Use PromptQuorum (our own product) to run the same prompt across local (vLLM, Ollama) and hosted (OpenAI, Anthropic, Google) models.'
           },
           {
             mistake: 'Ignoring latency and token cost impact',
             problem: 'Structured output with retries costs more tokens. Instructor retries on failure. Outlines constrained decoding adds per-token overhead compared with free generation. Not measuring per-model cost.',
-            fix: 'Use PromptQuorum (our own product) cost tracking. Compare latency across models. For budget-conscious workflows, prefer Outlines or BAML (no retry loop). For accuracy on flexible schemas, accept Instructor retry cost.'
+            fix: 'Count retries and tokens per model in your own logs and compare latency on your prompts. For budget-conscious workflows, prefer Outlines or BAML (no retry loop). For accuracy on flexible schemas, accept the Instructor retry cost.'
           },
           {
             mistake: 'Mixing validation methods (no consistency)',
@@ -320,11 +337,11 @@ export const article: Partial<Record<Language, PEArticle>> = {
         faqs: [
           {
             q: 'What is structured output in LLMs?',
-            a: 'Structured output constrains LLM responses to a specific schema — JSON format, defined fields, type constraints. Instead of free-text replies, structured output returns data your code can directly parse and validate without error handling.'
+            a: 'Structured output constrains LLM responses to a specific schema: a JSON format with defined fields and types. Instead of free text, you get data your code can parse and check against that schema. You still need error handling for refusals, cut-off replies, and wrong values.'
           },
           {
             q: 'Which tool is best for Python developers?',
-            a: 'Instructor is a widely used Python option. It uses Pydantic models to define schemas, automatically handles retries and validation, and supports every major LLM API plus local models via Ollama or vLLM. Pydantic AI is the better fit if you also want type-safe multi-turn agent conversations, and Marvin is the fastest option if you just need a one-line extract or classify call.'
+            a: 'Instructor is a widely used Python option. It uses Pydantic models to define schemas, automatically handles retries and validation, and supports every major LLM API plus local models via Ollama or vLLM. Pydantic AI is the better fit if you also want type-safe multi-turn agent conversations, and Marvin needs the least code if you only want a one-line extract or classify call.'
           },
           {
             q: 'Can I use structured output with local models like Llama?',
@@ -340,7 +357,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           },
           {
             q: 'How do I test if structured output is reliable?',
-            a: 'Use PromptQuorum (our own product) to run the same prompt across multiple models and measure schema compliance. Different models — GPT-6.2 Astra, Claude Opus 5.5, Gemini 4 Argon — have different structured output reliability, and small local models differ more again. Test before deploying to production, and unit test with Instructor or Pydantic validation locally.'
+            a: 'Run the same prompt many times on each model you plan to use and validate every answer with Pydantic or Instructor; count the failures. PromptQuorum (our own product) helps by showing answers from GPT-6.3 Astra, Claude Opus 5.5, Gemini 4 Carbon, and local models side by side. Test before deploying to production.'
           },
           {
             q: 'What does "constrained decoding" mean?',
@@ -352,7 +369,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           },
           {
             q: 'Can I use structured output without any library?',
-            a: 'Technically, yes — you can prompt the model to return JSON and then parse it yourself. But parsing will fail on the malformed output models still produce, and nothing enforces your field names or types. All seven tools solve this by validating with retries (Instructor, Marvin), enforcing at decode time (Outlines), repairing output at parse time (BAML), or wrapping provider APIs (LangChain, Pydantic AI).'
+            a: 'Technically, yes — you can prompt the model to return JSON and then parse it yourself. But parsing will fail on the malformed output models still produce, and nothing enforces your field names or types. The six libraries here solve this by validating with retries (Instructor, Marvin), enforcing at decode time (Outlines), repairing output at parse time (BAML), or wrapping provider APIs (LangChain, Pydantic AI).'
           },
           {
             q: 'Which tool has the best documentation?',
@@ -360,7 +377,23 @@ export const article: Partial<Record<Language, PEArticle>> = {
           },
           {
             q: 'Do I need all seven tools or just one?',
-            a: 'Start with one. Python developers should try Instructor or Pydantic AI. Local model teams should try Outlines. Polyglot teams should try BAML. LangChain users should try with_structured_output(). Use PromptQuorum (our own product) to validate consistency across all models.'
+            a: 'Start with one. Python developers should try Instructor or Pydantic AI. Local model teams should try Outlines. Polyglot teams should try BAML. LangChain users should try with_structured_output(). Use PromptQuorum (our own product) to compare consistency across your models.'
+          },
+          {
+            q: 'Which APIs support structured JSON output across different models?',
+            a: 'OpenAI, Anthropic Claude, Google Gemini, and xAI Grok accept a JSON schema in their own APIs. To reach many models through one endpoint, OpenRouter passes the schema on, but support differs per endpoint, so set require_parameters. LiteLLM-style proxies or a library such as Instructor, LangChain, or BAML let you keep one schema while switching providers. For agent tool calls, strict tool definitions constrain the arguments.'
+          },
+          {
+            q: 'Which API has the fastest JSON mode?',
+            a: 'PromptQuorum has not tested this, and we know no neutral benchmark that settles it. Speed depends on the model, output length, provider load, and schema size. The first request with a new schema can be slower: OpenAI processes the schema, and Claude compiles a grammar that it then caches. Time your own schema and prompts on each candidate.'
+          },
+          {
+            q: 'How do I get structured JSON out of documents or web pages?',
+            a: 'Use two steps. First turn the file or page into clean text, for example with Docling, an MIT-licensed parser for PDF and office formats. Then extract fields with a schema through Instructor, BAML, or a provider API. Validate the values against the source, because a schema checks shape, not truth. PromptQuorum has not tested document extraction accuracy.'
+          },
+          {
+            q: 'What should I use for structured output in TypeScript?',
+            a: 'The Vercel AI SDK returns typed objects with generateText and Output.object, using Zod, Valibot, or JSON Schema. Instructor also has a TypeScript version, and BAML generates a TypeScript client from the same .baml file that serves other languages.'
           }
         ]
       },
@@ -373,7 +406,16 @@ export const article: Partial<Record<Language, PEArticle>> = {
           '[Pydantic AI Documentation](https://pydantic.dev/docs/ai/overview/) — Type-safe agent framework with structured output',
           '[LangChain Structured Output Guide](https://docs.langchain.com/oss/python/langchain/structured-output) — LangChain unified structured output API',
           '[BAML Documentation](https://docs.boundaryml.com/home) — Schema-first prompt language and schema-aligned parsing',
-          '[Marvin GitHub Repository](https://github.com/PrefectHQ/marvin) — Task-centric extraction library built on Pydantic AI'
+          '[Marvin GitHub Repository](https://github.com/PrefectHQ/marvin) — Task-centric extraction library built on Pydantic AI',
+          '[OpenAI Structured Outputs](https://developers.openai.com/api/docs/guides/structured-outputs)',
+          '[Claude Structured Outputs](https://platform.claude.com/docs/en/build-with-claude/structured-outputs)',
+          '[Gemini Structured Output](https://aistudio.google.com/docs/structured-output)',
+          '[xAI Grok Structured Outputs](https://docs.grok.com/developers/model-capabilities/text/structured-outputs)',
+          '[OpenRouter Structured Outputs](https://openrouter.ai/docs/guides/features/structured-outputs)',
+          '[Ollama Structured Outputs](https://docs.ollama.com/capabilities/structured-outputs)',
+          '[vLLM Structured Outputs](https://docs.vllm.ai/en/latest/features/structured_outputs.html)',
+          '[AI SDK](https://ai-sdk.dev/docs/ai-sdk-core/generating-structured-data)',
+          '[Docling](https://github.com/docling-project/docling)'
         ]
       }
     }
@@ -391,19 +433,20 @@ export const article: Partial<Record<Language, PEArticle>> = {
     twitterDescription: 'Instructor vs Outlines vs Pydantic AI vs BAML vs LangChain vs Marvin — welches Structured-Output-Tool passt? Vergleich 2026.',
     intro: '**Sieben Tools sind 2026 für Structured Output weit verbreitet oder einen Blick wert: Instructor für Pydantic-Extraktion, Outlines für Constrained Decoding, Pydantic AI für typsichere Agents, BAML für schema-first Prompt-Dateien, LangChain für einheitliche APIs, Marvin für Task-basierte Extraktion und PromptQuorum (unser eigenes Produkt) für modellübergreifendes Testen. Jedes löst einen anderen Workflow-Engpass.**',
     publishDate: '2026-04-30',
-    dateModified: '2026-11-09',
-    lastFactChecked: '2026-08-31 — Bibliotheksversionen, Lizenzen, APIs und Dokumentations-URLs gegen offizielle Repositories, PyPI und Hersteller-Dokumentation erneut verifiziert',
-    readTime: '12 Min. Lesezeit',
+    dateModified: '2026-12-13',
+    lastFactChecked: '2026-12-13 — Bibliotheksversionen, Lizenzen, APIs, Modellnamen und Dokumentations-URLs gegen offizielle Repositories, PyPI und Hersteller-Dokumentation geprüft',
+    readTime: '15 Min. Lesezeit',
     educationalLevel: 'Advanced',
     primaryTerm: 'Structured Output Tools für LLMs',
     aboutTopics: ['Structured Output Tools', 'LLM-Validierungsbibliotheken', 'Schema-Durchsetzung'],
     audience: 'Entwickler, die Produktions-LLM-Anwendungen mit Structured Output-Anforderungen bauen',
     freshness_tier: 'semi_annual',
-    next_refresh_due: '2027-03-01',
-    last_full_refresh: '2026-08-31',
-    current_models_mentioned: ['GPT-6.2 Astra', 'Claude Opus 5.5', 'Gemini 4 Argon'],
+    next_refresh_due: '2027-06-01',
+    last_full_refresh: '2026-12-13',
+    current_models_mentioned: ['GPT-6.3 Astra', 'Claude Opus 5.5', 'Gemini 4 Carbon'],
     toc: [
       { label: 'Probleme, die jedes Tool löst', anchor: '#which-problem-each-tool-solves' },
+      { label: 'Native Anbieter-APIs', anchor: '#native-structured-output' },
       { label: 'Instructor: Pydantic-Extraktion', anchor: '#instructor' },
       { label: 'Outlines: Constrained Decoding', anchor: '#outlines' },
       { label: 'Pydantic AI: Typsichere Agents', anchor: '#pydantic-ai' },
@@ -436,7 +479,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       datePublished: '2026-04-30',
-      dateModified: '2026-11-09',
+      dateModified: '2026-12-13',
       url: 'https://www.promptquorum.com/de/prompt-engineering/best-tools-structured-output-json',
       inLanguage: 'de',
       proficiencyLevel: 'Advanced',
@@ -469,7 +512,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         { '@type': 'ListItem', position: 4, name: 'BAML', description: 'Schema-first Prompt-Sprache, die typisierte Clients kompiliert und fehlerhafte Modellausgaben per Schema-Aligned Parsing repariert.' },
         { '@type': 'ListItem', position: 5, name: 'LangChain', description: 'Einheitliche API-Schicht für Structured Output über OpenAI, Anthropic, Google und lokale Modelle.' },
         { '@type': 'ListItem', position: 6, name: 'Marvin', description: 'Task-zentrierte Bibliothek auf Basis von Pydantic AI mit den Helfern extract, cast, classify und generate.' },
-        { '@type': 'ListItem', position: 7, name: 'PromptQuorum (unser eigenes Produkt)', description: 'Cross-Model-Testplattform zur Validierung der Structured Output-Konsistenz über GPT, Claude und Gemini.' }
+        { '@type': 'ListItem', position: 7, name: 'PromptQuorum (unser eigenes Produkt)', description: 'Desktop-App zum Vergleich der Antworten von GPT, Claude und Gemini nebeneinander.' }
       ]
     },
     sections: {
@@ -479,7 +522,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           {
             type: 'tip',
             label: 'TL;DR',
-            text: 'Verwenden Sie Instructor für Python-API-Extraktion mit Retries. Outlines für schemabeschränktes Decoding auf lokalen Modellen. Pydantic AI für typsichere Multi-Turn-Agents. BAML, wenn Python-, TypeScript- und Go-Services ein Schema teilen müssen. LangChain, wenn Sie bereits im Ökosystem sind. Marvin für einzeilige extract- und classify-Aufrufe. PromptQuorum (unser eigenes Produkt), um Structured Output-Konsistenz über alle Modelle vor der Produktion zu testen.'
+            text: 'Verwenden Sie Instructor für Python-API-Extraktion mit Retries. Outlines für schemabeschränktes Decoding auf lokalen Modellen. Pydantic AI für typsichere Multi-Turn-Agents. BAML, wenn Python-, TypeScript- und Go-Services ein Schema teilen müssen. LangChain, wenn Sie bereits im Ökosystem sind. Marvin für einzeilige extract- und classify-Aufrufe. PromptQuorum (unser eigenes Produkt), um Structured Output-Konsistenz über mehrere Modelle vor der Produktion zu testen.'
           }
         ],
         items: [
@@ -489,7 +532,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           '**BAML** legt Schema und Prompt in eine versionierte .baml-Datei und generiert typisierte Clients — ein Vertrag für polyglotte Teams',
           '**LangChains with_structured_output()** vereinheitlicht Structured Output über OpenAI, Anthropic und Google-APIs',
           '**Marvin 3.x** setzt auf Pydantic AI auf und reduziert Extraktion auf einen einzigen extract- oder classify-Aufruf',
-          '**PromptQuorum** (unser eigenes Produkt) testet Structured Output-Konsistenz über alle Modelle vor der Produktionsbereitstellung'
+          '**PromptQuorum** (unser eigenes Produkt) testet Structured Output-Konsistenz über mehrere Modelle vor der Produktionsbereitstellung'
         ]
       },
       whichProblem: {
@@ -499,18 +542,33 @@ export const article: Partial<Record<Language, PEArticle>> = {
           { type: 'in-one-sentence', text: 'Werkzeuge für strukturierte Ausgabe lösen drei verschiedene Probleme — ein Schema bereits bei der Generierung erzwingen, das Ergebnis anschließend validieren und fehlerhafte Ausgaben reparieren — und die meisten Setups brauchen nur die ersten beiden.' },
           { type: 'in-plain-terms', text: 'Wählen Sie nicht nach Funktionsliste. Fragen Sie, welcher Fehler bei Ihnen tatsächlich auftritt: Das Modell ignoriert Ihr Format, oder es hält das Format ein, aber die Werte stimmen nicht, oder es liefert JSON, das sich nicht einmal parsen lässt. Jeder Fall verlangt eine andere Antwort.' },
         ],
-        content: '**Structured Output erfordert die Lösung von drei voneinander abhängigen Problemen: Schema-Definition, API-Durchsetzung und Validierung.** Verschiedene Tools gehen diese Probleme unterschiedlich an. Instructor löst alle drei in Python mit Retries. Outlines verringert den Bedarf an einem separaten Validierungsschritt via Constrained Decoding. Pydantic AI fügt Typsicherheit für Agents hinzu. BAML verlagert das Schema in eine kompilierte Datei und repariert unvollkommene Ausgaben. LangChain umhüllt Provider-APIs. Marvin priorisiert Entwicklergeschwindigkeit. PromptQuorum (unser eigenes Produkt) validiert die Konsistenz über alle Modelle.',
+        content: '**Structured Output erfordert die Lösung von drei voneinander abhängigen Problemen: Schema-Definition, API-Durchsetzung und Validierung.** Verschiedene Tools gehen diese Probleme unterschiedlich an. Instructor löst alle drei in Python mit Retries. Outlines verringert den Bedarf an einem separaten Validierungsschritt via Constrained Decoding. Pydantic AI fügt Typsicherheit für Agents hinzu. BAML verlagert das Schema in eine kompilierte Datei und repariert unvollkommene Ausgaben. LangChain umhüllt Provider-APIs. Marvin priorisiert Entwicklergeschwindigkeit. PromptQuorum (unser eigenes Produkt) vergleicht Antworten über Modelle hinweg.',
         columns: ['Problem', 'Instructor', 'Outlines', 'Pydantic AI', 'BAML', 'LangChain', 'Marvin'],
         rows: [
-          { 'Problem': 'Schema definieren', 'Instructor': 'Pydantic-Modelle', 'Outlines': 'JSON Schema / GBNF', 'Pydantic AI': 'Pydantic-Modelle', 'BAML': '.baml-Klassendateien', 'LangChain': 'Tool-Definitionen', 'Marvin': 'Python Type Hints' },
-          { 'Problem': 'Auf API-Aufruf erzwingen', 'Instructor': 'Retry + Validierung', 'Outlines': 'Token-Level-Einschränkung', 'Pydantic AI': 'Nativ / Tool / Prompted', 'BAML': 'Generierter Prompt + Parser', 'LangChain': 'Provider-JSON-Modus', 'Marvin': 'Pydantic-AI-Ausgabetypen' },
-          { 'Problem': 'Antwort validieren', 'Instructor': 'Automatisch', 'Outlines': 'Bei Generierung durchgesetzt', 'Pydantic AI': 'Typgeprüft', 'BAML': 'Schema-Aligned Parsing', 'LangChain': 'Manuell', 'Marvin': 'Automatisch' }
+          { 'Problem': 'Schema definieren', 'Instructor': 'Pydantic-Modelle', 'Outlines': 'JSON Schema / GBNF', 'Pydantic AI': 'Pydantic-Modelle', 'BAML': '.baml-Klassendateien', 'LangChain': 'Pydantic / JSON Schema', 'Marvin': 'Python Type Hints' },
+          { 'Problem': 'Auf API-Aufruf erzwingen', 'Instructor': 'Retry + Validierung', 'Outlines': 'Token-Level-Einschränkung', 'Pydantic AI': 'Nativ / Tool / Prompted', 'BAML': 'Generierter Prompt + Parser', 'LangChain': 'Nativ oder Tool-Aufruf', 'Marvin': 'Pydantic-AI-Ausgabetypen' },
+          { 'Problem': 'Antwort validieren', 'Instructor': 'Automatisch', 'Outlines': 'Bei Generierung durchgesetzt', 'Pydantic AI': 'Typgeprüft', 'BAML': 'Schema-Aligned Parsing', 'LangChain': 'Per Pydantic geprüft', 'Marvin': 'Automatisch' }
+        ]
+      },
+      nativeApis: {
+        id: 'native-structured-output',
+        title: 'Natives Structured Output in den APIs der Anbieter',
+        content: '**OpenAI, Claude, Gemini und Grok nehmen ein JSON Schema direkt in der API-Anfrage entgegen; OpenRouter, Ollama und vLLM bieten eigene Schema-Optionen.** Wenn Sie nur einen Anbieter nutzen und lediglich die richtige Form brauchen, kommen Sie eventuell ohne Bibliothek aus. Bibliotheken helfen weiterhin bei Validierung, Retries und Anbieterwechsel.',
+        columns: ['API', 'So wird es angefordert', 'Zu prüfende Grenze'],
+        rows: [
+          { 'API': '[OpenAI](https://developers.openai.com/api/docs/guides/structured-outputs)', 'So wird es angefordert': 'text.format json_schema, strict: true', 'Zu prüfende Grenze': 'Teil von JSON Schema; Ablehnungen und Abbrüche prüfen' },
+          { 'API': '[Claude](https://platform.claude.com/docs/en/build-with-claude/structured-outputs)', 'So wird es angefordert': 'output_config.format oder strict tools', 'Zu prüfende Grenze': 'Keine rekursiven Schemas; erste Nutzung ist langsamer' },
+          { 'API': '[Gemini](https://aistudio.google.com/docs/structured-output)', 'So wird es angefordert': 'response_format mit JSON Schema', 'Zu prüfende Grenze': 'Teilmenge von JSON Schema; Längen nicht erzwungen' },
+          { 'API': '[Grok (xAI)](https://docs.grok.com/developers/model-capabilities/text/structured-outputs)', 'So wird es angefordert': 'text.format json_schema oder Tool-Aufrufe', 'Zu prüfende Grenze': 'Unterstützte Teilmenge von JSON Schema' },
+          { 'API': '[OpenRouter](https://openrouter.ai/docs/guides/features/structured-outputs)', 'So wird es angefordert': 'response_format plus require_parameters', 'Zu prüfende Grenze': 'Unterstützung hängt vom Endpunkt ab, nicht nur vom Modell' },
+          { 'API': '[Ollama](https://docs.ollama.com/capabilities/structured-outputs)', 'So wird es angefordert': 'Feld format mit JSON Schema', 'Zu prüfende Grenze': 'Lokale Modelle; Ollama Cloud unterstützt es nicht' },
+          { 'API': '[vLLM](https://docs.vllm.ai/en/latest/features/structured_outputs.html)', 'So wird es angefordert': 'Zusatzfeld structured_outputs', 'Zu prüfende Grenze': 'Backends xgrammar oder guidance; guided_json entfernt' }
         ]
       },
       instructor: {
         id: 'instructor',
         title: 'Instructor: Pydantic-Extraktion',
-        content: '**Instructor ist eine weit verbreitete Structured Output-Bibliothek. Sie umhüllt jede LLM-API — OpenAI GPT-6.2 Astra, Claude Opus 5.5, Gemini 4 Argon, Ollama, vLLM — und gibt validierte Pydantic-Modelle statt Rohtext zurück.** Instructor wiederholt den Aufruf bei Validierungsfehlern automatisch; den Fall ausgeschöpfter Wiederholungen müssen Sie weiterhin selbst behandeln.',
+        content: '**Instructor ist eine weit verbreitete Structured Output-Bibliothek. Sie umhüllt jede LLM-API — OpenAI GPT-6.3 Astra, Claude Opus 5.5, Gemini 4 Carbon, Ollama, vLLM — und gibt validierte Pydantic-Modelle statt Rohtext zurück.** Instructor wiederholt den Aufruf bei Validierungsfehlern automatisch; den Fall ausgeschöpfter Wiederholungen müssen Sie weiterhin selbst behandeln.',
         items: [
           'Funktioniert mit allen großen Providern (OpenAI, Anthropic, Google, Groq, Mistral) und lokalen Modellen via Ollama oder vLLM',
           'Pydantic v2 Schemas: Typ-Hinweise, Validierungsregeln, Docstring-Beschreibungen im Schema',
@@ -520,7 +578,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           'Preis: Kostenlos (keine zusätzlichen Kosten über LLM-API-Aufrufe hinaus)'
         ],
         codeLanguage: 'python',
-        codeBlock: 'import instructor\nfrom pydantic import BaseModel\nfrom openai import OpenAI\n\nclass User(BaseModel):\n    name: str\n    age: int\n\nclient = instructor.from_openai(OpenAI())\nuser = client.chat.completions.create(\n    model="gpt-5.6",\n    response_model=User,\n    messages=[{"role": "user", "content": "Extract: John is 25 years old"}]\n)\n# user.name == "John", user.age == 25'
+        codeBlock: 'import instructor\nfrom pydantic import BaseModel\n\nclass User(BaseModel):\n    name: str\n    age: int\n\nclient = instructor.from_provider("openai/gpt-6-luna")\nuser = client.chat.completions.create(\n    response_model=User,\n    reasoning_effort="none",\n    messages=[{"role": "user", "content": "Extract: John is 25 years old"}]\n)\n# user.name == "John", user.age == 25'
       },
       outlines: {
         id: 'outlines',
@@ -528,7 +586,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         content: '**Outlines erzwingt Schema-Konformität zum Zeitpunkt der Token-Generierung via Constrained Decoding. Anstatt Tokens zu generieren und dann zu validieren, begrenzt Outlines gültige Tokens in jedem Schritt auf Ihr Schema.** Damit entfallen die meisten strukturellen Parse-Fehler; Werte müssen weiterhin validiert werden, und Abbrüche oder Grammatik-Grenzen können die Ausgabe dennoch brechen. Deshalb ist Outlines eine häufige Wahl für lokale Modelle.',
         items: [
           'Lokale Backends: transformers, llama.cpp, MLX und jedes Hugging-Face-Modell',
-          'Server-Backends: vLLM, Ollama und NVIDIA NIM',
+          'Server-Backends: vLLM, Ollama und SGLang',
           'Auch gehostete APIs werden unterstützt (OpenAI, Gemini) — derselbe Code läuft lokal und in der Cloud',
           'Schemas als Pydantic-Modelle, JSON Schema, Regex-Muster, Literal-Auswahlen oder kontextfreie Grammatiken',
           'Starke strukturelle Konformität bei der Generierung — Werte weiterhin validieren, auf Abbrüche und Grammatik-Grenzen achten',
@@ -538,7 +596,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       pydanticAi: {
         id: 'pydantic-ai',
         title: 'Pydantic AI: Typsichere Agents',
-        content: '**Pydantic AI ist das Agent-Framework des Teams hinter Pydantic selbst. Es kombiniert Pydantic-Modelle mit erstklassiger Unterstützung für Multi-Turn-Agent-Gespräche, fügt vollständige Typsicherheit zu Agent-Loops hinzu und erzwingt Structured Output bei jedem Schritt.** Es ist inzwischen auf der 2.x-Linie und im Produktivbetrieb, kein Experiment mehr.',
+        content: '**Pydantic AI ist das Agent-Framework des Teams hinter Pydantic selbst. Es kombiniert Pydantic-Modelle mit erstklassiger Unterstützung für Multi-Turn-Agent-Gespräche, fügt vollständige Typsicherheit zu Agent-Loops hinzu und erzwingt Structured Output bei jedem Schritt.** Es ist inzwischen auf der 2.x-Linie und für den Produktivbetrieb gedacht.',
         items: [
           'Pydantic v2 Typsystem — vollständige IDE-Unterstützung und statische Typprüfung auf dem Agent-Rückgabewert',
           'Drei Ausgabemodi: providerseitiges natives Structured Output, Tool-Aufrufe und Prompted JSON als Fallback',
@@ -555,7 +613,8 @@ export const article: Partial<Record<Language, PEArticle>> = {
         content: '**BAML verfolgt den entgegengesetzten Ansatz zu den Python-Bibliotheken: Schema und Prompt liegen in einer versionierten .baml-Datei, und ein Compiler generiert daraus einen typisierten Client für Ihre Sprache.** Der Schema-Aligned Parser repariert genau die Fehler, die Modelle tatsächlich machen — Markdown-Fences um JSON, nachgestellte Kommas, unquotierte Schlüssel, Begründungstext vor dem Objekt — statt einen Fehler zu werfen und einen Retry zu verbrennen.',
         items: [
           'Schema und Prompt liegen gemeinsam in .baml-Dateien, versioniert und reviewt wie jeder andere Quellcode',
-          'Generiert typisierte Clients nativ für Python und TypeScript, dazu Go, Java, Ruby, PHP, Rust und C# über generierte OpenAPI-Clients',
+          'Dokumentierte Client-Einrichtung für Python, TypeScript, Go, Ruby, Rust und Elixir; weitere Sprachen über eine REST-API auf OpenAPI-Basis',
+          'BoundaryML bietet inzwischen BAML v1, eine eigenständige vollständige Programmiersprache, als öffentliche Beta an; dieser Abschnitt beschreibt die .baml-Promptsprache (v0)',
           'Schema-Aligned Parsing (SAP) gewinnt gültige Objekte aus unvollkommenen Modellausgaben zurück, statt zu scheitern',
           'Funktioniert auch mit Modellen, die überhaupt kein natives Tool-Use oder JSON-Mode haben',
           'Typsicheres Streaming — Teilobjekte kommen typisiert an, Felder lassen sich beim Generieren rendern',
@@ -591,14 +650,14 @@ export const article: Partial<Record<Language, PEArticle>> = {
       promptquorum: {
         id: 'promptquorum',
         title: 'PromptQuorum: Modellübergreifende Tests',
-        content: '**PromptQuorum ist unser eigenes Produkt und keine Structured Output-Bibliothek selbst, sondern eine Testplattform zur Validierung der Structured Output-Konsistenz über Modelle hinweg.** Führen Sie denselben Prompt gleichzeitig gegen GPT-6.2 Astra, Claude Opus 5.5, Gemini 4 Argon und viele weitere Modelle aus. Messen Sie Schema-Konformität, Latenz und Kosten pro Modell.',
+        content: '**PromptQuorum ist unser eigenes Produkt und keine Structured Output-Bibliothek selbst, sondern eine Desktop-App zum Vergleichen von Antworten verschiedener Modelle.** Schicken Sie einen Prompt mit Ihrem Schema gleichzeitig an GPT-6.3 Astra, Claude Opus 5.5, Gemini 4 Carbon und weitere Modelle und vergleichen Sie die Antworten nebeneinander.',
         items: [
-          'Multi-Modell-Dispatch in einem einzigen API-Aufruf — einen Prompt gegen viele Modelle testen',
-          'Structured Output-Konformitätsmetriken — Erfolgsrate, Latenz, Kosten pro Modell',
-          'Modelle identifizieren, die bei Ihrem Schema halluzinieren — Bereitstellung auf unzuverlässigen Modellen vermeiden',
-          'Konsens-Modus — Übereinstimmungen zwischen unabhängigen Modell-Ausführungen finden',
-          'Funktioniert mit Instructor, Outlines, Pydantic AI, BAML, LangChain oder Raw-LLM-APIs',
-          'Kostenloses Tier verfügbar, Enterprise-Preise für hochvolumige Tests'
+          'Ein Prompt geht gleichzeitig an mehrere Cloud- oder lokale Modelle',
+          'Feldnamen, Typen und Werte der Antworten nebeneinander vergleichen',
+          'Die Konsensanalyse markiert Widersprüche und mögliche Halluzinationen zwischen den Antworten',
+          'Eigene API-Schlüssel oder ein lokales LLM nutzen; an Cloud-Anbieter gesendete Prompts werden dort verarbeitet',
+          'Die Schema-Validierung bleibt in Ihrem Code, etwa mit Instructor oder Pydantic',
+          'Desktop-App für macOS, Windows und Linux, während der öffentlichen Beta kostenlos'
         ]
       },
       comparison: {
@@ -609,10 +668,10 @@ export const article: Partial<Record<Language, PEArticle>> = {
           { 'Tool': '[Instructor](https://python.useinstructor.com)', 'Beste Verwendung': 'Python-APIs + Retries', 'Schema-Format': 'Pydantic-Modelle', 'Sprache': 'Python, TS, Ruby, Go, Elixir, Rust', 'Lokale Modelle': 'Ja (Ollama, vLLM)', 'Lizenz': 'MIT, kostenlos', 'Lernkurve (redaktionelle Einschätzung)': 'Niedrig' },
           { 'Tool': '[Outlines](https://dottxt.ai)', 'Beste Verwendung': 'Lokale Modell-Bereitstellung', 'Schema-Format': 'Pydantic, JSON Schema, Regex, CFG', 'Sprache': 'Python', 'Lokale Modelle': 'Ja (nativ)', 'Lizenz': 'Apache 2.0, kostenlos', 'Lernkurve (redaktionelle Einschätzung)': 'Mittel' },
           { 'Tool': '[Pydantic AI](https://ai.pydantic.dev)', 'Beste Verwendung': 'Typsichere Agents', 'Schema-Format': 'Pydantic-Modelle', 'Sprache': 'Python', 'Lokale Modelle': 'Ja (Ollama)', 'Lizenz': 'MIT, kostenlos', 'Lernkurve (redaktionelle Einschätzung)': 'Niedrig' },
-          { 'Tool': '[BAML](https://boundaryml.com)', 'Beste Verwendung': 'Polyglotte Teams, fehleranfällige Modelle', 'Schema-Format': '.baml-Klassendateien', 'Sprache': 'Python, TS + 6 via OpenAPI', 'Lokale Modelle': 'Ja (OpenAI-kompatibel)', 'Lizenz': 'Apache 2.0, Observability kostenpflichtig', 'Lernkurve (redaktionelle Einschätzung)': 'Mittel' },
-          { 'Tool': '[LangChain](https://langchain.com)', 'Beste Verwendung': 'Chains + Agents', 'Schema-Format': 'Tool-Definitionen', 'Sprache': 'Python, JS', 'Lokale Modelle': 'Ja', 'Lizenz': 'MIT, kostenlos', 'Lernkurve (redaktionelle Einschätzung)': 'Mittel' },
+          { 'Tool': '[BAML](https://boundaryml.com)', 'Beste Verwendung': 'Polyglotte Teams, fehleranfällige Modelle', 'Schema-Format': '.baml-Klassendateien', 'Sprache': 'Python, TS, Go, Ruby, Rust + REST', 'Lokale Modelle': 'Ja (OpenAI-kompatibel)', 'Lizenz': 'Apache 2.0, Observability kostenpflichtig', 'Lernkurve (redaktionelle Einschätzung)': 'Mittel' },
+          { 'Tool': '[LangChain](https://langchain.com)', 'Beste Verwendung': 'Chains + Agents', 'Schema-Format': 'Pydantic / TypedDict / JSON Schema', 'Sprache': 'Python, JS', 'Lokale Modelle': 'Ja', 'Lizenz': 'MIT, kostenlos', 'Lernkurve (redaktionelle Einschätzung)': 'Mittel' },
           { 'Tool': '[Marvin](https://github.com/PrefectHQ/marvin)', 'Beste Verwendung': 'Schnelles extract + classify', 'Schema-Format': 'Type Hints', 'Sprache': 'Python', 'Lokale Modelle': 'Ja', 'Lizenz': 'Apache 2.0, kostenlos', 'Lernkurve (redaktionelle Einschätzung)': 'Sehr niedrig' },
-          { 'Tool': '[PromptQuorum](https://www.promptquorum.com) (unser eigenes Produkt)', 'Beste Verwendung': 'Multi-Modell-Tests', 'Schema-Format': 'API-agnostisch', 'Sprache': 'API-first', 'Lokale Modelle': 'Via OpenAI-Proxy', 'Lizenz': 'Kostenloses Tier + Enterprise', 'Lernkurve (redaktionelle Einschätzung)': 'Niedrig' }
+          { 'Tool': '[PromptQuorum](https://www.promptquorum.com) (unser eigenes Produkt)', 'Beste Verwendung': 'Multi-Modell-Tests', 'Schema-Format': 'Beliebig (im Prompt)', 'Sprache': 'Desktop-App', 'Lokale Modelle': 'Ja', 'Lizenz': 'Kostenlose öffentliche Beta', 'Lernkurve (redaktionelle Einschätzung)': 'Niedrig' }
         ]
       },
       decision: {
@@ -636,7 +695,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           '**Ausgabe-Schema definieren** — Erstellen Sie ein Pydantic-Modell (Python), eine .baml-Klasse (BAML), ein TypeScript-Interface oder JSON Schema mit den Feldern, Typen und Einschränkungen, die der LLM zurückgeben soll.',
           '**Bibliothek auswählen** — Instructor für Python-APIs, Outlines für lokale Modelle, Pydantic AI für Agents, BAML für polyglotte Teams, LangChain wenn bereits im Einsatz, Marvin für einzeilige Extraktion.',
           '**Installieren und LLM-Aufruf umhüllen** — `pip install instructor` (Python), dann Schema an API-Aufruf übergeben. Instructor übernimmt Validierung und Retries.',
-          '**Mit PromptQuorum (unser eigenes Produkt) testen** — In PromptQuorum bereitstellen und Prompt gegen GPT, Claude und Gemini ausführen. Schema-Konformität pro Modell messen.',
+          '**Modelle mit PromptQuorum (unser eigenes Produkt) vergleichen** — Den Prompt nebeneinander mit GPT, Claude und Gemini ausführen und jede Antwort gegen Ihr Schema validieren.',
           '**Schema auf Basis von Fehlern verfeinern** — Wenn ein Modell die Validierung nicht besteht, Beispiele zum Prompt hinzufügen oder Schema-Einschränkungen anpassen. Iterieren bis alle Modelle bestehen.'
         ]
       },
@@ -646,23 +705,23 @@ export const article: Partial<Record<Language, PEArticle>> = {
         mistakes: [
           {
             mistake: 'Jeden JSON-Modus als Schema-Garantie behandeln',
-            problem: 'Der einfache JSON-Modus (response_format json_object, Anthropic JSON-Steuerung) garantiert nur, dass die Antwort gültiges JSON ist — nicht, dass sie Ihren Feldern und Typen entspricht. Strikte Schema-Modi gehen weiter und garantieren die Form, aber keiner garantiert korrekte Werte: Ein wohlgeformtes Objekt kann trotzdem einen erfundenen Preis oder ein halluziniertes Datum enthalten.',
-            fix: 'Legen Sie in jedem Fall Validierung darüber: Instructor, Outlines, Pydantic AI oder BAML. Fachliche Regeln gehören in Pydantic-Validatoren, nicht allein ins Schema. Mit PromptQuorum (unser eigenes Produkt) testen, um Konformitätsfehler pro Modell zu erkennen.'
+            problem: 'Der einfache JSON-Modus (response_format json_object) garantiert nur, dass die Antwort gültiges JSON ist — nicht, dass sie Ihren Feldern und Typen entspricht. Strikte Schema-Modi gehen weiter und garantieren die Form, aber keiner garantiert korrekte Werte: Ein wohlgeformtes Objekt kann trotzdem einen erfundenen Preis oder ein halluziniertes Datum enthalten.',
+            fix: 'Legen Sie in jedem Fall Validierung darüber: Instructor, Outlines, Pydantic AI oder BAML. Fachliche Regeln gehören in Pydantic-Validatoren, nicht allein ins Schema. Mit PromptQuorum (unser eigenes Produkt) lassen sich Antworten über Modelle hinweg vergleichen, um Abweichungen vom Format zu erkennen.'
           },
           {
             mistake: 'Zu strenge Schemas entwerfen',
             problem: 'Übermäßig eingeschränkte Schemas (kleine Enum-Listen, sehr spezifische Regex-Muster) führen dazu, dass LLMs häufig die Validierung nicht bestehen. Hohe Retry-Zahlen verschwenden Tokens und Geld.',
-            fix: 'PromptQuorum (unser eigenes Produkt) verwenden, um Schema-Strenge über Modelle hinweg zu testen. Einschränkungen lockern, bis Ihre Ziel-Konformitätsrate erreicht ist. Optionale Felder statt Pflichtfelder verwenden, wo möglich.'
+            fix: 'Führen Sie Ihr Schema auf jedem Zielmodell aus und zählen Sie die Validierungsfehler. Lockern Sie Einschränkungen, bis die Fehlerquote akzeptabel ist, und nutzen Sie möglichst optionale Felder. PromptQuorum (unser eigenes Produkt) hilft, die Antworten nebeneinander zu vergleichen.'
           },
           {
             mistake: 'Unterschiede zwischen lokalen und API-Modellen nicht testen',
-            problem: 'Outlines auf llama.cpp verhält sich anders als Instructor auf GPT-6.2 Astra. Schema-Konformitätsraten variieren je nach Modell. Nur für ein Frontier-API-Modell bauen und dann auf ein kleines lokales Modell ausrollen, führt zu Produktionsfehlern.',
+            problem: 'Outlines auf llama.cpp verhält sich anders als Instructor auf GPT-6.3 Astra. Schema-Konformitätsraten variieren je nach Modell. Nur für ein Frontier-API-Modell bauen und dann auf ein kleines lokales Modell ausrollen, führt zu Produktionsfehlern.',
             fix: 'Alle beabsichtigten Modell-Backends früh testen. PromptQuorum (unser eigenes Produkt) verwenden, um denselben Prompt über lokale (vLLM, Ollama) und gehostete Modelle (OpenAI, Anthropic, Google) auszuführen.'
           },
           {
             mistake: 'Auswirkungen auf Latenz und Token-Kosten ignorieren',
             problem: 'Structured Output mit Retries kostet mehr Tokens. Instructor wiederholt bei Fehlern. Outlines Constrained Decoding erzeugt pro Token Zusatzaufwand gegenüber freier Generierung. Kosten pro Modell werden nicht gemessen.',
-            fix: 'PromptQuorum (unser eigenes Produkt) Kostenverfolgung verwenden. Latenz über Modelle vergleichen. Für budgetbewusste Workflows Outlines oder BAML bevorzugen (keine Retry-Schleife). Für Genauigkeit bei flexiblen Schemas Instructors Retry-Kosten akzeptieren.'
+            fix: 'Zählen Sie Retries und Tokens pro Modell in Ihren eigenen Logs und vergleichen Sie die Latenz mit Ihren Prompts. Für budgetbewusste Workflows Outlines oder BAML bevorzugen (keine Retry-Schleife). Für Genauigkeit bei flexiblen Schemas die Retry-Kosten von Instructor akzeptieren.'
           },
           {
             mistake: 'Validierungsmethoden mischen (keine Konsistenz)',
@@ -683,7 +742,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         items: [
           '**DSGVO Art. 28 (Auftragsverarbeitung):** Wenn personenbezogene Daten an LLM-APIs übertragen werden, muss ein Auftragsverarbeitungsvertrag (AVV) mit dem Provider abgeschlossen werden. Lokale Modelle via Outlines oder llama.cpp können den Bedarf eines AVV für die Inferenzebene verringern; ob und wo ein AVV nötig ist, hängt von Ihrem Gesamtsetup ab. Dies ist keine Rechtsberatung.',
           '**BSI-Grundschutz:** Lokale Modelle können dazu beitragen, externe API-Aufrufe zu vermeiden; ob ein Setup den Anforderungen des BSI genügt, hängt von der Gesamtarchitektur ab. Dies ist keine Rechtsberatung.',
-          '**Datensparsamkeit (DSGVO Art. 5):** Structured Output ermöglicht präzise Datenextraktion — es werden nur die definierten Schema-Felder verarbeitet. Dies unterstützt das DSGVO-Prinzip der Datensparsamkeit.',
+          '**Datensparsamkeit (DSGVO Art. 5):** Structured Output ermöglicht präzise Datenextraktion — die Ausgabe lässt sich auf die definierten Schema-Felder begrenzen. Das Modell verarbeitet aber weiterhin den gesamten Eingabetext, daher sollten Sie auch die Eingabe minimieren. Dies ist keine Rechtsberatung.',
           '**BAML und lokale Modelle:** Da BAML gegen jeden OpenAI-kompatiblen Endpunkt arbeitet, lässt sich derselbe .baml-Vertrag gegen ein lokales vLLM-Deployment fahren — nützlich, wenn Python- und TypeScript-Dienste im Unternehmen dasselbe Schema teilen, die Daten aber das Haus nicht verlassen dürfen.',
           '**Empfehlung für DACH-Unternehmen:** Für personenbezogene Daten kann die Verarbeitung mit Outlines auf lokalen Modellen eine Option sein. Bei API-basierten Tools (z. B. Instructor mit OpenAI) sollten Sie vorab Rechtsgrundlage und AVV prüfen. Dies ist keine Rechtsberatung.'
         ]
@@ -706,11 +765,11 @@ export const article: Partial<Record<Language, PEArticle>> = {
         faqs: [
           {
             q: 'Was ist Structured Output in LLMs?',
-            a: 'Structured Output beschränkt LLM-Ausgaben auf ein spezifisches Schema — JSON-Format, definierte Felder, Typbeschränkungen. Anstelle von Freitext-Antworten gibt Structured Output Daten zurück, die Ihr Code direkt parsen und validieren kann, ohne Fehlerbehandlung.'
+            a: 'Structured Output beschränkt LLM-Ausgaben auf ein bestimmtes Schema: ein JSON-Format mit definierten Feldern und Typen. Statt Freitext erhalten Sie Daten, die Ihr Code parsen und gegen das Schema prüfen kann. Fehlerbehandlung für Ablehnungen, abgebrochene Antworten und falsche Werte brauchen Sie weiterhin.'
           },
           {
             q: 'Welches Tool ist am besten für Python-Entwickler?',
-            a: 'Instructor ist eine weit verbreitete Python-Option. Es verwendet Pydantic-Modelle zur Schema-Definition, behandelt Wiederholungen und Validierung automatisch und unterstützt alle großen LLM-APIs sowie lokale Modelle via Ollama oder vLLM. Pydantic AI passt besser, wenn Sie zusätzlich typsichere Multi-Turn-Agent-Gespräche brauchen, und Marvin ist am schnellsten, wenn ein einzeiliger extract- oder classify-Aufruf reicht.'
+            a: 'Instructor ist eine weit verbreitete Python-Option. Es verwendet Pydantic-Modelle zur Schema-Definition, behandelt Wiederholungen und Validierung automatisch und unterstützt alle großen LLM-APIs sowie lokale Modelle via Ollama oder vLLM. Pydantic AI passt besser, wenn Sie zusätzlich typsichere Multi-Turn-Agent-Gespräche brauchen, und Marvin braucht am wenigsten Code, wenn ein einzeiliger extract- oder classify-Aufruf reicht.'
           },
           {
             q: 'Kann ich Structured Output mit lokalen Modellen wie Llama verwenden?',
@@ -726,7 +785,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           },
           {
             q: 'Wie teste ich, ob Structured Output zuverlässig ist?',
-            a: 'Verwenden Sie PromptQuorum (unser eigenes Produkt), um denselben Prompt über mehrere Modelle hinweg auszuführen und die Schema-Konformität zu messen. Verschiedene Modelle — GPT-6.2 Astra, Claude Opus 5.5, Gemini 4 Argon — haben unterschiedliche Zuverlässigkeit, und kleine lokale Modelle unterscheiden sich noch stärker. Testen Sie vor der Bereitstellung in der Produktion und validieren Sie lokal mit Instructor oder Pydantic.'
+            a: 'Führen Sie denselben Prompt auf jedem geplanten Modell viele Male aus, validieren Sie jede Antwort mit Pydantic oder Instructor und zählen Sie die Fehler. PromptQuorum (unser eigenes Produkt) hilft dabei, indem es Antworten von GPT-6.3 Astra, Claude Opus 5.5, Gemini 4 Carbon und lokalen Modellen nebeneinander zeigt. Testen Sie vor dem Produktivbetrieb.'
           },
           {
             q: 'Was bedeutet "Constrained Decoding"?',
@@ -738,7 +797,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           },
           {
             q: 'Kann ich Structured Output ohne Bibliotheken verwenden?',
-            a: 'Technisch ja — Sie können das Modell auffordern, JSON zurückzugeben, und es dann selbst parsen. Aber das Parsen scheitert an den fehlerhaften Ausgaben, die Modelle weiterhin produzieren, und nichts erzwingt Ihre Feldnamen oder Typen. Alle sieben Tools lösen dies durch Validierung mit Wiederholungen (Instructor, Marvin), Durchsetzung bei der Dekodierung (Outlines), Reparatur beim Parsen (BAML) oder Umwicklung von Provider-APIs (LangChain, Pydantic AI).'
+            a: 'Technisch ja — Sie können das Modell auffordern, JSON zurückzugeben, und es dann selbst parsen. Aber das Parsen scheitert an den fehlerhaften Ausgaben, die Modelle weiterhin produzieren, und nichts erzwingt Ihre Feldnamen oder Typen. Die sechs Bibliotheken hier lösen dies durch Validierung mit Wiederholungen (Instructor, Marvin), Durchsetzung bei der Dekodierung (Outlines), Reparatur beim Parsen (BAML) oder Umwicklung von Provider-APIs (LangChain, Pydantic AI).'
           },
           {
             q: 'Welches Tool hat die beste Dokumentation?',
@@ -746,15 +805,31 @@ export const article: Partial<Record<Language, PEArticle>> = {
           },
           {
             q: 'Brauche ich alle sieben Tools oder nur einen?',
-            a: 'Beginnen Sie mit einem. Python-Entwickler sollten Instructor oder Pydantic AI ausprobieren. Teams mit lokalen Modellen sollten Outlines versuchen. Polyglotte Teams sollten BAML testen. LangChain-Benutzer sollten with_structured_output() versuchen. Verwenden Sie PromptQuorum (unser eigenes Produkt), um Konsistenz über alle Modelle zu validieren.'
+            a: 'Beginnen Sie mit einem. Python-Entwickler sollten Instructor oder Pydantic AI ausprobieren. Teams mit lokalen Modellen sollten Outlines versuchen. Polyglotte Teams sollten BAML testen. LangChain-Benutzer sollten with_structured_output() versuchen. Verwenden Sie PromptQuorum (unser eigenes Produkt), um Konsistenz über Ihre Modelle zu vergleichen.'
           },
           {
             q: 'Müssen wir Structured Output für DSGVO-Compliance verwenden?',
-            a: 'Structured Output kann bei der DSGVO-Umsetzung unterstützen, indem es unerwartete Datenextraktion begrenzt. Mit definierten Schemas lässt sich die Ausgabe auf geplante Datenfelder beschränken, was das Risiko unerwarteter Datenverarbeitung verringern kann. Es ersetzt keine DSGVO-Prüfung (keine Rechtsberatung). Verwenden Sie Instructor oder Outlines mit strikten Schemas für datenschutzkritische Workflows.'
+            a: 'Structured Output kann bei der DSGVO-Umsetzung unterstützen, indem es die ausgegebenen Datenfelder begrenzt. Der gesamte Eingabetext wird dabei weiterhin verarbeitet, deshalb sollte auch die Eingabe minimiert werden. Es ersetzt keine DSGVO-Prüfung (keine Rechtsberatung). Verwenden Sie Instructor oder Outlines mit strikten Schemas für datenschutzkritische Workflows.'
           },
           {
             q: 'Ist Structured Output für den deutschen Mittelstand geeignet?',
             a: 'Ja, besonders Outlines mit lokalen Modellen. Mittelständische Unternehmen können damit sensible Geschäftsdaten lokal verarbeiten, ohne Daten an externe APIs zu senden. Lokale Verarbeitung kann das Risiko von Datenübermittlungen an Dritte verringern; ob ein Einsatz DSGVO-konform ist, hängt von Rechtsgrundlage, TOMs und Gesamtsetup ab (keine Rechtsberatung). Typische Anwendungsfälle: automatische Rechnungsverarbeitung, Vertragsanalyse, Kundendaten-Extraktion auf internen Servern.'
+          },
+          {
+            q: 'Welche APIs unterstützen strukturierte JSON-Ausgaben über verschiedene Modelle hinweg?',
+            a: 'OpenAI, Anthropic Claude, Google Gemini und xAI Grok nehmen ein JSON Schema in ihren eigenen APIs entgegen. Für viele Modelle über einen Endpunkt reicht OpenRouter das Schema weiter, die Unterstützung unterscheidet sich aber je Endpunkt, daher require_parameters setzen. Proxys wie LiteLLM oder Bibliotheken wie Instructor, LangChain oder BAML halten ein Schema beim Anbieterwechsel stabil. Bei Tool-Aufrufen von Agents begrenzen strikte Tool-Definitionen die Argumente.'
+          },
+          {
+            q: 'Welche API hat den schnellsten JSON-Modus?',
+            a: 'PromptQuorum hat das nicht getestet, und uns ist kein neutraler Benchmark bekannt, der die Frage klärt. Die Geschwindigkeit hängt von Modell, Ausgabelänge, Auslastung des Anbieters und Schemagröße ab. Die erste Anfrage mit einem neuen Schema kann langsamer sein: OpenAI verarbeitet das Schema, Claude kompiliert eine Grammatik und hält sie im Cache. Messen Sie Ihr eigenes Schema mit Ihren Prompts.'
+          },
+          {
+            q: 'Wie bekomme ich strukturiertes JSON aus Dokumenten oder Webseiten?',
+            a: 'Gehen Sie in zwei Schritten vor. Zuerst die Datei oder Seite in sauberen Text umwandeln, etwa mit Docling, einem MIT-lizenzierten Parser für PDF- und Office-Formate. Dann die Felder per Schema mit Instructor, BAML oder einer Anbieter-API extrahieren. Prüfen Sie die Werte gegen die Quelle, denn ein Schema prüft die Form, nicht die Wahrheit. PromptQuorum hat die Genauigkeit der Dokumentextraktion nicht getestet.'
+          },
+          {
+            q: 'Was nutze ich für Structured Output in TypeScript?',
+            a: 'Das Vercel AI SDK liefert typisierte Objekte mit generateText und Output.object, mit Zod, Valibot oder JSON Schema. Instructor hat ebenfalls eine TypeScript-Version, und BAML erzeugt aus derselben .baml-Datei, die auch andere Sprachen bedient, einen TypeScript-Client.'
           }
         ]
       },
@@ -767,7 +842,16 @@ export const article: Partial<Record<Language, PEArticle>> = {
           '[Pydantic AI Dokumentation](https://pydantic.dev/docs/ai/overview/) — Typsicheres Agent-Framework mit Structured Output',
           '[LangChain Structured Output Guide](https://docs.langchain.com/oss/python/langchain/structured-output) — LangChain einheitliche Structured Output-API',
           '[BAML Dokumentation](https://docs.boundaryml.com/home) — Schema-first Prompt-Sprache und Schema-Aligned Parsing',
-          '[Marvin GitHub Repository](https://github.com/PrefectHQ/marvin) — Task-zentrierte Extraktionsbibliothek auf Basis von Pydantic AI'
+          '[Marvin GitHub Repository](https://github.com/PrefectHQ/marvin) — Task-zentrierte Extraktionsbibliothek auf Basis von Pydantic AI',
+          '[OpenAI Structured Outputs](https://developers.openai.com/api/docs/guides/structured-outputs)',
+          '[Claude Structured Outputs](https://platform.claude.com/docs/en/build-with-claude/structured-outputs)',
+          '[Gemini Structured Output](https://aistudio.google.com/docs/structured-output)',
+          '[xAI Grok Structured Outputs](https://docs.grok.com/developers/model-capabilities/text/structured-outputs)',
+          '[OpenRouter Structured Outputs](https://openrouter.ai/docs/guides/features/structured-outputs)',
+          '[Ollama Structured Outputs](https://docs.ollama.com/capabilities/structured-outputs)',
+          '[vLLM Structured Outputs](https://docs.vllm.ai/en/latest/features/structured_outputs.html)',
+          '[AI SDK](https://ai-sdk.dev/docs/ai-sdk-core/generating-structured-data)',
+          '[Docling](https://github.com/docling-project/docling)'
         ]
       }
     }
@@ -785,19 +869,20 @@ export const article: Partial<Record<Language, PEArticle>> = {
     twitterDescription: 'Instructor vs Outlines vs Pydantic AI vs BAML vs LangChain vs Marvin — ¿qué herramienta de structured output encaja con tu stack? Comparativa lado a lado (2026).',
     intro: '**Siete herramientas son muy usadas o merecen conocerse para structured output en 2026: Instructor para extracción Pydantic, Outlines para constrained decoding, Pydantic AI para agentes type-safe, BAML para archivos de prompt schema-first, LangChain para APIs unificadas, Marvin para extracción basada en tareas y PromptQuorum (nuestro propio producto) para testing multi-modelo. Cada una resuelve un cuello de botella diferente del flujo de trabajo.**',
     publishDate: '2026-04-30',
-    dateModified: '2026-11-09',
-    lastFactChecked: '2026-08-31 — versiones de bibliotecas, licencias, APIs y URLs de documentación reverificadas contra repositorios oficiales, PyPI y documentación de los proveedores',
-    readTime: '12 min de lectura',
+    dateModified: '2026-12-13',
+    lastFactChecked: '2026-12-13 — versiones de bibliotecas, licencias, APIs, nombres de modelos y URLs de documentación comprobados en repositorios oficiales, PyPI y documentación de los proveedores',
+    readTime: '15 min de lectura',
     educationalLevel: 'Advanced',
     primaryTerm: 'herramientas de structured output para LLMs',
     aboutTopics: ['herramientas de structured output', 'bibliotecas de validación LLM', 'cumplimiento de esquemas'],
     audience: 'Desarrolladores que construyen aplicaciones LLM en producción con requisitos de structured output',
     freshness_tier: 'semi_annual',
-    next_refresh_due: '2027-03-01',
-    last_full_refresh: '2026-08-31',
-    current_models_mentioned: ['GPT-6.2 Astra', 'Claude Opus 5.5', 'Gemini 4 Argon'],
+    next_refresh_due: '2027-06-01',
+    last_full_refresh: '2026-12-13',
+    current_models_mentioned: ['GPT-6.3 Astra', 'Claude Opus 5.5', 'Gemini 4 Carbon'],
     toc: [
       { label: 'Problemas que resuelve cada herramienta', anchor: '#which-problem-each-tool-solves' },
+      { label: 'APIs nativas', anchor: '#native-structured-output' },
       { label: 'Instructor: extracción Pydantic', anchor: '#instructor' },
       { label: 'Outlines: constrained decoding', anchor: '#outlines' },
       { label: 'Pydantic AI: agentes type-safe', anchor: '#pydantic-ai' },
@@ -829,7 +914,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       datePublished: '2026-04-30',
-      dateModified: '2026-11-09',
+      dateModified: '2026-12-13',
       url: 'https://www.promptquorum.com/es/prompt-engineering/best-tools-structured-output-json',
       inLanguage: 'es',
       proficiencyLevel: 'Advanced',
@@ -862,7 +947,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         { '@type': 'ListItem', position: 4, name: 'BAML', description: 'Lenguaje de prompts schema-first que compila clientes tipados y repara salidas mal formadas mediante schema-aligned parsing.' },
         { '@type': 'ListItem', position: 5, name: 'LangChain', description: 'Capa de API unificada para structured output en OpenAI, Anthropic, Google y modelos locales.' },
         { '@type': 'ListItem', position: 6, name: 'Marvin', description: 'Biblioteca centrada en tareas construida sobre Pydantic AI, con los helpers extract, cast, classify y generate.' },
-        { '@type': 'ListItem', position: 7, name: 'PromptQuorum (nuestro propio producto)', description: 'Plataforma de testing multi-modelo para validar la consistencia del structured output en GPT, Claude y Gemini.' }
+        { '@type': 'ListItem', position: 7, name: 'PromptQuorum (nuestro propio producto)', description: 'Aplicación de escritorio para comparar lado a lado las respuestas de GPT, Claude y Gemini.' }
       ]
     },
     sections: {
@@ -872,7 +957,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           {
             type: 'tip',
             label: 'TL;DR',
-            text: 'Usa Instructor para extracción Python con reintentos. Usa Outlines para decodificación restringida por esquema en modelos locales. Usa Pydantic AI para agentes multi-turn type-safe. Usa BAML cuando servicios en Python, TypeScript y Go deban compartir un esquema. Usa LangChain si ya estás en ese ecosistema. Usa Marvin para llamadas de una línea de extract y classify. Usa PromptQuorum (nuestro propio producto) para testear la consistencia del structured output en todos los modelos antes de producción.'
+            text: 'Usa Instructor para extracción Python con reintentos. Usa Outlines para decodificación restringida por esquema en modelos locales. Usa Pydantic AI para agentes multi-turn type-safe. Usa BAML cuando servicios en Python, TypeScript y Go deban compartir un esquema. Usa LangChain si ya estás en ese ecosistema. Usa Marvin para llamadas de una línea de extract y classify. Usa PromptQuorum (nuestro propio producto) para testear la consistencia del structured output en varios modelos antes de producción.'
           }
         ],
         items: [
@@ -882,7 +967,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           '**BAML** pone el esquema y el prompt en un archivo .baml versionado y genera clientes tipados, un contrato único para equipos políglotas',
           '**with_structured_output() de LangChain** unifica el structured output en las APIs de OpenAI, Anthropic y Google',
           '**Marvin 3.x** se apoya en Pydantic AI y reduce la extracción a una sola llamada extract o classify',
-          '**PromptQuorum** (nuestro propio producto) testea la consistencia del structured output en todos los modelos antes del despliegue en producción'
+          '**PromptQuorum** (nuestro propio producto) testea la consistencia del structured output en varios modelos antes del despliegue en producción'
         ]
       },
       whichProblem: {
@@ -892,18 +977,33 @@ export const article: Partial<Record<Language, PEArticle>> = {
           { type: 'in-one-sentence', text: 'Las herramientas de salida estructurada resuelven tres problemas distintos — imponer un esquema en el momento de la generación, validar el resultado después y reparar salidas malformadas — y la mayoría de los sistemas solo necesita los dos primeros.' },
           { type: 'in-plain-terms', text: 'No elijas por lista de funciones. Pregúntate qué fallo tienes de verdad: el modelo ignora tu formato, o lo respeta pero los valores están mal, o devuelve un JSON que ni siquiera se puede parsear. Cada caso pide una solución distinta.' },
         ],
-        content: '**El structured output requiere resolver tres problemas interdependientes: definición de esquema, cumplimiento en la API y validación.** Las distintas herramientas atacan estos problemas de formas diferentes. Instructor gestiona los tres en Python con reintentos. Outlines reduce la necesidad de un paso de validación separado vía constrained decoding. Pydantic AI añade type safety para agentes. BAML traslada el esquema a un archivo compilado y repara salidas imperfectas. LangChain envuelve las APIs de proveedor. Marvin prioriza la velocidad del desarrollador. PromptQuorum (nuestro propio producto) valida la consistencia entre todos los modelos.',
+        content: '**El structured output requiere resolver tres problemas interdependientes: definición de esquema, cumplimiento en la API y validación.** Las distintas herramientas atacan estos problemas de formas diferentes. Instructor gestiona los tres en Python con reintentos. Outlines reduce la necesidad de un paso de validación separado vía constrained decoding. Pydantic AI añade type safety para agentes. BAML traslada el esquema a un archivo compilado y repara salidas imperfectas. LangChain envuelve las APIs de proveedor. Marvin prioriza la velocidad del desarrollador. PromptQuorum (nuestro propio producto) compara las respuestas entre modelos.',
         columns: ['Problema', 'Instructor', 'Outlines', 'Pydantic AI', 'BAML', 'LangChain', 'Marvin'],
         rows: [
-          { 'Problema': 'Definir esquema', 'Instructor': 'Modelos Pydantic', 'Outlines': 'JSON Schema / GBNF', 'Pydantic AI': 'Modelos Pydantic', 'BAML': 'Archivos de clase .baml', 'LangChain': 'Definiciones de herramienta', 'Marvin': 'Hints de tipo Python' },
-          { 'Problema': 'Forzar en llamada API', 'Instructor': 'Reintento + validación', 'Outlines': 'Restricción a nivel token', 'Pydantic AI': 'Nativo / herramienta / prompt', 'BAML': 'Prompt generado + parser', 'LangChain': 'Modo JSON del proveedor', 'Marvin': 'Tipos de salida de Pydantic AI' },
-          { 'Problema': 'Validar respuesta', 'Instructor': 'Automático', 'Outlines': 'Aplicado en la generación', 'Pydantic AI': 'Verificado por tipo', 'BAML': 'Schema-aligned parsing', 'LangChain': 'Manual', 'Marvin': 'Automático' }
+          { 'Problema': 'Definir esquema', 'Instructor': 'Modelos Pydantic', 'Outlines': 'JSON Schema / GBNF', 'Pydantic AI': 'Modelos Pydantic', 'BAML': 'Archivos de clase .baml', 'LangChain': 'Pydantic / JSON Schema', 'Marvin': 'Hints de tipo Python' },
+          { 'Problema': 'Forzar en llamada API', 'Instructor': 'Reintento + validación', 'Outlines': 'Restricción a nivel token', 'Pydantic AI': 'Nativo / herramienta / prompt', 'BAML': 'Prompt generado + parser', 'LangChain': 'Nativo o herramienta', 'Marvin': 'Tipos de salida de Pydantic AI' },
+          { 'Problema': 'Validar respuesta', 'Instructor': 'Automático', 'Outlines': 'Aplicado en la generación', 'Pydantic AI': 'Verificado por tipo', 'BAML': 'Schema-aligned parsing', 'LangChain': 'Validado con Pydantic', 'Marvin': 'Automático' }
+        ]
+      },
+      nativeApis: {
+        id: 'native-structured-output',
+        title: 'Structured output nativo en las APIs de los proveedores',
+        content: '**OpenAI, Claude, Gemini y Grok aceptan un JSON Schema directamente en la petición a la API, y OpenRouter, Ollama y vLLM tienen sus propias opciones de esquema.** Si usas un solo proveedor y solo necesitas la forma correcta, quizá no necesites una biblioteca. Las bibliotecas siguen ayudando con la validación, los reintentos y el cambio de proveedor.',
+        columns: ['API', 'Cómo se solicita', 'Límite a revisar'],
+        rows: [
+          { 'API': '[OpenAI](https://developers.openai.com/api/docs/guides/structured-outputs)', 'Cómo se solicita': 'text.format json_schema, strict: true', 'Límite a revisar': 'Parte de JSON Schema; revisa rechazos y respuestas cortadas' },
+          { 'API': '[Claude](https://platform.claude.com/docs/en/build-with-claude/structured-outputs)', 'Cómo se solicita': 'output_config.format o strict tools', 'Límite a revisar': 'Sin esquemas recursivos; el primer uso es más lento' },
+          { 'API': '[Gemini](https://aistudio.google.com/docs/structured-output)', 'Cómo se solicita': 'response_format con JSON Schema', 'Límite a revisar': 'Subconjunto de JSON Schema; no impone longitudes' },
+          { 'API': '[Grok (xAI)](https://docs.grok.com/developers/model-capabilities/text/structured-outputs)', 'Cómo se solicita': 'text.format json_schema o herramientas', 'Límite a revisar': 'Subconjunto admitido de JSON Schema' },
+          { 'API': '[OpenRouter](https://openrouter.ai/docs/guides/features/structured-outputs)', 'Cómo se solicita': 'response_format y require_parameters', 'Límite a revisar': 'El soporte depende del endpoint, no solo del modelo' },
+          { 'API': '[Ollama](https://docs.ollama.com/capabilities/structured-outputs)', 'Cómo se solicita': 'Campo format con un JSON Schema', 'Límite a revisar': 'Modelos locales; Ollama Cloud no lo admite' },
+          { 'API': '[vLLM](https://docs.vllm.ai/en/latest/features/structured_outputs.html)', 'Cómo se solicita': 'Campo extra structured_outputs', 'Límite a revisar': 'Backends xgrammar o guidance; guided_json eliminado' }
         ]
       },
       instructor: {
         id: 'instructor',
         title: 'Instructor: extracción Pydantic',
-        content: '**Instructor es una biblioteca de structured output muy utilizada. Envuelve cualquier API LLM — OpenAI GPT-6.2 Astra, Claude Opus 5.5, Gemini 4 Argon, Ollama, vLLM — y devuelve modelos Pydantic validados en lugar de texto sin formato.** Instructor reintenta automáticamente cuando falla la validación; aun así debes gestionar el caso en que se agoten los reintentos.',
+        content: '**Instructor es una biblioteca de structured output muy utilizada. Envuelve cualquier API LLM — OpenAI GPT-6.3 Astra, Claude Opus 5.5, Gemini 4 Carbon, Ollama, vLLM — y devuelve modelos Pydantic validados en lugar de texto sin formato.** Instructor reintenta automáticamente cuando falla la validación; aun así debes gestionar el caso en que se agoten los reintentos.',
         items: [
           'Funciona con todos los proveedores principales (OpenAI, Anthropic, Google, Groq, Mistral) y modelos locales vía Ollama o vLLM',
           'Esquemas Pydantic v2: hints de tipo, reglas de validación, descripciones de docstring integradas en el esquema',
@@ -913,7 +1013,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           'Precios: Gratis (sin coste adicional más allá de las llamadas a la API LLM)'
         ],
         codeLanguage: 'python',
-        codeBlock: 'import instructor\nfrom pydantic import BaseModel\nfrom openai import OpenAI\n\nclass User(BaseModel):\n    name: str\n    age: int\n\nclient = instructor.from_openai(OpenAI())\nuser = client.chat.completions.create(\n    model="gpt-5.6",\n    response_model=User,\n    messages=[{"role": "user", "content": "Extract: John is 25 years old"}]\n)\n# user.name == "John", user.age == 25'
+        codeBlock: 'import instructor\nfrom pydantic import BaseModel\n\nclass User(BaseModel):\n    name: str\n    age: int\n\nclient = instructor.from_provider("openai/gpt-6-luna")\nuser = client.chat.completions.create(\n    response_model=User,\n    reasoning_effort="none",\n    messages=[{"role": "user", "content": "Extract: John is 25 years old"}]\n)\n# user.name == "John", user.age == 25'
       },
       outlines: {
         id: 'outlines',
@@ -921,7 +1021,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         content: '**Outlines fuerza el cumplimiento del esquema al momento de la generación de tokens vía constrained decoding. En lugar de generar tokens y luego validar, Outlines limita los tokens válidos en cada paso para coincidir con tu esquema.** Esto elimina la mayoría de los fallos de parseo estructural, aunque los valores aún necesitan validación y el truncamiento o los límites de la gramática pueden romper la salida. Por eso es una opción habitual para modelos locales.',
         items: [
           'Backends locales: transformers, llama.cpp, MLX y cualquier modelo de Hugging Face',
-          'Backends de servidor: vLLM, Ollama y NVIDIA NIM',
+          'Backends de servidor: vLLM, Ollama y SGLang',
           'También soporta APIs alojadas (OpenAI, Gemini), así que el mismo código se mueve entre local y nube',
           'Esquemas como modelos Pydantic, JSON Schema, patrones regex, opciones literales o gramáticas libres de contexto',
           'Cumplimiento estructural sólido en la generación — valida igualmente los valores y vigila el truncamiento y los límites de la gramática',
@@ -948,7 +1048,8 @@ export const article: Partial<Record<Language, PEArticle>> = {
         content: '**BAML adopta el enfoque opuesto a las bibliotecas Python: el esquema y el prompt viven en un archivo .baml versionado, y un compilador genera un cliente tipado para tu lenguaje.** Su parser alineado al esquema repara los errores que los modelos cometen de verdad — bloques markdown alrededor del JSON, comas finales, claves sin comillas, texto de razonamiento antes del objeto — en lugar de lanzar un error y quemar un reintento.',
         items: [
           'Esquema y prompt conviven en archivos .baml, versionados y revisados como cualquier otro código fuente',
-          'Genera clientes tipados nativamente para Python y TypeScript, más Go, Java, Ruby, PHP, Rust y C# vía clientes OpenAPI generados',
+          'Configuración de cliente documentada para Python, TypeScript, Go, Ruby, Rust y Elixir; otros lenguajes mediante una API REST basada en OpenAPI',
+          'BoundaryML ofrece ahora BAML v1, un lenguaje de programación completo y distinto, en beta pública; esta sección describe el lenguaje de prompts .baml (v0)',
           'El schema-aligned parsing (SAP) recupera objetos válidos de salidas imperfectas en lugar de fallar',
           'Funciona con modelos que no tienen ningún tool-use ni modo JSON nativo',
           'Streaming con tipos — los objetos parciales llegan tipados, así puedes renderizar campos mientras se generan',
@@ -984,14 +1085,14 @@ export const article: Partial<Record<Language, PEArticle>> = {
       promptquorum: {
         id: 'promptquorum',
         title: 'PromptQuorum: testing multi-modelo',
-        content: '**PromptQuorum es un producto propio y no es una biblioteca de structured output en sí misma, sino una plataforma de testing para validar la consistencia del structured output entre modelos.** Ejecuta el mismo prompt simultáneamente contra GPT-6.2 Astra, Claude Opus 5.5, Gemini 4 Argon y muchos modelos más. Mide el cumplimiento del esquema, la latencia y el coste por modelo.',
+        content: '**PromptQuorum es un producto propio y no es una biblioteca de structured output en sí misma, sino una aplicación de escritorio para comparar respuestas entre modelos.** Envía a la vez un prompt con tu esquema a GPT-6.3 Astra, Claude Opus 5.5, Gemini 4 Carbon y otros modelos, y compara las respuestas lado a lado.',
         items: [
-          'Despacho multi-modelo en una sola llamada API — testea un prompt contra muchos modelos',
-          'Métricas de cumplimiento de structured output — tasa de paso, latencia, coste por modelo',
-          'Identifica modelos que alucinan con tu esquema — evita desplegar en modelos poco fiables',
-          'Modo consenso — encuentra acuerdos entre ejecuciones de modelos independientes',
-          'Funciona con Instructor, Outlines, Pydantic AI, BAML, LangChain o APIs LLM en bruto',
-          'Tier gratuito disponible, precios enterprise para testing de alto volumen'
+          'Un prompt llega a varios modelos en la nube o locales a la vez',
+          'Compara nombres de campo, tipos y valores de las respuestas lado a lado',
+          'El análisis de consenso marca contradicciones y posibles alucinaciones entre respuestas',
+          'Usa tus propias claves de API o un LLM local; los proveedores en la nube procesan los prompts que reciben',
+          'La validación del esquema sigue en tu código, por ejemplo con Instructor o Pydantic',
+          'App de escritorio para macOS, Windows y Linux, gratis durante la beta pública'
         ]
       },
       comparison: {
@@ -1002,10 +1103,10 @@ export const article: Partial<Record<Language, PEArticle>> = {
           { 'Herramienta': '[Instructor](https://python.useinstructor.com)', 'Ideal para': 'APIs Python + reintentos', 'Formato de esquema': 'Modelos Pydantic', 'Lenguaje': 'Python, TS, Ruby, Go, Elixir, Rust', 'Modelos locales': 'Sí (Ollama, vLLM)', 'Licencia': 'MIT, gratis', 'Curva de aprendizaje (editorial)': 'Baja' },
           { 'Herramienta': '[Outlines](https://dottxt.ai)', 'Ideal para': 'Despliegue de modelos locales', 'Formato de esquema': 'Pydantic, JSON Schema, regex, CFG', 'Lenguaje': 'Python', 'Modelos locales': 'Sí (nativo)', 'Licencia': 'Apache 2.0, gratis', 'Curva de aprendizaje (editorial)': 'Media' },
           { 'Herramienta': '[Pydantic AI](https://ai.pydantic.dev)', 'Ideal para': 'Agentes type-safe', 'Formato de esquema': 'Modelos Pydantic', 'Lenguaje': 'Python', 'Modelos locales': 'Sí (Ollama)', 'Licencia': 'MIT, gratis', 'Curva de aprendizaje (editorial)': 'Baja' },
-          { 'Herramienta': '[BAML](https://boundaryml.com)', 'Ideal para': 'Equipos políglotas, modelos poco fiables', 'Formato de esquema': 'Archivos de clase .baml', 'Lenguaje': 'Python, TS + 6 vía OpenAPI', 'Modelos locales': 'Sí (compatible con OpenAI)', 'Licencia': 'Apache 2.0, observabilidad de pago', 'Curva de aprendizaje (editorial)': 'Media' },
-          { 'Herramienta': '[LangChain](https://langchain.com)', 'Ideal para': 'Chains + agentes', 'Formato de esquema': 'Definiciones de herramienta', 'Lenguaje': 'Python, JS', 'Modelos locales': 'Sí', 'Licencia': 'MIT, gratis', 'Curva de aprendizaje (editorial)': 'Media' },
+          { 'Herramienta': '[BAML](https://boundaryml.com)', 'Ideal para': 'Equipos políglotas, modelos poco fiables', 'Formato de esquema': 'Archivos de clase .baml', 'Lenguaje': 'Python, TS, Go, Ruby, Rust + REST', 'Modelos locales': 'Sí (compatible con OpenAI)', 'Licencia': 'Apache 2.0, observabilidad de pago', 'Curva de aprendizaje (editorial)': 'Media' },
+          { 'Herramienta': '[LangChain](https://langchain.com)', 'Ideal para': 'Chains + agentes', 'Formato de esquema': 'Pydantic / TypedDict / JSON Schema', 'Lenguaje': 'Python, JS', 'Modelos locales': 'Sí', 'Licencia': 'MIT, gratis', 'Curva de aprendizaje (editorial)': 'Media' },
           { 'Herramienta': '[Marvin](https://github.com/PrefectHQ/marvin)', 'Ideal para': 'Extract y classify rápidos', 'Formato de esquema': 'Hints de tipo', 'Lenguaje': 'Python', 'Modelos locales': 'Sí', 'Licencia': 'Apache 2.0, gratis', 'Curva de aprendizaje (editorial)': 'Muy baja' },
-          { 'Herramienta': '[PromptQuorum](https://www.promptquorum.com) (nuestro propio producto)', 'Ideal para': 'Testing multi-modelo', 'Formato de esquema': 'API-agnóstico', 'Lenguaje': 'API-first', 'Modelos locales': 'Vía proxy OpenAI', 'Licencia': 'Tier gratuito + enterprise', 'Curva de aprendizaje (editorial)': 'Baja' }
+          { 'Herramienta': '[PromptQuorum](https://www.promptquorum.com) (nuestro propio producto)', 'Ideal para': 'Testing multi-modelo', 'Formato de esquema': 'Cualquiera (en el prompt)', 'Lenguaje': 'App de escritorio', 'Modelos locales': 'Sí', 'Licencia': 'Beta pública gratuita', 'Curva de aprendizaje (editorial)': 'Baja' }
         ]
       },
       decision: {
@@ -1029,7 +1130,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           '**Define tu esquema de salida** — Crea un modelo Pydantic (Python), una clase .baml (BAML), una interfaz TypeScript o JSON Schema describiendo los campos, tipos y restricciones que quieres que devuelva el LLM.',
           '**Elige una biblioteca** — Instructor para APIs Python, Outlines para modelos locales, Pydantic AI para agentes, BAML para equipos políglotas, LangChain si ya está en uso, Marvin para extracción de una línea.',
           '**Instala y envuelve tu llamada LLM** — `pip install instructor` (Python), luego pasa tu esquema a la llamada API. Instructor gestiona validación y reintentos.',
-          '**Testea con PromptQuorum (nuestro propio producto)** — Despliega en PromptQuorum y ejecuta tu prompt contra GPT, Claude y Gemini. Mide el cumplimiento del esquema por modelo.',
+          '**Compara modelos con PromptQuorum (nuestro propio producto)** — Ejecuta tu prompt en GPT, Claude y Gemini lado a lado y valida cada respuesta contra tu esquema.',
           '**Refina el esquema según fallos** — Si un modelo falla la validación, añade ejemplos a tu prompt o ajusta las restricciones del esquema. Itera hasta que todos los modelos pasen.'
         ]
       },
@@ -1039,23 +1140,23 @@ export const article: Partial<Record<Language, PEArticle>> = {
         mistakes: [
           {
             mistake: 'Tratar cualquier modo JSON como una garantía de esquema',
-            problem: 'El modo JSON simple (response_format json_object, control JSON de Anthropic) solo garantiza que la respuesta es JSON válido, no que coincida con tus campos y tipos. Los modos de esquema estricto van más allá y garantizan la forma, pero ninguno garantiza que los valores sean correctos: un objeto bien formado puede contener igualmente un precio inventado o una fecha alucinada.',
-            fix: 'Añade validación encima en cualquier caso: Instructor, Outlines, Pydantic AI o BAML. Las reglas de negocio van en validadores Pydantic, no solo en el esquema. Testea con PromptQuorum (nuestro propio producto) para detectar fallos de cumplimiento por modelo.'
+            problem: 'El modo JSON simple (response_format json_object) solo garantiza que la respuesta es JSON válido, no que coincida con tus campos y tipos. Los modos de esquema estricto van más allá y garantizan la forma, pero ninguno garantiza que los valores sean correctos: un objeto bien formado puede contener igualmente un precio inventado o una fecha alucinada.',
+            fix: 'Añade validación encima en cualquier caso: Instructor, Outlines, Pydantic AI o BAML. Las reglas de negocio van en validadores Pydantic, no solo en el esquema. Usa PromptQuorum (nuestro propio producto) para comparar respuestas entre modelos y detectar cuáles rompen tu formato.'
           },
           {
             mistake: 'Diseñar esquemas demasiado estrictos',
             problem: 'Los esquemas demasiado restringidos (listas de enum pequeñas, patrones regex muy específicos) hacen que los LLMs fallen la validación frecuentemente. Los altos conteos de reintentos desperdician tokens y dinero.',
-            fix: 'Usa PromptQuorum (nuestro propio producto) para testear la rigurosidad del esquema entre modelos. Relaja las restricciones hasta alcanzar tu tasa de cumplimiento objetivo. Usa campos opcionales en lugar de requeridos cuando sea posible.'
+            fix: 'Ejecuta tu esquema en cada modelo objetivo y cuenta los fallos de validación. Relaja las restricciones hasta que la tasa de fallos sea aceptable y usa campos opcionales cuando sea posible. PromptQuorum (nuestro propio producto) ayuda a comparar las respuestas lado a lado.'
           },
           {
             mistake: 'No testear diferencias entre modelos locales y de API',
-            problem: 'Outlines en llama.cpp se comporta de forma diferente que Instructor en GPT-6.2 Astra. Las tasas de cumplimiento del esquema difieren por modelo. Construir solo para un modelo frontera de API y luego desplegar en uno local pequeño causa fallos en producción.',
+            problem: 'Outlines en llama.cpp se comporta de forma diferente que Instructor en GPT-6.3 Astra. Las tasas de cumplimiento del esquema difieren por modelo. Construir solo para un modelo frontera de API y luego desplegar en uno local pequeño causa fallos en producción.',
             fix: 'Testea todos los backends de modelos previstos pronto. Usa PromptQuorum (nuestro propio producto) para ejecutar el mismo prompt en modelos locales (vLLM, Ollama) y alojados (OpenAI, Anthropic, Google).'
           },
           {
             mistake: 'Ignorar el impacto en latencia y coste de tokens',
             problem: 'El structured output con reintentos cuesta más tokens. Instructor reintenta en caso de fallo. El constrained decoding de Outlines añade sobrecarga por token frente a la generación libre. No medir el coste por modelo.',
-            fix: 'Usa el tracking de costes de PromptQuorum (nuestro propio producto). Compara latencia entre modelos. Para flujos sensibles al presupuesto, prefiere Outlines o BAML (sin bucle de reintentos). Para precisión en esquemas flexibles, acepta el coste de reintentos de Instructor.'
+            fix: 'Cuenta reintentos y tokens por modelo en tus propios registros y compara la latencia con tus prompts. Para flujos sensibles al presupuesto, prefiere Outlines o BAML (sin bucle de reintentos). Para precisión en esquemas flexibles, acepta el coste de reintentos de Instructor.'
           },
           {
             mistake: 'Mezclar métodos de validación (sin consistencia)',
@@ -1087,11 +1188,11 @@ export const article: Partial<Record<Language, PEArticle>> = {
         faqs: [
           {
             q: '¿Qué es el structured output en LLMs?',
-            a: 'El structured output restringe las respuestas de LLM a un esquema específico — formato JSON, campos definidos, restricciones de tipo. En lugar de respuestas en texto libre, el structured output devuelve datos que tu código puede parsear y validar directamente sin manejo de errores.'
+            a: 'El structured output restringe las respuestas del LLM a un esquema concreto: un formato JSON con campos y tipos definidos. En lugar de texto libre obtienes datos que tu código puede parsear y comprobar contra el esquema. Sigues necesitando gestionar rechazos, respuestas cortadas y valores incorrectos.'
           },
           {
             q: '¿Qué herramienta es mejor para desarrolladores Python?',
-            a: 'Instructor es una opción Python muy utilizada. Usa modelos Pydantic para definir esquemas, gestiona automáticamente reintentos y validación, y soporta todas las APIs LLM principales además de modelos locales vía Ollama o vLLM. Pydantic AI encaja mejor si además quieres conversaciones multi-turn type-safe con agentes, y Marvin es la opción más rápida si solo necesitas una llamada extract o classify de una línea.'
+            a: 'Instructor es una opción Python muy utilizada. Usa modelos Pydantic para definir esquemas, gestiona automáticamente reintentos y validación, y soporta todas las APIs LLM principales además de modelos locales vía Ollama o vLLM. Pydantic AI encaja mejor si además quieres conversaciones multi-turn type-safe con agentes, y Marvin es la opción con menos código si solo necesitas una llamada extract o classify de una línea.'
           },
           {
             q: '¿Puedo usar structured output con modelos locales como Llama?',
@@ -1107,7 +1208,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           },
           {
             q: '¿Cómo testo si el structured output es fiable?',
-            a: 'Usa PromptQuorum (nuestro propio producto) para ejecutar el mismo prompt en múltiples modelos y medir el cumplimiento del esquema. Diferentes modelos — GPT-6.2 Astra, Claude Opus 5.5, Gemini 4 Argon — tienen distintos niveles de fiabilidad, y los modelos locales pequeños difieren aún más. Testea antes de desplegar en producción y valida localmente con Instructor o Pydantic.'
+            a: 'Ejecuta el mismo prompt muchas veces en cada modelo que pienses usar, valida cada respuesta con Pydantic o Instructor y cuenta los fallos. PromptQuorum (nuestro propio producto) ayuda al mostrar lado a lado las respuestas de GPT-6.3 Astra, Claude Opus 5.5, Gemini 4 Carbon y modelos locales. Prueba antes de llevarlo a producción.'
           },
           {
             q: '¿Qué significa "constrained decoding"?',
@@ -1119,7 +1220,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           },
           {
             q: '¿Puedo usar structured output sin ninguna biblioteca?',
-            a: 'Técnicamente sí — puedes hacer que el modelo devuelva JSON y luego parsearlo tú mismo. Pero el parseo fallará con las salidas mal formadas que los modelos siguen produciendo, y nada fuerza tus nombres de campo ni tipos. Las siete herramientas resuelven esto validando con reintentos (Instructor, Marvin), forzando en el tiempo de decodificación (Outlines), reparando la salida al parsear (BAML) o envolviendo APIs de proveedor (LangChain, Pydantic AI).'
+            a: 'Técnicamente sí — puedes hacer que el modelo devuelva JSON y luego parsearlo tú mismo. Pero el parseo fallará con las salidas mal formadas que los modelos siguen produciendo, y nada fuerza tus nombres de campo ni tipos. Las seis bibliotecas de esta página resuelven esto validando con reintentos (Instructor, Marvin), forzando en el tiempo de decodificación (Outlines), reparando la salida al parsear (BAML) o envolviendo APIs de proveedor (LangChain, Pydantic AI).'
           },
           {
             q: '¿Qué herramienta tiene la mejor documentación?',
@@ -1127,7 +1228,23 @@ export const article: Partial<Record<Language, PEArticle>> = {
           },
           {
             q: '¿Necesito las siete herramientas o solo una?',
-            a: 'Empieza con una. Los desarrolladores Python deberían probar Instructor o Pydantic AI. Los equipos con modelos locales deberían probar Outlines. Los equipos políglotas deberían probar BAML. Los usuarios de LangChain deberían probar with_structured_output(). Usa PromptQuorum (nuestro propio producto) para validar la consistencia entre todos los modelos.'
+            a: 'Empieza con una. Los desarrolladores Python deberían probar Instructor o Pydantic AI. Los equipos con modelos locales deberían probar Outlines. Los equipos políglotas deberían probar BAML. Los usuarios de LangChain deberían probar with_structured_output(). Usa PromptQuorum (nuestro propio producto) para comparar la consistencia entre tus modelos.'
+          },
+          {
+            q: '¿Qué APIs admiten salida JSON estructurada con distintos modelos?',
+            a: 'OpenAI, Anthropic Claude, Google Gemini y xAI Grok aceptan un JSON Schema en sus propias APIs. Para llegar a muchos modelos con un solo endpoint, OpenRouter reenvía el esquema, pero el soporte cambia según el endpoint, así que activa require_parameters. Proxies como LiteLLM o bibliotecas como Instructor, LangChain o BAML permiten mantener un esquema al cambiar de proveedor. En llamadas a herramientas de agentes, las definiciones estrictas limitan los argumentos.'
+          },
+          {
+            q: '¿Qué API tiene el modo JSON más rápido?',
+            a: 'PromptQuorum no lo ha probado y no conocemos un benchmark neutral que lo resuelva. La velocidad depende del modelo, la longitud de salida, la carga del proveedor y el tamaño del esquema. La primera petición con un esquema nuevo puede ser más lenta: OpenAI procesa el esquema y Claude compila una gramática que luego guarda en caché. Mide tu propio esquema con tus prompts.'
+          },
+          {
+            q: '¿Cómo obtengo JSON estructurado de documentos o páginas web?',
+            a: 'Hazlo en dos pasos. Primero convierte el archivo o la página en texto limpio, por ejemplo con Docling, un parser con licencia MIT para PDF y formatos ofimáticos. Después extrae los campos con un esquema mediante Instructor, BAML o una API de proveedor. Comprueba los valores con la fuente, porque un esquema valida la forma, no la verdad. PromptQuorum no ha probado la precisión de extracción de documentos.'
+          },
+          {
+            q: '¿Qué uso para structured output en TypeScript?',
+            a: 'El Vercel AI SDK devuelve objetos tipados con generateText y Output.object, usando Zod, Valibot o JSON Schema. Instructor también tiene versión en TypeScript, y BAML genera un cliente TypeScript desde el mismo archivo .baml que sirve a otros lenguajes.'
           }
         ]
       },
@@ -1140,7 +1257,16 @@ export const article: Partial<Record<Language, PEArticle>> = {
           '[Documentación de Pydantic AI](https://pydantic.dev/docs/ai/overview/) — Framework de agentes type-safe con structured output',
           '[Guía de structured output de LangChain](https://docs.langchain.com/oss/python/langchain/structured-output) — API unificada de structured output de LangChain',
           '[Documentación de BAML](https://docs.boundaryml.com/home) — Lenguaje de prompts schema-first y schema-aligned parsing',
-          '[Repositorio GitHub de Marvin](https://github.com/PrefectHQ/marvin) — Biblioteca de extracción centrada en tareas construida sobre Pydantic AI'
+          '[Repositorio GitHub de Marvin](https://github.com/PrefectHQ/marvin) — Biblioteca de extracción centrada en tareas construida sobre Pydantic AI',
+          '[OpenAI Structured Outputs](https://developers.openai.com/api/docs/guides/structured-outputs)',
+          '[Claude Structured Outputs](https://platform.claude.com/docs/en/build-with-claude/structured-outputs)',
+          '[Gemini Structured Output](https://aistudio.google.com/docs/structured-output)',
+          '[xAI Grok Structured Outputs](https://docs.grok.com/developers/model-capabilities/text/structured-outputs)',
+          '[OpenRouter Structured Outputs](https://openrouter.ai/docs/guides/features/structured-outputs)',
+          '[Ollama Structured Outputs](https://docs.ollama.com/capabilities/structured-outputs)',
+          '[vLLM Structured Outputs](https://docs.vllm.ai/en/latest/features/structured_outputs.html)',
+          '[AI SDK](https://ai-sdk.dev/docs/ai-sdk-core/generating-structured-data)',
+          '[Docling](https://github.com/docling-project/docling)'
         ]
       }
     }
@@ -1159,19 +1285,20 @@ export const article: Partial<Record<Language, PEArticle>> = {
     twitterDescription: 'Instructor vs Outlines vs Pydantic AI vs BAML vs LangChain vs Marvin — qual ferramenta de structured output se encaixa com seu stack? Comparativo lado a lado (2026).',
     intro: '**Sete ferramentas são amplamente usadas ou vale a pena conhecer para structured output em 2026: Instructor para extração Pydantic, Outlines para constrained decoding, Pydantic AI para agentes type-safe, BAML para arquivos de prompt schema-first, LangChain para APIs unificadas, Marvin para extração baseada em tarefas e PromptQuorum (nosso próprio produto) para testes multi-modelo. Cada uma resolve um gargalo diferente do fluxo de trabalho.**',
     publishDate: '2026-04-30',
-    dateModified: '2026-11-09',
-    lastFactChecked: '2026-08-31 — versões das bibliotecas, licenças, APIs e URLs de documentação reverificadas contra repositórios oficiais, PyPI e documentação dos fornecedores',
-    readTime: '12 min de leitura',
+    dateModified: '2026-12-13',
+    lastFactChecked: '2026-12-13 — versões das bibliotecas, licenças, APIs, nomes de modelos e URLs de documentação conferidos em repositórios oficiais, PyPI e documentação dos fornecedores',
+    readTime: '15 min de leitura',
     educationalLevel: 'Advanced',
     primaryTerm: 'ferramentas de structured output para LLMs',
     aboutTopics: ['ferramentas de structured output', 'bibliotecas de validação LLM', 'conformidade de esquemas'],
     audience: 'Desenvolvedores que constroem aplicações LLM em produção com requisitos de structured output',
     freshness_tier: 'semi_annual',
-    next_refresh_due: '2027-03-01',
-    last_full_refresh: '2026-08-31',
-    current_models_mentioned: ['GPT-6.2 Astra', 'Claude Opus 5.5', 'Gemini 4 Argon'],
+    next_refresh_due: '2027-06-01',
+    last_full_refresh: '2026-12-13',
+    current_models_mentioned: ['GPT-6.3 Astra', 'Claude Opus 5.5', 'Gemini 4 Carbon'],
     toc: [
       { label: 'Problemas que cada ferramenta resolve', anchor: '#which-problem-each-tool-solves' },
+      { label: 'APIs nativas', anchor: '#native-structured-output' },
       { label: 'Instructor: extração Pydantic', anchor: '#instructor' },
       { label: 'Outlines: constrained decoding', anchor: '#outlines' },
       { label: 'Pydantic AI: agentes type-safe', anchor: '#pydantic-ai' },
@@ -1203,7 +1330,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       datePublished: '2026-04-30',
-      dateModified: '2026-11-09',
+      dateModified: '2026-12-13',
       url: 'https://www.promptquorum.com/pt/prompt-engineering/best-tools-structured-output-json',
       inLanguage: 'pt-BR',
       proficiencyLevel: 'Advanced',
@@ -1236,7 +1363,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         { '@type': 'ListItem', position: 4, name: 'BAML', description: 'Linguagem de prompts schema-first que compila clientes tipados e repara saídas malformadas via schema-aligned parsing.' },
         { '@type': 'ListItem', position: 5, name: 'LangChain', description: 'Camada de API unificada para structured output no OpenAI, Anthropic, Google e modelos locais.' },
         { '@type': 'ListItem', position: 6, name: 'Marvin', description: 'Biblioteca centrada em tarefas construída sobre o Pydantic AI, com os helpers extract, cast, classify e generate.' },
-        { '@type': 'ListItem', position: 7, name: 'PromptQuorum (nosso próprio produto)', description: 'Plataforma de testes multi-modelo para validar a consistência do structured output no GPT, Claude e Gemini.' }
+        { '@type': 'ListItem', position: 7, name: 'PromptQuorum (nosso próprio produto)', description: 'Aplicativo de desktop para comparar lado a lado as respostas de GPT, Claude e Gemini.' }
       ]
     },
     sections: {
@@ -1246,7 +1373,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           {
             type: 'tip',
             label: 'TL;DR',
-            text: 'Use Instructor para extração Python com tentativas. Use Outlines para decodificação restrita por esquema em modelos locais. Use Pydantic AI para agentes multi-turn type-safe. Use BAML quando serviços em Python, TypeScript e Go precisarem compartilhar um esquema. Use LangChain se já estiver nesse ecossistema. Use Marvin para chamadas de uma linha de extract e classify. Use PromptQuorum (nosso próprio produto) para testar a consistência do structured output em todos os modelos antes da produção.'
+            text: 'Use Instructor para extração Python com tentativas. Use Outlines para decodificação restrita por esquema em modelos locais. Use Pydantic AI para agentes multi-turn type-safe. Use BAML quando serviços em Python, TypeScript e Go precisarem compartilhar um esquema. Use LangChain se já estiver nesse ecossistema. Use Marvin para chamadas de uma linha de extract e classify. Use PromptQuorum (nosso próprio produto) para testar a consistência do structured output em vários modelos antes da produção.'
           }
         ],
         items: [
@@ -1256,7 +1383,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           '**BAML** coloca o esquema e o prompt em um arquivo .baml versionado e gera clientes tipados, um contrato único para times poliglotas',
           '**with_structured_output() do LangChain** unifica o structured output nas APIs da OpenAI, Anthropic e Google',
           '**Marvin 3.x** se apoia no Pydantic AI e reduz a extração a uma única chamada extract ou classify',
-          '**PromptQuorum** (nosso próprio produto) testa a consistência do structured output em todos os modelos antes da implantação em produção'
+          '**PromptQuorum** (nosso próprio produto) testa a consistência do structured output em vários modelos antes da implantação em produção'
         ]
       },
       whichProblem: {
@@ -1266,18 +1393,33 @@ export const article: Partial<Record<Language, PEArticle>> = {
           { type: 'in-one-sentence', text: 'Ferramentas de saída estruturada resolvem três problemas distintos — impor um schema no momento da geração, validar o resultado depois e reparar saídas malformadas — e a maioria dos sistemas só precisa dos dois primeiros.' },
           { type: 'in-plain-terms', text: 'Não escolha por lista de recursos. Pergunte qual falha você realmente tem: o modelo ignora o seu formato, ou respeita o formato mas os valores estão errados, ou devolve um JSON que nem dá para parsear. Cada caso pede uma resposta diferente.' },
         ],
-        content: '**O structured output requer resolver três problemas interdependentes: definição de esquema, conformidade na API e validação.** Diferentes ferramentas atacam esses problemas de formas diferentes. Instructor gerencia os três em Python com tentativas. Outlines reduz a necessidade de uma etapa de validação separada via constrained decoding. Pydantic AI adiciona type safety para agentes. BAML move o esquema para um arquivo compilado e repara saídas imperfeitas. LangChain envolve as APIs do fornecedor. Marvin prioriza a velocidade do desenvolvedor. PromptQuorum (nosso próprio produto) valida a consistência entre todos os modelos.',
+        content: '**O structured output requer resolver três problemas interdependentes: definição de esquema, conformidade na API e validação.** Diferentes ferramentas atacam esses problemas de formas diferentes. Instructor gerencia os três em Python com tentativas. Outlines reduz a necessidade de uma etapa de validação separada via constrained decoding. Pydantic AI adiciona type safety para agentes. BAML move o esquema para um arquivo compilado e repara saídas imperfeitas. LangChain envolve as APIs do fornecedor. Marvin prioriza a velocidade do desenvolvedor. PromptQuorum (nosso próprio produto) compara as respostas entre modelos.',
         columns: ['Problema', 'Instructor', 'Outlines', 'Pydantic AI', 'BAML', 'LangChain', 'Marvin'],
         rows: [
-          { 'Problema': 'Definir esquema', 'Instructor': 'Modelos Pydantic', 'Outlines': 'JSON Schema / GBNF', 'Pydantic AI': 'Modelos Pydantic', 'BAML': 'Arquivos de classe .baml', 'LangChain': 'Definições de ferramenta', 'Marvin': 'Type hints Python' },
-          { 'Problema': 'Forçar na chamada API', 'Instructor': 'Tentativa + validação', 'Outlines': 'Restrição em nível de token', 'Pydantic AI': 'Nativo / ferramenta / prompt', 'BAML': 'Prompt gerado + parser', 'LangChain': 'Modo JSON do fornecedor', 'Marvin': 'Tipos de saída do Pydantic AI' },
-          { 'Problema': 'Validar resposta', 'Instructor': 'Automático', 'Outlines': 'Aplicado na geração', 'Pydantic AI': 'Verificado por tipo', 'BAML': 'Schema-aligned parsing', 'LangChain': 'Manual', 'Marvin': 'Automático' }
+          { 'Problema': 'Definir esquema', 'Instructor': 'Modelos Pydantic', 'Outlines': 'JSON Schema / GBNF', 'Pydantic AI': 'Modelos Pydantic', 'BAML': 'Arquivos de classe .baml', 'LangChain': 'Pydantic / JSON Schema', 'Marvin': 'Type hints Python' },
+          { 'Problema': 'Forçar na chamada API', 'Instructor': 'Tentativa + validação', 'Outlines': 'Restrição em nível de token', 'Pydantic AI': 'Nativo / ferramenta / prompt', 'BAML': 'Prompt gerado + parser', 'LangChain': 'Nativo ou ferramenta', 'Marvin': 'Tipos de saída do Pydantic AI' },
+          { 'Problema': 'Validar resposta', 'Instructor': 'Automático', 'Outlines': 'Aplicado na geração', 'Pydantic AI': 'Verificado por tipo', 'BAML': 'Schema-aligned parsing', 'LangChain': 'Validado com Pydantic', 'Marvin': 'Automático' }
+        ]
+      },
+      nativeApis: {
+        id: 'native-structured-output',
+        title: 'Structured output nativo nas APIs dos provedores',
+        content: '**OpenAI, Claude, Gemini e Grok aceitam um JSON Schema diretamente na requisição da API, e OpenRouter, Ollama e vLLM têm opções próprias de esquema.** Se você usa um só provedor e precisa apenas do formato correto, talvez não precise de biblioteca. As bibliotecas continuam ajudando na validação, nas tentativas e na troca de provedor.',
+        columns: ['API', 'Como solicitar', 'Limite a conferir'],
+        rows: [
+          { 'API': '[OpenAI](https://developers.openai.com/api/docs/guides/structured-outputs)', 'Como solicitar': 'text.format json_schema, strict: true', 'Limite a conferir': 'Parte do JSON Schema; verifique recusas e cortes' },
+          { 'API': '[Claude](https://platform.claude.com/docs/en/build-with-claude/structured-outputs)', 'Como solicitar': 'output_config.format ou strict tools', 'Limite a conferir': 'Sem esquemas recursivos; o primeiro uso é mais lento' },
+          { 'API': '[Gemini](https://aistudio.google.com/docs/structured-output)', 'Como solicitar': 'response_format com JSON Schema', 'Limite a conferir': 'Subconjunto do JSON Schema; tamanhos não impostos' },
+          { 'API': '[Grok (xAI)](https://docs.grok.com/developers/model-capabilities/text/structured-outputs)', 'Como solicitar': 'text.format json_schema ou ferramentas', 'Limite a conferir': 'Subconjunto suportado do JSON Schema' },
+          { 'API': '[OpenRouter](https://openrouter.ai/docs/guides/features/structured-outputs)', 'Como solicitar': 'response_format e require_parameters', 'Limite a conferir': 'O suporte depende do endpoint, não só do modelo' },
+          { 'API': '[Ollama](https://docs.ollama.com/capabilities/structured-outputs)', 'Como solicitar': 'Campo format com um JSON Schema', 'Limite a conferir': 'Modelos locais; o Ollama Cloud não suporta' },
+          { 'API': '[vLLM](https://docs.vllm.ai/en/latest/features/structured_outputs.html)', 'Como solicitar': 'Campo extra structured_outputs', 'Limite a conferir': 'Backends xgrammar ou guidance; guided_json removido' }
         ]
       },
       instructor: {
         id: 'instructor',
         title: 'Instructor: extração Pydantic',
-        content: '**Instructor é uma biblioteca de structured output muito usada. Envolve qualquer API LLM — OpenAI GPT-6.2 Astra, Claude Opus 5.5, Gemini 4 Argon, Ollama, vLLM — e retorna modelos Pydantic validados em vez de texto simples.** Instructor refaz a tentativa automaticamente quando a validação falha; você ainda precisa tratar o caso em que as tentativas se esgotam.',
+        content: '**Instructor é uma biblioteca de structured output muito usada. Envolve qualquer API LLM — OpenAI GPT-6.3 Astra, Claude Opus 5.5, Gemini 4 Carbon, Ollama, vLLM — e retorna modelos Pydantic validados em vez de texto simples.** Instructor refaz a tentativa automaticamente quando a validação falha; você ainda precisa tratar o caso em que as tentativas se esgotam.',
         items: [
           'Funciona com todos os principais provedores (OpenAI, Anthropic, Google, Groq, Mistral) e modelos locais via Ollama ou vLLM',
           'Esquemas Pydantic v2: type hints, regras de validação, descrições de docstring integradas no esquema',
@@ -1287,7 +1429,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           'Preços: Gratuito (sem custo adicional além das chamadas à API LLM)'
         ],
         codeLanguage: 'python',
-        codeBlock: 'import instructor\nfrom pydantic import BaseModel\nfrom openai import OpenAI\n\nclass User(BaseModel):\n    name: str\n    age: int\n\nclient = instructor.from_openai(OpenAI())\nuser = client.chat.completions.create(\n    model="gpt-5.6",\n    response_model=User,\n    messages=[{"role": "user", "content": "Extract: John is 25 years old"}]\n)\n# user.name == "John", user.age == 25'
+        codeBlock: 'import instructor\nfrom pydantic import BaseModel\n\nclass User(BaseModel):\n    name: str\n    age: int\n\nclient = instructor.from_provider("openai/gpt-6-luna")\nuser = client.chat.completions.create(\n    response_model=User,\n    reasoning_effort="none",\n    messages=[{"role": "user", "content": "Extract: John is 25 years old"}]\n)\n# user.name == "John", user.age == 25'
       },
       outlines: {
         id: 'outlines',
@@ -1295,7 +1437,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         content: '**Outlines força a conformidade do esquema no momento da geração de tokens via constrained decoding. Em vez de gerar tokens e depois validar, Outlines limita os tokens válidos em cada etapa para corresponder ao seu esquema.** Isso elimina a maioria das falhas de parsing estrutural, embora os valores ainda precisem de validação e truncamento ou limites da gramática ainda possam quebrar a saída. Por isso é uma escolha comum para modelos locais.',
         items: [
           'Backends locais: transformers, llama.cpp, MLX e qualquer modelo do Hugging Face',
-          'Backends de servidor: vLLM, Ollama e NVIDIA NIM',
+          'Backends de servidor: vLLM, Ollama e SGLang',
           'APIs hospedadas também são suportadas (OpenAI, Gemini), então o mesmo código roda local e na nuvem',
           'Esquemas como modelos Pydantic, JSON Schema, padrões regex, opções literais ou gramáticas livres de contexto',
           'Conformidade estrutural forte na geração — valide os valores mesmo assim e fique atento a truncamento e limites da gramática',
@@ -1322,7 +1464,8 @@ export const article: Partial<Record<Language, PEArticle>> = {
         content: '**BAML adota a abordagem oposta às bibliotecas Python: o esquema e o prompt ficam em um arquivo .baml versionado, e um compilador gera um cliente tipado para a sua linguagem.** O parser alinhado ao esquema repara os erros que os modelos realmente cometem — blocos markdown ao redor do JSON, vírgulas sobrando, chaves sem aspas, texto de raciocínio antes do objeto — em vez de lançar um erro e queimar uma tentativa.',
         items: [
           'Esquema e prompt convivem em arquivos .baml, versionados e revisados como qualquer outro código-fonte',
-          'Gera clientes tipados nativamente para Python e TypeScript, além de Go, Java, Ruby, PHP, Rust e C# via clientes OpenAPI gerados',
+          'Configuração de cliente documentada para Python, TypeScript, Go, Ruby, Rust e Elixir; outras linguagens por uma API REST baseada em OpenAPI',
+          'A BoundaryML agora oferece o BAML v1, uma linguagem de programação completa e separada, em beta pública; esta seção descreve a linguagem de prompts .baml (v0)',
           'O schema-aligned parsing (SAP) recupera objetos válidos de saídas imperfeitas em vez de falhar',
           'Funciona com modelos que não têm nenhum tool-use ou modo JSON nativo',
           'Streaming com tipos — objetos parciais chegam tipados, então você renderiza campos enquanto eles são gerados',
@@ -1358,14 +1501,14 @@ export const article: Partial<Record<Language, PEArticle>> = {
       promptquorum: {
         id: 'promptquorum',
         title: 'PromptQuorum: testes multi-modelo',
-        content: '**PromptQuorum é um produto nosso e não é uma biblioteca de structured output em si, mas uma plataforma de testes para validar a consistência do structured output entre modelos.** Execute o mesmo prompt simultaneamente contra GPT-6.2 Astra, Claude Opus 5.5, Gemini 4 Argon e muitos outros modelos. Meça a conformidade do esquema, a latência e o custo por modelo.',
+        content: '**PromptQuorum é um produto nosso e não é uma biblioteca de structured output em si, mas um aplicativo de desktop para comparar respostas entre modelos.** Envie de uma só vez um prompt com o seu esquema para GPT-6.3 Astra, Claude Opus 5.5, Gemini 4 Carbon e outros modelos e compare as respostas lado a lado.',
         items: [
-          'Despacho multi-modelo em uma única chamada de API — teste um prompt contra muitos modelos',
-          'Métricas de conformidade de structured output — taxa de aprovação, latência, custo por modelo',
-          'Identifica modelos que alucinam com seu esquema — evite implantar em modelos pouco confiáveis',
-          'Modo de consenso — encontre acordos entre execuções de modelos independentes',
-          'Funciona com Instructor, Outlines, Pydantic AI, BAML, LangChain ou APIs LLM brutas',
-          'Tier gratuito disponível, preços enterprise para testes de alto volume'
+          'Um prompt vai para vários modelos na nuvem ou locais ao mesmo tempo',
+          'Compare nomes de campos, tipos e valores das respostas lado a lado',
+          'A análise de consenso sinaliza contradições e possíveis alucinações entre as respostas',
+          'Use suas próprias chaves de API ou um LLM local; os provedores de nuvem processam os prompts que recebem',
+          'A validação do esquema continua no seu código, por exemplo com Instructor ou Pydantic',
+          'App de desktop para macOS, Windows e Linux, gratuito durante a beta pública'
         ]
       },
       comparison: {
@@ -1376,10 +1519,10 @@ export const article: Partial<Record<Language, PEArticle>> = {
           { 'Ferramenta': '[Instructor](https://python.useinstructor.com)', 'Ideal para': 'APIs Python + tentativas', 'Formato de esquema': 'Modelos Pydantic', 'Linguagem': 'Python, TS, Ruby, Go, Elixir, Rust', 'Modelos locais': 'Sim (Ollama, vLLM)', 'Licença': 'MIT, gratuito', 'Curva de aprendizado (editorial)': 'Baixa' },
           { 'Ferramenta': '[Outlines](https://dottxt.ai)', 'Ideal para': 'Implantação de modelos locais', 'Formato de esquema': 'Pydantic, JSON Schema, regex, CFG', 'Linguagem': 'Python', 'Modelos locais': 'Sim (nativo)', 'Licença': 'Apache 2.0, gratuito', 'Curva de aprendizado (editorial)': 'Média' },
           { 'Ferramenta': '[Pydantic AI](https://ai.pydantic.dev)', 'Ideal para': 'Agentes type-safe', 'Formato de esquema': 'Modelos Pydantic', 'Linguagem': 'Python', 'Modelos locais': 'Sim (Ollama)', 'Licença': 'MIT, gratuito', 'Curva de aprendizado (editorial)': 'Baixa' },
-          { 'Ferramenta': '[BAML](https://boundaryml.com)', 'Ideal para': 'Times poliglotas, modelos instáveis', 'Formato de esquema': 'Arquivos de classe .baml', 'Linguagem': 'Python, TS + 6 via OpenAPI', 'Modelos locais': 'Sim (compatível com OpenAI)', 'Licença': 'Apache 2.0, observabilidade paga', 'Curva de aprendizado (editorial)': 'Média' },
-          { 'Ferramenta': '[LangChain](https://langchain.com)', 'Ideal para': 'Chains + agentes', 'Formato de esquema': 'Definições de ferramenta', 'Linguagem': 'Python, JS', 'Modelos locais': 'Sim', 'Licença': 'MIT, gratuito', 'Curva de aprendizado (editorial)': 'Média' },
+          { 'Ferramenta': '[BAML](https://boundaryml.com)', 'Ideal para': 'Times poliglotas, modelos instáveis', 'Formato de esquema': 'Arquivos de classe .baml', 'Linguagem': 'Python, TS, Go, Ruby, Rust + REST', 'Modelos locais': 'Sim (compatível com OpenAI)', 'Licença': 'Apache 2.0, observabilidade paga', 'Curva de aprendizado (editorial)': 'Média' },
+          { 'Ferramenta': '[LangChain](https://langchain.com)', 'Ideal para': 'Chains + agentes', 'Formato de esquema': 'Pydantic / TypedDict / JSON Schema', 'Linguagem': 'Python, JS', 'Modelos locais': 'Sim', 'Licença': 'MIT, gratuito', 'Curva de aprendizado (editorial)': 'Média' },
           { 'Ferramenta': '[Marvin](https://github.com/PrefectHQ/marvin)', 'Ideal para': 'Extract e classify rápidos', 'Formato de esquema': 'Type hints', 'Linguagem': 'Python', 'Modelos locais': 'Sim', 'Licença': 'Apache 2.0, gratuito', 'Curva de aprendizado (editorial)': 'Muito baixa' },
-          { 'Ferramenta': '[PromptQuorum](https://www.promptquorum.com) (nosso próprio produto)', 'Ideal para': 'Testes multi-modelo', 'Formato de esquema': 'API-agnóstico', 'Linguagem': 'API-first', 'Modelos locais': 'Via proxy OpenAI', 'Licença': 'Tier gratuito + enterprise', 'Curva de aprendizado (editorial)': 'Baixa' }
+          { 'Ferramenta': '[PromptQuorum](https://www.promptquorum.com) (nosso próprio produto)', 'Ideal para': 'Testes multi-modelo', 'Formato de esquema': 'Qualquer (no prompt)', 'Linguagem': 'App de desktop', 'Modelos locais': 'Sim', 'Licença': 'Beta pública gratuita', 'Curva de aprendizado (editorial)': 'Baixa' }
         ]
       },
       decision: {
@@ -1403,7 +1546,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           '**Defina seu esquema de saída** — Crie um modelo Pydantic (Python), uma classe .baml (BAML), uma interface TypeScript ou JSON Schema descrevendo os campos, tipos e restrições que você quer que o LLM retorne.',
           '**Escolha uma biblioteca** — Instructor para APIs Python, Outlines para modelos locais, Pydantic AI para agentes, BAML para times poliglotas, LangChain se já estiver em uso, Marvin para extração de uma linha.',
           '**Instale e envolva sua chamada LLM** — `pip install instructor` (Python), depois passe seu esquema para a chamada de API. Instructor gerencia validação e tentativas.',
-          '**Teste com PromptQuorum (nosso próprio produto)** — Implante no PromptQuorum e execute seu prompt contra GPT, Claude e Gemini. Meça a conformidade do esquema por modelo.',
+          '**Compare modelos com o PromptQuorum (nosso próprio produto)** — Execute seu prompt no GPT, no Claude e no Gemini lado a lado e valide cada resposta com o seu esquema.',
           '**Refine o esquema conforme falhas** — Se um modelo falha na validação, adicione exemplos ao seu prompt ou ajuste as restrições do esquema. Itere até que todos os modelos passem.'
         ]
       },
@@ -1413,23 +1556,23 @@ export const article: Partial<Record<Language, PEArticle>> = {
         mistakes: [
           {
             mistake: 'Tratar qualquer modo JSON como garantia de esquema',
-            problem: 'O modo JSON simples (response_format json_object, controle JSON da Anthropic) garante apenas que a resposta é JSON válido, não que ela corresponde aos seus campos e tipos. Modos de esquema estrito vão além e garantem o formato, mas nenhum garante que os valores estejam corretos: um objeto bem formado ainda pode conter um preço inventado ou uma data alucinada.',
-            fix: 'Adicione validação por cima de qualquer forma: Instructor, Outlines, Pydantic AI ou BAML. Regras de negócio pertencem a validadores Pydantic, não apenas ao esquema. Teste com PromptQuorum (nosso próprio produto) para detectar falhas de conformidade por modelo.'
+            problem: 'O modo JSON simples (response_format json_object) garante apenas que a resposta é JSON válido, não que ela corresponde aos seus campos e tipos. Modos de esquema estrito vão além e garantem o formato, mas nenhum garante que os valores estejam corretos: um objeto bem formado ainda pode conter um preço inventado ou uma data alucinada.',
+            fix: 'Adicione validação por cima de qualquer forma: Instructor, Outlines, Pydantic AI ou BAML. Regras de negócio pertencem a validadores Pydantic, não apenas ao esquema. Use o PromptQuorum (nosso próprio produto) para comparar respostas entre modelos e ver quais quebram o seu formato.'
           },
           {
             mistake: 'Projetar esquemas muito rígidos',
             problem: 'Esquemas muito restritos (listas de enum pequenas, padrões regex muito específicos) fazem os LLMs falharem na validação com frequência. Altas contagens de tentativas desperdiçam tokens e dinheiro.',
-            fix: 'Use PromptQuorum (nosso próprio produto) para testar a rigidez do esquema entre modelos. Relaxe as restrições até atingir sua taxa de conformidade desejada. Use campos opcionais em vez de obrigatórios quando possível.'
+            fix: 'Execute o seu esquema em cada modelo alvo e conte as falhas de validação. Relaxe as restrições até a taxa de falhas ser aceitável e use campos opcionais quando possível. O PromptQuorum (nosso próprio produto) ajuda a comparar as respostas lado a lado.'
           },
           {
             mistake: 'Não testar diferenças entre modelos locais e de API',
-            problem: 'Outlines no llama.cpp se comporta de forma diferente do Instructor no GPT-6.2 Astra. As taxas de conformidade do esquema diferem por modelo. Construir apenas para um modelo de fronteira via API e depois implantar em um modelo local pequeno causa falhas em produção.',
+            problem: 'Outlines no llama.cpp se comporta de forma diferente do Instructor no GPT-6.3 Astra. As taxas de conformidade do esquema diferem por modelo. Construir apenas para um modelo de fronteira via API e depois implantar em um modelo local pequeno causa falhas em produção.',
             fix: 'Teste todos os backends de modelos previstos cedo. Use PromptQuorum (nosso próprio produto) para executar o mesmo prompt em modelos locais (vLLM, Ollama) e hospedados (OpenAI, Anthropic, Google).'
           },
           {
             mistake: 'Ignorar o impacto na latência e custo de tokens',
             problem: 'O structured output com tentativas custa mais tokens. Instructor tenta novamente em caso de falha. O constrained decoding do Outlines adiciona sobrecarga por token em relação à geração livre. Não medir o custo por modelo.',
-            fix: 'Use o rastreamento de custos do PromptQuorum (nosso próprio produto). Compare latência entre modelos. Para fluxos sensíveis ao orçamento, prefira Outlines ou BAML (sem laço de tentativas). Para precisão em esquemas flexíveis, aceite o custo de tentativas do Instructor.'
+            fix: 'Conte tentativas e tokens por modelo nos seus próprios logs e compare a latência com os seus prompts. Para fluxos sensíveis ao orçamento, prefira Outlines ou BAML (sem laço de tentativas). Para precisão em esquemas flexíveis, aceite o custo de tentativas do Instructor.'
           },
           {
             mistake: 'Misturar métodos de validação (sem consistência)',
@@ -1461,11 +1604,11 @@ export const article: Partial<Record<Language, PEArticle>> = {
         faqs: [
           {
             q: 'O que é structured output em LLMs?',
-            a: 'O structured output restringe as respostas do LLM a um esquema específico — formato JSON, campos definidos, restrições de tipo. Em vez de respostas em texto livre, o structured output retorna dados que seu código pode analisar e validar diretamente sem tratamento de erros.'
+            a: 'O structured output restringe as respostas do LLM a um esquema específico: um formato JSON com campos e tipos definidos. Em vez de texto livre, você recebe dados que o código pode analisar e conferir com o esquema. Ainda é preciso tratar recusas, respostas cortadas e valores errados.'
           },
           {
             q: 'Qual ferramenta é melhor para desenvolvedores Python?',
-            a: 'Instructor é uma opção Python muito usada. Usa modelos Pydantic para definir esquemas, gerencia automaticamente tentativas e validação, e suporta todas as principais APIs LLM além de modelos locais via Ollama ou vLLM. Pydantic AI encaixa melhor se você também quiser conversas multi-turn type-safe com agentes, e Marvin é a opção mais rápida se você só precisa de uma chamada extract ou classify de uma linha.'
+            a: 'Instructor é uma opção Python muito usada. Usa modelos Pydantic para definir esquemas, gerencia automaticamente tentativas e validação, e suporta todas as principais APIs LLM além de modelos locais via Ollama ou vLLM. Pydantic AI encaixa melhor se você também quiser conversas multi-turn type-safe com agentes, e Marvin é a opção com menos código se você só precisa de uma chamada extract ou classify de uma linha.'
           },
           {
             q: 'Posso usar structured output com modelos locais como Llama?',
@@ -1481,7 +1624,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           },
           {
             q: 'Como testo se o structured output é confiável?',
-            a: 'Use PromptQuorum (nosso próprio produto) para executar o mesmo prompt em múltiplos modelos e medir a conformidade do esquema. Diferentes modelos — GPT-6.2 Astra, Claude Opus 5.5, Gemini 4 Argon — têm níveis diferentes de confiabilidade, e modelos locais pequenos variam ainda mais. Teste antes de implantar em produção e valide localmente com Instructor ou Pydantic.'
+            a: 'Execute o mesmo prompt muitas vezes em cada modelo que pretende usar, valide cada resposta com Pydantic ou Instructor e conte as falhas. O PromptQuorum (nosso próprio produto) ajuda mostrando lado a lado as respostas do GPT-6.3 Astra, Claude Opus 5.5, Gemini 4 Carbon e de modelos locais. Teste antes de levar para produção.'
           },
           {
             q: 'O que significa "constrained decoding"?',
@@ -1493,7 +1636,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           },
           {
             q: 'Posso usar structured output sem nenhuma biblioteca?',
-            a: 'Tecnicamente sim — você pode fazer o modelo retornar JSON e depois analisá-lo você mesmo. Mas o parsing vai falhar nas saídas malformadas que os modelos ainda produzem, e nada força seus nomes de campo ou tipos. As sete ferramentas resolvem isso validando com tentativas (Instructor, Marvin), forçando no tempo de decodificação (Outlines), reparando a saída na análise (BAML) ou envolvendo APIs do fornecedor (LangChain, Pydantic AI).'
+            a: 'Tecnicamente sim — você pode fazer o modelo retornar JSON e depois analisá-lo você mesmo. Mas o parsing vai falhar nas saídas malformadas que os modelos ainda produzem, e nada força seus nomes de campo ou tipos. As seis bibliotecas desta página resolvem isso validando com tentativas (Instructor, Marvin), forçando no tempo de decodificação (Outlines), reparando a saída na análise (BAML) ou envolvendo APIs do fornecedor (LangChain, Pydantic AI).'
           },
           {
             q: 'Qual ferramenta tem a melhor documentação?',
@@ -1501,7 +1644,23 @@ export const article: Partial<Record<Language, PEArticle>> = {
           },
           {
             q: 'Preciso das sete ferramentas ou apenas de uma?',
-            a: 'Comece com uma. Desenvolvedores Python devem experimentar Instructor ou Pydantic AI. Times com modelos locais devem experimentar Outlines. Times poliglotas devem experimentar BAML. Usuários do LangChain devem experimentar with_structured_output(). Use PromptQuorum (nosso próprio produto) para validar a consistência entre todos os modelos.'
+            a: 'Comece com uma. Desenvolvedores Python devem experimentar Instructor ou Pydantic AI. Times com modelos locais devem experimentar Outlines. Times poliglotas devem experimentar BAML. Usuários do LangChain devem experimentar with_structured_output(). Use PromptQuorum (nosso próprio produto) para comparar a consistência entre os seus modelos.'
+          },
+          {
+            q: 'Quais APIs oferecem saída JSON estruturada com diferentes modelos?',
+            a: 'OpenAI, Anthropic Claude, Google Gemini e xAI Grok aceitam um JSON Schema nas próprias APIs. Para alcançar muitos modelos por um endpoint, o OpenRouter repassa o esquema, mas o suporte varia por endpoint, então ative require_parameters. Proxies como o LiteLLM ou bibliotecas como Instructor, LangChain ou BAML permitem manter um esquema ao trocar de provedor. Em chamadas de ferramentas de agentes, definições estritas limitam os argumentos.'
+          },
+          {
+            q: 'Qual API tem o modo JSON mais rápido?',
+            a: 'O PromptQuorum não testou isso e não conhecemos um benchmark neutro que resolva a questão. A velocidade depende do modelo, do tamanho da saída, da carga do provedor e do tamanho do esquema. A primeira requisição com um esquema novo pode ser mais lenta: a OpenAI processa o esquema e o Claude compila uma gramática que depois fica em cache. Meça o seu esquema com os seus prompts.'
+          },
+          {
+            q: 'Como obter JSON estruturado de documentos ou páginas web?',
+            a: 'Faça em duas etapas. Primeiro converta o arquivo ou a página em texto limpo, por exemplo com o Docling, um parser com licença MIT para PDF e formatos de escritório. Depois extraia os campos com um esquema usando Instructor, BAML ou a API de um provedor. Confira os valores com a fonte, porque um esquema valida o formato, não a verdade. O PromptQuorum não testou a precisão da extração de documentos.'
+          },
+          {
+            q: 'O que usar para structured output em TypeScript?',
+            a: 'O Vercel AI SDK retorna objetos tipados com generateText e Output.object, usando Zod, Valibot ou JSON Schema. O Instructor também tem versão em TypeScript, e o BAML gera um cliente TypeScript a partir do mesmo arquivo .baml que atende outras linguagens.'
           }
         ]
       },
@@ -1514,7 +1673,16 @@ export const article: Partial<Record<Language, PEArticle>> = {
           '[Documentação do Pydantic AI](https://pydantic.dev/docs/ai/overview/) — Framework de agentes type-safe com structured output',
           '[Guia de structured output do LangChain](https://docs.langchain.com/oss/python/langchain/structured-output) — API unificada de structured output do LangChain',
           '[Documentação do BAML](https://docs.boundaryml.com/home) — Linguagem de prompts schema-first e schema-aligned parsing',
-          '[Repositório GitHub do Marvin](https://github.com/PrefectHQ/marvin) — Biblioteca de extração centrada em tarefas construída sobre o Pydantic AI'
+          '[Repositório GitHub do Marvin](https://github.com/PrefectHQ/marvin) — Biblioteca de extração centrada em tarefas construída sobre o Pydantic AI',
+          '[OpenAI Structured Outputs](https://developers.openai.com/api/docs/guides/structured-outputs)',
+          '[Claude Structured Outputs](https://platform.claude.com/docs/en/build-with-claude/structured-outputs)',
+          '[Gemini Structured Output](https://aistudio.google.com/docs/structured-output)',
+          '[xAI Grok Structured Outputs](https://docs.grok.com/developers/model-capabilities/text/structured-outputs)',
+          '[OpenRouter Structured Outputs](https://openrouter.ai/docs/guides/features/structured-outputs)',
+          '[Ollama Structured Outputs](https://docs.ollama.com/capabilities/structured-outputs)',
+          '[vLLM Structured Outputs](https://docs.vllm.ai/en/latest/features/structured_outputs.html)',
+          '[AI SDK](https://ai-sdk.dev/docs/ai-sdk-core/generating-structured-data)',
+          '[Docling](https://github.com/docling-project/docling)'
         ]
       }
     }
@@ -1533,19 +1701,20 @@ export const article: Partial<Record<Language, PEArticle>> = {
     twitterDescription: 'Instructor vs Outlines vs Pydantic AI vs BAML vs LangChain vs Marvin — quel outil de structured output choisir ? Comparaison 2026.',
     intro: '**Sept outils sont très utilisés ou méritent d\'être connus pour le Structured Output en 2026 : Instructor pour l\'extraction Pydantic, Outlines pour le décodage contraint, Pydantic AI pour les agents type-safe, BAML pour les fichiers de prompt schema-first, LangChain pour les APIs unifiées, Marvin pour l\'extraction par tâches et PromptQuorum (notre propre produit) pour les tests multi-modèles. Chacun résout un goulot d\'étranglement différent.**',
     publishDate: '2026-04-30',
-    dateModified: '2026-11-09',
-    lastFactChecked: '2026-08-31 — versions des bibliothèques, licences, APIs et URLs de documentation revérifiées auprès des dépôts officiels, de PyPI et de la documentation des éditeurs',
-    readTime: '12 min de lecture',
+    dateModified: '2026-12-13',
+    lastFactChecked: '2026-12-13 — versions des bibliothèques, licences, APIs, noms de modèles et URL de documentation vérifiés dans les dépôts officiels, PyPI et la documentation des fournisseurs',
+    readTime: '15 min de lecture',
     educationalLevel: 'Advanced',
     primaryTerm: 'outils Structured Output pour LLMs',
     aboutTopics: ['outils Structured Output', 'bibliothèques de validation LLM', 'application de schéma'],
     audience: 'Développeurs créant des applications LLM en production avec exigences Structured Output',
     freshness_tier: 'semi_annual',
-    next_refresh_due: '2027-03-01',
-    last_full_refresh: '2026-08-31',
-    current_models_mentioned: ['GPT-6.2 Astra', 'Claude Opus 5.5', 'Gemini 4 Argon'],
+    next_refresh_due: '2027-06-01',
+    last_full_refresh: '2026-12-13',
+    current_models_mentioned: ['GPT-6.3 Astra', 'Claude Opus 5.5', 'Gemini 4 Carbon'],
     toc: [
       { label: 'Problèmes résolus par chaque outil', anchor: '#which-problem-each-tool-solves' },
+      { label: 'API natives', anchor: '#native-structured-output' },
       { label: 'Instructor : extraction Pydantic', anchor: '#instructor' },
       { label: 'Outlines : décodage contraint', anchor: '#outlines' },
       { label: 'Pydantic AI : agents type-safe', anchor: '#pydantic-ai' },
@@ -1578,7 +1747,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       datePublished: '2026-04-30',
-      dateModified: '2026-11-09',
+      dateModified: '2026-12-13',
       url: 'https://www.promptquorum.com/fr/prompt-engineering/best-tools-structured-output-json',
       inLanguage: 'fr',
       proficiencyLevel: 'Advanced',
@@ -1611,7 +1780,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         { '@type': 'ListItem', position: 4, name: 'BAML', description: 'Langage de prompts schema-first qui compile des clients typés et répare les sorties malformées par schema-aligned parsing.' },
         { '@type': 'ListItem', position: 5, name: 'LangChain', description: 'Couche API unifiée pour Structured Output sur OpenAI, Anthropic, Google et modèles locaux.' },
         { '@type': 'ListItem', position: 6, name: 'Marvin', description: 'Bibliothèque orientée tâches bâtie sur Pydantic AI, exposant extract, cast, classify et generate.' },
-        { '@type': 'ListItem', position: 7, name: 'PromptQuorum (notre propre produit)', description: 'Plateforme de tests cross-modèles pour valider la cohérence Structured Output sur GPT, Claude et Gemini.' }
+        { '@type': 'ListItem', position: 7, name: 'PromptQuorum (notre propre produit)', description: 'Application de bureau pour comparer côte à côte les réponses de GPT, Claude et Gemini.' }
       ]
     },
     sections: {
@@ -1621,7 +1790,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           {
             type: 'tip',
             label: 'TL;DR',
-            text: 'Utilisez Instructor pour l\'extraction Python avec retries. Outlines pour le décodage contraint par schéma sur les modèles locaux. Pydantic AI pour les agents multi-tours type-safe. BAML quand des services Python, TypeScript et Go doivent partager un schéma. LangChain si vous êtes déjà dans cet écosystème. Marvin pour des appels extract et classify en une ligne. PromptQuorum (notre propre produit) pour tester la cohérence du Structured Output sur tous les modèles avant la production.'
+            text: 'Utilisez Instructor pour l\'extraction Python avec retries. Outlines pour le décodage contraint par schéma sur les modèles locaux. Pydantic AI pour les agents multi-tours type-safe. BAML quand des services Python, TypeScript et Go doivent partager un schéma. LangChain si vous êtes déjà dans cet écosystème. Marvin pour des appels extract et classify en une ligne. PromptQuorum (notre propre produit) pour tester la cohérence du Structured Output sur plusieurs modèles avant la production.'
           }
         ],
         items: [
@@ -1631,7 +1800,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           '**BAML** place le schéma et le prompt dans un fichier .baml versionné et génère des clients typés — un seul contrat pour les équipes polyglottes',
           '**with_structured_output() de LangChain** unifie le Structured Output sur OpenAI, Anthropic et Google',
           '**Marvin 3.x** s\'appuie sur Pydantic AI et réduit l\'extraction à un seul appel extract ou classify',
-          '**PromptQuorum** (notre propre produit) teste la cohérence du Structured Output sur tous les modèles avant le déploiement en production'
+          '**PromptQuorum** (notre propre produit) teste la cohérence du Structured Output sur plusieurs modèles avant le déploiement en production'
         ]
       },
       whichProblem: {
@@ -1641,18 +1810,33 @@ export const article: Partial<Record<Language, PEArticle>> = {
           { type: 'in-one-sentence', text: 'Les outils de sortie structurée résolvent trois problèmes distincts — imposer un schéma dès la génération, valider ensuite le résultat, et réparer une sortie malformée — et la plupart des stacks n\'ont besoin que des deux premiers.' },
           { type: 'in-plain-terms', text: 'Ne choisissez pas sur une liste de fonctionnalités. Demandez quelle panne vous rencontrez vraiment : le modèle ignore votre format, ou il le respecte mais les valeurs sont fausses, ou il renvoie un JSON qui ne se parse même pas. Chaque cas appelle une réponse différente.' },
         ],
-        content: '**Le Structured Output nécessite de résoudre trois problèmes interdépendants : définition de schéma, application via l\'API et validation.** Différents outils abordent ces problèmes différemment. Instructor gère les trois en Python avec des retries. Outlines réduit le besoin d\'une étape de validation séparée via le décodage contraint. Pydantic AI ajoute la sécurité de type pour les agents. BAML déplace le schéma dans un fichier compilé et répare les sorties imparfaites. LangChain enveloppe les APIs des fournisseurs. Marvin priorise la rapidité du développeur. PromptQuorum (notre propre produit) valide la cohérence sur tous les modèles.',
+        content: '**Le Structured Output nécessite de résoudre trois problèmes interdépendants : définition de schéma, application via l\'API et validation.** Différents outils abordent ces problèmes différemment. Instructor gère les trois en Python avec des retries. Outlines réduit le besoin d\'une étape de validation séparée via le décodage contraint. Pydantic AI ajoute la sécurité de type pour les agents. BAML déplace le schéma dans un fichier compilé et répare les sorties imparfaites. LangChain enveloppe les APIs des fournisseurs. Marvin priorise la rapidité du développeur. PromptQuorum (notre propre produit) compare les réponses entre modèles.',
         columns: ['Problème', 'Instructor', 'Outlines', 'Pydantic AI', 'BAML', 'LangChain', 'Marvin'],
         rows: [
-          { 'Problème': 'Définir le schéma', 'Instructor': 'Modèles Pydantic', 'Outlines': 'JSON Schema / GBNF', 'Pydantic AI': 'Modèles Pydantic', 'BAML': 'Fichiers de classe .baml', 'LangChain': 'Définitions d\'outils', 'Marvin': 'Indices de type Python' },
-          { 'Problème': 'Appliquer sur l\'appel API', 'Instructor': 'Retry + validation', 'Outlines': 'Contrainte au niveau token', 'Pydantic AI': 'Natif / outil / prompt', 'BAML': 'Prompt généré + parseur', 'LangChain': 'Mode JSON du fournisseur', 'Marvin': 'Types de sortie Pydantic AI' },
-          { 'Problème': 'Valider la réponse', 'Instructor': 'Automatique', 'Outlines': 'Appliqué à la génération', 'Pydantic AI': 'Vérifié par type', 'BAML': 'Schema-aligned parsing', 'LangChain': 'Manuel', 'Marvin': 'Automatique' }
+          { 'Problème': 'Définir le schéma', 'Instructor': 'Modèles Pydantic', 'Outlines': 'JSON Schema / GBNF', 'Pydantic AI': 'Modèles Pydantic', 'BAML': 'Fichiers de classe .baml', 'LangChain': 'Pydantic / JSON Schema', 'Marvin': 'Indices de type Python' },
+          { 'Problème': 'Appliquer sur l\'appel API', 'Instructor': 'Retry + validation', 'Outlines': 'Contrainte au niveau token', 'Pydantic AI': 'Natif / outil / prompt', 'BAML': 'Prompt généré + parseur', 'LangChain': 'Natif ou appel d\'outil', 'Marvin': 'Types de sortie Pydantic AI' },
+          { 'Problème': 'Valider la réponse', 'Instructor': 'Automatique', 'Outlines': 'Appliqué à la génération', 'Pydantic AI': 'Vérifié par type', 'BAML': 'Schema-aligned parsing', 'LangChain': 'Validé par Pydantic', 'Marvin': 'Automatique' }
+        ]
+      },
+      nativeApis: {
+        id: 'native-structured-output',
+        title: 'Sortie structurée native dans les API des fournisseurs',
+        content: '**OpenAI, Claude, Gemini et Grok acceptent un JSON Schema directement dans la requête API, et OpenRouter, Ollama et vLLM proposent leurs propres options de schéma.** Avec un seul fournisseur et un simple besoin de forme correcte, une bibliothèque n\'est pas forcément nécessaire. Les bibliothèques restent utiles pour la validation, les retries et le changement de fournisseur.',
+        columns: ['API', 'Comment la demander', 'Limite à vérifier'],
+        rows: [
+          { 'API': '[OpenAI](https://developers.openai.com/api/docs/guides/structured-outputs)', 'Comment la demander': 'text.format json_schema, strict: true', 'Limite à vérifier': 'Partie de JSON Schema ; vérifier refus et coupures' },
+          { 'API': '[Claude](https://platform.claude.com/docs/en/build-with-claude/structured-outputs)', 'Comment la demander': 'output_config.format ou strict tools', 'Limite à vérifier': 'Pas de schémas récursifs ; premier usage plus lent' },
+          { 'API': '[Gemini](https://aistudio.google.com/docs/structured-output)', 'Comment la demander': 'response_format avec un JSON Schema', 'Limite à vérifier': 'Sous-ensemble de JSON Schema ; longueurs non imposées' },
+          { 'API': '[Grok (xAI)](https://docs.grok.com/developers/model-capabilities/text/structured-outputs)', 'Comment la demander': 'text.format json_schema ou outils', 'Limite à vérifier': 'Sous-ensemble pris en charge de JSON Schema' },
+          { 'API': '[OpenRouter](https://openrouter.ai/docs/guides/features/structured-outputs)', 'Comment la demander': 'response_format et require_parameters', 'Limite à vérifier': 'La prise en charge dépend du point d\'accès' },
+          { 'API': '[Ollama](https://docs.ollama.com/capabilities/structured-outputs)', 'Comment la demander': 'Champ format avec un JSON Schema', 'Limite à vérifier': 'Modèles locaux ; Ollama Cloud ne le gère pas' },
+          { 'API': '[vLLM](https://docs.vllm.ai/en/latest/features/structured_outputs.html)', 'Comment la demander': 'Champ supplémentaire structured_outputs', 'Limite à vérifier': 'Backends xgrammar ou guidance ; guided_json retiré' }
         ]
       },
       instructor: {
         id: 'instructor',
         title: 'Instructor : extraction Pydantic',
-        content: '**Instructor est une bibliothèque de Structured Output très utilisée. Elle enveloppe toute API LLM — OpenAI GPT-6.2 Astra, Claude Opus 5.5, Gemini 4 Argon, Ollama, vLLM — et retourne des modèles Pydantic validés plutôt que du texte brut.** Instructor réessaie automatiquement en cas d\'échec de validation ; vous devez tout de même gérer le cas où les tentatives sont épuisées.',
+        content: '**Instructor est une bibliothèque de Structured Output très utilisée. Elle enveloppe toute API LLM — OpenAI GPT-6.3 Astra, Claude Opus 5.5, Gemini 4 Carbon, Ollama, vLLM — et retourne des modèles Pydantic validés plutôt que du texte brut.** Instructor réessaie automatiquement en cas d\'échec de validation ; vous devez tout de même gérer le cas où les tentatives sont épuisées.',
         items: [
           'Fonctionne avec tous les grands fournisseurs (OpenAI, Anthropic, Google, Groq, Mistral) et les modèles locaux via Ollama ou vLLM',
           'Schémas Pydantic v2 : indices de type, règles de validation, descriptions docstring intégrées au schéma',
@@ -1662,7 +1846,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           'Tarification : gratuit (aucun coût supplémentaire au-delà des appels API LLM)'
         ],
         codeLanguage: 'python',
-        codeBlock: 'import instructor\nfrom pydantic import BaseModel\nfrom openai import OpenAI\n\nclass User(BaseModel):\n    name: str\n    age: int\n\nclient = instructor.from_openai(OpenAI())\nuser = client.chat.completions.create(\n    model="gpt-5.6",\n    response_model=User,\n    messages=[{"role": "user", "content": "Extract: John is 25 years old"}]\n)\n# user.name == "John", user.age == 25'
+        codeBlock: 'import instructor\nfrom pydantic import BaseModel\n\nclass User(BaseModel):\n    name: str\n    age: int\n\nclient = instructor.from_provider("openai/gpt-6-luna")\nuser = client.chat.completions.create(\n    response_model=User,\n    reasoning_effort="none",\n    messages=[{"role": "user", "content": "Extract: John is 25 years old"}]\n)\n# user.name == "John", user.age == 25'
       },
       outlines: {
         id: 'outlines',
@@ -1670,7 +1854,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         content: '**Outlines applique la conformité du schéma au moment de la génération de tokens via le décodage contraint. Au lieu de générer des tokens puis de valider, Outlines limite les tokens valides à chaque étape pour correspondre à votre schéma.** Cela supprime la plupart des échecs d\'analyse structurelle, même si les valeurs doivent toujours être validées et si la troncature ou les limites de la grammaire peuvent encore casser la sortie. C\'est pourquoi c\'est un choix courant pour les modèles locaux.',
         items: [
           'Backends locaux : transformers, llama.cpp, MLX et tout modèle Hugging Face',
-          'Backends serveur : vLLM, Ollama et NVIDIA NIM',
+          'Backends serveur : vLLM, Ollama et SGLang',
           'Les APIs hébergées sont aussi supportées (OpenAI, Gemini) : le même code passe du local au cloud',
           'Schémas sous forme de modèles Pydantic, JSON Schema, motifs regex, choix littéraux ou grammaires hors contexte',
           'Conformité structurelle solide à la génération — validez quand même les valeurs et surveillez la troncature et les limites de la grammaire',
@@ -1697,7 +1881,8 @@ export const article: Partial<Record<Language, PEArticle>> = {
         content: '**BAML prend le contre-pied des bibliothèques Python : le schéma et le prompt vivent dans un fichier .baml versionné, et un compilateur génère un client typé pour votre langage.** Son parseur aligné sur le schéma répare les erreurs que les modèles commettent réellement — blocs markdown autour du JSON, virgules finales, clés sans guillemets, texte de raisonnement avant l\'objet — au lieu de lever une erreur et de brûler un retry.',
         items: [
           'Schéma et prompt cohabitent dans des fichiers .baml, versionnés et relus comme n\'importe quel autre code source',
-          'Génère des clients typés nativement pour Python et TypeScript, plus Go, Java, Ruby, PHP, Rust et C# via des clients OpenAPI générés',
+          'Configuration de client documentée pour Python, TypeScript, Go, Ruby, Rust et Elixir ; les autres langages passent par une API REST fondée sur OpenAPI',
+          'BoundaryML propose désormais BAML v1, un langage de programmation complet et distinct, en bêta publique ; cette section décrit le langage de prompts .baml (v0)',
           'Le schema-aligned parsing (SAP) récupère des objets valides à partir de sorties imparfaites au lieu d\'échouer',
           'Fonctionne avec des modèles dépourvus de tout tool-use ou mode JSON natif',
           'Streaming typé — les objets partiels arrivent typés, vous affichez les champs au fil de la génération',
@@ -1733,28 +1918,28 @@ export const article: Partial<Record<Language, PEArticle>> = {
       promptquorum: {
         id: 'promptquorum',
         title: 'PromptQuorum : tests multi-modèles',
-        content: '**PromptQuorum est notre propre produit et n\'est pas une bibliothèque de Structured Output en soi, mais une plateforme de test pour valider la cohérence du Structured Output entre les modèles.** Exécutez le même prompt simultanément contre GPT-6.2 Astra, Claude Opus 5.5, Gemini 4 Argon et de nombreux autres modèles. Mesurez la conformité du schéma, la latence et le coût par modèle.',
+        content: '**PromptQuorum est notre propre produit et n\'est pas une bibliothèque de Structured Output en soi, mais une application de bureau pour comparer les réponses entre modèles.** Envoyez en une fois un prompt contenant votre schéma à GPT-6.3 Astra, Claude Opus 5.5, Gemini 4 Carbon et d\'autres modèles, puis comparez les réponses côte à côte.',
         items: [
-          'Dispatch multi-modèles en un seul appel API — tester un prompt contre de nombreux modèles',
-          'Métriques de conformité Structured Output — taux de réussite, latence, coût par modèle',
-          'Identifier les modèles qui hallucinent sur votre schéma — éviter le déploiement sur des modèles peu fiables',
-          'Mode consensus — trouver les accords entre des exécutions de modèles indépendantes',
-          'Fonctionne avec Instructor, Outlines, Pydantic AI, BAML, LangChain ou les APIs LLM brutes',
-          'Niveau gratuit disponible, tarification entreprise pour les tests à grand volume'
+          'Un prompt part vers plusieurs modèles cloud ou locaux à la fois',
+          'Comparez côte à côte les noms de champs, les types et les valeurs des réponses',
+          'L\'analyse de consensus signale les contradictions et les hallucinations probables entre les réponses',
+          'Utilisez vos propres clés API ou un LLM local ; les fournisseurs cloud traitent les prompts qu\'ils reçoivent',
+          'La validation du schéma reste dans votre code, par exemple avec Instructor ou Pydantic',
+          'Application de bureau pour macOS, Windows et Linux, gratuite pendant la bêta publique'
         ]
       },
       comparison: {
         id: 'side-by-side-comparison',
         title: 'Comparaison côte à côte',
-        columns: ['Outil', 'Meilleur usage', 'Format de schéma', 'Langage', 'Modèles locaux', 'Licence'],
+        columns: ['Outil', 'Meilleur usage', 'Format de schéma', 'Langage', 'Modèles locaux', 'Licence', "Courbe d'apprentissage"],
         rows: [
           { 'Outil': '[Instructor](https://python.useinstructor.com)', 'Meilleur usage': 'APIs Python + retries', 'Format de schéma': 'Modèles Pydantic', 'Langage': 'Python, TS, Ruby, Go, Elixir, Rust', 'Modèles locaux': 'Oui (Ollama, vLLM)', 'Licence': 'MIT, gratuit', "Courbe d'apprentissage": 'Faible' },
           { 'Outil': '[Outlines](https://dottxt.ai)', 'Meilleur usage': 'Déploiement local', 'Format de schéma': 'Pydantic, JSON Schema, regex, CFG', 'Langage': 'Python', 'Modèles locaux': 'Oui (natif)', 'Licence': 'Apache 2.0, gratuit', "Courbe d'apprentissage": 'Moyenne' },
           { 'Outil': '[Pydantic AI](https://ai.pydantic.dev)', 'Meilleur usage': 'Agents type-safe', 'Format de schéma': 'Modèles Pydantic', 'Langage': 'Python', 'Modèles locaux': 'Oui (Ollama)', 'Licence': 'MIT, gratuit', "Courbe d'apprentissage": 'Faible' },
-          { 'Outil': '[BAML](https://boundaryml.com)', 'Meilleur usage': 'Équipes polyglottes, modèles instables', 'Format de schéma': 'Fichiers de classe .baml', 'Langage': 'Python, TS + 6 via OpenAPI', 'Modèles locaux': 'Oui (compatible OpenAI)', 'Licence': 'Apache 2.0, observabilité payante', "Courbe d'apprentissage": 'Moyenne' },
-          { 'Outil': '[LangChain](https://langchain.com)', 'Meilleur usage': 'Chaînes + agents', 'Format de schéma': "Définitions d'outils", 'Langage': 'Python, JS', 'Modèles locaux': 'Oui', 'Licence': 'MIT, gratuit', "Courbe d'apprentissage": 'Moyenne' },
+          { 'Outil': '[BAML](https://boundaryml.com)', 'Meilleur usage': 'Équipes polyglottes, modèles instables', 'Format de schéma': 'Fichiers de classe .baml', 'Langage': 'Python, TS, Go, Ruby, Rust + REST', 'Modèles locaux': 'Oui (compatible OpenAI)', 'Licence': 'Apache 2.0, observabilité payante', "Courbe d'apprentissage": 'Moyenne' },
+          { 'Outil': '[LangChain](https://langchain.com)', 'Meilleur usage': 'Chaînes + agents', 'Format de schéma': 'Pydantic / TypedDict / JSON Schema', 'Langage': 'Python, JS', 'Modèles locaux': 'Oui', 'Licence': 'MIT, gratuit', "Courbe d'apprentissage": 'Moyenne' },
           { 'Outil': '[Marvin](https://github.com/PrefectHQ/marvin)', 'Meilleur usage': 'Extract et classify rapides', 'Format de schéma': 'Indices de type', 'Langage': 'Python', 'Modèles locaux': 'Oui', 'Licence': 'Apache 2.0, gratuit', "Courbe d'apprentissage": 'Très faible' },
-          { 'Outil': '[PromptQuorum](https://www.promptquorum.com) (notre propre produit)', 'Meilleur usage': 'Tests multi-modèles', 'Format de schéma': 'Agnostique API', 'Langage': 'API-first', 'Modèles locaux': 'Via proxy OpenAI', 'Licence': 'Niveau gratuit + entreprise', "Courbe d'apprentissage": 'Faible' }
+          { 'Outil': '[PromptQuorum](https://www.promptquorum.com) (notre propre produit)', 'Meilleur usage': 'Tests multi-modèles', 'Format de schéma': 'Libre (dans le prompt)', 'Langage': 'Application de bureau', 'Modèles locaux': 'Oui', 'Licence': 'Bêta publique gratuite', "Courbe d'apprentissage": 'Faible' }
         ]
       },
       decision: {
@@ -1778,7 +1963,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           '**Définir le schéma de sortie** — Créez un modèle Pydantic (Python), une classe .baml (BAML), une interface TypeScript ou un JSON Schema décrivant les champs, types et contraintes que le LLM doit retourner.',
           '**Choisir une bibliothèque** — Instructor pour les APIs Python, Outlines pour les modèles locaux, Pydantic AI pour les agents, BAML pour les équipes polyglottes, LangChain si déjà utilisé, Marvin pour une extraction en une ligne.',
           '**Installer et envelopper l\'appel LLM** — `pip install instructor` (Python), puis passer votre schéma à l\'appel API. Instructor gère la validation et les retries.',
-          '**Tester avec PromptQuorum (notre propre produit)** — Déployer sur PromptQuorum et exécuter votre prompt contre GPT, Claude et Gemini. Mesurer la conformité du schéma par modèle.',
+          '**Comparer les modèles avec PromptQuorum (notre propre produit)** — Exécutez votre prompt sur GPT, Claude et Gemini côte à côte, puis validez chaque réponse avec votre schéma.',
           '**Affiner le schéma selon les échecs** — Si un modèle échoue la validation, ajouter des exemples à votre prompt ou ajuster les contraintes du schéma. Itérer jusqu\'à ce que tous les modèles réussissent.'
         ]
       },
@@ -1788,23 +1973,23 @@ export const article: Partial<Record<Language, PEArticle>> = {
         mistakes: [
           {
             mistake: 'Traiter tout mode JSON comme une garantie de schéma',
-            problem: 'Le mode JSON simple (response_format json_object, contrôle JSON Anthropic) garantit seulement que la réponse est du JSON valide, pas qu\'elle respecte vos champs et vos types. Les modes de schéma strict vont plus loin et garantissent la forme, mais aucun ne garantit que les valeurs sont justes : un objet bien formé peut toujours contenir un prix inventé ou une date hallucinée.',
-            fix: 'Superposez une validation dans tous les cas : Instructor, Outlines, Pydantic AI ou BAML. Les règles métier appartiennent aux validateurs Pydantic, pas au seul schéma. Tester avec PromptQuorum (notre propre produit) pour détecter les échecs de conformité par modèle.'
+            problem: 'Le mode JSON simple (response_format json_object) garantit seulement que la réponse est du JSON valide, pas qu\'elle respecte vos champs et vos types. Les modes de schéma strict vont plus loin et garantissent la forme, mais aucun ne garantit que les valeurs sont justes : un objet bien formé peut toujours contenir un prix inventé ou une date hallucinée.',
+            fix: 'Superposez une validation dans tous les cas : Instructor, Outlines, Pydantic AI ou BAML. Les règles métier appartiennent aux validateurs Pydantic, pas au seul schéma. Utilisez PromptQuorum (notre propre produit) pour comparer les réponses entre modèles et repérer ceux qui cassent votre format.'
           },
           {
             mistake: 'Concevoir des schémas trop stricts',
             problem: 'Les schémas trop contraints (petites listes d\'énumération, motifs regex très spécifiques) font échouer fréquemment la validation des LLM. Un nombre élevé de retries gaspille des tokens et de l\'argent.',
-            fix: 'Utiliser PromptQuorum (notre propre produit) pour tester la rigueur du schéma sur les modèles. Assouplir les contraintes jusqu\'à atteindre votre taux de conformité cible. Utiliser des champs optionnels plutôt qu\'obligatoires quand c\'est possible.'
+            fix: 'Exécutez votre schéma sur chaque modèle visé et comptez les échecs de validation. Assouplissez les contraintes jusqu\'à un taux d\'échec acceptable et utilisez des champs facultatifs si possible. PromptQuorum (notre propre produit) aide à comparer les réponses côte à côte.'
           },
           {
             mistake: 'Ne pas tester les différences entre modèles locaux et API',
-            problem: 'Outlines sur llama.cpp se comporte différemment qu\'Instructor sur GPT-6.2 Astra. Les taux de conformité varient selon le modèle. Construire seulement pour un modèle d\'API de pointe puis déployer sur un petit modèle local cause des échecs en production.',
+            problem: 'Outlines sur llama.cpp se comporte différemment qu\'Instructor sur GPT-6.3 Astra. Les taux de conformité varient selon le modèle. Construire seulement pour un modèle d\'API de pointe puis déployer sur un petit modèle local cause des échecs en production.',
             fix: 'Tester tous les backends de modèles prévus tôt. Utiliser PromptQuorum (notre propre produit) pour exécuter le même prompt sur des modèles locaux (vLLM, Ollama) et hébergés (OpenAI, Anthropic, Google).'
           },
           {
             mistake: 'Ignorer l\'impact sur la latence et le coût en tokens',
             problem: 'Le Structured Output avec retries coûte plus de tokens. Instructor relance en cas d\'échec. Le décodage contraint d\'Outlines ajoute un surcoût par token par rapport à la génération libre. Ne pas mesurer le coût par modèle.',
-            fix: 'Utiliser le suivi des coûts PromptQuorum (notre propre produit). Comparer la latence entre les modèles. Pour les workflows sensibles au budget, préférer Outlines ou BAML (pas de boucle de retry). Pour la précision sur des schémas souples, accepter le coût de retry d\'Instructor.'
+            fix: 'Comptez les retries et les tokens par modèle dans vos propres journaux et comparez la latence sur vos prompts. Pour les workflows sensibles au budget, préférez Outlines ou BAML (pas de boucle de retry). Pour la précision sur des schémas souples, acceptez le coût des retries d\'Instructor.'
           },
           {
             mistake: 'Mélanger les méthodes de validation (aucune cohérence)',
@@ -1825,7 +2010,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         items: [
           '**Inférence locale et données sensibles :** Pour le traitement de données sensibles (données médicales, financières, juridiques), l\'inférence locale peut réduire les transferts de données personnelles vers des tiers ; la conformité dépend de votre organisation (base légale, mesures techniques, DPO). Ceci ne constitue pas un conseil juridique.',
           '**RGPD Art. 28 (sous-traitance) :** L\'utilisation d\'APIs LLM tierces pour traiter des données personnelles nécessite un contrat de traitement des données (DPA). Les modèles locaux via Outlines ou llama.cpp peuvent réduire cette exigence ; cela dépend de votre déploiement (ceci ne constitue pas un conseil juridique).',
-          '**Minimisation des données (RGPD Art. 5) :** Le Structured Output permet une extraction précise — seuls les champs du schéma défini sont traités. Ce principe soutient la minimisation des données exigée par le RGPD.',
+          '**Minimisation des données (RGPD Art. 5) :** Le Structured Output permet une extraction précise — la sortie peut être limitée aux champs du schéma. Le modèle traite toutefois tout le texte d\'entrée, il faut donc aussi minimiser l\'entrée (ceci ne constitue pas un conseil juridique).',
           '**BAML et l\'inférence locale :** BAML fonctionne contre tout endpoint compatible OpenAI ; le même contrat .baml peut donc viser un déploiement vLLM interne, utile quand des services Python et TypeScript partagent un schéma mais que les données ne doivent pas sortir de l\'entreprise.',
           '**Secteurs réglementés :** Banques, assurances, santé — ces secteurs sont soumis à des réglementations supplémentaires. L\'inférence locale avec Outlines peut être envisagée pour ces cas d\'usage ; consultez un conseil juridique.'
         ]
@@ -1848,11 +2033,11 @@ export const article: Partial<Record<Language, PEArticle>> = {
         faqs: [
           {
             q: 'Qu\'est-ce que Structured Output dans les LLMs ?',
-            a: 'Structured Output contraint les réponses des LLM à un schéma spécifique — format JSON, champs définis, contraintes de type. Au lieu de texte libre, il retourne des données que votre code peut analyser et valider directement sans gestion d\'erreurs.'
+            a: 'La sortie structurée contraint les réponses du LLM à un schéma précis : un format JSON avec des champs et des types définis. Au lieu de texte libre, vous obtenez des données que votre code peut analyser et vérifier avec ce schéma. Il reste nécessaire de gérer les refus, les réponses coupées et les valeurs fausses.'
           },
           {
             q: 'Quel outil est le meilleur pour les développeurs Python ?',
-            a: 'Instructor est une option Python très utilisée. Il utilise des modèles Pydantic pour définir les schémas, gère automatiquement les retries et la validation, et supporte toutes les grandes APIs LLM ainsi que les modèles locaux via Ollama ou vLLM. Pydantic AI convient mieux si vous voulez aussi des conversations d\'agents multi-tours type-safe, et Marvin est le plus rapide si un simple appel extract ou classify suffit.'
+            a: 'Instructor est une option Python très utilisée. Il utilise des modèles Pydantic pour définir les schémas, gère automatiquement les retries et la validation, et supporte toutes les grandes APIs LLM ainsi que les modèles locaux via Ollama ou vLLM. Pydantic AI convient mieux si vous voulez aussi des conversations d\'agents multi-tours type-safe, et Marvin demande le moins de code si un simple appel extract ou classify suffit.'
           },
           {
             q: 'Puis-je utiliser Structured Output avec des modèles locaux comme Llama ?',
@@ -1868,7 +2053,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           },
           {
             q: 'Comment tester si Structured Output est fiable ?',
-            a: 'Utilisez PromptQuorum (notre propre produit) pour exécuter le même prompt sur plusieurs modèles et mesurer la conformité du schéma. Les modèles diffèrent — GPT-6.2 Astra, Claude Opus 5.5, Gemini 4 Argon — et les petits modèles locaux davantage encore. Testez avant de déployer en production et validez localement avec Instructor ou Pydantic.'
+            a: 'Exécutez le même prompt de nombreuses fois sur chaque modèle envisagé, validez chaque réponse avec Pydantic ou Instructor et comptez les échecs. PromptQuorum (notre propre produit) aide en affichant côte à côte les réponses de GPT-6.3 Astra, Claude Opus 5.5, Gemini 4 Carbon et de modèles locaux. Testez avant la mise en production.'
           },
           {
             q: 'Qu\'entend-on par "décodage contraint" ?',
@@ -1880,7 +2065,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           },
           {
             q: 'Puis-je utiliser Structured Output sans bibliothèques ?',
-            a: 'Techniquement oui — vous pouvez demander au modèle de retourner du JSON et l\'analyser vous-même. Mais l\'analyse échouera sur les sorties malformées que les modèles produisent encore, et rien n\'impose vos noms de champs ni vos types. Les sept outils résolvent ceci par validation avec retries (Instructor, Marvin), application au décodage (Outlines), réparation à l\'analyse (BAML) ou enveloppe des APIs fournisseurs (LangChain, Pydantic AI).'
+            a: 'Techniquement oui — vous pouvez demander au modèle de retourner du JSON et l\'analyser vous-même. Mais l\'analyse échouera sur les sorties malformées que les modèles produisent encore, et rien n\'impose vos noms de champs ni vos types. Les six bibliothèques présentées résolvent ceci par validation avec retries (Instructor, Marvin), application au décodage (Outlines), réparation à l\'analyse (BAML) ou enveloppe des APIs fournisseurs (LangChain, Pydantic AI).'
           },
           {
             q: 'Quel outil a la meilleure documentation ?',
@@ -1888,7 +2073,23 @@ export const article: Partial<Record<Language, PEArticle>> = {
           },
           {
             q: 'Ai-je besoin des sept outils ou juste d\'un ?',
-            a: 'Commencez par un. Les développeurs Python devraient essayer Instructor ou Pydantic AI. Les équipes avec modèles locaux devraient essayer Outlines. Les équipes polyglottes devraient essayer BAML. Les utilisateurs de LangChain devraient essayer with_structured_output(). Utilisez PromptQuorum (notre propre produit) pour valider la cohérence sur tous les modèles.'
+            a: 'Commencez par un. Les développeurs Python devraient essayer Instructor ou Pydantic AI. Les équipes avec modèles locaux devraient essayer Outlines. Les équipes polyglottes devraient essayer BAML. Les utilisateurs de LangChain devraient essayer with_structured_output(). Utilisez PromptQuorum (notre propre produit) pour comparer la cohérence entre vos modèles.'
+          },
+          {
+            q: 'Quelles API gèrent la sortie JSON structurée avec différents modèles ?',
+            a: 'OpenAI, Anthropic Claude, Google Gemini et xAI Grok acceptent un JSON Schema dans leurs propres API. Pour atteindre de nombreux modèles par un seul point d\'accès, OpenRouter transmet le schéma, mais la prise en charge varie selon le point d\'accès : activez require_parameters. Des proxys comme LiteLLM ou des bibliothèques comme Instructor, LangChain ou BAML permettent de garder un schéma en changeant de fournisseur. Pour les appels d\'outils d\'agents, des définitions strictes encadrent les arguments.'
+          },
+          {
+            q: 'Quelle API a le mode JSON le plus rapide ?',
+            a: 'PromptQuorum ne l\'a pas testé et nous ne connaissons aucun benchmark neutre qui tranche. La vitesse dépend du modèle, de la longueur de sortie, de la charge du fournisseur et de la taille du schéma. La première requête avec un nouveau schéma peut être plus lente : OpenAI traite le schéma, et Claude compile une grammaire ensuite mise en cache. Mesurez votre schéma avec vos prompts.'
+          },
+          {
+            q: 'Comment obtenir du JSON structuré à partir de documents ou de pages web ?',
+            a: 'Procédez en deux étapes. Convertissez d\'abord le fichier ou la page en texte propre, par exemple avec Docling, un analyseur sous licence MIT pour les PDF et formats bureautiques. Extrayez ensuite les champs avec un schéma via Instructor, BAML ou l\'API d\'un fournisseur. Vérifiez les valeurs par rapport à la source, car un schéma contrôle la forme, pas la vérité. PromptQuorum n\'a pas testé la précision de l\'extraction de documents.'
+          },
+          {
+            q: 'Que choisir pour la sortie structurée en TypeScript ?',
+            a: 'Le Vercel AI SDK renvoie des objets typés avec generateText et Output.object, via Zod, Valibot ou JSON Schema. Instructor existe aussi en TypeScript, et BAML génère un client TypeScript à partir du même fichier .baml utilisé par d\'autres langages.'
           }
         ]
       },
@@ -1901,7 +2102,16 @@ export const article: Partial<Record<Language, PEArticle>> = {
           '[Documentation Pydantic AI](https://pydantic.dev/docs/ai/overview/) — Framework d\'agents type-safe avec Structured Output',
           '[Guide Structured Output LangChain](https://docs.langchain.com/oss/python/langchain/structured-output) — API Structured Output unifiée LangChain',
           '[Documentation BAML](https://docs.boundaryml.com/home) — Langage de prompts schema-first et schema-aligned parsing',
-          '[Dépôt GitHub Marvin](https://github.com/PrefectHQ/marvin) — Bibliothèque d\'extraction orientée tâches bâtie sur Pydantic AI'
+          '[Dépôt GitHub Marvin](https://github.com/PrefectHQ/marvin) — Bibliothèque d\'extraction orientée tâches bâtie sur Pydantic AI',
+          '[OpenAI Structured Outputs](https://developers.openai.com/api/docs/guides/structured-outputs)',
+          '[Claude Structured Outputs](https://platform.claude.com/docs/en/build-with-claude/structured-outputs)',
+          '[Gemini Structured Output](https://aistudio.google.com/docs/structured-output)',
+          '[xAI Grok Structured Outputs](https://docs.grok.com/developers/model-capabilities/text/structured-outputs)',
+          '[OpenRouter Structured Outputs](https://openrouter.ai/docs/guides/features/structured-outputs)',
+          '[Ollama Structured Outputs](https://docs.ollama.com/capabilities/structured-outputs)',
+          '[vLLM Structured Outputs](https://docs.vllm.ai/en/latest/features/structured_outputs.html)',
+          '[AI SDK](https://ai-sdk.dev/docs/ai-sdk-core/generating-structured-data)',
+          '[Docling](https://github.com/docling-project/docling)'
         ]
       }
     }
@@ -1919,19 +2129,20 @@ export const article: Partial<Record<Language, PEArticle>> = {
     twitterDescription: 'Instructor vs Outlines vs Pydantic AI vs BAML vs LangChain vs Marvin — 構造化出力ツールの選び方。2026年比較ガイド。',
     intro: '**Structured Output 2026年に広く使われている、または知っておきたい7つのツール：Instructor（Pydantic抽出）、Outlines（制約付きデコーディング）、Pydantic AI（型安全エージェント）、BAML（スキーマファーストのプロンプトファイル）、LangChain（統一API）、Marvin（タスクベース抽出）、PromptQuorum（当社の製品）（クロスモデルテスト）。各ツールは異なるボトルネックを解きます。**',
     publishDate: '2026-04-30',
-    dateModified: '2026-11-09',
-    lastFactChecked: '2026-08-31 — ライブラリのバージョン、ライセンス、API、ドキュメントURLを公式リポジトリ・PyPI・ベンダードキュメントに対して再検証済み',
-    readTime: '12分で読める',
+    dateModified: '2026-12-13',
+    lastFactChecked: '2026-12-13 — ライブラリのバージョン、ライセンス、API、モデル名、ドキュメントURLを公式リポジトリ、PyPI、各社ドキュメントで確認',
+    readTime: '15分で読める',
     educationalLevel: 'Advanced',
     primaryTerm: 'Structured OutputツールLLM用',
     aboutTopics: ['Structured Outputツール', 'LLM検証ライブラリ', 'スキーマ強制'],
     audience: 'Structured Output要件を持つ本番LLMアプリケーションを構築する開発者',
     freshness_tier: 'semi_annual',
-    next_refresh_due: '2027-03-01',
-    last_full_refresh: '2026-08-31',
-    current_models_mentioned: ['GPT-6.2 Astra', 'Claude Opus 5.5', 'Gemini 4 Argon'],
+    next_refresh_due: '2027-06-01',
+    last_full_refresh: '2026-12-13',
+    current_models_mentioned: ['GPT-6.3 Astra', 'Claude Opus 5.5', 'Gemini 4 Carbon'],
     toc: [
       { label: '各ツールが解決する問題', anchor: '#which-problem-each-tool-solves' },
+      { label: '各社ネイティブAPI', anchor: '#native-structured-output' },
       { label: 'Instructor：Pydantic抽出', anchor: '#instructor' },
       { label: 'Outlines：Constrained Decoding', anchor: '#outlines' },
       { label: 'Pydantic AI：型安全エージェント', anchor: '#pydantic-ai' },
@@ -1964,7 +2175,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       author: { '@type': 'Organization', name: 'PromptQuorum' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       datePublished: '2026-04-30',
-      dateModified: '2026-11-09',
+      dateModified: '2026-12-13',
       url: 'https://www.promptquorum.com/ja/prompt-engineering/best-tools-structured-output-json',
       inLanguage: 'ja',
       proficiencyLevel: 'Advanced',
@@ -2001,7 +2212,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         { '@type': 'ListItem', position: 4, name: 'BAML', description: '型付きクライアントをコンパイルし、schema-aligned parsingで壊れたモデル出力を修復するスキーマファーストのプロンプト言語。' },
         { '@type': 'ListItem', position: 5, name: 'LangChain', description: 'OpenAI、Anthropic、Google、ローカルモデルの統一API層。' },
         { '@type': 'ListItem', position: 6, name: 'Marvin', description: 'Pydantic AIの上に構築されたタスク中心ライブラリ。extract・cast・classify・generateを提供。' },
-        { '@type': 'ListItem', position: 7, name: 'PromptQuorum（当社の製品）', description: 'GPT、Claude、Gemini全体でStructured Outputの一貫性を検証するクロスモデルテストプラットフォーム。' }
+        { '@type': 'ListItem', position: 7, name: 'PromptQuorum（当社の製品）', description: 'GPT、Claude、Geminiの回答を並べて比較するデスクトップアプリ。' }
       ]
     },
     sections: {
@@ -2011,7 +2222,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           {
             type: 'tip',
             label: 'TL;DR',
-            text: 'PythonのAPIにはInstructorをリトライ付きで使用してください。ローカルモデルでのスキーマ制約付きデコードにはOutlinesを。型安全なマルチターンエージェントにはPydantic AIを。Python・TypeScript・Goのサービスが1つのスキーマを共有する場合はBAMLを。LangChainはすでにそのエコシステムにいる場合に。Marvinはextractやclassifyを一行で済ませたい場合に。PromptQuorum（当社の製品）は本番前に全モデルでStructured Outputの一貫性をテストするために使用してください。'
+            text: 'PythonのAPIにはInstructorをリトライ付きで使用してください。ローカルモデルでのスキーマ制約付きデコードにはOutlinesを。型安全なマルチターンエージェントにはPydantic AIを。Python・TypeScript・Goのサービスが1つのスキーマを共有する場合はBAMLを。LangChainはすでにそのエコシステムにいる場合に。Marvinはextractやclassifyを一行で済ませたい場合に。PromptQuorum（当社の製品）は本番前に複数モデルでStructured Outputの一貫性をテストするために使用してください。'
           }
         ],
         items: [
@@ -2021,7 +2232,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           '**BAML** はスキーマとプロンプトをバージョン管理された.bamlファイルに置き、型付きクライアントを生成 — 多言語チームが1つの契約を共有できる',
           '**LangChainのwith_structured_output()** はOpenAI、Anthropic、Google APIにわたるStructured Outputを統一',
           '**Marvin 3.x** はPydantic AIの上に構築され、抽出をextractまたはclassifyの1回の呼び出しに短縮',
-          '**PromptQuorum**（当社の製品） は本番デプロイ前に全モデルのStructured Output一貫性をテスト'
+          '**PromptQuorum**（当社の製品） は本番デプロイ前に複数モデルのStructured Output一貫性をテスト'
         ]
       },
       whichProblem: {
@@ -2031,18 +2242,33 @@ export const article: Partial<Record<Language, PEArticle>> = {
           { type: 'in-one-sentence', text: '構造化出力のツールは、生成時にスキーマを強制する、生成後に結果を検証する、壊れた出力を修復するという三つの異なる問題を解決しますが、多くの構成で必要になるのは最初の二つだけです。' },
           { type: 'in-plain-terms', text: '機能一覧で選ばないでください。実際に起きている不具合はどれかを問うべきです。形式を無視されるのか、形式は守られるが値が誤っているのか、そもそもパースできない JSON が返るのか。それぞれ対処法は異なります。' },
         ],
-        content: '**Structured Outputには3つの相互依存する問題の解決が必要です：スキーマ定義、API強制、バリデーション。** 各ツールは異なるアプローチで解決します。InstructorはPythonでリトライを用いて3つすべてを処理。OutlinesはConstrained Decodingで別途のバリデーションステップの必要性を減らす。Pydantic AIはエージェントに型安全性を追加。BAMLはスキーマをコンパイル可能なファイルに移し、不完全な出力を修復。LangChainはProvider APIをラップ。Marvinは開発速度を優先。PromptQuorum（当社の製品）は全モデルの一貫性を検証します。',
+        content: '**Structured Outputには3つの相互依存する問題の解決が必要です：スキーマ定義、API強制、バリデーション。** 各ツールは異なるアプローチで解決します。InstructorはPythonでリトライを用いて3つすべてを処理。OutlinesはConstrained Decodingで別途のバリデーションステップの必要性を減らす。Pydantic AIはエージェントに型安全性を追加。BAMLはスキーマをコンパイル可能なファイルに移し、不完全な出力を修復。LangChainはProvider APIをラップ。Marvinは開発速度を優先。PromptQuorum（当社の製品）はモデル間で回答を比較します。',
         columns: ['問題', 'Instructor', 'Outlines', 'Pydantic AI', 'BAML', 'LangChain', 'Marvin'],
         rows: [
-          { '問題': 'スキーマ定義', 'Instructor': 'Pydanticモデル', 'Outlines': 'JSON Schema / GBNF', 'Pydantic AI': 'Pydanticモデル', 'BAML': '.bamlクラスファイル', 'LangChain': 'ツール定義', 'Marvin': 'Pythonの型ヒント' },
-          { '問題': 'API呼び出し時の強制', 'Instructor': 'リトライ + バリデーション', 'Outlines': 'トークンレベル制約', 'Pydantic AI': 'ネイティブ / ツール / プロンプト', 'BAML': '生成プロンプト + パーサー', 'LangChain': 'Provider JSONモード', 'Marvin': 'Pydantic AIの出力型' },
-          { '問題': 'レスポンス検証', 'Instructor': '自動', 'Outlines': '生成時に強制', 'Pydantic AI': '型検証済み', 'BAML': 'Schema-aligned parsing', 'LangChain': '手動', 'Marvin': '自動' }
+          { '問題': 'スキーマ定義', 'Instructor': 'Pydanticモデル', 'Outlines': 'JSON Schema / GBNF', 'Pydantic AI': 'Pydanticモデル', 'BAML': '.bamlクラスファイル', 'LangChain': 'Pydantic / JSON Schema', 'Marvin': 'Pythonの型ヒント' },
+          { '問題': 'API呼び出し時の強制', 'Instructor': 'リトライ + バリデーション', 'Outlines': 'トークンレベル制約', 'Pydantic AI': 'ネイティブ / ツール / プロンプト', 'BAML': '生成プロンプト + パーサー', 'LangChain': 'ネイティブまたはツール呼び出し', 'Marvin': 'Pydantic AIの出力型' },
+          { '問題': 'レスポンス検証', 'Instructor': '自動', 'Outlines': '生成時に強制', 'Pydantic AI': '型検証済み', 'BAML': 'Schema-aligned parsing', 'LangChain': 'Pydanticで検証', 'Marvin': '自動' }
+        ]
+      },
+      nativeApis: {
+        id: 'native-structured-output',
+        title: '各社APIのネイティブStructured Output',
+        content: '**OpenAI、Claude、Gemini、GrokはAPIリクエストでJSON Schemaを直接受け付け、OpenRouter、Ollama、vLLMにも独自のスキーマ指定があります。** 1社だけを使い、形式が合えば十分なら、ライブラリが不要な場合もあります。検証、リトライ、プロバイダー切り替えにはライブラリが役立ちます。',
+        columns: ['API', '指定方法', '確認すべき制限'],
+        rows: [
+          { 'API': '[OpenAI](https://developers.openai.com/api/docs/guides/structured-outputs)', '指定方法': 'text.format の json_schema、strict: true', '確認すべき制限': 'JSON Schemaの一部のみ。拒否や途中終了を確認' },
+          { 'API': '[Claude](https://platform.claude.com/docs/en/build-with-claude/structured-outputs)', '指定方法': 'output_config.format または strict ツール', '確認すべき制限': '再帰スキーマ不可。初回は遅くなる' },
+          { 'API': '[Gemini](https://aistudio.google.com/docs/structured-output)', '指定方法': 'JSON Schema付き response_format', '確認すべき制限': 'サブセットのみ。文字数制限は強制されない' },
+          { 'API': '[Grok (xAI)](https://docs.grok.com/developers/model-capabilities/text/structured-outputs)', '指定方法': 'text.format の json_schema またはツール', '確認すべき制限': '対応するJSON Schemaのサブセット' },
+          { 'API': '[OpenRouter](https://openrouter.ai/docs/guides/features/structured-outputs)', '指定方法': 'response_format と require_parameters', '確認すべき制限': '対応はモデルだけでなくエンドポイント次第' },
+          { 'API': '[Ollama](https://docs.ollama.com/capabilities/structured-outputs)', '指定方法': 'format フィールドにJSON Schema', '確認すべき制限': 'ローカルモデル向け。Ollama Cloudは非対応' },
+          { 'API': '[vLLM](https://docs.vllm.ai/en/latest/features/structured_outputs.html)', '指定方法': '追加フィールド structured_outputs', '確認すべき制限': 'バックエンドはxgrammarかguidance。guided_jsonは廃止' }
         ]
       },
       instructor: {
         id: 'instructor',
         title: 'Instructor：Pydantic抽出',
-        content: '**InstructorはStructured Outputライブラリとして広く使われています。あらゆるLLM API — OpenAI GPT-6.2 Astra、Claude Opus 5.5、Gemini 4 Argon、Ollama、vLLM — をラップし、生テキストではなく検証済みPydanticモデルを返します。** Instructorはバリデーション失敗時に自動でリトライしますが、リトライを使い切った場合の処理は別途必要です。',
+        content: '**InstructorはStructured Outputライブラリとして広く使われています。あらゆるLLM API — OpenAI GPT-6.3 Astra、Claude Opus 5.5、Gemini 4 Carbon、Ollama、vLLM — をラップし、生テキストではなく検証済みPydanticモデルを返します。** Instructorはバリデーション失敗時に自動でリトライしますが、リトライを使い切った場合の処理は別途必要です。',
         items: [
           '主要Providerすべてに対応（OpenAI、Anthropic、Google、Groq、Mistral）、OllamaやvLLM経由のローカルモデルにも対応',
           'Pydantic v2スキーマ：型ヒント、バリデーションルール、スキーマに埋め込まれたdocstring説明',
@@ -2052,7 +2278,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           '料金：無料（LLM APIコスト以外の追加コストなし）'
         ],
         codeLanguage: 'python',
-        codeBlock: 'import instructor\nfrom pydantic import BaseModel\nfrom openai import OpenAI\n\nclass User(BaseModel):\n    name: str\n    age: int\n\nclient = instructor.from_openai(OpenAI())\nuser = client.chat.completions.create(\n    model="gpt-5.6",\n    response_model=User,\n    messages=[{"role": "user", "content": "Extract: John is 25 years old"}]\n)\n# user.name == "John", user.age == 25'
+        codeBlock: 'import instructor\nfrom pydantic import BaseModel\n\nclass User(BaseModel):\n    name: str\n    age: int\n\nclient = instructor.from_provider("openai/gpt-6-luna")\nuser = client.chat.completions.create(\n    response_model=User,\n    reasoning_effort="none",\n    messages=[{"role": "user", "content": "Extract: John is 25 years old"}]\n)\n# user.name == "John", user.age == 25'
       },
       outlines: {
         id: 'outlines',
@@ -2060,7 +2286,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         content: '**OutlinesはConstrained Decodingによりトークン生成時にスキーマ準拠を強制します。トークンを生成してから検証するのではなく、各ステップでスキーマに一致する有効なトークンのみに制限します。** 構造面のパース失敗の大半を取り除けますが、値の検証は依然必要で、出力の途中切れや文法の制限で出力が壊れる可能性は残ります。これがローカルモデルでよく選ばれる理由です。',
         items: [
           'ローカルバックエンド：transformers、llama.cpp、MLX、あらゆるHugging Faceモデル',
-          'サーバーバックエンド：vLLM、Ollama、NVIDIA NIM',
+          'サーバーバックエンド：vLLM、Ollama、SGLang',
           'ホスト型API（OpenAI、Gemini）にも対応 — 同じコードでローカルとクラウドを行き来できる',
           'スキーマはPydanticモデル、JSON Schema、正規表現パターン、リテラル選択、文脈自由文法で指定',
           '生成時に構造面の準拠を強く担保 — 値の検証は引き続き必要で、途中切れや文法の制限に注意',
@@ -2087,7 +2313,8 @@ export const article: Partial<Record<Language, PEArticle>> = {
         content: '**BAMLはPythonライブラリ群とは逆のアプローチを取ります。スキーマとプロンプトはバージョン管理された.bamlファイルに置かれ、コンパイラが各言語向けの型付きクライアントを生成します。** スキーマ整合パーサーは、モデルが実際に犯す誤り — JSONを囲むマークダウンのコードフェンス、末尾のカンマ、引用符なしのキー、オブジェクトの前に置かれた推論テキスト — をエラーにせず修復するため、リトライを浪費しません。',
         items: [
           'スキーマとプロンプトを.bamlファイルにまとめ、他のソースコードと同じようにバージョン管理・レビューできる',
-          'PythonとTypeScript向けにネイティブな型付きクライアントを生成、加えてGo・Java・Ruby・PHP・Rust・C#は生成されたOpenAPIクライアント経由で利用可能',
+          'Python・TypeScript・Go・Ruby・Rust・Elixirのクライアント設定がドキュメント化されており、その他の言語はOpenAPIベースのREST API経由',
+          'BoundaryMLは現在、別の本格的なプログラミング言語であるBAML v1を公開ベータで提供中。このセクションは.bamlプロンプト言語（v0）の説明です',
           'schema-aligned parsing（SAP）が不完全な出力から有効なオブジェクトを復元し、失敗させない',
           'ネイティブのtool-useやJSONモードを一切持たないモデルでも動作',
           '型安全なストリーミング — 部分オブジェクトが型付きで届き、生成中にフィールドを描画できる',
@@ -2123,14 +2350,14 @@ export const article: Partial<Record<Language, PEArticle>> = {
       promptquorum: {
         id: 'promptquorum',
         title: 'PromptQuorum：クロスモデルテスト',
-        content: '**PromptQuorumは当社の製品であり、それ自体はStructured Outputライブラリではなく、モデル間のStructured Output一貫性を検証するためのテストプラットフォームです。** GPT-6.2 Astra、Claude Opus 5.5、Gemini 4 Argon、多数の他のモデルに対して同じプロンプトを同時に実行します。モデルごとのスキーマ準拠率、レイテンシ、コストを測定します。',
+        content: '**PromptQuorumは当社の製品であり、それ自体はStructured Outputライブラリではなく、モデル間で回答を比較するデスクトップアプリです。** スキーマを指定した1つのプロンプトをGPT-6.3 Astra、Claude Opus 5.5、Gemini 4 Carbonなど複数のモデルに同時に送り、回答を並べて比較します。',
         items: [
-          '単一API呼び出しでマルチモデルディスパッチ — 多数のモデルに対してプロンプトをテスト',
-          'Structured Output準拠メトリクス — 合格率、レイテンシ、モデルごとのコスト',
-          'スキーマで幻覚するモデルを特定 — 信頼性の低いモデルへのデプロイを回避',
-          'コンセンサスモード — 独立したモデル実行間の一致を発見',
-          'Instructor、Outlines、Pydantic AI、BAML、LangChain、または生LLM APIと連携',
-          '無料ティア利用可能、高ボリュームテスト向けエンタープライズ料金'
+          '1つのプロンプトを複数のクラウドまたはローカルモデルに同時送信',
+          '各回答のフィールド名・型・値を並べて比較',
+          'コンセンサス分析が回答間の矛盾や幻覚の疑いを指摘',
+          '自分のAPIキーまたはローカルLLMを利用（クラウドに送ったプロンプトは各社で処理されます）',
+          'スキーマ検証はInstructorやPydanticなど自分のコードで行います',
+          'macOS・Windows・Linux向けデスクトップアプリ、公開ベータ中は無料'
         ]
       },
       comparison: {
@@ -2141,10 +2368,10 @@ export const article: Partial<Record<Language, PEArticle>> = {
           { 'ツール': '[Instructor](https://python.useinstructor.com)', '最適用途': 'Python API + リトライ', 'スキーマ形式': 'Pydanticモデル', '言語': 'Python, TS, Ruby, Go, Elixir, Rust', 'ローカルモデル': 'あり（Ollama、vLLM）', 'ライセンス': 'MIT、無料', '学習コスト（編集部の評価）': '低' },
           { 'ツール': '[Outlines](https://dottxt.ai)', '最適用途': 'ローカルモデルデプロイ', 'スキーマ形式': 'Pydantic, JSON Schema, 正規表現, CFG', '言語': 'Python', 'ローカルモデル': 'あり（ネイティブ）', 'ライセンス': 'Apache 2.0、無料', '学習コスト（編集部の評価）': '中' },
           { 'ツール': '[Pydantic AI](https://ai.pydantic.dev)', '最適用途': '型安全エージェント', 'スキーマ形式': 'Pydanticモデル', '言語': 'Python', 'ローカルモデル': 'あり（Ollama）', 'ライセンス': 'MIT、無料', '学習コスト（編集部の評価）': '低' },
-          { 'ツール': '[BAML](https://boundaryml.com)', '最適用途': '多言語チーム、出力が不安定なモデル', 'スキーマ形式': '.bamlクラスファイル', '言語': 'Python, TS + OpenAPI経由で6言語', 'ローカルモデル': 'あり（OpenAI互換）', 'ライセンス': 'Apache 2.0、可観測性は有料', '学習コスト（編集部の評価）': '中' },
-          { 'ツール': '[LangChain](https://langchain.com)', '最適用途': 'チェーン + エージェント', 'スキーマ形式': 'ツール定義', '言語': 'Python, JS', 'ローカルモデル': 'あり', 'ライセンス': 'MIT、無料', '学習コスト（編集部の評価）': '中' },
+          { 'ツール': '[BAML](https://boundaryml.com)', '最適用途': '多言語チーム、出力が不安定なモデル', 'スキーマ形式': '.bamlクラスファイル', '言語': 'Python, TS, Go, Ruby, Rust + REST', 'ローカルモデル': 'あり（OpenAI互換）', 'ライセンス': 'Apache 2.0、可観測性は有料', '学習コスト（編集部の評価）': '中' },
+          { 'ツール': '[LangChain](https://langchain.com)', '最適用途': 'チェーン + エージェント', 'スキーマ形式': 'Pydantic / TypedDict / JSON Schema', '言語': 'Python, JS', 'ローカルモデル': 'あり', 'ライセンス': 'MIT、無料', '学習コスト（編集部の評価）': '中' },
           { 'ツール': '[Marvin](https://github.com/PrefectHQ/marvin)', '最適用途': '高速なextractとclassify', 'スキーマ形式': '型ヒント', '言語': 'Python', 'ローカルモデル': 'あり', 'ライセンス': 'Apache 2.0、無料', '学習コスト（編集部の評価）': '非常に低' },
-          { 'ツール': '[PromptQuorum](https://www.promptquorum.com)（当社の製品）', '最適用途': 'マルチモデルテスト', 'スキーマ形式': 'API非依存', '言語': 'APIファースト', 'ローカルモデル': 'OpenAIプロキシ経由', 'ライセンス': '無料ティア + エンタープライズ', '学習コスト（編集部の評価）': '低' }
+          { 'ツール': '[PromptQuorum](https://www.promptquorum.com)（当社の製品）', '最適用途': 'マルチモデルテスト', 'スキーマ形式': '自由（プロンプト内）', '言語': 'デスクトップアプリ', 'ローカルモデル': 'あり', 'ライセンス': '無料の公開ベータ', '学習コスト（編集部の評価）': '低' }
         ]
       },
       decision: {
@@ -2168,7 +2395,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           '**出力スキーマを定義する** — LLMに返してほしいフィールド、型、制約を記述したPydanticモデル（Python）、.bamlクラス（BAML）、TypeScriptインターフェース、またはJSON Schemaを作成します。',
           '**ライブラリを選択する** — Python APIにはInstructor、ローカルモデルにはOutlines、エージェントにはPydantic AI、多言語チームにはBAML、すでに使用中ならLangChain、1行で抽出したいならMarvin。',
           '**インストールしてLLM呼び出しをラップする** — `pip install instructor`（Python）、次にスキーマをAPI呼び出しに渡します。Instructorがバリデーションとリトライを処理します。',
-          '**PromptQuorum（当社の製品）でテストする** — PromptQuorumにデプロイし、GPT、Claude、Geminiに対してプロンプトを実行します。モデルごとのスキーマ準拠率を測定します。',
+          '**PromptQuorum（当社の製品）でモデルを比較する** — GPT、Claude、Geminiでプロンプトを並べて実行し、各回答を自分のスキーマで検証します。',
           '**失敗に基づいてスキーマを改善する** — モデルがバリデーションに失敗した場合、プロンプトに例を追加するかスキーマ制約を調整します。すべてのモデルが合格するまで反復します。'
         ]
       },
@@ -2178,23 +2405,23 @@ export const article: Partial<Record<Language, PEArticle>> = {
         mistakes: [
           {
             mistake: 'どのJSONモードもスキーマの保証だと思い込む',
-            problem: '単純なJSONモード（response_format json_object、Anthropic JSON制御）は応答が有効なJSONであることしか保証せず、あなたのフィールドや型に一致することは保証しません。厳格なスキーマモードはさらに踏み込んで形を保証しますが、いずれも値の正しさは保証しません。整った形のオブジェクトでも、でっち上げの価格や幻覚した日付を含みうるのです。',
-            fix: 'いずれの場合もバリデーションを重ねてください：Instructor、Outlines、Pydantic AI、またはBAML。業務ルールはスキーマだけでなくPydanticのバリデータに書きます。PromptQuorum（当社の製品）でモデルごとの準拠失敗を検出してください。'
+            problem: '単純なJSONモード（response_format json_object）は応答が有効なJSONであることしか保証せず、あなたのフィールドや型に一致することは保証しません。厳格なスキーマモードはさらに踏み込んで形を保証しますが、いずれも値の正しさは保証しません。整った形のオブジェクトでも、でっち上げの価格や幻覚した日付を含みうるのです。',
+            fix: 'いずれの場合もバリデーションを重ねてください：Instructor、Outlines、Pydantic AI、またはBAML。業務ルールはスキーマだけでなくPydanticのバリデータに書きます。PromptQuorum（当社の製品）でモデル間の回答を比較し、形式を崩すモデルを見つけてください。'
           },
           {
             mistake: '厳格すぎるスキーマを設計する',
             problem: '過度に制約されたスキーマ（小さなenum リスト、非常に具体的な正規表現パターン）はLLMがバリデーションに頻繁に失敗する原因となります。高いリトライ回数はトークンとお金を無駄にします。',
-            fix: 'PromptQuorum（当社の製品）を使用してモデル間のスキーマ厳格さをテストします。目標とする準拠率に達するまで制約を緩和します。可能な場合は必須フィールドの代わりにオプションフィールドを使用します。'
+            fix: '対象の各モデルでスキーマを実行し、検証の失敗数を数えます。失敗率が許容範囲になるまで制約を緩め、可能な場合はオプションフィールドを使います。PromptQuorum（当社の製品）は回答を並べて比較するのに役立ちます。'
           },
           {
             mistake: 'ローカルとAPIモデルの違いをテストしない',
-            problem: 'llama.cpp上のOutlinesはGPT-6.2 Astra上のInstructorとは異なる動作をします。スキーマ準拠率はモデルによって異なります。フロンティアのAPIモデルだけで構築してから小さなローカルモデルにデプロイすると、本番障害が発生します。',
+            problem: 'llama.cpp上のOutlinesはGPT-6.3 Astra上のInstructorとは異なる動作をします。スキーマ準拠率はモデルによって異なります。フロンティアのAPIモデルだけで構築してから小さなローカルモデルにデプロイすると、本番障害が発生します。',
             fix: 'すべての予定モデルバックエンドを早期にテストします。PromptQuorum（当社の製品）を使用して、ローカル（vLLM、Ollama）とホスト型（OpenAI、Anthropic、Google）のモデルで同じプロンプトを実行します。'
           },
           {
             mistake: 'レイテンシとトークンコストの影響を無視する',
             problem: 'リトライ付きのStructured Outputはより多くのトークンを消費します。Instructorは失敗時にリトライします。OutlinesのConstrained Decodingは自由生成に比べトークンあたりのオーバーヘッドが増えます。モデルごとのコストが測定されていません。',
-            fix: 'PromptQuorum（当社の製品）のコスト追跡を使用します。モデル間のレイテンシを比較します。予算重視のワークフローにはOutlinesまたはBAML（リトライループなし）を優先します。柔軟なスキーマで精度を優先するならInstructorのリトライコストを受け入れます。'
+            fix: 'モデルごとのリトライ回数とトークン数を自分のログで数え、自分のプロンプトでレイテンシを比較します。予算重視のワークフローにはOutlinesまたはBAML（リトライループなし）を優先し、柔軟なスキーマで精度を優先するならInstructorのリトライコストを受け入れます。'
           },
           {
             mistake: 'バリデーション方法を混在させる（一貫性なし）',
@@ -2238,11 +2465,11 @@ export const article: Partial<Record<Language, PEArticle>> = {
         faqs: [
           {
             q: 'LLMのStructured Outputとは何ですか？',
-            a: 'Structured OutputはLLMの応答を特定のスキーマ（JSON形式、定義されたフィールド、型制約）に制限します。自由形式のテキストの代わりに、コードが直接解析・検証できるデータを返します。'
+            a: 'Structured Outputは、LLMの応答を特定のスキーマ（定義されたフィールドと型を持つJSON形式）に制約します。自由記述の代わりに、コードで解析しスキーマと照合できるデータが得られます。拒否、途中で切れた応答、誤った値へのエラー処理は引き続き必要です。'
           },
           {
             q: 'Python開発者に最適なツールは何ですか？',
-            a: 'Instructorは広く使われているPython選択肢です。Pydanticモデルでスキーマを定義し、リトライとバリデーションを自動的に処理し、主要なLLM APIすべてとOllamaやvLLM経由のローカルモデルをサポートします。型安全なマルチターンエージェント会話も必要ならPydantic AIが適し、extractやclassifyを1行で済ませたいだけならMarvinが最速です。'
+            a: 'Instructorは広く使われているPython選択肢です。Pydanticモデルでスキーマを定義し、リトライとバリデーションを自動的に処理し、主要なLLM APIすべてとOllamaやvLLM経由のローカルモデルをサポートします。型安全なマルチターンエージェント会話も必要ならPydantic AIが適し、extractやclassifyを1行で済ませたいだけならMarvinがコードが最も少なく済みます。'
           },
           {
             q: 'LlamaなどのローカルモデルでStructured Outputを使用できますか？',
@@ -2258,7 +2485,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           },
           {
             q: 'Structured Outputが信頼性を高いかテストするにはどうすればよいですか？',
-            a: 'PromptQuorum（当社の製品）を使用して、複数のモデルで同じプロンプトを実行し、スキーマ準拠を測定します。GPT-6.2 Astra、Claude Opus 5.5、Gemini 4 Argonといったモデルごとに信頼性は異なり、小さなローカルモデルではさらに差が開きます。本番デプロイ前にテストし、ローカルではInstructorやPydanticで検証してください。'
+            a: '使う予定の各モデルで同じプロンプトを何度も実行し、すべての回答をPydanticやInstructorで検証して失敗数を数えます。PromptQuorum（当社の製品）はGPT-6.3 Astra、Claude Opus 5.5、Gemini 4 Carbonやローカルモデルの回答を並べて表示できます。本番投入前にテストしてください。'
           },
           {
             q: '「Constrained Decoding」とはどういう意味ですか？',
@@ -2270,7 +2497,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           },
           {
             q: 'ライブラリなしでStructured Outputを使用できますか？',
-            a: '技術的には可能ですが、モデルが依然として生成する壊れた出力で解析が失敗し、フィールド名や型を強制する仕組みもありません。7つのツールはそれぞれ、リトライによるバリデーション（Instructor、Marvin）、デコード時の強制（Outlines）、解析時の修復（BAML）、Provider APIのラップ（LangChain、Pydantic AI）によってこれを解決します。'
+            a: '技術的には可能ですが、モデルが依然として生成する壊れた出力で解析が失敗し、フィールド名や型を強制する仕組みもありません。6つのライブラリはそれぞれ、リトライによるバリデーション（Instructor、Marvin）、デコード時の強制（Outlines）、解析時の修復（BAML）、Provider APIのラップ（LangChain、Pydantic AI）によってこれを解決します。'
           },
           {
             q: 'どのツールが最も優れたドキュメントを持っていますか？',
@@ -2278,7 +2505,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           },
           {
             q: '7つのツールすべてが必要ですか、それとも1つだけでよいですか？',
-            a: '1つから始めてください。Python開発者はInstructorかPydantic AIを試してください。ローカルモデルチームはOutlinesを試してください。多言語チームはBAMLを試してください。LangChainユーザーはwith_structured_output()を試してください。PromptQuorum（当社の製品）で全モデルの一貫性を検証してください。'
+            a: '1つから始めてください。Python開発者はInstructorかPydantic AIを試してください。ローカルモデルチームはOutlinesを試してください。多言語チームはBAMLを試してください。LangChainユーザーはwith_structured_output()を試してください。PromptQuorum（当社の製品）で使うモデル間の一貫性を比較してください。'
           },
           {
             q: 'METIのAIガバナンスガイドラインとStructured Outputの関係は？',
@@ -2287,6 +2514,22 @@ export const article: Partial<Record<Language, PEArticle>> = {
           {
             q: '日本のエンタープライズ環境でのStructured Output導入の推奨手順は？',
             a: 'まずOutlinesとローカルモデルで概念実証を構築し、機密データがオンプレミスに留まることを確認します。次にPromptQuorum（当社の製品）で複数モデルの準拠率をテストし、最も適したモデルを選択します。本番環境ではInstructorまたはPydantic AIで型安全な実装を行い、継続的なモニタリングにPromptQuorumを活用してください。'
+          },
+          {
+            q: '異なるモデルで構造化JSON出力に対応するAPIはどれですか？',
+            a: 'OpenAI、Anthropic Claude、Google Gemini、xAI Grokは自社APIでJSON Schemaを受け付けます。1つのエンドポイントで多くのモデルを使うならOpenRouterがスキーマを中継しますが、対応はエンドポイントごとに異なるためrequire_parametersを指定してください。LiteLLMのようなプロキシや、Instructor、LangChain、BAMLなどのライブラリなら、プロバイダーを変えても1つのスキーマを保てます。エージェントのツール呼び出しでは厳格なツール定義が引数を制約します。'
+          },
+          {
+            q: 'JSONモードが最も速いAPIはどれですか？',
+            a: 'PromptQuorumはこれをテストしておらず、結論を出せる中立的なベンチマークも把握していません。速度はモデル、出力の長さ、提供元の負荷、スキーマの大きさで変わります。新しいスキーマの初回リクエストは遅くなることがあります。OpenAIはスキーマを処理し、Claudeは文法をコンパイルしてキャッシュします。自分のスキーマとプロンプトで計測してください。'
+          },
+          {
+            q: '文書やWebページから構造化JSONを取り出すには？',
+            a: '2段階で行います。まずDocling（PDFやオフィス形式に対応するMITライセンスのパーサー）などでファイルやページを整ったテキストに変換し、次にInstructor、BAML、各社APIでスキーマに沿って項目を抽出します。スキーマは形式を確認するだけで正しさは保証しないため、値は元資料と照合してください。PromptQuorumは文書抽出の精度をテストしていません。'
+          },
+          {
+            q: 'TypeScriptでStructured Outputを使うには何がよいですか？',
+            a: 'Vercel AI SDKはgenerateTextとOutput.objectで型付きオブジェクトを返し、Zod、Valibot、JSON Schemaを使えます。InstructorにもTypeScript版があり、BAMLは他言語でも使う同じ.bamlファイルからTypeScriptクライアントを生成します。'
           }
         ]
       },
@@ -2299,7 +2542,16 @@ export const article: Partial<Record<Language, PEArticle>> = {
           '[Pydantic AIドキュメント](https://pydantic.dev/docs/ai/overview/) — Structured Output付き型安全エージェントフレームワーク',
           '[LangChain Structured Outputガイド](https://docs.langchain.com/oss/python/langchain/structured-output) — LangChain統一Structured Output API',
           '[BAMLドキュメント](https://docs.boundaryml.com/home) — スキーマファーストのプロンプト言語とschema-aligned parsing',
-          '[Marvin GitHubリポジトリ](https://github.com/PrefectHQ/marvin) — Pydantic AIの上に構築されたタスク中心の抽出ライブラリ'
+          '[Marvin GitHubリポジトリ](https://github.com/PrefectHQ/marvin) — Pydantic AIの上に構築されたタスク中心の抽出ライブラリ',
+          '[OpenAI Structured Outputs](https://developers.openai.com/api/docs/guides/structured-outputs)',
+          '[Claude Structured Outputs](https://platform.claude.com/docs/en/build-with-claude/structured-outputs)',
+          '[Gemini Structured Output](https://aistudio.google.com/docs/structured-output)',
+          '[xAI Grok Structured Outputs](https://docs.grok.com/developers/model-capabilities/text/structured-outputs)',
+          '[OpenRouter Structured Outputs](https://openrouter.ai/docs/guides/features/structured-outputs)',
+          '[Ollama Structured Outputs](https://docs.ollama.com/capabilities/structured-outputs)',
+          '[vLLM Structured Outputs](https://docs.vllm.ai/en/latest/features/structured_outputs.html)',
+          '[AI SDK](https://ai-sdk.dev/docs/ai-sdk-core/generating-structured-data)',
+          '[Docling](https://github.com/docling-project/docling)'
         ]
       }
     }
@@ -2317,19 +2569,20 @@ export const article: Partial<Record<Language, PEArticle>> = {
     twitterDescription: 'Instructor vs Outlines vs Pydantic AI vs BAML vs LangChain vs Marvin——哪款结构化输出工具适合你？2026年对比指南。',
     intro: '**2026年Structured Output常用或值得了解的7个工具：Instructor（Pydantic提取）、Outlines（约束解码）、Pydantic AI（类型安全代理）、BAML（模式优先的提示词文件）、LangChain（统一API）、Marvin（任务式提取）和PromptQuorum（我们自己的产品）（跨模型测试）。每个工具解决不同的系统瓶颈。**',
     publishDate: '2026-04-30',
-    dateModified: '2026-11-09',
-    lastFactChecked: '2026-08-31 — 库版本、许可证、API和文档链接已对照官方仓库、PyPI与厂商文档重新核实',
-    readTime: '阅读约12分钟',
+    dateModified: '2026-12-13',
+    lastFactChecked: '2026-12-13 — 库版本、许可证、API、模型名称与文档链接已对照官方仓库、PyPI和厂商文档核实',
+    readTime: '阅读约15分钟',
     educationalLevel: 'Advanced',
     primaryTerm: 'LLM Structured Output工具',
     aboutTopics: ['Structured Output工具', 'LLM验证库', '模式强制'],
     audience: '构建具有Structured Output需求的生产LLM应用的开发者',
     freshness_tier: 'semi_annual',
-    next_refresh_due: '2027-03-01',
-    last_full_refresh: '2026-08-31',
-    current_models_mentioned: ['GPT-6.2 Astra', 'Claude Opus 5.5', 'Gemini 4 Argon'],
+    next_refresh_due: '2027-06-01',
+    last_full_refresh: '2026-12-13',
+    current_models_mentioned: ['GPT-6.3 Astra', 'Claude Opus 5.5', 'Gemini 4 Carbon'],
     toc: [
       { label: '各工具解决的问题', anchor: '#which-problem-each-tool-solves' },
+      { label: '原生API支持', anchor: '#native-structured-output' },
       { label: 'Instructor：Pydantic提取', anchor: '#instructor' },
       { label: 'Outlines：约束解码', anchor: '#outlines' },
       { label: 'Pydantic AI：类型安全Agent', anchor: '#pydantic-ai' },
@@ -2362,7 +2615,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       author: { '@type': 'Organization', name: 'PromptQuorum' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       datePublished: '2026-04-30',
-      dateModified: '2026-11-09',
+      dateModified: '2026-12-13',
       url: 'https://www.promptquorum.com/zh/prompt-engineering/best-tools-structured-output-json',
       inLanguage: 'zh',
       proficiencyLevel: 'Advanced',
@@ -2399,7 +2652,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         { '@type': 'ListItem', position: 4, name: 'BAML', description: '模式优先的提示词语言，编译类型化客户端并通过schema-aligned parsing修复格式错误的模型输出。' },
         { '@type': 'ListItem', position: 5, name: 'LangChain', description: 'OpenAI、Anthropic、Google和本地模型的统一API层。' },
         { '@type': 'ListItem', position: 6, name: 'Marvin', description: '构建在Pydantic AI之上的任务式库，提供extract、cast、classify和generate。' },
-        { '@type': 'ListItem', position: 7, name: 'PromptQuorum（我们自己的产品）', description: '用于验证GPT、Claude和Gemini之间结构化输出一致性的跨模型测试平台。' }
+        { '@type': 'ListItem', position: 7, name: 'PromptQuorum（我们自己的产品）', description: '用于并排比较GPT、Claude和Gemini回答的桌面应用。' }
       ]
     },
     sections: {
@@ -2409,7 +2662,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           {
             type: 'tip',
             label: 'TL;DR',
-            text: '使用Instructor进行带重试的Python API提取。使用Outlines在本地模型上进行模式约束解码。使用Pydantic AI构建类型安全的多轮对话Agent。当Python、TypeScript和Go服务必须共用一套模式时使用BAML。已在LangChain生态系统中则使用LangChain。想一行完成extract或classify用Marvin。在生产前使用PromptQuorum（我们自己的产品）测试所有模型的结构化输出一致性。'
+            text: '使用Instructor进行带重试的Python API提取。使用Outlines在本地模型上进行模式约束解码。使用Pydantic AI构建类型安全的多轮对话Agent。当Python、TypeScript和Go服务必须共用一套模式时使用BAML。已在LangChain生态系统中则使用LangChain。想一行完成extract或classify用Marvin。在生产前使用PromptQuorum（我们自己的产品）测试多个模型的结构化输出一致性。'
           }
         ],
         items: [
@@ -2419,7 +2672,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           '**BAML** 把模式和提示词放进受版本管理的.baml文件并生成类型化客户端，让多语言团队共用一份契约',
           '**LangChain的with_structured_output()** 统一了OpenAI、Anthropic和Google API的结构化输出',
           '**Marvin 3.x** 构建在Pydantic AI之上，把提取压缩成一次extract或classify调用',
-          '**PromptQuorum**（我们自己的产品） 在生产部署前测试所有模型的结构化输出一致性'
+          '**PromptQuorum**（我们自己的产品） 在生产部署前测试多个模型的结构化输出一致性'
         ]
       },
       whichProblem: {
@@ -2429,18 +2682,33 @@ export const article: Partial<Record<Language, PEArticle>> = {
           { type: 'in-one-sentence', text: '结构化输出工具解决的是三个不同的问题——在生成时强制架构、生成后校验结果、修复格式损坏的输出——而多数技术栈只需要前两项。' },
           { type: 'in-plain-terms', text: '别照着功能清单选。先问你真正遇到的是哪种故障：模型无视你的格式，还是格式对了但值是错的，又或者返回的 JSON 根本无法解析。这三种情况的解法并不相同。' },
         ],
-        content: '**结构化输出需要解决三个相互依存的问题：模式定义、API强制和验证。** 不同工具以不同方式解决这些问题。Instructor在Python中用重试处理全部三个。Outlines通过约束解码减少了对单独验证步骤的需求。Pydantic AI为Agent添加类型安全性。BAML把模式移入可编译文件并修复不完美的输出。LangChain封装Provider API。Marvin优先考虑开发速度。PromptQuorum（我们自己的产品）验证所有模型的一致性。',
+        content: '**结构化输出需要解决三个相互依存的问题：模式定义、API强制和验证。** 不同工具以不同方式解决这些问题。Instructor在Python中用重试处理全部三个。Outlines通过约束解码减少了对单独验证步骤的需求。Pydantic AI为Agent添加类型安全性。BAML把模式移入可编译文件并修复不完美的输出。LangChain封装Provider API。Marvin优先考虑开发速度。PromptQuorum（我们自己的产品）比较不同模型的回答。',
         columns: ['问题', 'Instructor', 'Outlines', 'Pydantic AI', 'BAML', 'LangChain', 'Marvin'],
         rows: [
-          { '问题': '定义模式', 'Instructor': 'Pydantic模型', 'Outlines': 'JSON Schema / GBNF', 'Pydantic AI': 'Pydantic模型', 'BAML': '.baml类文件', 'LangChain': '工具定义', 'Marvin': 'Python类型提示' },
-          { '问题': 'API调用时强制执行', 'Instructor': '重试 + 验证', 'Outlines': 'Token级约束', 'Pydantic AI': '原生 / 工具 / 提示词', 'BAML': '生成的提示词 + 解析器', 'LangChain': 'Provider JSON模式', 'Marvin': 'Pydantic AI输出类型' },
-          { '问题': '验证响应', 'Instructor': '自动', 'Outlines': '生成时强制', 'Pydantic AI': '类型检查', 'BAML': 'Schema-aligned parsing', 'LangChain': '手动', 'Marvin': '自动' }
+          { '问题': '定义模式', 'Instructor': 'Pydantic模型', 'Outlines': 'JSON Schema / GBNF', 'Pydantic AI': 'Pydantic模型', 'BAML': '.baml类文件', 'LangChain': 'Pydantic / JSON Schema', 'Marvin': 'Python类型提示' },
+          { '问题': 'API调用时强制执行', 'Instructor': '重试 + 验证', 'Outlines': 'Token级约束', 'Pydantic AI': '原生 / 工具 / 提示词', 'BAML': '生成的提示词 + 解析器', 'LangChain': '原生或工具调用', 'Marvin': 'Pydantic AI输出类型' },
+          { '问题': '验证响应', 'Instructor': '自动', 'Outlines': '生成时强制', 'Pydantic AI': '类型检查', 'BAML': 'Schema-aligned parsing', 'LangChain': '经Pydantic验证', 'Marvin': '自动' }
+        ]
+      },
+      nativeApis: {
+        id: 'native-structured-output',
+        title: '各家API的原生结构化输出',
+        content: '**OpenAI、Claude、Gemini和Grok可以在API请求中直接接收JSON Schema，OpenRouter、Ollama和vLLM也有各自的模式选项。** 如果只用一家服务商且只需要格式正确，可能不需要任何库。在验证、重试和切换服务商方面，库依然有用。',
+        columns: ['API', '调用方式', '需要核对的限制'],
+        rows: [
+          { 'API': '[OpenAI](https://developers.openai.com/api/docs/guides/structured-outputs)', '调用方式': 'text.format 的 json_schema，strict: true', '需要核对的限制': '仅支持部分JSON Schema；需检查拒答和截断' },
+          { 'API': '[Claude](https://platform.claude.com/docs/en/build-with-claude/structured-outputs)', '调用方式': 'output_config.format 或 strict 工具', '需要核对的限制': '不支持递归模式；首次使用较慢' },
+          { 'API': '[Gemini](https://aistudio.google.com/docs/structured-output)', '调用方式': 'response_format 加 JSON Schema', '需要核对的限制': '仅支持子集；长度限制不会强制执行' },
+          { 'API': '[Grok (xAI)](https://docs.grok.com/developers/model-capabilities/text/structured-outputs)', '调用方式': 'text.format 的 json_schema 或工具调用', '需要核对的限制': '支持JSON Schema的子集' },
+          { 'API': '[OpenRouter](https://openrouter.ai/docs/guides/features/structured-outputs)', '调用方式': 'response_format 加 require_parameters', '需要核对的限制': '支持情况取决于端点，而不只是模型' },
+          { 'API': '[Ollama](https://docs.ollama.com/capabilities/structured-outputs)', '调用方式': 'format 字段传入 JSON Schema', '需要核对的限制': '适用于本地模型；Ollama Cloud不支持' },
+          { 'API': '[vLLM](https://docs.vllm.ai/en/latest/features/structured_outputs.html)', '调用方式': '额外字段 structured_outputs', '需要核对的限制': '后端为xgrammar或guidance；guided_json已移除' }
         ]
       },
       instructor: {
         id: 'instructor',
         title: 'Instructor：Pydantic提取',
-        content: '**Instructor是一个被广泛使用的结构化输出库。它封装任何LLM API — OpenAI GPT-6.2 Astra、Claude Opus 5.5、Gemini 4 Argon、Ollama、vLLM — 并返回经验证的Pydantic模型而非原始文本。** Instructor在验证失败时会自动重试；重试次数用尽的情况仍需自行处理。',
+        content: '**Instructor是一个被广泛使用的结构化输出库。它封装任何LLM API — OpenAI GPT-6.3 Astra、Claude Opus 5.5、Gemini 4 Carbon、Ollama、vLLM — 并返回经验证的Pydantic模型而非原始文本。** Instructor在验证失败时会自动重试；重试次数用尽的情况仍需自行处理。',
         items: [
           '支持所有主流Provider（OpenAI、Anthropic、Google、Groq、Mistral）以及通过Ollama或vLLM运行的本地模型',
           'Pydantic v2模式：类型提示、验证规则、嵌入模式的docstring描述',
@@ -2450,7 +2718,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           '定价：免费（除LLM API调用外无额外费用）'
         ],
         codeLanguage: 'python',
-        codeBlock: 'import instructor\nfrom pydantic import BaseModel\nfrom openai import OpenAI\n\nclass User(BaseModel):\n    name: str\n    age: int\n\nclient = instructor.from_openai(OpenAI())\nuser = client.chat.completions.create(\n    model="gpt-5.6",\n    response_model=User,\n    messages=[{"role": "user", "content": "Extract: John is 25 years old"}]\n)\n# user.name == "John", user.age == 25'
+        codeBlock: 'import instructor\nfrom pydantic import BaseModel\n\nclass User(BaseModel):\n    name: str\n    age: int\n\nclient = instructor.from_provider("openai/gpt-6-luna")\nuser = client.chat.completions.create(\n    response_model=User,\n    reasoning_effort="none",\n    messages=[{"role": "user", "content": "Extract: John is 25 years old"}]\n)\n# user.name == "John", user.age == 25'
       },
       outlines: {
         id: 'outlines',
@@ -2458,7 +2726,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         content: '**Outlines通过约束解码在Token生成时强制执行模式合规性。不是生成Token后再验证，而是在每一步将有效Token限制为符合您模式的Token。** 这可消除大部分结构性解析失败，但取值仍需验证，截断或文法限制仍可能破坏输出——这也是它成为本地模型常见选择的原因。',
         items: [
           '本地后端：transformers、llama.cpp、MLX和任何Hugging Face模型',
-          '服务端后端：vLLM、Ollama和NVIDIA NIM',
+          '服务端后端：vLLM、Ollama和SGLang',
           '同样支持托管API（OpenAI、Gemini），同一份代码可在本地与云端之间迁移',
           '模式可用Pydantic模型、JSON Schema、正则表达式、字面量选项或上下文无关文法表达',
           '生成时结构合规性很强 — 取值仍需验证，并注意截断和文法限制',
@@ -2485,7 +2753,8 @@ export const article: Partial<Record<Language, PEArticle>> = {
         content: '**BAML走的是与Python库相反的路线：模式和提示词写在受版本管理的.baml文件里，由编译器为你的语言生成类型化客户端。** 它的模式对齐解析器会修复模型真正会犯的错误——JSON外围的Markdown代码块、多余的尾逗号、没有引号的键名、对象前面的推理文字——而不是直接报错并浪费一次重试。',
         items: [
           '模式与提示词共同存放在.baml文件中，像其他源码一样做版本管理和代码评审',
-          '原生为Python和TypeScript生成类型化客户端，并通过生成的OpenAPI客户端覆盖Go、Java、Ruby、PHP、Rust和C#',
+          '官方文档提供Python、TypeScript、Go、Ruby、Rust和Elixir的客户端配置；其他语言通过基于OpenAPI的REST API接入',
+          'BoundaryML现已公开测试BAML v1，它是一门独立的完整编程语言；本节介绍的是.baml提示词语言（v0）',
           'schema-aligned parsing（SAP）能从不完美的输出中还原出有效对象，而不是直接失败',
           '即使模型完全没有原生工具调用或JSON模式也能工作',
           '类型安全的流式输出 — 部分对象带类型抵达，可以边生成边渲染字段',
@@ -2521,14 +2790,14 @@ export const article: Partial<Record<Language, PEArticle>> = {
       promptquorum: {
         id: 'promptquorum',
         title: 'PromptQuorum：跨模型测试',
-        content: '**PromptQuorum是我们自己的产品，本身不是结构化输出库，而是用于验证跨模型结构化输出一致性的测试平台。** 同时对GPT-6.2 Astra、Claude Opus 5.5、Gemini 4 Argon和许多其他模型运行相同的Prompt。测量每个模型的模式合规性、延迟和成本。',
+        content: '**PromptQuorum是我们自己的产品，本身不是结构化输出库，而是用于跨模型比较回答的桌面应用。** 把一条写明模式的Prompt同时发给GPT-6.3 Astra、Claude Opus 5.5、Gemini 4 Carbon及其他模型，并排比较各自的回答。',
         items: [
-          '单次API调用中的多模型分发 — 对多个模型测试一个Prompt',
-          '结构化输出合规性指标 — 通过率、延迟、每个模型的成本',
-          '识别在您的模式上产生幻觉的模型 — 避免部署到不可靠的模型',
-          '共识模式 — 在独立模型运行之间找到一致性',
-          '与Instructor、Outlines、Pydantic AI、BAML、LangChain或原始LLM API配合使用',
-          '提供免费层，高容量测试提供企业定价'
+          '一条Prompt同时发给多个云端或本地模型',
+          '并排比较各回答的字段名、类型和取值',
+          '共识分析会标出回答之间的矛盾和疑似幻觉',
+          '使用自己的API密钥或本地LLM；发送到云服务商的Prompt由对方处理',
+          '模式验证仍在你的代码中完成，例如使用Instructor或Pydantic',
+          '支持macOS、Windows和Linux的桌面应用，公开测试期间免费'
         ]
       },
       comparison: {
@@ -2539,10 +2808,10 @@ export const article: Partial<Record<Language, PEArticle>> = {
           { '工具': '[Instructor](https://python.useinstructor.com)', '最佳用途': 'Python API + 重试', '模式格式': 'Pydantic模型', '语言': 'Python, TS, Ruby, Go, Elixir, Rust', '本地模型': '支持（Ollama、vLLM）', '许可证': 'MIT，免费', '学习曲线（编辑评估）': '低' },
           { '工具': '[Outlines](https://dottxt.ai)', '最佳用途': '本地模型部署', '模式格式': 'Pydantic、JSON Schema、正则、CFG', '语言': 'Python', '本地模型': '支持（原生）', '许可证': 'Apache 2.0，免费', '学习曲线（编辑评估）': '中' },
           { '工具': '[Pydantic AI](https://ai.pydantic.dev)', '最佳用途': '类型安全Agent', '模式格式': 'Pydantic模型', '语言': 'Python', '本地模型': '支持（Ollama）', '许可证': 'MIT，免费', '学习曲线（编辑评估）': '低' },
-          { '工具': '[BAML](https://boundaryml.com)', '最佳用途': '多语言团队、输出不稳定的模型', '模式格式': '.baml类文件', '语言': 'Python、TS，另有6种经OpenAPI', '本地模型': '支持（OpenAI兼容）', '许可证': 'Apache 2.0，可观测性付费', '学习曲线（编辑评估）': '中' },
-          { '工具': '[LangChain](https://langchain.com)', '最佳用途': '链 + Agent', '模式格式': '工具定义', '语言': 'Python、JS', '本地模型': '支持', '许可证': 'MIT，免费', '学习曲线（编辑评估）': '中' },
+          { '工具': '[BAML](https://boundaryml.com)', '最佳用途': '多语言团队、输出不稳定的模型', '模式格式': '.baml类文件', '语言': 'Python, TS, Go, Ruby, Rust + REST', '本地模型': '支持（OpenAI兼容）', '许可证': 'Apache 2.0，可观测性付费', '学习曲线（编辑评估）': '中' },
+          { '工具': '[LangChain](https://langchain.com)', '最佳用途': '链 + Agent', '模式格式': 'Pydantic / TypedDict / JSON Schema', '语言': 'Python、JS', '本地模型': '支持', '许可证': 'MIT，免费', '学习曲线（编辑评估）': '中' },
           { '工具': '[Marvin](https://github.com/PrefectHQ/marvin)', '最佳用途': '快速extract与classify', '模式格式': '类型提示', '语言': 'Python', '本地模型': '支持', '许可证': 'Apache 2.0，免费', '学习曲线（编辑评估）': '非常低' },
-          { '工具': '[PromptQuorum](https://www.promptquorum.com)（我们自己的产品）', '最佳用途': '多模型测试', '模式格式': 'API无关', '语言': 'API优先', '本地模型': '通过OpenAI代理', '许可证': '免费层 + 企业版', '学习曲线（编辑评估）': '低' }
+          { '工具': '[PromptQuorum](https://www.promptquorum.com)（我们自己的产品）', '最佳用途': '多模型测试', '模式格式': '任意（写在Prompt中）', '语言': '桌面应用', '本地模型': '支持', '许可证': '免费公开测试版', '学习曲线（编辑评估）': '低' }
         ]
       },
       decision: {
@@ -2566,7 +2835,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           '**定义输出模式** — 创建描述LLM应返回的字段、类型和约束的Pydantic模型（Python）、.baml类（BAML）、TypeScript接口或JSON Schema。',
           '**选择库** — Python API选Instructor，本地模型选Outlines，Agent选Pydantic AI，多语言团队选BAML，已在使用则选LangChain，想一行提取选Marvin。',
           '**安装并封装LLM调用** — `pip install instructor`（Python），然后将模式传递给API调用。Instructor处理验证和重试。',
-          '**使用PromptQuorum（我们自己的产品）测试** — 部署到PromptQuorum，对GPT、Claude和Gemini运行您的Prompt。测量每个模型的模式合规性。',
+          '**用PromptQuorum（我们自己的产品）比较模型** — 让GPT、Claude和Gemini并排运行你的Prompt，再用你的模式验证每个回答。',
           '**根据失败改进模式** — 如果模型未通过验证，在Prompt中添加示例或调整模式约束。迭代直到所有模型通过。'
         ]
       },
@@ -2576,23 +2845,23 @@ export const article: Partial<Record<Language, PEArticle>> = {
         mistakes: [
           {
             mistake: '把任何JSON模式都当成模式保证',
-            problem: '普通JSON模式（response_format json_object、Anthropic JSON控制）只保证回复是合法JSON，不保证它符合你的字段和类型。严格模式模式更进一步，能保证形状，但两者都不保证取值正确：一个格式完好的对象里，价格可能是编造的，日期可能是幻觉。',
-            fix: '无论如何都要在上面叠加验证：Instructor、Outlines、Pydantic AI或BAML。业务规则应写在Pydantic验证器里，而不是只靠模式。使用PromptQuorum（我们自己的产品）逐模型测试合规失败情况。'
+            problem: '普通JSON模式（response_format json_object）只保证回复是合法JSON，不保证它符合你的字段和类型。严格的模式约束更进一步，能保证形状，但两者都不保证取值正确：一个格式完好的对象里，价格可能是编造的，日期可能是幻觉。',
+            fix: '无论如何都要在上面叠加验证：Instructor、Outlines、Pydantic AI或BAML。业务规则应写在Pydantic验证器里，而不是只靠模式。可用PromptQuorum（我们自己的产品）比较各模型的回答，找出不按格式输出的模型。'
           },
           {
             mistake: '设计过于严格的模式',
             problem: '过度约束的模式（小枚举列表、非常具体的正则表达式模式）导致LLM频繁验证失败。高重试次数浪费Token和金钱。',
-            fix: '使用PromptQuorum（我们自己的产品）测试跨模型的模式严格性。放宽约束，直到达到您的目标合规率。尽可能使用可选字段而不是必填字段。'
+            fix: '在每个目标模型上运行你的模式，统计验证失败次数。放宽约束直到失败率可以接受，尽量使用可选字段。PromptQuorum（我们自己的产品）有助于并排比较回答。'
           },
           {
             mistake: '不测试本地和API模型之间的差异',
-            problem: 'llama.cpp上的Outlines与GPT-6.2 Astra上的Instructor行为不同。模式合规率因模型而异。只为前沿API模型构建，然后部署到小型本地模型，会导致生产失败。',
+            problem: 'llama.cpp上的Outlines与GPT-6.3 Astra上的Instructor行为不同。模式合规率因模型而异。只为前沿API模型构建，然后部署到小型本地模型，会导致生产失败。',
             fix: '尽早测试所有预期的模型后端。使用PromptQuorum（我们自己的产品）在本地（vLLM、Ollama）和托管（OpenAI、Anthropic、Google）模型上运行相同的Prompt。'
           },
           {
             mistake: '忽略对延迟和Token成本的影响',
             problem: '带重试的结构化输出消耗更多Token。Instructor在失败时重试。Outlines的约束解码相比自由生成会增加每Token开销。没有测量每个模型的成本。',
-            fix: '使用PromptQuorum（我们自己的产品）成本追踪。比较模型间的延迟。对于预算敏感的工作流，优先使用Outlines或BAML（没有重试循环）。在灵活模式下追求精度时，接受Instructor的重试成本。'
+            fix: '在自己的日志中按模型统计重试次数和Token，并用自己的Prompt比较延迟。预算敏感的工作流优先使用Outlines或BAML（没有重试循环）；在灵活模式下追求精度时，接受Instructor的重试成本。'
           },
           {
             mistake: '混用验证方法（缺乏一致性）',
@@ -2637,11 +2906,11 @@ export const article: Partial<Record<Language, PEArticle>> = {
         faqs: [
           {
             q: 'LLM中的结构化输出是什么？',
-            a: '结构化输出将LLM响应限制为特定模式——JSON格式、定义的字段、类型约束。不是自由文本，而是返回代码可以直接解析和验证的数据，无需错误处理。'
+            a: '结构化输出把LLM的回复限制在特定模式中，即字段和类型都已定义的JSON格式。你得到的不是自由文本，而是代码可以解析并按模式校验的数据。拒答、回复被截断和取值错误仍需要做错误处理。'
           },
           {
             q: 'Python开发者最好的工具是什么？',
-            a: 'Instructor是一个被广泛使用的Python选项。它使用Pydantic模型定义模式，自动处理重试和验证，支持所有主流LLM API以及通过Ollama或vLLM运行的本地模型。如果还需要类型安全的多轮Agent对话，Pydantic AI更合适；如果只需要一行的extract或classify调用，Marvin最快。'
+            a: 'Instructor是一个被广泛使用的Python选项。它使用Pydantic模型定义模式，自动处理重试和验证，支持所有主流LLM API以及通过Ollama或vLLM运行的本地模型。如果还需要类型安全的多轮Agent对话，Pydantic AI更合适；如果只需要一行的extract或classify调用，Marvin代码最少。'
           },
           {
             q: '可以与Llama等本地模型一起使用吗？',
@@ -2657,7 +2926,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           },
           {
             q: '如何测试结构化输出的可靠性？',
-            a: '使用PromptQuorum（我们自己的产品）在多个模型上运行相同的Prompt并测量模式合规性。GPT-6.2 Astra、Claude Opus 5.5、Gemini 4 Argon等模型的可靠性各不相同，小型本地模型差异更大。在部署到生产前进行测试，并在本地用Instructor或Pydantic做验证。'
+            a: '在计划使用的每个模型上多次运行同一Prompt，用Pydantic或Instructor验证每个回答并统计失败次数。PromptQuorum（我们自己的产品）可以并排显示GPT-6.3 Astra、Claude Opus 5.5、Gemini 4 Carbon和本地模型的回答。上线前务必测试。'
           },
           {
             q: '"约束解码"是什么意思？',
@@ -2669,7 +2938,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           },
           {
             q: '可以不用任何库使用结构化输出吗？',
-            a: '从技术上可以——您可以提示模型返回JSON并自己解析。但模型仍会产出格式错误的内容导致解析失败，而且没有任何机制强制你的字段名和类型。这7个工具分别通过重试验证（Instructor、Marvin）、解码时强制（Outlines）、解析时修复（BAML）或封装Provider API（LangChain、Pydantic AI）来解决。'
+            a: '从技术上可以——您可以提示模型返回JSON并自己解析。但模型仍会产出格式错误的内容导致解析失败，而且没有任何机制强制你的字段名和类型。本页的6个库分别通过重试验证（Instructor、Marvin）、解码时强制（Outlines）、解析时修复（BAML）或封装Provider API（LangChain、Pydantic AI）来解决。'
           },
           {
             q: '哪个工具的文档最好？',
@@ -2686,6 +2955,22 @@ export const article: Partial<Record<Language, PEArticle>> = {
           {
             q: '企业级结构化输出合规架构的最佳实践是什么？',
             a: '可考虑使用已通过等保测评的私有化部署环境（请向云服务商核实其当前认证状态）运行Outlines和本地模型。配合PromptQuorum（我们自己的产品）进行多模型一致性测试，选出最适合业务场景的模型后再推向生产。建立模式验证日志有助于满足审计要求（不构成法律建议）。'
+          },
+          {
+            q: '哪些API支持跨模型的结构化JSON输出？',
+            a: 'OpenAI、Anthropic Claude、Google Gemini和xAI Grok都能在自家API中接收JSON Schema。如果想通过一个端点使用多种模型，OpenRouter会转发模式，但各端点支持程度不同，应设置require_parameters。LiteLLM这类代理，或Instructor、LangChain、BAML等库，可以让你在切换服务商时保持同一套模式。对于Agent的工具调用，严格的工具定义会约束参数。'
+          },
+          {
+            q: '哪个API的JSON模式最快？',
+            a: 'PromptQuorum没有做过测试，我们也不知道有能下定论的中立基准。速度取决于模型、输出长度、服务商负载和模式大小。新模式的首次请求可能较慢：OpenAI需要处理模式，Claude需要编译语法并缓存。请用自己的模式和Prompt实测。'
+          },
+          {
+            q: '如何从文档或网页中提取结构化JSON？',
+            a: '分两步。先把文件或网页转成干净文本，例如使用Docling（MIT许可证，支持PDF和办公文档）。再通过Instructor、BAML或服务商API按模式提取字段。模式只检查格式，不保证内容正确，因此要对照原文核验取值。PromptQuorum没有测试过文档提取的准确率。'
+          },
+          {
+            q: '在TypeScript中做结构化输出用什么？',
+            a: 'Vercel AI SDK通过generateText和Output.object返回带类型的对象，支持Zod、Valibot或JSON Schema。Instructor也有TypeScript版本，BAML则能从供其他语言共用的同一个.baml文件生成TypeScript客户端。'
           }
         ]
       },
@@ -2698,7 +2983,16 @@ export const article: Partial<Record<Language, PEArticle>> = {
           '[Pydantic AI文档](https://pydantic.dev/docs/ai/overview/) — 带结构化输出的类型安全Agent框架',
           '[LangChain结构化输出指南](https://docs.langchain.com/oss/python/langchain/structured-output) — LangChain统一结构化输出API',
           '[BAML文档](https://docs.boundaryml.com/home) — 模式优先的提示词语言与schema-aligned parsing',
-          '[Marvin GitHub仓库](https://github.com/PrefectHQ/marvin) — 构建在Pydantic AI之上的任务式提取库'
+          '[Marvin GitHub仓库](https://github.com/PrefectHQ/marvin) — 构建在Pydantic AI之上的任务式提取库',
+          '[OpenAI Structured Outputs](https://developers.openai.com/api/docs/guides/structured-outputs)',
+          '[Claude Structured Outputs](https://platform.claude.com/docs/en/build-with-claude/structured-outputs)',
+          '[Gemini Structured Output](https://aistudio.google.com/docs/structured-output)',
+          '[xAI Grok Structured Outputs](https://docs.grok.com/developers/model-capabilities/text/structured-outputs)',
+          '[OpenRouter Structured Outputs](https://openrouter.ai/docs/guides/features/structured-outputs)',
+          '[Ollama Structured Outputs](https://docs.ollama.com/capabilities/structured-outputs)',
+          '[vLLM Structured Outputs](https://docs.vllm.ai/en/latest/features/structured_outputs.html)',
+          '[AI SDK](https://ai-sdk.dev/docs/ai-sdk-core/generating-structured-data)',
+          '[Docling](https://github.com/docling-project/docling)'
         ]
       }
     }
@@ -2717,19 +3011,20 @@ export const article: Partial<Record<Language, PEArticle>> = {
     twitterDescription: '⁨Instructor⁩ مقابل ⁨Outlines⁩ مقابل ⁨Pydantic AI⁩ مقابل ⁨BAML⁩ مقابل ⁨LangChain⁩ مقابل ⁨Marvin⁩ — أي أداة ⁨structured output⁩ تناسب بنيتك؟ مقارنة جانبية (⁨2026⁩).',
     intro: '**سبع أدوات شائعة الاستخدام أو جديرة بالمعرفة في مجال structured output في 2026: Instructor لاستخراج Pydantic، و Outlines للـ constrained decoding، و Pydantic AI للوكلاء الآمنة من حيث الأنواع، و BAML لملفات prompt تبدأ من المخطط، و LangChain لـ APIs الموحدة، و Marvin للاستخراج المبني على المهام، و PromptQuorum (منتجنا الخاص) لاختبار التوافق عبر النماذج. كل أداة تحل عائقاً مختلفاً في سير العمل.**',
     publishDate: '2026-04-30',
-    dateModified: '2026-11-09',
-    lastFactChecked: '2026-08-31 — تمت إعادة التحقق من إصدارات المكتبات والتراخيص وواجهات API وروابط الوثائق مقابل المستودعات الرسمية و PyPI ووثائق المزودين',
-    readTime: '12 دقيقة للقراءة',
+    dateModified: '2026-12-13',
+    lastFactChecked: '2026-12-13 — تم التحقق من إصدارات المكتبات وتراخيصها وواجهات API وأسماء النماذج وروابط التوثيق من المستودعات الرسمية و PyPI ووثائق المزودين',
+    readTime: '15 دقيقة للقراءة',
     educationalLevel: 'Advanced',
     primaryTerm: 'أدوات structured output لنماذج اللغة الكبيرة',
     aboutTopics: ['أدوات structured output', 'مكتبات التحقق من LLM', 'تطبيق المخطط'],
     audience: 'المطورون الذين يبنون تطبيقات LLM في بيئة الإنتاج مع متطلبات structured output',
     freshness_tier: 'semi_annual',
-    next_refresh_due: '2027-03-01',
-    last_full_refresh: '2026-08-31',
-    current_models_mentioned: ['GPT-6.2 Astra', 'Claude Opus 5.5', 'Gemini 4 Argon'],
+    next_refresh_due: '2027-06-01',
+    last_full_refresh: '2026-12-13',
+    current_models_mentioned: ['GPT-6.3 Astra', 'Claude Opus 5.5', 'Gemini 4 Carbon'],
     toc: [
       { label: 'المشكلة التي تحلها كل أداة', anchor: '#which-problem-each-tool-solves' },
+      { label: 'واجهات المزودين الأصلية', anchor: '#native-structured-output' },
       { label: 'Instructor: استخراج Pydantic', anchor: '#instructor' },
       { label: 'Outlines: Constrained Decoding', anchor: '#outlines' },
       { label: 'Pydantic AI: وكلاء آمنة من حيث الأنواع', anchor: '#pydantic-ai' },
@@ -2761,7 +3056,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       author: { '@type': 'Organization', 'name': 'PromptQuorum' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       datePublished: '2026-04-30',
-      dateModified: '2026-11-09',
+      dateModified: '2026-12-13',
       url: 'https://www.promptquorum.com/ar/prompt-engineering/best-tools-structured-output-json',
       inLanguage: 'ar',
       proficiencyLevel: 'Advanced',
@@ -2794,7 +3089,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         { '@type': 'ListItem', position: 4, name: 'BAML', description: 'لغة prompt تبدأ من المخطط، تترجم عملاء بأنواع محددة وتُصلح المخرجات المشوهة عبر schema-aligned parsing.' },
         { '@type': 'ListItem', position: 5, name: 'LangChain', description: 'طبقة API موحدة لـ structured output عبر OpenAI و Anthropic و Google والنماذج المحلية.' },
         { '@type': 'ListItem', position: 6, name: 'Marvin', description: 'مكتبة قائمة على المهام مبنية على Pydantic AI، توفر extract و cast و classify و generate.' },
-        { '@type': 'ListItem', position: 7, name: 'PromptQuorum (منتجنا الخاص)', description: 'منصة اختبار متعددة النماذج للتحقق من اتساق structured output عبر GPT و Claude و Gemini.' }
+        { '@type': 'ListItem', position: 7, name: 'PromptQuorum (منتجنا الخاص)', description: 'تطبيق سطح مكتب لمقارنة إجابات GPT و Claude و Gemini جنباً إلى جنب.' }
       ]
     },
     sections: {
@@ -2804,7 +3099,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           {
             type: 'tip',
             label: 'TL;DR',
-            text: 'استخدم Instructor للاستخراج بـ Python مع إعادة المحاولات. استخدم Outlines للتوليد المقيّد بالمخطط في النماذج المحلية. استخدم Pydantic AI للوكلاء متعددة الأدوار الآمنة من حيث الأنواع. استخدم BAML عندما تحتاج خدمات Python و TypeScript و Go إلى مشاركة مخطط واحد. استخدم LangChain إن كنت تعمل بالفعل في هذا النظام البيئي. استخدم Marvin لنداءات extract و classify من سطر واحد. استخدم PromptQuorum (منتجنا الخاص) لاختبار اتساق structured output عبر جميع النماذج قبل الإنتاج.'
+            text: 'استخدم Instructor للاستخراج بـ Python مع إعادة المحاولات. استخدم Outlines للتوليد المقيّد بالمخطط في النماذج المحلية. استخدم Pydantic AI للوكلاء متعددة الأدوار الآمنة من حيث الأنواع. استخدم BAML عندما تحتاج خدمات Python و TypeScript و Go إلى مشاركة مخطط واحد. استخدم LangChain إن كنت تعمل بالفعل في هذا النظام البيئي. استخدم Marvin لنداءات extract و classify من سطر واحد. استخدم PromptQuorum (منتجنا الخاص) لاختبار اتساق structured output عبر عدة نماذج قبل الإنتاج.'
           }
         ],
         items: [
@@ -2814,7 +3109,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           '**BAML** يضع المخطط والـ prompt في ملف .baml خاضع لإدارة الإصدارات ويولّد عملاء بأنواع محددة — عقد واحد للفرق متعددة اللغات',
           '**with_structured_output() في LangChain** يوحد structured output عبر APIs لـ OpenAI و Anthropic و Google',
           '**Marvin 3.x** يستند إلى Pydantic AI ويختصر الاستخراج إلى نداء extract أو classify واحد',
-          '**PromptQuorum** (منتجنا الخاص) يختبر اتساق structured output عبر جميع النماذج قبل النشر في الإنتاج'
+          '**PromptQuorum** (منتجنا الخاص) يختبر اتساق structured output عبر عدة نماذج قبل النشر في الإنتاج'
         ]
       },
       whichProblem: {
@@ -2824,18 +3119,33 @@ export const article: Partial<Record<Language, PEArticle>> = {
           { type: 'in-one-sentence', text: 'تحل أدوات المخرجات المهيكلة ثلاث مشكلات مختلفة — فرض المخطط أثناء التوليد، والتحقق من النتيجة بعده، وإصلاح المخرجات المشوّهة — ولا تحتاج معظم الأنظمة سوى الاثنتين الأوليين.' },
           { type: 'in-plain-terms', text: 'لا تختر بناءً على قائمة الميزات، بل اسأل عن العطل الذي تواجهه فعلاً: هل يتجاهل النموذج صيغتك، أم يلتزم بها لكن القيم خاطئة، أم يعيد JSON لا يمكن تحليله أصلاً؟ لكل حالة علاج مختلف.' },
         ],
-        content: '**يتطلب structured output حل ثلاث مشكلات مترابطة: تعريف المخطط، والامتثال عبر API، والتحقق.** تعالج الأدوات المختلفة هذه المشكلات بطرق مختلفة. يتعامل Instructor مع الثلاثة في Python مع إعادة المحاولات. يقلل Outlines الحاجة إلى خطوة تحقق منفصلة عبر constrained decoding. يضيف Pydantic AI سلامة الأنواع للوكلاء. ينقل BAML المخطط إلى ملف مُترجَم ويُصلح المخرجات غير المكتملة. يغلف LangChain APIs المزودين. يُعطي Marvin الأولوية لسرعة المطور. يتحقق PromptQuorum (منتجنا الخاص) من الاتساق عبر جميع النماذج.',
+        content: '**يتطلب structured output حل ثلاث مشكلات مترابطة: تعريف المخطط، والامتثال عبر API، والتحقق.** تعالج الأدوات المختلفة هذه المشكلات بطرق مختلفة. يتعامل Instructor مع الثلاثة في Python مع إعادة المحاولات. يقلل Outlines الحاجة إلى خطوة تحقق منفصلة عبر constrained decoding. يضيف Pydantic AI سلامة الأنواع للوكلاء. ينقل BAML المخطط إلى ملف مُترجَم ويُصلح المخرجات غير المكتملة. يغلف LangChain APIs المزودين. يُعطي Marvin الأولوية لسرعة المطور. يقارن PromptQuorum (منتجنا الخاص) الإجابات بين النماذج.',
         columns: ['المشكلة', 'Instructor', 'Outlines', 'Pydantic AI', 'BAML', 'LangChain', 'Marvin'],
         rows: [
-          { 'المشكلة': 'تعريف المخطط', 'Instructor': 'نماذج Pydantic', 'Outlines': 'JSON Schema / GBNF', 'Pydantic AI': 'نماذج Pydantic', 'BAML': 'ملفات صنف .baml', 'LangChain': 'تعريفات الأدوات', 'Marvin': 'تلميحات أنواع Python' },
-          { 'المشكلة': 'الإلزام في نداء API', 'Instructor': 'إعادة محاولة + تحقق', 'Outlines': 'تقييد على مستوى الرمز', 'Pydantic AI': 'أصلي / أدوات / prompt', 'BAML': 'prompt مولَّد + محلل', 'LangChain': 'وضع JSON للمزود', 'Marvin': 'أنواع مخرجات Pydantic AI' },
-          { 'المشكلة': 'التحقق من الاستجابة', 'Instructor': 'تلقائي', 'Outlines': 'مفروض عند التوليد', 'Pydantic AI': 'محقق من الأنواع', 'BAML': 'Schema-aligned parsing', 'LangChain': 'يدوي', 'Marvin': 'تلقائي' }
+          { 'المشكلة': 'تعريف المخطط', 'Instructor': 'نماذج Pydantic', 'Outlines': 'JSON Schema / GBNF', 'Pydantic AI': 'نماذج Pydantic', 'BAML': 'ملفات صنف .baml', 'LangChain': 'Pydantic / JSON Schema', 'Marvin': 'تلميحات أنواع Python' },
+          { 'المشكلة': 'الإلزام في نداء API', 'Instructor': 'إعادة محاولة + تحقق', 'Outlines': 'تقييد على مستوى الرمز', 'Pydantic AI': 'أصلي / أدوات / prompt', 'BAML': 'prompt مولَّد + محلل', 'LangChain': 'أصلي أو استدعاء أداة', 'Marvin': 'أنواع مخرجات Pydantic AI' },
+          { 'المشكلة': 'التحقق من الاستجابة', 'Instructor': 'تلقائي', 'Outlines': 'مفروض عند التوليد', 'Pydantic AI': 'محقق من الأنواع', 'BAML': 'Schema-aligned parsing', 'LangChain': 'تحقق عبر Pydantic', 'Marvin': 'تلقائي' }
+        ]
+      },
+      nativeApis: {
+        id: 'native-structured-output',
+        title: 'المخرجات المنظمة الأصلية في واجهات المزودين',
+        content: '**تقبل OpenAI و Claude و Gemini و Grok مخطط JSON Schema مباشرة في طلب API، وتوفر OpenRouter و Ollama و vLLM خيارات مخطط خاصة بها.** إذا كنت تستخدم مزوداً واحداً ولا تحتاج إلا إلى الشكل الصحيح، فقد لا تحتاج إلى مكتبة. وتبقى المكتبات مفيدة في التحقق وإعادة المحاولة وتبديل المزود.',
+        columns: ['API', 'طريقة الطلب', 'قيد يجب فحصه'],
+        rows: [
+          { 'API': '[OpenAI](https://developers.openai.com/api/docs/guides/structured-outputs)', 'طريقة الطلب': 'text.format بنوع json_schema و strict: true', 'قيد يجب فحصه': 'جزء من JSON Schema؛ افحص الرفض والردود المقطوعة' },
+          { 'API': '[Claude](https://platform.claude.com/docs/en/build-with-claude/structured-outputs)', 'طريقة الطلب': 'output_config.format أو أدوات strict', 'قيد يجب فحصه': 'لا مخططات متكررة ذاتياً؛ الاستخدام الأول أبطأ' },
+          { 'API': '[Gemini](https://aistudio.google.com/docs/structured-output)', 'طريقة الطلب': 'response_format مع JSON Schema', 'قيد يجب فحصه': 'مجموعة جزئية؛ قيود الطول غير مفروضة' },
+          { 'API': '[Grok (xAI)](https://docs.grok.com/developers/model-capabilities/text/structured-outputs)', 'طريقة الطلب': 'text.format بنوع json_schema أو الأدوات', 'قيد يجب فحصه': 'مجموعة جزئية مدعومة من JSON Schema' },
+          { 'API': '[OpenRouter](https://openrouter.ai/docs/guides/features/structured-outputs)', 'طريقة الطلب': 'response_format مع require_parameters', 'قيد يجب فحصه': 'الدعم يعتمد على نقطة الوصول لا النموذج وحده' },
+          { 'API': '[Ollama](https://docs.ollama.com/capabilities/structured-outputs)', 'طريقة الطلب': 'الحقل format مع JSON Schema', 'قيد يجب فحصه': 'للنماذج المحلية؛ Ollama Cloud لا يدعمه' },
+          { 'API': '[vLLM](https://docs.vllm.ai/en/latest/features/structured_outputs.html)', 'طريقة الطلب': 'الحقل الإضافي structured_outputs', 'قيد يجب فحصه': 'الخلفيتان xgrammar أو guidance؛ أزيل guided_json' }
         ]
       },
       instructor: {
         id: 'instructor',
         title: 'Instructor: استخراج Pydantic',
-        content: '**Instructor مكتبة واسعة الاستخدام لـ structured output. تغلف أي API للـ LLM — OpenAI GPT-6.2 Astra, Claude Opus 5.5, Gemini 4 Argon, Ollama, vLLM — وتُعيد نماذج Pydantic محققة بدلاً من نص خام.** يعيد Instructor المحاولة تلقائياً عند فشل التحقق؛ ولا تزال بحاجة إلى معالجة حالة استنفاد المحاولات.',
+        content: '**Instructor مكتبة واسعة الاستخدام لـ structured output. تغلف أي API للـ LLM — OpenAI GPT-6.3 Astra, Claude Opus 5.5, Gemini 4 Carbon, Ollama, vLLM — وتُعيد نماذج Pydantic محققة بدلاً من نص خام.** يعيد Instructor المحاولة تلقائياً عند فشل التحقق؛ ولا تزال بحاجة إلى معالجة حالة استنفاد المحاولات.',
         items: [
           'يعمل مع كل المزودين الكبار (OpenAI, Anthropic, Google, Groq, Mistral) والنماذج المحلية عبر Ollama أو vLLM',
           'مخططات Pydantic v2: تلميحات الأنواع وقواعد التحقق وأوصاف docstring مدمجة في المخطط',
@@ -2845,7 +3155,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           'السعر: مجاني (لا تكلفة إضافية بخلاف نداءات API لـ LLM)'
         ],
         codeLanguage: 'python',
-        codeBlock: 'import instructor\nfrom pydantic import BaseModel\nfrom openai import OpenAI\n\nclass User(BaseModel):\n    name: str\n    age: int\n\nclient = instructor.from_openai(OpenAI())\nuser = client.chat.completions.create(\n    model="gpt-5.6",\n    response_model=User,\n    messages=[{"role": "user", "content": "Extract: John is 25 years old"}]\n)\n# user.name == "John", user.age == 25'
+        codeBlock: 'import instructor\nfrom pydantic import BaseModel\n\nclass User(BaseModel):\n    name: str\n    age: int\n\nclient = instructor.from_provider("openai/gpt-6-luna")\nuser = client.chat.completions.create(\n    response_model=User,\n    reasoning_effort="none",\n    messages=[{"role": "user", "content": "Extract: John is 25 years old"}]\n)\n# user.name == "John", user.age == 25'
       },
       outlines: {
         id: 'outlines',
@@ -2853,7 +3163,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         content: '**يفرض Outlines الامتثال للمخطط عند توليد الرمز المميز عبر constrained decoding. بدلاً من توليد الرموز ثم التحقق منها، يقيّد Outlines الرموز الصالحة في كل خطوة لتطابق مخططك.** هذا يزيل معظم إخفاقات التحليل البنيوي، مع بقاء حاجة القيم إلى التحقق، وقد يُفسد الاقتطاع أو حدود القواعد النحوية المخرجات. ولهذا هو خيار شائع للنماذج المحلية.',
         items: [
           'واجهات محلية: transformers و llama.cpp و MLX وأي نموذج من Hugging Face',
-          'واجهات خادم: vLLM و Ollama و NVIDIA NIM',
+          'واجهات خادم: vLLM و Ollama و SGLang',
           'APIs المستضافة مدعومة أيضاً (OpenAI, Gemini)، فينتقل الكود نفسه بين المحلي والسحابة',
           'المخططات كنماذج Pydantic أو JSON Schema أو أنماط regex أو خيارات حرفية أو قواعد نحوية غير مقيدة بالسياق',
           'امتثال بنيوي قوي عند التوليد — يبقى التحقق من القيم لازماً، وانتبه إلى الاقتطاع وحدود القواعد النحوية',
@@ -2880,7 +3190,8 @@ export const article: Partial<Record<Language, PEArticle>> = {
         content: '**يسلك BAML مساراً معاكساً لمكتبات Python: يعيش المخطط والـ prompt في ملف .baml خاضع لإدارة الإصدارات، ويولّد المترجم عميلاً بأنواع محددة للغتك.** ويُصلح محلله المتوائم مع المخطط الأخطاء التي ترتكبها النماذج فعلاً — أسوار markdown حول JSON، والفواصل الزائدة، والمفاتيح دون علامات اقتباس، ونص الاستدلال قبل الكائن — بدل أن يرمي خطأ ويحرق محاولة إضافية.',
         items: [
           'المخطط والـ prompt معاً في ملفات .baml، تخضع لإدارة الإصدارات والمراجعة كأي كود مصدري آخر',
-          'يولّد عملاء بأنواع محددة أصلياً لـ Python و TypeScript، إضافة إلى Go و Java و Ruby و PHP و Rust و C# عبر عملاء OpenAPI مولَّدين',
+          'إعداد العملاء موثق لـ Python و TypeScript و Go و Ruby و Rust و Elixir، وبقية اللغات عبر واجهة REST مبنية على OpenAPI',
+          'تقدم BoundaryML الآن BAML v1، وهي لغة برمجة كاملة منفصلة، كنسخة تجريبية عامة؛ ويصف هذا القسم لغة prompt بصيغة .baml (الإصدار v0)',
           'يستعيد schema-aligned parsing (SAP) كائنات صالحة من مخرجات غير مكتملة بدل الفشل',
           'يعمل مع النماذج التي لا تملك أي tool-use أو وضع JSON أصلي',
           'بث آمن من حيث الأنواع — تصل الكائنات الجزئية بأنواعها، فيمكنك عرض الحقول أثناء توليدها',
@@ -2916,14 +3227,14 @@ export const article: Partial<Record<Language, PEArticle>> = {
       promptquorum: {
         id: 'promptquorum',
         title: 'PromptQuorum: اختبار متعدد النماذج',
-        content: '**PromptQuorum منتج خاص بنا وليست مكتبة structured output بذاتها، بل منصة اختبار للتحقق من اتساق structured output عبر النماذج.** تشغّل نفس الـ prompt في وقت واحد مقابل GPT-6.2 Astra و Claude Opus 5.5 و Gemini 4 Argon ونماذج أخرى عديدة. تقيس الامتثال للمخطط والكمون والتكلفة لكل نموذج.',
+        content: '**PromptQuorum منتج خاص بنا وليست مكتبة structured output بذاتها، بل تطبيق سطح مكتب لمقارنة الإجابات بين النماذج.** أرسل prompt واحدة تذكر مخططك إلى GPT-6.3 Astra و Claude Opus 5.5 و Gemini 4 Carbon ونماذج أخرى دفعة واحدة، ثم قارن الإجابات جنباً إلى جنب.',
         items: [
-          'إرسال متعدد النماذج في نداء API واحد — اختبر prompt مقابل نماذج عديدة',
-          'مقاييس امتثال structured output — معدل النجاح والكمون والتكلفة لكل نموذج',
-          'تحديد النماذج التي تُهلوس بمخططك — تجنب النشر على نماذج غير موثوقة',
-          'وضع الإجماع — إيجاد الاتفاق عبر تشغيلات نماذج مستقلة',
-          'يعمل مع Instructor و Outlines و Pydantic AI و BAML و LangChain أو APIs LLM الخام',
-          'طبقة مجانية متاحة، أسعار enterprise لاختبار الحجم الكبير'
+          'ترسل prompt واحدة إلى عدة نماذج سحابية أو محلية في الوقت نفسه',
+          'قارن أسماء الحقول والأنواع والقيم في الإجابات جنباً إلى جنب',
+          'يشير تحليل الإجماع إلى التناقضات والهلوسات المحتملة بين الإجابات',
+          'استخدم مفاتيح API الخاصة بك أو LLM محلياً؛ ويعالج مزودو السحابة الطلبات المرسلة إليهم',
+          'يبقى التحقق من المخطط في شيفرتك، مثلاً باستخدام Instructor أو Pydantic',
+          'تطبيق سطح مكتب لأنظمة macOS و Windows و Linux، مجاني خلال النسخة التجريبية العامة'
         ]
       },
       comparison: {
@@ -2934,10 +3245,10 @@ export const article: Partial<Record<Language, PEArticle>> = {
           { 'الأداة': '[Instructor](https://python.useinstructor.com)', 'الأنسب لـ': 'APIs Python + إعادة المحاولات', 'صيغة المخطط': 'نماذج Pydantic', 'اللغة': 'Python, TS, Ruby, Go, Elixir, Rust', 'النماذج المحلية': 'نعم (Ollama, vLLM)', 'الترخيص': 'MIT، مجاني', 'منحنى التعلم (تقييم تحريري)': 'منخفض' },
           { 'الأداة': '[Outlines](https://dottxt.ai)', 'الأنسب لـ': 'نشر النماذج المحلية', 'صيغة المخطط': 'Pydantic, JSON Schema, regex, CFG', 'اللغة': 'Python', 'النماذج المحلية': 'نعم (أصلي)', 'الترخيص': 'Apache 2.0، مجاني', 'منحنى التعلم (تقييم تحريري)': 'متوسط' },
           { 'الأداة': '[Pydantic AI](https://ai.pydantic.dev)', 'الأنسب لـ': 'وكلاء آمنة من حيث الأنواع', 'صيغة المخطط': 'نماذج Pydantic', 'اللغة': 'Python', 'النماذج المحلية': 'نعم (Ollama)', 'الترخيص': 'MIT، مجاني', 'منحنى التعلم (تقييم تحريري)': 'منخفض' },
-          { 'الأداة': '[BAML](https://boundaryml.com)', 'الأنسب لـ': 'الفرق متعددة اللغات والنماذج غير المستقرة', 'صيغة المخطط': 'ملفات صنف .baml', 'اللغة': 'Python, TS + 6 عبر OpenAPI', 'النماذج المحلية': 'نعم (متوافق مع OpenAI)', 'الترخيص': 'Apache 2.0، المراقبة مدفوعة', 'منحنى التعلم (تقييم تحريري)': 'متوسط' },
-          { 'الأداة': '[LangChain](https://langchain.com)', 'الأنسب لـ': 'Chains + وكلاء', 'صيغة المخطط': 'تعريفات الأدوات', 'اللغة': 'Python, JS', 'النماذج المحلية': 'نعم', 'الترخيص': 'MIT، مجاني', 'منحنى التعلم (تقييم تحريري)': 'متوسط' },
+          { 'الأداة': '[BAML](https://boundaryml.com)', 'الأنسب لـ': 'الفرق متعددة اللغات والنماذج غير المستقرة', 'صيغة المخطط': 'ملفات صنف .baml', 'اللغة': 'Python, TS, Go, Ruby, Rust + REST', 'النماذج المحلية': 'نعم (متوافق مع OpenAI)', 'الترخيص': 'Apache 2.0، المراقبة مدفوعة', 'منحنى التعلم (تقييم تحريري)': 'متوسط' },
+          { 'الأداة': '[LangChain](https://langchain.com)', 'الأنسب لـ': 'Chains + وكلاء', 'صيغة المخطط': 'Pydantic / TypedDict / JSON Schema', 'اللغة': 'Python, JS', 'النماذج المحلية': 'نعم', 'الترخيص': 'MIT، مجاني', 'منحنى التعلم (تقييم تحريري)': 'متوسط' },
           { 'الأداة': '[Marvin](https://github.com/PrefectHQ/marvin)', 'الأنسب لـ': 'extract و classify سريعان', 'صيغة المخطط': 'تلميحات الأنواع', 'اللغة': 'Python', 'النماذج المحلية': 'نعم', 'الترخيص': 'Apache 2.0، مجاني', 'منحنى التعلم (تقييم تحريري)': 'منخفض جداً' },
-          { 'الأداة': '[PromptQuorum](https://www.promptquorum.com) (منتجنا الخاص)', 'الأنسب لـ': 'اختبار متعدد النماذج', 'صيغة المخطط': 'API-agnostic', 'اللغة': 'API-first', 'النماذج المحلية': 'عبر وكيل OpenAI', 'الترخيص': 'طبقة مجانية + enterprise', 'منحنى التعلم (تقييم تحريري)': 'منخفض' }
+          { 'الأداة': '[PromptQuorum](https://www.promptquorum.com) (منتجنا الخاص)', 'الأنسب لـ': 'اختبار متعدد النماذج', 'صيغة المخطط': 'أي صيغة (داخل prompt)', 'اللغة': 'تطبيق سطح المكتب', 'النماذج المحلية': 'نعم', 'الترخيص': 'نسخة تجريبية عامة مجانية', 'منحنى التعلم (تقييم تحريري)': 'منخفض' }
         ]
       },
       decision: {
@@ -2961,7 +3272,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           '**عرّف مخطط مخرجاتك** — أنشئ نموذج Pydantic (Python) أو صنف .baml (BAML) أو واجهة TypeScript أو JSON Schema يصف الحقول والأنواع والقيود التي تريد أن يُعيدها LLM.',
           '**اختر مكتبة** — Instructor لـ APIs Python، Outlines للنماذج المحلية، Pydantic AI للوكلاء، BAML للفرق متعددة اللغات، LangChain إن كانت مستخدمة، Marvin للاستخراج من سطر واحد.',
           '**ثبّت وغلّف نداء LLM الخاص بك** — `pip install instructor` (Python)، ثم مرر مخططك إلى نداء API. يتعامل Instructor مع التحقق وإعادة المحاولات.',
-          '**اختبر مع PromptQuorum (منتجنا الخاص)** — انشر على PromptQuorum وشغّل prompt الخاص بك مقابل GPT و Claude و Gemini. قِس الامتثال للمخطط لكل نموذج.',
+          '**قارن النماذج باستخدام PromptQuorum (منتجنا الخاص)** — شغّل الـ prompt على GPT و Claude و Gemini جنباً إلى جنب، ثم تحقق من كل إجابة وفق مخططك.',
           '**نقّح المخطط بناءً على الإخفاقات** — إن فشل نموذج في التحقق، أضف أمثلة إلى prompt الخاص بك أو عدّل قيود المخطط. كرر حتى تنجح جميع النماذج.'
         ]
       },
@@ -2971,23 +3282,23 @@ export const article: Partial<Record<Language, PEArticle>> = {
         mistakes: [
           {
             mistake: 'اعتبار أي وضع JSON ضماناً للمخطط',
-            problem: 'وضع JSON البسيط (response_format json_object، التحكم في JSON لـ Anthropic) يضمن فقط أن الرد JSON صالح، لا أنه يطابق حقولك وأنواعك. وأوضاع المخطط الصارمة تذهب أبعد فتضمن الشكل، لكن لا هذا ولا ذاك يضمن صحة القيم: فالكائن سليم البنية قد يحوي سعراً مختلقاً أو تاريخاً مهلوساً.',
-            fix: 'أضف تحققاً فوقه في كل الأحوال: Instructor أو Outlines أو Pydantic AI أو BAML. وضع قواعد العمل في مدققات Pydantic لا في المخطط وحده. اختبر مع PromptQuorum (منتجنا الخاص) لرصد إخفاقات الامتثال لكل نموذج.'
+            problem: 'وضع JSON البسيط (response_format json_object) يضمن فقط أن الرد JSON صالح، لا أنه يطابق حقولك وأنواعك. وأوضاع المخطط الصارمة تذهب أبعد فتضمن الشكل، لكن لا هذا ولا ذاك يضمن صحة القيم: فالكائن سليم البنية قد يحوي سعراً مختلقاً أو تاريخاً مهلوساً.',
+            fix: 'أضف تحققاً فوقه في كل الأحوال: Instructor أو Outlines أو Pydantic AI أو BAML. وضع قواعد العمل في مدققات Pydantic لا في المخطط وحده. استخدم PromptQuorum (منتجنا الخاص) لمقارنة الإجابات بين النماذج ورصد ما يخرق صيغتك.'
           },
           {
             mistake: 'تصميم مخططات مقيدة جداً',
             problem: 'المخططات المقيدة جداً (قوائم enum صغيرة، أنماط regex محددة جداً) تجعل نماذج LLM تفشل في التحقق بكثرة. أعداد إعادة المحاولات العالية تهدر tokens والمال.',
-            fix: 'استخدم PromptQuorum (منتجنا الخاص) لاختبار صرامة المخطط عبر النماذج. خفّف القيود حتى تبلغ معدل الامتثال المستهدف. استخدم الحقول الاختيارية بدلاً من المطلوبة حيثما أمكن.'
+            fix: 'شغّل مخططك على كل نموذج مستهدف وأحصِ حالات فشل التحقق. خفّف القيود حتى يصبح معدل الفشل مقبولاً، واستخدم الحقول الاختيارية حيثما أمكن. يساعدك PromptQuorum (منتجنا الخاص) على مقارنة الإجابات جنباً إلى جنب.'
           },
           {
             mistake: 'عدم اختبار الفروق بين النماذج المحلية ونماذج API',
-            problem: 'Outlines على llama.cpp يتصرف بشكل مختلف عن Instructor على GPT-6.2 Astra. تختلف معدلات الامتثال للمخطط بحسب النموذج. البناء لنموذج API متقدم فقط ثم النشر على نموذج محلي صغير يسبب إخفاقات في الإنتاج.',
+            problem: 'Outlines على llama.cpp يتصرف بشكل مختلف عن Instructor على GPT-6.3 Astra. تختلف معدلات الامتثال للمخطط بحسب النموذج. البناء لنموذج API متقدم فقط ثم النشر على نموذج محلي صغير يسبب إخفاقات في الإنتاج.',
             fix: 'اختبر جميع backends النماذج المخطط لها مبكراً. استخدم PromptQuorum (منتجنا الخاص) لتشغيل نفس الـ prompt على نماذج محلية (vLLM, Ollama) ومستضافة (OpenAI, Anthropic, Google).'
           },
           {
             mistake: 'إهمال تأثير الكمون وتكلفة tokens',
             problem: 'structured output مع إعادة المحاولات يكلف tokens أكثر. Instructor يعيد المحاولة عند الإخفاق. و constrained decoding لـ Outlines يضيف عبئاً لكل رمز مقارنة بالتوليد الحر. عدم قياس التكلفة لكل نموذج.',
-            fix: 'استخدم تتبع التكاليف في PromptQuorum (منتجنا الخاص). قارن الكمون عبر النماذج. لسير العمل الحساسة للميزانية، فضّل Outlines أو BAML (بلا حلقة إعادة محاولات). وللدقة على مخططات مرنة، اقبل تكلفة إعادة المحاولات في Instructor.'
+            fix: 'أحصِ مرات إعادة المحاولة والرموز لكل نموذج في سجلاتك وقارن الكمون على طلباتك. لسير العمل الحساس للميزانية فضّل Outlines أو BAML (بلا حلقة إعادة محاولات). وللدقة مع المخططات المرنة اقبل تكلفة إعادة المحاولات في Instructor.'
           },
           {
             mistake: 'خلط طرق التحقق (دون اتساق)',
@@ -3019,11 +3330,11 @@ export const article: Partial<Record<Language, PEArticle>> = {
         faqs: [
           {
             q: 'ما هو structured output في نماذج اللغة الكبيرة؟',
-            a: 'structured output يقيّد استجابات LLM بمخطط محدد — صيغة JSON وحقول معرفة وقيود الأنواع. بدلاً من استجابات نص حر، يُعيد structured output بيانات يمكن لكودك تحليلها والتحقق منها مباشرة دون معالجة أخطاء.'
+            a: 'تقيّد المخرجات المنظمة ردود LLM بمخطط محدد: صيغة JSON ذات حقول وأنواع معرّفة. بدلاً من النص الحر تحصل على بيانات يمكن لشيفرتك تحليلها ومطابقتها مع المخطط. وتبقى معالجة الأخطاء ضرورية لحالات الرفض والردود المقطوعة والقيم الخاطئة.'
           },
           {
             q: 'ما الأداة الأفضل لمطوري Python؟',
-            a: 'Instructor خيار واسع الاستخدام في Python. يستخدم نماذج Pydantic لتعريف المخططات، ويتعامل تلقائياً مع إعادة المحاولات والتحقق، ويدعم كل APIs الـ LLM الكبرى إضافة إلى النماذج المحلية عبر Ollama أو vLLM. و Pydantic AI أنسب إن أردت أيضاً محادثات وكلاء متعددة الأدوار آمنة من حيث الأنواع، بينما Marvin هو الأسرع إن كان يكفيك نداء extract أو classify من سطر واحد.'
+            a: 'Instructor خيار واسع الاستخدام في Python. يستخدم نماذج Pydantic لتعريف المخططات، ويتعامل تلقائياً مع إعادة المحاولات والتحقق، ويدعم كل APIs الـ LLM الكبرى إضافة إلى النماذج المحلية عبر Ollama أو vLLM. و Pydantic AI أنسب إن أردت أيضاً محادثات وكلاء متعددة الأدوار آمنة من حيث الأنواع، بينما Marvin هو الأقل في كمية الشيفرة إن كان يكفيك نداء extract أو classify من سطر واحد.'
           },
           {
             q: 'هل يمكنني استخدام structured output مع نماذج محلية مثل Llama؟',
@@ -3039,7 +3350,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           },
           {
             q: 'كيف أختبر موثوقية structured output؟',
-            a: 'استخدم PromptQuorum (منتجنا الخاص) لتشغيل نفس الـ prompt عبر نماذج متعددة وقياس الامتثال للمخطط. تتفاوت الموثوقية بين GPT-6.2 Astra و Claude Opus 5.5 و Gemini 4 Argon، وتتفاوت أكثر مع النماذج المحلية الصغيرة. اختبر قبل النشر في الإنتاج، وتحقق محلياً باستخدام Instructor أو Pydantic.'
+            a: 'شغّل الـ prompt نفسها مرات عديدة على كل نموذج تنوي استخدامه، وتحقق من كل إجابة باستخدام Pydantic أو Instructor، وأحصِ حالات الفشل. يساعد PromptQuorum (منتجنا الخاص) بعرض إجابات GPT-6.3 Astra و Claude Opus 5.5 و Gemini 4 Carbon والنماذج المحلية جنباً إلى جنب. اختبر قبل النشر في الإنتاج.'
           },
           {
             q: 'ماذا يعني "constrained decoding"؟',
@@ -3051,7 +3362,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           },
           {
             q: 'هل يمكنني استخدام structured output دون أي مكتبة؟',
-            a: 'تقنياً نعم — يمكنك جعل النموذج يُعيد JSON ثم تُحلله بنفسك. لكن التحليل سيفشل أمام المخرجات المشوهة التي ما زالت النماذج تنتجها، ولا شيء يفرض أسماء حقولك أو أنواعها. تحل الأدوات السبع هذا إما بالتحقق مع إعادة المحاولات (Instructor, Marvin)، أو الإلزام عند وقت فك التشفير (Outlines)، أو إصلاح المخرجات عند التحليل (BAML)، أو تغليف APIs المزود (LangChain, Pydantic AI).'
+            a: 'تقنياً نعم — يمكنك جعل النموذج يُعيد JSON ثم تُحلله بنفسك. لكن التحليل سيفشل أمام المخرجات المشوهة التي ما زالت النماذج تنتجها، ولا شيء يفرض أسماء حقولك أو أنواعها. تحل المكتبات الست هذا إما بالتحقق مع إعادة المحاولات (Instructor, Marvin)، أو الإلزام عند وقت فك التشفير (Outlines)، أو إصلاح المخرجات عند التحليل (BAML)، أو تغليف APIs المزود (LangChain, Pydantic AI).'
           },
           {
             q: 'أي أداة لديها أفضل توثيق؟',
@@ -3059,7 +3370,23 @@ export const article: Partial<Record<Language, PEArticle>> = {
           },
           {
             q: 'هل أحتاج الأدوات السبع جميعها أم أداة واحدة فقط؟',
-            a: 'ابدأ بأداة واحدة. يجب على مطوري Python تجربة Instructor أو Pydantic AI. الفرق التي تعمل بنماذج محلية يجب أن تجرب Outlines. والفرق متعددة اللغات يجب أن تجرب BAML. مستخدمو LangChain يجب أن يجربوا with_structured_output(). استخدم PromptQuorum (منتجنا الخاص) للتحقق من الاتساق عبر جميع النماذج.'
+            a: 'ابدأ بأداة واحدة. يجب على مطوري Python تجربة Instructor أو Pydantic AI. الفرق التي تعمل بنماذج محلية يجب أن تجرب Outlines. والفرق متعددة اللغات يجب أن تجرب BAML. مستخدمو LangChain يجب أن يجربوا with_structured_output(). استخدم PromptQuorum (منتجنا الخاص) لمقارنة الاتساق بين نماذجك.'
+          },
+          {
+            q: 'ما واجهات API التي تدعم مخرجات JSON منظمة عبر نماذج مختلفة؟',
+            a: 'تقبل OpenAI و Anthropic Claude و Google Gemini و xAI Grok مخطط JSON Schema في واجهاتها الخاصة. للوصول إلى نماذج كثيرة عبر نقطة وصول واحدة يمرر OpenRouter المخطط، لكن الدعم يختلف من نقطة إلى أخرى، لذا فعّل require_parameters. وتتيح وكلاء مثل LiteLLM أو مكتبات مثل Instructor و LangChain و BAML الإبقاء على مخطط واحد عند تغيير المزود. وفي استدعاء أدوات الوكلاء تقيّد تعريفات الأدوات الصارمة المعاملات.'
+          },
+          {
+            q: 'أي واجهة API لديها أسرع وضع JSON؟',
+            a: 'لم يختبر PromptQuorum ذلك، ولا نعرف قياساً محايداً يحسم المسألة. تعتمد السرعة على النموذج وطول المخرجات وحمل المزود وحجم المخطط. وقد يكون أول طلب بمخطط جديد أبطأ: تعالج OpenAI المخطط، ويترجم Claude قواعد نحوية ثم يخزنها مؤقتاً. قِس مخططك الخاص على طلباتك.'
+          },
+          {
+            q: 'كيف أحصل على JSON منظم من المستندات أو صفحات الويب؟',
+            a: 'على خطوتين. أولاً حوّل الملف أو الصفحة إلى نص نظيف، مثلاً باستخدام Docling، وهو محلل بترخيص MIT لملفات PDF وصيغ المكتب. ثم استخرج الحقول وفق مخطط عبر Instructor أو BAML أو واجهة أحد المزودين. تحقق من القيم مقارنة بالمصدر، لأن المخطط يفحص الشكل لا الصحة. لم يختبر PromptQuorum دقة استخراج المستندات.'
+          },
+          {
+            q: 'ماذا أستخدم للمخرجات المنظمة في TypeScript؟',
+            a: 'يعيد Vercel AI SDK كائنات محددة الأنواع عبر generateText و Output.object باستخدام Zod أو Valibot أو JSON Schema. ولدى Instructor نسخة TypeScript أيضاً، ويولّد BAML عميل TypeScript من ملف .baml نفسه الذي يخدم لغات أخرى.'
           }
         ]
       },
@@ -3072,7 +3399,16 @@ export const article: Partial<Record<Language, PEArticle>> = {
           '[وثائق Pydantic AI](https://pydantic.dev/docs/ai/overview/) — إطار وكلاء آمن من حيث الأنواع مع structured output',
           '[دليل Structured Output في LangChain](https://docs.langchain.com/oss/python/langchain/structured-output) — API موحدة لـ structured output في LangChain',
           '[وثائق BAML](https://docs.boundaryml.com/home) — لغة prompt تبدأ من المخطط و schema-aligned parsing',
-          '[مستودع Marvin على GitHub](https://github.com/PrefectHQ/marvin) — مكتبة استخراج قائمة على المهام مبنية على Pydantic AI'
+          '[مستودع Marvin على GitHub](https://github.com/PrefectHQ/marvin) — مكتبة استخراج قائمة على المهام مبنية على Pydantic AI',
+          '[OpenAI Structured Outputs](https://developers.openai.com/api/docs/guides/structured-outputs)',
+          '[Claude Structured Outputs](https://platform.claude.com/docs/en/build-with-claude/structured-outputs)',
+          '[Gemini Structured Output](https://aistudio.google.com/docs/structured-output)',
+          '[xAI Grok Structured Outputs](https://docs.grok.com/developers/model-capabilities/text/structured-outputs)',
+          '[OpenRouter Structured Outputs](https://openrouter.ai/docs/guides/features/structured-outputs)',
+          '[Ollama Structured Outputs](https://docs.ollama.com/capabilities/structured-outputs)',
+          '[vLLM Structured Outputs](https://docs.vllm.ai/en/latest/features/structured_outputs.html)',
+          '[AI SDK](https://ai-sdk.dev/docs/ai-sdk-core/generating-structured-data)',
+          '[Docling](https://github.com/docling-project/docling)'
         ]
       }
     }
@@ -3090,19 +3426,20 @@ export const article: Partial<Record<Language, PEArticle>> = {
     twitterDescription: 'Instructor vs Outlines vs Pydantic AI vs BAML vs LangChain vs Marvin — 어떤 structured output 도구가 귀하의 스택에 적합합니까? 2026년 나란히 비교.',
     intro: '**2026년 structured output에서 널리 쓰이거나 알아둘 만한 7가지 도구는 다음과 같습니다: Pydantic 추출을 위한 Instructor, constrained decoding을 위한 Outlines, type-safe 에이전트를 위한 Pydantic AI, 스키마 우선 프롬프트 파일을 위한 BAML, 통합 API를 위한 LangChain, 태스크 기반 추출을 위한 Marvin, 멀티 모델 테스트를 위한 PromptQuorum(자사 제품). 각 도구는 워크플로우의 서로 다른 병목 현상을 해결합니다.**',
     publishDate: '2026-04-30',
-    dateModified: '2026-11-09',
-    lastFactChecked: '2026-08-31 — 라이브러리 버전, 라이선스, API, 문서 URL을 공식 저장소·PyPI·공급업체 문서와 대조하여 재검증했습니다',
-    readTime: '12분 분량',
+    dateModified: '2026-12-13',
+    lastFactChecked: '2026-12-13 — 라이브러리 버전, 라이선스, API, 모델명, 문서 URL을 공식 저장소, PyPI, 공급업체 문서에서 확인',
+    readTime: '15분 분량',
     educationalLevel: 'Advanced',
     primaryTerm: 'LLM용 structured output 도구',
     aboutTopics: ['structured output 도구', 'LLM 유효성 검사 라이브러리', '스키마 준수'],
     audience: 'structured output 요구 사항을 갖춘 프로덕션 LLM 애플리케이션을 구축하는 개발자',
     freshness_tier: 'semi_annual',
-    next_refresh_due: '2027-03-01',
-    last_full_refresh: '2026-08-31',
-    current_models_mentioned: ['GPT-6.2 Astra', 'Claude Opus 5.5', 'Gemini 4 Argon'],
+    next_refresh_due: '2027-06-01',
+    last_full_refresh: '2026-12-13',
+    current_models_mentioned: ['GPT-6.3 Astra', 'Claude Opus 5.5', 'Gemini 4 Carbon'],
     toc: [
       { label: '각 도구가 해결하는 문제', anchor: '#which-problem-each-tool-solves' },
+      { label: '네이티브 API', anchor: '#native-structured-output' },
       { label: 'Instructor: Pydantic 추출', anchor: '#instructor' },
       { label: 'Outlines: constrained decoding', anchor: '#outlines' },
       { label: 'Pydantic AI: type-safe 에이전트', anchor: '#pydantic-ai' },
@@ -3134,7 +3471,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       datePublished: '2026-04-30',
-      dateModified: '2026-11-09',
+      dateModified: '2026-12-13',
       url: 'https://www.promptquorum.com/ko/prompt-engineering/best-tools-structured-output-json',
       inLanguage: 'ko',
       proficiencyLevel: 'Advanced',
@@ -3167,7 +3504,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         { '@type': 'ListItem', position: 4, name: 'BAML', description: '타입이 있는 클라이언트를 컴파일하고 schema-aligned parsing으로 잘못된 모델 출력을 복구하는 스키마 우선 프롬프트 언어.' },
         { '@type': 'ListItem', position: 5, name: 'LangChain', description: 'OpenAI, Anthropic, Google 및 로컬 모델에서 structured output을 위한 통합 API 레이어.' },
         { '@type': 'ListItem', position: 6, name: 'Marvin', description: 'Pydantic AI 위에 구축된 태스크 중심 라이브러리로 extract, cast, classify, generate를 제공합니다.' },
-        { '@type': 'ListItem', position: 7, name: 'PromptQuorum (자사 제품)', description: 'GPT, Claude, Gemini에서 structured output 일관성을 검증하기 위한 멀티 모델 테스트 플랫폼.' }
+        { '@type': 'ListItem', position: 7, name: 'PromptQuorum (자사 제품)', description: 'GPT, Claude, Gemini의 답변을 나란히 비교하는 데스크톱 앱.' }
       ]
     },
     sections: {
@@ -3177,7 +3514,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           {
             type: 'tip',
             label: 'TL;DR',
-            text: '재시도와 함께 Python 추출에는 Instructor를 사용하십시오. 로컬 모델에서 스키마 제약 디코딩에는 Outlines를 사용하십시오. type-safe 멀티 턴 에이전트에는 Pydantic AI를 사용하십시오. Python·TypeScript·Go 서비스가 하나의 스키마를 공유해야 한다면 BAML을 사용하십시오. 이미 해당 생태계에 있다면 LangChain을 사용하십시오. extract와 classify를 한 줄로 끝내려면 Marvin을 사용하십시오. 프로덕션 전 모든 모델에서 structured output 일관성을 테스트하려면 PromptQuorum(자사 제품)을 사용하십시오.'
+            text: '재시도와 함께 Python 추출에는 Instructor를 사용하십시오. 로컬 모델에서 스키마 제약 디코딩에는 Outlines를 사용하십시오. type-safe 멀티 턴 에이전트에는 Pydantic AI를 사용하십시오. Python·TypeScript·Go 서비스가 하나의 스키마를 공유해야 한다면 BAML을 사용하십시오. 이미 해당 생태계에 있다면 LangChain을 사용하십시오. extract와 classify를 한 줄로 끝내려면 Marvin을 사용하십시오. 프로덕션 전 여러 모델에서 structured output 일관성을 테스트하려면 PromptQuorum(자사 제품)을 사용하십시오.'
           }
         ],
         items: [
@@ -3187,7 +3524,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           '**BAML** 스키마와 프롬프트를 버전 관리되는 .baml 파일에 두고 타입이 있는 클라이언트를 생성합니다 — 다국어 팀이 하나의 계약을 공유합니다',
           '**LangChain의 with_structured_output()** OpenAI, Anthropic, Google API에서 structured output을 통합합니다',
           '**Marvin 3.x** Pydantic AI 위에 올라가 추출을 extract 또는 classify 한 번의 호출로 줄입니다',
-          '**PromptQuorum**(자사 제품) 프로덕션 배포 전 모든 모델에서 structured output 일관성을 테스트합니다'
+          '**PromptQuorum**(자사 제품) 프로덕션 배포 전 여러 모델에서 structured output 일관성을 테스트합니다'
         ]
       },
       whichProblem: {
@@ -3197,18 +3534,33 @@ export const article: Partial<Record<Language, PEArticle>> = {
           { type: 'in-one-sentence', text: '구조화 출력 도구는 생성 시점에 스키마를 강제하는 문제, 생성 후 결과를 검증하는 문제, 손상된 출력을 복구하는 문제라는 세 가지 서로 다른 문제를 해결하며, 대부분의 구성에는 앞의 두 가지만 필요합니다.' },
           { type: 'in-plain-terms', text: '기능 목록을 보고 고르지 마십시오. 실제로 겪는 실패가 무엇인지 먼저 물어야 합니다. 모델이 형식을 무시하는지, 형식은 지키지만 값이 틀리는지, 아예 파싱조차 되지 않는 JSON을 돌려주는지입니다. 각각 해법이 다릅니다.' },
         ],
-        content: '**Structured output은 세 가지 상호 연관된 문제를 해결해야 합니다: 스키마 정의, API 준수, 유효성 검사.** 서로 다른 도구는 이러한 문제를 다른 방식으로 공격합니다. Instructor는 재시도와 함께 Python에서 세 가지를 모두 관리합니다. Outlines는 constrained decoding을 통해 별도의 유효성 검사 단계의 필요를 줄입니다. Pydantic AI는 에이전트에 type safety를 추가합니다. BAML은 스키마를 컴파일 가능한 파일로 옮기고 불완전한 출력을 복구합니다. LangChain은 공급자 API를 래핑합니다. Marvin은 개발자 속도를 우선시합니다. PromptQuorum (자사 제품)은 모든 모델에서 일관성을 검증합니다.',
+        content: '**Structured output은 세 가지 상호 연관된 문제를 해결해야 합니다: 스키마 정의, API 준수, 유효성 검사.** 서로 다른 도구는 이러한 문제를 다른 방식으로 공격합니다. Instructor는 재시도와 함께 Python에서 세 가지를 모두 관리합니다. Outlines는 constrained decoding을 통해 별도의 유효성 검사 단계의 필요를 줄입니다. Pydantic AI는 에이전트에 type safety를 추가합니다. BAML은 스키마를 컴파일 가능한 파일로 옮기고 불완전한 출력을 복구합니다. LangChain은 공급자 API를 래핑합니다. Marvin은 개발자 속도를 우선시합니다. PromptQuorum (자사 제품)은 모델 간 답변을 비교합니다.',
         columns: ['문제', 'Instructor', 'Outlines', 'Pydantic AI', 'BAML', 'LangChain', 'Marvin'],
         rows: [
-          { '문제': '스키마 정의', 'Instructor': 'Pydantic 모델', 'Outlines': 'JSON Schema / GBNF', 'Pydantic AI': 'Pydantic 모델', 'BAML': '.baml 클래스 파일', 'LangChain': '도구 정의', 'Marvin': 'Python 타입 힌트' },
-          { '문제': 'API 호출에서 강제', 'Instructor': '재시도 + 유효성 검사', 'Outlines': '토큰 수준 제약', 'Pydantic AI': '네이티브 / 도구 / 프롬프트', 'BAML': '생성된 프롬프트 + 파서', 'LangChain': '공급자 JSON 모드', 'Marvin': 'Pydantic AI 출력 타입' },
-          { '문제': '응답 유효성 검사', 'Instructor': '자동', 'Outlines': '생성 시 강제', 'Pydantic AI': '유형 검증됨', 'BAML': 'Schema-aligned parsing', 'LangChain': '수동', 'Marvin': '자동' }
+          { '문제': '스키마 정의', 'Instructor': 'Pydantic 모델', 'Outlines': 'JSON Schema / GBNF', 'Pydantic AI': 'Pydantic 모델', 'BAML': '.baml 클래스 파일', 'LangChain': 'Pydantic / JSON Schema', 'Marvin': 'Python 타입 힌트' },
+          { '문제': 'API 호출에서 강제', 'Instructor': '재시도 + 유효성 검사', 'Outlines': '토큰 수준 제약', 'Pydantic AI': '네이티브 / 도구 / 프롬프트', 'BAML': '생성된 프롬프트 + 파서', 'LangChain': '네이티브 또는 도구 호출', 'Marvin': 'Pydantic AI 출력 타입' },
+          { '문제': '응답 유효성 검사', 'Instructor': '자동', 'Outlines': '생성 시 강제', 'Pydantic AI': '유형 검증됨', 'BAML': 'Schema-aligned parsing', 'LangChain': 'Pydantic으로 검증', 'Marvin': '자동' }
+        ]
+      },
+      nativeApis: {
+        id: 'native-structured-output',
+        title: '공급업체 API의 네이티브 structured output',
+        content: '**OpenAI, Claude, Gemini, Grok은 API 요청에서 JSON Schema를 직접 받으며, OpenRouter, Ollama, vLLM도 자체 스키마 옵션을 제공합니다.** 공급업체 한 곳만 쓰고 형식만 맞으면 된다면 라이브러리가 필요 없을 수 있습니다. 검증, 재시도, 공급업체 전환에는 라이브러리가 여전히 유용합니다.',
+        columns: ['API', '요청 방법', '확인할 제한'],
+        rows: [
+          { 'API': '[OpenAI](https://developers.openai.com/api/docs/guides/structured-outputs)', '요청 방법': 'text.format json_schema, strict: true', '확인할 제한': 'JSON Schema 일부만 지원, 거부와 중단 응답 확인' },
+          { 'API': '[Claude](https://platform.claude.com/docs/en/build-with-claude/structured-outputs)', '요청 방법': 'output_config.format 또는 strict 도구', '확인할 제한': '재귀 스키마 불가, 첫 사용은 더 느림' },
+          { 'API': '[Gemini](https://aistudio.google.com/docs/structured-output)', '요청 방법': 'JSON Schema를 담은 response_format', '확인할 제한': '일부만 지원, 길이 제한은 강제되지 않음' },
+          { 'API': '[Grok (xAI)](https://docs.grok.com/developers/model-capabilities/text/structured-outputs)', '요청 방법': 'text.format json_schema 또는 도구 호출', '확인할 제한': '지원되는 JSON Schema 하위 집합' },
+          { 'API': '[OpenRouter](https://openrouter.ai/docs/guides/features/structured-outputs)', '요청 방법': 'response_format과 require_parameters', '확인할 제한': '지원 여부는 모델뿐 아니라 엔드포인트에 달림' },
+          { 'API': '[Ollama](https://docs.ollama.com/capabilities/structured-outputs)', '요청 방법': 'JSON Schema를 담은 format 필드', '확인할 제한': '로컬 모델용, Ollama Cloud는 미지원' },
+          { 'API': '[vLLM](https://docs.vllm.ai/en/latest/features/structured_outputs.html)', '요청 방법': '추가 필드 structured_outputs', '확인할 제한': '백엔드는 xgrammar 또는 guidance, guided_json 삭제' }
         ]
       },
       instructor: {
         id: 'instructor',
         title: 'Instructor: Pydantic 추출',
-        content: '**Instructor는 널리 쓰이는 structured output 라이브러리입니다. 모든 LLM API — OpenAI GPT-6.2 Astra, Claude Opus 5.5, Gemini 4 Argon, Ollama, vLLM — 을 래핑하고 일반 텍스트 대신 검증된 Pydantic 모델을 반환합니다.** Instructor는 유효성 검사가 실패하면 자동으로 재시도하지만, 재시도를 모두 소진한 경우의 처리는 직접 해야 합니다.',
+        content: '**Instructor는 널리 쓰이는 structured output 라이브러리입니다. 모든 LLM API — OpenAI GPT-6.3 Astra, Claude Opus 5.5, Gemini 4 Carbon, Ollama, vLLM — 을 래핑하고 일반 텍스트 대신 검증된 Pydantic 모델을 반환합니다.** Instructor는 유효성 검사가 실패하면 자동으로 재시도하지만, 재시도를 모두 소진한 경우의 처리는 직접 해야 합니다.',
         items: [
           '모든 주요 공급자(OpenAI, Anthropic, Google, Groq, Mistral)와 Ollama·vLLM을 통한 로컬 모델에서 작동합니다',
           'Pydantic v2 스키마: 스키마에 통합된 타입 힌트, 유효성 검사 규칙, docstring 설명',
@@ -3218,7 +3570,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           '가격: 무료 (LLM API 호출 이외의 추가 비용 없음)'
         ],
         codeLanguage: 'python',
-        codeBlock: 'import instructor\nfrom pydantic import BaseModel\nfrom openai import OpenAI\n\nclass User(BaseModel):\n    name: str\n    age: int\n\nclient = instructor.from_openai(OpenAI())\nuser = client.chat.completions.create(\n    model="gpt-5.6",\n    response_model=User,\n    messages=[{"role": "user", "content": "Extract: John is 25 years old"}]\n)\n# user.name == "John", user.age == 25'
+        codeBlock: 'import instructor\nfrom pydantic import BaseModel\n\nclass User(BaseModel):\n    name: str\n    age: int\n\nclient = instructor.from_provider("openai/gpt-6-luna")\nuser = client.chat.completions.create(\n    response_model=User,\n    reasoning_effort="none",\n    messages=[{"role": "user", "content": "Extract: John is 25 years old"}]\n)\n# user.name == "John", user.age == 25'
       },
       outlines: {
         id: 'outlines',
@@ -3226,7 +3578,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         content: '**Outlines는 constrained decoding을 통해 토큰 생성 시 스키마 준수를 강제합니다. 토큰을 생성한 다음 유효성 검사하는 대신, Outlines는 각 단계에서 유효한 토큰을 스키마와 일치하도록 제한합니다.** 이는 구조 측면의 파싱 실패 대부분을 제거하지만, 값은 여전히 검증이 필요하며 잘림이나 문법 한계로 출력이 깨질 수 있습니다. 바로 이 점이 로컬 모델에서 흔한 선택지가 된 이유입니다.',
         items: [
           '로컬 백엔드: transformers, llama.cpp, MLX 및 모든 Hugging Face 모델',
-          '서버 백엔드: vLLM, Ollama, NVIDIA NIM',
+          '서버 백엔드: vLLM, Ollama, SGLang',
           '호스팅 API(OpenAI, Gemini)도 지원하므로 동일한 코드가 로컬과 클라우드를 오갑니다',
           '스키마는 Pydantic 모델, JSON Schema, regex 패턴, 리터럴 선택지 또는 문맥 자유 문법으로 지정합니다',
           '생성 시점의 강한 구조 준수 — 값 검증은 여전히 필요하며 잘림과 문법 한계에 유의',
@@ -3253,7 +3605,8 @@ export const article: Partial<Record<Language, PEArticle>> = {
         content: '**BAML은 Python 라이브러리들과 정반대의 접근을 취합니다. 스키마와 프롬프트가 버전 관리되는 .baml 파일에 들어가고, 컴파일러가 사용 언어에 맞는 타입이 있는 클라이언트를 생성합니다.** 스키마 정렬 파서는 모델이 실제로 저지르는 실수 — JSON을 감싼 마크다운 코드 펜스, 끝에 남은 쉼표, 따옴표 없는 키, 객체 앞에 붙는 추론 텍스트 — 를 오류로 던지고 재시도를 태우는 대신 복구합니다.',
         items: [
           '스키마와 프롬프트가 .baml 파일에 함께 있어 다른 소스 코드처럼 버전 관리와 리뷰가 가능합니다',
-          'Python과 TypeScript용 타입 클라이언트를 네이티브로 생성하고, Go·Java·Ruby·PHP·Rust·C#은 생성된 OpenAPI 클라이언트로 지원합니다',
+          'Python, TypeScript, Go, Ruby, Rust, Elixir 클라이언트 설정이 문서화되어 있으며, 그 밖의 언어는 OpenAPI 기반 REST API를 사용합니다',
+          'BoundaryML은 현재 별도의 완전한 프로그래밍 언어인 BAML v1을 공개 베타로 제공합니다. 이 섹션은 .baml 프롬프트 언어(v0)를 설명합니다',
           'schema-aligned parsing(SAP)이 불완전한 출력에서 유효한 객체를 복원하며 실패하지 않습니다',
           '네이티브 tool-use나 JSON 모드가 전혀 없는 모델에서도 작동합니다',
           '타입 안전 스트리밍 — 부분 객체가 타입과 함께 도착하므로 생성 중에 필드를 렌더링할 수 있습니다',
@@ -3289,14 +3642,14 @@ export const article: Partial<Record<Language, PEArticle>> = {
       promptquorum: {
         id: 'promptquorum',
         title: 'PromptQuorum: 멀티 모델 테스트',
-        content: '**PromptQuorum은 자사 제품이며 그 자체로는 structured output 라이브러리가 아니라 모델 간 structured output 일관성을 검증하는 테스트 플랫폼입니다.** 동일한 프롬프트를 GPT-6.2 Astra, Claude Opus 5.5, Gemini 4 Argon 및 다수의 모델에 동시에 실행하십시오. 모델별 스키마 준수율, 지연 시간 및 비용을 측정합니다.',
+        content: '**PromptQuorum은 자사 제품이며 그 자체로는 structured output 라이브러리가 아니라 모델 간 답변을 비교하는 데스크톱 앱입니다.** 스키마를 명시한 프롬프트 하나를 GPT-6.3 Astra, Claude Opus 5.5, Gemini 4 Carbon 등 여러 모델에 동시에 보내고 답변을 나란히 비교합니다.',
         items: [
-          '단일 API 호출로 멀티 모델 디스패치 — 많은 모델에서 프롬프트를 테스트합니다',
-          'Structured output 준수 메트릭 — 통과율, 지연 시간, 모델별 비용',
-          '귀하의 스키마로 환각을 유발하는 모델 식별 — 신뢰할 수 없는 모델에 배포하는 것을 방지합니다',
-          '합의 모드 — 독립적인 모델 실행 간의 합의를 찾습니다',
-          'Instructor, Outlines, Pydantic AI, BAML, LangChain 또는 원시 LLM API와 함께 작동합니다',
-          '무료 티어 제공, 고용량 테스트를 위한 엔터프라이즈 가격'
+          '프롬프트 하나를 여러 클라우드 또는 로컬 모델에 동시에 보냅니다',
+          '답변의 필드 이름, 유형, 값을 나란히 비교합니다',
+          '합의 분석이 답변 간 모순과 환각 의심 항목을 표시합니다',
+          '자체 API 키나 로컬 LLM을 사용합니다. 클라우드에 보낸 프롬프트는 해당 공급업체가 처리합니다',
+          '스키마 검증은 Instructor나 Pydantic 같은 코드에서 직접 수행합니다',
+          'macOS, Windows, Linux용 데스크톱 앱이며 공개 베타 기간에는 무료입니다'
         ]
       },
       comparison: {
@@ -3307,10 +3660,10 @@ export const article: Partial<Record<Language, PEArticle>> = {
           { '도구': '[Instructor](https://python.useinstructor.com)', '이상적인 사용 사례': 'Python API + 재시도', '스키마 형식': 'Pydantic 모델', '언어': 'Python, TS, Ruby, Go, Elixir, Rust', '로컬 모델': '예 (Ollama, vLLM)', '라이선스': 'MIT, 무료', '학습 곡선 (편집부 평가)': '낮음' },
           { '도구': '[Outlines](https://dottxt.ai)', '이상적인 사용 사례': '로컬 모델 배포', '스키마 형식': 'Pydantic, JSON Schema, regex, CFG', '언어': 'Python', '로컬 모델': '예 (네이티브)', '라이선스': 'Apache 2.0, 무료', '학습 곡선 (편집부 평가)': '중간' },
           { '도구': '[Pydantic AI](https://ai.pydantic.dev)', '이상적인 사용 사례': 'type-safe 에이전트', '스키마 형식': 'Pydantic 모델', '언어': 'Python', '로컬 모델': '예 (Ollama)', '라이선스': 'MIT, 무료', '학습 곡선 (편집부 평가)': '낮음' },
-          { '도구': '[BAML](https://boundaryml.com)', '이상적인 사용 사례': '다국어 팀, 출력이 불안정한 모델', '스키마 형식': '.baml 클래스 파일', '언어': 'Python, TS + OpenAPI로 6개', '로컬 모델': '예 (OpenAI 호환)', '라이선스': 'Apache 2.0, 관측 기능 유료', '학습 곡선 (편집부 평가)': '중간' },
-          { '도구': '[LangChain](https://langchain.com)', '이상적인 사용 사례': 'chains + 에이전트', '스키마 형식': '도구 정의', '언어': 'Python, JS', '로컬 모델': '예', '라이선스': 'MIT, 무료', '학습 곡선 (편집부 평가)': '중간' },
+          { '도구': '[BAML](https://boundaryml.com)', '이상적인 사용 사례': '다국어 팀, 출력이 불안정한 모델', '스키마 형식': '.baml 클래스 파일', '언어': 'Python, TS, Go, Ruby, Rust + REST', '로컬 모델': '예 (OpenAI 호환)', '라이선스': 'Apache 2.0, 관측 기능 유료', '학습 곡선 (편집부 평가)': '중간' },
+          { '도구': '[LangChain](https://langchain.com)', '이상적인 사용 사례': 'chains + 에이전트', '스키마 형식': 'Pydantic / TypedDict / JSON Schema', '언어': 'Python, JS', '로컬 모델': '예', '라이선스': 'MIT, 무료', '학습 곡선 (편집부 평가)': '중간' },
           { '도구': '[Marvin](https://github.com/PrefectHQ/marvin)', '이상적인 사용 사례': '빠른 extract와 classify', '스키마 형식': '타입 힌트', '언어': 'Python', '로컬 모델': '예', '라이선스': 'Apache 2.0, 무료', '학습 곡선 (편집부 평가)': '매우 낮음' },
-          { '도구': '[PromptQuorum](https://www.promptquorum.com) (자사 제품)', '이상적인 사용 사례': '멀티 모델 테스트', '스키마 형식': 'API 불가지론적', '언어': 'API-first', '로컬 모델': 'OpenAI 프록시를 통해', '라이선스': '무료 티어 + 엔터프라이즈', '학습 곡선 (편집부 평가)': '낮음' }
+          { '도구': '[PromptQuorum](https://www.promptquorum.com) (자사 제품)', '이상적인 사용 사례': '멀티 모델 테스트', '스키마 형식': '자유 형식 (프롬프트 안)', '언어': '데스크톱 앱', '로컬 모델': '예', '라이선스': '무료 공개 베타', '학습 곡선 (편집부 평가)': '낮음' }
         ]
       },
       decision: {
@@ -3334,7 +3687,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           '**출력 스키마 정의** — LLM이 반환하기를 원하는 필드, 유형 및 제약 조건을 설명하는 Pydantic 모델(Python), .baml 클래스(BAML), TypeScript 인터페이스 또는 JSON Schema를 만드십시오.',
           '**라이브러리 선택** — Python API에는 Instructor, 로컬 모델에는 Outlines, 에이전트에는 Pydantic AI, 다국어 팀에는 BAML, 이미 사용 중이면 LangChain, 한 줄 추출에는 Marvin.',
           '**LLM 호출 설치 및 래핑** — `pip install instructor` (Python), 그런 다음 스키마를 API 호출에 전달하십시오. Instructor가 유효성 검사와 재시도를 관리합니다.',
-          '**PromptQuorum (자사 제품)으로 테스트** — PromptQuorum에 배포하고 GPT, Claude, Gemini에서 프롬프트를 실행하십시오. 모델별 스키마 준수율을 측정하십시오.',
+          '**PromptQuorum(자사 제품)으로 모델 비교** — GPT, Claude, Gemini에서 프롬프트를 나란히 실행한 뒤 각 답변을 스키마로 검증하십시오.',
           '**실패에 따라 스키마 개선** — 모델이 유효성 검사에 실패하면 프롬프트에 예시를 추가하거나 스키마 제약 조건을 조정하십시오. 모든 모델이 통과할 때까지 반복하십시오.'
         ]
       },
@@ -3344,23 +3697,23 @@ export const article: Partial<Record<Language, PEArticle>> = {
         mistakes: [
           {
             mistake: '모든 JSON 모드를 스키마 보장으로 착각',
-            problem: '단순 JSON 모드(response_format json_object, Anthropic JSON 제어)는 응답이 유효한 JSON이라는 것만 보장할 뿐, 귀하의 필드와 유형에 맞는다는 보장은 하지 않습니다. 엄격한 스키마 모드는 한 걸음 더 나아가 형태를 보장하지만, 어느 쪽도 값의 정확성은 보장하지 않습니다. 형식이 온전한 객체 안에도 지어낸 가격이나 환각한 날짜가 들어 있을 수 있습니다.',
-            fix: '어느 경우든 위에 유효성 검사를 얹으십시오: Instructor, Outlines, Pydantic AI 또는 BAML. 비즈니스 규칙은 스키마만이 아니라 Pydantic 유효성 검사기에 넣으십시오. PromptQuorum(자사 제품)으로 모델별 준수 실패를 감지하십시오.'
+            problem: '단순 JSON 모드(response_format json_object)는 응답이 유효한 JSON이라는 것만 보장할 뿐, 귀하의 필드와 유형에 맞는다는 보장은 하지 않습니다. 엄격한 스키마 모드는 한 걸음 더 나아가 형태를 보장하지만, 어느 쪽도 값의 정확성은 보장하지 않습니다. 형식이 온전한 객체 안에도 지어낸 가격이나 환각한 날짜가 들어 있을 수 있습니다.',
+            fix: '어느 경우든 위에 유효성 검사를 얹으십시오: Instructor, Outlines, Pydantic AI 또는 BAML. 비즈니스 규칙은 스키마만이 아니라 Pydantic 유효성 검사기에 넣으십시오. PromptQuorum(자사 제품)으로 모델 간 답변을 비교해 형식을 어기는 모델을 찾으십시오.'
           },
           {
             mistake: '너무 엄격한 스키마 설계',
             problem: '너무 제한적인 스키마(작은 열거형 목록, 매우 구체적인 regex 패턴)는 LLM이 유효성 검사에 자주 실패하게 합니다. 높은 재시도 횟수는 토큰과 비용을 낭비합니다.',
-            fix: 'PromptQuorum(자사 제품)을 사용하여 모델 간 스키마 엄격도를 테스트하십시오. 목표 준수율에 도달할 때까지 제약 조건을 완화하십시오. 가능한 경우 필수 필드 대신 선택적 필드를 사용하십시오.'
+            fix: '대상 모델마다 스키마를 실행하고 유효성 검사 실패 횟수를 세십시오. 실패율이 수용 가능한 수준이 될 때까지 제약을 완화하고, 가능하면 선택적 필드를 사용하십시오. PromptQuorum(자사 제품)은 답변을 나란히 비교하는 데 도움이 됩니다.'
           },
           {
             mistake: '로컬 모델과 API 모델 간의 차이를 테스트하지 않음',
-            problem: 'llama.cpp의 Outlines는 GPT-6.2 Astra의 Instructor와 다르게 작동합니다. 스키마 준수율은 모델마다 다릅니다. 프런티어 API 모델만을 위해 구축한 다음 작은 로컬 모델로 배포하면 프로덕션 실패가 발생합니다.',
+            problem: 'llama.cpp의 Outlines는 GPT-6.3 Astra의 Instructor와 다르게 작동합니다. 스키마 준수율은 모델마다 다릅니다. 프런티어 API 모델만을 위해 구축한 다음 작은 로컬 모델로 배포하면 프로덕션 실패가 발생합니다.',
             fix: '예상하는 모든 모델 백엔드를 일찍 테스트하십시오. PromptQuorum(자사 제품)을 사용하여 로컬 모델(vLLM, Ollama)과 호스팅 모델(OpenAI, Anthropic, Google)에서 동일한 프롬프트를 실행하십시오.'
           },
           {
             mistake: '지연 시간 및 토큰 비용 영향 무시',
             problem: '재시도가 있는 structured output은 더 많은 토큰이 필요합니다. Instructor는 실패 시 재시도합니다. Outlines의 constrained decoding은 자유 생성 대비 토큰당 오버헤드가 늘어납니다. 모델별 비용을 측정하지 않습니다.',
-            fix: 'PromptQuorum(자사 제품)의 비용 추적을 사용하십시오. 모델 간 지연 시간을 비교하십시오. 예산에 민감한 워크플로우에는 Outlines 또는 BAML(재시도 루프 없음)을 선호하십시오. 유연한 스키마에서 정확도를 우선한다면 Instructor의 재시도 비용을 받아들이십시오.'
+            fix: '자체 로그에서 모델별 재시도 횟수와 토큰을 집계하고 자신의 프롬프트로 지연 시간을 비교하십시오. 예산에 민감한 워크플로에는 Outlines 또는 BAML(재시도 루프 없음)을 우선하고, 유연한 스키마에서 정확도를 우선한다면 Instructor의 재시도 비용을 받아들이십시오.'
           },
           {
             mistake: '유효성 검사 방법 혼합 (일관성 없음)',
@@ -3392,11 +3745,11 @@ export const article: Partial<Record<Language, PEArticle>> = {
         faqs: [
           {
             q: 'LLM에서 structured output이란 무엇입니까?',
-            a: 'Structured output은 LLM 응답을 특정 스키마(JSON 형식, 정의된 필드, 유형 제약 조건)로 제한합니다. 자유 형식 텍스트 응답 대신, structured output은 오류 처리 없이 코드가 직접 파싱하고 유효성 검사할 수 있는 데이터를 반환합니다.'
+            a: 'Structured output은 LLM 응답을 특정 스키마, 즉 필드와 유형이 정의된 JSON 형식으로 제한합니다. 자유 텍스트 대신 코드에서 파싱하고 스키마로 검사할 수 있는 데이터를 받습니다. 거부, 잘린 응답, 잘못된 값에 대한 오류 처리는 여전히 필요합니다.'
           },
           {
             q: 'Python 개발자에게 어떤 도구가 가장 좋습니까?',
-            a: 'Instructor는 널리 쓰이는 Python 옵션입니다. Pydantic 모델을 사용하여 스키마를 정의하고, 자동으로 재시도와 유효성 검사를 처리하며, 주요 LLM API 전부와 Ollama·vLLM을 통한 로컬 모델을 지원합니다. type-safe 멀티 턴 에이전트 대화까지 원한다면 Pydantic AI가 더 잘 맞고, 한 줄짜리 extract나 classify 호출이면 충분하다면 Marvin이 가장 빠릅니다.'
+            a: 'Instructor는 널리 쓰이는 Python 옵션입니다. Pydantic 모델을 사용하여 스키마를 정의하고, 자동으로 재시도와 유효성 검사를 처리하며, 주요 LLM API 전부와 Ollama·vLLM을 통한 로컬 모델을 지원합니다. type-safe 멀티 턴 에이전트 대화까지 원한다면 Pydantic AI가 더 잘 맞고, 한 줄짜리 extract나 classify 호출이면 충분하다면 Marvin이 코드가 가장 적게 듭니다.'
           },
           {
             q: 'Llama와 같은 로컬 모델에서 structured output을 사용할 수 있습니까?',
@@ -3412,7 +3765,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           },
           {
             q: 'Structured output의 신뢰성을 어떻게 테스트합니까?',
-            a: 'PromptQuorum(자사 제품)을 사용하여 여러 모델에서 동일한 프롬프트를 실행하고 스키마 준수율을 측정하십시오. GPT-6.2 Astra, Claude Opus 5.5, Gemini 4 Argon는 신뢰성 수준이 서로 다르고, 작은 로컬 모델은 차이가 더 큽니다. 프로덕션에 배포하기 전에 테스트하고, 로컬에서는 Instructor나 Pydantic으로 검증하십시오.'
+            a: '사용할 각 모델에서 같은 프롬프트를 여러 번 실행하고 모든 답변을 Pydantic이나 Instructor로 검증해 실패 횟수를 세십시오. PromptQuorum(자사 제품)은 GPT-6.3 Astra, Claude Opus 5.5, Gemini 4 Carbon 및 로컬 모델의 답변을 나란히 보여 줍니다. 프로덕션 배포 전에 테스트하십시오.'
           },
           {
             q: '"constrained decoding"이란 무엇을 의미합니까?',
@@ -3424,7 +3777,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           },
           {
             q: '라이브러리 없이 structured output을 사용할 수 있습니까?',
-            a: '기술적으로 예 — 모델이 JSON을 반환하게 한 다음 직접 파싱할 수 있습니다. 하지만 모델이 여전히 만들어내는 잘못된 형식의 출력에서 파싱이 실패하고, 필드 이름이나 유형을 강제하는 장치도 없습니다. 7가지 도구는 재시도와 함께 유효성 검사(Instructor, Marvin), 디코딩 시 강제(Outlines), 파싱 시 복구(BAML) 또는 공급자 API 래핑(LangChain, Pydantic AI)을 통해 이 문제를 해결합니다.'
+            a: '기술적으로 예 — 모델이 JSON을 반환하게 한 다음 직접 파싱할 수 있습니다. 하지만 모델이 여전히 만들어내는 잘못된 형식의 출력에서 파싱이 실패하고, 필드 이름이나 유형을 강제하는 장치도 없습니다. 여기의 6개 라이브러리는 재시도와 함께 유효성 검사(Instructor, Marvin), 디코딩 시 강제(Outlines), 파싱 시 복구(BAML) 또는 공급자 API 래핑(LangChain, Pydantic AI)을 통해 이 문제를 해결합니다.'
           },
           {
             q: '어떤 도구가 최고의 문서를 가지고 있습니까?',
@@ -3432,7 +3785,23 @@ export const article: Partial<Record<Language, PEArticle>> = {
           },
           {
             q: '7가지 도구가 모두 필요합니까, 아니면 하나만 필요합니까?',
-            a: '하나로 시작하십시오. Python 개발자는 Instructor 또는 Pydantic AI를 시도해야 합니다. 로컬 모델을 사용하는 팀은 Outlines를 시도해야 합니다. 다국어 팀은 BAML을 시도해야 합니다. LangChain 사용자는 with_structured_output()을 시도해야 합니다. PromptQuorum(자사 제품)을 사용하여 모든 모델에서 일관성을 검증하십시오.'
+            a: '하나로 시작하십시오. Python 개발자는 Instructor 또는 Pydantic AI를 시도해야 합니다. 로컬 모델을 사용하는 팀은 Outlines를 시도해야 합니다. 다국어 팀은 BAML을 시도해야 합니다. LangChain 사용자는 with_structured_output()을 시도해야 합니다. PromptQuorum(자사 제품)을 사용하여 사용하는 모델 간 일관성을 비교하십시오.'
+          },
+          {
+            q: '여러 모델에서 구조화된 JSON 출력을 지원하는 API는 무엇입니까?',
+            a: 'OpenAI, Anthropic Claude, Google Gemini, xAI Grok은 자체 API에서 JSON Schema를 받습니다. 하나의 엔드포인트로 여러 모델을 쓰려면 OpenRouter가 스키마를 전달하지만 지원 범위가 엔드포인트마다 다르므로 require_parameters를 설정하십시오. LiteLLM 같은 프록시나 Instructor, LangChain, BAML 같은 라이브러리를 쓰면 공급업체를 바꿔도 스키마를 하나로 유지할 수 있습니다. 에이전트의 도구 호출에서는 엄격한 도구 정의가 인수를 제한합니다.'
+          },
+          {
+            q: 'JSON 모드가 가장 빠른 API는 무엇입니까?',
+            a: 'PromptQuorum은 이를 테스트하지 않았으며, 결론을 내릴 수 있는 중립적인 벤치마크도 알지 못합니다. 속도는 모델, 출력 길이, 공급업체 부하, 스키마 크기에 따라 달라집니다. 새 스키마의 첫 요청은 더 느릴 수 있습니다. OpenAI는 스키마를 처리하고 Claude는 문법을 컴파일해 캐시합니다. 자신의 스키마와 프롬프트로 측정하십시오.'
+          },
+          {
+            q: '문서나 웹페이지에서 구조화된 JSON을 얻으려면 어떻게 합니까?',
+            a: '두 단계로 진행합니다. 먼저 PDF와 오피스 형식을 지원하는 MIT 라이선스 파서 Docling 등으로 파일이나 페이지를 깨끗한 텍스트로 바꿉니다. 그다음 Instructor, BAML 또는 공급업체 API로 스키마에 따라 필드를 추출합니다. 스키마는 형식만 확인하므로 값은 원문과 대조하십시오. PromptQuorum은 문서 추출 정확도를 테스트하지 않았습니다.'
+          },
+          {
+            q: 'TypeScript에서 structured output은 무엇을 사용해야 합니까?',
+            a: 'Vercel AI SDK는 generateText와 Output.object로 타입이 지정된 객체를 반환하며 Zod, Valibot, JSON Schema를 지원합니다. Instructor에도 TypeScript 버전이 있고, BAML은 다른 언어와 함께 쓰는 같은 .baml 파일에서 TypeScript 클라이언트를 생성합니다.'
           }
         ]
       },
@@ -3445,7 +3814,16 @@ export const article: Partial<Record<Language, PEArticle>> = {
           '[Pydantic AI 문서](https://pydantic.dev/docs/ai/overview/) — structured output이 있는 type-safe 에이전트 프레임워크',
           '[LangChain Structured Output 가이드](https://docs.langchain.com/oss/python/langchain/structured-output) — LangChain의 통합 structured output API',
           '[BAML 문서](https://docs.boundaryml.com/home) — 스키마 우선 프롬프트 언어와 schema-aligned parsing',
-          '[Marvin GitHub 저장소](https://github.com/PrefectHQ/marvin) — Pydantic AI 위에 구축된 태스크 중심 추출 라이브러리'
+          '[Marvin GitHub 저장소](https://github.com/PrefectHQ/marvin) — Pydantic AI 위에 구축된 태스크 중심 추출 라이브러리',
+          '[OpenAI Structured Outputs](https://developers.openai.com/api/docs/guides/structured-outputs)',
+          '[Claude Structured Outputs](https://platform.claude.com/docs/en/build-with-claude/structured-outputs)',
+          '[Gemini Structured Output](https://aistudio.google.com/docs/structured-output)',
+          '[xAI Grok Structured Outputs](https://docs.grok.com/developers/model-capabilities/text/structured-outputs)',
+          '[OpenRouter Structured Outputs](https://openrouter.ai/docs/guides/features/structured-outputs)',
+          '[Ollama Structured Outputs](https://docs.ollama.com/capabilities/structured-outputs)',
+          '[vLLM Structured Outputs](https://docs.vllm.ai/en/latest/features/structured_outputs.html)',
+          '[AI SDK](https://ai-sdk.dev/docs/ai-sdk-core/generating-structured-data)',
+          '[Docling](https://github.com/docling-project/docling)'
         ]
       }
     }
