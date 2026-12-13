@@ -1,9 +1,8 @@
 // Local AI App Directory — LocalAI: Offline AI Chat LLM, by ApexCreator (layer: mobile)
 // Not to be confused with the `localai` entry (mudler/LocalAI, the
 // OpenAI-compatible local inference server) — unrelated project, same name.
-// Sourced from a Google Play Store listing search, not direct developer
-// correspondence — treat every claim below as "per the Play Store listing,"
-// not independently verified beyond what the listing itself states.
+// Sourced from the Google Play listing, the developer website and the privacy
+// policy (re-read 2026-12-13), not direct developer correspondence.
 
 import type { ToolRecord } from './types'
 
@@ -20,6 +19,8 @@ export const app: ToolRecord = {
   price: 'freemium',
   hardware: null, // left null — not documented: checked the Google Play listing (play.google.com/store/apps/details?id=com.ApexCreator.localaiapp) and the developer's own promo copy; neither publishes a minimum Android RAM/device spec, only informal guidance that higher-RAM/high-end chipsets run larger on-device models faster — checked 2026-09-13
   stars: null,
+  hqCountry: 'IN',
+  hqCountrySource: 'https://www.apexcreators.co.in/terms',
   addedDate: '2026-09-12',
   status: 'listed',
   uses: ['phone', 'chat'],
@@ -40,6 +41,6 @@ export const app: ToolRecord = {
     ko: 'llama.cpp 기반 오프라인 LLM 채팅을 위한 무료 안드로이드 앱, 선택적 프리미엄 등급 제공',
   },
   lastVerifiedDate: null,
-  lastUpstreamUpdate: '2026-10-07', // Google Play updated-on, read 2026-10-16
+  lastUpstreamUpdate: '2026-12-12', // Google Play updated-on (v26.12.3), read 2026-12-13
   lastUpstreamUpdateSource: 'https://play.google.com/store/apps/details?id=com.ApexCreator.localaiapp',
 }
