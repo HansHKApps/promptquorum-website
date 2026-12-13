@@ -14,7 +14,7 @@
   "page_title": "Draw Things ハンズオンテスト",
   "dek": "M3 Pro搭載MacBook Proでのハンズオンテスト。最初のプロンプトで返ってきたのは灰色の四角形でした。2つ目のモデルに替えると、画像が生成されました。",
   "seo": {
-    "title": "Draw Things実機テスト：24 GBで合うモデルなら高速",
+    "title": "Draw Things実機テスト：モデル一覧と24 GBの相性",
     "description": "24 GBのMacBook Pro（M3 Pro）でDraw Thingsを実機テスト。適したモデルなら良好な画像が出るが、モデル一覧にハードウェアの目安はない。"
   },
   "faq": [

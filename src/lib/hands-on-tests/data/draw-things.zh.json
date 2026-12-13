@@ -14,7 +14,7 @@
   "page_title": "Draw Things 上手测试",
   "dek": "在搭载 M3 Pro 的 MacBook Pro 上进行的上手测试。第一条提示词返回了一张灰色方块，换用第二个模型后才正常出图。",
   "seo": {
-    "title": "Draw Things 实测：24 GB 内存，模型合适才快",
+    "title": "Draw Things 实测：模型列表与 24 GB 内存适配",
     "description": "在 24 GB 的 MacBook Pro（M3 Pro）上实测 Draw Things：模型合适时画质不错，但模型列表没有任何硬件适配提示。"
   },
   "faq": [

@@ -17,7 +17,7 @@
   "page_title": "Page Assist Test",
   "dek": "M3 ProのMacで行った、Ollamaベースのブラウザ拡張機能の実機テストです。ツールバーのアイコンはサイドバーではなくフルスクリーンのページを開きました。サイドバーを見つけた後、単語数は数えられたものの、Search Consoleのページは読めず、ページ上での操作もできませんでした。",
   "seo": {
-    "title": "Page Assist実機テスト：サイドバーは右クリックで発見",
+    "title": "Page Assist 使い方・実機テスト：サイドバーは右クリック",
     "description": "24 GBのMacBook Pro（M3 Pro）とOllamaでPage Assistを実機テスト。単語数の集計は成功し、Search Consoleのページは理解されなかった。"
   },
   "faq": [
