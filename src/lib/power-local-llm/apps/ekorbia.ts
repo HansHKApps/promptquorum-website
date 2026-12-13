@@ -11,32 +11,32 @@ export const app: ToolRecord = {
   categories: ['general-chat-clients'],
   interfaces: ['desktop'],
   locality: 'local',
-  platforms: ['mac', 'win', 'linux'],
+  platforms: ['mac'], // Apple Silicon only since v0.8.0 (README, CHANGELOG)
   worksWith: ['Ollama', 'OpenAI API'],
   engine: 'builtin',
   license: 'MIT',
   price: 'free',
-  hardware: { ramGb: null, vramGb: null, cpuOnly: null, variesByModel: true }, // ekorbia.com states no minimum spec; its own embeddings (nomic-embed-text) run CPU-only, but chat depends entirely on the connected Ollama/OpenAI backend, checked 2026-09-13
-  stars: 1,
+  hardware: { ramGb: null, vramGb: null, cpuOnly: null, variesByModel: true }, // ekorbia.com states no minimum spec; its own embeddings (nomic-embed-text) run CPU-only, but chat depends entirely on the connected Ollama/OpenAI backend, checked 2026-09-13; built-in engine needs Apple Silicon (8 GB+ for small models)
+  stars: 2,
   addedDate: '2026-09-04',
   status: 'listed',
   uses: ['chat'],
   url: 'ekorbia.com',
   tagline: {
-    en: 'Rust/Tauri privacy chat workspace, free, on-device engine on Mac',
-    de: 'Rust/Tauri-Privacy-Chat-Workspace, kostenlos, On-Device-Engine auf Mac',
-    fr: 'Espace de chat privé Rust/Tauri, gratuit, moteur local sur Mac',
-    ja: 'Rust/Tauri製の無料プライバシーチャットワークスペース、Mac版はオンデバイスエンジン',
-    zh: '基于 Rust/Tauri 的免费隐私聊天工作区，Mac 版内置本地推理引擎',
-    es: 'Espacio de chat privado Rust/Tauri, gratuito, motor local en Mac',
-    pt: 'Espaço de chat privado Rust/Tauri, gratuito, motor local no Mac',
-    ar: 'مساحة دردشة خاصة مبنية بـRust/Tauri، مجانية، محرك يعمل على الجهاز على Mac',
-    ko: 'Rust/Tauri 기반 무료 프라이버시 채팅 워크스페이스, Mac에서 온디바이스 엔진',
+    en: 'Free local AI app for Apple Silicon Macs with a built-in engine',
+    de: 'Kostenlose App für lokale KI auf Macs mit Apple Silicon, eigene Engine',
+    fr: 'App d’IA locale gratuite pour Mac Apple Silicon, moteur intégré',
+    ja: 'Apple Silicon Mac向けの無料ローカルAIアプリ、エンジン内蔵',
+    zh: '适用于 Apple Silicon Mac 的免费本地 AI 应用，内置引擎',
+    es: 'App gratuita de IA local para Mac con Apple Silicon y motor propio',
+    pt: 'App gratuito de IA local para Mac com Apple Silicon e mecanismo próprio',
+    ar: 'تطبيق مجاني للذكاء الاصطناعي المحلي لأجهزة Mac بمعالج Apple Silicon بمحرك مدمج',
+    ko: 'Apple Silicon Mac용 무료 로컬 AI 앱, 엔진 내장',
   },
   reviewSlug: 'ekorbia-review', // dedicated PromptQuorum review — pinned to #1 in the article index
-  // Comparison attributes: each value verified against the project's official README/site on 2026-09-20; a missing key = not stated there, never false.
+  // Comparison attributes: each value verified against the project's official README/site on 2026-12-13; a missing key = not stated there, never false.
   compare: { builtInEngine: true, ollama: true, customEndpoint: true, fileChat: true, voice: true },
-  lastVerifiedDate: '2026-09-07',
-  lastUpstreamUpdate: '2026-07-25', // GitHub release v0.7.1, read 2026-10-16
+  lastVerifiedDate: '2026-12-13',
+  lastUpstreamUpdate: '2026-12-05', // GitHub release v0.9.0 and last push, read 2026-12-13
   lastUpstreamUpdateSource: 'https://github.com/ekorbia/ekorbia-desktop/releases',
 }
