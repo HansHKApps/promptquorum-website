@@ -20,7 +20,7 @@ export const app: ToolRecord = {
   license: 'MIT',
   price: 'free', // SDK is free; model and Azure service usage is billed by the provider
   hardware: { ramGb: null, vramGb: null, cpuOnly: null }, // no RAM/GPU floor documented; depends entirely on the model backend the user attaches
-  stars: 14000, // github.com/microsoft/agent-framework showed "14.0k" on 2026-10-10 (rounded by GitHub, not an exact count)
+  stars: null, // unset 2026-12-13: GitHub now reports 321 stars against 2,688 forks, so no count is reliable; re-check later
   addedDate: '2026-10-10',
   status: 'listed',
   uses: ['build', 'agent'],

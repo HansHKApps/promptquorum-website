@@ -29,7 +29,7 @@
   <!-- Category 4: Knowledge & Retrieval -->
   <rect x="50" y="210" width="900" height="40" class="tier"/>
   <text x="60" y="235" class="tier-title">4. 지식 및 검색 (34개 도구)</text>
-  <text x="550" y="235" class="tier-desc">AnythingLLM, PrivateGPT, LlamaIndex, Haystack, Quivr...</text>
+  <text x="550" y="235" class="tier-desc">AnythingLLM, PrivateGPT, LlamaIndex, Haystack...</text>
 
   <!-- Category 5: Voice & Audio -->
   <rect x="50" y="260" width="900" height="40" class="tier"/>

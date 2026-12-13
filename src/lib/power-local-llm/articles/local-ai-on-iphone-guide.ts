@@ -8,7 +8,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-11-13',
-    dateModified: '2026-12-12',
+    dateModified: '2026-12-13',
     last_full_refresh: '2026-11-13',
     next_refresh_due: '2027-05-13',
     theme: 'Mobile & Edge LLMs',
@@ -611,7 +611,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Siri AI (iOS 27 beta):** Apple lists English, French, Japanese, Korean, Portuguese and Spanish to start, says it will not be initially available in the EU on iOS, and says some server-side features have daily usage limits. It is separate from the on-device chat apps in this guide.',
           '**What the framework offers (Apple, iOS 27 guide):** access to Apple Foundation Models and, through a Language Model protocol, cloud models such as Claude and Gemini or any provider that conforms to it; multimodal prompts that pass images with text; Vision tools such as OCR and barcode reading that a model can call on the device; and Dynamic Profiles for swapping models, tools and instructions in one session.',
           '**iOS 26 baseline (not re-verified in this refresh):** the framework first shipped with iOS 26. Look up Apple\'s current documentation for the context limit and supported features before you design around it.',
-          '**Private Cloud Compute:** Apple Intelligence can hand bigger requests to Apple\'s servers. Apple says data is never stored and used only for your request. That is not on-device processing, so treat "Apple Intelligence" and "offline" as different claims.',
+          '**Private Cloud Compute:** Apple Intelligence can hand bigger requests to Private Cloud Compute, which runs on Apple\'s servers and, for the most demanding tasks, on NVIDIA GPUs in Google Cloud. Apple says data is never stored and used only for your request. That is not on-device processing, so treat "Apple Intelligence" and "offline" as different claims.',
           '**Apps in this guide that use Apple\'s model:** [Locally AI](/power-local-llm/locally-ai-review) (chat front end), [Compass - Local AI](/power-local-llm/compass-local-ai-review) (chat and screenshot OCR), [Pajdo](/power-local-llm/pajdo-review) (Apple Health questions), [LocalMindAI](/power-local-llm/localmindai-review) (Apple\'s model or downloaded models), [Noema](/power-local-llm/noema-review) and [Reins](/power-local-llm/reins-review) (Apple Foundation Models as one backend), [Hillnote](/power-local-llm/hillnote-review) (notes), and [AI on Device](/power-local-llm/ai-on-device-review), which instead ships its own 3B model but requires an Apple Intelligence-compatible device.',
         ],
         callouts: [
@@ -766,7 +766,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[fullmoon](/power-local-llm/fullmoon-review): free, MIT, runs small models on Apple MLX, with no release since 28 January 2025 and no code change since 5 May 2025.',
           '[Maid](/power-local-llm/maid-review): open-source chat app that is Android-first; its iOS build was a sideload and our review dates iOS releases to version 2.0.7 in April 2025, so it is not an App Store option.',
           '[Aiko](/power-local-llm/aiko-review): still sold and useful for transcription, but its last update was 27 June 2026, which is over three months ago.',
-          'Other apps flagged quiet in this guide: [Atomic Bot](/power-local-llm/atomic-bot-review) (26 May 2026), [Chapper](/power-local-llm/chapper-review) (6 August 2026), [Enchanted](/power-local-llm/enchanted-review) (7 July 2026), [AI CutoutWerk](/power-local-llm/ai-cutoutwerk-review) (16 February 2026) and [pcAI Photo Retouch](/power-local-llm/pcai-photo-retouch-review) (20 February 2026).',
+          'Other apps flagged quiet in this guide: [Chapper](/power-local-llm/chapper-review) (6 August 2026), [Enchanted](/power-local-llm/enchanted-review) (7 July 2026), [AI CutoutWerk](/power-local-llm/ai-cutoutwerk-review) (16 February 2026) and [pcAI Photo Retouch](/power-local-llm/pcai-photo-retouch-review) (20 February 2026).',
         ],
         callouts: [
           {
@@ -950,7 +950,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Scrypted](/power-local-llm/scrypted-review): open-source camera and NVR platform that streams cameras to HomeKit, Google Home and Home Assistant, with optional local LLM summaries via llama.cpp. Limit: runs on your own server, and camera footage of other people raises legal duties in many places.',
           '[Nekoni](/power-local-llm/nekoni-review): self-hosted personal agent (Ollama, documents, scheduled skills) on a computer you own, which you chat with from an iPhone or browser over a direct encrypted link. Limit: needs a Mac or Linux machine running at all times.',
           '[Kai 9000](/power-local-llm/kai-9000-review) and [LLM Hub](/power-local-llm/llm-hub-review): assistants with persistent memory and an MCP-capable agent respectively. Limit: tool use and web search add network calls, so they are not offline features.',
-          '[Atomic Bot](/power-local-llm/atomic-bot-review): packages the open-source [OpenClaw review](/power-local-llm/openclaw-review) agent framework for desktop and mobile and can run locally or in the cloud. Limit: flagged quiet in this guide (last update 26 May 2026).',
         ],
       },
       remote: {
@@ -1391,7 +1390,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   de: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-11-13',
-    dateModified: '2026-12-12',
+    dateModified: '2026-12-13',
     last_full_refresh: '2026-11-13',
     next_refresh_due: '2027-05-13',
     theme: 'Mobile & Edge LLMs',
@@ -1994,7 +1993,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Siri AI (iOS-27-Beta):** Apple nennt zum Start Englisch, Französisch, Japanisch, Koreanisch, Portugiesisch und Spanisch, gibt an, dass es unter iOS zunächst nicht in der EU verfügbar sein wird, und gibt an, dass einige serverseitige Funktionen tägliche Nutzungslimits haben. Es ist von den On-Device-Chat-Apps in diesem Leitfaden getrennt.',
           '**Was das Framework bietet (Apple, iOS-27-Leitfaden):** Zugriff auf Apple Foundation Models und, über ein Language-Model-Protokoll, auf Cloud-Modelle wie Claude und Gemini oder jeden Anbieter, der dem Protokoll entspricht; multimodale Prompts, die Bilder mit Text übergeben; Vision-Werkzeuge wie OCR und Barcode-Erkennung, die ein Modell auf dem Gerät aufrufen kann; und Dynamic Profiles zum Austausch von Modellen, Werkzeugen und Anweisungen innerhalb einer Sitzung.',
           '**iOS-26-Basis (in dieser Aktualisierung nicht erneut geprüft):** Das Framework erschien erstmals mit iOS 26. Schlagen Sie in Apples aktueller Dokumentation das Kontextlimit und die unterstützten Funktionen nach, bevor Sie darauf aufbauen.',
-          '**Private Cloud Compute:** Apple Intelligence kann größere Anfragen an Apples Server weitergeben. Apple gibt an, dass die Daten nie gespeichert und nur für Ihre Anfrage verwendet werden. Das ist keine Verarbeitung auf dem Gerät, behandeln Sie „Apple Intelligence“ und „offline“ daher als unterschiedliche Aussagen.',
+          '**Private Cloud Compute:** Apple Intelligence kann größere Anfragen an Private Cloud Compute weitergeben; das läuft auf Apples Servern und bei den anspruchsvollsten Aufgaben auf NVIDIA-GPUs in der Google Cloud. Apple gibt an, dass die Daten nie gespeichert und nur für Ihre Anfrage verwendet werden. Das ist keine Verarbeitung auf dem Gerät, behandeln Sie „Apple Intelligence“ und „offline“ daher als unterschiedliche Aussagen.',
           '**Apps in diesem Leitfaden, die Apples Modell nutzen:** [Locally AI](/de/power-local-llm/locally-ai-review) (Chat-Oberfläche), [Compass - Local AI](/de/power-local-llm/compass-local-ai-review) (Chat und OCR für Screenshots), [Pajdo](/de/power-local-llm/pajdo-review) (Fragen zu Apple Health), [LocalMindAI](/de/power-local-llm/localmindai-review) (Apples Modell oder heruntergeladene Modelle), [Noema](/de/power-local-llm/noema-review) und [Reins](/de/power-local-llm/reins-review) (Apple Foundation Models als ein Backend), [Hillnote](/de/power-local-llm/hillnote-review) (Notizen) und [AI on Device](/de/power-local-llm/ai-on-device-review), das stattdessen ein eigenes 3B-Modell mitliefert, aber ein mit Apple Intelligence kompatibles Gerät voraussetzt.',
         ],
         callouts: [
@@ -2149,7 +2148,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[fullmoon](/de/power-local-llm/fullmoon-review): kostenlos, MIT, führt kleine Modelle auf Apple MLX aus, ohne Release seit dem 28. Januar 2025 und ohne Code-Änderung seit dem 5. Mai 2025.',
           '[Maid](/de/power-local-llm/maid-review): Open-Source-Chat-App, die Android zuerst bedient; ihr iOS-Build war ein Sideload, und unser Review datiert iOS-Releases bis Version 2.0.7 im April 2025, sie ist daher keine App-Store-Option.',
           '[Aiko](/de/power-local-llm/aiko-review): wird weiter verkauft und ist für Transkription nützlich, aber ihr letztes Update war am 27. Juni 2026, also vor mehr als drei Monaten.',
-          'Weitere in diesem Leitfaden als ruhend markierte Apps: [Atomic Bot](/de/power-local-llm/atomic-bot-review) (26. Mai 2026), [Chapper](/de/power-local-llm/chapper-review) (6. August 2026), [Enchanted](/de/power-local-llm/enchanted-review) (7. Juli 2026), [AI CutoutWerk](/de/power-local-llm/ai-cutoutwerk-review) (16. Februar 2026) und [pcAI Photo Retouch](/de/power-local-llm/pcai-photo-retouch-review) (20. Februar 2026).',
+          'Weitere in diesem Leitfaden als ruhend markierte Apps: [Chapper](/de/power-local-llm/chapper-review) (6. August 2026), [Enchanted](/de/power-local-llm/enchanted-review) (7. Juli 2026), [AI CutoutWerk](/de/power-local-llm/ai-cutoutwerk-review) (16. Februar 2026) und [pcAI Photo Retouch](/de/power-local-llm/pcai-photo-retouch-review) (20. Februar 2026).',
         ],
         callouts: [
           {
@@ -2333,7 +2332,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Scrypted](/de/power-local-llm/scrypted-review): Open-Source-Plattform für Kameras und NVR, die Kameras an HomeKit, Google Home und Home Assistant streamt, mit optionalen lokalen LLM-Zusammenfassungen über llama.cpp. Grenze: läuft auf Ihrem eigenen Server, und Kameraaufnahmen anderer Personen begründen vielerorts rechtliche Pflichten.',
           '[Nekoni](/de/power-local-llm/nekoni-review): selbst gehosteter persönlicher Agent (Ollama, Dokumente, geplante Skills) auf einem Computer, der Ihnen gehört, mit dem Sie über eine direkte verschlüsselte Verbindung vom iPhone oder Browser aus chatten. Grenze: braucht einen Mac oder Linux-Rechner, der durchgehend läuft.',
           '[Kai 9000](/de/power-local-llm/kai-9000-review) und [LLM Hub](/de/power-local-llm/llm-hub-review): Assistenten mit persistentem Gedächtnis beziehungsweise einem MCP-fähigen Agenten. Grenze: Werkzeugnutzung und Websuche erzeugen Netzwerkaufrufe, sie sind also keine Offline-Funktionen.',
-          '[Atomic Bot](/de/power-local-llm/atomic-bot-review): verpackt das Open-Source-Agenten-Framework [OpenClaw-Review](/de/power-local-llm/openclaw-review) für Desktop und Mobilgeräte und kann lokal oder in der Cloud laufen. Grenze: in diesem Leitfaden als ruhend markiert (letztes Update 26. Mai 2026).',
         ],
       },
       remote: {
@@ -2774,7 +2772,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   fr: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-11-13',
-    dateModified: '2026-12-12',
+    dateModified: '2026-12-13',
     last_full_refresh: '2026-11-13',
     next_refresh_due: '2027-05-13',
     theme: 'Mobile & Edge LLMs',
@@ -3377,7 +3375,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Siri AI (bêta iOS 27) :** Apple indique d\'abord l\'anglais, le français, le japonais, le coréen, le portugais et l\'espagnol, précise qu\'il ne sera pas disponible initialement dans l\'UE sur iOS, et que certaines fonctions côté serveur ont des limites d\'usage quotidiennes. Il est distinct des applications de conversation sur l\'appareil de ce guide.',
           '**Ce qu\'offre le framework (Apple, guide iOS 27) :** accès aux Apple Foundation Models et, via un protocole Language Model, à des modèles cloud comme Claude et Gemini ou à tout fournisseur qui s\'y conforme ; des invites multimodales qui transmettent des images avec du texte ; des outils Vision comme l\'OCR et la lecture de codes-barres qu\'un modèle peut appeler sur l\'appareil ; et des Dynamic Profiles pour changer de modèles, d\'outils et d\'instructions au sein d\'une même session.',
           '**Référence iOS 26 (non re-vérifiée lors de cette mise à jour) :** le framework est apparu avec iOS 26. Consultez la documentation actuelle d\'Apple pour la limite de contexte et les fonctions prises en charge avant de concevoir quoi que ce soit autour.',
-          '**Private Cloud Compute :** Apple Intelligence peut confier des requêtes plus lourdes aux serveurs d\'Apple. Apple indique que les données ne sont jamais conservées et servent uniquement à votre requête. Ce n\'est pas un traitement sur l\'appareil : considérez « Apple Intelligence » et « hors ligne » comme deux affirmations différentes.',
+          '**Private Cloud Compute :** Apple Intelligence peut confier des requêtes plus lourdes à Private Cloud Compute, qui fonctionne sur les serveurs d\'Apple et, pour les tâches les plus exigeantes, sur des GPU NVIDIA dans Google Cloud. Apple indique que les données ne sont jamais conservées et servent uniquement à votre requête. Ce n\'est pas un traitement sur l\'appareil : considérez « Apple Intelligence » et « hors ligne » comme deux affirmations différentes.',
           '**Applications de ce guide qui utilisent le modèle d\'Apple :** [Locally AI](/fr/power-local-llm/locally-ai-review) (interface de conversation), [Compass - Local AI](/fr/power-local-llm/compass-local-ai-review) (conversation et OCR de captures d\'écran), [Pajdo](/fr/power-local-llm/pajdo-review) (questions sur Apple Health), [LocalMindAI](/fr/power-local-llm/localmindai-review) (modèle d\'Apple ou modèles téléchargés), [Noema](/fr/power-local-llm/noema-review) et [Reins](/fr/power-local-llm/reins-review) (Apple Foundation Models comme l\'un des backends), [Hillnote](/fr/power-local-llm/hillnote-review) (notes), et [AI on Device](/fr/power-local-llm/ai-on-device-review), qui livre à la place son propre modèle de 3B mais exige un appareil compatible Apple Intelligence.',
         ],
         callouts: [
@@ -3532,7 +3530,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[fullmoon](/fr/power-local-llm/fullmoon-review) : gratuit, MIT, exécute de petits modèles sur Apple MLX, sans version depuis le 28 janvier 2025 et sans modification du code depuis le 5 mai 2025.',
           '[Maid](/fr/power-local-llm/maid-review) : application de conversation open source d\'abord pensée pour Android ; sa version iOS était à installer en sideload et notre analyse date les versions iOS jusqu\'à la 2.0.7 en avril 2025, ce n\'est donc pas une option App Store.',
           '[Aiko](/fr/power-local-llm/aiko-review) : toujours vendue et utile pour la transcription, mais sa dernière mise à jour date du 27 juin 2026, soit plus de trois mois.',
-          'Autres applications signalées comme peu actives dans ce guide : [Atomic Bot](/fr/power-local-llm/atomic-bot-review) (26 mai 2026), [Chapper](/fr/power-local-llm/chapper-review) (6 août 2026), [Enchanted](/fr/power-local-llm/enchanted-review) (7 juillet 2026), [AI CutoutWerk](/fr/power-local-llm/ai-cutoutwerk-review) (16 février 2026) et [pcAI Photo Retouch](/fr/power-local-llm/pcai-photo-retouch-review) (20 février 2026).',
+          'Autres applications signalées comme peu actives dans ce guide : [Chapper](/fr/power-local-llm/chapper-review) (6 août 2026), [Enchanted](/fr/power-local-llm/enchanted-review) (7 juillet 2026), [AI CutoutWerk](/fr/power-local-llm/ai-cutoutwerk-review) (16 février 2026) et [pcAI Photo Retouch](/fr/power-local-llm/pcai-photo-retouch-review) (20 février 2026).',
         ],
         callouts: [
           {
@@ -3716,7 +3714,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Scrypted](/fr/power-local-llm/scrypted-review) : plateforme open source de caméras et de NVR qui diffuse les caméras vers HomeKit, Google Home et Home Assistant, avec des résumés LLM locaux optionnels via llama.cpp. Limite : s\'exécute sur votre propre serveur, et les images de caméra montrant d\'autres personnes entraînent des obligations légales dans de nombreux pays.',
           '[Nekoni](/fr/power-local-llm/nekoni-review) : agent personnel auto-hébergé (Ollama, documents, compétences planifiées) sur un ordinateur dont vous êtes propriétaire, avec lequel vous discutez depuis un iPhone ou un navigateur via une liaison chiffrée directe. Limite : exige un Mac ou une machine Linux allumés en permanence.',
           '[Kai 9000](/fr/power-local-llm/kai-9000-review) et [LLM Hub](/fr/power-local-llm/llm-hub-review) : assistants avec respectivement une mémoire persistante et un agent compatible MCP. Limite : l\'usage d\'outils et la recherche web ajoutent des appels réseau, ce ne sont donc pas des fonctions hors ligne.',
-          '[Atomic Bot](/fr/power-local-llm/atomic-bot-review) : intègre le framework d\'agents open source [Test d\'OpenClaw](/fr/power-local-llm/openclaw-review) pour ordinateur et mobile et peut s\'exécuter en local ou dans le cloud. Limite : signalée comme peu active dans ce guide (dernière mise à jour le 26 mai 2026).',
         ],
       },
       remote: {
@@ -4157,7 +4154,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   ja: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-11-13',
-    dateModified: '2026-12-12',
+    dateModified: '2026-12-13',
     last_full_refresh: '2026-11-13',
     next_refresh_due: '2027-05-13',
     theme: 'Mobile & Edge LLMs',
@@ -4760,7 +4757,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Siri AI（iOS 27ベータ）：** Appleは、当初の対応言語として英語、フランス語、日本語、韓国語、ポルトガル語、スペイン語を挙げ、iOSではEUで当初は利用できないとし、一部のサーバー側機能には1日あたりの利用上限があると述べています。このガイドで扱うオンデバイスのチャットアプリとは別物です。',
           '**フレームワークが提供するもの（Apple、iOS 27ガイド）：** Apple Foundation Modelsへのアクセスと、Language Modelプロトコルを通じたClaudeやGeminiなどのクラウドモデル（またはそれに準拠する任意のプロバイダ）。画像とテキストを一緒に渡すマルチモーダルなプロンプト。モデルがデバイス上で呼び出せる、OCRやバーコード読み取りなどのVisionツール。そして、1つのセッションでモデル、ツール、指示を切り替えるためのDynamic Profilesです。',
           '**iOS 26のベースライン（今回の更新では再確認していません）：** このフレームワークは、iOS 26で最初に提供されました。これに合わせて設計する前に、コンテキスト上限と対応機能について、Appleの最新のドキュメントを確認してください。',
-          '**Private Cloud Compute：** Apple Intelligenceは、大きなリクエストをAppleのサーバーに引き渡すことがあります。Appleは、データは保存されず、リクエストのためだけに使われると述べています。これはオンデバイス処理ではないため、「Apple Intelligence」と「オフライン」は別々の主張として扱ってください。',
+          '**Private Cloud Compute：** Apple Intelligenceは、大きなリクエストをPrivate Cloud Computeに引き渡すことがあります。これはAppleのサーバー上で動き、最も負荷の高いタスクではGoogle Cloud上のNVIDIA GPUも使います。Appleは、データは保存されず、リクエストのためだけに使われると述べています。これはオンデバイス処理ではないため、「Apple Intelligence」と「オフライン」は別々の主張として扱ってください。',
           '**このガイドでAppleのモデルを使うアプリ：** [Locally AI](/ja/power-local-llm/locally-ai-review)（チャットのフロントエンド）、[Compass - Local AI](/ja/power-local-llm/compass-local-ai-review)（チャットとスクリーンショットのOCR）、[Pajdo](/ja/power-local-llm/pajdo-review)（Apple Healthに関する質問）、[LocalMindAI](/ja/power-local-llm/localmindai-review)（Appleのモデルまたはダウンロードしたモデル）、[Noema](/ja/power-local-llm/noema-review)と[Reins](/ja/power-local-llm/reins-review)（バックエンドの1つとしてのApple Foundation Models）、[Hillnote](/ja/power-local-llm/hillnote-review)（ノート）。また[AI on Device](/ja/power-local-llm/ai-on-device-review)は、独自の3Bモデルを同梱していますが、Apple Intelligence対応デバイスを必要とします。',
         ],
         callouts: [
@@ -4915,7 +4912,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[fullmoon](/ja/power-local-llm/fullmoon-review)：無料、MITライセンスで、Apple MLX上で小型モデルを動かします。2025年1月28日以降リリースがなく、2025年5月5日以降コードの変更もありません。',
           '[Maid](/ja/power-local-llm/maid-review)：Android優先のオープンソースのチャットアプリで、iOS版はサイドロードでした。当サイトのレビューは、iOSのリリースを2025年4月のバージョン2.0.7としており、App Storeの選択肢ではありません。',
           '[Aiko](/ja/power-local-llm/aiko-review)：今も販売されていて文字起こしに役立ちますが、最後の更新は2026年6月27日で、3か月以上前です。',
-          'このガイドで更新が止まっているとフラグを付けた他のアプリ：[Atomic Bot](/ja/power-local-llm/atomic-bot-review)（2026年5月26日）、[Chapper](/ja/power-local-llm/chapper-review)（2026年8月6日）、[Enchanted](/ja/power-local-llm/enchanted-review)（2026年7月7日）、[AI CutoutWerk](/ja/power-local-llm/ai-cutoutwerk-review)（2026年2月16日）、[pcAI Photo Retouch](/ja/power-local-llm/pcai-photo-retouch-review)（2026年2月20日）。',
+          'このガイドで更新が止まっているとフラグを付けた他のアプリ：[Chapper](/ja/power-local-llm/chapper-review)（2026年8月6日）、[Enchanted](/ja/power-local-llm/enchanted-review)（2026年7月7日）、[AI CutoutWerk](/ja/power-local-llm/ai-cutoutwerk-review)（2026年2月16日）、[pcAI Photo Retouch](/ja/power-local-llm/pcai-photo-retouch-review)（2026年2月20日）。',
         ],
         callouts: [
           {
@@ -5099,7 +5096,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Scrypted](/ja/power-local-llm/scrypted-review)：カメラをHomeKit、Google Home、Home Assistantにストリーミングする、オープンソースのカメラ・NVRプラットフォームで、llama.cppによる任意のローカルLLM要約があります。制限：自分のサーバーで動き、他人を映したカメラ映像は、多くの地域で法的な義務を伴います。',
           '[Nekoni](/ja/power-local-llm/nekoni-review)：自分のコンピュータ上で動くセルフホスト型のパーソナルエージェント（Ollama、ドキュメント、スケジュール実行のスキル）で、iPhoneまたはブラウザから、直接の暗号化リンク経由でチャットします。制限：常時稼働のMacまたはLinuxマシンが必要です。',
           '[Kai 9000](/ja/power-local-llm/kai-9000-review)と[LLM Hub](/ja/power-local-llm/llm-hub-review)：それぞれ、永続メモリを持つアシスタントと、MCP対応のエージェントです。制限：ツールの利用とWeb検索はネットワーク呼び出しを伴うため、オフライン機能ではありません。',
-          '[Atomic Bot](/ja/power-local-llm/atomic-bot-review)：オープンソースの[OpenClawレビュー](/ja/power-local-llm/openclaw-review)のエージェントフレームワークを、デスクトップとモバイル向けにパッケージ化し、ローカルでもクラウドでも動かせます。制限：このガイドで更新停止のフラグを付けています（最後の更新は2026年5月26日）。',
         ],
       },
       remote: {
@@ -5540,7 +5536,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   zh: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-11-13',
-    dateModified: '2026-12-12',
+    dateModified: '2026-12-13',
     last_full_refresh: '2026-11-13',
     next_refresh_due: '2027-05-13',
     theme: 'Mobile & Edge LLMs',
@@ -5892,7 +5888,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Siri AI（iOS 27测试版）：** Apple列出的起步语言为英语、法语、日语、韩语、葡萄牙语和西班牙语，并表示在iOS上初期不会在欧盟提供，还表示部分服务器端功能设有每日使用上限。它与本指南中的设备端聊天应用是两回事。',
           '**框架提供什么（Apple，iOS 27指南）：** 可访问Apple Foundation Models，并通过Language Model协议访问Claude和Gemini等云端模型或任何符合该协议的提供方；可同时传入图像和文字的多模态提示；模型可在设备上调用的Vision工具，如OCR和条码识别；以及用于在同一会话中切换模型、工具和指令的Dynamic Profiles。',
           '**iOS 26基线（本次更新未重新核实）：** 该框架最早随iOS 26发布。在围绕它做设计之前，请查阅Apple当前的文档，了解上下文限制和支持的功能。',
-          '**Private Cloud Compute：** Apple Intelligence可以把较大的请求交给Apple的服务器处理。Apple表示数据不会被存储，仅用于你的请求。这不是设备端处理，因此请把“Apple Intelligence”和“离线”视为两种不同的说法。',
+          '**Private Cloud Compute：** Apple Intelligence可以把较大的请求交给Private Cloud Compute处理，它运行在Apple的服务器上，要求最高的任务则运行在Google Cloud的NVIDIA GPU上。Apple表示数据不会被存储，仅用于你的请求。这不是设备端处理，因此请把“Apple Intelligence”和“离线”视为两种不同的说法。',
           '**本指南中使用Apple模型的应用：** [Locally AI](/zh/power-local-llm/locally-ai-review)（聊天前端）、[Compass - Local AI](/zh/power-local-llm/compass-local-ai-review)（聊天和截图OCR）、[Pajdo](/zh/power-local-llm/pajdo-review)（Apple健康问题）、[LocalMindAI](/zh/power-local-llm/localmindai-review)（Apple的模型或下载的模型）、[Noema](/zh/power-local-llm/noema-review)和[Reins](/zh/power-local-llm/reins-review)（Apple Foundation Models作为其中一个后端）、[Hillnote](/zh/power-local-llm/hillnote-review)（笔记），以及[AI on Device](/zh/power-local-llm/ai-on-device-review)——它自带一个3B模型，但要求设备兼容Apple Intelligence。',
         ],
         callouts: [
@@ -6015,7 +6011,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[fullmoon](/zh/power-local-llm/fullmoon-review)：免费、MIT，在Apple MLX上运行小模型，自2025年1月28日起没有发布新版本，自2025年5月5日起没有代码变更。',
           '[Maid](/zh/power-local-llm/maid-review)：安卓优先的开源聊天应用；它的iOS版本需要侧载，而我们的评测把iOS版本的发布时间定为2025年4月的2.0.7版，因此它不是App Store上的选项。',
           '[Aiko](/zh/power-local-llm/aiko-review)：仍在销售，对转录很有用，但它最后一次更新是2026年6月27日，已超过三个月。',
-          '本指南中标记为久未更新的其他应用：[Atomic Bot](/zh/power-local-llm/atomic-bot-review)（2026年5月26日）、[Chapper](/zh/power-local-llm/chapper-review)（2026年8月6日）、[Enchanted](/zh/power-local-llm/enchanted-review)（2026年7月7日）、[AI CutoutWerk](/zh/power-local-llm/ai-cutoutwerk-review)（2026年2月16日）和[pcAI Photo Retouch](/zh/power-local-llm/pcai-photo-retouch-review)（2026年2月20日）。',
+          '本指南中标记为久未更新的其他应用：[Chapper](/zh/power-local-llm/chapper-review)（2026年8月6日）、[Enchanted](/zh/power-local-llm/enchanted-review)（2026年7月7日）、[AI CutoutWerk](/zh/power-local-llm/ai-cutoutwerk-review)（2026年2月16日）和[pcAI Photo Retouch](/zh/power-local-llm/pcai-photo-retouch-review)（2026年2月20日）。',
         ],
         callouts: [
           {
@@ -6199,7 +6195,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Scrypted](/zh/power-local-llm/scrypted-review)：开源的摄像头和NVR平台，把摄像头串流到HomeKit、Google Home和Home Assistant，并可通过llama.cpp提供可选的本地LLM摘要。局限：运行在你自己的服务器上，而且拍摄他人的摄像头画面在许多地方会带来法律义务。',
           '[Nekoni](/zh/power-local-llm/nekoni-review)：运行在你自己电脑上的自托管个人智能体（Ollama、文档、定时技能），你可以通过直连的加密链路，从iPhone或浏览器与它聊天。局限：需要一台始终开机的Mac或Linux机器。',
           '[Kai 9000](/zh/power-local-llm/kai-9000-review)和[LLM Hub](/zh/power-local-llm/llm-hub-review)：分别是带持久记忆的助手和支持MCP的智能体。局限：工具调用和网页搜索会增加网络请求，因此它们不属于离线功能。',
-          '[Atomic Bot](/zh/power-local-llm/atomic-bot-review)：把开源的[OpenClaw评测](/zh/power-local-llm/openclaw-review)智能体框架打包用于桌面和移动端，可在本地或云端运行。局限：本指南将其标记为久未更新（最后一次更新为2026年5月26日）。',
         ],
       },
       remote: {
@@ -6481,7 +6476,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   es: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-11-13',
-    dateModified: '2026-12-12',
+    dateModified: '2026-12-13',
     last_full_refresh: '2026-11-13',
     next_refresh_due: '2027-05-13',
     theme: 'Mobile & Edge LLMs',
@@ -7084,7 +7079,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Siri AI (beta de iOS 27):** Apple indica inglés, francés, japonés, coreano, portugués y español para empezar, dice que al principio no estará disponible en la UE en iOS y que algunas funciones del lado del servidor tienen límites diarios de uso. Es independiente de las apps de chat en el dispositivo de esta guía.',
           '**Qué ofrece el framework (Apple, guía de iOS 27):** acceso a Apple Foundation Models y, mediante un protocolo Language Model, a modelos en la nube como Claude y Gemini o a cualquier proveedor que lo cumpla; prompts multimodales que pasan imágenes junto con texto; herramientas de Vision como OCR y lectura de códigos de barras que un modelo puede llamar en el dispositivo; y Dynamic Profiles para cambiar modelos, herramientas e instrucciones en una misma sesión.',
           '**Base de iOS 26 (no se volvió a verificar en esta actualización):** el framework se lanzó por primera vez con iOS 26. Consulta la documentación actual de Apple sobre el límite de contexto y las funciones admitidas antes de diseñar en torno a él.',
-          '**Private Cloud Compute:** Apple Intelligence puede pasar las solicitudes más grandes a los servidores de Apple. Apple dice que los datos nunca se almacenan y se usan solo para tu solicitud. Eso no es procesamiento en el dispositivo, así que trata "Apple Intelligence" y "sin conexión" como afirmaciones distintas.',
+          '**Private Cloud Compute:** Apple Intelligence puede pasar las solicitudes más grandes a Private Cloud Compute, que funciona en los servidores de Apple y, para las tareas más exigentes, en GPU NVIDIA en Google Cloud. Apple dice que los datos nunca se almacenan y se usan solo para tu solicitud. Eso no es procesamiento en el dispositivo, así que trata "Apple Intelligence" y "sin conexión" como afirmaciones distintas.',
           '**Apps de esta guía que usan el modelo de Apple:** [Locally AI](/es/power-local-llm/locally-ai-review) (interfaz de chat), [Compass - Local AI](/es/power-local-llm/compass-local-ai-review) (chat y OCR de capturas), [Pajdo](/es/power-local-llm/pajdo-review) (preguntas sobre Apple Health), [LocalMindAI](/es/power-local-llm/localmindai-review) (modelo de Apple o modelos descargados), [Noema](/es/power-local-llm/noema-review) y [Reins](/es/power-local-llm/reins-review) (Apple Foundation Models como un backend más), [Hillnote](/es/power-local-llm/hillnote-review) (notas) y [AI on Device](/es/power-local-llm/ai-on-device-review), que en cambio incluye su propio modelo de 3B pero requiere un dispositivo compatible con Apple Intelligence.',
         ],
         callouts: [
@@ -7239,7 +7234,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[fullmoon](/es/power-local-llm/fullmoon-review): gratuita, MIT, ejecuta modelos pequeños con Apple MLX, sin versión nueva desde el 28 de enero de 2025 y sin cambios de código desde el 5 de mayo de 2025.',
           '[Maid](/es/power-local-llm/maid-review): app de chat de código abierto que prioriza Android; su versión para iOS era de sideload y nuestra reseña fecha las versiones de iOS en la 2.0.7 de abril de 2025, así que no es una opción de la App Store.',
           '[Aiko](/es/power-local-llm/aiko-review): sigue a la venta y es útil para transcribir, pero su última actualización fue el 27 de junio de 2026, hace más de tres meses.',
-          'Otras apps marcadas como inactivas en esta guía: [Atomic Bot](/es/power-local-llm/atomic-bot-review) (26 de mayo de 2026), [Chapper](/es/power-local-llm/chapper-review) (6 de agosto de 2026), [Enchanted](/es/power-local-llm/enchanted-review) (7 de julio de 2026), [AI CutoutWerk](/es/power-local-llm/ai-cutoutwerk-review) (16 de febrero de 2026) y [pcAI Photo Retouch](/es/power-local-llm/pcai-photo-retouch-review) (20 de febrero de 2026).',
+          'Otras apps marcadas como inactivas en esta guía: [Chapper](/es/power-local-llm/chapper-review) (6 de agosto de 2026), [Enchanted](/es/power-local-llm/enchanted-review) (7 de julio de 2026), [AI CutoutWerk](/es/power-local-llm/ai-cutoutwerk-review) (16 de febrero de 2026) y [pcAI Photo Retouch](/es/power-local-llm/pcai-photo-retouch-review) (20 de febrero de 2026).',
         ],
         callouts: [
           {
@@ -7423,7 +7418,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Scrypted](/es/power-local-llm/scrypted-review): plataforma de cámaras y NVR de código abierto que transmite cámaras a HomeKit, Google Home y Home Assistant, con resúmenes LLM locales opcionales mediante llama.cpp. Límite: se ejecuta en tu propio servidor, y las grabaciones de cámaras de otras personas conllevan obligaciones legales en muchos lugares.',
           '[Nekoni](/es/power-local-llm/nekoni-review): agente personal autoalojado (Ollama, documentos, habilidades programadas) en un ordenador tuyo, con el que chateas desde un iPhone o un navegador mediante un enlace cifrado directo. Límite: necesita un Mac o una máquina Linux encendidos en todo momento.',
           '[Kai 9000](/es/power-local-llm/kai-9000-review) y [LLM Hub](/es/power-local-llm/llm-hub-review): asistentes con memoria persistente y con un agente compatible con MCP, respectivamente. Límite: el uso de herramientas y la búsqueda web añaden llamadas de red, así que no son funciones sin conexión.',
-          '[Atomic Bot](/es/power-local-llm/atomic-bot-review): empaqueta el framework de agentes de código abierto [Reseña de OpenClaw](/es/power-local-llm/openclaw-review) para escritorio y móvil y puede ejecutarse en local o en la nube. Límite: marcada como inactiva en esta guía (última actualización el 26 de mayo de 2026).',
         ],
       },
       remote: {
@@ -7864,7 +7858,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   pt: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-11-13',
-    dateModified: '2026-12-12',
+    dateModified: '2026-12-13',
     last_full_refresh: '2026-11-13',
     next_refresh_due: '2027-05-13',
     theme: 'Mobile & Edge LLMs',
@@ -8467,7 +8461,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Siri AI (beta do iOS 27):** a Apple lista inglês, francês, japonês, coreano, português e espanhol para começar, diz que não estará inicialmente disponível na UE no iOS e diz que alguns recursos do lado do servidor têm limites diários de uso. Ela é separada dos apps de chat no dispositivo deste guia.',
           '**O que o framework oferece (Apple, guia do iOS 27):** acesso ao Apple Foundation Models e, por meio de um protocolo Language Model, a modelos de nuvem como Claude e Gemini ou a qualquer provedor que o implemente; prompts multimodais que enviam imagens junto com texto; ferramentas Vision, como OCR e leitura de código de barras, que um modelo pode chamar no dispositivo; e Dynamic Profiles para trocar modelos, ferramentas e instruções em uma mesma sessão.',
           '**Base do iOS 26 (não reverificada nesta atualização):** o framework foi lançado com o iOS 26. Consulte a documentação atual da Apple sobre o limite de contexto e os recursos suportados antes de basear um projeto nele.',
-          '**Private Cloud Compute:** o Apple Intelligence pode encaminhar pedidos maiores aos servidores da Apple. A Apple diz que os dados nunca são armazenados e são usados apenas para o seu pedido. Isso não é processamento no dispositivo, então trate "Apple Intelligence" e "offline" como afirmações diferentes.',
+          '**Private Cloud Compute:** o Apple Intelligence pode encaminhar pedidos maiores ao Private Cloud Compute, que roda nos servidores da Apple e, nas tarefas mais exigentes, em GPUs NVIDIA no Google Cloud. A Apple diz que os dados nunca são armazenados e são usados apenas para o seu pedido. Isso não é processamento no dispositivo, então trate "Apple Intelligence" e "offline" como afirmações diferentes.',
           '**Apps deste guia que usam o modelo da Apple:** [Locally AI](/pt/power-local-llm/locally-ai-review) (interface de chat), [Compass - Local AI](/pt/power-local-llm/compass-local-ai-review) (chat e OCR de capturas de tela), [Pajdo](/pt/power-local-llm/pajdo-review) (perguntas sobre o Apple Saúde), [LocalMindAI](/pt/power-local-llm/localmindai-review) (modelo da Apple ou modelos baixados), [Noema](/pt/power-local-llm/noema-review) e [Reins](/pt/power-local-llm/reins-review) (Apple Foundation Models como um dos backends), [Hillnote](/pt/power-local-llm/hillnote-review) (notas) e [AI on Device](/pt/power-local-llm/ai-on-device-review), que em vez disso traz o seu próprio modelo de 3B, mas exige um dispositivo compatível com o Apple Intelligence.',
         ],
         callouts: [
@@ -8622,7 +8616,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[fullmoon](/pt/power-local-llm/fullmoon-review): gratuito, MIT, executa modelos pequenos no Apple MLX, sem versão desde 28 de janeiro de 2025 e sem alteração de código desde 5 de maio de 2025.',
           '[Maid](/pt/power-local-llm/maid-review): app de chat de código aberto que prioriza o Android; a versão para iOS era um sideload e a nossa análise data as versões para iOS até a 2.0.7, em abril de 2025, então não é uma opção da App Store.',
           '[Aiko](/pt/power-local-llm/aiko-review): ainda à venda e útil para transcrição, mas a última atualização foi em 27 de junho de 2026, há mais de três meses.',
-          'Outros apps sinalizados como parados neste guia: [Atomic Bot](/pt/power-local-llm/atomic-bot-review) (26 de maio de 2026), [Chapper](/pt/power-local-llm/chapper-review) (6 de agosto de 2026), [Enchanted](/pt/power-local-llm/enchanted-review) (7 de julho de 2026), [AI CutoutWerk](/pt/power-local-llm/ai-cutoutwerk-review) (16 de fevereiro de 2026) e [pcAI Photo Retouch](/pt/power-local-llm/pcai-photo-retouch-review) (20 de fevereiro de 2026).',
+          'Outros apps sinalizados como parados neste guia: [Chapper](/pt/power-local-llm/chapper-review) (6 de agosto de 2026), [Enchanted](/pt/power-local-llm/enchanted-review) (7 de julho de 2026), [AI CutoutWerk](/pt/power-local-llm/ai-cutoutwerk-review) (16 de fevereiro de 2026) e [pcAI Photo Retouch](/pt/power-local-llm/pcai-photo-retouch-review) (20 de fevereiro de 2026).',
         ],
         callouts: [
           {
@@ -8806,7 +8800,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Scrypted](/pt/power-local-llm/scrypted-review): plataforma de câmeras e NVR de código aberto que transmite câmeras para o HomeKit, o Google Home e o Home Assistant, com resumos opcionais por LLM local via llama.cpp. Limite: roda no seu próprio servidor, e imagens de câmeras com outras pessoas geram deveres legais em muitos lugares.',
           '[Nekoni](/pt/power-local-llm/nekoni-review): agente pessoal auto-hospedado (Ollama, documentos, skills agendadas) em um computador seu, com o qual você conversa a partir de um iPhone ou navegador por um link criptografado direto. Limite: exige um Mac ou uma máquina Linux ligada o tempo todo.',
           '[Kai 9000](/pt/power-local-llm/kai-9000-review) e [LLM Hub](/pt/power-local-llm/llm-hub-review): assistentes com memória persistente e com um agente compatível com MCP, respectivamente. Limite: o uso de ferramentas e a busca na web acrescentam chamadas de rede, então não são recursos offline.',
-          '[Atomic Bot](/pt/power-local-llm/atomic-bot-review): empacota o framework de agentes de código aberto [análise do OpenClaw](/pt/power-local-llm/openclaw-review) para desktop e celular e pode rodar localmente ou na nuvem. Limite: sinalizado como parado neste guia (última atualização em 26 de maio de 2026).',
         ],
       },
       remote: {
@@ -9247,7 +9240,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   ar: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-11-13',
-    dateModified: '2026-12-12',
+    dateModified: '2026-12-13',
     last_full_refresh: '2026-11-13',
     next_refresh_due: '2027-05-13',
     theme: 'Mobile & Edge LLMs',
@@ -9850,7 +9843,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Siri AI (النسخة التجريبية من iOS 27):** تذكر Apple الإنجليزية والفرنسية واليابانية والكورية والبرتغالية والإسبانية للبداية، وتقول إنه لن يتوفر مبدئياً في الاتحاد الأوروبي على iOS، وإن لبعض الميزات من جهة الخادم حدوداً يومية للاستخدام. وهو منفصل عن تطبيقات الدردشة على الجهاز في هذا الدليل.',
           '**ما يقدّمه الإطار (Apple، دليل iOS 27):** الوصول إلى Apple Foundation Models، وعبر بروتوكول Language Model الوصول إلى نماذج سحابية مثل Claude وGemini أو أي مزوّد يتوافق معه؛ وطلبات متعددة الوسائط تمرّر الصور مع النص؛ وأدوات Vision مثل OCR وقراءة الباركود التي يستطيع النموذج استدعاءها على الجهاز؛ وDynamic Profiles لتبديل النماذج والأدوات والتعليمات داخل جلسة واحدة.',
           '**الأساس في iOS 26 (لم يُعَد التحقق منه في هذا التحديث):** صدر الإطار أول مرة مع iOS 26. راجع وثائق Apple الحالية لمعرفة حد السياق والميزات المدعومة قبل أن تبني تصميمك عليه.',
-          '**Private Cloud Compute:** يمكن لـ Apple Intelligence تمرير الطلبات الأكبر إلى خوادم Apple. تقول Apple إن البيانات لا تُخزَّن أبداً وتُستخدم لطلبك فقط. وهذا ليس معالجة على الجهاز، لذا اعتبر "Apple Intelligence" و"دون اتصال" ادعاءين مختلفين.',
+          '**Private Cloud Compute:** يمكن لـ Apple Intelligence تمرير الطلبات الأكبر إلى Private Cloud Compute، الذي يعمل على خوادم Apple، وعلى وحدات NVIDIA GPU في Google Cloud لأكثر المهام تطلباً. تقول Apple إن البيانات لا تُخزَّن أبداً وتُستخدم لطلبك فقط. وهذا ليس معالجة على الجهاز، لذا اعتبر "Apple Intelligence" و"دون اتصال" ادعاءين مختلفين.',
           '**التطبيقات في هذا الدليل التي تستخدم نموذج Apple:** [Locally AI](/ar/power-local-llm/locally-ai-review) (واجهة دردشة)، [Compass - Local AI](/ar/power-local-llm/compass-local-ai-review) (دردشة وOCR للقطات الشاشة)، [Pajdo](/ar/power-local-llm/pajdo-review) (أسئلة Apple Health)، [LocalMindAI](/ar/power-local-llm/localmindai-review) (نموذج Apple أو نماذج منزَّلة)، [Noema](/ar/power-local-llm/noema-review) و[Reins](/ar/power-local-llm/reins-review) (Apple Foundation Models كواجهة خلفية واحدة)، [Hillnote](/ar/power-local-llm/hillnote-review) (الملاحظات)، و[AI on Device](/ar/power-local-llm/ai-on-device-review) الذي يضمّن بدلاً من ذلك نموذج 3B خاصاً به لكنه يتطلب جهازاً متوافقاً مع Apple Intelligence.',
         ],
         callouts: [
@@ -10005,7 +9998,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[fullmoon](/ar/power-local-llm/fullmoon-review): مجاني، MIT، يشغّل نماذج صغيرة على Apple MLX، بلا إصدار منذ 28 يناير 2025 وبلا تغيير في الشيفرة منذ 5 مايو 2025.',
           '[Maid](/ar/power-local-llm/maid-review): تطبيق دردشة مفتوح المصدر يعطي الأولوية لـ Android؛ وكانت نسخة iOS منه تُثبَّت جانبياً وتؤرّخ مراجعتنا إصدارات iOS حتى الإصدار 2.0.7 في أبريل 2025، فهو ليس خياراً على App Store.',
           '[Aiko](/ar/power-local-llm/aiko-review): ما زال يُباع ومفيداً للتفريغ النصي، لكن آخر تحديث له كان في 27 يونيو 2026، أي قبل أكثر من ثلاثة أشهر.',
-          'تطبيقات أخرى مصنَّفة هادئة في هذا الدليل: [Atomic Bot](/ar/power-local-llm/atomic-bot-review) (26 مايو 2026)، و[Chapper](/ar/power-local-llm/chapper-review) (6 أغسطس 2026)، و[Enchanted](/ar/power-local-llm/enchanted-review) (7 يوليو 2026)، و[AI CutoutWerk](/ar/power-local-llm/ai-cutoutwerk-review) (16 فبراير 2026)، و[pcAI Photo Retouch](/ar/power-local-llm/pcai-photo-retouch-review) (20 فبراير 2026).',
+          'تطبيقات أخرى مصنَّفة هادئة في هذا الدليل: [Chapper](/ar/power-local-llm/chapper-review) (6 أغسطس 2026)، و[Enchanted](/ar/power-local-llm/enchanted-review) (7 يوليو 2026)، و[AI CutoutWerk](/ar/power-local-llm/ai-cutoutwerk-review) (16 فبراير 2026)، و[pcAI Photo Retouch](/ar/power-local-llm/pcai-photo-retouch-review) (20 فبراير 2026).',
         ],
         callouts: [
           {
@@ -10189,7 +10182,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Scrypted](/ar/power-local-llm/scrypted-review): منصة كاميرات وNVR مفتوحة المصدر تبثّ الكاميرات إلى HomeKit وGoogle Home وHome Assistant، مع ملخصات LLM محلية اختيارية عبر llama.cpp. القيد: تعمل على خادمك الخاص، وتصوير الآخرين بالكاميرات يرتّب التزامات قانونية في أماكن كثيرة.',
           '[Nekoni](/ar/power-local-llm/nekoni-review): وكيل شخصي مستضاف ذاتياً (Ollama ومستندات ومهارات مجدولة) على حاسوب تملكه، تتحدث معه من iPhone أو متصفح عبر رابط مشفّر مباشر. القيد: يحتاج إلى جهاز Mac أو Linux يعمل طوال الوقت.',
           '[Kai 9000](/ar/power-local-llm/kai-9000-review) و[LLM Hub](/ar/power-local-llm/llm-hub-review): مساعدان بذاكرة دائمة ووكيل يدعم MCP على التوالي. القيد: استخدام الأدوات والبحث على الويب يضيفان استدعاءات شبكة، فليسا من ميزات العمل دون اتصال.',
-          '[Atomic Bot](/ar/power-local-llm/atomic-bot-review): يحزّم إطار الوكلاء المفتوح المصدر [مراجعة OpenClaw](/ar/power-local-llm/openclaw-review) لسطح المكتب والجوال ويمكنه العمل محلياً أو في السحابة. القيد: مصنَّف هادئاً في هذا الدليل (آخر تحديث 26 مايو 2026).',
         ],
       },
       remote: {
@@ -10630,7 +10622,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   ko: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-11-13',
-    dateModified: '2026-12-12',
+    dateModified: '2026-12-13',
     last_full_refresh: '2026-11-13',
     next_refresh_due: '2027-05-13',
     theme: 'Mobile & Edge LLMs',
@@ -11233,7 +11225,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Siri AI(iOS 27 베타):** Apple은 시작 언어로 영어, 프랑스어, 일본어, 한국어, 포르투갈어, 스페인어를 들고, iOS에서는 처음에 EU에서 제공되지 않으며, 일부 서버 측 기능에는 일일 사용 한도가 있다고 밝힙니다. 이 가이드의 온디바이스 채팅 앱과는 별개입니다.',
           '**프레임워크가 제공하는 것(Apple, iOS 27 가이드):** Apple Foundation Models 접근, 그리고 Language Model 프로토콜을 통한 Claude, Gemini 같은 클라우드 모델이나 이 프로토콜을 따르는 모든 제공자 접근. 이미지를 텍스트와 함께 전달하는 멀티모달 프롬프트. 모델이 기기에서 호출할 수 있는 OCR, 바코드 읽기 같은 Vision 도구. 한 세션에서 모델, 도구, 지침을 바꿔 끼우는 Dynamic Profiles.',
           '**iOS 26 기준(이번 갱신에서 다시 확인하지 않음):** 이 프레임워크는 iOS 26에서 처음 출시되었습니다. 이를 바탕으로 설계하기 전에 컨텍스트 한도와 지원 기능은 Apple의 최신 문서에서 확인하십시오.',
-          '**Private Cloud Compute:** Apple Intelligence는 더 큰 요청을 Apple의 서버로 넘길 수 있습니다. Apple은 데이터가 저장되지 않고 요청 처리에만 사용된다고 밝힙니다. 이는 온디바이스 처리가 아니므로 "Apple Intelligence"와 "오프라인"은 서로 다른 주장으로 취급하십시오.',
+          '**Private Cloud Compute:** Apple Intelligence는 더 큰 요청을 Private Cloud Compute로 넘길 수 있으며, 이는 Apple의 서버에서 실행되고 가장 까다로운 작업은 Google Cloud의 NVIDIA GPU에서 실행됩니다. Apple은 데이터가 저장되지 않고 요청 처리에만 사용된다고 밝힙니다. 이는 온디바이스 처리가 아니므로 "Apple Intelligence"와 "오프라인"은 서로 다른 주장으로 취급하십시오.',
           '**이 가이드에서 Apple의 모델을 사용하는 앱:** [Locally AI](/ko/power-local-llm/locally-ai-review)(채팅 프런트엔드), [Compass - Local AI](/ko/power-local-llm/compass-local-ai-review)(채팅과 스크린샷 OCR), [Pajdo](/ko/power-local-llm/pajdo-review)(Apple 건강 질문), [LocalMindAI](/ko/power-local-llm/localmindai-review)(Apple의 모델 또는 내려받은 모델), [Noema](/ko/power-local-llm/noema-review)와 [Reins](/ko/power-local-llm/reins-review)(Apple Foundation Models를 백엔드 중 하나로 사용), [Hillnote](/ko/power-local-llm/hillnote-review)(노트), 그리고 자체 3B 모델을 내장하지만 Apple Intelligence 호환 기기를 요구하는 [AI on Device](/ko/power-local-llm/ai-on-device-review).',
         ],
         callouts: [
@@ -11388,7 +11380,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[fullmoon](/ko/power-local-llm/fullmoon-review): 무료, MIT, Apple MLX에서 소형 모델을 실행하며, 2025년 1월 28일 이후 릴리스가 없고 2025년 5월 5일 이후 코드 변경이 없습니다.',
           '[Maid](/ko/power-local-llm/maid-review): Android 우선인 오픈소스 채팅 앱으로, iOS 빌드는 사이드로드였고 우리 리뷰는 iOS 릴리스를 2025년 4월의 버전 2.0.7로 기록하므로 App Store 선택지가 아닙니다.',
           '[Aiko](/ko/power-local-llm/aiko-review): 여전히 판매 중이며 전사에 유용하지만, 마지막 업데이트가 2026년 6월 27일이라 석 달이 넘었습니다.',
-          '이 가이드에서 업데이트가 뜸하다고 표시한 다른 앱: [Atomic Bot](/ko/power-local-llm/atomic-bot-review)(2026년 5월 26일), [Chapper](/ko/power-local-llm/chapper-review)(2026년 8월 6일), [Enchanted](/ko/power-local-llm/enchanted-review)(2026년 7월 7일), [AI CutoutWerk](/ko/power-local-llm/ai-cutoutwerk-review)(2026년 2월 16일), [pcAI Photo Retouch](/ko/power-local-llm/pcai-photo-retouch-review)(2026년 2월 20일).',
+          '이 가이드에서 업데이트가 뜸하다고 표시한 다른 앱: [Chapper](/ko/power-local-llm/chapper-review)(2026년 8월 6일), [Enchanted](/ko/power-local-llm/enchanted-review)(2026년 7월 7일), [AI CutoutWerk](/ko/power-local-llm/ai-cutoutwerk-review)(2026년 2월 16일), [pcAI Photo Retouch](/ko/power-local-llm/pcai-photo-retouch-review)(2026년 2월 20일).',
         ],
         callouts: [
           {
@@ -11572,7 +11564,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Scrypted](/ko/power-local-llm/scrypted-review): 카메라를 HomeKit, Google Home, Home Assistant로 스트리밍하는 오픈소스 카메라·NVR 플랫폼으로, llama.cpp를 통한 선택적 로컬 LLM 요약을 제공합니다. 한계: 내 서버에서 실행되며, 다른 사람이 찍힌 카메라 영상에는 여러 지역에서 법적 의무가 따릅니다.',
           '[Nekoni](/ko/power-local-llm/nekoni-review): 내가 소유한 컴퓨터에서 실행하는 셀프 호스팅 개인 에이전트(Ollama, 문서, 예약 스킬)로, iPhone이나 브라우저에서 직접 암호화 연결로 채팅합니다. 한계: 항상 켜져 있는 Mac 또는 Linux 머신이 필요합니다.',
           '[Kai 9000](/ko/power-local-llm/kai-9000-review)과 [LLM Hub](/ko/power-local-llm/llm-hub-review): 각각 영구 메모리를 갖춘 어시스턴트와 MCP를 지원하는 에이전트. 한계: 도구 사용과 웹 검색은 네트워크 호출을 추가하므로 오프라인 기능이 아닙니다.',
-          '[Atomic Bot](/ko/power-local-llm/atomic-bot-review): 오픈소스 [OpenClaw 리뷰](/ko/power-local-llm/openclaw-review) 에이전트 프레임워크를 데스크톱과 모바일용으로 패키징하며 로컬 또는 클라우드에서 실행할 수 있습니다. 한계: 이 가이드에서 업데이트가 뜸하다고 표시됨(마지막 업데이트 2026년 5월 26일).',
         ],
       },
       remote: {

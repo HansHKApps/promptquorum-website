@@ -11,13 +11,13 @@ export const app: ToolRecord = {
   categories: ['document-pdf-chat', 'general-chat-clients'],
   interfaces: ['mobile'],
   locality: 'local',
-  platforms: ['ios', 'android'],
+  platforms: ['android'], // anythingllm.com/mobile offers only Google Play and an APK, read 2026-12-13
   worksWith: null,
   engine: 'external',
-  license: 'MIT',
+  license: 'GPL-3.0', // Mintplex-Labs/anythingllm-mobile repo license, read 2026-12-13
   price: 'free',
   hardware: { ramGb: null, vramGb: null, cpuOnly: true }, // checked docs.anythingllm.com/mobile/overview and Google Play listing 2026-09-13 — no documented Android version, RAM, or storage minimum for the mobile app; Android-only, runs an on-device embedding model + vector DB for RAG, no GPU required
-  stars: 65608,
+  stars: 225, // Mintplex-Labs/anythingllm-mobile (mobile repo, not the desktop one), GitHub API 2026-12-13
   addedDate: '2026-09-04',
   status: 'listed',
   uses: ['phone', 'docs'],

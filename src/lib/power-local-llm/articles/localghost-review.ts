@@ -15,7 +15,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-24',
-    dateModified: '2026-10-24',
+    dateModified: '2026-12-13',
     next_refresh_due: '2027-04-24',
     theme: 'Overview & Reference',
     heroImage: '/images/localghost-review-hero-en.webp',
@@ -367,7 +367,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Key difference': 'Second brain that searches your notes and documents and syncs with tools such as Obsidian'
           },
           {
-            'App': '[Second Me](/power-local-llm/second-me-review-2026)',
+            'App': '[Second Me](/power-local-llm/second-me-review)',
             'Platforms': 'Windows, macOS, Linux',
             'Price / license': 'Free / Apache 2.0',
             'Key difference': 'Trains a personalised model on your own data instead of building a phone-fed archive'
@@ -419,7 +419,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Odysseus Review](/power-local-llm/odysseus-review) — a self-hosted, local-first AI workspace.',
           '[Khoj Review](/power-local-llm/khoj-ai-second-brain-review) — an AI second brain over your own notes.',
-          '[Second Me Review](/power-local-llm/second-me-review-2026) — a personalised AI trained on your own data.',
+          '[Second Me Review](/power-local-llm/second-me-review) — a personalised AI trained on your own data.',
           '[Local LLM Chat & Assistants Compared](/power-local-llm/local-llm-chat-assistants-compared) — the category comparison for chat clients and personal assistants.'
         ]
       }
@@ -432,7 +432,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       url: 'https://promptquorum.com/power-local-llm/localghost-review',
       inLanguage: 'en',
       datePublished: '2026-10-24',
-      dateModified: '2026-10-24',
+      dateModified: '2026-12-13',
       author: {
         '@type': 'Person',
         name: 'Hans Kuepper',
@@ -501,7 +501,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-24',
-    dateModified: '2026-10-24',
+    dateModified: '2026-12-13',
     next_refresh_due: '2027-04-24',
     theme: 'Overview & Reference',
     heroImage: '/images/localghost-review-hero-de.webp',
@@ -853,7 +853,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Hauptunterschied': 'Zweitgehirn, das Notizen und Dokumente durchsucht und sich mit Werkzeugen wie Obsidian abgleicht'
           },
           {
-            'App': '[Second Me](/de/power-local-llm/second-me-review-2026)',
+            'App': '[Second Me](/de/power-local-llm/second-me-review)',
             'Plattformen': 'Windows, macOS, Linux',
             'Preis / Lizenz': 'Kostenlos / Apache 2.0',
             'Hauptunterschied': 'Trainiert ein personalisiertes Modell mit Ihren Daten, statt ein vom Smartphone gespeistes Archiv aufzubauen'
@@ -905,7 +905,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Odysseus Review](/de/power-local-llm/odysseus-review) — ein selbst gehosteter, lokal orientierter KI-Arbeitsbereich.',
           '[Khoj-Rezension](/de/power-local-llm/khoj-ai-second-brain-review) — ein KI-Zweitgehirn für Ihre eigenen Notizen.',
-          '[Second Me Review](/de/power-local-llm/second-me-review-2026) — eine personalisierte KI, mit Ihren Daten trainiert.',
+          '[Second Me Review](/de/power-local-llm/second-me-review) — eine personalisierte KI, mit Ihren Daten trainiert.',
           '[Lokale Chat-Apps und Assistenten im Vergleich](/de/power-local-llm/local-llm-chat-assistants-compared) — der Kategorievergleich für Chat-Clients und persönliche Assistenten.'
         ]
       }
@@ -915,7 +915,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-24',
-    dateModified: '2026-10-24',
+    dateModified: '2026-12-13',
     next_refresh_due: '2027-04-24',
     theme: 'Overview & Reference',
     heroImage: '/images/localghost-review-hero-es.webp',
@@ -1267,7 +1267,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Diferencia clave': 'Segundo cerebro que busca en tus notas y documentos y se sincroniza con herramientas como Obsidian'
           },
           {
-            'App': '[Second Me](/es/power-local-llm/second-me-review-2026)',
+            'App': '[Second Me](/es/power-local-llm/second-me-review)',
             'Plataformas': 'Windows, macOS, Linux',
             'Precio / licencia': 'Gratis / Apache 2.0',
             'Diferencia clave': 'Entrena un modelo personalizado con tus datos en lugar de construir un archivo alimentado desde el móvil'
@@ -1319,7 +1319,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Odysseus Review](/es/power-local-llm/odysseus-review) — un espacio de trabajo de IA autoalojado y orientado a lo local.',
           '[Khoj](/es/power-local-llm/khoj-ai-second-brain-review) — un segundo cerebro de IA sobre tus propias notas.',
-          '[Second Me Review](/es/power-local-llm/second-me-review-2026) — una IA personalizada entrenada con tus propios datos.',
+          '[Second Me Review](/es/power-local-llm/second-me-review) — una IA personalizada entrenada con tus propios datos.',
           '[Apps de chat y asistentes locales, comparados](/es/power-local-llm/local-llm-chat-assistants-compared) — la comparativa de la categoría de clientes de chat y asistentes personales.'
         ]
       }
@@ -1329,7 +1329,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-24',
-    dateModified: '2026-10-24',
+    dateModified: '2026-12-13',
     next_refresh_due: '2027-04-24',
     theme: 'Overview & Reference',
     heroImage: '/images/localghost-review-hero-fr.webp',
@@ -1681,7 +1681,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Différence clé': 'Second cerveau qui interroge vos notes et documents et se synchronise avec des outils comme Obsidian'
           },
           {
-            'Application': '[Second Me](/fr/power-local-llm/second-me-review-2026)',
+            'Application': '[Second Me](/fr/power-local-llm/second-me-review)',
             'Plateformes': 'Windows, macOS, Linux',
             'Prix / licence': 'Gratuit / Apache 2.0',
             'Différence clé': 'Entraîne un modèle personnalisé sur vos données au lieu de bâtir une archive alimentée par le téléphone'
@@ -1733,7 +1733,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Odysseus Review](/fr/power-local-llm/odysseus-review) — un espace de travail IA auto-hébergé et orienté local.',
           '[Khoj](/fr/power-local-llm/khoj-ai-second-brain-review) — un second cerveau IA sur vos propres notes.',
-          '[Second Me Review](/fr/power-local-llm/second-me-review-2026) — une IA personnalisée entraînée sur vos propres données.',
+          '[Second Me Review](/fr/power-local-llm/second-me-review) — une IA personnalisée entraînée sur vos propres données.',
           '[Applications de chat IA locales et assistants : comparatif](/fr/power-local-llm/local-llm-chat-assistants-compared) — le comparatif de catégorie des clients de chat et assistants personnels.'
         ]
       }
@@ -1743,7 +1743,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-24',
-    dateModified: '2026-10-24',
+    dateModified: '2026-12-13',
     next_refresh_due: '2027-04-24',
     theme: 'Overview & Reference',
     heroImage: '/images/localghost-review-hero-ja.webp',
@@ -2095,7 +2095,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '主な違い': 'ノートやドキュメントを検索し、Obsidianなどと同期するセカンドブレイン'
           },
           {
-            'アプリ': '[Second Me](/ja/power-local-llm/second-me-review-2026)',
+            'アプリ': '[Second Me](/ja/power-local-llm/second-me-review)',
             '対応プラットフォーム': 'Windows、macOS、Linux',
             '価格／ライセンス': '無料／Apache 2.0',
             '主な違い': 'スマホから蓄積するアーカイブではなく、自分のデータで個人向けモデルを訓練する'
@@ -2147,7 +2147,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Odysseusレビュー](/ja/power-local-llm/odysseus-review)：セルフホスト型でローカル優先のAIワークスペース。',
           '[Khoj レビュー](/ja/power-local-llm/khoj-ai-second-brain-review)：自分のノートを対象にしたAIセカンドブレイン。',
-          '[Second Meレビュー](/ja/power-local-llm/second-me-review-2026)：自分のデータで訓練するパーソナライズAI。',
+          '[Second Meレビュー](/ja/power-local-llm/second-me-review)：自分のデータで訓練するパーソナライズAI。',
           '[ローカルチャットアプリとAIアシスタント比較](/ja/power-local-llm/local-llm-chat-assistants-compared)：チャットクライアントとパーソナルアシスタントのカテゴリ比較。'
         ]
       }
@@ -2157,7 +2157,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-24',
-    dateModified: '2026-10-24',
+    dateModified: '2026-12-13',
     next_refresh_due: '2027-04-24',
     theme: 'Overview & Reference',
     heroImage: '/images/localghost-review-hero-pt.webp',
@@ -2509,7 +2509,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Diferença principal': 'Segundo cérebro que pesquisa suas anotações e documentos e sincroniza com ferramentas como o Obsidian'
           },
           {
-            'App': '[Second Me](/pt/power-local-llm/second-me-review-2026)',
+            'App': '[Second Me](/pt/power-local-llm/second-me-review)',
             'Plataformas': 'Windows, macOS, Linux',
             'Preço / licença': 'Grátis / Apache 2.0',
             'Diferença principal': 'Treina um modelo personalizado com seus dados em vez de montar um arquivo alimentado pelo celular'
@@ -2561,7 +2561,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Odysseus Review](/pt/power-local-llm/odysseus-review) — um espaço de trabalho de IA auto-hospedado e voltado ao local.',
           '[Khoj](/pt/power-local-llm/khoj-ai-second-brain-review) — um segundo cérebro de IA sobre suas próprias anotações.',
-          '[Second Me Review](/pt/power-local-llm/second-me-review-2026) — uma IA personalizada treinada com seus próprios dados.',
+          '[Second Me Review](/pt/power-local-llm/second-me-review) — uma IA personalizada treinada com seus próprios dados.',
           '[Apps de chat locais e assistentes comparados](/pt/power-local-llm/local-llm-chat-assistants-compared) — a comparação da categoria de clientes de chat e assistentes pessoais.'
         ]
       }
@@ -2571,7 +2571,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-24',
-    dateModified: '2026-10-24',
+    dateModified: '2026-12-13',
     next_refresh_due: '2027-04-24',
     theme: 'Overview & Reference',
     heroImage: '/images/localghost-review-hero-ar.webp',
@@ -2923,7 +2923,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'الفرق الأبرز': 'دماغ ثانٍ يبحث في ملاحظاتك ومستنداتك ويتزامن مع أدوات مثل Obsidian'
           },
           {
-            'التطبيق': '[Second Me](/ar/power-local-llm/second-me-review-2026)',
+            'التطبيق': '[Second Me](/ar/power-local-llm/second-me-review)',
             'المنصات': 'Windows وmacOS وLinux',
             'السعر / الرخصة': 'مجاني / Apache 2.0',
             'الفرق الأبرز': 'يدرّب نموذجًا مخصصًا على بياناتك بدل بناء أرشيف يغذّيه الهاتف'
@@ -2975,7 +2975,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[مراجعة Odysseus](/ar/power-local-llm/odysseus-review) — مساحة عمل ذكاء اصطناعي ذاتية الاستضافة تعطي الأولوية للمحلي.',
           '[مراجعة Khoj](/ar/power-local-llm/khoj-ai-second-brain-review) — دماغ ثانٍ بالذكاء الاصطناعي فوق ملاحظاتك الخاصة.',
-          '[مراجعة Second Me](/ar/power-local-llm/second-me-review-2026) — ذكاء اصطناعي مخصص مدرَّب على بياناتك الخاصة.',
+          '[مراجعة Second Me](/ar/power-local-llm/second-me-review) — ذكاء اصطناعي مخصص مدرَّب على بياناتك الخاصة.',
           '[مقارنة تطبيقات الدردشة والمساعدات المحلية](/ar/power-local-llm/local-llm-chat-assistants-compared) — مقارنة الفئة لعملاء الدردشة والمساعدين الشخصيين.'
         ]
       }
@@ -2985,7 +2985,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-24',
-    dateModified: '2026-10-24',
+    dateModified: '2026-12-13',
     next_refresh_due: '2027-04-24',
     theme: 'Overview & Reference',
     heroImage: '/images/localghost-review-hero-zh.webp',
@@ -3337,7 +3337,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '主要区别': '可搜索笔记和文档的第二大脑，并能与 Obsidian 等工具同步'
           },
           {
-            '应用': '[Second Me](/zh/power-local-llm/second-me-review-2026)',
+            '应用': '[Second Me](/zh/power-local-llm/second-me-review)',
             '平台': 'Windows、macOS、Linux',
             '价格 / 许可证': '免费 / Apache 2.0',
             '主要区别': '用你的数据训练个性化模型，而不是建立由手机供数据的归档'
@@ -3389,7 +3389,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Odysseus评测](/zh/power-local-llm/odysseus-review)：自托管、本地优先的 AI 工作空间。',
           '[Khoj 评测](/zh/power-local-llm/khoj-ai-second-brain-review)：基于你自己笔记的 AI 第二大脑。',
-          '[Second Me评测](/zh/power-local-llm/second-me-review-2026)：用你自己的数据训练的个性化 AI。',
+          '[Second Me评测](/zh/power-local-llm/second-me-review)：用你自己的数据训练的个性化 AI。',
           '[本地聊天应用与助手对比](/zh/power-local-llm/local-llm-chat-assistants-compared)：聊天客户端与个人助手的分类对比。'
         ]
       }
@@ -3399,7 +3399,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-24',
-    dateModified: '2026-10-24',
+    dateModified: '2026-12-13',
     next_refresh_due: '2027-04-24',
     theme: 'Overview & Reference',
     heroImage: '/images/localghost-review-hero-ko.webp',
@@ -3751,7 +3751,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '핵심 차이': '노트와 문서를 검색하고 Obsidian 같은 도구와 동기화하는 세컨드 브레인'
           },
           {
-            '앱': '[Second Me](/ko/power-local-llm/second-me-review-2026)',
+            '앱': '[Second Me](/ko/power-local-llm/second-me-review)',
             '플랫폼': 'Windows, macOS, Linux',
             '가격 / 라이선스': '무료 / Apache 2.0',
             '핵심 차이': '폰이 채워 주는 보관소를 만드는 대신 내 데이터로 개인화 모델을 훈련'
@@ -3803,7 +3803,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Odysseus 리뷰](/ko/power-local-llm/odysseus-review): 셀프 호스팅, 로컬 우선 AI 워크스페이스.',
           '[Khoj 리뷰](/ko/power-local-llm/khoj-ai-second-brain-review): 내 노트 위에서 동작하는 AI 세컨드 브레인.',
-          '[Second Me 리뷰](/ko/power-local-llm/second-me-review-2026): 내 데이터로 훈련하는 개인화 AI.',
+          '[Second Me 리뷰](/ko/power-local-llm/second-me-review): 내 데이터로 훈련하는 개인화 AI.',
           '[로컬 채팅 앱·AI 어시스턴트 비교](/ko/power-local-llm/local-llm-chat-assistants-compared): 채팅 클라이언트와 개인 비서 카테고리 비교.'
         ]
       }
