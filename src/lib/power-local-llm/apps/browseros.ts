@@ -8,9 +8,9 @@
 // browseros.com/privacy (updated 13 March 2026: history/cookies/URLs local, cloud sync off by default, default provider receives prompts, BYOK not logged,
 // local model = no data leaves the device, collects name/email/engagement, uses Segment, Mixpanel, June, Airtable) and the GitHub API for browseros-ai/BrowserOS
 // (AGPL-3.0, 14,341 stars, pushed_at 2026-11-14 — but the repo is shared with BrowserOS neo and its releases/tags list only neo/browserclaw builds).
-// JUDGEMENT CALL: lastUpstreamUpdate is the ORIGINAL product's last changelog entry (2026-06-17), not the repo's push date, because the repo activity is neo's.
-// That makes the 3-month stale warning (quiet, ~150 days) show on this tile — owner may revisit. BrowserOS neo (separate secondary browser for coding agents,
-// v0.52.0 Oct 2026, own privacy policy) is mentioned in the review only; it has no tile. Not tested hands-on.
+// Refreshed 2026-12-13: the original BrowserOS shipped v0.50.3, v0.50.5 and v0.51.0 (2026-10-05) on GitHub Releases, after the docs changelog stopped at v0.46.0.
+// v0.51.0 retired the built-in model and removed sign-in/cloud sync. Ad blocking: docs now say uBlock Origin Lite (Manifest V3).
+// BrowserOS neo (separate browser for coding agents) is mentioned in the review only; it has no tile. Not tested hands-on.
 
 import type { ToolRecord } from './types'
 
@@ -19,14 +19,14 @@ export const app: ToolRecord = {
   name: 'BrowserOS',
   categories: ['browser-sidebars'],
   interfaces: ['desktop'],
-  locality: 'hybrid', // Chat Mode can use a local Ollama / LM Studio model (stays on the device); the default provider is cloud (Moonshot AI) and Agent Mode is recommended with cloud models
+  locality: 'hybrid', // Chat Mode can use a local Ollama / LM Studio model (stays on the device); cloud providers are optional and Agent Mode is recommended with cloud models
   platforms: ['mac', 'win', 'linux'], // macOS 13+ (.dmg / Homebrew cask), Windows installer, Linux AppImage
   worksWith: ['Ollama', 'LM Studio'],
   engine: 'external', // inference is done by Ollama / LM Studio or a cloud provider
   license: 'AGPL-3.0',
   price: 'free',
   hardware: { ramGb: null, vramGb: null, cpuOnly: null, variesByModel: true }, // docs size local models by RAM (8 / 16+ / 64+ GB tiers) but give no fixed requirement
-  stars: 14341, // github.com/browseros-ai/BrowserOS, GitHub API 2026-11-14 (repo shared with BrowserOS neo)
+  stars: 14678, // github.com/browseros-ai/BrowserOS, GitHub API 2026-12-13 (repo shared with BrowserOS neo)
   addedDate: '2026-11-14',
   status: 'listed',
   uses: ['chat'],
@@ -50,12 +50,12 @@ export const app: ToolRecord = {
   },
   reviewSlug: 'browseros-review',
   pqReview: {
-    date: '2026-11-14',
-    version: '0.46.0',
-    versionSourceUrl: 'https://docs.browseros.com/browseros/changelog.md',
+    date: '2026-12-13',
+    version: '0.51.0',
+    versionSourceUrl: 'https://github.com/browseros-ai/BrowserOS/releases/tag/v0.51.0',
   },
-  verdict: 'Best for people who already run Ollama or LM Studio and want to try a free, open-source AI browser on Mac, Windows or Linux; the original BrowserOS has no changelog entry since 17 June 2026 (the maker\'s recent work is BrowserOS neo), the default AI provider is a cloud service, the docs say local models are not yet powerful enough for Agent Mode, and PromptQuorum did not test the app hands-on.',
-  lastVerifiedDate: '2026-11-14',
-  lastUpstreamUpdate: '2026-06-17', // original BrowserOS changelog, newest entry v0.46.0 "June 17, 2026", read 2026-11-14 (repo pushes since are BrowserOS neo)
-  lastUpstreamUpdateSource: 'https://docs.browseros.com/browseros/changelog.md',
+  verdict: 'Best for people who already run Ollama or LM Studio and want to try a free, open-source AI browser on Mac, Windows or Linux; since version 0.51.0 there is no built-in model, so you connect your own, the docs say local models are not yet powerful enough for Agent Mode, parts of the documentation lag behind the release, and PromptQuorum did not test the app hands-on.',
+  lastVerifiedDate: '2026-12-13',
+  lastUpstreamUpdate: '2026-10-05', // GitHub release v0.51.0 of the original BrowserOS
+  lastUpstreamUpdateSource: 'https://github.com/browseros-ai/BrowserOS/releases/tag/v0.51.0',
 }

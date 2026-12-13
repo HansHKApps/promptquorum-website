@@ -1,0 +1,443 @@
+
+## 2026-12-13 (vs origin/main)
+- **BrowserOS is a free, open-source (AGPL-3.0) Chromium-based browser for macOS, Windows and Linux with a built-in AI assistant. Its latest release, 0.51.0 of 5 October 2026, retired the built-in AI model, so you connect your own provider — including a local model through Ollama or LM Studio.**
+- BrowserOS vs BrowserOS neo
+- Latest release: 0.51.0 of 5 October 2026 on GitHub; the documentation's changelog page still ends at 0.46.0 of 17 June 2026.
+- Cost: free and open source under AGPL-3.0; no pricing page was found. Cloud providers you connect may charge you.
+- Platforms: macOS 13 or later, Windows and Linux; downloads come from the maker's site or GitHub, and macOS also has a Homebrew cask.
+- AI: no built-in model since 0.51.0; connect provider keys, a ChatGPT Pro or GitHub Copilot subscription, a coding agent, or local Ollama or LM Studio models.
+- Privacy: the policy says a local model sends no data off the device; a cloud provider you connect receives your prompts.
+- This review is based on browseros.com, its documentation, privacy policy and GitHub releases. PromptQuorum has not installed, run or benchmarked the browser, so speed, stability and answer quality are not assessed. BrowserOS neo is a separate product from the same maker.
+- The same website and GitHub repository also host BrowserOS neo, a separate browser built for AI coding agents such as Claude Code and Codex. The website now leads with neo, but the download page still offers the original BrowserOS as the browser for people. The maker's repository names Felafax, Inc.
+- Latest release: 0.51.0 (5 October 2026). The website's download links carry no version number; the [GitHub release](https://github.com/browseros-ai/BrowserOS/releases/tag/v0.51.0) lists versioned files, including a Linux DEB package. PromptQuorum did not download or run any installer.
+- Plan a cloud model for Agent Mode
+- Agent Mode, which acts on pages for you, is where the documentation recommends a cloud model such as Claude Opus 4.5; keep a provider key or subscription ready if you want it.
+- **Ad blocking.** The getting-started guide says BrowserOS runs Manifest V3 extensions, so the full uBlock Origin no longer works; it recommends installing uBlock Origin Lite from the Chrome Web Store.
+- **Scheduled tasks and Cowork.** The documentation describes agent tasks that run on a schedule, and Cowork, which gives the agent a folder on your computer where it can read and edit files and run shell commands.
+- **Chrome import.** The getting-started guide says you can import bookmarks, history, passwords and extensions from Chrome.
+- **Current base.** Release 0.51.0 moved to Chromium 155; 0.50.3 had redesigned the agent interface and removed voice input.
+- **The privacy policy says browsing history, cookies and visited URLs are stored locally on your computer.** It describes an optional cloud sync, but the 0.51.0 release notes say the sign-in and cloud-sync screens were removed and no BrowserOS account is needed. The policy also says BrowserOS collect
+- **With your own keys, the policy says BrowserOS does not intercept, store or log the content of prompts or answers, and requests go to the provider you choose.** With a locally hosted model such as Ollama or LM Studio, it says no data leaves your device. The policy still describes a default AI provi
+- These are the maker's statements, not audit results, and PromptQuorum has not inspected network traffic. The policy is dated 13 March 2026, older than the current release, and covers the BrowserOS web browser only, not BrowserOS neo.
+- **Extension users** who want a Chromium browser that imports their Chrome setup and runs Manifest V3 extensions.
+- **Documentation currency.** The changelog page, the privacy policy and parts of the documentation predate release 0.51.0 and still mention features it removed. We found no statement on how long the original browser will be maintained alongside neo.
+- **Signing and checksums.** We did not check the installers' signatures or checksums.
+- **Ad blocking in practice.** How well uBlock Origin Lite blocks ads in BrowserOS was not tested.
+- BrowserOS vs BrowserOS neo
+- You, with an agent built in
+- AI agents such as Claude Code and Codex
+- 0.52.1.1 (1 November 2026)
+- Your provider, subscription or local model
+- The agent you connect over MCP
+- Sources: the maker's download page and GitHub. PromptQuorum has not tested either browser. Neo has its own privacy page in the documentation.
+- No. BrowserOS neo is a separate browser for AI coding agents; you bring your own AI provider keys, and it has its own privacy policy. This review covers the original BrowserOS only.
+- What is the latest version of BrowserOS?
+- Version 0.51.0, published on GitHub on 5 October 2026. The documentation's changelog page still ends at 0.46.0, so check the [GitHub releases](https://github.com/browseros-ai/BrowserOS/releases) and pick the entries named BrowserOS followed by a version, not the neo or extension builds.
+- Does BrowserOS include a built-in AI model or need an account?
+- Not since 0.51.0. The release notes say the built-in model has been retired and no BrowserOS account is needed. You connect an LLM provider or a coding agent in AI Settings before you can chat.
+- Does uBlock Origin work in BrowserOS?
+- The getting-started guide says the full uBlock Origin no longer works because BrowserOS runs Manifest V3 extensions. It recommends uBlock Origin Lite instead.
+- BrowserOS is a free, AGPL-3.0 Chromium browser for Mac, Windows and Linux that connects local Ollama or LM Studio models in Chat Mode and exposes a local MCP server. Against that, the built-in model is gone, the documentation advises cloud models for Agent Mode, parts of the documentation and the pr
+- [BrowserOS website](https://browseros.com) — product overview, now led by BrowserOS neo.
+- [BrowserOS download page](https://browseros.com/download) — downloads for neo and the original BrowserOS.
+- [BrowserOS 0.51.0 release](https://github.com/browseros-ai/BrowserOS/releases/tag/v0.51.0) — release date, changes and installer files.
+- [BrowserOS documentation, quick start](https://docs.browseros.com/browseros/index.md) — modes, Homebrew install, macOS requirement.
+- [BrowserOS documentation, getting started](https://docs.browseros.com/browseros/onboarding.md) — Chrome import and uBlock Origin Lite.
+- [BrowserOS documentation, local models](https://docs.browseros.com/browseros/features/local-models.md) — Ollama and LM Studio setup, RAM tiers, model list.
+- [BrowserOS documentation, bring your own LLM](https://docs.browseros.com/browseros/features/bring-your-own-llm.md) — supported providers.
+- [BrowserOS documentation, MCP clients](https://docs.browseros.com/browseros/features/use-with-claude-code.md) — built-in MCP server.
+- [BrowserOS documentation, scheduled tasks](https://docs.browseros.com/browseros/features/scheduled-tasks.md) — recurring agent tasks.
+- [BrowserOS documentation, Cowork](https://docs.browseros.com/browseros/features/cowork.md) — local folder access.
+- [BrowserOS changelog](https://docs.browseros.com/browseros/changelog.md) — release history up to version 0.46.0.
+- [BrowserOS privacy policy](https://browseros.com/privacy/) — data flow and analytics services, dated 13 March 2026.
+- [BrowserOS on GitHub](https://github.com/browseros-ai/BrowserOS) — repository, licence and releases.
+- **BrowserOS ist ein kostenloser, quelloffener (AGPL-3.0) Browser auf Chromium-Basis für macOS, Windows und Linux mit eingebautem KI-Assistenten. Die neueste Version 0.51.0 vom 5. Oktober 2026 hat das eingebaute KI-Modell eingestellt, Sie verbinden also einen eigenen Anbieter — auch ein lokales Model
+- BrowserOS vs. BrowserOS neo
+- Neueste Version: 0.51.0 vom 5. Oktober 2026 auf GitHub; die Änderungsprotokoll-Seite der Dokumentation endet noch bei 0.46.0 vom 17. Juni 2026.
+- Kosten: kostenlos und quelloffen unter AGPL-3.0; eine Preisseite wurde nicht gefunden. Verbundene Cloud-Anbieter können Geld verlangen.
+- Plattformen: macOS 13 oder neuer, Windows und Linux; die Downloads gibt es beim Hersteller oder auf GitHub, für macOS zusätzlich als Homebrew-Cask.
+- KI: seit 0.51.0 kein eingebautes Modell mehr; möglich sind Anbieter-Schlüssel, ein Abo von ChatGPT Pro oder GitHub Copilot, ein Coding-Agent oder lokale Modelle über Ollama oder LM Studio.
+- Datenschutz: laut Erklärung verlassen bei einem lokalen Modell keine Daten das Gerät; ein verbundener Cloud-Anbieter erhält Ihre Prompts.
+- Diese Rezension stützt sich auf browseros.com, die Dokumentation, die Datenschutzerklärung und die GitHub-Releases. PromptQuorum hat den Browser weder installiert noch ausgeführt oder gemessen; Geschwindigkeit, Stabilität und Antwortqualität werden daher nicht bewertet. BrowserOS neo ist ein eigenes
+- Dieselbe Website und dasselbe GitHub-Repository beherbergen auch BrowserOS neo, einen eigenen Browser für KI-Coding-Agenten wie Claude Code und Codex. Die Website stellt inzwischen neo in den Vordergrund, die Download-Seite bietet aber weiterhin das ursprüngliche BrowserOS als Browser für Menschen a
+- Neueste Version: 0.51.0 (5. Oktober 2026). Die Download-Links der Website tragen keine Versionsnummer; das [GitHub-Release](https://github.com/browseros-ai/BrowserOS/releases/tag/v0.51.0) führt Dateien mit Versionsnummer auf, darunter ein DEB-Paket für Linux. PromptQuorum hat keinen Installer herunt
+- Für den Agent-Modus ein Cloud-Modell einplanen
+- Für den Agent-Modus, der für Sie auf Seiten handelt, empfiehlt die Dokumentation ein Cloud-Modell wie Claude Opus 4.5; halten Sie dafür einen Anbieter-Schlüssel oder ein Abo bereit.
+- **Werbeblocker.** Laut Einstiegsanleitung führt BrowserOS Manifest-V3-Erweiterungen aus, weshalb das vollständige uBlock Origin nicht mehr funktioniert; empfohlen wird uBlock Origin Lite aus dem Chrome Web Store.
+- **Geplante Aufgaben und Cowork.** Die Dokumentation beschreibt Agent-Aufgaben nach Zeitplan sowie Cowork: Der Agent erhält einen Ordner auf Ihrem Rechner, in dem er Dateien lesen und bearbeiten und Shell-Befehle ausführen kann.
+- **Import aus Chrome.** Laut Einstiegsanleitung lassen sich Lesezeichen, Verlauf, Passwörter und Erweiterungen aus Chrome importieren.
+- **Aktuelle Basis.** Version 0.51.0 nutzt Chromium 155; 0.50.3 hatte die Agent-Oberfläche neu gestaltet und die Spracheingabe entfernt.
+- **Laut Datenschutzerklärung werden Browserverlauf, Cookies und besuchte URLs lokal auf Ihrem Computer gespeichert.** Sie beschreibt eine optionale Cloud-Synchronisierung, die Versionshinweise zu 0.51.0 sagen jedoch, dass Anmelde- und Sync-Bildschirme entfernt wurden und kein BrowserOS-Konto nötig is
+- **Mit eigenen Schlüsseln fängt BrowserOS laut Erklärung Prompts und Antworten weder ab noch speichert oder protokolliert es sie; die Anfragen gehen an den gewählten Anbieter.** Bei einem lokal gehosteten Modell wie Ollama oder LM Studio verlassen demnach keine Daten das Gerät. Die Erklärung beschrei
+- Das sind Aussagen des Herstellers, keine Prüfergebnisse; PromptQuorum hat den Netzwerkverkehr nicht untersucht. Die Erklärung ist vom 13. März 2026, also älter als die aktuelle Version, und gilt nur für den Browser BrowserOS, nicht für BrowserOS neo.
+- **Nutzer von Erweiterungen**, die einen Chromium-Browser wollen, der ihre Chrome-Einrichtung importiert und Manifest-V3-Erweiterungen ausführt.
+- **Aktualität der Dokumentation.** Änderungsprotokoll, Datenschutzerklärung und Teile der Dokumentation sind älter als Version 0.51.0 und nennen noch entfernte Funktionen. Wie lange der ursprüngliche Browser neben neo gepflegt wird, dazu haben wir keine Aussage gefunden.
+- **Signaturen und Prüfsummen.** Die Signaturen und Prüfsummen der Installer haben wir nicht geprüft.
+- **Werbeblocker in der Praxis.** Wie gut uBlock Origin Lite in BrowserOS Werbung blockiert, wurde nicht getestet.
+- BrowserOS vs. BrowserOS neo
+- Sie selbst, mit eingebautem Agenten
+- KI-Agenten wie Claude Code und Codex
+- 0.52.1.1 (1. November 2026)
+- Eigener Anbieter, Abo oder lokales Modell
+- Der per MCP verbundene Agent
+- Quellen: Download-Seite des Herstellers und GitHub. PromptQuorum hat keinen der beiden Browser getestet. Neo hat in der Dokumentation eine eigene Datenschutzseite.
+- Nein. BrowserOS neo ist ein eigener Browser für KI-Coding-Agenten; Sie bringen Ihre eigenen KI-Anbieter-Schlüssel mit, und er hat eine eigene Datenschutzerklärung. Diese Rezension behandelt nur das ursprüngliche BrowserOS.
+- Was ist die neueste Version von BrowserOS?
+- Version 0.51.0, am 5. Oktober 2026 auf GitHub veröffentlicht. Die Änderungsprotokoll-Seite der Dokumentation endet noch bei 0.46.0; prüfen Sie daher die [GitHub-Releases](https://github.com/browseros-ai/BrowserOS/releases) und achten Sie auf Einträge mit dem Namen BrowserOS und einer Versionsnummer,
+- Hat BrowserOS ein eingebautes KI-Modell oder braucht es ein Konto?
+- Seit 0.51.0 nicht mehr. Laut Versionshinweisen wurde das eingebaute Modell eingestellt, und ein BrowserOS-Konto ist nicht nötig. Vor dem Chatten verbinden Sie in den KI-Einstellungen einen LLM-Anbieter oder Coding-Agenten.
+- Funktioniert uBlock Origin in BrowserOS?
+- Laut Einstiegsanleitung funktioniert das vollständige uBlock Origin nicht mehr, weil BrowserOS Manifest-V3-Erweiterungen ausführt. Empfohlen wird stattdessen uBlock Origin Lite.
+- BrowserOS ist ein kostenloser Chromium-Browser unter AGPL-3.0 für Mac, Windows und Linux, der im Chat-Modus lokale Ollama- oder LM-Studio-Modelle anbindet und einen lokalen MCP-Server bereitstellt. Dagegen steht: Das eingebaute Modell ist weg, laut Dokumentation reichen lokale Modelle für den Agent-
+- [BrowserOS-Website](https://browseros.com) — Produktüberblick, inzwischen mit BrowserOS neo an erster Stelle.
+- [BrowserOS-Download-Seite](https://browseros.com/download) — Downloads für neo und das ursprüngliche BrowserOS.
+- [BrowserOS-Release 0.51.0](https://github.com/browseros-ai/BrowserOS/releases/tag/v0.51.0) — Datum, Änderungen und Installer.
+- [BrowserOS-Dokumentation, Schnellstart](https://docs.browseros.com/browseros/index.md) — Modi, Homebrew-Installation, macOS-Anforderung.
+- [BrowserOS-Dokumentation, Einstieg](https://docs.browseros.com/browseros/onboarding.md) — Chrome-Import und uBlock Origin Lite.
+- [BrowserOS-Dokumentation, lokale Modelle](https://docs.browseros.com/browseros/features/local-models.md) — Einrichtung von Ollama und LM Studio, RAM-Stufen, Modellliste.
+- [BrowserOS-Dokumentation, eigenes LLM](https://docs.browseros.com/browseros/features/bring-your-own-llm.md) — unterstützte Anbieter.
+- [BrowserOS-Dokumentation, MCP-Clients](https://docs.browseros.com/browseros/features/use-with-claude-code.md) — eingebauter MCP-Server.
+- [BrowserOS-Dokumentation, geplante Aufgaben](https://docs.browseros.com/browseros/features/scheduled-tasks.md) — wiederkehrende Agent-Aufgaben.
+- [BrowserOS-Dokumentation, Cowork](https://docs.browseros.com/browseros/features/cowork.md) — Zugriff auf lokale Ordner.
+- [BrowserOS-Änderungsprotokoll](https://docs.browseros.com/browseros/changelog.md) — Versionsverlauf bis 0.46.0.
+- [BrowserOS-Datenschutzerklärung](https://browseros.com/privacy/) — Datenfluss und Analysedienste, Stand 13. März 2026.
+- [BrowserOS auf GitHub](https://github.com/browseros-ai/BrowserOS) — Repository, Lizenz und Releases.
+- **BrowserOS es un navegador gratuito, de código abierto (AGPL-3.0) y basado en Chromium para macOS, Windows y Linux, con un asistente de IA integrado. Su versión más reciente, la 0.51.0 del 5 de octubre de 2026, retiró el modelo de IA integrado, así que conectas tu propio proveedor — también un mode
+- BrowserOS frente a BrowserOS neo
+- Última versión: 0.51.0 del 5 de octubre de 2026 en GitHub; la página de registro de cambios de la documentación aún termina en la 0.46.0 del 17 de junio de 2026.
+- Coste: gratuito y de código abierto bajo AGPL-3.0; no se encontró página de precios. Los proveedores en la nube que conectes pueden cobrarte.
+- Plataformas: macOS 13 o posterior, Windows y Linux; las descargas están en la web del fabricante o en GitHub, y macOS tiene además un cask de Homebrew.
+- IA: sin modelo integrado desde la 0.51.0; conecta claves de proveedor, una suscripción de ChatGPT Pro o GitHub Copilot, un agente de programación o modelos locales con Ollama o LM Studio.
+- Privacidad: según la política, con un modelo local no salen datos del dispositivo; un proveedor en la nube que conectes recibe tus prompts.
+- Este análisis se basa en browseros.com, su documentación, su política de privacidad y las versiones publicadas en GitHub. PromptQuorum no ha instalado, ejecutado ni medido el navegador, así que no evalúa velocidad, estabilidad ni calidad de las respuestas. BrowserOS neo es un producto distinto del m
+- El mismo sitio web y repositorio de GitHub alojan también BrowserOS neo, un navegador aparte creado para agentes de programación de IA como Claude Code y Codex. El sitio ahora destaca neo, pero la página de descargas sigue ofreciendo el BrowserOS original como navegador para personas. El repositorio
+- Última versión: 0.51.0 (5 de octubre de 2026). Los enlaces de descarga de la web no llevan número de versión; la [versión en GitHub](https://github.com/browseros-ai/BrowserOS/releases/tag/v0.51.0) lista archivos numerados, incluido un paquete DEB para Linux. PromptQuorum no descargó ni ejecutó ningú
+- Prevé un modelo en la nube para el Modo Agente
+- Para el Modo Agente, que actúa por ti en las páginas, la documentación recomienda un modelo en la nube como Claude Opus 4.5; ten a mano una clave de proveedor o una suscripción si quieres usarlo.
+- **Bloqueo de anuncios.** La guía de inicio indica que BrowserOS ejecuta extensiones Manifest V3, por lo que el uBlock Origin completo ya no funciona; recomienda instalar uBlock Origin Lite desde Chrome Web Store.
+- **Tareas programadas y Cowork.** La documentación describe tareas del agente que se ejecutan según un horario y Cowork, que da al agente una carpeta de tu equipo donde puede leer y editar archivos y ejecutar comandos.
+- **Importación desde Chrome.** La guía de inicio indica que puedes importar marcadores, historial, contraseñas y extensiones de Chrome.
+- **Base actual.** La versión 0.51.0 pasó a Chromium 155; la 0.50.3 rediseñó la interfaz del agente y quitó la entrada por voz.
+- **Según la política de privacidad, el historial, las cookies y las URL visitadas se guardan localmente en tu equipo.** La política describe una sincronización opcional en la nube, pero las notas de la 0.51.0 dicen que se eliminaron las pantallas de inicio de sesión y sincronización y que no hace fal
+- **Con tus propias claves, la política dice que BrowserOS no intercepta, almacena ni registra el contenido de prompts o respuestas, y que las solicitudes van al proveedor que elijas.** Con un modelo local como Ollama o LM Studio, afirma que no salen datos del dispositivo. La política aún describe un 
+- Son declaraciones del fabricante, no resultados de una auditoría, y PromptQuorum no ha inspeccionado el tráfico de red. La política es del 13 de marzo de 2026, anterior a la versión actual, y cubre solo el navegador BrowserOS, no BrowserOS neo.
+- **Usuarios de extensiones** que quieran un navegador Chromium que importe su configuración de Chrome y ejecute extensiones Manifest V3.
+- **Actualidad de la documentación.** El registro de cambios, la política de privacidad y parte de la documentación son anteriores a la 0.51.0 y aún mencionan funciones retiradas. No encontramos ninguna declaración sobre cuánto tiempo se mantendrá el navegador original junto a neo.
+- **Firmas y sumas de comprobación.** No comprobamos las firmas ni las sumas de los instaladores.
+- **Bloqueo de anuncios en la práctica.** No se probó lo bien que uBlock Origin Lite bloquea anuncios en BrowserOS.
+- BrowserOS frente a BrowserOS neo
+- Ti, con un agente integrado
+- Agentes de IA como Claude Code y Codex
+- 0.51.0 (5 de octubre de 2026)
+- 0.52.1.1 (1 de noviembre de 2026)
+- Tu proveedor, suscripción o modelo local
+- El agente que conectes por MCP
+- Fuentes: página de descargas del fabricante y GitHub. PromptQuorum no ha probado ninguno de los dos. Neo tiene su propia página de privacidad en la documentación.
+- No. BrowserOS neo es un navegador distinto para agentes de programación con IA; tú aportas tus propias claves de proveedor de IA y tiene su propia política de privacidad. Esta reseña trata solo el BrowserOS original.
+- ¿Cuál es la última versión de BrowserOS?
+- La 0.51.0, publicada en GitHub el 5 de octubre de 2026. La página de registro de cambios aún termina en la 0.46.0, así que consulta las [versiones de GitHub](https://github.com/browseros-ai/BrowserOS/releases) y elige las entradas llamadas BrowserOS con número de versión, no las compilaciones de neo
+- ¿BrowserOS incluye un modelo de IA o necesita cuenta?
+- Desde la 0.51.0, no. Las notas de la versión dicen que se retiró el modelo integrado y que no hace falta cuenta de BrowserOS. Antes de chatear conectas un proveedor de LLM o un agente de programación en los ajustes de IA.
+- ¿Funciona uBlock Origin en BrowserOS?
+- La guía de inicio dice que el uBlock Origin completo ya no funciona porque BrowserOS ejecuta extensiones Manifest V3. Recomienda uBlock Origin Lite.
+- BrowserOS es un navegador Chromium gratuito bajo AGPL-3.0 para Mac, Windows y Linux que conecta modelos locales de Ollama o LM Studio en Modo Chat y expone un servidor MCP local. En contra: el modelo integrado ya no existe, la documentación dice que los modelos locales aún no bastan para el Modo Age
+- [Sitio web de BrowserOS](https://browseros.com) — resumen del producto, ahora encabezado por BrowserOS neo.
+- [Página de descargas de BrowserOS](https://browseros.com/download) — descargas de neo y del BrowserOS original.
+- [Versión 0.51.0 de BrowserOS](https://github.com/browseros-ai/BrowserOS/releases/tag/v0.51.0) — fecha, cambios e instaladores.
+- [Documentación de BrowserOS, inicio rápido](https://docs.browseros.com/browseros/index.md) — modos, instalación con Homebrew, requisito de macOS.
+- [Documentación de BrowserOS, primeros pasos](https://docs.browseros.com/browseros/onboarding.md) — importación desde Chrome y uBlock Origin Lite.
+- [Documentación de BrowserOS, modelos locales](https://docs.browseros.com/browseros/features/local-models.md) — configuración de Ollama y LM Studio, niveles de RAM, lista de modelos.
+- [Documentación de BrowserOS, tu propio LLM](https://docs.browseros.com/browseros/features/bring-your-own-llm.md) — proveedores compatibles.
+- [Documentación de BrowserOS, clientes MCP](https://docs.browseros.com/browseros/features/use-with-claude-code.md) — servidor MCP integrado.
+- [Documentación de BrowserOS, tareas programadas](https://docs.browseros.com/browseros/features/scheduled-tasks.md) — tareas recurrentes del agente.
+- [Documentación de BrowserOS, Cowork](https://docs.browseros.com/browseros/features/cowork.md) — acceso a carpetas locales.
+- [Registro de cambios de BrowserOS](https://docs.browseros.com/browseros/changelog.md) — historial hasta la versión 0.46.0.
+- [Política de privacidad de BrowserOS](https://browseros.com/privacy/) — flujo de datos y analítica, fechada el 13 de marzo de 2026.
+- [BrowserOS en GitHub](https://github.com/browseros-ai/BrowserOS) — repositorio, licencia y versiones.
+- **BrowserOS est un navigateur gratuit et open source (AGPL-3.0) basé sur Chromium pour macOS, Windows et Linux, avec un assistant IA intégré. Sa dernière version, la 0.51.0 du 5 octobre 2026, a retiré le modèle d'IA intégré : vous connectez votre propre fournisseur, y compris un modèle local via Oll
+- BrowserOS ou BrowserOS neo
+- Dernière version : 0.51.0 du 5 octobre 2026 sur GitHub ; la page du journal des modifications de la documentation s'arrête encore à la 0.46.0 du 17 juin 2026.
+- Coût : gratuit et open source sous AGPL-3.0 ; aucune page de tarifs trouvée. Les fournisseurs cloud connectés peuvent vous facturer.
+- Plateformes : macOS 13 ou ultérieur, Windows et Linux ; téléchargement sur le site du fabricant ou GitHub, et un cask Homebrew pour macOS.
+- IA : plus de modèle intégré depuis la 0.51.0 ; connectez des clés de fournisseur, un abonnement ChatGPT Pro ou GitHub Copilot, un agent de programmation ou des modèles locaux Ollama ou LM Studio.
+- Confidentialité : selon la politique, un modèle local ne fait sortir aucune donnée de l'appareil ; un fournisseur cloud connecté reçoit vos prompts.
+- Ce test s'appuie sur browseros.com, sa documentation, sa politique de confidentialité et les versions publiées sur GitHub. PromptQuorum n'a ni installé, ni exécuté, ni mesuré le navigateur ; la vitesse, la stabilité et la qualité des réponses ne sont donc pas évaluées. BrowserOS neo est un produit d
+- Le même site et le même dépôt GitHub hébergent aussi BrowserOS neo, un navigateur distinct conçu pour des agents de programmation IA comme Claude Code et Codex. Le site met désormais neo en avant, mais la page de téléchargement propose toujours le BrowserOS d'origine comme navigateur destiné aux per
+- Dernière version : 0.51.0 (5 octobre 2026). Les liens du site ne portent pas de numéro de version ; la [version GitHub](https://github.com/browseros-ai/BrowserOS/releases/tag/v0.51.0) liste des fichiers numérotés, dont un paquet DEB pour Linux. PromptQuorum n'a téléchargé ni exécuté aucun installate
+- Prévoir un modèle cloud pour le mode Agent
+- Pour le mode Agent, qui agit à votre place sur les pages, la documentation recommande un modèle cloud comme Claude Opus 4.5 ; gardez une clé de fournisseur ou un abonnement sous la main.
+- **Blocage des publicités.** Le guide de démarrage indique que BrowserOS exécute des extensions Manifest V3, de sorte que uBlock Origin complet ne fonctionne plus ; il recommande uBlock Origin Lite, depuis le Chrome Web Store.
+- **Tâches planifiées et Cowork.** La documentation décrit des tâches d'agent exécutées selon un calendrier, et Cowork, qui donne à l'agent un dossier de votre ordinateur où il peut lire et modifier des fichiers et lancer des commandes.
+- **Importation depuis Chrome.** Le guide de démarrage indique qu'on peut importer favoris, historique, mots de passe et extensions de Chrome.
+- **Base actuelle.** La version 0.51.0 est passée à Chromium 155 ; la 0.50.3 avait repensé l'interface de l'agent et retiré la saisie vocale.
+- **Selon la politique de confidentialité, l'historique, les cookies et les URL visitées sont stockés localement sur votre ordinateur.** Elle décrit une synchronisation cloud facultative, mais les notes de la 0.51.0 indiquent que les écrans de connexion et de synchronisation ont été supprimés et qu'au
+- **Avec vos propres clés, la politique indique que BrowserOS n'intercepte, ne stocke ni ne journalise le contenu des prompts ou des réponses, et que les requêtes vont au fournisseur choisi.** Avec un modèle local comme Ollama ou LM Studio, elle indique qu'aucune donnée ne quitte l'appareil. La politi
+- Ce sont des déclarations du fabricant, pas des résultats d'audit, et PromptQuorum n'a pas inspecté le trafic réseau. La politique, datée du 13 mars 2026, est antérieure à la version actuelle et ne couvre que le navigateur BrowserOS, pas BrowserOS neo.
+- **Les utilisateurs d'extensions** qui veulent un navigateur Chromium important leur configuration Chrome et exécutant des extensions Manifest V3.
+- **Actualité de la documentation.** Le journal des modifications, la politique de confidentialité et une partie de la documentation sont antérieurs à la 0.51.0 et mentionnent encore des fonctions retirées. Nous n'avons trouvé aucune indication sur la durée de maintenance du navigateur d'origine à côt
+- **Signatures et sommes de contrôle.** Nous n'avons pas vérifié les signatures ni les sommes de contrôle des installateurs.
+- **Blocage des publicités en pratique.** L'efficacité de uBlock Origin Lite dans BrowserOS n'a pas été testée.
+- BrowserOS ou BrowserOS neo
+- Vous, avec un agent intégré
+- Agents IA comme Claude Code et Codex
+- 0.52.1.1 (1er novembre 2026)
+- Fournisseur, abonnement ou modèle local
+- Sources : page de téléchargement du fabricant et GitHub. PromptQuorum n'a testé aucun des deux. Neo a sa propre page de confidentialité dans la documentation.
+- Non. BrowserOS neo est un navigateur distinct pour les agents de programmation IA ; vous apportez vos propres clés de fournisseur d'IA, et il a sa propre politique de confidentialité. Ce test ne porte que sur le BrowserOS d'origine.
+- Quelle est la dernière version de BrowserOS ?
+- La 0.51.0, publiée sur GitHub le 5 octobre 2026. Le journal des modifications s'arrête encore à la 0.46.0 : consultez les [versions GitHub](https://github.com/browseros-ai/BrowserOS/releases) et choisissez les entrées nommées BrowserOS suivies d'un numéro, pas les builds de neo ou de l'extension.
+- BrowserOS inclut-il un modèle d'IA ou exige-t-il un compte ?
+- Plus depuis la 0.51.0. Les notes de version indiquent que le modèle intégré a été retiré et qu'aucun compte BrowserOS n'est nécessaire. Avant de discuter, vous connectez un fournisseur de LLM ou un agent de programmation dans les réglages IA.
+- uBlock Origin fonctionne-t-il dans BrowserOS ?
+- Le guide de démarrage indique que uBlock Origin complet ne fonctionne plus, car BrowserOS exécute des extensions Manifest V3. Il recommande uBlock Origin Lite.
+- BrowserOS est un navigateur Chromium gratuit sous AGPL-3.0 pour Mac, Windows et Linux, qui connecte des modèles locaux Ollama ou LM Studio en mode Chat et expose un serveur MCP local. En contrepartie, le modèle intégré a disparu, selon la documentation les modèles locaux ne suffisent pas encore pour
+- [Site de BrowserOS](https://browseros.com) — présentation du produit, désormais centrée sur BrowserOS neo.
+- [Page de téléchargement de BrowserOS](https://browseros.com/download) — téléchargements de neo et du BrowserOS d'origine.
+- [Version 0.51.0 de BrowserOS](https://github.com/browseros-ai/BrowserOS/releases/tag/v0.51.0) — date, changements et installateurs.
+- [Documentation BrowserOS, démarrage rapide](https://docs.browseros.com/browseros/index.md) — modes, installation Homebrew, exigence macOS.
+- [Documentation BrowserOS, premiers pas](https://docs.browseros.com/browseros/onboarding.md) — import depuis Chrome et uBlock Origin Lite.
+- [Documentation BrowserOS, modèles locaux](https://docs.browseros.com/browseros/features/local-models.md) — configuration d'Ollama et LM Studio, paliers de RAM, liste des modèles.
+- [Documentation BrowserOS, votre propre LLM](https://docs.browseros.com/browseros/features/bring-your-own-llm.md) — fournisseurs pris en charge.
+- [Documentation BrowserOS, clients MCP](https://docs.browseros.com/browseros/features/use-with-claude-code.md) — serveur MCP intégré.
+- [Documentation BrowserOS, tâches planifiées](https://docs.browseros.com/browseros/features/scheduled-tasks.md) — tâches récurrentes de l'agent.
+- [Documentation BrowserOS, Cowork](https://docs.browseros.com/browseros/features/cowork.md) — accès à des dossiers locaux.
+- [Journal des modifications de BrowserOS](https://docs.browseros.com/browseros/changelog.md) — historique jusqu'à la version 0.46.0.
+- [Politique de confidentialité de BrowserOS](https://browseros.com/privacy/) — flux de données et services d'analyse, datée du 13 mars 2026.
+- [BrowserOS sur GitHub](https://github.com/browseros-ai/BrowserOS) — dépôt, licence et versions.
+- **BrowserOSは、macOS・Windows・Linuxに対応した無料のオープンソース（AGPL-3.0）Chromiumベースのブラウザで、AIアシスタントを内蔵しています。最新版の0.51.0（2026年10月5日）で内蔵AIモデルは廃止されたため、OllamaやLM Studioのローカルモデルを含め、自分でプロバイダーを接続します。**
+- BrowserOSとBrowserOS neoの違い
+- 最新版：GitHubで公開された2026年10月5日の0.51.0です。ドキュメントの変更履歴ページは、2026年6月17日の0.46.0で止まっています。
+- 費用：無料で、AGPL-3.0のオープンソースです。料金ページは見つかりませんでした。接続するクラウドプロバイダーは課金する場合があります。
+- 対応環境：macOS 13以降、Windows、Linux。提供元サイトまたはGitHubからダウンロードでき、macOSにはHomebrewのcaskもあります。
+- AI：0.51.0以降は内蔵モデルがありません。プロバイダーキー、ChatGPT ProやGitHub Copilotのサブスクリプション、コーディングエージェント、OllamaやLM Studioのローカルモデルを接続します。
+- プライバシー：ポリシーによると、ローカルモデルではデータは端末の外に出ません。接続したクラウドプロバイダーはプロンプトを受け取ります。
+- このレビューは、browseros.com、ドキュメント、プライバシーポリシー、GitHubのリリースに基づいています。PromptQuorumはブラウザをインストール・実行・計測していないため、速度、安定性、回答品質は評価していません。BrowserOS neoは同じ提供元の別製品です。
+- 同じWebサイトとGitHubリポジトリでは、Claude CodeやCodexのようなAIコーディングエージェント向けの別ブラウザ、BrowserOS neoも公開されています。サイトは現在neoを前面に出していますが、ダウンロードページでは、人が使うブラウザとして元のBrowserOSも引き続き配布されています。提供元のリポジトリの著作権表示にはFelafax, Inc.の名前があります。
+- 最新版：0.51.0（2026年10月5日）。サイトのダウンロードリンクにはバージョン番号がありません。[GitHubのリリース](https://github.com/browseros-ai/BrowserOS/releases/tag/v0.51.0)には、Linux向けDEBパッケージを含むバージョン番号付きのファイルがあります。PromptQuorumはインストーラーをダウンロードも実行もしていません。
+- ページ上の操作を代行するエージェントモードには、ドキュメントがClaude Opus 4.5などのクラウドモデルを推奨しています。使う場合はプロバイダーキーかサブスクリプションを用意してください。
+- **広告ブロック。** 入門ガイドによると、BrowserOSはManifest V3の拡張機能を実行するため、完全版のuBlock Originは動作しなくなりました。Chromeウェブストアから uBlock Origin Liteを入れることが推奨されています。
+- **定期タスクとCowork。** ドキュメントには、スケジュール実行するエージェントタスクと、Coworkが説明されています。Coworkではエージェントにパソコン内のフォルダーを渡し、ファイルの読み書きやシェルコマンドの実行をさせます。
+- **Chromeからの取り込み。** 入門ガイドによると、ブックマーク、履歴、パスワード、拡張機能をChromeから取り込めます。
+- **現在のベース。** 0.51.0でChromium 155になりました。0.50.3ではエージェントの画面が再設計され、音声入力が削除されています。
+- **プライバシーポリシーによると、閲覧履歴、Cookie、訪問したURLはお使いのコンピューターにローカル保存されます。** ポリシーは任意のクラウド同期を説明していますが、0.51.0のリリースノートは、サインインと同期の画面を削除し、BrowserOSのアカウントは不要だとしています。またポリシーでは、BrowserOSが名前、メールアドレス、利用状況を収集し、Segment、Mixpanel、June、Airtableを利用すると記されています。
+- **自分のキーを使う場合、BrowserOSはプロンプトや回答の内容を傍受・保存・記録せず、リクエストは選んだプロバイダーに送られるとポリシーは述べています。** OllamaやLM Studioのようなローカルモデルでは、データは端末の外に出ないとしています。ポリシーには既定のAIプロバイダーの説明が残っていますが、0.51.0のノートでは廃止されています。
+- これらは提供元の主張で、監査結果ではありません。PromptQuorumはネットワークトラフィックを検査していません。ポリシーは2026年3月13日付で現行版より古く、対象はBrowserOSのみで、BrowserOS neoは含みません。
+- **拡張機能を使う人。** Chromeの設定を取り込み、Manifest V3の拡張機能を使えるChromiumブラウザが欲しい方。
+- **ドキュメントの新しさ。** 変更履歴、プライバシーポリシー、ドキュメントの一部は0.51.0より前のもので、削除された機能にも触れています。元のブラウザがneoと並行していつまで保守されるかについての記述は見つかりませんでした。
+- **署名とチェックサム。** インストーラーの署名やチェックサムは確認していません。
+- **実際の広告ブロック。** BrowserOSでuBlock Origin Liteがどれだけ広告を防ぐかは検証していません。
+- BrowserOSとBrowserOS neoの違い
+- Claude CodeやCodexなどのAIエージェント
+- 出典：提供元のダウンロードページとGitHub。PromptQuorumはどちらも試していません。neoはドキュメントに独自のプライバシーページがあります。
+- いいえ。BrowserOS neoはAIコーディングエージェント向けの別のブラウザです。AIプロバイダーのキーは自分で用意し、独自のプライバシーポリシーがあります。このレビューは元のBrowserOSのみを対象としています。
+- 2026年10月5日にGitHubで公開された0.51.0です。変更履歴ページは0.46.0で止まっているため、[GitHubのリリース](https://github.com/browseros-ai/BrowserOS/releases)で、neoや拡張機能のビルドではなく「BrowserOS」とバージョン番号の付いた項目を確認してください。
+- BrowserOSにはAIモデルが内蔵されていますか。アカウントは必要ですか？
+- 0.51.0以降はどちらも不要・非搭載です。リリースノートによると内蔵モデルは廃止され、BrowserOSのアカウントは不要です。チャットの前に、AI設定でLLMプロバイダーかコーディングエージェントを接続します。
+- BrowserOSでuBlock Originは使えますか？
+- 入門ガイドによると、BrowserOSはManifest V3の拡張機能を実行するため、完全版のuBlock Originは動作しません。代わりにuBlock Origin Liteが推奨されています。
+- BrowserOSは、Mac・Windows・Linux向けの無料のAGPL-3.0 Chromiumブラウザで、チャットモードでOllamaやLM Studioのローカルモデルを接続でき、ローカルのMCPサーバーも備えています。一方で、内蔵モデルは廃止され、ドキュメントはローカルモデルがエージェントモードにはまだ不十分としており、ドキュメントの一部とプライバシーポリシーは0.51.0に追いついていません。ポリシーには複数の分析サービスが挙げられ、速度、安定性、回答品質は未検証です。すでにOllamaやLM Studioを使っていて、AIブラウザを試したい人に向いています。ドキュメントは裏付け
+- [BrowserOS公式サイト](https://browseros.com) — 製品概要。現在はBrowserOS neoが中心です。
+- [BrowserOSダウンロードページ](https://browseros.com/download) — neoと元のBrowserOSのダウンロード。
+- [BrowserOS 0.51.0リリース](https://github.com/browseros-ai/BrowserOS/releases/tag/v0.51.0) — 公開日、変更点、インストーラー。
+- [BrowserOSドキュメント：クイックスタート](https://docs.browseros.com/browseros/index.md) — モード、Homebrewでの導入、macOS要件。
+- [BrowserOSドキュメント：入門](https://docs.browseros.com/browseros/onboarding.md) — Chromeからの取り込みとuBlock Origin Lite。
+- [BrowserOSドキュメント：ローカルモデル](https://docs.browseros.com/browseros/features/local-models.md) — OllamaとLM Studioの設定、RAMの目安、モデル一覧。
+- [BrowserOSドキュメント：自分のLLM](https://docs.browseros.com/browseros/features/bring-your-own-llm.md) — 対応プロバイダー。
+- [BrowserOSドキュメント：MCPクライアント](https://docs.browseros.com/browseros/features/use-with-claude-code.md) — 内蔵MCPサーバー。
+- [BrowserOSドキュメント：定期タスク](https://docs.browseros.com/browseros/features/scheduled-tasks.md) — 繰り返し実行するタスク。
+- [BrowserOSドキュメント：Cowork](https://docs.browseros.com/browseros/features/cowork.md) — ローカルフォルダーへのアクセス。
+- [BrowserOS変更履歴](https://docs.browseros.com/browseros/changelog.md) — 0.46.0までの履歴。
+- [BrowserOSプライバシーポリシー](https://browseros.com/privacy/) — データの流れと分析サービス（2026年3月13日付）。
+- [GitHubのBrowserOS](https://github.com/browseros-ai/BrowserOS) — リポジトリ、ライセンス、リリース。
+- **O BrowserOS é um navegador gratuito, de código aberto (AGPL-3.0) e baseado no Chromium para macOS, Windows e Linux, com um assistente de IA integrado. A versão mais recente, a 0.51.0, de 5 de outubro de 2026, retirou o modelo de IA integrado; agora você conecta seu próprio provedor — inclusive um 
+- BrowserOS ou BrowserOS neo
+- Versão mais recente: 0.51.0, de 5 de outubro de 2026, no GitHub; a página de registro de alterações da documentação ainda termina na 0.46.0, de 17 de junho de 2026.
+- Custo: gratuito e de código aberto sob AGPL-3.0; nenhuma página de preços foi encontrada. Provedores na nuvem que você conectar podem cobrar.
+- Plataformas: macOS 13 ou posterior, Windows e Linux; downloads no site do fabricante ou no GitHub, e um cask do Homebrew no macOS.
+- IA: sem modelo integrado desde a 0.51.0; conecte chaves de provedor, uma assinatura do ChatGPT Pro ou do GitHub Copilot, um agente de programação ou modelos locais do Ollama ou LM Studio.
+- Privacidade: segundo a política, com um modelo local nenhum dado sai do dispositivo; um provedor na nuvem conectado recebe seus prompts.
+- Esta análise se baseia no browseros.com, na documentação, na política de privacidade e nas versões publicadas no GitHub. A PromptQuorum não instalou, executou nem mediu o navegador; por isso velocidade, estabilidade e qualidade das respostas não são avaliadas. O BrowserOS neo é um produto separado d
+- O mesmo site e o mesmo repositório no GitHub também hospedam o BrowserOS neo, um navegador separado feito para agentes de programação com IA, como Claude Code e Codex. O site agora destaca o neo, mas a página de download ainda oferece o BrowserOS original como o navegador para pessoas. O repositório
+- Versão mais recente: 0.51.0 (5 de outubro de 2026). Os links de download do site não trazem número de versão; a [versão no GitHub](https://github.com/browseros-ai/BrowserOS/releases/tag/v0.51.0) lista arquivos numerados, incluindo um pacote DEB para Linux. A PromptQuorum não baixou nem executou nenh
+- Planeje um modelo na nuvem para o Modo Agente
+- Para o Modo Agente, que age nas páginas por você, a documentação recomenda um modelo na nuvem como o Claude Opus 4.5; tenha uma chave de provedor ou assinatura se quiser usá-lo.
+- **Bloqueio de anúncios.** O guia inicial diz que o BrowserOS executa extensões Manifest V3, então o uBlock Origin completo não funciona mais; a recomendação é instalar o uBlock Origin Lite pela Chrome Web Store.
+- **Tarefas agendadas e Cowork.** A documentação descreve tarefas do agente executadas em horários definidos e o Cowork, que dá ao agente uma pasta do seu computador para ler e editar arquivos e rodar comandos.
+- **Importação do Chrome.** O guia inicial diz que é possível importar favoritos, histórico, senhas e extensões do Chrome.
+- **Base atual.** A versão 0.51.0 passou para o Chromium 155; a 0.50.3 redesenhou a interface do agente e removeu a entrada por voz.
+- **Segundo a política de privacidade, histórico, cookies e URLs visitadas ficam armazenados localmente no seu computador.** Ela descreve uma sincronização opcional na nuvem, mas as notas da 0.51.0 dizem que as telas de login e sincronização foram removidas e que não é preciso conta do BrowserOS. A po
+- **Com suas próprias chaves, a política diz que o BrowserOS não intercepta, armazena nem registra o conteúdo de prompts ou respostas, e que as solicitações vão para o provedor escolhido.** Com um modelo local como Ollama ou LM Studio, afirma que nenhum dado sai do dispositivo. A política ainda descre
+- São declarações do fabricante, não resultados de auditoria, e a PromptQuorum não inspecionou o tráfego de rede. A política é de 13 de março de 2026, anterior à versão atual, e cobre só o navegador BrowserOS, não o BrowserOS neo.
+- **Usuários de extensões** que querem um navegador Chromium que importe a configuração do Chrome e rode extensões Manifest V3.
+- **Atualidade da documentação.** O registro de alterações, a política de privacidade e parte da documentação são anteriores à 0.51.0 e ainda citam recursos removidos. Não encontramos nenhuma informação sobre por quanto tempo o navegador original será mantido ao lado do neo.
+- **Assinaturas e somas de verificação.** Não conferimos as assinaturas nem as somas de verificação dos instaladores.
+- **Bloqueio de anúncios na prática.** Não testamos quão bem o uBlock Origin Lite bloqueia anúncios no BrowserOS.
+- BrowserOS ou BrowserOS neo
+- Você, com um agente integrado
+- Agentes de IA como Claude Code e Codex
+- 0.51.0 (5 de outubro de 2026)
+- 0.52.1.1 (1º de novembro de 2026)
+- Seu provedor, assinatura ou modelo local
+- O agente conectado via MCP
+- Fontes: página de download do fabricante e GitHub. A PromptQuorum não testou nenhum dos dois. O neo tem sua própria página de privacidade na documentação.
+- Não. O BrowserOS neo é um navegador separado para agentes de programação com IA; você traz suas próprias chaves de provedor de IA, e ele tem política de privacidade própria. Esta análise trata apenas do BrowserOS original.
+- Qual é a versão mais recente do BrowserOS?
+- A 0.51.0, publicada no GitHub em 5 de outubro de 2026. A página de registro de alterações ainda termina na 0.46.0; veja as [versões no GitHub](https://github.com/browseros-ai/BrowserOS/releases) e escolha as entradas chamadas BrowserOS com número de versão, não os builds do neo ou da extensão.
+- O BrowserOS tem um modelo de IA integrado ou exige conta?
+- Desde a 0.51.0, não. As notas da versão dizem que o modelo integrado foi retirado e que não é preciso conta do BrowserOS. Antes de conversar, você conecta um provedor de LLM ou um agente de programação nas configurações de IA.
+- O uBlock Origin funciona no BrowserOS?
+- O guia inicial diz que o uBlock Origin completo não funciona mais porque o BrowserOS executa extensões Manifest V3. Ele recomenda o uBlock Origin Lite.
+- O BrowserOS é um navegador Chromium gratuito sob AGPL-3.0 para Mac, Windows e Linux que conecta modelos locais do Ollama ou LM Studio no Modo Chat e expõe um servidor MCP local. Por outro lado, o modelo integrado acabou, a documentação diz que modelos locais ainda não bastam para o Modo Agente, part
+- [Site do BrowserOS](https://browseros.com) — visão geral do produto, agora liderada pelo BrowserOS neo.
+- [Página de downloads do BrowserOS](https://browseros.com/download) — downloads do neo e do BrowserOS original.
+- [Versão 0.51.0 do BrowserOS](https://github.com/browseros-ai/BrowserOS/releases/tag/v0.51.0) — data, mudanças e instaladores.
+- [Documentação do BrowserOS, início rápido](https://docs.browseros.com/browseros/index.md) — modos, instalação pelo Homebrew, requisito do macOS.
+- [Documentação do BrowserOS, primeiros passos](https://docs.browseros.com/browseros/onboarding.md) — importação do Chrome e uBlock Origin Lite.
+- [Documentação do BrowserOS, modelos locais](https://docs.browseros.com/browseros/features/local-models.md) — configuração do Ollama e LM Studio, faixas de RAM, lista de modelos.
+- [Documentação do BrowserOS, seu próprio LLM](https://docs.browseros.com/browseros/features/bring-your-own-llm.md) — provedores compatíveis.
+- [Documentação do BrowserOS, clientes MCP](https://docs.browseros.com/browseros/features/use-with-claude-code.md) — servidor MCP integrado.
+- [Documentação do BrowserOS, tarefas agendadas](https://docs.browseros.com/browseros/features/scheduled-tasks.md) — tarefas recorrentes do agente.
+- [Documentação do BrowserOS, Cowork](https://docs.browseros.com/browseros/features/cowork.md) — acesso a pastas locais.
+- [Registro de alterações do BrowserOS](https://docs.browseros.com/browseros/changelog.md) — histórico até a versão 0.46.0.
+- [Política de privacidade do BrowserOS](https://browseros.com/privacy/) — fluxo de dados e análise, datada de 13 de março de 2026.
+- [BrowserOS no GitHub](https://github.com/browseros-ai/BrowserOS) — repositório, licença e versões.
+- **BrowserOS متصفح مجاني ومفتوح المصدر (AGPL-3.0) مبني على Chromium لأنظمة macOS وWindows وLinux، مع مساعد ذكاء اصطناعي مدمج. أحدث إصدار منه، 0.51.0 بتاريخ 5 أكتوبر 2026، أوقف النموذج المدمج، لذا تربط مزوّدك الخاص — بما في ذلك نموذج محلي عبر Ollama أو LM Studio.**
+- الفرق بين BrowserOS وBrowserOS neo
+- أحدث إصدار: 0.51.0 بتاريخ 5 أكتوبر 2026 على GitHub؛ وصفحة سجل التغييرات في الوثائق ما زالت تنتهي عند 0.46.0 بتاريخ 17 يونيو 2026.
+- التكلفة: مجاني ومفتوح المصدر برخصة AGPL-3.0؛ لم نجد صفحة أسعار. وقد يفرض مزوّدو السحابة الذين تربطهم رسومًا.
+- المنصات: macOS 13 أو أحدث وWindows وLinux؛ التنزيل من موقع الشركة أو GitHub، ولنظام macOS أيضًا حزمة Homebrew cask.
+- الذكاء الاصطناعي: لا نموذج مدمجًا منذ 0.51.0؛ تربط مفاتيح مزوّد أو اشتراك ChatGPT Pro أو GitHub Copilot أو وكيل برمجة أو نماذج Ollama أو LM Studio المحلية.
+- الخصوصية: تقول السياسة إن النموذج المحلي لا يرسل بيانات خارج الجهاز؛ أما مزوّد السحابة الذي تربطه فيستلم مطالباتك.
+- تستند هذه المراجعة إلى browseros.com ووثائقه وسياسة خصوصيته وإصداراته على GitHub. لم تثبّت PromptQuorum المتصفح ولم تشغّله ولم تقِسه، لذا لا نقيّم السرعة أو الاستقرار أو جودة الإجابات. وBrowserOS neo منتج منفصل من الشركة نفسها.
+- يستضيف الموقع ومستودع GitHub نفساهما أيضًا BrowserOS neo، وهو متصفح منفصل مصمم لوكلاء البرمجة بالذكاء الاصطناعي مثل Claude Code وCodex. يقدّم الموقع الآن neo أولًا، لكن صفحة التنزيل ما زالت تتيح BrowserOS الأصلي بوصفه المتصفح المخصص للأشخاص. ويذكر مستودع الشركة اسم Felafax, Inc. في سطر حقوق النشر.
+- أحدث إصدار: 0.51.0 (5 أكتوبر 2026). روابط التنزيل في الموقع لا تحمل رقم إصدار؛ أما [إصدار GitHub](https://github.com/browseros-ai/BrowserOS/releases/tag/v0.51.0) فيسرد ملفات مرقّمة، منها حزمة DEB لنظام Linux. لم تنزّل PromptQuorum أي مثبّت ولم تشغّله.
+- خطّط لنموذج سحابي لوضع الوكيل
+- في وضع الوكيل، الذي يتصرف في الصفحات نيابةً عنك، توصي الوثائق بنموذج سحابي مثل Claude Opus 4.5؛ جهّز مفتاح مزوّد أو اشتراكًا إن أردت استخدامه.
+- **حظر الإعلانات.** يقول دليل البدء إن BrowserOS يشغّل إضافات Manifest V3، لذا لم يعد uBlock Origin الكامل يعمل؛ ويوصي بتثبيت uBlock Origin Lite من Chrome Web Store.
+- **المهام المجدولة وCowork.** تصف الوثائق مهام للوكيل تعمل وفق جدول زمني، وميزة Cowork التي تمنح الوكيل مجلدًا على حاسوبك يقرأ فيه الملفات ويعدّلها وينفّذ أوامر.
+- **الاستيراد من Chrome.** يقول دليل البدء إنه يمكنك استيراد الإشارات المرجعية والسجل وكلمات المرور والإضافات من Chrome.
+- **القاعدة الحالية.** انتقل الإصدار 0.51.0 إلى Chromium 155؛ وكان 0.50.3 قد أعاد تصميم واجهة الوكيل وأزال الإدخال الصوتي.
+- **تقول سياسة الخصوصية إن سجل التصفح وملفات تعريف الارتباط والعناوين المزارة تُخزَّن محليًا على حاسوبك.** وتصف مزامنة سحابية اختيارية، لكن ملاحظات الإصدار 0.51.0 تقول إن شاشتَي تسجيل الدخول والمزامنة أُزيلتا ولا حاجة إلى حساب BrowserOS. وتقول السياسة أيضًا إن BrowserOS يجمع اسمك وبريدك الإلكتروني وتف
+- **مع مفاتيحك الخاصة، تقول السياسة إن BrowserOS لا يعترض محتوى المطالبات أو الإجابات ولا يخزنه ولا يسجله، وإن الطلبات تذهب إلى المزوّد الذي تختاره.** ومع نموذج محلي مثل Ollama أو LM Studio تقول إنه لا تغادر أي بيانات جهازك. ولا تزال السياسة تصف مزوّدًا افتراضيًا تقول ملاحظات 0.51.0 إنه أُوقف.
+- هذه تصريحات الشركة وليست نتائج تدقيق، ولم تفحص PromptQuorum حركة الشبكة. السياسة مؤرخة في 13 مارس 2026، أي أقدم من الإصدار الحالي، وتغطي متصفح BrowserOS وحده لا BrowserOS neo.
+- **مستخدمو الإضافات** الذين يريدون متصفح Chromium يستورد إعداد Chrome لديهم ويشغّل إضافات Manifest V3.
+- **حداثة الوثائق.** سجل التغييرات وسياسة الخصوصية وأجزاء من الوثائق أقدم من الإصدار 0.51.0 وما زالت تذكر ميزات أُزيلت. ولم نجد تصريحًا بشأن مدة صيانة المتصفح الأصلي إلى جانب neo.
+- **التوقيعات ومجاميع التحقق.** لم نتحقق من توقيعات المثبّتات ولا من مجاميعها.
+- **حظر الإعلانات عمليًا.** لم نختبر مدى حظر uBlock Origin Lite للإعلانات في BrowserOS.
+- الفرق بين BrowserOS وBrowserOS neo
+- وكلاء مثل Claude Code وCodex
+- مزوّدك أو اشتراكك أو نموذج محلي
+- الوكيل الذي تربطه عبر MCP
+- المصادر: صفحة تنزيل الشركة وGitHub. لم تختبر PromptQuorum أيًا منهما. ولـ neo صفحة خصوصية خاصة به في الوثائق.
+- لا. BrowserOS neo متصفح منفصل لوكلاء البرمجة بالذكاء الاصطناعي؛ وتحضر مفاتيح مزوّد الذكاء الاصطناعي بنفسك، وله سياسة خصوصية خاصة به. تتناول هذه المراجعة BrowserOS الأصلي فقط.
+- ما أحدث إصدار من BrowserOS؟
+- الإصدار 0.51.0، المنشور على GitHub في 5 أكتوبر 2026. صفحة سجل التغييرات ما زالت تنتهي عند 0.46.0، فراجع [إصدارات GitHub](https://github.com/browseros-ai/BrowserOS/releases) واختر المدخلات المسماة BrowserOS متبوعة برقم الإصدار، لا نسخ neo أو الإضافة.
+- هل يتضمن BrowserOS نموذجًا مدمجًا أو يتطلب حسابًا؟
+- ليس منذ 0.51.0. تقول ملاحظات الإصدار إن النموذج المدمج أُوقف وإنه لا حاجة إلى حساب BrowserOS. قبل الدردشة تربط مزوّد LLM أو وكيل برمجة في إعدادات الذكاء الاصطناعي.
+- هل يعمل uBlock Origin في BrowserOS؟
+- يقول دليل البدء إن uBlock Origin الكامل لم يعد يعمل لأن BrowserOS يشغّل إضافات Manifest V3، ويوصي بدلًا منه بـ uBlock Origin Lite.
+- BrowserOS متصفح Chromium مجاني برخصة AGPL-3.0 لأنظمة Mac وWindows وLinux، يربط نماذج Ollama أو LM Studio المحلية في وضع الدردشة ويوفّر خادم MCP محليًا. في المقابل، اختفى النموذج المدمج، وتقول الوثائق إن النماذج المحلية لا تكفي بعد لوضع الوكيل، وأجزاء من الوثائق وسياسة الخصوصية متأخرة عن الإصدار 0.51
+- [موقع BrowserOS](https://browseros.com) — نظرة عامة على المنتج، ويتصدرها الآن BrowserOS neo.
+- [صفحة تنزيل BrowserOS](https://browseros.com/download) — تنزيلات neo وBrowserOS الأصلي.
+- [إصدار BrowserOS 0.51.0](https://github.com/browseros-ai/BrowserOS/releases/tag/v0.51.0) — التاريخ والتغييرات والمثبّتات.
+- [وثائق BrowserOS، البدء السريع](https://docs.browseros.com/browseros/index.md) — الأوضاع والتثبيت عبر Homebrew ومتطلب macOS.
+- [وثائق BrowserOS، دليل البدء](https://docs.browseros.com/browseros/onboarding.md) — الاستيراد من Chrome وuBlock Origin Lite.
+- [وثائق BrowserOS، النماذج المحلية](https://docs.browseros.com/browseros/features/local-models.md) — إعداد Ollama وLM Studio ومستويات الذاكرة وقائمة النماذج.
+- [وثائق BrowserOS، نموذجك الخاص](https://docs.browseros.com/browseros/features/bring-your-own-llm.md) — المزوّدون المدعومون.
+- [وثائق BrowserOS، عملاء MCP](https://docs.browseros.com/browseros/features/use-with-claude-code.md) — خادم MCP المدمج.
+- [وثائق BrowserOS، المهام المجدولة](https://docs.browseros.com/browseros/features/scheduled-tasks.md) — مهام الوكيل المتكررة.
+- [وثائق BrowserOS، Cowork](https://docs.browseros.com/browseros/features/cowork.md) — الوصول إلى مجلدات محلية.
+- [سجل تغييرات BrowserOS](https://docs.browseros.com/browseros/changelog.md) — السجل حتى الإصدار 0.46.0.
+- [سياسة خصوصية BrowserOS](https://browseros.com/privacy/) — تدفق البيانات وخدمات التحليل، مؤرخة في 13 مارس 2026.
+- [BrowserOS على GitHub](https://github.com/browseros-ai/BrowserOS) — المستودع والرخصة والإصدارات.
+- **BrowserOS 是一款免费开源（AGPL-3.0）、基于 Chromium 的浏览器，支持 macOS、Windows 和 Linux，内置 AI 助手。最新版本 0.51.0（2026 年 10 月 5 日）停用了内置 AI 模型，因此你需要接入自己的提供商，包括通过 Ollama 或 LM Studio 使用本地模型。**
+- BrowserOS 与 BrowserOS neo 的区别
+- 最新版本：2026 年 10 月 5 日在 GitHub 发布的 0.51.0；文档的更新日志页面仍停在 2026 年 6 月 17 日的 0.46.0。
+- 费用：免费，按 AGPL-3.0 开源；未找到定价页面。你接入的云端提供商可能收费。
+- 平台：macOS 13 或更高版本、Windows 和 Linux；可从厂商网站或 GitHub 下载，macOS 还有 Homebrew cask。
+- AI：自 0.51.0 起没有内置模型；可接入提供商密钥、ChatGPT Pro 或 GitHub Copilot 订阅、编程智能体，或本地 Ollama、LM Studio 模型。
+- 隐私：政策称使用本地模型时数据不离开设备；你接入的云端提供商会收到你的提示词。
+- 本评测基于 browseros.com、其文档、隐私政策和 GitHub 发布记录。PromptQuorum 没有安装、运行或实测该浏览器，因此不评价速度、稳定性和回答质量。BrowserOS neo 是同一厂商的另一款产品。
+- 同一网站和 GitHub 仓库还发布 BrowserOS neo，这是面向 Claude Code、Codex 等 AI 编程智能体的独立浏览器。网站现在主推 neo，但下载页仍提供原版 BrowserOS，作为给人使用的浏览器。厂商仓库的版权行写有 Felafax, Inc.。
+- 最新版本：0.51.0（2026 年 10 月 5 日）。网站下载链接不带版本号；[GitHub 发布页](https://github.com/browseros-ai/BrowserOS/releases/tag/v0.51.0)列出了带版本号的文件，包括 Linux 的 DEB 包。PromptQuorum 没有下载或运行任何安装程序。
+- 智能体模式会代你操作网页，文档推荐使用 Claude Opus 4.5 等云端模型；如需使用，请备好提供商密钥或订阅。
+- **广告拦截。** 入门指南称 BrowserOS 运行 Manifest V3 扩展，因此完整版 uBlock Origin 已无法使用；建议从 Chrome 应用商店安装 uBlock Origin Lite。
+- **定时任务与 Cowork。** 文档介绍了按计划运行的智能体任务，以及 Cowork：把电脑上的一个文件夹交给智能体，让它读写文件、执行命令。
+- **从 Chrome 导入。** 入门指南称可从 Chrome 导入书签、历史记录、密码和扩展。
+- **当前基础版本。** 0.51.0 升级到 Chromium 155；0.50.3 重新设计了智能体界面并移除了语音输入。
+- **隐私政策称，浏览历史、Cookie 和访问过的网址保存在你的电脑本地。** 政策描述了可选的云同步，但 0.51.0 发布说明称登录和云同步界面已移除，无需 BrowserOS 账户。政策还称 BrowserOS 收集你的姓名、邮箱和产品使用情况，并列出 Segment、Mixpanel、June 和 Airtable。
+- **使用你自己的密钥时，政策称 BrowserOS 不拦截、不存储、不记录提示词和回答内容，请求直接发给你选择的提供商。** 使用 Ollama 或 LM Studio 等本地模型时，政策称数据不离开设备。政策仍描述默认 AI 提供商，而 0.51.0 发布说明称其已停用。
+- 以上是厂商的说法，并非审计结果，PromptQuorum 没有检查网络流量。政策日期为 2026 年 3 月 13 日，早于当前版本，且只涵盖 BrowserOS 浏览器，不包括 BrowserOS neo。
+- **扩展用户**：想要一个能导入 Chrome 配置并运行 Manifest V3 扩展的 Chromium 浏览器。
+- **文档是否最新。** 更新日志、隐私政策和部分文档早于 0.51.0，仍提及已移除的功能。关于原版浏览器与 neo 并行维护多久，我们没有找到任何说明。
+- **签名与校验值。** 我们没有核对安装程序的签名或校验值。
+- **实际广告拦截效果。** uBlock Origin Lite 在 BrowserOS 中的拦截效果未经测试。
+- BrowserOS 与 BrowserOS neo 的区别
+- Claude Code、Codex 等 AI 智能体
+- 0.52.1.1（2026 年 11 月 1 日）
+- 来源：厂商下载页和 GitHub。PromptQuorum 未测试这两款浏览器。neo 在文档中有单独的隐私页面。
+- 不是。BrowserOS neo 是一款面向 AI 编程智能体的独立浏览器；你需要自备 AI 提供商密钥，它也有自己的隐私政策。本评测只涵盖原版 BrowserOS。
+- 0.51.0，于 2026 年 10 月 5 日在 GitHub 发布。文档的更新日志页面仍停在 0.46.0，请查看 [GitHub 发布列表](https://github.com/browseros-ai/BrowserOS/releases)，认准名称为 BrowserOS 加版本号的条目，而不是 neo 或扩展的构建。
+- BrowserOS 有内置 AI 模型吗？需要账户吗？
+- 自 0.51.0 起两者都不需要、也没有。发布说明称内置模型已停用，无需 BrowserOS 账户。开始聊天前，需在 AI 设置中接入 LLM 提供商或编程智能体。
+- uBlock Origin 在 BrowserOS 中能用吗？
+- 入门指南称，由于 BrowserOS 运行 Manifest V3 扩展，完整版 uBlock Origin 已无法使用，建议改用 uBlock Origin Lite。
+- BrowserOS 是一款按 AGPL-3.0 发布的免费 Chromium 浏览器，支持 Mac、Windows 和 Linux，可在聊天模式接入本地 Ollama 或 LM Studio 模型，并提供本地 MCP 服务器。不足之处：内置模型已取消；文档称本地模型还不足以支撑智能体模式；部分文档和隐私政策落后于 0.51.0；政策列出多项分析服务；速度、稳定性和回答质量未经测试。它适合已经在用 Ollama 或 LM Studio、想试用 AI 浏览器的人；请把文档当作厂商声明，而非证明。
+- [BrowserOS 官网](https://browseros.com) — 产品概览，现以 BrowserOS neo 为主。
+- [BrowserOS 下载页](https://browseros.com/download) — neo 与原版 BrowserOS 的下载。
+- [BrowserOS 0.51.0 发布页](https://github.com/browseros-ai/BrowserOS/releases/tag/v0.51.0) — 发布日期、变更和安装文件。
+- [BrowserOS 文档：快速入门](https://docs.browseros.com/browseros/index.md) — 模式、Homebrew 安装、macOS 要求。
+- [BrowserOS 文档：入门指南](https://docs.browseros.com/browseros/onboarding.md) — Chrome 导入和 uBlock Origin Lite。
+- [BrowserOS 文档：本地模型](https://docs.browseros.com/browseros/features/local-models.md) — Ollama 与 LM Studio 设置、内存档位、模型列表。
+- [BrowserOS 文档：自带 LLM](https://docs.browseros.com/browseros/features/bring-your-own-llm.md) — 支持的提供商。
+- [BrowserOS 文档：MCP 客户端](https://docs.browseros.com/browseros/features/use-with-claude-code.md) — 内置 MCP 服务器。
+- [BrowserOS 文档：定时任务](https://docs.browseros.com/browseros/features/scheduled-tasks.md) — 周期性智能体任务。
+- [BrowserOS 文档：Cowork](https://docs.browseros.com/browseros/features/cowork.md) — 本地文件夹访问。
+- [BrowserOS 更新日志](https://docs.browseros.com/browseros/changelog.md) — 截至 0.46.0 的历史。
+- [BrowserOS 隐私政策](https://browseros.com/privacy/) — 数据流向与分析服务，日期为 2026 年 3 月 13 日。
+- [GitHub 上的 BrowserOS](https://github.com/browseros-ai/BrowserOS) — 仓库、许可证和发布记录。
+- **BrowserOS는 macOS, Windows, Linux용 무료 오픈소스(AGPL-3.0) Chromium 기반 브라우저로, AI 어시스턴트가 내장되어 있습니다. 최신 버전 0.51.0(2026년 10월 5일)에서 내장 AI 모델이 중단되었으므로, Ollama나 LM Studio의 로컬 모델을 포함해 사용할 제공업체를 직접 연결해야 합니다.**
+- BrowserOS와 BrowserOS neo의 차이
+- 최신 버전: 2026년 10월 5일 GitHub에 공개된 0.51.0입니다. 문서의 변경 내역 페이지는 아직 2026년 6월 17일의 0.46.0에서 끝납니다.
+- 비용: AGPL-3.0 기반의 무료 오픈소스이며 요금 페이지는 찾지 못했습니다. 연결한 클라우드 제공업체는 요금을 청구할 수 있습니다.
+- 플랫폼: macOS 13 이상, Windows, Linux를 지원합니다. 제조사 사이트나 GitHub에서 내려받으며, macOS에는 Homebrew cask도 있습니다.
+- AI: 0.51.0부터 내장 모델이 없습니다. 제공업체 키, ChatGPT Pro나 GitHub Copilot 구독, 코딩 에이전트, 로컬 Ollama·LM Studio 모델을 연결합니다.
+- 개인정보: 처리방침에 따르면 로컬 모델은 데이터를 기기 밖으로 보내지 않습니다. 연결한 클라우드 제공업체는 프롬프트를 받습니다.
+- 이 리뷰는 browseros.com, 문서, 개인정보 처리방침, GitHub 릴리스를 근거로 합니다. PromptQuorum은 브라우저를 설치, 실행, 측정하지 않았으므로 속도, 안정성, 답변 품질은 평가하지 않습니다. BrowserOS neo는 같은 제조사의 별도 제품입니다.
+- 같은 웹사이트와 GitHub 저장소에는 Claude Code, Codex 같은 AI 코딩 에이전트용 별도 브라우저인 BrowserOS neo도 있습니다. 사이트는 이제 neo를 앞세우지만, 다운로드 페이지는 사람이 쓰는 브라우저로 원본 BrowserOS를 계속 제공합니다. 제조사 저장소의 저작권 표시에는 Felafax, Inc.가 적혀 있습니다.
+- 최신 버전: 0.51.0(2026년 10월 5일). 웹사이트 다운로드 링크에는 버전 번호가 없습니다. [GitHub 릴리스](https://github.com/browseros-ai/BrowserOS/releases/tag/v0.51.0)에는 Linux용 DEB 패키지를 포함해 버전이 표시된 파일이 있습니다. PromptQuorum은 설치 프로그램을 다운로드하거나 실행하지 않았습니다.
+- 사용자를 대신해 페이지를 조작하는 에이전트 모드에는 문서가 Claude Opus 4.5 같은 클라우드 모델을 권장합니다. 사용하려면 제공업체 키나 구독을 준비하십시오.
+- **광고 차단.** 시작 안내서에 따르면 BrowserOS는 Manifest V3 확장을 실행하므로 전체 버전의 uBlock Origin은 더 이상 동작하지 않으며, Chrome 웹 스토어의 uBlock Origin Lite 설치를 권장합니다.
+- **예약 작업과 Cowork.** 문서는 일정에 따라 실행되는 에이전트 작업과, 컴퓨터의 폴더를 에이전트에 맡겨 파일을 읽고 편집하고 셸 명령을 실행하게 하는 Cowork를 설명합니다.
+- **Chrome 가져오기.** 시작 안내서에 따르면 Chrome에서 북마크, 방문 기록, 비밀번호, 확장을 가져올 수 있습니다.
+- **현재 기반.** 0.51.0은 Chromium 155로 올라갔고, 0.50.3은 에이전트 화면을 새로 설계하면서 음성 입력을 제거했습니다.
+- **개인정보 처리방침에 따르면 방문 기록, 쿠키, 방문한 URL은 사용자 컴퓨터에 로컬로 저장됩니다.** 처리방침은 선택형 클라우드 동기화를 설명하지만, 0.51.0 릴리스 노트는 로그인과 동기화 화면을 제거했고 BrowserOS 계정이 필요 없다고 밝힙니다. 처리방침은 또한 이름, 이메일 주소, 제품 이용 정보를 수집하며 Segment, Mixpanel, June, Airtable을 사용한다고 적고 있습니다.
+- **자체 키를 쓰는 경우 BrowserOS는 프롬프트와 답변 내용을 가로채거나 저장하거나 기록하지 않으며 요청은 선택한 제공업체로 간다고 처리방침은 설명합니다.** Ollama나 LM Studio 같은 로컬 모델에서는 데이터가 기기를 벗어나지 않는다고 합니다. 처리방침에는 기본 AI 제공업체 설명이 남아 있지만 0.51.0 노트는 중단되었다고 밝힙니다.
+- 이는 제조사의 설명이며 감사 결과가 아닙니다. PromptQuorum은 네트워크 트래픽을 검사하지 않았습니다. 처리방침은 2026년 3월 13일자로 현재 버전보다 오래되었고, BrowserOS 브라우저만 다루며 BrowserOS neo는 포함하지 않습니다.
+- **확장 사용자**: Chrome 설정을 가져오고 Manifest V3 확장을 실행하는 Chromium 브라우저를 원하는 분.
+- **문서의 최신성.** 변경 내역, 개인정보 처리방침, 일부 문서는 0.51.0보다 오래되어 제거된 기능을 여전히 언급합니다. 원본 브라우저가 neo와 함께 얼마나 유지될지에 대한 언급은 찾지 못했습니다.
+- **서명과 체크섬.** 설치 프로그램의 서명이나 체크섬은 확인하지 않았습니다.
+- **실제 광고 차단 효과.** BrowserOS에서 uBlock Origin Lite가 광고를 얼마나 잘 막는지는 시험하지 않았습니다.
+- BrowserOS와 BrowserOS neo의 차이
+- Claude Code, Codex 같은 AI 에이전트
+- 출처: 제조사 다운로드 페이지와 GitHub. PromptQuorum은 두 브라우저 모두 시험하지 않았습니다. neo는 문서에 별도의 개인정보 페이지가 있습니다.
+- 아닙니다. BrowserOS neo는 AI 코딩 에이전트를 위한 별도의 브라우저입니다. AI 제공업체 키는 직접 준비해야 하며 자체 개인정보 처리방침이 있습니다. 이 리뷰는 원본 BrowserOS만 다룹니다.
+- 2026년 10월 5일 GitHub에 공개된 0.51.0입니다. 변경 내역 페이지는 아직 0.46.0에서 끝나므로 [GitHub 릴리스](https://github.com/browseros-ai/BrowserOS/releases)에서 neo나 확장 빌드가 아니라 BrowserOS와 버전 번호가 붙은 항목을 확인하십시오.
+- BrowserOS에 내장 AI 모델이 있습니까? 계정이 필요합니까?
+- 0.51.0부터는 둘 다 아닙니다. 릴리스 노트에 따르면 내장 모델은 중단되었고 BrowserOS 계정은 필요 없습니다. 대화하기 전에 AI 설정에서 LLM 제공업체나 코딩 에이전트를 연결합니다.
+- BrowserOS에서 uBlock Origin이 동작합니까?
+- 시작 안내서에 따르면 BrowserOS는 Manifest V3 확장을 실행하므로 전체 버전의 uBlock Origin은 동작하지 않으며, 대신 uBlock Origin Lite를 권장합니다.
+- BrowserOS는 Mac, Windows, Linux용 AGPL-3.0 무료 Chromium 브라우저로, 채팅 모드에서 로컬 Ollama나 LM Studio 모델을 연결하고 로컬 MCP 서버를 제공합니다. 반면 내장 모델은 사라졌고, 문서는 로컬 모델이 에이전트 모드에는 아직 부족하다고 하며, 일부 문서와 개인정보 처리방침은 0.51.0을 따라가지 못합니다. 처리방침에는 여러 분석 서비스가 나열되어 있고, 속도, 안정성, 답변 품질은 시험하지 않았습니다. 이미 Ollama나 LM Studio를 쓰면서 AI 브라우저를 써 보려는 분
+- [BrowserOS 웹사이트](https://browseros.com) — 제품 개요. 현재는 BrowserOS neo가 중심입니다.
+- [BrowserOS 다운로드 페이지](https://browseros.com/download) — neo와 원본 BrowserOS 다운로드.
+- [BrowserOS 0.51.0 릴리스](https://github.com/browseros-ai/BrowserOS/releases/tag/v0.51.0) — 날짜, 변경 사항, 설치 파일.
+- [BrowserOS 문서, 빠른 시작](https://docs.browseros.com/browseros/index.md) — 모드, Homebrew 설치, macOS 요구 사항.
+- [BrowserOS 문서, 시작 안내](https://docs.browseros.com/browseros/onboarding.md) — Chrome 가져오기와 uBlock Origin Lite.
+- [BrowserOS 문서, 로컬 모델](https://docs.browseros.com/browseros/features/local-models.md) — Ollama와 LM Studio 설정, RAM 구간, 모델 목록.
+- [BrowserOS 문서, 자체 LLM 사용](https://docs.browseros.com/browseros/features/bring-your-own-llm.md) — 지원 제공업체.
+- [BrowserOS 문서, MCP 클라이언트](https://docs.browseros.com/browseros/features/use-with-claude-code.md) — 내장 MCP 서버.
+- [BrowserOS 문서, 예약 작업](https://docs.browseros.com/browseros/features/scheduled-tasks.md) — 반복 에이전트 작업.
+- [BrowserOS 문서, Cowork](https://docs.browseros.com/browseros/features/cowork.md) — 로컬 폴더 접근.
+- [BrowserOS 변경 내역](https://docs.browseros.com/browseros/changelog.md) — 0.46.0까지의 기록.
+- [BrowserOS 개인정보 처리방침](https://browseros.com/privacy/) — 데이터 흐름과 분석 서비스, 2026년 3월 13일자.
+- [GitHub의 BrowserOS](https://github.com/browseros-ai/BrowserOS) — 저장소, 라이선스, 릴리스.
