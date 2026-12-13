@@ -17,7 +17,7 @@ export const app: ToolRecord = {
   license: 'AGPL-3.0',
   price: 'free',
   hardware: { ramGb: 8, vramGb: null, cpuOnly: true }, // github.com/mxcl/diffusionbee README: "16 GB RAM preferred. It will run a bit slow with 8GB ram"; uses Apple Silicon's integrated GPU (no discrete VRAM) and also supports Intel Macs without a dedicated graphics chip, just slower, verified 2026-09-13
-  stars: 13586,
+  stars: 13594,
   addedDate: '2026-09-12',
   status: 'listed',
   uses: ['image'],
@@ -36,8 +36,8 @@ export const app: ToolRecord = {
   reviewSlug: 'diffusionbee-review', // dedicated PromptQuorum review
   // Comparison attributes: each value verified against the project's official README/site on 2026-09-20; a missing key = not stated there, never false.
   compare: { inpainting: true, videoGeneration: true },
-  lastVerifiedDate: '2026-09-12',
-  lastUpstreamUpdate: '2024-10-30', // GitHub API (latest release or push, whichever is newer), read 2026-10-16
+  lastVerifiedDate: '2026-12-13',
+  lastUpstreamUpdate: '2024-10-30', // GitHub API (latest release or push, whichever is newer), re-read 2026-12-13
   lastUpstreamUpdateSource: 'https://github.com/divamgupta/diffusionbee-stable-diffusion-ui',
   // Owner decision 2026-12-07: Hans is in contact with the founder, so the stale warning is paused for two months.
   // Self-expiring: the warning returns on 2027-02-07 unless a newer upstream update is verified and recorded.
