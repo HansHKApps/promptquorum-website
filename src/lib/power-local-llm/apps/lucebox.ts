@@ -21,7 +21,7 @@ export const app: ToolRecord = {
   license: 'Apache-2.0',
   price: 'free',
   hardware: { ramGb: null, vramGb: null, cpuOnly: false, variesByModel: true }, // hand-tuned kernels per GPU family (NVIDIA Ampere+/CUDA 12+, AMD RDNA3+/ROCm 6+) and per model — VRAM floor is documented per-model in benchmarks (e.g. ~14.6GiB for a 33B model) rather than one fixed number, verified 2026-09-18
-  stars: 2970, // verified via GitHub API 2026-11-02
+  stars: 3062, // verified via GitHub API 2026-12-13
   addedDate: '2026-09-18',
   status: 'listed',
   uses: ['serve', 'build'],
@@ -41,7 +41,7 @@ export const app: ToolRecord = {
   reviewSlug: 'lucebox-review', // dedicated PromptQuorum review — added 2026-09-19
   // Comparison attributes: each value verified against the project's official README/site on 2026-09-20; a missing key = not stated there, never false.
   compare: { openaiApi: true, nvidiaGpu: true, amdGpu: true, distributed: true },
-  lastVerifiedDate: '2026-11-06',
-  lastUpstreamUpdate: '2026-11-06', // GitHub API: latest commit on main 2026-11-06T13:00:02Z (repo pushed_at 2026-11-06T15:14:35Z); repo has no releases or tags; read 2026-11-06
+  lastVerifiedDate: '2026-12-13',
+  lastUpstreamUpdate: '2026-12-12', // GitHub API: latest commit on main 2026-12-12T12:54:34Z; repo has no releases or tags; read 2026-12-13
   lastUpstreamUpdateSource: 'https://github.com/Luce-Org/lucebox',
 }
