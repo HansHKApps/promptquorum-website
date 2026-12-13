@@ -4747,7 +4747,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Layla는 PocketPal AI나 Private LLM과 비교해 어떻습니까?',
-            a: 'Layla는 컴패니언/롤플레이에 중점을 두고 선택적으로 활성화 가능한 클라우드 모드를 제공하는 ₩50,000부터의 유료 클로즈드 소스 앱으로, Android와 iOS 모두에서 사용 가능합니다. PocketPal AI는 무료이고 오픈소스이며 내장된 클라우드 채팅 기능이 전혀 없습니다. Private LLM은 ₩7,700의 유료 클로즈드 소스, Apple 전용, 어시스턴트 스타일 앱으로 더 큰 엄선된 모델 라이브러리를 갖추고 있으며 App Store 개인정보 라벨에 따르면 클라우드 폴백이 없습니다. 두 모바일 플랫폼 모두에서 컴패니언/롤플레이의 깊이를 원한다면 Layla를, 무료이고 완전히 로컬이며 오픈소스인 옵션을 원한다면 PocketPal AI를, 세련되고 Apple 전용인 어시스턴트 경험을 원한다면 Private LLM을 선택하세요.',
+            a: 'Layla는 컴패니언/롤플레이에 중점을 두고 선택적으로 활성화 가능한 클라우드 모드를 제공하는 ₩50,000부터의 유료 클로즈드 소스 앱으로, Android와 iOS 모두에서 사용 가능합니다. PocketPal AI는 무료이고 오픈소스이며 내장된 클라우드 채팅 기능이 전혀 없습니다. Private LLM은 ₩7,700의 유료 클로즈드 소스, Apple 전용, 어시스턴트형 앱으로 더 큰 엄선된 모델 라이브러리를 갖추고 있으며 App Store 개인정보 라벨에 따르면 클라우드 폴백이 없습니다. 두 모바일 플랫폼 모두에서 컴패니언/롤플레이의 깊이를 원한다면 Layla를, 무료이고 완전히 로컬이며 오픈소스인 옵션을 원한다면 PocketPal AI를, 세련되고 Apple 전용인 어시스턴트 경험을 원한다면 Private LLM을 선택하세요.',
           },
           {
             q: 'Layla 앱은 어떻게 작동하나요?',
@@ -4779,7 +4779,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '관련 읽을거리',
         items: [
           '[PocketPal AI 리뷰](/ko/power-local-llm/pocketpal-ai-review) — 내장 클라우드 채팅 기능이 없는 무료, 완전 오픈소스, 완전 로컬 대안.',
-          '[Private LLM 리뷰](/ko/power-local-llm/private-llm-review) — 더 큰 엄선된 모델 라이브러리를 갖춘 ₩7,700의 Apple 전용 어시스턴트 스타일 앱.',
+          '[Private LLM 리뷰](/ko/power-local-llm/private-llm-review) — 더 큰 엄선된 모델 라이브러리를 갖춘 ₩7,700의 Apple 전용 어시스턴트형 앱.',
           '[Enclave AI 리뷰](/ko/power-local-llm/enclave-ai-review) — 비교를 위한 또 다른 Apple 중심 온디바이스 AI 앱.',
           "[Backyard AI 리뷰: 로컬 AI 캐릭터 채팅과 롤플레이 (서비스 종료)](/ko/power-local-llm/backyard-ai-review-local-roleplay) — 서비스가 종료되었습니다. 리뷰에서 경위를 설명합니다.",
           '[2026년 Android 최고의 로컬 LLM 앱](/ko/power-local-llm/best-local-llm-apps-android-2026) — 비교를 위한 더 폭넓은 Android 앱 총정리.',
