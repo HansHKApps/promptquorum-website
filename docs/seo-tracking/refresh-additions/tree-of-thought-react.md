@@ -1,0 +1,514 @@
+
+## 2026-12-13 (vs origin/main)
+- **Tree-of-Thought (ToT) instructs a model to explore multiple solution branches before committing — useful for planning and strategy. ReAct (Reason + Act) alternates reasoning with tool calls and observations — the basic pattern behind many AI agents. In 2026, GPT, Claude and Gemini support ReAct-st
+- 2026-12-13 — ToT and ReAct papers (arXiv); Claude, OpenAI and Gemini model docs; Claude and OpenAI tool-use docs
+- Tree-of-Thought explores several solution branches for planning; ReAct interleaves reasoning with tool calls. Compare both with CoT, with prompts.
+- **Token cost:** a ToT prompt often uses about 2–5× the output tokens of linear CoT (rough estimate); ReAct cost depends on tool calls
+- **2026 status:** GPT-6.3 Astra, Claude Sonnet 5.5 and Gemini 4 Carbon can run ReAct-style loops through native tool calling
+- **Models with built-in reasoning:** Claude Opus 5.5 (adaptive thinking), GPT-6.3 Astra (reasoning effort), Gemini 4 Carbon (thinking levels)
+- https://www.promptquorum.com/prompt-engineering/tree-of-thought-and-react
+- Any model vs Any model, reasoning helps vs Native tool calling in GPT, Claude, Gemini
+- Yes (on non-reasoning models) vs Yes (helps) vs No with native tool calling
+- **ReAct (Reason + Act)** interleaves reasoning with tool actions (search, lookup, code execution), observing results before continuing — the basic pattern behind many AI agents.
+- **In 2026, native tool calling covers most ReAct formatting.** With tools connected to GPT, Claude or Gemini, you don\'t need to write `Thought: / Action: / Observation:` by hand.
+- **ToT uses more output tokens** than linear chain-of-thought, roughly 2–5× as an estimate. Use it selectively on high-stakes decisions.
+- **Paper version vs single prompt:** in the paper, ToT is a loop around the model. It splits a problem into steps, generates several candidate "thoughts" per step, has the model rate them, then searches the tree (breadth-first or depth-first) and backtracks from dead ends. On the Game of 24, GPT-4 so
+- **ReAct (Reason + Act) is a prompting framework where the model alternates between reasoning steps ("thoughts") and actions (tool calls, searches, lookups).** After each action, the model observes the result and updates its reasoning. Many AI agents are built on this pattern — every time an AI tool 
+- Every time Claude Code edits a file, runs a test, and fixes an error based on the output, it\'s executing a ReAct loop. The Thought-Action-Observation pattern from the 2023 paper is now the backbone of autonomous AI coding tools.
+- **What the ReAct paper measured:** on HotpotQA with PaLM-540B, CoT scored 29.4 exact match and ReAct 27.4, so ReAct alone was not more accurate there. In the failure analysis, hallucination caused 56% of CoT failures and 0% of ReAct failures, and the best result combined ReAct with [self-consistency
+- **Set a stop limit:** a ReAct loop can repeat the same search. Set a maximum number of tool calls and say when the model should give its final answer.
+- Any model; built-in reasoning helps
+- Native tool calling in current GPT, Claude, Gemini
+- No with native tool calling; yes without it
+- **With native tool calling** (for example GPT-6.3 Astra, Claude Opus 5.5 or Gemini 4 Carbon with tools enabled), you don\'t need this format. State the task and the tools available; the model requests tool calls, reads the results and continues.
+- **The ReAct paper (2023) wrote the Thought-Action-Observation loop as a prompt format.** You showed the model examples, and your code ran each action.
+- **Today, APIs for [Claude](https://platform.claude.com/docs/en/agents-and-tools/tool-use/overview) and [OpenAI](https://developers.openai.com/api/docs/guides/function-calling) models handle that format through native tool calling.** You describe the tools, the model returns a structured tool call, y
+- - **Models or local runtimes without native tool calling**, often small or older open-weights models.
+- - **Teaching and debugging**, where you want every step written out.
+- - **Simulated scenarios** with a mock environment and no real APIs.
+- **Coding agents:** Claude Code, OpenAI Codex and Cursor work in ReAct-style loops: the agent edits a file, runs tests, reads the output and fixes errors.
+- A Tree-of-Thought prompt writes out several branches, so output can be roughly 2–5× that of a standard prompt. At $20 per 1M output tokens ([Claude Opus 5.5](https://platform.claude.com/docs/en/models/overview) list price), a ToT answer of 5,000 tokens costs about $0.10 in output. Reasoning tokens a
+- **Tree-of-Thought uses more tokens than linear chain-of-thought** because several branches are generated before one is selected. A rough estimate is 2–5× the output tokens.
+- **Example:** a CoT answer of 500 output tokens becomes about 1,700 with three branches of 500 tokens plus 200 for the final synthesis.
+- **Cost at list price** ([Claude Opus 5.5](https://platform.claude.com/docs/en/models/overview): $20 per 1M output tokens):
+- - Simple CoT: 500 tokens × $20 / 1M = $0.01
+- - Complex ToT: 5,000 tokens × $20 / 1M = $0.10
+- **For high-volume use,** keep ToT for decisions where comparing alternatives is worth the cost.
+- **ReAct cost depends on the number of tool calls.** Each action/observation round adds tokens to the context.
+- **For research, debugging, or fact-finding → use ReAct or native tool use.** Ask the model to look things up, observe the results, and synthesize. With native tool calling (GPT-6.3 Astra, Claude Opus 5.5, Gemini 4 Carbon), you don\'t need the manual format. Without it, you can structure the loop by 
+- **Test both on your use case in PromptQuorum.** Compare how GPT, Claude, Gemini, and Mistral Large handle your specific ToT or ReAct prompt. You\'ll see which model\'s reasoning style fits your task best.
+- "Generate 10 approaches" makes meaningful evaluation hard. With many branches, ratings tend to get shallow and filler options appear.
+- **PromptQuorum lets you test Tree-of-Thought and ReAct patterns side by side across GPT, Claude, Gemini, and open-weights models like Mistral Large.**
+- Write a ToT or ReAct prompt once and PromptQuorum sends it to several models. Compare how each one structures the branches or the action-observation steps, then adjust the prompt for your use case.
+- 2. Send to GPT, Claude, and Gemini via PromptQuorum.
+- ReAct (Reason + Act) is a prompting framework where the model alternates between reasoning steps ("thoughts") and actions (tool calls, searches, lookups). After each action, the model observes the result and updates its reasoning. Many AI agents are built on this pattern.
+- Usually not. With native tool calling, the model returns structured tool calls, your application or the provider runs them, and the results go back to the model. Manual Thought: / Action: / Observation: formatting is still useful for models without tool calling, for teaching and for simulated scenar
+- Which models suit Tree-of-Thought?
+- Models with built-in reasoning, such as Claude Opus 5.5 (adaptive thinking), GPT-6.3 Astra (reasoning effort) and Gemini 4 Carbon (thinking levels), already spend extra reasoning before answering. An explicit ToT prompt is still useful when you want to see the branches and set the criteria. PromptQu
+- Common examples are coding agents (edit, run tests, observe, fix), research assistants (search, read, synthesize) and support bots (look up the knowledge base, draft, verify).
+- A ToT prompt writes several branches, so expect roughly 2–5× the output tokens of a CoT prompt. At $20 per 1M output tokens (Claude Opus 5.5 list price), 5,000 output tokens cost about $0.10.
+- What happens to my data when ReAct calls tools?
+- Each tool call sends its arguments to that tool, and the result enters the model context. With a cloud model, prompts and observations go to the model provider. Running model and tools on your own hardware keeps that data there, but legal compliance still depends on the whole setup.
+- Can I use Tree-of-Thought and ReAct in production?
+- Yes, with limits. Cap the number of tool calls, validate tool arguments, require approval for actions that change data, guard against [prompt injection](/prompt-engineering/prompt-injection-and-security) and test on your own cases.
+- What is the difference between ReAct and chain-of-thought?
+- Chain-of-thought reasons only with what the model already has. ReAct adds actions such as search or code execution and feeds the results back into the reasoning. Use CoT for self-contained problems and ReAct when the answer depends on outside information.
+- Yao, S., Yu, D., Zhao, J., et al. (2023). "Tree of Thoughts: Deliberate Problem Solving with Large Language Models." NeurIPS 2023. [arXiv:2305.10601](https://arxiv.org/abs/2305.10601)
+- Yao, S., Zhao, J., Yu, D., et al. (2023). "ReAct: Synergizing Reasoning and Acting in Language Models." ICLR 2023. [arXiv:2210.03629](https://arxiv.org/abs/2210.03629)
+- Wei, J., Wang, X., Schuurmans, D., et al. (2022). "Chain-of-Thought Prompting Elicits Reasoning in Large Language Models." NeurIPS 2022. [arXiv:2201.11903](https://arxiv.org/abs/2201.11903)
+- Shinn, N., Cassirer, A., Goyal, A., et al. (2023). "Reflexion: Language Agents with Verbal Reinforcement Learning." [arXiv:2303.11366](https://arxiv.org/abs/2303.11366)
+- Anthropic. (2026). "Tool Use — Claude API Documentation." Retrieved from [platform.claude.com](https://platform.claude.com/docs/en/agents-and-tools/tool-use/overview)
+- OpenAI. (2026). "Function Calling." Retrieved from [developers.openai.com](https://developers.openai.com/api/docs/guides/function-calling)
+- **Tree-of-Thought (ToT) lässt ein Modell mehrere Lösungszweige prüfen, bevor es sich festlegt — nützlich für Planung und Strategie. ReAct (Reason + Act) wechselt zwischen Reasoning, Tool-Aufrufen und Beobachtungen — das Grundmuster vieler KI-Agenten. 2026 unterstützen GPT, Claude und Gemini ReAct-ar
+- Tree-of-Thought prüft mehrere Lösungszweige; ReAct verbindet Reasoning mit Tool-Calls. Vergleich mit Chain-of-Thought inklusive Beispiel-Prompts.
+- Wie unterscheiden sie sich?
+- wie-unterscheiden-sie-sich
+- Vergleichstabelle: CoT vs ToT vs ReAct
+- So schreiben Sie einen Tree-of-Thought-Prompt
+- so-schreiben-sie-einen-tot-prompt
+- So schreiben Sie einen ReAct-Prompt
+- so-schreiben-sie-einen-react-prompt
+- ReAct 2026: Von Prompting-Muster zu eingebauter Funktion
+- Tree-of-Thought und ReAct in agentic Systems
+- Quellen & Weiterführendes Lesen
+- **ToT-Paper:** Yao et al. (2023), NeurIPS — Princeton/Google DeepMind. arXiv:2305.10601
+- **ReAct-Paper:** Yao et al. (2023), ICLR — Princeton/Google. arXiv:2210.03629
+- **Token-Kosten:** Ein ToT-Prompt braucht grob geschätzt das 2- bis 5-Fache der Output-Token von linearem CoT; ReAct hängt von den Tool-Aufrufen ab
+- **Stand 2026:** GPT-6.3 Astra, Claude Sonnet 5.5 und Gemini 4 Carbon können ReAct-artige Schleifen über natives Tool-Calling ausführen
+- **Modelle mit eingebautem Reasoning:** Claude Opus 5.5 (Adaptive Thinking), GPT-6.3 Astra (Reasoning Effort), Gemini 4 Carbon (Thinking Levels)
+- **Kombination:** ToT zum Erkunden der Strategie, ReAct zum datengestützten Ausführen des gewählten Zweigs
+- **Wann sich ToT lohnt:** bei verzweigten Entscheidungen, in denen ein falscher Weg teuer ist; für einfache Aufgaben übertrieben
+- **ReAct-Schleife:** Thought → Action → Observation, bis das Ziel erreicht oder das Iterationslimit erreicht ist
+- https://www.promptquorum.com/de/prompt-engineering/tree-of-thought-and-react
+- Jedes Modell vs Jedes Modell, Reasoning hilft vs Natives Tool-Calling in GPT, Claude, Gemini
+- Ja (auf Non-Reasoning) vs Ja (hilft) vs Nein mit nativem Tool-Calling
+- **ReAct (Reason + Act)** verschränkt Reasoning mit Tool-Aktionen (Suche, Lookup, Code-Ausführung) und wertet Ergebnisse aus, bevor es weitergeht — das Grundmuster vieler KI-Agenten.
+- **2026 übernimmt natives Tool-Calling den Großteil der ReAct-Formatierung.** Sind Tools an GPT, Claude oder Gemini angebunden, müssen Sie `Thought: / Action: / Observation:` nicht von Hand schreiben.
+- **ToT braucht mehr Output-Token** als lineares Chain-of-Thought, grob geschätzt das 2- bis 5-Fache. Setzen Sie es gezielt bei wichtigen Entscheidungen ein.
+- **Paper-Version und einzelner Prompt:** Im Paper ist Tree of Thoughts eine Schleife um das Modell. Das Problem wird in Schritte zerlegt, pro Schritt entstehen mehrere „Gedanken", das Modell bewertet sie, dann wird der Baum durchsucht (Breiten- oder Tiefensuche) und aus Sackgassen zurückgegangen. Bei
+- **ReAct (Reason + Act) ist ein Prompting-Rahmenwerk, bei dem das Modell zwischen Reasoning-Schritten ("Gedanken") und Aktionen (Tool-Aufrufe, Suchen, Lookups) wechselt.** Nach jeder Aktion beobachtet das Modell das Ergebnis und aktualisiert sein Reasoning. Dieses Muster steckt hinter vielen KI-Agent
+- Jedes Mal, wenn Claude Code eine Datei bearbeitet, einen Test ausführt und einen Fehler basierend auf der Ausgabe behebt, führt es eine ReAct-Schleife aus. Das Thought-Action-Observation-Muster aus dem 2023-Paper ist jetzt das Rückgrat von autonomen KI-Coding-Tools.
+- **Was das ReAct-Paper gemessen hat:** Auf HotpotQA mit PaLM-540B erreichte CoT 29,4 Exact Match und ReAct 27,4 — allein war ReAct dort also nicht genauer. In der Fehleranalyse gingen 56 % der CoT-Fehler auf Halluzinationen zurück, bei ReAct 0 %; am besten war die Kombination von ReAct mit [Self-Cons
+- **Stoppregel festlegen:** Eine ReAct-Schleife kann dieselbe Suche wiederholen. Begrenzen Sie die Zahl der Tool-Aufrufe und sagen Sie, wann das Modell endgültig antworten soll.
+- Jedes Modell; eingebautes Reasoning hilft
+- Natives Tool-Calling in aktuellen GPT-, Claude-, Gemini-Modellen
+- Ja (explizite Verzweigung hilft)
+- Nein mit nativem Tool-Calling; sonst ja
+- **Mit nativem Tool-Calling** (etwa GPT-6.3 Astra, Claude Opus 5.5 oder Gemini 4 Carbon mit aktivierten Tools) brauchen Sie dieses Format nicht. Nennen Sie Aufgabe und Tools; das Modell fordert Tool-Aufrufe an, liest die Ergebnisse und macht weiter.
+- **Das ReAct-Paper (2023) formulierte die Thought-Action-Observation-Schleife als Prompt-Format.** Das Modell bekam Beispiele, Ihr Code führte jede Aktion aus.
+- **Heute übernehmen die APIs für Modelle von [Claude](https://platform.claude.com/docs/en/agents-and-tools/tool-use/overview) und [OpenAI](https://developers.openai.com/api/docs/guides/function-calling) dieses Format über natives Tool-Calling.** Sie beschreiben die Tools, das Modell liefert einen str
+- - **Modelle oder lokale Laufzeiten ohne natives Tool-Calling**, oft kleine oder ältere Open-Weights-Modelle.
+- - **Lehre und Debugging**, wenn jeder Schritt ausgeschrieben sein soll.
+- - **Simulierte Szenarien** mit Mock-Umgebung ohne echte APIs.
+- **Coding-Agenten:** Claude Code, OpenAI Codex und Cursor arbeiten in ReAct-artigen Schleifen: Datei bearbeiten, Tests ausführen, Ausgabe lesen, Fehler beheben.
+- Ein Tree-of-Thought-Prompt schreibt mehrere Zweige aus, die Ausgabe kann grob das 2- bis 5-Fache eines Standard-Prompts betragen. Bei 20 $ pro 1 Mio. Output-Token (Listenpreis [Claude Opus 5.5](https://platform.claude.com/docs/en/models/overview)) kostet eine ToT-Antwort mit 5.000 Token rund 0,10 $ 
+- **Tree-of-Thought braucht mehr Token als lineares Chain-of-Thought**, weil mehrere Zweige entstehen, bevor einer gewählt wird. Grob geschätzt das 2- bis 5-Fache an Output-Token.
+- **Beispiel:** Aus einer CoT-Antwort mit 500 Output-Token werden mit drei Zweigen zu je 500 Token plus 200 Token Synthese rund 1.700 Token.
+- **Kosten zum Listenpreis** ([Claude Opus 5.5](https://platform.claude.com/docs/en/models/overview): 20 $ pro 1 Mio. Output-Token):
+- - Einfaches CoT: 500 Token × 20 $ / 1 Mio. = 0,01 $
+- - Komplexes ToT: 5.000 Token × 20 $ / 1 Mio. = 0,10 $
+- **Bei hohem Volumen** setzen Sie ToT nur ein, wenn der Vergleich von Alternativen die Kosten rechtfertigt.
+- **ReAct-Kosten hängen von der Zahl der Tool-Aufrufe ab.** Jede Action/Observation-Runde vergrößert den Kontext.
+- **Für Forschung, Debugging oder Fact-Finding → nutzen Sie ReAct oder native Tool Use.** Fordern Sie das Modell auf, Dinge nachzuschlagen, Ergebnisse zu beobachten und zu synthetisieren. Mit nativem Tool-Calling (GPT-6.3 Astra, Claude Opus 5.5, Gemini 4 Carbon) brauchen Sie das manuelle Format nicht.
+- **Testen Sie beide in PromptQuorum auf Ihrem Anwendungsfall.** Vergleichen Sie, wie GPT, Claude, Gemini und Mistral Large Ihren spezifischen ToT oder ReAct Prompt handhaben. Sie sehen, welcher Modell-Reasoning-Stil am besten zu Ihrer Aufgabe passt.
+- „Erzeuge 10 Ansätze" erschwert eine sinnvolle Bewertung. Bei vielen Verzweigungen wird die Bewertung oft oberflächlich, und es entsteht Füllmaterial.
+- **PromptQuorum lässt Sie Tree-of-Thought und ReAct Patterns nebeneinander über GPT, Claude, Gemini und Open-Weights-Modelle wie Mistral Large testen.**
+- Schreiben Sie einen ToT- oder ReAct-Prompt einmal, und PromptQuorum sendet ihn an mehrere Modelle. Vergleichen Sie, wie jedes die Zweige oder die Action-Observation-Schritte aufbaut, und passen Sie den Prompt an Ihren Anwendungsfall an.
+- 2. Senden Sie an GPT, Claude und Gemini via PromptQuorum.
+- ReAct (Reason + Act) ist ein Prompting-Rahmenwerk, bei dem das Modell zwischen Reasoning-Schritten ("Gedanken") und Aktionen (Tool-Aufrufe, Suchen, Lookups) wechselt. Nach jeder Aktion beobachtet das Modell das Ergebnis und aktualisiert sein Reasoning. Dieses Muster steckt hinter vielen KI-Agenten.
+- Meist nicht. Beim nativen Tool-Calling liefert das Modell strukturierte Tool-Aufrufe, Ihre Anwendung oder der Anbieter führt sie aus, und die Ergebnisse gehen zurück an das Modell. Das manuelle Format bleibt nützlich für Modelle ohne Tool-Calling, für die Lehre und für simulierte Szenarien.
+- Welche Modelle eignen sich für Tree-of-Thought?
+- Modelle mit eingebautem Reasoning wie Claude Opus 5.5 (Adaptive Thinking), GPT-6.3 Astra (Reasoning Effort) und Gemini 4 Carbon (Thinking Levels) denken schon vor der Antwort länger nach. Ein expliziter ToT-Prompt bleibt nützlich, wenn Sie die Zweige sehen und die Kriterien vorgeben wollen. PromptQu
+- Typische Beispiele sind Coding-Agenten (ändern, testen, beobachten, korrigieren), Recherche-Assistenten (suchen, lesen, zusammenfassen) und Support-Bots (in der Wissensdatenbank nachschlagen, entwerfen, prüfen).
+- Ein ToT-Prompt schreibt mehrere Zweige aus, rechnen Sie grob mit dem 2- bis 5-Fachen der Output-Token eines CoT-Prompts. Bei 20 $ pro 1 Mio. Output-Token (Listenpreis Claude Opus 5.5) kosten 5.000 Output-Token rund 0,10 $.
+- Muss ich bei ReAct und Tree-of-Thought die DSGVO beachten?
+- Sobald personenbezogene Daten verarbeitet werden, ja. Jeder Tool-Aufruf übermittelt seine Argumente an das Tool, und bei Cloud-Modellen gehen Prompts und Ergebnisse an den Anbieter. Lokal betriebene Modelle und Tools halten die Daten auf Ihrer Hardware, ersetzen aber keine Prüfung Ihrer DSGVO-Pflich
+- Sind Tree-of-Thought und ReAct für den produktiven Einsatz im Mittelstand geeignet?
+- Ja, mit Grenzen. Begrenzen Sie die Tool-Aufrufe, prüfen Sie die Argumente, verlangen Sie eine Freigabe für datenändernde Aktionen, sichern Sie gegen [Prompt Injection](/de/prompt-engineering/prompt-injection-and-security) ab und testen Sie mit eigenen Fällen.
+- Was ist der Unterschied zwischen ReAct und Chain-of-Thought?
+- Chain-of-Thought arbeitet nur mit dem, was das Modell schon hat. ReAct ergänzt Aktionen wie Suche oder Code-Ausführung und führt die Ergebnisse ins Reasoning zurück. CoT passt für in sich geschlossene Probleme, ReAct, wenn die Antwort von externen Informationen abhängt.
+- Yao, S., Yu, D., Zhao, J., et al. (2023). "Tree of Thoughts: Deliberate Problem Solving with Large Language Models." NeurIPS 2023. [arXiv:2305.10601](https://arxiv.org/abs/2305.10601)
+- Yao, S., Zhao, J., Yu, D., et al. (2023). "ReAct: Synergizing Reasoning and Acting in Language Models." ICLR 2023. [arXiv:2210.03629](https://arxiv.org/abs/2210.03629)
+- Wei, J., Wang, X., Schuurmans, D., et al. (2022). "Chain-of-Thought Prompting Elicits Reasoning in Large Language Models." NeurIPS 2022. [arXiv:2201.11903](https://arxiv.org/abs/2201.11903)
+- Shinn, N., Cassirer, A., Goyal, A., et al. (2023). "Reflexion: Language Agents with Verbal Reinforcement Learning." [arXiv:2303.11366](https://arxiv.org/abs/2303.11366)
+- Anthropic. (2026). "Tool Use — Claude API Documentation." Retrieved from [platform.claude.com](https://platform.claude.com/docs/en/agents-and-tools/tool-use/overview)
+- OpenAI. (2026). "Function Calling." Retrieved from [developers.openai.com](https://developers.openai.com/api/docs/guides/function-calling)
+- **Tree-of-Thought (ToT) instruye a un modelo a explorar múltiples ramas de solución antes de comprometerse — útil para planificación y estrategia. ReAct (Reason + Act) alterna el razonamiento con llamadas a herramientas y observaciones — el patrón básico de muchos agentes de IA. En 2026, GPT, Claude
+- Tree-of-Thought explora varias ramas de solución para planificar; ReAct alterna razonamiento y herramientas. Comparativa con CoT y ejemplos de prompts.
+- **Costo en tokens:** un prompt ToT suele usar unas 2–5× más tokens de salida que CoT lineal (estimación); ReAct depende de las llamadas
+- **Estado en 2026:** GPT-6.3 Astra, Claude Sonnet 5.5 y Gemini 4 Carbon pueden ejecutar bucles de tipo ReAct con llamadas nativas a herramientas
+- **Modelos con razonamiento integrado:** Claude Opus 5.5 (pensamiento adaptativo), GPT-6.3 Astra (esfuerzo de razonamiento), Gemini 4 Carbon (niveles de pensamiento)
+- https://www.promptquorum.com/es/prompt-engineering/tree-of-thought-and-react
+- Cualquier modelo vs Cualquiera, el razonamiento ayuda vs Llamadas nativas en GPT, Claude y Gemini
+- **ReAct (Reason + Act)** alterna razonamiento y acciones con herramientas (búsqueda, consulta, código) y observa cada resultado antes de seguir: la base de muchos agentes.
+- **En 2026, las llamadas nativas a herramientas cubren casi todo el formato ReAct.** Con herramientas conectadas a GPT, Claude o Gemini, no hace falta escribir a mano `Thought: / Action: / Observation:`.
+- **ToT usa más tokens de salida** que el chain-of-thought lineal, unas 2–5× como estimación. Úsalo en decisiones de alto riesgo.
+- **Versión del artículo frente a un solo prompt:** en el artículo, el árbol de pensamientos es un bucle alrededor del modelo. Divide el problema en pasos, genera varios «pensamientos» por paso, el modelo los califica, se recorre el árbol (en anchura o en profundidad) y se retrocede desde los callejon
+- **ReAct (Reason + Act) es un framework de prompting donde el modelo alterna entre pasos de razonamiento ("pensamientos") y acciones (llamadas a herramientas, búsquedas, lookups).** Después de cada acción, el modelo observa el resultado y actualiza su razonamiento. Muchos agentes de IA se construyen 
+- **Qué midió el artículo de ReAct:** en HotpotQA con PaLM-540B, CoT obtuvo 29,4 de coincidencia exacta y ReAct 27,4; ReAct por sí solo no fue más preciso ahí. En el análisis de errores, las alucinaciones causaron el 56 % de los fallos de CoT y el 0 % de los de ReAct, y el mejor resultado combinó ReAc
+- **Pon un límite:** un bucle ReAct puede repetir la misma búsqueda. Fija un máximo de llamadas a herramientas e indica cuándo debe dar la respuesta final.
+- Cualquier modelo; el razonamiento integrado ayuda
+- Llamadas nativas en GPT, Claude y Gemini actuales
+- Sí (una estructura de ramas explícita ayuda)
+- No con llamadas nativas; sí sin ellas
+- **Con llamadas nativas a herramientas** (por ejemplo GPT-6.3 Astra, Claude Opus 5.5 o Gemini 4 Carbon con herramientas activadas) no necesitas este formato. Indica la tarea y las herramientas; el modelo pide las llamadas, lee los resultados y continúa.
+- **El artículo de ReAct (2023) escribió el bucle Thought-Action-Observation como formato de prompt.** El modelo recibía ejemplos y tu código ejecutaba cada acción.
+- **Hoy las API de los modelos de [Claude](https://platform.claude.com/docs/en/agents-and-tools/tool-use/overview) y [OpenAI](https://developers.openai.com/api/docs/guides/function-calling) gestionan ese formato con llamadas nativas a herramientas.** Describes las herramientas, el modelo devuelve una 
+- **Cuándo sigue importando el formato manual:**
+- - **Modelos o entornos locales sin llamada nativa a herramientas**, a menudo modelos open-weights pequeños o antiguos.
+- - **Docencia y depuración**, cuando quieres cada paso escrito.
+- - **Escenarios simulados** con un entorno ficticio sin API reales.
+- **Agentes de programación:** Claude Code, OpenAI Codex y Cursor trabajan en bucles de tipo ReAct: editan un archivo, ejecutan pruebas, leen la salida y corrigen errores.
+- Un prompt Tree-of-Thought escribe varias ramas, así que la salida puede ser unas 2–5× la de un prompt estándar. A $20 por 1M de tokens de salida (precio de lista de [Claude Opus 5.5](https://platform.claude.com/docs/en/models/overview)), una respuesta ToT de 5.000 tokens cuesta unos $0,10. Los token
+- **Tree-of-Thought usa más tokens que el chain-of-thought lineal** porque genera varias ramas antes de elegir una. Como estimación, 2–5× los tokens de salida.
+- **Ejemplo:** una respuesta CoT de 500 tokens pasa a unos 1.700 con tres ramas de 500 más 200 de síntesis.
+- **Costo a precio de lista** ([Claude Opus 5.5](https://platform.claude.com/docs/en/models/overview): $20 por 1M de tokens de salida):
+- - CoT simple: 500 tokens × $20 / 1M = $0,01
+- - ToT complejo: 5.000 tokens × $20 / 1M = $0,10
+- **Con mucho volumen,** reserva ToT para decisiones en las que comparar alternativas compensa el costo.
+- **El costo de ReAct depende del número de llamadas.** Cada ronda de acción/observación añade tokens al contexto.
+- **Para investigación, debugging o búsqueda de hechos → usa ReAct o el uso nativo de herramientas.** Pide al modelo que busque cosas, observe los resultados y sintetice. En modelos frontier (GPT-6.3 Astra, Claude Opus 5.5, Gemini 4 Carbon), el uso nativo de herramientas maneja ReAct automáticamente.
+- **Prueba ambas en tu caso de uso en PromptQuorum.** Compara cómo GPT, Claude, Gemini y Mistral Large manejan tu prompt ToT o ReAct específico. Verás qué estilo de razonamiento del modelo se adapta mejor a tu tarea.
+- «Genera 10 enfoques» dificulta una evaluación útil. Con muchas ramas, las valoraciones suelen volverse superficiales y aparece relleno.
+- **PromptQuorum te permite probar los patrones Tree-of-Thought y ReAct en paralelo en GPT, Claude, Gemini y modelos open-weights como Mistral Large.**
+- Escribe un prompt ToT o ReAct una vez y PromptQuorum lo envía a varios modelos. Compara cómo estructura cada uno las ramas o los pasos de acción y observación, y ajusta el prompt a tu caso.
+- 2. Envía a GPT, Claude y Gemini vía PromptQuorum.
+- ReAct (Reason + Act) es un framework de prompting donde el modelo alterna entre pasos de razonamiento ("pensamientos") y acciones (llamadas a herramientas, búsquedas, lookups). Después de cada acción, el modelo observa el resultado y actualiza su razonamiento. Muchos agentes de IA se construyen sobr
+- Normalmente no. Con llamadas nativas, el modelo devuelve llamadas estructuradas, tu aplicación o el proveedor las ejecuta y los resultados vuelven al modelo. El formato manual sigue siendo útil para modelos sin llamadas a herramientas, para enseñar y para escenarios simulados.
+- ¿Qué modelos son adecuados para Tree-of-Thought?
+- Los modelos con razonamiento integrado, como Claude Opus 5.5 (pensamiento adaptativo), GPT-6.3 Astra (esfuerzo de razonamiento) y Gemini 4 Carbon (niveles de pensamiento), ya razonan más antes de responder. Un prompt ToT explícito sigue sirviendo para ver las ramas y fijar criterios. PromptQuorum no
+- ¿Cuáles son las aplicaciones reales de ReAct?
+- Ejemplos habituales: agentes de programación (editar, probar, observar, corregir), asistentes de investigación (buscar, leer, sintetizar) y bots de soporte (consultar la base de conocimiento, redactar, verificar).
+- Un prompt ToT escribe varias ramas; calcula unas 2–5× los tokens de salida de un prompt CoT. A $20 por 1M de tokens de salida (precio de lista de Claude Opus 5.5), 5.000 tokens cuestan unos $0,10.
+- ¿Qué pasa con mis datos cuando ReAct llama a herramientas?
+- Cada llamada envía sus argumentos a la herramienta y el resultado entra en el contexto del modelo. Con un modelo en la nube, los prompts y observaciones llegan al proveedor. Ejecutar modelo y herramientas en tu propio hardware mantiene ahí los datos, pero el cumplimiento legal depende de todo el sis
+- ¿Puedo usar Tree-of-Thought y ReAct en producción?
+- Sí, con límites. Limita las llamadas, valida los argumentos, exige aprobación para acciones que cambian datos, protégete frente a la [inyección de prompts](/es/prompt-engineering/prompt-injection-and-security) y prueba con tus propios casos.
+- ¿Cuál es la diferencia entre ReAct y chain-of-thought?
+- Chain-of-thought razona solo con lo que el modelo ya tiene. ReAct añade acciones como búsqueda o ejecución de código y devuelve los resultados al razonamiento. Usa CoT para problemas autocontenidos y ReAct cuando la respuesta depende de información externa.
+- Yao, S., Yu, D., Zhao, J., et al. (2023). "Tree of Thoughts: Deliberate Problem Solving with Large Language Models." NeurIPS 2023. [arXiv:2305.10601](https://arxiv.org/abs/2305.10601)
+- Yao, S., Zhao, J., Yu, D., et al. (2023). "ReAct: Synergizing Reasoning and Acting in Language Models." ICLR 2023. [arXiv:2210.03629](https://arxiv.org/abs/2210.03629)
+- Wei, J., Wang, X., Schuurmans, D., et al. (2022). "Chain-of-Thought Prompting Elicits Reasoning in Large Language Models." NeurIPS 2022. [arXiv:2201.11903](https://arxiv.org/abs/2201.11903)
+- Shinn, N., Cassirer, A., Goyal, A., et al. (2023). "Reflexion: Language Agents with Verbal Reinforcement Learning." [arXiv:2303.11366](https://arxiv.org/abs/2303.11366)
+- Anthropic. (2026). "Tool Use — Claude API Documentation." Retrieved from [platform.claude.com](https://platform.claude.com/docs/en/agents-and-tools/tool-use/overview)
+- OpenAI. (2026). "Function Calling." Retrieved from [developers.openai.com](https://developers.openai.com/api/docs/guides/function-calling)
+- **يوجّه Tree-of-Thought (ToT) النموذج لاستكشاف فروع الحل المتعددة قبل الالتزام بها — مفيد للتخطيط والاستراتيجية. يتناوب ReAct (Reason + Act) بين الاستدلال واستدعاء الأدوات والملاحظات — وهو النمط الأساسي وراء كثير من وكلاء الذكاء الاصطناعي. في 2026، تدعم نماذج GPT وClaude وGemini حلقات بأسلوب ReAct ع
+- يستكشف Tree-of-Thought عدة فروع للحل عند التخطيط، ويدمج ReAct الاستدلال مع استدعاءات الأدوات. مقارنة مع CoT وأمثلة على الموجّهات.
+- **تكلفة الرموز المميزة:** يستخدم موجّه ToT عادةً نحو 2–5× من رموز الإخراج مقارنةً بـ CoT الخطي (تقدير تقريبي)، وتعتمد تكلفة ReAct على عدد الاستدعاءات
+- **الوضع في 2026:** يمكن لـ GPT-6.3 Astra وClaude Sonnet 5.5 وGemini 4 Carbon تشغيل حلقات بأسلوب ReAct عبر استدعاء الأدوات الأصلي
+- **نماذج ذات استدلال مدمج:** Claude Opus 5.5 (التفكير التكيفي)، GPT-6.3 Astra (مستوى جهد الاستدلال)، Gemini 4 Carbon (مستويات التفكير)
+- https://www.promptquorum.com/ar/prompt-engineering/tree-of-thought-and-react
+- **ReAct (Reason + Act)** يداخل الاستدلال مع إجراءات الأدوات (البحث والاستعلام وتنفيذ الكود) ويلاحظ النتائج قبل المتابعة، وهو النمط الأساسي وراء كثير من وكلاء الذكاء الاصطناعي.
+- **في 2026 يغطي استدعاء الأدوات الأصلي معظم تنسيق ReAct.** عند ربط الأدوات بـ GPT أو Claude أو Gemini لا تحتاج إلى كتابة `Thought: / Action: / Observation:` يدوياً.
+- **يستخدم ToT رموز إخراج أكثر** من chain-of-thought الخطي، نحو 2–5× كتقدير. استخدمه انتقائياً في القرارات المهمة.
+- **نسخة الورقة البحثية مقابل موجّه واحد:** في الورقة، ToT حلقة تدور حول النموذج: تُقسَّم المشكلة إلى خطوات، وتُولَّد عدة «أفكار» مرشحة لكل خطوة، ويقيّمها النموذج، ثم يُبحث في الشجرة (بالعرض أو بالعمق) مع التراجع عن الطرق المسدودة. في لعبة Game of 24 حل GPT-4 4% من المهام بـ chain-of-thought و74% بهذه
+- **ReAct (Reason + Act) هو إطار موجّه حيث يتناوب النموذج بين خطوات الاستدلال ("الأفكار") والإجراءات (استدعاء الأدوات، والبحث، والاستعلامات).** بعد كل إجراء، يلاحظ النموذج النتيجة ويحدّث استدلاله. يقوم كثير من وكلاء الذكاء الاصطناعي على هذا النمط — في كل مرة تبحث فيها أداة ذكاء اصطناعي على الويب، أو ت
+- **ما قاسته ورقة ReAct:** على HotpotQA باستخدام PaLM-540B حقق CoT تطابقاً تاماً بمقدار 29.4 وReAct بمقدار 27.4، أي أن ReAct وحده لم يكن أدق هناك. وفي تحليل الأخطاء سبّبت الهلوسة 56% من إخفاقات CoT و0% من إخفاقات ReAct، وجاءت أفضل نتيجة من دمج ReAct مع [self-consistency](/ar/prompt-engineering/self-co
+- **حدّد نقطة توقف:** قد تكرر حلقة ReAct البحث نفسه. ضع حداً أقصى لاستدعاءات الأدوات وبيّن متى يعطي النموذج إجابته النهائية.
+- أي نموذج، والاستدلال المدمج يساعد
+- استدعاء أدوات أصلي في GPT وClaude وGemini الحالية
+- نعم (بنية التفرع الصريحة تساعد)
+- لا مع الاستدعاء الأصلي، ونعم بدونه
+- **مع استدعاء الأدوات الأصلي** (مثل GPT-6.3 Astra أو Claude Opus 5.5 أو Gemini 4 Carbon مع تفعيل الأدوات) لا تحتاج إلى هذا التنسيق. اذكر المهمة والأدوات المتاحة؛ يطلب النموذج الاستدعاءات ويقرأ النتائج ويتابع.
+- **صاغت ورقة ReAct (2023) حلقة Thought-Action-Observation على شكل موجّه.** كان النموذج يتلقى أمثلة، وكودك ينفّذ كل إجراء.
+- **اليوم تتولى واجهات API لنماذج [Claude](https://platform.claude.com/docs/en/agents-and-tools/tool-use/overview) و[OpenAI](https://developers.openai.com/api/docs/guides/function-calling) هذا التنسيق عبر استدعاء الأدوات الأصلي.** تصف الأدوات، فيعيد النموذج استدعاءً منظماً، وينفّذه تطبيقك (أو المزوّد 
+- **متى يظل التنسيق اليدوي مهماً:**
+- - **النماذج أو بيئات التشغيل المحلية بلا استدعاء أدوات أصلي**، وغالباً نماذج أوزان مفتوحة صغيرة أو قديمة.
+- - **التعليم والتصحيح** حين تريد كتابة كل خطوة.
+- - **السيناريوهات المحاكاة** ببيئة وهمية دون واجهات API حقيقية.
+- **وكلاء البرمجة:** يعمل Claude Code وOpenAI Codex وCursor بحلقات بأسلوب ReAct: تعديل ملف، تشغيل الاختبارات، قراءة المخرجات، إصلاح الأخطاء.
+- يكتب موجّه Tree-of-Thought عدة فروع، لذا قد يبلغ الإخراج نحو 2–5× إخراج موجّه عادي. بسعر $20 لكل مليون رمز إخراج (السعر المعلن لـ [Claude Opus 5.5](https://platform.claude.com/docs/en/models/overview)) تكلّف إجابة ToT من 5,000 رمز نحو $0.10. وتُحتسب رموز الاستدلال أيضاً ضمن الإخراج.
+- **يستخدم Tree-of-Thought رموزاً أكثر من chain-of-thought الخطي** لأنه يولّد فروعاً متعددة قبل اختيار أحدها. التقدير التقريبي 2–5× من رموز الإخراج.
+- **مثال:** إجابة CoT من 500 رمز تصبح نحو 1,700 رمز مع ثلاثة فروع من 500 رمز و200 رمز للتركيب النهائي.
+- **التكلفة بالسعر المعلن** ([Claude Opus 5.5](https://platform.claude.com/docs/en/models/overview): $20 لكل مليون رمز إخراج):
+- - CoT بسيط: 500 رمز × $20 / 1M = $0.01
+- - ToT معقد: 5,000 رمز × $20 / 1M = $0.10
+- **عند الاستخدام الكثيف** اقصر ToT على القرارات التي تستحق مقارنة البدائل.
+- **تعتمد تكلفة ReAct على عدد الاستدعاءات.** كل جولة إجراء وملاحظة تضيف رموزاً إلى السياق.
+- **للبحث أو التصحيح أو البحث عن حقائق → استخدم ReAct أو استخدام الأدوات الأصلي.** اطلب من النموذج البحث عن أشياء، ملاحظة النتائج، والتركيب. في النماذج الحدية (GPT-6.3 Astra، Claude Opus 5.5، Gemini 4 Carbon)، يتعامل استخدام الأدوات الأصلي مع ReAct تلقائياً.
+- **اختبر كليهما في حالة الاستخدام الخاصة بك في PromptQuorum.** قارن كيف يتعامل GPT و Claude و Gemini و Mistral Large مع موجّه ToT أو ReAct المحدد لديك. سترى أي أسلوب استدلال للنموذج يناسب مهمتك أكثر.
+- طلب «ولّد 10 مناهج» يصعّب التقييم الجاد. مع كثرة الفروع تصبح التقييمات سطحية غالباً وتظهر خيارات حشو.
+- **يتيح لك PromptQuorum اختبار أنماط Tree-of-Thought و ReAct بالتوازي على GPT و Claude و Gemini والنماذج ذات الأوزان المفتوحة مثل Mistral Large.**
+- اكتب موجّه ToT أو ReAct مرة واحدة ويرسله PromptQuorum إلى عدة نماذج. قارن كيف ينظّم كل منها الفروع أو خطوات الإجراء والملاحظة ثم عدّل الموجّه لحالتك.
+- 2. أرسل إلى GPT و Claude و Gemini عبر PromptQuorum.
+- ReAct (Reason + Act) هو إطار موجّه حيث يتناوب النموذج بين خطوات الاستدلال ("الأفكار") والإجراءات (استدعاء الأدوات، والبحث، والاستعلامات). بعد كل إجراء، يلاحظ النموذج النتيجة ويحدّث استدلاله. يقوم كثير من وكلاء الذكاء الاصطناعي على هذا النمط.
+- غالباً لا. مع استدعاء الأدوات الأصلي يعيد النموذج استدعاءات منظمة، وينفّذها تطبيقك أو المزوّد، وتعود النتائج إلى النموذج. ويظل التنسيق اليدوي مفيداً للنماذج بلا استدعاء أدوات وللتعليم وللمحاكاة.
+- ما النماذج المناسبة لـ Tree-of-Thought؟
+- النماذج ذات الاستدلال المدمج مثل Claude Opus 5.5 (التفكير التكيفي) وGPT-6.3 Astra (جهد الاستدلال) وGemini 4 Carbon (مستويات التفكير) تفكر أكثر قبل الإجابة. ويبقى موجّه ToT الصريح مفيداً لرؤية الفروع وتحديد المعايير. لم يختبر PromptQuorum أي نموذج يتعامل مع ToT بشكل أفضل.
+- ما التطبيقات الواقعية لـ ReAct؟
+- من الأمثلة الشائعة وكلاء البرمجة (تعديل واختبار وملاحظة وإصلاح)، ومساعدو البحث (بحث وقراءة وتلخيص)، وبوتات الدعم (الرجوع إلى قاعدة المعرفة ثم الصياغة والتحقق).
+- يكتب موجّه ToT عدة فروع، فتوقع تقريباً 2–5× من رموز إخراج موجّه CoT. بسعر $20 لكل مليون رمز إخراج (السعر المعلن لـ Claude Opus 5.5) تكلّف 5,000 رمز نحو $0.10.
+- ماذا يحدث لبياناتي عندما يستدعي ReAct الأدوات؟
+- يرسل كل استدعاء معطياته إلى الأداة، وتدخل النتيجة في سياق النموذج. مع النموذج السحابي تصل الموجّهات والملاحظات إلى المزوّد. تشغيل النموذج والأدوات على أجهزتك يبقي البيانات لديك، لكن الامتثال القانوني يتوقف على النظام كله.
+- هل يمكنني استخدام Tree-of-Thought وReAct في الإنتاج؟
+- نعم مع ضوابط: حدّد عدد الاستدعاءات، وتحقق من المعطيات، واشترط الموافقة على الإجراءات التي تغيّر البيانات، واحمِ النظام من [حقن الموجّهات](/ar/prompt-engineering/prompt-injection-and-security)، واختبر على حالاتك.
+- ما الفرق بين ReAct وchain-of-thought؟
+- يستدل chain-of-thought بما لدى النموذج فقط. أما ReAct فيضيف إجراءات مثل البحث أو تنفيذ الكود ويعيد النتائج إلى الاستدلال. استخدم CoT للمشكلات المكتفية بذاتها وReAct حين تعتمد الإجابة على معلومات خارجية.
+- ياو، س.، يو، د.، ظاو، ج.، وآخرون (2023). "Tree of Thoughts: حل المشكلات المتأني بنماذج اللغة الكبيرة." NeurIPS 2023. [arXiv:2305.10601](https://arxiv.org/abs/2305.10601)
+- ياو، س.، ظاو، ج.، يو، د.، وآخرون (2023). "ReAct: تآزر الاستدلال والتصرف في نماذج اللغة." ICLR 2023. [arXiv:2210.03629](https://arxiv.org/abs/2210.03629)
+- وي، ج.، وانغ، إكس.، شورمانز، د.، وآخرون (2022). "Chain-of-Thought Prompting: استخلاص الاستدلال من نماذج اللغة الكبيرة." NeurIPS 2022. [arXiv:2201.11903](https://arxiv.org/abs/2201.11903)
+- شين، ن.، كاسيرر، أ.، غويال، أ.، وآخرون (2023). "Reflexion: وكلاء اللغة بالتعزيز اللفظي." [arXiv:2303.11366](https://arxiv.org/abs/2303.11366)
+- Anthropic. (2026). "توثيق استخدام الأدوات — Claude API." Retrieved from [platform.claude.com](https://platform.claude.com/docs/en/agents-and-tools/tool-use/overview)
+- OpenAI. (2026). "استدعاء الدوال ." Retrieved from [developers.openai.com](https://developers.openai.com/api/docs/guides/function-calling)
+- **Tree-of-Thought (ToT) instrui um modelo a explorar múltiplas ramificações de solução antes de se comprometer — útil para planejamento e estratégia. ReAct (Reason + Act) alterna raciocínio com chamadas a ferramentas e observações — o padrão básico de muitos agentes de IA. Em 2026, GPT, Claude e Gem
+- O Tree-of-Thought explora várias ramificações para planejar; o ReAct intercala raciocínio e ferramentas. Compare os dois com CoT e veja prompts.
+- **Custo em tokens:** um prompt ToT costuma usar cerca de 2–5× mais tokens de saída que o CoT linear (estimativa); o ReAct depende das chamadas
+- **Status em 2026:** GPT-6.3 Astra, Claude Sonnet 5.5 e Gemini 4 Carbon podem executar loops no estilo ReAct com chamadas nativas a ferramentas
+- **Modelos com raciocínio integrado:** Claude Opus 5.5 (pensamento adaptativo), GPT-6.3 Astra (esforço de raciocínio), Gemini 4 Carbon (níveis de pensamento)
+- https://www.promptquorum.com/pt/prompt-engineering/tree-of-thought-and-react
+- Qualquer modelo vs Qualquer um, raciocínio ajuda vs Chamada nativa em GPT, Claude e Gemini
+- **ReAct (Reason + Act)** intercala raciocínio com ações de ferramentas (busca, consulta, execução de código) e observa os resultados antes de seguir: o padrão básico de muitos agentes de IA.
+- **Em 2026, as chamadas nativas cobrem quase todo o formato ReAct.** Com ferramentas conectadas ao GPT, Claude ou Gemini, você não precisa escrever `Thought: / Action: / Observation:` à mão.
+- **O ToT usa mais tokens de saída** que o chain-of-thought linear, cerca de 2–5× como estimativa. Use-o em decisões importantes.
+- **Versão do artigo e prompt único:** no artigo, o ToT é um loop em torno do modelo. Ele divide o problema em etapas, gera vários "pensamentos" por etapa, o modelo os avalia, percorre-se a árvore (em largura ou profundidade) e volta-se dos becos sem saída. No Game of 24, o GPT-4 resolveu 4% das taref
+- **ReAct (Reason + Act) é um framework de prompting onde o modelo alterna entre etapas de raciocínio ("pensamentos") e ações (chamadas a ferramentas, buscas, lookups).** Após cada ação, o modelo observa o resultado e atualiza seu raciocínio. Muitos agentes de IA são construídos sobre esse padrão — to
+- Toda vez que o Claude Code edita um arquivo, executa um teste e corrige um erro com base no output, está executando um loop ReAct. O padrão Thought-Action-Observation do artigo de 2023 é agora a espinha dorsal de ferramentas de codificação autônoma de IA.
+- **O que o artigo do ReAct mediu:** no HotpotQA com PaLM-540B, o CoT fez 29,4 de correspondência exata e o ReAct 27,4; sozinho, o ReAct não foi mais preciso ali. Na análise de erros, alucinação causou 56% das falhas do CoT e 0% das do ReAct, e o melhor resultado combinou ReAct com [self-consistency](
+- **Defina um limite:** um loop ReAct pode repetir a mesma busca. Fixe um máximo de chamadas e diga quando o modelo deve dar a resposta final.
+- Qualquer modelo; raciocínio integrado ajuda
+- Chamada nativa nos GPT, Claude e Gemini atuais
+- Sim (estrutura explícita de ramos ajuda)
+- Não com chamada nativa; sim sem ela
+- **Com chamadas nativas a ferramentas** (por exemplo GPT-6.3 Astra, Claude Opus 5.5 ou Gemini 4 Carbon com ferramentas ativadas), você não precisa desse formato. Informe a tarefa e as ferramentas; o modelo pede as chamadas, lê os resultados e continua.
+- **O artigo do ReAct (2023) escreveu o loop Thought-Action-Observation como formato de prompt.** O modelo recebia exemplos e o seu código executava cada ação.
+- **Hoje as APIs dos modelos da [Claude](https://platform.claude.com/docs/en/agents-and-tools/tool-use/overview) e da [OpenAI](https://developers.openai.com/api/docs/guides/function-calling) cuidam desse formato com chamadas nativas a ferramentas.** Você descreve as ferramentas, o modelo devolve uma c
+- **Quando o formato manual ainda importa:**
+- - **Modelos ou ambientes locais sem chamada nativa**, muitas vezes modelos open-weights pequenos ou antigos.
+- - **Ensino e depuração**, quando você quer cada etapa escrita.
+- - **Cenários simulados** com ambiente fictício sem APIs reais.
+- **Agentes de programação:** Claude Code, OpenAI Codex e Cursor trabalham em loops no estilo ReAct: editam um arquivo, rodam testes, leem a saída e corrigem erros.
+- Um prompt Tree-of-Thought escreve várias ramificações, então a saída pode ser cerca de 2–5× a de um prompt padrão. A $20 por 1M de tokens de saída (preço de tabela do [Claude Opus 5.5](https://platform.claude.com/docs/en/models/overview)), uma resposta ToT de 5.000 tokens custa cerca de $0,10. Token
+- **O Tree-of-Thought usa mais tokens que o chain-of-thought linear** porque gera várias ramificações antes de escolher uma. Como estimativa, 2–5× os tokens de saída.
+- **Exemplo:** uma resposta CoT de 500 tokens vira cerca de 1.700 com três ramificações de 500 mais 200 de síntese.
+- **Custo a preço de tabela** ([Claude Opus 5.5](https://platform.claude.com/docs/en/models/overview): $20 por 1M de tokens de saída):
+- - CoT simples: 500 tokens × $20 / 1M = $0,01
+- - ToT complexo: 5.000 tokens × $20 / 1M = $0,10
+- **Em alto volume,** reserve o ToT para decisões em que comparar alternativas compensa o custo.
+- **O custo do ReAct depende do número de chamadas.** Cada rodada de ação/observação adiciona tokens ao contexto.
+- **Para pesquisa, depuração ou busca de fatos → use ReAct ou uso nativo de ferramentas.** Peça ao modelo que busque coisas, observe os resultados e sintetize. Em modelos frontier (GPT-6.3 Astra, Claude Opus 5.5, Gemini 4 Carbon), o uso nativo de ferramentas trata o ReAct automaticamente.
+- **Teste ambas no seu caso de uso no PromptQuorum.** Compare como GPT, Claude, Gemini e Mistral Large lidam com seu prompt ToT ou ReAct específico. Você verá qual estilo de raciocínio do modelo se adapta melhor à sua tarefa.
+- "Gere 10 abordagens" dificulta uma avaliação útil. Com muitas ramificações, as notas tendem a ficar superficiais e surge enchimento.
+- **O PromptQuorum permite testar os padrões Tree-of-Thought e ReAct lado a lado no GPT, Claude, Gemini e modelos open-weights como Mistral Large.**
+- Escreva um prompt ToT ou ReAct uma vez e o PromptQuorum o envia a vários modelos. Compare como cada um organiza os ramos ou as etapas de ação e observação e ajuste o prompt ao seu caso.
+- 2. Envie para GPT, Claude e Gemini via PromptQuorum.
+- ReAct (Reason + Act) é um framework de prompting onde o modelo alterna entre etapas de raciocínio ("pensamentos") e ações (chamadas a ferramentas, buscas, lookups). Após cada ação, o modelo observa o resultado e atualiza seu raciocínio. Muitos agentes de IA são construídos sobre esse padrão.
+- Em geral não. Com chamadas nativas, o modelo devolve chamadas estruturadas, sua aplicação ou o provedor as executa e os resultados voltam ao modelo. O formato manual continua útil para modelos sem chamada de ferramentas, para ensino e para simulações.
+- Quais modelos são adequados para Tree-of-Thought?
+- Modelos com raciocínio integrado, como Claude Opus 5.5 (pensamento adaptativo), GPT-6.3 Astra (esforço de raciocínio) e Gemini 4 Carbon (níveis de pensamento), já raciocinam mais antes de responder. Um prompt ToT explícito ainda ajuda a ver os ramos e definir critérios. A PromptQuorum não testou qua
+- Quais são as aplicações reais do ReAct?
+- Exemplos comuns: agentes de programação (editar, testar, observar, corrigir), assistentes de pesquisa (buscar, ler, sintetizar) e bots de suporte (consultar a base de conhecimento, redigir, verificar).
+- Um prompt ToT escreve várias ramificações; conte com cerca de 2–5× os tokens de saída de um prompt CoT. A $20 por 1M de tokens de saída (preço de tabela do Claude Opus 5.5), 5.000 tokens custam cerca de $0,10.
+- O que acontece com meus dados quando o ReAct chama ferramentas?
+- Cada chamada envia os argumentos à ferramenta e o resultado entra no contexto do modelo. Com um modelo na nuvem, prompts e observações vão ao provedor. Rodar modelo e ferramentas no seu próprio hardware mantém os dados lá, mas a conformidade legal depende do sistema inteiro.
+- Posso usar Tree-of-Thought e ReAct em produção?
+- Sim, com limites. Limite as chamadas, valide os argumentos, exija aprovação para ações que alteram dados, proteja-se contra [injeção de prompt](/pt/prompt-engineering/prompt-injection-and-security) e teste com seus próprios casos.
+- Qual é a diferença entre ReAct e chain-of-thought?
+- O chain-of-thought raciocina só com o que o modelo já tem. O ReAct acrescenta ações como busca ou execução de código e devolve os resultados ao raciocínio. Use CoT em problemas autocontidos e ReAct quando a resposta depende de informação externa.
+- Yao, S., Yu, D., Zhao, J., et al. (2023). "Tree of Thoughts: Deliberate Problem Solving with Large Language Models." NeurIPS 2023. [arXiv:2305.10601](https://arxiv.org/abs/2305.10601)
+- Yao, S., Zhao, J., Yu, D., et al. (2023). "ReAct: Synergizing Reasoning and Acting in Language Models." ICLR 2023. [arXiv:2210.03629](https://arxiv.org/abs/2210.03629)
+- Wei, J., Wang, X., Schuurmans, D., et al. (2022). "Chain-of-Thought Prompting Elicits Reasoning in Large Language Models." NeurIPS 2022. [arXiv:2201.11903](https://arxiv.org/abs/2201.11903)
+- Shinn, N., Cassirer, A., Goyal, A., et al. (2023). "Reflexion: Language Agents with Verbal Reinforcement Learning." [arXiv:2303.11366](https://arxiv.org/abs/2303.11366)
+- Anthropic. (2026). "Tool Use — Claude API Documentation." Retrieved from [platform.claude.com](https://platform.claude.com/docs/en/agents-and-tools/tool-use/overview)
+- OpenAI. (2026). "Function Calling." Retrieved from [developers.openai.com](https://developers.openai.com/api/docs/guides/function-calling)
+- **Tree-of-Thought (ToT) demande au modèle d\'explorer plusieurs branches de solution avant de s\'engager — utile pour la planification et la stratégie. ReAct (Reason + Act) alterne entre le raisonnement et les appels d\'outils avec observations — le schéma de base de nombreux agents IA. En 2026, GPT
+- L\'arbre de pensées (Tree-of-Thought) explore plusieurs branches ; ReAct alterne raisonnement et outils. Comparaison avec CoT et exemples de prompts.
+- **Coût en tokens :** un prompt ToT utilise souvent environ 2–5× plus de tokens de sortie qu\'un CoT linéaire (estimation) ; ReAct dépend des appels d\'outils
+- **Statut 2026 :** GPT-6.3 Astra, Claude Sonnet 5.5 et Gemini 4 Carbon peuvent exécuter des boucles de type ReAct avec l\'appel d\'outils natif
+- **Modèles à raisonnement intégré :** Claude Opus 5.5 (réflexion adaptative), GPT-6.3 Astra (niveau d’effort), Gemini 4 Carbon (niveaux de réflexion)
+- https://www.promptquorum.com/fr/prompt-engineering/tree-of-thought-and-react
+- ReAct alterne raisonnement et actions d\'outils (recherche, consultation, exécution de code), en observant les résultats : le schéma de base de nombreux agents IA
+- En 2026, l\'appel d\'outils natif couvre l\'essentiel du format ReAct : avec des outils reliés à GPT, Claude ou Gemini, inutile d\'écrire Thought: / Action: / Observation: à la main
+- ToT utilise plus de tokens de sortie que CoT linéaire, environ 2-5× à titre d’estimation. Réservez-le aux décisions importantes
+- **Version de l\'article et prompt unique :** dans l\'article, l\'arbre de pensées (Tree of Thoughts) est une boucle autour du modèle : le problème est découpé en étapes, plusieurs « pensées » sont générées à chaque étape, le modèle les évalue, puis on parcourt l\'arbre (en largeur ou en profondeur) 
+- ReAct (Reason + Act) alterne les étapes de raisonnement avec les actions (appels d\'outils, recherches, lookups) et observe les résultats. C\'est un schéma de base de nombreux agents IA — du codage autonome à la recherche Web.
+- Chaque fois que Claude Code édite un fichier, exécute un test et corrige une erreur en fonction de la sortie, il exécute une boucle ReAct. Le pattern Thought-Action-Observation du papier 2023 est maintenant la colonne vertébrale des outils de codage IA autonomes.
+- **Ce que l\'article ReAct a mesuré :** sur HotpotQA avec PaLM-540B, CoT obtient 29,4 en correspondance exacte et ReAct 27,4 : seul, ReAct n\'y est pas plus précis. Dans l\'analyse des échecs, les hallucinations causent 56 % des échecs de CoT et 0 % de ceux de ReAct, et le meilleur résultat combine R
+- **Fixez une limite :** une boucle ReAct peut répéter la même recherche. Plafonnez les appels d\'outils et précisez quand donner la réponse finale.
+- Tout modèle ; le raisonnement intégré aide
+- Appel d\'outils natif chez GPT, Claude et Gemini actuels
+- Oui (une structure de branches explicite aide)
+- Non avec l\'appel natif ; oui sans
+- Avec l\'appel d\'outils natif (par exemple GPT-6.3 Astra, Claude Opus 5.5 ou Gemini 4 Carbon avec des outils activés), ce format est inutile : indiquez la tâche et les outils ; le modèle demande les appels, lit les résultats et continue.
+- **L\'article ReAct (2023) écrivait la boucle Thought-Action-Observation sous forme de prompt.** Le modèle recevait des exemples et votre code exécutait chaque action.
+- **Aujourd\'hui, les API des modèles de [Claude](https://platform.claude.com/docs/en/agents-and-tools/tool-use/overview) et [OpenAI](https://developers.openai.com/api/docs/guides/function-calling) gèrent ce format grâce à l\'appel d\'outils natif.** Vous décrivez les outils, le modèle renvoie un appe
+- **Quand le formatage manuel reste pertinent :**
+- - **Modèles ou environnements locaux sans appel d\'outils natif**, souvent de petits modèles open-weights ou anciens.
+- - **Enseignement et débogage**, quand chaque étape doit être écrite.
+- - **Scénarios simulés** avec un environnement factice sans vraie API.
+- **Agents de code :** Claude Code, OpenAI Codex et Cursor fonctionnent en boucles de type ReAct : modifier un fichier, lancer les tests, lire la sortie, corriger.
+- Un prompt Tree-of-Thought rédige plusieurs branches : la sortie peut atteindre environ 2–5× celle d\'un prompt standard. À 20 $ par million de tokens de sortie (tarif public de [Claude Opus 5.5](https://platform.claude.com/docs/en/models/overview)), une réponse ToT de 5 000 tokens coûte environ 0,10
+- **Tree-of-Thought consomme plus de tokens que le CoT linéaire**, car plusieurs branches sont rédigées avant d\'en choisir une. Comptez environ 2–5× les tokens de sortie (estimation).
+- **Exemple :** une réponse CoT de 500 tokens passe à environ 1 700 avec trois branches de 500 tokens plus 200 de synthèse.
+- **Coût au tarif public** ([Claude Opus 5.5](https://platform.claude.com/docs/en/models/overview) : 20 $ par million de tokens de sortie) :
+- - CoT simple : 500 tokens × 20 $ / 1 M = 0,01 $
+- - ToT complexe : 5 000 tokens × 20 $ / 1 M = 0,10 $
+- **À fort volume,** réservez ToT aux décisions où comparer les options justifie le coût.
+- **Le coût de ReAct dépend du nombre d\'appels d\'outils.** Chaque tour action/observation ajoute des tokens au contexte.
+- Testez les deux patterns côte à côte dans PromptQuorum sur GPT, Claude, Gemini
+- « Génère 10 approches » rend une évaluation sérieuse difficile. Avec beaucoup de branches, les notes deviennent souvent superficielles et le remplissage apparaît.
+- Testez les schémas ToT et ReAct côte à côte sur GPT-6.3 Astra, Claude Opus 5.5 et Gemini 4 Carbon, puis comparez la structure des branches, les étapes et la qualité des réponses.
+- En général non. Avec l\'appel d\'outils natif, le modèle renvoie des appels structurés, votre application ou le fournisseur les exécute et les résultats reviennent au modèle. Le format manuel reste utile pour les modèles sans appel d\'outils, l\'enseignement et les simulations.
+- Quels modèles conviennent à Tree-of-Thought ?
+- Les modèles à raisonnement intégré, comme Claude Opus 5.5 (réflexion adaptative), GPT-6.3 Astra (niveau d\'effort) et Gemini 4 Carbon (niveaux de réflexion), réfléchissent déjà davantage avant de répondre. Un prompt ToT explicite reste utile pour voir les branches et fixer les critères. PromptQuorum
+- Exemples courants : agents de code (modifier, tester, observer, corriger), assistants de recherche (chercher, lire, synthétiser) et bots de support (consulter la base de connaissances, rédiger, vérifier).
+- Un prompt ToT rédige plusieurs branches : comptez environ 2-5× les tokens de sortie d’un prompt CoT. À 20 $ par million de tokens de sortie (tarif public de Claude Opus 5.5), 5 000 tokens coûtent environ 0,10 $.
+- Chaque appel d\'outil transmet ses arguments à l\'outil, et avec un modèle cloud, prompts et résultats vont au fournisseur. Exécuter modèle et outils sur votre matériel y conserve les données, sans dispenser d\'évaluer vos obligations RGPD ; les recommandations de la CNIL sur l\'IA sont un bon point
+- Oui, avec des garde-fous : plafonnez les appels d\'outils, validez les arguments, exigez une approbation pour les actions qui modifient des données, protégez-vous contre l\'[injection de prompts](/fr/prompt-engineering/prompt-injection-and-security) et testez sur vos cas.
+- Quelle différence entre ReAct et chain-of-thought ?
+- Chain-of-thought raisonne avec ce que le modèle possède déjà. ReAct ajoute des actions comme la recherche ou l\'exécution de code et réinjecte les résultats. Utilisez CoT pour les problèmes autonomes, ReAct quand la réponse dépend d\'informations externes.
+- Yao, S., Yu, D., Zhao, J., et al. (2023). "Tree of Thoughts: Deliberate Problem Solving with Large Language Models." NeurIPS 2023. [arXiv:2305.10601](https://arxiv.org/abs/2305.10601)
+- Yao, S., Zhao, J., Yu, D., et al. (2023). "ReAct: Synergizing Reasoning and Acting in Language Models." ICLR 2023. [arXiv:2210.03629](https://arxiv.org/abs/2210.03629)
+- Wei, J., Wang, X., Schuurmans, D., et al. (2022). "Chain-of-Thought Prompting Elicits Reasoning in Large Language Models." NeurIPS 2022. [arXiv:2201.11903](https://arxiv.org/abs/2201.11903)
+- Shinn, N., Cassirer, A., Goyal, A., et al. (2023). "Reflexion: Language Agents with Verbal Reinforcement Learning." [arXiv:2303.11366](https://arxiv.org/abs/2303.11366)
+- Anthropic. (2026). "Tool Use — Claude API Documentation." Retrieved from [platform.claude.com](https://platform.claude.com/docs/en/agents-and-tools/tool-use/overview)
+- OpenAI. (2026). "Function Calling." Retrieved from [developers.openai.com](https://developers.openai.com/api/docs/guides/function-calling)
+- **Tree-of-Thought (ToT) はモデルに複数の解決ブランチを探索させてからコミットさせます — 計画と戦略に有用です。ReAct (Reason + Act) はツールコールと観察を交互に行います — 多くのAIエージェントの基本パターンです。2026年現在、GPT、Claude、Geminiはネイティブのツール呼び出しでReAct型のループに対応しています。ToTは構造的に探索するためのプロンプト技法です。**
+- Tree-of-Thoughtは複数の解決ブランチを探索して計画に役立ち、ReActは推論とツール呼び出しを交互に行います。CoTとの比較とプロンプト例を解説。
+- **トークンコスト：** ToTは線形CoTの約2〜5倍の出力トークンになりがちです（概算）。ReActはツール呼び出し回数で変わります
+- **2026年の状況：** GPT-6.3 Astra、Claude Sonnet 5.5、Gemini 4 Carbonはネイティブのツール呼び出しでReAct型ループを実行できます
+- **推論機能を内蔵するモデル：** Claude Opus 5.5（adaptive thinking）、GPT-6.3 Astra（reasoning effort）、Gemini 4 Carbon（thinking level）
+- https://www.promptquorum.com/ja/prompt-engineering/tree-of-thought-and-react
+- ReActは推論とツール操作（検索、参照、コード実行）を交互に行い、結果を観察してから進みます。多くのAIエージェントの基本パターンです
+- 2026年は、ネイティブのツール呼び出しがReActの書式の大部分を担います。GPT、Claude、Geminiにツールを接続すれば、Thought:/Action:/Observation: を手書きする必要はありません
+- ToTは線形CoTより出力トークンが多くなります（概算で2-5倍）。重要な判断に絞って使ってください
+- **論文の方式と単一プロンプトの違い：** 論文のTree of Thoughtsは、モデルを囲むループです。問題を手順に分け、各手順で複数の「思考」を生成してモデル自身に評価させ、木を幅優先または深さ優先で探索し、行き詰まれば戻ります。Game of 24では、GPT-4のchain-of-thoughtでの正答は4%、この方式では74%でした（[arXiv:2305.10601](https://arxiv.org/abs/2305.10601)）。3案を求める単一プロンプトは簡易版であり、同じ数値は期待できません。
+- 「ReAct」（Reason + Act）は、推論ステップをアクション（ツール呼び出し、検索、ルックアップ）と交互に実行し、結果を観察します。これは多くのAIエージェント（自律コーディングから Web 検索まで）の基本パターンです。
+- Claude Code がファイルを編集し、テストを実行し、出力に基づいてエラーを修正するたびに、ReAct ループを実行しています。2023年論文の Thought-Action-Observation パターンは、今や自律型AIコーディングツールの中核です。
+- **ReAct論文の測定結果：** PaLM-540BのHotpotQAでは、完全一致はCoTが29.4、ReActが27.4で、ReAct単独の精度は上回りませんでした。失敗分析では、幻覚が原因の割合はCoTで56%、ReActで0%。最良の結果はReActとCoTの[self-consistency](/ja/prompt-engineering/self-consistency-prompting)の組み合わせ（35.1）でした（[arXiv:2210.03629](https://arxiv.org/abs/2210.03629)）。
+- **停止条件を決める：** ReActのループは同じ検索を繰り返すことがあります。ツール呼び出しの上限と、最終回答を出す条件を指定してください。
+- 現行のGPT・Claude・Geminiがネイティブ対応
+- ネイティブのツール呼び出し（ツールを有効にしたGPT-6.3 Astra、Claude Opus 5.5、Gemini 4 Carbonなど）では、この書式は不要です。タスクと使えるツールを伝えれば、モデルが呼び出しを要求し、結果を読んで続行します。
+- **ReAct論文（2023）は、Thought-Action-Observationのループをプロンプト形式で書きました。** モデルに例を示し、各アクションはコードで実行していました。
+- **現在は、[Claude](https://platform.claude.com/docs/en/agents-and-tools/tool-use/overview)と[OpenAI](https://developers.openai.com/api/docs/guides/function-calling)のモデル向けAPIが、ネイティブのツール呼び出しでこの形式を扱います。** ツールを定義すると、モデルが構造化されたツール呼び出しを返し、アプリ（ホスト型ツールは提供元）が実行し、結果がモデルに戻り、回答できるまで続きます。
+- - **ネイティブのツール呼び出しがないモデルやローカル実行環境**（小型や古いopen-weightsモデルに多い）
+- - **学習やデバッグ**で全手順を書き出したい場合
+- - 実APIを使わない**模擬環境**でのシミュレーション
+- **コーディングエージェント：** Claude Code、OpenAI Codex、CursorはReAct型のループで動きます。ファイル編集、テスト実行、出力確認、修正を繰り返します。
+- Tree-of-Thoughtのプロンプトは複数のブランチを書き出すため、出力は標準プロンプトの約2-5倍になることがあります。出力100万トークンあたり$20（[Claude Opus 5.5](https://platform.claude.com/docs/en/models/overview)の定価）なら、5,000トークンのToT回答の出力分は約$0.10です。推論トークンも出力として課金されます。
+- **ToTは線形CoTより多くのトークンを使います。** 1つを選ぶ前に複数のブランチを生成するためで、出力は概算で2-5倍です。
+- **例：** 500トークンのCoT回答は、500トークンの3ブランチと200トークンのまとめで約1,700トークンになります。
+- **定価でのコスト**（[Claude Opus 5.5](https://platform.claude.com/docs/en/models/overview)：出力100万トークンあたり$20）：
+- - 単純なCoT：500トークン × $20 / 100万 = $0.01
+- - 複雑なToT：5,000トークン × $20 / 100万 = $0.10
+- **大量利用では、** 代替案の比較がコストに見合う判断にToTを限定してください。
+- **ReActのコストはツール呼び出し回数で決まります。** 各ラウンドでコンテキストのトークンが増えます。
+- PromptQuorum で両パターンを GPT、Claude、Gemini で並べてテスト
+- 「10案を生成して」では、意味のある評価が難しくなります。分岐が多いと評価が浅くなりがちで、数合わせの案が混じります。
+- ToTとReActのパターンをGPT-6.3 Astra、Claude Opus 5.5、Gemini 4 Carbonで並べてテストし、ブランチの組み立て方や手順、回答の質を比べられます。
+- 通常は不要です。ネイティブのツール呼び出しでは、モデルが構造化された呼び出しを返し、アプリや提供元が実行して結果をモデルに戻します。ツール呼び出しのないモデル、学習、シミュレーションでは手動書式が役立ちます。
+- Claude Opus 5.5（adaptive thinking）、GPT-6.3 Astra（reasoning effort）、Gemini 4 Carbon（thinking level）など推論を内蔵するモデルは、回答前により多く考えます。ブランチを確認し基準を指定したい場合は、明示的なToTプロンプトが有効です。PromptQuorumはどのモデルが最もToTに向くかをテストしていません。
+- 代表例は、コーディングエージェント（編集、テスト、観察、修正）、調査アシスタント（検索、読解、要約）、サポートボット（ナレッジベース参照、下書き、確認）です。
+- ToTは複数のブランチを書き出すため、出力トークンはCoTの概算2–5倍です。出力100万トークンあたり$20（Claude Opus 5.5の定価）なら、5,000トークンで約$0.10です。
+- 日本の企業がToTとReActでデータを扱うとき、何に注意すべきですか？
+- ツール呼び出しのたびに引数がそのツールに送られ、クラウドモデルではプロンプトと結果が提供元に渡ります。モデルとツールを自社の機器で動かせばデータは社内に残りますが、法令対応はシステム全体で決まります。METIなどのAIガイドラインと個人情報保護法を確認してください。これは法的助言ではありません。
+- はい、制限を設ければ使えます。ツール呼び出しの上限、引数の検証、データを変更する操作の承認、[プロンプトインジェクション](/ja/prompt-engineering/prompt-injection-and-security)対策を行い、自社の事例でテストしてください。
+- ReActとchain-of-thoughtの違いは何ですか？
+- chain-of-thoughtはモデルが持つ知識だけで推論します。ReActは検索やコード実行などの行動を加え、結果を推論に戻します。問題が自己完結していればCoT、外部情報が必要ならReActを使います。
+- Yao, S., Yu, D., Zhao, J., et al. (2023). "Tree of Thoughts: Deliberate Problem Solving with Large Language Models." NeurIPS 2023. [arXiv:2305.10601](https://arxiv.org/abs/2305.10601)
+- Yao, S., Zhao, J., Yu, D., et al. (2023). "ReAct: Synergizing Reasoning and Acting in Language Models." ICLR 2023. [arXiv:2210.03629](https://arxiv.org/abs/2210.03629)
+- Wei, J., Wang, X., Schuurmans, D., et al. (2022). "Chain-of-Thought Prompting Elicits Reasoning in Large Language Models." NeurIPS 2022. [arXiv:2201.11903](https://arxiv.org/abs/2201.11903)
+- Shinn, N., Cassirer, A., Goyal, A., et al. (2023). "Reflexion: Language Agents with Verbal Reinforcement Learning." [arXiv:2303.11366](https://arxiv.org/abs/2303.11366)
+- Anthropic. (2026). "Tool Use — Claude API Documentation." Retrieved from [platform.claude.com](https://platform.claude.com/docs/en/agents-and-tools/tool-use/overview)
+- OpenAI. (2026). "Function Calling." Retrieved from [developers.openai.com](https://developers.openai.com/api/docs/guides/function-calling)
+- **树思考（ToT）指示模型在提交前探索多个解决分支——适用于规划和战略。ReAct（推理+行动）在推理与工具调用和观察之间交替——是许多 AI 代理的基本模式。2026 年，GPT、Claude 和 Gemini 通过原生工具调用支持 ReAct 式循环；ToT 仍是用于结构化探索的提示技术。**
+- 树思考（Tree-of-Thought）探索多个解决方案分支用于复杂规划；ReAct 交替进行推理与工具调用。附与 CoT 的对比和提示示例。
+- **Token 成本：** ToT 提示的输出 token 通常约为线性 CoT 的 2–5 倍（粗略估计）；ReAct 取决于工具调用次数
+- **2026 年状态：** GPT-6.3 Astra、Claude Sonnet 5.5 和 Gemini 4 Carbon 可通过原生工具调用运行 ReAct 式循环
+- **内置推理的模型：** Claude Opus 5.5（自适应思考）、GPT-6.3 Astra（推理强度）、Gemini 4 Carbon（思考级别）
+- https://www.promptquorum.com/zh/prompt-engineering/tree-of-thought-and-react
+- 任何模型 vs 任何模型，推理更有利 vs GPT、Claude、Gemini 原生工具调用
+- ReAct 在推理与工具行动（搜索、查找、代码执行）之间交替，观察结果后再继续，是许多 AI 代理的基本模式
+- 2026 年，原生工具调用承担了大部分 ReAct 格式。给 GPT、Claude 或 Gemini 接上工具后，无需手写 Thought:/Action:/Observation:
+- 树思考的输出 token 多于线性 CoT，粗略估计为 2-5 倍。请在高风险决策上选择性使用
+- **论文版本与单条提示的区别：** 论文中的树思考是围绕模型运行的循环：把问题拆成步骤，每步生成多个"想法"，由模型打分，再对树做广度或深度优先搜索，走进死路就回溯。在 Game of 24 上，GPT-4 用 chain-of-thought 解出 4% 的题目，用该方法解出 74%（[arXiv:2305.10601](https://arxiv.org/abs/2305.10601)）。要求给出三种方案的单条提示只是轻量版本，不要期待同样的数字。
+- ReAct（推理+行动）在推理步骤与行动（工具调用、搜索、查找）之间交替，观察结果。这是许多 AI 代理（从自主编码到网络研究）的基本模式。
+- 每次 Claude Code 编辑文件、运行测试并根据输出修复错误时，它都在执行 ReAct 循环。2023 年论文中的 Thought-Action-Observation 模式现在是自主 AI 编码工具的核心。
+- **ReAct 论文测到了什么：** 在使用 PaLM-540B 的 HotpotQA 上，CoT 精确匹配 29.4，ReAct 27.4，单用 ReAct 并不更准。失败分析中，幻觉占 CoT 失败的 56%，占 ReAct 失败的 0%；最好的结果来自 ReAct 与基于 CoT 的 [self-consistency](/zh/prompt-engineering/self-consistency-prompting) 组合（35.1）（[arXiv:2210.03629](https://arxiv.org/abs/2210.03629)）。
+- **设置停止上限：** ReAct 循环可能重复同一搜索。限定工具调用次数，并说明何时给出最终答案。
+- 当前 GPT、Claude、Gemini 支持原生工具调用
+- 使用原生工具调用时（例如启用工具的 GPT-6.3 Astra、Claude Opus 5.5 或 Gemini 4 Carbon），无需此格式。说明任务和可用工具即可；模型会请求调用、读取结果并继续。
+- **ReAct 论文（2023）把 Thought-Action-Observation 循环写成提示格式。** 向模型展示示例，由你的代码执行每个行动。
+- **如今 [Claude](https://platform.claude.com/docs/en/agents-and-tools/tool-use/overview) 和 [OpenAI](https://developers.openai.com/api/docs/guides/function-calling) 模型的 API 通过原生工具调用处理这一格式。** 你描述工具，模型返回结构化的工具调用，由你的应用（托管工具则由服务商）执行，结果再交回模型，直到它能回答。
+- - **没有原生工具调用的模型或本地运行环境**，常见于小型或较旧的开源权重模型
+- - 使用模拟环境、没有真实 API 的**演练场景**
+- **编程代理：** Claude Code、OpenAI Codex 和 Cursor 以 ReAct 式循环工作：修改文件、运行测试、读取输出、修复错误。
+- 树思考提示会写出多个分支，输出可能约为普通提示的 2-5 倍。按每百万输出 token 20 美元（[Claude Opus 5.5](https://platform.claude.com/docs/en/models/overview) 标价），5,000 token 的 ToT 回答输出成本约 $0.10。推理 token 同样按输出计费。
+- **树思考比线性 CoT 消耗更多 token**，因为要先生成多个分支再选其一。粗略估计输出为 2-5 倍。
+- **示例：** 500 token 的 CoT 回答，三个各 500 token 的分支加 200 token 总结后约为 1,700 token。
+- **按标价计算成本**（[Claude Opus 5.5](https://platform.claude.com/docs/en/models/overview)：每百万输出 token $20）：
+- - 简单 CoT：500 token × $20 / 100 万 = $0.01
+- - 复杂 ToT：5,000 token × $20 / 100 万 = $0.10
+- **高频使用时，** 只在比较备选方案值得花费的决策上用 ToT。
+- **ReAct 的成本取决于工具调用次数。** 每一轮行动与观察都会增加上下文 token。
+- 在 PromptQuorum 上跨 GPT、Claude、Gemini 并行测试两种模式
+- "生成10种方案"会让有效评估变得困难。分支过多时评分往往流于表面，并出现凑数的选项。
+- 在 GPT、Claude 和 Gemini 上并行测试 ToT 和 ReAct 模式，比较分支结构、步骤和回答质量。
+- ReAct（推理+行动）是一个提示框架，其中模型在推理步骤和行动（工具调用、搜索、查找）之间交替。每次行动后，模型观察结果并更新其推理。这是许多 AI 代理的基本模式。
+- 通常不需要。原生工具调用下，模型返回结构化调用，由你的应用或服务商执行，结果再交回模型。对没有工具调用的模型、教学和模拟场景，手动格式仍然有用。
+- Claude Opus 5.5（自适应思考）、GPT-6.3 Astra（推理强度）、Gemini 4 Carbon（思考级别）等内置推理模型在回答前会投入更多推理。想看到分支并设定标准时，明确的 ToT 提示仍然有用。PromptQuorum 尚未测试哪个模型最适合 ToT。
+- 常见例子：编程代理（修改、测试、观察、修复）、研究助手（搜索、阅读、综合）和客服机器人（查询知识库、起草、核对）。
+- 树思考会写出多个分支，输出 token 粗略为 CoT 提示的 2-5 倍。按每百万输出 token $20（Claude Opus 5.5 标价），5,000 token 约 $0.10。
+- 中国企业使用树思考和 ReAct 时，数据合规要注意什么？
+- 每次工具调用都会把参数发送给该工具；使用云端模型时，提示和结果会发给服务商。在自有硬件上运行模型和工具可让数据留在本地，但并不自动满足《数据安全法》《个人信息保护法》等要求，需评估整个系统。本文不构成法律意见。
+- 可以，但要设限：限制工具调用次数，校验参数，对修改数据的操作要求审批，防范[提示注入](/zh/prompt-engineering/prompt-injection-and-security)，并用自己的案例测试。
+- ReAct 和 chain-of-thought 有什么区别？
+- chain-of-thought 只用模型已有的知识推理。ReAct 增加搜索或代码执行等行动，并把结果带回推理。问题自成一体时用 CoT，答案依赖外部信息时用 ReAct。
+- Yao, S., Yu, D., Zhao, J., et al. (2023). "Tree of Thoughts: Deliberate Problem Solving with Large Language Models." NeurIPS 2023. [arXiv:2305.10601](https://arxiv.org/abs/2305.10601)
+- Yao, S., Zhao, J., Yu, D., et al. (2023). "ReAct: Synergizing Reasoning and Acting in Language Models." ICLR 2023. [arXiv:2210.03629](https://arxiv.org/abs/2210.03629)
+- Wei, J., Wang, X., Schuurmans, D., et al. (2022). "Chain-of-Thought Prompting Elicits Reasoning in Large Language Models." NeurIPS 2022. [arXiv:2201.11903](https://arxiv.org/abs/2201.11903)
+- Shinn, N., Cassirer, A., Goyal, A., et al. (2023). "Reflexion: Language Agents with Verbal Reinforcement Learning." [arXiv:2303.11366](https://arxiv.org/abs/2303.11366)
+- Anthropic. (2026). "Tool Use — Claude API Documentation." Retrieved from [platform.claude.com](https://platform.claude.com/docs/en/agents-and-tools/tool-use/overview)
+- OpenAI. (2026). "Function Calling." Retrieved from [developers.openai.com](https://developers.openai.com/api/docs/guides/function-calling)
+- **Tree-of-Thought(ToT)는 모델이 결정을 내리기 전에 여러 해결 분기를 탐색하도록 지시합니다 — 계획과 전략에 유용합니다. ReAct(Reason + Act)는 추론과 도구 호출 및 관찰을 번갈아 수행합니다 — 많은 AI 에이전트의 기본 패턴입니다. 2026년에는 GPT, Claude, Gemini가 네이티브 도구 호출로 ReAct 방식의 루프를 지원합니다. ToT는 구조적 탐색을 위한 프롬프트 기법입니다.**
+- Tree-of-Thought는 여러 해결 분기를 탐색해 계획을 돕고, ReAct는 추론과 도구 호출을 번갈아 수행합니다. CoT 비교와 프롬프트 예시.
+- **토큰 비용:** ToT 프롬프트의 출력 토큰은 선형 CoT의 약 2–5배가 되곤 합니다(대략적 추정). ReAct는 도구 호출 횟수에 따릅니다
+- **2026년 현황:** GPT-6.3 Astra, Claude Sonnet 5.5, Gemini 4 Carbon은 네이티브 도구 호출로 ReAct 방식 루프를 실행할 수 있습니다
+- **추론이 내장된 모델:** Claude Opus 5.5(적응형 사고), GPT-6.3 Astra(추론 강도), Gemini 4 Carbon(사고 수준)
+- https://www.promptquorum.com/ko/prompt-engineering/tree-of-thought-and-react
+- **ReAct(Reason + Act)**는 추론과 도구 작업(검색, 조회, 코드 실행)을 번갈아 수행하며 결과를 확인한 뒤 진행합니다. 많은 AI 에이전트의 기본 패턴입니다.
+- **2026년에는 네이티브 도구 호출이 ReAct 형식의 대부분을 처리합니다.** GPT, Claude, Gemini에 도구를 연결하면 `Thought: / Action: / Observation:`을 직접 쓸 필요가 없습니다.
+- **ToT는 선형 chain-of-thought보다 출력 토큰이 많습니다**(대략 2-5배). 중요한 결정에만 선택적으로 사용하십시오.
+- **논문 방식과 단일 프롬프트:** 논문의 Tree of Thoughts는 모델을 감싸는 루프입니다. 문제를 단계로 나누고 단계마다 여러 "생각"을 생성해 모델이 평가한 뒤, 트리를 너비 또는 깊이 우선으로 탐색하며 막힌 길은 되돌아갑니다. Game of 24에서 GPT-4는 chain-of-thought로 4%, 이 방식으로 74%의 과제를 풀었습니다([arXiv:2305.10601](https://arxiv.org/abs/2305.10601)). 세 가지 접근법을 요청하는 단일 프롬프트는 가벼운 변형이므로 같은 수치를 기대해서는
+- **ReAct(Reason + Act)는 모델이 추론 단계("사고")와 행동(도구 호출, 검색, 조회) 사이를 번갈아 수행하는 프롬프팅 프레임워크입니다.** 각 행동 후 모델은 결과를 관찰하고 추론을 업데이트합니다. 이 패턴은 많은 AI 에이전트의 기반입니다 — AI 도구가 웹을 검색하거나, 파일을 읽거나, 코드를 실행할 때마다 ReAct 루프를 실행하는 것입니다.
+- **ReAct 논문의 측정 결과:** PaLM-540B의 HotpotQA에서 완전 일치 점수는 CoT 29.4, ReAct 27.4로, ReAct 단독이 더 정확하지는 않았습니다. 실패 분석에서 환각은 CoT 실패의 56%, ReAct 실패의 0%를 차지했고, 최고 결과는 ReAct와 CoT 기반 [self-consistency](/ko/prompt-engineering/self-consistency-prompting)의 결합(35.1)이었습니다([arXiv:2210.03629](https://arxiv.org/abs/2210.03
+- **중지 한도를 정하십시오:** ReAct 루프는 같은 검색을 반복할 수 있습니다. 도구 호출 상한과 최종 답변 시점을 지정하십시오.
+- 최신 GPT·Claude·Gemini의 네이티브 도구 호출
+- **네이티브 도구 호출을 쓰면**(도구를 켠 GPT-6.3 Astra, Claude Opus 5.5, Gemini 4 Carbon 등) 이 형식이 필요 없습니다. 작업과 사용 가능한 도구를 알려 주면 모델이 호출을 요청하고 결과를 읽고 계속합니다.
+- **ReAct 논문(2023)은 Thought-Action-Observation 루프를 프롬프트 형식으로 작성했습니다.** 모델에 예시를 주고 각 행동은 코드가 실행했습니다.
+- **현재는 [Claude](https://platform.claude.com/docs/en/agents-and-tools/tool-use/overview)와 [OpenAI](https://developers.openai.com/api/docs/guides/function-calling) 모델의 API가 네이티브 도구 호출로 이 형식을 처리합니다.** 도구를 설명하면 모델이 구조화된 호출을 반환하고, 애플리케이션(호스팅 도구는 제공업체)이 실행하며, 결과가 모델에 돌아가 답할 수 있을 때까지 반복됩니다.
+- - **네이티브 도구 호출이 없는 모델이나 로컬 실행 환경**(주로 작거나 오래된 오픈 웨이트 모델)
+- - 모든 단계를 적어 보는 **교육과 디버깅**
+- - 실제 API 없이 모의 환경을 쓰는 **시뮬레이션**
+- **코딩 에이전트:** Claude Code, OpenAI Codex, Cursor는 ReAct 방식 루프로 작동합니다. 파일 수정, 테스트 실행, 출력 확인, 오류 수정을 반복합니다.
+- Tree-of-Thought 프롬프트는 여러 분기를 작성하므로 출력이 일반 프롬프트의 약 2-5배가 될 수 있습니다. 출력 토큰 100만 개당 $20([Claude Opus 5.5](https://platform.claude.com/docs/en/models/overview) 정가) 기준으로 5,000토큰 ToT 답변의 출력 비용은 약 $0.10입니다. 추론 토큰도 출력으로 청구됩니다.
+- **ToT는 선형 chain-of-thought보다 토큰을 더 많이 씁니다.** 하나를 고르기 전에 여러 분기를 생성하기 때문이며, 대략 2-5배입니다.
+- **예:** 500토큰의 CoT 답변은 500토큰 분기 3개와 종합 200토큰으로 약 1,700토큰이 됩니다.
+- **정가 기준 비용**([Claude Opus 5.5](https://platform.claude.com/docs/en/models/overview): 출력 100만 토큰당 $20):
+- - 단순 CoT: 500토큰 × $20 / 100만 = $0.01
+- - 복잡한 ToT: 5,000토큰 × $20 / 100만 = $0.10
+- **대량 사용 시에는** 대안 비교가 비용을 정당화하는 결정에만 ToT를 쓰십시오.
+- **ReAct 비용은 도구 호출 횟수에 따라 달라집니다.** 행동/관찰 라운드마다 컨텍스트 토큰이 늘어납니다.
+- **연구, 디버깅 또는 팩트 확인을 위해 → ReAct 또는 네이티브 도구 사용을 사용하십시오.** 모델에게 조회하고, 결과를 관찰하고, 종합하도록 요청하십시오. 프론티어 모델(GPT-6.3 Astra, Claude Opus 5.5, Gemini 4 Carbon)에서는 네이티브 도구 사용이 자동으로 ReAct를 처리합니다.
+- **PromptQuorum에서 두 기법을 사용 사례에 맞게 테스트하십시오.** GPT, Claude, Gemini, Mistral Large가 특정 ToT 또는 ReAct 프롬프트를 어떻게 처리하는지 비교하십시오. 어느 모델의 추론 스타일이 작업에 가장 적합한지 확인할 수 있습니다.
+- "10가지 접근법을 생성하라"는 요청은 의미 있는 평가를 어렵게 합니다. 분기가 많으면 평가가 피상적이 되고 채우기용 안이 나오기 쉽습니다.
+- **PromptQuorum은 GPT, Claude, Gemini와 Mistral Large 같은 오픈 웨이트 모델에서 Tree-of-Thought와 ReAct 패턴을 나란히 테스트할 수 있게 해줍니다.**
+- ToT나 ReAct 프롬프트를 한 번 작성하면 PromptQuorum이 여러 모델에 보냅니다. 분기 구성과 행동·관찰 단계를 비교한 뒤 용도에 맞게 프롬프트를 조정하십시오.
+- 2. PromptQuorum을 통해 GPT, Claude, Gemini로 전송하십시오.
+- ReAct(Reason + Act)는 모델이 추론 단계("사고")와 행동(도구 호출, 검색, 조회) 사이를 번갈아 수행하는 프롬프팅 프레임워크입니다. 각 행동 후 모델은 결과를 관찰하고 추론을 업데이트합니다. 이 패턴은 많은 AI 에이전트의 기반입니다.
+- 대개 필요하지 않습니다. 네이티브 도구 호출에서는 모델이 구조화된 호출을 반환하고 애플리케이션이나 제공업체가 실행해 결과를 돌려줍니다. 도구 호출이 없는 모델, 교육, 시뮬레이션에는 수동 형식이 유용합니다.
+- Tree-of-Thought에 적합한 모델은 무엇입니까?
+- Claude Opus 5.5(적응형 사고), GPT-6.3 Astra(추론 강도), Gemini 4 Carbon(사고 수준)처럼 추론이 내장된 모델은 답하기 전에 더 많이 추론합니다. 분기를 보고 기준을 정하려면 명시적 ToT 프롬프트가 여전히 유용합니다. PromptQuorum은 어느 모델이 ToT에 가장 적합한지 테스트하지 않았습니다.
+- 흔한 예는 코딩 에이전트(수정, 테스트, 관찰, 수정), 연구 보조(검색, 읽기, 종합), 고객 지원 봇(지식 베이스 조회, 초안, 검증)입니다.
+- ToT는 여러 분기를 작성하므로 출력 토큰이 CoT의 약 2-5배입니다. 출력 100만 토큰당 $20(Claude Opus 5.5 정가) 기준 5,000토큰은 약 $0.10입니다.
+- ReAct가 도구를 호출하면 내 데이터는 어떻게 됩니까?
+- 호출할 때마다 인수가 해당 도구로 전송되고 결과는 모델 컨텍스트에 들어갑니다. 클라우드 모델이면 프롬프트와 관찰 결과가 제공업체로 갑니다. 모델과 도구를 자체 장비에서 실행하면 데이터가 남지만 법적 준수는 전체 구성에 달려 있습니다.
+- Tree-of-Thought와 ReAct를 프로덕션에서 사용할 수 있습니까?
+- 예, 제한을 두면 가능합니다. 도구 호출 수를 제한하고 인수를 검증하며, 데이터를 바꾸는 작업은 승인을 받고, [프롬프트 인젝션](/ko/prompt-engineering/prompt-injection-and-security)에 대비해 자체 사례로 테스트하십시오.
+- ReAct와 chain-of-thought의 차이는 무엇입니까?
+- chain-of-thought는 모델이 이미 가진 정보만으로 추론합니다. ReAct는 검색이나 코드 실행 같은 행동을 더하고 결과를 추론에 반영합니다. 자체 완결형 문제에는 CoT, 외부 정보가 필요하면 ReAct를 사용하십시오.
+- Yao, S., Yu, D., Zhao, J., et al. (2023). "Tree of Thoughts: Deliberate Problem Solving with Large Language Models." NeurIPS 2023. [arXiv:2305.10601](https://arxiv.org/abs/2305.10601)
+- Yao, S., Zhao, J., Yu, D., et al. (2023). "ReAct: Synergizing Reasoning and Acting in Language Models." ICLR 2023. [arXiv:2210.03629](https://arxiv.org/abs/2210.03629)
+- Wei, J., Wang, X., Schuurmans, D., et al. (2022). "Chain-of-Thought Prompting Elicits Reasoning in Large Language Models." NeurIPS 2022. [arXiv:2201.11903](https://arxiv.org/abs/2201.11903)
+- Shinn, N., Cassirer, A., Goyal, A., et al. (2023). "Reflexion: Language Agents with Verbal Reinforcement Learning." [arXiv:2303.11366](https://arxiv.org/abs/2303.11366)
+- Anthropic. (2026). "Tool Use — Claude API Documentation." Retrieved from [platform.claude.com](https://platform.claude.com/docs/en/agents-and-tools/tool-use/overview)
+- OpenAI. (2026). "Function Calling." Retrieved from [developers.openai.com](https://developers.openai.com/api/docs/guides/function-calling)
