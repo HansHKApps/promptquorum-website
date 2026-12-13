@@ -40,4 +40,5 @@ export const app: ToolRecord = {
   lastVerifiedDate: null, // TODO: not derivable from source article
   lastUpstreamUpdate: '2026-06-30', // GitHub API (latest release or push, whichever is newer), read 2026-10-16
   lastUpstreamUpdateSource: 'https://github.com/TabbyML/tabby',
+  upstreamStatus: { state: 'archived' }, // GitHub archived flag, read 2026-12-13
 }
