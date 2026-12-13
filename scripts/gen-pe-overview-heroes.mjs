@@ -85,6 +85,7 @@ const PAGES = [
   { slug: 'fundamentals-of-prompt-optimization', image: 'fundamentals-of-prompt-optimization-overview', bullets: (a) => a.sections.tldr.items.slice(0, 4) },
   { slug: 'prompt-building-blocks', image: 'prompt-building-blocks-5-blocks-overview', bullets: (a) => a.sections.tldr.items.slice(0, 5) },
   { slug: 'single-prompt-method', image: 'single-prompt-method-overview', quote: true },
+  { slug: 'best-tools-structured-output', image: 'best-tools-structured-output-overview', quote: true },
 ]
 
 // Short table cells for the building-blocks quick reference (only these four locales use this image).
@@ -152,6 +153,7 @@ async function render(lang, html, name) {
   await sharp(await page.screenshot()).webp({ lossless: true, effort: 6 }).toFile(path.join(ROOT, 'public/images', `${name}.webp`))
 }
 
+// Pass article slugs as arguments to re-render only those pages.
 const only = process.argv.slice(2)
 for (const spec of PAGES.filter((p) => !only.length || only.includes(p.slug))) {
   const article = await loadArticle(spec.slug)
