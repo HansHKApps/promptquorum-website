@@ -11,7 +11,8 @@
 // Linux tonfotos.deb control file Version 1.17.0, Last-Modified 21 Oct 2026; Windows tonfotos.exe Last-Modified 25 Sep 2026 (version not inspected); macOS arm64 dmg Last-Modified 15 Sep 2026
 // (version not inspected). Tonfotos publishes no changelog or dated release notes, so the 28 Oct 2026 file date is the only dated primary-source signal => stale warning OFF.
 // Price: USD figures are from the official home page; checkout is via Pay Pro Global and may show other currencies (not checked). A third-party review page showed older $39/$99 prices — ignored.
-// Not stated by Tonfotos and therefore NOT claimed: the free tier's people limit, system requirements, the face-recognition model, whether the app works offline after activation. Affiliate: none.
+// Update 2026-12-13: 1.17.3 (9 Dec 2026); free limit 12 people (developer forum); UI languages de/en/es/fr/it/nl/ru/ja/zh.
+// Not stated by Tonfotos and therefore NOT claimed: system requirements, the face-recognition model, whether the app works offline after activation. Affiliate: none.
 
 import type { ToolRecord } from './types'
 
@@ -51,13 +52,13 @@ export const app: ToolRecord = {
   compare: {}, // no category-specific attribute confirmed for this segment yet
   reviewSlug: 'tonfotos-review',
   pqReview: {
-    date: '2026-10-30',
-    version: '1.17.1', // macOS Intel installer Info.plist read 2026-10-30; Linux .deb is 1.17.0; tonfotos.com shows the placeholder "0.0.0"
+    date: '2026-12-13',
+    version: '1.17.3', // macOS Intel Info.plist, Linux .deb and Windows installer read 2026-12-13; Apple silicon build is 1.17.2; tonfotos.com shows the placeholder "0.0.0"
     versionSourceUrl: 'https://cdn.tonfotos.com/distribution/tonfotos/release/latest/darwin/x64/tonfotos.dmg',
   },
   verdict:
-    'Best for people with large family photo archives on Windows, macOS or Linux who want face tagging, duplicate removal and a family tree on their own computer, with a free tier and a perpetual licence instead of a subscription. Limits: closed source, the free tier caps the number of tagged people, the app contacts the developer for update and license checks and crash reports can include tagged names, the website shows no version or changelog, system requirements are not published, and no hands-on testing by PromptQuorum.',
-  lastVerifiedDate: '2026-10-30',
-  lastUpstreamUpdate: '2026-10-28', // HTTP Last-Modified of the macOS Intel installer (v1.17.1) on cdn.tonfotos.com, read 2026-10-30; Tonfotos publishes no dated changelog
-  lastUpstreamUpdateSource: 'https://cdn.tonfotos.com/distribution/tonfotos/release/latest/darwin/x64/tonfotos.dmg',
+    'Best for people with large family photo archives on Windows, macOS or Linux who want face tagging, duplicate removal and a family tree on their own computer, with a free tier and a perpetual licence instead of a subscription. Limits: closed source, the free tier stops at 12 tagged people, the app contacts the developer for update and license checks and crash reports can include tagged names, the download page shows a placeholder version number, system requirements are not published, and no hands-on testing by PromptQuorum.',
+  lastVerifiedDate: '2026-12-13',
+  lastUpstreamUpdate: '2026-12-09', // developer's 1.17.3 announcement (community forum) and installer Last-Modified, read 2026-12-13
+  lastUpstreamUpdateSource: 'https://community.tonfotos.com/d/1282',
 }

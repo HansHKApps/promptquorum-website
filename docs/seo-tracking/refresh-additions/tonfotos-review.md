@@ -1,0 +1,348 @@
+
+## 2026-12-13 (vs origin/main)
+- Tonfotos is a closed-source photo and video archive manager for Windows, macOS and Linux whose face recognition, according to its maker, runs on your own computer. It has a free tier and perpetual paid licences. This review draws on the Tonfotos website, documentation, privacy policy and developer f
+- Cost: a Free licence with no time limit, capped at 12 tagged people, plus two perpetual paid licences ($59 Personal, $159 Family).
+- Maintenance: the developer announced version 1.17.3 on 9 December 2026; the download page itself still shows a placeholder version number.
+- This review is based on the Tonfotos website, documentation, privacy policy and developer forum plus the installers. PromptQuorum has not used Tonfotos on a real photo library, so recognition accuracy and speed are not assessed.
+- **Tonfotos is a photo and video archive manager for Windows, macOS and Linux that organises large family collections, removes duplicates, recognises faces and builds family trees.** The website says your files stay under your control, with no mandatory cloud storage. The version reviewed is 1.17.3, 
+- $0, no time limit, up to 12 tagged people; anonymous statistics and automatic updates cannot be switched off
+- Version reviewed: 1.17.3 (macOS Intel, Windows and Linux installers dated 9 December 2026; the Apple silicon build was still 1.17.2, dated 12 November 2026). The download page shows the placeholder "Version 0.0.0". Prices are in US dollars as listed on the home and buy pages; PromptQuorum did not ch
+- **Duplicates.** The duplicate search matches only exact copies of a file; an edited, converted or re-tagged version is not detected, so the documentation advises removing duplicates before editing metadata.
+- **Storage and drives.** Tonfotos indexes photos where they are, including external drives, network shares and cloud-synced folders; it makes no backups. Face data is saved in small .tonfotos.ini files next to the photos, while albums live only in the internal database.
+- **Interface languages.** The 1.17.3 macOS app offers English, German, French, Spanish, Italian, Dutch, Russian, Japanese and Chinese.
+- Activation also involves the developer\'s server: the privacy policy lists the IP address and activation times per serial number, and in 2024 the developer wrote on the forum that the licence token is refreshed once a week. PromptQuorum checked the macOS Intel installer: it is signed with Andrey Isa
+- **Release history.** Release announcements appear on the developer forum, but PromptQuorum found no single changelog page, and the download page shows "Version 0.0.0".
+- **Licence details.** The forum confirms that a Personal to Family upgrade exists (Help > About), but its price and the number of licence transfers allowed are not published.
+- **Offline use.** How long a paid licence keeps working without internet access is not stated.
+- No independent security audit is known to PromptQuorum. What the sources show: the maker says photos stay on your computer, the macOS Intel installer is signed and notarised by Apple, and the privacy policy says crash reports can include tagged names and file names. The developer is registered in Ar
+- What is the difference between Tonfotos free and paid?
+- According to the developer, the Free licence recognises up to 12 people and does not let you switch off automatic updates or anonymous statistics; other features are the same. Personal ($59) removes the limit for one user or device, and Family ($159) covers up to five.
+- How does the Tonfotos licence key work?
+- After buying, you receive a serial number by email and enter it in the app; it works on Windows, macOS and Linux. Uninstalling releases the activation so you can move it, but transfer frequency is limited. The free licence needs no key. Buy only through tonfotos.com: cracked or torrent copies can ca
+- Does Tonfotos work in German or other languages?
+- The 1.17.3 macOS app has interface settings for English, German, French, Spanish, Italian, Dutch, Russian, Japanese and Chinese. Portuguese, Arabic and Korean are not among them.
+- Where can I read experiences with Tonfotos?
+- PromptQuorum has not tested Tonfotos. The developer runs a public [community forum](https://community.tonfotos.com/), where users report problems and ask for features and the developer replies.
+- Tonfotos offers face recognition, duplicate removal and a family tree for large photo archives, with a free tier and perpetual licences, and its maker says the recognition runs locally. The app was updated to 1.17.3 on 9 December 2026. Against that, it is closed source, the Free licence stops at 12 
+- [Tonfotos home page](https://tonfotos.com/) — features, licences and prices.
+- [Tonfotos buy page](https://tonfotos.com/buy/) — paid licences and free-version conditions.
+- [Tonfotos FAQ](https://tonfotos.com/docs/faq/) — local processing and network statements.
+- [Tonfotos download page](https://tonfotos.com/download.html) — installers, platforms and CUDA plugin.
+- [Library setup documentation](https://tonfotos.com/docs/library/setup/) — drives, data files and offline locations.
+- [Duplicates documentation](https://tonfotos.com/docs/duplicates/) — what counts as a duplicate.
+- [Phone import documentation](https://tonfotos.com/docs/library/import-from-smartphone/) — TonfotosSync and USB import.
+- [Supported formats](https://tonfotos.com/docs/reference/supported-formats/) — image and video formats.
+- [Version 1.17.3 announcement](https://community.tonfotos.com/d/1282) — developer forum, 9 December 2026.
+- [Free-version limit](https://community.tonfotos.com/d/1026) — developer reply, March 2026.
+- [Licence transfer](https://community.tonfotos.com/d/1013) — developer reply, March 2026.
+- [Licence upgrade](https://community.tonfotos.com/d/872) — developer reply, June 2026.
+- [Licence token refresh](https://community.tonfotos.com/d/467) — developer reply, September 2024.
+- [macOS Intel installer](https://cdn.tonfotos.com/distribution/tonfotos/release/latest/darwin/x64/tonfotos.dmg) — version 1.17.3 read from the app bundle, file dated 9 December 2026.
+- Tonfotos ist ein nicht quelloffener Foto- und Video-Archivmanager für Windows, macOS und Linux, dessen Gesichtserkennung laut Hersteller auf Ihrem eigenen Computer läuft. Es gibt eine kostenlose Version und unbefristete Bezahllizenzen. Diese Rezension stützt sich auf Website, Dokumentation, Datensch
+- Kosten: eine kostenlose Lizenz ohne Zeitlimit für höchstens 12 getaggte Personen, dazu zwei unbefristete Bezahllizenzen (Personal 59 US-Dollar, Family 159 US-Dollar).
+- Pflege: Der Entwickler hat am 9. Dezember 2026 Version 1.17.3 angekündigt; die Download-Seite selbst zeigt weiterhin eine Platzhalter-Versionsnummer.
+- Diese Rezension beruht auf Website, Dokumentation, Datenschutzerklärung und Entwicklerforum von Tonfotos sowie den Installationsdateien. PromptQuorum hat Tonfotos nicht an einer echten Fotobibliothek eingesetzt; Erkennungsgenauigkeit und Geschwindigkeit werden daher nicht bewertet.
+- **Tonfotos ist ein Archivmanager für Fotos und Videos unter Windows, macOS und Linux, der große Familiensammlungen ordnet, Duplikate entfernt, Gesichter erkennt und Stammbäume erstellt.** Laut Website bleiben Ihre Dateien unter Ihrer Kontrolle, ohne verpflichtenden Cloud-Speicher. Geprüft wurde Vers
+- 0 US-Dollar, kein Zeitlimit, bis zu 12 getaggte Personen; anonyme Statistik und automatische Updates lassen sich nicht abschalten
+- Geprüfte Version: 1.17.3 (Installationsprogramme für macOS Intel, Windows und Linux vom 9. Dezember 2026; der Build für Apple Silicon war noch 1.17.2 vom 12. November 2026). Die Download-Seite zeigt den Platzhalter „Version 0.0.0“. Die Preise stehen auf der Start- und Kaufseite in US-Dollar; PromptQ
+- **Duplikate.** Die Duplikatsuche findet nur exakte Dateikopien; eine bearbeitete, konvertierte oder neu getaggte Fassung wird nicht erkannt. Die Dokumentation rät deshalb, Duplikate vor dem Bearbeiten der Metadaten zu entfernen.
+- **Speicherorte und Laufwerke.** Tonfotos indiziert Fotos dort, wo sie liegen, auch auf externen Laufwerken, Netzwerkfreigaben und in Cloud-Ordnern; Backups erstellt es nicht. Gesichtsdaten liegen in kleinen .tonfotos.ini-Dateien neben den Fotos, Alben nur in der internen Datenbank.
+- **Oberflächensprachen.** Die macOS-App 1.17.3 bietet Englisch, Deutsch, Französisch, Spanisch, Italienisch, Niederländisch, Russisch, Japanisch und Chinesisch.
+- Auch die Aktivierung läuft über den Server des Entwicklers: Die Datenschutzerklärung nennt IP-Adresse und Aktivierungszeitpunkte je Seriennummer, und 2024 schrieb der Entwickler im Forum, dass das Lizenz-Token einmal pro Woche erneuert wird. PromptQuorum hat das macOS-Intel-Installationsprogramm gep
+- **Versionsgeschichte.** Ankündigungen neuer Versionen stehen im Entwicklerforum, PromptQuorum fand aber keine zentrale Changelog-Seite, und die Download-Seite zeigt „Version 0.0.0“.
+- **Lizenzdetails.** Das Forum bestätigt ein Upgrade von Personal auf Family (Hilfe > Über), Preis und Anzahl erlaubter Lizenzübertragungen sind aber nicht veröffentlicht.
+- **Offline-Nutzung.** Wie lange eine Bezahllizenz ohne Internetzugang funktioniert, wird nicht gesagt.
+- Das Verzeichnis enthält drei besprochene Werkzeuge, die eine lokale Fotobibliothek verwalten oder bewerten; keines ist ein direkter Ersatz.
+- PromptQuorum ist kein unabhängiges Sicherheitsaudit bekannt. Die Quellen zeigen: Laut Hersteller bleiben die Fotos auf Ihrem Computer, das macOS-Intel-Installationsprogramm ist signiert und von Apple notarisiert, und laut Datenschutzerklärung können Absturzberichte getaggte Namen und Dateinamen enth
+- Was unterscheidet die kostenlose von der bezahlten Version von Tonfotos?
+- Laut Entwickler erkennt die kostenlose Lizenz bis zu 12 Personen und erlaubt nicht, automatische Updates oder anonyme Statistik abzuschalten; die übrigen Funktionen sind gleich. Personal (59 US-Dollar) hebt die Grenze für einen Nutzer oder ein Gerät auf, Family (159 US-Dollar) gilt für bis zu fünf.
+- Wie funktioniert der Lizenzschlüssel von Tonfotos?
+- Nach dem Kauf erhalten Sie per E-Mail eine Seriennummer und geben sie in der App ein; sie gilt für Windows, macOS und Linux. Beim Deinstallieren wird die Aktivierung frei, Übertragungen sind jedoch in der Häufigkeit begrenzt. Die kostenlose Lizenz braucht keinen Schlüssel. Kaufen Sie nur über tonfot
+- Gibt es Tonfotos auf Deutsch?
+- Ja. Die macOS-App 1.17.3 bietet Deutsch als Oberflächensprache, daneben Englisch, Französisch, Spanisch, Italienisch, Niederländisch, Russisch, Japanisch und Chinesisch.
+- Wo findet man Erfahrungen mit Tonfotos?
+- PromptQuorum hat Tonfotos nicht getestet. Der Entwickler betreibt ein öffentliches [Community-Forum](https://community.tonfotos.com/), in dem Nutzer Probleme melden und Funktionen wünschen und der Entwickler antwortet.
+- Tonfotos bietet Gesichtserkennung, Duplikatentfernung und einen Stammbaum für große Fotoarchive, mit kostenloser Version und unbefristeten Lizenzen, und der Hersteller sagt, die Erkennung laufe lokal. Die App wurde am 9. Dezember 2026 auf 1.17.3 aktualisiert. Dagegen ist sie nicht quelloffen, die ko
+- [Tonfotos-Startseite](https://tonfotos.com/) — Funktionen, Lizenzen und Preise.
+- [Tonfotos-Kaufseite](https://tonfotos.com/buy/) — Bezahllizenzen und Bedingungen der Gratis-Version.
+- [Tonfotos-FAQ](https://tonfotos.com/docs/faq/) — Aussagen zu lokaler Verarbeitung und Netzwerk.
+- [Tonfotos-Download-Seite](https://tonfotos.com/download.html) — Installationsprogramme, Plattformen und CUDA-Plugin.
+- [Dokumentation zur Bibliothek](https://tonfotos.com/docs/library/setup/) — Laufwerke, Datendateien und Offline-Speicherorte.
+- [Dokumentation zu Duplikaten](https://tonfotos.com/docs/duplicates/) — was als Duplikat gilt.
+- [Dokumentation zum Handy-Import](https://tonfotos.com/docs/library/import-from-smartphone/) — TonfotosSync und USB-Import.
+- [Unterstützte Formate](https://tonfotos.com/docs/reference/supported-formats/) — Bild- und Videoformate.
+- [Ankündigung Version 1.17.3](https://community.tonfotos.com/d/1282) — Entwicklerforum, 9. Dezember 2026.
+- [Grenze der Gratis-Version](https://community.tonfotos.com/d/1026) — Antwort des Entwicklers, März 2026.
+- [Lizenzübertragung](https://community.tonfotos.com/d/1013) — Antwort des Entwicklers, März 2026.
+- [Lizenz-Upgrade](https://community.tonfotos.com/d/872) — Antwort des Entwicklers, Juni 2026.
+- [Erneuerung des Lizenz-Tokens](https://community.tonfotos.com/d/467) — Antwort des Entwicklers, September 2024.
+- [macOS-Intel-Installationsprogramm](https://cdn.tonfotos.com/distribution/tonfotos/release/latest/darwin/x64/tonfotos.dmg) — Version 1.17.3 aus dem App-Paket ausgelesen, Datei vom 9. Dezember 2026.
+- Tonfotos es un gestor de archivo de fotos y vídeos de código cerrado para Windows, macOS y Linux cuyo reconocimiento facial, según su fabricante, se ejecuta en tu propio ordenador. Tiene una versión gratuita y licencias de pago perpetuas. Esta reseña se basa en el sitio web, la documentación, la pol
+- Coste: una licencia gratuita sin límite de tiempo, con un máximo de 12 personas etiquetadas, y dos licencias de pago perpetuas (Personal 59 USD, Family 159 USD).
+- Mantenimiento: el desarrollador anunció la versión 1.17.3 el 9 de diciembre de 2026; la página de descarga sigue mostrando un número de versión provisional.
+- Esta reseña se basa en el sitio web, la documentación, la política de privacidad y el foro del desarrollador de Tonfotos, además de los instaladores. PromptQuorum no ha usado Tonfotos con una fototeca real, así que no se evalúan la precisión del reconocimiento ni la velocidad.
+- **Tonfotos es un gestor de archivo de fotos y vídeos para Windows, macOS y Linux que organiza grandes colecciones familiares, elimina duplicados, reconoce caras y crea árboles genealógicos.** El sitio web dice que tus archivos siguen bajo tu control, sin almacenamiento en la nube obligatorio. La ver
+- 0 USD, sin límite de tiempo, hasta 12 personas etiquetadas; las estadísticas anónimas y las actualizaciones automáticas no se pueden desactivar
+- Versión revisada: 1.17.3 (instaladores de macOS Intel, Windows y Linux del 9 de diciembre de 2026; la compilación para Apple silicon seguía en la 1.17.2, del 12 de noviembre de 2026). La página de descarga muestra el marcador "Version 0.0.0". Los precios aparecen en dólares estadounidenses en las pá
+- **Duplicados.** La búsqueda de duplicados solo detecta copias exactas de un archivo; una versión editada, convertida o reetiquetada no se detecta, por lo que la documentación aconseja eliminar duplicados antes de editar metadatos.
+- **Almacenamiento y discos.** Tonfotos indexa las fotos donde están, incluidos discos externos, carpetas de red y carpetas sincronizadas en la nube; no hace copias de seguridad. Los datos de caras se guardan en pequeños archivos .tonfotos.ini junto a las fotos, y los álbumes solo en la base de datos 
+- **Idiomas de la interfaz.** La app 1.17.3 para macOS ofrece inglés, alemán, francés, español, italiano, neerlandés, ruso, japonés y chino.
+- La activación también pasa por el servidor del desarrollador: la política de privacidad menciona la dirección IP y las horas de activación de cada número de serie, y en 2024 el desarrollador escribió en el foro que el token de licencia se renueva una vez por semana. PromptQuorum comprobó el instalad
+- **Historial de versiones.** Los anuncios de versiones aparecen en el foro del desarrollador, pero PromptQuorum no encontró una página única de cambios, y la página de descarga muestra "Version 0.0.0".
+- **Detalles de licencia.** El foro confirma que existe una mejora de Personal a Family (Ayuda > Acerca de), pero no se publican su precio ni el número de traspasos permitidos.
+- **Uso sin conexión.** No se indica cuánto tiempo sigue funcionando una licencia de pago sin internet.
+- ¿Es seguro usar Tonfotos?
+- PromptQuorum no conoce ninguna auditoría de seguridad independiente. Lo que muestran las fuentes: según el fabricante las fotos se quedan en tu ordenador, el instalador de macOS para Intel está firmado y notarizado por Apple, y según la política de privacidad los informes de fallos pueden incluir no
+- ¿Qué diferencia hay entre Tonfotos gratis y de pago?
+- Según el desarrollador, la licencia gratuita reconoce hasta 12 personas y no permite desactivar las actualizaciones automáticas ni las estadísticas anónimas; el resto de funciones es igual. Personal (59 USD) quita el límite para un usuario o dispositivo, y Family (159 USD) cubre hasta cinco.
+- ¿Cómo funciona la clave de licencia de Tonfotos?
+- Tras la compra recibes por correo un número de serie y lo introduces en la app; sirve en Windows, macOS y Linux. Al desinstalar se libera la activación, pero la frecuencia de traspasos es limitada. La licencia gratuita no necesita clave. Compra solo en tonfotos.com: las copias pirateadas o por torre
+- ¿Tonfotos está en español?
+- Sí. La app 1.17.3 para macOS ofrece español como idioma de la interfaz, además de inglés, alemán, francés, italiano, neerlandés, ruso, japonés y chino.
+- ¿Dónde leer experiencias con Tonfotos?
+- PromptQuorum no ha probado Tonfotos. El desarrollador mantiene un [foro de la comunidad](https://community.tonfotos.com/) público donde los usuarios informan de problemas y piden funciones, y el desarrollador responde.
+- Tonfotos ofrece reconocimiento facial, eliminación de duplicados y árbol genealógico para grandes archivos de fotos, con una versión gratuita y licencias perpetuas, y su fabricante dice que el reconocimiento se ejecuta en local. La app se actualizó a la 1.17.3 el 9 de diciembre de 2026. En contra: e
+- [Página de inicio de Tonfotos](https://tonfotos.com/) — funciones, licencias y precios.
+- [Página de compra de Tonfotos](https://tonfotos.com/buy/) — licencias de pago y condiciones de la versión gratuita.
+- [FAQ de Tonfotos](https://tonfotos.com/docs/faq/) — declaraciones sobre procesamiento local y red.
+- [Página de descarga de Tonfotos](https://tonfotos.com/download.html) — instaladores, plataformas y plugin CUDA.
+- [Política de privacidad de Tonfotos](https://tonfotos.com/legal/privacy-policy/) — datos recogidos, informes de fallos y responsable, publicada el 11 de septiembre de 2024.
+- [Documentación de la biblioteca](https://tonfotos.com/docs/library/setup/) — discos, archivos de datos y ubicaciones desconectadas.
+- [Documentación de duplicados](https://tonfotos.com/docs/duplicates/) — qué se considera duplicado.
+- [Documentación de importación desde el móvil](https://tonfotos.com/docs/library/import-from-smartphone/) — TonfotosSync e importación por USB.
+- [Formatos compatibles](https://tonfotos.com/docs/reference/supported-formats/) — formatos de imagen y vídeo.
+- [Anuncio de la versión 1.17.3](https://community.tonfotos.com/d/1282) — foro del desarrollador, 9 de diciembre de 2026.
+- [Límite de la versión gratuita](https://community.tonfotos.com/d/1026) — respuesta del desarrollador, marzo de 2026.
+- [Traspaso de licencia](https://community.tonfotos.com/d/1013) — respuesta del desarrollador, marzo de 2026.
+- [Mejora de licencia](https://community.tonfotos.com/d/872) — respuesta del desarrollador, junio de 2026.
+- [Renovación del token de licencia](https://community.tonfotos.com/d/467) — respuesta del desarrollador, septiembre de 2024.
+- [Instalador de macOS para Intel](https://cdn.tonfotos.com/distribution/tonfotos/release/latest/darwin/x64/tonfotos.dmg) — versión 1.17.3 leída en el paquete de la app, archivo del 9 de diciembre de 2026.
+- Tonfotos est un gestionnaire d’archives photo et vidéo à code fermé pour Windows, macOS et Linux dont la reconnaissance faciale, selon son éditeur, s’exécute sur votre propre ordinateur. Il propose une version gratuite et des licences payantes perpétuelles. Ce test s’appuie sur le site, la documenta
+- tonfotos gratuit ou payant
+- Coût : une licence gratuite sans limite de durée, plafonnée à 12 personnes identifiées, et deux licences payantes perpétuelles (Personal 59 $US, Family 159 $US).
+- Maintenance : le développeur a annoncé la version 1.17.3 le 9 décembre 2026 ; la page de téléchargement affiche toujours un numéro de version provisoire.
+- Ce test s’appuie sur le site, la documentation, la politique de confidentialité et le forum du développeur de Tonfotos ainsi que sur les installateurs. PromptQuorum n’a pas utilisé Tonfotos sur une vraie photothèque ; la précision de la reconnaissance et la vitesse ne sont donc pas évaluées.
+- **Tonfotos est un gestionnaire d’archives photo et vidéo pour Windows, macOS et Linux qui organise de grandes collections familiales, supprime les doublons, reconnaît les visages et construit des arbres généalogiques.** Le site indique que vos fichiers restent sous votre contrôle, sans stockage clou
+- 0 $US, sans limite de durée, jusqu’à 12 personnes identifiées ; statistiques anonymes et mises à jour automatiques non désactivables
+- Version testée : 1.17.3 (installateurs macOS Intel, Windows et Linux du 9 décembre 2026 ; la version Apple silicon était encore la 1.17.2, du 12 novembre 2026). La page de téléchargement affiche le marqueur "Version 0.0.0". Les prix sont en dollars américains sur la page d’accueil et la page d’achat
+- **Doublons.** La recherche de doublons ne repère que les copies exactes d’un fichier ; une version retouchée, convertie ou réétiquetée n’est pas détectée, d’où le conseil de la documentation de supprimer les doublons avant de modifier les métadonnées.
+- **Stockage et disques.** Tonfotos indexe les photos là où elles se trouvent, y compris sur des disques externes, des partages réseau et des dossiers synchronisés dans le cloud ; il ne fait pas de sauvegardes. Les données de visage sont enregistrées dans de petits fichiers .tonfotos.ini à côté des ph
+- **Langues de l’interface.** L’application macOS 1.17.3 propose l’anglais, l’allemand, le français, l’espagnol, l’italien, le néerlandais, le russe, le japonais et le chinois.
+- L’activation passe aussi par le serveur du développeur : la politique de confidentialité cite l’adresse IP et les heures d’activation de chaque numéro de série, et le développeur écrivait en 2024 sur le forum que le jeton de licence est renouvelé une fois par semaine. PromptQuorum a vérifié l’instal
+- **Historique des versions.** Les annonces de versions paraissent sur le forum du développeur, mais PromptQuorum n’a pas trouvé de page unique des modifications, et la page de téléchargement affiche "Version 0.0.0".
+- **Détails de licence.** Le forum confirme qu’un passage de Personal à Family existe (Aide > À propos), mais son prix et le nombre de transferts autorisés ne sont pas publiés.
+- **Usage hors ligne.** La durée pendant laquelle une licence payante fonctionne sans internet n’est pas indiquée.
+- L’annuaire compte trois outils présentés qui gèrent ou notent une photothèque locale ; aucun n’est un remplaçant direct.
+- PromptQuorum ne connaît aucun audit de sécurité indépendant. Ce que montrent les sources : selon l’éditeur, les photos restent sur votre ordinateur, l’installateur macOS Intel est signé et notarié par Apple, et la politique de confidentialité indique que les rapports de plantage peuvent contenir des
+- Quelle différence entre Tonfotos gratuit et payant ?
+- Selon le développeur, la licence gratuite reconnaît jusqu’à 12 personnes et ne permet pas de désactiver les mises à jour automatiques ni les statistiques anonymes ; les autres fonctions sont identiques. Personal (59 $US) lève la limite pour un utilisateur ou un appareil, Family (159 $US) en couvre j
+- Comment fonctionne la clé de licence Tonfotos ?
+- Après l’achat, vous recevez par e-mail un numéro de série à saisir dans l’application ; il vaut pour Windows, macOS et Linux. La désinstallation libère l’activation, mais la fréquence des transferts est limitée. La licence gratuite ne demande aucune clé. Achetez uniquement sur tonfotos.com : les cop
+- Tonfotos existe-t-il en français ?
+- Oui. L’application macOS 1.17.3 propose le français comme langue d’interface, ainsi que l’anglais, l’allemand, l’espagnol, l’italien, le néerlandais, le russe, le japonais et le chinois.
+- Où lire des avis et retours sur Tonfotos ?
+- PromptQuorum n’a pas testé Tonfotos. Le développeur tient un [forum communautaire](https://community.tonfotos.com/) public où les utilisateurs signalent des problèmes et demandent des fonctions, et où il répond.
+- Tonfotos propose reconnaissance faciale, suppression des doublons et arbre généalogique pour de grandes archives de photos, avec une version gratuite et des licences perpétuelles, et son éditeur affirme que la reconnaissance s’exécute en local. L’application est passée à la version 1.17.3 le 9 décem
+- [Page d’accueil de Tonfotos](https://tonfotos.com/) — fonctions, licences et prix.
+- [Page d’achat de Tonfotos](https://tonfotos.com/buy/) — licences payantes et conditions de la version gratuite.
+- [FAQ de Tonfotos](https://tonfotos.com/docs/faq/) — déclarations sur le traitement local et le réseau.
+- [Page de téléchargement de Tonfotos](https://tonfotos.com/download.html) — installateurs, plateformes et plugin CUDA.
+- [Documentation de la photothèque](https://tonfotos.com/docs/library/setup/) — disques, fichiers de données et emplacements déconnectés.
+- [Documentation des doublons](https://tonfotos.com/docs/duplicates/) — ce qui compte comme doublon.
+- [Documentation de l’import depuis le téléphone](https://tonfotos.com/docs/library/import-from-smartphone/) — TonfotosSync et import USB.
+- [Formats pris en charge](https://tonfotos.com/docs/reference/supported-formats/) — formats d’image et de vidéo.
+- [Annonce de la version 1.17.3](https://community.tonfotos.com/d/1282) — forum du développeur, 9 décembre 2026.
+- [Limite de la version gratuite](https://community.tonfotos.com/d/1026) — réponse du développeur, mars 2026.
+- [Transfert de licence](https://community.tonfotos.com/d/1013) — réponse du développeur, mars 2026.
+- [Changement de licence](https://community.tonfotos.com/d/872) — réponse du développeur, juin 2026.
+- [Renouvellement du jeton de licence](https://community.tonfotos.com/d/467) — réponse du développeur, septembre 2024.
+- [Installateur macOS Intel](https://cdn.tonfotos.com/distribution/tonfotos/release/latest/darwin/x64/tonfotos.dmg) — version 1.17.3 lue dans le paquet de l’application, fichier daté du 9 décembre 2026.
+- Tonfotosは、Windows・macOS・Linux向けのクローズドソースの写真・動画アーカイブ管理ソフトです。顔認識は、開発元によれば自分のコンピューター上で動作します。無料版と買い切り型の有料ライセンスがあります。このレビューは、Tonfotosの公式サイト、ドキュメント、プライバシーポリシー、開発者フォーラムとインストーラー本体に基づいています。対象バージョンは1.17.3で、アプリの最終更新日は2026年12月9日です。
+- 費用：期間無制限でタグ付けは12人までの無料ライセンスと、買い切り型の有料ライセンス2種類（Personal 59米ドル、Family 159米ドル）があります。
+- 保守：開発者は2026年12月9日にバージョン1.17.3を告知しました。ダウンロードページには今も仮のバージョン番号が表示されています。
+- このレビューは、Tonfotosの公式サイト、ドキュメント、プライバシーポリシー、開発者フォーラム、インストーラーに基づいています。PromptQuorumは実際の写真ライブラリでTonfotosを使っていないため、認識精度と速度は評価していません。
+- **Tonfotosは、Windows・macOS・Linux向けの写真・動画アーカイブ管理ソフトで、大量の家族写真の整理、重複削除、顔認識、家系図の作成ができます。** 公式サイトによれば、ファイルは自分の管理下にあり、クラウドストレージは必須ではありません。対象バージョンは2026年12月9日公開の1.17.3です。
+- 0米ドル、期間無制限、タグ付けは12人まで。匿名の利用統計と自動更新は無効にできない
+- 対象バージョン：1.17.3（macOS Intel版・Windows版・Linux版インストーラーは2026年12月9日付。Apple silicon版は2026年11月12日付の1.17.2のままでした）。ダウンロードページは仮の表示「Version 0.0.0」です。価格はトップページと購入ページに米ドルで記載されており、チェックアウトの通貨はPromptQuorumでは確認していません。Windowsでは、GPUによる顔検出にCUDA対応のグラフィックスカードと別のプラグインインストーラー（TonfotosCudaPlugin.msi）が必要です。
+- **重複。** 重複検索が対象とするのはファイルの完全な複製だけです。編集、変換、タグの付け直しをしたものは検出されないため、ドキュメントはメタデータを編集する前に重複を削除するよう勧めています。
+- **保存場所とドライブ。** Tonfotosは、外付けドライブ、ネットワーク共有、クラウド同期フォルダーを含め、写真を元の場所のまま索引化します。バックアップは作成しません。顔のデータは写真と同じ場所の小さな.tonfotos.iniファイルに、アルバムは内部データベースにのみ保存されます。
+- **表示言語。** macOS版1.17.3では、英語、ドイツ語、フランス語、スペイン語、イタリア語、オランダ語、ロシア語、日本語、中国語を選べます。
+- ライセンス認証も開発者のサーバーを経由します。プライバシーポリシーにはシリアル番号ごとのIPアドレスと認証日時が挙げられており、開発者は2024年にフォーラムで、ライセンストークンは週に一度更新されると書いています。PromptQuorumがmacOS Intel版インストーラーを確認したところ、Andrey Isaev氏のApple Developer IDで署名され、Appleの公証を受けていました。これは配布元の確認であり、セキュリティ監査ではありません。
+- **更新履歴。** 新バージョンの告知は開発者フォーラムにありますが、PromptQuorumはまとまった変更履歴ページを見つけられず、ダウンロードページは「Version 0.0.0」のままです。
+- **ライセンスの詳細。** フォーラムではPersonalからFamilyへのアップグレード（ヘルプ > バージョン情報）があると確認できますが、価格と移行できる回数は公開されていません。
+- **オフライン利用。** 有料ライセンスがインターネットなしでどれだけ使えるかは示されていません。
+- PromptQuorumが把握する限り、独立したセキュリティ監査はありません。情報源から分かるのは、開発元は写真が自分のコンピューターに残ると述べていること、macOS Intel版インストーラーが署名・公証済みであること、クラッシュレポートにタグ付けした名前やファイル名が含まれる場合があることです。開発者はアルメニアで登録されています。tonfotos.comからのみ入手し、写真のバックアップを取ってください。
+- Tonfotosの無料版と有料版の違いは何ですか？
+- 開発者によれば、無料ライセンスは12人まで認識でき、自動更新と匿名統計を無効にできません。その他の機能は同じです。Personal（59米ドル）は1ユーザーまたは1台で上限がなくなり、Family（159米ドル）は最大5まで対象です。
+- Tonfotosのライセンスキーはどう使いますか？
+- 購入後にメールで届くシリアル番号をアプリに入力します。Windows、macOS、Linuxで共通です。アンインストールすると認証が解除されて移せますが、移行の頻度には制限があります。無料ライセンスにキーは不要です。購入はtonfotos.comから行ってください。クラック版やトレント配布版にはマルウェアが含まれるおそれがあります。
+- はい。macOS版1.17.3では表示言語に日本語を選べます。ほかに英語、ドイツ語、フランス語、スペイン語、イタリア語、オランダ語、ロシア語、中国語があります。
+- PromptQuorumはTonfotosをテストしていません。開発者が公開の[コミュニティフォーラム](https://community.tonfotos.com/)を運営しており、利用者が不具合の報告や要望を書き込み、開発者が返信しています。
+- Tonfotosは、大量の写真アーカイブ向けに顔認識、重複削除、家系図を備え、無料版と買い切りライセンスがあり、開発元は認識がローカルで動作するとしています。アプリは2026年12月9日に1.17.3へ更新されました。一方で、クローズドソースで、無料ライセンスのタグ付けは12人まで、更新とライセンス確認のために開発者のサーバーに接続し、クラッシュレポートにはタグ付けした名前が含まれることがあり、システム要件は公開されていません。サブスクリプションなしで家族写真をローカルに整理し、まず無料版から始めたい人に向いています。オープンソースや監査済みのデータ経路が必要な人は、ほかを探してください。
+- [Tonfotos公式トップページ](https://tonfotos.com/) — 機能、ライセンス、価格。
+- [Tonfotos購入ページ](https://tonfotos.com/buy/) — 有料ライセンスと無料版の条件。
+- [Tonfotos FAQ](https://tonfotos.com/docs/faq/) — ローカル処理と通信に関する説明。
+- [Tonfotosダウンロードページ](https://tonfotos.com/download.html) — インストーラー、対応OS、CUDAプラグイン。
+- [Tonfotosプライバシーポリシー](https://tonfotos.com/legal/privacy-policy/) — 収集データ、クラッシュレポート、管理者。2024年9月11日公開。
+- [ライブラリ設定のドキュメント](https://tonfotos.com/docs/library/setup/) — ドライブ、データファイル、オフラインの保存場所。
+- [重複のドキュメント](https://tonfotos.com/docs/duplicates/) — 重複とみなす条件。
+- [スマートフォン取り込みのドキュメント](https://tonfotos.com/docs/library/import-from-smartphone/) — TonfotosSyncとUSB取り込み。
+- [対応形式](https://tonfotos.com/docs/reference/supported-formats/) — 画像と動画の形式。
+- [バージョン1.17.3の告知](https://community.tonfotos.com/d/1282) — 開発者フォーラム、2026年12月9日。
+- [無料版の上限](https://community.tonfotos.com/d/1026) — 開発者の回答、2026年3月。
+- [ライセンスの移行](https://community.tonfotos.com/d/1013) — 開発者の回答、2026年3月。
+- [ライセンスのアップグレード](https://community.tonfotos.com/d/872) — 開発者の回答、2026年6月。
+- [ライセンストークンの更新](https://community.tonfotos.com/d/467) — 開発者の回答、2024年9月。
+- [macOS Intel版インストーラー](https://cdn.tonfotos.com/distribution/tonfotos/release/latest/darwin/x64/tonfotos.dmg) — アプリ本体からバージョン1.17.3を読み取り。ファイルの日付は2026年12月9日。
+- O Tonfotos é um gerenciador de arquivo de fotos e vídeos de código fechado para Windows, macOS e Linux cujo reconhecimento facial, segundo o fabricante, roda no seu próprio computador. Ele tem uma versão gratuita e licenças pagas perpétuas. Esta análise se baseia no site, na documentação, na polític
+- Custo: uma licença gratuita sem limite de tempo, limitada a 12 pessoas marcadas, e duas licenças pagas perpétuas (Personal US$ 59, Family US$ 159).
+- Manutenção: o desenvolvedor anunciou a versão 1.17.3 em 9 de dezembro de 2026; a página de download ainda mostra um número de versão provisório.
+- Esta análise se baseia no site, na documentação, na política de privacidade e no fórum do desenvolvedor do Tonfotos, além dos instaladores. A PromptQuorum não usou o Tonfotos em uma biblioteca de fotos real, por isso a precisão do reconhecimento e a velocidade não são avaliadas.
+- **O Tonfotos é um gerenciador de arquivo de fotos e vídeos para Windows, macOS e Linux que organiza grandes coleções familiares, remove duplicatas, reconhece rostos e cria árvores genealógicas.** O site diz que seus arquivos continuam sob seu controle, sem armazenamento em nuvem obrigatório. A versã
+- US$ 0, sem limite de tempo, até 12 pessoas marcadas; estatísticas anônimas e atualizações automáticas não podem ser desativadas
+- Versão analisada: 1.17.3 (instaladores de macOS Intel, Windows e Linux de 9 de dezembro de 2026; a versão para Apple silicon ainda era a 1.17.2, de 12 de novembro de 2026). A página de download mostra o marcador "Version 0.0.0". Os preços aparecem em dólares americanos na página inicial e na de comp
+- **Duplicatas.** A busca de duplicatas encontra apenas cópias exatas de um arquivo; uma versão editada, convertida ou remarcada não é detectada, por isso a documentação recomenda remover duplicatas antes de editar metadados.
+- **Armazenamento e discos.** O Tonfotos indexa as fotos onde elas estão, inclusive em discos externos, pastas de rede e pastas sincronizadas na nuvem; ele não faz backup. Os dados de rostos ficam em pequenos arquivos .tonfotos.ini ao lado das fotos, e os álbuns só no banco de dados interno.
+- **Idiomas da interface.** O app 1.17.3 para macOS oferece inglês, alemão, francês, espanhol, italiano, holandês, russo, japonês e chinês.
+- A ativação também passa pelo servidor do desenvolvedor: a política de privacidade cita o endereço IP e os horários de ativação de cada número de série, e em 2024 o desenvolvedor escreveu no fórum que o token de licença é renovado uma vez por semana. A PromptQuorum verificou o instalador do macOS par
+- **Histórico de versões.** Os anúncios de versões aparecem no fórum do desenvolvedor, mas a PromptQuorum não encontrou uma página única de mudanças, e a página de download mostra "Version 0.0.0".
+- **Detalhes da licença.** O fórum confirma que existe upgrade de Personal para Family (Ajuda > Sobre), mas o preço e o número de transferências permitidas não são publicados.
+- **Uso offline.** Não se informa por quanto tempo uma licença paga funciona sem internet.
+- A PromptQuorum não conhece nenhuma auditoria de segurança independente. O que as fontes mostram: segundo o fabricante, as fotos ficam no seu computador, o instalador do macOS para Intel é assinado e autenticado pela Apple, e a política de privacidade diz que relatórios de falhas podem incluir nomes 
+- Qual a diferença entre o Tonfotos grátis e o pago?
+- Segundo o desenvolvedor, a licença gratuita reconhece até 12 pessoas e não permite desativar as atualizações automáticas nem as estatísticas anônimas; os demais recursos são iguais. A Personal (US$ 59) remove o limite para um usuário ou dispositivo, e a Family (US$ 159) cobre até cinco.
+- Como funciona a chave de licença do Tonfotos?
+- Depois da compra, você recebe por e-mail um número de série e o insere no app; vale para Windows, macOS e Linux. Desinstalar libera a ativação para transferi-la, mas a frequência de transferências é limitada. A licença gratuita não precisa de chave. Compre somente em tonfotos.com: cópias crackeadas 
+- O Tonfotos tem interface em português?
+- Não na versão 1.17.3 para macOS: os idiomas são inglês, alemão, francês, espanhol, italiano, holandês, russo, japonês e chinês.
+- Onde ler experiências com o Tonfotos?
+- A PromptQuorum não testou o Tonfotos. O desenvolvedor mantém um [fórum da comunidade](https://community.tonfotos.com/) público em que usuários relatam problemas e pedem recursos, e o desenvolvedor responde.
+- O Tonfotos oferece reconhecimento facial, remoção de duplicatas e árvore genealógica para grandes arquivos de fotos, com versão gratuita e licenças perpétuas, e o fabricante diz que o reconhecimento roda localmente. O app foi atualizado para a 1.17.3 em 9 de dezembro de 2026. Em contrapartida, é de 
+- [Página inicial do Tonfotos](https://tonfotos.com/) — recursos, licenças e preços.
+- [Página de compra do Tonfotos](https://tonfotos.com/buy/) — licenças pagas e condições da versão gratuita.
+- [FAQ do Tonfotos](https://tonfotos.com/docs/faq/) — declarações sobre processamento local e rede.
+- [Página de download do Tonfotos](https://tonfotos.com/download.html) — instaladores, plataformas e plugin CUDA.
+- [Política de privacidade do Tonfotos](https://tonfotos.com/legal/privacy-policy/) — dados coletados, relatórios de falhas e controlador, publicada em 11 de setembro de 2024.
+- [Documentação da biblioteca](https://tonfotos.com/docs/library/setup/) — discos, arquivos de dados e locais desconectados.
+- [Documentação de duplicatas](https://tonfotos.com/docs/duplicates/) — o que conta como duplicata.
+- [Documentação de importação do celular](https://tonfotos.com/docs/library/import-from-smartphone/) — TonfotosSync e importação por USB.
+- [Formatos compatíveis](https://tonfotos.com/docs/reference/supported-formats/) — formatos de imagem e vídeo.
+- [Anúncio da versão 1.17.3](https://community.tonfotos.com/d/1282) — fórum do desenvolvedor, 9 de dezembro de 2026.
+- [Limite da versão gratuita](https://community.tonfotos.com/d/1026) — resposta do desenvolvedor, março de 2026.
+- [Transferência de licença](https://community.tonfotos.com/d/1013) — resposta do desenvolvedor, março de 2026.
+- [Upgrade de licença](https://community.tonfotos.com/d/872) — resposta do desenvolvedor, junho de 2026.
+- [Renovação do token de licença](https://community.tonfotos.com/d/467) — resposta do desenvolvedor, setembro de 2024.
+- [Instalador do macOS para Intel](https://cdn.tonfotos.com/distribution/tonfotos/release/latest/darwin/x64/tonfotos.dmg) — versão 1.17.3 lida no pacote do app, arquivo de 9 de dezembro de 2026.
+- Tonfotos برنامج مغلق المصدر لإدارة أرشيف الصور والفيديو على Windows وmacOS وLinux، ويعمل التعرف على الوجوه فيه على حاسوبك الخاص بحسب الشركة المطوّرة. يتوفر بنسخة مجانية وتراخيص مدفوعة دائمة. تستند هذه المراجعة إلى موقع Tonfotos ووثائقه وسياسة الخصوصية ومنتدى المطوّر، إضافةً إلى ملفات التثبيت نفسها. 
+- الفرق بين Tonfotos المجاني والمدفوع
+- التكلفة: ترخيص مجاني بلا حد زمني يقتصر على وسم 12 شخصًا، وترخيصان مدفوعان دائمان (Personal بـ59 دولارًا أمريكيًا وFamily بـ159 دولارًا أمريكيًا).
+- الصيانة: أعلن المطوّر الإصدار 1.17.3 في 9 ديسمبر 2026، بينما ما تزال صفحة التنزيل تعرض رقم إصدار مؤقتًا.
+- تستند هذه المراجعة إلى موقع Tonfotos ووثائقه وسياسة الخصوصية ومنتدى المطوّر وملفات التثبيت. لم تستخدم PromptQuorum البرنامج على مكتبة صور حقيقية، لذا لا تقيّم دقة التعرف ولا السرعة.
+- **Tonfotos برنامج لإدارة أرشيف الصور والفيديو على Windows وmacOS وLinux، ينظّم مجموعات العائلة الكبيرة ويزيل المكررات ويتعرف على الوجوه ويبني أشجار العائلة.** يقول الموقع إن ملفاتك تبقى تحت سيطرتك دون تخزين سحابي إلزامي. الإصدار الذي راجعناه هو 1.17.3 الصادر في 9 ديسمبر 2026.
+- 0 دولار، بلا حد زمني، حتى 12 شخصًا موسومًا؛ لا يمكن إيقاف الإحصاءات المجهولة ولا التحديثات التلقائية
+- الإصدار الذي راجعناه: 1.17.3 (ملفات تثبيت macOS Intel وWindows وLinux بتاريخ 9 ديسمبر 2026؛ أما نسخة Apple silicon فكانت ما تزال 1.17.2 بتاريخ 12 نوفمبر 2026). تعرض صفحة التنزيل القيمة المؤقتة "Version 0.0.0". الأسعار مذكورة بالدولار الأمريكي في الصفحة الرئيسية وصفحة الشراء، ولم تتحقق PromptQuorum م
+- **المكررات.** لا يعثر البحث عن المكررات إلا على النسخ المطابقة تمامًا للملف؛ فالنسخة المعدّلة أو المحوّلة أو المعاد وسمها لا تُكتشف، ولذلك تنصح الوثائق بحذف المكررات قبل تعديل البيانات الوصفية.
+- **التخزين والأقراص.** يفهرس Tonfotos الصور في أماكنها، بما فيها الأقراص الخارجية ومجلدات الشبكة والمجلدات المتزامنة مع السحابة، ولا ينشئ نسخًا احتياطية. تُحفظ بيانات الوجوه في ملفات .tonfotos.ini صغيرة بجانب الصور، أما الألبومات فلا تُحفظ إلا في قاعدة البيانات الداخلية.
+- **لغات الواجهة.** يوفّر تطبيق macOS بالإصدار 1.17.3 الإنجليزية والألمانية والفرنسية والإسبانية والإيطالية والهولندية والروسية واليابانية والصينية.
+- ويمر التفعيل أيضًا عبر خادم المطوّر: تذكر سياسة الخصوصية عنوان IP وأوقات التفعيل لكل رقم تسلسلي، وكتب المطوّر في المنتدى عام 2024 أن رمز الترخيص يُجدَّد مرة أسبوعيًا. فحصت PromptQuorum ملف تثبيت macOS لمعالجات Intel: وهو موقّع بمعرّف مطوّر Apple باسم Andrey Isaev وموثّق من Apple، وهذا يؤكد مصدره لكن
+- **سجل الإصدارات.** تُنشر إعلانات الإصدارات في منتدى المطوّر، لكن PromptQuorum لم تجد صفحة موحّدة لسجل التغييرات، وتعرض صفحة التنزيل "Version 0.0.0".
+- **تفاصيل الترخيص.** يؤكد المنتدى وجود ترقية من Personal إلى Family (مساعدة > حول)، لكن سعرها وعدد مرات نقل الترخيص المسموح بها غير منشورين.
+- **العمل دون اتصال.** لا يُذكر كم يستمر الترخيص المدفوع في العمل دون إنترنت.
+- لا تعلم PromptQuorum بأي تدقيق أمني مستقل. ما تُظهره المصادر: يقول المطوّر إن الصور تبقى على حاسوبك، وملف تثبيت macOS لمعالجات Intel موقّع وموثّق من Apple، وتقول سياسة الخصوصية إن تقارير الأعطال قد تتضمن أسماء الأشخاص الموسومين وأسماء الملفات. المطوّر مسجّل في أرمينيا. نزّل البرنامج من tonfotos.com 
+- ما الفرق بين Tonfotos المجاني والمدفوع؟
+- بحسب المطوّر، يتعرف الترخيص المجاني على ما يصل إلى 12 شخصًا ولا يسمح بإيقاف التحديثات التلقائية أو الإحصاءات المجهولة، وبقية الميزات واحدة. يرفع ترخيص Personal (59 دولارًا) الحد لمستخدم أو جهاز واحد، ويشمل Family (159 دولارًا) حتى خمسة.
+- كيف يعمل مفتاح ترخيص Tonfotos؟
+- بعد الشراء يصلك رقم تسلسلي بالبريد فتُدخله في التطبيق، وهو صالح على Windows وmacOS وLinux. إلغاء التثبيت يحرّر التفعيل لنقله، لكن تكرار النقل محدود. ولا يحتاج الترخيص المجاني إلى مفتاح. اشترِ من tonfotos.com فقط، فالنسخ المقرصنة أو عبر التورنت قد تحمل برمجيات خبيثة.
+- هل يدعم Tonfotos اللغة العربية؟
+- لا في إصدار macOS 1.17.3: اللغات المتاحة هي الإنجليزية والألمانية والفرنسية والإسبانية والإيطالية والهولندية والروسية واليابانية والصينية.
+- أين أقرأ تجارب المستخدمين مع Tonfotos؟
+- لم تختبر PromptQuorum برنامج Tonfotos. يدير المطوّر [منتدى مجتمعيًا](https://community.tonfotos.com/) عامًا يبلّغ فيه المستخدمون عن المشكلات ويطلبون ميزات، ويرد المطوّر.
+- يوفّر Tonfotos التعرف على الوجوه وإزالة المكررات وشجرة العائلة لأرشيفات الصور الكبيرة، مع نسخة مجانية وتراخيص دائمة، ويقول مطوّره إن التعرف يعمل محليًا. وقد حُدّث التطبيق إلى الإصدار 1.17.3 في 9 ديسمبر 2026. في المقابل، هو مغلق المصدر، ويتوقف الترخيص المجاني عند 12 شخصًا موسومًا، ويتصل التطبيق بخادم
+- [الصفحة الرئيسية لـ Tonfotos](https://tonfotos.com/) — الميزات والتراخيص والأسعار.
+- [صفحة الشراء](https://tonfotos.com/buy/) — التراخيص المدفوعة وشروط النسخة المجانية.
+- [الأسئلة الشائعة](https://tonfotos.com/docs/faq/) — تصريحات المعالجة المحلية والشبكة.
+- [صفحة التنزيل](https://tonfotos.com/download.html) — ملفات التثبيت والأنظمة وإضافة CUDA.
+- [سياسة الخصوصية](https://tonfotos.com/legal/privacy-policy/) — البيانات المجمّعة وتقارير الأعطال والمسؤول عنها، منشورة في 11 سبتمبر 2024.
+- [وثائق إعداد المكتبة](https://tonfotos.com/docs/library/setup/) — الأقراص وملفات البيانات والمواقع المفصولة.
+- [وثائق المكررات](https://tonfotos.com/docs/duplicates/) — ما يُعدّ مكررًا.
+- [وثائق الاستيراد من الهاتف](https://tonfotos.com/docs/library/import-from-smartphone/) — TonfotosSync والاستيراد عبر USB.
+- [الصيغ المدعومة](https://tonfotos.com/docs/reference/supported-formats/) — صيغ الصور والفيديو.
+- [إعلان الإصدار 1.17.3](https://community.tonfotos.com/d/1282) — منتدى المطوّر، 9 ديسمبر 2026.
+- [حد النسخة المجانية](https://community.tonfotos.com/d/1026) — رد المطوّر، مارس 2026.
+- [نقل الترخيص](https://community.tonfotos.com/d/1013) — رد المطوّر، مارس 2026.
+- [ترقية الترخيص](https://community.tonfotos.com/d/872) — رد المطوّر، يونيو 2026.
+- [تجديد رمز الترخيص](https://community.tonfotos.com/d/467) — رد المطوّر، سبتمبر 2024.
+- [ملف تثبيت macOS لمعالجات Intel](https://cdn.tonfotos.com/distribution/tonfotos/release/latest/darwin/x64/tonfotos.dmg) — قُرئ الإصدار 1.17.3 من حزمة التطبيق، والملف بتاريخ 9 ديسمبر 2026.
+- Tonfotos 是一款适用于 Windows、macOS 和 Linux 的闭源照片与视频归档管理软件，据开发者称，其人脸识别在你自己的电脑上运行。它提供免费版和一次性购买的永久付费授权。本评测依据 Tonfotos 官网、文档、隐私政策、开发者论坛以及安装程序本身。评测版本为 1.17.3；应用最近一次更新日期为 2026 年 12 月 9 日。
+- 费用：免费授权无时间限制，但最多标注 12 人；另有两种永久付费授权（Personal 59 美元，Family 159 美元）。
+- 维护：开发者于 2026 年 12 月 9 日发布了 1.17.3 版本公告；下载页面本身仍显示占位版本号。
+- 本评测依据 Tonfotos 官网、文档、隐私政策、开发者论坛和安装程序。PromptQuorum 没有在真实照片库上使用过 Tonfotos，因此不评价识别准确度和速度。
+- **Tonfotos 是一款适用于 Windows、macOS 和 Linux 的照片与视频归档管理软件，可整理大型家庭影像集、清理重复项、识别人脸并制作家谱。** 官网称你的文件由你自己掌控，不强制使用云存储。评测版本为 2026 年 12 月 9 日发布的 1.17.3。
+- 0 美元，无时间限制，最多标注 12 人；匿名统计和自动更新无法关闭
+- 评测版本：1.17.3（macOS Intel、Windows 和 Linux 安装程序日期为 2026 年 12 月 9 日；Apple silicon 版本当时仍是 1.17.2，日期为 2026 年 11 月 12 日）。下载页面显示占位内容“Version 0.0.0”。价格以美元标在首页和购买页面上；PromptQuorum 未核实结账时显示何种货币。在 Windows 上，用 GPU 检测人脸需要支持 CUDA 的显卡和单独的插件安装程序（TonfotosCudaPlugin.msi）。
+- **重复项。** 重复项搜索只匹配完全相同的文件副本；编辑过、转换过或重新加标签的版本不会被识别，因此文档建议在编辑元数据之前先删除重复项。
+- **存储与磁盘。** Tonfotos 在照片原位置建立索引，包括外置硬盘、网络共享和云同步文件夹；它不做备份。人脸数据保存在照片旁边的小型 .tonfotos.ini 文件中，而相册只保存在内部数据库里。
+- **界面语言。** 1.17.3 版 macOS 应用提供英语、德语、法语、西班牙语、意大利语、荷兰语、俄语、日语和中文。
+- 授权激活同样经过开发者的服务器：隐私政策列出了每个序列号的 IP 地址和激活时间；开发者 2024 年在论坛写道，授权令牌每周刷新一次。PromptQuorum 检查过 macOS Intel 安装程序：它使用 Andrey Isaev 的 Apple 开发者 ID 签名并通过了 Apple 公证，这能确认来源，但不等于安全审计。
+- **版本历史。** 新版本公告发布在开发者论坛上，但 PromptQuorum 没有找到统一的更新日志页面，下载页面显示“Version 0.0.0”。
+- **授权细节。** 论坛确认可以从 Personal 升级到 Family（帮助 > 关于），但升级价格和允许的授权转移次数未公布。
+- **离线使用。** 付费授权在没有网络时能用多久，资料未说明。
+- PromptQuorum 不知道有任何独立的安全审计。资料显示：开发者称照片留在你的电脑上，macOS Intel 安装程序已签名并通过 Apple 公证，隐私政策称崩溃报告可能包含已标注的人名和文件名。开发者在亚美尼亚注册。请只从 tonfotos.com 下载，并备份好照片。
+- 开发者称，免费授权最多识别 12 人，且不能关闭自动更新和匿名统计；其他功能相同。Personal（59 美元）为一个用户或设备取消人数限制，Family（159 美元）最多覆盖五个。
+- 购买后会通过邮件收到序列号，在应用中输入即可，Windows、macOS 和 Linux 通用。卸载会释放激活以便转移，但转移频率有限制。免费授权不需要密钥。请只通过 tonfotos.com 购买：破解版或种子下载的版本可能带有恶意软件。
+- 支持。1.17.3 版 macOS 应用提供中文界面，另有英语、德语、法语、西班牙语、意大利语、荷兰语、俄语和日语。
+- PromptQuorum 没有测试过 Tonfotos。开发者运营着公开的[社区论坛](https://community.tonfotos.com/)，用户在那里反馈问题、提出功能请求，开发者会回复。
+- Tonfotos 为大型照片档案提供人脸识别、去重和家谱功能，有免费版和永久授权，开发者称识别在本地运行。应用于 2026 年 12 月 9 日更新到 1.17.3。不足之处是：闭源，免费授权最多标注 12 人，应用会连接开发者服务器检查更新和授权，崩溃报告可能包含已标注的人名，且未公布系统要求。它适合想要本地家庭照片档案、不想订阅、并打算先用免费授权的人；需要开源或经过审计的数据流向的人应另寻选择。
+- [Tonfotos 首页](https://tonfotos.com/) — 功能、授权和价格。
+- [Tonfotos 购买页面](https://tonfotos.com/buy/) — 付费授权和免费版条件。
+- [Tonfotos 常见问题](https://tonfotos.com/docs/faq/) — 关于本地处理和网络的说明。
+- [Tonfotos 下载页面](https://tonfotos.com/download.html) — 安装程序、平台和 CUDA 插件。
+- [Tonfotos 隐私政策](https://tonfotos.com/legal/privacy-policy/) — 收集的数据、崩溃报告和数据控制者，2024 年 9 月 11 日发布。
+- [照片库设置文档](https://tonfotos.com/docs/library/setup/) — 磁盘、数据文件和离线位置。
+- [重复项文档](https://tonfotos.com/docs/duplicates/) — 什么算重复项。
+- [手机导入文档](https://tonfotos.com/docs/library/import-from-smartphone/) — TonfotosSync 和 USB 导入。
+- [支持的格式](https://tonfotos.com/docs/reference/supported-formats/) — 图片和视频格式。
+- [1.17.3 版本公告](https://community.tonfotos.com/d/1282) — 开发者论坛，2026 年 12 月 9 日。
+- [免费版人数上限](https://community.tonfotos.com/d/1026) — 开发者回复，2026 年 3 月。
+- [授权转移](https://community.tonfotos.com/d/1013) — 开发者回复，2026 年 3 月。
+- [授权升级](https://community.tonfotos.com/d/872) — 开发者回复，2026 年 6 月。
+- [授权令牌刷新](https://community.tonfotos.com/d/467) — 开发者回复，2024 年 9 月。
+- [macOS Intel 安装程序](https://cdn.tonfotos.com/distribution/tonfotos/release/latest/darwin/x64/tonfotos.dmg) — 从应用包中读取版本 1.17.3，文件日期为 2026 年 12 月 9 日。
+- Tonfotos는 Windows, macOS, Linux용 비공개 소스 사진·동영상 아카이브 관리 프로그램으로, 개발사에 따르면 얼굴 인식이 내 컴퓨터에서 실행됩니다. 무료 버전과 일회성 구매 유료 라이선스가 있습니다. 이 리뷰는 Tonfotos 웹사이트, 문서, 개인정보 처리방침, 개발자 포럼과 설치 파일 자체를 바탕으로 합니다. 확인한 버전은 1.17.3이며, 앱의 마지막 업데이트 날짜는 2026년 12월 9일입니다.
+- 비용: 기간 제한이 없고 태그 인원이 12명까지인 무료 라이선스와 영구 유료 라이선스 두 가지(Personal 59달러, Family 159달러, 미국 달러)가 있습니다.
+- 유지 관리: 개발자는 2026년 12월 9일에 버전 1.17.3을 공지했습니다. 다운로드 페이지에는 여전히 임시 버전 번호가 표시됩니다.
+- 이 리뷰는 Tonfotos 웹사이트, 문서, 개인정보 처리방침, 개발자 포럼과 설치 파일을 바탕으로 합니다. PromptQuorum은 실제 사진 라이브러리에서 Tonfotos를 사용해 보지 않았으므로 인식 정확도와 속도는 평가하지 않습니다.
+- **Tonfotos는 Windows, macOS, Linux용 사진·동영상 아카이브 관리 프로그램으로, 대규모 가족 사진 모음을 정리하고 중복을 제거하며 얼굴을 인식하고 가계도를 만들 수 있습니다.** 웹사이트에 따르면 파일은 사용자가 직접 관리하며 클라우드 저장소는 필수가 아닙니다. 확인한 버전은 2026년 12월 9일에 출시된 1.17.3입니다.
+- 0달러, 기간 제한 없음, 태그 인원 12명까지. 익명 통계와 자동 업데이트는 끌 수 없음
+- 확인한 버전: 1.17.3(macOS Intel, Windows, Linux 설치 파일 날짜는 2026년 12월 9일이며, Apple silicon 빌드는 2026년 11월 12일자 1.17.2였습니다). 다운로드 페이지에는 임시 표기인 "Version 0.0.0"이 나옵니다. 가격은 홈페이지와 구매 페이지에 미국 달러로 표시되어 있으며, 결제 화면의 통화는 PromptQuorum이 확인하지 않았습니다. Windows에서 GPU 얼굴 검출을 쓰려면 CUDA를 지원하는 그래픽 카드와 별도의 플러그인 설치 파일(TonfotosCudaP
+- **중복 파일.** 중복 검색은 완전히 동일한 파일 사본만 찾습니다. 편집, 변환하거나 태그를 다시 붙인 버전은 감지되지 않으므로, 문서는 메타데이터를 편집하기 전에 중복을 삭제하라고 권합니다.
+- **저장 위치와 드라이브.** Tonfotos는 외장 드라이브, 네트워크 공유, 클라우드 동기화 폴더를 포함해 사진이 있는 자리에서 색인을 만듭니다. 백업은 하지 않습니다. 얼굴 데이터는 사진 옆의 작은 .tonfotos.ini 파일에, 앨범은 내부 데이터베이스에만 저장됩니다.
+- **인터페이스 언어.** macOS용 1.17.3은 영어, 독일어, 프랑스어, 스페인어, 이탈리아어, 네덜란드어, 러시아어, 일본어, 중국어를 제공합니다.
+- 라이선스 활성화도 개발자의 서버를 거칩니다. 개인정보 처리방침은 일련번호별 IP 주소와 활성화 시각을 명시하며, 개발자는 2024년 포럼에 라이선스 토큰이 일주일에 한 번 갱신된다고 썼습니다. PromptQuorum이 macOS Intel 설치 파일을 확인한 결과 Andrey Isaev의 Apple Developer ID로 서명되고 Apple 공증을 받았습니다. 이는 출처를 확인해 줄 뿐 보안 감사는 아닙니다.
+- **버전 기록.** 새 버전 공지는 개발자 포럼에 올라오지만 PromptQuorum은 통합된 변경 기록 페이지를 찾지 못했고, 다운로드 페이지에는 "Version 0.0.0"이 표시됩니다.
+- **라이선스 세부 사항.** 포럼에서 Personal에서 Family로의 업그레이드(도움말 > 정보)가 확인되지만, 가격과 라이선스 이전 허용 횟수는 공개되어 있지 않습니다.
+- **오프라인 사용.** 유료 라이선스가 인터넷 없이 얼마나 오래 작동하는지는 나와 있지 않습니다.
+- PromptQuorum이 아는 독립적인 보안 감사는 없습니다. 출처에 따르면 개발사는 사진이 내 컴퓨터에 남는다고 밝히고, macOS Intel 설치 파일은 서명과 Apple 공증을 받았으며, 개인정보 처리방침은 충돌 보고서에 태그한 이름과 파일 이름이 포함될 수 있다고 합니다. 개발자는 아르메니아에 등록되어 있습니다. tonfotos.com에서만 내려받고 사진을 백업하십시오.
+- Tonfotos 무료 버전과 유료 버전의 차이는 무엇입니까?
+- 개발자에 따르면 무료 라이선스는 12명까지 인식하며 자동 업데이트와 익명 통계를 끌 수 없고, 나머지 기능은 같습니다. Personal(59달러)은 사용자 1명 또는 기기 1대의 제한을 없애고, Family(159달러)는 최대 5까지 적용됩니다.
+- Tonfotos 라이선스 키는 어떻게 사용합니까?
+- 구매 후 이메일로 받은 일련번호를 앱에 입력하며, Windows, macOS, Linux에서 공통으로 쓸 수 있습니다. 앱을 제거하면 활성화가 해제되어 옮길 수 있지만 이전 빈도에는 제한이 있습니다. 무료 라이선스는 키가 필요 없습니다. tonfotos.com에서만 구매하십시오. 크랙이나 토렌트 버전에는 악성코드가 있을 수 있습니다.
+- macOS용 1.17.3에서는 지원하지 않습니다. 제공 언어는 영어, 독일어, 프랑스어, 스페인어, 이탈리아어, 네덜란드어, 러시아어, 일본어, 중국어입니다.
+- Tonfotos 사용 후기는 어디에서 볼 수 있습니까?
+- PromptQuorum은 Tonfotos를 테스트하지 않았습니다. 개발자가 공개 [커뮤니티 포럼](https://community.tonfotos.com/)을 운영하며, 사용자가 문제를 알리고 기능을 요청하면 개발자가 답변합니다.
+- Tonfotos는 대규모 사진 아카이브를 위한 얼굴 인식, 중복 제거, 가계도 기능을 무료 버전과 영구 라이선스로 제공하며, 개발사는 인식이 로컬에서 실행된다고 밝힙니다. 앱은 2026년 12월 9일에 1.17.3으로 업데이트되었습니다. 반면 비공개 소스이고, 무료 라이선스는 태그 인원이 12명까지이며, 업데이트와 라이선스 확인을 위해 개발자 서버에 접속하고, 충돌 보고서에 태그한 이름이 포함될 수 있으며, 시스템 요구 사항은 공개되어 있지 않습니다. 구독 없이 가족 사진을 로컬에 정리하고 무료 라이선스로 시작하려는 사람에게 맞습니
+- [Tonfotos 홈페이지](https://tonfotos.com/) — 기능, 라이선스, 가격.
+- [Tonfotos 구매 페이지](https://tonfotos.com/buy/) — 유료 라이선스와 무료 버전 조건.
+- [Tonfotos FAQ](https://tonfotos.com/docs/faq/) — 로컬 처리와 네트워크에 관한 설명.
+- [Tonfotos 다운로드 페이지](https://tonfotos.com/download.html) — 설치 파일, 플랫폼, CUDA 플러그인.
+- [Tonfotos 개인정보 처리방침](https://tonfotos.com/legal/privacy-policy/) — 수집 데이터, 충돌 보고서, 관리자. 2024년 9월 11일 게시.
+- [라이브러리 설정 문서](https://tonfotos.com/docs/library/setup/) — 드라이브, 데이터 파일, 오프라인 위치.
+- [중복 파일 문서](https://tonfotos.com/docs/duplicates/) — 중복으로 간주하는 기준.
+- [휴대폰 가져오기 문서](https://tonfotos.com/docs/library/import-from-smartphone/) — TonfotosSync와 USB 가져오기.
+- [지원 형식](https://tonfotos.com/docs/reference/supported-formats/) — 이미지와 동영상 형식.
+- [버전 1.17.3 공지](https://community.tonfotos.com/d/1282) — 개발자 포럼, 2026년 12월 9일.
+- [무료 버전 제한](https://community.tonfotos.com/d/1026) — 개발자 답변, 2026년 3월.
+- [라이선스 이전](https://community.tonfotos.com/d/1013) — 개발자 답변, 2026년 3월.
+- [라이선스 업그레이드](https://community.tonfotos.com/d/872) — 개발자 답변, 2026년 6월.
+- [라이선스 토큰 갱신](https://community.tonfotos.com/d/467) — 개발자 답변, 2024년 9월.
+- [macOS Intel용 설치 파일](https://cdn.tonfotos.com/distribution/tonfotos/release/latest/darwin/x64/tonfotos.dmg) — 앱 번들에서 버전 1.17.3을 읽음, 파일 날짜 2026년 12월 9일.
