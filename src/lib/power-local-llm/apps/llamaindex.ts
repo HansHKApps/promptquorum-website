@@ -17,7 +17,7 @@ export const app: ToolRecord = {
   license: 'MIT',
   price: 'free',
   hardware: { ramGb: null, vramGb: null, cpuOnly: null }, // LlamaIndex is a Python orchestration/RAG framework with no built-in inference engine of its own — per llamaindex.ai and its docs, it routes to whatever LLM backend (local or cloud API) the developer configures, so hardware floor is entirely backend-dependent; no fixed minimum published, checked 2026-09-13
-  stars: 52016,
+  stars: 53243,
   addedDate: '2026-09-04',
   status: 'listed',
   uses: ['build', 'docs'],
@@ -38,7 +38,7 @@ export const app: ToolRecord = {
   // visualBuilder is false for the OSS framework — the drag-and-drop "Agent Builder" belongs to LlamaCloud, a separate hosted product, not llama_index itself.
   // dockerDeploy/apiServer confirmed via the Full-Stack Web Application guide (apps "packaged into a Docker container", served via a Flask/FastAPI backend): https://developers.llamaindex.ai/python/framework/understanding/putting_it_all_together/apps/
   compare: { visualBuilder: false, localLlm: true, agents: true, multiVector: true, dockerDeploy: true, apiServer: true },
-  lastVerifiedDate: '2026-09-25',
-  lastUpstreamUpdate: '2026-10-14', // GitHub API (latest release or push, whichever is newer), read 2026-10-16
+  lastVerifiedDate: '2026-12-13',
+  lastUpstreamUpdate: '2026-12-12', // GitHub API (latest release or push, whichever is newer), read 2026-12-13
   lastUpstreamUpdateSource: 'https://github.com/run-llama/llama_index',
 }
