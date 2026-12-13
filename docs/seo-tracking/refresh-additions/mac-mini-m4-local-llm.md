@@ -1,0 +1,284 @@
+
+## 2026-12-13 (vs origin/main)
+- Yes, the Mac Mini M4 still handles local LLMs well if you find one at a clear discount. Apple\'s store now lists only M6 and M5 Pro models, so an M4 is remaining stock, refurbished or used. Buy 24GB for room for 14B-class models: memory cannot be upgraded. The M4 offers 16, 24 or 32GB, the M4 Pro 24
+- The Mac Mini M4 uses unified memory: one pool of RAM serves both CPU and GPU, so there is no separate VRAM pool like on a discrete-GPU mini PC. Two questions matter: which memory tier to buy, and whether to buy the M6 or M5 Pro Mac mini (on sale since September 22, 2026) instead.
+- Yes, for compact local-LLM use at a good price. Apple has replaced the M4 with M6 and M5 Pro models, so buy an M4 only at a clear discount. Good value: 24GB of unified memory. For anything past 14B-class models, put memory before CPU speed.
+- The M6 and M5 Pro Mac mini went on sale September 22, 2026 (M6 from $899, M5 Pro from $1,699). Compare before buying an M4.
+- Larger models: the M4 Pro goes to 48GB or 64GB and runs 30B-class models at Q4; a discrete NVIDIA GPU is often faster if the model fits in its VRAM.
+- Apple replaced the M4 line: the M6 Mac mini (from $899) and M5 Pro Mac mini (from $1,699) have been on sale since September 22, 2026.
+- Buy this if: you mainly run 7B-14B models, want Ollama or LM Studio without driver setup, and the M4 24GB you find is clearly cheaper than the M6 Mac mini (from $899 with 16GB).
+- Skip this if: you plan to run 30B+ models regularly (get 48GB or 64GB, or a discrete NVIDIA GPU), or the M4 offer is not clearly cheaper than the new models.
+- The M4 is sold with 16, 24 or 32GB at 120GB/s memory bandwidth; the M4 Pro with 24, 48 or 64GB at 273GB/s. The model sizes in the table are [Ollama](https://ollama.com/library/qwen3/tags) download sizes, not tests: PromptQuorum has not tested them on these Macs.
+- Lowest price, one small model
+- 7-8B with headroom, most 14B
+- 14B with headroom, about 27B
+- Larger models on the base chip
+- <strong>The base M4 is the value pick; the M4 Pro adds a faster GPU, more than double the memory bandwidth and the 48GB and 64GB tiers.</strong> The M4 comes with 16, 24 or 32GB (120GB/s), the M4 Pro with 24, 48 or 64GB (273GB/s). Both exist with 24GB, so check which chip a listing has.
+- Choose the base M4 if your budget is tight and you stay in the 7-14B range. Choose the M4 Pro if you want faster token generation or 30B-class models.
+- <strong>Apple\'s new Mac mini with M6 and M5 Pro has been on sale since September 22, 2026, from $899 and $1,699 in the US.</strong> The M6 takes 16, 24 or 32GB (153GB/s with 16GB, 170GB/s above), the M5 Pro 24, 48 or 64GB (307GB/s). Apple claims the M6 processes LLM prompts up to 4.8x faster than t
+- The Japanese site [Gorime tested an M5 Pro Mac mini with 24GB](https://gori.me/?p=170492) in Ollama: about 56 tokens/s with qwen2.5 7B, 30 with 14B and under 2 with 32B, which swapped to disk. Memory size, not only the chip, sets the model limit. PromptQuorum has not tested this.
+- Do not buy an M4 just because it is older. Compare the offer price with the M6 and M5 Pro prices; if the gap is small, the newer chip is usually the better buy.
+- The typical flow: install Ollama or LM Studio, download a model and run it; Metal acceleration is automatic. MLX is Apple\'s own framework for users comfortable with Python; Ollama is a simple starting point.
+- To try it with Ollama, run ollama run qwen3:8b and then ollama ps to see memory use. For a home server, Ollama only listens on the Mac itself by default; the [Ollama FAQ](https://docs.ollama.com/faq) shows how to set OLLAMA_HOST. Open it only to a network you trust.
+- <strong>Buy an M4 Mac Mini if</strong> you want a quiet, compact, low-power machine for local AI, already use Apple devices, and your target models fit in 16-64GB.
+- <strong>Choose a PC with a discrete GPU instead if</strong> you need maximum tokens per second (many inference engines support CUDA first), want upgradeable RAM or a second GPU later, or plan a multi-GPU setup for 70B+ models.
+- <strong>If an M4 24GB is clearly cheaper than the M6 Mac mini, it is still a solid local-LLM buy.</strong> If its price is close, buy the newer model. If speed matters more than size and power draw, a discrete NVIDIA GPU system is often faster for models that fit in its VRAM; see our <a href="/local
+- 24GB is the recommended tier: it fits 7-8B models with headroom and most 14B models at Q4. For 30B-class models buy 48GB or 64GB on an M4 Pro. Size for the largest model you expect to run, since memory is fixed at purchase.
+- Apple\'s store now lists only the M6 (from $899) and M5 Pro (from $1,699) Mac mini. An M4 is still reasonable if it is clearly cheaper; if the gap is small, the newer chip is usually the better long-term choice.
+- Which model should I run on each Mac mini memory size?
+- As a starting point: qwen3:8b on 16GB, qwen3:14b on 24GB, qwen3.6:27b on 32GB and qwen3.6:35b on 48GB or 64GB. These follow Ollama download sizes plus room for macOS and context; PromptQuorum has not tested them on these Macs.
+- [Apple Support: Mac mini (2024) technical specifications](https://support.apple.com/en-us/121555)
+- [Apple Newsroom: Mac mini with M6 and M5 Pro](https://www.apple.com/newsroom/2026/08/apple-unveils-a-more-powerful-mac-mini-featuring-the-all-new-m6-and-m5-pro/)
+- [Ollama library: qwen3 and qwen3.6 model sizes](https://ollama.com/library/qwen3.6/tags)
+- [Gorime: M5 Pro Mac mini review (Japanese)](https://gori.me/?p=170492)
+- Ja, der Mac Mini M4 bewältigt lokale LLMs weiterhin gut, wenn er deutlich günstiger zu haben ist. Apples Store führt nur noch M6- und M5-Pro-Modelle, ein M4 ist also Restbestand, generalüberholt oder gebraucht. Kaufen Sie 24 GB für 14B-Modelle: Der Speicher ist nicht nachrüstbar. Den M4 gibt es mit 
+- Der Mac Mini M4 nutzt Unified Memory: Ein gemeinsamer RAM-Pool bedient CPU und GPU, es gibt also keinen separaten VRAM wie bei Mini-PCs mit diskreter GPU. Zwei Fragen zählen: welche Speicherstufe Sie kaufen und ob Sie stattdessen den Mac mini mit M6 oder M5 Pro nehmen (seit dem 22. September 2026 im
+- Ja, für kompakte lokale LLM-Nutzung zu einem guten Preis. Apple hat den M4 durch M6- und M5-Pro-Modelle ersetzt, daher lohnt ein M4 nur mit deutlichem Preisvorteil. Gutes Preis-Leistungs-Verhältnis: 24 GB Unified Memory. Jenseits von 14B-Modellen geht Speicher vor CPU-Tempo.
+- Der Mac mini mit M6 und M5 Pro ist seit dem 22. September 2026 erhältlich (M6 ab 1.049 €, M5 Pro ab 1.999 €). Vor dem M4-Kauf vergleichen.
+- Größere Modelle: Der M4 Pro reicht bis 48 GB oder 64 GB und führt 30B-Modelle bei Q4 aus; eine diskrete NVIDIA-GPU ist oft schneller, wenn das Modell in ihren VRAM passt.
+- Apple hat die M4-Reihe ersetzt: Der Mac mini mit M6 (ab 1.049 €) und mit M5 Pro (ab 1.999 €) ist seit dem 22. September 2026 im Handel.
+- Kaufen Sie, wenn: Sie hauptsächlich 7B-14B-Modelle nutzen, Ollama oder LM Studio ohne Treiber-Einrichtung wollen und der angebotene M4 mit 24 GB deutlich günstiger ist als der Mac mini M6 (ab 1.049 € mit 16 GB).
+- Verzichten Sie, wenn: Sie regelmäßig 30B+-Modelle nutzen wollen (dann 48 oder 64 GB oder eine diskrete NVIDIA-GPU) oder das M4-Angebot nicht klar günstiger ist als die neuen Modelle.
+- Den M4 gibt es mit 16, 24 oder 32 GB bei 120 GB/s Speicherbandbreite, den M4 Pro mit 24, 48 oder 64 GB bei 273 GB/s. Die Modellgrößen in der Tabelle sind Download-Größen aus [Ollama](https://ollama.com/library/qwen3/tags), keine Tests: PromptQuorum hat sie auf diesen Macs nicht getestet.
+- Niedrigster Preis, ein kleines Modell
+- 7-8B mit Spielraum, meiste 14B
+- 14B mit Spielraum, etwa 27B
+- Größere Modelle mit Basis-Chip
+- 30-35B mit langem Kontext
+- Größte Stufe beim Mac mini M4
+- <strong>Der Basis-M4 ist die Preis-Leistungs-Wahl; der M4 Pro bietet eine schnellere GPU, mehr als die doppelte Speicherbandbreite und die Stufen 48 und 64 GB.</strong> Den M4 gibt es mit 16, 24 oder 32 GB (120 GB/s), den M4 Pro mit 24, 48 oder 64 GB (273 GB/s). Beide gibt es mit 24 GB, prüfen Sie a
+- Wählen Sie den Basis-M4 bei knappem Budget und Modellen bis 14B. Wählen Sie den M4 Pro, wenn Sie schnellere Token-Ausgabe oder 30B-Modelle wollen.
+- <strong>Der neue Mac mini mit M6 und M5 Pro ist seit dem 22. September 2026 erhältlich, in Deutschland ab 1.049 € und 1.999 €.</strong> Den M6 gibt es mit 16, 24 oder 32 GB (153 GB/s bei 16 GB, 170 GB/s darüber), den M5 Pro mit 24, 48 oder 64 GB (307 GB/s). Laut Apple verarbeitet der M6 LLM-Prompts 
+- Die japanische Seite [Gorime hat einen Mac mini M5 Pro mit 24 GB getestet](https://gori.me/?p=170492): in Ollama etwa 56 Tokens/s mit qwen2.5 7B, 30 mit 14B und unter 2 mit 32B, wobei auf die SSD ausgelagert wurde. Die Speichergröße begrenzt das Modell, nicht nur der Chip. PromptQuorum hat das nicht
+- Kaufen Sie einen M4 nicht nur, weil er älter ist. Vergleichen Sie den Angebotspreis mit den M6- und M5-Pro-Preisen; bei kleinem Abstand ist der neuere Chip meist der bessere Kauf.
+- Typischer Ablauf: Ollama oder LM Studio installieren, ein Modell laden und starten; die Metal-Beschleunigung läuft automatisch. MLX ist Apples eigenes Framework für Nutzer mit Python-Kenntnissen, Ollama ein einfacher Einstieg.
+- Zum Ausprobieren mit Ollama führen Sie ollama run qwen3:8b aus und prüfen mit ollama ps den Speicherbedarf. Als Heimserver: Ollama ist standardmäßig nur auf dem Mac selbst erreichbar; die [Ollama-FAQ](https://docs.ollama.com/faq) erklärt OLLAMA_HOST. Öffnen Sie den Zugang nur in einem vertrauenswürd
+- <strong>Kaufen Sie einen M4 Mac Mini, wenn</strong> Sie eine leise, kompakte, sparsame Maschine für lokale KI wollen, bereits Apple-Geräte nutzen und Ihre Modelle in 16-64 GB passen.
+- <strong>Wählen Sie stattdessen einen PC mit diskreter GPU, wenn</strong> Sie maximale Tokens pro Sekunde brauchen (viele Inferenz-Engines unterstützen CUDA zuerst), später RAM aufrüsten oder eine zweite GPU nachstecken wollen oder ein Multi-GPU-Setup für 70B+-Modelle planen.
+- <strong>Ist ein M4 mit 24 GB deutlich günstiger als der Mac mini M6, bleibt er ein solider Kauf für lokale LLMs.</strong> Liegt der Preis nah dran, nehmen Sie das neue Modell. Zählt Tempo mehr als Größe und Stromverbrauch, ist ein System mit diskreter NVIDIA-GPU oft schneller, sofern das Modell in d
+- 24 GB ist die empfohlene Stufe: Sie passt für 7-8B-Modelle mit Spielraum und die meisten 14B-Modelle bei Q4. Für 30B-Modelle kaufen Sie 48 oder 64 GB beim M4 Pro. Dimensionieren Sie für das größte geplante Modell, da der Speicher beim Kauf fest ist.
+- Apples Store führt nur noch den Mac mini mit M6 (ab 1.049 €) und M5 Pro (ab 1.999 €). Ein M4 bleibt vernünftig, wenn er deutlich günstiger ist; bei kleinem Abstand ist der neuere Chip meist langfristig die bessere Wahl.
+- Welches Modell passt zu welcher Speichergröße beim Mac mini?
+- Als Startpunkt: qwen3:8b bei 16 GB, qwen3:14b bei 24 GB, qwen3.6:27b bei 32 GB und qwen3.6:35b bei 48 oder 64 GB. Grundlage sind die Download-Größen in Ollama plus Platz für macOS und Kontext; PromptQuorum hat sie auf diesen Macs nicht getestet.
+- [Apple Support: Technische Daten Mac mini (2024)](https://support.apple.com/en-us/121555)
+- [Apple Newsroom: Mac mini mit M6 und M5 Pro](https://www.apple.com/de/newsroom/2026/08/apple-unveils-a-more-powerful-mac-mini-featuring-the-all-new-m6-and-m5-pro/)
+- [Ollama-Bibliothek: Modellgrößen qwen3 und qwen3.6](https://ollama.com/library/qwen3.6/tags)
+- [Gorime: Test des Mac mini M5 Pro (Japanisch)](https://gori.me/?p=170492)
+- Oui, le Mac Mini M4 gère toujours bien les LLM locaux si vous le trouvez nettement remisé. La boutique Apple ne propose plus que des modèles M6 et M5 Pro : un M4 est donc un stock restant, reconditionné ou d\'occasion. Prenez 24 Go pour les modèles 14B, car la mémoire n\'est pas évolutive. Le M4 exi
+- Le Mac Mini M4 utilise la mémoire unifiée : un seul pool de RAM sert le CPU et le GPU, sans VRAM séparée comme sur un mini-PC à GPU dédié. Deux questions comptent : quelle quantité de mémoire acheter, et faut-il plutôt prendre le Mac mini M6 ou M5 Pro (en vente depuis le 22 septembre 2026).
+- Oui, pour un usage LLM local compact à bon prix. Apple a remplacé le M4 par les modèles M6 et M5 Pro : n\'achetez un M4 qu\'avec une remise nette. Bon rapport qualité-prix : 24 Go de mémoire unifiée. Au-delà de 14B, la mémoire passe avant la vitesse du CPU.
+- Le Mac mini M6 et M5 Pro est en vente depuis le 22 septembre 2026 (M6 dès 1 049 €, M5 Pro dès 1 999 €). Comparez avant d\'acheter un M4.
+- Modèles plus grands : le M4 Pro monte à 48 ou 64 Go et exécute des modèles 30B en Q4 ; un GPU NVIDIA dédié est souvent plus rapide si le modèle tient dans sa VRAM.
+- Apple a remplacé la gamme M4 : le Mac mini M6 (dès 1 049 €) et le Mac mini M5 Pro (dès 1 999 €) sont en vente depuis le 22 septembre 2026.
+- Achetez si : vous utilisez surtout des modèles 7B-14B, voulez Ollama ou LM Studio sans configurer de pilote, et le M4 24 Go proposé est nettement moins cher que le Mac mini M6 (dès 1 049 € avec 16 Go).
+- Passez votre chemin si : vous comptez exécuter régulièrement des modèles 30B+ (prenez 48 ou 64 Go, ou un GPU NVIDIA dédié), ou si l\'offre M4 n\'est pas nettement moins chère que les nouveaux modèles.
+- Le M4 existe en 16, 24 ou 32 Go avec 120 Go/s de bande passante mémoire, le M4 Pro en 24, 48 ou 64 Go avec 273 Go/s. Les tailles de modèles du tableau sont les tailles de téléchargement [Ollama](https://ollama.com/library/qwen3/tags), pas des tests : PromptQuorum ne les a pas testés sur ces Mac.
+- Prix le plus bas, un petit modèle
+- 7-8B avec marge, la plupart des 14B
+- 14B avec marge, environ 27B
+- Modèles plus grands, puce de base
+- Place pour un long contexte
+- 30-35B avec long contexte
+- Palier maximal du Mac mini M4
+- <strong>Le M4 de base est le choix économique ; le M4 Pro ajoute un GPU plus rapide, plus du double de bande passante mémoire et les paliers 48 et 64 Go.</strong> Le M4 existe en 16, 24 ou 32 Go (120 Go/s), le M4 Pro en 24, 48 ou 64 Go (273 Go/s). Les deux existent en 24 Go : vérifiez la puce dans l
+- Choisissez le M4 de base si le budget est serré et que vous restez entre 7B et 14B. Choisissez le M4 Pro pour générer les tokens plus vite ou exécuter des modèles 30B.
+- <strong>Le nouveau Mac mini M6 et M5 Pro est en vente depuis le 22 septembre 2026, en France dès 1 049 € et 1 999 €.</strong> Le M6 accepte 16, 24 ou 32 Go (153 Go/s en 16 Go, 170 Go/s au-delà), le M5 Pro 24, 48 ou 64 Go (307 Go/s). Selon Apple, le M6 traite les prompts LLM jusqu\'à 4,8 fois plus vi
+- Le site japonais [Gorime a testé un Mac mini M5 Pro de 24 Go](https://gori.me/?p=170492) sous Ollama : environ 56 tokens/s avec qwen2.5 7B, 30 avec 14B et moins de 2 avec 32B, qui débordait sur le disque. C\'est la mémoire, et pas seulement la puce, qui limite la taille du modèle. PromptQuorum ne l\
+- N\'achetez pas un M4 uniquement parce qu\'il est plus ancien. Comparez le prix proposé avec ceux des M6 et M5 Pro ; si l\'écart est faible, la puce récente est généralement le meilleur achat.
+- Dès 1 049 € (M6) / 1 999 € (M5 Pro)
+- Flux typique : installez Ollama ou LM Studio, téléchargez un modèle et lancez-le ; l\'accélération Metal est automatique. MLX est le framework d\'Apple pour les utilisateurs à l\'aise avec Python, Ollama un point de départ simple.
+- Pour essayer avec Ollama, lancez ollama run qwen3:8b puis ollama ps pour voir la mémoire utilisée. Comme serveur domestique : par défaut, Ollama n\'écoute que sur le Mac lui-même ; la [FAQ d\'Ollama](https://docs.ollama.com/faq) explique OLLAMA_HOST. Ne l\'ouvrez qu\'à un réseau de confiance.
+- <strong>Achetez un Mac Mini M4 si</strong> vous voulez une machine silencieuse, compacte et sobre pour l\'IA locale, utilisez déjà des appareils Apple et vos modèles tiennent dans 16-64 Go.
+- <strong>Choisissez plutôt un PC avec GPU dédié si</strong> vous voulez un maximum de tokens par seconde (beaucoup de moteurs d\'inférence prennent d\'abord en charge CUDA), de la RAM évolutive ou un second GPU plus tard, ou un montage multi-GPU pour des modèles 70B+.
+- <strong>Si un M4 24 Go est nettement moins cher que le Mac mini M6, il reste un bon achat pour les LLM locaux.</strong> Si les prix sont proches, prenez le nouveau modèle. Si la vitesse compte plus que la taille et la consommation, un système à GPU NVIDIA dédié est souvent plus rapide pour les modèl
+- 24 Go est le palier recommandé : il convient aux modèles 7-8B avec marge et à la plupart des 14B en Q4. Pour des modèles 30B, prenez 48 ou 64 Go sur un M4 Pro. Dimensionnez pour le plus grand modèle prévu, la mémoire étant fixée à l\'achat.
+- La boutique Apple ne propose plus que les Mac mini M6 (dès 1 049 €) et M5 Pro (dès 1 999 €). Un M4 reste raisonnable s\'il est nettement moins cher ; si l\'écart est faible, la puce récente est généralement le meilleur choix à long terme.
+- Quel modèle exécuter selon la mémoire du Mac mini ?
+- Pour commencer : qwen3:8b avec 16 Go, qwen3:14b avec 24 Go, qwen3.6:27b avec 32 Go et qwen3.6:35b avec 48 ou 64 Go. Ces choix reposent sur les tailles de téléchargement Ollama, plus la place pour macOS et le contexte ; PromptQuorum ne les a pas testés sur ces Mac.
+- [Assistance Apple : caractéristiques du Mac mini (2024)](https://support.apple.com/en-us/121555)
+- [Apple Newsroom : Mac mini avec M6 et M5 Pro](https://www.apple.com/fr/newsroom/2026/08/apple-unveils-a-more-powerful-mac-mini-featuring-the-all-new-m6-and-m5-pro/)
+- [Bibliothèque Ollama : tailles des modèles qwen3 et qwen3.6](https://ollama.com/library/qwen3.6/tags)
+- [Gorime : test du Mac mini M5 Pro (en japonais)](https://gori.me/?p=170492)
+- はい、はっきり割引されたMac Mini M4なら、今もローカルLLMに十分使えます。Appleのストアに並ぶのはM6とM5 Proモデルのみで、M4は在庫品、整備済み品、中古になります。14B級を動かすなら24GBを選んでください。メモリは後から増設できません。M4は16/24/32GB、M4 Proは24/48/64GBです。
+- Mac Mini M4はユニファイドメモリを採用し、1つのRAMをCPUとGPUが共有します。ディスクリートGPU搭載ミニPCのような別建てのVRAMはありません。重要な問いは2つです。どのメモリ容量を買うか、そして2026年9月22日発売のM6またはM5 Pro搭載Mac miniを選ぶべきかです。
+- はい、良い価格で手に入るならコンパクトなローカルLLM用途に向いています。AppleはM4をM6とM5 Proのモデルに置き換えたため、M4ははっきり安い場合に限って選んでください。お得なのは24GBユニファイドメモリです。14B級を超えるならCPU速度よりメモリを優先します。
+- M6とM5 Pro搭載のMac miniは2026年9月22日に発売されました（M6は149,800円から、M5 Proは299,800円から）。M4を買う前に比較してください。
+- より大きなモデル向け：M4 Proは48GBか64GBまで選べ、Q4なら30B級が動きます。モデルがVRAMに収まるならディスクリートNVIDIA GPUの方が速いことが多いです。
+- AppleはM4シリーズを置き換えました。M6搭載Mac mini（149,800円から）とM5 Pro搭載モデル（299,800円から）は2026年9月22日から販売中です。
+- 購入すべき場合：主に7B-14Bモデルを使い、ドライバ設定なしでOllamaやLM Studioを使いたく、見つけたM4 24GBがM6搭載Mac mini（16GBで149,800円から）より明らかに安い場合。
+- 見送るべき場合：30B以上のモデルを常用する予定（48GBか64GB、またはディスクリートNVIDIA GPUを）、またはM4が新型より明らかに安くない場合。
+- M4は16/24/32GBでメモリ帯域幅は120GB/s、M4 Proは24/48/64GBで273GB/sです。表のモデル容量は[Ollama](https://ollama.com/library/qwen3/tags)のダウンロードサイズであり、テスト結果ではありません。PromptQuorumはこれらのMacで検証していません。
+- <strong>ベースM4はコスパ重視の選択です。M4 Proはより高速なGPU、2倍以上のメモリ帯域幅、48GBと64GBの容量を追加します。</strong>M4は16/24/32GB（120GB/s）、M4 Proは24/48/64GB（273GB/s）です。どちらにも24GBがあるため、商品ページでチップを確認してください。
+- 予算が限られ、7-14B帯にとどまるならベースM4を。トークン生成を速くしたい、または30B級を動かしたいならM4 Proを選んでください。
+- <strong>M6とM5 Pro搭載の新型Mac miniは2026年9月22日から販売中で、価格は149,800円と299,800円からです。</strong>M6は16/24/32GB（16GBは153GB/s、それ以上は170GB/s）、M5 Proは24/48/64GB（307GB/s）です。Appleは、LM StudioでのLLMプロンプト処理がM6はM4の最大4.8倍速いとしています。
+- [ゴリミーは24GBのM5 Pro Mac miniを検証](https://gori.me/?p=170492)しています。Ollamaでの速度は、qwen2.5 7Bが約56トークン/秒、14Bが約30、32Bはスワップが発生して2未満でした。モデルの上限を決めるのはチップだけでなくメモリ容量です。PromptQuorumは検証していません。
+- 古いという理由だけでM4を買わないでください。提示価格をM6とM5 Proの価格と比べ、差が小さければ新しいチップが通常はお得です。
+- 149,800円〜（M6）/ 299,800円〜（M5 Pro）
+- 基本の流れは、OllamaかLM Studioをインストールし、モデルをダウンロードして実行するだけです。Metalアクセラレーションは自動です。MLXはPythonに慣れた人向けのApple純正フレームワークで、Ollamaは手軽な入り口です。
+- Ollamaで試すには ollama run qwen3:8b を実行し、ollama ps でメモリ使用量を確認します。ホームサーバーにする場合、Ollamaは初期設定ではMac本体からしか接続できません。[OllamaのFAQ](https://docs.ollama.com/faq)にOLLAMA_HOSTの設定方法があります。信頼できるネットワークにのみ公開してください。
+- <strong>次の場合はM4 Mac Miniを購入：</strong>ローカルAI用に静かで小型、低消費電力のマシンが欲しく、Apple製品を使っていて、目的のモデルが16-64GBに収まる。
+- <strong>次の場合はディスクリートGPU搭載PCを選ぶ：</strong>最大のトークン毎秒が必要（多くの推論エンジンはCUDAに先に対応します）、後でRAMや2枚目のGPUを追加したい、70B以上向けのマルチGPU構成を考えている。
+- <strong>M4 24GBがM6搭載Mac miniより明らかに安ければ、今もローカルLLM用の堅実な選択です。</strong>価格が近ければ新型を選んでください。サイズや消費電力より速度を重視し、モデルがVRAMに収まるなら、ディスクリートNVIDIA GPU搭載機の方が速いことが多いです。詳しくは<a href="/ja/local-llms/apple-silicon-vs-nvidia-gpu-local-llm">Apple Silicon対NVIDIA GPU比較</a>をご覧ください。
+- 推奨は24GBです。7-8Bモデルに余裕があり、Q4なら多くの14Bモデルが動きます。30B級ならM4 Proの48GBか64GBを選んでください。メモリは購入時に固定されるため、使う予定の最大モデルに合わせます。
+- Appleのストアに並ぶのはM6（149,800円から）とM5 Pro（299,800円から）のMac miniだけです。M4がはっきり安ければ今も妥当で、差が小さければ新しいチップの方が長期的に有利なことが多いです。
+- Mac miniのメモリ容量ごとに、どのモデルを動かせばよいですか？
+- 目安は、16GBならqwen3:8b、24GBならqwen3:14b、32GBならqwen3.6:27b、48GBと64GBならqwen3.6:35bです。OllamaのダウンロードサイズにmacOSとコンテキストの余裕を見込んだもので、PromptQuorumはこれらのMacで検証していません。
+- [Appleサポート：Mac mini（2024）の技術仕様](https://support.apple.com/en-us/121555)
+- [Apple Newsroom：M6・M5 Pro搭載Mac mini](https://www.apple.com/jp/newsroom/2026/08/apple-unveils-a-more-powerful-mac-mini-featuring-the-all-new-m6-and-m5-pro/)
+- [Ollamaライブラリ：qwen3とqwen3.6のモデルサイズ](https://ollama.com/library/qwen3.6/tags)
+- [ゴリミー：M5 Pro Mac miniレビュー](https://gori.me/?p=170492)
+- 是的，只要价格明显优惠，Mac Mini M4运行本地LLM依然够用。苹果官方商店目前只列出M6和M5 Pro机型，因此M4只能买到库存、翻新或二手。想运行14B级模型请选24GB，内存无法后期升级。M4提供16、24或32GB，M4 Pro提供24、48或64GB。
+- Mac Mini M4采用统一内存，CPU与GPU共享同一内存池，没有独显迷你PC那样的独立VRAM。关键问题有两个：该买多大内存，以及是否应改买2026年9月22日起发售的M6或M5 Pro版Mac mini。
+- 适合，前提是价格划算，用于紧凑型本地LLM场景。苹果已用M6和M5 Pro机型取代M4，因此只有明显降价时才值得买M4。性价比之选是24GB统一内存。超过14B级别时，内存比CPU速度更重要。
+- M6和M5 Pro版Mac mini已于2026年9月22日发售（M6起价899美元，M5 Pro起价1,699美元）。买M4前请先比较。
+- 更大模型：M4 Pro可选48GB或64GB，Q4下可运行30B级模型；若模型能装入其VRAM，独立NVIDIA GPU通常更快。
+- 苹果已替换M4产品线：M6版Mac mini（起价899美元）和M5 Pro版（起价1,699美元）自2026年9月22日起在售。
+- 适合购买：你主要运行7B-14B模型，希望Ollama或LM Studio免配置驱动即可使用，且你找到的24GB版M4明显便宜于M6版Mac mini（16GB起价899美元）。
+- 不建议购买：你打算经常运行30B以上模型（应选48GB或64GB，或独立NVIDIA GPU），或M4的报价并不明显低于新机型。
+- M4提供16、24或32GB，内存带宽120GB/s；M4 Pro提供24、48或64GB，带宽273GB/s。表中模型大小是[Ollama](https://ollama.com/library/qwen3/tags)的下载大小，并非实测：PromptQuorum未在这些Mac上测试过。
+- <strong>基础M4是性价比之选；M4 Pro提供更快的GPU、两倍以上的内存带宽以及48GB和64GB档位。</strong>M4提供16、24或32GB（120GB/s），M4 Pro提供24、48或64GB（273GB/s）。两者都有24GB版本，请查看商品使用的是哪款芯片。
+- 预算有限且停留在7-14B范围，选基础M4。想要更快的token生成或运行30B级模型，选M4 Pro。
+- <strong>搭载M6和M5 Pro的新款Mac mini自2026年9月22日起在售，美国起价分别为899美元和1,699美元。</strong>M6可选16、24或32GB（16GB为153GB/s，更高容量为170GB/s），M5 Pro可选24、48或64GB（307GB/s）。苹果称在LM Studio中，M6处理LLM提示词的速度最高可达M4的4.8倍。
+- 日本网站[Gorime测试了24GB的M5 Pro Mac mini](https://gori.me/?p=170492)：在Ollama中qwen2.5 7B约56 token/秒，14B约30，32B因使用交换空间而低于2。限制模型大小的不只是芯片，还有内存容量。PromptQuorum未做过该测试。
+- 不要仅因M4较旧就购买。请将报价与M6和M5 Pro的价格比较；差距不大时，新芯片通常更划算。
+- 899美元起（M6）/ 1,699美元起（M5 Pro）
+- 典型流程：安装Ollama或LM Studio，下载模型后直接运行，Metal加速自动生效。MLX是苹果自家框架，适合熟悉Python的用户；Ollama是简单的入门方式。
+- 用Ollama试运行：ollama run qwen3:8b，再用 ollama ps 查看内存占用。若做家庭服务器，Ollama默认只接受本机连接；[Ollama FAQ](https://docs.ollama.com/faq)说明了如何设置OLLAMA_HOST。仅对可信网络开放。
+- <strong>以下情况购买M4 Mac Mini：</strong>你想要安静、小巧、低功耗的本地AI设备，已在使用苹果产品，且目标模型能装入16-64GB。
+- <strong>以下情况改选带独立GPU的PC：</strong>你需要最高的每秒token数（许多推理引擎优先支持CUDA）、日后想升级RAM或加装第二块GPU，或计划为70B以上模型搭建多GPU系统。
+- <strong>若24GB版M4明显便宜于M6版Mac mini，它仍是本地LLM的稳妥选择。</strong>若价格接近，请买新机型。若速度比体积和功耗更重要，且模型能装入VRAM，独立NVIDIA GPU系统通常更快；详见我们的<a href="/zh/local-llms/apple-silicon-vs-nvidia-gpu-local-llm">Apple Silicon对比NVIDIA GPU</a>。
+- 推荐24GB：可为7-8B模型留出余量，并在Q4下运行多数14B模型。30B级模型请选M4 Pro的48GB或64GB。内存购买时即固定，请按预期最大模型选择。
+- 苹果商店现在只列出M6（起价899美元）和M5 Pro（起价1,699美元）版Mac mini。若M4明显更便宜仍然合理；差距不大时，新芯片通常是更好的长期选择。
+- 可从以下组合开始：16GB用qwen3:8b，24GB用qwen3:14b，32GB用qwen3.6:27b，48GB或64GB用qwen3.6:35b。依据是Ollama下载大小加上macOS和上下文的余量；PromptQuorum未在这些Mac上测试过。
+- [Apple支持：Mac mini（2024）技术规格](https://support.apple.com/en-us/121555)
+- [Apple Newsroom：M6与M5 Pro版Mac mini](https://www.apple.com/newsroom/2026/08/apple-unveils-a-more-powerful-mac-mini-featuring-the-all-new-m6-and-m5-pro/)
+- [Ollama模型库：qwen3与qwen3.6模型大小](https://ollama.com/library/qwen3.6/tags)
+- [Gorime：M5 Pro Mac mini评测（日语）](https://gori.me/?p=170492)
+- Sim, o Mac Mini M4 ainda dá conta de LLMs locais se você o encontrar com um bom desconto. A loja da Apple agora lista só modelos M6 e M5 Pro, então um M4 é estoque remanescente, recondicionado ou usado. Compre 24GB para modelos 14B, pois a memória não pode ser ampliada. O M4 tem 16, 24 ou 32GB; o M4
+- O Mac Mini M4 usa memória unificada: um único conjunto de RAM atende CPU e GPU, sem VRAM separada como em um mini PC com GPU discreta. Duas perguntas importam: quanta memória comprar e se vale mais levar o Mac mini M6 ou M5 Pro (à venda desde 22 de setembro de 2026).
+- Sim, para uso compacto de LLM local a um bom preço. A Apple substituiu o M4 pelos modelos M6 e M5 Pro, então só compre um M4 com desconto claro. Bom custo-benefício: 24GB de memória unificada. Acima de 14B, a memória pesa mais que a velocidade da CPU.
+- O Mac mini M6 e M5 Pro está à venda desde 22 de setembro de 2026 (M6 a partir de R$ 10.799, M5 Pro a partir de R$ 18.999). Compare antes de comprar um M4.
+- Modelos maiores: o M4 Pro chega a 48 ou 64GB e roda modelos 30B em Q4; uma GPU NVIDIA discreta costuma ser mais rápida se o modelo couber na VRAM.
+- A Apple substituiu a linha M4: o Mac mini M6 (a partir de R$ 10.799) e o M5 Pro (a partir de R$ 18.999) estão à venda desde 22 de setembro de 2026.
+- Compre se: você usa principalmente modelos 7B-14B, quer Ollama ou LM Studio sem configurar drivers e o M4 24GB encontrado é claramente mais barato que o Mac mini M6 (a partir de R$ 10.799 com 16GB).
+- Evite se: você pretende rodar modelos 30B+ com frequência (prefira 48 ou 64GB, ou uma GPU NVIDIA discreta) ou se a oferta do M4 não for claramente mais barata que os modelos novos.
+- O M4 tem 16, 24 ou 32GB com 120GB/s de largura de banda de memória; o M4 Pro, 24, 48 ou 64GB com 273GB/s. Os tamanhos na tabela são os de download no [Ollama](https://ollama.com/library/qwen3/tags), não testes: a PromptQuorum não os testou nesses Macs.
+- Menor preço, um modelo pequeno
+- 7-8B com folga, maioria dos 14B
+- 14B com folga, cerca de 27B
+- Modelos maiores no chip base
+- Espaço para contexto longo
+- 30-35B com contexto longo
+- Nível máximo do Mac mini M4
+- <strong>O M4 base é a escolha de custo-benefício; o M4 Pro traz GPU mais rápida, mais que o dobro de largura de banda e os níveis de 48 e 64GB.</strong> O M4 tem 16, 24 ou 32GB (120GB/s); o M4 Pro, 24, 48 ou 64GB (273GB/s). Ambos existem com 24GB, então confira o chip no anúncio.
+- Escolha o M4 base se o orçamento é apertado e você fica entre 7B e 14B. Escolha o M4 Pro se quiser gerar tokens mais rápido ou rodar modelos 30B.
+- <strong>O novo Mac mini M6 e M5 Pro está à venda desde 22 de setembro de 2026, no Brasil a partir de R$ 10.799 e R$ 18.999.</strong> O M6 aceita 16, 24 ou 32GB (153GB/s com 16GB, 170GB/s acima); o M5 Pro, 24, 48 ou 64GB (307GB/s). Segundo a Apple, o M6 processa prompts de LLM no LM Studio até 4,8 ve
+- O site japonês [Gorime testou um Mac mini M5 Pro de 24GB](https://gori.me/?p=170492) no Ollama: cerca de 56 tokens/s com qwen2.5 7B, 30 com 14B e menos de 2 com 32B, que usou swap. A memória, e não só o chip, limita o tamanho do modelo. A PromptQuorum não testou isso.
+- Não compre um M4 só por ser mais antigo. Compare a oferta com os preços do M6 e do M5 Pro; se a diferença for pequena, o chip novo costuma ser a melhor compra.
+- A partir de R$ 10.799 (M6) / R$ 18.999 (M5 Pro)
+- Fluxo típico: instale o Ollama ou o LM Studio, baixe um modelo e execute; a aceleração Metal é automática. O MLX é o framework da Apple para quem se sente à vontade com Python; o Ollama é um começo simples.
+- Para testar com o Ollama, rode ollama run qwen3:8b e depois ollama ps para ver o uso de memória. Como servidor doméstico: por padrão, o Ollama só atende o próprio Mac; a [FAQ do Ollama](https://docs.ollama.com/faq) explica o OLLAMA_HOST. Abra apenas para uma rede confiável.
+- <strong>Compre um Mac Mini M4 se</strong> você quer uma máquina silenciosa, compacta e econômica para IA local, já usa aparelhos Apple e seus modelos cabem em 16-64GB.
+- <strong>Escolha um PC com GPU discreta se</strong> você precisa do máximo de tokens por segundo (muitos motores de inferência dão suporte primeiro ao CUDA), quer ampliar a RAM ou adicionar outra GPU depois, ou planeja um sistema multi-GPU para modelos 70B+.
+- <strong>Se um M4 24GB for claramente mais barato que o Mac mini M6, ainda é uma boa compra para LLM local.</strong> Se o preço for próximo, leve o modelo novo. Se velocidade importa mais que tamanho e consumo, um sistema com GPU NVIDIA discreta costuma ser mais rápido para modelos que cabem na VRAM;
+- 24GB é o nível recomendado: cabe modelos 7-8B com folga e a maioria dos 14B em Q4. Para modelos 30B, compre 48 ou 64GB em um M4 Pro. Dimensione pelo maior modelo que pretende usar, pois a memória é fixa.
+- A loja da Apple agora lista só o Mac mini M6 (a partir de R$ 10.799) e o M5 Pro (a partir de R$ 18.999). Um M4 ainda faz sentido se for claramente mais barato; se a diferença for pequena, o chip novo costuma ser melhor a longo prazo.
+- Qual modelo rodar em cada quantidade de memória do Mac mini?
+- Para começar: qwen3:8b com 16GB, qwen3:14b com 24GB, qwen3.6:27b com 32GB e qwen3.6:35b com 48 ou 64GB. A base são os tamanhos de download no Ollama mais espaço para macOS e contexto; a PromptQuorum não os testou nesses Macs.
+- [Suporte da Apple: especificações do Mac mini (2024)](https://support.apple.com/en-us/121555)
+- [Apple Newsroom: Mac mini com M6 e M5 Pro](https://www.apple.com/br/newsroom/2026/08/apple-unveils-a-more-powerful-mac-mini-featuring-the-all-new-m6-and-m5-pro/)
+- [Biblioteca do Ollama: tamanhos dos modelos qwen3 e qwen3.6](https://ollama.com/library/qwen3.6/tags)
+- [Gorime: análise do Mac mini M5 Pro (em japonês)](https://gori.me/?p=170492)
+- Sí, el Mac Mini M4 sigue manejando bien los LLMs locales si lo encuentras con un descuento claro. La tienda de Apple ya solo ofrece modelos M6 y M5 Pro, así que un M4 es stock restante, reacondicionado o usado. Elige 24GB para modelos 14B, porque la memoria no se puede ampliar. El M4 tiene 16, 24 o 
+- El Mac Mini M4 usa memoria unificada: un único conjunto de RAM sirve a CPU y GPU, sin VRAM aparte como en un mini PC con GPU dedicada. Importan dos preguntas: cuánta memoria comprar y si conviene más el Mac mini M6 o M5 Pro (a la venta desde el 22 de septiembre de 2026).
+- Sí, para un uso compacto de LLM local a buen precio. Apple sustituyó el M4 por los modelos M6 y M5 Pro, así que compra un M4 solo con un descuento claro. Buena relación calidad-precio: 24GB de memoria unificada. Por encima de 14B, la memoria pesa más que la velocidad de la CPU.
+- El Mac mini M6 y M5 Pro está a la venta desde el 22 de septiembre de 2026 (M6 desde 1.069 €, M5 Pro desde 2.019 € en España). Compara antes de comprar un M4.
+- Modelos más grandes: el M4 Pro llega a 48 o 64GB y ejecuta modelos 30B en Q4; una GPU NVIDIA dedicada suele ser más rápida si el modelo cabe en su VRAM.
+- Apple sustituyó la línea M4: el Mac mini M6 (desde 1.069 €) y el M5 Pro (desde 2.019 €) se venden desde el 22 de septiembre de 2026.
+- Cómpralo si: usas sobre todo modelos 7B-14B, quieres Ollama o LM Studio sin configurar controladores y el M4 de 24GB que encuentres es claramente más barato que el Mac mini M6 (desde 1.069 € con 16GB).
+- Descártalo si: piensas ejecutar a menudo modelos 30B+ (mejor 48 o 64GB, o una GPU NVIDIA dedicada) o si la oferta del M4 no es claramente más barata que los modelos nuevos.
+- El M4 tiene 16, 24 o 32GB con 120GB/s de ancho de banda de memoria; el M4 Pro, 24, 48 o 64GB con 273GB/s. Los tamaños de la tabla son los de descarga en [Ollama](https://ollama.com/library/qwen3/tags), no pruebas: PromptQuorum no los ha probado en estos Mac.
+- Precio más bajo, un modelo pequeño
+- 7-8B con margen, casi todos los 14B
+- Modelos mayores con el chip base
+- Espacio para contexto largo
+- 30-35B con contexto largo
+- Nivel máximo del Mac mini M4
+- <strong>El M4 base es la opción por precio; el M4 Pro añade una GPU más rápida, más del doble de ancho de banda y los niveles de 48 y 64GB.</strong> El M4 tiene 16, 24 o 32GB (120GB/s); el M4 Pro, 24, 48 o 64GB (273GB/s). Ambos existen con 24GB, así que revisa el chip en el anuncio.
+- Elige el M4 base si el presupuesto es ajustado y te quedas entre 7B y 14B. Elige el M4 Pro si quieres generar tokens más rápido o ejecutar modelos 30B.
+- <strong>El nuevo Mac mini M6 y M5 Pro se vende desde el 22 de septiembre de 2026, en España desde 1.069 € y 2.019 €.</strong> El M6 admite 16, 24 o 32GB (153GB/s con 16GB, 170GB/s por encima); el M5 Pro, 24, 48 o 64GB (307GB/s). Según Apple, el M6 procesa prompts de LLM en LM Studio hasta 4,8 veces 
+- El sitio japonés [Gorime probó un Mac mini M5 Pro de 24GB](https://gori.me/?p=170492) en Ollama: unos 56 tokens/s con qwen2.5 7B, 30 con 14B y menos de 2 con 32B, que usó intercambio en disco. La memoria, y no solo el chip, limita el tamaño del modelo. PromptQuorum no lo ha probado.
+- No compres un M4 solo por ser más antiguo. Compara la oferta con los precios del M6 y del M5 Pro; si la diferencia es pequeña, el chip nuevo suele ser la mejor compra.
+- Desde 1.069 € (M6) / 2.019 € (M5 Pro)
+- El flujo habitual: instala Ollama o LM Studio, descarga un modelo y ejecútalo; la aceleración Metal es automática. MLX es el framework de Apple para quienes se manejan con Python; Ollama es un comienzo sencillo.
+- Para probar con Ollama, ejecuta ollama run qwen3:8b y luego ollama ps para ver el uso de memoria. Como servidor doméstico: por defecto, Ollama solo atiende al propio Mac; las [preguntas frecuentes de Ollama](https://docs.ollama.com/faq) explican OLLAMA_HOST. Ábrelo solo a una red de confianza.
+- <strong>Compra un Mac Mini M4 si</strong> quieres un equipo silencioso, compacto y de bajo consumo para IA local, ya usas dispositivos Apple y tus modelos caben en 16-64GB.
+- <strong>Elige un PC con GPU dedicada si</strong> necesitas el máximo de tokens por segundo (muchos motores de inferencia admiten primero CUDA), quieres ampliar la RAM o añadir otra GPU más adelante, o planeas un equipo multi-GPU para modelos 70B+.
+- <strong>Si un M4 de 24GB es claramente más barato que el Mac mini M6, sigue siendo una buena compra para LLM local.</strong> Si el precio se acerca, compra el modelo nuevo. Si la velocidad importa más que el tamaño y el consumo, un equipo con GPU NVIDIA dedicada suele ser más rápido en modelos que c
+- 24GB es el nivel recomendado: admite modelos 7-8B con margen y la mayoría de 14B en Q4. Para modelos 30B, compra 48 o 64GB en un M4 Pro. Dimensiona según el modelo más grande que vayas a usar, porque la memoria es fija.
+- La tienda de Apple ya solo ofrece el Mac mini M6 (desde 1.069 €) y el M5 Pro (desde 2.019 €). Un M4 sigue siendo razonable si es claramente más barato; si la diferencia es pequeña, el chip nuevo suele ser mejor a largo plazo.
+- ¿Qué modelo ejecutar según la memoria del Mac mini?
+- Para empezar: qwen3:8b con 16GB, qwen3:14b con 24GB, qwen3.6:27b con 32GB y qwen3.6:35b con 48 o 64GB. Se basa en los tamaños de descarga de Ollama más espacio para macOS y el contexto; PromptQuorum no los ha probado en estos Mac.
+- [Soporte de Apple: especificaciones del Mac mini (2024)](https://support.apple.com/en-us/121555)
+- [Apple Newsroom: Mac mini con M6 y M5 Pro](https://www.apple.com/es/newsroom/2026/08/apple-unveils-a-more-powerful-mac-mini-featuring-the-all-new-m6-and-m5-pro/)
+- [Biblioteca de Ollama: tamaños de qwen3 y qwen3.6](https://ollama.com/library/qwen3.6/tags)
+- [Gorime: análisis del Mac mini M5 Pro (en japonés)](https://gori.me/?p=170492)
+- نعم، لا يزال ⁨Mac Mini M4⁩ مناسباً للنماذج اللغوية المحلية إذا وجدته بخصم واضح. متجر ⁨Apple⁩ يعرض الآن طرازي ⁨M6⁩ و⁨M5 Pro⁩ فقط، لذا فإن ⁨M4⁩ يكون من المخزون المتبقي أو مُجدَّداً أو مستعملاً. اختر ⁨24GB⁩ لنماذج ⁨14B⁩، فالذاكرة غير قابلة للترقية. يتوفر ⁨M4⁩ بسعة ⁨16⁩ أو ⁨24⁩ أو ⁨32GB⁩، و⁨M4 Pro⁩ بسعة
+- يستخدم ⁨Mac Mini M4⁩ الذاكرة الموحدة: مجموعة ⁨RAM⁩ واحدة تخدم ⁨CPU⁩ و⁨GPU⁩، دون ⁨VRAM⁩ منفصلة كما في أجهزة ⁨mini PC⁩ ذات البطاقة المنفصلة. السؤالان المهمان: أي سعة ذاكرة تشتري، وهل الأفضل شراء ⁨Mac mini⁩ بشريحة ⁨M6⁩ أو ⁨M5 Pro⁩ (متاح منذ ⁨22⁩ سبتمبر ⁨2026⁩).
+- نعم، للاستخدام المدمج بسعر جيد. استبدلت ⁨Apple⁩ طراز ⁨M4⁩ بطرازي ⁨M6⁩ و⁨M5 Pro⁩، لذا لا تشترِ ⁨M4⁩ إلا بخصم واضح. قيمة جيدة: ذاكرة موحدة ⁨24GB⁩. لما يتجاوز فئة ⁨14B⁩، الذاكرة أهم من سرعة ⁨CPU⁩.
+- ⁨Mac mini⁩ بشريحتي ⁨M6⁩ و⁨M5 Pro⁩ متاح منذ ⁨22⁩ سبتمبر ⁨2026⁩ (⁨M6⁩ من ⁨899⁩ دولاراً و⁨M5 Pro⁩ من ⁨1,699⁩ دولاراً). قارن قبل شراء ⁨M4⁩.
+- للنماذج الأكبر: يصل ⁨M4 Pro⁩ إلى ⁨48⁩ أو ⁨64GB⁩ ويشغّل نماذج فئة ⁨30B⁩ بتكميم ⁨Q4⁩؛ بطاقة ⁨NVIDIA⁩ المنفصلة أسرع غالباً إذا اتسعت ذاكرتها للنموذج.
+- استبدلت ⁨Apple⁩ سلسلة ⁨M4: Mac mini⁩ بشريحة ⁨M6⁩ (من ⁨899⁩ دولاراً) وبشريحة ⁨M5 Pro⁩ (من ⁨1,699⁩ دولاراً) متاحان منذ ⁨22⁩ سبتمبر ⁨2026⁩.
+- اشترِه إذا: كنت تستخدم نماذج ⁨7B-14B⁩ غالباً، وتريد ⁨Ollama⁩ أو ⁨LM Studio⁩ دون إعداد ⁨drivers⁩، وكان سعر ⁨M4⁩ بسعة ⁨24GB⁩ الذي وجدته أقل بوضوح من ⁨Mac mini⁩ بشريحة ⁨M6⁩ (من ⁨899⁩ دولاراً بسعة ⁨16GB⁩).
+- تجنّبه إذا: كنت تخطط لتشغيل نماذج ⁨30B+⁩ بانتظام (اختر ⁨48⁩ أو ⁨64GB⁩ أو بطاقة ⁨NVIDIA⁩ منفصلة)، أو لم يكن عرض ⁨M4⁩ أرخص بوضوح من الطرازات الجديدة.
+- يتوفر ⁨M4⁩ بسعة ⁨16⁩ أو ⁨24⁩ أو ⁨32GB⁩ بعرض نطاق ذاكرة ⁨120GB/s⁩، و⁨M4 Pro⁩ بسعة ⁨24⁩ أو ⁨48⁩ أو ⁨64GB⁩ بعرض ⁨273GB/s⁩. أحجام النماذج في الجدول هي أحجام التنزيل في [⁨Ollama⁩](https://ollama.com/library/qwen3/tags) وليست اختبارات: لم تختبرها ⁨PromptQuorum⁩ على هذه الأجهزة.
+- نماذج أكبر بالشريحة الأساسية
+- أعلى سعة في ⁨Mac mini M4⁩
+- <strong>⁨M4⁩ الأساسي هو خيار القيمة؛ ويضيف ⁨M4 Pro⁩ معالج رسوميات أسرع وأكثر من ضعف عرض نطاق الذاكرة وسعتي ⁨48⁩ و⁨64GB⁩.</strong> يتوفر ⁨M4⁩ بسعة ⁨16⁩ أو ⁨24⁩ أو ⁨32GB⁩ (⁨120GB/s⁩)، و⁨M4 Pro⁩ بسعة ⁨24⁩ أو ⁨48⁩ أو ⁨64GB⁩ (⁨273GB/s⁩). كلاهما يأتي بسعة ⁨24GB⁩، فتحقق من الشريحة في الإعلان.
+- اختر ⁨M4⁩ الأساسي إذا كانت الميزانية محدودة وتبقى بين ⁨7B⁩ و⁨14B⁩. اختر ⁨M4 Pro⁩ إذا أردت توليداً أسرع للتوكنات أو نماذج فئة ⁨30B⁩.
+- <strong>يُباع ⁨Mac mini⁩ الجديد بشريحتي ⁨M6⁩ و⁨M5 Pro⁩ منذ ⁨22⁩ سبتمبر ⁨2026⁩، بدءاً من ⁨899⁩ و⁨1,699⁩ دولاراً في الولايات المتحدة.</strong> يقبل ⁨M6⁩ سعة ⁨16⁩ أو ⁨24⁩ أو ⁨32GB⁩ (⁨153GB/s⁩ مع ⁨16GB⁩ و⁨170GB/s⁩ فوقها)، و⁨M5 Pro⁩ سعة ⁨24⁩ أو ⁨48⁩ أو ⁨64GB⁩ (⁨307GB/s⁩). وتقول ⁨Apple⁩ إن ⁨M6⁩ يعالج أوام
+- اختبر الموقع الياباني [⁨Gorime⁩ جهاز ⁨Mac mini M5 Pro⁩ بسعة ⁨24GB⁩](https://gori.me/?p=170492) عبر ⁨Ollama⁩: نحو ⁨56⁩ توكن/ثانية مع ⁨qwen2.5 7B⁩ و⁨30⁩ مع ⁨14B⁩ وأقل من ⁨2⁩ مع ⁨32B⁩ الذي لجأ إلى الذاكرة على القرص. حجم الذاكرة، لا الشريحة وحدها، يحد حجم النموذج. لم تختبر ⁨PromptQuorum⁩ ذلك.
+- لا تشترِ ⁨M4⁩ لمجرد أنه أقدم. قارن العرض بأسعار ⁨M6⁩ و⁨M5 Pro⁩؛ إذا كان الفرق صغيراً فالشريحة الأحدث غالباً هي الشراء الأفضل.
+- من 899 دولاراً (M6) / 1,699 دولاراً (M5 Pro)
+- التدفق المعتاد: ثبّت ⁨Ollama⁩ أو ⁨LM Studio⁩ ونزّل نموذجاً وشغّله؛ تسريع ⁨Metal⁩ تلقائي. إطار ⁨MLX⁩ من ⁨Apple⁩ للمستخدمين المرتاحين مع ⁨Python⁩، و⁨Ollama⁩ نقطة بداية بسيطة.
+- للتجربة مع ⁨Ollama⁩ شغّل ollama run qwen3:8b ثم ollama ps لمعرفة استهلاك الذاكرة. كخادم منزلي: لا يستقبل ⁨Ollama⁩ افتراضياً إلا من جهاز ⁨Mac⁩ نفسه؛ توضح [أسئلة ⁨Ollama⁩ الشائعة](https://docs.ollama.com/faq) إعداد ⁨OLLAMA⁩_⁨HOST⁩. لا تفتحه إلا لشبكة موثوقة.
+- <strong>اشترِ ⁨Mac Mini M4⁩ إذا</strong> أردت جهازاً هادئاً وصغيراً وقليل الاستهلاك للذكاء الاصطناعي المحلي، وتستخدم أجهزة ⁨Apple⁩، وتتسع ⁨16-64GB⁩ لنماذجك.
+- <strong>اختر حاسوباً ببطاقة ⁨GPU⁩ منفصلة إذا</strong> احتجت أقصى عدد توكنات في الثانية (كثير من محركات الاستدلال تدعم ⁨CUDA⁩ أولاً)، أو أردت ترقية ⁨RAM⁩ أو إضافة بطاقة ثانية لاحقاً، أو خططت لإعداد متعدد البطاقات لنماذج ⁨70B+⁩.
+- <strong>إذا كان ⁨M4⁩ بسعة ⁨24GB⁩ أرخص بوضوح من ⁨Mac mini⁩ بشريحة ⁨M6⁩، فهو لا يزال شراءً جيداً للنماذج المحلية.</strong> إذا تقارب السعر فاشترِ الطراز الجديد. وإذا كانت السرعة أهم من الحجم والاستهلاك، فإن نظاماً ببطاقة ⁨NVIDIA⁩ منفصلة أسرع غالباً للنماذج التي تتسع لها ذاكرتها؛ راجع <a href="/ar/loca
+- السعة الموصى بها ⁨24GB⁩: تتسع لنماذج ⁨7-8B⁩ بهامش ولمعظم نماذج ⁨14B⁩ بتكميم ⁨Q4⁩. لنماذج فئة ⁨30B⁩ اشترِ ⁨48⁩ أو ⁨64GB⁩ مع ⁨M4 Pro⁩. اختر حسب أكبر نموذج تتوقعه لأن الذاكرة ثابتة.
+- متجر ⁨Apple⁩ يعرض الآن ⁨Mac mini⁩ بشريحة ⁨M6⁩ (من ⁨899⁩ دولاراً) و⁨M5 Pro⁩ (من ⁨1,699⁩ دولاراً) فقط. يبقى ⁨M4⁩ معقولاً إذا كان أرخص بوضوح؛ وإذا كان الفرق صغيراً فالشريحة الأحدث غالباً أفضل على المدى الطويل.
+- أي نموذج أشغّل حسب سعة ذاكرة ⁨Mac mini⁩؟
+- كنقطة بداية: ⁨qwen3:8b⁩ على ⁨16GB⁩، و⁨qwen3:14b⁩ على ⁨24GB⁩، و⁨qwen3.6:27b⁩ على ⁨32GB⁩، و⁨qwen3.6:35b⁩ على ⁨48⁩ أو ⁨64GB⁩. يستند ذلك إلى أحجام التنزيل في ⁨Ollama⁩ مع مساحة لنظام ⁨macOS⁩ والسياق؛ لم تختبرها ⁨PromptQuorum⁩ على هذه الأجهزة.
+- [دعم ⁨Apple⁩: المواصفات التقنية لجهاز ⁨Mac mini⁩ (⁨2024⁩)](https://support.apple.com/en-us/121555)
+- [⁨Apple Newsroom⁩: جهاز ⁨Mac mini⁩ بشريحتي ⁨M6⁩ و⁨M5 Pro⁩](https://www.apple.com/newsroom/2026/08/apple-unveils-a-more-powerful-mac-mini-featuring-the-all-new-m6-and-m5-pro/)
+- [مكتبة ⁨Ollama⁩: أحجام نماذج ⁨qwen3⁩ و⁨qwen3.6⁩](https://ollama.com/library/qwen3.6/tags)
+- [⁨Gorime⁩: مراجعة ⁨Mac mini M5 Pro⁩ (باليابانية)](https://gori.me/?p=170492)
+- 네, 확실히 할인된 Mac Mini M4라면 지금도 로컬 LLM을 실행하기에 충분합니다. Apple 스토어에는 이제 M6와 M5 Pro 모델만 있으므로 M4는 재고, 리퍼비시 또는 중고 제품입니다. 14B급 모델에는 24GB를 선택하십시오. 메모리는 업그레이드할 수 없습니다. M4는 16·24·32GB, M4 Pro는 24·48·64GB입니다.
+- Mac Mini M4는 통합 메모리를 사용합니다. 하나의 RAM 풀을 CPU와 GPU가 공유하므로 별도 GPU가 있는 미니 PC처럼 따로 분리된 VRAM이 없습니다. 중요한 질문은 두 가지입니다. 어떤 메모리 용량을 살 것인지, 그리고 2026년 9월 22일부터 판매 중인 M6 또는 M5 Pro Mac mini를 선택할 것인지입니다.
+- 네, 좋은 가격이라면 소형 로컬 LLM 용도에 적합합니다. Apple이 M4를 M6와 M5 Pro 모델로 교체했으므로 M4는 확실히 할인된 경우에만 구매하십시오. 가성비 구성은 24GB 통합 메모리입니다. 14B급을 넘으면 CPU 속도보다 메모리가 중요합니다.
+- M6·M5 Pro Mac mini는 2026년 9월 22일부터 판매 중입니다(M6 1,499,000원부터, M5 Pro 2,990,000원부터). M4 구매 전에 비교하십시오.
+- 더 큰 모델: M4 Pro는 48GB 또는 64GB까지 지원하며 Q4 기준 30B급을 실행합니다. 모델이 VRAM에 들어간다면 외장 NVIDIA GPU가 더 빠른 경우가 많습니다.
+- Apple이 M4 라인업을 교체했습니다. M6 Mac mini(1,499,000원부터)와 M5 Pro Mac mini(2,990,000원부터)가 2026년 9월 22일부터 판매 중입니다.
+- 24GB 통합 메모리의 Mac Mini M4는 별도 VRAM 한계 없이 7-8B 모델을 원활히 실행하는 로컬 LLM용 가성비 구성이지만, Apple의 신형 M6/M5 Pro 세대 가격과 반드시 비교해야 합니다.
+- 구매 조건: 주로 7B-14B 모델을 쓰고, 드라이버 설정 없이 Ollama나 LM Studio를 원하며, 찾은 M4 24GB가 M6 Mac mini(16GB 1,499,000원부터)보다 확실히 저렴한 경우.
+- 건너뛸 조건: 30B 이상 모델을 자주 실행할 계획이거나(48GB·64GB 또는 외장 NVIDIA GPU 선택), M4 가격이 신모델보다 확실히 저렴하지 않은 경우.
+- M4는 16·24·32GB에 메모리 대역폭 120GB/s, M4 Pro는 24·48·64GB에 273GB/s입니다. 표의 모델 크기는 [Ollama](https://ollama.com/library/qwen3/tags) 다운로드 크기이며 테스트 결과가 아닙니다. PromptQuorum은 이 Mac들에서 테스트하지 않았습니다.
+- <strong>기본 M4는 가성비 선택이며, M4 Pro는 더 빠른 GPU, 두 배 이상의 메모리 대역폭, 48GB·64GB 용량을 더합니다.</strong> M4는 16·24·32GB(120GB/s), M4 Pro는 24·48·64GB(273GB/s)입니다. 둘 다 24GB 구성이 있으므로 판매 정보에서 칩을 확인하십시오.
+- 예산이 빠듯하고 7-14B에 머문다면 기본 M4를 선택하십시오. 더 빠른 토큰 생성이나 30B급 모델이 필요하면 M4 Pro를 선택하십시오.
+- <strong>M6·M5 Pro를 탑재한 신형 Mac mini는 2026년 9월 22일부터 판매 중이며, 국내 가격은 1,499,000원과 2,990,000원부터입니다.</strong> M6는 16·24·32GB(16GB는 153GB/s, 그 이상은 170GB/s), M5 Pro는 24·48·64GB(307GB/s)입니다. Apple은 LM Studio에서 M6의 LLM 프롬프트 처리가 M4보다 최대 4.8배 빠르다고 밝혔습니다.
+- 일본 사이트 [Gorime은 24GB M5 Pro Mac mini를 테스트](https://gori.me/?p=170492)했습니다. Ollama에서 qwen2.5 7B는 약 56토큰/초, 14B는 약 30, 32B는 스왑이 발생해 2 미만이었습니다. 모델 크기의 한계는 칩뿐 아니라 메모리 용량이 정합니다. PromptQuorum은 이를 테스트하지 않았습니다.
+- 단지 구형이라는 이유로 M4를 사지 마십시오. 제시된 가격을 M6·M5 Pro 가격과 비교하고, 차이가 작다면 대체로 신형 칩이 더 나은 선택입니다.
+- 1,499,000원부터 (M6) / 2,990,000원부터 (M5 Pro)
+- 일반적인 흐름은 Ollama나 LM Studio를 설치하고 모델을 내려받아 실행하는 것입니다. Metal 가속은 자동입니다. MLX는 Python에 익숙한 사용자를 위한 Apple의 프레임워크이며, Ollama는 간단한 시작점입니다.
+- Ollama로 시험하려면 ollama run qwen3:8b을 실행한 뒤 ollama ps로 메모리 사용량을 확인하십시오. 홈 서버로 쓸 경우 Ollama는 기본적으로 해당 Mac에서만 접속할 수 있습니다. [Ollama FAQ](https://docs.ollama.com/faq)에서 OLLAMA_HOST 설정을 안내합니다. 신뢰할 수 있는 네트워크에만 여십시오.
+- <strong>다음이라면 M4 Mac Mini를 구매하십시오:</strong> 조용하고 작은 저전력 로컬 AI 기기를 원하고, 이미 Apple 기기를 쓰며, 목표 모델이 16-64GB에 들어가는 경우.
+- <strong>다음이라면 외장 GPU가 있는 PC를 선택하십시오:</strong> 초당 토큰 수를 최대로 원하거나(많은 추론 엔진이 CUDA를 먼저 지원), 나중에 RAM 증설이나 두 번째 GPU 추가를 원하거나, 70B 이상 모델용 다중 GPU 구성을 계획하는 경우.
+- <strong>M4 24GB가 M6 Mac mini보다 확실히 저렴하다면 로컬 LLM용으로 여전히 견고한 선택입니다.</strong> 가격이 비슷하면 신모델을 구매하십시오. 크기와 전력보다 속도가 중요하고 모델이 VRAM에 들어간다면 외장 NVIDIA GPU 시스템이 더 빠른 경우가 많습니다. <a href="/ko/local-llms/apple-silicon-vs-nvidia-gpu-local-llm">Apple Silicon 대 NVIDIA GPU 비교</a>를 참고하십시오.
+- 권장 용량은 24GB입니다. 7-8B 모델에 여유가 있고 Q4 기준 대부분의 14B 모델을 처리합니다. 30B급은 M4 Pro의 48GB 또는 64GB를 선택하십시오. 메모리는 구매 시 고정되므로 사용할 최대 모델에 맞추십시오.
+- Apple 스토어에는 이제 M6(1,499,000원부터)와 M5 Pro(2,990,000원부터) Mac mini만 있습니다. M4가 확실히 저렴하면 여전히 합리적이며, 차이가 작다면 대체로 신형 칩이 장기적으로 낫습니다.
+- Mac mini 메모리 용량별로 어떤 모델을 실행해야 합니까?
+- 시작점으로 16GB는 qwen3:8b, 24GB는 qwen3:14b, 32GB는 qwen3.6:27b, 48GB·64GB는 qwen3.6:35b입니다. Ollama 다운로드 크기에 macOS와 컨텍스트 여유를 더한 기준이며, PromptQuorum은 이 Mac들에서 테스트하지 않았습니다.
+- [Apple 지원: Mac mini(2024) 기술 사양](https://support.apple.com/en-us/121555)
+- [Apple Newsroom: M6·M5 Pro Mac mini](https://www.apple.com/kr/newsroom/2026/08/apple-unveils-a-more-powerful-mac-mini-featuring-the-all-new-m6-and-m5-pro/)
+- [Ollama 라이브러리: qwen3·qwen3.6 모델 크기](https://ollama.com/library/qwen3.6/tags)
+- [Gorime: M5 Pro Mac mini 리뷰(일본어)](https://gori.me/?p=170492)
