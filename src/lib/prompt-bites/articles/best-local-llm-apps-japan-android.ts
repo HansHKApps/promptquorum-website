@@ -32,7 +32,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         updatedDate: '2026-10',
       },
       de: {
-        question: 'Welche lokalen LLM-Apps für Android sind in Japan am beliebtesten?',
+        question: 'Welche lokalen LLM-Apps für Android sind für Japan am besten geeignet?',
         answer: 'PocketPal AI ist der beste Einstieg für Android in Japan: Die App lässt sich aus Google Play installieren und lädt jedes GGUF-Modell, darunter Llama-3-ELYZA-JP-8B und Qwen3.5. MLC Chat (GitHub-APK) und Termux + Ollama eignen sich für eine feste Modellliste oder die komplette Ollama-Bibliothek.',
         bullets: [
           'PocketPal AI: Installation über Google Play, beliebige GGUF-Modelle, volle Japanisch-Eingabe',
@@ -52,7 +52,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         updatedDate: '2026-10',
       },
       ja: {
-        question: '日本で人気のAndroidローカルLLMアプリは？',
+        question: '日本で使うAndroidローカルLLMアプリはどれがよい？',
         answer: '日本のAndroidでは、Google Playから入れられ、Llama-3-ELYZA-JP-8BやQwen3.5を含む任意のGGUFモデルを読み込めるPocketPal AIが最初の選択肢です。モデル一覧が固定のMLC Chat（GitHubのAPK）や、Ollamaライブラリ全体を使えるTermux + Ollamaは用途が限られます。',
         bullets: [
           'PocketPal AI：Google Playから導入、任意のGGUFモデル、日本語入力に完全対応',
@@ -62,7 +62,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         updatedDate: '2026-10',
       },
       zh: {
-        question: '日本最受欢迎的Android本地LLM应用是什么？',
+        question: '在日本用哪款Android本地LLM应用比较好？',
         answer: '在日本的Android设备上，PocketPal AI是最佳起点：可从Google Play安装，并加载任意GGUF模型，包括Llama-3-ELYZA-JP-8B和Qwen3.5。MLC Chat（GitHub的APK）和Termux + Ollama分别适合接受固定模型列表或需要完整Ollama库的用户。',
         bullets: [
           'PocketPal AI：从Google Play安装，支持任意GGUF模型，完整支持日语输入',
@@ -87,7 +87,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       body1: {
         title: 'The 3 Best Apps for Local LLMs on Android in Japan',
         content: [
-          '<strong>Three Android routes run Japanese-capable local LLMs offline: PocketPal AI, MLC Chat, and Termux + Ollama.</strong> After the model download, prompts are processed on the device and no conversation text is sent to a cloud server, which keeps personal conversations out of third-party provision questions under APPI (個人情報保護法, Japan\'s Personal Information Protection Act). This is a technical description, not legal advice.',
+          '<strong>Three Android routes run Japanese-capable local LLMs offline: PocketPal AI, MLC Chat, and Termux + Ollama.</strong> After the model download, prompts are processed on the device and no conversation text is sent to a cloud server, which keeps personal conversations out of third-party provision questions under APPI (個人情報保護法, Japan\'s Personal Information Protection Act). This is a technical description, not legal advice. This applies to running a downloaded model; it does not cover optional remote-server or sharing features, so check each app\'s settings.',
           'PocketPal AI (MIT licence) installs from [Google Play](https://play.google.com/store/apps/details?id=com.pocketpalai) and loads GGUF files from Hugging Face, so Llama-3-ELYZA-JP-8B and Qwen3.5 run without waiting for an app update. Latest release: v1.20.0 on October 14, 2026 ([GitHub releases](https://github.com/a-ghorbani/pocketpal-ai/releases)). Setup needs a manual model download. See the <a href="/prompt-bites/run-local-llm-on-xperia-japan" class="text-primary hover:underline">Xperia local LLM guide</a> for device-specific RAM and storage tips.',
           '[MLC Chat](https://github.com/mlc-ai/mlc-llm) is not on Google Play. MLC distributes the Android app as a demo APK on [GitHub](https://llm.mlc.ai/docs/deploy/android.html) that requires installing from unknown sources, and its docs describe that APK as built for a Samsung S23 (Snapdragon 8 Gen 2). It runs only models from its prebuilt list; no Japanese-specific model is confirmed there. The MLC LLM repository was last updated on October 6, 2026, but the Android app folder last changed on April 22, 2026. See the [MLC Chat review](/power-local-llm/mlc-chat-review).',
           'Termux + Ollama needs a terminal but offers the full [Ollama](https://ollama.com) library. Install Termux from F-Droid or GitHub, because its README calls the Google Play build experimental ([Termux on GitHub](https://github.com/termux/termux-app), last updated September 26, 2026). Ollama itself is at v0.40.6 (October 16, 2026), and the Termux package builds 0.40.3.',
@@ -99,7 +99,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             type: 'plain-terms',
-            text: 'A local LLM app runs an AI language model on your phone without internet. Your conversations stay on the device and are not sent to a cloud server.',
+            text: 'A local LLM app runs an AI language model on your phone without internet. Your conversations stay on the device and are not sent to a cloud server. This applies to running a downloaded model; it does not cover optional remote-server or sharing features, so check each app\'s settings.',
           },
         ],
         columns: ['App', 'Install', 'Japanese model route'],
@@ -155,7 +155,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         faqs: [
           {
             q: 'Do Japanese local LLM models work offline?',
-            a: 'Yes. After the initial download, models run fully offline in PocketPal AI, MLC Chat and Termux + Ollama. Llama-3-ELYZA-JP-8B loads in PocketPal AI as a GGUF; Qwen3.5 runs through Ollama in Termux. No prompt text is sent to a server.',
+            a: 'Yes. After the initial download, models run fully offline in PocketPal AI, MLC Chat and Termux + Ollama. Llama-3-ELYZA-JP-8B loads in PocketPal AI as a GGUF; Qwen3.5 runs through Ollama in Termux. No prompt text is sent to a server. This applies to running a downloaded model; it does not cover optional remote-server or sharing features, so check each app\'s settings.',
           },
           {
             q: 'Which model runs best on a phone with 6 GB RAM?',
@@ -171,7 +171,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'What are the APPI benefits of running a local LLM?',
-            a: 'Under APPI (個人情報保護法), personal data processed by a cloud AI may require a third-party provision notice and user consent. Running a local LLM means your conversation data never leaves the device, so there is no cloud storage or third-party transfer for personal-use applications. This is not legal advice.',
+            a: 'Under APPI (個人情報保護法), personal data processed by a cloud AI may require a third-party provision notice and user consent. Running a local LLM means your conversation data never leaves the device, so there is no cloud storage or third-party transfer for personal-use applications. This is not legal advice. This applies to running a downloaded model; it does not cover optional remote-server or sharing features, so check each app\'s settings.',
           },
           {
             q: 'Can you use Japanese voice input with these LLM apps?',
@@ -196,7 +196,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     designSkin: 'hub',
     theme: 'Tool Comparisons',
     heroImage: '/images/best-local-llm-apps-japan-android-overview-hero-de.webp',
-    title: 'Welche lokalen LLM-Apps für Android sind in Japan am beliebtesten?',
+    title: 'Welche lokalen LLM-Apps für Android sind für Japan am besten geeignet?',
     seoTitle: 'Beste lokale LLM-Apps für Android in Japan (2026)',
     metaDescription: 'PocketPal AI, MLC Chat und Termux + Ollama führen japanische LLMs offline auf Android aus. Qwen3.5 4B/9B und Llama-3-ELYZA-JP-8B nach RAM, Setup und APPI im Vergleich.',
     publishDate: '2026-05-27',
@@ -212,7 +212,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     is_living_page: false,
     quickAnswerTop: {
       de: {
-        question: 'Welche lokalen LLM-Apps für Android sind in Japan am beliebtesten?',
+        question: 'Welche lokalen LLM-Apps für Android sind für Japan am besten geeignet?',
         answer: 'PocketPal AI ist der beste Einstieg für Android in Japan: Die App lässt sich aus Google Play installieren und lädt jedes GGUF-Modell, darunter Llama-3-ELYZA-JP-8B und Qwen3.5. MLC Chat (GitHub-APK) und Termux + Ollama eignen sich für eine feste Modellliste oder die komplette Ollama-Bibliothek.',
         bullets: [
           'PocketPal AI: Installation über Google Play, beliebige GGUF-Modelle, volle Japanisch-Eingabe',
@@ -237,7 +237,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       body1: {
         title: 'Die 3 besten Apps für lokale LLMs auf Android in Japan',
         content: [
-          '<strong>Drei Android-Wege führen japanischfähige lokale LLMs offline aus: PocketPal AI, MLC Chat und Termux + Ollama.</strong> Nach dem Modell-Download werden Eingaben auf dem Gerät verarbeitet, und kein Gesprächstext geht an einen Cloud-Server. Damit entfallen für persönliche Gespräche Fragen der Drittübermittlung nach dem APPI (個人情報保護法, Japans Datenschutzgesetz). Das ist eine technische Beschreibung, keine Rechtsberatung.',
+          '<strong>Drei Android-Wege führen japanischfähige lokale LLMs offline aus: PocketPal AI, MLC Chat und Termux + Ollama.</strong> Nach dem Modell-Download werden Eingaben auf dem Gerät verarbeitet, und kein Gesprächstext geht an einen Cloud-Server. Damit entfallen für persönliche Gespräche Fragen der Drittübermittlung nach dem APPI (個人情報保護法, Japans Datenschutzgesetz). Das ist eine technische Beschreibung, keine Rechtsberatung. Das gilt für den Betrieb eines heruntergeladenen Modells, nicht für optionale Funktionen mit entfernten Servern oder zum Teilen; prüfen Sie die Einstellungen der jeweiligen App.',
           'PocketPal AI (MIT-Lizenz) wird über [Google Play](https://play.google.com/store/apps/details?id=com.pocketpalai) installiert und lädt GGUF-Dateien von Hugging Face, sodass Llama-3-ELYZA-JP-8B und Qwen3.5 ohne App-Update laufen. Aktuelle Version: v1.20.0 vom 14. Oktober 2026 ([GitHub Releases](https://github.com/a-ghorbani/pocketpal-ai/releases)). Die Einrichtung erfordert einen manuellen Modell-Download. Gerätespezifische RAM- und Speichertipps finden Sie im <a href="/de/prompt-bites/run-local-llm-on-xperia-japan" class="text-primary hover:underline">Xperia-LLM-Leitfaden</a>.',
           '[MLC Chat](https://github.com/mlc-ai/mlc-llm) ist nicht in Google Play. MLC verteilt die Android-App als Demo-APK auf [GitHub](https://llm.mlc.ai/docs/deploy/android.html); sie erfordert die Installation aus unbekannten Quellen, und laut Dokumentation ist diese APK für ein Samsung S23 (Snapdragon 8 Gen 2) gebaut. Sie führt nur Modelle aus der vorgefertigten Liste aus; ein japanspezifisches Modell ist dort nicht bestätigt. Das MLC-LLM-Repository wurde zuletzt am 6. Oktober 2026 aktualisiert, der Android-App-Ordner zuletzt am 22. April 2026. Siehe den [MLC-Chat-Test](/de/power-local-llm/mlc-chat-review).',
           'Termux + Ollama erfordert ein Terminal, bietet dafür die komplette [Ollama](https://ollama.com)-Bibliothek. Installieren Sie Termux aus F-Droid oder von GitHub, da die README die Google-Play-Version als experimentell bezeichnet ([Termux auf GitHub](https://github.com/termux/termux-app), zuletzt aktualisiert am 26. September 2026). Ollama selbst steht bei v0.40.6 (16. Oktober 2026), das Termux-Paket baut 0.40.3.',
@@ -249,7 +249,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             type: 'plain-terms',
-            text: 'Eine lokale LLM-App führt ein KI-Sprachmodell ohne Internet auf Ihrem Smartphone aus. Ihre Gespräche bleiben auf dem Gerät und werden nicht an einen Cloud-Server gesendet.',
+            text: 'Eine lokale LLM-App führt ein KI-Sprachmodell ohne Internet auf Ihrem Smartphone aus. Ihre Gespräche bleiben auf dem Gerät und werden nicht an einen Cloud-Server gesendet. Das gilt für den Betrieb eines heruntergeladenen Modells, nicht für optionale Funktionen mit entfernten Servern oder zum Teilen; prüfen Sie die Einstellungen der jeweiligen App.',
           },
         ],
         columns: ['App', 'Installation', 'Japanische Modelle'],
@@ -305,7 +305,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         faqs: [
           {
             q: 'Funktionieren japanische lokale LLM-Modelle offline?',
-            a: 'Ja. Nach dem ersten Download laufen Modelle in PocketPal AI, MLC Chat und Termux + Ollama vollständig offline. Llama-3-ELYZA-JP-8B lässt sich in PocketPal AI als GGUF laden; Qwen3.5 läuft über Ollama in Termux. Es wird kein Prompt-Text an einen Server gesendet.',
+            a: 'Ja. Nach dem ersten Download laufen Modelle in PocketPal AI, MLC Chat und Termux + Ollama vollständig offline. Llama-3-ELYZA-JP-8B lässt sich in PocketPal AI als GGUF laden; Qwen3.5 läuft über Ollama in Termux. Es wird kein Prompt-Text an einen Server gesendet. Das gilt für den Betrieb eines heruntergeladenen Modells, nicht für optionale Funktionen mit entfernten Servern oder zum Teilen; prüfen Sie die Einstellungen der jeweiligen App.',
           },
           {
             q: 'Welches Modell läuft am besten auf einem Smartphone mit 6 GB RAM?',
@@ -321,7 +321,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'Welche APPI-Vorteile bietet ein lokales LLM?',
-            a: 'Nach dem APPI (個人情報保護法) kann die Cloud-Verarbeitung personenbezogener Daten eine Benachrichtigung über die Weitergabe an Dritte und eine Nutzereinwilligung erfordern. Bei einem lokalen LLM verlässt kein Gesprächsdatum das Gerät — kein Cloud-Speicher und keine Weitergabe an Dritte bei privater Nutzung. Das ist keine Rechtsberatung.',
+            a: 'Nach dem APPI (個人情報保護法) kann die Cloud-Verarbeitung personenbezogener Daten eine Benachrichtigung über die Weitergabe an Dritte und eine Nutzereinwilligung erfordern. Bei einem lokalen LLM verlässt kein Gesprächsdatum das Gerät — kein Cloud-Speicher und keine Weitergabe an Dritte bei privater Nutzung. Das ist keine Rechtsberatung. Das gilt für den Betrieb eines heruntergeladenen Modells, nicht für optionale Funktionen mit entfernten Servern oder zum Teilen; prüfen Sie die Einstellungen der jeweiligen App.',
           },
           {
             q: 'Kann man japanische Spracheingabe mit diesen LLM-Apps nutzen?',
@@ -387,7 +387,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       body1: {
         title: 'Les 3 meilleures apps pour LLM locaux sur Android au Japon',
         content: [
-          '<strong>Trois voies Android exécutent des LLM locaux compatibles japonais hors ligne : PocketPal AI, MLC Chat et Termux + Ollama.</strong> Après le téléchargement du modèle, les requêtes sont traitées sur l\'appareil et aucun texte de conversation n\'est envoyé à un serveur cloud, ce qui écarte pour les conversations personnelles les questions de transmission à des tiers au regard de l\'APPI (個人情報保護法, loi japonaise sur la protection des informations personnelles). Il s\'agit d\'une description technique, non d\'un conseil juridique.',
+          '<strong>Trois voies Android exécutent des LLM locaux compatibles japonais hors ligne : PocketPal AI, MLC Chat et Termux + Ollama.</strong> Après le téléchargement du modèle, les requêtes sont traitées sur l\'appareil et aucun texte de conversation n\'est envoyé à un serveur cloud, ce qui écarte pour les conversations personnelles les questions de transmission à des tiers au regard de l\'APPI (個人情報保護法, loi japonaise sur la protection des informations personnelles). Il s\'agit d\'une description technique, non d\'un conseil juridique. Cela vaut pour l’exécution d’un modèle téléchargé, pas pour les fonctions optionnelles de serveur distant ou de partage ; vérifiez les réglages de chaque application.',
           'PocketPal AI (licence MIT) s\'installe depuis [Google Play](https://play.google.com/store/apps/details?id=com.pocketpalai) et charge des fichiers GGUF depuis Hugging Face ; Llama-3-ELYZA-JP-8B et Qwen3.5 fonctionnent donc sans attendre une mise à jour de l\'app. Dernière version : v1.20.0 du 14 octobre 2026 ([versions GitHub](https://github.com/a-ghorbani/pocketpal-ai/releases)). La configuration demande un téléchargement manuel du modèle. Consultez le <a href="/fr/prompt-bites/run-local-llm-on-xperia-japan" class="text-primary hover:underline">guide LLM local pour Xperia</a> pour les conseils de RAM et de stockage par appareil.',
           '[MLC Chat](https://github.com/mlc-ai/mlc-llm) n\'est pas sur Google Play. MLC distribue l\'app Android sous forme d\'APK de démonstration sur [GitHub](https://llm.mlc.ai/docs/deploy/android.html), à installer depuis des sources inconnues ; sa documentation indique que cet APK est compilé pour un Samsung S23 (Snapdragon 8 Gen 2). Elle n\'exécute que les modèles de sa liste préconstruite ; aucun modèle spécifique au japonais n\'y est confirmé. Le dépôt MLC LLM a été mis à jour pour la dernière fois le 6 octobre 2026, mais le dossier de l\'app Android le 22 avril 2026. Voir le [test de MLC Chat](/fr/power-local-llm/mlc-chat-review).',
           'Termux + Ollama exige un terminal mais donne accès à toute la bibliothèque [Ollama](https://ollama.com). Installez Termux depuis F-Droid ou GitHub, car son README qualifie la version Google Play d\'expérimentale ([Termux sur GitHub](https://github.com/termux/termux-app), dernière mise à jour le 26 septembre 2026). Ollama est en v0.40.6 (16 octobre 2026) et le paquet Termux compile la 0.40.3.',
@@ -399,7 +399,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             type: 'plain-terms',
-            text: 'Une app LLM locale exécute un modèle de langage IA sur votre téléphone sans internet. Vos conversations restent sur l\'appareil et ne sont pas envoyées à un serveur cloud.',
+            text: 'Une app LLM locale exécute un modèle de langage IA sur votre téléphone sans internet. Vos conversations restent sur l\'appareil et ne sont pas envoyées à un serveur cloud. Cela vaut pour l’exécution d’un modèle téléchargé, pas pour les fonctions optionnelles de serveur distant ou de partage ; vérifiez les réglages de chaque application.',
           },
         ],
         columns: ['App', 'Installation', 'Modèles japonais'],
@@ -455,7 +455,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         faqs: [
           {
             q: 'Les modèles LLM locaux japonais fonctionnent-ils hors ligne ?',
-            a: 'Oui. Après le téléchargement initial, les modèles fonctionnent entièrement hors ligne dans PocketPal AI, MLC Chat et Termux + Ollama. Llama-3-ELYZA-JP-8B se charge dans PocketPal AI au format GGUF ; Qwen3.5 passe par Ollama dans Termux. Aucun texte de prompt n\'est envoyé à un serveur.',
+            a: 'Oui. Après le téléchargement initial, les modèles fonctionnent entièrement hors ligne dans PocketPal AI, MLC Chat et Termux + Ollama. Llama-3-ELYZA-JP-8B se charge dans PocketPal AI au format GGUF ; Qwen3.5 passe par Ollama dans Termux. Aucun texte de prompt n\'est envoyé à un serveur. Cela vaut pour l’exécution d’un modèle téléchargé, pas pour les fonctions optionnelles de serveur distant ou de partage ; vérifiez les réglages de chaque application.',
           },
           {
             q: 'Quel modèle convient le mieux à un téléphone de 6 Go de RAM ?',
@@ -471,7 +471,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'Quels sont les avantages APPI d\'un LLM local ?',
-            a: 'Selon l\'APPI (個人情報保護法), le traitement de données personnelles par une IA cloud peut exiger une notification de transmission à un tiers et le consentement de l\'utilisateur. Avec un LLM local, vos données de conversation ne quittent jamais l\'appareil : pas de stockage cloud ni de transfert à un tiers pour un usage personnel. Ce n\'est pas un conseil juridique.',
+            a: 'Selon l\'APPI (個人情報保護法), le traitement de données personnelles par une IA cloud peut exiger une notification de transmission à un tiers et le consentement de l\'utilisateur. Avec un LLM local, vos données de conversation ne quittent jamais l\'appareil : pas de stockage cloud ni de transfert à un tiers pour un usage personnel. Ce n\'est pas un conseil juridique. Cela vaut pour l’exécution d’un modèle téléchargé, pas pour les fonctions optionnelles de serveur distant ou de partage ; vérifiez les réglages de chaque application.',
           },
           {
             q: 'Peut-on utiliser la saisie vocale japonaise avec ces apps LLM ?',
@@ -496,7 +496,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     designSkin: 'hub',
     theme: 'Tool Comparisons',
     heroImage: '/images/best-local-llm-apps-japan-android-overview-hero-ja.webp',
-    title: '日本で人気のAndroidローカルLLMアプリは？',
+    title: '日本で使うAndroidローカルLLMアプリはどれがよい？',
     seoTitle: '日本のAndroid向けローカルLLMアプリ比較（2026）',
     metaDescription: 'PocketPal AI、MLC Chat、Termux + OllamaでAndroidでも日本語LLMをオフライン実行。Qwen3.5 4B/9BとLlama-3-ELYZA-JP-8BをRAM・手順・APPIで比較。',
     publishDate: '2026-05-27',
@@ -512,7 +512,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     is_living_page: false,
     quickAnswerTop: {
       ja: {
-        question: '日本で人気のAndroidローカルLLMアプリは？',
+        question: '日本で使うAndroidローカルLLMアプリはどれがよい？',
         answer: '日本のAndroidでは、Google Playから入れられ、Llama-3-ELYZA-JP-8BやQwen3.5を含む任意のGGUFモデルを読み込めるPocketPal AIが最初の選択肢です。モデル一覧が固定のMLC Chat（GitHubのAPK）や、Ollamaライブラリ全体を使えるTermux + Ollamaは用途が限られます。',
         bullets: [
           'PocketPal AI：Google Playから導入、任意のGGUFモデル、日本語入力に完全対応',
@@ -537,7 +537,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       body1: {
         title: '日本のAndroidでローカルLLMを動かす3つのアプリ',
         content: [
-          '<strong>日本語対応のローカルLLMをオフラインで動かすAndroidの方法は、PocketPal AI、MLC Chat、Termux + Ollamaの3つです。</strong>モデルのダウンロード後は端末内で処理され、会話テキストがクラウドサーバーに送信されないため、個人的な会話についてAPPI（個人情報保護法）上の第三者提供の問題を避けられます。これは技術的な説明であり、法的助言ではありません。',
+          '<strong>日本語対応のローカルLLMをオフラインで動かすAndroidの方法は、PocketPal AI、MLC Chat、Termux + Ollamaの3つです。</strong>モデルのダウンロード後は端末内で処理され、会話テキストがクラウドサーバーに送信されないため、個人的な会話についてAPPI（個人情報保護法）上の第三者提供の問題を避けられます。これは技術的な説明であり、法的助言ではありません。これはダウンロードしたモデルを実行する場合の説明で、任意のリモートサーバー接続や共有機能は対象外です。各アプリの設定を確認してください。',
           'PocketPal AI（MITライセンス）は[Google Play](https://play.google.com/store/apps/details?id=com.pocketpalai)から導入でき、Hugging FaceのGGUFファイルを読み込めるため、Llama-3-ELYZA-JP-8BやQwen3.5をアプリの更新を待たずに使えます。最新版はv1.20.0（2026年10月14日、[GitHubリリース](https://github.com/a-ghorbani/pocketpal-ai/releases)）。モデルは手動でダウンロードする必要があります。端末ごとのRAMとストレージの目安は<a href="/ja/prompt-bites/run-local-llm-on-xperia-japan" class="text-primary hover:underline">Xperia向けローカルLLMガイド</a>を参照してください。',
           '[MLC Chat](https://github.com/mlc-ai/mlc-llm)はGoogle Playにありません。MLCはAndroid版を[GitHub](https://llm.mlc.ai/docs/deploy/android.html)でデモ用APKとして配布しており、提供元不明のアプリのインストールが必要で、ドキュメントではSamsung S23（Snapdragon 8 Gen 2）向けにビルドされたAPKと説明されています。実行できるのは構築済みモデル一覧のモデルのみで、日本語特化モデルは確認できていません。MLC LLMリポジトリの最終更新は2026年10月6日ですが、Androidアプリのフォルダの最終更新は2026年4月22日です。[MLC Chatレビュー](/ja/power-local-llm/mlc-chat-review)も参照してください。',
           'Termux + Ollamaはターミナル操作が必要ですが、[Ollama](https://ollama.com)ライブラリ全体を使えます。READMEがGoogle Play版を実験的としているため、TermuxはF-DroidまたはGitHubから導入してください（[GitHubのTermux](https://github.com/termux/termux-app)、最終更新2026年9月26日）。Ollama本体はv0.40.6（2026年10月16日）で、Termuxのパッケージは0.40.3をビルドしています。',
@@ -549,7 +549,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             type: 'plain-terms',
-            text: 'ローカルLLMアプリは、インターネットなしでスマートフォン上でAI言語モデルを実行します。会話データは端末内にとどまり、クラウドサーバーには送信されません。',
+            text: 'ローカルLLMアプリは、インターネットなしでスマートフォン上でAI言語モデルを実行します。会話データは端末内にとどまり、クラウドサーバーには送信されません。これはダウンロードしたモデルを実行する場合の説明で、任意のリモートサーバー接続や共有機能は対象外です。各アプリの設定を確認してください。',
           },
         ],
         columns: ['アプリ', '導入方法', '日本語モデル'],
@@ -601,7 +601,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         faqs: [
           {
             q: '日本語のローカルLLMモデルはオフラインで動作しますか？',
-            a: 'はい。初回ダウンロード後は、PocketPal AI、MLC Chat、Termux + Ollamaのいずれでも完全オフラインで動作します。Llama-3-ELYZA-JP-8BはPocketPal AIにGGUFとして読み込め、Qwen3.5はTermux上のOllama経由で動きます。プロンプトのテキストはサーバーに送信されません。',
+            a: 'はい。初回ダウンロード後は、PocketPal AI、MLC Chat、Termux + Ollamaのいずれでも完全オフラインで動作します。Llama-3-ELYZA-JP-8BはPocketPal AIにGGUFとして読み込め、Qwen3.5はTermux上のOllama経由で動きます。プロンプトのテキストはサーバーに送信されません。これはダウンロードしたモデルを実行する場合の説明で、任意のリモートサーバー接続や共有機能は対象外です。各アプリの設定を確認してください。',
           },
           {
             q: 'RAM 6 GBのスマートフォンで最も適したモデルは？',
@@ -617,7 +617,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'ローカルLLMを使うとAPPI上どんなメリットがありますか？',
-            a: 'APPI（個人情報保護法）では、クラウドAIが個人データを処理する場合、第三者提供の通知やユーザーの同意が必要になることがあります。ローカルLLMでは会話データが端末の外に出ないため、個人利用ではクラウド保存や第三者への提供が生じません。これは法的助言ではありません。',
+            a: 'APPI（個人情報保護法）では、クラウドAIが個人データを処理する場合、第三者提供の通知やユーザーの同意が必要になることがあります。ローカルLLMでは会話データが端末の外に出ないため、個人利用ではクラウド保存や第三者への提供が生じません。これは法的助言ではありません。これはダウンロードしたモデルを実行する場合の説明で、任意のリモートサーバー接続や共有機能は対象外です。各アプリの設定を確認してください。',
           },
           {
             q: 'これらのLLMアプリで日本語の音声入力は使えますか？',
@@ -683,7 +683,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       body1: {
         title: 'Las 3 mejores apps de LLM local en Android en Japón',
         content: [
-          '<strong>Tres vías en Android ejecutan LLM locales compatibles con japonés sin conexión: PocketPal AI, MLC Chat y Termux + Ollama.</strong> Tras descargar el modelo, las consultas se procesan en el dispositivo y ningún texto de conversación se envía a un servidor en la nube, lo que evita en las conversaciones personales las cuestiones de cesión a terceros bajo la APPI (個人情報保護法, ley japonesa de protección de la información personal). Es una descripción técnica, no asesoramiento jurídico.',
+          '<strong>Tres vías en Android ejecutan LLM locales compatibles con japonés sin conexión: PocketPal AI, MLC Chat y Termux + Ollama.</strong> Tras descargar el modelo, las consultas se procesan en el dispositivo y ningún texto de conversación se envía a un servidor en la nube, lo que evita en las conversaciones personales las cuestiones de cesión a terceros bajo la APPI (個人情報保護法, ley japonesa de protección de la información personal). Es una descripción técnica, no asesoramiento jurídico. Esto se aplica al ejecutar un modelo descargado, no a las funciones opcionales de servidor remoto o de compartir; revisa los ajustes de cada app.',
           'PocketPal AI (licencia MIT) se instala desde [Google Play](https://play.google.com/store/apps/details?id=com.pocketpalai) y carga archivos GGUF de Hugging Face, de modo que Llama-3-ELYZA-JP-8B y Qwen3.5 funcionan sin esperar una actualización de la app. Última versión: v1.20.0 del 14 de octubre de 2026 ([versiones en GitHub](https://github.com/a-ghorbani/pocketpal-ai/releases)). La configuración requiere descargar el modelo manualmente. Consulta la <a href="/es/prompt-bites/run-local-llm-on-xperia-japan" class="text-primary hover:underline">guía de LLM local en Xperia</a> para consejos de RAM y almacenamiento por dispositivo.',
           '[MLC Chat](https://github.com/mlc-ai/mlc-llm) no está en Google Play. MLC distribuye la app de Android como APK de demostración en [GitHub](https://llm.mlc.ai/docs/deploy/android.html), que exige instalar desde fuentes desconocidas; su documentación indica que ese APK está compilado para un Samsung S23 (Snapdragon 8 Gen 2). Solo ejecuta modelos de su lista precompilada; no hay confirmado ningún modelo específico para japonés. El repositorio de MLC LLM se actualizó por última vez el 6 de octubre de 2026, pero la carpeta de la app de Android cambió por última vez el 22 de abril de 2026. Consulta la [reseña de MLC Chat](/es/power-local-llm/mlc-chat-review).',
           'Termux + Ollama requiere una terminal, pero da acceso a toda la biblioteca de [Ollama](https://ollama.com). Instala Termux desde F-Droid o GitHub, porque su README califica la versión de Google Play de experimental ([Termux en GitHub](https://github.com/termux/termux-app), última actualización el 26 de septiembre de 2026). Ollama está en la v0.40.6 (16 de octubre de 2026) y el paquete de Termux compila la 0.40.3.',
@@ -695,7 +695,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             type: 'plain-terms',
-            text: 'Una app de LLM local ejecuta un modelo de lenguaje de IA en tu móvil sin internet. Tus conversaciones se quedan en el dispositivo y no se envían a un servidor en la nube.',
+            text: 'Una app de LLM local ejecuta un modelo de lenguaje de IA en tu móvil sin internet. Tus conversaciones se quedan en el dispositivo y no se envían a un servidor en la nube. Esto se aplica al ejecutar un modelo descargado, no a las funciones opcionales de servidor remoto o de compartir; revisa los ajustes de cada app.',
           },
         ],
         columns: ['App', 'Instalación', 'Modelos en japonés'],
@@ -751,7 +751,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         faqs: [
           {
             q: '¿Funcionan sin conexión los modelos LLM locales en japonés?',
-            a: 'Sí. Tras la descarga inicial, los modelos funcionan totalmente sin conexión en PocketPal AI, MLC Chat y Termux + Ollama. Llama-3-ELYZA-JP-8B se carga en PocketPal AI como GGUF; Qwen3.5 funciona con Ollama en Termux. Ningún texto de prompt se envía a un servidor.',
+            a: 'Sí. Tras la descarga inicial, los modelos funcionan totalmente sin conexión en PocketPal AI, MLC Chat y Termux + Ollama. Llama-3-ELYZA-JP-8B se carga en PocketPal AI como GGUF; Qwen3.5 funciona con Ollama en Termux. Ningún texto de prompt se envía a un servidor. Esto se aplica al ejecutar un modelo descargado, no a las funciones opcionales de servidor remoto o de compartir; revisa los ajustes de cada app.',
           },
           {
             q: '¿Qué modelo funciona mejor en un móvil con 6 GB de RAM?',
@@ -767,7 +767,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: '¿Qué ventajas ofrece un LLM local respecto a la APPI?',
-            a: 'Según la APPI (個人情報保護法), el tratamiento de datos personales por una IA en la nube puede exigir un aviso de cesión a terceros y el consentimiento del usuario. Con un LLM local, tus datos de conversación nunca salen del dispositivo: sin almacenamiento en la nube ni transferencia a terceros en uso personal. No es asesoramiento jurídico.',
+            a: 'Según la APPI (個人情報保護法), el tratamiento de datos personales por una IA en la nube puede exigir un aviso de cesión a terceros y el consentimiento del usuario. Con un LLM local, tus datos de conversación nunca salen del dispositivo: sin almacenamiento en la nube ni transferencia a terceros en uso personal. No es asesoramiento jurídico. Esto se aplica al ejecutar un modelo descargado, no a las funciones opcionales de servidor remoto o de compartir; revisa los ajustes de cada app.',
           },
           {
             q: '¿Se puede usar la entrada de voz en japonés con estas apps?',
@@ -833,7 +833,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       body1: {
         title: 'Os 3 melhores apps de LLM local no Android no Japão',
         content: [
-          '<strong>Três caminhos no Android executam LLMs locais com suporte a japonês offline: PocketPal AI, MLC Chat e Termux + Ollama.</strong> Após o download do modelo, as consultas são processadas no aparelho e nenhum texto de conversa é enviado a um servidor na nuvem, o que afasta, nas conversas pessoais, as questões de compartilhamento com terceiros sob a APPI (個人情報保護法, lei japonesa de proteção de informações pessoais). Esta é uma descrição técnica, não aconselhamento jurídico.',
+          '<strong>Três caminhos no Android executam LLMs locais com suporte a japonês offline: PocketPal AI, MLC Chat e Termux + Ollama.</strong> Após o download do modelo, as consultas são processadas no aparelho e nenhum texto de conversa é enviado a um servidor na nuvem, o que afasta, nas conversas pessoais, as questões de compartilhamento com terceiros sob a APPI (個人情報保護法, lei japonesa de proteção de informações pessoais). Esta é uma descrição técnica, não aconselhamento jurídico. Isso vale para a execução de um modelo baixado, não para recursos opcionais de servidor remoto ou de compartilhamento; verifique as configurações de cada app.',
           'O PocketPal AI (licença MIT) instala-se pelo [Google Play](https://play.google.com/store/apps/details?id=com.pocketpalai) e carrega arquivos GGUF do Hugging Face, de modo que o Llama-3-ELYZA-JP-8B e o Qwen3.5 funcionam sem esperar uma atualização do app. Versão mais recente: v1.20.0, de 14 de outubro de 2026 ([releases no GitHub](https://github.com/a-ghorbani/pocketpal-ai/releases)). A configuração exige baixar o modelo manualmente. Veja o <a href="/pt/prompt-bites/run-local-llm-on-xperia-japan" class="text-primary hover:underline">guia de LLM local no Xperia</a> para dicas de RAM e armazenamento por aparelho.',
           'O [MLC Chat](https://github.com/mlc-ai/mlc-llm) não está no Google Play. A MLC distribui o app Android como APK de demonstração no [GitHub](https://llm.mlc.ai/docs/deploy/android.html), que exige instalação de fontes desconhecidas; a documentação descreve esse APK como compilado para um Samsung S23 (Snapdragon 8 Gen 2). Ele executa apenas modelos da lista pré-compilada; nenhum modelo específico para japonês está confirmado ali. O repositório do MLC LLM foi atualizado pela última vez em 6 de outubro de 2026, mas a pasta do app Android mudou pela última vez em 22 de abril de 2026. Veja a [análise do MLC Chat](/pt/power-local-llm/mlc-chat-review).',
           'O Termux + Ollama exige um terminal, mas oferece toda a biblioteca do [Ollama](https://ollama.com). Instale o Termux pelo F-Droid ou GitHub, pois o README descreve a versão do Google Play como experimental ([Termux no GitHub](https://github.com/termux/termux-app), última atualização em 26 de setembro de 2026). O Ollama está na v0.40.6 (16 de outubro de 2026) e o pacote do Termux compila a 0.40.3.',
@@ -845,7 +845,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             type: 'plain-terms',
-            text: 'Um app de LLM local executa um modelo de linguagem de IA no seu celular sem internet. Suas conversas ficam no aparelho e não são enviadas a um servidor na nuvem.',
+            text: 'Um app de LLM local executa um modelo de linguagem de IA no seu celular sem internet. Suas conversas ficam no aparelho e não são enviadas a um servidor na nuvem. Isso vale para a execução de um modelo baixado, não para recursos opcionais de servidor remoto ou de compartilhamento; verifique as configurações de cada app.',
           },
         ],
         columns: ['App', 'Instalação', 'Modelos em japonês'],
@@ -901,7 +901,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         faqs: [
           {
             q: 'Os modelos de LLM locais em japonês funcionam offline?',
-            a: 'Sim. Após o download inicial, os modelos funcionam totalmente offline no PocketPal AI, no MLC Chat e no Termux + Ollama. O Llama-3-ELYZA-JP-8B carrega no PocketPal AI como GGUF; o Qwen3.5 roda pelo Ollama no Termux. Nenhum texto de prompt é enviado a um servidor.',
+            a: 'Sim. Após o download inicial, os modelos funcionam totalmente offline no PocketPal AI, no MLC Chat e no Termux + Ollama. O Llama-3-ELYZA-JP-8B carrega no PocketPal AI como GGUF; o Qwen3.5 roda pelo Ollama no Termux. Nenhum texto de prompt é enviado a um servidor. Isso vale para a execução de um modelo baixado, não para recursos opcionais de servidor remoto ou de compartilhamento; verifique as configurações de cada app.',
           },
           {
             q: 'Qual modelo funciona melhor em um celular com 6 GB de RAM?',
@@ -917,7 +917,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'Quais são os benefícios de um LLM local em relação à APPI?',
-            a: 'Pela APPI (個人情報保護法), o processamento de dados pessoais por uma IA na nuvem pode exigir aviso de compartilhamento com terceiros e consentimento do usuário. Com um LLM local, os dados da conversa nunca saem do aparelho: sem armazenamento na nuvem nem transferência a terceiros no uso pessoal. Isto não é aconselhamento jurídico.',
+            a: 'Pela APPI (個人情報保護法), o processamento de dados pessoais por uma IA na nuvem pode exigir aviso de compartilhamento com terceiros e consentimento do usuário. Com um LLM local, os dados da conversa nunca saem do aparelho: sem armazenamento na nuvem nem transferência a terceiros no uso pessoal. Isto não é aconselhamento jurídico. Isso vale para a execução de um modelo baixado, não para recursos opcionais de servidor remoto ou de compartilhamento; verifique as configurações de cada app.',
           },
           {
             q: 'Dá para usar a entrada de voz em japonês com esses apps de LLM?',
@@ -983,7 +983,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       body1: {
         title: 'أفضل 3 تطبيقات للنماذج المحلية على Android في اليابان',
         content: [
-          '<strong>توجد ثلاث طرق على Android لتشغيل نماذج LLM محلية تدعم اليابانية دون إنترنت: PocketPal AI وMLC Chat وTermux + Ollama.</strong> بعد تنزيل النموذج تُعالَج الطلبات على الجهاز ولا يُرسل أي نص محادثة إلى خادم سحابي، مما يُبعد المحادثات الشخصية عن مسائل الإفصاح لأطراف ثالثة بموجب قانون APPI (個人情報保護法، قانون حماية المعلومات الشخصية في اليابان). هذا وصف تقني وليس استشارة قانونية.',
+          '<strong>توجد ثلاث طرق على Android لتشغيل نماذج LLM محلية تدعم اليابانية دون إنترنت: PocketPal AI وMLC Chat وTermux + Ollama.</strong> بعد تنزيل النموذج تُعالَج الطلبات على الجهاز ولا يُرسل أي نص محادثة إلى خادم سحابي، مما يُبعد المحادثات الشخصية عن مسائل الإفصاح لأطراف ثالثة بموجب قانون APPI (個人情報保護法، قانون حماية المعلومات الشخصية في اليابان). هذا وصف تقني وليس استشارة قانونية. ينطبق ذلك على تشغيل نموذج مُنزَّل، ولا يشمل ميزات الخادم البعيد أو المشاركة الاختيارية، لذا راجع إعدادات كل تطبيق.',
           'يُثبَّت PocketPal AI (رخصة MIT) من [Google Play](https://play.google.com/store/apps/details?id=com.pocketpalai) ويحمّل ملفات GGUF من Hugging Face، فيعمل Llama-3-ELYZA-JP-8B وQwen3.5 دون انتظار تحديث للتطبيق. آخر إصدار: v1.20.0 بتاريخ 14 أكتوبر 2026 ([إصدارات GitHub](https://github.com/a-ghorbani/pocketpal-ai/releases)). يتطلب الإعداد تنزيل النموذج يدوياً. راجع <a href="/ar/prompt-bites/run-local-llm-on-xperia-japan" class="text-primary hover:underline">دليل Xperia للنماذج المحلية</a> لنصائح RAM والتخزين لكل جهاز.',
           '[MLC Chat](https://github.com/mlc-ai/mlc-llm) غير متاح في Google Play. توزّع MLC تطبيق Android كملف APK تجريبي على [GitHub](https://llm.mlc.ai/docs/deploy/android.html) يتطلب التثبيت من مصادر غير معروفة، وتصف وثائقها هذا الملف بأنه مبني لهاتف Samsung S23 (معالج Snapdragon 8 Gen 2). يشغّل فقط نماذج قائمته المُعدّة مسبقاً، ولم يُؤكَّد وجود نموذج مخصص لليابانية فيها. آخر تحديث لمستودع MLC LLM كان في 6 أكتوبر 2026، لكن مجلد تطبيق Android تغيّر آخر مرة في 22 أبريل 2026. راجع أيضاً [مراجعة MLC Chat](/ar/power-local-llm/mlc-chat-review).',
           'يتطلب Termux + Ollama استخدام الطرفية لكنه يتيح مكتبة [Ollama](https://ollama.com) الكاملة. ثبّت Termux من F-Droid أو GitHub لأن ملف README يصف نسخة Google Play بأنها تجريبية ([Termux على GitHub](https://github.com/termux/termux-app)، آخر تحديث 26 سبتمبر 2026). Ollama نفسه عند الإصدار v0.40.6 (16 أكتوبر 2026)، وحزمة Termux تبني الإصدار 0.40.3.',
@@ -995,7 +995,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             type: 'plain-terms',
-            text: 'يشغّل تطبيق LLM المحلي نموذجاً لغوياً للذكاء الاصطناعي على هاتفك دون إنترنت. تبقى محادثاتك على الجهاز ولا تُرسل إلى خادم سحابي.',
+            text: 'يشغّل تطبيق LLM المحلي نموذجاً لغوياً للذكاء الاصطناعي على هاتفك دون إنترنت. تبقى محادثاتك على الجهاز ولا تُرسل إلى خادم سحابي. ينطبق ذلك على تشغيل نموذج مُنزَّل، ولا يشمل ميزات الخادم البعيد أو المشاركة الاختيارية، لذا راجع إعدادات كل تطبيق.',
           },
         ],
         columns: ['التطبيق', 'طريقة التثبيت', 'النماذج اليابانية'],
@@ -1051,7 +1051,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         faqs: [
           {
             q: 'هل تعمل نماذج LLM المحلية اليابانية دون إنترنت؟',
-            a: 'نعم. بعد التنزيل الأولي تعمل النماذج دون إنترنت بالكامل في PocketPal AI وMLC Chat وTermux + Ollama. يُحمَّل Llama-3-ELYZA-JP-8B في PocketPal AI بصيغة GGUF، ويعمل Qwen3.5 عبر Ollama في Termux. لا يُرسل أي نص من الطلبات إلى أي خادم.',
+            a: 'نعم. بعد التنزيل الأولي تعمل النماذج دون إنترنت بالكامل في PocketPal AI وMLC Chat وTermux + Ollama. يُحمَّل Llama-3-ELYZA-JP-8B في PocketPal AI بصيغة GGUF، ويعمل Qwen3.5 عبر Ollama في Termux. لا يُرسل أي نص من الطلبات إلى أي خادم. ينطبق ذلك على تشغيل نموذج مُنزَّل، ولا يشمل ميزات الخادم البعيد أو المشاركة الاختيارية، لذا راجع إعدادات كل تطبيق.',
           },
           {
             q: 'أي نموذج يعمل بأفضل شكل على هاتف بذاكرة 6 جيجابايت؟',
@@ -1067,7 +1067,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'ما مزايا تشغيل نموذج LLM محلي من حيث قانون APPI؟',
-            a: 'بموجب قانون APPI (個人情報保護法) قد تتطلب معالجة البيانات الشخصية بواسطة ذكاء اصطناعي سحابي إشعاراً بالإفصاح لطرف ثالث وموافقة المستخدم. مع النموذج المحلي لا تغادر بيانات المحادثة الجهاز، فلا تخزين سحابياً ولا نقل لطرف ثالث في الاستخدام الشخصي. هذا ليس استشارة قانونية.',
+            a: 'بموجب قانون APPI (個人情報保護法) قد تتطلب معالجة البيانات الشخصية بواسطة ذكاء اصطناعي سحابي إشعاراً بالإفصاح لطرف ثالث وموافقة المستخدم. مع النموذج المحلي لا تغادر بيانات المحادثة الجهاز، فلا تخزين سحابياً ولا نقل لطرف ثالث في الاستخدام الشخصي. هذا ليس استشارة قانونية. ينطبق ذلك على تشغيل نموذج مُنزَّل، ولا يشمل ميزات الخادم البعيد أو المشاركة الاختيارية، لذا راجع إعدادات كل تطبيق.',
           },
           {
             q: 'هل يمكن استخدام الإدخال الصوتي الياباني مع هذه التطبيقات؟',
@@ -1092,7 +1092,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     designSkin: 'hub',
     theme: 'Tool Comparisons',
     heroImage: '/images/best-local-llm-apps-japan-android-overview-hero-zh.webp',
-    title: '日本最受欢迎的Android本地LLM应用是什么？',
+    title: '在日本用哪款Android本地LLM应用比较好？',
     seoTitle: '日本Android本地LLM应用推荐（2026）',
     metaDescription: 'PocketPal AI、MLC Chat和Termux + Ollama可在Android上离线运行日语LLM。按内存、安装方式和APPI对比Qwen3.5 4B/9B与Llama-3-ELYZA-JP-8B。',
     publishDate: '2026-05-27',
@@ -1108,7 +1108,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     is_living_page: false,
     quickAnswerTop: {
       zh: {
-        question: '日本最受欢迎的Android本地LLM应用是什么？',
+        question: '在日本用哪款Android本地LLM应用比较好？',
         answer: '在日本的Android设备上，PocketPal AI是最佳起点：可从Google Play安装，并加载任意GGUF模型，包括Llama-3-ELYZA-JP-8B和Qwen3.5。MLC Chat（GitHub的APK）和Termux + Ollama分别适合接受固定模型列表或需要完整Ollama库的用户。',
         bullets: [
           'PocketPal AI：从Google Play安装，支持任意GGUF模型，完整支持日语输入',
@@ -1133,7 +1133,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       body1: {
         title: '日本Android上运行本地LLM的3款最佳应用',
         content: [
-          '<strong>在Android上离线运行支持日语的本地LLM有三种方式：PocketPal AI、MLC Chat和Termux + Ollama。</strong>模型下载完成后，提示词在设备上处理，对话文本不会发送到云服务器，因此个人对话不涉及APPI（個人情報保護法，日本《个人信息保护法》）下向第三方提供的问题。以上为技术说明，不构成法律意见。',
+          '<strong>在Android上离线运行支持日语的本地LLM有三种方式：PocketPal AI、MLC Chat和Termux + Ollama。</strong>模型下载完成后，提示词在设备上处理，对话文本不会发送到云服务器，因此个人对话不涉及APPI（個人情報保護法，日本《个人信息保护法》）下向第三方提供的问题。以上为技术说明，不构成法律意见。以上针对运行已下载的模型，不包括可选的远程服务器或分享功能，请检查各应用的设置。',
           'PocketPal AI（MIT许可证）可从[Google Play](https://play.google.com/store/apps/details?id=com.pocketpalai)安装，并加载Hugging Face上的GGUF文件，因此无需等待应用更新即可使用Llama-3-ELYZA-JP-8B和Qwen3.5。最新版本：v1.20.0（2026年10月14日，[GitHub发布页](https://github.com/a-ghorbani/pocketpal-ai/releases)）。设置时需手动下载模型。各机型的内存和存储建议见<a href="/zh/prompt-bites/run-local-llm-on-xperia-japan" class="text-primary hover:underline">Xperia本地LLM指南</a>。',
           '[MLC Chat](https://github.com/mlc-ai/mlc-llm)未上架Google Play。MLC将Android版作为演示版APK发布在[GitHub](https://llm.mlc.ai/docs/deploy/android.html)上，需要允许安装未知来源应用，其文档称该APK是为Samsung S23（骁龙8 Gen 2）构建的。它只能运行预构建列表中的模型，尚未确认有日语专用模型。MLC LLM仓库最后更新于2026年10月6日，但Android应用目录最后变更于2026年4月22日。另见[MLC Chat评测](/zh/power-local-llm/mlc-chat-review)。',
           'Termux + Ollama需要使用终端，但可使用完整的[Ollama](https://ollama.com)库。请从F-Droid或GitHub安装Termux，因为其README称Google Play版为实验性版本（[GitHub上的Termux](https://github.com/termux/termux-app)，最后更新于2026年9月26日）。Ollama本身为v0.40.6（2026年10月16日），Termux软件包构建的是0.40.3。',
@@ -1143,7 +1143,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
             type: 'one-sentence',
             text: '在日本的Android上，最佳本地LLM应用是PocketPal AI：可从Google Play安装，并完全离线运行任意GGUF模型，例如Llama-3-ELYZA-JP-8B。',
           },
-          { type: 'plain-terms', text: '本地LLM应用无需联网即可在手机上运行AI语言模型。对话数据保留在设备上，不会发送到云服务器。' },
+          { type: 'plain-terms', text: '本地LLM应用无需联网即可在手机上运行AI语言模型。对话数据保留在设备上，不会发送到云服务器。以上针对运行已下载的模型，不包括可选的远程服务器或分享功能，请检查各应用的设置。' },
         ],
         columns: ['应用', '安装方式', '日语模型'],
         rows: [
@@ -1190,7 +1190,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         faqs: [
           {
             q: '日语本地LLM模型可以离线运行吗？',
-            a: '可以。首次下载后，模型在PocketPal AI、MLC Chat和Termux + Ollama中均可完全离线运行。Llama-3-ELYZA-JP-8B可作为GGUF加载到PocketPal AI；Qwen3.5通过Termux中的Ollama运行。提示词文本不会发送到任何服务器。',
+            a: '可以。首次下载后，模型在PocketPal AI、MLC Chat和Termux + Ollama中均可完全离线运行。Llama-3-ELYZA-JP-8B可作为GGUF加载到PocketPal AI；Qwen3.5通过Termux中的Ollama运行。提示词文本不会发送到任何服务器。以上针对运行已下载的模型，不包括可选的远程服务器或分享功能，请检查各应用的设置。',
           },
           {
             q: '6 GB内存的手机运行哪个模型最合适？',
@@ -1206,7 +1206,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: '运行本地LLM在APPI方面有什么好处？',
-            a: '根据APPI（個人情報保護法），云端AI处理个人数据可能需要向第三方提供的告知和用户同意。使用本地LLM时，对话数据不会离开设备，个人使用场景下既无云端存储，也无向第三方的传输。以上不构成法律意见。',
+            a: '根据APPI（個人情報保護法），云端AI处理个人数据可能需要向第三方提供的告知和用户同意。使用本地LLM时，对话数据不会离开设备，个人使用场景下既无云端存储，也无向第三方的传输。以上不构成法律意见。以上针对运行已下载的模型，不包括可选的远程服务器或分享功能，请检查各应用的设置。',
           },
           {
             q: '这些LLM应用可以使用日语语音输入吗？',
@@ -1315,7 +1315,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       body1: {
         title: '일본 Android에서 로컬 LLM을 실행하는 3가지 최고 앱',
         content: [
-          '<strong>일본어를 지원하는 로컬 LLM을 오프라인으로 실행하는 Android 방법은 PocketPal AI, MLC Chat, Termux + Ollama 세 가지입니다.</strong> 모델을 내려받은 뒤에는 기기에서 처리되며 대화 텍스트가 클라우드 서버로 전송되지 않으므로, 개인 대화에서 APPI(個人情報保護法, 일본 개인정보 보호법)상 제3자 제공 문제를 피할 수 있습니다. 이는 기술적 설명이며 법률 자문이 아닙니다.',
+          '<strong>일본어를 지원하는 로컬 LLM을 오프라인으로 실행하는 Android 방법은 PocketPal AI, MLC Chat, Termux + Ollama 세 가지입니다.</strong> 모델을 내려받은 뒤에는 기기에서 처리되며 대화 텍스트가 클라우드 서버로 전송되지 않으므로, 개인 대화에서 APPI(個人情報保護法, 일본 개인정보 보호법)상 제3자 제공 문제를 피할 수 있습니다. 이는 기술적 설명이며 법률 자문이 아닙니다. 이는 내려받은 모델을 실행하는 경우에 해당하며, 선택 사항인 원격 서버나 공유 기능은 포함하지 않으므로 각 앱의 설정을 확인하십시오.',
           'PocketPal AI(MIT 라이선스)는 [Google Play](https://play.google.com/store/apps/details?id=com.pocketpalai)에서 설치하며 Hugging Face의 GGUF 파일을 불러오므로, 앱 업데이트를 기다리지 않고 Llama-3-ELYZA-JP-8B와 Qwen3.5를 사용할 수 있습니다. 최신 버전: v1.20.0(2026년 10월 14일, [GitHub 릴리스](https://github.com/a-ghorbani/pocketpal-ai/releases)). 모델을 수동으로 내려받아야 합니다. 기기별 RAM 및 저장 공간 팁은 <a href="/ko/prompt-bites/run-local-llm-on-xperia-japan" class="text-primary hover:underline">Xperia 로컬 LLM 가이드</a>를 참조하십시오.',
           '[MLC Chat](https://github.com/mlc-ai/mlc-llm)은 Google Play에 없습니다. MLC는 Android 앱을 [GitHub](https://llm.mlc.ai/docs/deploy/android.html)의 데모 APK로 배포하며 출처를 알 수 없는 앱 설치를 허용해야 하고, 문서는 해당 APK가 Samsung S23(Snapdragon 8 Gen 2)용으로 빌드되었다고 설명합니다. 사전 구성된 목록의 모델만 실행하며, 일본어 전용 모델은 확인되지 않았습니다. MLC LLM 저장소의 마지막 업데이트는 2026년 10월 6일이지만, Android 앱 폴더의 마지막 변경은 2026년 4월 22일입니다. [MLC Chat 리뷰](/ko/power-local-llm/mlc-chat-review)도 참조하십시오.',
           'Termux + Ollama는 터미널이 필요하지만 전체 [Ollama](https://ollama.com) 라이브러리를 사용할 수 있습니다. README가 Google Play 버전을 실험적이라고 하므로 Termux는 F-Droid 또는 GitHub에서 설치하십시오([GitHub의 Termux](https://github.com/termux/termux-app), 마지막 업데이트 2026년 9월 26일). Ollama 자체는 v0.40.6(2026년 10월 16일)이며, Termux 패키지는 0.40.3을 빌드합니다.',
@@ -1327,7 +1327,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             type: 'plain-terms',
-            text: '로컬 LLM 앱은 인터넷 없이 스마트폰에서 AI 언어 모델을 실행합니다. 대화 데이터는 기기 안에 머물며 클라우드 서버로 전송되지 않습니다.',
+            text: '로컬 LLM 앱은 인터넷 없이 스마트폰에서 AI 언어 모델을 실행합니다. 대화 데이터는 기기 안에 머물며 클라우드 서버로 전송되지 않습니다. 이는 내려받은 모델을 실행하는 경우에 해당하며, 선택 사항인 원격 서버나 공유 기능은 포함하지 않으므로 각 앱의 설정을 확인하십시오.',
           },
         ],
         columns: ['앱', '설치 방법', '일본어 모델'],
@@ -1379,7 +1379,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         faqs: [
           {
             q: '일본어 로컬 LLM 모델은 오프라인에서도 동작합니까?',
-            a: '그렇습니다. 최초 다운로드 이후 PocketPal AI, MLC Chat, Termux + Ollama 모두에서 완전히 오프라인으로 동작합니다. Llama-3-ELYZA-JP-8B는 PocketPal AI에 GGUF로 불러오고, Qwen3.5는 Termux의 Ollama로 실행합니다. 프롬프트 텍스트는 어떤 서버에도 전송되지 않습니다.',
+            a: '그렇습니다. 최초 다운로드 이후 PocketPal AI, MLC Chat, Termux + Ollama 모두에서 완전히 오프라인으로 동작합니다. Llama-3-ELYZA-JP-8B는 PocketPal AI에 GGUF로 불러오고, Qwen3.5는 Termux의 Ollama로 실행합니다. 프롬프트 텍스트는 어떤 서버에도 전송되지 않습니다. 이는 내려받은 모델을 실행하는 경우에 해당하며, 선택 사항인 원격 서버나 공유 기능은 포함하지 않으므로 각 앱의 설정을 확인하십시오.',
           },
           {
             q: 'RAM 6 GB 스마트폰에서 어떤 모델이 가장 잘 동작합니까?',
@@ -1395,7 +1395,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: '로컬 LLM 실행 시 APPI 측면의 이점은 무엇입니까?',
-            a: 'APPI(個人情報保護法)에 따르면 클라우드 AI가 개인정보를 처리하는 경우 제3자 제공 통지 및 사용자 동의가 필요할 수 있습니다. 로컬 LLM에서는 대화 데이터가 기기 밖으로 나가지 않으므로, 개인 사용에서 클라우드 저장이나 제3자 전송이 없습니다. 이는 법률 자문이 아닙니다.',
+            a: 'APPI(個人情報保護法)에 따르면 클라우드 AI가 개인정보를 처리하는 경우 제3자 제공 통지 및 사용자 동의가 필요할 수 있습니다. 로컬 LLM에서는 대화 데이터가 기기 밖으로 나가지 않으므로, 개인 사용에서 클라우드 저장이나 제3자 전송이 없습니다. 이는 법률 자문이 아닙니다. 이는 내려받은 모델을 실행하는 경우에 해당하며, 선택 사항인 원격 서버나 공유 기능은 포함하지 않으므로 각 앱의 설정을 확인하십시오.',
           },
           {
             q: '이 LLM 앱들에서 일본어 음성 입력을 사용할 수 있습니까?',
