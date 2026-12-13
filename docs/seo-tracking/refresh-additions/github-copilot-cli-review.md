@@ -1,0 +1,653 @@
+
+## 2026-12-13 (vs origin/main)
+- **GitHub Copilot CLI is a cloud-backed AI coding agent that runs in your terminal — by default it sends your prompts and code context to GitHub\'s hosted models over the network, not to a model on your machine.** You can redirect it to your own model provider (bring your own key, BYOK), including a 
+- No, not by default. Out of the box it sends requests to GitHub\'s hosted models over the network. You can switch it to a local model: the model picker (`/model`) discovers models served by Ollama on your machine, and other local servers such as vLLM or Foundry Local are added through a provider conf
+- Own-model path: add Ollama models with `/model`, or configure a provider in `providers.json` or with `COPILOT_PROVIDER_*` variables
+- License: proprietary; the public GitHub repository holds releases and issues, not the source code
+- Copilot plans from Free ($0) to Max ($100/month) include the CLI; with your own model provider no plan is needed
+- Cloud-model usage is billed in AI Credits from a monthly allowance shared with other Copilot features
+- Supports your own model provider (BYOK): a `providers.json` file or the `COPILOT_PROVIDER_*` environment variables; Ollama models on the same machine are discovered in the `/model` picker ([BYOK documentation](https://docs.github.com/en/copilot/how-tos/copilot-cli/customize-copilot/use-byok-models))
+- License: proprietary ([GitHub Copilot CLI License](https://github.com/github/copilot-cli/blob/main/LICENSE.md)); the public repository publishes releases, a changelog, and issues, not the source code
+- All Copilot plans include the CLI: Free ($0), Student (free), Pro ($10/month), Pro+ ($39/month), Max ($100/month), Business ($19 per seat/month), Enterprise ($39 per seat/month) — see [GitHub\'s plans documentation](https://docs.github.com/en/copilot/get-started/plans)
+- Monthly AI Credits (1 credit = $0.01): Pro 1,500, Pro+ 7,000, Max 20,000; unused credits do not carry over, and paid individual plans can set a budget for additional usage
+- Copilot Free has a limited AI Credits allowance, auto model selection only, and 2,000 code completions per month; with your own model provider you need no plan at all
+- Optional local path: BYOK configuration (a provider file or environment variables) can redirect model calls to a self-hosted server on your own machine or network — Ollama, vLLM, Foundry Local, or any compatible endpoint
+- Latest release at the time of this update: [v1.0.125](https://github.com/github/copilot-cli/releases) of December 11, 2026; the repository was last updated on December 12, 2026
+- Do not confuse "runs in a local terminal" with "runs local inference." The program runs on your machine, but by default the model runs on GitHub\'s servers. Inference moves to your hardware only if you pick a local model or point the CLI at a local server.
+- Public preview, then general availability
+- GitHub released Copilot CLI as a [public preview on September 25, 2025](https://github.blog/changelog/2025-09-25-github-copilot-cli-is-now-in-public-preview/) and announced [general availability on February 25, 2026](https://github.blog/changelog/2026-02-25-github-copilot-cli-is-now-generally-availa
+- BYOK and local models added
+- On April 7, 2026, GitHub added [support for your own model provider and local models](https://github.blog/changelog/2026-04-07-copilot-cli-now-supports-byok-and-local-models/), together with an offline mode.
+- Billing moved to AI Credits
+- Since June 1, 2026, Copilot plans use [usage-based billing](https://docs.github.com/en/copilot/concepts/billing-and-usage/individuals/billing): cloud-model usage in the CLI draws on the same monthly AI Credits allowance as chat and agents.
+- Releases are frequent. The [changelog in the public repository](https://github.com/github/copilot-cli/blob/main/changelog.md) lists what changed in each version.
+- **Your own model providers** — a `providers.json` file or `COPILOT_PROVIDER_*` variables send requests to OpenAI-compatible, Azure OpenAI, or Anthropic endpoints, including local servers
+- **Modes and scripting** — Shift+Tab cycles between ask/execute, plan, and Autopilot modes; `copilot -p "..."` runs a single prompt and exits
+- **MCP, review, and sandboxing** — GitHub\'s MCP server is built in and custom MCP servers can be added; `/review` checks changes and `/sandbox enable` limits local access
+- Start Ollama with a downloaded model that supports tool calling and streaming, run `copilot`, enter `/model`, and pick the model under "Local and self-hosted". The CLI looks for Ollama at `http://127.0.0.1:11434` (set `OLLAMA_HOST` for another local address) and saves the model to `providers.json`. 
+- **Copilot CLI is installed as a command-line package, not a downloadable app.** Per GitHub's [documentation](https://docs.github.com/en/copilot/how-tos/copilot-cli), install it with npm, Homebrew, or WinGet, then authenticate with your existing GitHub account. Signing in is not required with your ow
+- `npm install -g @github/copilot` (needs Node.js 22 or later)
+- `brew install --cask copilot-cli`
+- `winget install GitHub.Copilot`
+- Install script (macOS/Linux)
+- `curl -fsSL https://gh.io/copilot-install | bash`
+- Default cloud models need a GitHub account and a Copilot plan (Free works, with limits). With your own model provider neither is required, but you run and manage the model server yourself.
+- **Copilot CLI is not sold separately: GitHub-hosted models come with a GitHub Copilot plan, while your own model provider needs none.** The tiers below reflect GitHub's published individual and business plans; verify current pricing at [github.com/features/copilot/plans](https://github.com/features/
+- Limited AI Credits, auto model selection only, 2,000 code completions per month; CLI included
+- For verified students: an AI Credits allowance, auto model selection only; CLI included
+- 1,500 AI Credits per month (1,000 base + 500 flex), worth $15; CLI included
+- 7,000 AI Credits per month (3,900 base + 3,100 flex), worth $70; CLI included
+- 20,000 AI Credits per month (10,000 base + 10,000 flex), worth $200; CLI included
+- 1,900 AI Credits per user per month, pooled across the organization; CLI included
+- Pooled monthly allowance of 3,900 AI Credits for each user; CLI included
+- One AI Credit equals $0.01. How fast credits are used depends on the model and the tokens per request; see GitHub\'s [model pricing](https://docs.github.com/en/copilot/reference/copilot-billing/models-and-pricing). Individual allowances reset on the first day of each month (UTC). Requests to your ow
+- BYOK via `providers.json` or variables; Ollama models found in the `/model` picker
+- Copilot plan, Free to $100/month; no plan needed with your own model provider
+- If local use is the priority, Aider needs no separate setup mode — see PromptQuorum\'s [Aider review](/power-local-llm/aider-review). Note that Aider\'s latest tagged release, [v0.86.0](https://github.com/Aider-AI/aider/releases), dates from August 9, 2025, while Copilot CLI ships updates far more o
+- Copilot CLI\'s interface runs on your machine, but by default the model runs on GitHub\'s servers. Local inference happens only if you select a local model or connect a server you run yourself, such as Ollama. Do not describe the default setup as running AI models locally.
+- Copilot Free includes the CLI with a limited AI Credits allowance, and with your own model provider you need neither a subscription nor a GitHub account. A paid plan raises the allowance and adds model choice.
+- Yes. Ollama models on the same machine appear in the `/model` picker under "Local and self-hosted". You can also define a provider in `providers.json`, or set `COPILOT_PROVIDER_BASE_URL` and `COPILOT_MODEL`. The model must support tool calling and streaming.
+- Copilot Free ($0) includes Copilot CLI with a limited AI Credits allowance and auto model selection only. Paid plans: Pro $10/month, Pro+ $39/month, Max $100/month, Business $19 and Enterprise $39 per seat/month. With your own model provider the CLI needs no Copilot plan; the provider may charge sep
+- Is GitHub Copilot CLI open source, and what license does it use?
+- No. It is distributed under the proprietary [GitHub Copilot CLI License](https://github.com/github/copilot-cli/blob/main/LICENSE.md). The public repository [github/copilot-cli](https://github.com/github/copilot-cli) contains releases, a changelog, and issues, but not the source code.
+- Run `npm install -g @github/copilot` (Node.js 22+), `brew install --cask copilot-cli`, `winget install GitHub.Copilot`, or the install script on macOS and Linux. Then start `copilot` and sign in with `/login`, or configure your own model provider.
+- GitHub\'s documentation lists three provider types: `openai` (the default, which covers OpenAI and compatible servers such as Ollama, vLLM, and Foundry Local), `azure`, and `anthropic`.
+- AI Credits are the unit for cloud-model usage (1 credit = $0.01), shared across Copilot features. Monthly totals: Pro 1,500, Pro+ 7,000, Max 20,000; Business 1,900 and Enterprise 3,900 per user. Code completions on paid plans do not use credits.
+- Do I need a GitHub account or a Copilot subscription to use my own model?
+- No. According to GitHub\'s [authentication documentation](https://docs.github.com/en/copilot/how-tos/copilot-cli/set-up-copilot-cli/authenticate-copilot-cli), no GitHub sign-in is required with your own model provider. GitHub-hosted features such as `/delegate` and code search still need a GitHub lo
+- Does GitHub Copilot CLI work offline?
+- Set `COPILOT_OFFLINE=true` and use a local model. Offline mode stops contact with GitHub\'s servers and disables first-party telemetry, but it does not enforce network isolation: a remote model endpoint, MCP servers, or shell commands can still use the network. Without offline mode, telemetry is sti
+- What are COPILOT_PROVIDER_TYPE and COPILOT_PROVIDER_API_KEY?
+- `COPILOT_PROVIDER_TYPE` selects the provider type: `openai` (default), `azure`, or `anthropic`. `COPILOT_PROVIDER_API_KEY` holds the key for providers that need one; a local Ollama server needs none. A `providers.json` file that lists providers or models takes precedence over these variables.
+- Which models can I use on Copilot Free?
+- Copilot Free offers auto model selection only, so you cannot pick a specific GitHub-hosted model. Paid plans add a selection of models. Your own provider or a local Ollama model is configured separately.
+- What do the /review and /model commands do?
+- `/review` asks Copilot to analyze your code changes inside the CLI, for example before a commit. `/model` opens the model picker, including local and self-hosted models.
+- Official documentation for model providers, environment settings, and supported local providers (Ollama, vLLM, Foundry Local).
+- https://docs.github.com/en/copilot/how-tos/copilot-cli/set-up-copilot-cli/install-copilot-cli
+- Installing GitHub Copilot CLI
+- Official installation methods and system requirements.
+- https://docs.github.com/en/copilot/how-tos/copilot-cli/set-up-copilot-cli/authenticate-copilot-cli
+- Authenticating GitHub Copilot CLI
+- Sign-in options, use without a GitHub account, and offline mode.
+- https://docs.github.com/en/copilot/concepts/billing-and-usage/individuals/billing
+- Usage-based billing for individuals
+- How AI Credits work for individual plans.
+- https://github.com/github/copilot-cli
+- Releases, changelog, issues, and license file.
+- **GitHub Copilot CLI ist ein Cloud-basierter KI-Coding-Agent für das Terminal — standardmäßig sendet er Ihre Prompts und den Code-Kontext über das Netzwerk an GitHubs gehostete Modelle, nicht an ein Modell auf Ihrem Rechner.** Sie können ihn auf einen eigenen Modellanbieter umleiten (Bring your own 
+- Nein, standardmäßig nicht. Von Haus aus gehen Anfragen über das Netzwerk an GitHubs gehostete Modelle. Sie können auf ein lokales Modell umstellen: Die Modellauswahl (`/model`) erkennt von Ollama auf Ihrem Rechner bereitgestellte Modelle; andere lokale Server wie vLLM oder Foundry Local binden Sie ü
+- Eigene Modelle: Ollama-Modelle über `/model` hinzufügen oder Anbieter in `providers.json` bzw. mit `COPILOT_PROVIDER_*`-Variablen konfigurieren
+- Lizenz: proprietär; das öffentliche GitHub-Repository enthält Releases und Issues, nicht den Quellcode
+- Copilot-Pläne von Free (0 $) bis Max (100 $/Monat) enthalten das CLI; mit eigenem Modellanbieter ist kein Plan nötig
+- Cloud-Modelle werden in AI Credits aus einem monatlichen Kontingent abgerechnet, das auch andere Copilot-Funktionen nutzen
+- Unterstützt eigene Modellanbieter (BYOK): über eine `providers.json`-Datei oder die `COPILOT_PROVIDER_*`-Umgebungsvariablen; Ollama-Modelle auf demselben Rechner erscheinen in der Modellauswahl `/model` ([BYOK-Dokumentation](https://docs.github.com/en/copilot/how-tos/copilot-cli/customize-copilot/us
+- Lizenz: proprietär ([GitHub Copilot CLI License](https://github.com/github/copilot-cli/blob/main/LICENSE.md)); das öffentliche Repository veröffentlicht Releases, Changelog und Issues, nicht den Quellcode
+- Alle Copilot-Pläne enthalten das CLI: Free (0 $), Student (kostenlos), Pro (10 $/Monat), Pro+ (39 $/Monat), Max (100 $/Monat), Business (19 $ pro Sitz/Monat), Enterprise (39 $ pro Sitz/Monat) — siehe [GitHubs Plan-Dokumentation](https://docs.github.com/en/copilot/get-started/plans)
+- Monatliche AI Credits (1 Credit = 0,01 $): Pro 1.500, Pro+ 7.000, Max 20.000; ungenutzte Credits verfallen, und bezahlte Einzelpläne können ein Budget für Zusatznutzung festlegen
+- Copilot Free hat ein begrenztes AI-Credits-Kontingent, nur automatische Modellwahl und 2.000 Code-Vervollständigungen pro Monat; mit eigenem Modellanbieter brauchen Sie gar keinen Plan
+- Optionaler lokaler Pfad: BYOK-Konfiguration (Anbieterdatei oder Umgebungsvariablen) kann Modellaufrufe an einen selbst gehosteten Server auf Ihrem eigenen Rechner oder Netzwerk umleiten — Ollama, vLLM, Foundry Local oder jeden kompatiblen Endpunkt
+- Neuestes Release zum Stand dieser Aktualisierung: [v1.0.125](https://github.com/github/copilot-cli/releases) vom 11. Dezember 2026; das Repository wurde zuletzt am 12. Dezember 2026 aktualisiert
+- Verwechseln Sie „läuft in einem lokalen Terminal“ nicht mit „führt Inferenz lokal aus“. Das Programm läuft auf Ihrem Rechner, das Modell standardmäßig auf GitHubs Servern. Die Inferenz wandert nur auf Ihre Hardware, wenn Sie ein lokales Modell wählen oder das CLI an einen lokalen Server anbinden.
+- Öffentliche Vorschau, dann allgemeine Verfügbarkeit
+- GitHub veröffentlichte Copilot CLI am [25. September 2025 als öffentliche Vorschau](https://github.blog/changelog/2025-09-25-github-copilot-cli-is-now-in-public-preview/) und meldete am [25. Februar 2026 die allgemeine Verfügbarkeit](https://github.blog/changelog/2026-02-25-github-copilot-cli-is-now
+- BYOK und lokale Modelle ergänzt
+- Am 7. April 2026 ergänzte GitHub die [Unterstützung eigener Modellanbieter und lokaler Modelle](https://github.blog/changelog/2026-04-07-copilot-cli-now-supports-byok-and-local-models/) samt Offline-Modus.
+- Abrechnung auf AI Credits umgestellt
+- Seit dem 1. Juni 2026 rechnen Copilot-Pläne [nutzungsbasiert](https://docs.github.com/en/copilot/concepts/billing-and-usage/individuals/billing) ab: Cloud-Modelle im CLI verbrauchen dasselbe monatliche AI-Credits-Kontingent wie Chat und Agenten.
+- Releases erscheinen häufig. Das [Changelog im öffentlichen Repository](https://github.com/github/copilot-cli/blob/main/changelog.md) listet die Änderungen jeder Version.
+- **Eigene Modellanbieter** — eine `providers.json`-Datei oder `COPILOT_PROVIDER_*`-Variablen leiten Anfragen an OpenAI-kompatible, Azure-OpenAI- oder Anthropic-Endpunkte, auch an lokale Server
+- **Modi und Skripting** — Shift+Tab wechselt zwischen Ausführungs-, Plan- und Autopilot-Modus; `copilot -p "..."` führt einen einzelnen Prompt aus und beendet sich
+- **MCP, Review und Sandbox** — GitHubs MCP-Server ist eingebaut, eigene MCP-Server lassen sich ergänzen; `/review` prüft Änderungen, `/sandbox enable` beschränkt lokale Zugriffe
+- Starten Sie Ollama mit einem heruntergeladenen Modell, das Tool-Calling und Streaming unterstützt, führen Sie `copilot` aus, geben Sie `/model` ein und wählen Sie das Modell unter „Local and self-hosted“. Das CLI sucht Ollama unter `http://127.0.0.1:11434` (für eine andere lokale Adresse `OLLAMA_HOS
+- **Copilot CLI wird als Kommandozeilen-Paket installiert, nicht als herunterladbare App.** Laut GitHubs [Dokumentation](https://docs.github.com/en/copilot/how-tos/copilot-cli) installieren Sie es mit npm, Homebrew oder WinGet und authentifizieren sich anschließend mit Ihrem bestehenden GitHub-Konto. 
+- `npm install -g @github/copilot` (benötigt Node.js 22 oder neuer)
+- `brew install --cask copilot-cli`
+- `winget install GitHub.Copilot`
+- Installationsskript (macOS/Linux)
+- `curl -fsSL https://gh.io/copilot-install | bash`
+- Cloud-Modelle brauchen ein GitHub-Konto und einen Copilot-Plan (Free genügt, mit Limits). Mit eigenem Anbieter ist beides unnötig, dafür betreiben Sie den Modell-Server selbst.
+- **Copilot CLI wird nicht separat verkauft: GitHubs gehostete Modelle gibt es über einen Copilot-Plan, ein eigener Modellanbieter braucht keinen.** Die folgenden Stufen spiegeln GitHubs veröffentlichte Einzel- und Business-Pläne wider; prüfen Sie die aktuellen Preise unter [github.com/features/copilo
+- Begrenzte AI Credits, nur automatische Modellwahl, 2.000 Code-Vervollständigungen pro Monat; CLI enthalten
+- Für verifizierte Studierende: AI-Credits-Kontingent, nur automatische Modellwahl; CLI enthalten
+- 1.500 AI Credits pro Monat (1.000 Basis + 500 Flex) im Wert von 15 $; CLI enthalten
+- 7.000 AI Credits pro Monat (3.900 Basis + 3.100 Flex) im Wert von 70 $; CLI enthalten
+- 20.000 AI Credits pro Monat (10.000 Basis + 10.000 Flex) im Wert von 200 $; CLI enthalten
+- 1.900 AI Credits pro Nutzer und Monat, in der Organisation gebündelt; CLI enthalten
+- 3.900 AI Credits pro Nutzer und Monat, gebündelt; CLI enthalten
+- Ein AI Credit entspricht 0,01 $. Wie schnell Credits verbraucht werden, hängt vom Modell und den Tokens pro Anfrage ab; siehe GitHubs [Modellpreise](https://docs.github.com/en/copilot/reference/copilot-billing/models-and-pricing). Einzelkontingente werden am Monatsersten (UTC) zurückgesetzt. Anfrage
+- BYOK per `providers.json` oder Variablen; Ollama-Modelle in der Auswahl `/model`
+- Copilot-Plan, Free bis 100 $/Monat; mit eigenem Modellanbieter kein Plan nötig
+- Wenn lokale Nutzung Priorität hat, braucht Aider keinen gesonderten Einrichtungsmodus — siehe die [Aider-Review](/de/power-local-llm/aider-review) von PromptQuorum. Allerdings stammt Aiders letztes getaggtes Release [v0.86.0](https://github.com/Aider-AI/aider/releases) vom 9. August 2025, während Co
+- Die Oberfläche von Copilot CLI läuft auf Ihrem Rechner, das Modell standardmäßig auf GitHubs Servern. Lokale Inferenz gibt es nur, wenn Sie ein lokales Modell wählen oder einen selbst betriebenen Server wie Ollama anbinden. Beschreiben Sie die Standardeinrichtung nicht als lokale Ausführung von KI-M
+- Copilot Free enthält das CLI mit begrenztem AI-Credits-Kontingent, und mit eigenem Modellanbieter brauchen Sie weder Abo noch GitHub-Konto. Ein Bezahlplan erhöht das Kontingent und bietet Modellauswahl.
+- Ja. Ollama-Modelle auf demselben Rechner erscheinen in der Auswahl `/model` unter „Local and self-hosted“. Sie können auch einen Anbieter in `providers.json` definieren oder `COPILOT_PROVIDER_BASE_URL` und `COPILOT_MODEL` setzen. Das Modell muss Tool-Calling und Streaming unterstützen.
+- Copilot Free (0 $) enthält Copilot CLI mit begrenztem AI-Credits-Kontingent und nur automatischer Modellwahl. Bezahlpläne: Pro 10 $/Monat, Pro+ 39 $/Monat, Max 100 $/Monat, Business 19 $ und Enterprise 39 $ pro Sitz/Monat. Mit eigenem Modellanbieter braucht das CLI keinen Copilot-Plan; der Anbieter 
+- Ist GitHub Copilot CLI Open Source, und welche Lizenz gilt?
+- Nein. Es wird unter der proprietären [GitHub Copilot CLI License](https://github.com/github/copilot-cli/blob/main/LICENSE.md) vertrieben. Das öffentliche Repository [github/copilot-cli](https://github.com/github/copilot-cli) enthält Releases, Changelog und Issues, aber nicht den Quellcode.
+- Führen Sie `npm install -g @github/copilot` (Node.js 22+), `brew install --cask copilot-cli`, `winget install GitHub.Copilot` oder unter macOS und Linux das Installationsskript aus. Starten Sie dann `copilot` und melden Sie sich mit `/login` an oder richten Sie einen eigenen Modellanbieter ein.
+- GitHubs Dokumentation nennt drei Anbietertypen: `openai` (Standard, für OpenAI und kompatible Server wie Ollama, vLLM und Foundry Local), `azure` und `anthropic`.
+- AI Credits sind die Abrechnungseinheit für Cloud-Modelle (1 Credit = 0,01 $) und gelten für alle Copilot-Funktionen. Monatlich: Pro 1.500, Pro+ 7.000, Max 20.000; Business 1.900 und Enterprise 3.900 pro Nutzer. Code-Vervollständigungen in Bezahlplänen verbrauchen keine Credits.
+- Brauche ich für ein eigenes Modell ein GitHub-Konto oder ein Copilot-Abo?
+- Nein. Laut GitHubs [Authentifizierungs-Dokumentation](https://docs.github.com/en/copilot/how-tos/copilot-cli/set-up-copilot-cli/authenticate-copilot-cli) ist mit eigenem Modellanbieter keine GitHub-Anmeldung nötig. GitHub-gehostete Funktionen wie `/delegate` und die Codesuche erfordern weiterhin ein
+- Funktioniert GitHub Copilot CLI offline?
+- Setzen Sie `COPILOT_OFFLINE=true` und nutzen Sie ein lokales Modell. Der Offline-Modus beendet den Kontakt zu GitHubs Servern und deaktiviert die eigene Telemetrie, erzwingt aber keine Netzwerkisolation: Ein entfernter Modell-Endpunkt, MCP-Server oder Shell-Befehle können weiter das Netzwerk nutzen.
+- Was bedeuten COPILOT_PROVIDER_TYPE und COPILOT_PROVIDER_API_KEY?
+- `COPILOT_PROVIDER_TYPE` legt den Anbietertyp fest: `openai` (Standard), `azure` oder `anthropic`. `COPILOT_PROVIDER_API_KEY` enthält den Schlüssel für Anbieter, die einen verlangen; ein lokaler Ollama-Server braucht keinen. Eine `providers.json` mit Anbietern oder Modellen hat Vorrang vor diesen Var
+- Welche Modelle kann ich mit Copilot Free nutzen?
+- Copilot Free bietet nur die automatische Modellwahl, Sie können also kein bestimmtes GitHub-Modell auswählen. Bezahlpläne bieten eine Modellauswahl. Eigene Anbieter oder lokale Ollama-Modelle richten Sie separat ein.
+- Was tun die Befehle /review und /model?
+- `/review` lässt Copilot Ihre Codeänderungen direkt im CLI analysieren, etwa vor einem Commit. `/model` öffnet die Modellauswahl, inklusive lokaler und selbst gehosteter Modelle.
+- Offizielle Dokumentation zu Modellanbietern, Umgebungsvariablen und unterstützten lokalen Anbietern (Ollama, vLLM, Foundry Local).
+- https://docs.github.com/en/copilot/how-tos/copilot-cli/set-up-copilot-cli/install-copilot-cli
+- Installing GitHub Copilot CLI
+- Offizielle Installationswege und Systemanforderungen.
+- https://docs.github.com/en/copilot/how-tos/copilot-cli/set-up-copilot-cli/authenticate-copilot-cli
+- Authenticating GitHub Copilot CLI
+- Anmeldeoptionen, Nutzung ohne GitHub-Konto und Offline-Modus.
+- https://docs.github.com/en/copilot/concepts/billing-and-usage/individuals/billing
+- Usage-based billing for individuals
+- So funktionieren AI Credits in Einzelplänen.
+- https://github.com/github/copilot-cli
+- Releases, Changelog, Issues und Lizenzdatei.
+- **GitHub Copilot CLI est un agent de codage IA adossé au cloud qui s\'exécute dans votre terminal : par défaut, il envoie vos prompts et le contexte de code aux modèles hébergés par GitHub, et non à un modèle sur votre machine.** Vous pouvez le rediriger vers votre propre fournisseur de modèles (BYO
+- Non, pas par défaut. Les requêtes partent sur le réseau vers les modèles hébergés par GitHub. Vous pouvez passer à un modèle local : le sélecteur de modèles (`/model`) détecte les modèles servis par Ollama sur votre machine ; d\'autres serveurs locaux comme vLLM ou Foundry Local s\'ajoutent via un f
+- Vos modèles : ajoutez les modèles Ollama via `/model` ou configurez un fournisseur dans `providers.json` ou avec les variables `COPILOT_PROVIDER_*`
+- Licence : propriétaire ; le dépôt GitHub public contient les versions et les issues, pas le code source
+- Les plans Copilot, de Free (0 $) à Max (100 $/mois), incluent le CLI ; avec votre propre fournisseur, aucun plan requis
+- Les modèles cloud sont facturés en AI Credits sur une allocation mensuelle partagée avec les autres fonctions Copilot
+- Accepte vos propres fournisseurs de modèles (BYOK) : fichier `providers.json` ou variables `COPILOT_PROVIDER_*` ; les modèles Ollama de la machine apparaissent dans le sélecteur `/model` ([documentation BYOK](https://docs.github.com/en/copilot/how-tos/copilot-cli/customize-copilot/use-byok-models))
+- Licence : propriétaire ([GitHub Copilot CLI License](https://github.com/github/copilot-cli/blob/main/LICENSE.md)) ; le dépôt public publie versions, changelog et issues, pas le code source
+- Tous les plans Copilot incluent le CLI : Free (0 $), Student (gratuit), Pro (10 $/mois), Pro+ (39 $/mois), Max (100 $/mois), Business (19 $ par siège/mois), Enterprise (39 $ par siège/mois) — voir la [documentation des plans](https://docs.github.com/en/copilot/get-started/plans)
+- AI Credits mensuels (1 crédit = 0,01 $) : Pro 1 500, Pro+ 7 000, Max 20 000 ; les crédits non utilisés ne sont pas reportés et les plans individuels payants peuvent fixer un budget d\'usage supplémentaire
+- Copilot Free offre une allocation limitée d\'AI Credits, la sélection automatique de modèle uniquement et 2 000 complétions par mois ; avec votre propre fournisseur, aucun plan n\'est nécessaire
+- Chemin local optionnel : la configuration BYOK (fichier de configuration ou variables d'environnement) peut rediriger les appels de modèle vers un serveur auto-hébergé sur votre propre machine ou réseau — Ollama, vLLM, Foundry Local, ou tout point de terminaison compatible
+- Dernière version lors de cette mise à jour : [v1.0.125](https://github.com/github/copilot-cli/releases) du 11 décembre 2026 ; dernière mise à jour du dépôt le 12 décembre 2026
+- Ne confondez pas « s\'exécute dans un terminal local » et « inférence locale ». Le programme tourne sur votre machine, mais par défaut le modèle tourne sur les serveurs de GitHub. L\'inférence ne passe sur votre matériel que si vous choisissez un modèle local ou connectez le CLI à un serveur local.
+- Aperçu public, puis disponibilité générale
+- GitHub a publié Copilot CLI en [aperçu public le 25 septembre 2025](https://github.blog/changelog/2025-09-25-github-copilot-cli-is-now-in-public-preview/) puis annoncé la [disponibilité générale le 25 février 2026](https://github.blog/changelog/2026-02-25-github-copilot-cli-is-now-generally-availabl
+- Ajout du BYOK et des modèles locaux
+- Le 7 avril 2026, GitHub a ajouté la [prise en charge de vos fournisseurs et des modèles locaux](https://github.blog/changelog/2026-04-07-copilot-cli-now-supports-byok-and-local-models/), avec un mode hors ligne.
+- Passage à la facturation en AI Credits
+- Depuis le 1er juin 2026, les plans Copilot sont [facturés à l\'usage](https://docs.github.com/en/copilot/concepts/billing-and-usage/individuals/billing) : les modèles cloud dans le CLI puisent dans la même allocation mensuelle que le chat et les agents.
+- Les versions sont fréquentes. Le [changelog du dépôt public](https://github.com/github/copilot-cli/blob/main/changelog.md) détaille chaque version.
+- **Vos fournisseurs de modèles** — `providers.json` ou les variables `COPILOT_PROVIDER_*` envoient les requêtes vers des endpoints compatibles OpenAI, Azure OpenAI ou Anthropic, serveurs locaux compris
+- **Modes et scripts** — Shift+Tab alterne entre exécution, plan et Autopilot ; `copilot -p "..."` exécute un seul prompt puis quitte
+- **MCP, revue et sandbox** — le serveur MCP de GitHub est intégré et vous pouvez en ajouter ; `/review` vérifie les changements et `/sandbox enable` limite l\'accès local
+- Démarrez Ollama avec un modèle téléchargé prenant en charge le tool calling et le streaming, lancez `copilot`, saisissez `/model` et choisissez le modèle sous « Local and self-hosted ». Le CLI cherche Ollama sur `http://127.0.0.1:11434` (définissez `OLLAMA_HOST` pour une autre adresse locale) et enr
+- **Copilot CLI s'installe comme un paquet en ligne de commande, pas comme une application à télécharger.** Selon la [documentation](https://docs.github.com/en/copilot/how-tos/copilot-cli) de GitHub, installez-le avec npm, Homebrew ou WinGet, puis authentifiez-vous avec votre compte GitHub existant. A
+- `npm install -g @github/copilot` (Node.js 22 ou plus récent)
+- `brew install --cask copilot-cli`
+- `winget install GitHub.Copilot`
+- Script d\'installation (macOS/Linux)
+- `curl -fsSL https://gh.io/copilot-install | bash`
+- Les modèles cloud exigent un compte GitHub et un plan Copilot (Free suffit, avec limites). Avec votre fournisseur, ni l\'un ni l\'autre, mais vous gérez le serveur de modèles.
+- **Copilot CLI n\'est pas vendu séparément : les modèles hébergés par GitHub passent par un plan Copilot, votre propre fournisseur n\'en exige aucun.** Les niveaux ci-dessous reflètent les plans individuels et professionnels publiés par GitHub ; vérifiez les tarifs actuels sur [github.com/features/co
+- AI Credits limités, sélection automatique uniquement, 2 000 complétions par mois ; CLI inclus
+- Pour étudiants vérifiés : allocation d’AI Credits, sélection automatique uniquement ; CLI inclus
+- 1 500 AI Credits par mois (1 000 de base + 500 flex), soit 15 $ ; CLI inclus
+- 7 000 AI Credits par mois (3 900 de base + 3 100 flex), soit 70 $ ; CLI inclus
+- 20 000 AI Credits par mois (10 000 de base + 10 000 flex), soit 200 $ ; CLI inclus
+- 1 900 AI Credits par utilisateur et par mois, mutualisés dans l\'organisation ; CLI inclus
+- 3 900 AI Credits par utilisateur et par mois, mutualisés ; CLI inclus
+- Un AI Credit vaut 0,01 $. La consommation dépend du modèle et des tokens par requête ; voir les [tarifs des modèles](https://docs.github.com/en/copilot/reference/copilot-billing/models-and-pricing) de GitHub. Les allocations individuelles sont réinitialisées le premier jour du mois (UTC). Les requêt
+- BYOK via `providers.json` ou variables ; modèles Ollama dans le sélecteur `/model`
+- Plan Copilot, de Free à 100 $/mois ; aucun plan avec votre propre fournisseur
+- Si l\'usage local est prioritaire, Aider n\'exige aucun mode de configuration distinct — voir la [review d\'Aider](/fr/power-local-llm/aider-review) de PromptQuorum. Notez toutefois que la dernière version taguée d\'Aider, [v0.86.0](https://github.com/Aider-AI/aider/releases), date du 9 août 2025, t
+- L\'interface de Copilot CLI tourne sur votre machine, mais par défaut le modèle tourne sur les serveurs de GitHub. L\'inférence locale n\'a lieu que si vous sélectionnez un modèle local ou connectez un serveur que vous exploitez, comme Ollama. Ne décrivez pas la configuration par défaut comme une ex
+- Copilot Free inclut le CLI avec une allocation limitée d\'AI Credits, et avec votre propre fournisseur vous n\'avez besoin ni d\'abonnement ni de compte GitHub. Un plan payant augmente l\'allocation et ouvre le choix des modèles.
+- Oui. Les modèles Ollama de la machine apparaissent dans le sélecteur `/model` sous « Local and self-hosted ». Vous pouvez aussi définir un fournisseur dans `providers.json` ou les variables `COPILOT_PROVIDER_BASE_URL` et `COPILOT_MODEL`. Le modèle doit prendre en charge le tool calling et le streami
+- Copilot Free (0 $) inclut Copilot CLI avec une allocation limitée d\'AI Credits et la sélection automatique uniquement. Plans payants : Pro 10 $/mois, Pro+ 39 $/mois, Max 100 $/mois, Business 19 $ et Enterprise 39 $ par siège/mois. Avec votre propre fournisseur, aucun plan Copilot n\'est requis ; le
+- GitHub Copilot CLI est-il open source, et sous quelle licence ?
+- Non. Il est distribué sous la licence propriétaire [GitHub Copilot CLI License](https://github.com/github/copilot-cli/blob/main/LICENSE.md). Le dépôt public [github/copilot-cli](https://github.com/github/copilot-cli) contient les versions, le changelog et les issues, pas le code source.
+- Lancez `npm install -g @github/copilot` (Node.js 22+), `brew install --cask copilot-cli`, `winget install GitHub.Copilot` ou le script d\'installation sous macOS et Linux. Démarrez ensuite `copilot` et connectez-vous avec `/login`, ou configurez votre fournisseur de modèles.
+- La documentation de GitHub cite trois types de fournisseur : `openai` (par défaut, couvrant OpenAI et les serveurs compatibles comme Ollama, vLLM et Foundry Local), `azure` et `anthropic`.
+- Les AI Credits mesurent l\'usage des modèles cloud (1 crédit = 0,01 $) et sont partagés entre les fonctions Copilot. Par mois : Pro 1 500, Pro+ 7 000, Max 20 000 ; Business 1 900 et Enterprise 3 900 par utilisateur. Les complétions des plans payants ne consomment pas de crédits.
+- Faut-il un compte GitHub ou un abonnement Copilot pour utiliser mon propre modèle ?
+- Non. Selon la [documentation d\'authentification](https://docs.github.com/en/copilot/how-tos/copilot-cli/set-up-copilot-cli/authenticate-copilot-cli) de GitHub, aucune connexion GitHub n\'est requise avec votre propre fournisseur. Les fonctions hébergées comme `/delegate` et la recherche de code exi
+- GitHub Copilot CLI fonctionne-t-il hors ligne ?
+- Définissez `COPILOT_OFFLINE=true` et utilisez un modèle local. Le mode hors ligne coupe le contact avec les serveurs de GitHub et désactive la télémétrie propre à GitHub, sans imposer d\'isolation réseau : un endpoint distant, des serveurs MCP ou des commandes shell peuvent encore utiliser le réseau
+- Que sont COPILOT_PROVIDER_TYPE et COPILOT_PROVIDER_API_KEY ?
+- `COPILOT_PROVIDER_TYPE` choisit le type : `openai` (par défaut), `azure` ou `anthropic`. `COPILOT_PROVIDER_API_KEY` contient la clé des fournisseurs qui en exigent une ; un serveur Ollama local n\'en a pas besoin. Un fichier `providers.json` listant des fournisseurs ou modèles prime sur ces variable
+- Quels modèles puis-je utiliser avec Copilot Free ?
+- Copilot Free ne propose que la sélection automatique : vous ne pouvez pas choisir un modèle GitHub précis. Les plans payants offrent un choix de modèles. Votre fournisseur ou un modèle Ollama local se configure à part.
+- À quoi servent les commandes /review et /model ?
+- `/review` demande à Copilot d\'analyser vos modifications dans le CLI, par exemple avant un commit. `/model` ouvre le sélecteur de modèles, y compris locaux et auto-hébergés.
+- Documentation officielle sur les fournisseurs de modèles, les variables d'environnement et les fournisseurs locaux pris en charge (Ollama, vLLM, Foundry Local).
+- https://docs.github.com/en/copilot/how-tos/copilot-cli/set-up-copilot-cli/install-copilot-cli
+- Installing GitHub Copilot CLI
+- Méthodes d\'installation officielles et configuration requise.
+- https://docs.github.com/en/copilot/how-tos/copilot-cli/set-up-copilot-cli/authenticate-copilot-cli
+- Authenticating GitHub Copilot CLI
+- Options de connexion, usage sans compte GitHub et mode hors ligne.
+- https://docs.github.com/en/copilot/concepts/billing-and-usage/individuals/billing
+- Usage-based billing for individuals
+- Fonctionnement des AI Credits pour les plans individuels.
+- https://github.com/github/copilot-cli
+- Versions, changelog, issues et fichier de licence.
+- **GitHub Copilot CLI es un agente de codificación con IA respaldado por la nube que se ejecuta en tu terminal: de forma predeterminada envía tus prompts y el contexto de código a los modelos alojados de GitHub, no a un modelo en tu equipo.** Puedes redirigirlo a tu propio proveedor de modelos (BYOK)
+- No, no de forma predeterminada. Las solicitudes viajan por la red a los modelos alojados de GitHub. Puedes pasar a un modelo local: el selector de modelos (`/model`) detecta los modelos que sirve Ollama en tu equipo; otros servidores locales como vLLM o Foundry Local se añaden con un archivo de conf
+- Modelos propios: añade modelos de Ollama con `/model` o configura un proveedor en `providers.json` o con las variables `COPILOT_PROVIDER_*`
+- Licencia: propietaria; el repositorio público de GitHub contiene versiones e incidencias, no el código fuente
+- Los planes de Copilot, de Free (0 $) a Max (100 $/mes), incluyen el CLI; con tu propio proveedor no hace falta plan
+- Los modelos en la nube se cobran en AI Credits de una asignación mensual compartida con otras funciones de Copilot
+- Admite tus propios proveedores de modelos (BYOK): un archivo `providers.json` o las variables `COPILOT_PROVIDER_*`; los modelos de Ollama del equipo aparecen en el selector `/model` ([documentación de BYOK](https://docs.github.com/en/copilot/how-tos/copilot-cli/customize-copilot/use-byok-models))
+- Licencia: propietaria ([GitHub Copilot CLI License](https://github.com/github/copilot-cli/blob/main/LICENSE.md)); el repositorio público publica versiones, changelog e incidencias, no el código fuente
+- Todos los planes de Copilot incluyen el CLI: Free (0 $), Student (gratis), Pro (10 $/mes), Pro+ (39 $/mes), Max (100 $/mes), Business (19 $ por puesto/mes), Enterprise (39 $ por puesto/mes) — ver la [documentación de planes](https://docs.github.com/en/copilot/get-started/plans)
+- AI Credits mensuales (1 crédito = 0.01 $): Pro 1.500, Pro+ 7.000, Max 20.000; los créditos no usados no se acumulan y los planes individuales de pago pueden fijar un presupuesto de uso adicional
+- Copilot Free tiene una asignación limitada de AI Credits, solo selección automática de modelo y 2.000 completados de código al mes; con tu propio proveedor no necesitas ningún plan
+- Vía local opcional: la configuración BYOK (archivo de proveedores o variables de entorno) puede redirigir las llamadas al modelo hacia un servidor autoalojado en tu propia máquina o red — Ollama, vLLM, Foundry Local, o cualquier endpoint compatible
+- Última versión en esta actualización: [v1.0.125](https://github.com/github/copilot-cli/releases) del 11 de diciembre de 2026; el repositorio se actualizó por última vez el 12 de diciembre de 2026
+- No confundas «se ejecuta en una terminal local» con «ejecuta inferencia local». El programa corre en tu equipo, pero por defecto el modelo corre en los servidores de GitHub. La inferencia solo pasa a tu hardware si eliges un modelo local o conectas el CLI a un servidor local.
+- Vista previa pública y disponibilidad general
+- GitHub publicó Copilot CLI como [vista previa pública el 25 de septiembre de 2025](https://github.blog/changelog/2025-09-25-github-copilot-cli-is-now-in-public-preview/) y anunció la [disponibilidad general el 25 de febrero de 2026](https://github.blog/changelog/2026-02-25-github-copilot-cli-is-now-
+- Llegan BYOK y los modelos locales
+- El 7 de abril de 2026 GitHub añadió la [compatibilidad con proveedores propios y modelos locales](https://github.blog/changelog/2026-04-07-copilot-cli-now-supports-byok-and-local-models/), junto con un modo sin conexión.
+- Facturación en AI Credits
+- Desde el 1 de junio de 2026 los planes de Copilot se [facturan por uso](https://docs.github.com/en/copilot/concepts/billing-and-usage/individuals/billing): los modelos en la nube del CLI consumen la misma asignación mensual que el chat y los agentes.
+- Las versiones son frecuentes. El [changelog del repositorio público](https://github.com/github/copilot-cli/blob/main/changelog.md) detalla cada versión.
+- **Proveedores propios** — `providers.json` o las variables `COPILOT_PROVIDER_*` envían las solicitudes a endpoints compatibles con OpenAI, Azure OpenAI o Anthropic, incluidos servidores locales
+- **Modos y scripts** — Shift+Tab alterna entre ejecución, plan y Autopilot; `copilot -p "..."` ejecuta un solo prompt y termina
+- **MCP, revisión y sandbox** — el servidor MCP de GitHub viene integrado y puedes añadir otros; `/review` revisa cambios y `/sandbox enable` limita el acceso local
+- Inicia Ollama con un modelo descargado que admita tool calling y streaming, ejecuta `copilot`, escribe `/model` y elige el modelo en «Local and self-hosted». El CLI busca Ollama en `http://127.0.0.1:11434` (define `OLLAMA_HOST` para otra dirección local) y guarda el modelo en `providers.json`. La ví
+- **Copilot CLI se instala como un paquete de línea de comandos, no como una aplicación descargable.** Según la [documentación](https://docs.github.com/en/copilot/how-tos/copilot-cli) de GitHub, instálalo con npm, Homebrew o WinGet, y luego autentícate con tu cuenta de GitHub existente. Con tu propio 
+- `npm install -g @github/copilot` (requiere Node.js 22 o posterior)
+- `brew install --cask copilot-cli`
+- `winget install GitHub.Copilot`
+- Script de instalación (macOS/Linux)
+- `curl -fsSL https://gh.io/copilot-install | bash`
+- Los modelos en la nube requieren cuenta de GitHub y plan Copilot (Free sirve, con límites). Con tu proveedor no hace falta ninguno, pero gestionas tú el servidor de modelos.
+- **Copilot CLI no se vende por separado: los modelos alojados de GitHub van con un plan de Copilot; con tu propio proveedor no hace falta ninguno.** Los niveles siguientes reflejan los planes individuales y de empresa publicados por GitHub; verifica los precios actuales en [github.com/features/copilo
+- AI Credits limitados, solo selección automática, 2.000 completados de código al mes; CLI incluido
+- Para estudiantes verificados: asignación de AI Credits, solo selección automática; CLI incluido
+- 1.500 AI Credits al mes (1.000 base + 500 flex), equivalentes a 15 $; CLI incluido
+- 7.000 AI Credits al mes (3.900 base + 3.100 flex), equivalentes a 70 $; CLI incluido
+- 20.000 AI Credits al mes (10.000 base + 10.000 flex), equivalentes a 200 $; CLI incluido
+- 1.900 AI Credits por usuario y mes, compartidos en la organización; CLI incluido
+- 3.900 AI Credits por usuario y mes, compartidos; CLI incluido
+- Un AI Credit equivale a 0.01 $. El consumo depende del modelo y de los tokens por solicitud; consulta los [precios de modelos](https://docs.github.com/en/copilot/reference/copilot-billing/models-and-pricing) de GitHub. Las asignaciones individuales se restablecen el día 1 de cada mes (UTC). Las soli
+- BYOK con `providers.json` o variables; modelos de Ollama en el selector `/model`
+- Plan Copilot, de Free a 100 $/mes; sin plan con tu propio proveedor
+- Si el uso local es la prioridad, Aider no necesita un modo de configuración aparte — consulta la [review de Aider](/es/power-local-llm/aider-review) de PromptQuorum. Ten en cuenta que la última versión etiquetada de Aider, [v0.86.0](https://github.com/Aider-AI/aider/releases), es del 9 de agosto de 
+- La interfaz de Copilot CLI corre en tu equipo, pero por defecto el modelo corre en los servidores de GitHub. Solo hay inferencia local si eliges un modelo local o conectas un servidor que tú ejecutes, como Ollama. No describas la configuración predeterminada como ejecución local de modelos.
+- Copilot Free incluye el CLI con una asignación limitada de AI Credits, y con tu propio proveedor no necesitas suscripción ni cuenta de GitHub. Un plan de pago amplía la asignación y permite elegir modelo.
+- Sí. Los modelos de Ollama del equipo aparecen en el selector `/model` en «Local and self-hosted». También puedes definir un proveedor en `providers.json` o las variables `COPILOT_PROVIDER_BASE_URL` y `COPILOT_MODEL`. El modelo debe admitir tool calling y streaming.
+- Copilot Free (0 $) incluye Copilot CLI con una asignación limitada de AI Credits y solo selección automática. Planes de pago: Pro 10 $/mes, Pro+ 39 $/mes, Max 100 $/mes, Business 19 $ y Enterprise 39 $ por puesto/mes. Con tu propio proveedor no hace falta plan Copilot; el proveedor puede cobrar por 
+- ¿Es GitHub Copilot CLI de código abierto y qué licencia usa?
+- No. Se distribuye bajo la licencia propietaria [GitHub Copilot CLI License](https://github.com/github/copilot-cli/blob/main/LICENSE.md). El repositorio público [github/copilot-cli](https://github.com/github/copilot-cli) contiene versiones, changelog e incidencias, pero no el código fuente.
+- Ejecuta `npm install -g @github/copilot` (Node.js 22+), `brew install --cask copilot-cli`, `winget install GitHub.Copilot` o el script de instalación en macOS y Linux. Después inicia `copilot` e inicia sesión con `/login`, o configura tu proveedor de modelos.
+- La documentación de GitHub recoge tres tipos de proveedor: `openai` (predeterminado, para OpenAI y servidores compatibles como Ollama, vLLM y Foundry Local), `azure` y `anthropic`.
+- Los AI Credits miden el uso de modelos en la nube (1 crédito = 0.01 $) y se comparten entre las funciones de Copilot. Al mes: Pro 1.500, Pro+ 7.000, Max 20.000; Business 1.900 y Enterprise 3.900 por usuario. Los completados de los planes de pago no consumen créditos.
+- ¿Necesito cuenta de GitHub o suscripción a Copilot para usar mi propio modelo?
+- No. Según la [documentación de autenticación](https://docs.github.com/en/copilot/how-tos/copilot-cli/set-up-copilot-cli/authenticate-copilot-cli) de GitHub, con tu propio proveedor no se requiere iniciar sesión. Las funciones alojadas como `/delegate` y la búsqueda de código sí requieren sesión.
+- ¿Funciona GitHub Copilot CLI sin conexión?
+- Define `COPILOT_OFFLINE=true` y usa un modelo local. El modo sin conexión corta el contacto con los servidores de GitHub y desactiva su telemetría propia, pero no impone aislamiento de red: un endpoint remoto, servidores MCP o comandos de shell aún pueden usar la red. Sin este modo se envía telemetr
+- ¿Qué son COPILOT_PROVIDER_TYPE y COPILOT_PROVIDER_API_KEY?
+- `COPILOT_PROVIDER_TYPE` elige el tipo: `openai` (predeterminado), `azure` o `anthropic`. `COPILOT_PROVIDER_API_KEY` contiene la clave de los proveedores que la exigen; un Ollama local no la necesita. Un `providers.json` con proveedores o modelos tiene prioridad sobre estas variables.
+- ¿Qué modelos puedo usar con Copilot Free?
+- Copilot Free solo ofrece selección automática, así que no puedes elegir un modelo concreto de GitHub. Los planes de pago añaden una selección de modelos. Tu proveedor o un modelo local de Ollama se configura aparte.
+- ¿Para qué sirven los comandos /review y /model?
+- `/review` pide a Copilot que analice tus cambios dentro del CLI, por ejemplo antes de un commit. `/model` abre el selector de modelos, incluidos los locales y autoalojados.
+- Documentación oficial sobre proveedores de modelos, variables de entorno y los proveedores locales admitidos (Ollama, vLLM, Foundry Local).
+- https://docs.github.com/en/copilot/how-tos/copilot-cli/set-up-copilot-cli/install-copilot-cli
+- Installing GitHub Copilot CLI
+- Métodos oficiales de instalación y requisitos del sistema.
+- https://docs.github.com/en/copilot/how-tos/copilot-cli/set-up-copilot-cli/authenticate-copilot-cli
+- Authenticating GitHub Copilot CLI
+- Opciones de inicio de sesión, uso sin cuenta de GitHub y modo sin conexión.
+- https://docs.github.com/en/copilot/concepts/billing-and-usage/individuals/billing
+- Usage-based billing for individuals
+- Cómo funcionan los AI Credits en planes individuales.
+- https://github.com/github/copilot-cli
+- Versiones, changelog, incidencias y archivo de licencia.
+- **O GitHub Copilot CLI é um agente de codificação com IA apoiado na nuvem que roda no seu terminal: por padrão, envia seus prompts e o contexto de código para os modelos hospedados do GitHub, não para um modelo na sua máquina.** Você pode redirecioná-lo para o seu próprio provedor de modelos (BYOK),
+- Não por padrão. As solicitações seguem pela rede para os modelos hospedados do GitHub. Você pode mudar para um modelo local: o seletor de modelos (`/model`) detecta modelos servidos pelo Ollama na sua máquina; outros servidores locais, como vLLM ou Foundry Local, são adicionados por arquivo de confi
+- Modelos próprios: adicione modelos do Ollama com `/model` ou configure um provedor no `providers.json` ou com as variáveis `COPILOT_PROVIDER_*`
+- Licença: proprietária; o repositório público no GitHub tem versões e issues, não o código-fonte
+- Os planos do Copilot, do Free (US$ 0) ao Max (US$ 100/mês), incluem o CLI; com provedor próprio não é preciso plano
+- Modelos na nuvem são cobrados em AI Credits de uma cota mensal compartilhada com outros recursos do Copilot
+- Aceita provedores de modelos próprios (BYOK): arquivo `providers.json` ou variáveis `COPILOT_PROVIDER_*`; modelos do Ollama na máquina aparecem no seletor `/model` ([documentação BYOK](https://docs.github.com/en/copilot/how-tos/copilot-cli/customize-copilot/use-byok-models))
+- Licença: proprietária ([GitHub Copilot CLI License](https://github.com/github/copilot-cli/blob/main/LICENSE.md)); o repositório público publica versões, changelog e issues, não o código-fonte
+- Todos os planos do Copilot incluem o CLI: Free (US$ 0), Student (grátis), Pro (US$ 10/mês), Pro+ (US$ 39/mês), Max (US$ 100/mês), Business (US$ 19 por assento/mês), Enterprise (US$ 39 por assento/mês) — veja a [documentação dos planos](https://docs.github.com/en/copilot/get-started/plans)
+- AI Credits mensais (1 crédito = US$ 0,01): Pro 1.500, Pro+ 7.000, Max 20.000; créditos não usados não acumulam, e planos individuais pagos podem definir um orçamento de uso adicional
+- O Copilot Free tem cota limitada de AI Credits, só seleção automática de modelo e 2.000 completions de código por mês; com provedor próprio você não precisa de plano
+- Caminho local opcional: a configuração BYOK (arquivo de provedores ou variáveis de ambiente) pode redirecionar as chamadas de modelo para um servidor autogerenciado na sua própria máquina ou rede — Ollama, vLLM, Foundry Local, ou qualquer endpoint compatível
+- Versão mais recente nesta atualização: [v1.0.125](https://github.com/github/copilot-cli/releases) de 11 de dezembro de 2026; o repositório foi atualizado pela última vez em 12 de dezembro de 2026
+- Não confunda "roda em um terminal local" com "roda inferência local". O programa roda na sua máquina, mas por padrão o modelo roda nos servidores do GitHub. A inferência só passa para o seu hardware se você escolher um modelo local ou conectar o CLI a um servidor local.
+- Prévia pública e depois disponibilidade geral
+- O GitHub lançou o Copilot CLI em [prévia pública em 25 de setembro de 2025](https://github.blog/changelog/2025-09-25-github-copilot-cli-is-now-in-public-preview/) e anunciou a [disponibilidade geral em 25 de fevereiro de 2026](https://github.blog/changelog/2026-02-25-github-copilot-cli-is-now-genera
+- Chegam o BYOK e os modelos locais
+- Em 7 de abril de 2026, o GitHub adicionou [suporte a provedores próprios e modelos locais](https://github.blog/changelog/2026-04-07-copilot-cli-now-supports-byok-and-local-models/), com um modo offline.
+- Desde 1º de junho de 2026, os planos do Copilot têm [cobrança por uso](https://docs.github.com/en/copilot/concepts/billing-and-usage/individuals/billing): modelos na nuvem no CLI consomem a mesma cota mensal de chat e agentes.
+- As versões são frequentes. O [changelog do repositório público](https://github.com/github/copilot-cli/blob/main/changelog.md) detalha cada uma.
+- **Provedores próprios** — `providers.json` ou as variáveis `COPILOT_PROVIDER_*` enviam solicitações a endpoints compatíveis com OpenAI, Azure OpenAI ou Anthropic, inclusive servidores locais
+- **Modos e scripts** — Shift+Tab alterna entre execução, plano e Autopilot; `copilot -p "..."` executa um único prompt e encerra
+- **MCP, revisão e sandbox** — o servidor MCP do GitHub vem embutido e é possível adicionar outros; `/review` confere alterações e `/sandbox enable` limita o acesso local
+- Inicie o Ollama com um modelo baixado que suporte tool calling e streaming, execute `copilot`, digite `/model` e escolha o modelo em "Local and self-hosted". O CLI procura o Ollama em `http://127.0.0.1:11434` (defina `OLLAMA_HOST` para outro endereço local) e salva o modelo no `providers.json`. O ca
+- **O Copilot CLI é instalado como um pacote de linha de comando, não como um aplicativo para download.** Conforme a [documentação](https://docs.github.com/en/copilot/how-tos/copilot-cli) do GitHub, instale-o com npm, Homebrew ou WinGet, e depois autentique-se com sua conta existente do GitHub. Com pr
+- `npm install -g @github/copilot` (requer Node.js 22 ou posterior)
+- `brew install --cask copilot-cli`
+- `winget install GitHub.Copilot`
+- Script de instalação (macOS/Linux)
+- `curl -fsSL https://gh.io/copilot-install | bash`
+- Modelos na nuvem exigem conta GitHub e plano Copilot (o Free serve, com limites). Com provedor próprio, nenhum dos dois, mas você mantém o servidor de modelos.
+- **O Copilot CLI não é vendido separadamente: os modelos hospedados do GitHub vêm com um plano do Copilot; com provedor próprio não é preciso nenhum.** Os níveis abaixo refletem os planos individuais e empresariais publicados pelo GitHub; verifique os preços atuais em [github.com/features/copilot/pla
+- AI Credits limitados, só seleção automática, 2.000 completions de código por mês; CLI incluído
+- Para estudantes verificados: cota de AI Credits, só seleção automática; CLI incluído
+- 1.500 AI Credits por mês (1.000 base + 500 flex), no valor de US$ 15; CLI incluído
+- 7.000 AI Credits por mês (3.900 base + 3.100 flex), no valor de US$ 70; CLI incluído
+- 20.000 AI Credits por mês (10.000 base + 10.000 flex), no valor de US$ 200; CLI incluído
+- 1.900 AI Credits por usuário por mês, compartilhados na organização; CLI incluído
+- 3.900 AI Credits por usuário por mês, compartilhados; CLI incluído
+- Um AI Credit vale US$ 0,01. O consumo depende do modelo e dos tokens por solicitação; veja os [preços dos modelos](https://docs.github.com/en/copilot/reference/copilot-billing/models-and-pricing) do GitHub. As cotas individuais são renovadas no dia 1º de cada mês (UTC). Solicitações ao seu provedor 
+- BYOK via `providers.json` ou variáveis; modelos do Ollama no seletor `/model`
+- Plano Copilot, do Free a US$ 100/mês; sem plano com provedor próprio
+- Se o uso local for prioridade, o Aider não precisa de um modo de configuração separado — veja a [review do Aider](/pt/power-local-llm/aider-review) da PromptQuorum. Note que a última versão marcada do Aider, [v0.86.0](https://github.com/Aider-AI/aider/releases), é de 9 de agosto de 2025, enquanto o 
+- A interface do Copilot CLI roda na sua máquina, mas por padrão o modelo roda nos servidores do GitHub. Só há inferência local se você escolher um modelo local ou conectar um servidor que você mesmo opera, como o Ollama. Não descreva a configuração padrão como execução local de modelos.
+- O Copilot Free inclui o CLI com cota limitada de AI Credits, e com provedor próprio você não precisa de assinatura nem de conta no GitHub. Um plano pago aumenta a cota e permite escolher o modelo.
+- Sim. Modelos do Ollama na máquina aparecem no seletor `/model` em "Local and self-hosted". Você também pode definir um provedor no `providers.json` ou as variáveis `COPILOT_PROVIDER_BASE_URL` e `COPILOT_MODEL`. O modelo precisa suportar tool calling e streaming.
+- O Copilot Free (US$ 0) inclui o Copilot CLI com cota limitada de AI Credits e só seleção automática. Planos pagos: Pro US$ 10/mês, Pro+ US$ 39/mês, Max US$ 100/mês, Business US$ 19 e Enterprise US$ 39 por assento/mês. Com provedor próprio não é preciso plano Copilot; o provedor pode cobrar à parte.
+- O GitHub Copilot CLI é open source e qual é a licença?
+- Não. É distribuído sob a licença proprietária [GitHub Copilot CLI License](https://github.com/github/copilot-cli/blob/main/LICENSE.md). O repositório público [github/copilot-cli](https://github.com/github/copilot-cli) contém versões, changelog e issues, mas não o código-fonte.
+- Execute `npm install -g @github/copilot` (Node.js 22+), `brew install --cask copilot-cli`, `winget install GitHub.Copilot` ou o script de instalação no macOS e Linux. Depois inicie o `copilot` e entre com `/login`, ou configure seu provedor de modelos.
+- A documentação do GitHub lista três tipos de provedor: `openai` (padrão, para OpenAI e servidores compatíveis como Ollama, vLLM e Foundry Local), `azure` e `anthropic`.
+- AI Credits medem o uso de modelos na nuvem (1 crédito = US$ 0,01) e são compartilhados entre os recursos do Copilot. Por mês: Pro 1.500, Pro+ 7.000, Max 20.000; Business 1.900 e Enterprise 3.900 por usuário. Completions em planos pagos não consomem créditos.
+- Preciso de conta no GitHub ou assinatura do Copilot para usar meu próprio modelo?
+- Não. Segundo a [documentação de autenticação](https://docs.github.com/en/copilot/how-tos/copilot-cli/set-up-copilot-cli/authenticate-copilot-cli) do GitHub, com provedor próprio não é necessário entrar no GitHub. Recursos hospedados como `/delegate` e busca de código ainda exigem login.
+- O GitHub Copilot CLI funciona offline?
+- Defina `COPILOT_OFFLINE=true` e use um modelo local. O modo offline interrompe o contato com os servidores do GitHub e desativa a telemetria própria, mas não impõe isolamento de rede: um endpoint remoto, servidores MCP ou comandos de shell ainda podem usar a rede. Sem esse modo, a telemetria é envia
+- O que são COPILOT_PROVIDER_TYPE e COPILOT_PROVIDER_API_KEY?
+- `COPILOT_PROVIDER_TYPE` escolhe o tipo: `openai` (padrão), `azure` ou `anthropic`. `COPILOT_PROVIDER_API_KEY` guarda a chave de provedores que a exigem; um Ollama local não precisa. Um `providers.json` com provedores ou modelos tem prioridade sobre essas variáveis.
+- Quais modelos posso usar no Copilot Free?
+- O Copilot Free oferece apenas seleção automática, então você não escolhe um modelo específico do GitHub. Planos pagos adicionam uma seleção de modelos. Seu provedor ou um modelo local do Ollama é configurado à parte.
+- Para que servem os comandos /review e /model?
+- `/review` pede ao Copilot que analise suas alterações dentro do CLI, por exemplo antes de um commit. `/model` abre o seletor de modelos, incluindo os locais e auto-hospedados.
+- Documentação oficial sobre provedores de modelos, variáveis de ambiente e os provedores locais suportados (Ollama, vLLM, Foundry Local).
+- https://docs.github.com/en/copilot/how-tos/copilot-cli/set-up-copilot-cli/install-copilot-cli
+- Installing GitHub Copilot CLI
+- Métodos oficiais de instalação e requisitos do sistema.
+- https://docs.github.com/en/copilot/how-tos/copilot-cli/set-up-copilot-cli/authenticate-copilot-cli
+- Authenticating GitHub Copilot CLI
+- Opções de login, uso sem conta no GitHub e modo offline.
+- https://docs.github.com/en/copilot/concepts/billing-and-usage/individuals/billing
+- Usage-based billing for individuals
+- Como funcionam os AI Credits nos planos individuais.
+- https://github.com/github/copilot-cli
+- Versões, changelog, issues e arquivo de licença.
+- **GitHub Copilot CLIはターミナルで動くクラウド型のAIコーディングエージェントで、既定ではプロンプトとコードの文脈を手元のモデルではなくGitHubのホスト型モデルへ送ります。** 独自のモデルプロバイダー（BYOK）へ切り替えることができ、Ollama、vLLM、Foundry Localなどのローカルサーバーも指定できます。この方法ではGitHubアカウントもCopilot契約も不要です。CLIは全Copilotプランに含まれます：Free（0ドル）、Student（認証済み学生は無料）、Pro（月10ドル）、Pro+（月39ドル）、Max（月100ドル）、Busine
+- いいえ、既定では実行しません。リクエストはネットワーク経由でGitHubのホスト型モデルへ送られます。ローカルモデルへの切り替えは可能です。モデル選択画面（`/model`）は手元のOllamaが提供するモデルを検出し、vLLMやFoundry Localなどは設定ファイルか環境変数で追加します。
+- 独自モデル：`/model`でOllamaのモデルを追加するか、`providers.json`や`COPILOT_PROVIDER_*`変数でプロバイダーを設定
+- ライセンス：プロプライエタリ。公開GitHubリポジトリにはリリースとissueのみで、ソースコードはありません
+- Free（0ドル）からMax（月100ドル）までの全プランにCLIが含まれ、独自プロバイダーならプラン不要
+- クラウドモデルの利用は、他のCopilot機能と共有する月間AI Creditsから課金されます
+- 独自モデルプロバイダー（BYOK）に対応：`providers.json`ファイルまたは`COPILOT_PROVIDER_*`環境変数。同じPCのOllamaモデルは`/model`の選択画面に表示されます（[BYOKドキュメント](https://docs.github.com/en/copilot/how-tos/copilot-cli/customize-copilot/use-byok-models)）
+- ライセンス：プロプライエタリ（[GitHub Copilot CLI License](https://github.com/github/copilot-cli/blob/main/LICENSE.md)）。公開リポジトリはリリース、変更履歴、issueを公開しますが、ソースコードは含みません
+- 全CopilotプランにCLIが含まれます：Free（0ドル）、Student（無料）、Pro（月10ドル）、Pro+（月39ドル）、Max（月100ドル）、Business（1席月19ドル）、Enterprise（1席月39ドル）。[プランドキュメント](https://docs.github.com/en/copilot/get-started/plans)参照
+- 月間AI Credits（1クレジット＝0.01ドル）：Pro 1,500、Pro+ 7,000、Max 20,000。未使用分は繰り越されず、有料の個人プランは追加利用の予算を設定できます
+- Copilot Freeは限られたAI Credits、モデル自動選択のみ、月2,000回のコード補完です。独自プロバイダーを使う場合はプラン自体が不要です
+- オプションのローカル経路: BYOK設定（設定ファイルまたは環境変数）により、モデル呼び出しを自分のマシンやネットワーク上の自己ホスト型サーバー — Ollama、vLLM、Foundry Local、または任意の互換エンドポイント — にリダイレクトできる
+- この更新時点の最新リリースは2026年12月11日の[v1.0.125](https://github.com/github/copilot-cli/releases)で、リポジトリの最終更新は2026年12月12日です
+- 「ローカルのターミナルで動く」と「ローカルで推論する」を混同しないでください。プログラムは手元で動きますが、既定ではモデルはGitHubのサーバーで動きます。推論が手元のハードウェアに移るのは、ローカルモデルを選ぶかローカルサーバーに接続した場合だけです。
+- GitHubは[2025年9月25日にパブリックプレビュー](https://github.blog/changelog/2025-09-25-github-copilot-cli-is-now-in-public-preview/)を公開し、[2026年2月25日に一般提供](https://github.blog/changelog/2026-02-25-github-copilot-cli-is-now-generally-available/)を発表しました。
+- 2026年4月7日、GitHubはオフラインモードとともに[独自プロバイダーとローカルモデルへの対応](https://github.blog/changelog/2026-04-07-copilot-cli-now-supports-byok-and-local-models/)を追加しました。
+- 2026年6月1日以降、Copilotプランは[使用量ベースの課金](https://docs.github.com/en/copilot/concepts/billing-and-usage/individuals/billing)です。CLIのクラウドモデル利用は、チャットやエージェントと同じ月間枠を消費します。
+- リリースは頻繁です。各バージョンの変更点は[公開リポジトリの変更履歴](https://github.com/github/copilot-cli/blob/main/changelog.md)に掲載されています。
+- **独自モデルプロバイダー** — `providers.json`や`COPILOT_PROVIDER_*`変数で、OpenAI互換、Azure OpenAI、Anthropicのエンドポイント（ローカルサーバーを含む）へ送信します
+- **モードとスクリプト** — Shift+Tabで実行、プラン、Autopilotの各モードを切り替え、`copilot -p "..."`は単一のプロンプトを実行して終了します
+- **MCP、レビュー、サンドボックス** — GitHubのMCPサーバーを内蔵し独自のMCPサーバーも追加可能。`/review`で変更を確認し、`/sandbox enable`でローカルアクセスを制限します
+- ツール呼び出しとストリーミングに対応するモデルをダウンロードしてOllamaを起動し、`copilot`を実行して`/model`を入力し、「Local and self-hosted」からモデルを選びます。CLIは`http://127.0.0.1:11434`でOllamaを探し（別のローカルアドレスは`OLLAMA_HOST`で指定）、モデルを`providers.json`に保存します。従来の`COPILOT_PROVIDER_BASE_URL`と`COPILOT_MODEL`による方法も引き続き使えます。
+- **Copilot CLIはダウンロード型のアプリではなく、コマンドラインパッケージとしてインストールします。** GitHubの[ドキュメント](https://docs.github.com/en/copilot/how-tos/copilot-cli)に従い、npm、Homebrew、WinGetのいずれかでインストールし、既存のGitHubアカウントで認証してください。独自モデルプロバイダーを使う場合、サインインは不要です。
+- `npm install -g @github/copilot`（Node.js 22以降が必要）
+- `brew install --cask copilot-cli`
+- `winget install GitHub.Copilot`
+- `curl -fsSL https://gh.io/copilot-install | bash`
+- クラウドモデルにはGitHubアカウントとCopilotプランが必要です（Freeでも可、制限あり）。独自プロバイダーならどちらも不要ですが、モデルサーバーは自分で運用します。
+- **Copilot CLIは単体販売されていません。GitHubホスト型モデルにはCopilotプランが必要で、独自モデルプロバイダーならプランは不要です。** 以下の階層はGitHubが公開している個人向け・ビジネス向けプランを反映したものです。階層やクレジット枠は変更されるため、決める前に[github.com/features/copilot/plans](https://github.com/features/copilot/plans)で現在の料金を確認してください。
+- 限られたAI Credits、モデル自動選択のみ、月2,000回のコード補完。CLIを含む
+- 認証済み学生向け：AI Creditsの利用枠、モデル自動選択のみ。CLIを含む
+- 月1,500 AI Credits（基本1,000＋フレックス500）、15ドル相当。CLIを含む
+- 月7,000 AI Credits（基本3,900＋フレックス3,100）、70ドル相当。CLIを含む
+- 月20,000 AI Credits（基本10,000＋フレックス10,000）、200ドル相当。CLIを含む
+- 1ユーザー月1,900 AI Credits（組織内で共有）。CLIを含む
+- 1ユーザー月3,900 AI Credits（共有）。CLIを含む
+- 1 AI Creditは0.01ドルです。消費の速さはモデルと1リクエストのトークン数で決まります（GitHubの[モデル料金](https://docs.github.com/en/copilot/reference/copilot-billing/models-and-pricing)参照）。個人の利用枠は毎月1日（UTC）にリセットされます。独自プロバイダーへのリクエストはAI Creditsを消費しませんが、プロバイダーやハードウェアの費用はかかります。
+- `providers.json`か変数でBYOK。Ollamaモデルは`/model`で検出
+- Copilotプラン（Free〜月100ドル）。独自プロバイダーならプラン不要
+- ローカル利用を優先するなら、Aiderには別個の設定モードが不要です（PromptQuorumの[Aiderレビュー](/ja/power-local-llm/aider-review)参照）。ただしAiderの最新タグ付きリリース[v0.86.0](https://github.com/Aider-AI/aider/releases)は2025年8月9日のもので、Copilot CLIの方がはるかに頻繁に更新されています。
+- Copilot CLIの画面は手元で動きますが、既定ではモデルはGitHubのサーバーで動きます。ローカル推論になるのは、ローカルモデルを選ぶか、Ollamaなど自分で運用するサーバーに接続した場合だけです。既定の構成を「ローカルでAIモデルを実行する」と説明しないでください。
+- Copilot Freeには限られたAI Credits付きでCLIが含まれます。独自プロバイダーなら契約もGitHubアカウントも不要です。有料プランでは利用枠が増え、モデルを選べます。
+- はい。同じPCのOllamaモデルは`/model`の「Local and self-hosted」に表示されます。`providers.json`でプロバイダーを定義するか、`COPILOT_PROVIDER_BASE_URL`と`COPILOT_MODEL`を設定することもできます。モデルはツール呼び出しとストリーミングに対応している必要があります。
+- Copilot Free（0ドル）には、限られたAI Creditsとモデル自動選択のみでCopilot CLIが含まれます。有料はPro月10ドル、Pro+月39ドル、Max月100ドル、Business 1席月19ドル、Enterprise 1席月39ドル。独自プロバイダーならCopilotプランは不要ですが、プロバイダー側の料金がかかる場合があります。
+- GitHub Copilot CLIはオープンソースですか。ライセンスは何ですか？
+- いいえ。プロプライエタリな[GitHub Copilot CLI License](https://github.com/github/copilot-cli/blob/main/LICENSE.md)で配布されています。公開リポジトリ[github/copilot-cli](https://github.com/github/copilot-cli)にはリリース、変更履歴、issueがありますが、ソースコードはありません。
+- `npm install -g @github/copilot`（Node.js 22以降）、`brew install --cask copilot-cli`、`winget install GitHub.Copilot`、またはmacOS/Linuxのインストールスクリプトを実行します。その後`copilot`を起動して`/login`でサインインするか、独自モデルプロバイダーを設定します。
+- GitHubのドキュメントは3種類のプロバイダーを挙げています：`openai`（既定。OpenAIと、Ollama、vLLM、Foundry Localなどの互換サーバー）、`azure`、`anthropic`。
+- AI Creditsはクラウドモデル利用の単位（1クレジット＝0.01ドル）で、Copilotの各機能で共有します。月間：Pro 1,500、Pro+ 7,000、Max 20,000、Business 1,900・Enterprise 3,900（1ユーザーあたり）。有料プランのコード補完はクレジットを消費しません。
+- 独自モデルを使うのにGitHubアカウントやCopilot契約は必要ですか？
+- 不要です。GitHubの[認証ドキュメント](https://docs.github.com/en/copilot/how-tos/copilot-cli/set-up-copilot-cli/authenticate-copilot-cli)によると、独自モデルプロバイダーではGitHubへのサインインは必要ありません。`/delegate`やコード検索などGitHub側の機能にはログインが必要です。
+- GitHub Copilot CLIはオフラインで使えますか？
+- `COPILOT_OFFLINE=true`を設定し、ローカルモデルを使います。オフラインモードはGitHubのサーバーへの接続を止め、GitHub自体のテレメトリを無効にしますが、ネットワーク分離を強制するものではありません。リモートのエンドポイント、MCPサーバー、シェルコマンドは通信できます。このモードがなければ、独自プロバイダーでもテレメトリは送信されます。
+- COPILOT_PROVIDER_TYPEとCOPILOT_PROVIDER_API_KEYとは何ですか？
+- `COPILOT_PROVIDER_TYPE`はプロバイダーの種類（`openai`（既定）、`azure`、`anthropic`）を指定します。`COPILOT_PROVIDER_API_KEY`はキーが必要なプロバイダー用で、ローカルのOllamaには不要です。プロバイダーやモデルを記載した`providers.json`はこれらの変数より優先されます。
+- Copilot Freeではどのモデルが使えますか？
+- Copilot Freeはモデル自動選択のみで、GitHubの特定モデルは指定できません。有料プランでは複数のモデルから選べます。独自プロバイダーやローカルのOllamaモデルは別途設定します。
+- /reviewと/modelコマンドは何をしますか？
+- `/review`はコミット前などに、CLI内でコードの変更をCopilotに分析させます。`/model`はローカル・セルフホストを含むモデル選択画面を開きます。
+- モデルプロバイダー、環境変数、対応するローカルプロバイダー（Ollama、vLLM、Foundry Local）に関する公式ドキュメント。
+- https://docs.github.com/en/copilot/how-tos/copilot-cli/set-up-copilot-cli/install-copilot-cli
+- Installing GitHub Copilot CLI
+- https://docs.github.com/en/copilot/how-tos/copilot-cli/set-up-copilot-cli/authenticate-copilot-cli
+- Authenticating GitHub Copilot CLI
+- サインイン方法、GitHubアカウントなしの利用、オフラインモード。
+- https://docs.github.com/en/copilot/concepts/billing-and-usage/individuals/billing
+- Usage-based billing for individuals
+- https://github.com/github/copilot-cli
+- リリース、変更履歴、issue、ライセンスファイル。
+- **GitHub Copilot CLI是在终端中运行的云端AI编码代理：默认情况下，它把提示和代码上下文发送到GitHub托管的模型，而不是你电脑上的模型。** 你可以改用自己的模型提供商（BYOK），包括Ollama、vLLM或Foundry Local等本地服务器；这种方式既不需要GitHub账号，也不需要Copilot订阅。所有Copilot套餐都包含该CLI：Free（$0）、Student（经认证学生免费）、Pro（$10/月）、Pro+（$39/月）、Max（$100/月）、Business（每席位$19/月）和Enterprise（每席位$39/月）。请以[GitHub套餐文档
+- 默认不会。请求经网络发送到GitHub托管的模型。你可以改用本地模型：模型选择器（`/model`）会发现本机Ollama提供的模型；vLLM、Foundry Local等其他本地服务器通过配置文件或环境变量添加。
+- 自有模型：用`/model`添加Ollama模型，或在`providers.json`或`COPILOT_PROVIDER_*`变量中配置提供商
+- 许可证：专有；公开的GitHub仓库只有版本发布和issue，不含源代码
+- 从Free（$0）到Max（$100/月）的套餐都包含CLI；使用自有提供商时无需套餐
+- 云端模型按AI Credits计费，月度额度与其他Copilot功能共用
+- 支持自有模型提供商（BYOK）：`providers.json`文件或`COPILOT_PROVIDER_*`环境变量；本机的Ollama模型会出现在`/model`选择器中（[BYOK文档](https://docs.github.com/en/copilot/how-tos/copilot-cli/customize-copilot/use-byok-models)）
+- 许可证：专有（[GitHub Copilot CLI License](https://github.com/github/copilot-cli/blob/main/LICENSE.md)）；公开仓库发布版本、更新日志和issue，不含源代码
+- 所有Copilot套餐都包含CLI：Free（$0）、Student（免费）、Pro（$10/月）、Pro+（$39/月）、Max（$100/月）、Business（每席位$19/月）、Enterprise（每席位$39/月）——见[套餐文档](https://docs.github.com/en/copilot/get-started/plans)
+- 每月AI Credits（1 credit = $0.01）：Pro 1,500、Pro+ 7,000、Max 20,000；未用完的不结转，付费个人套餐可为超额使用设置预算
+- Copilot Free的AI Credits额度有限、仅支持自动选择模型、每月2,000次代码补全；使用自有提供商则完全不需要套餐
+- 可选本地路径：BYOK配置（配置文件或环境变量）可将模型调用重定向到你自己机器或网络上的自托管服务器——Ollama、vLLM、Foundry Local，或任何兼容端点
+- 本次更新时的最新版本为2026年12月11日发布的[v1.0.125](https://github.com/github/copilot-cli/releases)；仓库最近一次更新为2026年12月12日
+- 不要把"在本地终端运行"等同于"本地推理"。程序在你的电脑上运行，但默认模型运行在GitHub的服务器上。只有选择本地模型或连接本地服务器时，推理才会转到你的硬件上。
+- GitHub于[2025年9月25日发布公开预览版](https://github.blog/changelog/2025-09-25-github-copilot-cli-is-now-in-public-preview/)，并于[2026年2月25日宣布正式发布](https://github.blog/changelog/2026-02-25-github-copilot-cli-is-now-generally-available/)。
+- 2026年4月7日，GitHub加入了[对自有提供商和本地模型的支持](https://github.blog/changelog/2026-04-07-copilot-cli-now-supports-byok-and-local-models/)以及离线模式。
+- 自2026年6月1日起，Copilot套餐采用[按用量计费](https://docs.github.com/en/copilot/concepts/billing-and-usage/individuals/billing)：CLI中的云端模型与聊天、代理消耗同一月度额度。
+- 版本更新频繁，各版本改动见[公开仓库的更新日志](https://github.com/github/copilot-cli/blob/main/changelog.md)。
+- **自有模型提供商**——通过`providers.json`或`COPILOT_PROVIDER_*`变量，把请求发到兼容OpenAI、Azure OpenAI或Anthropic的端点（含本地服务器）
+- **模式与脚本**——Shift+Tab在执行、计划和Autopilot模式间切换；`copilot -p "..."`执行单条提示后退出
+- **MCP、代码审查与沙箱**——内置GitHub的MCP服务器并可添加自定义服务器；`/review`检查改动，`/sandbox enable`限制本地访问
+- 启动Ollama并准备一个已下载、支持工具调用和流式输出的模型，运行`copilot`，输入`/model`，在"Local and self-hosted"下选择该模型。CLI在`http://127.0.0.1:11434`查找Ollama（其他本地地址请设置`OLLAMA_HOST`），并把模型保存到`providers.json`。原有的`COPILOT_PROVIDER_BASE_URL`加`COPILOT_MODEL`方式仍然可用。
+- **Copilot CLI以命令行包的形式安装，而不是可下载的应用程序。**根据GitHub的[文档](https://docs.github.com/en/copilot/how-tos/copilot-cli)，使用npm、Homebrew或WinGet安装，然后用你现有的GitHub账户进行身份验证。使用自有模型提供商时无需登录。
+- `npm install -g @github/copilot`（需要Node.js 22或更高版本）
+- `brew install --cask copilot-cli`
+- `winget install GitHub.Copilot`
+- `curl -fsSL https://gh.io/copilot-install | bash`
+- 默认云端模型需要GitHub账号和Copilot套餐（Free可用，有限额）。使用自有提供商两者都不需要，但模型服务器需自行运行维护。
+- **Copilot CLI不单独出售：使用GitHub托管模型需要Copilot套餐，使用自有模型提供商则无需套餐。**以下档位反映了GitHub公开的个人版和企业版计划；由于档位和额度会发生变化，请在决定前到[github.com/features/copilot/plans](https://github.com/features/copilot/plans)核实当前价格。
+- AI Credits额度有限，仅自动选择模型，每月2,000次代码补全；含CLI
+- 面向认证学生：含AI Credits额度，仅自动选择模型；含CLI
+- 每月1,500 AI Credits（基础1,000 + 弹性500），价值$15；含CLI
+- 每月7,000 AI Credits（基础3,900 + 弹性3,100），价值$70；含CLI
+- 每月20,000 AI Credits（基础10,000 + 弹性10,000），价值$200；含CLI
+- 每用户每月1,900 AI Credits，组织内共享；含CLI
+- 每用户每月3,900 AI Credits，共享；含CLI
+- 1个AI Credit等于$0.01。消耗速度取决于所用模型和每次请求的token数，见GitHub的[模型价格](https://docs.github.com/en/copilot/reference/copilot-billing/models-and-pricing)。个人额度在每月1日（UTC）重置。发给自有提供商的请求不消耗AI Credits，但提供商或自有硬件另有成本。
+- 通过`providers.json`或变量使用BYOK；`/model`中可发现Ollama模型
+- Copilot套餐（Free至$100/月）；使用自有提供商无需套餐
+- 如果本地使用是首要需求，Aider无需单独的配置模式——见PromptQuorum的[Aider评测](/zh/power-local-llm/aider-review)。需注意Aider最新的标签版本[v0.86.0](https://github.com/Aider-AI/aider/releases)发布于2025年8月9日，而Copilot CLI更新要频繁得多。
+- Copilot CLI的界面在你的电脑上运行，但默认模型运行在GitHub的服务器上。只有选择本地模型或连接自己运行的服务器（如Ollama）时才是本地推理。不要把默认配置描述为在本地运行AI模型。
+- Copilot Free包含CLI，但AI Credits额度有限；使用自有提供商时既不需要订阅也不需要GitHub账号。付费套餐提高额度并可选择模型。
+- 可以。本机的Ollama模型会出现在`/model`的"Local and self-hosted"下。也可以在`providers.json`中定义提供商，或设置`COPILOT_PROVIDER_BASE_URL`和`COPILOT_MODEL`。模型必须支持工具调用和流式输出。
+- Copilot Free（$0）包含Copilot CLI，AI Credits额度有限且仅支持自动选择模型。付费套餐：Pro $10/月、Pro+ $39/月、Max $100/月、Business每席位$19/月、Enterprise每席位$39/月。使用自有提供商则无需Copilot套餐，但提供商可能另行收费。
+- GitHub Copilot CLI是开源的吗？使用什么许可证？
+- 不是。它以专有的[GitHub Copilot CLI License](https://github.com/github/copilot-cli/blob/main/LICENSE.md)分发。公开仓库[github/copilot-cli](https://github.com/github/copilot-cli)包含版本发布、更新日志和issue，但不含源代码。
+- 运行`npm install -g @github/copilot`（Node.js 22+）、`brew install --cask copilot-cli`、`winget install GitHub.Copilot`，或在macOS和Linux上使用安装脚本。然后启动`copilot`，用`/login`登录，或配置自有模型提供商。
+- GitHub文档列出三种提供商类型：`openai`（默认，涵盖OpenAI及Ollama、vLLM、Foundry Local等兼容服务器）、`azure`和`anthropic`。
+- AI Credits是云端模型的计费单位（1 credit = $0.01），由各项Copilot功能共用。每月：Pro 1,500、Pro+ 7,000、Max 20,000；Business和Enterprise每用户分别为1,900和3,900。付费套餐的代码补全不消耗credits。
+- 使用自己的模型需要GitHub账号或Copilot订阅吗？
+- 不需要。根据GitHub的[身份验证文档](https://docs.github.com/en/copilot/how-tos/copilot-cli/set-up-copilot-cli/authenticate-copilot-cli)，使用自有模型提供商无需登录GitHub。`/delegate`、代码搜索等GitHub托管功能仍需登录。
+- GitHub Copilot CLI能离线使用吗？
+- 设置`COPILOT_OFFLINE=true`并使用本地模型。离线模式会停止连接GitHub服务器并关闭其自有遥测，但不强制网络隔离：远程模型端点、MCP服务器或shell命令仍可能联网。不开启离线模式时，即使用自有提供商也仍会发送遥测。
+- COPILOT_PROVIDER_TYPE和COPILOT_PROVIDER_API_KEY是什么？
+- `COPILOT_PROVIDER_TYPE`选择提供商类型：`openai`（默认）、`azure`或`anthropic`。`COPILOT_PROVIDER_API_KEY`是需要密钥的提供商所用的密钥，本地Ollama无需。列有提供商或模型的`providers.json`优先于这些变量。
+- Copilot Free只支持自动选择模型，不能指定某个GitHub模型。付费套餐可从多个模型中选择。自有提供商或本地Ollama模型需另行配置。
+- `/review`让Copilot在CLI中分析代码改动，例如在提交前。`/model`打开模型选择器，包括本地和自托管模型。
+- 关于模型提供商、环境变量及支持的本地提供方（Ollama、vLLM、Foundry Local）的官方文档。
+- https://docs.github.com/en/copilot/how-tos/copilot-cli/set-up-copilot-cli/install-copilot-cli
+- Installing GitHub Copilot CLI
+- https://docs.github.com/en/copilot/how-tos/copilot-cli/set-up-copilot-cli/authenticate-copilot-cli
+- Authenticating GitHub Copilot CLI
+- https://docs.github.com/en/copilot/concepts/billing-and-usage/individuals/billing
+- Usage-based billing for individuals
+- https://github.com/github/copilot-cli
+- **GitHub Copilot CLI وكيل برمجة بالذكاء الاصطناعي مدعوم بالسحابة يعمل في الطرفية: يرسل افتراضيًا أوامرك وسياق الشيفرة إلى نماذج GitHub المستضافة، لا إلى نموذج على جهازك.** يمكنك توجيهه إلى مزوّد نماذج خاص بك (BYOK)، بما في ذلك خادم محلي مثل Ollama أو vLLM أو Foundry Local، وهذا المسار لا يتطلب حساب 
+- لا، ليس افتراضيًا. تُرسل الطلبات عبر الشبكة إلى نماذج GitHub المستضافة. ويمكنك التحول إلى نموذج محلي: يكتشف منتقي النماذج (`/model`) النماذج التي يقدمها Ollama على جهازك، وتُضاف خوادم محلية أخرى مثل vLLM أو Foundry Local عبر ملف إعداد أو متغيرات بيئة.
+- نماذجك: أضف نماذج Ollama عبر `/model` أو اضبط مزوّدًا في `providers.json` أو بمتغيرات `COPILOT_PROVIDER_*`
+- الترخيص: احتكاري؛ مستودع GitHub العام يحتوي على الإصدارات والمشكلات لا على الشيفرة المصدرية
+- تتضمن خطط Copilot من Free (0 دولار) إلى Max (100 دولار شهريًا) الأداة؛ ومع مزوّدك الخاص لا تلزم خطة
+- تُحتسب النماذج السحابية بوحدات AI Credits من حصة شهرية مشتركة مع ميزات Copilot الأخرى
+- يدعم مزوّدي نماذج خاصين بك (BYOK): ملف `providers.json` أو متغيرات `COPILOT_PROVIDER_*`؛ وتظهر نماذج Ollama على الجهاز نفسه في منتقي `/model` ([توثيق BYOK](https://docs.github.com/en/copilot/how-tos/copilot-cli/customize-copilot/use-byok-models))
+- الترخيص: احتكاري ([GitHub Copilot CLI License](https://github.com/github/copilot-cli/blob/main/LICENSE.md))؛ ينشر المستودع العام الإصدارات وسجل التغييرات والمشكلات لا الشيفرة المصدرية
+- تتضمن جميع خطط Copilot الأداة: Free (0 دولار)، وStudent (مجانًا)، وPro (10 دولارات شهريًا)، وPro+ (39 دولارًا)، وMax (100 دولار)، وBusiness (19 دولارًا للمقعد)، وEnterprise (39 دولارًا للمقعد) — راجع [توثيق الخطط](https://docs.github.com/en/copilot/get-started/plans)
+- وحدات AI Credits الشهرية (الوحدة = 0.01 دولار): Pro 1,500 وPro+ 7,000 وMax 20,000؛ لا تُرحَّل الوحدات غير المستخدمة، ويمكن للخطط الفردية المدفوعة تحديد ميزانية للاستخدام الإضافي
+- في Copilot Free حصة محدودة من AI Credits واختيار تلقائي للنموذج فقط و2,000 إكمال شيفرة شهريًا؛ ومع مزوّدك الخاص لا تحتاج إلى أي خطة
+- مسار محلي اختياري: يمكن لإعداد BYOK (ملف إعداد أو متغيرات بيئة) إعادة توجيه استدعاءات النموذج إلى خادم مستضاف ذاتيًا على جهازك أو شبكتك — Ollama أو vLLM أو Foundry Local، أو أي نقطة نهاية متوافقة
+- أحدث إصدار وقت هذا التحديث هو [v1.0.125](https://github.com/github/copilot-cli/releases) بتاريخ 11 ديسمبر 2026، وآخر تحديث للمستودع في 12 ديسمبر 2026
+- لا تخلط بين «يعمل في طرفية محلية» و«يجري الاستدلال محليًا». البرنامج يعمل على جهازك، لكن النموذج يعمل افتراضيًا على خوادم GitHub. لا ينتقل الاستدلال إلى عتادك إلا إذا اخترت نموذجًا محليًا أو وصلت الأداة بخادم محلي.
+- أطلقت GitHub الأداة [كمعاينة عامة في 25 سبتمبر 2025](https://github.blog/changelog/2025-09-25-github-copilot-cli-is-now-in-public-preview/) وأعلنت [توافرها العام في 25 فبراير 2026](https://github.blog/changelog/2026-02-25-github-copilot-cli-is-now-generally-available/).
+- إضافة BYOK والنماذج المحلية
+- في 7 أبريل 2026 أضافت GitHub [دعم المزوّدين الخاصين والنماذج المحلية](https://github.blog/changelog/2026-04-07-copilot-cli-now-supports-byok-and-local-models/) مع وضع عدم الاتصال.
+- الانتقال إلى الفوترة بوحدات AI Credits
+- منذ 1 يونيو 2026 تُفوتر خطط Copilot [حسب الاستخدام](https://docs.github.com/en/copilot/concepts/billing-and-usage/individuals/billing): تستهلك النماذج السحابية في الأداة الحصة الشهرية نفسها التي تستهلكها الدردشة والوكلاء.
+- الإصدارات متكررة. يوضح [سجل التغييرات في المستودع العام](https://github.com/github/copilot-cli/blob/main/changelog.md) ما تغير في كل إصدار.
+- **مزوّدو نماذج خاصون** — يرسل `providers.json` أو متغيرات `COPILOT_PROVIDER_*` الطلبات إلى نقاط نهاية متوافقة مع OpenAI أو Azure OpenAI أو Anthropic، بما فيها الخوادم المحلية
+- **الأوضاع والبرمجة النصية** — يبدّل Shift+Tab بين التنفيذ والتخطيط وAutopilot؛ وينفّذ `copilot -p "..."` أمرًا واحدًا ثم ينتهي
+- **MCP والمراجعة وصندوق العزل** — خادم MCP من GitHub مدمج ويمكن إضافة خوادم أخرى؛ يفحص `/review` التغييرات ويقيّد `/sandbox enable` الوصول المحلي
+- شغّل Ollama بنموذج منزّل يدعم استدعاء الأدوات والبث، ثم نفّذ `copilot` واكتب `/model` واختر النموذج تحت «Local and self-hosted». تبحث الأداة عن Ollama على `http://127.0.0.1:11434` (اضبط `OLLAMA_HOST` لعنوان محلي آخر) وتحفظ النموذج في `providers.json`. وما زال المسار السابق عبر `COPILOT_PROVIDER_BASE
+- **يُثبَّت Copilot CLI كحزمة عبر سطر الأوامر، وليس كتطبيق قابل للتنزيل.** حسب [وثائق](https://docs.github.com/en/copilot/how-tos/copilot-cli) GitHub، ثبّته عبر npm أو Homebrew أو WinGet، ثم وثّق هويتك عبر حسابك الحالي في GitHub. ومع مزوّدك الخاص لا يلزم تسجيل الدخول.
+- `npm install -g @github/copilot` (يتطلب Node.js 22 أو أحدث)
+- `brew install --cask copilot-cli`
+- `winget install GitHub.Copilot`
+- سكربت التثبيت (macOS/Linux)
+- `curl -fsSL https://gh.io/copilot-install | bash`
+- تحتاج النماذج السحابية إلى حساب GitHub وخطة Copilot (تكفي Free بحدود). ومع مزوّدك لا يلزمان، لكنك تدير خادم النموذج بنفسك.
+- **لا تُباع Copilot CLI منفصلة: نماذج GitHub المستضافة تأتي ضمن خطة Copilot، أما مزوّدك الخاص فلا يتطلب أي خطة.** تعكس الفئات أدناه الخطط الفردية وخطط الأعمال المنشورة من GitHub؛ تحقق من الأسعار الحالية على [github.com/features/copilot/plans](https://github.com/features/copilot/plans) قبل اتخاذ القرا
+- AI Credits محدودة واختيار تلقائي للنموذج و2,000 إكمال شيفرة شهريًا؛ الأداة مُدرجة
+- للطلاب الموثّقين: حصة AI Credits واختيار تلقائي للنموذج فقط؛ الأداة مُدرجة
+- 1,500 وحدة شهريًا (1,000 أساسية + 500 مرنة) بقيمة 15 دولارًا؛ الأداة مُدرجة
+- 7,000 وحدة شهريًا (3,900 أساسية + 3,100 مرنة) بقيمة 70 دولارًا؛ الأداة مُدرجة
+- 20,000 وحدة شهريًا (10,000 أساسية + 10,000 مرنة) بقيمة 200 دولار؛ الأداة مُدرجة
+- 1,900 وحدة لكل مستخدم شهريًا، مشتركة داخل المؤسسة؛ الأداة مُدرجة
+- 3,900 وحدة لكل مستخدم شهريًا، مشتركة؛ الأداة مُدرجة
+- وحدة AI Credit الواحدة تساوي 0.01 دولار. يعتمد الاستهلاك على النموذج وعدد الرموز في كل طلب؛ راجع [أسعار النماذج](https://docs.github.com/en/copilot/reference/copilot-billing/models-and-pricing) لدى GitHub. تتجدد الحصص الفردية في أول كل شهر (UTC). الطلبات إلى مزوّدك لا تستهلك AI Credits، لكن للمزوّد 
+- BYOK عبر `providers.json` أو المتغيرات؛ نماذج Ollama تظهر في `/model`
+- خطة Copilot من Free إلى 100 دولار شهريًا؛ لا خطة مع مزوّدك الخاص
+- إذا كان الاستخدام المحلي أولوية فإن Aider لا يحتاج إلى وضع إعداد منفصل — راجع [مراجعة Aider](/ar/power-local-llm/aider-review) من PromptQuorum. لكن آخر إصدار موسوم من Aider، وهو [v0.86.0](https://github.com/Aider-AI/aider/releases)، يعود إلى 9 أغسطس 2025، بينما تُحدَّث Copilot CLI بوتيرة أعلى بكثير.
+- واجهة Copilot CLI تعمل على جهازك، لكن النموذج يعمل افتراضيًا على خوادم GitHub. لا يكون الاستدلال محليًا إلا إذا اخترت نموذجًا محليًا أو وصلت خادمًا تشغّله بنفسك مثل Ollama. لا تصف الإعداد الافتراضي بأنه تشغيل محلي للنماذج.
+- تتضمن Copilot Free الأداة بحصة محدودة من AI Credits، ومع مزوّدك الخاص لا تحتاج إلى اشتراك ولا حساب GitHub. ترفع الخطة المدفوعة الحصة وتتيح اختيار النموذج.
+- نعم. تظهر نماذج Ollama على الجهاز نفسه في `/model` تحت «Local and self-hosted». ويمكنك تعريف مزوّد في `providers.json` أو ضبط `COPILOT_PROVIDER_BASE_URL` و`COPILOT_MODEL`. يجب أن يدعم النموذج استدعاء الأدوات والبث.
+- تتضمن Copilot Free (0 دولار) الأداة بحصة محدودة من AI Credits واختيار تلقائي للنموذج فقط. الخطط المدفوعة: Pro بـ10 دولارات شهريًا، وPro+ بـ39، وMax بـ100، وBusiness بـ19 وEnterprise بـ39 دولارًا للمقعد شهريًا. ومع مزوّدك الخاص لا تلزم خطة Copilot، وقد يتقاضى المزوّد رسومًا منفصلة.
+- هل GitHub Copilot CLI مفتوح المصدر، وما ترخيصه؟
+- لا. يوزَّع بموجب ترخيص احتكاري هو [GitHub Copilot CLI License](https://github.com/github/copilot-cli/blob/main/LICENSE.md). يحتوي المستودع العام [github/copilot-cli](https://github.com/github/copilot-cli) على الإصدارات وسجل التغييرات والمشكلات، لا على الشيفرة المصدرية.
+- نفّذ `npm install -g @github/copilot` (Node.js 22+) أو `brew install --cask copilot-cli` أو `winget install GitHub.Copilot` أو سكربت التثبيت على macOS وLinux. ثم شغّل `copilot` وسجّل الدخول عبر `/login`، أو اضبط مزوّد نماذج خاصًا بك.
+- يذكر توثيق GitHub ثلاثة أنواع من المزوّدين: `openai` (الافتراضي، ويشمل OpenAI والخوادم المتوافقة مثل Ollama وvLLM وFoundry Local) و`azure` و`anthropic`.
+- AI Credits هي وحدة احتساب النماذج السحابية (الوحدة = 0.01 دولار) وتتشاركها ميزات Copilot. شهريًا: Pro 1,500 وPro+ 7,000 وMax 20,000، وBusiness 1,900 وEnterprise 3,900 لكل مستخدم. إكمال الشيفرة في الخطط المدفوعة لا يستهلك وحدات.
+- هل أحتاج إلى حساب GitHub أو اشتراك Copilot لاستخدام نموذجي الخاص؟
+- لا. وفق [توثيق المصادقة](https://docs.github.com/en/copilot/how-tos/copilot-cli/set-up-copilot-cli/authenticate-copilot-cli) لدى GitHub لا يلزم تسجيل الدخول مع مزوّد نماذج خاص بك. أما الميزات المستضافة مثل `/delegate` والبحث في الشيفرة فتتطلب تسجيل الدخول.
+- هل تعمل GitHub Copilot CLI دون اتصال؟
+- اضبط `COPILOT_OFFLINE=true` واستخدم نموذجًا محليًا. يوقف هذا الوضع الاتصال بخوادم GitHub ويعطّل القياس عن بُعد الخاص بها، لكنه لا يفرض عزلًا شبكيًا: فقد تستخدم الشبكةَ نقطةُ نهاية بعيدة أو خوادم MCP أو أوامر الصدفة. ودون هذا الوضع يُرسَل القياس عن بُعد حتى مع مزوّدك الخاص.
+- ما هما COPILOT_PROVIDER_TYPE وCOPILOT_PROVIDER_API_KEY؟
+- يحدد `COPILOT_PROVIDER_TYPE` نوع المزوّد: `openai` (الافتراضي) أو `azure` أو `anthropic`. ويحمل `COPILOT_PROVIDER_API_KEY` مفتاح المزوّدين الذين يتطلبونه، ولا يحتاجه Ollama المحلي. وملف `providers.json` الذي يسرد مزوّدين أو نماذج له الأولوية على هذه المتغيرات.
+- ما النماذج المتاحة في Copilot Free؟
+- توفر Copilot Free الاختيار التلقائي فقط، فلا يمكنك تحديد نموذج معين من GitHub. تضيف الخطط المدفوعة مجموعة من النماذج. ويُضبط مزوّدك أو نموذج Ollama المحلي بشكل منفصل.
+- ماذا يفعل الأمران /review و/model؟
+- يطلب `/review` من Copilot تحليل تغييراتك داخل الأداة، مثلًا قبل الإيداع. ويفتح `/model` منتقي النماذج بما فيها المحلية والمستضافة ذاتيًا.
+- وثائق رسمية حول مزوّدي النماذج ومتغيرات البيئة والمزوّدين المحليين المدعومين (Ollama وvLLM وFoundry Local).
+- https://docs.github.com/en/copilot/how-tos/copilot-cli/set-up-copilot-cli/install-copilot-cli
+- Installing GitHub Copilot CLI
+- طرق التثبيت الرسمية ومتطلبات النظام.
+- https://docs.github.com/en/copilot/how-tos/copilot-cli/set-up-copilot-cli/authenticate-copilot-cli
+- Authenticating GitHub Copilot CLI
+- خيارات تسجيل الدخول والاستخدام دون حساب GitHub ووضع عدم الاتصال.
+- https://docs.github.com/en/copilot/concepts/billing-and-usage/individuals/billing
+- Usage-based billing for individuals
+- كيفية عمل AI Credits في الخطط الفردية.
+- https://github.com/github/copilot-cli
+- الإصدارات وسجل التغييرات والمشكلات وملف الترخيص.
+- **GitHub Copilot CLI는 터미널에서 실행되는 클라우드 기반 AI 코딩 에이전트입니다. 기본 설정에서는 프롬프트와 코드 컨텍스트를 사용자 컴퓨터의 모델이 아니라 GitHub 호스팅 모델로 전송합니다.** Ollama, vLLM, Foundry Local 같은 로컬 서버를 포함해 자체 모델 공급자(BYOK)로 전환할 수 있으며, 이 방식에는 GitHub 계정도 Copilot 구독도 필요하지 않습니다. 모든 Copilot 요금제에 CLI가 포함됩니다: Free(0달러), Student(인증된 학생 무료), Pro(월 10달
+- 아니요, 기본 설정에서는 실행하지 않습니다. 요청은 네트워크를 통해 GitHub 호스팅 모델로 전송됩니다. 로컬 모델로 전환할 수는 있습니다. 모델 선택기(`/model`)가 사용자 컴퓨터의 Ollama 모델을 찾아 주며, vLLM이나 Foundry Local 같은 다른 로컬 서버는 설정 파일이나 환경 변수로 추가합니다.
+- 자체 모델: `/model`로 Ollama 모델을 추가하거나 `providers.json` 또는 `COPILOT_PROVIDER_*` 변수로 공급자를 설정합니다
+- 라이선스: 독점. 공개 GitHub 저장소에는 릴리스와 이슈만 있고 소스 코드는 없습니다
+- Free(0달러)부터 Max(월 100달러)까지 요금제에 CLI가 포함되며, 자체 공급자를 쓰면 요금제가 필요 없습니다
+- 클라우드 모델 사용량은 다른 Copilot 기능과 공유하는 월간 AI Credits에서 차감됩니다
+- 자체 모델 공급자(BYOK)를 지원합니다. `providers.json` 파일이나 `COPILOT_PROVIDER_*` 환경 변수를 사용하며, 같은 컴퓨터의 Ollama 모델은 `/model` 선택기에 표시됩니다([BYOK 문서](https://docs.github.com/en/copilot/how-tos/copilot-cli/customize-copilot/use-byok-models))
+- 라이선스: 독점([GitHub Copilot CLI License](https://github.com/github/copilot-cli/blob/main/LICENSE.md)). 공개 저장소는 릴리스, 변경 기록, 이슈를 게시하며 소스 코드는 포함하지 않습니다
+- 모든 Copilot 요금제에 CLI가 포함됩니다: Free(0달러), Student(무료), Pro(월 10달러), Pro+(월 39달러), Max(월 100달러), Business(좌석당 월 19달러), Enterprise(좌석당 월 39달러). [요금제 문서](https://docs.github.com/en/copilot/get-started/plans) 참조
+- 월간 AI Credits(1크레딧 = 0.01달러): Pro 1,500, Pro+ 7,000, Max 20,000. 남은 크레딧은 이월되지 않으며 유료 개인 요금제는 추가 사용 예산을 설정할 수 있습니다
+- Copilot Free는 제한된 AI Credits, 자동 모델 선택만, 월 2,000회 코드 완성을 제공합니다. 자체 공급자를 쓰면 요금제가 전혀 필요 없습니다
+- 선택적 로컬 경로: BYOK 설정(설정 파일 또는 환경 변수)으로 모델 호출을 자신의 기기나 네트워크에 있는 자체 호스팅 서버 — Ollama, vLLM, Foundry Local, 또는 호환 엔드포인트 — 로 리다이렉션 가능
+- 이번 업데이트 시점의 최신 릴리스는 2026년 12월 11일의 [v1.0.125](https://github.com/github/copilot-cli/releases)이며, 저장소 최종 업데이트는 2026년 12월 12일입니다
+- "로컬 터미널에서 실행"과 "로컬 추론"을 혼동하지 마십시오. 프로그램은 사용자 컴퓨터에서 실행되지만 기본 설정에서 모델은 GitHub 서버에서 실행됩니다. 로컬 모델을 선택하거나 로컬 서버에 연결할 때만 추론이 사용자 하드웨어에서 이루어집니다.
+- GitHub는 [2025년 9월 25일 공개 프리뷰](https://github.blog/changelog/2025-09-25-github-copilot-cli-is-now-in-public-preview/)를 출시하고 [2026년 2월 25일 정식 출시](https://github.blog/changelog/2026-02-25-github-copilot-cli-is-now-generally-available/)를 발표했습니다.
+- 2026년 4월 7일 GitHub는 오프라인 모드와 함께 [자체 공급자와 로컬 모델 지원](https://github.blog/changelog/2026-04-07-copilot-cli-now-supports-byok-and-local-models/)을 추가했습니다.
+- 2026년 6월 1일부터 Copilot 요금제는 [사용량 기반 과금](https://docs.github.com/en/copilot/concepts/billing-and-usage/individuals/billing)입니다. CLI의 클라우드 모델은 채팅, 에이전트와 같은 월간 할당량을 사용합니다.
+- 릴리스가 잦습니다. 버전별 변경 사항은 [공개 저장소의 변경 기록](https://github.com/github/copilot-cli/blob/main/changelog.md)에 있습니다.
+- **자체 모델 공급자** — `providers.json`이나 `COPILOT_PROVIDER_*` 변수로 OpenAI 호환, Azure OpenAI, Anthropic 엔드포인트(로컬 서버 포함)에 요청을 보냅니다
+- **모드와 스크립팅** — Shift+Tab으로 실행, 계획, Autopilot 모드를 전환하며 `copilot -p "..."`는 프롬프트 하나를 실행하고 종료합니다
+- **MCP, 리뷰, 샌드박스** — GitHub MCP 서버가 내장되어 있고 사용자 MCP 서버를 추가할 수 있습니다. `/review`는 변경 사항을 점검하고 `/sandbox enable`은 로컬 접근을 제한합니다
+- 도구 호출과 스트리밍을 지원하는 모델을 내려받은 상태로 Ollama를 실행하고, `copilot`을 실행한 뒤 `/model`을 입력해 "Local and self-hosted"에서 모델을 선택합니다. CLI는 `http://127.0.0.1:11434`에서 Ollama를 찾고(다른 로컬 주소는 `OLLAMA_HOST` 설정) 모델을 `providers.json`에 저장합니다. `COPILOT_PROVIDER_BASE_URL`과 `COPILOT_MODEL`을 쓰는 기존 방식도 계속 동작합니다.
+- **Copilot CLI는 다운로드형 앱이 아니라 명령줄 패키지로 설치됩니다.** GitHub의 [문서](https://docs.github.com/en/copilot/how-tos/copilot-cli)에 따라 npm, Homebrew, WinGet 중 하나로 설치한 다음, 기존 GitHub 계정으로 인증하세요. 자체 모델 공급자를 쓰면 로그인이 필요 없습니다.
+- `npm install -g @github/copilot` (Node.js 22 이상 필요)
+- `brew install --cask copilot-cli`
+- `winget install GitHub.Copilot`
+- `curl -fsSL https://gh.io/copilot-install | bash`
+- 클라우드 모델에는 GitHub 계정과 Copilot 요금제가 필요합니다(Free도 가능, 제한 있음). 자체 공급자를 쓰면 둘 다 필요 없지만 모델 서버는 직접 운영해야 합니다.
+- **Copilot CLI는 별도로 판매되지 않습니다. GitHub 호스팅 모델에는 Copilot 요금제가 필요하고, 자체 모델 공급자를 쓰면 요금제가 필요 없습니다.** 아래 등급은 GitHub가 공개한 개인용 및 비즈니스 요금제를 반영합니다. 등급과 크레딧 할당량이 변경될 수 있으므로 결정하기 전에 [github.com/features/copilot/plans](https://github.com/features/copilot/plans)에서 현재 가격을 확인하세요.
+- 제한된 AI Credits, 자동 모델 선택만, 월 2,000회 코드 완성; CLI 포함
+- 인증된 학생용: AI Credits 할당량, 자동 모델 선택만; CLI 포함
+- 월 1,500 AI Credits(기본 1,000 + 플렉스 500), 15달러 상당; CLI 포함
+- 월 7,000 AI Credits(기본 3,900 + 플렉스 3,100), 70달러 상당; CLI 포함
+- 월 20,000 AI Credits(기본 10,000 + 플렉스 10,000), 200달러 상당; CLI 포함
+- 사용자당 월 1,900 AI Credits, 조직 내 공유; CLI 포함
+- 사용자당 월 3,900 AI Credits, 공유; CLI 포함
+- 1 AI Credit은 0.01달러입니다. 소모 속도는 모델과 요청당 토큰 수에 따라 다릅니다. GitHub의 [모델 가격](https://docs.github.com/en/copilot/reference/copilot-billing/models-and-pricing)을 참고하십시오. 개인 할당량은 매월 1일(UTC)에 초기화됩니다. 자체 공급자로 보내는 요청은 AI Credits를 사용하지 않지만 공급자나 하드웨어 비용은 별도입니다.
+- `providers.json` 또는 변수로 BYOK; Ollama 모델은 `/model`에서 검색
+- Copilot 요금제(Free~월 100달러); 자체 공급자면 요금제 불필요
+- 로컬 사용이 우선이라면 Aider에는 별도의 설정 모드가 필요 없습니다. PromptQuorum의 [Aider 리뷰](/ko/power-local-llm/aider-review)를 참고하십시오. 다만 Aider의 최신 태그 릴리스 [v0.86.0](https://github.com/Aider-AI/aider/releases)은 2025년 8월 9일 버전이며, Copilot CLI는 훨씬 자주 업데이트됩니다.
+- Copilot CLI의 인터페이스는 사용자 컴퓨터에서 실행되지만 기본 설정에서 모델은 GitHub 서버에서 실행됩니다. 로컬 모델을 선택하거나 Ollama처럼 직접 운영하는 서버에 연결할 때만 로컬 추론입니다. 기본 설정을 로컬에서 AI 모델을 실행하는 것으로 설명하지 마십시오.
+- Copilot Free에는 제한된 AI Credits와 함께 CLI가 포함되며, 자체 공급자를 쓰면 구독도 GitHub 계정도 필요 없습니다. 유료 요금제는 할당량을 늘리고 모델 선택을 제공합니다.
+- 예. 같은 컴퓨터의 Ollama 모델은 `/model`의 "Local and self-hosted"에 표시됩니다. `providers.json`에 공급자를 정의하거나 `COPILOT_PROVIDER_BASE_URL`과 `COPILOT_MODEL`을 설정할 수도 있습니다. 모델은 도구 호출과 스트리밍을 지원해야 합니다.
+- Copilot Free(0달러)에는 제한된 AI Credits와 자동 모델 선택만으로 Copilot CLI가 포함됩니다. 유료 요금제는 Pro 월 10달러, Pro+ 월 39달러, Max 월 100달러, Business 좌석당 월 19달러, Enterprise 좌석당 월 39달러입니다. 자체 공급자를 쓰면 Copilot 요금제가 필요 없지만 공급자가 별도 요금을 부과할 수 있습니다.
+- GitHub Copilot CLI는 오픈 소스이며 라이선스는 무엇입니까?
+- 아니요. 독점 라이선스인 [GitHub Copilot CLI License](https://github.com/github/copilot-cli/blob/main/LICENSE.md)로 배포됩니다. 공개 저장소 [github/copilot-cli](https://github.com/github/copilot-cli)에는 릴리스, 변경 기록, 이슈가 있지만 소스 코드는 없습니다.
+- `npm install -g @github/copilot`(Node.js 22 이상), `brew install --cask copilot-cli`, `winget install GitHub.Copilot` 또는 macOS/Linux용 설치 스크립트를 실행합니다. 그런 다음 `copilot`을 시작해 `/login`으로 로그인하거나 자체 모델 공급자를 설정합니다.
+- GitHub 문서는 세 가지 공급자 유형을 안내합니다: `openai`(기본값, OpenAI와 Ollama, vLLM, Foundry Local 같은 호환 서버 포함), `azure`, `anthropic`.
+- AI Credits는 클라우드 모델 사용 단위(1크레딧 = 0.01달러)이며 Copilot 기능 간에 공유됩니다. 월간: Pro 1,500, Pro+ 7,000, Max 20,000, Business 1,900 및 Enterprise 3,900(사용자당). 유료 요금제의 코드 완성은 크레딧을 사용하지 않습니다.
+- 자체 모델을 쓰려면 GitHub 계정이나 Copilot 구독이 필요합니까?
+- 필요 없습니다. GitHub의 [인증 문서](https://docs.github.com/en/copilot/how-tos/copilot-cli/set-up-copilot-cli/authenticate-copilot-cli)에 따르면 자체 모델 공급자를 사용할 때는 GitHub 로그인이 필요하지 않습니다. `/delegate`와 코드 검색 같은 GitHub 호스팅 기능에는 로그인이 필요합니다.
+- GitHub Copilot CLI는 오프라인에서 작동합니까?
+- `COPILOT_OFFLINE=true`를 설정하고 로컬 모델을 사용하십시오. 오프라인 모드는 GitHub 서버 접속을 중단하고 GitHub 자체 원격 분석을 끄지만 네트워크 격리를 강제하지는 않습니다. 원격 모델 엔드포인트, MCP 서버, 셸 명령은 네트워크를 쓸 수 있습니다. 이 모드가 없으면 자체 공급자를 써도 원격 분석이 전송됩니다.
+- COPILOT_PROVIDER_TYPE과 COPILOT_PROVIDER_API_KEY는 무엇입니까?
+- `COPILOT_PROVIDER_TYPE`은 공급자 유형(`openai`(기본값), `azure`, `anthropic`)을 지정합니다. `COPILOT_PROVIDER_API_KEY`는 키가 필요한 공급자용이며 로컬 Ollama에는 필요 없습니다. 공급자나 모델이 정의된 `providers.json`이 이 변수들보다 우선합니다.
+- Copilot Free에서는 어떤 모델을 쓸 수 있습니까?
+- Copilot Free는 자동 모델 선택만 제공하므로 특정 GitHub 모델을 지정할 수 없습니다. 유료 요금제는 여러 모델 중 선택할 수 있습니다. 자체 공급자나 로컬 Ollama 모델은 별도로 설정합니다.
+- /review와 /model 명령은 무엇을 합니까?
+- `/review`는 커밋 전 등에 CLI 안에서 코드 변경 사항을 Copilot이 분석하게 합니다. `/model`은 로컬·자체 호스팅 모델을 포함한 모델 선택기를 엽니다.
+- 모델 공급자, 환경 변수, 지원되는 로컬 프로바이더(Ollama, vLLM, Foundry Local)에 관한 공식 문서.
+- https://docs.github.com/en/copilot/how-tos/copilot-cli/set-up-copilot-cli/install-copilot-cli
+- Installing GitHub Copilot CLI
+- https://docs.github.com/en/copilot/how-tos/copilot-cli/set-up-copilot-cli/authenticate-copilot-cli
+- Authenticating GitHub Copilot CLI
+- 로그인 방식, GitHub 계정 없는 사용, 오프라인 모드.
+- https://docs.github.com/en/copilot/concepts/billing-and-usage/individuals/billing
+- Usage-based billing for individuals
+- 개인 요금제의 AI Credits 작동 방식.
+- https://github.com/github/copilot-cli
