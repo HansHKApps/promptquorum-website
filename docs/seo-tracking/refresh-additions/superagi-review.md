@@ -494,3 +494,31 @@
 - https://github.com/TransformerOptimus/SuperAGI/blob/main/config_template.yaml
 - SuperAGI config_template.yaml
 - [AutoGen 리뷰](/ko/power-local-llm/autogen-review): Microsoft가 Microsoft Agent Framework로 전환하며 보관 처리한 멀티 에이전트 프레임워크입니다.
+
+## 2026-12-13 (vs ea6dbbfea)
+- The repository is not marked archived or read-only on GitHub, so it can still be forked and cloned
+- This is a factual maintenance snapshot, not a judgment on the code quality of what SuperAGI already built — the code is still available to self-host. It means a team adopting it in 2026 should expect to patch, extend, and secure it themselves, since the level of upstream release activity that existe
+- PromptQuorum has not tested SuperAGI. MIT licensing means you can keep using and patching your own fork indefinitely. The caution here is specifically about relying on new upstream releases, security fixes, or company-backed support that the evidence suggests is not currently forthcoming at the pace
+- Das Repository ist auf GitHub nicht als archiviert oder schreibgeschützt markiert, es lässt sich also weiterhin forken und klonen
+- Das ist eine faktische Momentaufnahme des Wartungsstatus, kein Urteil über die Codequalität dessen, was SuperAGI bereits gebaut hat — der Code steht weiterhin zum Self-Hosting bereit. Es bedeutet, dass ein Team, das es 2026 einsetzt, damit rechnen sollte, es selbst zu patchen, zu erweitern und abzus
+- PromptQuorum hat SuperAGI nicht getestet. Die MIT-Lizenz bedeutet, dass Sie Ihren eigenen Fork unbegrenzt weiter nutzen und patchen können. Die Vorsicht hier betrifft gezielt das Vertrauen auf neue Upstream-Releases, Sicherheitskorrekturen oder unternehmensgestützten Support, den die Faktenlage aktu
+- Il s'agit d'un état des lieux factuel de la maintenance, pas d'un jugement sur la qualité du code déjà construit par SuperAGI — le code reste disponible pour l'auto-hébergement. Cela signifie qu'une équipe l'adoptant en 2026 doit s'attendre à devoir le corriger, l'étendre et le sécuriser elle-même, 
+- PromptQuorum n'a pas testé SuperAGI. La licence MIT signifie que vous pouvez continuer à utiliser et corriger votre propre fork indéfiniment. La prudence ici concerne spécifiquement le fait de compter sur de nouvelles versions amont, des correctifs de sécurité ou un support soutenu par l'entreprise,
+- リポジトリはGitHub上でアーカイブ済みや読み取り専用としてマークされておらず、フォークとクローンは引き続き可能である
+- これはメンテナンス状況の事実に基づくスナップショットであり、SuperAGIがすでに構築したコードの品質についての評価ではありません——コードはセルフホスト用に引き続き公開されています。つまり、2026年にこれを採用するチームは、2023年に存在した上流のリリース活動レベルが継続していない以上、自らパッチ適用、拡張、セキュリティ確保を行う覚悟が必要ということです。
+- PromptQuorumはSuperAGIをテストしていません。MITライセンスにより自分のフォークを無期限に使い続け、パッチを当てることができます。ここでの注意点は、新しい上流リリース、セキュリティ修正、あるいは企業の後ろ盾によるサポートに依存することについてであり、事実を見る限りかつてのペースでは提供されていないということです。
+- 该仓库在 GitHub 上并未被标记为已存档或只读,因此仍可分支(fork)和克隆
+- 这是对维护状况的事实性快照,而非对 SuperAGI 已构建代码质量的评判——其代码仍可获取并用于自托管。这意味着 2026 年采用它的团队应预期需要自行打补丁、扩展和加固安全性,因为 2023 年时那种上游发布活跃度并未延续至今。
+- PromptQuorum 未测试过 SuperAGI。MIT 许可证意味着您可以无限期地继续使用并修补自己的分支。这里的谨慎提示专门针对是否应依赖新的上游版本、安全修复或公司支持的服务,而现有证据表明这些如今并未以过去的节奏持续提供。
+- El repositorio no está marcado como archivado ni de solo lectura en GitHub, así que todavía se puede hacer fork y clonar
+- Esto es una instantánea factual del estado de mantenimiento, no un juicio sobre la calidad del código que SuperAGI ya construyó — el código sigue disponible para autoalojarlo. Significa que un equipo que lo adopte en 2026 debería esperar tener que parchearlo, extenderlo y protegerlo por su cuenta, y
+- PromptQuorum no ha probado SuperAGI. La licencia MIT significa que puede seguir usando y parcheando su propio fork indefinidamente. La precaución aquí se refiere específicamente a depender de nuevos lanzamientos ascendentes, correcciones de seguridad o soporte respaldado por la empresa, que la evide
+- O repositório não está marcado como arquivado ou somente leitura no GitHub, então ainda é possível fazer fork e clonar
+- Isso é um retrato factual do estado de manutenção, não um julgamento sobre a qualidade do código que o SuperAGI já construiu — o código continua disponível para auto-hospedagem. Significa que uma equipe que o adotar em 2026 deve esperar corrigir, estender e proteger o sistema por conta própria, já q
+- A PromptQuorum não testou o SuperAGI. A licença MIT significa que você pode continuar usando e corrigindo seu próprio fork indefinidamente. A cautela aqui é especificamente sobre depender de novos lançamentos upstream, correções de segurança ou suporte respaldado pela empresa, que as evidências suge
+- المستودع غير موسوم كمؤرشف أو للقراءة فقط على GitHub، لذا لا يزال بالإمكان تفريعه واستنساخه
+- هذه لقطة واقعية لحالة الصيانة، وليست حكمًا على جودة الكود الذي بناه SuperAGI بالفعل — فالكود ما زال متاحًا للاستضافة الذاتية. وهذا يعني أن أي فريق يعتمده في 2026 يجب أن يتوقع الحاجة إلى إصلاحه وتوسيعه وتأمينه بنفسه، بما أن مستوى نشاط الإصدارات في المصدر الرئيسي الذي كان قائمًا في 2023 لم يستمر.
+- لم تختبر PromptQuorum أداة SuperAGI. وتعني رخصة MIT أنه يمكنك الاستمرار في استخدام وإصلاح نسختك المتفرّعة الخاصة إلى أجل غير مسمى. الحذر هنا يتعلق تحديدًا بالاعتماد على إصدارات جديدة من المصدر الرئيسي أو إصلاحات أمنية أو دعم مدعوم من الشركة، وهو ما تشير الأدلة إلى أنه لا يُقدَّم حاليًا بالوتيرة السا
+- 저장소는 GitHub에서 보관 처리되거나 읽기 전용으로 표시되어 있지 않으며, 포크와 클론은 여전히 가능함
+- 이는 유지보수 현황에 대한 사실적 스냅샷일 뿐, SuperAGI가 이미 구축한 코드의 품질에 대한 평가가 아닙니다 — 코드는 셀프 호스팅용으로 여전히 공개되어 있습니다. 즉, 2026년에 이를 도입하는 팀은 2023년에 존재했던 수준의 업스트림 릴리스 활동이 지금까지 이어지지 않았기 때문에 스스로 패치하고 확장하고 보안을 강화할 준비를 해야 한다는 의미입니다.
+- PromptQuorum은 SuperAGI를 테스트하지 않았습니다. MIT 라이선스 덕분에 자신의 포크를 무기한 계속 사용하고 패치할 수 있습니다. 여기서의 주의사항은 구체적으로 새로운 업스트림 릴리스, 보안 수정, 또는 회사가 뒷받침하는 지원에 의존하는 것에 관한 것이며, 근거를 보면 이러한 것들이 현재 예전 속도로는 제공되지 않고 있음을 시사합니다.
