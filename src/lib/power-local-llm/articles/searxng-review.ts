@@ -3,7 +3,7 @@
 // Companion to: vane-review, farfalle-review, local-deep-research-review, web-search-mcp-review
 // Sources: docs.searxng.org (front page, user/about, admin/installation-docker, dev/search_api), the GitHub repo searxng/searxng
 // (GitHub API licence/push date, searx/settings.yml, container/docker-compose.yml, CHANGELOG.rst), Docker Hub searxng/searxng tags and the
-// Open WebUI SearXNG guide, all checked 2026-10-24 — no hands-on testing. SearXNG is not an AI app: it is the search backend that LLM
+// Open WebUI web search guide; re-verified 2026-12-13 (also own-instance page and limiter source) — no hands-on testing. SearXNG is not an AI app: it is the search backend that LLM
 // front ends call. Rolling release: the version is the newest dated container tag.
 
 import type { Language } from '@/lib/blog/blogContent'
@@ -14,13 +14,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-24',
-    dateModified: '2026-10-24',
+    dateModified: '2026-12-13',
     next_refresh_due: '2027-04-24',
     theme: 'RAG & Document Chat',
     heroImage: '/images/searxng-review-hero-en.webp',
     title: 'SearXNG Review: Self-Hosted Search Backend for Local LLMs',
     seoTitle: 'SearXNG Review: Self-Hosted Search Backend for Local LLMs',
-    intro: 'SearXNG is a free, open-source metasearch engine that you run yourself, and local LLM front ends such as Open WebUI can call it as their web-search backend. This review covers it in that role only: it is not an AI app and contains no language model. It is based on the project documentation, the GitHub repository and the Docker Hub tag list, checked on 24 October 2026; PromptQuorum has not run it hands-on.',
+    intro: 'SearXNG is a free, open-source metasearch engine that you run yourself, and local LLM front ends such as Open WebUI can call it as their web-search backend. This review covers it in that role only: it is not an AI app and contains no language model. It is based on the project documentation, the GitHub repository and the Docker Hub tag list; PromptQuorum has not run it hands-on.',
     metaDescription: 'SearXNG review: self-hosted privacy metasearch engine that local LLM front ends such as Open WebUI use for web search. AGPL-3.0, Docker setup; untested.',
     twitterDescription: 'SearXNG review: the self-hosted search backend behind many local LLM web-search setups, and what the docs confirm about privacy, setup and the JSON switch.',
     audience: 'Local LLM users who want web search in Open WebUI or a similar front end through a service they host, and need to know what SearXNG does and does not guarantee.',
@@ -39,7 +39,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     current_hardware_mentioned: [],
-    leadAnswerBlock: '**SearXNG (build 2026.10.24-ef0ec03da, updated on 24 October 2026) is a self-hosted metasearch engine that a local LLM front end can query for live web results.** It is free under the AGPL-3.0 licence, contains no AI model of its own and runs as a container. Every statement here comes from the project\'s documentation, its repository and its Docker Hub tags.',
+    leadAnswerBlock: '**SearXNG (build 2026.12.12-24d2ed53d, published on 12 December 2026) is a self-hosted metasearch engine that a local LLM front end can query for live web results.** It is free under the AGPL-3.0 licence, contains no AI model of its own and runs as a container. Every statement here comes from the project\'s documentation, its repository, its Docker Hub tags and the Open WebUI documentation.',
     quickAnswerTop: {
       en: {
         question: 'Does SearXNG make web search for a local LLM private?',
@@ -50,7 +50,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'The JSON format is off by default and must be enabled by hand.',
           'It runs as a Docker or Podman container; no desktop installer exists.',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -119,7 +119,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          'Maintenance: a rolling release whose commits and container builds are as recent as 24 October 2026; the repository has no GitHub releases, so no stale-project warning applies.',
+          'Maintenance: a rolling release whose latest repository push and container tags date from 12 December 2026; the repository has no GitHub releases, and no stale-project warning applies.',
           'Licence and cost: AGPL-3.0, free.',
           'Role: not an AI app. It supplies search results; the model and the chat interface come from other software.',
           'Setup: Docker or Podman plus edits to a YAML settings file, so a terminal is required.',
@@ -128,7 +128,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'note',
-            text: 'This review is based on the documentation, the repository and the container tags, checked on 24 October 2026. PromptQuorum has not installed SearXNG or measured result quality, so the privacy statements are the project\'s own.',
+            text: 'This review is based on the documentation, the repository and the container tags. PromptQuorum has not installed SearXNG or measured result quality, so the privacy statements are the project\'s own.',
           },
         ],
       },
@@ -176,7 +176,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'How to get it': '[searx.space](https://searx.space) lists them; many disable the JSON format',
           },
         ],
-        note: 'Version reviewed: 2026.10.24-ef0ec03da, the newest Docker Hub tag on 24 October 2026. SearXNG is a rolling release whose version number is based on the git commit, and the repository has no GitHub releases. The documentation lists no hardware requirement and no host operating systems.',
+        note: 'Version reviewed: 2026.12.12-24d2ed53d, a Docker Hub tag published on 12 December 2026. SearXNG is a rolling release whose version number is based on the git commit, and the repository has no GitHub releases. The documentation states no hardware requirement. The container route needs Docker or Podman; the project\'s install script targets Debian, Ubuntu, Arch and Fedora.',
       },
       gettingStarted: {
         id: 'getting-started',
@@ -191,7 +191,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: 'Enable the JSON format',
-            whyItMatters: 'The default `search.formats` list in `settings.yml` contains only `html`; add `json` and restart. A request for a format that is not enabled returns 403 Forbidden.',
+            whyItMatters: 'The default `search.formats` list in `settings.yml` (with the compose setup: `core-config/settings.yml`) contains only `html`; add `json` and restart. A request for a format that is not enabled returns 403 Forbidden.',
           },
           {
             title: 'Test the API',
@@ -199,7 +199,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: 'Connect the front end',
-            whyItMatters: 'In Open WebUI, set the web-search engine to searxng and the query URL to your instance\'s `/search` address. That guide is a community contribution that the Open WebUI team does not officially support, and it notes that web search must be switched on per chat.',
+            whyItMatters: 'In Open WebUI, open Settings > Web Search in the admin section, turn on Web Search, choose searxng and enter your instance\'s `/search` address: `http://searxng:8080/search` when both containers share a Docker network. If SearXNG publishes its port on the host, use `http://host.docker.internal:8080/search` instead ([Open WebUI web search guide](https://docs.openwebui.com/features/web-search/)). Then switch on Web Search in the chat.',
           },
         ],
       },
@@ -209,6 +209,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**The documentation says SearXNG does not store information about its users, does not generate a profile and never shares anything with a third party.** Those are the project\'s statements; the About page does not describe what an instance operator can see, and its answer for readers who care is to run the software yourself.',
           'On a self-hosted instance the operator is you, so the open question is the outbound side: the About page says queries are mixed with searches on other platforms, meaning the upstream engines still receive them. The default settings file also names DuckDuckGo as the autocomplete backend; leaving that setting blank turns it off.',
+          '**What leaves your machine:** the [project\'s page on private instances](https://docs.searxng.org/own-instance.html) says SearXNG removes private data from requests, sends no cookies to external engines and generates a random browser profile for every request, while the engines still see the IP address of the instance unless you configure a proxy or Tor. The same page says users of a public instance have to trust its administrator, because they cannot know whether requests are logged or passed on.',
         ],
         callouts: [
           {
@@ -232,8 +233,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Privacy in practice.** The no-tracking and no-sharing statements are unaudited, and which upstream engines see your queries depends on the engines you leave enabled.',
           '**Result quality for LLMs.** PromptQuorum did not compare SearXNG results with other search providers or measure whether a model answers better with them.',
-          '**Resistance to blocking.** The default settings suspend an engine for a period after a CAPTCHA or an access-denied reply (24 hours for a CAPTCHA), so engines can drop out of the results; how often that happens was not measured.',
-          '**Hardware and operating systems.** The documentation states no RAM or CPU requirement and lists no host operating systems; the platforms on the directory tile are inferred from the container route.',
+          '**Resistance to blocking.** The default settings suspend an engine after an error: one hour after a CAPTCHA, three minutes after an access-denied or too-many-requests reply, and up to 15 days for some Cloudflare challenges. Engines can therefore drop out of the results; how often that happens was not measured.',
+          '**Hardware and operating systems.** The documentation states no RAM or CPU requirement; the Windows and macOS entries on the directory tile are inferred from the container route.',
         ],
       },
       vsAlternatives: {
@@ -257,7 +258,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             App: '[Farfalle](/power-local-llm/farfalle-review)',
             Platforms: 'Windows, macOS, Linux',
             'Price / license': 'Free / Apache-2.0',
-            'Key difference': 'Perplexity-style search app whose search step can use SearXNG, Tavily, Serper or Bing, per its review',
+            'Key difference': 'Perplexity-style search app whose search step can use SearXNG, Tavily, Serper or Bing, per its review. No update since 27 September 2024.',
           },
           {
             App: '[Local Deep Research](/power-local-llm/local-deep-research-review)',
@@ -269,7 +270,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             App: '[Web Search MCP](/power-local-llm/web-search-mcp-review)',
             Platforms: 'Windows, macOS, Linux',
             'Price / license': 'Free / MIT',
-            'Key difference': 'MCP server that gives local LLMs live web search and page content in tools such as LM Studio',
+            'Key difference': 'MCP server that gives local LLMs live web search and page content in tools such as LM Studio. No update since 8 August 2025.',
           },
         ],
         note: 'Vane and Farfalle can use SearXNG as their search step rather than compete with it; confirm each app\'s current price, license and platforms on its own listing.',
@@ -292,11 +293,27 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Do I need the limiter on a personal instance?',
-            a: 'Not necessarily: it is off by default and needs a Valkey database, which the recommended compose file already starts. The compose file publishes the port on all interfaces unless `SEARXNG_HOST` is set, so check that setting before exposing the instance beyond your machine.',
+            a: 'Not necessarily: it is off by default and needs a Valkey database, which the recommended compose file already starts. With the limiter on, SearXNG\'s code [allows 4 non-HTML requests per client network per hour](https://github.com/searxng/searxng/blob/master/searx/botdetection/ip_limit.py), which blocks a front end that asks for JSON. The compose file publishes the port on all interfaces unless `SEARXNG_HOST` is set, so check that setting before exposing the instance beyond your machine.',
           },
           {
             q: 'Does it work over Tor or without JavaScript?',
             a: 'The documentation says it can be used over Tor and that JavaScript and cookies are optional; PromptQuorum tested neither.',
+          },
+          {
+            q: 'Why does Open WebUI get a 403 or 429 error from SearXNG?',
+            a: 'A 403 usually means `json` is missing from `search.formats` in `settings.yml`; add it and restart the container. A 429 points to the limiter: when it is on, non-HTML requests are capped at 4 per client network per hour, so JSON calls are refused even with the format enabled.',
+          },
+          {
+            q: 'Do the search engines see my IP address?',
+            a: 'They see the IP address of the SearXNG instance. On a home computer that is normally your own connection\'s address, unless you configure a proxy or Tor. The [project documentation](https://docs.searxng.org/own-instance.html) says no cookies are sent to external engines and a random browser profile is generated for every request.',
+          },
+          {
+            q: 'Does SearXNG run on Windows?',
+            a: 'There is no Windows installer. The container route needs Docker or Podman, both of which can be installed on Windows; the project\'s install script is for Linux distributions such as Debian, Ubuntu, Arch and Fedora. PromptQuorum has not tested SearXNG on Windows.',
+          },
+          {
+            q: 'How is the name SearXNG pronounced?',
+            a: 'The documentation and README we read give no official pronunciation. The name continues searx, the project that SearXNG was forked from in mid-2021.',
           },
         ],
       },
@@ -309,13 +326,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: 'Sources',
         items: [
-          '[SearXNG documentation](https://docs.searxng.org) — project description, supported services and instances, checked 24 October 2026.',
-          '[About SearXNG](https://docs.searxng.org/user/about.html) — the privacy statements, checked 24 October 2026.',
-          '[Container installation guide](https://docs.searxng.org/admin/installation-docker.html) — image names, compose setup and updating, checked 24 October 2026.',
-          '[Search API documentation](https://docs.searxng.org/dev/search_api.html) — the format parameter and the 403 for formats that are not enabled, checked 24 October 2026.',
-          '[SearXNG on GitHub](https://github.com/searxng/searxng) — licence, default settings and compose file, last push on 24 October 2026.',
-          '[searxng/searxng on Docker Hub](https://hub.docker.com/r/searxng/searxng/tags) — dated container tags, newest 2026.10.24-ef0ec03da.',
-          '[Open WebUI guide for SearXNG](https://docs.openwebui.com/features/chat-conversations/web-search/providers/searxng) — json requirement and query URL, checked 24 October 2026.',
+          '[SearXNG documentation](https://docs.searxng.org) — project description, supported services and instances.',
+          '[About SearXNG](https://docs.searxng.org/user/about.html) — the privacy statements.',
+          '[Why use a private instance?](https://docs.searxng.org/own-instance.html) — what is removed from requests, IP address and public-instance trust.',
+          '[Container installation guide](https://docs.searxng.org/admin/installation-docker.html) — image names, compose setup and updating.',
+          '[Search API documentation](https://docs.searxng.org/dev/search_api.html) — the format parameter and the 403 for formats that are not enabled.',
+          '[SearXNG on GitHub](https://github.com/searxng/searxng) — licence, default settings, install script and compose file.',
+          '[Limiter source code](https://github.com/searxng/searxng/blob/master/searx/botdetection/ip_limit.py) — the request limits of the bot protection.',
+          '[searxng/searxng on Docker Hub](https://hub.docker.com/r/searxng/searxng/tags) — dated container tags, reviewed build 2026.12.12-24d2ed53d.',
+          '[Open WebUI web search guide](https://docs.openwebui.com/features/web-search/) — the searxng engine, query URL and per-chat switch.',
         ],
       },
       relatedReading: {
@@ -338,7 +357,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       url: 'https://www.promptquorum.com/power-local-llm/searxng-review',
       inLanguage: 'en',
       datePublished: '2026-10-24',
-      dateModified: '2026-10-24',
+      dateModified: '2026-12-13',
       author: {
         '@type': 'Person',
         name: 'Hans Kuepper',
@@ -407,13 +426,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-24',
-    dateModified: '2026-10-24',
+    dateModified: '2026-12-13',
     next_refresh_due: '2027-04-24',
     theme: 'RAG & Document Chat',
     heroImage: '/images/searxng-review-hero-de.webp',
     title: 'SearXNG-Rezension: selbst gehostetes Such-Backend für lokale LLMs',
     seoTitle: 'SearXNG-Rezension: selbst gehostetes Such-Backend für LLMs',
-    intro: 'SearXNG ist eine kostenlose, quelloffene Metasuchmaschine, die Sie selbst betreiben und die lokale LLM-Oberflächen wie Open WebUI als Websuche-Backend ansprechen können. Diese Rezension betrachtet es nur in dieser Rolle: Es ist keine KI-App und enthält kein Sprachmodell. Sie stützt sich auf die Projektdokumentation, das GitHub-Repository und die Tag-Liste auf Docker Hub, geprüft am 24. Oktober 2026; PromptQuorum hat es nicht selbst ausprobiert.',
+    intro: 'SearXNG ist eine kostenlose, quelloffene Metasuchmaschine, die Sie selbst betreiben und die lokale LLM-Oberflächen wie Open WebUI als Websuche-Backend ansprechen können. Diese Rezension betrachtet sie nur in dieser Rolle: Sie ist keine KI-App und enthält kein Sprachmodell. Grundlage sind die Projektdokumentation, das GitHub-Repository und die Tag-Liste auf Docker Hub; PromptQuorum hat SearXNG nicht selbst ausprobiert.',
     metaDescription: 'SearXNG-Rezension: selbst gehostete Metasuchmaschine, die lokale LLM-Oberflächen wie Open WebUI für die Websuche nutzen. AGPL-3.0, Docker; ungetestet.',
     twitterDescription: 'SearXNG-Rezension: das selbst gehostete Such-Backend hinter vielen Websuche-Setups für lokale LLMs – und was die Doku zu Datenschutz, Einrichtung und JSON-Schalter bestätigt.',
     audience: 'Nutzer lokaler LLMs, die in Open WebUI oder einer ähnlichen Oberfläche Websuche über einen selbst betriebenen Dienst wollen und wissen müssen, was SearXNG garantiert und was nicht.',
@@ -432,7 +451,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     current_hardware_mentioned: [],
-    leadAnswerBlock: '**SearXNG (Build 2026.10.24-ef0ec03da, aktualisiert am 24. Oktober 2026) ist eine selbst gehostete Metasuchmaschine, die eine lokale LLM-Oberfläche nach aktuellen Webergebnissen fragen kann.** Sie ist unter der AGPL-3.0 kostenlos, enthält kein eigenes KI-Modell und läuft als Container. Jede Aussage hier stammt aus der Dokumentation des Projekts, seinem Repository und seinen Docker-Hub-Tags.',
+    leadAnswerBlock: '**SearXNG (Build 2026.12.12-24d2ed53d, veröffentlicht am 12. Dezember 2026) ist eine selbst gehostete Metasuchmaschine, die eine lokale LLM-Oberfläche nach aktuellen Webergebnissen fragen kann.** Sie ist unter der AGPL-3.0 kostenlos, enthält kein eigenes KI-Modell und läuft als Container. Jede Aussage hier stammt aus der Dokumentation des Projekts, seinem Repository, seinen Docker-Hub-Tags und der Open-WebUI-Dokumentation.',
     quickAnswerTop: {
       de: {
         question: 'Macht SearXNG die Websuche für ein lokales LLM privat?',
@@ -443,7 +462,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Das JSON-Format ist standardmäßig aus und muss von Hand aktiviert werden.',
           'Es läuft als Docker- oder Podman-Container; einen Desktop-Installer gibt es nicht.',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -512,7 +531,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          'Pflege: eine Rolling-Release-Software, deren Commits und Container-Builds bis zum 24. Oktober 2026 reichen; das Repository hat keine GitHub-Releases, daher gilt keine Warnung vor einem veralteten Projekt.',
+          'Pflege: Rolling Release, dessen letzter Push ins Repository und dessen Container-Tags vom 12. Dezember 2026 stammen; GitHub-Releases gibt es nicht, und eine Warnung vor einem veralteten Projekt ist nicht nötig.',
           'Lizenz und Kosten: AGPL-3.0, kostenlos.',
           'Rolle: keine KI-App. Es liefert Suchergebnisse; Modell und Chat-Oberfläche kommen von anderer Software.',
           'Einrichtung: Docker oder Podman plus Änderungen an einer YAML-Konfigurationsdatei, also ist ein Terminal nötig.',
@@ -521,7 +540,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'note',
-            text: 'Diese Rezension stützt sich auf die Dokumentation, das Repository und die Container-Tags, geprüft am 24. Oktober 2026. PromptQuorum hat SearXNG weder installiert noch die Ergebnisqualität gemessen; die Datenschutzaussagen sind daher die des Projekts selbst.',
+            text: 'Diese Rezension stützt sich auf die Dokumentation, das Repository und die Container-Tags. PromptQuorum hat SearXNG weder installiert noch die Ergebnisqualität gemessen; die Datenschutzaussagen sind daher die des Projekts selbst.',
           },
         ],
       },
@@ -569,7 +588,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             Bezug: '[searx.space](https://searx.space) listet sie auf; viele deaktivieren das JSON-Format',
           },
         ],
-        note: 'Geprüfte Version: 2026.10.24-ef0ec03da, der neueste Docker-Hub-Tag am 24. Oktober 2026. SearXNG ist ein Rolling Release, dessen Versionsnummer auf dem Git-Commit beruht; das Repository hat keine GitHub-Releases. Die Dokumentation nennt weder eine Hardwareanforderung noch Host-Betriebssysteme.',
+        note: 'Geprüfte Version: 2026.12.12-24d2ed53d, ein am 12. Dezember 2026 veröffentlichter Docker-Hub-Tag. SearXNG ist ein Rolling Release, dessen Versionsnummer auf dem Git-Commit beruht; das Repository hat keine GitHub-Releases. Die Dokumentation nennt keine Hardwareanforderung. Der Container-Weg braucht Docker oder Podman; das Installationsskript des Projekts richtet sich an Debian, Ubuntu, Arch und Fedora.',
       },
       gettingStarted: {
         id: 'getting-started',
@@ -584,7 +603,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: 'JSON-Format aktivieren',
-            whyItMatters: 'Die Standardliste `search.formats` in `settings.yml` enthält nur `html`; fügen Sie `json` hinzu und starten Sie neu. Eine Anfrage nach einem nicht aktivierten Format liefert 403 Forbidden.',
+            whyItMatters: 'Die Standardliste `search.formats` in `settings.yml` (beim Compose-Setup: `core-config/settings.yml`) enthält nur `html`; fügen Sie `json` hinzu und starten Sie neu. Eine Anfrage nach einem nicht aktivierten Format liefert 403 Forbidden.',
           },
           {
             title: 'API testen',
@@ -592,7 +611,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: 'Oberfläche verbinden',
-            whyItMatters: 'Stellen Sie in Open WebUI die Websuche-Engine auf searxng und die Abfrage-URL auf die `/search`-Adresse Ihrer Instanz. Diese Anleitung ist ein Community-Beitrag, den das Open-WebUI-Team nicht offiziell unterstützt, und sie weist darauf hin, dass die Websuche pro Chat eingeschaltet werden muss.',
+            whyItMatters: 'Öffnen Sie in Open WebUI im Admin-Bereich Settings > Web Search, schalten Sie Web Search ein, wählen Sie searxng und tragen Sie die `/search`-Adresse Ihrer Instanz ein: `http://searxng:8080/search` in einem gemeinsamen Docker-Netzwerk oder `http://host.docker.internal:8080/search`, wenn SearXNG seinen Port auf dem Host veröffentlicht ([Open-WebUI-Anleitung zur Websuche](https://docs.openwebui.com/features/web-search/)). Schalten Sie danach Web Search im Chat ein.',
           },
         ],
       },
@@ -602,6 +621,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**Laut Dokumentation speichert SearXNG keine Informationen über seine Nutzer, erstellt kein Profil und gibt nichts an Dritte weiter.** Das sind Aussagen des Projekts; die Seite „About“ beschreibt nicht, was ein Instanzbetreiber sehen kann, und rät Interessierten, die Software selbst zu betreiben.',
           'Auf einer selbst gehosteten Instanz sind Sie der Betreiber, offen bleibt also die ausgehende Seite: Die Seite „About“ sagt, Anfragen würden mit Suchen auf anderen Plattformen vermischt, die Suchmaschinen im Hintergrund erhalten sie also weiterhin. In der Standardkonfiguration ist zudem DuckDuckGo als Autovervollständigungs-Backend eingetragen; bleibt die Einstellung leer, ist sie abgeschaltet.',
+          '**Was Ihren Rechner verlässt:** Laut der [Projektseite zu privaten Instanzen](https://docs.searxng.org/own-instance.html) entfernt SearXNG private Daten aus Anfragen, sendet keine Cookies an externe Suchmaschinen und erzeugt für jede Anfrage ein zufälliges Browserprofil; die Suchmaschinen sehen aber weiterhin die IP-Adresse der Instanz, sofern Sie keinen Proxy oder Tor einrichten. Dieselbe Seite sagt, Nutzer einer öffentlichen Instanz müssten deren Administrator vertrauen, weil sie nicht wissen können, ob Anfragen protokolliert oder weitergegeben werden.',
         ],
         callouts: [
           {
@@ -625,8 +645,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Datenschutz in der Praxis.** Die Aussagen zu Tracking und Weitergabe sind ungeprüft, und welche Suchmaschinen Ihre Anfragen sehen, hängt von den aktivierten Engines ab.',
           '**Ergebnisqualität für LLMs.** PromptQuorum hat die SearXNG-Ergebnisse nicht mit anderen Suchanbietern verglichen und nicht gemessen, ob ein Modell damit besser antwortet.',
-          '**Robustheit gegen Sperren.** Die Standardeinstellungen setzen eine Engine nach einem CAPTCHA oder einer Zugriffsverweigerung für eine Weile aus (24 Stunden bei einem CAPTCHA), sodass Engines aus den Ergebnissen verschwinden können; wie oft das vorkommt, wurde nicht gemessen.',
-          '**Hardware und Betriebssysteme.** Die Dokumentation nennt keine RAM- oder CPU-Anforderung und keine Host-Betriebssysteme; die Plattformen im Verzeichniseintrag sind aus dem Container-Weg abgeleitet.',
+          '**Robustheit gegen Sperren.** Die Standardeinstellungen setzen eine Engine nach einem Fehler aus: eine Stunde nach einem CAPTCHA, drei Minuten nach einer Zugriffsverweigerung oder zu vielen Anfragen und bei manchen Cloudflare-Abfragen bis zu 15 Tage. Engines können daher aus den Ergebnissen verschwinden; wie oft das vorkommt, wurde nicht gemessen.',
+          '**Hardware und Betriebssysteme.** Die Dokumentation nennt keine RAM- oder CPU-Anforderung; die Einträge für Windows und macOS im Verzeichnis sind aus dem Container-Weg abgeleitet.',
         ],
       },
       vsAlternatives: {
@@ -650,7 +670,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             App: '[Farfalle](/de/power-local-llm/farfalle-review)',
             Plattformen: 'Windows, macOS, Linux',
             'Preis / Lizenz': 'Kostenlos / Apache-2.0',
-            'Wichtigster Unterschied': 'KI-Suche im Perplexity-Stil, deren Suchschritt laut Rezension SearXNG, Tavily, Serper oder Bing nutzen kann',
+            'Wichtigster Unterschied': 'KI-Suche im Perplexity-Stil, deren Suchschritt laut Rezension SearXNG, Tavily, Serper oder Bing nutzen kann. Kein Update seit dem 27. September 2024.',
           },
           {
             App: '[Local Deep Research](/de/power-local-llm/local-deep-research-review)',
@@ -662,7 +682,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             App: '[Web Search MCP](/de/power-local-llm/web-search-mcp-review)',
             Plattformen: 'Windows, macOS, Linux',
             'Preis / Lizenz': 'Kostenlos / MIT',
-            'Wichtigster Unterschied': 'MCP-Server, der lokalen LLMs in Werkzeugen wie LM Studio Live-Websuche und Seiteninhalte liefert',
+            'Wichtigster Unterschied': 'MCP-Server, der lokalen LLMs in Werkzeugen wie LM Studio Live-Websuche und Seiteninhalte liefert. Kein Update seit dem 8. August 2025.',
           },
         ],
         note: 'Vane und Farfalle können SearXNG als Suchschritt nutzen, statt mit ihm zu konkurrieren; prüfen Sie Preis, Lizenz und Plattformen jeder App im jeweiligen Eintrag.',
@@ -685,11 +705,27 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Brauche ich den Limiter auf einer privaten Instanz?',
-            a: 'Nicht unbedingt: Er ist standardmäßig aus und braucht eine Valkey-Datenbank, die die empfohlene Compose-Datei bereits startet. Die Compose-Datei veröffentlicht den Port auf allen Schnittstellen, sofern `SEARXNG_HOST` nicht gesetzt ist; prüfen Sie das, bevor Sie die Instanz über Ihren Rechner hinaus erreichbar machen.',
+            a: 'Nicht unbedingt: Er ist standardmäßig aus und braucht eine Valkey-Datenbank, die die empfohlene Compose-Datei bereits startet. Ist der Limiter an, [erlaubt der Code von SearXNG 4 Nicht-HTML-Anfragen pro Client-Netzwerk und Stunde](https://github.com/searxng/searxng/blob/master/searx/botdetection/ip_limit.py), was eine Oberfläche blockiert, die JSON abruft. Die Compose-Datei veröffentlicht den Port auf allen Schnittstellen, sofern `SEARXNG_HOST` nicht gesetzt ist; prüfen Sie das, bevor Sie die Instanz über Ihren Rechner hinaus erreichbar machen.',
           },
           {
             q: 'Funktioniert es über Tor oder ohne JavaScript?',
             a: 'Laut Dokumentation lässt es sich über Tor nutzen, und JavaScript sowie Cookies sind optional; PromptQuorum hat beides nicht getestet.',
+          },
+          {
+            q: 'Warum bekommt Open WebUI von SearXNG einen 403- oder 429-Fehler?',
+            a: 'Ein 403 bedeutet meist, dass `json` in `search.formats` in der `settings.yml` fehlt; ergänzen Sie es und starten Sie den Container neu. Ein 429 weist auf den Limiter hin: Ist er an, sind Nicht-HTML-Anfragen auf 4 pro Client-Netzwerk und Stunde begrenzt, sodass JSON-Aufrufe trotz aktiviertem Format abgelehnt werden.',
+          },
+          {
+            q: 'Sehen die Suchmaschinen meine IP-Adresse?',
+            a: 'Sie sehen die IP-Adresse der SearXNG-Instanz. Auf einem Heimrechner ist das normalerweise die Adresse Ihres eigenen Anschlusses, sofern Sie keinen Proxy oder Tor einrichten. Laut [Projektdokumentation](https://docs.searxng.org/own-instance.html) werden keine Cookies an externe Suchmaschinen gesendet und für jede Anfrage ein zufälliges Browserprofil erzeugt.',
+          },
+          {
+            q: 'Läuft SearXNG unter Windows?',
+            a: 'Einen Windows-Installer gibt es nicht. Der Container-Weg braucht Docker oder Podman, die sich beide unter Windows installieren lassen; das Installationsskript des Projekts ist für Linux-Distributionen wie Debian, Ubuntu, Arch und Fedora gedacht. PromptQuorum hat SearXNG nicht unter Windows getestet.',
+          },
+          {
+            q: 'Wie spricht man den Namen SearXNG aus?',
+            a: 'Die von uns gelesene Dokumentation und das README nennen keine offizielle Aussprache. Der Name führt searx fort, das Projekt, von dem SearXNG Mitte 2021 abgezweigt wurde.',
           },
         ],
       },
@@ -702,13 +738,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: 'Quellen',
         items: [
-          '[SearXNG-Dokumentation](https://docs.searxng.org) — Projektbeschreibung, unterstützte Dienste und Instanzen, geprüft am 24. Oktober 2026.',
-          '[About SearXNG](https://docs.searxng.org/user/about.html) — die Datenschutzaussagen, geprüft am 24. Oktober 2026.',
-          '[Anleitung zur Container-Installation](https://docs.searxng.org/admin/installation-docker.html) — Image-Namen, Compose-Einrichtung und Aktualisierung, geprüft am 24. Oktober 2026.',
-          '[Dokumentation der Such-API](https://docs.searxng.org/dev/search_api.html) — der Parameter format und der 403-Fehler bei nicht aktivierten Formaten, geprüft am 24. Oktober 2026.',
-          '[SearXNG auf GitHub](https://github.com/searxng/searxng) — Lizenz, Standardeinstellungen und Compose-Datei, letzter Push am 24. Oktober 2026.',
-          '[searxng/searxng auf Docker Hub](https://hub.docker.com/r/searxng/searxng/tags) — datierte Container-Tags, neuester 2026.10.24-ef0ec03da.',
-          '[Open-WebUI-Anleitung für SearXNG](https://docs.openwebui.com/features/chat-conversations/web-search/providers/searxng) — json-Voraussetzung und Abfrage-URL, geprüft am 24. Oktober 2026.',
+          '[SearXNG-Dokumentation](https://docs.searxng.org) — Projektbeschreibung, unterstützte Dienste und Instanzen.',
+          '[About SearXNG](https://docs.searxng.org/user/about.html) — die Datenschutzaussagen.',
+          '[Why use a private instance?](https://docs.searxng.org/own-instance.html) — was aus Anfragen entfernt wird, IP-Adresse und Vertrauen in öffentliche Instanzen.',
+          '[Anleitung zur Container-Installation](https://docs.searxng.org/admin/installation-docker.html) — Image-Namen, Compose-Einrichtung und Aktualisierung.',
+          '[Dokumentation der Such-API](https://docs.searxng.org/dev/search_api.html) — der Parameter format und der 403-Fehler bei nicht aktivierten Formaten.',
+          '[SearXNG auf GitHub](https://github.com/searxng/searxng) — Lizenz, Standardeinstellungen, Installationsskript und Compose-Datei.',
+          '[Quellcode des Limiters](https://github.com/searxng/searxng/blob/master/searx/botdetection/ip_limit.py) — die Anfragegrenzen des Bot-Schutzes.',
+          '[searxng/searxng auf Docker Hub](https://hub.docker.com/r/searxng/searxng/tags) — datierte Container-Tags, geprüfter Build 2026.12.12-24d2ed53d.',
+          '[Open-WebUI-Anleitung zur Websuche](https://docs.openwebui.com/features/web-search/) — Engine searxng, Abfrage-URL und Schalter pro Chat.',
         ],
       },
       relatedReading: {
@@ -728,13 +766,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-24',
-    dateModified: '2026-10-24',
+    dateModified: '2026-12-13',
     next_refresh_due: '2027-04-24',
     theme: 'RAG & Document Chat',
     heroImage: '/images/searxng-review-hero-es.webp',
     title: 'Reseña de SearXNG: backend de búsqueda autoalojado para LLM locales',
     seoTitle: 'Reseña de SearXNG: backend de búsqueda para LLM locales',
-    intro: 'SearXNG es un metabuscador gratuito y de código abierto que usted mismo aloja y que interfaces de LLM locales como Open WebUI pueden llamar como backend de búsqueda web. Esta reseña lo analiza solo en ese papel: no es una app de IA y no contiene ningún modelo de lenguaje. Se basa en la documentación del proyecto, el repositorio de GitHub y la lista de etiquetas de Docker Hub, consultados el 24 de octubre de 2026; PromptQuorum no lo ha probado en la práctica.',
+    intro: 'SearXNG es un metabuscador gratuito y de código abierto que ejecutas tú mismo, y las interfaces de LLM locales como Open WebUI pueden usarlo como backend de búsqueda web. Esta reseña lo trata solo en ese papel: no es una app de IA ni contiene ningún modelo de lenguaje. Se basa en la documentación del proyecto, el repositorio de GitHub y la lista de etiquetas de Docker Hub; PromptQuorum no lo ha probado en la práctica.',
     metaDescription: 'Reseña de SearXNG: metabuscador autoalojado que interfaces de LLM locales como Open WebUI usan para buscar en la web. AGPL-3.0, Docker; sin probar.',
     twitterDescription: 'Reseña de SearXNG: el backend de búsqueda autoalojado detrás de muchas configuraciones de búsqueda web para LLM locales, y lo que la documentación confirma sobre privacidad, instalación y el ajuste JSON.',
     audience: 'Usuarios de LLM locales que quieren búsqueda web en Open WebUI o una interfaz similar mediante un servicio que alojan ellos mismos y necesitan saber qué garantiza SearXNG y qué no.',
@@ -753,7 +791,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     current_hardware_mentioned: [],
-    leadAnswerBlock: '**SearXNG (compilación 2026.10.24-ef0ec03da, actualizada el 24 de octubre de 2026) es un metabuscador autoalojado que una interfaz de LLM local puede consultar para obtener resultados web actuales.** Es gratuito bajo la licencia AGPL-3.0, no incluye ningún modelo de IA propio y se ejecuta como contenedor. Todas las afirmaciones de aquí proceden de la documentación del proyecto, de su repositorio y de sus etiquetas de Docker Hub.',
+    leadAnswerBlock: '**SearXNG (compilación 2026.12.12-24d2ed53d, publicada el 12 de diciembre de 2026) es un metabuscador autoalojado al que una interfaz de LLM local puede consultar para obtener resultados web actuales.** Es gratuito bajo la licencia AGPL-3.0, no incluye ningún modelo de IA propio y se ejecuta como contenedor. Todo lo que se afirma aquí procede de la documentación del proyecto, su repositorio, sus etiquetas de Docker Hub y la documentación de Open WebUI.',
     quickAnswerTop: {
       es: {
         question: '¿Hace SearXNG privada la búsqueda web de un LLM local?',
@@ -764,7 +802,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'El formato JSON viene desactivado por defecto y hay que activarlo a mano.',
           'Se ejecuta como contenedor de Docker o Podman; no existe un instalador de escritorio.',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -833,7 +871,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          'Mantenimiento: un lanzamiento continuo cuyos commits y compilaciones de contenedor llegan al 24 de octubre de 2026; el repositorio no tiene releases en GitHub, así que no se aplica ninguna advertencia de proyecto abandonado.',
+          'Mantenimiento: versión de publicación continua cuyo último push al repositorio y cuyas etiquetas de contenedor son del 12 de diciembre de 2026; no tiene releases en GitHub y no corresponde ningún aviso de proyecto abandonado.',
           'Licencia y coste: AGPL-3.0, gratuito.',
           'Papel: no es una app de IA. Aporta resultados de búsqueda; el modelo y la interfaz de chat vienen de otro software.',
           'Instalación: Docker o Podman y ediciones en un archivo de ajustes YAML, así que hace falta una terminal.',
@@ -842,7 +880,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'note',
-            text: 'Esta reseña se basa en la documentación, el repositorio y las etiquetas de contenedor, consultados el 24 de octubre de 2026. PromptQuorum no ha instalado SearXNG ni ha medido la calidad de los resultados, así que las declaraciones de privacidad son las del propio proyecto.',
+            text: 'Esta reseña se basa en la documentación, el repositorio y las etiquetas de contenedor. PromptQuorum no ha instalado SearXNG ni ha medido la calidad de los resultados, así que las declaraciones de privacidad son las del propio proyecto.',
           },
         ],
       },
@@ -890,7 +928,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Cómo conseguirlo': '[searx.space](https://searx.space) las enumera; muchas desactivan el formato JSON',
           },
         ],
-        note: 'Versión revisada: 2026.10.24-ef0ec03da, la etiqueta más reciente de Docker Hub el 24 de octubre de 2026. SearXNG es un lanzamiento continuo cuyo número de versión se basa en el commit de git, y el repositorio no tiene releases en GitHub. La documentación no indica ningún requisito de hardware ni sistemas operativos anfitriones.',
+        note: 'Versión analizada: 2026.12.12-24d2ed53d, una etiqueta de Docker Hub publicada el 12 de diciembre de 2026. SearXNG es de publicación continua, con un número de versión basado en el commit de git, y el repositorio no tiene releases en GitHub. La documentación no indica requisitos de hardware. La vía de contenedor necesita Docker o Podman; el script de instalación del proyecto está pensado para Debian, Ubuntu, Arch y Fedora.',
       },
       gettingStarted: {
         id: 'getting-started',
@@ -905,7 +943,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: 'Activar el formato JSON',
-            whyItMatters: 'La lista `search.formats` por defecto en `settings.yml` solo contiene `html`; añade `json` y reinicia. Una petición de un formato no activado devuelve 403 Forbidden.',
+            whyItMatters: 'La lista predeterminada `search.formats` de `settings.yml` (con Compose: `core-config/settings.yml`) solo contiene `html`; añade `json` y reinicia. Una petición de un formato no activado devuelve 403 Forbidden.',
           },
           {
             title: 'Probar la API',
@@ -913,7 +951,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: 'Conectar la interfaz',
-            whyItMatters: 'En Open WebUI, fija el motor de búsqueda web en searxng y la URL de consulta en la dirección `/search` de tu instancia. Esa guía es una contribución de la comunidad que el equipo de Open WebUI no respalda oficialmente, y indica que la búsqueda web debe activarse en cada chat.',
+            whyItMatters: 'En Open WebUI, abre Settings > Web Search en la sección de administración, activa Web Search, elige searxng e introduce la dirección `/search` de tu instancia: `http://searxng:8080/search` en una red Docker compartida o `http://host.docker.internal:8080/search` si SearXNG publica su puerto en el host ([guía de búsqueda web de Open WebUI](https://docs.openwebui.com/features/web-search/)). Después activa Web Search en el chat.',
           },
         ],
       },
@@ -923,6 +961,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**La documentación afirma que SearXNG no almacena información sobre sus usuarios, no genera un perfil y nunca comparte nada con terceros.** Son declaraciones del proyecto; la página «About» no describe qué puede ver el operador de una instancia, y a quien le importe le responde que ejecute el software por su cuenta.',
           'En una instancia autoalojada el operador eres tú, así que la cuestión abierta es la salida: la página «About» dice que las consultas se mezclan con búsquedas en otras plataformas, es decir, los motores de origen siguen recibiéndolas. El archivo de ajustes por defecto también nombra a DuckDuckGo como backend de autocompletado; dejar ese ajuste en blanco lo desactiva.',
+          '**Qué sale de tu equipo:** según la [página del proyecto sobre instancias privadas](https://docs.searxng.org/own-instance.html), SearXNG elimina los datos privados de las peticiones, no envía cookies a los buscadores externos y genera un perfil de navegador aleatorio en cada petición, pero los buscadores siguen viendo la dirección IP de la instancia salvo que configures un proxy o Tor. La misma página indica que quien usa una instancia pública tiene que confiar en su administrador, porque no puede saber si las peticiones se registran o se ceden.',
         ],
         callouts: [
           {
@@ -946,8 +985,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**La privacidad en la práctica.** Las declaraciones de no rastreo y no compartición no están auditadas, y qué motores de origen ven tus consultas depende de los que dejes activados.',
           '**La calidad de los resultados para LLM.** PromptQuorum no comparó los resultados de SearXNG con los de otros proveedores ni midió si un modelo responde mejor con ellos.',
-          '**La resistencia a los bloqueos.** Los ajustes por defecto suspenden un motor durante un tiempo tras un CAPTCHA o una denegación de acceso (24 horas en el caso de un CAPTCHA), por lo que algunos motores pueden desaparecer de los resultados; no se midió con qué frecuencia ocurre.',
-          '**Hardware y sistemas operativos.** La documentación no indica requisitos de RAM o CPU ni sistemas anfitriones; las plataformas de la ficha del directorio se deducen de la vía por contenedor.',
+          '**Resistencia a los bloqueos.** La configuración predeterminada suspende un motor tras un error: una hora después de un CAPTCHA, tres minutos después de un acceso denegado o de demasiadas peticiones y hasta 15 días ante algunos retos de Cloudflare. Por eso pueden faltar motores en los resultados; no se ha medido con qué frecuencia ocurre.',
+          '**Hardware y sistemas operativos.** La documentación no indica requisitos de RAM ni de CPU; Windows y macOS en la ficha del directorio se deducen de la vía de contenedor.',
         ],
       },
       vsAlternatives: {
@@ -971,7 +1010,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             App: '[Farfalle](/es/power-local-llm/farfalle-review)',
             Plataformas: 'Windows, macOS, Linux',
             'Precio / licencia': 'Gratis / Apache-2.0',
-            'Diferencia clave': 'App de búsqueda con IA al estilo Perplexity cuyo paso de búsqueda puede usar SearXNG, Tavily, Serper o Bing, según su reseña',
+            'Diferencia clave': 'App de búsqueda con IA al estilo Perplexity cuyo paso de búsqueda puede usar SearXNG, Tavily, Serper o Bing, según su reseña. Sin actualizaciones desde el 27 de septiembre de 2024.',
           },
           {
             App: '[Local Deep Research](/es/power-local-llm/local-deep-research-review)',
@@ -983,7 +1022,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             App: '[Web Search MCP](/es/power-local-llm/web-search-mcp-review)',
             Plataformas: 'Windows, macOS, Linux',
             'Precio / licencia': 'Gratis / MIT',
-            'Diferencia clave': 'Servidor MCP que da a los LLM locales búsqueda web en vivo y contenido de páginas en herramientas como LM Studio',
+            'Diferencia clave': 'Servidor MCP que da a los LLM locales búsqueda web en vivo y contenido de páginas en herramientas como LM Studio. Sin actualizaciones desde el 8 de agosto de 2025.',
           },
         ],
         note: 'Vane y Farfalle pueden usar SearXNG como paso de búsqueda en lugar de competir con él; confirma el precio, la licencia y las plataformas actuales de cada app en su propia ficha.',
@@ -1006,11 +1045,27 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '¿Necesito el limitador en una instancia personal?',
-            a: 'No necesariamente: viene desactivado y requiere una base de datos Valkey, que el archivo compose recomendado ya arranca. El archivo compose publica el puerto en todas las interfaces salvo que se defina `SEARXNG_HOST`; revisa ese ajuste antes de exponer la instancia más allá de tu máquina.',
+            a: 'No necesariamente: está desactivado por defecto y necesita una base de datos Valkey, que el archivo compose recomendado ya arranca. Con el limitador activado, el código de SearXNG [permite 4 peticiones no HTML por red cliente y hora](https://github.com/searxng/searxng/blob/master/searx/botdetection/ip_limit.py), lo que bloquea a una interfaz que pide JSON. El archivo compose publica el puerto en todas las interfaces salvo que se defina `SEARXNG_HOST`, así que revísalo antes de exponer la instancia fuera de tu equipo.',
           },
           {
             q: '¿Funciona a través de Tor o sin JavaScript?',
             a: 'La documentación dice que puede usarse a través de Tor y que JavaScript y las cookies son opcionales; PromptQuorum no probó ninguna de las dos cosas.',
+          },
+          {
+            q: '¿Por qué Open WebUI recibe un error 403 o 429 de SearXNG?',
+            a: 'Un 403 suele indicar que falta `json` en `search.formats` de `settings.yml`; añádelo y reinicia el contenedor. Un 429 apunta al limitador: si está activado, las peticiones no HTML se limitan a 4 por red cliente y hora, así que las llamadas JSON se rechazan aunque el formato esté activado.',
+          },
+          {
+            q: '¿Ven los buscadores mi dirección IP?',
+            a: 'Ven la dirección IP de la instancia de SearXNG. En un ordenador de casa suele ser la de tu propia conexión, salvo que configures un proxy o Tor. La [documentación del proyecto](https://docs.searxng.org/own-instance.html) indica que no se envían cookies a los buscadores externos y que se genera un perfil de navegador aleatorio en cada petición.',
+          },
+          {
+            q: '¿SearXNG funciona en Windows?',
+            a: 'No hay instalador para Windows. La vía de contenedor necesita Docker o Podman, y ambos pueden instalarse en Windows; el script de instalación del proyecto es para distribuciones Linux como Debian, Ubuntu, Arch y Fedora. PromptQuorum no ha probado SearXNG en Windows.',
+          },
+          {
+            q: '¿Cómo se pronuncia SearXNG?',
+            a: 'La documentación y el README que hemos leído no indican una pronunciación oficial. El nombre continúa el de searx, el proyecto del que SearXNG se separó a mediados de 2021.',
           },
         ],
       },
@@ -1023,13 +1078,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: 'Fuentes',
         items: [
-          '[Documentación de SearXNG](https://docs.searxng.org) — descripción del proyecto, servicios e instancias compatibles, consultada el 24 de octubre de 2026.',
-          '[Acerca de SearXNG](https://docs.searxng.org/user/about.html) — las declaraciones de privacidad, consultadas el 24 de octubre de 2026.',
-          '[Guía de instalación en contenedor](https://docs.searxng.org/admin/installation-docker.html) — nombres de imagen, instalación con compose y actualización, consultada el 24 de octubre de 2026.',
-          '[Documentación de la API de búsqueda](https://docs.searxng.org/dev/search_api.html) — el parámetro format y el 403 para formatos no activados, consultada el 24 de octubre de 2026.',
-          '[SearXNG en GitHub](https://github.com/searxng/searxng) — licencia, ajustes por defecto y archivo compose, último push el 24 de octubre de 2026.',
-          '[searxng/searxng en Docker Hub](https://hub.docker.com/r/searxng/searxng/tags) — etiquetas de contenedor con fecha, la más reciente 2026.10.24-ef0ec03da.',
-          '[Guía de Open WebUI para SearXNG](https://docs.openwebui.com/features/chat-conversations/web-search/providers/searxng) — requisito json y URL de consulta, consultada el 24 de octubre de 2026.',
+          '[Documentación de SearXNG](https://docs.searxng.org) — descripción del proyecto, servicios admitidos e instancias.',
+          '[About SearXNG](https://docs.searxng.org/user/about.html) — las declaraciones de privacidad.',
+          '[Why use a private instance?](https://docs.searxng.org/own-instance.html) — qué se elimina de las peticiones, dirección IP y confianza en instancias públicas.',
+          '[Guía de instalación en contenedor](https://docs.searxng.org/admin/installation-docker.html) — nombres de imagen, configuración con Compose y actualización.',
+          '[Documentación de la API de búsqueda](https://docs.searxng.org/dev/search_api.html) — el parámetro format y el error 403 en formatos no activados.',
+          '[SearXNG en GitHub](https://github.com/searxng/searxng) — licencia, ajustes predeterminados, script de instalación y archivo compose.',
+          '[Código fuente del limitador](https://github.com/searxng/searxng/blob/master/searx/botdetection/ip_limit.py) — los límites de peticiones de la protección contra bots.',
+          '[searxng/searxng en Docker Hub](https://hub.docker.com/r/searxng/searxng/tags) — etiquetas fechadas, compilación analizada 2026.12.12-24d2ed53d.',
+          '[Guía de búsqueda web de Open WebUI](https://docs.openwebui.com/features/web-search/) — motor searxng, URL de consulta y activación por chat.',
         ],
       },
       relatedReading: {
@@ -1049,13 +1106,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-24',
-    dateModified: '2026-10-24',
+    dateModified: '2026-12-13',
     next_refresh_due: '2027-04-24',
     theme: 'RAG & Document Chat',
     heroImage: '/images/searxng-review-hero-fr.webp',
     title: 'Test de SearXNG : backend de recherche auto-hébergé pour LLM locaux',
     seoTitle: 'Test SearXNG : backend de recherche auto-hébergé pour LLM',
-    intro: 'SearXNG est un métamoteur de recherche gratuit et open source que vous hébergez vous-même et que des interfaces de LLM locaux comme Open WebUI peuvent appeler comme backend de recherche web. Ce test ne l\'examine que dans ce rôle : ce n\'est pas une application d\'IA et il ne contient aucun modèle de langage. Il s\'appuie sur la documentation du projet, le dépôt GitHub et la liste des tags Docker Hub, consultés le 24 octobre 2026 ; PromptQuorum ne l\'a pas essayé lui-même.',
+    intro: 'SearXNG est un métamoteur gratuit et open source que vous hébergez vous-même, et que des interfaces LLM locales comme Open WebUI peuvent utiliser comme backend de recherche web. Cet avis ne traite que ce rôle : ce n\'est pas une application d\'IA et il ne contient aucun modèle de langage. Il s\'appuie sur la documentation du projet, le dépôt GitHub et la liste des tags Docker Hub ; PromptQuorum ne l\'a pas essayé.',
     metaDescription: 'Test SearXNG : métamoteur auto-hébergé que des interfaces de LLM locaux comme Open WebUI utilisent pour la recherche web. AGPL-3.0, Docker ; non testé.',
     twitterDescription: 'Test SearXNG : le backend de recherche auto-hébergé derrière de nombreuses installations de recherche web pour LLM locaux, et ce que la documentation confirme sur la confidentialité, l\'installation et le réglage JSON.',
     audience: 'Utilisateurs de LLM locaux qui veulent la recherche web dans Open WebUI ou une interface similaire via un service qu\'ils hébergent, et doivent savoir ce que SearXNG garantit ou non.',
@@ -1074,7 +1131,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     current_hardware_mentioned: [],
-    leadAnswerBlock: '**SearXNG (build 2026.10.24-ef0ec03da, mis à jour le 24 octobre 2026) est un métamoteur de recherche auto-hébergé qu\'une interface de LLM local peut interroger pour obtenir des résultats web actuels.** Il est gratuit sous licence AGPL-3.0, ne contient aucun modèle d\'IA et s\'exécute dans un conteneur. Chaque affirmation ici provient de la documentation du projet, de son dépôt et de ses tags Docker Hub.',
+    leadAnswerBlock: '**SearXNG (build 2026.12.12-24d2ed53d, publié le 12 décembre 2026) est un métamoteur auto-hébergé qu\'une interface LLM locale peut interroger pour obtenir des résultats web à jour.** Il est gratuit sous licence AGPL-3.0, ne contient aucun modèle d\'IA et s\'exécute en conteneur. Toutes les affirmations de cette page proviennent de la documentation du projet, de son dépôt, de ses tags Docker Hub et de la documentation d\'Open WebUI.',
     quickAnswerTop: {
       fr: {
         question: 'SearXNG rend-il la recherche web privée pour un LLM local ?',
@@ -1085,7 +1142,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Le format JSON est désactivé par défaut et doit être activé à la main.',
           'Il s\'exécute comme conteneur Docker ou Podman ; il n\'existe pas d\'installateur de bureau.',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -1154,7 +1211,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          'Maintenance : une publication continue dont les commits et les builds de conteneur datent du 24 octobre 2026 ; le dépôt n\'a pas de releases GitHub, donc aucun avertissement de projet abandonné ne s\'applique.',
+          'Maintenance : publication continue, avec un dernier push sur le dépôt et des tags de conteneur datés du 12 décembre 2026 ; le dépôt n\'a pas de releases GitHub et aucun avertissement de projet à l\'abandon ne s\'impose.',
           'Licence et coût : AGPL-3.0, gratuit.',
           'Rôle : ce n\'est pas une application d\'IA. Il fournit des résultats de recherche ; le modèle et l\'interface de chat viennent d\'autres logiciels.',
           'Installation : Docker ou Podman et des modifications d\'un fichier de réglages YAML, donc un terminal est nécessaire.',
@@ -1163,7 +1220,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'note',
-            text: 'Ce test s\'appuie sur la documentation, le dépôt et les tags de conteneur, consultés le 24 octobre 2026. PromptQuorum n\'a ni installé SearXNG ni mesuré la qualité des résultats ; les déclarations de confidentialité sont donc celles du projet.',
+            text: 'Cet avis s\'appuie sur la documentation, le dépôt et les tags de conteneur. PromptQuorum n\'a ni installé SearXNG ni mesuré la qualité des résultats ; les affirmations sur la confidentialité sont donc celles du projet.',
           },
         ],
       },
@@ -1211,7 +1268,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Comment l’obtenir': '[searx.space](https://searx.space) les recense ; beaucoup désactivent le format JSON',
           },
         ],
-        note: 'Version testée : 2026.10.24-ef0ec03da, le tag Docker Hub le plus récent le 24 octobre 2026. SearXNG est une publication continue dont le numéro de version repose sur le commit git, et le dépôt n\'a pas de releases GitHub. La documentation n\'indique ni configuration matérielle requise ni systèmes d\'exploitation hôtes.',
+        note: 'Version examinée : 2026.12.12-24d2ed53d, un tag Docker Hub publié le 12 décembre 2026. SearXNG est en publication continue, avec un numéro de version fondé sur le commit git, et le dépôt n\'a pas de releases GitHub. La documentation n\'indique aucune configuration matérielle requise. La voie conteneur demande Docker ou Podman ; le script d\'installation du projet vise Debian, Ubuntu, Arch et Fedora.',
       },
       gettingStarted: {
         id: 'getting-started',
@@ -1226,7 +1283,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: 'Activer le format JSON',
-            whyItMatters: 'La liste `search.formats` par défaut dans `settings.yml` ne contient que `html` ; ajoutez `json` et redémarrez. Une requête pour un format non activé renvoie 403 Forbidden.',
+            whyItMatters: 'La liste par défaut `search.formats` de `settings.yml` (avec Compose : `core-config/settings.yml`) ne contient que `html` ; ajoutez `json` et redémarrez. Une requête pour un format non activé renvoie 403 Forbidden.',
           },
           {
             title: 'Tester l\'API',
@@ -1234,7 +1291,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: 'Connecter l\'interface',
-            whyItMatters: 'Dans Open WebUI, réglez le moteur de recherche web sur searxng et l\'URL de requête sur l\'adresse `/search` de votre instance. Ce guide est une contribution de la communauté que l\'équipe d\'Open WebUI ne prend pas en charge officiellement, et il précise que la recherche web doit être activée pour chaque conversation.',
+            whyItMatters: 'Dans Open WebUI, ouvrez Settings > Web Search dans la partie administration, activez Web Search, choisissez searxng et saisissez l\'adresse `/search` de votre instance : `http://searxng:8080/search` sur un réseau Docker partagé, ou `http://host.docker.internal:8080/search` si SearXNG publie son port sur l\'hôte ([guide de recherche web d\'Open WebUI](https://docs.openwebui.com/features/web-search/)). Activez ensuite Web Search dans la conversation.',
           },
         ],
       },
@@ -1244,6 +1301,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**La documentation indique que SearXNG ne stocke aucune information sur ses utilisateurs, ne crée pas de profil et ne partage rien avec des tiers.** Ce sont les déclarations du projet ; la page « About » ne décrit pas ce qu\'un opérateur d\'instance peut voir et répond à ceux que cela préoccupe d\'héberger le logiciel eux-mêmes.',
           'Sur une instance auto-hébergée, l\'opérateur, c\'est vous ; la question ouverte concerne donc le trafic sortant : la page « About » dit que les requêtes sont mélangées à des recherches sur d\'autres plateformes, ce qui signifie que les moteurs en amont les reçoivent toujours. Le fichier de réglages par défaut désigne aussi DuckDuckGo comme backend d\'autocomplétion ; laisser ce réglage vide le désactive.',
+          '**Ce qui sort de votre machine :** selon la [page du projet sur les instances privées](https://docs.searxng.org/own-instance.html), SearXNG retire les données privées des requêtes, n\'envoie aucun cookie aux moteurs externes et génère un profil de navigateur aléatoire à chaque requête, mais les moteurs voient toujours l\'adresse IP de l\'instance sauf si vous configurez un proxy ou Tor. La même page indique que les utilisateurs d\'une instance publique doivent faire confiance à son administrateur, faute de savoir si les requêtes sont journalisées ou transmises.',
         ],
         callouts: [
           {
@@ -1267,8 +1325,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**La confidentialité en pratique.** Les déclarations d\'absence de suivi et de partage ne sont pas auditées, et les moteurs en amont qui voient vos requêtes dépendent de ceux que vous laissez activés.',
           '**La qualité des résultats pour les LLM.** PromptQuorum n\'a pas comparé les résultats de SearXNG à ceux d\'autres fournisseurs ni mesuré si un modèle répond mieux avec eux.',
-          '**La résistance aux blocages.** Les réglages par défaut suspendent un moteur pendant un certain temps après un CAPTCHA ou un refus d\'accès (24 heures pour un CAPTCHA), si bien que des moteurs peuvent disparaître des résultats ; la fréquence n\'a pas été mesurée.',
-          '**Matériel et systèmes d\'exploitation.** La documentation n\'indique aucune exigence de RAM ou de processeur ni de système hôte ; les plateformes de la fiche du répertoire sont déduites de la voie par conteneur.',
+          '**Résistance aux blocages.** Les réglages par défaut suspendent un moteur après une erreur : une heure après un CAPTCHA, trois minutes après un accès refusé ou un excès de requêtes, et jusqu\'à 15 jours pour certains défis Cloudflare. Des moteurs peuvent donc disparaître des résultats ; la fréquence n\'a pas été mesurée.',
+          '**Matériel et systèmes d\'exploitation.** La documentation n\'indique aucun besoin en RAM ou en CPU ; Windows et macOS sur la fiche de l\'annuaire sont déduits de la voie conteneur.',
         ],
       },
       vsAlternatives: {
@@ -1292,7 +1350,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             Application: '[Farfalle](/fr/power-local-llm/farfalle-review)',
             Plateformes: 'Windows, macOS, Linux',
             'Prix / licence': 'Gratuit / Apache-2.0',
-            'Différence clé': 'Application de recherche IA façon Perplexity dont l\'étape de recherche peut utiliser SearXNG, Tavily, Serper ou Bing, selon son test',
+            'Différence clé': 'Application de recherche IA façon Perplexity dont l\'étape de recherche peut utiliser SearXNG, Tavily, Serper ou Bing, selon son test. Aucune mise à jour depuis le 27 septembre 2024.',
           },
           {
             Application: '[Local Deep Research](/fr/power-local-llm/local-deep-research-review)',
@@ -1304,7 +1362,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             Application: '[Web Search MCP](/fr/power-local-llm/web-search-mcp-review)',
             Plateformes: 'Windows, macOS, Linux',
             'Prix / licence': 'Gratuit / MIT',
-            'Différence clé': 'Serveur MCP qui donne aux LLM locaux, dans des outils comme LM Studio, la recherche web en direct et le contenu des pages',
+            'Différence clé': 'Serveur MCP qui donne aux LLM locaux, dans des outils comme LM Studio, la recherche web en direct et le contenu des pages. Aucune mise à jour depuis le 8 août 2025.',
           },
         ],
         note: 'Vane et Farfalle peuvent utiliser SearXNG comme étape de recherche plutôt que de le concurrencer ; vérifiez le prix, la licence et les plateformes actuels de chaque application sur sa propre fiche.',
@@ -1327,11 +1385,27 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Ai-je besoin du limiteur sur une instance personnelle ?',
-            a: 'Pas forcément : il est désactivé par défaut et nécessite une base Valkey, que le fichier compose recommandé démarre déjà. Le fichier compose publie le port sur toutes les interfaces tant que `SEARXNG_HOST` n\'est pas défini ; vérifiez ce réglage avant d\'exposer l\'instance au-delà de votre machine.',
+            a: 'Pas nécessairement : il est désactivé par défaut et demande une base Valkey, que le fichier compose recommandé démarre déjà. Limiteur activé, le code de SearXNG [autorise 4 requêtes non HTML par réseau client et par heure](https://github.com/searxng/searxng/blob/master/searx/botdetection/ip_limit.py), ce qui bloque une interface qui demande du JSON. Le fichier compose publie le port sur toutes les interfaces tant que `SEARXNG_HOST` n\'est pas défini ; vérifiez ce réglage avant d\'exposer l\'instance hors de votre machine.',
           },
           {
             q: 'Fonctionne-t-il via Tor ou sans JavaScript ?',
             a: 'La documentation indique qu\'il peut être utilisé via Tor et que JavaScript et les cookies sont facultatifs ; PromptQuorum n\'a testé ni l\'un ni l\'autre.',
+          },
+          {
+            q: 'Pourquoi Open WebUI reçoit-il une erreur 403 ou 429 de SearXNG ?',
+            a: 'Une erreur 403 signifie en général que `json` manque dans `search.formats` de `settings.yml` ; ajoutez-le et redémarrez le conteneur. Une erreur 429 renvoie au limiteur : lorsqu\'il est actif, les requêtes non HTML sont plafonnées à 4 par réseau client et par heure, si bien que les appels JSON sont refusés même avec le format activé.',
+          },
+          {
+            q: 'Les moteurs de recherche voient-ils mon adresse IP ?',
+            a: 'Ils voient l\'adresse IP de l\'instance SearXNG. Sur un ordinateur domestique, c\'est normalement celle de votre propre connexion, sauf si vous configurez un proxy ou Tor. La [documentation du projet](https://docs.searxng.org/own-instance.html) indique qu\'aucun cookie n\'est envoyé aux moteurs externes et qu\'un profil de navigateur aléatoire est généré à chaque requête.',
+          },
+          {
+            q: 'SearXNG fonctionne-t-il sous Windows ?',
+            a: 'Il n\'y a pas d\'installateur Windows. La voie conteneur demande Docker ou Podman, tous deux installables sous Windows ; le script d\'installation du projet est destiné à des distributions Linux comme Debian, Ubuntu, Arch et Fedora. PromptQuorum n\'a pas testé SearXNG sous Windows.',
+          },
+          {
+            q: 'Comment se prononce le nom SearXNG ?',
+            a: 'La documentation et le README que nous avons lus ne donnent aucune prononciation officielle. Le nom prolonge searx, le projet dont SearXNG est un fork créé mi-2021.',
           },
         ],
       },
@@ -1344,13 +1418,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: 'Sources',
         items: [
-          '[Documentation de SearXNG](https://docs.searxng.org) — description du projet, services et instances pris en charge, consultée le 24 octobre 2026.',
-          '[À propos de SearXNG](https://docs.searxng.org/user/about.html) — les déclarations de confidentialité, consultées le 24 octobre 2026.',
-          '[Guide d\'installation en conteneur](https://docs.searxng.org/admin/installation-docker.html) — noms d\'images, installation avec compose et mises à jour, consulté le 24 octobre 2026.',
-          '[Documentation de l\'API de recherche](https://docs.searxng.org/dev/search_api.html) — le paramètre format et l\'erreur 403 pour les formats non activés, consultée le 24 octobre 2026.',
-          '[SearXNG sur GitHub](https://github.com/searxng/searxng) — licence, réglages par défaut et fichier compose, dernier push le 24 octobre 2026.',
-          '[searxng/searxng sur Docker Hub](https://hub.docker.com/r/searxng/searxng/tags) — tags de conteneur datés, le plus récent 2026.10.24-ef0ec03da.',
-          '[Guide Open WebUI pour SearXNG](https://docs.openwebui.com/features/chat-conversations/web-search/providers/searxng) — exigence json et URL de requête, consulté le 24 octobre 2026.',
+          '[Documentation SearXNG](https://docs.searxng.org) — description du projet, services pris en charge et instances.',
+          '[About SearXNG](https://docs.searxng.org/user/about.html) — les affirmations sur la confidentialité.',
+          '[Why use a private instance?](https://docs.searxng.org/own-instance.html) — ce qui est retiré des requêtes, adresse IP et confiance envers les instances publiques.',
+          '[Guide d\'installation en conteneur](https://docs.searxng.org/admin/installation-docker.html) — noms d\'images, configuration Compose et mise à jour.',
+          '[Documentation de l\'API de recherche](https://docs.searxng.org/dev/search_api.html) — le paramètre format et l\'erreur 403 pour les formats non activés.',
+          '[SearXNG sur GitHub](https://github.com/searxng/searxng) — licence, réglages par défaut, script d\'installation et fichier compose.',
+          '[Code source du limiteur](https://github.com/searxng/searxng/blob/master/searx/botdetection/ip_limit.py) — les limites de requêtes de la protection anti-bots.',
+          '[searxng/searxng sur Docker Hub](https://hub.docker.com/r/searxng/searxng/tags) — tags datés, build examiné 2026.12.12-24d2ed53d.',
+          '[Guide de recherche web d\'Open WebUI](https://docs.openwebui.com/features/web-search/) — moteur searxng, URL de requête et activation par conversation.',
         ],
       },
       relatedReading: {
@@ -1370,13 +1446,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-24',
-    dateModified: '2026-10-24',
+    dateModified: '2026-12-13',
     next_refresh_due: '2027-04-24',
     theme: 'RAG & Document Chat',
     heroImage: '/images/searxng-review-hero-ja.webp',
     title: 'SearXNGレビュー：ローカルLLM向けセルフホスト検索バックエンド',
     seoTitle: 'SearXNGレビュー：ローカルLLM向けセルフホスト検索基盤',
-    intro: 'SearXNGは自分で運用する無料のオープンソース・メタ検索エンジンで、Open WebUIなどのローカルLLMフロントエンドがWeb検索のバックエンドとして呼び出せます。本レビューはその役割に限って扱います。AIアプリではなく、言語モデルは含まれていません。プロジェクトのドキュメント、GitHubリポジトリ、Docker Hubのタグ一覧に基づき、2026年10月24日に確認しました。PromptQuorumは実機での動作確認を行っていません。',
+    intro: 'SearXNGは、自分で運用する無料のオープンソースのメタ検索エンジンです。Open WebUIなどのローカルLLMフロントエンドから、Web検索のバックエンドとして呼び出せます。このレビューはその役割に絞っています。AIアプリではなく、言語モデルも含みません。内容はプロジェクトのドキュメント、GitHubリポジトリ、Docker Hubのタグ一覧に基づいており、PromptQuorumは実機で動かしていません。',
     metaDescription: 'SearXNGとは、Open WebUIなどのローカルLLMがWeb検索に使える、プライバシー重視のセルフホスト型メタ検索エンジンです。AGPL-3.0、Docker構成のレビュー。未検証。',
     twitterDescription: 'SearXNGレビュー：ローカルLLMのWeb検索構成を支えるセルフホスト型検索バックエンド。プライバシー、導入手順、JSON設定について公式ドキュメントが確認していること。',
     audience: '自分でホストするサービスを通じてOpen WebUIなどでWeb検索を使いたいローカルLLMユーザーで、SearXNGが何を保証し何を保証しないかを知りたい方。',
@@ -1395,7 +1471,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     current_hardware_mentioned: [],
-    leadAnswerBlock: '**SearXNG（ビルド2026.10.24-ef0ec03da、2026年10月24日更新）は、ローカルLLMフロントエンドが最新のWeb検索結果を問い合わせられるセルフホスト型メタ検索エンジンです。** AGPL-3.0ライセンスで無料、独自のAIモデルは含まず、コンテナとして動作します。ここに書かれた内容はすべて、プロジェクトのドキュメント、リポジトリ、Docker Hubのタグに基づいています。',
+    leadAnswerBlock: '**SearXNG（ビルド2026.12.12-24d2ed53d、2026年12月12日公開）は、ローカルLLMのフロントエンドが最新のWeb検索結果を取得するために問い合わせできる、セルフホスト型のメタ検索エンジンです。** AGPL-3.0ライセンスで無料、独自のAIモデルは含まず、コンテナとして動作します。このページの記述はすべて、プロジェクトのドキュメント、リポジトリ、Docker Hubのタグ、Open WebUIのドキュメントに基づきます。',
     quickAnswerTop: {
       ja: {
         question: 'SearXNGを使えばローカルLLMのWeb検索はプライベートになりますか？',
@@ -1406,7 +1482,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'JSON形式は初期状態で無効で、手動で有効化する必要があります。',
           'DockerまたはPodmanのコンテナとして動作し、デスクトップ用インストーラーはありません。',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -1475,7 +1551,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          'メンテナンス：ローリングリリースで、コミットとコンテナビルドは2026年10月24日まで更新されています。GitHub上のリリースはないため、停滞プロジェクトの警告は該当しません。',
+          '保守状況：ローリングリリースです。リポジトリへの最新のpushとコンテナタグは2026年12月12日付です。GitHubのリリースはありません。更新停止の警告の対象ではありません。',
           'ライセンスと費用：AGPL-3.0、無料。',
           '役割：AIアプリではありません。検索結果を提供するだけで、モデルとチャット画面は別のソフトウェアが担います。',
           '導入：DockerまたはPodmanに加え、YAML設定ファイルの編集が必要で、ターミナルを使います。',
@@ -1484,7 +1560,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'note',
-            text: '本レビューはドキュメント、リポジトリ、コンテナタグに基づき、2026年10月24日に確認しました。PromptQuorumはSearXNGを導入しておらず、結果の品質も測定していないため、プライバシーに関する記述はプロジェクト自身の説明です。',
+            text: 'このレビューはドキュメント、リポジトリ、コンテナタグに基づいています。PromptQuorumはSearXNGをインストールしておらず、結果の品質も測定していないため、プライバシーに関する記述はプロジェクト自身の説明です。',
           },
         ],
       },
@@ -1532,7 +1608,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '入手方法': '[searx.space](https://searx.space)に一覧があります。多くはJSON形式を無効にしています',
           },
         ],
-        note: '確認したバージョン：2026.10.24-ef0ec03da（2026年10月24日時点でDocker Hubの最新タグ）。SearXNGはローリングリリースで、バージョン番号はgitコミットに基づき、GitHub上のリリースはありません。ドキュメントにはハードウェア要件もホストOSも記載がありません。',
+        note: 'レビュー対象バージョン：2026.12.12-24d2ed53d（2026年12月12日に公開されたDocker Hubのタグ）。SearXNGはローリングリリースで、バージョン番号はgitのコミットに基づき、リポジトリにGitHubのリリースはありません。ドキュメントにハードウェア要件の記載はありません。コンテナで導入するにはDockerかPodmanが必要です。プロジェクトのインストールスクリプトはDebian、Ubuntu、Arch、Fedoraを対象としています。',
       },
       gettingStarted: {
         id: 'getting-started',
@@ -1547,7 +1623,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: 'JSON形式を有効にする',
-            whyItMatters: '`settings.yml`の初期の`search.formats`には`html`しか含まれていません。`json`を追加して再起動します。有効でない形式を要求すると403 Forbiddenが返ります。',
+            whyItMatters: '`settings.yml`（Compose構成では`core-config/settings.yml`）の`search.formats`は、初期状態では`html`だけです。`json`を追加して再起動します。有効にしていない形式を要求すると403 Forbiddenが返ります。',
           },
           {
             title: 'APIを試す',
@@ -1555,7 +1631,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: 'フロントエンドに接続する',
-            whyItMatters: 'Open WebUIでは、Web検索エンジンをsearxngに、クエリURLを自分のインスタンスの`/search`アドレスに設定します。このガイドはコミュニティの投稿で、Open WebUIチームの公式サポート対象ではなく、Web検索はチャットごとにオンにする必要があるとも書かれています。',
+            whyItMatters: 'Open WebUIの管理者画面でSettings > Web Searchを開き、Web Searchをオンにしてsearxngを選び、インスタンスの`/search`アドレスを入力します。共有のDockerネットワークなら`http://searxng:8080/search`、SearXNGがホストにポートを公開している場合は`http://host.docker.internal:8080/search`です（[Open WebUIのWeb検索ガイド](https://docs.openwebui.com/features/web-search/)）。そのあと、チャット側でもWeb Searchをオンにします。',
           },
         ],
       },
@@ -1565,6 +1641,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**ドキュメントによれば、SearXNGは利用者の情報を保存せず、プロファイルを作らず、第三者に何も共有しません。** これらはプロジェクト自身の説明です。「About」ページはインスタンス運営者に何が見えるかを説明しておらず、気になる人には自分で運用することを勧めています。',
           'セルフホストではあなたが運営者なので、残る問題は外向きの通信です。「About」ページによればクエリは他のプラットフォームでの検索と混ぜられるため、集約元の検索エンジンには引き続き届きます。初期設定ファイルでは、オートコンプリートのバックエンドにDuckDuckGoが指定されており、この設定を空にすると無効になります。',
+          '**手元のマシンから出ていく情報：** [プライベートインスタンスに関するプロジェクトのページ](https://docs.searxng.org/own-instance.html)によると、SearXNGはリクエストから個人データを取り除き、外部の検索エンジンにCookieを送らず、リクエストごとにランダムなブラウザプロファイルを生成します。ただし、プロキシやTorを設定しない限り、検索エンジンにはインスタンスのIPアドレスが見えます。同じページは、公開インスタンスの利用者はリクエストが記録や第三者提供されているかを知ることができないため、管理者を信頼する必要があるとしています。',
         ],
         callouts: [
           {
@@ -1588,8 +1665,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**実際のプライバシー。** 追跡なし・共有なしという記述は監査されておらず、どの集約元エンジンにクエリが見えるかは有効にしたエンジン次第です。',
           '**LLM向けの結果品質。** SearXNGの結果を他の検索プロバイダーと比較しておらず、モデルの回答が良くなるかも測定していません。',
-          '**ブロックへの耐性。** 初期設定では、CAPTCHAやアクセス拒否の後にエンジンを一定時間停止します（CAPTCHAは24時間）。そのため結果からエンジンが外れることがありますが、頻度は測定していません。',
-          '**ハードウェアとOS。** ドキュメントにはRAMやCPUの要件もホストOSの記載もなく、ディレクトリのタイルにあるプラットフォームはコンテナ経由であることからの推定です。',
+          '**ブロックへの耐性。** 初期設定では、エラーが起きた検索エンジンを一時停止します。CAPTCHAの後は1時間、アクセス拒否やリクエスト過多の後は3分、Cloudflareの一部の認証では最長15日です。そのため結果からエンジンが抜けることがあります。頻度は測定していません。',
+          '**ハードウェアとOS。** ドキュメントにRAMやCPUの要件はありません。ディレクトリ掲載のWindowsとmacOSは、コンテナで導入できることからの推定です。',
         ],
       },
       vsAlternatives: {
@@ -1613,7 +1690,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'アプリ': '[Farfalle](/ja/power-local-llm/farfalle-review)',
             '対応プラットフォーム': 'Windows、macOS、Linux',
             '価格／ライセンス': '無料／Apache-2.0',
-            '主な違い': 'Perplexity風のAI検索アプリ。レビューによれば、検索ステップにSearXNG、Tavily、Serper、Bingを使えます',
+            '主な違い': 'Perplexity風のAI検索アプリ。レビューによれば、検索ステップにSearXNG、Tavily、Serper、Bingを使えます。2024年9月27日以降、更新がありません。',
           },
           {
             'アプリ': '[Local Deep Research](/ja/power-local-llm/local-deep-research-review)',
@@ -1625,7 +1702,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'アプリ': '[Web Search MCP](/ja/power-local-llm/web-search-mcp-review)',
             '対応プラットフォーム': 'Windows、macOS、Linux',
             '価格／ライセンス': '無料／MIT',
-            '主な違い': 'LM StudioなどのツールでローカルLLMにリアルタイムのWeb検索とページ内容を提供するMCPサーバー',
+            '主な違い': 'LM StudioなどのツールでローカルLLMにリアルタイムのWeb検索とページ内容を提供するMCPサーバー。2025年8月8日以降、更新がありません。',
           },
         ],
         note: 'VaneとFarfalleはSearXNGと競合するのではなく、検索ステップとして使えます。各アプリの最新の価格・ライセンス・対応プラットフォームは、それぞれの掲載ページで確認してください。',
@@ -1648,11 +1725,27 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '個人用インスタンスにリミッターは必要ですか？',
-            a: '必ずしも必要ではありません。初期状態で無効で、Valkeyデータベースが必要ですが、推奨のcomposeファイルがすでに起動します。composeファイルは`SEARXNG_HOST`を設定しない限りポートをすべてのインターフェースに公開するので、自分のマシンの外へ公開する前にこの設定を確認してください。',
+            a: '必ずしも必要ではありません。初期状態はオフで、利用にはValkeyデータベースが必要です（推奨のComposeファイルで起動されます）。リミッターをオンにすると、SearXNGのコードは[HTML以外のリクエストをクライアントネットワークごとに1時間4回まで](https://github.com/searxng/searxng/blob/master/searx/botdetection/ip_limit.py)に制限するため、JSONを要求するフロントエンドは拒否されます。また、Composeファイルは`SEARXNG_HOST`を指定しないとすべてのインターフェースでポートを公開するので、マシンの外に公開する前に確認してください。',
           },
           {
             q: 'Torや、JavaScriptなしでも動きますか？',
             a: 'ドキュメントによれば、Tor経由で使え、JavaScriptとCookieは任意です。PromptQuorumはどちらも試していません。',
+          },
+          {
+            q: 'Open WebUIでSearXNGが403や429エラーになるのはなぜですか？',
+            a: '403は多くの場合、`settings.yml`の`search.formats`に`json`がないことが原因です。追加してコンテナを再起動してください。429はリミッターが原因と考えられます。オンの場合、HTML以外のリクエストはクライアントネットワークごとに1時間4回までに制限されるため、形式を有効にしていてもJSONの呼び出しが拒否されます。',
+          },
+          {
+            q: '検索エンジンに自分のIPアドレスは見えますか？',
+            a: '見えるのはSearXNGインスタンスのIPアドレスです。自宅のPCで動かす場合、プロキシやTorを設定しない限り、通常はご自身の回線のアドレスになります。[プロジェクトのドキュメント](https://docs.searxng.org/own-instance.html)によると、外部の検索エンジンにCookieは送られず、リクエストごとにランダムなブラウザプロファイルが生成されます。',
+          },
+          {
+            q: 'SearXNGはWindowsで使えますか？',
+            a: 'Windows用のインストーラーはありません。コンテナで導入するにはDockerかPodmanが必要で、どちらもWindowsにインストールできます。プロジェクトのインストールスクリプトはDebian、Ubuntu、Arch、FedoraなどのLinux向けです。PromptQuorumはWindowsでのSearXNGを検証していません。',
+          },
+          {
+            q: 'SearXNGの読み方は？',
+            a: '確認したドキュメントとREADMEには、公式の読み方は示されていません。名前は、SearXNGが2021年半ばにフォークした元プロジェクトsearxを引き継いでいます。',
           },
         ],
       },
@@ -1665,13 +1758,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: '情報源',
         items: [
-          '[SearXNGドキュメント](https://docs.searxng.org) — プロジェクトの説明、対応サービスとインスタンス。2026年10月24日確認。',
-          '[SearXNGについて](https://docs.searxng.org/user/about.html) — プライバシーに関する記述。2026年10月24日確認。',
-          '[コンテナ導入ガイド](https://docs.searxng.org/admin/installation-docker.html) — イメージ名、composeによる構成、更新方法。2026年10月24日確認。',
-          '[検索APIドキュメント](https://docs.searxng.org/dev/search_api.html) — formatパラメータと、有効でない形式への403。2026年10月24日確認。',
-          '[GitHubのSearXNG](https://github.com/searxng/searxng) — ライセンス、初期設定、composeファイル。最終プッシュは2026年10月24日。',
-          '[Docker Hubのsearxng/searxng](https://hub.docker.com/r/searxng/searxng/tags) — 日付付きコンテナタグ。最新は2026.10.24-ef0ec03da。',
-          '[Open WebUIのSearXNGガイド](https://docs.openwebui.com/features/chat-conversations/web-search/providers/searxng) — jsonの要件とクエリURL。2026年10月24日確認。',
+          '[SearXNGドキュメント](https://docs.searxng.org) — プロジェクトの説明、対応サービス、インスタンス。',
+          '[About SearXNG](https://docs.searxng.org/user/about.html) — プライバシーに関する記述。',
+          '[Why use a private instance?](https://docs.searxng.org/own-instance.html) — リクエストから除去される情報、IPアドレス、公開インスタンスの信頼性。',
+          '[コンテナ導入ガイド](https://docs.searxng.org/admin/installation-docker.html) — イメージ名、Composeの構成と更新方法。',
+          '[検索APIドキュメント](https://docs.searxng.org/dev/search_api.html) — formatパラメータと、無効な形式に対する403。',
+          '[GitHubのSearXNG](https://github.com/searxng/searxng) — ライセンス、初期設定、インストールスクリプト、Composeファイル。',
+          '[リミッターのソースコード](https://github.com/searxng/searxng/blob/master/searx/botdetection/ip_limit.py) — ボット対策のリクエスト上限。',
+          '[Docker Hubのsearxng/searxng](https://hub.docker.com/r/searxng/searxng/tags) — 日付入りのタグ。レビュー対象ビルドは2026.12.12-24d2ed53d。',
+          '[Open WebUIのWeb検索ガイド](https://docs.openwebui.com/features/web-search/) — searxngエンジン、クエリURL、チャットごとの切り替え。',
         ],
       },
       relatedReading: {
@@ -1691,13 +1786,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-24',
-    dateModified: '2026-10-24',
+    dateModified: '2026-12-13',
     next_refresh_due: '2027-04-24',
     theme: 'RAG & Document Chat',
     heroImage: '/images/searxng-review-hero-pt.webp',
     title: 'Análise do SearXNG: backend de busca auto-hospedado para LLMs locais',
     seoTitle: 'Análise do SearXNG: backend de busca para LLMs locais',
-    intro: 'O SearXNG é um metabuscador gratuito e de código aberto que você mesmo hospeda e que interfaces de LLM locais, como o Open WebUI, podem chamar como backend de busca na web. Esta análise o examina apenas nesse papel: ele não é um app de IA e não contém nenhum modelo de linguagem. Baseia-se na documentação do projeto, no repositório do GitHub e na lista de tags do Docker Hub, consultados em 24 de outubro de 2026; a PromptQuorum não o testou na prática.',
+    intro: 'O SearXNG é um metabuscador gratuito e de código aberto que você mesmo executa, e interfaces de LLM locais como o Open WebUI podem usá-lo como backend de busca na web. Esta análise trata apenas desse papel: ele não é um app de IA e não contém nenhum modelo de linguagem. Ela se baseia na documentação do projeto, no repositório do GitHub e na lista de tags do Docker Hub; a PromptQuorum não o testou na prática.',
     metaDescription: 'Análise do SearXNG: metabuscador auto-hospedado que interfaces de LLM locais, como o Open WebUI, usam para buscar na web. AGPL-3.0, Docker; não testado.',
     twitterDescription: 'Análise do SearXNG: o backend de busca auto-hospedado por trás de muitas configurações de busca na web para LLMs locais, e o que a documentação confirma sobre privacidade, instalação e a opção JSON.',
     audience: 'Usuários de LLMs locais que querem busca na web no Open WebUI ou em uma interface parecida por meio de um serviço que hospedam e precisam saber o que o SearXNG garante e o que não garante.',
@@ -1716,7 +1811,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     current_hardware_mentioned: [],
-    leadAnswerBlock: '**O SearXNG (build 2026.10.24-ef0ec03da, atualizado em 24 de outubro de 2026) é um metabuscador auto-hospedado que uma interface de LLM local pode consultar para obter resultados atuais da web.** É gratuito sob a licença AGPL-3.0, não contém nenhum modelo de IA próprio e roda como contêiner. Toda afirmação aqui vem da documentação do projeto, do repositório e das tags do Docker Hub.',
+    leadAnswerBlock: '**O SearXNG (build 2026.12.12-24d2ed53d, publicado em 12 de dezembro de 2026) é um metabuscador auto-hospedado que uma interface de LLM local pode consultar para obter resultados atuais da web.** É gratuito sob a licença AGPL-3.0, não traz modelo de IA próprio e roda como contêiner. Tudo o que se afirma aqui vem da documentação do projeto, do repositório, das tags do Docker Hub e da documentação do Open WebUI.',
     quickAnswerTop: {
       pt: {
         question: 'O SearXNG torna privada a busca na web de um LLM local?',
@@ -1727,7 +1822,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'O formato JSON vem desativado por padrão e precisa ser ativado manualmente.',
           'Roda como contêiner Docker ou Podman; não existe instalador para desktop.',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -1796,7 +1891,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          'Manutenção: um lançamento contínuo cujos commits e builds de contêiner chegam a 24 de outubro de 2026; o repositório não tem releases no GitHub, então nenhum aviso de projeto parado se aplica.',
+          'Manutenção: lançamento contínuo, com o último push no repositório e as tags de contêiner datados de 12 de dezembro de 2026; o repositório não tem releases no GitHub e não se aplica nenhum aviso de projeto parado.',
           'Licença e custo: AGPL-3.0, gratuito.',
           'Papel: não é um app de IA. Ele fornece resultados de busca; o modelo e a interface de chat vêm de outros softwares.',
           'Instalação: Docker ou Podman e edições em um arquivo de configuração YAML, portanto é preciso um terminal.',
@@ -1805,7 +1900,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'note',
-            text: 'Esta análise baseia-se na documentação, no repositório e nas tags de contêiner, consultados em 24 de outubro de 2026. A PromptQuorum não instalou o SearXNG nem mediu a qualidade dos resultados, então as declarações de privacidade são as do próprio projeto.',
+            text: 'Esta análise se baseia na documentação, no repositório e nas tags de contêiner. A PromptQuorum não instalou o SearXNG nem mediu a qualidade dos resultados; por isso, as declarações de privacidade são do próprio projeto.',
           },
         ],
       },
@@ -1853,7 +1948,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Onde obter': '[searx.space](https://searx.space) as lista; muitas desativam o formato JSON',
           },
         ],
-        note: 'Versão analisada: 2026.10.24-ef0ec03da, a tag mais recente do Docker Hub em 24 de outubro de 2026. O SearXNG é um lançamento contínuo cujo número de versão se baseia no commit do git, e o repositório não tem releases no GitHub. A documentação não indica requisito de hardware nem sistemas operacionais hospedeiros.',
+        note: 'Versão analisada: 2026.12.12-24d2ed53d, uma tag do Docker Hub publicada em 12 de dezembro de 2026. O SearXNG é de lançamento contínuo, com número de versão baseado no commit do git, e o repositório não tem releases no GitHub. A documentação não informa requisitos de hardware. A via por contêiner exige Docker ou Podman; o script de instalação do projeto é voltado a Debian, Ubuntu, Arch e Fedora.',
       },
       gettingStarted: {
         id: 'getting-started',
@@ -1868,7 +1963,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: 'Ativar o formato JSON',
-            whyItMatters: 'A lista `search.formats` padrão em `settings.yml` contém apenas `html`; adicione `json` e reinicie. Uma requisição de um formato não ativado retorna 403 Forbidden.',
+            whyItMatters: 'A lista padrão `search.formats` no `settings.yml` (com Compose: `core-config/settings.yml`) contém apenas `html`; adicione `json` e reinicie. Uma requisição de formato não ativado retorna 403 Forbidden.',
           },
           {
             title: 'Testar a API',
@@ -1876,7 +1971,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: 'Conectar a interface',
-            whyItMatters: 'No Open WebUI, defina o mecanismo de busca na web como searxng e a URL de consulta como o endereço `/search` da sua instância. Esse guia é uma contribuição da comunidade que a equipe do Open WebUI não oferece suporte oficial, e ele observa que a busca na web precisa ser ativada em cada chat.',
+            whyItMatters: 'No Open WebUI, abra Settings > Web Search na área de administração, ative Web Search, escolha searxng e informe o endereço `/search` da sua instância: `http://searxng:8080/search` em uma rede Docker compartilhada ou `http://host.docker.internal:8080/search` se o SearXNG publicar a porta no host ([guia de busca na web do Open WebUI](https://docs.openwebui.com/features/web-search/)). Depois ative Web Search no chat.',
           },
         ],
       },
@@ -1886,6 +1981,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**A documentação diz que o SearXNG não armazena informações sobre seus usuários, não gera perfil e nunca compartilha nada com terceiros.** São declarações do projeto; a página “About” não descreve o que o operador de uma instância pode ver e responde a quem se importa que rode o software por conta própria.',
           'Em uma instância auto-hospedada o operador é você, então a questão em aberto é a saída: a página “About” diz que as consultas são misturadas a buscas em outras plataformas, ou seja, os mecanismos de origem continuam a recebê-las. O arquivo de configuração padrão também indica o DuckDuckGo como backend de preenchimento automático; deixar essa opção em branco o desativa.',
+          '**O que sai do seu computador:** segundo a [página do projeto sobre instâncias privadas](https://docs.searxng.org/own-instance.html), o SearXNG remove dados privados das requisições, não envia cookies a mecanismos externos e gera um perfil de navegador aleatório a cada requisição, mas os mecanismos continuam vendo o endereço IP da instância, a menos que você configure um proxy ou o Tor. A mesma página diz que quem usa uma instância pública precisa confiar no administrador, porque não tem como saber se as requisições são registradas ou repassadas.',
         ],
         callouts: [
           {
@@ -1909,8 +2005,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Privacidade na prática.** As declarações de não rastreamento e não compartilhamento não foram auditadas, e quais mecanismos de origem veem as suas consultas depende dos que você deixar ativados.',
           '**Qualidade dos resultados para LLMs.** A PromptQuorum não comparou os resultados do SearXNG com os de outros provedores nem mediu se um modelo responde melhor com eles.',
-          '**Resistência a bloqueios.** As configurações padrão suspendem um mecanismo por um período após um CAPTCHA ou uma negação de acesso (24 horas no caso de um CAPTCHA), de modo que mecanismos podem sumir dos resultados; a frequência disso não foi medida.',
-          '**Hardware e sistemas operacionais.** A documentação não indica requisitos de RAM ou CPU nem sistemas hospedeiros; as plataformas da ficha no diretório são deduzidas da via por contêiner.',
+          '**Resistência a bloqueios.** A configuração padrão suspende um mecanismo após um erro: uma hora depois de um CAPTCHA, três minutos depois de acesso negado ou excesso de requisições e até 15 dias em alguns desafios do Cloudflare. Por isso, mecanismos podem sumir dos resultados; a frequência não foi medida.',
+          '**Hardware e sistemas operacionais.** A documentação não informa requisitos de RAM ou CPU; Windows e macOS na ficha do diretório são inferidos da via por contêiner.',
         ],
       },
       vsAlternatives: {
@@ -1934,7 +2030,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             App: '[Farfalle](/pt/power-local-llm/farfalle-review)',
             Plataformas: 'Windows, macOS, Linux',
             'Preço / licença': 'Grátis / Apache-2.0',
-            'Diferença principal': 'App de busca com IA no estilo Perplexity cuja etapa de busca pode usar SearXNG, Tavily, Serper ou Bing, segundo a análise dele',
+            'Diferença principal': 'App de busca com IA no estilo Perplexity cuja etapa de busca pode usar SearXNG, Tavily, Serper ou Bing, segundo a análise dele. Sem atualização desde 27 de setembro de 2024.',
           },
           {
             App: '[Local Deep Research](/pt/power-local-llm/local-deep-research-review)',
@@ -1946,7 +2042,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             App: '[Web Search MCP](/pt/power-local-llm/web-search-mcp-review)',
             Plataformas: 'Windows, macOS, Linux',
             'Preço / licença': 'Grátis / MIT',
-            'Diferença principal': 'Servidor MCP que dá a LLMs locais busca na web ao vivo e conteúdo de páginas em ferramentas como o LM Studio',
+            'Diferença principal': 'Servidor MCP que dá a LLMs locais busca na web ao vivo e conteúdo de páginas em ferramentas como o LM Studio. Sem atualização desde 8 de agosto de 2025.',
           },
         ],
         note: 'Vane e Farfalle podem usar o SearXNG como etapa de busca em vez de competir com ele; confirme preço, licença e plataformas atuais de cada app na própria ficha.',
@@ -1969,11 +2065,27 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Preciso do limitador em uma instância pessoal?',
-            a: 'Não necessariamente: ele vem desativado e exige um banco Valkey, que o arquivo compose recomendado já inicia. O arquivo compose publica a porta em todas as interfaces, a menos que `SEARXNG_HOST` seja definido; confira essa opção antes de expor a instância além da sua máquina.',
+            a: 'Não necessariamente: ele vem desativado e precisa de um banco Valkey, que o arquivo compose recomendado já inicia. Com o limitador ligado, o código do SearXNG [permite 4 requisições não HTML por rede de cliente por hora](https://github.com/searxng/searxng/blob/master/searx/botdetection/ip_limit.py), o que bloqueia uma interface que pede JSON. O arquivo compose publica a porta em todas as interfaces se `SEARXNG_HOST` não estiver definido; confira isso antes de expor a instância fora do seu computador.',
           },
           {
             q: 'Funciona via Tor ou sem JavaScript?',
             a: 'A documentação diz que pode ser usado via Tor e que JavaScript e cookies são opcionais; a PromptQuorum não testou nenhum dos dois.',
+          },
+          {
+            q: 'Por que o Open WebUI recebe erro 403 ou 429 do SearXNG?',
+            a: 'Um 403 normalmente significa que falta `json` em `search.formats` no `settings.yml`; adicione e reinicie o contêiner. Um 429 indica o limitador: quando ligado, as requisições não HTML ficam limitadas a 4 por rede de cliente por hora, então chamadas JSON são recusadas mesmo com o formato ativado.',
+          },
+          {
+            q: 'Os mecanismos de busca veem meu endereço IP?',
+            a: 'Eles veem o endereço IP da instância do SearXNG. Em um computador de casa, costuma ser o da sua própria conexão, a menos que você configure um proxy ou o Tor. A [documentação do projeto](https://docs.searxng.org/own-instance.html) diz que nenhum cookie é enviado a mecanismos externos e que um perfil de navegador aleatório é gerado a cada requisição.',
+          },
+          {
+            q: 'O SearXNG roda no Windows?',
+            a: 'Não há instalador para Windows. A via por contêiner exige Docker ou Podman, e ambos podem ser instalados no Windows; o script de instalação do projeto é para distribuições Linux como Debian, Ubuntu, Arch e Fedora. A PromptQuorum não testou o SearXNG no Windows.',
+          },
+          {
+            q: 'Como se pronuncia o nome SearXNG?',
+            a: 'A documentação e o README que lemos não indicam uma pronúncia oficial. O nome dá continuidade ao searx, projeto do qual o SearXNG se originou como fork em meados de 2021.',
           },
         ],
       },
@@ -1986,13 +2098,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: 'Fontes',
         items: [
-          '[Documentação do SearXNG](https://docs.searxng.org) — descrição do projeto, serviços e instâncias compatíveis, consultada em 24 de outubro de 2026.',
-          '[Sobre o SearXNG](https://docs.searxng.org/user/about.html) — as declarações de privacidade, consultadas em 24 de outubro de 2026.',
-          '[Guia de instalação em contêiner](https://docs.searxng.org/admin/installation-docker.html) — nomes de imagem, instalação com compose e atualização, consultado em 24 de outubro de 2026.',
-          '[Documentação da API de busca](https://docs.searxng.org/dev/search_api.html) — o parâmetro format e o 403 para formatos não ativados, consultada em 24 de outubro de 2026.',
-          '[SearXNG no GitHub](https://github.com/searxng/searxng) — licença, configurações padrão e arquivo compose, último push em 24 de outubro de 2026.',
-          '[searxng/searxng no Docker Hub](https://hub.docker.com/r/searxng/searxng/tags) — tags de contêiner datadas, a mais recente 2026.10.24-ef0ec03da.',
-          '[Guia do Open WebUI para o SearXNG](https://docs.openwebui.com/features/chat-conversations/web-search/providers/searxng) — requisito json e URL de consulta, consultado em 24 de outubro de 2026.',
+          '[Documentação do SearXNG](https://docs.searxng.org) — descrição do projeto, serviços suportados e instâncias.',
+          '[About SearXNG](https://docs.searxng.org/user/about.html) — as declarações de privacidade.',
+          '[Why use a private instance?](https://docs.searxng.org/own-instance.html) — o que é removido das requisições, endereço IP e confiança em instâncias públicas.',
+          '[Guia de instalação em contêiner](https://docs.searxng.org/admin/installation-docker.html) — nomes de imagem, configuração com Compose e atualização.',
+          '[Documentação da API de busca](https://docs.searxng.org/dev/search_api.html) — o parâmetro format e o erro 403 para formatos não ativados.',
+          '[SearXNG no GitHub](https://github.com/searxng/searxng) — licença, configurações padrão, script de instalação e arquivo compose.',
+          '[Código-fonte do limitador](https://github.com/searxng/searxng/blob/master/searx/botdetection/ip_limit.py) — os limites de requisições da proteção contra bots.',
+          '[searxng/searxng no Docker Hub](https://hub.docker.com/r/searxng/searxng/tags) — tags datadas, build analisado 2026.12.12-24d2ed53d.',
+          '[Guia de busca na web do Open WebUI](https://docs.openwebui.com/features/web-search/) — mecanismo searxng, URL de consulta e ativação por chat.',
         ],
       },
       relatedReading: {
@@ -2012,13 +2126,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-24',
-    dateModified: '2026-10-24',
+    dateModified: '2026-12-13',
     next_refresh_due: '2027-04-24',
     theme: 'RAG & Document Chat',
     heroImage: '/images/searxng-review-hero-ar.webp',
     title: 'مراجعة SearXNG: خلفية بحث مستضافة ذاتيًا لنماذج LLM المحلية',
     seoTitle: 'مراجعة SearXNG: خلفية بحث مستضافة ذاتيًا لنماذج LLM',
-    intro: 'SearXNG محرك بحث وصفي (Metasearch) مجاني ومفتوح المصدر تشغّله بنفسك، ويمكن لواجهات نماذج LLM المحلية مثل Open WebUI استدعاؤه كخلفية للبحث في الويب. تتناوله هذه المراجعة في هذا الدور فقط: فهو ليس تطبيق ذكاء اصطناعي ولا يحتوي على أي نموذج لغوي. تستند المراجعة إلى وثائق المشروع ومستودع GitHub وقائمة وسوم Docker Hub، وقد رُوجعت في 24 أكتوبر 2026؛ ولم تجرّبه PromptQuorum عمليًا.',
+    intro: 'SearXNG محرك بحث وصفي مجاني ومفتوح المصدر تشغّله بنفسك، ويمكن لواجهات النماذج المحلية مثل Open WebUI استدعاؤه كخلفية للبحث في الويب. تتناوله هذه المراجعة في هذا الدور فقط: فهو ليس تطبيق ذكاء اصطناعي ولا يحتوي على أي نموذج لغوي. وتعتمد المراجعة على توثيق المشروع ومستودع GitHub وقائمة الوسوم على Docker Hub، ولم تجرّبه PromptQuorum عمليًا.',
     metaDescription: 'مراجعة SearXNG: محرك بحث وصفي مستضاف ذاتيًا يركّز على الخصوصية تستخدمه واجهات LLM المحلية مثل Open WebUI للبحث في الويب. AGPL-3.0 وDocker؛ لم نجرّبه.',
     twitterDescription: 'مراجعة SearXNG: خلفية البحث المستضافة ذاتيًا وراء كثير من إعدادات البحث في الويب لنماذج LLM المحلية، وما تؤكده الوثائق عن الخصوصية والإعداد وخيار JSON.',
     audience: 'مستخدمو نماذج LLM المحلية الذين يريدون البحث في الويب داخل Open WebUI أو واجهة مشابهة عبر خدمة يستضيفونها بأنفسهم، ويحتاجون إلى معرفة ما يضمنه SearXNG وما لا يضمنه.',
@@ -2037,7 +2151,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     current_hardware_mentioned: [],
-    leadAnswerBlock: '**SearXNG (الإصدار 2026.10.24-ef0ec03da، حُدِّث في 24 أكتوبر 2026) محرك بحث وصفي مستضاف ذاتيًا يمكن لواجهة نموذج LLM محلي أن تستعلم منه عن نتائج حديثة من الويب.** وهو مجاني بموجب رخصة AGPL-3.0، ولا يحتوي على نموذج ذكاء اصطناعي خاص به، ويعمل كحاوية. كل ما يرد هنا مصدره وثائق المشروع ومستودعه ووسوم Docker Hub.',
+    leadAnswerBlock: '**SearXNG (البنية 2026.12.12-24d2ed53d، المنشورة في 12 ديسمبر 2026) محرك بحث وصفي مستضاف ذاتيًا يمكن لواجهة نموذج محلي أن تستعلم منه عن نتائج ويب حديثة.** وهو مجاني برخصة AGPL-3.0، ولا يتضمن نموذج ذكاء اصطناعي خاصًا به، ويعمل كحاوية. كل ما ورد هنا مأخوذ من توثيق المشروع ومستودعه ووسومه على Docker Hub وتوثيق Open WebUI.',
     quickAnswerTop: {
       ar: {
         question: 'هل يجعل SearXNG البحث في الويب لنموذج LLM محلي خاصًا؟',
@@ -2048,7 +2162,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'صيغة JSON معطّلة افتراضيًا ويجب تفعيلها يدويًا.',
           'يعمل كحاوية Docker أو Podman؛ ولا يوجد مثبّت لسطح المكتب.',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -2117,7 +2231,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          'الصيانة: إصدار متجدد باستمرار تصل التزاماته (commits) وبنى حاوياته إلى 24 أكتوبر 2026؛ ولا توجد إصدارات (releases) على GitHub، لذا لا ينطبق تحذير المشروع المتوقف.',
+          'الصيانة: إصدار متجدد باستمرار، ويعود آخر دفع إلى المستودع ووسوم الحاويات إلى 12 ديسمبر 2026؛ لا توجد إصدارات على GitHub، ولا ينطبق تحذير المشروع المتوقف.',
           'الرخصة والتكلفة: AGPL-3.0، مجاني.',
           'الدور: ليس تطبيق ذكاء اصطناعي. يوفّر نتائج البحث، أما النموذج وواجهة المحادثة فتأتيان من برامج أخرى.',
           'الإعداد: Docker أو Podman مع تعديلات على ملف إعدادات YAML، لذا يلزم طرفية (Terminal).',
@@ -2126,7 +2240,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'note',
-            text: 'تستند هذه المراجعة إلى الوثائق والمستودع ووسوم الحاويات، وقد رُوجعت في 24 أكتوبر 2026. لم تثبّت PromptQuorum المشروع ولم تقِس جودة نتائجه، لذا فإن تصريحات الخصوصية هي تصريحات المشروع نفسه.',
+            text: 'تعتمد هذه المراجعة على التوثيق والمستودع ووسوم الحاويات. لم تثبّت PromptQuorum‏ SearXNG ولم تقِس جودة النتائج، لذا فإن ما يُذكر عن الخصوصية هو أقوال المشروع نفسه.',
           },
         ],
       },
@@ -2174,7 +2288,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'مصدر الحصول عليه': '[searx.space](https://searx.space) تسردها؛ وكثير منها يعطّل صيغة JSON',
           },
         ],
-        note: 'الإصدار الذي رُوجع: 2026.10.24-ef0ec03da، وهو أحدث وسم على Docker Hub في 24 أكتوبر 2026. SearXNG إصدار متجدد باستمرار يعتمد رقم إصداره على التزام git، ولا توجد إصدارات (releases) على GitHub. ولا تذكر الوثائق أي متطلبات عتادية ولا أنظمة تشغيل مضيفة.',
+        note: 'الإصدار المراجَع: 2026.12.12-24d2ed53d، وهو وسم على Docker Hub نُشر في 12 ديسمبر 2026. يصدر SearXNG بشكل متجدد، ويستند رقم إصداره إلى commit في git، ولا توجد في المستودع إصدارات على GitHub. لا يذكر التوثيق متطلبات عتاد. يتطلب مسار الحاوية Docker أو Podman، ويستهدف سكربت التثبيت الخاص بالمشروع Debian وUbuntu وArch وFedora.',
       },
       gettingStarted: {
         id: 'getting-started',
@@ -2189,7 +2303,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: 'فعّل صيغة JSON',
-            whyItMatters: 'قائمة `search.formats` الافتراضية في `settings.yml` لا تحتوي إلا على `html`؛ أضف `json` وأعد التشغيل. طلب صيغة غير مفعّلة يعيد الخطأ 403 Forbidden.',
+            whyItMatters: 'تحتوي القائمة الافتراضية `search.formats` في `settings.yml` (مع Compose: ‏`core-config/settings.yml`) على `html` فقط؛ أضف `json` ثم أعد التشغيل. أي طلب بصيغة غير مفعّلة يعيد 403 Forbidden.',
           },
           {
             title: 'اختبر الواجهة',
@@ -2197,7 +2311,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: 'اربط الواجهة الأمامية',
-            whyItMatters: 'في Open WebUI اضبط محرك البحث في الويب على searxng وعنوان الاستعلام على عنوان `/search` الخاص بنسختك. هذا الدليل مساهمة من المجتمع لا يدعمها فريق Open WebUI رسميًا، وينبه إلى وجوب تشغيل البحث في الويب لكل محادثة على حدة.',
+            whyItMatters: 'في Open WebUI افتح Settings > Web Search في قسم الإدارة، وفعّل Web Search، واختر searxng، وأدخل عنوان `/search` لنسختك: ‏`http://searxng:8080/search` على شبكة Docker مشتركة، أو `http://host.docker.internal:8080/search` إذا كان SearXNG ينشر منفذه على المضيف ([دليل البحث في الويب من Open WebUI](https://docs.openwebui.com/features/web-search/)). ثم فعّل Web Search داخل المحادثة.',
           },
         ],
       },
@@ -2207,6 +2321,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**تقول الوثائق إن SearXNG لا يخزّن معلومات عن مستخدميه ولا يبني ملف تعريف عنهم ولا يشارك أي شيء مع طرف ثالث.** هذه تصريحات المشروع؛ ولا تصف صفحة «About» ما يستطيع مشغّل النسخة رؤيته، وجوابها لمن يهمه الأمر أن يشغّل البرنامج بنفسه.',
           'في النسخة المستضافة ذاتيًا يكون المشغّل هو أنت، فيبقى السؤال المفتوح عن الجانب الصادر: تقول صفحة «About» إن الاستعلامات تُخلط مع عمليات بحث على منصات أخرى، أي أن المحركات المصدرية تظل تتلقاها. كما يذكر ملف الإعدادات الافتراضي DuckDuckGo كخلفية للإكمال التلقائي؛ وترك هذا الإعداد فارغًا يعطّله.',
+          '**ما يغادر جهازك:** وفق [صفحة المشروع عن النسخ الخاصة](https://docs.searxng.org/own-instance.html)، يزيل SearXNG البيانات الخاصة من الطلبات، ولا يرسل ملفات تعريف الارتباط إلى المحركات الخارجية، وينشئ ملف متصفح عشوائيًا لكل طلب، لكن المحركات تظل ترى عنوان IP الخاص بالنسخة ما لم تُعدّ وكيلًا أو Tor. وتقول الصفحة نفسها إن مستخدمي النسخة العامة عليهم أن يثقوا بمديرها، لأنهم لا يستطيعون معرفة ما إذا كانت الطلبات تُسجَّل أو تُمرَّر إلى غيره.',
         ],
         callouts: [
           {
@@ -2230,8 +2345,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**الخصوصية عمليًا.** تصريحات عدم التتبع وعدم المشاركة لم تخضع لتدقيق، وتعتمد المحركات المصدرية التي ترى استعلاماتك على ما تتركه مفعّلًا منها.',
           '**جودة النتائج لنماذج LLM.** لم تقارن PromptQuorum نتائج SearXNG بنتائج مزوّدي بحث آخرين ولم تقِس هل يجيب النموذج بشكل أفضل معها.',
-          '**مقاومة الحظر.** تعلّق الإعدادات الافتراضية محركًا ما لفترة بعد CAPTCHA أو رفض وصول (24 ساعة في حالة CAPTCHA)، فقد تختفي محركات من النتائج؛ ولم نقِس مدى تكرار ذلك.',
-          '**العتاد وأنظمة التشغيل.** لا تذكر الوثائق متطلبات RAM أو المعالج ولا أنظمة مضيفة؛ والمنصات الواردة في بطاقة الدليل مستنتجة من مسار الحاويات.',
+          '**مقاومة الحظر.** توقف الإعدادات الافتراضية المحرك مؤقتًا بعد الخطأ: ساعة بعد CAPTCHA، وثلاث دقائق بعد رفض الوصول أو كثرة الطلبات، وحتى 15 يومًا في بعض تحديات Cloudflare. لذلك قد تغيب محركات عن النتائج، ولم نقِس مدى تكرار ذلك.',
+          '**العتاد وأنظمة التشغيل.** لا يذكر التوثيق متطلبات للذاكرة أو المعالج؛ أما ذكر Windows وmacOS في بطاقة الدليل فمستنتج من مسار الحاوية.',
         ],
       },
       vsAlternatives: {
@@ -2255,7 +2370,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'التطبيق': '[Farfalle](/ar/power-local-llm/farfalle-review)',
             'المنصات': 'Windows وmacOS وLinux',
             'السعر / الرخصة': 'مجاني / Apache-2.0',
-            'الفرق الأبرز': 'تطبيق بحث بالذكاء الاصطناعي على غرار Perplexity يمكن لخطوة البحث فيه استخدام SearXNG أو Tavily أو Serper أو Bing، بحسب مراجعته',
+            'الفرق الأبرز': 'تطبيق بحث بالذكاء الاصطناعي على غرار Perplexity يمكن لخطوة البحث فيه استخدام SearXNG أو Tavily أو Serper أو Bing، بحسب مراجعته. لا تحديثات منذ 27 سبتمبر 2024.',
           },
           {
             'التطبيق': '[Local Deep Research](/ar/power-local-llm/local-deep-research-review)',
@@ -2267,7 +2382,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'التطبيق': '[Web Search MCP](/ar/power-local-llm/web-search-mcp-review)',
             'المنصات': 'Windows وmacOS وLinux',
             'السعر / الرخصة': 'مجاني / MIT',
-            'الفرق الأبرز': 'خادم MCP يمنح نماذج LLM المحلية بحثًا حيًا في الويب ومحتوى الصفحات داخل أدوات مثل LM Studio',
+            'الفرق الأبرز': 'خادم MCP يمنح نماذج LLM المحلية بحثًا حيًا في الويب ومحتوى الصفحات داخل أدوات مثل LM Studio. لا تحديثات منذ 8 أغسطس 2025.',
           },
         ],
         note: 'يمكن لـ Vane وFarfalle استخدام SearXNG كخطوة بحث بدل منافسته؛ تحقق من السعر والرخصة والمنصات الحالية لكل تطبيق في صفحته.',
@@ -2290,11 +2405,27 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'هل أحتاج إلى المحدِّد (limiter) في نسخة شخصية؟',
-            a: 'ليس بالضرورة: فهو معطّل افتراضيًا ويحتاج إلى قاعدة بيانات Valkey، وملف compose الموصى به يشغّلها أصلًا. وينشر ملف compose المنفذ على جميع الواجهات ما لم يُضبط `SEARXNG_HOST`؛ فتحقق من هذا الإعداد قبل إتاحة النسخة خارج جهازك.',
+            a: 'ليس بالضرورة: فهو معطّل افتراضيًا ويحتاج إلى قاعدة بيانات Valkey يشغّلها ملف compose الموصى به. وعند تفعيله [يسمح كود SearXNG بأربعة طلبات غير HTML لكل شبكة عميل في الساعة](https://github.com/searxng/searxng/blob/master/searx/botdetection/ip_limit.py)، وهذا يحظر الواجهة التي تطلب JSON. وينشر ملف compose المنفذ على جميع الواجهات ما لم يُضبط `SEARXNG_HOST`، فتحقق من ذلك قبل إتاحة النسخة خارج جهازك.',
           },
           {
             q: 'هل يعمل عبر Tor أو دون JavaScript؟',
             a: 'تقول الوثائق إنه يمكن استخدامه عبر Tor وإن JavaScript وملفات تعريف الارتباط اختيارية؛ ولم تختبر PromptQuorum أيًّا منهما.',
+          },
+          {
+            q: 'لماذا يتلقى Open WebUI الخطأ 403 أو 429 من SearXNG؟',
+            a: 'يعني الخطأ 403 في الغالب أن `json` غير موجود في `search.formats` داخل `settings.yml`؛ أضفه وأعد تشغيل الحاوية. أما 429 فيشير إلى limiter: عند تفعيله تُقيَّد الطلبات غير HTML بأربعة طلبات لكل شبكة عميل في الساعة، فتُرفض استدعاءات JSON حتى مع تفعيل الصيغة.',
+          },
+          {
+            q: 'هل ترى محركات البحث عنوان IP الخاص بي؟',
+            a: 'ترى عنوان IP الخاص بنسخة SearXNG. على حاسوب منزلي يكون عادةً عنوان اتصالك أنت ما لم تُعدّ وكيلًا أو Tor. ويذكر [توثيق المشروع](https://docs.searxng.org/own-instance.html) أنه لا تُرسل ملفات تعريف الارتباط إلى المحركات الخارجية ويُنشأ ملف متصفح عشوائي لكل طلب.',
+          },
+          {
+            q: 'هل يعمل SearXNG على Windows؟',
+            a: 'لا يوجد مثبّت لنظام Windows. يتطلب مسار الحاوية Docker أو Podman، وكلاهما يمكن تثبيته على Windows؛ أما سكربت التثبيت الخاص بالمشروع فمخصص لتوزيعات Linux مثل Debian وUbuntu وArch وFedora. لم تختبر PromptQuorum‏ SearXNG على Windows.',
+          },
+          {
+            q: 'كيف يُنطق اسم SearXNG؟',
+            a: 'لا يذكر التوثيق وملف README اللذان اطلعنا عليهما نطقًا رسميًا. والاسم امتداد لـ searx، المشروع الذي تفرّع منه SearXNG في منتصف 2021.',
           },
         ],
       },
@@ -2307,13 +2438,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: 'المصادر',
         items: [
-          '[وثائق SearXNG](https://docs.searxng.org) — وصف المشروع والخدمات والنسخ المدعومة، روجعت في 24 أكتوبر 2026.',
-          '[حول SearXNG](https://docs.searxng.org/user/about.html) — تصريحات الخصوصية، روجعت في 24 أكتوبر 2026.',
-          '[دليل التثبيت بالحاويات](https://docs.searxng.org/admin/installation-docker.html) — أسماء الصور والإعداد بـ compose والتحديث، روجع في 24 أكتوبر 2026.',
-          '[وثائق واجهة البحث](https://docs.searxng.org/dev/search_api.html) — معامل format والخطأ 403 للصيغ غير المفعّلة، روجعت في 24 أكتوبر 2026.',
-          '[SearXNG على GitHub](https://github.com/searxng/searxng) — الرخصة والإعدادات الافتراضية وملف compose، وآخر دفع في 24 أكتوبر 2026.',
-          '[searxng/searxng على Docker Hub](https://hub.docker.com/r/searxng/searxng/tags) — وسوم الحاويات المؤرخة، وأحدثها 2026.10.24-ef0ec03da.',
-          '[دليل Open WebUI لـ SearXNG](https://docs.openwebui.com/features/chat-conversations/web-search/providers/searxng) — اشتراط json وعنوان الاستعلام، روجع في 24 أكتوبر 2026.',
+          '[توثيق SearXNG](https://docs.searxng.org) — وصف المشروع والخدمات المدعومة والنسخ.',
+          '[About SearXNG](https://docs.searxng.org/user/about.html) — ما يُذكر عن الخصوصية.',
+          '[Why use a private instance?](https://docs.searxng.org/own-instance.html) — ما يُزال من الطلبات، وعنوان IP، والثقة في النسخ العامة.',
+          '[دليل التثبيت بالحاوية](https://docs.searxng.org/admin/installation-docker.html) — أسماء الصور وإعداد Compose والتحديث.',
+          '[توثيق واجهة البحث البرمجية](https://docs.searxng.org/dev/search_api.html) — المعامل format وخطأ 403 للصيغ غير المفعّلة.',
+          '[SearXNG على GitHub](https://github.com/searxng/searxng) — الرخصة والإعدادات الافتراضية وسكربت التثبيت وملف compose.',
+          '[الكود المصدري لـ limiter](https://github.com/searxng/searxng/blob/master/searx/botdetection/ip_limit.py) — حدود الطلبات في الحماية من الروبوتات.',
+          '[searxng/searxng على Docker Hub](https://hub.docker.com/r/searxng/searxng/tags) — وسوم مؤرخة، والبنية المراجَعة 2026.12.12-24d2ed53d.',
+          '[دليل البحث في الويب من Open WebUI](https://docs.openwebui.com/features/web-search/) — محرك searxng وعنوان الاستعلام ومفتاح كل محادثة.',
         ],
       },
       relatedReading: {
@@ -2333,13 +2466,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-24',
-    dateModified: '2026-10-24',
+    dateModified: '2026-12-13',
     next_refresh_due: '2027-04-24',
     theme: 'RAG & Document Chat',
     heroImage: '/images/searxng-review-hero-zh.webp',
     title: 'SearXNG 评测：面向本地大模型的自托管搜索后端',
     seoTitle: 'SearXNG 评测：面向本地大模型的自托管搜索后端服务',
-    intro: 'SearXNG 是一款免费开源、由你自己运行的元搜索引擎，Open WebUI 等本地 LLM 前端可以把它当作网页搜索后端来调用。本文只在这一角色下评测它：它不是 AI 应用，也不包含任何语言模型。内容依据项目文档、GitHub 仓库和 Docker Hub 标签列表，核查日期为 2026 年 10 月 24 日；PromptQuorum 没有亲自实测。',
+    intro: 'SearXNG 是一款需要自行部署的免费开源元搜索引擎，Open WebUI 等本地 LLM 前端可以把它用作网页搜索后端。本评测只讨论它在这一角色中的表现：它不是 AI 应用，也不包含任何语言模型。内容依据项目文档、GitHub 仓库和 Docker Hub 标签列表整理，PromptQuorum 未进行实际上手测试。',
     metaDescription: 'SearXNG 评测：Open WebUI 等本地 LLM 前端用于网页搜索的自托管、注重隐私的元搜索引擎。AGPL-3.0 许可，Docker 部署；未经实测。',
     twitterDescription: 'SearXNG 评测：许多本地 LLM 网页搜索方案背后的自托管搜索后端，以及文档对隐私、部署和 JSON 开关的确认内容。',
     audience: '希望通过自己托管的服务在 Open WebUI 或类似前端中使用网页搜索的本地 LLM 用户，需要了解 SearXNG 保证什么、不保证什么。',
@@ -2358,7 +2491,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     current_hardware_mentioned: [],
-    leadAnswerBlock: '**SearXNG（构建版本 2026.10.24-ef0ec03da，2026 年 10 月 24 日更新）是一款自托管的元搜索引擎，本地 LLM 前端可以向它查询最新的网页结果。** 它以 AGPL-3.0 许可免费提供，自身不含任何 AI 模型，以容器方式运行。本文所有陈述均来自项目文档、代码仓库和 Docker Hub 标签。',
+    leadAnswerBlock: '**SearXNG（构建版本 2026.12.12-24d2ed53d，发布于 2026年12月12日）是一款自托管元搜索引擎，本地 LLM 前端可以向它查询最新的网页结果。** 它以 AGPL-3.0 许可证免费提供，本身不含 AI 模型，以容器方式运行。本页所有表述均来自项目文档、代码仓库、Docker Hub 标签和 Open WebUI 文档。',
     quickAnswerTop: {
       zh: {
         question: 'SearXNG 能让本地 LLM 的网页搜索变得私密吗？',
@@ -2369,7 +2502,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'JSON 格式默认关闭，必须手动启用。',
           '它以 Docker 或 Podman 容器方式运行，没有桌面安装程序。',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -2438,7 +2571,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          '维护情况：滚动发布，提交和容器构建最新到 2026 年 10 月 24 日；仓库没有 GitHub Releases，因此不适用“项目停滞”警告。',
+          '维护情况：滚动发布，仓库最近一次推送和容器标签均为 2026年12月12日；仓库没有 GitHub Releases，不适用项目停滞警告。',
           '许可与费用：AGPL-3.0，免费。',
           '角色：不是 AI 应用。它只提供搜索结果，模型和聊天界面来自其他软件。',
           '部署：需要 Docker 或 Podman，并要编辑 YAML 设置文件，因此需要终端。',
@@ -2447,7 +2580,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'note',
-            text: '本文依据文档、仓库和容器标签，核查日期为 2026 年 10 月 24 日。PromptQuorum 没有安装 SearXNG，也没有测量结果质量，因此隐私方面的说法均为项目自述。',
+            text: '本评测依据文档、仓库和容器标签撰写。PromptQuorum 没有安装 SearXNG，也没有测量结果质量，因此有关隐私的表述均为项目自身的说法。',
           },
         ],
       },
@@ -2495,7 +2628,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '获取方式': '[searx.space](https://searx.space) 列有公开实例；许多实例关闭了 JSON 格式',
           },
         ],
-        note: '核查的版本：2026.10.24-ef0ec03da，为 2026 年 10 月 24 日 Docker Hub 上最新的标签。SearXNG 是滚动发布，版本号基于 git 提交，仓库没有 GitHub Releases。文档未列出硬件要求，也未列出宿主操作系统。',
+        note: '评测版本：2026.12.12-24d2ed53d，即 2026年12月12日发布的一个 Docker Hub 标签。SearXNG 为滚动发布，版本号基于 git 提交，仓库没有 GitHub Releases。文档未说明硬件要求。容器方式需要 Docker 或 Podman；项目的安装脚本面向 Debian、Ubuntu、Arch 和 Fedora。',
       },
       gettingStarted: {
         id: 'getting-started',
@@ -2510,7 +2643,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: '启用 JSON 格式',
-            whyItMatters: '`settings.yml` 中默认的 `search.formats` 列表只有 `html`；添加 `json` 后重启。请求未启用的格式会返回 403 Forbidden。',
+            whyItMatters: '`settings.yml`（使用 Compose 时为 `core-config/settings.yml`）中的 `search.formats` 默认只包含 `html`；添加 `json` 并重启。请求未启用的格式会返回 403 Forbidden。',
           },
           {
             title: '测试 API',
@@ -2518,7 +2651,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: '连接前端',
-            whyItMatters: '在 Open WebUI 中，把网页搜索引擎设为 searxng，把查询 URL 设为你实例的 `/search` 地址。该指南是社区贡献，Open WebUI 团队并未提供官方支持，并提醒网页搜索需要在每个聊天中单独开启。',
+            whyItMatters: '在 Open WebUI 的管理员区域打开 Settings > Web Search，启用 Web Search，选择 searxng，并填写实例的 `/search` 地址：同一 Docker 网络中为 `http://searxng:8080/search`，若 SearXNG 将端口发布到宿主机则为 `http://host.docker.internal:8080/search`（见 [Open WebUI 网页搜索指南](https://docs.openwebui.com/features/web-search/)）。然后在对话中开启 Web Search。',
           },
         ],
       },
@@ -2528,6 +2661,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**文档称，SearXNG 不存储用户信息，不生成用户画像，也不向任何第三方共享任何内容。** 这些是项目自己的说法；“About”页面没有说明实例运营者能看到什么，对在意这一点的人，它的回答是自己运行该软件。',
           '在自托管实例上，运营者就是你，所以悬而未决的是出站一侧：“About”页面称查询会与其他平台上的搜索混合，也就是说上游引擎仍会收到。默认设置文件还把 DuckDuckGo 设为自动补全后端；把该项留空即可关闭。',
+          '**哪些信息会离开你的电脑：** 根据[项目关于私有实例的页面](https://docs.searxng.org/own-instance.html)，SearXNG 会从请求中移除个人数据，不向外部搜索引擎发送 Cookie，并为每个请求生成随机的浏览器特征；但除非配置代理或 Tor，搜索引擎仍能看到实例的 IP 地址。该页面还指出，公共实例的用户无法知道请求是否被记录或转交他人，因此必须信任其管理员。',
         ],
         callouts: [
           {
@@ -2551,8 +2685,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**实际隐私表现。** “不跟踪、不共享”的说法未经审计，哪些上游引擎能看到你的查询取决于你保持启用的引擎。',
           '**对 LLM 的结果质量。** PromptQuorum 没有把 SearXNG 的结果与其他搜索服务比较，也没有测量模型使用它们后是否回答得更好。',
-          '**抗封锁能力。** 默认设置会在出现验证码或拒绝访问后暂停某个引擎一段时间（验证码为 24 小时），因此引擎可能从结果中消失；发生频率未测量。',
-          '**硬件与操作系统。** 文档没有给出内存或 CPU 要求，也未列出宿主操作系统；目录条目中的平台是根据容器方式推断的。',
+          '**抗封锁能力。** 默认设置会在出错后暂停相应引擎：出现 CAPTCHA 后暂停 1 小时，访问被拒或请求过多后暂停 3 分钟，部分 Cloudflare 验证最长暂停 15 天。因此结果中可能缺少某些引擎；本文未测量其发生频率。',
+          '**硬件与操作系统。** 文档没有给出内存或 CPU 要求；目录条目中的 Windows 和 macOS 是根据容器部署方式推断的。',
         ],
       },
       vsAlternatives: {
@@ -2576,7 +2710,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '应用': '[Farfalle](/zh/power-local-llm/farfalle-review)',
             '平台': 'Windows、macOS、Linux',
             '价格 / 许可证': '免费 / Apache-2.0',
-            '主要区别': '类 Perplexity 的 AI 搜索应用，据其评测，搜索步骤可使用 SearXNG、Tavily、Serper 或 Bing',
+            '主要区别': '类 Perplexity 的 AI 搜索应用，据其评测，搜索步骤可使用 SearXNG、Tavily、Serper 或 Bing。自 2024年9月27日起没有任何更新。',
           },
           {
             '应用': '[Local Deep Research](/zh/power-local-llm/local-deep-research-review)',
@@ -2588,7 +2722,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '应用': '[Web Search MCP](/zh/power-local-llm/web-search-mcp-review)',
             '平台': 'Windows、macOS、Linux',
             '价格 / 许可证': '免费 / MIT',
-            '主要区别': '在 LM Studio 等工具中为本地 LLM 提供实时网页搜索和页面内容的 MCP 服务器',
+            '主要区别': '在 LM Studio 等工具中为本地 LLM 提供实时网页搜索和页面内容的 MCP 服务器。自 2025年8月8日起没有任何更新。',
           },
         ],
         note: 'Vane 和 Farfalle 可以把 SearXNG 用作搜索步骤，而不是与之竞争；请在各应用自己的条目中确认当前价格、许可证和平台。',
@@ -2611,11 +2745,27 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '个人实例需要启用限流器吗？',
-            a: '不一定：它默认关闭，并需要 Valkey 数据库，而推荐的 compose 文件已经会启动它。除非设置了 `SEARXNG_HOST`，否则 compose 文件会在所有网络接口上发布端口；把实例暴露到本机之外前，请先检查这一设置。',
+            a: '不一定：它默认关闭，并需要 Valkey 数据库，推荐的 compose 文件已经会启动它。开启限流器后，SearXNG 的代码[对每个客户端网络每小时只允许 4 个非 HTML 请求](https://github.com/searxng/searxng/blob/master/searx/botdetection/ip_limit.py)，请求 JSON 的前端会因此被拦截。若未设置 `SEARXNG_HOST`，compose 文件会在所有网络接口上发布端口，对外开放实例前请先检查。',
           },
           {
             q: '能通过 Tor 使用，或在没有 JavaScript 时使用吗？',
             a: '文档称它可通过 Tor 使用，JavaScript 和 Cookie 都是可选的；PromptQuorum 两者都未测试。',
+          },
+          {
+            q: '为什么 Open WebUI 调用 SearXNG 时出现 403 或 429 错误？',
+            a: '403 通常表示 `settings.yml` 的 `search.formats` 中缺少 `json`；添加后重启容器即可。429 则指向限流器：开启后，非 HTML 请求按每个客户端网络每小时 4 次限制，即使启用了 JSON 格式也会被拒绝。',
+          },
+          {
+            q: '搜索引擎能看到我的 IP 地址吗？',
+            a: '它们看到的是 SearXNG 实例的 IP 地址。在家用电脑上，除非配置代理或 Tor，这通常就是你自己宽带的地址。[项目文档](https://docs.searxng.org/own-instance.html)称不会向外部搜索引擎发送 Cookie，并为每个请求生成随机的浏览器特征。',
+          },
+          {
+            q: 'SearXNG 能在 Windows 上运行吗？',
+            a: '没有 Windows 安装程序。容器方式需要 Docker 或 Podman，两者都可以安装在 Windows 上；项目的安装脚本则面向 Debian、Ubuntu、Arch、Fedora 等 Linux 发行版。PromptQuorum 未在 Windows 上测试过 SearXNG。',
+          },
+          {
+            q: 'SearXNG 这个名字怎么读？',
+            a: '我们查阅的文档和 README 没有给出官方读法。名称沿用自 searx，SearXNG 于 2021 年年中从该项目分叉而来。',
           },
         ],
       },
@@ -2628,13 +2778,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: '来源',
         items: [
-          '[SearXNG 文档](https://docs.searxng.org) — 项目介绍、支持的服务与实例，2026 年 10 月 24 日核查。',
-          '[关于 SearXNG](https://docs.searxng.org/user/about.html) — 隐私相关说明，2026 年 10 月 24 日核查。',
-          '[容器安装指南](https://docs.searxng.org/admin/installation-docker.html) — 镜像名称、compose 部署与更新，2026 年 10 月 24 日核查。',
-          '[搜索 API 文档](https://docs.searxng.org/dev/search_api.html) — format 参数以及未启用格式返回的 403，2026 年 10 月 24 日核查。',
-          '[GitHub 上的 SearXNG](https://github.com/searxng/searxng) — 许可证、默认设置和 compose 文件，最近一次推送为 2026 年 10 月 24 日。',
-          '[Docker Hub 上的 searxng/searxng](https://hub.docker.com/r/searxng/searxng/tags) — 带日期的容器标签，最新为 2026.10.24-ef0ec03da。',
-          '[Open WebUI 的 SearXNG 指南](https://docs.openwebui.com/features/chat-conversations/web-search/providers/searxng) — json 要求与查询 URL，2026 年 10 月 24 日核查。',
+          '[SearXNG 文档](https://docs.searxng.org) — 项目介绍、支持的服务与实例。',
+          '[About SearXNG](https://docs.searxng.org/user/about.html) — 隐私相关表述。',
+          '[Why use a private instance?](https://docs.searxng.org/own-instance.html) — 请求中移除的内容、IP 地址以及公共实例的信任问题。',
+          '[容器安装指南](https://docs.searxng.org/admin/installation-docker.html) — 镜像名称、Compose 部署与更新。',
+          '[搜索 API 文档](https://docs.searxng.org/dev/search_api.html) — format 参数及未启用格式返回的 403。',
+          '[GitHub 上的 SearXNG](https://github.com/searxng/searxng) — 许可证、默认设置、安装脚本和 compose 文件。',
+          '[限流器源代码](https://github.com/searxng/searxng/blob/master/searx/botdetection/ip_limit.py) — 机器人防护的请求上限。',
+          '[Docker Hub 上的 searxng/searxng](https://hub.docker.com/r/searxng/searxng/tags) — 带日期的标签，评测版本 2026.12.12-24d2ed53d。',
+          '[Open WebUI 网页搜索指南](https://docs.openwebui.com/features/web-search/) — searxng 引擎、查询 URL 和对话开关。',
         ],
       },
       relatedReading: {
@@ -2654,13 +2806,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-24',
-    dateModified: '2026-10-24',
+    dateModified: '2026-12-13',
     next_refresh_due: '2027-04-24',
     theme: 'RAG & Document Chat',
     heroImage: '/images/searxng-review-hero-ko.webp',
     title: 'SearXNG 리뷰: 로컬 LLM용 셀프호스팅 검색 백엔드',
     seoTitle: 'SearXNG 리뷰: 로컬 LLM용 셀프호스팅 검색 백엔드',
-    intro: 'SearXNG는 직접 운영하는 무료 오픈소스 메타 검색 엔진으로, Open WebUI 같은 로컬 LLM 프런트엔드가 웹 검색 백엔드로 호출할 수 있습니다. 이 리뷰는 그 역할만 다룹니다. AI 앱이 아니며 언어 모델도 포함하지 않습니다. 프로젝트 문서, GitHub 저장소, Docker Hub 태그 목록을 바탕으로 2026년 10월 24일에 확인했으며, PromptQuorum이 직접 실행해 보지는 않았습니다.',
+    intro: 'SearXNG는 직접 운영하는 무료 오픈소스 메타 검색 엔진이며, Open WebUI 같은 로컬 LLM 프런트엔드가 웹 검색 백엔드로 호출할 수 있습니다. 이 리뷰는 그 역할만 다룹니다. AI 앱이 아니며 언어 모델도 포함하지 않습니다. 프로젝트 문서, GitHub 저장소, Docker Hub 태그 목록을 바탕으로 작성했으며 PromptQuorum은 직접 실행해 보지 않았습니다.',
     metaDescription: 'SearXNG 리뷰: Open WebUI 같은 로컬 LLM 프런트엔드가 웹 검색에 쓰는 프라이버시 중심 셀프호스팅 메타 검색 엔진. AGPL-3.0, Docker 구성, 직접 테스트하지 않음.',
     twitterDescription: 'SearXNG 리뷰: 많은 로컬 LLM 웹 검색 구성의 바탕이 되는 셀프호스팅 검색 백엔드와, 프라이버시·설치·JSON 설정에 대해 문서가 확인해 주는 내용.',
     audience: '직접 호스팅하는 서비스를 통해 Open WebUI 등에서 웹 검색을 쓰고 싶으며, SearXNG가 무엇을 보장하고 보장하지 않는지 알아야 하는 로컬 LLM 사용자.',
@@ -2679,7 +2831,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     current_hardware_mentioned: [],
-    leadAnswerBlock: '**SearXNG(빌드 2026.10.24-ef0ec03da, 2026년 10월 24일 업데이트)는 로컬 LLM 프런트엔드가 최신 웹 결과를 조회할 수 있는 셀프호스팅 메타 검색 엔진입니다.** AGPL-3.0 라이선스로 무료이며, 자체 AI 모델은 없고 컨테이너로 실행됩니다. 여기 적힌 모든 내용은 프로젝트 문서, 저장소, Docker Hub 태그에서 나왔습니다.',
+    leadAnswerBlock: '**SearXNG(빌드 2026.12.12-24d2ed53d, 2026년 12월 12일 게시)는 로컬 LLM 프런트엔드가 최신 웹 검색 결과를 요청할 수 있는 셀프호스팅 메타 검색 엔진입니다.** AGPL-3.0 라이선스로 무료이며, 자체 AI 모델은 없고 컨테이너로 실행됩니다. 이 페이지의 모든 내용은 프로젝트 문서, 저장소, Docker Hub 태그, Open WebUI 문서에서 가져왔습니다.',
     quickAnswerTop: {
       ko: {
         question: 'SearXNG를 쓰면 로컬 LLM의 웹 검색이 비공개가 됩니까?',
@@ -2690,7 +2842,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'JSON 형식은 기본적으로 꺼져 있어 직접 켜야 합니다.',
           'Docker 또는 Podman 컨테이너로 실행되며 데스크톱 설치 프로그램은 없습니다.',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -2759,7 +2911,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          '유지 관리: 롤링 릴리스이며 커밋과 컨테이너 빌드가 2026년 10월 24일까지 이어집니다. 저장소에는 GitHub 릴리스가 없어 방치 프로젝트 경고는 해당되지 않습니다.',
+          '유지 관리: 롤링 릴리스이며 저장소의 최근 push와 컨테이너 태그가 2026년 12월 12일자입니다. GitHub 릴리스는 없으며, 방치된 프로젝트 경고 대상이 아닙니다.',
           '라이선스와 비용: AGPL-3.0, 무료.',
           '역할: AI 앱이 아닙니다. 검색 결과를 제공할 뿐이며 모델과 채팅 화면은 다른 소프트웨어가 맡습니다.',
           '설치: Docker 또는 Podman과 YAML 설정 파일 편집이 필요해 터미널을 사용합니다.',
@@ -2768,7 +2920,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'note',
-            text: '이 리뷰는 문서, 저장소, 컨테이너 태그를 바탕으로 2026년 10월 24일에 확인했습니다. PromptQuorum은 SearXNG를 설치하지 않았고 결과 품질도 측정하지 않았으므로, 개인정보 관련 내용은 프로젝트 자체의 설명입니다.',
+            text: '이 리뷰는 문서, 저장소, 컨테이너 태그를 바탕으로 합니다. PromptQuorum은 SearXNG를 설치하거나 결과 품질을 측정하지 않았으므로, 개인정보 보호에 관한 설명은 프로젝트 자체의 주장입니다.',
           },
         ],
       },
@@ -2816,7 +2968,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '입수 방법': '[searx.space](https://searx.space)에 목록이 있으며, 상당수는 JSON 형식을 꺼 두었습니다',
           },
         ],
-        note: '확인한 버전: 2026.10.24-ef0ec03da로, 2026년 10월 24일 기준 Docker Hub의 최신 태그입니다. SearXNG는 롤링 릴리스로 버전 번호가 git 커밋을 기준으로 하며, 저장소에는 GitHub 릴리스가 없습니다. 문서에는 하드웨어 요구 사항도 호스트 운영체제도 나와 있지 않습니다.',
+        note: '검토 버전: 2026.12.12-24d2ed53d(2026년 12월 12일에 게시된 Docker Hub 태그). SearXNG는 롤링 릴리스이고 버전 번호는 git 커밋을 기준으로 하며, 저장소에 GitHub 릴리스가 없습니다. 문서에는 하드웨어 요구 사항이 없습니다. 컨테이너 방식에는 Docker 또는 Podman이 필요하며, 프로젝트의 설치 스크립트는 Debian, Ubuntu, Arch, Fedora를 대상으로 합니다.',
       },
       gettingStarted: {
         id: 'getting-started',
@@ -2831,7 +2983,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: 'JSON 형식 켜기',
-            whyItMatters: '`settings.yml`의 기본 `search.formats` 목록에는 `html`만 있습니다. `json`을 추가하고 재시작하세요. 켜지지 않은 형식을 요청하면 403 Forbidden이 반환됩니다.',
+            whyItMatters: '`settings.yml`(Compose 구성에서는 `core-config/settings.yml`)의 `search.formats` 기본값에는 `html`만 있습니다. `json`을 추가하고 다시 시작하십시오. 활성화하지 않은 형식을 요청하면 403 Forbidden이 반환됩니다.',
           },
           {
             title: 'API 테스트',
@@ -2839,7 +2991,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: '프런트엔드 연결',
-            whyItMatters: 'Open WebUI에서 웹 검색 엔진을 searxng로, 쿼리 URL을 내 인스턴스의 `/search` 주소로 설정합니다. 이 가이드는 커뮤니티 기여물로 Open WebUI 팀이 공식 지원하지 않으며, 웹 검색은 채팅마다 켜야 한다고 안내합니다.',
+            whyItMatters: 'Open WebUI의 관리자 영역에서 Settings > Web Search를 열고 Web Search를 켠 뒤 searxng를 선택하고 인스턴스의 `/search` 주소를 입력합니다. 공유 Docker 네트워크에서는 `http://searxng:8080/search`, SearXNG가 호스트에 포트를 게시한 경우에는 `http://host.docker.internal:8080/search`입니다([Open WebUI 웹 검색 가이드](https://docs.openwebui.com/features/web-search/)). 그런 다음 채팅에서 Web Search를 켭니다.',
           },
         ],
       },
@@ -2849,6 +3001,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**문서에 따르면 SearXNG는 사용자 정보를 저장하지 않고, 프로필을 만들지 않으며, 제3자와 아무것도 공유하지 않습니다.** 이는 프로젝트 자체의 설명입니다. "About" 페이지는 인스턴스 운영자가 무엇을 볼 수 있는지 설명하지 않으며, 신경 쓰이는 사람에게는 직접 운영하라고 답합니다.',
           '셀프호스팅 인스턴스에서는 운영자가 본인이므로 남는 문제는 외부로 나가는 쪽입니다. "About" 페이지는 쿼리가 다른 플랫폼의 검색과 섞인다고 하므로 상위 엔진은 여전히 쿼리를 받습니다. 기본 설정 파일은 자동 완성 백엔드로 DuckDuckGo를 지정하고 있으며, 이 설정을 비워 두면 꺼집니다.',
+          '**내 컴퓨터에서 나가는 정보:** [프라이빗 인스턴스에 관한 프로젝트 페이지](https://docs.searxng.org/own-instance.html)에 따르면 SearXNG는 요청에서 개인 데이터를 제거하고, 외부 검색 엔진에 쿠키를 보내지 않으며, 요청마다 무작위 브라우저 프로필을 생성합니다. 다만 프록시나 Tor를 설정하지 않으면 검색 엔진에는 인스턴스의 IP 주소가 보입니다. 같은 페이지는 공개 인스턴스 사용자는 요청이 기록되거나 전달되는지 알 수 없으므로 관리자를 신뢰해야 한다고 설명합니다.',
         ],
         callouts: [
           {
@@ -2872,8 +3025,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**실제 개인정보 보호 수준.** 추적·공유 없음이라는 설명은 감사되지 않았으며, 어떤 상위 엔진이 쿼리를 보는지는 켜 둔 엔진에 달려 있습니다.',
           '**LLM용 결과 품질.** PromptQuorum은 SearXNG 결과를 다른 검색 제공자와 비교하지 않았고, 모델이 더 잘 답하는지도 측정하지 않았습니다.',
-          '**차단에 대한 내성.** 기본 설정은 CAPTCHA나 접근 거부 후 엔진을 일정 시간 중지합니다(CAPTCHA는 24시간). 그래서 엔진이 결과에서 빠질 수 있으나 빈도는 측정하지 않았습니다.',
-          '**하드웨어와 운영체제.** 문서에는 RAM·CPU 요구 사항도 호스트 운영체제도 없으며, 디렉터리 항목의 플랫폼은 컨테이너 방식에서 추정한 것입니다.',
+          '**차단에 대한 내성.** 기본 설정은 오류가 난 검색 엔진을 일시 중지합니다. CAPTCHA 후에는 1시간, 접근 거부나 요청 과다 후에는 3분, 일부 Cloudflare 검증에서는 최대 15일입니다. 따라서 결과에서 일부 엔진이 빠질 수 있으며, 발생 빈도는 측정하지 않았습니다.',
+          '**하드웨어와 운영체제.** 문서에는 RAM이나 CPU 요구 사항이 없습니다. 디렉터리 항목의 Windows와 macOS는 컨테이너 방식에서 추정한 것입니다.',
         ],
       },
       vsAlternatives: {
@@ -2897,7 +3050,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '앱': '[Farfalle](/ko/power-local-llm/farfalle-review)',
             '플랫폼': 'Windows, macOS, Linux',
             '가격 / 라이선스': '무료 / Apache-2.0',
-            '핵심 차이점': '리뷰에 따르면 검색 단계에 SearXNG, Tavily, Serper, Bing을 쓸 수 있는 Perplexity 스타일 AI 검색 앱',
+            '핵심 차이점': '리뷰에 따르면 검색 단계에 SearXNG, Tavily, Serper, Bing을 쓸 수 있는 Perplexity 스타일 AI 검색 앱. 2024년 9월 27일 이후 업데이트가 없습니다.',
           },
           {
             '앱': '[Local Deep Research](/ko/power-local-llm/local-deep-research-review)',
@@ -2909,7 +3062,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '앱': '[Web Search MCP](/ko/power-local-llm/web-search-mcp-review)',
             '플랫폼': 'Windows, macOS, Linux',
             '가격 / 라이선스': '무료 / MIT',
-            '핵심 차이점': 'LM Studio 같은 도구에서 로컬 LLM에 실시간 웹 검색과 페이지 내용을 제공하는 MCP 서버',
+            '핵심 차이점': 'LM Studio 같은 도구에서 로컬 LLM에 실시간 웹 검색과 페이지 내용을 제공하는 MCP 서버. 2025년 8월 8일 이후 업데이트가 없습니다.',
           },
         ],
         note: 'Vane과 Farfalle은 SearXNG와 경쟁하기보다 검색 단계로 쓸 수 있습니다. 각 앱의 최신 가격·라이선스·플랫폼은 해당 앱의 항목에서 확인하세요.',
@@ -2932,11 +3085,27 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '개인용 인스턴스에도 리미터가 필요합니까?',
-            a: '꼭 그렇지는 않습니다. 기본적으로 꺼져 있고 Valkey 데이터베이스가 필요한데, 권장 compose 파일이 이미 이를 띄웁니다. compose 파일은 `SEARXNG_HOST`를 설정하지 않으면 모든 인터페이스에 포트를 공개하므로, 내 컴퓨터 밖으로 노출하기 전에 이 설정을 확인하세요.',
+            a: '반드시 필요하지는 않습니다. 기본값은 꺼짐이며 Valkey 데이터베이스가 필요한데, 권장 compose 파일이 이미 이를 실행합니다. 리미터를 켜면 SearXNG 코드가 [HTML이 아닌 요청을 클라이언트 네트워크당 시간당 4회만 허용](https://github.com/searxng/searxng/blob/master/searx/botdetection/ip_limit.py)하므로 JSON을 요청하는 프런트엔드가 차단됩니다. `SEARXNG_HOST`를 설정하지 않으면 compose 파일이 모든 인터페이스에 포트를 게시하므로, 인스턴스를 컴퓨터 밖에 노출하기 전에 확인하십시오.',
           },
           {
             q: 'Tor나 JavaScript 없이도 동작합니까?',
             a: '문서에 따르면 Tor로 사용할 수 있고 JavaScript와 쿠키는 선택 사항입니다. PromptQuorum은 둘 다 테스트하지 않았습니다.',
+          },
+          {
+            q: 'Open WebUI에서 SearXNG가 403 또는 429 오류를 내는 이유는 무엇입니까?',
+            a: '403은 대개 `settings.yml`의 `search.formats`에 `json`이 없다는 뜻입니다. 추가한 뒤 컨테이너를 다시 시작하십시오. 429는 리미터를 가리킵니다. 리미터가 켜져 있으면 HTML이 아닌 요청이 클라이언트 네트워크당 시간당 4회로 제한되어, 형식을 활성화해도 JSON 호출이 거부됩니다.',
+          },
+          {
+            q: '검색 엔진이 내 IP 주소를 볼 수 있습니까?',
+            a: '검색 엔진에는 SearXNG 인스턴스의 IP 주소가 보입니다. 가정용 컴퓨터에서는 프록시나 Tor를 설정하지 않으면 보통 본인 회선의 주소입니다. [프로젝트 문서](https://docs.searxng.org/own-instance.html)에 따르면 외부 검색 엔진에 쿠키를 보내지 않으며 요청마다 무작위 브라우저 프로필을 생성합니다.',
+          },
+          {
+            q: 'SearXNG는 Windows에서 실행됩니까?',
+            a: 'Windows 설치 프로그램은 없습니다. 컨테이너 방식에는 Docker 또는 Podman이 필요하며 둘 다 Windows에 설치할 수 있습니다. 프로젝트의 설치 스크립트는 Debian, Ubuntu, Arch, Fedora 같은 Linux 배포판용입니다. PromptQuorum은 Windows에서 SearXNG를 테스트하지 않았습니다.',
+          },
+          {
+            q: 'SearXNG는 어떻게 읽습니까?',
+            a: '확인한 문서와 README에는 공식 발음이 나와 있지 않습니다. 이름은 SearXNG가 2021년 중반에 포크한 원래 프로젝트 searx에서 이어진 것입니다.',
           },
         ],
       },
@@ -2949,13 +3118,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: '출처',
         items: [
-          '[SearXNG 문서](https://docs.searxng.org) — 프로젝트 설명, 지원 서비스와 인스턴스, 2026년 10월 24일 확인.',
-          '[SearXNG 소개](https://docs.searxng.org/user/about.html) — 개인정보 관련 설명, 2026년 10월 24일 확인.',
-          '[컨테이너 설치 가이드](https://docs.searxng.org/admin/installation-docker.html) — 이미지 이름, compose 구성, 업데이트 방법, 2026년 10월 24일 확인.',
-          '[검색 API 문서](https://docs.searxng.org/dev/search_api.html) — format 매개변수와 켜지지 않은 형식에 대한 403, 2026년 10월 24일 확인.',
-          '[GitHub의 SearXNG](https://github.com/searxng/searxng) — 라이선스, 기본 설정, compose 파일, 마지막 푸시는 2026년 10월 24일.',
-          '[Docker Hub의 searxng/searxng](https://hub.docker.com/r/searxng/searxng/tags) — 날짜가 붙은 컨테이너 태그, 최신은 2026.10.24-ef0ec03da.',
-          '[SearXNG용 Open WebUI 가이드](https://docs.openwebui.com/features/chat-conversations/web-search/providers/searxng) — json 요구 사항과 쿼리 URL, 2026년 10월 24일 확인.',
+          '[SearXNG 문서](https://docs.searxng.org) — 프로젝트 설명, 지원 서비스와 인스턴스.',
+          '[About SearXNG](https://docs.searxng.org/user/about.html) — 개인정보 보호에 관한 설명.',
+          '[Why use a private instance?](https://docs.searxng.org/own-instance.html) — 요청에서 제거되는 정보, IP 주소, 공개 인스턴스의 신뢰 문제.',
+          '[컨테이너 설치 가이드](https://docs.searxng.org/admin/installation-docker.html) — 이미지 이름, Compose 구성과 업데이트.',
+          '[검색 API 문서](https://docs.searxng.org/dev/search_api.html) — format 매개변수와 활성화하지 않은 형식의 403.',
+          '[GitHub의 SearXNG](https://github.com/searxng/searxng) — 라이선스, 기본 설정, 설치 스크립트, compose 파일.',
+          '[리미터 소스 코드](https://github.com/searxng/searxng/blob/master/searx/botdetection/ip_limit.py) — 봇 방어의 요청 한도.',
+          '[Docker Hub의 searxng/searxng](https://hub.docker.com/r/searxng/searxng/tags) — 날짜가 붙은 태그, 검토 빌드 2026.12.12-24d2ed53d.',
+          '[Open WebUI 웹 검색 가이드](https://docs.openwebui.com/features/web-search/) — searxng 엔진, 쿼리 URL, 채팅별 스위치.',
         ],
       },
       relatedReading: {
