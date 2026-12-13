@@ -1,0 +1,281 @@
+
+## 2026-12-13 (vs origin/main)
+- A local smart home beats the cloud on reliability, privacy, cost, and longevity: it keeps working when the internet or a vendor cloud goes down, keeps your data at home, needs no subscriptions, and cannot be bricked by a cloud shutdown. This guide makes the case honestly, including the one real trad
+- **A local smart home beats the cloud because it keeps working when the internet or a vendor cloud is down, keeps your data at home, needs no subscriptions, and cannot be bricked by a cloud shutdown.** The only real trade-off is more upfront setup effort.
+- A local smart home works offline, keeps your data at home, needs no subscriptions, and cannot be bricked by a cloud shutdown — at the cost of more setup effort.
+- What Keeps Running During an Internet Outage
+- **In a local setup, on-network control and automations keep running without internet; anything that must reach your phone from outside stops.** A power cut is different: it stops both kinds unless the hub and network have battery backup.
+- Remote access, push alerts
+- This holds for the parts that run locally. A cloud voice assistant, a cloud camera, or a phone push service that you add still sends data to its provider.
+- Nuki\'s 2025 US launch required a paid Premium subscription for remote access over the lock\'s built-in Wi-Fi. In December 2025 Nuki [included it in the purchase price](https://nuki.io/en-us/news/product-insights/why-nuki-premium), as [Android Authority reported](https://www.androidauthority.com/nuk
+- Some local platforms sell an optional paid service for easier remote access. Core control on your own network does not require it.
+- Devices that need no vendor service keep working when that service ends.
+- A discontinued cloud service cannot switch off a function that never used it.
+- Belkin [ended Wemo cloud services and app support](https://www.belkin.com/support/wemo) for select products on January 31, 2026. Devices already set up in Apple Home before that date, and the Thread models, kept working locally.
+- After the Norwegian vendor Futurehome went bankrupt in 2025, the platform\'s new operator put hub functions behind an annual subscription. A remote firmware update [also shut off local app control and the local API](https://newsletter.openhomefoundation.org/you-dont-own-it-if-they-can-break-it/) for
+- So "local" protects you most when the hub keeps running without a vendor account and you decide when it updates.
+- A local automation reacts to a sensor without waiting for your internet connection or a vendor server.
+- Not every local link is equal: Home Assistant [distinguishes devices that push changes from devices that must be polled](https://www.home-assistant.io/blog/2016/02/12/classifying-the-internet-of-things/), and polling can notice a change later.
+- A device can sit on your Wi-Fi and still be cloud-run: if the routine lives in the vendor app, the command goes out to the vendor server and back.
+- Do local smart home automations run faster than cloud ones?
+- Usually, for commands that stay on your network: a local automation goes from sensor to hub to device inside your home, while a cloud automation goes out to a vendor server and back first. How much you notice depends on your internet connection, the device radio, and whether the device pushes change
+- It depends. A local setup avoids required monthly fees for control, but you buy the hub and any recording storage up front. It comes out cheaper when the hardware costs less than the subscriptions you would otherwise pay over the years you use it.
+- Is a local smart home hub better than a cloud-based system?
+- It is better if you want automations that survive internet outages, less data sent to vendors, and no dependence on a vendor service. A cloud system is better if you want the quickest setup and built-in remote access. Many homes mix both and keep lights, locks, and alarms local.
+- What is the difference between local and cloud processing in a smart home?
+- With local processing, a hub or device in your home receives the sensor reading or command, decides what to do, and acts on it over your own network. With cloud processing, that decision is made on a vendor server, so the data travels out and the instruction travels back.
+- What should a developer check before building for a local or cloud smart home platform?
+- Check whether control works without internet, whether updates are pushed or polled, whether it needs a vendor account or subscription, what the vendor may change by firmware or terms, and how long the API is supported. A local API can still be removed by an update, as the Futurehome case showed.
+- [Belkin: Wemo support ending](https://www.belkin.com/support/wemo)
+- [Nuki: why Nuki Premium](https://nuki.io/en-us/news/product-insights/why-nuki-premium)
+- [Android Authority: Nuki drops the Premium requirement](https://www.androidauthority.com/nuki-premium-3621793/)
+- [Open Home Foundation newsletter on Futurehome](https://newsletter.openhomefoundation.org/you-dont-own-it-if-they-can-break-it/)
+- [Home Assistant: classifying the Internet of Things](https://www.home-assistant.io/blog/2016/02/12/classifying-the-internet-of-things/)
+- [Matter Local Control Guide](/smart-home/matter-local-control-guide) — which devices can be controlled locally
+- يتفوق المنزل الذكي المحلي على السحابة في الموثوقية والخصوصية والتكلفة والمتانة: يستمر في العمل عند انقطاع الإنترنت أو تعطل سحابة المورد، ويبقي بياناتك في المنزل، ولا يحتاج إلى اشتراكات، ولا يمكن إتلافه بسبب إغلاق السحابة. يطرح هذا الدليل الحجة بصدق، بما في ذلك التنازل الوحيد الحقيقي — جهد الإعداد.
+- **يتفوق المنزل الذكي المحلي على السحابة لأنه يستمر في العمل عند انقطاع الإنترنت أو تعطل سحابة المورد، ويبقي بياناتك في المنزل، ولا يحتاج إلى اشتراكات، ولا يمكن إتلافه بسبب إغلاق السحابة.** التنازل الوحيد الحقيقي هو المزيد من جهد الإعداد في البداية.
+- المنزل الذكي المحلي يعمل دون اتصال، ويبقي بياناتك في المنزل، ولا يحتاج إلى اشتراكات، ولا يمكن إتلافه بإغلاق السحابة — بتكلفة المزيد من جهد الإعداد.
+- ما الذي يظل يعمل عند انقطاع الإنترنت
+- **في الإعداد المحلي يستمر التحكم داخل الشبكة والأتمتة دون إنترنت، ويتوقف كل ما يحتاج للوصول إلى هاتفك من الخارج.** أما انقطاع الكهرباء فمختلف: يوقف النوعين ما لم تكن للمركز والشبكة بطارية احتياطية.
+- التحكم بالتطبيق في المنزل
+- الوصول عن بُعد والتنبيهات
+- ينطبق ذلك على الأجزاء التي تعمل محليًا. أما المساعد الصوتي السحابي أو الكاميرا السحابية أو خدمة إشعارات الهاتف التي تضيفها فتظل ترسل البيانات إلى مزودها.
+- عند إطلاق Nuki في الولايات المتحدة عام 2025 كان الوصول عن بُعد عبر شبكة Wi-Fi المدمجة في القفل يتطلب اشتراك Premium مدفوعًا. وفي ديسمبر 2025 [ضمّت Nuki الميزة إلى سعر الشراء](https://nuki.io/en-us/news/product-insights/why-nuki-premium)، كما [ذكر موقع Android Authority](https://www.androidauthority.
+- تبيع بعض المنصات المحلية خدمة مدفوعة اختيارية لتسهيل الوصول عن بُعد. ولا يحتاج التحكم الأساسي داخل شبكتك إليها.
+- الأجهزة التي لا تحتاج إلى خدمة من المورد تستمر في العمل عند انتهاء تلك الخدمة.
+- لا يمكن لإيقاف خدمة سحابية أن يعطل وظيفة لم تستخدمها أصلًا.
+- أنهت Belkin [خدمات Wemo السحابية ودعم التطبيق](https://www.belkin.com/support/wemo) لمنتجات محددة في 31 يناير 2026. وظلت الأجهزة المهيأة في Apple Home قبل ذلك التاريخ، وطرازات Thread، تعمل محليًا.
+- بعد إفلاس الشركة النرويجية Futurehome عام 2025 وضع المشغّل الجديد للمنصة وظائف المركز خلف اشتراك سنوي. كما [عطّل تحديث للبرنامج الثابت عن بُعد التحكم المحلي بالتطبيق وواجهة API المحلية](https://newsletter.openhomefoundation.org/you-dont-own-it-if-they-can-break-it/) لمن لم يدفع.
+- لذلك يحميك «المحلي» أكثر عندما يعمل المركز دون حساب لدى المورد وتقرر أنت موعد التحديث.
+- تستجيب الأتمتة المحلية للمستشعر دون انتظار اتصالك بالإنترنت أو خادم المورد.
+- ليست كل الروابط المحلية متساوية: يميّز Home Assistant [بين الأجهزة التي ترسل التغييرات بنفسها والأجهزة التي يجب الاستعلام عنها](https://www.home-assistant.io/blog/2016/02/12/classifying-the-internet-of-things/)، وقد يكتشف الاستعلام الدوري التغيير متأخرًا.
+- قد يكون الجهاز على شبكة Wi-Fi لديك ومع ذلك يعمل عبر السحابة: إذا كان الروتين داخل تطبيق المورد، يذهب الأمر إلى خادمه ثم يعود.
+- هل تعمل أتمتة المنزل الذكي المحلية أسرع من السحابية؟
+- في الغالب بالنسبة للأوامر التي تبقى داخل شبكتك: تنتقل الأتمتة المحلية من المستشعر إلى المركز ثم الجهاز داخل المنزل، بينما تمر السحابية أولًا بخادم المورد. ويتوقف مدى ملاحظتك للفرق على اتصالك بالإنترنت، ونوع اتصال الجهاز اللاسلكي، وما إذا كان يرسل التغييرات أم يجب الاستعلام عنه. لم تقم PromptQuorum ب
+- يعتمد ذلك على حالتك. يتجنب الإعداد المحلي الرسوم الشهرية الإلزامية للتحكم، لكنك تشتري المركز ووحدات تخزين التسجيلات مقدمًا. ويكون أرخص عندما تقل تكلفة الأجهزة عن الاشتراكات التي كنت ستدفعها خلال سنوات الاستخدام.
+- هل مركز المنزل الذكي المحلي أفضل من النظام السحابي؟
+- هو أفضل إذا أردت أتمتة تصمد أمام انقطاع الإنترنت، وبيانات أقل تُرسل إلى الموردين، دون الاعتماد على خدمتهم. والسحابي أفضل لأسرع إعداد ووصول عن بُعد جاهز. وتجمع منازل كثيرة بينهما وتُبقي الإضاءة والأقفال والإنذار محلية.
+- ما الفرق بين المعالجة المحلية والسحابية في المنزل الذكي؟
+- في المعالجة المحلية يستقبل مركز أو جهاز في منزلك قراءة المستشعر أو الأمر، ويقرر وينفذ عبر شبكتك. وفي السحابية يُتخذ القرار على خادم المورد: تخرج البيانات وتعود التعليمات.
+- ما الذي ينبغي للمطوّر التحقق منه قبل البناء لمنصة محلية أو سحابية؟
+- تحقق من عمل التحكم دون إنترنت، وهل تُرسل التغييرات أم يُستعلم عنها، وهل يلزم حساب أو اشتراك، وما الذي يمكن للمورد تغييره عبر البرنامج الثابت أو الشروط، ومدة دعم واجهة API. وقد تُلغى واجهة API المحلية بتحديث، كما أظهرت حالة Futurehome.
+- [Belkin: انتهاء دعم Wemo](https://www.belkin.com/support/wemo)
+- [Nuki: لماذا Nuki Premium](https://nuki.io/en-us/news/product-insights/why-nuki-premium)
+- [Android Authority: Nuki تلغي اشتراط Premium](https://www.androidauthority.com/nuki-premium-3621793/)
+- [نشرة Open Home Foundation حول Futurehome](https://newsletter.openhomefoundation.org/you-dont-own-it-if-they-can-break-it/)
+- [Home Assistant: تصنيف إنترنت الأشياء](https://www.home-assistant.io/blog/2016/02/12/classifying-the-internet-of-things/)
+- [دليل التحكم المحلي عبر Matter](/ar/smart-home/matter-local-control-guide) — الأجهزة التي يمكن التحكم بها محليًا
+- Ein lokales Smart Home schlägt die Cloud bei Zuverlässigkeit, Datenschutz, Kosten und Langlebigkeit: Es funktioniert weiter, wenn Internet oder Hersteller-Cloud ausfallen, behält Ihre Daten zu Hause, braucht keine Abonnements und kann nicht durch eine Cloud-Abschaltung unbrauchbar werden. Dieser Lei
+- **Ein lokales Smart Home schlägt die Cloud, weil es weiterläuft, wenn Internet oder Hersteller-Cloud ausfallen, Ihre Daten zu Hause behält, keine Abonnements braucht und nicht durch eine Cloud-Abschaltung unbrauchbar werden kann.** Der einzige echte Kompromiss ist mehr Einrichtungsaufwand am Anfang.
+- Ein lokales Smart Home funktioniert offline, behält Ihre Daten zu Hause, braucht keine Abonnements und kann nicht durch eine Cloud-Abschaltung unbrauchbar werden – zum Preis von mehr Einrichtungsaufwand.
+- Was bei Internetausfall weiter funktioniert
+- **In einem lokalen Setup laufen Steuerung im Heimnetz und Automatisierungen ohne Internet weiter; was Ihr Handy von außen erreichen muss, fällt aus.** Ein Stromausfall ist etwas anderes: Er stoppt beide Varianten, wenn Hub und Netzwerk keinen Akkupuffer haben.
+- Laufen auf dem Hub weiter
+- Gehen mit lokaler Sprache
+- Fernzugriff, Push-Meldungen
+- Das gilt für die Teile, die lokal laufen. Ein Cloud-Sprachassistent, eine Cloud-Kamera oder ein Push-Dienst fürs Handy, den Sie ergänzen, sendet weiterhin Daten an seinen Anbieter.
+- Beim US-Start von Nuki 2025 war für den Fernzugriff über das eingebaute WLAN des Schlosses ein kostenpflichtiges Premium-Abo nötig. Im Dezember 2025 hat Nuki die Funktion [in den Kaufpreis aufgenommen](https://nuki.io/en-us/news/product-insights/why-nuki-premium), wie [Android Authority berichtete](
+- Manche lokalen Plattformen verkaufen einen optionalen Bezahldienst für einfacheren Fernzugriff. Die grundlegende Steuerung im eigenen Netzwerk braucht ihn nicht.
+- Geräte, die keinen Herstellerdienst brauchen, laufen weiter, wenn dieser Dienst endet.
+- Ein eingestellter Cloud-Dienst kann keine Funktion abschalten, die ihn nie genutzt hat.
+- Belkin hat die [Wemo-Cloud-Dienste und den App-Support](https://www.belkin.com/support/wemo) für ausgewählte Produkte am 31. Januar 2026 beendet. Geräte, die vorher in Apple Home eingerichtet wurden, und die Thread-Modelle funktionierten lokal weiter.
+- Nach der Insolvenz des norwegischen Anbieters Futurehome 2025 stellte der neue Betreiber der Plattform Hub-Funktionen hinter ein Jahresabo. Ein Firmware-Update aus der Ferne [schaltete für Nichtzahler auch die lokale App-Steuerung und die lokale API ab](https://newsletter.openhomefoundation.org/you-
+- „Lokal" schützt Sie also am besten, wenn der Hub ohne Herstellerkonto läuft und Sie selbst über Updates entscheiden.
+- Eine lokale Automatisierung reagiert auf einen Sensor, ohne auf Ihre Internetverbindung oder einen Hersteller-Server zu warten.
+- Nicht jede lokale Anbindung ist gleich: Home Assistant [unterscheidet Geräte, die Änderungen selbst melden, von Geräten, die abgefragt werden müssen](https://www.home-assistant.io/blog/2016/02/12/classifying-the-internet-of-things/). Beim Abfragen kann eine Änderung später auffallen.
+- Ein Gerät kann in Ihrem WLAN hängen und trotzdem cloudgesteuert sein: Liegt die Routine in der Hersteller-App, läuft der Befehl zum Server des Herstellers und zurück.
+- Laufen lokale Smart-Home-Automatisierungen schneller als Cloud-Automatisierungen?
+- Meist, bei Befehlen, die in Ihrem Netzwerk bleiben: Eine lokale Automatisierung läuft vom Sensor über den Hub zum Gerät im Haus, eine Cloud-Automatisierung geht erst zum Server des Herstellers und zurück. Wie deutlich Sie das merken, hängt von Internetanschluss, Funkstandard und davon ab, ob das Ger
+- Das hängt davon ab. Ein lokales Setup vermeidet verpflichtende Monatsgebühren für die Steuerung, dafür kaufen Sie Hub und Aufnahmespeicher vorab. Günstiger wird es, wenn die Hardware weniger kostet als die Abos, die Sie sonst über die Nutzungsjahre zahlen würden.
+- Ist ein lokaler Smart-Home-Hub besser als ein cloudbasiertes System?
+- Er ist besser, wenn Automatisierungen Internetausfälle überstehen sollen, weniger Daten an Hersteller gehen sollen und Sie von keinem Herstellerdienst abhängen wollen. Ein Cloud-System ist besser für die schnellste Einrichtung und eingebauten Fernzugriff. Viele Haushalte mischen beides und halten Li
+- Was ist der Unterschied zwischen lokaler und Cloud-Verarbeitung im Smart Home?
+- Bei lokaler Verarbeitung nimmt ein Hub oder Gerät in Ihrem Zuhause Sensorwert oder Befehl entgegen, entscheidet und handelt über Ihr eigenes Netzwerk. Bei Cloud-Verarbeitung fällt diese Entscheidung auf einem Hersteller-Server: Die Daten gehen hinaus, die Anweisung kommt zurück.
+- Was sollten Entwickler prüfen, bevor sie für eine lokale oder Cloud-Plattform bauen?
+- Prüfen Sie, ob die Steuerung ohne Internet funktioniert, ob Änderungen gemeldet oder abgefragt werden, ob ein Herstellerkonto oder Abo nötig ist, was der Hersteller per Firmware oder AGB ändern darf und wie lange die API unterstützt wird. Auch eine lokale API kann per Update entfallen, wie der Fall 
+- [Belkin: Ende des Wemo-Supports](https://www.belkin.com/support/wemo)
+- [Nuki: Warum Nuki Premium](https://nuki.io/en-us/news/product-insights/why-nuki-premium)
+- [Android Authority: Nuki streicht die Premium-Pflicht](https://www.androidauthority.com/nuki-premium-3621793/)
+- [Newsletter der Open Home Foundation zu Futurehome](https://newsletter.openhomefoundation.org/you-dont-own-it-if-they-can-break-it/)
+- [Home Assistant: Einordnung des Internets der Dinge](https://www.home-assistant.io/blog/2016/02/12/classifying-the-internet-of-things/)
+- [Leitfaden zur lokalen Matter-Steuerung](/de/smart-home/matter-local-control-guide) – welche Geräte sich lokal steuern lassen
+- Un smart home local supera a la nube en fiabilidad, privacidad, coste y longevidad: sigue funcionando cuando se cae internet o la nube del fabricante, mantiene tus datos en casa, no necesita suscripciones y no puede quedar inutilizado por un cierre de la nube. Esta guía expone el caso con honestidad
+- **Un smart home local supera a la nube porque sigue funcionando cuando se cae internet o la nube del fabricante, mantiene tus datos en casa, no necesita suscripciones y no puede quedar inutilizado por un cierre de la nube.** El único compromiso real es más esfuerzo de configuración al principio.
+- Un smart home local funciona sin conexión, mantiene tus datos en casa, no necesita suscripciones y no puede quedar inutilizado por un cierre de la nube — a cambio de más esfuerzo de configuración.
+- Qué sigue funcionando sin internet
+- **En una instalación local, el control dentro de casa y las automatizaciones siguen sin internet; lo que deba llegar a tu móvil desde fuera se detiene.** Un apagón es distinto: detiene ambos tipos si el hub y la red no tienen batería de respaldo.
+- Esto vale para las partes que funcionan en local. Un asistente de voz en la nube, una cámara en la nube o un servicio de avisos al móvil que añadas sigue enviando datos a su proveedor.
+- En su lanzamiento en EE. UU. en 2025, Nuki exigía una suscripción Premium de pago para el acceso remoto por el Wi-Fi integrado de la cerradura. En diciembre de 2025 Nuki [lo incluyó en el precio de compra](https://nuki.io/en-us/news/product-insights/why-nuki-premium), como [informó Android Authority
+- Algunas plataformas locales venden un servicio de pago opcional para facilitar el acceso remoto. El control básico en tu propia red no lo necesita.
+- Los dispositivos que no necesitan un servicio del fabricante siguen funcionando cuando ese servicio termina.
+- Un servicio en la nube discontinuado no puede apagar una función que nunca lo usó.
+- Belkin [puso fin a los servicios en la nube y al soporte de la app de Wemo](https://www.belkin.com/support/wemo) para determinados productos el 31 de enero de 2026. Los dispositivos ya configurados en Apple Home antes de esa fecha, y los modelos Thread, siguieron funcionando en local.
+- Tras la quiebra del fabricante noruego Futurehome en 2025, el nuevo operador de la plataforma puso funciones del hub detrás de una suscripción anual. Una actualización remota de firmware [también cortó el control local desde la app y la API local](https://newsletter.openhomefoundation.org/you-dont-o
+- Así, «local» te protege más cuando el hub funciona sin cuenta del fabricante y tú decides cuándo se actualiza.
+- Una automatización local reacciona a un sensor sin esperar a tu conexión a internet ni a un servidor del fabricante.
+- No toda conexión local es igual: Home Assistant [distingue los dispositivos que notifican los cambios de los que hay que consultar](https://www.home-assistant.io/blog/2016/02/12/classifying-the-internet-of-things/), y con la consulta periódica un cambio puede detectarse más tarde.
+- Un dispositivo puede estar en tu Wi-Fi y aun así depender de la nube: si la rutina vive en la app del fabricante, la orden va a su servidor y vuelve.
+- ¿Las automatizaciones locales son más rápidas que las de la nube?
+- Normalmente, para las órdenes que no salen de tu red: una automatización local va del sensor al hub y al dispositivo dentro de casa, mientras que una en la nube va antes al servidor del fabricante y vuelve. Cuánto lo notes depende de tu conexión, de la radio del dispositivo y de si este notifica los
+- Depende. Una instalación local evita cuotas mensuales obligatorias para el control, pero compras por adelantado el hub y el almacenamiento de grabaciones. Sale más barata si el hardware cuesta menos que las suscripciones que pagarías durante los años de uso.
+- ¿Es mejor un hub local que un sistema basado en la nube?
+- Es mejor si quieres automatizaciones que sobrevivan a cortes de internet, enviar menos datos a fabricantes y no depender de su servicio. La nube es mejor si buscas la configuración más rápida y acceso remoto integrado. Muchos hogares combinan ambos y mantienen en local luces, cerraduras y alarmas.
+- ¿Qué diferencia hay entre el procesamiento local y en la nube en un smart home?
+- Con procesamiento local, un hub o dispositivo de tu casa recibe la lectura o la orden, decide y actúa a través de tu propia red. En la nube, esa decisión se toma en un servidor del fabricante: los datos salen y la instrucción vuelve.
+- ¿Qué debe comprobar un desarrollador antes de crear para una plataforma local o en la nube?
+- Si el control funciona sin internet, si los cambios se notifican o se consultan, si exige cuenta o suscripción, qué puede cambiar el fabricante por firmware o condiciones y cuánto durará el soporte de la API. Una API local también puede desaparecer con una actualización, como mostró el caso Futureho
+- [Belkin: fin del soporte de Wemo](https://www.belkin.com/support/wemo)
+- [Nuki: por qué Nuki Premium](https://nuki.io/en-us/news/product-insights/why-nuki-premium)
+- [Android Authority: Nuki elimina la obligación de Premium](https://www.androidauthority.com/nuki-premium-3621793/)
+- [Boletín de la Open Home Foundation sobre Futurehome](https://newsletter.openhomefoundation.org/you-dont-own-it-if-they-can-break-it/)
+- [Home Assistant: cómo clasificar el internet de las cosas](https://www.home-assistant.io/blog/2016/02/12/classifying-the-internet-of-things/)
+- [Guía de control local con Matter](/es/smart-home/matter-local-control-guide) — qué dispositivos se controlan en local
+- 로컬 스마트홈은 신뢰성, 개인정보, 비용, 수명에서 클라우드를 능가합니다. 인터넷이나 제조사 클라우드가 다운될 때도 계속 작동하고, 데이터를 집 안에 유지하며, 구독이 필요 없고, 클라우드 종료로 벽돌이 될 수 없습니다. 이 가이드는 유일한 실제 트레이드오프인 설정 노력을 포함하여 솔직하게 논거를 제시합니다.
+- **로컬 스마트홈은 인터넷이나 제조사 클라우드가 다운될 때도 계속 작동하고, 데이터를 집 안에 유지하며, 구독이 필요 없고, 클라우드 종료로 벽돌이 될 수 없기 때문에 클라우드를 능가합니다.** 유일한 실제 트레이드오프는 더 많은 초기 설정 노력입니다.
+- 로컬 스마트홈은 오프라인으로 작동하고, 데이터를 집 안에 유지하며, 구독이 필요 없고, 클라우드 종료로 벽돌이 될 수 없습니다. 더 많은 설정 노력이 트레이드오프입니다.
+- **로컬 구성에서는 집 안 네트워크의 제어와 자동화가 인터넷 없이도 작동하며, 외부에서 휴대전화로 연결되어야 하는 기능은 멈춥니다.** 정전은 다릅니다. 허브와 네트워크에 예비 전원이 없으면 두 방식 모두 멈춥니다.
+- 이는 로컬에서 실행되는 부분에 해당합니다. 클라우드 음성 어시스턴트, 클라우드 카메라, 휴대전화 푸시 서비스를 추가하면 해당 업체로 데이터가 전송됩니다.
+- Nuki는 2025년 미국 출시 당시 잠금장치 내장 Wi-Fi를 통한 원격 접속에 유료 Premium 구독을 요구했습니다. 2025년 12월 Nuki는 이 기능을 [구매 가격에 포함](https://nuki.io/en-us/news/product-insights/why-nuki-premium)했으며, [Android Authority가 이를 보도했습니다](https://www.androidauthority.com/nuki-premium-3621793/). 자체 네트워크 안에서만 작동하는 기능은 이런 요금제에 좌우되지 않습니다.
+- 일부 로컬 플랫폼은 원격 접속을 편하게 하는 선택형 유료 서비스를 판매합니다. 자체 네트워크에서의 기본 제어에는 필요하지 않습니다.
+- 제조사 서비스가 필요 없는 기기는 그 서비스가 끝나도 계속 작동합니다.
+- 중단된 클라우드 서비스는 그 서비스를 사용한 적 없는 기능을 끌 수 없습니다.
+- Belkin은 2026년 1월 31일 일부 제품의 [Wemo 클라우드 서비스와 앱 지원을 종료](https://www.belkin.com/support/wemo)했습니다. 그 전에 Apple 홈에 설정한 기기와 Thread 모델은 로컬에서 계속 작동했습니다.
+- 노르웨이 업체 Futurehome이 2025년 파산한 뒤, 플랫폼의 새 운영사는 허브 기능을 연간 구독 뒤에 두었습니다. 원격 펌웨어 업데이트는 비용을 내지 않은 사용자의 [로컬 앱 제어와 로컬 API까지 차단](https://newsletter.openhomefoundation.org/you-dont-own-it-if-they-can-break-it/)했습니다.
+- 따라서 허브가 제조사 계정 없이 작동하고 업데이트 시점을 직접 정할 수 있을 때 "로컬"의 보호 효과가 가장 큽니다.
+- 로컬 자동화는 인터넷 연결이나 제조사 서버를 기다리지 않고 센서에 반응합니다.
+- 모든 로컬 연결이 같지는 않습니다. Home Assistant는 [변화를 스스로 알리는 기기와 조회해야 하는 기기를 구분](https://www.home-assistant.io/blog/2016/02/12/classifying-the-internet-of-things/)하며, 주기적 조회 방식은 변화를 더 늦게 감지할 수 있습니다.
+- Wi-Fi에 연결된 기기라도 클라우드로 동작할 수 있습니다. 루틴이 제조사 앱에 있으면 명령은 제조사 서버를 왕복합니다.
+- 로컬 스마트홈 자동화는 클라우드 자동화보다 빠릅니까?
+- 네트워크 안에서 끝나는 명령은 대체로 더 빠릅니다. 로컬 자동화는 집 안에서 센서, 허브, 기기 순으로 처리되지만 클라우드 자동화는 먼저 제조사 서버를 왕복하기 때문입니다. 체감 차이는 인터넷 연결, 기기의 무선 방식, 기기가 변화를 알리는지 조회가 필요한지에 따라 달라집니다. PromptQuorum은 이 차이를 측정하지 않았습니다.
+- 경우에 따라 다릅니다. 로컬 구성은 제어를 위한 필수 월 요금을 피하지만 허브와 녹화 저장 장치를 먼저 구입해야 합니다. 사용 기간 동안 냈을 구독료보다 하드웨어 비용이 적으면 더 저렴합니다.
+- 로컬 스마트홈 허브가 클라우드 기반 시스템보다 낫습니까?
+- 인터넷이 끊겨도 자동화를 유지하고, 제조사에 보내는 데이터를 줄이고, 제조사 서비스에 의존하지 않으려면 로컬이 낫습니다. 빠른 설정과 기본 원격 접속이 중요하면 클라우드가 낫습니다. 많은 가정은 둘을 섞어 조명, 잠금장치, 경보를 로컬에 둡니다.
+- 스마트홈의 로컬 처리와 클라우드 처리는 어떻게 다릅니까?
+- 로컬 처리에서는 집 안의 허브나 기기가 센서 값이나 명령을 받아 판단하고 자체 네트워크로 실행합니다. 클라우드 처리에서는 제조사 서버에서 판단하므로 데이터가 밖으로 나가고 지시가 돌아옵니다.
+- 개발자는 로컬 또는 클라우드 플랫폼용으로 개발하기 전에 무엇을 확인해야 합니까?
+- 인터넷 없이 제어되는지, 변화가 알림 방식인지 조회 방식인지, 제조사 계정이나 구독이 필요한지, 제조사가 펌웨어나 약관으로 무엇을 바꿀 수 있는지, API 지원 기간을 확인하십시오. Futurehome 사례처럼 로컬 API도 업데이트로 사라질 수 있습니다.
+- [Belkin: Wemo 지원 종료](https://www.belkin.com/support/wemo)
+- [Nuki: Nuki Premium 안내](https://nuki.io/en-us/news/product-insights/why-nuki-premium)
+- [Android Authority: Nuki의 Premium 의무 폐지](https://www.androidauthority.com/nuki-premium-3621793/)
+- [Open Home Foundation의 Futurehome 관련 뉴스레터](https://newsletter.openhomefoundation.org/you-dont-own-it-if-they-can-break-it/)
+- [Home Assistant: 사물인터넷 분류](https://www.home-assistant.io/blog/2016/02/12/classifying-the-internet-of-things/)
+- [Matter 로컬 제어 가이드](/ko/smart-home/matter-local-control-guide) — 로컬로 제어할 수 있는 기기
+- Une maison connectée locale bat le cloud sur la fiabilité, la confidentialité, le coût et la longévité : elle continue de fonctionner quand internet ou le cloud du fabricant tombe, garde vos données chez vous, ne nécessite aucun abonnement et ne peut pas être rendue inutilisable par une fermeture de
+- **Une maison connectée locale bat le cloud car elle continue de fonctionner quand internet ou le cloud du fabricant tombe, garde vos données chez vous, ne nécessite aucun abonnement et ne peut pas être rendue inutilisable par une fermeture de cloud.** Le seul vrai compromis est plus d\'effort de con
+- Une maison connectée locale fonctionne hors ligne, garde vos données chez vous, ne nécessite aucun abonnement et ne peut pas être rendue inutilisable par une fermeture de cloud — au prix de plus d\'effort de configuration.
+- Ce qui fonctionne encore sans internet
+- **Dans une installation locale, le contrôle chez vous et les automatisations continuent sans internet ; ce qui doit joindre votre téléphone depuis l’extérieur s’arrête.** Une coupure de courant est différente : elle arrête les deux si le hub et le réseau n’ont pas de batterie de secours.
+- Contrôle par appli à la maison
+- Accès à distance, alertes
+- Cela vaut pour les éléments qui tournent en local. Un assistant vocal cloud, une caméra cloud ou un service de notification mobile que vous ajoutez envoie toujours des données à son fournisseur.
+- Lors de son lancement aux États-Unis en 2025, Nuki exigeait un abonnement Premium payant pour l’accès à distance via le Wi-Fi intégré de la serrure. En décembre 2025, Nuki [l’a inclus dans le prix d’achat](https://nuki.io/en-us/news/product-insights/why-nuki-premium), comme l’a [rapporté Android Aut
+- Certaines plateformes locales vendent un service payant facultatif pour faciliter l’accès à distance. Le contrôle de base sur votre réseau n’en a pas besoin.
+- Les appareils qui n\'ont besoin d\'aucun service du fabricant continuent de fonctionner quand ce service s\'arrête.
+- Un service cloud abandonné ne peut pas couper une fonction qui ne l\'a jamais utilisé.
+- Belkin a [arrêté les services cloud et le support de l’application Wemo](https://www.belkin.com/support/wemo) pour certains produits le 31 janvier 2026. Les appareils déjà configurés dans Apple Maison avant cette date, et les modèles Thread, ont continué à fonctionner en local.
+- Après la faillite du fabricant norvégien Futurehome en 2025, le nouvel exploitant de la plateforme a placé des fonctions du hub derrière un abonnement annuel. Une mise à jour à distance du firmware a [aussi coupé le contrôle local par l’application et l’API locale](https://newsletter.openhomefoundat
+- Le « local » vous protège donc surtout quand le hub fonctionne sans compte fabricant et que vous décidez des mises à jour.
+- Une automatisation locale réagit à un capteur sans attendre votre connexion internet ni un serveur du fabricant.
+- Toutes les liaisons locales ne se valent pas : Home Assistant [distingue les appareils qui signalent leurs changements de ceux qu’il faut interroger](https://www.home-assistant.io/blog/2016/02/12/classifying-the-internet-of-things/), et l’interrogation périodique peut détecter un changement plus tar
+- Un appareil peut être sur votre Wi-Fi et rester piloté par le cloud : si la routine est dans l’application du fabricant, la commande part vers son serveur puis revient.
+- Les automatisations locales sont-elles plus rapides que celles du cloud ?
+- En général, pour les commandes qui restent sur votre réseau : une automatisation locale va du capteur au hub puis à l’appareil chez vous, alors qu’une automatisation cloud passe d’abord par le serveur du fabricant. L’écart perçu dépend de votre connexion, de la radio de l’appareil et du fait qu’il s
+- Cela dépend. Une installation locale évite les frais mensuels obligatoires pour le contrôle, mais vous achetez d’avance le hub et le stockage des enregistrements. Elle revient moins cher si le matériel coûte moins que les abonnements que vous paieriez sur la durée d’usage.
+- Un hub local est-il meilleur qu’un système basé sur le cloud ?
+- Il est préférable si vous voulez des automatisations qui survivent aux coupures internet, envoyer moins de données aux fabricants et ne pas dépendre de leur service. Le cloud est préférable pour l’installation la plus rapide et l’accès à distance intégré. Beaucoup de foyers mélangent les deux et gar
+- Quelle différence entre traitement local et traitement cloud dans une maison connectée ?
+- En local, un hub ou un appareil chez vous reçoit la mesure ou la commande, décide et agit via votre propre réseau. Dans le cloud, la décision est prise sur un serveur du fabricant : les données sortent et l’instruction revient.
+- Que doit vérifier un développeur avant de créer pour une plateforme locale ou cloud ?
+- Si le contrôle fonctionne sans internet, si les changements sont signalés ou interrogés, s’il faut un compte ou un abonnement, ce que le fabricant peut modifier par firmware ou conditions d’utilisation et la durée de support de l’API. Une API locale peut aussi disparaître par mise à jour, comme l’a 
+- [Belkin : fin du support Wemo](https://www.belkin.com/support/wemo)
+- [Nuki : pourquoi Nuki Premium](https://nuki.io/en-us/news/product-insights/why-nuki-premium)
+- [Android Authority : Nuki supprime l’obligation Premium](https://www.androidauthority.com/nuki-premium-3621793/)
+- [Lettre de l’Open Home Foundation sur Futurehome](https://newsletter.openhomefoundation.org/you-dont-own-it-if-they-can-break-it/)
+- [Home Assistant : classer l’Internet des objets](https://www.home-assistant.io/blog/2016/02/12/classifying-the-internet-of-things/)
+- [Guide du contrôle local Matter](/fr/smart-home/matter-local-control-guide) — quels appareils se pilotent en local
+- ローカルスマートホームは、信頼性・プライバシー・コスト・寿命でクラウドに勝ります：インターネットやメーカーのクラウドが落ちても動き続け、データを家の中にとどめ、サブスク不要で、クラウド終了で使えなくなることもありません。本ガイドは、唯一の本当のトレードオフ——設定の手間——も含めて、正直にその根拠を示します。
+- **ローカルスマートホームがクラウドに勝るのは、インターネットやメーカーのクラウドが落ちても動き続け、データを家の中にとどめ、サブスク不要で、クラウド終了で使えなくなることがないからです。** 唯一の本当のトレードオフは、最初の設定の手間が増えることです。
+- ローカルスマートホームはオフラインで動作し、データを家の中にとどめ、サブスク不要で、クラウド終了で使えなくなることもありません——設定の手間が増える代わりに。
+- **ローカル構成では、宅内の操作と自動化はインターネットがなくても動き、外からスマホに届く必要がある機能は止まります。** 停電は別で、ハブとネットワークに非常用電源がなければどちらの構成も止まります。
+- これはローカルで動く部分に当てはまります。クラウド型の音声アシスタントやカメラ、スマホへの通知サービスを追加すると、その事業者にはデータが送られます。
+- Nukiは2025年の米国発売時、錠に内蔵のWi-Fiによる遠隔操作に有料のPremiumサブスクを必要としていました。2025年12月にはこの機能を[本体価格に含める形に変更](https://nuki.io/en-us/news/product-insights/why-nuki-premium)しました（[Android Authorityの報道](https://www.androidauthority.com/nuki-premium-3621793/)）。自分のネットワーク内だけで動く機能は、こうしたプランに左右されません。
+- 一部のローカル向けプラットフォームは、遠隔アクセスを簡単にする任意の有料サービスを提供しています。自宅ネットワーク内の基本操作には不要です。
+- メーカーのサービスを必要としない機器は、そのサービスが終了しても動き続けます。
+- 終了したクラウドサービスは、それを使っていなかった機能を止めることはできません。
+- Belkinは2026年1月31日に一部製品の[Wemoクラウドサービスとアプリのサポートを終了](https://www.belkin.com/support/wemo)しました。期限前にApple「ホーム」に設定した機器とThread対応モデルは、ローカルで動き続けました。
+- ノルウェーのFuturehomeが2025年に破産した後、プラットフォームの新しい運営会社はハブの機能を年額サブスク制にしました。遠隔ファームウェア更新により、支払わない利用者の[ローカルでのアプリ操作とローカルAPIも停止](https://newsletter.openhomefoundation.org/you-dont-own-it-if-they-can-break-it/)されました。
+- つまり「ローカル」の安心が大きいのは、ハブがメーカーのアカウントなしで動き、更新の時期を自分で決められる場合です。
+- ローカルの自動化は、インターネット回線やメーカーのサーバーを待たずにセンサーに反応します。
+- ローカル接続もすべて同じではありません。Home Assistantは[変化を自ら通知する機器と、問い合わせが必要な機器を区別](https://www.home-assistant.io/blog/2016/02/12/classifying-the-internet-of-things/)しており、定期問い合わせでは変化の検知が遅れることがあります。
+- Wi-Fiにつながる機器でもクラウド実行の場合があります。ルーチンがメーカーのアプリ側にあれば、命令はメーカーのサーバーを往復します。
+- ローカルの自動化はクラウドの自動化より速いですか？
+- 自宅ネットワーク内で完結する命令なら、たいていは速くなります。ローカルの自動化はセンサーからハブ、機器へと宅内で進み、クラウドの自動化はまずメーカーのサーバーを往復するためです。体感差は回線、機器の無線方式、機器が変化を通知するか問い合わせが必要かで変わります。PromptQuorumはこの差を測定していません。
+- 場合によります。ローカル構成は操作のための必須の月額料金を避けられますが、ハブや録画用ストレージを先に購入します。使う年数分のサブスク料金より機器代が安ければ、結果的に安くなります。
+- ローカルのスマートホームハブはクラウド型より優れていますか？
+- 回線障害でも自動化を動かしたい、メーカーに送るデータを減らしたい、メーカーのサービスに依存したくない場合は優れています。手早い設定と最初から使える遠隔操作を重視するならクラウド型です。照明・錠・警報だけローカルにする併用も一般的な方法です。
+- スマートホームのローカル処理とクラウド処理の違いは何ですか？
+- ローカル処理では、自宅のハブや機器がセンサー値や命令を受け取り、判断して自宅ネットワーク経由で実行します。クラウド処理では判断がメーカーのサーバーで行われ、データが外へ出て指示が戻ってきます。
+- ローカルやクラウドのプラットフォーム向けに開発する前に何を確認すべきですか？
+- 回線なしで操作できるか、変化が通知されるか問い合わせ式か、アカウントやサブスクが必要か、ファームウェアや規約でメーカーが何を変更できるか、APIのサポート期間を確認してください。Futurehomeの例のように、ローカルAPIも更新で止まることがあります。
+- [Belkin：Wemoサポート終了](https://www.belkin.com/support/wemo)
+- [Nuki：Nuki Premiumについて](https://nuki.io/en-us/news/product-insights/why-nuki-premium)
+- [Android Authority：NukiがPremium必須を撤廃](https://www.androidauthority.com/nuki-premium-3621793/)
+- [Open Home FoundationのニュースレターのFuturehome解説](https://newsletter.openhomefoundation.org/you-dont-own-it-if-they-can-break-it/)
+- [Home Assistant：IoTの分類](https://www.home-assistant.io/blog/2016/02/12/classifying-the-internet-of-things/)
+- [Matterローカル制御ガイド](/ja/smart-home/matter-local-control-guide) — ローカルで操作できる機器
+- Uma casa inteligente local supera a nuvem em confiabilidade, privacidade, custo e longevidade: continua funcionando quando a internet ou a nuvem do fabricante cai, mantém seus dados em casa, não precisa de assinaturas e não pode ser inutilizada por um encerramento de nuvem. Este guia apresenta o cas
+- **Uma casa inteligente local supera a nuvem porque continua funcionando quando a internet ou a nuvem do fabricante cai, mantém seus dados em casa, não precisa de assinaturas e não pode ser inutilizada por um encerramento de nuvem.** O único compromisso real é mais esforço de configuração no início.
+- Uma casa inteligente local funciona offline, mantém seus dados em casa, não precisa de assinaturas e não pode ser inutilizada por um encerramento de nuvem — ao custo de mais esforço de configuração.
+- O que continua funcionando sem internet
+- **Em uma instalação local, o controle dentro de casa e as automações continuam sem internet; o que precisa chegar ao seu celular de fora para.** Uma queda de energia é diferente: ela para os dois tipos se o hub e a rede não tiverem bateria de reserva.
+- Controle pelo app em casa
+- Isso vale para as partes que rodam localmente. Um assistente de voz na nuvem, uma câmera na nuvem ou um serviço de notificações no celular que você adicionar ainda envia dados ao provedor.
+- No lançamento nos EUA em 2025, a Nuki exigia uma assinatura Premium paga para o acesso remoto pelo Wi-Fi integrado da fechadura. Em dezembro de 2025 a Nuki [incluiu o recurso no preço de compra](https://nuki.io/en-us/news/product-insights/why-nuki-premium), como [noticiou o Android Authority](https:
+- Algumas plataformas locais vendem um serviço pago opcional para facilitar o acesso remoto. O controle básico na sua própria rede não precisa dele.
+- Dispositivos que não precisam de um serviço do fabricante continuam funcionando quando esse serviço acaba.
+- Um serviço de nuvem descontinuado não pode desligar uma função que nunca o usou.
+- A Belkin [encerrou os serviços de nuvem e o suporte ao app Wemo](https://www.belkin.com/support/wemo) para alguns produtos em 31 de janeiro de 2026. Dispositivos já configurados no Apple Casa antes dessa data, e os modelos Thread, continuaram funcionando localmente.
+- Depois da falência da fabricante norueguesa Futurehome em 2025, o novo operador da plataforma colocou funções do hub atrás de uma assinatura anual. Uma atualização remota de firmware [também desativou o controle local pelo app e a API local](https://newsletter.openhomefoundation.org/you-dont-own-it-
+- Assim, o "local" protege mais quando o hub funciona sem conta do fabricante e você decide quando atualizar.
+- Uma automação local reage a um sensor sem esperar sua conexão com a internet nem um servidor do fabricante.
+- Nem toda ligação local é igual: o Home Assistant [distingue dispositivos que avisam as mudanças de dispositivos que precisam ser consultados](https://www.home-assistant.io/blog/2016/02/12/classifying-the-internet-of-things/), e a consulta periódica pode perceber uma mudança mais tarde.
+- Um dispositivo pode estar no seu Wi-Fi e ainda depender da nuvem: se a rotina fica no app do fabricante, o comando vai ao servidor dele e volta.
+- As automações locais são mais rápidas que as da nuvem?
+- Geralmente, para comandos que ficam na sua rede: uma automação local vai do sensor ao hub e ao dispositivo dentro de casa, enquanto a da nuvem passa antes pelo servidor do fabricante. O quanto você percebe depende da sua conexão, do rádio do dispositivo e de ele avisar as mudanças ou precisar ser co
+- Depende. Uma instalação local evita mensalidades obrigatórias para o controle, mas você compra antes o hub e o armazenamento de gravações. Fica mais barata quando o hardware custa menos que as assinaturas que você pagaria ao longo dos anos de uso.
+- Um hub local é melhor que um sistema baseado na nuvem?
+- É melhor se você quer automações que sobrevivam a quedas de internet, enviar menos dados a fabricantes e não depender do serviço deles. A nuvem é melhor para a configuração mais rápida e o acesso remoto pronto. Muitas casas misturam os dois e mantêm luzes, fechaduras e alarmes no local.
+- Qual a diferença entre processamento local e na nuvem em uma casa inteligente?
+- No processamento local, um hub ou dispositivo da sua casa recebe a leitura ou o comando, decide e age pela sua própria rede. Na nuvem, essa decisão é tomada em um servidor do fabricante: os dados saem e a instrução volta.
+- O que um desenvolvedor deve verificar antes de criar para uma plataforma local ou na nuvem?
+- Se o controle funciona sem internet, se as mudanças são avisadas ou consultadas, se exige conta ou assinatura, o que o fabricante pode mudar por firmware ou termos e por quanto tempo a API terá suporte. Uma API local também pode sumir com uma atualização, como mostrou o caso Futurehome.
+- [Belkin: fim do suporte ao Wemo](https://www.belkin.com/support/wemo)
+- [Nuki: por que Nuki Premium](https://nuki.io/en-us/news/product-insights/why-nuki-premium)
+- [Android Authority: Nuki acaba com a exigência do Premium](https://www.androidauthority.com/nuki-premium-3621793/)
+- [Boletim da Open Home Foundation sobre a Futurehome](https://newsletter.openhomefoundation.org/you-dont-own-it-if-they-can-break-it/)
+- [Home Assistant: como classificar a internet das coisas](https://www.home-assistant.io/blog/2016/02/12/classifying-the-internet-of-things/)
+- [Guia de controle local com Matter](/pt/smart-home/matter-local-control-guide) — quais dispositivos podem ser controlados localmente
+- 本地智能家居在可靠性、隐私、成本和寿命上胜过云端：在断网或厂商云端故障时仍可运行，数据留在家中，不需要订阅，也不会因云端关停而变砖。本指南诚实地陈述论据，包括唯一真正的取舍——配置投入。
+- **本地智能家居之所以胜过云端，是因为在断网或厂商云端故障时仍可运行、数据留在家中、不需要订阅，也不会因云端关停而变砖。** 唯一真正的取舍是前期配置投入更多。
+- 本地智能家居可离线运行、数据留在家中、不需要订阅，也不会因云端关停而变砖——代价是配置投入更多。
+- **本地方案中，家庭网络内的控制和自动化无需互联网即可运行；需要从外部联系到手机的功能会停止。** 停电则不同：如果中枢和网络没有备用电源，两种方案都会停摆。
+- 这适用于本地运行的部分。如果再加上云端语音助手、云端摄像头或手机推送服务，数据仍会发送给相应服务商。
+- Nuki 2025 年在美国发售时，通过门锁内置 Wi-Fi 远程访问需要付费的 Premium 订阅。2025 年 12 月，Nuki [把该功能并入购买价格](https://nuki.io/en-us/news/product-insights/why-nuki-premium)，[Android Authority 对此有报道](https://www.androidauthority.com/nuki-premium-3621793/)。只在自家网络内运行的功能不受这类套餐影响。
+- 部分本地平台提供可选的付费服务，让远程访问更方便。自家网络内的基本控制并不需要它。
+- Belkin 于 2026 年 1 月 31 日[终止了部分产品的 Wemo 云服务和应用支持](https://www.belkin.com/support/wemo)。此前已在 Apple“家庭”中配置好的设备以及 Thread 型号仍可在本地使用。
+- 挪威厂商 Futurehome 于 2025 年破产后，平台的新运营方把中枢功能改为按年订阅。远程固件更新还[关闭了未付费用户的本地应用控制和本地 API](https://newsletter.openhomefoundation.org/you-dont-own-it-if-they-can-break-it/)。
+- 因此，当中枢无需厂商账号即可运行、且由你决定何时更新时，“本地”的保护才最充分。
+- 本地自动化对传感器作出反应时，无需等待你的网络或厂商服务器。
+- 并非所有本地连接都一样：Home Assistant [区分主动推送变化的设备和需要轮询的设备](https://www.home-assistant.io/blog/2016/02/12/classifying-the-internet-of-things/)，轮询方式可能更晚发现变化。
+- 连着家里 Wi-Fi 的设备仍可能由云端运行：如果例程保存在厂商应用里，指令要发往厂商服务器再返回。
+- 对不离开家庭网络的指令，通常更快：本地自动化在家中完成从传感器到中枢再到设备的过程，云端自动化要先往返厂商服务器。体感差异取决于网络状况、设备的无线方式，以及设备是主动推送变化还是需要轮询。PromptQuorum 没有测量过这一差异。
+- 视情况而定。本地方案避免了控制功能的强制月费，但中枢和录像存储要先行购买。当硬件花费低于使用年限内本应支付的订阅费时，总体更划算。
+- 如果你希望断网时自动化仍能运行、减少发给厂商的数据、不依赖厂商服务，本地更好。如果看重最快上手和自带远程访问，云端更好。很多家庭两者混用，把灯、锁和报警放在本地。
+- 本地处理时，家中的中枢或设备接收传感器读数或指令，自行判断并通过你的网络执行。云端处理时，判断在厂商服务器上完成：数据发出去，指令传回来。
+- 检查断网能否控制、状态变化是推送还是轮询、是否需要厂商账号或订阅、厂商能通过固件或条款改变什么，以及 API 支持多久。正如 Futurehome 事件所示，本地 API 也可能因更新而消失。
+- [Belkin：Wemo 支持终止](https://www.belkin.com/support/wemo)
+- [Nuki：为什么有 Nuki Premium](https://nuki.io/en-us/news/product-insights/why-nuki-premium)
+- [Android Authority：Nuki 取消 Premium 要求](https://www.androidauthority.com/nuki-premium-3621793/)
+- [Open Home Foundation 关于 Futurehome 的通讯](https://newsletter.openhomefoundation.org/you-dont-own-it-if-they-can-break-it/)
+- [Home Assistant：物联网的分类](https://www.home-assistant.io/blog/2016/02/12/classifying-the-internet-of-things/)
+- [Matter 本地控制指南](/zh/smart-home/matter-local-control-guide) — 哪些设备可以本地控制
