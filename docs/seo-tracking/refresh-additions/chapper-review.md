@@ -27,3 +27,873 @@
 - [Backyard AI (서비스 종료)](/ko/power-local-llm/backyard-ai-review-local-roleplay-2026)
 - **롤플레이나 캐릭터 카드 기능이 꼭 필요한 독자.** Chapper는 범용 채팅/API 클라이언트이며 캐릭터 채팅 앱이 아닙니다. 그 용도에는 [SillyTavern vs. Agnai vs. RisuAI](/ko/power-local-llm/sillytavern-vs-agnai-vs-risuai-roleplay)에서 비교한 도구가 맞습니다.
 - [Backyard AI 리뷰 (서비스 종료)](/ko/power-local-llm/backyard-ai-review-local-roleplay-2026) — 서비스가 종료되었습니다. 리뷰에서 경위를 설명합니다.
+
+## 2026-12-13 (vs origin/main)
+- Chapper, made by [Prevolut Ltd](https://prevolut.uk/products/chapper/), is an iPhone and iPad app for chatting with local and self-hosted AI models; it also runs on Apple Silicon Macs and Apple Vision Pro as the iPad app. It is free to download with a 20-conversation limit. [Chapper Pro is a $9.99 o
+- **Chapper is a free-to-try iPhone and iPad app by [Prevolut Ltd](https://prevolut.uk/products/chapper/), built mainly as a client for LM Studio, Ollama, llama.cpp server, and OpenAI-compatible endpoints; Chapper Pro costs $9.99 once, and on-device model inference is a separate $4.99 purchase.** The 
+- Not by default. Chapper is mainly a client that connects your iPhone or iPad to LM Studio, Ollama, llama.cpp server, or an OpenAI-compatible endpoint on another machine. On-device inference is a separate $4.99 in-app purchase. The app itself is free with a 20-conversation cap, and Chapper Pro costs 
+- On-device inference is a separate $4.99 purchase; it is not included in Pro.
+- iPhone and iPad app that also runs on Apple Silicon Macs and Vision Pro; no Android or Windows app.
+- Developer states no account and no data collection; iCloud sync is opt-in.
+- Platforms: iPhone (iOS 17+), iPad (iPadOS 17+), and the iPad app on Apple Silicon Macs (macOS 14+) and Apple Vision Pro (visionOS 1.0+). No Android or Windows app.
+- Features: agent mode (version 1.4.0), MCP tools, a sandboxed "C.A.S.H." shell tool, personas, structured JSON output, chat export as plain text, PDF, web page, Markdown or data files (JSON, CSV, XML), text-to-speech, and a raw API request lab.
+- Privacy: the developer states that no account is needed and that it collects no data; chats stay on the device or go to the server you configure, and iCloud sync is opt-in.
+- Ratings are thin: 3.3 out of 5 stars from 11 ratings on the US App Store, too small a sample for strong conclusions.
+- Latest update: Prevolut updated its Chapper privacy policy and terms on December 13, 2026, and its site lists version 1.4.0 (release date not published). The App Store listing showed 1.3.1 of August 6, 2026. The first release was March 31, 2026.
+- It is developed by [Prevolut Ltd](https://prevolut.uk/products/chapper/), a company registered in England and Wales (Companies House number 17058766). The name is similar to the Revolut banking app, but the two are unrelated companies.
+- For server mode, load a model in LM Studio, start its local server, and switch on [Serve on Local Network](https://lmstudio.ai/docs/developer/core/server/serve-on-network). Then enter the computer\'s network address and port (1234 by default) in Chapper. Ollama, llama.cpp server, and OpenAI-compatib
+- The 20-conversation cap is enough to judge the fit. [Chapper Pro ($9.99, one-time)](https://apps.apple.com/us/app/chapper-ai-lm-studio-client/id6760984679) removes the cap and adds MCP tools in chat, C.A.S.H., live vision, long-term memory, all export formats, advanced sampling, structured output, a
+- iCloud sync is opt-in. Per the privacy policy, it stores conversations in the private iCloud database of your own Apple Account, and Prevolut has no access to it.
+- Prices, the split between Pro and the on-device purchase, and supported models can change between updates. Confirm current details in the app or on [chapper.app](https://chapper.app/) before buying.
+- **Chapper has two main one-time purchases on top of a free app.** Chapper Pro covers work with your own servers, and Local On-Device Inference covers models on the device. The developer also offers a Chapper Pro Suite that bundles both. Prices come from the [US App Store listing](https://apps.apple.
+- No chat limit, MCP tools and C.A.S.H. shell, live vision, memory, usage stats, iCloud, every export format
+- Apple Foundation Models and downloadable MLX models on the device; not part of Pro
+- Pro and Local On-Device Inference in one purchase
+- Prevolut describes the purchases as one-time, with no subscription. The developer says the Suite costs less than both purchases bought separately in many regions; its price was not listed among the in-app purchases on the US App Store page. Prices can change, so check the [App Store listing](https:/
+- With the on-device purchase, Chapper can use **Apple Foundation Models**, if the device supports Apple Intelligence, or **MLX** models you download. The developer names Gemma, Qwen, Llama, Mistral, and GLM among the families whose tool calling is supported; models download from Hugging Face and work
+- Version 1.4.0 adds a side-by-side layout for chat list and conversation on iPad, per the developer.
+- Runs as the iPad app; needs macOS 14.0 or later and an Apple M1 chip or newer.
+- The App Store marks it "Designed for iPad. Not verified for macOS."
+- Runs as the iPad app; visionOS 1.0 or later.
+- For a similar client on Android, look at [RikkaHub](https://github.com/rikkahub/rikkahub) or [AnythingLLM Mobile](https://anythingllm.com/mobile).
+- **Prevolut Ltd states that Chapper needs no account and collects no data.** Its privacy policy says conversations stay on the device or go to the server you configure, and iCloud sync is opt-in. Some features, such as web search and model downloads, do contact outside services.
+- **No third-party tracking, per the developer\'s App Store description.** This review relies on that stated claim rather than an independent audit of the closed-source app\'s network traffic.
+- **iCloud sync is opt-in.** Per the developer, synced conversations go to the private iCloud database of your own Apple Account, not to Prevolut.
+- **Some features reach the internet.** Web search sends queries to the provider you select (DuckDuckGo, Brave Search, or Google), and model downloads come from Hugging Face, per the privacy policy.
+- **Chapper is developed by [Prevolut Ltd](https://prevolut.uk/products/chapper/), registered in England and Wales under company number 17058766.** The app first appeared on the App Store on March 31, 2026.
+- **Version 1.2.0.** Added the C.A.S.H. shell workflow, JSON Lab, vision support, and file uploads.
+- **Version 1.3.0 (May 20).** Added on-device local models and Apple Foundation Models support; version 1.3.1 followed on August 6, 2026.
+- **Version 1.4.0.** An agent mode that can call tools over as many as 20 rounds, tool calling for on-device models, responses that finish in the background on iOS 26, and the Pro Suite, per the developer.
+- Dates up to 1.3.1 come from the App Store version history. The developer has not published a release date for 1.4.0, and the App Store listing still showed 1.3.1 when this review was updated.
+- MCP tools, personas, long-term memory, structured JSON output, and several export formats cover advanced use cases.
+- Pro is a $9.99 purchase, and on-device models are a separate $4.99 purchase.
+- Runs on iPhone and iPad, and as the iPad app on Apple Silicon Macs and Vision Pro.
+- Free, Pro, on-device and Pro Suite are harder to compare than one flat price; Pro does not include on-device.
+- iPhone/iPad (also Mac, Vision Pro)
+- Free (20 chats) / $9.99 Pro / $4.99 on-device
+- LM Studio, Ollama, llama.cpp, OpenAI-compatible; MLX on device (paid)
+- Mainly a server client; on-device is a separate purchase
+- Free, open source; optional Plus purchase
+- On-device from the start, no server needed
+- [Locally](/power-local-llm/locally-ai-review)
+- MLX models on device; LM Studio on your computer via LM Link
+- LM Studio\'s own app; LM Link needs an LM Studio account
+- 140+ curated on-device models
+- One flat price, on device only
+- Was a roleplay chat app; the review explains the shutdown
+- Self-hosted web front ends
+- Local or cloud backends, character cards
+- Roleplay ecosystem, not a native mobile app
+- [LLM Farm](/power-local-llm/llm-farm-review)
+- GGUF via llama.cpp, on device
+- Not on the App Store or TestFlight; no update since January 30, 2026
+- [Layla](/power-local-llm/layla-review)
+- GGUF on device; roleplay focus, 100+ voices
+- Cross-platform companion app; costs more than Chapper
+- [Maid](/power-local-llm/maid-review)
+- GGUF on device; Ollama, OpenAI, Anthropic and others remotely
+- Local plus remote, Android only since version 3.0.0
+- [RikkaHub](/power-local-llm/rikkahub-review)
+- Cloud provider APIs or your own Ollama/LM Studio server
+- Android client for the server-connection job; no on-device models
+- [AnythingLLM Mobile](/power-local-llm/anythingllm-mobile-review)
+- Android (no App Store release)
+- GGUF on device, or a self-hosted AnythingLLM instance
+- Pairs with AnythingLLM workspaces, not a general client
+- Platforms, prices, and features of other apps change often; check each listing before deciding. PromptQuorum has not tested Chapper side by side with these apps.
+- **Readers who already run LM Studio or Ollama on a Mac or PC.** Chapper\'s core value is a mobile front end for a server you already have running, which is its main design purpose.
+- **Apple users who want one app for server-based and on-device chat.** This needs both purchases (or the Pro Suite), and covers more workflows than a single-purpose app.
+- **Power users who want MCP tools, personas, and structured JSON output.** The Pro tier has a long feature list, useful for readers who want to script or automate around their local AI setup.
+- **Readers comfortable with a young app.** With 11 ratings on the US App Store and a first release in March 2026, the public track record is short.
+- **Readers who want one purchase and on-device chat with no server.** Chapper sells on-device inference separately from Pro and is built mainly around servers. [PocketPal AI](/power-local-llm/pocketpal-ai-review) (free) or [Private LLM](/power-local-llm/private-llm-review) ($4.99 flat) fit that need 
+- **Readers who want a long public track record.** Chapper has been on the App Store since March 2026 with 11 ratings; Private LLM has been there since 2023.
+- Chapper is free to download with a 20-conversation limit. [Chapper Pro is a $9.99 one-time purchase](https://apps.apple.com/us/app/chapper-ai-lm-studio-client/id6760984679) and Local On-Device Inference is a separate $4.99 one-time purchase, per the US App Store listing. The developer also offers a 
+- Only with the separate $4.99 Local On-Device Inference purchase, which uses MLX models and, on supported devices, Apple Foundation Models. Otherwise Chapper connects to LM Studio, Ollama, llama.cpp server, or an OpenAI-compatible endpoint running elsewhere.
+- Prevolut\'s privacy policy states that Chapper collects no personal data and includes no analytics SDK, and the App Store label reads "Data Not Collected". Chats go only to the server you configure, or stay on the device. Web search and model downloads do contact outside services. This review has no
+- [PocketPal AI](/power-local-llm/pocketpal-ai-review) is free, open source, and runs models on the device with no server. Chapper is mainly a client for LM Studio, Ollama, and OpenAI-compatible servers; its on-device mode is a separate $4.99 purchase. Choose PocketPal AI for free on-device chat, and 
+- On the US App Store, Chapper has 3.3 out of 5 stars from 11 ratings. That is a very small sample and not a strong signal either way.
+- C.A.S.H. (Chapper Adaptive Shell Host) is a sandboxed shell environment in which you or a model can run commands on the device. It arrived in version 1.2.0 and is part of Chapper Pro. PromptQuorum has not tested its capabilities or security boundaries.
+- How do I connect Chapper to LM Studio?
+- In LM Studio, load a model, start the local server, and switch on [Serve on Local Network](https://lmstudio.ai/docs/developer/core/server/serve-on-network). In Chapper, enter the computer\'s network address and port (1234 by default) while both devices are on the same network. LM Studio advises enab
+- How is Chapper different from LM Studio\'s own Locally app?
+- [Locally](/power-local-llm/locally-ai-review) is LM Studio\'s free app; its [LM Link](https://lmstudio.ai/blog/locally-lm-link) feature connects an iPhone or iPad to LM Studio on your computer, end-to-end encrypted per LM Studio, and needs an LM Studio account. Chapper needs no account and also conn
+- Why can web search in Chapper be slow on a remote server?
+- In-app search runs on the phone, so each result is sent back to the home computer, which processes the prompt again; one App Store reviewer reported long waits over mobile data. The developer replied that version 1.4.0 reduces the round trips and suggested running the tools on the PC through LM Stud
+- Chapper is a feature-rich option for readers who already run LM Studio or Ollama and want an Apple client for it: MCP tools, agent mode, personas, structured output, and several export formats. The main friction is the price structure. The free tier stops at 20 conversations, Pro costs $9.99, and on
+- [LM Studio documentation: Serve on Local Network](https://lmstudio.ai/docs/developer/core/server/serve-on-network) and [LM Link announcement](https://lmstudio.ai/blog/locally-lm-link).
+- Chapper von [Prevolut Ltd](https://prevolut.uk/products/chapper/) ist eine App für iPhone und iPad zum Chatten mit lokalen und selbst gehosteten KI-Modellen; als iPad-App läuft sie auch auf Macs mit Apple Silicon und auf der Apple Vision Pro. Der Download ist kostenlos mit einem Limit von 20 Unterha
+- Chapper-Rezension 2026: kostenlos mit 20-Chat-Limit, 10,99 € Pro-Einmalkauf, 5,99 € On-Device-Zusatzkauf. LM-Studio- und Ollama-Client für iPhone/iPad/Mac — Preise, Datenschutz und Alternativen.
+- **Chapper ist eine kostenlos testbare App für iPhone und iPad von [Prevolut Ltd](https://prevolut.uk/products/chapper/), vor allem ein Client für LM Studio, Ollama, llama.cpp-Server und OpenAI-kompatible Endpunkte; Chapper Pro kostet einmalig 10,99 €, die Modellausführung auf dem Gerät ist ein separ
+- Standardmäßig nicht. Chapper ist vor allem ein Client, der Ihr iPhone oder iPad mit LM Studio, Ollama, einem llama.cpp-Server oder einem OpenAI-kompatiblen Endpunkt auf einem anderen Rechner verbindet. Die Ausführung auf dem Gerät ist ein separater In-App-Kauf für 5,99 €. Die App ist kostenlos mit 2
+- Kostenlos bis 20 Unterhaltungen; Chapper Pro kostet einmalig 10,99 €.
+- On-Device-Inferenz ist ein separater Kauf für 5,99 € und nicht in Pro enthalten.
+- Backends: LM Studio, Ollama, llama.cpp-Server und OpenAI-kompatible APIs.
+- iPhone- und iPad-App, auch auf Apple-Silicon-Macs und Vision Pro; keine Android- oder Windows-App.
+- Laut Entwickler kein Konto und keine Datenerhebung; iCloud-Sync ist optional.
+- Chapper ist eine kostenlos testbare App mit 10,99-€-Pro-Stufe für iPhone/iPad/Mac von Prevolut Ltd, primär als Client für LM Studio, Ollama, llama.cpp-Server und OpenAI-kompatible Endpunkte konzipiert, mit echter On-Device-Modellausführung als separatem Zusatzkauf für 5,99 €.
+- Preis: kostenlos mit 20-Unterhaltungen-Limit; [Chapper Pro kostet 10,99 €](https://apps.apple.com/de/app/chapper-ai-lm-studio-client/id6760984679) als Einmalkauf; On-Device-Inferenz ist laut aktuellem App-Store-Eintrag ein separater In-App-Kauf für 5,99 €.
+- Plattformen: iPhone (iOS 17+), iPad (iPadOS 17+) und die iPad-App auf Macs mit Apple Silicon (macOS 14+) sowie Apple Vision Pro (visionOS 1.0+). Keine Android- oder Windows-App.
+- Funktionen: Agentenmodus (Version 1.4.0), MCP-Tools, die Sandbox-Shell „C.A.S.H.", Personas, strukturierte JSON-Ausgabe, Export als TXT, PDF, HTML, Markdown, JSON, CSV und XML, Sprachausgabe und ein Labor für rohe API-Anfragen.
+- Datenschutz: Laut Entwickler ist kein Konto nötig und es werden keine Daten erhoben; Chats bleiben auf dem Gerät oder gehen an den von Ihnen konfigurierten Server, iCloud-Sync ist optional.
+- Wenige Bewertungen: 3,3 von 5 Sternen bei 11 Bewertungen im US App Store, eine zu kleine Stichprobe für belastbare Schlüsse.
+- Letztes Update: Prevolut hat Datenschutzerklärung und Nutzungsbedingungen zu Chapper am 13. Dezember 2026 aktualisiert; die Website nennt Version 1.4.0 (ohne Erscheinungsdatum). Der App-Store-Eintrag zeigte 1.3.1 vom 6. August 2026. Die erste Version erschien am 31. März 2026.
+- Entwickelt wird die App von [Prevolut Ltd](https://prevolut.uk/products/chapper/), einem in England und Wales registrierten Unternehmen (Companies-House-Nummer 17058766). Der Name ähnelt der Banking-App Revolut, doch beide sind unabhängige Unternehmen.
+- Laden Sie [Chapper kostenlos aus dem Apple App Store](https://apps.apple.com/de/app/chapper-ai-lm-studio-client/id6760984679). Die kostenlose Stufe erlaubt es, die App mit einem Limit von 20 Unterhaltungen zu testen, bevor Sie sich für Pro entscheiden.
+- Wenn Sie bereits [LM Studio](https://lmstudio.ai/) oder [Ollama](https://ollama.com/) auf einem Mac oder PC betreiben, verbinden Sie Chapper mit der Adresse dieses Servers für den schnellsten Weg zu einem funktionierenden Chat. Wenn das Modell direkt auf Ihrem Smartphone laufen soll, ohne separaten 
+- Für den Server-Modus laden Sie in LM Studio ein Modell, starten den lokalen Server und aktivieren [Serve on Local Network](https://lmstudio.ai/docs/developer/core/server/serve-on-network). Dann tragen Sie in Chapper die Netzwerkadresse des Rechners und den Port ein (Standard 1234). Ollama, llama.cpp
+- Das Limit von 20 Unterhaltungen reicht, um die Passung zu beurteilen. [Chapper Pro (10,99 €, einmalig)](https://apps.apple.com/de/app/chapper-ai-lm-studio-client/id6760984679) hebt das Limit auf und ergänzt laut Entwickler MCP-Tools im Chat, C.A.S.H., Live-Vision, Langzeitgedächtnis, alle Exportform
+- iCloud-Sync ist optional. Laut Datenschutzerklärung werden Unterhaltungen in der privaten iCloud-Datenbank Ihres eigenen Apple Accounts gespeichert; Prevolut hat darauf keinen Zugriff.
+- Preise, die Aufteilung zwischen Pro und dem On-Device-Kauf sowie unterstützte Modelle können sich mit Updates ändern. Prüfen Sie den aktuellen Stand vor dem Kauf in der App oder auf [chapper.app](https://chapper.app/).
+- **Chapper bietet zur kostenlosen App zwei wesentliche Einmalkäufe.** Chapper Pro deckt die Arbeit mit eigenen Servern ab, Local On-Device Inference die Modelle auf dem Gerät. Der Entwickler bietet außerdem die Chapper Pro Suite, die beides bündelt. Die Preise stammen aus dem [App-Store-Eintrag](http
+- Unbegrenzte Chats, MCP-Tools, C.A.S.H., Live-Vision, Gedächtnis, Analytics, iCloud-Sync, alle Exporte
+- 5,99 € (einmalig, separat von Pro)
+- Apple Foundation Models und herunterladbare MLX-Modelle auf dem Gerät; nicht Teil von Pro
+- Pro und Local On-Device Inference in einem Kauf
+- Prevolut beschreibt die Käufe als einmalig, ohne Abo. Laut Entwickler ist die Suite in vielen Regionen günstiger als beide Einzelkäufe; ihr Preis stand nicht in der Liste der In-App-Käufe im App Store. Preise können sich ändern, prüfen Sie daher den [App-Store-Eintrag](https://apps.apple.com/de/app/
+- Mit dem On-Device-Kauf führt Chapper **Apple Foundation Models** auf unterstützten Apple-Intelligence-Geräten und herunterladbare **MLX**-Modelle aus. Der Entwickler nennt Gemma, Qwen, Llama, Mistral und GLM unter den Familien mit unterstütztem Tool Calling; die Modelle kommen von Hugging Face und l
+- Server-basierter Chat (LM Studio/Ollama) benötigt eine Netzwerkverbindung zu diesem Server; On-Device-Chat benötigt den separaten Zusatzkauf für 5,99 €.
+- Version 1.4.0 zeigt laut Entwickler auf dem iPad Chatliste und Unterhaltung nebeneinander.
+- Läuft als iPad-App; benötigt macOS 14.0 oder neuer und einen Apple-M1-Chip oder neuer.
+- Der App Store vermerkt: „Für iPad entwickelt. Nicht für macOS verifiziert."
+- Läuft als iPad-App; visionOS 1.0 oder neuer.
+- Einen ähnlichen Client für Android bieten [RikkaHub](https://github.com/rikkahub/rikkahub) oder [AnythingLLM Mobile](https://anythingllm.com/mobile).
+- **Laut Prevolut Ltd braucht Chapper kein Konto und erhebt keine Daten.** Nach der Datenschutzerklärung bleiben Unterhaltungen auf dem Gerät oder gehen an den von Ihnen konfigurierten Server; iCloud-Sync ist optional. Einige Funktionen wie Websuche und Modell-Downloads kontaktieren externe Dienste.
+- **Kein Tracking durch Dritte, laut der App-Store-Beschreibung des Entwicklers.** Diese Rezension stützt sich auf diese Angabe, nicht auf eine unabhängige Prüfung des Netzwerkverkehrs der Closed-Source-App.
+- **iCloud-Sync ist optional.** Laut Entwickler landen synchronisierte Unterhaltungen in der privaten iCloud-Datenbank Ihres Apple Accounts, nicht bei Prevolut.
+- **Einige Funktionen nutzen das Internet.** Die Websuche sendet Anfragen an den gewählten Anbieter (DuckDuckGo, Brave Search oder Google), Modelle werden laut Datenschutzerklärung von Hugging Face geladen.
+- **Chapper wird von [Prevolut Ltd](https://prevolut.uk/products/chapper/) entwickelt, registriert in England und Wales unter der Nummer 17058766.** Die App erschien am 31. März 2026 im App Store.
+- **Version 1.2.0.** Brachte den Shell-Workflow C.A.S.H., JSON Lab, Bildverarbeitung und Datei-Uploads.
+- **Version 1.3.0 (20. Mai).** Brachte lokale On-Device-Modelle und Apple Foundation Models; Version 1.3.1 folgte am 6. August 2026.
+- **Version 1.4.0.** Agentenmodus mit bis zu 20 Tool-Runden pro Antwort, natives Tool Calling auf dem Gerät, Antworten im Hintergrund unter iOS 26 und die Pro Suite, laut Entwickler.
+- Die Daten bis 1.3.1 stammen aus der Versionsgeschichte im App Store. Ein Erscheinungsdatum für 1.4.0 hat der Entwickler nicht veröffentlicht; der App-Store-Eintrag zeigte bei Aktualisierung dieser Rezension noch 1.3.1.
+- MCP-Tools, Personas, Langzeitgedächtnis, strukturierte JSON-Ausgabe und mehrere Exportformate decken fortgeschrittene Anwendungsfälle ab.
+- Pro kostet 10,99 €, On-Device-Modelle sind ein separater Kauf für 5,99 €.
+- Läuft auf iPhone und iPad sowie als iPad-App auf Apple-Silicon-Macs und Vision Pro.
+- Nutzer, die nur die Server-Client-Funktion benötigen, können den On-Device-Zusatzkauf für 5,99 € vollständig überspringen.
+- Kostenlos, Pro, On-Device und Suite sind schwerer zu vergleichen als ein Festpreis; Pro enthält kein On-Device.
+- iPhone/iPad (auch Mac, Vision Pro)
+- Gratis (20 Chats) / 10,99 € Pro / 5,99 € On-Device
+- LM Studio, Ollama, llama.cpp, OpenAI-kompatibel; MLX auf dem Gerät (kostenpflichtig)
+- Vor allem Server-Client; On-Device ist ein separater Kauf
+- Kostenlos, Open Source; optionaler Plus-Kauf
+- Jede GGUF-Datei, auf dem Gerät
+- Von Anfang an On-Device, kein Server nötig
+- [Locally](/de/power-local-llm/locally-ai-review)
+- MLX-Modelle auf dem Gerät; LM Studio am Rechner über LM Link
+- App von LM Studio selbst; LM Link braucht ein LM-Studio-Konto
+- 140+ kuratierte On-Device-Modelle
+- Ein Festpreis, nur auf dem Gerät
+- War eine Rollenspiel-Chat-App; die Rezension erklärt das Ende
+- Selbst gehostete Web-Frontends
+- Lokale oder Cloud-Backends, Charakterkarten
+- Rollenspiel-Ökosystem statt nativer App
+- [LLM Farm](/de/power-local-llm/llm-farm-review)
+- GGUF über llama.cpp, auf dem Gerät
+- Nicht im App Store oder TestFlight; kein Update seit 30. Januar 2026
+- [Layla](/de/power-local-llm/layla-review)
+- 22,99 € plus In-App-Käufe
+- GGUF auf dem Gerät; Rollenspiel, 100+ Stimmen
+- Plattformübergreifende Companion-App; teurer als Chapper
+- [Maid](/de/power-local-llm/maid-review)
+- Kostenlos, Open Source (MIT)
+- GGUF auf dem Gerät; remote Ollama, OpenAI, Anthropic u. a.
+- Lokal und remote, seit Version 3.0.0 nur Android
+- [RikkaHub](/de/power-local-llm/rikkahub-review)
+- Cloud-APIs oder eigener Ollama-/LM-Studio-Server
+- Android-Client für die Serververbindung; keine On-Device-Modelle
+- [AnythingLLM Mobile](/de/power-local-llm/anythingllm-mobile-review)
+- Android (nicht im App Store)
+- GGUF auf dem Gerät oder eigene AnythingLLM-Instanz
+- Für AnythingLLM-Workspaces, kein allgemeiner Client
+- Plattformen, Preise und Funktionen anderer Apps ändern sich oft; prüfen Sie den jeweiligen Eintrag. PromptQuorum hat Chapper nicht im direkten Vergleich mit diesen Apps getestet.
+- **Leser, die bereits LM Studio oder Ollama auf einem Mac oder PC betreiben.** Chappers Kernwert ist eine mobile Oberfläche für einen bereits laufenden Server; dafür ist die App vor allem ausgelegt.
+- **Apple-Nutzer, die eine App für Server- und On-Device-Chat wollen.** Dafür sind beide Käufe (oder die Pro Suite) nötig; abgedeckt werden mehr Abläufe als mit einer Einzweck-App.
+- **Power-User, die MCP-Tools, Personas und strukturierte JSON-Ausgabe wünschen.** Die Pro-Stufe hat eine lange Funktionsliste, nützlich für Leser, die ihr lokales KI-Setup skripten oder automatisieren möchten.
+- **Leser, die mit einer jungen App leben können.** Mit 11 Bewertungen im US App Store und dem Start im März 2026 ist die öffentliche Historie kurz.
+- **Leser, die mit einem Kauf On-Device ohne Server chatten wollen.** Chapper verkauft die On-Device-Inferenz getrennt von Pro und ist vor allem auf Server ausgelegt. [PocketPal AI](/de/power-local-llm/pocketpal-ai-review) (kostenlos) oder [Private LLM](/de/power-local-llm/private-llm-review) (5,99 € 
+- **Leser, die eine lange öffentliche Historie erwarten.** Chapper ist seit März 2026 im App Store und hat 11 Bewertungen; Private LLM ist seit 2023 dort.
+- Chapper ist kostenlos mit einem Limit von 20 Unterhaltungen. [Chapper Pro kostet einmalig 10,99 €](https://apps.apple.com/de/app/chapper-ai-lm-studio-client/id6760984679), Local On-Device Inference ist ein separater Einmalkauf für 5,99 €, laut App Store in Deutschland. Zudem gibt es eine Pro Suite m
+- Nur mit dem separaten Kauf Local On-Device Inference für 5,99 €, der MLX-Modelle und auf unterstützten Geräten Apple Foundation Models nutzt. Sonst verbindet sich Chapper mit LM Studio, Ollama, einem llama.cpp-Server oder einem anderswo laufenden OpenAI-kompatiblen Endpunkt.
+- Laut Datenschutzerklärung von Prevolut erhebt Chapper keine personenbezogenen Daten und enthält kein Analytics-SDK; das Label im App Store lautet „Keine Daten erfasst". Chats gehen nur an den konfigurierten Server oder bleiben auf dem Gerät. Websuche und Modell-Downloads kontaktieren externe Dienste
+- [PocketPal AI](/de/power-local-llm/pocketpal-ai-review) ist kostenlos, quelloffen und führt Modelle ohne Server auf dem Gerät aus. Chapper ist vor allem ein Client für LM Studio, Ollama und OpenAI-kompatible Server; der On-Device-Modus kostet separat 5,99 €. Wählen Sie PocketPal AI für kostenlosen O
+- Im US App Store hat Chapper 3,3 von 5 Sternen bei 11 Bewertungen. Das ist eine sehr kleine Stichprobe und kein starkes Signal in die eine oder andere Richtung.
+- C.A.S.H. (Chapper Adaptive Shell Host) ist eine abgeschottete Shell-Umgebung, in der Sie oder ein Modell Befehle auf dem Gerät ausführen können. Sie kam mit Version 1.2.0 und gehört zu Chapper Pro. PromptQuorum hat Funktionsumfang und Sicherheitsgrenzen nicht getestet.
+- Wie verbinde ich Chapper mit LM Studio?
+- Laden Sie in LM Studio ein Modell, starten Sie den lokalen Server und aktivieren Sie [Serve on Local Network](https://lmstudio.ai/docs/developer/core/server/serve-on-network). Tragen Sie in Chapper die Netzwerkadresse des Rechners und den Port (Standard 1234) ein, während beide Geräte im selben Netz
+- Worin unterscheidet sich Chapper von Locally, der App von LM Studio?
+- [Locally](/de/power-local-llm/locally-ai-review) ist die kostenlose App von LM Studio; [LM Link](https://lmstudio.ai/blog/locally-lm-link) verbindet iPhone oder iPad mit LM Studio auf Ihrem Rechner, laut LM Studio Ende-zu-Ende-verschlüsselt, und setzt ein LM-Studio-Konto voraus. Chapper braucht kein
+- Warum kann die Websuche in Chapper bei entferntem Server langsam sein?
+- Die Suche in der App läuft auf dem Smartphone, jedes Ergebnis geht zurück an den Rechner zu Hause, der den Prompt erneut verarbeitet; ein Rezensent im App Store berichtete von langen Wartezeiten im Mobilfunknetz. Der Entwickler antwortete, Version 1.4.0 verringere die Zahl der Runden, und riet, die 
+- Chapper ist eine funktionsreiche Wahl für Leser, die bereits LM Studio oder Ollama betreiben und einen Apple-Client dafür suchen: MCP-Tools, Agentenmodus, Personas, strukturierte Ausgabe und mehrere Exportformate. Die größte Hürde ist die Preisstruktur. Die kostenlose Stufe endet bei 20 Unterhaltung
+- [Chapper im App Store](https://apps.apple.com/de/app/chapper-ai-lm-studio-client/id6760984679) — Preis, In-App-Käufe, Plattformkompatibilität, Bewertungen und Versionshinweise.
+- [LM-Studio-Dokumentation: Serve on Local Network](https://lmstudio.ai/docs/developer/core/server/serve-on-network) und [Ankündigung von LM Link](https://lmstudio.ai/blog/locally-lm-link).
+- [Private-LLM-Rezension](/de/power-local-llm/private-llm-review) — eine 5,99-€-Festpreis-App, vollständig On-Device mit 140+ kuratierten Modellen.
+- Chapper, de [Prevolut Ltd](https://prevolut.uk/products/chapper/), es una app para iPhone y iPad que permite chatear con modelos de IA locales y autoalojados; como app de iPad también funciona en Mac con Apple Silicon y en Apple Vision Pro. Se descarga gratis con un límite de 20 conversaciones. [Cha
+- Chapper 2026: gratis con límite de 20 chats, 10,99 € Pro de pago único, 5,99 € complemento de inferencia local. Cliente de LM Studio y Ollama para iPhone/iPad/Mac — precios, privacidad y alternativas.
+- **Chapper es una app para iPhone y iPad que puedes probar gratis, de [Prevolut Ltd](https://prevolut.uk/products/chapper/), pensada sobre todo como cliente de LM Studio, Ollama, servidor llama.cpp y endpoints compatibles con OpenAI; Chapper Pro cuesta 10,99 € una sola vez y la inferencia en el dispo
+- De forma predeterminada, no. Chapper es sobre todo un cliente que conecta tu iPhone o iPad con LM Studio, Ollama, un servidor llama.cpp o un endpoint compatible con OpenAI en otro equipo. La inferencia en el dispositivo es una compra aparte de 5,99 €. La app es gratuita con 20 conversaciones y Chapp
+- Gratis hasta 20 conversaciones; Chapper Pro es un pago único de 10,99 €.
+- La inferencia en el dispositivo es una compra aparte de 5,99 € que Pro no incluye.
+- Backends: LM Studio, Ollama, servidor llama.cpp y APIs compatibles con OpenAI.
+- App de iPhone y iPad, también en Mac con Apple Silicon y Vision Pro; sin app para Android ni Windows.
+- El desarrollador afirma que no hay cuenta ni recogida de datos; iCloud es opcional.
+- Chapper es una app gratuita con nivel de prueba y Pro por 10,99 € para iPhone/iPad/Mac de Prevolut Ltd, diseñada principalmente como cliente para LM Studio, Ollama, servidor llama.cpp y endpoints compatibles con OpenAI, con inferencia real en el dispositivo como complemento aparte por 5,99 €.
+- Precio: gratis con límite de 20 conversaciones; [Chapper Pro cuesta 10,99 €](https://apps.apple.com/es/app/chapper-ai-lm-studio-client/id6760984679) de pago único; la inferencia local en el dispositivo es una compra aparte dentro de la app por 5,99 €, según el listado actual de la App Store.
+- Plataformas: iPhone (iOS 17+), iPad (iPadOS 17+) y la app de iPad en Mac con Apple Silicon (macOS 14+) y Apple Vision Pro (visionOS 1.0+). Sin app para Android ni Windows.
+- Funciones: modo agente (versión 1.4.0), herramientas MCP, el shell aislado «C.A.S.H.», personas, salida JSON estructurada, exportación a TXT, PDF, HTML, Markdown, JSON, CSV y XML, texto a voz y un laboratorio de peticiones API.
+- Privacidad: según el desarrollador no hace falta cuenta y no se recogen datos; los chats se quedan en el dispositivo o van al servidor que configures, y la sincronización con iCloud es opcional.
+- Pocas valoraciones: 3,3 de 5 estrellas con 11 valoraciones en el App Store de EE. UU., una muestra demasiado pequeña para sacar conclusiones firmes.
+- Última actualización: Prevolut actualizó la política de privacidad y los términos de Chapper el 13 de diciembre de 2026, y su web indica la versión 1.4.0 (sin fecha de lanzamiento). El App Store mostraba la 1.3.1 del 6 de agosto de 2026. La primera versión salió el 31 de marzo de 2026.
+- La desarrolla [Prevolut Ltd](https://prevolut.uk/products/chapper/), una empresa registrada en Inglaterra y Gales (número 17058766 de Companies House). El nombre se parece al de la app bancaria Revolut, pero son empresas sin relación.
+- Consigue [Chapper gratis en la App Store de Apple](https://apps.apple.com/es/app/chapper-ai-lm-studio-client/id6760984679). El nivel gratuito permite probar la app con un límite de 20 conversaciones antes de decidir si comprar Pro.
+- Si ya usas [LM Studio](https://lmstudio.ai/) u [Ollama](https://ollama.com/) en un Mac o PC, conecta Chapper a la dirección de ese servidor para el camino más rápido a un chat funcional. Si quieres que el modelo se ejecute directamente en tu teléfono sin un ordenador aparte, necesitas la compra adic
+- Para el modo servidor, carga un modelo en LM Studio, inicia su servidor local y activa [Serve on Local Network](https://lmstudio.ai/docs/developer/core/server/serve-on-network). Después introduce en Chapper la dirección de red del equipo y el puerto (1234 por defecto). Ollama, llama.cpp y los endpoi
+- El límite de 20 conversaciones basta para saber si te encaja. [Chapper Pro (10,99 €, pago único)](https://apps.apple.com/es/app/chapper-ai-lm-studio-client/id6760984679) quita el límite y añade, según el desarrollador, herramientas MCP en el chat, C.A.S.H., visión en directo, memoria a largo plazo, 
+- La sincronización con iCloud es opcional. Según la política de privacidad, guarda las conversaciones en la base de datos privada de iCloud de tu propia cuenta de Apple, y Prevolut no tiene acceso.
+- Los precios, el reparto entre Pro y la compra de inferencia en el dispositivo y los modelos admitidos pueden cambiar con las actualizaciones. Confirma los datos en la app o en [chapper.app](https://chapper.app/) antes de comprar.
+- **Chapper ofrece dos compras principales de pago único sobre una app gratuita.** Chapper Pro cubre el trabajo con tus propios servidores y Local On-Device Inference los modelos en el dispositivo. El desarrollador ofrece además Chapper Pro Suite, que reúne ambas. Los precios son los del [App Store](h
+- Chats ilimitados, MCP, C.A.S.H., visión en directo, memoria, analíticas, iCloud y todas las exportaciones
+- 5,99 € (pago único, aparte de Pro)
+- Apple Foundation Models y modelos MLX descargables en el dispositivo; no forma parte de Pro
+- Pro y Local On-Device Inference en una sola compra
+- Prevolut describe las compras como pagos únicos, sin suscripción. Según el desarrollador, la Suite cuesta menos que ambas compras por separado en muchas regiones; su precio no aparecía entre las compras dentro de la app en el App Store. Los precios pueden cambiar: consulta el [App Store](https://app
+- Con la compra de inferencia en el dispositivo, Chapper ejecuta **Apple Foundation Models** en equipos compatibles con Apple Intelligence y modelos **MLX** descargables. El desarrollador cita Gemma, Qwen, Llama, Mistral y GLM entre las familias con llamada a herramientas; los modelos se bajan de Hugg
+- El chat basado en servidor (LM Studio/Ollama) necesita una ruta de red hasta ese servidor; el chat en el dispositivo necesita el complemento aparte de 5,99 €.
+- Según el desarrollador, la versión 1.4.0 muestra en iPad la lista de chats y la conversación lado a lado.
+- Funciona como app de iPad; requiere macOS 14.0 o posterior y un chip Apple M1 o superior.
+- El App Store indica: «Diseñada para iPad. No verificada para macOS».
+- Funciona como app de iPad; visionOS 1.0 o posterior.
+- Para un cliente similar en Android, mira [RikkaHub](https://github.com/rikkahub/rikkahub) o [AnythingLLM Mobile](https://anythingllm.com/mobile).
+- **Según Prevolut Ltd, Chapper no necesita cuenta ni recoge datos.** Su política de privacidad indica que las conversaciones se quedan en el dispositivo o van al servidor que configures, y que iCloud es opcional. Algunas funciones, como la búsqueda web y las descargas de modelos, sí contactan servici
+- **Sin rastreo de terceros, según la descripción del desarrollador en el App Store.** Esta reseña se basa en esa afirmación, no en una auditoría independiente del tráfico de red de la app de código cerrado.
+- **La sincronización con iCloud es opcional.** Según el desarrollador, las conversaciones sincronizadas van a la base de datos privada de iCloud de tu cuenta de Apple, no a Prevolut.
+- **Algunas funciones usan internet.** La búsqueda web envía consultas al proveedor que elijas (DuckDuckGo, Brave Search o Google) y los modelos se descargan de Hugging Face, según la política de privacidad.
+- **Chapper lo desarrolla [Prevolut Ltd](https://prevolut.uk/products/chapper/), registrada en Inglaterra y Gales con el número 17058766.** La app apareció en el App Store el 31 de marzo de 2026.
+- **Versión 1.2.0.** Añadió el flujo de shell C.A.S.H., JSON Lab, visión y subida de archivos.
+- **Versión 1.3.0 (20 de mayo).** Añadió modelos en el dispositivo y Apple Foundation Models; la 1.3.1 llegó el 6 de agosto de 2026.
+- **Versión 1.4.0.** Modo agente con hasta 20 rondas de herramientas por respuesta, llamada a herramientas en el dispositivo, respuestas en segundo plano en iOS 26 y la Pro Suite, según el desarrollador.
+- Las fechas hasta la 1.3.1 proceden del historial de versiones del App Store. El desarrollador no ha publicado la fecha de lanzamiento de la 1.4.0; el App Store aún mostraba la 1.3.1 al actualizar esta reseña.
+- Herramientas MCP, personas, memoria a largo plazo, salida JSON estructurada y varios formatos de exportación cubren usos avanzados.
+- Pro cuesta 10,99 € y los modelos en el dispositivo son una compra aparte de 5,99 €.
+- Funciona en iPhone y iPad, y como app de iPad en Mac con Apple Silicon y Vision Pro.
+- Los usuarios que solo necesitan la función de cliente-servidor pueden saltarse por completo el complemento en el dispositivo de 5,99 €.
+- Gratis, Pro, dispositivo y Suite se comparan peor que un precio único; Pro no incluye el modo en el dispositivo.
+- iPhone/iPad (también Mac, Vision Pro)
+- Gratis (20 chats) / Pro 10,99 € / dispositivo 5,99 €
+- LM Studio, Ollama, llama.cpp, compatible OpenAI; MLX en el dispositivo (de pago)
+- Sobre todo cliente de servidor; el modo local es otra compra
+- Gratis, código abierto; compra Plus opcional
+- Cualquier archivo GGUF, en el dispositivo
+- En el dispositivo desde el inicio, sin servidor
+- [Locally](/es/power-local-llm/locally-ai-review)
+- Modelos MLX en el dispositivo; LM Studio de tu equipo con LM Link
+- App del propio LM Studio; LM Link exige cuenta de LM Studio
+- Más de 140 modelos seleccionados en el dispositivo
+- Un precio fijo, solo en el dispositivo
+- Era una app de rol; la reseña explica el cierre
+- Interfaces web autoalojadas
+- Backends locales o en la nube, fichas de personaje
+- Ecosistema de rol, no una app móvil nativa
+- [LLM Farm](/es/power-local-llm/llm-farm-review)
+- GGUF vía llama.cpp, en el dispositivo
+- No está en App Store ni TestFlight; sin actualizar desde el 30 de enero de 2026
+- [Layla](/es/power-local-llm/layla-review)
+- 22,99 € más compras en la app
+- GGUF en el dispositivo; rol, más de 100 voces
+- App de compañía multiplataforma; cuesta más que Chapper
+- [Maid](/es/power-local-llm/maid-review)
+- Gratis, código abierto (MIT)
+- GGUF en el dispositivo; remoto Ollama, OpenAI, Anthropic y otros
+- Local y remoto, solo Android desde la versión 3.0.0
+- [RikkaHub](/es/power-local-llm/rikkahub-review)
+- APIs en la nube o tu servidor Ollama/LM Studio
+- Cliente Android para conectar a servidores; sin modelos locales
+- [AnythingLLM Mobile](/es/power-local-llm/anythingllm-mobile-review)
+- Android (no está en App Store)
+- GGUF en el dispositivo o tu instancia AnythingLLM
+- Para espacios de AnythingLLM, no es un cliente general
+- Las plataformas, precios y funciones de otras apps cambian a menudo; revisa cada ficha antes de decidir. PromptQuorum no ha probado Chapper frente a estas apps.
+- **Quienes ya usan LM Studio u Ollama en un Mac o PC.** El valor central de Chapper es una interfaz móvil para un servidor que ya tienes en marcha; para eso está pensada sobre todo.
+- **Usuarios de Apple que quieren una app para chat con servidor y en el dispositivo.** Requiere ambas compras (o la Pro Suite) y cubre más flujos que una app de un solo propósito.
+- **Usuarios avanzados que quieren herramientas MCP, personas y salida JSON estructurada.** El nivel Pro tiene una larga lista de funciones, útil para automatizar tu configuración de IA local.
+- **Quienes aceptan una app joven.** Con 11 valoraciones en el App Store de EE. UU. y primera versión en marzo de 2026, el historial público es corto.
+- **Quienes quieren una sola compra y chat en el dispositivo sin servidor.** Chapper vende la inferencia local aparte de Pro y está pensada sobre todo para servidores. [PocketPal AI](/es/power-local-llm/pocketpal-ai-review) (gratis) o [Private LLM](/es/power-local-llm/private-llm-review) (5,99 € de pa
+- **Quienes buscan un largo historial público.** Chapper está en el App Store desde marzo de 2026 con 11 valoraciones; Private LLM lo está desde 2023.
+- Chapper se descarga gratis con un límite de 20 conversaciones. [Chapper Pro es un pago único de 10,99 €](https://apps.apple.com/es/app/chapper-ai-lm-studio-client/id6760984679) y Local On-Device Inference es otro pago único de 5,99 €, según el App Store en España. También hay una Pro Suite con ambos
+- Solo con la compra aparte Local On-Device Inference de 5,99 €, que usa modelos MLX y, en equipos compatibles, Apple Foundation Models. Si no, Chapper se conecta a LM Studio, Ollama, un servidor llama.cpp o un endpoint compatible con OpenAI que se ejecuta en otro lugar.
+- La política de privacidad de Prevolut indica que Chapper no recoge datos personales ni incluye SDK de analítica, y la etiqueta del App Store dice «Datos no recopilados». Los chats van solo al servidor que configures o se quedan en el dispositivo. La búsqueda web y las descargas de modelos sí contact
+- [PocketPal AI](/es/power-local-llm/pocketpal-ai-review) es gratis, de código abierto y ejecuta modelos en el dispositivo sin servidor. Chapper es sobre todo un cliente para LM Studio, Ollama y servidores compatibles con OpenAI; su modo local es una compra aparte de 5,99 €. Elige PocketPal AI para ch
+- En el App Store de EE. UU., Chapper tiene 3,3 de 5 estrellas con 11 valoraciones. Es una muestra muy pequeña y no es una señal fuerte en ningún sentido.
+- C.A.S.H. (Chapper Adaptive Shell Host) es un entorno de shell aislado en el que tú o un modelo podéis ejecutar comandos en el dispositivo. Llegó con la versión 1.2.0 y forma parte de Chapper Pro. PromptQuorum no ha probado sus capacidades ni sus límites de seguridad.
+- ¿Cómo conecto Chapper a LM Studio?
+- En LM Studio, carga un modelo, inicia el servidor local y activa [Serve on Local Network](https://lmstudio.ai/docs/developer/core/server/serve-on-network). En Chapper, introduce la dirección de red del equipo y el puerto (1234 por defecto) con ambos dispositivos en la misma red. LM Studio aconseja a
+- ¿En qué se diferencia Chapper de Locally, la app de LM Studio?
+- [Locally](/es/power-local-llm/locally-ai-review) es la app gratuita de LM Studio; su función [LM Link](https://lmstudio.ai/blog/locally-lm-link) conecta un iPhone o iPad con LM Studio en tu equipo, con cifrado de extremo a extremo según LM Studio, y requiere una cuenta de LM Studio. Chapper no pide 
+- ¿Por qué la búsqueda web de Chapper puede ser lenta con un servidor remoto?
+- La búsqueda de la app se ejecuta en el teléfono, así que cada resultado vuelve al equipo de casa, que procesa de nuevo el prompt; un usuario del App Store describió largas esperas con datos móviles. El desarrollador respondió que la versión 1.4.0 reduce esas idas y vueltas y sugirió ejecutar las her
+- Chapper es una opción con muchas funciones para quien ya usa LM Studio u Ollama y quiere un cliente en Apple: herramientas MCP, modo agente, personas, salida estructurada y varios formatos de exportación. El principal obstáculo es la estructura de precios. El nivel gratuito se detiene en 20 conversa
+- [Chapper en la App Store](https://apps.apple.com/es/app/chapper-ai-lm-studio-client/id6760984679) — precio, compras dentro de la app, compatibilidad de plataformas, valoraciones y notas de versión.
+- [Documentación de LM Studio: Serve on Local Network](https://lmstudio.ai/docs/developer/core/server/serve-on-network) y [anuncio de LM Link](https://lmstudio.ai/blog/locally-lm-link).
+- [Análisis de Private LLM](/es/power-local-llm/private-llm-review) — una app de Apple con precio fijo de 5,99 €, totalmente en el dispositivo, con más de 140 modelos curados.
+- Chapper, éditée par [Prevolut Ltd](https://prevolut.uk/products/chapper/), est une application iPhone et iPad pour discuter avec des modèles d’IA locaux ou auto-hébergés ; en version iPad, elle fonctionne aussi sur les Mac Apple Silicon et l’Apple Vision Pro. Elle est gratuite avec une limite de 20 
+- Avis Chapper 2026 : gratuit avec limite de 20 conversations, Pro à 10,99 € en achat unique, module d\'inférence locale à 5,99 €. Client LM Studio et Ollama pour iPhone/iPad/Mac — prix, confidentialité et alternatives.
+- **Chapper est une application iPhone et iPad à essayer gratuitement, éditée par [Prevolut Ltd](https://prevolut.uk/products/chapper/) et conçue surtout comme client de LM Studio, Ollama, llama.cpp et des points de terminaison compatibles OpenAI ; Chapper Pro coûte 10,99 € en une fois et l’inférence 
+- Pas par défaut. Chapper est surtout un client qui relie votre iPhone ou iPad à LM Studio, Ollama, un serveur llama.cpp ou un point de terminaison compatible OpenAI sur une autre machine. L’inférence sur l’appareil est un achat séparé à 5,99 €. L’application est gratuite jusqu’à 20 conversations et C
+- Gratuit jusqu’à 20 conversations ; Chapper Pro est un achat unique à 10,99 €.
+- L’inférence sur l’appareil est un achat séparé à 5,99 €, non compris dans Pro.
+- Backends : LM Studio, Ollama, serveur llama.cpp et API compatibles OpenAI.
+- App iPhone et iPad, aussi sur Mac Apple Silicon et Vision Pro ; pas d’app Android ni Windows.
+- Selon l’éditeur, aucun compte ni collecte de données ; iCloud est facultatif.
+- Chapper est une application gratuite avec palier Pro à 10,99 € pour iPhone/iPad/Mac, éditée par Prevolut Ltd, conçue avant tout comme client pour LM Studio, Ollama, un serveur llama.cpp et des points de terminaison compatibles OpenAI, l\'inférence réellement locale étant un module séparé à 5,99 €.
+- Prix : gratuit avec limite de 20 conversations ; [Chapper Pro coûte 10,99 €](https://apps.apple.com/fr/app/chapper-ai-lm-studio-client/id6760984679) en achat unique ; l\'inférence locale sur l\'appareil est un achat intégré séparé à 5,99 €, selon la fiche App Store actuelle.
+- Plateformes : iPhone (iOS 17+), iPad (iPadOS 17+) et l’app iPad sur Mac Apple Silicon (macOS 14+) et Apple Vision Pro (visionOS 1.0+). Pas d’app Android ni Windows.
+- Fonctions : mode agent (version 1.4.0), outils MCP, shell isolé « C.A.S.H. », personas, sortie JSON structurée, export en TXT, PDF, HTML, Markdown, JSON, CSV et XML, synthèse vocale et laboratoire de requêtes API.
+- Confidentialité : selon l’éditeur, aucun compte n’est requis et aucune donnée n’est collectée ; les discussions restent sur l’appareil ou vont au serveur que vous configurez, et la synchronisation iCloud est facultative.
+- Peu de notes : 3,3 sur 5 pour 11 notes sur l’App Store américain, un échantillon trop petit pour en tirer des conclusions fermes.
+- Dernière mise à jour : Prevolut a actualisé la politique de confidentialité et les conditions de Chapper le 13 décembre 2026, et son site indique la version 1.4.0 (sans date de sortie). L’App Store affichait la 1.3.1 du 6 août 2026. La première version date du 31 mars 2026.
+- Elle est développée par [Prevolut Ltd](https://prevolut.uk/products/chapper/), société immatriculée en Angleterre et au pays de Galles (numéro 17058766 au Companies House). Le nom ressemble à celui de l’app bancaire Revolut, mais les deux entreprises n’ont aucun lien.
+- Récupérez [Chapper gratuitement sur l\'App Store](https://apps.apple.com/fr/app/chapper-ai-lm-studio-client/id6760984679). Le palier gratuit permet de tester l\'application avec une limite de 20 conversations avant de décider d\'acheter Pro.
+- Si vous utilisez déjà [LM Studio](https://lmstudio.ai/) ou [Ollama](https://ollama.com/) sur un Mac ou un PC, connectez Chapper à l\'adresse de ce serveur pour la voie la plus rapide vers un chat fonctionnel. Pour faire tourner le modèle directement sur votre téléphone sans ordinateur séparé, il fau
+- En mode serveur, chargez un modèle dans LM Studio, démarrez le serveur local et activez [Serve on Local Network](https://lmstudio.ai/docs/developer/core/server/serve-on-network). Saisissez ensuite dans Chapper l’adresse réseau de l’ordinateur et le port (1234 par défaut). Ollama, llama.cpp et les po
+- La limite de 20 conversations suffit pour juger si l’app vous convient. [Chapper Pro (10,99 €, achat unique)](https://apps.apple.com/fr/app/chapper-ai-lm-studio-client/id6760984679) supprime la limite et ajoute, selon l’éditeur, les outils MCP dans le chat, C.A.S.H., la vision en direct, la mémoire 
+- La synchronisation iCloud est facultative. Selon la politique de confidentialité, elle enregistre les conversations dans la base iCloud privée de votre compte Apple, à laquelle Prevolut n’a pas accès.
+- Les prix, la répartition entre Pro et l’achat d’inférence sur l’appareil et les modèles pris en charge peuvent changer au fil des mises à jour. Vérifiez dans l’app ou sur [chapper.app](https://chapper.app/) avant d’acheter.
+- **Chapper propose deux principaux achats uniques en plus de l’app gratuite.** Chapper Pro couvre le travail avec vos serveurs, Local On-Device Inference les modèles sur l’appareil. L’éditeur propose aussi Chapper Pro Suite, qui réunit les deux. Les prix viennent de l’[App Store](https://apps.apple.c
+- Discussions illimitées, MCP, C.A.S.H., vision, mémoire, statistiques, iCloud et tous les exports
+- 5,99 € (achat unique, séparé de Pro)
+- Apple Foundation Models et modèles MLX téléchargeables sur l’appareil ; hors Pro
+- Pro et Local On-Device Inference en un seul achat
+- Prevolut présente les achats comme uniques, sans abonnement. Selon l’éditeur, la Suite coûte moins que les deux achats séparés dans de nombreuses régions ; son prix ne figurait pas parmi les achats intégrés sur l’App Store. Les prix peuvent changer : consultez l’[App Store](https://apps.apple.com/fr
+- Avec l’achat sur l’appareil, Chapper exécute **Apple Foundation Models** sur les appareils compatibles Apple Intelligence et des modèles **MLX** téléchargeables. L’éditeur cite Gemma, Qwen, Llama, Mistral et GLM parmi les familles prenant en charge l’appel d’outils ; les modèles viennent de Hugging 
+- Le chat via serveur (LM Studio/Ollama) nécessite un accès réseau à ce serveur ; le chat local nécessite le module séparé à 5,99 €.
+- Selon l’éditeur, la version 1.4.0 affiche côte à côte la liste et la conversation sur iPad.
+- Fonctionne comme app iPad ; macOS 14.0 ou ultérieur et puce Apple M1 ou plus récente.
+- L’App Store indique : « Conçue pour iPad. Non vérifiée pour macOS. »
+- Fonctionne comme app iPad ; visionOS 1.0 ou ultérieur.
+- Pour un client similaire sur Android, voyez [RikkaHub](https://github.com/rikkahub/rikkahub) ou [AnythingLLM Mobile](https://anythingllm.com/mobile).
+- **Selon Prevolut Ltd, Chapper ne demande aucun compte et ne collecte aucune donnée.** D’après sa politique de confidentialité, les conversations restent sur l’appareil ou vont au serveur que vous configurez, et iCloud est facultatif. Certaines fonctions, comme la recherche web et le téléchargement d
+- **Aucun pistage par des tiers, selon la description de l’éditeur sur l’App Store.** Cet avis s’appuie sur cette affirmation, sans audit indépendant du trafic réseau de cette app au code fermé.
+- **La synchronisation iCloud est facultative.** Selon l’éditeur, les conversations synchronisées vont dans la base iCloud privée de votre compte Apple, pas chez Prevolut.
+- **Certaines fonctions passent par internet.** La recherche web envoie les requêtes au fournisseur choisi (DuckDuckGo, Brave Search ou Google) et les modèles sont téléchargés depuis Hugging Face, selon la politique de confidentialité.
+- **Chapper est développée par [Prevolut Ltd](https://prevolut.uk/products/chapper/), immatriculée en Angleterre et au pays de Galles sous le numéro 17058766.** L’application est apparue sur l’App Store le 31 mars 2026.
+- **Version 1.2.0.** Ajout du shell C.A.S.H., de JSON Lab, de la vision et de l’envoi de fichiers.
+- **Version 1.3.0 (20 mai).** Ajout des modèles sur l’appareil et d’Apple Foundation Models ; la 1.3.1 a suivi le 6 août 2026.
+- **Version 1.4.0.** Mode agent avec jusqu’à 20 tours d’outils par réponse, appel d’outils sur l’appareil, réponses en arrière-plan sous iOS 26 et Pro Suite, selon l’éditeur.
+- Les dates jusqu’à la 1.3.1 viennent de l’historique des versions de l’App Store. L’éditeur n’a pas publié la date de sortie de la 1.4.0 ; l’App Store affichait encore la 1.3.1 lors de la mise à jour de cet avis.
+- Outils MCP, personas, mémoire à long terme, sortie JSON structurée et plusieurs formats d’export couvrent des usages avancés.
+- Pro coûte 10,99 € et les modèles sur l’appareil sont un achat séparé à 5,99 €.
+- Fonctionne sur iPhone et iPad, et en app iPad sur Mac Apple Silicon et Vision Pro.
+- Les utilisateurs n\'ayant besoin que de la fonction client-serveur peuvent entièrement ignorer le module local à 5,99 €.
+- Gratuit, Pro, sur l’appareil et Suite se comparent moins bien qu’un prix unique ; Pro n’inclut pas le local.
+- iPhone/iPad (aussi Mac, Vision Pro)
+- Gratuit (20 chats) / Pro 10,99 € / local 5,99 €
+- LM Studio, Ollama, llama.cpp, compatible OpenAI ; MLX sur l’appareil (payant)
+- Surtout un client de serveur ; le local est un autre achat
+- Gratuit, open source ; achat Plus facultatif
+- Tout fichier GGUF, sur l’appareil
+- Sur l’appareil dès le départ, sans serveur
+- [Locally](/fr/power-local-llm/locally-ai-review)
+- Modèles MLX sur l’appareil ; LM Studio du PC via LM Link
+- App de LM Studio ; LM Link exige un compte LM Studio
+- Plus de 140 modèles sélectionnés sur l’appareil
+- Un prix fixe, uniquement sur l’appareil
+- C’était une app de jeu de rôle ; l’avis explique la fermeture
+- Interfaces web auto-hébergées
+- Backends locaux ou cloud, fiches de personnage
+- Écosystème de jeu de rôle, pas une app mobile native
+- [LLM Farm](/fr/power-local-llm/llm-farm-review)
+- GGUF via llama.cpp, sur l’appareil
+- Absente de l’App Store et TestFlight ; aucune mise à jour depuis le 30 janvier 2026
+- [Layla](/fr/power-local-llm/layla-review)
+- 22,99 € plus achats intégrés
+- GGUF sur l’appareil ; jeu de rôle, plus de 100 voix
+- App compagnon multiplateforme ; plus chère que Chapper
+- [Maid](/fr/power-local-llm/maid-review)
+- Gratuit, open source (MIT)
+- GGUF sur l’appareil ; à distance Ollama, OpenAI, Anthropic, etc.
+- Local et distant, Android uniquement depuis la version 3.0.0
+- [RikkaHub](/fr/power-local-llm/rikkahub-review)
+- API cloud ou votre serveur Ollama/LM Studio
+- Client Android pour serveurs ; pas de modèles sur l’appareil
+- [AnythingLLM Mobile](/fr/power-local-llm/anythingllm-mobile-review)
+- Android (absente de l’App Store)
+- GGUF sur l’appareil ou votre instance AnythingLLM
+- Pour les espaces AnythingLLM, pas un client généraliste
+- Plateformes, prix et fonctions des autres apps changent souvent ; vérifiez chaque fiche. PromptQuorum n’a pas testé Chapper face à ces apps.
+- **Ceux qui utilisent déjà LM Studio ou Ollama sur un Mac ou un PC.** L’intérêt principal de Chapper est une interface mobile pour un serveur déjà en marche ; l’app est surtout conçue pour cela.
+- **Les utilisateurs Apple qui veulent une seule app pour le serveur et le local.** Il faut les deux achats (ou la Pro Suite) ; elle couvre plus d’usages qu’une app spécialisée.
+- **Les utilisateurs avancés qui veulent outils MCP, personas et sortie JSON structurée.** L’offre Pro a une longue liste de fonctions, utile pour automatiser votre installation d’IA locale.
+- **Ceux qui acceptent une app jeune.** Avec 11 notes sur l’App Store américain et une première version en mars 2026, le recul public est faible.
+- **Ceux qui veulent un seul achat et un chat sur l’appareil sans serveur.** Chapper vend l’inférence locale séparément de Pro et vise surtout les serveurs. [PocketPal AI](/fr/power-local-llm/pocketpal-ai-review) (gratuite) ou [Private LLM](/fr/power-local-llm/private-llm-review) (5,99 € en une fois) 
+- **Ceux qui attendent un long historique public.** Chapper est sur l’App Store depuis mars 2026 avec 11 notes ; Private LLM y est depuis 2023.
+- Chapper est gratuite avec une limite de 20 conversations. [Chapper Pro est un achat unique à 10,99 €](https://apps.apple.com/fr/app/chapper-ai-lm-studio-client/id6760984679) et Local On-Device Inference un autre achat unique à 5,99 €, selon l’App Store français. Une Pro Suite réunit les deux ; son p
+- Uniquement avec l’achat séparé Local On-Device Inference à 5,99 €, qui utilise des modèles MLX et, sur les appareils compatibles, Apple Foundation Models. Sinon Chapper se connecte à LM Studio, Ollama, un serveur llama.cpp ou un point de terminaison compatible OpenAI exécuté ailleurs.
+- La politique de confidentialité de Prevolut indique que Chapper ne collecte aucune donnée personnelle et n’intègre aucun SDK de statistiques, et l’étiquette de l’App Store mentionne « Données non collectées ». Les discussions vont au serveur configuré ou restent sur l’appareil. La recherche web et l
+- [PocketPal AI](/fr/power-local-llm/pocketpal-ai-review) est gratuite, open source et exécute les modèles sur l’appareil sans serveur. Chapper est surtout un client pour LM Studio, Ollama et les serveurs compatibles OpenAI ; son mode local est un achat séparé à 5,99 €. Choisissez PocketPal AI pour un
+- Sur l’App Store américain, Chapper obtient 3,3 sur 5 pour 11 notes. L’échantillon est très petit et ne constitue un signal fort dans aucun sens.
+- C.A.S.H. (Chapper Adaptive Shell Host) est un environnement shell isolé dans lequel vous ou un modèle pouvez exécuter des commandes sur l’appareil. Arrivé avec la version 1.2.0, il fait partie de Chapper Pro. PromptQuorum n’a testé ni ses capacités ni ses limites de sécurité.
+- Comment connecter Chapper à LM Studio ?
+- Dans LM Studio, chargez un modèle, démarrez le serveur local et activez [Serve on Local Network](https://lmstudio.ai/docs/developer/core/server/serve-on-network). Dans Chapper, saisissez l’adresse réseau de l’ordinateur et le port (1234 par défaut), les deux appareils étant sur le même réseau. LM St
+- Quelle différence entre Chapper et Locally, l’app de LM Studio ?
+- [Locally](/fr/power-local-llm/locally-ai-review) est l’app gratuite de LM Studio ; sa fonction [LM Link](https://lmstudio.ai/blog/locally-lm-link) relie un iPhone ou un iPad à LM Studio sur votre ordinateur, avec un chiffrement de bout en bout selon LM Studio, et demande un compte LM Studio. Chapper
+- Pourquoi la recherche web de Chapper peut-elle être lente avec un serveur distant ?
+- La recherche s’exécute sur le téléphone, chaque résultat repart donc vers l’ordinateur, qui retraite le prompt ; un utilisateur de l’App Store a signalé de longues attentes en réseau mobile. L’éditeur a répondu que la version 1.4.0 réduit ces allers-retours et suggère d’exécuter les outils sur le PC
+- Chapper est un choix riche en fonctions si vous utilisez déjà LM Studio ou Ollama et voulez un client Apple : outils MCP, mode agent, personas, sortie structurée et plusieurs formats d’export. Le principal frein est la grille tarifaire. L’offre gratuite s’arrête à 20 conversations, Pro coûte 10,99 €
+- [Chapper sur l\'App Store](https://apps.apple.com/fr/app/chapper-ai-lm-studio-client/id6760984679) — prix, achats intégrés, compatibilité des plateformes, notes et notes de version.
+- [Documentation LM Studio : Serve on Local Network](https://lmstudio.ai/docs/developer/core/server/serve-on-network) et [annonce de LM Link](https://lmstudio.ai/blog/locally-lm-link).
+- [Avis Private LLM](/fr/power-local-llm/private-llm-review) — une application Apple à prix fixe de 5,99 €, entièrement locale, avec plus de 140 modèles sélectionnés.
+- [Prevolut Ltd](https://prevolut.uk/products/chapper/)のChapperは、ローカルやセルフホストのAIモデルとチャットするためのiPhone・iPadアプリです。iPad版アプリとしてAppleシリコン搭載MacやApple Vision Proでも動きます。ダウンロードは無料で、会話は20件までです。App Storeによると、[Chapper Proは¥1,500の買い切り](https://apps.apple.com/jp/app/chapper-ai-lm-studio-client/id6760984679)で、サーバーに接続せず
+- Chapperレビュー2026:無料(20チャット制限)、Pro買い切り¥1,500、オンデバイス推論追加課金¥800。iPhone/iPad/Mac向けLM Studio・Ollamaクライアント — 価格、プライバシー、代替アプリを解説。
+- **Chapperは[Prevolut Ltd](https://prevolut.uk/products/chapper/)の無料で試せるiPhone・iPadアプリで、主にLM Studio、Ollama、llama.cpp、OpenAI互換エンドポイントのクライアントです。Chapper Proは¥1,500の買い切り、端末上の推論は¥800の別購入です。** 無料版は会話20件までです。開発元のサイトはバージョン1.4.0を紹介しており、エージェントモードと、両方の購入をまとめたChapper Pro Suiteが加わっています。サーバーなしで無料でスマートフォン上のモデルを使いたい場
+- 標準ではできません。Chapperは主に、iPhoneやiPadを別のマシンのLM Studio、Ollama、llama.cppサーバー、OpenAI互換エンドポイントに接続するクライアントです。端末上の推論は¥800の別の課金です。アプリは会話20件まで無料で、Chapper Proは¥1,500の買い切りです。
+- 無料版は会話20件まで。Chapper Proは¥1,500の買い切りです。
+- 端末上の推論は¥800の別購入で、Proには含まれません。
+- 対応バックエンド：LM Studio、Ollama、llama.cpp、OpenAI互換API。
+- iPhone・iPad向けで、AppleシリコンMacとVision Proでも動作。AndroidとWindows版はありません。
+- 開発元はアカウント不要でデータを収集しないと説明。iCloud同期は任意です。
+- ChapperはPrevolut Ltdが開発する、無料お試し可能・Pro¥1,500のiPhone/iPad/Macアプリで、主にLM Studio、Ollama、llama.cppサーバー、OpenAI互換エンドポイント向けクライアントとして設計されており、真のオンデバイスモデル実行は別売り¥800の追加課金として提供される。
+- 価格:無料(会話数20件まで)。[Chapper Proは買い切り¥1,500](https://apps.apple.com/jp/app/chapper-ai-lm-studio-client/id6760984679)。現在のApp Store掲載情報によれば、オンデバイスのローカル推論は別売りアプリ内課金¥800。
+- 対応環境：iPhone（iOS 17以降）、iPad（iPadOS 17以降）、Appleシリコン搭載Mac（macOS 14以降）とApple Vision Pro（visionOS 1.0以降）ではiPadアプリとして動作。AndroidとWindows版はありません。
+- 機能：エージェントモード（1.4.0）、MCPツール、サンドボックスシェル「C.A.S.H.」、ペルソナ、構造化JSON出力、TXT・PDF・HTML・Markdown・JSON・CSV・XMLへの書き出し、読み上げ、APIリクエスト検証ラボ。
+- プライバシー：開発元はアカウント不要でデータを収集しないと説明しています。チャットは端末内か設定したサーバーにのみ送られ、iCloud同期は任意です。
+- 評価は少数です。米国App Storeで11件、5点中3.3で、強い結論を出すには母数が足りません。
+- 最新の更新：Prevolutは2026年12月13日にChapperのプライバシーポリシーと利用規約を更新し、サイトにはバージョン1.4.0と記載されています（公開日は未公表）。App Storeの掲載は2026年8月6日の1.3.1でした。初版の公開は2026年3月31日です。
+- 開発元は[Prevolut Ltd](https://prevolut.uk/products/chapper/)で、イングランドおよびウェールズの登記会社（Companies House番号17058766）です。名称は銀行アプリのRevolutに似ていますが、無関係の別会社です。
+- [Apple App Storeから無料でChapperを入手](https://apps.apple.com/jp/app/chapper-ai-lm-studio-client/id6760984679)します。無料プランでは会話数20件までアプリを試すことができ、Pro購入の判断材料になります。
+- 既にMacやPCで[LM Studio](https://lmstudio.ai/)や[Ollama](https://ollama.com/)を運用している場合は、そのサーバーのアドレスにChapperを接続するのが最も早くチャットを動かす方法です。別のコンピューターなしでスマートフォン上に直接モデルを実行させたい場合は、追加のアプリ内課金「On Device Local Inference」(¥800)が必要です。
+- サーバーモードでは、LM Studioでモデルを読み込んでローカルサーバーを起動し、[Serve on Local Network](https://lmstudio.ai/docs/developer/core/server/serve-on-network)をオンにします。次にChapperにパソコンのネットワークアドレスとポート（既定は1234）を入力します。Ollama、llama.cpp、OpenAI互換エンドポイントも同様です。端末上のモードではAppleのFoundation Modelを選ぶか、MLXモデルをダウンロードします。
+- 会話20件あれば合うかどうかは判断できます。開発元によると、[Chapper Pro（¥1,500、買い切り）](https://apps.apple.com/jp/app/chapper-ai-lm-studio-client/id6760984679)は上限をなくし、チャット内MCPツール、C.A.S.H.、ライブビジョン、長期記憶、全書き出し形式、詳細なサンプリング設定、構造化出力、iCloud同期を追加します。端末上のモデルは含まれません。
+- iCloud同期は任意です。プライバシーポリシーによると、会話はご自身のApple AccountのプライベートなiCloudデータベースに保存され、Prevolutはアクセスできません。
+- 価格、Proと端末上推論の課金の範囲、対応モデルは更新で変わることがあります。購入前にアプリか[chapper.app](https://chapper.app/)で確認してください。
+- **Chapperは無料アプリに加え、主に2つの買い切りがあります。** Chapper Proは自分のサーバーを使う用途、Local On-Device Inferenceは端末上のモデル向けです。両方をまとめたChapper Pro Suiteもあります。価格は日本の[App Store](https://apps.apple.com/jp/app/chapper-ai-lm-studio-client/id6760984679)の表示で、他の国では現地通貨になります。
+- 会話無制限、MCP、C.A.S.H.、ライブビジョン、記憶、分析、iCloud同期、全書き出し形式
+- 端末上のApple Foundation ModelsとMLXモデル。Proには含まれない
+- ProとLocal On-Device Inferenceをまとめて購入
+- Prevolutはいずれも買い切りで定期課金はないとしています。開発元によると多くの地域でSuiteは個別購入の合計より安くなります。Suiteの価格はApp Storeのアプリ内課金一覧にはありませんでした。価格は変わることがあるため[App Store](https://apps.apple.com/jp/app/chapper-ai-lm-studio-client/id6760984679)で確認してください。
+- 端末上推論を購入すると、Apple Intelligence対応機の**Apple Foundation Models**と、ダウンロード式の**MLX**モデルを実行できます。開発元はGemma、Qwen、Llama、Mistral、GLMなどでツール呼び出しに対応するとしています。モデルはHugging Faceから取得し、以後はオフラインで動きます。140以上のモデルを揃えるPrivate LLMと違い、固定のモデル一覧は公開されていません。
+- サーバー経由のチャット(LM Studio/Ollama)にはそのサーバーへのネットワーク経路が必要。オンデバイスチャットには別売り¥800の追加課金が必要。
+- 開発元によると、1.4.0ではiPadで会話一覧と会話が左右に並びます。
+- iPadアプリとして動作。macOS 14.0以降とApple M1以降のチップが必要です。
+- App Storeには「iPad用に設計。macOSでは未検証」と表示されています。
+- iPadアプリとして動作。visionOS 1.0以降。
+- Androidで似たクライアントを探すなら[RikkaHub](https://github.com/rikkahub/rikkahub)か[AnythingLLM Mobile](https://anythingllm.com/mobile)を検討してください。
+- **Prevolut Ltdは、Chapperはアカウント不要でデータを収集しないと説明しています。** プライバシーポリシーによると、会話は端末内か設定したサーバーにのみ送られ、iCloud同期は任意です。ウェブ検索やモデル取得など一部の機能は外部サービスに接続します。
+- **開発元のApp Store説明文によると、第三者トラッキングはありません。** このレビューはその説明に基づくもので、クローズドソースのアプリの通信を独自に監査したものではありません。
+- **iCloud同期は任意です。** 開発元によると、同期した会話はご自身のApple Accountのプライベートなストレージに入り、Prevolutには送られません。
+- **インターネットを使う機能もあります。** プライバシーポリシーによると、ウェブ検索は選んだ検索サービス（DuckDuckGo、Brave Search、Google）に問い合わせを送り、モデルはHugging Faceから取得します。
+- **Chapperはイングランドおよびウェールズで登録番号17058766の[Prevolut Ltd](https://prevolut.uk/products/chapper/)が開発しています。** App Storeでの公開は2026年3月31日です。
+- **バージョン1.2.0。** C.A.S.H.シェル、JSON Lab、画像認識、ファイルアップロードを追加。
+- **バージョン1.3.0（5月20日）。** 端末上モデルとApple Foundation Modelsに対応。1.3.1は2026年8月6日に公開。
+- **バージョン1.4.0。** 開発元によると、1回答あたり最大20回のツール実行を行うエージェントモード、端末上のツール呼び出し、iOS 26でのバックグラウンド応答、Pro Suiteが加わりました。
+- 1.3.1までの日付はApp Storeのバージョン履歴によります。開発元は1.4.0の公開日を公表しておらず、このレビューの更新時点でApp Storeは1.3.1を表示していました。
+- MCPツール、ペルソナ、長期記憶、構造化JSON出力、複数の書き出し形式で高度な用途に対応します。
+- Proは¥1,500、端末上のモデルは¥800の別購入です。
+- iPhoneとiPadで動き、AppleシリコンMacとVision ProではiPadアプリとして動作します。
+- サーバークライアント機能のみが必要なユーザーは、¥800のオンデバイス追加課金を完全にスキップできる。
+- 無料・Pro・端末上・Suiteは単一価格より比較しにくく、Proに端末上機能は含まれません。
+- iPhone/iPad（Mac、Vision Proも）
+- 無料（20件）/ Pro ¥1,500 / 端末上 ¥800
+- LM Studio、Ollama、llama.cpp、OpenAI互換。端末上はMLX（有料）
+- [Locally](/ja/power-local-llm/locally-ai-review)
+- 端末上のMLXモデル。LM Link経由でPCのLM Studio
+- LM Studio公式アプリ。LM LinkはLM Studioアカウントが必要
+- [Backyard AI（終了）](/ja/power-local-llm/backyard-ai-review-local-roleplay-2026)
+- ローカルやクラウドのバックエンド、キャラクターカード
+- [LLM Farm](/ja/power-local-llm/llm-farm-review)
+- App StoreとTestFlightになく、2026年1月30日以降更新なし
+- [Layla](/ja/power-local-llm/layla-review)
+- マルチプラットフォームのコンパニオン。Chapperより高価
+- [Maid](/ja/power-local-llm/maid-review)
+- 端末上GGUF。Ollama、OpenAI、Anthropicなどにも接続
+- ローカルと遠隔の両対応。3.0.0以降はAndroidのみ
+- [RikkaHub](/ja/power-local-llm/rikkahub-review)
+- クラウドAPIか自分のOllama/LM Studioサーバー
+- サーバー接続用のAndroidクライアント。端末上モデルなし
+- [AnythingLLM Mobile](/ja/power-local-llm/anythingllm-mobile-review)
+- AnythingLLMのワークスペース向けで汎用ではない
+- 他のアプリの対応環境・価格・機能はよく変わるため、各ページで確認してください。PromptQuorumはChapperをこれらと並べてテストしていません。
+- **MacやPCですでにLM StudioやOllamaを使っている方。** Chapperの中心的な価値は、稼働中のサーバー向けのモバイル画面であり、主にそのために設計されています。
+- **サーバー型と端末上の両方を1つのアプリで使いたいAppleユーザー。** 両方の購入（またはPro Suite）が必要で、単機能アプリより多くの使い方に対応します。
+- **MCPツール、ペルソナ、構造化JSON出力を使いたい上級者。** Proには多くの機能があり、ローカルAI環境を自動化したい方に役立ちます。
+- **新しいアプリでもかまわない方。** 米国App Storeの評価は11件、初版は2026年3月で、公開実績はまだ短いです。
+- **購入1回でサーバーなしの端末上チャットをしたい方。** Chapperは端末上推論をProと別売りにし、サーバー接続が中心です。[PocketPal AI](/ja/power-local-llm/pocketpal-ai-review)（無料）か[Private LLM](/ja/power-local-llm/private-llm-review)（¥800の買い切り）が合います。
+- **長い公開実績を求める方。** Chapperは2026年3月からApp Storeにあり評価は11件、Private LLMは2023年からあります。
+- Chapperは無料で会話は20件までです。日本のApp Storeでは[Chapper Proが¥1,500の買い切り](https://apps.apple.com/jp/app/chapper-ai-lm-studio-client/id6760984679)、Local On-Device Inferenceは¥800の別の買い切りです。両方を含むPro Suiteもあり、価格はアプリ内に表示されます。
+- ¥800のLocal On-Device Inferenceを別途購入した場合のみです。MLXモデルと、対応機ではApple Foundation Modelsを使います。それ以外は、別の場所で動くLM Studio、Ollama、llama.cppサーバー、OpenAI互換エンドポイントに接続します。
+- Prevolutのプライバシーポリシーは、Chapperが個人データを収集せず分析SDKも含まないと述べ、App Storeのラベルは「データの収集なし」です。チャットは設定したサーバーにのみ送られるか端末内に残ります。ウェブ検索とモデル取得は外部サービスに接続します。このレビューは通信内容を監査していません。
+- [PocketPal AI](/ja/power-local-llm/pocketpal-ai-review)は無料のオープンソースで、サーバーなしで端末上でモデルを動かします。Chapperは主にLM Studio、Ollama、OpenAI互換サーバーのクライアントで、端末上モードは¥800の別購入です。無料の端末上チャットならPocketPal AI、ローカルサーバーがあるならChapperが向いています。
+- 米国App StoreではChapperは11件の評価で5点中3.3です。とても少ないため、良し悪しどちらの根拠にも弱いです。
+- C.A.S.H.（Chapper Adaptive Shell Host）は、自分やモデルが端末上でコマンドを実行できるサンドボックス型のシェル環境です。1.2.0で登場し、Chapper Proの機能です。PromptQuorumは機能や安全性の境界をテストしていません。
+- ChapperをLM Studioに接続するには？
+- LM Studioでモデルを読み込んでローカルサーバーを起動し、[Serve on Local Network](https://lmstudio.ai/docs/developer/core/server/serve-on-network)をオンにします。両方の端末を同じネットワークに置き、Chapperにパソコンのアドレスとポート（既定は1234）を入力します。他の端末から接続できる場合、LM Studioは認証の有効化を勧めています。
+- ChapperとLM Studio公式のLocallyはどう違いますか？
+- [Locally](/ja/power-local-llm/locally-ai-review)はLM Studioの無料アプリです。[LM Link](https://lmstudio.ai/blog/locally-lm-link)でiPhoneやiPadをパソコンのLM Studioに接続し、LM Studioによればエンドツーエンドで暗号化されますが、LM Studioアカウントが必要です。Chapperはアカウント不要で、Ollama、llama.cppなどOpenAI互換サーバーにも接続できます。
+- 離れたサーバーでChapperのウェブ検索が遅いのはなぜですか？
+- アプリ内検索はスマートフォンで実行されるため、結果のたびに自宅のパソコンへ戻り、プロンプトを再処理します。App Storeのレビューではモバイル回線で長く待つとの報告がありました。開発元は、1.4.0で往復が減ると回答し、LM StudioのMCP連携でPC側でツールを実行する方法を勧めています。
+- Chapperは、すでにLM StudioやOllamaを使いAppleのクライアントが欲しい人には機能豊富な選択肢です。MCPツール、エージェントモード、ペルソナ、構造化出力、複数の書き出し形式があります。大きな難点は料金体系です。無料版は会話20件まで、Proは¥1,500、端末上モデルは別に¥800かかります。[PocketPal AI](/ja/power-local-llm/pocketpal-ai-review)は無料、[Private LLM](/ja/power-local-llm/private-llm-review)は¥800の買い切りです。公開実績も短く、初版は2026年
+- [App Store上のChapper](https://apps.apple.com/jp/app/chapper-ai-lm-studio-client/id6760984679) — 価格、アプリ内課金、プラットフォーム互換性、評価、バージョン情報。
+- [LM Studioドキュメント：Serve on Local Network](https://lmstudio.ai/docs/developer/core/server/serve-on-network)と[LM Linkの発表](https://lmstudio.ai/blog/locally-lm-link)。
+- [Private LLMレビュー](/ja/power-local-llm/private-llm-review) — 定額¥800で完全オンデバイス、140以上の厳選モデルを備えたAppleアプリ。
+- O Chapper, da [Prevolut Ltd](https://prevolut.uk/products/chapper/), é um app para iPhone e iPad para conversar com modelos de IA locais e auto-hospedados; como app de iPad, ele também roda em Macs com Apple Silicon e no Apple Vision Pro. O download é grátis com limite de 20 conversas. [O Chapper Pr
+- Chapper 2026: grátis com limite de 20 conversas, Pro por R$ 59,90 (compra única), complemento de inferência local por R$ 29,90. Cliente LM Studio e Ollama para iPhone/iPad/Mac — preços, privacidade e alternativas.
+- **O Chapper é um app para iPhone e iPad que você pode testar de graça, da [Prevolut Ltd](https://prevolut.uk/products/chapper/), feito principalmente como cliente de LM Studio, Ollama, servidor llama.cpp e endpoints compatíveis com OpenAI; o Chapper Pro custa R$ 59,90 uma única vez e a inferência no
+- Por padrão, não. O Chapper é principalmente um cliente que conecta seu iPhone ou iPad ao LM Studio, Ollama, um servidor llama.cpp ou um endpoint compatível com OpenAI em outra máquina. A inferência no aparelho é uma compra separada de R$ 29,90. O app é grátis com 20 conversas e o Chapper Pro custa R
+- Grátis até 20 conversas; o Chapper Pro é uma compra única de R$ 59,90.
+- Inferência no aparelho é uma compra separada de R$ 29,90, fora do Pro.
+- Backends: LM Studio, Ollama, servidor llama.cpp e APIs compatíveis com OpenAI.
+- App de iPhone e iPad, também em Macs com Apple Silicon e Vision Pro; sem app para Android ou Windows.
+- O desenvolvedor afirma não exigir conta nem coletar dados; o iCloud é opcional.
+- O Chapper é um app gratuito com camada de teste e Pro por R$ 59,90 para iPhone/iPad/Mac da Prevolut Ltd, projetado principalmente como cliente para LM Studio, Ollama, servidor llama.cpp e endpoints compatíveis com OpenAI, com inferência realmente no dispositivo como complemento separado por R$ 29,90
+- Preço: grátis com limite de 20 conversas; [o Chapper Pro custa R$ 59,90](https://apps.apple.com/br/app/chapper-ai-lm-studio-client/id6760984679) em compra única; a inferência local no dispositivo é uma compra separada dentro do app por R$ 29,90, segundo a listagem atual da App Store.
+- Plataformas: iPhone (iOS 17+), iPad (iPadOS 17+) e o app de iPad em Macs com Apple Silicon (macOS 14+) e no Apple Vision Pro (visionOS 1.0+). Sem app para Android ou Windows.
+- Recursos: modo agente (versão 1.4.0), ferramentas MCP, o shell isolado "C.A.S.H.", personas, saída JSON estruturada, exportação em TXT, PDF, HTML, Markdown, JSON, CSV e XML, leitura em voz alta e um laboratório de requisições de API.
+- Privacidade: segundo o desenvolvedor, não é preciso conta e nenhum dado é coletado; as conversas ficam no aparelho ou vão para o servidor que você configurar, e a sincronização com o iCloud é opcional.
+- Poucas avaliações: 3,3 de 5 estrelas com 11 avaliações na App Store dos EUA, amostra pequena demais para conclusões firmes.
+- Última atualização: a Prevolut atualizou a política de privacidade e os termos do Chapper em 13 de dezembro de 2026, e o site indica a versão 1.4.0 (sem data de lançamento). A App Store mostrava a 1.3.1, de 6 de agosto de 2026. A primeira versão saiu em 31 de março de 2026.
+- Ele é desenvolvido pela [Prevolut Ltd](https://prevolut.uk/products/chapper/), registrada na Inglaterra e no País de Gales (número 17058766 na Companies House). O nome lembra o do app bancário Revolut, mas são empresas sem relação.
+- Baixe o [Chapper gratuitamente na App Store da Apple](https://apps.apple.com/br/app/chapper-ai-lm-studio-client/id6760984679). A camada gratuita permite testar o app com limite de 20 conversas antes de decidir comprar o Pro.
+- Se você já usa [LM Studio](https://lmstudio.ai/) ou [Ollama](https://ollama.com/) em um Mac ou PC, conecte o Chapper ao endereço desse servidor para o caminho mais rápido até um chat funcionando. Se quiser que o modelo rode diretamente no seu celular sem um computador separado, precisará da compra a
+- No modo servidor, carregue um modelo no LM Studio, inicie o servidor local e ative [Serve on Local Network](https://lmstudio.ai/docs/developer/core/server/serve-on-network). Depois informe no Chapper o endereço de rede do computador e a porta (1234 por padrão). Ollama, llama.cpp e endpoints compatív
+- O limite de 20 conversas basta para saber se o app serve. O [Chapper Pro (R$ 59,90, compra única)](https://apps.apple.com/br/app/chapper-ai-lm-studio-client/id6760984679) remove o limite e acrescenta, segundo o desenvolvedor, ferramentas MCP no chat, C.A.S.H., visão ao vivo, memória de longo prazo, 
+- A sincronização com o iCloud é opcional. Segundo a política de privacidade, as conversas ficam no banco de dados privado do iCloud da sua própria conta Apple, ao qual a Prevolut não tem acesso.
+- Preços, a divisão entre o Pro e a compra de inferência no aparelho e os modelos aceitos podem mudar entre atualizações. Confirme no app ou em [chapper.app](https://chapper.app/) antes de comprar.
+- **O Chapper tem duas compras únicas principais além do app grátis.** O Chapper Pro cobre o uso com seus servidores, e o Local On-Device Inference cobre os modelos no aparelho. O desenvolvedor também oferece o Chapper Pro Suite, que junta os dois. Os preços são da [App Store](https://apps.apple.com/b
+- Chats ilimitados, MCP, C.A.S.H., visão ao vivo, memória, estatísticas, iCloud e todas as exportações
+- R$ 29,90 (compra única, separada do Pro)
+- Apple Foundation Models e modelos MLX baixáveis no aparelho; não faz parte do Pro
+- Pro e Local On-Device Inference em uma só compra
+- A Prevolut descreve as compras como únicas, sem assinatura. Segundo o desenvolvedor, a Suite custa menos que as duas compras separadas em muitas regiões; o preço dela não aparecia entre as compras no app na App Store. Os preços podem mudar: confira a [App Store](https://apps.apple.com/br/app/chapper
+- Com a compra de inferência no aparelho, o Chapper roda **Apple Foundation Models** em aparelhos compatíveis com Apple Intelligence e modelos **MLX** para download. O desenvolvedor cita Gemma, Qwen, Llama, Mistral e GLM entre as famílias com chamada de ferramentas; os modelos vêm do Hugging Face e de
+- O chat baseado em servidor (LM Studio/Ollama) precisa de um caminho de rede até esse servidor; o chat no dispositivo precisa do complemento separado de R$ 29,90.
+- Segundo o desenvolvedor, a versão 1.4.0 mostra lista de chats e conversa lado a lado no iPad.
+- Roda como app de iPad; requer macOS 14.0 ou posterior e chip Apple M1 ou mais novo.
+- A App Store informa: "Projetado para iPad. Não verificado para macOS."
+- Roda como app de iPad; visionOS 1.0 ou posterior.
+- Para um cliente parecido no Android, veja o [RikkaHub](https://github.com/rikkahub/rikkahub) ou o [AnythingLLM Mobile](https://anythingllm.com/mobile).
+- **Segundo a Prevolut Ltd, o Chapper não exige conta nem coleta dados.** A política de privacidade diz que as conversas ficam no aparelho ou vão para o servidor que você configurar, e que o iCloud é opcional. Alguns recursos, como busca na web e download de modelos, acessam serviços externos.
+- **Sem rastreamento de terceiros, segundo a descrição do desenvolvedor na App Store.** Esta análise se baseia nessa afirmação, não em auditoria independente do tráfego de rede do app de código fechado.
+- **A sincronização com o iCloud é opcional.** Segundo o desenvolvedor, as conversas sincronizadas vão para o banco privado do iCloud da sua conta Apple, não para a Prevolut.
+- **Alguns recursos usam a internet.** A busca na web envia consultas ao provedor escolhido (DuckDuckGo, Brave Search ou Google), e os modelos são baixados do Hugging Face, segundo a política de privacidade.
+- **O Chapper é desenvolvido pela [Prevolut Ltd](https://prevolut.uk/products/chapper/), registrada na Inglaterra e no País de Gales sob o número 17058766.** O app apareceu na App Store em 31 de março de 2026.
+- **Versão 1.2.0.** Trouxe o shell C.A.S.H., o JSON Lab, visão e envio de arquivos.
+- **Versão 1.3.0 (20 de maio).** Trouxe modelos no aparelho e Apple Foundation Models; a 1.3.1 veio em 6 de agosto de 2026.
+- **Versão 1.4.0.** Modo agente com até 20 rodadas de ferramentas por resposta, chamada de ferramentas no aparelho, respostas em segundo plano no iOS 26 e a Pro Suite, segundo o desenvolvedor.
+- As datas até a 1.3.1 vêm do histórico de versões da App Store. O desenvolvedor não publicou a data de lançamento da 1.4.0; a App Store ainda mostrava a 1.3.1 quando esta análise foi atualizada.
+- Ferramentas MCP, personas, memória de longo prazo, saída JSON estruturada e vários formatos de exportação atendem usos avançados.
+- O Pro custa R$ 59,90 e os modelos no aparelho são uma compra separada de R$ 29,90.
+- Roda no iPhone e no iPad, e como app de iPad em Macs com Apple Silicon e no Vision Pro.
+- Usuários que só precisam da função de cliente-servidor podem pular completamente o complemento no dispositivo de R$ 29,90.
+- Grátis, Pro, no aparelho e Suite são mais difíceis de comparar que um preço único; o Pro não inclui o modo local.
+- iPhone/iPad (também Mac, Vision Pro)
+- Grátis (20 chats) / Pro R$ 59,90 / local R$ 29,90
+- LM Studio, Ollama, llama.cpp, compatível OpenAI; MLX no aparelho (pago)
+- Sobretudo cliente de servidor; o modo local é outra compra
+- Grátis, código aberto; compra Plus opcional
+- Qualquer arquivo GGUF, no aparelho
+- No aparelho desde o início, sem servidor
+- [Locally](/pt/power-local-llm/locally-ai-review)
+- Modelos MLX no aparelho; LM Studio do computador via LM Link
+- App do próprio LM Studio; LM Link exige conta LM Studio
+- Mais de 140 modelos selecionados no aparelho
+- Um preço fixo, só no aparelho
+- Era um app de roleplay; a análise explica o encerramento
+- Interfaces web auto-hospedadas
+- Backends locais ou na nuvem, fichas de personagem
+- Ecossistema de roleplay, não um app móvel nativo
+- [LLM Farm](/pt/power-local-llm/llm-farm-review)
+- GGUF via llama.cpp, no aparelho
+- Fora da App Store e do TestFlight; sem atualização desde 30 de janeiro de 2026
+- [Layla](/pt/power-local-llm/layla-review)
+- R$ 129,90 mais compras no app
+- GGUF no aparelho; roleplay, mais de 100 vozes
+- App de companhia multiplataforma; custa mais que o Chapper
+- [Maid](/pt/power-local-llm/maid-review)
+- Grátis, código aberto (MIT)
+- GGUF no aparelho; remoto Ollama, OpenAI, Anthropic e outros
+- Local e remoto, só Android desde a versão 3.0.0
+- [RikkaHub](/pt/power-local-llm/rikkahub-review)
+- APIs na nuvem ou seu servidor Ollama/LM Studio
+- Cliente Android para servidores; sem modelos no aparelho
+- [AnythingLLM Mobile](/pt/power-local-llm/anythingllm-mobile-review)
+- Android (fora da App Store)
+- GGUF no aparelho ou sua instância AnythingLLM
+- Para espaços AnythingLLM, não é um cliente geral
+- Plataformas, preços e recursos de outros apps mudam com frequência; confira cada página antes de decidir. A PromptQuorum não testou o Chapper lado a lado com esses apps.
+- **Quem já usa LM Studio ou Ollama em um Mac ou PC.** O principal valor do Chapper é uma interface móvel para um servidor que você já tem rodando; é para isso que ele foi feito.
+- **Usuários Apple que querem um só app para chat com servidor e no aparelho.** Exige as duas compras (ou a Pro Suite) e cobre mais fluxos que um app de função única.
+- **Usuários avançados que querem ferramentas MCP, personas e saída JSON estruturada.** O Pro tem uma longa lista de recursos, útil para automatizar sua configuração de IA local.
+- **Quem aceita um app jovem.** Com 11 avaliações na App Store dos EUA e primeira versão em março de 2026, o histórico público é curto.
+- **Quem quer uma única compra e chat no aparelho sem servidor.** O Chapper vende a inferência local separada do Pro e é voltado a servidores. O [PocketPal AI](/pt/power-local-llm/pocketpal-ai-review) (grátis) ou o [Private LLM](/pt/power-local-llm/private-llm-review) (R$ 29,90 uma vez) atendem melhor
+- **Quem espera um longo histórico público.** O Chapper está na App Store desde março de 2026 com 11 avaliações; o Private LLM está lá desde 2023.
+- O Chapper é grátis com limite de 20 conversas. O [Chapper Pro é uma compra única de R$ 59,90](https://apps.apple.com/br/app/chapper-ai-lm-studio-client/id6760984679) e o Local On-Device Inference é outra compra única de R$ 29,90, segundo a App Store do Brasil. Há também a Pro Suite com os dois; o pr
+- Só com a compra separada Local On-Device Inference de R$ 29,90, que usa modelos MLX e, em aparelhos compatíveis, Apple Foundation Models. Caso contrário, o Chapper se conecta ao LM Studio, Ollama, um servidor llama.cpp ou um endpoint compatível com OpenAI rodando em outro lugar.
+- A política de privacidade da Prevolut diz que o Chapper não coleta dados pessoais nem inclui SDK de análise, e o rótulo da App Store informa "Dados não coletados". As conversas vão só para o servidor configurado ou ficam no aparelho. Busca na web e download de modelos acessam serviços externos. Esta
+- O [PocketPal AI](/pt/power-local-llm/pocketpal-ai-review) é grátis, de código aberto e roda modelos no aparelho sem servidor. O Chapper é principalmente um cliente para LM Studio, Ollama e servidores compatíveis com OpenAI; o modo local é uma compra separada de R$ 29,90. Escolha o PocketPal AI para 
+- Na App Store dos EUA, o Chapper tem 3,3 de 5 estrelas com 11 avaliações. É uma amostra muito pequena e não é um sinal forte em nenhum sentido.
+- C.A.S.H. (Chapper Adaptive Shell Host) é um ambiente de shell isolado em que você ou um modelo executam comandos no aparelho. Chegou na versão 1.2.0 e faz parte do Chapper Pro. A PromptQuorum não testou suas capacidades nem seus limites de segurança.
+- Como conecto o Chapper ao LM Studio?
+- No LM Studio, carregue um modelo, inicie o servidor local e ative [Serve on Local Network](https://lmstudio.ai/docs/developer/core/server/serve-on-network). No Chapper, informe o endereço de rede do computador e a porta (1234 por padrão), com os dois aparelhos na mesma rede. O LM Studio recomenda at
+- Qual a diferença entre o Chapper e o Locally, app do próprio LM Studio?
+- O [Locally](/pt/power-local-llm/locally-ai-review) é o app grátis do LM Studio; o recurso [LM Link](https://lmstudio.ai/blog/locally-lm-link) conecta um iPhone ou iPad ao LM Studio no seu computador, com criptografia de ponta a ponta segundo o LM Studio, e exige conta LM Studio. O Chapper não pede c
+- Por que a busca na web do Chapper pode ser lenta com servidor remoto?
+- A busca roda no celular, então cada resultado volta ao computador de casa, que processa o prompt de novo; um usuário da App Store relatou longas esperas na rede móvel. O desenvolvedor respondeu que a versão 1.4.0 reduz essas idas e voltas e sugeriu rodar as ferramentas no PC pelas integrações MCP do
+- O Chapper é uma opção cheia de recursos para quem já usa LM Studio ou Ollama e quer um cliente na Apple: ferramentas MCP, modo agente, personas, saída estruturada e vários formatos de exportação. O principal atrito é a estrutura de preços. A camada grátis para em 20 conversas, o Pro custa R$ 59,90 e
+- [Chapper na App Store](https://apps.apple.com/br/app/chapper-ai-lm-studio-client/id6760984679) — preço, compras dentro do app, compatibilidade de plataformas, avaliações e notas de versão.
+- [Documentação do LM Studio: Serve on Local Network](https://lmstudio.ai/docs/developer/core/server/serve-on-network) e [anúncio do LM Link](https://lmstudio.ai/blog/locally-lm-link).
+- [Análise do Private LLM](/pt/power-local-llm/private-llm-review) — um app da Apple com preço fixo de R$ 29,90, totalmente no dispositivo, com mais de 140 modelos curados.
+- تطبيق Chapper من [Prevolut Ltd](https://prevolut.uk/products/chapper/) هو تطبيق لآيفون وآيباد للمحادثة مع نماذج AI محلية أو مستضافة ذاتيًا، ويعمل أيضًا بصفته تطبيق آيباد على أجهزة Mac بمعالجات Apple وعلى Apple Vision Pro. التنزيل مجاني بحد 20 محادثة. [سعر Chapper Pro هو 9.99 دولارًا لمرة واحدة](http
+- **تطبيق Chapper من [Prevolut Ltd](https://prevolut.uk/products/chapper/) لآيفون وآيباد يمكن تجربته مجانًا، وهو في الأساس عميل لـLM Studio وOllama وخادم llama.cpp والنقاط المتوافقة مع OpenAI؛ سعر Chapper Pro هو 9.99 دولارًا لمرة واحدة، والاستدلال على الجهاز شراء منفصل بسعر 4.99 دولارًا.** تقف الفئة ا
+- ليس افتراضيًا. Chapper في الأساس عميل يصل آيفون أو آيباد بـLM Studio أو Ollama أو خادم llama.cpp أو نقطة متوافقة مع OpenAI على جهاز آخر. الاستدلال على الجهاز شراء منفصل داخل التطبيق بسعر 4.99 دولارًا. التطبيق مجاني حتى 20 محادثة، وChapper Pro بسعر 9.99 دولارًا لمرة واحدة.
+- مجاني حتى 20 محادثة؛ Chapper Pro بسعر 9.99 دولارًا لمرة واحدة.
+- الاستدلال على الجهاز شراء منفصل بـ4.99 دولارًا وليس ضمن Pro.
+- الخلفيات: LM Studio وOllama وllama.cpp وواجهات متوافقة مع OpenAI.
+- لآيفون وآيباد، ويعمل على Mac وVision Pro؛ لا توجد نسخة لأندرويد أو ويندوز.
+- يقول المطور إنه لا يلزم حساب ولا تُجمع بيانات؛ مزامنة iCloud اختيارية.
+- المنصات: آيفون (iOS 17+)، وآيباد (iPadOS 17+)، وتطبيق آيباد على أجهزة Mac بمعالجات Apple (macOS 14+) وApple Vision Pro (visionOS 1.0+). لا توجد نسخة لأندرويد أو ويندوز.
+- الميزات: وضع الوكيل (الإصدار 1.4.0)، وأدوات MCP، وبيئة الأوامر المعزولة «C.A.S.H.»، والشخصيات، ومخرجات JSON منظمة، والتصدير إلى TXT وPDF وHTML وMarkdown وJSON وCSV وXML، وتحويل النص إلى كلام، ومختبر لطلبات API.
+- الخصوصية: يقول المطور إنه لا يلزم حساب ولا تُجمع بيانات؛ تبقى المحادثات على الجهاز أو تذهب إلى الخادم الذي تضبطه، ومزامنة iCloud اختيارية.
+- التقييمات قليلة: 3.3 من 5 من 11 تقييمًا في App Store الأمريكي، وهي عينة أصغر من أن تسمح باستنتاجات قوية.
+- آخر تحديث: حدّثت Prevolut سياسة خصوصية Chapper وشروطه في 13 ديسمبر 2026، ويذكر موقعها الإصدار 1.4.0 (دون تاريخ إصدار). كانت صفحة App Store تعرض 1.3.1 بتاريخ 6 أغسطس 2026. صدر الإصدار الأول في 31 مارس 2026.
+- تطوّره شركة [Prevolut Ltd](https://prevolut.uk/products/chapper/) المسجلة في إنجلترا وويلز (رقم Companies House هو 17058766). الاسم يشبه تطبيق Revolut المصرفي، لكن الشركتين لا علاقة بينهما.
+- في وضع الخادم، حمّل نموذجًا في LM Studio وشغّل الخادم المحلي وفعّل [Serve on Local Network](https://lmstudio.ai/docs/developer/core/server/serve-on-network). ثم أدخل في Chapper عنوان الحاسوب على الشبكة والمنفذ (1234 افتراضيًا). تتصل Ollama وllama.cpp والنقاط المتوافقة مع OpenAI بالطريقة نفسها. في وض
+- حد 20 محادثة يكفي للحكم على ملاءمة التطبيق. يزيل [Chapper Pro (9.99 دولارًا لمرة واحدة)](https://apps.apple.com/us/app/chapper-ai-lm-studio-client/id6760984679) الحد، ويضيف حسب المطور أدوات MCP داخل المحادثة وC.A.S.H. والرؤية المباشرة والذاكرة طويلة المدى وكل صيغ التصدير والتحكم المتقدم في العينات و
+- مزامنة iCloud اختيارية. تقول سياسة الخصوصية إن المحادثات تُحفظ في قاعدة iCloud الخاصة بحساب Apple الخاص بك، ولا تصل إليها Prevolut.
+- قد تتغير الأسعار وتقسيم الميزات بين Pro وشراء الاستدلال على الجهاز والنماذج المدعومة مع التحديثات. تحقق من التفاصيل في التطبيق أو على [chapper.app](https://chapper.app/) قبل الشراء.
+- **في Chapper عمليتا شراء رئيسيتان لمرة واحدة فوق التطبيق المجاني.** يغطي Chapper Pro العمل مع خوادمك، ويغطي Local On-Device Inference النماذج على الجهاز. ويقدّم المطور أيضًا Chapper Pro Suite التي تجمعهما. الأسعار من [App Store الأمريكي](https://apps.apple.com/us/app/chapper-ai-lm-studio-client/id67
+- محادثات بلا حد، MCP، C.A.S.H.، رؤية مباشرة، ذاكرة، تحليلات، iCloud، كل صيغ التصدير
+- Apple Foundation Models ونماذج MLX القابلة للتنزيل على الجهاز؛ ليست ضمن Pro
+- Pro وLocal On-Device Inference في شراء واحد
+- تصف Prevolut عمليات الشراء بأنها لمرة واحدة دون اشتراك. ويقول المطور إن الحزمة أرخص من الشراءين منفصلين في مناطق كثيرة؛ ولم يظهر سعرها ضمن المشتريات داخل التطبيق في App Store الأمريكي. قد تتغير الأسعار، فراجع [App Store](https://apps.apple.com/us/app/chapper-ai-lm-studio-client/id6760984679).
+- مع شراء الاستدلال على الجهاز يشغّل Chapper **Apple Foundation Models** على أجهزة Apple Intelligence المدعومة ونماذج **MLX** قابلة للتنزيل. يذكر المطور Gemma وQwen وLlama وMistral وGLM ضمن العائلات التي تدعم استدعاء الأدوات؛ تُنزّل النماذج من Hugging Face ثم تعمل دون اتصال. لا توجد قائمة نماذج ثابتة 
+- حسب المطور، يعرض الإصدار 1.4.0 قائمة المحادثات والمحادثة جنبًا إلى جنب على آيباد.
+- يعمل بصفته تطبيق آيباد؛ يتطلب macOS 14.0 أو أحدث وشريحة Apple M1 أو أحدث.
+- يذكر App Store: «مصمم لـiPad. لم يُتحقق منه على macOS».
+- يعمل بصفته تطبيق آيباد؛ visionOS 1.0 أو أحدث.
+- للحصول على عميل مشابه على أندرويد انظر [RikkaHub](https://github.com/rikkahub/rikkahub) أو [AnythingLLM Mobile](https://anythingllm.com/mobile).
+- **تقول Prevolut Ltd إن Chapper لا يحتاج إلى حساب ولا يجمع بيانات.** تنص سياسة الخصوصية على أن المحادثات تبقى على الجهاز أو تذهب إلى الخادم الذي تضبطه، وأن مزامنة iCloud اختيارية. بعض الميزات، مثل البحث في الويب وتنزيل النماذج، تتصل بخدمات خارجية.
+- **لا تتبع من أطراف ثالثة، حسب وصف المطور في App Store.** تعتمد هذه المراجعة على هذا التصريح، لا على تدقيق مستقل لحركة شبكة التطبيق مغلق المصدر.
+- **مزامنة iCloud اختيارية.** يقول المطور إن المحادثات المتزامنة تذهب إلى قاعدة iCloud الخاصة بحساب Apple الخاص بك، لا إلى Prevolut.
+- **بعض الميزات تتصل بالإنترنت.** يرسل البحث في الويب الاستعلامات إلى المزوّد الذي تختاره (DuckDuckGo أو Brave Search أو Google)، وتُنزّل النماذج من Hugging Face حسب سياسة الخصوصية.
+- **تطوّر Chapper شركة [Prevolut Ltd](https://prevolut.uk/products/chapper/) المسجلة في إنجلترا وويلز برقم 17058766.** ظهر التطبيق في App Store في 31 مارس 2026.
+- **الإصدار 1.2.0.** أضاف سير عمل الأوامر C.A.S.H. ومختبر JSON ودعم الرؤية ورفع الملفات.
+- **الإصدار 1.3.0 (20 مايو).** أضاف النماذج المحلية على الجهاز ودعم Apple Foundation Models؛ ثم صدر 1.3.1 في 6 أغسطس 2026.
+- **الإصدار 1.4.0.** حسب المطور: وضع وكيل بما يصل إلى 20 جولة أدوات لكل إجابة، واستدعاء أدوات على الجهاز، وإكمال الردود في الخلفية على iOS 26، وحزمة Pro Suite.
+- التواريخ حتى 1.3.1 من سجل الإصدارات في App Store. لم ينشر المطور تاريخ إصدار 1.4.0، وكانت صفحة App Store لا تزال تعرض 1.3.1 عند تحديث هذه المراجعة.
+- تغطي أدوات MCP والشخصيات والذاكرة طويلة المدى ومخرجات JSON المنظمة وعدة صيغ تصدير استخدامات متقدمة.
+- سعر Pro هو 9.99 دولارًا، والنماذج على الجهاز شراء منفصل بـ4.99 دولارًا.
+- يعمل على آيفون وآيباد، وبصفته تطبيق آيباد على Mac وVision Pro.
+- مقارنة المجاني وPro والجهاز والحزمة أصعب من سعر واحد؛ وPro لا يشمل وضع الجهاز.
+- آيفون/آيباد (وأيضًا Mac وVision Pro)
+- مجاني (20 محادثة) / Pro 9.99$ / على الجهاز 4.99$
+- LM Studio وOllama وllama.cpp ومتوافق OpenAI؛ MLX على الجهاز (مدفوع)
+- عميل خوادم في الأساس؛ وضع الجهاز شراء منفصل
+- مجاني ومفتوح المصدر؛ شراء Plus اختياري
+- على الجهاز منذ البداية دون خادم
+- [Locally](/ar/power-local-llm/locally-ai-review)
+- نماذج MLX على الجهاز؛ وLM Studio في الحاسوب عبر LM Link
+- تطبيق LM Studio نفسه؛ LM Link يتطلب حساب LM Studio
+- أكثر من 140 نموذجًا منتقى على الجهاز
+- سعر ثابت واحد، على الجهاز فقط
+- كان تطبيق لعب أدوار؛ تشرح المراجعة الإغلاق
+- واجهات ويب مستضافة ذاتيًا
+- خلفيات محلية أو سحابية وبطاقات شخصيات
+- منظومة لعب أدوار وليست تطبيقًا أصليًا للهاتف
+- [LLM Farm](/ar/power-local-llm/llm-farm-review)
+- GGUF عبر llama.cpp على الجهاز
+- غير موجود في App Store أو TestFlight؛ بلا تحديث منذ 30 يناير 2026
+- [Layla](/ar/power-local-llm/layla-review)
+- 19.99$ ومشتريات داخل التطبيق
+- GGUF على الجهاز؛ لعب أدوار وأكثر من 100 صوت
+- تطبيق رفيق متعدد المنصات؛ أغلى من Chapper
+- [Maid](/ar/power-local-llm/maid-review)
+- مجاني ومفتوح المصدر (MIT)
+- GGUF على الجهاز؛ وعن بُعد Ollama وOpenAI وAnthropic وغيرها
+- محلي وبعيد، أندرويد فقط منذ الإصدار 3.0.0
+- [RikkaHub](/ar/power-local-llm/rikkahub-review)
+- واجهات سحابية أو خادم Ollama/LM Studio الخاص بك
+- عميل أندرويد للخوادم؛ بلا نماذج على الجهاز
+- [AnythingLLM Mobile](/ar/power-local-llm/anythingllm-mobile-review)
+- أندرويد (ليس في App Store)
+- GGUF على الجهاز أو نسخة AnythingLLM الخاصة بك
+- لمساحات AnythingLLM وليس عميلًا عامًا
+- تتغير منصات التطبيقات الأخرى وأسعارها وميزاتها كثيرًا؛ راجع صفحة كل منها. لم تختبر PromptQuorum تطبيق Chapper جنبًا إلى جنب معها.
+- **من يشغّل LM Studio أو Ollama على Mac أو حاسوب.** القيمة الأساسية لتطبيق Chapper هي واجهة للهاتف لخادم يعمل لديك بالفعل، وهذا هو غرضه الأساسي.
+- **مستخدمو Apple الذين يريدون تطبيقًا واحدًا لمحادثة الخادم والجهاز.** يتطلب ذلك الشراءين (أو Pro Suite)، ويغطي استخدامات أكثر من تطبيق أحادي الغرض.
+- **المستخدمون المتقدمون الذين يريدون أدوات MCP والشخصيات ومخرجات JSON المنظمة.** لفئة Pro قائمة ميزات طويلة تفيد من يريد أتمتة إعداد الذكاء الاصطناعي المحلي.
+- **من يقبلون تطبيقًا حديثًا.** مع 11 تقييمًا في App Store الأمريكي وإصدار أول في مارس 2026، فالسجل العلني قصير.
+- **من يريد شراءً واحدًا ومحادثة على الجهاز دون خادم.** يبيع Chapper الاستدلال على الجهاز منفصلًا عن Pro ويركز على الخوادم. [PocketPal AI](/ar/power-local-llm/pocketpal-ai-review) (مجاني) أو [Private LLM](/ar/power-local-llm/private-llm-review) (4.99 دولارًا مرة واحدة) أنسب.
+- **من يريد سجلًا علنيًا طويلًا.** Chapper موجود في App Store منذ مارس 2026 بـ11 تقييمًا؛ وPrivate LLM منذ 2023.
+- Chapper مجاني بحد 20 محادثة. حسب App Store الأمريكي، [Chapper Pro شراء لمرة واحدة بسعر 9.99 دولارًا](https://apps.apple.com/us/app/chapper-ai-lm-studio-client/id6760984679) وLocal On-Device Inference شراء آخر لمرة واحدة بسعر 4.99 دولارًا. ويقدّم المطور Pro Suite التي تضمهما، ويظهر سعرها داخل التطبيق
+- فقط مع الشراء المنفصل Local On-Device Inference بسعر 4.99 دولارًا، الذي يستخدم نماذج MLX، وApple Foundation Models على الأجهزة المدعومة. وإلا فيتصل Chapper بـLM Studio أو Ollama أو خادم llama.cpp أو نقطة متوافقة مع OpenAI تعمل في مكان آخر.
+- تنص سياسة خصوصية Prevolut على أن Chapper لا يجمع بيانات شخصية ولا يتضمن SDK للتحليلات، وتعرض بطاقة App Store «لم يتم جمع البيانات». تذهب المحادثات إلى الخادم الذي تضبطه فقط أو تبقى على الجهاز. أما البحث في الويب وتنزيل النماذج فيتصلان بخدمات خارجية. لم تدقق هذه المراجعة حركة شبكة التطبيق.
+- [PocketPal AI](/ar/power-local-llm/pocketpal-ai-review) مجاني ومفتوح المصدر ويشغّل النماذج على الجهاز دون خادم. Chapper في الأساس عميل لـLM Studio وOllama والخوادم المتوافقة مع OpenAI، ووضع الجهاز شراء منفصل بـ4.99 دولارًا. اختر PocketPal AI للمحادثة المجانية على الجهاز، وChapper إن كان لديك خادم مح
+- في App Store الأمريكي لدى Chapper 3.3 من 5 من 11 تقييمًا. العينة صغيرة جدًا ولا تعد إشارة قوية في أي اتجاه.
+- C.A.S.H. (Chapper Adaptive Shell Host) بيئة أوامر معزولة تنفّذ فيها أنت أو النموذج أوامر على الجهاز. ظهرت في الإصدار 1.2.0 وهي جزء من Chapper Pro. لم تختبر PromptQuorum قدراتها أو حدودها الأمنية.
+- كيف أصل Chapper بـLM Studio؟
+- في LM Studio حمّل نموذجًا وشغّل الخادم المحلي وفعّل [Serve on Local Network](https://lmstudio.ai/docs/developer/core/server/serve-on-network). ثم أدخل في Chapper عنوان الحاسوب والمنفذ (1234 افتراضيًا) مع وجود الجهازين على الشبكة نفسها. تنصح LM Studio بتفعيل المصادقة إذا كان الخادم متاحًا لأجهزة أخرى
+- ما الفرق بين Chapper وتطبيق Locally من LM Studio؟
+- [Locally](/ar/power-local-llm/locally-ai-review) تطبيق LM Studio المجاني؛ تصل ميزة [LM Link](https://lmstudio.ai/blog/locally-lm-link) آيفون أو آيباد بـLM Studio على حاسوبك، بتشفير من طرف إلى طرف حسب LM Studio، وتتطلب حساب LM Studio. لا يحتاج Chapper إلى حساب ويتصل أيضًا بـOllama وllama.cpp وخوادم أ
+- لماذا قد يكون البحث في الويب بطيئًا في Chapper مع خادم بعيد؟
+- يجري البحث على الهاتف، فيعود كل نتيجة إلى حاسوب المنزل الذي يعالج الطلب من جديد؛ أفاد أحد مقيّمي App Store بانتظار طويل عبر بيانات الهاتف. وردّ المطور بأن الإصدار 1.4.0 يقلل هذه الجولات، ونصح بتشغيل الأدوات على الحاسوب عبر تكاملات MCP في LM Studio.
+- Chapper خيار غني بالميزات لمن يستخدم LM Studio أو Ollama ويريد عميلًا على أجهزة Apple: أدوات MCP ووضع الوكيل والشخصيات والمخرجات المنظمة وعدة صيغ تصدير. العقبة الرئيسية هي بنية الأسعار: تقف الفئة المجانية عند 20 محادثة، وPro بسعر 9.99 دولارًا، والنماذج على الجهاز بـ4.99 دولارًا إضافية، بينما [Pocket
+- [توثيق LM Studio: Serve on Local Network](https://lmstudio.ai/docs/developer/core/server/serve-on-network) و[إعلان LM Link](https://lmstudio.ai/blog/locally-lm-link).
+- Chapper由[Prevolut Ltd](https://prevolut.uk/products/chapper/)开发，是一款用于与本地及自托管AI模型对话的iPhone和iPad应用；它还能以iPad应用形式在Apple芯片Mac和Apple Vision Pro上运行。下载免费，对话上限为20个。[Chapper Pro为9.99美元一次性购买](https://apps.apple.com/us/app/chapper-ai-lm-studio-client/id6760984679)，而在设备上直接运行模型（不连接服务器）是另一项4.99美元的应用内购买，以美国区App Sto
+- **Chapper是[Prevolut Ltd](https://prevolut.uk/products/chapper/)开发的一款可免费试用的iPhone和iPad应用，主要是LM Studio、Ollama、llama.cpp服务器和OpenAI兼容端点的客户端；Chapper Pro一次性9.99美元，设备端推理需另购，4.99美元。** 免费版限20个对话。开发者网站介绍了1.4.0版本，新增智能体模式，以及捆绑两项购买的Chapper Pro Suite。想在手机上免费、无需服务器运行模型，可对比[PocketPal AI](/zh/power-local-llm/pocketp
+- 默认不是。Chapper主要是一个客户端，让iPhone或iPad连接另一台机器上的LM Studio、Ollama、llama.cpp服务器或OpenAI兼容端点。设备端推理是单独的4.99美元应用内购买。应用本身免费（限20个对话），Chapper Pro为一次性9.99美元。
+- 免费版限20个对话；Chapper Pro一次性9.99美元。
+- 设备端推理需单独购买（4.99美元），不包含在Pro内。
+- 后端：LM Studio、Ollama、llama.cpp服务器、OpenAI兼容API。
+- iPhone和iPad应用，也可在Apple芯片Mac和Vision Pro上运行；无Android和Windows版。
+- 开发者称无需账户、不收集数据；iCloud同步为可选。
+- 平台：iPhone（iOS 17+）、iPad（iPadOS 17+）；在Apple芯片Mac（macOS 14+）和Apple Vision Pro（visionOS 1.0+）上以iPad应用运行。无Android或Windows版。
+- 功能：智能体模式（1.4.0版）、MCP工具、沙盒Shell“C.A.S.H.”、人设、结构化JSON输出、导出为TXT、PDF、HTML、Markdown、JSON、CSV、XML、语音朗读和API请求调试工具。
+- 隐私：开发者称无需账户、不收集数据；对话留在设备上或发往您配置的服务器，iCloud同步为可选。
+- 评分很少：美国区App Store共11条评分，3.3/5，样本太小，难以下定论。
+- 最新更新：Prevolut于2026年12月13日更新了Chapper隐私政策和使用条款，网站列出1.4.0版本（未公布发布日期）。App Store页面显示的是2026年8月6日的1.3.1。首个版本于2026年3月31日发布。
+- 开发者为[Prevolut Ltd](https://prevolut.uk/products/chapper/)，在英格兰和威尔士注册（Companies House编号17058766）。名称与银行应用Revolut相似，但两家公司并无关联。
+- 服务器模式：在LM Studio中加载模型、启动本地服务器，并开启[Serve on Local Network](https://lmstudio.ai/docs/developer/core/server/serve-on-network)。然后在Chapper中填写电脑的网络地址和端口（默认1234）。Ollama、llama.cpp服务器和OpenAI兼容端点的连接方式相同。设备端模式可选择Apple的Foundation Model，或下载MLX模型。
+- 20个对话足以判断是否适合。据开发者介绍，[Chapper Pro（9.99美元，一次性）](https://apps.apple.com/us/app/chapper-ai-lm-studio-client/id6760984679)取消上限，并增加对话内MCP工具、C.A.S.H.、实时视觉、长期记忆、全部导出格式、高级采样控制、结构化输出和iCloud同步。不包含设备端模型。
+- iCloud同步为可选。隐私政策称，对话保存在您本人Apple账户的私有iCloud数据库中，Prevolut无法访问。
+- 价格、Pro与设备端推理购买的划分以及支持的模型可能随版本更新而变化。购买前请在应用内或[chapper.app](https://chapper.app/)核实。
+- **在免费应用之外，Chapper有两项主要的一次性购买。** Chapper Pro面向连接自有服务器的用法，Local On-Device Inference面向设备端模型。开发者还提供捆绑两者的Chapper Pro Suite。价格取自美国区[App Store](https://apps.apple.com/us/app/chapper-ai-lm-studio-client/id6760984679)，其他地区按当地货币收费。
+- 无限对话、MCP、C.A.S.H.、实时视觉、记忆、统计、iCloud同步、全部导出格式
+- 设备端Apple Foundation Models和可下载MLX模型；不含在Pro内
+- Prevolut称各项均为一次性购买，无订阅。开发者称在许多地区Suite比分别购买更便宜；美国区App Store的应用内购买列表未列出其价格。价格可能变化，请查看[App Store](https://apps.apple.com/us/app/chapper-ai-lm-studio-client/id6760984679)。
+- 购买设备端推理后，Chapper可在支持Apple Intelligence的设备上运行**Apple Foundation Models**和可下载的**MLX**模型。开发者称Gemma、Qwen、Llama、Mistral、GLM等系列支持工具调用；模型从Hugging Face下载，之后可离线使用。与收录140多个模型的Private LLM不同，它没有公布固定的模型目录。
+- 据开发者介绍，1.4.0版本在iPad上并排显示对话列表和对话。
+- 以iPad应用运行；需macOS 14.0及以上和Apple M1或更新芯片。
+- App Store标注“为iPad设计，未针对macOS验证”。
+- 以iPad应用运行；visionOS 1.0及以上。
+- Android上的类似客户端可看[RikkaHub](https://github.com/rikkahub/rikkahub)或[AnythingLLM Mobile](https://anythingllm.com/mobile)。
+- **Prevolut Ltd称Chapper无需账户、不收集数据。** 其隐私政策称，对话留在设备上或发往您配置的服务器，iCloud同步为可选。网页搜索和模型下载等部分功能会联系外部服务。
+- **据开发者的App Store描述，没有第三方跟踪。** 本评测依据该说法，未对这款闭源应用的网络流量做独立审计。
+- **iCloud同步为可选。** 开发者称同步的对话进入您本人Apple账户的私有iCloud数据库，不经过Prevolut。
+- **部分功能会联网。** 隐私政策称，网页搜索会把查询发给您选择的服务商（DuckDuckGo、Brave Search或Google），模型从Hugging Face下载。
+- **Chapper由[Prevolut Ltd](https://prevolut.uk/products/chapper/)开发，该公司在英格兰和威尔士注册，编号17058766。** 应用于2026年3月31日上架App Store。
+- **1.2.0版本。** 新增C.A.S.H. Shell工作流、JSON Lab、视觉和文件上传。
+- **1.3.0版本（5月20日）。** 新增设备端本地模型和Apple Foundation Models支持；1.3.1于2026年8月6日发布。
+- **1.4.0版本。** 据开发者介绍，新增每次回答最多20轮工具调用的智能体模式、设备端原生工具调用、iOS 26后台生成回复以及Pro Suite。
+- 1.3.1及之前的日期来自App Store版本记录。开发者未公布1.4.0的发布日期，本评测更新时App Store仍显示1.3.1。
+- MCP工具、人设、长期记忆、结构化JSON输出和多种导出格式可覆盖进阶用法。
+- Pro为9.99美元，设备端模型需另付4.99美元。
+- 可在iPhone和iPad上运行，在Apple芯片Mac和Vision Pro上以iPad应用运行。
+- 免费、Pro、设备端和Suite比单一价格更难比较；Pro不含设备端模型。
+- iPhone/iPad（也支持Mac、Vision Pro）
+- 免费（20个对话）/ Pro 9.99美元 / 设备端4.99美元
+- LM Studio、Ollama、llama.cpp、OpenAI兼容；设备端MLX（付费）
+- [Locally](/zh/power-local-llm/locally-ai-review)
+- 设备端MLX模型；经LM Link连接电脑上的LM Studio
+- LM Studio官方应用；LM Link需LM Studio账户
+- [Backyard AI（已停运）](/zh/power-local-llm/backyard-ai-review-local-roleplay-2026)
+- [LLM Farm](/zh/power-local-llm/llm-farm-review)
+- 不在App Store和TestFlight；自2026年1月30日起无更新
+- [Layla](/zh/power-local-llm/layla-review)
+- [Maid](/zh/power-local-llm/maid-review)
+- 设备端GGUF；远程连接Ollama、OpenAI、Anthropic等
+- [RikkaHub](/zh/power-local-llm/rikkahub-review)
+- 云端API或自有Ollama/LM Studio服务器
+- [AnythingLLM Mobile](/zh/power-local-llm/anythingllm-mobile-review)
+- 其他应用的平台、价格和功能常有变化，请以各自页面为准。PromptQuorum未将Chapper与这些应用并排测试。
+- **已在Mac或PC上运行LM Studio或Ollama的读者。** Chapper的核心价值是为您已运行的服务器提供移动端界面，这也是它的主要设计用途。
+- **想用一款应用同时做服务器对话和设备端对话的Apple用户。** 需购买两项（或Pro Suite），覆盖的用法多于单一功能应用。
+- **需要MCP工具、人设和结构化JSON输出的进阶用户。** Pro版功能较多，适合想为本地AI环境做自动化的读者。
+- **能接受新应用的读者。** 美国区App Store仅11条评分，首版于2026年3月发布，公开记录很短。
+- **想一次购买、无需服务器即可设备端聊天的读者。** Chapper把设备端推理与Pro分开销售，主要面向服务器。[PocketPal AI](/zh/power-local-llm/pocketpal-ai-review)（免费）或[Private LLM](/zh/power-local-llm/private-llm-review)（4.99美元一次性）更合适。
+- **看重长期公开记录的读者。** Chapper自2026年3月上架，11条评分；Private LLM自2023年起就在App Store。
+- Chapper免费下载，限20个对话。以美国区App Store为准，[Chapper Pro为9.99美元一次性购买](https://apps.apple.com/us/app/chapper-ai-lm-studio-client/id6760984679)，Local On-Device Inference为另一项4.99美元一次性购买。开发者还提供包含两者的Pro Suite，价格在应用内显示。
+- 只有另购4.99美元的Local On-Device Inference时才行，它使用MLX模型，在支持的设备上还可用Apple Foundation Models。否则Chapper连接别处运行的LM Studio、Ollama、llama.cpp服务器或OpenAI兼容端点。
+- Prevolut隐私政策称Chapper不收集个人数据，也不含分析SDK，App Store标签为“未收集数据”。对话只发往您配置的服务器或留在设备上。网页搜索和模型下载会联系外部服务。本评测未审计应用的网络流量。
+- [PocketPal AI](/zh/power-local-llm/pocketpal-ai-review)免费开源，无需服务器即可在设备上运行模型。Chapper主要是LM Studio、Ollama和OpenAI兼容服务器的客户端，设备端模式需另付4.99美元。想要免费的设备端聊天选PocketPal AI，已有本地服务器选Chapper。
+- 在美国区App Store，Chapper有11条评分，3.3/5。样本很小，无论好坏都不是有力依据。
+- C.A.S.H.（Chapper Adaptive Shell Host）是一个沙盒Shell环境，您或模型可在设备上执行命令。它随1.2.0版本推出，属于Chapper Pro功能。PromptQuorum未测试其能力和安全边界。
+- 在LM Studio中加载模型、启动本地服务器，并开启[Serve on Local Network](https://lmstudio.ai/docs/developer/core/server/serve-on-network)。让两台设备处于同一网络，在Chapper中填写电脑的网络地址和端口（默认1234）。若服务器可被其他设备访问，LM Studio建议启用身份验证。
+- Chapper与LM Studio官方应用Locally有何不同？
+- [Locally](/zh/power-local-llm/locally-ai-review)是LM Studio的免费应用；其[LM Link](https://lmstudio.ai/blog/locally-lm-link)功能把iPhone或iPad连到电脑上的LM Studio，LM Studio称为端到端加密，但需要LM Studio账户。Chapper无需账户，也能连接Ollama、llama.cpp等OpenAI兼容服务器。
+- 使用远程服务器时，Chapper的网页搜索为何会慢？
+- 应用内搜索在手机上执行，每个结果都要发回家中电脑重新处理提示词；一位App Store用户称移动网络下等待很久。开发者回复称1.4.0减少了往返次数，并建议通过LM Studio的MCP集成在电脑上运行工具。
+- 对已在用LM Studio或Ollama、想要Apple客户端的读者，Chapper功能丰富：MCP工具、智能体模式、人设、结构化输出和多种导出格式。主要阻力是价格结构：免费版限20个对话，Pro为9.99美元，设备端模型再加4.99美元，而[PocketPal AI](/zh/power-local-llm/pocketpal-ai-review)免费，[Private LLM](/zh/power-local-llm/private-llm-review)一次性4.99美元。公开记录也短：2026年3月首发，11条评分。已有本地服务器的读者可先试免费版；想最多购买一次就做设备端聊天的读者，
+- [LM Studio文档：Serve on Local Network](https://lmstudio.ai/docs/developer/core/server/serve-on-network)和[LM Link发布公告](https://lmstudio.ai/blog/locally-lm-link)。
+- [Prevolut Ltd](https://prevolut.uk/products/chapper/)의 Chapper는 로컬 및 자체 호스팅 AI 모델과 대화하는 iPhone·iPad 앱입니다. iPad 앱 형태로 Apple Silicon Mac과 Apple Vision Pro에서도 실행됩니다. 다운로드는 무료이며 대화는 20개까지입니다. 미국 App Store 기준으로 [Chapper Pro는 9.99달러 일회성 구매](https://apps.apple.com/us/app/chapper-ai-lm-studio-client/id67609
+- **Chapper는 [Prevolut Ltd](https://prevolut.uk/products/chapper/)가 만든 무료 체험이 가능한 iPhone·iPad 앱으로, 주로 LM Studio, Ollama, llama.cpp 서버, OpenAI 호환 엔드포인트의 클라이언트입니다. Chapper Pro는 9.99달러 일회성 구매이며 기기 내 추론은 4.99달러 별도 구매입니다.** 무료 등급은 대화 20개까지입니다. 개발사 웹사이트는 에이전트 모드와 두 구매를 묶은 Chapper Pro Suite가 추가된 1.4.0 버전을 소개
+- 기본적으로는 아닙니다. Chapper는 주로 iPhone이나 iPad를 다른 컴퓨터의 LM Studio, Ollama, llama.cpp 서버, OpenAI 호환 엔드포인트에 연결하는 클라이언트입니다. 기기 내 추론은 4.99달러의 별도 인앱 구매입니다. 앱은 대화 20개까지 무료이며 Chapper Pro는 9.99달러 일회성 구매입니다.
+- 무료 등급은 대화 20개까지이며 Chapper Pro는 9.99달러 일회성 구매입니다.
+- 기기 내 추론은 4.99달러 별도 구매이며 Pro에 포함되지 않습니다.
+- 백엔드: LM Studio, Ollama, llama.cpp 서버, OpenAI 호환 API.
+- iPhone·iPad 앱이며 Apple Silicon Mac과 Vision Pro에서도 실행됩니다. Android·Windows 버전은 없습니다.
+- 개발사는 계정과 데이터 수집이 없다고 밝힙니다. iCloud 동기화는 선택 사항입니다.
+- 플랫폼: iPhone(iOS 17 이상), iPad(iPadOS 17 이상), Apple Silicon Mac(macOS 14 이상)과 Apple Vision Pro(visionOS 1.0 이상)에서는 iPad 앱으로 실행됩니다. Android·Windows 버전은 없습니다.
+- 기능: 에이전트 모드(1.4.0), MCP 도구, 샌드박스 셸 "C.A.S.H.", 페르소나, 구조화된 JSON 출력, TXT·PDF·HTML·Markdown·JSON·CSV·XML 내보내기, 음성 읽기, API 요청 실험실.
+- 개인정보: 개발사는 계정이 필요 없고 데이터를 수집하지 않는다고 밝힙니다. 대화는 기기에 남거나 설정한 서버로만 전송되며 iCloud 동기화는 선택 사항입니다.
+- 평점은 적습니다. 미국 App Store 11건, 5점 만점에 3.3으로 확실한 결론을 내리기에는 표본이 작습니다.
+- 최신 업데이트: Prevolut는 2026년 12월 13일 Chapper 개인정보 처리방침과 약관을 갱신했으며 웹사이트에는 1.4.0 버전이 안내되어 있습니다(출시일 미공개). App Store 페이지에는 2026년 8월 6일의 1.3.1이 표시되었습니다. 첫 버전은 2026년 3월 31일에 나왔습니다.
+- 개발사는 잉글랜드 및 웨일스에 등록된 [Prevolut Ltd](https://prevolut.uk/products/chapper/)(Companies House 번호 17058766)입니다. 이름이 은행 앱 Revolut과 비슷하지만 두 회사는 관련이 없습니다.
+- 서버 모드에서는 LM Studio에서 모델을 불러오고 로컬 서버를 시작한 뒤 [Serve on Local Network](https://lmstudio.ai/docs/developer/core/server/serve-on-network)를 켭니다. 그다음 Chapper에 컴퓨터의 네트워크 주소와 포트(기본 1234)를 입력합니다. Ollama, llama.cpp 서버, OpenAI 호환 엔드포인트도 같은 방식입니다. 기기 내 모드는 Apple의 Foundation Model을 고르거나 MLX 모델을 내려받습니다.
+- 대화 20개면 앱이 맞는지 판단하기에 충분합니다. 개발사에 따르면 [Chapper Pro(9.99달러, 일회성)](https://apps.apple.com/us/app/chapper-ai-lm-studio-client/id6760984679)는 제한을 없애고 대화 내 MCP 도구, C.A.S.H., 실시간 비전, 장기 기억, 모든 내보내기 형식, 고급 샘플링, 구조화 출력, iCloud 동기화를 추가합니다. 기기 내 모델은 포함되지 않습니다.
+- iCloud 동기화는 선택 사항입니다. 개인정보 처리방침에 따르면 대화는 본인 Apple 계정의 비공개 iCloud 데이터베이스에 저장되며 Prevolut는 접근할 수 없습니다.
+- 가격, Pro와 기기 내 추론 구매의 구분, 지원 모델은 업데이트에 따라 바뀔 수 있습니다. 구매 전에 앱이나 [chapper.app](https://chapper.app/)에서 확인하십시오.
+- **Chapper는 무료 앱에 더해 주요 일회성 구매가 두 가지 있습니다.** Chapper Pro는 직접 운영하는 서버 사용을, Local On-Device Inference는 기기 내 모델을 담당합니다. 개발사는 둘을 묶은 Chapper Pro Suite도 제공합니다. 가격은 미국 [App Store](https://apps.apple.com/us/app/chapper-ai-lm-studio-client/id6760984679) 기준이며 다른 국가는 현지 통화로 청구됩니다.
+- 대화 무제한, MCP, C.A.S.H., 실시간 비전, 기억, 분석, iCloud 동기화, 모든 내보내기
+- 기기 내 Apple Foundation Models와 다운로드형 MLX 모델, Pro에는 미포함
+- Prevolut는 구매가 구독이 아닌 일회성이라고 설명합니다. 개발사에 따르면 많은 지역에서 Suite가 따로 사는 것보다 저렴하며, 가격은 미국 App Store 인앱 구매 목록에 없었습니다. 가격은 바뀔 수 있으니 [App Store](https://apps.apple.com/us/app/chapper-ai-lm-studio-client/id6760984679)에서 확인하십시오.
+- 기기 내 추론을 구매하면 지원되는 Apple Intelligence 기기에서 **Apple Foundation Models**와 다운로드형 **MLX** 모델을 실행합니다. 개발사는 Gemma, Qwen, Llama, Mistral, GLM 계열에서 도구 호출을 지원한다고 밝힙니다. 모델은 Hugging Face에서 내려받고 이후 오프라인으로 작동합니다. 140개 이상의 모델을 제공하는 Private LLM과 달리 고정된 모델 목록은 공개되지 않았습니다.
+- 개발사에 따르면 1.4.0은 iPad에서 대화 목록과 대화를 나란히 보여 줍니다.
+- iPad 앱으로 실행되며 macOS 14.0 이상과 Apple M1 이상 칩이 필요합니다.
+- App Store에는 "iPad용으로 설계됨. macOS에서 확인되지 않음"으로 표시됩니다.
+- iPad 앱으로 실행되며 visionOS 1.0 이상입니다.
+- Android에서 비슷한 클라이언트를 찾는다면 [RikkaHub](https://github.com/rikkahub/rikkahub)나 [AnythingLLM Mobile](https://anythingllm.com/mobile)을 살펴보십시오.
+- **Prevolut Ltd는 Chapper가 계정이 필요 없고 데이터를 수집하지 않는다고 밝힙니다.** 개인정보 처리방침에 따르면 대화는 기기에 남거나 설정한 서버로만 전송되며 iCloud 동기화는 선택 사항입니다. 웹 검색과 모델 다운로드 같은 일부 기능은 외부 서비스에 접속합니다.
+- **개발사의 App Store 설명에 따르면 제3자 추적은 없습니다.** 이 리뷰는 그 설명에 근거하며 비공개 소스 앱의 네트워크 트래픽을 독자적으로 감사하지 않았습니다.
+- **iCloud 동기화는 선택 사항입니다.** 개발사에 따르면 동기화된 대화는 Prevolut가 아니라 본인 Apple 계정의 비공개 iCloud 데이터베이스에 저장됩니다.
+- **일부 기능은 인터넷을 사용합니다.** 개인정보 처리방침에 따르면 웹 검색은 선택한 제공업체(DuckDuckGo, Brave Search, Google)로 질의를 보내고 모델은 Hugging Face에서 내려받습니다.
+- **Chapper는 잉글랜드 및 웨일스에 17058766번으로 등록된 [Prevolut Ltd](https://prevolut.uk/products/chapper/)가 개발합니다.** 앱은 2026년 3월 31일 App Store에 출시되었습니다.
+- **1.2.0 버전.** C.A.S.H. 셸 워크플로, JSON Lab, 비전, 파일 업로드가 추가되었습니다.
+- **1.3.0 버전(5월 20일).** 기기 내 로컬 모델과 Apple Foundation Models 지원이 추가되었고 1.3.1은 2026년 8월 6일에 나왔습니다.
+- **1.4.0 버전.** 개발사에 따르면 답변당 최대 20회 도구 실행을 하는 에이전트 모드, 기기 내 도구 호출, iOS 26 백그라운드 응답, Pro Suite가 추가되었습니다.
+- 1.3.1까지의 날짜는 App Store 버전 기록 기준입니다. 개발사는 1.4.0 출시일을 공개하지 않았고 이 리뷰를 갱신할 때 App Store에는 1.3.1이 표시되었습니다.
+- MCP 도구, 페르소나, 장기 기억, 구조화 JSON 출력, 여러 내보내기 형식이 고급 용도를 다룹니다.
+- Pro는 9.99달러이며 기기 내 모델은 4.99달러 별도 구매입니다.
+- iPhone과 iPad에서 실행되며 Apple Silicon Mac과 Vision Pro에서는 iPad 앱으로 실행됩니다.
+- 무료, Pro, 기기 내, Suite는 단일 가격보다 비교하기 어렵고 Pro에는 기기 내 기능이 없습니다.
+- iPhone/iPad(Mac, Vision Pro 포함)
+- 무료(20개) / Pro 9.99달러 / 기기 내 4.99달러
+- LM Studio, Ollama, llama.cpp, OpenAI 호환, 기기 내 MLX(유료)
+- [Locally](/ko/power-local-llm/locally-ai-review)
+- 기기 내 MLX 모델, LM Link로 컴퓨터의 LM Studio
+- LM Studio 공식 앱, LM Link는 LM Studio 계정 필요
+- 롤플레이 채팅 앱이었으며 리뷰에서 종료 경위 설명
+- 롤플레이 생태계이며 네이티브 모바일 앱이 아님
+- [LLM Farm](/ko/power-local-llm/llm-farm-review)
+- App Store와 TestFlight에 없음, 2026년 1월 30일 이후 업데이트 없음
+- [Layla](/ko/power-local-llm/layla-review)
+- 기기 내 GGUF, 롤플레이, 100개 이상 음성
+- 크로스 플랫폼 동반자 앱, Chapper보다 비쌈
+- [Maid](/ko/power-local-llm/maid-review)
+- 기기 내 GGUF, 원격 Ollama·OpenAI·Anthropic 등
+- 로컬과 원격, 3.0.0부터 Android 전용
+- [RikkaHub](/ko/power-local-llm/rikkahub-review)
+- 클라우드 API 또는 본인의 Ollama/LM Studio 서버
+- 서버 연결용 Android 클라이언트, 기기 내 모델 없음
+- [AnythingLLM Mobile](/ko/power-local-llm/anythingllm-mobile-review)
+- 기기 내 GGUF 또는 자체 AnythingLLM
+- AnythingLLM 작업 공간용이며 범용 클라이언트 아님
+- 다른 앱의 플랫폼, 가격, 기능은 자주 바뀌므로 각 페이지를 확인하십시오. PromptQuorum은 Chapper를 이 앱들과 나란히 테스트하지 않았습니다.
+- **Mac이나 PC에서 이미 LM Studio나 Ollama를 실행하는 분.** Chapper의 핵심 가치는 실행 중인 서버를 위한 모바일 화면이며 주로 그 용도로 설계되었습니다.
+- **서버 채팅과 기기 내 채팅을 한 앱에서 쓰려는 Apple 사용자.** 두 구매(또는 Pro Suite)가 필요하며 단일 목적 앱보다 넓은 용도를 다룹니다.
+- **MCP 도구, 페르소나, 구조화 JSON 출력을 원하는 고급 사용자.** Pro에는 기능이 많아 로컬 AI 환경을 자동화하려는 분에게 유용합니다.
+- **신생 앱도 괜찮은 분.** 미국 App Store 평점 11건, 첫 버전 2026년 3월로 공개 이력이 짧습니다.
+- **한 번 구매로 서버 없이 기기 내 채팅을 원하는 분.** Chapper는 기기 내 추론을 Pro와 따로 판매하며 서버 중심입니다. [PocketPal AI](/ko/power-local-llm/pocketpal-ai-review)(무료)나 [Private LLM](/ko/power-local-llm/private-llm-review)(4.99달러 일회성)이 더 맞습니다.
+- **긴 공개 이력을 원하는 분.** Chapper는 2026년 3월부터 App Store에 있고 평점 11건이며, Private LLM은 2023년부터 있습니다.
+- Chapper는 대화 20개까지 무료입니다. 미국 App Store 기준으로 [Chapper Pro는 9.99달러 일회성 구매](https://apps.apple.com/us/app/chapper-ai-lm-studio-client/id6760984679), Local On-Device Inference는 4.99달러의 별도 일회성 구매입니다. 둘을 포함한 Pro Suite도 있으며 가격은 앱에 표시됩니다.
+- 4.99달러의 Local On-Device Inference를 따로 구매해야 가능합니다. MLX 모델과, 지원 기기에서는 Apple Foundation Models를 사용합니다. 그렇지 않으면 다른 곳에서 실행되는 LM Studio, Ollama, llama.cpp 서버, OpenAI 호환 엔드포인트에 연결합니다.
+- Prevolut 개인정보 처리방침은 Chapper가 개인 데이터를 수집하지 않고 분석 SDK도 없다고 명시하며, App Store 라벨은 "데이터를 수집하지 않음"입니다. 대화는 설정한 서버로만 가거나 기기에 남습니다. 웹 검색과 모델 다운로드는 외부 서비스에 접속합니다. 이 리뷰는 앱의 네트워크 트래픽을 감사하지 않았습니다.
+- [PocketPal AI](/ko/power-local-llm/pocketpal-ai-review)는 무료 오픈 소스이며 서버 없이 기기에서 모델을 실행합니다. Chapper는 주로 LM Studio, Ollama, OpenAI 호환 서버의 클라이언트이고 기기 내 모드는 4.99달러 별도 구매입니다. 무료 기기 내 채팅은 PocketPal AI, 로컬 서버가 있으면 Chapper를 선택하십시오.
+- 미국 App Store에서 Chapper는 평점 11건에 5점 만점 3.3입니다. 표본이 매우 작아 어느 쪽으로도 강한 근거가 아닙니다.
+- C.A.S.H.(Chapper Adaptive Shell Host)는 사용자나 모델이 기기에서 명령을 실행할 수 있는 샌드박스 셸 환경입니다. 1.2.0 버전에서 도입되었고 Chapper Pro 기능입니다. PromptQuorum은 그 기능과 보안 경계를 테스트하지 않았습니다.
+- Chapper를 LM Studio에 어떻게 연결합니까?
+- LM Studio에서 모델을 불러와 로컬 서버를 시작하고 [Serve on Local Network](https://lmstudio.ai/docs/developer/core/server/serve-on-network)를 켭니다. 두 기기를 같은 네트워크에 두고 Chapper에 컴퓨터 주소와 포트(기본 1234)를 입력합니다. 다른 기기에서 접속할 수 있다면 LM Studio는 인증 활성화를 권장합니다.
+- Chapper와 LM Studio의 Locally 앱은 무엇이 다릅니까?
+- [Locally](/ko/power-local-llm/locally-ai-review)는 LM Studio의 무료 앱입니다. [LM Link](https://lmstudio.ai/blog/locally-lm-link)로 iPhone이나 iPad를 컴퓨터의 LM Studio에 연결하며, LM Studio는 종단 간 암호화라고 설명하고 LM Studio 계정이 필요합니다. Chapper는 계정이 필요 없고 Ollama, llama.cpp 등 OpenAI 호환 서버에도 연결합니다.
+- 원격 서버를 쓸 때 Chapper의 웹 검색이 느린 이유는 무엇입니까?
+- 앱 내 검색은 휴대폰에서 실행되므로 결과마다 집 컴퓨터로 돌아가 프롬프트를 다시 처리합니다. App Store의 한 평가자는 모바일 데이터에서 대기 시간이 길다고 했습니다. 개발사는 1.4.0에서 왕복이 줄었다고 답하며 LM Studio의 MCP 통합으로 PC에서 도구를 실행하는 방법을 권했습니다.
+- Chapper는 이미 LM Studio나 Ollama를 쓰며 Apple 클라이언트를 원하는 분에게 기능이 많은 선택지입니다. MCP 도구, 에이전트 모드, 페르소나, 구조화 출력, 여러 내보내기 형식을 갖췄습니다. 가장 큰 걸림돌은 가격 구조입니다. 무료 등급은 대화 20개까지이고 Pro는 9.99달러, 기기 내 모델은 4.99달러가 추가되는 반면 [PocketPal AI](/ko/power-local-llm/pocketpal-ai-review)는 무료이고 [Private LLM](/ko/power-local-llm/private-
+- [LM Studio 문서: Serve on Local Network](https://lmstudio.ai/docs/developer/core/server/serve-on-network)와 [LM Link 발표](https://lmstudio.ai/blog/locally-lm-link).

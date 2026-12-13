@@ -11,11 +11,11 @@ export const app: ToolRecord = {
   categories: ['general-chat-clients'],
   interfaces: ['mobile'],
   locality: 'local',
-  platforms: ['ios', 'android'],
+  platforms: ['ios', 'mac'], // iPhone/iPad app; Apple Silicon Mac and Vision Pro run the iPad app; no Android app (App Store, chapper.app, read 2026-12-13)
   worksWith: ['LM Studio', 'OpenAI API'],
   engine: 'external',
-  license: 'Free',
-  price: 'free',
+  license: 'Closed source',
+  price: 'freemium', // free with 20-conversation cap; one-time Pro and on-device purchases
   hardware: { ramGb: null, vramGb: null, cpuOnly: null }, // official site (prevolut.uk) states no minimum RAM/hardware; connects to any LM Studio or OpenAI-compatible server, so the floor depends on that backend, verified 2026-09-13
   stars: null,
   addedDate: '2026-09-04',
@@ -35,6 +35,8 @@ export const app: ToolRecord = {
   },
   reviewSlug: 'chapper-review', // dedicated PromptQuorum review — pinned to #1 in the article index
   lastVerifiedDate: null, // TODO: not derivable from source article
-  lastUpstreamUpdate: '2026-08-06', // App Store version history, read 2026-10-16
-  lastUpstreamUpdateSource: 'https://apps.apple.com/app/chapper/id6760984679',
+  // chapper.app lists 1.4.0 (no release date published); privacy policy and terms dated 2026-12-13.
+  // Newest dated App Store release seen: 1.3.1, 2026-08-06. Read 2026-12-13.
+  lastUpstreamUpdate: '2026-12-13',
+  lastUpstreamUpdateSource: 'https://prevolut.uk/products/chapper/privacy',
 }
