@@ -4,9 +4,9 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Local LLM One-Click Installers: Ollama vs LM Studio vs Jan AI vs GPT4All | PromptQuorum</title>
-  <meta name="description" content="Install Ollama, LM Studio, Jan AI, or GPT4All with one click. Compares API ports, model counts, telemetry, and privacy for all four tools." />
+  <meta name="description" content="Install Ollama, LM Studio, Jan AI, or GPT4All with one click. Compares API ports, licences, data sharing, and privacy for all four tools." />
   <meta property="og:title" content="Local LLM One-Click Installers: Ollama vs LM Studio vs Jan AI vs GPT4All — PromptQuorum" />
-  <meta property="og:description" content="Install Ollama, LM Studio, Jan AI, or GPT4All with one click. Compares API ports, model counts, telemetry, and privacy for all four tools." />
+  <meta property="og:description" content="Install Ollama, LM Studio, Jan AI, or GPT4All with one click. Compares API ports, licences, data sharing, and privacy for all four tools." />
   <meta property="og:type" content="website" />
   <link rel="canonical" href="https://www.promptquorum.com/local-llms/local-llm-one-click-installers" />
   <style>
@@ -365,782 +365,1403 @@
     const ARTICLE_URL = 'https://www.promptquorum.com/local-llms/local-llm-one-click-installers';
 
     const CONTENT = {
-      en: {
-        title: 'Local LLM One-Click Installers: Ollama vs LM Studio vs Jan AI vs GPT4All',
-        slides: [
+      "en": {
+        "title": "Local LLM One-Click Installers: Ollama vs LM Studio vs Jan AI vs GPT4All",
+        "slides": [
           {
-            type: 'title',
-            h1: 'Local LLM One-Click Installers',
-            subtitle: 'Ollama vs LM Studio vs Jan AI vs GPT4All — install in under 5 minutes, no manual configuration.',
-            link: ARTICLE_URL
+            "type": "title",
+            "h1": "Local LLM One-Click Installers",
+            "subtitle": "Ollama, LM Studio, Jan AI and GPT4All install a local LLM without compiling code: Ollama is the usual pick for developers, LM Studio and Jan AI for desktop chat, and GPT4All has had no update since May 2025.",
+            "link": "https://www.promptquorum.com/local-llms/local-llm-one-click-installers"
           },
           {
-            type: 'list',
-            h2: 'What Makes a Tool "One-Click"?',
-            items: [
-              '<strong>Bundles 3 things:</strong> inference engine (llama.cpp) + model manager + user interface — one download',
-              '<strong>Eliminates manual work:</strong> no llama.cpp compilation, no weight conversion, no config files',
-              '<strong>Shared foundation:</strong> all four use llama.cpp and the same GGUF format — switch without re-downloading models',
-              '<strong>Installs in under 5 minutes</strong> on macOS, Windows, and Linux as of April 2026'
+            "type": "list",
+            "h2": "What Makes a Tool \"One-Click\"?",
+            "items": [
+              "<strong>A one-click local LLM installer bundles the inference engine, a model manager and an interface (chat window, local API, or both) into a single download.</strong>",
+              "Without such a tool you would pick a llama.cpp build, find and download model files, choose memory settings and manage the files yourself.",
+              "The four tools here differ mainly in interface, licence, privacy defaults and release activity."
             ]
           },
           {
-            type: 'list',
-            h2: 'The 4 Tools: Who They\'re For',
-            items: [
-              '<strong>Ollama:</strong> developers — terminal-first, OpenAI-compatible API at localhost:11434, 200+ curated models',
-              '<strong>LM Studio:</strong> beginners — polished desktop GUI, Hugging Face model browser, API at localhost:1234',
-              '<strong>Jan AI:</strong> privacy-focused users — MIT open source, no telemetry, fully offline, API at localhost:1337',
-              '<strong>GPT4All:</strong> non-technical users — single installer, no terminal, built-in LocalDocs RAG, API at localhost:4891'
+            "type": "list",
+            "h2": "The 4 Tools: Who They're For",
+            "items": [
+              "<strong>Ollama</strong>: for developers — command line, local API, runs in the background; desktop app on macOS and Windows.",
+              "<strong>LM Studio</strong>: for people who want a desktop app — chat, Hugging Face model search, local server on port 1234.",
+              "<strong>Jan AI</strong>: open-source desktop app — chats stored as files on your computer, analytics only if you opt in.",
+              "<strong>GPT4All</strong>: simple desktop app with LocalDocs document chat — but no update since May 27, 2025."
             ]
           },
           {
-            type: 'table',
-            h2: 'Ollama — For Developers',
-            columns: ['Attribute', 'Value'],
-            rows: [
-              { 'Attribute': 'Platform', 'Value': 'macOS, Windows, Linux' },
-              { 'Attribute': 'Interface', 'Value': 'Terminal + REST API' },
-              { 'Attribute': 'Model library', 'Value': '~200 curated models' },
-              { 'Attribute': 'API', 'Value': 'OpenAI-compatible at localhost:11434' },
-              { 'Attribute': 'GPU support', 'Value': 'NVIDIA CUDA, AMD ROCm, Apple Metal' },
-              { 'Attribute': 'Open source', 'Value': 'Yes (MIT licence)' }
+            "type": "table",
+            "h2": "Ollama — For Developers",
+            "columns": [
+              "Attribute",
+              "Value"
+            ],
+            "rows": [
+              {
+                "Attribute": "Platform",
+                "Value": "macOS 14+, Windows, Linux"
+              },
+              {
+                "Attribute": "Interface",
+                "Value": "Terminal, desktop app, REST API"
+              },
+              {
+                "Attribute": "API",
+                "Value": "localhost:11434"
+              },
+              {
+                "Attribute": "Licence",
+                "Value": "MIT"
+              },
+              {
+                "Attribute": "Latest release",
+                "Value": "v0.40.22 (Dec 5, 2026)"
+              }
             ]
           },
           {
-            type: 'table',
-            h2: 'LM Studio — For Beginners',
-            columns: ['Attribute', 'Value'],
-            rows: [
-              { 'Attribute': 'Platform', 'Value': 'macOS, Windows, Linux (AppImage)' },
-              { 'Attribute': 'Interface', 'Value': 'Desktop GUI + local server' },
-              { 'Attribute': 'Model source', 'Value': 'Hugging Face (any GGUF model)' },
-              { 'Attribute': 'API', 'Value': 'OpenAI-compatible at localhost:1234' },
-              { 'Attribute': 'GPU support', 'Value': 'NVIDIA CUDA, AMD ROCm, Apple Metal' },
-              { 'Attribute': 'Open source', 'Value': 'No (free for personal use)' }
+            "type": "table",
+            "h2": "LM Studio — For Beginners",
+            "columns": [
+              "Attribute",
+              "Value"
+            ],
+            "rows": [
+              {
+                "Attribute": "Platform",
+                "Value": "macOS 14+ (Apple Silicon), Windows, Linux"
+              },
+              {
+                "Attribute": "Models",
+                "Value": "Hugging Face (GGUF, MLX)"
+              },
+              {
+                "Attribute": "API",
+                "Value": "localhost:1234"
+              },
+              {
+                "Attribute": "Licence",
+                "Value": "Closed source, free"
+              },
+              {
+                "Attribute": "Latest release",
+                "Value": "0.4.31 (Dec 9, 2026)"
+              }
             ]
           },
           {
-            type: 'table',
-            h2: 'Jan AI — For Privacy',
-            columns: ['Attribute', 'Value'],
-            rows: [
-              { 'Attribute': 'Platform', 'Value': 'macOS, Windows, Linux' },
-              { 'Attribute': 'Interface', 'Value': 'Desktop GUI + API server' },
-              { 'Attribute': 'Model source', 'Value': 'Built-in hub + Hugging Face' },
-              { 'Attribute': 'API', 'Value': 'OpenAI-compatible at localhost:1337' },
-              { 'Attribute': 'Telemetry', 'Value': 'None — fully offline capable' },
-              { 'Attribute': 'Open source', 'Value': 'Yes (MIT) — github.com/janhq/jan' }
+            "type": "table",
+            "h2": "Jan AI — For Privacy",
+            "columns": [
+              "Attribute",
+              "Value"
+            ],
+            "rows": [
+              {
+                "Attribute": "Platform",
+                "Value": "macOS 13.6+ (Apple Silicon), Windows, Linux"
+              },
+              {
+                "Attribute": "API",
+                "Value": "localhost:1337"
+              },
+              {
+                "Attribute": "Analytics",
+                "Value": "Opt-in"
+              },
+              {
+                "Attribute": "Licence",
+                "Value": "Apache 2.0"
+              },
+              {
+                "Attribute": "Latest release",
+                "Value": "v0.8.8 (Oct 28, 2026)"
+              }
             ]
           },
           {
-            type: 'table',
-            h2: 'GPT4All — Simplest Setup',
-            columns: ['Attribute', 'Value'],
-            rows: [
-              { 'Attribute': 'Platform', 'Value': 'macOS, Windows, Linux' },
-              { 'Attribute': 'Interface', 'Value': 'Desktop GUI' },
-              { 'Attribute': 'Model source', 'Value': 'GPT4All library (~50 models)' },
-              { 'Attribute': 'API', 'Value': 'OpenAI-compatible (optional, port 4891)' },
-              { 'Attribute': 'LocalDocs', 'Value': 'Yes — built-in RAG over local files' },
-              { 'Attribute': 'Open source', 'Value': 'Yes (MIT licence)' }
+            "type": "table",
+            "h2": "GPT4All — Simplest Setup",
+            "columns": [
+              "Attribute",
+              "Value"
+            ],
+            "rows": [
+              {
+                "Attribute": "Models",
+                "Value": "Built-in list, GGUF files"
+              },
+              {
+                "Attribute": "API",
+                "Value": "localhost:4891 (off by default)"
+              },
+              {
+                "Attribute": "LocalDocs",
+                "Value": "Yes, built in"
+              },
+              {
+                "Attribute": "Licence",
+                "Value": "MIT"
+              },
+              {
+                "Attribute": "Latest release",
+                "Value": "v3.10.0 (Feb 25, 2025)"
+              }
             ]
           },
           {
-            type: 'table',
-            h2: 'Side-by-Side Comparison',
-            columns: ['Factor', 'Ollama', 'LM Studio', 'Jan AI', 'GPT4All'],
-            rows: [
-              { 'Factor': 'Best for', 'Ollama': 'Developers', 'LM Studio': 'Beginners', 'Jan AI': 'Privacy', 'GPT4All': 'Non-technical' },
-              { 'Factor': 'Model count', 'Ollama': '~200', 'LM Studio': 'Thousands', 'Jan AI': '~50 + HF', 'GPT4All': '~50' },
-              { 'Factor': 'API port', 'Ollama': '11434', 'LM Studio': '1234', 'Jan AI': '1337', 'GPT4All': '4891' },
-              { 'Factor': 'Telemetry', 'Ollama': 'None', 'LM Studio': 'Analytics*', 'Jan AI': 'None', 'GPT4All': 'Opt-in' },
-              { 'Factor': 'Open source', 'Ollama': 'MIT', 'LM Studio': 'No', 'Jan AI': 'MIT', 'GPT4All': 'MIT' }
+            "type": "table",
+            "h2": "Side-by-Side Comparison",
+            "columns": [
+              "Factor",
+              "Ollama",
+              "LM Studio",
+              "Jan AI",
+              "GPT4All"
+            ],
+            "rows": [
+              {
+                "Factor": "Best for",
+                "Ollama": "Developers, scripts",
+                "LM Studio": "Desktop use, model search",
+                "Jan AI": "Open-source desktop app",
+                "GPT4All": "Simple document chat"
+              },
+              {
+                "Factor": "Interface",
+                "Ollama": "Terminal, app, API",
+                "LM Studio": "Desktop app",
+                "Jan AI": "Desktop app",
+                "GPT4All": "Desktop app"
+              },
+              {
+                "Factor": "Models from",
+                "Ollama": "Ollama library, GGUF",
+                "LM Studio": "Hugging Face",
+                "Jan AI": "Jan Hub, Hugging Face",
+                "GPT4All": "Built-in list, GGUF"
+              },
+              {
+                "Factor": "API port",
+                "Ollama": "11434",
+                "LM Studio": "1234",
+                "Jan AI": "1337",
+                "GPT4All": "4891 (off by default)"
+              },
+              {
+                "Factor": "Data sharing",
+                "Ollama": "Cloud only if used",
+                "LM Studio": "No telemetry per policy",
+                "Jan AI": "Analytics opt-in",
+                "GPT4All": "Datalake off by default"
+              },
+              {
+                "Factor": "Licence",
+                "Ollama": "MIT",
+                "LM Studio": "Closed source",
+                "Jan AI": "Apache 2.0",
+                "GPT4All": "MIT"
+              },
+              {
+                "Factor": "Latest release",
+                "Ollama": "Dec 5, 2026",
+                "LM Studio": "Dec 9, 2026",
+                "Jan AI": "Oct 28, 2026",
+                "GPT4All": "Feb 25, 2025"
+              }
             ]
           },
           {
-            type: 'list',
-            h2: 'Privacy Rankings',
-            intro: 'All four tools run inference on-device. Data never leaves your machine during inference.',
-            items: [
-              '<strong>#1 Jan AI:</strong> MIT open source, zero telemetry, chat history in local JSON files',
-              '<strong>#2 Ollama:</strong> MIT open source, zero telemetry confirmed in source code',
-              '<strong>#3 GPT4All:</strong> MIT open source, opt-in telemetry only',
-              '<strong>#4 LM Studio:</strong> closed source, anonymous analytics on by default — disable in Settings'
+            "type": "list",
+            "h2": "Privacy Facts",
+            "intro": "What each tool sends: Jan AI analytics are opt-in, Ollama does not collect local prompts, GPT4All data sharing is off by default, LM Studio sends update checks and model searches.",
+            "items": [
+              "<strong>Jan AI</strong>: open-source desktop app — chats stored as files on your computer, analytics only if you opt in.",
+              "<strong>Ollama</strong>: for developers — command line, local API, runs in the background; desktop app on macOS and Windows.",
+              "<strong>GPT4All</strong>: simple desktop app with LocalDocs document chat — but no update since May 27, 2025.",
+              "<strong>LM Studio</strong>: for people who want a desktop app — chat, Hugging Face model search, local server on port 1234."
             ]
           },
           {
-            type: 'numbered',
-            h2: 'Which Should You Choose?',
-            items: [
-              '<strong>Ollama</strong> — scripting, automation, API integrations: <code>ollama run llama3.2</code>',
-              '<strong>LM Studio</strong> — polished GUI, access to all Hugging Face GGUF models',
-              '<strong>Jan AI</strong> — highest privacy, no telemetry, fully offline, MIT auditable',
-              '<strong>GPT4All</strong> — zero terminal, built-in document chat (LocalDocs), easiest experience',
-              'All four coexist on the same machine using different ports — GGUF models can be shared'
+            "type": "numbered",
+            "h2": "Which Should You Choose?",
+            "items": [
+              "<strong>Choose Ollama</strong> if you want to script or connect local models to applications. See How to Install Ollama.",
+              "<strong>Choose LM Studio</strong> if you want a desktop app with Hugging Face model search. See How to Install LM Studio.",
+              "<strong>Choose Jan AI</strong> if you want an open-source desktop app with chats stored in readable files.",
+              "<strong>Choose GPT4All</strong> only if you want its LocalDocs feature and accept that it has had no update since May 27, 2025.",
+              "You can install several tools on one computer. They use different default ports, but each loaded model takes its own memory."
             ]
           },
           {
-            type: 'numbered',
-            h2: 'Common Mistakes to Avoid',
-            items: [
-              'Assuming all tools have the same model library — GPT4All and Jan AI have ~50 vs Ollama\'s 200+',
-              'Running all four at once — causes port conflicts and wastes RAM on overlapping model weights',
-              'Not disabling LM Studio telemetry — Settings → Privacy → Send anonymous usage data → off',
-              'Using GPT4All for API integration — Ollama at localhost:11434 is far more reliable for apps',
-              'Expecting Jan AI extensions for production RAG — use Ollama + vector DB for production pipelines'
+            "type": "numbered",
+            "h2": "Common Mistakes to Avoid",
+            "items": [
+              "<strong>Assuming local means nothing is ever sent:</strong> update checks, model search and downloads use the network, and cloud features send prompts to a server.",
+              "<strong>Ignoring memory limits:</strong> a one-click installer does not change what your hardware can hold. A 70B model will not fit in 16 GB.",
+              "<strong>Running several tools with models loaded at once:</strong> ports differ (11434, 1234, 1337, 4891), but the models compete for RAM and VRAM.",
+              "<strong>Exposing a local API to the network without protection:</strong> keep servers on localhost, or add authentication and a firewall first.",
+              "<strong>Choosing by popularity alone:</strong> check the date of the last release. GPT4All has had none since February 25, 2025."
             ]
           },
           {
-            type: 'list',
-            h2: 'Install Ollama in 2 Steps',
-            items: [
-              '<strong>Install (macOS / Linux):</strong> <code>curl -fsSL https://ollama.com/install.sh | sh</code>',
-              '<strong>Run a model:</strong> <code>ollama run llama3.2</code> — downloads 2 GB, starts in ~30 sec',
-              '<strong>Use the API:</strong> <code>http://localhost:11434/api/generate</code> — OpenAI-compatible',
-              '<strong>List models:</strong> <code>ollama list</code> | Remove: <code>ollama rm model-name</code>',
-              '<strong>Windows:</strong> Download .exe installer from ollama.com — no terminal required'
+            "type": "list",
+            "h2": "Install Ollama in 2 Steps",
+            "items": [
+              "<code>curl -fsSL https://ollama.com/install.sh | sh</code> (Linux)",
+              "<strong>macOS / Windows:</strong> <code>ollama.com/download</code>",
+              "<code>ollama run qwen3:8b</code>",
+              "<code>ollama list</code> / <code>ollama rm model-name</code>"
             ]
           },
           {
-            type: 'faq',
-            h2: 'Frequently Asked Questions',
-            faqs: [
-              { q: 'Can I use all four tools on the same machine?', a: 'Yes, but run only one at a time to avoid port conflicts: Ollama (11434), LM Studio (1234), Jan AI (1337), GPT4All (4891). GGUF model files can be shared between them.' },
-              { q: 'Which tool is most private?', a: 'Jan AI: fully MIT open source, no telemetry, chat stored in local JSON, fully offline. Ollama is also zero-telemetry. LM Studio sends anonymous analytics by default — disable in Settings.' },
-              { q: 'Do these tools work without an internet connection?', a: 'Yes. All four work fully offline after the initial model download. No internet is required during inference.' }
+            "type": "faq",
+            "h2": "Frequently Asked Questions",
+            "faqs": [
+              {
+                "q": "Is GPT4All still maintained?",
+                "a": "Its latest release is v3.10.0 from February 25, 2025, and the repository shows no activity since May 27, 2025. The project has not archived it, but treat it as possibly unmaintained."
+              },
+              {
+                "q": "Is Jan AI better than LM Studio for privacy?",
+                "a": "Jan is open source and its analytics are opt-in, so its behaviour can be inspected. LM Studio is closed source; its policy says the app has no telemetry, but update checks and model search send app information and search queries. With local models, chats stay on your device in both."
+              },
+              {
+                "q": "Do these tools work offline after setup?",
+                "a": "Yes. Once the app and a local model are downloaded, chat works without internet. Downloads, updates, web search and cloud models need a connection."
+              }
             ]
           },
           {
-            type: 'cta',
-            h2: 'Run Local LLMs Today',
-            body: 'PromptQuorum covers Ollama, LM Studio, Jan AI, GPT4All, hardware requirements, model benchmarks, and advanced local LLM techniques.',
-            cta: 'Explore PromptQuorum',
-            href: 'https://www.promptquorum.com/local-llms'
+            "type": "cta",
+            "h2": "Run Local LLMs Today",
+            "body": "PromptQuorum covers Ollama, LM Studio, Jan AI, GPT4All, hardware requirements, model benchmarks, and advanced local LLM techniques.",
+            "cta": "Explore PromptQuorum",
+            "href": "https://www.promptquorum.com/local-llms"
           }
         ]
       },
-
-      de: {
-        title: 'Lokale LLM One-Click-Installer: Ollama vs LM Studio vs Jan AI vs GPT4All',
-        slides: [
+      "de": {
+        "title": "Lokale LLM One-Click-Installer: Ollama vs LM Studio vs Jan AI vs GPT4All",
+        "slides": [
           {
-            type: 'title',
-            h1: 'Lokale LLM One-Click-Installer',
-            subtitle: 'Ollama vs LM Studio vs Jan AI vs GPT4All — in unter 5 Minuten installiert, keine manuelle Konfiguration.',
-            link: ARTICLE_URL
+            "type": "title",
+            "h1": "Lokale LLM One-Click-Installer",
+            "subtitle": "Ollama, LM Studio, Jan AI und GPT4All installieren ein lokales LLM ohne Kompilieren: Ollama ist die übliche Wahl für Entwickler, LM Studio und Jan AI für den Chat am Desktop, und GPT4All hat seit Mai 2025 kein Update erhalten.",
+            "link": "https://www.promptquorum.com/local-llms/local-llm-one-click-installers"
           },
           {
-            type: 'list',
-            h2: 'Was macht ein Tool „One-Click"?',
-            items: [
-              '<strong>Bündelt 3 Dinge:</strong> Inference-Engine (llama.cpp) + Model-Manager + Benutzeroberfläche — ein Download',
-              '<strong>Eliminiert manuelle Arbeit:</strong> kein llama.cpp-Kompilieren, keine Gewichtskonvertierung, keine Config-Dateien',
-              '<strong>Gemeinsame Basis:</strong> alle vier nutzen llama.cpp und das GGUF-Format — ohne Re-Download wechseln',
-              '<strong>Installation in unter 5 Minuten</strong> auf macOS, Windows und Linux (Stand April 2026)'
+            "type": "list",
+            "h2": "Was macht ein Tool „One-Click\"?",
+            "items": [
+              "<strong>Ein One-Click-Installer für lokale LLMs bündelt Inference-Engine, Modellverwaltung und Oberfläche (Chatfenster, lokale API oder beides) in einem einzigen Download.</strong>",
+              "Ohne ein solches Tool müssten Sie einen llama.cpp-Build auswählen, Modelldateien suchen und laden, Speichereinstellungen festlegen und die Dateien selbst verwalten.",
+              "Die vier Tools unterscheiden sich vor allem bei Oberfläche, Lizenz, Datenschutz-Voreinstellungen und Veröffentlichungsrhythmus."
             ]
           },
           {
-            type: 'list',
-            h2: 'Die 4 Tools: Wer nutzt was?',
-            items: [
-              '<strong>Ollama:</strong> Entwickler — Terminal-first, OpenAI-kompatible API auf localhost:11434, 200+ Models',
-              '<strong>LM Studio:</strong> Anfänger — Desktop-GUI, Hugging-Face-Browser, API auf localhost:1234',
-              '<strong>Jan AI:</strong> Datenschutz-Fokus — MIT Open Source, keine Telemetrie, vollständig offline, API auf localhost:1337',
-              '<strong>GPT4All:</strong> Nicht-technische Nutzer — ein Installer, kein Terminal, integriertes LocalDocs-RAG, API auf localhost:4891'
+            "type": "list",
+            "h2": "Die 4 Tools: Wer nutzt was?",
+            "items": [
+              "<strong>Ollama</strong>: für Entwickler – Kommandozeile, lokale API, läuft im Hintergrund; Desktop-App unter macOS und Windows.",
+              "<strong>LM Studio</strong>: für alle, die eine Desktop-App wollen – Chat, Modellsuche auf Hugging Face, lokaler Server auf Port 1234.",
+              "<strong>Jan AI</strong>: quelloffene Desktop-App – Chats als Dateien auf Ihrem Rechner, Analysedaten nur mit Zustimmung.",
+              "<strong>GPT4All</strong>: einfache Desktop-App mit Dokumenten-Chat (LocalDocs) – aber kein Update seit dem 27. Mai 2025."
             ]
           },
           {
-            type: 'table',
-            h2: 'Ollama — Für Entwickler',
-            columns: ['Eigenschaft', 'Wert'],
-            rows: [
-              { 'Eigenschaft': 'Plattform', 'Wert': 'macOS, Windows, Linux' },
-              { 'Eigenschaft': 'Schnittstelle', 'Wert': 'Terminal + REST API' },
-              { 'Eigenschaft': 'Model-Bibliothek', 'Wert': '~200 kuratierte Models' },
-              { 'Eigenschaft': 'API', 'Wert': 'OpenAI-kompatibel auf localhost:11434' },
-              { 'Eigenschaft': 'GPU-Support', 'Wert': 'NVIDIA CUDA, AMD ROCm, Apple Metal' },
-              { 'Eigenschaft': 'Open Source', 'Wert': 'Ja (MIT-Lizenz)' }
+            "type": "table",
+            "h2": "Ollama — Für Entwickler",
+            "columns": [
+              "Eigenschaft",
+              "Wert"
+            ],
+            "rows": [
+              {
+                "Eigenschaft": "Plattform",
+                "Wert": "macOS 14+, Windows, Linux"
+              },
+              {
+                "Eigenschaft": "Schnittstelle",
+                "Wert": "Terminal, Desktop-App, REST API"
+              },
+              {
+                "Eigenschaft": "API",
+                "Wert": "localhost:11434"
+              },
+              {
+                "Eigenschaft": "Lizenz",
+                "Wert": "MIT"
+              },
+              {
+                "Eigenschaft": "Neueste Version",
+                "Wert": "v0.40.22 (5. Dez. 2026)"
+              }
             ]
           },
           {
-            type: 'table',
-            h2: 'LM Studio — Für Anfänger',
-            columns: ['Eigenschaft', 'Wert'],
-            rows: [
-              { 'Eigenschaft': 'Plattform', 'Wert': 'macOS, Windows, Linux (AppImage)' },
-              { 'Eigenschaft': 'Schnittstelle', 'Wert': 'Desktop-GUI + lokaler Server' },
-              { 'Eigenschaft': 'Model-Quelle', 'Wert': 'Hugging Face (jedes GGUF-Model)' },
-              { 'Eigenschaft': 'API', 'Wert': 'OpenAI-kompatibel auf localhost:1234' },
-              { 'Eigenschaft': 'GPU-Support', 'Wert': 'NVIDIA CUDA, AMD ROCm, Apple Metal' },
-              { 'Eigenschaft': 'Open Source', 'Wert': 'Nein (kostenlos für Privatnutzer)' }
+            "type": "table",
+            "h2": "LM Studio — Für Anfänger",
+            "columns": [
+              "Eigenschaft",
+              "Wert"
+            ],
+            "rows": [
+              {
+                "Eigenschaft": "Plattform",
+                "Wert": "macOS 14+ (Apple Silicon), Windows, Linux"
+              },
+              {
+                "Eigenschaft": "Modelle",
+                "Wert": "Hugging Face (GGUF, MLX)"
+              },
+              {
+                "Eigenschaft": "API",
+                "Wert": "localhost:1234"
+              },
+              {
+                "Eigenschaft": "Lizenz",
+                "Wert": "Closed Source, kostenlos"
+              },
+              {
+                "Eigenschaft": "Neueste Version",
+                "Wert": "0.4.31 (9. Dez. 2026)"
+              }
             ]
           },
           {
-            type: 'table',
-            h2: 'Jan AI — Für Datenschutz',
-            columns: ['Eigenschaft', 'Wert'],
-            rows: [
-              { 'Eigenschaft': 'Plattform', 'Wert': 'macOS, Windows, Linux' },
-              { 'Eigenschaft': 'Schnittstelle', 'Wert': 'Desktop-GUI + API-Server' },
-              { 'Eigenschaft': 'Model-Quelle', 'Wert': 'Integrierter Hub + Hugging Face' },
-              { 'Eigenschaft': 'API', 'Wert': 'OpenAI-kompatibel auf localhost:1337' },
-              { 'Eigenschaft': 'Telemetrie', 'Wert': 'Keine — vollständig offline' },
-              { 'Eigenschaft': 'Open Source', 'Wert': 'Ja (MIT) — github.com/janhq/jan' }
+            "type": "table",
+            "h2": "Jan AI — Für Datenschutz",
+            "columns": [
+              "Eigenschaft",
+              "Wert"
+            ],
+            "rows": [
+              {
+                "Eigenschaft": "Plattform",
+                "Wert": "macOS 13.6+ (Apple Silicon), Windows, Linux"
+              },
+              {
+                "Eigenschaft": "API",
+                "Wert": "localhost:1337"
+              },
+              {
+                "Eigenschaft": "Analysedaten",
+                "Wert": "Nur mit Zustimmung"
+              },
+              {
+                "Eigenschaft": "Lizenz",
+                "Wert": "Apache 2.0"
+              },
+              {
+                "Eigenschaft": "Neueste Version",
+                "Wert": "v0.8.8 (28. Okt. 2026)"
+              }
             ]
           },
           {
-            type: 'table',
-            h2: 'GPT4All — Einfachstes Setup',
-            columns: ['Eigenschaft', 'Wert'],
-            rows: [
-              { 'Eigenschaft': 'Plattform', 'Wert': 'macOS, Windows, Linux' },
-              { 'Eigenschaft': 'Schnittstelle', 'Wert': 'Desktop-GUI' },
-              { 'Eigenschaft': 'Model-Quelle', 'Wert': 'GPT4All-Bibliothek (~50 Models)' },
-              { 'Eigenschaft': 'API', 'Wert': 'OpenAI-kompatibel optional (Port 4891)' },
-              { 'Eigenschaft': 'LocalDocs', 'Wert': 'Ja — integriertes RAG über lokale Dateien' },
-              { 'Eigenschaft': 'Open Source', 'Wert': 'Ja (MIT-Lizenz)' }
+            "type": "table",
+            "h2": "GPT4All — Einfachstes Setup",
+            "columns": [
+              "Eigenschaft",
+              "Wert"
+            ],
+            "rows": [
+              {
+                "Eigenschaft": "Modelle",
+                "Wert": "Eigene Liste, GGUF-Dateien"
+              },
+              {
+                "Eigenschaft": "API",
+                "Wert": "localhost:4891 (standardmäßig aus)"
+              },
+              {
+                "Eigenschaft": "LocalDocs",
+                "Wert": "Ja, eingebaut"
+              },
+              {
+                "Eigenschaft": "Lizenz",
+                "Wert": "MIT"
+              },
+              {
+                "Eigenschaft": "Neueste Version",
+                "Wert": "v3.10.0 (25. Feb. 2025)"
+              }
             ]
           },
           {
-            type: 'table',
-            h2: 'Direktvergleich aller vier Tools',
-            columns: ['Merkmal', 'Ollama', 'LM Studio', 'Jan AI', 'GPT4All'],
-            rows: [
-              { 'Merkmal': 'Am besten für', 'Ollama': 'Entwickler', 'LM Studio': 'Anfänger', 'Jan AI': 'Datenschutz', 'GPT4All': 'Nicht-technisch' },
-              { 'Merkmal': 'Model-Anzahl', 'Ollama': '~200', 'LM Studio': 'Tausende', 'Jan AI': '~50 + HF', 'GPT4All': '~50' },
-              { 'Merkmal': 'API-Port', 'Ollama': '11434', 'LM Studio': '1234', 'Jan AI': '1337', 'GPT4All': '4891' },
-              { 'Merkmal': 'Telemetrie', 'Ollama': 'Keine', 'LM Studio': 'Anonyme Analytik*', 'Jan AI': 'Keine', 'GPT4All': 'Opt-in' },
-              { 'Merkmal': 'Open Source', 'Ollama': 'MIT', 'LM Studio': 'Nein', 'Jan AI': 'MIT', 'GPT4All': 'MIT' }
+            "type": "table",
+            "h2": "Direktvergleich aller vier Tools",
+            "columns": [
+              "Merkmal",
+              "Ollama",
+              "LM Studio",
+              "Jan AI",
+              "GPT4All"
+            ],
+            "rows": [
+              {
+                "Merkmal": "Am besten für",
+                "Ollama": "Entwickler, Skripte",
+                "LM Studio": "Desktop, Modellsuche",
+                "Jan AI": "Open-Source-Desktop-App",
+                "GPT4All": "Einfacher Dokumenten-Chat"
+              },
+              {
+                "Merkmal": "Oberfläche",
+                "Ollama": "Terminal, App, API",
+                "LM Studio": "Desktop-App",
+                "Jan AI": "Desktop-App",
+                "GPT4All": "Desktop-App"
+              },
+              {
+                "Merkmal": "Modelle aus",
+                "Ollama": "Ollama-Bibliothek, GGUF",
+                "LM Studio": "Hugging Face",
+                "Jan AI": "Jan Hub, Hugging Face",
+                "GPT4All": "Eigene Liste, GGUF"
+              },
+              {
+                "Merkmal": "API-Port",
+                "Ollama": "11434",
+                "LM Studio": "1234",
+                "Jan AI": "1337",
+                "GPT4All": "4891 (standardmäßig aus)"
+              },
+              {
+                "Merkmal": "Datenweitergabe",
+                "Ollama": "Cloud nur bei Nutzung",
+                "LM Studio": "Laut Richtlinie keine Telemetrie",
+                "Jan AI": "Analyse nur mit Zustimmung",
+                "GPT4All": "Datalake standardmäßig aus"
+              },
+              {
+                "Merkmal": "Lizenz",
+                "Ollama": "MIT",
+                "LM Studio": "Closed Source",
+                "Jan AI": "Apache 2.0",
+                "GPT4All": "MIT"
+              },
+              {
+                "Merkmal": "Neueste Version",
+                "Ollama": "5. Dez. 2026",
+                "LM Studio": "9. Dez. 2026",
+                "Jan AI": "28. Okt. 2026",
+                "GPT4All": "25. Feb. 2025"
+              }
             ]
           },
           {
-            type: 'list',
-            h2: 'Datenschutz-Ranking',
-            intro: 'Alle vier Tools führen Inference vollständig auf dem Gerät durch. Während der Inference verlassen keine Daten Ihren Computer.',
-            items: [
-              '<strong>#1 Jan AI:</strong> MIT Open Source, keine Telemetrie, Chat-Verlauf in lokalen JSON-Dateien',
-              '<strong>#2 Ollama:</strong> MIT Open Source, keine Telemetrie im Quellcode bestätigt',
-              '<strong>#3 GPT4All:</strong> MIT Open Source, nur Opt-in-Telemetrie',
-              '<strong>#4 LM Studio:</strong> Closed Source, anonyme Analytik standardmäßig aktiv — in Einstellungen deaktivieren'
+            "type": "list",
+            "h2": "Datenschutz-Fakten",
+            "intro": "Was jedes Tool sendet: Jan AI nur mit Zustimmung, Ollama erfasst keine lokalen Eingaben, GPT4All-Datenfreigabe ist aus, LM Studio sendet Update-Prüfungen und Modellsuchen.",
+            "items": [
+              "<strong>Jan AI</strong>: quelloffene Desktop-App – Chats als Dateien auf Ihrem Rechner, Analysedaten nur mit Zustimmung.",
+              "<strong>Ollama</strong>: für Entwickler – Kommandozeile, lokale API, läuft im Hintergrund; Desktop-App unter macOS und Windows.",
+              "<strong>GPT4All</strong>: einfache Desktop-App mit Dokumenten-Chat (LocalDocs) – aber kein Update seit dem 27. Mai 2025.",
+              "<strong>LM Studio</strong>: für alle, die eine Desktop-App wollen – Chat, Modellsuche auf Hugging Face, lokaler Server auf Port 1234."
             ]
           },
           {
-            type: 'numbered',
-            h2: 'Welchen Installer sollten Sie wählen?',
-            items: [
-              '<strong>Ollama</strong> — Scripting, Automatisierung, API-Integrationen: <code>ollama run llama3.2</code>',
-              '<strong>LM Studio</strong> — polierte GUI, Zugriff auf alle Hugging-Face-GGUF-Models',
-              '<strong>Jan AI</strong> — höchster Datenschutz, keine Telemetrie, vollständig offline, MIT-überprüfbar',
-              '<strong>GPT4All</strong> — kein Terminal, eingebauter Dokument-Chat (LocalDocs), einfachste Erfahrung',
-              'Alle vier koexistieren auf derselben Maschine — GGUF-Models können geteilt werden'
+            "type": "numbered",
+            "h2": "Welchen Installer sollten Sie wählen?",
+            "items": [
+              "<strong>Wählen Sie Ollama</strong>, wenn Sie lokale Modelle skripten oder an Anwendungen anbinden möchten. Siehe Ollama installieren.",
+              "<strong>Wählen Sie LM Studio</strong>, wenn Sie eine Desktop-App mit Modellsuche auf Hugging Face wollen. Siehe LM Studio installieren.",
+              "<strong>Wählen Sie Jan AI</strong>, wenn Sie eine quelloffene Desktop-App mit lesbaren Chat-Dateien wollen.",
+              "<strong>Wählen Sie GPT4All</strong> nur, wenn Sie LocalDocs möchten und akzeptieren, dass es seit dem 27. Mai 2025 kein Update gab.",
+              "Sie können mehrere Tools auf einem Rechner installieren. Die Standard-Ports sind verschieden, aber jedes geladene Modell belegt eigenen Speicher."
             ]
           },
           {
-            type: 'numbered',
-            h2: 'Häufige Fehler vermeiden',
-            items: [
-              'Gleiche Model-Bibliothek annehmen — GPT4All und Jan AI haben ~50 vs Ollamai 200+',
-              'Alle vier gleichzeitig starten — Port-Konflikte und RAM-Verschwendung durch überlappende Model-Gewichte',
-              'LM-Studio-Telemetrie nicht deaktivieren — Einstellungen → Datenschutz → Anonyme Nutzungsdaten → aus',
-              'GPT4All für API-Integration nutzen — Ollama auf localhost:11434 ist für Anwendungen zuverlässiger',
-              'Jan-AI-Erweiterungen für Produktions-RAG erwarten — Ollama + Vektordatenbank für Produktion verwenden'
+            "type": "numbered",
+            "h2": "Häufige Fehler vermeiden",
+            "items": [
+              "<strong>Annehmen, lokal bedeute, dass nie etwas gesendet wird:</strong> Update-Prüfungen, Modellsuche und Downloads nutzen das Netz, Cloud-Funktionen senden Eingaben an einen Server.",
+              "<strong>Speichergrenzen ignorieren:</strong> Ein Ein-Klick-Installer ändert nichts daran, was Ihre Hardware fasst. Ein 70B-Modell passt nicht in 16 GB.",
+              "<strong>Mehrere Tools mit geladenen Modellen gleichzeitig laufen lassen:</strong> Die Ports sind verschieden (11434, 1234, 1337, 4891), aber die Modelle konkurrieren um RAM und VRAM.",
+              "<strong>Eine lokale API ungeschützt ins Netz stellen:</strong> Lassen Sie Server auf localhost oder sichern Sie sie zuerst mit Authentifizierung und Firewall.",
+              "<strong>Nur nach Bekanntheit wählen:</strong> Prüfen Sie das Datum der letzten Version. GPT4All hat seit dem 25. Februar 2025 keine neue."
             ]
           },
           {
-            type: 'list',
-            h2: 'Ollama in 2 Schritten installieren',
-            items: [
-              '<strong>Installieren (macOS / Linux):</strong> <code>curl -fsSL https://ollama.com/install.sh | sh</code>',
-              '<strong>Model ausführen:</strong> <code>ollama run llama3.2</code> — lädt ~2 GB, startet in ~30 Sek.',
-              '<strong>API verwenden:</strong> <code>http://localhost:11434/api/generate</code> — OpenAI-kompatibel',
-              '<strong>Models auflisten:</strong> <code>ollama list</code> | Entfernen: <code>ollama rm model-name</code>',
-              '<strong>Windows:</strong> .exe-Installer von ollama.com herunterladen — kein Terminal erforderlich'
+            "type": "list",
+            "h2": "Ollama in 2 Schritten installieren",
+            "items": [
+              "<code>curl -fsSL https://ollama.com/install.sh | sh</code> (Linux)",
+              "<strong>macOS / Windows:</strong> <code>ollama.com/download</code>",
+              "<code>ollama run qwen3:8b</code>",
+              "<code>ollama list</code> / <code>ollama rm model-name</code>"
             ]
           },
           {
-            type: 'faq',
-            h2: 'Häufige Fragen',
-            faqs: [
-              { q: 'Kann ich alle vier Tools auf derselben Maschine nutzen?', a: 'Ja, aber nur eines gleichzeitig starten, um Port-Konflikte zu vermeiden: Ollama (11434), LM Studio (1234), Jan AI (1337), GPT4All (4891). GGUF-Model-Dateien können geteilt werden.' },
-              { q: 'Welches Tool ist am privatesten?', a: 'Jan AI: vollständig MIT Open Source, keine Telemetrie, Chat lokal in JSON, vollständig offline. Ollama ist ebenfalls telemetriefrei. LM Studio sendet standardmäßig anonyme Analytik — in Einstellungen deaktivieren.' },
-              { q: 'Funktionieren diese Tools ohne Internetverbindung?', a: 'Ja. Alle vier funktionieren nach dem initialen Model-Download vollständig offline. Während der Inference ist keine Internetverbindung erforderlich.' }
+            "type": "faq",
+            "h2": "Häufige Fragen",
+            "faqs": [
+              {
+                "q": "Wird GPT4All noch gepflegt?",
+                "a": "Die neueste Version ist v3.10.0 vom 25. Februar 2025, und das Repository zeigt seit dem 27. Mai 2025 keine Aktivität. Es ist nicht archiviert, sollte aber als möglicherweise ungepflegt behandelt werden."
+              },
+              {
+                "q": "Ist Jan AI beim Datenschutz besser als LM Studio?",
+                "a": "Jan ist quelloffen, und Analysedaten sind freiwillig, sein Verhalten lässt sich also prüfen. LM Studio ist Closed Source; laut Richtlinie enthält die App keine Telemetrie, doch Update-Prüfungen und Modellsuche übertragen App-Informationen und Suchanfragen. Mit lokalen Modellen bleiben Chats bei beiden auf Ihrem Gerät."
+              },
+              {
+                "q": "Funktionieren diese Tools nach dem Setup offline?",
+                "a": "Ja. Sind App und ein lokales Modell geladen, funktioniert der Chat ohne Internet. Downloads, Updates, Websuche und Cloud-Modelle brauchen eine Verbindung."
+              }
             ]
           },
           {
-            type: 'cta',
-            h2: 'Lokale LLMs starten',
-            body: 'PromptQuorum deckt Ollama, LM Studio, Jan AI, GPT4All, Hardware-Anforderungen, Model-Benchmarks und erweiterte lokale LLM-Techniken ab.',
-            cta: 'PromptQuorum erkunden',
-            href: 'https://www.promptquorum.com/local-llms?lang=de'
+            "type": "cta",
+            "h2": "Lokale LLMs starten",
+            "body": "PromptQuorum deckt Ollama, LM Studio, Jan AI, GPT4All, Hardware-Anforderungen, Model-Benchmarks und erweiterte lokale LLM-Techniken ab.",
+            "cta": "PromptQuorum erkunden",
+            "href": "https://www.promptquorum.com/local-llms?lang=de"
           }
         ]
       },
-
-      fr: {
-        title: 'Installateurs LLM locaux One-Click : Ollama vs LM Studio vs Jan AI vs GPT4All',
-        slides: [
+      "fr": {
+        "title": "Installateurs LLM locaux One-Click : Ollama vs LM Studio vs Jan AI vs GPT4All",
+        "slides": [
           {
-            type: 'title',
-            h1: 'Installateurs LLM locaux One-Click',
-            subtitle: 'Ollama vs LM Studio vs Jan AI vs GPT4All — installation en moins de 5 minutes, aucune configuration manuelle.',
-            link: ARTICLE_URL
+            "type": "title",
+            "h1": "Installateurs LLM locaux One-Click",
+            "subtitle": "Ollama, LM Studio, Jan AI et GPT4All installent un LLM local sans compilation : Ollama est le choix habituel des développeurs, LM Studio et Jan AI pour discuter sur le bureau, et GPT4All n’est plus mis à jour depuis mai 2025.",
+            "link": "https://www.promptquorum.com/local-llms/local-llm-one-click-installers"
           },
           {
-            type: 'list',
-            h2: 'Qu\'est-ce qui rend un outil « One-Click » ?',
-            items: [
-              '<strong>Regroupe 3 choses :</strong> moteur d\'inférence (llama.cpp) + gestionnaire de modèles + interface — un seul téléchargement',
-              '<strong>Élimine le travail manuel :</strong> pas de compilation llama.cpp, pas de conversion de poids, pas de fichiers de configuration',
-              '<strong>Base partagée :</strong> tous quatre utilisent llama.cpp et le format GGUF — basculer sans re-télécharger',
-              '<strong>Installation en moins de 5 minutes</strong> sur macOS, Windows et Linux (avril 2026)'
+            "type": "list",
+            "h2": "Qu'est-ce qui rend un outil « One-Click » ?",
+            "items": [
+              "<strong>Un installateur en un clic réunit en un seul téléchargement le moteur d’inférence, un gestionnaire de modèles et une interface (chat, API locale ou les deux).</strong>",
+              "Sans cela, il faudrait choisir une version de llama.cpp, trouver et télécharger les modèles, régler la mémoire et gérer les fichiers vous-même.",
+              "Les quatre outils diffèrent surtout par l’interface, la licence, les réglages de confidentialité par défaut et le rythme des versions."
             ]
           },
           {
-            type: 'list',
-            h2: 'Les 4 outils : qui utilise quoi ?',
-            items: [
-              '<strong>Ollama :</strong> développeurs — terminal-first, API OpenAI-compatible sur localhost:11434, 200+ modèles',
-              '<strong>LM Studio :</strong> débutants — GUI de bureau, navigateur Hugging Face, API sur localhost:1234',
-              '<strong>Jan AI :</strong> confidentialité — MIT open source, aucune télémétrie, entièrement hors ligne, API sur localhost:1337',
-              '<strong>GPT4All :</strong> non-techniciens — un seul installateur, pas de terminal, LocalDocs RAG intégré, API sur localhost:4891'
+            "type": "list",
+            "h2": "Les 4 outils : qui utilise quoi ?",
+            "items": [
+              "<strong>Ollama</strong> : pour les développeurs – ligne de commande, API locale, service en arrière-plan ; application sur macOS et Windows.",
+              "<strong>LM Studio</strong> : pour qui veut une application – chat, recherche de modèles sur Hugging Face, serveur local sur le port 1234.",
+              "<strong>Jan AI</strong> : application open source – conversations enregistrées en fichiers sur votre machine, statistiques seulement avec votre accord.",
+              "<strong>GPT4All</strong> : application simple avec discussion sur vos documents (LocalDocs), mais sans mise à jour depuis le 27 mai 2025."
             ]
           },
           {
-            type: 'table',
-            h2: 'Ollama — Pour les développeurs',
-            columns: ['Attribut', 'Valeur'],
-            rows: [
-              { 'Attribut': 'Plate-forme', 'Valeur': 'macOS, Windows, Linux' },
-              { 'Attribut': 'Interface', 'Valeur': 'Terminal + API REST' },
-              { 'Attribut': 'Bibliothèque', 'Valeur': '~200 modèles curés' },
-              { 'Attribut': 'API', 'Valeur': 'OpenAI-compatible sur localhost:11434' },
-              { 'Attribut': 'GPU', 'Valeur': 'NVIDIA CUDA, AMD ROCm, Apple Metal' },
-              { 'Attribut': 'Open source', 'Valeur': 'Oui (licence MIT)' }
+            "type": "table",
+            "h2": "Ollama — Pour les développeurs",
+            "columns": [
+              "Attribut",
+              "Valeur"
+            ],
+            "rows": [
+              {
+                "Attribut": "Plateforme",
+                "Valeur": "macOS 14+, Windows, Linux"
+              },
+              {
+                "Attribut": "Interface",
+                "Valeur": "Terminal, application, REST API"
+              },
+              {
+                "Attribut": "API",
+                "Valeur": "localhost:11434"
+              },
+              {
+                "Attribut": "Licence",
+                "Valeur": "MIT"
+              },
+              {
+                "Attribut": "Dernière version",
+                "Valeur": "v0.40.22 (5 déc. 2026)"
+              }
             ]
           },
           {
-            type: 'table',
-            h2: 'LM Studio — Pour les débutants',
-            columns: ['Attribut', 'Valeur'],
-            rows: [
-              { 'Attribut': 'Plate-forme', 'Valeur': 'macOS, Windows, Linux (AppImage)' },
-              { 'Attribut': 'Interface', 'Valeur': 'GUI de bureau + serveur local' },
-              { 'Attribut': 'Source modèles', 'Valeur': 'Hugging Face (tout GGUF)' },
-              { 'Attribut': 'API', 'Valeur': 'OpenAI-compatible sur localhost:1234' },
-              { 'Attribut': 'GPU', 'Valeur': 'NVIDIA CUDA, AMD ROCm, Apple Metal' },
-              { 'Attribut': 'Open source', 'Valeur': 'Non (gratuit pour usage personnel)' }
+            "type": "table",
+            "h2": "LM Studio — Pour les débutants",
+            "columns": [
+              "Attribut",
+              "Valeur"
+            ],
+            "rows": [
+              {
+                "Attribut": "Plateforme",
+                "Valeur": "macOS 14+ (Apple Silicon), Windows, Linux"
+              },
+              {
+                "Attribut": "Modèles",
+                "Valeur": "Hugging Face (GGUF, MLX)"
+              },
+              {
+                "Attribut": "API",
+                "Valeur": "localhost:1234"
+              },
+              {
+                "Attribut": "Licence",
+                "Valeur": "Code fermé, gratuit"
+              },
+              {
+                "Attribut": "Dernière version",
+                "Valeur": "0.4.31 (9 déc. 2026)"
+              }
             ]
           },
           {
-            type: 'table',
-            h2: 'Jan AI — Pour la confidentialité',
-            columns: ['Attribut', 'Valeur'],
-            rows: [
-              { 'Attribut': 'Plate-forme', 'Valeur': 'macOS, Windows, Linux' },
-              { 'Attribut': 'Interface', 'Valeur': 'GUI de bureau + serveur API' },
-              { 'Attribut': 'Source modèles', 'Valeur': 'Hub intégré + Hugging Face' },
-              { 'Attribut': 'API', 'Valeur': 'OpenAI-compatible sur localhost:1337' },
-              { 'Attribut': 'Télémétrie', 'Valeur': 'Aucune — entièrement hors ligne' },
-              { 'Attribut': 'Open source', 'Valeur': 'Oui (MIT) — github.com/janhq/jan' }
+            "type": "table",
+            "h2": "Jan AI — Pour la confidentialité",
+            "columns": [
+              "Attribut",
+              "Valeur"
+            ],
+            "rows": [
+              {
+                "Attribut": "Plateforme",
+                "Valeur": "macOS 13.6+ (Apple Silicon), Windows, Linux"
+              },
+              {
+                "Attribut": "API",
+                "Valeur": "localhost:1337"
+              },
+              {
+                "Attribut": "Statistiques",
+                "Valeur": "Avec accord"
+              },
+              {
+                "Attribut": "Licence",
+                "Valeur": "Apache 2.0"
+              },
+              {
+                "Attribut": "Dernière version",
+                "Valeur": "v0.8.8 (28 oct. 2026)"
+              }
             ]
           },
           {
-            type: 'table',
-            h2: 'GPT4All — Configuration la plus simple',
-            columns: ['Attribut', 'Valeur'],
-            rows: [
-              { 'Attribut': 'Plate-forme', 'Valeur': 'macOS, Windows, Linux' },
-              { 'Attribut': 'Interface', 'Valeur': 'GUI de bureau' },
-              { 'Attribut': 'Source modèles', 'Valeur': 'Bibliothèque GPT4All (~50 modèles)' },
-              { 'Attribut': 'API', 'Valeur': 'OpenAI-compatible optionnel (port 4891)' },
-              { 'Attribut': 'LocalDocs', 'Valeur': 'Oui — RAG intégré sur fichiers locaux' },
-              { 'Attribut': 'Open source', 'Valeur': 'Oui (licence MIT)' }
+            "type": "table",
+            "h2": "GPT4All — Configuration la plus simple",
+            "columns": [
+              "Attribut",
+              "Valeur"
+            ],
+            "rows": [
+              {
+                "Attribut": "Modèles",
+                "Valeur": "Liste intégrée, fichiers GGUF"
+              },
+              {
+                "Attribut": "API",
+                "Valeur": "localhost:4891 (désactivé)"
+              },
+              {
+                "Attribut": "LocalDocs",
+                "Valeur": "Oui, intégré"
+              },
+              {
+                "Attribut": "Licence",
+                "Valeur": "MIT"
+              },
+              {
+                "Attribut": "Dernière version",
+                "Valeur": "v3.10.0 (25 févr. 2025)"
+              }
             ]
           },
           {
-            type: 'table',
-            h2: 'Comparaison complète',
-            columns: ['Facteur', 'Ollama', 'LM Studio', 'Jan AI', 'GPT4All'],
-            rows: [
-              { 'Facteur': 'Meilleur pour', 'Ollama': 'Développeurs', 'LM Studio': 'Débutants', 'Jan AI': 'Confidentialité', 'GPT4All': 'Non-techniciens' },
-              { 'Facteur': 'Nb modèles', 'Ollama': '~200', 'LM Studio': 'Milliers', 'Jan AI': '~50 + HF', 'GPT4All': '~50' },
-              { 'Facteur': 'Port API', 'Ollama': '11434', 'LM Studio': '1234', 'Jan AI': '1337', 'GPT4All': '4891' },
-              { 'Facteur': 'Télémétrie', 'Ollama': 'Aucune', 'LM Studio': 'Analytique*', 'Jan AI': 'Aucune', 'GPT4All': 'Opt-in' },
-              { 'Facteur': 'Open source', 'Ollama': 'MIT', 'LM Studio': 'Non', 'Jan AI': 'MIT', 'GPT4All': 'MIT' }
+            "type": "table",
+            "h2": "Comparaison complète",
+            "columns": [
+              "Critère",
+              "Ollama",
+              "LM Studio",
+              "Jan AI",
+              "GPT4All"
+            ],
+            "rows": [
+              {
+                "Critère": "Idéal pour",
+                "Ollama": "Développeurs, scripts",
+                "LM Studio": "Bureau, recherche de modèles",
+                "Jan AI": "Application open source",
+                "GPT4All": "Chat simple sur documents"
+              },
+              {
+                "Critère": "Interface",
+                "Ollama": "Terminal, application, API",
+                "LM Studio": "Application de bureau",
+                "Jan AI": "Application de bureau",
+                "GPT4All": "Application de bureau"
+              },
+              {
+                "Critère": "Modèles depuis",
+                "Ollama": "Bibliothèque Ollama, GGUF",
+                "LM Studio": "Hugging Face",
+                "Jan AI": "Jan Hub, Hugging Face",
+                "GPT4All": "Liste intégrée, GGUF"
+              },
+              {
+                "Critère": "Port API",
+                "Ollama": "11434",
+                "LM Studio": "1234",
+                "Jan AI": "1337",
+                "GPT4All": "4891 (désactivé)"
+              },
+              {
+                "Critère": "Envoi de données",
+                "Ollama": "Cloud seulement si utilisé",
+                "LM Studio": "Pas de télémétrie selon la politique",
+                "Jan AI": "Statistiques avec accord",
+                "GPT4All": "Datalake désactivé"
+              },
+              {
+                "Critère": "Licence",
+                "Ollama": "MIT",
+                "LM Studio": "Code fermé",
+                "Jan AI": "Apache 2.0",
+                "GPT4All": "MIT"
+              },
+              {
+                "Critère": "Dernière version",
+                "Ollama": "5 déc. 2026",
+                "LM Studio": "9 déc. 2026",
+                "Jan AI": "28 oct. 2026",
+                "GPT4All": "25 févr. 2025"
+              }
             ]
           },
           {
-            type: 'list',
-            h2: 'Classement confidentialité',
-            intro: 'Les quatre outils effectuent l\'inférence entièrement sur l\'appareil. Aucune donnée ne quitte votre machine pendant l\'inférence.',
-            items: [
-              '<strong>#1 Jan AI :</strong> MIT open source, télémétrie zéro, historique de chat en JSON local',
-              '<strong>#2 Ollama :</strong> MIT open source, zéro télémétrie confirmé dans le code source',
-              '<strong>#3 GPT4All :</strong> MIT open source, télémétrie opt-in uniquement',
-              '<strong>#4 LM Studio :</strong> source fermée, analyse anonyme activée par défaut — désactiver dans Paramètres'
+            "type": "list",
+            "h2": "Confidentialité : les faits",
+            "intro": "Ce que chaque outil envoie : Jan AI avec accord seulement, Ollama ne collecte pas les requêtes locales, partage GPT4All désactivé, LM Studio envoie mises à jour et recherches.",
+            "items": [
+              "<strong>Jan AI</strong> : application open source – conversations enregistrées en fichiers sur votre machine, statistiques seulement avec votre accord.",
+              "<strong>Ollama</strong> : pour les développeurs – ligne de commande, API locale, service en arrière-plan ; application sur macOS et Windows.",
+              "<strong>GPT4All</strong> : application simple avec discussion sur vos documents (LocalDocs), mais sans mise à jour depuis le 27 mai 2025.",
+              "<strong>LM Studio</strong> : pour qui veut une application – chat, recherche de modèles sur Hugging Face, serveur local sur le port 1234."
             ]
           },
           {
-            type: 'numbered',
-            h2: 'Quel installateur choisir ?',
-            items: [
-              '<strong>Ollama</strong> — scripting, automatisation, intégrations API : <code>ollama run llama3.2</code>',
-              '<strong>LM Studio</strong> — GUI soignée, accès à tous les modèles GGUF Hugging Face',
-              '<strong>Jan AI</strong> — confidentialité maximale, zéro télémétrie, hors ligne, MIT auditable',
-              '<strong>GPT4All</strong> — zéro terminal, chat de documents intégré (LocalDocs), expérience la plus simple',
-              'Les quatre coexistent sur la même machine — les modèles GGUF peuvent être partagés'
+            "type": "numbered",
+            "h2": "Quel installateur choisir ?",
+            "items": [
+              "<strong>Choisissez Ollama</strong> pour automatiser ou relier des modèles locaux à des applications. Voir Installer Ollama.",
+              "<strong>Choisissez LM Studio</strong> pour une application avec recherche sur Hugging Face. Voir Installer LM Studio.",
+              "<strong>Choisissez Jan AI</strong> pour une application open source aux conversations lisibles en fichiers.",
+              "<strong>Choisissez GPT4All</strong> seulement pour LocalDocs, en acceptant l’absence de mise à jour depuis le 27 mai 2025.",
+              "Plusieurs outils peuvent coexister sur une machine. Leurs ports diffèrent, mais chaque modèle chargé occupe sa propre mémoire."
             ]
           },
           {
-            type: 'numbered',
-            h2: 'Erreurs courantes à éviter',
-            items: [
-              'Supposer que tous les outils ont la même bibliothèque — GPT4All et Jan AI ~50 vs 200+ pour Ollama',
-              'Démarrer les quatre simultanément — conflits de ports et gaspillage de RAM',
-              'Ne pas désactiver la télémétrie LM Studio — Paramètres → Confidentialité → Données d\'utilisation → off',
-              'Utiliser GPT4All pour intégration API — Ollama sur localhost:11434 est bien plus fiable',
-              'Attendre que les extensions Jan AI soient prêtes pour la production — utiliser Ollama + base vectorielle'
+            "type": "numbered",
+            "h2": "Erreurs courantes à éviter",
+            "items": [
+              "<strong>Croire que « local » veut dire que rien n’est envoyé :</strong> mises à jour, recherche et téléchargements utilisent le réseau, et les fonctions cloud envoient les requêtes à un serveur.",
+              "<strong>Ignorer la mémoire :</strong> un installateur ne change pas la capacité de votre matériel. Un modèle 70B ne tient pas dans 16 Go.",
+              "<strong>Charger des modèles dans plusieurs outils à la fois :</strong> les ports diffèrent (11434, 1234, 1337, 4891), mais les modèles se disputent RAM et VRAM.",
+              "<strong>Exposer une API locale au réseau sans protection :</strong> restez sur localhost ou ajoutez d’abord authentification et pare-feu.",
+              "<strong>Choisir sur la seule popularité :</strong> regardez la date de la dernière version. GPT4All n’en a pas publié depuis le 25 février 2025."
             ]
           },
           {
-            type: 'list',
-            h2: 'Installer Ollama en 2 étapes',
-            items: [
-              '<strong>Installer (macOS / Linux) :</strong> <code>curl -fsSL https://ollama.com/install.sh | sh</code>',
-              '<strong>Lancer un modèle :</strong> <code>ollama run llama3.2</code> — télécharge ~2 Go, démarre en ~30 s',
-              '<strong>Utiliser l\'API :</strong> <code>http://localhost:11434/api/generate</code> — OpenAI-compatible',
-              '<strong>Lister les modèles :</strong> <code>ollama list</code> | Supprimer : <code>ollama rm model-name</code>',
-              '<strong>Windows :</strong> Télécharger l\'installateur .exe depuis ollama.com — pas de terminal requis'
+            "type": "list",
+            "h2": "Installer Ollama en 2 étapes",
+            "items": [
+              "<code>curl -fsSL https://ollama.com/install.sh | sh</code> (Linux)",
+              "<strong>macOS / Windows:</strong> <code>ollama.com/download</code>",
+              "<code>ollama run qwen3:8b</code>",
+              "<code>ollama list</code> / <code>ollama rm model-name</code>"
             ]
           },
           {
-            type: 'faq',
-            h2: 'Questions fréquentes',
-            faqs: [
-              { q: 'Puis-je utiliser les quatre outils sur la même machine ?', a: 'Oui, mais démarrez-en un seul à la fois : Ollama (11434), LM Studio (1234), Jan AI (1337), GPT4All (4891). Les fichiers GGUF peuvent être partagés.' },
-              { q: 'Quel outil est le plus confidentiel ?', a: 'Jan AI : MIT open source, aucune télémétrie, historique en JSON local, entièrement hors ligne. Ollama est aussi zéro-télémétrie. LM Studio envoie des analyses anonymes par défaut — à désactiver.' },
-              { q: 'Ces outils fonctionnent-ils sans connexion Internet ?', a: 'Oui. Les quatre fonctionnent entièrement hors ligne après le téléchargement initial du modèle. Aucune connexion Internet n\'est requise pendant l\'inférence.' }
+            "type": "faq",
+            "h2": "Questions fréquentes",
+            "faqs": [
+              {
+                "q": "GPT4All est-il encore maintenu ?",
+                "a": "Sa dernière version est la v3.10.0 du 25 février 2025 et le dépôt est inactif depuis le 27 mai 2025. Il n’est pas archivé, mais considérez-le comme possiblement abandonné."
+              },
+              {
+                "q": "Jan AI est-il meilleur que LM Studio pour la confidentialité ?",
+                "a": "Jan est open source et ses statistiques sont facultatives, son comportement est donc vérifiable. LM Studio est à code fermé ; sa politique indique l’absence de télémétrie, mais mises à jour et recherche envoient des informations sur l’application et les requêtes. Avec des modèles locaux, les conversations restent sur votre appareil dans les deux cas."
+              },
+              {
+                "q": "Ces outils fonctionnent-ils hors ligne ?",
+                "a": "Oui. Une fois l’application et un modèle local téléchargés, le chat marche sans internet. Téléchargements, mises à jour, recherche web et modèles cloud exigent une connexion."
+              }
             ]
           },
           {
-            type: 'cta',
-            h2: 'Démarrer avec les LLMs locaux',
-            body: 'PromptQuorum couvre Ollama, LM Studio, Jan AI, GPT4All, les exigences matérielles, les benchmarks de modèles et les techniques avancées.',
-            cta: 'Explorer PromptQuorum',
-            href: 'https://www.promptquorum.com/local-llms?lang=fr'
+            "type": "cta",
+            "h2": "Démarrer avec les LLMs locaux",
+            "body": "PromptQuorum couvre Ollama, LM Studio, Jan AI, GPT4All, les exigences matérielles, les benchmarks de modèles et les techniques avancées.",
+            "cta": "Explorer PromptQuorum",
+            "href": "https://www.promptquorum.com/local-llms?lang=fr"
           }
         ]
       },
-
-      ja: {
-        title: 'ローカルLLM One-Clickインストーラー比較：Ollama vs LM Studio vs Jan AI vs GPT4All',
-        slides: [
+      "ja": {
+        "title": "ローカルLLM One-Clickインストーラー比較：Ollama vs LM Studio vs Jan AI vs GPT4All",
+        "slides": [
           {
-            type: 'title',
-            h1: 'ローカルLLM One-Clickインストーラー',
-            subtitle: 'Ollama vs LM Studio vs Jan AI vs GPT4All — 5分以内にインストール、手動設定不要。',
-            link: ARTICLE_URL
+            "type": "title",
+            "h1": "ローカルLLM One-Clickインストーラー",
+            "subtitle": "Ollama、LM Studio、Jan AI、GPT4Allはコンパイル不要でローカルLLMを導入できます。開発者にはOllama、デスクトップでのチャットにはLM StudioとJan AIが一般的で、GPT4Allは2025年5月以降更新がありません。",
+            "link": "https://www.promptquorum.com/local-llms/local-llm-one-click-installers"
           },
           {
-            type: 'list',
-            h2: '「One-Click」ツールとは？',
-            items: [
-              '<strong>3つをバンドル：</strong>推論エンジン（llama.cpp）＋モデルマネージャー＋UI — 1回のダウンロード',
-              '<strong>手動作業を排除：</strong>llama.cppのコンパイル不要、重みの変換不要、設定ファイル不要',
-              '<strong>共通基盤：</strong>4つすべてがllama.cppとGGUFフォーマットを使用 — 再ダウンロードなしで切り替え可能',
-              '<strong>5分以内にインストール</strong>（macOS、Windows、Linux、2026年4月時点）'
+            "type": "list",
+            "h2": "「One-Click」ツールとは？",
+            "items": [
+              "<strong>ワンクリックインストーラーは、推論エンジン、モデル管理、画面（チャット、ローカルAPI、またはその両方）を1回のダウンロードにまとめたものです。</strong>",
+              "こうしたツールがなければ、llama.cppのビルドを選び、モデルファイルを探してダウンロードし、メモリ設定を決めて、ファイルを自分で管理する必要があります。",
+              "4つのツールの違いは、主に画面、ライセンス、初期のプライバシー設定、リリースの頻度です。"
             ]
           },
           {
-            type: 'list',
-            h2: '4つのツール：誰に向いているか',
-            items: [
-              '<strong>Ollama：</strong>開発者向け — ターミナルファースト、localhost:11434でOpenAI互換API、200以上のモデル',
-              '<strong>LM Studio：</strong>初心者向け — デスクトップGUI、Hugging Faceブラウザ、localhost:1234でAPI',
-              '<strong>Jan AI：</strong>プライバシー重視 — MIT OSS、テレメトリなし、完全オフライン、localhost:1337でAPI',
-              '<strong>GPT4All：</strong>非技術者向け — シングルインストーラー、ターミナル不要、LocalDocs RAG内蔵、localhost:4891でAPI'
+            "type": "list",
+            "h2": "4つのツール：誰に向いているか",
+            "items": [
+              "<strong>Ollama</strong>：開発者向け。コマンドラインとローカルAPIを備え、バックグラウンドで動作します。macOSとWindowsにはデスクトップアプリもあります。",
+              "<strong>LM Studio</strong>：デスクトップアプリを使いたい人向け。チャット、Hugging Faceのモデル検索、ポート1234のローカルサーバー。",
+              "<strong>Jan AI</strong>：オープンソースのデスクトップアプリ。会話はパソコン内のファイルに保存され、利用統計は同意した場合のみ送られます。",
+              "<strong>GPT4All</strong>：文書チャット（LocalDocs）付きの簡単なアプリですが、2025年5月27日以降更新がありません。"
             ]
           },
           {
-            type: 'table',
-            h2: 'Ollama — 開発者向け',
-            columns: ['属性', '値'],
-            rows: [
-              { '属性': 'プラットフォーム', '値': 'macOS、Windows、Linux' },
-              { '属性': 'インターフェース', '値': 'ターミナル + REST API' },
-              { '属性': 'モデルライブラリ', '値': '~200のキュレーションモデル' },
-              { '属性': 'API', '値': 'localhost:11434でOpenAI互換' },
-              { '属性': 'GPU対応', '値': 'NVIDIA CUDA、AMD ROCm、Apple Metal' },
-              { '属性': 'オープンソース', '値': 'はい（MITライセンス）' }
+            "type": "table",
+            "h2": "Ollama — 開発者向け",
+            "columns": [
+              "属性",
+              "値"
+            ],
+            "rows": [
+              {
+                "属性": "対応OS",
+                "値": "macOS 14+, Windows, Linux"
+              },
+              {
+                "属性": "画面",
+                "値": "ターミナル、アプリ、REST API"
+              },
+              {
+                "属性": "API",
+                "値": "localhost:11434"
+              },
+              {
+                "属性": "ライセンス",
+                "値": "MIT"
+              },
+              {
+                "属性": "最新版",
+                "値": "v0.40.22 (2026/12/5)"
+              }
             ]
           },
           {
-            type: 'table',
-            h2: 'LM Studio — 初心者向け',
-            columns: ['属性', '値'],
-            rows: [
-              { '属性': 'プラットフォーム', '値': 'macOS、Windows、Linux（AppImage）' },
-              { '属性': 'インターフェース', '値': 'デスクトップGUI + ローカルサーバー' },
-              { '属性': 'モデルソース', '値': 'Hugging Face（任意のGGUF）' },
-              { '属性': 'API', '値': 'localhost:1234でOpenAI互換' },
-              { '属性': 'GPU対応', '値': 'NVIDIA CUDA、AMD ROCm、Apple Metal' },
-              { '属性': 'オープンソース', '値': 'いいえ（個人利用は無料）' }
+            "type": "table",
+            "h2": "LM Studio — 初心者向け",
+            "columns": [
+              "属性",
+              "値"
+            ],
+            "rows": [
+              {
+                "属性": "対応OS",
+                "値": "macOS 14+ (Apple Silicon), Windows, Linux"
+              },
+              {
+                "属性": "モデル",
+                "値": "Hugging Face (GGUF, MLX)"
+              },
+              {
+                "属性": "API",
+                "値": "localhost:1234"
+              },
+              {
+                "属性": "ライセンス",
+                "値": "クローズドソース、無料"
+              },
+              {
+                "属性": "最新版",
+                "値": "0.4.31 (2026/12/9)"
+              }
             ]
           },
           {
-            type: 'table',
-            h2: 'Jan AI — プライバシー重視',
-            columns: ['属性', '値'],
-            rows: [
-              { '属性': 'プラットフォーム', '値': 'macOS、Windows、Linux' },
-              { '属性': 'インターフェース', '値': 'デスクトップGUI + APIサーバー' },
-              { '属性': 'モデルソース', '値': '内蔵ハブ + Hugging Face' },
-              { '属性': 'API', '値': 'localhost:1337でOpenAI互換' },
-              { '属性': 'テレメトリ', '値': 'なし — 完全オフライン対応' },
-              { '属性': 'オープンソース', '値': 'はい（MIT）— github.com/janhq/jan' }
+            "type": "table",
+            "h2": "Jan AI — プライバシー重視",
+            "columns": [
+              "属性",
+              "値"
+            ],
+            "rows": [
+              {
+                "属性": "対応OS",
+                "値": "macOS 13.6以降（Apple Silicon）、Windows、Linux"
+              },
+              {
+                "属性": "API",
+                "値": "localhost:1337"
+              },
+              {
+                "属性": "利用統計",
+                "値": "同意した場合のみ"
+              },
+              {
+                "属性": "ライセンス",
+                "値": "Apache 2.0"
+              },
+              {
+                "属性": "最新版",
+                "値": "v0.8.8 (2026/10/28)"
+              }
             ]
           },
           {
-            type: 'table',
-            h2: 'GPT4All — 最もシンプルなセットアップ',
-            columns: ['属性', '値'],
-            rows: [
-              { '属性': 'プラットフォーム', '値': 'macOS、Windows、Linux' },
-              { '属性': 'インターフェース', '値': 'デスクトップGUI' },
-              { '属性': 'モデルソース', '値': 'GPT4Allライブラリ（~50モデル）' },
-              { '属性': 'API', '値': 'OpenAI互換（任意、ポート4891）' },
-              { '属性': 'LocalDocs', '値': 'はい — ローカルファイル対応内蔵RAG' },
-              { '属性': 'オープンソース', '値': 'はい（MITライセンス）' }
+            "type": "table",
+            "h2": "GPT4All — 最もシンプルなセットアップ",
+            "columns": [
+              "属性",
+              "値"
+            ],
+            "rows": [
+              {
+                "属性": "モデル",
+                "値": "内蔵リスト、GGUFファイル"
+              },
+              {
+                "属性": "API",
+                "値": "localhost:4891（初期は無効）"
+              },
+              {
+                "属性": "LocalDocs",
+                "値": "あり（内蔵）"
+              },
+              {
+                "属性": "ライセンス",
+                "値": "MIT"
+              },
+              {
+                "属性": "最新版",
+                "値": "v3.10.0 (2025/2/25)"
+              }
             ]
           },
           {
-            type: 'table',
-            h2: '4ツールの横断比較',
-            columns: ['要素', 'Ollama', 'LM Studio', 'Jan AI', 'GPT4All'],
-            rows: [
-              { '要素': '最適用途', 'Ollama': '開発者', 'LM Studio': '初心者', 'Jan AI': 'プライバシー', 'GPT4All': '非技術者' },
-              { '要素': 'モデル数', 'Ollama': '~200', 'LM Studio': '数千', 'Jan AI': '~50+HF', 'GPT4All': '~50' },
-              { '要素': 'APIポート', 'Ollama': '11434', 'LM Studio': '1234', 'Jan AI': '1337', 'GPT4All': '4891' },
-              { '要素': 'テレメトリ', 'Ollama': 'なし', 'LM Studio': '匿名収集*', 'Jan AI': 'なし', 'GPT4All': 'オプトイン' },
-              { '要素': 'OSS', 'Ollama': 'MIT', 'LM Studio': 'なし', 'Jan AI': 'MIT', 'GPT4All': 'MIT' }
+            "type": "table",
+            "h2": "4ツールの横断比較",
+            "columns": [
+              "項目",
+              "Ollama",
+              "LM Studio",
+              "Jan AI",
+              "GPT4All"
+            ],
+            "rows": [
+              {
+                "項目": "向いている用途",
+                "Ollama": "開発、スクリプト",
+                "LM Studio": "デスクトップ利用、モデル検索",
+                "Jan AI": "OSSのデスクトップアプリ",
+                "GPT4All": "簡単な文書チャット"
+              },
+              {
+                "項目": "画面",
+                "Ollama": "ターミナル、アプリ、API",
+                "LM Studio": "デスクトップアプリ",
+                "Jan AI": "デスクトップアプリ",
+                "GPT4All": "デスクトップアプリ"
+              },
+              {
+                "項目": "モデル入手元",
+                "Ollama": "Ollamaライブラリ、GGUF",
+                "LM Studio": "Hugging Face",
+                "Jan AI": "Jan Hub、Hugging Face",
+                "GPT4All": "内蔵リスト、GGUF"
+              },
+              {
+                "項目": "APIポート",
+                "Ollama": "11434",
+                "LM Studio": "1234",
+                "Jan AI": "1337",
+                "GPT4All": "4891（初期は無効）"
+              },
+              {
+                "項目": "データ送信",
+                "Ollama": "クラウドは利用時のみ",
+                "LM Studio": "規約上テレメトリなし",
+                "Jan AI": "統計は同意時のみ",
+                "GPT4All": "Datalakeは初期無効"
+              },
+              {
+                "項目": "ライセンス",
+                "Ollama": "MIT",
+                "LM Studio": "クローズドソース",
+                "Jan AI": "Apache 2.0",
+                "GPT4All": "MIT"
+              },
+              {
+                "項目": "最新版",
+                "Ollama": "2026/12/5",
+                "LM Studio": "2026/12/9",
+                "Jan AI": "2026/10/28",
+                "GPT4All": "2025/2/25"
+              }
             ]
           },
           {
-            type: 'list',
-            h2: 'プライバシーランキング',
-            intro: '4つのツールすべてがデバイス上で推論を実行します。推論中にデータが外部サーバーに送信されることはありません。',
-            items: [
-              '<strong>#1 Jan AI：</strong>MIT OSS、テレメトリゼロ、チャット履歴はローカルJSONファイルに保存',
-              '<strong>#2 Ollama：</strong>MIT OSS、ソースコードでテレメトリなしを確認',
-              '<strong>#3 GPT4All：</strong>MIT OSS、オプトインのテレメトリのみ',
-              '<strong>#4 LM Studio：</strong>クローズドソース、匿名アナリティクスがデフォルトで有効 — 設定で無効化'
+            "type": "list",
+            "h2": "プライバシーの要点",
+            "intro": "各ツールの送信内容：Jan AIは同意時のみ、Ollamaはローカルの入力を収集せず、GPT4Allのデータ共有は初期無効、LM Studioは更新確認と検索語を送信。",
+            "items": [
+              "<strong>Jan AI</strong>：オープンソースのデスクトップアプリ。会話はパソコン内のファイルに保存され、利用統計は同意した場合のみ送られます。",
+              "<strong>Ollama</strong>：開発者向け。コマンドラインとローカルAPIを備え、バックグラウンドで動作します。macOSとWindowsにはデスクトップアプリもあります。",
+              "<strong>GPT4All</strong>：文書チャット（LocalDocs）付きの簡単なアプリですが、2025年5月27日以降更新がありません。",
+              "<strong>LM Studio</strong>：デスクトップアプリを使いたい人向け。チャット、Hugging Faceのモデル検索、ポート1234のローカルサーバー。"
             ]
           },
           {
-            type: 'numbered',
-            h2: 'どのインストーラーを選ぶべきか？',
-            items: [
-              '<strong>Ollama</strong> — スクリプト、自動化、API連携：<code>ollama run llama3.2</code>',
-              '<strong>LM Studio</strong> — 洗練されたGUI、Hugging FaceのすべてのGGUFモデルにアクセス',
-              '<strong>Jan AI</strong> — 最高のプライバシー、テレメトリなし、完全オフライン、MIT監査可能',
-              '<strong>GPT4All</strong> — ターミナル不要、内蔵ドキュメントチャット（LocalDocs）、最もシンプルな体験',
-              '4つすべてが同じマシンで共存可能 — GGUFモデルは共有可能'
+            "type": "numbered",
+            "h2": "どのインストーラーを選ぶべきか？",
+            "items": [
+              "<strong>Ollamaを選ぶ</strong>：ローカルモデルをスクリプトやアプリに組み込みたい場合。Ollamaのインストール方法を参照。",
+              "<strong>LM Studioを選ぶ</strong>：Hugging Face検索付きのデスクトップアプリが欲しい場合。LM Studioのインストール方法を参照。",
+              "<strong>Jan AIを選ぶ</strong>：会話を読めるファイルで残せるオープンソースアプリが欲しい場合。",
+              "<strong>GPT4Allを選ぶ</strong>のは、LocalDocsが必要で、2025年5月27日以降更新がないことを受け入れられる場合だけにしてください。",
+              "複数のツールを1台に入れられます。初期ポートは異なりますが、読み込んだモデルはそれぞれメモリを使います。"
             ]
           },
           {
-            type: 'numbered',
-            h2: '避けるべきよくある間違い',
-            items: [
-              '全ツールが同じモデルライブラリを持つと思い込む — GPT4AllとJan AIは~50種 vs Ollamaの200以上',
-              '4つすべてを同時起動 — ポート競合とRAMの無駄使い',
-              'LM Studioのテレメトリを無効化しない — 設定→プライバシー→匿名データ送信→オフ',
-              'API統合にGPT4Allを使用 — アプリにはlocalhost:11434のOllamaが圧倒的に信頼性が高い',
-              'Jan AIの拡張機能を本番RAGに期待 — 本番環境はOllama＋ベクターDBで構築'
+            "type": "numbered",
+            "h2": "避けるべきよくある間違い",
+            "items": [
+              "<strong>「ローカルなら何も送信されない」と考える：</strong> 更新確認、モデル検索、ダウンロードは通信を使い、クラウド機能は入力をサーバーに送ります。",
+              "<strong>メモリの上限を無視する：</strong> インストーラーを変えてもハードウェアに載る量は変わりません。70Bモデルは16GBに収まりません。",
+              "<strong>複数のツールでモデルを同時に読み込む：</strong> ポートは異なります（11434、1234、1337、4891）が、RAMとVRAMは奪い合いになります。",
+              "<strong>ローカルAPIを保護せずにネットワークへ公開する：</strong> localhostのままにするか、先に認証とファイアウォールを追加してください。",
+              "<strong>知名度だけで選ぶ：</strong> 最新版の日付を確認してください。GPT4Allは2025年2月25日以降、新版がありません。"
             ]
           },
           {
-            type: 'list',
-            h2: 'Ollamaを2ステップでインストール',
-            items: [
-              '<strong>インストール（macOS / Linux）：</strong><code>curl -fsSL https://ollama.com/install.sh | sh</code>',
-              '<strong>モデルを実行：</strong><code>ollama run llama3.2</code> — ~2GBダウンロード、~30秒で起動',
-              '<strong>APIを使用：</strong><code>http://localhost:11434/api/generate</code> — OpenAI互換',
-              '<strong>モデル一覧：</strong><code>ollama list</code> | 削除：<code>ollama rm model-name</code>',
-              '<strong>Windows：</strong>ollama.comから.exeインストーラーをダウンロード — ターミナル不要'
+            "type": "list",
+            "h2": "Ollamaを2ステップでインストール",
+            "items": [
+              "<code>curl -fsSL https://ollama.com/install.sh | sh</code> (Linux)",
+              "<strong>macOS / Windows:</strong> <code>ollama.com/download</code>",
+              "<code>ollama run qwen3:8b</code>",
+              "<code>ollama list</code> / <code>ollama rm model-name</code>"
             ]
           },
           {
-            type: 'faq',
-            h2: 'よくある質問',
-            faqs: [
-              { q: '4つのツールを同じマシンで使えますか？', a: 'はい、ただしポート競合を避けるため1つずつ起動してください：Ollama（11434）、LM Studio（1234）、Jan AI（1337）、GPT4All（4891）。GGUFモデルファイルは共有できます。' },
-              { q: '最もプライベートなツールはどれですか？', a: 'Jan AI：完全MIT OSS、テレメトリゼロ、チャットはローカルJSONに保存、完全オフライン。OllamaもテレメトリゼロでOKです。LM Studioはデフォルトで匿名アナリティクスを送信 — 設定で無効化が必要。' },
-              { q: 'インターネット接続なしで使えますか？', a: 'はい。4つすべてが初回モデルダウンロード後は完全オフラインで動作します。推論中にインターネット接続は不要です。' }
+            "type": "faq",
+            "h2": "よくある質問",
+            "faqs": [
+              {
+                "q": "GPT4Allは今も保守されていますか？",
+                "a": "最新版は2025年2月25日のv3.10.0で、リポジトリは2025年5月27日以降活動がありません。アーカイブはされていませんが、保守されていない可能性があるものとして扱ってください。"
+              },
+              {
+                "q": "プライバシー面でJan AIはLM Studioより優れていますか？",
+                "a": "Janはオープンソースで利用統計も任意のため、動作を確認できます。LM Studioはクローズドソースで、規約上はテレメトリなしですが、更新確認とモデル検索でアプリ情報と検索語が送られます。ローカルモデルなら、どちらも会話は端末内に残ります。"
+              },
+              {
+                "q": "設定後はオフラインで使えますか？",
+                "a": "はい。アプリとローカルモデルを取得すれば、インターネットなしでチャットできます。ダウンロード、更新、Web検索、クラウドモデルには接続が必要です。"
+              }
             ]
           },
           {
-            type: 'cta',
-            h2: 'ローカルLLMを今すぐ始める',
-            body: 'PromptQuorumではOllama、LM Studio、Jan AI、GPT4All、ハードウェア要件、モデルベンチマーク、高度なローカルLLM技術を網羅しています。',
-            cta: 'PromptQuorumを探索',
-            href: 'https://www.promptquorum.com/local-llms?lang=ja'
+            "type": "cta",
+            "h2": "ローカルLLMを今すぐ始める",
+            "body": "PromptQuorumではOllama、LM Studio、Jan AI、GPT4All、ハードウェア要件、モデルベンチマーク、高度なローカルLLM技術を網羅しています。",
+            "cta": "PromptQuorumを探索",
+            "href": "https://www.promptquorum.com/local-llms?lang=ja"
           }
         ]
       },
-
-      zh: {
-        title: '本地LLM一键安装器对比：Ollama vs LM Studio vs Jan AI vs GPT4All',
-        slides: [
+      "zh": {
+        "title": "本地LLM一键安装器对比：Ollama vs LM Studio vs Jan AI vs GPT4All",
+        "slides": [
           {
-            type: 'title',
-            h1: '本地LLM一键安装器',
-            subtitle: 'Ollama vs LM Studio vs Jan AI vs GPT4All — 5分钟内安装完成，无需手动配置。',
-            link: ARTICLE_URL
+            "type": "title",
+            "h1": "本地LLM一键安装器",
+            "subtitle": "Ollama、LM Studio、Jan AI 和 GPT4All 无需编译代码即可安装本地 LLM：开发者通常选 Ollama，桌面聊天选 LM Studio 或 Jan AI，而 GPT4All 自 2025 年 5 月以来没有更新。",
+            "link": "https://www.promptquorum.com/local-llms/local-llm-one-click-installers"
           },
           {
-            type: 'list',
-            h2: '什么是「一键」工具？',
-            items: [
-              '<strong>捆绑3件事：</strong>推理引擎（llama.cpp）+ 模型管理器 + 用户界面 — 一次下载',
-              '<strong>消除手动工作：</strong>无需编译llama.cpp、无需转换权重、无需配置文件',
-              '<strong>共同基础：</strong>四个工具都使用llama.cpp和GGUF格式 — 无需重新下载即可切换',
-              '<strong>5分钟内安装</strong>（macOS、Windows、Linux，截至2026年4月）'
+            "type": "list",
+            "h2": "什么是「一键」工具？",
+            "items": [
+              "<strong>一键安装器把推理引擎、模型管理器和界面（聊天窗口、本地 API 或两者）合并为一次下载。</strong>",
+              "没有这类工具，你需要自己挑选 llama.cpp 版本、查找下载模型文件、设置内存参数并管理文件。",
+              "这四款工具的差别主要在界面、许可证、默认隐私设置和发布频率。"
             ]
           },
           {
-            type: 'list',
-            h2: '4种工具：各适合谁？',
-            items: [
-              '<strong>Ollama：</strong>开发者 — 终端优先，localhost:11434提供OpenAI兼容API，200+模型',
-              '<strong>LM Studio：</strong>初学者 — 桌面GUI，Hugging Face浏览器，localhost:1234提供API',
-              '<strong>Jan AI：</strong>隐私优先 — MIT开源，无遥测，完全离线，localhost:1337提供API',
-              '<strong>GPT4All：</strong>非技术用户 — 单一安装包，无需终端，内置LocalDocs RAG，localhost:4891提供API'
+            "type": "list",
+            "h2": "4种工具：各适合谁？",
+            "items": [
+              "<strong>Ollama</strong>：面向开发者——命令行、本地 API、后台运行；macOS 与 Windows 有桌面应用。",
+              "<strong>LM Studio</strong>：适合想用桌面应用的用户——聊天、Hugging Face 模型搜索、端口 1234 的本地服务器。",
+              "<strong>Jan AI</strong>：开源桌面应用——对话以文件形式保存在本机，仅在同意后收集统计。",
+              "<strong>GPT4All</strong>：带文档聊天（LocalDocs）的简单应用，但自 2025年5月27日起无更新。"
             ]
           },
           {
-            type: 'table',
-            h2: 'Ollama — 面向开发者',
-            columns: ['属性', '值'],
-            rows: [
-              { '属性': '平台', '值': 'macOS、Windows、Linux' },
-              { '属性': '界面', '值': '终端 + REST API' },
-              { '属性': '模型库', '值': '~200个精选模型' },
-              { '属性': 'API', '值': 'localhost:11434 OpenAI兼容' },
-              { '属性': 'GPU支持', '值': 'NVIDIA CUDA、AMD ROCm、Apple Metal' },
-              { '属性': '开源', '值': '是（MIT许可证）' }
+            "type": "table",
+            "h2": "Ollama — 面向开发者",
+            "columns": [
+              "属性",
+              "说明"
+            ],
+            "rows": [
+              {
+                "属性": "平台",
+                "说明": "macOS 14+, Windows, Linux"
+              },
+              {
+                "属性": "界面",
+                "说明": "终端、桌面应用、REST API"
+              },
+              {
+                "属性": "API",
+                "说明": "localhost:11434"
+              },
+              {
+                "属性": "许可证",
+                "说明": "MIT"
+              },
+              {
+                "属性": "最新版本",
+                "说明": "v0.40.22 (2026年12月5日)"
+              }
             ]
           },
           {
-            type: 'table',
-            h2: 'LM Studio — 面向初学者',
-            columns: ['属性', '值'],
-            rows: [
-              { '属性': '平台', '值': 'macOS、Windows、Linux（AppImage）' },
-              { '属性': '界面', '值': '桌面GUI + 本地服务器' },
-              { '属性': '模型来源', '值': 'Hugging Face（任意GGUF模型）' },
-              { '属性': 'API', '值': 'localhost:1234 OpenAI兼容' },
-              { '属性': 'GPU支持', '值': 'NVIDIA CUDA、AMD ROCm、Apple Metal' },
-              { '属性': '开源', '值': '否（个人使用免费）' }
+            "type": "table",
+            "h2": "LM Studio — 面向初学者",
+            "columns": [
+              "属性",
+              "说明"
+            ],
+            "rows": [
+              {
+                "属性": "平台",
+                "说明": "macOS 14+ (Apple Silicon), Windows, Linux"
+              },
+              {
+                "属性": "模型",
+                "说明": "Hugging Face (GGUF, MLX)"
+              },
+              {
+                "属性": "API",
+                "说明": "localhost:1234"
+              },
+              {
+                "属性": "许可证",
+                "说明": "闭源、免费"
+              },
+              {
+                "属性": "最新版本",
+                "说明": "0.4.31 (2026年12月9日)"
+              }
             ]
           },
           {
-            type: 'table',
-            h2: 'Jan AI — 面向隐私保护',
-            columns: ['属性', '值'],
-            rows: [
-              { '属性': '平台', '值': 'macOS、Windows、Linux' },
-              { '属性': '界面', '值': '桌面GUI + API服务器' },
-              { '属性': '模型来源', '值': '内置模型库 + Hugging Face' },
-              { '属性': 'API', '值': 'localhost:1337 OpenAI兼容' },
-              { '属性': '遥测', '值': '无 — 完全离线可用' },
-              { '属性': '开源', '值': '是（MIT）— github.com/janhq/jan' }
+            "type": "table",
+            "h2": "Jan AI — 面向隐私保护",
+            "columns": [
+              "属性",
+              "说明"
+            ],
+            "rows": [
+              {
+                "属性": "平台",
+                "说明": "macOS 13.6+（Apple Silicon）、Windows、Linux"
+              },
+              {
+                "属性": "API",
+                "说明": "localhost:1337"
+              },
+              {
+                "属性": "使用统计",
+                "说明": "同意后开启"
+              },
+              {
+                "属性": "许可证",
+                "说明": "Apache 2.0"
+              },
+              {
+                "属性": "最新版本",
+                "说明": "v0.8.8 (2026年10月28日)"
+              }
             ]
           },
           {
-            type: 'table',
-            h2: 'GPT4All — 最简单的安装',
-            columns: ['属性', '值'],
-            rows: [
-              { '属性': '平台', '值': 'macOS、Windows、Linux' },
-              { '属性': '界面', '值': '桌面GUI' },
-              { '属性': '模型来源', '值': 'GPT4All模型库（~50个模型）' },
-              { '属性': 'API', '值': 'OpenAI兼容（可选，端口4891）' },
-              { '属性': 'LocalDocs', '值': '是 — 内置本地文件RAG' },
-              { '属性': '开源', '值': '是（MIT许可证）' }
+            "type": "table",
+            "h2": "GPT4All — 最简单的安装",
+            "columns": [
+              "属性",
+              "说明"
+            ],
+            "rows": [
+              {
+                "属性": "模型",
+                "说明": "内置列表、GGUF 文件"
+              },
+              {
+                "属性": "API",
+                "说明": "localhost:4891（默认关闭）"
+              },
+              {
+                "属性": "LocalDocs",
+                "说明": "内置"
+              },
+              {
+                "属性": "许可证",
+                "说明": "MIT"
+              },
+              {
+                "属性": "最新版本",
+                "说明": "v3.10.0 (2025年2月25日)"
+              }
             ]
           },
           {
-            type: 'table',
-            h2: '四工具全面对比',
-            columns: ['因素', 'Ollama', 'LM Studio', 'Jan AI', 'GPT4All'],
-            rows: [
-              { '因素': '最适合', 'Ollama': '开发者', 'LM Studio': '初学者', 'Jan AI': '隐私用户', 'GPT4All': '非技术用户' },
-              { '因素': '模型数量', 'Ollama': '~200', 'LM Studio': '数千', 'Jan AI': '~50+HF', 'GPT4All': '~50' },
-              { '因素': 'API端口', 'Ollama': '11434', 'LM Studio': '1234', 'Jan AI': '1337', 'GPT4All': '4891' },
-              { '因素': '遥测', 'Ollama': '无', 'LM Studio': '匿名分析*', 'Jan AI': '无', 'GPT4All': '可选' },
-              { '因素': '开源', 'Ollama': 'MIT', 'LM Studio': '否', 'Jan AI': 'MIT', 'GPT4All': 'MIT' }
+            "type": "table",
+            "h2": "四工具全面对比",
+            "columns": [
+              "对比项",
+              "Ollama",
+              "LM Studio",
+              "Jan AI",
+              "GPT4All"
+            ],
+            "rows": [
+              {
+                "对比项": "适合",
+                "Ollama": "开发者、脚本",
+                "LM Studio": "桌面使用、找模型",
+                "Jan AI": "开源桌面应用",
+                "GPT4All": "简单的文档聊天"
+              },
+              {
+                "对比项": "界面",
+                "Ollama": "终端、应用、API",
+                "LM Studio": "桌面应用",
+                "Jan AI": "桌面应用",
+                "GPT4All": "桌面应用"
+              },
+              {
+                "对比项": "模型来源",
+                "Ollama": "Ollama 库、GGUF",
+                "LM Studio": "Hugging Face",
+                "Jan AI": "Jan Hub、Hugging Face",
+                "GPT4All": "内置列表、GGUF"
+              },
+              {
+                "对比项": "API 端口",
+                "Ollama": "11434",
+                "LM Studio": "1234",
+                "Jan AI": "1337",
+                "GPT4All": "4891（默认关闭）"
+              },
+              {
+                "对比项": "数据发送",
+                "Ollama": "仅使用云功能时",
+                "LM Studio": "政策称无遥测",
+                "Jan AI": "同意后才统计",
+                "GPT4All": "Datalake 默认关闭"
+              },
+              {
+                "对比项": "许可证",
+                "Ollama": "MIT",
+                "LM Studio": "闭源",
+                "Jan AI": "Apache 2.0",
+                "GPT4All": "MIT"
+              },
+              {
+                "对比项": "最新版本",
+                "Ollama": "2026年12月5日",
+                "LM Studio": "2026年12月9日",
+                "Jan AI": "2026年10月28日",
+                "GPT4All": "2025年2月25日"
+              }
             ]
           },
           {
-            type: 'list',
-            h2: '隐私排名',
-            intro: '四个工具都在设备上本地运行推理。推理过程中数据不会离开您的机器。',
-            items: [
-              '<strong>#1 Jan AI：</strong>MIT开源，零遥测，聊天记录存储在本地JSON文件中',
-              '<strong>#2 Ollama：</strong>MIT开源，源代码确认零遥测',
-              '<strong>#3 GPT4All：</strong>MIT开源，仅可选遥测',
-              '<strong>#4 LM Studio：</strong>闭源，默认启用匿名分析 — 在设置中关闭'
+            "type": "list",
+            "h2": "隐私要点",
+            "intro": "各工具发送什么：Jan AI 仅在同意后，Ollama 不收集本地输入，GPT4All 数据共享默认关闭，LM Studio 发送更新检查和模型搜索。",
+            "items": [
+              "<strong>Jan AI</strong>：开源桌面应用——对话以文件形式保存在本机，仅在同意后收集统计。",
+              "<strong>Ollama</strong>：面向开发者——命令行、本地 API、后台运行；macOS 与 Windows 有桌面应用。",
+              "<strong>GPT4All</strong>：带文档聊天（LocalDocs）的简单应用，但自 2025年5月27日起无更新。",
+              "<strong>LM Studio</strong>：适合想用桌面应用的用户——聊天、Hugging Face 模型搜索、端口 1234 的本地服务器。"
             ]
           },
           {
-            type: 'numbered',
-            h2: '应该选择哪个安装器？',
-            items: [
-              '<strong>Ollama</strong> — 脚本、自动化、API集成：<code>ollama run llama3.2</code>',
-              '<strong>LM Studio</strong> — 精致GUI，访问所有Hugging Face GGUF模型',
-              '<strong>Jan AI</strong> — 最高隐私，零遥测，完全离线，MIT可审计',
-              '<strong>GPT4All</strong> — 零终端，内置文档聊天（LocalDocs），最简单体验',
-              '四个工具可在同一台机器上共存 — GGUF模型文件可共享'
+            "type": "numbered",
+            "h2": "应该选择哪个安装器？",
+            "items": [
+              "<strong>选 Ollama</strong>：想用脚本或把本地模型接入应用。见如何安装 Ollama。",
+              "<strong>选 LM Studio</strong>：想要带 Hugging Face 搜索的桌面应用。见如何安装 LM Studio。",
+              "<strong>选 Jan AI</strong>：想要对话保存为可读文件的开源应用。",
+              "<strong>选 GPT4All</strong>：仅当你需要 LocalDocs 且接受它自 2025年5月27日起没有更新。",
+              "一台电脑可装多个工具。默认端口不同，但每个已加载的模型都占用内存。"
             ]
           },
           {
-            type: 'numbered',
-            h2: '常见错误及避免方法',
-            items: [
-              '以为所有工具有相同模型库 — GPT4All和Jan AI约50个 vs Ollama的200以上',
-              '同时运行全部四个工具 — 导致端口冲突和RAM浪费',
-              '不关闭LM Studio遥测 — 设置→隐私→发送匿名使用数据→关闭',
-              '使用GPT4All进行API集成 — localhost:11434的Ollama更可靠',
-              '期望Jan AI扩展用于生产RAG — 生产环境请使用Ollama + 向量数据库'
+            "type": "numbered",
+            "h2": "常见错误及避免方法",
+            "items": [
+              "<strong>以为本地就什么都不发送：</strong> 更新检查、模型搜索和下载都要联网，云功能会把输入发到服务器。",
+              "<strong>忽视内存上限：</strong> 换安装器不会改变硬件能装下多少。70B 模型装不进 16 GB。",
+              "<strong>多个工具同时加载模型：</strong> 端口不同（11434、1234、1337、4891），但会争用内存和显存。",
+              "<strong>把本地 API 无保护地暴露到网络：</strong> 保持 localhost，或先加认证和防火墙。",
+              "<strong>只看知名度：</strong> 查看最新版本日期。GPT4All 自 2025年2月25日起没有发布新版本。"
             ]
           },
           {
-            type: 'list',
-            h2: '2步安装Ollama',
-            items: [
-              '<strong>安装（macOS / Linux）：</strong><code>curl -fsSL https://ollama.com/install.sh | sh</code>',
-              '<strong>运行模型：</strong><code>ollama run llama3.2</code> — 下载~2GB，~30秒启动',
-              '<strong>使用API：</strong><code>http://localhost:11434/api/generate</code> — OpenAI兼容',
-              '<strong>列出模型：</strong><code>ollama list</code> | 删除：<code>ollama rm model-name</code>',
-              '<strong>Windows：</strong>从ollama.com下载.exe安装程序 — 无需终端'
+            "type": "list",
+            "h2": "2步安装Ollama",
+            "items": [
+              "<code>curl -fsSL https://ollama.com/install.sh | sh</code> (Linux)",
+              "<strong>macOS / Windows:</strong> <code>ollama.com/download</code>",
+              "<code>ollama run qwen3:8b</code>",
+              "<code>ollama list</code> / <code>ollama rm model-name</code>"
             ]
           },
           {
-            type: 'faq',
-            h2: '常见问题解答',
-            faqs: [
-              { q: '可以在同一台机器上使用全部四个工具吗？', a: '可以，但每次只运行一个以避免端口冲突：Ollama（11434）、LM Studio（1234）、Jan AI（1337）、GPT4All（4891）。GGUF模型文件可以共享。' },
-              { q: '哪个工具最注重隐私？', a: 'Jan AI：完全MIT开源，零遥测，聊天存储在本地JSON，完全离线。Ollama也是零遥测。LM Studio默认发送匿名分析 — 需要在设置中关闭。' },
-              { q: '这些工具不需要网络连接就能使用吗？', a: '是的。四个工具在初始模型下载后都可以完全离线工作。推理期间不需要网络连接。' }
+            "type": "faq",
+            "h2": "常见问题解答",
+            "faqs": [
+              {
+                "q": "GPT4All 还在维护吗？",
+                "a": "最新版本是 2025年2月25日的 v3.10.0，仓库自 2025年5月27日起无活动。项目未归档，但应视为可能无人维护。"
+              },
+              {
+                "q": "隐私方面 Jan AI 比 LM Studio 更好吗？",
+                "a": "Jan 开源且统计为自愿开启，行为可核查。LM Studio 闭源；政策称应用无遥测，但更新检查和模型搜索会发送应用信息和搜索词。使用本地模型时，两者的对话都留在设备上。"
+              },
+              {
+                "q": "这些工具设置后能离线工作吗？",
+                "a": "能。下载好应用和本地模型后，聊天无需联网。下载、更新、网页搜索和云模型需要网络。"
+              }
             ]
           },
           {
-            type: 'cta',
-            h2: '立即开始使用本地LLM',
-            body: 'PromptQuorum涵盖Ollama、LM Studio、Jan AI、GPT4All、硬件要求、模型基准测试和高级本地LLM技术。',
-            cta: '探索PromptQuorum',
-            href: 'https://www.promptquorum.com/local-llms?lang=zh'
+            "type": "cta",
+            "h2": "立即开始使用本地LLM",
+            "body": "PromptQuorum涵盖Ollama、LM Studio、Jan AI、GPT4All、硬件要求、模型基准测试和高级本地LLM技术。",
+            "cta": "探索PromptQuorum",
+            "href": "https://www.promptquorum.com/local-llms?lang=zh"
           }
         ]
       }

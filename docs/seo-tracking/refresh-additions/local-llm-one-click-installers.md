@@ -1,0 +1,3081 @@
+
+## 2026-12-13 (vs origin/main)
+- ⚠️ GPT4All has had no update since May 27, 2025, so it may be unmaintained — check before relying on it. Ollama, LM Studio, Jan AI and GPT4All let you run local LLMs without compiling anything: each has an installer and downloads models for you. The right choice depends on whether you want a termina
+- Side-by-side comparison of Ollama, LM Studio, Jan AI, GPT4All, and raw llama.cpp for 2026: interface, model sources, API ports, privacy, and which to pick.
+- Ollama vs LM Studio vs Jan AI vs GPT4All — which local LLM installer? Comparison table, privacy facts, and install commands.
+- **Ollama, LM Studio, Jan AI and GPT4All run local LLMs without manual setup. Ollama suits developers, LM Studio suits people who want a desktop app with Hugging Face search, Jan AI is an open-source desktop app, and GPT4All is simple but has had no update since May 27, 2025.**
+- Which local LLM installer should you use: Ollama, LM Studio, Jan AI, or GPT4All?
+- Use Ollama for scripts and code (API on port 11434), LM Studio for a desktop app with Hugging Face model search (port 1234), and Jan AI for an open-source desktop app (port 1337). GPT4All still works and is simple, but it has had no update since May 27, 2025.
+- Ollama: terminal, desktop app on macOS and Windows, API on port 11434, MIT
+- LM Studio: desktop app, free but closed source, API on port 1234
+- Jan AI: open source (Apache 2.0), analytics only if you opt in, API on port 1337
+- GPT4All: MIT, built-in LocalDocs, no update since May 27, 2025
+- All four can run GGUF model files
+- Four local LLM installers at a glance: Ollama (port 11434), LM Studio (port 1234), Jan AI (port 1337) and GPT4All (port 4891), with licence and data-sharing defaults.
+- Ollama, LM Studio, Jan AI and GPT4All install a local LLM without compiling code: Ollama is the usual pick for developers, LM Studio and Jan AI for desktop chat, and GPT4All has had no update since May 2025.
+- A "one-click installer" puts the AI engine, the model downloader and the interface into one package, so you do not configure Python or compile code. The main differences are command line or window, open or closed source, and how actively the project is maintained.
+- **Ollama**: for developers — command line, local API, runs in the background; desktop app on macOS and Windows.
+- **LM Studio**: for people who want a desktop app — chat, Hugging Face model search, local server on port 1234.
+- **Jan AI**: open-source desktop app — chats stored as files on your computer, analytics only if you opt in.
+- **GPT4All**: simple desktop app with LocalDocs document chat — but no update since May 27, 2025.
+- All four can use GGUF model files, so you can often reuse a downloaded model instead of fetching it again.
+- **Ollama:** v0.40.22 (December 5, 2026), MIT, port 11434
+- **LM Studio:** 0.4.31 (December 9, 2026), closed source, free for personal and business use, port 1234
+- **Jan AI:** v0.8.8 (October 28, 2026), Apache 2.0, port 1337
+- **GPT4All:** v3.10.0 (February 25, 2025), last repository activity May 27, 2025, MIT, port 4891
+- **Intel Macs:** Ollama runs on CPU only; LM Studio and current Jan versions require Apple Silicon for local models
+- **Engines:** llama.cpp for GGUF files; Ollama and LM Studio also use Apple MLX on Apple Silicon
+- **A one-click local LLM installer bundles the inference engine, a model manager and an interface (chat window, local API, or both) into a single download.**
+- Without such a tool you would pick a llama.cpp build, find and download model files, choose memory settings and manage the files yourself.
+- The four tools here differ mainly in interface, licence, privacy defaults and release activity.
+- PromptQuorum has not run a speed benchmark of these four tools against each other. Speed depends on the engine version, the model file, the settings and your hardware.
+- Ollama in three steps: download it from ollama.com/download, install it, then run ollama run qwen3:8b in a terminal. The local API is at localhost:11434.
+- **Ollama fits developers who want a command line and an OpenAI-compatible API at `http://localhost:11434`.** It runs as a background service. On macOS and Windows it also has a desktop app for chat, including dropping in text files and PDFs.
+- You pull a model with one command, for example `ollama pull qwen3.6:27b`. On macOS models are stored in `~/.ollama/models`. Ollama also offers cloud models and web search; for a local-only setup set `OLLAMA_NO_CLOUD=1`. An official Docker image (`ollama/ollama`) is available for servers without a sc
+- macOS 14+, Windows, Linux
+- Terminal, desktop app, REST API
+- ollama.com/library; GGUF import
+- NVIDIA, AMD, Apple (Metal/MLX)
+- # Linux (macOS / Windows: https://ollama.com/download)\ncurl -fsSL https://ollama.com/install.sh | sh\n\n# Smaller model, for machines with about 8 GB RAM\nollama run qwen3:8b\n\n# Larger model (about 18 GB download), for about 24 GB of GPU or unified memory\nollama run qwen3.6:27b
+- Why Is LM Studio Good for Beginners?
+- **LM Studio is a desktop app with built-in chat, a model search that reads Hugging Face directly, and a local server.** No terminal is needed.
+- It can load GGUF files, and MLX models on Apple Silicon. LM Studio is closed source and free for personal and business use. Intel Macs are not supported.
+- macOS 14+ (Apple Silicon), Windows, Linux
+- Desktop app, local server
+- What Does Jan AI Offer for Privacy?
+- **Jan AI is an open-source desktop app (Apache 2.0) that keeps chats as JSON and JSONL files in its data folder.** Analytics are opt-in: you choose on first launch and can change it in Settings.
+- Jan has a model hub, an OpenAI-compatible server on port 1337, and can connect to other providers. To use models from a running Ollama, add a custom endpoint with the base URL `http://localhost:11434/v1`. Prompts sent to a cloud provider you add leave your computer. Current versions need Apple Silic
+- macOS 13.6+ (Apple Silicon), Windows, Linux
+- Is GPT4All Still a Good Choice?
+- **GPT4All is a simple desktop app from Nomic AI, but its latest release is v3.10.0 from February 25, 2025, and the repository has had no activity since May 27, 2025.** It may be unmaintained, and newer model files may not load.
+- It includes LocalDocs, which indexes a folder on your computer so you can ask questions about your files. Its API server is off by default; when enabled it listens on port 4891 on your own machine only.
+- Built-in list, GGUF files
+- localhost:4891 (off by default)
+- Comparison of Ollama, LM Studio, Jan AI and GPT4All: use case, interface, model source, API port, data sharing and licence.
+- Desktop use, model search
+- llama.cpp is the open-source engine behind GGUF support in these tools. You can also use it directly: it offers prebuilt binaries, install scripts, Docker images and a built-in chat web app, so compiling is optional.
+- Use it directly if you want the newest engine features, fine control over context size, GPU layers and batch size, or to embed inference in your own software. Otherwise one of the four apps is easier to manage.
+- What each tool sends: Jan AI analytics are opt-in, Ollama does not collect local prompts, GPT4All data sharing is off by default, LM Studio sends update checks and model searches.
+- **Choose Ollama** if you want to script or connect local models to applications. See [How to Install Ollama](/local-llms/how-to-install-ollama).
+- **Choose LM Studio** if you want a desktop app with Hugging Face model search. See [How to Install LM Studio](/local-llms/how-to-install-lm-studio).
+- **Choose Jan AI** if you want an open-source desktop app with chats stored in readable files.
+- **Choose GPT4All** only if you want its LocalDocs feature and accept that it has had no update since May 27, 2025.
+- You can install several tools on one computer. They use different default ports, but each loaded model takes its own memory.
+- Installing a model is step one. Writing good prompts is step two: start with [what is prompt engineering](https://www.promptquorum.com/prompt-engineering/what-is-prompt-engineering).
+- Local LLM Installers: Privacy and Compliance Context
+- **EU / GDPR / AI Act:** When a model runs locally, prompts are processed on your own machine and not by a cloud model provider. That can simplify data-protection work, but it does not by itself make a use compliant. Check update checks, model downloads and any cloud features, and ask your data prote
+- **Japan / APPI:** Local inference avoids sending prompts to a model provider abroad. Other obligations under the Act on the Protection of Personal Information still apply.
+- **China:** Qwen models are available for these tools, for example `ollama pull qwen3:8b`. Local processing helps keep data in place but does not by itself satisfy the Data Security Law or PIPL.
+- **Assuming local means nothing is ever sent:** update checks, model search and downloads use the network, and cloud features send prompts to a server.
+- **Ignoring memory limits:** a one-click installer does not change what your hardware can hold. A 70B model will not fit in 16 GB.
+- **Running several tools with models loaded at once:** ports differ (11434, 1234, 1337, 4891), but the models compete for RAM and VRAM.
+- **Exposing a local API to the network without protection:** keep servers on localhost, or add authentication and a firewall first.
+- **Choosing by popularity alone:** check the date of the last release. GPT4All has had none since February 25, 2025.
+- ⚠️ If compliance requires proof that nothing leaves your computer, check outbound traffic with a firewall or packet capture instead of relying on a policy text.
+- Yes. The software is MIT-licensed and running models on your own hardware costs nothing. Ollama also offers optional paid cloud use, which is separate.
+- Ollama is open source and built around a command line and local API, with a simple desktop app on macOS and Windows. LM Studio is a closed-source desktop app with chat, Hugging Face model search and a local server.
+- On Apple Silicon all four run; Ollama and LM Studio can also use Apple MLX. On Intel Macs, Ollama runs on CPU only, while LM Studio and current Jan versions do not support local models.
+- Yes. Default ports differ: Ollama 11434, LM Studio 1234, Jan AI 1337, GPT4All 4891. Each loaded model uses its own memory, so close the ones you do not need.
+- Jan is open source and its analytics are opt-in, so its behaviour can be inspected. LM Studio is closed source; its policy says the app has no telemetry, but update checks and model search send app information and search queries. With local models, chats stay on your device in both.
+- Yes. The device setting defaults to Auto, and you can choose Metal, CPU or GPU and set the number of GPU layers.
+- LocalDocs indexes a folder on your computer and passes relevant passages to the local model, so you can ask questions about your own files.
+- Often yes, because all four can read GGUF files, though each has its own model folder. In Ollama, write a Modelfile with `FROM /path/to/file.gguf` and run `ollama create my-model`.
+- LM Studio is a good start if you want a full desktop app, and Ollama if you are happy with one command or its simple chat app. GPT4All is easy too, but has had no update since May 27, 2025.
+- LM Studio for Hugging Face model search in a polished window, Jan AI for an open-source desktop app, Ollama for a command line and API. All three are actively released.
+- llama.cpp is the underlying engine for GGUF files. The other three add model management and an interface on top of it.
+- Yes, Ollama is MIT-licensed ([github.com/ollama/ollama](https://github.com/ollama/ollama)). Its privacy policy says it does not collect your prompts or responses when you run models locally, though it may collect limited device and usage metadata.
+- Do these tools work offline after setup?
+- Yes. Once the app and a local model are downloaded, chat works without internet. Downloads, updates, web search and cloud models need a connection.
+- Which tool works best with VS Code or Cursor?
+- Ollama and LM Studio both expose OpenAI-compatible endpoints that editor extensions such as Continue can use. See [local LLMs with VS Code and Cursor](/local-llms/local-llms-with-vscode-cursor).
+- Can I use local LLMs for regulated data such as GDPR or HIPAA cases?
+- Local inference can help, but no installer makes you compliant on its own. You still need access control, logging, legal review and a check of network traffic.
+- Can these tools be used in production?
+- Ollama or llama.cpp are the usual choices for a server; the desktop apps are aimed at single users. Add authentication and monitoring before others can reach it.
+- Is GPT4All still maintained?
+- Its latest release is v3.10.0 from February 25, 2025, and the repository shows no activity since May 27, 2025. The project has not archived it, but treat it as possibly unmaintained.
+- Can Jan AI and Ollama be used together?
+- Yes. In Jan, add a custom OpenAI-compatible endpoint with the base URL `http://localhost:11434/v1`. Jan then chats with the models your Ollama serves.
+- Can I run Ollama on a server without a screen?
+- Yes. Use the Linux install script or the official `ollama/ollama` Docker image. The API has no built-in login, so do not expose port 11434 to the internet.
+- Ollama, GitHub Releases: [github.com/ollama/ollama/releases](https://github.com/ollama/ollama/releases) -- versions, release dates and MIT licence
+- Ollama Docs, FAQ: [docs.ollama.com/faq](https://docs.ollama.com/faq) -- cloud features, model storage, how to disable cloud
+- LM Studio, Privacy Policy: [lmstudio.ai/privacy](https://lmstudio.ai/privacy) -- telemetry statement and data sent
+- Jan Docs, Privacy: [docs.jan.ai/desktop/privacy](https://docs.jan.ai/desktop/privacy) -- opt-in analytics and local data
+- GPT4All, GitHub Releases: [github.com/nomic-ai/gpt4all/releases](https://github.com/nomic-ai/gpt4all/releases) -- latest release and repository activity
+- llama.cpp, GitHub: [github.com/ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp) -- engine, installation options, licence
+- Command line, desktop app and API on localhost:11434. MIT licence. For developers.
+- Desktop app with Hugging Face search and API on localhost:1234. Closed source, free.
+- Open-source desktop app (Apache 2.0), API on localhost:1337, opt-in analytics.
+- Desktop app with LocalDocs, MIT licence. No update since May 27, 2025.
+- The slide deck below covers: Ollama vs LM Studio vs Jan AI vs GPT4All comparison, API ports (11434, 1234, 1337, 4891), privacy facts, and install steps. Download the PDF as a local LLM installer reference card.
+- ⚠️ GPT4All no recibe actualizaciones desde el 27 de mayo de 2025, por lo que puede estar sin mantenimiento: compruébalo antes de depender de él. Ollama, LM Studio, Jan AI y GPT4All te permiten ejecutar LLM locales sin compilar nada: cada uno tiene instalador y descarga los modelos por ti. La elecció
+- Comparativa 2026 de Ollama, LM Studio, Jan AI y GPT4All: interfaz, origen de los modelos, puertos API, privacidad, comandos de instalación y cuál elegir.
+- Ollama vs LM Studio vs Jan AI vs GPT4All — ¿cuál instalador de LLM local? Tabla comparativa, datos de privacidad y comandos de instalación.
+- **Ollama, LM Studio, Jan AI y GPT4All ejecutan LLM locales sin configuración manual. Ollama encaja con desarrolladores, LM Studio con quien quiere una app de escritorio con búsqueda en Hugging Face, Jan AI es una app de código abierto y GPT4All es sencillo, pero no se actualiza desde el 27 de mayo d
+- ¿Qué instalador de LLM local conviene usar: Ollama, LM Studio, Jan AI o GPT4All?
+- Usa Ollama para scripts y código (API en el puerto 11434), LM Studio para una app de escritorio con búsqueda de modelos en Hugging Face (puerto 1234) y Jan AI para una app de código abierto (puerto 1337). GPT4All sigue funcionando y es sencillo, pero no se actualiza desde el 27 de mayo de 2025.
+- Ollama: terminal, app de escritorio en macOS y Windows, API en el puerto 11434, MIT
+- LM Studio: app de escritorio gratuita pero de código cerrado, API en el puerto 1234
+- Jan AI: código abierto (Apache 2.0), analítica solo si aceptas, API en el puerto 1337
+- GPT4All: MIT, LocalDocs integrado, sin actualizaciones desde el 27 de mayo de 2025
+- Los cuatro pueden ejecutar archivos de modelo GGUF
+- Cuatro instaladores de LLM local: Ollama (puerto 11434), LM Studio (puerto 1234), Jan AI (puerto 1337) y GPT4All (puerto 4891), con licencia y envío de datos.
+- Ollama, LM Studio, Jan AI y GPT4All instalan un LLM local sin compilar código: Ollama es la elección habitual de los desarrolladores, LM Studio y Jan AI para chatear en el escritorio, y GPT4All no se actualiza desde mayo de 2025.
+- Un «instalador de un clic» reúne el motor de IA, el descargador de modelos y la interfaz en un paquete, así que no configuras Python ni compilas. Las principales diferencias: línea de comandos o ventana, código abierto o cerrado y lo activo que está el proyecto.
+- **Ollama**: para desarrolladores: línea de comandos, API local, se ejecuta en segundo plano; app de escritorio en macOS y Windows.
+- **LM Studio**: para quien quiere una app de escritorio: chat, búsqueda de modelos en Hugging Face y servidor local en el puerto 1234.
+- **Jan AI**: app de escritorio de código abierto: los chats son archivos en tu equipo y la analítica solo se activa si aceptas.
+- **GPT4All**: app sencilla con chat sobre documentos (LocalDocs), pero sin actualizaciones desde el 27 de mayo de 2025.
+- Los cuatro pueden usar archivos GGUF, así que a menudo puedes reutilizar un modelo ya descargado.
+- **Ollama:** v0.40.22 (5 de diciembre de 2026), MIT, puerto 11434
+- **LM Studio:** 0.4.31 (9 de diciembre de 2026), código cerrado, gratis para uso personal y profesional, puerto 1234
+- **Jan AI:** v0.8.8 (28 de octubre de 2026), Apache 2.0, puerto 1337
+- **GPT4All:** v3.10.0 (25 de febrero de 2025), última actividad en el repositorio el 27 de mayo de 2025, MIT, puerto 4891
+- **Mac con Intel:** Ollama funciona solo con CPU; LM Studio y las versiones actuales de Jan requieren Apple Silicon para modelos locales
+- **Motores:** llama.cpp para GGUF; Ollama y LM Studio también usan Apple MLX en Apple Silicon
+- ¿Qué hace que un instalador de LLM local sea de «un clic»?
+- **Un instalador de un clic reúne en una sola descarga el motor de inferencia, un gestor de modelos y una interfaz (chat, API local o ambas).**
+- Sin una herramienta así tendrías que elegir una compilación de llama.cpp, buscar y descargar modelos, ajustar la memoria y gestionar los archivos tú mismo.
+- Las cuatro herramientas se diferencian sobre todo en interfaz, licencia, privacidad predeterminada y ritmo de publicaciones.
+- PromptQuorum no ha hecho una prueba de velocidad comparando estas cuatro herramientas. La velocidad depende de la versión del motor, el archivo del modelo, los ajustes y tu hardware.
+- Ollama en tres pasos: descárgalo de ollama.com/download, instálalo y ejecuta ollama run qwen3:8b en la terminal. La API local está en localhost:11434.
+- **Ollama encaja con desarrolladores que quieren línea de comandos y una API compatible con OpenAI en `http://localhost:11434`.** Se ejecuta como servicio en segundo plano. En macOS y Windows también tiene una app de chat en la que puedes soltar archivos de texto y PDF.
+- Descargas un modelo con un comando, por ejemplo `ollama pull qwen3.6:27b`. En macOS los modelos se guardan en `~/.ollama/models`. Ollama también ofrece modelos en la nube y búsqueda web; para un uso solo local define `OLLAMA_NO_CLOUD=1`. Para servidores sin pantalla hay una imagen oficial de Docker 
+- macOS 14+, Windows, Linux
+- ollama.com/library; GGUF import
+- NVIDIA, AMD, Apple (Metal/MLX)
+- # Linux (macOS / Windows: https://ollama.com/download)\ncurl -fsSL https://ollama.com/install.sh | sh\n\n# Modelo más pequeño, para equipos con unos 8 GB de RAM\nollama run qwen3:8b\n\n# Modelo más grande (unos 18 GB de descarga), para unos 24 GB de memoria de GPU o unificada\nollama run qwen3.6:27b
+- ¿Por qué LM Studio es bueno para principiantes?
+- **LM Studio es una app de escritorio con chat integrado, búsqueda de modelos directamente en Hugging Face y servidor local.** No hace falta terminal.
+- Carga archivos GGUF y, en Apple Silicon, modelos MLX. LM Studio es de código cerrado y gratuito para uso personal y profesional. No admite Mac con Intel.
+- macOS 14+ (Apple Silicon), Windows, Linux
+- App de escritorio, servidor local
+- ¿Qué ofrece Jan AI en privacidad?
+- **Jan AI es una app de escritorio de código abierto (Apache 2.0) que guarda los chats como archivos JSON y JSONL en su carpeta de datos.** La analítica es voluntaria: eliges en el primer arranque y puedes cambiarlo en Ajustes.
+- Jan tiene un catálogo de modelos, un servidor compatible con OpenAI en el puerto 1337 y puede conectarse a otros proveedores. Para usar los modelos de un Ollama en marcha, añade un endpoint propio con la URL base `http://localhost:11434/v1`. Lo que envíes a un proveedor en la nube que añadas sale de
+- macOS 13.6+ (Apple Silicon), Windows, Linux
+- App de escritorio, servidor API
+- ¿Sigue siendo GPT4All una buena opción?
+- **GPT4All es una app sencilla de Nomic AI, pero su última versión es la v3.10.0 del 25 de febrero de 2025 y el repositorio no tiene actividad desde el 27 de mayo de 2025.** Puede estar sin mantenimiento y quizá no cargue modelos más nuevos.
+- Incluye LocalDocs, que indexa una carpeta de tu equipo para que preguntes sobre tus archivos. Su servidor API está desactivado por defecto; si lo activas, escucha solo en tu equipo, en el puerto 4891.
+- Lista propia, archivos GGUF
+- localhost:4891 (desactivado)
+- Comparativa de Ollama, LM Studio, Jan AI y GPT4All: uso, interfaz, origen de modelos, puerto API, envío de datos y licencia.
+- Escritorio, buscar modelos
+- Chat sencillo con documentos
+- Sin telemetría según política
+- llama.cpp es el motor de código abierto detrás del soporte GGUF de estas herramientas. También puedes usarlo directamente: ofrece binarios ya compilados, scripts de instalación, imágenes Docker y una app web de chat integrada, así que compilar es opcional.
+- Úsalo directamente si quieres las novedades del motor, controlar al detalle el contexto, las capas de GPU y el tamaño de lote, o integrar la inferencia en tu software. Si no, una de las cuatro apps es más fácil de gestionar.
+- Qué envía cada herramienta: Jan AI solo con permiso, Ollama no recoge consultas locales, GPT4All no comparte datos por defecto, LM Studio envía actualizaciones y búsquedas.
+- ¿Qué instalador de un clic elegir?
+- **Elige Ollama** si quieres automatizar o conectar modelos locales a aplicaciones. Consulta [Cómo instalar Ollama](/es/local-llms/how-to-install-ollama).
+- **Elige LM Studio** si quieres una app de escritorio con búsqueda en Hugging Face. Consulta [Cómo instalar LM Studio](/es/local-llms/how-to-install-lm-studio).
+- **Elige Jan AI** si quieres una app de código abierto con chats en archivos legibles.
+- **Elige GPT4All** solo si quieres LocalDocs y aceptas que no se actualiza desde el 27 de mayo de 2025.
+- Puedes instalar varias herramientas en un equipo. Usan puertos distintos, pero cada modelo cargado ocupa su propia memoria.
+- Instalar un modelo es el primer paso. El segundo es escribir buenos prompts: empieza con [qué es el prompt engineering](/es/prompt-engineering/what-is-prompt-engineering).
+- Instaladores de LLM local: privacidad y cumplimiento
+- **UE / RGPD / Reglamento de IA:** Cuando el modelo se ejecuta en local, las consultas se procesan en tu equipo y no en un proveedor de modelos en la nube. Eso puede simplificar la protección de datos, pero por sí solo no hace que un uso cumpla la ley. Revisa las comprobaciones de actualizaciones, la
+- **Japón / APPI:** La inferencia local evita enviar consultas a un proveedor de modelos en el extranjero. El resto de obligaciones de la ley japonesa de protección de datos siguen vigentes.
+- **China:** Hay modelos Qwen para estas herramientas, por ejemplo `ollama pull qwen3:8b`. El procesamiento local ayuda a no sacar los datos, pero por sí solo no cumple la Ley de Seguridad de Datos ni la PIPL.
+- **Creer que «local» significa que nunca se envía nada:** las actualizaciones, la búsqueda y las descargas usan la red, y las funciones en la nube envían consultas a un servidor.
+- **Ignorar los límites de memoria:** un instalador no cambia lo que cabe en tu hardware. Un modelo 70B no entra en 16 GB.
+- **Tener varias herramientas con modelos cargados a la vez:** los puertos difieren (11434, 1234, 1337, 4891), pero los modelos compiten por RAM y VRAM.
+- **Exponer una API local a la red sin protección:** deja el servidor en localhost o añade antes autenticación y cortafuegos.
+- **Elegir solo por popularidad:** mira la fecha de la última versión. GPT4All no publica ninguna desde el 25 de febrero de 2025.
+- ⚠️ Si el cumplimiento exige demostrar que nada sale de tu equipo, revisa el tráfico saliente con un cortafuegos o una captura de paquetes en lugar de fiarte del texto de una política.
+- Sí. El software tiene licencia MIT y ejecutar modelos en tu propio hardware no cuesta nada. Ollama ofrece además un uso en la nube de pago opcional.
+- Ollama es de código abierto y gira en torno a la línea de comandos y la API local, con una app sencilla en macOS y Windows. LM Studio es una app de código cerrado con chat, búsqueda en Hugging Face y servidor local.
+- En Apple Silicon funcionan los cuatro; Ollama y LM Studio pueden usar además Apple MLX. En Mac con Intel, Ollama usa solo CPU, y LM Studio y las versiones actuales de Jan no admiten modelos locales.
+- ¿Puedo ejecutar varios instaladores a la vez?
+- Sí. Los puertos por defecto difieren: Ollama 11434, LM Studio 1234, Jan AI 1337, GPT4All 4891. Cada modelo cargado usa su memoria, así que cierra los que no necesites.
+- ¿Jan AI es mejor que LM Studio en privacidad?
+- Jan es de código abierto y su analítica es voluntaria, así que se puede inspeccionar. LM Studio es de código cerrado; su política dice que la app no tiene telemetría, pero las actualizaciones y la búsqueda envían datos de la app y las consultas. Con modelos locales, los chats no salen de tu equipo e
+- ¿GPT4All admite aceleración por GPU?
+- Sí. El ajuste de dispositivo está en «Auto» por defecto y puedes elegir Metal, CPU o GPU y el número de capas en GPU.
+- LocalDocs indexa una carpeta de tu equipo y pasa los fragmentos relevantes al modelo local, para preguntar sobre tus propios archivos.
+- ¿Puedo usar los mismos archivos de modelo en los cuatro?
+- A menudo sí, porque los cuatro leen GGUF, aunque cada uno tiene su carpeta. En Ollama, crea un Modelfile con `FROM /ruta/al/archivo.gguf` y ejecuta `ollama create mi-modelo`.
+- LM Studio es un buen comienzo si quieres una app completa, y Ollama si te basta un comando o su chat sencillo. GPT4All también es fácil, pero no se actualiza desde el 27 de mayo de 2025.
+- LM Studio para buscar modelos en Hugging Face desde una interfaz pulida, Jan AI para una app de código abierto y Ollama para línea de comandos y API. Los tres publican versiones activamente.
+- Ollama vs LM Studio vs GPT4All vs llama.cpp: ¿en qué se diferencian?
+- llama.cpp es el motor subyacente para archivos GGUF. Los otros tres añaden gestión de modelos e interfaz.
+- ¿Es Ollama de código abierto y qué licencia usa?
+- Sí, Ollama tiene licencia MIT ([github.com/ollama/ollama](https://github.com/ollama/ollama)). Su política de privacidad dice que no recopila tus consultas ni respuestas en uso local, aunque puede recoger metadatos limitados del dispositivo y de uso.
+- ¿Funcionan sin conexión tras la configuración?
+- Sí. Con la app y un modelo local descargados, el chat funciona sin internet. Las descargas, actualizaciones, búsqueda web y modelos en la nube necesitan conexión.
+- ¿Qué herramienta va mejor con VS Code o Cursor?
+- Ollama y LM Studio exponen endpoints compatibles con OpenAI que extensiones como Continue pueden usar. Consulta [LLM locales con VS Code y Cursor](/es/local-llms/local-llms-with-vscode-cursor).
+- ¿Puedo usar LLM locales con datos regulados (RGPD, HIPAA)?
+- La inferencia local puede ayudar, pero ningún instalador te hace cumplir por sí solo. Siguen haciendo falta control de acceso, registros, revisión legal y vigilancia del tráfico.
+- ¿Se pueden usar estas herramientas en producción?
+- Para servidores se suelen usar Ollama o llama.cpp; las apps de escritorio están pensadas para un solo usuario. Añade autenticación y monitorización antes de abrir el acceso.
+- ¿Sigue manteniéndose GPT4All?
+- Su última versión es la v3.10.0 del 25 de febrero de 2025 y el repositorio no muestra actividad desde el 27 de mayo de 2025. No está archivado, pero considéralo posiblemente sin mantenimiento.
+- ¿Se pueden usar juntos Jan AI y Ollama?
+- Sí. En Jan, añade un endpoint compatible con OpenAI con la URL base `http://localhost:11434/v1`. Jan chateará con los modelos que sirva tu Ollama.
+- ¿Puedo ejecutar Ollama en un servidor sin pantalla?
+- Sí, con el script de instalación para Linux o la imagen Docker oficial `ollama/ollama`. La API no tiene inicio de sesión, así que no expongas el puerto 11434 a internet.
+- Ollama, GitHub Releases: [github.com/ollama/ollama/releases](https://github.com/ollama/ollama/releases) -- versiones, fechas y licencia MIT
+- Ollama Docs, FAQ: [docs.ollama.com/faq](https://docs.ollama.com/faq) -- funciones en la nube, almacenamiento y cómo desactivar la nube
+- LM Studio, Privacy Policy: [lmstudio.ai/privacy](https://lmstudio.ai/privacy) -- declaración sobre telemetría y datos enviados
+- Jan Docs, Privacy: [docs.jan.ai/desktop/privacy](https://docs.jan.ai/desktop/privacy) -- analítica voluntaria y datos locales
+- GPT4All, GitHub Releases: [github.com/nomic-ai/gpt4all/releases](https://github.com/nomic-ai/gpt4all/releases) -- última versión y actividad del repositorio
+- llama.cpp, GitHub: [github.com/ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp) -- motor, formas de instalación y licencia
+- Línea de comandos, app de escritorio y API en localhost:11434. Licencia MIT. Para desarrolladores.
+- App de escritorio con búsqueda en Hugging Face y API en localhost:1234. Código cerrado, gratis.
+- App de código abierto (Apache 2.0), API en localhost:1337, analítica voluntaria.
+- App con LocalDocs, licencia MIT. Sin actualizaciones desde el 27 de mayo de 2025.
+- La presentación compara Ollama, LM Studio, Jan AI y GPT4All: puertos API (11434, 1234, 1337, 4891), datos de privacidad y pasos de instalación. Descarga el PDF como tarjeta de referencia de instaladores de LLM local.
+- ⚠️ لم يحصل GPT4All على أي تحديث منذ 27 مايو 2025، وقد يكون بلا صيانة، فتحقّق قبل الاعتماد عليه. تتيح لك Ollama وLM Studio وJan AI وGPT4All تشغيل نماذج LLM محلياً دون تجميع أي شيفرة: لكلٍّ منها مثبّت وينزّل النماذج نيابةً عنك. يتوقف الاختيار على رغبتك في طرفية أو تطبيق سطح مكتب، وحاجتك إلى API محلي، 
+- مقارنة ⁨2026⁩ بين ⁨Ollama⁩ و⁨LM Studio⁩ و⁨Jan AI⁩ و⁨GPT4All⁩ و⁨llama.cpp⁩ الخام: الواجهة ومصادر النماذج ومنافذ ⁨API⁩ والخصوصية وأوامر التثبيت وأيها تختار.
+- ⁨Ollama⁩ مقابل ⁨LM Studio⁩ مقابل ⁨Jan AI⁩ مقابل ⁨GPT4All⁩ — أي مثبّت ⁨LLM⁩ محلي؟ جدول مقارنة ومعلومات الخصوصية وأوامر تثبيت.
+- **تشغّل Ollama وLM Studio وJan AI وGPT4All نماذج LLM محلياً دون إعداد يدوي. يناسب Ollama المطورين، وLM Studio من يريد تطبيق سطح مكتب مع بحث في Hugging Face، وJan AI تطبيق مفتوح المصدر، أما GPT4All فبسيط لكنه بلا تحديث منذ 27 مايو 2025.**
+- أي مثبّت LLM محلي تستخدم: Ollama أم LM Studio أم Jan AI أم GPT4All؟
+- استخدم Ollama للسكربتات والشيفرة (API على المنفذ 11434)، وLM Studio لتطبيق سطح مكتب مع بحث النماذج في Hugging Face (المنفذ 1234)، وJan AI لتطبيق مفتوح المصدر (المنفذ 1337). لا يزال GPT4All يعمل وهو بسيط، لكنه بلا تحديث منذ 27 مايو 2025.
+- Ollama: طرفية وتطبيق على macOS وWindows، API على المنفذ 11434، رخصة MIT
+- LM Studio: تطبيق مجاني لكنه مغلق المصدر، API على المنفذ 1234
+- Jan AI: مفتوح المصدر (Apache 2.0)، وإحصاءات الاستخدام بموافقتك فقط، API على المنفذ 1337
+- GPT4All: رخصة MIT وميزة LocalDocs مدمجة، بلا تحديث منذ 27 مايو 2025
+- الأربعة قادرة على تشغيل ملفات نماذج GGUF
+- أربعة مثبتات LLM محلية: Ollama (المنفذ 11434) وLM Studio (1234) وJan AI (1337) وGPT4All (4891) مع الرخصة وإرسال البيانات.
+- تثبّت Ollama وLM Studio وJan AI وGPT4All نموذج LLM محلياً دون تجميع شيفرة: Ollama هو الخيار المعتاد للمطورين، وLM Studio وJan AI للدردشة على سطح المكتب، أما GPT4All فبلا تحديث منذ مايو 2025.
+- يجمع «المثبّت بنقرة واحدة» محرك الذكاء الاصطناعي ومنزّل النماذج والواجهة في حزمة واحدة، فلا تحتاج إلى إعداد Python أو تجميع الشيفرة. أبرز الفروق: سطر أوامر أم نافذة، ومصدر مفتوح أم مغلق، ومدى نشاط المشروع.
+- **Ollama**: للمطورين — سطر أوامر وAPI محلي ويعمل في الخلفية، مع تطبيق على macOS وWindows.
+- **LM Studio**: لمن يريد تطبيق سطح مكتب — دردشة وبحث عن النماذج في Hugging Face وخادم محلي على المنفذ 1234.
+- **Jan AI**: تطبيق مفتوح المصدر — تُحفظ المحادثات ملفاتٍ على جهازك، ولا تُرسل الإحصاءات إلا بموافقتك.
+- **GPT4All**: تطبيق بسيط مع دردشة المستندات (LocalDocs)، لكنه بلا تحديث منذ 27 مايو 2025.
+- تستطيع الأربعة استخدام ملفات GGUF، فيمكنك غالباً إعادة استخدام نموذج سبق تنزيله.
+- **Ollama:** الإصدار v0.40.22 (5 ديسمبر 2026)، MIT، المنفذ 11434
+- **LM Studio:** الإصدار 0.4.31 (9 ديسمبر 2026)، مغلق المصدر، مجاني للاستخدام الشخصي والمهني، المنفذ 1234
+- **Jan AI:** الإصدار v0.8.8 (28 أكتوبر 2026)، Apache 2.0، المنفذ 1337
+- **GPT4All:** الإصدار v3.10.0 (25 فبراير 2025)، وآخر نشاط في المستودع 27 مايو 2025، MIT، المنفذ 4891
+- **أجهزة Mac بمعالج Intel:** يعمل Ollama على المعالج فقط؛ ويتطلب LM Studio وإصدارات Jan الحالية Apple Silicon للنماذج المحلية
+- **المحركات:** llama.cpp لملفات GGUF؛ ويستخدم Ollama وLM Studio أيضاً Apple MLX على Apple Silicon
+- **يجمع المثبّت بنقرة واحدة محرك الاستدلال ومدير النماذج وواجهة (نافذة دردشة أو API محلي أو كليهما) في تنزيل واحد.**
+- من دون أداة كهذه ستحتاج إلى اختيار نسخة من llama.cpp والبحث عن ملفات النماذج وتنزيلها وضبط الذاكرة وإدارة الملفات بنفسك.
+- تختلف الأدوات الأربع أساساً في الواجهة والرخصة وإعدادات الخصوصية الافتراضية ووتيرة الإصدارات.
+- لم تُجرِ PromptQuorum اختبار سرعة يقارن هذه الأدوات الأربع. تعتمد السرعة على إصدار المحرك وملف النموذج والإعدادات والعتاد.
+- Ollama في ثلاث خطوات: نزّله من ollama.com/download وثبّته ثم نفّذ ollama run qwen3:8b في الطرفية. الـ API المحلي على localhost:11434.
+- **يناسب Ollama المطورين الذين يريدون سطر أوامر وAPI متوافقاً مع OpenAI على `http://localhost:11434`.** يعمل خدمةً في الخلفية، وله على macOS وWindows تطبيق دردشة يقبل سحب الملفات النصية وملفات PDF.
+- تنزّل النموذج بأمر واحد مثل `ollama pull qwen3.6:27b`. تُحفظ النماذج على macOS في `~/.ollama/models`. يقدّم Ollama أيضاً نماذج سحابية وبحثاً على الويب؛ وللاستخدام المحلي فقط اضبط `OLLAMA_NO_CLOUD=1`. وتتوفر صورة Docker رسمية (`ollama/ollama`) للخوادم بلا شاشة.
+- macOS 14+, Windows, Linux
+- ollama.com/library; GGUF import
+- NVIDIA, AMD, Apple (Metal/MLX)
+- # Linux (macOS / Windows: https://ollama.com/download)\ncurl -fsSL https://ollama.com/install.sh | sh\n\n# نموذج أصغر لأجهزة بذاكرة نحو 8 GB\nollama run qwen3:8b\n\n# نموذج أكبر (تنزيل نحو 18 GB) لنحو 24 GB من ذاكرة GPU أو الذاكرة الموحدة\nollama run qwen3.6:27b
+- لماذا يناسب LM Studio المبتدئين؟
+- **LM Studio تطبيق سطح مكتب مع دردشة مدمجة وبحث عن النماذج مباشرة في Hugging Face وخادم محلي.** لا حاجة إلى طرفية.
+- يحمّل ملفات GGUF، ونماذج MLX على Apple Silicon. وهو مغلق المصدر ومجاني للاستخدام الشخصي والمهني. لا يدعم أجهزة Mac بمعالج Intel.
+- macOS 14+ (Apple Silicon), Windows, Linux
+- تطبيق سطح مكتب، خادم محلي
+- ماذا يقدّم Jan AI للخصوصية؟
+- **Jan AI تطبيق مفتوح المصدر (Apache 2.0) يحفظ المحادثات ملفات JSON وJSONL في مجلد بياناته.** إحصاءات الاستخدام اختيارية: تختار عند التشغيل الأول ويمكنك التغيير من الإعدادات.
+- يوفّر Jan مركز نماذج وخادماً متوافقاً مع OpenAI على المنفذ 1337 ويتصل بمزوّدين آخرين. لاستخدام نماذج Ollama قيد التشغيل أضف نقطة وصول مخصصة بعنوان أساسي `http://localhost:11434/v1`. ما ترسله إلى مزوّد سحابي تضيفه يغادر جهازك. وتتطلب الإصدارات الحالية على Mac معالج Apple Silicon للنماذج المحلية.
+- macOS 13.6+ (Apple Silicon)، Windows، Linux
+- هل لا يزال GPT4All خياراً جيداً؟
+- **GPT4All تطبيق بسيط من Nomic AI، لكن أحدث إصدار هو v3.10.0 بتاريخ 25 فبراير 2025، ولا نشاط في المستودع منذ 27 مايو 2025.** قد يكون بلا صيانة، وقد لا تُحمَّل ملفات النماذج الأحدث.
+- يتضمن LocalDocs التي تفهرس مجلداً على جهازك لتسأل عن ملفاتك. خادم API معطّل افتراضياً؛ وعند تفعيله يستمع على جهازك فقط عبر المنفذ 4891.
+- مقارنة Ollama وLM Studio وJan AI وGPT4All: الاستخدام والواجهة ومصدر النماذج ومنفذ API وإرسال البيانات والرخصة.
+- كيف تقارن هذه المثبتات الأربعة؟
+- سطح المكتب والبحث عن النماذج
+- السحابة عند استخدامها فقط
+- لا قياس عن بُعد حسب السياسة
+- متى تستخدم llama.cpp مباشرة؟
+- llama.cpp هو المحرك مفتوح المصدر وراء دعم GGUF في هذه الأدوات. يمكنك استخدامه مباشرة: تتوفر ملفات ثنائية جاهزة وسكربتات تثبيت وصور Docker وتطبيق ويب للدردشة، فالتجميع اختياري.
+- استخدمه مباشرة إن أردت أحدث ميزات المحرك أو تحكماً دقيقاً في السياق وطبقات GPU وحجم الدفعة، أو دمج الاستدلال في برنامجك. وإلا فأحد التطبيقات الأربعة أسهل إدارة.
+- ما ترسله كل أداة: Jan AI بالموافقة فقط، وOllama لا يجمع المدخلات المحلية، ومشاركة GPT4All معطّلة، وLM Studio يرسل فحص التحديثات وعمليات البحث.
+- أي مثبّت بنقرة واحدة تختار؟
+- **اختر Ollama** إن أردت ربط النماذج المحلية بالسكربتات والتطبيقات. راجع [كيفية تثبيت Ollama](/ar/local-llms/how-to-install-ollama).
+- **اختر LM Studio** إن أردت تطبيقاً مع بحث في Hugging Face. راجع [كيفية تثبيت LM Studio](/ar/local-llms/how-to-install-lm-studio).
+- **اختر Jan AI** إن أردت تطبيقاً مفتوح المصدر بمحادثات في ملفات مقروءة.
+- **اختر GPT4All** فقط إن احتجت LocalDocs وقبلت غياب التحديثات منذ 27 مايو 2025.
+- يمكنك تثبيت عدة أدوات على جهاز واحد. المنافذ مختلفة، لكن كل نموذج محمّل يشغل ذاكرته.
+- تثبيت النموذج خطوة أولى، والثانية كتابة أوامر جيدة: ابدأ بـ[ما هي هندسة الأوامر](/ar/prompt-engineering/what-is-prompt-engineering).
+- **الاتحاد الأوروبي / GDPR / قانون الذكاء الاصطناعي:** عند تشغيل النموذج محلياً تُعالَج المدخلات على جهازك لا لدى مزوّد نماذج سحابي. قد يسهّل ذلك حماية البيانات، لكنه لا يجعل الاستخدام ممتثلاً بمفرده. راجع فحص التحديثات وتنزيل النماذج والميزات السحابية واستشر مسؤول حماية البيانات. وبموجب قانون الذكاء
+- **اليابان / APPI:** يُغني الاستدلال المحلي عن إرسال المدخلات إلى مزوّد في الخارج، وتبقى التزامات قانون حماية المعلومات الشخصية الأخرى سارية.
+- **الصين:** تتوفر نماذج Qwen لهذه الأدوات مثل `ollama pull qwen3:8b`. تساعد المعالجة المحلية على إبقاء البيانات، لكنها لا تكفي وحدها للوفاء بقانون أمن البيانات أو PIPL.
+- أخطاء شائعة عند اختيار المثبّت
+- **الظن أن «محلي» يعني عدم إرسال شيء:** التحديثات والبحث والتنزيل تستخدم الشبكة، والميزات السحابية ترسل المدخلات إلى خادم.
+- **تجاهل حدود الذاكرة:** لا يغيّر المثبّت ما يتسع له عتادك. نموذج 70B لا يتسع في 16 GB.
+- **تحميل نماذج في عدة أدوات معاً:** المنافذ مختلفة (11434 و1234 و1337 و4891) لكنها تتنافس على RAM وVRAM.
+- **كشف API محلي على الشبكة دون حماية:** أبقِه على localhost أو أضف المصادقة والجدار الناري أولاً.
+- **الاختيار بالشهرة وحدها:** تحقّق من تاريخ آخر إصدار. لم يصدر GPT4All أي إصدار منذ 25 فبراير 2025.
+- ⚠️ إن تطلّب الامتثال إثبات أن شيئاً لا يغادر جهازك فافحص حركة البيانات الصادرة بجدار ناري أو التقاط حزم بدلاً من الاعتماد على نص السياسة.
+- نعم. البرنامج برخصة MIT وتشغيل النماذج على عتادك لا يكلّف شيئاً، ويقدّم Ollama استخداماً سحابياً مدفوعاً اختيارياً.
+- Ollama مفتوح المصدر ويتمحور حول سطر الأوامر وAPI المحلي، وله تطبيق بسيط على macOS وWindows. أما LM Studio فتطبيق مغلق المصدر مع دردشة وبحث في Hugging Face وخادم محلي.
+- أي مثبّت يعمل أفضل على Mac؟
+- على Apple Silicon تعمل الأربعة، ويستخدم Ollama وLM Studio أيضاً Apple MLX. على أجهزة Intel يعمل Ollama بالمعالج فقط، ولا يدعم LM Studio وإصدارات Jan الحالية النماذج المحلية.
+- هل يمكن تشغيل عدة مثبتات معاً؟
+- نعم. المنافذ الافتراضية مختلفة: Ollama 11434 وLM Studio 1234 وJan AI 1337 وGPT4All 4891. كل نموذج محمّل يستهلك ذاكرة، فأغلق ما لا تحتاجه.
+- Jan مفتوح المصدر وإحصاءاته اختيارية فيمكن فحص سلوكه. LM Studio مغلق المصدر؛ تقول سياسته إن التطبيق بلا قياس عن بُعد، لكن فحص التحديثات والبحث يرسلان معلومات التطبيق وعبارات البحث. ومع النماذج المحلية تبقى المحادثات على جهازك في كليهما.
+- نعم. إعداد الجهاز «Auto» افتراضياً، ويمكنك اختيار Metal أو CPU أو GPU وتحديد عدد طبقات GPU.
+- ما ميزة LocalDocs في GPT4All؟
+- تفهرس LocalDocs مجلداً على جهازك وتمرّر المقاطع ذات الصلة إلى النموذج المحلي لتسأل عن ملفاتك.
+- هل تستخدم المثبتات الأربعة ملفات النماذج نفسها؟
+- غالباً نعم لأنها تقرأ GGUF، لكن لكل منها مجلد. في Ollama أنشئ Modelfile فيه `FROM /path/to/file.gguf` ثم نفّذ `ollama create my-model`.
+- LM Studio بداية جيدة لمن يريد تطبيقاً كاملاً، وOllama لمن يكفيه أمر واحد أو تطبيقه البسيط. GPT4All سهل أيضاً لكنه بلا تحديث منذ 27 مايو 2025.
+- LM Studio أم Jan AI أم Ollama: ماذا تختار في 2026؟
+- LM Studio للبحث في Hugging Face بواجهة متقنة، وJan AI لتطبيق مفتوح المصدر، وOllama لسطر الأوامر وAPI. الثلاثة تصدر إصدارات بانتظام.
+- ما الفرق بين Ollama وLM Studio وGPT4All وllama.cpp؟
+- llama.cpp هو المحرك الأساسي لملفات GGUF، وتضيف الثلاثة الأخرى إدارة النماذج والواجهة.
+- هل Ollama مفتوح المصدر وما رخصته؟
+- نعم، برخصة MIT ([github.com/ollama/ollama](https://github.com/ollama/ollama)). تقول سياسة الخصوصية إنه لا يجمع مدخلاتك أو ردودك عند التشغيل المحلي، وقد يجمع بيانات وصفية محدودة عن الجهاز والاستخدام.
+- هل تعمل الأدوات دون إنترنت؟
+- نعم. بعد تنزيل التطبيق ونموذج محلي تعمل الدردشة دون اتصال. التنزيلات والتحديثات والبحث على الويب والنماذج السحابية تحتاج إلى اتصال.
+- أي أداة أنسب لـ VS Code أو Cursor؟
+- يوفّر Ollama وLM Studio نقاط وصول متوافقة مع OpenAI تستخدمها إضافات مثل Continue. راجع [LLM المحلي مع VS Code وCursor](/ar/local-llms/local-llms-with-vscode-cursor).
+- هل تصلح للبيانات الخاضعة للتنظيم (GDPR وHIPAA)؟
+- قد يساعد الاستدلال المحلي، لكن لا يحقق أي مثبّت الامتثال وحده. تبقى الحاجة إلى التحكم بالوصول والسجلات والمراجعة القانونية وفحص حركة الشبكة.
+- هل يمكن استخدامها في بيئة الإنتاج؟
+- تُستخدم للخوادم عادةً Ollama أو llama.cpp، أما تطبيقات سطح المكتب فلمستخدم واحد. أضف المصادقة والمراقبة قبل إتاحتها للآخرين.
+- هل لا يزال GPT4All يُصان؟
+- أحدث إصدار v3.10.0 بتاريخ 25 فبراير 2025، ولا نشاط في المستودع منذ 27 مايو 2025. المشروع غير مؤرشف، لكن تعامل معه على أنه ربما بلا صيانة.
+- هل يمكن استخدام Jan AI مع Ollama؟
+- نعم. أضف في Jan نقطة وصول متوافقة مع OpenAI بعنوان أساسي `http://localhost:11434/v1` ليتحدث مع النماذج التي يقدمها Ollama.
+- هل يمكن تشغيل Ollama على خادم بلا شاشة؟
+- نعم، بسكربت Linux أو صورة Docker الرسمية `ollama/ollama`. لا يتضمن API تسجيل دخول، فلا تكشف المنفذ 11434 على الإنترنت.
+- Ollama, GitHub Releases: [github.com/ollama/ollama/releases](https://github.com/ollama/ollama/releases) -- الإصدارات وتواريخها ورخصة MIT
+- Ollama Docs, FAQ: [docs.ollama.com/faq](https://docs.ollama.com/faq) -- الميزات السحابية وتخزين النماذج وتعطيل السحابة
+- LM Studio, Privacy Policy: [lmstudio.ai/privacy](https://lmstudio.ai/privacy) -- بيان القياس عن بُعد والبيانات المرسلة
+- Jan Docs, Privacy: [docs.jan.ai/desktop/privacy](https://docs.jan.ai/desktop/privacy) -- الإحصاءات الاختيارية والبيانات المحلية
+- GPT4All, GitHub Releases: [github.com/nomic-ai/gpt4all/releases](https://github.com/nomic-ai/gpt4all/releases) -- آخر إصدار ونشاط المستودع
+- llama.cpp, GitHub: [github.com/ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp) -- المحرك وطرق التثبيت والرخصة
+- سطر أوامر وتطبيق وAPI على localhost:11434. رخصة MIT، للمطورين.
+- تطبيق مع بحث Hugging Face وAPI على localhost:1234. مغلق المصدر ومجاني.
+- تطبيق مفتوح المصدر (Apache 2.0) وAPI على localhost:1337 وإحصاءات اختيارية.
+- تطبيق مع LocalDocs برخصة MIT. بلا تحديث منذ 27 مايو 2025.
+- يقارن العرض التقديمي Ollama وLM Studio وJan AI وGPT4All: منافذ API (11434، 1234، 1337، 4891)، معلومات الخصوصية، وخطوات التثبيت. نزّل ملف PDF كبطاقة مرجعية لمثبّتات LLM المحلية.
+- ⚠️ O GPT4All não recebe atualizações desde 27 de maio de 2025 e pode estar sem manutenção: verifique antes de depender dele. Ollama, LM Studio, Jan AI e GPT4All permitem rodar LLMs locais sem compilar nada: cada um tem instalador e baixa os modelos para você. A escolha depende de você querer termina
+- Comparação 2026 de Ollama, LM Studio, Jan AI e GPT4All: interface, origem dos modelos, portas de API, privacidade e qual escolher.
+- **Ollama, LM Studio, Jan AI e GPT4All rodam LLMs locais sem configuração manual. O Ollama atende desenvolvedores, o LM Studio quem quer um app de desktop com busca no Hugging Face, o Jan AI é um app de código aberto e o GPT4All é simples, mas sem atualizações desde 27 de maio de 2025.**
+- #what-makes-a-tool-one-click
+- O conjunto de slides compara Ollama, LM Studio, Jan AI e GPT4All: ports API (11434, 1234, 1337, 4891), dados de privacidade e passos de instalação. Baixe o PDF como cartão de referência de instaladores de LLM local.
+- Linha de comando, app e API em localhost:11434. Licença MIT. Para desenvolvedores.
+- App de desktop com busca no Hugging Face e API em localhost:1234. Código fechado, gratuito.
+- App de código aberto (Apache 2.0), API em localhost:1337, análise opcional.
+- App com LocalDocs, licença MIT. Sem atualizações desde 27 de maio de 2025.
+- Qual instalador de LLM local usar: Ollama, LM Studio, Jan AI ou GPT4All?
+- Use o Ollama para scripts e código (API na porta 11434), o LM Studio para um app de desktop com busca de modelos no Hugging Face (porta 1234) e o Jan AI para um app de código aberto (porta 1337). O GPT4All ainda funciona e é simples, mas não é atualizado desde 27 de maio de 2025.
+- Ollama: terminal, app no macOS e no Windows, API na porta 11434, MIT
+- LM Studio: app gratuito, mas de código fechado, API na porta 1234
+- Jan AI: código aberto (Apache 2.0), análise de uso só se você aceitar, API na porta 1337
+- GPT4All: MIT, LocalDocs integrado, sem atualizações desde 27 de maio de 2025
+- Os quatro rodam arquivos de modelo GGUF
+- /images/local-llm-one-click-installers-tool-overview-en.svg
+- Quatro instaladores de LLM local: Ollama (porta 11434), LM Studio (porta 1234), Jan AI (porta 1337) e GPT4All (porta 4891), com licença e envio de dados.
+- Ollama, LM Studio, Jan AI e GPT4All instalam um LLM local sem compilar código: o Ollama é a escolha comum dos desenvolvedores, LM Studio e Jan AI para conversar no desktop, e o GPT4All não é atualizado desde maio de 2025.
+- Um "instalador de um clique" reúne o motor de IA, o baixador de modelos e a interface em um pacote, sem configurar Python nem compilar código. As principais diferenças: linha de comando ou janela, código aberto ou fechado e o quanto o projeto está ativo.
+- **Ollama**: para desenvolvedores — linha de comando, API local, roda em segundo plano; app de desktop no macOS e no Windows.
+- **LM Studio**: para quem quer um app de desktop — chat, busca de modelos no Hugging Face e servidor local na porta 1234.
+- **Jan AI**: app de código aberto — conversas salvas em arquivos no seu computador, análise de uso só com permissão.
+- **GPT4All**: app simples com chat sobre documentos (LocalDocs), mas sem atualizações desde 27 de maio de 2025.
+- Os quatro usam arquivos GGUF, então muitas vezes dá para reaproveitar um modelo já baixado.
+- **Ollama:** v0.40.22 (5 de dezembro de 2026), MIT, porta 11434
+- **LM Studio:** 0.4.31 (9 de dezembro de 2026), código fechado, gratuito para uso pessoal e profissional, porta 1234
+- **Jan AI:** v0.8.8 (28 de outubro de 2026), Apache 2.0, porta 1337
+- **GPT4All:** v3.10.0 (25 de fevereiro de 2025), última atividade no repositório em 27 de maio de 2025, MIT, porta 4891
+- **Macs Intel:** o Ollama roda só na CPU; o LM Studio e as versões atuais do Jan exigem Apple Silicon para modelos locais
+- **Motores:** llama.cpp para GGUF; Ollama e LM Studio também usam Apple MLX no Apple Silicon
+- what-makes-a-tool-one-click
+- O que torna uma ferramenta de LLM local "de um clique"?
+- **Um instalador de um clique reúne em um único download o motor de inferência, um gerenciador de modelos e uma interface (chat, API local ou ambos).**
+- Sem isso, você teria de escolher uma compilação do llama.cpp, achar e baixar os modelos, ajustar a memória e gerenciar os arquivos.
+- As quatro ferramentas diferem sobretudo em interface, licença, padrões de privacidade e ritmo de lançamentos.
+- A PromptQuorum não fez um teste de velocidade comparando essas quatro ferramentas. A velocidade depende da versão do motor, do arquivo do modelo, dos ajustes e do hardware.
+- /images/local-llm-one-click-installers-ollama-install-steps-en.svg
+- Ollama em três passos: baixe em ollama.com/download, instale e rode ollama run qwen3:8b no terminal. A API local fica em localhost:11434.
+- Para que o Ollama é mais indicado?
+- **O Ollama atende desenvolvedores que querem linha de comando e uma API compatível com OpenAI em `http://localhost:11434`.** Ele roda como serviço em segundo plano. No macOS e no Windows há também um app de chat que aceita arquivos de texto e PDFs.
+- Você baixa um modelo com um comando, por exemplo `ollama pull qwen3.6:27b`. No macOS, os modelos ficam em `~/.ollama/models`. O Ollama também oferece modelos na nuvem e busca na web; para uso apenas local, defina `OLLAMA_NO_CLOUD=1`. Para servidores sem tela há uma imagem Docker oficial (`ollama/oll
+- macOS 14+, Windows, Linux
+- ollama.com/library; GGUF import
+- NVIDIA, AMD, Apple (Metal/MLX)
+- # Linux (macOS / Windows: https://ollama.com/download)\ncurl -fsSL https://ollama.com/install.sh | sh\n\n# Modelo menor, para máquinas com cerca de 8 GB de RAM\nollama run qwen3:8b\n\n# Modelo maior (cerca de 18 GB de download), para cerca de 24 GB de memória de GPU ou unificada\nollama run qwen3.6:
+- Por que o LM Studio é bom para iniciantes?
+- **O LM Studio é um app de desktop com chat integrado, busca de modelos direto no Hugging Face e servidor local.** Não precisa de terminal.
+- Ele carrega arquivos GGUF e, no Apple Silicon, modelos MLX. É de código fechado e gratuito para uso pessoal e profissional. Macs Intel não são compatíveis.
+- macOS 14+ (Apple Silicon), Windows, Linux
+- App de desktop, servidor local
+- O que o Jan AI oferece em privacidade?
+- **O Jan AI é um app de código aberto (Apache 2.0) que guarda as conversas em arquivos JSON e JSONL na sua pasta de dados.** A análise de uso é opcional: você escolhe na primeira execução e pode mudar nas configurações.
+- O Jan tem um catálogo de modelos, um servidor compatível com OpenAI na porta 1337 e conecta outros provedores. Para usar os modelos de um Ollama em execução, adicione um endpoint personalizado com a URL base `http://localhost:11434/v1`. O que você envia a um provedor na nuvem adicionado sai do seu c
+- macOS 13.6+ (Apple Silicon), Windows, Linux
+- App de desktop, servidor API
+- O GPT4All ainda é uma boa escolha?
+- **O GPT4All é um app simples da Nomic AI, mas a versão mais recente é a v3.10.0, de 25 de fevereiro de 2025, e o repositório não tem atividade desde 27 de maio de 2025.** Pode estar sem manutenção, e modelos novos talvez não carreguem.
+- Ele inclui o LocalDocs, que indexa uma pasta do computador para você perguntar sobre seus arquivos. O servidor de API vem desativado; quando ativado, escuta apenas na sua máquina, na porta 4891.
+- Lista própria, arquivos GGUF
+- localhost:4891 (desativada)
+- /images/local-llm-one-click-installers-comparison-table-en.svg
+- Comparativo de Ollama, LM Studio, Jan AI e GPT4All: uso, interface, origem dos modelos, porta da API, envio de dados e licença.
+- Como os quatro instaladores se comparam?
+- Desktop, busca de modelos
+- Chat simples com documentos
+- Sem telemetria, diz a política
+- O llama.cpp é o motor de código aberto por trás do suporte a GGUF dessas ferramentas. Também dá para usá-lo direto: há binários prontos, scripts de instalação, imagens Docker e um app web de chat embutido, então compilar é opcional.
+- Use-o direto se quiser os recursos mais novos do motor, controle fino de contexto, camadas de GPU e tamanho de lote, ou embutir a inferência no seu software. Caso contrário, um dos quatro apps é mais fácil de gerenciar.
+- /images/local-llm-one-click-installers-privacy-ranking-en.svg
+- O que cada ferramenta envia: Jan AI só com permissão, Ollama não coleta prompts locais, GPT4All não compartilha por padrão, LM Studio envia atualizações e buscas.
+- Qual instalador de um clique escolher?
+- **Escolha o Ollama** se quer automatizar ou conectar modelos locais a aplicações. Veja [Como instalar o Ollama](/pt/local-llms/how-to-install-ollama).
+- **Escolha o LM Studio** se quer um app de desktop com busca no Hugging Face. Veja [Como instalar o LM Studio](/pt/local-llms/how-to-install-lm-studio).
+- **Escolha o Jan AI** se quer um app de código aberto com conversas em arquivos legíveis.
+- **Escolha o GPT4All** só se quiser o LocalDocs e aceitar que não há atualização desde 27 de maio de 2025.
+- Dá para instalar várias ferramentas no mesmo computador. As portas diferem, mas cada modelo carregado ocupa sua própria memória.
+- Instalar um modelo é o primeiro passo. O segundo é escrever bons prompts: comece por [o que é engenharia de prompts](/pt/prompt-engineering/what-is-prompt-engineering).
+- Instaladores de LLM local: privacidade e conformidade
+- **UE / GDPR / AI Act:** quando o modelo roda localmente, os prompts são processados no seu computador, não por um provedor na nuvem. Isso pode simplificar a proteção de dados, mas não torna o uso automaticamente conforme. Revise as verificações de atualização, os downloads e os recursos em nuvem e c
+- **Japão / APPI:** a inferência local evita enviar prompts a um provedor no exterior. As demais obrigações da lei japonesa continuam valendo.
+- **China:** há modelos Qwen para essas ferramentas, por exemplo `ollama pull qwen3:8b`. O processamento local ajuda a manter os dados no lugar, mas sozinho não atende à Lei de Segurança de Dados nem à PIPL.
+- Erros comuns ao escolher um instalador
+- **Achar que "local" significa que nada é enviado:** atualizações, busca e downloads usam a rede, e recursos em nuvem enviam prompts a um servidor.
+- **Ignorar limites de memória:** um instalador não muda o que cabe no seu hardware. Um modelo 70B não cabe em 16 GB.
+- **Manter várias ferramentas com modelos carregados:** as portas diferem (11434, 1234, 1337, 4891), mas os modelos disputam RAM e VRAM.
+- **Expor uma API local à rede sem proteção:** mantenha o servidor em localhost ou adicione antes autenticação e firewall.
+- **Escolher só pela popularidade:** veja a data da última versão. O GPT4All não lança nenhuma desde 25 de fevereiro de 2025.
+- ⚠️ Se a conformidade exigir prova de que nada sai do computador, verifique o tráfego de saída com firewall ou captura de pacotes em vez de confiar no texto de uma política.
+- [Como instalar o Ollama](/pt/local-llms/how-to-install-ollama) -- guia do instalador por terminal
+- [Como instalar o LM Studio](/pt/local-llms/how-to-install-lm-studio) -- guia do app de desktop
+- [Rode seu primeiro LLM local](/pt/local-llms/run-first-local-llm) -- primeiros passos após a instalação
+- [LLMs locais com VS Code e Cursor](/pt/local-llms/local-llms-with-vscode-cursor) -- conecte ao seu editor
+- [Segurança e privacidade em LLMs locais](/pt/local-llms/local-llm-security-privacy-checklist) -- verifique o tráfego de rede
+- [Ollama vs LM Studio](/pt/local-llms/ollama-vs-lm-studio) -- comparação direta dos dois
+- [API compatível com OpenAI](/pt/local-llms/local-llm-openai-compatible-api) -- use a API em Python e Node.js
+- Sim. O software tem licença MIT e rodar modelos no seu próprio hardware não custa nada. O Ollama também oferece uso pago opcional na nuvem.
+- O Ollama é de código aberto e centrado em linha de comando e API local, com um app simples no macOS e no Windows. O LM Studio é um app de código fechado com chat, busca no Hugging Face e servidor local.
+- No Apple Silicon os quatro funcionam; Ollama e LM Studio também usam Apple MLX. Em Macs Intel, o Ollama roda só na CPU, e o LM Studio e as versões atuais do Jan não suportam modelos locais.
+- Sim. As portas padrão diferem: Ollama 11434, LM Studio 1234, Jan AI 1337, GPT4All 4891. Cada modelo carregado usa memória própria, então feche o que não precisar.
+- O Jan é de código aberto e a análise de uso é opcional, então dá para inspecionar o que faz. O LM Studio é fechado; a política diz que o app não tem telemetria, mas atualizações e busca enviam dados do app e as consultas. Com modelos locais, as conversas ficam no seu dispositivo nos dois.
+- Sim. A opção de dispositivo vem em "Auto" e você pode escolher Metal, CPU ou GPU e o número de camadas na GPU.
+- O LocalDocs indexa uma pasta do computador e passa os trechos relevantes ao modelo local, para perguntar sobre seus arquivos.
+- Posso usar os mesmos arquivos de modelo nos quatro?
+- Muitas vezes sim, porque os quatro leem GGUF, mas cada um tem sua pasta. No Ollama, crie um Modelfile com `FROM /caminho/arquivo.gguf` e rode `ollama create meu-modelo`.
+- O LM Studio é um bom começo para quem quer um app completo, e o Ollama para quem aceita um comando ou usa o chat simples. O GPT4All também é fácil, mas não é atualizado desde 27 de maio de 2025.
+- LM Studio para buscar modelos no Hugging Face numa interface refinada, Jan AI para um app de código aberto, Ollama para linha de comando e API. Os três lançam versões ativamente.
+- O llama.cpp é o motor por trás dos arquivos GGUF. Os outros três adicionam gerenciamento de modelos e interface.
+- O Ollama é de código aberto e qual licença usa?
+- Sim, licença MIT ([github.com/ollama/ollama](https://github.com/ollama/ollama)). A política de privacidade diz que ele não coleta seus prompts nem respostas no uso local, mas pode coletar metadados limitados do dispositivo e de uso.
+- Essas ferramentas funcionam offline?
+- Sim. Com o app e um modelo local baixados, o chat funciona sem internet. Downloads, atualizações, busca na web e modelos em nuvem precisam de conexão.
+- Qual ferramenta combina melhor com VS Code ou Cursor?
+- Ollama e LM Studio expõem endpoints compatíveis com OpenAI que extensões como o Continue podem usar. Veja [LLMs locais com VS Code e Cursor](/pt/local-llms/local-llms-with-vscode-cursor).
+- Posso usar LLMs locais com dados regulados (LGPD, HIPAA)?
+- A inferência local pode ajudar, mas nenhum instalador torna você conforme sozinho. Ainda são necessários controle de acesso, registros, revisão jurídica e monitoramento do tráfego.
+- Dá para usar essas ferramentas em produção?
+- Para servidores, o usual é Ollama ou llama.cpp; os apps de desktop são para um único usuário. Adicione autenticação e monitoramento antes de abrir o acesso.
+- O GPT4All ainda é mantido?
+- A versão mais recente é a v3.10.0, de 25 de fevereiro de 2025, e o repositório não tem atividade desde 27 de maio de 2025. Não está arquivado, mas trate-o como possivelmente sem manutenção.
+- Dá para usar Jan AI e Ollama juntos?
+- Sim. No Jan, adicione um endpoint compatível com OpenAI com a URL base `http://localhost:11434/v1`. O Jan passa a conversar com os modelos do seu Ollama.
+- Posso rodar o Ollama em um servidor sem tela?
+- Sim, com o script para Linux ou a imagem Docker oficial `ollama/ollama`. A API não tem login, então não exponha a porta 11434 à internet.
+- Ollama, GitHub Releases: [github.com/ollama/ollama/releases](https://github.com/ollama/ollama/releases) -- versões, datas e licença MIT
+- Ollama Docs, FAQ: [docs.ollama.com/faq](https://docs.ollama.com/faq) -- recursos em nuvem, armazenamento e como desativar a nuvem
+- LM Studio, Privacy Policy: [lmstudio.ai/privacy](https://lmstudio.ai/privacy) -- declaração sobre telemetria e dados enviados
+- Jan Docs, Privacy: [docs.jan.ai/desktop/privacy](https://docs.jan.ai/desktop/privacy) -- análise opcional e dados locais
+- GPT4All, GitHub Releases: [github.com/nomic-ai/gpt4all/releases](https://github.com/nomic-ai/gpt4all/releases) -- última versão e atividade do repositório
+- llama.cpp, GitHub: [github.com/ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp) -- motor, formas de instalação e licença
+- ⚠️ GPT4All hat seit dem 27. Mai 2025 kein Update erhalten und wird möglicherweise nicht mehr gepflegt – bitte vor dem Einsatz prüfen. Mit Ollama, LM Studio, Jan AI und GPT4All führen Sie lokale LLMs aus, ohne etwas zu kompilieren: Jedes Tool hat ein Installationsprogramm und lädt Modelle für Sie her
+- Vergleich von Ollama, LM Studio, Jan AI und GPT4All für 2026 – Oberfläche, Modellquellen, API-Ports, Datenschutz und Empfehlung je Nutzertyp.
+- Ollama, LM Studio, Jan AI und GPT4All im Vergleich: Oberfläche, Lizenz, API-Ports, Datenweitergabe und Entwicklungsstand.
+- Welchen lokalen LLM-Installer sollten Sie nutzen: Ollama, LM Studio, Jan AI oder GPT4All?
+- Ollama für Skripte und Code (API auf Port 11434), LM Studio für eine Desktop-App mit Modellsuche auf Hugging Face (Port 1234), Jan AI für eine quelloffene Desktop-App (Port 1337). GPT4All funktioniert weiterhin und ist einfach, hat aber seit dem 27. Mai 2025 kein Update erhalten.
+- Ollama: Terminal, Desktop-App unter macOS und Windows, API auf Port 11434, MIT
+- LM Studio: Desktop-App, kostenlos, aber Closed Source, API auf Port 1234
+- Jan AI: Open Source (Apache 2.0), Analysedaten nur mit Zustimmung, API auf Port 1337
+- GPT4All: MIT, LocalDocs eingebaut, kein Update seit dem 27. Mai 2025
+- Alle vier können GGUF-Modelldateien ausführen
+- **Ollama, LM Studio, Jan AI und GPT4All starten lokale LLMs ohne manuelle Einrichtung. Ollama passt zu Entwicklern, LM Studio zu Nutzern, die eine Desktop-App mit Hugging-Face-Suche wollen, Jan AI ist eine quelloffene Desktop-App, und GPT4All ist einfach, hat aber seit dem 27. Mai 2025 kein Update e
+- Vier lokale LLM-Installer im Überblick: Ollama (Port 11434), LM Studio (Port 1234), Jan AI (Port 1337) und GPT4All (Port 4891) mit Lizenz und Datenweitergabe.
+- Ollama, LM Studio, Jan AI und GPT4All installieren ein lokales LLM ohne Kompilieren: Ollama ist die übliche Wahl für Entwickler, LM Studio und Jan AI für den Chat am Desktop, und GPT4All hat seit Mai 2025 kein Update erhalten.
+- Ein „Ein-Klick-Installer“ packt KI-Engine, Modell-Download und Oberfläche in ein Paket; Sie müssen kein Python einrichten und nichts kompilieren. Die wichtigsten Unterschiede: Kommandozeile oder Fenster, offener oder geschlossener Quellcode und wie aktiv das Projekt gepflegt wird.
+- **Ollama**: für Entwickler – Kommandozeile, lokale API, läuft im Hintergrund; Desktop-App unter macOS und Windows.
+- **LM Studio**: für alle, die eine Desktop-App wollen – Chat, Modellsuche auf Hugging Face, lokaler Server auf Port 1234.
+- **Jan AI**: quelloffene Desktop-App – Chats als Dateien auf Ihrem Rechner, Analysedaten nur mit Zustimmung.
+- **GPT4All**: einfache Desktop-App mit Dokumenten-Chat (LocalDocs) – aber kein Update seit dem 27. Mai 2025.
+- Alle vier können GGUF-Modelldateien nutzen, sodass Sie ein geladenes Modell oft wiederverwenden können.
+- **Ollama:** v0.40.22 (5. Dezember 2026), MIT, Port 11434
+- **LM Studio:** 0.4.31 (9. Dezember 2026), Closed Source, kostenlos für private und geschäftliche Nutzung, Port 1234
+- **Jan AI:** v0.8.8 (28. Oktober 2026), Apache 2.0, Port 1337
+- **GPT4All:** v3.10.0 (25. Februar 2025), letzte Repository-Aktivität am 27. Mai 2025, MIT, Port 4891
+- **Intel-Macs:** Ollama läuft nur auf der CPU; LM Studio und aktuelle Jan-Versionen brauchen für lokale Modelle Apple Silicon
+- **Engines:** llama.cpp für GGUF-Dateien; Ollama und LM Studio nutzen auf Apple Silicon auch Apple MLX
+- **Ein One-Click-Installer für lokale LLMs bündelt Inference-Engine, Modellverwaltung und Oberfläche (Chatfenster, lokale API oder beides) in einem einzigen Download.**
+- Ohne ein solches Tool müssten Sie einen llama.cpp-Build auswählen, Modelldateien suchen und laden, Speichereinstellungen festlegen und die Dateien selbst verwalten.
+- Die vier Tools unterscheiden sich vor allem bei Oberfläche, Lizenz, Datenschutz-Voreinstellungen und Veröffentlichungsrhythmus.
+- PromptQuorum hat keinen Geschwindigkeits-Benchmark dieser vier Tools gegeneinander durchgeführt. Das Tempo hängt von Engine-Version, Modelldatei, Einstellungen und Hardware ab.
+- Ollama in drei Schritten: von ollama.com/download laden, installieren, dann im Terminal ollama run qwen3:8b ausführen. Die lokale API liegt auf localhost:11434.
+- **Ollama passt zu Entwicklern, die eine Kommandozeile und eine OpenAI-kompatible API unter `http://localhost:11434` wollen.** Es läuft als Hintergrunddienst. Unter macOS und Windows gibt es zusätzlich eine Desktop-App zum Chatten, in die Sie auch Textdateien und PDFs ziehen können.
+- Ein Modell laden Sie mit einem Befehl, zum Beispiel `ollama pull qwen3.6:27b`. Unter macOS liegen die Modelle in `~/.ollama/models`. Ollama bietet auch Cloud-Modelle und Websuche; für einen rein lokalen Betrieb setzen Sie `OLLAMA_NO_CLOUD=1`. Für Server ohne Bildschirm gibt es ein offizielles Docker
+- macOS 14+, Windows, Linux
+- Terminal, Desktop-App, REST API
+- ollama.com/library; GGUF import
+- NVIDIA, AMD, Apple (Metal/MLX)
+- # Linux (macOS / Windows: https://ollama.com/download)\ncurl -fsSL https://ollama.com/install.sh | sh\n\n# Kleineres Modell, für Rechner mit etwa 8 GB RAM\nollama run qwen3:8b\n\n# Größeres Modell (etwa 18 GB Download), für etwa 24 GB GPU- oder gemeinsamen Speicher\nollama run qwen3.6:27b
+- Warum ist LM Studio gut für Einsteiger?
+- **LM Studio ist eine Desktop-App mit integriertem Chat, einer Modellsuche direkt auf Hugging Face und einem lokalen Server.** Ein Terminal ist nicht nötig.
+- Die App lädt GGUF-Dateien und auf Apple Silicon auch MLX-Modelle. LM Studio ist Closed Source und für private und geschäftliche Nutzung kostenlos. Intel-Macs werden nicht unterstützt.
+- macOS 14+ (Apple Silicon), Windows, Linux
+- Desktop-App, lokaler Server
+- Was bietet Jan AI beim Datenschutz?
+- **Jan AI ist eine quelloffene Desktop-App (Apache 2.0), die Chats als JSON- und JSONL-Dateien in ihrem Datenordner speichert.** Analysedaten sind freiwillig: Sie entscheiden beim ersten Start und können es in den Einstellungen ändern.
+- Jan hat einen Modell-Hub, einen OpenAI-kompatiblen Server auf Port 1337 und kann andere Anbieter anbinden. Um Modelle eines laufenden Ollama zu nutzen, legen Sie einen eigenen Endpunkt mit der Basis-URL `http://localhost:11434/v1` an. Eingaben an einen von Ihnen hinzugefügten Cloud-Anbieter verlasse
+- macOS 13.6+ (Apple Silicon), Windows, Linux
+- Ist GPT4All noch eine gute Wahl?
+- **GPT4All ist eine einfache Desktop-App von Nomic AI, doch die neueste Version ist v3.10.0 vom 25. Februar 2025, und das Repository zeigt seit dem 27. Mai 2025 keine Aktivität.** Möglicherweise wird es nicht mehr gepflegt, und neuere Modelldateien laden eventuell nicht.
+- Es enthält LocalDocs: Die Funktion indexiert einen Ordner auf Ihrem Rechner, sodass Sie Fragen zu Ihren Dateien stellen können. Der API-Server ist standardmäßig aus; wenn er aktiv ist, lauscht er nur auf Ihrem Rechner auf Port 4891.
+- Eigene Liste, GGUF-Dateien
+- localhost:4891 (standardmäßig aus)
+- Vergleich von Ollama, LM Studio, Jan AI und GPT4All: Einsatz, Oberfläche, Modellquelle, API-Port, Datenweitergabe und Lizenz.
+- Einfacher Dokumenten-Chat
+- Laut Richtlinie keine Telemetrie
+- Analyse nur mit Zustimmung
+- Datalake standardmäßig aus
+- llama.cpp ist die quelloffene Engine hinter der GGUF-Unterstützung dieser Tools. Sie können sie auch direkt nutzen: Es gibt fertige Binärdateien, Installationsskripte, Docker-Images und eine eingebaute Chat-Web-App, Kompilieren ist also optional.
+- Nutzen Sie llama.cpp direkt, wenn Sie die neuesten Engine-Funktionen, genaue Kontrolle über Kontextgröße, GPU-Layer und Batch-Größe wollen oder Inference in eigene Software einbetten. Sonst ist eine der vier Apps einfacher zu verwalten.
+- Was jedes Tool sendet: Jan AI nur mit Zustimmung, Ollama erfasst keine lokalen Eingaben, GPT4All-Datenfreigabe ist aus, LM Studio sendet Update-Prüfungen und Modellsuchen.
+- **Wählen Sie Ollama**, wenn Sie lokale Modelle skripten oder an Anwendungen anbinden möchten. Siehe [Ollama installieren](/de/local-llms/how-to-install-ollama).
+- **Wählen Sie LM Studio**, wenn Sie eine Desktop-App mit Modellsuche auf Hugging Face wollen. Siehe [LM Studio installieren](/de/local-llms/how-to-install-lm-studio).
+- **Wählen Sie Jan AI**, wenn Sie eine quelloffene Desktop-App mit lesbaren Chat-Dateien wollen.
+- **Wählen Sie GPT4All** nur, wenn Sie LocalDocs möchten und akzeptieren, dass es seit dem 27. Mai 2025 kein Update gab.
+- Sie können mehrere Tools auf einem Rechner installieren. Die Standard-Ports sind verschieden, aber jedes geladene Modell belegt eigenen Speicher.
+- Ein Modell zu installieren ist Schritt eins. Gute Prompts zu schreiben ist Schritt zwei: Beginnen Sie mit [Was ist Prompt Engineering](/de/prompt-engineering/what-is-prompt-engineering).
+- One-Click-Installer: Datenschutz und Compliance
+- **EU / DSGVO / AI Act:** Läuft ein Modell lokal, werden Eingaben auf Ihrem Rechner verarbeitet und nicht von einem Cloud-Anbieter. Das kann den Datenschutz vereinfachen, macht eine Nutzung aber nicht automatisch rechtskonform. Prüfen Sie Update-Abfragen, Modell-Downloads und Cloud-Funktionen und spr
+- **Japan / APPI:** Lokale Inference vermeidet, Eingaben an einen Modellanbieter im Ausland zu senden. Andere Pflichten aus dem japanischen Datenschutzgesetz gelten weiter.
+- **China:** Qwen-Modelle stehen für diese Tools bereit, zum Beispiel `ollama pull qwen3:8b`. Lokale Verarbeitung hilft, Daten vor Ort zu halten, erfüllt aber allein weder das Datensicherheitsgesetz noch das PIPL.
+- Häufige Fehler bei der Wahl eines Installers
+- **Annehmen, lokal bedeute, dass nie etwas gesendet wird:** Update-Prüfungen, Modellsuche und Downloads nutzen das Netz, Cloud-Funktionen senden Eingaben an einen Server.
+- **Speichergrenzen ignorieren:** Ein Ein-Klick-Installer ändert nichts daran, was Ihre Hardware fasst. Ein 70B-Modell passt nicht in 16 GB.
+- **Mehrere Tools mit geladenen Modellen gleichzeitig laufen lassen:** Die Ports sind verschieden (11434, 1234, 1337, 4891), aber die Modelle konkurrieren um RAM und VRAM.
+- **Eine lokale API ungeschützt ins Netz stellen:** Lassen Sie Server auf localhost oder sichern Sie sie zuerst mit Authentifizierung und Firewall.
+- **Nur nach Bekanntheit wählen:** Prüfen Sie das Datum der letzten Version. GPT4All hat seit dem 25. Februar 2025 keine neue.
+- ⚠️ Wenn die Compliance einen Nachweis verlangt, dass nichts Ihren Rechner verlässt, prüfen Sie den ausgehenden Datenverkehr per Firewall oder Paketmitschnitt, statt sich auf einen Richtlinientext zu verlassen.
+- Ja. Die Software steht unter MIT-Lizenz, und Modelle auf eigener Hardware auszuführen kostet nichts. Ollama bietet zusätzlich eine optionale kostenpflichtige Cloud-Nutzung an.
+- Ollama ist quelloffen und auf Kommandozeile und lokale API ausgelegt, mit einer einfachen Desktop-App unter macOS und Windows. LM Studio ist eine Closed-Source-Desktop-App mit Chat, Modellsuche auf Hugging Face und lokalem Server.
+- Welcher Installer funktioniert am besten auf dem Mac?
+- Auf Apple Silicon laufen alle vier; Ollama und LM Studio können zusätzlich Apple MLX nutzen. Auf Intel-Macs läuft Ollama nur auf der CPU, LM Studio und aktuelle Jan-Versionen unterstützen dort keine lokalen Modelle.
+- Kann ich mehrere Installer gleichzeitig ausführen?
+- Ja. Die Standard-Ports unterscheiden sich: Ollama 11434, LM Studio 1234, Jan AI 1337, GPT4All 4891. Jedes geladene Modell braucht eigenen Speicher, schließen Sie also, was Sie nicht brauchen.
+- Ist Jan AI beim Datenschutz besser als LM Studio?
+- Jan ist quelloffen, und Analysedaten sind freiwillig, sein Verhalten lässt sich also prüfen. LM Studio ist Closed Source; laut Richtlinie enthält die App keine Telemetrie, doch Update-Prüfungen und Modellsuche übertragen App-Informationen und Suchanfragen. Mit lokalen Modellen bleiben Chats bei beid
+- Unterstützt GPT4All GPU-Beschleunigung?
+- Ja. Die Geräteeinstellung steht standardmäßig auf „Auto“; Sie können Metal, CPU oder GPU wählen und die Zahl der GPU-Layer festlegen.
+- Was ist die LocalDocs-Funktion in GPT4All?
+- LocalDocs indexiert einen Ordner auf Ihrem Rechner und gibt passende Textstellen an das lokale Modell, sodass Sie Fragen zu eigenen Dateien stellen können.
+- Kann ich dieselben Modelldateien mit allen vier Installern nutzen?
+- Oft ja, weil alle vier GGUF-Dateien lesen, jedes aber einen eigenen Modellordner hat. In Ollama schreiben Sie ein Modelfile mit `FROM /pfad/zur/datei.gguf` und führen `ollama create mein-modell` aus.
+- LM Studio ist ein guter Start, wenn Sie eine vollwertige Desktop-App wollen, Ollama, wenn Ihnen ein Befehl oder die einfache Chat-App reicht. GPT4All ist ebenfalls leicht, hat aber seit dem 27. Mai 2025 kein Update erhalten.
+- LM Studio für die Modellsuche auf Hugging Face in einer ausgereiften Oberfläche, Jan AI für eine quelloffene Desktop-App, Ollama für Kommandozeile und API. Alle drei erhalten aktuell Updates.
+- llama.cpp ist die zugrunde liegende Engine für GGUF-Dateien. Die anderen drei ergänzen Modellverwaltung und Oberfläche.
+- Ja, Ollama steht unter MIT-Lizenz ([github.com/ollama/ollama](https://github.com/ollama/ollama)). Laut Datenschutzrichtlinie erfasst es bei lokaler Nutzung weder Eingaben noch Antworten, kann aber begrenzte Geräte- und Nutzungsmetadaten erheben.
+- Ja. Sind App und ein lokales Modell geladen, funktioniert der Chat ohne Internet. Downloads, Updates, Websuche und Cloud-Modelle brauchen eine Verbindung.
+- Welches Tool passt am besten zu VS Code oder Cursor?
+- Ollama und LM Studio bieten OpenAI-kompatible Endpunkte, die Editor-Erweiterungen wie Continue nutzen können. Siehe [lokale LLMs mit VS Code und Cursor](/de/local-llms/local-llms-with-vscode-cursor).
+- Kann ich lokale LLMs für regulierte Daten (DSGVO, HIPAA) nutzen?
+- Lokale Inference kann helfen, aber kein Installer macht Sie allein konform. Sie brauchen weiterhin Zugriffskontrolle, Protokollierung, rechtliche Prüfung und eine Kontrolle des Netzwerkverkehrs.
+- Kann man diese Tools produktiv einsetzen?
+- Für Server sind Ollama oder llama.cpp die üblichen Optionen; die Desktop-Apps richten sich an Einzelnutzer. Ergänzen Sie Authentifizierung und Monitoring, bevor andere darauf zugreifen.
+- Wird GPT4All noch gepflegt?
+- Die neueste Version ist v3.10.0 vom 25. Februar 2025, und das Repository zeigt seit dem 27. Mai 2025 keine Aktivität. Es ist nicht archiviert, sollte aber als möglicherweise ungepflegt behandelt werden.
+- Lassen sich Jan AI und Ollama zusammen nutzen?
+- Ja. Legen Sie in Jan einen eigenen OpenAI-kompatiblen Endpunkt mit der Basis-URL `http://localhost:11434/v1` an. Jan chattet dann mit den Modellen, die Ihr Ollama bereitstellt.
+- Kann ich Ollama auf einem Server ohne Bildschirm betreiben?
+- Ja, über das Linux-Installationsskript oder das offizielle Docker-Image `ollama/ollama`. Die API hat keine eingebaute Anmeldung, geben Sie Port 11434 also nicht ins Internet frei.
+- Ollama, GitHub Releases: [github.com/ollama/ollama/releases](https://github.com/ollama/ollama/releases) -- Versionen, Veröffentlichungsdaten und MIT-Lizenz
+- Ollama Docs, FAQ: [docs.ollama.com/faq](https://docs.ollama.com/faq) -- Cloud-Funktionen, Modellspeicher, Cloud abschalten
+- LM Studio, Privacy Policy: [lmstudio.ai/privacy](https://lmstudio.ai/privacy) -- Aussage zur Telemetrie und übertragene Daten
+- Jan Docs, Privacy: [docs.jan.ai/desktop/privacy](https://docs.jan.ai/desktop/privacy) -- freiwillige Analysedaten und lokale Daten
+- GPT4All, GitHub Releases: [github.com/nomic-ai/gpt4all/releases](https://github.com/nomic-ai/gpt4all/releases) -- neueste Version und Repository-Aktivität
+- llama.cpp, GitHub: [github.com/ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp) -- Engine, Installationswege, Lizenz
+- Kommandozeile, Desktop-App und API auf localhost:11434. MIT-Lizenz. Für Entwickler.
+- Desktop-App mit Hugging-Face-Suche und API auf localhost:1234. Closed Source, kostenlos.
+- Quelloffene Desktop-App (Apache 2.0), API auf localhost:1337, Analyse nur mit Zustimmung.
+- Desktop-App mit LocalDocs, MIT-Lizenz. Kein Update seit dem 27. Mai 2025.
+- Die Präsentation vergleicht Ollama, LM Studio, Jan AI und GPT4All: API-Ports (11434, 1234, 1337, 4891), Datenschutz-Fakten und Installationsschritte. PDF als LLM-Installer-Referenzkarte herunterladen.
+- ⚠️ GPT4All n’a reçu aucune mise à jour depuis le 27 mai 2025 et n’est peut-être plus maintenu : vérifiez avant de vous y fier. Ollama, LM Studio, Jan AI et GPT4All permettent d’exécuter des LLM locaux sans rien compiler : chacun a son installateur et télécharge les modèles pour vous. Le choix dépend
+- Comparatif 2026 d\'Ollama, LM Studio, Jan AI et GPT4All : interface, source des modèles, ports API, confidentialité, installation et lequel choisir.
+- Ollama, LM Studio, Jan AI et GPT4All : interface, licence, ports API, envoi de données et activité du projet.
+- Quel installateur de LLM local utiliser : Ollama, LM Studio, Jan AI ou GPT4All ?
+- Ollama pour les scripts et le code (API sur le port 11434), LM Studio pour une application avec recherche de modèles sur Hugging Face (port 1234), Jan AI pour une application open source (port 1337). GPT4All fonctionne toujours et reste simple, mais n’a pas été mis à jour depuis le 27 mai 2025.
+- Ollama : terminal, application sur macOS et Windows, API port 11434, MIT
+- LM Studio : application gratuite mais à code fermé, API port 1234
+- Jan AI : open source (Apache 2.0), statistiques seulement si vous acceptez, API port 1337
+- GPT4All : MIT, LocalDocs intégré, aucune mise à jour depuis le 27 mai 2025
+- Les quatre peuvent exécuter des fichiers de modèles GGUF
+- **Ollama, LM Studio, Jan AI et GPT4All exécutent des LLM locaux sans configuration manuelle. Ollama convient aux développeurs, LM Studio à ceux qui veulent une application avec recherche Hugging Face, Jan AI est une application open source, et GPT4All reste simple mais sans mise à jour depuis le 27 
+- Quatre installateurs de LLM local : Ollama (port 11434), LM Studio (port 1234), Jan AI (port 1337) et GPT4All (port 4891), avec licence et envoi de données.
+- Ollama, LM Studio, Jan AI et GPT4All installent un LLM local sans compilation : Ollama est le choix habituel des développeurs, LM Studio et Jan AI pour discuter sur le bureau, et GPT4All n’est plus mis à jour depuis mai 2025.
+- Un « installateur en un clic » réunit moteur d’IA, téléchargement de modèles et interface dans un seul paquet : pas de Python à configurer ni de code à compiler. Les différences principales : ligne de commande ou fenêtre, code ouvert ou fermé, et activité du projet.
+- **Ollama** : pour les développeurs – ligne de commande, API locale, service en arrière-plan ; application sur macOS et Windows.
+- **LM Studio** : pour qui veut une application – chat, recherche de modèles sur Hugging Face, serveur local sur le port 1234.
+- **Jan AI** : application open source – conversations enregistrées en fichiers sur votre machine, statistiques seulement avec votre accord.
+- **GPT4All** : application simple avec discussion sur vos documents (LocalDocs), mais sans mise à jour depuis le 27 mai 2025.
+- Les quatre lisent les fichiers GGUF : un modèle déjà téléchargé est souvent réutilisable.
+- **Ollama :** v0.40.22 (5 décembre 2026), MIT, port 11434
+- **LM Studio :** 0.4.31 (9 décembre 2026), code fermé, gratuit à usage personnel et professionnel, port 1234
+- **Jan AI :** v0.8.8 (28 octobre 2026), Apache 2.0, port 1337
+- **GPT4All :** v3.10.0 (25 février 2025), dernière activité du dépôt le 27 mai 2025, MIT, port 4891
+- **Mac Intel :** Ollama tourne sur processeur seul ; LM Studio et les versions récentes de Jan exigent Apple Silicon pour les modèles locaux
+- **Moteurs :** llama.cpp pour les GGUF ; Ollama et LM Studio utilisent aussi Apple MLX sur Apple Silicon
+- Qu’est-ce qu’un outil LLM local « en un clic » ?
+- **Un installateur en un clic réunit en un seul téléchargement le moteur d’inférence, un gestionnaire de modèles et une interface (chat, API locale ou les deux).**
+- Sans cela, il faudrait choisir une version de llama.cpp, trouver et télécharger les modèles, régler la mémoire et gérer les fichiers vous-même.
+- Les quatre outils diffèrent surtout par l’interface, la licence, les réglages de confidentialité par défaut et le rythme des versions.
+- PromptQuorum n’a pas réalisé de test de vitesse comparant ces quatre outils. La vitesse dépend de la version du moteur, du fichier de modèle, des réglages et du matériel.
+- Ollama en trois étapes : téléchargez depuis ollama.com/download, installez, puis lancez ollama run qwen3:8b dans le terminal. L’API locale est sur localhost:11434.
+- À quoi sert surtout Ollama ?
+- **Ollama convient aux développeurs qui veulent une ligne de commande et une API compatible OpenAI sur `http://localhost:11434`.** Il fonctionne en service d’arrière-plan. Sur macOS et Windows, une application de chat accepte aussi les fichiers texte et PDF.
+- Un modèle se télécharge en une commande, par exemple `ollama pull qwen3.6:27b`. Sur macOS, les modèles sont dans `~/.ollama/models`. Ollama propose aussi des modèles cloud et la recherche web ; pour un usage purement local, définissez `OLLAMA_NO_CLOUD=1`. Une image Docker officielle (`ollama/ollama`
+- macOS 14+, Windows, Linux
+- Terminal, application, REST API
+- ollama.com/library; GGUF import
+- NVIDIA, AMD, Apple (Metal/MLX)
+- Comment installer Ollama ?
+- # Linux (macOS / Windows: https://ollama.com/download)\ncurl -fsSL https://ollama.com/install.sh | sh\n\n# Petit modèle, pour une machine avec environ 8 Go de RAM\nollama run qwen3:8b\n\n# Modèle plus grand (environ 18 Go à télécharger), pour environ 24 Go de mémoire GPU ou unifiée\nollama run qwen3
+- Pourquoi LM Studio convient-il aux débutants ?
+- **LM Studio est une application de bureau avec chat intégré, recherche de modèles directement sur Hugging Face et serveur local.** Aucun terminal n’est nécessaire.
+- Elle charge les fichiers GGUF et, sur Apple Silicon, les modèles MLX. LM Studio est à code fermé et gratuit à usage personnel et professionnel. Les Mac Intel ne sont pas pris en charge.
+- macOS 14+ (Apple Silicon), Windows, Linux
+- Application, serveur local
+- Qu’apporte Jan AI pour la confidentialité ?
+- **Jan AI est une application open source (Apache 2.0) qui enregistre les conversations en fichiers JSON et JSONL dans son dossier de données.** Les statistiques d’usage sont facultatives : vous choisissez au premier lancement et pouvez changer dans les réglages.
+- Jan propose un catalogue de modèles, un serveur compatible OpenAI sur le port 1337 et la connexion à d’autres fournisseurs. Pour utiliser les modèles d’un Ollama en cours d’exécution, ajoutez un point d’accès personnalisé avec l’URL de base `http://localhost:11434/v1`. Ce que vous envoyez à un fourn
+- macOS 13.6+ (Apple Silicon), Windows, Linux
+- GPT4All est-il encore un bon choix ?
+- **GPT4All est une application simple de Nomic AI, mais sa dernière version est la v3.10.0 du 25 février 2025 et le dépôt est inactif depuis le 27 mai 2025.** Il n’est peut-être plus maintenu et des modèles récents pourraient ne pas se charger.
+- Il intègre LocalDocs, qui indexe un dossier de votre machine pour interroger vos fichiers. Son serveur API est désactivé par défaut ; activé, il n’écoute que sur votre machine, port 4891.
+- Liste intégrée, fichiers GGUF
+- localhost:4891 (désactivé)
+- Comparaison d’Ollama, LM Studio, Jan AI et GPT4All : usage, interface, source des modèles, port API, envoi de données et licence.
+- Bureau, recherche de modèles
+- Chat simple sur documents
+- Terminal, application, API
+- Bibliothèque Ollama, GGUF
+- Cloud seulement si utilisé
+- Pas de télémétrie selon la politique
+- llama.cpp est le moteur open source derrière la prise en charge GGUF de ces outils. Vous pouvez aussi l’utiliser directement : binaires prêts à l’emploi, scripts d’installation, images Docker et application web de chat intégrée ; la compilation est donc facultative.
+- Utilisez-le directement pour les nouveautés du moteur, un contrôle fin du contexte, des couches GPU et de la taille de lot, ou pour intégrer l’inférence à votre logiciel. Sinon, l’une des quatre applications est plus simple à gérer.
+- Ce que chaque outil envoie : Jan AI avec accord seulement, Ollama ne collecte pas les requêtes locales, partage GPT4All désactivé, LM Studio envoie mises à jour et recherches.
+- Quel installateur en un clic choisir ?
+- **Choisissez Ollama** pour automatiser ou relier des modèles locaux à des applications. Voir [Installer Ollama](/fr/local-llms/how-to-install-ollama).
+- **Choisissez LM Studio** pour une application avec recherche sur Hugging Face. Voir [Installer LM Studio](/fr/local-llms/how-to-install-lm-studio).
+- **Choisissez Jan AI** pour une application open source aux conversations lisibles en fichiers.
+- **Choisissez GPT4All** seulement pour LocalDocs, en acceptant l’absence de mise à jour depuis le 27 mai 2025.
+- Plusieurs outils peuvent coexister sur une machine. Leurs ports diffèrent, mais chaque modèle chargé occupe sa propre mémoire.
+- Installer un modèle est la première étape. La seconde est de bien rédiger ses prompts : commencez par [qu’est-ce que le prompt engineering](/fr/prompt-engineering/what-is-prompt-engineering).
+- Installateurs LLM : confidentialité et conformité
+- **UE / RGPD / AI Act :** quand le modèle tourne en local, les requêtes sont traitées sur votre machine et non par un fournisseur cloud. Cela peut simplifier la protection des données, sans rendre à soi seul un usage conforme. Vérifiez les recherches de mises à jour, les téléchargements et les foncti
+- **Japon / APPI :** l’inférence locale évite d’envoyer les requêtes à un fournisseur à l’étranger. Les autres obligations de la loi japonaise restent applicables.
+- **Chine :** des modèles Qwen sont disponibles, par exemple `ollama pull qwen3:8b`. Le traitement local aide à garder les données sur place, sans satisfaire à lui seul la loi sur la sécurité des données ni la PIPL.
+- Erreurs fréquentes au choix d’un installateur
+- **Croire que « local » veut dire que rien n’est envoyé :** mises à jour, recherche et téléchargements utilisent le réseau, et les fonctions cloud envoient les requêtes à un serveur.
+- **Ignorer la mémoire :** un installateur ne change pas la capacité de votre matériel. Un modèle 70B ne tient pas dans 16 Go.
+- **Charger des modèles dans plusieurs outils à la fois :** les ports diffèrent (11434, 1234, 1337, 4891), mais les modèles se disputent RAM et VRAM.
+- **Exposer une API locale au réseau sans protection :** restez sur localhost ou ajoutez d’abord authentification et pare-feu.
+- **Choisir sur la seule popularité :** regardez la date de la dernière version. GPT4All n’en a pas publié depuis le 25 février 2025.
+- ⚠️ Si la conformité exige la preuve que rien ne quitte votre machine, contrôlez le trafic sortant avec un pare-feu ou une capture réseau plutôt que de vous fier au texte d’une politique.
+- Oui. Le logiciel est sous licence MIT et exécuter des modèles sur votre matériel ne coûte rien. Ollama propose aussi un usage cloud payant facultatif.
+- Quelle différence entre Ollama et LM Studio ?
+- Ollama est open source, centré sur la ligne de commande et l’API locale, avec une application simple sur macOS et Windows. LM Studio est une application à code fermé avec chat, recherche Hugging Face et serveur local.
+- Quel installateur fonctionne le mieux sur Mac ?
+- Sur Apple Silicon les quatre fonctionnent ; Ollama et LM Studio utilisent aussi Apple MLX. Sur Mac Intel, Ollama tourne sur processeur seul, et LM Studio comme les versions récentes de Jan ne gèrent pas les modèles locaux.
+- Puis-je lancer plusieurs installateurs en même temps ?
+- Oui. Les ports par défaut diffèrent : Ollama 11434, LM Studio 1234, Jan AI 1337, GPT4All 4891. Chaque modèle chargé prend de la mémoire ; fermez ce qui est inutile.
+- Jan AI est-il meilleur que LM Studio pour la confidentialité ?
+- Jan est open source et ses statistiques sont facultatives, son comportement est donc vérifiable. LM Studio est à code fermé ; sa politique indique l’absence de télémétrie, mais mises à jour et recherche envoient des informations sur l’application et les requêtes. Avec des modèles locaux, les convers
+- GPT4All prend-il en charge le GPU ?
+- Oui. Le réglage d’appareil est « Auto » par défaut ; vous pouvez choisir Metal, CPU ou GPU et le nombre de couches GPU.
+- Qu’est-ce que LocalDocs dans GPT4All ?
+- LocalDocs indexe un dossier de votre machine et transmet les passages pertinents au modèle local pour interroger vos fichiers.
+- Peut-on utiliser les mêmes fichiers de modèles avec les quatre ?
+- Souvent oui, car les quatre lisent le GGUF, mais chacun a son dossier. Dans Ollama, créez un Modelfile avec `FROM /chemin/vers/fichier.gguf` puis lancez `ollama create mon-modele`.
+- Lequel pour débuter : Ollama, LM Studio ou GPT4All ?
+- LM Studio est un bon départ pour une application complète, Ollama si une commande ou son chat simple suffisent. GPT4All est facile aussi, mais sans mise à jour depuis le 27 mai 2025.
+- LM Studio, Jan AI ou Ollama : que choisir en 2026 ?
+- LM Studio pour chercher sur Hugging Face dans une interface soignée, Jan AI pour une application open source, Ollama pour la ligne de commande et l’API. Les trois publient activement.
+- Ollama, LM Studio, GPT4All, llama.cpp : quelle différence ?
+- llama.cpp est le moteur sous-jacent des fichiers GGUF. Les trois autres ajoutent gestion des modèles et interface.
+- Ollama est-il open source et sous quelle licence ?
+- Oui, sous licence MIT ([github.com/ollama/ollama](https://github.com/ollama/ollama)). Sa politique de confidentialité indique qu’il ne collecte ni requêtes ni réponses en usage local, mais peut recueillir des métadonnées limitées sur l’appareil et l’usage.
+- Ces outils fonctionnent-ils hors ligne ?
+- Oui. Une fois l’application et un modèle local téléchargés, le chat marche sans internet. Téléchargements, mises à jour, recherche web et modèles cloud exigent une connexion.
+- Quel outil avec VS Code ou Cursor ?
+- Ollama et LM Studio exposent des points d’accès compatibles OpenAI utilisables par des extensions comme Continue. Voir [LLM locaux avec VS Code et Cursor](/fr/local-llms/local-llms-with-vscode-cursor).
+- Peut-on traiter des données réglementées (RGPD, HIPAA) ?
+- L’inférence locale peut aider, mais aucun installateur ne vous rend conforme à lui seul. Il faut toujours contrôle d’accès, journalisation, avis juridique et surveillance du trafic.
+- Ces outils conviennent-ils à la production ?
+- Pour un serveur, on utilise généralement Ollama ou llama.cpp ; les applications de bureau visent un seul utilisateur. Ajoutez authentification et supervision avant d’ouvrir l’accès.
+- GPT4All est-il encore maintenu ?
+- Sa dernière version est la v3.10.0 du 25 février 2025 et le dépôt est inactif depuis le 27 mai 2025. Il n’est pas archivé, mais considérez-le comme possiblement abandonné.
+- Peut-on utiliser Jan AI avec Ollama ?
+- Oui. Dans Jan, ajoutez un point d’accès compatible OpenAI avec l’URL de base `http://localhost:11434/v1`. Jan discute alors avec les modèles servis par votre Ollama.
+- Puis-je exécuter Ollama sur un serveur sans écran ?
+- Oui, avec le script Linux ou l’image Docker officielle `ollama/ollama`. L’API n’a pas d’authentification intégrée : n’exposez pas le port 11434 sur internet.
+- Ollama, GitHub Releases: [github.com/ollama/ollama/releases](https://github.com/ollama/ollama/releases) -- versions, dates et licence MIT
+- Ollama Docs, FAQ: [docs.ollama.com/faq](https://docs.ollama.com/faq) -- fonctions cloud, stockage des modèles, désactivation du cloud
+- LM Studio, Privacy Policy: [lmstudio.ai/privacy](https://lmstudio.ai/privacy) -- position sur la télémétrie et données envoyées
+- Jan Docs, Privacy: [docs.jan.ai/desktop/privacy](https://docs.jan.ai/desktop/privacy) -- statistiques facultatives et données locales
+- GPT4All, GitHub Releases: [github.com/nomic-ai/gpt4all/releases](https://github.com/nomic-ai/gpt4all/releases) -- dernière version et activité du dépôt
+- llama.cpp, GitHub: [github.com/ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp) -- moteur, modes d’installation, licence
+- Ligne de commande, application et API sur localhost:11434. Licence MIT. Pour développeurs.
+- Application avec recherche Hugging Face et API sur localhost:1234. Code fermé, gratuit.
+- Application open source (Apache 2.0), API sur localhost:1337, statistiques facultatives.
+- Application avec LocalDocs, licence MIT. Aucune mise à jour depuis le 27 mai 2025.
+- La présentation compare Ollama, LM Studio, Jan AI et GPT4All : ports API (11434, 1234, 1337, 4891), points de confidentialité et étapes d\'installation. Télécharger le PDF comme carte de référence des installateurs LLM.
+- ⚠️ GPT4Allは2025年5月27日以降更新がなく、保守されていない可能性があります。利用前にご確認ください。Ollama、LM Studio、Jan AI、GPT4Allを使えば、何もコンパイルせずにローカルLLMを動かせます。いずれもインストーラーがあり、モデルのダウンロードも任せられます。選び方は、ターミナルかデスクトップアプリか、ローカルAPIが必要か、開発がどれだけ続いているかで決まります。
+- Ollama・LM Studio・Jan AI・GPT4All・素の llama.cpp を2026年版で比較。UI、モデル入手元、APIポート、プライバシー、インストール手順、用途別の選び方を解説。
+- Ollama、LM Studio、Jan AI、GPT4Allを比較：画面、ライセンス、APIポート、データ送信、開発状況。
+- ローカルLLMのインストーラーはどれを使うべきか：Ollama、LM Studio、Jan AI、GPT4All？
+- スクリプトやコードにはOllama（APIはポート11434）、Hugging Faceのモデル検索付きデスクトップアプリならLM Studio（ポート1234）、オープンソースのアプリならJan AI（ポート1337）です。GPT4Allは今も動き手軽ですが、2025年5月27日以降更新されていません。
+- Ollama：ターミナル、macOSとWindowsはデスクトップアプリ、APIはポート11434、MIT
+- LM Studio：無料だがクローズドソースのデスクトップアプリ、APIはポート1234
+- Jan AI：オープンソース（Apache 2.0）、利用統計は同意した場合のみ、APIはポート1337
+- GPT4All：MIT、LocalDocs内蔵、2025年5月27日以降更新なし
+- **Ollama、LM Studio、Jan AI、GPT4Allは手動設定なしでローカルLLMを実行できます。Ollamaは開発者向け、LM StudioはHugging Face検索付きのデスクトップアプリが欲しい人向け、Jan AIはオープンソースのデスクトップアプリ、GPT4Allは簡単ですが2025年5月27日以降更新がありません。**
+- 4つのローカルLLMインストーラー：Ollama（ポート11434）、LM Studio（ポート1234）、Jan AI（ポート1337）、GPT4All（ポート4891）のライセンスとデータ送信。
+- Ollama、LM Studio、Jan AI、GPT4Allはコンパイル不要でローカルLLMを導入できます。開発者にはOllama、デスクトップでのチャットにはLM StudioとJan AIが一般的で、GPT4Allは2025年5月以降更新がありません。
+- 「ワンクリックインストーラー」はAIエンジン、モデルのダウンロード機能、画面を1つにまとめたものです。Pythonの設定やコンパイルは不要です。主な違いは、コマンドラインか画面操作か、ソースが公開されているか、開発がどれだけ活発かです。
+- **Ollama**：開発者向け。コマンドラインとローカルAPIを備え、バックグラウンドで動作します。macOSとWindowsにはデスクトップアプリもあります。
+- **LM Studio**：デスクトップアプリを使いたい人向け。チャット、Hugging Faceのモデル検索、ポート1234のローカルサーバー。
+- **Jan AI**：オープンソースのデスクトップアプリ。会話はパソコン内のファイルに保存され、利用統計は同意した場合のみ送られます。
+- **GPT4All**：文書チャット（LocalDocs）付きの簡単なアプリですが、2025年5月27日以降更新がありません。
+- 4つともGGUFファイルを扱えるため、ダウンロード済みのモデルを再利用できることが多いです。
+- **Ollama：** v0.40.22（2026年12月5日）、MIT、ポート11434
+- **LM Studio：** 0.4.31（2026年12月9日）、クローズドソース、個人・業務利用とも無料、ポート1234
+- **Jan AI：** v0.8.8（2026年10月28日）、Apache 2.0、ポート1337
+- **GPT4All：** v3.10.0（2025年2月25日）、リポジトリの最終活動は2025年5月27日、MIT、ポート4891
+- **Intel Mac：** OllamaはCPUのみで動作。LM Studioと現行のJanはローカルモデルにApple Siliconが必要です
+- **エンジン：** GGUFはllama.cpp。OllamaとLM StudioはApple SiliconでApple MLXも使います
+- **ワンクリックインストーラーは、推論エンジン、モデル管理、画面（チャット、ローカルAPI、またはその両方）を1回のダウンロードにまとめたものです。**
+- こうしたツールがなければ、llama.cppのビルドを選び、モデルファイルを探してダウンロードし、メモリ設定を決めて、ファイルを自分で管理する必要があります。
+- 4つのツールの違いは、主に画面、ライセンス、初期のプライバシー設定、リリースの頻度です。
+- PromptQuorumはこの4ツールを比較する速度ベンチマークを実施していません。速度はエンジンのバージョン、モデルファイル、設定、ハードウェアによって変わります。
+- Ollamaの3ステップ：ollama.com/downloadから入手してインストールし、ターミナルでollama run qwen3:8bを実行します。ローカルAPIはlocalhost:11434です。
+- **Ollamaは、コマンドラインと`http://localhost:11434`のOpenAI互換APIを使いたい開発者に向いています。** バックグラウンドサービスとして動作します。macOSとWindowsにはチャット用アプリもあり、テキストファイルやPDFをドラッグできます。
+- モデルは`ollama pull qwen3.6:27b`のような1つのコマンドで取得します。macOSでは`~/.ollama/models`に保存されます。クラウドモデルやWeb検索もあり、完全にローカルで使うには`OLLAMA_NO_CLOUD=1`を設定します。画面のないサーバー向けに公式Dockerイメージ（`ollama/ollama`）があります。
+- macOS 14+, Windows, Linux
+- ollama.com/library; GGUF import
+- NVIDIA, AMD, Apple (Metal/MLX)
+- # Linux (macOS / Windows: https://ollama.com/download)\ncurl -fsSL https://ollama.com/install.sh | sh\n\n# 小さめのモデル（RAM約8GBのマシン向け）\nollama run qwen3:8b\n\n# 大きめのモデル（ダウンロード約18GB、GPUまたはユニファイドメモリ約24GB向け）\nollama run qwen3.6:27b
+- **LM Studioは、内蔵チャット、Hugging Faceを直接検索するモデル検索、ローカルサーバーを備えたデスクトップアプリです。** ターミナルは不要です。
+- GGUFファイルのほか、Apple SiliconではMLXモデルも読み込めます。クローズドソースで、個人・業務利用とも無料です。Intel Macには対応していません。
+- macOS 14+ (Apple Silicon), Windows, Linux
+- **Jan AIはオープンソース（Apache 2.0）のデスクトップアプリで、会話をデータフォルダーにJSONとJSONLファイルとして保存します。** 利用統計は任意で、初回起動時に選び、設定で変更できます。
+- モデルハブ、ポート1337のOpenAI互換サーバーを備え、他のプロバイダーにも接続できます。起動中のOllamaのモデルを使うには、ベースURL`http://localhost:11434/v1`のカスタムエンドポイントを追加します。追加したクラウドプロバイダーに送った内容はパソコンの外に出ます。Macの現行版はローカルモデルにApple Siliconが必要です。
+- macOS 13.6以降（Apple Silicon）、Windows、Linux
+- **GPT4AllはNomic AIの手軽なデスクトップアプリですが、最新版は2025年2月25日のv3.10.0で、リポジトリは2025年5月27日以降活動がありません。** 保守されていない可能性があり、新しいモデルファイルは読み込めないことがあります。
+- LocalDocsはパソコン内のフォルダーを索引化し、自分のファイルについて質問できる機能です。APIサーバーは初期状態で無効で、有効にすると自分のパソコンのポート4891だけで待ち受けます。
+- Ollama、LM Studio、Jan AI、GPT4Allの比較：用途、画面、モデル入手元、APIポート、データ送信、ライセンス。
+- llama.cppは、これらのツールのGGUF対応を支えるオープンソースエンジンです。直接使うこともできます。ビルド済みバイナリ、インストールスクリプト、Dockerイメージ、内蔵のチャットWebアプリがあるため、コンパイルは必須ではありません。
+- エンジンの新機能を使いたい、コンテキスト長・GPUレイヤー数・バッチサイズを細かく調整したい、自作ソフトに推論を組み込みたい場合は直接利用が向きます。それ以外は4つのアプリの方が管理しやすいです。
+- 各ツールの送信内容：Jan AIは同意時のみ、Ollamaはローカルの入力を収集せず、GPT4Allのデータ共有は初期無効、LM Studioは更新確認と検索語を送信。
+- **Ollamaを選ぶ**：ローカルモデルをスクリプトやアプリに組み込みたい場合。[Ollamaのインストール方法](/ja/local-llms/how-to-install-ollama)を参照。
+- **LM Studioを選ぶ**：Hugging Face検索付きのデスクトップアプリが欲しい場合。[LM Studioのインストール方法](/ja/local-llms/how-to-install-lm-studio)を参照。
+- **Jan AIを選ぶ**：会話を読めるファイルで残せるオープンソースアプリが欲しい場合。
+- **GPT4Allを選ぶ**のは、LocalDocsが必要で、2025年5月27日以降更新がないことを受け入れられる場合だけにしてください。
+- 複数のツールを1台に入れられます。初期ポートは異なりますが、読み込んだモデルはそれぞれメモリを使います。
+- モデルの導入は第一歩です。次は良いプロンプトの書き方です。[プロンプトエンジニアリングとは](/ja/prompt-engineering/what-is-prompt-engineering)から始めましょう。
+- **EU / GDPR / AI Act：** モデルをローカルで動かすと、入力はクラウド事業者ではなく自分のパソコンで処理されます。データ保護の対応は簡単になり得ますが、それだけで適法になるわけではありません。更新確認、ダウンロード、クラウド機能を確認し、データ保護責任者に相談してください。改正されたEU AI Actでは、附属書IIIの高リスクシステムの義務は2027年12月2日から適用されます。
+- **日本 / 個人情報保護法：** ローカル推論なら、海外のモデル事業者に入力を送らずに済みます。ただし個人情報保護法のその他の義務は引き続き適用されます。
+- **中国：** `ollama pull qwen3:8b`のようにQwenモデルを利用できます。ローカル処理はデータを手元に置く助けになりますが、それだけではデータ安全法やPIPLを満たしません。
+- **「ローカルなら何も送信されない」と考える：** 更新確認、モデル検索、ダウンロードは通信を使い、クラウド機能は入力をサーバーに送ります。
+- **メモリの上限を無視する：** インストーラーを変えてもハードウェアに載る量は変わりません。70Bモデルは16GBに収まりません。
+- **複数のツールでモデルを同時に読み込む：** ポートは異なります（11434、1234、1337、4891）が、RAMとVRAMは奪い合いになります。
+- **ローカルAPIを保護せずにネットワークへ公開する：** localhostのままにするか、先に認証とファイアウォールを追加してください。
+- **知名度だけで選ぶ：** 最新版の日付を確認してください。GPT4Allは2025年2月25日以降、新版がありません。
+- ⚠️ 何も外部に送られないことの証明が必要な場合は、規約の文面に頼らず、ファイアウォールやパケットキャプチャで送信通信を確認してください。
+- はい。MITライセンスのソフトで、自分のハードウェアでモデルを動かす費用はかかりません。別途、有料のクラウド利用も任意で提供されています。
+- Ollamaはオープンソースで、コマンドラインとローカルAPIが中心です（macOSとWindowsに簡易アプリあり）。LM Studioはチャット、Hugging Face検索、ローカルサーバーを備えたクローズドソースのアプリです。
+- Apple Siliconでは4つとも動き、OllamaとLM StudioはApple MLXも使えます。Intel MacではOllamaはCPUのみで、LM Studioと現行のJanはローカルモデルに対応していません。
+- できます。初期ポートはOllama 11434、LM Studio 1234、Jan AI 1337、GPT4All 4891です。読み込んだモデルはそれぞれメモリを使うので、不要なものは閉じてください。
+- プライバシー面でJan AIはLM Studioより優れていますか？
+- Janはオープンソースで利用統計も任意のため、動作を確認できます。LM Studioはクローズドソースで、規約上はテレメトリなしですが、更新確認とモデル検索でアプリ情報と検索語が送られます。ローカルモデルなら、どちらも会話は端末内に残ります。
+- GPT4AllはGPUアクセラレーションに対応していますか？
+- はい。デバイス設定の初期値は「Auto」で、Metal、CPU、GPUの選択やGPUレイヤー数の指定ができます。
+- パソコン内のフォルダーを索引化し、関連する箇所をローカルモデルに渡して、自分のファイルについて質問できる機能です。
+- 4つともGGUFを読めるため多くの場合可能ですが、保存フォルダーは別々です。Ollamaでは`FROM /path/to/file.gguf`と書いたModelfileを作り、`ollama create my-model`を実行します。
+- 初心者にはOllama、LM Studio、GPT4Allのどれがよい？
+- 本格的なデスクトップアプリならLM Studio、コマンド1つや簡易チャットで十分ならOllamaがおすすめです。GPT4Allも簡単ですが、2025年5月27日以降更新がありません。
+- LM Studio、Jan AI、Ollama、2026年はどれを選ぶ？
+- 洗練された画面でHugging Faceを検索するならLM Studio、オープンソースのアプリならJan AI、コマンドラインとAPIならOllamaです。3つとも活発にリリースされています。
+- Ollama、LM Studio、GPT4All、llama.cppの違いは？
+- llama.cppはGGUFを動かす基盤エンジンです。他の3つはモデル管理と画面を加えたものです。
+- Ollamaはオープンソースですか？ライセンスは？
+- はい、MITライセンスです（[github.com/ollama/ollama](https://github.com/ollama/ollama)）。プライバシーポリシーでは、ローカル利用時に入力や応答を収集しないとしていますが、限定的な端末・利用状況のメタデータは収集する場合があります。
+- はい。アプリとローカルモデルを取得すれば、インターネットなしでチャットできます。ダウンロード、更新、Web検索、クラウドモデルには接続が必要です。
+- OllamaとLM StudioはOpenAI互換のエンドポイントを提供し、Continueなどの拡張機能から使えます。[VS CodeとCursorでのローカルLLM](/ja/local-llms/local-llms-with-vscode-cursor)を参照。
+- 規制対象データ（GDPRやHIPAA）に使えますか？
+- ローカル推論は役立ちますが、インストーラーだけで適合することはありません。アクセス制御、ログ、法務確認、通信の確認が必要です。
+- サーバー用途ではOllamaかllama.cppが一般的で、デスクトップアプリは個人利用向けです。他の人に公開する前に認証と監視を追加してください。
+- 最新版は2025年2月25日のv3.10.0で、リポジトリは2025年5月27日以降活動がありません。アーカイブはされていませんが、保守されていない可能性があるものとして扱ってください。
+- できます。JanでベースURL`http://localhost:11434/v1`のOpenAI互換エンドポイントを追加すると、Ollamaのモデルとチャットできます。
+- はい。Linux用インストールスクリプトか公式Dockerイメージ`ollama/ollama`を使います。APIに認証機能はないので、ポート11434をインターネットに公開しないでください。
+- Ollama, GitHub Releases: [github.com/ollama/ollama/releases](https://github.com/ollama/ollama/releases) -- バージョン、公開日、MITライセンス
+- Ollama Docs, FAQ: [docs.ollama.com/faq](https://docs.ollama.com/faq) -- クラウド機能、モデル保存先、クラウドの無効化
+- LM Studio, Privacy Policy: [lmstudio.ai/privacy](https://lmstudio.ai/privacy) -- テレメトリの方針と送信データ
+- Jan Docs, Privacy: [docs.jan.ai/desktop/privacy](https://docs.jan.ai/desktop/privacy) -- 任意の利用統計とローカルデータ
+- GPT4All, GitHub Releases: [github.com/nomic-ai/gpt4all/releases](https://github.com/nomic-ai/gpt4all/releases) -- 最新版とリポジトリの活動
+- llama.cpp, GitHub: [github.com/ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp) -- エンジン、導入方法、ライセンス
+- コマンドライン、アプリ、localhost:11434のAPI。MITライセンス。開発者向け。
+- Hugging Face検索付きアプリ、localhost:1234のAPI。クローズドソース、無料。
+- オープンソースアプリ（Apache 2.0）、localhost:1337のAPI、統計は任意。
+- LocalDocs付きアプリ、MITライセンス。2025年5月27日以降更新なし。
+- このスライドではOllama、LM Studio、Jan AI、GPT4Allを比較：APIポート（11434、1234、1337、4891）、プライバシー情報、インストール手順を紹介。PDFをLLMインストーラーリファレンスカードとしてダウンロード。
+- ⚠️ GPT4All 自 2025年5月27日起没有任何更新，可能已无人维护，使用前请自行确认。Ollama、LM Studio、Jan AI 和 GPT4All 让你无需编译即可运行本地 LLM：都有安装程序，并能替你下载模型。如何选择取决于你要终端还是桌面应用、是否需要本地 API，以及项目是否仍在持续开发。
+- 2026 年 Ollama、LM Studio、Jan AI、GPT4All 与原生 llama.cpp 全面对比：界面、模型来源、API 端口、隐私、安装命令，以及该如何选择。
+- Ollama、LM Studio、Jan AI、GPT4All 对比：界面、许可证、API 端口、数据发送与项目活跃度。
+- 本地 LLM 安装器该选哪个：Ollama、LM Studio、Jan AI 还是 GPT4All？
+- 写脚本和代码用 Ollama（API 端口 11434）；想要带 Hugging Face 模型搜索的桌面应用用 LM Studio（端口 1234）；想要开源桌面应用用 Jan AI（端口 1337）。GPT4All 仍可运行且简单，但自 2025年5月27日起没有更新。
+- Ollama：终端，macOS 与 Windows 有桌面应用，API 端口 11434，MIT
+- LM Studio：免费但闭源的桌面应用，API 端口 1234
+- Jan AI：开源（Apache 2.0），仅在同意后收集统计，API 端口 1337
+- GPT4All：MIT，内置 LocalDocs，自 2025年5月27日起无更新
+- **Ollama、LM Studio、Jan AI 和 GPT4All 无需手动配置即可运行本地 LLM。Ollama 适合开发者，LM Studio 适合想要带 Hugging Face 搜索的桌面应用的用户，Jan AI 是开源桌面应用，GPT4All 简单易用，但自 2025年5月27日起没有更新。**
+- 四款本地 LLM 安装器：Ollama（端口 11434）、LM Studio（端口 1234）、Jan AI（端口 1337）、GPT4All（端口 4891）的许可证与数据发送。
+- Ollama、LM Studio、Jan AI 和 GPT4All 无需编译代码即可安装本地 LLM：开发者通常选 Ollama，桌面聊天选 LM Studio 或 Jan AI，而 GPT4All 自 2025 年 5 月以来没有更新。
+- “一键安装器”把 AI 引擎、模型下载器和界面打包在一起，不用配置 Python，也不用编译。主要区别在于：命令行还是图形窗口、开源还是闭源，以及项目维护是否活跃。
+- **Ollama**：面向开发者——命令行、本地 API、后台运行；macOS 与 Windows 有桌面应用。
+- **LM Studio**：适合想用桌面应用的用户——聊天、Hugging Face 模型搜索、端口 1234 的本地服务器。
+- **Jan AI**：开源桌面应用——对话以文件形式保存在本机，仅在同意后收集统计。
+- **GPT4All**：带文档聊天（LocalDocs）的简单应用，但自 2025年5月27日起无更新。
+- 四者都可使用 GGUF 文件，已下载的模型往往可以复用。
+- **Ollama：** v0.40.22（2026年12月5日），MIT，端口 11434
+- **LM Studio：** 0.4.31（2026年12月9日），闭源，个人与商业使用免费，端口 1234
+- **Jan AI：** v0.8.8（2026年10月28日），Apache 2.0，端口 1337
+- **GPT4All：** v3.10.0（2025年2月25日），仓库最后活动 2025年5月27日，MIT，端口 4891
+- **Intel Mac：** Ollama 仅用 CPU；LM Studio 与当前版本的 Jan 运行本地模型需要 Apple Silicon
+- **引擎：** GGUF 用 llama.cpp；Ollama 与 LM Studio 在 Apple Silicon 上也使用 Apple MLX
+- **一键安装器把推理引擎、模型管理器和界面（聊天窗口、本地 API 或两者）合并为一次下载。**
+- 没有这类工具，你需要自己挑选 llama.cpp 版本、查找下载模型文件、设置内存参数并管理文件。
+- 这四款工具的差别主要在界面、许可证、默认隐私设置和发布频率。
+- PromptQuorum 没有对这四款工具做过速度对比测试。速度取决于引擎版本、模型文件、设置和硬件。
+- Ollama 三步：从 ollama.com/download 下载并安装，然后在终端运行 ollama run qwen3:8b。本地 API 位于 localhost:11434。
+- **Ollama 适合想要命令行和 `http://localhost:11434` 上 OpenAI 兼容 API 的开发者。** 它作为后台服务运行。macOS 和 Windows 上还有聊天应用，可拖入文本文件和 PDF。
+- 用一条命令下载模型，例如 `ollama pull qwen3.6:27b`。macOS 上模型存放在 `~/.ollama/models`。Ollama 也提供云端模型和网页搜索；若只在本地使用，请设置 `OLLAMA_NO_CLOUD=1`。无屏幕服务器可用官方 Docker 镜像（`ollama/ollama`）。
+- macOS 14+, Windows, Linux
+- ollama.com/library; GGUF import
+- NVIDIA, AMD, Apple (Metal/MLX)
+- # Linux (macOS / Windows: https://ollama.com/download)\ncurl -fsSL https://ollama.com/install.sh | sh\n\n# 较小的模型，适合约 8 GB 内存的机器\nollama run qwen3:8b\n\n# 较大的模型（下载约 18 GB），适合约 24 GB 显存或统一内存\nollama run qwen3.6:27b
+- **LM Studio 是桌面应用，内置聊天、直接搜索 Hugging Face 的模型浏览器和本地服务器。** 无需终端。
+- 支持 GGUF 文件，在 Apple Silicon 上还支持 MLX 模型。它是闭源软件，个人与商业使用免费。不支持 Intel Mac。
+- macOS 14+ (Apple Silicon), Windows, Linux
+- **Jan AI 是开源桌面应用（Apache 2.0），对话以 JSON 和 JSONL 文件保存在其数据文件夹中。** 使用统计为自愿开启：首次启动时选择，可在设置中更改。
+- Jan 提供模型中心、端口 1337 的 OpenAI 兼容服务器，并可连接其他服务商。要使用正在运行的 Ollama 中的模型，添加基础 URL 为 `http://localhost:11434/v1` 的自定义端点。发送给你添加的云服务商的内容会离开本机。Mac 上当前版本运行本地模型需要 Apple Silicon。
+- macOS 13.6+（Apple Silicon）、Windows、Linux
+- **GPT4All 是 Nomic AI 的简易桌面应用，但最新版本是 2025年2月25日的 v3.10.0，仓库自 2025年5月27日起没有活动。** 它可能已无人维护，较新的模型文件或许无法加载。
+- 它内置 LocalDocs，可为本机某个文件夹建立索引，让你就自己的文件提问。API 服务器默认关闭；开启后仅在本机端口 4891 监听。
+- Ollama、LM Studio、Jan AI、GPT4All 对比：用途、界面、模型来源、API 端口、数据发送与许可证。
+- llama.cpp 是这些工具 GGUF 支持背后的开源引擎，也可以直接使用：有预编译二进制、安装脚本、Docker 镜像和内置聊天网页应用，因此编译并非必需。
+- 想用引擎的新功能、细调上下文长度、GPU 层数和批大小，或把推理嵌入自己的软件时，可直接使用；否则这四款应用更易管理。
+- 各工具发送什么：Jan AI 仅在同意后，Ollama 不收集本地输入，GPT4All 数据共享默认关闭，LM Studio 发送更新检查和模型搜索。
+- **选 Ollama**：想用脚本或把本地模型接入应用。见[如何安装 Ollama](/zh/local-llms/how-to-install-ollama)。
+- **选 LM Studio**：想要带 Hugging Face 搜索的桌面应用。见[如何安装 LM Studio](/zh/local-llms/how-to-install-lm-studio)。
+- **选 Jan AI**：想要对话保存为可读文件的开源应用。
+- **选 GPT4All**：仅当你需要 LocalDocs 且接受它自 2025年5月27日起没有更新。
+- 一台电脑可装多个工具。默认端口不同，但每个已加载的模型都占用内存。
+- 装好模型只是第一步，第二步是写好提示词：从[什么是提示工程](/zh/prompt-engineering/what-is-prompt-engineering)开始。
+- **欧盟 / GDPR / AI Act：** 模型在本地运行时，输入在你自己的电脑上处理，而不是由云端模型服务商处理。这可能简化数据保护工作，但并不自动使用途合规。请检查更新检查、模型下载和云功能，并咨询数据保护负责人。根据修订后的欧盟《人工智能法案》，附件三高风险系统的义务自 2027年12月2日起适用。
+- **日本 / APPI：** 本地推理避免把输入发给境外模型服务商，但《个人信息保护法》的其他义务仍然适用。
+- **中国：** 这些工具可使用 Qwen 模型，例如 `ollama pull qwen3:8b`。本地处理有助于数据不出本机，但仅凭此并不满足《数据安全法》或《个人信息保护法》的要求。
+- **以为本地就什么都不发送：** 更新检查、模型搜索和下载都要联网，云功能会把输入发到服务器。
+- **忽视内存上限：** 换安装器不会改变硬件能装下多少。70B 模型装不进 16 GB。
+- **多个工具同时加载模型：** 端口不同（11434、1234、1337、4891），但会争用内存和显存。
+- **把本地 API 无保护地暴露到网络：** 保持 localhost，或先加认证和防火墙。
+- **只看知名度：** 查看最新版本日期。GPT4All 自 2025年2月25日起没有发布新版本。
+- ⚠️ 如果合规要求证明没有任何数据离开电脑，请用防火墙或抓包检查出站流量，而不是只依赖政策文本。
+- 可以。软件采用 MIT 许可证，在自己的硬件上运行模型不花钱。Ollama 另有可选的付费云服务。
+- Ollama 和 LM Studio 的区别是什么？
+- Ollama 开源，以命令行和本地 API 为核心（macOS 与 Windows 有简易应用）。LM Studio 是闭源桌面应用，带聊天、Hugging Face 搜索和本地服务器。
+- Apple Silicon 上四者都能运行，Ollama 和 LM Studio 还可用 Apple MLX。Intel Mac 上 Ollama 仅用 CPU，LM Studio 与当前版本的 Jan 不支持本地模型。
+- 可以。默认端口不同：Ollama 11434、LM Studio 1234、Jan AI 1337、GPT4All 4891。每个已加载模型占用内存，请关闭不需要的。
+- 隐私方面 Jan AI 比 LM Studio 更好吗？
+- Jan 开源且统计为自愿开启，行为可核查。LM Studio 闭源；政策称应用无遥测，但更新检查和模型搜索会发送应用信息和搜索词。使用本地模型时，两者的对话都留在设备上。
+- 支持。设备设置默认为“Auto”，可选 Metal、CPU 或 GPU，并设置 GPU 层数。
+- GPT4All 的 LocalDocs 功能是什么？
+- LocalDocs 为本机文件夹建立索引，把相关段落交给本地模型，让你就自己的文件提问。
+- 通常可以，因为四者都读 GGUF，但各自有模型目录。在 Ollama 中写一个含 `FROM /path/to/file.gguf` 的 Modelfile，再执行 `ollama create my-model`。
+- 想要完整桌面应用可从 LM Studio 开始；一条命令或简易聊天够用则选 Ollama。GPT4All 也简单，但自 2025年5月27日起无更新。
+- 要在精致界面里搜索 Hugging Face 选 LM Studio，要开源应用选 Jan AI，要命令行和 API 选 Ollama。三者都在持续发布版本。
+- llama.cpp 是运行 GGUF 的底层引擎，其余三者在其上增加模型管理和界面。
+- 是的，MIT 许可证（[github.com/ollama/ollama](https://github.com/ollama/ollama)）。其隐私政策称本地运行时不收集你的输入和回答，但可能收集有限的设备与使用元数据。
+- 能。下载好应用和本地模型后，聊天无需联网。下载、更新、网页搜索和云模型需要网络。
+- Ollama 和 LM Studio 都提供 OpenAI 兼容端点，可供 Continue 等扩展使用。见[本地 LLM 与 VS Code、Cursor](/zh/local-llms/local-llms-with-vscode-cursor)。
+- 受监管数据（GDPR、HIPAA）能用本地 LLM 吗？
+- 本地推理有帮助，但任何安装器都不能单独保证合规。仍需访问控制、日志、法律审查和流量检查。
+- 服务器场景通常用 Ollama 或 llama.cpp；桌面应用面向单个用户。开放给他人前请加认证和监控。
+- 最新版本是 2025年2月25日的 v3.10.0，仓库自 2025年5月27日起无活动。项目未归档，但应视为可能无人维护。
+- 可以。在 Jan 中添加基础 URL 为 `http://localhost:11434/v1` 的 OpenAI 兼容端点，即可与 Ollama 提供的模型对话。
+- 能，用 Linux 安装脚本或官方 Docker 镜像 `ollama/ollama`。API 没有内置登录，请勿把端口 11434 暴露到互联网。
+- Ollama, GitHub Releases: [github.com/ollama/ollama/releases](https://github.com/ollama/ollama/releases) -- 版本、发布日期与 MIT 许可证
+- Ollama Docs, FAQ: [docs.ollama.com/faq](https://docs.ollama.com/faq) -- 云功能、模型存储、如何关闭云功能
+- LM Studio, Privacy Policy: [lmstudio.ai/privacy](https://lmstudio.ai/privacy) -- 关于遥测的声明与发送的数据
+- Jan Docs, Privacy: [docs.jan.ai/desktop/privacy](https://docs.jan.ai/desktop/privacy) -- 自愿统计与本地数据
+- GPT4All, GitHub Releases: [github.com/nomic-ai/gpt4all/releases](https://github.com/nomic-ai/gpt4all/releases) -- 最新版本与仓库活动
+- llama.cpp, GitHub: [github.com/ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp) -- 引擎、安装方式与许可证
+- 命令行、桌面应用与 localhost:11434 API。MIT 许可证，面向开发者。
+- 带 Hugging Face 搜索的桌面应用，API 在 localhost:1234。闭源、免费。
+- 开源桌面应用（Apache 2.0），API 在 localhost:1337，统计自愿开启。
+- 带 LocalDocs 的桌面应用，MIT 许可证。自 2025年5月27日起无更新。
+- 幻灯片涵盖Ollama、LM Studio、Jan AI、GPT4All对比：API端口（11434、1234、1337、4891）、隐私要点和安装步骤。下载PDF作为本地LLM安装器参考卡片。
+- ⚠️ GPT4All은 2025년 5월 27일 이후 업데이트가 없어 유지 관리되지 않을 수 있습니다. 사용하기 전에 확인하십시오. Ollama, LM Studio, Jan AI, GPT4All을 사용하면 아무것도 컴파일하지 않고 로컬 LLM을 실행할 수 있습니다. 각각 설치 프로그램이 있고 모델을 대신 내려받아 줍니다. 선택 기준은 터미널과 데스크톱 앱 중 무엇을 원하는지, 로컬 API가 필요한지, 프로젝트가 계속 개발되는지입니다.
+- 2026년 Ollama·LM Studio·Jan AI·GPT4All·순수 llama.cpp 비교: 인터페이스, 모델 출처, API 포트, 프라이버시, 설치 명령, 용도별 선택 가이드.
+- Ollama vs LM Studio vs Jan AI vs GPT4All — 어떤 로컬 LLM 설치 도구를 선택해야 합니까? 비교표, 개인정보 보호 정보, 설치 명령어를 확인하십시오.
+- **Ollama, LM Studio, Jan AI, GPT4All은 수동 설정 없이 로컬 LLM을 실행합니다. Ollama는 개발자에게, LM Studio는 Hugging Face 검색이 있는 데스크톱 앱을 원하는 사용자에게 적합합니다. Jan AI는 오픈 소스 데스크톱 앱이며, GPT4All은 간단하지만 2025년 5월 27일 이후 업데이트가 없습니다.**
+- 어떤 로컬 LLM 설치 도구를 써야 합니까: Ollama, LM Studio, Jan AI, GPT4All?
+- 스크립트와 코드에는 Ollama(API 포트 11434), Hugging Face 모델 검색이 있는 데스크톱 앱에는 LM Studio(포트 1234), 오픈 소스 앱에는 Jan AI(포트 1337)를 사용하십시오. GPT4All은 여전히 작동하고 간단하지만 2025년 5월 27일 이후 업데이트되지 않았습니다.
+- Ollama: 터미널, macOS·Windows 데스크톱 앱, 포트 11434 API, MIT
+- LM Studio: 무료이지만 비공개 소스인 데스크톱 앱, 포트 1234 API
+- Jan AI: 오픈 소스(Apache 2.0), 동의한 경우에만 사용 통계, 포트 1337 API
+- GPT4All: MIT, LocalDocs 내장, 2025년 5월 27일 이후 업데이트 없음
+- 네 가지 모두 GGUF 모델 파일을 실행할 수 있습니다
+- 네 가지 로컬 LLM 설치 도구: Ollama(포트 11434), LM Studio(포트 1234), Jan AI(포트 1337), GPT4All(포트 4891)의 라이선스와 데이터 전송.
+- Ollama, LM Studio, Jan AI, GPT4All은 코드를 컴파일하지 않고 로컬 LLM을 설치합니다. 개발자는 보통 Ollama를, 데스크톱 채팅에는 LM Studio와 Jan AI를 선택하며, GPT4All은 2025년 5월 이후 업데이트가 없습니다.
+- "원클릭 설치 도구"는 AI 엔진, 모델 다운로더, 화면을 하나의 패키지로 묶은 것이어서 Python 설정이나 컴파일이 필요 없습니다. 주요 차이는 명령줄과 창 방식, 소스 공개 여부, 프로젝트의 활동 수준입니다.
+- **Ollama**: 개발자용 — 명령줄, 로컬 API, 백그라운드 실행. macOS와 Windows에는 데스크톱 앱도 있습니다.
+- **LM Studio**: 데스크톱 앱을 원하는 사용자용 — 채팅, Hugging Face 모델 검색, 포트 1234 로컬 서버.
+- **Jan AI**: 오픈 소스 데스크톱 앱 — 대화가 컴퓨터의 파일로 저장되며 사용 통계는 동의한 경우에만 전송됩니다.
+- **GPT4All**: 문서 채팅(LocalDocs)이 있는 간단한 앱이지만 2025년 5월 27일 이후 업데이트가 없습니다.
+- 네 가지 모두 GGUF 파일을 사용하므로 내려받은 모델을 다시 활용할 수 있는 경우가 많습니다.
+- **Ollama:** v0.40.22(2026년 12월 5일), MIT, 포트 11434
+- **LM Studio:** 0.4.31(2026년 12월 9일), 비공개 소스, 개인·업무용 무료, 포트 1234
+- **Jan AI:** v0.8.8(2026년 10월 28일), Apache 2.0, 포트 1337
+- **GPT4All:** v3.10.0(2025년 2월 25일), 저장소 마지막 활동 2025년 5월 27일, MIT, 포트 4891
+- **Intel Mac:** Ollama는 CPU만 사용하며, LM Studio와 현재 Jan 버전은 로컬 모델에 Apple Silicon이 필요합니다
+- **엔진:** GGUF는 llama.cpp, Ollama와 LM Studio는 Apple Silicon에서 Apple MLX도 사용합니다
+- 로컬 LLM 도구의 "원클릭"이란 무엇입니까?
+- **원클릭 설치 도구는 추론 엔진, 모델 관리자, 화면(채팅 창, 로컬 API 또는 둘 다)을 한 번의 다운로드로 묶습니다.**
+- 이런 도구가 없으면 llama.cpp 빌드를 고르고, 모델 파일을 찾아 내려받고, 메모리 설정을 정하고, 파일을 직접 관리해야 합니다.
+- 네 도구의 차이는 주로 화면, 라이선스, 기본 개인정보 설정, 출시 빈도에 있습니다.
+- PromptQuorum은 이 네 도구를 서로 비교하는 속도 벤치마크를 수행하지 않았습니다. 속도는 엔진 버전, 모델 파일, 설정, 하드웨어에 따라 다릅니다.
+- Ollama 3단계: ollama.com/download에서 내려받아 설치한 뒤 터미널에서 ollama run qwen3:8b를 실행합니다. 로컬 API는 localhost:11434입니다.
+- **Ollama는 명령줄과 `http://localhost:11434`의 OpenAI 호환 API를 원하는 개발자에게 적합합니다.** 백그라운드 서비스로 실행됩니다. macOS와 Windows에는 텍스트 파일과 PDF를 끌어다 놓을 수 있는 채팅 앱도 있습니다.
+- `ollama pull qwen3.6:27b`처럼 명령 하나로 모델을 내려받습니다. macOS에서는 `~/.ollama/models`에 저장됩니다. 클라우드 모델과 웹 검색도 제공하므로, 로컬 전용으로 쓰려면 `OLLAMA_NO_CLOUD=1`을 설정하십시오. 화면 없는 서버용 공식 Docker 이미지(`ollama/ollama`)가 있습니다.
+- macOS 14+, Windows, Linux
+- ollama.com/library; GGUF import
+- NVIDIA, AMD, Apple (Metal/MLX)
+- # Linux (macOS / Windows: https://ollama.com/download)\ncurl -fsSL https://ollama.com/install.sh | sh\n\n# 작은 모델, RAM 약 8GB 컴퓨터용\nollama run qwen3:8b\n\n# 큰 모델(약 18GB 다운로드), GPU 또는 통합 메모리 약 24GB용\nollama run qwen3.6:27b
+- LM Studio가 초보자에게 좋은 이유는 무엇입니까?
+- **LM Studio는 내장 채팅, Hugging Face를 직접 검색하는 모델 검색, 로컬 서버를 갖춘 데스크톱 앱입니다.** 터미널이 필요 없습니다.
+- GGUF 파일을 불러오며 Apple Silicon에서는 MLX 모델도 지원합니다. 비공개 소스이고 개인·업무용으로 무료입니다. Intel Mac은 지원하지 않습니다.
+- macOS 14+ (Apple Silicon), Windows, Linux
+- Jan AI의 개인정보 보호 특징은 무엇입니까?
+- **Jan AI는 오픈 소스(Apache 2.0) 데스크톱 앱으로, 대화를 데이터 폴더에 JSON 및 JSONL 파일로 저장합니다.** 사용 통계는 선택 사항이며 첫 실행 때 고르고 설정에서 바꿀 수 있습니다.
+- Jan은 모델 허브와 포트 1337의 OpenAI 호환 서버를 제공하며 다른 제공업체에도 연결합니다. 실행 중인 Ollama의 모델을 쓰려면 기본 URL `http://localhost:11434/v1`인 사용자 지정 엔드포인트를 추가하십시오. 추가한 클라우드 제공업체로 보낸 내용은 컴퓨터를 벗어납니다. Mac의 현재 버전은 로컬 모델에 Apple Silicon이 필요합니다.
+- macOS 13.6+(Apple Silicon), Windows, Linux
+- **GPT4All은 Nomic AI의 간단한 데스크톱 앱이지만 최신 버전은 2025년 2월 25일의 v3.10.0이며, 저장소는 2025년 5월 27일 이후 활동이 없습니다.** 유지 관리되지 않을 수 있고 새 모델 파일은 로드되지 않을 수 있습니다.
+- LocalDocs는 컴퓨터의 폴더를 색인하여 자신의 파일에 대해 질문할 수 있게 합니다. API 서버는 기본적으로 꺼져 있으며, 켜면 내 컴퓨터의 4891 포트에서만 수신합니다.
+- Ollama, LM Studio, Jan AI, GPT4All 비교: 용도, 화면, 모델 출처, API 포트, 데이터 전송, 라이선스.
+- llama.cpp는 이 도구들의 GGUF 지원을 담당하는 오픈 소스 엔진입니다. 직접 사용할 수도 있습니다. 미리 빌드된 바이너리, 설치 스크립트, Docker 이미지, 내장 채팅 웹 앱이 있어 컴파일은 선택 사항입니다.
+- 엔진의 최신 기능, 컨텍스트 크기·GPU 레이어·배치 크기의 세밀한 제어, 자체 소프트웨어에 추론 내장이 필요하면 직접 사용하십시오. 그 외에는 네 가지 앱이 관리하기 쉽습니다.
+- 각 도구가 보내는 것: Jan AI는 동의 시에만, Ollama는 로컬 입력을 수집하지 않고, GPT4All 데이터 공유는 기본 꺼짐, LM Studio는 업데이트 확인과 검색어를 전송합니다.
+- **Ollama를 선택하십시오**: 로컬 모델을 스크립트나 애플리케이션에 연결하려는 경우. [Ollama 설치 방법](/ko/local-llms/how-to-install-ollama)을 참고하십시오.
+- **LM Studio를 선택하십시오**: Hugging Face 검색이 있는 데스크톱 앱을 원하는 경우. [LM Studio 설치 방법](/ko/local-llms/how-to-install-lm-studio)을 참고하십시오.
+- **Jan AI를 선택하십시오**: 대화를 읽을 수 있는 파일로 저장하는 오픈 소스 앱을 원하는 경우.
+- **GPT4All**은 LocalDocs가 필요하고 2025년 5월 27일 이후 업데이트가 없다는 점을 받아들일 때만 선택하십시오.
+- 한 컴퓨터에 여러 도구를 설치할 수 있습니다. 기본 포트는 다르지만 로드한 모델마다 메모리를 사용합니다.
+- 모델 설치는 첫 단계입니다. 다음은 좋은 프롬프트 작성입니다. [프롬프트 엔지니어링이란](/ko/prompt-engineering/what-is-prompt-engineering)부터 시작하십시오.
+- 로컬 LLM 설치 도구: 개인정보 보호와 규정 준수
+- **EU / GDPR / AI Act:** 모델을 로컬에서 실행하면 입력이 클라우드 모델 제공업체가 아닌 내 컴퓨터에서 처리됩니다. 데이터 보호 업무가 간단해질 수 있지만 그것만으로 적법해지지는 않습니다. 업데이트 확인, 모델 다운로드, 클라우드 기능을 점검하고 개인정보 보호 책임자와 상의하십시오. 개정된 EU AI Act에 따라 부속서 III 고위험 시스템 의무는 2027년 12월 2일부터 적용됩니다.
+- **일본 / APPI:** 로컬 추론은 해외 모델 제공업체로 입력을 보내지 않게 해 줍니다. 일본 개인정보보호법의 다른 의무는 그대로 적용됩니다.
+- **중국:** `ollama pull qwen3:8b`처럼 Qwen 모델을 사용할 수 있습니다. 로컬 처리는 데이터를 내부에 두는 데 도움이 되지만 그것만으로 데이터보안법이나 PIPL을 충족하지는 않습니다.
+- **로컬이면 아무것도 전송되지 않는다고 가정:** 업데이트 확인, 모델 검색, 다운로드는 네트워크를 사용하며 클라우드 기능은 입력을 서버로 보냅니다.
+- **메모리 한계 무시:** 설치 도구를 바꿔도 하드웨어에 올릴 수 있는 크기는 같습니다. 70B 모델은 16GB에 들어가지 않습니다.
+- **여러 도구에서 모델을 동시에 로드:** 포트는 다르지만(11434, 1234, 1337, 4891) RAM과 VRAM을 두고 경쟁합니다.
+- **보호 없이 로컬 API를 네트워크에 노출:** localhost로 두거나 먼저 인증과 방화벽을 추가하십시오.
+- **인지도만 보고 선택:** 마지막 버전 날짜를 확인하십시오. GPT4All은 2025년 2월 25일 이후 새 버전이 없습니다.
+- ⚠️ 아무것도 외부로 나가지 않는다는 증명이 필요하면 정책 문구에 의존하지 말고 방화벽이나 패킷 캡처로 발신 트래픽을 확인하십시오.
+- 예. MIT 라이선스 소프트웨어이며 자신의 하드웨어에서 모델을 실행하는 데 비용이 들지 않습니다. 선택 사항인 유료 클라우드 이용도 별도로 제공합니다.
+- Ollama는 오픈 소스이며 명령줄과 로컬 API가 중심이고 macOS·Windows에 간단한 앱이 있습니다. LM Studio는 채팅, Hugging Face 검색, 로컬 서버를 갖춘 비공개 소스 앱입니다.
+- Apple Silicon에서는 네 가지 모두 실행되며 Ollama와 LM Studio는 Apple MLX도 사용합니다. Intel Mac에서 Ollama는 CPU만 사용하고, LM Studio와 현재 Jan은 로컬 모델을 지원하지 않습니다.
+- 예. 기본 포트는 Ollama 11434, LM Studio 1234, Jan AI 1337, GPT4All 4891로 다릅니다. 로드한 모델마다 메모리를 쓰므로 필요 없는 것은 종료하십시오.
+- 개인정보 보호에서 Jan AI가 LM Studio보다 낫습니까?
+- Jan은 오픈 소스이고 사용 통계가 선택 사항이라 동작을 확인할 수 있습니다. LM Studio는 비공개 소스이며, 정책상 텔레메트리는 없지만 업데이트 확인과 모델 검색 때 앱 정보와 검색어를 보냅니다. 로컬 모델이면 두 앱 모두 대화가 기기에 남습니다.
+- 예. 장치 설정의 기본값은 "Auto"이며 Metal, CPU, GPU를 고르고 GPU 레이어 수를 지정할 수 있습니다.
+- 컴퓨터의 폴더를 색인하고 관련 구절을 로컬 모델에 전달하여 자신의 파일에 대해 질문할 수 있는 기능입니다.
+- 네 가지 설치 도구에서 같은 모델 파일을 쓸 수 있습니까?
+- 네 가지 모두 GGUF를 읽으므로 대개 가능하지만 모델 폴더는 각각 다릅니다. Ollama에서는 `FROM /path/to/file.gguf`가 있는 Modelfile을 만들고 `ollama create my-model`을 실행합니다.
+- 초보자에게는 Ollama, LM Studio, GPT4All 중 무엇이 좋습니까?
+- 완전한 데스크톱 앱을 원하면 LM Studio, 명령 하나나 간단한 채팅 앱이면 충분하면 Ollama가 좋습니다. GPT4All도 쉽지만 2025년 5월 27일 이후 업데이트가 없습니다.
+- LM Studio vs Jan AI vs Ollama — 2026년에 무엇을 골라야 합니까?
+- 세련된 화면에서 Hugging Face를 검색하려면 LM Studio, 오픈 소스 앱은 Jan AI, 명령줄과 API는 Ollama입니다. 세 가지 모두 활발히 출시되고 있습니다.
+- Ollama, LM Studio, GPT4All, llama.cpp는 어떻게 다릅니까?
+- llama.cpp는 GGUF를 실행하는 기반 엔진이며, 나머지 세 가지는 모델 관리와 화면을 더한 것입니다.
+- Ollama는 오픈 소스이며 라이선스는 무엇입니까?
+- 예, MIT 라이선스입니다([github.com/ollama/ollama](https://github.com/ollama/ollama)). 개인정보 처리방침은 로컬 실행 시 입력과 응답을 수집하지 않는다고 하며, 제한된 기기·사용 메타데이터는 수집할 수 있다고 밝힙니다.
+- 예. 앱과 로컬 모델을 내려받으면 인터넷 없이 채팅할 수 있습니다. 다운로드, 업데이트, 웹 검색, 클라우드 모델에는 연결이 필요합니다.
+- VS Code나 Cursor에는 어떤 도구가 좋습니까?
+- Ollama와 LM Studio는 Continue 같은 확장 기능이 쓸 수 있는 OpenAI 호환 엔드포인트를 제공합니다. [VS Code·Cursor에서 로컬 LLM](/ko/local-llms/local-llms-with-vscode-cursor)을 참고하십시오.
+- 규제 대상 데이터(GDPR, HIPAA)에 로컬 LLM을 쓸 수 있습니까?
+- 로컬 추론이 도움이 될 수 있지만 설치 도구만으로 규정을 준수할 수는 없습니다. 접근 통제, 로그, 법률 검토, 트래픽 점검이 여전히 필요합니다.
+- 서버에는 보통 Ollama나 llama.cpp를 쓰며, 데스크톱 앱은 단일 사용자용입니다. 다른 사람에게 열기 전에 인증과 모니터링을 추가하십시오.
+- 최신 버전은 2025년 2월 25일의 v3.10.0이며 저장소는 2025년 5월 27일 이후 활동이 없습니다. 보관 처리되지는 않았지만 유지 관리되지 않을 수 있다고 보십시오.
+- Jan AI와 Ollama를 함께 쓸 수 있습니까?
+- 예. Jan에서 기본 URL `http://localhost:11434/v1`인 OpenAI 호환 엔드포인트를 추가하면 Ollama가 제공하는 모델과 대화할 수 있습니다.
+- 화면 없는 서버에서 Ollama를 실행할 수 있습니까?
+- 예. Linux 설치 스크립트나 공식 Docker 이미지 `ollama/ollama`를 사용하십시오. API에는 로그인 기능이 없으므로 11434 포트를 인터넷에 노출하지 마십시오.
+- Ollama, GitHub Releases: [github.com/ollama/ollama/releases](https://github.com/ollama/ollama/releases) -- 버전, 출시일, MIT 라이선스
+- Ollama Docs, FAQ: [docs.ollama.com/faq](https://docs.ollama.com/faq) -- 클라우드 기능, 모델 저장 위치, 클라우드 끄기
+- LM Studio, Privacy Policy: [lmstudio.ai/privacy](https://lmstudio.ai/privacy) -- 텔레메트리 관련 설명과 전송 데이터
+- Jan Docs, Privacy: [docs.jan.ai/desktop/privacy](https://docs.jan.ai/desktop/privacy) -- 선택적 사용 통계와 로컬 데이터
+- GPT4All, GitHub Releases: [github.com/nomic-ai/gpt4all/releases](https://github.com/nomic-ai/gpt4all/releases) -- 최신 버전과 저장소 활동
+- llama.cpp, GitHub: [github.com/ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp) -- 엔진, 설치 방법, 라이선스
+- 명령줄, 데스크톱 앱, localhost:11434 API. MIT 라이선스, 개발자용.
+- Hugging Face 검색이 있는 데스크톱 앱, localhost:1234 API. 비공개 소스, 무료.
+- 오픈 소스 데스크톱 앱(Apache 2.0), localhost:1337 API, 통계는 선택 사항.
+- LocalDocs가 있는 데스크톱 앱, MIT 라이선스. 2025년 5월 27일 이후 업데이트 없음.
+
+## 2026-12-13 (vs origin/main)
+- ⚠️ GPT4All has had no update since May 27, 2025, so it may be unmaintained — check before relying on it. Ollama, LM Studio, Jan AI and GPT4All let you run local LLMs without compiling anything: each has an installer and downloads models for you. The right choice depends on whether you want a termina
+- Side-by-side comparison of Ollama, LM Studio, Jan AI, GPT4All, and raw llama.cpp for 2026: interface, model sources, API ports, privacy, and which to pick.
+- Ollama vs LM Studio vs Jan AI vs GPT4All — which local LLM installer? Comparison table, privacy facts, and install commands.
+- **Ollama, LM Studio, Jan AI and GPT4All run local LLMs without manual setup. Ollama suits developers, LM Studio suits people who want a desktop app with Hugging Face search, Jan AI is an open-source desktop app, and GPT4All is simple but has had no update since May 27, 2025.**
+- Which local LLM installer should you use: Ollama, LM Studio, Jan AI, or GPT4All?
+- Use Ollama for scripts and code (API on port 11434), LM Studio for a desktop app with Hugging Face model search (port 1234), and Jan AI for an open-source desktop app (port 1337). GPT4All still works and is simple, but it has had no update since May 27, 2025.
+- Ollama: terminal, desktop app on macOS and Windows, API on port 11434, MIT
+- LM Studio: desktop app, free but closed source, API on port 1234
+- Jan AI: open source (Apache 2.0), analytics only if you opt in, API on port 1337
+- GPT4All: MIT, built-in LocalDocs, no update since May 27, 2025
+- All four can run GGUF model files
+- Four local LLM installers at a glance: Ollama (port 11434), LM Studio (port 1234), Jan AI (port 1337) and GPT4All (port 4891), with licence and data-sharing defaults.
+- Ollama, LM Studio, Jan AI and GPT4All install a local LLM without compiling code: Ollama is the usual pick for developers, LM Studio and Jan AI for desktop chat, and GPT4All has had no update since May 2025.
+- A "one-click installer" puts the AI engine, the model downloader and the interface into one package, so you do not configure Python or compile code. The main differences are command line or window, open or closed source, and how actively the project is maintained.
+- **Ollama**: for developers — command line, local API, runs in the background; desktop app on macOS and Windows.
+- **LM Studio**: for people who want a desktop app — chat, Hugging Face model search, local server on port 1234.
+- **Jan AI**: open-source desktop app — chats stored as files on your computer, analytics only if you opt in.
+- **GPT4All**: simple desktop app with LocalDocs document chat — but no update since May 27, 2025.
+- All four can use GGUF model files, so you can often reuse a downloaded model instead of fetching it again.
+- **Ollama:** v0.40.22 (December 5, 2026), MIT, port 11434
+- **LM Studio:** 0.4.31 (December 9, 2026), closed source, free for personal and business use, port 1234
+- **Jan AI:** v0.8.8 (October 28, 2026), Apache 2.0, port 1337
+- **GPT4All:** v3.10.0 (February 25, 2025), last repository activity May 27, 2025, MIT, port 4891
+- **Intel Macs:** Ollama runs on CPU only; LM Studio and current Jan versions require Apple Silicon for local models
+- **Engines:** llama.cpp for GGUF files; Ollama and LM Studio also use Apple MLX on Apple Silicon
+- **A one-click local LLM installer bundles the inference engine, a model manager and an interface (chat window, local API, or both) into a single download.**
+- Without such a tool you would pick a llama.cpp build, find and download model files, choose memory settings and manage the files yourself.
+- The four tools here differ mainly in interface, licence, privacy defaults and release activity.
+- PromptQuorum has not run a speed benchmark of these four tools against each other. Speed depends on the engine version, the model file, the settings and your hardware.
+- Ollama in three steps: download it from ollama.com/download, install it, then run ollama run qwen3:8b in a terminal. The local API is at localhost:11434.
+- **Ollama fits developers who want a command line and an OpenAI-compatible API at `http://localhost:11434`.** It runs as a background service. On macOS and Windows it also has a desktop app for chat, including dropping in text files and PDFs.
+- You pull a model with one command, for example `ollama pull qwen3.6:27b`. On macOS models are stored in `~/.ollama/models`. Ollama also offers cloud models and web search; for a local-only setup set `OLLAMA_NO_CLOUD=1`. An official Docker image (`ollama/ollama`) is available for servers without a sc
+- macOS 14+, Windows, Linux
+- Terminal, desktop app, REST API
+- ollama.com/library; GGUF import
+- NVIDIA, AMD, Apple (Metal/MLX)
+- # Linux (macOS / Windows: https://ollama.com/download)\ncurl -fsSL https://ollama.com/install.sh | sh\n\n# Smaller model, for machines with about 8 GB RAM\nollama run qwen3:8b\n\n# Larger model (about 18 GB download), for about 24 GB of GPU or unified memory\nollama run qwen3.6:27b
+- Why Is LM Studio Good for Beginners?
+- **LM Studio is a desktop app with built-in chat, a model search that reads Hugging Face directly, and a local server.** No terminal is needed.
+- It can load GGUF files, and MLX models on Apple Silicon. LM Studio is closed source and free for personal and business use. Intel Macs are not supported.
+- macOS 14+ (Apple Silicon), Windows, Linux
+- Desktop app, local server
+- What Does Jan AI Offer for Privacy?
+- **Jan AI is an open-source desktop app (Apache 2.0) that keeps chats as JSON and JSONL files in its data folder.** Analytics are opt-in: you choose on first launch and can change it in Settings.
+- Jan has a model hub, an OpenAI-compatible server on port 1337, and can connect to other providers. To use models from a running Ollama, add a custom endpoint with the base URL `http://localhost:11434/v1`. Prompts sent to a cloud provider you add leave your computer. Current versions need Apple Silic
+- macOS 13.6+ (Apple Silicon), Windows, Linux
+- Is GPT4All Still a Good Choice?
+- **GPT4All is a simple desktop app from Nomic AI, but its latest release is v3.10.0 from February 25, 2025, and the repository has had no activity since May 27, 2025.** It may be unmaintained, and newer model files may not load.
+- It includes LocalDocs, which indexes a folder on your computer so you can ask questions about your files. Its API server is off by default; when enabled it listens on port 4891 on your own machine only.
+- Built-in list, GGUF files
+- localhost:4891 (off by default)
+- Comparison of Ollama, LM Studio, Jan AI and GPT4All: use case, interface, model source, API port, data sharing and licence.
+- Desktop use, model search
+- llama.cpp is the open-source engine behind GGUF support in these tools. You can also use it directly: it offers prebuilt binaries, install scripts, Docker images and a built-in chat web app, so compiling is optional.
+- Use it directly if you want the newest engine features, fine control over context size, GPU layers and batch size, or to embed inference in your own software. Otherwise one of the four apps is easier to manage.
+- What each tool sends: Jan AI analytics are opt-in, Ollama says it does not collect local prompts, GPT4All data sharing is off by default, LM Studio sends update checks and model searches.
+- **Choose Ollama** if you want to script or connect local models to applications. See [How to Install Ollama](/local-llms/how-to-install-ollama).
+- **Choose LM Studio** if you want a desktop app with Hugging Face model search. See [How to Install LM Studio](/local-llms/how-to-install-lm-studio).
+- **Choose Jan AI** if you want an open-source desktop app with chats stored in readable files.
+- **Choose GPT4All** only if you want its LocalDocs feature and accept that it has had no update since May 27, 2025.
+- You can install several tools on one computer. They use different default ports, but each loaded model takes its own memory.
+- Installing a model is step one. Writing good prompts is step two: start with [what is prompt engineering](https://www.promptquorum.com/prompt-engineering/what-is-prompt-engineering).
+- Local LLM Installers: Privacy and Compliance Context
+- **EU / GDPR / AI Act:** When a model runs locally, prompts are processed on your own machine and not by a cloud model provider. That can simplify data-protection work, but it does not by itself make a use compliant. Check update checks, model downloads and any cloud features, and ask your data prote
+- **Japan / APPI:** Local inference avoids sending prompts to a model provider abroad. Other obligations under the Act on the Protection of Personal Information still apply.
+- **China:** Qwen models are available for these tools, for example `ollama pull qwen3:8b`. Local processing helps keep data in place but does not by itself satisfy the Data Security Law or PIPL.
+- **Assuming local means nothing is ever sent:** update checks, model search and downloads use the network, and cloud features send prompts to a server.
+- **Ignoring memory limits:** a one-click installer does not change what your hardware can hold. A 70B model will not fit in 16 GB.
+- **Running several tools with models loaded at once:** ports differ (11434, 1234, 1337, 4891), but the models compete for RAM and VRAM.
+- **Exposing a local API to the network without protection:** keep servers on localhost, or add authentication and a firewall first.
+- **Choosing by popularity alone:** check the date of the last release. GPT4All has had none since February 25, 2025.
+- ⚠️ If compliance requires proof that nothing leaves your computer, check outbound traffic with a firewall or packet capture instead of relying on a policy text.
+- Yes. The software is MIT-licensed and running models on your own hardware costs nothing. Ollama also offers optional paid cloud use, which is separate.
+- Ollama is open source and built around a command line and local API, with a simple desktop app on macOS and Windows. LM Studio is a closed-source desktop app with chat, Hugging Face model search and a local server.
+- On Apple Silicon all four run; Ollama and LM Studio can also use Apple MLX. On Intel Macs, Ollama runs on CPU only, while LM Studio and current Jan versions do not support local models.
+- Yes. Default ports differ: Ollama 11434, LM Studio 1234, Jan AI 1337, GPT4All 4891. Each loaded model uses its own memory, so close the ones you do not need.
+- Jan is open source and its analytics are opt-in, so its behaviour can be inspected. LM Studio is closed source; its policy says the app has no telemetry, but update checks and model search send app information and search queries. With local models, chats stay on your device in both.
+- Yes. The device setting defaults to Auto, and you can choose Metal, CPU or GPU and set the number of GPU layers.
+- LocalDocs indexes a folder on your computer and passes relevant passages to the local model, so you can ask questions about your own files.
+- Often yes, because all four can read GGUF files, though each has its own model folder. In Ollama, write a Modelfile with `FROM /path/to/file.gguf` and run `ollama create my-model`.
+- LM Studio is a good start if you want a full desktop app, and Ollama if you are happy with one command or its simple chat app. GPT4All is easy too, but has had no update since May 27, 2025.
+- LM Studio for Hugging Face model search in a polished window, Jan AI for an open-source desktop app, Ollama for a command line and API. All three are actively released.
+- llama.cpp is the underlying engine for GGUF files. The other three add model management and an interface on top of it.
+- Yes, Ollama is MIT-licensed ([github.com/ollama/ollama](https://github.com/ollama/ollama)). Its privacy policy says it does not collect your prompts or responses when you run models locally, though it may collect limited device and usage metadata.
+- Do these tools work offline after setup?
+- Yes. Once the app and a local model are downloaded, chat works without internet. Downloads, updates, web search and cloud models need a connection.
+- Which tool works best with VS Code or Cursor?
+- Ollama and LM Studio both expose OpenAI-compatible endpoints that editor extensions such as Continue can use. See [local LLMs with VS Code and Cursor](/local-llms/local-llms-with-vscode-cursor).
+- Can I use local LLMs for regulated data such as GDPR or HIPAA cases?
+- Local inference can help, but no installer makes you compliant on its own. You still need access control, logging, legal review and a check of network traffic.
+- Can these tools be used in production?
+- Ollama or llama.cpp are the usual choices for a server; the desktop apps are aimed at single users. Add authentication and monitoring before others can reach it.
+- Is GPT4All still maintained?
+- Its latest release is v3.10.0 from February 25, 2025, and the repository shows no activity since May 27, 2025. The project has not archived it, but treat it as possibly unmaintained.
+- Can Jan AI and Ollama be used together?
+- Yes. In Jan, add a custom OpenAI-compatible endpoint with the base URL `http://localhost:11434/v1`. Jan then chats with the models your Ollama serves.
+- Can I run Ollama on a server without a screen?
+- Yes. Use the Linux install script or the official `ollama/ollama` Docker image. The API has no built-in login, so do not expose port 11434 to the internet.
+- Ollama, GitHub Releases: [github.com/ollama/ollama/releases](https://github.com/ollama/ollama/releases) -- versions, release dates and MIT licence
+- Ollama Docs, FAQ: [docs.ollama.com/faq](https://docs.ollama.com/faq) -- cloud features, model storage, how to disable cloud
+- LM Studio, Privacy Policy: [lmstudio.ai/privacy](https://lmstudio.ai/privacy) -- telemetry statement and data sent
+- Jan Docs, Privacy: [docs.jan.ai/desktop/privacy](https://docs.jan.ai/desktop/privacy) -- opt-in analytics and local data
+- GPT4All, GitHub Releases: [github.com/nomic-ai/gpt4all/releases](https://github.com/nomic-ai/gpt4all/releases) -- latest release and repository activity
+- llama.cpp, GitHub: [github.com/ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp) -- engine, installation options, licence
+- Command line, desktop app and API on localhost:11434. MIT licence. For developers.
+- Desktop app with Hugging Face search and API on localhost:1234. Closed source, free.
+- Open-source desktop app (Apache 2.0), API on localhost:1337, opt-in analytics.
+- Desktop app with LocalDocs, MIT licence. No update since May 27, 2025.
+- The slide deck below covers: Ollama vs LM Studio vs Jan AI vs GPT4All comparison, API ports (11434, 1234, 1337, 4891), privacy facts, and install steps. Download the PDF as a local LLM installer reference card.
+- ⚠️ GPT4All no recibe actualizaciones desde el 27 de mayo de 2025, por lo que puede estar sin mantenimiento: compruébalo antes de depender de él. Ollama, LM Studio, Jan AI y GPT4All te permiten ejecutar LLM locales sin compilar nada: cada uno tiene instalador y descarga los modelos por ti. La elecció
+- Comparativa 2026 de Ollama, LM Studio, Jan AI y GPT4All: interfaz, origen de los modelos, puertos API, privacidad, comandos de instalación y cuál elegir.
+- Ollama vs LM Studio vs Jan AI vs GPT4All — ¿cuál instalador de LLM local? Tabla comparativa, datos de privacidad y comandos de instalación.
+- **Ollama, LM Studio, Jan AI y GPT4All ejecutan LLM locales sin configuración manual. Ollama encaja con desarrolladores, LM Studio con quien quiere una app de escritorio con búsqueda en Hugging Face, Jan AI es una app de código abierto y GPT4All es sencillo, pero no se actualiza desde el 27 de mayo d
+- ¿Qué instalador de LLM local conviene usar: Ollama, LM Studio, Jan AI o GPT4All?
+- Usa Ollama para scripts y código (API en el puerto 11434), LM Studio para una app de escritorio con búsqueda de modelos en Hugging Face (puerto 1234) y Jan AI para una app de código abierto (puerto 1337). GPT4All sigue funcionando y es sencillo, pero no se actualiza desde el 27 de mayo de 2025.
+- Ollama: terminal, app de escritorio en macOS y Windows, API en el puerto 11434, MIT
+- LM Studio: app de escritorio gratuita pero de código cerrado, API en el puerto 1234
+- Jan AI: código abierto (Apache 2.0), analítica solo si aceptas, API en el puerto 1337
+- GPT4All: MIT, LocalDocs integrado, sin actualizaciones desde el 27 de mayo de 2025
+- Los cuatro pueden ejecutar archivos de modelo GGUF
+- Cuatro instaladores de LLM local: Ollama (puerto 11434), LM Studio (puerto 1234), Jan AI (puerto 1337) y GPT4All (puerto 4891), con licencia y envío de datos.
+- Ollama, LM Studio, Jan AI y GPT4All instalan un LLM local sin compilar código: Ollama es la elección habitual de los desarrolladores, LM Studio y Jan AI para chatear en el escritorio, y GPT4All no se actualiza desde mayo de 2025.
+- Un «instalador de un clic» reúne el motor de IA, el descargador de modelos y la interfaz en un paquete, así que no configuras Python ni compilas. Las principales diferencias: línea de comandos o ventana, código abierto o cerrado y lo activo que está el proyecto.
+- **Ollama**: para desarrolladores: línea de comandos, API local, se ejecuta en segundo plano; app de escritorio en macOS y Windows.
+- **LM Studio**: para quien quiere una app de escritorio: chat, búsqueda de modelos en Hugging Face y servidor local en el puerto 1234.
+- **Jan AI**: app de escritorio de código abierto: los chats son archivos en tu equipo y la analítica solo se activa si aceptas.
+- **GPT4All**: app sencilla con chat sobre documentos (LocalDocs), pero sin actualizaciones desde el 27 de mayo de 2025.
+- Los cuatro pueden usar archivos GGUF, así que a menudo puedes reutilizar un modelo ya descargado.
+- **Ollama:** v0.40.22 (5 de diciembre de 2026), MIT, puerto 11434
+- **LM Studio:** 0.4.31 (9 de diciembre de 2026), código cerrado, gratis para uso personal y profesional, puerto 1234
+- **Jan AI:** v0.8.8 (28 de octubre de 2026), Apache 2.0, puerto 1337
+- **GPT4All:** v3.10.0 (25 de febrero de 2025), última actividad en el repositorio el 27 de mayo de 2025, MIT, puerto 4891
+- **Mac con Intel:** Ollama funciona solo con CPU; LM Studio y las versiones actuales de Jan requieren Apple Silicon para modelos locales
+- **Motores:** llama.cpp para GGUF; Ollama y LM Studio también usan Apple MLX en Apple Silicon
+- ¿Qué hace que un instalador de LLM local sea de «un clic»?
+- **Un instalador de un clic reúne en una sola descarga el motor de inferencia, un gestor de modelos y una interfaz (chat, API local o ambas).**
+- Sin una herramienta así tendrías que elegir una compilación de llama.cpp, buscar y descargar modelos, ajustar la memoria y gestionar los archivos tú mismo.
+- Las cuatro herramientas se diferencian sobre todo en interfaz, licencia, privacidad predeterminada y ritmo de publicaciones.
+- PromptQuorum no ha hecho una prueba de velocidad comparando estas cuatro herramientas. La velocidad depende de la versión del motor, el archivo del modelo, los ajustes y tu hardware.
+- Ollama en tres pasos: descárgalo de ollama.com/download, instálalo y ejecuta ollama run qwen3:8b en la terminal. La API local está en localhost:11434.
+- **Ollama encaja con desarrolladores que quieren línea de comandos y una API compatible con OpenAI en `http://localhost:11434`.** Se ejecuta como servicio en segundo plano. En macOS y Windows también tiene una app de chat en la que puedes soltar archivos de texto y PDF.
+- Descargas un modelo con un comando, por ejemplo `ollama pull qwen3.6:27b`. En macOS los modelos se guardan en `~/.ollama/models`. Ollama también ofrece modelos en la nube y búsqueda web; para un uso solo local define `OLLAMA_NO_CLOUD=1`. Para servidores sin pantalla hay una imagen oficial de Docker 
+- macOS 14+, Windows, Linux
+- ollama.com/library; GGUF import
+- NVIDIA, AMD, Apple (Metal/MLX)
+- # Linux (macOS / Windows: https://ollama.com/download)\ncurl -fsSL https://ollama.com/install.sh | sh\n\n# Modelo más pequeño, para equipos con unos 8 GB de RAM\nollama run qwen3:8b\n\n# Modelo más grande (unos 18 GB de descarga), para unos 24 GB de memoria de GPU o unificada\nollama run qwen3.6:27b
+- ¿Por qué LM Studio es bueno para principiantes?
+- **LM Studio es una app de escritorio con chat integrado, búsqueda de modelos directamente en Hugging Face y servidor local.** No hace falta terminal.
+- Carga archivos GGUF y, en Apple Silicon, modelos MLX. LM Studio es de código cerrado y gratuito para uso personal y profesional. No admite Mac con Intel.
+- macOS 14+ (Apple Silicon), Windows, Linux
+- App de escritorio, servidor local
+- ¿Qué ofrece Jan AI en privacidad?
+- **Jan AI es una app de escritorio de código abierto (Apache 2.0) que guarda los chats como archivos JSON y JSONL en su carpeta de datos.** La analítica es voluntaria: eliges en el primer arranque y puedes cambiarlo en Ajustes.
+- Jan tiene un catálogo de modelos, un servidor compatible con OpenAI en el puerto 1337 y puede conectarse a otros proveedores. Para usar los modelos de un Ollama en marcha, añade un endpoint propio con la URL base `http://localhost:11434/v1`. Lo que envíes a un proveedor en la nube que añadas sale de
+- macOS 13.6+ (Apple Silicon), Windows, Linux
+- App de escritorio, servidor API
+- ¿Sigue siendo GPT4All una buena opción?
+- **GPT4All es una app sencilla de Nomic AI, pero su última versión es la v3.10.0 del 25 de febrero de 2025 y el repositorio no tiene actividad desde el 27 de mayo de 2025.** Puede estar sin mantenimiento y quizá no cargue modelos más nuevos.
+- Incluye LocalDocs, que indexa una carpeta de tu equipo para que preguntes sobre tus archivos. Su servidor API está desactivado por defecto; si lo activas, escucha solo en tu equipo, en el puerto 4891.
+- Lista propia, archivos GGUF
+- localhost:4891 (desactivado)
+- Comparativa de Ollama, LM Studio, Jan AI y GPT4All: uso, interfaz, origen de modelos, puerto API, envío de datos y licencia.
+- Escritorio, buscar modelos
+- Chat sencillo con documentos
+- Sin telemetría según política
+- llama.cpp es el motor de código abierto detrás del soporte GGUF de estas herramientas. También puedes usarlo directamente: ofrece binarios ya compilados, scripts de instalación, imágenes Docker y una app web de chat integrada, así que compilar es opcional.
+- Úsalo directamente si quieres las novedades del motor, controlar al detalle el contexto, las capas de GPU y el tamaño de lote, o integrar la inferencia en tu software. Si no, una de las cuatro apps es más fácil de gestionar.
+- Qué envía cada herramienta: Jan AI solo con permiso, Ollama afirma no recoger consultas locales, GPT4All no comparte datos por defecto, LM Studio envía actualizaciones y búsquedas.
+- ¿Qué instalador de un clic elegir?
+- **Elige Ollama** si quieres automatizar o conectar modelos locales a aplicaciones. Consulta [Cómo instalar Ollama](/es/local-llms/how-to-install-ollama).
+- **Elige LM Studio** si quieres una app de escritorio con búsqueda en Hugging Face. Consulta [Cómo instalar LM Studio](/es/local-llms/how-to-install-lm-studio).
+- **Elige Jan AI** si quieres una app de código abierto con chats en archivos legibles.
+- **Elige GPT4All** solo si quieres LocalDocs y aceptas que no se actualiza desde el 27 de mayo de 2025.
+- Puedes instalar varias herramientas en un equipo. Usan puertos distintos, pero cada modelo cargado ocupa su propia memoria.
+- Instalar un modelo es el primer paso. El segundo es escribir buenos prompts: empieza con [qué es el prompt engineering](/es/prompt-engineering/what-is-prompt-engineering).
+- Instaladores de LLM local: privacidad y cumplimiento
+- **UE / RGPD / Reglamento de IA:** Cuando el modelo se ejecuta en local, las consultas se procesan en tu equipo y no en un proveedor de modelos en la nube. Eso puede simplificar la protección de datos, pero por sí solo no hace que un uso cumpla la ley. Revisa las comprobaciones de actualizaciones, la
+- **Japón / APPI:** La inferencia local evita enviar consultas a un proveedor de modelos en el extranjero. El resto de obligaciones de la ley japonesa de protección de datos siguen vigentes.
+- **China:** Hay modelos Qwen para estas herramientas, por ejemplo `ollama pull qwen3:8b`. El procesamiento local ayuda a no sacar los datos, pero por sí solo no cumple la Ley de Seguridad de Datos ni la PIPL.
+- **Creer que «local» significa que nunca se envía nada:** las actualizaciones, la búsqueda y las descargas usan la red, y las funciones en la nube envían consultas a un servidor.
+- **Ignorar los límites de memoria:** un instalador no cambia lo que cabe en tu hardware. Un modelo 70B no entra en 16 GB.
+- **Tener varias herramientas con modelos cargados a la vez:** los puertos difieren (11434, 1234, 1337, 4891), pero los modelos compiten por RAM y VRAM.
+- **Exponer una API local a la red sin protección:** deja el servidor en localhost o añade antes autenticación y cortafuegos.
+- **Elegir solo por popularidad:** mira la fecha de la última versión. GPT4All no publica ninguna desde el 25 de febrero de 2025.
+- ⚠️ Si el cumplimiento exige demostrar que nada sale de tu equipo, revisa el tráfico saliente con un cortafuegos o una captura de paquetes en lugar de fiarte del texto de una política.
+- Sí. El software tiene licencia MIT y ejecutar modelos en tu propio hardware no cuesta nada. Ollama ofrece además un uso en la nube de pago opcional.
+- Ollama es de código abierto y gira en torno a la línea de comandos y la API local, con una app sencilla en macOS y Windows. LM Studio es una app de código cerrado con chat, búsqueda en Hugging Face y servidor local.
+- En Apple Silicon funcionan los cuatro; Ollama y LM Studio pueden usar además Apple MLX. En Mac con Intel, Ollama usa solo CPU, y LM Studio y las versiones actuales de Jan no admiten modelos locales.
+- ¿Puedo ejecutar varios instaladores a la vez?
+- Sí. Los puertos por defecto difieren: Ollama 11434, LM Studio 1234, Jan AI 1337, GPT4All 4891. Cada modelo cargado usa su memoria, así que cierra los que no necesites.
+- ¿Jan AI es mejor que LM Studio en privacidad?
+- Jan es de código abierto y su analítica es voluntaria, así que se puede inspeccionar. LM Studio es de código cerrado; su política dice que la app no tiene telemetría, pero las actualizaciones y la búsqueda envían datos de la app y las consultas. Con modelos locales, los chats no salen de tu equipo e
+- ¿GPT4All admite aceleración por GPU?
+- Sí. El ajuste de dispositivo está en «Auto» por defecto y puedes elegir Metal, CPU o GPU y el número de capas en GPU.
+- LocalDocs indexa una carpeta de tu equipo y pasa los fragmentos relevantes al modelo local, para preguntar sobre tus propios archivos.
+- ¿Puedo usar los mismos archivos de modelo en los cuatro?
+- A menudo sí, porque los cuatro leen GGUF, aunque cada uno tiene su carpeta. En Ollama, crea un Modelfile con `FROM /ruta/al/archivo.gguf` y ejecuta `ollama create mi-modelo`.
+- LM Studio es un buen comienzo si quieres una app completa, y Ollama si te basta un comando o su chat sencillo. GPT4All también es fácil, pero no se actualiza desde el 27 de mayo de 2025.
+- LM Studio para buscar modelos en Hugging Face desde una interfaz pulida, Jan AI para una app de código abierto y Ollama para línea de comandos y API. Los tres publican versiones activamente.
+- Ollama vs LM Studio vs GPT4All vs llama.cpp: ¿en qué se diferencian?
+- llama.cpp es el motor subyacente para archivos GGUF. Los otros tres añaden gestión de modelos e interfaz.
+- ¿Es Ollama de código abierto y qué licencia usa?
+- Sí, Ollama tiene licencia MIT ([github.com/ollama/ollama](https://github.com/ollama/ollama)). Su política de privacidad dice que no recopila tus consultas ni respuestas en uso local, aunque puede recoger metadatos limitados del dispositivo y de uso.
+- ¿Funcionan sin conexión tras la configuración?
+- Sí. Con la app y un modelo local descargados, el chat funciona sin internet. Las descargas, actualizaciones, búsqueda web y modelos en la nube necesitan conexión.
+- ¿Qué herramienta va mejor con VS Code o Cursor?
+- Ollama y LM Studio exponen endpoints compatibles con OpenAI que extensiones como Continue pueden usar. Consulta [LLM locales con VS Code y Cursor](/es/local-llms/local-llms-with-vscode-cursor).
+- ¿Puedo usar LLM locales con datos regulados (RGPD, HIPAA)?
+- La inferencia local puede ayudar, pero ningún instalador te hace cumplir por sí solo. Siguen haciendo falta control de acceso, registros, revisión legal y vigilancia del tráfico.
+- ¿Se pueden usar estas herramientas en producción?
+- Para servidores se suelen usar Ollama o llama.cpp; las apps de escritorio están pensadas para un solo usuario. Añade autenticación y monitorización antes de abrir el acceso.
+- ¿Sigue manteniéndose GPT4All?
+- Su última versión es la v3.10.0 del 25 de febrero de 2025 y el repositorio no muestra actividad desde el 27 de mayo de 2025. No está archivado, pero considéralo posiblemente sin mantenimiento.
+- ¿Se pueden usar juntos Jan AI y Ollama?
+- Sí. En Jan, añade un endpoint compatible con OpenAI con la URL base `http://localhost:11434/v1`. Jan chateará con los modelos que sirva tu Ollama.
+- ¿Puedo ejecutar Ollama en un servidor sin pantalla?
+- Sí, con el script de instalación para Linux o la imagen Docker oficial `ollama/ollama`. La API no tiene inicio de sesión, así que no expongas el puerto 11434 a internet.
+- Ollama, GitHub Releases: [github.com/ollama/ollama/releases](https://github.com/ollama/ollama/releases) -- versiones, fechas y licencia MIT
+- Ollama Docs, FAQ: [docs.ollama.com/faq](https://docs.ollama.com/faq) -- funciones en la nube, almacenamiento y cómo desactivar la nube
+- LM Studio, Privacy Policy: [lmstudio.ai/privacy](https://lmstudio.ai/privacy) -- declaración sobre telemetría y datos enviados
+- Jan Docs, Privacy: [docs.jan.ai/desktop/privacy](https://docs.jan.ai/desktop/privacy) -- analítica voluntaria y datos locales
+- GPT4All, GitHub Releases: [github.com/nomic-ai/gpt4all/releases](https://github.com/nomic-ai/gpt4all/releases) -- última versión y actividad del repositorio
+- llama.cpp, GitHub: [github.com/ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp) -- motor, formas de instalación y licencia
+- Línea de comandos, app de escritorio y API en localhost:11434. Licencia MIT. Para desarrolladores.
+- App de escritorio con búsqueda en Hugging Face y API en localhost:1234. Código cerrado, gratis.
+- App de código abierto (Apache 2.0), API en localhost:1337, analítica voluntaria.
+- App con LocalDocs, licencia MIT. Sin actualizaciones desde el 27 de mayo de 2025.
+- La presentación compara Ollama, LM Studio, Jan AI y GPT4All: puertos API (11434, 1234, 1337, 4891), datos de privacidad y pasos de instalación. Descarga el PDF como tarjeta de referencia de instaladores de LLM local.
+- ⚠️ لم يحصل GPT4All على أي تحديث منذ 27 مايو 2025، وقد يكون بلا صيانة، فتحقّق قبل الاعتماد عليه. تتيح لك Ollama وLM Studio وJan AI وGPT4All تشغيل نماذج LLM محلياً دون تجميع أي شيفرة: لكلٍّ منها مثبّت وينزّل النماذج نيابةً عنك. يتوقف الاختيار على رغبتك في طرفية أو تطبيق سطح مكتب، وحاجتك إلى API محلي، 
+- مقارنة ⁨2026⁩ بين ⁨Ollama⁩ و⁨LM Studio⁩ و⁨Jan AI⁩ و⁨GPT4All⁩ و⁨llama.cpp⁩ الخام: الواجهة ومصادر النماذج ومنافذ ⁨API⁩ والخصوصية وأوامر التثبيت وأيها تختار.
+- ⁨Ollama⁩ مقابل ⁨LM Studio⁩ مقابل ⁨Jan AI⁩ مقابل ⁨GPT4All⁩ — أي مثبّت ⁨LLM⁩ محلي؟ جدول مقارنة ومعلومات الخصوصية وأوامر تثبيت.
+- **تشغّل Ollama وLM Studio وJan AI وGPT4All نماذج LLM محلياً دون إعداد يدوي. يناسب Ollama المطورين، وLM Studio من يريد تطبيق سطح مكتب مع بحث في Hugging Face، وJan AI تطبيق مفتوح المصدر، أما GPT4All فبسيط لكنه بلا تحديث منذ 27 مايو 2025.**
+- أي مثبّت LLM محلي تستخدم: Ollama أم LM Studio أم Jan AI أم GPT4All؟
+- استخدم Ollama للسكربتات والشيفرة (API على المنفذ 11434)، وLM Studio لتطبيق سطح مكتب مع بحث النماذج في Hugging Face (المنفذ 1234)، وJan AI لتطبيق مفتوح المصدر (المنفذ 1337). لا يزال GPT4All يعمل وهو بسيط، لكنه بلا تحديث منذ 27 مايو 2025.
+- Ollama: طرفية وتطبيق على macOS وWindows، API على المنفذ 11434، رخصة MIT
+- LM Studio: تطبيق مجاني لكنه مغلق المصدر، API على المنفذ 1234
+- Jan AI: مفتوح المصدر (Apache 2.0)، وإحصاءات الاستخدام بموافقتك فقط، API على المنفذ 1337
+- GPT4All: رخصة MIT وميزة LocalDocs مدمجة، بلا تحديث منذ 27 مايو 2025
+- الأربعة قادرة على تشغيل ملفات نماذج GGUF
+- أربعة مثبتات LLM محلية: Ollama (المنفذ 11434) وLM Studio (1234) وJan AI (1337) وGPT4All (4891) مع الرخصة وإرسال البيانات.
+- تثبّت Ollama وLM Studio وJan AI وGPT4All نموذج LLM محلياً دون تجميع شيفرة: Ollama هو الخيار المعتاد للمطورين، وLM Studio وJan AI للدردشة على سطح المكتب، أما GPT4All فبلا تحديث منذ مايو 2025.
+- يجمع «المثبّت بنقرة واحدة» محرك الذكاء الاصطناعي ومنزّل النماذج والواجهة في حزمة واحدة، فلا تحتاج إلى إعداد Python أو تجميع الشيفرة. أبرز الفروق: سطر أوامر أم نافذة، ومصدر مفتوح أم مغلق، ومدى نشاط المشروع.
+- **Ollama**: للمطورين — سطر أوامر وAPI محلي ويعمل في الخلفية، مع تطبيق على macOS وWindows.
+- **LM Studio**: لمن يريد تطبيق سطح مكتب — دردشة وبحث عن النماذج في Hugging Face وخادم محلي على المنفذ 1234.
+- **Jan AI**: تطبيق مفتوح المصدر — تُحفظ المحادثات ملفاتٍ على جهازك، ولا تُرسل الإحصاءات إلا بموافقتك.
+- **GPT4All**: تطبيق بسيط مع دردشة المستندات (LocalDocs)، لكنه بلا تحديث منذ 27 مايو 2025.
+- تستطيع الأربعة استخدام ملفات GGUF، فيمكنك غالباً إعادة استخدام نموذج سبق تنزيله.
+- **Ollama:** الإصدار v0.40.22 (5 ديسمبر 2026)، MIT، المنفذ 11434
+- **LM Studio:** الإصدار 0.4.31 (9 ديسمبر 2026)، مغلق المصدر، مجاني للاستخدام الشخصي والمهني، المنفذ 1234
+- **Jan AI:** الإصدار v0.8.8 (28 أكتوبر 2026)، Apache 2.0، المنفذ 1337
+- **GPT4All:** الإصدار v3.10.0 (25 فبراير 2025)، وآخر نشاط في المستودع 27 مايو 2025، MIT، المنفذ 4891
+- **أجهزة Mac بمعالج Intel:** يعمل Ollama على المعالج فقط؛ ويتطلب LM Studio وإصدارات Jan الحالية Apple Silicon للنماذج المحلية
+- **المحركات:** llama.cpp لملفات GGUF؛ ويستخدم Ollama وLM Studio أيضاً Apple MLX على Apple Silicon
+- **يجمع المثبّت بنقرة واحدة محرك الاستدلال ومدير النماذج وواجهة (نافذة دردشة أو API محلي أو كليهما) في تنزيل واحد.**
+- من دون أداة كهذه ستحتاج إلى اختيار نسخة من llama.cpp والبحث عن ملفات النماذج وتنزيلها وضبط الذاكرة وإدارة الملفات بنفسك.
+- تختلف الأدوات الأربع أساساً في الواجهة والرخصة وإعدادات الخصوصية الافتراضية ووتيرة الإصدارات.
+- لم تُجرِ PromptQuorum اختبار سرعة يقارن هذه الأدوات الأربع. تعتمد السرعة على إصدار المحرك وملف النموذج والإعدادات والعتاد.
+- Ollama في ثلاث خطوات: نزّله من ollama.com/download وثبّته ثم نفّذ ollama run qwen3:8b في الطرفية. الـ API المحلي على localhost:11434.
+- **يناسب Ollama المطورين الذين يريدون سطر أوامر وAPI متوافقاً مع OpenAI على `http://localhost:11434`.** يعمل خدمةً في الخلفية، وله على macOS وWindows تطبيق دردشة يقبل سحب الملفات النصية وملفات PDF.
+- تنزّل النموذج بأمر واحد مثل `ollama pull qwen3.6:27b`. تُحفظ النماذج على macOS في `~/.ollama/models`. يقدّم Ollama أيضاً نماذج سحابية وبحثاً على الويب؛ وللاستخدام المحلي فقط اضبط `OLLAMA_NO_CLOUD=1`. وتتوفر صورة Docker رسمية (`ollama/ollama`) للخوادم بلا شاشة.
+- macOS 14+, Windows, Linux
+- ollama.com/library; GGUF import
+- NVIDIA, AMD, Apple (Metal/MLX)
+- # Linux (macOS / Windows: https://ollama.com/download)\ncurl -fsSL https://ollama.com/install.sh | sh\n\n# نموذج أصغر لأجهزة بذاكرة نحو 8 GB\nollama run qwen3:8b\n\n# نموذج أكبر (تنزيل نحو 18 GB) لنحو 24 GB من ذاكرة GPU أو الذاكرة الموحدة\nollama run qwen3.6:27b
+- لماذا يناسب LM Studio المبتدئين؟
+- **LM Studio تطبيق سطح مكتب مع دردشة مدمجة وبحث عن النماذج مباشرة في Hugging Face وخادم محلي.** لا حاجة إلى طرفية.
+- يحمّل ملفات GGUF، ونماذج MLX على Apple Silicon. وهو مغلق المصدر ومجاني للاستخدام الشخصي والمهني. لا يدعم أجهزة Mac بمعالج Intel.
+- macOS 14+ (Apple Silicon), Windows, Linux
+- تطبيق سطح مكتب، خادم محلي
+- ماذا يقدّم Jan AI للخصوصية؟
+- **Jan AI تطبيق مفتوح المصدر (Apache 2.0) يحفظ المحادثات ملفات JSON وJSONL في مجلد بياناته.** إحصاءات الاستخدام اختيارية: تختار عند التشغيل الأول ويمكنك التغيير من الإعدادات.
+- يوفّر Jan مركز نماذج وخادماً متوافقاً مع OpenAI على المنفذ 1337 ويتصل بمزوّدين آخرين. لاستخدام نماذج Ollama قيد التشغيل أضف نقطة وصول مخصصة بعنوان أساسي `http://localhost:11434/v1`. ما ترسله إلى مزوّد سحابي تضيفه يغادر جهازك. وتتطلب الإصدارات الحالية على Mac معالج Apple Silicon للنماذج المحلية.
+- macOS 13.6+ (Apple Silicon)، Windows، Linux
+- هل لا يزال GPT4All خياراً جيداً؟
+- **GPT4All تطبيق بسيط من Nomic AI، لكن أحدث إصدار هو v3.10.0 بتاريخ 25 فبراير 2025، ولا نشاط في المستودع منذ 27 مايو 2025.** قد يكون بلا صيانة، وقد لا تُحمَّل ملفات النماذج الأحدث.
+- يتضمن LocalDocs التي تفهرس مجلداً على جهازك لتسأل عن ملفاتك. خادم API معطّل افتراضياً؛ وعند تفعيله يستمع على جهازك فقط عبر المنفذ 4891.
+- مقارنة Ollama وLM Studio وJan AI وGPT4All: الاستخدام والواجهة ومصدر النماذج ومنفذ API وإرسال البيانات والرخصة.
+- كيف تقارن هذه المثبتات الأربعة؟
+- سطح المكتب والبحث عن النماذج
+- السحابة عند استخدامها فقط
+- لا قياس عن بُعد حسب السياسة
+- متى تستخدم llama.cpp مباشرة؟
+- llama.cpp هو المحرك مفتوح المصدر وراء دعم GGUF في هذه الأدوات. يمكنك استخدامه مباشرة: تتوفر ملفات ثنائية جاهزة وسكربتات تثبيت وصور Docker وتطبيق ويب للدردشة، فالتجميع اختياري.
+- استخدمه مباشرة إن أردت أحدث ميزات المحرك أو تحكماً دقيقاً في السياق وطبقات GPU وحجم الدفعة، أو دمج الاستدلال في برنامجك. وإلا فأحد التطبيقات الأربعة أسهل إدارة.
+- ما ترسله كل أداة: Jan AI بالموافقة فقط، وOllama يقول إنه لا يجمع المدخلات المحلية، ومشاركة GPT4All معطّلة، وLM Studio يرسل فحص التحديثات وعمليات البحث.
+- أي مثبّت بنقرة واحدة تختار؟
+- **اختر Ollama** إن أردت ربط النماذج المحلية بالسكربتات والتطبيقات. راجع [كيفية تثبيت Ollama](/ar/local-llms/how-to-install-ollama).
+- **اختر LM Studio** إن أردت تطبيقاً مع بحث في Hugging Face. راجع [كيفية تثبيت LM Studio](/ar/local-llms/how-to-install-lm-studio).
+- **اختر Jan AI** إن أردت تطبيقاً مفتوح المصدر بمحادثات في ملفات مقروءة.
+- **اختر GPT4All** فقط إن احتجت LocalDocs وقبلت غياب التحديثات منذ 27 مايو 2025.
+- يمكنك تثبيت عدة أدوات على جهاز واحد. المنافذ مختلفة، لكن كل نموذج محمّل يشغل ذاكرته.
+- تثبيت النموذج خطوة أولى، والثانية كتابة أوامر جيدة: ابدأ بـ[ما هي هندسة الأوامر](/ar/prompt-engineering/what-is-prompt-engineering).
+- **الاتحاد الأوروبي / GDPR / قانون الذكاء الاصطناعي:** عند تشغيل النموذج محلياً تُعالَج المدخلات على جهازك لا لدى مزوّد نماذج سحابي. قد يسهّل ذلك حماية البيانات، لكنه لا يجعل الاستخدام ممتثلاً بمفرده. راجع فحص التحديثات وتنزيل النماذج والميزات السحابية واستشر مسؤول حماية البيانات. وبموجب قانون الذكاء
+- **اليابان / APPI:** يُغني الاستدلال المحلي عن إرسال المدخلات إلى مزوّد في الخارج، وتبقى التزامات قانون حماية المعلومات الشخصية الأخرى سارية.
+- **الصين:** تتوفر نماذج Qwen لهذه الأدوات مثل `ollama pull qwen3:8b`. تساعد المعالجة المحلية على إبقاء البيانات، لكنها لا تكفي وحدها للوفاء بقانون أمن البيانات أو PIPL.
+- أخطاء شائعة عند اختيار المثبّت
+- **الظن أن «محلي» يعني عدم إرسال شيء:** التحديثات والبحث والتنزيل تستخدم الشبكة، والميزات السحابية ترسل المدخلات إلى خادم.
+- **تجاهل حدود الذاكرة:** لا يغيّر المثبّت ما يتسع له عتادك. نموذج 70B لا يتسع في 16 GB.
+- **تحميل نماذج في عدة أدوات معاً:** المنافذ مختلفة (11434 و1234 و1337 و4891) لكنها تتنافس على RAM وVRAM.
+- **كشف API محلي على الشبكة دون حماية:** أبقِه على localhost أو أضف المصادقة والجدار الناري أولاً.
+- **الاختيار بالشهرة وحدها:** تحقّق من تاريخ آخر إصدار. لم يصدر GPT4All أي إصدار منذ 25 فبراير 2025.
+- ⚠️ إن تطلّب الامتثال إثبات أن شيئاً لا يغادر جهازك فافحص حركة البيانات الصادرة بجدار ناري أو التقاط حزم بدلاً من الاعتماد على نص السياسة.
+- نعم. البرنامج برخصة MIT وتشغيل النماذج على عتادك لا يكلّف شيئاً، ويقدّم Ollama استخداماً سحابياً مدفوعاً اختيارياً.
+- Ollama مفتوح المصدر ويتمحور حول سطر الأوامر وAPI المحلي، وله تطبيق بسيط على macOS وWindows. أما LM Studio فتطبيق مغلق المصدر مع دردشة وبحث في Hugging Face وخادم محلي.
+- أي مثبّت يعمل أفضل على Mac؟
+- على Apple Silicon تعمل الأربعة، ويستخدم Ollama وLM Studio أيضاً Apple MLX. على أجهزة Intel يعمل Ollama بالمعالج فقط، ولا يدعم LM Studio وإصدارات Jan الحالية النماذج المحلية.
+- هل يمكن تشغيل عدة مثبتات معاً؟
+- نعم. المنافذ الافتراضية مختلفة: Ollama 11434 وLM Studio 1234 وJan AI 1337 وGPT4All 4891. كل نموذج محمّل يستهلك ذاكرة، فأغلق ما لا تحتاجه.
+- Jan مفتوح المصدر وإحصاءاته اختيارية فيمكن فحص سلوكه. LM Studio مغلق المصدر؛ تقول سياسته إن التطبيق بلا قياس عن بُعد، لكن فحص التحديثات والبحث يرسلان معلومات التطبيق وعبارات البحث. ومع النماذج المحلية تبقى المحادثات على جهازك في كليهما.
+- نعم. إعداد الجهاز «Auto» افتراضياً، ويمكنك اختيار Metal أو CPU أو GPU وتحديد عدد طبقات GPU.
+- ما ميزة LocalDocs في GPT4All؟
+- تفهرس LocalDocs مجلداً على جهازك وتمرّر المقاطع ذات الصلة إلى النموذج المحلي لتسأل عن ملفاتك.
+- هل تستخدم المثبتات الأربعة ملفات النماذج نفسها؟
+- غالباً نعم لأنها تقرأ GGUF، لكن لكل منها مجلد. في Ollama أنشئ Modelfile فيه `FROM /path/to/file.gguf` ثم نفّذ `ollama create my-model`.
+- LM Studio بداية جيدة لمن يريد تطبيقاً كاملاً، وOllama لمن يكفيه أمر واحد أو تطبيقه البسيط. GPT4All سهل أيضاً لكنه بلا تحديث منذ 27 مايو 2025.
+- LM Studio أم Jan AI أم Ollama: ماذا تختار في 2026؟
+- LM Studio للبحث في Hugging Face بواجهة متقنة، وJan AI لتطبيق مفتوح المصدر، وOllama لسطر الأوامر وAPI. الثلاثة تصدر إصدارات بانتظام.
+- ما الفرق بين Ollama وLM Studio وGPT4All وllama.cpp؟
+- llama.cpp هو المحرك الأساسي لملفات GGUF، وتضيف الثلاثة الأخرى إدارة النماذج والواجهة.
+- هل Ollama مفتوح المصدر وما رخصته؟
+- نعم، برخصة MIT ([github.com/ollama/ollama](https://github.com/ollama/ollama)). تقول سياسة الخصوصية إنه لا يجمع مدخلاتك أو ردودك عند التشغيل المحلي، وقد يجمع بيانات وصفية محدودة عن الجهاز والاستخدام.
+- هل تعمل الأدوات دون إنترنت؟
+- نعم. بعد تنزيل التطبيق ونموذج محلي تعمل الدردشة دون اتصال. التنزيلات والتحديثات والبحث على الويب والنماذج السحابية تحتاج إلى اتصال.
+- أي أداة أنسب لـ VS Code أو Cursor؟
+- يوفّر Ollama وLM Studio نقاط وصول متوافقة مع OpenAI تستخدمها إضافات مثل Continue. راجع [LLM المحلي مع VS Code وCursor](/ar/local-llms/local-llms-with-vscode-cursor).
+- هل تصلح للبيانات الخاضعة للتنظيم (GDPR وHIPAA)؟
+- قد يساعد الاستدلال المحلي، لكن لا يحقق أي مثبّت الامتثال وحده. تبقى الحاجة إلى التحكم بالوصول والسجلات والمراجعة القانونية وفحص حركة الشبكة.
+- هل يمكن استخدامها في بيئة الإنتاج؟
+- تُستخدم للخوادم عادةً Ollama أو llama.cpp، أما تطبيقات سطح المكتب فلمستخدم واحد. أضف المصادقة والمراقبة قبل إتاحتها للآخرين.
+- هل لا يزال GPT4All يُصان؟
+- أحدث إصدار v3.10.0 بتاريخ 25 فبراير 2025، ولا نشاط في المستودع منذ 27 مايو 2025. المشروع غير مؤرشف، لكن تعامل معه على أنه ربما بلا صيانة.
+- هل يمكن استخدام Jan AI مع Ollama؟
+- نعم. أضف في Jan نقطة وصول متوافقة مع OpenAI بعنوان أساسي `http://localhost:11434/v1` ليتحدث مع النماذج التي يقدمها Ollama.
+- هل يمكن تشغيل Ollama على خادم بلا شاشة؟
+- نعم، بسكربت Linux أو صورة Docker الرسمية `ollama/ollama`. لا يتضمن API تسجيل دخول، فلا تكشف المنفذ 11434 على الإنترنت.
+- Ollama, GitHub Releases: [github.com/ollama/ollama/releases](https://github.com/ollama/ollama/releases) -- الإصدارات وتواريخها ورخصة MIT
+- Ollama Docs, FAQ: [docs.ollama.com/faq](https://docs.ollama.com/faq) -- الميزات السحابية وتخزين النماذج وتعطيل السحابة
+- LM Studio, Privacy Policy: [lmstudio.ai/privacy](https://lmstudio.ai/privacy) -- بيان القياس عن بُعد والبيانات المرسلة
+- Jan Docs, Privacy: [docs.jan.ai/desktop/privacy](https://docs.jan.ai/desktop/privacy) -- الإحصاءات الاختيارية والبيانات المحلية
+- GPT4All, GitHub Releases: [github.com/nomic-ai/gpt4all/releases](https://github.com/nomic-ai/gpt4all/releases) -- آخر إصدار ونشاط المستودع
+- llama.cpp, GitHub: [github.com/ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp) -- المحرك وطرق التثبيت والرخصة
+- سطر أوامر وتطبيق وAPI على localhost:11434. رخصة MIT، للمطورين.
+- تطبيق مع بحث Hugging Face وAPI على localhost:1234. مغلق المصدر ومجاني.
+- تطبيق مفتوح المصدر (Apache 2.0) وAPI على localhost:1337 وإحصاءات اختيارية.
+- تطبيق مع LocalDocs برخصة MIT. بلا تحديث منذ 27 مايو 2025.
+- يقارن العرض التقديمي Ollama وLM Studio وJan AI وGPT4All: منافذ API (11434، 1234، 1337، 4891)، معلومات الخصوصية، وخطوات التثبيت. نزّل ملف PDF كبطاقة مرجعية لمثبّتات LLM المحلية.
+- ⚠️ O GPT4All não recebe atualizações desde 27 de maio de 2025 e pode estar sem manutenção: verifique antes de depender dele. Ollama, LM Studio, Jan AI e GPT4All permitem rodar LLMs locais sem compilar nada: cada um tem instalador e baixa os modelos para você. A escolha depende de você querer termina
+- Comparação 2026 de Ollama, LM Studio, Jan AI e GPT4All: interface, origem dos modelos, portas de API, privacidade e qual escolher.
+- **Ollama, LM Studio, Jan AI e GPT4All rodam LLMs locais sem configuração manual. O Ollama atende desenvolvedores, o LM Studio quem quer um app de desktop com busca no Hugging Face, o Jan AI é um app de código aberto e o GPT4All é simples, mas sem atualizações desde 27 de maio de 2025.**
+- #what-makes-a-tool-one-click
+- O conjunto de slides compara Ollama, LM Studio, Jan AI e GPT4All: ports API (11434, 1234, 1337, 4891), dados de privacidade e passos de instalação. Baixe o PDF como cartão de referência de instaladores de LLM local.
+- Linha de comando, app e API em localhost:11434. Licença MIT. Para desenvolvedores.
+- App de desktop com busca no Hugging Face e API em localhost:1234. Código fechado, gratuito.
+- App de código aberto (Apache 2.0), API em localhost:1337, análise opcional.
+- App com LocalDocs, licença MIT. Sem atualizações desde 27 de maio de 2025.
+- Qual instalador de LLM local usar: Ollama, LM Studio, Jan AI ou GPT4All?
+- Use o Ollama para scripts e código (API na porta 11434), o LM Studio para um app de desktop com busca de modelos no Hugging Face (porta 1234) e o Jan AI para um app de código aberto (porta 1337). O GPT4All ainda funciona e é simples, mas não é atualizado desde 27 de maio de 2025.
+- Ollama: terminal, app no macOS e no Windows, API na porta 11434, MIT
+- LM Studio: app gratuito, mas de código fechado, API na porta 1234
+- Jan AI: código aberto (Apache 2.0), análise de uso só se você aceitar, API na porta 1337
+- GPT4All: MIT, LocalDocs integrado, sem atualizações desde 27 de maio de 2025
+- Os quatro rodam arquivos de modelo GGUF
+- /images/local-llm-one-click-installers-tool-overview-en.svg
+- Quatro instaladores de LLM local: Ollama (porta 11434), LM Studio (porta 1234), Jan AI (porta 1337) e GPT4All (porta 4891), com licença e envio de dados.
+- Ollama, LM Studio, Jan AI e GPT4All instalam um LLM local sem compilar código: o Ollama é a escolha comum dos desenvolvedores, LM Studio e Jan AI para conversar no desktop, e o GPT4All não é atualizado desde maio de 2025.
+- Um "instalador de um clique" reúne o motor de IA, o baixador de modelos e a interface em um pacote, sem configurar Python nem compilar código. As principais diferenças: linha de comando ou janela, código aberto ou fechado e o quanto o projeto está ativo.
+- **Ollama**: para desenvolvedores — linha de comando, API local, roda em segundo plano; app de desktop no macOS e no Windows.
+- **LM Studio**: para quem quer um app de desktop — chat, busca de modelos no Hugging Face e servidor local na porta 1234.
+- **Jan AI**: app de código aberto — conversas salvas em arquivos no seu computador, análise de uso só com permissão.
+- **GPT4All**: app simples com chat sobre documentos (LocalDocs), mas sem atualizações desde 27 de maio de 2025.
+- Os quatro usam arquivos GGUF, então muitas vezes dá para reaproveitar um modelo já baixado.
+- **Ollama:** v0.40.22 (5 de dezembro de 2026), MIT, porta 11434
+- **LM Studio:** 0.4.31 (9 de dezembro de 2026), código fechado, gratuito para uso pessoal e profissional, porta 1234
+- **Jan AI:** v0.8.8 (28 de outubro de 2026), Apache 2.0, porta 1337
+- **GPT4All:** v3.10.0 (25 de fevereiro de 2025), última atividade no repositório em 27 de maio de 2025, MIT, porta 4891
+- **Macs Intel:** o Ollama roda só na CPU; o LM Studio e as versões atuais do Jan exigem Apple Silicon para modelos locais
+- **Motores:** llama.cpp para GGUF; Ollama e LM Studio também usam Apple MLX no Apple Silicon
+- what-makes-a-tool-one-click
+- O que torna uma ferramenta de LLM local "de um clique"?
+- **Um instalador de um clique reúne em um único download o motor de inferência, um gerenciador de modelos e uma interface (chat, API local ou ambos).**
+- Sem isso, você teria de escolher uma compilação do llama.cpp, achar e baixar os modelos, ajustar a memória e gerenciar os arquivos.
+- As quatro ferramentas diferem sobretudo em interface, licença, padrões de privacidade e ritmo de lançamentos.
+- A PromptQuorum não fez um teste de velocidade comparando essas quatro ferramentas. A velocidade depende da versão do motor, do arquivo do modelo, dos ajustes e do hardware.
+- /images/local-llm-one-click-installers-ollama-install-steps-en.svg
+- Ollama em três passos: baixe em ollama.com/download, instale e rode ollama run qwen3:8b no terminal. A API local fica em localhost:11434.
+- Para que o Ollama é mais indicado?
+- **O Ollama atende desenvolvedores que querem linha de comando e uma API compatível com OpenAI em `http://localhost:11434`.** Ele roda como serviço em segundo plano. No macOS e no Windows há também um app de chat que aceita arquivos de texto e PDFs.
+- Você baixa um modelo com um comando, por exemplo `ollama pull qwen3.6:27b`. No macOS, os modelos ficam em `~/.ollama/models`. O Ollama também oferece modelos na nuvem e busca na web; para uso apenas local, defina `OLLAMA_NO_CLOUD=1`. Para servidores sem tela há uma imagem Docker oficial (`ollama/oll
+- macOS 14+, Windows, Linux
+- ollama.com/library; GGUF import
+- NVIDIA, AMD, Apple (Metal/MLX)
+- # Linux (macOS / Windows: https://ollama.com/download)\ncurl -fsSL https://ollama.com/install.sh | sh\n\n# Modelo menor, para máquinas com cerca de 8 GB de RAM\nollama run qwen3:8b\n\n# Modelo maior (cerca de 18 GB de download), para cerca de 24 GB de memória de GPU ou unificada\nollama run qwen3.6:
+- Por que o LM Studio é bom para iniciantes?
+- **O LM Studio é um app de desktop com chat integrado, busca de modelos direto no Hugging Face e servidor local.** Não precisa de terminal.
+- Ele carrega arquivos GGUF e, no Apple Silicon, modelos MLX. É de código fechado e gratuito para uso pessoal e profissional. Macs Intel não são compatíveis.
+- macOS 14+ (Apple Silicon), Windows, Linux
+- App de desktop, servidor local
+- O que o Jan AI oferece em privacidade?
+- **O Jan AI é um app de código aberto (Apache 2.0) que guarda as conversas em arquivos JSON e JSONL na sua pasta de dados.** A análise de uso é opcional: você escolhe na primeira execução e pode mudar nas configurações.
+- O Jan tem um catálogo de modelos, um servidor compatível com OpenAI na porta 1337 e conecta outros provedores. Para usar os modelos de um Ollama em execução, adicione um endpoint personalizado com a URL base `http://localhost:11434/v1`. O que você envia a um provedor na nuvem adicionado sai do seu c
+- macOS 13.6+ (Apple Silicon), Windows, Linux
+- App de desktop, servidor API
+- O GPT4All ainda é uma boa escolha?
+- **O GPT4All é um app simples da Nomic AI, mas a versão mais recente é a v3.10.0, de 25 de fevereiro de 2025, e o repositório não tem atividade desde 27 de maio de 2025.** Pode estar sem manutenção, e modelos novos talvez não carreguem.
+- Ele inclui o LocalDocs, que indexa uma pasta do computador para você perguntar sobre seus arquivos. O servidor de API vem desativado; quando ativado, escuta apenas na sua máquina, na porta 4891.
+- Lista própria, arquivos GGUF
+- localhost:4891 (desativada)
+- /images/local-llm-one-click-installers-comparison-table-en.svg
+- Comparativo de Ollama, LM Studio, Jan AI e GPT4All: uso, interface, origem dos modelos, porta da API, envio de dados e licença.
+- Como os quatro instaladores se comparam?
+- Desktop, busca de modelos
+- Chat simples com documentos
+- Sem telemetria, diz a política
+- O llama.cpp é o motor de código aberto por trás do suporte a GGUF dessas ferramentas. Também dá para usá-lo direto: há binários prontos, scripts de instalação, imagens Docker e um app web de chat embutido, então compilar é opcional.
+- Use-o direto se quiser os recursos mais novos do motor, controle fino de contexto, camadas de GPU e tamanho de lote, ou embutir a inferência no seu software. Caso contrário, um dos quatro apps é mais fácil de gerenciar.
+- /images/local-llm-one-click-installers-privacy-ranking-en.svg
+- O que cada ferramenta envia: Jan AI só com permissão, Ollama diz não coletar prompts locais, GPT4All não compartilha por padrão, LM Studio envia atualizações e buscas.
+- Qual instalador de um clique escolher?
+- **Escolha o Ollama** se quer automatizar ou conectar modelos locais a aplicações. Veja [Como instalar o Ollama](/pt/local-llms/how-to-install-ollama).
+- **Escolha o LM Studio** se quer um app de desktop com busca no Hugging Face. Veja [Como instalar o LM Studio](/pt/local-llms/how-to-install-lm-studio).
+- **Escolha o Jan AI** se quer um app de código aberto com conversas em arquivos legíveis.
+- **Escolha o GPT4All** só se quiser o LocalDocs e aceitar que não há atualização desde 27 de maio de 2025.
+- Dá para instalar várias ferramentas no mesmo computador. As portas diferem, mas cada modelo carregado ocupa sua própria memória.
+- Instalar um modelo é o primeiro passo. O segundo é escrever bons prompts: comece por [o que é engenharia de prompts](/pt/prompt-engineering/what-is-prompt-engineering).
+- Instaladores de LLM local: privacidade e conformidade
+- **UE / GDPR / AI Act:** quando o modelo roda localmente, os prompts são processados no seu computador, não por um provedor na nuvem. Isso pode simplificar a proteção de dados, mas não torna o uso automaticamente conforme. Revise as verificações de atualização, os downloads e os recursos em nuvem e c
+- **Japão / APPI:** a inferência local evita enviar prompts a um provedor no exterior. As demais obrigações da lei japonesa continuam valendo.
+- **China:** há modelos Qwen para essas ferramentas, por exemplo `ollama pull qwen3:8b`. O processamento local ajuda a manter os dados no lugar, mas sozinho não atende à Lei de Segurança de Dados nem à PIPL.
+- Erros comuns ao escolher um instalador
+- **Achar que "local" significa que nada é enviado:** atualizações, busca e downloads usam a rede, e recursos em nuvem enviam prompts a um servidor.
+- **Ignorar limites de memória:** um instalador não muda o que cabe no seu hardware. Um modelo 70B não cabe em 16 GB.
+- **Manter várias ferramentas com modelos carregados:** as portas diferem (11434, 1234, 1337, 4891), mas os modelos disputam RAM e VRAM.
+- **Expor uma API local à rede sem proteção:** mantenha o servidor em localhost ou adicione antes autenticação e firewall.
+- **Escolher só pela popularidade:** veja a data da última versão. O GPT4All não lança nenhuma desde 25 de fevereiro de 2025.
+- ⚠️ Se a conformidade exigir prova de que nada sai do computador, verifique o tráfego de saída com firewall ou captura de pacotes em vez de confiar no texto de uma política.
+- [Como instalar o Ollama](/pt/local-llms/how-to-install-ollama) -- guia do instalador por terminal
+- [Como instalar o LM Studio](/pt/local-llms/how-to-install-lm-studio) -- guia do app de desktop
+- [Rode seu primeiro LLM local](/pt/local-llms/run-first-local-llm) -- primeiros passos após a instalação
+- [LLMs locais com VS Code e Cursor](/pt/local-llms/local-llms-with-vscode-cursor) -- conecte ao seu editor
+- [Segurança e privacidade em LLMs locais](/pt/local-llms/local-llm-security-privacy-checklist) -- verifique o tráfego de rede
+- [Ollama vs LM Studio](/pt/local-llms/ollama-vs-lm-studio) -- comparação direta dos dois
+- [API compatível com OpenAI](/pt/local-llms/local-llm-openai-compatible-api) -- use a API em Python e Node.js
+- Sim. O software tem licença MIT e rodar modelos no seu próprio hardware não custa nada. O Ollama também oferece uso pago opcional na nuvem.
+- O Ollama é de código aberto e centrado em linha de comando e API local, com um app simples no macOS e no Windows. O LM Studio é um app de código fechado com chat, busca no Hugging Face e servidor local.
+- No Apple Silicon os quatro funcionam; Ollama e LM Studio também usam Apple MLX. Em Macs Intel, o Ollama roda só na CPU, e o LM Studio e as versões atuais do Jan não suportam modelos locais.
+- Sim. As portas padrão diferem: Ollama 11434, LM Studio 1234, Jan AI 1337, GPT4All 4891. Cada modelo carregado usa memória própria, então feche o que não precisar.
+- O Jan é de código aberto e a análise de uso é opcional, então dá para inspecionar o que faz. O LM Studio é fechado; a política diz que o app não tem telemetria, mas atualizações e busca enviam dados do app e as consultas. Com modelos locais, as conversas ficam no seu dispositivo nos dois.
+- Sim. A opção de dispositivo vem em "Auto" e você pode escolher Metal, CPU ou GPU e o número de camadas na GPU.
+- O LocalDocs indexa uma pasta do computador e passa os trechos relevantes ao modelo local, para perguntar sobre seus arquivos.
+- Posso usar os mesmos arquivos de modelo nos quatro?
+- Muitas vezes sim, porque os quatro leem GGUF, mas cada um tem sua pasta. No Ollama, crie um Modelfile com `FROM /caminho/arquivo.gguf` e rode `ollama create meu-modelo`.
+- O LM Studio é um bom começo para quem quer um app completo, e o Ollama para quem aceita um comando ou usa o chat simples. O GPT4All também é fácil, mas não é atualizado desde 27 de maio de 2025.
+- LM Studio para buscar modelos no Hugging Face numa interface refinada, Jan AI para um app de código aberto, Ollama para linha de comando e API. Os três lançam versões ativamente.
+- O llama.cpp é o motor por trás dos arquivos GGUF. Os outros três adicionam gerenciamento de modelos e interface.
+- O Ollama é de código aberto e qual licença usa?
+- Sim, licença MIT ([github.com/ollama/ollama](https://github.com/ollama/ollama)). A política de privacidade diz que ele não coleta seus prompts nem respostas no uso local, mas pode coletar metadados limitados do dispositivo e de uso.
+- Essas ferramentas funcionam offline?
+- Sim. Com o app e um modelo local baixados, o chat funciona sem internet. Downloads, atualizações, busca na web e modelos em nuvem precisam de conexão.
+- Qual ferramenta combina melhor com VS Code ou Cursor?
+- Ollama e LM Studio expõem endpoints compatíveis com OpenAI que extensões como o Continue podem usar. Veja [LLMs locais com VS Code e Cursor](/pt/local-llms/local-llms-with-vscode-cursor).
+- Posso usar LLMs locais com dados regulados (LGPD, HIPAA)?
+- A inferência local pode ajudar, mas nenhum instalador torna você conforme sozinho. Ainda são necessários controle de acesso, registros, revisão jurídica e monitoramento do tráfego.
+- Dá para usar essas ferramentas em produção?
+- Para servidores, o usual é Ollama ou llama.cpp; os apps de desktop são para um único usuário. Adicione autenticação e monitoramento antes de abrir o acesso.
+- O GPT4All ainda é mantido?
+- A versão mais recente é a v3.10.0, de 25 de fevereiro de 2025, e o repositório não tem atividade desde 27 de maio de 2025. Não está arquivado, mas trate-o como possivelmente sem manutenção.
+- Dá para usar Jan AI e Ollama juntos?
+- Sim. No Jan, adicione um endpoint compatível com OpenAI com a URL base `http://localhost:11434/v1`. O Jan passa a conversar com os modelos do seu Ollama.
+- Posso rodar o Ollama em um servidor sem tela?
+- Sim, com o script para Linux ou a imagem Docker oficial `ollama/ollama`. A API não tem login, então não exponha a porta 11434 à internet.
+- Ollama, GitHub Releases: [github.com/ollama/ollama/releases](https://github.com/ollama/ollama/releases) -- versões, datas e licença MIT
+- Ollama Docs, FAQ: [docs.ollama.com/faq](https://docs.ollama.com/faq) -- recursos em nuvem, armazenamento e como desativar a nuvem
+- LM Studio, Privacy Policy: [lmstudio.ai/privacy](https://lmstudio.ai/privacy) -- declaração sobre telemetria e dados enviados
+- Jan Docs, Privacy: [docs.jan.ai/desktop/privacy](https://docs.jan.ai/desktop/privacy) -- análise opcional e dados locais
+- GPT4All, GitHub Releases: [github.com/nomic-ai/gpt4all/releases](https://github.com/nomic-ai/gpt4all/releases) -- última versão e atividade do repositório
+- llama.cpp, GitHub: [github.com/ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp) -- motor, formas de instalação e licença
+- ⚠️ GPT4All hat seit dem 27. Mai 2025 kein Update erhalten und wird möglicherweise nicht mehr gepflegt – bitte vor dem Einsatz prüfen. Mit Ollama, LM Studio, Jan AI und GPT4All führen Sie lokale LLMs aus, ohne etwas zu kompilieren: Jedes Tool hat ein Installationsprogramm und lädt Modelle für Sie her
+- Vergleich von Ollama, LM Studio, Jan AI und GPT4All für 2026 – Oberfläche, Modellquellen, API-Ports, Datenschutz und Empfehlung je Nutzertyp.
+- Ollama, LM Studio, Jan AI und GPT4All im Vergleich: Oberfläche, Lizenz, API-Ports, Datenweitergabe und Entwicklungsstand.
+- Welchen lokalen LLM-Installer sollten Sie nutzen: Ollama, LM Studio, Jan AI oder GPT4All?
+- Ollama für Skripte und Code (API auf Port 11434), LM Studio für eine Desktop-App mit Modellsuche auf Hugging Face (Port 1234), Jan AI für eine quelloffene Desktop-App (Port 1337). GPT4All funktioniert weiterhin und ist einfach, hat aber seit dem 27. Mai 2025 kein Update erhalten.
+- Ollama: Terminal, Desktop-App unter macOS und Windows, API auf Port 11434, MIT
+- LM Studio: Desktop-App, kostenlos, aber Closed Source, API auf Port 1234
+- Jan AI: Open Source (Apache 2.0), Analysedaten nur mit Zustimmung, API auf Port 1337
+- GPT4All: MIT, LocalDocs eingebaut, kein Update seit dem 27. Mai 2025
+- Alle vier können GGUF-Modelldateien ausführen
+- **Ollama, LM Studio, Jan AI und GPT4All starten lokale LLMs ohne manuelle Einrichtung. Ollama passt zu Entwicklern, LM Studio zu Nutzern, die eine Desktop-App mit Hugging-Face-Suche wollen, Jan AI ist eine quelloffene Desktop-App, und GPT4All ist einfach, hat aber seit dem 27. Mai 2025 kein Update e
+- Vier lokale LLM-Installer im Überblick: Ollama (Port 11434), LM Studio (Port 1234), Jan AI (Port 1337) und GPT4All (Port 4891) mit Lizenz und Datenweitergabe.
+- Ollama, LM Studio, Jan AI und GPT4All installieren ein lokales LLM ohne Kompilieren: Ollama ist die übliche Wahl für Entwickler, LM Studio und Jan AI für den Chat am Desktop, und GPT4All hat seit Mai 2025 kein Update erhalten.
+- Ein „Ein-Klick-Installer“ packt KI-Engine, Modell-Download und Oberfläche in ein Paket; Sie müssen kein Python einrichten und nichts kompilieren. Die wichtigsten Unterschiede: Kommandozeile oder Fenster, offener oder geschlossener Quellcode und wie aktiv das Projekt gepflegt wird.
+- **Ollama**: für Entwickler – Kommandozeile, lokale API, läuft im Hintergrund; Desktop-App unter macOS und Windows.
+- **LM Studio**: für alle, die eine Desktop-App wollen – Chat, Modellsuche auf Hugging Face, lokaler Server auf Port 1234.
+- **Jan AI**: quelloffene Desktop-App – Chats als Dateien auf Ihrem Rechner, Analysedaten nur mit Zustimmung.
+- **GPT4All**: einfache Desktop-App mit Dokumenten-Chat (LocalDocs) – aber kein Update seit dem 27. Mai 2025.
+- Alle vier können GGUF-Modelldateien nutzen, sodass Sie ein geladenes Modell oft wiederverwenden können.
+- **Ollama:** v0.40.22 (5. Dezember 2026), MIT, Port 11434
+- **LM Studio:** 0.4.31 (9. Dezember 2026), Closed Source, kostenlos für private und geschäftliche Nutzung, Port 1234
+- **Jan AI:** v0.8.8 (28. Oktober 2026), Apache 2.0, Port 1337
+- **GPT4All:** v3.10.0 (25. Februar 2025), letzte Repository-Aktivität am 27. Mai 2025, MIT, Port 4891
+- **Intel-Macs:** Ollama läuft nur auf der CPU; LM Studio und aktuelle Jan-Versionen brauchen für lokale Modelle Apple Silicon
+- **Engines:** llama.cpp für GGUF-Dateien; Ollama und LM Studio nutzen auf Apple Silicon auch Apple MLX
+- **Ein One-Click-Installer für lokale LLMs bündelt Inference-Engine, Modellverwaltung und Oberfläche (Chatfenster, lokale API oder beides) in einem einzigen Download.**
+- Ohne ein solches Tool müssten Sie einen llama.cpp-Build auswählen, Modelldateien suchen und laden, Speichereinstellungen festlegen und die Dateien selbst verwalten.
+- Die vier Tools unterscheiden sich vor allem bei Oberfläche, Lizenz, Datenschutz-Voreinstellungen und Veröffentlichungsrhythmus.
+- PromptQuorum hat keinen Geschwindigkeits-Benchmark dieser vier Tools gegeneinander durchgeführt. Das Tempo hängt von Engine-Version, Modelldatei, Einstellungen und Hardware ab.
+- Ollama in drei Schritten: von ollama.com/download laden, installieren, dann im Terminal ollama run qwen3:8b ausführen. Die lokale API liegt auf localhost:11434.
+- **Ollama passt zu Entwicklern, die eine Kommandozeile und eine OpenAI-kompatible API unter `http://localhost:11434` wollen.** Es läuft als Hintergrunddienst. Unter macOS und Windows gibt es zusätzlich eine Desktop-App zum Chatten, in die Sie auch Textdateien und PDFs ziehen können.
+- Ein Modell laden Sie mit einem Befehl, zum Beispiel `ollama pull qwen3.6:27b`. Unter macOS liegen die Modelle in `~/.ollama/models`. Ollama bietet auch Cloud-Modelle und Websuche; für einen rein lokalen Betrieb setzen Sie `OLLAMA_NO_CLOUD=1`. Für Server ohne Bildschirm gibt es ein offizielles Docker
+- macOS 14+, Windows, Linux
+- Terminal, Desktop-App, REST API
+- ollama.com/library; GGUF import
+- NVIDIA, AMD, Apple (Metal/MLX)
+- # Linux (macOS / Windows: https://ollama.com/download)\ncurl -fsSL https://ollama.com/install.sh | sh\n\n# Kleineres Modell, für Rechner mit etwa 8 GB RAM\nollama run qwen3:8b\n\n# Größeres Modell (etwa 18 GB Download), für etwa 24 GB GPU- oder gemeinsamen Speicher\nollama run qwen3.6:27b
+- Warum ist LM Studio gut für Einsteiger?
+- **LM Studio ist eine Desktop-App mit integriertem Chat, einer Modellsuche direkt auf Hugging Face und einem lokalen Server.** Ein Terminal ist nicht nötig.
+- Die App lädt GGUF-Dateien und auf Apple Silicon auch MLX-Modelle. LM Studio ist Closed Source und für private und geschäftliche Nutzung kostenlos. Intel-Macs werden nicht unterstützt.
+- macOS 14+ (Apple Silicon), Windows, Linux
+- Desktop-App, lokaler Server
+- Was bietet Jan AI beim Datenschutz?
+- **Jan AI ist eine quelloffene Desktop-App (Apache 2.0), die Chats als JSON- und JSONL-Dateien in ihrem Datenordner speichert.** Analysedaten sind freiwillig: Sie entscheiden beim ersten Start und können es in den Einstellungen ändern.
+- Jan hat einen Modell-Hub, einen OpenAI-kompatiblen Server auf Port 1337 und kann andere Anbieter anbinden. Um Modelle eines laufenden Ollama zu nutzen, legen Sie einen eigenen Endpunkt mit der Basis-URL `http://localhost:11434/v1` an. Eingaben an einen von Ihnen hinzugefügten Cloud-Anbieter verlasse
+- macOS 13.6+ (Apple Silicon), Windows, Linux
+- Ist GPT4All noch eine gute Wahl?
+- **GPT4All ist eine einfache Desktop-App von Nomic AI, doch die neueste Version ist v3.10.0 vom 25. Februar 2025, und das Repository zeigt seit dem 27. Mai 2025 keine Aktivität.** Möglicherweise wird es nicht mehr gepflegt, und neuere Modelldateien laden eventuell nicht.
+- Es enthält LocalDocs: Die Funktion indexiert einen Ordner auf Ihrem Rechner, sodass Sie Fragen zu Ihren Dateien stellen können. Der API-Server ist standardmäßig aus; wenn er aktiv ist, lauscht er nur auf Ihrem Rechner auf Port 4891.
+- Eigene Liste, GGUF-Dateien
+- localhost:4891 (standardmäßig aus)
+- Vergleich von Ollama, LM Studio, Jan AI und GPT4All: Einsatz, Oberfläche, Modellquelle, API-Port, Datenweitergabe und Lizenz.
+- Einfacher Dokumenten-Chat
+- Laut Richtlinie keine Telemetrie
+- Analyse nur mit Zustimmung
+- Datalake standardmäßig aus
+- llama.cpp ist die quelloffene Engine hinter der GGUF-Unterstützung dieser Tools. Sie können sie auch direkt nutzen: Es gibt fertige Binärdateien, Installationsskripte, Docker-Images und eine eingebaute Chat-Web-App, Kompilieren ist also optional.
+- Nutzen Sie llama.cpp direkt, wenn Sie die neuesten Engine-Funktionen, genaue Kontrolle über Kontextgröße, GPU-Layer und Batch-Größe wollen oder Inference in eigene Software einbetten. Sonst ist eine der vier Apps einfacher zu verwalten.
+- Was jedes Tool sendet: Jan AI nur mit Zustimmung, Ollama erfasst laut Richtlinie keine lokalen Eingaben, GPT4All-Datenfreigabe ist aus, LM Studio sendet Update-Prüfungen und Modellsuchen.
+- **Wählen Sie Ollama**, wenn Sie lokale Modelle skripten oder an Anwendungen anbinden möchten. Siehe [Ollama installieren](/de/local-llms/how-to-install-ollama).
+- **Wählen Sie LM Studio**, wenn Sie eine Desktop-App mit Modellsuche auf Hugging Face wollen. Siehe [LM Studio installieren](/de/local-llms/how-to-install-lm-studio).
+- **Wählen Sie Jan AI**, wenn Sie eine quelloffene Desktop-App mit lesbaren Chat-Dateien wollen.
+- **Wählen Sie GPT4All** nur, wenn Sie LocalDocs möchten und akzeptieren, dass es seit dem 27. Mai 2025 kein Update gab.
+- Sie können mehrere Tools auf einem Rechner installieren. Die Standard-Ports sind verschieden, aber jedes geladene Modell belegt eigenen Speicher.
+- Ein Modell zu installieren ist Schritt eins. Gute Prompts zu schreiben ist Schritt zwei: Beginnen Sie mit [Was ist Prompt Engineering](/de/prompt-engineering/what-is-prompt-engineering).
+- One-Click-Installer: Datenschutz und Compliance
+- **EU / DSGVO / AI Act:** Läuft ein Modell lokal, werden Eingaben auf Ihrem Rechner verarbeitet und nicht von einem Cloud-Anbieter. Das kann den Datenschutz vereinfachen, macht eine Nutzung aber nicht automatisch rechtskonform. Prüfen Sie Update-Abfragen, Modell-Downloads und Cloud-Funktionen und spr
+- **Japan / APPI:** Lokale Inference vermeidet, Eingaben an einen Modellanbieter im Ausland zu senden. Andere Pflichten aus dem japanischen Datenschutzgesetz gelten weiter.
+- **China:** Qwen-Modelle stehen für diese Tools bereit, zum Beispiel `ollama pull qwen3:8b`. Lokale Verarbeitung hilft, Daten vor Ort zu halten, erfüllt aber allein weder das Datensicherheitsgesetz noch das PIPL.
+- Häufige Fehler bei der Wahl eines Installers
+- **Annehmen, lokal bedeute, dass nie etwas gesendet wird:** Update-Prüfungen, Modellsuche und Downloads nutzen das Netz, Cloud-Funktionen senden Eingaben an einen Server.
+- **Speichergrenzen ignorieren:** Ein Ein-Klick-Installer ändert nichts daran, was Ihre Hardware fasst. Ein 70B-Modell passt nicht in 16 GB.
+- **Mehrere Tools mit geladenen Modellen gleichzeitig laufen lassen:** Die Ports sind verschieden (11434, 1234, 1337, 4891), aber die Modelle konkurrieren um RAM und VRAM.
+- **Eine lokale API ungeschützt ins Netz stellen:** Lassen Sie Server auf localhost oder sichern Sie sie zuerst mit Authentifizierung und Firewall.
+- **Nur nach Bekanntheit wählen:** Prüfen Sie das Datum der letzten Version. GPT4All hat seit dem 25. Februar 2025 keine neue.
+- ⚠️ Wenn die Compliance einen Nachweis verlangt, dass nichts Ihren Rechner verlässt, prüfen Sie den ausgehenden Datenverkehr per Firewall oder Paketmitschnitt, statt sich auf einen Richtlinientext zu verlassen.
+- Ja. Die Software steht unter MIT-Lizenz, und Modelle auf eigener Hardware auszuführen kostet nichts. Ollama bietet zusätzlich eine optionale kostenpflichtige Cloud-Nutzung an.
+- Ollama ist quelloffen und auf Kommandozeile und lokale API ausgelegt, mit einer einfachen Desktop-App unter macOS und Windows. LM Studio ist eine Closed-Source-Desktop-App mit Chat, Modellsuche auf Hugging Face und lokalem Server.
+- Welcher Installer funktioniert am besten auf dem Mac?
+- Auf Apple Silicon laufen alle vier; Ollama und LM Studio können zusätzlich Apple MLX nutzen. Auf Intel-Macs läuft Ollama nur auf der CPU, LM Studio und aktuelle Jan-Versionen unterstützen dort keine lokalen Modelle.
+- Kann ich mehrere Installer gleichzeitig ausführen?
+- Ja. Die Standard-Ports unterscheiden sich: Ollama 11434, LM Studio 1234, Jan AI 1337, GPT4All 4891. Jedes geladene Modell braucht eigenen Speicher, schließen Sie also, was Sie nicht brauchen.
+- Ist Jan AI beim Datenschutz besser als LM Studio?
+- Jan ist quelloffen, und Analysedaten sind freiwillig, sein Verhalten lässt sich also prüfen. LM Studio ist Closed Source; laut Richtlinie enthält die App keine Telemetrie, doch Update-Prüfungen und Modellsuche übertragen App-Informationen und Suchanfragen. Mit lokalen Modellen bleiben Chats bei beid
+- Unterstützt GPT4All GPU-Beschleunigung?
+- Ja. Die Geräteeinstellung steht standardmäßig auf „Auto“; Sie können Metal, CPU oder GPU wählen und die Zahl der GPU-Layer festlegen.
+- Was ist die LocalDocs-Funktion in GPT4All?
+- LocalDocs indexiert einen Ordner auf Ihrem Rechner und gibt passende Textstellen an das lokale Modell, sodass Sie Fragen zu eigenen Dateien stellen können.
+- Kann ich dieselben Modelldateien mit allen vier Installern nutzen?
+- Oft ja, weil alle vier GGUF-Dateien lesen, jedes aber einen eigenen Modellordner hat. In Ollama schreiben Sie ein Modelfile mit `FROM /pfad/zur/datei.gguf` und führen `ollama create mein-modell` aus.
+- LM Studio ist ein guter Start, wenn Sie eine vollwertige Desktop-App wollen, Ollama, wenn Ihnen ein Befehl oder die einfache Chat-App reicht. GPT4All ist ebenfalls leicht, hat aber seit dem 27. Mai 2025 kein Update erhalten.
+- LM Studio für die Modellsuche auf Hugging Face in einer ausgereiften Oberfläche, Jan AI für eine quelloffene Desktop-App, Ollama für Kommandozeile und API. Alle drei erhalten aktuell Updates.
+- llama.cpp ist die zugrunde liegende Engine für GGUF-Dateien. Die anderen drei ergänzen Modellverwaltung und Oberfläche.
+- Ja, Ollama steht unter MIT-Lizenz ([github.com/ollama/ollama](https://github.com/ollama/ollama)). Laut Datenschutzrichtlinie erfasst es bei lokaler Nutzung weder Eingaben noch Antworten, kann aber begrenzte Geräte- und Nutzungsmetadaten erheben.
+- Ja. Sind App und ein lokales Modell geladen, funktioniert der Chat ohne Internet. Downloads, Updates, Websuche und Cloud-Modelle brauchen eine Verbindung.
+- Welches Tool passt am besten zu VS Code oder Cursor?
+- Ollama und LM Studio bieten OpenAI-kompatible Endpunkte, die Editor-Erweiterungen wie Continue nutzen können. Siehe [lokale LLMs mit VS Code und Cursor](/de/local-llms/local-llms-with-vscode-cursor).
+- Kann ich lokale LLMs für regulierte Daten (DSGVO, HIPAA) nutzen?
+- Lokale Inference kann helfen, aber kein Installer macht Sie allein konform. Sie brauchen weiterhin Zugriffskontrolle, Protokollierung, rechtliche Prüfung und eine Kontrolle des Netzwerkverkehrs.
+- Kann man diese Tools produktiv einsetzen?
+- Für Server sind Ollama oder llama.cpp die üblichen Optionen; die Desktop-Apps richten sich an Einzelnutzer. Ergänzen Sie Authentifizierung und Monitoring, bevor andere darauf zugreifen.
+- Wird GPT4All noch gepflegt?
+- Die neueste Version ist v3.10.0 vom 25. Februar 2025, und das Repository zeigt seit dem 27. Mai 2025 keine Aktivität. Es ist nicht archiviert, sollte aber als möglicherweise ungepflegt behandelt werden.
+- Lassen sich Jan AI und Ollama zusammen nutzen?
+- Ja. Legen Sie in Jan einen eigenen OpenAI-kompatiblen Endpunkt mit der Basis-URL `http://localhost:11434/v1` an. Jan chattet dann mit den Modellen, die Ihr Ollama bereitstellt.
+- Kann ich Ollama auf einem Server ohne Bildschirm betreiben?
+- Ja, über das Linux-Installationsskript oder das offizielle Docker-Image `ollama/ollama`. Die API hat keine eingebaute Anmeldung, geben Sie Port 11434 also nicht ins Internet frei.
+- Ollama, GitHub Releases: [github.com/ollama/ollama/releases](https://github.com/ollama/ollama/releases) -- Versionen, Veröffentlichungsdaten und MIT-Lizenz
+- Ollama Docs, FAQ: [docs.ollama.com/faq](https://docs.ollama.com/faq) -- Cloud-Funktionen, Modellspeicher, Cloud abschalten
+- LM Studio, Privacy Policy: [lmstudio.ai/privacy](https://lmstudio.ai/privacy) -- Aussage zur Telemetrie und übertragene Daten
+- Jan Docs, Privacy: [docs.jan.ai/desktop/privacy](https://docs.jan.ai/desktop/privacy) -- freiwillige Analysedaten und lokale Daten
+- GPT4All, GitHub Releases: [github.com/nomic-ai/gpt4all/releases](https://github.com/nomic-ai/gpt4all/releases) -- neueste Version und Repository-Aktivität
+- llama.cpp, GitHub: [github.com/ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp) -- Engine, Installationswege, Lizenz
+- Kommandozeile, Desktop-App und API auf localhost:11434. MIT-Lizenz. Für Entwickler.
+- Desktop-App mit Hugging-Face-Suche und API auf localhost:1234. Closed Source, kostenlos.
+- Quelloffene Desktop-App (Apache 2.0), API auf localhost:1337, Analyse nur mit Zustimmung.
+- Desktop-App mit LocalDocs, MIT-Lizenz. Kein Update seit dem 27. Mai 2025.
+- Die Präsentation vergleicht Ollama, LM Studio, Jan AI und GPT4All: API-Ports (11434, 1234, 1337, 4891), Datenschutz-Fakten und Installationsschritte. PDF als LLM-Installer-Referenzkarte herunterladen.
+- ⚠️ GPT4All n’a reçu aucune mise à jour depuis le 27 mai 2025 et n’est peut-être plus maintenu : vérifiez avant de vous y fier. Ollama, LM Studio, Jan AI et GPT4All permettent d’exécuter des LLM locaux sans rien compiler : chacun a son installateur et télécharge les modèles pour vous. Le choix dépend
+- Comparatif 2026 d\'Ollama, LM Studio, Jan AI et GPT4All : interface, source des modèles, ports API, confidentialité, installation et lequel choisir.
+- Ollama, LM Studio, Jan AI et GPT4All : interface, licence, ports API, envoi de données et activité du projet.
+- Quel installateur de LLM local utiliser : Ollama, LM Studio, Jan AI ou GPT4All ?
+- Ollama pour les scripts et le code (API sur le port 11434), LM Studio pour une application avec recherche de modèles sur Hugging Face (port 1234), Jan AI pour une application open source (port 1337). GPT4All fonctionne toujours et reste simple, mais n’a pas été mis à jour depuis le 27 mai 2025.
+- Ollama : terminal, application sur macOS et Windows, API port 11434, MIT
+- LM Studio : application gratuite mais à code fermé, API port 1234
+- Jan AI : open source (Apache 2.0), statistiques seulement si vous acceptez, API port 1337
+- GPT4All : MIT, LocalDocs intégré, aucune mise à jour depuis le 27 mai 2025
+- Les quatre peuvent exécuter des fichiers de modèles GGUF
+- **Ollama, LM Studio, Jan AI et GPT4All exécutent des LLM locaux sans configuration manuelle. Ollama convient aux développeurs, LM Studio à ceux qui veulent une application avec recherche Hugging Face, Jan AI est une application open source, et GPT4All reste simple mais sans mise à jour depuis le 27 
+- Quatre installateurs de LLM local : Ollama (port 11434), LM Studio (port 1234), Jan AI (port 1337) et GPT4All (port 4891), avec licence et envoi de données.
+- Ollama, LM Studio, Jan AI et GPT4All installent un LLM local sans compilation : Ollama est le choix habituel des développeurs, LM Studio et Jan AI pour discuter sur le bureau, et GPT4All n’est plus mis à jour depuis mai 2025.
+- Un « installateur en un clic » réunit moteur d’IA, téléchargement de modèles et interface dans un seul paquet : pas de Python à configurer ni de code à compiler. Les différences principales : ligne de commande ou fenêtre, code ouvert ou fermé, et activité du projet.
+- **Ollama** : pour les développeurs – ligne de commande, API locale, service en arrière-plan ; application sur macOS et Windows.
+- **LM Studio** : pour qui veut une application – chat, recherche de modèles sur Hugging Face, serveur local sur le port 1234.
+- **Jan AI** : application open source – conversations enregistrées en fichiers sur votre machine, statistiques seulement avec votre accord.
+- **GPT4All** : application simple avec discussion sur vos documents (LocalDocs), mais sans mise à jour depuis le 27 mai 2025.
+- Les quatre lisent les fichiers GGUF : un modèle déjà téléchargé est souvent réutilisable.
+- **Ollama :** v0.40.22 (5 décembre 2026), MIT, port 11434
+- **LM Studio :** 0.4.31 (9 décembre 2026), code fermé, gratuit à usage personnel et professionnel, port 1234
+- **Jan AI :** v0.8.8 (28 octobre 2026), Apache 2.0, port 1337
+- **GPT4All :** v3.10.0 (25 février 2025), dernière activité du dépôt le 27 mai 2025, MIT, port 4891
+- **Mac Intel :** Ollama tourne sur processeur seul ; LM Studio et les versions récentes de Jan exigent Apple Silicon pour les modèles locaux
+- **Moteurs :** llama.cpp pour les GGUF ; Ollama et LM Studio utilisent aussi Apple MLX sur Apple Silicon
+- Qu’est-ce qu’un outil LLM local « en un clic » ?
+- **Un installateur en un clic réunit en un seul téléchargement le moteur d’inférence, un gestionnaire de modèles et une interface (chat, API locale ou les deux).**
+- Sans cela, il faudrait choisir une version de llama.cpp, trouver et télécharger les modèles, régler la mémoire et gérer les fichiers vous-même.
+- Les quatre outils diffèrent surtout par l’interface, la licence, les réglages de confidentialité par défaut et le rythme des versions.
+- PromptQuorum n’a pas réalisé de test de vitesse comparant ces quatre outils. La vitesse dépend de la version du moteur, du fichier de modèle, des réglages et du matériel.
+- Ollama en trois étapes : téléchargez depuis ollama.com/download, installez, puis lancez ollama run qwen3:8b dans le terminal. L’API locale est sur localhost:11434.
+- À quoi sert surtout Ollama ?
+- **Ollama convient aux développeurs qui veulent une ligne de commande et une API compatible OpenAI sur `http://localhost:11434`.** Il fonctionne en service d’arrière-plan. Sur macOS et Windows, une application de chat accepte aussi les fichiers texte et PDF.
+- Un modèle se télécharge en une commande, par exemple `ollama pull qwen3.6:27b`. Sur macOS, les modèles sont dans `~/.ollama/models`. Ollama propose aussi des modèles cloud et la recherche web ; pour un usage purement local, définissez `OLLAMA_NO_CLOUD=1`. Une image Docker officielle (`ollama/ollama`
+- macOS 14+, Windows, Linux
+- Terminal, application, REST API
+- ollama.com/library; GGUF import
+- NVIDIA, AMD, Apple (Metal/MLX)
+- Comment installer Ollama ?
+- # Linux (macOS / Windows: https://ollama.com/download)\ncurl -fsSL https://ollama.com/install.sh | sh\n\n# Petit modèle, pour une machine avec environ 8 Go de RAM\nollama run qwen3:8b\n\n# Modèle plus grand (environ 18 Go à télécharger), pour environ 24 Go de mémoire GPU ou unifiée\nollama run qwen3
+- Pourquoi LM Studio convient-il aux débutants ?
+- **LM Studio est une application de bureau avec chat intégré, recherche de modèles directement sur Hugging Face et serveur local.** Aucun terminal n’est nécessaire.
+- Elle charge les fichiers GGUF et, sur Apple Silicon, les modèles MLX. LM Studio est à code fermé et gratuit à usage personnel et professionnel. Les Mac Intel ne sont pas pris en charge.
+- macOS 14+ (Apple Silicon), Windows, Linux
+- Application, serveur local
+- Qu’apporte Jan AI pour la confidentialité ?
+- **Jan AI est une application open source (Apache 2.0) qui enregistre les conversations en fichiers JSON et JSONL dans son dossier de données.** Les statistiques d’usage sont facultatives : vous choisissez au premier lancement et pouvez changer dans les réglages.
+- Jan propose un catalogue de modèles, un serveur compatible OpenAI sur le port 1337 et la connexion à d’autres fournisseurs. Pour utiliser les modèles d’un Ollama en cours d’exécution, ajoutez un point d’accès personnalisé avec l’URL de base `http://localhost:11434/v1`. Ce que vous envoyez à un fourn
+- macOS 13.6+ (Apple Silicon), Windows, Linux
+- GPT4All est-il encore un bon choix ?
+- **GPT4All est une application simple de Nomic AI, mais sa dernière version est la v3.10.0 du 25 février 2025 et le dépôt est inactif depuis le 27 mai 2025.** Il n’est peut-être plus maintenu et des modèles récents pourraient ne pas se charger.
+- Il intègre LocalDocs, qui indexe un dossier de votre machine pour interroger vos fichiers. Son serveur API est désactivé par défaut ; activé, il n’écoute que sur votre machine, port 4891.
+- Liste intégrée, fichiers GGUF
+- localhost:4891 (désactivé)
+- Comparaison d’Ollama, LM Studio, Jan AI et GPT4All : usage, interface, source des modèles, port API, envoi de données et licence.
+- Bureau, recherche de modèles
+- Chat simple sur documents
+- Terminal, application, API
+- Bibliothèque Ollama, GGUF
+- Cloud seulement si utilisé
+- Pas de télémétrie selon la politique
+- llama.cpp est le moteur open source derrière la prise en charge GGUF de ces outils. Vous pouvez aussi l’utiliser directement : binaires prêts à l’emploi, scripts d’installation, images Docker et application web de chat intégrée ; la compilation est donc facultative.
+- Utilisez-le directement pour les nouveautés du moteur, un contrôle fin du contexte, des couches GPU et de la taille de lot, ou pour intégrer l’inférence à votre logiciel. Sinon, l’une des quatre applications est plus simple à gérer.
+- Ce que chaque outil envoie : Jan AI avec accord seulement, Ollama dit ne pas collecter les requêtes locales, partage GPT4All désactivé, LM Studio envoie mises à jour et recherches.
+- Quel installateur en un clic choisir ?
+- **Choisissez Ollama** pour automatiser ou relier des modèles locaux à des applications. Voir [Installer Ollama](/fr/local-llms/how-to-install-ollama).
+- **Choisissez LM Studio** pour une application avec recherche sur Hugging Face. Voir [Installer LM Studio](/fr/local-llms/how-to-install-lm-studio).
+- **Choisissez Jan AI** pour une application open source aux conversations lisibles en fichiers.
+- **Choisissez GPT4All** seulement pour LocalDocs, en acceptant l’absence de mise à jour depuis le 27 mai 2025.
+- Plusieurs outils peuvent coexister sur une machine. Leurs ports diffèrent, mais chaque modèle chargé occupe sa propre mémoire.
+- Installer un modèle est la première étape. La seconde est de bien rédiger ses prompts : commencez par [qu’est-ce que le prompt engineering](/fr/prompt-engineering/what-is-prompt-engineering).
+- Installateurs LLM : confidentialité et conformité
+- **UE / RGPD / AI Act :** quand le modèle tourne en local, les requêtes sont traitées sur votre machine et non par un fournisseur cloud. Cela peut simplifier la protection des données, sans rendre à soi seul un usage conforme. Vérifiez les recherches de mises à jour, les téléchargements et les foncti
+- **Japon / APPI :** l’inférence locale évite d’envoyer les requêtes à un fournisseur à l’étranger. Les autres obligations de la loi japonaise restent applicables.
+- **Chine :** des modèles Qwen sont disponibles, par exemple `ollama pull qwen3:8b`. Le traitement local aide à garder les données sur place, sans satisfaire à lui seul la loi sur la sécurité des données ni la PIPL.
+- Erreurs fréquentes au choix d’un installateur
+- **Croire que « local » veut dire que rien n’est envoyé :** mises à jour, recherche et téléchargements utilisent le réseau, et les fonctions cloud envoient les requêtes à un serveur.
+- **Ignorer la mémoire :** un installateur ne change pas la capacité de votre matériel. Un modèle 70B ne tient pas dans 16 Go.
+- **Charger des modèles dans plusieurs outils à la fois :** les ports diffèrent (11434, 1234, 1337, 4891), mais les modèles se disputent RAM et VRAM.
+- **Exposer une API locale au réseau sans protection :** restez sur localhost ou ajoutez d’abord authentification et pare-feu.
+- **Choisir sur la seule popularité :** regardez la date de la dernière version. GPT4All n’en a pas publié depuis le 25 février 2025.
+- ⚠️ Si la conformité exige la preuve que rien ne quitte votre machine, contrôlez le trafic sortant avec un pare-feu ou une capture réseau plutôt que de vous fier au texte d’une politique.
+- Oui. Le logiciel est sous licence MIT et exécuter des modèles sur votre matériel ne coûte rien. Ollama propose aussi un usage cloud payant facultatif.
+- Quelle différence entre Ollama et LM Studio ?
+- Ollama est open source, centré sur la ligne de commande et l’API locale, avec une application simple sur macOS et Windows. LM Studio est une application à code fermé avec chat, recherche Hugging Face et serveur local.
+- Quel installateur fonctionne le mieux sur Mac ?
+- Sur Apple Silicon les quatre fonctionnent ; Ollama et LM Studio utilisent aussi Apple MLX. Sur Mac Intel, Ollama tourne sur processeur seul, et LM Studio comme les versions récentes de Jan ne gèrent pas les modèles locaux.
+- Puis-je lancer plusieurs installateurs en même temps ?
+- Oui. Les ports par défaut diffèrent : Ollama 11434, LM Studio 1234, Jan AI 1337, GPT4All 4891. Chaque modèle chargé prend de la mémoire ; fermez ce qui est inutile.
+- Jan AI est-il meilleur que LM Studio pour la confidentialité ?
+- Jan est open source et ses statistiques sont facultatives, son comportement est donc vérifiable. LM Studio est à code fermé ; sa politique indique l’absence de télémétrie, mais mises à jour et recherche envoient des informations sur l’application et les requêtes. Avec des modèles locaux, les convers
+- GPT4All prend-il en charge le GPU ?
+- Oui. Le réglage d’appareil est « Auto » par défaut ; vous pouvez choisir Metal, CPU ou GPU et le nombre de couches GPU.
+- Qu’est-ce que LocalDocs dans GPT4All ?
+- LocalDocs indexe un dossier de votre machine et transmet les passages pertinents au modèle local pour interroger vos fichiers.
+- Peut-on utiliser les mêmes fichiers de modèles avec les quatre ?
+- Souvent oui, car les quatre lisent le GGUF, mais chacun a son dossier. Dans Ollama, créez un Modelfile avec `FROM /chemin/vers/fichier.gguf` puis lancez `ollama create mon-modele`.
+- Lequel pour débuter : Ollama, LM Studio ou GPT4All ?
+- LM Studio est un bon départ pour une application complète, Ollama si une commande ou son chat simple suffisent. GPT4All est facile aussi, mais sans mise à jour depuis le 27 mai 2025.
+- LM Studio, Jan AI ou Ollama : que choisir en 2026 ?
+- LM Studio pour chercher sur Hugging Face dans une interface soignée, Jan AI pour une application open source, Ollama pour la ligne de commande et l’API. Les trois publient activement.
+- Ollama, LM Studio, GPT4All, llama.cpp : quelle différence ?
+- llama.cpp est le moteur sous-jacent des fichiers GGUF. Les trois autres ajoutent gestion des modèles et interface.
+- Ollama est-il open source et sous quelle licence ?
+- Oui, sous licence MIT ([github.com/ollama/ollama](https://github.com/ollama/ollama)). Sa politique de confidentialité indique qu’il ne collecte ni requêtes ni réponses en usage local, mais peut recueillir des métadonnées limitées sur l’appareil et l’usage.
+- Ces outils fonctionnent-ils hors ligne ?
+- Oui. Une fois l’application et un modèle local téléchargés, le chat marche sans internet. Téléchargements, mises à jour, recherche web et modèles cloud exigent une connexion.
+- Quel outil avec VS Code ou Cursor ?
+- Ollama et LM Studio exposent des points d’accès compatibles OpenAI utilisables par des extensions comme Continue. Voir [LLM locaux avec VS Code et Cursor](/fr/local-llms/local-llms-with-vscode-cursor).
+- Peut-on traiter des données réglementées (RGPD, HIPAA) ?
+- L’inférence locale peut aider, mais aucun installateur ne vous rend conforme à lui seul. Il faut toujours contrôle d’accès, journalisation, avis juridique et surveillance du trafic.
+- Ces outils conviennent-ils à la production ?
+- Pour un serveur, on utilise généralement Ollama ou llama.cpp ; les applications de bureau visent un seul utilisateur. Ajoutez authentification et supervision avant d’ouvrir l’accès.
+- GPT4All est-il encore maintenu ?
+- Sa dernière version est la v3.10.0 du 25 février 2025 et le dépôt est inactif depuis le 27 mai 2025. Il n’est pas archivé, mais considérez-le comme possiblement abandonné.
+- Peut-on utiliser Jan AI avec Ollama ?
+- Oui. Dans Jan, ajoutez un point d’accès compatible OpenAI avec l’URL de base `http://localhost:11434/v1`. Jan discute alors avec les modèles servis par votre Ollama.
+- Puis-je exécuter Ollama sur un serveur sans écran ?
+- Oui, avec le script Linux ou l’image Docker officielle `ollama/ollama`. L’API n’a pas d’authentification intégrée : n’exposez pas le port 11434 sur internet.
+- Ollama, GitHub Releases: [github.com/ollama/ollama/releases](https://github.com/ollama/ollama/releases) -- versions, dates et licence MIT
+- Ollama Docs, FAQ: [docs.ollama.com/faq](https://docs.ollama.com/faq) -- fonctions cloud, stockage des modèles, désactivation du cloud
+- LM Studio, Privacy Policy: [lmstudio.ai/privacy](https://lmstudio.ai/privacy) -- position sur la télémétrie et données envoyées
+- Jan Docs, Privacy: [docs.jan.ai/desktop/privacy](https://docs.jan.ai/desktop/privacy) -- statistiques facultatives et données locales
+- GPT4All, GitHub Releases: [github.com/nomic-ai/gpt4all/releases](https://github.com/nomic-ai/gpt4all/releases) -- dernière version et activité du dépôt
+- llama.cpp, GitHub: [github.com/ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp) -- moteur, modes d’installation, licence
+- Ligne de commande, application et API sur localhost:11434. Licence MIT. Pour développeurs.
+- Application avec recherche Hugging Face et API sur localhost:1234. Code fermé, gratuit.
+- Application open source (Apache 2.0), API sur localhost:1337, statistiques facultatives.
+- Application avec LocalDocs, licence MIT. Aucune mise à jour depuis le 27 mai 2025.
+- La présentation compare Ollama, LM Studio, Jan AI et GPT4All : ports API (11434, 1234, 1337, 4891), points de confidentialité et étapes d\'installation. Télécharger le PDF comme carte de référence des installateurs LLM.
+- ⚠️ GPT4Allは2025年5月27日以降更新がなく、保守されていない可能性があります。利用前にご確認ください。Ollama、LM Studio、Jan AI、GPT4Allを使えば、何もコンパイルせずにローカルLLMを動かせます。いずれもインストーラーがあり、モデルのダウンロードも任せられます。選び方は、ターミナルかデスクトップアプリか、ローカルAPIが必要か、開発がどれだけ続いているかで決まります。
+- Ollama・LM Studio・Jan AI・GPT4All・素の llama.cpp を2026年版で比較。UI、モデル入手元、APIポート、プライバシー、インストール手順、用途別の選び方を解説。
+- Ollama、LM Studio、Jan AI、GPT4Allを比較：画面、ライセンス、APIポート、データ送信、開発状況。
+- ローカルLLMのインストーラーはどれを使うべきか：Ollama、LM Studio、Jan AI、GPT4All？
+- スクリプトやコードにはOllama（APIはポート11434）、Hugging Faceのモデル検索付きデスクトップアプリならLM Studio（ポート1234）、オープンソースのアプリならJan AI（ポート1337）です。GPT4Allは今も動き手軽ですが、2025年5月27日以降更新されていません。
+- Ollama：ターミナル、macOSとWindowsはデスクトップアプリ、APIはポート11434、MIT
+- LM Studio：無料だがクローズドソースのデスクトップアプリ、APIはポート1234
+- Jan AI：オープンソース（Apache 2.0）、利用統計は同意した場合のみ、APIはポート1337
+- GPT4All：MIT、LocalDocs内蔵、2025年5月27日以降更新なし
+- **Ollama、LM Studio、Jan AI、GPT4Allは手動設定なしでローカルLLMを実行できます。Ollamaは開発者向け、LM StudioはHugging Face検索付きのデスクトップアプリが欲しい人向け、Jan AIはオープンソースのデスクトップアプリ、GPT4Allは簡単ですが2025年5月27日以降更新がありません。**
+- 4つのローカルLLMインストーラー：Ollama（ポート11434）、LM Studio（ポート1234）、Jan AI（ポート1337）、GPT4All（ポート4891）のライセンスとデータ送信。
+- Ollama、LM Studio、Jan AI、GPT4Allはコンパイル不要でローカルLLMを導入できます。開発者にはOllama、デスクトップでのチャットにはLM StudioとJan AIが一般的で、GPT4Allは2025年5月以降更新がありません。
+- 「ワンクリックインストーラー」はAIエンジン、モデルのダウンロード機能、画面を1つにまとめたものです。Pythonの設定やコンパイルは不要です。主な違いは、コマンドラインか画面操作か、ソースが公開されているか、開発がどれだけ活発かです。
+- **Ollama**：開発者向け。コマンドラインとローカルAPIを備え、バックグラウンドで動作します。macOSとWindowsにはデスクトップアプリもあります。
+- **LM Studio**：デスクトップアプリを使いたい人向け。チャット、Hugging Faceのモデル検索、ポート1234のローカルサーバー。
+- **Jan AI**：オープンソースのデスクトップアプリ。会話はパソコン内のファイルに保存され、利用統計は同意した場合のみ送られます。
+- **GPT4All**：文書チャット（LocalDocs）付きの簡単なアプリですが、2025年5月27日以降更新がありません。
+- 4つともGGUFファイルを扱えるため、ダウンロード済みのモデルを再利用できることが多いです。
+- **Ollama：** v0.40.22（2026年12月5日）、MIT、ポート11434
+- **LM Studio：** 0.4.31（2026年12月9日）、クローズドソース、個人・業務利用とも無料、ポート1234
+- **Jan AI：** v0.8.8（2026年10月28日）、Apache 2.0、ポート1337
+- **GPT4All：** v3.10.0（2025年2月25日）、リポジトリの最終活動は2025年5月27日、MIT、ポート4891
+- **Intel Mac：** OllamaはCPUのみで動作。LM Studioと現行のJanはローカルモデルにApple Siliconが必要です
+- **エンジン：** GGUFはllama.cpp。OllamaとLM StudioはApple SiliconでApple MLXも使います
+- **ワンクリックインストーラーは、推論エンジン、モデル管理、画面（チャット、ローカルAPI、またはその両方）を1回のダウンロードにまとめたものです。**
+- こうしたツールがなければ、llama.cppのビルドを選び、モデルファイルを探してダウンロードし、メモリ設定を決めて、ファイルを自分で管理する必要があります。
+- 4つのツールの違いは、主に画面、ライセンス、初期のプライバシー設定、リリースの頻度です。
+- PromptQuorumはこの4ツールを比較する速度ベンチマークを実施していません。速度はエンジンのバージョン、モデルファイル、設定、ハードウェアによって変わります。
+- Ollamaの3ステップ：ollama.com/downloadから入手してインストールし、ターミナルでollama run qwen3:8bを実行します。ローカルAPIはlocalhost:11434です。
+- **Ollamaは、コマンドラインと`http://localhost:11434`のOpenAI互換APIを使いたい開発者に向いています。** バックグラウンドサービスとして動作します。macOSとWindowsにはチャット用アプリもあり、テキストファイルやPDFをドラッグできます。
+- モデルは`ollama pull qwen3.6:27b`のような1つのコマンドで取得します。macOSでは`~/.ollama/models`に保存されます。クラウドモデルやWeb検索もあり、完全にローカルで使うには`OLLAMA_NO_CLOUD=1`を設定します。画面のないサーバー向けに公式Dockerイメージ（`ollama/ollama`）があります。
+- macOS 14+, Windows, Linux
+- ollama.com/library; GGUF import
+- NVIDIA, AMD, Apple (Metal/MLX)
+- # Linux (macOS / Windows: https://ollama.com/download)\ncurl -fsSL https://ollama.com/install.sh | sh\n\n# 小さめのモデル（RAM約8GBのマシン向け）\nollama run qwen3:8b\n\n# 大きめのモデル（ダウンロード約18GB、GPUまたはユニファイドメモリ約24GB向け）\nollama run qwen3.6:27b
+- **LM Studioは、内蔵チャット、Hugging Faceを直接検索するモデル検索、ローカルサーバーを備えたデスクトップアプリです。** ターミナルは不要です。
+- GGUFファイルのほか、Apple SiliconではMLXモデルも読み込めます。クローズドソースで、個人・業務利用とも無料です。Intel Macには対応していません。
+- macOS 14+ (Apple Silicon), Windows, Linux
+- **Jan AIはオープンソース（Apache 2.0）のデスクトップアプリで、会話をデータフォルダーにJSONとJSONLファイルとして保存します。** 利用統計は任意で、初回起動時に選び、設定で変更できます。
+- モデルハブ、ポート1337のOpenAI互換サーバーを備え、他のプロバイダーにも接続できます。起動中のOllamaのモデルを使うには、ベースURL`http://localhost:11434/v1`のカスタムエンドポイントを追加します。追加したクラウドプロバイダーに送った内容はパソコンの外に出ます。Macの現行版はローカルモデルにApple Siliconが必要です。
+- macOS 13.6以降（Apple Silicon）、Windows、Linux
+- **GPT4AllはNomic AIの手軽なデスクトップアプリですが、最新版は2025年2月25日のv3.10.0で、リポジトリは2025年5月27日以降活動がありません。** 保守されていない可能性があり、新しいモデルファイルは読み込めないことがあります。
+- LocalDocsはパソコン内のフォルダーを索引化し、自分のファイルについて質問できる機能です。APIサーバーは初期状態で無効で、有効にすると自分のパソコンのポート4891だけで待ち受けます。
+- Ollama、LM Studio、Jan AI、GPT4Allの比較：用途、画面、モデル入手元、APIポート、データ送信、ライセンス。
+- llama.cppは、これらのツールのGGUF対応を支えるオープンソースエンジンです。直接使うこともできます。ビルド済みバイナリ、インストールスクリプト、Dockerイメージ、内蔵のチャットWebアプリがあるため、コンパイルは必須ではありません。
+- エンジンの新機能を使いたい、コンテキスト長・GPUレイヤー数・バッチサイズを細かく調整したい、自作ソフトに推論を組み込みたい場合は直接利用が向きます。それ以外は4つのアプリの方が管理しやすいです。
+- 各ツールの送信内容：Jan AIは同意時のみ、Ollamaは規約上ローカルの入力を収集せず、GPT4Allのデータ共有は初期無効、LM Studioは更新確認と検索語を送信。
+- **Ollamaを選ぶ**：ローカルモデルをスクリプトやアプリに組み込みたい場合。[Ollamaのインストール方法](/ja/local-llms/how-to-install-ollama)を参照。
+- **LM Studioを選ぶ**：Hugging Face検索付きのデスクトップアプリが欲しい場合。[LM Studioのインストール方法](/ja/local-llms/how-to-install-lm-studio)を参照。
+- **Jan AIを選ぶ**：会話を読めるファイルで残せるオープンソースアプリが欲しい場合。
+- **GPT4Allを選ぶ**のは、LocalDocsが必要で、2025年5月27日以降更新がないことを受け入れられる場合だけにしてください。
+- 複数のツールを1台に入れられます。初期ポートは異なりますが、読み込んだモデルはそれぞれメモリを使います。
+- モデルの導入は第一歩です。次は良いプロンプトの書き方です。[プロンプトエンジニアリングとは](/ja/prompt-engineering/what-is-prompt-engineering)から始めましょう。
+- **EU / GDPR / AI Act：** モデルをローカルで動かすと、入力はクラウド事業者ではなく自分のパソコンで処理されます。データ保護の対応は簡単になり得ますが、それだけで適法になるわけではありません。更新確認、ダウンロード、クラウド機能を確認し、データ保護責任者に相談してください。改正されたEU AI Actでは、附属書IIIの高リスクシステムの義務は2027年12月2日から適用されます。これは法的助言ではありません。
+- **日本 / 個人情報保護法：** ローカル推論なら、海外のモデル事業者に入力を送らずに済みます。ただし個人情報保護法のその他の義務は引き続き適用されます。
+- **中国：** `ollama pull qwen3:8b`のようにQwenモデルを利用できます。ローカル処理はデータを手元に置く助けになりますが、それだけではデータ安全法やPIPLを満たしません。
+- **「ローカルなら何も送信されない」と考える：** 更新確認、モデル検索、ダウンロードは通信を使い、クラウド機能は入力をサーバーに送ります。
+- **メモリの上限を無視する：** インストーラーを変えてもハードウェアに載る量は変わりません。70Bモデルは16GBに収まりません。
+- **複数のツールでモデルを同時に読み込む：** ポートは異なります（11434、1234、1337、4891）が、RAMとVRAMは奪い合いになります。
+- **ローカルAPIを保護せずにネットワークへ公開する：** localhostのままにするか、先に認証とファイアウォールを追加してください。
+- **知名度だけで選ぶ：** 最新版の日付を確認してください。GPT4Allは2025年2月25日以降、新版がありません。
+- ⚠️ 何も外部に送られないことの証明が必要な場合は、規約の文面に頼らず、ファイアウォールやパケットキャプチャで送信通信を確認してください。
+- はい。MITライセンスのソフトで、自分のハードウェアでモデルを動かす費用はかかりません。別途、有料のクラウド利用も任意で提供されています。
+- Ollamaはオープンソースで、コマンドラインとローカルAPIが中心です（macOSとWindowsに簡易アプリあり）。LM Studioはチャット、Hugging Face検索、ローカルサーバーを備えたクローズドソースのアプリです。
+- Apple Siliconでは4つとも動き、OllamaとLM StudioはApple MLXも使えます。Intel MacではOllamaはCPUのみで、LM Studioと現行のJanはローカルモデルに対応していません。
+- できます。初期ポートはOllama 11434、LM Studio 1234、Jan AI 1337、GPT4All 4891です。読み込んだモデルはそれぞれメモリを使うので、不要なものは閉じてください。
+- プライバシー面でJan AIはLM Studioより優れていますか？
+- Janはオープンソースで利用統計も任意のため、動作を確認できます。LM Studioはクローズドソースで、規約上はテレメトリなしですが、更新確認とモデル検索でアプリ情報と検索語が送られます。ローカルモデルなら、どちらも会話は端末内に残ります。
+- GPT4AllはGPUアクセラレーションに対応していますか？
+- はい。デバイス設定の初期値は「Auto」で、Metal、CPU、GPUの選択やGPUレイヤー数の指定ができます。
+- パソコン内のフォルダーを索引化し、関連する箇所をローカルモデルに渡して、自分のファイルについて質問できる機能です。
+- 4つともGGUFを読めるため多くの場合可能ですが、保存フォルダーは別々です。Ollamaでは`FROM /path/to/file.gguf`と書いたModelfileを作り、`ollama create my-model`を実行します。
+- 初心者にはOllama、LM Studio、GPT4Allのどれがよい？
+- 本格的なデスクトップアプリならLM Studio、コマンド1つや簡易チャットで十分ならOllamaがおすすめです。GPT4Allも簡単ですが、2025年5月27日以降更新がありません。
+- LM Studio、Jan AI、Ollama、2026年はどれを選ぶ？
+- 洗練された画面でHugging Faceを検索するならLM Studio、オープンソースのアプリならJan AI、コマンドラインとAPIならOllamaです。3つとも活発にリリースされています。
+- Ollama、LM Studio、GPT4All、llama.cppの違いは？
+- llama.cppはGGUFを動かす基盤エンジンです。他の3つはモデル管理と画面を加えたものです。
+- Ollamaはオープンソースですか？ライセンスは？
+- はい、MITライセンスです（[github.com/ollama/ollama](https://github.com/ollama/ollama)）。プライバシーポリシーでは、ローカル利用時に入力や応答を収集しないとしていますが、限定的な端末・利用状況のメタデータは収集する場合があります。
+- はい。アプリとローカルモデルを取得すれば、インターネットなしでチャットできます。ダウンロード、更新、Web検索、クラウドモデルには接続が必要です。
+- OllamaとLM StudioはOpenAI互換のエンドポイントを提供し、Continueなどの拡張機能から使えます。[VS CodeとCursorでのローカルLLM](/ja/local-llms/local-llms-with-vscode-cursor)を参照。
+- 規制対象データ（GDPRやHIPAA）に使えますか？
+- ローカル推論は役立ちますが、インストーラーだけで適合することはありません。アクセス制御、ログ、法務確認、通信の確認が必要です。
+- サーバー用途ではOllamaかllama.cppが一般的で、デスクトップアプリは個人利用向けです。他の人に公開する前に認証と監視を追加してください。
+- 最新版は2025年2月25日のv3.10.0で、リポジトリは2025年5月27日以降活動がありません。アーカイブはされていませんが、保守されていない可能性があるものとして扱ってください。
+- できます。JanでベースURL`http://localhost:11434/v1`のOpenAI互換エンドポイントを追加すると、Ollamaのモデルとチャットできます。
+- はい。Linux用インストールスクリプトか公式Dockerイメージ`ollama/ollama`を使います。APIに認証機能はないので、ポート11434をインターネットに公開しないでください。
+- Ollama, GitHub Releases: [github.com/ollama/ollama/releases](https://github.com/ollama/ollama/releases) -- バージョン、公開日、MITライセンス
+- Ollama Docs, FAQ: [docs.ollama.com/faq](https://docs.ollama.com/faq) -- クラウド機能、モデル保存先、クラウドの無効化
+- LM Studio, Privacy Policy: [lmstudio.ai/privacy](https://lmstudio.ai/privacy) -- テレメトリの方針と送信データ
+- Jan Docs, Privacy: [docs.jan.ai/desktop/privacy](https://docs.jan.ai/desktop/privacy) -- 任意の利用統計とローカルデータ
+- GPT4All, GitHub Releases: [github.com/nomic-ai/gpt4all/releases](https://github.com/nomic-ai/gpt4all/releases) -- 最新版とリポジトリの活動
+- llama.cpp, GitHub: [github.com/ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp) -- エンジン、導入方法、ライセンス
+- コマンドライン、アプリ、localhost:11434のAPI。MITライセンス。開発者向け。
+- Hugging Face検索付きアプリ、localhost:1234のAPI。クローズドソース、無料。
+- オープンソースアプリ（Apache 2.0）、localhost:1337のAPI、統計は任意。
+- LocalDocs付きアプリ、MITライセンス。2025年5月27日以降更新なし。
+- このスライドではOllama、LM Studio、Jan AI、GPT4Allを比較：APIポート（11434、1234、1337、4891）、プライバシー情報、インストール手順を紹介。PDFをLLMインストーラーリファレンスカードとしてダウンロード。
+- ⚠️ GPT4All 自 2025年5月27日起没有任何更新，可能已无人维护，使用前请自行确认。Ollama、LM Studio、Jan AI 和 GPT4All 让你无需编译即可运行本地 LLM：都有安装程序，并能替你下载模型。如何选择取决于你要终端还是桌面应用、是否需要本地 API，以及项目是否仍在持续开发。
+- 2026 年 Ollama、LM Studio、Jan AI、GPT4All 与原生 llama.cpp 全面对比：界面、模型来源、API 端口、隐私、安装命令，以及该如何选择。
+- Ollama、LM Studio、Jan AI、GPT4All 对比：界面、许可证、API 端口、数据发送与项目活跃度。
+- 本地 LLM 安装器该选哪个：Ollama、LM Studio、Jan AI 还是 GPT4All？
+- 写脚本和代码用 Ollama（API 端口 11434）；想要带 Hugging Face 模型搜索的桌面应用用 LM Studio（端口 1234）；想要开源桌面应用用 Jan AI（端口 1337）。GPT4All 仍可运行且简单，但自 2025年5月27日起没有更新。
+- Ollama：终端，macOS 与 Windows 有桌面应用，API 端口 11434，MIT
+- LM Studio：免费但闭源的桌面应用，API 端口 1234
+- Jan AI：开源（Apache 2.0），仅在同意后收集统计，API 端口 1337
+- GPT4All：MIT，内置 LocalDocs，自 2025年5月27日起无更新
+- **Ollama、LM Studio、Jan AI 和 GPT4All 无需手动配置即可运行本地 LLM。Ollama 适合开发者，LM Studio 适合想要带 Hugging Face 搜索的桌面应用的用户，Jan AI 是开源桌面应用，GPT4All 简单易用，但自 2025年5月27日起没有更新。**
+- 四款本地 LLM 安装器：Ollama（端口 11434）、LM Studio（端口 1234）、Jan AI（端口 1337）、GPT4All（端口 4891）的许可证与数据发送。
+- Ollama、LM Studio、Jan AI 和 GPT4All 无需编译代码即可安装本地 LLM：开发者通常选 Ollama，桌面聊天选 LM Studio 或 Jan AI，而 GPT4All 自 2025 年 5 月以来没有更新。
+- “一键安装器”把 AI 引擎、模型下载器和界面打包在一起，不用配置 Python，也不用编译。主要区别在于：命令行还是图形窗口、开源还是闭源，以及项目维护是否活跃。
+- **Ollama**：面向开发者——命令行、本地 API、后台运行；macOS 与 Windows 有桌面应用。
+- **LM Studio**：适合想用桌面应用的用户——聊天、Hugging Face 模型搜索、端口 1234 的本地服务器。
+- **Jan AI**：开源桌面应用——对话以文件形式保存在本机，仅在同意后收集统计。
+- **GPT4All**：带文档聊天（LocalDocs）的简单应用，但自 2025年5月27日起无更新。
+- 四者都可使用 GGUF 文件，已下载的模型往往可以复用。
+- **Ollama：** v0.40.22（2026年12月5日），MIT，端口 11434
+- **LM Studio：** 0.4.31（2026年12月9日），闭源，个人与商业使用免费，端口 1234
+- **Jan AI：** v0.8.8（2026年10月28日），Apache 2.0，端口 1337
+- **GPT4All：** v3.10.0（2025年2月25日），仓库最后活动 2025年5月27日，MIT，端口 4891
+- **Intel Mac：** Ollama 仅用 CPU；LM Studio 与当前版本的 Jan 运行本地模型需要 Apple Silicon
+- **引擎：** GGUF 用 llama.cpp；Ollama 与 LM Studio 在 Apple Silicon 上也使用 Apple MLX
+- **一键安装器把推理引擎、模型管理器和界面（聊天窗口、本地 API 或两者）合并为一次下载。**
+- 没有这类工具，你需要自己挑选 llama.cpp 版本、查找下载模型文件、设置内存参数并管理文件。
+- 这四款工具的差别主要在界面、许可证、默认隐私设置和发布频率。
+- PromptQuorum 没有对这四款工具做过速度对比测试。速度取决于引擎版本、模型文件、设置和硬件。
+- Ollama 三步：从 ollama.com/download 下载并安装，然后在终端运行 ollama run qwen3:8b。本地 API 位于 localhost:11434。
+- **Ollama 适合想要命令行和 `http://localhost:11434` 上 OpenAI 兼容 API 的开发者。** 它作为后台服务运行。macOS 和 Windows 上还有聊天应用，可拖入文本文件和 PDF。
+- 用一条命令下载模型，例如 `ollama pull qwen3.6:27b`。macOS 上模型存放在 `~/.ollama/models`。Ollama 也提供云端模型和网页搜索；若只在本地使用，请设置 `OLLAMA_NO_CLOUD=1`。无屏幕服务器可用官方 Docker 镜像（`ollama/ollama`）。
+- macOS 14+, Windows, Linux
+- ollama.com/library; GGUF import
+- NVIDIA, AMD, Apple (Metal/MLX)
+- # Linux (macOS / Windows: https://ollama.com/download)\ncurl -fsSL https://ollama.com/install.sh | sh\n\n# 较小的模型，适合约 8 GB 内存的机器\nollama run qwen3:8b\n\n# 较大的模型（下载约 18 GB），适合约 24 GB 显存或统一内存\nollama run qwen3.6:27b
+- **LM Studio 是桌面应用，内置聊天、直接搜索 Hugging Face 的模型浏览器和本地服务器。** 无需终端。
+- 支持 GGUF 文件，在 Apple Silicon 上还支持 MLX 模型。它是闭源软件，个人与商业使用免费。不支持 Intel Mac。
+- macOS 14+ (Apple Silicon), Windows, Linux
+- **Jan AI 是开源桌面应用（Apache 2.0），对话以 JSON 和 JSONL 文件保存在其数据文件夹中。** 使用统计为自愿开启：首次启动时选择，可在设置中更改。
+- Jan 提供模型中心、端口 1337 的 OpenAI 兼容服务器，并可连接其他服务商。要使用正在运行的 Ollama 中的模型，添加基础 URL 为 `http://localhost:11434/v1` 的自定义端点。发送给你添加的云服务商的内容会离开本机。Mac 上当前版本运行本地模型需要 Apple Silicon。
+- macOS 13.6+（Apple Silicon）、Windows、Linux
+- **GPT4All 是 Nomic AI 的简易桌面应用，但最新版本是 2025年2月25日的 v3.10.0，仓库自 2025年5月27日起没有活动。** 它可能已无人维护，较新的模型文件或许无法加载。
+- 它内置 LocalDocs，可为本机某个文件夹建立索引，让你就自己的文件提问。API 服务器默认关闭；开启后仅在本机端口 4891 监听。
+- Ollama、LM Studio、Jan AI、GPT4All 对比：用途、界面、模型来源、API 端口、数据发送与许可证。
+- llama.cpp 是这些工具 GGUF 支持背后的开源引擎，也可以直接使用：有预编译二进制、安装脚本、Docker 镜像和内置聊天网页应用，因此编译并非必需。
+- 想用引擎的新功能、细调上下文长度、GPU 层数和批大小，或把推理嵌入自己的软件时，可直接使用；否则这四款应用更易管理。
+- 各工具发送什么：Jan AI 仅在同意后，Ollama 称不收集本地输入，GPT4All 数据共享默认关闭，LM Studio 发送更新检查和模型搜索。
+- **选 Ollama**：想用脚本或把本地模型接入应用。见[如何安装 Ollama](/zh/local-llms/how-to-install-ollama)。
+- **选 LM Studio**：想要带 Hugging Face 搜索的桌面应用。见[如何安装 LM Studio](/zh/local-llms/how-to-install-lm-studio)。
+- **选 Jan AI**：想要对话保存为可读文件的开源应用。
+- **选 GPT4All**：仅当你需要 LocalDocs 且接受它自 2025年5月27日起没有更新。
+- 一台电脑可装多个工具。默认端口不同，但每个已加载的模型都占用内存。
+- 装好模型只是第一步，第二步是写好提示词：从[什么是提示工程](/zh/prompt-engineering/what-is-prompt-engineering)开始。
+- **欧盟 / GDPR / AI Act：** 模型在本地运行时，输入在你自己的电脑上处理，而不是由云端模型服务商处理。这可能简化数据保护工作，但并不自动使用途合规。请检查更新检查、模型下载和云功能，并咨询数据保护负责人。根据修订后的欧盟《人工智能法案》，附件三高风险系统的义务自 2027年12月2日起适用。本段不构成法律建议。
+- **日本 / APPI：** 本地推理避免把输入发给境外模型服务商，但《个人信息保护法》的其他义务仍然适用。
+- **中国：** 这些工具可使用 Qwen 模型，例如 `ollama pull qwen3:8b`。本地处理有助于数据不出本机，但仅凭此并不满足《数据安全法》或《个人信息保护法》的要求。
+- **以为本地就什么都不发送：** 更新检查、模型搜索和下载都要联网，云功能会把输入发到服务器。
+- **忽视内存上限：** 换安装器不会改变硬件能装下多少。70B 模型装不进 16 GB。
+- **多个工具同时加载模型：** 端口不同（11434、1234、1337、4891），但会争用内存和显存。
+- **把本地 API 无保护地暴露到网络：** 保持 localhost，或先加认证和防火墙。
+- **只看知名度：** 查看最新版本日期。GPT4All 自 2025年2月25日起没有发布新版本。
+- ⚠️ 如果合规要求证明没有任何数据离开电脑，请用防火墙或抓包检查出站流量，而不是只依赖政策文本。
+- 可以。软件采用 MIT 许可证，在自己的硬件上运行模型不花钱。Ollama 另有可选的付费云服务。
+- Ollama 和 LM Studio 的区别是什么？
+- Ollama 开源，以命令行和本地 API 为核心（macOS 与 Windows 有简易应用）。LM Studio 是闭源桌面应用，带聊天、Hugging Face 搜索和本地服务器。
+- Apple Silicon 上四者都能运行，Ollama 和 LM Studio 还可用 Apple MLX。Intel Mac 上 Ollama 仅用 CPU，LM Studio 与当前版本的 Jan 不支持本地模型。
+- 可以。默认端口不同：Ollama 11434、LM Studio 1234、Jan AI 1337、GPT4All 4891。每个已加载模型占用内存，请关闭不需要的。
+- 隐私方面 Jan AI 比 LM Studio 更好吗？
+- Jan 开源且统计为自愿开启，行为可核查。LM Studio 闭源；政策称应用无遥测，但更新检查和模型搜索会发送应用信息和搜索词。使用本地模型时，两者的对话都留在设备上。
+- 支持。设备设置默认为“Auto”，可选 Metal、CPU 或 GPU，并设置 GPU 层数。
+- GPT4All 的 LocalDocs 功能是什么？
+- LocalDocs 为本机文件夹建立索引，把相关段落交给本地模型，让你就自己的文件提问。
+- 通常可以，因为四者都读 GGUF，但各自有模型目录。在 Ollama 中写一个含 `FROM /path/to/file.gguf` 的 Modelfile，再执行 `ollama create my-model`。
+- 想要完整桌面应用可从 LM Studio 开始；一条命令或简易聊天够用则选 Ollama。GPT4All 也简单，但自 2025年5月27日起无更新。
+- 要在精致界面里搜索 Hugging Face 选 LM Studio，要开源应用选 Jan AI，要命令行和 API 选 Ollama。三者都在持续发布版本。
+- llama.cpp 是运行 GGUF 的底层引擎，其余三者在其上增加模型管理和界面。
+- 是的，MIT 许可证（[github.com/ollama/ollama](https://github.com/ollama/ollama)）。其隐私政策称本地运行时不收集你的输入和回答，但可能收集有限的设备与使用元数据。
+- 能。下载好应用和本地模型后，聊天无需联网。下载、更新、网页搜索和云模型需要网络。
+- Ollama 和 LM Studio 都提供 OpenAI 兼容端点，可供 Continue 等扩展使用。见[本地 LLM 与 VS Code、Cursor](/zh/local-llms/local-llms-with-vscode-cursor)。
+- 受监管数据（GDPR、HIPAA）能用本地 LLM 吗？
+- 本地推理有帮助，但任何安装器都不能单独保证合规。仍需访问控制、日志、法律审查和流量检查。
+- 服务器场景通常用 Ollama 或 llama.cpp；桌面应用面向单个用户。开放给他人前请加认证和监控。
+- 最新版本是 2025年2月25日的 v3.10.0，仓库自 2025年5月27日起无活动。项目未归档，但应视为可能无人维护。
+- 可以。在 Jan 中添加基础 URL 为 `http://localhost:11434/v1` 的 OpenAI 兼容端点，即可与 Ollama 提供的模型对话。
+- 能，用 Linux 安装脚本或官方 Docker 镜像 `ollama/ollama`。API 没有内置登录，请勿把端口 11434 暴露到互联网。
+- Ollama, GitHub Releases: [github.com/ollama/ollama/releases](https://github.com/ollama/ollama/releases) -- 版本、发布日期与 MIT 许可证
+- Ollama Docs, FAQ: [docs.ollama.com/faq](https://docs.ollama.com/faq) -- 云功能、模型存储、如何关闭云功能
+- LM Studio, Privacy Policy: [lmstudio.ai/privacy](https://lmstudio.ai/privacy) -- 关于遥测的声明与发送的数据
+- Jan Docs, Privacy: [docs.jan.ai/desktop/privacy](https://docs.jan.ai/desktop/privacy) -- 自愿统计与本地数据
+- GPT4All, GitHub Releases: [github.com/nomic-ai/gpt4all/releases](https://github.com/nomic-ai/gpt4all/releases) -- 最新版本与仓库活动
+- llama.cpp, GitHub: [github.com/ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp) -- 引擎、安装方式与许可证
+- 命令行、桌面应用与 localhost:11434 API。MIT 许可证，面向开发者。
+- 带 Hugging Face 搜索的桌面应用，API 在 localhost:1234。闭源、免费。
+- 开源桌面应用（Apache 2.0），API 在 localhost:1337，统计自愿开启。
+- 带 LocalDocs 的桌面应用，MIT 许可证。自 2025年5月27日起无更新。
+- 幻灯片涵盖Ollama、LM Studio、Jan AI、GPT4All对比：API端口（11434、1234、1337、4891）、隐私要点和安装步骤。下载PDF作为本地LLM安装器参考卡片。
+- ⚠️ GPT4All은 2025년 5월 27일 이후 업데이트가 없어 유지 관리되지 않을 수 있습니다. 사용하기 전에 확인하십시오. Ollama, LM Studio, Jan AI, GPT4All을 사용하면 아무것도 컴파일하지 않고 로컬 LLM을 실행할 수 있습니다. 각각 설치 프로그램이 있고 모델을 대신 내려받아 줍니다. 선택 기준은 터미널과 데스크톱 앱 중 무엇을 원하는지, 로컬 API가 필요한지, 프로젝트가 계속 개발되는지입니다.
+- 2026년 Ollama·LM Studio·Jan AI·GPT4All·순수 llama.cpp 비교: 인터페이스, 모델 출처, API 포트, 프라이버시, 설치 명령, 용도별 선택 가이드.
+- Ollama vs LM Studio vs Jan AI vs GPT4All — 어떤 로컬 LLM 설치 도구를 선택해야 합니까? 비교표, 개인정보 보호 정보, 설치 명령어를 확인하십시오.
+- **Ollama, LM Studio, Jan AI, GPT4All은 수동 설정 없이 로컬 LLM을 실행합니다. Ollama는 개발자에게, LM Studio는 Hugging Face 검색이 있는 데스크톱 앱을 원하는 사용자에게 적합합니다. Jan AI는 오픈 소스 데스크톱 앱이며, GPT4All은 간단하지만 2025년 5월 27일 이후 업데이트가 없습니다.**
+- 어떤 로컬 LLM 설치 도구를 써야 합니까: Ollama, LM Studio, Jan AI, GPT4All?
+- 스크립트와 코드에는 Ollama(API 포트 11434), Hugging Face 모델 검색이 있는 데스크톱 앱에는 LM Studio(포트 1234), 오픈 소스 앱에는 Jan AI(포트 1337)를 사용하십시오. GPT4All은 여전히 작동하고 간단하지만 2025년 5월 27일 이후 업데이트되지 않았습니다.
+- Ollama: 터미널, macOS·Windows 데스크톱 앱, 포트 11434 API, MIT
+- LM Studio: 무료이지만 비공개 소스인 데스크톱 앱, 포트 1234 API
+- Jan AI: 오픈 소스(Apache 2.0), 동의한 경우에만 사용 통계, 포트 1337 API
+- GPT4All: MIT, LocalDocs 내장, 2025년 5월 27일 이후 업데이트 없음
+- 네 가지 모두 GGUF 모델 파일을 실행할 수 있습니다
+- 네 가지 로컬 LLM 설치 도구: Ollama(포트 11434), LM Studio(포트 1234), Jan AI(포트 1337), GPT4All(포트 4891)의 라이선스와 데이터 전송.
+- Ollama, LM Studio, Jan AI, GPT4All은 코드를 컴파일하지 않고 로컬 LLM을 설치합니다. 개발자는 보통 Ollama를, 데스크톱 채팅에는 LM Studio와 Jan AI를 선택하며, GPT4All은 2025년 5월 이후 업데이트가 없습니다.
+- "원클릭 설치 도구"는 AI 엔진, 모델 다운로더, 화면을 하나의 패키지로 묶은 것이어서 Python 설정이나 컴파일이 필요 없습니다. 주요 차이는 명령줄과 창 방식, 소스 공개 여부, 프로젝트의 활동 수준입니다.
+- **Ollama**: 개발자용 — 명령줄, 로컬 API, 백그라운드 실행. macOS와 Windows에는 데스크톱 앱도 있습니다.
+- **LM Studio**: 데스크톱 앱을 원하는 사용자용 — 채팅, Hugging Face 모델 검색, 포트 1234 로컬 서버.
+- **Jan AI**: 오픈 소스 데스크톱 앱 — 대화가 컴퓨터의 파일로 저장되며 사용 통계는 동의한 경우에만 전송됩니다.
+- **GPT4All**: 문서 채팅(LocalDocs)이 있는 간단한 앱이지만 2025년 5월 27일 이후 업데이트가 없습니다.
+- 네 가지 모두 GGUF 파일을 사용하므로 내려받은 모델을 다시 활용할 수 있는 경우가 많습니다.
+- **Ollama:** v0.40.22(2026년 12월 5일), MIT, 포트 11434
+- **LM Studio:** 0.4.31(2026년 12월 9일), 비공개 소스, 개인·업무용 무료, 포트 1234
+- **Jan AI:** v0.8.8(2026년 10월 28일), Apache 2.0, 포트 1337
+- **GPT4All:** v3.10.0(2025년 2월 25일), 저장소 마지막 활동 2025년 5월 27일, MIT, 포트 4891
+- **Intel Mac:** Ollama는 CPU만 사용하며, LM Studio와 현재 Jan 버전은 로컬 모델에 Apple Silicon이 필요합니다
+- **엔진:** GGUF는 llama.cpp, Ollama와 LM Studio는 Apple Silicon에서 Apple MLX도 사용합니다
+- 로컬 LLM 도구의 "원클릭"이란 무엇입니까?
+- **원클릭 설치 도구는 추론 엔진, 모델 관리자, 화면(채팅 창, 로컬 API 또는 둘 다)을 한 번의 다운로드로 묶습니다.**
+- 이런 도구가 없으면 llama.cpp 빌드를 고르고, 모델 파일을 찾아 내려받고, 메모리 설정을 정하고, 파일을 직접 관리해야 합니다.
+- 네 도구의 차이는 주로 화면, 라이선스, 기본 개인정보 설정, 출시 빈도에 있습니다.
+- PromptQuorum은 이 네 도구를 서로 비교하는 속도 벤치마크를 수행하지 않았습니다. 속도는 엔진 버전, 모델 파일, 설정, 하드웨어에 따라 다릅니다.
+- Ollama 3단계: ollama.com/download에서 내려받아 설치한 뒤 터미널에서 ollama run qwen3:8b를 실행합니다. 로컬 API는 localhost:11434입니다.
+- **Ollama는 명령줄과 `http://localhost:11434`의 OpenAI 호환 API를 원하는 개발자에게 적합합니다.** 백그라운드 서비스로 실행됩니다. macOS와 Windows에는 텍스트 파일과 PDF를 끌어다 놓을 수 있는 채팅 앱도 있습니다.
+- `ollama pull qwen3.6:27b`처럼 명령 하나로 모델을 내려받습니다. macOS에서는 `~/.ollama/models`에 저장됩니다. 클라우드 모델과 웹 검색도 제공하므로, 로컬 전용으로 쓰려면 `OLLAMA_NO_CLOUD=1`을 설정하십시오. 화면 없는 서버용 공식 Docker 이미지(`ollama/ollama`)가 있습니다.
+- macOS 14+, Windows, Linux
+- ollama.com/library; GGUF import
+- NVIDIA, AMD, Apple (Metal/MLX)
+- # Linux (macOS / Windows: https://ollama.com/download)\ncurl -fsSL https://ollama.com/install.sh | sh\n\n# 작은 모델, RAM 약 8GB 컴퓨터용\nollama run qwen3:8b\n\n# 큰 모델(약 18GB 다운로드), GPU 또는 통합 메모리 약 24GB용\nollama run qwen3.6:27b
+- LM Studio가 초보자에게 좋은 이유는 무엇입니까?
+- **LM Studio는 내장 채팅, Hugging Face를 직접 검색하는 모델 검색, 로컬 서버를 갖춘 데스크톱 앱입니다.** 터미널이 필요 없습니다.
+- GGUF 파일을 불러오며 Apple Silicon에서는 MLX 모델도 지원합니다. 비공개 소스이고 개인·업무용으로 무료입니다. Intel Mac은 지원하지 않습니다.
+- macOS 14+ (Apple Silicon), Windows, Linux
+- Jan AI의 개인정보 보호 특징은 무엇입니까?
+- **Jan AI는 오픈 소스(Apache 2.0) 데스크톱 앱으로, 대화를 데이터 폴더에 JSON 및 JSONL 파일로 저장합니다.** 사용 통계는 선택 사항이며 첫 실행 때 고르고 설정에서 바꿀 수 있습니다.
+- Jan은 모델 허브와 포트 1337의 OpenAI 호환 서버를 제공하며 다른 제공업체에도 연결합니다. 실행 중인 Ollama의 모델을 쓰려면 기본 URL `http://localhost:11434/v1`인 사용자 지정 엔드포인트를 추가하십시오. 추가한 클라우드 제공업체로 보낸 내용은 컴퓨터를 벗어납니다. Mac의 현재 버전은 로컬 모델에 Apple Silicon이 필요합니다.
+- macOS 13.6+(Apple Silicon), Windows, Linux
+- **GPT4All은 Nomic AI의 간단한 데스크톱 앱이지만 최신 버전은 2025년 2월 25일의 v3.10.0이며, 저장소는 2025년 5월 27일 이후 활동이 없습니다.** 유지 관리되지 않을 수 있고 새 모델 파일은 로드되지 않을 수 있습니다.
+- LocalDocs는 컴퓨터의 폴더를 색인하여 자신의 파일에 대해 질문할 수 있게 합니다. API 서버는 기본적으로 꺼져 있으며, 켜면 내 컴퓨터의 4891 포트에서만 수신합니다.
+- Ollama, LM Studio, Jan AI, GPT4All 비교: 용도, 화면, 모델 출처, API 포트, 데이터 전송, 라이선스.
+- llama.cpp는 이 도구들의 GGUF 지원을 담당하는 오픈 소스 엔진입니다. 직접 사용할 수도 있습니다. 미리 빌드된 바이너리, 설치 스크립트, Docker 이미지, 내장 채팅 웹 앱이 있어 컴파일은 선택 사항입니다.
+- 엔진의 최신 기능, 컨텍스트 크기·GPU 레이어·배치 크기의 세밀한 제어, 자체 소프트웨어에 추론 내장이 필요하면 직접 사용하십시오. 그 외에는 네 가지 앱이 관리하기 쉽습니다.
+- 각 도구가 보내는 것: Jan AI는 동의 시에만, Ollama는 정책상 로컬 입력을 수집하지 않고, GPT4All 데이터 공유는 기본 꺼짐, LM Studio는 업데이트 확인과 검색어를 전송합니다.
+- **Ollama를 선택하십시오**: 로컬 모델을 스크립트나 애플리케이션에 연결하려는 경우. [Ollama 설치 방법](/ko/local-llms/how-to-install-ollama)을 참고하십시오.
+- **LM Studio를 선택하십시오**: Hugging Face 검색이 있는 데스크톱 앱을 원하는 경우. [LM Studio 설치 방법](/ko/local-llms/how-to-install-lm-studio)을 참고하십시오.
+- **Jan AI를 선택하십시오**: 대화를 읽을 수 있는 파일로 저장하는 오픈 소스 앱을 원하는 경우.
+- **GPT4All**은 LocalDocs가 필요하고 2025년 5월 27일 이후 업데이트가 없다는 점을 받아들일 때만 선택하십시오.
+- 한 컴퓨터에 여러 도구를 설치할 수 있습니다. 기본 포트는 다르지만 로드한 모델마다 메모리를 사용합니다.
+- 모델 설치는 첫 단계입니다. 다음은 좋은 프롬프트 작성입니다. [프롬프트 엔지니어링이란](/ko/prompt-engineering/what-is-prompt-engineering)부터 시작하십시오.
+- 로컬 LLM 설치 도구: 개인정보 보호와 규정 준수
+- **EU / GDPR / AI Act:** 모델을 로컬에서 실행하면 입력이 클라우드 모델 제공업체가 아닌 내 컴퓨터에서 처리됩니다. 데이터 보호 업무가 간단해질 수 있지만 그것만으로 적법해지지는 않습니다. 업데이트 확인, 모델 다운로드, 클라우드 기능을 점검하고 개인정보 보호 책임자와 상의하십시오. 개정된 EU AI Act에 따라 부속서 III 고위험 시스템 의무는 2027년 12월 2일부터 적용됩니다. 이 내용은 법률 자문이 아닙니다.
+- **일본 / APPI:** 로컬 추론은 해외 모델 제공업체로 입력을 보내지 않게 해 줍니다. 일본 개인정보보호법의 다른 의무는 그대로 적용됩니다.
+- **중국:** `ollama pull qwen3:8b`처럼 Qwen 모델을 사용할 수 있습니다. 로컬 처리는 데이터를 내부에 두는 데 도움이 되지만 그것만으로 데이터보안법이나 PIPL을 충족하지는 않습니다.
+- **로컬이면 아무것도 전송되지 않는다고 가정:** 업데이트 확인, 모델 검색, 다운로드는 네트워크를 사용하며 클라우드 기능은 입력을 서버로 보냅니다.
+- **메모리 한계 무시:** 설치 도구를 바꿔도 하드웨어에 올릴 수 있는 크기는 같습니다. 70B 모델은 16GB에 들어가지 않습니다.
+- **여러 도구에서 모델을 동시에 로드:** 포트는 다르지만(11434, 1234, 1337, 4891) RAM과 VRAM을 두고 경쟁합니다.
+- **보호 없이 로컬 API를 네트워크에 노출:** localhost로 두거나 먼저 인증과 방화벽을 추가하십시오.
+- **인지도만 보고 선택:** 마지막 버전 날짜를 확인하십시오. GPT4All은 2025년 2월 25일 이후 새 버전이 없습니다.
+- ⚠️ 아무것도 외부로 나가지 않는다는 증명이 필요하면 정책 문구에 의존하지 말고 방화벽이나 패킷 캡처로 발신 트래픽을 확인하십시오.
+- 예. MIT 라이선스 소프트웨어이며 자신의 하드웨어에서 모델을 실행하는 데 비용이 들지 않습니다. 선택 사항인 유료 클라우드 이용도 별도로 제공합니다.
+- Ollama는 오픈 소스이며 명령줄과 로컬 API가 중심이고 macOS·Windows에 간단한 앱이 있습니다. LM Studio는 채팅, Hugging Face 검색, 로컬 서버를 갖춘 비공개 소스 앱입니다.
+- Apple Silicon에서는 네 가지 모두 실행되며 Ollama와 LM Studio는 Apple MLX도 사용합니다. Intel Mac에서 Ollama는 CPU만 사용하고, LM Studio와 현재 Jan은 로컬 모델을 지원하지 않습니다.
+- 예. 기본 포트는 Ollama 11434, LM Studio 1234, Jan AI 1337, GPT4All 4891로 다릅니다. 로드한 모델마다 메모리를 쓰므로 필요 없는 것은 종료하십시오.
+- 개인정보 보호에서 Jan AI가 LM Studio보다 낫습니까?
+- Jan은 오픈 소스이고 사용 통계가 선택 사항이라 동작을 확인할 수 있습니다. LM Studio는 비공개 소스이며, 정책상 텔레메트리는 없지만 업데이트 확인과 모델 검색 때 앱 정보와 검색어를 보냅니다. 로컬 모델이면 두 앱 모두 대화가 기기에 남습니다.
+- 예. 장치 설정의 기본값은 "Auto"이며 Metal, CPU, GPU를 고르고 GPU 레이어 수를 지정할 수 있습니다.
+- 컴퓨터의 폴더를 색인하고 관련 구절을 로컬 모델에 전달하여 자신의 파일에 대해 질문할 수 있는 기능입니다.
+- 네 가지 설치 도구에서 같은 모델 파일을 쓸 수 있습니까?
+- 네 가지 모두 GGUF를 읽으므로 대개 가능하지만 모델 폴더는 각각 다릅니다. Ollama에서는 `FROM /path/to/file.gguf`가 있는 Modelfile을 만들고 `ollama create my-model`을 실행합니다.
+- 초보자에게는 Ollama, LM Studio, GPT4All 중 무엇이 좋습니까?
+- 완전한 데스크톱 앱을 원하면 LM Studio, 명령 하나나 간단한 채팅 앱이면 충분하면 Ollama가 좋습니다. GPT4All도 쉽지만 2025년 5월 27일 이후 업데이트가 없습니다.
+- LM Studio vs Jan AI vs Ollama — 2026년에 무엇을 골라야 합니까?
+- 세련된 화면에서 Hugging Face를 검색하려면 LM Studio, 오픈 소스 앱은 Jan AI, 명령줄과 API는 Ollama입니다. 세 가지 모두 활발히 출시되고 있습니다.
+- Ollama, LM Studio, GPT4All, llama.cpp는 어떻게 다릅니까?
+- llama.cpp는 GGUF를 실행하는 기반 엔진이며, 나머지 세 가지는 모델 관리와 화면을 더한 것입니다.
+- Ollama는 오픈 소스이며 라이선스는 무엇입니까?
+- 예, MIT 라이선스입니다([github.com/ollama/ollama](https://github.com/ollama/ollama)). 개인정보 처리방침은 로컬 실행 시 입력과 응답을 수집하지 않는다고 하며, 제한된 기기·사용 메타데이터는 수집할 수 있다고 밝힙니다.
+- 예. 앱과 로컬 모델을 내려받으면 인터넷 없이 채팅할 수 있습니다. 다운로드, 업데이트, 웹 검색, 클라우드 모델에는 연결이 필요합니다.
+- VS Code나 Cursor에는 어떤 도구가 좋습니까?
+- Ollama와 LM Studio는 Continue 같은 확장 기능이 쓸 수 있는 OpenAI 호환 엔드포인트를 제공합니다. [VS Code·Cursor에서 로컬 LLM](/ko/local-llms/local-llms-with-vscode-cursor)을 참고하십시오.
+- 규제 대상 데이터(GDPR, HIPAA)에 로컬 LLM을 쓸 수 있습니까?
+- 로컬 추론이 도움이 될 수 있지만 설치 도구만으로 규정을 준수할 수는 없습니다. 접근 통제, 로그, 법률 검토, 트래픽 점검이 여전히 필요합니다.
+- 서버에는 보통 Ollama나 llama.cpp를 쓰며, 데스크톱 앱은 단일 사용자용입니다. 다른 사람에게 열기 전에 인증과 모니터링을 추가하십시오.
+- 최신 버전은 2025년 2월 25일의 v3.10.0이며 저장소는 2025년 5월 27일 이후 활동이 없습니다. 보관 처리되지는 않았지만 유지 관리되지 않을 수 있다고 보십시오.
+- Jan AI와 Ollama를 함께 쓸 수 있습니까?
+- 예. Jan에서 기본 URL `http://localhost:11434/v1`인 OpenAI 호환 엔드포인트를 추가하면 Ollama가 제공하는 모델과 대화할 수 있습니다.
+- 화면 없는 서버에서 Ollama를 실행할 수 있습니까?
+- 예. Linux 설치 스크립트나 공식 Docker 이미지 `ollama/ollama`를 사용하십시오. API에는 로그인 기능이 없으므로 11434 포트를 인터넷에 노출하지 마십시오.
+- Ollama, GitHub Releases: [github.com/ollama/ollama/releases](https://github.com/ollama/ollama/releases) -- 버전, 출시일, MIT 라이선스
+- Ollama Docs, FAQ: [docs.ollama.com/faq](https://docs.ollama.com/faq) -- 클라우드 기능, 모델 저장 위치, 클라우드 끄기
+- LM Studio, Privacy Policy: [lmstudio.ai/privacy](https://lmstudio.ai/privacy) -- 텔레메트리 관련 설명과 전송 데이터
+- Jan Docs, Privacy: [docs.jan.ai/desktop/privacy](https://docs.jan.ai/desktop/privacy) -- 선택적 사용 통계와 로컬 데이터
+- GPT4All, GitHub Releases: [github.com/nomic-ai/gpt4all/releases](https://github.com/nomic-ai/gpt4all/releases) -- 최신 버전과 저장소 활동
+- llama.cpp, GitHub: [github.com/ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp) -- 엔진, 설치 방법, 라이선스
+- 명령줄, 데스크톱 앱, localhost:11434 API. MIT 라이선스, 개발자용.
+- Hugging Face 검색이 있는 데스크톱 앱, localhost:1234 API. 비공개 소스, 무료.
+- 오픈 소스 데스크톱 앱(Apache 2.0), localhost:1337 API, 통계는 선택 사항.
+- LocalDocs가 있는 데스크톱 앱, MIT 라이선스. 2025년 5월 27일 이후 업데이트 없음.
+
+## 2026-12-13 (vs origin/main)
+- ⚠️ GPT4All has had no update since May 27, 2025, so it may be unmaintained — check before relying on it. Ollama, LM Studio, Jan AI and GPT4All let you run local LLMs without compiling anything: each has an installer and downloads models for you. The right choice depends on whether you want a termina
+- Side-by-side comparison of Ollama, LM Studio, Jan AI, GPT4All, and raw llama.cpp for 2026: interface, model sources, API ports, privacy, and which to pick.
+- Ollama vs LM Studio vs Jan AI vs GPT4All — which local LLM installer? Comparison table, privacy facts, and install commands.
+- **Ollama, LM Studio, Jan AI and GPT4All run local LLMs without manual setup. Ollama suits developers, LM Studio suits people who want a desktop app with Hugging Face search, Jan AI is an open-source desktop app, and GPT4All is simple but has had no update since May 27, 2025.**
+- Which local LLM installer should you use: Ollama, LM Studio, Jan AI, or GPT4All?
+- Use Ollama for scripts and code (API on port 11434), LM Studio for a desktop app with Hugging Face model search (port 1234), and Jan AI for an open-source desktop app (port 1337). GPT4All still works and is simple, but it has had no update since May 27, 2025.
+- Ollama: terminal, desktop app on macOS and Windows, API on port 11434, MIT
+- LM Studio: desktop app, free but closed source, API on port 1234
+- Jan AI: open source (Apache 2.0), analytics only if you opt in, API on port 1337
+- GPT4All: MIT, built-in LocalDocs, no update since May 27, 2025
+- All four can run GGUF model files
+- Four local LLM installers at a glance: Ollama (port 11434), LM Studio (port 1234), Jan AI (port 1337) and GPT4All (port 4891), with licence and data-sharing defaults.
+- Ollama, LM Studio, Jan AI and GPT4All install a local LLM without compiling code: Ollama is the usual pick for developers, LM Studio and Jan AI for desktop chat, and GPT4All has had no update since May 2025.
+- A "one-click installer" puts the AI engine, the model downloader and the interface into one package, so you do not configure Python or compile code. The main differences are command line or window, open or closed source, and how actively the project is maintained.
+- **Ollama**: for developers — command line, local API, runs in the background; desktop app on macOS and Windows.
+- **LM Studio**: for people who want a desktop app — chat, Hugging Face model search, local server on port 1234.
+- **Jan AI**: open-source desktop app — chats stored as files on your computer, analytics only if you opt in.
+- **GPT4All**: simple desktop app with LocalDocs document chat — but no update since May 27, 2025.
+- All four can use GGUF model files, so you can often reuse a downloaded model instead of fetching it again.
+- **Ollama:** v0.40.22 (December 5, 2026), MIT, port 11434
+- **LM Studio:** 0.4.31 (December 9, 2026), closed source, free for personal and business use, port 1234
+- **Jan AI:** v0.8.8 (October 28, 2026), Apache 2.0, port 1337
+- **GPT4All:** v3.10.0 (February 25, 2025), last repository activity May 27, 2025, MIT, port 4891
+- **Intel Macs:** Ollama runs on CPU only; LM Studio and current Jan versions require Apple Silicon for local models
+- **Engines:** llama.cpp for GGUF files; Ollama and LM Studio also use Apple MLX on Apple Silicon
+- **A one-click local LLM installer bundles the inference engine, a model manager and an interface (chat window, local API, or both) into a single download.**
+- Without such a tool you would pick a llama.cpp build, find and download model files, choose memory settings and manage the files yourself.
+- The four tools here differ mainly in interface, licence, privacy defaults and release activity.
+- PromptQuorum has not run a speed benchmark of these four tools against each other. Speed depends on the engine version, the model file, the settings and your hardware.
+- Ollama in three steps: download it from ollama.com/download, install it, then run ollama run qwen3:8b in a terminal. The local API is at localhost:11434.
+- **Ollama fits developers who want a command line and an OpenAI-compatible API at `http://localhost:11434`.** It runs as a background service. On macOS and Windows it also has a desktop app for chat, including dropping in text files and PDFs.
+- You pull a model with one command, for example `ollama pull qwen3.6:27b`. On macOS models are stored in `~/.ollama/models`. Ollama also offers cloud models and web search; for a local-only setup set `OLLAMA_NO_CLOUD=1`. An official Docker image (`ollama/ollama`) is available for servers without a sc
+- macOS 14+, Windows, Linux
+- Terminal, desktop app, REST API
+- ollama.com/library; GGUF import
+- NVIDIA, AMD, Apple (Metal/MLX)
+- # Linux (macOS / Windows: https://ollama.com/download)\ncurl -fsSL https://ollama.com/install.sh | sh\n\n# Smaller model, for machines with about 8 GB RAM\nollama run qwen3:8b\n\n# Larger model (about 18 GB download), for about 24 GB of GPU or unified memory\nollama run qwen3.6:27b
+- Why Is LM Studio Good for Beginners?
+- **LM Studio is a desktop app with built-in chat, a model search that reads Hugging Face directly, and a local server.** No terminal is needed.
+- It can load GGUF files, and MLX models on Apple Silicon. LM Studio is closed source and free for personal and business use. Intel Macs are not supported.
+- macOS 14+ (Apple Silicon), Windows, Linux
+- Desktop app, local server
+- What Does Jan AI Offer for Privacy?
+- **Jan AI is an open-source desktop app (Apache 2.0) that keeps chats as JSON and JSONL files in its data folder.** Analytics are opt-in: you choose on first launch and can change it in Settings.
+- Jan has a model hub, an OpenAI-compatible server on port 1337, and can connect to other providers. To use models from a running Ollama, add a custom endpoint with the base URL `http://localhost:11434/v1`. Prompts sent to a cloud provider you add leave your computer. Current versions need Apple Silic
+- macOS 13.6+ (Apple Silicon), Windows, Linux
+- Is GPT4All Still a Good Choice?
+- **GPT4All is a simple desktop app from Nomic AI, but the newest version, v3.10.0, dates from February 25, 2025, and the repository has had no activity since May 27, 2025.** It may be unmaintained, and newer model files may not load.
+- It includes LocalDocs, which indexes a folder on your computer so you can ask questions about your files. Its API server is off by default; when enabled it listens on port 4891 on your own machine only.
+- Built-in list, GGUF files
+- localhost:4891 (off by default)
+- Comparison of Ollama, LM Studio, Jan AI and GPT4All: use case, interface, model source, API port, data sharing and licence.
+- Desktop use, model search
+- llama.cpp is the open-source engine behind GGUF support in these tools. You can also use it directly: it offers prebuilt binaries, install scripts, Docker images and a built-in chat web app, so compiling is optional.
+- Use it directly if you want the newest engine features, fine control over context size, GPU layers and batch size, or to embed inference in your own software. Otherwise one of the four apps is easier to manage.
+- What each tool sends: Jan AI analytics are opt-in, Ollama says it does not collect local prompts, GPT4All data sharing is off by default, LM Studio sends update checks and model searches.
+- **Choose Ollama** if you want to script or connect local models to applications. See [How to Install Ollama](/local-llms/how-to-install-ollama).
+- **Choose LM Studio** if you want a desktop app with Hugging Face model search. See [How to Install LM Studio](/local-llms/how-to-install-lm-studio).
+- **Choose Jan AI** if you want an open-source desktop app with chats stored in readable files.
+- **Choose GPT4All** only if you want its LocalDocs feature and accept that it has had no update since May 27, 2025.
+- You can install several tools on one computer. They use different default ports, but each loaded model takes its own memory.
+- Installing a model is step one. Writing good prompts is step two: start with [what is prompt engineering](https://www.promptquorum.com/prompt-engineering/what-is-prompt-engineering).
+- Local LLM Installers: Privacy and Compliance Context
+- **EU / GDPR / AI Act:** When a model runs locally, prompts are processed on your own machine and not by a cloud model provider. That can simplify data-protection work, but it does not by itself make a use compliant. Check update checks, model downloads and any cloud features, and ask your data prote
+- **Japan / APPI:** Local inference avoids sending prompts to a model provider abroad. Other obligations under the Act on the Protection of Personal Information still apply.
+- **China:** Qwen models are available for these tools, for example `ollama pull qwen3:8b`. Local processing helps keep data in place but does not by itself satisfy the Data Security Law or PIPL.
+- **Assuming local means nothing is ever sent:** update checks, model search and downloads use the network, and cloud features send prompts to a server.
+- **Ignoring memory limits:** a one-click installer does not change what your hardware can hold. A 70B model will not fit in 16 GB.
+- **Running several tools with models loaded at once:** ports differ (11434, 1234, 1337, 4891), but the models compete for RAM and VRAM.
+- **Exposing a local API to the network without protection:** keep servers on localhost, or add authentication and a firewall first.
+- **Choosing by popularity alone:** check the date of the last release. GPT4All has had none since February 25, 2025.
+- ⚠️ If compliance requires proof that nothing leaves your computer, check outbound traffic with a firewall or packet capture instead of relying on a policy text.
+- Yes. The software is MIT-licensed and running models on your own hardware costs nothing. Ollama also offers optional paid cloud use, which is separate.
+- Ollama is open source and built around a command line and local API, with a simple desktop app on macOS and Windows. LM Studio is a closed-source desktop app with chat, Hugging Face model search and a local server.
+- On Apple Silicon all four run; Ollama and LM Studio can also use Apple MLX. On Intel Macs, Ollama runs on CPU only, while LM Studio and current Jan versions do not support local models.
+- Yes. Default ports differ: Ollama 11434, LM Studio 1234, Jan AI 1337, GPT4All 4891. Each loaded model uses its own memory, so close the ones you do not need.
+- Jan is open source and its analytics are opt-in, so its behaviour can be inspected. LM Studio is closed source; its policy says the app has no telemetry, but update checks and model search send app information and search queries. With local models, chats stay on your device in both.
+- Yes. The device setting defaults to Auto, and you can choose Metal, CPU or GPU and set the number of GPU layers.
+- LocalDocs indexes a folder on your computer and passes relevant passages to the local model, so you can ask questions about your own files.
+- Often yes, because all four can read GGUF files, though each has its own model folder. In Ollama, write a Modelfile with `FROM /path/to/file.gguf` and run `ollama create my-model`.
+- LM Studio is a good start if you want a full desktop app, and Ollama if you are happy with one command or its simple chat app. GPT4All is easy too, but has had no update since May 27, 2025.
+- LM Studio for Hugging Face model search in a polished window, Jan AI for an open-source desktop app, Ollama for a command line and API. All three are actively released.
+- llama.cpp is the underlying engine for GGUF files. The other three add model management and an interface on top of it.
+- Yes, Ollama is MIT-licensed ([github.com/ollama/ollama](https://github.com/ollama/ollama)). Its privacy policy says it does not collect your prompts or responses when you run models locally, though it may collect limited device and usage metadata.
+- Do these tools work offline after setup?
+- Yes. Once the app and a local model are downloaded, chat works without internet. Downloads, updates, web search and cloud models need a connection.
+- Which tool works best with VS Code or Cursor?
+- Ollama and LM Studio both expose OpenAI-compatible endpoints that editor extensions such as Continue can use. See [local LLMs with VS Code and Cursor](/local-llms/local-llms-with-vscode-cursor).
+- Can I use local LLMs for regulated data such as GDPR or HIPAA cases?
+- Local inference can help, but no installer makes you compliant on its own. You still need access control, logging, legal review and a check of network traffic.
+- Can these tools be used in production?
+- Ollama or llama.cpp are the usual choices for a server; the desktop apps are aimed at single users. Add authentication and monitoring before others can reach it.
+- Is GPT4All still maintained?
+- The newest version, v3.10.0, dates from February 25, 2025, and the repository shows no activity since May 27, 2025. The project has not archived it, but treat it as possibly unmaintained.
+- Can Jan AI and Ollama be used together?
+- Yes. In Jan, add a custom OpenAI-compatible endpoint with the base URL `http://localhost:11434/v1`. Jan then chats with the models your Ollama serves.
+- Can I run Ollama on a server without a screen?
+- Yes. Use the Linux install script or the official `ollama/ollama` Docker image. The API has no built-in login, so do not expose port 11434 to the internet.
+- Ollama, GitHub Releases: [github.com/ollama/ollama/releases](https://github.com/ollama/ollama/releases) -- versions, release dates and MIT licence
+- Ollama Docs, FAQ: [docs.ollama.com/faq](https://docs.ollama.com/faq) -- cloud features, model storage, how to disable cloud
+- LM Studio, Privacy Policy: [lmstudio.ai/privacy](https://lmstudio.ai/privacy) -- telemetry statement and data sent
+- Jan Docs, Privacy: [docs.jan.ai/desktop/privacy](https://docs.jan.ai/desktop/privacy) -- opt-in analytics and local data
+- GPT4All, GitHub Releases: [github.com/nomic-ai/gpt4all/releases](https://github.com/nomic-ai/gpt4all/releases) -- latest release and repository activity
+- llama.cpp, GitHub: [github.com/ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp) -- engine, installation options, licence
+- Command line, desktop app and API on localhost:11434. MIT licence. For developers.
+- Desktop app with Hugging Face search and API on localhost:1234. Closed source, free.
+- Open-source desktop app (Apache 2.0), API on localhost:1337, opt-in analytics.
+- Desktop app with LocalDocs, MIT licence. No update since May 27, 2025.
+- The slide deck below covers: Ollama vs LM Studio vs Jan AI vs GPT4All comparison, API ports (11434, 1234, 1337, 4891), privacy facts, and install steps. Download the PDF as a local LLM installer reference card.
+- ⚠️ GPT4All no recibe actualizaciones desde el 27 de mayo de 2025, por lo que puede estar sin mantenimiento: compruébalo antes de depender de él. Ollama, LM Studio, Jan AI y GPT4All te permiten ejecutar LLM locales sin compilar nada: cada uno tiene instalador y descarga los modelos por ti. La elecció
+- Comparativa 2026 de Ollama, LM Studio, Jan AI y GPT4All: interfaz, origen de los modelos, puertos API, privacidad, comandos de instalación y cuál elegir.
+- Ollama vs LM Studio vs Jan AI vs GPT4All — ¿cuál instalador de LLM local? Tabla comparativa, datos de privacidad y comandos de instalación.
+- **Ollama, LM Studio, Jan AI y GPT4All ejecutan LLM locales sin configuración manual. Ollama encaja con desarrolladores, LM Studio con quien quiere una app de escritorio con búsqueda en Hugging Face, Jan AI es una app de código abierto y GPT4All es sencillo, pero no se actualiza desde el 27 de mayo d
+- ¿Qué instalador de LLM local conviene usar: Ollama, LM Studio, Jan AI o GPT4All?
+- Usa Ollama para scripts y código (API en el puerto 11434), LM Studio para una app de escritorio con búsqueda de modelos en Hugging Face (puerto 1234) y Jan AI para una app de código abierto (puerto 1337). GPT4All sigue funcionando y es sencillo, pero no se actualiza desde el 27 de mayo de 2025.
+- Ollama: terminal, app de escritorio en macOS y Windows, API en el puerto 11434, MIT
+- LM Studio: app de escritorio gratuita pero de código cerrado, API en el puerto 1234
+- Jan AI: código abierto (Apache 2.0), analítica solo si aceptas, API en el puerto 1337
+- GPT4All: MIT, LocalDocs integrado, sin actualizaciones desde el 27 de mayo de 2025
+- Los cuatro pueden ejecutar archivos de modelo GGUF
+- Cuatro instaladores de LLM local: Ollama (puerto 11434), LM Studio (puerto 1234), Jan AI (puerto 1337) y GPT4All (puerto 4891), con licencia y envío de datos.
+- Ollama, LM Studio, Jan AI y GPT4All instalan un LLM local sin compilar código: Ollama es la elección habitual de los desarrolladores, LM Studio y Jan AI para chatear en el escritorio, y GPT4All no se actualiza desde mayo de 2025.
+- Un «instalador de un clic» reúne el motor de IA, el descargador de modelos y la interfaz en un paquete, así que no configuras Python ni compilas. Las principales diferencias: línea de comandos o ventana, código abierto o cerrado y lo activo que está el proyecto.
+- **Ollama**: para desarrolladores: línea de comandos, API local, se ejecuta en segundo plano; app de escritorio en macOS y Windows.
+- **LM Studio**: para quien quiere una app de escritorio: chat, búsqueda de modelos en Hugging Face y servidor local en el puerto 1234.
+- **Jan AI**: app de escritorio de código abierto: los chats son archivos en tu equipo y la analítica solo se activa si aceptas.
+- **GPT4All**: app sencilla con chat sobre documentos (LocalDocs), pero sin actualizaciones desde el 27 de mayo de 2025.
+- Los cuatro pueden usar archivos GGUF, así que a menudo puedes reutilizar un modelo ya descargado.
+- **Ollama:** v0.40.22 (5 de diciembre de 2026), MIT, puerto 11434
+- **LM Studio:** 0.4.31 (9 de diciembre de 2026), código cerrado, gratis para uso personal y profesional, puerto 1234
+- **Jan AI:** v0.8.8 (28 de octubre de 2026), Apache 2.0, puerto 1337
+- **GPT4All:** v3.10.0 (25 de febrero de 2025), última actividad en el repositorio el 27 de mayo de 2025, MIT, puerto 4891
+- **Mac con Intel:** Ollama funciona solo con CPU; LM Studio y las versiones actuales de Jan requieren Apple Silicon para modelos locales
+- **Motores:** llama.cpp para GGUF; Ollama y LM Studio también usan Apple MLX en Apple Silicon
+- ¿Qué hace que un instalador de LLM local sea de «un clic»?
+- **Un instalador de un clic reúne en una sola descarga el motor de inferencia, un gestor de modelos y una interfaz (chat, API local o ambas).**
+- Sin una herramienta así tendrías que elegir una compilación de llama.cpp, buscar y descargar modelos, ajustar la memoria y gestionar los archivos tú mismo.
+- Las cuatro herramientas se diferencian sobre todo en interfaz, licencia, privacidad predeterminada y ritmo de publicaciones.
+- PromptQuorum no ha hecho una prueba de velocidad comparando estas cuatro herramientas. La velocidad depende de la versión del motor, el archivo del modelo, los ajustes y tu hardware.
+- Ollama en tres pasos: descárgalo de ollama.com/download, instálalo y ejecuta ollama run qwen3:8b en la terminal. La API local está en localhost:11434.
+- **Ollama encaja con desarrolladores que quieren línea de comandos y una API compatible con OpenAI en `http://localhost:11434`.** Se ejecuta como servicio en segundo plano. En macOS y Windows también tiene una app de chat en la que puedes soltar archivos de texto y PDF.
+- Descargas un modelo con un comando, por ejemplo `ollama pull qwen3.6:27b`. En macOS los modelos se guardan en `~/.ollama/models`. Ollama también ofrece modelos en la nube y búsqueda web; para un uso solo local define `OLLAMA_NO_CLOUD=1`. Para servidores sin pantalla hay una imagen oficial de Docker 
+- macOS 14+, Windows, Linux
+- ollama.com/library; GGUF import
+- NVIDIA, AMD, Apple (Metal/MLX)
+- # Linux (macOS / Windows: https://ollama.com/download)\ncurl -fsSL https://ollama.com/install.sh | sh\n\n# Modelo más pequeño, para equipos con unos 8 GB de RAM\nollama run qwen3:8b\n\n# Modelo más grande (unos 18 GB de descarga), para unos 24 GB de memoria de GPU o unificada\nollama run qwen3.6:27b
+- ¿Por qué LM Studio es bueno para principiantes?
+- **LM Studio es una app de escritorio con chat integrado, búsqueda de modelos directamente en Hugging Face y servidor local.** No hace falta terminal.
+- Carga archivos GGUF y, en Apple Silicon, modelos MLX. LM Studio es de código cerrado y gratuito para uso personal y profesional. No admite Mac con Intel.
+- macOS 14+ (Apple Silicon), Windows, Linux
+- App de escritorio, servidor local
+- ¿Qué ofrece Jan AI en privacidad?
+- **Jan AI es una app de escritorio de código abierto (Apache 2.0) que guarda los chats como archivos JSON y JSONL en su carpeta de datos.** La analítica es voluntaria: eliges en el primer arranque y puedes cambiarlo en Ajustes.
+- Jan tiene un catálogo de modelos, un servidor compatible con OpenAI en el puerto 1337 y puede conectarse a otros proveedores. Para usar los modelos de un Ollama en marcha, añade un endpoint propio con la URL base `http://localhost:11434/v1`. Lo que envíes a un proveedor en la nube que añadas sale de
+- macOS 13.6+ (Apple Silicon), Windows, Linux
+- App de escritorio, servidor API
+- ¿Sigue siendo GPT4All una buena opción?
+- **GPT4All es una app sencilla de Nomic AI, pero su última versión es la v3.10.0 del 25 de febrero de 2025 y el repositorio no tiene actividad desde el 27 de mayo de 2025.** Puede estar sin mantenimiento y quizá no cargue modelos más nuevos.
+- Incluye LocalDocs, que indexa una carpeta de tu equipo para que preguntes sobre tus archivos. Su servidor API está desactivado por defecto; si lo activas, escucha solo en tu equipo, en el puerto 4891.
+- Lista propia, archivos GGUF
+- localhost:4891 (desactivado)
+- Comparativa de Ollama, LM Studio, Jan AI y GPT4All: uso, interfaz, origen de modelos, puerto API, envío de datos y licencia.
+- Escritorio, buscar modelos
+- Chat sencillo con documentos
+- Sin telemetría según política
+- llama.cpp es el motor de código abierto detrás del soporte GGUF de estas herramientas. También puedes usarlo directamente: ofrece binarios ya compilados, scripts de instalación, imágenes Docker y una app web de chat integrada, así que compilar es opcional.
+- Úsalo directamente si quieres las novedades del motor, controlar al detalle el contexto, las capas de GPU y el tamaño de lote, o integrar la inferencia en tu software. Si no, una de las cuatro apps es más fácil de gestionar.
+- Qué envía cada herramienta: Jan AI solo con permiso, Ollama afirma no recoger consultas locales, GPT4All no comparte datos por defecto, LM Studio envía actualizaciones y búsquedas.
+- ¿Qué instalador de un clic elegir?
+- **Elige Ollama** si quieres automatizar o conectar modelos locales a aplicaciones. Consulta [Cómo instalar Ollama](/es/local-llms/how-to-install-ollama).
+- **Elige LM Studio** si quieres una app de escritorio con búsqueda en Hugging Face. Consulta [Cómo instalar LM Studio](/es/local-llms/how-to-install-lm-studio).
+- **Elige Jan AI** si quieres una app de código abierto con chats en archivos legibles.
+- **Elige GPT4All** solo si quieres LocalDocs y aceptas que no se actualiza desde el 27 de mayo de 2025.
+- Puedes instalar varias herramientas en un equipo. Usan puertos distintos, pero cada modelo cargado ocupa su propia memoria.
+- Instalar un modelo es el primer paso. El segundo es escribir buenos prompts: empieza con [qué es el prompt engineering](/es/prompt-engineering/what-is-prompt-engineering).
+- Instaladores de LLM local: privacidad y cumplimiento
+- **UE / RGPD / Reglamento de IA:** Cuando el modelo se ejecuta en local, las consultas se procesan en tu equipo y no en un proveedor de modelos en la nube. Eso puede simplificar la protección de datos, pero por sí solo no hace que un uso cumpla la ley. Revisa las comprobaciones de actualizaciones, la
+- **Japón / APPI:** La inferencia local evita enviar consultas a un proveedor de modelos en el extranjero. El resto de obligaciones de la ley japonesa de protección de datos siguen vigentes.
+- **China:** Hay modelos Qwen para estas herramientas, por ejemplo `ollama pull qwen3:8b`. El procesamiento local ayuda a no sacar los datos, pero por sí solo no cumple la Ley de Seguridad de Datos ni la PIPL.
+- **Creer que «local» significa que nunca se envía nada:** las actualizaciones, la búsqueda y las descargas usan la red, y las funciones en la nube envían consultas a un servidor.
+- **Ignorar los límites de memoria:** un instalador no cambia lo que cabe en tu hardware. Un modelo 70B no entra en 16 GB.
+- **Tener varias herramientas con modelos cargados a la vez:** los puertos difieren (11434, 1234, 1337, 4891), pero los modelos compiten por RAM y VRAM.
+- **Exponer una API local a la red sin protección:** deja el servidor en localhost o añade antes autenticación y cortafuegos.
+- **Elegir solo por popularidad:** mira la fecha de la última versión. GPT4All no publica ninguna desde el 25 de febrero de 2025.
+- ⚠️ Si el cumplimiento exige demostrar que nada sale de tu equipo, revisa el tráfico saliente con un cortafuegos o una captura de paquetes en lugar de fiarte del texto de una política.
+- Sí. El software tiene licencia MIT y ejecutar modelos en tu propio hardware no cuesta nada. Ollama ofrece además un uso en la nube de pago opcional.
+- Ollama es de código abierto y gira en torno a la línea de comandos y la API local, con una app sencilla en macOS y Windows. LM Studio es una app de código cerrado con chat, búsqueda en Hugging Face y servidor local.
+- En Apple Silicon funcionan los cuatro; Ollama y LM Studio pueden usar además Apple MLX. En Mac con Intel, Ollama usa solo CPU, y LM Studio y las versiones actuales de Jan no admiten modelos locales.
+- ¿Puedo ejecutar varios instaladores a la vez?
+- Sí. Los puertos por defecto difieren: Ollama 11434, LM Studio 1234, Jan AI 1337, GPT4All 4891. Cada modelo cargado usa su memoria, así que cierra los que no necesites.
+- ¿Jan AI es mejor que LM Studio en privacidad?
+- Jan es de código abierto y su analítica es voluntaria, así que se puede inspeccionar. LM Studio es de código cerrado; su política dice que la app no tiene telemetría, pero las actualizaciones y la búsqueda envían datos de la app y las consultas. Con modelos locales, los chats no salen de tu equipo e
+- ¿GPT4All admite aceleración por GPU?
+- Sí. El ajuste de dispositivo está en «Auto» por defecto y puedes elegir Metal, CPU o GPU y el número de capas en GPU.
+- LocalDocs indexa una carpeta de tu equipo y pasa los fragmentos relevantes al modelo local, para preguntar sobre tus propios archivos.
+- ¿Puedo usar los mismos archivos de modelo en los cuatro?
+- A menudo sí, porque los cuatro leen GGUF, aunque cada uno tiene su carpeta. En Ollama, crea un Modelfile con `FROM /ruta/al/archivo.gguf` y ejecuta `ollama create mi-modelo`.
+- LM Studio es un buen comienzo si quieres una app completa, y Ollama si te basta un comando o su chat sencillo. GPT4All también es fácil, pero no se actualiza desde el 27 de mayo de 2025.
+- LM Studio para buscar modelos en Hugging Face desde una interfaz pulida, Jan AI para una app de código abierto y Ollama para línea de comandos y API. Los tres publican versiones activamente.
+- Ollama vs LM Studio vs GPT4All vs llama.cpp: ¿en qué se diferencian?
+- llama.cpp es el motor subyacente para archivos GGUF. Los otros tres añaden gestión de modelos e interfaz.
+- ¿Es Ollama de código abierto y qué licencia usa?
+- Sí, Ollama tiene licencia MIT ([github.com/ollama/ollama](https://github.com/ollama/ollama)). Su política de privacidad dice que no recopila tus consultas ni respuestas en uso local, aunque puede recoger metadatos limitados del dispositivo y de uso.
+- ¿Funcionan sin conexión tras la configuración?
+- Sí. Con la app y un modelo local descargados, el chat funciona sin internet. Las descargas, actualizaciones, búsqueda web y modelos en la nube necesitan conexión.
+- ¿Qué herramienta va mejor con VS Code o Cursor?
+- Ollama y LM Studio exponen endpoints compatibles con OpenAI que extensiones como Continue pueden usar. Consulta [LLM locales con VS Code y Cursor](/es/local-llms/local-llms-with-vscode-cursor).
+- ¿Puedo usar LLM locales con datos regulados (RGPD, HIPAA)?
+- La inferencia local puede ayudar, pero ningún instalador te hace cumplir por sí solo. Siguen haciendo falta control de acceso, registros, revisión legal y vigilancia del tráfico.
+- ¿Se pueden usar estas herramientas en producción?
+- Para servidores se suelen usar Ollama o llama.cpp; las apps de escritorio están pensadas para un solo usuario. Añade autenticación y monitorización antes de abrir el acceso.
+- ¿Sigue manteniéndose GPT4All?
+- Su última versión es la v3.10.0 del 25 de febrero de 2025 y el repositorio no muestra actividad desde el 27 de mayo de 2025. No está archivado, pero considéralo posiblemente sin mantenimiento.
+- ¿Se pueden usar juntos Jan AI y Ollama?
+- Sí. En Jan, añade un endpoint compatible con OpenAI con la URL base `http://localhost:11434/v1`. Jan chateará con los modelos que sirva tu Ollama.
+- ¿Puedo ejecutar Ollama en un servidor sin pantalla?
+- Sí, con el script de instalación para Linux o la imagen Docker oficial `ollama/ollama`. La API no tiene inicio de sesión, así que no expongas el puerto 11434 a internet.
+- Ollama, GitHub Releases: [github.com/ollama/ollama/releases](https://github.com/ollama/ollama/releases) -- versiones, fechas y licencia MIT
+- Ollama Docs, FAQ: [docs.ollama.com/faq](https://docs.ollama.com/faq) -- funciones en la nube, almacenamiento y cómo desactivar la nube
+- LM Studio, Privacy Policy: [lmstudio.ai/privacy](https://lmstudio.ai/privacy) -- declaración sobre telemetría y datos enviados
+- Jan Docs, Privacy: [docs.jan.ai/desktop/privacy](https://docs.jan.ai/desktop/privacy) -- analítica voluntaria y datos locales
+- GPT4All, GitHub Releases: [github.com/nomic-ai/gpt4all/releases](https://github.com/nomic-ai/gpt4all/releases) -- última versión y actividad del repositorio
+- llama.cpp, GitHub: [github.com/ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp) -- motor, formas de instalación y licencia
+- Línea de comandos, app de escritorio y API en localhost:11434. Licencia MIT. Para desarrolladores.
+- App de escritorio con búsqueda en Hugging Face y API en localhost:1234. Código cerrado, gratis.
+- App de código abierto (Apache 2.0), API en localhost:1337, analítica voluntaria.
+- App con LocalDocs, licencia MIT. Sin actualizaciones desde el 27 de mayo de 2025.
+- La presentación compara Ollama, LM Studio, Jan AI y GPT4All: puertos API (11434, 1234, 1337, 4891), datos de privacidad y pasos de instalación. Descarga el PDF como tarjeta de referencia de instaladores de LLM local.
+- ⚠️ لم يحصل GPT4All على أي تحديث منذ 27 مايو 2025، وقد يكون بلا صيانة، فتحقّق قبل الاعتماد عليه. تتيح لك Ollama وLM Studio وJan AI وGPT4All تشغيل نماذج LLM محلياً دون تجميع أي شيفرة: لكلٍّ منها مثبّت وينزّل النماذج نيابةً عنك. يتوقف الاختيار على رغبتك في طرفية أو تطبيق سطح مكتب، وحاجتك إلى API محلي، 
+- مقارنة ⁨2026⁩ بين ⁨Ollama⁩ و⁨LM Studio⁩ و⁨Jan AI⁩ و⁨GPT4All⁩ و⁨llama.cpp⁩ الخام: الواجهة ومصادر النماذج ومنافذ ⁨API⁩ والخصوصية وأوامر التثبيت وأيها تختار.
+- ⁨Ollama⁩ مقابل ⁨LM Studio⁩ مقابل ⁨Jan AI⁩ مقابل ⁨GPT4All⁩ — أي مثبّت ⁨LLM⁩ محلي؟ جدول مقارنة ومعلومات الخصوصية وأوامر تثبيت.
+- **تشغّل Ollama وLM Studio وJan AI وGPT4All نماذج LLM محلياً دون إعداد يدوي. يناسب Ollama المطورين، وLM Studio من يريد تطبيق سطح مكتب مع بحث في Hugging Face، وJan AI تطبيق مفتوح المصدر، أما GPT4All فبسيط لكنه بلا تحديث منذ 27 مايو 2025.**
+- أي مثبّت LLM محلي تستخدم: Ollama أم LM Studio أم Jan AI أم GPT4All؟
+- استخدم Ollama للسكربتات والشيفرة (API على المنفذ 11434)، وLM Studio لتطبيق سطح مكتب مع بحث النماذج في Hugging Face (المنفذ 1234)، وJan AI لتطبيق مفتوح المصدر (المنفذ 1337). لا يزال GPT4All يعمل وهو بسيط، لكنه بلا تحديث منذ 27 مايو 2025.
+- Ollama: طرفية وتطبيق على macOS وWindows، API على المنفذ 11434، رخصة MIT
+- LM Studio: تطبيق مجاني لكنه مغلق المصدر، API على المنفذ 1234
+- Jan AI: مفتوح المصدر (Apache 2.0)، وإحصاءات الاستخدام بموافقتك فقط، API على المنفذ 1337
+- GPT4All: رخصة MIT وميزة LocalDocs مدمجة، بلا تحديث منذ 27 مايو 2025
+- الأربعة قادرة على تشغيل ملفات نماذج GGUF
+- أربعة مثبتات LLM محلية: Ollama (المنفذ 11434) وLM Studio (1234) وJan AI (1337) وGPT4All (4891) مع الرخصة وإرسال البيانات.
+- تثبّت Ollama وLM Studio وJan AI وGPT4All نموذج LLM محلياً دون تجميع شيفرة: Ollama هو الخيار المعتاد للمطورين، وLM Studio وJan AI للدردشة على سطح المكتب، أما GPT4All فبلا تحديث منذ مايو 2025.
+- يجمع «المثبّت بنقرة واحدة» محرك الذكاء الاصطناعي ومنزّل النماذج والواجهة في حزمة واحدة، فلا تحتاج إلى إعداد Python أو تجميع الشيفرة. أبرز الفروق: سطر أوامر أم نافذة، ومصدر مفتوح أم مغلق، ومدى نشاط المشروع.
+- **Ollama**: للمطورين — سطر أوامر وAPI محلي ويعمل في الخلفية، مع تطبيق على macOS وWindows.
+- **LM Studio**: لمن يريد تطبيق سطح مكتب — دردشة وبحث عن النماذج في Hugging Face وخادم محلي على المنفذ 1234.
+- **Jan AI**: تطبيق مفتوح المصدر — تُحفظ المحادثات ملفاتٍ على جهازك، ولا تُرسل الإحصاءات إلا بموافقتك.
+- **GPT4All**: تطبيق بسيط مع دردشة المستندات (LocalDocs)، لكنه بلا تحديث منذ 27 مايو 2025.
+- تستطيع الأربعة استخدام ملفات GGUF، فيمكنك غالباً إعادة استخدام نموذج سبق تنزيله.
+- **Ollama:** الإصدار v0.40.22 (5 ديسمبر 2026)، MIT، المنفذ 11434
+- **LM Studio:** الإصدار 0.4.31 (9 ديسمبر 2026)، مغلق المصدر، مجاني للاستخدام الشخصي والمهني، المنفذ 1234
+- **Jan AI:** الإصدار v0.8.8 (28 أكتوبر 2026)، Apache 2.0، المنفذ 1337
+- **GPT4All:** الإصدار v3.10.0 (25 فبراير 2025)، وآخر نشاط في المستودع 27 مايو 2025، MIT، المنفذ 4891
+- **أجهزة Mac بمعالج Intel:** يعمل Ollama على المعالج فقط؛ ويتطلب LM Studio وإصدارات Jan الحالية Apple Silicon للنماذج المحلية
+- **المحركات:** llama.cpp لملفات GGUF؛ ويستخدم Ollama وLM Studio أيضاً Apple MLX على Apple Silicon
+- **يجمع المثبّت بنقرة واحدة محرك الاستدلال ومدير النماذج وواجهة (نافذة دردشة أو API محلي أو كليهما) في تنزيل واحد.**
+- من دون أداة كهذه ستحتاج إلى اختيار نسخة من llama.cpp والبحث عن ملفات النماذج وتنزيلها وضبط الذاكرة وإدارة الملفات بنفسك.
+- تختلف الأدوات الأربع أساساً في الواجهة والرخصة وإعدادات الخصوصية الافتراضية ووتيرة الإصدارات.
+- لم تُجرِ PromptQuorum اختبار سرعة يقارن هذه الأدوات الأربع. تعتمد السرعة على إصدار المحرك وملف النموذج والإعدادات والعتاد.
+- Ollama في ثلاث خطوات: نزّله من ollama.com/download وثبّته ثم نفّذ ollama run qwen3:8b في الطرفية. الـ API المحلي على localhost:11434.
+- **يناسب Ollama المطورين الذين يريدون سطر أوامر وAPI متوافقاً مع OpenAI على `http://localhost:11434`.** يعمل خدمةً في الخلفية، وله على macOS وWindows تطبيق دردشة يقبل سحب الملفات النصية وملفات PDF.
+- تنزّل النموذج بأمر واحد مثل `ollama pull qwen3.6:27b`. تُحفظ النماذج على macOS في `~/.ollama/models`. يقدّم Ollama أيضاً نماذج سحابية وبحثاً على الويب؛ وللاستخدام المحلي فقط اضبط `OLLAMA_NO_CLOUD=1`. وتتوفر صورة Docker رسمية (`ollama/ollama`) للخوادم بلا شاشة.
+- macOS 14+, Windows, Linux
+- ollama.com/library; GGUF import
+- NVIDIA, AMD, Apple (Metal/MLX)
+- # Linux (macOS / Windows: https://ollama.com/download)\ncurl -fsSL https://ollama.com/install.sh | sh\n\n# نموذج أصغر لأجهزة بذاكرة نحو 8 GB\nollama run qwen3:8b\n\n# نموذج أكبر (تنزيل نحو 18 GB) لنحو 24 GB من ذاكرة GPU أو الذاكرة الموحدة\nollama run qwen3.6:27b
+- لماذا يناسب LM Studio المبتدئين؟
+- **LM Studio تطبيق سطح مكتب مع دردشة مدمجة وبحث عن النماذج مباشرة في Hugging Face وخادم محلي.** لا حاجة إلى طرفية.
+- يحمّل ملفات GGUF، ونماذج MLX على Apple Silicon. وهو مغلق المصدر ومجاني للاستخدام الشخصي والمهني. لا يدعم أجهزة Mac بمعالج Intel.
+- macOS 14+ (Apple Silicon), Windows, Linux
+- تطبيق سطح مكتب، خادم محلي
+- ماذا يقدّم Jan AI للخصوصية؟
+- **Jan AI تطبيق مفتوح المصدر (Apache 2.0) يحفظ المحادثات ملفات JSON وJSONL في مجلد بياناته.** إحصاءات الاستخدام اختيارية: تختار عند التشغيل الأول ويمكنك التغيير من الإعدادات.
+- يوفّر Jan مركز نماذج وخادماً متوافقاً مع OpenAI على المنفذ 1337 ويتصل بمزوّدين آخرين. لاستخدام نماذج Ollama قيد التشغيل أضف نقطة وصول مخصصة بعنوان أساسي `http://localhost:11434/v1`. ما ترسله إلى مزوّد سحابي تضيفه يغادر جهازك. وتتطلب الإصدارات الحالية على Mac معالج Apple Silicon للنماذج المحلية.
+- macOS 13.6+ (Apple Silicon)، Windows، Linux
+- هل لا يزال GPT4All خياراً جيداً؟
+- **GPT4All تطبيق بسيط من Nomic AI، لكن أحدث إصدار هو v3.10.0 بتاريخ 25 فبراير 2025، ولا نشاط في المستودع منذ 27 مايو 2025.** قد يكون بلا صيانة، وقد لا تُحمَّل ملفات النماذج الأحدث.
+- يتضمن LocalDocs التي تفهرس مجلداً على جهازك لتسأل عن ملفاتك. خادم API معطّل افتراضياً؛ وعند تفعيله يستمع على جهازك فقط عبر المنفذ 4891.
+- مقارنة Ollama وLM Studio وJan AI وGPT4All: الاستخدام والواجهة ومصدر النماذج ومنفذ API وإرسال البيانات والرخصة.
+- كيف تقارن هذه المثبتات الأربعة؟
+- سطح المكتب والبحث عن النماذج
+- السحابة عند استخدامها فقط
+- لا قياس عن بُعد حسب السياسة
+- متى تستخدم llama.cpp مباشرة؟
+- llama.cpp هو المحرك مفتوح المصدر وراء دعم GGUF في هذه الأدوات. يمكنك استخدامه مباشرة: تتوفر ملفات ثنائية جاهزة وسكربتات تثبيت وصور Docker وتطبيق ويب للدردشة، فالتجميع اختياري.
+- استخدمه مباشرة إن أردت أحدث ميزات المحرك أو تحكماً دقيقاً في السياق وطبقات GPU وحجم الدفعة، أو دمج الاستدلال في برنامجك. وإلا فأحد التطبيقات الأربعة أسهل إدارة.
+- ما ترسله كل أداة: Jan AI بالموافقة فقط، وOllama يقول إنه لا يجمع المدخلات المحلية، ومشاركة GPT4All معطّلة، وLM Studio يرسل فحص التحديثات وعمليات البحث.
+- أي مثبّت بنقرة واحدة تختار؟
+- **اختر Ollama** إن أردت ربط النماذج المحلية بالسكربتات والتطبيقات. راجع [كيفية تثبيت Ollama](/ar/local-llms/how-to-install-ollama).
+- **اختر LM Studio** إن أردت تطبيقاً مع بحث في Hugging Face. راجع [كيفية تثبيت LM Studio](/ar/local-llms/how-to-install-lm-studio).
+- **اختر Jan AI** إن أردت تطبيقاً مفتوح المصدر بمحادثات في ملفات مقروءة.
+- **اختر GPT4All** فقط إن احتجت LocalDocs وقبلت غياب التحديثات منذ 27 مايو 2025.
+- يمكنك تثبيت عدة أدوات على جهاز واحد. المنافذ مختلفة، لكن كل نموذج محمّل يشغل ذاكرته.
+- تثبيت النموذج خطوة أولى، والثانية كتابة أوامر جيدة: ابدأ بـ[ما هي هندسة الأوامر](/ar/prompt-engineering/what-is-prompt-engineering).
+- **الاتحاد الأوروبي / GDPR / قانون الذكاء الاصطناعي:** عند تشغيل النموذج محلياً تُعالَج المدخلات على جهازك لا لدى مزوّد نماذج سحابي. قد يسهّل ذلك حماية البيانات، لكنه لا يجعل الاستخدام ممتثلاً بمفرده. راجع فحص التحديثات وتنزيل النماذج والميزات السحابية واستشر مسؤول حماية البيانات. وبموجب قانون الذكاء
+- **اليابان / APPI:** يُغني الاستدلال المحلي عن إرسال المدخلات إلى مزوّد في الخارج، وتبقى التزامات قانون حماية المعلومات الشخصية الأخرى سارية.
+- **الصين:** تتوفر نماذج Qwen لهذه الأدوات مثل `ollama pull qwen3:8b`. تساعد المعالجة المحلية على إبقاء البيانات، لكنها لا تكفي وحدها للوفاء بقانون أمن البيانات أو PIPL.
+- أخطاء شائعة عند اختيار المثبّت
+- **الظن أن «محلي» يعني عدم إرسال شيء:** التحديثات والبحث والتنزيل تستخدم الشبكة، والميزات السحابية ترسل المدخلات إلى خادم.
+- **تجاهل حدود الذاكرة:** لا يغيّر المثبّت ما يتسع له عتادك. نموذج 70B لا يتسع في 16 GB.
+- **تحميل نماذج في عدة أدوات معاً:** المنافذ مختلفة (11434 و1234 و1337 و4891) لكنها تتنافس على RAM وVRAM.
+- **كشف API محلي على الشبكة دون حماية:** أبقِه على localhost أو أضف المصادقة والجدار الناري أولاً.
+- **الاختيار بالشهرة وحدها:** تحقّق من تاريخ آخر إصدار. لم يصدر GPT4All أي إصدار منذ 25 فبراير 2025.
+- ⚠️ إن تطلّب الامتثال إثبات أن شيئاً لا يغادر جهازك فافحص حركة البيانات الصادرة بجدار ناري أو التقاط حزم بدلاً من الاعتماد على نص السياسة.
+- نعم. البرنامج برخصة MIT وتشغيل النماذج على عتادك لا يكلّف شيئاً، ويقدّم Ollama استخداماً سحابياً مدفوعاً اختيارياً.
+- Ollama مفتوح المصدر ويتمحور حول سطر الأوامر وAPI المحلي، وله تطبيق بسيط على macOS وWindows. أما LM Studio فتطبيق مغلق المصدر مع دردشة وبحث في Hugging Face وخادم محلي.
+- أي مثبّت يعمل أفضل على Mac؟
+- على Apple Silicon تعمل الأربعة، ويستخدم Ollama وLM Studio أيضاً Apple MLX. على أجهزة Intel يعمل Ollama بالمعالج فقط، ولا يدعم LM Studio وإصدارات Jan الحالية النماذج المحلية.
+- هل يمكن تشغيل عدة مثبتات معاً؟
+- نعم. المنافذ الافتراضية مختلفة: Ollama 11434 وLM Studio 1234 وJan AI 1337 وGPT4All 4891. كل نموذج محمّل يستهلك ذاكرة، فأغلق ما لا تحتاجه.
+- Jan مفتوح المصدر وإحصاءاته اختيارية فيمكن فحص سلوكه. LM Studio مغلق المصدر؛ تقول سياسته إن التطبيق بلا قياس عن بُعد، لكن فحص التحديثات والبحث يرسلان معلومات التطبيق وعبارات البحث. ومع النماذج المحلية تبقى المحادثات على جهازك في كليهما.
+- نعم. إعداد الجهاز «Auto» افتراضياً، ويمكنك اختيار Metal أو CPU أو GPU وتحديد عدد طبقات GPU.
+- ما ميزة LocalDocs في GPT4All؟
+- تفهرس LocalDocs مجلداً على جهازك وتمرّر المقاطع ذات الصلة إلى النموذج المحلي لتسأل عن ملفاتك.
+- هل تستخدم المثبتات الأربعة ملفات النماذج نفسها؟
+- غالباً نعم لأنها تقرأ GGUF، لكن لكل منها مجلد. في Ollama أنشئ Modelfile فيه `FROM /path/to/file.gguf` ثم نفّذ `ollama create my-model`.
+- LM Studio بداية جيدة لمن يريد تطبيقاً كاملاً، وOllama لمن يكفيه أمر واحد أو تطبيقه البسيط. GPT4All سهل أيضاً لكنه بلا تحديث منذ 27 مايو 2025.
+- LM Studio أم Jan AI أم Ollama: ماذا تختار في 2026؟
+- LM Studio للبحث في Hugging Face بواجهة متقنة، وJan AI لتطبيق مفتوح المصدر، وOllama لسطر الأوامر وAPI. الثلاثة تصدر إصدارات بانتظام.
+- ما الفرق بين Ollama وLM Studio وGPT4All وllama.cpp؟
+- llama.cpp هو المحرك الأساسي لملفات GGUF، وتضيف الثلاثة الأخرى إدارة النماذج والواجهة.
+- هل Ollama مفتوح المصدر وما رخصته؟
+- نعم، برخصة MIT ([github.com/ollama/ollama](https://github.com/ollama/ollama)). تقول سياسة الخصوصية إنه لا يجمع مدخلاتك أو ردودك عند التشغيل المحلي، وقد يجمع بيانات وصفية محدودة عن الجهاز والاستخدام.
+- هل تعمل الأدوات دون إنترنت؟
+- نعم. بعد تنزيل التطبيق ونموذج محلي تعمل الدردشة دون اتصال. التنزيلات والتحديثات والبحث على الويب والنماذج السحابية تحتاج إلى اتصال.
+- أي أداة أنسب لـ VS Code أو Cursor؟
+- يوفّر Ollama وLM Studio نقاط وصول متوافقة مع OpenAI تستخدمها إضافات مثل Continue. راجع [LLM المحلي مع VS Code وCursor](/ar/local-llms/local-llms-with-vscode-cursor).
+- هل تصلح للبيانات الخاضعة للتنظيم (GDPR وHIPAA)؟
+- قد يساعد الاستدلال المحلي، لكن لا يحقق أي مثبّت الامتثال وحده. تبقى الحاجة إلى التحكم بالوصول والسجلات والمراجعة القانونية وفحص حركة الشبكة.
+- هل يمكن استخدامها في بيئة الإنتاج؟
+- تُستخدم للخوادم عادةً Ollama أو llama.cpp، أما تطبيقات سطح المكتب فلمستخدم واحد. أضف المصادقة والمراقبة قبل إتاحتها للآخرين.
+- هل لا يزال GPT4All يُصان؟
+- أحدث إصدار v3.10.0 بتاريخ 25 فبراير 2025، ولا نشاط في المستودع منذ 27 مايو 2025. المشروع غير مؤرشف، لكن تعامل معه على أنه ربما بلا صيانة.
+- هل يمكن استخدام Jan AI مع Ollama؟
+- نعم. أضف في Jan نقطة وصول متوافقة مع OpenAI بعنوان أساسي `http://localhost:11434/v1` ليتحدث مع النماذج التي يقدمها Ollama.
+- هل يمكن تشغيل Ollama على خادم بلا شاشة؟
+- نعم، بسكربت Linux أو صورة Docker الرسمية `ollama/ollama`. لا يتضمن API تسجيل دخول، فلا تكشف المنفذ 11434 على الإنترنت.
+- Ollama, GitHub Releases: [github.com/ollama/ollama/releases](https://github.com/ollama/ollama/releases) -- الإصدارات وتواريخها ورخصة MIT
+- Ollama Docs, FAQ: [docs.ollama.com/faq](https://docs.ollama.com/faq) -- الميزات السحابية وتخزين النماذج وتعطيل السحابة
+- LM Studio, Privacy Policy: [lmstudio.ai/privacy](https://lmstudio.ai/privacy) -- بيان القياس عن بُعد والبيانات المرسلة
+- Jan Docs, Privacy: [docs.jan.ai/desktop/privacy](https://docs.jan.ai/desktop/privacy) -- الإحصاءات الاختيارية والبيانات المحلية
+- GPT4All, GitHub Releases: [github.com/nomic-ai/gpt4all/releases](https://github.com/nomic-ai/gpt4all/releases) -- آخر إصدار ونشاط المستودع
+- llama.cpp, GitHub: [github.com/ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp) -- المحرك وطرق التثبيت والرخصة
+- سطر أوامر وتطبيق وAPI على localhost:11434. رخصة MIT، للمطورين.
+- تطبيق مع بحث Hugging Face وAPI على localhost:1234. مغلق المصدر ومجاني.
+- تطبيق مفتوح المصدر (Apache 2.0) وAPI على localhost:1337 وإحصاءات اختيارية.
+- تطبيق مع LocalDocs برخصة MIT. بلا تحديث منذ 27 مايو 2025.
+- يقارن العرض التقديمي Ollama وLM Studio وJan AI وGPT4All: منافذ API (11434، 1234، 1337، 4891)، معلومات الخصوصية، وخطوات التثبيت. نزّل ملف PDF كبطاقة مرجعية لمثبّتات LLM المحلية.
+- ⚠️ O GPT4All não recebe atualizações desde 27 de maio de 2025 e pode estar sem manutenção: verifique antes de depender dele. Ollama, LM Studio, Jan AI e GPT4All permitem rodar LLMs locais sem compilar nada: cada um tem instalador e baixa os modelos para você. A escolha depende de você querer termina
+- Comparação 2026 de Ollama, LM Studio, Jan AI e GPT4All: interface, origem dos modelos, portas de API, privacidade e qual escolher.
+- **Ollama, LM Studio, Jan AI e GPT4All rodam LLMs locais sem configuração manual. O Ollama atende desenvolvedores, o LM Studio quem quer um app de desktop com busca no Hugging Face, o Jan AI é um app de código aberto e o GPT4All é simples, mas sem atualizações desde 27 de maio de 2025.**
+- #what-makes-a-tool-one-click
+- O conjunto de slides compara Ollama, LM Studio, Jan AI e GPT4All: ports API (11434, 1234, 1337, 4891), dados de privacidade e passos de instalação. Baixe o PDF como cartão de referência de instaladores de LLM local.
+- Linha de comando, app e API em localhost:11434. Licença MIT. Para desenvolvedores.
+- App de desktop com busca no Hugging Face e API em localhost:1234. Código fechado, gratuito.
+- App de código aberto (Apache 2.0), API em localhost:1337, análise opcional.
+- App com LocalDocs, licença MIT. Sem atualizações desde 27 de maio de 2025.
+- Qual instalador de LLM local usar: Ollama, LM Studio, Jan AI ou GPT4All?
+- Use o Ollama para scripts e código (API na porta 11434), o LM Studio para um app de desktop com busca de modelos no Hugging Face (porta 1234) e o Jan AI para um app de código aberto (porta 1337). O GPT4All ainda funciona e é simples, mas não é atualizado desde 27 de maio de 2025.
+- Ollama: terminal, app no macOS e no Windows, API na porta 11434, MIT
+- LM Studio: app gratuito, mas de código fechado, API na porta 1234
+- Jan AI: código aberto (Apache 2.0), análise de uso só se você aceitar, API na porta 1337
+- GPT4All: MIT, LocalDocs integrado, sem atualizações desde 27 de maio de 2025
+- Os quatro rodam arquivos de modelo GGUF
+- /images/local-llm-one-click-installers-tool-overview-en.svg
+- Quatro instaladores de LLM local: Ollama (porta 11434), LM Studio (porta 1234), Jan AI (porta 1337) e GPT4All (porta 4891), com licença e envio de dados.
+- Ollama, LM Studio, Jan AI e GPT4All instalam um LLM local sem compilar código: o Ollama é a escolha comum dos desenvolvedores, LM Studio e Jan AI para conversar no desktop, e o GPT4All não é atualizado desde maio de 2025.
+- Um "instalador de um clique" reúne o motor de IA, o baixador de modelos e a interface em um pacote, sem configurar Python nem compilar código. As principais diferenças: linha de comando ou janela, código aberto ou fechado e o quanto o projeto está ativo.
+- **Ollama**: para desenvolvedores — linha de comando, API local, roda em segundo plano; app de desktop no macOS e no Windows.
+- **LM Studio**: para quem quer um app de desktop — chat, busca de modelos no Hugging Face e servidor local na porta 1234.
+- **Jan AI**: app de código aberto — conversas salvas em arquivos no seu computador, análise de uso só com permissão.
+- **GPT4All**: app simples com chat sobre documentos (LocalDocs), mas sem atualizações desde 27 de maio de 2025.
+- Os quatro usam arquivos GGUF, então muitas vezes dá para reaproveitar um modelo já baixado.
+- **Ollama:** v0.40.22 (5 de dezembro de 2026), MIT, porta 11434
+- **LM Studio:** 0.4.31 (9 de dezembro de 2026), código fechado, gratuito para uso pessoal e profissional, porta 1234
+- **Jan AI:** v0.8.8 (28 de outubro de 2026), Apache 2.0, porta 1337
+- **GPT4All:** v3.10.0 (25 de fevereiro de 2025), última atividade no repositório em 27 de maio de 2025, MIT, porta 4891
+- **Macs Intel:** o Ollama roda só na CPU; o LM Studio e as versões atuais do Jan exigem Apple Silicon para modelos locais
+- **Motores:** llama.cpp para GGUF; Ollama e LM Studio também usam Apple MLX no Apple Silicon
+- what-makes-a-tool-one-click
+- O que torna uma ferramenta de LLM local "de um clique"?
+- **Um instalador de um clique reúne em um único download o motor de inferência, um gerenciador de modelos e uma interface (chat, API local ou ambos).**
+- Sem isso, você teria de escolher uma compilação do llama.cpp, achar e baixar os modelos, ajustar a memória e gerenciar os arquivos.
+- As quatro ferramentas diferem sobretudo em interface, licença, padrões de privacidade e ritmo de lançamentos.
+- A PromptQuorum não fez um teste de velocidade comparando essas quatro ferramentas. A velocidade depende da versão do motor, do arquivo do modelo, dos ajustes e do hardware.
+- /images/local-llm-one-click-installers-ollama-install-steps-en.svg
+- Ollama em três passos: baixe em ollama.com/download, instale e rode ollama run qwen3:8b no terminal. A API local fica em localhost:11434.
+- Para que o Ollama é mais indicado?
+- **O Ollama atende desenvolvedores que querem linha de comando e uma API compatível com OpenAI em `http://localhost:11434`.** Ele roda como serviço em segundo plano. No macOS e no Windows há também um app de chat que aceita arquivos de texto e PDFs.
+- Você baixa um modelo com um comando, por exemplo `ollama pull qwen3.6:27b`. No macOS, os modelos ficam em `~/.ollama/models`. O Ollama também oferece modelos na nuvem e busca na web; para uso apenas local, defina `OLLAMA_NO_CLOUD=1`. Para servidores sem tela há uma imagem Docker oficial (`ollama/oll
+- macOS 14+, Windows, Linux
+- ollama.com/library; GGUF import
+- NVIDIA, AMD, Apple (Metal/MLX)
+- # Linux (macOS / Windows: https://ollama.com/download)\ncurl -fsSL https://ollama.com/install.sh | sh\n\n# Modelo menor, para máquinas com cerca de 8 GB de RAM\nollama run qwen3:8b\n\n# Modelo maior (cerca de 18 GB de download), para cerca de 24 GB de memória de GPU ou unificada\nollama run qwen3.6:
+- Por que o LM Studio é bom para iniciantes?
+- **O LM Studio é um app de desktop com chat integrado, busca de modelos direto no Hugging Face e servidor local.** Não precisa de terminal.
+- Ele carrega arquivos GGUF e, no Apple Silicon, modelos MLX. É de código fechado e gratuito para uso pessoal e profissional. Macs Intel não são compatíveis.
+- macOS 14+ (Apple Silicon), Windows, Linux
+- App de desktop, servidor local
+- O que o Jan AI oferece em privacidade?
+- **O Jan AI é um app de código aberto (Apache 2.0) que guarda as conversas em arquivos JSON e JSONL na sua pasta de dados.** A análise de uso é opcional: você escolhe na primeira execução e pode mudar nas configurações.
+- O Jan tem um catálogo de modelos, um servidor compatível com OpenAI na porta 1337 e conecta outros provedores. Para usar os modelos de um Ollama em execução, adicione um endpoint personalizado com a URL base `http://localhost:11434/v1`. O que você envia a um provedor na nuvem adicionado sai do seu c
+- macOS 13.6+ (Apple Silicon), Windows, Linux
+- App de desktop, servidor API
+- O GPT4All ainda é uma boa escolha?
+- **O GPT4All é um app simples da Nomic AI, mas a versão mais recente é a v3.10.0, de 25 de fevereiro de 2025, e o repositório não tem atividade desde 27 de maio de 2025.** Pode estar sem manutenção, e modelos novos talvez não carreguem.
+- Ele inclui o LocalDocs, que indexa uma pasta do computador para você perguntar sobre seus arquivos. O servidor de API vem desativado; quando ativado, escuta apenas na sua máquina, na porta 4891.
+- Lista própria, arquivos GGUF
+- localhost:4891 (desativada)
+- /images/local-llm-one-click-installers-comparison-table-en.svg
+- Comparativo de Ollama, LM Studio, Jan AI e GPT4All: uso, interface, origem dos modelos, porta da API, envio de dados e licença.
+- Como os quatro instaladores se comparam?
+- Desktop, busca de modelos
+- Chat simples com documentos
+- Sem telemetria, diz a política
+- O llama.cpp é o motor de código aberto por trás do suporte a GGUF dessas ferramentas. Também dá para usá-lo direto: há binários prontos, scripts de instalação, imagens Docker e um app web de chat embutido, então compilar é opcional.
+- Use-o direto se quiser os recursos mais novos do motor, controle fino de contexto, camadas de GPU e tamanho de lote, ou embutir a inferência no seu software. Caso contrário, um dos quatro apps é mais fácil de gerenciar.
+- /images/local-llm-one-click-installers-privacy-ranking-en.svg
+- O que cada ferramenta envia: Jan AI só com permissão, Ollama diz não coletar prompts locais, GPT4All não compartilha por padrão, LM Studio envia atualizações e buscas.
+- Qual instalador de um clique escolher?
+- **Escolha o Ollama** se quer automatizar ou conectar modelos locais a aplicações. Veja [Como instalar o Ollama](/pt/local-llms/how-to-install-ollama).
+- **Escolha o LM Studio** se quer um app de desktop com busca no Hugging Face. Veja [Como instalar o LM Studio](/pt/local-llms/how-to-install-lm-studio).
+- **Escolha o Jan AI** se quer um app de código aberto com conversas em arquivos legíveis.
+- **Escolha o GPT4All** só se quiser o LocalDocs e aceitar que não há atualização desde 27 de maio de 2025.
+- Dá para instalar várias ferramentas no mesmo computador. As portas diferem, mas cada modelo carregado ocupa sua própria memória.
+- Instalar um modelo é o primeiro passo. O segundo é escrever bons prompts: comece por [o que é engenharia de prompts](/pt/prompt-engineering/what-is-prompt-engineering).
+- Instaladores de LLM local: privacidade e conformidade
+- **UE / GDPR / AI Act:** quando o modelo roda localmente, os prompts são processados no seu computador, não por um provedor na nuvem. Isso pode simplificar a proteção de dados, mas não torna o uso automaticamente conforme. Revise as verificações de atualização, os downloads e os recursos em nuvem e c
+- **Japão / APPI:** a inferência local evita enviar prompts a um provedor no exterior. As demais obrigações da lei japonesa continuam valendo.
+- **China:** há modelos Qwen para essas ferramentas, por exemplo `ollama pull qwen3:8b`. O processamento local ajuda a manter os dados no lugar, mas sozinho não atende à Lei de Segurança de Dados nem à PIPL.
+- Erros comuns ao escolher um instalador
+- **Achar que "local" significa que nada é enviado:** atualizações, busca e downloads usam a rede, e recursos em nuvem enviam prompts a um servidor.
+- **Ignorar limites de memória:** um instalador não muda o que cabe no seu hardware. Um modelo 70B não cabe em 16 GB.
+- **Manter várias ferramentas com modelos carregados:** as portas diferem (11434, 1234, 1337, 4891), mas os modelos disputam RAM e VRAM.
+- **Expor uma API local à rede sem proteção:** mantenha o servidor em localhost ou adicione antes autenticação e firewall.
+- **Escolher só pela popularidade:** veja a data da última versão. O GPT4All não lança nenhuma desde 25 de fevereiro de 2025.
+- ⚠️ Se a conformidade exigir prova de que nada sai do computador, verifique o tráfego de saída com firewall ou captura de pacotes em vez de confiar no texto de uma política.
+- [Como instalar o Ollama](/pt/local-llms/how-to-install-ollama) -- guia do instalador por terminal
+- [Como instalar o LM Studio](/pt/local-llms/how-to-install-lm-studio) -- guia do app de desktop
+- [Rode seu primeiro LLM local](/pt/local-llms/run-first-local-llm) -- primeiros passos após a instalação
+- [LLMs locais com VS Code e Cursor](/pt/local-llms/local-llms-with-vscode-cursor) -- conecte ao seu editor
+- [Segurança e privacidade em LLMs locais](/pt/local-llms/local-llm-security-privacy-checklist) -- verifique o tráfego de rede
+- [Ollama vs LM Studio](/pt/local-llms/ollama-vs-lm-studio) -- comparação direta dos dois
+- [API compatível com OpenAI](/pt/local-llms/local-llm-openai-compatible-api) -- use a API em Python e Node.js
+- Sim. O software tem licença MIT e rodar modelos no seu próprio hardware não custa nada. O Ollama também oferece uso pago opcional na nuvem.
+- O Ollama é de código aberto e centrado em linha de comando e API local, com um app simples no macOS e no Windows. O LM Studio é um app de código fechado com chat, busca no Hugging Face e servidor local.
+- No Apple Silicon os quatro funcionam; Ollama e LM Studio também usam Apple MLX. Em Macs Intel, o Ollama roda só na CPU, e o LM Studio e as versões atuais do Jan não suportam modelos locais.
+- Sim. As portas padrão diferem: Ollama 11434, LM Studio 1234, Jan AI 1337, GPT4All 4891. Cada modelo carregado usa memória própria, então feche o que não precisar.
+- O Jan é de código aberto e a análise de uso é opcional, então dá para inspecionar o que faz. O LM Studio é fechado; a política diz que o app não tem telemetria, mas atualizações e busca enviam dados do app e as consultas. Com modelos locais, as conversas ficam no seu dispositivo nos dois.
+- Sim. A opção de dispositivo vem em "Auto" e você pode escolher Metal, CPU ou GPU e o número de camadas na GPU.
+- O LocalDocs indexa uma pasta do computador e passa os trechos relevantes ao modelo local, para perguntar sobre seus arquivos.
+- Posso usar os mesmos arquivos de modelo nos quatro?
+- Muitas vezes sim, porque os quatro leem GGUF, mas cada um tem sua pasta. No Ollama, crie um Modelfile com `FROM /caminho/arquivo.gguf` e rode `ollama create meu-modelo`.
+- O LM Studio é um bom começo para quem quer um app completo, e o Ollama para quem aceita um comando ou usa o chat simples. O GPT4All também é fácil, mas não é atualizado desde 27 de maio de 2025.
+- LM Studio para buscar modelos no Hugging Face numa interface refinada, Jan AI para um app de código aberto, Ollama para linha de comando e API. Os três lançam versões ativamente.
+- O llama.cpp é o motor por trás dos arquivos GGUF. Os outros três adicionam gerenciamento de modelos e interface.
+- O Ollama é de código aberto e qual licença usa?
+- Sim, licença MIT ([github.com/ollama/ollama](https://github.com/ollama/ollama)). A política de privacidade diz que ele não coleta seus prompts nem respostas no uso local, mas pode coletar metadados limitados do dispositivo e de uso.
+- Essas ferramentas funcionam offline?
+- Sim. Com o app e um modelo local baixados, o chat funciona sem internet. Downloads, atualizações, busca na web e modelos em nuvem precisam de conexão.
+- Qual ferramenta combina melhor com VS Code ou Cursor?
+- Ollama e LM Studio expõem endpoints compatíveis com OpenAI que extensões como o Continue podem usar. Veja [LLMs locais com VS Code e Cursor](/pt/local-llms/local-llms-with-vscode-cursor).
+- Posso usar LLMs locais com dados regulados (LGPD, HIPAA)?
+- A inferência local pode ajudar, mas nenhum instalador torna você conforme sozinho. Ainda são necessários controle de acesso, registros, revisão jurídica e monitoramento do tráfego.
+- Dá para usar essas ferramentas em produção?
+- Para servidores, o usual é Ollama ou llama.cpp; os apps de desktop são para um único usuário. Adicione autenticação e monitoramento antes de abrir o acesso.
+- O GPT4All ainda é mantido?
+- A versão mais recente é a v3.10.0, de 25 de fevereiro de 2025, e o repositório não tem atividade desde 27 de maio de 2025. Não está arquivado, mas trate-o como possivelmente sem manutenção.
+- Dá para usar Jan AI e Ollama juntos?
+- Sim. No Jan, adicione um endpoint compatível com OpenAI com a URL base `http://localhost:11434/v1`. O Jan passa a conversar com os modelos do seu Ollama.
+- Posso rodar o Ollama em um servidor sem tela?
+- Sim, com o script para Linux ou a imagem Docker oficial `ollama/ollama`. A API não tem login, então não exponha a porta 11434 à internet.
+- Ollama, GitHub Releases: [github.com/ollama/ollama/releases](https://github.com/ollama/ollama/releases) -- versões, datas e licença MIT
+- Ollama Docs, FAQ: [docs.ollama.com/faq](https://docs.ollama.com/faq) -- recursos em nuvem, armazenamento e como desativar a nuvem
+- LM Studio, Privacy Policy: [lmstudio.ai/privacy](https://lmstudio.ai/privacy) -- declaração sobre telemetria e dados enviados
+- Jan Docs, Privacy: [docs.jan.ai/desktop/privacy](https://docs.jan.ai/desktop/privacy) -- análise opcional e dados locais
+- GPT4All, GitHub Releases: [github.com/nomic-ai/gpt4all/releases](https://github.com/nomic-ai/gpt4all/releases) -- última versão e atividade do repositório
+- llama.cpp, GitHub: [github.com/ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp) -- motor, formas de instalação e licença
+- ⚠️ GPT4All hat seit dem 27. Mai 2025 kein Update erhalten und wird möglicherweise nicht mehr gepflegt – bitte vor dem Einsatz prüfen. Mit Ollama, LM Studio, Jan AI und GPT4All führen Sie lokale LLMs aus, ohne etwas zu kompilieren: Jedes Tool hat ein Installationsprogramm und lädt Modelle für Sie her
+- Vergleich von Ollama, LM Studio, Jan AI und GPT4All für 2026 – Oberfläche, Modellquellen, API-Ports, Datenschutz und Empfehlung je Nutzertyp.
+- Ollama, LM Studio, Jan AI und GPT4All im Vergleich: Oberfläche, Lizenz, API-Ports, Datenweitergabe und Entwicklungsstand.
+- Welchen lokalen LLM-Installer sollten Sie nutzen: Ollama, LM Studio, Jan AI oder GPT4All?
+- Ollama für Skripte und Code (API auf Port 11434), LM Studio für eine Desktop-App mit Modellsuche auf Hugging Face (Port 1234), Jan AI für eine quelloffene Desktop-App (Port 1337). GPT4All funktioniert weiterhin und ist einfach, hat aber seit dem 27. Mai 2025 kein Update erhalten.
+- Ollama: Terminal, Desktop-App unter macOS und Windows, API auf Port 11434, MIT
+- LM Studio: Desktop-App, kostenlos, aber Closed Source, API auf Port 1234
+- Jan AI: Open Source (Apache 2.0), Analysedaten nur mit Zustimmung, API auf Port 1337
+- GPT4All: MIT, LocalDocs eingebaut, kein Update seit dem 27. Mai 2025
+- Alle vier können GGUF-Modelldateien ausführen
+- **Ollama, LM Studio, Jan AI und GPT4All starten lokale LLMs ohne manuelle Einrichtung. Ollama passt zu Entwicklern, LM Studio zu Nutzern, die eine Desktop-App mit Hugging-Face-Suche wollen, Jan AI ist eine quelloffene Desktop-App, und GPT4All ist einfach, hat aber seit dem 27. Mai 2025 kein Update e
+- Vier lokale LLM-Installer im Überblick: Ollama (Port 11434), LM Studio (Port 1234), Jan AI (Port 1337) und GPT4All (Port 4891) mit Lizenz und Datenweitergabe.
+- Ollama, LM Studio, Jan AI und GPT4All installieren ein lokales LLM ohne Kompilieren: Ollama ist die übliche Wahl für Entwickler, LM Studio und Jan AI für den Chat am Desktop, und GPT4All hat seit Mai 2025 kein Update erhalten.
+- Ein „Ein-Klick-Installer“ packt KI-Engine, Modell-Download und Oberfläche in ein Paket; Sie müssen kein Python einrichten und nichts kompilieren. Die wichtigsten Unterschiede: Kommandozeile oder Fenster, offener oder geschlossener Quellcode und wie aktiv das Projekt gepflegt wird.
+- **Ollama**: für Entwickler – Kommandozeile, lokale API, läuft im Hintergrund; Desktop-App unter macOS und Windows.
+- **LM Studio**: für alle, die eine Desktop-App wollen – Chat, Modellsuche auf Hugging Face, lokaler Server auf Port 1234.
+- **Jan AI**: quelloffene Desktop-App – Chats als Dateien auf Ihrem Rechner, Analysedaten nur mit Zustimmung.
+- **GPT4All**: einfache Desktop-App mit Dokumenten-Chat (LocalDocs) – aber kein Update seit dem 27. Mai 2025.
+- Alle vier können GGUF-Modelldateien nutzen, sodass Sie ein geladenes Modell oft wiederverwenden können.
+- **Ollama:** v0.40.22 (5. Dezember 2026), MIT, Port 11434
+- **LM Studio:** 0.4.31 (9. Dezember 2026), Closed Source, kostenlos für private und geschäftliche Nutzung, Port 1234
+- **Jan AI:** v0.8.8 (28. Oktober 2026), Apache 2.0, Port 1337
+- **GPT4All:** v3.10.0 (25. Februar 2025), letzte Repository-Aktivität am 27. Mai 2025, MIT, Port 4891
+- **Intel-Macs:** Ollama läuft nur auf der CPU; LM Studio und aktuelle Jan-Versionen brauchen für lokale Modelle Apple Silicon
+- **Engines:** llama.cpp für GGUF-Dateien; Ollama und LM Studio nutzen auf Apple Silicon auch Apple MLX
+- **Ein One-Click-Installer für lokale LLMs bündelt Inference-Engine, Modellverwaltung und Oberfläche (Chatfenster, lokale API oder beides) in einem einzigen Download.**
+- Ohne ein solches Tool müssten Sie einen llama.cpp-Build auswählen, Modelldateien suchen und laden, Speichereinstellungen festlegen und die Dateien selbst verwalten.
+- Die vier Tools unterscheiden sich vor allem bei Oberfläche, Lizenz, Datenschutz-Voreinstellungen und Veröffentlichungsrhythmus.
+- PromptQuorum hat keinen Geschwindigkeits-Benchmark dieser vier Tools gegeneinander durchgeführt. Das Tempo hängt von Engine-Version, Modelldatei, Einstellungen und Hardware ab.
+- Ollama in drei Schritten: von ollama.com/download laden, installieren, dann im Terminal ollama run qwen3:8b ausführen. Die lokale API liegt auf localhost:11434.
+- **Ollama passt zu Entwicklern, die eine Kommandozeile und eine OpenAI-kompatible API unter `http://localhost:11434` wollen.** Es läuft als Hintergrunddienst. Unter macOS und Windows gibt es zusätzlich eine Desktop-App zum Chatten, in die Sie auch Textdateien und PDFs ziehen können.
+- Ein Modell laden Sie mit einem Befehl, zum Beispiel `ollama pull qwen3.6:27b`. Unter macOS liegen die Modelle in `~/.ollama/models`. Ollama bietet auch Cloud-Modelle und Websuche; für einen rein lokalen Betrieb setzen Sie `OLLAMA_NO_CLOUD=1`. Für Server ohne Bildschirm gibt es ein offizielles Docker
+- macOS 14+, Windows, Linux
+- Terminal, Desktop-App, REST API
+- ollama.com/library; GGUF import
+- NVIDIA, AMD, Apple (Metal/MLX)
+- # Linux (macOS / Windows: https://ollama.com/download)\ncurl -fsSL https://ollama.com/install.sh | sh\n\n# Kleineres Modell, für Rechner mit etwa 8 GB RAM\nollama run qwen3:8b\n\n# Größeres Modell (etwa 18 GB Download), für etwa 24 GB GPU- oder gemeinsamen Speicher\nollama run qwen3.6:27b
+- Warum ist LM Studio gut für Einsteiger?
+- **LM Studio ist eine Desktop-App mit integriertem Chat, einer Modellsuche direkt auf Hugging Face und einem lokalen Server.** Ein Terminal ist nicht nötig.
+- Die App lädt GGUF-Dateien und auf Apple Silicon auch MLX-Modelle. LM Studio ist Closed Source und für private und geschäftliche Nutzung kostenlos. Intel-Macs werden nicht unterstützt.
+- macOS 14+ (Apple Silicon), Windows, Linux
+- Desktop-App, lokaler Server
+- Was bietet Jan AI beim Datenschutz?
+- **Jan AI ist eine quelloffene Desktop-App (Apache 2.0), die Chats als JSON- und JSONL-Dateien in ihrem Datenordner speichert.** Analysedaten sind freiwillig: Sie entscheiden beim ersten Start und können es in den Einstellungen ändern.
+- Jan hat einen Modell-Hub, einen OpenAI-kompatiblen Server auf Port 1337 und kann andere Anbieter anbinden. Um Modelle eines laufenden Ollama zu nutzen, legen Sie einen eigenen Endpunkt mit der Basis-URL `http://localhost:11434/v1` an. Eingaben an einen von Ihnen hinzugefügten Cloud-Anbieter verlasse
+- macOS 13.6+ (Apple Silicon), Windows, Linux
+- Ist GPT4All noch eine gute Wahl?
+- **GPT4All ist eine einfache Desktop-App von Nomic AI, doch die neueste Version ist v3.10.0 vom 25. Februar 2025, und das Repository zeigt seit dem 27. Mai 2025 keine Aktivität.** Möglicherweise wird es nicht mehr gepflegt, und neuere Modelldateien laden eventuell nicht.
+- Es enthält LocalDocs: Die Funktion indexiert einen Ordner auf Ihrem Rechner, sodass Sie Fragen zu Ihren Dateien stellen können. Der API-Server ist standardmäßig aus; wenn er aktiv ist, lauscht er nur auf Ihrem Rechner auf Port 4891.
+- Eigene Liste, GGUF-Dateien
+- localhost:4891 (standardmäßig aus)
+- Vergleich von Ollama, LM Studio, Jan AI und GPT4All: Einsatz, Oberfläche, Modellquelle, API-Port, Datenweitergabe und Lizenz.
+- Einfacher Dokumenten-Chat
+- Laut Richtlinie keine Telemetrie
+- Analyse nur mit Zustimmung
+- Datalake standardmäßig aus
+- llama.cpp ist die quelloffene Engine hinter der GGUF-Unterstützung dieser Tools. Sie können sie auch direkt nutzen: Es gibt fertige Binärdateien, Installationsskripte, Docker-Images und eine eingebaute Chat-Web-App, Kompilieren ist also optional.
+- Nutzen Sie llama.cpp direkt, wenn Sie die neuesten Engine-Funktionen, genaue Kontrolle über Kontextgröße, GPU-Layer und Batch-Größe wollen oder Inference in eigene Software einbetten. Sonst ist eine der vier Apps einfacher zu verwalten.
+- Was jedes Tool sendet: Jan AI nur mit Zustimmung, Ollama erfasst laut Richtlinie keine lokalen Eingaben, GPT4All-Datenfreigabe ist aus, LM Studio sendet Update-Prüfungen und Modellsuchen.
+- **Wählen Sie Ollama**, wenn Sie lokale Modelle skripten oder an Anwendungen anbinden möchten. Siehe [Ollama installieren](/de/local-llms/how-to-install-ollama).
+- **Wählen Sie LM Studio**, wenn Sie eine Desktop-App mit Modellsuche auf Hugging Face wollen. Siehe [LM Studio installieren](/de/local-llms/how-to-install-lm-studio).
+- **Wählen Sie Jan AI**, wenn Sie eine quelloffene Desktop-App mit lesbaren Chat-Dateien wollen.
+- **Wählen Sie GPT4All** nur, wenn Sie LocalDocs möchten und akzeptieren, dass es seit dem 27. Mai 2025 kein Update gab.
+- Sie können mehrere Tools auf einem Rechner installieren. Die Standard-Ports sind verschieden, aber jedes geladene Modell belegt eigenen Speicher.
+- Ein Modell zu installieren ist Schritt eins. Gute Prompts zu schreiben ist Schritt zwei: Beginnen Sie mit [Was ist Prompt Engineering](/de/prompt-engineering/what-is-prompt-engineering).
+- One-Click-Installer: Datenschutz und Compliance
+- **EU / DSGVO / AI Act:** Läuft ein Modell lokal, werden Eingaben auf Ihrem Rechner verarbeitet und nicht von einem Cloud-Anbieter. Das kann den Datenschutz vereinfachen, macht eine Nutzung aber nicht automatisch rechtskonform. Prüfen Sie Update-Abfragen, Modell-Downloads und Cloud-Funktionen und spr
+- **Japan / APPI:** Lokale Inference vermeidet, Eingaben an einen Modellanbieter im Ausland zu senden. Andere Pflichten aus dem japanischen Datenschutzgesetz gelten weiter.
+- **China:** Qwen-Modelle stehen für diese Tools bereit, zum Beispiel `ollama pull qwen3:8b`. Lokale Verarbeitung hilft, Daten vor Ort zu halten, erfüllt aber allein weder das Datensicherheitsgesetz noch das PIPL.
+- Häufige Fehler bei der Wahl eines Installers
+- **Annehmen, lokal bedeute, dass nie etwas gesendet wird:** Update-Prüfungen, Modellsuche und Downloads nutzen das Netz, Cloud-Funktionen senden Eingaben an einen Server.
+- **Speichergrenzen ignorieren:** Ein Ein-Klick-Installer ändert nichts daran, was Ihre Hardware fasst. Ein 70B-Modell passt nicht in 16 GB.
+- **Mehrere Tools mit geladenen Modellen gleichzeitig laufen lassen:** Die Ports sind verschieden (11434, 1234, 1337, 4891), aber die Modelle konkurrieren um RAM und VRAM.
+- **Eine lokale API ungeschützt ins Netz stellen:** Lassen Sie Server auf localhost oder sichern Sie sie zuerst mit Authentifizierung und Firewall.
+- **Nur nach Bekanntheit wählen:** Prüfen Sie das Datum der letzten Version. GPT4All hat seit dem 25. Februar 2025 keine neue.
+- ⚠️ Wenn die Compliance einen Nachweis verlangt, dass nichts Ihren Rechner verlässt, prüfen Sie den ausgehenden Datenverkehr per Firewall oder Paketmitschnitt, statt sich auf einen Richtlinientext zu verlassen.
+- Ja. Die Software steht unter MIT-Lizenz, und Modelle auf eigener Hardware auszuführen kostet nichts. Ollama bietet zusätzlich eine optionale kostenpflichtige Cloud-Nutzung an.
+- Ollama ist quelloffen und auf Kommandozeile und lokale API ausgelegt, mit einer einfachen Desktop-App unter macOS und Windows. LM Studio ist eine Closed-Source-Desktop-App mit Chat, Modellsuche auf Hugging Face und lokalem Server.
+- Welcher Installer funktioniert am besten auf dem Mac?
+- Auf Apple Silicon laufen alle vier; Ollama und LM Studio können zusätzlich Apple MLX nutzen. Auf Intel-Macs läuft Ollama nur auf der CPU, LM Studio und aktuelle Jan-Versionen unterstützen dort keine lokalen Modelle.
+- Kann ich mehrere Installer gleichzeitig ausführen?
+- Ja. Die Standard-Ports unterscheiden sich: Ollama 11434, LM Studio 1234, Jan AI 1337, GPT4All 4891. Jedes geladene Modell braucht eigenen Speicher, schließen Sie also, was Sie nicht brauchen.
+- Ist Jan AI beim Datenschutz besser als LM Studio?
+- Jan ist quelloffen, und Analysedaten sind freiwillig, sein Verhalten lässt sich also prüfen. LM Studio ist Closed Source; laut Richtlinie enthält die App keine Telemetrie, doch Update-Prüfungen und Modellsuche übertragen App-Informationen und Suchanfragen. Mit lokalen Modellen bleiben Chats bei beid
+- Unterstützt GPT4All GPU-Beschleunigung?
+- Ja. Die Geräteeinstellung steht standardmäßig auf „Auto“; Sie können Metal, CPU oder GPU wählen und die Zahl der GPU-Layer festlegen.
+- Was ist die LocalDocs-Funktion in GPT4All?
+- LocalDocs indexiert einen Ordner auf Ihrem Rechner und gibt passende Textstellen an das lokale Modell, sodass Sie Fragen zu eigenen Dateien stellen können.
+- Kann ich dieselben Modelldateien mit allen vier Installern nutzen?
+- Oft ja, weil alle vier GGUF-Dateien lesen, jedes aber einen eigenen Modellordner hat. In Ollama schreiben Sie ein Modelfile mit `FROM /pfad/zur/datei.gguf` und führen `ollama create mein-modell` aus.
+- LM Studio ist ein guter Start, wenn Sie eine vollwertige Desktop-App wollen, Ollama, wenn Ihnen ein Befehl oder die einfache Chat-App reicht. GPT4All ist ebenfalls leicht, hat aber seit dem 27. Mai 2025 kein Update erhalten.
+- LM Studio für die Modellsuche auf Hugging Face in einer ausgereiften Oberfläche, Jan AI für eine quelloffene Desktop-App, Ollama für Kommandozeile und API. Alle drei erhalten aktuell Updates.
+- llama.cpp ist die zugrunde liegende Engine für GGUF-Dateien. Die anderen drei ergänzen Modellverwaltung und Oberfläche.
+- Ja, Ollama steht unter MIT-Lizenz ([github.com/ollama/ollama](https://github.com/ollama/ollama)). Laut Datenschutzrichtlinie erfasst es bei lokaler Nutzung weder Eingaben noch Antworten, kann aber begrenzte Geräte- und Nutzungsmetadaten erheben.
+- Ja. Sind App und ein lokales Modell geladen, funktioniert der Chat ohne Internet. Downloads, Updates, Websuche und Cloud-Modelle brauchen eine Verbindung.
+- Welches Tool passt am besten zu VS Code oder Cursor?
+- Ollama und LM Studio bieten OpenAI-kompatible Endpunkte, die Editor-Erweiterungen wie Continue nutzen können. Siehe [lokale LLMs mit VS Code und Cursor](/de/local-llms/local-llms-with-vscode-cursor).
+- Kann ich lokale LLMs für regulierte Daten (DSGVO, HIPAA) nutzen?
+- Lokale Inference kann helfen, aber kein Installer macht Sie allein konform. Sie brauchen weiterhin Zugriffskontrolle, Protokollierung, rechtliche Prüfung und eine Kontrolle des Netzwerkverkehrs.
+- Kann man diese Tools produktiv einsetzen?
+- Für Server sind Ollama oder llama.cpp die üblichen Optionen; die Desktop-Apps richten sich an Einzelnutzer. Ergänzen Sie Authentifizierung und Monitoring, bevor andere darauf zugreifen.
+- Wird GPT4All noch gepflegt?
+- Die neueste Version ist v3.10.0 vom 25. Februar 2025, und das Repository zeigt seit dem 27. Mai 2025 keine Aktivität. Es ist nicht archiviert, sollte aber als möglicherweise ungepflegt behandelt werden.
+- Lassen sich Jan AI und Ollama zusammen nutzen?
+- Ja. Legen Sie in Jan einen eigenen OpenAI-kompatiblen Endpunkt mit der Basis-URL `http://localhost:11434/v1` an. Jan chattet dann mit den Modellen, die Ihr Ollama bereitstellt.
+- Kann ich Ollama auf einem Server ohne Bildschirm betreiben?
+- Ja, über das Linux-Installationsskript oder das offizielle Docker-Image `ollama/ollama`. Die API hat keine eingebaute Anmeldung, geben Sie Port 11434 also nicht ins Internet frei.
+- Ollama, GitHub Releases: [github.com/ollama/ollama/releases](https://github.com/ollama/ollama/releases) -- Versionen, Veröffentlichungsdaten und MIT-Lizenz
+- Ollama Docs, FAQ: [docs.ollama.com/faq](https://docs.ollama.com/faq) -- Cloud-Funktionen, Modellspeicher, Cloud abschalten
+- LM Studio, Privacy Policy: [lmstudio.ai/privacy](https://lmstudio.ai/privacy) -- Aussage zur Telemetrie und übertragene Daten
+- Jan Docs, Privacy: [docs.jan.ai/desktop/privacy](https://docs.jan.ai/desktop/privacy) -- freiwillige Analysedaten und lokale Daten
+- GPT4All, GitHub Releases: [github.com/nomic-ai/gpt4all/releases](https://github.com/nomic-ai/gpt4all/releases) -- neueste Version und Repository-Aktivität
+- llama.cpp, GitHub: [github.com/ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp) -- Engine, Installationswege, Lizenz
+- Kommandozeile, Desktop-App und API auf localhost:11434. MIT-Lizenz. Für Entwickler.
+- Desktop-App mit Hugging-Face-Suche und API auf localhost:1234. Closed Source, kostenlos.
+- Quelloffene Desktop-App (Apache 2.0), API auf localhost:1337, Analyse nur mit Zustimmung.
+- Desktop-App mit LocalDocs, MIT-Lizenz. Kein Update seit dem 27. Mai 2025.
+- Die Präsentation vergleicht Ollama, LM Studio, Jan AI und GPT4All: API-Ports (11434, 1234, 1337, 4891), Datenschutz-Fakten und Installationsschritte. PDF als LLM-Installer-Referenzkarte herunterladen.
+- ⚠️ GPT4All n’a reçu aucune mise à jour depuis le 27 mai 2025 et n’est peut-être plus maintenu : vérifiez avant de vous y fier. Ollama, LM Studio, Jan AI et GPT4All permettent d’exécuter des LLM locaux sans rien compiler : chacun a son installateur et télécharge les modèles pour vous. Le choix dépend
+- Comparatif 2026 d\'Ollama, LM Studio, Jan AI et GPT4All : interface, source des modèles, ports API, confidentialité, installation et lequel choisir.
+- Ollama, LM Studio, Jan AI et GPT4All : interface, licence, ports API, envoi de données et activité du projet.
+- Quel installateur de LLM local utiliser : Ollama, LM Studio, Jan AI ou GPT4All ?
+- Ollama pour les scripts et le code (API sur le port 11434), LM Studio pour une application avec recherche de modèles sur Hugging Face (port 1234), Jan AI pour une application open source (port 1337). GPT4All fonctionne toujours et reste simple, mais n’a pas été mis à jour depuis le 27 mai 2025.
+- Ollama : terminal, application sur macOS et Windows, API port 11434, MIT
+- LM Studio : application gratuite mais à code fermé, API port 1234
+- Jan AI : open source (Apache 2.0), statistiques seulement si vous acceptez, API port 1337
+- GPT4All : MIT, LocalDocs intégré, aucune mise à jour depuis le 27 mai 2025
+- Les quatre peuvent exécuter des fichiers de modèles GGUF
+- **Ollama, LM Studio, Jan AI et GPT4All exécutent des LLM locaux sans configuration manuelle. Ollama convient aux développeurs, LM Studio à ceux qui veulent une application avec recherche Hugging Face, Jan AI est une application open source, et GPT4All reste simple mais sans mise à jour depuis le 27 
+- Quatre installateurs de LLM local : Ollama (port 11434), LM Studio (port 1234), Jan AI (port 1337) et GPT4All (port 4891), avec licence et envoi de données.
+- Ollama, LM Studio, Jan AI et GPT4All installent un LLM local sans compilation : Ollama est le choix habituel des développeurs, LM Studio et Jan AI pour discuter sur le bureau, et GPT4All n’est plus mis à jour depuis mai 2025.
+- Un « installateur en un clic » réunit moteur d’IA, téléchargement de modèles et interface dans un seul paquet : pas de Python à configurer ni de code à compiler. Les différences principales : ligne de commande ou fenêtre, code ouvert ou fermé, et activité du projet.
+- **Ollama** : pour les développeurs – ligne de commande, API locale, service en arrière-plan ; application sur macOS et Windows.
+- **LM Studio** : pour qui veut une application – chat, recherche de modèles sur Hugging Face, serveur local sur le port 1234.
+- **Jan AI** : application open source – conversations enregistrées en fichiers sur votre machine, statistiques seulement avec votre accord.
+- **GPT4All** : application simple avec discussion sur vos documents (LocalDocs), mais sans mise à jour depuis le 27 mai 2025.
+- Les quatre lisent les fichiers GGUF : un modèle déjà téléchargé est souvent réutilisable.
+- **Ollama :** v0.40.22 (5 décembre 2026), MIT, port 11434
+- **LM Studio :** 0.4.31 (9 décembre 2026), code fermé, gratuit à usage personnel et professionnel, port 1234
+- **Jan AI :** v0.8.8 (28 octobre 2026), Apache 2.0, port 1337
+- **GPT4All :** v3.10.0 (25 février 2025), dernière activité du dépôt le 27 mai 2025, MIT, port 4891
+- **Mac Intel :** Ollama tourne sur processeur seul ; LM Studio et les versions récentes de Jan exigent Apple Silicon pour les modèles locaux
+- **Moteurs :** llama.cpp pour les GGUF ; Ollama et LM Studio utilisent aussi Apple MLX sur Apple Silicon
+- Qu’est-ce qu’un outil LLM local « en un clic » ?
+- **Un installateur en un clic réunit en un seul téléchargement le moteur d’inférence, un gestionnaire de modèles et une interface (chat, API locale ou les deux).**
+- Sans cela, il faudrait choisir une version de llama.cpp, trouver et télécharger les modèles, régler la mémoire et gérer les fichiers vous-même.
+- Les quatre outils diffèrent surtout par l’interface, la licence, les réglages de confidentialité par défaut et le rythme des versions.
+- PromptQuorum n’a pas réalisé de test de vitesse comparant ces quatre outils. La vitesse dépend de la version du moteur, du fichier de modèle, des réglages et du matériel.
+- Ollama en trois étapes : téléchargez depuis ollama.com/download, installez, puis lancez ollama run qwen3:8b dans le terminal. L’API locale est sur localhost:11434.
+- À quoi sert surtout Ollama ?
+- **Ollama convient aux développeurs qui veulent une ligne de commande et une API compatible OpenAI sur `http://localhost:11434`.** Il fonctionne en service d’arrière-plan. Sur macOS et Windows, une application de chat accepte aussi les fichiers texte et PDF.
+- Un modèle se télécharge en une commande, par exemple `ollama pull qwen3.6:27b`. Sur macOS, les modèles sont dans `~/.ollama/models`. Ollama propose aussi des modèles cloud et la recherche web ; pour un usage purement local, définissez `OLLAMA_NO_CLOUD=1`. Une image Docker officielle (`ollama/ollama`
+- macOS 14+, Windows, Linux
+- Terminal, application, REST API
+- ollama.com/library; GGUF import
+- NVIDIA, AMD, Apple (Metal/MLX)
+- Comment installer Ollama ?
+- # Linux (macOS / Windows: https://ollama.com/download)\ncurl -fsSL https://ollama.com/install.sh | sh\n\n# Petit modèle, pour une machine avec environ 8 Go de RAM\nollama run qwen3:8b\n\n# Modèle plus grand (environ 18 Go à télécharger), pour environ 24 Go de mémoire GPU ou unifiée\nollama run qwen3
+- Pourquoi LM Studio convient-il aux débutants ?
+- **LM Studio est une application de bureau avec chat intégré, recherche de modèles directement sur Hugging Face et serveur local.** Aucun terminal n’est nécessaire.
+- Elle charge les fichiers GGUF et, sur Apple Silicon, les modèles MLX. LM Studio est à code fermé et gratuit à usage personnel et professionnel. Les Mac Intel ne sont pas pris en charge.
+- macOS 14+ (Apple Silicon), Windows, Linux
+- Application, serveur local
+- Qu’apporte Jan AI pour la confidentialité ?
+- **Jan AI est une application open source (Apache 2.0) qui enregistre les conversations en fichiers JSON et JSONL dans son dossier de données.** Les statistiques d’usage sont facultatives : vous choisissez au premier lancement et pouvez changer dans les réglages.
+- Jan propose un catalogue de modèles, un serveur compatible OpenAI sur le port 1337 et la connexion à d’autres fournisseurs. Pour utiliser les modèles d’un Ollama en cours d’exécution, ajoutez un point d’accès personnalisé avec l’URL de base `http://localhost:11434/v1`. Ce que vous envoyez à un fourn
+- macOS 13.6+ (Apple Silicon), Windows, Linux
+- GPT4All est-il encore un bon choix ?
+- **GPT4All est une application simple de Nomic AI, mais sa dernière version est la v3.10.0 du 25 février 2025 et le dépôt est inactif depuis le 27 mai 2025.** Il n’est peut-être plus maintenu et des modèles récents pourraient ne pas se charger.
+- Il intègre LocalDocs, qui indexe un dossier de votre machine pour interroger vos fichiers. Son serveur API est désactivé par défaut ; activé, il n’écoute que sur votre machine, port 4891.
+- Liste intégrée, fichiers GGUF
+- localhost:4891 (désactivé)
+- Comparaison d’Ollama, LM Studio, Jan AI et GPT4All : usage, interface, source des modèles, port API, envoi de données et licence.
+- Bureau, recherche de modèles
+- Chat simple sur documents
+- Terminal, application, API
+- Bibliothèque Ollama, GGUF
+- Cloud seulement si utilisé
+- Pas de télémétrie selon la politique
+- llama.cpp est le moteur open source derrière la prise en charge GGUF de ces outils. Vous pouvez aussi l’utiliser directement : binaires prêts à l’emploi, scripts d’installation, images Docker et application web de chat intégrée ; la compilation est donc facultative.
+- Utilisez-le directement pour les nouveautés du moteur, un contrôle fin du contexte, des couches GPU et de la taille de lot, ou pour intégrer l’inférence à votre logiciel. Sinon, l’une des quatre applications est plus simple à gérer.
+- Ce que chaque outil envoie : Jan AI avec accord seulement, Ollama dit ne pas collecter les requêtes locales, partage GPT4All désactivé, LM Studio envoie mises à jour et recherches.
+- Quel installateur en un clic choisir ?
+- **Choisissez Ollama** pour automatiser ou relier des modèles locaux à des applications. Voir [Installer Ollama](/fr/local-llms/how-to-install-ollama).
+- **Choisissez LM Studio** pour une application avec recherche sur Hugging Face. Voir [Installer LM Studio](/fr/local-llms/how-to-install-lm-studio).
+- **Choisissez Jan AI** pour une application open source aux conversations lisibles en fichiers.
+- **Choisissez GPT4All** seulement pour LocalDocs, en acceptant l’absence de mise à jour depuis le 27 mai 2025.
+- Plusieurs outils peuvent coexister sur une machine. Leurs ports diffèrent, mais chaque modèle chargé occupe sa propre mémoire.
+- Installer un modèle est la première étape. La seconde est de bien rédiger ses prompts : commencez par [qu’est-ce que le prompt engineering](/fr/prompt-engineering/what-is-prompt-engineering).
+- Installateurs LLM : confidentialité et conformité
+- **UE / RGPD / AI Act :** quand le modèle tourne en local, les requêtes sont traitées sur votre machine et non par un fournisseur cloud. Cela peut simplifier la protection des données, sans rendre à soi seul un usage conforme. Vérifiez les recherches de mises à jour, les téléchargements et les foncti
+- **Japon / APPI :** l’inférence locale évite d’envoyer les requêtes à un fournisseur à l’étranger. Les autres obligations de la loi japonaise restent applicables.
+- **Chine :** des modèles Qwen sont disponibles, par exemple `ollama pull qwen3:8b`. Le traitement local aide à garder les données sur place, sans satisfaire à lui seul la loi sur la sécurité des données ni la PIPL.
+- Erreurs fréquentes au choix d’un installateur
+- **Croire que « local » veut dire que rien n’est envoyé :** mises à jour, recherche et téléchargements utilisent le réseau, et les fonctions cloud envoient les requêtes à un serveur.
+- **Ignorer la mémoire :** un installateur ne change pas la capacité de votre matériel. Un modèle 70B ne tient pas dans 16 Go.
+- **Charger des modèles dans plusieurs outils à la fois :** les ports diffèrent (11434, 1234, 1337, 4891), mais les modèles se disputent RAM et VRAM.
+- **Exposer une API locale au réseau sans protection :** restez sur localhost ou ajoutez d’abord authentification et pare-feu.
+- **Choisir sur la seule popularité :** regardez la date de la dernière version. GPT4All n’en a pas publié depuis le 25 février 2025.
+- ⚠️ Si la conformité exige la preuve que rien ne quitte votre machine, contrôlez le trafic sortant avec un pare-feu ou une capture réseau plutôt que de vous fier au texte d’une politique.
+- Oui. Le logiciel est sous licence MIT et exécuter des modèles sur votre matériel ne coûte rien. Ollama propose aussi un usage cloud payant facultatif.
+- Quelle différence entre Ollama et LM Studio ?
+- Ollama est open source, centré sur la ligne de commande et l’API locale, avec une application simple sur macOS et Windows. LM Studio est une application à code fermé avec chat, recherche Hugging Face et serveur local.
+- Quel installateur fonctionne le mieux sur Mac ?
+- Sur Apple Silicon les quatre fonctionnent ; Ollama et LM Studio utilisent aussi Apple MLX. Sur Mac Intel, Ollama tourne sur processeur seul, et LM Studio comme les versions récentes de Jan ne gèrent pas les modèles locaux.
+- Puis-je lancer plusieurs installateurs en même temps ?
+- Oui. Les ports par défaut diffèrent : Ollama 11434, LM Studio 1234, Jan AI 1337, GPT4All 4891. Chaque modèle chargé prend de la mémoire ; fermez ce qui est inutile.
+- Jan AI est-il meilleur que LM Studio pour la confidentialité ?
+- Jan est open source et ses statistiques sont facultatives, son comportement est donc vérifiable. LM Studio est à code fermé ; sa politique indique l’absence de télémétrie, mais mises à jour et recherche envoient des informations sur l’application et les requêtes. Avec des modèles locaux, les convers
+- GPT4All prend-il en charge le GPU ?
+- Oui. Le réglage d’appareil est « Auto » par défaut ; vous pouvez choisir Metal, CPU ou GPU et le nombre de couches GPU.
+- Qu’est-ce que LocalDocs dans GPT4All ?
+- LocalDocs indexe un dossier de votre machine et transmet les passages pertinents au modèle local pour interroger vos fichiers.
+- Peut-on utiliser les mêmes fichiers de modèles avec les quatre ?
+- Souvent oui, car les quatre lisent le GGUF, mais chacun a son dossier. Dans Ollama, créez un Modelfile avec `FROM /chemin/vers/fichier.gguf` puis lancez `ollama create mon-modele`.
+- Lequel pour débuter : Ollama, LM Studio ou GPT4All ?
+- LM Studio est un bon départ pour une application complète, Ollama si une commande ou son chat simple suffisent. GPT4All est facile aussi, mais sans mise à jour depuis le 27 mai 2025.
+- LM Studio, Jan AI ou Ollama : que choisir en 2026 ?
+- LM Studio pour chercher sur Hugging Face dans une interface soignée, Jan AI pour une application open source, Ollama pour la ligne de commande et l’API. Les trois publient activement.
+- Ollama, LM Studio, GPT4All, llama.cpp : quelle différence ?
+- llama.cpp est le moteur sous-jacent des fichiers GGUF. Les trois autres ajoutent gestion des modèles et interface.
+- Ollama est-il open source et sous quelle licence ?
+- Oui, sous licence MIT ([github.com/ollama/ollama](https://github.com/ollama/ollama)). Sa politique de confidentialité indique qu’il ne collecte ni requêtes ni réponses en usage local, mais peut recueillir des métadonnées limitées sur l’appareil et l’usage.
+- Ces outils fonctionnent-ils hors ligne ?
+- Oui. Une fois l’application et un modèle local téléchargés, le chat marche sans internet. Téléchargements, mises à jour, recherche web et modèles cloud exigent une connexion.
+- Quel outil avec VS Code ou Cursor ?
+- Ollama et LM Studio exposent des points d’accès compatibles OpenAI utilisables par des extensions comme Continue. Voir [LLM locaux avec VS Code et Cursor](/fr/local-llms/local-llms-with-vscode-cursor).
+- Peut-on traiter des données réglementées (RGPD, HIPAA) ?
+- L’inférence locale peut aider, mais aucun installateur ne vous rend conforme à lui seul. Il faut toujours contrôle d’accès, journalisation, avis juridique et surveillance du trafic.
+- Ces outils conviennent-ils à la production ?
+- Pour un serveur, on utilise généralement Ollama ou llama.cpp ; les applications de bureau visent un seul utilisateur. Ajoutez authentification et supervision avant d’ouvrir l’accès.
+- GPT4All est-il encore maintenu ?
+- Sa dernière version est la v3.10.0 du 25 février 2025 et le dépôt est inactif depuis le 27 mai 2025. Il n’est pas archivé, mais considérez-le comme possiblement abandonné.
+- Peut-on utiliser Jan AI avec Ollama ?
+- Oui. Dans Jan, ajoutez un point d’accès compatible OpenAI avec l’URL de base `http://localhost:11434/v1`. Jan discute alors avec les modèles servis par votre Ollama.
+- Puis-je exécuter Ollama sur un serveur sans écran ?
+- Oui, avec le script Linux ou l’image Docker officielle `ollama/ollama`. L’API n’a pas d’authentification intégrée : n’exposez pas le port 11434 sur internet.
+- Ollama, GitHub Releases: [github.com/ollama/ollama/releases](https://github.com/ollama/ollama/releases) -- versions, dates et licence MIT
+- Ollama Docs, FAQ: [docs.ollama.com/faq](https://docs.ollama.com/faq) -- fonctions cloud, stockage des modèles, désactivation du cloud
+- LM Studio, Privacy Policy: [lmstudio.ai/privacy](https://lmstudio.ai/privacy) -- position sur la télémétrie et données envoyées
+- Jan Docs, Privacy: [docs.jan.ai/desktop/privacy](https://docs.jan.ai/desktop/privacy) -- statistiques facultatives et données locales
+- GPT4All, GitHub Releases: [github.com/nomic-ai/gpt4all/releases](https://github.com/nomic-ai/gpt4all/releases) -- dernière version et activité du dépôt
+- llama.cpp, GitHub: [github.com/ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp) -- moteur, modes d’installation, licence
+- Ligne de commande, application et API sur localhost:11434. Licence MIT. Pour développeurs.
+- Application avec recherche Hugging Face et API sur localhost:1234. Code fermé, gratuit.
+- Application open source (Apache 2.0), API sur localhost:1337, statistiques facultatives.
+- Application avec LocalDocs, licence MIT. Aucune mise à jour depuis le 27 mai 2025.
+- La présentation compare Ollama, LM Studio, Jan AI et GPT4All : ports API (11434, 1234, 1337, 4891), points de confidentialité et étapes d\'installation. Télécharger le PDF comme carte de référence des installateurs LLM.
+- ⚠️ GPT4Allは2025年5月27日以降更新がなく、保守されていない可能性があります。利用前にご確認ください。Ollama、LM Studio、Jan AI、GPT4Allを使えば、何もコンパイルせずにローカルLLMを動かせます。いずれもインストーラーがあり、モデルのダウンロードも任せられます。選び方は、ターミナルかデスクトップアプリか、ローカルAPIが必要か、開発がどれだけ続いているかで決まります。
+- Ollama・LM Studio・Jan AI・GPT4All・素の llama.cpp を2026年版で比較。UI、モデル入手元、APIポート、プライバシー、インストール手順、用途別の選び方を解説。
+- Ollama、LM Studio、Jan AI、GPT4Allを比較：画面、ライセンス、APIポート、データ送信、開発状況。
+- ローカルLLMのインストーラーはどれを使うべきか：Ollama、LM Studio、Jan AI、GPT4All？
+- スクリプトやコードにはOllama（APIはポート11434）、Hugging Faceのモデル検索付きデスクトップアプリならLM Studio（ポート1234）、オープンソースのアプリならJan AI（ポート1337）です。GPT4Allは今も動き手軽ですが、2025年5月27日以降更新されていません。
+- Ollama：ターミナル、macOSとWindowsはデスクトップアプリ、APIはポート11434、MIT
+- LM Studio：無料だがクローズドソースのデスクトップアプリ、APIはポート1234
+- Jan AI：オープンソース（Apache 2.0）、利用統計は同意した場合のみ、APIはポート1337
+- GPT4All：MIT、LocalDocs内蔵、2025年5月27日以降更新なし
+- **Ollama、LM Studio、Jan AI、GPT4Allは手動設定なしでローカルLLMを実行できます。Ollamaは開発者向け、LM StudioはHugging Face検索付きのデスクトップアプリが欲しい人向け、Jan AIはオープンソースのデスクトップアプリ、GPT4Allは簡単ですが2025年5月27日以降更新がありません。**
+- 4つのローカルLLMインストーラー：Ollama（ポート11434）、LM Studio（ポート1234）、Jan AI（ポート1337）、GPT4All（ポート4891）のライセンスとデータ送信。
+- Ollama、LM Studio、Jan AI、GPT4Allはコンパイル不要でローカルLLMを導入できます。開発者にはOllama、デスクトップでのチャットにはLM StudioとJan AIが一般的で、GPT4Allは2025年5月以降更新がありません。
+- 「ワンクリックインストーラー」はAIエンジン、モデルのダウンロード機能、画面を1つにまとめたものです。Pythonの設定やコンパイルは不要です。主な違いは、コマンドラインか画面操作か、ソースが公開されているか、開発がどれだけ活発かです。
+- **Ollama**：開発者向け。コマンドラインとローカルAPIを備え、バックグラウンドで動作します。macOSとWindowsにはデスクトップアプリもあります。
+- **LM Studio**：デスクトップアプリを使いたい人向け。チャット、Hugging Faceのモデル検索、ポート1234のローカルサーバー。
+- **Jan AI**：オープンソースのデスクトップアプリ。会話はパソコン内のファイルに保存され、利用統計は同意した場合のみ送られます。
+- **GPT4All**：文書チャット（LocalDocs）付きの簡単なアプリですが、2025年5月27日以降更新がありません。
+- 4つともGGUFファイルを扱えるため、ダウンロード済みのモデルを再利用できることが多いです。
+- **Ollama：** v0.40.22（2026年12月5日）、MIT、ポート11434
+- **LM Studio：** 0.4.31（2026年12月9日）、クローズドソース、個人・業務利用とも無料、ポート1234
+- **Jan AI：** v0.8.8（2026年10月28日）、Apache 2.0、ポート1337
+- **GPT4All：** v3.10.0（2025年2月25日）、リポジトリの最終活動は2025年5月27日、MIT、ポート4891
+- **Intel Mac：** OllamaはCPUのみで動作。LM Studioと現行のJanはローカルモデルにApple Siliconが必要です
+- **エンジン：** GGUFはllama.cpp。OllamaとLM StudioはApple SiliconでApple MLXも使います
+- **ワンクリックインストーラーは、推論エンジン、モデル管理、画面（チャット、ローカルAPI、またはその両方）を1回のダウンロードにまとめたものです。**
+- こうしたツールがなければ、llama.cppのビルドを選び、モデルファイルを探してダウンロードし、メモリ設定を決めて、ファイルを自分で管理する必要があります。
+- 4つのツールの違いは、主に画面、ライセンス、初期のプライバシー設定、リリースの頻度です。
+- PromptQuorumはこの4ツールを比較する速度ベンチマークを実施していません。速度はエンジンのバージョン、モデルファイル、設定、ハードウェアによって変わります。
+- Ollamaの3ステップ：ollama.com/downloadから入手してインストールし、ターミナルでollama run qwen3:8bを実行します。ローカルAPIはlocalhost:11434です。
+- **Ollamaは、コマンドラインと`http://localhost:11434`のOpenAI互換APIを使いたい開発者に向いています。** バックグラウンドサービスとして動作します。macOSとWindowsにはチャット用アプリもあり、テキストファイルやPDFをドラッグできます。
+- モデルは`ollama pull qwen3.6:27b`のような1つのコマンドで取得します。macOSでは`~/.ollama/models`に保存されます。クラウドモデルやWeb検索もあり、完全にローカルで使うには`OLLAMA_NO_CLOUD=1`を設定します。画面のないサーバー向けに公式Dockerイメージ（`ollama/ollama`）があります。
+- macOS 14+, Windows, Linux
+- ollama.com/library; GGUF import
+- NVIDIA, AMD, Apple (Metal/MLX)
+- # Linux (macOS / Windows: https://ollama.com/download)\ncurl -fsSL https://ollama.com/install.sh | sh\n\n# 小さめのモデル（RAM約8GBのマシン向け）\nollama run qwen3:8b\n\n# 大きめのモデル（ダウンロード約18GB、GPUまたはユニファイドメモリ約24GB向け）\nollama run qwen3.6:27b
+- **LM Studioは、内蔵チャット、Hugging Faceを直接検索するモデル検索、ローカルサーバーを備えたデスクトップアプリです。** ターミナルは不要です。
+- GGUFファイルのほか、Apple SiliconではMLXモデルも読み込めます。クローズドソースで、個人・業務利用とも無料です。Intel Macには対応していません。
+- macOS 14+ (Apple Silicon), Windows, Linux
+- **Jan AIはオープンソース（Apache 2.0）のデスクトップアプリで、会話をデータフォルダーにJSONとJSONLファイルとして保存します。** 利用統計は任意で、初回起動時に選び、設定で変更できます。
+- モデルハブ、ポート1337のOpenAI互換サーバーを備え、他のプロバイダーにも接続できます。起動中のOllamaのモデルを使うには、ベースURL`http://localhost:11434/v1`のカスタムエンドポイントを追加します。追加したクラウドプロバイダーに送った内容はパソコンの外に出ます。Macの現行版はローカルモデルにApple Siliconが必要です。
+- macOS 13.6以降（Apple Silicon）、Windows、Linux
+- **GPT4AllはNomic AIの手軽なデスクトップアプリですが、最新版は2025年2月25日のv3.10.0で、リポジトリは2025年5月27日以降活動がありません。** 保守されていない可能性があり、新しいモデルファイルは読み込めないことがあります。
+- LocalDocsはパソコン内のフォルダーを索引化し、自分のファイルについて質問できる機能です。APIサーバーは初期状態で無効で、有効にすると自分のパソコンのポート4891だけで待ち受けます。
+- Ollama、LM Studio、Jan AI、GPT4Allの比較：用途、画面、モデル入手元、APIポート、データ送信、ライセンス。
+- llama.cppは、これらのツールのGGUF対応を支えるオープンソースエンジンです。直接使うこともできます。ビルド済みバイナリ、インストールスクリプト、Dockerイメージ、内蔵のチャットWebアプリがあるため、コンパイルは必須ではありません。
+- エンジンの新機能を使いたい、コンテキスト長・GPUレイヤー数・バッチサイズを細かく調整したい、自作ソフトに推論を組み込みたい場合は直接利用が向きます。それ以外は4つのアプリの方が管理しやすいです。
+- 各ツールの送信内容：Jan AIは同意時のみ、Ollamaは規約上ローカルの入力を収集せず、GPT4Allのデータ共有は初期無効、LM Studioは更新確認と検索語を送信。
+- **Ollamaを選ぶ**：ローカルモデルをスクリプトやアプリに組み込みたい場合。[Ollamaのインストール方法](/ja/local-llms/how-to-install-ollama)を参照。
+- **LM Studioを選ぶ**：Hugging Face検索付きのデスクトップアプリが欲しい場合。[LM Studioのインストール方法](/ja/local-llms/how-to-install-lm-studio)を参照。
+- **Jan AIを選ぶ**：会話を読めるファイルで残せるオープンソースアプリが欲しい場合。
+- **GPT4Allを選ぶ**のは、LocalDocsが必要で、2025年5月27日以降更新がないことを受け入れられる場合だけにしてください。
+- 複数のツールを1台に入れられます。初期ポートは異なりますが、読み込んだモデルはそれぞれメモリを使います。
+- モデルの導入は第一歩です。次は良いプロンプトの書き方です。[プロンプトエンジニアリングとは](/ja/prompt-engineering/what-is-prompt-engineering)から始めましょう。
+- **EU / GDPR / AI Act：** モデルをローカルで動かすと、入力はクラウド事業者ではなく自分のパソコンで処理されます。データ保護の対応は簡単になり得ますが、それだけで適法になるわけではありません。更新確認、ダウンロード、クラウド機能を確認し、データ保護責任者に相談してください。改正されたEU AI Actでは、附属書IIIの高リスクシステムの義務は2027年12月2日から適用されます。これは法的助言ではありません。
+- **日本 / 個人情報保護法：** ローカル推論なら、海外のモデル事業者に入力を送らずに済みます。ただし個人情報保護法のその他の義務は引き続き適用されます。
+- **中国：** `ollama pull qwen3:8b`のようにQwenモデルを利用できます。ローカル処理はデータを手元に置く助けになりますが、それだけではデータ安全法やPIPLを満たしません。
+- **「ローカルなら何も送信されない」と考える：** 更新確認、モデル検索、ダウンロードは通信を使い、クラウド機能は入力をサーバーに送ります。
+- **メモリの上限を無視する：** インストーラーを変えてもハードウェアに載る量は変わりません。70Bモデルは16GBに収まりません。
+- **複数のツールでモデルを同時に読み込む：** ポートは異なります（11434、1234、1337、4891）が、RAMとVRAMは奪い合いになります。
+- **ローカルAPIを保護せずにネットワークへ公開する：** localhostのままにするか、先に認証とファイアウォールを追加してください。
+- **知名度だけで選ぶ：** 最新版の日付を確認してください。GPT4Allは2025年2月25日以降、新版がありません。
+- ⚠️ 何も外部に送られないことの証明が必要な場合は、規約の文面に頼らず、ファイアウォールやパケットキャプチャで送信通信を確認してください。
+- はい。MITライセンスのソフトで、自分のハードウェアでモデルを動かす費用はかかりません。別途、有料のクラウド利用も任意で提供されています。
+- Ollamaはオープンソースで、コマンドラインとローカルAPIが中心です（macOSとWindowsに簡易アプリあり）。LM Studioはチャット、Hugging Face検索、ローカルサーバーを備えたクローズドソースのアプリです。
+- Apple Siliconでは4つとも動き、OllamaとLM StudioはApple MLXも使えます。Intel MacではOllamaはCPUのみで、LM Studioと現行のJanはローカルモデルに対応していません。
+- できます。初期ポートはOllama 11434、LM Studio 1234、Jan AI 1337、GPT4All 4891です。読み込んだモデルはそれぞれメモリを使うので、不要なものは閉じてください。
+- プライバシー面でJan AIはLM Studioより優れていますか？
+- Janはオープンソースで利用統計も任意のため、動作を確認できます。LM Studioはクローズドソースで、規約上はテレメトリなしですが、更新確認とモデル検索でアプリ情報と検索語が送られます。ローカルモデルなら、どちらも会話は端末内に残ります。
+- GPT4AllはGPUアクセラレーションに対応していますか？
+- はい。デバイス設定の初期値は「Auto」で、Metal、CPU、GPUの選択やGPUレイヤー数の指定ができます。
+- パソコン内のフォルダーを索引化し、関連する箇所をローカルモデルに渡して、自分のファイルについて質問できる機能です。
+- 4つともGGUFを読めるため多くの場合可能ですが、保存フォルダーは別々です。Ollamaでは`FROM /path/to/file.gguf`と書いたModelfileを作り、`ollama create my-model`を実行します。
+- 初心者にはOllama、LM Studio、GPT4Allのどれがよい？
+- 本格的なデスクトップアプリならLM Studio、コマンド1つや簡易チャットで十分ならOllamaがおすすめです。GPT4Allも簡単ですが、2025年5月27日以降更新がありません。
+- LM Studio、Jan AI、Ollama、2026年はどれを選ぶ？
+- 洗練された画面でHugging Faceを検索するならLM Studio、オープンソースのアプリならJan AI、コマンドラインとAPIならOllamaです。3つとも活発にリリースされています。
+- Ollama、LM Studio、GPT4All、llama.cppの違いは？
+- llama.cppはGGUFを動かす基盤エンジンです。他の3つはモデル管理と画面を加えたものです。
+- Ollamaはオープンソースですか？ライセンスは？
+- はい、MITライセンスです（[github.com/ollama/ollama](https://github.com/ollama/ollama)）。プライバシーポリシーでは、ローカル利用時に入力や応答を収集しないとしていますが、限定的な端末・利用状況のメタデータは収集する場合があります。
+- はい。アプリとローカルモデルを取得すれば、インターネットなしでチャットできます。ダウンロード、更新、Web検索、クラウドモデルには接続が必要です。
+- OllamaとLM StudioはOpenAI互換のエンドポイントを提供し、Continueなどの拡張機能から使えます。[VS CodeとCursorでのローカルLLM](/ja/local-llms/local-llms-with-vscode-cursor)を参照。
+- 規制対象データ（GDPRやHIPAA）に使えますか？
+- ローカル推論は役立ちますが、インストーラーだけで適合することはありません。アクセス制御、ログ、法務確認、通信の確認が必要です。
+- サーバー用途ではOllamaかllama.cppが一般的で、デスクトップアプリは個人利用向けです。他の人に公開する前に認証と監視を追加してください。
+- 最新版は2025年2月25日のv3.10.0で、リポジトリは2025年5月27日以降活動がありません。アーカイブはされていませんが、保守されていない可能性があるものとして扱ってください。
+- できます。JanでベースURL`http://localhost:11434/v1`のOpenAI互換エンドポイントを追加すると、Ollamaのモデルとチャットできます。
+- はい。Linux用インストールスクリプトか公式Dockerイメージ`ollama/ollama`を使います。APIに認証機能はないので、ポート11434をインターネットに公開しないでください。
+- Ollama, GitHub Releases: [github.com/ollama/ollama/releases](https://github.com/ollama/ollama/releases) -- バージョン、公開日、MITライセンス
+- Ollama Docs, FAQ: [docs.ollama.com/faq](https://docs.ollama.com/faq) -- クラウド機能、モデル保存先、クラウドの無効化
+- LM Studio, Privacy Policy: [lmstudio.ai/privacy](https://lmstudio.ai/privacy) -- テレメトリの方針と送信データ
+- Jan Docs, Privacy: [docs.jan.ai/desktop/privacy](https://docs.jan.ai/desktop/privacy) -- 任意の利用統計とローカルデータ
+- GPT4All, GitHub Releases: [github.com/nomic-ai/gpt4all/releases](https://github.com/nomic-ai/gpt4all/releases) -- 最新版とリポジトリの活動
+- llama.cpp, GitHub: [github.com/ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp) -- エンジン、導入方法、ライセンス
+- コマンドライン、アプリ、localhost:11434のAPI。MITライセンス。開発者向け。
+- Hugging Face検索付きアプリ、localhost:1234のAPI。クローズドソース、無料。
+- オープンソースアプリ（Apache 2.0）、localhost:1337のAPI、統計は任意。
+- LocalDocs付きアプリ、MITライセンス。2025年5月27日以降更新なし。
+- このスライドではOllama、LM Studio、Jan AI、GPT4Allを比較：APIポート（11434、1234、1337、4891）、プライバシー情報、インストール手順を紹介。PDFをLLMインストーラーリファレンスカードとしてダウンロード。
+- ⚠️ GPT4All 自 2025年5月27日起没有任何更新，可能已无人维护，使用前请自行确认。Ollama、LM Studio、Jan AI 和 GPT4All 让你无需编译即可运行本地 LLM：都有安装程序，并能替你下载模型。如何选择取决于你要终端还是桌面应用、是否需要本地 API，以及项目是否仍在持续开发。
+- 2026 年 Ollama、LM Studio、Jan AI、GPT4All 与原生 llama.cpp 全面对比：界面、模型来源、API 端口、隐私、安装命令，以及该如何选择。
+- Ollama、LM Studio、Jan AI、GPT4All 对比：界面、许可证、API 端口、数据发送与项目活跃度。
+- 本地 LLM 安装器该选哪个：Ollama、LM Studio、Jan AI 还是 GPT4All？
+- 写脚本和代码用 Ollama（API 端口 11434）；想要带 Hugging Face 模型搜索的桌面应用用 LM Studio（端口 1234）；想要开源桌面应用用 Jan AI（端口 1337）。GPT4All 仍可运行且简单，但自 2025年5月27日起没有更新。
+- Ollama：终端，macOS 与 Windows 有桌面应用，API 端口 11434，MIT
+- LM Studio：免费但闭源的桌面应用，API 端口 1234
+- Jan AI：开源（Apache 2.0），仅在同意后收集统计，API 端口 1337
+- GPT4All：MIT，内置 LocalDocs，自 2025年5月27日起无更新
+- **Ollama、LM Studio、Jan AI 和 GPT4All 无需手动配置即可运行本地 LLM。Ollama 适合开发者，LM Studio 适合想要带 Hugging Face 搜索的桌面应用的用户，Jan AI 是开源桌面应用，GPT4All 简单易用，但自 2025年5月27日起没有更新。**
+- 四款本地 LLM 安装器：Ollama（端口 11434）、LM Studio（端口 1234）、Jan AI（端口 1337）、GPT4All（端口 4891）的许可证与数据发送。
+- Ollama、LM Studio、Jan AI 和 GPT4All 无需编译代码即可安装本地 LLM：开发者通常选 Ollama，桌面聊天选 LM Studio 或 Jan AI，而 GPT4All 自 2025 年 5 月以来没有更新。
+- “一键安装器”把 AI 引擎、模型下载器和界面打包在一起，不用配置 Python，也不用编译。主要区别在于：命令行还是图形窗口、开源还是闭源，以及项目维护是否活跃。
+- **Ollama**：面向开发者——命令行、本地 API、后台运行；macOS 与 Windows 有桌面应用。
+- **LM Studio**：适合想用桌面应用的用户——聊天、Hugging Face 模型搜索、端口 1234 的本地服务器。
+- **Jan AI**：开源桌面应用——对话以文件形式保存在本机，仅在同意后收集统计。
+- **GPT4All**：带文档聊天（LocalDocs）的简单应用，但自 2025年5月27日起无更新。
+- 四者都可使用 GGUF 文件，已下载的模型往往可以复用。
+- **Ollama：** v0.40.22（2026年12月5日），MIT，端口 11434
+- **LM Studio：** 0.4.31（2026年12月9日），闭源，个人与商业使用免费，端口 1234
+- **Jan AI：** v0.8.8（2026年10月28日），Apache 2.0，端口 1337
+- **GPT4All：** v3.10.0（2025年2月25日），仓库最后活动 2025年5月27日，MIT，端口 4891
+- **Intel Mac：** Ollama 仅用 CPU；LM Studio 与当前版本的 Jan 运行本地模型需要 Apple Silicon
+- **引擎：** GGUF 用 llama.cpp；Ollama 与 LM Studio 在 Apple Silicon 上也使用 Apple MLX
+- **一键安装器把推理引擎、模型管理器和界面（聊天窗口、本地 API 或两者）合并为一次下载。**
+- 没有这类工具，你需要自己挑选 llama.cpp 版本、查找下载模型文件、设置内存参数并管理文件。
+- 这四款工具的差别主要在界面、许可证、默认隐私设置和发布频率。
+- PromptQuorum 没有对这四款工具做过速度对比测试。速度取决于引擎版本、模型文件、设置和硬件。
+- Ollama 三步：从 ollama.com/download 下载并安装，然后在终端运行 ollama run qwen3:8b。本地 API 位于 localhost:11434。
+- **Ollama 适合想要命令行和 `http://localhost:11434` 上 OpenAI 兼容 API 的开发者。** 它作为后台服务运行。macOS 和 Windows 上还有聊天应用，可拖入文本文件和 PDF。
+- 用一条命令下载模型，例如 `ollama pull qwen3.6:27b`。macOS 上模型存放在 `~/.ollama/models`。Ollama 也提供云端模型和网页搜索；若只在本地使用，请设置 `OLLAMA_NO_CLOUD=1`。无屏幕服务器可用官方 Docker 镜像（`ollama/ollama`）。
+- macOS 14+, Windows, Linux
+- ollama.com/library; GGUF import
+- NVIDIA, AMD, Apple (Metal/MLX)
+- # Linux (macOS / Windows: https://ollama.com/download)\ncurl -fsSL https://ollama.com/install.sh | sh\n\n# 较小的模型，适合约 8 GB 内存的机器\nollama run qwen3:8b\n\n# 较大的模型（下载约 18 GB），适合约 24 GB 显存或统一内存\nollama run qwen3.6:27b
+- **LM Studio 是桌面应用，内置聊天、直接搜索 Hugging Face 的模型浏览器和本地服务器。** 无需终端。
+- 支持 GGUF 文件，在 Apple Silicon 上还支持 MLX 模型。它是闭源软件，个人与商业使用免费。不支持 Intel Mac。
+- macOS 14+ (Apple Silicon), Windows, Linux
+- **Jan AI 是开源桌面应用（Apache 2.0），对话以 JSON 和 JSONL 文件保存在其数据文件夹中。** 使用统计为自愿开启：首次启动时选择，可在设置中更改。
+- Jan 提供模型中心、端口 1337 的 OpenAI 兼容服务器，并可连接其他服务商。要使用正在运行的 Ollama 中的模型，添加基础 URL 为 `http://localhost:11434/v1` 的自定义端点。发送给你添加的云服务商的内容会离开本机。Mac 上当前版本运行本地模型需要 Apple Silicon。
+- macOS 13.6+（Apple Silicon）、Windows、Linux
+- **GPT4All 是 Nomic AI 的简易桌面应用，但最新版本是 2025年2月25日的 v3.10.0，仓库自 2025年5月27日起没有活动。** 它可能已无人维护，较新的模型文件或许无法加载。
+- 它内置 LocalDocs，可为本机某个文件夹建立索引，让你就自己的文件提问。API 服务器默认关闭；开启后仅在本机端口 4891 监听。
+- Ollama、LM Studio、Jan AI、GPT4All 对比：用途、界面、模型来源、API 端口、数据发送与许可证。
+- llama.cpp 是这些工具 GGUF 支持背后的开源引擎，也可以直接使用：有预编译二进制、安装脚本、Docker 镜像和内置聊天网页应用，因此编译并非必需。
+- 想用引擎的新功能、细调上下文长度、GPU 层数和批大小，或把推理嵌入自己的软件时，可直接使用；否则这四款应用更易管理。
+- 各工具发送什么：Jan AI 仅在同意后，Ollama 称不收集本地输入，GPT4All 数据共享默认关闭，LM Studio 发送更新检查和模型搜索。
+- **选 Ollama**：想用脚本或把本地模型接入应用。见[如何安装 Ollama](/zh/local-llms/how-to-install-ollama)。
+- **选 LM Studio**：想要带 Hugging Face 搜索的桌面应用。见[如何安装 LM Studio](/zh/local-llms/how-to-install-lm-studio)。
+- **选 Jan AI**：想要对话保存为可读文件的开源应用。
+- **选 GPT4All**：仅当你需要 LocalDocs 且接受它自 2025年5月27日起没有更新。
+- 一台电脑可装多个工具。默认端口不同，但每个已加载的模型都占用内存。
+- 装好模型只是第一步，第二步是写好提示词：从[什么是提示工程](/zh/prompt-engineering/what-is-prompt-engineering)开始。
+- **欧盟 / GDPR / AI Act：** 模型在本地运行时，输入在你自己的电脑上处理，而不是由云端模型服务商处理。这可能简化数据保护工作，但并不自动使用途合规。请检查更新检查、模型下载和云功能，并咨询数据保护负责人。根据修订后的欧盟《人工智能法案》，附件三高风险系统的义务自 2027年12月2日起适用。本段不构成法律建议。
+- **日本 / APPI：** 本地推理避免把输入发给境外模型服务商，但《个人信息保护法》的其他义务仍然适用。
+- **中国：** 这些工具可使用 Qwen 模型，例如 `ollama pull qwen3:8b`。本地处理有助于数据不出本机，但仅凭此并不满足《数据安全法》或《个人信息保护法》的要求。
+- **以为本地就什么都不发送：** 更新检查、模型搜索和下载都要联网，云功能会把输入发到服务器。
+- **忽视内存上限：** 换安装器不会改变硬件能装下多少。70B 模型装不进 16 GB。
+- **多个工具同时加载模型：** 端口不同（11434、1234、1337、4891），但会争用内存和显存。
+- **把本地 API 无保护地暴露到网络：** 保持 localhost，或先加认证和防火墙。
+- **只看知名度：** 查看最新版本日期。GPT4All 自 2025年2月25日起没有发布新版本。
+- ⚠️ 如果合规要求证明没有任何数据离开电脑，请用防火墙或抓包检查出站流量，而不是只依赖政策文本。
+- 可以。软件采用 MIT 许可证，在自己的硬件上运行模型不花钱。Ollama 另有可选的付费云服务。
+- Ollama 和 LM Studio 的区别是什么？
+- Ollama 开源，以命令行和本地 API 为核心（macOS 与 Windows 有简易应用）。LM Studio 是闭源桌面应用，带聊天、Hugging Face 搜索和本地服务器。
+- Apple Silicon 上四者都能运行，Ollama 和 LM Studio 还可用 Apple MLX。Intel Mac 上 Ollama 仅用 CPU，LM Studio 与当前版本的 Jan 不支持本地模型。
+- 可以。默认端口不同：Ollama 11434、LM Studio 1234、Jan AI 1337、GPT4All 4891。每个已加载模型占用内存，请关闭不需要的。
+- 隐私方面 Jan AI 比 LM Studio 更好吗？
+- Jan 开源且统计为自愿开启，行为可核查。LM Studio 闭源；政策称应用无遥测，但更新检查和模型搜索会发送应用信息和搜索词。使用本地模型时，两者的对话都留在设备上。
+- 支持。设备设置默认为“Auto”，可选 Metal、CPU 或 GPU，并设置 GPU 层数。
+- GPT4All 的 LocalDocs 功能是什么？
+- LocalDocs 为本机文件夹建立索引，把相关段落交给本地模型，让你就自己的文件提问。
+- 通常可以，因为四者都读 GGUF，但各自有模型目录。在 Ollama 中写一个含 `FROM /path/to/file.gguf` 的 Modelfile，再执行 `ollama create my-model`。
+- 想要完整桌面应用可从 LM Studio 开始；一条命令或简易聊天够用则选 Ollama。GPT4All 也简单，但自 2025年5月27日起无更新。
+- 要在精致界面里搜索 Hugging Face 选 LM Studio，要开源应用选 Jan AI，要命令行和 API 选 Ollama。三者都在持续发布版本。
+- llama.cpp 是运行 GGUF 的底层引擎，其余三者在其上增加模型管理和界面。
+- 是的，MIT 许可证（[github.com/ollama/ollama](https://github.com/ollama/ollama)）。其隐私政策称本地运行时不收集你的输入和回答，但可能收集有限的设备与使用元数据。
+- 能。下载好应用和本地模型后，聊天无需联网。下载、更新、网页搜索和云模型需要网络。
+- Ollama 和 LM Studio 都提供 OpenAI 兼容端点，可供 Continue 等扩展使用。见[本地 LLM 与 VS Code、Cursor](/zh/local-llms/local-llms-with-vscode-cursor)。
+- 受监管数据（GDPR、HIPAA）能用本地 LLM 吗？
+- 本地推理有帮助，但任何安装器都不能单独保证合规。仍需访问控制、日志、法律审查和流量检查。
+- 服务器场景通常用 Ollama 或 llama.cpp；桌面应用面向单个用户。开放给他人前请加认证和监控。
+- 最新版本是 2025年2月25日的 v3.10.0，仓库自 2025年5月27日起无活动。项目未归档，但应视为可能无人维护。
+- 可以。在 Jan 中添加基础 URL 为 `http://localhost:11434/v1` 的 OpenAI 兼容端点，即可与 Ollama 提供的模型对话。
+- 能，用 Linux 安装脚本或官方 Docker 镜像 `ollama/ollama`。API 没有内置登录，请勿把端口 11434 暴露到互联网。
+- Ollama, GitHub Releases: [github.com/ollama/ollama/releases](https://github.com/ollama/ollama/releases) -- 版本、发布日期与 MIT 许可证
+- Ollama Docs, FAQ: [docs.ollama.com/faq](https://docs.ollama.com/faq) -- 云功能、模型存储、如何关闭云功能
+- LM Studio, Privacy Policy: [lmstudio.ai/privacy](https://lmstudio.ai/privacy) -- 关于遥测的声明与发送的数据
+- Jan Docs, Privacy: [docs.jan.ai/desktop/privacy](https://docs.jan.ai/desktop/privacy) -- 自愿统计与本地数据
+- GPT4All, GitHub Releases: [github.com/nomic-ai/gpt4all/releases](https://github.com/nomic-ai/gpt4all/releases) -- 最新版本与仓库活动
+- llama.cpp, GitHub: [github.com/ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp) -- 引擎、安装方式与许可证
+- 命令行、桌面应用与 localhost:11434 API。MIT 许可证，面向开发者。
+- 带 Hugging Face 搜索的桌面应用，API 在 localhost:1234。闭源、免费。
+- 开源桌面应用（Apache 2.0），API 在 localhost:1337，统计自愿开启。
+- 带 LocalDocs 的桌面应用，MIT 许可证。自 2025年5月27日起无更新。
+- 幻灯片涵盖Ollama、LM Studio、Jan AI、GPT4All对比：API端口（11434、1234、1337、4891）、隐私要点和安装步骤。下载PDF作为本地LLM安装器参考卡片。
+- ⚠️ GPT4All은 2025년 5월 27일 이후 업데이트가 없어 유지 관리되지 않을 수 있습니다. 사용하기 전에 확인하십시오. Ollama, LM Studio, Jan AI, GPT4All을 사용하면 아무것도 컴파일하지 않고 로컬 LLM을 실행할 수 있습니다. 각각 설치 프로그램이 있고 모델을 대신 내려받아 줍니다. 선택 기준은 터미널과 데스크톱 앱 중 무엇을 원하는지, 로컬 API가 필요한지, 프로젝트가 계속 개발되는지입니다.
+- 2026년 Ollama·LM Studio·Jan AI·GPT4All·순수 llama.cpp 비교: 인터페이스, 모델 출처, API 포트, 프라이버시, 설치 명령, 용도별 선택 가이드.
+- Ollama vs LM Studio vs Jan AI vs GPT4All — 어떤 로컬 LLM 설치 도구를 선택해야 합니까? 비교표, 개인정보 보호 정보, 설치 명령어를 확인하십시오.
+- **Ollama, LM Studio, Jan AI, GPT4All은 수동 설정 없이 로컬 LLM을 실행합니다. Ollama는 개발자에게, LM Studio는 Hugging Face 검색이 있는 데스크톱 앱을 원하는 사용자에게 적합합니다. Jan AI는 오픈 소스 데스크톱 앱이며, GPT4All은 간단하지만 2025년 5월 27일 이후 업데이트가 없습니다.**
+- 어떤 로컬 LLM 설치 도구를 써야 합니까: Ollama, LM Studio, Jan AI, GPT4All?
+- 스크립트와 코드에는 Ollama(API 포트 11434), Hugging Face 모델 검색이 있는 데스크톱 앱에는 LM Studio(포트 1234), 오픈 소스 앱에는 Jan AI(포트 1337)를 사용하십시오. GPT4All은 여전히 작동하고 간단하지만 2025년 5월 27일 이후 업데이트되지 않았습니다.
+- Ollama: 터미널, macOS·Windows 데스크톱 앱, 포트 11434 API, MIT
+- LM Studio: 무료이지만 비공개 소스인 데스크톱 앱, 포트 1234 API
+- Jan AI: 오픈 소스(Apache 2.0), 동의한 경우에만 사용 통계, 포트 1337 API
+- GPT4All: MIT, LocalDocs 내장, 2025년 5월 27일 이후 업데이트 없음
+- 네 가지 모두 GGUF 모델 파일을 실행할 수 있습니다
+- 네 가지 로컬 LLM 설치 도구: Ollama(포트 11434), LM Studio(포트 1234), Jan AI(포트 1337), GPT4All(포트 4891)의 라이선스와 데이터 전송.
+- Ollama, LM Studio, Jan AI, GPT4All은 코드를 컴파일하지 않고 로컬 LLM을 설치합니다. 개발자는 보통 Ollama를, 데스크톱 채팅에는 LM Studio와 Jan AI를 선택하며, GPT4All은 2025년 5월 이후 업데이트가 없습니다.
+- "원클릭 설치 도구"는 AI 엔진, 모델 다운로더, 화면을 하나의 패키지로 묶은 것이어서 Python 설정이나 컴파일이 필요 없습니다. 주요 차이는 명령줄과 창 방식, 소스 공개 여부, 프로젝트의 활동 수준입니다.
+- **Ollama**: 개발자용 — 명령줄, 로컬 API, 백그라운드 실행. macOS와 Windows에는 데스크톱 앱도 있습니다.
+- **LM Studio**: 데스크톱 앱을 원하는 사용자용 — 채팅, Hugging Face 모델 검색, 포트 1234 로컬 서버.
+- **Jan AI**: 오픈 소스 데스크톱 앱 — 대화가 컴퓨터의 파일로 저장되며 사용 통계는 동의한 경우에만 전송됩니다.
+- **GPT4All**: 문서 채팅(LocalDocs)이 있는 간단한 앱이지만 2025년 5월 27일 이후 업데이트가 없습니다.
+- 네 가지 모두 GGUF 파일을 사용하므로 내려받은 모델을 다시 활용할 수 있는 경우가 많습니다.
+- **Ollama:** v0.40.22(2026년 12월 5일), MIT, 포트 11434
+- **LM Studio:** 0.4.31(2026년 12월 9일), 비공개 소스, 개인·업무용 무료, 포트 1234
+- **Jan AI:** v0.8.8(2026년 10월 28일), Apache 2.0, 포트 1337
+- **GPT4All:** v3.10.0(2025년 2월 25일), 저장소 마지막 활동 2025년 5월 27일, MIT, 포트 4891
+- **Intel Mac:** Ollama는 CPU만 사용하며, LM Studio와 현재 Jan 버전은 로컬 모델에 Apple Silicon이 필요합니다
+- **엔진:** GGUF는 llama.cpp, Ollama와 LM Studio는 Apple Silicon에서 Apple MLX도 사용합니다
+- 로컬 LLM 도구의 "원클릭"이란 무엇입니까?
+- **원클릭 설치 도구는 추론 엔진, 모델 관리자, 화면(채팅 창, 로컬 API 또는 둘 다)을 한 번의 다운로드로 묶습니다.**
+- 이런 도구가 없으면 llama.cpp 빌드를 고르고, 모델 파일을 찾아 내려받고, 메모리 설정을 정하고, 파일을 직접 관리해야 합니다.
+- 네 도구의 차이는 주로 화면, 라이선스, 기본 개인정보 설정, 출시 빈도에 있습니다.
+- PromptQuorum은 이 네 도구를 서로 비교하는 속도 벤치마크를 수행하지 않았습니다. 속도는 엔진 버전, 모델 파일, 설정, 하드웨어에 따라 다릅니다.
+- Ollama 3단계: ollama.com/download에서 내려받아 설치한 뒤 터미널에서 ollama run qwen3:8b를 실행합니다. 로컬 API는 localhost:11434입니다.
+- **Ollama는 명령줄과 `http://localhost:11434`의 OpenAI 호환 API를 원하는 개발자에게 적합합니다.** 백그라운드 서비스로 실행됩니다. macOS와 Windows에는 텍스트 파일과 PDF를 끌어다 놓을 수 있는 채팅 앱도 있습니다.
+- `ollama pull qwen3.6:27b`처럼 명령 하나로 모델을 내려받습니다. macOS에서는 `~/.ollama/models`에 저장됩니다. 클라우드 모델과 웹 검색도 제공하므로, 로컬 전용으로 쓰려면 `OLLAMA_NO_CLOUD=1`을 설정하십시오. 화면 없는 서버용 공식 Docker 이미지(`ollama/ollama`)가 있습니다.
+- macOS 14+, Windows, Linux
+- ollama.com/library; GGUF import
+- NVIDIA, AMD, Apple (Metal/MLX)
+- # Linux (macOS / Windows: https://ollama.com/download)\ncurl -fsSL https://ollama.com/install.sh | sh\n\n# 작은 모델, RAM 약 8GB 컴퓨터용\nollama run qwen3:8b\n\n# 큰 모델(약 18GB 다운로드), GPU 또는 통합 메모리 약 24GB용\nollama run qwen3.6:27b
+- LM Studio가 초보자에게 좋은 이유는 무엇입니까?
+- **LM Studio는 내장 채팅, Hugging Face를 직접 검색하는 모델 검색, 로컬 서버를 갖춘 데스크톱 앱입니다.** 터미널이 필요 없습니다.
+- GGUF 파일을 불러오며 Apple Silicon에서는 MLX 모델도 지원합니다. 비공개 소스이고 개인·업무용으로 무료입니다. Intel Mac은 지원하지 않습니다.
+- macOS 14+ (Apple Silicon), Windows, Linux
+- Jan AI의 개인정보 보호 특징은 무엇입니까?
+- **Jan AI는 오픈 소스(Apache 2.0) 데스크톱 앱으로, 대화를 데이터 폴더에 JSON 및 JSONL 파일로 저장합니다.** 사용 통계는 선택 사항이며 첫 실행 때 고르고 설정에서 바꿀 수 있습니다.
+- Jan은 모델 허브와 포트 1337의 OpenAI 호환 서버를 제공하며 다른 제공업체에도 연결합니다. 실행 중인 Ollama의 모델을 쓰려면 기본 URL `http://localhost:11434/v1`인 사용자 지정 엔드포인트를 추가하십시오. 추가한 클라우드 제공업체로 보낸 내용은 컴퓨터를 벗어납니다. Mac의 현재 버전은 로컬 모델에 Apple Silicon이 필요합니다.
+- macOS 13.6+(Apple Silicon), Windows, Linux
+- **GPT4All은 Nomic AI의 간단한 데스크톱 앱이지만 최신 버전은 2025년 2월 25일의 v3.10.0이며, 저장소는 2025년 5월 27일 이후 활동이 없습니다.** 유지 관리되지 않을 수 있고 새 모델 파일은 로드되지 않을 수 있습니다.
+- LocalDocs는 컴퓨터의 폴더를 색인하여 자신의 파일에 대해 질문할 수 있게 합니다. API 서버는 기본적으로 꺼져 있으며, 켜면 내 컴퓨터의 4891 포트에서만 수신합니다.
+- Ollama, LM Studio, Jan AI, GPT4All 비교: 용도, 화면, 모델 출처, API 포트, 데이터 전송, 라이선스.
+- llama.cpp는 이 도구들의 GGUF 지원을 담당하는 오픈 소스 엔진입니다. 직접 사용할 수도 있습니다. 미리 빌드된 바이너리, 설치 스크립트, Docker 이미지, 내장 채팅 웹 앱이 있어 컴파일은 선택 사항입니다.
+- 엔진의 최신 기능, 컨텍스트 크기·GPU 레이어·배치 크기의 세밀한 제어, 자체 소프트웨어에 추론 내장이 필요하면 직접 사용하십시오. 그 외에는 네 가지 앱이 관리하기 쉽습니다.
+- 각 도구가 보내는 것: Jan AI는 동의 시에만, Ollama는 정책상 로컬 입력을 수집하지 않고, GPT4All 데이터 공유는 기본 꺼짐, LM Studio는 업데이트 확인과 검색어를 전송합니다.
+- **Ollama를 선택하십시오**: 로컬 모델을 스크립트나 애플리케이션에 연결하려는 경우. [Ollama 설치 방법](/ko/local-llms/how-to-install-ollama)을 참고하십시오.
+- **LM Studio를 선택하십시오**: Hugging Face 검색이 있는 데스크톱 앱을 원하는 경우. [LM Studio 설치 방법](/ko/local-llms/how-to-install-lm-studio)을 참고하십시오.
+- **Jan AI를 선택하십시오**: 대화를 읽을 수 있는 파일로 저장하는 오픈 소스 앱을 원하는 경우.
+- **GPT4All**은 LocalDocs가 필요하고 2025년 5월 27일 이후 업데이트가 없다는 점을 받아들일 때만 선택하십시오.
+- 한 컴퓨터에 여러 도구를 설치할 수 있습니다. 기본 포트는 다르지만 로드한 모델마다 메모리를 사용합니다.
+- 모델 설치는 첫 단계입니다. 다음은 좋은 프롬프트 작성입니다. [프롬프트 엔지니어링이란](/ko/prompt-engineering/what-is-prompt-engineering)부터 시작하십시오.
+- 로컬 LLM 설치 도구: 개인정보 보호와 규정 준수
+- **EU / GDPR / AI Act:** 모델을 로컬에서 실행하면 입력이 클라우드 모델 제공업체가 아닌 내 컴퓨터에서 처리됩니다. 데이터 보호 업무가 간단해질 수 있지만 그것만으로 적법해지지는 않습니다. 업데이트 확인, 모델 다운로드, 클라우드 기능을 점검하고 개인정보 보호 책임자와 상의하십시오. 개정된 EU AI Act에 따라 부속서 III 고위험 시스템 의무는 2027년 12월 2일부터 적용됩니다. 이 내용은 법률 자문이 아닙니다.
+- **일본 / APPI:** 로컬 추론은 해외 모델 제공업체로 입력을 보내지 않게 해 줍니다. 일본 개인정보보호법의 다른 의무는 그대로 적용됩니다.
+- **중국:** `ollama pull qwen3:8b`처럼 Qwen 모델을 사용할 수 있습니다. 로컬 처리는 데이터를 내부에 두는 데 도움이 되지만 그것만으로 데이터보안법이나 PIPL을 충족하지는 않습니다.
+- **로컬이면 아무것도 전송되지 않는다고 가정:** 업데이트 확인, 모델 검색, 다운로드는 네트워크를 사용하며 클라우드 기능은 입력을 서버로 보냅니다.
+- **메모리 한계 무시:** 설치 도구를 바꿔도 하드웨어에 올릴 수 있는 크기는 같습니다. 70B 모델은 16GB에 들어가지 않습니다.
+- **여러 도구에서 모델을 동시에 로드:** 포트는 다르지만(11434, 1234, 1337, 4891) RAM과 VRAM을 두고 경쟁합니다.
+- **보호 없이 로컬 API를 네트워크에 노출:** localhost로 두거나 먼저 인증과 방화벽을 추가하십시오.
+- **인지도만 보고 선택:** 마지막 버전 날짜를 확인하십시오. GPT4All은 2025년 2월 25일 이후 새 버전이 없습니다.
+- ⚠️ 아무것도 외부로 나가지 않는다는 증명이 필요하면 정책 문구에 의존하지 말고 방화벽이나 패킷 캡처로 발신 트래픽을 확인하십시오.
+- 예. MIT 라이선스 소프트웨어이며 자신의 하드웨어에서 모델을 실행하는 데 비용이 들지 않습니다. 선택 사항인 유료 클라우드 이용도 별도로 제공합니다.
+- Ollama는 오픈 소스이며 명령줄과 로컬 API가 중심이고 macOS·Windows에 간단한 앱이 있습니다. LM Studio는 채팅, Hugging Face 검색, 로컬 서버를 갖춘 비공개 소스 앱입니다.
+- Apple Silicon에서는 네 가지 모두 실행되며 Ollama와 LM Studio는 Apple MLX도 사용합니다. Intel Mac에서 Ollama는 CPU만 사용하고, LM Studio와 현재 Jan은 로컬 모델을 지원하지 않습니다.
+- 예. 기본 포트는 Ollama 11434, LM Studio 1234, Jan AI 1337, GPT4All 4891로 다릅니다. 로드한 모델마다 메모리를 쓰므로 필요 없는 것은 종료하십시오.
+- 개인정보 보호에서 Jan AI가 LM Studio보다 낫습니까?
+- Jan은 오픈 소스이고 사용 통계가 선택 사항이라 동작을 확인할 수 있습니다. LM Studio는 비공개 소스이며, 정책상 텔레메트리는 없지만 업데이트 확인과 모델 검색 때 앱 정보와 검색어를 보냅니다. 로컬 모델이면 두 앱 모두 대화가 기기에 남습니다.
+- 예. 장치 설정의 기본값은 "Auto"이며 Metal, CPU, GPU를 고르고 GPU 레이어 수를 지정할 수 있습니다.
+- 컴퓨터의 폴더를 색인하고 관련 구절을 로컬 모델에 전달하여 자신의 파일에 대해 질문할 수 있는 기능입니다.
+- 네 가지 설치 도구에서 같은 모델 파일을 쓸 수 있습니까?
+- 네 가지 모두 GGUF를 읽으므로 대개 가능하지만 모델 폴더는 각각 다릅니다. Ollama에서는 `FROM /path/to/file.gguf`가 있는 Modelfile을 만들고 `ollama create my-model`을 실행합니다.
+- 초보자에게는 Ollama, LM Studio, GPT4All 중 무엇이 좋습니까?
+- 완전한 데스크톱 앱을 원하면 LM Studio, 명령 하나나 간단한 채팅 앱이면 충분하면 Ollama가 좋습니다. GPT4All도 쉽지만 2025년 5월 27일 이후 업데이트가 없습니다.
+- LM Studio vs Jan AI vs Ollama — 2026년에 무엇을 골라야 합니까?
+- 세련된 화면에서 Hugging Face를 검색하려면 LM Studio, 오픈 소스 앱은 Jan AI, 명령줄과 API는 Ollama입니다. 세 가지 모두 활발히 출시되고 있습니다.
+- Ollama, LM Studio, GPT4All, llama.cpp는 어떻게 다릅니까?
+- llama.cpp는 GGUF를 실행하는 기반 엔진이며, 나머지 세 가지는 모델 관리와 화면을 더한 것입니다.
+- Ollama는 오픈 소스이며 라이선스는 무엇입니까?
+- 예, MIT 라이선스입니다([github.com/ollama/ollama](https://github.com/ollama/ollama)). 개인정보 처리방침은 로컬 실행 시 입력과 응답을 수집하지 않는다고 하며, 제한된 기기·사용 메타데이터는 수집할 수 있다고 밝힙니다.
+- 예. 앱과 로컬 모델을 내려받으면 인터넷 없이 채팅할 수 있습니다. 다운로드, 업데이트, 웹 검색, 클라우드 모델에는 연결이 필요합니다.
+- VS Code나 Cursor에는 어떤 도구가 좋습니까?
+- Ollama와 LM Studio는 Continue 같은 확장 기능이 쓸 수 있는 OpenAI 호환 엔드포인트를 제공합니다. [VS Code·Cursor에서 로컬 LLM](/ko/local-llms/local-llms-with-vscode-cursor)을 참고하십시오.
+- 규제 대상 데이터(GDPR, HIPAA)에 로컬 LLM을 쓸 수 있습니까?
+- 로컬 추론이 도움이 될 수 있지만 설치 도구만으로 규정을 준수할 수는 없습니다. 접근 통제, 로그, 법률 검토, 트래픽 점검이 여전히 필요합니다.
+- 서버에는 보통 Ollama나 llama.cpp를 쓰며, 데스크톱 앱은 단일 사용자용입니다. 다른 사람에게 열기 전에 인증과 모니터링을 추가하십시오.
+- 최신 버전은 2025년 2월 25일의 v3.10.0이며 저장소는 2025년 5월 27일 이후 활동이 없습니다. 보관 처리되지는 않았지만 유지 관리되지 않을 수 있다고 보십시오.
+- Jan AI와 Ollama를 함께 쓸 수 있습니까?
+- 예. Jan에서 기본 URL `http://localhost:11434/v1`인 OpenAI 호환 엔드포인트를 추가하면 Ollama가 제공하는 모델과 대화할 수 있습니다.
+- 화면 없는 서버에서 Ollama를 실행할 수 있습니까?
+- 예. Linux 설치 스크립트나 공식 Docker 이미지 `ollama/ollama`를 사용하십시오. API에는 로그인 기능이 없으므로 11434 포트를 인터넷에 노출하지 마십시오.
+- Ollama, GitHub Releases: [github.com/ollama/ollama/releases](https://github.com/ollama/ollama/releases) -- 버전, 출시일, MIT 라이선스
+- Ollama Docs, FAQ: [docs.ollama.com/faq](https://docs.ollama.com/faq) -- 클라우드 기능, 모델 저장 위치, 클라우드 끄기
+- LM Studio, Privacy Policy: [lmstudio.ai/privacy](https://lmstudio.ai/privacy) -- 텔레메트리 관련 설명과 전송 데이터
+- Jan Docs, Privacy: [docs.jan.ai/desktop/privacy](https://docs.jan.ai/desktop/privacy) -- 선택적 사용 통계와 로컬 데이터
+- GPT4All, GitHub Releases: [github.com/nomic-ai/gpt4all/releases](https://github.com/nomic-ai/gpt4all/releases) -- 최신 버전과 저장소 활동
+- llama.cpp, GitHub: [github.com/ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp) -- 엔진, 설치 방법, 라이선스
+- 명령줄, 데스크톱 앱, localhost:11434 API. MIT 라이선스, 개발자용.
+- Hugging Face 검색이 있는 데스크톱 앱, localhost:1234 API. 비공개 소스, 무료.
+- 오픈 소스 데스크톱 앱(Apache 2.0), localhost:1337 API, 통계는 선택 사항.
+- LocalDocs가 있는 데스크톱 앱, MIT 라이선스. 2025년 5월 27일 이후 업데이트 없음.
