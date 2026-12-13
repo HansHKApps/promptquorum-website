@@ -85,7 +85,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         isTldr: true,
         items: [
           'In our assessment, DeepSeek\'s hosted API is highest-risk: hosted APIs operated outside the EU raise transfer questions (check the provider\'s current privacy policy and data processing terms), and the EU has no adequacy decision for China',
-          'Qwen3.8-27B (Apache 2.0) and Llama 4 Scout run locally are lowest-risk: if the runtime is configured not to call out, typically no Article 44 transfer and no SCC required, and data stays on your hardware; Llama 4 Scout needs roughly 55–60 GB at 4-bit, Qwen3.8-27B fits a 24 GB GPU when quantized',
+          'Qwen3.8-27B (Apache 2.0) and Llama 4 Scout run locally are lowest-risk: if the runtime is configured not to call out, typically no Article 44 transfer and no SCC required, and data stays on your hardware; Llama 4 Scout needs roughly 55–60 GB at 4-bit, Qwen3.8-27B fits a 24 GB GPU when quantized. EU note: Llama\'s multimodal models, including all Llama 4 models, are not licensed to EU-domiciled individuals or EU-headquartered companies.',
           'Claude API and GPT-6 Luna are medium-risk: US vendors need the EU-US Data Privacy Framework or SCCs plus a Transfer Impact Assessment; Anthropic\'s own API offers only global or US inference, while OpenAI offers EU data residency for new Projects',
           'Recommended stacks: startups (Claude or OpenAI API under a DPA), data-sensitive organizations (Qwen3.8-27B on one 24 GB GPU), enterprises (multi-GPU local models, air-gapped)',
           'The risk matrix covers five vectors: data residency, training-data jurisdiction, ToS data retention, transfer-mechanism requirement, and overall risk level',
@@ -179,7 +179,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Can I use Llama 4 Scout as a drop-in replacement for Claude?',
-            a: 'For GDPR compliance: yes in principle. Llama 4 Scout is open-weight and can run locally, so it avoids the Article 44 transfer. For hardware and capability: not as a drop-in. Scout is a 109-billion-parameter mixture-of-experts model that needs roughly 55–60 GB at 4-bit, so a single 80 GB GPU at minimum, while Qwen3.8-27B fits a quantized 24 GB card. Claude is a proprietary frontier model and is usually stronger on very complex reasoning. Test on your own workload first; for Q&A, summarization and routine code tasks, local models are often competitive.',
+            a: 'For GDPR compliance: yes in principle. Llama 4 Scout is open-weight and can run locally, so it avoids the Article 44 transfer. For hardware and capability: not as a drop-in. Scout is a 109-billion-parameter mixture-of-experts model that needs roughly 55–60 GB at 4-bit, so a single 80 GB GPU at minimum, while Qwen3.8-27B fits a quantized 24 GB card. Claude is a proprietary frontier model and is usually stronger on very complex reasoning. Test on your own workload first; for Q&A, summarization and routine code tasks, local models are often competitive. EU restriction: Meta\'s acceptable use policy does not grant the license rights for its multimodal models (Llama 4, including Scout) to individuals domiciled in the EU or companies with their principal place of business in the EU; end users of products that include these models are not affected.',
           },
           {
             q: 'What happens if I log my prompts locally for audit purposes?',
@@ -243,7 +243,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         isTldr: true,
         items: [
           'En nuestra valoración, la API alojada de DeepSeek es la de mayor riesgo: las API alojadas operadas fuera de la UE plantean cuestiones de transferencia (revisa la política de privacidad y los términos de tratamiento de datos vigentes del proveedor) y la UE no tiene decisión de adecuación para China',
-          'Qwen3.8-27B (Apache 2.0) y Llama 4 Scout ejecutados localmente son los de menor riesgo: si el entorno de ejecución está configurado para no realizar llamadas externas, normalmente sin transferencia según el Artículo 44 ni SCC requerida, y los datos permanecen en tu hardware; Llama 4 Scout necesita unos 55–60 GB a 4 bits, Qwen3.8-27B cabe en una GPU de 24 GB cuantizado',
+          'Qwen3.8-27B (Apache 2.0) y Llama 4 Scout ejecutados localmente son los de menor riesgo: si el entorno de ejecución está configurado para no realizar llamadas externas, normalmente sin transferencia según el Artículo 44 ni SCC requerida, y los datos permanecen en tu hardware; Llama 4 Scout necesita unos 55–60 GB a 4 bits, Qwen3.8-27B cabe en una GPU de 24 GB cuantizado. Aviso UE: los modelos multimodales de Llama, incluidos todos los Llama 4, no se licencian a personas domiciliadas en la UE ni a empresas con sede principal en la UE.',
           'La API de Claude y GPT-6 Luna tienen riesgo medio: los proveedores estadounidenses requieren el Marco de Privacidad de Datos UE-EE. UU. o SCCs más una Evaluación de Impacto de Transferencia; la API propia de Anthropic ofrece solo inferencia global o en EE. UU., mientras que OpenAI ofrece residencia de datos en la UE para Proyectos nuevos',
           'Stacks recomendados: startups (API de Claude u OpenAI con un DPA), organizaciones con datos sensibles (Qwen3.8-27B en una GPU de 24 GB), empresas (modelos locales multi-GPU, air-gap)',
           'La matriz de riesgo cubre cinco vectores: residencia de datos, jurisdicción de datos de entrenamiento, retención de datos en ToS, requisito de mecanismo de transferencia y nivel de riesgo global',
@@ -337,7 +337,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '¿Puedo usar Llama 4 Scout como reemplazo directo de Claude?',
-            a: 'En cuanto al cumplimiento del RGPD: sí, en principio. Llama 4 Scout es de pesos abiertos y puede ejecutarse localmente, por lo que evita la transferencia del Artículo 44. En cuanto a hardware y capacidad: no como reemplazo directo. Scout es un modelo mixture-of-experts de 109 mil millones de parámetros que necesita unos 55–60 GB a 4 bits, es decir, una sola GPU de 80 GB como mínimo, mientras que Qwen3.8-27B cabe en una tarjeta de 24 GB cuantizado. Claude es un modelo propietario de frontera y suele ser más fuerte en razonamiento muy complejo. Prueba primero con tu propia carga de trabajo; para preguntas y respuestas, resúmenes y tareas rutinarias de código, los modelos locales suelen ser competitivos.',
+            a: 'En cuanto al cumplimiento del RGPD: sí, en principio. Llama 4 Scout es de pesos abiertos y puede ejecutarse localmente, por lo que evita la transferencia del Artículo 44. En cuanto a hardware y capacidad: no como reemplazo directo. Scout es un modelo mixture-of-experts de 109 mil millones de parámetros que necesita unos 55–60 GB a 4 bits, es decir, una sola GPU de 80 GB como mínimo, mientras que Qwen3.8-27B cabe en una tarjeta de 24 GB cuantizado. Claude es un modelo propietario de frontera y suele ser más fuerte en razonamiento muy complejo. Prueba primero con tu propia carga de trabajo; para preguntas y respuestas, resúmenes y tareas rutinarias de código, los modelos locales suelen ser competitivos. Restricción en la UE: la política de uso de Meta no concede los derechos de licencia de sus modelos multimodales (Llama 4, incluido Scout) a personas con domicilio en la UE ni a empresas con sede principal en la UE; los usuarios finales de productos que incluyan estos modelos no se ven afectados.',
           },
           {
             q: '¿Qué ocurre si registro mis prompts localmente con fines de auditoría?',
@@ -414,7 +414,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         isTldr: true,
         items: [
           'في تقييمنا، واجهة DeepSeek API المستضافة هي الأعلى مخاطرة: واجهات API المستضافة التي تُشغَّل خارج الاتحاد الأوروبي تثير أسئلة بشأن النقل (راجع سياسة الخصوصية الحالية للمزوّد وشروط معالجة البيانات لديه)، ولا يوجد قرار كفاية من الاتحاد الأوروبي بشأن الصين',
-          'نموذجا Qwen3.8-27B (بترخيص Apache 2.0) وLlama 4 Scout المشغّلان محليًا هما الأقل مخاطرة: إذا كانت بيئة التشغيل مضبوطة على عدم إجراء اتصالات خارجية، فعادةً لا نقل بموجب المادة 44 ولا حاجة لـ SCC، وتبقى البيانات على أجهزتك؛ ويحتاج Llama 4 Scout نحو 55–60 GB عند 4-bit، بينما يناسب Qwen3.8-27B بطاقة GPU بسعة 24 GB عند التكميم',
+          'نموذجا Qwen3.8-27B (بترخيص Apache 2.0) وLlama 4 Scout المشغّلان محليًا هما الأقل مخاطرة: إذا كانت بيئة التشغيل مضبوطة على عدم إجراء اتصالات خارجية، فعادةً لا نقل بموجب المادة 44 ولا حاجة لـ SCC، وتبقى البيانات على أجهزتك؛ ويحتاج Llama 4 Scout نحو 55–60 GB عند 4-bit، بينما يناسب Qwen3.8-27B بطاقة GPU بسعة 24 GB عند التكميم. تنبيه للاتحاد الأوروبي: نماذج Llama متعددة الوسائط، ومنها جميع نماذج Llama 4، غير مرخّصة للأفراد المقيمين في الاتحاد الأوروبي ولا للشركات التي مقرها الرئيسي فيه.',
           'واجهتا Claude وGPT-6 Luna متوسطتا المخاطر: يحتاج المزوّدون الأمريكيون إلى إطار خصوصية البيانات بين الاتحاد الأوروبي والولايات المتحدة أو SCC إضافةً إلى تقييم أثر النقل (TIA)؛ وتوفر واجهة Anthropic نفسها استدلالًا عالميًا أو أمريكيًا فقط، بينما تقدم OpenAI إقامة بيانات في الاتحاد الأوروبي للمشاريع الجديدة',
           'الحزم الموصى بها: الشركات الناشئة (واجهة Claude أو OpenAI بموجب DPA)، والمؤسسات ذات البيانات الحساسة (نموذج Qwen3.8-27B على GPU واحدة بسعة 24 GB)، والشركات الكبرى (نماذج محلية متعددة الـ GPU ومعزولة شبكيًا)',
           'تغطي مصفوفة المخاطر خمسة متجهات: إقامة البيانات، والولاية القضائية لبيانات التدريب، والاحتفاظ بالبيانات في شروط الخدمة، واشتراط آلية النقل، ومستوى المخاطر الإجمالي',
@@ -508,7 +508,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'هل يمكنني استخدام Llama 4 Scout بديلًا مباشرًا لـ Claude؟',
-            a: 'من حيث الامتثال لـ GDPR: نعم من حيث المبدأ. فـ Llama 4 Scout مفتوح الأوزان ويمكن تشغيله محليًا، فيتجنب النقل بموجب المادة 44. أما من حيث الأجهزة والقدرات: ليس كبديل مباشر. فـ Scout نموذج مزيج خبراء (mixture-of-experts) بـ 109 مليار معامل يحتاج نحو 55–60 GB عند 4-bit، أي وحدة GPU واحدة بسعة 80 GB كحد أدنى، بينما يناسب Qwen3.8-27B بطاقة بسعة 24 GB عند التكميم. وClaude نموذج احتكاري متقدم وهو عادةً أقوى في الاستدلال شديد التعقيد. اختبر على حمل عملك أولًا؛ ففي الأسئلة والأجوبة والتلخيص ومهام الكود الروتينية غالبًا ما تكون النماذج المحلية منافسة.',
+            a: 'من حيث الامتثال لـ GDPR: نعم من حيث المبدأ. فـ Llama 4 Scout مفتوح الأوزان ويمكن تشغيله محليًا، فيتجنب النقل بموجب المادة 44. أما من حيث الأجهزة والقدرات: ليس كبديل مباشر. فـ Scout نموذج مزيج خبراء (mixture-of-experts) بـ 109 مليار معامل يحتاج نحو 55–60 GB عند 4-bit، أي وحدة GPU واحدة بسعة 80 GB كحد أدنى، بينما يناسب Qwen3.8-27B بطاقة بسعة 24 GB عند التكميم. وClaude نموذج احتكاري متقدم وهو عادةً أقوى في الاستدلال شديد التعقيد. اختبر على حمل عملك أولًا؛ ففي الأسئلة والأجوبة والتلخيص ومهام الكود الروتينية غالبًا ما تكون النماذج المحلية منافسة. قيد خاص بالاتحاد الأوروبي: سياسة استخدام Meta لا تمنح حقوق الترخيص لنماذجها متعددة الوسائط (Llama 4 بما فيها Scout) للأفراد المقيمين في الاتحاد الأوروبي ولا للشركات التي يقع مقرها الرئيسي فيه؛ ولا يشمل ذلك المستخدمين النهائيين للمنتجات التي تتضمن هذه النماذج.',
           },
           {
             q: 'ماذا لو سجّلت prompts محليًا لأغراض التدقيق؟',
@@ -585,7 +585,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         isTldr: true,
         items: [
           'Nach unserer Einschätzung hat die gehostete DeepSeek API das höchste Risiko: Gehostete APIs, die außerhalb der EU betrieben werden, werfen Transferfragen auf (prüfen Sie die aktuelle Datenschutzrichtlinie und die Auftragsverarbeitungsbedingungen des Anbieters), und für China gibt es keinen EU-Angemessenheitsbeschluss',
-          'Lokal betriebene Modelle wie Qwen3.8-27B (Apache 2.0) und Llama 4 Scout haben das niedrigste Risiko: Ist die Laufzeitumgebung so konfiguriert, dass sie keine externen Aufrufe macht, liegt typischerweise kein Transfer nach Artikel 44 vor und es sind keine SCC erforderlich; die Daten bleiben auf Ihrer Hardware; Llama 4 Scout benötigt bei 4-Bit etwa 55–60 GB, Qwen3.8-27B passt quantisiert auf eine 24-GB-GPU',
+          'Lokal betriebene Modelle wie Qwen3.8-27B (Apache 2.0) und Llama 4 Scout haben das niedrigste Risiko: Ist die Laufzeitumgebung so konfiguriert, dass sie keine externen Aufrufe macht, liegt typischerweise kein Transfer nach Artikel 44 vor und es sind keine SCC erforderlich; die Daten bleiben auf Ihrer Hardware; Llama 4 Scout benötigt bei 4-Bit etwa 55–60 GB, Qwen3.8-27B passt quantisiert auf eine 24-GB-GPU. EU-Hinweis: Llamas multimodale Modelle, darunter alle Llama-4-Modelle, werden nicht an Personen mit Wohnsitz in der EU oder Unternehmen mit Hauptsitz in der EU lizenziert.',
           'Claude API und GPT-6 Luna haben ein mittleres Risiko: US-Anbieter benötigen das EU-US Data Privacy Framework oder SCC plus eine Transfer Impact Assessment; Anthropics eigene API bietet nur globale oder US-Inferenz, während OpenAI für neue Projects EU-Datenresidenz anbietet',
           'Empfohlene Stacks: Startups (Claude- oder OpenAI-API mit DPA), datensensible Organisationen (Qwen3.8-27B auf einer 24-GB-GPU), Unternehmen (lokale Modelle auf mehreren GPUs, Air-Gap)',
           'Die Risikomatrix deckt fünf Vektoren ab: Datenspeicherung, Gerichtsbarkeit der Trainingsdaten, ToS-Datenspeicherung, Transfermechanismus-Anforderung und Gesamtrisiko',
@@ -679,7 +679,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Kann ich Llama 4 Scout als direkten Ersatz für Claude verwenden?',
-            a: 'Für die DSGVO-Konformität: im Prinzip ja. Llama 4 Scout hat offene Gewichte und lässt sich lokal betreiben, sodass der Transfer nach Artikel 44 entfällt. Bei Hardware und Leistungsfähigkeit: nicht als direkter Ersatz. Scout ist ein Mixture-of-Experts-Modell mit 109 Milliarden Parametern, das bei 4-Bit etwa 55–60 GB benötigt, also mindestens eine einzelne 80-GB-GPU, während Qwen3.8-27B quantisiert auf eine 24-GB-Karte passt. Claude ist ein proprietäres Frontier-Modell und bei sehr komplexem Schlussfolgern meist stärker. Testen Sie zuerst mit Ihrem eigenen Workload; für Q&A, Zusammenfassungen und Routine-Code-Aufgaben sind lokale Modelle oft konkurrenzfähig.',
+            a: 'Für die DSGVO-Konformität: im Prinzip ja. Llama 4 Scout hat offene Gewichte und lässt sich lokal betreiben, sodass der Transfer nach Artikel 44 entfällt. Bei Hardware und Leistungsfähigkeit: nicht als direkter Ersatz. Scout ist ein Mixture-of-Experts-Modell mit 109 Milliarden Parametern, das bei 4-Bit etwa 55–60 GB benötigt, also mindestens eine einzelne 80-GB-GPU, während Qwen3.8-27B quantisiert auf eine 24-GB-Karte passt. Claude ist ein proprietäres Frontier-Modell und bei sehr komplexem Schlussfolgern meist stärker. Testen Sie zuerst mit Ihrem eigenen Workload; für Q&A, Zusammenfassungen und Routine-Code-Aufgaben sind lokale Modelle oft konkurrenzfähig. EU-Einschränkung: Metas Nutzungsrichtlinie gewährt die Lizenzrechte für die multimodalen Modelle (Llama 4, einschließlich Scout) nicht an Personen mit Wohnsitz in der EU oder Unternehmen mit Hauptsitz in der EU; Endnutzer von Produkten, die diese Modelle enthalten, sind davon nicht betroffen.',
           },
           {
             q: 'Was passiert, wenn ich meine Prompts lokal für Auditzwecke protokolliere?',
@@ -743,7 +743,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         isTldr: true,
         items: [
           'À notre avis, l\'API hébergée de DeepSeek est la plus risquée : les API hébergées exploitées hors de l\'UE soulèvent des questions de transfert (vérifiez la politique de confidentialité et les conditions de traitement des données en vigueur du fournisseur), et l\'UE n\'a pas de décision d\'adéquation pour la Chine',
-          'Qwen3.8-27B (Apache 2.0) et Llama 4 Scout exécutés en local sont les moins risqués : si l\'environnement d\'exécution est configuré pour n\'effectuer aucun appel externe, en principe pas de transfert au sens de l\'article 44 et pas de CCT requises ; les données restent sur votre matériel ; Llama 4 Scout demande environ 55–60 Go en 4 bits, Qwen3.8-27B tient sur un GPU de 24 Go une fois quantifié',
+          'Qwen3.8-27B (Apache 2.0) et Llama 4 Scout exécutés en local sont les moins risqués : si l\'environnement d\'exécution est configuré pour n\'effectuer aucun appel externe, en principe pas de transfert au sens de l\'article 44 et pas de CCT requises ; les données restent sur votre matériel ; Llama 4 Scout demande environ 55–60 Go en 4 bits, Qwen3.8-27B tient sur un GPU de 24 Go une fois quantifié. À noter pour l\'UE : les modèles multimodaux de Llama, dont tous les modèles Llama 4, ne sont pas concédés aux personnes domiciliées dans l\'UE ni aux entreprises dont le siège est dans l\'UE.',
           'L\'API Claude et GPT-6 Luna présentent un risque moyen : les fournisseurs américains exigent le DPF ou des CCT, plus une évaluation de l\'impact du transfert (TIA) ; l\'API propre d\'Anthropic n\'offre qu\'une inférence globale ou aux États-Unis, tandis qu\'OpenAI propose la résidence des données dans l\'UE pour les nouveaux Projets',
           'Piles recommandées : startups (API Claude ou OpenAI sous DPA), organisations sensibles aux données (Qwen3.8-27B sur un GPU de 24 Go), entreprises (modèles locaux multi-GPU, air-gap)',
           'La matrice de risque couvre cinq vecteurs : résidence des données, juridiction des données d\'entraînement, conservation des données selon les ToS, exigence de mécanisme de transfert et niveau de risque global',
@@ -837,7 +837,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Puis-je utiliser Llama 4 Scout comme remplaçant direct de Claude ?',
-            a: 'Pour la conformité RGPD : oui, en principe. Llama 4 Scout est à poids ouverts et peut s\'exécuter en local, ce qui évite le transfert de l\'article 44. Pour le matériel et les capacités : pas comme remplaçant direct. Scout est un modèle à mélange d\'experts de 109 milliards de paramètres qui demande environ 55–60 Go en 4 bits, donc un seul GPU de 80 Go au minimum, alors que Qwen3.8-27B tient sur une carte de 24 Go une fois quantifié. Claude est un modèle propriétaire de pointe, généralement plus performant sur les raisonnements très complexes. Testez d\'abord sur votre propre charge de travail ; pour les questions-réponses, le résumé et les tâches de code courantes, les modèles locaux sont souvent compétitifs.',
+            a: 'Pour la conformité RGPD : oui, en principe. Llama 4 Scout est à poids ouverts et peut s\'exécuter en local, ce qui évite le transfert de l\'article 44. Pour le matériel et les capacités : pas comme remplaçant direct. Scout est un modèle à mélange d\'experts de 109 milliards de paramètres qui demande environ 55–60 Go en 4 bits, donc un seul GPU de 80 Go au minimum, alors que Qwen3.8-27B tient sur une carte de 24 Go une fois quantifié. Claude est un modèle propriétaire de pointe, généralement plus performant sur les raisonnements très complexes. Testez d\'abord sur votre propre charge de travail ; pour les questions-réponses, le résumé et les tâches de code courantes, les modèles locaux sont souvent compétitifs. Restriction pour l\'UE : la politique d\'utilisation de Meta n\'accorde pas les droits de licence sur ses modèles multimodaux (Llama 4, Scout compris) aux personnes domiciliées dans l\'UE ni aux entreprises dont le siège principal est dans l\'UE ; les utilisateurs finaux de produits intégrant ces modèles ne sont pas concernés.',
           },
           {
             q: 'Que se passe-t-il si j\'enregistre mes prompts localement à des fins d\'audit ?',
@@ -901,7 +901,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         isTldr: true,
         items: [
           '当サイトの評価では、DeepSeekのホスト型APIは最高リスクです。EU外で運用されるホスト型APIは移転に関する論点を生じさせるため、提供者の最新のプライバシーポリシーとデータ処理条件を確認してください。また、EUの中国に対する十分性認定はありません。',
-          'ローカル実行のQwen3.8-27B（Apache 2.0）とLlama 4 Scoutは最低リスクです。実行環境が外部への通信を行わないよう設定されていれば、通常は第44条の移転もSCCも不要で、データは自社ハードウェアにとどまります。Llama 4 Scoutは4ビットで約55〜60 GB必要で、Qwen3.8-27Bは量子化すれば24 GBのGPUに収まります。',
+          'ローカル実行のQwen3.8-27B（Apache 2.0）とLlama 4 Scoutは最低リスクです。実行環境が外部への通信を行わないよう設定されていれば、通常は第44条の移転もSCCも不要で、データは自社ハードウェアにとどまります。Llama 4 Scoutは4ビットで約55〜60 GB必要で、Qwen3.8-27Bは量子化すれば24 GBのGPUに収まります。EUの注意点：Llama 4の全モデルを含むLlamaのマルチモーダルモデルは、EU居住の個人やEUに本拠を置く企業にはライセンスされません。',
           'Claude APIとGPT-6 Lunaは中程度リスクです。米国ベンダーにはEU-米国データプライバシーフレームワークまたはSCCに加え、転送影響評価（TIA）が必要です。Anthropic自身のAPIはグローバルまたは米国での推論のみで、OpenAIは新規ProjectでEUデータレジデンシーを提供しています。',
           '推奨スタック：スタートアップ（DPAを結んだClaudeまたはOpenAI API）、データに敏感な組織（24 GBのGPU 1枚でQwen3.8-27B）、エンタープライズ（マルチGPUのローカルモデル、エアギャップ）',
           'リスク行列は5つのベクトルをカバーしています：データ拠点、トレーニングデータ管轄権、ToSデータ保持、移転手段の要否、総合リスクレベル',
@@ -995,7 +995,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Llama 4 ScoutはClaudeの代わりにそのまま使えますか？',
-            a: 'GDPR準拠の点では、原則として可能です。Llama 4 Scoutはオープンウェイトでローカル実行できるため、第44条の移転を避けられます。ハードウェアと能力の点では、そのまま置き換えられるわけではありません。Scoutは1,090億パラメータのMixture-of-Expertsモデルで、4ビットで約55〜60 GB必要なため、最低でも80 GBのGPU 1枚が要ります。一方、Qwen3.8-27Bは量子化すれば24 GBのカードに収まります。Claudeはプロプライエタリなフロンティアモデルで、非常に複雑な推論では通常より強力です。まず自社のワークロードで試してください。Q&A、要約、日常的なコードタスクでは、ローカルモデルが十分競争力を持つことも多くあります。',
+            a: 'GDPR準拠の点では、原則として可能です。Llama 4 Scoutはオープンウェイトでローカル実行できるため、第44条の移転を避けられます。ハードウェアと能力の点では、そのまま置き換えられるわけではありません。Scoutは1,090億パラメータのMixture-of-Expertsモデルで、4ビットで約55〜60 GB必要なため、最低でも80 GBのGPU 1枚が要ります。一方、Qwen3.8-27Bは量子化すれば24 GBのカードに収まります。Claudeはプロプライエタリなフロンティアモデルで、非常に複雑な推論では通常より強力です。まず自社のワークロードで試してください。Q&A、要約、日常的なコードタスクでは、ローカルモデルが十分競争力を持つことも多くあります。EUでの制限：Metaの利用ポリシーは、マルチモーダルモデル（Scoutを含むLlama 4）のライセンス上の権利を、EUに居住する個人やEUに主たる事業所を置く企業には付与していません。これらのモデルを組み込んだ製品のエンドユーザーは対象外です。',
           },
           {
             q: '監査の目的でプロンプトをローカルで記録した場合はどうなりますか？',
@@ -1059,7 +1059,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         isTldr: true,
         items: [
           '在我们的评估中，DeepSeek托管API风险最高：在欧盟境外运营的托管API会引发转移方面的问题（请核对提供商当前的隐私政策和数据处理条款），而且欧盟没有针对中国的充分性认定',
-          '本地运行的Qwen3.8-27B（Apache 2.0）和Llama 4 Scout风险最低：只要运行环境被配置为不向外发起调用，通常无第44条转移，也无需SCC，数据留在您的硬件上；Llama 4 Scout在4-bit下约需55–60 GB，Qwen3.8-27B量化后可放入24 GB GPU',
+          '本地运行的Qwen3.8-27B（Apache 2.0）和Llama 4 Scout风险最低：只要运行环境被配置为不向外发起调用，通常无第44条转移，也无需SCC，数据留在您的硬件上；Llama 4 Scout在4-bit下约需55–60 GB，Qwen3.8-27B量化后可放入24 GB GPU。欧盟提示：Llama的多模态模型（包括全部Llama 4模型）不向欧盟居民或总部位于欧盟的公司授予许可。',
           'Claude API和GPT-6 Luna属于中等风险：美国供应商需要欧美数据隐私框架（DPF）或SCC，外加转移影响评估（TIA）；Anthropic自家API仅提供全球或美国推理，而OpenAI为新建Project提供欧盟数据驻留',
           '推荐堆栈：初创企业（在DPA下使用Claude或OpenAI API）、数据敏感组织（单张24 GB GPU运行Qwen3.8-27B）、企业（多GPU本地模型，气隙部署）',
           '风险矩阵涵盖五个向量：数据驻留、训练数据管辖权、ToS数据保留、转移机制要求和总体风险级别',
@@ -1153,7 +1153,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '我能把Llama 4 Scout直接用作Claude的替代品吗？',
-            a: '就GDPR合规而言：原则上可以。Llama 4 Scout是开放权重模型，可在本地运行，因此避免了第44条转移。就硬件和能力而言：不能直接替代。Scout是1090亿参数的混合专家模型，4-bit下约需55–60 GB，因此至少需要单张80 GB GPU，而Qwen3.8-27B量化后可放入24 GB显卡。Claude是专有的前沿模型，在非常复杂的推理上通常更强。请先在您自己的工作负载上测试；对于问答、摘要和常规代码任务，本地模型往往具有竞争力。',
+            a: '就GDPR合规而言：原则上可以。Llama 4 Scout是开放权重模型，可在本地运行，因此避免了第44条转移。就硬件和能力而言：不能直接替代。Scout是1090亿参数的混合专家模型，4-bit下约需55–60 GB，因此至少需要单张80 GB GPU，而Qwen3.8-27B量化后可放入24 GB显卡。Claude是专有的前沿模型，在非常复杂的推理上通常更强。请先在您自己的工作负载上测试；对于问答、摘要和常规代码任务，本地模型往往具有竞争力。欧盟限制：Meta的使用政策不向居住在欧盟的个人或主要营业地在欧盟的公司授予其多模态模型（包括Scout在内的Llama 4）的许可权利；使用内置这些模型的产品的最终用户不受影响。',
           },
           {
             q: '如果我在本地记录提示以供审计之用会怎样？',
@@ -1229,7 +1229,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         isTldr: true,
         items: [
           'Na nossa avaliação, a API hospedada da DeepSeek é a de maior risco: APIs hospedadas operadas fora da UE levantam questões de transferência (verifique a política de privacidade e os termos de tratamento de dados vigentes do provedor) e a UE não tem decisão de adequação para a China',
-          'Qwen3.8-27B (Apache 2.0) e Llama 4 Scout executados localmente têm o menor risco: se o ambiente de execução estiver configurado para não fazer chamadas externas, normalmente sem transferência do Artigo 44 e sem SCC exigida; os dados ficam no seu hardware; o Llama 4 Scout precisa de cerca de 55–60 GB em 4 bits, e o Qwen3.8-27B cabe em uma GPU de 24 GB quando quantizado',
+          'Qwen3.8-27B (Apache 2.0) e Llama 4 Scout executados localmente têm o menor risco: se o ambiente de execução estiver configurado para não fazer chamadas externas, normalmente sem transferência do Artigo 44 e sem SCC exigida; os dados ficam no seu hardware; o Llama 4 Scout precisa de cerca de 55–60 GB em 4 bits, e o Qwen3.8-27B cabe em uma GPU de 24 GB quando quantizado. Atenção na UE: os modelos multimodais do Llama, incluindo todos os Llama 4, não são licenciados a pessoas domiciliadas na UE nem a empresas com sede principal na UE.',
           'A API do Claude e o GPT-6 Luna têm risco médio: fornecedores dos EUA exigem o EU-US Data Privacy Framework ou SCCs, além de uma Avaliação de Impacto da Transferência; a API própria da Anthropic oferece apenas inferência global ou nos EUA, enquanto a OpenAI oferece residência de dados na UE para novos Projects',
           'Stacks recomendados: startups (API do Claude ou da OpenAI sob um DPA), organizações com dados sensíveis (Qwen3.8-27B em uma GPU de 24 GB), empresas (modelos locais multi-GPU, em air-gap)',
           'A matriz de risco cobre cinco vetores: residência de dados, jurisdição dos dados de treinamento, retenção de dados nos ToS, exigência de mecanismo de transferência e nível de risco geral',
@@ -1323,7 +1323,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Posso usar o Llama 4 Scout como substituto direto do Claude?',
-            a: 'Para conformidade com o GDPR: sim, em princípio. O Llama 4 Scout tem pesos abertos e pode rodar localmente, então evita a transferência do Artigo 44. Para hardware e capacidade: não como substituto direto. O Scout é um modelo mixture-of-experts de 109 bilhões de parâmetros que precisa de cerca de 55–60 GB em 4 bits, ou seja, no mínimo uma única GPU de 80 GB, enquanto o Qwen3.8-27B cabe em uma placa de 24 GB quantizado. O Claude é um modelo proprietário de fronteira e costuma ser mais forte em raciocínio muito complexo. Teste primeiro na sua própria carga de trabalho; para perguntas e respostas, resumos e tarefas rotineiras de código, os modelos locais costumam ser competitivos.',
+            a: 'Para conformidade com o GDPR: sim, em princípio. O Llama 4 Scout tem pesos abertos e pode rodar localmente, então evita a transferência do Artigo 44. Para hardware e capacidade: não como substituto direto. O Scout é um modelo mixture-of-experts de 109 bilhões de parâmetros que precisa de cerca de 55–60 GB em 4 bits, ou seja, no mínimo uma única GPU de 80 GB, enquanto o Qwen3.8-27B cabe em uma placa de 24 GB quantizado. O Claude é um modelo proprietário de fronteira e costuma ser mais forte em raciocínio muito complexo. Teste primeiro na sua própria carga de trabalho; para perguntas e respostas, resumos e tarefas rotineiras de código, os modelos locais costumam ser competitivos. Restrição na UE: a política de uso da Meta não concede os direitos de licença dos seus modelos multimodais (Llama 4, incluindo o Scout) a pessoas domiciliadas na UE nem a empresas com sede principal na UE; usuários finais de produtos que incluam esses modelos não são afetados.',
           },
           {
             q: 'O que acontece se eu registrar meus prompts localmente para fins de auditoria?',
@@ -1413,7 +1413,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         isTldr: true,
         items: [
           '자체 평가로는 DeepSeek 호스팅 API는 최고 위험: EU 밖에서 운영되는 호스팅 API는 이전 관련 문제를 제기하므로 제공업체의 현재 개인정보 처리방침과 데이터 처리 조건을 확인해야 하며, 중국에 대한 EU 적정성 결정도 없습니다.',
-          'Qwen3.8-27B(Apache 2.0)와 Llama 4 Scout을 로컬로 실행하면 최저 위험: 런타임이 외부 호출을 하지 않도록 구성된 경우 보통 제44조 이전 없음, SCC 불필요, 데이터가 자체 하드웨어에 보관됩니다. Llama 4 Scout은 4비트에서 약 55–60 GB가 필요하고, Qwen3.8-27B는 양자화 시 24 GB GPU에 들어갑니다',
+          'Qwen3.8-27B(Apache 2.0)와 Llama 4 Scout을 로컬로 실행하면 최저 위험: 런타임이 외부 호출을 하지 않도록 구성된 경우 보통 제44조 이전 없음, SCC 불필요, 데이터가 자체 하드웨어에 보관됩니다. Llama 4 Scout은 4비트에서 약 55–60 GB가 필요하고, Qwen3.8-27B는 양자화 시 24 GB GPU에 들어갑니다. EU 참고: 모든 Llama 4 모델을 포함한 Llama의 멀티모달 모델은 EU 거주 개인이나 EU에 본사를 둔 기업에는 라이선스되지 않습니다.',
           'Claude API와 GPT-6 Luna는 중간 위험: 미국 벤더는 EU-US 데이터 프라이버시 프레임워크 또는 SCC와 이전 영향 평가가 필요합니다. Anthropic 자체 API는 글로벌 또는 미국 추론만 제공하는 반면, OpenAI는 새 프로젝트에 EU 데이터 거주지를 제공합니다',
           '권장 스택: 스타트업(DPA 하의 Claude 또는 OpenAI API), 데이터 민감 조직(24 GB GPU 한 장의 Qwen3.8-27B), 기업(멀티 GPU 로컬 모델, 에어갭)',
           '리스크 매트릭스는 데이터 거주지, 학습 데이터 관할권, ToS 데이터 보존, 이전 메커니즘 요건, 전체 위험 수준의 5가지 벡터를 다룹니다',
@@ -1507,7 +1507,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Llama 4 Scout을 Claude의 대체재로 사용할 수 있습니까?',
-            a: 'GDPR 준수 측면에서는 원칙적으로 가능합니다. Llama 4 Scout은 오픈 웨이트이며 로컬로 실행할 수 있어 제44조 이전을 피합니다. 하드웨어와 성능 측면에서는 그대로 대체하기 어렵습니다. Scout은 1090억 파라미터의 전문가 혼합(MoE) 모델로 4비트에서 약 55–60 GB가 필요하므로 최소 80 GB GPU 한 장이 필요한 반면, Qwen3.8-27B는 양자화된 24 GB 카드에 들어갑니다. Claude는 독점 프런티어 모델이며 매우 복잡한 추론에서는 보통 더 강합니다. 먼저 자체 워크로드에서 테스트하십시오. Q&A, 요약, 일반적인 코드 작업에서는 로컬 모델이 경쟁력 있는 경우가 많습니다.',
+            a: 'GDPR 준수 측면에서는 원칙적으로 가능합니다. Llama 4 Scout은 오픈 웨이트이며 로컬로 실행할 수 있어 제44조 이전을 피합니다. 하드웨어와 성능 측면에서는 그대로 대체하기 어렵습니다. Scout은 1090억 파라미터의 전문가 혼합(MoE) 모델로 4비트에서 약 55–60 GB가 필요하므로 최소 80 GB GPU 한 장이 필요한 반면, Qwen3.8-27B는 양자화된 24 GB 카드에 들어갑니다. Claude는 독점 프런티어 모델이며 매우 복잡한 추론에서는 보통 더 강합니다. 먼저 자체 워크로드에서 테스트하십시오. Q&A, 요약, 일반적인 코드 작업에서는 로컬 모델이 경쟁력 있는 경우가 많습니다. EU 제한: Meta의 이용 정책은 멀티모달 모델(Scout를 포함한 Llama 4)의 라이선스 권리를 EU에 거주하는 개인이나 EU에 주된 사업장을 둔 기업에는 부여하지 않습니다. 이 모델이 포함된 제품의 최종 사용자에게는 적용되지 않습니다.',
           },
           {
             q: '감사 목적으로 프롬프트를 로컬에 로깅하면 어떻게 됩니까?',

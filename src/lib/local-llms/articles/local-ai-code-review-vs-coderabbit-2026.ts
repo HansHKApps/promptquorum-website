@@ -157,7 +157,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**A realistic minimum spec:** one GPU with 20+ GB VRAM (an RTX 4090 or better) or an Apple Silicon Mac with 32+ GB unified memory. Below that, drop to Qwen2.5-Coder 7B and accept the lower accuracy — or skip local review for anything security-sensitive.',
         ],
         numberedItems: [
-          'Start a local inference server exposing an OpenAI-compatible API: `ollama serve` (Ollama) or `python -m vllm.entrypoints.openai.api_server --model Qwen/Qwen3-Coder-32B-Instruct` (vLLM).',
+          'Start a local inference server exposing an OpenAI-compatible API: `ollama serve` (Ollama) or `python -m vllm.entrypoints.openai.api_server --model Qwen/Qwen2.5-Coder-32B-Instruct` (vLLM).',
           'Pull the model: `ollama pull qwen2.5-coder:32b` or the equivalent vLLM model path.',
           'Install PR-Agent: `pip install pr-agent`, or use its prebuilt Docker image if you prefer not to manage a Python environment.',
           'Point PR-Agent\'s `.pr_agent.toml` config at your local endpoint\'s base URL and model name instead of a cloud provider key.',
@@ -287,7 +287,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'Is PR-Agent still maintained?', a: 'Yes. Qodo (the company behind PR-Agent, formerly CodiumAI) donated the project to the community in 2026; it is now maintained under the community-owned The-PR-Agent GitHub organisation under the Apache 2.0 licence, and remains self-hostable via CLI, Docker, or GitHub Actions.' },
           { q: 'How much does CodeRabbit cost in 2026?', a: 'For new customers CodeRabbit is usage-based: $1 per review on Essentials and $3 on Advanced, with custom Enterprise pricing. Existing subscriptions can stay on seat-based plans. There is a 14-day trial, and reviews on public repositories are free.' },
           { q: 'Does CodeRabbit offer a self-hosted or on-premises option?', a: 'Yes, on the Enterprise tier. It is custom-priced and requires a sales conversation rather than a self-serve signup, but it is a real option for regulated teams that need on-prem deployment without building a DIY local stack.' },
-          { q: 'Is local AI code review actually free?', a: 'The software is free — Qwen3-Coder is Apache 2.0 licensed and PR-Agent is Apache 2.0 licensed. The real cost is a GPU with 20+ GB of VRAM if you do not already own one for other local-LLM work, plus roughly half a day of setup time and ongoing maintenance as dependencies update.' },
+          { q: 'Is local AI code review actually free?', a: 'The software is free — Qwen2.5-Coder 32B is Apache 2.0 licensed and PR-Agent is Apache 2.0 licensed. The real cost is a GPU with 20+ GB of VRAM if you do not already own one for other local-LLM work, plus roughly half a day of setup time and ongoing maintenance as dependencies update.' },
           { q: 'What is the biggest weakness of the local approach?', a: 'Review quality on complex, multi-file or architectural diffs. Local models in the 20-32 GB VRAM range have a smaller effective context and less reasoning depth than the frontier models cloud tools draw on, so cross-file breakage several files away is the kind of issue most likely to slip through a local setup.' },
           { q: 'Which is cheaper for a 5-person team?', a: 'It depends on review volume. On Essentials at $1 per review, five developers opening 20 pull requests each would pay about $100 a month if each is reviewed once. A local setup is $0/month in software but needs a GPU with 20+ GB VRAM plus setup and maintenance time.' },
           { q: 'Can I use both a local model and CodeRabbit together?', a: 'Yes, and it is a reasonable pattern: use a local model for fast, private, pre-commit feedback before code is even pushed, and CodeRabbit for the authoritative review once a pull request opens. This gets you privacy on the first pass and frontier-model quality on the pass that matters most.' },
@@ -400,7 +400,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'name': 'Is local AI code review actually free?',
           'acceptedAnswer': {
             '@type': 'Answer',
-            'text': 'The software is free — Qwen3-Coder is Apache 2.0 licensed and PR-Agent is Apache 2.0 licensed. The real cost is a GPU with 20+ GB of VRAM if you do not already own one for other local-LLM work, plus roughly half a day of setup time and ongoing maintenance as dependencies update.',
+            'text': 'The software is free — Qwen2.5-Coder 32B is Apache 2.0 licensed and PR-Agent is Apache 2.0 licensed. The real cost is a GPU with 20+ GB of VRAM if you do not already own one for other local-LLM work, plus roughly half a day of setup time and ongoing maintenance as dependencies update.',
           },
         },
         {
@@ -505,7 +505,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         snippetBlocks: [
           {
             type: 'one-sentence',
-            text: 'Ein selbst gehostetes Qwen3-Coder-32B-Modell zusammen mit dem Open-Source-Review-Harness PR-Agent kann KI-Code-Review vollständig auf lokaler Hardware für 0 $/Monat durchführen, braucht aber einen Nachmittag zur Einrichtung und liegt bei komplexen Pull Requests mit großen Diffs hinter CodeRabbits von Frontier-Modellen gestützter Review zurück.',
+            text: 'Ein selbst gehostetes Qwen2.5-Coder-32B-Modell zusammen mit dem Open-Source-Review-Harness PR-Agent kann KI-Code-Review vollständig auf lokaler Hardware für 0 $/Monat durchführen, braucht aber einen Nachmittag zur Einrichtung und liegt bei komplexen Pull Requests mit großen Diffs hinter CodeRabbits von Frontier-Modellen gestützter Review zurück.',
           },
           {
             type: 'plain-terms',
@@ -592,7 +592,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Eine realistische Mindestausstattung:** eine GPU mit 20+ GB VRAM (eine RTX 4090 oder besser) oder ein Apple-Silicon-Mac mit 32+ GB Unified Memory. Darunter wechseln Sie zu Qwen2.5-Coder 7B und akzeptieren die geringere Genauigkeit — oder verzichten Sie bei sicherheitskritischem Code auf lokale Review.',
         ],
         numberedItems: [
-          'Starten Sie einen lokalen Inferenzserver mit OpenAI-kompatibler API: `ollama serve` (Ollama) oder `python -m vllm.entrypoints.openai.api_server --model Qwen/Qwen3-Coder-32B-Instruct` (vLLM).',
+          'Starten Sie einen lokalen Inferenzserver mit OpenAI-kompatibler API: `ollama serve` (Ollama) oder `python -m vllm.entrypoints.openai.api_server --model Qwen/Qwen2.5-Coder-32B-Instruct` (vLLM).',
           'Laden Sie das Modell herunter: `ollama pull qwen2.5-coder:32b` oder den entsprechenden vLLM-Modellpfad.',
           'Installieren Sie PR-Agent: `pip install pr-agent`, oder verwenden Sie das vorgefertigte Docker-Image, wenn Sie keine Python-Umgebung verwalten möchten.',
           'Richten Sie die `.pr_agent.toml`-Konfiguration von PR-Agent auf die Basis-URL und den Modellnamen Ihres lokalen Endpunkts statt auf einen Cloud-Anbieter-Schlüssel aus.',
@@ -604,7 +604,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       limitations: {
         id: 'limitations',
         title: 'Wo der lokale Weg wirklich an Grenzen stößt',
-        content: '**Aktuelle lokale Coding-Modelle liegen bei der Review-Qualität komplexer, großer Diffs hinter Frontier-Cloud-Modellen zurück — das ist die ehrliche Grenze, kein Grund, lokale Review komplett zu verwerfen.** Sagen Sie das offen, statt den DIY-Weg zu überverkaufen: Ein selbst gehostetes Qwen3-Coder-32B-Setup wird Dinge übersehen, die CodeRabbits Cloud-gestützte Review erkennt, besonders bei architektonischen Problemen, die viele Dateien betreffen, oder bei Sicherheitsanalysen mit hohem Denkaufwand.',
+        content: '**Aktuelle lokale Coding-Modelle liegen bei der Review-Qualität komplexer, großer Diffs hinter Frontier-Cloud-Modellen zurück — das ist die ehrliche Grenze, kein Grund, lokale Review komplett zu verwerfen.** Sagen Sie das offen, statt den DIY-Weg zu überverkaufen: Ein selbst gehostetes Qwen2.5-Coder-32B-Setup wird Dinge übersehen, die CodeRabbits Cloud-gestützte Review erkennt, besonders bei architektonischen Problemen, die viele Dateien betreffen, oder bei Sicherheitsanalysen mit hohem Denkaufwand.',
         items: [
           '**Multi-Datei-, architektonische Review ist die Schwachstelle.** Ein 20-GB-lokales-Modell hat einen kleineren effektiven Kontext und weniger Denktiefe als die Frontier-Modelle, aus denen CodeRabbits Pipeline schöpft — ein Bruch zwischen Dateien, der mehrere Schritte entfernt liegt, ist genau das, was ein rein diff-basiertes oder Einzelmodell-lokales Setup am ehesten übersieht.',
           '**Keine kontinuierliche Modellverbesserung.** CodeRabbits Review-Qualität verbessert sich automatisch, wenn sich die zugrunde liegenden Frontier-Modelle verbessern. Ein lokales Modell bleibt auf dem Stand des heruntergeladenen Checkpoints eingefroren, bis Sie manuell ein neueres herunterladen und neu benchmarken.',
@@ -717,18 +717,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'faq',
         title: 'Häufig gestellte Fragen',
         faqs: [
-          { q: 'Kann ein lokales LLM CodeRabbit vollständig ersetzen?', a: 'Nicht als gleichwertiger Ersatz. Ein selbst gehostetes Qwen3-Coder-32B-Modell plus der Open-Source-Harness PR-Agent kann die meisten Bugs finden, die ein menschlicher Reviewer markiert haben möchte, liegt aber bei komplexen Diffs mit mehreren Dateien weiterhin hinter CodeRabbits von Frontier-Modellen gestützter Review zurück — und erfordert das Zusammenstellen von drei separaten Teilen statt der Installation eines Produkts.' },
+          { q: 'Kann ein lokales LLM CodeRabbit vollständig ersetzen?', a: 'Nicht als gleichwertiger Ersatz. Ein selbst gehostetes Qwen2.5-Coder-32B-Modell plus der Open-Source-Harness PR-Agent kann die meisten Bugs finden, die ein menschlicher Reviewer markiert haben möchte, liegt aber bei komplexen Diffs mit mehreren Dateien weiterhin hinter CodeRabbits von Frontier-Modellen gestützter Review zurück — und erfordert das Zusammenstellen von drei separaten Teilen statt der Installation eines Produkts.' },
           { q: 'Was ist die Mindesthardware für lokale KI-Code-Review?', a: 'Qwen2.5-Coder 32B bei Q4_K_M-Quantisierung braucht etwa 20 GB VRAM oder Unified Memory. Auf knapperer Hardware läuft Qwen2.5-Coder 7B in rund 5 GB, fällt aber auf etwa 60 % Bug-Erkennungsgenauigkeit gegenüber 88 % beim 32B-Modell, behandeln Sie es also als ersten Durchgang statt als vollständiges Review-Gate.' },
           { q: 'Wird PR-Agent noch gepflegt?', a: 'Ja. Qodo (das Unternehmen hinter PR-Agent, früher CodiumAI) hat das Projekt 2026 an die Community gespendet; es wird jetzt unter der community-eigenen GitHub-Organisation The-PR-Agent unter der Apache-2.0-Lizenz gepflegt und bleibt über CLI, Docker oder GitHub Actions selbst hostbar.' },
           { q: 'Wie viel kostet CodeRabbit 2026?', a: 'Für Neukunden ist CodeRabbit nutzungsbasiert: 1 $ pro Review bei Essentials und 3 $ bei Advanced, Enterprise mit individuellem Preis. Bestehende Abos können bei Sitzplatz-Tarifen bleiben. Es gibt eine 14-tägige Testphase, und Reviews auf öffentlichen Repositories sind kostenlos.' },
           { q: 'Bietet CodeRabbit eine selbst gehostete oder On-Premises-Option?', a: 'Ja, auf der Enterprise-Stufe. Sie hat individuellen Preis und erfordert ein Vertriebsgespräch statt einer Self-Service-Anmeldung, ist aber eine echte Option für regulierte Teams, die On-Premises-Deployment brauchen, ohne einen lokalen DIY-Stack aufzubauen.' },
-          { q: 'Ist lokale KI-Code-Review wirklich kostenlos?', a: 'Die Software ist kostenlos — Qwen3-Coder ist Apache-2.0-lizenziert und PR-Agent ist Apache-2.0-lizenziert. Die echten Kosten sind eine GPU mit 20+ GB VRAM, falls Sie noch keine für andere lokale-LLM-Arbeit besitzen, plus etwa ein halber Tag Einrichtungszeit und laufende Wartung, wenn sich Abhängigkeiten aktualisieren.' },
+          { q: 'Ist lokale KI-Code-Review wirklich kostenlos?', a: 'Die Software ist kostenlos — Qwen2.5-Coder 32B ist Apache-2.0-lizenziert und PR-Agent ist Apache-2.0-lizenziert. Die echten Kosten sind eine GPU mit 20+ GB VRAM, falls Sie noch keine für andere lokale-LLM-Arbeit besitzen, plus etwa ein halber Tag Einrichtungszeit und laufende Wartung, wenn sich Abhängigkeiten aktualisieren.' },
           { q: 'Was ist die größte Schwäche des lokalen Ansatzes?', a: 'Die Review-Qualität bei komplexen, Multi-Datei- oder architektonischen Diffs. Lokale Modelle im Bereich von 20–32 GB VRAM haben einen kleineren effektiven Kontext und weniger Denktiefe als die Frontier-Modelle, aus denen Cloud-Tools schöpfen, sodass ein Bruch zwischen mehreren Dateien entfernt genau die Art von Problem ist, die bei einem lokalen Setup am ehesten durchrutscht.' },
           { q: 'Was ist günstiger für ein Fünf-Personen-Team?', a: 'Das hängt vom Review-Volumen ab. Bei Essentials mit 1 $ pro Review zahlen fünf Entwickler mit je 20 Pull Requests rund 100 $ im Monat, wenn jeder einmal geprüft wird. Ein lokales Setup kostet 0 $ an Software, braucht aber eine GPU mit 20+ GB VRAM sowie Einrichtungs- und Wartungszeit.' },
           { q: 'Kann ich ein lokales Modell und CodeRabbit zusammen nutzen?', a: 'Ja, und das ist ein sinnvolles Muster: Nutzen Sie ein lokales Modell für schnelles, privates Pre-Commit-Feedback, bevor Code überhaupt gepusht wird, und CodeRabbit für die maßgebliche Review, sobald ein Pull Request geöffnet wird. So erhalten Sie Datenschutz beim ersten Durchgang und Frontier-Modell-Qualität beim wichtigsten Durchgang.' },
           { q: 'Welches lokale Modell sollte ich tatsächlich wählen?', a: 'Qwen2.5-Coder 32B für die meisten Fälle — es ist die aktuelle praktische Basis für ernsthafte lokale Code-Review. Den vollständigen, geordneten Vergleich über Modellgrößen und Review-Arten hinweg finden Sie in unserem eigenen [Leitfaden zu den besten lokalen LLMs für Code-Review](/de/local-llms/best-local-llms-code-review).' },
-          { q: 'Muss ich bei der Verwendung von lokaler Code-Review oder CodeRabbit die DSGVO beachten?', a: 'Bei einem selbst gehosteten Qwen3-Coder-32B-Setup verlässt der Code nie Ihre eigene Infrastruktur, was die Einhaltung der Auftragsverarbeitungspflichten nach DSGVO-Artikel 28 erheblich vereinfacht — der Diff wird nie an einen Dritten übermittelt, solange Sie die BSI-Grundschutz-Kataloge für Zugriffskontrolle und Protokollierung beachten. Bei CodeRabbit werden Diffs an eine US-amerikanische API gesendet, was eine Übermittlung personenbezogener oder unternehmensbezogener Daten im Sinne der Artikel 44–49 DSGVO darstellen kann, sofern Quellcode personenbezogene Daten enthält (etwa in Kommentaren oder Testdaten); Sie brauchen dafür einen Auftragsverarbeitungsvertrag mit CodeRabbit sowie eine geeignete Übermittlungsgrundlage. CodeRabbit Enterprise mit Self-Hosting ist die naheliegende Antwort, wenn Managed Cloud aus DSGVO-Gründen nicht infrage kommt.' },
-          { q: 'Ist lokale KI-Code-Review für den deutschen Mittelstand geeignet?', a: 'Für viele Mittelständler ja, besonders wenn bereits ein lokales LLM für andere Aufgaben läuft: Qwen2.5-Coder 32B + PR-Agent ist kostenlos, Apache 2.0 lizenziert und lässt sich auf vorhandener Hardware betreiben, ohne Quellcode nach außen zu geben — relevant für Firmen mit strengen BSI-Grundschutz-Vorgaben oder Kunden, die deutsche Datenhaltung verlangen. Fehlt die Zeit oder das Know-how für den Selbstbetrieb, ist CodeRabbits selbst gehostete Enterprise-Stufe eine Alternative, die dieselbe Datenkontrolle mit professionellem Support kombiniert — allerdings zu individuellem Preis und mit Vertriebsgespräch statt Self-Service-Anmeldung.' },
+          { q: 'Muss ich bei der Verwendung von lokaler Code-Review oder CodeRabbit die DSGVO beachten?', a: 'Bei einem vollständig lokal betriebenen Setup mit Qwen2.5-Coder-32B wird der Diff nicht an einen Modellanbieter übermittelt. Ob Ihr Einsatz die DSGVO einhält, hängt trotzdem vom gesamten Aufbau ab, etwa von Rechtsgrundlage, Zugriffskontrolle, Protokollierung und den angebundenen Git- und CI-Diensten. Bei der Cloud-Version von CodeRabbit werden Diffs an CodeRabbit gesendet; enthält Ihr Quellcode personenbezogene Daten (etwa in Kommentaren oder Testdaten), prüfen Sie den Auftragsverarbeitungsvertrag, den Verarbeitungsort und gegebenenfalls die Transfergrundlage nach Artikel 44–49 DSGVO. CodeRabbit Enterprise mit Self-Hosting kann eine Alternative sein, wenn die Cloud-Version nicht infrage kommt. Dies ist keine Rechtsberatung.' },
+          { q: 'Ist lokale KI-Code-Review für den deutschen Mittelstand geeignet?', a: 'Für viele Mittelständler ja, besonders wenn bereits ein lokales LLM für andere Aufgaben läuft: Qwen2.5-Coder 32B + PR-Agent ist kostenlos, Apache 2.0 lizenziert und lässt sich auf vorhandener Hardware betreiben, ohne Quellcode nach außen zu geben — relevant für Firmen mit strengen Sicherheitsvorgaben oder Kunden, die deutsche Datenhaltung verlangen. Fehlt die Zeit oder das Know-how für den Selbstbetrieb, ist CodeRabbits selbst gehostete Enterprise-Stufe eine Alternative auf eigener Infrastruktur mit Anbieter-Support — allerdings zu individuellem Preis und mit Vertriebsgespräch statt Self-Service-Anmeldung.' },
         ],
       },
       verdict: {
@@ -767,7 +767,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@type': 'TechArticle',
       headline: 'Lokale KI-Code-Review vs. CodeRabbit: Lohnt sich Selbstbau?',
-      description: 'Ob eine selbst gehostete Qwen3-Coder-32B + PR-Agent-Pipeline CodeRabbit für KI-Code-Review ersetzen kann — ehrliche Kompromisse, verifizierte Preise und eine anwendungsfallbasierte Empfehlung.',
+      description: 'Ob eine selbst gehostete Qwen2.5-Coder-32B + PR-Agent-Pipeline CodeRabbit für KI-Code-Review ersetzen kann — ehrliche Kompromisse, verifizierte Preise und eine anwendungsfallbasierte Empfehlung.',
       datePublished: '2026-09-01',
       dateModified: '2026-12-13',
       url: 'https://www.promptquorum.com/de/local-llms/local-ai-code-review-vs-coderabbit',
@@ -797,7 +797,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'name': 'Kann ein lokales LLM CodeRabbit vollständig ersetzen?',
           'acceptedAnswer': {
             '@type': 'Answer',
-            'text': 'Nicht als gleichwertiger Ersatz. Ein selbst gehostetes Qwen3-Coder-32B-Modell plus der Open-Source-Harness PR-Agent kann die meisten Bugs finden, die ein menschlicher Reviewer markiert haben möchte, liegt aber bei komplexen Diffs mit mehreren Dateien weiterhin hinter CodeRabbits von Frontier-Modellen gestützter Review zurück — und erfordert das Zusammenstellen von drei separaten Teilen statt der Installation eines Produkts.',
+            'text': 'Nicht als gleichwertiger Ersatz. Ein selbst gehostetes Qwen2.5-Coder-32B-Modell plus der Open-Source-Harness PR-Agent kann die meisten Bugs finden, die ein menschlicher Reviewer markiert haben möchte, liegt aber bei komplexen Diffs mit mehreren Dateien weiterhin hinter CodeRabbits von Frontier-Modellen gestützter Review zurück — und erfordert das Zusammenstellen von drei separaten Teilen statt der Installation eines Produkts.',
           },
         },
         {
@@ -837,7 +837,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'name': 'Ist lokale KI-Code-Review wirklich kostenlos?',
           'acceptedAnswer': {
             '@type': 'Answer',
-            'text': 'Die Software ist kostenlos — Qwen3-Coder ist Apache-2.0-lizenziert und PR-Agent ist Apache-2.0-lizenziert. Die echten Kosten sind eine GPU mit 20+ GB VRAM, falls Sie noch keine für andere lokale-LLM-Arbeit besitzen, plus etwa ein halber Tag Einrichtungszeit und laufende Wartung, wenn sich Abhängigkeiten aktualisieren.',
+            'text': 'Die Software ist kostenlos — Qwen2.5-Coder 32B ist Apache-2.0-lizenziert und PR-Agent ist Apache-2.0-lizenziert. Die echten Kosten sind eine GPU mit 20+ GB VRAM, falls Sie noch keine für andere lokale-LLM-Arbeit besitzen, plus etwa ein halber Tag Einrichtungszeit und laufende Wartung, wenn sich Abhängigkeiten aktualisieren.',
           },
         },
         {
@@ -877,7 +877,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'name': 'Muss ich bei der Verwendung von lokaler Code-Review oder CodeRabbit die DSGVO beachten?',
           'acceptedAnswer': {
             '@type': 'Answer',
-            'text': 'Bei einem selbst gehosteten Qwen3-Coder-32B-Setup verlässt der Code nie Ihre eigene Infrastruktur, was die Einhaltung der Auftragsverarbeitungspflichten nach DSGVO-Artikel 28 erheblich vereinfacht — der Diff wird nie an einen Dritten übermittelt, solange Sie die BSI-Grundschutz-Kataloge für Zugriffskontrolle und Protokollierung beachten. Bei CodeRabbit werden Diffs an eine US-amerikanische API gesendet, was eine Übermittlung personenbezogener oder unternehmensbezogener Daten im Sinne der Artikel 44–49 DSGVO darstellen kann, sofern Quellcode personenbezogene Daten enthält (etwa in Kommentaren oder Testdaten); Sie brauchen dafür einen Auftragsverarbeitungsvertrag mit CodeRabbit sowie eine geeignete Übermittlungsgrundlage. CodeRabbit Enterprise mit Self-Hosting ist die naheliegende Antwort, wenn Managed Cloud aus DSGVO-Gründen nicht infrage kommt.',
+            'text': 'Bei einem vollständig lokal betriebenen Setup mit Qwen2.5-Coder-32B wird der Diff nicht an einen Modellanbieter übermittelt. Ob Ihr Einsatz die DSGVO einhält, hängt trotzdem vom gesamten Aufbau ab, etwa von Rechtsgrundlage, Zugriffskontrolle, Protokollierung und den angebundenen Git- und CI-Diensten. Bei der Cloud-Version von CodeRabbit werden Diffs an CodeRabbit gesendet; enthält Ihr Quellcode personenbezogene Daten (etwa in Kommentaren oder Testdaten), prüfen Sie den Auftragsverarbeitungsvertrag, den Verarbeitungsort und gegebenenfalls die Transfergrundlage nach Artikel 44–49 DSGVO. CodeRabbit Enterprise mit Self-Hosting kann eine Alternative sein, wenn die Cloud-Version nicht infrage kommt. Dies ist keine Rechtsberatung.',
           },
         },
         {
@@ -885,7 +885,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'name': 'Ist lokale KI-Code-Review für den deutschen Mittelstand geeignet?',
           'acceptedAnswer': {
             '@type': 'Answer',
-            'text': 'Für viele Mittelständler ja, besonders wenn bereits ein lokales LLM für andere Aufgaben läuft: Qwen2.5-Coder 32B + PR-Agent ist kostenlos, Apache 2.0 lizenziert und lässt sich auf vorhandener Hardware betreiben, ohne Quellcode nach außen zu geben — relevant für Firmen mit strengen BSI-Grundschutz-Vorgaben oder Kunden, die deutsche Datenhaltung verlangen. Fehlt die Zeit oder das Know-how für den Selbstbetrieb, ist CodeRabbits selbst gehostete Enterprise-Stufe eine Alternative, die dieselbe Datenkontrolle mit professionellem Support kombiniert — allerdings zu individuellem Preis und mit Vertriebsgespräch statt Self-Service-Anmeldung.',
+            'text': 'Für viele Mittelständler ja, besonders wenn bereits ein lokales LLM für andere Aufgaben läuft: Qwen2.5-Coder 32B + PR-Agent ist kostenlos, Apache 2.0 lizenziert und lässt sich auf vorhandener Hardware betreiben, ohne Quellcode nach außen zu geben — relevant für Firmen mit strengen Sicherheitsvorgaben oder Kunden, die deutsche Datenhaltung verlangen. Fehlt die Zeit oder das Know-how für den Selbstbetrieb, ist CodeRabbits selbst gehostete Enterprise-Stufe eine Alternative auf eigener Infrastruktur mit Anbieter-Support — allerdings zu individuellem Preis und mit Vertriebsgespräch statt Self-Service-Anmeldung.',
           },
         },
       ],
@@ -1045,7 +1045,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Una especificación mínima realista:** una GPU con 20+ GB de VRAM (una RTX 4090 o mejor) o un Mac con Apple Silicon con 32+ GB de memoria unificada. Por debajo de eso, baja a Qwen2.5-Coder 7B y acepta la menor precisión — o evita la revisión local para cualquier cosa sensible en seguridad.',
         ],
         numberedItems: [
-          'Arranca un servidor de inferencia local que exponga una API compatible con OpenAI: `ollama serve` (Ollama) o `python -m vllm.entrypoints.openai.api_server --model Qwen/Qwen3-Coder-32B-Instruct` (vLLM).',
+          'Arranca un servidor de inferencia local que exponga una API compatible con OpenAI: `ollama serve` (Ollama) o `python -m vllm.entrypoints.openai.api_server --model Qwen/Qwen2.5-Coder-32B-Instruct` (vLLM).',
           'Descarga el modelo: `ollama pull qwen2.5-coder:32b` o la ruta de modelo equivalente en vLLM.',
           'Instala PR-Agent: `pip install pr-agent`, o usa su imagen Docker preconstruida si prefieres no gestionar un entorno Python.',
           'Apunta la configuración `.pr_agent.toml` de PR-Agent a la URL base y el nombre de modelo de tu endpoint local, en lugar de una clave de proveedor en la nube.',
@@ -1175,7 +1175,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: '¿Se sigue manteniendo PR-Agent?', a: 'Sí. Qodo (la empresa detrás de PR-Agent, antes CodiumAI) donó el proyecto a la comunidad en 2026; ahora se mantiene bajo la organización de GitHub The-PR-Agent, propiedad de la comunidad, bajo la licencia Apache 2.0, y sigue siendo autoalojable vía CLI, Docker o GitHub Actions.' },
           { q: '¿Cuánto cuesta CodeRabbit en 2026?', a: 'Para clientes nuevos, CodeRabbit cobra según uso: 1 $ por revisión en Essentials y 3 $ en Advanced, con precio a medida en Enterprise. Las suscripciones existentes pueden seguir en planes por puesto. Hay prueba de 14 días y las revisiones en repositorios públicos son gratis.' },
           { q: '¿Ofrece CodeRabbit una opción autoalojada u on-premises?', a: 'Sí, en el nivel Enterprise. Tiene precio personalizado y requiere una conversación de ventas en lugar de un registro de autoservicio, pero es una opción real para equipos regulados que necesitan despliegue on-premises sin construir un stack DIY local.' },
-          { q: '¿Es realmente gratis la revisión de código con IA local?', a: 'El software es gratis — Qwen3-Coder tiene licencia Apache 2.0 y PR-Agent tiene licencia Apache 2.0. El costo real es una GPU con 20+ GB de VRAM si aún no tienes una para otro trabajo con LLM local, más aproximadamente medio día de configuración y mantenimiento continuo a medida que se actualizan las dependencias.' },
+          { q: '¿Es realmente gratis la revisión de código con IA local?', a: 'El software es gratis — Qwen2.5-Coder 32B tiene licencia Apache 2.0 y PR-Agent tiene licencia Apache 2.0. El costo real es una GPU con 20+ GB de VRAM si aún no tienes una para otro trabajo con LLM local, más aproximadamente medio día de configuración y mantenimiento continuo a medida que se actualizan las dependencias.' },
           { q: '¿Cuál es la mayor debilidad del enfoque local?', a: 'La calidad de revisión en diffs complejos, multi-archivo o arquitectónicos. Los modelos locales en el rango de 20-32 GB de VRAM tienen un contexto efectivo más pequeño y menos profundidad de razonamiento que los modelos de frontera de los que se nutren las herramientas en la nube, así que una rotura entre archivos varios archivos más allá es el tipo de problema con más probabilidades de pasar desapercibido en un montaje local.' },
           { q: '¿Qué opción es más barata para un equipo de 5 personas?', a: 'Depende del volumen de revisiones. En Essentials, a 1 $ por revisión, cinco desarrolladores con 20 pull requests cada uno pagarían unos 100 $ al mes si cada uno se revisa una vez. Una instalación local cuesta 0 $ en software, pero requiere una GPU con 20+ GB de VRAM y tiempo de configuración y mantenimiento.' },
           { q: '¿Puedo usar un modelo local y CodeRabbit juntos?', a: 'Sí, y es un patrón razonable: usa un modelo local para feedback rápido y privado antes del commit, incluso antes de hacer push del código, y CodeRabbit para la revisión autorizada una vez que se abre un pull request. Esto te da privacidad en la primera pasada y calidad de modelo de frontera en la pasada que más importa.' },
@@ -1288,7 +1288,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'name': '¿Es realmente gratis la revisión de código con IA local?',
           'acceptedAnswer': {
             '@type': 'Answer',
-            'text': 'El software es gratis — Qwen3-Coder tiene licencia Apache 2.0 y PR-Agent tiene licencia Apache 2.0. El costo real es una GPU con 20+ GB de VRAM si aún no tienes una para otro trabajo con LLM local, más aproximadamente medio día de configuración y mantenimiento continuo a medida que se actualizan las dependencias.',
+            'text': 'El software es gratis — Qwen2.5-Coder 32B tiene licencia Apache 2.0 y PR-Agent tiene licencia Apache 2.0. El costo real es una GPU con 20+ GB de VRAM si aún no tienes una para otro trabajo con LLM local, más aproximadamente medio día de configuración y mantenimiento continuo a medida que se actualizan las dependencias.',
           },
         },
         {
@@ -1480,7 +1480,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Une configuration minimale réaliste :** un GPU avec 20+ Go de VRAM (une RTX 4090 ou mieux) ou un Mac Apple Silicon avec 32+ Go de mémoire unifiée. En dessous, passez à Qwen2.5-Coder 7B et acceptez la précision plus faible — ou renoncez à la revue locale pour tout ce qui est sensible côté sécurité.',
         ],
         numberedItems: [
-          'Démarrez un serveur d\'inférence local exposant une API compatible OpenAI : `ollama serve` (Ollama) ou `python -m vllm.entrypoints.openai.api_server --model Qwen/Qwen3-Coder-32B-Instruct` (vLLM).',
+          'Démarrez un serveur d\'inférence local exposant une API compatible OpenAI : `ollama serve` (Ollama) ou `python -m vllm.entrypoints.openai.api_server --model Qwen/Qwen2.5-Coder-32B-Instruct` (vLLM).',
           'Téléchargez le modèle : `ollama pull qwen2.5-coder:32b` ou le chemin de modèle vLLM équivalent.',
           'Installez PR-Agent : `pip install pr-agent`, ou utilisez son image Docker préconstruite si vous préférez ne pas gérer d\'environnement Python.',
           'Pointez la configuration `.pr_agent.toml` de PR-Agent vers l\'URL de base et le nom de modèle de votre endpoint local, à la place d\'une clé de fournisseur cloud.',
@@ -1610,7 +1610,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'PR-Agent est-il toujours maintenu ?', a: 'Oui. Qodo (l\'entreprise derrière PR-Agent, anciennement CodiumAI) a donné le projet à la communauté en 2026 ; il est désormais maintenu sous l\'organisation GitHub The-PR-Agent, propriété de la communauté, sous licence Apache 2.0, et reste auto-hébergeable via CLI, Docker ou GitHub Actions.' },
           { q: 'Combien coûte CodeRabbit en 2026 ?', a: 'Pour les nouveaux clients, CodeRabbit est facturé à l’usage : 1 $ par revue en Essentials et 3 $ en Advanced, Enterprise sur devis. Les abonnés existants peuvent rester sur les forfaits par siège. Il y a un essai de 14 jours, et les revues sur dépôts publics sont gratuites.' },
           { q: 'CodeRabbit propose-t-il une option auto-hébergée ou sur site ?', a: 'Oui, sur le palier Enterprise. Il est à prix personnalisé et nécessite une conversation commerciale plutôt qu\'une inscription en libre-service, mais c\'est une option réelle pour les équipes réglementées ayant besoin d\'un déploiement sur site sans construire une pile DIY locale.' },
-          { q: 'La revue de code IA locale est-elle vraiment gratuite ?', a: 'Le logiciel est gratuit — Qwen3-Coder est sous licence Apache 2.0 et PR-Agent est sous licence Apache 2.0. Le coût réel est un GPU avec 20+ Go de VRAM si vous n\'en possédez pas déjà un pour d\'autres travaux LLM locaux, plus environ une demi-journée de configuration et une maintenance continue à mesure que les dépendances se mettent à jour.' },
+          { q: 'La revue de code IA locale est-elle vraiment gratuite ?', a: 'Le logiciel est gratuit — Qwen2.5-Coder 32B est sous licence Apache 2.0 et PR-Agent est sous licence Apache 2.0. Le coût réel est un GPU avec 20+ Go de VRAM si vous n\'en possédez pas déjà un pour d\'autres travaux LLM locaux, plus environ une demi-journée de configuration et une maintenance continue à mesure que les dépendances se mettent à jour.' },
           { q: 'Quelle est la plus grande faiblesse de l\'approche locale ?', a: 'La qualité de revue sur les diffs complexes, multi-fichiers ou architecturaux. Les modèles locaux dans la plage 20-32 Go de VRAM ont un contexte effectif plus réduit et moins de profondeur de raisonnement que les modèles de pointe sur lesquels s\'appuient les outils cloud, donc une rupture entre plusieurs fichiers de distance est le type de problème le plus susceptible de passer inaperçu dans un montage local.' },
           { q: 'Quelle option est la moins chère pour une équipe de 5 personnes ?', a: 'Cela dépend du volume de revues. En Essentials à 1 $ la revue, cinq développeurs ouvrant chacun 20 pull requests paieraient environ 100 $ par mois si chacune est revue une fois. Une installation locale coûte 0 $ en logiciel mais exige un GPU de 20 Go de VRAM ou plus et du temps d’installation et de maintenance.' },
           { q: 'Puis-je utiliser un modèle local et CodeRabbit ensemble ?', a: 'Oui, et c\'est un schéma raisonnable : utilisez un modèle local pour un retour rapide et privé en pre-commit, avant même que le code soit poussé, et CodeRabbit pour la revue faisant autorité une fois qu\'une pull request est ouverte. Vous obtenez ainsi la confidentialité sur la première passe et la qualité de modèle de pointe sur la passe qui compte le plus.' },
@@ -1723,7 +1723,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'name': 'La revue de code IA locale est-elle vraiment gratuite ?',
           'acceptedAnswer': {
             '@type': 'Answer',
-            'text': 'Le logiciel est gratuit — Qwen3-Coder est sous licence Apache 2.0 et PR-Agent est sous licence Apache 2.0. Le coût réel est un GPU avec 20+ Go de VRAM si vous n\'en possédez pas déjà un pour d\'autres travaux LLM locaux, plus environ une demi-journée de configuration et une maintenance continue à mesure que les dépendances se mettent à jour.',
+            'text': 'Le logiciel est gratuit — Qwen2.5-Coder 32B est sous licence Apache 2.0 et PR-Agent est sous licence Apache 2.0. Le coût réel est un GPU avec 20+ Go de VRAM si vous n\'en possédez pas déjà un pour d\'autres travaux LLM locaux, plus environ une demi-journée de configuration et une maintenance continue à mesure que les dépendances se mettent à jour.',
           },
         },
         {
@@ -1915,7 +1915,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**現実的な最小スペック：** VRAM 20GB以上のGPU（RTX 4090以上）、またはユニファイドメモリ32GB以上のApple Siliconマシン。それ未満ならQwen2.5-Coder 7Bに落とし、精度の低下を受け入れるか、セキュリティ上重要なものについてはローカルレビューを見送ってください。',
         ],
         numberedItems: [
-          'OpenAI互換APIを公開するローカル推論サーバーを起動：`ollama serve`（Ollama）または`python -m vllm.entrypoints.openai.api_server --model Qwen/Qwen3-Coder-32B-Instruct`（vLLM）。',
+          'OpenAI互換APIを公開するローカル推論サーバーを起動：`ollama serve`（Ollama）または`python -m vllm.entrypoints.openai.api_server --model Qwen/Qwen2.5-Coder-32B-Instruct`（vLLM）。',
           'モデルを取得：`ollama pull qwen2.5-coder:32b`、または同等のvLLMモデルパス。',
           'PR-Agentをインストール：`pip install pr-agent`。Python環境を管理したくなければビルド済みDockerイメージも利用できます。',
           'PR-Agentの`.pr_agent.toml`設定を、クラウドプロバイダーのキーではなく、ローカルエンドポイントのベースURLとモデル名に向けます。',
@@ -2045,7 +2045,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'PR-Agentはまだ保守されていますか？', a: 'はい。PR-Agentを手がける企業Qodo（旧CodiumAI）が、2026年にこのプロジェクトをコミュニティへ寄贈しました。現在はコミュニティ所有のThe-PR-Agent GitHub組織のもとで、Apache 2.0ライセンスで保守されており、CLI、Docker、GitHub Actionsによる自社運用を引き続きサポートしています。' },
           { q: '2026年のCodeRabbitの料金はいくらですか？', a: '新規顧客の場合、CodeRabbitは従量課金で、Essentialsは1レビュー1ドル、Advancedは3ドル、Enterpriseは個別見積もりです。既存契約者は席単位プランを継続できます。14日間のトライアルがあり、公開リポジトリのレビューは無料です。' },
           { q: 'CodeRabbitに自社運用・オンプレミスのオプションはありますか？', a: 'はい、Enterpriseプランにあります。個別見積もりでセルフサービスの登録ではなく営業対応が必要ですが、DIYのローカルスタックを構築せずにオンプレミス展開が必要な規制業界チームにとって実在する選択肢です。' },
-          { q: 'ローカルAIコードレビューは本当に無料ですか？', a: 'ソフトウェア自体は無料です——Qwen3-CoderはApache 2.0ライセンス、PR-AgentもApache 2.0ライセンスです。実際のコストは、他のローカルLLM用途ですでに持っていない場合のVRAM 20GB以上のGPUと、およそ半日の構築時間、そして依存関係の更新に伴う継続的なメンテナンスです。' },
+          { q: 'ローカルAIコードレビューは本当に無料ですか？', a: 'ソフトウェア自体は無料です——Qwen2.5-Coder 32BはApache 2.0ライセンス、PR-AgentもApache 2.0ライセンスです。実際のコストは、他のローカルLLM用途ですでに持っていない場合のVRAM 20GB以上のGPUと、およそ半日の構築時間、そして依存関係の更新に伴う継続的なメンテナンスです。' },
           { q: 'ローカルアプローチの最大の弱点は何ですか？', a: '複雑でマルチファイル、あるいはアーキテクチャに関わる差分でのレビュー品質です。VRAM 20〜32GB帯のローカルモデルは、クラウドツールが依拠するフロンティアモデルより実効コンテキストが小さく推論も浅いため、数ファイル離れた場所での破壊が、ローカル構成で最も見逃されやすい問題です。' },
           { q: '5人チームにとってどちらが安いですか？', a: 'レビュー件数によります。Essentialsは1レビュー1ドルなので、5人の開発者がそれぞれ20件のプルリクエストを出し、各1回レビューすると月約100ドルです。ローカル構成はソフトウェア代が0ドルですが、VRAM 20GB以上のGPUと導入・保守の時間が必要です。' },
           { q: 'ローカルモデルとCodeRabbitを併用できますか？', a: 'はい、それは合理的なパターンです。プッシュ前の高速でプライベートなpre-commitフィードバックにはローカルモデルを、プルリクエストが開かれた後の最終的なレビューにはCodeRabbitを使ってください。最初のパスでプライバシーを確保しつつ、最も重要なパスでフロンティアモデルの品質を得られます。' },
@@ -2158,7 +2158,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'name': 'ローカルAIコードレビューは本当に無料ですか？',
           'acceptedAnswer': {
             '@type': 'Answer',
-            'text': 'ソフトウェア自体は無料です——Qwen3-CoderはApache 2.0ライセンス、PR-AgentもApache 2.0ライセンスです。実際のコストは、他のローカルLLM用途ですでに持っていない場合のVRAM 20GB以上のGPUと、およそ半日の構築時間、そして依存関係の更新に伴う継続的なメンテナンスです。',
+            'text': 'ソフトウェア自体は無料です——Qwen2.5-Coder 32BはApache 2.0ライセンス、PR-AgentもApache 2.0ライセンスです。実際のコストは、他のローカルLLM用途ですでに持っていない場合のVRAM 20GB以上のGPUと、およそ半日の構築時間、そして依存関係の更新に伴う継続的なメンテナンスです。',
           },
         },
         {
@@ -2350,7 +2350,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**现实的最低配置：** 一块 20 GB 以上 VRAM 的 GPU（RTX 4090 或更高），或一台 32 GB 以上统一内存的 Apple Silicon Mac。低于这个配置，就退而使用 Qwen2.5-Coder 7B 并接受更低的准确率——或者对任何安全敏感的内容跳过本地审查。',
         ],
         numberedItems: [
-          '启动一个暴露 OpenAI 兼容 API 的本地推理服务器：`ollama serve`（Ollama），或 `python -m vllm.entrypoints.openai.api_server --model Qwen/Qwen3-Coder-32B-Instruct`（vLLM）。',
+          '启动一个暴露 OpenAI 兼容 API 的本地推理服务器：`ollama serve`（Ollama），或 `python -m vllm.entrypoints.openai.api_server --model Qwen/Qwen2.5-Coder-32B-Instruct`（vLLM）。',
           '拉取模型：`ollama pull qwen2.5-coder:32b`，或对应的 vLLM 模型路径。',
           '安装 PR-Agent：`pip install pr-agent`；如果不想管理 Python 环境，也可以使用其预构建的 Docker 镜像。',
           '把 PR-Agent 的 `.pr_agent.toml` 配置指向你本地端点的基础 URL 和模型名称，而不是云服务商的密钥。',
@@ -2480,7 +2480,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'PR-Agent 还在维护吗？', a: '在维护。Qodo（PR-Agent 背后的公司，前身为 CodiumAI）于 2026 年把该项目捐赠给了社区；现在它以 Apache 2.0 许可证在社区拥有的 The-PR-Agent GitHub 组织下维护，并且依然可以通过 CLI、Docker 或 GitHub Actions 自托管。' },
           { q: '2026 年 CodeRabbit 的价格是多少？', a: '对新客户，CodeRabbit 按用量收费：Essentials 每次审查 1 美元，Advanced 3 美元，Enterprise 定制报价。现有订阅可继续使用按席位套餐。提供 14 天试用，公开仓库审查免费。' },
           { q: 'CodeRabbit 提供自托管或本地部署选项吗？', a: '有，在 Enterprise 层级提供。它是定制报价，需要与销售沟通，而不是自助注册，但对于需要本地部署、又不想自己搭建 DIY 本地技术栈的受监管团队来说，这是一个真实可行的选项。' },
-          { q: '本地 AI 代码审查真的免费吗？', a: '软件本身是免费的——Qwen3-Coder 和 PR-Agent 都是 Apache 2.0 许可证。真正的成本是一块 20 GB 以上 VRAM 的 GPU（如果你还没有为其他本地 LLM 用途购置一块的话），再加上大约半天的搭建时间，以及依赖更新时持续的维护工作。' },
+          { q: '本地 AI 代码审查真的免费吗？', a: '软件本身是免费的——Qwen2.5-Coder 32B 和 PR-Agent 都是 Apache 2.0 许可证。真正的成本是一块 20 GB 以上 VRAM 的 GPU（如果你还没有为其他本地 LLM 用途购置一块的话），再加上大约半天的搭建时间，以及依赖更新时持续的维护工作。' },
           { q: '本地方案最大的弱点是什么？', a: '在复杂、多文件或架构性差异上的审查质量。20 到 32 GB VRAM 范围内的本地模型，有效上下文比云端工具所依赖的前沿模型更小，推理深度也更浅，所以几个文件之外的跨文件破坏，正是最容易从本地方案中漏掉的问题类型。' },
           { q: '对一个 5 人团队来说，哪个更便宜？', a: '取决于审查量。Essentials 每次 1 美元，若五名开发者每人提交 20 个拉取请求、每个审查一次，每月约 100 美元。本地方案软件费为 0，但需要 20 GB 以上显存的 GPU 以及配置和维护时间。' },
           { q: '本地模型和 CodeRabbit 可以一起用吗？', a: '可以，而且这是一种合理的模式：在代码推送之前，用本地模型提供快速、私密的 pre-commit 反馈；一旦拉取请求打开，再用 CodeRabbit 做权威的审查。这样你在第一轮获得了隐私保护，在最重要的那一轮获得了前沿模型的质量。' },
@@ -2593,7 +2593,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'name': '本地 AI 代码审查真的免费吗？',
           'acceptedAnswer': {
             '@type': 'Answer',
-            'text': '软件本身是免费的——Qwen3-Coder 和 PR-Agent 都是 Apache 2.0 许可证。真正的成本是一块 20 GB 以上 VRAM 的 GPU（如果你还没有为其他本地 LLM 用途购置一块的话），再加上大约半天的搭建时间，以及依赖更新时持续的维护工作。',
+            'text': '软件本身是免费的——Qwen2.5-Coder 32B 和 PR-Agent 都是 Apache 2.0 许可证。真正的成本是一块 20 GB 以上 VRAM 的 GPU（如果你还没有为其他本地 LLM 用途购置一块的话），再加上大约半天的搭建时间，以及依赖更新时持续的维护工作。',
           },
         },
         {
@@ -2785,7 +2785,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Uma especificação mínima realista:** uma GPU com 20+ GB de VRAM (uma RTX 4090 ou melhor) ou um Mac com Apple Silicon com 32+ GB de memória unificada. Abaixo disso, desça para o Qwen2.5-Coder 7B e aceite a precisão menor — ou evite revisão local para qualquer coisa sensível em segurança.',
         ],
         numberedItems: [
-          'Suba um servidor de inferência local que exponha uma API compatível com OpenAI: `ollama serve` (Ollama) ou `python -m vllm.entrypoints.openai.api_server --model Qwen/Qwen3-Coder-32B-Instruct` (vLLM).',
+          'Suba um servidor de inferência local que exponha uma API compatível com OpenAI: `ollama serve` (Ollama) ou `python -m vllm.entrypoints.openai.api_server --model Qwen/Qwen2.5-Coder-32B-Instruct` (vLLM).',
           'Baixe o modelo: `ollama pull qwen2.5-coder:32b` ou o caminho de modelo equivalente no vLLM.',
           'Instale o PR-Agent: `pip install pr-agent`, ou use a imagem Docker pré-pronta se preferir não gerenciar um ambiente Python.',
           'Aponte a configuração `.pr_agent.toml` do PR-Agent para a URL base e o nome do modelo do seu endpoint local, em vez de uma chave de provedor na nuvem.',
@@ -2915,7 +2915,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'O PR-Agent ainda é mantido?', a: 'Sim. A Qodo (a empresa por trás do PR-Agent, antes CodiumAI) doou o projeto à comunidade em 2026; agora é mantido sob a organização The-PR-Agent no GitHub, de propriedade da comunidade, sob a licença Apache 2.0, e continua self-hostable via CLI, Docker ou GitHub Actions.' },
           { q: 'Quanto custa o CodeRabbit em 2026?', a: 'Para novos clientes, a CodeRabbit cobra por uso: US$ 1 por revisão no Essentials e US$ 3 no Advanced, com Enterprise sob consulta. Assinaturas existentes podem continuar nos planos por assento. Há teste de 14 dias, e revisões em repositórios públicos são grátis.' },
           { q: 'O CodeRabbit oferece uma opção self-hosted ou on-premises?', a: 'Sim, no nível Enterprise. Tem preço personalizado e exige uma conversa de vendas em vez de um cadastro de autoatendimento, mas é uma opção real para equipes regulamentadas que precisam de implantação on-premises sem construir um stack DIY local.' },
-          { q: 'A revisão de código com IA local é realmente gratuita?', a: 'O software é gratuito — o Qwen3-Coder tem licença Apache 2.0 e o PR-Agent tem licença Apache 2.0. O custo real é uma GPU com 20+ GB de VRAM se você ainda não tem uma para outro trabalho com LLM local, mais cerca de meio dia de configuração e manutenção contínua conforme as dependências são atualizadas.' },
+          { q: 'A revisão de código com IA local é realmente gratuita?', a: 'O software é gratuito — o Qwen2.5-Coder 32B tem licença Apache 2.0 e o PR-Agent tem licença Apache 2.0. O custo real é uma GPU com 20+ GB de VRAM se você ainda não tem uma para outro trabalho com LLM local, mais cerca de meio dia de configuração e manutenção contínua conforme as dependências são atualizadas.' },
           { q: 'Qual é a maior fraqueza da abordagem local?', a: 'A qualidade de revisão em diffs complexos, multi-arquivo ou arquiteturais. Modelos locais na faixa de 20-32GB de VRAM têm um contexto efetivo menor e menos profundidade de raciocínio do que os modelos de fronteira que alimentam as ferramentas em nuvem, então uma quebra entre vários arquivos de distância é o tipo de problema com mais chance de passar despercebido em um setup local.' },
           { q: 'Qual opção é mais barata para uma equipe de 5 pessoas?', a: 'Depende do volume de revisões. No Essentials, a US$ 1 por revisão, cinco desenvolvedores com 20 pull requests cada pagariam cerca de US$ 100 por mês se cada um for revisado uma vez. Um setup local custa US$ 0 em software, mas exige GPU com 20+ GB de VRAM e tempo de configuração e manutenção.' },
           { q: 'Posso usar um modelo local e o CodeRabbit juntos?', a: 'Sim, e é um padrão razoável: use um modelo local para feedback rápido e privado antes do commit, mesmo antes de dar push no código, e o CodeRabbit para a revisão autorizada quando um pull request é aberto. Isso dá privacidade na primeira passada e qualidade de modelo de fronteira na passada que mais importa.' },
@@ -3028,7 +3028,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'name': 'A revisão de código com IA local é realmente gratuita?',
           'acceptedAnswer': {
             '@type': 'Answer',
-            'text': 'O software é gratuito — o Qwen3-Coder tem licença Apache 2.0 e o PR-Agent tem licença Apache 2.0. O custo real é uma GPU com 20+ GB de VRAM se você ainda não tem uma para outro trabalho com LLM local, mais cerca de meio dia de configuração e manutenção contínua conforme as dependências são atualizadas.',
+            'text': 'O software é gratuito — o Qwen2.5-Coder 32B tem licença Apache 2.0 e o PR-Agent tem licença Apache 2.0. O custo real é uma GPU com 20+ GB de VRAM se você ainda não tem uma para outro trabalho com LLM local, mais cerca de meio dia de configuração e manutenção contínua conforme as dependências são atualizadas.',
           },
         },
         {
@@ -3220,7 +3220,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**مواصفة دنيا واقعية:** بطاقة رسومات بذاكرة 20+ جيجابايت VRAM (RTX 4090 أو أفضل) أو جهاز Mac بمعالج Apple Silicon وذاكرة موحدة 32+ جيجابايت. دون ذلك، انتقل إلى Qwen2.5-Coder 7B وتقبّل الدقة الأقل — أو تجنّب المراجعة المحلية لأي شيء حساس أمنيًا.',
         ],
         numberedItems: [
-          'شغّل خادم استدلال محلي يعرض واجهة برمجة تطبيقات متوافقة مع OpenAI: `ollama serve` (Ollama) أو `python -m vllm.entrypoints.openai.api_server --model Qwen/Qwen3-Coder-32B-Instruct` (vLLM).',
+          'شغّل خادم استدلال محلي يعرض واجهة برمجة تطبيقات متوافقة مع OpenAI: `ollama serve` (Ollama) أو `python -m vllm.entrypoints.openai.api_server --model Qwen/Qwen2.5-Coder-32B-Instruct` (vLLM).',
           'حمّل النموذج: `ollama pull qwen2.5-coder:32b` أو مسار النموذج المكافئ في vLLM.',
           'ثبّت PR-Agent: `pip install pr-agent`، أو استخدم صورة Docker الجاهزة مسبقًا إذا كنت تفضل عدم إدارة بيئة Python.',
           'وجّه إعداد `.pr_agent.toml` الخاص بـPR-Agent إلى عنوان URL الأساسي واسم النموذج لنقطة النهاية المحلية لديك، بدلًا من مفتاح مزوّد سحابي.',
@@ -3350,7 +3350,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'هل لا يزال PR-Agent يُصان؟', a: 'نعم. تبرعت شركة Qodo (الشركة وراء PR-Agent، سابقًا CodiumAI) بالمشروع للمجتمع في 2026؛ يُصان الآن تحت منظمة The-PR-Agent على GitHub المملوكة للمجتمع، بموجب رخصة Apache 2.0، ولا يزال قابلًا للاستضافة الذاتية عبر CLI أو Docker أو GitHub Actions.' },
           { q: 'كم يكلف CodeRabbit في 2026؟', a: 'للعملاء الجدد تعمل CodeRabbit حسب الاستخدام: دولار لكل مراجعة في Essentials و3 دولارات في Advanced، وEnterprise بسعر مخصص. يمكن للاشتراكات القائمة البقاء على خطط المقاعد. توجد تجربة 14 يومًا، ومراجعات المستودعات العامة مجانية.' },
           { q: 'هل يقدّم CodeRabbit خيار استضافة ذاتية أو داخل المنشأة؟', a: 'نعم، في مستوى Enterprise. يحمل سعرًا مخصصًا ويتطلب محادثة مبيعات بدلًا من تسجيل ذاتي الخدمة، لكنه خيار حقيقي للفرق المنظّمة التي تحتاج نشرًا داخل المنشأة دون بناء حزمة DIY محلية.' },
-          { q: 'هل مراجعة الكود بالذكاء الاصطناعي المحلي مجانية حقًا؟', a: 'البرنامج مجاني — Qwen3-Coder برخصة Apache 2.0 وPR-Agent برخصة Apache 2.0. التكلفة الحقيقية هي بطاقة رسومات بذاكرة 20+ جيجابايت VRAM إذا لم تكن تملك واحدة بالفعل لعمل آخر بـLLM محلي، بالإضافة إلى نحو نصف يوم من الإعداد وصيانة مستمرة مع تحديث التبعيات.' },
+          { q: 'هل مراجعة الكود بالذكاء الاصطناعي المحلي مجانية حقًا؟', a: 'البرنامج مجاني — Qwen2.5-Coder 32B برخصة Apache 2.0 وPR-Agent برخصة Apache 2.0. التكلفة الحقيقية هي بطاقة رسومات بذاكرة 20+ جيجابايت VRAM إذا لم تكن تملك واحدة بالفعل لعمل آخر بـLLM محلي، بالإضافة إلى نحو نصف يوم من الإعداد وصيانة مستمرة مع تحديث التبعيات.' },
           { q: 'ما هي أكبر نقطة ضعف في النهج المحلي؟', a: 'جودة المراجعة في الفروقات المعقدة أو متعددة الملفات أو المعمارية. تمتلك النماذج المحلية في نطاق 20-32 جيجابايت من VRAM سياقًا فعليًا أصغر وعمق استدلال أقل من النماذج المتطورة التي تعتمد عليها الأدوات السحابية، لذا فإن كسرًا بين عدة ملفات بعيدة هو النوع الأكثر عرضة لعدم الانتباه إليه في إعداد محلي.' },
           { q: 'أي خيار أرخص لفريق من 5 أشخاص؟', a: 'يعتمد ذلك على عدد المراجعات. في Essentials بدولار لكل مراجعة، يدفع خمسة مطورين يفتح كل منهم 20 طلب دمج نحو 100 دولار شهريًا إذا رُوجع كل منها مرة. الإعداد المحلي مجاني برمجيًا لكنه يحتاج GPU بذاكرة 20 جيجابايت أو أكثر ووقتًا للإعداد والصيانة.' },
           { q: 'هل يمكنني استخدام نموذج محلي وCodeRabbit معًا؟', a: 'نعم، وهذا نمط معقول: استخدم نموذجًا محليًا لتعليقات سريعة وخاصة قبل الالتزام (commit)، حتى قبل دفع الكود، وCodeRabbit للمراجعة الرسمية عند فتح طلب سحب. هذا يمنحك خصوصية في التمريرة الأولى وجودة نموذج متطور في التمريرة الأكثر أهمية.' },
@@ -3463,7 +3463,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'name': 'هل مراجعة الكود بالذكاء الاصطناعي المحلي مجانية حقًا؟',
           'acceptedAnswer': {
             '@type': 'Answer',
-            'text': 'البرنامج مجاني — Qwen3-Coder برخصة Apache 2.0 وPR-Agent برخصة Apache 2.0. التكلفة الحقيقية هي بطاقة رسومات بذاكرة 20+ جيجابايت VRAM إذا لم تكن تملك واحدة بالفعل لعمل آخر بـLLM محلي، بالإضافة إلى نحو نصف يوم من الإعداد وصيانة مستمرة مع تحديث التبعيات.',
+            'text': 'البرنامج مجاني — Qwen2.5-Coder 32B برخصة Apache 2.0 وPR-Agent برخصة Apache 2.0. التكلفة الحقيقية هي بطاقة رسومات بذاكرة 20+ جيجابايت VRAM إذا لم تكن تملك واحدة بالفعل لعمل آخر بـLLM محلي، بالإضافة إلى نحو نصف يوم من الإعداد وصيانة مستمرة مع تحديث التبعيات.',
           },
         },
         {
@@ -3655,7 +3655,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**현실적인 최소 사양:** 20GB 이상의 VRAM을 갖춘 GPU(RTX 4090 이상) 또는 32GB 이상의 통합 메모리를 갖춘 Apple Silicon Mac. 이보다 낮다면 Qwen2.5-Coder 7B로 내려가서 낮은 정확도를 감수하거나, 보안에 민감한 작업에는 로컬 리뷰를 피하십시오.',
         ],
         numberedItems: [
-          'OpenAI 호환 API를 노출하는 로컬 추론 서버를 시작하십시오: `ollama serve`(Ollama) 또는 `python -m vllm.entrypoints.openai.api_server --model Qwen/Qwen3-Coder-32B-Instruct`(vLLM).',
+          'OpenAI 호환 API를 노출하는 로컬 추론 서버를 시작하십시오: `ollama serve`(Ollama) 또는 `python -m vllm.entrypoints.openai.api_server --model Qwen/Qwen2.5-Coder-32B-Instruct`(vLLM).',
           '모델을 다운로드하십시오: `ollama pull qwen2.5-coder:32b` 또는 vLLM의 동등한 모델 경로.',
           'PR-Agent를 설치하십시오: `pip install pr-agent`, 또는 Python 환경을 관리하고 싶지 않다면 미리 빌드된 Docker 이미지를 사용하십시오.',
           'PR-Agent의 `.pr_agent.toml` 설정을 클라우드 공급업체 키 대신 로컬 엔드포인트의 base URL과 모델 이름으로 지정하십시오.',
@@ -3785,7 +3785,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'PR-Agent는 아직 유지보수되고 있습니까?', a: '네. PR-Agent를 만든 회사(이전 CodiumAI)인 Qodo가 2026년 이 프로젝트를 커뮤니티에 기부했습니다. 현재는 Apache 2.0 라이선스 아래 커뮤니티 소유의 The-PR-Agent GitHub 조직에서 관리되며, CLI, Docker, GitHub Actions를 통해 여전히 셀프 호스팅할 수 있습니다.' },
           { q: '2026년 CodeRabbit의 가격은 얼마입니까?', a: '신규 고객에게 CodeRabbit는 사용량 기반입니다. Essentials 리뷰당 $1, Advanced $3이며 Enterprise는 맞춤 견적입니다. 기존 구독은 좌석 요금제를 유지할 수 있습니다. 14일 체험이 있고 퍼블릭 저장소 리뷰는 무료입니다.' },
           { q: 'CodeRabbit은 셀프 호스팅이나 온프레미스 옵션을 제공합니까?', a: '네, Enterprise 등급에서 제공합니다. 맞춤 가격이며 자율 가입 대신 영업 상담이 필요하지만, 로컬 DIY 스택을 구축하지 않고도 온프레미스 배포가 필요한 규제 산업 팀에게 실질적인 선택지입니다.' },
-          { q: '로컬 AI 코드 리뷰는 정말로 무료입니까?', a: '소프트웨어는 무료입니다 — Qwen3-Coder는 Apache 2.0 라이선스이고 PR-Agent도 Apache 2.0 라이선스입니다. 다른 로컬 LLM 작업용으로 이미 갖고 있지 않다면 20GB 이상 VRAM GPU가 실제 비용이며, 여기에 의존성이 업데이트되면서 발생하는 약 반나절의 설정과 지속적인 유지보수가 더해집니다.' },
+          { q: '로컬 AI 코드 리뷰는 정말로 무료입니까?', a: '소프트웨어는 무료입니다 — Qwen2.5-Coder 32B는 Apache 2.0 라이선스이고 PR-Agent도 Apache 2.0 라이선스입니다. 다른 로컬 LLM 작업용으로 이미 갖고 있지 않다면 20GB 이상 VRAM GPU가 실제 비용이며, 여기에 의존성이 업데이트되면서 발생하는 약 반나절의 설정과 지속적인 유지보수가 더해집니다.' },
           { q: '로컬 방식의 가장 큰 약점은 무엇입니까?', a: '복잡하거나, 다중 파일이거나, 아키텍처적인 diff에서의 리뷰 품질입니다. 20-32GB VRAM 범위의 로컬 모델은 클라우드 도구를 뒷받침하는 프론티어 모델보다 실질적인 컨텍스트가 작고 추론 깊이가 얕으므로, 여러 파일 떨어진 곳의 문제는 로컬 구성에서 눈에 띄지 않고 지나갈 가능성이 가장 큰 유형입니다.' },
           { q: '5인 팀에게는 어떤 옵션이 더 저렴합니까?', a: '리뷰 양에 따라 다릅니다. Essentials는 리뷰당 $1이므로 개발자 5명이 각자 풀 리퀘스트 20개를 올리고 한 번씩 리뷰하면 월 약 $100입니다. 로컬 구성은 소프트웨어 비용이 $0이지만 VRAM 20GB 이상 GPU와 설정·유지보수 시간이 필요합니다.' },
           { q: '로컬 모델과 CodeRabbit을 함께 사용할 수 있습니까?', a: '네, 그리고 이는 합리적인 패턴입니다: 커밋 전, 심지어 코드를 푸시하기도 전에 빠르고 프라이빗한 피드백을 위해 로컬 모델을 사용하고, 풀 리퀘스트가 열리면 공식 리뷰를 위해 CodeRabbit을 사용하십시오. 이렇게 하면 1차 검토에서는 프라이버시를, 가장 중요한 단계에서는 프론티어 모델 수준의 품질을 얻을 수 있습니다.' },
@@ -3898,7 +3898,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'name': '로컬 AI 코드 리뷰는 정말로 무료입니까?',
           'acceptedAnswer': {
             '@type': 'Answer',
-            'text': '소프트웨어는 무료입니다 — Qwen3-Coder는 Apache 2.0 라이선스이고 PR-Agent도 Apache 2.0 라이선스입니다. 다른 로컬 LLM 작업용으로 이미 갖고 있지 않다면 20GB 이상 VRAM GPU가 실제 비용이며, 여기에 의존성이 업데이트되면서 발생하는 약 반나절의 설정과 지속적인 유지보수가 더해집니다.',
+            'text': '소프트웨어는 무료입니다 — Qwen2.5-Coder 32B는 Apache 2.0 라이선스이고 PR-Agent도 Apache 2.0 라이선스입니다. 다른 로컬 LLM 작업용으로 이미 갖고 있지 않다면 20GB 이상 VRAM GPU가 실제 비용이며, 여기에 의존성이 업데이트되면서 발생하는 약 반나절의 설정과 지속적인 유지보수가 더해집니다.',
           },
         },
         {
