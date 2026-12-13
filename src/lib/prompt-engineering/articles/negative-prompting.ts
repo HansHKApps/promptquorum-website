@@ -15,7 +15,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       title: 'Negative Prompting: Tell the AI What NOT to Do',
       intro: 'Negative prompting is a technique where you tell the model what it must avoid—content, style, structure, or behaviors—so outputs stay inside clear boundaries. It acts as a "guardrail layer" on top of your normal instructions.',
       seoTitle: 'Negative Prompting 2026: Guard Against Bad AI Outputs',
-      metaDescription: 'Negative prompting tells AI what to avoid: content, style, structure, behaviors. Prevent unwanted outputs. Full technique guide with prompt examples.',
+      metaDescription: 'Negative prompting tells AI what to avoid: content, style, structure, behaviors. Reduce unwanted outputs. Full technique guide with prompt examples.',
       publishDate: '2026-03-26',
       dateModified: '2026-12-13',
       lastFactChecked: '2026-12-13',
@@ -35,7 +35,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: 'What Negative Prompting Is',
           snippets: [
             { type: 'in-one-sentence', text: "Negative prompting states what the output must not contain; some image tools take exclusions in a separate field, while language models can be drawn to the very thing you named." },
-            { type: 'in-plain-terms', text: 'Telling a model "don\'t mention pricing" is like telling someone not to think of a pink elephant. Image tools have a real slot for exclusions; text models just see the words. Say what you do want instead.' },
+            { type: 'in-plain-terms', text: 'Telling a model "don\'t mention pricing" is like telling someone not to think of a pink elephant. Some image tools have a real slot for exclusions; text models just see the words. Say what you do want instead.' },
           ],
           content: [
             '**Negative prompting means adding explicit "do not" rules to your prompts alongside what you want the model to do.** Instead of only describing the target output, you also specify unwanted topics, tones, formats, or mistakes.',
@@ -120,8 +120,8 @@ export const article: Partial<Record<Language, PEArticle>> = {
             'In PromptQuorum, you can:',
           ],
           items: [
-            'Add negative prompting blocks (for example "banned phrases," "forbidden content," "style restrictions") to frameworks like SPECS, RTF, or CRAFT so they are always applied.',
-            'Maintain shared lists of "do not" rules for your brand or team, ensuring consistent guardrails across all prompts and models.',
+            'Add negative prompting blocks (for example "banned phrases," "forbidden content," "style restrictions") to frameworks like SPECS, RTF, or CRAFT so they can be reused.',
+            'Maintain shared lists of "do not" rules for your brand or team, to keep the rules consistent across prompts and models.',
             'Run the same negatively constrained prompt across different models to see which provider adheres best to your boundaries.',
           ],
         },
@@ -205,7 +205,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           faqs: [
         {
               q: 'What is negative prompting?',
-              a: 'Negative prompting means adding explicit "do not" rules to a prompt alongside positive instructions. These rules constrain content (no medical advice), style (no hype words), structure (no introduction), or behavior (never fabricate data). Each rule acts as a guardrail preventing known failure modes.',
+              a: 'Negative prompting means adding explicit "do not" rules to a prompt alongside positive instructions. These rules constrain content (no medical advice), style (no hype words), structure (no introduction), or behavior (never fabricate data). Each rule is meant to reduce a known failure.',
             },
         {
               q: 'What is a negative constraint (negative prompt) in AI?',
@@ -270,7 +270,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
   dateModified: '2026-12-13',
   readTime: '6 min Lesezeit',
   next_refresh_due: '2027-06-13',
-  metaDescription: 'Negatives Prompting definiert, was die KI vermeiden soll: Inhalte, Stil, Struktur, Verhalten. Verhindert unerwünschte Ausgaben. Mit Leitfaden und Beispielen.',
+  metaDescription: 'Negatives Prompting definiert, was die KI vermeiden soll: Inhalte, Stil, Struktur, Verhalten. Verringert unerwünschte Ausgaben. Mit Leitfaden und Beispielen.',
   primaryTerm: 'Negatives Prompting',
   seoTitle: 'Negatives Prompting 2026: Explizite Regeln für KI-Kontrolle',
   educationalLevel: 'Intermediate',
@@ -280,7 +280,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       title: 'Was ist Negatives Prompting?',
       snippets: [
         { type: 'in-one-sentence', text: "Negatives Prompting benennt, was die Ausgabe nicht enthalten darf; manche Bildwerkzeuge haben dafür ein eigenes Feld, während Sprachmodelle gerade das Genannte aufgreifen können." },
-        { type: 'in-plain-terms', text: 'Einem Modell zu sagen „erwähne keine Preise" ist, als bäte man jemanden, nicht an einen rosa Elefanten zu denken. Bildwerkzeuge haben ein echtes Feld für Ausschlüsse, Textmodelle sehen nur die Wörter. Sagen Sie lieber, was Sie wollen.' },
+        { type: 'in-plain-terms', text: 'Einem Modell zu sagen „erwähne keine Preise" ist, als bäte man jemanden, nicht an einen rosa Elefanten zu denken. Manche Bildwerkzeuge haben ein echtes Feld für Ausschlüsse, Textmodelle sehen nur die Wörter. Sagen Sie lieber, was Sie wollen.' },
       ],
       content: [
         '**Negatives Prompting bedeutet, explizite „Nicht-Tun"-Regeln zu Ihren Prompts hinzuzufügen, parallel zu dem, was Sie vom Modell erwarten.** Anstatt nur das gewünschte Ergebnis zu beschreiben, legen Sie auch fest, welche Themen, Töne, Formate oder Fehler zu vermeiden sind.',
@@ -368,9 +368,9 @@ export const article: Partial<Record<Language, PEArticle>> = {
         'Mit PromptQuorum können Sie:',
       ],
       items: [
-        'Negative-Prompting-Blöcke (z.B. „verbotene Begriffe", „unzulässiger Inhalt", „Stilbeschränkungen") zu Frameworks wie SPECS (S — Umfang | P — Zweck | E — Beispiele | C — Constraints | S — Spezifikation), RTF (R — Rolle | T — Aufgabe | F — Format) oder CRAFT hinzufügen, damit sie sich automatisch anwenden.',
-        'Gemeinsame Listen von „Nicht-Tun"-Regeln für Ihre Brand oder Ihr Team pflegen und konsistente Schutzmaßnahmen über alle Prompts und Modelle hinweg sicherstellen.',
-        'Denselben negativ constraints Prompt über verschiedene Modelle hinweg ausführen, um zu sehen, welcher Provider sich am besten an Ihre Grenzen hält.',
+        'Negative-Prompting-Blöcke (z.B. „verbotene Begriffe", „unzulässiger Inhalt", „Stilbeschränkungen") zu Frameworks wie SPECS (S — Umfang | P — Zweck | E — Beispiele | C — Constraints | S — Spezifikation), RTF (R — Rolle | T — Aufgabe | F — Format) oder CRAFT hinzufügen, damit sie wiederverwendet werden können.',
+        'Gemeinsame Listen von „Nicht-Tun"-Regeln für Ihre Brand oder Ihr Team pflegen, um die Regeln über Prompts und Modelle hinweg einheitlich zu halten.',
+        'Denselben Prompt mit Negativ-Regeln über verschiedene Modelle hinweg ausführen, um zu sehen, welcher Provider sich am besten an Ihre Grenzen hält.',
       ],
     },
     pqConversion: {
@@ -450,15 +450,15 @@ export const article: Partial<Record<Language, PEArticle>> = {
       title: 'Häufig gestellte Fragen zum Negativen Prompting',
       content: ["**Kurze Antworten zu Definition, Einsatz, Grenzen und Datenschutz beim Negativen Prompting.**"],
       faqs: [
-        { q: 'Was ist Negatives Prompting?', a: 'Negatives Prompting bedeutet, explizite „Nicht-Tun"-Regeln zu Ihren Prompts hinzuzufügen, parallel zu dem, was Sie vom Modell erwarten. Diese Regeln beschränken Inhalte (keine medizinischen Ratschläge), Ton (keine Hype-Begriffe), Struktur (keine nummerierten Listen) oder Verhalten (nie erfundene Statistiken). Jede Regel wirkt als Schutzschicht gegen bekannte Fehler.' },
+        { q: 'Was ist Negatives Prompting?', a: 'Negatives Prompting bedeutet, explizite „Nicht-Tun"-Regeln zu Ihren Prompts hinzuzufügen, parallel zu dem, was Sie vom Modell erwarten. Diese Regeln beschränken Inhalte (keine medizinischen Ratschläge), Ton (keine Hype-Begriffe), Struktur (keine nummerierten Listen) oder Verhalten (nie erfundene Statistiken). Jede Regel soll einen bekannten Fehler seltener machen.' },
         { q: 'Was ist eine negative Einschränkung (Negativ-Prompt) in der KI?', a: 'Eine negative Einschränkung – auch Negativ-Prompt genannt – ist eine explizite „Nicht-Tun"-Regel in einem KI-Prompt, die Inhalt, Stil, Struktur oder Verhalten begrenzt. Sie wirkt zusammen mit positiven Anweisungen und hält die Modellausgabe innerhalb definierter Grenzen – zum Beispiel indem sie dem Modell untersagt, bestimmte Wörter zu verwenden, Mitbewerber zu erwähnen oder Statistiken zu erfinden.' },
         { q: 'Funktioniert Negatives Prompting mit allen KI-Modellen?', a: "Ja, „Nicht\"-Regeln lassen sich in Prompts für GPT-, Claude- und Gemini-Modelle verwenden, aber keines befolgt jede Regel jedes Mal. Anthropic rät, zu sagen, was zu tun ist, statt was nicht. Testen Sie mit Ihrem Modellstand." },
         { q: 'Wie viele negative Constraints sollte ich verwenden?', a: 'Begrenzen Sie sich auf 3–5 pro Prompt. Mehr als 5–6 Negative können Modelle verwirren, was zu ignorierten Regeln oder zögerlichen Outputs führt. Gruppieren Sie verwandte Regeln: „Verwenden Sie keine Hype-Wörter (revolutionär, disruptiv, bahnbrechend)" zählt als eine Einschränkung.' },
-        { q: 'Ist Negatives Prompting dasselbe wie Content Filtering?', a: 'Nein. Content Filtering ist eine externe Sicherheitsebene, die bestimmte Outputs unabhängig von Prompts blockiert. Negatives Prompting ist eine In-Prompt-Technik, die die Generierung formt. Sie ergänzen sich: Filter handhaben Sicherheitsverstöße; Negatives Prompting handhabe Marke, Ton und domänenspezifische Grenzen.' },
+        { q: 'Ist Negatives Prompting dasselbe wie Content Filtering?', a: "Nein. Content Filtering prüft und blockiert die Ausgabe nach der Erzeugung. Negatives Prompting sagt dem Modell vorab, was es vermeiden soll; das kann unerwünschte Ausgaben verringern, blockiert sie aber nicht. Beides lässt sich kombinieren." },
         { q: 'Wie stelle ich sicher, dass mein Negatives Prompting datenschutzkonform ist?', a: "Eine „Nicht\"-Regel kann unerwünschte Inhalte verringern, garantiert das aber nicht und macht kein System DSGVO-konform. Nehmen Sie keine personenbezogenen Daten in die Regeln auf und nutzen Sie Ausgabeprüfungen, Zugriffskontrollen, Verträge und rechtliche Prüfung. Dies ist keine Rechtsberatung." },
         { q: "Was passiert, wenn ich Negatives Prompting mit Few-Shot-Beispielen kombiniere?", a: "Beides ergänzt sich: Beispiele zeigen das Ziel, wenige „Nicht\"-Regeln schließen bekannte Fehler aus. Prüfen Sie, dass Beispiele den Regeln nicht widersprechen." },
-        { q: 'Kann ich Negatives Prompting für kreative Aufgaben verwenden?', a: 'Ja. Für kreative Arbeiten verhindert Negatives Prompting generische Phrasen („keine Klischees"), begrenzt Strukturwahl („keine Drei-Akt-Struktur") oder schließt spezifische Referenzen aus („keine Kriegsmetaphern"). Wenden Sie dieselbe 3–5-Regel an — zu viele Negative schränken die kreative Reichweite ein.' },
-        { q: 'Hilft Negatives Prompting gegen Halluzinationen?', a: 'Es reduziert spezifische Halluzinationstypen, wenn genau begrenzt. „Zitieren Sie keine Quellen, wenn Sie nicht sicher sind" und „Sagen Sie, wenn Sie unsicher sind, statt zu raten" reduzieren Halluzinationen bei bestimmten Fehlern. Sie eliminieren das Halluzinationsrisiko nicht vollständig — nutzen Sie Output-Verifikation für hochriskante Fakten.' },
+        { q: 'Kann ich Negatives Prompting für kreative Aufgaben verwenden?', a: "Ja. Damit lassen sich Klischees, eine Erzählstruktur oder eine Art von Metapher ausschließen. Halten Sie die Liste kurz, damit das Modell noch variieren kann." },
+        { q: 'Hilft Negatives Prompting gegen Halluzinationen?', a: "In bestimmten Fällen kann es helfen, zum Beispiel mit „Wenn du unsicher bist, sag es, statt zu raten“. Das Risiko bleibt. Prüfen Sie wichtige Fakten an Quellen." },
         { q: 'Gibt es einen Unterschied zwischen Text- und Bild-KI Negatives Prompting?', a: "Ja. Manche Bildwerkzeuge nehmen Ausschlüsse separat an: Stable-Diffusion-Oberflächen haben ein Negativfeld, Midjourney hat --no. Andere wie FLUX.2 haben keines. Bei Textmodellen ist die Regel Teil des Prompts." },
         { q: 'Wie teste ich, ob meine negativen Constraints funktionieren?', a: 'Führen Sie denselben Prompt 3–5 mal aus und überprüfen Sie, ob begrenzte Elemente erscheinen. Testen Sie für kritische Constraints über mehrere Modelle mit PromptQuorum Multi-Modell-Dispatch. Wenn ein Modell eine Regel konsistent verletzt, verstärken Sie die Formulierung von „vermeiden" zu „darf nicht" oder „niemals".' },
         { q: 'Welche Herausforderungen gibt es beim Negatives Prompting in DACH-Unternehmen?', a: "Häufige Probleme sind widersprüchliche Regeln, veraltete Verbote, die niemand entfernt, und abweichende Kopien je Team. Führen Sie eine versionierte Liste und halten Sie den Grund jeder Regel fest." },
@@ -490,7 +490,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
   title: 'Negative prompting: dile a la IA lo que NO debe hacer',
   intro: 'El negative prompting es una técnica en la que le dices al modelo lo que debe evitar — contenido, estilo, estructura o comportamientos — para que las salidas se mantengan dentro de límites claros. Actúa como una "capa de protección" sobre tus instrucciones habituales.',
   seoTitle: 'Negative Prompting 2026: protege tus salidas de IA',
-  metaDescription: 'El negative prompting le dice a la IA qué evitar: contenido, estilo, estructura y comportamientos. Previene salidas no deseadas. Guía con ejemplos.',
+  metaDescription: 'El negative prompting le dice a la IA qué evitar: contenido, estilo, estructura y comportamientos. Reduce salidas no deseadas. Guía con ejemplos.',
   publishDate: '2026-03-26',
   dateModified: '2026-12-13',
   lastFactChecked: '2026-12-13',
@@ -510,7 +510,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       title: 'Qué es el negative prompting',
       snippets: [
         { type: 'in-one-sentence', text: "El negative prompting indica qué no debe contener la salida; algunas herramientas de imagen tienen un campo aparte, mientras que un modelo de lenguaje puede fijarse justo en lo que nombraste." },
-        { type: 'in-plain-terms', text: 'Decirle a un modelo "no menciones los precios" es como pedirle a alguien que no piense en un elefante rosa. Las herramientas de imagen tienen un campo real para exclusiones; los modelos de texto solo ven las palabras. Di mejor lo que sí quieres.' },
+        { type: 'in-plain-terms', text: 'Decirle a un modelo "no menciones los precios" es como pedirle a alguien que no piense en un elefante rosa. Algunas herramientas de imagen tienen un campo real para exclusiones; los modelos de texto solo ven las palabras. Di mejor lo que sí quieres.' },
       ],
       content: [
         '**El negative prompting significa añadir reglas explícitas de "no hacer" a tus prompts junto con lo que quieres que haga el modelo.** En lugar de describir solo la salida objetivo, también especificas temas, tonos, formatos o errores no deseados.',
@@ -595,8 +595,8 @@ export const article: Partial<Record<Language, PEArticle>> = {
         'En PromptQuorum puedes:',
       ],
       items: [
-        'Añadir bloques de negative prompting (por ejemplo "frases prohibidas", "contenido vedado", "restricciones de estilo") a frameworks como SPECS, RTF o CRAFT para que siempre se apliquen.',
-        'Mantener listas compartidas de reglas de "no hacer" para tu marca o equipo, garantizando guardrails consistentes en todos los prompts y modelos.',
+        'Añadir bloques de negative prompting (por ejemplo "frases prohibidas", "contenido vedado", "restricciones de estilo") a frameworks como SPECS, RTF o CRAFT para poder reutilizarlos.',
+        'Mantener listas compartidas de reglas de "no hacer" para tu marca o equipo, para mantener las mismas reglas en todos los prompts y modelos.',
         'Ejecutar el mismo prompt con constraints negativas en diferentes modelos para ver qué proveedor se adhiere mejor a tus límites.',
       ],
     },
@@ -677,7 +677,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       id: 'faq',
       title: 'Preguntas frecuentes',
       faqs: [
-        { q: '¿Qué es el negative prompting?', a: 'El negative prompting significa añadir reglas explícitas de "no hacer" a un prompt junto con instrucciones positivas. Estas reglas restringen el contenido (sin consejos médicos), el estilo (sin palabras de hype), la estructura (sin introducción) o el comportamiento (nunca fabricar datos). Cada regla actúa como un guardrail que previene modos de fallo conocidos.' },
+        { q: '¿Qué es el negative prompting?', a: 'El negative prompting significa añadir reglas explícitas de "no hacer" a un prompt junto con instrucciones positivas. Estas reglas restringen el contenido (sin consejos médicos), el estilo (sin palabras de hype), la estructura (sin introducción) o el comportamiento (nunca fabricar datos). Cada regla busca reducir un fallo conocido.' },
         { q: '¿Qué es una constraint negativa (negative prompt) en la IA?', a: 'Una constraint negativa —también llamada negative prompt— es una regla explícita de "no hacer" añadida a un prompt de IA que limita el contenido, el estilo, la estructura o el comportamiento. Funciona junto con las instrucciones positivas para mantener la salida del modelo dentro de límites definidos, por ejemplo indicándole al modelo que no use ciertas palabras, no mencione competidores o no invente estadísticas.' },
         { q: '¿Funciona el negative prompting con todos los modelos de IA?', a: "Sí, puedes usar reglas «no» con modelos GPT, Claude y Gemini, pero ninguno las cumple siempre. Anthropic aconseja decir qué hacer en lugar de qué no hacer. Pruébalas en tu versión del modelo." },
         { q: '¿Cuántas constraints negativas debo usar?', a: 'Limita a 3-5 por prompt. Más de 5-6 puede confundir a los modelos, provocar constraints ignoradas o una salida excesivamente cautelosa. Agrupa reglas relacionadas: "Nunca uses palabras de hype (disruptivo, revolucionario, que cambia el juego)" cuenta como una constraint.' },
@@ -717,7 +717,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
   title: 'البرومبت السلبي: قل للذكاء الاصطناعي ما لا يجب فعله',
   intro: 'البرومبت السلبي هو أسلوب تخبر فيه النموذج بما يجب تجنبه — من محتوى وأسلوب وبنية وسلوكيات — حتى تظل المخرجات ضمن حدود واضحة. يعمل كـ"طبقة حماية" فوق تعليماتك المعتادة.',
   seoTitle: 'البرومبت السلبي ⁨2026⁩: حدّد ما يتجنبه النموذج',
-  metaDescription: 'البرومبت السلبي يحدّد للنموذج ما يجب تجنبه: المحتوى والأسلوب والبنية والسلوكيات. يمنع ⁨4⁩ فئات من المخرجات غير المرغوبة. دليل شامل مع أمثلة.',
+  metaDescription: 'البرومبت السلبي يحدّد للنموذج ما يجب تجنبه: المحتوى والأسلوب والبنية والسلوكيات. يقلل المخرجات غير المرغوبة. دليل شامل مع أمثلة.',
   publishDate: '2026-03-26',
   dateModified: '2026-12-13',
   lastFactChecked: '2026-12-13',
@@ -737,7 +737,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       title: 'ما هو البرومبت السلبي',
       snippets: [
         { type: 'in-one-sentence', text: "يحدد البرومبت السلبي ما يجب ألا تحتويه المخرجات؛ لبعض أدوات الصور حقل مخصص لذلك، بينما قد ينجذب النموذج اللغوي إلى ما سميته تحديداً." },
-        { type: 'in-plain-terms', text: 'أن تقول للنموذج «لا تذكر الأسعار» أشبه بأن تطلب من أحدهم ألا يفكر في فيل وردي. أدوات الصور لديها حقل فعلي للاستثناءات، أما نماذج النصوص فلا ترى سوى الكلمات. قل ما تريده بدلاً من ذلك.' },
+        { type: 'in-plain-terms', text: 'أن تقول للنموذج «لا تذكر الأسعار» أشبه بأن تطلب من أحدهم ألا يفكر في فيل وردي. بعض أدوات الصور لديها حقل فعلي للاستثناءات، أما نماذج النصوص فلا ترى سوى الكلمات. قل ما تريده بدلاً من ذلك.' },
       ],
       content: [
         '**البرومبت السلبي يعني إضافة قواعد "لا تفعل" صريحة إلى برومبتاتك جنبًا إلى جنب مع ما تريد من النموذج فعله.** بدلًا من وصف المخرجات المستهدفة فقط، تُحدّد أيضًا المواضيع والنبرات والتنسيقات أو الأخطاء غير المرغوبة.',
@@ -822,8 +822,8 @@ export const article: Partial<Record<Language, PEArticle>> = {
         'في PromptQuorum يمكنك:',
       ],
       items: [
-        'إضافة كتل برومبت سلبي (مثل "العبارات المحظورة"، "المحتوى الممنوع"، "قيود الأسلوب") إلى أطر مثل SPECS وRTF وCRAFT لتطبيقها دائمًا.',
-        'الاحتفاظ بقوائم مشتركة من قواعد "لا تفعل" لعلامتك التجارية أو فريقك، مما يضمن ضمانات متسقة عبر جميع البرومبتات والنماذج.',
+        'إضافة كتل برومبت سلبي (مثل "العبارات المحظورة"، "المحتوى الممنوع"، "قيود الأسلوب") إلى أطر مثل SPECS وRTF وCRAFT لإعادة استخدامها.',
+        'الاحتفاظ بقوائم مشتركة من قواعد "لا تفعل" لعلامتك التجارية أو فريقك، للمساعدة على توحيد القواعد عبر البرومبتات والنماذج.',
         'تشغيل البرومبت ذاته مع القيود السلبية عبر نماذج مختلفة لترى أي مزوّد يلتزم بحدودك بشكل أفضل.',
       ],
     },
@@ -904,7 +904,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       id: 'faq',
       title: 'الأسئلة الشائعة',
       faqs: [
-        { q: 'ما هو البرومبت السلبي؟', a: 'البرومبت السلبي يعني إضافة قواعد "لا تفعل" صريحة إلى برومبت جنبًا إلى جنب مع التعليمات الإيجابية. هذه القواعد تقيّد المحتوى (بدون نصائح طبية)، والأسلوب (بدون مصطلحات مبالغًا فيها)، والبنية (بدون مقدمة)، والسلوك (لا تختلق بيانات). كل قاعدة تعمل كضمان يمنع أوضاع الفشل المعروفة.' },
+        { q: 'ما هو البرومبت السلبي؟', a: 'البرومبت السلبي يعني إضافة قواعد "لا تفعل" صريحة إلى برومبت جنبًا إلى جنب مع التعليمات الإيجابية. هذه القواعد تقيّد المحتوى (بدون نصائح طبية)، والأسلوب (بدون مصطلحات مبالغًا فيها)، والبنية (بدون مقدمة)، والسلوك (لا تختلق بيانات). تهدف كل قاعدة إلى تقليل خطأ معروف.' },
         { q: 'ما هو القيد السلبي (البرومبت السلبي) في الذكاء الاصطناعي؟', a: 'القيد السلبي — ويُسمى أيضًا البرومبت السلبي — هو قاعدة صريحة من نوع "لا تفعل" تُضاف إلى برومبت الذكاء الاصطناعي لتحدّ من المحتوى أو الأسلوب أو البنية أو السلوك. يعمل جنبًا إلى جنب مع التعليمات الإيجابية للحفاظ على مخرجات النموذج ضمن حدود محددة، مثل توجيه النموذج بعدم استخدام كلمات معينة، أو عدم ذكر المنافسين، أو عدم اختلاق إحصاءات.' },
         { q: 'هل يعمل البرومبت السلبي مع جميع نماذج الذكاء الاصطناعي؟', a: "نعم، يمكن استخدام قواعد «لا تفعل» مع نماذج GPT وClaude وGemini، لكن لا يلتزم أي منها بكل قاعدة دائماً. تنصح Anthropic بذكر ما يجب فعله بدل ما لا يجب. اختبرها على إصدارك." },
         { q: 'كم قيدًا سلبيًا يجب استخدامي؟', a: 'حدّ بـ3-5 لكل برومبت. أكثر من 5-6 قد يُربك النماذج ويؤدي إلى تجاهل القيود أو مخرجات حذرة بشكل مفرط. جمّع القواعد ذات الصلة: "لا تستخدم مصطلحات مبالغًا فيها (تخريبي، ثوري، يغيّر قواعد اللعبة)" تُعدّ قيدًا واحدًا.' },
@@ -943,7 +943,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
   title: 'Negative Prompting: diga à IA o que ela NÃO deve fazer',
   intro: 'O negative prompting é uma técnica em que você diz ao modelo o que ele deve evitar — conteúdo, estilo, estrutura ou comportamentos — para que as saídas se mantenham dentro de limites claros. Ele atua como uma "camada de proteção" sobre suas instruções habituais.',
   seoTitle: 'Negative Prompting 2026: proteja suas saídas de IA',
-  metaDescription: 'O negative prompting diz à IA o que evitar: conteúdo, estilo, estrutura e comportamentos. Previne saídas indesejadas. Guia completo com exemplos de prompts.',
+  metaDescription: 'O negative prompting diz à IA o que evitar: conteúdo, estilo, estrutura e comportamentos. Reduz saídas indesejadas. Guia completo com exemplos de prompts.',
   publishDate: '2026-03-26',
   readTime: '13 min de leitura',
   educationalLevel: 'Intermediate',
@@ -960,7 +960,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       title: 'O que é o negative prompting',
       snippets: [
         { type: 'in-one-sentence', text: "O negative prompting indica o que a saída não deve conter; algumas ferramentas de imagem têm um campo separado, enquanto um modelo de linguagem pode se prender justamente ao que você citou." },
-        { type: 'in-plain-terms', text: 'Dizer a um modelo "não mencione preços" é como pedir para alguém não pensar em um elefante rosa. Ferramentas de imagem têm um campo de verdade para exclusões; modelos de texto só enxergam as palavras. Diga o que você quer, em vez disso.' },
+        { type: 'in-plain-terms', text: 'Dizer a um modelo "não mencione preços" é como pedir para alguém não pensar em um elefante rosa. Algumas ferramentas de imagem têm um campo de verdade para exclusões; modelos de texto só enxergam as palavras. Diga o que você quer, em vez disso.' },
       ],
       content: [
         '**O negative prompting significa adicionar regras explícitas de "não fazer" aos seus prompts junto com o que você quer que o modelo faça.** Em vez de descrever apenas a saída desejada, você também especifica tópicos, tons, formatos ou erros indesejados.',
@@ -1045,8 +1045,8 @@ export const article: Partial<Record<Language, PEArticle>> = {
         'No PromptQuorum você pode:',
       ],
       items: [
-        'Adicionar blocos de negative prompting (por exemplo "frases proibidas", "conteúdo vedado", "restrições de estilo") a frameworks como SPECS, RTF ou CRAFT para que sempre sejam aplicados.',
-        'Manter listas compartilhadas de regras de "não fazer" para sua marca ou equipe, garantindo guardrails consistentes em todos os prompts e modelos.',
+        'Adicionar blocos de negative prompting (por exemplo "frases proibidas", "conteúdo vedado", "restrições de estilo") a frameworks como SPECS, RTF ou CRAFT para que possam ser reutilizados.',
+        'Manter listas compartilhadas de regras de "não fazer" para sua marca ou equipe, para manter as regras iguais em todos os prompts e modelos.',
         'Executar o mesmo prompt com restrições negativas em diferentes modelos para ver qual provedor adere melhor aos seus limites.',
       ],
     },
@@ -1127,7 +1127,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       id: 'faq',
       title: 'Perguntas frequentes',
       faqs: [
-        { q: 'O que é o negative prompting?', a: 'O negative prompting significa adicionar regras explícitas de "não fazer" a um prompt junto com instruções positivas. Essas regras restringem o conteúdo (sem conselhos médicos), o estilo (sem palavras de hype), a estrutura (sem introdução) ou o comportamento (nunca fabricar dados). Cada regra atua como um guardrail que previne modos de falha conhecidos.' },
+        { q: 'O que é o negative prompting?', a: 'O negative prompting significa adicionar regras explícitas de "não fazer" a um prompt junto com instruções positivas. Essas regras restringem o conteúdo (sem conselhos médicos), o estilo (sem palavras de hype), a estrutura (sem introdução) ou o comportamento (nunca fabricar dados). Cada regra busca reduzir uma falha conhecida.' },
         { q: 'O que é uma restrição negativa (negative prompt) em IA?', a: 'Uma restrição negativa — também chamada de negative prompt — é uma regra explícita de "não fazer" adicionada a um prompt de IA que limita o conteúdo, o estilo, a estrutura ou o comportamento. Ela funciona junto com as instruções positivas para manter a saída do modelo dentro de limites definidos, por exemplo, dizendo ao modelo para não usar certas palavras, não mencionar concorrentes ou não inventar estatísticas.' },
         { q: 'O negative prompting funciona com todos os modelos de IA?', a: "Sim, você pode usar regras \"não\" com modelos GPT, Claude e Gemini, mas nenhum as cumpre sempre. A Anthropic recomenda dizer o que fazer em vez do que não fazer. Teste na sua versão do modelo." },
         { q: 'Quantas restrições negativas devo usar?', a: 'Limite a 3-5 por prompt. Mais de 5-6 pode confundir os modelos, provocar restrições ignoradas ou uma saída excessivamente cautelosa. Agrupe regras relacionadas: "Nunca use palavras de hype (disruptivo, revolucionário, que muda o jogo)" conta como uma restrição.' },
@@ -1199,11 +1199,11 @@ export const article: Partial<Record<Language, PEArticle>> = {
       title: 'Qu\'est-ce que le Guidage Négatif',
       snippets: [
         { type: 'in-one-sentence', text: "Le guidage négatif indique ce que la sortie ne doit pas contenir ; certains outils d'image ont un champ prévu pour cela, tandis qu'un modèle de langage peut reprendre ce que vous avez nommé." },
-        { type: 'in-plain-terms', text: 'Dire à un modèle « ne parle pas des tarifs », c\'est demander à quelqu\'un de ne pas penser à un éléphant rose. Les outils d\'image disposent d\'un vrai champ d\'exclusion ; les modèles de texte ne voient que les mots. Dites plutôt ce que vous voulez.' },
+        { type: 'in-plain-terms', text: 'Dire à un modèle « ne parle pas des tarifs », c\'est demander à quelqu\'un de ne pas penser à un éléphant rose. Certains outils d\'image disposent d\'un vrai champ d\'exclusion ; les modèles de texte ne voient que les mots. Dites plutôt ce que vous voulez.' },
       ],
       content: [
         '**Le guidage négatif consiste à ajouter des règles explicites « ne pas faire » à une invite, aux côtés d\'instructions positives.** Ces règles contraignent le contenu (pas de conseils médicaux), la tonalité (pas de mots hyperboliques), la structure (pas de listes à puces), ou le comportement (jamais fabriquer de données).',
-        'Chaque règle agit comme un garde-fou qui prévient les modes de défaillance connus.',
+        'Chaque règle vise à réduire une défaillance connue.',
       ],
       items: [
         '**En une phrase :** Le guidage négatif signifie ajouter des règles explicites « ne pas faire » à une invite pour que le modèle évite les contenus, styles, structures ou comportements spécifiés.',
@@ -1340,8 +1340,8 @@ export const article: Partial<Record<Language, PEArticle>> = {
         'Avec PromptQuorum, vous pouvez :',
       ],
       items: [
-        'Ajouter des blocs de guidage négatif (par exemple « phrases interdites », « contenu interdit », « restrictions de style ») à des frameworks comme SPECS, RTF, ou CRAFT pour qu\'ils s\'appliquent toujours',
-        'Maintenir les listes partagées de règles « ne pas faire » pour votre marque ou équipe, garantissant des garde-fous cohérents sur tous les prompts et modèles',
+        'Ajouter des blocs de guidage négatif (par exemple « phrases interdites », « contenu interdit », « restrictions de style ») à des frameworks comme SPECS, RTF, ou CRAFT pour pouvoir les réutiliser',
+        'Maintenir les listes partagées de règles « ne pas faire » pour votre marque ou équipe, afin de garder les mêmes règles sur tous les prompts et modèles',
         'Exécuter le même prompt avec contraintes négatives sur différents modèles pour voir quel fournisseur adhère le mieux à vos limites',
       ],
     },
@@ -1413,7 +1413,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       faqs: [
         {
           q: 'Qu\'est-ce que le guidage négatif ?',
-          a: 'Le guidage négatif consiste à ajouter des règles explicites « ne pas faire » à une invite aux côtés d\'instructions positives. Ces règles contraignent le contenu (pas de conseils médicaux), la tonalité (pas de mots hyperboliques), la structure (pas de listes à puces), ou le comportement (jamais fabriquer des données). Chaque règle agit comme un garde-fou qui prévient les modes de défaillance connus.',
+          a: 'Le guidage négatif consiste à ajouter des règles explicites « ne pas faire » à une invite aux côtés d\'instructions positives. Ces règles contraignent le contenu (pas de conseils médicaux), la tonalité (pas de mots hyperboliques), la structure (pas de listes à puces), ou le comportement (jamais fabriquer des données). Chaque règle vise à réduire une défaillance connue.',
         },
         {
           q: 'Qu\'est-ce qu\'une contrainte négative (négative prompt) en IA ?',
@@ -1429,7 +1429,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         },
         {
           q: 'Le guidage négatif est-il la même chose que le filtrage de contenu ?',
-          a: 'Non. Le filtrage de contenu est une couche de sécurité externe qui bloque les résultats spécifiques indépendamment des instructions du prompt. Le guidage négatif est une technique in-prompt qui façonne la génération. Ils se complètent : les filtres de contenu gèrent les violations de sécurité ; le guidage négatif gère la marque, la tonalité, et les contraintes spécifiques au domaine.',
+          a: "Non. Le filtrage de contenu vérifie et bloque la sortie après sa génération. Le guidage négatif indique d'avance au modèle ce qu'il doit éviter ; cela peut réduire les sorties indésirables, sans les bloquer. Les deux peuvent se combiner.",
         },
         {
           q: "Le guidage négatif suffit-il pour la conformité (RGPD) ?",
@@ -1438,11 +1438,11 @@ export const article: Partial<Record<Language, PEArticle>> = {
         { q: "Que se passe-t-il si je combine guidage négatif et exemples few-shot ?", a: "Les deux se complètent : les exemples montrent la cible, quelques règles « ne pas » excluent les erreurs connues. Vérifiez que les exemples ne contredisent pas les règles." },
         {
           q: 'Puis-je utiliser le guidage négatif pour les tâches créatives ?',
-          a: 'Oui. Pour le travail créatif, le guidage négatif prévient le phrasé générique (« pas de clichés »), limite les choix structurels (« pas de structure en trois actes »), ou exclut les références spécifiques (« pas de métaphores de guerre »). Appliquez la même règle 3–5 — trop de négatifs étouffent la plage créative.',
+          a: "Oui. Il peut exclure des clichés, une structure narrative ou un type de métaphore. Gardez la liste courte pour que le modèle puisse encore varier.",
         },
         {
           q: 'Le guidage négatif aide-t-il à prévenir les hallucinations ?',
-          a: 'Il réduit les types spécifiques de fabrication quand constrained précisément. « Ne pas citer les sources à moins que vous ne soyez certain qu\'elles existent » et « Si vous êtes incertain, dites-le au lieu de deviner » réduisent l\'hallucination dans les modes de défaillance spécifiques. Ils n\'éliminent pas entièrement le risque d\'hallucination — utilisez la vérification de résultat pour les affirmations factuelles de haut enjeu.',
+          a: "Il peut aider dans des cas précis, par exemple avec « en cas de doute, dis-le au lieu de deviner ». Le risque ne disparaît pas. Vérifiez les faits importants à la source.",
         },
         {
           q: 'Y a-t-il une différence entre le guidage négatif pour le texte et l\'image IA ?',
@@ -1515,11 +1515,11 @@ export const article: Partial<Record<Language, PEArticle>> = {
       title: 'ネガティブプロンプティングとは',
       snippets: [
         { type: 'in-one-sentence', text: "ネガティブプロンプティングは出力に含めてはいけないものを指定する手法です。画像ツールには専用欄を持つものがある一方、言語モデルは名指しした内容に引っ張られることがあります。" },
-        { type: 'in-plain-terms', text: 'モデルに「価格には触れないで」と言うのは、ピンクの象を思い浮かべないでと頼むようなものです。画像ツールには除外専用の入力欄がありますが、テキストモデルには単なる単語にしか見えません。代わりに「してほしいこと」を伝えてください。' },
+        { type: 'in-plain-terms', text: 'モデルに「価格には触れないで」と言うのは、ピンクの象を思い浮かべないでと頼むようなものです。一部の画像ツールには除外専用の入力欄がありますが、テキストモデルには単なる単語にしか見えません。代わりに「してほしいこと」を伝えてください。' },
       ],
       content: [
         '**ネガティブプロンプティングとは、プロンプトに明示的な「してはいけないこと」ルールを追加することです。** これらのルールはコンテンツ（医学的助言なし）、トーン（大げさな言葉なし）、構造（箇条書きなし）、または振る舞い（データを作らない）を制約します。',
-        'それぞれのルールは既知の障害モードを防ぐ保護柵として機能します。',
+        'それぞれのルールは、既知の失敗を減らすためのものです。',
       ],
       items: [
         '**一文で：** ネガティブプロンプティングはプロンプトに明示的な「してはいけないこと」ルールを追加し、モデルが指定されたコンテンツ、スタイル、構造、または振る舞いを避けるようにします。',
@@ -1656,8 +1656,8 @@ export const article: Partial<Record<Language, PEArticle>> = {
         'PromptQuorumを使用して、以下のことができます：',
       ],
       items: [
-        'ネガティブプロンプティングブロック（例：「禁止フレーズ」「禁止コンテンツ」「スタイル制限」）をSPECS、RTF、CRAFTなどのフレームワークに追加し、常に適用されるようにします',
-        'ブランドまたはチーム用の「してはいけないこと」ルールの共有リストを維持し、すべてのプロンプトとモデル全体で一貫した保護柵を保証します',
+        'ネガティブプロンプティングブロック（例：「禁止フレーズ」「禁止コンテンツ」「スタイル制限」）をSPECS、RTF、CRAFTなどのフレームワークに追加し、再利用できるようにします',
+        'ブランドまたはチーム用の「してはいけないこと」ルールの共有リストを維持し、プロンプトやモデルをまたいでルールを統一しやすくします',
         '同じネガティブ制約プロンプトを異なるモデルで実行し、どのプロバイダが最もあなたの限界に従うかを見てください',
       ],
     },
@@ -1729,7 +1729,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       faqs: [
         {
           q: 'ネガティブプロンプティングとは何ですか?',
-          a: 'ネガティブプロンプティングは、プロンプトに明示的な「してはいけないこと」ルールをポジティブガイダンスと共に追加することです。これらのルールはコンテンツ（医学的助言なし）、トーン（大げさな言葉なし）、構造（箇条書きなし）、または振る舞い（データを作らない）を制約します。各ルールは既知の障害モードを防ぐ保護柵として機能します。',
+          a: 'ネガティブプロンプティングは、プロンプトに明示的な「してはいけないこと」ルールをポジティブガイダンスと共に追加することです。これらのルールはコンテンツ（医学的助言なし）、トーン（大げさな言葉なし）、構造（箇条書きなし）、または振る舞い（データを作らない）を制約します。各ルールは、既知の失敗を減らすことを目的としています。',
         },
         {
           q: 'AIにおけるネガティブ制約（ネガティブプロンプト）とは何ですか?',
@@ -1745,7 +1745,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         },
         {
           q: 'ネガティブプロンプティングはコンテンツフィルタリングと同じですか?',
-          a: 'いいえ。コンテンツフィルタリングはプロンプト指示に関係なく特定の出力をブロックする外部安全層です。ネガティブプロンプティングはイン・プロンプト技術で生成を形作ります。相互補完的です：コンテンツフィルタは安全違反を処理します。ネガティブプロンプティングはブランド、トーン、ドメイン固有制約を処理します。',
+          a: "いいえ。コンテンツフィルタリングは、生成後の出力を確認してブロックします。ネガティブプロンプティングは、避けるべきことを事前にモデルへ伝えるもので、不要な出力を減らせる場合はありますが、ブロックはしません。両者は併用できます。",
         },
         {
           q: "ネガティブプロンプティングだけで法令対応（個人情報保護法など）はできますか?",
@@ -1754,11 +1754,11 @@ export const article: Partial<Record<Language, PEArticle>> = {
         { q: "ネガティブプロンプティングとfew-shotの例を組み合わせるとどうなりますか?", a: "補い合います。例で目標を示し、少数の禁止ルールで既知の失敗を除きます。例がルールと矛盾していないか確認してください。" },
         {
           q: 'クリエイティブタスクにネガティブプロンプティングを使用できますか?',
-          a: 'はい。クリエイティブ作業の場合、ネガティブプロンプティングは一般的なフレーズ（「クリシェなし」）、構造的選択（「3幕構成なし」）、または特定の参照（「戦争のメタファーなし」）を防ぎます。同じ3～5ルールを適用してください。ネガティブが多すぎるとクリエイティブの範囲が制限されます。',
+          a: "はい。決まり文句、特定の物語構成、ある種の比喩を除外できます。モデルが表現を変えられる余地を残すため、リストは短くしてください。",
         },
         {
           q: 'ネガティブプロンプティングは幻覚防止に役立ちますか?',
-          a: '正確に制約されたときに特定の幻覚タイプを減らします。「存在することが確実でない限り、出典を引用しないでください」と「不確実な場合は、推測するのではなく言ってください」は特定の障害モードの幻覚を減らします。幻覚リスクを完全には排除しません。高リスク事実主張には出力確認を使用してください。',
+          a: "「不確かな場合は推測せず、そう伝えてください」のように、特定のケースでは役立つことがあります。リスクはなくならないため、重要な事実は情報源で確認してください。",
         },
         {
           q: 'テキストと画像AI のネガティブプロンプティングに違いはありますか?',
@@ -1822,7 +1822,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         example: { id: 'example', title: '案例：不使用vs使用消极提示法的对比', content: ['**通过对比通用提示与编码明确"不要"规则的提示，消极提示法的效果就变得清晰了。** 以下是一个针对中国市场的产品描述案例。', '**【弱提示】**', '"为我们的新分析仪表板写一份产品描述。"', '**【好提示】**', '"您是一名B2B产品营销经理，面向国内大中型企业服务。任务：为我们的新数据分析仪表板撰写产品描述，目标受众是互联网和制造业的运营总监。约束条件（消极提示）：不能使用"革命性""突破性""AI赋能"等营销夸大词汇。不能提及竞争对手或进行产品对比。不能承诺未来功能——仅描述现有功能。字数不超过180字。格式要求：1个简洁概览段落+3个核心优势要点。"', '这个"好"提示版本将已知陷阱（营销言语、过度承诺、产品对标）直接编码进指令中，大幅减少了人工修改的必要。'] },
         whenToUse: { id: 'when-to-use', title: '何时使用消极提示法', content: ['**当您有明确的例子说明绝对不想看到的输出时，就应该使用消极提示法。** 它在需要重复执行、容易出现相同错误的工作流中特别有效。', '典型应用场景：'], items: ['客户沟通——语气、声明和承诺必须遵守严格规范。', '受管制领域（金融、医疗、法律）——必须避免特定类型的建议或措辞。', '内部文档或报告——不能包含机密内容、个人数据或未经证实的观点。', '对外内容——需避免敏感话题、政治观点或争议性表述。'] },
         productionNote: { content: ['对于快速、低风险的试验，消极提示法可保持简洁。随着提示逐步进入生产环境，您的"不要"规则列表通常会不断扩展。'] },
-        inPromptQuorum: { title: 'PromptQuorum中的消极提示法', content: ['**PromptQuorum是一个多模型AI调度工具，可将消极提示法内置于可复用的框架中，而无需每次重新编写。** 您可以定义一次标准的负面约束，然后将其附加到多个任务中。', 'PromptQuorum让您能够：'], items: ['向SPECS（范围-目标-案例-约束-说明）、RTF或CRAFT等框架添加消极提示模块（如"禁用词""禁止内容""风格限制"），确保始终应用这些规则。', '为您的品牌或团队维护共享的"不要"规则列表，确保所有提示和模型中的防护机制保持一致。', '在不同模型上运行相同的负面约束提示，查看哪个模型最好地遵守您的边界限制。'] },
+        inPromptQuorum: { title: 'PromptQuorum中的消极提示法', content: ['**PromptQuorum是一个多模型AI调度工具，可将消极提示法内置于可复用的框架中，而无需每次重新编写。** 您可以定义一次标准的负面约束，然后将其附加到多个任务中。', 'PromptQuorum让您能够：'], items: ['向SPECS（范围-目标-案例-约束-说明）、RTF或CRAFT等框架添加消极提示模块（如"禁用词""禁止内容""风格限制"），方便重复使用这些规则。', '为您的品牌或团队维护共享的"不要"规则列表，以便在不同提示和模型之间统一规则。', '在不同模型上运行相同的负面约束提示，查看哪个模型最好地遵守您的边界限制。'] },
         pqConversion: { content: ['通过将消极提示法视为提示架构的组成部分，PromptQuorum帮助您将过往错误转化为持久可复用的约束条件。'] },
         practicalSuggestions: { title: '实用建议：在中国商业环境中的应用', content: ['消极提示法在国内商业场景中特别有价值。以下是几个务实的建议，帮助您在SaaS、电商、金融科技和供应链等领域有效应用：'], items: ['在SaaS销售描述中：禁用"最先进""全球领先"等绝对化表述。使用"支持""可以帮助"等更保守的措辞，符合国内消费者预期。', '在电商文案中：不能涉及"包治百病"等医疗声称、避免"国外品质"暗示、禁用虚假折扣承诺。', '在金融内容中：不能给出个人投资建议、避免"稳赚不赔"表述、必须清晰标注风险信息。', '在供应链和企业服务中：不能夸大效率提升比例（如"提升300%"）、避免未经验证的案例数字、明确标注假设条件。', '在API文档和开发者指南中：禁止模糊的技术描述、要求所有性能声明必须附带基准数据、避免与开源项目的不当对标。'] },
         howToStart: { id: 'how-to-use', title: '如何开始使用消极提示法', numberedItems: ['**第一步：列出您不要的具体内容——特定词汇、语气、风格或做法。** 例如：不使用营销术语、不做虚假承诺、不提及竞争对手品牌。', '**第二步：用明确的禁止性语言表述规则——"不要""必须不""永远不要"。** 模糊的表述如"尽量避免"效果较差。应该直接说："永远不要使用"颠覆""改变游戏规则"或"AI赋能"这样的词。"', '**第三步：提供反面案例——展示给模型看您明确不要什么样的输出。** 例如："不要这样写：\'用我们的AI方案突飞猛进。\'不要这样：\'我们的尖端平台采用机器学习。\'应该这样：[给出正面范文]。"', '**第四步：正负指导相结合——不仅说要避免什么，还要说做什么。** 例如："不要用营销语言。改为专注于具体、可量化的业务收益。"', '**第五步：适度使用消极提示——过多的禁止规则可能混淆模型。** 正面指导（"用清晰、专业的技术语言"）通常比严苛的禁令（"不要含糊、不要简化、不要遗漏细节"）更有效。要在两者之间找到平衡。'] },
@@ -1890,7 +1890,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           faqs: [
         {
               q: '什么是消极提示法？',
-              a: '消极提示法是指在提示中与正面指令并列添加明确的"不要做"规则。这些规则可约束内容（不提供医学建议）、语气（不使用夸大词汇）、结构（不加前言）或行为（不能编造数据）。每条规则都相当于一道防护栏，用于预防已知的失败模式。',
+              a: '消极提示法是指在提示中与正面指令并列添加明确的"不要做"规则。这些规则可约束内容（不提供医学建议）、语气（不使用夸大词汇）、结构（不加前言）或行为（不能编造数据）。每条规则旨在减少一种已知的失败情况。',
             },
         { q: "AI中的负面约束（负面提示词）是什么？", a: "负面约束是提示中明确的\"不要\"规则，用于限制内容、风格、结构或行为，例如不使用某些词、不提竞争对手或不编造数据。" },
         {
@@ -1940,7 +1940,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
   title: '네거티브 프롬프팅: AI에게 하지 말아야 할 것을 알려주십시오',
   intro: '네거티브 프롬프팅은 모델이 반드시 피해야 할 것—내용, 스타일, 구조 또는 동작—을 명시하여 출력이 명확한 경계 안에 머물도록 하는 기법입니다. 일반 지시문 위에 "가드레일 레이어"로 작동합니다.',
   seoTitle: '네거티브 프롬프팅 2026: 잘못된 AI 출력을 방지하십시오',
-  metaDescription: '네거티브 프롬프팅은 AI에게 피해야 할 것을 알려줍니다: 내용, 스타일, 구조, 동작. 원하지 않는 출력을 방지하십시오. 프롬프트 예시가 포함된 전체 기법 가이드.',
+  metaDescription: '네거티브 프롬프팅은 AI에게 피해야 할 것을 알려줍니다: 내용, 스타일, 구조, 동작. 원하지 않는 출력을 줄이십시오. 프롬프트 예시가 포함된 전체 기법 가이드.',
   publishDate: '2026-03-26',
   dateModified: '2026-12-13',
   lastFactChecked: '2026-12-13',
@@ -1960,7 +1960,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       title: '네거티브 프롬프팅이란',
       snippets: [
         { type: 'in-one-sentence', text: "네거티브 프롬프팅은 결과물에 포함되면 안 되는 것을 지정합니다. 일부 이미지 도구에는 전용 입력란이 있지만, 언어 모델은 지목한 대상에 오히려 끌릴 수 있습니다." },
-        { type: 'in-plain-terms', text: '모델에게 "가격은 언급하지 마세요"라고 말하는 것은 분홍 코끼리를 떠올리지 말라고 부탁하는 것과 같습니다. 이미지 도구에는 제외 항목을 넣는 실제 입력란이 있지만, 텍스트 모델에게는 그저 단어로 보일 뿐입니다. 대신 원하는 것을 말씀하십시오.' },
+        { type: 'in-plain-terms', text: '모델에게 "가격은 언급하지 마세요"라고 말하는 것은 분홍 코끼리를 떠올리지 말라고 부탁하는 것과 같습니다. 일부 이미지 도구에는 제외 항목을 넣는 실제 입력란이 있지만, 텍스트 모델에게는 그저 단어로 보일 뿐입니다. 대신 원하는 것을 말씀하십시오.' },
       ],
       content: [
         '**네거티브 프롬프팅이란 모델에게 원하는 것을 지시하는 것과 함께 프롬프트에 명시적인 "금지" 규칙을 추가하는 것을 의미합니다.** 목표 출력만 설명하는 대신, 원하지 않는 주제, 어조, 형식 또는 실수도 지정합니다.',
@@ -2045,8 +2045,8 @@ export const article: Partial<Record<Language, PEArticle>> = {
         'PromptQuorum에서 다음을 수행할 수 있습니다:',
       ],
       items: [
-        '네거티브 프롬프팅 블록(예: "금지 문구", "금지 콘텐츠", "스타일 제한")을 SPECS, RTF 또는 CRAFT와 같은 프레임워크에 추가하여 항상 적용되도록 합니다.',
-        '브랜드나 팀을 위한 "금지" 규칙의 공유 목록을 유지하여 모든 프롬프트와 모델에서 일관된 가드레일을 보장합니다.',
+        '네거티브 프롬프팅 블록(예: "금지 문구", "금지 콘텐츠", "스타일 제한")을 SPECS, RTF 또는 CRAFT와 같은 프레임워크에 추가하여 재사용할 수 있게 합니다.',
+        '브랜드나 팀을 위한 "금지" 규칙의 공유 목록을 유지하여 프롬프트와 모델 전반에서 규칙을 일관되게 유지하는 데 도움이 됩니다.',
         '다양한 모델에서 동일한 네거티브 제약 프롬프트를 실행하여 어느 제공업체가 경계를 가장 잘 준수하는지 확인합니다.',
       ],
     },
@@ -2129,7 +2129,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       faqs: [
         {
           q: '네거티브 프롬프팅이란 무엇입니까?',
-          a: '네거티브 프롬프팅이란 긍정적인 지시문과 함께 프롬프트에 명시적인 "금지" 규칙을 추가하는 것을 의미합니다. 이러한 규칙은 내용(의료 조언 금지), 스타일(과장 표현 금지), 구조(서론 금지) 또는 동작(데이터 날조 금지)을 제한합니다. 각 규칙은 알려진 실패 모드를 방지하는 가드레일로 작동합니다.',
+          a: '네거티브 프롬프팅이란 긍정적인 지시문과 함께 프롬프트에 명시적인 "금지" 규칙을 추가하는 것을 의미합니다. 이러한 규칙은 내용(의료 조언 금지), 스타일(과장 표현 금지), 구조(서론 금지) 또는 동작(데이터 날조 금지)을 제한합니다. 각 규칙은 알려진 실패를 줄이기 위한 것입니다.',
         },
         {
           q: 'AI에서 네거티브 제약(네거티브 프롬프트)이란 무엇입니까?',
