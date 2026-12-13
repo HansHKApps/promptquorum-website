@@ -213,7 +213,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             },
         {
               q: 'Does negative prompting work with all AI models?',
-              a: "Yes, you can add \"do not\" rules to prompts for GPT, Claude and Gemini models, but none follows every rule every time. Anthropic advises saying what to do instead of what not to do. Test your rules on the model version you use.",
+              a: "Yes, you can add \"do not\" rules to prompts for GPT, Claude and Gemini models, but none follows every rule every time. Anthropic recommends telling the model what you want, not only what to avoid. Test your rules on the model version you use.",
             },
         {
               q: 'How many negative constraints should I use?',
@@ -252,7 +252,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         sources: {
           title: 'Sources',
           id: 'sources',
-          items: ["Schulhoff, S., et al. (2024). \"The Prompt Report\". [arXiv:2406.06608](https://arxiv.org/abs/2406.06608) — survey of prompting techniques", "Castricato, L., et al. (2024). \"Suppressing Pink Elephants with Direct Principle Feedback\". [arXiv:2402.07896](https://arxiv.org/abs/2402.07896) — study of instructing models to avoid a topic", "Anthropic. [Claude prompting best practices](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices) — vendor guidance: say what to do instead of what not to do", "OpenAI. [Prompt engineering](https://developers.openai.com/api/docs/guides/prompt-engineering) — vendor prompting guide", "Google Cloud. [Omit content using a negative prompt](https://docs.cloud.google.com/vertex-ai/generative-ai/docs/image/omit-content-using-a-negative-prompt) — negative prompts in Imagen (legacy)", "AUTOMATIC1111. [Negative prompt wiki](https://github.com/AUTOMATIC1111/stable-diffusion-webui/wiki/Negative-prompt) — how the negative prompt field works", "Black Forest Labs. [Working without negative prompts](https://docs.bfl.ai/guides/prompting_guide_t2i_negative) — FLUX has no negative prompts", "Midjourney. [No parameter](https://docs.midjourney.com/docs/no) — the --no parameter"],
+          items: ["Schulhoff, S., et al. (2024). \"The Prompt Report\". [arXiv:2406.06608](https://arxiv.org/abs/2406.06608) — survey of prompting techniques", "Castricato, L., et al. (2024). \"Suppressing Pink Elephants with Direct Principle Feedback\". [arXiv:2402.07896](https://arxiv.org/abs/2402.07896) — study of instructing models to avoid a topic", "Anthropic. [Claude prompting best practices](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices) — vendor guidance on framing instructions positively", "OpenAI. [Prompt engineering](https://developers.openai.com/api/docs/guides/prompt-engineering) — vendor prompting guide", "Google Cloud. [Omit content using a negative prompt](https://docs.cloud.google.com/vertex-ai/generative-ai/docs/image/omit-content-using-a-negative-prompt) — negative prompts in Imagen (legacy)", "AUTOMATIC1111. [Negative prompt wiki](https://github.com/AUTOMATIC1111/stable-diffusion-webui/wiki/Negative-prompt) — how the negative prompt field works", "Black Forest Labs. [Working without negative prompts](https://docs.bfl.ai/guides/prompting_guide_t2i_negative) — FLUX has no negative prompts", "Midjourney. [No parameter](https://docs.midjourney.com/docs/no) — the --no parameter"],
         },
       },
     },

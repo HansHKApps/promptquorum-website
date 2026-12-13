@@ -1,0 +1,653 @@
+
+## 2026-12-13 (vs origin/main)
+- Negative prompting covers 4 dimensions: content, style, structure and behavior
+- A \"do not\" rule works best when it names what to do instead
+- Start with 3–5 specific rules; this is a working heuristic, not a measured limit
+- State rules plainly; capital letters and threats are not needed
+- Some image tools have a separate negative input; text models only get the words in the prompt
+- PromptQuorum frameworks can hold reusable \"do not\" blocks
+- A \"do not\" rule is not a compliance or security control; check the output
+- Why Negative Prompting Matters
+- What You Can Constrain With Negative Prompts
+- Positive vs Negative Instructions
+- When the Model Ignores a \"Do Not\" Rule
+- Negative Prompts in Image Generators
+- Common Mistakes With Negative Prompting
+- Frequently Asked Questions
+- A negative prompt tells the model what to leave out
+- Say what you want first, then add a few specific \"do not\" rules
+- Stable Diffusion interfaces and Midjourney take exclusions separately; FLUX.2 does not
+- If a rule is ignored, rewrite it as the behavior you want
+- Test each rule on the model you actually use
+- Rules reduce risk but guarantee nothing
+- Negative prompting states what the output must not contain; some image tools take exclusions in a separate field, while language models can be drawn to the very thing you named.
+- Positive vs Negative Instructions
+- **Use positive instructions for direction and negative ones for specific limits.** Negative rules alone give the model no target.
+- \"Write clearly, be specific, use a professional tone\"
+- Direction, but known mistakes can return
+- New tasks with no known failures
+- \"Do not be vague, no jargon, stay on topic\"
+- No target for what to write
+- Positive plus a few negatives
+- \"Write X in tone Y; do not include Z\"
+- Direction and clear limits
+- Many \"do not\" rules, little direction
+- Conflicts and overcautious output
+- Rewrite as positive instructions
+- When the Model Ignores a \"Do Not\" Rule
+- **Rewrite the ignored rule as the result you want, then test again.** Use this table to find the likely cause.
+- Banned word still appears
+- Naming it keeps it in the context
+- Describe the wording you want instead
+- Name the format: \"write in plain paragraphs\"
+- Rule fades in a long chat
+- The rule sits far back or among many
+- Move it to the system prompt and shorten the list
+- Image shows the excluded object
+- The object is named in the main prompt
+- Use the negative input, or describe the scene without it
+- Answers turn overcautious
+- Bans are broad or numerous
+- Narrow each rule and give the reason
+- Negative Prompts in Image Generators
+- **Whether you can use a negative prompt depends on the image tool.** Check the documentation of the tool and model version you use.
+- Common starter terms are blurry, low resolution, watermark, signature, text, extra fingers and cropped. Add only the flaws you actually see; PromptQuorum has not tested this list.
+- Stable Diffusion interfaces
+- Separate negative prompt field
+- blurry, watermark, extra fingers
+- a harbor at dawn --no boats, text
+- Legacy field on some older models
+- negativePrompt: \"pepperoni\"
+- Write \"sharp focus\", not \"not blurry\"
+- Chat tools that draw images
+- Plain language in the prompt
+- a desk with a clean, empty surface
+- Start with 3–5 specific constraints. Long lists can conflict with each other or make answers overcautious. Test which rules your model follows.
+- Reusable Rules Help Reviews
+- Versioned blocks of brand, legal and safety rules show which instructions were used. They do not prove that the output followed them.
+- A long list of bans is harder to follow, and rules can conflict with each other or with the task.
+- \"Try to avoid\" or \"if possible skip\" can be read as optional.
+- State the rule plainly (\"do not\", \"never\") and add the reason. Shouting or threats are not needed.
+- GPT, Claude, and Gemini have different compliance sensitivities. A constraint that works perfectly on one may be ignored or over-applied on another.
+- Yes, you can add \"do not\" rules to prompts for GPT, Claude and Gemini models, but none follows every rule every time. Anthropic advises saying what to do instead of what not to do. Test your rules on the model version you use.
+- No. Content filtering checks and blocks output after generation. Negative prompting tells the model up front what to avoid, which can reduce unwanted output but does not block it. The two can be combined.
+- A \"do not\" rule can reduce unwanted content, but it does not guarantee it and does not make a system compliant with GDPR, HIPAA or any other law. Use output checks, access controls, contracts and legal review. This is not legal advice.
+- They complement each other: examples show the target and a few \"do not\" rules exclude known mistakes. Check that the examples do not break the rules.
+- Can I use negative prompting for creative tasks?
+- Yes. It can exclude clichés, a story structure or a type of metaphor. Keep the list short so the model still has room to vary.
+- Does negative prompting help prevent hallucinations?
+- It can help with specific cases, for example \"if you are unsure, say so instead of guessing\". It does not remove the risk. Verify important facts against sources.
+- Is negative prompting different for text and image AI?
+- Yes. Some image tools take exclusions separately: Stable Diffusion interfaces have a negative prompt field and Midjourney has --no. Others, such as FLUX.2, have none. In text models, the rule is simply part of the prompt.
+- How do I test whether my negative constraints work?
+- Run the same prompt several times and check for the excluded items. Repeat on each model you use. If a rule fails, rewrite it as the result you want.
+- What are common pitfalls in larger teams?
+- Rules that contradict each other, outdated bans nobody removes and different copies per team. Keep one versioned list and record why each rule exists.
+- True or false: telling the AI what not to do is the most effective way to refine output?
+- False as a general rule. Say what you want first. Add a \"do not\" rule for a specific, known mistake and pair it with the alternative.
+- Schulhoff, S., et al. (2024). \"The Prompt Report\". [arXiv:2406.06608](https://arxiv.org/abs/2406.06608) — survey of prompting techniques
+- Castricato, L., et al. (2024). \"Suppressing Pink Elephants with Direct Principle Feedback\". [arXiv:2402.07896](https://arxiv.org/abs/2402.07896) — study of instructing models to avoid a topic
+- Anthropic. [Claude prompting best practices](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices) — vendor guidance: say what to do instead of what not to do
+- OpenAI. [Prompt engineering](https://developers.openai.com/api/docs/guides/prompt-engineering) — vendor prompting guide
+- Google Cloud. [Omit content using a negative prompt](https://docs.cloud.google.com/vertex-ai/generative-ai/docs/image/omit-content-using-a-negative-prompt) — negative prompts in Imagen (legacy)
+- AUTOMATIC1111. [Negative prompt wiki](https://github.com/AUTOMATIC1111/stable-diffusion-webui/wiki/Negative-prompt) — how the negative prompt field works
+- Black Forest Labs. [Working without negative prompts](https://docs.bfl.ai/guides/prompting_guide_t2i_negative) — FLUX has no negative prompts
+- Midjourney. [No parameter](https://docs.midjourney.com/docs/no) — the --no parameter
+- Negatives Prompting umfasst 4 Dimensionen: Inhalt, Stil, Struktur und Verhalten
+- Eine „Nicht\"-Regel wirkt am besten, wenn sie sagt, was stattdessen zu tun ist
+- Beginnen Sie mit 3–5 konkreten Regeln; das ist eine Faustregel, keine gemessene Grenze
+- Formulieren Sie Regeln sachlich; Großbuchstaben und Drohungen sind unnötig
+- Manche Bildwerkzeuge haben ein eigenes Negativfeld; Textmodelle erhalten nur die Wörter im Prompt
+- PromptQuorum-Frameworks können wiederverwendbare „Nicht\"-Blöcke enthalten
+- Eine „Nicht\"-Regel ist keine Compliance- oder Sicherheitsmaßnahme; prüfen Sie die Ausgabe
+- **Negatives Prompting bedeutet, dem Prompt ausdrückliche „Nicht\"-Regeln hinzuzufügen: für Inhalt, Stil, Struktur und Verhalten. Kombinieren Sie 3–5 klare Einschränkungen mit positiven Anweisungen und prüfen Sie die Ausgabe.**
+- Warum Negatives Prompting Wichtig Ist
+- Was Sie Mit Negativem Prompting Einschränken Können
+- Positive und negative Anweisungen im Vergleich
+- Wenn das Modell eine „Nicht\"-Regel ignoriert
+- Negativ-Prompts in Bildgeneratoren
+- Beispiel: Ohne und Mit Negativem Prompting
+- Wann Negatives Prompting Verwenden
+- Häufige Fehler beim Negatives Prompting
+- Häufig gestellte Fragen zum Negativen Prompting
+- Ein Negativ-Prompt sagt dem Modell, was es weglassen soll
+- Sagen Sie zuerst, was Sie wollen, dann wenige konkrete „Nicht\"-Regeln
+- Stable-Diffusion-Oberflächen und Midjourney nehmen Ausschlüsse separat an; FLUX.2 nicht
+- Wird eine Regel ignoriert, formulieren Sie sie als gewünschtes Verhalten
+- Testen Sie jede Regel mit dem Modell, das Sie nutzen
+- Regeln senken das Risiko, garantieren aber nichts
+- Negatives Prompting benennt, was die Ausgabe nicht enthalten darf; manche Bildwerkzeuge haben dafür ein eigenes Feld, während Sprachmodelle gerade das Genannte aufgreifen können.
+- Positive und negative Anweisungen im Vergleich
+- **Positive Anweisungen geben die Richtung vor, negative setzen konkrete Grenzen.** Negativregeln allein geben dem Modell kein Ziel.
+- „Schreiben Sie klar, konkret und professionell\"
+- Richtung, bekannte Fehler können wiederkehren
+- Neue Aufgaben ohne bekannte Fehler
+- „Nicht vage, kein Jargon, nicht abschweifen\"
+- Positiv plus wenige Negative
+- „Schreiben Sie X im Ton Y; ohne Z\"
+- Richtung und klare Grenzen
+- Viele „Nicht\"-Regeln, wenig Richtung
+- Widersprüche und übervorsichtige Ausgaben
+- In positive Anweisungen umschreiben
+- Wenn das Modell eine „Nicht\"-Regel ignoriert
+- **Formulieren Sie die ignorierte Regel als gewünschtes Ergebnis und testen Sie erneut.** Die Tabelle hilft bei der Ursachensuche.
+- Verbotenes Wort erscheint weiter
+- Die Nennung hält es im Kontext
+- Gewünschte Formulierung beschreiben
+- Formatverbot wird ignoriert
+- Format nennen: „Schreibe in Absätzen\"
+- Regel verblasst im langen Chat
+- Sie steht weit zurück oder unter vielen
+- In den Systemprompt setzen, Liste kürzen
+- Bild zeigt das ausgeschlossene Objekt
+- Objekt wird im Hauptprompt genannt
+- Negativfeld nutzen oder Szene ohne es beschreiben
+- Antworten werden übervorsichtig
+- Verbote sind zu breit oder zu viele
+- Regeln eingrenzen und begründen
+- Negativ-Prompts in Bildgeneratoren
+- **Ob ein Negativ-Prompt möglich ist, hängt vom Bildwerkzeug ab.** Prüfen Sie die Dokumentation Ihres Werkzeugs und Modellstands.
+- Übliche Startbegriffe sind blurry, low resolution, watermark, signature, text, extra fingers und cropped. Ergänzen Sie nur Fehler, die Sie wirklich sehen; PromptQuorum hat diese Liste nicht getestet.
+- Stable-Diffusion-Oberflächen
+- Eigenes Feld für Negativ-Prompts
+- blurry, watermark, extra fingers
+- a harbor at dawn --no boats, text
+- Altfeld bei einigen älteren Modellen
+- negativePrompt: \"pepperoni\"
+- „sharp focus\" statt „not blurry\"
+- Chat-Werkzeuge mit Bildfunktion
+- Normale Sprache im Prompt
+- ein Schreibtisch mit freier, leerer Fläche
+- Negatives Prompting ist eine grundlegende Technik zur Steuerung von KI-Ausgaben durch explizite „Nicht-Tun"-Regeln. Im Gegensatz zu positiven Anweisungen (die sagen, was zu tun ist) definieren negative Anweisungen, was zu vermeiden ist—und ergänzen diese. In der Praxis arbeiten positive und negative
+- Beginnen Sie mit 3–5 konkreten Einschränkungen. Lange Listen können sich widersprechen oder übervorsichtig machen. Testen Sie, welchen Regeln Ihr Modell folgt.
+- Wiederverwendbare Regeln helfen bei Prüfungen
+- Versionierte Blöcke mit Marken-, Rechts- und Sicherheitsregeln zeigen, welche Anweisungen galten. Sie belegen nicht, dass die Ausgabe sie befolgt hat.
+- Eine lange Verbotsliste ist schwerer zu befolgen, und Regeln können sich gegenseitig oder der Aufgabe widersprechen.
+- „Versuchen Sie zu vermeiden\" oder „wenn möglich\" kann als optional gelesen werden.
+- Formulieren Sie klar („nicht\", „niemals\") und nennen Sie den Grund. Großschreibung oder Drohungen sind unnötig.
+- GPT, Claude und Gemini reagieren unterschiedlich empfindlich auf Einschränkungen. Was auf einem Modell perfekt funktioniert, wird auf einem anderen ignoriert oder überzogen angewendet.
+- Häufig gestellte Fragen zum Negativen Prompting
+- **Kurze Antworten zu Definition, Einsatz, Grenzen und Datenschutz beim Negativen Prompting.**
+- Ja, „Nicht\"-Regeln lassen sich in Prompts für GPT-, Claude- und Gemini-Modelle verwenden, aber keines befolgt jede Regel jedes Mal. Anthropic rät, zu sagen, was zu tun ist, statt was nicht. Testen Sie mit Ihrem Modellstand.
+- Eine „Nicht\"-Regel kann unerwünschte Inhalte verringern, garantiert das aber nicht und macht kein System DSGVO-konform. Nehmen Sie keine personenbezogenen Daten in die Regeln auf und nutzen Sie Ausgabeprüfungen, Zugriffskontrollen, Verträge und rechtliche Prüfung. Dies ist keine Rechtsberatung.
+- Was passiert, wenn ich Negatives Prompting mit Few-Shot-Beispielen kombiniere?
+- Beides ergänzt sich: Beispiele zeigen das Ziel, wenige „Nicht\"-Regeln schließen bekannte Fehler aus. Prüfen Sie, dass Beispiele den Regeln nicht widersprechen.
+- Ja. Manche Bildwerkzeuge nehmen Ausschlüsse separat an: Stable-Diffusion-Oberflächen haben ein Negativfeld, Midjourney hat --no. Andere wie FLUX.2 haben keines. Bei Textmodellen ist die Regel Teil des Prompts.
+- Häufige Probleme sind widersprüchliche Regeln, veraltete Verbote, die niemand entfernt, und abweichende Kopien je Team. Führen Sie eine versionierte Liste und halten Sie den Grund jeder Regel fest.
+- Wahr oder falsch: Der KI zu sagen, was sie nicht tun soll, verbessert die Ausgabe am wirksamsten?
+- Als allgemeine Regel falsch. Sagen Sie zuerst, was Sie wollen. Ergänzen Sie eine „Nicht\"-Regel für einen bekannten Fehler und nennen Sie die Alternative.
+- Schulhoff, S., et al. (2024). \"The Prompt Report\". [arXiv:2406.06608](https://arxiv.org/abs/2406.06608) — Übersicht über Prompting-Techniken
+- Castricato, L., et al. (2024). \"Suppressing Pink Elephants with Direct Principle Feedback\". [arXiv:2402.07896](https://arxiv.org/abs/2402.07896) — Studie zum Vermeiden eines Themas
+- Anthropic. [Claude prompting best practices](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices) — Herstellerhinweis: sagen, was zu tun ist
+- OpenAI. [Prompt engineering](https://developers.openai.com/api/docs/guides/prompt-engineering) — Prompting-Leitfaden des Herstellers
+- Google Cloud. [Omit content using a negative prompt](https://docs.cloud.google.com/vertex-ai/generative-ai/docs/image/omit-content-using-a-negative-prompt) — Negativ-Prompts in Imagen (Altfunktion)
+- AUTOMATIC1111. [Negative prompt wiki](https://github.com/AUTOMATIC1111/stable-diffusion-webui/wiki/Negative-prompt) — Funktionsweise des Negativfelds
+- Black Forest Labs. [Working without negative prompts](https://docs.bfl.ai/guides/prompting_guide_t2i_negative) — FLUX kennt keine Negativ-Prompts
+- Midjourney. [No parameter](https://docs.midjourney.com/docs/no) — der Parameter --no
+- El negative prompting abarca 4 dimensiones: contenido, estilo, estructura y comportamiento
+- Una regla «no hagas» funciona mejor si dice qué hacer en su lugar
+- Empieza con 3–5 reglas concretas; es una orientación práctica, no un límite medido
+- Escribe las reglas con sencillez; no hacen falta mayúsculas ni amenazas
+- Algunas herramientas de imagen tienen un campo negativo aparte; un modelo de texto solo recibe las palabras
+- Los frameworks de PromptQuorum pueden guardar bloques «no hagas» reutilizables
+- Una regla «no hagas» no es un control de cumplimiento ni de seguridad; revisa la salida
+- Por qué importa el negative prompting
+- Qué puedes restringir con los prompts negativos
+- Instrucciones positivas frente a negativas
+- Cuando el modelo ignora una regla «no»
+- Prompts negativos en generadores de imágenes
+- Cuándo usar el negative prompting
+- Errores comunes con el negative prompting
+- Un prompt negativo le dice al modelo qué dejar fuera
+- Di primero lo que quieres y añade pocas reglas «no» concretas
+- Las interfaces de Stable Diffusion y Midjourney aceptan exclusiones aparte; FLUX.2 no
+- Si se ignora una regla, reescríbela como el comportamiento deseado
+- Prueba cada regla en el modelo que usas
+- Las reglas reducen el riesgo, pero no garantizan nada
+- El negative prompting indica qué no debe contener la salida; algunas herramientas de imagen tienen un campo aparte, mientras que un modelo de lenguaje puede fijarse justo en lo que nombraste.
+- Instrucciones positivas frente a negativas
+- **Las instrucciones positivas marcan la dirección y las negativas ponen límites concretos.** Solo con prohibiciones, el modelo no tiene objetivo.
+- «Escribe claro, concreto y profesional»
+- Dirección, pero pueden volver errores conocidos
+- Tareas nuevas sin fallos conocidos
+- «No seas vago, sin jerga, no te desvíes»
+- Sin objetivo de escritura
+- Positivo y pocos negativos
+- «Escribe X en tono Y; sin Z»
+- Dirección y límites claros
+- Lista larga de prohibiciones
+- Muchas reglas «no», poca dirección
+- Contradicciones y respuestas demasiado cautas
+- Cuando el modelo ignora una regla «no»
+- **Reescribe la regla ignorada como el resultado que quieres y vuelve a probar.** La tabla ayuda a encontrar la causa.
+- La palabra prohibida sigue saliendo
+- Nombrarla la mantiene en el contexto
+- Describir la redacción deseada
+- Se ignora la prohibición de formato
+- Solo se dice lo prohibido
+- Nombrar el formato: «escribe en párrafos»
+- La regla se pierde en un chat largo
+- Está muy atrás o entre muchas
+- Ponerla en el prompt de sistema y acortar la lista
+- La imagen muestra el objeto excluido
+- El objeto aparece en el prompt principal
+- Usar el campo negativo o describir la escena sin él
+- Respuestas demasiado cautas
+- Prohibiciones amplias o numerosas
+- Acotar cada regla y explicar el motivo
+- Prompts negativos en generadores de imágenes
+- **Que puedas usar un prompt negativo depende de la herramienta de imagen.** Consulta la documentación de tu herramienta y versión de modelo.
+- Términos iniciales habituales: blurry, low resolution, watermark, signature, text, extra fingers, cropped. Añade solo los defectos que veas; PromptQuorum no ha probado esta lista.
+- Interfaces de Stable Diffusion
+- Campo de prompt negativo aparte
+- blurry, watermark, extra fingers
+- a harbor at dawn --no boats, text
+- Campo heredado en algunos modelos antiguos
+- negativePrompt: \"pepperoni\"
+- «sharp focus» en vez de «not blurry»
+- Lenguaje normal en el prompt
+- un escritorio con la superficie limpia y vacía
+- Empieza con 3–5 restricciones concretas. Las listas largas pueden contradecirse o volver las respuestas demasiado cautas. Prueba qué reglas sigue tu modelo.
+- Las reglas reutilizables ayudan en las revisiones
+- Los bloques versionados de reglas de marca, legales y de seguridad muestran qué instrucciones se usaron. No prueban que la salida las cumpliera.
+- Una lista larga de prohibiciones es más difícil de seguir, y las reglas pueden chocar entre sí o con la tarea.
+- «Intenta evitar» o «si es posible» puede leerse como opcional.
+- Di la regla con claridad («no», «nunca») y añade el motivo. No hacen falta gritos ni amenazas.
+- GPT, Claude y Gemini tienen diferentes sensibilidades de cumplimiento. Una constraint que funciona perfectamente en uno puede ignorarse o sobre-aplicarse en otro.
+- Sí, puedes usar reglas «no» con modelos GPT, Claude y Gemini, pero ninguno las cumple siempre. Anthropic aconseja decir qué hacer en lugar de qué no hacer. Pruébalas en tu versión del modelo.
+- No. El filtrado de contenido revisa y bloquea la salida después de generarla. El negative prompting indica de antemano qué evitar; puede reducir salidas no deseadas, pero no las bloquea. Se pueden combinar.
+- Una regla «no» puede reducir el contenido no deseado, pero no lo garantiza ni hace que un sistema cumpla el RGPD u otra ley. Usa revisión de salidas, control de accesos, contratos y revisión legal. Esto no es asesoramiento legal.
+- Se complementan: los ejemplos muestran el objetivo y unas pocas reglas «no» excluyen errores conocidos. Comprueba que los ejemplos no incumplan las reglas.
+- ¿Puedo usar negative prompting en tareas creativas?
+- Sí. Sirve para excluir clichés, una estructura narrativa o un tipo de metáfora. Mantén la lista corta para que el modelo pueda variar.
+- ¿El negative prompting ayuda a evitar alucinaciones?
+- Ayuda en casos concretos, por ejemplo «si no estás seguro, dilo en vez de adivinar». No elimina el riesgo. Verifica los datos importantes.
+- ¿Cambia el negative prompting entre texto e imagen?
+- Sí. Algunas herramientas de imagen reciben las exclusiones aparte: las interfaces de Stable Diffusion tienen un campo negativo y Midjourney tiene --no. Otras, como FLUX.2, no. En un modelo de texto, la regla es parte del prompt.
+- ¿Cómo compruebo que mis restricciones funcionan?
+- Ejecuta el mismo prompt varias veces y busca lo excluido. Repite en cada modelo. Si una regla falla, reescríbela como el resultado que quieres.
+- ¿Qué problemas son habituales en equipos grandes?
+- Reglas contradictorias, prohibiciones antiguas que nadie quita y copias distintas por equipo. Mantén una lista versionada y anota el motivo de cada regla.
+- ¿Verdadero o falso: decir a la IA qué no hacer es lo más eficaz para afinar la salida?
+- Falso como norma general. Di primero lo que quieres. Añade una regla «no» para un error conocido, con la alternativa.
+- Schulhoff, S., et al. (2024). \"The Prompt Report\". [arXiv:2406.06608](https://arxiv.org/abs/2406.06608) — estudio general de técnicas de prompting
+- Castricato, L., et al. (2024). \"Suppressing Pink Elephants with Direct Principle Feedback\". [arXiv:2402.07896](https://arxiv.org/abs/2402.07896) — estudio sobre evitar un tema
+- Anthropic. [Claude prompting best practices](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices) — guía del proveedor: decir qué hacer
+- OpenAI. [Prompt engineering](https://developers.openai.com/api/docs/guides/prompt-engineering) — guía de prompting del proveedor
+- Google Cloud. [Omit content using a negative prompt](https://docs.cloud.google.com/vertex-ai/generative-ai/docs/image/omit-content-using-a-negative-prompt) — prompts negativos en Imagen (heredado)
+- AUTOMATIC1111. [Negative prompt wiki](https://github.com/AUTOMATIC1111/stable-diffusion-webui/wiki/Negative-prompt) — cómo funciona el campo negativo
+- Black Forest Labs. [Working without negative prompts](https://docs.bfl.ai/guides/prompting_guide_t2i_negative) — FLUX no admite prompts negativos
+- Midjourney. [No parameter](https://docs.midjourney.com/docs/no) — el parámetro --no
+- يشمل البرومبت السلبي 4 أبعاد: المحتوى والأسلوب والبنية والسلوك
+- تكون قاعدة «لا تفعل» أفضل عندما تذكر ما يجب فعله بدلاً منها
+- ابدأ بـ3–5 قواعد محددة؛ هذه قاعدة عملية وليست حداً مقاساً
+- اكتب القواعد ببساطة؛ لا حاجة إلى التهديد أو المبالغة
+- لبعض أدوات الصور حقل سلبي مستقل؛ أما النموذج النصي فلا يتلقى إلا الكلمات
+- يمكن لأطر PromptQuorum حفظ كتل «لا تفعل» قابلة لإعادة الاستخدام
+- قاعدة «لا تفعل» ليست ضابط امتثال أو أمان؛ افحص المخرجات
+- لماذا يهم البرومبت السلبي
+- ما الذي يمكنك تقييده بالبرومبتات السلبية
+- التعليمات الإيجابية مقابل السلبية
+- عندما يتجاهل النموذج قاعدة «لا تفعل»
+- البرومبت السلبي في مولدات الصور
+- الأخطاء الشائعة في البرومبت السلبي
+- البرومبت السلبي يخبر النموذج بما يتركه
+- قل أولاً ما تريد ثم أضف قواعد قليلة ومحددة
+- واجهات Stable Diffusion وMidjourney تقبل الاستثناءات منفصلة، وFLUX.2 لا يقبلها
+- إذا تجاهل النموذج قاعدة فأعد صياغتها كسلوك مطلوب
+- اختبر كل قاعدة على النموذج الذي تستخدمه
+- القواعد تقلل المخاطر لكنها لا تضمن شيئاً
+- يحدد البرومبت السلبي ما يجب ألا تحتويه المخرجات؛ لبعض أدوات الصور حقل مخصص لذلك، بينما قد ينجذب النموذج اللغوي إلى ما سميته تحديداً.
+- التعليمات الإيجابية مقابل السلبية
+- **التعليمات الإيجابية تحدد الاتجاه والسلبية تضع حدوداً محددة.** مع المحظورات وحدها لا يملك النموذج هدفاً.
+- «اكتب بوضوح وتحديد ونبرة مهنية»
+- اتجاه، وقد تعود أخطاء معروفة
+- مهام جديدة بلا أخطاء معروفة
+- «لا غموض ولا مصطلحات ولا خروج عن الموضوع»
+- أعد الصياغة بصيغة إيجابية
+- عندما يتجاهل النموذج قاعدة «لا تفعل»
+- **أعد صياغة القاعدة المتجاهلة كنتيجة مطلوبة ثم اختبر مجدداً.** يساعد الجدول على معرفة السبب.
+- الكلمة المحظورة ما زالت تظهر
+- سمّ التنسيق: «اكتب في فقرات»
+- القاعدة تضعف في محادثة طويلة
+- ضعها في برومبت النظام وقصّر القائمة
+- الصورة تُظهر العنصر المستبعد
+- العنصر مذكور في البرومبت الأساسي
+- استخدم الحقل السلبي أو صف المشهد دونه
+- ضيّق كل قاعدة واذكر السبب
+- البرومبت السلبي في مولدات الصور
+- **إمكانية استخدام برومبت سلبي تعتمد على أداة الصور.** راجع وثائق أداتك وإصدار النموذج.
+- كلمات بداية شائعة: blurry, low resolution, watermark, signature, text, extra fingers, cropped. أضف العيوب التي تراها فعلاً فقط؛ لم يختبر PromptQuorum هذه القائمة.
+- حقل مستقل للبرومبت السلبي
+- blurry, watermark, extra fingers
+- a harbor at dawn --no boats, text
+- حقل قديم في بعض النماذج الأقدم
+- negativePrompt: \"pepperoni\"
+- «sharp focus» بدل «not blurry»
+- ابدأ بـ3–5 قيود محددة. القوائم الطويلة قد تتعارض أو تجعل الردود حذرة أكثر من اللازم. اختبر القواعد التي يتبعها نموذجك.
+- القواعد القابلة لإعادة الاستخدام تسهّل المراجعة
+- كتل القواعد ذات الإصدارات تبين التعليمات المستخدمة، لكنها لا تثبت أن المخرجات التزمت بها.
+- قائمة الحظر الطويلة أصعب في الاتباع، وقد تتعارض القواعد مع بعضها أو مع المهمة.
+- عبارة «حاول تجنب» أو «إن أمكن» قد تُفهم على أنها اختيارية.
+- اذكر القاعدة بوضوح («لا»، «أبداً») مع سببها. لا حاجة إلى التهديد.
+- GPT وClaude وGemini لها حساسيات امتثال مختلفة. قيد يعمل بشكل مثالي في أحدها قد يُهمَل أو يُطبَّق بإفراط في آخر.
+- نعم، يمكن استخدام قواعد «لا تفعل» مع نماذج GPT وClaude وGemini، لكن لا يلتزم أي منها بكل قاعدة دائماً. تنصح Anthropic بذكر ما يجب فعله بدل ما لا يجب. اختبرها على إصدارك.
+- لا. تصفية المحتوى تفحص المخرجات وتحجبها بعد توليدها. أما البرومبت السلبي فيخبر النموذج مسبقاً بما يتجنبه، وقد يقلل المخرجات غير المرغوبة لكنه لا يحجبها. ويمكن الجمع بينهما.
+- قد تقلل قاعدة «لا تفعل» المحتوى غير المرغوب لكنها لا تضمن ذلك ولا تجعل النظام ممتثلاً لنظام حماية البيانات الشخصية أو أي قانون. استخدم فحص المخرجات وضوابط الوصول والعقود والمراجعة القانونية. هذا ليس استشارة قانونية.
+- يكمل أحدهما الآخر: الأمثلة تبين الهدف، وقواعد حظر قليلة تستبعد الأخطاء المعروفة. تأكد من أن الأمثلة لا تخالف القواعد.
+- هل يمكن استخدام البرومبت السلبي في المهام الإبداعية؟
+- نعم، لاستبعاد العبارات المبتذلة أو بنية سردية أو نوع من الاستعارات. اجعل القائمة قصيرة ليبقى مجال للتنوع.
+- هل يساعد البرومبت السلبي على منع الهلوسة؟
+- يساعد في حالات محددة، مثل «إذا لم تكن متأكداً فقل ذلك ولا تخمّن». لا يزيل الخطر، فتحقق من المعلومات المهمة.
+- هل يختلف البرومبت السلبي بين النص والصور؟
+- نعم. بعض أدوات الصور تستقبل الاستثناءات منفصلة: لواجهات Stable Diffusion حقل سلبي ولدى Midjourney المعامل --no، بينما لا يدعم FLUX.2 ذلك. في النماذج النصية تكون القاعدة جزءاً من البرومبت.
+- كيف أختبر أن القيود السلبية تعمل؟
+- شغّل البرومبت نفسه عدة مرات وابحث عن المستبعد، وكرر ذلك على كل نموذج. إذا فشلت قاعدة فأعد صياغتها كنتيجة مطلوبة.
+- ما المشكلات الشائعة في الفرق الكبيرة؟
+- قواعد متعارضة، ومحظورات قديمة لا يحذفها أحد، ونسخ مختلفة لكل فريق. احتفظ بقائمة ذات إصدارات وسجّل سبب كل قاعدة.
+- صح أم خطأ: إخبار الذكاء الاصطناعي بما لا يفعله هو أنجع طريقة لتحسين المخرجات؟
+- خطأ كقاعدة عامة. قل أولاً ما تريد، ثم أضف قاعدة حظر لخطأ معروف مع ذكر البديل.
+- Schulhoff, S., et al. (2024). \"The Prompt Report\". [arXiv:2406.06608](https://arxiv.org/abs/2406.06608) — مسح لأساليب كتابة البرومبت
+- Castricato, L., et al. (2024). \"Suppressing Pink Elephants with Direct Principle Feedback\". [arXiv:2402.07896](https://arxiv.org/abs/2402.07896) — دراسة حول تجنب موضوع معين
+- Anthropic. [Claude prompting best practices](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices) — إرشاد المزود: اذكر ما يجب فعله
+- OpenAI. [Prompt engineering](https://developers.openai.com/api/docs/guides/prompt-engineering) — دليل المزود لكتابة البرومبت
+- Google Cloud. [Omit content using a negative prompt](https://docs.cloud.google.com/vertex-ai/generative-ai/docs/image/omit-content-using-a-negative-prompt) — البرومبت السلبي في Imagen (ميزة قديمة)
+- AUTOMATIC1111. [Negative prompt wiki](https://github.com/AUTOMATIC1111/stable-diffusion-webui/wiki/Negative-prompt) — طريقة عمل الحقل السلبي
+- Black Forest Labs. [Working without negative prompts](https://docs.bfl.ai/guides/prompting_guide_t2i_negative) — FLUX لا يدعم البرومبت السلبي
+- Midjourney. [No parameter](https://docs.midjourney.com/docs/no) — المعامل --no
+- O negative prompting abrange 4 dimensões: conteúdo, estilo, estrutura e comportamento
+- Uma regra \"não faça\" funciona melhor quando diz o que fazer no lugar
+- Comece com 3–5 regras específicas; é uma orientação prática, não um limite medido
+- Escreva as regras com simplicidade; maiúsculas e ameaças são desnecessárias
+- Algumas ferramentas de imagem têm um campo negativo separado; um modelo de texto recebe apenas as palavras
+- Os frameworks do PromptQuorum podem guardar blocos \"não faça\" reutilizáveis
+- Uma regra \"não faça\" não é controle de conformidade nem de segurança; confira a saída
+- Por que o negative prompting importa
+- O que você pode restringir com prompts negativos
+- Instruções positivas e negativas comparadas
+- Quando o modelo ignora uma regra \"não\"
+- Prompts negativos em geradores de imagem
+- Erros comuns com o negative prompting
+- Um prompt negativo diz ao modelo o que deixar de fora
+- Diga primeiro o que você quer e acrescente poucas regras \"não\" específicas
+- Interfaces do Stable Diffusion e o Midjourney aceitam exclusões à parte; o FLUX.2 não
+- Se uma regra for ignorada, reescreva-a como o comportamento desejado
+- Teste cada regra no modelo que você usa
+- Regras reduzem o risco, mas não garantem nada
+- O negative prompting indica o que a saída não deve conter; algumas ferramentas de imagem têm um campo separado, enquanto um modelo de linguagem pode se prender justamente ao que você citou.
+- Instruções positivas e negativas comparadas
+- **Instruções positivas dão a direção e as negativas impõem limites específicos.** Só com proibições, o modelo fica sem objetivo.
+- \"Escreva com clareza, detalhe e tom profissional\"
+- Direção, mas erros conhecidos podem voltar
+- Tarefas novas sem falhas conhecidas
+- \"Não seja vago, sem jargão, não fuja do tema\"
+- Positivo e poucos negativos
+- \"Escreva X no tom Y; sem Z\"
+- Lista longa de proibições
+- Muitas regras \"não\", pouca direção
+- Contradições e respostas cautelosas demais
+- Reescrever de forma positiva
+- Quando o modelo ignora uma regra \"não\"
+- **Reescreva a regra ignorada como o resultado desejado e teste de novo.** A tabela ajuda a achar a causa.
+- A palavra proibida continua aparecendo
+- Citá-la a mantém no contexto
+- Descrever a redação desejada
+- A proibição de formato é ignorada
+- Nomear o formato: \"escreva em parágrafos\"
+- A regra se perde em conversa longa
+- Está muito atrás ou entre muitas
+- Colocar no prompt de sistema e encurtar a lista
+- A imagem mostra o objeto excluído
+- O objeto está citado no prompt principal
+- Usar o campo negativo ou descrever a cena sem ele
+- Respostas cautelosas demais
+- Proibições amplas ou numerosas
+- Restringir cada regra e explicar o motivo
+- Prompts negativos em geradores de imagem
+- **Poder usar um prompt negativo depende da ferramenta de imagem.** Consulte a documentação da sua ferramenta e versão do modelo.
+- Termos iniciais comuns: blurry, low resolution, watermark, signature, text, extra fingers, cropped. Acrescente só os defeitos que você vê; o PromptQuorum não testou esta lista.
+- Interfaces do Stable Diffusion
+- Campo de prompt negativo separado
+- blurry, watermark, extra fingers
+- a harbor at dawn --no boats, text
+- Campo legado em alguns modelos antigos
+- negativePrompt: \"pepperoni\"
+- \"sharp focus\" em vez de \"not blurry\"
+- Linguagem comum no prompt
+- uma mesa com a superfície limpa e vazia
+- Comece com 3–5 restrições específicas. Listas longas podem se contradizer ou deixar as respostas cautelosas demais. Teste quais regras seu modelo segue.
+- Regras reutilizáveis ajudam nas revisões
+- Blocos versionados de regras de marca, jurídicas e de segurança mostram quais instruções foram usadas. Não provam que a saída as cumpriu.
+- Uma lista longa de proibições é mais difícil de seguir, e as regras podem conflitar entre si ou com a tarefa.
+- \"Tente evitar\" ou \"se possível\" pode ser lido como opcional.
+- Diga a regra com clareza (\"não\", \"nunca\") e acrescente o motivo. Não é preciso gritar nem ameaçar.
+- GPT, Claude e Gemini têm diferentes sensibilidades de conformidade. Uma restrição que funciona perfeitamente em um pode ser ignorada ou super-aplicada em outro.
+- Sim, você pode usar regras \"não\" com modelos GPT, Claude e Gemini, mas nenhum as cumpre sempre. A Anthropic recomenda dizer o que fazer em vez do que não fazer. Teste na sua versão do modelo.
+- Não. A filtragem de conteúdo verifica e bloqueia a saída depois de gerada. O negative prompting diz antes o que evitar; pode reduzir saídas indesejadas, mas não as bloqueia. Os dois podem ser combinados.
+- Uma regra \"não\" pode reduzir conteúdo indesejado, mas não garante isso nem torna um sistema adequado à LGPD ou a outra lei. Use revisão das saídas, controle de acesso, contratos e análise jurídica. Isto não é aconselhamento jurídico.
+- Eles se complementam: os exemplos mostram o alvo e poucas regras \"não\" excluem erros conhecidos. Confira se os exemplos não violam as regras.
+- Posso usar negative prompting em tarefas criativas?
+- Sim. Serve para excluir clichês, uma estrutura narrativa ou um tipo de metáfora. Mantenha a lista curta para o modelo poder variar.
+- O negative prompting ajuda a evitar alucinações?
+- Ajuda em casos específicos, por exemplo \"se não tiver certeza, diga em vez de adivinhar\". Não elimina o risco. Verifique os fatos importantes.
+- O negative prompting é diferente em texto e imagem?
+- Sim. Algumas ferramentas de imagem recebem as exclusões à parte: interfaces do Stable Diffusion têm um campo negativo e o Midjourney tem --no. Outras, como o FLUX.2, não têm. Em um modelo de texto, a regra faz parte do prompt.
+- Como testo se minhas restrições funcionam?
+- Rode o mesmo prompt várias vezes e procure o que foi excluído. Repita em cada modelo. Se uma regra falhar, reescreva-a como o resultado desejado.
+- Quais problemas são comuns em equipes grandes?
+- Regras contraditórias, proibições antigas que ninguém remove e cópias diferentes por equipe. Mantenha uma lista versionada e registre o motivo de cada regra.
+- Verdadeiro ou falso: dizer à IA o que não fazer é o jeito mais eficaz de refinar a saída?
+- Falso como regra geral. Diga primeiro o que você quer. Acrescente uma regra \"não\" para um erro conhecido, com a alternativa.
+- Schulhoff, S., et al. (2024). \"The Prompt Report\". [arXiv:2406.06608](https://arxiv.org/abs/2406.06608) — levantamento de técnicas de prompting
+- Castricato, L., et al. (2024). \"Suppressing Pink Elephants with Direct Principle Feedback\". [arXiv:2402.07896](https://arxiv.org/abs/2402.07896) — estudo sobre evitar um tema
+- Anthropic. [Claude prompting best practices](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices) — orientação do fornecedor: dizer o que fazer
+- OpenAI. [Prompt engineering](https://developers.openai.com/api/docs/guides/prompt-engineering) — guia de prompting do fornecedor
+- Google Cloud. [Omit content using a negative prompt](https://docs.cloud.google.com/vertex-ai/generative-ai/docs/image/omit-content-using-a-negative-prompt) — prompts negativos no Imagen (legado)
+- AUTOMATIC1111. [Negative prompt wiki](https://github.com/AUTOMATIC1111/stable-diffusion-webui/wiki/Negative-prompt) — como funciona o campo negativo
+- Black Forest Labs. [Working without negative prompts](https://docs.bfl.ai/guides/prompting_guide_t2i_negative) — FLUX não tem prompts negativos
+- Midjourney. [No parameter](https://docs.midjourney.com/docs/no) — o parâmetro --no
+- Guidage négatif : règles « ne pas » pour mots, sujets et formats. 4 catégories, exemples, outils d'image et solutions quand une règle est ignorée.
+- Le guidage négatif couvre 4 dimensions : contenu, ton, structure et comportement
+- Une règle « ne pas » fonctionne mieux si elle dit quoi faire à la place
+- Commencez avec 3 à 5 règles précises ; c'est un repère pratique, pas une limite mesurée
+- Formulez les règles simplement ; majuscules et menaces sont inutiles
+- Certains outils d'image ont un champ négatif distinct ; un modèle de texte ne reçoit que les mots
+- Les frameworks PromptQuorum peuvent contenir des blocs « ne pas » réutilisables
+- Une règle « ne pas » n'est pas un contrôle de conformité ou de sécurité ; vérifiez la sortie
+- Quand le modèle ignore une règle « ne pas »
+- Prompts négatifs dans les générateurs d'images
+- Erreurs fréquentes avec le prompting négatif
+- Le guidage négatif indique ce que la sortie ne doit pas contenir ; certains outils d'image ont un champ prévu pour cela, tandis qu'un modèle de langage peut reprendre ce que vous avez nommé.
+- Notez les sorties que vous ne voulez plus revoir. Chaque entrée peut devenir une règle « ne pas », accompagnée de la formulation voulue.
+- Dans les domaines réglementés (finance, santé, droit), des règles « ne pas » aident à limiter certaines formulations, mais ne remplacent ni la revue juridique ni le contrôle des sorties.
+- Direction, mais les erreurs connues peuvent revenir
+- Direction et limites claires
+- Contradictions et excès de prudence
+- Quand le modèle ignore une règle « ne pas »
+- **Reformulez la règle ignorée comme le résultat voulu, puis testez à nouveau.** Le tableau aide à trouver la cause probable.
+- Le mot interdit apparaît encore
+- Le nommer le garde dans le contexte
+- Décrire la formulation voulue
+- Interdiction de format ignorée
+- Seule l'interdiction est donnée
+- Nommer le format : « rédige en paragraphes »
+- La règle s'efface dans un long échange
+- Elle est loin en arrière ou noyée
+- La placer dans le prompt système, raccourcir la liste
+- L'image montre l'objet exclu
+- L'objet est nommé dans le prompt principal
+- Utiliser le champ négatif ou décrire la scène sans lui
+- Interdictions larges ou nombreuses
+- Préciser chaque règle et donner la raison
+- Prompts négatifs dans les générateurs d'images
+- **La possibilité d'un prompt négatif dépend de l'outil d'image.** Consultez la documentation de votre outil et de votre version de modèle.
+- Termes de départ courants : blurry, low resolution, watermark, signature, text, extra fingers, cropped. N'ajoutez que les défauts observés ; PromptQuorum n'a pas testé cette liste.
+- Interfaces Stable Diffusion
+- Champ de prompt négatif distinct
+- blurry, watermark, extra fingers
+- a harbor at dawn --no boats, text
+- Champ hérité sur d'anciens modèles
+- negativePrompt: \"pepperoni\"
+- « sharp focus » au lieu de « not blurry »
+- Assistants qui créent des images
+- Langage courant dans le prompt
+- un bureau à la surface nette et vide
+- Commencez avec 3 à 5 contraintes précises. Les longues listes peuvent se contredire ou rendre les réponses trop prudentes. Testez ce que suit votre modèle.
+- Des règles réutilisables facilitent les revues
+- Des blocs versionnés de règles de marque, juridiques et de sécurité montrent les consignes utilisées. Ils ne prouvent pas que la sortie les a suivies.
+- Une longue liste d'interdictions est plus difficile à suivre, et les règles peuvent se contredire ou contredire la tâche.
+- « Essaie d'éviter » ou « si possible » peut être lu comme facultatif.
+- Formulez clairement (« ne pas », « jamais ») et donnez la raison. Inutile de crier ou de menacer.
+- GPT, Claude et Gemini n\'ont pas la même sensibilité aux contraintes. Une contrainte qui fonctionne parfaitement sur l\'un peut être ignorée ou sur-appliquée sur un autre.
+- Oui, des règles « ne pas » peuvent être utilisées avec les modèles GPT, Claude et Gemini, mais aucun ne les suit toutes à chaque fois. Anthropic conseille de dire quoi faire plutôt que quoi ne pas faire. Testez avec votre version de modèle.
+- Le guidage négatif suffit-il pour la conformité (RGPD) ?
+- Une règle « ne pas » peut réduire les contenus indésirables, sans le garantir, et ne rend aucun système conforme au RGPD. Vérifiez les sorties, contrôlez les accès, encadrez les contrats et faites une revue juridique. Ceci n'est pas un conseil juridique.
+- Que se passe-t-il si je combine guidage négatif et exemples few-shot ?
+- Les deux se complètent : les exemples montrent la cible, quelques règles « ne pas » excluent les erreurs connues. Vérifiez que les exemples ne contredisent pas les règles.
+- Oui. Certains outils d'image prennent les exclusions à part : les interfaces Stable Diffusion ont un champ négatif et Midjourney a --no. D'autres, comme FLUX.2, n'en ont pas. Dans un modèle de texte, la règle fait partie du prompt.
+- Les pièges fréquents sont les règles contradictoires, les interdictions périmées que personne ne retire et des copies différentes selon les équipes. Tenez une liste versionnée et notez la raison de chaque règle.
+- Vrai ou faux : dire à l'IA quoi ne pas faire est le moyen le plus efficace d'affiner la sortie ?
+- Faux en règle générale. Dites d'abord ce que vous voulez. Ajoutez une règle « ne pas » pour une erreur connue, avec l'alternative.
+- Schulhoff, S., et al. (2024). \"The Prompt Report\". [arXiv:2406.06608](https://arxiv.org/abs/2406.06608) — panorama des techniques de prompting
+- Castricato, L., et al. (2024). \"Suppressing Pink Elephants with Direct Principle Feedback\". [arXiv:2402.07896](https://arxiv.org/abs/2402.07896) — étude sur l'évitement d'un sujet
+- Anthropic. [Claude prompting best practices](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices) — conseil de l'éditeur : dire quoi faire
+- OpenAI. [Prompt engineering](https://developers.openai.com/api/docs/guides/prompt-engineering) — guide de prompting de l'éditeur
+- Google Cloud. [Omit content using a negative prompt](https://docs.cloud.google.com/vertex-ai/generative-ai/docs/image/omit-content-using-a-negative-prompt) — prompts négatifs dans Imagen (hérité)
+- AUTOMATIC1111. [Negative prompt wiki](https://github.com/AUTOMATIC1111/stable-diffusion-webui/wiki/Negative-prompt) — fonctionnement du champ négatif
+- Black Forest Labs. [Working without negative prompts](https://docs.bfl.ai/guides/prompting_guide_t2i_negative) — FLUX sans prompt négatif
+- Midjourney. [No parameter](https://docs.midjourney.com/docs/no) — le paramètre --no
+- ネガティブプロンプトとは何か：禁止ワード・話題・形式の指定方法を4分類と実例で解説。画像ツールでの使い方と、守られないときの対処も。
+- ネガティブプロンプティングは、内容・スタイル・構造・振る舞いの4つの次元を扱います
+- 「しないで」というルールは、代わりにすべきことを示すと効果的です
+- まずは具体的なルール3～5個から始めます。これは経験則であり、測定された上限ではありません
+- ルールは平易に書きます。大文字や脅し文句は不要です
+- 一部の画像ツールには専用のネガティブ入力欄があります。テキストモデルに渡るのはプロンプトの言葉だけです
+- PromptQuorumのフレームワークには、再利用できる禁止ルールのブロックを保存できます
+- 禁止ルールはコンプライアンスやセキュリティの管理策ではありません。出力を確認してください
+- ネガティブプロンプティングは出力に含めてはいけないものを指定する手法です。画像ツールには専用欄を持つものがある一方、言語モデルは名指しした内容に引っ張られることがあります。
+- 二度と見たくない出力を記録しておきましょう。各項目は、望ましい表現を添えた禁止ルールにできます。
+- 規制対象分野（金融・医療・法律）では、禁止ルールは特定の表現を抑える助けになりますが、法務レビューや出力確認の代わりにはなりません。
+- **守られないルールは「望む結果」に書き換えて、もう一度試します。** 原因の見当をつけるには次の表を使います。
+- **ネガティブプロンプトが使えるかどうかは画像ツールによります。** 使うツールとモデルのバージョンの公式文書を確認してください。
+- よく使われる出発点は blurry, low resolution, watermark, signature, text, extra fingers, cropped です。実際に出る欠陥だけを追加してください。PromptQuorumはこの一覧を検証していません。
+- blurry, watermark, extra fingers
+- a harbor at dawn --no boats, text
+- negativePrompt: \"pepperoni\"
+- 「not blurry」ではなく「sharp focus」
+- まずは具体的な制約3～5個から始めます。長いリストは互いに矛盾したり、回答が慎重になりすぎたりします。どのルールが守られるかを試してください。
+- ブランド・法務・安全のルールをバージョン管理すれば、どの指示を使ったかを示せます。出力が守ったことの証明にはなりません。
+- 禁止事項が多いと守りにくくなり、ルール同士やタスクと矛盾することがあります。
+- 「できれば避けて」「可能なら」は任意と受け取られることがあります。
+- 「しないでください」と明確に書き、理由を添えます。大声や脅し文句は不要です。
+- GPT、Claude、Geminiでは制約への反応の敏感さが異なります。あるモデルで完璧に機能する制約が、別のモデルでは無視されたり過剰に適用されたりします。
+- はい。禁止ルールはGPT、Claude、Geminiの各モデルで使えますが、毎回すべて守るモデルはありません。Anthropicは「してはいけないこと」より「すること」を伝えるよう勧めています。使うバージョンで試してください。
+- ネガティブプロンプティングだけで法令対応（個人情報保護法など）はできますか?
+- 禁止ルールは不要な内容を減らせますが、保証はできず、個人情報保護法などへの適合を意味しません。出力の確認、アクセス管理、契約、法務レビューを併用してください。これは法的助言ではありません。
+- ネガティブプロンプティングとfew-shotの例を組み合わせるとどうなりますか?
+- 補い合います。例で目標を示し、少数の禁止ルールで既知の失敗を除きます。例がルールと矛盾していないか確認してください。
+- はい。画像ツールには除外を別に指定できるものがあります。Stable Diffusion系にはネガティブ欄が、Midjourneyには --no があります。FLUX.2のように対応しないものもあります。テキストモデルではルールはプロンプトの一部です。
+- よくある問題は、ルール同士の矛盾、誰も消さない古い禁止事項、チームごとに違うコピーです。一覧をバージョン管理し、各ルールの理由を記録してください。
+- 正しいか誤りか：出力を改善する一番の方法は、AIにしてはいけないことを伝えることですか?
+- 一般論としては誤りです。まず望むことを伝え、既知の失敗にだけ禁止ルールを加え、代わりの方法も示してください。
+- Schulhoff, S., et al. (2024). \"The Prompt Report\". [arXiv:2406.06608](https://arxiv.org/abs/2406.06608) — プロンプト手法の総覧
+- Castricato, L., et al. (2024). \"Suppressing Pink Elephants with Direct Principle Feedback\". [arXiv:2402.07896](https://arxiv.org/abs/2402.07896) — 話題を避けさせる研究
+- Anthropic. [Claude prompting best practices](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices) — ベンダーの指針：することを伝える
+- OpenAI. [Prompt engineering](https://developers.openai.com/api/docs/guides/prompt-engineering) — ベンダーのプロンプトガイド
+- Google Cloud. [Omit content using a negative prompt](https://docs.cloud.google.com/vertex-ai/generative-ai/docs/image/omit-content-using-a-negative-prompt) — Imagenのネガティブプロンプト（レガシー）
+- AUTOMATIC1111. [Negative prompt wiki](https://github.com/AUTOMATIC1111/stable-diffusion-webui/wiki/Negative-prompt) — ネガティブ欄の仕組み
+- Black Forest Labs. [Working without negative prompts](https://docs.bfl.ai/guides/prompting_guide_t2i_negative) — FLUXは非対応
+- Midjourney. [No parameter](https://docs.midjourney.com/docs/no) — --no パラメータ
+- 先从3–5条具体规则开始；这是经验做法，并非实测上限
+- 部分图像工具有单独的负面输入框；文本模型只能看到提示词中的文字
+- PromptQuorum框架可以保存可复用的\"不要\"规则块
+- \"不要\"规则不是合规或安全控制手段，请检查输出
+- **消极提示法（负面提示词）是指在提示中加入明确的\"不要\"规则，约束内容、风格、结构和行为。用3–5条清晰约束配合正面指令，并检查输出结果。**
+- 负面提示词是什么：用\"不要\"规则限制词汇、话题和格式。含4类约束、示例、图像工具用法，以及规则被忽略时的处理办法。
+- Stable Diffusion界面和Midjourney可单独指定排除项；FLUX.2不支持
+- 负面提示词说明输出中不能出现什么；一些图像工具有专门的输入框，而语言模型反而可能被您点名的内容带偏。
+- **正面指令指明方向，负面指令划定具体界限。** 只有禁令时，模型没有目标。
+- **把被忽略的规则改写成想要的结果，然后重新测试。** 下表可帮助查找原因。
+- **能否使用负面提示词取决于图像工具。** 请查阅所用工具和模型版本的文档。
+- 常见起步词：blurry, low resolution, watermark, signature, text, extra fingers, cropped。只添加实际看到的缺陷；PromptQuorum未测试过该清单。
+- blurry, watermark, extra fingers
+- a harbor at dawn --no boats, text
+- negativePrompt: \"pepperoni\"
+- 用\"sharp focus\"代替\"not blurry\"
+- 先从3–5条具体约束开始。长清单容易相互矛盾或让回答过度谨慎。请测试模型实际遵守哪些规则。
+- 对品牌、法律和安全规则做版本管理，可以说明使用了哪些指令，但不能证明输出遵守了它们。
+- 禁令清单过长会更难遵守，规则之间或与任务之间还可能冲突。
+- \"尽量避免\"或\"可以的话\"可能被理解为可选。
+- 用明确措辞（\"不要\"\"绝不\"）写出规则并说明理由，无需喊叫或威胁。
+- GPT、Claude和Gemini对约束的敏感度不同。在一个模型上完美生效的约束，在另一个模型上可能被忽略或过度执行。
+- 负面约束是提示中明确的\"不要\"规则，用于限制内容、风格、结构或行为，例如不使用某些词、不提竞争对手或不编造数据。
+- 可以。GPT、Claude和Gemini模型都可以使用\"不要\"规则，但没有模型能每次全部遵守。Anthropic建议说明要做什么，而不是不要做什么。请在所用版本上测试。
+- 不同。内容过滤是在生成之后检查并拦截输出；负面提示词是事先告诉模型要避免什么，可以减少不需要的内容，但不会拦截。两者可以结合使用。
+- \"不要\"规则可以减少不需要的内容，但无法保证，也不代表系统符合《个人信息保护法》或其他法律。还应配合输出检查、访问控制、合同与法律审查。本文不构成法律意见。
+- 两者互补：示例展示目标，少量\"不要\"规则排除已知错误。请确认示例没有违反规则。
+- 可以，例如排除陈词滥调、某种叙事结构或比喻。清单要短，给模型留出变化空间。
+- 对特定情况有帮助，例如\"不确定时请说明，不要猜测\"。它不能消除风险，重要事实需核对来源。
+- 不同。部分图像工具可单独指定排除项：Stable Diffusion界面有负面提示词框，Midjourney有--no；FLUX.2等则不支持。在文本模型中，规则就是提示词的一部分。
+- 多次运行同一提示，检查排除项是否出现，并在每个模型上重复。若某条规则无效，改写成想要的结果。
+- 规则相互矛盾、无人删除的过时禁令、各团队版本不一。请维护一份版本化清单并记录每条规则的原因。
+- 判断对错：告诉AI不要做什么是优化输出最有效的方法？
+- 作为通则是错的。先说明想要什么，再针对已知错误添加\"不要\"规则并给出替代做法。
+- Schulhoff, S., et al. (2024). \"The Prompt Report\". [arXiv:2406.06608](https://arxiv.org/abs/2406.06608) — 提示技术综述
+- Castricato, L., et al. (2024). \"Suppressing Pink Elephants with Direct Principle Feedback\". [arXiv:2402.07896](https://arxiv.org/abs/2402.07896) — 让模型回避话题的研究
+- Anthropic. [Claude prompting best practices](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices) — 厂商建议：说明要做什么
+- OpenAI. [Prompt engineering](https://developers.openai.com/api/docs/guides/prompt-engineering) — 厂商提示工程指南
+- Google Cloud. [Omit content using a negative prompt](https://docs.cloud.google.com/vertex-ai/generative-ai/docs/image/omit-content-using-a-negative-prompt) — Imagen中的负面提示词（遗留功能）
+- AUTOMATIC1111. [Negative prompt wiki](https://github.com/AUTOMATIC1111/stable-diffusion-webui/wiki/Negative-prompt) — 负面提示词框的原理
+- Black Forest Labs. [Working without negative prompts](https://docs.bfl.ai/guides/prompting_guide_t2i_negative) — FLUX不支持负面提示词
+- Midjourney. [No parameter](https://docs.midjourney.com/docs/no) — --no 参数
+- 네거티브 프롬프팅은 내용, 스타일, 구조, 동작의 4가지 차원을 다룹니다
+- \"하지 마십시오\" 규칙은 대신 할 일을 함께 알려줄 때 더 효과적입니다
+- 구체적인 규칙 3~5개로 시작하십시오. 경험칙이며 측정된 한계가 아닙니다
+- 규칙은 평이하게 쓰면 되며 대문자나 위협 표현은 필요 없습니다
+- 일부 이미지 도구에는 별도의 네거티브 입력란이 있지만, 텍스트 모델은 프롬프트의 단어만 받습니다
+- PromptQuorum 프레임워크에는 재사용 가능한 \"금지\" 블록을 저장할 수 있습니다
+- \"금지\" 규칙은 컴플라이언스나 보안 통제 수단이 아니므로 출력을 확인하십시오
+- 네거티브 프롬프트는 모델에게 무엇을 빼야 하는지 알려주는 지시입니다
+- 먼저 원하는 것을 말하고 구체적인 금지 규칙을 몇 개만 더하십시오
+- Stable Diffusion 인터페이스와 Midjourney는 제외 항목을 따로 받지만 FLUX.2는 지원하지 않습니다
+- 규칙이 무시되면 원하는 동작으로 바꿔 쓰십시오
+- 규칙은 위험을 줄이지만 아무것도 보장하지 않습니다
+- 네거티브 프롬프팅은 결과물에 포함되면 안 되는 것을 지정합니다. 일부 이미지 도구에는 전용 입력란이 있지만, 언어 모델은 지목한 대상에 오히려 끌릴 수 있습니다.
+- **긍정 지시는 방향을, 네거티브 지시는 구체적인 한계를 정합니다.** 금지만 있으면 모델에게 목표가 없습니다.
+- **무시된 규칙을 원하는 결과로 바꿔 쓴 뒤 다시 테스트하십시오.** 아래 표로 원인을 찾으십시오.
+- **네거티브 프롬프트 사용 가능 여부는 이미지 도구에 따라 다릅니다.** 사용하는 도구와 모델 버전의 문서를 확인하십시오.
+- 자주 쓰는 네거티브 프롬프트 모음: blurry, low resolution, watermark, signature, text, extra fingers, cropped. 실제로 나타나는 결함만 추가하십시오. PromptQuorum은 이 목록을 테스트하지 않았습니다.
+- blurry, watermark, extra fingers
+- a harbor at dawn --no boats, text
+- negativePrompt: \"pepperoni\"
+- \"not blurry\" 대신 \"sharp focus\"
+- 구체적인 제약 3~5개로 시작하십시오. 긴 목록은 서로 충돌하거나 답변을 지나치게 조심스럽게 만들 수 있습니다. 어떤 규칙이 지켜지는지 테스트하십시오.
+- 브랜드, 법률, 안전 규칙을 버전 관리하면 어떤 지시를 썼는지 보여줄 수 있습니다. 출력이 따랐다는 증명은 아닙니다.
+- 금지 목록이 길면 지키기 어렵고, 규칙끼리 또는 작업과 충돌할 수 있습니다.
+- \"가능하면 피하십시오\" 같은 표현은 선택 사항으로 읽힐 수 있습니다.
+- \"하지 마십시오\"라고 분명히 쓰고 이유를 덧붙이십시오. 강한 위협 표현은 필요 없습니다.
+- GPT, Claude 및 Gemini는 컴플라이언스 민감도가 다릅니다. 한 모델에서 완벽하게 작동하는 제약이 다른 모델에서는 무시되거나 과도하게 적용될 수 있습니다.
+- 예. GPT, Claude, Gemini 모델에 \"금지\" 규칙을 사용할 수 있지만 모든 규칙을 항상 지키는 모델은 없습니다. Anthropic은 하지 말 것보다 할 것을 말하라고 권합니다. 사용하는 버전에서 테스트하십시오.
+- 아닙니다. 콘텐츠 필터링은 생성된 출력을 검사해 차단합니다. 네거티브 프롬프팅은 피할 것을 미리 알려주므로 원치 않는 출력을 줄일 수 있지만 차단하지는 않습니다. 두 방법은 함께 쓸 수 있습니다.
+- \"금지\" 규칙은 원치 않는 내용을 줄일 수 있지만 보장하지 않으며, 개인정보 보호법 등 법령 준수를 의미하지 않습니다. 출력 점검, 접근 통제, 계약, 법률 검토를 함께 하십시오. 법률 자문이 아닙니다.
+- 서로 보완합니다. 예시는 목표를 보여주고 몇 가지 금지 규칙은 알려진 실수를 제외합니다. 예시가 규칙을 어기지 않는지 확인하십시오.
+- 예. 진부한 표현, 특정 이야기 구조나 비유를 제외할 수 있습니다. 모델이 다양하게 쓸 수 있도록 목록을 짧게 유지하십시오.
+- 네거티브 프롬프팅이 환각 방지에 도움이 됩니까?
+- \"확실하지 않으면 추측하지 말고 말하십시오\"처럼 특정 경우에는 도움이 됩니다. 위험을 없애지는 못하므로 중요한 사실은 확인하십시오.
+- 예. 일부 이미지 도구는 제외 항목을 따로 받습니다. Stable Diffusion 인터페이스에는 네거티브 입력란이, Midjourney에는 --no가 있습니다. FLUX.2처럼 없는 도구도 있습니다. 텍스트 모델에서는 규칙이 프롬프트의 일부입니다.
+- 네거티브 제약이 작동하는지 어떻게 테스트합니까?
+- 같은 프롬프트를 여러 번 실행해 제외 항목을 확인하고 모델마다 반복하십시오. 실패한 규칙은 원하는 결과로 다시 쓰십시오.
+- 서로 모순되는 규칙, 아무도 지우지 않는 오래된 금지, 팀마다 다른 사본입니다. 버전 관리되는 목록을 두고 규칙의 이유를 기록하십시오.
+- 참 또는 거짓: AI에게 하지 말 것을 알려주는 것이 출력을 다듬는 가장 효과적인 방법입니까?
+- 일반 원칙으로는 거짓입니다. 먼저 원하는 것을 말하고, 알려진 실수에만 금지 규칙과 대안을 추가하십시오.
+- /ko/prompt-engineering/prompt-injection-and-security
+- /ko/prompt-engineering/constrained-prompting
+- /ko/prompt-engineering/how-to-test-prompts-across-models
+- /ko/prompt-engineering/the-single-step-prompt-method
+- Schulhoff, S., et al. (2024). \"The Prompt Report\". [arXiv:2406.06608](https://arxiv.org/abs/2406.06608) — 프롬프트 기법 종합 조사
+- Castricato, L., et al. (2024). \"Suppressing Pink Elephants with Direct Principle Feedback\". [arXiv:2402.07896](https://arxiv.org/abs/2402.07896) — 특정 주제 회피 연구
+- Anthropic. [Claude prompting best practices](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices) — 공급사 지침: 할 일을 말하기
+- OpenAI. [Prompt engineering](https://developers.openai.com/api/docs/guides/prompt-engineering) — 공급사 프롬프트 가이드
+- Google Cloud. [Omit content using a negative prompt](https://docs.cloud.google.com/vertex-ai/generative-ai/docs/image/omit-content-using-a-negative-prompt) — Imagen의 네거티브 프롬프트(레거시)
+- AUTOMATIC1111. [Negative prompt wiki](https://github.com/AUTOMATIC1111/stable-diffusion-webui/wiki/Negative-prompt) — 네거티브 입력란의 작동 방식
+- Black Forest Labs. [Working without negative prompts](https://docs.bfl.ai/guides/prompting_guide_t2i_negative) — FLUX는 네거티브 프롬프트 미지원
+- Midjourney. [No parameter](https://docs.midjourney.com/docs/no) — --no 파라미터
