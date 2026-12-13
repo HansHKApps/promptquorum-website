@@ -88,6 +88,7 @@ const PAGES = [
   { slug: 'best-prompt-optimization-tools-teams', image: 'best-prompt-optimization-tools-teams-overview', quote: true },
   { slug: 'best-tools-structured-output', image: 'best-tools-structured-output-overview', quote: true },
   { slug: 'chain-of-thought-prompting', image: 'chain-of-thought-prompting-overview', quote: true },
+  { slug: 'constrained-prompting', image: 'constrained-prompting-overview', quoteLangs: ['ja', 'zh'], bullets: (a) => a.sections.tldr.items.slice(0, 4) },
 ]
 
 // Short table cells for the building-blocks quick reference (only these four locales use this image).
@@ -161,7 +162,8 @@ for (const spec of PAGES.filter((p) => !only.length || only.includes(p.slug))) {
   const article = await loadArticle(spec.slug)
   for (const lang of LANGS) {
     const a = article[lang]
-    const body = spec.quote
+    const quote = spec.quote || spec.quoteLangs?.includes(lang)
+    const body = quote
       ? `<main><blockquote>${esc(a.metaDescription)}</blockquote></main>`
       : `<main><ol>${spec.bullets(a, lang).map((t, i) => `<li><span class="n">${i + 1}</span><span>${inline(t)}</span></li>`).join('')}</ol></main>`
     await render(lang, shell(lang, head(a.title, spec.quote ? '' : a.metaDescription) + body + footer('Prompt Engineering Guide')), `${spec.image}-hero-${lang}`)
