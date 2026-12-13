@@ -17,7 +17,7 @@ export const app: ToolRecord = {
   license: 'MIT',
   price: 'free',
   hardware: { ramGb: null, vramGb: 12, cpuOnly: true }, // per github.com/suno-ai/bark README: "The full version of Bark requires around 12GB of VRAM" (SUNO_USE_SMALL_MODELS=True fits 8GB, down to ~2GB with SUNO_OFFLOAD_CPU); also runs CPU-only (PyTorch 2.0+), "significantly slower"; verified 2026-09-13
-  stars: 39300,
+  stars: 39412,
   addedDate: '2026-09-04',
   status: 'listed',
   uses: ['audio'],
@@ -37,6 +37,6 @@ export const app: ToolRecord = {
   // Comparison attributes: each value verified against the project's official README/site on 2026-09-20; a missing key = not stated there, never false.
   compare: { languages: 13, voiceCloning: false },
   lastVerifiedDate: null, // TODO: not derivable from source article
-  lastUpstreamUpdate: '2024-08-19', // GitHub API (latest release or push, whichever is newer), read 2026-10-16
+  lastUpstreamUpdate: '2024-08-19', // GitHub API (latest release or push, whichever is newer), re-read 2026-12-13 (pushed_at; last main-branch commit is 2024-04-05)
   lastUpstreamUpdateSource: 'https://github.com/suno-ai/bark',
 }
