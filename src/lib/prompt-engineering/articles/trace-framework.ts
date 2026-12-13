@@ -13,9 +13,9 @@ export const article: Partial<Record<Language, PEArticle>> = {
       designSkin: 'hub',
       title: 'The TRACE Framework',
       seoTitle: 'TRACE Framework: Prompts That Show AI Reasoning 2026',
-      intro: '**The TRACE Framework turns AI reasoning from a black box into a visible, step-by-step process.** It asks models to Think, Reason, Analyze, Conclude, and Explain — so you can see where the logic holds and where it breaks. PromptQuorum includes the TRACE Framework as a built-in option that any user can select and use directly inside the app.',
+      intro: '**The TRACE Framework asks an AI model to write out its reasoning as a visible, step-by-step answer.** It asks models to Think, Reason, Analyze, Conclude, and Explain — so you can see where the logic holds and where it breaks. PromptQuorum users can run this five-stage pattern as a custom framework or a single prompt; the app\'s built-in TRACE is a different five-field format.',
       publishDate: '2026-03-24',
-      dateModified: '2026-09-01',
+      dateModified: '2026-12-13',
       readTime: '8 min read',
       educationalLevel: 'Intermediate',
       primaryTerm: 'TRACE Framework',
@@ -28,61 +28,13 @@ export const article: Partial<Record<Language, PEArticle>> = {
         { anchor: 'bad-vs-good-example', label: 'Example: Bad vs Good TRACE Prompt' },
         { anchor: 'when-to-use', label: 'When to Use the TRACE Framework' },
         { anchor: 'how-to-write', label: 'How to Write a TRACE Prompt' },
-        { anchor: 'how-promptquorum-implements', label: 'How PromptQuorum Implements the TRACE Framework' },
+        { anchor: 'how-promptquorum-implements', label: 'How Do You Run This TRACE Pattern in PromptQuorum?' },
         { anchor: 'combining-trace', label: 'How Do You Combine TRACE With Other Frameworks?' },
         { anchor: 'how-to-start', label: 'How to Use the TRACE Framework' },
         { anchor: 'common-mistakes', label: 'Common Mistakes With TRACE' },
         { anchor: 'related-reading', label: 'Related Reading' },
         { anchor: 'faq', label: 'FAQ' },
       ],
-      schema: {
-        '@context': 'https://schema.org',
-        '@type': 'TechArticle',
-        'url': 'https://www.promptquorum.com/prompt-engineering/trace-framework',
-        headline: 'The TRACE Framework',
-        description: 'How the TRACE Framework (Think, Reason, Analyze, Conclude, Explain) works, when to use it, and how PromptQuorum offers TRACE as a built-in option.',
-        datePublished: '2026-03-24',
-        dateModified: '2026-09-01',
-        keywords: ['TRACE Framework', 'Think Reason Analyze Conclude Explain', 'prompt frameworks', 'prompt engineering', 'reasoning prompts', 'PromptQuorum'],
-        author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
-        publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
-        'proficiencyLevel': 'Intermediate',
-        about: [
-          { '@type': 'Thing', name: 'Prompt Engineering' },
-          { '@type': 'Thing', name: 'Prompt Frameworks' },
-          { '@type': 'Thing', name: 'Large Language Models' },
-        ],
-        mentions: [
-          { '@type': 'SoftwareApplication', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
-        ],
-      },
-      faqSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'FAQPage',
-        'mainEntity': [
-          { '@type': 'Question', 'name': 'What does TRACE stand for in prompt engineering?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'TRACE stands for Think, Reason, Analyze, Conclude, Explain. It is a structured prompt pattern that instructs an AI model to show each stage of its reasoning rather than jumping straight to a final answer.' } },
-          { '@type': 'Question', 'name': 'When should I use the TRACE Framework?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'Use TRACE when reasoning quality and justification matter more than brevity: strategic decisions, technical architecture reviews, complex debugging, and situations where you need to show stakeholders how a conclusion was reached.' } },
-          { '@type': 'Question', 'name': 'How is TRACE different from Chain-of-Thought prompting?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'Chain-of-Thought is a general technique that asks models to reason step by step. TRACE is a specific 5-stage structure (Think, Reason, Analyze, Conclude, Explain) that produces consistent, reproducible reasoning traces across tasks and models.' } },
-          { '@type': 'Question', 'name': 'How is TRACE different from the RISEN Framework?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'TRACE focuses on making the reasoning process explicit so you can audit it. RISEN focuses on iteratively improving an existing draft. Use TRACE to understand how a model thinks; use RISEN to polish output quality.' } },
-          { '@type': 'Question', 'name': 'Can I use TRACE in a single prompt or do I need multiple turns?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'Both work. A single prompt that lists all five stages is faster. Multiple turns let you pause and redirect at each stage if needed. For maximum control, many users send TRACE steps separately.' } },
-          { '@type': 'Question', 'name': 'How do I prevent TRACE from producing overly long responses?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'Add length constraints per stage. For example: "Keep each stage to 1–2 sentences." This forces the model to be concise while still showing its work.' } },
-          { '@type': 'Question', 'name': 'Can TRACE help detect model errors?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'Yes. By making reasoning visible, TRACE lets you spot false assumptions, logical gaps, and incorrect calculations that would be invisible in a final-answer-only response.' } },
-          { '@type': 'Question', 'name': 'How does PromptQuorum support TRACE prompts?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'PromptQuorum includes TRACE as a built-in prompt structure. You fill in task-specific context across structured fields aligned to the five stages. PromptQuorum then sends the composed prompt to multiple models in parallel so you can compare their reasoning traces side by side.' } },
-        ],
-      },
-      howToSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'HowTo',
-        'name': 'How to Write a TRACE Prompt',
-        'description': 'A step-by-step guide to structuring prompts using the TRACE Framework (Think, Reason, Analyze, Conclude, Explain) to make AI reasoning transparent and auditable.',
-        'step': [
-          { '@type': 'HowToStep', 'name': 'Think', 'text': 'Ask the model to restate the problem in its own words and list key variables and assumptions before attempting an answer.' },
-          { '@type': 'HowToStep', 'name': 'Reason', 'text': 'Ask the model to propose 2–3 possible approaches or hypotheses with trade-offs before committing to one.' },
-          { '@type': 'HowToStep', 'name': 'Analyze', 'text': 'Ask the model to apply its chosen approach step-by-step to the actual data or context you provided, showing numbers or concrete examples.' },
-          { '@type': 'HowToStep', 'name': 'Conclude', 'text': 'Ask the model to state the final answer or recommendation directly and clearly in one sentence.' },
-          { '@type': 'HowToStep', 'name': 'Explain', 'text': 'Ask the model to justify the conclusion in plain language that a non-technical stakeholder can follow.' },
-        ],
-      },
       gammaEmbedUrl: '/presentations/trace-framework-static.html',
       gammaDescription: 'The slide deck below covers: how TRACE (Think, Reason, Analyze, Conclude, Explain) forces AI to show its reasoning step by step, the 5-stage method with bad-vs-good prompt examples, when to pair TRACE with CO-STAR, CRAFT, RISEN, and SPECS, plus 5 common mistakes to avoid. Download the PDF as a TRACE Framework reference card.',
       sections: {
@@ -90,23 +42,25 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: 'Key Takeaways',
           isTldr: true,
           items: [
-            'TRACE stands for Think, Reason, Analyze, Conclude, Explain — a 5-stage prompt pattern that forces AI models to show each step of their reasoning.',
+            'TRACE stands for Think, Reason, Analyze, Conclude, Explain — a 5-stage prompt pattern that asks AI models to write out each step of their reasoning.',
             'Use TRACE when reasoning quality matters more than brevity: strategic decisions, architecture trade-offs, complex debugging, or any output you need to justify to stakeholders.',
             'TRACE reduces blind trust in model outputs by making false assumptions and logic gaps visible before they affect decisions.',
             'A TRACE prompt can be one single message with all five stages defined, or sent turn-by-turn for more control.',
-            'PromptQuorum includes TRACE as a built-in structure: fill in your context, send to multiple models in parallel, and compare reasoning traces side by side.',
+            'In PromptQuorum, run this pattern as a single prompt or a custom framework; the built-in framework named TRACE uses Task, Request, Action, Context, Example.',
           ],
         },
         whatIsTRACE: {
+          id: 'what-is-trace',
           title: 'What the TRACE Framework Is',
           snippets: [
             { type: 'in-one-sentence', text: 'TRACE is a reasoning-first prompt pattern that requires the model to show its working rather than only its conclusion, for tasks where how an answer was reached matters as much as the answer.' },
             { type: 'in-plain-terms', text: 'It is the difference between an answer and a marked exam paper. When you can see the steps, you can spot the one wrong assumption that produced a confident but useless conclusion — instead of having to trust the final number.' },
           ],
           content: [
-            '**The TRACE Framework is a reasoning-first prompt pattern that forces large language models to show their working, not just their final answer.** It is designed for tasks where you care about how the model arrived at a result, such as technical analysis, strategy, or complex troubleshooting.',
+            '**The TRACE Framework is a reasoning-first prompt pattern that asks large language models to write out their working, not just their final answer.** It is designed for tasks where you care about how the model arrived at a result, such as technical analysis, strategy, or complex troubleshooting.',
+            '**TRACE has more than one expansion.** This guide uses Think, Reason, Analyze, Conclude, Explain. The acronym is also used for Task, Request, Action, Context, Example, an example-driven format that is the TRACE built into PromptQuorum: see [TRACE with five input fields](/frameworks/trace). Check which one a source means before you copy its template.',
             'A common interpretation of TRACE is:',
-            'TRACE works on all major models — GPT-5.6 (OpenAI), Claude Opus 5 (Anthropic), Gemini 3 Pro (Google DeepMind), and local models via Ollama or LM Studio — but models follow the five stages with different levels of discipline. Testing the same TRACE prompt across multiple models reveals which provider reasons most transparently for your specific task.',
+            'TRACE works on all major models — GPT-6.3 Astra (OpenAI), Claude Opus 5.5 (Anthropic), Gemini 4 (Google DeepMind), and local models via Ollama or LM Studio — but models follow the five stages with different levels of discipline. Testing the same TRACE prompt across multiple models reveals which provider reasons most transparently for your specific task.',
           ],
           items: [
             'Think: Restate and interpret the problem in your own words.',
@@ -117,6 +71,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           ],
         },
         whyTRACEMatters: {
+          id: 'why-trace-matters',
           title: 'Why the TRACE Framework Matters',
           content: [
             '**The TRACE Framework matters because it reduces blind trust in model outputs by making the reasoning path explicit.** When the model explains each stage, you can spot misread requirements, weak assumptions, or gaps in logic early. This connects to broader [chain-of-thought prompting](/prompt-engineering/chain-of-thought-prompting) principles — TRACE is a structured, reproducible form of that technique.',
@@ -129,6 +84,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           ],
         },
         fiveStages: {
+          id: 'five-stages',
           title: 'What Are the Five TRACE Stages?',
           content: [
             '**A good TRACE prompt tells the model exactly what to do at each stage so that the reasoning trace is consistent across tasks and models.** You can compress this into one message while still keeping the steps clear. For simpler tasks, [zero-shot prompting](/prompt-engineering/zero-shot-vs-few-shot) is faster; use TRACE when auditability is required.',
@@ -143,6 +99,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           ],
         },
         badVsGoodExample: {
+          id: 'bad-vs-good-example',
           title: 'Example: Bad vs Good TRACE Prompt',
           content: [
             '**The benefit of the TRACE Framework becomes clear when you compare a generic request to a TRACE-based request for the same task.** Here is a simple example for choosing between two product pricing options.',
@@ -154,9 +111,11 @@ export const article: Partial<Record<Language, PEArticle>> = {
           ],
         },
         whenToUse: {
+          id: 'when-to-use',
           title: 'When to Use the TRACE Framework',
           content: [
             '**You should use the TRACE Framework when your main concern is reasoning quality and justification rather than maximum brevity.** TRACE adds overhead compared to a one-line answer, but it pays off when errors are costly.',
+            '**Read the five stages as the model\'s explanation, not as a verified record of how it computed the answer.** Studies found that written chain-of-thought explanations can leave out what actually influenced a result ([Turpin et al., 2023](https://arxiv.org/abs/2305.04388); [Chen et al., 2025](https://arxiv.org/abs/2505.05410)). Reasoning models already reason internally, and [OpenAI advises against chain-of-thought prompts](https://developers.openai.com/api/docs/guides/reasoning-best-practices) for them. With such models, ask for the assumptions, evidence and conclusion rather than for every thought, and check important facts yourself.',
             'Typical use cases include:',
           ],
           items: [
@@ -167,6 +126,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           ],
         },
         howToWrite: {
+          id: 'how-to-write',
           title: 'How to Write a TRACE Prompt',
           content: [
             '**Writing a TRACE prompt is straightforward if you explicitly reference the five stages and define expectations for each.** You can start from a simple template and adapt it to your domain.',
@@ -176,18 +136,20 @@ export const article: Partial<Record<Language, PEArticle>> = {
           ],
         },
         howPQImplements: {
-          title: 'How PromptQuorum Implements the TRACE Framework',
+          id: 'how-promptquorum-implements',
+          title: 'How Do You Run This TRACE Pattern in PromptQuorum?',
           content: [
-            '**PromptQuorum is a multi-model AI dispatch tool that includes the TRACE Framework as one of its built-in prompt structures so users can run reasoning-first prompts across several models with one click.** When you choose TRACE inside PromptQuorum, the interface exposes fields aligned with the framework\'s stages and automatically composes them into a single instruction.',
+            '**PromptQuorum is a multi-model AI dispatch tool whose built-in TRACE framework is the Task, Request, Action, Context, Example version, so you run Think, Reason, Analyze, Conclude, Explain as your own prompt.** You can paste it as a single prompt or set up one of the two custom frameworks with these five stages as fields.',
             'In PromptQuorum, you can:',
           ],
           items: [
-            'Fill in task-specific context while the app keeps the TRACE structure consistent.',
-            'Send the same TRACE-based prompt to multiple models in parallel, compare their reasoning traces, and see which provider aligns best with your expectations.',
-            'Save TRACE templates for recurring analyses—such as "feature trade-off review" or "incident postmortem analysis"—and share them across your team.',
+            'Create a custom framework with the fields Think, Reason, Analyze, Conclude and Explain.',
+            'Send the same prompt to several models in parallel and compare their written reasoning side by side.',
+            'Reuse the custom framework for recurring analyses such as a feature trade-off review or an incident postmortem.',
           ],
         },
         combiningTRACE: {
+          id: 'combining-trace',
           title: 'How Do You Combine TRACE With Other Frameworks?',
           content: [
             '**You should combine the TRACE Framework with other frameworks by aligning each with a phase of your workflow: TRACE for reasoning, others for drafting or formatting.** A practical pattern is:',
@@ -209,6 +171,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         },
 
         howToStart: {
+          id: 'how-to-start',
           title: 'How to Use the TRACE Framework',
           numberedItems: [
             '**Think:** Ask the model to restate the problem in its own words and surface any ambiguities before attempting an answer. Example: "Before answering, restate what I am asking. List the key variables and any assumptions you are making."',
@@ -220,6 +183,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         },
 
         commonMistakes: {
+          id: 'common-mistakes',
           title: 'Common Mistakes With TRACE',
           mistakes: [
             {
@@ -251,6 +215,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         },
 
         relatedReading: {
+          id: 'related-reading',
           title: 'Related Reading',
           content: [
             'The TRACE Framework builds on broader reasoning techniques. Here are related guides to deepen your understanding:',
@@ -268,51 +233,38 @@ export const article: Partial<Record<Language, PEArticle>> = {
           id: 'faq',
           title: 'Frequently Asked Questions',
           faqs: [
-            {
-              q: 'What does TRACE stand for in prompt engineering?',
-              a: 'TRACE stands for Think, Reason, Analyze, Conclude, Explain. It is a structured prompt pattern that instructs an AI model to show each stage of its reasoning rather than jumping straight to a final answer.',
-            },
-            {
-              q: 'When should I use the TRACE Framework?',
-              a: 'Use TRACE when reasoning quality and justification matter more than brevity: strategic decisions, technical architecture reviews, complex debugging, and situations where you need to show stakeholders how a conclusion was reached.',
-            },
-            {
-              q: 'How is TRACE different from Chain-of-Thought prompting?',
-              a: 'Chain-of-Thought is a general technique that asks models to reason step by step. TRACE is a specific 5-stage structure (Think, Reason, Analyze, Conclude, Explain) that produces consistent, reproducible reasoning traces across tasks and models.',
-            },
-            {
-              q: 'How is TRACE different from the RISEN Framework?',
-              a: 'TRACE focuses on making the reasoning process explicit so you can audit it. RISEN focuses on iteratively improving an existing draft. Use TRACE to understand how a model thinks; use RISEN to polish output quality.',
-            },
-            {
-              q: 'Can I use TRACE in a single prompt or do I need multiple turns?',
-              a: 'Both work. A single prompt that lists all five stages is faster. Multiple turns let you pause and redirect at each stage if needed. For maximum control, many users send TRACE steps separately.',
-            },
-            {
-              q: 'How do I prevent TRACE from producing overly long responses?',
-              a: 'Add length constraints per stage. For example: "Keep each stage to 1–2 sentences." This forces the model to be concise while still showing its work.',
-            },
-            {
-              q: 'Can TRACE help detect model errors?',
-              a: 'Yes. By making reasoning visible, TRACE lets you spot false assumptions, logical gaps, and incorrect calculations that would be invisible in a final-answer-only response.',
-            },
-            {
-              q: 'How does PromptQuorum support TRACE prompts?',
-              a: 'PromptQuorum includes TRACE as a built-in prompt structure. You fill in task-specific context across structured fields aligned to the five stages. PromptQuorum then sends the composed prompt to multiple models in parallel so you can compare their reasoning traces side by side.',
-            },
+            { q: 'What does TRACE stand for in prompt engineering?', a: 'TRACE stands for Think, Reason, Analyze, Conclude, Explain. It is a structured prompt pattern that instructs an AI model to show each stage of its reasoning rather than jumping straight to a final answer.' },
+            { q: 'When should I use the TRACE Framework?', a: 'Use TRACE when reasoning quality and justification matter more than brevity: strategic decisions, technical architecture reviews, complex debugging, and situations where you need to show stakeholders how a conclusion was reached.' },
+            { q: 'How is TRACE different from Chain-of-Thought prompting?', a: 'Chain-of-Thought is a general technique that asks models to reason step by step. TRACE is one specific 5-stage structure (Think, Reason, Analyze, Conclude, Explain), so answers from different tasks and models follow the same headings and are easier to compare.' },
+            { q: 'How is TRACE different from the RISEN Framework?', a: 'TRACE focuses on making the reasoning process explicit so you can audit it. RISEN focuses on iteratively improving an existing draft. Use TRACE to see how a model justifies its answer; use RISEN to polish output quality.' },
+            { q: 'Can I use TRACE in a single prompt or do I need multiple turns?', a: 'Both work. A single prompt that lists all five stages is faster. Multiple turns let you pause and redirect at each stage if needed. For maximum control, many users send TRACE steps separately.' },
+            { q: 'How do I prevent TRACE from producing overly long responses?', a: 'Add length constraints per stage. For example: "Keep each stage to 1–2 sentences." This forces the model to be concise while still showing its work.' },
+            { q: 'Can TRACE help detect model errors?', a: 'Yes. By making reasoning visible, TRACE lets you spot false assumptions, logical gaps, and incorrect calculations that would be invisible in a final-answer-only response.' },
+            { q: 'How does PromptQuorum support TRACE prompts?', a: 'PromptQuorum\'s built-in TRACE framework uses Task, Request, Action, Context, Example. For the Think, Reason, Analyze, Conclude, Explain pattern, paste it as a single prompt or set up a custom framework with those fields, then send it to several models in parallel.' },
+            { q: 'Is this the same TRACE as Task, Request, Action, Context, Example?', a: 'No. Both use the letters TRACE. This guide covers Think, Reason, Analyze, Conclude, Explain, which structures reasoning. Task, Request, Action, Context, Example structures the request and relies on an example of the wanted output.' },
+            { q: 'Is the TRACE framework the same as prompt tracing?', a: 'No. In LLM tooling, a trace is a [record of the steps a request takes through an application](https://opentelemetry.io/docs/concepts/signals/traces/). The TRACE framework is a way to write a prompt. Tracing tools log what your software did; TRACE asks the model to write out an explanation.' },
+            { q: 'How can I improve the quality of a TRACE answer?', a: 'Supply the data the model needs, ask it to name its assumptions, request evidence for each key claim and set a length limit per stage. Then check important numbers yourself. Longer stages are not automatically better.' },
+            { q: 'Is TRACE suitable for every task or for beginners?', a: 'The five steps are easy to learn, but they are not needed everywhere. Use them where reasons matter, such as decisions, analysis and debugging. For simple questions they add length without benefit.' },
+            { q: 'Can TRACE help me compare models?', a: 'Yes. Send the same TRACE prompt to several models and compare assumptions, calculations and conclusions under the same headings. A single run is not a benchmark.' },
+            { q: 'What should I consider with confidential or regulated data?', a: 'Check where the model runs and what the provider\'s data terms say before you paste sensitive data. A local model keeps the prompt on your machine. A TRACE answer does not by itself meet any legal or audit requirement.' },
+            { q: 'How do I reuse TRACE in a workflow or team?', a: 'Keep the five stages as a saved text template or a custom framework, and change only the role and the data. In a team, different people can review different stages.' },
+            { q: 'Can I combine TRACE with other frameworks?', a: 'Yes. Draft with a generation framework such as CO-STAR or CRAFT, check the options with TRACE, then fix the output format with SPECS if needed.' },
           ],
         },
 
         sources: {
           title: 'Sources',
           content: [
-            'This article summarizes current best practices in prompt engineering and AI reasoning. The TRACE Framework pattern has been used in academic research and industry practice for making language model reasoning transparent.',
+            'TRACE is a community prompt pattern, not a formal standard. These sources cover the underlying step-by-step technique, its limits and the other meaning of "trace".',
           ],
           items: [
             'Wei, J., et al. (2022). "Chain-of-Thought Prompting Elicits Reasoning in Large Language Models." *arXiv:2201.11903*. [Read on arXiv](https://arxiv.org/abs/2201.11903)',
-            'OpenAI. (2024). "How to use the OpenAI API." [OpenAI API Documentation](https://platform.openai.com/docs/guides/prompt-engineering)',
-            'Anthropic. (2024). "Prompt Engineering Techniques." [Anthropic Docs](https://docs.anthropic.com/en/docs/build-a-chatbot)',
-            'LM Studio & Ollama. Open-source LLM deployment and reasoning tools.',
+            'Turpin, M., et al. (2023). [Language Models Don\'t Always Say What They Think](https://arxiv.org/abs/2305.04388). arXiv:2305.04388',
+            'Chen, Y., et al. (2025). [Reasoning Models Don\'t Always Say What They Think](https://arxiv.org/abs/2505.05410). arXiv:2505.05410',
+            'OpenAI. [Reasoning best practices](https://developers.openai.com/api/docs/guides/reasoning-best-practices)',
+            'Anthropic. [Claude prompting best practices](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices)',
+            'OpenTelemetry. [Traces](https://opentelemetry.io/docs/concepts/signals/traces/)',
+            '[Ollama](https://ollama.com) / [LM Studio](https://lmstudio.ai)',
           ],
         },
       },
@@ -322,9 +274,9 @@ export const article: Partial<Record<Language, PEArticle>> = {
       designSkin: 'hub',
       title: 'Das TRACE Framework',
       seoTitle: 'TRACE Framework: Prompts, die KI-Denken offenbaren 2026',
-      intro: '**Das TRACE Framework macht das Reasoning von KI-Modellen sichtbar — statt nur eine Antwort zu liefern, zeigt das Modell jeden Schritt seines Denkprozesses.** Die fünf Stufen Think (Denken), Reason (Begründen), Analyze (Analysieren), Conclude (Schlussfolgern) und Explain (Erklären) geben Ihnen die Möglichkeit, Logikfehler und falsche Annahmen zu erkennen, bevor sie Entscheidungen beeinflussen. PromptQuorum bietet TRACE als native Option an, die alle Benutzer direkt nutzen können.',
+      intro: '**Das TRACE Framework lässt ein KI-Modell seine Begründung Schritt für Schritt ausformulieren, statt nur eine Antwort zu liefern.** Die fünf Stufen Think (Denken), Reason (Begründen), Analyze (Analysieren), Conclude (Schlussfolgern) und Explain (Erklären) geben Ihnen die Möglichkeit, Logikfehler und falsche Annahmen zu erkennen, bevor sie Entscheidungen beeinflussen. In PromptQuorum lässt sich dieses fünfstufige Muster als eigenes Framework oder als einzelner Prompt nutzen; das integrierte TRACE der App ist ein anderes Fünf-Felder-Format.',
       publishDate: '2026-03-24',
-      dateModified: '2026-08-31',
+      dateModified: '2026-12-13',
       readTime: '8 min Lesezeit',
       educationalLevel: 'Intermediate',
       primaryTerm: 'TRACE Framework',
@@ -337,56 +289,36 @@ export const article: Partial<Record<Language, PEArticle>> = {
         { anchor: 'bad-vs-good-example', label: 'Beispiel: Schlechter vs. guter TRACE Prompt' },
         { anchor: 'when-to-use', label: 'Wann das TRACE Framework nutzen' },
         { anchor: 'how-to-write', label: 'Wie einen TRACE Prompt schreiben' },
-        { anchor: 'how-promptquorum-implements', label: 'Wie PromptQuorum das TRACE Framework integriert' },
+        { anchor: 'how-promptquorum-implements', label: 'Wie nutzen Sie dieses TRACE-Muster in PromptQuorum?' },
         { anchor: 'combining-trace', label: 'Wie kombiniert man TRACE mit anderen Frameworks?' },
         { anchor: 'how-to-start', label: 'Wie das TRACE Framework nutzen' },
         { anchor: 'common-mistakes', label: 'Häufige Fehler mit TRACE' },
         { anchor: 'related-reading', label: 'Weiterführende Literatur' },
         { anchor: 'faq', label: 'FAQ' },
       ],
-      schema: {
-        '@context': 'https://schema.org',
-        '@type': 'TechArticle',
-        'url': 'https://www.promptquorum.com/de/prompt-engineering/trace-framework',
-        headline: 'Das TRACE Framework',
-        description: 'Wie das TRACE Framework (Think, Reason, Analyze, Conclude, Explain) funktioniert, wann es sinnvoll ist, und wie PromptQuorum es nativ anbietet.',
-        datePublished: '2026-03-24',
-        dateModified: '2026-08-31',
-        keywords: ['TRACE Framework', 'Think Reason Analyze Conclude Explain', 'Prompt Frameworks', 'Prompt Engineering', 'Reasoning Prompts', 'PromptQuorum'],
-        author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
-        publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
-        'proficiencyLevel': 'Intermediate',
-        about: [
-          { '@type': 'Thing', name: 'Prompt Engineering' },
-          { '@type': 'Thing', name: 'Prompt Frameworks' },
-          { '@type': 'Thing', name: 'Large Language Models' },
-        ],
-        mentions: [
-          { '@type': 'SoftwareApplication', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
-        ],
-        teaches: 'Wie man das TRACE Framework (Denken, Begründen, Analysieren, Schlussfolgern, Erklären) nutzt, um Modellreasoning transparent zu machen',
-        assesses: 'Fähigkeit zur Bewertung von Reasoning-Qualität, Identifikation von logischen Schwächen, Treffen von Entscheidungen basierend auf explizitem Reasoning',
-      },
       sections: {
         keyTakeaways: {
           title: 'Wichtigste Erkenntnisse',
           isTldr: true,
           items: [
-            'TRACE steht für Think, Reason, Analyze, Conclude, Explain — ein 5-stufiges Prompt-Muster, das KI-Modelle dazu zwingt, jeden Denkschritt offenzulegen.',
+            'TRACE steht für Think, Reason, Analyze, Conclude, Explain — ein 5-stufiges Prompt-Muster, das KI-Modelle auffordert, jeden Denkschritt auszuformulieren.',
             'TRACE eignet sich besonders, wenn Reasoning-Qualität wichtiger ist als Kürze: strategische Entscheidungen, Architektur-Abwägungen, komplexes Debugging.',
             'Das Framework reduziert blinde Abhängigkeit von Modellantworten, indem falsche Annahmen und Logiklücken sichtbar gemacht werden.',
             'Ein TRACE-Prompt kann in einer einzigen Nachricht formuliert werden oder schrittweise gesendet werden — je nach gewünschtem Kontrollgrad.',
-            'PromptQuorum integriert TRACE nativ: Kontext eintragen, an mehrere Modelle senden, Reasoning-Spuren direkt vergleichen.',
+            'In PromptQuorum nutzen Sie dieses Muster als einzelnen Prompt oder eigenes Framework; das integrierte Framework TRACE verwendet Task, Request, Action, Context, Example.',
           ],
         },
         whatIsTRACE: {
+          id: 'what-is-trace',
           title: 'Was das TRACE Framework ist',
           snippets: [
             { type: 'in-one-sentence', text: 'TRACE ist ein auf Nachvollziehbarkeit ausgelegtes Prompt-Muster, das vom Modell verlangt, seinen Lösungsweg offenzulegen statt nur das Ergebnis — für Aufgaben, bei denen der Weg ebenso zählt wie die Antwort.' },
             { type: 'in-plain-terms', text: 'Es ist der Unterschied zwischen einem Ergebnis und einer korrigierten Klausur. Wer die Schritte sieht, erkennt die eine falsche Annahme, die zu einem selbstbewussten, aber unbrauchbaren Schluss geführt hat — statt der Endzahl vertrauen zu müssen.' },
           ],
           content: [
-            '**Das TRACE Framework ist ein Reasoning-fokussiertes Prompt-Muster, das große Sprachmodelle dazu zwingt, ihre Arbeitsschritte zu zeigen, nicht nur die Antwort.** Es ist speziell für Aufgaben konzipiert, wo es auf den Weg ankommt, wie das Modell zu einem Ergebnis kam—etwa bei technischen Analysen, Strategien oder komplexem Troubleshooting.',
+            '**Das TRACE Framework ist ein Reasoning-fokussiertes Prompt-Muster, das große Sprachmodelle auffordert, ihre Arbeitsschritte auszuformulieren, nicht nur die Antwort.** Es ist speziell für Aufgaben konzipiert, wo es auf den Weg ankommt, wie das Modell zu einem Ergebnis kam—etwa bei technischen Analysen, Strategien oder komplexem Troubleshooting.',
+            'TRACE funktioniert mit großen Modellen wie GPT-6.3 Astra (OpenAI), Claude Opus 5.5 (Anthropic), Gemini 4 (Google DeepMind) und mit lokalen Modellen über Ollama oder LM Studio, aber die Modelle folgen den fünf Stufen unterschiedlich genau. Derselbe TRACE-Prompt in mehreren Modellen zeigt, welche Antwort für Ihre Aufgabe am nachvollziehbarsten ist.',
+            '**TRACE hat mehr als eine Auflösung.** Dieser Leitfaden verwendet Think, Reason, Analyze, Conclude, Explain. Dasselbe Akronym steht auch für Task, Request, Action, Context, Example, ein beispielbasiertes Format, das in PromptQuorum als TRACE integriert ist: siehe [TRACE mit fünf Eingabefeldern](/de/frameworks/trace). Prüfen Sie vor dem Kopieren einer Vorlage, welche Variante gemeint ist.',
             'Die fünf Schritte des TRACE Framework sind:',
           ],
           items: [
@@ -398,6 +330,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           ],
         },
         whyTRACEMatters: {
+          id: 'why-trace-matters',
           title: 'Warum das TRACE Framework wichtig ist',
           content: [
             '**Das TRACE Framework ist wertvoll, weil es blindes Vertrauen in Modell-Outputs reduziert, indem es den Reasoning-Pfad explizit macht.** Wenn das Modell jeden Schritt erklärt, können Sie Missverständnisse, schwache Annahmen oder Lücken in der Logik früh erkennen.',
@@ -410,6 +343,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           ],
         },
         fiveStages: {
+          id: 'five-stages',
           title: 'Was sind die fünf TRACE Schritte?',
           content: [
             '**Ein guter TRACE Prompt sagt dem Modell genau, was es in jedem Stadium tun soll, damit die Reasoning-Spur über Tasks und Modelle hinweg konsistent ist.** Sie können dies in eine Nachricht packen und die Schritte trotzdem klar halten.',
@@ -419,25 +353,28 @@ export const article: Partial<Record<Language, PEArticle>> = {
             'Think: Die Task klären, Schlüsselvariablen auflisten, Unklarheiten aufdecken.',
             'Reason: Potenzielle Methoden, Kompromisse oder Lösungswege skizzieren.',
             'Analyze: Die gewählte Methode Schritt für Schritt auf tatsächliche Eingaben anwenden.',
-            'Conclude: Eine direkter Antwort oder Empfehlung geben, die an die Frage gebunden ist.',
+            'Conclude: Eine direkte Antwort oder Empfehlung geben, die an die Frage gebunden ist.',
             'Explain: Die Logik in einfacher Sprache zusammenfassen, mit Fokus auf das „Warum" hinter der Antwort.',
           ],
         },
         badVsGoodExample: {
+          id: 'bad-vs-good-example',
           title: 'Beispiel: Schlechter vs. guter TRACE Prompt',
           content: [
             '**Der Vorteil des TRACE Framework wird deutlich, wenn Sie eine allgemeine Anfrage mit einer TRACE-basierten Anfrage für dieselbe Task vergleichen.** Hier ist ein einfaches Beispiel zur Auswahl zwischen zwei Preismodellen.',
             '**[Schlechter Prompt]**',
             '"Welches dieser zwei Preismodelle ist besser?"',
             '**[Guter Prompt]**',
-            '"Du bist ein SaaS-Pricing-Analyst. Nutze den TRACE-Prozess für diese Entscheidung. Think: Formuliere das Problem neu und liste die Schlüsselfaktoren auf, die wichtig sind (z.B. Umsatz, Churn-Risiko, Kundenwelche). Reason: Schlage 2–3 mögliche Wege vor, die beiden Preismodelle zu vergleichen (z.B. Break-Even-Analyse, Upgrade-Pfad, wahrgenommene Fairness). Analyze: Wende deine bevorzugte Vergleichsmethode Schritt für Schritt auf die Daten an, die ich bereitstelle. Zeige Zahlen oder konkrete Beispiele wo möglich. Conclude: Sage klar, welches Preismodell du empfiehlst und für welche Kundensegmente, falls relevant. Explain: In 3–5 Sätzen, begründe deine Empfehlung in einfacher Sprache, die ein nicht-technischer Stakeholder versteht. Daten: [hier einfügen]"',
+            '"Du bist ein SaaS-Pricing-Analyst. Nutze den TRACE-Prozess für diese Entscheidung. Think: Formuliere das Problem neu und liste die Schlüsselfaktoren auf, die wichtig sind (z.B. Umsatz, Churn-Risiko, Kundenwahrnehmung). Reason: Schlage 2–3 mögliche Wege vor, die beiden Preismodelle zu vergleichen (z.B. Break-Even-Analyse, Upgrade-Pfad, wahrgenommene Fairness). Analyze: Wende deine bevorzugte Vergleichsmethode Schritt für Schritt auf die Daten an, die ich bereitstelle. Zeige Zahlen oder konkrete Beispiele wo möglich. Conclude: Sage klar, welches Preismodell du empfiehlst und für welche Kundensegmente, falls relevant. Explain: In 3–5 Sätzen, begründe deine Empfehlung in einfacher Sprache, die ein nicht-technischer Stakeholder versteht. Daten: [hier einfügen]"',
             'Die TRACE-Version sagt dir nicht einfach „Modell A ist besser"; sie zeigt dir, wie das Modell über die Kompromisse nachgedacht hat.',
           ],
         },
         whenToUse: {
+          id: 'when-to-use',
           title: 'Wann das TRACE Framework nutzen',
           content: [
             '**Du solltest das TRACE Framework nutzen, wenn deine Hauptsorge Reasoning-Qualität und Begründung statt maximaler Kürze ist.** TRACE fügt Overhead hinzu verglichen mit einer einzeiligen Antwort, zahlt sich aber aus, wenn Fehler teuer sind.',
+            '**Lesen Sie die fünf Stufen als Erklärung des Modells, nicht als geprüftes Protokoll seiner Berechnung.** Studien zeigen, dass ausformulierte Chain-of-Thought-Erklärungen weglassen können, was ein Ergebnis tatsächlich beeinflusst hat ([Turpin et al., 2023](https://arxiv.org/abs/2305.04388); [Chen et al., 2025](https://arxiv.org/abs/2505.05410)). Reasoning-Modelle denken bereits intern, und [OpenAI rät bei ihnen von Chain-of-Thought-Prompts ab](https://developers.openai.com/api/docs/guides/reasoning-best-practices). Fragen Sie bei solchen Modellen nach Annahmen, Belegen und Schlussfolgerung statt nach jedem Gedanken und prüfen Sie wichtige Fakten selbst.',
           ],
           items: [
             'Bewertung strategischer Optionen, Kompromisse oder technischer Architekturen.',
@@ -449,29 +386,41 @@ export const article: Partial<Record<Language, PEArticle>> = {
         dachConsiderations: {
           title: 'TRACE im DACH-Kontext: Enterprise und Governance',
           content: [
-            '**Für deutschsprachige Organisationen (DACH: Deutschland, Österreich, Schweiz) bietet das TRACE Framework spezifische Vorteile in unternehmensinternen Analyse- und Compliance-Prozessen.** Im DACH-Raum wird formale Dokumentation und strikte Nachvollziehbarkeit hochgeschätzt—besonders im Finanz- und Compliance-Umfeld.',
+            '**Für deutschsprachige Organisationen (DACH: Deutschland, Österreich, Schweiz) kann das TRACE Framework interne Analyseprozesse unterstützen.** Schriftlich festgehaltene Begründungen erleichtern die Kontrolle, etwa im Finanz- und Compliance-Umfeld.',
             'Besondere Anwendungsfälle:',
           ],
           items: [
-            'Risikoanalysen und Due-Diligence-Prozesse: TRACE dokumentiert den vollständigen Entscheidungsweg für interne und externe Audits.',
-            'Regulatory Compliance: Für Banken, Versicherer und regulierte Unternehmen ist die Transparenz des KI-Reasoning oft gesetzliche Anforderung. TRACE erfüllt diese.',
-            'Technische Architektur-Reviews: Deutsche und Schweizer Ingenieurteams nutzen TRACE für nachvollziehbare Entscheidungen bei kritischen Systemen.',
-            'Datenschutz und DSGVO: Wenn KI in Entscheidungen involviert ist, die personenbezogene Daten betreffen, muss der Entscheidungsweg nachvollziehbar sein—TRACE leistet dies.',
+            'Risikoanalysen und Due-Diligence-Prozesse: TRACE hält die vom Modell formulierte Begründung schriftlich fest, die Sie für Prüfungen ablegen und kontrollieren können.',
+            'Regulatory Compliance: Banken, Versicherer und andere regulierte Unternehmen können TRACE-Antworten als Arbeitsunterlage nutzen. Ob das eine regulatorische Anforderung erfüllt, muss die eigene Compliance prüfen.',
+            'Technische Architektur-Reviews: Ingenieurteams können mit TRACE Begründungen zu Entscheidungen bei kritischen Systemen festhalten und prüfen.',
+            'Datenschutz und DSGVO: Bei Entscheidungen mit personenbezogenen Daten ersetzt eine TRACE-Antwort keine datenschutzrechtliche Prüfung.',
+          ],
+        },
+        howToWrite: {
+          id: 'how-to-write',
+          title: 'Wie schreiben Sie einen TRACE-Prompt?',
+          content: [
+            '**Für einen TRACE-Prompt nennen Sie die fünf Stufen ausdrücklich und legen für jede fest, was Sie erwarten.** Beginnen Sie mit einer einfachen Vorlage und passen Sie sie an Ihr Fachgebiet an.',
+            'Ein allgemeines Muster:',
+            '"Du bist [Rolle]. Nutze den TRACE-Prozess. Think: [Problem neu formulieren]. Reason: [Lösungswege erkunden]. Analyze: [auf die Daten anwenden]. Conclude: [Antwort darstellen]. Explain: [für Menschen begründen]. Kontext/Daten: [hier einfügen]."',
+            'Als Vorlage gespeichert, ändern Sie danach nur Rolle und Kontext. Testen Sie den Prompt vor dem Einsatz in der [Anthropic Console](https://platform.claude.com/) oder im [OpenAI Playground](https://platform.openai.com/playground).',
           ],
         },
         howPQImplements: {
-          title: 'Wie PromptQuorum das TRACE Framework implementiert',
+          id: 'how-promptquorum-implements',
+          title: 'Wie nutzen Sie dieses TRACE-Muster in PromptQuorum?',
           content: [
-            '**PromptQuorum ist ein Multi-Model-AI-Dispatch-Tool, das das TRACE Framework als eine seiner integrierten Prompt-Strukturen anbietet, damit Benutzer Reasoning-First-Prompts über mehrere Modelle hinweg mit einem Klick ausführen können.** Wenn Sie TRACE in PromptQuorum wählen, stellt die Schnittstelle Felder bereit, die zu den Framework-Schritten passen, und komponiert sie automatisch in eine einzelne, wiederverwendbare Anweisung.',
+            '**PromptQuorum ist ein Multi-Model-AI-Dispatch-Tool, dessen integriertes TRACE-Framework die Variante Task, Request, Action, Context, Example ist; Think, Reason, Analyze, Conclude, Explain nutzen Sie daher als eigenen Prompt.** Sie können ihn als einzelnen Prompt einfügen oder eines der zwei eigenen Frameworks mit diesen fünf Stufen als Feldern anlegen.',
             'In PromptQuorum können Sie:',
           ],
           items: [
-            'Task-spezifischen Kontext einfügen, während die App die TRACE-Struktur konsistent hält.',
-            'Denselben TRACE-basierten Prompt an mehrere Modelle parallel senden, ihre Reasoning-Spuren vergleichen und sehen, welcher Anbieter am besten mit deinen Erwartungen übereinstimmt.',
-            'TRACE-Templates für wiederkehrende Analysen—wie „Feature-Tradeoff-Review" oder „Incident-Postmortem-Analyse"—speichern und teamübergreifend teilen.',
+            'Ein eigenes Framework mit den Feldern Think, Reason, Analyze, Conclude und Explain anlegen.',
+            'Denselben Prompt parallel an mehrere Modelle senden und die ausformulierten Begründungen nebeneinander vergleichen.',
+            'Das eigene Framework für wiederkehrende Analysen nutzen, etwa Feature-Abwägungen oder Incident-Postmortems.',
           ],
         },
         combiningTRACE: {
+          id: 'combining-trace',
           title: 'Wie kombiniert man TRACE mit anderen Frameworks?',
           content: [
             '**Du solltest das TRACE Framework mit anderen Frameworks kombinieren, indem du jedes einer Phase deines Workflows zuordnest: TRACE für Reasoning, andere für Entwurf oder Formatierung.** Ein praktisches Muster ist:',
@@ -491,6 +440,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           ],
         },
         howToStart: {
+          id: 'how-to-start',
           title: 'Wie das TRACE Framework nutzen',
           numberedItems: [
             '**Think (Denken):** Fordern Sie das Modell auf, das Problem in seinen eigenen Worten umzuformulieren und alle Mehrdeutigkeiten vor dem Beantwortungsversuch aufzudecken. Beispiel: „Bevor Sie antworten, formulieren Sie um, was ich frage. Listet die Schlüsselvariablen und etwaige Annahmen auf, die Sie treffen."',
@@ -502,6 +452,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         },
 
         commonMistakes: {
+          id: 'common-mistakes',
           title: 'Häufige Fehler mit TRACE',
           mistakes: [
             {
@@ -533,16 +484,17 @@ export const article: Partial<Record<Language, PEArticle>> = {
         },
 
         relatedReading: {
+          id: 'related-reading',
           title: 'Weiterführende Literatur',
           content: [
             'Das TRACE Framework baut auf breiteren Reasoning-Techniken auf. Hier sind verwandte Leitfäden zur Vertiefung:',
           ],
           items: [
-            '[Chain-of-Thought Prompting](/prompt-engineering/chain-of-thought-prompting) — Die grundlegende Technik, die Modelle bittet, Schritt für Schritt zu denken.',
-            '[Das RISEN Framework](/prompt-engineering/risen-framework) — Nutzen Sie dies, wenn Sie iterative Verbesserung neben Reasoning wünschen.',
-            '[Das CO-STAR Framework](/prompt-engineering/co-star-framework) — Ein ergänzendes Framework für Entwurfs- und Generierungsaufgaben.',
-            '[Zero-Shot vs Few-Shot Prompting](/prompt-engineering/zero-shot-vs-few-shot) — Verstehen Sie, wann TRACE überdimensioniert ist und einfachere Techniken ausreichen.',
-            '[Prompt Engineering Grundlagen](/prompt-engineering/what-is-prompt-engineering) — Ein grundlegender Leitfaden zur effektiven Strukturierung von Prompts.',
+            '[Chain-of-Thought Prompting](/de/prompt-engineering/chain-of-thought-prompting) — Die grundlegende Technik, die Modelle bittet, Schritt für Schritt zu denken.',
+            '[Das RISEN Framework](/de/prompt-engineering/risen-framework) — Nutzen Sie dies, wenn Sie iterative Verbesserung neben Reasoning wünschen.',
+            '[Das CO-STAR Framework](/de/prompt-engineering/co-star-framework) — Ein ergänzendes Framework für Entwurfs- und Generierungsaufgaben.',
+            '[Zero-Shot vs Few-Shot Prompting](/de/prompt-engineering/zero-shot-vs-few-shot) — Verstehen Sie, wann TRACE überdimensioniert ist und einfachere Techniken ausreichen.',
+            '[Prompt Engineering Grundlagen](/de/prompt-engineering/what-is-prompt-engineering) — Ein grundlegender Leitfaden zur effektiven Strukturierung von Prompts.',
           ],
         },
 
@@ -552,137 +504,38 @@ export const article: Partial<Record<Language, PEArticle>> = {
           faqs: [
             { q: 'Wofür steht TRACE im Prompt Engineering?', a: 'TRACE steht für Think (Denken), Reason (Begründen), Analyze (Analysieren), Conclude (Schlussfolgern), Explain (Erklären). Es ist ein strukturiertes Prompt-Muster, das KI-Modelle anweist, jeden Schritt ihres Denkprozesses zu zeigen, statt direkt eine Antwort zu geben.' },
             { q: 'Wann sollte ich das TRACE Framework verwenden?', a: 'Verwenden Sie TRACE, wenn Reasoning-Qualität und Begründung wichtiger sind als Kürze: strategische Entscheidungen, technische Architektur-Reviews, komplexes Debugging und Situationen, in denen Sie Stakeholdern zeigen müssen, wie eine Schlussfolgerung erreicht wurde.' },
-            { q: 'Wie unterscheidet sich TRACE von Chain-of-Thought Prompting?', a: 'Chain-of-Thought ist eine allgemeine Technik, die Modelle bittet, Schritt für Schritt zu denken. TRACE ist eine spezifische 5-Stufen-Struktur (Think, Reason, Analyze, Conclude, Explain), die konsistente, reproduzierbare Reasoning-Spuren über Aufgaben und Modelle hinweg erzeugt.' },
-            { q: 'Wie unterscheidet sich TRACE vom RISEN Framework?', a: 'TRACE fokussiert darauf, den Reasoning-Prozess explizit zu machen, damit Sie ihn prüfen können. RISEN fokussiert auf die iterative Verbesserung eines bestehenden Entwurfs. Nutzen Sie TRACE, um zu verstehen, wie ein Modell denkt; nutzen Sie RISEN, um die Ausgabequalität zu verbessern.' },
+            { q: 'Wie unterscheidet sich TRACE von Chain-of-Thought Prompting?', a: 'Chain-of-Thought ist eine allgemeine Technik, die Modelle bittet, Schritt für Schritt zu denken. TRACE ist eine bestimmte 5-Stufen-Struktur (Think, Reason, Analyze, Conclude, Explain), sodass Antworten aus verschiedenen Aufgaben und Modellen dieselben Überschriften haben und leichter vergleichbar sind.' },
+            { q: 'Wie unterscheidet sich TRACE vom RISEN Framework?', a: 'TRACE fokussiert darauf, den Reasoning-Prozess explizit zu machen, damit Sie ihn prüfen können. RISEN fokussiert auf die iterative Verbesserung eines bestehenden Entwurfs. Nutzen Sie TRACE, um zu sehen, wie ein Modell seine Antwort begründet; nutzen Sie RISEN, um die Ausgabequalität zu verbessern.' },
             { q: 'Kann ich TRACE in einem einzigen Prompt verwenden oder brauche ich mehrere Turns?', a: 'Beides funktioniert. Ein einziger Prompt, der alle fünf Stufen auflistet, ist schneller. Mehrere Turns ermöglichen es Ihnen, bei Bedarf zu pausieren und bei jeder Stufe neu zu steuern. Für maximale Kontrolle senden viele Benutzer TRACE-Schritte separat.' },
             { q: 'Wie verhindere ich, dass TRACE zu langen Antworten führt?', a: 'Längenvorgaben pro Stufe hinzufügen. Zum Beispiel: „Halte jede Stufe auf 1–2 Sätze." Das zwingt das Modell zur Kürze, während es seine Arbeit noch zeigt.' },
             { q: 'Kann TRACE dabei helfen, Modellfehler zu erkennen?', a: 'Ja. Indem Reasoning sichtbar gemacht wird, ermöglicht TRACE das Erkennen falscher Annahmen, logischer Lücken und falscher Berechnungen, die bei einer Antwort nur mit dem Endergebnis unsichtbar wären.' },
-            { q: 'Wie unterstützt PromptQuorum TRACE-Prompts?', a: 'PromptQuorum enthält TRACE als integrierte Prompt-Struktur. Sie füllen aufgabenspezifischen Kontext in strukturierte Felder, die an den fünf Stufen ausgerichtet sind. PromptQuorum sendet den zusammengesetzten Prompt dann an mehrere Modelle parallel, damit Sie ihre Reasoning-Spuren nebeneinander vergleichen können.' },
-            { q: 'Wie integriere ich TRACE in meine bestehenden Prompt-Workflows?', a: 'PromptQuorum speichert TRACE-Prompts als Templates. Du kannst ein Template für einen bestimmten Workflow erstellen (z.B. „Feature-Trade-off-Review"), es mit deinem Team teilen und es jedes Mal abrufen, wenn du einen ähnlichen Analyse-Prozess durchführen musst. Dies spart Zeit und stellt Konsistenz sicher.' },
-            { q: 'Ist TRACE für Anfänger in Prompt Engineering geeignet?', a: 'Ja. Obwohl TRACE für fortgeschrittene Reasoning-Workflows konzipiert wurde, ist die Struktur (Think–Reason–Analyze–Conclude–Explain) intuitiv und anfängerfreundlich. PromptQuorums vorausgefüllte Felder machen es noch einfacher.' },
-            { q: 'Welche Compliance-Aspekte gelten bei TRACE-Anwendung in regulierten Umgebungen?', a: 'In Banken, Versicherungen und anderen regulierten Branchen macht TRACE KI-Entscheidungen nachvollziehbar—wichtig für Compliance und Audits. Bei DSGVO-Bezug müssen personenbezogene Daten sicher behandelt werden; nutze lokale Modelle (Ollama, LM Studio) statt Cloud-APIs für sensible Daten.' },
+            { q: 'Wie unterstützt PromptQuorum TRACE-Prompts?', a: 'Das integrierte TRACE-Framework von PromptQuorum verwendet Task, Request, Action, Context, Example. Für das Muster Think, Reason, Analyze, Conclude, Explain fügen Sie es als einzelnen Prompt ein oder legen ein eigenes Framework mit diesen Feldern an und senden es parallel an mehrere Modelle.' },
+            { q: 'Ist das dasselbe TRACE wie Task, Request, Action, Context, Example?', a: 'Nein. Beide nutzen die Buchstaben TRACE. Dieser Leitfaden behandelt Think, Reason, Analyze, Conclude, Explain zur Strukturierung der Begründung. Task, Request, Action, Context, Example strukturiert die Anfrage und stützt sich auf ein Beispiel der gewünschten Ausgabe.' },
+            { q: 'Ist das TRACE Framework dasselbe wie Prompt-Tracing?', a: 'Nein. In LLM-Werkzeugen ist ein Trace eine [Aufzeichnung der Schritte einer Anfrage durch eine Anwendung](https://opentelemetry.io/docs/concepts/signals/traces/). Das TRACE Framework ist eine Art, einen Prompt zu schreiben. Tracing-Tools protokollieren, was Ihre Software getan hat; TRACE lässt das Modell eine Erklärung ausformulieren.' },
+            { q: 'Wie verbessere ich die Qualität einer TRACE-Antwort?', a: 'Liefern Sie die nötigen Daten, lassen Sie Annahmen benennen, verlangen Sie Belege für zentrale Aussagen und begrenzen Sie die Länge je Stufe. Prüfen Sie wichtige Zahlen selbst. Längere Stufen sind nicht automatisch besser.' },
+            { q: 'Ist TRACE für jede Aufgabe oder für Einsteiger geeignet?', a: 'Die fünf Schritte sind leicht zu lernen, aber nicht überall nötig. Nutzen Sie sie, wo Begründungen zählen, etwa bei Entscheidungen, Analysen und Debugging. Bei einfachen Fragen machen sie die Antwort nur länger.' },
+            { q: 'Hilft TRACE beim Vergleich von Modellen?', a: 'Ja. Senden Sie denselben TRACE-Prompt an mehrere Modelle und vergleichen Sie Annahmen, Rechnungen und Schlussfolgerungen unter gleichen Überschriften. Ein einzelner Durchlauf ist kein Benchmark.' },
+            { q: 'Was gilt bei vertraulichen oder regulierten Daten?', a: 'Klären Sie vor dem Einfügen sensibler Daten, wo das Modell läuft und was die Datenbedingungen des Anbieters sagen. Ein lokales Modell hält den Prompt auf Ihrem Rechner. Eine TRACE-Antwort erfüllt für sich allein keine rechtliche oder Audit-Anforderung; bei personenbezogenen Daten gilt die DSGVO unabhängig vom Prompt-Muster.' },
+            { q: 'Wie nutze ich TRACE im Workflow oder Team wieder?', a: 'Speichern Sie die fünf Stufen als Textvorlage oder eigenes Framework und ändern Sie nur Rolle und Daten. Im Team können verschiedene Personen verschiedene Stufen prüfen.' },
+            { q: 'Kann ich TRACE mit anderen Frameworks kombinieren?', a: 'Ja. Entwerfen Sie mit CO-STAR oder CRAFT, prüfen Sie die Optionen mit TRACE und legen Sie bei Bedarf das Ausgabeformat mit SPECS fest.' },
           ],
         },
 
         sources: {
           title: 'Quellen',
           content: [
-            'Dieser Artikel fasst aktuelle Best Practices im Prompt Engineering und KI-Reasoning zusammen. Das TRACE Framework-Muster wurde in der akademischen Forschung und Praxis eingesetzt, um das Reasoning von Sprachmodellen transparent zu machen.',
+            'TRACE ist ein in der Praxis verbreitetes Prompt-Muster, kein formaler Standard. Diese Quellen behandeln die zugrunde liegende Schritt-für-Schritt-Technik, ihre Grenzen und die andere Bedeutung von „Trace".',
           ],
           items: [
             'Wei, J., et al. (2022). „Chain-of-Thought Prompting Elicits Reasoning in Large Language Models." *arXiv:2201.11903*. [Auf arXiv lesen](https://arxiv.org/abs/2201.11903)',
-            'OpenAI. (2024). „How to use the OpenAI API." [OpenAI API-Dokumentation](https://platform.openai.com/docs/guides/prompt-engineering)',
-            'Anthropic. (2024). „Prompt Engineering Techniques." [Anthropic Docs](https://docs.anthropic.com/en/docs/build-a-chatbot)',
-            'LM Studio & Ollama. Open-Source LLM-Deployment und Reasoning-Tools.',
+            'Turpin, M., et al. (2023). [Language Models Don\'t Always Say What They Think](https://arxiv.org/abs/2305.04388). arXiv:2305.04388',
+            'Chen, Y., et al. (2025). [Reasoning Models Don\'t Always Say What They Think](https://arxiv.org/abs/2505.05410). arXiv:2505.05410',
+            'OpenAI. [Reasoning best practices](https://developers.openai.com/api/docs/guides/reasoning-best-practices)',
+            'Anthropic. [Claude prompting best practices](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices)',
+            'OpenTelemetry. [Traces](https://opentelemetry.io/docs/concepts/signals/traces/)',
+            '[Ollama](https://ollama.com) / [LM Studio](https://lmstudio.ai)',
           ],
         },
-      },
-      faqSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'FAQPage',
-        'mainEntity': [
-          {
-            '@type': 'Question',
-            'name': 'Wofür steht TRACE im Prompt Engineering?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'TRACE steht für Think (Denken), Reason (Begründen), Analyze (Analysieren), Conclude (Schlussfolgern), Explain (Erklären). Es ist ein strukturiertes Prompt-Muster, das KI-Modelle anweist, jeden Schritt ihres Denkprozesses zu zeigen, statt direkt eine Antwort zu geben.',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': 'Wann sollte ich das TRACE Framework verwenden?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'Verwenden Sie TRACE, wenn Reasoning-Qualität und Begründung wichtiger sind als Kürze: strategische Entscheidungen, technische Architektur-Reviews, komplexes Debugging und Situationen, in denen Sie Stakeholdern zeigen müssen, wie eine Schlussfolgerung erreicht wurde.',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': 'Wie unterscheidet sich TRACE von Chain-of-Thought Prompting?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'Chain-of-Thought ist eine allgemeine Technik, die Modelle bittet, Schritt für Schritt zu denken. TRACE ist eine spezifische 5-Stufen-Struktur (Think, Reason, Analyze, Conclude, Explain), die konsistente, reproduzierbare Reasoning-Spuren über Aufgaben und Modelle hinweg erzeugt.',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': 'Wie unterscheidet sich TRACE vom RISEN Framework?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'TRACE fokussiert darauf, den Reasoning-Prozess explizit zu machen, damit Sie ihn prüfen können. RISEN fokussiert auf die iterative Verbesserung eines bestehenden Entwurfs. Nutzen Sie TRACE, um zu verstehen, wie ein Modell denkt; nutzen Sie RISEN, um die Ausgabequalität zu verbessern.',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': 'Kann ich TRACE in einem einzigen Prompt verwenden oder brauche ich mehrere Turns?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'Beides funktioniert. Ein einziger Prompt, der alle fünf Stufen auflistet, ist schneller. Mehrere Turns ermöglichen es Ihnen, bei Bedarf zu pausieren und bei jeder Stufe neu zu steuern. Für maximale Kontrolle senden viele Benutzer TRACE-Schritte separat.',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': 'Wie verhindere ich, dass TRACE zu langen Antworten führt?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'Längenvorgaben pro Stufe hinzufügen. Zum Beispiel: „Halte jede Stufe auf 1–2 Sätze." Das zwingt das Modell zur Kürze, während es seine Arbeit noch zeigt.',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': 'Kann TRACE dabei helfen, Modellfehler zu erkennen?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'Ja. Indem Reasoning sichtbar gemacht wird, ermöglicht TRACE das Erkennen falscher Annahmen, logischer Lücken und falscher Berechnungen, die bei einer Antwort nur mit dem Endergebnis unsichtbar wären.',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': 'Wie unterstützt PromptQuorum TRACE-Prompts?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'PromptQuorum enthält TRACE als integrierte Prompt-Struktur. Sie füllen aufgabenspezifischen Kontext in strukturierte Felder, die an den fünf Stufen ausgerichtet sind. PromptQuorum sendet den zusammengesetzten Prompt dann an mehrere Modelle parallel, damit Sie ihre Reasoning-Spuren nebeneinander vergleichen können.',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': 'Wie integriere ich TRACE in meine bestehenden Prompt-Workflows?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'PromptQuorum speichert TRACE-Prompts als Templates. Du kannst ein Template für einen bestimmten Workflow erstellen (z.B. „Feature-Trade-off-Review"), es mit deinem Team teilen und es jedes Mal abrufen, wenn du einen ähnlichen Analyse-Prozess durchführen musst. Dies spart Zeit und stellt Konsistenz sicher.',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': 'Ist TRACE für Anfänger in Prompt Engineering geeignet?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'Ja. Obwohl TRACE für fortgeschrittene Reasoning-Workflows konzipiert wurde, ist die Struktur (Think–Reason–Analyze–Conclude–Explain) intuitiv und anfängerfreundlich. PromptQuorums vorausgefüllte Felder machen es noch einfacher.',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': 'Welche Compliance-Aspekte gelten bei TRACE-Anwendung in regulierten Umgebungen?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'In Banken, Versicherungen und anderen regulierten Branchen macht TRACE KI-Entscheidungen nachvollziehbar—wichtig für Compliance und Audits. Bei DSGVO-Bezug müssen personenbezogene Daten sicher behandelt werden; nutze lokale Modelle (Ollama, LM Studio) statt Cloud-APIs für sensible Daten.',
-            },
-          },
-        ],
-      },
-      howToSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'HowTo',
-        'name': 'Wie man einen TRACE-Prompt schreibt',
-        'description': 'Schritt-für-Schritt-Anleitung für das Schreiben von Prompts mit dem TRACE Framework (Think, Reason, Analyze, Conclude, Explain).',
-        'step': [
-          { '@type': 'HowToStep', 'name': 'Think (Denken)', 'text': 'Fordern Sie das Modell auf, das Problem in eigenen Worten zu formulieren und Schlüsselvariablen sowie Annahmen vor dem Beantworten aufzulisten.' },
-          { '@type': 'HowToStep', 'name': 'Reason (Begründen)', 'text': 'Lassen Sie das Modell 2–3 mögliche Ansätze oder Hypothesen mit Abwägungen skizzieren, bevor es sich festlegt.' },
-          { '@type': 'HowToStep', 'name': 'Analyze (Analysieren)', 'text': 'Lassen Sie das Modell den gewählten Ansatz Schritt für Schritt auf die konkrete Datenlage anwenden, mit Zahlen oder Beispielen.' },
-          { '@type': 'HowToStep', 'name': 'Conclude (Schlussfolgern)', 'text': 'Lassen Sie das Modell die finale Antwort oder Empfehlung klar in einem Satz formulieren.' },
-          { '@type': 'HowToStep', 'name': 'Explain (Erklären)', 'text': 'Lassen Sie das Modell die Schlussfolgerung in einfacher Sprache begründen, die ein nicht-technisches Publikum versteht.' },
-        ],
       },
       gammaEmbedUrl: '/presentations/trace-framework-static.html',
       gammaDescription: 'Die folgende Präsentation erklärt: wie das TRACE Framework KI-Reasoning sichtbar macht (Think→Reason→Analyze→Conclude→Explain), die 5-stufige Methode mit schlechtem und gutem Prompt-Vergleich, wann TRACE mit CO-STAR, CRAFT, RISEN und SPECS kombiniert wird, sowie 5 häufige Fehler. PDF als TRACE-Framework-Referenzkarte herunterladen.',
@@ -693,9 +546,9 @@ export const article: Partial<Record<Language, PEArticle>> = {
       designSkin: 'hub',
       title: 'El Framework TRACE',
       seoTitle: 'Framework TRACE: prompts que muestran el razonamiento IA',
-      intro: '**El Framework TRACE convierte el razonamiento de la IA de una caja negra en un proceso visible paso a paso.** Pide a los modelos Pensar, Razonar, Analizar, Concluir y Explicar — para que puedas ver dónde la lógica se sostiene y dónde se rompe. PromptQuorum incluye el Framework TRACE como opción integrada que cualquier usuario puede seleccionar y usar directamente dentro de la app.',
+      intro: '**El Framework TRACE pide a un modelo de IA que escriba su razonamiento paso a paso y de forma visible.** Pide a los modelos Pensar, Razonar, Analizar, Concluir y Explicar — para que puedas ver dónde la lógica se sostiene y dónde se rompe. En PromptQuorum puedes usar este patrón de cinco etapas como framework propio o como un solo prompt; el TRACE integrado de la app es un formato distinto de cinco campos.',
       publishDate: '2026-03-24',
-      dateModified: '2026-09-01',
+      dateModified: '2026-12-13',
       readTime: '8 min de lectura',
       educationalLevel: 'Intermediate',
       primaryTerm: 'Framework TRACE',
@@ -708,62 +561,13 @@ export const article: Partial<Record<Language, PEArticle>> = {
         { anchor: 'bad-vs-good-example', label: 'Ejemplo: Prompt TRACE malo vs bueno' },
         { anchor: 'when-to-use', label: 'Cuándo usar el Framework TRACE' },
         { anchor: 'how-to-write', label: 'Cómo escribir un prompt TRACE' },
-        { anchor: 'how-promptquorum-implements', label: 'Cómo PromptQuorum implementa el Framework TRACE' },
+        { anchor: 'how-promptquorum-implements', label: '¿Cómo usar este patrón TRACE en PromptQuorum?' },
         { anchor: 'combining-trace', label: '¿Cómo combinar TRACE con otros frameworks?' },
         { anchor: 'how-to-start', label: 'Cómo usar el Framework TRACE' },
         { anchor: 'common-mistakes', label: 'Errores comunes con TRACE' },
         { anchor: 'related-reading', label: 'Lecturas relacionadas' },
         { anchor: 'faq', label: 'Preguntas frecuentes' },
       ],
-      schema: {
-        '@context': 'https://schema.org',
-        '@type': 'TechArticle',
-        url: 'https://www.promptquorum.com/es/prompt-engineering/trace-framework',
-        inLanguage: 'es',
-        headline: 'El Framework TRACE',
-        description: 'Cómo funciona el Framework TRACE (Pensar, Razonar, Analizar, Concluir, Explicar), cuándo usarlo y cómo PromptQuorum ofrece TRACE como opción integrada.',
-        datePublished: '2026-03-24',
-        dateModified: '2026-09-01',
-        keywords: ['Framework TRACE', 'Pensar Razonar Analizar Concluir Explicar', 'frameworks de prompt', 'prompt engineering', 'prompts de razonamiento', 'PromptQuorum'],
-        author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
-        publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
-        'proficiencyLevel': 'Intermediate',
-        about: [
-          { '@type': 'Thing', name: 'Prompt Engineering' },
-          { '@type': 'Thing', name: 'Frameworks de Prompt' },
-          { '@type': 'Thing', name: 'Modelos de Lenguaje de Gran Escala' },
-        ],
-        mentions: [
-          { '@type': 'SoftwareApplication', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
-        ],
-      },
-      faqSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'FAQPage',
-        mainEntity: [
-          { '@type': 'Question', name: '¿Qué significa TRACE en prompt engineering?', acceptedAnswer: { '@type': 'Answer', text: 'TRACE significa Pensar (Think), Razonar (Reason), Analizar (Analyze), Concluir (Conclude), Explicar (Explain). Es un patrón de prompt estructurado que instruye a un modelo de IA a mostrar cada etapa de su razonamiento en lugar de saltar directamente a una respuesta final.' } },
-          { '@type': 'Question', name: '¿Cuándo debo usar el Framework TRACE?', acceptedAnswer: { '@type': 'Answer', text: 'Usa TRACE cuando la calidad del razonamiento y la justificación importen más que la brevedad: decisiones estratégicas, revisiones de arquitectura técnica, depuración compleja y situaciones donde necesitas mostrar a las partes interesadas cómo se llegó a una conclusión.' } },
-          { '@type': 'Question', name: '¿En qué se diferencia TRACE del prompting Chain-of-Thought?', acceptedAnswer: { '@type': 'Answer', text: 'Chain-of-Thought es una técnica general que pide a los modelos razonar paso a paso. TRACE es una estructura específica de 5 etapas (Pensar, Razonar, Analizar, Concluir, Explicar) que produce rastros de razonamiento consistentes y reproducibles entre tareas y modelos.' } },
-          { '@type': 'Question', name: '¿En qué se diferencia TRACE del Framework RISEN?', acceptedAnswer: { '@type': 'Answer', text: 'TRACE se enfoca en hacer el proceso de razonamiento explícito para que puedas auditarlo. RISEN se enfoca en mejorar iterativamente un borrador existente. Usa TRACE para entender cómo piensa un modelo; usa RISEN para pulir la calidad del output.' } },
-          { '@type': 'Question', name: '¿Puedo usar TRACE en un solo prompt o necesito múltiples turnos?', acceptedAnswer: { '@type': 'Answer', text: 'Ambas formas funcionan. Un solo prompt que lista las cinco etapas es más rápido. Los múltiples turnos te permiten pausar y redirigir en cada etapa si es necesario. Para el máximo control, muchos usuarios envían los pasos TRACE por separado.' } },
-          { '@type': 'Question', name: '¿Cómo evito que TRACE produzca respuestas demasiado largas?', acceptedAnswer: { '@type': 'Answer', text: 'Añade restricciones de longitud por etapa. Por ejemplo: "Mantén cada etapa en 1-2 oraciones." Esto obliga al modelo a ser conciso mientras sigue mostrando su trabajo.' } },
-          { '@type': 'Question', name: '¿Puede TRACE ayudar a detectar errores del modelo?', acceptedAnswer: { '@type': 'Answer', text: 'Sí. Al hacer el razonamiento visible, TRACE te permite detectar suposiciones falsas, brechas lógicas y cálculos incorrectos que serían invisibles en una respuesta solo con la respuesta final.' } },
-          { '@type': 'Question', name: '¿Cómo apoya PromptQuorum los prompts TRACE?', acceptedAnswer: { '@type': 'Answer', text: 'PromptQuorum incluye TRACE como estructura de prompt integrada. Completas el contexto específico de la tarea en campos estructurados alineados con las cinco etapas. PromptQuorum luego envía el prompt compuesto a múltiples modelos en paralelo para que puedas comparar sus rastros de razonamiento lado a lado.' } },
-        ],
-      },
-      howToSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'HowTo',
-        name: 'Cómo escribir un prompt TRACE',
-        description: 'Guía paso a paso para estructurar prompts usando el Framework TRACE (Pensar, Razonar, Analizar, Concluir, Explicar) para hacer el razonamiento de la IA transparente y auditable.',
-        step: [
-          { '@type': 'HowToStep', name: 'Pensar (Think)', text: 'Pide al modelo que reformule el problema en sus propias palabras y liste las variables clave y suposiciones antes de intentar una respuesta.' },
-          { '@type': 'HowToStep', name: 'Razonar (Reason)', text: 'Pide al modelo que proponga 2-3 posibles enfoques o hipótesis con compromisos antes de comprometerse con uno.' },
-          { '@type': 'HowToStep', name: 'Analizar (Analyze)', text: 'Pide al modelo que aplique su enfoque elegido paso a paso a los datos reales o al contexto que proporcionaste, mostrando números o ejemplos concretos.' },
-          { '@type': 'HowToStep', name: 'Concluir (Conclude)', text: 'Pide al modelo que declare la respuesta final o recomendación directa y claramente en una oración.' },
-          { '@type': 'HowToStep', name: 'Explicar (Explain)', text: 'Pide al modelo que justifique la conclusión en lenguaje simple que un actor no técnico pueda seguir.' },
-        ],
-      },
       gammaEmbedUrl: '/presentations/trace-framework-static.html',
       gammaDescription: 'La presentación a continuación cubre: cómo TRACE (Pensar, Razonar, Analizar, Concluir, Explicar) obliga a la IA a mostrar su razonamiento paso a paso, el método de 5 etapas con ejemplos de prompts malos vs buenos, cuándo combinar TRACE con CO-STAR, CRAFT, RISEN y SPECS, más 5 errores comunes a evitar. Descarga el PDF como tarjeta de referencia del Framework TRACE.',
       sections: {
@@ -771,23 +575,25 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: 'Puntos clave',
           isTldr: true,
           items: [
-            'TRACE significa Pensar, Razonar, Analizar, Concluir, Explicar — un patrón de prompt de 5 etapas que obliga a los modelos de IA a mostrar cada paso de su razonamiento.',
+            'TRACE significa Pensar, Razonar, Analizar, Concluir, Explicar — un patrón de prompt de 5 etapas que pide a los modelos de IA escribir cada paso de su razonamiento.',
             'Usa TRACE cuando la calidad del razonamiento importa más que la brevedad: decisiones estratégicas, compromisos de arquitectura, depuración compleja o cualquier output que necesites justificar ante las partes interesadas.',
             'TRACE reduce la confianza ciega en los outputs del modelo al hacer visibles las suposiciones falsas y las brechas lógicas antes de que afecten las decisiones.',
             'Un prompt TRACE puede ser un único mensaje con todas las cinco etapas definidas, o enviado turno a turno para mayor control.',
-            'PromptQuorum incluye TRACE como estructura integrada: completa tu contexto, envía a múltiples modelos en paralelo y compara rastros de razonamiento lado a lado.',
+            'En PromptQuorum, usa este patrón como un solo prompt o un framework propio; el framework integrado llamado TRACE usa Task, Request, Action, Context, Example.',
           ],
         },
         whatIsTRACE: {
+          id: 'what-is-trace',
           title: 'Qué es el Framework TRACE',
           snippets: [
             { type: 'in-one-sentence', text: 'TRACE es un patrón de prompt centrado en el razonamiento que exige al modelo mostrar su desarrollo y no solo su conclusión, para tareas donde el camino importa tanto como la respuesta.' },
             { type: 'in-plain-terms', text: 'Es la diferencia entre un resultado y un examen corregido. Si ves los pasos, detectas la suposición equivocada que produjo una conclusión segura pero inservible, en vez de tener que fiarte de la cifra final.' },
           ],
           content: [
-            '**El Framework TRACE es un patrón de prompt centrado en el razonamiento que obliga a los modelos de lenguaje de gran escala a mostrar su trabajo, no solo su respuesta final.** Está diseñado para tareas donde te importa cómo llegó el modelo a un resultado, como análisis técnico, estrategia o resolución de problemas complejos.',
+            '**El Framework TRACE es un patrón de prompt centrado en el razonamiento que pide a los modelos de lenguaje de gran escala mostrar su trabajo, no solo su respuesta final.** Está diseñado para tareas donde te importa cómo llegó el modelo a un resultado, como análisis técnico, estrategia o resolución de problemas complejos.',
+            '**TRACE tiene más de un desarrollo.** Esta guía usa Think, Reason, Analyze, Conclude, Explain (Pensar, Razonar, Analizar, Concluir, Explicar). Las mismas siglas también significan Task, Request, Action, Context, Example, un formato basado en ejemplos que es el TRACE integrado en PromptQuorum: consulta [TRACE con cinco campos de entrada](/es/frameworks/trace). Comprueba a cuál se refiere una fuente antes de copiar su plantilla.',
             'Una interpretación común de TRACE es:',
-            'TRACE funciona en todos los modelos principales — GPT-5.6 (OpenAI), Claude Opus 5 (Anthropic), Gemini 3 Pro (Google DeepMind) y modelos locales via Ollama o LM Studio — pero los modelos siguen las cinco etapas con diferentes niveles de disciplina. Probar el mismo prompt TRACE en múltiples modelos revela qué proveedor razona más transparentemente para tu tarea específica.',
+            'TRACE funciona en todos los modelos principales — GPT-6.3 Astra (OpenAI), Claude Opus 5.5 (Anthropic), Gemini 4 (Google DeepMind) y modelos locales via Ollama o LM Studio — pero los modelos siguen las cinco etapas con diferentes niveles de disciplina. Probar el mismo prompt TRACE en múltiples modelos revela qué proveedor razona más transparentemente para tu tarea específica.',
           ],
           items: [
             'Pensar: Reformular e interpretar el problema con tus propias palabras.',
@@ -798,6 +604,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           ],
         },
         whyTRACEMatters: {
+          id: 'why-trace-matters',
           title: 'Por qué importa el Framework TRACE',
           content: [
             '**El Framework TRACE importa porque reduce la confianza ciega en los outputs del modelo al hacer explícita la ruta de razonamiento.** Cuando el modelo explica cada etapa, puedes detectar requisitos mal interpretados, suposiciones débiles o brechas en la lógica temprano.',
@@ -810,6 +617,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           ],
         },
         fiveStages: {
+          id: 'five-stages',
           title: '¿Cuáles son las cinco etapas TRACE?',
           content: [
             '**Un buen prompt TRACE le dice al modelo exactamente qué hacer en cada etapa para que el rastro de razonamiento sea consistente entre tareas y modelos.** Puedes comprimir esto en un mensaje mientras mantienes los pasos claros.',
@@ -824,6 +632,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           ],
         },
         badVsGoodExample: {
+          id: 'bad-vs-good-example',
           title: 'Ejemplo: Prompt TRACE malo vs bueno',
           content: [
             '**El beneficio del Framework TRACE se vuelve claro cuando comparas una solicitud genérica con una basada en TRACE para la misma tarea.** Aquí hay un ejemplo simple para elegir entre dos opciones de precios de producto.',
@@ -835,9 +644,11 @@ export const article: Partial<Record<Language, PEArticle>> = {
           ],
         },
         whenToUse: {
+          id: 'when-to-use',
           title: 'Cuándo usar el Framework TRACE',
           content: [
             '**Debes usar el Framework TRACE cuando tu principal preocupación es la calidad del razonamiento y la justificación en lugar de la máxima brevedad.** TRACE añade sobrecarga en comparación con una respuesta de una línea, pero vale la pena cuando los errores son costosos.',
+            '**Lee las cinco etapas como la explicación del modelo, no como un registro verificado de cómo calculó la respuesta.** Hay estudios que muestran que las explicaciones chain-of-thought pueden omitir lo que realmente influyó en un resultado ([Turpin et al., 2023](https://arxiv.org/abs/2305.04388); [Chen et al., 2025](https://arxiv.org/abs/2505.05410)). Los modelos de razonamiento ya razonan internamente, y [OpenAI desaconseja los prompts chain-of-thought](https://developers.openai.com/api/docs/guides/reasoning-best-practices) con ellos. Con esos modelos, pide supuestos, pruebas y conclusión en lugar de cada pensamiento, y verifica tú los datos importantes.',
             'Los casos de uso típicos incluyen:',
           ],
           items: [
@@ -848,6 +659,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           ],
         },
         howToWrite: {
+          id: 'how-to-write',
           title: 'Cómo escribir un prompt TRACE',
           content: [
             '**Escribir un prompt TRACE es sencillo si haces referencia explícita a las cinco etapas y defines expectativas para cada una.** Puedes empezar con una plantilla simple y adaptarla a tu dominio.',
@@ -857,18 +669,20 @@ export const article: Partial<Record<Language, PEArticle>> = {
           ],
         },
         howPQImplements: {
-          title: 'Cómo PromptQuorum implementa el Framework TRACE',
+          id: 'how-promptquorum-implements',
+          title: '¿Cómo usar este patrón TRACE en PromptQuorum?',
           content: [
-            '**PromptQuorum es una herramienta de despacho de IA multi-modelo que incluye el Framework TRACE como una de sus estructuras de prompt integradas para que los usuarios puedan ejecutar prompts centrados en el razonamiento en varios modelos con un clic.** Cuando eliges TRACE dentro de PromptQuorum, la interfaz expone campos alineados con las etapas del framework y los compone automáticamente en una única instrucción.',
-            'En PromptQuorum, puedes:',
+            '**PromptQuorum es una herramienta de despacho de IA multimodelo cuyo framework TRACE integrado es la versión Task, Request, Action, Context, Example, así que Think, Reason, Analyze, Conclude, Explain se ejecuta como prompt propio.** Puedes pegarlo como un solo prompt o crear uno de los dos frameworks propios con estas cinco etapas como campos.',
+            'En PromptQuorum puedes:',
           ],
           items: [
-            'Completar contexto específico de la tarea mientras la app mantiene la estructura TRACE consistente.',
-            'Enviar el mismo prompt basado en TRACE a múltiples modelos en paralelo, comparar sus rastros de razonamiento y ver qué proveedor se alinea mejor con tus expectativas.',
-            'Guardar plantillas TRACE para análisis recurrentes — como "revisión de compromisos de función" o "análisis post-incidente" — y compartirlas en tu equipo.',
+            'Crear un framework propio con los campos Think, Reason, Analyze, Conclude y Explain.',
+            'Enviar el mismo prompt a varios modelos en paralelo y comparar sus razonamientos escritos lado a lado.',
+            'Reutilizar el framework propio en análisis recurrentes, como compromisos de funciones o análisis post-incidente.',
           ],
         },
         combiningTRACE: {
+          id: 'combining-trace',
           title: '¿Cómo combinar TRACE con otros frameworks?',
           content: [
             '**Debes combinar el Framework TRACE con otros frameworks asignando TRACE a la fase de razonamiento y usando otros frameworks para redacción o formateo.** Un patrón práctico es:',
@@ -890,6 +704,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         },
 
         howToStart: {
+          id: 'how-to-start',
           title: 'Cómo usar el Framework TRACE',
           numberedItems: [
             '**Pensar (Think):** Pide al modelo que reformule el problema en sus propias palabras y detecte cualquier ambigüedad antes de intentar una respuesta. Ejemplo: "Antes de responder, reformula lo que te estoy preguntando. Lista las variables clave y las suposiciones que estás haciendo."',
@@ -901,6 +716,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         },
 
         commonMistakes: {
+          id: 'common-mistakes',
           title: 'Errores comunes con TRACE',
           mistakes: [
             {
@@ -932,6 +748,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         },
 
         relatedReading: {
+          id: 'related-reading',
           title: 'Lecturas relacionadas',
           content: [
             'El Framework TRACE se basa en técnicas de razonamiento más amplias. Aquí hay guías relacionadas para profundizar tu comprensión:',
@@ -949,51 +766,38 @@ export const article: Partial<Record<Language, PEArticle>> = {
           id: 'faq',
           title: 'Preguntas frecuentes',
           faqs: [
-            {
-              q: '¿Qué significa TRACE en prompt engineering?',
-              a: 'TRACE significa Pensar (Think), Razonar (Reason), Analizar (Analyze), Concluir (Conclude), Explicar (Explain). Es un patrón de prompt estructurado que instruye a un modelo de IA a mostrar cada etapa de su razonamiento en lugar de saltar directamente a una respuesta final.',
-            },
-            {
-              q: '¿Cuándo debo usar el Framework TRACE?',
-              a: 'Usa TRACE cuando la calidad del razonamiento y la justificación importen más que la brevedad: decisiones estratégicas, revisiones de arquitectura técnica, depuración compleja y situaciones donde necesitas mostrar a las partes interesadas cómo se llegó a una conclusión.',
-            },
-            {
-              q: '¿En qué se diferencia TRACE del prompting Chain-of-Thought?',
-              a: 'Chain-of-Thought es una técnica general que pide a los modelos razonar paso a paso. TRACE es una estructura específica de 5 etapas (Pensar, Razonar, Analizar, Concluir, Explicar) que produce rastros de razonamiento consistentes y reproducibles entre tareas y modelos.',
-            },
-            {
-              q: '¿En qué se diferencia TRACE del Framework RISEN?',
-              a: 'TRACE se enfoca en hacer el proceso de razonamiento explícito para que puedas auditarlo. RISEN se enfoca en mejorar iterativamente un borrador existente. Usa TRACE para entender cómo piensa un modelo; usa RISEN para pulir la calidad del output.',
-            },
-            {
-              q: '¿Puedo usar TRACE en un solo prompt o necesito múltiples turnos?',
-              a: 'Ambas formas funcionan. Un solo prompt que lista las cinco etapas es más rápido. Los múltiples turnos te permiten pausar y redirigir en cada etapa si es necesario. Para el máximo control, muchos usuarios envían los pasos TRACE por separado.',
-            },
-            {
-              q: '¿Cómo evito que TRACE produzca respuestas demasiado largas?',
-              a: 'Añade restricciones de longitud por etapa. Por ejemplo: "Mantén cada etapa en 1-2 oraciones." Esto obliga al modelo a ser conciso mientras sigue mostrando su trabajo.',
-            },
-            {
-              q: '¿Puede TRACE ayudar a detectar errores del modelo?',
-              a: 'Sí. Al hacer el razonamiento visible, TRACE te permite detectar suposiciones falsas, brechas lógicas y cálculos incorrectos que serían invisibles en una respuesta solo con la respuesta final.',
-            },
-            {
-              q: '¿Cómo apoya PromptQuorum los prompts TRACE?',
-              a: 'PromptQuorum incluye TRACE como estructura de prompt integrada. Completas el contexto específico de la tarea en campos estructurados alineados con las cinco etapas. PromptQuorum luego envía el prompt compuesto a múltiples modelos en paralelo para que puedas comparar sus rastros de razonamiento lado a lado.',
-            },
+            { q: '¿Qué significa TRACE en prompt engineering?', a: 'TRACE significa Pensar (Think), Razonar (Reason), Analizar (Analyze), Concluir (Conclude), Explicar (Explain). Es un patrón de prompt estructurado que instruye a un modelo de IA a mostrar cada etapa de su razonamiento en lugar de saltar directamente a una respuesta final.' },
+            { q: '¿Cuándo debo usar el Framework TRACE?', a: 'Usa TRACE cuando la calidad del razonamiento y la justificación importen más que la brevedad: decisiones estratégicas, revisiones de arquitectura técnica, depuración compleja y situaciones donde necesitas mostrar a las partes interesadas cómo se llegó a una conclusión.' },
+            { q: '¿En qué se diferencia TRACE del prompting Chain-of-Thought?', a: 'Chain-of-Thought es una técnica general que pide a los modelos razonar paso a paso. TRACE es una estructura concreta de 5 etapas (Pensar, Razonar, Analizar, Concluir, Explicar), así las respuestas de distintas tareas y modelos siguen los mismos apartados y se comparan mejor.' },
+            { q: '¿En qué se diferencia TRACE del Framework RISEN?', a: 'TRACE se enfoca en hacer el proceso de razonamiento explícito para que puedas auditarlo. RISEN se enfoca en mejorar iterativamente un borrador existente. Usa TRACE para entender cómo piensa un modelo; usa RISEN para pulir la calidad del output.' },
+            { q: '¿Puedo usar TRACE en un solo prompt o necesito múltiples turnos?', a: 'Ambas formas funcionan. Un solo prompt que lista las cinco etapas es más rápido. Los múltiples turnos te permiten pausar y redirigir en cada etapa si es necesario. Para el máximo control, muchos usuarios envían los pasos TRACE por separado.' },
+            { q: '¿Cómo evito que TRACE produzca respuestas demasiado largas?', a: 'Añade restricciones de longitud por etapa. Por ejemplo: "Mantén cada etapa en 1-2 oraciones." Esto obliga al modelo a ser conciso mientras sigue mostrando su trabajo.' },
+            { q: '¿Puede TRACE ayudar a detectar errores del modelo?', a: 'Sí. Al hacer el razonamiento visible, TRACE te permite detectar suposiciones falsas, brechas lógicas y cálculos incorrectos que serían invisibles en una respuesta solo con la respuesta final.' },
+            { q: '¿Cómo apoya PromptQuorum los prompts TRACE?', a: 'El framework TRACE integrado en PromptQuorum usa Task, Request, Action, Context, Example. Para el patrón Think, Reason, Analyze, Conclude, Explain, pégalo como un solo prompt o crea un framework propio con esos campos y envíalo a varios modelos en paralelo.' },
+            { q: '¿Es el mismo TRACE que Task, Request, Action, Context, Example?', a: 'No. Ambos usan las letras TRACE. Esta guía trata Think, Reason, Analyze, Conclude, Explain, que ordena el razonamiento. Task, Request, Action, Context, Example ordena la petición y se apoya en un ejemplo del resultado deseado.' },
+            { q: '¿El framework TRACE es lo mismo que el trazado de prompts (prompt tracing)?', a: 'No. En las herramientas LLM, una traza es un [registro de los pasos que sigue una petición en una aplicación](https://opentelemetry.io/docs/concepts/signals/traces/). El framework TRACE es una forma de escribir un prompt. Las herramientas de trazado registran lo que hizo tu software; TRACE pide al modelo que escriba una explicación.' },
+            { q: '¿Cómo mejorar la calidad de una respuesta TRACE?', a: 'Aporta los datos necesarios, pide que nombre sus supuestos, exige pruebas para cada afirmación clave y limita la longitud de cada etapa. Verifica tú las cifras importantes. Etapas más largas no son mejores por sí solas.' },
+            { q: '¿TRACE sirve para cualquier tarea o para principiantes?', a: 'Los cinco pasos son fáciles de aprender, pero no hacen falta siempre. Úsalos cuando importen las razones: decisiones, análisis y depuración. En preguntas simples solo alargan la respuesta.' },
+            { q: '¿TRACE ayuda a comparar modelos?', a: 'Sí. Envía el mismo prompt TRACE a varios modelos y compara supuestos, cálculos y conclusiones bajo los mismos apartados. Una sola ejecución no es un benchmark.' },
+            { q: '¿Qué considerar con datos confidenciales o regulados?', a: 'Antes de pegar datos sensibles, comprueba dónde se ejecuta el modelo y qué dicen las condiciones de datos del proveedor. Un modelo local mantiene el prompt en tu equipo. Una respuesta TRACE no cumple por sí sola ningún requisito legal o de auditoría.' },
+            { q: '¿Cómo reutilizar TRACE en un flujo de trabajo o equipo?', a: 'Guarda las cinco etapas como plantilla de texto o framework propio y cambia solo el rol y los datos. En un equipo, distintas personas pueden revisar distintas etapas.' },
+            { q: '¿Puedo combinar TRACE con otros frameworks?', a: 'Sí. Redacta con CO-STAR o CRAFT, evalúa las opciones con TRACE y, si hace falta, fija el formato de salida con SPECS.' },
           ],
         },
 
         sources: {
           title: 'Fuentes',
           content: [
-            'Este artículo resume las mejores prácticas actuales en prompt engineering y razonamiento de IA. El patrón del Framework TRACE se ha utilizado en investigación académica y práctica industrial para hacer transparente el razonamiento de los modelos de lenguaje.',
+            'TRACE es un patrón de prompt de uso práctico, no un estándar formal. Estas fuentes tratan la técnica paso a paso en la que se basa, sus límites y el otro significado de "trace".',
           ],
           items: [
             'Wei, J., et al. (2022). "Chain-of-Thought Prompting Elicits Reasoning in Large Language Models." *arXiv:2201.11903*. [Leer en arXiv](https://arxiv.org/abs/2201.11903)',
-            'OpenAI. (2024). "How to use the OpenAI API." [Documentación de la API de OpenAI](https://platform.openai.com/docs/guides/prompt-engineering)',
-            'Anthropic. (2024). "Prompt Engineering Techniques." [Anthropic Docs](https://docs.anthropic.com/en/docs/build-a-chatbot)',
-            'LM Studio & Ollama. Herramientas de despliegue y razonamiento de LLM de código abierto.',
+            'Turpin, M., et al. (2023). [Language Models Don\'t Always Say What They Think](https://arxiv.org/abs/2305.04388). arXiv:2305.04388',
+            'Chen, Y., et al. (2025). [Reasoning Models Don\'t Always Say What They Think](https://arxiv.org/abs/2505.05410). arXiv:2505.05410',
+            'OpenAI. [Reasoning best practices](https://developers.openai.com/api/docs/guides/reasoning-best-practices)',
+            'Anthropic. [Claude prompting best practices](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices)',
+            'OpenTelemetry. [Traces](https://opentelemetry.io/docs/concepts/signals/traces/)',
+            '[Ollama](https://ollama.com) / [LM Studio](https://lmstudio.ai)',
           ],
         },
       },
@@ -1004,9 +808,9 @@ export const article: Partial<Record<Language, PEArticle>> = {
       designSkin: 'hub',
       title: 'إطار ⁨TRACE⁩',
       seoTitle: 'إطار ⁨TRACE⁩: استدلال ذكاء اصطناعي شفاف ⁨2026⁩',
-      intro: '**إطار TRACE يحوّل استدلال الذكاء الاصطناعي من صندوق أسود إلى عملية مرئية خطوة بخطوة.** يطلب من النماذج التفكير والاستدلال والتحليل والاستنتاج والشرح — حتى تتمكن من رؤية أين تصمد المنطق وأين تنهار. PromptQuorum يتضمن إطار TRACE كخيار مدمج يمكن لأي مستخدم تحديده واستخدامه مباشرة داخل التطبيق.',
+      intro: '**إطار TRACE يطلب من نموذج الذكاء الاصطناعي كتابة استدلاله خطوة بخطوة بشكل ظاهر.** يطلب من النماذج التفكير والاستدلال والتحليل والاستنتاج والشرح — حتى تتمكن من رؤية أين تصمد المنطق وأين تنهار. في PromptQuorum يمكن تشغيل هذا النمط ذي المراحل الخمس كإطار مخصص أو كطلب واحد؛ أما إطار TRACE المدمج في التطبيق فهو صيغة أخرى من خمسة حقول.',
       publishDate: '2026-03-24',
-      dateModified: '2026-09-01',
+      dateModified: '2026-12-13',
       readTime: '٨ دقائق للقراءة',
       educationalLevel: 'متوسط',
       primaryTerm: 'إطار TRACE',
@@ -1019,62 +823,13 @@ export const article: Partial<Record<Language, PEArticle>> = {
         { anchor: 'bad-vs-good-example', label: 'مثال: طلب TRACE سيئ مقابل جيد' },
         { anchor: 'when-to-use', label: 'متى تستخدم إطار TRACE' },
         { anchor: 'how-to-write', label: 'كيف تكتب طلب TRACE' },
-        { anchor: 'how-promptquorum-implements', label: 'كيف ينفّذ PromptQuorum إطار TRACE' },
+        { anchor: 'how-promptquorum-implements', label: 'كيف تستخدم نمط TRACE هذا في PromptQuorum؟' },
         { anchor: 'combining-trace', label: 'كيف تجمع TRACE مع أطر أخرى؟' },
         { anchor: 'how-to-start', label: 'كيف تستخدم إطار TRACE' },
         { anchor: 'common-mistakes', label: 'الأخطاء الشائعة مع TRACE' },
         { anchor: 'related-reading', label: 'قراءات ذات صلة' },
         { anchor: 'faq', label: 'الأسئلة الشائعة' },
       ],
-      schema: {
-        '@context': 'https://schema.org',
-        '@type': 'TechArticle',
-        url: 'https://www.promptquorum.com/ar/prompt-engineering/trace-framework',
-        inLanguage: 'ar',
-        headline: 'إطار TRACE',
-        description: 'كيف يعمل إطار TRACE (التفكير، الاستدلال، التحليل، الاستنتاج، الشرح)، ومتى تستخدمه، وكيف يوفر PromptQuorum TRACE كخيار مدمج.',
-        datePublished: '2026-03-24',
-        dateModified: '2026-09-01',
-        keywords: ['إطار TRACE', 'التفكير الاستدلال التحليل الاستنتاج الشرح', 'أطر الطلبات', 'هندسة الطلبات', 'طلبات الاستدلال', 'PromptQuorum'],
-        author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
-        publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
-        'proficiencyLevel': 'متوسط',
-        about: [
-          { '@type': 'Thing', name: 'Prompt Engineering' },
-          { '@type': 'Thing', name: 'أطر الطلبات' },
-          { '@type': 'Thing', name: 'نماذج اللغة الكبيرة' },
-        ],
-        mentions: [
-          { '@type': 'SoftwareApplication', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
-        ],
-      },
-      faqSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'FAQPage',
-        mainEntity: [
-          { '@type': 'Question', name: 'ما معنى TRACE في هندسة الطلبات؟', acceptedAnswer: { '@type': 'Answer', text: 'TRACE تعني التفكير (Think)، الاستدلال (Reason)، التحليل (Analyze)، الاستنتاج (Conclude)، الشرح (Explain). إنه نمط طلب منظّم يرشد نموذج الذكاء الاصطناعي إلى إظهار كل مرحلة من مراحل استدلاله بدلًا من القفز مباشرة إلى إجابة نهائية.' } },
-          { '@type': 'Question', name: 'متى يجب أن أستخدم إطار TRACE؟', acceptedAnswer: { '@type': 'Answer', text: 'استخدم TRACE عندما تكون جودة الاستدلال والتبرير أهم من الإيجاز: القرارات الاستراتيجية، ومراجعات البنية التقنية، والتصحيح المعقد، والمواقف التي تحتاج فيها إلى إظهار كيفية التوصل إلى استنتاج لأصحاب المصلحة.' } },
-          { '@type': 'Question', name: 'كيف يختلف TRACE عن استدعاء Chain-of-Thought؟', acceptedAnswer: { '@type': 'Answer', text: 'Chain-of-Thought هي تقنية عامة تطلب من النماذج الاستدلال خطوة بخطوة. TRACE هو بنية محددة من 5 مراحل (التفكير، الاستدلال، التحليل، الاستنتاج، الشرح) تنتج آثار استدلال متسقة وقابلة للتكرار عبر المهام والنماذج.' } },
-          { '@type': 'Question', name: 'كيف يختلف TRACE عن إطار RISEN؟', acceptedAnswer: { '@type': 'Answer', text: 'TRACE يركز على جعل عملية الاستدلال صريحة حتى تتمكن من تدقيقها. RISEN يركز على تحسين مسودة موجودة بشكل تكراري. استخدم TRACE لفهم كيفية تفكير النموذج؛ استخدم RISEN لصقل جودة المخرجات.' } },
-          { '@type': 'Question', name: 'هل يمكنني استخدام TRACE في طلب واحد أم أحتاج إلى جولات متعددة؟', acceptedAnswer: { '@type': 'Answer', text: 'كلا الطريقتين تعملان. طلب واحد يسرد المراحل الخمس أسرع. الجولات المتعددة تتيح لك التوقف وإعادة التوجيه في كل مرحلة إذا لزم. للتحكم الأقصى، يرسل كثير من المستخدمين خطوات TRACE بشكل منفصل.' } },
-          { '@type': 'Question', name: 'كيف أتجنب أن ينتج TRACE إجابات طويلة جدًا؟', acceptedAnswer: { '@type': 'Answer', text: 'أضف قيود الطول لكل مرحلة. مثلًا: "احتفظ بكل مرحلة في جملة إلى جملتين." هذا يُلزم النموذج بالإيجاز مع الاستمرار في إظهار عمله.' } },
-          { '@type': 'Question', name: 'هل يمكن لـ TRACE المساعدة في اكتشاف أخطاء النموذج؟', acceptedAnswer: { '@type': 'Answer', text: 'نعم. بجعل الاستدلال مرئيًا، يتيح TRACE اكتشاف الافتراضات الخاطئة والثغرات المنطقية والحسابات غير الصحيحة التي ستكون غير مرئية في إجابة تحتوي على النتيجة النهائية فحسب.' } },
-          { '@type': 'Question', name: 'كيف يدعم PromptQuorum طلبات TRACE؟', acceptedAnswer: { '@type': 'Answer', text: 'PromptQuorum يتضمن TRACE كبنية طلب مدمجة. تُكمل السياق المحدد للمهمة في حقول منظمة متوافقة مع المراحل الخمس. ثم يرسل PromptQuorum الطلب المركّب إلى نماذج متعددة بالتوازي حتى تتمكن من مقارنة آثار استدلالها جنبًا إلى جنب.' } },
-        ],
-      },
-      howToSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'HowTo',
-        name: 'كيف تكتب طلب TRACE',
-        description: 'دليل خطوة بخطوة لبناء الطلبات باستخدام إطار TRACE (التفكير، الاستدلال، التحليل، الاستنتاج، الشرح) لجعل استدلال الذكاء الاصطناعي شفافًا وقابلًا للتدقيق.',
-        step: [
-          { '@type': 'HowToStep', name: 'التفكير (Think)', text: 'اطلب من النموذج إعادة صياغة المشكلة بكلماته الخاصة وسرد المتغيرات الرئيسية والافتراضات قبل محاولة الإجابة.' },
-          { '@type': 'HowToStep', name: 'الاستدلال (Reason)', text: 'اطلب من النموذج اقتراح 2-3 مناهج أو فرضيات محتملة مع المقايضات قبل الالتزام بواحدة.' },
-          { '@type': 'HowToStep', name: 'التحليل (Analyze)', text: 'اطلب من النموذج تطبيق منهجه المختار خطوة بخطوة على البيانات الفعلية أو السياق الذي قدمته، مع إظهار الأرقام أو الأمثلة الملموسة.' },
-          { '@type': 'HowToStep', name: 'الاستنتاج (Conclude)', text: 'اطلب من النموذج إعلان الإجابة النهائية أو التوصية المباشرة بوضوح في جملة واحدة.' },
-          { '@type': 'HowToStep', name: 'الشرح (Explain)', text: 'اطلب من النموذج تبرير الاستنتاج بلغة بسيطة يمكن لغير التقنيين متابعتها.' },
-        ],
-      },
       gammaEmbedUrl: '/presentations/trace-framework-static.html',
       gammaDescription: 'يتناول العرض التقديمي: كيف يُلزم TRACE (التفكير، الاستدلال، التحليل، الاستنتاج، الشرح) الذكاء الاصطناعي بإظهار استدلاله خطوة بخطوة، والأسلوب المكوّن من 5 مراحل مع أمثلة على الطلبات السيئة مقابل الجيدة، ومتى يُجمع TRACE مع CO-STAR وCRAFT وRISEN وSPECS، بالإضافة إلى 5 أخطاء شائعة يجب تجنبها. نزّل PDF كبطاقة مرجعية لإطار TRACE.',
       sections: {
@@ -1086,10 +841,11 @@ export const article: Partial<Record<Language, PEArticle>> = {
             'استخدم TRACE عندما تكون جودة الاستدلال أهم من الإيجاز: القرارات الاستراتيجية والالتزامات المعمارية والتصحيح المعقد وأي مخرجات تحتاج إلى تبريرها أمام أصحاب المصلحة.',
             'TRACE يقلل الثقة العمياء في مخرجات النموذج بجعل الافتراضات الخاطئة والثغرات المنطقية مرئية قبل أن تؤثر على القرارات.',
             'يمكن أن يكون طلب TRACE رسالة واحدة مع تحديد المراحل الخمس جميعها، أو إرسال جولة تلو الأخرى للتحكم الأكبر.',
-            'PromptQuorum يتضمن TRACE كبنية مدمجة: أكمل سياقك، وأرسل إلى نماذج متعددة بالتوازي، وقارن آثار الاستدلال جنبًا إلى جنب.',
+            'في PromptQuorum شغّل هذا النمط كطلب واحد أو إطار مخصص؛ الإطار المدمج المسمى TRACE يستخدم Task وRequest وAction وContext وExample.',
           ],
         },
         whatIsTRACE: {
+          id: 'what-is-trace',
           title: 'ما هو إطار TRACE',
           snippets: [
             { type: 'in-one-sentence', text: 'إطار TRACE نمط برومبت يضع الاستدلال أولاً ويُلزم النموذج بإظهار خطوات عمله لا نتيجته وحدها، وهو مخصص للمهام التي تهمّ فيها كيفية الوصول إلى الإجابة بقدر الإجابة نفسها.' },
@@ -1097,8 +853,9 @@ export const article: Partial<Record<Language, PEArticle>> = {
           ],
           content: [
             '**إطار TRACE هو نمط طلب مرتكز على الاستدلال يُلزم نماذج اللغة الكبيرة بإظهار عملها، وليس فقط إجابتها النهائية.** صُمّم للمهام التي تهتم فيها بكيفية وصول النموذج إلى نتيجة، كالتحليل التقني والاستراتيجية وحل المشكلات المعقدة.',
+            '**لاختصار TRACE أكثر من معنى.** يستخدم هذا الدليل Think وReason وAnalyze وConclude وExplain. ويُستخدم الاختصار نفسه أيضًا لـ Task وRequest وAction وContext وExample، وهي صيغة تعتمد على المثال، وهي إطار TRACE المدمج في PromptQuorum: انظر [TRACE بخمسة حقول إدخال](/ar/frameworks/trace). تأكد من المعنى المقصود قبل نسخ قالب من أي مصدر.',
             'التفسير الشائع لـ TRACE هو:',
-            'TRACE يعمل عبر جميع النماذج الرئيسية — GPT-5.6 (OpenAI) وClaude Opus 5 (Anthropic) وGemini 3 Pro (Google DeepMind) والنماذج المحلية عبر Ollama أو LM Studio — لكن النماذج تتبع المراحل الخمس بمستويات مختلفة من الانضباط. اختبار نفس طلب TRACE عبر نماذج متعددة يكشف أي مزود يستدل بشكل أكثر شفافية لمهمتك المحددة.',
+            'TRACE يعمل عبر جميع النماذج الرئيسية — GPT-6.3 Astra (OpenAI) وClaude Opus 5.5 (Anthropic) وGemini 4 (Google DeepMind) والنماذج المحلية عبر Ollama أو LM Studio — لكن النماذج تتبع المراحل الخمس بمستويات مختلفة من الانضباط. اختبار نفس طلب TRACE عبر نماذج متعددة يكشف أي مزود يستدل بشكل أكثر شفافية لمهمتك المحددة.',
           ],
           items: [
             'التفكير: إعادة صياغة المشكلة وتفسيرها بكلماتك الخاصة.',
@@ -1109,6 +866,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           ],
         },
         whyTRACEMatters: {
+          id: 'why-trace-matters',
           title: 'لماذا يهم إطار TRACE',
           content: [
             '**إطار TRACE مهم لأنه يقلل الثقة العمياء في مخرجات النموذج بجعل مسار الاستدلال صريحًا.** عندما يشرح النموذج كل مرحلة، يمكنك اكتشاف المتطلبات المُفسَّرة بشكل خاطئ والافتراضات الضعيفة والثغرات في المنطق مبكرًا.',
@@ -1121,6 +879,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           ],
         },
         fiveStages: {
+          id: 'five-stages',
           title: 'ما هي المراحل الخمس لـ TRACE؟',
           content: [
             '**يخبر طلب TRACE الجيد النموذج بما يجب فعله بالضبط في كل مرحلة حتى يكون أثر الاستدلال متسقًا عبر المهام والنماذج.** يمكنك ضغط هذا في رسالة واحدة مع الحفاظ على وضوح الخطوات.',
@@ -1135,6 +894,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           ],
         },
         badVsGoodExample: {
+          id: 'bad-vs-good-example',
           title: 'مثال: طلب TRACE سيئ مقابل جيد',
           content: [
             '**تتضح فائدة إطار TRACE عند مقارنة طلب عام بطلب مبني على TRACE للمهمة ذاتها.** إليك مثالًا بسيطًا للاختيار بين خيارَي تسعير للمنتج.',
@@ -1146,9 +906,11 @@ export const article: Partial<Record<Language, PEArticle>> = {
           ],
         },
         whenToUse: {
+          id: 'when-to-use',
           title: 'متى تستخدم إطار TRACE',
           content: [
             '**يجب استخدام إطار TRACE عندما يكون اهتمامك الرئيسي جودة الاستدلال والتبرير بدلًا من الإيجاز القصوى.** TRACE يضيف تكلفة إضافية مقارنة بالإجابة بسطر واحد، لكنه يستحق ذلك عندما تكون الأخطاء مكلفة.',
+            '**اقرأ المراحل الخمس على أنها شرح من النموذج، لا سجلًا موثقًا لكيفية حسابه الإجابة.** تُظهر دراسات أن شروح chain-of-thought المكتوبة قد تغفل ما أثر فعلًا في النتيجة ([Turpin et al., 2023](https://arxiv.org/abs/2305.04388)؛ [Chen et al., 2025](https://arxiv.org/abs/2505.05410)). نماذج الاستدلال تستدل داخليًا أصلًا، و[تنصح OpenAI بتجنب طلبات chain-of-thought](https://developers.openai.com/api/docs/guides/reasoning-best-practices) معها. مع هذه النماذج اطلب الافتراضات والأدلة والاستنتاج بدل كل فكرة، وتحقق بنفسك من الحقائق المهمة.',
             'حالات الاستخدام النموذجية تشمل:',
           ],
           items: [
@@ -1159,6 +921,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           ],
         },
         howToWrite: {
+          id: 'how-to-write',
           title: 'كيف تكتب طلب TRACE',
           content: [
             '**كتابة طلب TRACE بسيطة إذا أشرت صراحةً إلى المراحل الخمس وحددت التوقعات لكل منها.** يمكنك البدء بقالب بسيط وتكييفه لمجالك.',
@@ -1168,18 +931,20 @@ export const article: Partial<Record<Language, PEArticle>> = {
           ],
         },
         howPQImplements: {
-          title: 'كيف ينفّذ PromptQuorum إطار TRACE',
+          id: 'how-promptquorum-implements',
+          title: 'كيف تستخدم نمط TRACE هذا في PromptQuorum؟',
           content: [
-            '**PromptQuorum هو أداة إرسال ذكاء اصطناعي متعددة النماذج تتضمن إطار TRACE كإحدى بنى الطلبات المدمجة حتى يتمكن المستخدمون من تشغيل طلبات مرتكزة على الاستدلال عبر نماذج متعددة بنقرة واحدة.** عند اختيار TRACE داخل PromptQuorum، تعرض الواجهة حقولًا متوافقة مع مراحل الإطار وتُجمّعها تلقائيًا في تعليمة واحدة.',
-            'في PromptQuorum، يمكنك:',
+            '**PromptQuorum أداة إرسال ذكاء اصطناعي متعددة النماذج، وإطار TRACE المدمج فيها هو صيغة Task وRequest وAction وContext وExample، لذا تشغّل Think وReason وAnalyze وConclude وExplain كطلب خاص بك.** يمكنك لصقه كطلب واحد أو إنشاء أحد الإطارين المخصصين بهذه المراحل الخمس كحقول.',
+            'في PromptQuorum يمكنك:',
           ],
           items: [
-            'إكمال السياق المحدد للمهمة بينما يحافظ التطبيق على بنية TRACE المتسقة.',
-            'إرسال نفس الطلب المبني على TRACE إلى نماذج متعددة بالتوازي، ومقارنة آثار استدلالها، ورؤية أي مزود يتوافق أكثر مع توقعاتك.',
-            'حفظ قوالب TRACE للتحليلات المتكررة — مثل "مراجعة مقايضات الميزة" أو "تحليل ما بعد الحادث" — ومشاركتها مع فريقك.',
+            'إنشاء إطار مخصص بالحقول Think وReason وAnalyze وConclude وExplain.',
+            'إرسال الطلب نفسه إلى عدة نماذج بالتوازي ومقارنة استدلالها المكتوب جنبًا إلى جنب.',
+            'إعادة استخدام الإطار المخصص في التحليلات المتكررة مثل مقايضات الميزات أو مراجعة الحوادث.',
           ],
         },
         combiningTRACE: {
+          id: 'combining-trace',
           title: 'كيف تجمع TRACE مع أطر أخرى؟',
           content: [
             '**يجب الجمع بين إطار TRACE وأطر أخرى بتعيين TRACE لمرحلة الاستدلال واستخدام أطر أخرى للصياغة أو التنسيق.** نمط عملي هو:',
@@ -1201,6 +966,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         },
 
         howToStart: {
+          id: 'how-to-start',
           title: 'كيف تستخدم إطار TRACE',
           numberedItems: [
             '**التفكير (Think):** اطلب من النموذج إعادة صياغة المشكلة بكلماته الخاصة واكتشاف أي غموض قبل محاولة الإجابة. مثال: "قبل الإجابة، أعد صياغة ما أطلبه منك. اسرد المتغيرات الرئيسية والافتراضات التي تضعها."',
@@ -1212,6 +978,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         },
 
         commonMistakes: {
+          id: 'common-mistakes',
           title: 'الأخطاء الشائعة مع TRACE',
           mistakes: [
             {
@@ -1243,6 +1010,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         },
 
         relatedReading: {
+          id: 'related-reading',
           title: 'قراءات ذات صلة',
           content: [
             'إطار TRACE يبني على تقنيات الاستدلال الأوسع. إليك أدلة ذات صلة لتعميق فهمك:',
@@ -1260,51 +1028,38 @@ export const article: Partial<Record<Language, PEArticle>> = {
           id: 'faq',
           title: 'الأسئلة الشائعة',
           faqs: [
-            {
-              q: 'ما معنى TRACE في هندسة الطلبات؟',
-              a: 'TRACE تعني التفكير (Think)، الاستدلال (Reason)، التحليل (Analyze)، الاستنتاج (Conclude)، الشرح (Explain). إنه نمط طلب منظّم يرشد نموذج الذكاء الاصطناعي إلى إظهار كل مرحلة من مراحل استدلاله بدلًا من القفز مباشرة إلى إجابة نهائية.',
-            },
-            {
-              q: 'متى يجب أن أستخدم إطار TRACE؟',
-              a: 'استخدم TRACE عندما تكون جودة الاستدلال والتبرير أهم من الإيجاز: القرارات الاستراتيجية ومراجعات البنية التقنية والتصحيح المعقد والمواقف التي تحتاج فيها إلى إظهار كيفية التوصل إلى استنتاج لأصحاب المصلحة.',
-            },
-            {
-              q: 'كيف يختلف TRACE عن استدعاء Chain-of-Thought؟',
-              a: 'Chain-of-Thought هي تقنية عامة تطلب من النماذج الاستدلال خطوة بخطوة. TRACE هو بنية محددة من 5 مراحل (التفكير، الاستدلال، التحليل، الاستنتاج، الشرح) تنتج آثار استدلال متسقة وقابلة للتكرار عبر المهام والنماذج.',
-            },
-            {
-              q: 'كيف يختلف TRACE عن إطار RISEN؟',
-              a: 'TRACE يركز على جعل عملية الاستدلال صريحة حتى تتمكن من تدقيقها. RISEN يركز على تحسين مسودة موجودة بشكل تكراري. استخدم TRACE لفهم كيفية تفكير النموذج؛ استخدم RISEN لصقل جودة المخرجات.',
-            },
-            {
-              q: 'هل يمكنني استخدام TRACE في طلب واحد أم أحتاج إلى جولات متعددة؟',
-              a: 'كلا الطريقتين تعملان. طلب واحد يسرد المراحل الخمس أسرع. الجولات المتعددة تتيح لك التوقف وإعادة التوجيه في كل مرحلة إذا لزم. للتحكم الأقصى، يرسل كثير من المستخدمين خطوات TRACE بشكل منفصل.',
-            },
-            {
-              q: 'كيف أتجنب أن ينتج TRACE إجابات طويلة جدًا؟',
-              a: 'أضف قيود الطول لكل مرحلة. مثلًا: "احتفظ بكل مرحلة في جملة إلى جملتين." هذا يُلزم النموذج بالإيجاز مع الاستمرار في إظهار عمله.',
-            },
-            {
-              q: 'هل يمكن لـ TRACE المساعدة في اكتشاف أخطاء النموذج؟',
-              a: 'نعم. بجعل الاستدلال مرئيًا، يتيح TRACE اكتشاف الافتراضات الخاطئة والثغرات المنطقية والحسابات غير الصحيحة التي ستكون غير مرئية في إجابة تحتوي على النتيجة النهائية فحسب.',
-            },
-            {
-              q: 'كيف يدعم PromptQuorum طلبات TRACE؟',
-              a: 'PromptQuorum يتضمن TRACE كبنية طلب مدمجة. تُكمل السياق المحدد للمهمة في حقول منظمة متوافقة مع المراحل الخمس. ثم يرسل PromptQuorum الطلب المركّب إلى نماذج متعددة بالتوازي حتى تتمكن من مقارنة آثار استدلالها جنبًا إلى جنب.',
-            },
+            { q: 'ما معنى TRACE في هندسة الطلبات؟', a: 'TRACE تعني التفكير (Think)، الاستدلال (Reason)، التحليل (Analyze)، الاستنتاج (Conclude)، الشرح (Explain). إنه نمط طلب منظّم يرشد نموذج الذكاء الاصطناعي إلى إظهار كل مرحلة من مراحل استدلاله بدلًا من القفز مباشرة إلى إجابة نهائية.' },
+            { q: 'متى يجب أن أستخدم إطار TRACE؟', a: 'استخدم TRACE عندما تكون جودة الاستدلال والتبرير أهم من الإيجاز: القرارات الاستراتيجية ومراجعات البنية التقنية والتصحيح المعقد والمواقف التي تحتاج فيها إلى إظهار كيفية التوصل إلى استنتاج لأصحاب المصلحة.' },
+            { q: 'كيف يختلف TRACE عن استدعاء Chain-of-Thought؟', a: 'Chain-of-Thought تقنية عامة تطلب من النماذج الاستدلال خطوة بخطوة. أما TRACE فبنية محددة من 5 مراحل (التفكير، الاستدلال، التحليل، الاستنتاج، الشرح)، فتأتي إجابات المهام والنماذج المختلفة تحت العناوين نفسها وتسهل مقارنتها.' },
+            { q: 'كيف يختلف TRACE عن إطار RISEN؟', a: 'TRACE يركز على جعل عملية الاستدلال صريحة حتى تتمكن من تدقيقها. RISEN يركز على تحسين مسودة موجودة بشكل تكراري. استخدم TRACE لفهم كيفية تفكير النموذج؛ استخدم RISEN لصقل جودة المخرجات.' },
+            { q: 'هل يمكنني استخدام TRACE في طلب واحد أم أحتاج إلى جولات متعددة؟', a: 'كلا الطريقتين تعملان. طلب واحد يسرد المراحل الخمس أسرع. الجولات المتعددة تتيح لك التوقف وإعادة التوجيه في كل مرحلة إذا لزم. للتحكم الأقصى، يرسل كثير من المستخدمين خطوات TRACE بشكل منفصل.' },
+            { q: 'كيف أتجنب أن ينتج TRACE إجابات طويلة جدًا؟', a: 'أضف قيود الطول لكل مرحلة. مثلًا: "احتفظ بكل مرحلة في جملة إلى جملتين." هذا يُلزم النموذج بالإيجاز مع الاستمرار في إظهار عمله.' },
+            { q: 'هل يمكن لـ TRACE المساعدة في اكتشاف أخطاء النموذج؟', a: 'نعم. بجعل الاستدلال مرئيًا، يتيح TRACE اكتشاف الافتراضات الخاطئة والثغرات المنطقية والحسابات غير الصحيحة التي ستكون غير مرئية في إجابة تحتوي على النتيجة النهائية فحسب.' },
+            { q: 'كيف يدعم PromptQuorum طلبات TRACE؟', a: 'إطار TRACE المدمج في PromptQuorum يستخدم Task وRequest وAction وContext وExample. لتشغيل نمط Think وReason وAnalyze وConclude وExplain الصقه كطلب واحد أو أنشئ إطارًا مخصصًا بهذه الحقول ثم أرسله إلى عدة نماذج بالتوازي.' },
+            { q: 'هل هذا هو TRACE نفسه الخاص بـ Task وRequest وAction وContext وExample؟', a: 'لا. كلاهما يستخدم أحرف TRACE. يتناول هذا الدليل Think وReason وAnalyze وConclude وExplain لتنظيم الاستدلال. أما Task وRequest وAction وContext وExample فينظّم الطلب ويعتمد على مثال للمخرجات المطلوبة.' },
+            { q: 'هل إطار TRACE هو نفسه تتبّع الطلبات (prompt tracing)؟', a: 'لا. في أدوات LLM يعني trace [سجلًا لخطوات الطلب داخل التطبيق](https://opentelemetry.io/docs/concepts/signals/traces/). إطار TRACE طريقة لكتابة الطلب. أدوات التتبّع تسجل ما فعله برنامجك، بينما يطلب TRACE من النموذج كتابة شرح.' },
+            { q: 'كيف أحسّن جودة إجابة TRACE؟', a: 'قدّم البيانات اللازمة، واطلب ذكر الافتراضات ودليلًا لكل ادعاء رئيسي، وحدد طول كل مرحلة. تحقق من الأرقام المهمة بنفسك. المراحل الأطول ليست أفضل بالضرورة.' },
+            { q: 'هل يناسب TRACE كل المهام أو المبتدئين؟', a: 'الخطوات الخمس سهلة التعلم لكنها ليست لازمة دائمًا. استخدمها حين تهم الأسباب: القرارات والتحليل وتصحيح الأخطاء. في الأسئلة البسيطة تطيل الإجابة فقط.' },
+            { q: 'هل يساعد TRACE في مقارنة النماذج؟', a: 'نعم. أرسل طلب TRACE نفسه إلى عدة نماذج وقارن الافتراضات والحسابات والاستنتاجات تحت العناوين نفسها. التشغيل الواحد ليس معيار أداء.' },
+            { q: 'ماذا أراعي مع البيانات السرية أو الخاضعة للتنظيم؟', a: 'قبل لصق بيانات حساسة تحقق من مكان تشغيل النموذج ومن شروط البيانات لدى المزود. النموذج المحلي يُبقي الطلب على جهازك. وإجابة TRACE وحدها لا تستوفي أي متطلب قانوني أو تدقيقي.' },
+            { q: 'كيف أعيد استخدام TRACE في سير العمل أو الفريق؟', a: 'احفظ المراحل الخمس كقالب نصي أو إطار مخصص وغيّر الدور والبيانات فقط. في الفريق يمكن لأشخاص مختلفين مراجعة مراحل مختلفة.' },
+            { q: 'هل يمكن دمج TRACE مع أطر أخرى؟', a: 'نعم. صغ المسودة بـ CO-STAR أو CRAFT، وافحص الخيارات بـ TRACE، ثم ثبّت صيغة المخرجات بـ SPECS عند الحاجة.' },
           ],
         },
 
         sources: {
           title: 'المصادر',
           content: [
-            'تلخّص هذه المقالة أفضل الممارسات الحالية في هندسة الطلبات واستدلال الذكاء الاصطناعي. تم استخدام نمط إطار TRACE في الأبحاث الأكاديمية والممارسة الصناعية لجعل استدلال نماذج اللغة شفافًا.',
+            'TRACE نمط طلبات شائع في الممارسة وليس معيارًا رسميًا. تتناول هذه المصادر تقنية الاستدلال خطوة بخطوة التي يقوم عليها، وحدودها، والمعنى الآخر لكلمة trace.',
           ],
           items: [
             'Wei, J., et al. (2022). "Chain-of-Thought Prompting Elicits Reasoning in Large Language Models." *arXiv:2201.11903*. [اقرأ على arXiv](https://arxiv.org/abs/2201.11903)',
-            'OpenAI. (2024). "How to use the OpenAI API." [وثائق OpenAI API](https://platform.openai.com/docs/guides/prompt-engineering)',
-            'Anthropic. (2024). "Prompt Engineering Techniques." [Anthropic Docs](https://docs.anthropic.com/en/docs/build-a-chatbot)',
-            'LM Studio & Ollama. أدوات نشر واستدلال LLM مفتوحة المصدر.',
+            'Turpin, M., et al. (2023). [Language Models Don\'t Always Say What They Think](https://arxiv.org/abs/2305.04388). arXiv:2305.04388',
+            'Chen, Y., et al. (2025). [Reasoning Models Don\'t Always Say What They Think](https://arxiv.org/abs/2505.05410). arXiv:2505.05410',
+            'OpenAI. [Reasoning best practices](https://developers.openai.com/api/docs/guides/reasoning-best-practices)',
+            'Anthropic. [Claude prompting best practices](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices)',
+            'OpenTelemetry. [Traces](https://opentelemetry.io/docs/concepts/signals/traces/)',
+            '[Ollama](https://ollama.com) / [LM Studio](https://lmstudio.ai)',
           ],
         },
       },
@@ -1314,8 +1069,9 @@ export const article: Partial<Record<Language, PEArticle>> = {
       designSkin: 'hub',
       title: 'O Framework TRACE',
       seoTitle: 'Framework TRACE: Prompts que revelam o raciocínio da IA 2026',
-      intro: '**O Framework TRACE transforma o raciocínio da IA de uma caixa preta em um processo visível, passo a passo.** Ele pede aos modelos que Pensem, Raciocinem, Analisem, Concluam e Expliquem — para que você possa ver onde a lógica se sustenta e onde ela falha. O PromptQuorum inclui o Framework TRACE como opção integrada que qualquer usuário pode selecionar e usar diretamente no aplicativo.',
+      intro: '**O Framework TRACE pede que um modelo de IA escreva seu raciocínio passo a passo, de forma visível.** Ele pede aos modelos que Pensem, Raciocinem, Analisem, Concluam e Expliquem — para que você possa ver onde a lógica se sustenta e onde ela falha. No PromptQuorum, você pode usar este padrão de cinco etapas como framework próprio ou como um único prompt; o TRACE integrado do app é outro formato de cinco campos.',
       publishDate: '2026-03-24',
+      dateModified: '2026-12-13',
       readTime: '8 min de leitura',
       educationalLevel: 'Intermediate',
       primaryTerm: 'Framework TRACE',
@@ -1328,61 +1084,13 @@ export const article: Partial<Record<Language, PEArticle>> = {
         { anchor: 'bad-vs-good-example', label: 'Exemplo: Prompt TRACE ruim vs. bom' },
         { anchor: 'when-to-use', label: 'Quando usar o Framework TRACE' },
         { anchor: 'how-to-write', label: 'Como escrever um prompt TRACE' },
-        { anchor: 'how-promptquorum-implements', label: 'Como o PromptQuorum implementa o Framework TRACE' },
+        { anchor: 'how-promptquorum-implements', label: 'Como usar este padrão TRACE no PromptQuorum?' },
         { anchor: 'combining-trace', label: 'Como combinar o TRACE com outros frameworks?' },
         { anchor: 'how-to-start', label: 'Como usar o Framework TRACE' },
         { anchor: 'common-mistakes', label: 'Erros comuns com o TRACE' },
         { anchor: 'related-reading', label: 'Leitura relacionada' },
         { anchor: 'faq', label: 'FAQ' },
       ],
-      schema: {
-        '@context': 'https://schema.org',
-        '@type': 'TechArticle',
-        url: 'https://www.promptquorum.com/pt/prompt-engineering/trace-framework',
-        inLanguage: 'pt-BR',
-        headline: 'O Framework TRACE',
-        description: 'Como o Framework TRACE (Pensar, Raciocinar, Analisar, Concluir, Explicar) funciona, quando usá-lo e como o PromptQuorum oferece o TRACE como opção integrada.',
-        datePublished: '2026-03-24',
-        keywords: ['Framework TRACE', 'Pensar Raciocinar Analisar Concluir Explicar', 'frameworks de prompt', 'prompt engineering', 'prompts de raciocínio', 'PromptQuorum'],
-        author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
-        publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
-        'proficiencyLevel': 'Intermediate',
-        about: [
-          { '@type': 'Thing', name: 'Prompt Engineering' },
-          { '@type': 'Thing', name: 'Frameworks de Prompt' },
-          { '@type': 'Thing', name: 'Grandes Modelos de Linguagem' },
-        ],
-        mentions: [
-          { '@type': 'SoftwareApplication', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
-        ],
-      },
-      faqSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'FAQPage',
-        mainEntity: [
-          { '@type': 'Question', name: 'O que significa TRACE em prompt engineering?', acceptedAnswer: { '@type': 'Answer', text: 'TRACE significa Pensar (Think), Raciocinar (Reason), Analisar (Analyze), Concluir (Conclude), Explicar (Explain). É um padrão de prompt estruturado que instrui um modelo de IA a mostrar cada etapa do seu raciocínio em vez de pular diretamente para uma resposta final.' } },
-          { '@type': 'Question', name: 'Quando devo usar o Framework TRACE?', acceptedAnswer: { '@type': 'Answer', text: 'Use o TRACE quando a qualidade do raciocínio e a justificativa importam mais do que a brevidade: decisões estratégicas, revisões de arquitetura técnica, depuração complexa e situações em que você precisa mostrar às partes interessadas como uma conclusão foi alcançada.' } },
-          { '@type': 'Question', name: 'Como o TRACE difere do prompting Chain-of-Thought?', acceptedAnswer: { '@type': 'Answer', text: 'Chain-of-Thought é uma técnica geral que pede aos modelos que raciocinem passo a passo. O TRACE é uma estrutura específica de 5 etapas (Pensar, Raciocinar, Analisar, Concluir, Explicar) que produz rastros de raciocínio consistentes e reproduzíveis entre tarefas e modelos.' } },
-          { '@type': 'Question', name: 'Como o TRACE difere do Framework RISEN?', acceptedAnswer: { '@type': 'Answer', text: 'O TRACE foca em tornar o processo de raciocínio explícito para que você possa auditá-lo. O RISEN foca em melhorar iterativamente um rascunho existente. Use o TRACE para entender como um modelo pensa; use o RISEN para polir a qualidade do output.' } },
-          { '@type': 'Question', name: 'Posso usar o TRACE em um único prompt ou preciso de múltiplos turnos?', acceptedAnswer: { '@type': 'Answer', text: 'Ambos funcionam. Um único prompt que lista as cinco etapas é mais rápido. Múltiplos turnos permitem pausar e redirecionar em cada etapa, se necessário. Para máximo controle, muitos usuários enviam os passos do TRACE separadamente.' } },
-          { '@type': 'Question', name: 'Como evito que o TRACE produza respostas muito longas?', acceptedAnswer: { '@type': 'Answer', text: 'Adicione restrições de comprimento por etapa. Por exemplo: "Mantenha cada etapa em 1–2 frases." Isso obriga o modelo a ser conciso enquanto ainda mostra seu trabalho.' } },
-          { '@type': 'Question', name: 'O TRACE pode ajudar a detectar erros do modelo?', acceptedAnswer: { '@type': 'Answer', text: 'Sim. Ao tornar o raciocínio visível, o TRACE permite identificar premissas falsas, lacunas lógicas e cálculos incorretos que seriam invisíveis em uma resposta só com a resposta final.' } },
-          { '@type': 'Question', name: 'Como o PromptQuorum suporta prompts TRACE?', acceptedAnswer: { '@type': 'Answer', text: 'O PromptQuorum inclui o TRACE como estrutura de prompt integrada. Você preenche o contexto específico da tarefa em campos estruturados alinhados às cinco etapas. O PromptQuorum então envia o prompt composto a múltiplos modelos em paralelo para que você possa comparar seus rastros de raciocínio lado a lado.' } },
-        ],
-      },
-      howToSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'HowTo',
-        name: 'Como escrever um prompt TRACE',
-        description: 'Guia passo a passo para estruturar prompts usando o Framework TRACE (Pensar, Raciocinar, Analisar, Concluir, Explicar) para tornar o raciocínio da IA transparente e auditável.',
-        step: [
-          { '@type': 'HowToStep', name: 'Pensar (Think)', text: 'Peça ao modelo que reformule o problema com suas próprias palavras e liste as variáveis-chave e premissas antes de tentar uma resposta.' },
-          { '@type': 'HowToStep', name: 'Raciocinar (Reason)', text: 'Peça ao modelo que proponha 2–3 possíveis abordagens ou hipóteses com seus trade-offs antes de se comprometer com uma.' },
-          { '@type': 'HowToStep', name: 'Analisar (Analyze)', text: 'Peça ao modelo que aplique a abordagem escolhida passo a passo aos dados reais ou ao contexto que você forneceu, mostrando números ou exemplos concretos.' },
-          { '@type': 'HowToStep', name: 'Concluir (Conclude)', text: 'Peça ao modelo que declare a resposta final ou recomendação de forma direta e clara em uma frase.' },
-          { '@type': 'HowToStep', name: 'Explicar (Explain)', text: 'Peça ao modelo que justifique a conclusão em linguagem simples que uma parte interessada não técnica possa acompanhar.' },
-        ],
-      },
       gammaEmbedUrl: '/presentations/trace-framework-static.html',
       gammaDescription: 'A apresentação abaixo cobre: como o TRACE (Pensar, Raciocinar, Analisar, Concluir, Explicar) obriga a IA a mostrar seu raciocínio passo a passo, o método de 5 etapas com exemplos de prompts ruins vs. bons, quando combinar o TRACE com CO-STAR, CRAFT, RISEN e SPECS, além de 5 erros comuns a evitar. Baixe o PDF como cartão de referência do Framework TRACE.',
       sections: {
@@ -1394,10 +1102,11 @@ export const article: Partial<Record<Language, PEArticle>> = {
             'Use o TRACE quando a qualidade do raciocínio importa mais do que a brevidade: decisões estratégicas, trade-offs de arquitetura, depuração complexa ou qualquer output que você precise justificar às partes interessadas.',
             'O TRACE reduz a confiança cega nos outputs do modelo ao tornar visíveis as premissas falsas e as lacunas lógicas antes que afetem as decisões.',
             'Um prompt TRACE pode ser uma única mensagem com todas as cinco etapas definidas, ou enviado turno a turno para maior controle.',
-            'O PromptQuorum inclui o TRACE como estrutura integrada: preencha seu contexto, envie a múltiplos modelos em paralelo e compare rastros de raciocínio lado a lado.',
+            'No PromptQuorum, use este padrão como um único prompt ou framework próprio; o framework integrado chamado TRACE usa Task, Request, Action, Context, Example.',
           ],
         },
         whatIsTRACE: {
+          id: 'what-is-trace',
           title: 'O que é o Framework TRACE',
           snippets: [
             { type: 'in-one-sentence', text: 'O TRACE é um padrão de prompt centrado no raciocínio que exige do modelo mostrar o caminho percorrido, e não apenas a conclusão, para tarefas em que o como pesa tanto quanto a resposta.' },
@@ -1405,8 +1114,9 @@ export const article: Partial<Record<Language, PEArticle>> = {
           ],
           content: [
             '**O Framework TRACE é um padrão de prompt centrado no raciocínio que obriga os grandes modelos de linguagem a mostrar seu trabalho, não apenas sua resposta final.** Ele é projetado para tarefas em que você se importa com como o modelo chegou a um resultado, como análise técnica, estratégia ou solução de problemas complexos.',
+            '**TRACE tem mais de um significado.** Este guia usa Think, Reason, Analyze, Conclude, Explain (Pensar, Raciocinar, Analisar, Concluir, Explicar). A mesma sigla também significa Task, Request, Action, Context, Example, um formato guiado por exemplo que é o TRACE integrado ao PromptQuorum: veja [TRACE com cinco campos de entrada](/pt/frameworks/trace). Verifique a qual deles uma fonte se refere antes de copiar o modelo.',
             'Uma interpretação comum do TRACE é:',
-            'O TRACE funciona em todos os principais modelos — GPT-5.6 (OpenAI), Claude Opus 5 (Anthropic), Gemini 3 Pro (Google DeepMind) e modelos locais via Ollama ou LM Studio — mas os modelos seguem as cinco etapas com diferentes níveis de disciplina. Testar o mesmo prompt TRACE em múltiplos modelos revela qual provedor raciocina de forma mais transparente para sua tarefa específica.',
+            'O TRACE funciona em todos os principais modelos — GPT-6.3 Astra (OpenAI), Claude Opus 5.5 (Anthropic), Gemini 4 (Google DeepMind) e modelos locais via Ollama ou LM Studio — mas os modelos seguem as cinco etapas com diferentes níveis de disciplina. Testar o mesmo prompt TRACE em múltiplos modelos revela qual provedor raciocina de forma mais transparente para sua tarefa específica.',
           ],
           items: [
             'Pensar: Reformular e interpretar o problema com suas próprias palavras.',
@@ -1417,6 +1127,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           ],
         },
         whyTRACEMatters: {
+          id: 'why-trace-matters',
           title: 'Por que o Framework TRACE é importante',
           content: [
             '**O Framework TRACE é importante porque reduz a confiança cega nos outputs do modelo ao tornar explícito o caminho do raciocínio.** Quando o modelo explica cada etapa, você pode identificar requisitos mal interpretados, premissas fracas ou lacunas na lógica com antecedência.',
@@ -1429,6 +1140,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           ],
         },
         fiveStages: {
+          id: 'five-stages',
           title: 'Quais são as cinco etapas do TRACE?',
           content: [
             '**Um bom prompt TRACE diz ao modelo exatamente o que fazer em cada etapa para que o rastro de raciocínio seja consistente entre tarefas e modelos.** Você pode compactar isso em uma mensagem enquanto mantém os passos claros.',
@@ -1443,6 +1155,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           ],
         },
         badVsGoodExample: {
+          id: 'bad-vs-good-example',
           title: 'Exemplo: Prompt TRACE ruim vs. bom',
           content: [
             '**O benefício do Framework TRACE fica claro quando você compara uma solicitação genérica com uma solicitação baseada em TRACE para a mesma tarefa.** Aqui está um exemplo simples para escolher entre dois planos de precificação de produto.',
@@ -1454,9 +1167,11 @@ export const article: Partial<Record<Language, PEArticle>> = {
           ],
         },
         whenToUse: {
+          id: 'when-to-use',
           title: 'Quando usar o Framework TRACE',
           content: [
             '**Você deve usar o Framework TRACE quando sua principal preocupação é a qualidade do raciocínio e a justificativa em vez da máxima brevidade.** O TRACE adiciona overhead em comparação com uma resposta de uma linha, mas vale a pena quando os erros são custosos.',
+            '**Leia as cinco etapas como a explicação do modelo, não como um registro verificado de como ele calculou a resposta.** Estudos mostram que explicações em chain-of-thought podem omitir o que de fato influenciou o resultado ([Turpin et al., 2023](https://arxiv.org/abs/2305.04388); [Chen et al., 2025](https://arxiv.org/abs/2505.05410)). Modelos de raciocínio já raciocinam internamente, e a [OpenAI desaconselha prompts chain-of-thought](https://developers.openai.com/api/docs/guides/reasoning-best-practices) para eles. Nesses modelos, peça premissas, evidências e conclusão em vez de cada pensamento, e confira você os fatos importantes.',
             'Casos de uso típicos incluem:',
           ],
           items: [
@@ -1467,6 +1182,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           ],
         },
         howToWrite: {
+          id: 'how-to-write',
           title: 'Como escrever um prompt TRACE',
           content: [
             '**Escrever um prompt TRACE é simples se você fizer referência explícita às cinco etapas e definir expectativas para cada uma.** Você pode começar com um modelo simples e adaptá-lo ao seu domínio.',
@@ -1476,18 +1192,20 @@ export const article: Partial<Record<Language, PEArticle>> = {
           ],
         },
         howPQImplements: {
-          title: 'Como o PromptQuorum implementa o Framework TRACE',
+          id: 'how-promptquorum-implements',
+          title: 'Como usar este padrão TRACE no PromptQuorum?',
           content: [
-            '**O PromptQuorum é uma ferramenta de despacho de IA multi-modelo que inclui o Framework TRACE como uma de suas estruturas de prompt integradas, permitindo que os usuários executem prompts com foco em raciocínio em vários modelos com um clique.** Quando você escolhe o TRACE dentro do PromptQuorum, a interface expõe campos alinhados às etapas do framework e os compõe automaticamente em uma única instrução.',
+            '**O PromptQuorum é uma ferramenta de envio de IA multimodelo cujo framework TRACE integrado é a versão Task, Request, Action, Context, Example, então Think, Reason, Analyze, Conclude, Explain é executado como um prompt seu.** Você pode colá-lo como um único prompt ou criar um dos dois frameworks próprios com essas cinco etapas como campos.',
             'No PromptQuorum, você pode:',
           ],
           items: [
-            'Preencher o contexto específico da tarefa enquanto o aplicativo mantém a estrutura TRACE consistente.',
-            'Enviar o mesmo prompt baseado em TRACE para múltiplos modelos em paralelo, comparar seus rastros de raciocínio e ver qual provedor se alinha melhor com suas expectativas.',
-            'Salvar modelos TRACE para análises recorrentes — como "revisão de trade-offs de funcionalidade" ou "análise post-incidente" — e compartilhá-los com sua equipe.',
+            'Criar um framework próprio com os campos Think, Reason, Analyze, Conclude e Explain.',
+            'Enviar o mesmo prompt a vários modelos em paralelo e comparar os raciocínios escritos lado a lado.',
+            'Reutilizar o framework em análises recorrentes, como trade-offs de funcionalidades ou pós-incidentes.',
           ],
         },
         combiningTRACE: {
+          id: 'combining-trace',
           title: 'Como combinar o TRACE com outros frameworks?',
           content: [
             '**Você deve combinar o Framework TRACE com outros frameworks atribuindo cada um a uma fase do seu fluxo de trabalho: TRACE para raciocínio, outros para rascunho ou formatação.** Um padrão prático é:',
@@ -1508,6 +1226,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           ],
         },
         howToStart: {
+          id: 'how-to-start',
           title: 'Como usar o Framework TRACE',
           numberedItems: [
             '**Pensar (Think):** Peça ao modelo que reformule o problema com suas próprias palavras e identifique quaisquer ambiguidades antes de tentar uma resposta. Exemplo: "Antes de responder, reformule o que estou perguntando. Liste as variáveis-chave e quaisquer premissas que você está fazendo."',
@@ -1518,6 +1237,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           ],
         },
         commonMistakes: {
+          id: 'common-mistakes',
           title: 'Erros comuns com o TRACE',
           mistakes: [
             {
@@ -1548,6 +1268,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           ],
         },
         relatedReading: {
+          id: 'related-reading',
           title: 'Leitura relacionada',
           content: [
             'O Framework TRACE se baseia em técnicas de raciocínio mais amplas. Aqui estão guias relacionados para aprofundar seu entendimento:',
@@ -1564,50 +1285,37 @@ export const article: Partial<Record<Language, PEArticle>> = {
           id: 'faq',
           title: 'Perguntas frequentes',
           faqs: [
-            {
-              q: 'O que significa TRACE em prompt engineering?',
-              a: 'TRACE significa Pensar (Think), Raciocinar (Reason), Analisar (Analyze), Concluir (Conclude), Explicar (Explain). É um padrão de prompt estruturado que instrui um modelo de IA a mostrar cada etapa do seu raciocínio em vez de pular diretamente para uma resposta final.',
-            },
-            {
-              q: 'Quando devo usar o Framework TRACE?',
-              a: 'Use o TRACE quando a qualidade do raciocínio e a justificativa importam mais do que a brevidade: decisões estratégicas, revisões de arquitetura técnica, depuração complexa e situações em que você precisa mostrar às partes interessadas como uma conclusão foi alcançada.',
-            },
-            {
-              q: 'Como o TRACE difere do prompting Chain-of-Thought?',
-              a: 'Chain-of-Thought é uma técnica geral que pede aos modelos que raciocinem passo a passo. O TRACE é uma estrutura específica de 5 etapas (Pensar, Raciocinar, Analisar, Concluir, Explicar) que produz rastros de raciocínio consistentes e reproduzíveis entre tarefas e modelos.',
-            },
-            {
-              q: 'Como o TRACE difere do Framework RISEN?',
-              a: 'O TRACE foca em tornar o processo de raciocínio explícito para que você possa auditá-lo. O RISEN foca em melhorar iterativamente um rascunho existente. Use o TRACE para entender como um modelo pensa; use o RISEN para polir a qualidade do output.',
-            },
-            {
-              q: 'Posso usar o TRACE em um único prompt ou preciso de múltiplos turnos?',
-              a: 'Ambos funcionam. Um único prompt que lista as cinco etapas é mais rápido. Múltiplos turnos permitem pausar e redirecionar em cada etapa, se necessário. Para máximo controle, muitos usuários enviam os passos do TRACE separadamente.',
-            },
-            {
-              q: 'Como evito que o TRACE produza respostas muito longas?',
-              a: 'Adicione restrições de comprimento por etapa. Por exemplo: "Mantenha cada etapa em 1–2 frases." Isso obriga o modelo a ser conciso enquanto ainda mostra seu trabalho.',
-            },
-            {
-              q: 'O TRACE pode ajudar a detectar erros do modelo?',
-              a: 'Sim. Ao tornar o raciocínio visível, o TRACE permite identificar premissas falsas, lacunas lógicas e cálculos incorretos que seriam invisíveis em uma resposta só com a resposta final.',
-            },
-            {
-              q: 'Como o PromptQuorum suporta prompts TRACE?',
-              a: 'O PromptQuorum inclui o TRACE como estrutura de prompt integrada. Você preenche o contexto específico da tarefa em campos estruturados alinhados às cinco etapas. O PromptQuorum então envia o prompt composto a múltiplos modelos em paralelo para que você possa comparar seus rastros de raciocínio lado a lado.',
-            },
+            { q: 'O que significa TRACE em prompt engineering?', a: 'TRACE significa Pensar (Think), Raciocinar (Reason), Analisar (Analyze), Concluir (Conclude), Explicar (Explain). É um padrão de prompt estruturado que instrui um modelo de IA a mostrar cada etapa do seu raciocínio em vez de pular diretamente para uma resposta final.' },
+            { q: 'Quando devo usar o Framework TRACE?', a: 'Use o TRACE quando a qualidade do raciocínio e a justificativa importam mais do que a brevidade: decisões estratégicas, revisões de arquitetura técnica, depuração complexa e situações em que você precisa mostrar às partes interessadas como uma conclusão foi alcançada.' },
+            { q: 'Como o TRACE difere do prompting Chain-of-Thought?', a: 'Chain-of-Thought é uma técnica geral que pede aos modelos que raciocinem passo a passo. O TRACE é uma estrutura específica de 5 etapas (Pensar, Raciocinar, Analisar, Concluir, Explicar), então respostas de tarefas e modelos diferentes seguem os mesmos tópicos e são mais fáceis de comparar.' },
+            { q: 'Como o TRACE difere do Framework RISEN?', a: 'O TRACE foca em tornar o processo de raciocínio explícito para que você possa auditá-lo. O RISEN foca em melhorar iterativamente um rascunho existente. Use o TRACE para entender como um modelo pensa; use o RISEN para polir a qualidade do output.' },
+            { q: 'Posso usar o TRACE em um único prompt ou preciso de múltiplos turnos?', a: 'Ambos funcionam. Um único prompt que lista as cinco etapas é mais rápido. Múltiplos turnos permitem pausar e redirecionar em cada etapa, se necessário. Para máximo controle, muitos usuários enviam os passos do TRACE separadamente.' },
+            { q: 'Como evito que o TRACE produza respostas muito longas?', a: 'Adicione restrições de comprimento por etapa. Por exemplo: "Mantenha cada etapa em 1–2 frases." Isso obriga o modelo a ser conciso enquanto ainda mostra seu trabalho.' },
+            { q: 'O TRACE pode ajudar a detectar erros do modelo?', a: 'Sim. Ao tornar o raciocínio visível, o TRACE permite identificar premissas falsas, lacunas lógicas e cálculos incorretos que seriam invisíveis em uma resposta só com a resposta final.' },
+            { q: 'Como o PromptQuorum suporta prompts TRACE?', a: 'O framework TRACE integrado ao PromptQuorum usa Task, Request, Action, Context, Example. Para o padrão Think, Reason, Analyze, Conclude, Explain, cole-o como um único prompt ou crie um framework próprio com esses campos e envie a vários modelos em paralelo.' },
+            { q: 'É o mesmo TRACE de Task, Request, Action, Context, Example?', a: 'Não. Ambos usam as letras TRACE. Este guia trata de Think, Reason, Analyze, Conclude, Explain, que organiza o raciocínio. Task, Request, Action, Context, Example organiza o pedido e depende de um exemplo do resultado desejado.' },
+            { q: 'O Framework TRACE é o mesmo que rastreamento de prompts (prompt tracing)?', a: 'Não. Em ferramentas de LLM, um trace é um [registro das etapas de uma requisição dentro de uma aplicação](https://opentelemetry.io/docs/concepts/signals/traces/). O Framework TRACE é uma forma de escrever um prompt. Ferramentas de tracing registram o que seu software fez; o TRACE pede que o modelo escreva uma explicação.' },
+            { q: 'Como melhorar a qualidade de uma resposta TRACE?', a: 'Forneça os dados necessários, peça as premissas, exija evidência para cada afirmação central e limite o tamanho de cada etapa. Confira os números importantes. Etapas mais longas não são melhores por si só.' },
+            { q: 'O TRACE serve para qualquer tarefa ou para iniciantes?', a: 'Os cinco passos são fáceis de aprender, mas nem sempre necessários. Use-os quando as razões importam: decisões, análises e depuração. Em perguntas simples só alongam a resposta.' },
+            { q: 'O TRACE ajuda a comparar modelos?', a: 'Sim. Envie o mesmo prompt TRACE a vários modelos e compare premissas, cálculos e conclusões sob os mesmos tópicos. Uma única execução não é um benchmark.' },
+            { q: 'O que considerar com dados confidenciais ou regulados?', a: 'Antes de colar dados sensíveis, verifique onde o modelo roda e o que dizem os termos de dados do fornecedor. Um modelo local mantém o prompt no seu computador. Uma resposta TRACE, sozinha, não atende a nenhuma exigência legal ou de auditoria.' },
+            { q: 'Como reutilizar o TRACE em um fluxo de trabalho ou equipe?', a: 'Salve as cinco etapas como modelo de texto ou framework próprio e troque só o papel e os dados. Em equipe, pessoas diferentes podem revisar etapas diferentes.' },
+            { q: 'Posso combinar o TRACE com outros frameworks?', a: 'Sim. Redija com CO-STAR ou CRAFT, avalie as opções com TRACE e, se preciso, fixe o formato de saída com SPECS.' },
           ],
         },
         sources: {
           title: 'Fontes',
           content: [
-            'Este artigo resume as melhores práticas atuais em prompt engineering e raciocínio de IA. O padrão do Framework TRACE foi usado em pesquisa acadêmica e prática industrial para tornar o raciocínio dos modelos de linguagem transparente.',
+            'TRACE é um padrão de prompt usado na prática, não um padrão formal. Estas fontes tratam da técnica passo a passo por trás dele, de seus limites e do outro sentido de "trace".',
           ],
           items: [
             'Wei, J., et al. (2022). "Chain-of-Thought Prompting Elicits Reasoning in Large Language Models." *arXiv:2201.11903*. [Leia no arXiv](https://arxiv.org/abs/2201.11903)',
-            'OpenAI. (2024). "How to use the OpenAI API." [Documentação da API OpenAI](https://platform.openai.com/docs/guides/prompt-engineering)',
-            'Anthropic. (2024). "Prompt Engineering Techniques." [Anthropic Docs](https://docs.anthropic.com/en/docs/build-a-chatbot)',
-            'LM Studio & Ollama. Ferramentas de implantação e raciocínio de LLM de código aberto.',
+            'Turpin, M., et al. (2023). [Language Models Don\'t Always Say What They Think](https://arxiv.org/abs/2305.04388). arXiv:2305.04388',
+            'Chen, Y., et al. (2025). [Reasoning Models Don\'t Always Say What They Think](https://arxiv.org/abs/2505.05410). arXiv:2505.05410',
+            'OpenAI. [Reasoning best practices](https://developers.openai.com/api/docs/guides/reasoning-best-practices)',
+            'Anthropic. [Claude prompting best practices](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices)',
+            'OpenTelemetry. [Traces](https://opentelemetry.io/docs/concepts/signals/traces/)',
+            '[Ollama](https://ollama.com) / [LM Studio](https://lmstudio.ai)',
           ],
         },
       },
@@ -1617,9 +1325,9 @@ export const article: Partial<Record<Language, PEArticle>> = {
       designSkin: 'hub',
       title: 'Le Framework TRACE',
       seoTitle: 'Framework TRACE : Rendre visible la réflexion de l\'IA 2026',
-      intro: '**Le Framework TRACE rend le raisonnement des modèles IA visible — au lieu de donner uniquement une réponse, le modèle détaille chaque étape de sa réflexion.** Les cinq étapes (Réfléchir, Raisonner, Analyser, Conclure, Expliquer) vous permettent de détecter les hypothèses erronées et les failles logiques avant qu\'elles n\'influencent vos décisions. PromptQuorum propose TRACE comme option directement accessible pour tous les utilisateurs.',
+      intro: '**Le Framework TRACE rend le raisonnement des modèles IA visible — au lieu de donner uniquement une réponse, le modèle détaille chaque étape de sa réflexion.** Les cinq étapes (Réfléchir, Raisonner, Analyser, Conclure, Expliquer) vous permettent de détecter les hypothèses erronées et les failles logiques avant qu\'elles n\'influencent vos décisions. Dans PromptQuorum, ce schéma en cinq étapes s\'utilise comme framework personnalisé ou comme prompt unique ; le TRACE intégré à l\'application est un autre format à cinq champs.',
       publishDate: '2026-03-24',
-      dateModified: '2026-08-31',
+      dateModified: '2026-12-13',
       readTime: '7 min de lecture',
       educationalLevel: 'Intermediate',
       primaryTerm: 'Framework TRACE',
@@ -1632,56 +1340,36 @@ export const article: Partial<Record<Language, PEArticle>> = {
         { anchor: 'bad-vs-good-example', label: 'Exemple : Mauvais vs bon prompt TRACE' },
         { anchor: 'when-to-use', label: 'Quand utiliser le Framework TRACE' },
         { anchor: 'how-to-write', label: 'Comment écrire un prompt TRACE' },
-        { anchor: 'how-promptquorum-implements', label: 'Comment PromptQuorum intègre le Framework TRACE' },
+        { anchor: 'how-promptquorum-implements', label: 'Comment utiliser ce schéma TRACE dans PromptQuorum ?' },
         { anchor: 'combining-trace', label: 'Comment combiner TRACE avec d\'autres frameworks ?' },
         { anchor: 'how-to-start', label: 'Comment utiliser le Framework TRACE' },
         { anchor: 'common-mistakes', label: 'Erreurs courantes avec TRACE' },
         { anchor: 'related-reading', label: 'Lectures complémentaires' },
         { anchor: 'faq', label: 'FAQ' },
       ],
-      schema: {
-        '@context': 'https://schema.org',
-        '@type': 'TechArticle',
-        'url': 'https://www.promptquorum.com/fr/prompt-engineering/trace-framework',
-        headline: 'Le Framework TRACE',
-        description: 'Comment fonctionne le Framework TRACE (Penser, Raisonner, Analyser, Conclure, Expliquer), quand l\'utiliser, et comment PromptQuorum l\'intègre.',
-        datePublished: '2026-03-24',
-        dateModified: '2026-08-31',
-        keywords: ['Framework TRACE', 'raisonnement IA', 'frameworks de prompts', 'ingénierie des prompts', 'PromptQuorum', 'modèles de langage'],
-        author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
-        publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
-        'proficiencyLevel': 'Intermediate',
-        about: [
-          { '@type': 'Thing', name: 'Ingénierie des prompts' },
-          { '@type': 'Thing', name: 'Frameworks de prompts' },
-          { '@type': 'Thing', name: 'Modèles de langage volumineux' },
-        ],
-        mentions: [
-          { '@type': 'SoftwareApplication', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
-        ],
-        teaches: 'Comment structurer des prompts pour forcer un modèle IA à montrer son raisonnement détaillé plutôt que juste sa réponse finale',
-        assesses: 'Capacité à évaluer la qualité du raisonnement d\'un modèle, identifier les faiblesses logiques, et justifier des décisions basées sur ce raisonnement explicite',
-      },
       sections: {
         keyTakeaways: {
           title: 'Points clés',
           isTldr: true,
           items: [
-            'TRACE signifie Think, Reason, Analyze, Conclude, Explain — un schéma de prompt en 5 étapes qui force les modèles IA à montrer chaque étape de leur raisonnement.',
+            'TRACE signifie Think, Reason, Analyze, Conclude, Explain — un schéma de prompt en 5 étapes qui demande aux modèles IA d\'écrire chaque étape de leur raisonnement.',
             'Utilisez TRACE quand la qualité du raisonnement prime sur la brièveté : décisions stratégiques, choix d\'architecture, débogage complexe.',
             'Le framework réduit la confiance aveugle envers les modèles en rendant visibles les hypothèses erronées et les lacunes logiques.',
             'Un prompt TRACE peut tenir en un seul message ou être envoyé en plusieurs tours pour plus de contrôle.',
-            'PromptQuorum intègre TRACE nativement : remplissez le contexte, envoyez à plusieurs modèles en parallèle, comparez les traces de raisonnement côte à côte.',
+            'Dans PromptQuorum, utilisez ce schéma comme prompt unique ou framework personnalisé ; le framework intégré nommé TRACE utilise Task, Request, Action, Context, Example.',
           ],
         },
         whatIsTRACE: {
+          id: 'what-is-trace',
           title: 'Qu\'est-ce que le Framework TRACE',
           snippets: [
             { type: 'in-one-sentence', text: 'TRACE est un modèle de prompt axé sur le raisonnement qui oblige le modèle à exposer son cheminement et non seulement sa conclusion, pour les tâches où la manière compte autant que la réponse.' },
             { type: 'in-plain-terms', text: 'C\'est la différence entre un résultat et une copie corrigée. En voyant les étapes, vous repérez l\'hypothèse fausse qui a produit une conclusion assurée mais inutilisable, au lieu de devoir vous fier au chiffre final.' },
           ],
           content: [
-            '**Le Framework TRACE force les modèles à montrer leur travail plutôt que de simplement donner une réponse finale.** C\'est particulièrement utile pour les tâches où vous avez besoin de comprendre comment le modèle a raisonné.',
+            '**Le Framework TRACE demande aux modèles de montrer leur travail plutôt que de simplement donner une réponse finale.** C\'est particulièrement utile pour les tâches où vous avez besoin de comprendre comment le modèle a raisonné.',
+            'TRACE s\'utilise avec les grands modèles comme GPT-6.3 Astra (OpenAI), Claude Opus 5.5 (Anthropic), Gemini 4 (Google DeepMind) et les modèles locaux via Ollama ou LM Studio, mais ils suivent les cinq étapes avec plus ou moins de rigueur. Tester le même prompt sur plusieurs modèles montre lequel explique le mieux sa réponse pour votre tâche.',
+            '**TRACE a plusieurs développements.** Ce guide emploie Think, Reason, Analyze, Conclude, Explain. Le même sigle désigne aussi Task, Request, Action, Context, Example, un format fondé sur l\'exemple qui est le TRACE intégré à PromptQuorum : voir [TRACE avec cinq champs de saisie](/fr/frameworks/trace). Vérifiez lequel une source désigne avant de copier son modèle.',
             'Les cinq étapes du Framework TRACE sont :',
           ],
           items: [
@@ -1693,6 +1381,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           ],
         },
         whyTRACEMatters: {
+          id: 'why-trace-matters',
           title: 'Pourquoi le Framework TRACE importe',
           content: [
             '**Le Framework TRACE réduit la confiance aveugle envers les modèles en rendant le raisonnement explicite.** Vous pouvez ainsi détecter les erreurs de logique ou les fausses hypothèses plus facilement.',
@@ -1704,6 +1393,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           ],
         },
         fiveStages: {
+          id: 'five-stages',
           title: 'Quelles sont les cinq étapes du Framework TRACE ?',
           content: [
             '**Un bon prompt TRACE définit précisément ce que le modèle doit faire à chaque étape.** Vous pouvez regrouper ces étapes en un seul message ou les séparer selon vos besoins.',
@@ -1717,6 +1407,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           ],
         },
         badVsGoodExample: {
+          id: 'bad-vs-good-example',
           title: 'Exemple : Mauvais vs bon prompt TRACE',
           content: [
             '**La valeur du Framework TRACE devient claire en comparant une demande générique à une demande structurée pour la même tâche.**',
@@ -1728,9 +1419,11 @@ export const article: Partial<Record<Language, PEArticle>> = {
           ],
         },
         whenToUse: {
+          id: 'when-to-use',
           title: 'Quand utiliser le Framework TRACE',
           content: [
             '**Utilisez TRACE quand la qualité du raisonnement prime sur la brièveté, notamment pour les décisions stratégiques, l\'analyse technique ou la validation.** TRACE ajoute de la complexité, mais elle se justifie quand les erreurs coûtent cher.',
+            '**Lisez les cinq étapes comme l\'explication du modèle, pas comme un relevé vérifié de son calcul.** Des études montrent que les explications en chain-of-thought peuvent omettre ce qui a réellement influencé un résultat ([Turpin et al., 2023](https://arxiv.org/abs/2305.04388) ; [Chen et al., 2025](https://arxiv.org/abs/2505.05410)). Les modèles de raisonnement raisonnent déjà en interne, et [OpenAI déconseille les prompts chain-of-thought](https://developers.openai.com/api/docs/guides/reasoning-best-practices) avec eux. Avec ces modèles, demandez les hypothèses, les preuves et la conclusion plutôt que chaque pensée, et vérifiez vous-même les faits importants.',
           ],
           items: [
             'Évaluation de stratégies, d\'architectures, ou de compromis.',
@@ -1739,19 +1432,31 @@ export const article: Partial<Record<Language, PEArticle>> = {
             'Recommandations justifiées pour des parties prenantes.',
           ],
         },
-        howPQImplements: {
-          title: 'Comment PromptQuorum intègre le Framework TRACE',
+        howToWrite: {
+          id: 'how-to-write',
+          title: 'Comment écrire un prompt TRACE',
           content: [
-            '**PromptQuorum est un outil de dispatch multi-modèles qui intègre TRACE comme option directement accessible.** Vous composez vos étapes TRACE et PromptQuorum les envoie aux modèles de votre choix.',
+            '**Pour écrire un prompt TRACE, nommez les cinq étapes et précisez ce que vous attendez de chacune.** Partez d\'un modèle simple et adaptez-le à votre domaine.',
+            'Un schéma générique :',
+            '"Tu es [rôle]. Applique le processus TRACE. Penser : [reformuler le problème]. Raisonner : [explorer les pistes]. Analyser : [appliquer aux données]. Conclure : [présenter la réponse]. Expliquer : [justifier pour un lecteur humain]. Contexte/Données : [insérer ici]."',
+            'Enregistré comme modèle, il suffit ensuite de changer le rôle et le contexte. Testez-le dans la [Console d\'Anthropic](https://platform.claude.com/) ou le [Playground d\'OpenAI](https://platform.openai.com/playground) avant de l\'intégrer à votre flux de travail.',
+          ],
+        },
+        howPQImplements: {
+          id: 'how-promptquorum-implements',
+          title: 'Comment utiliser ce schéma TRACE dans PromptQuorum ?',
+          content: [
+            '**PromptQuorum est un outil de dispatch multi-modèles dont le framework TRACE intégré est la version Task, Request, Action, Context, Example ; Think, Reason, Analyze, Conclude, Explain s\'exécute donc comme votre propre prompt.** Vous pouvez le coller comme prompt unique ou créer l\'un des deux frameworks personnalisés avec ces cinq étapes comme champs.',
             'Vous pouvez :',
           ],
           items: [
-            'Remplir chaque étape TRACE tout en gardant la structure cohérente.',
-            'Envoyer le même prompt TRACE à multiple modèles en parallèle et comparer leur raisonnement.',
-            'Sauvegarder les templates TRACE pour réutilisation et partage d\'équipe.',
+            'Créer un framework personnalisé avec les champs Think, Reason, Analyze, Conclude et Explain.',
+            'Envoyer le même prompt à plusieurs modèles en parallèle et comparer leurs raisonnements écrits côte à côte.',
+            'Réutiliser ce framework pour des analyses récurrentes, comme un arbitrage de fonctionnalité ou un post-mortem d\'incident.',
           ],
         },
         combiningTRACE: {
+          id: 'combining-trace',
           title: 'Comment combiner TRACE avec d\'autres frameworks ?',
           content: [
             '**Associez TRACE à d\'autres frameworks en alignant chacun à une phase de votre workflow : TRACE pour le raisonnement, autres pour la génération.** Par exemple :',
@@ -1771,6 +1476,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           ],
         },
         howToStart: {
+          id: 'how-to-start',
           title: 'Comment utiliser le Framework TRACE',
           numberedItems: [
             '**Think (Réfléchir) :** Demandez au modèle de reformuler le problème dans ses propres termes et de signaler les ambiguïtés avant de tenter une réponse. Exemple : « Avant de répondre, reformulez ce que je vous demande. Listez les variables clés et les suppositions que vous faites. »',
@@ -1782,6 +1488,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         },
 
         commonMistakes: {
+          id: 'common-mistakes',
           title: 'Erreurs courantes avec TRACE',
           mistakes: [
             {
@@ -1813,16 +1520,17 @@ export const article: Partial<Record<Language, PEArticle>> = {
         },
 
         relatedReading: {
+          id: 'related-reading',
           title: 'Lectures complémentaires',
           content: [
             'Le Framework TRACE s\'appuie sur des techniques de raisonnement plus larges. Voici des guides connexes pour approfondir votre compréhension :',
           ],
           items: [
-            '[Chain-of-Thought Prompting](/prompt-engineering/chain-of-thought-prompting) — La technique fondamentale qui demande aux modèles de raisonner étape par étape.',
-            '[Le Framework RISEN](/prompt-engineering/risen-framework) — À utiliser quand vous voulez l\'amélioration itérative au côté du raisonnement.',
-            '[Le Framework CO-STAR](/prompt-engineering/co-star-framework) — Un framework complémentaire pour les tâches de rédaction et génération.',
-            '[Zero-Shot vs Few-Shot Prompting](/prompt-engineering/zero-shot-vs-few-shot) — Comprendre quand TRACE est excessif et les techniques plus simples suffisent.',
-            '[Fondamentaux du Prompt Engineering](/prompt-engineering/what-is-prompt-engineering) — Un guide fondateur pour structurer les prompts efficacement.',
+            '[Chain-of-Thought Prompting](/fr/prompt-engineering/chain-of-thought-prompting) — La technique fondamentale qui demande aux modèles de raisonner étape par étape.',
+            '[Le Framework RISEN](/fr/prompt-engineering/risen-framework) — À utiliser quand vous voulez l\'amélioration itérative au côté du raisonnement.',
+            '[Le Framework CO-STAR](/fr/prompt-engineering/co-star-framework) — Un framework complémentaire pour les tâches de rédaction et génération.',
+            '[Zero-Shot vs Few-Shot Prompting](/fr/prompt-engineering/zero-shot-vs-few-shot) — Comprendre quand TRACE est excessif et les techniques plus simples suffisent.',
+            '[Fondamentaux du Prompt Engineering](/fr/prompt-engineering/what-is-prompt-engineering) — Un guide fondateur pour structurer les prompts efficacement.',
           ],
         },
 
@@ -1832,146 +1540,38 @@ export const article: Partial<Record<Language, PEArticle>> = {
           faqs: [
             { q: 'Que signifie TRACE en ingénierie des prompts ?', a: 'TRACE signifie Think (Penser), Reason (Raisonner), Analyze (Analyser), Conclude (Conclure), Explain (Expliquer). C\'est un schéma de prompt structuré qui demande au modèle de montrer chaque étape de son raisonnement plutôt que donner directement une réponse finale.' },
             { q: 'Quand dois-je utiliser le Framework TRACE ?', a: 'Utilisez TRACE quand la qualité du raisonnement et la justification sont plus importantes que la brièveté : décisions stratégiques, évaluations de technologies, debugging complexe, situations où vous devez montrer aux parties prenantes comment une conclusion a été atteinte.' },
-            { q: 'Comment TRACE est-il différent du prompting Chain-of-Thought ?', a: 'Chain-of-Thought est une technique générale qui demande aux modèles de penser étape par étape. TRACE est une structure spécifique à 5 étapes (Penser, Raisonner, Analyser, Conclure, Expliquer) qui produit des traces de raisonnement cohérentes et reproductibles entre les tâches et les modèles.' },
+            { q: 'Comment TRACE est-il différent du prompting Chain-of-Thought ?', a: 'Chain-of-Thought est une technique générale qui demande aux modèles de raisonner étape par étape. TRACE est une structure précise à 5 étapes (Penser, Raisonner, Analyser, Conclure, Expliquer) : les réponses de tâches et de modèles différents suivent les mêmes rubriques et se comparent plus facilement.' },
             { q: 'Comment TRACE est-il différent du Framework RISEN ?', a: 'TRACE se concentre sur rendre le processus de raisonnement explicite pour l\'auditer. RISEN se concentre sur l\'amélioration itérative d\'un brouillon existant. Utilisez TRACE pour comprendre comment un modèle pense ; utilisez RISEN pour affiner la qualité des résultats.' },
             { q: 'Puis-je utiliser TRACE dans un seul prompt ou ai-je besoin de plusieurs tours ?', a: 'Les deux fonctionnent. Un prompt unique listant les cinq étapes est plus rapide. Des tours multiples vous permettent de mettre en pause et de rediriger à chaque étape si besoin. Pour le contrôle maximal, beaucoup d\'utilisateurs envoient les étapes TRACE séparément.' },
             { q: 'Comment empêcher TRACE de produire des réponses trop longues ?', a: 'Ajoutez des contraintes de longueur par étape. Par exemple : « Garde chaque étape à 1–2 phrases. » Cela force le modèle à être concis tout en montrant son travail.' },
             { q: 'TRACE peut-il aider à détecter les erreurs du modèle ?', a: 'Oui. En rendant le raisonnement visible, TRACE vous permet de repérer les fausses hypothèses, les lacunes logiques et les calculs incorrects qui seraient invisibles dans une réponse finale seule.' },
-            { q: 'Comment PromptQuorum supporte-t-il les prompts TRACE ?', a: 'PromptQuorum inclut TRACE comme structure de prompt intégrée. Vous remplissez le contexte spécifique à la tâche dans les champs alignés sur les cinq étapes. PromptQuorum compose ensuite le prompt et l\'envoie à plusieurs modèles en parallèle pour que vous puissiez comparer leurs traces de raisonnement côte à côte.' },
-            { q: 'Quelle est la différence entre TRACE et RISEN ?', a: 'TRACE force le modèle à montrer son raisonnement en détail. RISEN améliore progressivement un brouillon existant. Utilisez TRACE pour comprendre la logique ; utilisez RISEN pour affiner un résultat.' },
-            { q: 'Puis-je combiner TRACE avec d\'autres frameworks ?', a: 'Absolument. Utilisez un framework génératif d\'abord, puis TRACE pour valider le raisonnement, puis optionnellement SPECS pour le formatage final.' },
+            { q: 'Comment PromptQuorum supporte-t-il les prompts TRACE ?', a: 'Le framework TRACE intégré à PromptQuorum utilise Task, Request, Action, Context, Example. Pour le schéma Think, Reason, Analyze, Conclude, Explain, collez-le comme prompt unique ou créez un framework personnalisé avec ces champs, puis envoyez-le à plusieurs modèles en parallèle.' },
+            { q: 'Est-ce le même TRACE que Task, Request, Action, Context, Example ?', a: 'Non. Les deux utilisent les lettres TRACE. Ce guide traite de Think, Reason, Analyze, Conclude, Explain, qui structure le raisonnement. Task, Request, Action, Context, Example structure la demande et s\'appuie sur un exemple du résultat voulu.' },
+            { q: 'Le Framework TRACE est-il la même chose que le traçage de prompts (prompt tracing) ?', a: 'Non. Dans les outils LLM, une trace est un [enregistrement des étapes d\'une requête à travers une application](https://opentelemetry.io/docs/concepts/signals/traces/). Le Framework TRACE est une manière d\'écrire un prompt. Les outils de traçage consignent ce que votre logiciel a fait ; TRACE demande au modèle de rédiger une explication.' },
+            { q: 'Comment améliorer la qualité d\'une réponse TRACE ?', a: 'Fournissez les données nécessaires, demandez les hypothèses, exigez une preuve pour chaque affirmation clé et limitez la longueur de chaque étape. Vérifiez les chiffres importants. Des étapes plus longues ne sont pas forcément meilleures.' },
             { q: 'TRACE fonctionne-t-il pour tous les types de tâches ?', a: 'TRACE excelle pour les tâches où le raisonnement et la justification importent : décisions stratégiques, analyses, debugging. Pour les tâches simples et rapides, TRACE ajoute de la complexité inutile.' },
-            { q: 'Y a-t-il une différence entre TRACE et Chain-of-Thought ?', a: 'Chain-of-Thought est une technique générale de montrer le travail. TRACE est une structure spécifique à 5 étapes : Penser, Raisonner, Analyser, Conclure, Expliquer. TRACE est plus guidée et reproductible.' },
+            { q: 'TRACE aide-t-il à comparer les modèles ?', a: 'Oui. Envoyez le même prompt TRACE à plusieurs modèles et comparez hypothèses, calculs et conclusions sous les mêmes rubriques. Une seule exécution n\'est pas un benchmark.' },
+            { q: 'Que faire avec des données confidentielles ou réglementées ?', a: 'Avant de coller des données sensibles, vérifiez où le modèle s\'exécute et ce que prévoient les conditions du fournisseur. Un modèle local garde le prompt sur votre machine. Une réponse TRACE ne satisfait à elle seule aucune exigence légale ou d\'audit.' },
+            { q: 'Comment réutiliser TRACE dans un flux de travail ou en équipe ?', a: 'Enregistrez les cinq étapes comme modèle de texte ou framework personnalisé et ne changez que le rôle et les données. En équipe, plusieurs personnes peuvent relire des étapes différentes.' },
+            { q: 'Puis-je combiner TRACE avec d\'autres frameworks ?', a: 'Absolument. Utilisez un framework génératif d\'abord, puis TRACE pour valider le raisonnement, puis optionnellement SPECS pour le formatage final.' },
           ],
         },
 
         sources: {
           title: 'Sources',
           content: [
-            'Cet article résume les meilleures pratiques actuelles en ingénierie des prompts et raisonnement IA. Le schéma Framework TRACE a été utilisé dans la recherche académique et la pratique industrielle pour rendre le raisonnement des modèles de langage transparent.',
+            'TRACE est un schéma de prompt issu de la pratique, pas une norme formelle. Ces sources portent sur la technique pas à pas sous-jacente, ses limites et l\'autre sens du mot « trace ».',
           ],
           items: [
             'Wei, J., et al. (2022). « Chain-of-Thought Prompting Elicits Reasoning in Large Language Models. » *arXiv:2201.11903*. [Lire sur arXiv](https://arxiv.org/abs/2201.11903)',
-            'OpenAI. (2024). « How to use the OpenAI API. » [Documentation OpenAI API](https://platform.openai.com/docs/guides/prompt-engineering)',
-            'Anthropic. (2024). « Prompt Engineering Techniques. » [Anthropic Docs](https://docs.anthropic.com/en/docs/build-a-chatbot)',
-            'LM Studio & Ollama. Outils open-source de déploiement et raisonnement LLM.',
+            'Turpin, M., et al. (2023). [Language Models Don\'t Always Say What They Think](https://arxiv.org/abs/2305.04388). arXiv:2305.04388',
+            'Chen, Y., et al. (2025). [Reasoning Models Don\'t Always Say What They Think](https://arxiv.org/abs/2505.05410). arXiv:2505.05410',
+            'OpenAI. [Reasoning best practices](https://developers.openai.com/api/docs/guides/reasoning-best-practices)',
+            'Anthropic. [Claude prompting best practices](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices)',
+            'OpenTelemetry. [Traces](https://opentelemetry.io/docs/concepts/signals/traces/)',
+            '[Ollama](https://ollama.com) / [LM Studio](https://lmstudio.ai)',
           ],
         },
-      },
-      faqSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'FAQPage',
-        'mainEntity': [
-          {
-            '@type': 'Question',
-            'name': 'Que signifie TRACE en ingénierie des prompts ?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'TRACE signifie Think (Penser), Reason (Raisonner), Analyze (Analyser), Conclude (Conclure), Explain (Expliquer). C\'est un schéma de prompt structuré qui demande au modèle de montrer chaque étape de son raisonnement plutôt que donner directement une réponse finale.',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': 'Quand dois-je utiliser le Framework TRACE ?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'Utilisez TRACE quand la qualité du raisonnement et la justification sont plus importantes que la brièveté : décisions stratégiques, évaluations de technologies, debugging complexe, situations où vous devez montrer aux parties prenantes comment une conclusion a été atteinte.',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': 'Comment TRACE est-il différent du prompting Chain-of-Thought ?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'Chain-of-Thought est une technique générale qui demande aux modèles de penser étape par étape. TRACE est une structure spécifique à 5 étapes (Penser, Raisonner, Analyser, Conclure, Expliquer) qui produit des traces de raisonnement cohérentes et reproductibles entre les tâches et les modèles.',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': 'Comment TRACE est-il différent du Framework RISEN ?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'TRACE se concentre sur rendre le processus de raisonnement explicite pour l\'auditer. RISEN se concentre sur l\'amélioration itérative d\'un brouillon existant. Utilisez TRACE pour comprendre comment un modèle pense ; utilisez RISEN pour affiner la qualité des résultats.',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': 'Puis-je utiliser TRACE dans un seul prompt ou ai-je besoin de plusieurs tours ?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'Les deux fonctionnent. Un prompt unique listant les cinq étapes est plus rapide. Des tours multiples vous permettent de mettre en pause et de rediriger à chaque étape si besoin. Pour le contrôle maximal, beaucoup d\'utilisateurs envoient les étapes TRACE séparément.',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': 'Comment empêcher TRACE de produire des réponses trop longues ?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'Ajoutez des contraintes de longueur par étape. Par exemple : « Garde chaque étape à 1–2 phrases. » Cela force le modèle à être concis tout en montrant son travail.',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': 'TRACE peut-il aider à détecter les erreurs du modèle ?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'Oui. En rendant le raisonnement visible, TRACE vous permet de repérer les fausses hypothèses, les lacunes logiques et les calculs incorrects qui seraient invisibles dans une réponse finale seule.',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': 'Comment PromptQuorum supporte-t-il les prompts TRACE ?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'PromptQuorum inclut TRACE comme structure de prompt intégrée. Vous remplissez le contexte spécifique à la tâche dans les champs alignés sur les cinq étapes. PromptQuorum compose ensuite le prompt et l\'envoie à plusieurs modèles en parallèle pour que vous puissiez comparer leurs traces de raisonnement côte à côte.',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': 'Quelle est la différence entre TRACE et RISEN ?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'TRACE force le modèle à montrer son raisonnement en détail. RISEN améliore progressivement un brouillon existant. Utilisez TRACE pour comprendre la logique ; utilisez RISEN pour affiner un résultat.',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': 'Puis-je combiner TRACE avec d\'autres frameworks ?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'Absolument. Utilisez un framework génératif d\'abord, puis TRACE pour valider le raisonnement, puis optionnellement SPECS pour le formatage final.',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': 'TRACE fonctionne-t-il pour tous les types de tâches ?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'TRACE excelle pour les tâches où le raisonnement et la justification importent : décisions stratégiques, analyses, debugging. Pour les tâches simples et rapides, TRACE ajoute de la complexité inutile.',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': 'Y a-t-il une différence entre TRACE et Chain-of-Thought ?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'Chain-of-Thought est une technique générale de montrer le travail. TRACE est une structure spécifique à 5 étapes : Penser, Raisonner, Analyser, Conclure, Expliquer. TRACE est plus guidée et reproductible.',
-            },
-          },
-        ],
-      },
-      howToSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'HowTo',
-        'name': 'Comment écrire un prompt TRACE',
-        'description': 'Guide étape par étape pour structurer des prompts avec le Framework TRACE (Réfléchir, Raisonner, Analyser, Conclure, Expliquer).',
-        'step': [
-          { '@type': 'HowToStep', 'name': 'Think (Réfléchir)', 'text': 'Demandez au modèle de reformuler le problème dans ses propres termes et de lister les variables clés et hypothèses avant de tenter une réponse.' },
-          { '@type': 'HowToStep', 'name': 'Reason (Raisonner)', 'text': 'Demandez au modèle de proposer 2–3 approches ou hypothèses possibles avec leurs compromis avant de s\'engager sur l\'une.' },
-          { '@type': 'HowToStep', 'name': 'Analyze (Analyser)', 'text': 'Demandez au modèle d\'appliquer son approche choisie étape par étape aux données réelles que vous avez fournies, avec des chiffres ou exemples concrets.' },
-          { '@type': 'HowToStep', 'name': 'Conclude (Conclure)', 'text': 'Demandez au modèle d\'énoncer la réponse finale ou la recommandation directement et clairement en une phrase.' },
-          { '@type': 'HowToStep', 'name': 'Explain (Expliquer)', 'text': 'Demandez au modèle de justifier la conclusion en langage simple qu\'un non-spécialiste peut comprendre.' },
-        ],
       },
       gammaEmbedUrl: '/presentations/trace-framework-static.html',
       gammaDescription: 'La présentation ci-dessous couvre : comment TRACE (Think, Reason, Analyze, Conclude, Explain) force l\'IA à montrer son raisonnement, la méthode en 5 étapes avec exemples de bon et mauvais prompt, quand combiner TRACE avec CO-STAR, CRAFT, RISEN et SPECS, et 5 erreurs courantes. Téléchargez le PDF comme fiche de référence TRACE.',
@@ -1981,13 +1581,13 @@ export const article: Partial<Record<Language, PEArticle>> = {
       designSkin: 'hub',
       title: 'TRACEフレームワーク',
       seoTitle: 'TRACEフレームワーク完全ガイド：AIの推論プロセスを5段階で可視化する方法（2026年版）',
-      intro: '**TRACEフレームワークは、AIモデルの推論プロセスを「ブラックボックス」から可視化された段階的な思考へと変えます。** 考える（Think）→推論する（Reason）→分析する（Analyze）→結論を出す（Conclude）→説明する（Explain）の5つのステップにより、論理の欠陥や誤った前提を早期に発見できます。PromptQuorumではTRACEフレームワークをネイティブに統合しており、すべてのユーザーが直接利用できます。',
+      intro: '**TRACEフレームワークは、AIモデルに推論の筋道を段階ごとに書き出させる方法です。** 考える（Think）→推論する（Reason）→分析する（Analyze）→結論を出す（Conclude）→説明する（Explain）の5つのステップにより、論理の欠陥や誤った前提を早期に発見できます。PromptQuorumでは、この5段階のパターンをカスタムフレームワークまたは単一プロンプトとして実行できます。アプリに組み込まれたTRACEは、別の5項目形式です。',
       publishDate: '2026-03-24',
-      dateModified: '2026-09-01',
+      dateModified: '2026-12-13',
       readTime: '8分で読める',
       educationalLevel: 'Intermediate',
       primaryTerm: 'TRACEフレームワーク',
-      metaDescription: 'TRACEフレームワーク（考える→推論→分析→結論→説明）でAIの推論プロセスを完全透明化。複雑な意思決定・戦略分析・デバッグへの実践的な活用方法と具体例。',
+      metaDescription: 'TRACEフレームワーク（考える→推論→分析→結論→説明）でAIの推論の筋道を見える化。複雑な意思決定・戦略分析・デバッグへの実践的な活用方法と具体例。',
       toc: [
         { anchor: 'key-takeaways', label: '重要なポイント' },
         { anchor: 'what-is-trace', label: 'TRACEフレームワークとは' },
@@ -1996,36 +1596,13 @@ export const article: Partial<Record<Language, PEArticle>> = {
         { anchor: 'bad-vs-good-example', label: '例：悪いTRACEプロンプトと良いTRACEプロンプト' },
         { anchor: 'when-to-use', label: 'TRACEフレームワークをいつ使うか' },
         { anchor: 'how-to-write', label: 'TRACEプロンプトの書き方' },
-        { anchor: 'how-promptquorum-implements', label: 'PromptQuorumでのTRACEフレームワーク実装' },
+        { anchor: 'how-promptquorum-implements', label: 'このTRACEパターンをPromptQuorumで使うには？' },
         { anchor: 'combining-trace', label: 'TRACEを他のフレームワークと組み合わせる方法は？' },
         { anchor: 'how-to-start', label: 'TRACEフレームワークの使い方' },
         { anchor: 'common-mistakes', label: 'TRACEでよくあるミス' },
         { anchor: 'related-reading', label: '関連資料' },
         { anchor: 'faq', label: 'FAQ' },
       ],
-      schema: {
-        '@context': 'https://schema.org',
-        '@type': 'TechArticle',
-        'url': 'https://www.promptquorum.com/ja/prompt-engineering/trace-framework',
-        headline: 'TRACEフレームワーク',
-        description: 'TRACEフレームワーク（考える・推論する・分析する・結論を出す・説明する）の仕組み、活用場面、PromptQuorumでの実装方法。',
-        datePublished: '2026-03-24',
-        dateModified: '2026-09-01',
-        keywords: ['TRACEフレームワーク', 'プロンプトフレームワーク', 'プロンプト・エンジニアリング', '推論', 'PromptQuorum', '大規模言語モデル'],
-        author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
-        publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
-        'proficiencyLevel': 'Intermediate',
-        about: [
-          { '@type': 'Thing', name: 'プロンプト・エンジニアリング' },
-          { '@type': 'Thing', name: 'プロンプトフレームワーク' },
-          { '@type': 'Thing', name: '大規模言語モデル' },
-        ],
-        mentions: [
-          { '@type': 'SoftwareApplication', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
-        ],
-        teaches: 'TRACEフレームワークの5段階（考える→推論→分析→結論→説明）を使ってAIの思考プロセスを明示的に引き出す方法',
-        assesses: 'AIモデルの推論品質を評価できる能力、論理的な欠陥を特定する力、推論の妥当性に基づいて判断できる技術',
-      },
       sections: {
         keyTakeaways: {
           title: '重要なポイント',
@@ -2035,10 +1612,11 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '推論の品質と説明責任が重要な場面でTRACEを使用してください。戦略的な意思決定、技術的アーキテクチャのレビュー、複雑なデバッグに適しています。',
             'このフレームワークは誤った前提や論理的な欠陥を可視化することで、モデル出力への盲目的な信頼を減らします。',
             'TRACEプロンプトは1つのメッセージにすることも、段階ごとに送ることもできます — 制御の精度に応じて選択できます。',
-            'PromptQuorumはTRACEをネイティブ構造として統合しています。タスクのコンテキストを入力し、複数のモデルに並行送信して、推論トレースを比較できます。',
+            'PromptQuorumでは、このパターンを単一プロンプトかカスタムフレームワークで実行します。組み込みのTRACEはTask・Request・Action・Context・Exampleの形式です。',
           ],
         },
         whatIsTRACE: {
+          id: 'what-is-trace',
           title: 'TRACEフレームワークとは',
           snippets: [
             { type: 'in-one-sentence', text: 'TRACE は推論を重視したプロンプトパターンであり、モデルに結論だけでなく思考の過程を示させます。答えそのものと同じくらい、どうやってそこに至ったかが重要なタスク向けです。' },
@@ -2046,6 +1624,8 @@ export const article: Partial<Record<Language, PEArticle>> = {
           ],
           content: [
             '**TRACEフレームワークは、AIモデルに「どう考えたのか」を詳しく説明させるプロンプト構造です。** 最終的な答えだけでは分からない思考プロセスが可視化されるため、判断の信頼度が著しく向上します。',
+            'TRACEはGPT-6.3 Astra（OpenAI）、Claude Opus 5.5（Anthropic）、Gemini 4（Google DeepMind）などの主要モデルや、Ollama・LM Studio経由のローカルモデルで使えますが、5段階をどれだけ忠実に守るかはモデルによって異なります。同じプロンプトを複数モデルで試すと、タスクに合うモデルが分かります。',
+            '**TRACEには複数の展開があります。** このガイドではThink・Reason・Analyze・Conclude・Explainを使います。同じ略語はTask・Request・Action・Context・Exampleにも使われます。これは例を示して指示する形式で、PromptQuorumに組み込まれているTRACEはこちらです。[5つの入力項目を持つTRACE](/ja/frameworks/trace)を参照してください。テンプレートを流用する前に、どちらを指すかを確認してください。',
             '5つのステップの構成：',
           ],
           items: [
@@ -2057,6 +1637,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           ],
         },
         whyTRACEMatters: {
+          id: 'why-trace-matters',
           title: 'なぜTRACEが重要なのか',
           content: [
             '**TRACEは思考プロセスを透明にすることで、AIの出力に対する盲信を減らします。** 各ステップを見ることで、不正確な理解や論理的な穴を早期に発見できます。',
@@ -2068,6 +1649,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           ],
         },
         fiveStages: {
+          id: 'five-stages',
           title: 'TRACEの5つの段階とは？',
           content: [
             '**良いTRACEプロンプトは、各ステップで「何をすべきか」を明確に定義し、モデルが一貫した思考プロセスを辿るようにします。** 一度のメッセージで全ステップを実行させることも、段階ごとに分割することもできます。',
@@ -2082,6 +1664,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           ],
         },
         badVsGoodExample: {
+          id: 'bad-vs-good-example',
           title: '実例：TRACEなし vs TRACEあり',
           content: [
             '**同じ質問に対して、TRACEなしとTRACEありのプロンプトを比較すると、その価値が明確になります。**',
@@ -2092,10 +1675,12 @@ export const article: Partial<Record<Language, PEArticle>> = {
             'TRACEプロンプトは「プランAが良い」と言うだけでなく、モデルがトレードオフをどう考えたかが分かります。',
           ],
         },
-        whenToUseJapanese: {
+        whenToUse: {
+          id: 'when-to-use',
           title: 'TRACEを使うべき場面と注意点',
           content: [
-            '**TRACEは推論の質が重要な場面で活躍します。特に金融・医療・経営判断など、誤りのコストが高い領域では欠かせません。** 注意点としては、モデルが冗長になりやすい傾向があります。',
+            '**TRACEは推論の質が重要な場面で活躍します。金融・医療・経営判断など誤りのコストが高い領域では、回答を必ず人が確認したうえで役立ててください。** 注意点としては、モデルが冗長になりやすい傾向があります。',
+            '**5つの段階はモデルによる説明として読み、計算過程の検証済み記録とは考えないでください。** 文章化されたChain-of-Thoughtの説明は、結果に実際に影響した要因を省くことがあると報告されています（[Turpin et al., 2023](https://arxiv.org/abs/2305.04388)、[Chen et al., 2025](https://arxiv.org/abs/2505.05410)）。推論モデルは内部ですでに推論しており、[OpenAIは推論モデルへのChain-of-Thought指示を推奨していません](https://developers.openai.com/api/docs/guides/reasoning-best-practices)。そうしたモデルには思考の逐一ではなく前提・根拠・結論を求め、重要な事実はご自身で確認してください。',
           ],
           items: [
             '戦略評価、アーキテクチャ判断、トレードオフ分析など複雑な判断',
@@ -2104,15 +1689,27 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '管理職や利害関係者に対する意思決定の根拠説明',
           ],
         },
-        howPQImplements: {
-          title: 'PromptQuorumでのTRACE実装',
+        howToWrite: {
+          id: 'how-to-write',
+          title: 'TRACEプロンプトの書き方',
           content: [
-            '**PromptQuorumはマルチモデルのAIディスパッチツールで、TRACEフレームワークをネイティブに統合しています。** 同じTRACEプロンプトを複数モデルに並行実行して、推論スタイルの違いを比較できます。',
+            '**TRACEプロンプトは、5つの段階を明記し、それぞれに期待する内容を指定して書きます。** 簡単なテンプレートから始めて、分野に合わせて調整してください。',
+            '基本の形：',
+            '"あなたは[役割]です。TRACEの手順を使ってください。考える：[問題の言い換え]。推論する：[解決の方向性]。分析する：[データへの適用]。結論を出す：[答えの示し方]。説明する：[読み手への説明]。文脈・データ：[ここに入力]。"',
+            'テンプレートとして保存すれば、次からは役割と文脈を差し替えるだけです。業務に組み込む前に[AnthropicのConsole](https://platform.claude.com/)や[OpenAIのPlayground](https://platform.openai.com/playground)で出力を確認してください。',
+          ],
+        },
+        howPQImplements: {
+          id: 'how-promptquorum-implements',
+          title: 'このTRACEパターンをPromptQuorumで使うには？',
+          content: [
+            '**PromptQuorumはマルチモデルのAIディスパッチツールで、組み込みのTRACEはTask・Request・Action・Context・Example版のため、Think・Reason・Analyze・Conclude・Explainは自分のプロンプトとして実行します。** 単一プロンプトとして貼り付けるか、この5段階を項目にしたカスタムフレームワーク（2つまで）を作成できます。',
+            'PromptQuorumでできること：',
           ],
           items: [
-            '構造化されたフィールドでTRACEの各段階を入力',
-            '同じプロンプトをGPT-5.6、Claude、Gemini等に並行送信して推論を比較',
-            'TRACEテンプレートを保存して、同じ種類の判断に再利用',
+            'Think・Reason・Analyze・Conclude・Explainを項目にしたカスタムフレームワークを作成する',
+            '同じプロンプトを複数モデルに並行送信し、書き出された推論を並べて比較する',
+            '機能のトレードオフ検討や障害の振り返りなど、繰り返す分析で再利用する',
           ],
         },
         recommendedApproaches: {
@@ -2128,6 +1725,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           ],
         },
         combiningTRACE: {
+          id: 'combining-trace',
           title: 'TRACEを他のフレームワークと組み合わせる方法は？',
           content: [
             '**TRACEは他の生成型フレームワークと組み合わせることで、初期生成から最終判定まで一貫した品質を確保できます。**',
@@ -2147,6 +1745,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           ],
         },
         howToStart: {
+          id: 'how-to-start',
           title: 'TRACEフレームワークの実践ガイド',
           numberedItems: [
             '**Think（考える）：** モデルに問題を自分の言葉で言い換えさせ、回答を試みる前に曖昧さを明確にさせます。例：「答える前に、私が何を求めているかを言い換えてください。主要な変数と、あなたが立てている仮定をリストアップしてください。」',
@@ -2158,6 +1757,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         },
 
         commonMistakes: {
+          id: 'common-mistakes',
           title: 'TRACEでよくあるミス',
           mistakes: [
             {
@@ -2189,16 +1789,17 @@ export const article: Partial<Record<Language, PEArticle>> = {
         },
 
         relatedReading: {
+          id: 'related-reading',
           title: '関連資料',
           content: [
             'TRACEフレームワークはより広いレゾナンス技術に基づいています。理解を深めるための関連ガイドをいくつか紹介します：',
           ],
           items: [
-            '[Chain-of-Thought Prompting](/prompt-engineering/chain-of-thought-prompting) — モデルにステップバイステップで推論させる基本的な技術。',
-            '[RISENフレームワーク](/prompt-engineering/risen-framework) — 推論と一緒に反復的な改善が必要な場合に使用します。',
-            '[CO-STARフレームワーク](/prompt-engineering/co-star-framework) — 文章作成と生成タスク用の補完的なフレームワーク。',
-            '[ゼロショット vs ファインショットプロンプティング](/prompt-engineering/zero-shot-vs-few-shot) — TRACEが過剰で、より簡単な技術で十分な場合を理解してください。',
-            '[プロンプト・エンジニアリング基礎](/prompt-engineering/what-is-prompt-engineering) — プロンプトを効果的に構造化するための基本的なガイド。',
+            '[Chain-of-Thought Prompting](/ja/prompt-engineering/chain-of-thought-prompting) — モデルにステップバイステップで推論させる基本的な技術。',
+            '[RISENフレームワーク](/ja/prompt-engineering/risen-framework) — 推論と一緒に反復的な改善が必要な場合に使用します。',
+            '[CO-STARフレームワーク](/ja/prompt-engineering/co-star-framework) — 文章作成と生成タスク用の補完的なフレームワーク。',
+            '[ゼロショット vs ファインショットプロンプティング](/ja/prompt-engineering/zero-shot-vs-few-shot) — TRACEが過剰で、より簡単な技術で十分な場合を理解してください。',
+            '[プロンプト・エンジニアリング基礎](/ja/prompt-engineering/what-is-prompt-engineering) — プロンプトを効果的に構造化するための基本的なガイド。',
           ],
         },
 
@@ -2208,164 +1809,38 @@ export const article: Partial<Record<Language, PEArticle>> = {
           faqs: [
             { q: 'プロンプト・エンジニアリングでTRACEは何を意味しますか？', a: 'TRACEはThink（考える）、Reason（推論する）、Analyze（分析する）、Conclude（結論を出す）、Explain（説明する）を意味します。AIモデルに最終答だけでなく、推論の各段階を示させるような構造化されたプロンプトパターンです。' },
             { q: 'TRACEフレームワークをいつ使うべきですか？', a: '推論の品質と正当化が速度より重要な場合にTRACEを使用してください：戦略的判断、技術的レビュー、複雑なデバッグ、および関係者にどのように結論に到達したかを示す必要があるような状況。' },
-            { q: 'TRACEはChain-of-Thoughtプロンプティングとどう違いますか？', a: 'Chain-of-Thoughtはモデルにステップバイステップで考えさせる一般的な技術です。TRACEは特定の5段階構造（Think、Reason、Analyze、Conclude、Explain）であり、タスクとモデルを超えて一貫した再現可能な推論トレースを生成します。' },
+            { q: 'TRACEはChain-of-Thoughtプロンプティングとどう違いますか？', a: 'Chain-of-Thoughtはモデルに順を追って考えさせる一般的な技術です。TRACEは特定の5段階構造（Think、Reason、Analyze、Conclude、Explain）で、異なるタスクやモデルの回答が同じ見出しになり、比較しやすくなります。' },
             { q: 'TRACEはRISENフレームワークとどう違いますか？', a: 'TRACEは推論プロセスを明示的にして、監査可能にします。RISENは既存のドラフトを段階的に改善します。論理を理解したい→TRACE、出力品質を高めたい→RISEN。' },
             { q: '1つのプロンプトでTRACEを使うか、複数ターンで使うか？', a: '両方が機能します。5つのステップをすべてリストする単一のプロンプトが速く、複数ターンでは各ステップで一時停止して方向を変更することができます。最大の制御のため、多くのユーザーは各TRACEステップを別々に送信します。' },
             { q: 'TRACEが長すぎる回答を生成するのを防ぐにはどうすればよいですか？', a: '段階ごとに長さ制限を追加してください。例えば：「各段階を最大2文で」このようにするとモデルに簡潔性を強制し、同時に仕事を見せさせることができます。' },
             { q: 'TRACEはモデルエラーを検出するのに役立ちますか？', a: 'はい。推論を見える化することで、TRACEは最終答だけでは見えない誤った仮定、論理的ギャップ、計算エラーを検出できます。' },
-            { q: 'PromptQuorumはTRACEプロンプトをどのようにサポートしていますか？', a: 'PromptQuorumはTRACEを組み込みプロンプト構造として含んでいます。5つのステップに合わせた構造化フィールドにタスク固有のコンテキストを入力します。PromptQuorumはその後、プロンプトを複数のモデルに並行して送信して、推論トレースを並べて比較できるようにします。' },
-            { q: 'TRACEとRISENはどう違う？', a: 'TRACEは思考プロセスを見える化します。RISENは既存の出力を段階的に改善します。論理を理解したい → TRACE、品質を高めたい → RISEN。' },
-            { q: 'TRACEで回答が長くなりすぎないようにするには？', a: '各段階を1～2文に制限してください。例：「各ステップを最大2文で答えてください」と指示することで、簡潔さと透明性のバランスが取れます。' },
+            { q: 'PromptQuorumはTRACEプロンプトをどのようにサポートしていますか？', a: 'PromptQuorumに組み込まれたTRACEはTask・Request・Action・Context・Exampleの形式です。Think・Reason・Analyze・Conclude・Explainのパターンは、単一プロンプトとして貼り付けるか、この項目でカスタムフレームワークを作り、複数モデルに並行送信してください。' },
+            { q: 'これはTask・Request・Action・Context・ExampleのTRACEと同じですか？', a: 'いいえ。どちらもTRACEという文字を使います。このガイドのThink・Reason・Analyze・Conclude・Explainは推論を構造化します。Task・Request・Action・Context・Exampleは依頼を構造化し、望む出力の例を頼りにします。' },
+            { q: 'TRACEフレームワークはプロンプトのトレーシングと同じですか？', a: 'いいえ。LLM関連ツールでいうトレースは、[リクエストがアプリ内をたどる手順の記録](https://opentelemetry.io/docs/concepts/signals/traces/)です。TRACEフレームワークはプロンプトの書き方です。トレーシングツールはソフトウェアの動作を記録し、TRACEはモデルに説明を書かせます。' },
+            { q: 'TRACEの回答の質を高めるには？', a: '必要なデータを渡し、前提を挙げさせ、主要な主張ごとに根拠を求め、段階ごとに長さを制限します。重要な数値はご自身で確認してください。長い回答ほど良いとは限りません。' },
             { q: 'すべての質問にTRACEを使うべき？', a: 'いいえ。推論と正当化が重要な複雑な判断に向いています。単純な質問や短い回答が必要な場合、TRACEはオーバーヘッドになります。' },
             { q: 'TRACEはモデル間で推論品質の差を見つけるのに役立つ？', a: 'はい。GPT-5.6、Claude、Geminiなど同じTRACEプロンプトを複数モデルに送れば、推論スタイルと精度の違いが明確に見えます。' },
-            { q: 'TRACEはエラーを検出するのに本当に効果的？', a: 'はい。思考プロセスが見える化されるため、誤った前提や論理的な飛躍を早期に発見できます。最終答だけでは気づかない誤りが露呈します。' },
-            { q: '日本の企業で財務判断やコンプライアンス判定にTRACEを使う際の注意点は？', a: 'クラウドAPIで機密データを扱う場合は、データ保護方針を確認してください。機密情報はOllama・LM Studioなど自社環境のモデルを使用し、PromptQuorum経由で実行することをお勧めします。' },
+            { q: '日本の企業で財務判断やコンプライアンス判定にTRACEを使う際の注意点は？', a: 'クラウドAPIで機密データを扱う場合は、事前に提供元のデータ取り扱い条件を確認してください。Ollama・LM Studioなどのローカルモデルなら、プロンプトは自社の端末で処理されます。TRACEの回答だけで法令や監査の要件を満たすことにはなりません。' },
+            { q: 'TRACEを業務やチームで再利用するには？', a: '5段階をテキストのテンプレートかカスタムフレームワークとして保存し、役割とデータだけを差し替えます。チームでは段階ごとに別の人が確認できます。' },
+            { q: 'TRACEは他のフレームワークと組み合わせられますか？', a: 'はい。CO-STARやCRAFTで下書きし、TRACEで選択肢を検証し、必要に応じてSPECSで出力形式を固定します。' },
           ],
         },
 
         sources: {
           title: '参考資料',
           content: [
-            'この記事はプロンプト・エンジニアリングとAI推論における現在のベストプラクティスをまとめています。TRACEフレームワークパターンは、言語モデルの推論を透明にするための学術研究と業界実践で使用されています。',
+            'TRACEは実務で使われるプロンプトパターンであり、正式な標準ではありません。以下は土台となる段階的推論の技法、その限界、「trace」のもう一つの意味に関する資料です。',
           ],
           items: [
             'Wei, J., et al. (2022). 「Chain-of-Thought Prompting Elicits Reasoning in Large Language Models」 *arXiv:2201.11903*. [arXivで読む](https://arxiv.org/abs/2201.11903)',
-            'OpenAI. (2024). 「How to use the OpenAI API」 [OpenAI APIドキュメント](https://platform.openai.com/docs/guides/prompt-engineering)',
-            'Anthropic. (2024). 「Prompt Engineering Techniques」 [Anthropic Docs](https://docs.anthropic.com/en/docs/build-a-chatbot)',
-            'LM Studio & Ollama. オープンソースLLMデプロイメント・推論ツール。',
+            'Turpin, M., et al. (2023). [Language Models Don\'t Always Say What They Think](https://arxiv.org/abs/2305.04388). arXiv:2305.04388',
+            'Chen, Y., et al. (2025). [Reasoning Models Don\'t Always Say What They Think](https://arxiv.org/abs/2505.05410). arXiv:2505.05410',
+            'OpenAI. [Reasoning best practices](https://developers.openai.com/api/docs/guides/reasoning-best-practices)',
+            'Anthropic. [Claude prompting best practices](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices)',
+            'OpenTelemetry. [Traces](https://opentelemetry.io/docs/concepts/signals/traces/)',
+            '[Ollama](https://ollama.com) / [LM Studio](https://lmstudio.ai)',
           ],
         },
-      },
-      faqSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'FAQPage',
-        'mainEntity': [
-          {
-            '@type': 'Question',
-            'name': 'プロンプト・エンジニアリングでTRACEは何を意味しますか？',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'TRACEはThink（考える）、Reason（推論する）、Analyze（分析する）、Conclude（結論を出す）、Explain（説明する）を意味します。AIモデルに最終答だけでなく、推論の各段階を示させるような構造化されたプロンプトパターンです。',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': 'TRACEフレームワークをいつ使うべきですか？',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': '推論の品質と正当化が速度より重要な場合にTRACEを使用してください：戦略的判断、技術的レビュー、複雑なデバッグ、および関係者にどのように結論に到達したかを示す必要があるような状況。',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': 'TRACEはChain-of-Thoughtプロンプティングとどう違いますか？',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'Chain-of-Thoughtはモデルにステップバイステップで考えさせる一般的な技術です。TRACEは特定の5段階構造（Think、Reason、Analyze、Conclude、Explain）であり、タスクとモデルを超えて一貫した再現可能な推論トレースを生成します。',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': 'TRACEはRISENフレームワークとどう違いますか？',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'TRACEは推論プロセスを明示的にして、監査可能にします。RISENは既存のドラフトを段階的に改善します。論理を理解したい→TRACE、出力品質を高めたい→RISEN。',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': '1つのプロンプトでTRACEを使うか、複数ターンで使うか？',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': '両方が機能します。5つのステップをすべてリストする単一のプロンプトが速く、複数ターンでは各ステップで一時停止して方向を変更することができます。最大の制御のため、多くのユーザーは各TRACEステップを別々に送信します。',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': 'TRACEが長すぎる回答を生成するのを防ぐにはどうすればよいですか？',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': '段階ごとに長さ制限を追加してください。例えば：「各段階を最大2文で」このようにするとモデルに簡潔性を強制し、同時に仕事を見せさせることができます。',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': 'TRACEはモデルエラーを検出するのに役立ちますか？',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'はい。推論を見える化することで、TRACEは最終答だけでは見えない誤った仮定、論理的ギャップ、計算エラーを検出できます。',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': 'PromptQuorumはTRACEプロンプトをどのようにサポートしていますか？',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'PromptQuorumはTRACEを組み込みプロンプト構造として含んでいます。5つのステップに合わせた構造化フィールドにタスク固有のコンテキストを入力します。PromptQuorumはその後、プロンプトを複数のモデルに並行して送信して、推論トレースを並べて比較できるようにします。',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': 'TRACEとRISENはどう違う？',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'TRACEは思考プロセスを見える化します。RISENは既存の出力を段階的に改善します。論理を理解したい → TRACE、品質を高めたい → RISEN。',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': 'TRACEで回答が長くなりすぎないようにするには？',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': '各段階を1～2文に制限してください。例：「各ステップを最大2文で答えてください」と指示することで、簡潔さと透明性のバランスが取れます。',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': 'すべての質問にTRACEを使うべき？',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'いいえ。推論と正当化が重要な複雑な判断に向いています。単純な質問や短い回答が必要な場合、TRACEはオーバーヘッドになります。',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': 'TRACEはモデル間で推論品質の差を見つけるのに役立つ？',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'はい。GPT-5.6、Claude、Geminiなど同じTRACEプロンプトを複数モデルに送れば、推論スタイルと精度の違いが明確に見えます。',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': 'TRACEはエラーを検出するのに本当に効果的？',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'はい。思考プロセスが見える化されるため、誤った前提や論理的な飛躍を早期に発見できます。最終答だけでは気づかない誤りが露呈します。',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': '日本の企業で財務判断やコンプライアンス判定にTRACEを使う際の注意点は？',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'クラウドAPIで機密データを扱う場合は、データ保護方針を確認してください。機密情報はOllama・LM Studioなど自社環境のモデルを使用し、PromptQuorum経由で実行することをお勧めします。',
-            },
-          },
-        ],
-      },
-      howToSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'HowTo',
-        'name': 'TRACEプロンプトの書き方',
-        'description': 'TRACEフレームワーク（考える・推論する・分析する・結論を出す・説明する）を使ってプロンプトを構造化するためのステップバイステップガイド。',
-        'step': [
-          { '@type': 'HowToStep', 'name': 'Think（考える）', 'text': 'モデルに問題を自分の言葉で言い換えさせ、回答を試みる前に主要な変数と前提を列挙させます。' },
-          { '@type': 'HowToStep', 'name': 'Reason（推論する）', 'text': 'モデルに、1つのアプローチに決める前に、2～3の可能なアプローチまたは仮説とそれらのトレードオフをスケッチさせます。' },
-          { '@type': 'HowToStep', 'name': 'Analyze（分析する）', 'text': 'モデルに、提供された実データに対して選んだアプローチを段階的に適用させます。数値や具体的な例を示させます。' },
-          { '@type': 'HowToStep', 'name': 'Conclude（結論を出す）', 'text': 'モデルに最終的な答えまたは推奨事項を1文で直接かつ明確に述べさせます。' },
-          { '@type': 'HowToStep', 'name': 'Explain（説明する）', 'text': 'モデルに結論を、非技術的な関係者が理解できるような平易な言葉で正当化させます。' },
-        ],
       },
       gammaEmbedUrl: '/presentations/trace-framework-static.html',
       gammaDescription: '以下のスライドでは、TRACEフレームワーク（Think→Reason→Analyze→Conclude→Explain）がAIの推論を可視化する仕組み、5段階メソッドと悪い・良いプロンプトの比較例、CO-STAR・CRAFT・RISEN・SPECSとの組み合わせ方法、よくある5つのミスを解説します。PDFとしてTRACEフレームワーク参照カードをダウンロードできます。',
@@ -2374,14 +1849,14 @@ export const article: Partial<Record<Language, PEArticle>> = {
       theme: 'Frameworks',
       designSkin: 'hub',
       title: 'TRACE框架',
-      seoTitle: 'TRACE框架完整指南：用5步让AI推理过程全程透明（2026年实战版）',
-      intro: '**TRACE框架将AI模型的推理过程从"黑盒"变成可见的逐步思考。** 通过思考（Think）→推理（Reason）→分析（Analyze）→结论（Conclude）→解释（Explain）5个步骤，你可以在错误影响决策之前发现模型的逻辑漏洞和错误假设。PromptQuorum原生集成了TRACE框架，所有用户都可以直接使用。',
+      seoTitle: 'TRACE框架完整指南：用5步让AI的推理步骤清晰可见（2026年实战版）',
+      intro: '**TRACE框架让AI模型把推理过程按步骤写出来，而不只是给出答案。** 通过思考（Think）→推理（Reason）→分析（Analyze）→结论（Conclude）→解释（Explain）5个步骤，你可以在错误影响决策之前发现模型的逻辑漏洞和错误假设。在PromptQuorum中，可以把这套五步模式作为自定义框架或单条提示词运行；应用内置的TRACE是另一种五字段格式。',
       publishDate: '2026-03-24',
-      dateModified: '2026-09-01',
+      dateModified: '2026-12-13',
       readTime: '8分钟阅读',
       educationalLevel: 'Intermediate',
       primaryTerm: 'TRACE框架',
-      metaDescription: 'TRACE框架（思考→推理→分析→结论→解释）让AI推理全程透明化。复杂决策、战略分析、技术审查的实战方法与对比示例，提升可信度和可解释性。',
+      metaDescription: 'TRACE框架（思考→推理→分析→结论→解释）让AI写出推理步骤。复杂决策、战略分析、技术审查的实战方法与对比示例，提升可信度和可解释性。',
       toc: [
         { anchor: 'key-takeaways', label: '核心要点' },
         { anchor: 'what-is-trace', label: 'TRACE框架是什么' },
@@ -2390,36 +1865,13 @@ export const article: Partial<Record<Language, PEArticle>> = {
         { anchor: 'bad-vs-good-example', label: '示例：差的与好的TRACE提示词' },
         { anchor: 'when-to-use', label: '何时使用TRACE框架' },
         { anchor: 'how-to-write', label: '如何编写TRACE提示词' },
-        { anchor: 'how-promptquorum-implements', label: 'PromptQuorum如何实现TRACE框架' },
+        { anchor: 'how-promptquorum-implements', label: '如何在PromptQuorum中使用这套TRACE模式？' },
         { anchor: 'combining-trace', label: '如何将TRACE与其他框架结合使用？' },
         { anchor: 'how-to-start', label: '如何使用TRACE框架' },
         { anchor: 'common-mistakes', label: 'TRACE的常见错误' },
         { anchor: 'related-reading', label: '延伸阅读' },
         { anchor: 'faq', label: '常见问题' },
       ],
-      schema: {
-        '@context': 'https://schema.org',
-        '@type': 'TechArticle',
-        'url': 'https://www.promptquorum.com/zh/prompt-engineering/trace-framework',
-        headline: 'TRACE框架',
-        description: 'TRACE框架（思考、推理、分析、结论、解释）的工作原理、适用场景、以及PromptQuorum中的实现方式。',
-        datePublished: '2026-03-24',
-        dateModified: '2026-09-01',
-        keywords: ['TRACE框架', '提示词框架', '提示词工程', '推理', 'PromptQuorum', '大语言模型'],
-        author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
-        publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
-        'proficiencyLevel': 'Intermediate',
-        about: [
-          { '@type': 'Thing', name: '提示词工程' },
-          { '@type': 'Thing', name: '提示词框架' },
-          { '@type': 'Thing', name: '大语言模型' },
-        ],
-        mentions: [
-          { '@type': 'SoftwareApplication', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
-        ],
-        teaches: '如何使用TRACE框架的5个步骤（思考→推理→分析→结论→解释）让AI模型的推理过程完全透明',
-        assesses: '能否评估AI推理的质量、识别逻辑漏洞、基于可解释的推理做出关键决策的能力',
-      },
       sections: {
         keyTakeaways: {
           title: '核心要点',
@@ -2429,10 +1881,11 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '当推理质量比速度更重要时使用TRACE：战略决策、技术架构权衡、复杂调试，以及需要向利益相关者展示决策过程的场景。',
             'TRACE通过让假设错误和逻辑漏洞变得可见，减少对AI输出的盲目信任。',
             'TRACE提示词可以是一条包含全部5步的完整消息，也可以逐步发送——根据所需控制精度选择。',
-            'PromptQuorum原生集成TRACE：填入任务背景，并行发送给多个模型，对比推理轨迹。',
+            '在PromptQuorum中，用单条提示词或自定义框架运行本模式；内置的TRACE框架使用Task、Request、Action、Context、Example。',
           ],
         },
         whatIsTRACE: {
+          id: 'what-is-trace',
           title: 'TRACE框架是什么',
           snippets: [
             { type: 'in-one-sentence', text: 'TRACE 是一种以推理为先的提示词模式，要求模型展示推导过程而不只是结论，适用于「怎么得出的」与「答案是什么」同等重要的任务。' },
@@ -2440,6 +1893,8 @@ export const article: Partial<Record<Language, PEArticle>> = {
           ],
           content: [
             '**TRACE框架强制AI模型展示它的思考过程，而不是只给出最终答案。** 这在你需要理解模型是如何得出结论的场景中特别有用。',
+            'TRACE可用于GPT-6.3 Astra（OpenAI）、Claude Opus 5.5（Anthropic）、Gemini 4（Google DeepMind）等主流模型，以及通过Ollama或LM Studio运行的本地模型，但各模型遵循五个步骤的严格程度不同。用同一提示词测试多个模型，可以看出哪一个的解释最适合你的任务。',
+            '**TRACE不止一种展开方式。** 本指南采用Think、Reason、Analyze、Conclude、Explain。同一缩写也表示Task、Request、Action、Context、Example，这是一种靠示例引导的格式，PromptQuorum内置的TRACE即为此版本，见[包含五个输入字段的TRACE](/zh/frameworks/trace)。套用模板前请先确认来源指的是哪一种。',
             'TRACE的5个步骤是：',
           ],
           items: [
@@ -2451,6 +1906,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           ],
         },
         whyTRACEMatters: {
+          id: 'why-trace-matters',
           title: '为什么TRACE很重要',
           content: [
             '**TRACE通过让推理过程透明，减少对AI输出的盲目信任。** 看得到每一步，你就能发现假设有误、逻辑跳跃或隐藏的错误。',
@@ -2462,9 +1918,10 @@ export const article: Partial<Record<Language, PEArticle>> = {
           ],
         },
         fiveStages: {
+          id: 'five-stages',
           title: 'TRACE的五个阶段是什么？',
           content: [
-            '**好的TRACE提示词会明确定义每个步骤，确保模型的推理过程一致且可复现。** 你可以在一个长提示词中包含所有步骤，也可以分步发送。',
+            '**好的TRACE提示词会明确定义每个步骤，让模型的回答结构保持一致。** 你可以在一个长提示词中包含所有步骤，也可以分步发送。',
           ],
           items: [
             '思考：明确任务、列出关键变量、指出有歧义的地方',
@@ -2475,6 +1932,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           ],
         },
         badVsGoodExample: {
+          id: 'bad-vs-good-example',
           title: '对比：普通提示词 vs TRACE提示词',
           content: [
             '**把通用提示词和TRACE结构提示词应用在同一任务上，差别一目了然。**',
@@ -2486,9 +1944,11 @@ export const article: Partial<Record<Language, PEArticle>> = {
           ],
         },
         whenToUse: {
+          id: 'when-to-use',
           title: '何时使用TRACE框架',
           content: [
-            '**当推理质量比速度更重要时，就该用TRACE。** 特别是在商业判断、技术决策、风险评估等误差代价高的场景，TRACE是必备工具。',
+            '**当推理质量比速度更重要时，就该用TRACE。** 特别是在商业判断、技术决策、风险评估等误差代价高的场景，TRACE能帮助你检查理由，但结论仍需人工核实。',
+            '**请把五个步骤当作模型给出的解释，而不是经过验证的计算记录。** 研究发现，写出来的思维链解释可能遗漏真正影响结果的因素（[Turpin等，2023](https://arxiv.org/abs/2305.04388)；[Chen等，2025](https://arxiv.org/abs/2505.05410)）。推理模型本身已在内部推理，[OpenAI建议不要对其使用思维链提示词](https://developers.openai.com/api/docs/guides/reasoning-best-practices)。面对这类模型，应索取假设、依据和结论，而不是每一步想法，重要事实请自行核实。',
           ],
           items: [
             '评估战略选项、技术架构、权衡取舍',
@@ -2504,25 +1964,38 @@ export const article: Partial<Record<Language, PEArticle>> = {
           ],
           items: [
             '限制每个步骤为1～2句话：防止模型输出变得冗长，同时保持推理的透明度',
-            '分阶段由不同的人审查：思考阶段由初级分析师，推理阶段由资深顾问，结论由决策者确认，能大幅提升客观性',
+            '分阶段由不同的人审查：思考阶段由初级分析师，推理阶段由资深顾问，结论由决策者确认，便于从不同角度复核',
             '提前定义「好答案」的标准：精确性8/10、逻辑严密无矛盾、行动可执行等，避免主观评判',
             '记录TRACE输出历史：积累不同问题的推理模式，找出改进方向，建立内部知识库',
             '和其他框架组合：先用CO-STAR初稿，再用TRACE验证逻辑，最后用SPECS定型格式',
             '多模型对比：同一个TRACE任务发送给通义千问、文心一言、混元，看谁推理最严密、最可靠',
           ],
         },
-        howPQImplements: {
-          title: 'PromptQuorum中的TRACE实现',
+        howToWrite: {
+          id: 'how-to-write',
+          title: '如何编写TRACE提示词',
           content: [
-            '**PromptQuorum是一个多模型分发平台，原生集成了TRACE框架。** 你可以结构化地输入TRACE的5个步骤，然后并行发送给多个模型，对比它们的推理方式和结论质量。',
-          ],
-          items: [
-            '用结构化字段输入TRACE的每个步骤，确保一致性',
-            '同时发送给GPT-5.6、Claude、Gemini等模型，看谁推理最可靠',
-            '保存TRACE模板，对同类问题快速复用',
+            '**编写TRACE提示词时，要明确写出五个步骤，并说明每一步的期望。** 可以从简单模板开始，再按所在领域调整。',
+            '通用格式如下：',
+            '"你是[角色]。使用TRACE流程。思考：[如何重述问题]。推理：[如何探索方案]。分析：[如何应用到数据]。结论：[如何给出答案]。解释：[如何向读者说明理由]。背景/数据：[在此插入]。"',
+            '保存为模板后，每次只需更换角色和背景。用于实际工作前，请先在[Anthropic的Console](https://platform.claude.com/)或[OpenAI的Playground](https://platform.openai.com/playground)中检查输出。',
           ],
         },
-        combineTRACEWithOthers: {
+        howPQImplements: {
+          id: 'how-promptquorum-implements',
+          title: '如何在PromptQuorum中使用这套TRACE模式？',
+          content: [
+            '**PromptQuorum是一个多模型AI分发工具，其内置TRACE是Task、Request、Action、Context、Example版本，因此Think、Reason、Analyze、Conclude、Explain需要作为自己的提示词来运行。** 你可以将它作为单条提示词粘贴，或用这五个步骤作为字段建立自定义框架（最多两个）。',
+            '在PromptQuorum中你可以：',
+          ],
+          items: [
+            '建立一个以Think、Reason、Analyze、Conclude、Explain为字段的自定义框架',
+            '把同一提示词并行发送给多个模型，并排对比它们写出的推理',
+            '在功能取舍评审、事故复盘等重复性分析中复用该框架',
+          ],
+        },
+        combiningTRACE: {
+          id: 'combining-trace',
           title: '如何将TRACE与其他框架结合使用？',
           content: [
             '**TRACE最好和其他框架组合，形成「生成→验证→定型」的完整工作流。**',
@@ -2542,6 +2015,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           ],
         },
         howToStart: {
+          id: 'how-to-start',
           title: '如何开始使用TRACE框架',
           numberedItems: [
             '**Think（思考）：** 让模型用自己的语言重述问题，并在尝试回答前指出任何歧义。例：「在回答前，请重述我在问什么。列出关键变量和你正在做的任何假设。」',
@@ -2553,6 +2027,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         },
 
         commonMistakes: {
+          id: 'common-mistakes',
           title: 'TRACE的常见错误',
           mistakes: [
             {
@@ -2584,16 +2059,17 @@ export const article: Partial<Record<Language, PEArticle>> = {
         },
 
         relatedReading: {
+          id: 'related-reading',
           title: '延伸阅读',
           content: [
             'TRACE框架建立在更广泛的推理技术之上。这里有相关指南帮助你加深理解：',
           ],
           items: [
-            '[Chain-of-Thought提示](/prompt-engineering/chain-of-thought-prompting) — 让模型逐步推理的基础技术。',
-            '[RISEN框架](/prompt-engineering/risen-framework) — 当你需要和推理一起迭代改进时使用。',
-            '[CO-STAR框架](/prompt-engineering/co-star-framework) — 用于起草和生成任务的辅助框架。',
-            '[零样本 vs 少样本提示](/prompt-engineering/zero-shot-vs-few-shot) — 了解什么时候TRACE太重了，更简单的技术就够用。',
-            '[提示工程基础](/prompt-engineering/what-is-prompt-engineering) — 有效结构化提示的基础指南。',
+            '[Chain-of-Thought提示](/zh/prompt-engineering/chain-of-thought-prompting) — 让模型逐步推理的基础技术。',
+            '[RISEN框架](/zh/prompt-engineering/risen-framework) — 当你需要和推理一起迭代改进时使用。',
+            '[CO-STAR框架](/zh/prompt-engineering/co-star-framework) — 用于起草和生成任务的辅助框架。',
+            '[零样本 vs 少样本提示](/zh/prompt-engineering/zero-shot-vs-few-shot) — 了解什么时候TRACE太重了，更简单的技术就够用。',
+            '[提示工程基础](/zh/prompt-engineering/what-is-prompt-engineering) — 有效结构化提示的基础指南。',
           ],
         },
 
@@ -2603,164 +2079,38 @@ export const article: Partial<Record<Language, PEArticle>> = {
           faqs: [
             { q: '提示工程中TRACE代表什么？', a: 'TRACE是Think（思考）、Reason（推理）、Analyze（分析）、Conclude（结论）、Explain（解释）的首字母。是一个结构化的提示模式，让AI模型展示推理的每一步，而不仅仅是最终答案。' },
             { q: '什么时候应该使用TRACE框架？', a: '当推理质量和论证比速度更重要时使用TRACE：战略决策、技术评审、复杂调试，以及需要向利益相关者展示如何得出结论的情况。' },
-            { q: 'TRACE与Chain-of-Thought提示有什么不同？', a: 'Chain-of-Thought是笼统的「逐步展示推理」技术。TRACE是具体的5步结构，能在任务和模型间产生一致、可重复的推理迹象。' },
+            { q: 'TRACE与Chain-of-Thought提示有什么不同？', a: 'Chain-of-Thought是让模型逐步推理的通用技术。TRACE是一种具体的五步结构（思考、推理、分析、结论、解释），不同任务和模型的回答都按同样的小标题组织，便于比较。' },
             { q: 'TRACE与RISEN框架有什么不同？', a: 'TRACE侧重让推理过程明确可审计。RISEN侧重逐步改进现有草稿。要理解模型思考→TRACE，要提高质量→RISEN。' },
             { q: '能在一个提示词中用TRACE，还是需要多轮提示？', a: '都可以。单个提示词列出全5步更快；多轮可让你在各步停下来调整。要最大化控制，很多用户分步发送各TRACE步骤。' },
             { q: '怎样防止TRACE生成太长的答案？', a: '为各步设置长度限制。比如：「每步最多2句话」强制模型简洁，同时保持推理透明度。' },
             { q: 'TRACE能帮助找到模型错误吗？', a: '能。通过可见化推理过程，TRACE让你发现错误假设、逻辑跳跃、计算错误——这些在只看最终答案时看不见。' },
-            { q: 'PromptQuorum怎样支持TRACE提示？', a: 'PromptQuorum把TRACE作为内置提示结构。你在对齐5步的结构化字段中填入任务上下文。PromptQuorum随后把提示并行发给多个模型，让你并排对比推理迹象。' },
-            { q: '如何防止TRACE让答案变得太长？', a: '每个步骤限制在1～2句话。例如加上「每步最多2句话」的指示，能在保留推理透明度的同时保持简洁。' },
-            { q: '能用TRACE来检测AI的错误吗？', a: '能，而且非常有效。看到思考过程后，你能发现错误的前提、逻辑跳跃或计算错误——这些在只看最终答案时是看不到的。' },
+            { q: 'PromptQuorum怎样支持TRACE提示？', a: 'PromptQuorum内置的TRACE框架使用Task、Request、Action、Context、Example。要运行Think、Reason、Analyze、Conclude、Explain模式，请将其作为单条提示词粘贴，或用这些字段建立自定义框架，再并行发送给多个模型。' },
+            { q: '这和Task、Request、Action、Context、Example的TRACE是一回事吗？', a: '不是。两者都用TRACE这几个字母。本指南讲的是Think、Reason、Analyze、Conclude、Explain，用于组织推理过程。Task、Request、Action、Context、Example用于组织请求，并依靠一个期望输出的示例。' },
+            { q: 'TRACE框架和提示词追踪（prompt tracing）是一回事吗？', a: '不是。在LLM工具中，trace指[请求在应用中经过各步骤的记录](https://opentelemetry.io/docs/concepts/signals/traces/)。TRACE框架是一种写提示词的方法。追踪工具记录软件做了什么，TRACE则让模型写出解释。' },
+            { q: '怎样提高TRACE回答的质量？', a: '提供必要的数据，要求模型列出假设，对关键结论索要依据，并限制每步长度。重要数字请自行核对。步骤写得更长并不等于更好。' },
             { q: 'TRACE适合所有类型的问题吗？', a: '不是。TRACE适合推理和论证很重要的复杂问题：决策、分析、战略。简单问题用TRACE会增加不必要的开销。' },
-            { q: '在国内用TRACE框架评估金融或风险决策有什么注意事项？', a: '如果涉及敏感的财务或客户数据，避免用云API（OpenAI、Google等会在境外处理数据）。改用本地模型（Ollama、LM Studio）或符合《数据安全法》的国内方案。' },
             { q: 'TRACE能帮助比较不同AI模型吗？', a: '能。同一个TRACE任务发给通义千问、文心一言、混元，能清楚看到它们推理风格的差异、严密程度、可靠性的区别。' },
+            { q: '在国内用TRACE框架评估金融或风险决策有什么注意事项？', a: '涉及敏感的财务或客户数据时，请先确认模型在哪里运行、服务商的数据条款如何规定，以及《数据安全法》等规定是否适用。本地模型（Ollama、LM Studio）可让提示词留在自己的设备上。TRACE回答本身并不能满足任何合规要求。' },
             { q: '企业多人协作时，TRACE怎样分工最有效？', a: '思考阶段→初级分析师，推理阶段→资深专家，分析→技术人员，结论→决策者。分工不但提高效率，还能从多角度增进洞察。' },
+            { q: 'TRACE可以和其他框架组合吗？', a: '可以。先用CO-STAR或CRAFT起草，再用TRACE检验各选项，需要时用SPECS固定输出格式。' },
           ],
         },
 
         sources: {
           title: '参考来源',
           content: [
-            '本文总结了提示工程和AI推理的最新最佳实践。TRACE框架模式已在学术研究和业界实践中用于使语言模型推理透明化。',
+            'TRACE是实践中流传的提示词模式，并非正式标准。以下资料介绍其依托的逐步推理技术、局限性，以及“trace”的另一种含义。',
           ],
           items: [
             'Wei, J., et al. (2022). "Chain-of-Thought Prompting Elicits Reasoning in Large Language Models." *arXiv:2201.11903*. [在arXiv上阅读](https://arxiv.org/abs/2201.11903)',
-            'OpenAI. (2024). "How to use the OpenAI API." [OpenAI API文档](https://platform.openai.com/docs/guides/prompt-engineering)',
-            'Anthropic. (2024). "Prompt Engineering Techniques." [Anthropic文档](https://docs.anthropic.com/en/docs/build-a-chatbot)',
-            'LM Studio & Ollama. 开源LLM部署与推理工具。',
+            'Turpin, M., et al. (2023). [Language Models Don\'t Always Say What They Think](https://arxiv.org/abs/2305.04388). arXiv:2305.04388',
+            'Chen, Y., et al. (2025). [Reasoning Models Don\'t Always Say What They Think](https://arxiv.org/abs/2505.05410). arXiv:2505.05410',
+            'OpenAI. [Reasoning best practices](https://developers.openai.com/api/docs/guides/reasoning-best-practices)',
+            'Anthropic. [Claude prompting best practices](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices)',
+            'OpenTelemetry. [Traces](https://opentelemetry.io/docs/concepts/signals/traces/)',
+            '[Ollama](https://ollama.com) / [LM Studio](https://lmstudio.ai)',
           ],
         },
-      },
-      faqSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'FAQPage',
-        'mainEntity': [
-          {
-            '@type': 'Question',
-            'name': '提示工程中TRACE代表什么？',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'TRACE是Think（思考）、Reason（推理）、Analyze（分析）、Conclude（结论）、Explain（解释）的首字母。是一个结构化的提示模式，让AI模型展示推理的每一步，而不仅仅是最终答案。',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': '什么时候应该使用TRACE框架？',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': '当推理质量和论证比速度更重要时使用TRACE：战略决策、技术评审、复杂调试，以及需要向利益相关者展示如何得出结论的情况。',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': 'TRACE与Chain-of-Thought提示有什么不同？',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'Chain-of-Thought是笼统的「逐步展示推理」技术。TRACE是具体的5步结构，能在任务和模型间产生一致、可重复的推理迹象。',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': 'TRACE与RISEN框架有什么不同？',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'TRACE侧重让推理过程明确可审计。RISEN侧重逐步改进现有草稿。要理解模型思考→TRACE，要提高质量→RISEN。',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': '能在一个提示词中用TRACE，还是需要多轮提示？',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': '都可以。单个提示词列出全5步更快；多轮可让你在各步停下来调整。要最大化控制，很多用户分步发送各TRACE步骤。',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': '怎样防止TRACE生成太长的答案？',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': '为各步设置长度限制。比如：「每步最多2句话」强制模型简洁，同时保持推理透明度。',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': 'TRACE能帮助找到模型错误吗？',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': '能。通过可见化推理过程，TRACE让你发现错误假设、逻辑跳跃、计算错误——这些在只看最终答案时看不见。',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': 'PromptQuorum怎样支持TRACE提示？',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'PromptQuorum把TRACE作为内置提示结构。你在对齐5步的结构化字段中填入任务上下文。PromptQuorum随后把提示并行发给多个模型，让你并排对比推理迹象。',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': '如何防止TRACE让答案变得太长？',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': '每个步骤限制在1～2句话。例如加上「每步最多2句话」的指示，能在保留推理透明度的同时保持简洁。',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': '能用TRACE来检测AI的错误吗？',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': '能，而且非常有效。看到思考过程后，你能发现错误的前提、逻辑跳跃或计算错误——这些在只看最终答案时是看不到的。',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': 'TRACE适合所有类型的问题吗？',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': '不是。TRACE适合推理和论证很重要的复杂问题：决策、分析、战略。简单问题用TRACE会增加不必要的开销。',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': '在国内用TRACE框架评估金融或风险决策有什么注意事项？',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': '如果涉及敏感的财务或客户数据，避免用云API（OpenAI、Google等会在境外处理数据）。改用本地模型（Ollama、LM Studio）或符合《数据安全法》的国内方案。',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': 'TRACE能帮助比较不同AI模型吗？',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': '能。同一个TRACE任务发给通义千问、文心一言、混元，能清楚看到它们推理风格的差异、严密程度、可靠性的区别。',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': '企业多人协作时，TRACE怎样分工最有效？',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': '思考阶段→初级分析师，推理阶段→资深专家，分析→技术人员，结论→决策者。分工不但提高效率，还能从多角度增进洞察。',
-            },
-          },
-        ],
-      },
-      howToSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'HowTo',
-        'name': '如何编写TRACE提示词',
-        'description': '使用TRACE框架（思考、推理、分析、结论、解释）构建提示词的逐步指南，让AI推理过程透明可审计。',
-        'step': [
-          { '@type': 'HowToStep', 'name': 'Think（思考）', 'text': '让模型用自己的语言重述问题，并在尝试回答前列出关键变量和假设。' },
-          { '@type': 'HowToStep', 'name': 'Reason（推理）', 'text': '让模型在确定方法前列出2～3个可能的方法或假设及其权衡。' },
-          { '@type': 'HowToStep', 'name': 'Analyze（分析）', 'text': '让模型将选定的方法逐步应用到你提供的实际数据或背景中，展示数字或具体例子。' },
-          { '@type': 'HowToStep', 'name': 'Conclude（结论）', 'text': '让模型用一句话直接明确地陈述最终答案或建议。' },
-          { '@type': 'HowToStep', 'name': 'Explain（解释）', 'text': '让模型用非技术受众能理解的平易近人语言为结论正当化。' },
-        ],
       },
       gammaEmbedUrl: '/presentations/trace-framework-static.html',
       gammaDescription: '以下幻灯片涵盖：TRACE框架（Think→Reason→Analyze→Conclude→Explain）如何让AI展示推理过程、5阶段方法与好坏提示词对比示例、何时与CO-STAR、CRAFT、RISEN和SPECS组合使用，以及5个常见错误。下载PDF作为TRACE框架参考卡。',
@@ -2771,9 +2121,9 @@ export const article: Partial<Record<Language, PEArticle>> = {
       designSkin: 'hub',
       title: 'TRACE 프레임워크',
       seoTitle: 'TRACE 프레임워크: AI 추론을 가시화하는 프롬프트 2026',
-      intro: '**TRACE 프레임워크는 AI의 추론 과정을 블랙박스에서 단계별로 가시화된 프로세스로 전환합니다.** 모델에게 Think(생각), Reason(추론), Analyze(분석), Conclude(결론), Explain(설명)을 수행하도록 요청함으로써, 논리가 성립되는 지점과 무너지는 지점을 직접 확인할 수 있습니다. PromptQuorum은 TRACE 프레임워크를 기본 옵션으로 제공하며, 모든 사용자가 앱 내에서 직접 선택하여 활용할 수 있습니다.',
+      intro: '**TRACE 프레임워크는 AI 모델이 추론 과정을 단계별로 글로 쓰도록 요청하는 방법입니다.** 모델에게 Think(생각), Reason(추론), Analyze(분석), Conclude(결론), Explain(설명)을 수행하도록 요청함으로써, 논리가 성립되는 지점과 무너지는 지점을 직접 확인할 수 있습니다. PromptQuorum에서는 이 5단계 패턴을 커스텀 프레임워크나 단일 프롬프트로 실행할 수 있습니다. 앱에 내장된 TRACE는 이와 다른 5개 필드 형식입니다.',
       publishDate: '2026-03-24',
-      dateModified: '2026-09-01',
+      dateModified: '2026-12-13',
       readTime: '8분 읽기',
       educationalLevel: 'Intermediate',
       primaryTerm: 'TRACE Framework',
@@ -2786,61 +2136,13 @@ export const article: Partial<Record<Language, PEArticle>> = {
         { anchor: 'bad-vs-good-example', label: '예시: 나쁜 TRACE 프롬프트 vs 좋은 TRACE 프롬프트' },
         { anchor: 'when-to-use', label: 'TRACE 프레임워크를 사용해야 할 때' },
         { anchor: 'how-to-write', label: 'TRACE 프롬프트 작성 방법' },
-        { anchor: 'how-promptquorum-implements', label: 'PromptQuorum의 TRACE 프레임워크 구현 방식' },
+        { anchor: 'how-promptquorum-implements', label: 'PromptQuorum에서 이 TRACE 패턴을 사용하는 방법은?' },
         { anchor: 'combining-trace', label: 'TRACE를 다른 프레임워크와 결합하는 방법' },
         { anchor: 'how-to-start', label: 'TRACE 프레임워크 사용 방법' },
         { anchor: 'common-mistakes', label: 'TRACE 사용 시 흔한 실수' },
         { anchor: 'related-reading', label: '관련 자료' },
         { anchor: 'faq', label: 'FAQ' },
       ],
-      schema: {
-        '@context': 'https://schema.org',
-        '@type': 'TechArticle',
-        'url': 'https://www.promptquorum.com/prompt-engineering/trace-framework',
-        headline: 'TRACE 프레임워크',
-        description: 'TRACE 프레임워크(Think, Reason, Analyze, Conclude, Explain)의 작동 원리, 사용 시점, 그리고 PromptQuorum이 TRACE를 기본 옵션으로 제공하는 방법.',
-        datePublished: '2026-03-24',
-        dateModified: '2026-09-01',
-        keywords: ['TRACE Framework', 'Think Reason Analyze Conclude Explain (사고-추론-분석-결론-설명)', 'prompt frameworks', 'prompt engineering', 'reasoning prompts', 'PromptQuorum'],
-        author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
-        publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
-        'proficiencyLevel': 'Intermediate',
-        about: [
-          { '@type': 'Thing', name: 'Prompt Engineering' },
-          { '@type': 'Thing', name: 'Prompt Frameworks' },
-          { '@type': 'Thing', name: 'Large Language Models' },
-        ],
-        mentions: [
-          { '@type': 'SoftwareApplication', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
-        ],
-      },
-      faqSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'FAQPage',
-        'mainEntity': [
-          { '@type': 'Question', 'name': '프롬프트 엔지니어링에서 TRACE는 무엇을 의미합니까?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'TRACE는 Think, Reason, Analyze, Conclude, Explain의 약자입니다. AI 모델이 최종 답변으로 바로 넘어가지 않고 추론의 각 단계를 보여주도록 지시하는 구조화된 프롬프트 패턴입니다.' } },
-          { '@type': 'Question', 'name': 'TRACE 프레임워크는 언제 사용해야 합니까?', 'acceptedAnswer': { '@type': 'Answer', 'text': '간결함보다 추론의 질과 근거가 더 중요한 경우에 TRACE를 사용하십시오. 전략적 의사결정, 기술 아키텍처 검토, 복잡한 디버깅, 그리고 이해관계자에게 결론에 이른 과정을 보여주어야 하는 상황이 이에 해당합니다.' } },
-          { '@type': 'Question', 'name': 'TRACE는 Chain-of-Thought 프롬프팅과 어떻게 다릅니까?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'Chain-of-Thought은 모델에게 단계적으로 추론하도록 요청하는 일반적인 기법입니다. TRACE는 작업과 모델 전반에 걸쳐 일관되고 재현 가능한 추론 흔적을 생성하는 특정 5단계 구조(Think, Reason, Analyze, Conclude, Explain)입니다.' } },
-          { '@type': 'Question', 'name': 'TRACE는 RISEN 프레임워크와 어떻게 다릅니까?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'TRACE는 감사할 수 있도록 추론 과정을 명시적으로 만드는 데 초점을 맞춥니다. RISEN은 기존 초안을 반복적으로 개선하는 데 초점을 맞춥니다. 모델의 사고 방식을 이해하려면 TRACE를, 결과물의 품질을 다듬으려면 RISEN을 사용하십시오.' } },
-          { '@type': 'Question', 'name': 'TRACE를 단일 프롬프트에서 사용할 수 있습니까, 아니면 여러 턴이 필요합니까?', 'acceptedAnswer': { '@type': 'Answer', 'text': '두 방법 모두 가능합니다. 다섯 단계를 모두 나열한 단일 프롬프트가 더 빠릅니다. 여러 턴은 각 단계에서 필요에 따라 일시 중지하고 방향을 재조정할 수 있습니다. 최대한의 제어를 원하는 많은 사용자들은 TRACE 단계를 별도로 전송합니다.' } },
-          { '@type': 'Question', 'name': 'TRACE가 과도하게 긴 응답을 생성하지 않도록 방지하는 방법은 무엇입니까?', 'acceptedAnswer': { '@type': 'Answer', 'text': '단계별 길이 제약을 추가하십시오. 예를 들어 "각 단계를 1~2문장으로 유지하십시오."라고 지시하면 모델이 추론 과정을 보여주면서도 간결하게 작성하도록 강제할 수 있습니다.' } },
-          { '@type': 'Question', 'name': 'TRACE는 모델 오류를 감지하는 데 도움이 됩니까?', 'acceptedAnswer': { '@type': 'Answer', 'text': '그렇습니다. 추론을 가시화함으로써 TRACE는 최종 답변만 제공하는 응답에서는 보이지 않을 잘못된 가정, 논리적 공백, 잘못된 계산을 발견할 수 있게 합니다.' } },
-          { '@type': 'Question', 'name': 'PromptQuorum은 TRACE 프롬프트를 어떻게 지원합니까?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'PromptQuorum은 TRACE를 기본 프롬프트 구조로 포함합니다. 다섯 단계에 맞춰 정렬된 구조화된 필드에 작업별 컨텍스트를 입력하면 됩니다. PromptQuorum은 구성된 프롬프트를 여러 모델에 병렬로 전송하여 추론 흔적을 나란히 비교할 수 있게 합니다.' } },
-        ],
-      },
-      howToSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'HowTo',
-        'name': 'TRACE 프롬프트 작성 방법',
-        'description': 'AI 추론을 투명하고 감사 가능하게 만들기 위해 TRACE 프레임워크(Think, Reason, Analyze, Conclude, Explain)를 사용하여 프롬프트를 구조화하는 단계별 가이드.',
-        'step': [
-          { '@type': 'HowToStep', 'name': 'Think', 'text': '모델에게 문제를 자신의 말로 재서술하고 답변을 시도하기 전에 핵심 변수와 가정을 나열하도록 요청하십시오.' },
-          { '@type': 'HowToStep', 'name': 'Reason', 'text': '모델에게 하나를 선택하기 전에 트레이드오프와 함께 가능한 2~3가지 접근법이나 가설을 제안하도록 요청하십시오.' },
-          { '@type': 'HowToStep', 'name': 'Analyze', 'text': '모델에게 제공한 실제 데이터나 컨텍스트에 선택한 접근법을 단계별로 적용하고, 숫자나 구체적인 예시를 보여주도록 요청하십시오.' },
-          { '@type': 'HowToStep', 'name': 'Conclude', 'text': '모델에게 최종 답변이나 권고사항을 한 문장으로 직접적이고 명확하게 서술하도록 요청하십시오.' },
-          { '@type': 'HowToStep', 'name': 'Explain', 'text': '모델에게 비기술적인 이해관계자가 이해할 수 있는 평이한 언어로 결론을 정당화하도록 요청하십시오.' },
-        ],
-      },
       gammaEmbedUrl: '/presentations/trace-framework-static.html',
       gammaDescription: '아래 슬라이드 덱은 다음 내용을 다룹니다: TRACE(Think, Reason, Analyze, Conclude, Explain)가 AI로 하여금 단계적으로 추론 과정을 보여주도록 강제하는 방법, 나쁜 프롬프트 vs 좋은 프롬프트 예시를 포함한 5단계 방법론, TRACE를 CO-STAR, CRAFT, RISEN, SPECS와 짝지어 사용하는 방법, 그리고 피해야 할 5가지 흔한 실수. TRACE 프레임워크 참고 카드로 PDF를 다운로드하십시오.',
       leadAnswerBlock: 'TRACE 프레임워크는 AI 모델이 최종 답변만 제시하는 대신 각 추론 단계를 보여주도록 강제하는 구조화된 프롬프트 패턴입니다. Think(생각), Reason(추론), Analyze(분석), Conclude(결론), Explain(설명)의 다섯 단계로 구성되며, 추론의 질과 감사 가능성이 간결함보다 중요한 복잡한 결정, 기술 분석, 또는 이해관계자에게 결론을 정당화해야 하는 상황에 가장 적합합니다.',
@@ -2853,10 +2155,11 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '간결함보다 추론의 질이 더 중요한 경우에 TRACE를 사용하십시오. 전략적 의사결정, 아키텍처 트레이드오프, 복잡한 디버깅, 또는 이해관계자에게 정당화해야 하는 모든 결과물이 이에 해당합니다.',
             'TRACE는 잘못된 가정과 논리적 공백을 의사결정에 영향을 미치기 전에 가시화함으로써 모델 결과물에 대한 맹목적인 신뢰를 줄입니다.',
             'TRACE 프롬프트는 다섯 단계가 모두 정의된 단일 메시지로 작성하거나, 더 많은 제어를 위해 턴별로 전송할 수 있습니다.',
-            'PromptQuorum은 TRACE를 기본 구조로 제공합니다. 컨텍스트를 입력하고, 여러 모델에 병렬로 전송하여 추론 흔적을 나란히 비교하십시오.',
+            'PromptQuorum에서는 이 패턴을 단일 프롬프트나 커스텀 프레임워크로 실행합니다. 내장된 TRACE 프레임워크는 Task, Request, Action, Context, Example을 사용합니다.',
           ],
         },
         whatIsTRACE: {
+          id: 'what-is-trace',
           title: 'TRACE 프레임워크란 무엇인가',
           snippets: [
             { type: 'in-one-sentence', text: 'TRACE는 추론을 우선하는 프롬프트 패턴으로, 모델이 결론만이 아니라 풀이 과정을 함께 제시하도록 요구합니다. 답에 이른 방식이 답만큼 중요한 작업에 적합합니다.' },
@@ -2864,6 +2167,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           ],
           content: [
             '**TRACE 프레임워크는 대형 언어 모델이 최종 답변만이 아닌 추론 과정 전체를 보여주도록 강제하는 추론 우선 프롬프트 패턴입니다.** 기술 분석, 전략, 복잡한 문제 해결 등 모델이 결과에 어떻게 도달했는지가 중요한 작업을 위해 설계되었습니다.',
+            '**TRACE에는 둘 이상의 풀이가 있습니다.** 이 가이드는 Think, Reason, Analyze, Conclude, Explain을 사용합니다. 같은 약자는 Task, Request, Action, Context, Example로도 쓰입니다. 예시를 중심으로 한 형식이며 PromptQuorum에 내장된 TRACE가 이것입니다. [다섯 개 입력 필드의 TRACE](/ko/frameworks/trace)를 참고하십시오. 템플릿을 복사하기 전에 어느 쪽을 뜻하는지 확인해야 합니다.',
             'TRACE의 일반적인 해석은 다음과 같습니다:',
             'TRACE는 GPT-5.6(OpenAI), Claude Opus 5(Anthropic), Gemini 3 Pro(Google DeepMind), 그리고 Ollama 또는 LM Studio를 통한 로컬 모델 등 모든 주요 모델에서 작동합니다. 단, 모델마다 다섯 단계를 따르는 수준이 다릅니다. 동일한 TRACE 프롬프트를 여러 모델에서 테스트하면 특정 작업에 대해 어떤 제공업체가 가장 투명하게 추론하는지 확인할 수 있습니다.',
           ],
@@ -2876,6 +2180,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           ],
         },
         whyTRACEMatters: {
+          id: 'why-trace-matters',
           title: 'TRACE 프레임워크가 중요한 이유',
           content: [
             '**TRACE 프레임워크는 추론 경로를 명시적으로 만듦으로써 모델 결과물에 대한 맹목적인 신뢰를 줄이기 때문에 중요합니다.** 모델이 각 단계를 설명하면 잘못 이해된 요구사항, 약한 가정, 또는 논리의 공백을 조기에 발견할 수 있습니다. 이는 더 넓은 [chain-of-thought 프롬프팅](/ko/prompt-engineering/chain-of-thought-prompting) 원칙과 연결됩니다. TRACE는 그 기법의 구조화되고 재현 가능한 형태입니다.',
@@ -2888,6 +2193,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           ],
         },
         fiveStages: {
+          id: 'five-stages',
           title: 'TRACE의 다섯 단계는 무엇인가',
           content: [
             '**좋은 TRACE 프롬프트는 작업과 모델 전반에 걸쳐 추론 흔적이 일관되도록 각 단계에서 모델이 수행해야 할 작업을 명확히 지시합니다.** 단계를 명확하게 유지하면서 하나의 메시지로 압축할 수 있습니다. 단순한 작업의 경우 [zero-shot 프롬프팅](/ko/prompt-engineering/zero-shot-vs-few-shot)이 더 빠릅니다. 감사 가능성이 필요한 경우에 TRACE를 사용하십시오.',
@@ -2902,6 +2208,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           ],
         },
         badVsGoodExample: {
+          id: 'bad-vs-good-example',
           title: '예시: 나쁜 TRACE 프롬프트 vs 좋은 TRACE 프롬프트',
           content: [
             '**TRACE 프레임워크의 이점은 동일한 작업에 대한 일반적인 요청과 TRACE 기반 요청을 비교할 때 명확해집니다.** 두 가지 제품 가격 옵션 중 선택하는 간단한 예시를 살펴보겠습니다.',
@@ -2913,9 +2220,11 @@ export const article: Partial<Record<Language, PEArticle>> = {
           ],
         },
         whenToUse: {
+          id: 'when-to-use',
           title: 'TRACE 프레임워크를 사용해야 할 때',
           content: [
             '**주된 관심사가 최대한의 간결함이 아닌 추론의 질과 정당성일 때 TRACE 프레임워크를 사용해야 합니다.** TRACE는 한 줄 답변에 비해 오버헤드가 추가되지만, 오류가 비용이 클 때 그 가치를 발휘합니다.',
+            '**다섯 단계는 모델의 설명으로 읽어야 하며, 답을 계산한 과정의 검증된 기록으로 보아서는 안 됩니다.** 글로 쓴 chain-of-thought 설명은 결과에 실제로 영향을 준 요인을 빠뜨릴 수 있다는 연구가 있습니다([Turpin et al., 2023](https://arxiv.org/abs/2305.04388), [Chen et al., 2025](https://arxiv.org/abs/2505.05410)). 추론 모델은 이미 내부적으로 추론하며, [OpenAI는 이런 모델에 chain-of-thought 프롬프트를 피하라고 권합니다](https://developers.openai.com/api/docs/guides/reasoning-best-practices). 이런 모델에는 모든 생각이 아니라 가정, 근거, 결론을 요청하고 중요한 사실은 직접 확인하십시오.',
             '일반적인 사용 사례는 다음과 같습니다:',
           ],
           items: [
@@ -2926,6 +2235,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           ],
         },
         howToWrite: {
+          id: 'how-to-write',
           title: 'TRACE 프롬프트 작성 방법',
           content: [
             '**다섯 단계를 명시적으로 참조하고 각 단계에 대한 기대치를 정의하면 TRACE 프롬프트 작성은 간단합니다.** 간단한 템플릿에서 시작하여 도메인에 맞게 조정할 수 있습니다.',
@@ -2935,18 +2245,20 @@ export const article: Partial<Record<Language, PEArticle>> = {
           ],
         },
         howPQImplements: {
-          title: 'PromptQuorum의 TRACE 프레임워크 구현 방식',
+          id: 'how-promptquorum-implements',
+          title: 'PromptQuorum에서 이 TRACE 패턴을 사용하는 방법은?',
           content: [
-            '**PromptQuorum은 사용자가 한 번의 클릭으로 여러 모델에 걸쳐 추론 우선 프롬프트를 실행할 수 있도록 TRACE 프레임워크를 기본 프롬프트 구조 중 하나로 포함하는 멀티모델 AI 디스패치 도구입니다.** PromptQuorum 내에서 TRACE를 선택하면, 인터페이스가 프레임워크의 단계에 맞춰 정렬된 필드를 노출하고 자동으로 단일 지시로 구성합니다.',
-            'PromptQuorum에서 다음을 수행할 수 있습니다:',
+            '**PromptQuorum은 멀티 모델 AI 전송 도구이며, 내장 TRACE 프레임워크는 Task, Request, Action, Context, Example 버전이므로 Think, Reason, Analyze, Conclude, Explain은 직접 만든 프롬프트로 실행합니다.** 단일 프롬프트로 붙여 넣거나, 이 다섯 단계를 필드로 하는 커스텀 프레임워크(최대 2개)를 만들 수 있습니다.',
+            'PromptQuorum에서 할 수 있는 작업:',
           ],
           items: [
-            '앱이 TRACE 구조를 일관되게 유지하는 동안 작업별 컨텍스트를 입력합니다.',
-            '동일한 TRACE 기반 프롬프트를 여러 모델에 병렬로 전송하고, 추론 흔적을 비교하며, 어떤 제공업체가 기대에 가장 잘 부합하는지 확인합니다.',
-            '"기능 트레이드오프 검토" 또는 "인시던트 사후 분석"과 같은 반복적인 분석을 위한 TRACE 템플릿을 저장하고 팀 전체에 공유합니다.',
+            'Think, Reason, Analyze, Conclude, Explain 필드로 커스텀 프레임워크를 만듭니다.',
+            '같은 프롬프트를 여러 모델에 병렬로 보내 작성된 추론을 나란히 비교합니다.',
+            '기능 트레이드오프 검토나 장애 사후 분석처럼 반복되는 분석에 다시 사용합니다.',
           ],
         },
         combiningTRACE: {
+          id: 'combining-trace',
           title: 'TRACE를 다른 프레임워크와 결합하는 방법',
           content: [
             '**워크플로의 각 단계에 프레임워크를 정렬하여 TRACE 프레임워크를 다른 프레임워크와 결합해야 합니다. 추론에는 TRACE를, 초안 작성이나 형식화에는 다른 것을 사용하십시오.** 실용적인 패턴은 다음과 같습니다:',
@@ -2968,6 +2280,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         },
 
         howToStart: {
+          id: 'how-to-start',
           title: 'TRACE 프레임워크 사용 방법',
           numberedItems: [
             '**Think:** 모델에게 답변을 시도하기 전에 문제를 자신의 말로 재서술하고 모호한 점을 파악하도록 요청하십시오. 예시: "답변 전에 제가 무엇을 요청하는지 재서술하십시오. 핵심 변수와 가정하고 있는 내용을 나열하십시오."',
@@ -2979,6 +2292,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         },
 
         commonMistakes: {
+          id: 'common-mistakes',
           title: 'TRACE 사용 시 흔한 실수',
           mistakes: [
             {
@@ -3010,6 +2324,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         },
 
         relatedReading: {
+          id: 'related-reading',
           title: '관련 자료',
           content: [
             'TRACE 프레임워크는 더 넓은 추론 기법 위에 구축됩니다. 이해를 심화하기 위한 관련 가이드를 소개합니다:',
@@ -3027,51 +2342,38 @@ export const article: Partial<Record<Language, PEArticle>> = {
           id: 'faq',
           title: '자주 묻는 질문',
           faqs: [
-            {
-              q: '프롬프트 엔지니어링에서 TRACE는 무엇을 의미합니까?',
-              a: 'TRACE는 Think, Reason, Analyze, Conclude, Explain의 약자입니다. AI 모델이 최종 답변으로 바로 넘어가지 않고 추론의 각 단계를 보여주도록 지시하는 구조화된 프롬프트 패턴입니다.',
-            },
-            {
-              q: 'TRACE 프레임워크는 언제 사용해야 합니까?',
-              a: '간결함보다 추론의 질과 근거가 더 중요한 경우에 TRACE를 사용하십시오. 전략적 의사결정, 기술 아키텍처 검토, 복잡한 디버깅, 그리고 이해관계자에게 결론에 이른 과정을 보여주어야 하는 상황이 이에 해당합니다.',
-            },
-            {
-              q: 'TRACE는 Chain-of-Thought 프롬프팅과 어떻게 다릅니까?',
-              a: 'Chain-of-Thought은 모델에게 단계적으로 추론하도록 요청하는 일반적인 기법입니다. TRACE는 작업과 모델 전반에 걸쳐 일관되고 재현 가능한 추론 흔적을 생성하는 특정 5단계 구조(Think, Reason, Analyze, Conclude, Explain)입니다.',
-            },
-            {
-              q: 'TRACE는 RISEN 프레임워크와 어떻게 다릅니까?',
-              a: 'TRACE는 감사할 수 있도록 추론 과정을 명시적으로 만드는 데 초점을 맞춥니다. RISEN은 기존 초안을 반복적으로 개선하는 데 초점을 맞춥니다. 모델의 사고 방식을 이해하려면 TRACE를, 결과물의 품질을 다듬으려면 RISEN을 사용하십시오.',
-            },
-            {
-              q: 'TRACE를 단일 프롬프트에서 사용할 수 있습니까, 아니면 여러 턴이 필요합니까?',
-              a: '두 방법 모두 가능합니다. 다섯 단계를 모두 나열한 단일 프롬프트가 더 빠릅니다. 여러 턴은 각 단계에서 필요에 따라 일시 중지하고 방향을 재조정할 수 있습니다. 최대한의 제어를 원하는 많은 사용자들은 TRACE 단계를 별도로 전송합니다.',
-            },
-            {
-              q: 'TRACE가 과도하게 긴 응답을 생성하지 않도록 방지하는 방법은 무엇입니까?',
-              a: '단계별 길이 제약을 추가하십시오. 예를 들어: "각 단계를 1~2문장으로 유지하십시오." 이렇게 하면 모델이 추론 과정을 보여주면서도 간결하게 작성하도록 강제할 수 있습니다.',
-            },
-            {
-              q: 'TRACE는 모델 오류를 감지하는 데 도움이 됩니까?',
-              a: '그렇습니다. 추론을 가시화함으로써 TRACE는 최종 답변만 제공하는 응답에서는 보이지 않을 잘못된 가정, 논리적 공백, 잘못된 계산을 발견할 수 있게 합니다.',
-            },
-            {
-              q: 'PromptQuorum은 TRACE 프롬프트를 어떻게 지원합니까?',
-              a: 'PromptQuorum은 TRACE를 기본 프롬프트 구조로 포함합니다. 다섯 단계에 맞춰 정렬된 구조화된 필드에 작업별 컨텍스트를 입력하면 됩니다. PromptQuorum은 구성된 프롬프트를 여러 모델에 병렬로 전송하여 추론 흔적을 나란히 비교할 수 있게 합니다.',
-            },
+            { q: '프롬프트 엔지니어링에서 TRACE는 무엇을 의미합니까?', a: 'TRACE는 Think, Reason, Analyze, Conclude, Explain의 약자입니다. AI 모델이 최종 답변으로 바로 넘어가지 않고 추론의 각 단계를 보여주도록 지시하는 구조화된 프롬프트 패턴입니다.' },
+            { q: 'TRACE 프레임워크는 언제 사용해야 합니까?', a: '간결함보다 추론의 질과 근거가 더 중요한 경우에 TRACE를 사용하십시오. 전략적 의사결정, 기술 아키텍처 검토, 복잡한 디버깅, 그리고 이해관계자에게 결론에 이른 과정을 보여주어야 하는 상황이 이에 해당합니다.' },
+            { q: 'TRACE는 Chain-of-Thought 프롬프팅과 어떻게 다릅니까?', a: 'Chain-of-Thought는 모델에게 단계별로 추론하게 하는 일반적인 기법입니다. TRACE는 특정한 5단계 구조(Think, Reason, Analyze, Conclude, Explain)이므로 작업과 모델이 달라도 답변이 같은 제목을 따라 비교하기 쉽습니다.' },
+            { q: 'TRACE는 RISEN 프레임워크와 어떻게 다릅니까?', a: 'TRACE는 감사할 수 있도록 추론 과정을 명시적으로 만드는 데 초점을 맞춥니다. RISEN은 기존 초안을 반복적으로 개선하는 데 초점을 맞춥니다. 모델의 사고 방식을 이해하려면 TRACE를, 결과물의 품질을 다듬으려면 RISEN을 사용하십시오.' },
+            { q: 'TRACE를 단일 프롬프트에서 사용할 수 있습니까, 아니면 여러 턴이 필요합니까?', a: '두 방법 모두 가능합니다. 다섯 단계를 모두 나열한 단일 프롬프트가 더 빠릅니다. 여러 턴은 각 단계에서 필요에 따라 일시 중지하고 방향을 재조정할 수 있습니다. 최대한의 제어를 원하는 많은 사용자들은 TRACE 단계를 별도로 전송합니다.' },
+            { q: 'TRACE가 과도하게 긴 응답을 생성하지 않도록 방지하는 방법은 무엇입니까?', a: '단계별 길이 제약을 추가하십시오. 예를 들어: "각 단계를 1~2문장으로 유지하십시오." 이렇게 하면 모델이 추론 과정을 보여주면서도 간결하게 작성하도록 강제할 수 있습니다.' },
+            { q: 'TRACE는 모델 오류를 감지하는 데 도움이 됩니까?', a: '그렇습니다. 추론을 가시화함으로써 TRACE는 최종 답변만 제공하는 응답에서는 보이지 않을 잘못된 가정, 논리적 공백, 잘못된 계산을 발견할 수 있게 합니다.' },
+            { q: 'PromptQuorum은 TRACE 프롬프트를 어떻게 지원합니까?', a: 'PromptQuorum에 내장된 TRACE 프레임워크는 Task, Request, Action, Context, Example을 사용합니다. Think, Reason, Analyze, Conclude, Explain 패턴은 단일 프롬프트로 붙여 넣거나 해당 필드로 커스텀 프레임워크를 만든 뒤 여러 모델에 병렬로 보내십시오.' },
+            { q: 'Task, Request, Action, Context, Example의 TRACE와 같은 것입니까?', a: '아닙니다. 둘 다 TRACE라는 글자를 씁니다. 이 가이드의 Think, Reason, Analyze, Conclude, Explain은 추론을 구조화합니다. Task, Request, Action, Context, Example은 요청을 구조화하며 원하는 결과의 예시에 의존합니다.' },
+            { q: 'TRACE 프레임워크는 프롬프트 트레이싱과 같습니까?', a: '아닙니다. LLM 도구에서 trace는 [요청이 애플리케이션을 거치는 단계의 기록](https://opentelemetry.io/docs/concepts/signals/traces/)입니다. TRACE 프레임워크는 프롬프트를 작성하는 방법입니다. 트레이싱 도구는 소프트웨어가 한 일을 기록하고, TRACE는 모델에게 설명을 쓰게 합니다.' },
+            { q: 'TRACE 답변의 품질을 높이려면 어떻게 합니까?', a: '필요한 데이터를 제공하고, 가정을 밝히게 하며, 핵심 주장마다 근거를 요청하고 단계별 길이를 제한하십시오. 중요한 수치는 직접 확인하십시오. 단계가 길다고 더 좋은 것은 아닙니다.' },
+            { q: 'TRACE는 모든 작업이나 초보자에게 적합합니까?', a: '다섯 단계는 배우기 쉽지만 항상 필요하지는 않습니다. 결정, 분석, 디버깅처럼 이유가 중요할 때 사용하십시오. 단순한 질문에는 답만 길어집니다.' },
+            { q: 'TRACE는 모델 비교에 도움이 됩니까?', a: '예. 같은 TRACE 프롬프트를 여러 모델에 보내 같은 제목 아래에서 가정, 계산, 결론을 비교하십시오. 한 번의 실행은 벤치마크가 아닙니다.' },
+            { q: '기밀 또는 규제 대상 데이터는 어떻게 해야 합니까?', a: '민감한 데이터를 붙여 넣기 전에 모델이 어디에서 실행되는지와 제공업체의 데이터 약관을 확인하십시오. 로컬 모델은 프롬프트를 내 컴퓨터에 둡니다. TRACE 답변만으로는 어떤 법적 요건이나 감사 요건도 충족되지 않습니다.' },
+            { q: '업무 흐름이나 팀에서 TRACE를 다시 쓰려면 어떻게 합니까?', a: '다섯 단계를 텍스트 템플릿이나 커스텀 프레임워크로 저장하고 역할과 데이터만 바꾸십시오. 팀에서는 사람마다 다른 단계를 검토할 수 있습니다.' },
+            { q: 'TRACE를 다른 프레임워크와 결합할 수 있습니까?', a: '예. CO-STAR나 CRAFT로 초안을 만들고 TRACE로 선택지를 검토한 뒤 필요하면 SPECS로 출력 형식을 고정하십시오.' },
           ],
         },
 
         sources: {
           title: '참고 자료',
           content: [
-            '이 글은 프롬프트 엔지니어링과 AI 추론의 현재 모범 사례를 요약합니다. TRACE 프레임워크 패턴은 언어 모델 추론을 투명하게 만들기 위한 학술 연구 및 산업 실천에서 활용되어 왔습니다.',
+            'TRACE는 실무에서 쓰이는 프롬프트 패턴이며 공식 표준이 아닙니다. 아래 자료는 바탕이 되는 단계별 추론 기법, 그 한계, "trace"의 다른 의미를 다룹니다.',
           ],
           items: [
             'Wei, J., et al. (2022). "Chain-of-Thought Prompting Elicits Reasoning in Large Language Models." *arXiv:2201.11903*. [arXiv에서 읽기](https://arxiv.org/abs/2201.11903)',
-            'OpenAI. (2024). "How to use the OpenAI API." [OpenAI API 문서](https://platform.openai.com/docs/guides/prompt-engineering)',
-            'Anthropic. (2024). "Prompt Engineering Techniques." [Anthropic 문서](https://docs.anthropic.com/en/docs/build-a-chatbot)',
-            'LM Studio & Ollama. 오픈 소스 LLM 배포 및 추론 도구.',
+            'Turpin, M., et al. (2023). [Language Models Don\'t Always Say What They Think](https://arxiv.org/abs/2305.04388). arXiv:2305.04388',
+            'Chen, Y., et al. (2025). [Reasoning Models Don\'t Always Say What They Think](https://arxiv.org/abs/2505.05410). arXiv:2505.05410',
+            'OpenAI. [Reasoning best practices](https://developers.openai.com/api/docs/guides/reasoning-best-practices)',
+            'Anthropic. [Claude prompting best practices](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices)',
+            'OpenTelemetry. [Traces](https://opentelemetry.io/docs/concepts/signals/traces/)',
+            '[Ollama](https://ollama.com) / [LM Studio](https://lmstudio.ai)',
           ],
         },
       },
