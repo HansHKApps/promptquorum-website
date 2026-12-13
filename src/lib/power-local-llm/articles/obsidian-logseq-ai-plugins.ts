@@ -11,9 +11,10 @@ import type { LLMArticle } from '@/lib/local-llms/types'
 
 export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
-    freshness_tier: 'evergreen',
+    freshness_tier: 'semi_annual',
+    next_refresh_due: '2027-06-13',
     publishDate: '2026-09-05',
-    dateModified: '2026-09-05',
+    dateModified: '2026-12-13',
     designSkin: 'hub',
     theme: 'Productivity & Knowledge Tools',
     title: 'AI Note-Taking Plugins for Obsidian and Logseq, Compared',
@@ -32,7 +33,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'BMO Chatbot Obsidian',
       'best AI note-taking plugins',
     ],
-    leadAnswerBlock: '**Five community-built tools cover most AI note-taking needs in Obsidian and Logseq, and each does a different job.** Smart Connections finds semantically related notes as you write. Copilot for Obsidian adds a chat pane that can answer questions from across your whole vault. Text Generator inserts AI-written text into a note using reusable templates. logseq-copilot is a Chrome/Firefox browser extension — not an Obsidian plugin — that adds an AI chat panel next to Logseq and can summarize a web page directly into your graph. BMO Chatbot is a lightweight chat sidebar that references the single note you have open. None of them require a cloud account by default: all five support connecting to a local model runner such as Ollama or LM Studio, alongside cloud API providers.',
+    leadAnswerBlock: '**Five community-built tools cover most AI note-taking needs in Obsidian and Logseq, and each does a different job.** Smart Connections finds semantically related notes as you write. Copilot for Obsidian adds a chat pane that can answer questions from across your whole vault. Text Generator inserts AI-written text into a note using reusable templates. logseq-copilot is a Chrome/Firefox browser extension — not an Obsidian plugin — that adds an AI chat panel next to Logseq and can summarize a web page directly into your graph. BMO Chatbot is a lightweight chat sidebar that references the single note you have open. None of them require a cloud account by default: all five support connecting to a local model runner such as Ollama or LM Studio, alongside cloud API providers. Version note: since Copilot for Obsidian 4.0 (August 2026), Vault QA is no longer a separate mode. The agent-based Copilot Chat searches your vault; in Quick Chat, automatic vault retrieval requires Copilot Plus. Where this article says Vault QA mode, it means this vault search.',
     quickAnswerTop: {
       en: {
         question: 'What is the best AI plugin for Obsidian or Logseq notes?',
@@ -44,7 +45,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'logseq-copilot: a Chrome/Firefox extension, not an Obsidian plugin — adds AI chat and web-page summarization to Logseq',
           'BMO Chatbot: a lightweight chat sidebar scoped to the note you have open',
         ],
-        updatedDate: '2026-09',
+        updatedDate: '2026-12',
       },
       de: {
         question: 'Was ist das beste KI-Plugin für Obsidian oder Logseq?',
@@ -56,7 +57,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'logseq-copilot: eine Chrome/Firefox-Erweiterung, kein Obsidian-Plugin — bringt KI-Chat und Webseiten-Zusammenfassung zu Logseq',
           'BMO Chatbot: eine leichte Chat-Seitenleiste, die sich auf die geöffnete Notiz bezieht',
         ],
-        updatedDate: '2026-09',
+        updatedDate: '2026-12',
       },
       fr: {
         question: 'Quel est le meilleur plugin IA pour Obsidian ou Logseq ?',
@@ -68,7 +69,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "logseq-copilot : une extension Chrome/Firefox, pas un plugin Obsidian — ajoute un chat IA et le résumé de pages web à Logseq",
           'BMO Chatbot : une barre latérale de chat légère limitée à la note actuellement ouverte',
         ],
-        updatedDate: '2026-09',
+        updatedDate: '2026-12',
       },
       ja: {
         question: 'ObsidianやLogseq向けの最適なAIプラグインは何ですか?',
@@ -80,7 +81,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'logseq-copilot: Obsidianプラグインではなく、Chrome/Firefox拡張機能 — LogseqにAIチャットとWebページ要約を追加',
           'BMO Chatbot: 現在開いているノートに限定した軽量チャットサイドバー',
         ],
-        updatedDate: '2026-09',
+        updatedDate: '2026-12',
       },
       zh: {
         question: 'Obsidian 或 Logseq 最好的 AI 插件是什么?',
@@ -92,7 +93,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'logseq-copilot：Chrome/Firefox 扩展程序，不是 Obsidian 插件——为 Logseq 添加 AI 聊天和网页摘要功能',
           'BMO Chatbot：仅针对当前打开笔记的轻量聊天侧边栏',
         ],
-        updatedDate: '2026-09',
+        updatedDate: '2026-12',
       },
       es: {
         question: '¿Cuál es el mejor plugin de IA para Obsidian o Logseq?',
@@ -104,7 +105,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'logseq-copilot: una extensión de Chrome/Firefox, no un plugin de Obsidian — añade chat con IA y resumen de páginas web a Logseq',
           'BMO Chatbot: una barra lateral de chat ligera limitada a la nota abierta actualmente',
         ],
-        updatedDate: '2026-09',
+        updatedDate: '2026-12',
       },
       pt: {
         question: 'Qual é o melhor plugin de IA para Obsidian ou Logseq?',
@@ -116,7 +117,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'logseq-copilot: uma extensão de Chrome/Firefox, não um plugin do Obsidian — adiciona chat com IA e resumo de páginas web ao Logseq',
           'BMO Chatbot: uma barra lateral de chat leve limitada à nota aberta no momento',
         ],
-        updatedDate: '2026-09',
+        updatedDate: '2026-12',
       },
       ar: {
         question: 'ما هو أفضل إضافة ذكاء اصطناعي لتطبيق Obsidian أو Logseq؟',
@@ -128,7 +129,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'logseq-copilot: ملحق متصفح Chrome/Firefox، وليس إضافة Obsidian — يضيف دردشة ذكاء اصطناعي وتلخيص صفحات الويب إلى Logseq',
           'BMO Chatbot: شريط دردشة خفيف مقتصر على الملاحظة المفتوحة حاليًا',
         ],
-        updatedDate: '2026-09',
+        updatedDate: '2026-12',
       },
       ko: {
         question: 'Obsidian이나 Logseq에 가장 좋은 AI 플러그인은 무엇입니까?',
@@ -140,7 +141,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'logseq-copilot: Obsidian 플러그인이 아닌 Chrome/Firefox 확장 프로그램 — Logseq에 AI 채팅과 웹페이지 요약 기능 추가',
           'BMO Chatbot: 현재 열려 있는 노트에 한정된 가벼운 채팅 사이드바',
         ],
-        updatedDate: '2026-09',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -170,7 +171,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           '**Smart Connections** (Obsidian): finds semantically related notes as you write, plus a chat pane that references your vault.',
-          '**Copilot for Obsidian** (Obsidian): chat pane with multiple provider support and a Vault QA mode that retrieves answers from across your whole vault.',
+          '**Copilot for Obsidian** (Obsidian): chat pane with multiple provider support and a Vault QA mode that retrieves answers from across your whole vault. Version note: since Copilot for Obsidian 4.0 (August 2026), Vault QA is no longer a separate mode. The agent-based Copilot Chat searches your vault; in Quick Chat, automatic vault retrieval requires Copilot Plus. Where this article says Vault QA mode, it means this vault search.',
           '**Text Generator** (Obsidian): generates and inserts AI text directly into a note using customizable templates.',
           '**logseq-copilot** (browser extension, not Obsidian): adds an AI chat side panel to Logseq and can summarize a web page you are browsing directly into your notes.',
           '**BMO Chatbot** (Obsidian): a lightweight chat sidebar for talking with a local or cloud model while referencing the note you have open.',
@@ -188,7 +189,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Obsidian plugins in this guide: Smart Connections, Copilot for Obsidian, Text Generator, and BMO Chatbot — all installed from within Obsidian.',
           'Logseq tooling in this guide: logseq-copilot, installed as a Chrome or Firefox browser extension, not through Logseq\'s own plugin system.',
           'None of these five tools is made by Obsidian\'s or Logseq\'s core team — all are independent, community-maintained projects.',
-          'All five are free, open-source projects you can inspect on their public GitHub repositories before installing.',
+          'All five publish their code on GitHub and have a free version. Smart Connections is source-available under its own licence rather than an OSI open-source licence; it and Copilot for Obsidian also sell paid add-ons or plans.',
         ],
         note: 'The five tools are not mutually exclusive. Most Obsidian users who want AI features end up running two or three of the four Obsidian-side plugins together, since each covers a different job rather than competing to do the same thing.',
       },
@@ -233,7 +234,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       copilotForObsidian: {
         id: 'copilot-for-obsidian',
         title: 'What Is Copilot for Obsidian For — And What Is It Not For?',
-        content: '**Copilot for Obsidian is a chat plugin that adds a conversational sidebar supporting multiple AI providers, plus a Vault QA mode that retrieves relevant passages from across your entire vault to answer a question.** It supports connecting to providers including OpenAI, Anthropic, Google, and Azure, as well as local models through Ollama or LM Studio, so you are not locked into a single vendor. Beyond open-ended chat, it also supports custom prompt templates and commands you can trigger on selected text or the active note.',
+        content: '**Copilot for Obsidian is a chat plugin that adds a conversational sidebar supporting multiple AI providers, plus a Vault QA mode that retrieves relevant passages from across your entire vault to answer a question.** It supports connecting to providers including OpenAI, Anthropic, Google, and Azure, as well as local models through Ollama or LM Studio, so you are not locked into a single vendor. Beyond open-ended chat, it also supports custom prompt templates and commands you can trigger on selected text or the active note. Version note: since Copilot for Obsidian 4.0 (August 2026), Vault QA is no longer a separate mode. The agent-based Copilot Chat searches your vault; in Quick Chat, automatic vault retrieval requires Copilot Plus. Where this article says Vault QA mode, it means this vault search.',
         subsections: [
           {
             title: 'Use Copilot for Obsidian if',
@@ -306,7 +307,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       bmoChatbot: {
         id: 'bmo-chatbot',
         title: 'What Is BMO Chatbot For — And What Is It Not For?',
-        content: '**BMO Chatbot is a lightweight Obsidian plugin that adds a chat sidebar for talking with a local or cloud model, with the open note available as reference context.** It supports local models via Ollama and LM Studio as well as several cloud providers, and it emphasizes a smaller, privacy-first setup over a large feature surface. It does not build a vault-wide embedding index and does not offer template-driven generation — its scope is deliberately narrower than Copilot for Obsidian or Smart Connections.',
+        content: '**BMO Chatbot is a lightweight Obsidian plugin that adds a chat sidebar for talking with a local or cloud model, with the open note available as reference context.** It supports local models via Ollama and LM Studio as well as several cloud providers, and it emphasizes a smaller, privacy-first setup over a large feature surface. It does not build a vault-wide embedding index and does not offer template-driven generation — its scope is deliberately narrower than Copilot for Obsidian or Smart Connections. BMO Chatbot has had no release since July 2024 (last repository update September 2024), so check that it still works with your Obsidian version.',
         subsections: [
           {
             title: 'Use BMO Chatbot if',
@@ -380,12 +381,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'What Are the Limitations of These Plugins?',
         content: 'Each tool has real limits worth naming directly rather than glossing over, whichever one you choose.',
         items: [
-          'None of these five tools is officially built or maintained by the Obsidian or Logseq core teams — they are independent, community-maintained open-source projects, and long-term maintenance depends on their individual maintainers.',
+          'None of these five tools is officially built or maintained by the Obsidian or Logseq core teams — they are independent, community-maintained projects, and long-term maintenance depends on their individual maintainers. BMO Chatbot has had no release since July 2024 (last repository update September 2024), so check that it still works with your Obsidian version.',
           'This article has not independently benchmarked response speed, retrieval accuracy, or output quality across the five tools, and does not claim one is technically superior to another.',
           'Cloud provider connections (OpenAI, Anthropic, Google, Azure, and others) require your own account and API key with that provider, billed to you directly — none of these plugins includes free bundled cloud usage.',
           'Local model use through Ollama or LM Studio requires installing and running that separate tool yourself; none of these five plugins bundles its own local inference engine beyond Smart Connections\' embedding model.',
           'logseq-copilot depends on your browser and a running Logseq graph — it does not function as a standalone tool.',
-          'No independently verified pricing, download-count, or version information is included in this article for any of the five projects — check each project\'s own public repository for up-to-date details.',
+          'Apart from the version notes above, no independently verified pricing, download-count, or version information is included in this article for any of the five projects — check each project\'s own public repository for up-to-date details.',
         ],
         note: 'If any of these gaps are decision-critical for your workflow, verify up-to-date details directly on each project\'s GitHub repository, listed in the comparison table above, before adopting it.',
       },
@@ -401,7 +402,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'What does BMO Chatbot do?', a: 'BMO Chatbot is a lightweight Obsidian chat sidebar for talking with a local or cloud model, using the open note as reference context. It is a smaller-footprint alternative to Copilot for Obsidian for users who mainly want single-note chat.' },
           { q: 'Can I use multiple AI plugins in Obsidian at once?', a: 'Yes. These plugins are not mutually exclusive — many users run Smart Connections alongside Copilot for Obsidian or Text Generator, since each covers a different job rather than competing to do the same one.' },
           { q: 'Do these plugins send my notes to the cloud?', a: 'Only if you configure them to use a cloud provider. Smart Connections ships with a bundled local embedding model requiring no external API key, and the other tools all support local models via Ollama or LM Studio as an alternative to cloud providers — but using a cloud provider does send the relevant note content to that provider for processing.' },
-          { q: 'What is Vault QA mode in Copilot for Obsidian?', a: 'Vault QA is a retrieval mode in Copilot for Obsidian that searches across your entire vault for passages relevant to a question and uses them to generate an answer, rather than only referencing the single note you have open.' },
+          { q: 'What is Vault QA mode in Copilot for Obsidian?', a: 'Version note: since Copilot for Obsidian 4.0 (August 2026), Vault QA is no longer a separate mode. The agent-based Copilot Chat searches your vault; in Quick Chat, automatic vault retrieval requires Copilot Plus. Where this article says Vault QA mode, it means this vault search. Vault QA is a retrieval mode in Copilot for Obsidian that searches across your entire vault for passages relevant to a question and uses them to generate an answer, rather than only referencing the single note you have open.' },
           { q: 'Which plugin should I install first?', a: 'If you use Obsidian and are unsure where to start, Smart Connections is a reasonable first install — it works with zero configuration using its own bundled local embedding model. If you use Logseq instead, logseq-copilot is the only tool in this comparison built for it.' },
         ],
       },
@@ -435,7 +436,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       url: 'https://www.promptquorum.com/power-local-llm/obsidian-logseq-ai-plugins',
       inLanguage: 'en',
       datePublished: '2026-09-05',
-      dateModified: '2026-09-05',
+      dateModified: '2026-12-13',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       educationalLevel: 'Intermediate',
@@ -453,9 +454,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     },
   },
   de: {
-    freshness_tier: 'evergreen',
+    freshness_tier: 'semi_annual',
+    next_refresh_due: '2027-06-13',
     publishDate: '2026-09-05',
-    dateModified: '2026-09-05',
+    dateModified: '2026-12-13',
     designSkin: 'hub',
     theme: 'Productivity & Knowledge Tools',
     title: 'KI-Plugins für Obsidian und Logseq im Vergleich',
@@ -474,7 +476,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'BMO Chatbot Obsidian',
       'beste KI-Plugins für Notizen',
     ],
-    leadAnswerBlock: '**Fünf von der Community entwickelte Tools decken die meisten KI-Anforderungen beim Notieren in Obsidian und Logseq ab, und jedes erfüllt eine andere Aufgabe.** Smart Connections findet beim Schreiben semantisch verwandte Notizen. Copilot for Obsidian fügt eine Chat-Leiste hinzu, die Fragen über den gesamten Tresor hinweg beantworten kann. Text Generator fügt KI-generierten Text mithilfe wiederverwendbarer Vorlagen in eine Notiz ein. logseq-copilot ist eine Chrome/Firefox-Browser-Erweiterung — kein Obsidian-Plugin —, die ein KI-Chat-Panel neben Logseq anzeigt und eine Webseite direkt in Ihren Graphen zusammenfassen kann. BMO Chatbot ist eine schlanke Chat-Seitenleiste, die sich auf die aktuell geöffnete Notiz bezieht. Keines der Tools erfordert standardmäßig ein Cloud-Konto: Alle fünf unterstützen die Verbindung zu einem lokalen Modell-Runner wie Ollama oder LM Studio, zusätzlich zu Cloud-API-Anbietern.',
+    leadAnswerBlock: '**Fünf von der Community entwickelte Tools decken die meisten KI-Anforderungen beim Notieren in Obsidian und Logseq ab, und jedes erfüllt eine andere Aufgabe.** Smart Connections findet beim Schreiben semantisch verwandte Notizen. Copilot for Obsidian fügt eine Chat-Leiste hinzu, die Fragen über den gesamten Tresor hinweg beantworten kann. Text Generator fügt KI-generierten Text mithilfe wiederverwendbarer Vorlagen in eine Notiz ein. logseq-copilot ist eine Chrome/Firefox-Browser-Erweiterung — kein Obsidian-Plugin —, die ein KI-Chat-Panel neben Logseq anzeigt und eine Webseite direkt in Ihren Graphen zusammenfassen kann. BMO Chatbot ist eine schlanke Chat-Seitenleiste, die sich auf die aktuell geöffnete Notiz bezieht. Keines der Tools erfordert standardmäßig ein Cloud-Konto: Alle fünf unterstützen die Verbindung zu einem lokalen Modell-Runner wie Ollama oder LM Studio, zusätzlich zu Cloud-API-Anbietern. Versionshinweis: Seit Copilot for Obsidian 4.0 (August 2026) ist Vault QA kein eigener Modus mehr. Der agentenbasierte Copilot Chat durchsucht Ihren Tresor; im Quick Chat erfordert die automatische Tresorsuche Copilot Plus. Wo dieser Artikel vom Vault-QA-Modus spricht, ist diese Tresorsuche gemeint.',
     quickAnswerTop: {
       en: {
         question: 'What is the best AI plugin for Obsidian or Logseq notes?',
@@ -486,7 +488,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'logseq-copilot: a Chrome/Firefox extension, not an Obsidian plugin — adds AI chat and web-page summarization to Logseq',
           'BMO Chatbot: a lightweight chat sidebar scoped to the currently open note',
         ],
-        updatedDate: '2026-09',
+        updatedDate: '2026-12',
       },
       de: {
         question: 'Was ist das beste KI-Plugin für Obsidian oder Logseq?',
@@ -498,7 +500,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'logseq-copilot: eine Chrome/Firefox-Erweiterung, kein Obsidian-Plugin — bringt KI-Chat und Webseiten-Zusammenfassung zu Logseq',
           'BMO Chatbot: eine leichte Chat-Seitenleiste, die sich auf die geöffnete Notiz bezieht',
         ],
-        updatedDate: '2026-09',
+        updatedDate: '2026-12',
       },
       fr: {
         question: 'Quel est le meilleur plugin IA pour Obsidian ou Logseq ?',
@@ -510,7 +512,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "logseq-copilot : une extension Chrome/Firefox, pas un plugin Obsidian — ajoute un chat IA et le résumé de pages web à Logseq",
           'BMO Chatbot : une barre latérale de chat légère limitée à la note actuellement ouverte',
         ],
-        updatedDate: '2026-09',
+        updatedDate: '2026-12',
       },
       ja: {
         question: 'ObsidianやLogseq向けの最適なAIプラグインは何ですか?',
@@ -522,7 +524,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'logseq-copilot: Obsidianプラグインではなく、Chrome/Firefox拡張機能 — LogseqにAIチャットとWebページ要約を追加',
           'BMO Chatbot: 現在開いているノートに限定した軽量チャットサイドバー',
         ],
-        updatedDate: '2026-09',
+        updatedDate: '2026-12',
       },
       zh: {
         question: 'Obsidian 或 Logseq 最好的 AI 插件是什么?',
@@ -534,7 +536,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'logseq-copilot：Chrome/Firefox 扩展程序，不是 Obsidian 插件——为 Logseq 添加 AI 聊天和网页摘要功能',
           'BMO Chatbot：仅针对当前打开笔记的轻量聊天侧边栏',
         ],
-        updatedDate: '2026-09',
+        updatedDate: '2026-12',
       },
       es: {
         question: '¿Cuál es el mejor plugin de IA para Obsidian o Logseq?',
@@ -546,7 +548,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'logseq-copilot: una extensión de Chrome/Firefox, no un plugin de Obsidian — añade chat con IA y resumen de páginas web a Logseq',
           'BMO Chatbot: una barra lateral de chat ligera limitada a la nota abierta actualmente',
         ],
-        updatedDate: '2026-09',
+        updatedDate: '2026-12',
       },
       pt: {
         question: 'Qual é o melhor plugin de IA para Obsidian ou Logseq?',
@@ -558,7 +560,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'logseq-copilot: uma extensão de Chrome/Firefox, não um plugin do Obsidian — adiciona chat com IA e resumo de páginas web ao Logseq',
           'BMO Chatbot: uma barra lateral de chat leve limitada à nota aberta no momento',
         ],
-        updatedDate: '2026-09',
+        updatedDate: '2026-12',
       },
       ar: {
         question: 'ما هو أفضل إضافة ذكاء اصطناعي لتطبيق Obsidian أو Logseq؟',
@@ -570,7 +572,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'logseq-copilot: ملحق متصفح Chrome/Firefox، وليس إضافة Obsidian — يضيف دردشة ذكاء اصطناعي وتلخيص صفحات الويب إلى Logseq',
           'BMO Chatbot: شريط دردشة خفيف مقتصر على الملاحظة المفتوحة حاليًا',
         ],
-        updatedDate: '2026-09',
+        updatedDate: '2026-12',
       },
       ko: {
         question: 'Obsidian이나 Logseq에 가장 좋은 AI 플러그인은 무엇입니까?',
@@ -582,7 +584,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'logseq-copilot: Obsidian 플러그인이 아닌 Chrome/Firefox 확장 프로그램 — Logseq에 AI 채팅과 웹페이지 요약 기능 추가',
           'BMO Chatbot: 현재 열려 있는 노트에 한정된 가벼운 채팅 사이드바',
         ],
-        updatedDate: '2026-09',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -612,7 +614,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           '**Smart Connections** (Obsidian): findet beim Schreiben semantisch verwandte Notizen, plus eine Chat-Leiste, die sich auf Ihren Tresor bezieht.',
-          '**Copilot for Obsidian** (Obsidian): Chat-Leiste mit Unterstützung für mehrere Anbieter und einem Vault-QA-Modus, der Antworten aus dem gesamten Tresor abruft.',
+          '**Copilot for Obsidian** (Obsidian): Chat-Leiste mit Unterstützung für mehrere Anbieter und einem Vault-QA-Modus, der Antworten aus dem gesamten Tresor abruft. Versionshinweis: Seit Copilot for Obsidian 4.0 (August 2026) ist Vault QA kein eigener Modus mehr. Der agentenbasierte Copilot Chat durchsucht Ihren Tresor; im Quick Chat erfordert die automatische Tresorsuche Copilot Plus. Wo dieser Artikel vom Vault-QA-Modus spricht, ist diese Tresorsuche gemeint.',
           '**Text Generator** (Obsidian): generiert KI-Text und fügt ihn über anpassbare Vorlagen direkt in eine Notiz ein.',
           '**logseq-copilot** (Browser-Erweiterung, kein Obsidian-Plugin): fügt Logseq ein KI-Chat-Seitenpanel hinzu und kann eine gerade besuchte Webseite direkt in Ihre Notizen zusammenfassen.',
           '**BMO Chatbot** (Obsidian): eine schlanke Chat-Seitenleiste, um mit einem lokalen oder Cloud-Modell zu sprechen, während die geöffnete Notiz als Referenz dient.',
@@ -630,7 +632,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Obsidian-Plugins in diesem Leitfaden: Smart Connections, Copilot for Obsidian, Text Generator und BMO Chatbot — alle werden innerhalb von Obsidian installiert.',
           'Logseq-Tool in diesem Leitfaden: logseq-copilot, installiert als Chrome- oder Firefox-Browser-Erweiterung, nicht über Logseqs eigenes Plugin-System.',
           'Keines dieser fünf Tools stammt vom Kernteam von Obsidian oder Logseq — alle sind unabhängige, von der Community gepflegte Projekte.',
-          'Alle fünf sind kostenlose Open-Source-Projekte, deren öffentliche GitHub-Repositories Sie vor der Installation einsehen können.',
+          'Alle fünf legen ihren Code auf GitHub offen und haben eine kostenlose Version. Smart Connections ist „source-available“ unter eigener Lizenz, nicht unter einer OSI-Open-Source-Lizenz; es bietet wie Copilot for Obsidian auch kostenpflichtige Zusätze oder Tarife.',
         ],
         note: 'Die fünf Tools schließen sich nicht gegenseitig aus. Die meisten Obsidian-Nutzer, die KI-Funktionen möchten, verwenden am Ende zwei oder drei der vier Obsidian-seitigen Plugins gemeinsam, da jedes eine andere Aufgabe abdeckt, statt um dieselbe Aufgabe zu konkurrieren.',
       },
@@ -675,7 +677,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       copilotForObsidian: {
         id: 'copilot-for-obsidian',
         title: 'Wofür ist Copilot for Obsidian gedacht — und wofür nicht?',
-        content: '**Copilot for Obsidian ist ein Chat-Plugin, das eine Konversations-Seitenleiste mit Unterstützung für mehrere KI-Anbieter hinzufügt, plus einen Vault-QA-Modus, der relevante Passagen aus Ihrem gesamten Tresor abruft, um eine Frage zu beantworten.** Es unterstützt die Verbindung zu Anbietern wie OpenAI, Anthropic, Google und Azure sowie zu lokalen Modellen über Ollama oder LM Studio, sodass Sie nicht an einen einzelnen Anbieter gebunden sind. Über den offenen Chat hinaus unterstützt es auch anpassbare Prompt-Vorlagen und Befehle, die Sie auf markierten Text oder die aktive Notiz anwenden können.',
+        content: '**Copilot for Obsidian ist ein Chat-Plugin, das eine Konversations-Seitenleiste mit Unterstützung für mehrere KI-Anbieter hinzufügt, plus einen Vault-QA-Modus, der relevante Passagen aus Ihrem gesamten Tresor abruft, um eine Frage zu beantworten.** Es unterstützt die Verbindung zu Anbietern wie OpenAI, Anthropic, Google und Azure sowie zu lokalen Modellen über Ollama oder LM Studio, sodass Sie nicht an einen einzelnen Anbieter gebunden sind. Über den offenen Chat hinaus unterstützt es auch anpassbare Prompt-Vorlagen und Befehle, die Sie auf markierten Text oder die aktive Notiz anwenden können. Versionshinweis: Seit Copilot for Obsidian 4.0 (August 2026) ist Vault QA kein eigener Modus mehr. Der agentenbasierte Copilot Chat durchsucht Ihren Tresor; im Quick Chat erfordert die automatische Tresorsuche Copilot Plus. Wo dieser Artikel vom Vault-QA-Modus spricht, ist diese Tresorsuche gemeint.',
         subsections: [
           {
             title: 'Nutzen Sie Copilot for Obsidian, wenn',
@@ -748,7 +750,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       bmoChatbot: {
         id: 'bmo-chatbot',
         title: 'Wofür ist BMO Chatbot gedacht — und wofür nicht?',
-        content: '**BMO Chatbot ist ein schlankes Obsidian-Plugin, das eine Chat-Seitenleiste hinzufügt, um mit einem lokalen oder Cloud-Modell zu sprechen, wobei die gerade geöffnete Notiz als Referenzkontext zur Verfügung steht.** Es unterstützt lokale Modelle über Ollama und LM Studio sowie mehrere Cloud-Anbieter und legt Wert auf eine kleinere, datenschutzorientierte Einrichtung statt auf einen großen Funktionsumfang. Es baut keinen tresorweiten Embedding-Index auf und bietet keine vorlagenbasierte Generierung — sein Umfang ist bewusst enger gefasst als der von Copilot for Obsidian oder Smart Connections.',
+        content: '**BMO Chatbot ist ein schlankes Obsidian-Plugin, das eine Chat-Seitenleiste hinzufügt, um mit einem lokalen oder Cloud-Modell zu sprechen, wobei die gerade geöffnete Notiz als Referenzkontext zur Verfügung steht.** Es unterstützt lokale Modelle über Ollama und LM Studio sowie mehrere Cloud-Anbieter und legt Wert auf eine kleinere, datenschutzorientierte Einrichtung statt auf einen großen Funktionsumfang. Es baut keinen tresorweiten Embedding-Index auf und bietet keine vorlagenbasierte Generierung — sein Umfang ist bewusst enger gefasst als der von Copilot for Obsidian oder Smart Connections. BMO Chatbot hat seit Juli 2024 kein Release mehr erhalten (letzte Repository-Änderung September 2024). Prüfen Sie, ob es mit Ihrer Obsidian-Version noch funktioniert.',
         subsections: [
           {
             title: 'Nutzen Sie BMO Chatbot, wenn',
@@ -822,12 +824,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Wo liegen die Einschränkungen dieser Plugins?',
         content: 'Jedes Tool hat reale Grenzen, die man direkt benennen sollte, statt sie zu übergehen — unabhängig davon, welches Sie wählen.',
         items: [
-          'Keines dieser fünf Tools wird offiziell von den Kernteams von Obsidian oder Logseq gebaut oder gepflegt — es handelt sich um unabhängige, von der Community gepflegte Open-Source-Projekte, und die langfristige Pflege hängt von den jeweiligen Maintainern ab.',
+          'Keines dieser fünf Tools wird offiziell von den Kernteams von Obsidian oder Logseq gebaut oder gepflegt — es handelt sich um unabhängige, von der Community gepflegte Projekte, und die langfristige Pflege hängt von den jeweiligen Maintainern ab. BMO Chatbot hat seit Juli 2024 kein Release mehr erhalten (letzte Repository-Änderung September 2024). Prüfen Sie, ob es mit Ihrer Obsidian-Version noch funktioniert.',
           'Dieser Artikel hat Antwortgeschwindigkeit, Retrieval-Genauigkeit oder Ausgabequalität der fünf Tools nicht unabhängig benchmarkt und behauptet nicht, dass eines dem anderen technisch überlegen ist.',
           'Cloud-Anbieter-Verbindungen (OpenAI, Anthropic, Google, Azure und andere) erfordern ein eigenes Konto und einen eigenen API-Schlüssel bei diesem Anbieter, der Ihnen direkt in Rechnung gestellt wird — keines dieser Plugins enthält kostenlose gebündelte Cloud-Nutzung.',
           'Die Nutzung lokaler Modelle über Ollama oder LM Studio erfordert, dass Sie dieses separate Tool selbst installieren und betreiben; keines dieser fünf Plugins bringt über das Embedding-Modell von Smart Connections hinaus eine eigene lokale Inferenz-Engine mit.',
           'logseq-copilot ist auf Ihren Browser und einen laufenden Logseq-Graphen angewiesen — es funktioniert nicht als eigenständiges Tool.',
-          'Dieser Artikel enthält keine unabhängig verifizierten Angaben zu Preisen, Download-Zahlen oder Versionen für eines der fünf Projekte — prüfen Sie das jeweilige öffentliche Repository auf aktuelle Details.',
+          'Abgesehen von den Versionshinweisen oben gilt: Dieser Artikel enthält keine unabhängig verifizierten Angaben zu Preisen, Download-Zahlen oder Versionen für eines der fünf Projekte — prüfen Sie das jeweilige öffentliche Repository auf aktuelle Details.',
         ],
         note: 'Falls einzelne dieser Lücken für Ihren Workflow entscheidungsrelevant sind, prüfen Sie aktuelle Details direkt im GitHub-Repository des jeweiligen Projekts, aufgeführt in der Vergleichstabelle oben, bevor Sie es einsetzen.',
       },
@@ -843,7 +845,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'Was macht BMO Chatbot?', a: 'BMO Chatbot ist eine schlanke Obsidian-Chat-Seitenleiste, um mit einem lokalen oder Cloud-Modell zu sprechen, wobei die gerade geöffnete Notiz als Referenzkontext dient. Es ist eine schlankere Alternative zu Copilot for Obsidian für Nutzer, die hauptsächlich über eine einzelne Notiz chatten möchten.' },
           { q: 'Kann ich in Obsidian mehrere KI-Plugins gleichzeitig nutzen?', a: 'Ja. Diese Plugins schließen sich nicht gegenseitig aus — viele Nutzer betreiben Smart Connections zusammen mit Copilot for Obsidian oder Text Generator, da jedes eine andere Aufgabe abdeckt, statt um dieselbe Aufgabe zu konkurrieren.' },
           { q: 'Senden diese Plugins meine Notizen an die Cloud?', a: 'Nur, wenn Sie sie für die Nutzung eines Cloud-Anbieters konfigurieren. Smart Connections wird mit einem gebündelten lokalen Embedding-Modell ausgeliefert, das keinen externen API-Schlüssel benötigt, und die anderen Tools unterstützen alle lokale Modelle über Ollama oder LM Studio als Alternative zu Cloud-Anbietern — nutzt man jedoch einen Cloud-Anbieter, wird der relevante Notizinhalt zur Verarbeitung an diesen Anbieter gesendet.' },
-          { q: 'Was ist der Vault-QA-Modus in Copilot for Obsidian?', a: 'Vault QA ist ein Retrieval-Modus in Copilot for Obsidian, der Ihren gesamten Tresor nach für eine Frage relevanten Passagen durchsucht und daraus eine Antwort generiert, statt sich nur auf die eine geöffnete Notiz zu beziehen.' },
+          { q: 'Was ist der Vault-QA-Modus in Copilot for Obsidian?', a: 'Versionshinweis: Seit Copilot for Obsidian 4.0 (August 2026) ist Vault QA kein eigener Modus mehr. Der agentenbasierte Copilot Chat durchsucht Ihren Tresor; im Quick Chat erfordert die automatische Tresorsuche Copilot Plus. Wo dieser Artikel vom Vault-QA-Modus spricht, ist diese Tresorsuche gemeint. Vault QA ist ein Retrieval-Modus in Copilot for Obsidian, der Ihren gesamten Tresor nach für eine Frage relevanten Passagen durchsucht und daraus eine Antwort generiert, statt sich nur auf die eine geöffnete Notiz zu beziehen.' },
           { q: 'Welches Plugin sollte ich zuerst installieren?', a: 'Wenn Sie Obsidian nutzen und unsicher sind, wo Sie anfangen sollen, ist Smart Connections eine sinnvolle erste Installation — es funktioniert ohne jede Konfiguration dank eines eigenen gebündelten lokalen Embedding-Modells. Wenn Sie stattdessen Logseq nutzen, ist logseq-copilot das einzige Tool in diesem Vergleich, das dafür gebaut ist.' },
         ],
       },
@@ -877,7 +879,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       url: 'https://www.promptquorum.com/de/power-local-llm/obsidian-logseq-ai-plugins',
       inLanguage: 'de',
       datePublished: '2026-09-05',
-      dateModified: '2026-09-05',
+      dateModified: '2026-12-13',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       educationalLevel: 'Intermediate',
@@ -895,9 +897,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     },
   },
   fr: {
-    freshness_tier: 'evergreen',
+    freshness_tier: 'semi_annual',
+    next_refresh_due: '2027-06-13',
     publishDate: '2026-09-05',
-    dateModified: '2026-09-05',
+    dateModified: '2026-12-13',
     designSkin: 'hub',
     theme: 'Productivity & Knowledge Tools',
     title: 'Extensions IA pour Obsidian et Logseq, comparées',
@@ -916,7 +919,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'BMO Chatbot Obsidian',
       'meilleures extensions IA pour la prise de notes',
     ],
-    leadAnswerBlock: "**Cinq outils communautaires couvrent l'essentiel des besoins IA pour la prise de notes sous Obsidian et Logseq, chacun avec un rôle distinct.** Smart Connections trouve les notes liées sémantiquement pendant l'écriture. Copilot for Obsidian ajoute un panneau de chat capable de répondre à des questions à partir de tout le coffre. Text Generator insère du texte généré par IA dans une note via des modèles réutilisables. logseq-copilot est une extension Chrome/Firefox — pas une extension Obsidian — qui ajoute un panneau de chat IA à côté de Logseq et peut résumer une page web directement dans votre graphe. BMO Chatbot est une barre latérale de chat légère qui se réfère à la seule note actuellement ouverte. Aucun ne nécessite de compte cloud par défaut : les cinq prennent en charge la connexion à un moteur de modèle local comme Ollama ou LM Studio, en plus des fournisseurs cloud.",
+    leadAnswerBlock: "**Cinq outils communautaires couvrent l'essentiel des besoins IA pour la prise de notes sous Obsidian et Logseq, chacun avec un rôle distinct.** Smart Connections trouve les notes liées sémantiquement pendant l'écriture. Copilot for Obsidian ajoute un panneau de chat capable de répondre à des questions à partir de tout le coffre. Text Generator insère du texte généré par IA dans une note via des modèles réutilisables. logseq-copilot est une extension Chrome/Firefox — pas une extension Obsidian — qui ajoute un panneau de chat IA à côté de Logseq et peut résumer une page web directement dans votre graphe. BMO Chatbot est une barre latérale de chat légère qui se réfère à la seule note actuellement ouverte. Aucun ne nécessite de compte cloud par défaut : les cinq prennent en charge la connexion à un moteur de modèle local comme Ollama ou LM Studio, en plus des fournisseurs cloud. Note de version : depuis Copilot for Obsidian 4.0 (août 2026), Vault QA n’est plus un mode distinct. Copilot Chat, basé sur des agents, fouille votre coffre ; dans Quick Chat, la recherche automatique dans le coffre exige Copilot Plus. Lorsque cet article parle du mode Vault QA, il s’agit de cette recherche dans le coffre.",
     quickAnswerTop: {
       en: {
         question: 'What is the best AI plugin for Obsidian or Logseq notes?',
@@ -928,7 +931,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'logseq-copilot: a Chrome/Firefox extension, not an Obsidian plugin — adds AI chat and web-page summarization to Logseq',
           'BMO Chatbot: a lightweight chat sidebar scoped to the currently open note',
         ],
-        updatedDate: '2026-09',
+        updatedDate: '2026-12',
       },
       de: {
         question: 'Was ist das beste KI-Plugin für Obsidian oder Logseq?',
@@ -940,7 +943,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'logseq-copilot: eine Chrome/Firefox-Erweiterung, kein Obsidian-Plugin — bringt KI-Chat und Webseiten-Zusammenfassung zu Logseq',
           'BMO Chatbot: eine leichte Chat-Seitenleiste, die sich auf die geöffnete Notiz bezieht',
         ],
-        updatedDate: '2026-09',
+        updatedDate: '2026-12',
       },
       fr: {
         question: 'Quel est le meilleur plugin IA pour Obsidian ou Logseq ?',
@@ -952,7 +955,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "logseq-copilot : une extension Chrome/Firefox, pas un plugin Obsidian — ajoute un chat IA et le résumé de pages web à Logseq",
           'BMO Chatbot : une barre latérale de chat légère limitée à la note actuellement ouverte',
         ],
-        updatedDate: '2026-09',
+        updatedDate: '2026-12',
       },
       ja: {
         question: 'ObsidianやLogseq向けの最適なAIプラグインは何ですか?',
@@ -964,7 +967,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'logseq-copilot: Obsidianプラグインではなく、Chrome/Firefox拡張機能 — LogseqにAIチャットとWebページ要約を追加',
           'BMO Chatbot: 現在開いているノートに限定した軽量チャットサイドバー',
         ],
-        updatedDate: '2026-09',
+        updatedDate: '2026-12',
       },
       zh: {
         question: 'Obsidian 或 Logseq 最好的 AI 插件是什么?',
@@ -976,7 +979,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'logseq-copilot：Chrome/Firefox 扩展程序，不是 Obsidian 插件——为 Logseq 添加 AI 聊天和网页摘要功能',
           'BMO Chatbot：仅针对当前打开笔记的轻量聊天侧边栏',
         ],
-        updatedDate: '2026-09',
+        updatedDate: '2026-12',
       },
       es: {
         question: '¿Cuál es el mejor plugin de IA para Obsidian o Logseq?',
@@ -988,7 +991,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'logseq-copilot: una extensión de Chrome/Firefox, no un plugin de Obsidian — añade chat con IA y resumen de páginas web a Logseq',
           'BMO Chatbot: una barra lateral de chat ligera limitada a la nota abierta actualmente',
         ],
-        updatedDate: '2026-09',
+        updatedDate: '2026-12',
       },
       pt: {
         question: 'Qual é o melhor plugin de IA para Obsidian ou Logseq?',
@@ -1000,7 +1003,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'logseq-copilot: uma extensão de Chrome/Firefox, não um plugin do Obsidian — adiciona chat com IA e resumo de páginas web ao Logseq',
           'BMO Chatbot: uma barra lateral de chat leve limitada à nota aberta no momento',
         ],
-        updatedDate: '2026-09',
+        updatedDate: '2026-12',
       },
       ar: {
         question: 'ما هو أفضل إضافة ذكاء اصطناعي لتطبيق Obsidian أو Logseq؟',
@@ -1012,7 +1015,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'logseq-copilot: ملحق متصفح Chrome/Firefox، وليس إضافة Obsidian — يضيف دردشة ذكاء اصطناعي وتلخيص صفحات الويب إلى Logseq',
           'BMO Chatbot: شريط دردشة خفيف مقتصر على الملاحظة المفتوحة حاليًا',
         ],
-        updatedDate: '2026-09',
+        updatedDate: '2026-12',
       },
       ko: {
         question: 'Obsidian이나 Logseq에 가장 좋은 AI 플러그인은 무엇입니까?',
@@ -1024,7 +1027,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'logseq-copilot: Obsidian 플러그인이 아닌 Chrome/Firefox 확장 프로그램 — Logseq에 AI 채팅과 웹페이지 요약 기능 추가',
           'BMO Chatbot: 현재 열려 있는 노트에 한정된 가벼운 채팅 사이드바',
         ],
-        updatedDate: '2026-09',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -1054,7 +1057,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           '**Smart Connections** (Obsidian) : trouve les notes liées sémantiquement pendant l\'écriture, avec un panneau de chat qui se réfère à votre coffre.',
-          '**Copilot for Obsidian** (Obsidian) : panneau de chat multi-fournisseurs avec un mode Vault QA qui récupère des réponses dans tout le coffre.',
+          '**Copilot for Obsidian** (Obsidian) : panneau de chat multi-fournisseurs avec un mode Vault QA qui récupère des réponses dans tout le coffre. Note de version : depuis Copilot for Obsidian 4.0 (août 2026), Vault QA n’est plus un mode distinct. Copilot Chat, basé sur des agents, fouille votre coffre ; dans Quick Chat, la recherche automatique dans le coffre exige Copilot Plus. Lorsque cet article parle du mode Vault QA, il s’agit de cette recherche dans le coffre.',
           '**Text Generator** (Obsidian) : génère et insère du texte IA directement dans une note à l\'aide de modèles personnalisables.',
           '**logseq-copilot** (extension de navigateur, pas Obsidian) : ajoute un panneau latéral de chat IA à Logseq et peut résumer une page web consultée directement dans vos notes.',
           '**BMO Chatbot** (Obsidian) : une barre latérale de chat légère pour dialoguer avec un modèle local ou cloud en s\'appuyant sur la note ouverte.',
@@ -1072,7 +1075,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Extensions Obsidian couvertes ici : Smart Connections, Copilot for Obsidian, Text Generator et BMO Chatbot — toutes installées depuis Obsidian.",
           "Outil Logseq couvert ici : logseq-copilot, installé comme extension de navigateur Chrome ou Firefox, pas via le système d'extensions propre à Logseq.",
           "Aucun des cinq outils n'est développé par l'équipe cœur d'Obsidian ou de Logseq — ce sont tous des projets indépendants, maintenus par la communauté.",
-          "Les cinq sont des projets open source gratuits, que vous pouvez inspecter sur leur dépôt GitHub public avant installation.",
+          "Les cinq publient leur code sur GitHub et proposent une version gratuite. Smart Connections est « source-available » sous sa propre licence, et non sous une licence open source OSI ; comme Copilot for Obsidian, il vend aussi des options ou formules payantes.",
         ],
         note: "Les cinq outils ne s'excluent pas mutuellement. La plupart des utilisateurs Obsidian qui veulent des fonctions IA finissent par utiliser ensemble deux ou trois des quatre extensions côté Obsidian, chacune couvrant un rôle différent plutôt que de se concurrencer.",
       },
@@ -1117,7 +1120,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       copilotForObsidian: {
         id: 'copilot-for-obsidian',
         title: 'À quoi sert Copilot for Obsidian — et à quoi ne sert-il pas ?',
-        content: "**Copilot for Obsidian est une extension de chat qui ajoute une barre latérale conversationnelle prenant en charge plusieurs fournisseurs IA, ainsi qu'un mode Vault QA qui récupère les passages pertinents dans tout votre coffre pour répondre à une question.** Elle prend en charge la connexion à des fournisseurs tels qu'OpenAI, Anthropic, Google et Azure, ainsi que des modèles locaux via Ollama ou LM Studio, pour ne pas vous enfermer chez un seul éditeur. Au-delà du chat libre, elle prend aussi en charge des modèles de prompt personnalisés et des commandes déclenchables sur du texte sélectionné ou la note active.",
+        content: "**Copilot for Obsidian est une extension de chat qui ajoute une barre latérale conversationnelle prenant en charge plusieurs fournisseurs IA, ainsi qu'un mode Vault QA qui récupère les passages pertinents dans tout votre coffre pour répondre à une question.** Elle prend en charge la connexion à des fournisseurs tels qu'OpenAI, Anthropic, Google et Azure, ainsi que des modèles locaux via Ollama ou LM Studio, pour ne pas vous enfermer chez un seul éditeur. Au-delà du chat libre, elle prend aussi en charge des modèles de prompt personnalisés et des commandes déclenchables sur du texte sélectionné ou la note active. Note de version : depuis Copilot for Obsidian 4.0 (août 2026), Vault QA n’est plus un mode distinct. Copilot Chat, basé sur des agents, fouille votre coffre ; dans Quick Chat, la recherche automatique dans le coffre exige Copilot Plus. Lorsque cet article parle du mode Vault QA, il s’agit de cette recherche dans le coffre.",
         subsections: [
           {
             title: 'Utilisez Copilot for Obsidian si',
@@ -1190,7 +1193,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       bmoChatbot: {
         id: 'bmo-chatbot',
         title: 'À quoi sert BMO Chatbot — et à quoi ne sert-il pas ?',
-        content: "**BMO Chatbot est une extension Obsidian légère qui ajoute une barre latérale de chat pour dialoguer avec un modèle local ou cloud, en s'appuyant sur la note actuellement ouverte comme contexte de référence.** Elle prend en charge des modèles locaux via Ollama et LM Studio ainsi que plusieurs fournisseurs cloud, et privilégie une configuration réduite et axée sur la confidentialité plutôt qu'une large surface de fonctionnalités. Elle ne construit pas d'index d'embeddings à l'échelle du coffre et n'offre pas de génération pilotée par modèles — son périmètre est délibérément plus restreint que celui de Copilot for Obsidian ou Smart Connections.",
+        content: "**BMO Chatbot est une extension Obsidian légère qui ajoute une barre latérale de chat pour dialoguer avec un modèle local ou cloud, en s'appuyant sur la note actuellement ouverte comme contexte de référence.** Elle prend en charge des modèles locaux via Ollama et LM Studio ainsi que plusieurs fournisseurs cloud, et privilégie une configuration réduite et axée sur la confidentialité plutôt qu'une large surface de fonctionnalités. Elle ne construit pas d'index d'embeddings à l'échelle du coffre et n'offre pas de génération pilotée par modèles — son périmètre est délibérément plus restreint que celui de Copilot for Obsidian ou Smart Connections. BMO Chatbot n’a plus publié de version depuis juillet 2024 (dernière mise à jour du dépôt en septembre 2024) : vérifiez qu’il fonctionne encore avec votre version d’Obsidian.",
         subsections: [
           {
             title: 'Utilisez BMO Chatbot si',
@@ -1264,12 +1267,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Quelles sont les limites de ces extensions ?',
         content: "Chaque outil a des limites réelles qu'il vaut mieux nommer directement plutôt que passer sous silence, quel que soit celui que vous choisissez.",
         items: [
-          "Aucun des cinq outils n'est officiellement construit ou maintenu par les équipes cœur d'Obsidian ou de Logseq — ce sont des projets open source indépendants, maintenus par la communauté, et leur maintenance à long terme dépend de leurs mainteneurs respectifs.",
+          "Aucun des cinq outils n'est officiellement construit ou maintenu par les équipes cœur d'Obsidian ou de Logseq — ce sont des projets indépendants, maintenus par la communauté, et leur maintenance à long terme dépend de leurs mainteneurs respectifs. BMO Chatbot n’a plus publié de version depuis juillet 2024 (dernière mise à jour du dépôt en septembre 2024) : vérifiez qu’il fonctionne encore avec votre version d’Obsidian.",
           "Cet article n'a pas mesuré de façon indépendante la vitesse de réponse, la précision de récupération ou la qualité des résultats des cinq outils, et n'affirme pas la supériorité technique de l'un sur l'autre.",
           "Les connexions aux fournisseurs cloud (OpenAI, Anthropic, Google, Azure et autres) exigent votre propre compte et votre propre clé API chez ce fournisseur, facturés directement à vous — aucune de ces extensions n'inclut d'usage cloud gratuit intégré.",
           "L'usage de modèles locaux via Ollama ou LM Studio exige d'installer et de faire tourner cet outil séparé vous-même ; aucune des cinq extensions n'intègre son propre moteur d'inférence local, en dehors du modèle d'embedding de Smart Connections.",
           "logseq-copilot dépend de votre navigateur et d'un graphe Logseq en cours d'exécution — il ne fonctionne pas comme un outil autonome.",
-          "Cet article ne fournit aucune information vérifiée de façon indépendante sur les prix, le nombre de téléchargements ou les versions pour aucun des cinq projets — consultez le dépôt public de chaque projet pour les détails actuels.",
+          "Hormis les notes de version ci-dessus : Cet article ne fournit aucune information vérifiée de façon indépendante sur les prix, le nombre de téléchargements ou les versions pour aucun des cinq projets — consultez le dépôt public de chaque projet pour les détails actuels.",
         ],
         note: "Si l'un de ces manques est décisif pour votre usage, vérifiez les détails actuels directement sur le dépôt GitHub de chaque projet, listé dans le tableau comparatif ci-dessus, avant de l'adopter.",
       },
@@ -1285,7 +1288,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'Que fait BMO Chatbot ?', a: "BMO Chatbot est une barre latérale de chat Obsidian légère pour dialoguer avec un modèle local ou cloud, en utilisant la note actuellement ouverte comme contexte de référence. C'est une alternative plus légère à Copilot for Obsidian pour les utilisateurs qui veulent surtout un chat sur une seule note." },
           { q: 'Puis-je utiliser plusieurs extensions IA à la fois dans Obsidian ?', a: "Oui. Ces extensions ne s'excluent pas mutuellement — de nombreux utilisateurs font tourner Smart Connections aux côtés de Copilot for Obsidian ou de Text Generator, chacune couvrant un rôle différent plutôt que de se concurrencer." },
           { q: 'Ces extensions envoient-elles mes notes dans le cloud ?', a: "Seulement si vous les configurez pour utiliser un fournisseur cloud. Smart Connections est livré avec un modèle d'embedding local intégré ne nécessitant aucune clé API externe, et les autres outils prennent tous en charge des modèles locaux via Ollama ou LM Studio comme alternative aux fournisseurs cloud — mais utiliser un fournisseur cloud envoie bien le contenu de note concerné à ce fournisseur pour traitement." },
-          { q: 'Qu\'est-ce que le mode Vault QA dans Copilot for Obsidian ?', a: "Vault QA est un mode de récupération de Copilot for Obsidian qui recherche dans tout votre coffre les passages pertinents pour une question et les utilise pour générer une réponse, plutôt que de se référer uniquement à la note que vous avez ouverte." },
+          { q: 'Qu\'est-ce que le mode Vault QA dans Copilot for Obsidian ?', a: "Note de version : depuis Copilot for Obsidian 4.0 (août 2026), Vault QA n’est plus un mode distinct. Copilot Chat, basé sur des agents, fouille votre coffre ; dans Quick Chat, la recherche automatique dans le coffre exige Copilot Plus. Lorsque cet article parle du mode Vault QA, il s’agit de cette recherche dans le coffre. Vault QA est un mode de récupération de Copilot for Obsidian qui recherche dans tout votre coffre les passages pertinents pour une question et les utilise pour générer une réponse, plutôt que de se référer uniquement à la note que vous avez ouverte." },
           { q: 'Quelle extension installer en premier ?', a: "Si vous utilisez Obsidian et hésitez sur où commencer, Smart Connections est un premier choix raisonnable — il fonctionne sans configuration grâce à son propre modèle d'embedding local intégré. Si vous utilisez Logseq à la place, logseq-copilot est le seul outil de cette comparaison conçu pour lui." },
         ],
       },
@@ -1319,7 +1322,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       url: 'https://www.promptquorum.com/fr/power-local-llm/obsidian-logseq-ai-plugins',
       inLanguage: 'fr',
       datePublished: '2026-09-05',
-      dateModified: '2026-09-05',
+      dateModified: '2026-12-13',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       educationalLevel: 'Intermediate',
@@ -1337,9 +1340,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     },
   },
   es: {
-    freshness_tier: 'evergreen',
+    freshness_tier: 'semi_annual',
+    next_refresh_due: '2027-06-13',
     publishDate: '2026-09-05',
-    dateModified: '2026-09-05',
+    dateModified: '2026-12-13',
     designSkin: 'hub',
     theme: 'Productivity & Knowledge Tools',
     title: 'Plugins de IA para Toma de Notas en Obsidian y Logseq, Comparados',
@@ -1358,7 +1362,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'BMO Chatbot Obsidian',
       'mejores plugins de IA para tomar notas',
     ],
-    leadAnswerBlock: '**Cinco herramientas creadas por la comunidad cubren la mayoría de las necesidades de toma de notas con IA en Obsidian y Logseq, y cada una hace un trabajo distinto.** Smart Connections encuentra notas semánticamente relacionadas mientras escribes. Copilot for Obsidian añade un panel de chat que puede responder preguntas sobre toda tu bóveda. Text Generator inserta texto generado por IA en una nota usando plantillas reutilizables. logseq-copilot es una extensión de navegador para Chrome/Firefox — no un plugin de Obsidian — que añade un panel de chat de IA junto a Logseq y puede resumir una página web directamente en tu grafo. BMO Chatbot es una barra lateral de chat ligera que hace referencia solo a la nota que tienes abierta en ese momento. Ninguna requiere por defecto una cuenta en la nube: las cinco admiten conectarse a un ejecutor de modelos local como Ollama o LM Studio, además de proveedores de API en la nube.',
+    leadAnswerBlock: '**Cinco herramientas creadas por la comunidad cubren la mayoría de las necesidades de toma de notas con IA en Obsidian y Logseq, y cada una hace un trabajo distinto.** Smart Connections encuentra notas semánticamente relacionadas mientras escribes. Copilot for Obsidian añade un panel de chat que puede responder preguntas sobre toda tu bóveda. Text Generator inserta texto generado por IA en una nota usando plantillas reutilizables. logseq-copilot es una extensión de navegador para Chrome/Firefox — no un plugin de Obsidian — que añade un panel de chat de IA junto a Logseq y puede resumir una página web directamente en tu grafo. BMO Chatbot es una barra lateral de chat ligera que hace referencia solo a la nota que tienes abierta en ese momento. Ninguna requiere por defecto una cuenta en la nube: las cinco admiten conectarse a un ejecutor de modelos local como Ollama o LM Studio, además de proveedores de API en la nube. Nota de versión: desde Copilot for Obsidian 4.0 (agosto de 2026), Vault QA ya no es un modo aparte. Copilot Chat, basado en agentes, busca en tu bóveda; en Quick Chat, la recuperación automática requiere Copilot Plus. Donde este artículo dice modo Vault QA, se refiere a esta búsqueda en la bóveda.',
     quickAnswerTop: {
       en: {
         question: 'What is the best AI plugin for Obsidian or Logseq notes?',
@@ -1370,7 +1374,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'logseq-copilot: a Chrome/Firefox extension, not an Obsidian plugin — adds AI chat and web-page summarization to Logseq',
           'BMO Chatbot: a lightweight chat sidebar scoped to the currently open note',
         ],
-        updatedDate: '2026-09',
+        updatedDate: '2026-12',
       },
       de: {
         question: 'Was ist das beste KI-Plugin für Obsidian oder Logseq?',
@@ -1382,7 +1386,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'logseq-copilot: eine Chrome/Firefox-Erweiterung, kein Obsidian-Plugin — bringt KI-Chat und Webseiten-Zusammenfassung zu Logseq',
           'BMO Chatbot: eine leichte Chat-Seitenleiste, die sich auf die geöffnete Notiz bezieht',
         ],
-        updatedDate: '2026-09',
+        updatedDate: '2026-12',
       },
       fr: {
         question: 'Quel est le meilleur plugin IA pour Obsidian ou Logseq ?',
@@ -1394,7 +1398,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "logseq-copilot : une extension Chrome/Firefox, pas un plugin Obsidian — ajoute un chat IA et le résumé de pages web à Logseq",
           'BMO Chatbot : une barre latérale de chat légère limitée à la note actuellement ouverte',
         ],
-        updatedDate: '2026-09',
+        updatedDate: '2026-12',
       },
       ja: {
         question: 'ObsidianやLogseq向けの最適なAIプラグインは何ですか?',
@@ -1406,7 +1410,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'logseq-copilot: Obsidianプラグインではなく、Chrome/Firefox拡張機能 — LogseqにAIチャットとWebページ要約を追加',
           'BMO Chatbot: 現在開いているノートに限定した軽量チャットサイドバー',
         ],
-        updatedDate: '2026-09',
+        updatedDate: '2026-12',
       },
       zh: {
         question: 'Obsidian 或 Logseq 最好的 AI 插件是什么?',
@@ -1418,7 +1422,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'logseq-copilot：Chrome/Firefox 扩展程序，不是 Obsidian 插件——为 Logseq 添加 AI 聊天和网页摘要功能',
           'BMO Chatbot：仅针对当前打开笔记的轻量聊天侧边栏',
         ],
-        updatedDate: '2026-09',
+        updatedDate: '2026-12',
       },
       es: {
         question: '¿Cuál es el mejor plugin de IA para Obsidian o Logseq?',
@@ -1430,7 +1434,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'logseq-copilot: una extensión de Chrome/Firefox, no un plugin de Obsidian — añade chat con IA y resumen de páginas web a Logseq',
           'BMO Chatbot: una barra lateral de chat ligera limitada a la nota abierta actualmente',
         ],
-        updatedDate: '2026-09',
+        updatedDate: '2026-12',
       },
       pt: {
         question: 'Qual é o melhor plugin de IA para Obsidian ou Logseq?',
@@ -1442,7 +1446,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'logseq-copilot: uma extensão de Chrome/Firefox, não um plugin do Obsidian — adiciona chat com IA e resumo de páginas web ao Logseq',
           'BMO Chatbot: uma barra lateral de chat leve limitada à nota aberta no momento',
         ],
-        updatedDate: '2026-09',
+        updatedDate: '2026-12',
       },
       ar: {
         question: 'ما هو أفضل إضافة ذكاء اصطناعي لتطبيق Obsidian أو Logseq؟',
@@ -1454,7 +1458,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'logseq-copilot: ملحق متصفح Chrome/Firefox، وليس إضافة Obsidian — يضيف دردشة ذكاء اصطناعي وتلخيص صفحات الويب إلى Logseq',
           'BMO Chatbot: شريط دردشة خفيف مقتصر على الملاحظة المفتوحة حاليًا',
         ],
-        updatedDate: '2026-09',
+        updatedDate: '2026-12',
       },
       ko: {
         question: 'Obsidian이나 Logseq에 가장 좋은 AI 플러그인은 무엇입니까?',
@@ -1466,7 +1470,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'logseq-copilot: Obsidian 플러그인이 아닌 Chrome/Firefox 확장 프로그램 — Logseq에 AI 채팅과 웹페이지 요약 기능 추가',
           'BMO Chatbot: 현재 열려 있는 노트에 한정된 가벼운 채팅 사이드바',
         ],
-        updatedDate: '2026-09',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -1496,7 +1500,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           '**Smart Connections** (Obsidian): encuentra notas semánticamente relacionadas mientras escribes, además de un panel de chat que hace referencia a tu bóveda.',
-          '**Copilot for Obsidian** (Obsidian): panel de chat compatible con varios proveedores y un modo Vault QA que recupera respuestas de toda tu bóveda.',
+          '**Copilot for Obsidian** (Obsidian): panel de chat compatible con varios proveedores y un modo Vault QA que recupera respuestas de toda tu bóveda. Nota de versión: desde Copilot for Obsidian 4.0 (agosto de 2026), Vault QA ya no es un modo aparte. Copilot Chat, basado en agentes, busca en tu bóveda; en Quick Chat, la recuperación automática requiere Copilot Plus. Donde este artículo dice modo Vault QA, se refiere a esta búsqueda en la bóveda.',
           '**Text Generator** (Obsidian): genera e inserta texto de IA directamente en una nota usando plantillas personalizables.',
           '**logseq-copilot** (extensión de navegador, no Obsidian): añade un panel lateral de chat de IA a Logseq y puede resumir una página web que estás navegando directamente en tus notas.',
           '**BMO Chatbot** (Obsidian): una barra lateral de chat ligera para hablar con un modelo local o en la nube mientras haces referencia a la nota que tienes abierta.',
@@ -1514,7 +1518,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Plugins de Obsidian en esta guía: Smart Connections, Copilot for Obsidian, Text Generator y BMO Chatbot — todos instalados desde dentro de Obsidian.',
           'Herramienta para Logseq en esta guía: logseq-copilot, instalada como extensión de navegador de Chrome o Firefox, no a través del propio sistema de plugins de Logseq.',
           'Ninguna de estas cinco herramientas está hecha por el equipo principal de Obsidian ni de Logseq — todas son proyectos independientes mantenidos por la comunidad.',
-          'Las cinco son proyectos gratuitos y de código abierto que puedes inspeccionar en sus repositorios públicos de GitHub antes de instalarlas.',
+          'Los cinco publican su código en GitHub y tienen una versión gratuita. Smart Connections es «source-available» con licencia propia, no con una licencia de código abierto OSI; al igual que Copilot for Obsidian, también vende complementos o planes de pago.',
         ],
         note: 'Las cinco herramientas no son mutuamente excluyentes. La mayoría de los usuarios de Obsidian que quieren funciones de IA terminan usando dos o tres de los cuatro plugins del lado de Obsidian a la vez, ya que cada uno cubre un trabajo distinto en lugar de competir por hacer lo mismo.',
       },
@@ -1559,7 +1563,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       copilotForObsidian: {
         id: 'copilot-for-obsidian',
         title: '¿Para Qué Sirve Copilot for Obsidian — Y Para Qué No?',
-        content: '**Copilot for Obsidian es un plugin de chat que añade una barra lateral conversacional compatible con varios proveedores de IA, además de un modo Vault QA que recupera pasajes relevantes de toda tu bóveda para responder una pregunta.** Admite conexión con proveedores como OpenAI, Anthropic, Google y Azure, así como modelos locales mediante Ollama o LM Studio, de modo que no quedas atado a un único proveedor. Más allá del chat abierto, también admite plantillas de prompt personalizadas y comandos que puedes activar sobre texto seleccionado o la nota activa.',
+        content: '**Copilot for Obsidian es un plugin de chat que añade una barra lateral conversacional compatible con varios proveedores de IA, además de un modo Vault QA que recupera pasajes relevantes de toda tu bóveda para responder una pregunta.** Admite conexión con proveedores como OpenAI, Anthropic, Google y Azure, así como modelos locales mediante Ollama o LM Studio, de modo que no quedas atado a un único proveedor. Más allá del chat abierto, también admite plantillas de prompt personalizadas y comandos que puedes activar sobre texto seleccionado o la nota activa. Nota de versión: desde Copilot for Obsidian 4.0 (agosto de 2026), Vault QA ya no es un modo aparte. Copilot Chat, basado en agentes, busca en tu bóveda; en Quick Chat, la recuperación automática requiere Copilot Plus. Donde este artículo dice modo Vault QA, se refiere a esta búsqueda en la bóveda.',
         subsections: [
           {
             title: 'Usa Copilot for Obsidian si',
@@ -1632,7 +1636,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       bmoChatbot: {
         id: 'bmo-chatbot',
         title: '¿Para Qué Sirve BMO Chatbot — Y Para Qué No?',
-        content: '**BMO Chatbot es un plugin ligero de Obsidian que añade una barra lateral de chat para hablar con un modelo local o en la nube, con la nota abierta en ese momento disponible como contexto de referencia.** Admite modelos locales mediante Ollama y LM Studio, así como varios proveedores en la nube, y prioriza una configuración pequeña centrada en la privacidad frente a una gran superficie de funciones. No construye un índice de embeddings de toda la bóveda ni ofrece generación basada en plantillas — su alcance es deliberadamente más reducido que el de Copilot for Obsidian o Smart Connections.',
+        content: '**BMO Chatbot es un plugin ligero de Obsidian que añade una barra lateral de chat para hablar con un modelo local o en la nube, con la nota abierta en ese momento disponible como contexto de referencia.** Admite modelos locales mediante Ollama y LM Studio, así como varios proveedores en la nube, y prioriza una configuración pequeña centrada en la privacidad frente a una gran superficie de funciones. No construye un índice de embeddings de toda la bóveda ni ofrece generación basada en plantillas — su alcance es deliberadamente más reducido que el de Copilot for Obsidian o Smart Connections. BMO Chatbot no publica versiones desde julio de 2024 (última actualización del repositorio en septiembre de 2024): comprueba que siga funcionando con tu versión de Obsidian.',
         subsections: [
           {
             title: 'Usa BMO Chatbot si',
@@ -1706,12 +1710,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '¿Cuáles Son las Limitaciones de Estos Plugins?',
         content: 'Cada herramienta tiene límites reales que vale la pena nombrar directamente en lugar de pasarlos por alto, elijas la que elijas.',
         items: [
-          'Ninguna de estas cinco herramientas está construida ni mantenida oficialmente por los equipos principales de Obsidian o Logseq — son proyectos independientes de código abierto mantenidos por la comunidad, y su mantenimiento a largo plazo depende de sus mantenedores individuales.',
+          'Ninguna de estas cinco herramientas está construida ni mantenida oficialmente por los equipos principales de Obsidian o Logseq — son proyectos independientes mantenidos por la comunidad, y su mantenimiento a largo plazo depende de sus mantenedores individuales. BMO Chatbot no publica versiones desde julio de 2024 (última actualización del repositorio en septiembre de 2024): comprueba que siga funcionando con tu versión de Obsidian.',
           'Este artículo no ha realizado un benchmark independiente de la velocidad de respuesta, la precisión de recuperación ni la calidad de salida entre las cinco herramientas, y no afirma que una sea técnicamente superior a otra.',
           'Las conexiones a proveedores en la nube (OpenAI, Anthropic, Google, Azure y otros) requieren tu propia cuenta y clave de API con ese proveedor, facturada directamente a ti — ninguno de estos plugins incluye uso gratuito en la nube.',
           'El uso de modelos locales mediante Ollama o LM Studio requiere instalar y ejecutar tú mismo esa herramienta aparte; ninguno de estos cinco plugins incluye su propio motor de inferencia local más allá del modelo de embeddings de Smart Connections.',
           'logseq-copilot depende de tu navegador y de un grafo de Logseq en ejecución — no funciona como herramienta independiente.',
-          'Este artículo no incluye información sobre precios, número de descargas ni versiones verificada de forma independiente para ninguno de los cinco proyectos — consulta el repositorio público de cada proyecto para conocer los detalles actuales.',
+          'Aparte de las notas de versión anteriores: Este artículo no incluye información sobre precios, número de descargas ni versiones verificada de forma independiente para ninguno de los cinco proyectos — consulta el repositorio público de cada proyecto para conocer los detalles actuales.',
         ],
         note: 'Si alguna de estas carencias es determinante para tu flujo de trabajo, verifica los detalles actuales directamente en el repositorio de GitHub de cada proyecto, listado en la tabla comparativa anterior, antes de adoptarlo.',
       },
@@ -1727,7 +1731,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: '¿Qué hace BMO Chatbot?', a: 'BMO Chatbot es una barra lateral de chat ligera de Obsidian para hablar con un modelo local o en la nube, usando la nota abierta en ese momento como contexto de referencia. Es una alternativa más pequeña a Copilot for Obsidian para usuarios que principalmente quieren chat sobre una sola nota.' },
           { q: '¿Puedo usar varios plugins de IA en Obsidian a la vez?', a: 'Sí. Estos plugins no son mutuamente excluyentes — muchos usuarios ejecutan Smart Connections junto con Copilot for Obsidian o Text Generator, ya que cada uno cubre un trabajo distinto en lugar de competir por hacer lo mismo.' },
           { q: '¿Estos plugins envían mis notas a la nube?', a: 'Solo si los configuras para usar un proveedor en la nube. Smart Connections viene con un modelo de embeddings local integrado que no requiere ninguna clave de API externa, y las demás herramientas admiten modelos locales mediante Ollama o LM Studio como alternativa a los proveedores en la nube — pero usar un proveedor en la nube sí envía el contenido relevante de la nota a ese proveedor para su procesamiento.' },
-          { q: '¿Qué es el modo Vault QA en Copilot for Obsidian?', a: 'Vault QA es un modo de recuperación en Copilot for Obsidian que busca en toda tu bóveda pasajes relevantes para una pregunta y los usa para generar una respuesta, en lugar de hacer referencia solo a la única nota que tienes abierta.' },
+          { q: '¿Qué es el modo Vault QA en Copilot for Obsidian?', a: 'Nota de versión: desde Copilot for Obsidian 4.0 (agosto de 2026), Vault QA ya no es un modo aparte. Copilot Chat, basado en agentes, busca en tu bóveda; en Quick Chat, la recuperación automática requiere Copilot Plus. Donde este artículo dice modo Vault QA, se refiere a esta búsqueda en la bóveda. Vault QA es un modo de recuperación en Copilot for Obsidian que busca en toda tu bóveda pasajes relevantes para una pregunta y los usa para generar una respuesta, en lugar de hacer referencia solo a la única nota que tienes abierta.' },
           { q: '¿Qué plugin debería instalar primero?', a: 'Si usas Obsidian y no sabes por dónde empezar, Smart Connections es una primera instalación razonable — funciona sin ninguna configuración usando su propio modelo de embeddings local integrado. Si usas Logseq en su lugar, logseq-copilot es la única herramienta de esta comparación construida para él.' },
         ],
       },
@@ -1761,7 +1765,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       url: 'https://www.promptquorum.com/es/power-local-llm/obsidian-logseq-ai-plugins',
       inLanguage: 'es',
       datePublished: '2026-09-05',
-      dateModified: '2026-09-05',
+      dateModified: '2026-12-13',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       educationalLevel: 'Intermediate',
@@ -1779,9 +1783,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     },
   },
   pt: {
-    freshness_tier: 'evergreen',
+    freshness_tier: 'semi_annual',
+    next_refresh_due: '2027-06-13',
     publishDate: '2026-09-05',
-    dateModified: '2026-09-05',
+    dateModified: '2026-12-13',
     designSkin: 'hub',
     theme: 'Productivity & Knowledge Tools',
     title: 'Plugins de IA para Anotações no Obsidian e Logseq, Comparados',
@@ -1800,7 +1805,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'BMO Chatbot Obsidian',
       'melhores plugins de IA para anotações',
     ],
-    leadAnswerBlock: '**Cinco ferramentas criadas pela comunidade cobrem a maior parte das necessidades de IA para anotações no Obsidian e no Logseq, e cada uma faz um trabalho diferente.** O Smart Connections encontra notas semanticamente relacionadas enquanto você escreve. O Copilot for Obsidian adiciona um painel de chat que responde perguntas sobre todo o seu cofre. O Text Generator insere texto escrito por IA em uma nota usando modelos reutilizáveis. O logseq-copilot é uma extensão de navegador para Chrome/Firefox — não um plugin do Obsidian — que adiciona um painel de chat de IA ao lado do Logseq e pode resumir uma página web diretamente no seu grafo. O BMO Chatbot é uma barra lateral de chat leve que faz referência apenas à nota que você tem aberta no momento. Nenhum deles exige uma conta na nuvem por padrão: todos os cinco oferecem suporte à conexão com um executor de modelo local, como o Ollama ou o LM Studio, além de provedores de API na nuvem.',
+    leadAnswerBlock: '**Cinco ferramentas criadas pela comunidade cobrem a maior parte das necessidades de IA para anotações no Obsidian e no Logseq, e cada uma faz um trabalho diferente.** O Smart Connections encontra notas semanticamente relacionadas enquanto você escreve. O Copilot for Obsidian adiciona um painel de chat que responde perguntas sobre todo o seu cofre. O Text Generator insere texto escrito por IA em uma nota usando modelos reutilizáveis. O logseq-copilot é uma extensão de navegador para Chrome/Firefox — não um plugin do Obsidian — que adiciona um painel de chat de IA ao lado do Logseq e pode resumir uma página web diretamente no seu grafo. O BMO Chatbot é uma barra lateral de chat leve que faz referência apenas à nota que você tem aberta no momento. Nenhum deles exige uma conta na nuvem por padrão: todos os cinco oferecem suporte à conexão com um executor de modelo local, como o Ollama ou o LM Studio, além de provedores de API na nuvem. Nota de versão: desde o Copilot for Obsidian 4.0 (agosto de 2026), o Vault QA deixou de ser um modo separado. O Copilot Chat, baseado em agentes, pesquisa o seu cofre; no Quick Chat, a recuperação automática exige o Copilot Plus. Quando este artigo fala em modo Vault QA, refere-se a essa busca no cofre.',
     quickAnswerTop: {
       en: {
         question: 'What is the best AI plugin for Obsidian or Logseq notes?',
@@ -1812,7 +1817,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'logseq-copilot: a Chrome/Firefox extension, not an Obsidian plugin — adds AI chat and web-page summarization to Logseq',
           'BMO Chatbot: a lightweight chat sidebar scoped to the currently open note',
         ],
-        updatedDate: '2026-09',
+        updatedDate: '2026-12',
       },
       de: {
         question: 'Was ist das beste KI-Plugin für Obsidian oder Logseq?',
@@ -1824,7 +1829,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'logseq-copilot: eine Chrome/Firefox-Erweiterung, kein Obsidian-Plugin — bringt KI-Chat und Webseiten-Zusammenfassung zu Logseq',
           'BMO Chatbot: eine leichte Chat-Seitenleiste, die sich auf die geöffnete Notiz bezieht',
         ],
-        updatedDate: '2026-09',
+        updatedDate: '2026-12',
       },
       fr: {
         question: 'Quel est le meilleur plugin IA pour Obsidian ou Logseq ?',
@@ -1836,7 +1841,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "logseq-copilot : une extension Chrome/Firefox, pas un plugin Obsidian — ajoute un chat IA et le résumé de pages web à Logseq",
           'BMO Chatbot : une barre latérale de chat légère limitée à la note actuellement ouverte',
         ],
-        updatedDate: '2026-09',
+        updatedDate: '2026-12',
       },
       ja: {
         question: 'ObsidianやLogseq向けの最適なAIプラグインは何ですか?',
@@ -1848,7 +1853,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'logseq-copilot: Obsidianプラグインではなく、Chrome/Firefox拡張機能 — LogseqにAIチャットとWebページ要約を追加',
           'BMO Chatbot: 現在開いているノートに限定した軽量チャットサイドバー',
         ],
-        updatedDate: '2026-09',
+        updatedDate: '2026-12',
       },
       zh: {
         question: 'Obsidian 或 Logseq 最好的 AI 插件是什么?',
@@ -1860,7 +1865,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'logseq-copilot：Chrome/Firefox 扩展程序，不是 Obsidian 插件——为 Logseq 添加 AI 聊天和网页摘要功能',
           'BMO Chatbot：仅针对当前打开笔记的轻量聊天侧边栏',
         ],
-        updatedDate: '2026-09',
+        updatedDate: '2026-12',
       },
       es: {
         question: '¿Cuál es el mejor plugin de IA para Obsidian o Logseq?',
@@ -1872,7 +1877,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'logseq-copilot: una extensión de Chrome/Firefox, no un plugin de Obsidian — añade chat con IA y resumen de páginas web a Logseq',
           'BMO Chatbot: una barra lateral de chat ligera limitada a la nota abierta actualmente',
         ],
-        updatedDate: '2026-09',
+        updatedDate: '2026-12',
       },
       pt: {
         question: 'Qual é o melhor plugin de IA para Obsidian ou Logseq?',
@@ -1884,7 +1889,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'logseq-copilot: uma extensão de Chrome/Firefox, não um plugin do Obsidian — adiciona chat com IA e resumo de páginas web ao Logseq',
           'BMO Chatbot: uma barra lateral de chat leve limitada à nota aberta no momento',
         ],
-        updatedDate: '2026-09',
+        updatedDate: '2026-12',
       },
       ar: {
         question: 'ما هو أفضل إضافة ذكاء اصطناعي لتطبيق Obsidian أو Logseq؟',
@@ -1896,7 +1901,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'logseq-copilot: ملحق متصفح Chrome/Firefox، وليس إضافة Obsidian — يضيف دردشة ذكاء اصطناعي وتلخيص صفحات الويب إلى Logseq',
           'BMO Chatbot: شريط دردشة خفيف مقتصر على الملاحظة المفتوحة حاليًا',
         ],
-        updatedDate: '2026-09',
+        updatedDate: '2026-12',
       },
       ko: {
         question: 'Obsidian이나 Logseq에 가장 좋은 AI 플러그인은 무엇입니까?',
@@ -1908,7 +1913,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'logseq-copilot: Obsidian 플러그인이 아닌 Chrome/Firefox 확장 프로그램 — Logseq에 AI 채팅과 웹페이지 요약 기능 추가',
           'BMO Chatbot: 현재 열려 있는 노트에 한정된 가벼운 채팅 사이드바',
         ],
-        updatedDate: '2026-09',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -1938,7 +1943,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           '**Smart Connections** (Obsidian): encontra notas semanticamente relacionadas enquanto você escreve, além de um painel de chat que faz referência ao seu cofre.',
-          '**Copilot for Obsidian** (Obsidian): painel de chat com suporte a múltiplos provedores e um modo Vault QA que busca respostas em todo o seu cofre.',
+          '**Copilot for Obsidian** (Obsidian): painel de chat com suporte a múltiplos provedores e um modo Vault QA que busca respostas em todo o seu cofre. Nota de versão: desde o Copilot for Obsidian 4.0 (agosto de 2026), o Vault QA deixou de ser um modo separado. O Copilot Chat, baseado em agentes, pesquisa o seu cofre; no Quick Chat, a recuperação automática exige o Copilot Plus. Quando este artigo fala em modo Vault QA, refere-se a essa busca no cofre.',
           '**Text Generator** (Obsidian): gera e insere texto de IA diretamente em uma nota usando modelos personalizáveis.',
           '**logseq-copilot** (extensão de navegador, não Obsidian): adiciona um painel lateral de chat de IA ao Logseq e pode resumir uma página web que você está navegando diretamente nas suas notas.',
           '**BMO Chatbot** (Obsidian): uma barra lateral de chat leve para conversar com um modelo local ou na nuvem, tendo a nota aberta como referência.',
@@ -1956,7 +1961,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Plugins do Obsidian neste guia: Smart Connections, Copilot for Obsidian, Text Generator e BMO Chatbot — todos instalados de dentro do Obsidian.',
           'Ferramenta do Logseq neste guia: logseq-copilot, instalada como extensão de navegador do Chrome ou do Firefox, não pelo sistema de plugins do próprio Logseq.',
           'Nenhuma dessas cinco ferramentas é feita pela equipe principal do Obsidian ou do Logseq — todas são projetos independentes, mantidos pela comunidade.',
-          'Todas as cinco são projetos gratuitos e de código aberto, que você pode inspecionar em seus repositórios públicos no GitHub antes de instalar.',
+          'Os cinco publicam o código no GitHub e têm versão gratuita. O Smart Connections é “source-available” sob licença própria, e não sob uma licença open source da OSI; assim como o Copilot for Obsidian, também vende complementos ou planos pagos.',
         ],
         note: 'As cinco ferramentas não são mutuamente exclusivas. A maioria dos usuários do Obsidian que quer recursos de IA acaba usando duas ou três dos quatro plugins do lado Obsidian ao mesmo tempo, já que cada uma cobre um trabalho diferente, em vez de competir para fazer a mesma coisa.',
       },
@@ -2001,7 +2006,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       copilotForObsidian: {
         id: 'copilot-for-obsidian',
         title: 'Para que serve o Copilot for Obsidian — e para que não serve?',
-        content: '**O Copilot for Obsidian é um plugin de chat que adiciona uma barra lateral conversacional com suporte a múltiplos provedores de IA, além de um modo Vault QA que busca trechos relevantes em todo o seu cofre para responder a uma pergunta.** Ele oferece suporte à conexão com provedores como OpenAI, Anthropic, Google e Azure, assim como modelos locais via Ollama ou LM Studio, então você não fica preso a um único fornecedor. Além do chat aberto, ele também oferece suporte a modelos de prompt personalizados e comandos que você pode acionar sobre o texto selecionado ou a nota ativa.',
+        content: '**O Copilot for Obsidian é um plugin de chat que adiciona uma barra lateral conversacional com suporte a múltiplos provedores de IA, além de um modo Vault QA que busca trechos relevantes em todo o seu cofre para responder a uma pergunta.** Ele oferece suporte à conexão com provedores como OpenAI, Anthropic, Google e Azure, assim como modelos locais via Ollama ou LM Studio, então você não fica preso a um único fornecedor. Além do chat aberto, ele também oferece suporte a modelos de prompt personalizados e comandos que você pode acionar sobre o texto selecionado ou a nota ativa. Nota de versão: desde o Copilot for Obsidian 4.0 (agosto de 2026), o Vault QA deixou de ser um modo separado. O Copilot Chat, baseado em agentes, pesquisa o seu cofre; no Quick Chat, a recuperação automática exige o Copilot Plus. Quando este artigo fala em modo Vault QA, refere-se a essa busca no cofre.',
         subsections: [
           {
             title: 'Use o Copilot for Obsidian se',
@@ -2074,7 +2079,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       bmoChatbot: {
         id: 'bmo-chatbot',
         title: 'Para que serve o BMO Chatbot — e para que não serve?',
-        content: '**O BMO Chatbot é um plugin leve do Obsidian que adiciona uma barra lateral de chat para conversar com um modelo local ou na nuvem, com a nota aberta no momento disponível como contexto de referência.** Ele oferece suporte a modelos locais via Ollama e LM Studio, além de vários provedores na nuvem, e prioriza uma configuração menor e com foco em privacidade, em vez de um grande conjunto de recursos. Ele não cria um índice de embeddings de todo o cofre e não oferece geração orientada por modelos — seu escopo é deliberadamente mais estreito do que o do Copilot for Obsidian ou do Smart Connections.',
+        content: '**O BMO Chatbot é um plugin leve do Obsidian que adiciona uma barra lateral de chat para conversar com um modelo local ou na nuvem, com a nota aberta no momento disponível como contexto de referência.** Ele oferece suporte a modelos locais via Ollama e LM Studio, além de vários provedores na nuvem, e prioriza uma configuração menor e com foco em privacidade, em vez de um grande conjunto de recursos. Ele não cria um índice de embeddings de todo o cofre e não oferece geração orientada por modelos — seu escopo é deliberadamente mais estreito do que o do Copilot for Obsidian ou do Smart Connections. O BMO Chatbot não lança versões desde julho de 2024 (última atualização do repositório em setembro de 2024): verifique se ainda funciona com a sua versão do Obsidian.',
         subsections: [
           {
             title: 'Use o BMO Chatbot se',
@@ -2148,12 +2153,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Quais são as limitações desses plugins?',
         content: 'Cada ferramenta tem limitações reais que vale a pena nomear diretamente, em vez de ignorar, qualquer que seja a sua escolha.',
         items: [
-          'Nenhuma dessas cinco ferramentas é construída ou mantida oficialmente pelas equipes principais do Obsidian ou do Logseq — são projetos independentes, de código aberto, mantidos pela comunidade, e a manutenção de longo prazo depende de seus mantenedores individuais.',
+          'Nenhuma dessas cinco ferramentas é construída ou mantida oficialmente pelas equipes principais do Obsidian ou do Logseq — são projetos independentes, mantidos pela comunidade, e a manutenção de longo prazo depende de seus mantenedores individuais. O BMO Chatbot não lança versões desde julho de 2024 (última atualização do repositório em setembro de 2024): verifique se ainda funciona com a sua versão do Obsidian.',
           'Este artigo não fez um benchmark independente de velocidade de resposta, precisão de recuperação ou qualidade de saída entre as cinco ferramentas, e não afirma que uma seja tecnicamente superior à outra.',
           'Conexões com provedores na nuvem (OpenAI, Anthropic, Google, Azure e outros) exigem sua própria conta e chave de API com esse provedor, cobrada diretamente de você — nenhum desses plugins inclui uso gratuito na nuvem.',
           'O uso de modelos locais via Ollama ou LM Studio exige que você instale e execute essa ferramenta separada por conta própria; nenhum dos cinco plugins traz embutido seu próprio motor de inferência local, além do modelo de embedding do Smart Connections.',
           'O logseq-copilot depende do seu navegador e de um grafo do Logseq em execução — ele não funciona como uma ferramenta independente.',
-          'Este artigo não inclui informações de preço, número de downloads ou versão verificadas de forma independente para nenhum dos cinco projetos — confira o repositório público de cada projeto para detalhes atuais.',
+          'Além das notas de versão acima: Este artigo não inclui informações de preço, número de downloads ou versão verificadas de forma independente para nenhum dos cinco projetos — confira o repositório público de cada projeto para detalhes atuais.',
         ],
         note: 'Se algum desses pontos for decisivo para o seu fluxo de trabalho, verifique os detalhes atuais diretamente no repositório do GitHub de cada projeto, listado na tabela comparativa acima, antes de adotá-lo.',
       },
@@ -2169,7 +2174,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'O que o BMO Chatbot faz?', a: 'O BMO Chatbot é uma barra lateral de chat leve para o Obsidian, para conversar com um modelo local ou na nuvem, usando a nota aberta no momento como contexto de referência. É uma alternativa mais enxuta ao Copilot for Obsidian, para usuários que principalmente querem chat sobre uma única nota.' },
           { q: 'Posso usar vários plugins de IA no Obsidian ao mesmo tempo?', a: 'Sim. Esses plugins não são mutuamente exclusivos — muitos usuários rodam o Smart Connections junto com o Copilot for Obsidian ou o Text Generator, já que cada um cobre um trabalho diferente, em vez de competir para fazer a mesma coisa.' },
           { q: 'Esses plugins enviam minhas notas para a nuvem?', a: 'Somente se você os configurar para usar um provedor na nuvem. O Smart Connections já vem com um modelo de embedding local incluído, que não exige nenhuma chave de API externa, e as outras ferramentas também oferecem suporte a modelos locais via Ollama ou LM Studio como alternativa a provedores na nuvem — mas usar um provedor na nuvem realmente envia o conteúdo relevante da nota para esse provedor, para processamento.' },
-          { q: 'O que é o modo Vault QA no Copilot for Obsidian?', a: 'O Vault QA é um modo de recuperação no Copilot for Obsidian que busca em todo o seu cofre trechos relevantes para uma pergunta, e os usa para gerar uma resposta, em vez de fazer referência apenas à única nota que você tem aberta.' },
+          { q: 'O que é o modo Vault QA no Copilot for Obsidian?', a: 'Nota de versão: desde o Copilot for Obsidian 4.0 (agosto de 2026), o Vault QA deixou de ser um modo separado. O Copilot Chat, baseado em agentes, pesquisa o seu cofre; no Quick Chat, a recuperação automática exige o Copilot Plus. Quando este artigo fala em modo Vault QA, refere-se a essa busca no cofre. O Vault QA é um modo de recuperação no Copilot for Obsidian que busca em todo o seu cofre trechos relevantes para uma pergunta, e os usa para gerar uma resposta, em vez de fazer referência apenas à única nota que você tem aberta.' },
           { q: 'Qual plugin devo instalar primeiro?', a: 'Se você usa o Obsidian e não tem certeza por onde começar, o Smart Connections é uma primeira instalação razoável — ele funciona sem nenhuma configuração, usando seu próprio modelo de embedding local incluído. Se você usa o Logseq, o logseq-copilot é a única ferramenta desta comparação feita para ele.' },
         ],
       },
@@ -2203,7 +2208,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       url: 'https://www.promptquorum.com/pt/power-local-llm/obsidian-logseq-ai-plugins',
       inLanguage: 'pt-BR',
       datePublished: '2026-09-05',
-      dateModified: '2026-09-05',
+      dateModified: '2026-12-13',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       educationalLevel: 'Intermediate',
@@ -2221,9 +2226,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     },
   },
   ja: {
-    freshness_tier: 'evergreen',
+    freshness_tier: 'semi_annual',
+    next_refresh_due: '2027-06-13',
     publishDate: '2026-09-05',
-    dateModified: '2026-09-05',
+    dateModified: '2026-12-13',
     designSkin: 'hub',
     theme: 'Productivity & Knowledge Tools',
     title: 'ObsidianとLogseqのAIノートプラグイン比較',
@@ -2242,7 +2248,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'BMO Chatbot Obsidian',
       'おすすめ AIノートプラグイン',
     ],
-    leadAnswerBlock: '**5つのコミュニティ製ツールが、ObsidianとLogseqにおけるAIノート機能のほとんどをカバーしており、それぞれ役割が異なります。** Smart Connectionsは執筆中に意味的に関連するノートを見つけます。Copilot for Obsidianはボールト全体から回答できるチャットペインを追加します。Text Generatorは再利用可能なテンプレートを使ってAI生成テキストをノートに挿入します。logseq-copilotはChrome/Firefoxのブラウザ拡張機能——Obsidianプラグインではありません——で、LogseqにAIチャットパネルを追加し、Webページをそのままグラフに要約できます。BMO Chatbotは現在開いている単一のノートを参照する軽量なチャットサイドバーです。デフォルトでクラウドアカウントを必須とするものはなく、5つすべてがOllamaやLM Studioなどのローカルモデルランナーへの接続に対応しており、クラウドAPIプロバイダーも併用できます。',
+    leadAnswerBlock: '**5つのコミュニティ製ツールが、ObsidianとLogseqにおけるAIノート機能のほとんどをカバーしており、それぞれ役割が異なります。** Smart Connectionsは執筆中に意味的に関連するノートを見つけます。Copilot for Obsidianはボールト全体から回答できるチャットペインを追加します。Text Generatorは再利用可能なテンプレートを使ってAI生成テキストをノートに挿入します。logseq-copilotはChrome/Firefoxのブラウザ拡張機能——Obsidianプラグインではありません——で、LogseqにAIチャットパネルを追加し、Webページをそのままグラフに要約できます。BMO Chatbotは現在開いている単一のノートを参照する軽量なチャットサイドバーです。デフォルトでクラウドアカウントを必須とするものはなく、5つすべてがOllamaやLM Studioなどのローカルモデルランナーへの接続に対応しており、クラウドAPIプロバイダーも併用できます。バージョンに関する注記：Copilot for Obsidian 4.0（2026年8月）以降、Vault QAは独立したモードではありません。エージェント型のCopilot Chatがボールトを検索し、Quick Chatでの自動ボールト検索にはCopilot Plusが必要です。本記事の「Vault QAモード」はこのボールト検索を指します。',
     quickAnswerTop: {
       en: {
         question: 'What is the best AI plugin for Obsidian or Logseq notes?',
@@ -2254,7 +2260,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'logseq-copilot: a Chrome/Firefox extension, not an Obsidian plugin — adds AI chat and web-page summarization to Logseq',
           'BMO Chatbot: a lightweight chat sidebar scoped to the currently open note',
         ],
-        updatedDate: '2026-09',
+        updatedDate: '2026-12',
       },
       de: {
         question: 'Was ist das beste KI-Plugin für Obsidian oder Logseq?',
@@ -2266,7 +2272,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'logseq-copilot: eine Chrome/Firefox-Erweiterung, kein Obsidian-Plugin — bringt KI-Chat und Webseiten-Zusammenfassung zu Logseq',
           'BMO Chatbot: eine leichte Chat-Seitenleiste, die sich auf die geöffnete Notiz bezieht',
         ],
-        updatedDate: '2026-09',
+        updatedDate: '2026-12',
       },
       fr: {
         question: 'Quel est le meilleur plugin IA pour Obsidian ou Logseq ?',
@@ -2278,7 +2284,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "logseq-copilot : une extension Chrome/Firefox, pas un plugin Obsidian — ajoute un chat IA et le résumé de pages web à Logseq",
           'BMO Chatbot : une barre latérale de chat légère limitée à la note actuellement ouverte',
         ],
-        updatedDate: '2026-09',
+        updatedDate: '2026-12',
       },
       ja: {
         question: 'ObsidianやLogseq向けの最適なAIプラグインは何ですか?',
@@ -2290,7 +2296,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'logseq-copilot: Obsidianプラグインではなく、Chrome/Firefox拡張機能 — LogseqにAIチャットとWebページ要約を追加',
           'BMO Chatbot: 現在開いているノートに限定した軽量チャットサイドバー',
         ],
-        updatedDate: '2026-09',
+        updatedDate: '2026-12',
       },
       zh: {
         question: 'Obsidian 或 Logseq 最好的 AI 插件是什么?',
@@ -2302,7 +2308,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'logseq-copilot：Chrome/Firefox 扩展程序，不是 Obsidian 插件——为 Logseq 添加 AI 聊天和网页摘要功能',
           'BMO Chatbot：仅针对当前打开笔记的轻量聊天侧边栏',
         ],
-        updatedDate: '2026-09',
+        updatedDate: '2026-12',
       },
       es: {
         question: '¿Cuál es el mejor plugin de IA para Obsidian o Logseq?',
@@ -2314,7 +2320,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'logseq-copilot: una extensión de Chrome/Firefox, no un plugin de Obsidian — añade chat con IA y resumen de páginas web a Logseq',
           'BMO Chatbot: una barra lateral de chat ligera limitada a la nota abierta actualmente',
         ],
-        updatedDate: '2026-09',
+        updatedDate: '2026-12',
       },
       pt: {
         question: 'Qual é o melhor plugin de IA para Obsidian ou Logseq?',
@@ -2326,7 +2332,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'logseq-copilot: uma extensão de Chrome/Firefox, não um plugin do Obsidian — adiciona chat com IA e resumo de páginas web ao Logseq',
           'BMO Chatbot: uma barra lateral de chat leve limitada à nota aberta no momento',
         ],
-        updatedDate: '2026-09',
+        updatedDate: '2026-12',
       },
       ar: {
         question: 'ما هو أفضل إضافة ذكاء اصطناعي لتطبيق Obsidian أو Logseq؟',
@@ -2338,7 +2344,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'logseq-copilot: ملحق متصفح Chrome/Firefox، وليس إضافة Obsidian — يضيف دردشة ذكاء اصطناعي وتلخيص صفحات الويب إلى Logseq',
           'BMO Chatbot: شريط دردشة خفيف مقتصر على الملاحظة المفتوحة حاليًا',
         ],
-        updatedDate: '2026-09',
+        updatedDate: '2026-12',
       },
       ko: {
         question: 'Obsidian이나 Logseq에 가장 좋은 AI 플러그인은 무엇입니까?',
@@ -2350,7 +2356,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'logseq-copilot: Obsidian 플러그인이 아닌 Chrome/Firefox 확장 프로그램 — Logseq에 AI 채팅과 웹페이지 요약 기능 추가',
           'BMO Chatbot: 현재 열려 있는 노트에 한정된 가벼운 채팅 사이드바',
         ],
-        updatedDate: '2026-09',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -2380,7 +2386,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           '**Smart Connections**（Obsidian）: 執筆中に意味的に関連するノートを見つけ、さらにボールトを参照するチャットペインも備える。',
-          '**Copilot for Obsidian**（Obsidian）: 複数プロバイダーに対応したチャットペインと、ボールト全体から回答を取得するVault QAモードを備える。',
+          '**Copilot for Obsidian**（Obsidian）: 複数プロバイダーに対応したチャットペインと、ボールト全体から回答を取得するVault QAモードを備える。バージョンに関する注記：Copilot for Obsidian 4.0（2026年8月）以降、Vault QAは独立したモードではありません。エージェント型のCopilot Chatがボールトを検索し、Quick Chatでの自動ボールト検索にはCopilot Plusが必要です。本記事の「Vault QAモード」はこのボールト検索を指します。',
           '**Text Generator**（Obsidian）: カスタマイズ可能なテンプレートを使い、AIテキストを生成してノートに直接挿入する。',
           '**logseq-copilot**（Obsidianではなくブラウザ拡張機能）: LogseqにAIチャットサイドパネルを追加し、閲覧中のWebページをそのままノートに要約できる。',
           '**BMO Chatbot**（Obsidian）: 開いているノートを参照コンテキストとして、ローカルまたはクラウドモデルと会話する軽量チャットサイドバー。',
@@ -2398,7 +2404,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '本ガイドのObsidianプラグイン: Smart Connections、Copilot for Obsidian、Text Generator、BMO Chatbot——いずれもObsidian内からインストール。',
           '本ガイドのLogseq向けツール: logseq-copilot。ChromeまたはFirefoxのブラウザ拡張機能としてインストールし、Logseq自体のプラグインシステムは経由しない。',
           'これら5つのツールはいずれもObsidianやLogseqのコアチームが作ったものではなく、すべて独立したコミュニティ製のプロジェクト。',
-          '5つすべてが無料のオープンソースプロジェクトで、インストール前に公開GitHubリポジトリで中身を確認できる。',
+          '5つともGitHubでコードを公開しており、無料版があります。Smart ConnectionsはOSIのオープンソースライセンスではなく独自ライセンスのソース公開型で、Copilot for Obsidianと同様に有料の追加機能やプランもあります。',
         ],
         note: '5つのツールは互いに排他的ではありません。AI機能を求めるObsidianユーザーの多くは、4つのObsidian側プラグインのうち2〜3個を組み合わせて使うことになります。それぞれが同じ役割を競い合うのではなく、異なる役割をカバーしているためです。',
       },
@@ -2443,7 +2449,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       copilotForObsidian: {
         id: 'copilot-for-obsidian',
         title: 'Copilot for Obsidianは何のためのツールか、何のためではないか',
-        content: '**Copilot for Obsidianは、複数のAIプロバイダーに対応した会話型サイドバーを追加するチャットプラグインで、さらにボールト全体から関連する箇所を検索して質問に答えるVault QAモードも備えています。** OpenAI、Anthropic、Google、Azureといったプロバイダーへの接続に加え、OllamaやLM Studio経由のローカルモデルにも対応しているため、特定のベンダーに縛られません。自由形式のチャットに加えて、選択したテキストや現在のノートに対して実行できるカスタムプロンプトテンプレートやコマンドにも対応しています。',
+        content: '**Copilot for Obsidianは、複数のAIプロバイダーに対応した会話型サイドバーを追加するチャットプラグインで、さらにボールト全体から関連する箇所を検索して質問に答えるVault QAモードも備えています。** OpenAI、Anthropic、Google、Azureといったプロバイダーへの接続に加え、OllamaやLM Studio経由のローカルモデルにも対応しているため、特定のベンダーに縛られません。自由形式のチャットに加えて、選択したテキストや現在のノートに対して実行できるカスタムプロンプトテンプレートやコマンドにも対応しています。バージョンに関する注記：Copilot for Obsidian 4.0（2026年8月）以降、Vault QAは独立したモードではありません。エージェント型のCopilot Chatがボールトを検索し、Quick Chatでの自動ボールト検索にはCopilot Plusが必要です。本記事の「Vault QAモード」はこのボールト検索を指します。',
         subsections: [
           {
             title: 'Copilot for Obsidianを使うべき場合',
@@ -2516,7 +2522,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       bmoChatbot: {
         id: 'bmo-chatbot',
         title: 'BMO Chatbotは何のためのツールか、何のためではないか',
-        content: '**BMO Chatbotは、ローカルまたはクラウドモデルと会話するためのチャットサイドバーを追加する軽量なObsidianプラグインで、現在開いているノートを参照コンテキストとして利用できます。** OllamaやLM Studio経由のローカルモデルに加え、いくつかのクラウドプロバイダーにも対応しており、大きな機能面よりも小規模でプライバシー重視のセットアップを重視しています。ボールト全体の埋め込みインデックスは構築せず、テンプレート駆動の生成機能も提供しません。その範囲は、Copilot for ObsidianやSmart Connectionsよりも意図的に狭く設計されています。',
+        content: '**BMO Chatbotは、ローカルまたはクラウドモデルと会話するためのチャットサイドバーを追加する軽量なObsidianプラグインで、現在開いているノートを参照コンテキストとして利用できます。** OllamaやLM Studio経由のローカルモデルに加え、いくつかのクラウドプロバイダーにも対応しており、大きな機能面よりも小規模でプライバシー重視のセットアップを重視しています。ボールト全体の埋め込みインデックスは構築せず、テンプレート駆動の生成機能も提供しません。その範囲は、Copilot for ObsidianやSmart Connectionsよりも意図的に狭く設計されています。BMO Chatbotは2024年7月以降リリースがありません（リポジトリの最終更新は2024年9月）。お使いのObsidianで動作するか確認してください。',
         subsections: [
           {
             title: 'BMO Chatbotを使うべき場合',
@@ -2590,12 +2596,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'これらのプラグインの制限事項は何か',
         content: 'どれを選ぶにせよ、ごまかさずに率直に挙げておくべき実際の限界があります。',
         items: [
-          'これら5つのツールはいずれも、ObsidianやLogseqのコアチームが公式に開発・保守しているものではありません。すべて独立したコミュニティ製のオープンソースプロジェクトであり、長期的なメンテナンスはそれぞれの開発者次第です。',
+          'これら5つのツールはいずれも、ObsidianやLogseqのコアチームが公式に開発・保守しているものではありません。すべて独立したコミュニティ製のプロジェクトであり、長期的なメンテナンスはそれぞれの開発者次第です。BMO Chatbotは2024年7月以降リリースがありません（リポジトリの最終更新は2024年9月）。お使いのObsidianで動作するか確認してください。',
           'この記事は、5つのツール間の応答速度、検索精度、出力品質を独自に検証したものではなく、どれかが技術的に優れているとは主張していません。',
           'クラウドプロバイダー（OpenAI、Anthropic、Google、Azureなど）への接続には、そのプロバイダー自身のアカウントとAPIキーが必要で、料金は直接あなたに請求されます。これらのプラグインに無料のクラウド利用枠が含まれているものはありません。',
           'OllamaやLM Studio経由のローカルモデル利用には、そのツールを別途自分でインストール・実行する必要があります。Smart Connectionsの埋め込みモデルを除き、これら5つのプラグインが独自のローカル推論エンジンを同梱しているものはありません。',
           'logseq-copilotは、ブラウザと起動中のLogseqグラフに依存しており、単体で動作するツールではありません。',
-          'この記事には、5つのプロジェクトいずれについても、独自に検証した価格、ダウンロード数、バージョン情報は含まれていません。最新の詳細は各プロジェクト自身の公開リポジトリで確認してください。',
+          '上記のバージョン注記を除き、この記事には、5つのプロジェクトいずれについても、独自に検証した価格、ダウンロード数、バージョン情報は含まれていません。最新の詳細は各プロジェクト自身の公開リポジトリで確認してください。',
         ],
         note: 'これらのいずれかがワークフロー上の判断材料として重要な場合は、上記の比較表にリンクされている各プロジェクトのGitHubリポジトリで、導入前に直接詳細を確認してください。',
       },
@@ -2611,7 +2617,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'BMO Chatbotは何をするツールですか?', a: 'BMO Chatbotは、現在開いているノートを参照コンテキストとして、ローカルまたはクラウドモデルと会話できる軽量なObsidianチャットサイドバーです。主に単一ノートについてのチャットを求めるユーザー向けの、Copilot for Obsidianより小規模な代替ツールです。' },
           { q: 'Obsidianで複数のAIプラグインを同時に使えますか?', a: 'はい。これらのプラグインは互いに排他的ではありません。多くのユーザーはSmart Connectionsと、Copilot for ObsidianやText Generatorを併用しています。それぞれが同じ役割を競い合うのではなく、異なる役割をカバーしているためです。' },
           { q: 'これらのプラグインは自分のノートをクラウドに送信しますか?', a: 'クラウドプロバイダーを使うよう設定した場合のみです。Smart Connectionsには外部APIキー不要のバンドル済みローカル埋め込みモデルが同梱されており、他のツールもクラウドプロバイダーの代わりにOllamaやLM Studio経由のローカルモデルに対応しています——ただし、クラウドプロバイダーを使う場合、該当するノートの内容がそのプロバイダーに送信され処理されます。' },
-          { q: 'Copilot for ObsidianのVault QAモードとは何ですか?', a: 'Vault QAは、Copilot for Obsidianに搭載された検索モードで、開いている1つのノートだけでなく、ボールト全体から質問に関連する箇所を検索し、それを使って答えを生成します。' },
+          { q: 'Copilot for ObsidianのVault QAモードとは何ですか?', a: 'バージョンに関する注記：Copilot for Obsidian 4.0（2026年8月）以降、Vault QAは独立したモードではありません。エージェント型のCopilot Chatがボールトを検索し、Quick Chatでの自動ボールト検索にはCopilot Plusが必要です。本記事の「Vault QAモード」はこのボールト検索を指します。Vault QAは、Copilot for Obsidianに搭載された検索モードで、開いている1つのノートだけでなく、ボールト全体から質問に関連する箇所を検索し、それを使って答えを生成します。' },
           { q: '最初にどのプラグインをインストールすべきですか?', a: 'Obsidianを使っていて、どこから始めればいいか迷っているなら、Smart Connectionsが妥当な最初の選択肢です。独自のバンドル済みローカル埋め込みモデルを使い、設定不要で動作します。Logseqを使っているなら、この比較の中でLogseq向けに作られた唯一のツールであるlogseq-copilotが選択肢になります。' },
         ],
       },
@@ -2645,7 +2651,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       url: 'https://www.promptquorum.com/ja/power-local-llm/obsidian-logseq-ai-plugins',
       inLanguage: 'ja',
       datePublished: '2026-09-05',
-      dateModified: '2026-09-05',
+      dateModified: '2026-12-13',
       author: { '@type': 'Organization', name: 'PromptQuorum' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       educationalLevel: 'Intermediate',
@@ -2663,9 +2669,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     },
   },
   zh: {
-    freshness_tier: 'evergreen',
+    freshness_tier: 'semi_annual',
+    next_refresh_due: '2027-06-13',
     publishDate: '2026-09-05',
-    dateModified: '2026-09-05',
+    dateModified: '2026-12-13',
     designSkin: 'hub',
     theme: 'Productivity & Knowledge Tools',
     title: 'Obsidian 与 Logseq 的 AI 笔记插件对比',
@@ -2684,7 +2691,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'BMO Chatbot Obsidian',
       '好用的 AI 笔记插件',
     ],
-    leadAnswerBlock: '**五款社区开发的工具覆盖了 Obsidian 和 Logseq 中大多数 AI 笔记需求，且各自负责不同的工作。** Smart Connections 在写作时查找语义相关的笔记。Copilot for Obsidian 增加了一个可以从整个仓库回答问题的聊天面板。Text Generator 通过可复用的模板把 AI 生成的文本插入笔记。logseq-copilot 是一个 Chrome/Firefox 浏览器扩展程序——不是 Obsidian 插件——为 Logseq 添加 AI 聊天面板，并能把网页直接摘要进你的图谱。BMO Chatbot 是一个轻量聊天侧边栏，仅参考你当前打开的这一篇笔记。这五款工具默认都不需要云账号：全部支持连接 Ollama 或 LM Studio 等本地模型运行器，同时也支持云端 API 提供商。',
+    leadAnswerBlock: '**五款社区开发的工具覆盖了 Obsidian 和 Logseq 中大多数 AI 笔记需求，且各自负责不同的工作。** Smart Connections 在写作时查找语义相关的笔记。Copilot for Obsidian 增加了一个可以从整个仓库回答问题的聊天面板。Text Generator 通过可复用的模板把 AI 生成的文本插入笔记。logseq-copilot 是一个 Chrome/Firefox 浏览器扩展程序——不是 Obsidian 插件——为 Logseq 添加 AI 聊天面板，并能把网页直接摘要进你的图谱。BMO Chatbot 是一个轻量聊天侧边栏，仅参考你当前打开的这一篇笔记。这五款工具默认都不需要云账号：全部支持连接 Ollama 或 LM Studio 等本地模型运行器，同时也支持云端 API 提供商。版本说明：自 Copilot for Obsidian 4.0（2026 年 8 月）起，Vault QA 不再是单独的模式。基于智能体的 Copilot Chat 会检索您的仓库；在 Quick Chat 中，自动仓库检索需要 Copilot Plus。本文所说的 Vault QA 模式即指这种仓库检索。',
     quickAnswerTop: {
       en: {
         question: 'What is the best AI plugin for Obsidian or Logseq notes?',
@@ -2696,7 +2703,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'logseq-copilot: a Chrome/Firefox extension, not an Obsidian plugin — adds AI chat and web-page summarization to Logseq',
           'BMO Chatbot: a lightweight chat sidebar scoped to the currently open note',
         ],
-        updatedDate: '2026-09',
+        updatedDate: '2026-12',
       },
       de: {
         question: 'Was ist das beste KI-Plugin für Obsidian oder Logseq?',
@@ -2708,7 +2715,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'logseq-copilot: eine Chrome/Firefox-Erweiterung, kein Obsidian-Plugin — bringt KI-Chat und Webseiten-Zusammenfassung zu Logseq',
           'BMO Chatbot: eine leichte Chat-Seitenleiste, die sich auf die geöffnete Notiz bezieht',
         ],
-        updatedDate: '2026-09',
+        updatedDate: '2026-12',
       },
       fr: {
         question: 'Quel est le meilleur plugin IA pour Obsidian ou Logseq ?',
@@ -2720,7 +2727,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "logseq-copilot : une extension Chrome/Firefox, pas un plugin Obsidian — ajoute un chat IA et le résumé de pages web à Logseq",
           'BMO Chatbot : une barre latérale de chat légère limitée à la note actuellement ouverte',
         ],
-        updatedDate: '2026-09',
+        updatedDate: '2026-12',
       },
       ja: {
         question: 'ObsidianやLogseq向けの最適なAIプラグインは何ですか?',
@@ -2732,7 +2739,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'logseq-copilot: Obsidianプラグインではなく、Chrome/Firefox拡張機能 — LogseqにAIチャットとWebページ要約を追加',
           'BMO Chatbot: 現在開いているノートに限定した軽量チャットサイドバー',
         ],
-        updatedDate: '2026-09',
+        updatedDate: '2026-12',
       },
       zh: {
         question: 'Obsidian 或 Logseq 最好的 AI 插件是什么?',
@@ -2744,7 +2751,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'logseq-copilot：Chrome/Firefox 扩展程序，不是 Obsidian 插件——为 Logseq 添加 AI 聊天和网页摘要功能',
           'BMO Chatbot：仅针对当前打开笔记的轻量聊天侧边栏',
         ],
-        updatedDate: '2026-09',
+        updatedDate: '2026-12',
       },
       es: {
         question: '¿Cuál es el mejor plugin de IA para Obsidian o Logseq?',
@@ -2756,7 +2763,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'logseq-copilot: una extensión de Chrome/Firefox, no un plugin de Obsidian — añade chat con IA y resumen de páginas web a Logseq',
           'BMO Chatbot: una barra lateral de chat ligera limitada a la nota abierta actualmente',
         ],
-        updatedDate: '2026-09',
+        updatedDate: '2026-12',
       },
       pt: {
         question: 'Qual é o melhor plugin de IA para Obsidian ou Logseq?',
@@ -2768,7 +2775,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'logseq-copilot: uma extensão de Chrome/Firefox, não um plugin do Obsidian — adiciona chat com IA e resumo de páginas web ao Logseq',
           'BMO Chatbot: uma barra lateral de chat leve limitada à nota aberta no momento',
         ],
-        updatedDate: '2026-09',
+        updatedDate: '2026-12',
       },
       ar: {
         question: 'ما هو أفضل إضافة ذكاء اصطناعي لتطبيق Obsidian أو Logseq؟',
@@ -2780,7 +2787,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'logseq-copilot: ملحق متصفح Chrome/Firefox، وليس إضافة Obsidian — يضيف دردشة ذكاء اصطناعي وتلخيص صفحات الويب إلى Logseq',
           'BMO Chatbot: شريط دردشة خفيف مقتصر على الملاحظة المفتوحة حاليًا',
         ],
-        updatedDate: '2026-09',
+        updatedDate: '2026-12',
       },
       ko: {
         question: 'Obsidian이나 Logseq에 가장 좋은 AI 플러그인은 무엇입니까?',
@@ -2792,7 +2799,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'logseq-copilot: Obsidian 플러그인이 아닌 Chrome/Firefox 확장 프로그램 — Logseq에 AI 채팅과 웹페이지 요약 기능 추가',
           'BMO Chatbot: 현재 열려 있는 노트에 한정된 가벼운 채팅 사이드바',
         ],
-        updatedDate: '2026-09',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -2822,7 +2829,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           '**Smart Connections**（Obsidian）：在你写作时查找语义相关的笔记，并附带一个引用你整个仓库的聊天面板。',
-          '**Copilot for Obsidian**（Obsidian）：支持多家提供商的聊天面板，配有从整个仓库检索答案的 Vault QA 模式。',
+          '**Copilot for Obsidian**（Obsidian）：支持多家提供商的聊天面板，配有从整个仓库检索答案的 Vault QA 模式。版本说明：自 Copilot for Obsidian 4.0（2026 年 8 月）起，Vault QA 不再是单独的模式。基于智能体的 Copilot Chat 会检索您的仓库；在 Quick Chat 中，自动仓库检索需要 Copilot Plus。本文所说的 Vault QA 模式即指这种仓库检索。',
           '**Text Generator**（Obsidian）：使用可自定义的模板生成 AI 文本并直接插入笔记。',
           '**logseq-copilot**（浏览器扩展，非 Obsidian 插件）：为 Logseq 添加 AI 聊天侧边面板，并能把你正在浏览的网页直接摘要进笔记。',
           '**BMO Chatbot**（Obsidian）：一个轻量聊天侧边栏，在与本地或云端模型对话时会引用你当前打开的笔记。',
@@ -2840,7 +2847,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '本指南涉及的 Obsidian 插件：Smart Connections、Copilot for Obsidian、Text Generator、BMO Chatbot——均从 Obsidian 内部安装。',
           '本指南涉及的 Logseq 工具：logseq-copilot，以 Chrome 或 Firefox 浏览器扩展程序的形式安装，而不是通过 Logseq 自身的插件系统。',
           '这五款工具都不是由 Obsidian 或 Logseq 的核心团队开发的——全部是独立的、由社区维护的项目。',
-          '这五款工具都是免费的开源项目，安装前你可以在它们各自公开的 GitHub 仓库中查看代码。',
+          '五款工具都在 GitHub 上公开代码并提供免费版本。Smart Connections 采用自有许可证（源码可见），并非 OSI 认可的开源许可证；它和 Copilot for Obsidian 一样，也出售付费附加功能或套餐。',
         ],
         note: '这五款工具并不互斥。大多数想要 AI 功能的 Obsidian 用户最终会同时运行四款 Obsidian 侧插件中的两到三款，因为每款工具负责不同的工作，而不是相互竞争做同一件事。',
       },
@@ -2885,7 +2892,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       copilotForObsidian: {
         id: 'copilot-for-obsidian',
         title: 'Copilot for Obsidian 适合做什么，不适合做什么？',
-        content: '**Copilot for Obsidian 是一款聊天插件，添加了一个支持多家 AI 提供商的对话侧边栏，外加一个能从你整个仓库检索相关段落来回答问题的 Vault QA 模式。** 它支持连接 OpenAI、Anthropic、Google、Azure 等提供商，也支持通过 Ollama 或 LM Studio 使用本地模型，所以你不会被锁定在单一厂商上。除了开放式聊天之外，它还支持自定义提示模板和命令，可以针对选中文本或当前笔记触发。',
+        content: '**Copilot for Obsidian 是一款聊天插件，添加了一个支持多家 AI 提供商的对话侧边栏，外加一个能从你整个仓库检索相关段落来回答问题的 Vault QA 模式。** 它支持连接 OpenAI、Anthropic、Google、Azure 等提供商，也支持通过 Ollama 或 LM Studio 使用本地模型，所以你不会被锁定在单一厂商上。除了开放式聊天之外，它还支持自定义提示模板和命令，可以针对选中文本或当前笔记触发。版本说明：自 Copilot for Obsidian 4.0（2026 年 8 月）起，Vault QA 不再是单独的模式。基于智能体的 Copilot Chat 会检索您的仓库；在 Quick Chat 中，自动仓库检索需要 Copilot Plus。本文所说的 Vault QA 模式即指这种仓库检索。',
         subsections: [
           {
             title: '适合使用 Copilot for Obsidian 的情况',
@@ -2958,7 +2965,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       bmoChatbot: {
         id: 'bmo-chatbot',
         title: 'BMO Chatbot 适合做什么，不适合做什么？',
-        content: '**BMO Chatbot 是一款轻量 Obsidian 插件，添加了一个用于和本地或云端模型对话的聊天侧边栏，并把当前打开的笔记作为可用的参考上下文。** 它支持通过 Ollama 和 LM Studio 使用本地模型，也支持若干云端提供商，相比追求庞大的功能面，它更强调更小、隐私优先的配置。它不会建立全库嵌入索引，也不提供模板驱动的生成——它的范围有意比 Copilot for Obsidian 或 Smart Connections 更窄。',
+        content: '**BMO Chatbot 是一款轻量 Obsidian 插件，添加了一个用于和本地或云端模型对话的聊天侧边栏，并把当前打开的笔记作为可用的参考上下文。** 它支持通过 Ollama 和 LM Studio 使用本地模型，也支持若干云端提供商，相比追求庞大的功能面，它更强调更小、隐私优先的配置。它不会建立全库嵌入索引，也不提供模板驱动的生成——它的范围有意比 Copilot for Obsidian 或 Smart Connections 更窄。BMO Chatbot 自 2024 年 7 月起未再发布版本（仓库最后更新于 2024 年 9 月），请确认它仍适用于您的 Obsidian 版本。',
         subsections: [
           {
             title: '适合使用 BMO Chatbot 的情况',
@@ -3032,12 +3039,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '这些插件有哪些局限性？',
         content: '无论你选哪一款，每款工具都有值得直接说明、而不是被略过的真实局限。',
         items: [
-          '这五款工具都不是由 Obsidian 或 Logseq 核心团队正式开发或维护的——它们是独立的、由社区维护的开源项目，长期维护取决于各自的维护者。',
+          '这五款工具都不是由 Obsidian 或 Logseq 核心团队正式开发或维护的——它们是独立的、由社区维护的项目，长期维护取决于各自的维护者。BMO Chatbot 自 2024 年 7 月起未再发布版本（仓库最后更新于 2024 年 9 月），请确认它仍适用于您的 Obsidian 版本。',
           '本文没有对这五款工具的响应速度、检索准确性或输出质量做过独立基准测试，也不主张其中某一款在技术上优于另一款。',
           '连接云端提供商（OpenAI、Anthropic、Google、Azure 等）需要你自己在该提供商处注册账号并申请 API 密钥，费用直接由你承担——这些插件都不包含免费的云端用量。',
           '通过 Ollama 或 LM Studio 使用本地模型，需要你自己安装并运行那个独立的工具；除了 Smart Connections 自带的嵌入模型外，这五款插件都不自带本地推理引擎。',
           'logseq-copilot 依赖你的浏览器和一个正在运行的 Logseq 图谱——它不能作为独立工具使用。',
-          '本文没有为这五个项目中的任何一个提供经独立核实的定价、下载量或版本信息——具体细节请查阅每个项目自己公开的代码仓库。',
+          '除上述版本说明外，本文没有为这五个项目中的任何一个提供经独立核实的定价、下载量或版本信息——具体细节请查阅每个项目自己公开的代码仓库。',
         ],
         note: '如果以上任何一点对你的工作流是决策关键因素，请在采用前直接到上方对比表中列出的每个项目的 GitHub 仓库核实最新信息。',
       },
@@ -3053,7 +3060,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'BMO Chatbot 是做什么的？', a: 'BMO Chatbot 是一个轻量的 Obsidian 聊天侧边栏，用于和本地或云端模型对话，并以当前打开的笔记作为参考上下文。对于主要想要单篇笔记聊天的用户来说，它是 Copilot for Obsidian 的一个更小巧的替代选择。' },
           { q: '我能在 Obsidian 中同时使用多款 AI 插件吗？', a: '可以。这些插件并不互斥——很多用户会让 Smart Connections 和 Copilot for Obsidian 或 Text Generator 一起运行，因为每款工具负责不同的工作，而不是相互竞争做同一件事。' },
           { q: '这些插件会把我的笔记发到云端吗？', a: '只有在你配置为使用云端提供商时才会。Smart Connections 自带一个不需要外部 API 密钥的本地嵌入模型，其余工具也都支持用 Ollama 或 LM Studio 之类的本地模型作为云端提供商的替代方案——但一旦使用云端提供商，相关笔记内容确实会被发送给该提供商进行处理。' },
-          { q: 'Copilot for Obsidian 里的 Vault QA 模式是什么？', a: 'Vault QA 是 Copilot for Obsidian 中的一种检索模式，它会在你整个仓库中搜索与问题相关的段落，并用这些段落生成答案，而不是只参考你当前打开的这一篇笔记。' },
+          { q: 'Copilot for Obsidian 里的 Vault QA 模式是什么？', a: '版本说明：自 Copilot for Obsidian 4.0（2026 年 8 月）起，Vault QA 不再是单独的模式。基于智能体的 Copilot Chat 会检索您的仓库；在 Quick Chat 中，自动仓库检索需要 Copilot Plus。本文所说的 Vault QA 模式即指这种仓库检索。Vault QA 是 Copilot for Obsidian 中的一种检索模式，它会在你整个仓库中搜索与问题相关的段落，并用这些段落生成答案，而不是只参考你当前打开的这一篇笔记。' },
           { q: '我应该先安装哪一款插件？', a: '如果你用 Obsidian 又不确定从哪里开始，Smart Connections 是一个合理的首选——它零配置即可运行，使用自带的本地嵌入模型。如果你用的是 Logseq，logseq-copilot 是本次对比中唯一一款专为它打造的工具。' },
         ],
       },
@@ -3087,7 +3094,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       url: 'https://www.promptquorum.com/zh/power-local-llm/obsidian-logseq-ai-plugins',
       inLanguage: 'zh',
       datePublished: '2026-09-05',
-      dateModified: '2026-09-05',
+      dateModified: '2026-12-13',
       author: { '@type': 'Organization', name: 'PromptQuorum' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       educationalLevel: 'Intermediate',
@@ -3105,9 +3112,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     },
   },
   ar: {
-    freshness_tier: 'evergreen',
+    freshness_tier: 'semi_annual',
+    next_refresh_due: '2027-06-13',
     publishDate: '2026-09-05',
-    dateModified: '2026-09-05',
+    dateModified: '2026-12-13',
     designSkin: 'hub',
     theme: 'Productivity & Knowledge Tools',
     title: 'إضافات الذكاء الاصطناعي لتدوين الملاحظات في Obsidian وLogseq: مقارنة شاملة',
@@ -3126,7 +3134,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'BMO Chatbot لـ Obsidian',
       'أفضل إضافات الذكاء الاصطناعي لتدوين الملاحظات',
     ],
-    leadAnswerBlock: '**تغطي خمس أدوات من صنع المجتمع معظم احتياجات تدوين الملاحظات بالذكاء الاصطناعي في Obsidian وLogseq، وتؤدي كل واحدة مهمة مختلفة.** يجد Smart Connections الملاحظات ذات الصلة دلاليًا أثناء الكتابة. يضيف Copilot for Obsidian لوحة دردشة يمكنها الإجابة عن أسئلة من عبر الخزنة بأكملها. يُدرج Text Generator نصًا مكتوبًا بالذكاء الاصطناعي في الملاحظة باستخدام قوالب قابلة لإعادة الاستخدام. logseq-copilot هو ملحق متصفح Chrome/Firefox — وليس إضافة Obsidian — يضيف لوحة دردشة ذكاء اصطناعي بجانب Logseq ويمكنه تلخيص صفحة ويب مباشرة داخل رسمك البياني. وBMO Chatbot هو شريط دردشة خفيف يشير إلى الملاحظة الواحدة المفتوحة حاليًا. لا تتطلب أي منها حسابًا سحابيًا افتراضيًا: تدعم الأدوات الخمس جميعها الاتصال بمشغّل نموذج محلي مثل Ollama أو LM Studio، إلى جانب مزوّدي API السحابيين.',
+    leadAnswerBlock: '**تغطي خمس أدوات من صنع المجتمع معظم احتياجات تدوين الملاحظات بالذكاء الاصطناعي في Obsidian وLogseq، وتؤدي كل واحدة مهمة مختلفة.** يجد Smart Connections الملاحظات ذات الصلة دلاليًا أثناء الكتابة. يضيف Copilot for Obsidian لوحة دردشة يمكنها الإجابة عن أسئلة من عبر الخزنة بأكملها. يُدرج Text Generator نصًا مكتوبًا بالذكاء الاصطناعي في الملاحظة باستخدام قوالب قابلة لإعادة الاستخدام. logseq-copilot هو ملحق متصفح Chrome/Firefox — وليس إضافة Obsidian — يضيف لوحة دردشة ذكاء اصطناعي بجانب Logseq ويمكنه تلخيص صفحة ويب مباشرة داخل رسمك البياني. وBMO Chatbot هو شريط دردشة خفيف يشير إلى الملاحظة الواحدة المفتوحة حاليًا. لا تتطلب أي منها حسابًا سحابيًا افتراضيًا: تدعم الأدوات الخمس جميعها الاتصال بمشغّل نموذج محلي مثل Ollama أو LM Studio، إلى جانب مزوّدي API السحابيين. ملاحظة حول الإصدار: منذ Copilot for Obsidian 4.0 (أغسطس 2026) لم يعد Vault QA وضعًا منفصلًا. يبحث Copilot Chat القائم على الوكلاء في خزنتك، أما الاسترجاع التلقائي في Quick Chat فيتطلب Copilot Plus. وحيثما يذكر هذا المقال وضع Vault QA فالمقصود هذا البحث في الخزنة.',
     quickAnswerTop: {
       en: {
         question: 'What is the best AI plugin for Obsidian or Logseq notes?',
@@ -3138,7 +3146,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'logseq-copilot: a Chrome/Firefox extension, not an Obsidian plugin — adds AI chat and web-page summarization to Logseq',
           'BMO Chatbot: a lightweight chat sidebar scoped to the currently open note',
         ],
-        updatedDate: '2026-09',
+        updatedDate: '2026-12',
       },
       de: {
         question: 'Was ist das beste KI-Plugin für Obsidian oder Logseq?',
@@ -3150,7 +3158,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'logseq-copilot: eine Chrome/Firefox-Erweiterung, kein Obsidian-Plugin — bringt KI-Chat und Webseiten-Zusammenfassung zu Logseq',
           'BMO Chatbot: eine leichte Chat-Seitenleiste, die sich auf die geöffnete Notiz bezieht',
         ],
-        updatedDate: '2026-09',
+        updatedDate: '2026-12',
       },
       fr: {
         question: 'Quel est le meilleur plugin IA pour Obsidian ou Logseq ?',
@@ -3162,7 +3170,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "logseq-copilot : une extension Chrome/Firefox, pas un plugin Obsidian — ajoute un chat IA et le résumé de pages web à Logseq",
           'BMO Chatbot : une barre latérale de chat légère limitée à la note actuellement ouverte',
         ],
-        updatedDate: '2026-09',
+        updatedDate: '2026-12',
       },
       ja: {
         question: 'ObsidianやLogseq向けの最適なAIプラグインは何ですか?',
@@ -3174,7 +3182,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'logseq-copilot: Obsidianプラグインではなく、Chrome/Firefox拡張機能 — LogseqにAIチャットとWebページ要約を追加',
           'BMO Chatbot: 現在開いているノートに限定した軽量チャットサイドバー',
         ],
-        updatedDate: '2026-09',
+        updatedDate: '2026-12',
       },
       zh: {
         question: 'Obsidian 或 Logseq 最好的 AI 插件是什么?',
@@ -3186,7 +3194,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'logseq-copilot：Chrome/Firefox 扩展程序，不是 Obsidian 插件——为 Logseq 添加 AI 聊天和网页摘要功能',
           'BMO Chatbot：仅针对当前打开笔记的轻量聊天侧边栏',
         ],
-        updatedDate: '2026-09',
+        updatedDate: '2026-12',
       },
       es: {
         question: '¿Cuál es el mejor plugin de IA para Obsidian o Logseq?',
@@ -3198,7 +3206,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'logseq-copilot: una extensión de Chrome/Firefox, no un plugin de Obsidian — añade chat con IA y resumen de páginas web a Logseq',
           'BMO Chatbot: una barra lateral de chat ligera limitada a la nota abierta actualmente',
         ],
-        updatedDate: '2026-09',
+        updatedDate: '2026-12',
       },
       pt: {
         question: 'Qual é o melhor plugin de IA para Obsidian ou Logseq?',
@@ -3210,7 +3218,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'logseq-copilot: uma extensão de Chrome/Firefox, não um plugin do Obsidian — adiciona chat com IA e resumo de páginas web ao Logseq',
           'BMO Chatbot: uma barra lateral de chat leve limitada à nota aberta no momento',
         ],
-        updatedDate: '2026-09',
+        updatedDate: '2026-12',
       },
       ar: {
         question: 'ما هو أفضل إضافة ذكاء اصطناعي لتطبيق Obsidian أو Logseq؟',
@@ -3222,7 +3230,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'logseq-copilot: ملحق متصفح Chrome/Firefox، وليس إضافة Obsidian — يضيف دردشة ذكاء اصطناعي وتلخيص صفحات الويب إلى Logseq',
           'BMO Chatbot: شريط دردشة خفيف مقتصر على الملاحظة المفتوحة حاليًا',
         ],
-        updatedDate: '2026-09',
+        updatedDate: '2026-12',
       },
       ko: {
         question: 'Obsidian이나 Logseq에 가장 좋은 AI 플러그인은 무엇입니까?',
@@ -3234,7 +3242,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'logseq-copilot: Obsidian 플러그인이 아닌 Chrome/Firefox 확장 프로그램 — Logseq에 AI 채팅과 웹페이지 요약 기능 추가',
           'BMO Chatbot: 현재 열려 있는 노트에 한정된 가벼운 채팅 사이드바',
         ],
-        updatedDate: '2026-09',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -3264,7 +3272,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           '**Smart Connections** (Obsidian): يجد الملاحظات ذات الصلة دلاليًا أثناء الكتابة، إضافة إلى لوحة دردشة تشير إلى خزنتك.',
-          '**Copilot for Obsidian** (Obsidian): لوحة دردشة تدعم عدة مزودين ووضع Vault QA الذي يسترجع إجابات من عبر الخزنة بأكملها.',
+          '**Copilot for Obsidian** (Obsidian): لوحة دردشة تدعم عدة مزودين ووضع Vault QA الذي يسترجع إجابات من عبر الخزنة بأكملها. ملاحظة حول الإصدار: منذ Copilot for Obsidian 4.0 (أغسطس 2026) لم يعد Vault QA وضعًا منفصلًا. يبحث Copilot Chat القائم على الوكلاء في خزنتك، أما الاسترجاع التلقائي في Quick Chat فيتطلب Copilot Plus. وحيثما يذكر هذا المقال وضع Vault QA فالمقصود هذا البحث في الخزنة.',
           '**Text Generator** (Obsidian): يولّد نصًا بالذكاء الاصطناعي ويُدرجه مباشرة في الملاحظة باستخدام قوالب قابلة للتخصيص.',
           '**logseq-copilot** (ملحق متصفح، وليس Obsidian): يضيف لوحة دردشة ذكاء اصطناعي جانبية إلى Logseq ويمكنه تلخيص صفحة ويب تتصفحها مباشرة داخل ملاحظاتك.',
           '**BMO Chatbot** (Obsidian): شريط دردشة خفيف للتحدث مع نموذج محلي أو سحابي مع الرجوع إلى الملاحظة المفتوحة.',
@@ -3282,7 +3290,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'إضافات Obsidian في هذا الدليل: Smart Connections وCopilot for Obsidian وText Generator وBMO Chatbot — جميعها تُثبَّت من داخل Obsidian.',
           'أداة Logseq في هذا الدليل: logseq-copilot، تُثبَّت كملحق متصفح Chrome أو Firefox، وليس عبر نظام إضافات Logseq نفسه.',
           'لا تنتمي أي من هذه الأدوات الخمس إلى فريق Obsidian أو Logseq الأساسي — جميعها مشاريع مستقلة يصونها المجتمع.',
-          'الأدوات الخمس جميعها مشاريع مجانية مفتوحة المصدر يمكنك تفحصها على مستودعاتها العامة على GitHub قبل التثبيت.',
+          'تنشر الأدوات الخمس شيفرتها على GitHub ولكل منها نسخة مجانية. أما Smart Connections فشيفرته متاحة برخصة خاصة لا برخصة مفتوحة المصدر معتمدة من OSI، ويبيع مثل Copilot for Obsidian إضافات أو خططًا مدفوعة.',
         ],
         note: 'الأدوات الخمس ليست متنافية. ينتهي الأمر بمعظم مستخدمي Obsidian الذين يريدون ميزات الذكاء الاصطناعي إلى تشغيل اثنتين أو ثلاث من إضافات Obsidian الأربع معًا، لأن كل واحدة تغطي مهمة مختلفة بدلًا من التنافس على أداء الشيء نفسه.',
       },
@@ -3327,7 +3335,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       copilotForObsidian: {
         id: 'copilot-for-obsidian',
         title: 'ما الذي يصلح له Copilot for Obsidian — وما الذي لا يصلح له؟',
-        content: '**Copilot for Obsidian إضافة دردشة تضيف شريطًا جانبيًا حواريًا يدعم عدة مزودي ذكاء اصطناعي، إضافة إلى وضع Vault QA الذي يسترجع مقاطع ذات صلة من عبر خزنتك بأكملها للإجابة عن سؤال.** يدعم الاتصال بمزودين من بينهم OpenAI وAnthropic وGoogle وAzure، إضافة إلى نماذج محلية عبر Ollama أو LM Studio، لذا لست مقيدًا بمزود واحد. وبعيدًا عن الدردشة المفتوحة، يدعم أيضًا قوالب أوامر prompt مخصصة يمكنك تشغيلها على نص محدد أو الملاحظة النشطة.',
+        content: '**Copilot for Obsidian إضافة دردشة تضيف شريطًا جانبيًا حواريًا يدعم عدة مزودي ذكاء اصطناعي، إضافة إلى وضع Vault QA الذي يسترجع مقاطع ذات صلة من عبر خزنتك بأكملها للإجابة عن سؤال.** يدعم الاتصال بمزودين من بينهم OpenAI وAnthropic وGoogle وAzure، إضافة إلى نماذج محلية عبر Ollama أو LM Studio، لذا لست مقيدًا بمزود واحد. وبعيدًا عن الدردشة المفتوحة، يدعم أيضًا قوالب أوامر prompt مخصصة يمكنك تشغيلها على نص محدد أو الملاحظة النشطة. ملاحظة حول الإصدار: منذ Copilot for Obsidian 4.0 (أغسطس 2026) لم يعد Vault QA وضعًا منفصلًا. يبحث Copilot Chat القائم على الوكلاء في خزنتك، أما الاسترجاع التلقائي في Quick Chat فيتطلب Copilot Plus. وحيثما يذكر هذا المقال وضع Vault QA فالمقصود هذا البحث في الخزنة.',
         subsections: [
           {
             title: 'استخدم Copilot for Obsidian إذا',
@@ -3400,7 +3408,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       bmoChatbot: {
         id: 'bmo-chatbot',
         title: 'ما الذي يصلح له BMO Chatbot — وما الذي لا يصلح له؟',
-        content: '**BMO Chatbot إضافة خفيفة لـObsidian تضيف شريط دردشة للتحدث مع نموذج محلي أو سحابي، مع توفر الملاحظة المفتوحة حاليًا كسياق مرجعي.** يدعم نماذج محلية عبر Ollama وLM Studio إضافة إلى عدة مزودين سحابيين، ويركّز على إعداد أصغر يراعي الخصوصية أولًا بدلًا من مساحة ميزات كبيرة. لا يبني فهرس تضمين على مستوى الخزنة ولا يوفر توليدًا قائمًا على قوالب — نطاقه أضيق عمدًا من Copilot for Obsidian أو Smart Connections.',
+        content: '**BMO Chatbot إضافة خفيفة لـObsidian تضيف شريط دردشة للتحدث مع نموذج محلي أو سحابي، مع توفر الملاحظة المفتوحة حاليًا كسياق مرجعي.** يدعم نماذج محلية عبر Ollama وLM Studio إضافة إلى عدة مزودين سحابيين، ويركّز على إعداد أصغر يراعي الخصوصية أولًا بدلًا من مساحة ميزات كبيرة. لا يبني فهرس تضمين على مستوى الخزنة ولا يوفر توليدًا قائمًا على قوالب — نطاقه أضيق عمدًا من Copilot for Obsidian أو Smart Connections. لم يصدر BMO Chatbot أي إصدار منذ يوليو 2024 (آخر تحديث للمستودع في سبتمبر 2024)، فتحقق من أنه ما زال يعمل مع إصدار Obsidian لديك.',
         subsections: [
           {
             title: 'استخدم BMO Chatbot إذا',
@@ -3474,12 +3482,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'ما هي قيود هذه الإضافات؟',
         content: 'لكل أداة قيود حقيقية تستحق ذكرها بوضوح بدلًا من التغاضي عنها، أيًّا كانت الأداة التي تختارها.',
         items: [
-          'لا تنتمي أي من هذه الأدوات الخمس رسميًا إلى فريق Obsidian أو Logseq الأساسي أو تُصان من قبله — إنها مشاريع مفتوحة المصدر مستقلة يصونها المجتمع، وتعتمد صيانتها على المدى الطويل على القائمين عليها كل على حدة.',
+          'لا تنتمي أي من هذه الأدوات الخمس رسميًا إلى فريق Obsidian أو Logseq الأساسي أو تُصان من قبله — إنها مشاريع مستقلة يصونها المجتمع، وتعتمد صيانتها على المدى الطويل على القائمين عليها كل على حدة. لم يصدر BMO Chatbot أي إصدار منذ يوليو 2024 (آخر تحديث للمستودع في سبتمبر 2024)، فتحقق من أنه ما زال يعمل مع إصدار Obsidian لديك.',
           'لم يقيّم هذا المقال بشكل مستقل سرعة الاستجابة أو دقة الاسترجاع أو جودة المخرجات عبر الأدوات الخمس، ولا يدّعي أن إحداها متفوقة تقنيًا على الأخرى.',
           'تتطلب اتصالات المزودين السحابيين (OpenAI وAnthropic وGoogle وAzure وغيرها) حسابك الخاص ومفتاح API مع ذلك المزود، تُحاسَب أنت عليه مباشرة — لا تتضمن أي من هذه الإضافات استخدامًا سحابيًا مجانيًا مدمجًا.',
           'يتطلب استخدام النماذج المحلية عبر Ollama أو LM Studio تثبيت وتشغيل تلك الأداة المنفصلة بنفسك؛ لا تتضمن أي من هذه الإضافات الخمس محرك استدلال محليًا خاصًا بها بخلاف نموذج تضمين Smart Connections.',
           'يعتمد logseq-copilot على متصفحك ورسم Logseq بياني قيد التشغيل — فهو لا يعمل كأداة مستقلة بذاتها.',
-          'لا يتضمن هذا المقال أي معلومات مُتحقَّق منها بشكل مستقل عن التسعير أو عدد التنزيلات أو الإصدار لأي من المشاريع الخمسة — تحقق من المستودع العام لكل مشروع للحصول على التفاصيل الحالية.',
+          'باستثناء ملاحظات الإصدار أعلاه: لا يتضمن هذا المقال أي معلومات مُتحقَّق منها بشكل مستقل عن التسعير أو عدد التنزيلات أو الإصدار لأي من المشاريع الخمسة — تحقق من المستودع العام لكل مشروع للحصول على التفاصيل الحالية.',
         ],
         note: 'إذا كانت أي من هذه الفجوات حاسمة لقرارك بشأن سير عملك، تحقق من التفاصيل الحالية مباشرة على مستودع GitHub الخاص بكل مشروع، المدرجة في جدول المقارنة أعلاه، قبل تبنّيها.',
       },
@@ -3495,7 +3503,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'ماذا تفعل BMO Chatbot؟', a: 'BMO Chatbot شريط دردشة خفيف في Obsidian للتحدث مع نموذج محلي أو سحابي، باستخدام الملاحظة المفتوحة حاليًا كسياق مرجعي. إنه بديل أصغر بصمة عن Copilot for Obsidian لمن يريدون أساسًا دردشة على ملاحظة واحدة.' },
           { q: 'هل يمكنني استخدام عدة إضافات ذكاء اصطناعي في Obsidian في آنٍ واحد؟', a: 'نعم. هذه الإضافات ليست متنافية — يشغّل كثير من المستخدمين Smart Connections جنبًا إلى جنب مع Copilot for Obsidian أو Text Generator، لأن كل واحدة تغطي مهمة مختلفة بدلًا من التنافس على أداء الشيء نفسه.' },
           { q: 'هل ترسل هذه الإضافات ملاحظاتي إلى السحابة؟', a: 'فقط إذا أعددتها لاستخدام مزود سحابي. يأتي Smart Connections بنموذج تضمين محلي مدمج لا يتطلب مفتاح API خارجيًا، وتدعم الأدوات الأخرى جميعها النماذج المحلية عبر Ollama أو LM Studio كبديل عن المزودين السحابيين — لكن استخدام مزود سحابي يرسل فعليًا محتوى الملاحظة ذات الصلة إلى ذلك المزود للمعالجة.' },
-          { q: 'ما هو وضع Vault QA في Copilot for Obsidian؟', a: 'Vault QA وضع استرجاع في Copilot for Obsidian يبحث عبر خزنتك بأكملها عن مقاطع ذات صلة بسؤال ويستخدمها لتوليد إجابة، بدلًا من الاكتفاء بالإشارة إلى الملاحظة الواحدة المفتوحة فقط.' },
+          { q: 'ما هو وضع Vault QA في Copilot for Obsidian؟', a: 'ملاحظة حول الإصدار: منذ Copilot for Obsidian 4.0 (أغسطس 2026) لم يعد Vault QA وضعًا منفصلًا. يبحث Copilot Chat القائم على الوكلاء في خزنتك، أما الاسترجاع التلقائي في Quick Chat فيتطلب Copilot Plus. وحيثما يذكر هذا المقال وضع Vault QA فالمقصود هذا البحث في الخزنة. Vault QA وضع استرجاع في Copilot for Obsidian يبحث عبر خزنتك بأكملها عن مقاطع ذات صلة بسؤال ويستخدمها لتوليد إجابة، بدلًا من الاكتفاء بالإشارة إلى الملاحظة الواحدة المفتوحة فقط.' },
           { q: 'أي إضافة يجب أن أثبّتها أولًا؟', a: 'إذا كنت تستخدم Obsidian ولست متأكدًا من أين تبدأ، فSmart Connections خيار أول معقول — يعمل بدون أي إعداد باستخدام نموذج تضمين محلي مدمج خاص به. أما إذا كنت تستخدم Logseq بدلًا من ذلك، فlogseq-copilot هي الأداة الوحيدة في هذه المقارنة المصممة له.' },
         ],
       },
@@ -3529,7 +3537,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       url: 'https://www.promptquorum.com/ar/power-local-llm/obsidian-logseq-ai-plugins',
       inLanguage: 'ar',
       datePublished: '2026-09-05',
-      dateModified: '2026-09-05',
+      dateModified: '2026-12-13',
       author: { '@type': 'Organization', name: 'PromptQuorum' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       educationalLevel: 'Intermediate',
@@ -3547,9 +3555,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     },
   },
   ko: {
-    freshness_tier: 'evergreen',
+    freshness_tier: 'semi_annual',
+    next_refresh_due: '2027-06-13',
     publishDate: '2026-09-05',
-    dateModified: '2026-09-05',
+    dateModified: '2026-12-13',
     designSkin: 'hub',
     theme: 'Productivity & Knowledge Tools',
     title: 'Obsidian와 Logseq용 AI 노트 작성 플러그인 비교',
@@ -3568,7 +3577,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'BMO Chatbot Obsidian',
       '최고의 AI 노트 작성 플러그인',
     ],
-    leadAnswerBlock: '**다섯 가지 커뮤니티 제작 도구가 Obsidian과 Logseq에서 필요한 대부분의 AI 노트 작성 기능을 다루며, 각 도구는 서로 다른 역할을 담당합니다.** Smart Connections는 작성 중에 의미론적으로 관련된 노트를 찾아 줍니다. Copilot for Obsidian은 전체 볼트에 걸쳐 질문에 답할 수 있는 채팅 패널을 추가합니다. Text Generator는 재사용 가능한 템플릿을 사용해 AI가 작성한 텍스트를 노트에 삽입합니다. logseq-copilot은 Chrome/Firefox 브라우저 확장 프로그램으로 — Obsidian 플러그인이 아닙니다 — Logseq 옆에 AI 채팅 패널을 추가하고 웹페이지를 그래프에 직접 요약해 넣을 수 있습니다. BMO Chatbot은 현재 열려 있는 단일 노트를 참조하는 가벼운 채팅 사이드바입니다. 이 중 어느 것도 기본적으로 클라우드 계정을 요구하지 않습니다. 다섯 가지 모두 클라우드 API 제공업체와 더불어 Ollama나 LM Studio 같은 로컬 모델 실행 도구에 연결하는 기능을 지원합니다.',
+    leadAnswerBlock: '**다섯 가지 커뮤니티 제작 도구가 Obsidian과 Logseq에서 필요한 대부분의 AI 노트 작성 기능을 다루며, 각 도구는 서로 다른 역할을 담당합니다.** Smart Connections는 작성 중에 의미론적으로 관련된 노트를 찾아 줍니다. Copilot for Obsidian은 전체 볼트에 걸쳐 질문에 답할 수 있는 채팅 패널을 추가합니다. Text Generator는 재사용 가능한 템플릿을 사용해 AI가 작성한 텍스트를 노트에 삽입합니다. logseq-copilot은 Chrome/Firefox 브라우저 확장 프로그램으로 — Obsidian 플러그인이 아닙니다 — Logseq 옆에 AI 채팅 패널을 추가하고 웹페이지를 그래프에 직접 요약해 넣을 수 있습니다. BMO Chatbot은 현재 열려 있는 단일 노트를 참조하는 가벼운 채팅 사이드바입니다. 이 중 어느 것도 기본적으로 클라우드 계정을 요구하지 않습니다. 다섯 가지 모두 클라우드 API 제공업체와 더불어 Ollama나 LM Studio 같은 로컬 모델 실행 도구에 연결하는 기능을 지원합니다. 버전 안내: Copilot for Obsidian 4.0(2026년 8월)부터 Vault QA는 별도의 모드가 아닙니다. 에이전트 기반 Copilot Chat이 볼트를 검색하며, Quick Chat의 자동 볼트 검색에는 Copilot Plus가 필요합니다. 이 글에서 말하는 Vault QA 모드는 이 볼트 검색을 뜻합니다.',
     quickAnswerTop: {
       en: {
         question: 'What is the best AI plugin for Obsidian or Logseq notes?',
@@ -3580,7 +3589,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'logseq-copilot: a Chrome/Firefox extension, not an Obsidian plugin — adds AI chat and web-page summarization to Logseq',
           'BMO Chatbot: a lightweight chat sidebar scoped to the currently open note',
         ],
-        updatedDate: '2026-09',
+        updatedDate: '2026-12',
       },
       de: {
         question: 'Was ist das beste KI-Plugin für Obsidian oder Logseq?',
@@ -3592,7 +3601,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'logseq-copilot: eine Chrome/Firefox-Erweiterung, kein Obsidian-Plugin — bringt KI-Chat und Webseiten-Zusammenfassung zu Logseq',
           'BMO Chatbot: eine leichte Chat-Seitenleiste, die sich auf die geöffnete Notiz bezieht',
         ],
-        updatedDate: '2026-09',
+        updatedDate: '2026-12',
       },
       fr: {
         question: 'Quel est le meilleur plugin IA pour Obsidian ou Logseq ?',
@@ -3604,7 +3613,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "logseq-copilot : une extension Chrome/Firefox, pas un plugin Obsidian — ajoute un chat IA et le résumé de pages web à Logseq",
           'BMO Chatbot : une barre latérale de chat légère limitée à la note actuellement ouverte',
         ],
-        updatedDate: '2026-09',
+        updatedDate: '2026-12',
       },
       ja: {
         question: 'ObsidianやLogseq向けの最適なAIプラグインは何ですか?',
@@ -3616,7 +3625,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'logseq-copilot: Obsidianプラグインではなく、Chrome/Firefox拡張機能 — LogseqにAIチャットとWebページ要約を追加',
           'BMO Chatbot: 現在開いているノートに限定した軽量チャットサイドバー',
         ],
-        updatedDate: '2026-09',
+        updatedDate: '2026-12',
       },
       zh: {
         question: 'Obsidian 或 Logseq 最好的 AI 插件是什么?',
@@ -3628,7 +3637,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'logseq-copilot：Chrome/Firefox 扩展程序，不是 Obsidian 插件——为 Logseq 添加 AI 聊天和网页摘要功能',
           'BMO Chatbot：仅针对当前打开笔记的轻量聊天侧边栏',
         ],
-        updatedDate: '2026-09',
+        updatedDate: '2026-12',
       },
       es: {
         question: '¿Cuál es el mejor plugin de IA para Obsidian o Logseq?',
@@ -3640,7 +3649,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'logseq-copilot: una extensión de Chrome/Firefox, no un plugin de Obsidian — añade chat con IA y resumen de páginas web a Logseq',
           'BMO Chatbot: una barra lateral de chat ligera limitada a la nota abierta actualmente',
         ],
-        updatedDate: '2026-09',
+        updatedDate: '2026-12',
       },
       pt: {
         question: 'Qual é o melhor plugin de IA para Obsidian ou Logseq?',
@@ -3652,7 +3661,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'logseq-copilot: uma extensão de Chrome/Firefox, não um plugin do Obsidian — adiciona chat com IA e resumo de páginas web ao Logseq',
           'BMO Chatbot: uma barra lateral de chat leve limitada à nota aberta no momento',
         ],
-        updatedDate: '2026-09',
+        updatedDate: '2026-12',
       },
       ar: {
         question: 'ما هو أفضل إضافة ذكاء اصطناعي لتطبيق Obsidian أو Logseq؟',
@@ -3664,7 +3673,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'logseq-copilot: ملحق متصفح Chrome/Firefox، وليس إضافة Obsidian — يضيف دردشة ذكاء اصطناعي وتلخيص صفحات الويب إلى Logseq',
           'BMO Chatbot: شريط دردشة خفيف مقتصر على الملاحظة المفتوحة حاليًا',
         ],
-        updatedDate: '2026-09',
+        updatedDate: '2026-12',
       },
       ko: {
         question: 'Obsidian이나 Logseq에 가장 좋은 AI 플러그인은 무엇입니까?',
@@ -3676,7 +3685,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'logseq-copilot: Obsidian 플러그인이 아닌 Chrome/Firefox 확장 프로그램 — Logseq에 AI 채팅과 웹페이지 요약 기능 추가',
           'BMO Chatbot: 현재 열려 있는 노트에 한정된 가벼운 채팅 사이드바',
         ],
-        updatedDate: '2026-09',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -3706,7 +3715,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           '**Smart Connections**(Obsidian): 작성 중에 의미론적으로 관련된 노트를 찾아 주며, 볼트를 참조하는 채팅 패널도 제공합니다.',
-          '**Copilot for Obsidian**(Obsidian): 여러 제공업체를 지원하는 채팅 패널과 전체 볼트에서 답을 검색하는 Vault QA 모드를 제공합니다.',
+          '**Copilot for Obsidian**(Obsidian): 여러 제공업체를 지원하는 채팅 패널과 전체 볼트에서 답을 검색하는 Vault QA 모드를 제공합니다. 버전 안내: Copilot for Obsidian 4.0(2026년 8월)부터 Vault QA는 별도의 모드가 아닙니다. 에이전트 기반 Copilot Chat이 볼트를 검색하며, Quick Chat의 자동 볼트 검색에는 Copilot Plus가 필요합니다. 이 글에서 말하는 Vault QA 모드는 이 볼트 검색을 뜻합니다.',
           '**Text Generator**(Obsidian): 사용자 지정 가능한 템플릿을 사용해 AI 텍스트를 생성하고 노트에 직접 삽입합니다.',
           '**logseq-copilot**(브라우저 확장 프로그램, Obsidian 아님): Logseq에 AI 채팅 사이드 패널을 추가하고, 브라우징 중인 웹페이지를 노트에 직접 요약할 수 있습니다.',
           '**BMO Chatbot**(Obsidian): 열려 있는 노트를 참조하면서 로컬 또는 클라우드 모델과 대화할 수 있는 가벼운 채팅 사이드바입니다.',
@@ -3724,7 +3733,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '이 가이드에서 다루는 Obsidian 플러그인: Smart Connections, Copilot for Obsidian, Text Generator, BMO Chatbot — 모두 Obsidian 안에서 설치합니다.',
           '이 가이드에서 다루는 Logseq 관련 도구: logseq-copilot으로, Logseq 자체 플러그인 시스템이 아니라 Chrome 또는 Firefox 브라우저 확장 프로그램으로 설치합니다.',
           '이 다섯 가지 도구 중 어느 것도 Obsidian이나 Logseq의 핵심 개발팀이 만든 것이 아닙니다 — 모두 독립적인 커뮤니티 유지보수 프로젝트입니다.',
-          '다섯 가지 모두 무료 오픈소스 프로젝트이며, 설치 전에 공개 GitHub 저장소에서 직접 확인할 수 있습니다.',
+          '다섯 가지 모두 GitHub에 코드를 공개하며 무료 버전이 있습니다. Smart Connections는 OSI 오픈소스 라이선스가 아닌 자체 라이선스의 소스 공개 방식이고, Copilot for Obsidian처럼 유료 추가 기능이나 요금제도 판매합니다.',
         ],
         note: '이 다섯 가지 도구는 상호 배타적이지 않습니다. AI 기능을 원하는 대부분의 Obsidian 사용자는 결국 네 개의 Obsidian용 플러그인 중 두세 개를 함께 사용하게 되는데, 각 플러그인이 같은 일을 두고 경쟁하기보다 서로 다른 역할을 담당하기 때문입니다.',
       },
@@ -3769,7 +3778,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       copilotForObsidian: {
         id: 'copilot-for-obsidian',
         title: 'Copilot for Obsidian은 무엇을 위한 것이고, 무엇을 위한 것이 아닌가?',
-        content: '**Copilot for Obsidian은 여러 AI 제공업체를 지원하는 대화형 사이드바와, 질문에 답하기 위해 전체 볼트에서 관련 구절을 검색하는 Vault QA 모드를 추가하는 채팅 플러그인입니다.** OpenAI, Anthropic, Google, Azure를 비롯한 제공업체와의 연결은 물론, Ollama나 LM Studio를 통한 로컬 모델도 지원하므로 특정 공급업체에 얽매이지 않습니다. 자유 형식 채팅 외에도, 선택한 텍스트나 활성 노트에 대해 실행할 수 있는 사용자 지정 프롬프트 템플릿과 명령도 지원합니다.',
+        content: '**Copilot for Obsidian은 여러 AI 제공업체를 지원하는 대화형 사이드바와, 질문에 답하기 위해 전체 볼트에서 관련 구절을 검색하는 Vault QA 모드를 추가하는 채팅 플러그인입니다.** OpenAI, Anthropic, Google, Azure를 비롯한 제공업체와의 연결은 물론, Ollama나 LM Studio를 통한 로컬 모델도 지원하므로 특정 공급업체에 얽매이지 않습니다. 자유 형식 채팅 외에도, 선택한 텍스트나 활성 노트에 대해 실행할 수 있는 사용자 지정 프롬프트 템플릿과 명령도 지원합니다. 버전 안내: Copilot for Obsidian 4.0(2026년 8월)부터 Vault QA는 별도의 모드가 아닙니다. 에이전트 기반 Copilot Chat이 볼트를 검색하며, Quick Chat의 자동 볼트 검색에는 Copilot Plus가 필요합니다. 이 글에서 말하는 Vault QA 모드는 이 볼트 검색을 뜻합니다.',
         subsections: [
           {
             title: 'Copilot for Obsidian을 사용해야 하는 경우',
@@ -3842,7 +3851,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       bmoChatbot: {
         id: 'bmo-chatbot',
         title: 'BMO Chatbot은 무엇을 위한 것이고, 무엇을 위한 것이 아닌가?',
-        content: '**BMO Chatbot은 로컬 또는 클라우드 모델과 대화할 수 있는 채팅 사이드바를 추가하는 가벼운 Obsidian 플러그인으로, 현재 열려 있는 노트를 참조 컨텍스트로 사용할 수 있습니다.** Ollama와 LM Studio를 통한 로컬 모델은 물론 여러 클라우드 제공업체도 지원하며, 방대한 기능보다 더 작고 프라이버시 중심적인 설정을 강조합니다. 볼트 전체 임베딩 색인을 구축하지 않으며 템플릿 기반 생성 기능도 제공하지 않습니다 — Copilot for Obsidian이나 Smart Connections보다 범위를 의도적으로 좁혀 놓았습니다.',
+        content: '**BMO Chatbot은 로컬 또는 클라우드 모델과 대화할 수 있는 채팅 사이드바를 추가하는 가벼운 Obsidian 플러그인으로, 현재 열려 있는 노트를 참조 컨텍스트로 사용할 수 있습니다.** Ollama와 LM Studio를 통한 로컬 모델은 물론 여러 클라우드 제공업체도 지원하며, 방대한 기능보다 더 작고 프라이버시 중심적인 설정을 강조합니다. 볼트 전체 임베딩 색인을 구축하지 않으며 템플릿 기반 생성 기능도 제공하지 않습니다 — Copilot for Obsidian이나 Smart Connections보다 범위를 의도적으로 좁혀 놓았습니다. BMO Chatbot은 2024년 7월 이후 릴리스가 없습니다(저장소 마지막 업데이트 2024년 9월). 사용 중인 Obsidian 버전에서 작동하는지 확인하십시오.',
         subsections: [
           {
             title: 'BMO Chatbot을 사용해야 하는 경우',
@@ -3916,12 +3925,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '이 플러그인들의 한계는 무엇인가?',
         content: '어떤 도구를 선택하든, 얼버무리기보다 직접 짚고 넘어갈 만한 실질적인 한계가 각 도구에 존재합니다.',
         items: [
-          '이 다섯 가지 도구 중 어느 것도 Obsidian이나 Logseq의 핵심 개발팀이 공식적으로 만들거나 유지보수하는 것이 아닙니다 — 모두 독립적인 커뮤니티 유지보수 오픈소스 프로젝트이며, 장기적인 유지보수는 각 프로젝트 관리자에게 달려 있습니다.',
+          '이 다섯 가지 도구 중 어느 것도 Obsidian이나 Logseq의 핵심 개발팀이 공식적으로 만들거나 유지보수하는 것이 아닙니다 — 모두 독립적인 커뮤니티 유지보수 프로젝트이며, 장기적인 유지보수는 각 프로젝트 관리자에게 달려 있습니다. BMO Chatbot은 2024년 7월 이후 릴리스가 없습니다(저장소 마지막 업데이트 2024년 9월). 사용 중인 Obsidian 버전에서 작동하는지 확인하십시오.',
           '이 문서는 다섯 가지 도구의 응답 속도, 검색 정확도, 출력 품질을 독립적으로 벤치마크하지 않았으며, 어느 하나가 다른 것보다 기술적으로 우월하다고 주장하지 않습니다.',
           '클라우드 제공업체 연결(OpenAI, Anthropic, Google, Azure 등)은 해당 제공업체에 대한 자신의 계정과 API 키가 필요하며, 요금은 본인에게 직접 청구됩니다 — 이 플러그인들 중 무료로 번들된 클라우드 사용량을 포함하는 것은 없습니다.',
           'Ollama나 LM Studio를 통한 로컬 모델 사용은 해당 별도 도구를 직접 설치하고 실행해야 합니다. Smart Connections의 임베딩 모델을 제외하면, 이 다섯 가지 플러그인 중 자체 로컬 추론 엔진을 번들로 제공하는 것은 없습니다.',
           'logseq-copilot은 브라우저와 실행 중인 Logseq 그래프에 의존합니다 — 독립형 도구로는 작동하지 않습니다.',
-          '이 문서에는 다섯 개 프로젝트 중 어느 것에 대해서도 독립적으로 검증된 가격, 다운로드 수, 버전 정보가 포함되어 있지 않습니다 — 세부 정보는 각 프로젝트의 공개 저장소에서 직접 확인하십시오.',
+          '위의 버전 안내를 제외하면, 이 문서에는 다섯 개 프로젝트 중 어느 것에 대해서도 독립적으로 검증된 가격, 다운로드 수, 버전 정보가 포함되어 있지 않습니다 — 세부 정보는 각 프로젝트의 공개 저장소에서 직접 확인하십시오.',
         ],
         note: '이러한 공백 중 어느 것이든 자신의 워크플로에서 결정적으로 중요하다면, 도입하기 전에 위 비교표에 있는 각 프로젝트의 GitHub 저장소에서 직접 세부 정보를 확인하십시오.',
       },
@@ -3937,7 +3946,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'BMO Chatbot은 무엇을 합니까?', a: 'BMO Chatbot은 현재 열려 있는 노트를 참조 컨텍스트로 사용하여 로컬 또는 클라우드 모델과 대화하는 가벼운 Obsidian 채팅 사이드바입니다. 주로 단일 노트 채팅을 원하는 사용자에게는 Copilot for Obsidian보다 가벼운 대안입니다.' },
           { q: 'Obsidian에서 여러 AI 플러그인을 동시에 사용할 수 있습니까?', a: '가능합니다. 이 플러그인들은 상호 배타적이지 않습니다 — 각 플러그인이 같은 일을 두고 경쟁하기보다 서로 다른 역할을 담당하므로, 많은 사용자가 Smart Connections를 Copilot for Obsidian이나 Text Generator와 함께 사용합니다.' },
           { q: '이 플러그인들이 내 노트를 클라우드로 전송합니까?', a: '클라우드 제공업체를 사용하도록 설정한 경우에만 그렇습니다. Smart Connections는 외부 API 키가 필요 없는 번들 로컬 임베딩 모델과 함께 제공되며, 다른 도구들도 모두 클라우드 제공업체의 대안으로 Ollama나 LM Studio를 통한 로컬 모델을 지원합니다 — 다만 클라우드 제공업체를 사용하면 관련 노트 내용이 처리를 위해 해당 제공업체로 전송됩니다.' },
-          { q: 'Copilot for Obsidian의 Vault QA 모드란 무엇입니까?', a: 'Vault QA는 Copilot for Obsidian의 검색 모드로, 열려 있는 노트 하나만 참조하는 대신 전체 볼트에서 질문과 관련된 구절을 검색하여 이를 바탕으로 답을 생성합니다.' },
+          { q: 'Copilot for Obsidian의 Vault QA 모드란 무엇입니까?', a: '버전 안내: Copilot for Obsidian 4.0(2026년 8월)부터 Vault QA는 별도의 모드가 아닙니다. 에이전트 기반 Copilot Chat이 볼트를 검색하며, Quick Chat의 자동 볼트 검색에는 Copilot Plus가 필요합니다. 이 글에서 말하는 Vault QA 모드는 이 볼트 검색을 뜻합니다. Vault QA는 Copilot for Obsidian의 검색 모드로, 열려 있는 노트 하나만 참조하는 대신 전체 볼트에서 질문과 관련된 구절을 검색하여 이를 바탕으로 답을 생성합니다.' },
           { q: '어떤 플러그인을 가장 먼저 설치해야 합니까?', a: 'Obsidian을 사용하며 어디서부터 시작해야 할지 확실하지 않다면, Smart Connections가 무난한 첫 설치 대상입니다 — 자체 번들 로컬 임베딩 모델을 사용해 별도 설정 없이 작동합니다. 대신 Logseq를 사용한다면, logseq-copilot이 이 비교에서 Logseq를 위해 만들어진 유일한 도구입니다.' },
         ],
       },
@@ -3971,7 +3980,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       url: 'https://www.promptquorum.com/ko/power-local-llm/obsidian-logseq-ai-plugins',
       inLanguage: 'ko',
       datePublished: '2026-09-05',
-      dateModified: '2026-09-05',
+      dateModified: '2026-12-13',
       author: { '@type': 'Organization', name: 'PromptQuorum' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       educationalLevel: 'Intermediate',

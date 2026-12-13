@@ -380,7 +380,7 @@ snippetBlocks: [
         numberedItems: [
           'Install Termux from F-Droid (not the Play Store version — the Play Store build is outdated and breaks Ollama installs).',
           'In Termux: `pkg update && pkg install curl`',
-          'Install Ollama: `curl -fsSL https://ollama.com/install.sh | sh` — this detects the Android ARM64 environment and installs the correct binary.',
+          'Install Ollama: `pkg install ollama` — installs the Ollama package from the Termux repository.',
           'Pull a model: `ollama pull qwen3:1.7b` or `ollama pull phi4-mini`.',
           'Start the server: `ollama serve` (keep this running in a Termux session or use a background widget).',
           'Interact via Termux: `ollama run phi4-mini` — or connect any app that supports an OpenAI-compatible endpoint at `http://localhost:11434`.',
@@ -574,10 +574,10 @@ snippetBlocks: [
         items: [
           '**Storage partitions:** Android\'s `/data/user/0/` (private app storage) and `/sdcard/` (shared storage) are separate partitions. Most local LLM apps store models in private app storage, which is not browsable in the file manager without root. If you want to share a GGUF file between Maid and PocketPal AI, it must be copied to a shared location first.',
           '**RAM allocation:** Android does not give third-party apps a guaranteed memory allocation. If the system needs RAM, it kills background processes — including inference processes. On 12 GB RAM devices (S25 Ultra default), this is rarely an issue during active use. On 8 GB RAM phones, launching any other app during inference can interrupt it.',
-          '**Samsung One UI background kill:** The most aggressive of the major Android OEMs. Navigate to Settings → Device Care → Battery → Background Usage Limits → Sleeping Apps, and manually remove any LLM app from this list. Also lock the app in the recent apps tray by tapping its icon.',
+          '**Samsung One UI background kill:** Widely reported as one of the most aggressive among the major Android makers ([dontkillmyapp.com](https://dontkillmyapp.com/samsung)). Navigate to Settings → Device Care → Battery → Background Usage Limits → Sleeping Apps, and manually remove any LLM app from this list. Also lock the app in the recent apps tray by tapping its icon.',
           '**OnePlus OxygenOS background kill:** Similar to Samsung. Go to Settings → Battery → Battery Optimization, find the LLM app, and set it to "Don\'t optimize". Additionally, lock the app in the recent apps overview.',
           '**Pixel (AOSP-nearest):** Background behavior is the most predictable. Apps requesting `FOREGROUND_SERVICE` permission (PocketPal AI and Maid do this) run reliably during active inference on Pixel. Battery optimizer exclusion is still recommended for very long sessions.',
-          '**Xiaomi MIUI/HyperOS:** Most aggressive background kill after Samsung. The "Battery Saver" feature can terminate inference mid-generation. Go to Settings → Apps → Manage Apps → [app] → Battery Saver → No Restrictions.',
+          '**Xiaomi MIUI/HyperOS:** Also often reported to kill background apps aggressively. The "Battery Saver" feature can terminate inference mid-generation. Go to Settings → Apps → Manage Apps → [app] → Battery Saver → No Restrictions.',
         ],
         callouts: [
           {
@@ -626,7 +626,7 @@ snippetBlocks: [
         callouts: [
           {
             type: 'tip',
-            text: 'The Termux + Ollama setup also works as a local API server for other apps on the same phone. For example, apps like Obsidian (with the Local REST API plugin) or custom Shortcuts-style automation can query `localhost:11434/api/generate` to run AI tasks without internet — a genuinely useful home-screen automation pattern.',
+            text: 'The Termux + Ollama setup also works as a local API server for other apps on the same phone. For example, apps like an Obsidian community AI plugin that supports Ollama or custom Shortcuts-style automation can query `localhost:11434/api/generate` to run AI tasks without internet — a genuinely useful home-screen automation pattern.',
           },
         ],
       },
@@ -1126,7 +1126,7 @@ snippetBlocks: [
         numberedItems: [
           'Installieren Sie Termux von F-Droid (nicht die Play Store-Version — der Play Store-Build ist veraltet und bricht Ollama-Installationen).',
           'In Termux: `pkg update && pkg install curl`',
-          'Installieren Sie Ollama: `curl -fsSL https://ollama.com/install.sh | sh` — dies erkennt die Android ARM64-Umgebung und installiert das richtige Binary.',
+          'Installieren Sie Ollama: `pkg install ollama` — installiert das Ollama-Paket aus dem Termux-Repository.',
           'Ziehen Sie ein Modell: `ollama pull qwen3:1.7b` oder `ollama pull phi4-mini`.',
           'Starten Sie den Server: `ollama serve` (halten Sie dies in einer Termux-Sitzung laufen oder verwenden Sie ein Hintergrund-Widget).',
           'Interagieren Sie via Termux: `ollama run phi4-mini` — oder verbinden Sie eine beliebige App, die einen OpenAI-kompatiblen Endpoint auf `http://localhost:11434` unterstützt.',
@@ -1320,10 +1320,10 @@ snippetBlocks: [
         items: [
           '**Speicherpartitionen:** Androids `/data/user/0/` (privater App-Speicher) und `/sdcard/` (gemeinsamer Speicher) sind separate Partitionen. Die meisten lokalen LLM-Apps speichern Modelle in privatem App-Speicher, das nicht ohne Root im Dateimanager durchsuchbar ist. Wenn Sie eine GGUF-Datei zwischen Maid und PocketPal AI teilen möchten, muss es zunächst an einen gemeinsamen Ort kopiert werden.',
           '**RAM-Zuteilung:** Android gibt Drittanbieter-Apps keine garantierte Speicherzuteilung. Wenn das System RAM benötigt, beendet es Hintergrundprozesse — einschließlich Inferenzprozesse. Auf 12 GB RAM-Geräten (S25 Ultra Standard) ist dies während aktiver Nutzung selten ein Problem. Auf 8 GB RAM-Telefonen kann das Starten einer anderen beliebigen App während der Inferenz es unterbrechen.',
-          '**Samsung One UI Hintergrund-Kill:** Das aggressivste der großen Android-OEMs. Navigieren Sie zu Einstellungen → Gerätewartung → Batterie → Hintergrundnutzungs-Limits → Schlafende Apps, und entfernen Sie manuell eine beliebige LLM-App aus dieser Liste. Sperren Sie auch die App in der aktuellen Apps-Übersicht durch Tippen auf sein Symbol.',
+          '**Samsung One UI Hintergrund-Kill:** Gilt laut vielen Berichten als besonders aggressiv unter den großen Android-Herstellern ([dontkillmyapp.com](https://dontkillmyapp.com/samsung)). Navigieren Sie zu Einstellungen → Gerätewartung → Batterie → Hintergrundnutzungs-Limits → Schlafende Apps, und entfernen Sie manuell eine beliebige LLM-App aus dieser Liste. Sperren Sie auch die App in der aktuellen Apps-Übersicht durch Tippen auf sein Symbol.',
           '**OnePlus OxygenOS Hintergrund-Kill:** Ähnlich wie Samsung. Gehen Sie zu Einstellungen → Batterie → Batterieoptimierung, finden Sie die LLM-App und setzen Sie sie auf "Nicht optimieren". Sperren Sie zusätzlich die App in der aktuellen Apps-Übersicht.',
           '**Pixel (AOSP-nächster):** Hintergrundverhalten ist am vorhersagbarsten. Apps, die `FOREGROUND_SERVICE` Berechtigung anfordert (PocketPal AI und Maid tun dies), laufen zuverlässig während aktiver Inferenz auf Pixel. Batterie-Optimierer-Ausschluss wird immer noch für sehr lange Sessions empfohlen.',
-          '**Xiaomi MIUI/HyperOS:** Aggressivster Hintergrund-Kill nach Samsung. Die "Batteriespar"-Funktion kann die Inferenz mitten in der Generierung beenden. Gehen Sie zu Einstellungen → Apps → Apps verwalten → [App] → Batteriespar → Keine Einschränkungen.',
+          '**Xiaomi MIUI/HyperOS:** Beendet laut Berichten ebenfalls häufig Hintergrund-Apps. Die "Batteriespar"-Funktion kann die Inferenz mitten in der Generierung beenden. Gehen Sie zu Einstellungen → Apps → Apps verwalten → [App] → Batteriespar → Keine Einschränkungen.',
         ],
         callouts: [
           {
@@ -1372,7 +1372,7 @@ snippetBlocks: [
         callouts: [
           {
             type: 'tip',
-            text: 'Das Termux + Ollama Setup funktioniert auch als lokaler API-Server für andere Apps auf demselben Telefon. Zum Beispiel können Apps wie Obsidian (mit dem Local REST API Plugin) oder benutzerdefinierte Shortcuts-artige Automatisierung `localhost:11434/api/generate` abfragen, um KI-Aufgaben ohne Internet auszuführen — ein echtsinnig nützliches Home-Screen-Automatisierungsmuster.',
+            text: 'Das Termux + Ollama Setup funktioniert auch als lokaler API-Server für andere Apps auf demselben Telefon. Zum Beispiel können Apps wie ein Obsidian-Community-KI-Plugin mit Ollama-Unterstützung oder benutzerdefinierte Shortcuts-artige Automatisierung `localhost:11434/api/generate` abfragen, um KI-Aufgaben ohne Internet auszuführen — ein echtsinnig nützliches Home-Screen-Automatisierungsmuster.',
           },
         ],
       },
@@ -1478,7 +1478,7 @@ snippetBlocks: [
           '**Empfohlene Apps für DACH-Unternehmenseinsatz:** Maid (F-Droid, kein Google-Konto nötig, GGUF-Import) für Datenschutz-Puristen. PocketPal AI (Play Store, Hugging Face-Integration) für komfortabelste GGUF-Auswahl. Ollama via Termux für IT-Teams, die lokale API-Integration in bestehende Prozesse benötigen.',
           '**Geeignete Modelle für deutsche Texte:** Qwen3 1.7B und Phi-4 Mini bieten gute Deutschkenntnisse auf Mobilgeräten. Für qualitativ hochwertige deutsche Ausgabe auf 12GB+ Geräten: Qwen3 4B. Deutsche Eingabe (Umlaute, ß) wird von allen genannten Modellen korrekt verarbeitet.',
           '**Samsung-Geräte in Deutschland:** Samsung Galaxy S25 Ultra und S24 Ultra sind in Deutschland sehr verbreitet. Wichtig: Samsung DeX-Modus (USB-C-Display) ermöglicht produktivere Nutzung von Ollama via Termux. Samsung Device Care muss für lokale KI-Apps konfiguriert werden (Batterieoptimierung deaktivieren für die App).',
-          '**Play Store vs. F-Droid in Deutschland:** Beide Plattformen sind uneingeschränkt verfügbar. Datenschutzbewusste Nutzer bevorzugen F-Droid (Maid, Termux ohne Google-Konto). Deutsche Anleitungen zu Termux-Installation finden sich auf Heise Developer, c\'t und in der deutschen Ollama-Community auf GitHub.',
+          '**Play Store vs. F-Droid in Deutschland:** Beide Plattformen sind uneingeschränkt verfügbar. Datenschutzbewusste Nutzer bevorzugen F-Droid (Maid, Termux ohne Google-Konto). Die Installation beschreibt das offizielle Termux-Wiki ([wiki.termux.com](https://wiki.termux.com/)).',
         ],
       },
       relatedReading: {
@@ -1895,7 +1895,7 @@ snippetBlocks: [
         numberedItems: [
           'Installez Termux depuis F-Droid (pas la version Play Store — le build Play Store est obsolète et casse les installations Ollama).',
           'Dans Termux : `pkg update && pkg install curl`',
-          'Installez Ollama : `curl -fsSL https://ollama.com/install.sh | sh` — cela détecte l\'environnement Android ARM64 et installe le bon binaire.',
+          'Installez Ollama : `pkg install ollama` — installe le paquet Ollama du dépôt Termux.',
           'Tirez un modèle : `ollama pull qwen3:1.7b` ou `ollama pull phi4-mini`.',
           'Démarrez le serveur : `ollama serve` (gardez cela actif dans une session Termux ou utilisez un widget d\'arrière-plan).',
           'Interagissez via Termux : `ollama run phi4-mini` — ou connectez n\'importe quelle application supportant un endpoint compatible OpenAI à `http://localhost:11434`.',
@@ -2089,10 +2089,10 @@ snippetBlocks: [
         items: [
           '**Partitions de stockage :** Le `/data/user/0/` (stockage privé d\'application) d\'Android et `/sdcard/` (stockage partagé) sont des partitions séparées. La plupart des applications IA locales stockent les modèles dans un stockage d\'application privé, qui n\'est pas consultable dans le gestionnaire de fichiers sans root. Si vous souhaitez partager un fichier GGUF entre Maid et PocketPal AI, il doit d\'abord être copié à un emplacement partagé.',
           '**Allocation RAM :** Android ne donne pas aux applications tierces une allocation mémoire garantie. Si le système a besoin de RAM, il tue les processus d\'arrière-plan — incluant les processus d\'inférence. Sur les appareils 12 GB RAM (standard S25 Ultra), c\'est rarement un problème lors de l\'utilisation active. Sur les téléphones 8 GB RAM, lancer n\'importe quelle autre application pendant l\'inférence peut l\'interrompre.',
-          '**Samsung One UI tueur d\'arrière-plan :** Le plus agressif des grands OEM Android. Naviguer vers Paramètres → Maintenance d\'appareil → Batterie → Limites d\'utilisation d\'arrière-plan → Applications en veille, et supprimer manuellement n\'importe quelle application IA de cette liste. Aussi verrouillez l\'application dans la barre d\'applications récentes en tapant sur son icône.',
+          '**Samsung One UI tueur d\'arrière-plan :** Souvent signalé comme l’un des plus agressifs parmi les grands fabricants Android ([dontkillmyapp.com](https://dontkillmyapp.com/samsung)). Naviguer vers Paramètres → Maintenance d\'appareil → Batterie → Limites d\'utilisation d\'arrière-plan → Applications en veille, et supprimer manuellement n\'importe quelle application IA de cette liste. Aussi verrouillez l\'application dans la barre d\'applications récentes en tapant sur son icône.',
           '**OnePlus OxygenOS tueur d\'arrière-plan :** Similaire à Samsung. Aller à Paramètres → Batterie → Optimisation de batterie, trouver l\'application IA et la définir à "Ne pas optimiser". Aussi verrouillez l\'application dans la barre d\'aperçu des applications récentes.',
           '**Pixel (AOSP-plus-proche) :** Le comportement d\'arrière-plan est le plus prévisible. Les applications demandant la permission `FOREGROUND_SERVICE` (PocketPal AI et Maid le font) s\'exécutent de manière fiable pendant l\'inférence active sur Pixel. L\'exclusion de l\'optimiseur de batterie est toujours recommandée pour les très longues sessions.',
-          '**Xiaomi MIUI/HyperOS :** Tueur d\'arrière-plan le plus agressif après Samsung. La fonction "Économiseur de batterie" peut terminer l\'inférence au milieu de la génération. Aller à Paramètres → Applications → Gérer les applications → [application] → Économiseur de batterie → Pas de restrictions.',
+          '**Xiaomi MIUI/HyperOS :** Également souvent signalé pour fermer agressivement les applications en arrière-plan. La fonction "Économiseur de batterie" peut terminer l\'inférence au milieu de la génération. Aller à Paramètres → Applications → Gérer les applications → [application] → Économiseur de batterie → Pas de restrictions.',
         ],
         callouts: [
           {
@@ -2141,7 +2141,7 @@ snippetBlocks: [
         callouts: [
           {
             type: 'tip',
-            text: 'La configuration Termux + Ollama fonctionne aussi comme serveur API local pour d\'autres applications sur le même téléphone. Par exemple, les applications comme Obsidian (avec le plugin API REST Local) ou l\'automatisation personnalisée peuvent interroger `localhost:11434/api/generate` pour exécuter les tâches IA sans Internet — un modèle d\'automatisation d\'écran d\'accueil véritablement utile et pratique.',
+            text: 'La configuration Termux + Ollama fonctionne aussi comme serveur API local pour d\'autres applications sur le même téléphone. Par exemple, les applications comme une extension IA communautaire Obsidian compatible avec Ollama ou l\'automatisation personnalisée peuvent interroger `localhost:11434/api/generate` pour exécuter les tâches IA sans Internet — un modèle d\'automatisation d\'écran d\'accueil véritablement utile et pratique.',
           },
         ],
       },
@@ -2645,7 +2645,7 @@ snippetBlocks: [
         numberedItems: [
           'F-Droid から Termux をインストール（Play Store バージョンではない—Play Store ビルドは廃止されており Ollama インストールを破壊）。',
           'Termux 内：`pkg update && pkg install curl`',
-          'Ollama をインストール：`curl -fsSL https://ollama.com/install.sh | sh`—これは Android ARM64 環境を検出し正しいバイナリをインストール。',
+          'Ollama をインストール：`pkg install ollama`。Termux リポジトリの Ollama パッケージがインストールされる。',
           'モデルをプル：`ollama pull qwen3:1.7b` または `ollama pull phi4-mini`。',
           'サーバーを開始：`ollama serve`（これを Termux セッション内で実行し続けるまたはバックグラウンドウィジェット使用）。',
           'Termux 経由で相互作用：`ollama run phi4-mini`—またはローカルホスト:11434 で OpenAI 互換エンドポイントをサポート任意のアプリを接続。',
@@ -2839,10 +2839,10 @@ snippetBlocks: [
         items: [
           '**ストレージパーティション：** Android の `/data/user/0/`（プライベートアプリストレージ）と `/sdcard/`（共有ストレージ）は分割パーティション。ほとんどのローカル LLM アプリはプライベートアプリストレージにモデルを保存、ファイルマネージャーで root なしで閲覧不可。GGUF ファイルを Maid と PocketPal AI 間で共有したいなら、最初に共有場所へコピーする必要があります。',
           '**RAM 割り当て：** Android はサードパーティアプリに保証メモリ割り当てを提供しません。システムが RAM を必要とする場合、バックグラウンドプロセス—推論プロセス含む—を終了。12 GB RAM デバイス（S25 Ultra デフォルト）では、これはアクティブな使用中はまれに問題。8 GB RAM フォンでは、推論中に他のアプリを起動はそれを中断できます。',
-          '**Samsung One UI バックグラウンド・キル：** 大きい Android OEM のうち最も積極的。設定 → デバイスケア → バッテリー → バックグラウンド利用制限 → スリープアプリへナビゲート、手動で任意の LLM アプリをこのリストから削除。また、そのアイコンをタップして最近のアプリトレイでアプリをロック。',
+          '**Samsung One UI バックグラウンド・キル：**主要な Android メーカーの中でも特に積極的だと多く報告されている（[dontkillmyapp.com](https://dontkillmyapp.com/samsung)）。設定 → デバイスケア → バッテリー → バックグラウンド利用制限 → スリープアプリへナビゲート、手動で任意の LLM アプリをこのリストから削除。また、そのアイコンをタップして最近のアプリトレイでアプリをロック。',
           '**OnePlus OxygenOS バックグラウンド・キル：** Samsung に類似。設定 → バッテリー → バッテリー最適化へ移動、LLM アプリを見つけ、「最適化しない」に設定。また、最近のアプリ概要でアプリをロック。',
           '**Pixel（AOSP に最も近い）：** バックグラウンド動作は最も予測可能。`FOREGROUND_SERVICE` 権限をリクエストするアプリ（PocketPal AI と Maid はこれを行う）は Pixel 上でアクティブな推論中に確実に実行。バッテリー最適化ツール除外は非常に長いセッション向けに推奨。',
-          '**Xiaomi MIUI/HyperOS：** Samsung 後で最も積極的なバックグラウンド・キル。「電池セーバー」機能は生成中央で推論を終了可能。設定 → アプリ → アプリ管理 → [アプリ] → 電池セーバー → 制限なしへ移動。',
+          '**Xiaomi MIUI/HyperOS：**こちらもバックグラウンドアプリを積極的に終了すると多く報告されている。「電池セーバー」機能は生成中央で推論を終了可能。設定 → アプリ → アプリ管理 → [アプリ] → 電池セーバー → 制限なしへ移動。',
         ],
         callouts: [
           {
@@ -2891,7 +2891,7 @@ snippetBlocks: [
         callouts: [
           {
             type: 'tip',
-            text: 'Termux + Ollama セットアップはまたサーム同じフォン上の他のアプリ向けローカル API サーバーとしても機能。例えば、アプリは Obsidian（Local REST API プラグイン付き）または custom shortcuts のような自動化が`localhost:11434/api/generate` をクエリでき、インターネット なしで AI タスク実行可能—本当に有用でプラクティカルなホーム画面自動化パターン。',
+            text: 'Termux + Ollama セットアップはまたサーム同じフォン上の他のアプリ向けローカル API サーバーとしても機能。例えば、アプリは Ollama 対応の Obsidian コミュニティ製 AI プラグインまたは custom shortcuts のような自動化が`localhost:11434/api/generate` をクエリでき、インターネット なしで AI タスク実行可能—本当に有用でプラクティカルなホーム画面自動化パターン。',
           },
         ],
       },
@@ -3412,7 +3412,7 @@ snippetBlocks: [
         numberedItems: [
           '从 F-Droid 安装 Termux（不要用 Play Store 版本——Play Store 版本已过时，会导致 Ollama 安装失败）。',
           '在 Termux 中运行：`pkg update && pkg install curl`',
-          '安装 Ollama：`curl -fsSL https://ollama.com/install.sh | sh`——它会检测安卓 ARM64 环境并安装正确的二进制文件。',
+          '安装 Ollama：`pkg install ollama`——从 Termux 软件源安装 Ollama 软件包。',
           '拉取模型：`ollama pull qwen3:1.7b` 或 `ollama pull phi4-mini`。',
           '启动服务：`ollama serve`（让它在 Termux 会话中持续运行，或使用后台小组件）。',
           '通过 Termux 交互：`ollama run phi4-mini`——或将任何支持兼容 OpenAI 端点的应用连接到 `http://localhost:11434`。',
@@ -3606,10 +3606,10 @@ snippetBlocks: [
         items: [
           '**存储分区：** 安卓的 `/data/user/0/`（应用私有存储）和 `/sdcard/`（共享存储）是相互独立的分区。多数本地LLM应用把模型存放在私有应用存储中，不获取 root 权限就无法在文件管理器中浏览。如果想在 Maid 和 PocketPal AI 之间共享 GGUF 文件，必须先把它复制到共享位置。',
           '**RAM 分配：** 安卓不会给第三方应用保证的内存配额。系统需要内存时，会结束后台进程——包括推理进程。在12 GB RAM 的设备上（S25 Ultra 的默认配置），正常使用时很少出现这个问题。在8 GB RAM 的手机上，推理期间启动任何其他应用都可能将其打断。',
-          '**Samsung One UI 后台查杀：** 主流安卓 OEM 中最激进的。进入“设置 → 设备维护 → 电池 → 后台使用限制 → 休眠应用”，手动把所有LLM应用从该列表中移除。同时点击应用图标，在最近任务列表中锁定它。',
+          '**Samsung One UI 后台查杀：**许多报告认为它是主流安卓厂商中最激进的之一（[dontkillmyapp.com](https://dontkillmyapp.com/samsung)）。进入“设置 → 设备维护 → 电池 → 后台使用限制 → 休眠应用”，手动把所有LLM应用从该列表中移除。同时点击应用图标，在最近任务列表中锁定它。',
           '**OnePlus OxygenOS 后台查杀：** 与 Samsung 类似。进入“设置 → 电池 → 电池优化”，找到该LLM应用并设为“不优化”。另外，在最近任务概览中锁定该应用。',
           '**Pixel（最接近 AOSP）：** 后台行为最可预测。请求 `FOREGROUND_SERVICE` 权限的应用（PocketPal AI 和 Maid 都会这样做）在 Pixel 上活跃推理时运行可靠。对于很长的会话，仍建议将其排除在电池优化之外。',
-          '**Xiaomi MIUI/HyperOS：** 后台查杀激进程度仅次于 Samsung。“省电模式”功能可能在生成中途终止推理。进入“设置 → 应用 → 应用管理 → [应用] → 省电策略 → 无限制”。',
+          '**Xiaomi MIUI/HyperOS：**同样常被反映会积极结束后台应用。“省电模式”功能可能在生成中途终止推理。进入“设置 → 应用 → 应用管理 → [应用] → 省电策略 → 无限制”。',
         ],
         callouts: [
           {
@@ -3658,7 +3658,7 @@ snippetBlocks: [
         callouts: [
           {
             type: 'tip',
-            text: 'Termux + Ollama 的配置也可以作为同一部手机上其他应用的本地 API 服务器。例如，Obsidian（配合 Local REST API 插件）或自定义的快捷指令式自动化，可以查询 `localhost:11434/api/generate`，在无网络的情况下运行 AI 任务——这是一种真正实用的主屏幕自动化模式。',
+            text: 'Termux + Ollama 的配置也可以作为同一部手机上其他应用的本地 API 服务器。例如，支持 Ollama 的 Obsidian 社区 AI 插件或自定义的快捷指令式自动化，可以查询 `localhost:11434/api/generate`，在无网络的情况下运行 AI 任务——这是一种真正实用的主屏幕自动化模式。',
           },
         ],
       },
@@ -4158,7 +4158,7 @@ snippetBlocks: [
         numberedItems: [
           'Instala Termux desde F-Droid (no la versión de Play Store — la compilación de Play Store está desactualizada y rompe las instalaciones de Ollama).',
           'En Termux: `pkg update && pkg install curl`',
-          'Instala Ollama: `curl -fsSL https://ollama.com/install.sh | sh` — esto detecta el entorno Android ARM64 e instala el binario correcto.',
+          'Instala Ollama: `pkg install ollama` — instala el paquete Ollama del repositorio de Termux.',
           'Descarga un modelo: `ollama pull qwen3:1.7b` o `ollama pull phi4-mini`.',
           'Inicia el servidor: `ollama serve` (mantenlo ejecutándose en una sesión de Termux o usa un widget en segundo plano).',
           'Interactúa via Termux: `ollama run phi4-mini` — o conecta cualquier app que soporte un endpoint compatible con OpenAI en `http://localhost:11434`.',
@@ -4352,10 +4352,10 @@ snippetBlocks: [
         items: [
           '**Particiones de almacenamiento:** El `/data/user/0/` de Android (almacenamiento privado de la app) y `/sdcard/` (almacenamiento compartido) son particiones separadas. La mayoría de apps de LLM local almacenan modelos en almacenamiento privado de la app, que no es navegable desde el gestor de archivos sin root. Si quieres compartir un archivo GGUF entre Maid y PocketPal AI, primero debe copiarse a una ubicación compartida.',
           '**Asignación de RAM:** Android no garantiza una asignación de memoria a las apps de terceros. Si el sistema necesita RAM, elimina procesos en segundo plano — incluidos los procesos de inferencia. En dispositivos con 12 GB de RAM (S25 Ultra por defecto), esto raramente es un problema durante el uso activo. En teléfonos con 8 GB de RAM, lanzar cualquier otra app durante la inferencia puede interrumpirla.',
-          '**Eliminación en segundo plano de Samsung One UI:** La más agresiva de los principales fabricantes de Android. Ve a Ajustes → Cuidado del dispositivo → Batería → Límites de uso en segundo plano → Apps en modo sueño, y elimina manualmente cualquier app de LLM de esta lista. También fija la app en la bandeja de recientes tocando su icono.',
+          '**Eliminación en segundo plano de Samsung One UI:** Según numerosos informes, una de las más agresivas entre los grandes fabricantes de Android ([dontkillmyapp.com](https://dontkillmyapp.com/samsung)). Ve a Ajustes → Cuidado del dispositivo → Batería → Límites de uso en segundo plano → Apps en modo sueño, y elimina manualmente cualquier app de LLM de esta lista. También fija la app en la bandeja de recientes tocando su icono.',
           '**Eliminación en segundo plano de OnePlus OxygenOS:** Similar a Samsung. Ve a Ajustes → Batería → Optimización de batería, encuentra la app de LLM y ponla en "No optimizar". Adicionalmente, fija la app en la vista general de recientes.',
           '**Pixel (más cercano a AOSP):** El comportamiento en segundo plano es el más predecible. Las apps que solicitan el permiso `FOREGROUND_SERVICE` (PocketPal AI y Maid lo hacen) se ejecutan de forma fiable durante la inferencia activa en Pixel. Aun así se recomienda la exclusión del optimizador de batería para sesiones muy largas.',
-          '**Xiaomi MIUI/HyperOS:** La eliminación en segundo plano más agresiva después de Samsung. La función "Ahorro de batería" puede terminar la inferencia a mitad de la generación. Ve a Ajustes → Apps → Gestionar apps → [app] → Ahorro de batería → Sin restricciones.',
+          '**Xiaomi MIUI/HyperOS:** También se informa a menudo de que cierra apps en segundo plano de forma agresiva. La función "Ahorro de batería" puede terminar la inferencia a mitad de la generación. Ve a Ajustes → Apps → Gestionar apps → [app] → Ahorro de batería → Sin restricciones.',
         ],
         callouts: [
           {
@@ -4404,7 +4404,7 @@ snippetBlocks: [
         callouts: [
           {
             type: 'tip',
-            text: 'La configuración de Termux + Ollama también funciona como servidor API local para otras apps en el mismo teléfono. Por ejemplo, apps como Obsidian (con el plugin Local REST API) o automatizaciones personalizadas similares a Shortcuts pueden consultar `localhost:11434/api/generate` para ejecutar tareas de IA sin internet — un patrón de automatización de pantalla de inicio genuinamente útil.',
+            text: 'La configuración de Termux + Ollama también funciona como servidor API local para otras apps en el mismo teléfono. Por ejemplo, apps como un plugin de IA de la comunidad de Obsidian compatible con Ollama o automatizaciones personalizadas similares a Shortcuts pueden consultar `localhost:11434/api/generate` para ejecutar tareas de IA sin internet — un patrón de automatización de pantalla de inicio genuinamente útil.',
           },
         ],
       },
@@ -4904,7 +4904,7 @@ snippetBlocks: [
         numberedItems: [
           'Instale o Termux pelo F-Droid (não a versão da Play Store — a compilação da Play Store está desatualizada e quebra as instalações do Ollama).',
           'No Termux: `pkg update && pkg install curl`',
-          'Instale o Ollama: `curl -fsSL https://ollama.com/install.sh | sh` — isso detecta o ambiente Android ARM64 e instala o binário correto.',
+          'Instale o Ollama: `pkg install ollama` — instala o pacote Ollama do repositório do Termux.',
           'Baixe um modelo: `ollama pull qwen3:1.7b` ou `ollama pull phi4-mini`.',
           'Inicie o servidor: `ollama serve` (mantenha-o rodando em uma sessão do Termux ou use um widget em segundo plano).',
           'Interaja via Termux: `ollama run phi4-mini` — ou conecte qualquer app que suporte um endpoint compatível com OpenAI em `http://localhost:11434`.',
@@ -5098,10 +5098,10 @@ snippetBlocks: [
         items: [
           '**Partições de armazenamento:** O `/data/user/0/` do Android (armazenamento privado do app) e o `/sdcard/` (armazenamento compartilhado) são partições separadas. A maioria dos apps de LLM local armazena modelos no armazenamento privado do app, que não é navegável pelo gerenciador de arquivos sem root. Se você quer compartilhar um arquivo GGUF entre o Maid e o PocketPal AI, ele deve primeiro ser copiado para um local compartilhado.',
           '**Alocação de RAM:** O Android não garante uma alocação de memória aos apps de terceiros. Se o sistema precisa de RAM, ele encerra processos em segundo plano — incluindo os processos de inferência. Em dispositivos com 12 GB de RAM (S25 Ultra padrão), isso raramente é um problema durante o uso ativo. Em celulares com 8 GB de RAM, abrir qualquer outro app durante a inferência pode interrompê-la.',
-          '**Encerramento em segundo plano do Samsung One UI:** O mais agressivo dos principais fabricantes de Android. Navegue até Configurações → Cuidado do dispositivo → Bateria → Limites de uso em segundo plano → Apps em modo de suspensão e remova manualmente qualquer app de LLM desta lista. Também fixe o app na bandeja de recentes tocando em seu ícone.',
+          '**Encerramento em segundo plano do Samsung One UI:** Segundo muitos relatos, um dos mais agressivos entre os grandes fabricantes de Android ([dontkillmyapp.com](https://dontkillmyapp.com/samsung)). Navegue até Configurações → Cuidado do dispositivo → Bateria → Limites de uso em segundo plano → Apps em modo de suspensão e remova manualmente qualquer app de LLM desta lista. Também fixe o app na bandeja de recentes tocando em seu ícone.',
           '**Encerramento em segundo plano do OnePlus OxygenOS:** Semelhante à Samsung. Vá até Configurações → Bateria → Otimização de bateria, encontre o app de LLM e defina-o como "Não otimizar". Adicionalmente, fixe o app na visão geral de recentes.',
           '**Pixel (mais próximo do AOSP):** O comportamento em segundo plano é o mais previsível. Os apps que solicitam a permissão `FOREGROUND_SERVICE` (PocketPal AI e Maid fazem isso) rodam de forma confiável durante a inferência ativa no Pixel. Ainda assim, a exclusão do otimizador de bateria é recomendada para sessões muito longas.',
-          '**Xiaomi MIUI/HyperOS:** O encerramento em segundo plano mais agressivo depois da Samsung. O recurso "Economia de bateria" pode terminar a inferência no meio da geração. Vá até Configurações → Apps → Gerenciar apps → [app] → Economia de bateria → Sem restrições.',
+          '**Xiaomi MIUI/HyperOS:** Também há muitos relatos de que encerra apps em segundo plano de forma agressiva. O recurso "Economia de bateria" pode terminar a inferência no meio da geração. Vá até Configurações → Apps → Gerenciar apps → [app] → Economia de bateria → Sem restrições.',
         ],
         callouts: [
           {
@@ -5150,7 +5150,7 @@ snippetBlocks: [
         callouts: [
           {
             type: 'tip',
-            text: 'A configuração de Termux + Ollama também funciona como servidor de API local para outros apps no mesmo celular. Por exemplo, apps como o Obsidian (com o plugin Local REST API) ou automações personalizadas semelhantes ao Atalhos podem consultar `localhost:11434/api/generate` para executar tarefas de IA sem internet — um padrão de automação de tela inicial genuinamente útil.',
+            text: 'A configuração de Termux + Ollama também funciona como servidor de API local para outros apps no mesmo celular. Por exemplo, apps como um plugin de IA da comunidade do Obsidian compatível com Ollama ou automações personalizadas semelhantes ao Atalhos podem consultar `localhost:11434/api/generate` para executar tarefas de IA sem internet — um padrão de automação de tela inicial genuinamente útil.',
           },
         ],
       },
@@ -5650,7 +5650,7 @@ snippetBlocks: [
         numberedItems: [
           'ثبّت Termux من F-Droid (لا نسخة Play Store — بناء Play Store قديم ويُعطّل تثبيتات Ollama).',
           'في Termux: `pkg update && pkg install curl`',
-          'ثبّت برنامج Ollama: `curl -fsSL https://ollama.com/install.sh | sh` — يكتشف هذا بيئة Android ARM64 ويثبّت الثنائي الصحيح.',
+          'ثبّت Ollama: `pkg install ollama` — يثبّت حزمة Ollama من مستودع Termux.',
           'نزّل نموذجاً: `ollama pull qwen3:1.7b` أو `ollama pull phi4-mini`.',
           'شغّل الخادم: `ollama serve` (أبقه يعمل في جلسة Termux أو استخدم أداة عنصر واجهة للخلفية).',
           'تفاعل عبر Termux: `ollama run phi4-mini` — أو وصّل أي تطبيق يدعم نقطة نهاية متوافقة مع OpenAI على `http://localhost:11434`.',
@@ -5844,10 +5844,10 @@ snippetBlocks: [
         items: [
           '**أقسام التخزين:** `/data/user/0/` في Android (التخزين الخاص بالتطبيق) و`/sdcard/` (التخزين المشترك) قسمان منفصلان. تخزّن معظم تطبيقات LLM المحلية النماذج في التخزين الخاص بالتطبيق، غير القابل للتصفح من مدير الملفات بلا صلاحيات root. إن أردت مشاركة ملف GGUF بين Maid وPocketPal AI، يجب نسخه أولاً إلى موقع مشترك.',
           '**تخصيص RAM:** Android لا يضمن تخصيص ذاكرة لتطبيقات الطرف الثالث. إن احتاج النظام ذاكرة، أنهى العمليات الخلفية — بما في ذلك عمليات الاستدلال. على الأجهزة بـ 12 غيغابايت RAM (S25 Ultra افتراضياً)، نادراً ما يكون هذا مشكلة أثناء الاستخدام الفعال. على الهواتف بـ 8 غيغابايت RAM، قد يقاطع فتح أي تطبيق آخر أثناء الاستدلال العملية.',
-          '**إنهاء خلفية Samsung One UI:** الأكثر عدوانية بين كبار مصنّعي Android. اذهب إلى الإعدادات ← العناية بالجهاز ← البطارية ← حدود استخدام الخلفية ← التطبيقات في وضع السكون، وأزل يدوياً أي تطبيق LLM من هذه القائمة. ثبّت أيضاً التطبيق في درج التطبيقات الأخيرة بالنقر على أيقونته.',
+          '**إنهاء خلفية Samsung One UI:** تفيد تقارير كثيرة بأنه من أكثر الأنظمة عدوانية بين كبار مصنّعي Android ([dontkillmyapp.com](https://dontkillmyapp.com/samsung)). اذهب إلى الإعدادات ← العناية بالجهاز ← البطارية ← حدود استخدام الخلفية ← التطبيقات في وضع السكون، وأزل يدوياً أي تطبيق LLM من هذه القائمة. ثبّت أيضاً التطبيق في درج التطبيقات الأخيرة بالنقر على أيقونته.',
           '**إنهاء خلفية OnePlus OxygenOS:** مشابه لـ Samsung. اذهب إلى الإعدادات ← البطارية ← تحسين البطارية، ابحث عن تطبيق LLM واضبطه على "عدم التحسين". أضف أيضاً تثبيت التطبيق في نظرة عامة على التطبيقات الأخيرة.',
           '**Pixel (الأقرب لـ AOSP):** السلوك الخلفي الأكثر قابلية للتنبؤ. التطبيقات التي تطلب إذن `FOREGROUND_SERVICE` (PocketPal AI وMaid يفعلان ذلك) تعمل بصورة موثوقة أثناء الاستدلال الفعال على Pixel. لا يزال يُوصى باستثناء مُحسِّن البطارية للجلسات الطويلة جداً.',
-          '**Xiaomi MIUI/HyperOS:** إنهاء الخلفية الأكثر عدوانية بعد Samsung. قد تُنهي ميزة "توفير البطارية" الاستدلال في منتصف التوليد. اذهب إلى الإعدادات ← التطبيقات ← إدارة التطبيقات ← [التطبيق] ← توفير البطارية ← بلا قيود.',
+          '**Xiaomi MIUI/HyperOS:** تفيد التقارير أيضًا بأنه كثيرًا ما يُنهي تطبيقات الخلفية بقوة. قد تُنهي ميزة "توفير البطارية" الاستدلال في منتصف التوليد. اذهب إلى الإعدادات ← التطبيقات ← إدارة التطبيقات ← [التطبيق] ← توفير البطارية ← بلا قيود.',
         ],
         callouts: [
           {
@@ -5896,7 +5896,7 @@ snippetBlocks: [
         callouts: [
           {
             type: 'tip',
-            text: 'إعداد Termux + Ollama يعمل أيضاً كخادم واجهة برمجية محلية لتطبيقات أخرى على الهاتف ذاته. على سبيل المثال، تطبيقات مثل Obsidian (مع إضافة Local REST API) أو أتمتة مخصصة مشابهة لـ Shortcuts تستطيع الاستعلام من `localhost:11434/api/generate` لتنفيذ مهام الذكاء الاصطناعي بلا إنترنت — نمط أتمتة شاشة رئيسية مفيد فعلاً.',
+            text: 'إعداد Termux + Ollama يعمل أيضاً كخادم واجهة برمجية محلية لتطبيقات أخرى على الهاتف ذاته. على سبيل المثال، تطبيقات مثل إضافة ذكاء اصطناعي مجتمعية في Obsidian تدعم Ollama أو أتمتة مخصصة مشابهة لـ Shortcuts تستطيع الاستعلام من `localhost:11434/api/generate` لتنفيذ مهام الذكاء الاصطناعي بلا إنترنت — نمط أتمتة شاشة رئيسية مفيد فعلاً.',
           },
         ],
       },
@@ -6400,7 +6400,7 @@ snippetBlocks: [
         numberedItems: [
           'F-Droid에서 Termux를 설치하십시오(Play Store 버전 아님 — Play Store 빌드는 오래되어 Ollama 설치를 중단시킵니다).',
           'Termux에서: `pkg update && pkg install curl`',
-          'Ollama 설치: `curl -fsSL https://ollama.com/install.sh | sh` — 이것이 Android ARM64 환경을 감지하고 올바른 바이너리를 설치합니다.',
+          'Ollama 설치: `pkg install ollama` — Termux 저장소의 Ollama 패키지를 설치합니다.',
           '모델 다운로드: `ollama pull qwen3:1.7b` 또는 `ollama pull phi4-mini`.',
           '서버 시작: `ollama serve`(Termux 세션에서 실행 유지 또는 백그라운드 위젯 사용).',
           'Termux를 통해 상호작용: `ollama run phi4-mini` — 또는 `http://localhost:11434`에서 OpenAI 호환 엔드포인트를 지원하는 모든 앱 연결.',
@@ -6594,10 +6594,10 @@ snippetBlocks: [
         items: [
           '**스토리지 파티션:** Android의 `/data/user/0/`(앱 프라이빗 스토리지)와 `/sdcard/`(공유 스토리지)는 별도의 파티션입니다. 대부분의 로컬 LLM 앱은 앱 프라이빗 스토리지에 모델을 저장하는데, 이는 루트 없이 파일 관리자에서 탐색할 수 없습니다. Maid와 PocketPal AI 간에 GGUF 파일을 공유하려면 먼저 공유 위치로 복사해야 합니다.',
           '**RAM 할당:** Android는 타사 앱에 메모리 할당을 보장하지 않습니다. 시스템이 RAM이 필요하면 추론 프로세스를 포함한 백그라운드 프로세스를 종료합니다. RAM 12 GB 기기(S25 Ultra 기본값)에서는 활성 사용 중 거의 문제가 없습니다. RAM 8 GB 스마트폰에서는 추론 중 다른 앱을 실행하면 중단될 수 있습니다.',
-          '**Samsung One UI 백그라운드 종료:** 주요 Android 제조사 중 가장 공격적입니다. 설정 → 기기 케어 → 배터리 → 백그라운드 사용 제한 → 절전 모드 앱으로 이동하여 이 목록의 모든 LLM 앱을 수동으로 제거하십시오. 또한 최근 앱 아이콘을 눌러 앱을 고정하십시오.',
+          '**Samsung One UI 백그라운드 종료:** 주요 Android 제조사 중 가장 공격적인 편이라는 보고가 많습니다([dontkillmyapp.com](https://dontkillmyapp.com/samsung)). 설정 → 기기 케어 → 배터리 → 백그라운드 사용 제한 → 절전 모드 앱으로 이동하여 이 목록의 모든 LLM 앱을 수동으로 제거하십시오. 또한 최근 앱 아이콘을 눌러 앱을 고정하십시오.',
           '**OnePlus OxygenOS 백그라운드 종료:** Samsung과 유사합니다. 설정 → 배터리 → 배터리 최적화로 이동하여 LLM 앱을 찾아 "최적화하지 않음"으로 설정하십시오. 추가로 최근 앱 개요에서 앱을 고정하십시오.',
           '**Pixel(AOSP에 가장 가까움):** 백그라운드 동작이 가장 예측 가능합니다. `FOREGROUND_SERVICE` 권한을 요청하는 앱(PocketPal AI와 Maid가 해당)은 Pixel에서 활성 추론 중 안정적으로 실행됩니다. 매우 긴 세션에는 배터리 최적화 제외를 권장합니다.',
-          '**Xiaomi MIUI/HyperOS:** Samsung 다음으로 가장 공격적인 백그라운드 종료. "배터리 절약" 기능이 생성 도중 추론을 종료할 수 있습니다. 설정 → 앱 → 앱 관리 → [앱] → 배터리 절약 → 제한 없음으로 이동하십시오.',
+          '**Xiaomi MIUI/HyperOS:** 역시 백그라운드 앱을 적극적으로 종료한다는 보고가 많습니다. "배터리 절약" 기능이 생성 도중 추론을 종료할 수 있습니다. 설정 → 앱 → 앱 관리 → [앱] → 배터리 절약 → 제한 없음으로 이동하십시오.',
         ],
         callouts: [
           {
@@ -6646,7 +6646,7 @@ snippetBlocks: [
         callouts: [
           {
             type: 'tip',
-            text: 'Termux + Ollama 설정은 동일한 스마트폰의 다른 앱을 위한 로컬 API 서버로도 작동합니다. 예를 들어 Obsidian(Local REST API 플러그인)과 같은 앱이나 Shortcuts 유사 커스텀 자동화는 인터넷 없이 AI 작업을 실행하기 위해 `localhost:11434/api/generate`를 쿼리할 수 있습니다 — 진정으로 유용한 홈 화면 자동화 패턴입니다.',
+            text: 'Termux + Ollama 설정은 동일한 스마트폰의 다른 앱을 위한 로컬 API 서버로도 작동합니다. 예를 들어 Ollama를 지원하는 Obsidian 커뮤니티 AI 플러그인과 같은 앱이나 Shortcuts 유사 커스텀 자동화는 인터넷 없이 AI 작업을 실행하기 위해 `localhost:11434/api/generate`를 쿼리할 수 있습니다 — 진정으로 유용한 홈 화면 자동화 패턴입니다.',
           },
         ],
       },
