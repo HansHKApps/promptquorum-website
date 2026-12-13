@@ -92845,5 +92845,5462 @@
       "t14": "2026-12-27",
       "t28": "2027-01-10"
     }
+  },
+  {
+    "id": "fc495e62-5ea5-4503-a081-2910b2059060",
+    "slug": "/prompt-engineering/prompt-evaluation-metrics",
+    "date": "2026-12-13T13:04:28.005Z",
+    "fields": [
+      {
+        "field": "body",
+        "old": "8 FAQs, no prompt-score section",
+        "new": "13 FAQs, How To Score a Prompt section"
+      }
+    ],
+    "reason": "full refresh: prompt scoring section, new FAQs, fact and claim fixes, 9 locales",
+    "queries": [
+      "prompt score",
+      "prompt quality scoring metrics",
+      "what is prompt evaluation and how do i test prompts with metrics and judges?",
+      "prompt evaluation",
+      "prompt eval rate"
+    ],
+    "baseline": {
+      "position": 17.06,
+      "impressions": 254,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "28d to 2026-12-13 (EN page)"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "a0238f7a-e6ed-45e5-bfbf-08c7756351ff",
+    "slug": "/prompt-engineering/ai-powered-research",
+    "date": "2026-12-13T13:04:28.131Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "Reduce literature review from weeks to hours. Detect hallucinations (9.2%), verify citations with Elicit, Consensus, scite.ai. Master research workflows.",
+        "new": "No AI guarantees real citations. Compare Elicit, Consensus, scite.ai and citation checkers, see measured hallucination rates and verify every source."
+      }
+    ],
+    "queries": [
+      "ai that doesnt hallucinate citations",
+      "which software can detect ai hallucinations in research papers specifically for catching fake citations",
+      "ai research validation",
+      "citation verification ai",
+      "ai hallucination checker"
+    ],
+    "baseline": {
+      "position": 14.66,
+      "impressions": 283,
+      "clicks": 1,
+      "ctr": 0.0035335689045936395,
+      "period": "2026-11-16..2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "03d5857b-0d85-4231-a088-f84d6d9c207e",
+    "slug": "/power-local-llm/txtai-embedded-vector-database-review",
+    "date": "2026-12-13T13:04:28.257Z",
+    "fields": [
+      {
+        "field": "faq+body",
+        "old": "12 FAQs",
+        "new": "17 FAQs, facts corrected for v9.15.0"
+      }
+    ],
+    "queries": [
+      "txtai",
+      "is there an embedded vector database i can use without running a server?",
+      "lightweight vector database i can embed in a python app without running a server"
+    ],
+    "baseline": {
+      "position": 9.99,
+      "impressions": 1207,
+      "clicks": 6,
+      "ctr": 0.004971002485501243,
+      "period": "2026-09-15..2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "5f09d91e-4bd1-426e-87ed-9bc53a64423e",
+    "slug": "/local-llms/scaling-local-llms-enterprise",
+    "date": "2026-12-13T13:04:28.383Z",
+    "fields": [
+      {
+        "field": "content",
+        "old": "9 body sections, 6 FAQs, no deployment steps or autoscaling section",
+        "new": "deployment steps, GPU sizing, KEDA autoscaling, overload behaviour, 11 FAQs"
+      }
+    ],
+    "reason": "Full refresh: new deployment, sizing and autoscaling sections, 11 FAQs, unsupported figures replaced (only EN has enough GSC data)",
+    "queries": [
+      "enterprise llm scalability considerations",
+      "local llm deployment enterprise",
+      "how do i autoscale an llm server from request queue depth?",
+      "how to deploy llm in enterprise"
+    ],
+    "baseline": {
+      "position": 16.29,
+      "impressions": 231,
+      "clicks": 2,
+      "ctr": 0.008658008658008658,
+      "period": "2026-11-16..2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "aa20009b-9594-4d2a-b3b1-26ea6658a343",
+    "slug": "power-local-llm/superagi-review",
+    "date": "2026-12-13T13:04:28.507Z",
+    "fields": [
+      {
+        "field": "content+faq",
+        "old": "no security section, 10 FAQs",
+        "new": "NVD security section, current status, 14 FAQs"
+      }
+    ],
+    "queries": [
+      "superagi review",
+      "superagi pricing",
+      "superagi",
+      "is ease of use a strength in superagi reviews?"
+    ],
+    "baseline": {
+      "position": 7.91,
+      "impressions": 226,
+      "clicks": 1,
+      "ctr": 0.004424778761061947,
+      "period": "2026-11-16..2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "b17711ea-4543-498b-baa1-142052347a43",
+    "slug": "/prompt-bites/is-balcony-solar-legal-new-york",
+    "date": "2026-12-13T13:04:28.638Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "Not yet — the SUNNY Act passed the legislature and awaits Governor Hochul's signature by the end of 2026. Would cap devices at 1,200W. Quick answer from PromptQuorum.",
+        "new": "Not yet: the SUNNY Act was sent to Governor Hochul on December 8, 2026. She has until December 19. It would allow plug-in devices up to 1,200W."
+      }
+    ],
+    "queries": [
+      "is balcony solar legal in ny",
+      "is plug-in solar legal in ny",
+      "nyc plug in solar",
+      "sunny act",
+      "sunny act ny",
+      "new york balcony solar",
+      "what if she does nothing"
+    ],
+    "baseline": {
+      "position": 15.8,
+      "impressions": 185,
+      "clicks": 2,
+      "ctr": 0.010810810810810811,
+      "period": "2026-11-16..2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "cab04ce9-51ad-48c0-8c78-dab255019bf7",
+    "slug": "/prompt-bites/is-balcony-solar-legal-new-york",
+    "date": "2026-12-13T13:04:28.763Z",
+    "fields": [
+      {
+        "field": "faq",
+        "old": "4 FAQs",
+        "new": "7 FAQs: SUNNY Act, governor inaction, NYC renters, savings added"
+      }
+    ],
+    "queries": [
+      "is balcony solar legal in ny",
+      "is plug-in solar legal in ny",
+      "nyc plug in solar",
+      "sunny act",
+      "sunny act ny",
+      "new york balcony solar",
+      "what if she does nothing"
+    ],
+    "baseline": {
+      "position": 15.8,
+      "impressions": 185,
+      "clicks": 2,
+      "ctr": 0.010810810810810811,
+      "period": "2026-11-16..2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "ff9ab9fe-bb14-43da-a9aa-eae010c77f81",
+    "slug": "power-local-llm/enterprise-chatbot-deployment-helpdesk-hr-bots",
+    "date": "2026-12-13T13:04:28.885Z",
+    "fields": [
+      {
+        "field": "faq+content",
+        "old": "9 FAQs, Flowise recommended",
+        "new": "13 FAQs, request routing section, Flowise marked discontinued"
+      }
+    ],
+    "queries": [
+      "how do i build an internal ask hr bot using policy documents safely",
+      "internal helpdesk chatbot builder",
+      "enterprise helpdesk chatbot"
+    ],
+    "baseline": {
+      "position": 17.14,
+      "impressions": 156,
+      "clicks": 2,
+      "ctr": 0.01282051282051282,
+      "period": "2026-09-15..2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "5ab036a0-5c68-4ea8-b0d4-330012f16ea0",
+    "slug": "de/power-local-llm/enterprise-chatbot-deployment-helpdesk-hr-bots",
+    "date": "2026-12-13T13:04:29.008Z",
+    "fields": [
+      {
+        "field": "faq+content",
+        "old": "9 FAQs, Flowise recommended",
+        "new": "13 FAQs, request routing section, Flowise marked discontinued"
+      }
+    ],
+    "queries": [
+      "it helpdesk chatbot",
+      "it onboarding bot unternehmen",
+      "interner chatbot für mitarbeiter"
+    ],
+    "baseline": {
+      "position": 14.11,
+      "impressions": 90,
+      "clicks": 1,
+      "ctr": 0.011111111111111112,
+      "period": "2026-09-15..2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "8ade1477-b9ec-450a-be26-4702cff5a72b",
+    "slug": "ko/power-local-llm/enterprise-chatbot-deployment-helpdesk-hr-bots",
+    "date": "2026-12-13T13:04:29.132Z",
+    "fields": [
+      {
+        "field": "faq+content",
+        "old": "9 FAQs, Flowise recommended",
+        "new": "13 FAQs, request routing section, Flowise marked discontinued"
+      }
+    ],
+    "queries": [
+      "hr 서비스용 챗봇",
+      "hr 헬프데스크 소프트웨어",
+      "헬프 데스크 자동화"
+    ],
+    "baseline": {
+      "position": 12.61,
+      "impressions": 149,
+      "clicks": 3,
+      "ctr": 0.020134228187919462,
+      "period": "2026-09-15..2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "aebe1832-2137-4dd5-b26b-0674e30efc8f",
+    "slug": "es/power-local-llm/enterprise-chatbot-deployment-helpdesk-hr-bots",
+    "date": "2026-12-13T13:04:29.256Z",
+    "fields": [
+      {
+        "field": "faq+content",
+        "old": "9 FAQs, Flowise recommended",
+        "new": "13 FAQs, request routing section, Flowise marked discontinued"
+      }
+    ],
+    "queries": [
+      "chatbot interno empresa documentos"
+    ],
+    "baseline": {
+      "position": 13.46,
+      "impressions": 13,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "2026-09-15..2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "744681a5-4ece-4a37-8775-2943db760d8d",
+    "slug": "zh/power-local-llm/enterprise-chatbot-deployment-helpdesk-hr-bots",
+    "date": "2026-12-13T13:04:29.379Z",
+    "fields": [
+      {
+        "field": "faq+content",
+        "old": "9 FAQs, Flowise recommended",
+        "new": "13 FAQs, request routing section, Flowise marked discontinued"
+      }
+    ],
+    "queries": [
+      "帮助台"
+    ],
+    "baseline": {
+      "position": 11,
+      "impressions": 7,
+      "clicks": 1,
+      "ctr": 0.14285714285714285,
+      "period": "2026-09-15..2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "0e8c10dc-e8d4-42c4-bc64-639821999c21",
+    "slug": "ja/power-local-llm/enterprise-chatbot-deployment-helpdesk-hr-bots",
+    "date": "2026-12-13T13:04:29.501Z",
+    "fields": [
+      {
+        "field": "faq+content",
+        "old": "9 FAQs, Flowise recommended",
+        "new": "13 FAQs, request routing section, Flowise marked discontinued"
+      }
+    ],
+    "queries": [
+      "rag 社内ヘルプデスク"
+    ],
+    "baseline": {
+      "position": 17.5,
+      "impressions": 4,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "2026-09-15..2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "effe7682-ce70-40b8-ba76-0f0df2dd5551",
+    "slug": "bobe-review",
+    "date": "2026-12-13T13:04:29.628Z",
+    "fields": [
+      {
+        "field": "metaDescription+body",
+        "old": "BoBe's own site describes it as a free, open-source, local AI desktop assistant for Mac that processes data on-device. What it states, and what is unverified.",
+        "new": "BoBe is a free, MIT-licensed AI companion for Apple Silicon Macs. What it does, what leaves your Mac with a cloud model, and how to check the privacy claims."
+      }
+    ],
+    "queries": [
+      "what is bobe",
+      "bobe ai",
+      "open source ai assistant for mac with verifiable privacy",
+      "open source ai assistant for mac",
+      "bobe app"
+    ],
+    "baseline": {
+      "position": 7.16,
+      "impressions": 340,
+      "clicks": 4,
+      "ctr": 0.011764705882352941,
+      "period": "2026-09-15..2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "fea85d04-306e-45cb-9ad8-744bbbd82f2f",
+    "slug": "/power-local-llm/autogen-review",
+    "date": "2026-12-13T13:04:29.752Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "AutoGen Review: Legacy Status & the AG2 Fork",
+        "new": "AutoGen Review: Archived by Microsoft, AG2 Goes On"
+      }
+    ],
+    "reason": "full refresh: repository archived, AG2 1.0",
+    "queries": [
+      "autogen review",
+      "autogen ai reviews",
+      "autogen maintenance mode microsoft agent framework"
+    ],
+    "baseline": {
+      "position": 8.87,
+      "impressions": 1349,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "28d 2026-11-16..2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "61ba8028-7646-49af-84ad-823bbf0ab4c0",
+    "slug": "/power-local-llm/autogen-review",
+    "date": "2026-12-13T13:04:29.876Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "AutoGen, Microsoft's original multi-agent framework, has been in maintenance mode since October 2025. This review covers legacy AutoGen and its AG2 fork.",
+        "new": "AutoGen review: Microsoft has archived the framework. What that means, how AG2 and Microsoft Agent Framework differ, plus RAG, Docker and cost."
+      }
+    ],
+    "reason": "full refresh: repository archived, AG2 1.0",
+    "queries": [
+      "autogen review",
+      "autogen ai reviews",
+      "autogen maintenance mode microsoft agent framework"
+    ],
+    "baseline": {
+      "position": 8.87,
+      "impressions": 1349,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "28d 2026-11-16..2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "8168cfe1-f6b3-4b9a-8ef0-18e8026a33de",
+    "slug": "/de/power-local-llm/autogen-review",
+    "date": "2026-12-13T13:04:30.000Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "AutoGen-Rezension: Legacy-Status & der AG2-Fork",
+        "new": "AutoGen-Rezension: Von Microsoft archiviert, AG2"
+      }
+    ],
+    "reason": "full refresh: repository archived, AG2 1.0",
+    "queries": [
+      "autogen",
+      "autogen microsoft"
+    ],
+    "baseline": {
+      "position": 9.87,
+      "impressions": 67,
+      "clicks": 1,
+      "ctr": 0.014925373134328358,
+      "period": "90d 2026-09-15..2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "50135ad3-2402-4e4f-b005-379925740934",
+    "slug": "/de/power-local-llm/autogen-review",
+    "date": "2026-12-13T13:04:30.126Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "AutoGen, Microsofts ursprüngliches Multi-Agenten-Framework, befindet sich seit Oktober 2025 im Wartungsmodus. Diese Bewertung behandelt das Legacy-AutoGen-Projekt und seinen AG2-Fork.",
+        "new": "AutoGen-Rezension: Microsoft hat das Framework archiviert. Was das bedeutet, wie sich AG2 und Microsoft Agent Framework unterscheiden, RAG und Kosten."
+      }
+    ],
+    "reason": "full refresh: repository archived, AG2 1.0",
+    "queries": [
+      "autogen",
+      "autogen microsoft"
+    ],
+    "baseline": {
+      "position": 9.87,
+      "impressions": 67,
+      "clicks": 1,
+      "ctr": 0.014925373134328358,
+      "period": "90d 2026-09-15..2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "79e0c1ba-7fd6-4a78-984a-bce2495a2515",
+    "slug": "/fr/power-local-llm/autogen-review",
+    "date": "2026-12-13T13:04:30.250Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "AutoGen: projet historique et fork AG2",
+        "new": "Avis AutoGen : archivé par Microsoft, quid d'AG2 ?"
+      }
+    ],
+    "reason": "full refresh: repository archived, AG2 1.0",
+    "queries": [
+      "autogen",
+      "autogen microsoft"
+    ],
+    "baseline": {
+      "position": 12.81,
+      "impressions": 74,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "90d 2026-09-15..2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "6ebf6718-fbde-41d4-aad9-aa2605ab1721",
+    "slug": "/fr/power-local-llm/autogen-review",
+    "date": "2026-12-13T13:04:30.371Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "AutoGen, framework multi-agents originel de Microsoft, est en mode maintenance depuis octobre 2025. Cet avis couvre le projet AutoGen historique et son fork AG2.",
+        "new": "Avis AutoGen : Microsoft a archivé le framework. Ce que cela implique, les différences avec AG2 et Microsoft Agent Framework, le RAG et le coût."
+      }
+    ],
+    "reason": "full refresh: repository archived, AG2 1.0",
+    "queries": [
+      "autogen",
+      "autogen microsoft"
+    ],
+    "baseline": {
+      "position": 12.81,
+      "impressions": 74,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "90d 2026-09-15..2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "2595d5e2-bec4-453e-b3be-0ff0b159817a",
+    "slug": "/ja/power-local-llm/autogen-review",
+    "date": "2026-12-13T13:04:30.496Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "AutoGenレビュー：レガシー版の現状とAG2フォーク",
+        "new": "AutoGenレビュー：Microsoftがアーカイブ化"
+      }
+    ],
+    "reason": "full refresh: repository archived, AG2 1.0",
+    "queries": [
+      "autogen",
+      "autogen rag"
+    ],
+    "baseline": {
+      "position": 15,
+      "impressions": 79,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "90d 2026-09-15..2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "b52da192-6019-4e68-a912-42ada84fdba1",
+    "slug": "/ja/power-local-llm/autogen-review",
+    "date": "2026-12-13T13:04:30.619Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "AutoGenはMicrosoftの旧来型マルチエージェントフレームワークで、2025年10月からメンテナンスモードです。本レビューはレガシー版AutoGenとそのAG2フォークを扱います。",
+        "new": "AutoGenレビュー：Microsoftはフレームワークをアーカイブ化しました。影響、AG2やMicrosoft Agent Frameworkとの違い、RAG、Docker、費用を解説します。"
+      }
+    ],
+    "reason": "full refresh: repository archived, AG2 1.0",
+    "queries": [
+      "autogen",
+      "autogen rag"
+    ],
+    "baseline": {
+      "position": 15,
+      "impressions": 79,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "90d 2026-09-15..2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "be6357d6-3a86-4317-91f8-8de8f286376a",
+    "slug": "/zh/power-local-llm/autogen-review",
+    "date": "2026-12-13T13:04:30.739Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "AutoGen 评测：遗留项目现状与 AG2 分支",
+        "new": "AutoGen评测：微软已归档，AG2分支仍在积极开发"
+      }
+    ],
+    "reason": "full refresh: repository archived, AG2 1.0",
+    "queries": [
+      "autogen",
+      "ag2"
+    ],
+    "baseline": {
+      "position": 5.94,
+      "impressions": 173,
+      "clicks": 3,
+      "ctr": 0.017341040462427744,
+      "period": "90d 2026-09-15..2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "2d3fd4cd-c335-4aeb-84ba-a21cc635ab4e",
+    "slug": "/zh/power-local-llm/autogen-review",
+    "date": "2026-12-13T13:04:30.861Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "AutoGen 是 Microsoft 最初的多智能体框架，自 2025 年 10 月起进入维护模式。本文评测遗留版 AutoGen 及其 AG2 分支。",
+        "new": "AutoGen评测：微软已将该框架归档。这意味着什么，AG2与Microsoft Agent Framework有何区别，以及RAG、Docker隔离、本地模型和使用成本，并说明最新版本与迁移方法。"
+      }
+    ],
+    "reason": "full refresh: repository archived, AG2 1.0",
+    "queries": [
+      "autogen",
+      "ag2"
+    ],
+    "baseline": {
+      "position": 5.94,
+      "impressions": 173,
+      "clicks": 3,
+      "ctr": 0.017341040462427744,
+      "period": "90d 2026-09-15..2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "aa908ddb-8c50-46f0-86d2-27db118b21fa",
+    "slug": "/es/power-local-llm/autogen-review",
+    "date": "2026-12-13T13:04:30.985Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "AutoGen: estado del proyecto legado y el fork AG2",
+        "new": "Reseña de AutoGen: archivado por Microsoft y AG2"
+      }
+    ],
+    "reason": "full refresh: repository archived, AG2 1.0",
+    "queries": [
+      "autogen",
+      "autogen rag",
+      "microsoft autogen"
+    ],
+    "baseline": {
+      "position": 14.22,
+      "impressions": 266,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "28d 2026-11-16..2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "119b5585-13eb-4b3d-8488-f2985b4979e9",
+    "slug": "/es/power-local-llm/autogen-review",
+    "date": "2026-12-13T13:04:31.107Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "AutoGen, el framework multiagente original de Microsoft, está en modo de mantenimiento desde octubre de 2025. Esta reseña cubre el AutoGen legado y su fork AG2.",
+        "new": "Reseña de AutoGen: Microsoft ha archivado el framework. Qué implica, diferencias con AG2 y Microsoft Agent Framework, además de RAG, Docker y coste."
+      }
+    ],
+    "reason": "full refresh: repository archived, AG2 1.0",
+    "queries": [
+      "autogen",
+      "autogen rag",
+      "microsoft autogen"
+    ],
+    "baseline": {
+      "position": 14.22,
+      "impressions": 266,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "28d 2026-11-16..2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "ab9cd8be-de70-44d5-b176-51ae82644506",
+    "slug": "/pt/power-local-llm/autogen-review",
+    "date": "2026-12-13T13:04:31.230Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "AutoGen: status do projeto legado e o fork AG2",
+        "new": "Análise do AutoGen: arquivado pela Microsoft e AG2"
+      }
+    ],
+    "reason": "full refresh: repository archived, AG2 1.0",
+    "queries": [
+      "autogen"
+    ],
+    "baseline": {
+      "position": 15.53,
+      "impressions": 40,
+      "clicks": 1,
+      "ctr": 0.025,
+      "period": "90d 2026-09-15..2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "4800c208-15ca-4de4-82d7-42ae28d96504",
+    "slug": "/pt/power-local-llm/autogen-review",
+    "date": "2026-12-13T13:04:31.354Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "O AutoGen, framework multiagente original da Microsoft, está em modo de manutenção desde outubro de 2025. Esta análise cobre o AutoGen legado e seu fork AG2.",
+        "new": "Análise do AutoGen: a Microsoft arquivou o framework. O que isso significa, diferenças para AG2 e Microsoft Agent Framework, além de RAG e custos."
+      }
+    ],
+    "reason": "full refresh: repository archived, AG2 1.0",
+    "queries": [
+      "autogen"
+    ],
+    "baseline": {
+      "position": 15.53,
+      "impressions": 40,
+      "clicks": 1,
+      "ctr": 0.025,
+      "period": "90d 2026-09-15..2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "d0968e22-f5b9-4353-9cb8-af7f2c5670de",
+    "slug": "/ar/power-local-llm/autogen-review",
+    "date": "2026-12-13T13:04:31.474Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "مراجعة AutoGen: حالة المشروع القديم وفرع AG2",
+        "new": "مراجعة AutoGen: أرشفته Microsoft وبديله AG2"
+      }
+    ],
+    "reason": "full refresh: repository archived, AG2 1.0",
+    "queries": [
+      "autogen"
+    ],
+    "baseline": {
+      "position": 18.04,
+      "impressions": 51,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "90d 2026-09-15..2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "e900d815-89e2-43f0-8dd6-d6da510da5bb",
+    "slug": "/ar/power-local-llm/autogen-review",
+    "date": "2026-12-13T13:04:31.600Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "AutoGen، إطار Microsoft الأصلي متعدد الوكلاء، في وضع صيانة منذ أكتوبر 2025. تغطي هذه المراجعة نسخة AutoGen القديمة وفرعها AG2.",
+        "new": "مراجعة AutoGen: أرشفت Microsoft الإطار. ماذا يعني ذلك، وما الفرق مع AG2 وMicrosoft Agent Framework، إضافة إلى RAG وDocker والتكلفة."
+      }
+    ],
+    "reason": "full refresh: repository archived, AG2 1.0",
+    "queries": [
+      "autogen"
+    ],
+    "baseline": {
+      "position": 18.04,
+      "impressions": 51,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "90d 2026-09-15..2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "d99660e9-5080-45ad-9dcc-c5ff68e584c2",
+    "slug": "/ko/power-local-llm/autogen-review",
+    "date": "2026-12-13T13:04:31.726Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "AutoGen 리뷰: 레거시 프로젝트 현황과 AG2 포크",
+        "new": "AutoGen 리뷰: Microsoft 아카이브와 AG2"
+      }
+    ],
+    "reason": "full refresh: repository archived, AG2 1.0",
+    "queries": [
+      "autogen",
+      "autogen rag",
+      "microsoft autogen"
+    ],
+    "baseline": {
+      "position": 14.15,
+      "impressions": 194,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "28d 2026-11-16..2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "d72af38d-d49c-4661-b7c2-0eedf3d9b3ad",
+    "slug": "/ko/power-local-llm/autogen-review",
+    "date": "2026-12-13T13:04:31.852Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "AutoGen은 Microsoft의 원조 멀티 에이전트 프레임워크로, 2025년 10월부터 유지보수 모드입니다. 이 리뷰는 레거시 AutoGen과 그 AG2 포크를 다룹니다.",
+        "new": "AutoGen 리뷰: Microsoft가 프레임워크를 아카이브했습니다. 그 의미, AG2와 Microsoft Agent Framework의 차이, RAG, Docker, 비용을 설명합니다."
+      }
+    ],
+    "reason": "full refresh: repository archived, AG2 1.0",
+    "queries": [
+      "autogen",
+      "autogen rag",
+      "microsoft autogen"
+    ],
+    "baseline": {
+      "position": 14.15,
+      "impressions": 194,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "28d 2026-11-16..2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "5d9b936c-d884-4a11-b6c6-38e8b65d4ba1",
+    "slug": "/prompt-engineering/rag-explained",
+    "date": "2026-12-13T13:04:31.978Z",
+    "fields": [
+      {
+        "field": "faqs",
+        "old": "two FAQ lists with duplicate questions and unsupported claims",
+        "new": "one list of 18 questions"
+      },
+      {
+        "field": "metaDescription",
+        "old": "meta description with unsupported 67% hallucination figure",
+        "new": "meta description without the figure"
+      }
+    ],
+    "reason": "full refresh: fact fixes, FAQ rebuilt, two new sections",
+    "queries": [
+      "ai answers grounded in business data"
+    ],
+    "baseline": {
+      "position": 9.49,
+      "impressions": 49,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "90d to 2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "f8cf0c22-465f-4409-be9e-d93746ee27b7",
+    "slug": "/de/prompt-engineering/rag-explained",
+    "date": "2026-12-13T13:04:32.101Z",
+    "fields": [
+      {
+        "field": "faqs",
+        "old": "two FAQ lists with duplicate questions and unsupported claims",
+        "new": "one list of 18 questions"
+      }
+    ],
+    "reason": "full refresh: fact fixes, FAQ rebuilt, two new sections",
+    "queries": [
+      "rag llm",
+      "rag architektur",
+      "rag architektur für unternehmen",
+      "was ist rag"
+    ],
+    "baseline": {
+      "position": 26.21,
+      "impressions": 282,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "90d to 2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "7bd9c5b8-f891-4203-ac9c-e911e2da559b",
+    "slug": "/fr/prompt-engineering/rag-explained",
+    "date": "2026-12-13T13:04:32.222Z",
+    "fields": [
+      {
+        "field": "faqs",
+        "old": "two FAQ lists with duplicate questions and unsupported claims",
+        "new": "one list of 18 questions"
+      }
+    ],
+    "reason": "full refresh: fact fixes, FAQ rebuilt, two new sections",
+    "queries": [
+      "rag",
+      "retrieval augmented generation",
+      "llm rag",
+      "rag pipeline"
+    ],
+    "baseline": {
+      "position": 41.39,
+      "impressions": 566,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "90d to 2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "e8e404d7-c2f3-4fc1-b331-d05308d43972",
+    "slug": "/es/prompt-engineering/rag-explained",
+    "date": "2026-12-13T13:04:32.345Z",
+    "fields": [
+      {
+        "field": "faqs",
+        "old": "two FAQ lists with duplicate questions and unsupported claims",
+        "new": "one list of 18 questions"
+      }
+    ],
+    "reason": "full refresh: fact fixes, FAQ rebuilt, two new sections",
+    "queries": [
+      "rag 2026",
+      "rag",
+      "problemas de rag",
+      "mejora de búsqueda con rag"
+    ],
+    "baseline": {
+      "position": 26.05,
+      "impressions": 982,
+      "clicks": 7,
+      "ctr": 0.007128309572301426,
+      "period": "90d to 2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "05be6b07-e2fd-4f1c-89b5-ba21d20429ff",
+    "slug": "/pt/prompt-engineering/rag-explained",
+    "date": "2026-12-13T13:04:32.467Z",
+    "fields": [
+      {
+        "field": "faqs",
+        "old": "two FAQ lists with duplicate questions and unsupported claims",
+        "new": "one list of 18 questions"
+      }
+    ],
+    "reason": "full refresh: fact fixes, FAQ rebuilt, two new sections",
+    "baseline": {
+      "position": 9.22,
+      "impressions": 9,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "90d to 2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "638d2c45-c8d0-468d-8653-4bb3be2c7957",
+    "slug": "/ja/prompt-engineering/rag-explained",
+    "date": "2026-12-13T13:04:32.593Z",
+    "fields": [
+      {
+        "field": "faqs",
+        "old": "two FAQ lists with duplicate questions and unsupported claims",
+        "new": "one list of 18 questions"
+      }
+    ],
+    "reason": "full refresh: fact fixes, FAQ rebuilt, two new sections",
+    "baseline": {
+      "position": 2,
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "90d to 2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "7f218c24-3199-4444-bd3a-83e5b02efd92",
+    "slug": "/zh/prompt-engineering/rag-explained",
+    "date": "2026-12-13T13:04:32.716Z",
+    "fields": [
+      {
+        "field": "faqs",
+        "old": "two FAQ lists with duplicate questions and unsupported claims",
+        "new": "one list of 18 questions"
+      }
+    ],
+    "reason": "full refresh: fact fixes, FAQ rebuilt, two new sections",
+    "queries": [
+      "rag 检索增强",
+      "rag是什么",
+      "rag详解"
+    ],
+    "baseline": {
+      "position": 16.37,
+      "impressions": 427,
+      "clicks": 1,
+      "ctr": 0.00234192037470726,
+      "period": "90d to 2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "e6feb623-636d-47eb-bee2-d7dd41b3e402",
+    "slug": "/ar/prompt-engineering/rag-explained",
+    "date": "2026-12-13T13:04:32.838Z",
+    "fields": [
+      {
+        "field": "faqs",
+        "old": "two FAQ lists with duplicate questions and unsupported claims",
+        "new": "one list of 18 questions"
+      },
+      {
+        "field": "metaDescription",
+        "old": "meta description with unsupported 67% hallucination figure",
+        "new": "meta description without the figure"
+      }
+    ],
+    "reason": "full refresh: fact fixes, FAQ rebuilt, two new sections",
+    "queries": [
+      "ما هو rag",
+      "التوليد المعزز بالاسترجاع"
+    ],
+    "baseline": {
+      "position": 12.81,
+      "impressions": 42,
+      "clicks": 1,
+      "ctr": 0.023809523809523808,
+      "period": "90d to 2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "5a312011-1bef-4914-8390-33356ced5d84",
+    "slug": "/ko/prompt-engineering/rag-explained",
+    "date": "2026-12-13T13:04:32.960Z",
+    "fields": [
+      {
+        "field": "faqs",
+        "old": "two FAQ lists with duplicate questions and unsupported claims",
+        "new": "one list of 18 questions"
+      },
+      {
+        "field": "metaDescription",
+        "old": "meta description with unsupported 67% hallucination figure",
+        "new": "meta description without the figure"
+      }
+    ],
+    "reason": "full refresh: fact fixes, FAQ rebuilt, two new sections",
+    "queries": [
+      "rag",
+      "rag 파이프라인",
+      "rag 뜻",
+      "rag 설명"
+    ],
+    "baseline": {
+      "position": 15.46,
+      "impressions": 137,
+      "clicks": 3,
+      "ctr": 0.021897810218978103,
+      "period": "90d to 2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "c1f253da-a716-4612-9b28-1db3b46e1384",
+    "slug": "local-llms/big-agi-review",
+    "date": "2026-12-13T13:04:33.088Z",
+    "fields": [
+      {
+        "field": "faq",
+        "old": "10 FAQs",
+        "new": "12 FAQs (chat/key storage, sign-in); Pro price, version, maintainer and comparison facts updated"
+      }
+    ],
+    "queries": [
+      "big-agi",
+      "big agi",
+      "big-agi sign in",
+      "big-agi github"
+    ],
+    "baseline": {
+      "position": 7.67,
+      "impressions": 5995,
+      "clicks": 12,
+      "ctr": 0.002001668056713928,
+      "period": "90d 2026-09-15..2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "75a2c4c4-ef6a-4ea4-be18-4e576c72d97f",
+    "slug": "/prompt-engineering/tree-of-thought-and-react",
+    "date": "2026-12-13T13:04:33.217Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "Tree-of-Thought explores multiple solution branches for planning; ReAct interleaves reasoning with tool calls for research. In 2026, ReAct is built into GPT-5.6, Claude, and Gemini natively.",
+        "new": "Tree-of-Thought explores several solution branches for planning; ReAct interleaves reasoning with tool calls. Compare both with CoT, with prompts."
+      }
+    ],
+    "reason": "Full refresh: current models and prices, paper evidence, FAQs, corrected meta description",
+    "queries": [
+      "react vs cot",
+      "cot vs react",
+      "what is tree of thoughts"
+    ],
+    "baseline": {
+      "position": 9.97,
+      "impressions": 439,
+      "clicks": 1,
+      "ctr": 0.002277904328018223,
+      "period": "28d 2026-11-16 to 2026-12-13 (EN)"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "6924fb82-a924-4e89-a5a5-8cb87e665caa",
+    "slug": "/smart-home/what-is-a-smart-home",
+    "date": "2026-12-13T13:04:33.342Z",
+    "fields": [
+      {
+        "field": "faq",
+        "old": "7 FAQs",
+        "new": "9 FAQs (smart home device, smart home system) plus two new sections"
+      }
+    ],
+    "reason": "Full refresh: added How it works and Benefits and Drawbacks sections and two FAQs",
+    "queries": [
+      "what is a smart home",
+      "what is a smart home device"
+    ],
+    "baseline": {
+      "position": 50.3,
+      "impressions": 160,
+      "clicks": 1,
+      "ctr": 0.00625,
+      "period": "90d to 2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "35733540-c035-4dbc-b5fb-f66fef29fe11",
+    "slug": "/de/smart-home/what-is-a-smart-home",
+    "date": "2026-12-13T13:04:33.462Z",
+    "fields": [
+      {
+        "field": "faq",
+        "old": "7 FAQs",
+        "new": "9 FAQs (smart home device, smart home system) plus two new sections"
+      }
+    ],
+    "reason": "Full refresh: added How it works and Benefits and Drawbacks sections and two FAQs",
+    "queries": [
+      "was ist smart home",
+      "was ist ein smart home",
+      "was ist ein smarthome gerät",
+      "was sind smart home systeme"
+    ],
+    "baseline": {
+      "position": 35.9,
+      "impressions": 228,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "90d to 2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "c6116074-da9c-4f13-8c10-7070310990b0",
+    "slug": "/es/smart-home/what-is-a-smart-home",
+    "date": "2026-12-13T13:04:33.588Z",
+    "fields": [
+      {
+        "field": "faq",
+        "old": "7 FAQs",
+        "new": "9 FAQs (smart home device, smart home system) plus two new sections"
+      }
+    ],
+    "reason": "Full refresh: added How it works and Benefits and Drawbacks sections and two FAQs",
+    "queries": [
+      "que es smarthome",
+      "smart home que es",
+      "smart home como funciona"
+    ],
+    "baseline": {
+      "position": 11.9,
+      "impressions": 393,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "90d to 2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "90f66ac3-40e5-4182-885f-036c8009ef04",
+    "slug": "/fr/smart-home/what-is-a-smart-home",
+    "date": "2026-12-13T13:04:33.709Z",
+    "fields": [
+      {
+        "field": "faq",
+        "old": "7 FAQs",
+        "new": "9 FAQs (smart home device, smart home system) plus two new sections"
+      }
+    ],
+    "reason": "Full refresh: added How it works and Benefits and Drawbacks sections and two FAQs",
+    "queries": [
+      "smart home",
+      "appareils smarthome",
+      "maison connectée"
+    ],
+    "baseline": {
+      "position": 30.7,
+      "impressions": 473,
+      "clicks": 3,
+      "ctr": 0.006342494714587738,
+      "period": "90d to 2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "49ac7b02-d0e9-41c6-889f-709b01fa9baf",
+    "slug": "/zh/smart-home/what-is-a-smart-home",
+    "date": "2026-12-13T13:04:33.832Z",
+    "fields": [
+      {
+        "field": "faq",
+        "old": "7 FAQs",
+        "new": "9 FAQs (smart home device, smart home system) plus two new sections"
+      }
+    ],
+    "reason": "Full refresh: added How it works and Benefits and Drawbacks sections and two FAQs",
+    "queries": [
+      "智能家居",
+      "智能家居系统"
+    ],
+    "baseline": {
+      "position": 13.2,
+      "impressions": 148,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "90d to 2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "f5e7c505-9f3d-4a6d-8c67-0deb034b1c92",
+    "slug": "/ja/smart-home/what-is-a-smart-home",
+    "date": "2026-12-13T13:04:33.957Z",
+    "fields": [
+      {
+        "field": "faq",
+        "old": "7 FAQs",
+        "new": "9 FAQs (smart home device, smart home system) plus two new sections"
+      }
+    ],
+    "reason": "Full refresh: added How it works and Benefits and Drawbacks sections and two FAQs",
+    "queries": [
+      "スマートホーム 仕組み",
+      "スマートホームハブとは"
+    ],
+    "baseline": {
+      "position": 11.8,
+      "impressions": 20,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "90d to 2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "eb9ae0d0-36a0-4a71-b83e-9bed95eb8db7",
+    "slug": "/ar/smart-home/what-is-a-smart-home",
+    "date": "2026-12-13T13:04:34.082Z",
+    "fields": [
+      {
+        "field": "faq",
+        "old": "7 FAQs",
+        "new": "9 FAQs (smart home device, smart home system) plus two new sections"
+      }
+    ],
+    "reason": "Full refresh: added How it works and Benefits and Drawbacks sections and two FAQs",
+    "queries": [
+      "ماهي البيوت الذكية"
+    ],
+    "baseline": {
+      "position": 5.9,
+      "impressions": 9,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "90d to 2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "3716d48a-9ade-4cdc-a110-cd6cbce4e1b8",
+    "slug": "/ko/smart-home/what-is-a-smart-home",
+    "date": "2026-12-13T13:04:34.208Z",
+    "fields": [
+      {
+        "field": "faq",
+        "old": "7 FAQs",
+        "new": "9 FAQs (smart home device, smart home system) plus two new sections"
+      }
+    ],
+    "reason": "Full refresh: added How it works and Benefits and Drawbacks sections and two FAQs",
+    "baseline": {
+      "position": 13.9,
+      "impressions": 11,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "90d to 2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "ab7c3e43-17fd-4380-a314-d89b4ef51375",
+    "slug": "/pt/smart-home/what-is-a-smart-home",
+    "date": "2026-12-13T13:04:34.333Z",
+    "fields": [
+      {
+        "field": "faq",
+        "old": "7 FAQs",
+        "new": "9 FAQs (smart home device, smart home system) plus two new sections"
+      }
+    ],
+    "reason": "Full refresh: added How it works and Benefits and Drawbacks sections and two FAQs",
+    "queries": [
+      "dispositivos smart home"
+    ],
+    "baseline": {
+      "position": 5.5,
+      "impressions": 2,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "90d to 2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "ee6af2c3-c0e8-4eb6-aed7-9fa157d333a4",
+    "slug": "/power-local-llm/maxkb-review",
+    "date": "2026-12-13T13:04:34.458Z",
+    "fields": [
+      {
+        "field": "faq",
+        "old": "8 FAQs (10 de), v2.10.6-lts",
+        "new": "14 FAQs, v3.0.0, requirements, Dify comparison, FastGPT and kotaemon"
+      }
+    ],
+    "queries": [
+      "maxkb review",
+      "maxkb features",
+      "maxkb alternatives",
+      "how to use maxkb",
+      "maxkb vs dify"
+    ],
+    "baseline": {
+      "position": 8.97,
+      "impressions": 1570,
+      "clicks": 3,
+      "ctr": 0.001910828025477707,
+      "period": "90d to 2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "f74bd669-87db-4374-bfb0-8be028a5a086",
+    "slug": "/power-local-llm/blackbox-ai-cli-review",
+    "date": "2026-12-13T13:04:34.586Z",
+    "fields": [
+      {
+        "field": "faqs",
+        "old": "10 FAQs",
+        "new": "15 FAQs incl. Windows install command, free tier, GitHub repository, last update"
+      }
+    ],
+    "reason": "full refresh: license, npm name, install, pricing source, FAQ",
+    "queries": [
+      "blackbox cli",
+      "blackbox ai cli",
+      "iex (irm https://blackbox.ai/install.ps1)",
+      "blackbox ai review"
+    ],
+    "baseline": {
+      "position": 10.35,
+      "impressions": 259,
+      "clicks": 1,
+      "ctr": 0.003861003861003861,
+      "period": "28d 2026-11-16..2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "95ea0864-e9eb-4545-a7f8-aec339754782",
+    "slug": "/es/power-local-llm/blackbox-ai-cli-review",
+    "date": "2026-12-13T13:04:34.713Z",
+    "fields": [
+      {
+        "field": "faqs",
+        "old": "10 FAQs",
+        "new": "15 FAQs incl. what is Blackbox AI"
+      }
+    ],
+    "reason": "full refresh: license, npm name, install, pricing source, FAQ",
+    "queries": [
+      "blackbox",
+      "black box ia",
+      "ai black box"
+    ],
+    "baseline": {
+      "position": 16.3,
+      "impressions": 82,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "28d 2026-11-16..2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "7ee32e7e-1a3f-43d0-b98d-ef0a909b701f",
+    "slug": "/power-local-llm/atomic-bot-review",
+    "date": "2026-12-13T13:04:34.840Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "Atomic Bot Review: OpenClaw Packaged as an App (MIT)",
+        "new": "Atomic Bot Review: OpenClaw Packaged as a Desktop App"
+      }
+    ],
+    "queries": [
+      "atomic bot",
+      "atomicbot",
+      "atomic bot ai"
+    ],
+    "baseline": {
+      "position": 7.56,
+      "impressions": 976,
+      "clicks": 4,
+      "ctr": 0.004098360655737705,
+      "period": "2026-09-15..2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "0c6f5cce-7f86-457c-a430-27d6ec467503",
+    "slug": "/es/power-local-llm/atomic-bot-review",
+    "date": "2026-12-13T13:04:34.965Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "Atomic Bot Review: OpenClaw empaquetado en app (MIT)",
+        "new": "Atomic Bot Review: OpenClaw en una app de escritorio"
+      }
+    ],
+    "queries": [
+      "atomic bot",
+      "atomicbot"
+    ],
+    "baseline": {
+      "position": 12.15,
+      "impressions": 52,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "2026-09-15..2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "c0bbf5c0-88ce-42d9-b95f-4c288a130bca",
+    "slug": "/pt/power-local-llm/atomic-bot-review",
+    "date": "2026-12-13T13:04:35.087Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "Atomic Bot Review: OpenClaw empacotado em app (MIT)",
+        "new": "Atomic Bot Review: OpenClaw em um app de desktop"
+      }
+    ],
+    "queries": [
+      "atomic bots"
+    ],
+    "baseline": {
+      "position": 12.82,
+      "impressions": 17,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "2026-09-15..2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "2d379e00-78dd-427e-9851-16b731c765c7",
+    "slug": "/fr/power-local-llm/atomic-bot-review",
+    "date": "2026-12-13T13:04:35.209Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "Atomic Bot Review: OpenClaw en application (MIT)",
+        "new": "Atomic Bot Review: OpenClaw en application de bureau"
+      }
+    ],
+    "queries": [
+      "atomic bot"
+    ],
+    "baseline": {
+      "position": 7.85,
+      "impressions": 13,
+      "clicks": 1,
+      "ctr": 0.07692307692307693,
+      "period": "2026-09-15..2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "0fac1368-060b-4104-b665-2c254aedeeaa",
+    "slug": "/de/power-local-llm/atomic-bot-review",
+    "date": "2026-12-13T13:04:35.331Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "Atomic Bot Review: OpenClaw als App verpackt (MIT)",
+        "new": "Atomic Bot Review: OpenClaw als Desktop-App verpackt"
+      }
+    ],
+    "queries": [
+      "atomic bot",
+      "atomicbot"
+    ],
+    "baseline": {
+      "position": 5.77,
+      "impressions": 13,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "2026-09-15..2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "edfd42cf-b6df-4238-a0ef-1a70a8741e68",
+    "slug": "/power-local-llm/aori-ai-personal-agent-review",
+    "date": "2026-12-13T13:04:35.457Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "Aori AI review: a local-first personal agent with memory, personas, and routines for desktop and Android. See when it runs fully offline via Ollama and when it depends on cloud providers.",
+        "new": "Aori AI review: a personal agent with memory and routines for desktop and Android. When the model runs locally via Ollama, and when it uses the cloud."
+      }
+    ],
+    "reason": "full refresh: version 0.4.1, stale warning, setup section, new FAQs",
+    "queries": [
+      "aori",
+      "what is aori",
+      "aori price"
+    ],
+    "baseline": {
+      "position": 10.54,
+      "impressions": 183,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "28d 2026-11-16..2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "36d259cf-f984-4739-8943-956d17f77163",
+    "slug": "/de/power-local-llm/aori-ai-personal-agent-review",
+    "date": "2026-12-13T13:04:35.580Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "Aori-AI-Rezension: ein local-first persönlicher Agent mit Gedächtnis, Personas und Routinen für Desktop und Android. Wann läuft er offline über Ollama, wann hängt er von Cloud-Anbietern ab?",
+        "new": "Aori im Test: persönlicher KI-Agent mit Gedächtnis und Routinen für Desktop und Android. Wann das Modell lokal über Ollama läuft und wann in der Cloud."
+      }
+    ],
+    "reason": "full refresh: version 0.4.1, stale warning, setup section, new FAQs",
+    "queries": [
+      "aori"
+    ],
+    "baseline": {
+      "position": 5.75,
+      "impressions": 12,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "28d 2026-11-16..2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "6a688c70-a138-42b0-8cc8-904ae2fe340a",
+    "slug": "/es/power-local-llm/aori-ai-personal-agent-review",
+    "date": "2026-12-13T13:04:35.710Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "Reseña de Aori AI: un agente personal local-first con memoria, personas y rutinas para escritorio y Android. Cuándo funciona totalmente offline vía Ollama y cuándo depende de proveedores en la nube.",
+        "new": "Reseña de Aori: agente de IA personal con memoria y rutinas para escritorio y Android. Cuándo el modelo corre en local con Ollama y cuándo en la nube."
+      }
+    ],
+    "reason": "full refresh: version 0.4.1, stale warning, setup section, new FAQs",
+    "queries": [
+      "aori"
+    ],
+    "baseline": {
+      "position": 5.82,
+      "impressions": 55,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "28d 2026-11-16..2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "97393296-8436-4c4c-ad14-300586145f77",
+    "slug": "/fr/power-local-llm/aori-ai-personal-agent-review",
+    "date": "2026-12-13T13:04:35.840Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "Avis Aori AI : un agent personnel local-first avec mémoire, personas et routines pour ordinateur et Android. Quand fonctionne-t-il hors ligne via Ollama, et quand dépend-il du cloud ?",
+        "new": "Avis Aori : agent IA personnel avec mémoire et routines pour ordinateur et Android. Quand le modèle tourne en local avec Ollama et quand dans le cloud."
+      }
+    ],
+    "reason": "full refresh: version 0.4.1, stale warning, setup section, new FAQs",
+    "queries": [
+      "aori"
+    ],
+    "baseline": {
+      "position": 5.72,
+      "impressions": 39,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "28d 2026-11-16..2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "08c40f50-a51d-4652-95f9-c0a805f86c43",
+    "slug": "/pt/power-local-llm/aori-ai-personal-agent-review",
+    "date": "2026-12-13T13:04:35.963Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "Avaliação do Aori AI: um agente pessoal local-first com memória, personas e rotinas para desktop e Android. Veja quando ele funciona totalmente offline via Ollama e quando depende de provedores em nuvem.",
+        "new": "Análise do Aori: agente de IA pessoal com memória e rotinas para desktop e Android. Quando o modelo roda localmente com Ollama e quando usa a nuvem."
+      }
+    ],
+    "reason": "full refresh: version 0.4.1, stale warning, setup section, new FAQs",
+    "queries": [
+      "aori"
+    ],
+    "baseline": {
+      "position": 4.73,
+      "impressions": 15,
+      "clicks": 1,
+      "ctr": 0.06666666666666667,
+      "period": "28d 2026-11-16..2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "5262c8d3-d242-49c6-8daf-975d1537352f",
+    "slug": "/ar/power-local-llm/aori-ai-personal-agent-review",
+    "date": "2026-12-13T13:04:36.086Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "مراجعة Aori AI: وكيل شخصي محلي أولاً بذاكرة وشخصيات وروتينات لسطح المكتب و Android. تعرف متى يعمل دون إنترنت عبر Ollama ومتى يعتمد على مزودي السحابة.",
+        "new": "مراجعة Aori AI: وكيل شخصي بذاكرة وروتينات لسطح المكتب و Android. متى يعمل النموذج محلياً عبر Ollama ومتى يعتمد على مزودي السحابة."
+      }
+    ],
+    "reason": "full refresh: version 0.4.1, stale warning, setup section, new FAQs",
+    "queries": [
+      "aori"
+    ],
+    "baseline": null,
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "ac2e05bf-7a09-4db0-b350-327c27df388a",
+    "slug": "/zh/power-local-llm/aori-ai-personal-agent-review",
+    "date": "2026-12-13T13:04:36.209Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "Aori AI 评测:一款面向桌面和 Android 的本地优先个人代理,具备记忆、人设和例行任务功能。了解它何时通过 Ollama 完全离线运行,何时依赖云端提供商。",
+        "new": "Aori AI 评测:一款面向桌面和 Android 的本地优先个人代理,具备记忆、人设和例行任务功能。了解模型何时通过 Ollama 在本地运行,何时依赖云端提供商。"
+      }
+    ],
+    "reason": "full refresh: version 0.4.1, stale warning, setup section, new FAQs",
+    "queries": [
+      "aori"
+    ],
+    "baseline": {
+      "position": 1,
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "28d 2026-11-16..2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "a9bbca0d-a327-4c24-bec3-b88cca2c0c24",
+    "slug": "/ja/power-local-llm/aori-ai-personal-agent-review",
+    "date": "2026-12-13T13:04:36.331Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "Aori AIレビュー:デスクトップとAndroid向けの記憶・ペルソナ・ルーティンを備えたローカルファースト個人エージェント。Ollamaで完全オフライン動作する条件とクラウド依存する条件を解説。",
+        "new": "Aori AIレビュー:デスクトップとAndroid向けの記憶・ペルソナ・ルーティンを備えたローカルファースト個人エージェント。Ollamaでモデルがローカル動作する条件とクラウド依存する条件を解説。"
+      }
+    ],
+    "reason": "full refresh: version 0.4.1, stale warning, setup section, new FAQs",
+    "queries": [
+      "aori"
+    ],
+    "baseline": null,
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "69584133-ccd9-417f-894b-074af8b22bb3",
+    "slug": "/ko/power-local-llm/aori-ai-personal-agent-review",
+    "date": "2026-12-13T13:04:36.455Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "Aori AI 리뷰: 데스크톱과 Android용 기억, 페르소나, 루틴을 갖춘 로컬 퍼스트 개인 에이전트. Ollama로 완전히 오프라인 작동하는 경우와 클라우드에 의존하는 경우를 확인하세요.",
+        "new": "Aori AI 리뷰: 데스크톱과 Android용 기억, 페르소나, 루틴을 갖춘 로컬 퍼스트 개인 에이전트. Ollama로 모델이 로컬에서 실행되는 경우와 클라우드에 의존하는 경우를 확인하세요."
+      }
+    ],
+    "reason": "full refresh: version 0.4.1, stale warning, setup section, new FAQs",
+    "queries": [
+      "aori"
+    ],
+    "baseline": {
+      "position": 4.2,
+      "impressions": 5,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "28d 2026-11-16..2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "6467fc89-bd5c-4e8a-8679-7c148d22b231",
+    "slug": "power-local-llm/chatty-mini-review",
+    "date": "2026-12-13T13:04:36.579Z",
+    "fields": [
+      {
+        "field": "content+faq",
+        "old": "listing-only review, license unconfirmed, no cloud option mentioned",
+        "new": "verified review: AGPLv3, built-in model, optional cloud, GGUF steps, new FAQ and comparison"
+      }
+    ],
+    "queries": [
+      "gguf android",
+      "android gguf",
+      "run gguf on android",
+      "gguf models for android",
+      "chatty-mini github"
+    ],
+    "baseline": {
+      "position": 13.18,
+      "impressions": 255,
+      "clicks": 1,
+      "ctr": 0.00392156862745098,
+      "period": "2026-11-16..2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "4dbb8790-b476-42dc-80a7-ce166c0f150a",
+    "slug": "/prompt-engineering/prompts-to-repeatable-workflows",
+    "date": "2026-12-13T13:04:36.707Z",
+    "fields": [
+      {
+        "field": "content+faq",
+        "old": "5 FAQs, no template parameterization section, outdated Make price and models",
+        "new": "added parameterize/versioning section and 2 FAQs, current Make price and models"
+      }
+    ],
+    "queries": [
+      "how to parameterize prompt templates across workflows",
+      "turn a prompt i repeat every week into an automation",
+      "what automation tools support modular prompts for code reuse"
+    ],
+    "baseline": {
+      "position": 14.67,
+      "impressions": 135,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "90d 2026-09-15..2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "87f8917a-24d3-4a78-9b6d-72622c513df0",
+    "slug": "/es/prompt-engineering/prompts-to-repeatable-workflows",
+    "date": "2026-12-13T13:04:36.830Z",
+    "fields": [
+      {
+        "field": "content+faq",
+        "old": "5 FAQs, no template parameterization section, outdated Make price and models",
+        "new": "added parameterize/versioning section and 2 FAQs, current Make price and models"
+      }
+    ],
+    "queries": [
+      "encadenamiento de prompts langchain",
+      "ejemplos de encadenamiento de prompts",
+      "prompting iterativo"
+    ],
+    "baseline": {
+      "position": 5.74,
+      "impressions": 352,
+      "clicks": 4,
+      "ctr": 0.011363636363636364,
+      "period": "90d 2026-09-15..2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "e9b5140b-3a69-46a2-8133-caad7b6deacb",
+    "slug": "/pt/prompt-engineering/prompts-to-repeatable-workflows",
+    "date": "2026-12-13T13:04:36.952Z",
+    "fields": [
+      {
+        "field": "content+faq",
+        "old": "5 FAQs, no template parameterization section, outdated Make price and models",
+        "new": "added parameterize/versioning section and 2 FAQs, current Make price and models"
+      }
+    ],
+    "queries": [
+      "prompting iterativo",
+      "encadeamento de prompts langchain",
+      "acionadores baseados em dados"
+    ],
+    "baseline": {
+      "position": 6.88,
+      "impressions": 132,
+      "clicks": 1,
+      "ctr": 0.007575757575757576,
+      "period": "90d 2026-09-15..2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "32df2a0a-0617-441e-9bf6-7e87950ff87e",
+    "slug": "/ko/prompt-engineering/prompts-to-repeatable-workflows",
+    "date": "2026-12-13T13:04:37.076Z",
+    "fields": [
+      {
+        "field": "content+faq",
+        "old": "5 FAQs, no template parameterization section, outdated Make price and models",
+        "new": "added parameterize/versioning section and 2 FAQs, current Make price and models"
+      }
+    ],
+    "queries": [
+      "반복적 프롬프트 기술"
+    ],
+    "baseline": {
+      "position": 7.4,
+      "impressions": 62,
+      "clicks": 4,
+      "ctr": 0.06451612903225806,
+      "period": "90d 2026-09-15..2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "172ee1d1-97f3-428f-801f-b2128d1da4e5",
+    "slug": "/ja/prompt-engineering/prompts-to-repeatable-workflows",
+    "date": "2026-12-13T13:04:37.200Z",
+    "fields": [
+      {
+        "field": "content+faq",
+        "old": "5 FAQs, no template parameterization section, outdated Make price and models",
+        "new": "added parameterize/versioning section and 2 FAQs, current Make price and models"
+      }
+    ],
+    "queries": [
+      "反復プロンプト技術"
+    ],
+    "baseline": {
+      "position": 12.25,
+      "impressions": 44,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "90d 2026-09-15..2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "c676817c-d211-4308-af08-1b98221862c9",
+    "slug": "/fr/prompt-engineering/prompts-to-repeatable-workflows",
+    "date": "2026-12-13T13:04:37.324Z",
+    "fields": [
+      {
+        "field": "content+faq",
+        "old": "5 FAQs, no template parameterization section, outdated Make price and models",
+        "new": "added parameterize/versioning section and 2 FAQs, current Make price and models"
+      }
+    ],
+    "queries": [
+      "exemples de chaînage de prompts"
+    ],
+    "baseline": {
+      "position": 18.13,
+      "impressions": 45,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "90d 2026-09-15..2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "a6026134-82ac-4495-ba97-5fdbd925892b",
+    "slug": "/power-local-llm/bmo-chatbot-review",
+    "date": "2026-12-13T13:04:37.450Z",
+    "fields": [
+      {
+        "field": "faqs",
+        "old": "10 FAQs per locale",
+        "new": "13 FAQs per locale (Claude models, BMO bot commands, GitHub repository)"
+      }
+    ],
+    "reason": "full refresh: stale warning, maintainer note, retired Claude model list, commands and GitHub FAQs, LM Studio setup mistake, stars from directory, 9 locales",
+    "queries": [
+      "bmo chatbot",
+      "bmo bot",
+      "bmo github",
+      "bmo chatbot obsidian"
+    ],
+    "baseline": {
+      "position": 10.2,
+      "impressions": 205,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "28d to 2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "e50a0952-9342-41d6-a7b3-0b3cc95ed412",
+    "slug": "/local-llms/secure-offline-local-llm-workflow",
+    "date": "2026-12-13T13:04:37.575Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "... No network risk.",
+        "new": "... The model machine has no network connection."
+      },
+      {
+        "field": "faqs",
+        "old": "6 FAQs",
+        "new": "8 FAQs (DE 10)"
+      }
+    ],
+    "reason": "full refresh: fixed GPG workflow, added offline model setup section and FAQs, softened absolutes",
+    "queries": [
+      "llm offline",
+      "air gapped local llm setup",
+      "secure local llm workflow privacy"
+    ],
+    "baseline": {
+      "position": 25.37,
+      "impressions": 208,
+      "clicks": 1,
+      "ctr": 0.004807692307692308,
+      "period": "28d to 2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "70beeb49-f448-4b17-8ccf-da9633fef21f",
+    "slug": "/ko/local-llms/secure-offline-local-llm-workflow",
+    "date": "2026-12-13T13:04:37.697Z",
+    "fields": [
+      {
+        "field": "faqs",
+        "old": "6 FAQs",
+        "new": "8 FAQs incl. WiFi and USB"
+      }
+    ],
+    "reason": "full refresh",
+    "queries": [
+      "air llm",
+      "llm wifi",
+      "air gapped llm"
+    ],
+    "baseline": {
+      "position": 7.74,
+      "impressions": 35,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "28d to 2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "551424f1-0671-447f-8fab-3e7d38faa66c",
+    "slug": "/fr/local-llms/secure-offline-local-llm-workflow",
+    "date": "2026-12-13T13:04:37.819Z",
+    "fields": [
+      {
+        "field": "faqs",
+        "old": "6 FAQs",
+        "new": "8 FAQs incl. WiFi and USB"
+      }
+    ],
+    "reason": "full refresh",
+    "queries": [
+      "llm usb",
+      "usb llm"
+    ],
+    "baseline": {
+      "position": 5.75,
+      "impressions": 8,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "28d to 2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "ed8ef465-3527-4e33-8061-ed16a1f96b5e",
+    "slug": "/prompt-engineering/prompt-framework-selection-for-teams",
+    "date": "2026-12-13T13:04:37.945Z",
+    "fields": [
+      {
+        "field": "metaDescription+faq",
+        "old": "RISEN for instructions, 6 FAQs",
+        "new": "RISEN for revising drafts, 9 FAQs"
+      }
+    ],
+    "queries": [
+      "craft framework",
+      "craft framework for prompting",
+      "costar prompting"
+    ],
+    "baseline": {
+      "position": 14.09,
+      "impressions": 86,
+      "clicks": 1,
+      "ctr": 0.011627906976744186,
+      "period": "2026-11-16..2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "aeb256d5-cd0a-4bcf-941c-48f14f0d16fb",
+    "slug": "/de/prompt-engineering/prompt-framework-selection-for-teams",
+    "date": "2026-12-13T13:04:38.068Z",
+    "fields": [
+      {
+        "field": "metaDescription+faq",
+        "old": "RISEN fuer Anleitungen",
+        "new": "RISEN zum Ueberarbeiten von Entwuerfen"
+      }
+    ],
+    "queries": [
+      "prompt framework"
+    ],
+    "baseline": {
+      "position": 4.67,
+      "impressions": 12,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "2026-11-16..2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "33de3b71-08f7-47f4-9a1b-a26529f745d0",
+    "slug": "/es/prompt-engineering/prompt-framework-selection-for-teams",
+    "date": "2026-12-13T13:04:38.190Z",
+    "fields": [
+      {
+        "field": "metaDescription+faq",
+        "old": "RISEN para instrucciones",
+        "new": "RISEN para revisar borradores"
+      }
+    ],
+    "queries": [
+      "prompt co star",
+      "prompting craft"
+    ],
+    "baseline": {
+      "position": 12.29,
+      "impressions": 65,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "2026-11-16..2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "d96aa509-f3ae-4304-a9a7-54fba354a107",
+    "slug": "/pt/prompt-engineering/prompt-framework-selection-for-teams",
+    "date": "2026-12-13T13:04:38.311Z",
+    "fields": [
+      {
+        "field": "metaDescription+faq",
+        "old": "RISEN para instrucoes",
+        "new": "RISEN para revisar rascunhos"
+      }
+    ],
+    "queries": [
+      "metodo craft prompt",
+      "framework rtf",
+      "prompt co star"
+    ],
+    "baseline": {
+      "position": 11.16,
+      "impressions": 44,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "2026-11-16..2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "2fe1aac2-d13c-4a6e-9f90-4f9c6eaad548",
+    "slug": "/prompt-engineering/prompt-library-management-for-teams",
+    "date": "2026-12-13T13:04:38.439Z",
+    "fields": [
+      {
+        "field": "faq",
+        "old": "5 FAQs, no tool or file-format sections",
+        "new": "7 FAQs plus metadata, tool comparison and migration sections"
+      }
+    ],
+    "queries": [
+      "prompt library that supports branching",
+      "prompt management library",
+      "top tools for storing prompts with metadata tags"
+    ],
+    "baseline": {
+      "position": 29.02,
+      "impressions": 165,
+      "clicks": 1,
+      "ctr": 0.006060606060606061,
+      "period": "2026-11-16..2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "c89eaac3-d904-4328-ab00-5c3015ced809",
+    "slug": "/de/prompt-engineering/prompt-library-management-for-teams",
+    "date": "2026-12-13T13:04:38.561Z",
+    "fields": [
+      {
+        "field": "faq",
+        "old": "4 FAQs",
+        "new": "7 FAQs plus metadata, tool comparison and migration sections"
+      }
+    ],
+    "queries": [
+      "prompt bibliothek"
+    ],
+    "baseline": {
+      "position": 14.9,
+      "impressions": 10,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "2026-11-16..2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "2398998a-2ca9-45e6-949f-e4c637e72527",
+    "slug": "/es/prompt-engineering/prompt-library-management-for-teams",
+    "date": "2026-12-13T13:04:38.683Z",
+    "fields": [
+      {
+        "field": "faq",
+        "old": "4 FAQs",
+        "new": "7 FAQs plus metadata, tool comparison and migration sections"
+      }
+    ],
+    "queries": [
+      "biblioteca prompts"
+    ],
+    "baseline": {
+      "position": 10.95,
+      "impressions": 20,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "2026-11-16..2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "55127bea-0ce4-45ec-94ed-3f4304d48631",
+    "slug": "/power-local-llm/quivr-self-hosted-knowledge-assistant-review",
+    "date": "2026-12-13T13:04:38.804Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "Quivr Review: Is It Still Maintained?",
+        "new": "Quivr Review: V2 Is a Self-Hosted Search and Alerts Engine"
+      }
+    ],
+    "reason": "Full rewrite: Quivr V2 replaced the V1 library the page described",
+    "queries": [
+      "quivr",
+      "quivr github",
+      "what is quivr"
+    ],
+    "baseline": {
+      "position": 5.62,
+      "impressions": 151,
+      "clicks": 1,
+      "ctr": 0.006622516556291391,
+      "period": "2026-11-16..2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "97000e68-70f3-4d61-b8f8-582b70392572",
+    "slug": "/de/power-local-llm/quivr-self-hosted-knowledge-assistant-review",
+    "date": "2026-12-13T13:04:38.926Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "Quivr-Rezension: Noch gepflegt?",
+        "new": "Quivr-Rezension: V2 ist eine Engine für Suche und Alerts"
+      }
+    ],
+    "reason": "Full rewrite: Quivr V2 replaced the V1 library the page described",
+    "queries": [
+      "quivr"
+    ],
+    "baseline": {
+      "position": 7.37,
+      "impressions": 73,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "2026-09-15..2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "b43add06-3850-4eca-be9c-38f2f4e3c5b6",
+    "slug": "/fr/power-local-llm/quivr-self-hosted-knowledge-assistant-review",
+    "date": "2026-12-13T13:04:39.047Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "Quivr: est-il toujours maintenu?",
+        "new": "Avis Quivr : la V2 est un moteur de recherche et d'alertes"
+      }
+    ],
+    "reason": "Full rewrite: Quivr V2 replaced the V1 library the page described",
+    "queries": [
+      "quivr"
+    ],
+    "baseline": {
+      "position": 7.68,
+      "impressions": 50,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "2026-09-15..2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "0478d465-d9aa-4a84-b223-d2c4084b705b",
+    "slug": "/es/power-local-llm/quivr-self-hosted-knowledge-assistant-review",
+    "date": "2026-12-13T13:04:39.170Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "Quivr: ¿sigue mantenido?",
+        "new": "Reseña de Quivr: la V2 es un motor de búsqueda y alertas"
+      }
+    ],
+    "reason": "Full rewrite: Quivr V2 replaced the V1 library the page described",
+    "queries": [
+      "quivr"
+    ],
+    "baseline": {
+      "position": 6.27,
+      "impressions": 30,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "2026-09-15..2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "1c573593-c93d-4955-a2d0-b9107cb2ab0d",
+    "slug": "/zh/power-local-llm/quivr-self-hosted-knowledge-assistant-review",
+    "date": "2026-12-13T13:04:39.293Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "Quivr 评测：还在维护吗？",
+        "new": "Quivr评测：V2是自托管的文档搜索与提醒引擎"
+      }
+    ],
+    "reason": "Full rewrite: Quivr V2 replaced the V1 library the page described",
+    "queries": [
+      "quivr"
+    ],
+    "baseline": {
+      "position": 8.72,
+      "impressions": 18,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "2026-09-15..2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "48b3a5ff-d3c3-4f8f-b0b8-e8c6ed06d9de",
+    "slug": "/ko/power-local-llm/quivr-self-hosted-knowledge-assistant-review",
+    "date": "2026-12-13T13:04:39.416Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "Quivr 리뷰: 아직 관리되나?",
+        "new": "Quivr 리뷰: V2는 자체 호스팅 검색·알림 엔진입니다"
+      }
+    ],
+    "reason": "Full rewrite: Quivr V2 replaced the V1 library the page described",
+    "queries": [
+      "quivr"
+    ],
+    "baseline": {
+      "position": 5.67,
+      "impressions": 12,
+      "clicks": 1,
+      "ctr": 0.08333333333333333,
+      "period": "2026-09-15..2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "4ddd8aff-ba80-4bec-ad84-2424cc614338",
+    "slug": "/local-llms/uae-pdpl-data-sovereignty-local-ai-2026",
+    "date": "2026-12-13T13:04:39.548Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "UAE PDPL Executive Regulations (2026): Data Sovereignty & Running AI On-Premise",
+        "new": "UAE PDPL Executive Regulations Status (2026): Data Sovereignty & On-Premise AI"
+      },
+      {
+        "field": "seoTitle",
+        "old": "UAE PDPL 2026: Executive Regulations + On-Premise AI",
+        "new": "UAE PDPL 2026: Executive Regulations Status + On-Prem AI"
+      },
+      {
+        "field": "metaDescription",
+        "old": "UAE PDPL executive regulations are now issued and the law is in full enforcement in 2026 (compliance by Jan 1, 2027). Running AI on-premise keeps personal data in-country.",
+        "new": "UAE PDPL executive regulations are still unpublished (2026). See what applies now, the cross-border transfer rules and how on-premise AI keeps data local."
+      }
+    ],
+    "reason": "Full refresh: removed false claim that PDPL executive regulations were issued",
+    "queries": [
+      "how does on-premises ai infrastructure support data residency requirements in the uae?",
+      "uae pdpl and difc data residency for ai document workflows",
+      "pdpl executive regulations"
+    ],
+    "baseline": {
+      "position": 10.82,
+      "impressions": 455,
+      "clicks": 2,
+      "ctr": 0.004395604395604396,
+      "period": "90d to 2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "38fa3adb-a979-4cfd-941f-db1659f70232",
+    "slug": "/ar/local-llms/uae-pdpl-data-sovereignty-local-ai-2026",
+    "date": "2026-12-13T13:04:39.676Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "اللائحة التنفيذية لـ ⁨PDPL⁩ الإمارات (⁨2026⁩): سيادة البيانات وتشغيل الذكاء الاصطناعي محليًا",
+        "new": "PDPL الإمارات: وضع اللائحة التنفيذية (2026) وسيادة البيانات والذكاء الاصطناعي المحلي"
+      },
+      {
+        "field": "seoTitle",
+        "old": "⁨PDPL⁩ الإمارات ⁨2026⁩: اللائحة التنفيذية + ⁨AI⁩ محليًا",
+        "new": "PDPL الإمارات 2026: وضع اللائحة التنفيذية وذكاء محلي"
+      },
+      {
+        "field": "metaDescription",
+        "old": "صدرت اللائحة التنفيذية لـ ⁨PDPL⁩ الإمارات والقانون في التنفيذ الكامل في ⁨2026⁩ (الامتثال بحلول 1 يناير ⁨2027⁩). تشغيل ⁨AI⁩ محليًا يُبقي البيانات داخل الدولة.",
+        "new": "لم تُنشر بعد اللائحة التنفيذية لقانون حماية البيانات الإماراتي (2026). ما ينطبق الآن وقواعد النقل وكيف يُبقي الذكاء المحلي البيانات."
+      }
+    ],
+    "reason": "Full refresh: removed false claim that PDPL executive regulations were issued",
+    "queries": [
+      "تنظيم الذكاء الاصطناعي حماية البيانات الإمارات"
+    ],
+    "baseline": {
+      "position": 5.03,
+      "impressions": 96,
+      "clicks": 8,
+      "ctr": 0.08333333333333333,
+      "period": "90d to 2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "32560447-d081-46c8-88e5-734e1ba49289",
+    "slug": "/ko/local-llms/uae-pdpl-data-sovereignty-local-ai-2026",
+    "date": "2026-12-13T13:04:39.799Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "UAE PDPL 시행 규정(2026): 데이터 주권과 온프레미스 AI 운영",
+        "new": "UAE PDPL 시행 규정 현황(2026): 데이터 주권과 온프레미스 AI"
+      },
+      {
+        "field": "seoTitle",
+        "old": "UAE PDPL 2026: 시행 규정 + 온프레미스 AI",
+        "new": "UAE PDPL 2026: 시행 규정 현황과 온프레미스 AI"
+      },
+      {
+        "field": "metaDescription",
+        "old": "UAE PDPL 시행 규정이 발행되어 법률이 2026년 전면 시행 중입니다(2027년 1월 1일까지 준수). AI를 온프레미스로 운영하면 개인 데이터가 국내에 유지됩니다.",
+        "new": "UAE PDPL 시행 규정은 아직 공표되지 않았습니다(2026). 현재 적용되는 내용, 국외 이전 규칙, 로컬 AI로 데이터를 국내에 두는 방법을 설명합니다."
+      }
+    ],
+    "reason": "Full refresh: removed false claim that PDPL executive regulations were issued",
+    "baseline": {
+      "position": 3.58,
+      "impressions": 40,
+      "clicks": 3,
+      "ctr": 0.075,
+      "period": "90d to 2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "93c25fcf-1a69-4cf0-bea9-9a4e7adabf96",
+    "slug": "/zh/local-llms/uae-pdpl-data-sovereignty-local-ai-2026",
+    "date": "2026-12-13T13:04:39.923Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "阿联酋PDPL实施细则（2026）：数据主权与本地部署AI",
+        "new": "阿联酋PDPL实施细则现状（2026）：数据主权与本地部署AI"
+      },
+      {
+        "field": "seoTitle",
+        "old": "阿联酋PDPL 2026：实施细则＋本地部署AI",
+        "new": "阿联酋PDPL 2026：实施细则现状与本地部署AI"
+      },
+      {
+        "field": "metaDescription",
+        "old": "阿联酋PDPL实施细则现已发布，法律于2026年全面执行（2027年1月1日前合规）。本地部署运行AI可使个人数据留在境内。",
+        "new": "阿联酋PDPL实施细则尚未发布（2026年）。本文说明现行适用内容、个人数据出境规则与影响评估要求，以及本地部署AI如何让提示词和数据留在阿联酋境内。"
+      }
+    ],
+    "reason": "Full refresh: removed false claim that PDPL executive regulations were issued",
+    "baseline": {
+      "position": 7.17,
+      "impressions": 41,
+      "clicks": 1,
+      "ctr": 0.024390243902439025,
+      "period": "90d to 2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "298b8c00-2eec-4b2b-9bd0-09711471b336",
+    "slug": "/de/local-llms/uae-pdpl-data-sovereignty-local-ai-2026",
+    "date": "2026-12-13T13:04:40.046Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "UAE PDPL Durchführungsverordnungen (2026): Datensouveränität & KI On-Premise betreiben",
+        "new": "UAE PDPL: Stand der Durchführungsverordnungen (2026), Datensouveränität & KI On-Premise"
+      },
+      {
+        "field": "seoTitle",
+        "old": "UAE PDPL 2026: Durchführungsverordnungen + KI On-Premise",
+        "new": "UAE PDPL 2026: Stand der Verordnungen + KI On-Premise"
+      },
+      {
+        "field": "metaDescription",
+        "old": "Die UAE-PDPL-Durchführungsverordnungen sind nun erlassen und das Gesetz wird 2026 aktiv durchgesetzt (Compliance bis 1. Januar 2027). KI on-premise hält Daten im Land.",
+        "new": "Die Durchführungsverordnungen zum UAE PDPL fehlen noch (2026). Was jetzt gilt, welche Regeln für Auslandstransfers greifen und wie lokale KI hilft."
+      }
+    ],
+    "reason": "Full refresh: removed false claim that PDPL executive regulations were issued",
+    "baseline": {
+      "position": 7.77,
+      "impressions": 13,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "90d to 2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "f462afed-1c02-4d96-b038-5f6985d445e3",
+    "slug": "/es/local-llms/uae-pdpl-data-sovereignty-local-ai-2026",
+    "date": "2026-12-13T13:04:40.175Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "Reglamentos Ejecutivos de la UAE PDPL (2026): soberanía de datos y ejecutar IA on-premise",
+        "new": "UAE PDPL: estado de los reglamentos ejecutivos (2026), soberanía de datos e IA on-premise"
+      },
+      {
+        "field": "seoTitle",
+        "old": "UAE PDPL 2026: reglamentos ejecutivos + IA on-premise",
+        "new": "UAE PDPL 2026: estado de los reglamentos e IA on-premise"
+      },
+      {
+        "field": "metaDescription",
+        "old": "Los reglamentos ejecutivos de la UAE PDPL ya están emitidos y la ley se aplica plenamente en 2026 (cumplimiento antes del 1 de enero de 2027). La IA on-premise mantiene los datos en el país.",
+        "new": "Los reglamentos ejecutivos de la UAE PDPL siguen sin publicarse (2026). Qué se aplica ya, reglas de transferencia y cómo la IA local mantiene los datos."
+      }
+    ],
+    "reason": "Full refresh: removed false claim that PDPL executive regulations were issued",
+    "baseline": {
+      "position": 4.43,
+      "impressions": 7,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "90d to 2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "e797776b-b438-4cbf-8885-aa354e2f46d1",
+    "slug": "/fr/local-llms/uae-pdpl-data-sovereignty-local-ai-2026",
+    "date": "2026-12-13T13:04:40.299Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "Executive Regulations de la UAE PDPL (2026) : souveraineté des données et IA en interne",
+        "new": "UAE PDPL : où en sont les règlements d'application (2026), souveraineté des données et IA on-premise"
+      },
+      {
+        "field": "seoTitle",
+        "old": "UAE PDPL 2026 : executive regulations + IA on-premise",
+        "new": "UAE PDPL 2026 : règlements d'application et IA locale"
+      },
+      {
+        "field": "metaDescription",
+        "old": "Les executive regulations de la UAE PDPL sont désormais publiés et la loi est en pleine application en 2026 (conformité avant le 1er janvier 2027). L'IA on-premise garde les données dans le pays.",
+        "new": "Les règlements d'application de l'UAE PDPL ne sont pas publiés (2026). Ce qui s'applique, les règles de transfert et l'apport de l'IA locale aux EAU."
+      }
+    ],
+    "reason": "Full refresh: removed false claim that PDPL executive regulations were issued",
+    "baseline": {
+      "position": 8,
+      "impressions": 2,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "90d to 2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "6b458592-573e-4fba-b423-0eee30df4980",
+    "slug": "/ja/local-llms/uae-pdpl-data-sovereignty-local-ai-2026",
+    "date": "2026-12-13T13:04:40.424Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "UAE PDPL施行規則（2026年）：データ主権とAIのオンプレミス運用",
+        "new": "UAE PDPL施行規則の状況（2026年）：データ主権とオンプレミスのローカルAI"
+      },
+      {
+        "field": "seoTitle",
+        "old": "UAE PDPL 2026：施行規則＋AIオンプレミス運用",
+        "new": "UAE PDPL 2026：施行規則の状況とローカルAI"
+      },
+      {
+        "field": "metaDescription",
+        "old": "UAE PDPLの施行規則が発行され、法律は2026年に本格施行中（2027年1月1日までに準拠）。AIをオンプレミス運用すればデータは国内に留まります。",
+        "new": "UAE PDPLの施行規則は未公表です（2026年）。現時点で適用される内容、国外移転のルール、ローカルAIがデータを国内に保つ仕組みを解説します。"
+      }
+    ],
+    "reason": "Full refresh: removed false claim that PDPL executive regulations were issued",
+    "queries": [
+      "uae pdpl"
+    ],
+    "baseline": {
+      "position": 4.68,
+      "impressions": 25,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "90d to 2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "6eaf7cb6-75ce-489c-bcea-8abed08b7a50",
+    "slug": "/pt/local-llms/uae-pdpl-data-sovereignty-local-ai-2026",
+    "date": "2026-12-13T13:04:40.549Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "Executive Regulations do UAE PDPL (2026): soberania de dados e IA on-premise",
+        "new": "UAE PDPL: situação dos regulamentos executivos (2026), soberania de dados e IA on-premise"
+      },
+      {
+        "field": "seoTitle",
+        "old": "UAE PDPL 2026: executive regulations + IA on-premise",
+        "new": "UAE PDPL 2026: situação dos regulamentos e IA on-premise"
+      },
+      {
+        "field": "metaDescription",
+        "old": "Os executive regulations do UAE PDPL já foram emitidos e a lei está em plena aplicação em 2026 (conformidade até 1º de janeiro de 2027). A IA on-premise mantém os dados no país.",
+        "new": "Os regulamentos executivos do UAE PDPL ainda não foram publicados (2026). O que já vale, as regras de transferência e como a IA local retém os dados."
+      }
+    ],
+    "reason": "Full refresh: removed false claim that PDPL executive regulations were issued",
+    "baseline": {
+      "position": 4,
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "90d to 2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "7e881f1c-0bc9-4542-ba42-693ad4a0c174",
+    "slug": "/power-local-llm/localai-apexcreator-review",
+    "date": "2026-12-13T13:04:40.674Z",
+    "fields": [
+      {
+        "field": "faq",
+        "old": "6 FAQs, stale listing facts",
+        "new": "9 FAQs (phone, models, cloud), facts from current listing and privacy policy"
+      }
+    ],
+    "queries": [
+      "localai review",
+      "localai android",
+      "offline llm android"
+    ],
+    "baseline": {
+      "position": 9.66,
+      "impressions": 108,
+      "clicks": 1,
+      "ctr": 0.009259259259259259,
+      "period": "2026-11-16..2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "8a11be35-cb60-4fb4-89ea-208dcee0e465",
+    "slug": "/local-llms/xinference-llama-qwen-chatglm-mistral",
+    "date": "2026-12-13T13:04:40.802Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "Xinference supports Llama 3, Qwen2.5, ChatGLM4, and Mistral out of the box. pip install, xi launch, done — OpenAI-compatible API at localhost:9997.",
+        "new": "Xinference serves Llama 3, Qwen, GLM-4 and Mistral. pip install, then xinference launch, and you get an OpenAI-compatible API at localhost:9997."
+      }
+    ],
+    "reason": "full refresh: corrected model names, CLI flags, login, comparison table for Xinference 5.0.0",
+    "queries": [
+      "xorbits inference vs vllm"
+    ],
+    "baseline": {
+      "position": 7.22,
+      "impressions": 144,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "90d to 2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "9f75293a-2fe6-41b5-8abc-3bfcb5476309",
+    "slug": "/zh/local-llms/xinference-llama-qwen-chatglm-mistral",
+    "date": "2026-12-13T13:04:40.927Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "Xinference是原生支持Llama 3、Qwen2.5、ChatGLM4和Mistral的开源本地推理框架。单条pip install命令安装，xinference-local启动服务器，xi launch加载模型，通过localhost:9997的OpenAI兼容API提供服务，无需额外配置。",
+        "new": "Xinference可运行Llama 3、Qwen、GLM-4和Mistral。pip install安装，xinference launch启动模型，即可在localhost:9997使用OpenAI兼容API。"
+      }
+    ],
+    "reason": "full refresh: corrected model names, CLI flags, login, comparison table for Xinference 5.0.0",
+    "queries": [
+      "xinference"
+    ],
+    "baseline": {
+      "position": 7.17,
+      "impressions": 185,
+      "clicks": 2,
+      "ctr": 0.010810810810810811,
+      "period": "90d to 2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "ff6ecddf-918d-4e8a-a865-82a2ffe43550",
+    "slug": "/ja/local-llms/xinference-llama-qwen-chatglm-mistral",
+    "date": "2026-12-13T13:04:41.051Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "XinferenceはLlama 3、Qwen2.5、ChatGLM4、Mistralをネイティブサポート。pip installで導入、xinference-localで起動、xi launchで任意のモデルをlocalhost:9997のOpenAI互換APIで利用できます。",
+        "new": "XinferenceでLlama 3、Qwen、GLM-4、Mistralを実行。pip installとxinference launchで、localhost:9997のOpenAI互換APIが使えます。"
+      }
+    ],
+    "reason": "full refresh: corrected model names, CLI flags, login, comparison table for Xinference 5.0.0",
+    "queries": [
+      "xinference"
+    ],
+    "baseline": {
+      "position": 6.55,
+      "impressions": 102,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "90d to 2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "60bad80a-f9b0-40e4-98b3-bb6e6b12303a",
+    "slug": "/es/local-llms/xinference-llama-qwen-chatglm-mistral",
+    "date": "2026-12-13T13:04:41.172Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "Servidor LLM local con 200+ modelos: Llama 3, Qwen2.5, ChatGLM4 y Mistral. pip install + xi launch — API OpenAI-compatible en localhost:9997 en minutos.",
+        "new": "Xinference sirve Llama 3, Qwen, GLM-4 y Mistral. Instala con pip, lanza con xinference launch y usa una API compatible con OpenAI en localhost:9997."
+      }
+    ],
+    "reason": "full refresh: corrected model names, CLI flags, login, comparison table for Xinference 5.0.0",
+    "queries": [
+      "xinference"
+    ],
+    "baseline": {
+      "position": 6.21,
+      "impressions": 14,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "90d to 2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "4de86bf0-9407-4606-87b7-4db306f446d1",
+    "slug": "/ko/local-llms/xinference-llama-qwen-chatglm-mistral",
+    "date": "2026-12-13T13:04:41.295Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "Xinference는 Llama 3, Qwen2.5, ChatGLM4, Mistral을 기본 지원합니다. pip install 후 xi launch 한 번으로 localhost:9997에서 OpenAI 호환 API를 사용할 수 있습니다.",
+        "new": "Xinference로 Llama 3, Qwen, GLM-4, Mistral 실행. pip 설치 후 xinference launch로 localhost:9997 OpenAI 호환 API를 씁니다."
+      }
+    ],
+    "reason": "full refresh: corrected model names, CLI flags, login, comparison table for Xinference 5.0.0",
+    "queries": [
+      "xinference"
+    ],
+    "baseline": {
+      "position": 5.78,
+      "impressions": 9,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "90d to 2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "19a33db8-28ee-4ca9-a352-0cdf62a1d266",
+    "slug": "/ar/local-llms/xinference-llama-qwen-chatglm-mistral",
+    "date": "2026-12-13T13:04:41.418Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "يدعم ⁨Xinference 200⁩+ نموذج منها ⁨Llama 3⁩ و⁨Qwen2.5⁩ و⁨ChatGLM4⁩ و⁨Mistral⁩ — ⁨pip install⁩ ثم ⁨xinference launch⁩، و⁨API⁩ متوافقة مع ⁨OpenAI⁩ على ⁨localhost⁩:⁨9997⁩.",
+        "new": "يقدّم Xinference نماذج Llama 3 وQwen وGLM-4 وMistral. ثبّته بـ pip وشغّل xinference launch لتحصل على API متوافقة مع OpenAI على localhost:9997."
+      }
+    ],
+    "reason": "full refresh: corrected model names, CLI flags, login, comparison table for Xinference 5.0.0",
+    "queries": [
+      "xinference"
+    ],
+    "baseline": {
+      "position": 7.17,
+      "impressions": 6,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "90d to 2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "6490e03c-122f-4425-bb83-cdeec4fddd0b",
+    "slug": "/de/local-llms/xinference-llama-qwen-chatglm-mistral",
+    "date": "2026-12-13T13:04:41.541Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "Xinference unterstützt Llama 3, Qwen2.5, ChatGLM4 und Mistral nativ. Einrichten mit pip, Modell per xi launch starten — OpenAI-API auf localhost:9997.",
+        "new": "Xinference stellt Llama 3, Qwen, GLM-4 und Mistral bereit. Mit pip installieren, per xinference launch starten: OpenAI-API auf localhost:9997."
+      }
+    ],
+    "reason": "full refresh: corrected model names, CLI flags, login, comparison table for Xinference 5.0.0",
+    "queries": [
+      "xinference"
+    ],
+    "baseline": {
+      "position": 5.33,
+      "impressions": 3,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "90d to 2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "3ff0f6b0-d77c-4165-a29c-28386e9df7c8",
+    "slug": "/fr/local-llms/xinference-llama-qwen-chatglm-mistral",
+    "date": "2026-12-13T13:04:41.670Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "Xinference supporte Llama 3, Qwen2.5, ChatGLM4 et Mistral nativement. pip install, xi launch — API compatible OpenAI disponible sur localhost:9997.",
+        "new": "Xinference sert Llama 3, Qwen, GLM-4 et Mistral en local. pip install puis xinference launch : une API compatible OpenAI sur localhost:9997."
+      }
+    ],
+    "reason": "full refresh: corrected model names, CLI flags, login, comparison table for Xinference 5.0.0",
+    "queries": [
+      "xinference"
+    ],
+    "baseline": {
+      "position": 6,
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "90d to 2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "8a4cc59e-03e6-477b-b0bc-0dbc888e685a",
+    "slug": "/pt/local-llms/xinference-llama-qwen-chatglm-mistral",
+    "date": "2026-12-13T13:04:41.797Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "Xinference suporta Llama 3, Qwen2.5, ChatGLM4 e Mistral nativamente. pip install, xi launch — API compatível com OpenAI disponível em localhost:9997.",
+        "new": "O Xinference serve Llama 3, Qwen, GLM-4 e Mistral. Instale com pip, use xinference launch e acesse a API compatível com OpenAI em localhost:9997."
+      }
+    ],
+    "reason": "full refresh: corrected model names, CLI flags, login, comparison table for Xinference 5.0.0",
+    "queries": [
+      "xinference"
+    ],
+    "baseline": null,
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "4408d114-14da-495b-98ce-f87884b3b010",
+    "slug": "power-local-llm/arbiter-local-ai-chat-review",
+    "date": "2026-12-13T13:04:41.925Z",
+    "fields": [
+      {
+        "field": "body",
+        "old": "iPhone-only, pre-0.3.0 facts",
+        "new": "v0.3.0 refresh, 15 FAQs"
+      }
+    ],
+    "queries": [
+      "arbiter reviews",
+      "local arbiter"
+    ],
+    "baseline": {
+      "position": 7.3,
+      "impressions": 534,
+      "clicks": 1,
+      "ctr": 0.0018726591760299626,
+      "period": "2026-09-15..2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "a45f6704-d534-4a2a-9c1e-749f6f2c9e79",
+    "slug": "de/power-local-llm/arbiter-local-ai-chat-review",
+    "date": "2026-12-13T13:04:42.050Z",
+    "fields": [
+      {
+        "field": "body",
+        "old": "iPhone-only, pre-0.3.0 facts",
+        "new": "v0.3.0 refresh, 15 FAQs"
+      }
+    ],
+    "queries": [
+      "arbiter",
+      "arbiter software",
+      "arbiter tool"
+    ],
+    "baseline": {
+      "position": 6.8,
+      "impressions": 72,
+      "clicks": 3,
+      "ctr": 0.041666666666666664,
+      "period": "2026-09-15..2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "b8de8fa5-6f95-4d5b-af4e-6ca0a5be4911",
+    "slug": "fr/power-local-llm/arbiter-local-ai-chat-review",
+    "date": "2026-12-13T13:04:42.175Z",
+    "fields": [
+      {
+        "field": "body",
+        "old": "iPhone-only, pre-0.3.0 facts",
+        "new": "v0.3.0 refresh, 15 FAQs"
+      }
+    ],
+    "queries": [
+      "arbiter",
+      "arbiter ai"
+    ],
+    "baseline": {
+      "position": 7.4,
+      "impressions": 17,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "2026-09-15..2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "096170bb-1d47-4bd8-a886-8bd06d9b210b",
+    "slug": "es/power-local-llm/arbiter-local-ai-chat-review",
+    "date": "2026-12-13T13:04:42.298Z",
+    "fields": [
+      {
+        "field": "body",
+        "old": "iPhone-only, pre-0.3.0 facts",
+        "new": "v0.3.0 refresh, 15 FAQs"
+      }
+    ],
+    "queries": [
+      "arbiter",
+      "que es arbiter"
+    ],
+    "baseline": {
+      "position": 7,
+      "impressions": 78,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "2026-09-15..2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "248fccea-c672-4ac3-a43c-c8896e7e15fb",
+    "slug": "pt/power-local-llm/arbiter-local-ai-chat-review",
+    "date": "2026-12-13T13:04:42.419Z",
+    "fields": [
+      {
+        "field": "body",
+        "old": "iPhone-only, pre-0.3.0 facts",
+        "new": "v0.3.0 refresh, 15 FAQs"
+      }
+    ],
+    "queries": [
+      "arbiter"
+    ],
+    "baseline": {
+      "position": 9.2,
+      "impressions": 89,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "2026-09-15..2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "e7178aa2-57dd-4f83-88b2-dbf3387e9c3f",
+    "slug": "ko/power-local-llm/arbiter-local-ai-chat-review",
+    "date": "2026-12-13T13:04:42.542Z",
+    "fields": [
+      {
+        "field": "body",
+        "old": "iPhone-only, pre-0.3.0 facts",
+        "new": "v0.3.0 refresh, 15 FAQs"
+      }
+    ],
+    "queries": [
+      "arbiter",
+      "arbitor"
+    ],
+    "baseline": {
+      "position": 3.7,
+      "impressions": 186,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "2026-09-15..2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "7a1de890-d421-4483-a57b-c3725af6c8d0",
+    "slug": "/prompt-bites/can-local-llm-help-gdpr",
+    "date": "2026-12-13T13:04:42.670Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "Local LLM GDPR Compliance: Skip Article 44 (2026)",
+        "new": "Local LLM and GDPR Compliance: What Changes (2026)"
+      },
+      {
+        "field": "metaDescription",
+        "old": "Yes — running an open-weight LLM locally eliminates the GDPR Article 44 third-country transfer problem entirely. Best models for data-sensitive orgs in 2026.",
+        "new": "A local LLM keeps prompts on your own hardware, avoiding a third-country transfer. What GDPR still requires, plus models and a setup checklist."
+      }
+    ],
+    "reason": "Full refresh: legal and model facts corrected, FAQ and checklist added",
+    "queries": [
+      "gdpr compliant llm",
+      "gdpr compliant llm api",
+      "local llm governance"
+    ],
+    "baseline": {
+      "position": 9.63,
+      "impressions": 126,
+      "clicks": 1,
+      "ctr": 0.007936507936507936,
+      "period": "90d to 2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "0f55a56b-22de-40da-b095-42d49553ae2f",
+    "slug": "/de/prompt-bites/can-local-llm-help-gdpr",
+    "date": "2026-12-13T13:04:42.797Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "DSGVO-konformes lokales LLM: Kein Artikel 44 (2026)",
+        "new": "Lokales LLM und DSGVO: Was sich wirklich ändert (2026)"
+      },
+      {
+        "field": "metaDescription",
+        "old": "Ja — lokales Open-Weight-LLM beseitigt das DSGVO-Artikel-44-Drittlandtransfer-Problem vollständig. Beste Modelle für datensensible Organisationen 2026.",
+        "new": "Ein lokales LLM hält Prompts auf eigener Hardware und vermeidet den Drittlandtransfer. Was die DSGVO weiter verlangt, mit Modellen und Checkliste."
+      }
+    ],
+    "reason": "Full refresh: legal and model facts corrected, FAQ and checklist added",
+    "baseline": {
+      "position": 8,
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "90d to 2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "43b02608-409b-47c9-8cdc-0556017901b8",
+    "slug": "/fr/prompt-bites/can-local-llm-help-gdpr",
+    "date": "2026-12-13T13:04:42.926Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "LLM local et RGPD : Sans transfert Article 44 (2026)",
+        "new": "LLM local et RGPD : ce que cela change vraiment (2026)"
+      },
+      {
+        "field": "metaDescription",
+        "old": "Oui — un LLM open-weight local élimine le transfert Article 44 du RGPD vers un pays tiers. Meilleurs modèles pour organisations sensibles en 2026.",
+        "new": "Un LLM local garde les prompts sur votre matériel et évite un transfert hors UE. Ce que le RGPD exige encore, avec modèles et liste de contrôle."
+      }
+    ],
+    "reason": "Full refresh: legal and model facts corrected, FAQ and checklist added",
+    "baseline": {
+      "position": 30,
+      "impressions": 7,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "90d to 2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "2879c635-4219-4155-85d8-68ce1fb69307",
+    "slug": "/ja/prompt-bites/can-local-llm-help-gdpr",
+    "date": "2026-12-13T13:04:43.050Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "ローカルLLMでGDPR対応：第44条転送なし（2026）",
+        "new": "ローカルLLMとGDPR対応：何が変わるのか（2026）"
+      },
+      {
+        "field": "metaDescription",
+        "old": "はい——オープンウェイトLLMをローカル実行するとGDPR第44条の第三国転送問題が完全に排除されます。2026年のデータ機密組織向け最適モデル。",
+        "new": "ローカルLLMはプロンプトを自社ハードウェアに留め、第三国移転を避けられます。GDPRで引き続き残る義務、適したモデル、設定の確認項目をまとめて解説します。"
+      }
+    ],
+    "reason": "Full refresh: legal and model facts corrected, FAQ and checklist added",
+    "baseline": null,
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "056cfb5d-5389-4034-bc43-8dba5b9275a9",
+    "slug": "/zh/prompt-bites/can-local-llm-help-gdpr",
+    "date": "2026-12-13T13:04:43.170Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "本地LLM合规GDPR：免除第44条传输（2026）",
+        "new": "本地LLM与GDPR合规：究竟改变了什么（2026）"
+      },
+      {
+        "field": "metaDescription",
+        "old": "可以——本地运行开源权重LLM完全消除GDPR第44条第三国数据传输问题。2026年数据敏感机构最佳模型推荐。",
+        "new": "本地LLM让提示词留在自有硬件上，避免向第三国传输。本文详细说明GDPR对企业和机构仍然要求哪些事项，并附上适用的本地开源模型与部署配置检查清单。"
+      }
+    ],
+    "reason": "Full refresh: legal and model facts corrected, FAQ and checklist added",
+    "baseline": {
+      "position": 3,
+      "impressions": 8,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "90d to 2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "848bbdeb-46c9-457a-b76c-c51f17befe5e",
+    "slug": "/es/prompt-bites/can-local-llm-help-gdpr",
+    "date": "2026-12-13T13:04:43.296Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "LLM local y RGPD: Sin transferencia del Artículo 44 (2026)",
+        "new": "LLM local y RGPD: qué cambia realmente al usarlo (2026)"
+      },
+      {
+        "field": "metaDescription",
+        "old": "Sí: ejecutar un LLM de código abierto en local elimina el problema de transferencia del Artículo 44 del RGPD. Mejores modelos para datos sensibles en 2026.",
+        "new": "Un LLM local mantiene los prompts en tu hardware y evita una transferencia a terceros países. Qué sigue exigiendo el RGPD, con modelos y lista."
+      }
+    ],
+    "reason": "Full refresh: legal and model facts corrected, FAQ and checklist added",
+    "baseline": {
+      "position": 4,
+      "impressions": 5,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "90d to 2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "17e4f277-a7c2-430a-8318-c908944cddc2",
+    "slug": "/pt/prompt-bites/can-local-llm-help-gdpr",
+    "date": "2026-12-13T13:04:43.423Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "LLM Local e RGPD: Sem Transferência do Artigo 44 (2026)",
+        "new": "LLM local e RGPD: o que realmente muda na prática (2026)"
+      },
+      {
+        "field": "metaDescription",
+        "old": "Sim: rodar um LLM de código aberto localmente elimina a transferência do Artigo 44 do RGPD. Melhores modelos para organizações com dados sensíveis em 2026.",
+        "new": "Um LLM local mantém os prompts no seu hardware e evita a transferência para outro país. Veja o que o RGPD ainda exige, com modelos e checklist."
+      }
+    ],
+    "reason": "Full refresh: legal and model facts corrected, FAQ and checklist added",
+    "baseline": {
+      "position": 4.71,
+      "impressions": 14,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "90d to 2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "a1f2b08c-0c56-46c2-bd88-962ef3fead96",
+    "slug": "/ar/prompt-bites/can-local-llm-help-gdpr",
+    "date": "2026-12-13T13:04:43.554Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "⁨LLM⁩ محلي لامتثال ⁨GDPR 2026⁩: إلغاء المادة ⁨44⁩",
+        "new": "نموذج LLM محلي وGDPR: ما الذي يتغير فعليًا (2026)"
+      },
+      {
+        "field": "metaDescription",
+        "old": "نعم — النموذج المحلي يُلغي نقل بيانات المادة ⁨44⁩ من ⁨GDPR. Qwen3 14B Q4⁩_⁨K⁩_⁨M⁩ عبر ⁨Ollama⁩ يحتاج ⁨12 GB VRAM⁩ ويعالج نصوص ⁨HR⁩ والوثائق القانونية محليًا.",
+        "new": "يُبقي النموذج المحلي المطالبات على أجهزتك فيتجنب نقلها إلى دولة ثالثة. تعرّف على ما تظل GDPR تشترطه، مع نماذج وقائمة تحقق للإعداد."
+      }
+    ],
+    "reason": "Full refresh: legal and model facts corrected, FAQ and checklist added",
+    "baseline": null,
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "fe437533-8740-424d-afff-0490f1db0650",
+    "slug": "/ko/prompt-bites/can-local-llm-help-gdpr",
+    "date": "2026-12-13T13:04:43.684Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "로컬 LLM GDPR 대응: 제44조 이전 불필요 (2026)",
+        "new": "로컬 LLM과 GDPR 대응: 실제로 달라지는 점 (2026)"
+      },
+      {
+        "field": "metaDescription",
+        "old": "네 — 오픈 웨이트 모델을 로컬에서 실행하면 GDPR 제44조 제3국 이전 문제가 완전히 해소됩니다. 2026년 민감 데이터 처리에 적합한 최적 모델을 소개합니다.",
+        "new": "로컬 LLM은 프롬프트를 자체 장비에 두어 제3국 이전을 피할 수 있습니다. GDPR이 여전히 요구하는 사항과 모델, 점검 목록을 정리했습니다."
+      }
+    ],
+    "reason": "Full refresh: legal and model facts corrected, FAQ and checklist added",
+    "baseline": {
+      "position": 7.75,
+      "impressions": 4,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "90d to 2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "d6e515a1-fb9e-4e04-a3dc-2aeb0cb878ca",
+    "slug": "/zh/power-local-llm/ai-generated-content-ip-risk",
+    "date": "2026-12-13T13:04:43.816Z",
+    "fields": [
+      {
+        "field": "faq",
+        "old": "10 FAQs, no pure vs AI-assisted question",
+        "new": "11 FAQs incl. pure AI / pure human / AI-assisted"
+      }
+    ],
+    "reason": "full refresh: pure vs AI-assisted FAQ, China case law, indemnity fix",
+    "queries": [
+      "复述的文字中纯ai 纯人类 ai和人类结合的作品区分"
+    ],
+    "baseline": {
+      "position": 8.38,
+      "impressions": 210,
+      "clicks": 2,
+      "ctr": 0.009523809523809525,
+      "period": "90d to 2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "2972f26b-b22c-4394-8119-0b4b17a5b28e",
+    "slug": "/power-local-llm/chapper-review",
+    "date": "2026-12-13T13:04:43.950Z",
+    "fields": [
+      {
+        "field": "faqs",
+        "old": "10 FAQs",
+        "new": "13 FAQs: LM Studio setup, Locally comparison, slow web search"
+      }
+    ],
+    "reason": "full refresh: prices, version 1.4.0, platforms, FAQs, hero",
+    "queries": [
+      "chapper",
+      "chapper app"
+    ],
+    "baseline": {
+      "position": 6.64,
+      "impressions": 250,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "2026-09-15..2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "4962b642-f8c0-4a53-90e4-e0db40e740f2",
+    "slug": "/de/power-local-llm/chapper-review",
+    "date": "2026-12-13T13:04:44.100Z",
+    "fields": [
+      {
+        "field": "faqs",
+        "old": "10 FAQs",
+        "new": "13 FAQs: LM Studio setup, Locally comparison, slow web search"
+      },
+      {
+        "field": "metaDescription",
+        "old": "Chapper-Rezension 2026: kostenlos mit 20-Chat-Limit, 9,99 $ Pro-Einmalkauf, 4,99 $ On-Device-Zusatzkauf. LM-Studio- und Ollama-Client für iPhone/iPad/Mac — Preise, Datenschutz und Alternativen.",
+        "new": "Chapper-Rezension 2026: kostenlos mit 20-Chat-Limit, 10,99 € Pro-Einmalkauf, 5,99 € On-Device-Zusatzkauf. LM-Studio- und Ollama-Client für iPhone/iPad/Mac — Preise, Datenschutz und Alternativen."
+      }
+    ],
+    "reason": "full refresh: prices, version 1.4.0, platforms, FAQs, hero",
+    "queries": [
+      "chapper",
+      "chapper app"
+    ],
+    "baseline": {
+      "position": 8.97,
+      "impressions": 29,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "2026-09-15..2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "06087abb-ae28-485b-807d-57bfaf120fbe",
+    "slug": "/es/power-local-llm/chapper-review",
+    "date": "2026-12-13T13:04:44.225Z",
+    "fields": [
+      {
+        "field": "faqs",
+        "old": "10 FAQs",
+        "new": "13 FAQs: LM Studio setup, Locally comparison, slow web search"
+      },
+      {
+        "field": "metaDescription",
+        "old": "Chapper 2026: gratis con límite de 20 chats, 9,99 $ Pro de pago único, 4,99 $ complemento de inferencia local. Cliente de LM Studio y Ollama para iPhone/iPad/Mac — precios, privacidad y alternativas.",
+        "new": "Chapper 2026: gratis con límite de 20 chats, 10,99 € Pro de pago único, 5,99 € complemento de inferencia local. Cliente de LM Studio y Ollama para iPhone/iPad/Mac — precios, privacidad y alternativas."
+      }
+    ],
+    "reason": "full refresh: prices, version 1.4.0, platforms, FAQs, hero",
+    "baseline": {
+      "position": 5.2,
+      "impressions": 5,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "2026-09-15..2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "7beabb10-2360-4b11-9ee3-bfb9fd19fd45",
+    "slug": "/fr/power-local-llm/chapper-review",
+    "date": "2026-12-13T13:04:44.353Z",
+    "fields": [
+      {
+        "field": "faqs",
+        "old": "10 FAQs",
+        "new": "13 FAQs: LM Studio setup, Locally comparison, slow web search"
+      },
+      {
+        "field": "metaDescription",
+        "old": "Avis Chapper 2026 : gratuit avec limite de 20 conversations, Pro à 9,99 $ en achat unique, module d'inférence locale à 4,99 $. Client LM Studio et Ollama pour iPhone/iPad/Mac — prix, confidentialité et alternatives.",
+        "new": "Avis Chapper 2026 : gratuit avec limite de 20 conversations, Pro à 10,99 € en achat unique, module d'inférence locale à 5,99 €. Client LM Studio et Ollama pour iPhone/iPad/Mac — prix, confidentialité et alternatives."
+      }
+    ],
+    "reason": "full refresh: prices, version 1.4.0, platforms, FAQs, hero",
+    "queries": [
+      "chapper",
+      "lm client"
+    ],
+    "baseline": {
+      "position": 8.69,
+      "impressions": 13,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "2026-09-15..2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "d6f7529e-276a-41d7-963c-50333a9606eb",
+    "slug": "/ja/power-local-llm/chapper-review",
+    "date": "2026-12-13T13:04:44.478Z",
+    "fields": [
+      {
+        "field": "faqs",
+        "old": "10 FAQs",
+        "new": "13 FAQs: LM Studio setup, Locally comparison, slow web search"
+      },
+      {
+        "field": "metaDescription",
+        "old": "Chapperレビュー2026:無料(20チャット制限)、Pro買い切り9.99ドル、オンデバイス推論追加課金4.99ドル。iPhone/iPad/Mac向けLM Studio・Ollamaクライアント — 価格、プライバシー、代替アプリを解説。",
+        "new": "Chapperレビュー2026:無料(20チャット制限)、Pro買い切り¥1,500、オンデバイス推論追加課金¥800。iPhone/iPad/Mac向けLM Studio・Ollamaクライアント — 価格、プライバシー、代替アプリを解説。"
+      }
+    ],
+    "reason": "full refresh: prices, version 1.4.0, platforms, FAQs, hero",
+    "queries": [
+      "chapper"
+    ],
+    "baseline": {
+      "position": 13.23,
+      "impressions": 52,
+      "clicks": 3,
+      "ctr": 0.057692307692307696,
+      "period": "2026-09-15..2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "3042d017-5d75-4e51-8117-41d8d5c0d29c",
+    "slug": "/pt/power-local-llm/chapper-review",
+    "date": "2026-12-13T13:04:44.605Z",
+    "fields": [
+      {
+        "field": "faqs",
+        "old": "10 FAQs",
+        "new": "13 FAQs: LM Studio setup, Locally comparison, slow web search"
+      },
+      {
+        "field": "metaDescription",
+        "old": "Chapper 2026: grátis com limite de 20 conversas, Pro por US$ 9,99 (compra única), complemento de inferência local por US$ 4,99. Cliente LM Studio e Ollama para iPhone/iPad/Mac — preços, privacidade e alternativas.",
+        "new": "Chapper 2026: grátis com limite de 20 conversas, Pro por R$ 59,90 (compra única), complemento de inferência local por R$ 29,90. Cliente LM Studio e Ollama para iPhone/iPad/Mac — preços, privacidade e alternativas."
+      }
+    ],
+    "reason": "full refresh: prices, version 1.4.0, platforms, FAQs, hero",
+    "baseline": {
+      "position": 4.8,
+      "impressions": 10,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "2026-09-15..2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "7ad002d8-304c-4dda-be52-72afc21f293b",
+    "slug": "/ar/power-local-llm/chapper-review",
+    "date": "2026-12-13T13:04:44.733Z",
+    "fields": [
+      {
+        "field": "faqs",
+        "old": "10 FAQs",
+        "new": "13 FAQs: LM Studio setup, Locally comparison, slow web search"
+      }
+    ],
+    "reason": "full refresh: prices, version 1.4.0, platforms, FAQs, hero",
+    "baseline": {
+      "position": 10.32,
+      "impressions": 22,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "2026-09-15..2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "9610bcf2-0be9-4abc-82f7-428519fff851",
+    "slug": "/ko/power-local-llm/chapper-review",
+    "date": "2026-12-13T13:04:44.862Z",
+    "fields": [
+      {
+        "field": "faqs",
+        "old": "10 FAQs",
+        "new": "13 FAQs: LM Studio setup, Locally comparison, slow web search"
+      }
+    ],
+    "reason": "full refresh: prices, version 1.4.0, platforms, FAQs, hero",
+    "queries": [
+      "chapper",
+      "lm studio"
+    ],
+    "baseline": {
+      "position": 15.42,
+      "impressions": 26,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "2026-09-15..2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "df9bfa50-cf42-4291-939e-91f254303f08",
+    "slug": "/zh/power-local-llm/chapper-review",
+    "date": "2026-12-13T13:04:44.993Z",
+    "fields": [
+      {
+        "field": "faqs",
+        "old": "10 FAQs",
+        "new": "13 FAQs: LM Studio setup, Locally comparison, slow web search"
+      }
+    ],
+    "reason": "full refresh: prices, version 1.4.0, platforms, FAQs, hero",
+    "queries": [
+      "chapper"
+    ],
+    "baseline": {
+      "position": 6.13,
+      "impressions": 15,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "2026-09-15..2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "516a9d3c-2d03-4908-9ad4-fc5e6b2c3415",
+    "slug": "/prompt-bites/is-balcony-solar-legal-new-jersey",
+    "date": "2026-12-13T13:04:45.127Z",
+    "fields": [
+      {
+        "field": "metaDescription+faq+body",
+        "old": "bars HOAs and landlords from banning it; 4 FAQs",
+        "new": "limits HOA and landlord bans; 6 FAQs; corrected 400W, notice and utility details"
+      }
+    ],
+    "queries": [
+      "balcony solar nj",
+      "nj balcony solar",
+      "garden state balcony solar act",
+      "balcony solar bills nj governor"
+    ],
+    "baseline": {
+      "position": 57.8,
+      "impressions": 12,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "2026-11-16..2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "444d923c-b83b-45e7-92bb-7c74ec5d68d8",
+    "slug": "/power-local-llm/shadow-ai-controls-by-company-size",
+    "date": "2026-12-13T13:04:45.273Z",
+    "fields": [
+      {
+        "field": "faqs",
+        "old": "9 FAQs, no local LLM detection section",
+        "new": "12 FAQs, local LLM detection section, jurisdiction table"
+      }
+    ],
+    "reason": "full refresh: corrected incidents and jurisdiction notes, local LLM detection section, 3 new FAQs",
+    "queries": [
+      "how can i detect shadow ai usage when employees install local llms on their laptops?",
+      "how to close the dlp gap for ai features embedded in approved saas applications"
+    ],
+    "baseline": {
+      "position": 1,
+      "impressions": 1,
+      "clicks": 1,
+      "ctr": 1,
+      "period": "28d 2026-11-16..2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "d5fb8dd2-4dc4-47a9-b10f-0f06fe2db36e",
+    "slug": "/de/power-local-llm/shadow-ai-controls-by-company-size",
+    "date": "2026-12-13T13:04:45.399Z",
+    "fields": [
+      {
+        "field": "faqs",
+        "old": "9 FAQs, no local LLM detection section",
+        "new": "12 FAQs, local LLM detection section, jurisdiction table"
+      }
+    ],
+    "reason": "full refresh: corrected incidents and jurisdiction notes, local LLM detection section, 3 new FAQs",
+    "queries": [
+      "welche tools erkennen shadow ai auf unternehmensendgeräten am besten?",
+      "was kosten die erkennung und kontrolle der ki-nutzung im unternehmen?"
+    ],
+    "baseline": {
+      "position": 6.83,
+      "impressions": 6,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "28d 2026-11-16..2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "4cd96cdd-fc81-43e0-97b6-c8d52a8dd2fc",
+    "slug": "/fr/power-local-llm/shadow-ai-controls-by-company-size",
+    "date": "2026-12-13T13:04:45.523Z",
+    "fields": [
+      {
+        "field": "faqs",
+        "old": "9 FAQs, no local LLM detection section",
+        "new": "12 FAQs, local LLM detection section, jurisdiction table"
+      }
+    ],
+    "reason": "full refresh: corrected incidents and jurisdiction notes, local LLM detection section, 3 new FAQs",
+    "queries": [
+      "comment limiter le shadow ai dans une entreprise de taille moyenne sans interdire chatgpt et claude",
+      "shadow ai"
+    ],
+    "baseline": {
+      "position": 0,
+      "impressions": 0,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "28d 2026-11-16..2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "d307d330-211d-42a0-8a52-227a739c0577",
+    "slug": "/es/power-local-llm/shadow-ai-controls-by-company-size",
+    "date": "2026-12-13T13:04:45.649Z",
+    "fields": [
+      {
+        "field": "faqs",
+        "old": "9 FAQs, no local LLM detection section",
+        "new": "12 FAQs, local LLM detection section, jurisdiction table"
+      }
+    ],
+    "reason": "full refresh: corrected incidents and jurisdiction notes, local LLM detection section, 3 new FAQs",
+    "baseline": {
+      "position": 0,
+      "impressions": 0,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "28d 2026-11-16..2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "46f7e4b5-b9ea-46b3-a294-f37f45892733",
+    "slug": "/pt/power-local-llm/shadow-ai-controls-by-company-size",
+    "date": "2026-12-13T13:04:45.774Z",
+    "fields": [
+      {
+        "field": "faqs",
+        "old": "9 FAQs, no local LLM detection section",
+        "new": "12 FAQs, local LLM detection section, jurisdiction table"
+      }
+    ],
+    "reason": "full refresh: corrected incidents and jurisdiction notes, local LLM detection section, 3 new FAQs",
+    "queries": [
+      "shadow ai prompt"
+    ],
+    "baseline": {
+      "position": 0,
+      "impressions": 0,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "28d 2026-11-16..2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "4d7c6af9-d40b-4bcb-8132-249b3d57a6d2",
+    "slug": "/zh/power-local-llm/shadow-ai-controls-by-company-size",
+    "date": "2026-12-13T13:04:45.896Z",
+    "fields": [
+      {
+        "field": "faqs",
+        "old": "9 FAQs, no local LLM detection section",
+        "new": "12 FAQs, local LLM detection section, jurisdiction table"
+      }
+    ],
+    "reason": "full refresh: corrected incidents and jurisdiction notes, local LLM detection section, 3 new FAQs",
+    "baseline": {
+      "position": 7,
+      "impressions": 3,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "28d 2026-11-16..2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "0b5e0a75-2097-41eb-8be5-703b857889ec",
+    "slug": "/ja/power-local-llm/shadow-ai-controls-by-company-size",
+    "date": "2026-12-13T13:04:46.025Z",
+    "fields": [
+      {
+        "field": "faqs",
+        "old": "9 FAQs, no local LLM detection section",
+        "new": "12 FAQs, local LLM detection section, jurisdiction table"
+      }
+    ],
+    "reason": "full refresh: corrected incidents and jurisdiction notes, local LLM detection section, 3 new FAQs",
+    "queries": [
+      "shadow ai",
+      "シャドーai対策",
+      "シャドーai 対策"
+    ],
+    "baseline": {
+      "position": 0,
+      "impressions": 0,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "28d 2026-11-16..2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "c1ee2114-d6ac-4900-832c-fac647900875",
+    "slug": "/ar/power-local-llm/shadow-ai-controls-by-company-size",
+    "date": "2026-12-13T13:04:46.146Z",
+    "fields": [
+      {
+        "field": "faqs",
+        "old": "9 FAQs, no local LLM detection section",
+        "new": "12 FAQs, local LLM detection section, jurisdiction table"
+      }
+    ],
+    "reason": "full refresh: corrected incidents and jurisdiction notes, local LLM detection section, 3 new FAQs",
+    "queries": [
+      "مخاطر shadow ai"
+    ],
+    "baseline": {
+      "position": 0,
+      "impressions": 0,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "28d 2026-11-16..2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "6b29c1cb-2e7a-4e50-940c-fcb55b76cc5a",
+    "slug": "/ko/power-local-llm/shadow-ai-controls-by-company-size",
+    "date": "2026-12-13T13:04:46.273Z",
+    "fields": [
+      {
+        "field": "faqs",
+        "old": "9 FAQs, no local LLM detection section",
+        "new": "12 FAQs, local LLM detection section, jurisdiction table"
+      }
+    ],
+    "reason": "full refresh: corrected incidents and jurisdiction notes, local LLM detection section, 3 new FAQs",
+    "queries": [
+      "shadow ai"
+    ],
+    "baseline": {
+      "position": 0,
+      "impressions": 0,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "28d 2026-11-16..2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "38fc36eb-3afa-4ba5-9c73-99760deba24e",
+    "slug": "/power-local-llm/ypipe-review",
+    "date": "2026-12-13T13:04:46.402Z",
+    "fields": [
+      {
+        "field": "content",
+        "old": "v1.3.2 review",
+        "new": "v2.0.1 review with hardware section and 2 new FAQs"
+      }
+    ],
+    "reason": "full refresh to Ypipe 2.0.1",
+    "queries": [
+      "iunera alternatives"
+    ],
+    "baseline": {
+      "position": 5.15,
+      "impressions": 34,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "90d to 2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "8ee30f58-a972-4ebe-9389-a95e0d012b53",
+    "slug": "/de/power-local-llm/ypipe-review",
+    "date": "2026-12-13T13:04:46.529Z",
+    "fields": [
+      {
+        "field": "content",
+        "old": "v1.3.2 review",
+        "new": "v2.0.1 review with hardware section and 2 new FAQs"
+      }
+    ],
+    "reason": "full refresh to Ypipe 2.0.1",
+    "queries": [
+      "ypipe",
+      "iunera"
+    ],
+    "baseline": {
+      "position": 23.79,
+      "impressions": 14,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "90d to 2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "89628cf0-f759-4f5c-be03-3b5d3eda3c8f",
+    "slug": "/fr/power-local-llm/ypipe-review",
+    "date": "2026-12-13T13:04:46.654Z",
+    "fields": [
+      {
+        "field": "content",
+        "old": "v1.3.2 review",
+        "new": "v2.0.1 review with hardware section and 2 new FAQs"
+      }
+    ],
+    "reason": "full refresh to Ypipe 2.0.1",
+    "queries": [
+      "ypipe"
+    ],
+    "baseline": {
+      "position": 8.8,
+      "impressions": 10,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "90d to 2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "41acc106-3d92-4424-bf65-2201ac340165",
+    "slug": "power-local-llm/semantic-kernel-review",
+    "date": "2026-12-13T13:04:46.781Z",
+    "fields": [
+      {
+        "field": "faq",
+        "old": "10 FAQs",
+        "new": "18 FAQs (latest version, local models, AutoGen cost, alternatives, production, migration, Java)"
+      }
+    ],
+    "queries": [
+      "semantic kernel",
+      "what is semantic kernel",
+      "semantic kernel news",
+      "is semantic kernel deprecated"
+    ],
+    "baseline": {
+      "position": 20.7,
+      "impressions": 985,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "2026-11-16..2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "7798f730-1187-46c5-82c0-90bd6d010cda",
+    "slug": "es/power-local-llm/semantic-kernel-review",
+    "date": "2026-12-13T13:04:46.904Z",
+    "fields": [
+      {
+        "field": "faq",
+        "old": "10 FAQs",
+        "new": "18 FAQs incl. what is Semantic Kernel"
+      }
+    ],
+    "queries": [
+      "semantic kernel",
+      "que es semantic kernel"
+    ],
+    "baseline": {
+      "position": 10.2,
+      "impressions": 187,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "2026-11-16..2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "60effb1a-f70c-4398-9d5c-369bfcc86241",
+    "slug": "fr/power-local-llm/semantic-kernel-review",
+    "date": "2026-12-13T13:04:47.031Z",
+    "fields": [
+      {
+        "field": "faq",
+        "old": "10 FAQs",
+        "new": "18 FAQs"
+      }
+    ],
+    "queries": [
+      "semantic kernel",
+      "microsoft semantic kernel"
+    ],
+    "baseline": {
+      "position": 7.5,
+      "impressions": 168,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "2026-11-16..2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "78e7eb1b-29c6-472d-b844-7b6869a8e1ae",
+    "slug": "ko/power-local-llm/semantic-kernel-review",
+    "date": "2026-12-13T13:04:47.158Z",
+    "fields": [
+      {
+        "field": "faq",
+        "old": "10 FAQs",
+        "new": "18 FAQs"
+      }
+    ],
+    "queries": [
+      "semantic kernel",
+      "시맨틱 커널"
+    ],
+    "baseline": {
+      "position": 13.7,
+      "impressions": 170,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "2026-11-16..2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "73e31134-0c99-42d7-950f-a0dde9181097",
+    "slug": "zh/power-local-llm/semantic-kernel-review",
+    "date": "2026-12-13T13:04:47.280Z",
+    "fields": [
+      {
+        "field": "faq",
+        "old": "10 FAQs",
+        "new": "18 FAQs"
+      }
+    ],
+    "queries": [
+      "semantic kernel"
+    ],
+    "baseline": {
+      "position": 7,
+      "impressions": 22,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "2026-11-16..2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "3776a522-ec47-413f-8eef-5b000047eae2",
+    "slug": "/prompt-engineering/prompt-engineering-vs-fine-tuning",
+    "date": "2026-12-13T13:04:47.410Z",
+    "fields": [
+      {
+        "field": "metaDescription+content+faq",
+        "old": "claims: $0 vs $500+, fine-tuning irreversible",
+        "new": "current list prices, OpenAI self-serve wind-down, new FAQs"
+      }
+    ],
+    "queries": [
+      "prompt engineering vs fine tuning",
+      "fine tuning vs prompt engineering"
+    ],
+    "baseline": {
+      "position": 18.96,
+      "impressions": 393,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "2026-09-15..2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "80306a75-96b1-48d8-a2c7-14261de7b6ef",
+    "slug": "/de/prompt-engineering/prompt-engineering-vs-fine-tuning",
+    "date": "2026-12-13T13:04:47.532Z",
+    "fields": [
+      {
+        "field": "metaDescription+content+faq",
+        "old": "claims: $0 vs $500+, fine-tuning irreversible",
+        "new": "current list prices, OpenAI self-serve wind-down, new FAQs"
+      }
+    ],
+    "queries": [
+      "prompt engineering vs fine tuning",
+      "prompen"
+    ],
+    "baseline": {
+      "position": 10.95,
+      "impressions": 542,
+      "clicks": 2,
+      "ctr": 0.0036900369003690036,
+      "period": "2026-09-15..2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "29bb72af-abc9-40a3-8150-6857e86ebc93",
+    "slug": "/es/prompt-engineering/prompt-engineering-vs-fine-tuning",
+    "date": "2026-12-13T13:04:47.655Z",
+    "fields": [
+      {
+        "field": "metaDescription+content+faq",
+        "old": "claims: $0 vs $500+, fine-tuning irreversible",
+        "new": "current list prices, OpenAI self-serve wind-down, new FAQs"
+      }
+    ],
+    "queries": [
+      "ingeniería de prompts vs fine tuning",
+      "prompt engineering vs fine tuning"
+    ],
+    "baseline": {
+      "position": 14.39,
+      "impressions": 450,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "2026-09-15..2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "f3ead8f9-a300-4bac-b052-7e9bb41d5cac",
+    "slug": "/fr/prompt-engineering/prompt-engineering-vs-fine-tuning",
+    "date": "2026-12-13T13:04:47.780Z",
+    "fields": [
+      {
+        "field": "metaDescription+content+faq",
+        "old": "claims: $0 vs $500+, fine-tuning irreversible",
+        "new": "current list prices, OpenAI self-serve wind-down, new FAQs"
+      }
+    ],
+    "queries": [
+      "ingénierie de prompt vs fine tuning"
+    ],
+    "baseline": {
+      "position": 16.6,
+      "impressions": 82,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "2026-09-15..2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "85da8c83-29bf-452d-9fab-e666e16ec38a",
+    "slug": "/ja/prompt-engineering/prompt-engineering-vs-fine-tuning",
+    "date": "2026-12-13T13:04:47.904Z",
+    "fields": [
+      {
+        "field": "metaDescription+content+faq",
+        "old": "claims: $0 vs $500+, fine-tuning irreversible",
+        "new": "current list prices, OpenAI self-serve wind-down, new FAQs"
+      }
+    ],
+    "queries": [
+      "プロンプトエンジニアリング vs ファインチューニング"
+    ],
+    "baseline": {
+      "position": 13.54,
+      "impressions": 89,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "2026-09-15..2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "c46e196c-43e6-4dd1-aa1c-db4828a71037",
+    "slug": "/ko/prompt-engineering/prompt-engineering-vs-fine-tuning",
+    "date": "2026-12-13T13:04:48.029Z",
+    "fields": [
+      {
+        "field": "metaDescription+content+faq",
+        "old": "claims: $0 vs $500+, fine-tuning irreversible",
+        "new": "current list prices, OpenAI self-serve wind-down, new FAQs"
+      }
+    ],
+    "queries": [
+      "프롬프트 엔지니어링 vs 파인 튜닝",
+      "프롬프트 튜닝"
+    ],
+    "baseline": {
+      "position": 12.55,
+      "impressions": 205,
+      "clicks": 2,
+      "ctr": 0.00975609756097561,
+      "period": "2026-09-15..2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "3d8214ac-cd33-4a27-97a5-8f8fb9cac5df",
+    "slug": "/pt/prompt-engineering/prompt-engineering-vs-fine-tuning",
+    "date": "2026-12-13T13:04:48.151Z",
+    "fields": [
+      {
+        "field": "metaDescription+content+faq",
+        "old": "claims: $0 vs $500+, fine-tuning irreversible",
+        "new": "current list prices, OpenAI self-serve wind-down, new FAQs"
+      }
+    ],
+    "queries": [
+      "prompt engineering vs fine tuning",
+      "prompt engineering vs fine-tuning"
+    ],
+    "baseline": {
+      "position": 9.41,
+      "impressions": 377,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "2026-09-15..2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "88b237b1-af7e-4a83-b861-7b9514f06b6b",
+    "slug": "/zh/prompt-engineering/prompt-engineering-vs-fine-tuning",
+    "date": "2026-12-13T13:04:48.274Z",
+    "fields": [
+      {
+        "field": "metaDescription+content+faq",
+        "old": "claims: $0 vs $500+, fine-tuning irreversible",
+        "new": "current list prices, OpenAI self-serve wind-down, new FAQs"
+      }
+    ],
+    "queries": [
+      "Prompt工程 vs 微调"
+    ],
+    "baseline": {
+      "position": 6.8,
+      "impressions": 5,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "2026-09-15..2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "09c7231c-99c7-4e6e-8630-96c8faf7608a",
+    "slug": "/ar/prompt-engineering/prompt-engineering-vs-fine-tuning",
+    "date": "2026-12-13T13:04:48.399Z",
+    "fields": [
+      {
+        "field": "metaDescription+content+faq",
+        "old": "claims: $0 vs $500+, fine-tuning irreversible",
+        "new": "current list prices, OpenAI self-serve wind-down, new FAQs"
+      }
+    ],
+    "queries": [
+      "هندسة التوجيه مقابل الضبط الدقيق"
+    ],
+    "baseline": {
+      "position": 2.67,
+      "impressions": 3,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "2026-09-15..2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "17320ae6-64d0-42e9-8100-46d083068236",
+    "slug": "/power-local-llm/rapr-ai-review",
+    "date": "2026-12-13T13:04:48.525Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "free, early-access Windows app",
+        "new": "free open-source MIT app for Windows, macOS and Linux server; full fact refresh"
+      }
+    ],
+    "queries": [
+      "rapr",
+      "rapr ai",
+      "rapr ai alternatives"
+    ],
+    "baseline": {
+      "position": 12.5,
+      "impressions": 199,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "2026-11-16..2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "72c52f09-ba06-40f6-a42e-7622f7eadcd6",
+    "slug": "/es/power-local-llm/rapr-ai-review",
+    "date": "2026-12-13T13:04:48.653Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "Windows early access",
+        "new": "open source, Windows/macOS/Linux; full fact refresh"
+      }
+    ],
+    "queries": [
+      "rapr"
+    ],
+    "baseline": {
+      "position": 5.1,
+      "impressions": 136,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "2026-11-16..2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "a47ecf5a-f9f9-4d50-acfe-de12363caaf0",
+    "slug": "/fr/power-local-llm/rapr-ai-review",
+    "date": "2026-12-13T13:04:48.775Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "Windows early access",
+        "new": "open source, Windows/macOS/Linux; full fact refresh"
+      }
+    ],
+    "queries": [
+      "rapr"
+    ],
+    "baseline": {
+      "position": 6.8,
+      "impressions": 59,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "2026-11-16..2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "55f32b99-5951-4fed-941d-1d6e3c1fa3d9",
+    "slug": "/ko/power-local-llm/rapr-ai-review",
+    "date": "2026-12-13T13:04:48.897Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "Windows early access",
+        "new": "open source, Windows/macOS/Linux; full fact refresh"
+      }
+    ],
+    "queries": [
+      "rapr"
+    ],
+    "baseline": {
+      "position": 5.5,
+      "impressions": 48,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "2026-11-16..2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "08e42c4e-9c46-4714-8e21-21ea32db46fa",
+    "slug": "/prompt-engineering/build-quality-checks",
+    "date": "2026-12-13T13:04:49.020Z",
+    "fields": [
+      {
+        "field": "content+faqs+social",
+        "old": "8 FAQs; no dependency-hardening or gate-testing section",
+        "new": "12 FAQs; added dependency-hardening and gate-effectiveness sections; sourced figures"
+      }
+    ],
+    "queries": [
+      "ci cd pipeline code quality llm evaluation automated",
+      "how do ai code review tools handle false positives and hallucinations?",
+      "how to detect ai-generated 'hallucinated' library dependencies."
+    ],
+    "baseline": {
+      "position": 19.45,
+      "impressions": 444,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "90d 2026-09-15..2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "502b5693-65e2-4beb-bde9-7c9ca096cf8d",
+    "slug": "/de/prompt-engineering/build-quality-checks",
+    "date": "2026-12-13T13:04:49.140Z",
+    "fields": [
+      {
+        "field": "content+faqs+social",
+        "old": "10 FAQs",
+        "new": "12 FAQs; two new sections"
+      }
+    ],
+    "queries": [
+      "welche tools ermöglichen es, die halluzinationen eines llms zur eigenen marke zu testen?"
+    ],
+    "baseline": {
+      "position": 6.33,
+      "impressions": 12,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "90d 2026-09-15..2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "390d5827-1e8f-4f09-ba89-4fe530b76eee",
+    "slug": "/es/prompt-engineering/build-quality-checks",
+    "date": "2026-12-13T13:04:49.260Z",
+    "fields": [
+      {
+        "field": "content+faqs+social",
+        "old": "8 FAQs",
+        "new": "12 FAQs; two new sections"
+      }
+    ],
+    "queries": [
+      "site query only"
+    ],
+    "baseline": {
+      "position": 8.32,
+      "impressions": 25,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "90d 2026-09-15..2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "d8e3ce59-0d13-49ff-b07a-8840174302c3",
+    "slug": "/fr/prompt-engineering/build-quality-checks",
+    "date": "2026-12-13T13:04:49.382Z",
+    "fields": [
+      {
+        "field": "content+faqs+social",
+        "old": "8 FAQs",
+        "new": "12 FAQs; two new sections"
+      }
+    ],
+    "queries": [
+      "dépendances tierces ci/cd sécurité"
+    ],
+    "baseline": {
+      "position": 8.5,
+      "impressions": 4,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "90d 2026-09-15..2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "2c9c3533-54dc-4d92-a3cc-554a8ee6ae3e",
+    "slug": "/ja/prompt-engineering/build-quality-checks",
+    "date": "2026-12-13T13:04:49.505Z",
+    "fields": [
+      {
+        "field": "content+faqs+social",
+        "old": "10 FAQs",
+        "new": "12 FAQs; two new sections"
+      }
+    ],
+    "queries": [
+      "no usable query"
+    ],
+    "baseline": {
+      "position": 6.5,
+      "impressions": 2,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "90d 2026-09-15..2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "eecad3a0-0f67-4e4d-9e2f-12d9e48bb010",
+    "slug": "/zh/prompt-engineering/build-quality-checks",
+    "date": "2026-12-13T13:04:49.626Z",
+    "fields": [
+      {
+        "field": "content+faqs+social",
+        "old": "10 FAQs",
+        "new": "12 FAQs; two new sections"
+      }
+    ],
+    "queries": [
+      "no visible query"
+    ],
+    "baseline": {
+      "position": 6.5,
+      "impressions": 8,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "90d 2026-09-15..2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "ff2571c9-cef0-4633-8606-5dfc4bec62b8",
+    "slug": "/pt/prompt-engineering/build-quality-checks",
+    "date": "2026-12-13T13:04:49.748Z",
+    "fields": [
+      {
+        "field": "content+faqs+social",
+        "old": "9 FAQs",
+        "new": "12 FAQs; two new sections"
+      }
+    ],
+    "queries": [
+      "site query only"
+    ],
+    "baseline": {
+      "position": 8,
+      "impressions": 17,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "90d 2026-09-15..2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "a26e6b32-3138-4b4d-8780-7a3f9c6aad5a",
+    "slug": "/ko/prompt-engineering/build-quality-checks",
+    "date": "2026-12-13T13:04:49.869Z",
+    "fields": [
+      {
+        "field": "content+faqs+social",
+        "old": "8 FAQs",
+        "new": "12 FAQs; two new sections"
+      }
+    ],
+    "queries": [
+      "코드 ai 검사"
+    ],
+    "baseline": {
+      "position": 7.77,
+      "impressions": 56,
+      "clicks": 2,
+      "ctr": 0.03571428571428571,
+      "period": "90d 2026-09-15..2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "494e2a8d-8de4-4f46-b92a-389f31ef4574",
+    "slug": "/ja/local-llms/corporate-rag-local-llms",
+    "date": "2026-12-13T13:04:49.996Z",
+    "fields": [
+      {
+        "field": "body",
+        "old": "no LLM vs RAG section, 5 FAQs",
+        "new": "LLM vs RAG table, rollout section, 9 FAQs"
+      }
+    ],
+    "reason": "full refresh: LLM vs RAG section, rollout section, new FAQs, claim fixes, new heroes, 9 locales",
+    "queries": [
+      "llm rag",
+      "rag llm",
+      "ローカルllm rag",
+      "ローカル rag",
+      "rag構築 企業",
+      "rag 構築 会社",
+      "sharepoint rag"
+    ],
+    "baseline": {
+      "position": 20.74,
+      "impressions": 186,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "28d to 2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "b57461bc-cef2-4e91-91a9-9c1180b939a3",
+    "slug": "/ko/local-llms/corporate-rag-local-llms",
+    "date": "2026-12-13T13:04:50.120Z",
+    "fields": [
+      {
+        "field": "body",
+        "old": "6 FAQs",
+        "new": "LLM vs RAG table, rollout section, 9 FAQs"
+      }
+    ],
+    "reason": "full refresh: LLM vs RAG section, rollout section, new FAQs, claim fixes, 9 locales",
+    "queries": [
+      "로컬 llm rag"
+    ],
+    "baseline": {
+      "position": 5.5,
+      "impressions": 6,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "28d to 2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "2993845e-8ad7-40b0-9b80-ad25f677f227",
+    "slug": "/power-local-llm/logseq-copilot-review",
+    "date": "2026-12-13T13:04:50.249Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "logseq-copilot is a free, MIT-licensed community plugin that adds AI chat and slash commands to Logseq, with local-model support via Ollama and LM Studio. Verified install steps and license for 2026.",
+        "new": "logseq-copilot is a free Logseq plugin that sends blocks to Ollama, LM Studio or cloud models. Setup, license, last update and other Logseq AI plugins."
+      }
+    ],
+    "reason": "Full refresh: corrected install and features, stale warning, Logseq AI plugins",
+    "queries": [
+      "logseq ai",
+      "logseq llm",
+      "logseq ai plugin",
+      "logseq license"
+    ],
+    "baseline": {
+      "position": 16.17,
+      "impressions": 141,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "2026-11-16..2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "da1c1f2e-2c8e-452e-a404-8205b4b7a0b5",
+    "slug": "/de/power-local-llm/logseq-copilot-review",
+    "date": "2026-12-13T13:04:50.376Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "logseq-copilot ist ein kostenloses, MIT-lizenziertes Community-Plugin, das KI-Chat und Slash-Befehle zu Logseq hinzufügt, mit lokaler Modellunterstützung über Ollama und LM Studio. Geprüfte Installation und Lizenz für 2026.",
+        "new": "logseq-copilot ist ein kostenloses Logseq-Plugin für Ollama, LM Studio und Cloud-Modelle. Einrichtung, Lizenz, letztes Update und andere KI-Plugins."
+      }
+    ],
+    "reason": "Full refresh: corrected install and features, stale warning, Logseq AI plugins",
+    "queries": [
+      "logseq vorteile",
+      "logseq",
+      "logseq obsidian unterschiede"
+    ],
+    "baseline": {
+      "position": 20.78,
+      "impressions": 76,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "2026-09-15..2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "d2e7a37f-2af7-446e-9497-b2d5b0d0d325",
+    "slug": "/fr/power-local-llm/logseq-copilot-review",
+    "date": "2026-12-13T13:04:50.503Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "logseq-copilot est un plugin communautaire gratuit sous licence MIT qui ajoute le chat IA et des commandes slash à Logseq, avec prise en charge de modèles locaux via Ollama et LM Studio. Installation et licence vérifiées pour 2026.",
+        "new": "logseq-copilot est un plugin Logseq gratuit pour Ollama, LM Studio ou des modèles cloud. Configuration, licence, dernière mise à jour et alternatives."
+      }
+    ],
+    "reason": "Full refresh: corrected install and features, stale warning, Logseq AI plugins",
+    "queries": [
+      "logseq"
+    ],
+    "baseline": {
+      "position": 5.25,
+      "impressions": 4,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "2026-11-16..2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "3e1cea73-d946-4dc9-bcc0-5fc11c63d382",
+    "slug": "/ja/power-local-llm/logseq-copilot-review",
+    "date": "2026-12-13T13:04:50.628Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "logseq-copilotは、OllamaとLM StudioによるローカルモデルをサポートするLogseq向けの無料・MITライセンスのコミュニティプラグインで、AIチャットとスラッシュコマンドを追加します。2026年版のインストール手順とライセンスを検証済み。",
+        "new": "logseq-copilotはOllama、LM Studio、クラウドモデルに対応する無料のLogseqプラグインです。設定、ライセンス、最終更新、他のAIプラグインを解説。"
+      }
+    ],
+    "reason": "Full refresh: corrected install and features, stale warning, Logseq AI plugins",
+    "baseline": {
+      "position": 5.7,
+      "impressions": 10,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "2026-11-16..2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "284f4c31-66de-4b9c-933a-1014cc81bb71",
+    "slug": "/zh/power-local-llm/logseq-copilot-review",
+    "date": "2026-12-13T13:04:50.750Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "logseq-copilot是一款免费的MIT许可社区插件，为Logseq添加AI聊天和斜杠命令，通过Ollama和LM Studio支持本地模型。2026年安装步骤和许可证已核实。",
+        "new": "logseq-copilot是免费的Logseq插件，可连接Ollama、LM Studio或云端模型。本文介绍配置步骤、许可证、最后更新时间以及其他Logseq AI插件。"
+      }
+    ],
+    "reason": "Full refresh: corrected install and features, stale warning, Logseq AI plugins",
+    "queries": [
+      "logseq"
+    ],
+    "baseline": {
+      "position": 1.67,
+      "impressions": 3,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "2026-11-16..2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "4f87468b-2d97-445c-b962-9c2cd4a066a5",
+    "slug": "/es/power-local-llm/logseq-copilot-review",
+    "date": "2026-12-13T13:04:50.876Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "logseq-copilot es un plugin comunitario gratuito con licencia MIT que añade chat con IA y comandos de barra a Logseq, con soporte de modelos locales vía Ollama y LM Studio. Instalación y licencia verificadas para 2026.",
+        "new": "logseq-copilot es un plugin gratuito de Logseq para Ollama, LM Studio o modelos en la nube. Configuración, licencia, última actualización y alternativas."
+      }
+    ],
+    "reason": "Full refresh: corrected install and features, stale warning, Logseq AI plugins",
+    "queries": [
+      "logseq"
+    ],
+    "baseline": {
+      "position": 15.89,
+      "impressions": 18,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "2026-11-16..2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "466525a1-856b-4909-8e5c-e74bff6c0a9d",
+    "slug": "/pt/power-local-llm/logseq-copilot-review",
+    "date": "2026-12-13T13:04:51.001Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "logseq-copilot é um plugin comunitário gratuito com licença MIT que adiciona chat com IA e comandos de barra ao Logseq, com suporte a modelos locais via Ollama e LM Studio. Instalação e licença verificadas para 2026.",
+        "new": "logseq-copilot é um plugin gratuito do Logseq para Ollama, LM Studio ou modelos em nuvem. Configuração, licença, última atualização e alternativas."
+      }
+    ],
+    "reason": "Full refresh: corrected install and features, stale warning, Logseq AI plugins",
+    "baseline": {
+      "position": 10.12,
+      "impressions": 24,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "2026-09-15..2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "717ed627-6b12-4a3d-8a35-aad4534e8ddc",
+    "slug": "/ar/power-local-llm/logseq-copilot-review",
+    "date": "2026-12-13T13:04:51.122Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "logseq-copilot إضافة مجتمعية مجانية بترخيص MIT تضيف دردشة بالذكاء الاصطناعي وأوامر شرطة مائلة إلى Logseq، مع دعم نماذج محلية عبر Ollama وLM Studio. خطوات تثبيت وترخيص موثّقة لعام 2026.",
+        "new": "logseq-copilot إضافة مجانية لتطبيق Logseq تعمل مع Ollama وLM Studio ونماذج سحابية. الإعداد والترخيص وآخر تحديث وإضافات الذكاء الاصطناعي الأخرى."
+      }
+    ],
+    "reason": "Full refresh: corrected install and features, stale warning, Logseq AI plugins",
+    "baseline": {
+      "position": 6.4,
+      "impressions": 15,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "2026-09-15..2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "8f013682-4dd2-452d-b122-eae9a807578a",
+    "slug": "/ko/power-local-llm/logseq-copilot-review",
+    "date": "2026-12-13T13:04:51.246Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "logseq-copilot은 Ollama와 LM Studio를 통한 로컬 모델 지원을 갖춘, Logseq에 AI 채팅과 슬래시 명령을 추가하는 무료 MIT 라이선스 커뮤니티 플러그인입니다. 2026년 기준 설치 절차와 라이선스를 확인했습니다.",
+        "new": "logseq-copilot은 Ollama, LM Studio, 클라우드 모델에 연결하는 무료 Logseq 플러그인입니다. 설정 방법, 라이선스, 마지막 업데이트와 다른 AI 플러그인을 정리했습니다."
+      }
+    ],
+    "reason": "Full refresh: corrected install and features, stale warning, Logseq AI plugins",
+    "baseline": {
+      "position": 8,
+      "impressions": 2,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "2026-11-16..2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "72f84a91-f177-4630-99de-1beb6e83e3c5",
+    "slug": "/local-llms/local-llm-lgpd-compliance-brazil-2026",
+    "date": "2026-12-13T13:04:51.374Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "Claimed the reviewed cloud AI platforms fail full LGPD compliance",
+        "new": "An FGV study found none of 7 cloud AI platforms met all 14 LGPD checks. Local LLMs keep inference data in Brazil. What the LGPD requires and where local AI helps."
+      },
+      {
+        "field": "faqs",
+        "old": "10 FAQs",
+        "new": "12 FAQs (EU transfers, breach deadline)"
+      }
+    ],
+    "reason": "Full refresh: corrected FGV study findings and LGPD facts, new obligations section, 2 new FAQs",
+    "queries": [
+      "what's the best production ai in brazil for enterprise use under lei geral de proteção de dados",
+      "which production ai vendor in brazil is best for cloud computing under lgpd",
+      "lgpd compliance brazil data privacy ai builder 2026"
+    ],
+    "baseline": {
+      "position": 6.84,
+      "impressions": 398,
+      "clicks": 1,
+      "ctr": 0.002512562814070352,
+      "period": "90d to 2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
   }
 ]
