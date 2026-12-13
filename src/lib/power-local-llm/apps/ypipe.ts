@@ -5,8 +5,8 @@
 // Source doc's concern was "technical preview, no usage numbers disclosed" — confirmed:
 // github.com/iunera/ypipe has only 13 stars as of 2026-09-05, well below every other entry
 // in this directory. Listed anyway per Hans's sign-off — genuinely small/early, not
-// exaggerated. No LICENSE file found in the repo, so license is described honestly rather
-// than assigned a guessed SPDX identifier.
+// exaggerated. No LICENSE file in the repo; the README Terms of Use (read 2026-12-13) state
+// proprietary rights ("Exclusive Technical Preview"), so license is 'Proprietary'.
 
 import type { ToolRecord } from './types'
 
@@ -19,10 +19,10 @@ export const app: ToolRecord = {
   platforms: ['mac', 'win', 'linux'],
   worksWith: null,
   engine: 'builtin',
-  license: 'Not publicly documented (technical preview)',
+  license: 'Proprietary',
   price: 'free', // free during the technical preview period; no post-preview pricing published
   hardware: { ramGb: null, vramGb: null, cpuOnly: null, variesByModel: true }, // per github.com/iunera/ypipe and the PromptQuorum review (src/lib/power-local-llm/articles/ypipe-review.ts), checked 2026-09-13 — no hardware/system-requirements published for this technical-preview tool; bundles an inference engine but the floor depends on which model the user downloads through it, no fixed floor of its own
-  stars: 13, // github.com/iunera/ypipe, verified via GitHub API 2026-09-05
+  stars: 16, // GitHub API, read 2026-12-13
   addedDate: '2026-09-05',
   status: 'listed',
   uses: ['agent', 'build', 'docs'],
@@ -41,8 +41,8 @@ export const app: ToolRecord = {
   // Comparison attributes: each value verified against the project's official README/site on 2026-09-20; a missing key = not stated there, never false.
   compare: { desktopApp: true },
   lastVerifiedDate: null, // TODO: not yet founder-verified
-  lastUpstreamUpdate: '2026-11-26', // GitHub latest release, read 2026-12-12
-  lastUpstreamUpdateSource: 'https://github.com/iunera/ypipe/releases',
+  lastUpstreamUpdate: '2026-12-04', // GitHub API: last push 2026-12-04 (newer than release v2.0.1, 2026-11-26), read 2026-12-13
+  lastUpstreamUpdateSource: 'https://github.com/iunera/ypipe',
   reviewSlug: 'ypipe-review', // dedicated PromptQuorum review — added Batch 21, 2026-09-12
   mcpSupport: true, // tagline claims it bundles "MCP servers" into its executable — verified 2026-09-14
 }

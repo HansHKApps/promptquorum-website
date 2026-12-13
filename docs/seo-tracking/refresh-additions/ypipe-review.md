@@ -1,0 +1,753 @@
+
+## 2026-12-13 (vs origin/main)
+- @/lib/power-local-llm/app-facts
+- Ypipe ([ypipe.com](https://ypipe.com), releases at [github.com/iunera/ypipe](https://github.com/iunera/ypipe)) is a local AI platform from iunera that bundles an inference engine, models and MCP (Model Context Protocol) servers for work on your own hardware. This review covers Ypipe 2.0.1 (released 
+- **Ypipe is a local AI platform from iunera ([ypipe.com](https://ypipe.com)) that bundles an inference engine, built-in models and MCP server integrations so prompts can run on your own machine without a cloud API.** The current version is 2.0.1, released November 26, 2026. It is an "Exclusive Techni
+- Ypipe is a local AI platform from iunera that bundles an inference engine, models and MCP server integrations for use on your own hardware. Its repository terms call it a proprietary "Exclusive Technical Preview", free to use during the preview, with all rights held by iunera. The repository has no 
+- Proprietary "Exclusive Technical Preview" under the repository terms; the Community Edition is free
+- Version 2.0.1, released November 26, 2026; repository last updated December 4, 2026
+- Bundles an inference engine, models and MCP runtimes (Node.js, Python with uv, JBang)
+- Installs via JBang, Windows, macOS Apple Silicon or Linux downloads, or a cross-platform JAR
+- Visual SmartPipes workflows, KnowledgePipes document search (RAG) and a web or headless mode
+- What Hardware Does Ypipe Need?
+- Ypipe is a proprietary local AI platform from iunera, offered as a free "Exclusive Technical Preview", that bundles an inference engine, models and MCP server integrations for use on your own hardware. The current version is 2.0.1 and the repository has ${starsFor('en')('ypipe')} GitHub stars.
+- Ypipe puts the engine that runs models, the models themselves and connectors for AI tools (MCP servers) into one download, for people who want AI to run on their own computer. It is a young preview product, so try it before you rely on it.
+- Ypipe ([ypipe.com](https://ypipe.com), releases at [github.com/iunera/ypipe](https://github.com/iunera/ypipe)) is made by the company iunera
+- "Exclusive Technical Preview": free to use during the preview, not open source under the repository terms
+- Version 2.0.1 (November 26, 2026); ${starsFor('en')('ypipe')} GitHub stars
+- Bundles an inference engine and local models; iunera lists 21+ curated models from 800M to 32B parameters
+- SmartPipes chains local models, speech, image and document steps and MCP tools into visual workflows
+- Installs via JBang (`jbang --fresh ypipe@iunera/ypipe`), native downloads or a JAR; files are about 2 GB
+- **Ypipe is a local AI platform made by iunera** that packages an inference engine, model management and MCP (Model Context Protocol) server integrations. The project describes itself as "the all-in-one, airgapped Local AI" and as the successor to iunera\'s earlier tool Data-Philter.
+- Developer: iunera GmbH & Co. KG, a company based in Walldorf, Germany
+- Distribution: native downloads, a cross-platform JAR and a JBang quick-start command
+- Positioning: "airgapped" use; connectors such as Gmail, GitHub or Brave contact online services by design
+- Maturity: an "Exclusive Technical Preview", not a general-availability release
+- The repository was last updated on December 4, 2026 and version 2.0.1 was released on November 26, 2026, so the project is actively developed. With ${starsFor('en')('ypipe')} GitHub stars it has little public usage, so treat it as a young preview product.
+- According to iunera\'s README, version 2 groups the functionality into these areas.
+- **Chat with tools** — chat with local models; iunera\'s Manifold Engine layer is meant to make tool calls more reliable
+- **SmartPipes** — visual workflows with speech-to-text, text-to-speech, image recognition and image generation, published as a web form, REST webhook or MCP tool
+- **Model management** — the Engine Foundry lists 21+ curated local models and 8 native runtimes, including llama.cpp and whisper.cpp
+- **MCP blueprints** — 17+ templates, among them SQLite, PostgreSQL, MariaDB, ClickHouse, Apache Druid, Gmail, GitHub, Filesystem and Brave
+- **Bundled runtimes** — Node.js, Python (uv) and JBang ship with the app, so MCP servers need no separate setup
+- **KnowledgePipes** — document search (RAG) over private files and live SQL, with embedded H2, PostgreSQL pgvector or MariaDB vector storage
+- **Web and headless modes** — use the interface in a browser on `localhost:3000`, or run it as a server service or Docker container
+- **Audit log** — iunera describes a cryptographically chained history of workflow runs
+- iunera reports that its Manifold Engine raises tool-calling accuracy of Qwen 3.5 0.8B from 19.62% to 79.17% on the BFCL V4 benchmark ([iunera benchmarks](https://ypipe.com/benchmarks/)). This is a vendor result; PromptQuorum has not reproduced it.
+- `jbang --fresh ypipe@iunera/ypipe` — downloads and runs Ypipe without a separate installer
+- Native downloads (v2.0.1)
+- Windows x64 (.exe or .zip), macOS Apple Silicon (.dmg), Linux x64 or arm64 (.deb or .tar.gz), from [GitHub Releases](https://github.com/iunera/ypipe/releases)
+- A cross-platform .jar for Java environments, including Windows on ARM according to ypipe.com
+- The release files are about 2 GB each. Check the current version on the [GitHub Releases page](https://github.com/iunera/ypipe/releases) before installing, because file names and formats have changed between versions.
+- What Hardware Does Ypipe Need?
+- **iunera publishes no minimum RAM or disk figure.** Its blog gives these guide values by model size; the download itself is about 2 GB.
+- Standard laptop or older CPU; no GPU needed
+- 8–16 GB RAM or Apple Silicon
+- 16–32 GB RAM or a dedicated GPU
+- Workstation with 64 GB+ RAM or a high-end GPU
+- Acceleration listed by iunera: CPU (AVX2), Vulkan, ROCm, CUDA, Apple Metal, OpenVINO and SYCL. These are vendor statements; PromptQuorum has not tested them.
+- "Exclusive Technical Preview": free to download, run and use during the preview. All rights, title and interest stay with iunera and the developers. Redistribution, modification or decompilation needs written consent.
+- iunera says it may later add commercial license tiers or change the terms. An Enterprise Edition is offered through consulting; no price is published.
+- Version 2.0.1 released November 26, 2026; repository last updated December 4, 2026; ${starsFor('en')('ypipe')} stars ([GitHub](https://github.com/iunera/ypipe)).
+- iunera GmbH & Co. KG, Walldorf, Germany ([privacy policy](https://www.iunera.com/privacy-policy/)). The README points to iunera for enterprise rollouts.
+- Read the [Terms of Use in the README](https://github.com/iunera/ypipe#terms-of-use--proprietary-status) before relying on Ypipe. An [iunera blog post](https://www.iunera.com/kraken/sovereign-ai/orchestrating-offline-ai-and-mcp-servers-with-ypipe-ai/) calls Ypipe open source under Apache 2.0, which d
+- Ypipe sits in the same broad category as several more widely used local-inference tools. It differs mainly in bundling workflows, document search and MCP connectors with the engine.
+- **[Ollama](https://ollama.com)** — a free, open-source (MIT) command-line tool and local API with ${starsFor('en')('ollama')} GitHub stars; Ypipe runs without it. See the [Ollama review](/power-local-llm/ollama-review).
+- **[GPT4All](https://www.nomic.ai/gpt4all)** — a free, open-source local chat app; its GitHub repository has had no update since May 27, 2025. See the [GPT4All review](/power-local-llm/gpt4all-review).
+- **[Docker Model Runner](https://www.docker.com/products/model-runner/)** — a model-serving tool from Docker Inc. See the [Docker Model Runner review](/power-local-llm/docker-model-runner-review).
+- If you need an open-source license or a large user community, Ollama or Jan are closer to that than Ypipe. See the [Local LLM Software Directory](/directory) for the full catalog.
+- You want to try a local AI platform with workflows and MCP connectors and accept preview-stage software
+- You need an open-source license — the repository terms make Ypipe proprietary
+- You need a tool with a large, established user base — Ypipe has ${starsFor('en')('ypipe')} GitHub stars
+- You need guaranteed long-term free access — iunera reserves the right to add commercial licensing
+- You need proven production stability — this is still a technical preview with little public usage
+- A preview product\'s website describes what the vendor intends; check license, offline behavior and features yourself before you rely on them.
+- Ypipe is free to use during its "Exclusive Technical Preview". Under the repository terms it is not open source: iunera keeps all rights and reserves the right to introduce commercial licensing. Do not assume the current free access will continue indefinitely.
+- Mistake 2: Reading vendor benchmarks as independent results
+- The tool-calling figures on ypipe.com come from iunera. Test your own prompts, tools and model size on your hardware before you plan around them.
+- Mistake 3: Assuming every connector works offline
+- Local database and file connectors stay on your machine or network, but Gmail, GitHub and Brave connectors call online services. Check each connector before using Ypipe in an airgapped setup.
+- iunera describes Ypipe as designed for local, airgapped use. PromptQuorum has not audited or penetration-tested that claim, and found no app telemetry statement in the README, on ypipe.com or in the privacy policy. Verify it yourself for sensitive deployments.
+- Ypipe ([ypipe.com](https://ypipe.com), releases at [github.com/iunera/ypipe](https://github.com/iunera/ypipe)) is a local AI platform from iunera that bundles an inference engine, models and MCP server integrations so AI tasks can run on your own machine.
+- The Community Edition is free to use during the "Exclusive Technical Preview". iunera says it may introduce commercial licenses later, and offers an Enterprise Edition through consulting without a published price.
+- The quickest method is `jbang --fresh ypipe@iunera/ypipe`. You can also download Windows, macOS Apple Silicon or Linux files, or a JAR, from [GitHub Releases](https://github.com/iunera/ypipe/releases).
+- The [GitHub repository](https://github.com/iunera/ypipe) has ${starsFor('en')('ypipe')} stars, a small following compared with runtimes such as Ollama.
+- SmartPipes is Ypipe\'s visual workflow builder. It chains local models, speech, image and document steps and MCP tools, and publishes a flow as a web form, REST webhook or MCP tool.
+- iunera describes local, airgapped operation with built-in models. Connectors that use online services still need a connection, and iunera\'s blog says external cloud models can be configured. PromptQuorum has not verified offline operation by testing.
+- PromptQuorum has not tested Ypipe\'s performance or security. This review is based on Ypipe\'s README, changelog, releases and website, iunera\'s blog and privacy policy, and GitHub data.
+- What hardware do I need to run Ypipe?
+- iunera publishes no minimum figure. Its blog suggests a standard laptop for 800M–3B models, 8–16 GB RAM for about 7B–9B and 16–32 GB RAM or a dedicated GPU for 14B–20B.
+- What is new in Ypipe 2.0?
+- Version 2.0 added the Manifold Engine for tool calling, KnowledgePipes document search, image generation, speech functions, Linux ARM64 packages and an audit log. Version 2.0.1 made startup faster and downloads smaller.
+- The public repository with the README, changelog, releases and license terms.
+- Repository data for stars and the last-update date.
+- https://github.com/iunera/ypipe/releases
+- Ypipe releases and changelog
+- Version numbers, release dates and download files.
+- https://www.iunera.com/kraken/sovereign-ai/orchestrating-offline-ai-and-mcp-servers-with-ypipe-ai/
+- Hardware guide values and the Apache 2.0 statement.
+- https://www.iunera.com/privacy-policy/
+- Company address and website data processing.
+- Ypipe ([ypipe.com](https://ypipe.com), Releases unter [github.com/iunera/ypipe](https://github.com/iunera/ypipe)) ist eine lokale KI-Plattform von iunera, die eine Inferenz-Engine, Modelle und MCP-Server (Model Context Protocol) für die Arbeit auf eigener Hardware bündelt. Diese Review behandelt Ypi
+- **Ypipe ist eine lokale KI-Plattform von iunera ([ypipe.com](https://ypipe.com)), die eine Inferenz-Engine, mitgelieferte Modelle und MCP-Server-Integrationen bündelt, damit Prompts ohne Cloud-API auf dem eigenen Rechner laufen.** Die aktuelle Version ist 2.0.1 vom 26. November 2026. Sie ist eine „E
+- Ypipe ist eine lokale KI-Plattform von iunera, die eine Inferenz-Engine, Modelle und MCP-Server-Integrationen für eigene Hardware bündelt. Die Bedingungen im Repository bezeichnen es als proprietäre „Exclusive Technical Preview", während der Vorschau kostenlos nutzbar, mit allen Rechten bei iunera. 
+- Laut Repository-Bedingungen proprietäre „Exclusive Technical Preview"; die Community Edition ist kostenlos
+- Version 2.0.1 vom 26. November 2026; Repository zuletzt am 4. Dezember 2026 aktualisiert
+- Bündelt Inferenz-Engine, Modelle und MCP-Laufzeiten (Node.js, Python mit uv, JBang)
+- Installation per JBang, als Download für Windows, macOS Apple Silicon oder Linux oder als plattformübergreifende JAR
+- Visuelle SmartPipes-Workflows, KnowledgePipes-Dokumentensuche (RAG) sowie Web- oder Headless-Modus
+- Welche Hardware braucht Ypipe?
+- Ypipe ist eine proprietäre lokale KI-Plattform von iunera, angeboten als kostenlose „Exclusive Technical Preview", die Inferenz-Engine, Modelle und MCP-Server-Integrationen für eigene Hardware bündelt. Die aktuelle Version ist 2.0.1, das Repository hat ${starsFor('de')('ypipe')} GitHub-Sterne.
+- Ypipe packt die Engine zum Ausführen von Modellen, die Modelle selbst und Konnektoren für KI-Werkzeuge (MCP-Server) in einen Download, für alle, die KI auf dem eigenen Computer laufen lassen wollen. Es ist ein junges Vorschauprodukt, also testen Sie es, bevor Sie sich darauf verlassen.
+- Ypipe ([ypipe.com](https://ypipe.com), Releases unter [github.com/iunera/ypipe](https://github.com/iunera/ypipe)) stammt vom Unternehmen iunera
+- „Exclusive Technical Preview": während der Vorschau kostenlos, laut Repository-Bedingungen nicht quelloffen
+- Version 2.0.1 (26. November 2026); ${starsFor('de')('ypipe')} GitHub-Sterne
+- Bündelt Inferenz-Engine und lokale Modelle; iunera nennt über 21 ausgewählte Modelle von 800M bis 32B Parametern
+- SmartPipes verkettet lokale Modelle, Sprach-, Bild- und Dokumentschritte sowie MCP-Werkzeuge zu visuellen Workflows
+- Installation per JBang (`jbang --fresh ypipe@iunera/ypipe`), nativen Downloads oder JAR; die Dateien sind rund 2 GB groß
+- **Ypipe ist eine lokale KI-Plattform von iunera**, die eine Inferenz-Engine, Modellverwaltung und MCP-Server-Integrationen (Model Context Protocol) zusammenfasst. Das Projekt beschreibt sich als „the all-in-one, airgapped Local AI" und als Nachfolger von iuneras früherem Tool Data-Philter.
+- Entwickler: iunera GmbH & Co. KG, ein Unternehmen aus Walldorf
+- Verteilung: native Downloads, eine plattformübergreifende JAR und ein JBang-Schnellstartbefehl
+- Positionierung: „airgapped"; Konnektoren wie Gmail, GitHub oder Brave nutzen naturgemäß Online-Dienste
+- Reifegrad: eine „Exclusive Technical Preview", kein allgemein verfügbares Release
+- Das Repository wurde zuletzt am 4. Dezember 2026 aktualisiert und Version 2.0.1 am 26. November 2026 veröffentlicht, das Projekt wird also aktiv entwickelt. Mit ${starsFor('de')('ypipe')} GitHub-Sternen wird es öffentlich wenig genutzt; betrachten Sie es als junges Vorschauprodukt.
+- Laut iuneras README bündelt Version 2 die Funktionen in diesen Bereichen.
+- **Chat mit Werkzeugen** — Chat mit lokalen Modellen; iuneras Manifold-Engine-Schicht soll Werkzeugaufrufe zuverlässiger machen
+- **SmartPipes** — visuelle Workflows mit Spracherkennung, Sprachausgabe, Bilderkennung und Bildgenerierung, veröffentlichbar als Webformular, REST-Webhook oder MCP-Werkzeug
+- **Modellverwaltung** — die Engine Foundry listet über 21 ausgewählte lokale Modelle und 8 native Laufzeiten, darunter llama.cpp und whisper.cpp
+- **MCP-Blueprints** — über 17 Vorlagen, darunter SQLite, PostgreSQL, MariaDB, ClickHouse, Apache Druid, Gmail, GitHub, Filesystem und Brave
+- **Mitgelieferte Laufzeiten** — Node.js, Python (uv) und JBang sind enthalten, MCP-Server brauchen keine eigene Einrichtung
+- **KnowledgePipes** — Dokumentensuche (RAG) über private Dateien und Live-SQL, mit eingebettetem H2, PostgreSQL pgvector oder MariaDB-Vektorspeicher
+- **Web- und Headless-Modus** — Oberfläche im Browser unter `localhost:3000` nutzen oder als Serverdienst bzw. Docker-Container betreiben
+- **Audit-Protokoll** — iunera beschreibt eine kryptografisch verkettete Historie der Workflow-Läufe
+- Laut iunera hebt die Manifold Engine die Trefferquote bei Werkzeugaufrufen von Qwen 3.5 0.8B im Benchmark BFCL V4 von 19,62 % auf 79,17 % ([iunera-Benchmarks](https://ypipe.com/benchmarks/)). Das ist ein Herstellerergebnis; PromptQuorum hat es nicht nachvollzogen.
+- `jbang --fresh ypipe@iunera/ypipe` — lädt und startet Ypipe ohne separaten Installer
+- Native Downloads (v2.0.1)
+- Windows x64 (.exe oder .zip), macOS Apple Silicon (.dmg), Linux x64 oder arm64 (.deb oder .tar.gz), über [GitHub Releases](https://github.com/iunera/ypipe/releases)
+- Eine plattformübergreifende .jar für Java-Umgebungen, laut ypipe.com auch für Windows auf ARM
+- Die Release-Dateien sind jeweils rund 2 GB groß. Prüfen Sie vor der Installation die aktuelle Version auf der [GitHub-Releases-Seite](https://github.com/iunera/ypipe/releases), denn Dateinamen und Formate haben sich zwischen Versionen geändert.
+- Welche Hardware braucht Ypipe?
+- **iunera veröffentlicht keine Mindestwerte für RAM oder Speicherplatz.** Der Blog nennt folgende Richtwerte nach Modellgröße; der Download selbst ist rund 2 GB groß.
+- Normaler Laptop oder ältere CPU; keine GPU nötig
+- 8–16 GB RAM oder Apple Silicon
+- 16–32 GB RAM oder dedizierte GPU
+- Workstation mit 64 GB+ RAM oder High-End-GPU
+- Von iunera genannte Beschleunigung: CPU (AVX2), Vulkan, ROCm, CUDA, Apple Metal, OpenVINO und SYCL. Das sind Herstellerangaben; PromptQuorum hat sie nicht getestet.
+- „Exclusive Technical Preview": während der Vorschau kostenlos herunterladbar und nutzbar. Alle Rechte bleiben bei iunera und den Entwicklern. Weitergabe, Änderung oder Dekompilierung erfordern eine schriftliche Zustimmung.
+- iunera behält sich vor, kommerzielle Lizenzstufen oder geänderte Bedingungen einzuführen. Eine Enterprise Edition gibt es über Beratung; ein Preis ist nicht veröffentlicht.
+- Version 2.0.1 vom 26. November 2026; Repository zuletzt am 4. Dezember 2026 aktualisiert; ${starsFor('de')('ypipe')} Sterne ([GitHub](https://github.com/iunera/ypipe)).
+- iunera GmbH & Co. KG, Walldorf ([Datenschutzerklärung](https://www.iunera.com/privacy-policy/)). Für Einführungen in Unternehmen verweist die README an iunera.
+- Lesen Sie die [Nutzungsbedingungen in der README](https://github.com/iunera/ypipe#terms-of-use--proprietary-status), bevor Sie sich auf Ypipe verlassen. Ein [Blogbeitrag von iunera](https://www.iunera.com/kraken/sovereign-ai/orchestrating-offline-ai-and-mcp-servers-with-ypipe-ai/) nennt Ypipe quello
+- Ypipe gehört zur selben Kategorie wie mehrere weiter verbreitete Werkzeuge für lokale Inferenz. Der Hauptunterschied: Workflows, Dokumentensuche und MCP-Konnektoren sind zusammen mit der Engine enthalten.
+- **[Ollama](https://ollama.com)** — ein kostenloses, quelloffenes (MIT) Kommandozeilentool mit lokaler API und ${starsFor('de')('ollama')} GitHub-Sternen; Ypipe läuft ohne Ollama. Siehe die [Ollama-Review](/de/power-local-llm/ollama-review).
+- **[GPT4All](https://www.nomic.ai/gpt4all)** — eine kostenlose, quelloffene lokale Chat-App; ihr GitHub-Repository wurde seit dem 27. Mai 2025 nicht aktualisiert. Siehe die [GPT4All-Review](/de/power-local-llm/gpt4all-review).
+- **[Docker Model Runner](https://www.docker.com/products/model-runner/)** — ein Werkzeug zum Bereitstellen von Modellen von Docker Inc. Siehe die [Docker-Model-Runner-Review](/de/power-local-llm/docker-model-runner-review).
+- Wer eine Open-Source-Lizenz oder eine große Nutzergemeinde braucht, ist mit Ollama oder Jan näher daran als mit Ypipe. Den vollständigen Katalog bietet das [Verzeichnis lokaler KI-Software](/de/directory).
+- eine lokale KI-Plattform mit Workflows und MCP-Konnektoren ausprobieren möchten und Vorschausoftware akzeptieren
+- speziell eine einzige, in sich geschlossene Java-ausführbare Datei möchten, die Inferenz-Engine, Modell-Downloads und MCP-Server bündelt, und bereit sind, iuneras aktuelle proprietäre Lizenzbedingungen zu akzeptieren
+- eine Open-Source-Lizenz brauchen — laut Repository-Bedingungen ist Ypipe proprietär
+- ein Tool mit großer, etablierter Nutzerbasis brauchen — Ypipe hat ${starsFor('de')('ypipe')} GitHub-Sterne
+- dauerhaft garantierten kostenlosen Zugang brauchen — iunera behält sich kommerzielle Lizenzen vor
+- erprobte Produktionsstabilität brauchen — es ist noch eine technische Vorschau mit wenig öffentlicher Nutzung
+- Die Website eines Vorschauprodukts beschreibt, was der Hersteller beabsichtigt; prüfen Sie Lizenz, Offline-Verhalten und Funktionen selbst, bevor Sie sich darauf verlassen.
+- Ypipe ist während der „Exclusive Technical Preview" kostenlos. Laut den Repository-Bedingungen ist es nicht quelloffen: iunera behält alle Rechte und behält sich kommerzielle Lizenzen vor. Gehen Sie nicht davon aus, dass der kostenlose Zugang unbegrenzt bestehen bleibt.
+- Fehler 2: Herstellerbenchmarks für unabhängige Ergebnisse halten
+- Die Werte zu Werkzeugaufrufen auf ypipe.com stammen von iunera. Testen Sie eigene Prompts, Werkzeuge und Modellgrößen auf Ihrer Hardware, bevor Sie damit planen.
+- Fehler 3: Annehmen, dass jeder Konnektor offline funktioniert
+- Lokale Datenbank- und Dateikonnektoren bleiben auf Ihrem Rechner oder in Ihrem Netz, Gmail-, GitHub- und Brave-Konnektoren rufen jedoch Online-Dienste auf. Prüfen Sie jeden Konnektor vor einem Air-Gap-Einsatz.
+- iunera beschreibt Ypipe als für den lokalen, air-gapped Betrieb ausgelegt. PromptQuorum hat das weder auditiert noch mit Penetrationstests geprüft und in README, auf ypipe.com und in der Datenschutzerklärung keine Aussage zur Telemetrie der App gefunden. Prüfen Sie das bei sensiblen Einsätzen selbst
+- Ypipe ([ypipe.com](https://ypipe.com), Releases unter [github.com/iunera/ypipe](https://github.com/iunera/ypipe)) ist eine lokale KI-Plattform von iunera, die Inferenz-Engine, Modelle und MCP-Server-Integrationen bündelt, damit KI-Aufgaben auf dem eigenen Rechner laufen.
+- Die Community Edition ist während der „Exclusive Technical Preview" kostenlos. iunera behält sich spätere kommerzielle Lizenzen vor und bietet eine Enterprise Edition über Beratung ohne veröffentlichten Preis an.
+- Am schnellsten geht es mit `jbang --fresh ypipe@iunera/ypipe`. Alternativ laden Sie Dateien für Windows, macOS Apple Silicon oder Linux oder eine JAR von [GitHub Releases](https://github.com/iunera/ypipe/releases).
+- Das [GitHub-Repository](https://github.com/iunera/ypipe) hat ${starsFor('de')('ypipe')} Sterne, eine kleine Gemeinde im Vergleich zu Laufzeiten wie Ollama.
+- SmartPipes ist Ypipes visueller Workflow-Builder. Er verkettet lokale Modelle, Sprach-, Bild- und Dokumentschritte sowie MCP-Werkzeuge und veröffentlicht einen Ablauf als Webformular, REST-Webhook oder MCP-Werkzeug.
+- iunera beschreibt einen lokalen, air-gapped Betrieb mit mitgelieferten Modellen. Konnektoren zu Online-Diensten brauchen weiterhin eine Verbindung, und laut iuneras Blog lassen sich externe Cloud-Modelle einrichten. PromptQuorum hat den Offline-Betrieb nicht getestet.
+- PromptQuorum hat Leistung und Sicherheit von Ypipe nicht getestet. Diese Review stützt sich auf README, Changelog, Releases und Website von Ypipe, iuneras Blog und Datenschutzerklärung sowie GitHub-Daten.
+- Welche Hardware brauche ich für Ypipe?
+- iunera veröffentlicht keine Mindestwerte. Der Blog empfiehlt für 800M–3B-Modelle einen normalen Laptop, für etwa 7B–9B 8–16 GB RAM und für 14B–20B 16–32 GB RAM oder eine dedizierte GPU.
+- Was ist neu in Ypipe 2.0?
+- Version 2.0 brachte die Manifold Engine für Werkzeugaufrufe, die KnowledgePipes-Dokumentensuche, Bildgenerierung, Sprachfunktionen, Linux-ARM64-Pakete und ein Audit-Protokoll. Version 2.0.1 beschleunigte den Start und verkleinerte die Downloads.
+- Das öffentliche Repository mit README, Changelog, Releases und Lizenzbedingungen.
+- Repository-Daten zu Sternen und letztem Aktualisierungsdatum.
+- https://github.com/iunera/ypipe/releases
+- Ypipe-Releases und Changelog
+- Versionsnummern, Veröffentlichungsdaten und Downloaddateien.
+- https://www.iunera.com/kraken/sovereign-ai/orchestrating-offline-ai-and-mcp-servers-with-ypipe-ai/
+- Hardware-Richtwerte und die Apache-2.0-Aussage.
+- https://www.iunera.com/privacy-policy/
+- Datenschutzerklärung von iunera
+- Firmenanschrift und Datenverarbeitung auf den Websites.
+- Ypipe ([ypipe.com](https://ypipe.com), versions sur [github.com/iunera/ypipe](https://github.com/iunera/ypipe)) est une plateforme d\'IA locale d\'iunera qui regroupe un moteur d\'inférence, des modèles et des serveurs MCP (Model Context Protocol) pour travailler sur votre propre matériel. Cette rev
+- **Ypipe est une plateforme d'IA locale d'iunera ([ypipe.com](https://ypipe.com)) qui regroupe un moteur d'inférence, des modèles intégrés et des intégrations de serveurs MCP, pour exécuter des prompts sur votre machine sans API cloud.** La version actuelle est la 2.0.1, du 26 novembre 2026. Il s'agi
+- Ypipe est une plateforme d'IA locale d'iunera qui regroupe un moteur d'inférence, des modèles et des intégrations de serveurs MCP pour votre propre matériel. Les conditions du dépôt le décrivent comme un « Exclusive Technical Preview » propriétaire, gratuit pendant l'aperçu, avec tous les droits dét
+- « Exclusive Technical Preview » propriétaire selon le dépôt ; la Community Edition est gratuite
+- Version 2.0.1 du 26 novembre 2026 ; dépôt mis à jour le 4 décembre 2026
+- Regroupe un moteur d\'inférence, des modèles et des environnements MCP (Node.js, Python avec uv, JBang)
+- Installation via JBang, téléchargements Windows, macOS Apple Silicon ou Linux, ou un JAR multiplateforme
+- Workflows visuels SmartPipes, recherche documentaire KnowledgePipes (RAG) et mode web ou headless
+- Quel matériel faut-il pour Ypipe ?
+- Ypipe est une plateforme d'IA locale propriétaire d'iunera, proposée comme « Exclusive Technical Preview » gratuit, qui regroupe un moteur d'inférence, des modèles et des intégrations de serveurs MCP pour votre matériel. La version actuelle est la 2.0.1 et le dépôt compte ${starsFor('fr')('ypipe')} 
+- Ypipe réunit dans un seul téléchargement le moteur qui exécute les modèles, les modèles eux-mêmes et les connecteurs pour les outils d\'IA (serveurs MCP), pour qui veut faire tourner l\'IA sur son ordinateur. C\'est un jeune produit en aperçu : essayez-le avant d\'en dépendre.
+- Ypipe ([ypipe.com](https://ypipe.com), versions sur [github.com/iunera/ypipe](https://github.com/iunera/ypipe)) est développé par l\'entreprise iunera
+- « Exclusive Technical Preview » : gratuit pendant l\'aperçu, pas open source selon les conditions du dépôt
+- Version 2.0.1 (26 novembre 2026) ; ${starsFor('fr')('ypipe')} étoiles GitHub
+- Moteur d\'inférence et modèles locaux ; iunera annonce plus de 21 modèles choisis, de 800M à 32B paramètres
+- SmartPipes enchaîne modèles locaux, étapes voix, image et document et outils MCP en workflows visuels
+- Installation via JBang (`jbang --fresh ypipe@iunera/ypipe`), fichiers natifs ou JAR ; environ 2 GB
+- **Ypipe est une plateforme d\'IA locale d\'iunera** qui réunit un moteur d\'inférence, la gestion des modèles et des intégrations de serveurs MCP (Model Context Protocol). Le projet se décrit comme « the all-in-one, airgapped Local AI » et comme le successeur de Data-Philter, un outil antérieur d\'i
+- Développeur : iunera GmbH & Co. KG, une entreprise établie à Walldorf, en Allemagne
+- Distribution : fichiers natifs, un JAR multiplateforme et une commande de démarrage JBang
+- Positionnement : « airgapped » ; les connecteurs Gmail, GitHub ou Brave contactent par nature des services en ligne
+- Maturité : un « Exclusive Technical Preview », pas une version en disponibilité générale
+- Le dépôt a été mis à jour le 4 décembre 2026 et la version 2.0.1 publiée le 26 novembre 2026 : le projet est activement développé. Avec ${starsFor('fr')('ypipe')} étoiles GitHub, il est peu utilisé publiquement ; considérez-le comme un jeune produit en aperçu.
+- Selon le README d\'iunera, la version 2 regroupe les fonctions dans les domaines suivants.
+- **Chat avec outils** — discuter avec des modèles locaux ; la couche Manifold Engine d\'iunera vise des appels d\'outils plus fiables
+- **SmartPipes** — workflows visuels avec reconnaissance et synthèse vocales, reconnaissance et génération d\'images, publiables en formulaire web, webhook REST ou outil MCP
+- **Gestion des modèles** — l\'Engine Foundry liste plus de 21 modèles locaux choisis et 8 moteurs natifs, dont llama.cpp et whisper.cpp
+- **Blueprints MCP** — plus de 17 modèles de connexion, dont SQLite, PostgreSQL, MariaDB, ClickHouse, Apache Druid, Gmail, GitHub, Filesystem et Brave
+- **Environnements fournis** — Node.js, Python (uv) et JBang sont inclus, les serveurs MCP ne demandent pas d\'installation séparée
+- **KnowledgePipes** — recherche documentaire (RAG) sur des fichiers privés et du SQL en direct, avec stockage H2 intégré, PostgreSQL pgvector ou vecteurs MariaDB
+- **Modes web et headless** — interface dans le navigateur sur `localhost:3000`, ou exécution en service serveur ou conteneur Docker
+- **Journal d\'audit** — iunera décrit un historique des exécutions chaîné par cryptographie
+- Selon iunera, la Manifold Engine fait passer la précision des appels d\'outils de Qwen 3.5 0.8B de 19.62 % à 79.17 % sur le benchmark BFCL V4 ([benchmarks iunera](https://ypipe.com/benchmarks/)). C\'est un résultat du fournisseur ; PromptQuorum ne l\'a pas reproduit.
+- `jbang --fresh ypipe@iunera/ypipe` — télécharge et lance Ypipe sans installateur séparé
+- Windows x64 (.exe ou .zip), macOS Apple Silicon (.dmg), Linux x64 ou arm64 (.deb ou .tar.gz), depuis [GitHub Releases](https://github.com/iunera/ypipe/releases)
+- Un .jar multiplateforme pour les environnements Java, y compris Windows sur ARM selon ypipe.com
+- Chaque fichier pèse environ 2 GB. Vérifiez la version actuelle sur la [page GitHub Releases](https://github.com/iunera/ypipe/releases) avant d\'installer, car les noms et formats de fichiers ont changé d\'une version à l\'autre.
+- Quel matériel faut-il pour Ypipe ?
+- **iunera ne publie ni RAM ni espace disque minimum.** Son blog donne les repères suivants selon la taille du modèle ; le téléchargement pèse environ 2 GB.
+- Portable courant ou ancien CPU ; sans GPU
+- 8–16 GB de RAM ou Apple Silicon
+- 16–32 GB de RAM ou GPU dédié
+- Station avec 64 GB+ de RAM ou GPU haut de gamme
+- Accélérations citées par iunera : CPU (AVX2), Vulkan, ROCm, CUDA, Apple Metal, OpenVINO et SYCL. Ce sont des déclarations du fournisseur ; PromptQuorum ne les a pas testées.
+- « Exclusive Technical Preview » : gratuit à télécharger et utiliser pendant l\'aperçu. Tous les droits restent à iunera et aux développeurs. Redistribution, modification ou décompilation exigent un accord écrit.
+- iunera se réserve le droit d\'introduire des licences commerciales ou de modifier les conditions. Une Enterprise Edition passe par du conseil ; aucun prix n\'est publié.
+- Version 2.0.1 du 26 novembre 2026 ; dépôt mis à jour le 4 décembre 2026 ; ${starsFor('fr')('ypipe')} étoiles ([GitHub](https://github.com/iunera/ypipe)).
+- iunera GmbH & Co. KG, Walldorf, Allemagne ([politique de confidentialité](https://www.iunera.com/privacy-policy/)). Le README renvoie vers iunera pour les déploiements en entreprise.
+- Lisez les [conditions d\'utilisation dans le README](https://github.com/iunera/ypipe#terms-of-use--proprietary-status) avant de dépendre d\'Ypipe. Un [article de blog d\'iunera](https://www.iunera.com/kraken/sovereign-ai/orchestrating-offline-ai-and-mcp-servers-with-ypipe-ai/) le dit open source sou
+- Ypipe relève de la même catégorie que plusieurs outils d\'inférence locale plus répandus. Il s\'en distingue surtout en livrant workflows, recherche documentaire et connecteurs MCP avec le moteur.
+- **[Ollama](https://ollama.com)** — outil en ligne de commande gratuit et open source (MIT) avec API locale et ${starsFor('fr')('ollama')} étoiles GitHub ; Ypipe fonctionne sans lui. Voir la [review d'Ollama](/fr/power-local-llm/ollama-review).
+- **[GPT4All](https://www.nomic.ai/gpt4all)** — application de chat locale gratuite et open source ; son dépôt GitHub n\'a pas été mis à jour depuis le 27 mai 2025. Voir la [review de GPT4All](/fr/power-local-llm/gpt4all-review).
+- **[Docker Model Runner](https://www.docker.com/products/model-runner/)** — outil de service de modèles de Docker Inc. Voir la [review de Docker Model Runner](/fr/power-local-llm/docker-model-runner-review).
+- S\'il vous faut une licence open source ou une grande communauté, Ollama ou Jan s\'en rapprochent davantage qu\'Ypipe. Le [répertoire des logiciels d\'IA locale](/fr/directory) présente le catalogue complet.
+- voulez essayer une plateforme d\'IA locale avec workflows et connecteurs MCP et acceptez un logiciel en aperçu
+- avez besoin d\'une licence open source — selon les conditions du dépôt, Ypipe est propriétaire
+- avez besoin d'un outil à large base d'utilisateurs — Ypipe compte ${starsFor('fr')('ypipe')} étoiles GitHub
+- avez besoin d\'un accès gratuit garanti à long terme — iunera se réserve le droit de licences commerciales
+- avez besoin d\'une stabilité éprouvée en production — c\'est encore un aperçu technique peu utilisé publiquement
+- Le site d\'un produit en aperçu décrit les intentions de l\'éditeur ; vérifiez vous-même licence, fonctionnement hors ligne et fonctions avant d\'en dépendre.
+- Ypipe est gratuit pendant son « Exclusive Technical Preview ». Selon les conditions du dépôt, il n\'est pas open source : iunera conserve tous les droits et se réserve les licences commerciales. Ne supposez pas que la gratuité actuelle durera indéfiniment.
+- Erreur 2 : lire les benchmarks du fournisseur comme des résultats indépendants
+- Les chiffres d\'appels d\'outils sur ypipe.com viennent d\'iunera. Testez vos prompts, vos outils et la taille de modèle sur votre matériel avant de vous y fier.
+- Erreur 3 : croire que chaque connecteur fonctionne hors ligne
+- Les connecteurs de bases de données et de fichiers locaux restent sur votre machine ou votre réseau, mais Gmail, GitHub et Brave appellent des services en ligne. Vérifiez chaque connecteur avant un usage isolé.
+- iunera décrit Ypipe comme conçu pour un usage local et isolé. PromptQuorum n\'a ni audité ni testé par intrusion cette affirmation, et n\'a trouvé aucune mention de télémétrie de l\'application dans le README, sur ypipe.com ou dans la politique de confidentialité. Vérifiez-le vous-même pour un déplo
+- Ypipe ([ypipe.com](https://ypipe.com), versions sur [github.com/iunera/ypipe](https://github.com/iunera/ypipe)) est une plateforme d\'IA locale d\'iunera qui regroupe moteur d\'inférence, modèles et intégrations de serveurs MCP pour exécuter des tâches d\'IA sur votre machine.
+- La Community Edition est gratuite pendant l\'« Exclusive Technical Preview ». iunera se réserve le droit d\'introduire ensuite des licences commerciales et propose une Enterprise Edition via du conseil, sans prix publié.
+- Le plus rapide est `jbang --fresh ypipe@iunera/ypipe`. Vous pouvez aussi télécharger les fichiers Windows, macOS Apple Silicon ou Linux, ou un JAR, depuis [GitHub Releases](https://github.com/iunera/ypipe/releases).
+- Le [dépôt GitHub](https://github.com/iunera/ypipe) compte ${starsFor('fr')('ypipe')} étoiles, une petite communauté face à des moteurs comme Ollama.
+- SmartPipes est le constructeur de workflows visuel d\'Ypipe. Il enchaîne modèles locaux, étapes voix, image et document et outils MCP, et publie un flux en formulaire web, webhook REST ou outil MCP.
+- iunera décrit un fonctionnement local et isolé avec des modèles intégrés. Les connecteurs vers des services en ligne nécessitent toujours une connexion, et le blog d\'iunera indique que des modèles cloud externes peuvent être configurés. PromptQuorum n\'a pas testé le fonctionnement hors ligne.
+- PromptQuorum n\'a pas testé les performances ni la sécurité d\'Ypipe. Cette review s\'appuie sur le README, le changelog, les versions et le site d\'Ypipe, le blog et la politique de confidentialité d\'iunera et les données GitHub.
+- Quel matériel faut-il pour exécuter Ypipe ?
+- iunera ne publie pas de minimum. Son blog suggère un portable courant pour les modèles de 800M–3B, 8–16 GB de RAM pour environ 7B–9B et 16–32 GB de RAM ou un GPU dédié pour 14B–20B.
+- Quoi de neuf dans Ypipe 2.0 ?
+- La version 2.0 a ajouté la Manifold Engine pour les appels d\'outils, la recherche documentaire KnowledgePipes, la génération d\'images, des fonctions vocales, des paquets Linux ARM64 et un journal d\'audit. La 2.0.1 accélère le démarrage et allège les téléchargements.
+- Le dépôt public avec le README, le changelog, les versions et les conditions de licence.
+- Données du dépôt : étoiles et date de dernière mise à jour.
+- https://github.com/iunera/ypipe/releases
+- Versions et changelog d\'Ypipe
+- Numéros de version, dates de publication et fichiers.
+- https://www.iunera.com/kraken/sovereign-ai/orchestrating-offline-ai-and-mcp-servers-with-ypipe-ai/
+- Repères matériels et mention Apache 2.0.
+- https://www.iunera.com/privacy-policy/
+- Politique de confidentialité d\'iunera
+- Adresse de l\'entreprise et traitement des données sur les sites.
+- Ypipe ([ypipe.com](https://ypipe.com), versiones en [github.com/iunera/ypipe](https://github.com/iunera/ypipe)) es una plataforma de IA local de iunera que reúne un motor de inferencia, modelos y servidores MCP (Model Context Protocol) para trabajar en tu propio hardware. Esta review trata Ypipe 2.0
+- **Ypipe es una plataforma de IA local de iunera ([ypipe.com](https://ypipe.com)) que reúne un motor de inferencia, modelos incluidos e integraciones de servidores MCP para ejecutar prompts en tu equipo sin una API en la nube.** La versión actual es la 2.0.1, del 26 de noviembre de 2026. Es una «Excl
+- Ypipe es una plataforma de IA local de iunera que reúne un motor de inferencia, modelos e integraciones de servidores MCP para tu propio hardware. Las condiciones del repositorio la definen como una «Exclusive Technical Preview» propietaria, gratuita durante la vista previa, con todos los derechos e
+- «Exclusive Technical Preview» propietaria según el repositorio; la Community Edition es gratuita
+- Versión 2.0.1 del 26 de noviembre de 2026; repositorio actualizado el 4 de diciembre de 2026
+- Reúne motor de inferencia, modelos y entornos MCP (Node.js, Python con uv, JBang)
+- Se instala con JBang, descargas para Windows, macOS Apple Silicon o Linux, o un JAR multiplataforma
+- Flujos visuales SmartPipes, búsqueda en documentos KnowledgePipes (RAG) y modo web o headless
+- ¿Qué hardware necesita Ypipe?
+- Ypipe es una plataforma de IA local propietaria de iunera, ofrecida como «Exclusive Technical Preview» gratuita, que reúne motor de inferencia, modelos e integraciones de servidores MCP para tu hardware. La versión actual es la 2.0.1 y el repositorio tiene ${starsFor('es')('ypipe')} estrellas en Git
+- Ypipe mete en una sola descarga el motor que ejecuta los modelos, los propios modelos y los conectores para herramientas de IA (servidores MCP), para quien quiere ejecutar la IA en su ordenador. Es un producto joven en vista previa: pruébalo antes de depender de él.
+- Ypipe ([ypipe.com](https://ypipe.com), versiones en [github.com/iunera/ypipe](https://github.com/iunera/ypipe)) es obra de la empresa iunera
+- «Exclusive Technical Preview»: gratis durante la vista previa, no es código abierto según el repositorio
+- Versión 2.0.1 (26 de noviembre de 2026); ${starsFor('es')('ypipe')} estrellas en GitHub
+- Motor de inferencia y modelos locales; iunera anuncia más de 21 modelos seleccionados, de 800M a 32B parámetros
+- SmartPipes encadena modelos locales, pasos de voz, imagen y documentos y herramientas MCP en flujos visuales
+- Se instala con JBang (`jbang --fresh ypipe@iunera/ypipe`), descargas nativas o JAR; unos 2 GB
+- **Ypipe es una plataforma de IA local creada por iunera** que reúne un motor de inferencia, gestión de modelos e integraciones de servidores MCP (Model Context Protocol). El proyecto se describe como «the all-in-one, airgapped Local AI» y como sucesor de Data-Philter, una herramienta anterior de iun
+- Desarrollador: iunera GmbH & Co. KG, empresa con sede en Walldorf, Alemania
+- Distribución: descargas nativas, un JAR multiplataforma y un comando de inicio rápido con JBang
+- Enfoque: «airgapped»; conectores como Gmail, GitHub o Brave contactan por diseño con servicios en línea
+- Madurez: una «Exclusive Technical Preview», no una versión de disponibilidad general
+- El repositorio se actualizó el 4 de diciembre de 2026 y la versión 2.0.1 salió el 26 de noviembre de 2026, así que el proyecto se desarrolla activamente. Con ${starsFor('es')('ypipe')} estrellas en GitHub tiene poco uso público; trátalo como un producto joven en vista previa.
+- Según el README de iunera, la versión 2 agrupa las funciones en estas áreas.
+- **Chat con herramientas** — conversa con modelos locales; la capa Manifold Engine de iunera busca llamadas a herramientas más fiables
+- **SmartPipes** — flujos visuales con voz a texto, texto a voz, reconocimiento y generación de imágenes, publicables como formulario web, webhook REST o herramienta MCP
+- **Gestión de modelos** — Engine Foundry lista más de 21 modelos locales seleccionados y 8 motores nativos, entre ellos llama.cpp y whisper.cpp
+- **Plantillas MCP** — más de 17, entre ellas SQLite, PostgreSQL, MariaDB, ClickHouse, Apache Druid, Gmail, GitHub, Filesystem y Brave
+- **Entornos incluidos** — Node.js, Python (uv) y JBang vienen con la app, así los servidores MCP no requieren instalación aparte
+- **KnowledgePipes** — búsqueda en documentos (RAG) sobre archivos privados y SQL en vivo, con H2 integrado, PostgreSQL pgvector o vectores de MariaDB
+- **Modos web y headless** — usa la interfaz en el navegador en `localhost:3000` o ejecútalo como servicio de servidor o contenedor Docker
+- **Registro de auditoría** — iunera describe un historial de ejecuciones encadenado criptográficamente
+- Según iunera, Manifold Engine sube la precisión de llamadas a herramientas de Qwen 3.5 0.8B del 19.62 % al 79.17 % en el benchmark BFCL V4 ([benchmarks de iunera](https://ypipe.com/benchmarks/)). Es un resultado del fabricante; PromptQuorum no lo ha reproducido.
+- `jbang --fresh ypipe@iunera/ypipe` — descarga y ejecuta Ypipe sin instalador aparte
+- Descargas nativas (v2.0.1)
+- Windows x64 (.exe o .zip), macOS Apple Silicon (.dmg), Linux x64 o arm64 (.deb o .tar.gz), desde [GitHub Releases](https://github.com/iunera/ypipe/releases)
+- Un .jar multiplataforma para entornos Java, incluido Windows en ARM según ypipe.com
+- Cada archivo pesa unos 2 GB. Comprueba la versión actual en la [página de GitHub Releases](https://github.com/iunera/ypipe/releases) antes de instalar, porque los nombres y formatos han cambiado entre versiones.
+- ¿Qué hardware necesita Ypipe?
+- **iunera no publica un mínimo de RAM ni de disco.** Su blog da estas referencias según el tamaño del modelo; la descarga ocupa unos 2 GB.
+- Portátil normal o CPU antigua; sin GPU
+- 8–16 GB de RAM o Apple Silicon
+- 16–32 GB de RAM o GPU dedicada
+- Estación con 64 GB+ de RAM o GPU de gama alta
+- Aceleración que cita iunera: CPU (AVX2), Vulkan, ROCm, CUDA, Apple Metal, OpenVINO y SYCL. Son afirmaciones del fabricante; PromptQuorum no las ha probado.
+- «Exclusive Technical Preview»: gratis para descargar y usar durante la vista previa. Todos los derechos siguen siendo de iunera y los desarrolladores. Redistribuir, modificar o descompilar requiere permiso escrito.
+- iunera se reserva el derecho de introducir licencias comerciales o cambiar las condiciones. Hay una Enterprise Edition mediante consultoría; no se publica precio.
+- Versión 2.0.1 del 26 de noviembre de 2026; repositorio actualizado el 4 de diciembre de 2026; ${starsFor('es')('ypipe')} estrellas ([GitHub](https://github.com/iunera/ypipe)).
+- iunera GmbH & Co. KG, Walldorf, Alemania ([política de privacidad](https://www.iunera.com/privacy-policy/)). El README remite a iunera para despliegues empresariales.
+- Lee las [condiciones de uso del README](https://github.com/iunera/ypipe#terms-of-use--proprietary-status) antes de depender de Ypipe. Una [entrada del blog de iunera](https://www.iunera.com/kraken/sovereign-ai/orchestrating-offline-ai-and-mcp-servers-with-ypipe-ai/) lo llama código abierto bajo Apac
+- Ypipe pertenece a la misma categoría que varias herramientas de inferencia local más usadas. Se distingue sobre todo por incluir flujos, búsqueda en documentos y conectores MCP junto al motor.
+- **[Ollama](https://ollama.com)** — herramienta de línea de comandos gratuita y de código abierto (MIT) con API local y ${starsFor('es')('ollama')} estrellas en GitHub; Ypipe funciona sin ella. Consulta la [review de Ollama](/es/power-local-llm/ollama-review).
+- **[GPT4All](https://www.nomic.ai/gpt4all)** — app de chat local gratuita y de código abierto; su repositorio de GitHub no se actualiza desde el 27 de mayo de 2025. Consulta la [review de GPT4All](/es/power-local-llm/gpt4all-review).
+- **[Docker Model Runner](https://www.docker.com/products/model-runner/)** — herramienta de Docker Inc. para servir modelos. Consulta la [review de Docker Model Runner](/es/power-local-llm/docker-model-runner-review).
+- Si necesitas licencia de código abierto o una comunidad grande, Ollama o Jan se acercan más que Ypipe. El [directorio de software de IA local](/es/directory) muestra el catálogo completo.
+- quiere probar una plataforma de IA local con flujos y conectores MCP y acepta software en vista previa
+- necesita licencia de código abierto — según el repositorio, Ypipe es propietario
+- necesita una herramienta con muchos usuarios — Ypipe tiene ${starsFor('es')('ypipe')} estrellas en GitHub
+- necesita acceso gratuito garantizado a largo plazo — iunera se reserva las licencias comerciales
+- necesita estabilidad probada en producción — sigue siendo una vista previa técnica con poco uso público
+- La web de un producto en vista previa describe lo que pretende el fabricante; comprueba tú la licencia, el uso sin conexión y las funciones antes de depender de ellos.
+- Ypipe es gratis durante su «Exclusive Technical Preview». Según las condiciones del repositorio no es código abierto: iunera conserva todos los derechos y se reserva las licencias comerciales. No des por hecho que el acceso gratuito seguirá indefinidamente.
+- Error 2: leer los benchmarks del fabricante como resultados independientes
+- Las cifras de llamadas a herramientas de ypipe.com son de iunera. Prueba tus prompts, herramientas y tamaño de modelo en tu hardware antes de contar con ellas.
+- Error 3: suponer que todos los conectores funcionan sin conexión
+- Los conectores de bases de datos y archivos locales se quedan en tu equipo o red, pero Gmail, GitHub y Brave llaman a servicios en línea. Revisa cada conector antes de un uso aislado.
+- iunera describe Ypipe como pensado para uso local y aislado. PromptQuorum no lo ha auditado ni sometido a pruebas de intrusión, y no encontró ninguna declaración sobre telemetría de la app en el README, en ypipe.com ni en la política de privacidad. Compruébalo tú en despliegues sensibles.
+- Ypipe ([ypipe.com](https://ypipe.com), versiones en [github.com/iunera/ypipe](https://github.com/iunera/ypipe)) es una plataforma de IA local de iunera que reúne motor de inferencia, modelos e integraciones de servidores MCP para ejecutar tareas de IA en tu equipo.
+- La Community Edition es gratis durante la «Exclusive Technical Preview». iunera se reserva introducir licencias comerciales más adelante y ofrece una Enterprise Edition mediante consultoría, sin precio publicado.
+- Lo más rápido es `jbang --fresh ypipe@iunera/ypipe`. También puedes descargar archivos para Windows, macOS Apple Silicon o Linux, o un JAR, desde [GitHub Releases](https://github.com/iunera/ypipe/releases).
+- El [repositorio de GitHub](https://github.com/iunera/ypipe) tiene ${starsFor('es')('ypipe')} estrellas, una comunidad pequeña frente a motores como Ollama.
+- SmartPipes es el constructor visual de flujos de Ypipe. Encadena modelos locales, pasos de voz, imagen y documentos y herramientas MCP, y publica un flujo como formulario web, webhook REST o herramienta MCP.
+- iunera describe un funcionamiento local y aislado con modelos incluidos. Los conectores a servicios en línea siguen necesitando conexión, y el blog de iunera indica que se pueden configurar modelos externos en la nube. PromptQuorum no ha probado el uso sin conexión.
+- PromptQuorum no ha probado el rendimiento ni la seguridad de Ypipe. Esta review se basa en el README, el changelog, las versiones y la web de Ypipe, el blog y la política de privacidad de iunera y datos de GitHub.
+- ¿Qué hardware necesito para ejecutar Ypipe?
+- iunera no publica un mínimo. Su blog sugiere un portátil normal para modelos de 800M–3B, 8–16 GB de RAM para unos 7B–9B y 16–32 GB de RAM o GPU dedicada para 14B–20B.
+- ¿Qué hay de nuevo en Ypipe 2.0?
+- La versión 2.0 añadió Manifold Engine para llamadas a herramientas, la búsqueda en documentos KnowledgePipes, generación de imágenes, funciones de voz, paquetes Linux ARM64 y un registro de auditoría. La 2.0.1 acelera el arranque y reduce las descargas.
+- El repositorio público con el README, el changelog, las versiones y las condiciones de licencia.
+- Datos del repositorio: estrellas y fecha de última actualización.
+- https://github.com/iunera/ypipe/releases
+- Versiones y changelog de Ypipe
+- Números de versión, fechas y archivos de descarga.
+- https://www.iunera.com/kraken/sovereign-ai/orchestrating-offline-ai-and-mcp-servers-with-ypipe-ai/
+- Referencias de hardware y la mención de Apache 2.0.
+- https://www.iunera.com/privacy-policy/
+- Política de privacidad de iunera
+- Dirección de la empresa y tratamiento de datos en sus webs.
+- Ypipe ([ypipe.com](https://ypipe.com), versões em [github.com/iunera/ypipe](https://github.com/iunera/ypipe)) é uma plataforma de IA local da iunera que reúne um motor de inferência, modelos e servidores MCP (Model Context Protocol) para trabalhar no seu próprio hardware. Esta review trata do Ypipe 
+- **Ypipe é uma plataforma de IA local da iunera ([ypipe.com](https://ypipe.com)) que reúne um motor de inferência, modelos incluídos e integrações de servidores MCP para rodar prompts no seu computador sem API na nuvem.** A versão atual é a 2.0.1, de 26 de novembro de 2026. É uma "Exclusive Technical
+- Ypipe é uma plataforma de IA local da iunera que reúne um motor de inferência, modelos e integrações de servidores MCP para o seu hardware. Os termos do repositório a descrevem como uma "Exclusive Technical Preview" proprietária, gratuita durante a prévia, com todos os direitos com a iunera. O repos
+- "Exclusive Technical Preview" proprietária segundo o repositório; a Community Edition é gratuita
+- Versão 2.0.1 de 26 de novembro de 2026; repositório atualizado em 4 de dezembro de 2026
+- Reúne motor de inferência, modelos e ambientes MCP (Node.js, Python com uv, JBang)
+- Instalação via JBang, downloads para Windows, macOS Apple Silicon ou Linux, ou um JAR multiplataforma
+- Fluxos visuais SmartPipes, busca em documentos KnowledgePipes (RAG) e modo web ou headless
+- Que hardware o Ypipe exige?
+- Ypipe é uma plataforma de IA local proprietária da iunera, oferecida como "Exclusive Technical Preview" gratuita, que reúne motor de inferência, modelos e integrações de servidores MCP para o seu hardware. A versão atual é a 2.0.1 e o repositório tem ${starsFor('pt')('ypipe')} estrelas no GitHub.
+- O Ypipe coloca em um único download o motor que roda os modelos, os próprios modelos e os conectores para ferramentas de IA (servidores MCP), para quem quer rodar IA no próprio computador. É um produto jovem em prévia: teste antes de depender dele.
+- O Ypipe ([ypipe.com](https://ypipe.com), versões em [github.com/iunera/ypipe](https://github.com/iunera/ypipe)) é feito pela empresa iunera
+- "Exclusive Technical Preview": gratuita durante a prévia, não é código aberto segundo o repositório
+- Versão 2.0.1 (26 de novembro de 2026); ${starsFor('pt')('ypipe')} estrelas no GitHub
+- Motor de inferência e modelos locais; a iunera anuncia mais de 21 modelos selecionados, de 800M a 32B parâmetros
+- O SmartPipes encadeia modelos locais, etapas de voz, imagem e documentos e ferramentas MCP em fluxos visuais
+- Instalação via JBang (`jbang --fresh ypipe@iunera/ypipe`), downloads nativos ou JAR; cerca de 2 GB
+- **Ypipe é uma plataforma de IA local criada pela iunera** que reúne um motor de inferência, gerenciamento de modelos e integrações de servidores MCP (Model Context Protocol). O projeto se descreve como "the all-in-one, airgapped Local AI" e como sucessor do Data-Philter, ferramenta anterior da iuner
+- Desenvolvedora: iunera GmbH & Co. KG, empresa sediada em Walldorf, Alemanha
+- Distribuição: downloads nativos, um JAR multiplataforma e um comando de início rápido com JBang
+- Posicionamento: "airgapped"; conectores como Gmail, GitHub ou Brave acessam serviços online por natureza
+- Maturidade: uma "Exclusive Technical Preview", não uma versão de disponibilidade geral
+- O repositório foi atualizado em 4 de dezembro de 2026 e a versão 2.0.1 saiu em 26 de novembro de 2026, então o projeto está em desenvolvimento ativo. Com ${starsFor('pt')('ypipe')} estrelas no GitHub, tem pouco uso público; trate-o como um produto jovem em prévia.
+- Segundo o README da iunera, a versão 2 agrupa as funções nestas áreas.
+- **Chat com ferramentas** — converse com modelos locais; a camada Manifold Engine da iunera busca chamadas de ferramentas mais confiáveis
+- **SmartPipes** — fluxos visuais com voz para texto, texto para voz, reconhecimento e geração de imagens, publicáveis como formulário web, webhook REST ou ferramenta MCP
+- **Gerenciamento de modelos** — a Engine Foundry lista mais de 21 modelos locais selecionados e 8 motores nativos, incluindo llama.cpp e whisper.cpp
+- **Modelos prontos de MCP** — mais de 17, entre eles SQLite, PostgreSQL, MariaDB, ClickHouse, Apache Druid, Gmail, GitHub, Filesystem e Brave
+- **Ambientes incluídos** — Node.js, Python (uv) e JBang vêm no app, e os servidores MCP não exigem instalação separada
+- **KnowledgePipes** — busca em documentos (RAG) sobre arquivos privados e SQL ao vivo, com H2 incorporado, PostgreSQL pgvector ou vetores do MariaDB
+- **Modos web e headless** — use a interface no navegador em `localhost:3000` ou rode como serviço de servidor ou contêiner Docker
+- **Registro de auditoria** — a iunera descreve um histórico de execuções encadeado criptograficamente
+- Segundo a iunera, a Manifold Engine eleva a precisão de chamadas de ferramentas do Qwen 3.5 0.8B de 19.62% para 79.17% no benchmark BFCL V4 ([benchmarks da iunera](https://ypipe.com/benchmarks/)). É um resultado do fabricante; a PromptQuorum não o reproduziu.
+- `jbang --fresh ypipe@iunera/ypipe` — baixa e roda o Ypipe sem instalador separado
+- Downloads nativos (v2.0.1)
+- Windows x64 (.exe ou .zip), macOS Apple Silicon (.dmg), Linux x64 ou arm64 (.deb ou .tar.gz), em [GitHub Releases](https://github.com/iunera/ypipe/releases)
+- Um .jar multiplataforma para ambientes Java, incluindo Windows em ARM segundo o ypipe.com
+- Cada arquivo tem cerca de 2 GB. Confira a versão atual na [página de GitHub Releases](https://github.com/iunera/ypipe/releases) antes de instalar, pois nomes e formatos mudaram entre versões.
+- Que hardware o Ypipe exige?
+- **A iunera não publica mínimo de RAM nem de disco.** O blog dela traz estas referências por tamanho de modelo; o download tem cerca de 2 GB.
+- Notebook comum ou CPU antiga; sem GPU
+- 8–16 GB de RAM ou Apple Silicon
+- 16–32 GB de RAM ou GPU dedicada
+- Workstation com 64 GB+ de RAM ou GPU topo de linha
+- Aceleração citada pela iunera: CPU (AVX2), Vulkan, ROCm, CUDA, Apple Metal, OpenVINO e SYCL. São afirmações do fabricante; a PromptQuorum não as testou.
+- "Exclusive Technical Preview": gratuita para baixar e usar durante a prévia. Todos os direitos continuam com a iunera e os desenvolvedores. Redistribuir, modificar ou descompilar exige autorização por escrito.
+- A iunera se reserva o direito de criar licenças comerciais ou alterar os termos. Há uma Enterprise Edition via consultoria; nenhum preço é publicado.
+- Versão 2.0.1 de 26 de novembro de 2026; repositório atualizado em 4 de dezembro de 2026; ${starsFor('pt')('ypipe')} estrelas ([GitHub](https://github.com/iunera/ypipe)).
+- iunera GmbH & Co. KG, Walldorf, Alemanha ([política de privacidade](https://www.iunera.com/privacy-policy/)). O README indica a iunera para implantações corporativas.
+- Leia os [termos de uso no README](https://github.com/iunera/ypipe#terms-of-use--proprietary-status) antes de depender do Ypipe. Um [post no blog da iunera](https://www.iunera.com/kraken/sovereign-ai/orchestrating-offline-ai-and-mcp-servers-with-ypipe-ai/) o chama de código aberto sob Apache 2.0, o q
+- O Ypipe está na mesma categoria de várias ferramentas de inferência local mais usadas. Ele se diferencia principalmente por trazer fluxos, busca em documentos e conectores MCP junto com o motor.
+- **[Ollama](https://ollama.com)** — ferramenta de linha de comando gratuita e de código aberto (MIT) com API local e ${starsFor('pt')('ollama')} estrelas no GitHub; o Ypipe funciona sem ela. Veja a [review do Ollama](/pt/power-local-llm/ollama-review).
+- **[GPT4All](https://www.nomic.ai/gpt4all)** — app de chat local gratuito e de código aberto; o repositório no GitHub não é atualizado desde 27 de maio de 2025. Veja a [review do GPT4All](/pt/power-local-llm/gpt4all-review).
+- **[Docker Model Runner](https://www.docker.com/products/model-runner/)** — ferramenta da Docker Inc. para servir modelos. Veja a [review do Docker Model Runner](/pt/power-local-llm/docker-model-runner-review).
+- Se você precisa de licença de código aberto ou de uma comunidade grande, Ollama ou Jan atendem melhor que o Ypipe. O [diretório de software de IA local](/pt/directory) mostra o catálogo completo.
+- quer testar uma plataforma de IA local com fluxos e conectores MCP e aceita software em prévia
+- precisa de licença de código aberto — segundo o repositório, o Ypipe é proprietário
+- precisa de uma ferramenta com muitos usuários — o Ypipe tem ${starsFor('pt')('ypipe')} estrelas no GitHub
+- precisa de acesso gratuito garantido no longo prazo — a iunera se reserva licenças comerciais
+- precisa de estabilidade comprovada em produção — ainda é uma prévia técnica com pouco uso público
+- O site de um produto em prévia descreve o que o fabricante pretende; verifique você mesmo licença, uso offline e funções antes de depender deles.
+- O Ypipe é gratuito durante a "Exclusive Technical Preview". Pelos termos do repositório, não é código aberto: a iunera mantém todos os direitos e se reserva licenças comerciais. Não presuma que o acesso gratuito vai continuar indefinidamente.
+- Erro 2: ler benchmarks do fabricante como resultados independentes
+- Os números de chamadas de ferramentas no ypipe.com são da iunera. Teste seus prompts, ferramentas e tamanho de modelo no seu hardware antes de contar com eles.
+- Erro 3: supor que todo conector funciona offline
+- Conectores de bancos de dados e arquivos locais ficam no seu computador ou rede, mas Gmail, GitHub e Brave acessam serviços online. Confira cada conector antes de um uso isolado.
+- A iunera descreve o Ypipe como feito para uso local e isolado. A PromptQuorum não auditou nem fez teste de invasão dessa afirmação e não encontrou declaração sobre telemetria do app no README, no ypipe.com ou na política de privacidade. Verifique você mesmo em implantações sensíveis.
+- Ypipe ([ypipe.com](https://ypipe.com), versões em [github.com/iunera/ypipe](https://github.com/iunera/ypipe)) é uma plataforma de IA local da iunera que reúne motor de inferência, modelos e integrações de servidores MCP para rodar tarefas de IA no seu computador.
+- A Community Edition é gratuita durante a "Exclusive Technical Preview". A iunera se reserva criar licenças comerciais depois e oferece uma Enterprise Edition via consultoria, sem preço publicado.
+- O mais rápido é `jbang --fresh ypipe@iunera/ypipe`. Você também pode baixar arquivos para Windows, macOS Apple Silicon ou Linux, ou um JAR, em [GitHub Releases](https://github.com/iunera/ypipe/releases).
+- O [repositório no GitHub](https://github.com/iunera/ypipe) tem ${starsFor('pt')('ypipe')} estrelas, uma comunidade pequena diante de motores como o Ollama.
+- O SmartPipes é o construtor visual de fluxos do Ypipe. Ele encadeia modelos locais, etapas de voz, imagem e documentos e ferramentas MCP e publica um fluxo como formulário web, webhook REST ou ferramenta MCP.
+- A iunera descreve funcionamento local e isolado com modelos incluídos. Conectores para serviços online continuam exigindo conexão, e o blog da iunera diz que é possível configurar modelos externos na nuvem. A PromptQuorum não testou o uso offline.
+- A PromptQuorum não testou o desempenho nem a segurança do Ypipe. Esta review se baseia no README, no changelog, nas versões e no site do Ypipe, no blog e na política de privacidade da iunera e em dados do GitHub.
+- Que hardware preciso para rodar o Ypipe?
+- A iunera não publica um mínimo. O blog sugere um notebook comum para modelos de 800M–3B, 8–16 GB de RAM para cerca de 7B–9B e 16–32 GB de RAM ou GPU dedicada para 14B–20B.
+- O que há de novo no Ypipe 2.0?
+- A versão 2.0 adicionou a Manifold Engine para chamadas de ferramentas, a busca em documentos KnowledgePipes, geração de imagens, funções de voz, pacotes Linux ARM64 e registro de auditoria. A 2.0.1 acelerou a inicialização e reduziu os downloads.
+- O repositório público com README, changelog, versões e termos de licença.
+- Dados do repositório: estrelas e data da última atualização.
+- https://github.com/iunera/ypipe/releases
+- Versões e changelog do Ypipe
+- Números de versão, datas e arquivos de download.
+- https://www.iunera.com/kraken/sovereign-ai/orchestrating-offline-ai-and-mcp-servers-with-ypipe-ai/
+- Referências de hardware e a menção ao Apache 2.0.
+- https://www.iunera.com/privacy-policy/
+- Política de privacidade da iunera
+- Endereço da empresa e tratamento de dados nos sites.
+- Ypipe（[ypipe.com](https://ypipe.com)、リリースは[github.com/iunera/ypipe](https://github.com/iunera/ypipe)）は、iuneraが提供するローカルAIプラットフォームです。推論エンジン、モデル、MCP（Model Context Protocol）サーバーをまとめ、自分のハードウェアで利用できます。このレビューではYpipe 2.0.1（2026年11月26日公開、リポジトリの最終更新は2026年12月4日）の機能、ライセンス、必要なハードウェア、インストール、他のローカルランタイムとの比較を扱います。現
+- **Ypipeは、推論エンジン、同梱モデル、MCPサーバー連携をまとめたiuneraのローカルAIプラットフォーム（[ypipe.com](https://ypipe.com)）で、クラウドAPIなしで自分のマシン上でプロンプトを実行できます。** 現在のバージョンは2026年11月26日公開の2.0.1です。位置づけは「Exclusive Technical Preview」で、Community Editionは無料でダウンロードして使えますが、権利はすべてiuneraが保持し、この条件ではオープンソースではありません。リポジトリのGitHubスターは${starsFor('ja')('y
+- Ypipeは、推論エンジン、モデル、MCPサーバー連携をまとめたiuneraのローカルAIプラットフォームです。リポジトリの利用条件ではプロプライエタリな「Exclusive Technical Preview」とされ、プレビュー期間中は無料で使えますが、権利はすべてiuneraにあります。リポジトリにライセンスファイルはなく、GitHubスターは${starsFor('ja')('ypipe')}個です。
+- リポジトリの条件ではプロプライエタリな「Exclusive Technical Preview」。Community Editionは無料
+- バージョン2.0.1は2026年11月26日公開、リポジトリの最終更新は2026年12月4日
+- 推論エンジン、モデル、MCP実行環境（Node.js、uv付きPython、JBang）を同梱
+- JBang、Windows・macOS Apple Silicon・Linux向けファイル、またはクロスプラットフォームJARで導入
+- ビジュアルなSmartPipesワークフロー、KnowledgePipes文書検索（RAG）、Web・ヘッドレスモード
+- Ypipeは、無料の「Exclusive Technical Preview」として提供されるiuneraのプロプライエタリなローカルAIプラットフォームで、推論エンジン、モデル、MCPサーバー連携を自分のハードウェア向けにまとめています。現行版は2.0.1、GitHubスターは${starsFor('ja')('ypipe')}個です。
+- Ypipeは、モデルを動かすエンジン、モデル本体、AIツール用のコネクタ（MCPサーバー）を1回のダウンロードにまとめ、自分のパソコンでAIを動かしたい人向けです。まだ若いプレビュー製品なので、頼る前に試してください。
+- Ypipe（[ypipe.com](https://ypipe.com)、リリースは[github.com/iunera/ypipe](https://github.com/iunera/ypipe)）は企業iuneraが開発
+- 「Exclusive Technical Preview」：プレビュー中は無料。リポジトリの条件ではオープンソースではない
+- バージョン2.0.1（2026年11月26日）、GitHubスター${starsFor('ja')('ypipe')}個
+- 推論エンジンとローカルモデルを同梱。iuneraは800M〜32Bの厳選モデル21種以上を掲げる
+- SmartPipesはローカルモデル、音声・画像・文書の処理、MCPツールを視覚的なワークフローに連結
+- JBang（`jbang --fresh ypipe@iunera/ypipe`）、ネイティブ版、JARで導入。ファイルは約2 GB
+- **YpipeはiuneraのローカルAIプラットフォーム**で、推論エンジン、モデル管理、MCP（Model Context Protocol）サーバー連携をまとめています。プロジェクトは自らを「the all-in-one, airgapped Local AI」と呼び、iuneraの以前のツールData-Philterの後継と説明しています。
+- 開発元：ドイツ・ヴァルドルフに拠点を置くiunera GmbH & Co. KG
+- 配布形式：ネイティブ版ファイル、クロスプラットフォームJAR、JBangのクイックスタートコマンド
+- 位置づけ：「airgapped」利用。Gmail、GitHub、Braveなどのコネクタはその性質上オンラインサービスに接続する
+- 成熟度：「Exclusive Technical Preview」であり、一般提供版ではない
+- リポジトリは2026年12月4日に更新され、バージョン2.0.1は2026年11月26日に公開されており、開発は継続中です。GitHubスターは${starsFor('ja')('ypipe')}個で公の利用は少ないため、若いプレビュー製品として扱ってください。
+- iuneraのREADMEによると、バージョン2の機能は次の分野に分かれます。
+- **ツール付きチャット** — ローカルモデルと対話。iuneraのManifold Engine層はツール呼び出しの信頼性向上を目的とする
+- **SmartPipes** — 音声認識、音声合成、画像認識、画像生成を含むビジュアルワークフロー。Webフォーム、REST Webhook、MCPツールとして公開可能
+- **モデル管理** — Engine Foundryに厳選ローカルモデル21種以上と、llama.cppやwhisper.cppを含む8つのネイティブランタイム
+- **MCPブループリント** — SQLite、PostgreSQL、MariaDB、ClickHouse、Apache Druid、Gmail、GitHub、Filesystem、Braveなど17種以上
+- **同梱ランタイム** — Node.js、Python（uv）、JBangが付属し、MCPサーバーの個別セットアップは不要
+- **KnowledgePipes** — 非公開ファイルとライブSQLに対する文書検索（RAG）。組み込みH2、PostgreSQL pgvector、MariaDBのベクトル保存に対応
+- **Web・ヘッドレスモード** — `localhost:3000`のブラウザ画面で使うか、サーバーサービスやDockerコンテナとして実行
+- **監査ログ** — iuneraはワークフロー実行履歴を暗号的に連鎖させると説明
+- iuneraは、Manifold EngineによりQwen 3.5 0.8BのBFCL V4ベンチマークのツール呼び出し精度が19.62%から79.17%に上がると報告しています（[iuneraのベンチマーク](https://ypipe.com/benchmarks/)）。これはベンダーの結果で、PromptQuorumは再現していません。
+- `jbang --fresh ypipe@iunera/ypipe` — 別途インストーラーなしでYpipeを取得して実行
+- Windows x64（.exeまたは.zip）、macOS Apple Silicon（.dmg）、Linux x64・arm64（.debまたは.tar.gz）を[GitHub Releases](https://github.com/iunera/ypipe/releases)から取得
+- Java環境向けのクロスプラットフォーム.jar。ypipe.comによればARM版Windowsにも対応
+- リリースファイルはそれぞれ約2 GBです。ファイル名や形式はバージョン間で変わっているため、導入前に[GitHub Releasesのページ](https://github.com/iunera/ypipe/releases)で最新版を確認してください。
+- **iuneraはRAMやディスク容量の最低値を公開していません。** 同社ブログはモデルサイズ別に次の目安を示しています。ダウンロード自体は約2 GBです。
+- 8〜16 GB RAMまたはApple Silicon
+- 64 GB以上のRAMか高性能GPUのワークステーション
+- iuneraが挙げる高速化：CPU（AVX2）、Vulkan、ROCm、CUDA、Apple Metal、OpenVINO、SYCL。いずれもベンダーの説明で、PromptQuorumはテストしていません。
+- 「Exclusive Technical Preview」：プレビュー中は無料でダウンロードして利用可能。権利はすべてiuneraと開発者に残ります。再配布、改変、逆コンパイルには書面の同意が必要です。
+- iuneraは商用ライセンス区分や条件変更を導入する権利を留保しています。Enterprise Editionはコンサルティング経由で提供され、価格は公開されていません。
+- バージョン2.0.1は2026年11月26日公開、リポジトリの最終更新は2026年12月4日、スター${starsFor('ja')('ypipe')}個（[GitHub](https://github.com/iunera/ypipe)）。
+- iunera GmbH & Co. KG（ドイツ・ヴァルドルフ、[プライバシーポリシー](https://www.iunera.com/privacy-policy/)）。企業導入についてREADMEはiuneraへの相談を案内しています。
+- Ypipeに依存する前に、[READMEの利用条件](https://github.com/iunera/ypipe#terms-of-use--proprietary-status)を読んでください。[iuneraのブログ記事](https://www.iunera.com/kraken/sovereign-ai/orchestrating-offline-ai-and-mcp-servers-with-ypipe-ai/)はApache 2.0のオープンソースとしていますが、この条件と一致しません。自分の用途にどちらが適用されるかiuneraに確認してください。
+- Ypipeは、より広く使われている複数のローカル推論ツールと同じ分類に入ります。主な違いは、ワークフロー、文書検索、MCPコネクタをエンジンと一緒に提供する点です。
+- **[Ollama](https://ollama.com)** — 無料のオープンソース（MIT）のコマンドラインツール兼ローカルAPIで、GitHubスターは${starsFor('ja')('ollama')}。YpipeはOllamaなしで動きます。[Ollamaレビュー](/ja/power-local-llm/ollama-review)を参照。
+- **[GPT4All](https://www.nomic.ai/gpt4all)** — 無料のオープンソースのローカルチャットアプリ。GitHubリポジトリは2025年5月27日以降更新されていません。[GPT4Allレビュー](/ja/power-local-llm/gpt4all-review)を参照。
+- **[Docker Model Runner](https://www.docker.com/products/model-runner/)** — Docker Inc.のモデル配信ツール。[Docker Model Runnerレビュー](/ja/power-local-llm/docker-model-runner-review)を参照。
+- オープンソースライセンスや大きなコミュニティが必要なら、YpipeよりOllamaやJanが適しています。全体は[ローカルAIソフトウェアディレクトリ](/ja/directory)をご覧ください。
+- ワークフローとMCPコネクタを備えたローカルAIプラットフォームを試したく、プレビュー版ソフトウェアを受け入れられる
+- オープンソースライセンスが必要 — リポジトリの条件ではYpipeはプロプライエタリ
+- 利用者の多いツールが必要 — YpipeのGitHubスターは${starsFor('ja')('ypipe')}個
+- 長期の無料利用の保証が必要 — iuneraは商用ライセンス導入の権利を留保している
+- 本番での実績ある安定性が必要 — 公の利用が少ない技術プレビュー段階
+- プレビュー製品のサイトはベンダーの意図を説明するものです。依存する前に、ライセンス、オフライン動作、機能を自分で確認してください。
+- Ypipeは「Exclusive Technical Preview」期間中は無料です。リポジトリの条件ではオープンソースではなく、iuneraが全権利を保持し、商用ライセンス導入の権利を留保しています。無料利用が今後も続くとは考えないでください。
+- 誤り2：ベンダーのベンチマークを独立した結果と受け取る
+- ypipe.comのツール呼び出しの数値はiuneraによるものです。計画に組み込む前に、自分のプロンプト、ツール、モデルサイズを自分のハードウェアで試してください。
+- 誤り3：すべてのコネクタがオフラインで動くと考える
+- ローカルのデータベースやファイルのコネクタは自分のマシンやネットワーク内にとどまりますが、Gmail、GitHub、Braveはオンラインサービスを呼び出します。エアギャップ利用の前に各コネクタを確認してください。
+- iuneraはYpipeをローカル・エアギャップ利用向けと説明しています。PromptQuorumはこの主張を監査も侵入テストもしておらず、README、ypipe.com、プライバシーポリシーにアプリのテレメトリに関する記載は見つかりませんでした。機密性の高い導入では自分で検証してください。
+- Ypipe（[ypipe.com](https://ypipe.com)、リリースは[github.com/iunera/ypipe](https://github.com/iunera/ypipe)）はiuneraのローカルAIプラットフォームで、推論エンジン、モデル、MCPサーバー連携をまとめ、AIの処理を自分のマシンで実行できます。
+- Community Editionは「Exclusive Technical Preview」期間中は無料です。iuneraは後に商用ライセンスを導入する権利を留保し、Enterprise Editionをコンサルティング経由で提供しています（価格は非公開）。
+- 最も手軽なのは`jbang --fresh ypipe@iunera/ypipe`です。Windows、macOS Apple Silicon、Linux向けのファイルやJARを[GitHub Releases](https://github.com/iunera/ypipe/releases)から入手することもできます。
+- [GitHubリポジトリ](https://github.com/iunera/ypipe)のスターは${starsFor('ja')('ypipe')}個で、Ollamaなどのランタイムに比べて小さな規模です。
+- SmartPipesはYpipeのビジュアルワークフロービルダーです。ローカルモデル、音声・画像・文書の処理、MCPツールを連結し、フローをWebフォーム、REST Webhook、MCPツールとして公開します。
+- iuneraは同梱モデルによるローカル・エアギャップ動作を説明しています。オンラインサービスを使うコネクタには接続が必要で、iuneraのブログによると外部のクラウドモデルも設定できます。PromptQuorumはオフライン動作をテストしていません。
+- PromptQuorumはYpipeの性能やセキュリティをテストしていません。このレビューはYpipeのREADME、変更履歴、リリース、公式サイト、iuneraのブログとプライバシーポリシー、GitHubのデータに基づきます。
+- Ypipeを動かすにはどんなハードウェアが必要ですか？
+- iuneraは最低値を公開していません。同社ブログは800M〜3Bに一般的なノートPC、約7B〜9Bに8〜16 GB RAM、14B〜20Bに16〜32 GB RAMか専用GPUを目安としています。
+- バージョン2.0ではツール呼び出し用のManifold Engine、KnowledgePipes文書検索、画像生成、音声機能、Linux ARM64パッケージ、監査ログが追加されました。2.0.1では起動が速くなり、ダウンロードが小さくなりました。
+- README、変更履歴、リリース、ライセンス条件を含む公開リポジトリ。
+- https://github.com/iunera/ypipe/releases
+- https://www.iunera.com/kraken/sovereign-ai/orchestrating-offline-ai-and-mcp-servers-with-ypipe-ai/
+- https://www.iunera.com/privacy-policy/
+- Ypipe（[ypipe.com](https://ypipe.com)，发布版本见 [github.com/iunera/ypipe](https://github.com/iunera/ypipe)）是 iunera 推出的本地AI平台，整合了推理引擎、模型和 MCP（Model Context Protocol）服务器，可在自有硬件上使用。本评测针对 Ypipe 2.0.1（2026年11月26日发布，仓库最近更新于2026年12月4日），介绍功能、许可条款、硬件需求、安装方式以及与其他本地运行时的比较。它仍是技术预览版，GitHub 上的用户群较小。
+- **Ypipe 是 iunera 的本地AI平台（[ypipe.com](https://ypipe.com)），整合推理引擎、内置模型和 MCP 服务器集成，让提示词无需云端 API 即可在自己的电脑上运行。** 当前版本为 2026年11月26日发布的 2.0.1。它属于“Exclusive Technical Preview”：Community Edition 可免费下载使用，但所有权利归 iunera，按照该条款它并非开源软件。仓库目前有 ${starsFor('zh')('ypipe')} 个 GitHub 星标，用户群仍然较小。
+- Ypipe 是 iunera 的本地AI平台，整合推理引擎、模型和 MCP 服务器集成，面向自有硬件。仓库条款称其为专有的“Exclusive Technical Preview”，预览期间免费使用，所有权利归 iunera。仓库中没有许可证文件，GitHub 星标为 ${starsFor('zh')('ypipe')} 个。
+- 仓库条款称其为专有“Exclusive Technical Preview”；Community Edition 免费
+- 版本 2.0.1 于2026年11月26日发布，仓库最近更新于2026年12月4日
+- 内置推理引擎、模型和 MCP 运行环境（Node.js、带 uv 的 Python、JBang）
+- 可通过 JBang、Windows、macOS Apple Silicon 或 Linux 安装包，或跨平台 JAR 安装
+- 可视化 SmartPipes 工作流、KnowledgePipes 文档检索（RAG），以及网页或无界面模式
+- Ypipe 是 iunera 的专有本地AI平台，以免费的“Exclusive Technical Preview”形式提供，为自有硬件整合推理引擎、模型和 MCP 服务器集成。当前版本为 2.0.1，GitHub 星标 ${starsFor('zh')('ypipe')} 个。
+- Ypipe 把运行模型的引擎、模型本身以及 AI 工具连接器（MCP 服务器）放进一次下载，适合想在自己电脑上运行 AI 的人。它还是年轻的预览产品，依赖之前请先试用。
+- Ypipe（[ypipe.com](https://ypipe.com)，发布版本见 [github.com/iunera/ypipe](https://github.com/iunera/ypipe)）由 iunera 公司开发
+- “Exclusive Technical Preview”：预览期间免费；按仓库条款并非开源
+- 版本 2.0.1（2026年11月26日）；GitHub 星标 ${starsFor('zh')('ypipe')} 个
+- 内置推理引擎和本地模型；iunera 列出 21 个以上精选模型，参数量 800M 至 32B
+- SmartPipes 将本地模型、语音、图像、文档步骤与 MCP 工具串成可视化工作流
+- 可用 JBang（`jbang --fresh ypipe@iunera/ypipe`）、原生安装包或 JAR 安装；文件约 2 GB
+- **Ypipe 是 iunera 开发的本地AI平台**，整合推理引擎、模型管理和 MCP（Model Context Protocol）服务器集成。项目称自己是“the all-in-one, airgapped Local AI”，并是 iunera 早期工具 Data-Philter 的继任者。
+- 开发方：位于德国瓦尔多夫的公司 iunera GmbH & Co. KG
+- 发行方式：原生安装包、跨平台 JAR 和 JBang 快速启动命令
+- 定位：“airgapped”使用；Gmail、GitHub、Brave 等连接器本身需要访问在线服务
+- 成熟度：“Exclusive Technical Preview”，并非正式版本
+- 仓库最近更新于2026年12月4日，2.0.1 版于2026年11月26日发布，说明项目在持续开发。GitHub 星标仅 ${starsFor('zh')('ypipe')} 个，公开使用较少，请把它当作年轻的预览产品。
+- 根据 iunera 的 README，第 2 版的功能分为以下几部分。
+- **带工具的对话** — 与本地模型对话；iunera 的 Manifold Engine 层旨在让工具调用更可靠
+- **SmartPipes** — 含语音识别、语音合成、图像识别和图像生成的可视化工作流，可发布为网页表单、REST Webhook 或 MCP 工具
+- **模型管理** — Engine Foundry 列出 21 个以上精选本地模型和 8 个原生运行时，包括 llama.cpp 和 whisper.cpp
+- **MCP 蓝图** — 17 个以上模板，包括 SQLite、PostgreSQL、MariaDB、ClickHouse、Apache Druid、Gmail、GitHub、Filesystem 和 Brave
+- **内置运行环境** — 自带 Node.js、Python（uv）和 JBang，MCP 服务器无需另行配置
+- **KnowledgePipes** — 对私有文件和实时 SQL 做文档检索（RAG），支持内置 H2、PostgreSQL pgvector 或 MariaDB 向量存储
+- **网页与无界面模式** — 在浏览器 `localhost:3000` 使用界面，或作为服务器服务、Docker 容器运行
+- **审计日志** — iunera 称工作流运行记录以加密方式链式保存
+- iunera 称其 Manifold Engine 使 Qwen 3.5 0.8B 在 BFCL V4 基准上的工具调用准确率从 19.62% 提高到 79.17%（[iunera 基准](https://ypipe.com/benchmarks/)）。这是厂商数据，PromptQuorum 未复现。
+- `jbang --fresh ypipe@iunera/ypipe` — 无需单独安装程序即可下载并运行 Ypipe
+- Windows x64（.exe 或 .zip）、macOS Apple Silicon（.dmg）、Linux x64 或 arm64（.deb 或 .tar.gz），见 [GitHub Releases](https://github.com/iunera/ypipe/releases)
+- 适用于 Java 环境的跨平台 .jar；据 ypipe.com，也支持 ARM 版 Windows
+- 每个发布文件约 2 GB。文件名和格式在不同版本间有过变化，安装前请在 [GitHub Releases 页面](https://github.com/iunera/ypipe/releases)核对最新版本。
+- **iunera 未公布最低内存或磁盘要求。** 其博客按模型规模给出以下参考值；下载文件约 2 GB。
+- 8–16 GB 内存或 Apple Silicon
+- iunera 列出的加速方式：CPU（AVX2）、Vulkan、ROCm、CUDA、Apple Metal、OpenVINO 和 SYCL。以上为厂商说法，PromptQuorum 未测试。
+- “Exclusive Technical Preview”：预览期间可免费下载和使用。所有权利归 iunera 及开发者。再分发、修改或反编译需书面同意。
+- iunera 保留推出商业许可层级或修改条款的权利。Enterprise Edition 通过咨询服务提供，未公布价格。
+- 版本 2.0.1 于2026年11月26日发布；仓库最近更新于2026年12月4日；星标 ${starsFor('zh')('ypipe')} 个（[GitHub](https://github.com/iunera/ypipe)）。
+- iunera GmbH & Co. KG，德国瓦尔多夫（[隐私政策](https://www.iunera.com/privacy-policy/)）。README 建议企业部署联系 iunera。
+- 依赖 Ypipe 之前，请阅读 [README 中的使用条款](https://github.com/iunera/ypipe#terms-of-use--proprietary-status)。[iunera 的一篇博客](https://www.iunera.com/kraken/sovereign-ai/orchestrating-offline-ai-and-mcp-servers-with-ypipe-ai/)称它按 Apache 2.0 开源，与该条款不一致；请向 iunera 确认哪一项适用于你的用途。
+- Ypipe 与几款使用更广的本地推理工具属于同一类别，主要区别在于把工作流、文档检索和 MCP 连接器与引擎一起提供。
+- **[Ollama](https://ollama.com)** — 免费开源（MIT）的命令行工具和本地 API，GitHub 星标 ${starsFor('zh')('ollama')}；Ypipe 无需它即可运行。参见 [Ollama 评测](/zh/power-local-llm/ollama-review)。
+- **[GPT4All](https://www.nomic.ai/gpt4all)** — 免费开源的本地聊天应用；其 GitHub 仓库自2025年5月27日起未更新。参见 [GPT4All 评测](/zh/power-local-llm/gpt4all-review)。
+- **[Docker Model Runner](https://www.docker.com/products/model-runner/)** — Docker Inc. 的模型服务工具。参见 [Docker Model Runner 评测](/zh/power-local-llm/docker-model-runner-review)。
+- 如果需要开源许可证或庞大的社区，Ollama 或 Jan 比 Ypipe 更合适。完整目录见[本地AI软件目录](/zh/directory)。
+- 想试用带工作流和 MCP 连接器的本地AI平台，并能接受预览阶段软件
+- 需要开源许可证 — 按仓库条款，Ypipe 是专有软件
+- 需要用户众多的成熟工具 — Ypipe 的 GitHub 星标为 ${starsFor('zh')('ypipe')} 个
+- 需要长期免费保证 — iunera 保留引入商业许可的权利
+- 需要经过验证的生产稳定性 — 目前仍是公开使用很少的技术预览版
+- 预览产品的网站描述的是厂商的设想；依赖之前请自行核实许可、离线行为和功能。
+- Ypipe 在“Exclusive Technical Preview”期间免费。按仓库条款它并非开源：iunera 保留所有权利，并保留引入商业许可的权利。不要假定目前的免费使用会无限期持续。
+- ypipe.com 上的工具调用数据来自 iunera。在据此规划前，请在自己的硬件上测试自己的提示词、工具和模型规模。
+- 本地数据库和文件连接器留在你的设备或网络内，但 Gmail、GitHub 和 Brave 会调用在线服务。在隔离环境使用前请逐一检查。
+- iunera 称 Ypipe 面向本地隔离使用。PromptQuorum 未对此做审计或渗透测试，也未在 README、ypipe.com 或隐私政策中找到关于应用遥测的说明。敏感部署请自行验证。
+- Ypipe（[ypipe.com](https://ypipe.com)，发布版本见 [github.com/iunera/ypipe](https://github.com/iunera/ypipe)）是 iunera 的本地AI平台，整合推理引擎、模型和 MCP 服务器集成，让 AI 任务在自己的设备上运行。
+- Community Edition 在“Exclusive Technical Preview”期间免费。iunera 保留日后引入商业许可的权利，并通过咨询提供 Enterprise Edition，未公布价格。
+- 最快的方法是 `jbang --fresh ypipe@iunera/ypipe`。也可从 [GitHub Releases](https://github.com/iunera/ypipe/releases) 下载 Windows、macOS Apple Silicon、Linux 安装包或 JAR。
+- [GitHub 仓库](https://github.com/iunera/ypipe)有 ${starsFor('zh')('ypipe')} 个星标，与 Ollama 等运行时相比规模很小。
+- SmartPipes 是 Ypipe 的可视化工作流构建器，可串联本地模型、语音、图像、文档步骤和 MCP 工具，并把流程发布为网页表单、REST Webhook 或 MCP 工具。
+- iunera 描述的是使用内置模型的本地隔离运行。使用在线服务的连接器仍需联网，iunera 博客还称可配置外部云端模型。PromptQuorum 未测试离线运行。
+- PromptQuorum 未测试过 Ypipe 的性能或安全性。本评测依据 Ypipe 的 README、更新日志、发布版本和官网、iunera 的博客与隐私政策，以及 GitHub 数据。
+- iunera 未公布最低要求。其博客建议：800M–3B 用普通笔记本，约 7B–9B 用 8–16 GB 内存，14B–20B 用 16–32 GB 内存或独立 GPU。
+- 2.0 版加入了用于工具调用的 Manifold Engine、KnowledgePipes 文档检索、图像生成、语音功能、Linux ARM64 安装包和审计日志。2.0.1 启动更快、下载更小。
+- 包含 README、更新日志、发布版本和许可条款的公开仓库。
+- https://github.com/iunera/ypipe/releases
+- https://www.iunera.com/kraken/sovereign-ai/orchestrating-offline-ai-and-mcp-servers-with-ypipe-ai/
+- https://www.iunera.com/privacy-policy/
+- Ypipe ([ypipe.com](https://ypipe.com)، الإصدارات على [github.com/iunera/ypipe](https://github.com/iunera/ypipe)) منصة ذكاء اصطناعي محلي من شركة iunera تجمع محرك استدلال ونماذج وخوادم MCP (Model Context Protocol) للعمل على عتادك الخاص. تتناول هذه المراجعة Ypipe 2.0.1 (صدر في 26 نوفمبر 2026، وآخر تحدي
+- **Ypipe منصة ذكاء اصطناعي محلي من iunera ([ypipe.com](https://ypipe.com)) تجمع محرك استدلال ونماذج مضمّنة وتكاملات خوادم MCP، لتشغيل الأوامر النصية على جهازك دون API سحابي.** الإصدار الحالي هو 2.0.1 الصادر في 26 نوفمبر 2026. وهو «Exclusive Technical Preview»: يمكن تنزيل Community Edition واستخدامها 
+- Ypipe منصة ذكاء اصطناعي محلي من iunera تجمع محرك استدلال ونماذج وتكاملات خوادم MCP لعتادك الخاص. تصفها شروط المستودع بأنها «Exclusive Technical Preview» احتكارية، مجانية خلال المعاينة، وجميع الحقوق لـ iunera. لا يحتوي المستودع على ملف ترخيص، وعدد نجومه على GitHub هو ${starsFor('ar')('ypipe')}.
+- «Exclusive Technical Preview» احتكارية حسب المستودع، و Community Edition مجانية
+- الإصدار 2.0.1 بتاريخ 26 نوفمبر 2026، وآخر تحديث للمستودع 4 ديسمبر 2026
+- يضم محرك استدلال ونماذج وبيئات تشغيل MCP (Node.js و Python مع uv و JBang)
+- التثبيت عبر JBang أو ملفات Windows و macOS Apple Silicon و Linux أو ملف JAR متعدد المنصات
+- سير عمل مرئي SmartPipes وبحث في المستندات KnowledgePipes (RAG) ووضع ويب أو دون واجهة
+- ما العتاد الذي يحتاجه Ypipe؟
+- Ypipe منصة ذكاء اصطناعي محلي احتكارية من iunera، تُقدَّم كمعاينة «Exclusive Technical Preview» مجانية، وتجمع محرك استدلال ونماذج وتكاملات خوادم MCP لعتادك. الإصدار الحالي 2.0.1، وعدد نجوم GitHub هو ${starsFor('ar')('ypipe')}.
+- يضع Ypipe المحرك الذي يشغّل النماذج والنماذج نفسها وموصلات أدوات الذكاء الاصطناعي (خوادم MCP) في تنزيل واحد، لمن يريد تشغيله على حاسوبه. وهو منتج معاينة حديث، فجرّبه قبل الاعتماد عليه.
+- Ypipe ([ypipe.com](https://ypipe.com)، الإصدارات على [github.com/iunera/ypipe](https://github.com/iunera/ypipe)) من تطوير شركة iunera
+- «Exclusive Technical Preview»: مجانية خلال المعاينة وليست مفتوحة المصدر حسب شروط المستودع
+- الإصدار 2.0.1 (26 نوفمبر 2026)، نجوم GitHub: ${starsFor('ar')('ypipe')}
+- محرك استدلال ونماذج محلية، وتذكر iunera أكثر من 21 نموذجاً مختاراً من 800M إلى 32B معلمة
+- يربط SmartPipes النماذج المحلية وخطوات الصوت والصور والمستندات وأدوات MCP في سير عمل مرئي
+- التثبيت عبر JBang (`jbang --fresh ypipe@iunera/ypipe`) أو ملفات أصلية أو JAR، بحجم نحو 2 GB
+- **Ypipe منصة ذكاء اصطناعي محلي من تطوير iunera** تجمع محرك استدلال وإدارة نماذج وتكاملات خوادم MCP (Model Context Protocol). يصف المشروع نفسه بأنه «the all-in-one, airgapped Local AI» وبأنه خليفة Data-Philter، أداة iunera السابقة.
+- المطوّر: شركة iunera GmbH & Co. KG ومقرها Walldorf في ألمانيا
+- التوزيع: ملفات أصلية وملف JAR متعدد المنصات وأمر تشغيل سريع عبر JBang
+- التموضع: استخدام «airgapped»، لكن موصلات مثل Gmail و GitHub و Brave تتصل بخدمات على الإنترنت بطبيعتها
+- مستوى النضج: «Exclusive Technical Preview» وليست إصداراً متاحاً للعموم
+- حُدّث المستودع في 4 ديسمبر 2026 وصدر الإصدار 2.0.1 في 26 نوفمبر 2026، فالمشروع قيد التطوير النشط. وبعدد نجوم قدره ${starsFor('ar')('ypipe')} على GitHub فاستخدامه العلني محدود، فتعامل معه كمنتج معاينة حديث.
+- وفق ملف README من iunera، يجمع الإصدار 2 الوظائف في المجالات التالية.
+- **دردشة مع أدوات** — محادثة مع نماذج محلية، وتهدف طبقة Manifold Engine من iunera إلى جعل استدعاء الأدوات أكثر موثوقية
+- **SmartPipes** — سير عمل مرئي يشمل تحويل الكلام إلى نص والنص إلى كلام والتعرّف على الصور وتوليدها، ويُنشر كنموذج ويب أو REST webhook أو أداة MCP
+- **إدارة النماذج** — تعرض Engine Foundry أكثر من 21 نموذجاً محلياً مختاراً و8 بيئات تشغيل أصلية منها llama.cpp و whisper.cpp
+- **قوالب MCP** — أكثر من 17 قالباً منها SQLite و PostgreSQL و MariaDB و ClickHouse و Apache Druid و Gmail و GitHub و Filesystem و Brave
+- **بيئات مضمّنة** — يأتي Node.js و Python (uv) و JBang مع التطبيق، فلا تحتاج خوادم MCP إلى إعداد منفصل
+- **KnowledgePipes** — بحث في المستندات (RAG) عبر ملفات خاصة و SQL مباشر، مع تخزين H2 مضمّن أو PostgreSQL pgvector أو متجهات MariaDB
+- **وضعا الويب ودون واجهة** — استخدم الواجهة في المتصفح على `localhost:3000` أو شغّله كخدمة خادم أو حاوية Docker
+- **سجل التدقيق** — تصف iunera سجلاً لعمليات سير العمل مترابطاً بالتشفير
+- تقول iunera إن Manifold Engine ترفع دقة استدعاء الأدوات لنموذج Qwen 3.5 0.8B في معيار BFCL V4 من 19.62% إلى 79.17% ([معايير iunera](https://ypipe.com/benchmarks/)). هذه نتيجة المورّد، ولم يُعد PromptQuorum إنتاجها.
+- `jbang --fresh ypipe@iunera/ypipe` — ينزّل Ypipe ويشغّله دون برنامج تثبيت منفصل
+- Windows x64 (.exe أو .zip) و macOS Apple Silicon (.dmg) و Linux x64 أو arm64 (.deb أو .tar.gz) من [GitHub Releases](https://github.com/iunera/ypipe/releases)
+- ملف .jar متعدد المنصات لبيئات Java، ويشمل Windows على ARM وفق ypipe.com
+- يبلغ حجم كل ملف إصدار نحو 2 GB. تحقق من الإصدار الحالي في [صفحة GitHub Releases](https://github.com/iunera/ypipe/releases) قبل التثبيت، لأن أسماء الملفات وصيغها تغيّرت بين الإصدارات.
+- ما العتاد الذي يحتاجه Ypipe؟
+- **لا تنشر iunera حداً أدنى للذاكرة أو مساحة القرص.** تقدّم مدونتها القيم الإرشادية التالية حسب حجم النموذج، ويبلغ حجم التنزيل نحو 2 GB.
+- حاسوب محمول عادي أو معالج قديم دون GPU
+- ذاكرة 8–16 GB أو Apple Silicon
+- ذاكرة 16–32 GB أو GPU مخصص
+- محطة عمل بذاكرة 64 GB+ أو GPU قوي
+- التسريع الذي تذكره iunera: CPU (AVX2) و Vulkan و ROCm و CUDA و Apple Metal و OpenVINO و SYCL. هذه أقوال المورّد ولم يختبرها PromptQuorum.
+- «Exclusive Technical Preview»: مجانية للتنزيل والاستخدام خلال المعاينة. تبقى جميع الحقوق لـ iunera والمطوّرين. تتطلب إعادة التوزيع أو التعديل أو فك التصريف موافقة كتابية.
+- تحتفظ iunera بحق طرح مستويات ترخيص تجاري أو تعديل الشروط. وتُقدَّم Enterprise Edition عبر خدمات استشارية دون سعر منشور.
+- الإصدار 2.0.1 بتاريخ 26 نوفمبر 2026، وآخر تحديث للمستودع 4 ديسمبر 2026، والنجوم: ${starsFor('ar')('ypipe')} ([GitHub](https://github.com/iunera/ypipe)).
+- iunera GmbH & Co. KG في Walldorf بألمانيا ([سياسة الخصوصية](https://www.iunera.com/privacy-policy/)). ويحيل README إلى iunera لعمليات النشر في المؤسسات.
+- اقرأ [شروط الاستخدام في README](https://github.com/iunera/ypipe#terms-of-use--proprietary-status) قبل الاعتماد على Ypipe. تصفه [تدوينة من iunera](https://www.iunera.com/kraken/sovereign-ai/orchestrating-offline-ai-and-mcp-servers-with-ypipe-ai/) بأنه مفتوح المصدر برخصة Apache 2.0، وهذا لا يتفق مع تل
+- ينتمي Ypipe إلى الفئة نفسها التي تضم عدة أدوات استدلال محلي أوسع انتشاراً. ويختلف أساساً بتقديم سير العمل والبحث في المستندات وموصلات MCP مع المحرك.
+- **[Ollama](https://ollama.com)** — أداة سطر أوامر مجانية ومفتوحة المصدر (MIT) مع API محلي ونجوم GitHub: ${starsFor('ar')('ollama')}، ويعمل Ypipe دونها. راجع [مراجعة Ollama](/ar/power-local-llm/ollama-review).
+- **[GPT4All](https://www.nomic.ai/gpt4all)** — تطبيق دردشة محلي مجاني ومفتوح المصدر، ولم يُحدَّث مستودعه على GitHub منذ 27 مايو 2025. راجع [مراجعة GPT4All](/ar/power-local-llm/gpt4all-review).
+- **[Docker Model Runner](https://www.docker.com/products/model-runner/)** — أداة لتقديم النماذج من Docker Inc. راجع [مراجعة Docker Model Runner](/ar/power-local-llm/docker-model-runner-review).
+- إذا كنت تحتاج رخصة مفتوحة المصدر أو مجتمعاً كبيراً فإن Ollama أو Jan أقرب إلى ذلك من Ypipe. ويعرض [دليل برامج الذكاء الاصطناعي المحلي](/ar/directory) الكتالوج الكامل.
+- تريد تجربة منصة ذكاء اصطناعي محلي مع سير عمل وموصلات MCP وتقبل برنامجاً في مرحلة المعاينة
+- تحتاج رخصة مفتوحة المصدر — وفق شروط المستودع Ypipe احتكاري
+- تحتاج أداة ذات قاعدة مستخدمين كبيرة — عدد نجوم Ypipe على GitHub هو ${starsFor('ar')('ypipe')}
+- تحتاج ضمان استخدام مجاني طويل الأمد — تحتفظ iunera بحق فرض تراخيص تجارية
+- تحتاج استقراراً مثبتاً في بيئة الإنتاج — فهو لا يزال معاينة تقنية باستخدام علني محدود
+- يصف موقع منتج المعاينة ما يقصده المورّد، فتحقق بنفسك من الترخيص والعمل دون اتصال والوظائف قبل الاعتماد عليها.
+- Ypipe مجاني خلال «Exclusive Technical Preview». وهو ليس مفتوح المصدر وفق شروط المستودع، إذ تحتفظ iunera بجميع الحقوق وبحق طرح تراخيص تجارية. لا تفترض أن الاستخدام المجاني سيستمر بلا حدود.
+- الخطأ 2: قراءة معايير المورّد كأنها نتائج مستقلة
+- أرقام استدعاء الأدوات في ypipe.com صادرة عن iunera. اختبر أوامرك وأدواتك وحجم النموذج على عتادك قبل التخطيط اعتماداً عليها.
+- الخطأ 3: افتراض أن كل موصل يعمل دون اتصال
+- تبقى موصلات قواعد البيانات والملفات المحلية على جهازك أو شبكتك، لكن Gmail و GitHub و Brave تستدعي خدمات على الإنترنت. افحص كل موصل قبل الاستخدام المعزول.
+- تصف iunera برنامج Ypipe بأنه مصمَّم للاستخدام المحلي المعزول. لم يدقق PromptQuorum هذا الادعاء ولم يختبره اختبار اختراق، ولم يجد في README أو ypipe.com أو سياسة الخصوصية بياناً عن القياس عن بُعد في التطبيق. تحقق بنفسك في عمليات النشر الحساسة.
+- Ypipe ([ypipe.com](https://ypipe.com)، الإصدارات على [github.com/iunera/ypipe](https://github.com/iunera/ypipe)) منصة ذكاء اصطناعي محلي من iunera تجمع محرك استدلال ونماذج وتكاملات خوادم MCP لتشغيل مهام الذكاء الاصطناعي على جهازك.
+- Community Edition مجانية خلال «Exclusive Technical Preview». وتحتفظ iunera بحق طرح تراخيص تجارية لاحقاً، وتقدّم Enterprise Edition عبر الاستشارات دون سعر منشور.
+- أسرع طريقة هي `jbang --fresh ypipe@iunera/ypipe`. ويمكنك أيضاً تنزيل ملفات Windows أو macOS Apple Silicon أو Linux أو ملف JAR من [GitHub Releases](https://github.com/iunera/ypipe/releases).
+- عدد نجوم [مستودع GitHub](https://github.com/iunera/ypipe) هو ${starsFor('ar')('ypipe')}، وهي متابعة صغيرة مقارنة ببيئات تشغيل مثل Ollama.
+- SmartPipes هو أداة بناء سير العمل المرئي في Ypipe. يربط النماذج المحلية وخطوات الصوت والصور والمستندات وأدوات MCP، وينشر التدفق كنموذج ويب أو REST webhook أو أداة MCP.
+- تصف iunera تشغيلاً محلياً معزولاً بنماذج مضمّنة. تظل الموصلات التي تستخدم خدمات الإنترنت بحاجة إلى اتصال، وتقول مدونة iunera إنه يمكن إعداد نماذج سحابية خارجية. لم يختبر PromptQuorum التشغيل دون اتصال.
+- لم يختبر PromptQuorum أداء Ypipe أو أمنه. تستند هذه المراجعة إلى README وسجل التغييرات والإصدارات وموقع Ypipe، ومدونة iunera وسياسة الخصوصية، وبيانات GitHub.
+- ما العتاد الذي أحتاجه لتشغيل Ypipe؟
+- لا تنشر iunera حداً أدنى. تقترح مدونتها حاسوباً محمولاً عادياً لنماذج 800M–3B، وذاكرة 8–16 GB لنحو 7B–9B، وذاكرة 16–32 GB أو GPU مخصصاً لنماذج 14B–20B.
+- أضاف الإصدار 2.0 محرك Manifold Engine لاستدعاء الأدوات، وبحث المستندات KnowledgePipes، وتوليد الصور، ووظائف الصوت، وحزم Linux ARM64، وسجل تدقيق. وسرّع الإصدار 2.0.1 بدء التشغيل وصغّر ملفات التنزيل.
+- المستودع العام الذي يضم README وسجل التغييرات والإصدارات وشروط الترخيص.
+- بيانات المستودع: النجوم وتاريخ آخر تحديث.
+- https://github.com/iunera/ypipe/releases
+- إصدارات Ypipe وسجل التغييرات
+- أرقام الإصدارات وتواريخها وملفات التنزيل.
+- https://www.iunera.com/kraken/sovereign-ai/orchestrating-offline-ai-and-mcp-servers-with-ypipe-ai/
+- القيم الإرشادية للعتاد وذكر Apache 2.0.
+- https://www.iunera.com/privacy-policy/
+- عنوان الشركة ومعالجة البيانات في المواقع.
+- Ypipe([ypipe.com](https://ypipe.com), 릴리스는 [github.com/iunera/ypipe](https://github.com/iunera/ypipe))는 iunera의 로컬 AI 플랫폼으로, 추론 엔진, 모델, MCP(Model Context Protocol) 서버를 묶어 자체 하드웨어에서 사용할 수 있습니다. 이 리뷰는 Ypipe 2.0.1(2026년 11월 26일 출시, 저장소 최종 업데이트 2026년 12월 4일)의 기능, 라이선스 조건, 필요한 하드웨어, 설치, 다른 로컬 런타임과의 비교를 다
+- **Ypipe는 추론 엔진, 내장 모델, MCP 서버 연동을 묶은 iunera의 로컬 AI 플랫폼([ypipe.com](https://ypipe.com))으로, 클라우드 API 없이 자신의 컴퓨터에서 프롬프트를 실행합니다.** 현재 버전은 2026년 11월 26일에 출시된 2.0.1입니다. 상태는 "Exclusive Technical Preview"로, Community Edition은 무료로 내려받아 사용할 수 있지만 모든 권리는 iunera에 있으며 이 조건상 오픈소스가 아닙니다. 저장소의 GitHub 스타는 ${starsFor
+- Ypipe는 추론 엔진, 모델, MCP 서버 연동을 자체 하드웨어용으로 묶은 iunera의 로컬 AI 플랫폼입니다. 저장소 이용 조건은 이를 독점 "Exclusive Technical Preview"로 규정하며, 프리뷰 기간에는 무료이고 모든 권리는 iunera에 있습니다. 저장소에는 라이선스 파일이 없으며 GitHub 스타는 ${starsFor('ko')('ypipe')}개입니다.
+- 저장소 조건상 독점 "Exclusive Technical Preview"이며 Community Edition은 무료
+- 버전 2.0.1은 2026년 11월 26일 출시, 저장소 최종 업데이트는 2026년 12월 4일
+- 추론 엔진, 모델, MCP 실행 환경(Node.js, uv 포함 Python, JBang) 내장
+- JBang, Windows·macOS Apple Silicon·Linux 파일 또는 크로스 플랫폼 JAR로 설치
+- 시각적 SmartPipes 워크플로, KnowledgePipes 문서 검색(RAG), 웹 또는 헤드리스 모드
+- Ypipe는 무료 "Exclusive Technical Preview"로 제공되는 iunera의 독점 로컬 AI 플랫폼으로, 추론 엔진, 모델, MCP 서버 연동을 자체 하드웨어용으로 묶었습니다. 현재 버전은 2.0.1이며 GitHub 스타는 ${starsFor('ko')('ypipe')}개입니다.
+- Ypipe는 모델을 실행하는 엔진, 모델 자체, AI 도구용 커넥터(MCP 서버)를 한 번의 다운로드에 담아, 자신의 컴퓨터에서 AI를 실행하려는 사람을 위한 도구입니다. 아직 초기 프리뷰 제품이므로 의존하기 전에 직접 써 보십시오.
+- Ypipe([ypipe.com](https://ypipe.com), 릴리스는 [github.com/iunera/ypipe](https://github.com/iunera/ypipe))는 iunera가 개발
+- "Exclusive Technical Preview": 프리뷰 중 무료, 저장소 조건상 오픈소스 아님
+- 버전 2.0.1(2026년 11월 26일), GitHub 스타 ${starsFor('ko')('ypipe')}개
+- 추론 엔진과 로컬 모델 내장, iunera는 800M~32B 파라미터의 선별 모델 21개 이상을 제시
+- SmartPipes는 로컬 모델, 음성·이미지·문서 단계, MCP 도구를 시각적 워크플로로 연결
+- JBang(`jbang --fresh ypipe@iunera/ypipe`), 네이티브 파일 또는 JAR로 설치, 파일 약 2 GB
+- **Ypipe는 iunera가 만든 로컬 AI 플랫폼**으로, 추론 엔진, 모델 관리, MCP(Model Context Protocol) 서버 연동을 한데 묶었습니다. 프로젝트는 스스로를 "the all-in-one, airgapped Local AI"라고 소개하며, iunera의 이전 도구 Data-Philter의 후속작이라고 설명합니다.
+- 개발사: 독일 발도르프에 있는 iunera GmbH & Co. KG
+- 배포 방식: 네이티브 파일, 크로스 플랫폼 JAR, JBang 빠른 시작 명령
+- 포지셔닝: "airgapped" 사용. 다만 Gmail, GitHub, Brave 커넥터는 특성상 온라인 서비스에 접속
+- 성숙도: "Exclusive Technical Preview"로, 정식 출시 버전이 아님
+- 저장소는 2026년 12월 4일에 업데이트되었고 버전 2.0.1은 2026년 11월 26일에 출시되어 활발히 개발 중입니다. GitHub 스타가 ${starsFor('ko')('ypipe')}개로 공개 사용이 적으므로 초기 프리뷰 제품으로 보십시오.
+- iunera의 README에 따르면 버전 2의 기능은 다음 영역으로 나뉩니다.
+- **도구를 쓰는 채팅** — 로컬 모델과 대화하며, iunera의 Manifold Engine 계층은 도구 호출의 신뢰성을 높이는 것이 목표
+- **SmartPipes** — 음성 인식, 음성 합성, 이미지 인식과 생성을 포함한 시각적 워크플로를 웹 폼, REST 웹훅, MCP 도구로 게시
+- **모델 관리** — Engine Foundry에 선별 로컬 모델 21개 이상과 llama.cpp, whisper.cpp 등 네이티브 런타임 8개
+- **MCP 블루프린트** — SQLite, PostgreSQL, MariaDB, ClickHouse, Apache Druid, Gmail, GitHub, Filesystem, Brave 등 17개 이상
+- **내장 런타임** — Node.js, Python(uv), JBang이 포함되어 MCP 서버를 따로 설정할 필요 없음
+- **KnowledgePipes** — 비공개 파일과 실시간 SQL을 대상으로 한 문서 검색(RAG). 내장 H2, PostgreSQL pgvector, MariaDB 벡터 저장 지원
+- **웹 및 헤드리스 모드** — `localhost:3000` 브라우저 화면에서 사용하거나 서버 서비스나 Docker 컨테이너로 실행
+- **감사 로그** — iunera는 워크플로 실행 기록을 암호학적으로 연결해 보관한다고 설명
+- iunera는 Manifold Engine이 BFCL V4 벤치마크에서 Qwen 3.5 0.8B의 도구 호출 정확도를 19.62%에서 79.17%로 높인다고 밝혔습니다([iunera 벤치마크](https://ypipe.com/benchmarks/)). 공급사 자체 결과이며 PromptQuorum은 재현하지 않았습니다.
+- `jbang --fresh ypipe@iunera/ypipe` — 별도 설치 프로그램 없이 Ypipe를 내려받아 실행
+- Windows x64(.exe 또는 .zip), macOS Apple Silicon(.dmg), Linux x64 또는 arm64(.deb 또는 .tar.gz)를 [GitHub Releases](https://github.com/iunera/ypipe/releases)에서 제공
+- Java 환경용 크로스 플랫폼 .jar. ypipe.com에 따르면 ARM용 Windows도 지원
+- 릴리스 파일은 각각 약 2 GB입니다. 버전에 따라 파일 이름과 형식이 바뀌었으므로 설치 전에 [GitHub Releases 페이지](https://github.com/iunera/ypipe/releases)에서 최신 버전을 확인하십시오.
+- **iunera는 최소 RAM이나 디스크 용량을 공개하지 않습니다.** 자사 블로그는 모델 크기별로 다음 참고값을 제시하며, 다운로드 자체는 약 2 GB입니다.
+- RAM 8~16 GB 또는 Apple Silicon
+- RAM 64 GB 이상 또는 고성능 GPU 워크스테이션
+- iunera가 제시하는 가속 방식: CPU(AVX2), Vulkan, ROCm, CUDA, Apple Metal, OpenVINO, SYCL. 공급사의 설명이며 PromptQuorum은 시험하지 않았습니다.
+- "Exclusive Technical Preview": 프리뷰 기간에 무료로 내려받아 사용 가능. 모든 권리는 iunera와 개발자에게 있습니다. 재배포, 수정, 디컴파일에는 서면 동의가 필요합니다.
+- iunera는 상업 라이선스 등급을 도입하거나 조건을 바꿀 권리를 보유합니다. Enterprise Edition은 컨설팅을 통해 제공되며 가격은 공개되지 않았습니다.
+- 버전 2.0.1은 2026년 11월 26일 출시, 저장소 최종 업데이트 2026년 12월 4일, 스타 ${starsFor('ko')('ypipe')}개([GitHub](https://github.com/iunera/ypipe)).
+- iunera GmbH & Co. KG, 독일 발도르프([개인정보 처리방침](https://www.iunera.com/privacy-policy/)). README는 기업 도입 문의처로 iunera를 안내합니다.
+- Ypipe에 의존하기 전에 [README의 이용 조건](https://github.com/iunera/ypipe#terms-of-use--proprietary-status)을 읽으십시오. [iunera 블로그 글](https://www.iunera.com/kraken/sovereign-ai/orchestrating-offline-ai-and-mcp-servers-with-ypipe-ai/)은 Apache 2.0 오픈소스라고 하지만 이 조건과 일치하지 않으므로, 어느 쪽이 적용되는지 iunera에 확인하십시오.
+- Ypipe는 더 널리 쓰이는 여러 로컬 추론 도구와 같은 범주에 속합니다. 주된 차이는 워크플로, 문서 검색, MCP 커넥터를 엔진과 함께 제공한다는 점입니다.
+- **[Ollama](https://ollama.com)** — 무료 오픈소스(MIT) 명령줄 도구이자 로컬 API로 GitHub 스타 ${starsFor('ko')('ollama')}. Ypipe는 Ollama 없이 동작합니다. [Ollama 리뷰](/ko/power-local-llm/ollama-review)를 참고하십시오.
+- **[GPT4All](https://www.nomic.ai/gpt4all)** — 무료 오픈소스 로컬 채팅 앱으로, GitHub 저장소는 2025년 5월 27일 이후 업데이트가 없습니다. [GPT4All 리뷰](/ko/power-local-llm/gpt4all-review)를 참고하십시오.
+- **[Docker Model Runner](https://www.docker.com/products/model-runner/)** — Docker Inc.의 모델 서빙 도구입니다. [Docker Model Runner 리뷰](/ko/power-local-llm/docker-model-runner-review)를 참고하십시오.
+- 오픈소스 라이선스나 큰 커뮤니티가 필요하면 Ypipe보다 Ollama나 Jan이 더 적합합니다. 전체 목록은 [로컬 AI 소프트웨어 디렉터리](/ko/directory)에서 볼 수 있습니다.
+- 워크플로와 MCP 커넥터를 갖춘 로컬 AI 플랫폼을 시험해 보고 싶고 프리뷰 단계 소프트웨어를 받아들일 수 있는 경우
+- 오픈소스 라이선스가 필요한 경우 — 저장소 조건상 Ypipe는 독점 소프트웨어
+- 사용자가 많은 검증된 도구가 필요한 경우 — Ypipe의 GitHub 스타는 ${starsFor('ko')('ypipe')}개
+- 장기 무료 사용 보장이 필요한 경우 — iunera는 상업 라이선스 도입 권리를 보유
+- 검증된 운영 안정성이 필요한 경우 — 공개 사용이 적은 기술 프리뷰 단계
+- 프리뷰 제품의 웹사이트는 공급사의 의도를 설명합니다. 의존하기 전에 라이선스, 오프라인 동작, 기능을 직접 확인하십시오.
+- Ypipe는 "Exclusive Technical Preview" 기간에 무료입니다. 저장소 조건상 오픈소스가 아니며, iunera가 모든 권리를 보유하고 상업 라이선스 도입 권리도 보유합니다. 현재의 무료 이용이 계속될 것이라고 가정하지 마십시오.
+- 실수 2: 공급사 벤치마크를 독립적인 결과로 받아들이기
+- ypipe.com의 도구 호출 수치는 iunera가 낸 것입니다. 계획에 반영하기 전에 자신의 프롬프트, 도구, 모델 크기를 자신의 하드웨어에서 시험하십시오.
+- 실수 3: 모든 커넥터가 오프라인에서 동작한다고 생각하기
+- 로컬 데이터베이스와 파일 커넥터는 내 장비나 네트워크 안에 머물지만 Gmail, GitHub, Brave 커넥터는 온라인 서비스를 호출합니다. 망분리 환경에서 쓰기 전에 커넥터별로 확인하십시오.
+- iunera는 Ypipe가 로컬·에어갭 사용을 위해 설계되었다고 설명합니다. PromptQuorum은 이를 감사하거나 침투 테스트하지 않았으며, README, ypipe.com, 개인정보 처리방침에서 앱 원격 측정에 관한 설명을 찾지 못했습니다. 민감한 환경에서는 직접 확인하십시오.
+- Ypipe([ypipe.com](https://ypipe.com), 릴리스는 [github.com/iunera/ypipe](https://github.com/iunera/ypipe))는 추론 엔진, 모델, MCP 서버 연동을 묶어 AI 작업을 자신의 컴퓨터에서 실행하는 iunera의 로컬 AI 플랫폼입니다.
+- Community Edition은 "Exclusive Technical Preview" 기간에 무료입니다. iunera는 이후 상업 라이선스를 도입할 권리를 보유하며, 가격을 공개하지 않은 Enterprise Edition을 컨설팅으로 제공합니다.
+- 가장 빠른 방법은 `jbang --fresh ypipe@iunera/ypipe`입니다. [GitHub Releases](https://github.com/iunera/ypipe/releases)에서 Windows, macOS Apple Silicon, Linux 파일이나 JAR를 내려받을 수도 있습니다.
+- [GitHub 저장소](https://github.com/iunera/ypipe)의 스타는 ${starsFor('ko')('ypipe')}개로, Ollama 같은 런타임에 비하면 작은 규모입니다.
+- SmartPipes는 Ypipe의 시각적 워크플로 빌더입니다. 로컬 모델, 음성·이미지·문서 단계, MCP 도구를 연결하고 흐름을 웹 폼, REST 웹훅, MCP 도구로 게시합니다.
+- iunera는 내장 모델을 이용한 로컬·에어갭 동작을 설명합니다. 온라인 서비스를 쓰는 커넥터는 여전히 연결이 필요하며, iunera 블로그에 따르면 외부 클라우드 모델도 설정할 수 있습니다. PromptQuorum은 오프라인 동작을 시험하지 않았습니다.
+- PromptQuorum은 Ypipe의 성능이나 보안을 시험하지 않았습니다. 이 리뷰는 Ypipe의 README, 변경 내역, 릴리스, 웹사이트, iunera의 블로그와 개인정보 처리방침, GitHub 데이터를 바탕으로 합니다.
+- Ypipe를 실행하려면 어떤 하드웨어가 필요합니까?
+- iunera는 최소 사양을 공개하지 않습니다. 블로그는 800M~3B 모델에 일반 노트북, 약 7B~9B에 RAM 8~16 GB, 14B~20B에 RAM 16~32 GB나 전용 GPU를 권합니다.
+- Ypipe 2.0의 새로운 기능은 무엇입니까?
+- 2.0에는 도구 호출용 Manifold Engine, KnowledgePipes 문서 검색, 이미지 생성, 음성 기능, Linux ARM64 패키지, 감사 로그가 추가되었습니다. 2.0.1은 시작 속도를 높이고 다운로드 크기를 줄였습니다.
+- README, 변경 내역, 릴리스, 라이선스 조건이 있는 공개 저장소.
+- 스타 수와 최종 업데이트 날짜에 대한 저장소 데이터.
+- https://github.com/iunera/ypipe/releases
+- https://www.iunera.com/kraken/sovereign-ai/orchestrating-offline-ai-and-mcp-servers-with-ypipe-ai/
+- https://www.iunera.com/privacy-policy/
