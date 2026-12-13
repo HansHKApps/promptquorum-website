@@ -260,7 +260,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Can Kokoro-82M run on Apple Silicon with GPU acceleration?',
-            a: 'Yes, through the community project mlx-audio, which runs Kokoro-82M via Apple\'s own MLX framework — built specifically for Metal on Apple Silicon\'s unified memory architecture. The official Kokoro-82M weights from hexgrad are a PyTorch model; the MLX path is a community port, not an official release, and requires an Apple Silicon Mac (Intel Macs cannot use it) and Python 3.10–3.12.',
+            a: 'Yes, through the community project mlx-audio, which runs Kokoro-82M via Apple\'s own MLX framework — built specifically for Metal on Apple Silicon\'s unified memory architecture. The official Kokoro-82M weights from hexgrad are a PyTorch model; the MLX path is a community port, not an official release, and requires an Apple Silicon Mac (Intel Macs cannot use it) and Python 3.11+.',
           },
           {
             q: 'Does XTTS v2 work on Apple Silicon?',
@@ -623,7 +623,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Kann Kokoro-82M auf Apple Silicon mit GPU-Beschleunigung laufen?',
-            a: 'Ja, über das Community-Projekt mlx-audio, das Kokoro-82M via Apples eigenes MLX-Framework ausführt — speziell für Metal auf der Unified-Memory-Architektur von Apple Silicon gebaut. Die offiziellen Kokoro-82M-Gewichte von hexgrad sind ein PyTorch-Modell; der MLX-Pfad ist ein Community-Port, keine offizielle Veröffentlichung, und erfordert einen Apple-Silicon-Mac (Intel-Macs können ihn nicht nutzen) sowie Python 3.10–3.12.',
+            a: 'Ja, über das Community-Projekt mlx-audio, das Kokoro-82M via Apples eigenes MLX-Framework ausführt — speziell für Metal auf der Unified-Memory-Architektur von Apple Silicon gebaut. Die offiziellen Kokoro-82M-Gewichte von hexgrad sind ein PyTorch-Modell; der MLX-Pfad ist ein Community-Port, keine offizielle Veröffentlichung, und erfordert einen Apple-Silicon-Mac (Intel-Macs können ihn nicht nutzen) sowie Python 3.11+.',
           },
           {
             q: 'Funktioniert XTTS v2 auf Apple Silicon?',
