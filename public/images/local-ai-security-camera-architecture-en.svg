@@ -12,7 +12,7 @@
   <!-- Hub: Frigate + AI Detection -->
   <rect x="215" y="95" width="290" height="105" rx="8" fill="#E8DEF8" stroke="#6750A4" stroke-width="2.5"/>
   <text x="360" y="123" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#1C1B1F" text-anchor="middle">Frigate (Local NVR)</text>
-  <text x="360" y="145" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#49454F" text-anchor="middle">AI Detection: Coral TPU / GPU</text>
+  <text x="360" y="145" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#49454F" text-anchor="middle">AI Detection: iGPU / Hailo / GPU</text>
   <text x="360" y="164" font-family="system-ui, sans-serif" font-size="10.5" fill="#79747E" text-anchor="middle">runs entirely on your own hardware</text>
   <text x="360" y="182" font-family="system-ui, sans-serif" font-size="10.5" fill="#79747E" text-anchor="middle">identifies people, vehicles, objects</text>
 
@@ -43,5 +43,5 @@
   <text x="705" y="102" font-family="system-ui, sans-serif" font-size="12" font-weight="700" fill="#EA4335" text-anchor="middle">No Cloud</text>
 
   <line x1="30" y1="345" x2="770" y2="345" stroke="#F7F2FA" stroke-width="1.5"/>
-  <text x="400" y="372" font-family="system-ui, sans-serif" font-size="12" fill="#49454F" text-anchor="middle">Video stays on your local network — never uploaded to a vendor cloud, no subscription required.</text>
+  <text x="400" y="372" font-family="system-ui, sans-serif" font-size="12" fill="#49454F" text-anchor="middle">Video stays on your local network by default — no vendor camera cloud or subscription required.</text>
 <text x="792" y="395" font-family="system-ui,sans-serif" font-size="9" fill="#BBBBBB" text-anchor="end">promptquorum.com</text></svg>
