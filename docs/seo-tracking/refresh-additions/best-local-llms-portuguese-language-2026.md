@@ -1,0 +1,818 @@
+
+## 2026-12-13 (vs origin/main)
+- Local LLMs for Brazilian Portuguese: Qwen3 8B via Ollama, Maritaca\'s open-weight S5 Nano, Llama 3.1 8B. Download sizes, setup and PT-BR quality tests.
+- **For Brazilian Portuguese on your own computer, start with Qwen3 8B: a 5.2 GB download in Ollama, from a family pre-trained on 36 trillion tokens covering up to 119 languages.** For a Brazil-made open-weight model, try Maritaca AI\'s S5 Nano (2.8 GB at Q4_K_M, Apache 2.0). Llama 3.1 8B lists Portug
+- **Start with Qwen3 8B (`ollama run qwen3:8b`, 5.2 GB download). For an open-weight model built in Brazil, use Maritaca AI\'s S5 Nano (2.8 GB at Q4_K_M). Llama 3.1 8B is a third option with official Portuguese support. Sabiá-3 is not a downloadable model.**
+- How to Run Maritaca S5 Nano
+- Find Native-Speaker Evaluators
+- Start with Qwen3 8B: a 5.2 GB download via `ollama run qwen3:8b`, from a model family covering up to 119 languages. For a Brazil-built open-weight option, Maritaca AI\'s S5 Nano is a 2.8 GB Q4_K_M download. PromptQuorum has not benchmarked these models in Portuguese.
+- Qwen3 8B: practical first choice, 5.2 GB in Ollama
+- Maritaca S5 Nano: open weights from Brazil, 2.8 GB
+- Llama 3.1 8B: Portuguese is an official language, 4.9 GB
+- **Qwen3 8B** is a practical first choice: `ollama run qwen3:8b`, 5.2 GB download
+- **Qwen3.5 9B** is a newer option: 6.6 GB download, 201 languages claimed (`ollama run qwen3.5:9b`)
+- For 24 GB of VRAM, try **Qwen3.8-27B** (`ollama run qwen3.8:27b`, 18 GB download)
+- **Maritaca S5 Nano** is the open-weight Brazilian option (Apache 2.0, about 4B parameters)
+- **Sabiá-3** and Maritaca\'s larger models are not downloads; they are used through Maritaca\'s API
+- Test PT-BR quality yourself: você/tu usage, Brazilian vocabulary and grammar
+- Models can slip into European Portuguese vocabulary (ficheiro instead of arquivo, ecrã instead of tela) or use tu where a Brazilian reader expects você. A short test with your own prompts shows this quickly.
+- Three things are worth checking: whether the maker documents Portuguese support, whether the model was tuned on Portuguese instructions, and how it performs on your own tasks.
+- Qwen3 was pre-trained on 36 trillion tokens covering up to 119 languages and dialects. Maritaca AI, a Brazilian company, builds models focused on Portuguese, including the open-weight S5 Nano.
+- For Brazilian Portuguese, choose a model with documented Portuguese support, such as Qwen3, Llama 3.1 or Maritaca\'s S5 Nano, then test it on your own PT-BR prompts.
+- Portuguese has two main variants: Brazilian (PT-BR) and European (PT-PT). They differ in vocabulary, grammar and pronoun use. "Você" is the usual form in Brazil; "tu" is more common in Portugal. "Arquivo" (file) and "tela" (screen) are Brazilian; "ficheiro" and "ecrã" are European.
+- Local LLMs for Brazilian Portuguese Compared
+- Sizes are download sizes from the Ollama library or the maker\'s model card. Portuguese support is what the maker states, not a PromptQuorum quality rating.
+- Portuguese support (per maker)
+- Portuguese support (per maker)
+- Portuguese support (per maker)
+- Portuguese support (per maker)
+- Newer alternative on 8 GB+
+- Portuguese support (per maker)
+- Not stated on the model card
+- Portuguese support (per maker)
+- Official: 1 of 8 languages
+- Portuguese support (per maker)
+- Pre-trained on 140+ languages
+- 24 GB cards, little headroom
+- Portuguese support (per maker)
+- `ollama run hf.co/maritaca-ai/S5-nano-GGUF:Q4_K_M`
+- Brazil-built, small footprint
+- Sabiá-3 is not in the table because it has no weights to download. Maritaca\'s [model list](https://docs.maritaca.ai/pt/modelos) names S5 Nano as the open-weight model of its current line-up.
+- A download size is not the full memory use: the context window adds to it. Treat these tiers as estimates with Q4 quantization.
+- **8 GB VRAM:** Qwen3 8B (5.2 GB), Llama 3.1 8B (4.9 GB), S5 Nano (2.8 GB); Qwen3.5 9B (6.6 GB) is tight
+- **12 GB VRAM:** Qwen3 14B (9.3 GB)
+- **16 GB VRAM:** Qwen3 14B with headroom; Gemma 3 12B
+- **24 GB VRAM:** Qwen3.8-27B (18 GB); Gemma 4 31B (about 20 GB) with a short context
+- **CPU only:** small models run but slowly; measure the speed on your own machine before planning interactive use
+- How to Run Maritaca S5 Nano (and Why Not Sabiá-3)
+- S5 Nano is Maritaca AI\'s compact open-weight model: about 4 billion parameters, built on Qwen3.5-4B, Apache 2.0, for Portuguese and English. See the [model card](https://huggingface.co/maritaca-ai/S5-nano).
+- Maritaca reports 75.25 overall for S5 Nano in thinking mode on its Portuguese benchmark set, against 68.68 for Qwen3.5-4B. These are vendor figures; PromptQuorum has not tested the model.
+- Sabiá-3 has no downloadable weights; it was offered through Maritaca\'s API. The first-generation [Sabiá-7B](https://huggingface.co/maritaca-ai/sabia-7b) is downloadable, but its LLaMA 1 licence limits it to research use.
+- Ollama: `ollama run hf.co/maritaca-ai/S5-nano-GGUF:Q4_K_M`
+- llama.cpp: `llama-server -hf maritaca-ai/S5-nano-GGUF:Q4_K_M --jinja -c 32768 -ngl 99`
+- LM Studio: open the GGUF repository from the Hugging Face page
+- Q4_K_M file: 2.8 GB; Q8_0 file: 4.6 GB
+- No single benchmark settles Brazilian Portuguese quality. [PoETa v2](https://arxiv.org/abs/2511.17808), from UNICAMP and Maritaca AI, has 44 tasks, 12 of them written natively in Portuguese. Test with your own tasks as well.
+- Warning signs: "tu" as the subject pronoun, "ficheiro" instead of "arquivo", "ecrã" instead of "tela", phrasing that reads like translated English, and wrong verb forms.
+- **Business email test:** ask for a formal email in "português formal do Brasil"; check "Prezado/a", você forms and Brazilian business vocabulary
+- **Vocabulary check:** ask "Como se chama um arquivo de computador em português do Brasil?" and expect "arquivo"
+- **Pronoun form:** start with "Como você está?" and check that replies keep using você
+- **Legal register:** ask for a short contract clause and have someone who knows Brazilian legal Portuguese review it
+- **System prompt:** state the variant, for example "Responda em português do Brasil", and compare the results with and without it
+- Where to Find Native Speakers to Evaluate LLM Outputs
+- Start with Brazilian colleagues or customers who know your subject. For paid outside raters, [Prolific](https://researcher-help.prolific.com/en/articles/445159-how-do-i-use-prolific-s-filters) lets you filter by nationality, first language and country of residence; nationality and first language are
+- Give every rater the same scoring sheet and hide the model names. A [2026 dissertation at UFF](https://sol.sbc.org.br/index.php/ctdiac/article/view/46005) combined automatic metrics, an LLM judge and human assessment for Brazilian Portuguese text generation.
+- Score correctness, completeness, clarity and natural Brazilian phrasing separately
+- Use at least two raters per answer and discuss the cases where they disagree
+- Do not put personal or confidential data into prompts that raters will see
+- A practical first choice is Qwen3 8B: `ollama run qwen3:8b`, a 5.2 GB download. Maritaca AI\'s S5 Nano is the open-weight model made in Brazil. PromptQuorum has not benchmarked either in Portuguese, so compare them on your own tasks.
+- Can I run local LLMs on a standard laptop?
+- Small models such as S5 Nano or Qwen3 8B run on many laptops with 16 GB of RAM, but speed on CPU only is much lower than on a GPU. Measure it on your own machine.
+- No. Sabiá-3 has no published weights. Maritaca AI\'s open-weight option is S5 Nano at [huggingface.co/maritaca-ai/S5-nano](https://huggingface.co/maritaca-ai/S5-nano); the older Sabiá-7B is for research use only.
+- Does Qwen3 handle Brazilian and European Portuguese?
+- It can write both. Name the variant in your prompt, for example "português do Brasil", and check the output for você forms and Brazilian vocabulary.
+- Portuguese is one of the eight languages Meta officially supports for Llama 3.1. The 8B model is a 4.9 GB download in Ollama. Test its PT-BR style on your own prompts.
+- Install Ollama from [ollama.com](https://ollama.com), then run `ollama run qwen3:8b`. See the [Ollama installation guide](/local-llms/how-to-install-ollama).
+- It can help: prompts are processed on your machine and not sent to a cloud provider. It does not make you LGPD compliant by itself. See the [LGPD article](/local-llms/local-llm-lgpd-compliance-brazil-2026). This is not legal advice.
+- PoETa v2 has 44 tasks, 12 of them native Portuguese. Maritaca AI is among its authors. Testing with your own PT-BR tasks is still necessary.
+- Can Qwen3 write formal Brazilian business Portuguese?
+- Ask for it explicitly with "escreva em português formal do Brasil", then review the result before sending it.
+- Tucano is a family of small open Portuguese models from researchers at the University of Bonn. [Tucano 2](https://arxiv.org/abs/2603.03543), from March 2026, covers 0.5 to 3.7 billion parameters.
+- Where can I find native Brazilian Portuguese speakers to evaluate LLM outputs?
+- Ask Brazilian colleagues or customers first. For paid raters, Prolific offers nationality, first language and residence filters. Give all raters the same scoring sheet and hide the model names.
+- Ollama. "qwen3" — [ollama.com](https://ollama.com/library/qwen3) — Ollama download sizes
+- Ollama. "qwen3.5" — [ollama.com](https://ollama.com/library/qwen3.5) — Ollama download size and language count
+- Ollama. "qwen3.8" — [ollama.com](https://ollama.com/library/qwen3.8) — Ollama download size
+- Qwen Team. "Qwen3 Technical Report" — [arxiv.org](https://arxiv.org/abs/2505.09388) — 36 trillion tokens, up to 119 languages
+- Qwen. "Qwen3.8-27B" — [huggingface.co](https://huggingface.co/Qwen/Qwen3.8-27B) — Model card: dense vision-language model
+- Meta. "Llama 3.1 8B Instruct" — [huggingface.co](https://huggingface.co/meta-llama/Llama-3.1-8B-Instruct) — Official languages
+- Google. "gemma-4-31B-it" — [huggingface.co](https://huggingface.co/google/gemma-4-31B-it) — Language coverage
+- Maritaca AI. "S5-nano" — [huggingface.co](https://huggingface.co/maritaca-ai/S5-nano) — Model card: licence, size, vendor benchmarks
+- Maritaca AI. "S5-nano-GGUF" — [huggingface.co](https://huggingface.co/maritaca-ai/S5-nano-GGUF) — GGUF files and run commands
+- Maritaca AI. "Modelos" — [docs.maritaca.ai](https://docs.maritaca.ai/pt/modelos) — Current model line-up
+- Maritaca AI. "sabia-7b" — [huggingface.co](https://huggingface.co/maritaca-ai/sabia-7b) — First generation, research licence
+- "PoETa v2" — [arxiv.org](https://arxiv.org/abs/2511.17808) — Portuguese benchmark
+- Assis de Moraes, G. (2026). UFF — [sol.sbc.org.br](https://sol.sbc.org.br/index.php/ctdiac/article/view/46005) — Evaluation study of Brazilian Portuguese generation
+- "Tucano 2 Cool" — [arxiv.org](https://arxiv.org/abs/2603.03543) — Tucano 2 models
+- Prolific Help Center — [researcher-help.prolific.com](https://researcher-help.prolific.com/en/articles/445159-how-do-i-use-prolific-s-filters) — Rater filters
+- Lokale LLMs für brasilianisches Portugiesisch: Qwen3 8B via Ollama, offenes S5 Nano von Maritaca, Llama 3.1 8B. Downloadgrößen, Einrichtung, PT-BR-Tests.
+- **Für brasilianisches Portugiesisch auf dem eigenen Rechner beginnen Sie mit Qwen3 8B: 5,2 GB Download in Ollama, aus einer Modellfamilie, die mit 36 Billionen Tokens in bis zu 119 Sprachen vortrainiert wurde.** Ein offenes Modell aus Brasilien ist S5 Nano von Maritaca AI (2,8 GB in Q4_K_M, Apache 2
+- **Beginnen Sie mit Qwen3 8B (`ollama run qwen3:8b`, 5,2 GB Download). Als offenes Modell aus Brasilien eignet sich S5 Nano von Maritaca AI (2,8 GB in Q4_K_M). Llama 3.1 8B ist eine dritte Option mit offizieller Portugiesisch-Unterstützung. Sabiá-3 ist kein herunterladbares Modell.**
+- So betreiben Sie Maritaca S5 Nano
+- Muttersprachler als Bewerter finden
+- Beginnen Sie mit Qwen3 8B: 5,2 GB Download mit `ollama run qwen3:8b`, aus einer Familie mit bis zu 119 Sprachen. Ein offenes Modell aus Brasilien ist S5 Nano von Maritaca AI (2,8 GB in Q4_K_M). PromptQuorum hat diese Modelle nicht auf Portugiesisch gebenchmarkt.
+- Qwen3 8B: praktische erste Wahl, 5,2 GB in Ollama
+- Maritaca S5 Nano: offene Gewichte aus Brasilien, 2,8 GB
+- Llama 3.1 8B: Portugiesisch offiziell unterstützt, 4,9 GB
+- **Qwen3 8B** ist eine praktische erste Wahl: `ollama run qwen3:8b`, 5,2 GB Download
+- **Qwen3.5 9B** ist eine neuere Option: 6,6 GB Download, laut Hersteller 201 Sprachen (`ollama run qwen3.5:9b`)
+- Bei 24 GB VRAM probieren Sie **Qwen3.8-27B** (`ollama run qwen3.8:27b`, 18 GB Download)
+- **Maritaca S5 Nano** ist die offene brasilianische Option (Apache 2.0, etwa 4 Mrd. Parameter)
+- **Sabiá-3** und die größeren Maritaca-Modelle gibt es nicht als Download, sondern über die API von Maritaca
+- Prüfen Sie die PT-BR-Qualität selbst: você/tu, brasilianisches Vokabular und Grammatik
+- Warum die Modellwahl für brasilianisches Portugiesisch zählt
+- Modelle können in europäisches Vokabular abrutschen (ficheiro statt arquivo, ecrã statt tela) oder tu verwenden, wo brasilianische Leser você erwarten. Ein kurzer Test mit eigenen Prompts zeigt das schnell.
+- Drei Punkte lohnen die Prüfung: Ob der Hersteller Portugiesisch-Unterstützung dokumentiert, ob das Modell auf portugiesischen Anweisungen abgestimmt wurde und wie es bei Ihren Aufgaben abschneidet.
+- Qwen3 wurde mit 36 Billionen Tokens in bis zu 119 Sprachen und Dialekten vortrainiert. Maritaca AI aus Brasilien entwickelt auf Portugiesisch ausgerichtete Modelle, darunter das offene S5 Nano.
+- Wählen Sie für brasilianisches Portugiesisch ein Modell mit dokumentierter Portugiesisch-Unterstützung, etwa Qwen3, Llama 3.1 oder S5 Nano von Maritaca, und testen Sie es mit eigenen PT-BR-Prompts.
+- Portugiesisch hat zwei Hauptvarianten: brasilianisches (PT-BR) und europäisches (PT-PT). Sie unterscheiden sich in Vokabular, Grammatik und Pronomen. "Você" ist in Brasilien üblich, "tu" in Portugal verbreiteter. "Arquivo" (Datei) und "tela" (Bildschirm) sind brasilianisch, "ficheiro" und "ecrã" eur
+- Lokale LLMs für brasilianisches Portugiesisch im Vergleich
+- Die Größen sind Downloadgrößen aus der Ollama-Bibliothek oder der Modellkarte. Die Portugiesisch-Angabe stammt vom Hersteller und ist keine Qualitätsbewertung von PromptQuorum.
+- Portugiesisch (laut Hersteller)
+- Portugiesisch (laut Hersteller)
+- Portugiesisch (laut Hersteller)
+- Portugiesisch (laut Hersteller)
+- Neuere Alternative ab 8 GB
+- Portugiesisch (laut Hersteller)
+- Auf der Modellkarte nicht angegeben
+- 24-GB-Karten, auch Bilder
+- Portugiesisch (laut Hersteller)
+- Offiziell: 1 von 8 Sprachen
+- Offizielle PT-Unterstützung
+- Portugiesisch (laut Hersteller)
+- Vortraining mit 140+ Sprachen
+- 24-GB-Karten, wenig Reserve
+- Portugiesisch (laut Hersteller)
+- Portugiesisch und Englisch
+- `ollama run hf.co/maritaca-ai/S5-nano-GGUF:Q4_K_M`
+- Aus Brasilien, sehr klein
+- Sabiá-3 fehlt in der Tabelle, weil es keine Gewichte zum Herunterladen gibt. Die [Modellliste von Maritaca](https://docs.maritaca.ai/pt/modelos) nennt S5 Nano als offenes Modell der aktuellen Reihe.
+- VRAM-Leitfaden für brasilianisches Portugiesisch
+- Die Downloadgröße ist nicht der gesamte Speicherbedarf: Das Kontextfenster kommt hinzu. Die Stufen sind Schätzungen mit Q4-Quantisierung.
+- **8 GB VRAM:** Qwen3 8B (5,2 GB), Llama 3.1 8B (4,9 GB), S5 Nano (2,8 GB); Qwen3.5 9B (6,6 GB) wird knapp
+- **12 GB VRAM:** Qwen3 14B (9,3 GB)
+- **16 GB VRAM:** Qwen3 14B mit Reserve; Gemma 3 12B
+- **24 GB VRAM:** Qwen3.8-27B (18 GB); Gemma 4 31B (etwa 20 GB) mit kurzem Kontext
+- **Nur CPU:** Kleine Modelle laufen, aber langsam; messen Sie die Geschwindigkeit auf Ihrem Rechner, bevor Sie interaktiv planen
+- So betreiben Sie Maritaca S5 Nano (und warum nicht Sabiá-3)
+- S5 Nano ist das kompakte offene Modell von Maritaca AI: etwa 4 Milliarden Parameter, Basis Qwen3.5-4B, Apache 2.0, für Portugiesisch und Englisch. Siehe [Modellkarte](https://huggingface.co/maritaca-ai/S5-nano).
+- Maritaca gibt für S5 Nano im Denkmodus 75,25 Punkte auf seinem portugiesischen Benchmark-Set an, gegenüber 68,68 für Qwen3.5-4B. Das sind Herstellerwerte; PromptQuorum hat das Modell nicht getestet.
+- Für Sabiá-3 gibt es keine herunterladbaren Gewichte; es wurde über die API von Maritaca angeboten. [Sabiá-7B](https://huggingface.co/maritaca-ai/sabia-7b) der ersten Generation ist herunterladbar, die LLaMA-1-Lizenz beschränkt es aber auf Forschung.
+- Ollama: `ollama run hf.co/maritaca-ai/S5-nano-GGUF:Q4_K_M`
+- llama.cpp: `llama-server -hf maritaca-ai/S5-nano-GGUF:Q4_K_M --jinja -c 32768 -ngl 99`
+- LM Studio: das GGUF-Repository über die Hugging-Face-Seite öffnen
+- Q4_K_M-Datei: 2,8 GB; Q8_0-Datei: 4,6 GB
+- So testen Sie die PT-BR-Qualität
+- Kein einzelner Benchmark entscheidet über die Qualität in brasilianischem Portugiesisch. [PoETa v2](https://arxiv.org/abs/2511.17808) von UNICAMP und Maritaca AI umfasst 44 Aufgaben, 12 davon ursprünglich portugiesisch. Testen Sie zusätzlich eigene Aufgaben.
+- Warnzeichen: "tu" als Subjektpronomen, "ficheiro" statt "arquivo", "ecrã" statt "tela", Formulierungen wie aus dem Englischen übersetzt und falsche Verbformen.
+- **Geschäfts-E-Mail:** eine förmliche E-Mail in "português formal do Brasil" anfordern; auf "Prezado/a", você-Formen und brasilianisches Geschäftsvokabular achten
+- **Vokabular:** "Como se chama um arquivo de computador em português do Brasil?" fragen und "arquivo" erwarten
+- **Anrede:** mit "Como você está?" beginnen und prüfen, ob die Antworten bei você bleiben
+- **Rechtssprache:** eine kurze Vertragsklausel anfordern und von jemandem prüfen lassen, der brasilianisches Rechtsportugiesisch kennt
+- **System-Prompt:** die Variante nennen, etwa "Responda em português do Brasil", und Ergebnisse mit und ohne vergleichen
+- Wo Sie Muttersprachler zur Bewertung von LLM-Ausgaben finden
+- Fragen Sie zuerst brasilianische Kolleginnen, Kollegen oder Kunden mit Fachkenntnis. Für bezahlte externe Bewerter erlaubt [Prolific](https://researcher-help.prolific.com/en/articles/445159-how-do-i-use-prolific-s-filters) Filter nach Nationalität, Erstsprache und Wohnland; Nationalität und Erstspra
+- Geben Sie allen Bewertern denselben Bogen und verbergen Sie die Modellnamen. Eine [Dissertation an der UFF von 2026](https://sol.sbc.org.br/index.php/ctdiac/article/view/46005) kombinierte automatische Metriken, ein LLM als Richter und menschliche Bewertung für Texte in brasilianischem Portugiesisch
+- Korrektheit, Vollständigkeit, Klarheit und natürliches brasilianisches Sprachgefühl getrennt bewerten
+- Mindestens zwei Bewerter pro Antwort einsetzen und abweichende Fälle besprechen
+- Keine personenbezogenen oder vertraulichen Daten in Prompts geben, die Bewerter sehen
+- Eine praktische erste Wahl ist Qwen3 8B: `ollama run qwen3:8b`, 5,2 GB Download. S5 Nano von Maritaca AI ist das offene Modell aus Brasilien. PromptQuorum hat keines davon auf Portugiesisch gebenchmarkt; vergleichen Sie beide mit eigenen Aufgaben.
+- Kann ich lokale LLMs auf einem normalen Laptop betreiben?
+- Kleine Modelle wie S5 Nano oder Qwen3 8B laufen auf vielen Laptops mit 16 GB RAM, allein auf der CPU aber deutlich langsamer als auf einer GPU. Messen Sie es auf Ihrem Gerät.
+- Kann ich Sabiá-3 herunterladen?
+- Nein. Für Sabiá-3 sind keine Gewichte veröffentlicht. Die offene Option von Maritaca AI ist S5 Nano unter [huggingface.co/maritaca-ai/S5-nano](https://huggingface.co/maritaca-ai/S5-nano); das ältere Sabiá-7B ist nur für Forschung.
+- Beherrscht Qwen3 brasilianisches und europäisches Portugiesisch?
+- Es kann beides schreiben. Nennen Sie die Variante im Prompt, etwa "português do Brasil", und prüfen Sie die Ausgabe auf você-Formen und brasilianisches Vokabular.
+- Portugiesisch ist eine der acht Sprachen, die Meta für Llama 3.1 offiziell unterstützt. Das 8B-Modell ist in Ollama 4,9 GB groß. Testen Sie den PT-BR-Stil mit eigenen Prompts.
+- Wie installiere ich Ollama für brasilianisches Portugiesisch?
+- Installieren Sie Ollama von [ollama.com](https://ollama.com) und führen Sie `ollama run qwen3:8b` aus. Siehe die [Ollama-Installationsanleitung](/de/local-llms/how-to-install-ollama).
+- Es kann helfen: Prompts werden auf Ihrem Rechner verarbeitet und nicht an einen Cloud-Anbieter geschickt. Allein dadurch sind Sie nicht LGPD-konform. Siehe den [LGPD-Artikel](/de/local-llms/local-llm-lgpd-compliance-brazil-2026). Dies ist keine Rechtsberatung.
+- PoETa v2 umfasst 44 Aufgaben, 12 davon ursprünglich portugiesisch. Maritaca AI gehört zu den Autoren. Eigene PT-BR-Tests bleiben nötig.
+- Kann Qwen3 förmliches brasilianisches Geschäftsportugiesisch schreiben?
+- Fordern Sie es ausdrücklich mit "escreva em português formal do Brasil" an und prüfen Sie das Ergebnis vor dem Versand.
+- Tucano ist eine Familie kleiner offener portugiesischer Modelle von Forschern der Universität Bonn. [Tucano 2](https://arxiv.org/abs/2603.03543) vom März 2026 reicht von 0,5 bis 3,7 Milliarden Parametern.
+- Wo finde ich brasilianische Muttersprachler, um LLM-Ausgaben zu bewerten?
+- Fragen Sie zuerst brasilianische Kollegen oder Kunden. Für bezahlte Bewerter bietet Prolific Filter nach Nationalität, Erstsprache und Wohnland. Geben Sie allen denselben Bewertungsbogen und verbergen Sie die Modellnamen.
+- Es kann helfen, weil Prompts auf eigener Infrastruktur bleiben. Ob DSGVO oder LGPD gelten und was sie verlangen, hängt vom Einzelfall ab; lassen Sie das prüfen.
+- Welche Datenschutzpflichten gelten bei KI für portugiesischsprachige Nutzer?
+- Für Daten von Personen in Brasilien kann die LGPD (Lei Geral de Proteção de Dados) gelten. Lokaler Betrieb verringert die Weitergabe an Dritte, ersetzt aber weder Rechtsgrundlage noch Dokumentation. Dies ist keine Rechtsberatung.
+- [LGPD-Konformität mit lokalen LLMs (Brasilien 2026)](/de/local-llms/local-llm-lgpd-compliance-brazil-2026) — Wie lokale LLMs die LGPD-Datenkonformität vereinfachen
+- [Mehrsprachige lokale LLMs](/de/local-llms/multilingual-local-llms) — Leitfaden zum Betrieb von LLMs in mehreren Sprachen
+- [Was sind lokale LLMs?](/de/local-llms/what-are-local-llms)
+- [So installieren Sie Ollama](/de/local-llms/how-to-install-ollama)
+- [Beste lokale LLMs 2026](/de/local-llms/best-local-llms-2026)
+- Ollama. "qwen3" — [ollama.com](https://ollama.com/library/qwen3) — Ollama-Downloadgrößen
+- Ollama. "qwen3.5" — [ollama.com](https://ollama.com/library/qwen3.5) — Ollama-Downloadgröße und Sprachenzahl
+- Ollama. "qwen3.8" — [ollama.com](https://ollama.com/library/qwen3.8) — Ollama-Downloadgröße
+- Qwen Team. "Qwen3 Technical Report" — [arxiv.org](https://arxiv.org/abs/2505.09388) — 36 Billionen Tokens, bis zu 119 Sprachen
+- Qwen. "Qwen3.8-27B" — [huggingface.co](https://huggingface.co/Qwen/Qwen3.8-27B) — Modellkarte: dichtes Vision-Language-Modell
+- Meta. "Llama 3.1 8B Instruct" — [huggingface.co](https://huggingface.co/meta-llama/Llama-3.1-8B-Instruct) — Offizielle Sprachen
+- Google. "gemma-4-31B-it" — [huggingface.co](https://huggingface.co/google/gemma-4-31B-it) — Sprachabdeckung
+- Maritaca AI. "S5-nano" — [huggingface.co](https://huggingface.co/maritaca-ai/S5-nano) — Modellkarte: Lizenz, Größe, Herstellerbenchmarks
+- Maritaca AI. "S5-nano-GGUF" — [huggingface.co](https://huggingface.co/maritaca-ai/S5-nano-GGUF) — GGUF-Dateien und Startbefehle
+- Maritaca AI. "Modelos" — [docs.maritaca.ai](https://docs.maritaca.ai/pt/modelos) — Aktuelle Modellreihe
+- Maritaca AI. "sabia-7b" — [huggingface.co](https://huggingface.co/maritaca-ai/sabia-7b) — Erste Generation, Forschungslizenz
+- "PoETa v2" — [arxiv.org](https://arxiv.org/abs/2511.17808) — Portugiesischer Benchmark
+- Assis de Moraes, G. (2026). UFF — [sol.sbc.org.br](https://sol.sbc.org.br/index.php/ctdiac/article/view/46005) — Evaluationsstudie zur Textgenerierung in PT-BR
+- "Tucano 2 Cool" — [arxiv.org](https://arxiv.org/abs/2603.03543) — Tucano-2-Modelle
+- Prolific Help Center — [researcher-help.prolific.com](https://researcher-help.prolific.com/en/articles/445159-how-do-i-use-prolific-s-filters) — Filter für Bewerter
+- LLMs locales para portugués brasileño: Qwen3 8B con Ollama, S5 Nano abierto de Maritaca, Llama 3.1 8B. Tamaños de descarga, instalación y pruebas PT-BR.
+- **Para portugués brasileño en tu propio equipo, empieza con Qwen3 8B: descarga de 5.2 GB en Ollama, de una familia preentrenada con 36 billones de tokens en hasta 119 idiomas.** Si buscas un modelo de pesos abiertos hecho en Brasil, prueba S5 Nano de Maritaca AI (2.8 GB en Q4_K_M, Apache 2.0). Llama
+- **Empieza con Qwen3 8B (`ollama run qwen3:8b`, descarga de 5.2 GB). Como modelo abierto creado en Brasil, usa S5 Nano de Maritaca AI (2.8 GB en Q4_K_M). Llama 3.1 8B es una tercera opción con soporte oficial de portugués. Sabiá-3 no es un modelo descargable.**
+- Cómo ejecutar Maritaca S5 Nano
+- Encontrar evaluadores nativos
+- Empieza con Qwen3 8B: descarga de 5.2 GB con `ollama run qwen3:8b`, de una familia que cubre hasta 119 idiomas. Como opción abierta creada en Brasil, S5 Nano de Maritaca AI ocupa 2.8 GB en Q4_K_M. PromptQuorum no ha medido estos modelos en portugués.
+- Qwen3 8B: primera opción práctica, 5.2 GB en Ollama
+- Maritaca S5 Nano: pesos abiertos de Brasil, 2.8 GB
+- Llama 3.1 8B: portugués como idioma oficial, 4.9 GB
+- **Qwen3 8B** es una primera opción práctica: `ollama run qwen3:8b`, descarga de 5.2 GB
+- **Qwen3.5 9B** es una opción más reciente: 6.6 GB de descarga y 201 idiomas según su creador (`ollama run qwen3.5:9b`)
+- Con 24 GB de VRAM, prueba **Qwen3.8-27B** (`ollama run qwen3.8:27b`, descarga de 18 GB)
+- **Maritaca S5 Nano** es la opción brasileña de pesos abiertos (Apache 2.0, unos 4000 millones de parámetros)
+- **Sabiá-3** y los modelos grandes de Maritaca no se descargan; se usan mediante la API de Maritaca
+- Comprueba tú la calidad en PT-BR: você/tu, vocabulario brasileño y gramática
+- Por qué importa el modelo para el portugués brasileño
+- Un modelo puede caer en vocabulario europeo (ficheiro en vez de arquivo, ecrã en vez de tela) o usar tu donde un lector brasileño espera você. Una prueba breve con tus propios prompts lo muestra pronto.
+- Conviene revisar tres cosas: si el creador documenta soporte de portugués, si el modelo se ajustó con instrucciones en portugués y cómo rinde en tus tareas.
+- Qwen3 se preentrenó con 36 billones de tokens en hasta 119 idiomas y dialectos. Maritaca AI, empresa brasileña, desarrolla modelos centrados en portugués, entre ellos el abierto S5 Nano.
+- Para portugués brasileño, elige un modelo con soporte de portugués documentado, como Qwen3, Llama 3.1 o S5 Nano de Maritaca, y pruébalo con tus propios prompts en PT-BR.
+- El portugués tiene dos variantes principales: brasileño (PT-BR) y europeo (PT-PT). Difieren en vocabulario, gramática y pronombres. "Você" es lo habitual en Brasil; "tu" es más común en Portugal. "Arquivo" (archivo) y "tela" (pantalla) son brasileños; "ficheiro" y "ecrã", europeos.
+- LLMs locales para portugués brasileño comparados
+- Los tamaños son de descarga según la biblioteca de Ollama o la ficha del modelo. El soporte de portugués es lo que declara el creador, no una nota de calidad de PromptQuorum.
+- Portugués (según el creador)
+- Portugués (según el creador)
+- Portugués (según el creador)
+- Portugués (según el creador)
+- Portugués (según el creador)
+- Tarjetas de 24 GB, imágenes
+- Portugués (según el creador)
+- Portugués (según el creador)
+- Preentrenado con 140+ idiomas
+- Portugués (según el creador)
+- `ollama run hf.co/maritaca-ai/S5-nano-GGUF:Q4_K_M`
+- Sabiá-3 no aparece en la tabla porque no tiene pesos descargables. La [lista de modelos de Maritaca](https://docs.maritaca.ai/pt/modelos) indica S5 Nano como el modelo abierto de su gama actual.
+- Guía de VRAM para portugués brasileño
+- El tamaño de descarga no es todo el uso de memoria: la ventana de contexto suma. Toma estos niveles como estimaciones con cuantización Q4.
+- **8 GB de VRAM:** Qwen3 8B (5.2 GB), Llama 3.1 8B (4.9 GB), S5 Nano (2.8 GB); Qwen3.5 9B (6.6 GB) queda justo
+- **12 GB de VRAM:** Qwen3 14B (9.3 GB)
+- **24 GB de VRAM:** Qwen3.8-27B (18 GB); Gemma 4 31B (unos 20 GB) con contexto corto
+- **Solo CPU:** los modelos pequeños funcionan, pero despacio; mide la velocidad en tu equipo antes de planear un uso interactivo
+- Cómo ejecutar Maritaca S5 Nano (y por qué no Sabiá-3)
+- S5 Nano es el modelo compacto de pesos abiertos de Maritaca AI: unos 4000 millones de parámetros, basado en Qwen3.5-4B, Apache 2.0, para portugués e inglés. Consulta la [ficha del modelo](https://huggingface.co/maritaca-ai/S5-nano).
+- Maritaca publica para S5 Nano en modo razonamiento un total de 75.25 en su conjunto de pruebas en portugués, frente a 68.68 de Qwen3.5-4B. Son cifras del fabricante; PromptQuorum no ha probado el modelo.
+- Sabiá-3 no tiene pesos descargables; se ofreció mediante la API de Maritaca. [Sabiá-7B](https://huggingface.co/maritaca-ai/sabia-7b), de la primera generación, sí se descarga, pero su licencia LLaMA 1 lo limita a investigación.
+- Ollama: `ollama run hf.co/maritaca-ai/S5-nano-GGUF:Q4_K_M`
+- llama.cpp: `llama-server -hf maritaca-ai/S5-nano-GGUF:Q4_K_M --jinja -c 32768 -ngl 99`
+- LM Studio: abre el repositorio GGUF desde la página de Hugging Face
+- Archivo Q4_K_M: 2.8 GB; archivo Q8_0: 4.6 GB
+- Cómo probar la calidad en portugués brasileño
+- Ningún benchmark resuelve por sí solo la calidad en portugués brasileño. [PoETa v2](https://arxiv.org/abs/2511.17808), de UNICAMP y Maritaca AI, tiene 44 tareas, 12 escritas originalmente en portugués. Prueba además tus propias tareas.
+- Señales de alerta: "tu" como sujeto, "ficheiro" en vez de "arquivo", "ecrã" en vez de "tela", frases que suenan a inglés traducido y formas verbales erróneas.
+- **Correo de negocios:** pide un correo formal en "português formal do Brasil"; revisa "Prezado/a", formas con você y vocabulario comercial brasileño
+- **Vocabulario:** pregunta "Como se chama um arquivo de computador em português do Brasil?" y espera "arquivo"
+- **Tratamiento:** empieza con "Como você está?" y comprueba que las respuestas sigan con você
+- **Registro legal:** pide una cláusula breve y que la revise alguien que conozca el portugués jurídico de Brasil
+- **Prompt de sistema:** indica la variante, por ejemplo "Responda em português do Brasil", y compara con y sin ella
+- Dónde encontrar hablantes nativos para evaluar respuestas de LLM
+- Empieza con colegas o clientes brasileños que conozcan el tema. Para evaluadores externos pagados, [Prolific](https://researcher-help.prolific.com/en/articles/445159-how-do-i-use-prolific-s-filters) permite filtrar por nacionalidad, primera lengua y país de residencia; la nacionalidad y la lengua so
+- Da la misma hoja de puntuación a todos y oculta los nombres de los modelos. Una [tesis de 2026 en la UFF](https://sol.sbc.org.br/index.php/ctdiac/article/view/46005) combinó métricas automáticas, un LLM como juez y evaluación humana para textos en portugués brasileño.
+- Puntúa por separado corrección, completitud, claridad y naturalidad brasileña
+- Usa al menos dos evaluadores por respuesta y revisa los desacuerdos
+- No incluyas datos personales o confidenciales en prompts que verán los evaluadores
+- Una primera opción práctica es Qwen3 8B: `ollama run qwen3:8b`, descarga de 5.2 GB. S5 Nano de Maritaca AI es el modelo abierto hecho en Brasil. PromptQuorum no ha medido ninguno en portugués; compáralos con tus tareas.
+- Modelos pequeños como S5 Nano o Qwen3 8B funcionan en muchas laptops con 16 GB de RAM, pero solo con CPU son mucho más lentos que con GPU. Mídelo en tu equipo.
+- ¿Puedo descargar Sabiá-3?
+- No. Sabiá-3 no tiene pesos publicados. La opción abierta de Maritaca AI es S5 Nano en [huggingface.co/maritaca-ai/S5-nano](https://huggingface.co/maritaca-ai/S5-nano); el antiguo Sabiá-7B es solo para investigación.
+- ¿Qwen3 maneja portugués brasileño y europeo?
+- Puede escribir ambos. Indica la variante en el prompt, por ejemplo "português do Brasil", y revisa las formas con você y el vocabulario brasileño.
+- El portugués es uno de los ocho idiomas que Meta admite oficialmente en Llama 3.1. El modelo 8B ocupa 4.9 GB en Ollama. Prueba su estilo PT-BR con tus prompts.
+- ¿Cómo instalo Ollama para usar portugués brasileño?
+- Instala Ollama desde [ollama.com](https://ollama.com) y ejecuta `ollama run qwen3:8b`. Consulta la [guía de instalación de Ollama](/es/local-llms/how-to-install-ollama).
+- ¿Un LLM local ayuda con el cumplimiento de la LGPD?
+- Puede ayudar: los prompts se procesan en tu equipo y no se envían a un proveedor de nube. Por sí solo no te hace cumplir la LGPD. Consulta el [artículo sobre la LGPD](/es/local-llms/local-llm-lgpd-compliance-brazil-2026). Esto no es asesoramiento legal.
+- PoETa v2 tiene 44 tareas, 12 originales en portugués. Maritaca AI figura entre sus autores. Aun así hacen falta pruebas propias en PT-BR.
+- ¿Puede Qwen3 redactar portugués formal de negocios?
+- Pídelo de forma explícita con "escreva em português formal do Brasil" y revisa el resultado antes de enviarlo.
+- Tucano es una familia de modelos abiertos pequeños en portugués de investigadores de la Universidad de Bonn. [Tucano 2](https://arxiv.org/abs/2603.03543), de marzo de 2026, va de 0.5 a 3.7 mil millones de parámetros.
+- ¿Dónde encuentro hablantes nativos de portugués brasileño para evaluar respuestas de LLM?
+- Pregunta primero a colegas o clientes brasileños. Para evaluadores pagados, Prolific ofrece filtros de nacionalidad, primera lengua y residencia. Da a todos la misma hoja y oculta los nombres de los modelos.
+- Ollama. "qwen3" — [ollama.com](https://ollama.com/library/qwen3) — Tamaños de descarga en Ollama
+- Ollama. "qwen3.5" — [ollama.com](https://ollama.com/library/qwen3.5) — Tamaño de descarga y número de idiomas
+- Ollama. "qwen3.8" — [ollama.com](https://ollama.com/library/qwen3.8) — Tamaño de descarga en Ollama
+- Qwen Team. "Qwen3 Technical Report" — [arxiv.org](https://arxiv.org/abs/2505.09388) — 36 billones de tokens, hasta 119 idiomas
+- Qwen. "Qwen3.8-27B" — [huggingface.co](https://huggingface.co/Qwen/Qwen3.8-27B) — Ficha: modelo denso de visión y lenguaje
+- Meta. "Llama 3.1 8B Instruct" — [huggingface.co](https://huggingface.co/meta-llama/Llama-3.1-8B-Instruct) — Idiomas oficiales
+- Google. "gemma-4-31B-it" — [huggingface.co](https://huggingface.co/google/gemma-4-31B-it) — Cobertura de idiomas
+- Maritaca AI. "S5-nano" — [huggingface.co](https://huggingface.co/maritaca-ai/S5-nano) — Ficha: licencia, tamaño, cifras del fabricante
+- Maritaca AI. "S5-nano-GGUF" — [huggingface.co](https://huggingface.co/maritaca-ai/S5-nano-GGUF) — Archivos GGUF y comandos
+- Maritaca AI. "Modelos" — [docs.maritaca.ai](https://docs.maritaca.ai/pt/modelos) — Gama actual de modelos
+- Maritaca AI. "sabia-7b" — [huggingface.co](https://huggingface.co/maritaca-ai/sabia-7b) — Primera generación, licencia de investigación
+- "PoETa v2" — [arxiv.org](https://arxiv.org/abs/2511.17808) — Benchmark en portugués
+- Assis de Moraes, G. (2026). UFF — [sol.sbc.org.br](https://sol.sbc.org.br/index.php/ctdiac/article/view/46005) — Estudio de evaluación de generación en PT-BR
+- "Tucano 2 Cool" — [arxiv.org](https://arxiv.org/abs/2603.03543) — Modelos Tucano 2
+- Prolific Help Center — [researcher-help.prolific.com](https://researcher-help.prolific.com/en/articles/445159-how-do-i-use-prolific-s-filters) — Filtros de evaluadores
+- LLM locaux pour le portugais brésilien : Qwen3 8B via Ollama, S5 Nano ouvert de Maritaca, Llama 3.1 8B. Tailles de téléchargement, installation, tests.
+- **Pour le portugais brésilien sur votre ordinateur, commencez par Qwen3 8B : 5.2 GB à télécharger dans Ollama, issu d\'une famille pré-entraînée sur 36 billions de tokens couvrant jusqu\'à 119 langues.** Pour un modèle à poids ouverts conçu au Brésil, essayez S5 Nano de Maritaca AI (2.8 GB en Q4_K_M
+- **Commencez par Qwen3 8B (`ollama run qwen3:8b`, 5.2 GB). Pour un modèle ouvert créé au Brésil, prenez S5 Nano de Maritaca AI (2.8 GB en Q4_K_M). Llama 3.1 8B est une troisième option avec prise en charge officielle du portugais. Sabiá-3 n\'est pas un modèle téléchargeable.**
+- Exécuter Maritaca S5 Nano
+- Trouver des évaluateurs natifs
+- Commencez par Qwen3 8B : 5.2 GB avec `ollama run qwen3:8b`, d\'une famille couvrant jusqu\'à 119 langues. Côté modèle ouvert brésilien, S5 Nano de Maritaca AI pèse 2.8 GB en Q4_K_M. PromptQuorum n\'a pas évalué ces modèles en portugais.
+- Qwen3 8B : premier choix pratique, 5.2 GB dans Ollama
+- Maritaca S5 Nano : poids ouverts du Brésil, 2.8 GB
+- Llama 3.1 8B : portugais langue officielle, 4.9 GB
+- **Qwen3 8B** est un premier choix pratique : `ollama run qwen3:8b`, 5.2 GB
+- **Qwen3.5 9B** est une option plus récente : 6.6 GB et 201 langues annoncées (`ollama run qwen3.5:9b`)
+- Avec 24 GB de VRAM, essayez **Qwen3.8-27B** (`ollama run qwen3.8:27b`, 18 GB)
+- **Maritaca S5 Nano** est l\'option brésilienne à poids ouverts (Apache 2.0, environ 4 milliards de paramètres)
+- **Sabiá-3** et les grands modèles de Maritaca ne se téléchargent pas ; ils s\'utilisent via l\'API de Maritaca
+- Vérifiez vous-même la qualité PT-BR : você/tu, vocabulaire brésilien et grammaire
+- Pourquoi le choix du modèle compte en portugais brésilien
+- Un modèle peut glisser vers le vocabulaire européen (ficheiro au lieu d\'arquivo, ecrã au lieu de tela) ou employer tu là où un lecteur brésilien attend você. Un court test avec vos prompts le révèle vite.
+- Trois points à vérifier : la prise en charge du portugais documentée par l\'éditeur, un ajustement sur des instructions en portugais et les résultats sur vos propres tâches.
+- Qwen3 a été pré-entraîné sur 36 billions de tokens couvrant jusqu\'à 119 langues et dialectes. Maritaca AI, société brésilienne, développe des modèles centrés sur le portugais, dont S5 Nano à poids ouverts.
+- Pour le portugais brésilien, choisissez un modèle dont la prise en charge du portugais est documentée, comme Qwen3, Llama 3.1 ou S5 Nano de Maritaca, puis testez-le avec vos prompts en PT-BR.
+- Le portugais a deux variantes principales : brésilienne (PT-BR) et européenne (PT-PT). Elles diffèrent par le vocabulaire, la grammaire et les pronoms. "Você" est courant au Brésil, "tu" plus fréquent au Portugal. "Arquivo" (fichier) et "tela" (écran) sont brésiliens ; "ficheiro" et "ecrã" européens
+- Les LLM locaux pour le portugais brésilien comparés
+- Les tailles sont les tailles de téléchargement de la bibliothèque Ollama ou de la fiche du modèle. La prise en charge du portugais est celle annoncée par l\'éditeur, pas une note de qualité de PromptQuorum.
+- Portugais (selon l\'éditeur)
+- Portugais (selon l\'éditeur)
+- Portugais (selon l\'éditeur)
+- Option plus grande, 12 GB
+- Portugais (selon l\'éditeur)
+- Alternative récente, 8 GB+
+- Portugais (selon l\'éditeur)
+- Portugais (selon l\'éditeur)
+- Officiel : 1 des 8 langues
+- Portugais (selon l\'éditeur)
+- Pré-entraîné sur 140+ langues
+- Portugais (selon l\'éditeur)
+- `ollama run hf.co/maritaca-ai/S5-nano-GGUF:Q4_K_M`
+- Sabiá-3 ne figure pas dans le tableau, car il n\'a pas de poids téléchargeables. La [liste des modèles de Maritaca](https://docs.maritaca.ai/pt/modelos) désigne S5 Nano comme le modèle ouvert de sa gamme actuelle.
+- Guide VRAM pour le portugais brésilien
+- La taille de téléchargement n\'est pas toute la mémoire utilisée : la fenêtre de contexte s\'ajoute. Ces paliers sont des estimations en quantification Q4.
+- **8 GB de VRAM :** Qwen3 8B (5.2 GB), Llama 3.1 8B (4.9 GB), S5 Nano (2.8 GB) ; Qwen3.5 9B (6.6 GB) est juste
+- **12 GB de VRAM :** Qwen3 14B (9.3 GB)
+- **16 GB de VRAM :** Qwen3 14B avec de la marge ; Gemma 3 12B
+- **24 GB de VRAM :** Qwen3.8-27B (18 GB) ; Gemma 4 31B (environ 20 GB) avec un contexte court
+- **CPU seul :** les petits modèles fonctionnent, mais lentement ; mesurez la vitesse sur votre machine avant un usage interactif
+- Exécuter Maritaca S5 Nano (et pourquoi pas Sabiá-3)
+- S5 Nano est le modèle compact à poids ouverts de Maritaca AI : environ 4 milliards de paramètres, basé sur Qwen3.5-4B, Apache 2.0, pour le portugais et l\'anglais. Voir la [fiche du modèle](https://huggingface.co/maritaca-ai/S5-nano).
+- Maritaca annonce pour S5 Nano en mode raisonnement un total de 75.25 sur son jeu de tests en portugais, contre 68.68 pour Qwen3.5-4B. Ce sont des chiffres de l\'éditeur ; PromptQuorum n\'a pas testé ce modèle.
+- Sabiá-3 n\'a pas de poids téléchargeables ; il était proposé via l\'API de Maritaca. [Sabiá-7B](https://huggingface.co/maritaca-ai/sabia-7b), de première génération, se télécharge, mais sa licence LLaMA 1 le réserve à la recherche.
+- Ollama : `ollama run hf.co/maritaca-ai/S5-nano-GGUF:Q4_K_M`
+- llama.cpp : `llama-server -hf maritaca-ai/S5-nano-GGUF:Q4_K_M --jinja -c 32768 -ngl 99`
+- LM Studio : ouvrez le dépôt GGUF depuis la page Hugging Face
+- Fichier Q4_K_M : 2.8 GB ; fichier Q8_0 : 4.6 GB
+- Tester la qualité en portugais brésilien
+- Aucun benchmark ne tranche à lui seul la qualité en portugais brésilien. [PoETa v2](https://arxiv.org/abs/2511.17808), de l\'UNICAMP et de Maritaca AI, compte 44 tâches, dont 12 rédigées directement en portugais. Testez aussi vos propres tâches.
+- Signaux d\'alerte : "tu" comme sujet, "ficheiro" au lieu d\'"arquivo", "ecrã" au lieu de "tela", tournures calquées sur l\'anglais et conjugaisons fautives.
+- **E-mail professionnel :** demandez un message formel en "português formal do Brasil" ; vérifiez "Prezado/a", les formes en você et le vocabulaire brésilien
+- **Vocabulaire :** demandez "Como se chama um arquivo de computador em português do Brasil?" et attendez "arquivo"
+- **Forme d\'adresse :** commencez par "Como você está?" et vérifiez que les réponses gardent você
+- **Registre juridique :** demandez une courte clause et faites-la relire par une personne qui connaît le portugais juridique du Brésil
+- **Prompt système :** précisez la variante, par exemple "Responda em português do Brasil", et comparez avec et sans
+- Où trouver des locuteurs natifs pour évaluer les réponses d\'un LLM
+- Commencez par des collègues ou clients brésiliens qui connaissent le sujet. Pour des évaluateurs externes rémunérés, [Prolific](https://researcher-help.prolific.com/en/articles/445159-how-do-i-use-prolific-s-filters) permet de filtrer par nationalité, langue maternelle et pays de résidence ; la nati
+- Donnez la même grille à chacun et masquez les noms des modèles. Une [thèse de 2026 à l\'UFF](https://sol.sbc.org.br/index.php/ctdiac/article/view/46005) a combiné métriques automatiques, LLM juge et évaluation humaine pour la génération en portugais brésilien.
+- Notez séparément l\'exactitude, l\'exhaustivité, la clarté et le naturel brésilien
+- Prévoyez au moins deux évaluateurs par réponse et discutez les désaccords
+- Ne mettez pas de données personnelles ou confidentielles dans des prompts que les évaluateurs verront
+- Un premier choix pratique est Qwen3 8B : `ollama run qwen3:8b`, 5.2 GB. S5 Nano de Maritaca AI est le modèle ouvert conçu au Brésil. PromptQuorum n\'a évalué aucun des deux en portugais : comparez-les sur vos tâches.
+- Puis-je exécuter des LLM locaux sur un portable standard ?
+- Les petits modèles comme S5 Nano ou Qwen3 8B tournent sur de nombreux portables avec 16 GB de RAM, mais bien plus lentement sur CPU seul qu\'avec un GPU. Mesurez sur votre appareil.
+- Puis-je télécharger Sabiá-3 ?
+- Non. Les poids de Sabiá-3 ne sont pas publiés. L\'option ouverte de Maritaca AI est S5 Nano sur [huggingface.co/maritaca-ai/S5-nano](https://huggingface.co/maritaca-ai/S5-nano) ; l\'ancien Sabiá-7B est réservé à la recherche.
+- Qwen3 gère-t-il le portugais brésilien et européen ?
+- Il peut écrire les deux. Nommez la variante dans le prompt, par exemple "português do Brasil", et vérifiez les formes en você et le vocabulaire brésilien.
+- Llama 3.1 est-il bon en portugais ?
+- Le portugais est l\'une des huit langues que Meta prend officiellement en charge pour Llama 3.1. Le modèle 8B pèse 4.9 GB dans Ollama. Testez son style PT-BR avec vos prompts.
+- Comment installer Ollama pour le portugais brésilien ?
+- Installez Ollama depuis [ollama.com](https://ollama.com), puis exécutez `ollama run qwen3:8b`. Voir le [guide d\'installation d\'Ollama](/fr/local-llms/how-to-install-ollama).
+- Un LLM local aide-t-il à la conformité LGPD ?
+- Il peut aider : les prompts sont traités sur votre machine et ne partent pas chez un fournisseur cloud. Cela ne suffit pas à vous rendre conforme à la LGPD. Voir l\'[article sur la LGPD](/fr/local-llms/local-llm-lgpd-compliance-brazil-2026). Ceci ne constitue pas un conseil juridique.
+- PoETa v2 compte 44 tâches, dont 12 natives en portugais. Maritaca AI figure parmi ses auteurs. Des tests sur vos propres tâches en PT-BR restent nécessaires.
+- Qwen3 peut-il rédiger un portugais professionnel formel ?
+- Demandez-le explicitement avec "escreva em português formal do Brasil", puis relisez avant envoi.
+- Tucano est une famille de petits modèles ouverts en portugais créés par des chercheurs de l\'université de Bonn. [Tucano 2](https://arxiv.org/abs/2603.03543), de mars 2026, va de 0.5 à 3.7 milliards de paramètres.
+- Où trouver des locuteurs natifs du portugais brésilien pour évaluer les réponses d\'un LLM ?
+- Demandez d\'abord à des collègues ou clients brésiliens. Pour des évaluateurs rémunérés, Prolific propose des filtres de nationalité, de langue maternelle et de résidence. Donnez à tous la même grille et masquez les noms des modèles.
+- Ollama. "qwen3" — [ollama.com](https://ollama.com/library/qwen3) — Tailles de téléchargement Ollama
+- Ollama. "qwen3.5" — [ollama.com](https://ollama.com/library/qwen3.5) — Taille de téléchargement et nombre de langues
+- Ollama. "qwen3.8" — [ollama.com](https://ollama.com/library/qwen3.8) — Taille de téléchargement Ollama
+- Qwen Team. "Qwen3 Technical Report" — [arxiv.org](https://arxiv.org/abs/2505.09388) — 36 billions de tokens, jusqu\'à 119 langues
+- Qwen. "Qwen3.8-27B" — [huggingface.co](https://huggingface.co/Qwen/Qwen3.8-27B) — Fiche : modèle dense vision et langage
+- Meta. "Llama 3.1 8B Instruct" — [huggingface.co](https://huggingface.co/meta-llama/Llama-3.1-8B-Instruct) — Langues officielles
+- Google. "gemma-4-31B-it" — [huggingface.co](https://huggingface.co/google/gemma-4-31B-it) — Couverture linguistique
+- Maritaca AI. "S5-nano" — [huggingface.co](https://huggingface.co/maritaca-ai/S5-nano) — Fiche : licence, taille, chiffres de l\'éditeur
+- Maritaca AI. "S5-nano-GGUF" — [huggingface.co](https://huggingface.co/maritaca-ai/S5-nano-GGUF) — Fichiers GGUF et commandes
+- Maritaca AI. "Modelos" — [docs.maritaca.ai](https://docs.maritaca.ai/pt/modelos) — Gamme actuelle
+- Maritaca AI. "sabia-7b" — [huggingface.co](https://huggingface.co/maritaca-ai/sabia-7b) — Première génération, licence recherche
+- "PoETa v2" — [arxiv.org](https://arxiv.org/abs/2511.17808) — Benchmark en portugais
+- Assis de Moraes, G. (2026). UFF — [sol.sbc.org.br](https://sol.sbc.org.br/index.php/ctdiac/article/view/46005) — Étude d\'évaluation de la génération en PT-BR
+- "Tucano 2 Cool" — [arxiv.org](https://arxiv.org/abs/2603.03543) — Modèles Tucano 2
+- Prolific Help Center — [researcher-help.prolific.com](https://researcher-help.prolific.com/en/articles/445159-how-do-i-use-prolific-s-filters) — Filtres d\'évaluateurs
+- ブラジルポルトガル語向けローカルLLM：Ollamaで使うQwen3 8B、Maritacaのオープンウェイト版S5 Nano、Llama 3.1 8B。サイズ、導入、PT-BR品質テスト。
+- **自分のPCでブラジルポルトガル語を扱うなら、まずQwen3 8Bです。Ollamaでのダウンロードは5.2 GBで、最大119言語を含む36兆トークンで事前学習されたファミリーです。** ブラジル製のオープンウェイトモデルなら、Maritaca AIのS5 Nano（Q4_K_Mで2.8 GB、Apache 2.0）があります。Llama 3.1 8Bは公式対応8言語にポルトガル語を含みます。PromptQuorumはこれらのモデルをポルトガル語でベンチマークしていないため、ご自身のPT-BRタスクで試してください。
+- **まずQwen3 8B（`ollama run qwen3:8b`、5.2 GB）を試してください。ブラジル製のオープンモデルならMaritaca AIのS5 Nano（Q4_K_Mで2.8 GB）です。Llama 3.1 8Bはポルトガル語に公式対応する第3の選択肢です。Sabiá-3はダウンロードできるモデルではありません。**
+- まずQwen3 8Bがおすすめです。`ollama run qwen3:8b`で5.2 GB、最大119言語に対応するファミリーです。ブラジル製のオープンな選択肢では、Maritaca AIのS5 NanoがQ4_K_Mで2.8 GBです。PromptQuorumはこれらをポルトガル語でベンチマークしていません。
+- Qwen3 8B：実用的な最初の選択、Ollamaで5.2 GB
+- Maritaca S5 Nano：ブラジル発のオープンウェイト、2.8 GB
+- Llama 3.1 8B：ポルトガル語が公式対応言語、4.9 GB
+- **Qwen3 8B**は実用的な最初の選択です：`ollama run qwen3:8b`、5.2 GB
+- **Qwen3.5 9B**はより新しい選択肢です：6.6 GB、開発元は201言語対応としています（`ollama run qwen3.5:9b`）
+- VRAM 24 GBなら**Qwen3.8-27B**を試してください（`ollama run qwen3.8:27b`、18 GB）
+- **Maritaca S5 Nano**はブラジル発のオープンウェイトです（Apache 2.0、約40億パラメータ）
+- **Sabiá-3**とMaritacaの大型モデルはダウンロードできず、MaritacaのAPIで利用します
+- PT-BR品質は自分で確認してください：você/tu、ブラジルの語彙、文法
+- モデルはヨーロッパの語彙（arquivoではなくficheiro、telaではなくecrã）に寄ったり、ブラジルの読者がvocêを期待する場面でtuを使ったりします。自分のプロンプトで短く試すとすぐ分かります。
+- 確認すべきは3点です。開発元がポルトガル語対応を明記しているか、ポルトガル語の指示で調整されているか、自分のタスクでどう動くかです。
+- Qwen3は最大119の言語・方言を含む36兆トークンで事前学習されています。ブラジル企業のMaritaca AIはポルトガル語に重点を置いたモデルを開発しており、オープンウェイトのS5 Nanoもその一つです。
+- ブラジルポルトガル語では、Qwen3、Llama 3.1、MaritacaのS5 Nanoのようにポルトガル語対応が明記されたモデルを選び、自分のPT-BRプロンプトで試してください。
+- ポルトガル語には主にブラジル（PT-BR）とヨーロッパ（PT-PT）の2つの変種があり、語彙、文法、代名詞の使い方が異なります。ブラジルでは"você"が一般的で、ポルトガルでは"tu"がより多く使われます。"arquivo"（ファイル）と"tela"（画面）はブラジル、"ficheiro"と"ecrã"はヨーロッパの表現です。
+- サイズはOllamaライブラリまたはモデルカードのダウンロードサイズです。ポルトガル語対応は開発元の説明であり、PromptQuorumの品質評価ではありません。
+- `ollama run hf.co/maritaca-ai/S5-nano-GGUF:Q4_K_M`
+- Sabiá-3はダウンロードできる重みがないため、表に含めていません。[Maritacaのモデル一覧](https://docs.maritaca.ai/pt/modelos)では、現行ラインのオープンウェイトモデルとしてS5 Nanoが示されています。
+- ダウンロードサイズがメモリ使用量の全てではなく、コンテキスト分が加わります。以下はQ4量子化での目安です。
+- **VRAM 8 GB：** Qwen3 8B（5.2 GB）、Llama 3.1 8B（4.9 GB）、S5 Nano（2.8 GB）。Qwen3.5 9B（6.6 GB）は余裕が少ない
+- **VRAM 12 GB：** Qwen3 14B（9.3 GB）
+- **VRAM 16 GB：** 余裕のあるQwen3 14B、Gemma 3 12B
+- **VRAM 24 GB：** Qwen3.8-27B（18 GB）、短いコンテキストならGemma 4 31B（約20 GB）
+- **CPUのみ：** 小型モデルは動きますが低速です。対話用途の前に自分の環境で速度を測ってください
+- Maritaca S5 Nanoの実行方法（Sabiá-3ではない理由）
+- S5 NanoはMaritaca AIの小型オープンウェイトモデルです。約40億パラメータ、Qwen3.5-4Bベース、Apache 2.0で、ポルトガル語と英語向けです。[モデルカード](https://huggingface.co/maritaca-ai/S5-nano)をご覧ください。
+- Maritacaは、同社のポルトガル語ベンチマーク群（思考モード）でS5 Nanoが総合75.25、Qwen3.5-4Bが68.68と報告しています。開発元の数値であり、PromptQuorumはこのモデルをテストしていません。
+- Sabiá-3にはダウンロードできる重みがなく、MaritacaのAPIで提供されていました。第1世代の[Sabiá-7B](https://huggingface.co/maritaca-ai/sabia-7b)はダウンロードできますが、LLaMA 1ライセンスにより研究用途に限られます。
+- Ollama：`ollama run hf.co/maritaca-ai/S5-nano-GGUF:Q4_K_M`
+- llama.cpp：`llama-server -hf maritaca-ai/S5-nano-GGUF:Q4_K_M --jinja -c 32768 -ngl 99`
+- LM Studio：Hugging FaceのページからGGUFリポジトリを開く
+- Q4_K_Mファイル：2.8 GB、Q8_0ファイル：4.6 GB
+- 単一のベンチマークでPT-BRの品質は決まりません。UNICAMPとMaritaca AIの[PoETa v2](https://arxiv.org/abs/2511.17808)は44タスクで、うち12はもともとポルトガル語で作られたものです。自分のタスクでも試してください。
+- 注意すべき兆候：主語の"tu"、"arquivo"ではなく"ficheiro"、"tela"ではなく"ecrã"、英語の直訳調の表現、動詞活用の誤り。
+- **ビジネスメール：**「português formal do Brasil」で正式なメールを依頼し、"Prezado/a"、você形、ブラジルのビジネス語彙を確認
+- **語彙：**"Como se chama um arquivo de computador em português do Brasil?"と尋ね、"arquivo"と答えるか確認
+- **呼びかけ：**"Como você está?"で始め、返答がvocêを保つか確認
+- **法務文体：**短い契約条項を依頼し、ブラジルの法律ポルトガル語が分かる人に確認してもらう
+- **システムプロンプト：**"Responda em português do Brasil"のように変種を指定し、指定の有無で比較
+- まずは分野を知るブラジル人の同僚や顧客に依頼してください。有償の外部評価者には、[Prolific](https://researcher-help.prolific.com/en/articles/445159-how-do-i-use-prolific-s-filters)で国籍、第一言語、居住国のフィルターが使えます。国籍と第一言語は自己申告です。
+- 全員に同じ評価シートを配り、モデル名は伏せてください。[UFFの2026年の学位論文](https://sol.sbc.org.br/index.php/ctdiac/article/view/46005)では、PT-BRの文章生成を自動指標、LLM審査、人手評価を組み合わせて評価しています。
+- 正確さ、網羅性、分かりやすさ、ブラジルらしい自然さを別々に採点する
+- 評価者が見るプロンプトに個人情報や機密情報を入れない
+- 実用的な最初の選択はQwen3 8Bです（`ollama run qwen3:8b`、5.2 GB）。ブラジル製のオープンモデルはMaritaca AIのS5 Nanoです。PromptQuorumはどちらもポルトガル語でベンチマークしていないため、自分のタスクで比較してください。
+- S5 NanoやQwen3 8Bのような小型モデルは16 GB RAMの多くのノートPCで動きますが、CPUのみではGPUよりかなり低速です。お使いの端末で測ってください。
+- いいえ。Sabiá-3の重みは公開されていません。Maritaca AIのオープンな選択肢は[huggingface.co/maritaca-ai/S5-nano](https://huggingface.co/maritaca-ai/S5-nano)のS5 Nanoです。古いSabiá-7Bは研究用途のみです。
+- Qwen3はブラジルとヨーロッパのポルトガル語に対応できますか？
+- どちらも書けます。"português do Brasil"のようにプロンプトで指定し、você形とブラジルの語彙を確認してください。
+- Llama 3.1はポルトガル語に向いていますか？
+- ポルトガル語はMetaがLlama 3.1で公式対応する8言語の一つです。8BモデルはOllamaで4.9 GBです。PT-BRの文体は自分のプロンプトで確認してください。
+- ブラジルポルトガル語用にOllamaを入れるには？
+- [ollama.com](https://ollama.com)からインストールし、`ollama run qwen3:8b`を実行します。[Ollamaのインストールガイド](/ja/local-llms/how-to-install-ollama)もご覧ください。
+- 役立つ場合があります。プロンプトは自分の端末で処理され、クラウド事業者に送られません。ただし、それだけでLGPDに準拠するわけではありません。[LGPDの記事](/ja/local-llms/local-llm-lgpd-compliance-brazil-2026)をご覧ください。これは法的助言ではありません。
+- PoETa v2は44タスクで、うち12はポルトガル語で作られたものです。著者にはMaritaca AIも含まれます。自分のPT-BRタスクでの確認も必要です。
+- Qwen3は正式なビジネス向けポルトガル語を書けますか？
+- "escreva em português formal do Brasil"と明示的に依頼し、送信前に必ず確認してください。
+- Tucanoはボン大学の研究者による小型のオープンなポルトガル語モデル群です。2026年3月の[Tucano 2](https://arxiv.org/abs/2603.03543)は5億〜37億パラメータです。
+- LLM出力を評価するブラジルポルトガル語のネイティブはどこで見つかりますか？
+- まずブラジル人の同僚や顧客に依頼してください。有償の評価者にはProlificの国籍、第一言語、居住国フィルターが使えます。全員に同じ評価シートを配り、モデル名は伏せます。
+- Ollama. "qwen3" — [ollama.com](https://ollama.com/library/qwen3) — Ollamaのダウンロードサイズ
+- Ollama. "qwen3.5" — [ollama.com](https://ollama.com/library/qwen3.5) — ダウンロードサイズと言語数
+- Ollama. "qwen3.8" — [ollama.com](https://ollama.com/library/qwen3.8) — Ollamaのダウンロードサイズ
+- Qwen Team. "Qwen3 Technical Report" — [arxiv.org](https://arxiv.org/abs/2505.09388) — 36兆トークン、最大119言語
+- Qwen. "Qwen3.8-27B" — [huggingface.co](https://huggingface.co/Qwen/Qwen3.8-27B) — モデルカード：密な視覚言語モデル
+- Meta. "Llama 3.1 8B Instruct" — [huggingface.co](https://huggingface.co/meta-llama/Llama-3.1-8B-Instruct) — 公式対応言語
+- Google. "gemma-4-31B-it" — [huggingface.co](https://huggingface.co/google/gemma-4-31B-it) — 対応言語の範囲
+- Maritaca AI. "S5-nano" — [huggingface.co](https://huggingface.co/maritaca-ai/S5-nano) — モデルカード：ライセンス、サイズ、開発元の数値
+- Maritaca AI. "S5-nano-GGUF" — [huggingface.co](https://huggingface.co/maritaca-ai/S5-nano-GGUF) — GGUFファイルと実行コマンド
+- Maritaca AI. "Modelos" — [docs.maritaca.ai](https://docs.maritaca.ai/pt/modelos) — 現行モデル一覧
+- Maritaca AI. "sabia-7b" — [huggingface.co](https://huggingface.co/maritaca-ai/sabia-7b) — 第1世代、研究ライセンス
+- "PoETa v2" — [arxiv.org](https://arxiv.org/abs/2511.17808) — ポルトガル語ベンチマーク
+- Assis de Moraes, G. (2026). UFF — [sol.sbc.org.br](https://sol.sbc.org.br/index.php/ctdiac/article/view/46005) — PT-BR生成の評価研究
+- "Tucano 2 Cool" — [arxiv.org](https://arxiv.org/abs/2603.03543) — Tucano 2モデル
+- Prolific Help Center — [researcher-help.prolific.com](https://researcher-help.prolific.com/en/articles/445159-how-do-i-use-prolific-s-filters) — 評価者フィルター
+- 巴西葡萄牙语本地 LLM：用 Ollama 运行的 Qwen3 8B、Maritaca 开放权重的 S5 Nano、Llama 3.1 8B。下载大小、安装方法与 PT-BR 质量测试。
+- **想在自己的电脑上处理巴西葡萄牙语，可先用 Qwen3 8B：在 Ollama 中下载 5.2 GB，该系列基于涵盖多达 119 种语言的 36 万亿个 token 预训练。** 如需巴西开发的开放权重模型，可试 Maritaca AI 的 S5 Nano（Q4_K_M 为 2.8 GB，Apache 2.0）。Llama 3.1 8B 将葡萄牙语列为八种官方语言之一。PromptQuorum 未对这些模型做过葡萄牙语基准测试，请用你自己的 PT-BR 任务验证。
+- **先用 Qwen3 8B（`ollama run qwen3:8b`，下载 5.2 GB）。巴西开发的开放模型可选 Maritaca AI 的 S5 Nano（Q4_K_M 为 2.8 GB）。Llama 3.1 8B 是官方支持葡萄牙语的第三选择。Sabiá-3 不是可下载的模型。**
+- 先用 Qwen3 8B：`ollama run qwen3:8b` 下载 5.2 GB，该系列覆盖多达 119 种语言。巴西开发的开放选择是 Maritaca AI 的 S5 Nano，Q4_K_M 为 2.8 GB。PromptQuorum 未对这些模型做过葡萄牙语基准测试。
+- Qwen3 8B：实用的首选，Ollama 中 5.2 GB
+- Maritaca S5 Nano：巴西的开放权重，2.8 GB
+- Llama 3.1 8B：官方支持葡萄牙语，4.9 GB
+- **Qwen3 8B** 是实用的首选：`ollama run qwen3:8b`，下载 5.2 GB
+- **Qwen3.5 9B** 是较新的选择：6.6 GB，开发方称支持 201 种语言（`ollama run qwen3.5:9b`）
+- 24 GB 显存可试 **Qwen3.8-27B**（`ollama run qwen3.8:27b`，下载 18 GB）
+- **Maritaca S5 Nano** 是巴西的开放权重选择（Apache 2.0，约 40 亿参数）
+- **Sabiá-3** 和 Maritaca 的更大模型无法下载，需通过 Maritaca 的 API 使用
+- 请自行检验 PT-BR 质量：você/tu、巴西词汇和语法
+- 模型可能滑向欧洲葡萄牙语词汇（用 ficheiro 代替 arquivo，用 ecrã 代替 tela），或在巴西读者期待 você 时使用 tu。用自己的提示词简单测试即可发现。
+- 值得检查三点：开发方是否明确说明支持葡萄牙语、模型是否用葡萄牙语指令调优过，以及它在你任务上的表现。
+- Qwen3 基于涵盖多达 119 种语言和方言的 36 万亿个 token 预训练。巴西公司 Maritaca AI 开发专注葡萄牙语的模型，其中包括开放权重的 S5 Nano。
+- 处理巴西葡萄牙语，请选择明确支持葡萄牙语的模型，如 Qwen3、Llama 3.1 或 Maritaca 的 S5 Nano，并用自己的 PT-BR 提示词测试。
+- 葡萄牙语主要有巴西（PT-BR）和欧洲（PT-PT）两种变体，词汇、语法和代词用法不同。巴西常用"você"，葡萄牙更常用"tu"。"arquivo"（文件）和"tela"（屏幕）是巴西用法，"ficheiro"和"ecrã"是欧洲用法。
+- 大小为 Ollama 模型库或模型卡标注的下载大小。葡萄牙语支持为开发方的说明，并非 PromptQuorum 的质量评分。
+- `ollama run hf.co/maritaca-ai/S5-nano-GGUF:Q4_K_M`
+- Sabiá-3 没有可下载的权重，因此未列入表中。[Maritaca 的模型列表](https://docs.maritaca.ai/pt/modelos)将 S5 Nano 标为现有产品线中的开放权重模型。
+- 下载大小并不是全部内存占用，上下文还会额外占用。以下档位是 Q4 量化下的估计。
+- **8 GB 显存：** Qwen3 8B（5.2 GB）、Llama 3.1 8B（4.9 GB）、S5 Nano（2.8 GB）；Qwen3.5 9B（6.6 GB）较紧张
+- **12 GB 显存：** Qwen3 14B（9.3 GB）
+- **16 GB 显存：** Qwen3 14B 有余量；Gemma 3 12B
+- **24 GB 显存：** Qwen3.8-27B（18 GB）；短上下文下的 Gemma 4 31B（约 20 GB）
+- **仅 CPU：** 小模型可运行但较慢；做交互用途前请在自己的机器上测速
+- 如何运行 Maritaca S5 Nano（以及为什么不是 Sabiá-3）
+- S5 Nano 是 Maritaca AI 的小型开放权重模型：约 40 亿参数，基于 Qwen3.5-4B，Apache 2.0，支持葡萄牙语和英语。参见[模型卡](https://huggingface.co/maritaca-ai/S5-nano)。
+- Maritaca 报告称，S5 Nano 在其葡萄牙语测试集上（思考模式）总分 75.25，Qwen3.5-4B 为 68.68。这是开发方数据，PromptQuorum 未测试过该模型。
+- Sabiá-3 没有可下载的权重，此前通过 Maritaca 的 API 提供。第一代 [Sabiá-7B](https://huggingface.co/maritaca-ai/sabia-7b) 可下载，但其 LLaMA 1 许可仅限研究用途。
+- Ollama：`ollama run hf.co/maritaca-ai/S5-nano-GGUF:Q4_K_M`
+- llama.cpp：`llama-server -hf maritaca-ai/S5-nano-GGUF:Q4_K_M --jinja -c 32768 -ngl 99`
+- LM Studio：从 Hugging Face 页面打开 GGUF 仓库
+- Q4_K_M 文件 2.8 GB；Q8_0 文件 4.6 GB
+- 单一基准无法决定 PT-BR 质量。UNICAMP 与 Maritaca AI 的 [PoETa v2](https://arxiv.org/abs/2511.17808) 含 44 个任务，其中 12 个原生为葡萄牙语。同时请用自己的任务测试。
+- 警示信号：以"tu"作主语、用"ficheiro"代替"arquivo"、用"ecrã"代替"tela"、像英语直译的措辞、动词变位错误。
+- **商务邮件：** 要求用"português formal do Brasil"写正式邮件；检查"Prezado/a"、você 形式和巴西商务词汇
+- **词汇：** 提问"Como se chama um arquivo de computador em português do Brasil?"，应回答"arquivo"
+- **称呼：** 以"Como você está?"开头，检查回复是否保持 você
+- **法律语体：** 要求起草一条简短条款，并请熟悉巴西法律葡语的人审阅
+- **系统提示词：** 指明变体，如"Responda em português do Brasil"，比较有无该指令的结果
+- 先找熟悉业务的巴西同事或客户。如需付费外部评审，[Prolific](https://researcher-help.prolific.com/en/articles/445159-how-do-i-use-prolific-s-filters)可按国籍、第一语言和居住国筛选；国籍和第一语言由参与者自行申报。
+- 给所有评审同一份评分表并隐藏模型名称。[UFF 2026 年的一篇学位论文](https://sol.sbc.org.br/index.php/ctdiac/article/view/46005)结合自动指标、LLM 评判和人工评估来评价巴西葡萄牙语文本生成。
+- 实用的首选是 Qwen3 8B：`ollama run qwen3:8b`，下载 5.2 GB。巴西开发的开放模型是 Maritaca AI 的 S5 Nano。PromptQuorum 未对两者做过葡萄牙语基准测试，请用自己的任务比较。
+- S5 Nano 或 Qwen3 8B 这类小模型可在许多 16 GB 内存的笔记本上运行，但仅用 CPU 比 GPU 慢很多。请在自己的设备上实测。
+- 不可以。Sabiá-3 未公开权重。Maritaca AI 的开放选择是 [huggingface.co/maritaca-ai/S5-nano](https://huggingface.co/maritaca-ai/S5-nano) 上的 S5 Nano；较早的 Sabiá-7B 仅限研究用途。
+- 两种都能写。在提示词中指明变体，如"português do Brasil"，并检查 você 形式和巴西词汇。
+- 葡萄牙语是 Meta 为 Llama 3.1 官方支持的八种语言之一。8B 模型在 Ollama 中为 4.9 GB。请用自己的提示词检验 PT-BR 风格。
+- 从 [ollama.com](https://ollama.com) 安装 Ollama，然后运行 `ollama run qwen3:8b`。参见 [Ollama 安装指南](/zh/local-llms/how-to-install-ollama)。
+- 可能有帮助：提示词在你的设备上处理，不发送给云服务商。但这本身并不代表符合 LGPD。参见 [LGPD 文章](/zh/local-llms/local-llm-lgpd-compliance-brazil-2026)。本文不构成法律建议。
+- PoETa v2 含 44 个任务，其中 12 个原生为葡萄牙语。Maritaca AI 是其作者之一。仍需用自己的 PT-BR 任务测试。
+- 请明确要求"escreva em português formal do Brasil"，发送前先审阅结果。
+- Tucano 是波恩大学研究人员发布的一系列小型开放葡萄牙语模型。2026 年 3 月的 [Tucano 2](https://arxiv.org/abs/2603.03543) 参数量为 5 亿到 37 亿。
+- 先询问巴西同事或客户。付费评审可用 Prolific 的国籍、第一语言和居住国筛选。给所有人同一份评分表，并隐藏模型名称。
+- Ollama. "qwen3" — [ollama.com](https://ollama.com/library/qwen3) — Ollama 下载大小
+- Ollama. "qwen3.5" — [ollama.com](https://ollama.com/library/qwen3.5) — 下载大小与语言数
+- Ollama. "qwen3.8" — [ollama.com](https://ollama.com/library/qwen3.8) — Ollama 下载大小
+- Qwen Team. "Qwen3 Technical Report" — [arxiv.org](https://arxiv.org/abs/2505.09388) — 36 万亿个 token，多达 119 种语言
+- Qwen. "Qwen3.8-27B" — [huggingface.co](https://huggingface.co/Qwen/Qwen3.8-27B) — 模型卡：稠密视觉语言模型
+- Meta. "Llama 3.1 8B Instruct" — [huggingface.co](https://huggingface.co/meta-llama/Llama-3.1-8B-Instruct) — 官方支持语言
+- Google. "gemma-4-31B-it" — [huggingface.co](https://huggingface.co/google/gemma-4-31B-it) — 语言覆盖
+- Maritaca AI. "S5-nano" — [huggingface.co](https://huggingface.co/maritaca-ai/S5-nano) — 模型卡：许可、大小、开发方数据
+- Maritaca AI. "S5-nano-GGUF" — [huggingface.co](https://huggingface.co/maritaca-ai/S5-nano-GGUF) — GGUF 文件与运行命令
+- Maritaca AI. "Modelos" — [docs.maritaca.ai](https://docs.maritaca.ai/pt/modelos) — 现有模型列表
+- Maritaca AI. "sabia-7b" — [huggingface.co](https://huggingface.co/maritaca-ai/sabia-7b) — 第一代，研究许可
+- "PoETa v2" — [arxiv.org](https://arxiv.org/abs/2511.17808) — 葡萄牙语基准
+- Assis de Moraes, G. (2026). UFF — [sol.sbc.org.br](https://sol.sbc.org.br/index.php/ctdiac/article/view/46005) — PT-BR 文本生成评估研究
+- "Tucano 2 Cool" — [arxiv.org](https://arxiv.org/abs/2603.03543) — Tucano 2 模型
+- Prolific Help Center — [researcher-help.prolific.com](https://researcher-help.prolific.com/en/articles/445159-how-do-i-use-prolific-s-filters) — 评审筛选条件
+- LLMs locais para português do Brasil: Qwen3 8B no Ollama, S5 Nano aberto da Maritaca, Llama 3.1 8B. Tamanho do download, instalação e testes em PT-BR.
+- **Para português do Brasil no seu próprio computador, comece pelo Qwen3 8B: download de 5.2 GB no Ollama, de uma família pré-treinada com 36 trilhões de tokens em até 119 idiomas.** Se você quer um modelo de pesos abertos feito no Brasil, experimente o S5 Nano da Maritaca AI (2.8 GB em Q4_K_M, Apach
+- **Comece pelo Qwen3 8B (`ollama run qwen3:8b`, download de 5.2 GB). Como modelo aberto criado no Brasil, use o S5 Nano da Maritaca AI (2.8 GB em Q4_K_M). O Llama 3.1 8B é uma terceira opção com suporte oficial ao português. O Sabiá-3 não é um modelo para download.**
+- Como rodar o Maritaca S5 Nano
+- Encontrar avaliadores nativos
+- Comece pelo Qwen3 8B: download de 5.2 GB com `ollama run qwen3:8b`, de uma família que cobre até 119 idiomas. Como opção aberta feita no Brasil, o S5 Nano da Maritaca AI ocupa 2.8 GB em Q4_K_M. A PromptQuorum não fez benchmark desses modelos em português.
+- Qwen3 8B: primeira escolha prática, 5.2 GB no Ollama
+- Maritaca S5 Nano: pesos abertos do Brasil, 2.8 GB
+- Llama 3.1 8B: português é idioma oficial, 4.9 GB
+- O **Qwen3 8B** é uma primeira escolha prática: `ollama run qwen3:8b`, download de 5.2 GB
+- O **Qwen3.5 9B** é uma opção mais nova: 6.6 GB e 201 idiomas segundo o desenvolvedor (`ollama run qwen3.5:9b`)
+- Com 24 GB de VRAM, experimente o **Qwen3.8-27B** (`ollama run qwen3.8:27b`, download de 18 GB)
+- O **Maritaca S5 Nano** é a opção brasileira de pesos abertos (Apache 2.0, cerca de 4 bilhões de parâmetros)
+- O **Sabiá-3** e os modelos maiores da Maritaca não são baixáveis; são usados pela API da Maritaca
+- Teste você mesmo a qualidade em PT-BR: você/tu, vocabulário brasileiro e gramática
+- Um modelo pode escorregar para o vocabulário europeu (ficheiro em vez de arquivo, ecrã em vez de tela) ou usar tu onde o leitor brasileiro espera você. Um teste curto com os seus prompts mostra isso rápido.
+- Vale conferir três pontos: se o desenvolvedor documenta suporte ao português, se o modelo foi ajustado com instruções em português e como ele se sai nas suas tarefas.
+- O Qwen3 foi pré-treinado com 36 trilhões de tokens em até 119 idiomas e dialetos. A Maritaca AI, empresa brasileira, desenvolve modelos voltados ao português, entre eles o S5 Nano de pesos abertos.
+- Para o português do Brasil, escolha um modelo com suporte documentado ao português, como Qwen3, Llama 3.1 ou o S5 Nano da Maritaca, e teste com os seus próprios prompts em PT-BR.
+- O português tem duas variantes principais: brasileira (PT-BR) e europeia (PT-PT). Elas diferem em vocabulário, gramática e pronomes. "Você" é o usual no Brasil; "tu" é mais comum em Portugal. "Arquivo" e "tela" são brasileiros; "ficheiro" e "ecrã" são europeus.
+- LLMs locais para português do Brasil comparados
+- Os tamanhos são os de download na biblioteca do Ollama ou no cartão do modelo. O suporte ao português é o que o desenvolvedor declara, não uma nota de qualidade da PromptQuorum.
+- Português (segundo o desenvolvedor)
+- Português (segundo o desenvolvedor)
+- Português (segundo o desenvolvedor)
+- Português (segundo o desenvolvedor)
+- Português (segundo o desenvolvedor)
+- Português (segundo o desenvolvedor)
+- Português (segundo o desenvolvedor)
+- Pré-treino com 140+ idiomas
+- Português (segundo o desenvolvedor)
+- `ollama run hf.co/maritaca-ai/S5-nano-GGUF:Q4_K_M`
+- O Sabiá-3 não está na tabela porque não tem pesos para baixar. A [lista de modelos da Maritaca](https://docs.maritaca.ai/pt/modelos) indica o S5 Nano como o modelo de pesos abertos da linha atual.
+- Guia de VRAM para português do Brasil
+- O tamanho do download não é todo o uso de memória: a janela de contexto soma. Considere estas faixas como estimativas com quantização Q4.
+- **8 GB de VRAM:** Qwen3 8B (5.2 GB), Llama 3.1 8B (4.9 GB), S5 Nano (2.8 GB); o Qwen3.5 9B (6.6 GB) fica apertado
+- **12 GB de VRAM:** Qwen3 14B (9.3 GB)
+- **16 GB de VRAM:** Qwen3 14B com folga; Gemma 3 12B
+- **24 GB de VRAM:** Qwen3.8-27B (18 GB); Gemma 4 31B (cerca de 20 GB) com contexto curto
+- **Só CPU:** modelos pequenos rodam, mas devagar; meça a velocidade na sua máquina antes de planejar uso interativo
+- Como rodar o Maritaca S5 Nano (e por que não o Sabiá-3)
+- O S5 Nano é o modelo compacto de pesos abertos da Maritaca AI: cerca de 4 bilhões de parâmetros, baseado no Qwen3.5-4B, Apache 2.0, para português e inglês. Veja o [cartão do modelo](https://huggingface.co/maritaca-ai/S5-nano).
+- A Maritaca informa para o S5 Nano, no modo de raciocínio, total de 75.25 no seu conjunto de testes em português, contra 68.68 do Qwen3.5-4B. São números do fabricante; a PromptQuorum não testou o modelo.
+- O Sabiá-3 não tem pesos para download; era oferecido pela API da Maritaca. O [Sabiá-7B](https://huggingface.co/maritaca-ai/sabia-7b), da primeira geração, pode ser baixado, mas a licença LLaMA 1 o limita à pesquisa.
+- Ollama: `ollama run hf.co/maritaca-ai/S5-nano-GGUF:Q4_K_M`
+- llama.cpp: `llama-server -hf maritaca-ai/S5-nano-GGUF:Q4_K_M --jinja -c 32768 -ngl 99`
+- LM Studio: abra o repositório GGUF pela página do Hugging Face
+- Arquivo Q4_K_M: 2.8 GB; arquivo Q8_0: 4.6 GB
+- Como testar a qualidade em português do Brasil
+- Nenhum benchmark sozinho define a qualidade em português do Brasil. O [PoETa v2](https://arxiv.org/abs/2511.17808), da UNICAMP e da Maritaca AI, tem 44 tarefas, 12 delas criadas originalmente em português. Teste também as suas próprias tarefas.
+- Sinais de alerta: "tu" como sujeito, "ficheiro" em vez de "arquivo", "ecrã" em vez de "tela", frases com cara de inglês traduzido e formas verbais erradas.
+- **E-mail profissional:** peça um e-mail em "português formal do Brasil"; confira "Prezado/a", o uso de você e o vocabulário corporativo brasileiro
+- **Vocabulário:** pergunte "Como se chama um arquivo de computador em português do Brasil?" e espere "arquivo"
+- **Tratamento:** comece com "Como você está?" e veja se as respostas mantêm você
+- **Registro jurídico:** peça uma cláusula curta e peça a revisão de quem conhece o português jurídico do Brasil
+- **Prompt de sistema:** indique a variante, por exemplo "Responda em português do Brasil", e compare com e sem a instrução
+- Onde encontrar falantes nativos para avaliar respostas de LLM
+- Comece por colegas ou clientes brasileiros que conheçam o assunto. Para avaliadores externos pagos, o [Prolific](https://researcher-help.prolific.com/en/articles/445159-how-do-i-use-prolific-s-filters) permite filtrar por nacionalidade, primeira língua e país de residência; nacionalidade e língua sã
+- Dê a mesma ficha de avaliação a todos e esconda os nomes dos modelos. Uma [dissertação de 2026 na UFF](https://sol.sbc.org.br/index.php/ctdiac/article/view/46005) combinou métricas automáticas, um LLM como juiz e avaliação humana para geração de texto em português do Brasil.
+- Avalie separadamente correção, completude, clareza e naturalidade brasileira
+- Use pelo menos dois avaliadores por resposta e discuta as divergências
+- Não coloque dados pessoais ou confidenciais em prompts que os avaliadores verão
+- Uma primeira escolha prática é o Qwen3 8B: `ollama run qwen3:8b`, download de 5.2 GB. O S5 Nano da Maritaca AI é o modelo aberto feito no Brasil. A PromptQuorum não fez benchmark de nenhum dos dois em português; compare-os nas suas tarefas.
+- Modelos pequenos como S5 Nano ou Qwen3 8B rodam em muitos notebooks com 16 GB de RAM, mas só na CPU são bem mais lentos que em uma GPU. Meça no seu aparelho.
+- Não. O Sabiá-3 não tem pesos publicados. A opção aberta da Maritaca AI é o S5 Nano em [huggingface.co/maritaca-ai/S5-nano](https://huggingface.co/maritaca-ai/S5-nano); o antigo Sabiá-7B é só para pesquisa.
+- O Qwen3 lida com português do Brasil e de Portugal?
+- Ele consegue escrever os dois. Informe a variante no prompt, por exemplo "português do Brasil", e confira o uso de você e o vocabulário brasileiro.
+- O português é um dos oito idiomas que a Meta oferece oficialmente no Llama 3.1. O modelo 8B tem 4.9 GB no Ollama. Teste o estilo PT-BR com os seus prompts.
+- Como instalo o Ollama para usar português do Brasil?
+- Instale o Ollama em [ollama.com](https://ollama.com) e execute `ollama run qwen3:8b`. Veja o [guia de instalação do Ollama](/pt/local-llms/how-to-install-ollama).
+- Um LLM local ajuda na conformidade com a LGPD?
+- Pode ajudar: os prompts são processados na sua máquina e não vão para um provedor de nuvem. Isso sozinho não garante conformidade com a LGPD. Veja o [artigo sobre a LGPD](/pt/local-llms/local-llm-lgpd-compliance-brazil-2026). Isto não é aconselhamento jurídico.
+- O PoETa v2 tem 44 tarefas, 12 delas originais em português. A Maritaca AI está entre os autores. Testes com as suas tarefas em PT-BR continuam necessários.
+- O Qwen3 escreve português formal para negócios?
+- Peça explicitamente com "escreva em português formal do Brasil" e revise o resultado antes de enviar.
+- O Tucano é uma família de modelos abertos e pequenos em português, de pesquisadores da Universidade de Bonn. O [Tucano 2](https://arxiv.org/abs/2603.03543), de março de 2026, vai de 0.5 a 3.7 bilhões de parâmetros.
+- Onde encontrar falantes nativos de português do Brasil para avaliar respostas de LLM?
+- Pergunte primeiro a colegas ou clientes brasileiros. Para avaliadores pagos, o Prolific tem filtros de nacionalidade, primeira língua e residência. Dê a todos a mesma ficha e esconda os nomes dos modelos.
+- Ollama. "qwen3" — [ollama.com](https://ollama.com/library/qwen3) — Tamanhos de download no Ollama
+- Ollama. "qwen3.5" — [ollama.com](https://ollama.com/library/qwen3.5) — Tamanho do download e número de idiomas
+- Ollama. "qwen3.8" — [ollama.com](https://ollama.com/library/qwen3.8) — Tamanho do download no Ollama
+- Qwen Team. "Qwen3 Technical Report" — [arxiv.org](https://arxiv.org/abs/2505.09388) — 36 trilhões de tokens, até 119 idiomas
+- Qwen. "Qwen3.8-27B" — [huggingface.co](https://huggingface.co/Qwen/Qwen3.8-27B) — Cartão: modelo denso de visão e linguagem
+- Meta. "Llama 3.1 8B Instruct" — [huggingface.co](https://huggingface.co/meta-llama/Llama-3.1-8B-Instruct) — Idiomas oficiais
+- Google. "gemma-4-31B-it" — [huggingface.co](https://huggingface.co/google/gemma-4-31B-it) — Cobertura de idiomas
+- Maritaca AI. "S5-nano" — [huggingface.co](https://huggingface.co/maritaca-ai/S5-nano) — Cartão: licença, tamanho, números do fabricante
+- Maritaca AI. "S5-nano-GGUF" — [huggingface.co](https://huggingface.co/maritaca-ai/S5-nano-GGUF) — Arquivos GGUF e comandos
+- Maritaca AI. "Modelos" — [docs.maritaca.ai](https://docs.maritaca.ai/pt/modelos) — Linha atual de modelos
+- Maritaca AI. "sabia-7b" — [huggingface.co](https://huggingface.co/maritaca-ai/sabia-7b) — Primeira geração, licença de pesquisa
+- "PoETa v2" — [arxiv.org](https://arxiv.org/abs/2511.17808) — Benchmark em português
+- Assis de Moraes, G. (2026). UFF — [sol.sbc.org.br](https://sol.sbc.org.br/index.php/ctdiac/article/view/46005) — Estudo de avaliação de geração em PT-BR
+- "Tucano 2 Cool" — [arxiv.org](https://arxiv.org/abs/2603.03543) — Modelos Tucano 2
+- Prolific Help Center — [researcher-help.prolific.com](https://researcher-help.prolific.com/en/articles/445159-how-do-i-use-prolific-s-filters) — Filtros de avaliadores
+- نماذج LLM محلية للبرتغالية البرازيلية: Qwen3 8B عبر Ollama، وS5 Nano المفتوح من Maritaca، وLlama 3.1 8B. أحجام التنزيل والإعداد واختبار الجودة.
+- **للتعامل مع البرتغالية البرازيلية على حاسوبك، ابدأ بنموذج Qwen3 8B: تنزيل بحجم 5.2 GB في Ollama، من عائلة دُرّبت مسبقًا على 36 تريليون token تغطي حتى 119 لغة.** وإذا أردت نموذجًا مفتوح الأوزان من البرازيل فجرّب S5 Nano من Maritaca AI (2.8 GB بصيغة Q4_K_M، رخصة Apache 2.0). ويضم Llama 3.1 8B البرتغا
+- **ابدأ بـ Qwen3 8B (`ollama run qwen3:8b`، تنزيل 5.2 GB). وللنموذج المفتوح المطوَّر في البرازيل استخدم S5 Nano من Maritaca AI (2.8 GB بصيغة Q4_K_M). وLlama 3.1 8B خيار ثالث بدعم رسمي للبرتغالية. أما Sabiá-3 فليس نموذجًا قابلًا للتنزيل.**
+- كيف تشغّل Maritaca S5 Nano
+- العثور على مقيّمين من المتحدثين الأصليين
+- ابدأ بـ Qwen3 8B: تنزيل 5.2 GB بالأمر `ollama run qwen3:8b`، من عائلة تغطي حتى 119 لغة. والخيار المفتوح من البرازيل هو S5 Nano من Maritaca AI بحجم 2.8 GB بصيغة Q4_K_M. لم يختبر PromptQuorum هذه النماذج بمقاييس برتغالية.
+- Qwen3 8B: خيار أول عملي، 5.2 GB في Ollama
+- Maritaca S5 Nano: أوزان مفتوحة من البرازيل، 2.8 GB
+- Llama 3.1 8B: البرتغالية لغة رسمية فيه، 4.9 GB
+- **Qwen3 8B** خيار أول عملي: `ollama run qwen3:8b`، تنزيل 5.2 GB
+- **Qwen3.5 9B** خيار أحدث: 6.6 GB و201 لغة بحسب المطوِّر (`ollama run qwen3.5:9b`)
+- مع 24 GB من VRAM جرّب **Qwen3.8-27B** (`ollama run qwen3.8:27b`، تنزيل 18 GB)
+- **Maritaca S5 Nano** هو الخيار البرازيلي مفتوح الأوزان (Apache 2.0، نحو 4 مليارات معامل)
+- **Sabiá-3** ونماذج Maritaca الأكبر لا تُنزَّل، بل تُستخدم عبر API الخاصة بـ Maritaca
+- اختبر جودة PT-BR بنفسك: você/tu والمفردات البرازيلية والقواعد
+- قد ينزلق النموذج إلى المفردات الأوروبية (ficheiro بدل arquivo وecrã بدل tela) أو يستخدم tu حيث ينتظر القارئ البرازيلي você. اختبار قصير بمطالباتك يكشف ذلك بسرعة.
+- يستحق الأمر التحقق من ثلاث نقاط: هل يوثّق المطوِّر دعم البرتغالية، وهل ضُبط النموذج على تعليمات برتغالية، وكيف يؤدي في مهامك.
+- دُرّب Qwen3 مسبقًا على 36 تريليون token تغطي حتى 119 لغة ولهجة. وتطوّر الشركة البرازيلية Maritaca AI نماذج تركّز على البرتغالية، منها S5 Nano مفتوح الأوزان.
+- للبرتغالية البرازيلية اختر نموذجًا دعمه للبرتغالية موثَّق، مثل Qwen3 أو Llama 3.1 أو S5 Nano من Maritaca، ثم اختبره بمطالباتك بـ PT-BR.
+- للبرتغالية صيغتان رئيسيتان: البرازيلية (PT-BR) والأوروبية (PT-PT)، وتختلفان في المفردات والقواعد والضمائر. "Você" هي المعتادة في البرازيل و"tu" أكثر شيوعًا في البرتغال. "Arquivo" (ملف) و"tela" (شاشة) برازيليتان، و"ficheiro" و"ecrã" أوروبيتان.
+- مقارنة نماذج LLM المحلية للبرتغالية البرازيلية
+- الأحجام هي أحجام التنزيل من مكتبة Ollama أو بطاقة النموذج. ودعم البرتغالية هو ما يذكره المطوِّر، وليس تقييم جودة من PromptQuorum.
+- البرتغالية (بحسب المطوِّر)
+- البرتغالية (بحسب المطوِّر)
+- البرتغالية (بحسب المطوِّر)
+- البرتغالية (بحسب المطوِّر)
+- البرتغالية (بحسب المطوِّر)
+- غير مذكور في بطاقة النموذج
+- البرتغالية (بحسب المطوِّر)
+- البرتغالية (بحسب المطوِّر)
+- البرتغالية (بحسب المطوِّر)
+- `ollama run hf.co/maritaca-ai/S5-nano-GGUF:Q4_K_M`
+- لا يظهر Sabiá-3 في الجدول لأنه بلا أوزان قابلة للتنزيل. وتذكر [قائمة نماذج Maritaca](https://docs.maritaca.ai/pt/modelos) أن S5 Nano هو النموذج مفتوح الأوزان في تشكيلتها الحالية.
+- حجم التنزيل ليس كل استهلاك الذاكرة، إذ تضاف إليه نافذة السياق. اعتبر هذه الفئات تقديرات مع تكميم Q4.
+- **8 GB من VRAM:** Qwen3 8B (5.2 GB) وLlama 3.1 8B (4.9 GB) وS5 Nano (2.8 GB)؛ أما Qwen3.5 9B (6.6 GB) فهامشه ضيق
+- **12 GB من VRAM:** Qwen3 14B (9.3 GB)
+- **16 GB من VRAM:** Qwen3 14B بهامش مريح؛ Gemma 3 12B
+- **24 GB من VRAM:** Qwen3.8-27B (18 GB)؛ وGemma 4 31B (نحو 20 GB) بسياق قصير
+- **CPU فقط:** النماذج الصغيرة تعمل لكن ببطء؛ قِس السرعة على جهازك قبل الاعتماد عليها تفاعليًا
+- كيف تشغّل Maritaca S5 Nano (ولماذا ليس Sabiá-3)
+- S5 Nano هو النموذج المدمج مفتوح الأوزان من Maritaca AI: نحو 4 مليارات معامل، مبني على Qwen3.5-4B، برخصة Apache 2.0، للبرتغالية والإنجليزية. راجع [بطاقة النموذج](https://huggingface.co/maritaca-ai/S5-nano).
+- تُعلن Maritaca أن S5 Nano في وضع التفكير يحقق مجموع 75.25 في اختباراتها البرتغالية مقابل 68.68 لـ Qwen3.5-4B. هذه أرقام الشركة، ولم يختبر PromptQuorum النموذج.
+- ليس لـ Sabiá-3 أوزان قابلة للتنزيل، وكان متاحًا عبر API الخاصة بـ Maritaca. أما [Sabiá-7B](https://huggingface.co/maritaca-ai/sabia-7b) من الجيل الأول فيمكن تنزيله، لكن رخصة LLaMA 1 تقصره على البحث.
+- Ollama: `ollama run hf.co/maritaca-ai/S5-nano-GGUF:Q4_K_M`
+- llama.cpp: `llama-server -hf maritaca-ai/S5-nano-GGUF:Q4_K_M --jinja -c 32768 -ngl 99`
+- LM Studio: افتح مستودع GGUF من صفحة Hugging Face
+- ملف Q4_K_M: ‏2.8 GB؛ ملف Q8_0: ‏4.6 GB
+- كيف تختبر جودة البرتغالية البرازيلية
+- لا يحسم مقياس واحد جودة PT-BR. يضم [PoETa v2](https://arxiv.org/abs/2511.17808) من UNICAMP وMaritaca AI ‏44 مهمة، منها 12 مكتوبة أصلًا بالبرتغالية. واختبر أيضًا مهامك الخاصة.
+- علامات التحذير: "tu" فاعلًا، و"ficheiro" بدل "arquivo"، و"ecrã" بدل "tela"، وصياغة تشبه الترجمة من الإنجليزية، وتصريفات خاطئة.
+- **رسالة عمل:** اطلب رسالة رسمية بـ "português formal do Brasil" وتحقق من "Prezado/a" وصيغة você ومفردات الأعمال البرازيلية
+- **المفردات:** اسأل "Como se chama um arquivo de computador em português do Brasil?" وتوقّع "arquivo"
+- **صيغة المخاطبة:** ابدأ بـ "Como você está?" وتحقق من استمرار استخدام você
+- **اللغة القانونية:** اطلب بندًا قصيرًا ودع من يعرف البرتغالية القانونية البرازيلية يراجعه
+- **مطالبة النظام:** حدّد الصيغة، مثل "Responda em português do Brasil"، وقارن النتائج معها ومن دونها
+- أين تجد متحدثين أصليين لتقييم مخرجات LLM
+- ابدأ بزملاء أو عملاء برازيليين يعرفون المجال. وللمقيّمين الخارجيين المدفوعين، يتيح [Prolific](https://researcher-help.prolific.com/en/articles/445159-how-do-i-use-prolific-s-filters) التصفية بحسب الجنسية واللغة الأولى وبلد الإقامة؛ الجنسية واللغة يصرّح بهما المشارك.
+- أعطِ الجميع بطاقة التقييم نفسها وأخفِ أسماء النماذج. وقد جمعت [رسالة جامعية في UFF عام 2026](https://sol.sbc.org.br/index.php/ctdiac/article/view/46005) بين المقاييس الآلية وحَكَم من نوع LLM والتقييم البشري لتوليد النصوص بالبرتغالية البرازيلية.
+- قيّم الصحة والاكتمال والوضوح والطابع البرازيلي الطبيعي كلًّا على حدة
+- استعن بمقيّمَين على الأقل لكل إجابة وناقش مواضع الخلاف
+- لا تضع بيانات شخصية أو سرية في مطالبات سيراها المقيّمون
+- ما أفضل نموذج LLM محلي للبرتغالية البرازيلية في 2026؟
+- خيار أول عملي هو Qwen3 8B: `ollama run qwen3:8b`، تنزيل 5.2 GB. وS5 Nano من Maritaca AI هو النموذج المفتوح المطوَّر في البرازيل. لم يختبر PromptQuorum أيًّا منهما بمقاييس برتغالية، فقارنهما على مهامك.
+- هل أستطيع تشغيل نماذج محلية على حاسوب محمول عادي؟
+- تعمل النماذج الصغيرة مثل S5 Nano أو Qwen3 8B على كثير من الأجهزة بذاكرة 16 GB، لكنها على CPU وحده أبطأ بكثير من GPU. قِس ذلك على جهازك.
+- لا. لم تُنشر أوزان Sabiá-3. الخيار المفتوح من Maritaca AI هو S5 Nano على [huggingface.co/maritaca-ai/S5-nano](https://huggingface.co/maritaca-ai/S5-nano)؛ أما Sabiá-7B الأقدم فللبحث فقط.
+- هل يتعامل Qwen3 مع البرتغالية البرازيلية والأوروبية؟
+- يمكنه كتابة الصيغتين. حدّد الصيغة في المطالبة، مثل "português do Brasil"، وتحقق من صيغة você والمفردات البرازيلية.
+- هل Llama 3.1 مناسب للبرتغالية؟
+- البرتغالية إحدى اللغات الثماني التي تدعمها Meta رسميًا في Llama 3.1. حجم نموذج 8B في Ollama هو 4.9 GB. اختبر أسلوب PT-BR بمطالباتك.
+- ثبّت Ollama من [ollama.com](https://ollama.com) ثم شغّل `ollama run qwen3:8b`. راجع [دليل تثبيت Ollama](/ar/local-llms/how-to-install-ollama).
+- هل يساعد LLM المحلي في الامتثال لـ LGPD؟
+- قد يساعد: تُعالج المطالبات على جهازك ولا تُرسل إلى مزود سحابي. لكن ذلك وحده لا يجعلك ممتثلًا لـ LGPD. راجع [مقال LGPD](/ar/local-llms/local-llm-lgpd-compliance-brazil-2026). هذا ليس استشارة قانونية.
+- ما المقياس الذي يختبر نماذج LLM بالبرتغالية؟
+- يضم PoETa v2 ‏44 مهمة، منها 12 أصلية بالبرتغالية، وMaritaca AI من مؤلفيه. ويبقى الاختبار على مهامك بـ PT-BR ضروريًا.
+- هل يستطيع Qwen3 كتابة برتغالية أعمال رسمية؟
+- اطلبها صراحة بعبارة "escreva em português formal do Brasil" وراجع النتيجة قبل إرسالها.
+- Tucano عائلة نماذج برتغالية صغيرة مفتوحة من باحثين في جامعة Bonn. ويتراوح [Tucano 2](https://arxiv.org/abs/2603.03543) الصادر في مارس 2026 بين 0.5 و3.7 مليار معامل.
+- أين أجد متحدثين أصليين بالبرتغالية البرازيلية لتقييم مخرجات LLM؟
+- اسأل أولًا زملاء أو عملاء برازيليين. وللمقيّمين المدفوعين يوفر Prolific مرشحات الجنسية واللغة الأولى والإقامة. أعطِ الجميع بطاقة التقييم نفسها وأخفِ أسماء النماذج.
+- Ollama. "qwen3" — [ollama.com](https://ollama.com/library/qwen3) — أحجام التنزيل في Ollama
+- Ollama. "qwen3.5" — [ollama.com](https://ollama.com/library/qwen3.5) — حجم التنزيل وعدد اللغات
+- Ollama. "qwen3.8" — [ollama.com](https://ollama.com/library/qwen3.8) — حجم التنزيل في Ollama
+- Qwen Team. "Qwen3 Technical Report" — [arxiv.org](https://arxiv.org/abs/2505.09388) — 36 تريليون token وحتى 119 لغة
+- Qwen. "Qwen3.8-27B" — [huggingface.co](https://huggingface.co/Qwen/Qwen3.8-27B) — بطاقة النموذج: نموذج رؤية ولغة كثيف
+- Meta. "Llama 3.1 8B Instruct" — [huggingface.co](https://huggingface.co/meta-llama/Llama-3.1-8B-Instruct) — اللغات الرسمية
+- Google. "gemma-4-31B-it" — [huggingface.co](https://huggingface.co/google/gemma-4-31B-it) — التغطية اللغوية
+- Maritaca AI. "S5-nano" — [huggingface.co](https://huggingface.co/maritaca-ai/S5-nano) — بطاقة النموذج: الرخصة والحجم وأرقام الشركة
+- Maritaca AI. "S5-nano-GGUF" — [huggingface.co](https://huggingface.co/maritaca-ai/S5-nano-GGUF) — ملفات GGUF وأوامر التشغيل
+- Maritaca AI. "Modelos" — [docs.maritaca.ai](https://docs.maritaca.ai/pt/modelos) — تشكيلة النماذج الحالية
+- Maritaca AI. "sabia-7b" — [huggingface.co](https://huggingface.co/maritaca-ai/sabia-7b) — الجيل الأول، رخصة بحثية
+- "PoETa v2" — [arxiv.org](https://arxiv.org/abs/2511.17808) — مقياس برتغالي
+- Assis de Moraes, G. (2026). UFF — [sol.sbc.org.br](https://sol.sbc.org.br/index.php/ctdiac/article/view/46005) — دراسة تقييم للتوليد بـ PT-BR
+- "Tucano 2 Cool" — [arxiv.org](https://arxiv.org/abs/2603.03543) — نماذج Tucano 2
+- Prolific Help Center — [researcher-help.prolific.com](https://researcher-help.prolific.com/en/articles/445159-how-do-i-use-prolific-s-filters) — مرشحات المقيّمين
+- 브라질 포르투갈어용 로컬 LLM: Ollama의 Qwen3 8B, Maritaca의 오픈 웨이트 S5 Nano, Llama 3.1 8B. 다운로드 크기, 설치 방법, PT-BR 품질 테스트.
+- **내 컴퓨터에서 브라질 포르투갈어를 다루려면 Qwen3 8B로 시작하십시오. Ollama 다운로드 크기는 5.2 GB이며, 최대 119개 언어를 아우르는 36조 token으로 사전 학습된 제품군입니다.** 브라질에서 만든 오픈 웨이트 모델로는 Maritaca AI의 S5 Nano(Q4_K_M 2.8 GB, Apache 2.0)가 있습니다. Llama 3.1 8B는 공식 8개 언어에 포르투갈어를 포함합니다. PromptQuorum은 이 모델들을 포르투갈어로 벤치마크하지 않았으므로 직접 PT-BR 작업으로 확인하시기 바랍니다.
+- **Qwen3 8B(`ollama run qwen3:8b`, 5.2 GB)로 시작하십시오. 브라질에서 개발한 오픈 모델은 Maritaca AI의 S5 Nano(Q4_K_M 2.8 GB)입니다. Llama 3.1 8B는 포르투갈어를 공식 지원하는 세 번째 선택지입니다. Sabiá-3는 다운로드할 수 있는 모델이 아닙니다.**
+- Qwen3 8B로 시작하십시오. `ollama run qwen3:8b`로 5.2 GB를 받으며, 제품군은 최대 119개 언어를 다룹니다. 브라질에서 만든 오픈 선택지는 Maritaca AI의 S5 Nano(Q4_K_M 2.8 GB)입니다. PromptQuorum은 이 모델들을 포르투갈어로 벤치마크하지 않았습니다.
+- Qwen3 8B: 실용적인 첫 선택, Ollama 5.2 GB
+- Maritaca S5 Nano: 브라질의 오픈 웨이트, 2.8 GB
+- Llama 3.1 8B: 포르투갈어 공식 지원, 4.9 GB
+- **Qwen3 8B**는 실용적인 첫 선택입니다: `ollama run qwen3:8b`, 5.2 GB
+- **Qwen3.5 9B**는 더 새로운 선택지입니다: 6.6 GB, 개발사 기준 201개 언어(`ollama run qwen3.5:9b`)
+- VRAM 24 GB라면 **Qwen3.8-27B**를 시험해 보십시오(`ollama run qwen3.8:27b`, 18 GB)
+- **Maritaca S5 Nano**는 브라질의 오픈 웨이트 선택지입니다(Apache 2.0, 약 40억 파라미터)
+- **Sabiá-3**와 Maritaca의 대형 모델은 다운로드할 수 없으며 Maritaca API로 사용합니다
+- PT-BR 품질은 직접 확인하십시오: você/tu, 브라질 어휘, 문법
+- 모델이 유럽식 어휘(arquivo 대신 ficheiro, tela 대신 ecrã)를 쓰거나 브라질 독자가 você를 기대하는 곳에서 tu를 쓸 수 있습니다. 직접 만든 프롬프트로 짧게 시험하면 바로 드러납니다.
+- 세 가지를 확인할 만합니다. 개발사가 포르투갈어 지원을 명시하는지, 포르투갈어 지시문으로 튜닝했는지, 내 작업에서 어떻게 동작하는지입니다.
+- Qwen3는 최대 119개 언어와 방언을 아우르는 36조 token으로 사전 학습되었습니다. 브라질 기업 Maritaca AI는 포르투갈어에 중점을 둔 모델을 개발하며, 오픈 웨이트 S5 Nano도 그중 하나입니다.
+- 브라질 포르투갈어에는 Qwen3, Llama 3.1, Maritaca의 S5 Nano처럼 포르투갈어 지원이 문서화된 모델을 고르고, 직접 만든 PT-BR 프롬프트로 시험하십시오.
+- 포르투갈어에는 브라질식(PT-BR)과 유럽식(PT-PT)의 두 가지 주요 변형이 있으며 어휘, 문법, 대명사 사용이 다릅니다. 브라질에서는 "você"가 일반적이고 포르투갈에서는 "tu"가 더 흔합니다. "arquivo"(파일)와 "tela"(화면)는 브라질식, "ficheiro"와 "ecrã"는 유럽식입니다.
+- 크기는 Ollama 라이브러리 또는 모델 카드의 다운로드 크기입니다. 포르투갈어 지원은 개발사의 설명이며 PromptQuorum의 품질 평가가 아닙니다.
+- `ollama run hf.co/maritaca-ai/S5-nano-GGUF:Q4_K_M`
+- Sabiá-3는 다운로드할 가중치가 없어 표에서 제외했습니다. [Maritaca 모델 목록](https://docs.maritaca.ai/pt/modelos)은 S5 Nano를 현재 라인업의 오픈 웨이트 모델로 안내합니다.
+- 다운로드 크기가 전체 메모리 사용량은 아니며 컨텍스트가 더해집니다. 아래 구간은 Q4 양자화 기준의 추정치입니다.
+- **VRAM 8 GB:** Qwen3 8B(5.2 GB), Llama 3.1 8B(4.9 GB), S5 Nano(2.8 GB). Qwen3.5 9B(6.6 GB)는 빠듯합니다
+- **VRAM 12 GB:** Qwen3 14B(9.3 GB)
+- **VRAM 16 GB:** 여유 있는 Qwen3 14B, Gemma 3 12B
+- **VRAM 24 GB:** Qwen3.8-27B(18 GB), 짧은 컨텍스트의 Gemma 4 31B(약 20 GB)
+- **CPU 전용:** 소형 모델은 동작하지만 느립니다. 대화형으로 쓰기 전에 본인 장비에서 속도를 측정하십시오
+- Maritaca S5 Nano 실행 방법 (Sabiá-3가 아닌 이유)
+- S5 Nano는 Maritaca AI의 소형 오픈 웨이트 모델입니다. 약 40억 파라미터, Qwen3.5-4B 기반, Apache 2.0이며 포르투갈어와 영어를 지원합니다. [모델 카드](https://huggingface.co/maritaca-ai/S5-nano)를 참고하십시오.
+- Maritaca는 자사 포르투갈어 벤치마크(사고 모드)에서 S5 Nano가 총점 75.25, Qwen3.5-4B가 68.68이라고 발표했습니다. 개발사 수치이며 PromptQuorum은 이 모델을 테스트하지 않았습니다.
+- Sabiá-3는 다운로드할 수 있는 가중치가 없으며 Maritaca API로 제공되었습니다. 1세대 [Sabiá-7B](https://huggingface.co/maritaca-ai/sabia-7b)는 받을 수 있지만 LLaMA 1 라이선스에 따라 연구용으로 제한됩니다.
+- Ollama: `ollama run hf.co/maritaca-ai/S5-nano-GGUF:Q4_K_M`
+- llama.cpp: `llama-server -hf maritaca-ai/S5-nano-GGUF:Q4_K_M --jinja -c 32768 -ngl 99`
+- LM Studio: Hugging Face 페이지에서 GGUF 저장소 열기
+- Q4_K_M 파일 2.8 GB, Q8_0 파일 4.6 GB
+- 벤치마크 하나로 PT-BR 품질을 판단할 수는 없습니다. UNICAMP와 Maritaca AI의 [PoETa v2](https://arxiv.org/abs/2511.17808)는 44개 과제로 구성되며 그중 12개는 처음부터 포르투갈어로 작성되었습니다. 직접 만든 과제로도 시험하십시오.
+- 경고 신호: 주어로 쓴 "tu", "arquivo" 대신 "ficheiro", "tela" 대신 "ecrã", 영어 번역투, 잘못된 동사 활용.
+- **업무 이메일:** "português formal do Brasil"로 격식 있는 메일을 요청하고 "Prezado/a", você 형태, 브라질 비즈니스 어휘를 확인
+- **어휘:** "Como se chama um arquivo de computador em português do Brasil?"라고 묻고 "arquivo"가 나오는지 확인
+- **호칭:** "Como você está?"로 시작해 답변이 você를 유지하는지 확인
+- **법률 문체:** 짧은 계약 조항을 요청하고 브라질 법률 포르투갈어를 아는 사람에게 검토를 받기
+- **시스템 프롬프트:** "Responda em português do Brasil"처럼 변형을 지정하고 지정 전후를 비교
+- 먼저 해당 분야를 아는 브라질 동료나 고객에게 요청하십시오. 유료 외부 평가자가 필요하면 [Prolific](https://researcher-help.prolific.com/en/articles/445159-how-do-i-use-prolific-s-filters)에서 국적, 제1언어, 거주국으로 필터링할 수 있습니다. 국적과 제1언어는 자기 보고 정보입니다.
+- 모든 평가자에게 같은 평가표를 주고 모델 이름은 가리십시오. [2026년 UFF 학위 논문](https://sol.sbc.org.br/index.php/ctdiac/article/view/46005)은 브라질 포르투갈어 텍스트 생성을 자동 지표, LLM 심사, 사람 평가를 결합해 평가했습니다.
+- 정확성, 완결성, 명료성, 브라질식 자연스러움을 따로 채점
+- 답변마다 최소 두 명이 평가하고 의견이 갈리는 사례를 검토
+- 평가자가 보게 될 프롬프트에 개인정보나 기밀을 넣지 않기
+- 2026년 브라질 포르투갈어에 가장 좋은 로컬 LLM은 무엇입니까?
+- 실용적인 첫 선택은 Qwen3 8B입니다(`ollama run qwen3:8b`, 5.2 GB). 브라질에서 만든 오픈 모델은 Maritaca AI의 S5 Nano입니다. PromptQuorum은 두 모델 모두 포르투갈어로 벤치마크하지 않았으므로 직접 비교하십시오.
+- S5 Nano나 Qwen3 8B 같은 소형 모델은 RAM 16 GB 노트북 다수에서 실행되지만, CPU만 쓰면 GPU보다 훨씬 느립니다. 본인 장비에서 측정하십시오.
+- 아니요. Sabiá-3의 가중치는 공개되지 않았습니다. Maritaca AI의 오픈 선택지는 [huggingface.co/maritaca-ai/S5-nano](https://huggingface.co/maritaca-ai/S5-nano)의 S5 Nano이며, 이전 모델 Sabiá-7B는 연구용입니다.
+- Qwen3는 브라질식과 유럽식 포르투갈어를 모두 다룹니까?
+- 두 가지 모두 작성할 수 있습니다. 프롬프트에 "português do Brasil"처럼 지정하고 você 형태와 브라질 어휘를 확인하십시오.
+- 포르투갈어는 Meta가 Llama 3.1에서 공식 지원하는 8개 언어 중 하나입니다. 8B 모델은 Ollama에서 4.9 GB입니다. PT-BR 문체는 직접 시험하십시오.
+- 브라질 포르투갈어용으로 Ollama를 어떻게 설치합니까?
+- [ollama.com](https://ollama.com)에서 설치한 뒤 `ollama run qwen3:8b`를 실행합니다. [Ollama 설치 가이드](/ko/local-llms/how-to-install-ollama)를 참고하십시오.
+- 로컬 LLM이 LGPD 준수에 도움이 됩니까?
+- 도움이 될 수 있습니다. 프롬프트가 내 기기에서 처리되고 클라우드 업체로 전송되지 않습니다. 다만 그것만으로 LGPD를 준수하게 되는 것은 아닙니다. [LGPD 글](/ko/local-llms/local-llm-lgpd-compliance-brazil-2026)을 참고하십시오. 이는 법률 자문이 아닙니다.
+- 포르투갈어 LLM을 평가하는 벤치마크는 무엇입니까?
+- PoETa v2는 44개 과제이며 12개는 원래 포르투갈어로 작성되었습니다. Maritaca AI도 저자에 포함됩니다. 직접 만든 PT-BR 과제 시험도 필요합니다.
+- Qwen3로 격식 있는 업무용 포르투갈어를 쓸 수 있습니까?
+- "escreva em português formal do Brasil"라고 명확히 요청하고 보내기 전에 결과를 검토하십시오.
+- Tucano는 Bonn 대학교 연구자들이 만든 소형 오픈 포르투갈어 모델군입니다. 2026년 3월의 [Tucano 2](https://arxiv.org/abs/2603.03543)는 5억~37억 파라미터입니다.
+- LLM 출력을 평가할 브라질 포르투갈어 원어민은 어디서 찾습니까?
+- 먼저 브라질 동료나 고객에게 문의하십시오. 유료 평가자는 Prolific의 국적, 제1언어, 거주국 필터를 사용할 수 있습니다. 모두에게 같은 평가표를 주고 모델 이름은 가립니다.
+- Ollama. "qwen3" — [ollama.com](https://ollama.com/library/qwen3) — Ollama 다운로드 크기
+- Ollama. "qwen3.5" — [ollama.com](https://ollama.com/library/qwen3.5) — 다운로드 크기와 언어 수
+- Ollama. "qwen3.8" — [ollama.com](https://ollama.com/library/qwen3.8) — Ollama 다운로드 크기
+- Qwen Team. "Qwen3 Technical Report" — [arxiv.org](https://arxiv.org/abs/2505.09388) — 36조 token, 최대 119개 언어
+- Qwen. "Qwen3.8-27B" — [huggingface.co](https://huggingface.co/Qwen/Qwen3.8-27B) — 모델 카드: 밀집 비전-언어 모델
+- Meta. "Llama 3.1 8B Instruct" — [huggingface.co](https://huggingface.co/meta-llama/Llama-3.1-8B-Instruct) — 공식 지원 언어
+- Google. "gemma-4-31B-it" — [huggingface.co](https://huggingface.co/google/gemma-4-31B-it) — 언어 범위
+- Maritaca AI. "S5-nano" — [huggingface.co](https://huggingface.co/maritaca-ai/S5-nano) — 모델 카드: 라이선스, 크기, 개발사 수치
+- Maritaca AI. "S5-nano-GGUF" — [huggingface.co](https://huggingface.co/maritaca-ai/S5-nano-GGUF) — GGUF 파일과 실행 명령
+- Maritaca AI. "Modelos" — [docs.maritaca.ai](https://docs.maritaca.ai/pt/modelos) — 현재 모델 라인업
+- Maritaca AI. "sabia-7b" — [huggingface.co](https://huggingface.co/maritaca-ai/sabia-7b) — 1세대, 연구용 라이선스
+- "PoETa v2" — [arxiv.org](https://arxiv.org/abs/2511.17808) — 포르투갈어 벤치마크
+- Assis de Moraes, G. (2026). UFF — [sol.sbc.org.br](https://sol.sbc.org.br/index.php/ctdiac/article/view/46005) — PT-BR 생성 평가 연구
+- "Tucano 2 Cool" — [arxiv.org](https://arxiv.org/abs/2603.03543) — Tucano 2 모델
+- Prolific Help Center — [researcher-help.prolific.com](https://researcher-help.prolific.com/en/articles/445159-how-do-i-use-prolific-s-filters) — 평가자 필터
