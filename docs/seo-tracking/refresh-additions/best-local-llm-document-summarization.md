@@ -1,0 +1,166 @@
+
+## 2026-12-13 (vs origin/main)
+- <strong>Gemma 4 12B is the best starting point for local summarization on Ollama: it has a 256K context window, a 7.7–8.0 GB download and lists text summarization as an intended use.</strong> On a 24 GB GPU, Qwen3.8 27B and Gemma 4 31B (both 256K) are the larger options for long, dense documents. Ol
+- How to Summarize Text, PDFs and Transcripts
+- Best for 24 GB GPUs: Qwen3.8 27B or Gemma 4 31B — both 256K context; Google reports a higher long-context score for the 31B than for the 12B
+- <strong>Gemma 4 12B is the best starting point for local summarization: its Ollama tag (gemma4:12b) lists a 256K context window in a 7.7–8.0 GB download, and Google\'s model card names summaries of reports and research papers as an intended use.</strong> It is released under Apache 2.0 and is sized 
+- On a 24 GB GPU, step up to Qwen3.8 27B (qwen3.8:27b, 18 GB, 256K) or Gemma 4 31B (gemma4:31b, 19–20 GB, 256K). Google reports 66.4% for the 31B against 43.4% for the 12B on the MRCR v2 8-needle 128K long-context test, so the larger model is the safer choice for dense, multi-topic documents where the
+- Llama 3.1 8B (llama3.1:8b, 4.9 GB, 128K) still works for lightweight summarization on 8 GB machines, but it is an older model, released in 2024.
+- How to Summarize Text, PDFs and Transcripts with Ollama
+- <strong>Convert the document to plain text, then pipe it into ollama run together with an instruction that names the output format.</strong> The pdftotext tool from [Poppler](https://poppler.freedesktop.org/) converts PDFs with a text layer; scanned PDFs need OCR first. PromptQuorum has not tested t
+- State the length, the structure and what must be kept, and tell the model to use only information from the file. For meeting transcripts, ask for decisions, action items with owners and open questions instead of a general summary.
+- A low temperature makes output less random; it does not guarantee accuracy. In an interactive session, set it together with the context length before pasting the text.
+- # 1. PDF to text\npdftotext report.pdf report.txt\n\n# 2. summarize a file (start the server with a large enough OLLAMA_CONTEXT_LENGTH)\nollama run gemma4:12b "Summarize in 8 bullet points. Keep names, numbers and caveats. Use only information from the text." < report.txt\n\n# or set the values in a
+- No. Ollama lists qwen3:14b with a 40K context window; only qwen3:4b, qwen3:30b and qwen3:235b are listed at 256K. For long documents, use Gemma 4 12B or Qwen3.8 27B instead.
+- Gemma 4 E4B (gemma4:e4b, 128K, 6.6–9.5 GB) and Llama 3.1 8B (4.9 GB, 128K) are the options for 8 GB-class machines (check ollama ps for a CPU/GPU split); Gemma 4 E2B (gemma4:e2b, 128K) is smaller still. Once a model is downloaded, summarization runs without an internet connection.
+- Which Ollama model should I use to summarize a meeting transcript?
+- Start with gemma4:12b; on a 24 GB GPU try qwen3.8:27b or gemma4:31b. As an estimate, one hour of speech is about 9,000 English words or 12,000 tokens, which is above the 4K default, so raise the context length first. Ask for decisions, action items and open questions. PromptQuorum has not benchmarke
+- Which runtime should I use to summarize sensitive records privately?
+- Ollama is a simple start: its FAQ says it does not see your prompts or data when you run models locally (cloud models are processed remotely, so avoid cloud tags). llama.cpp gives finer control, and its llama-bench tool reports prompt-processing (prefill) and text-generation (decode) speed on your o
+- Can I use a local LLM with my own documents?
+- Yes. A single document that fits the context window can be piped or pasted in. For a folder of many files, use retrieval (RAG): an embedding model finds relevant passages and the chat model answers from them. That answers questions but is not a full summary of every file. See the embedding model gui
+- <strong>نموذج Gemma 4 12B هو أفضل نقطة بداية للتلخيص المحلي على Ollama: نافذة سياق 256K وتنزيل بحجم 7.7–8.0 GB، ويذكر تلخيص النصوص ضمن الاستخدامات المقصودة.</strong> على بطاقة 24 GB يتعامل Qwen3.8 27B وGemma 4 31B (كلاهما 256K) هما الخياران الأكبر للمستندات الطويلة الكثيفة. السياق الافتراضي في Ollam
+- كيفية تلخيص النصوص وملفات PDF والمحاضر
+- الأفضل لبطاقات 24 GB: Qwen3.8 27B أو Gemma 4 31B — كلاهما 256K، وتفيد Google بأن نتيجة 31B في السياق الطويل أعلى من نتيجة 12B
+- <strong>Gemma 4 12B هو أفضل نقطة بداية للتلخيص المحلي: وسمه في Ollama (gemma4:12b) يعرض نافذة سياق 256K في تنزيل بحجم 7.7–8.0 GB، وتذكر بطاقة النموذج من Google تلخيص التقارير والأوراق البحثية ضمن الاستخدامات المقصودة.</strong> يصدر برخصة Apache 2.0 وهو مناسب لأجهزة بذاكرة 12–16 GB بطول سياق معتدل.
+- على بطاقة 24 GB انتقل إلى Qwen3.8 27B (qwen3.8:27b، حجم 18 GB، سياق 256K) أو Gemma 4 31B (gemma4:31b، حجم 19–20 GB، سياق 256K). تفيد Google بنتيجة 66.4% للنموذج 31B مقابل 43.4% للنموذج 12B في اختبار السياق الطويل MRCR v2 8-needle 128K، لذا فالنموذج الأكبر هو الخيار الأكثر أمانًا للمستندات الكثيفة مت
+- لا يزال Llama 3.1 8B (llama3.1:8b، حجم 4.9 GB، سياق 128K) مناسبًا للتلخيص الخفيف على أجهزة 8 GB، لكنه نموذج أقدم صدر في 2024.
+- تلخيص نص باستخدام LLM محلي: النصوص وملفات PDF ومحاضر الاجتماعات
+- <strong>حوّل المستند إلى نص عادي، ثم مرّره إلى ollama run مع تعليمة تحدد شكل المخرجات.</strong> تحوّل أداة pdftotext من [Poppler](https://poppler.freedesktop.org/) ملفات PDF ذات الطبقة النصية، أما الملفات الممسوحة ضوئيًا فتحتاج أولًا إلى OCR. لم تختبر PromptQuorum هذه التعليمات على مجموعة بيانات مرج
+- حدد الطول والبنية وما يجب الاحتفاظ به، واطلب من النموذج الاعتماد على معلومات الملف وحدها. في محاضر الاجتماعات اطلب القرارات والمهام مع المسؤولين عنها والأسئلة المفتوحة بدل ملخص عام.
+- تقلل درجة الحرارة المنخفضة من عشوائية المخرجات لكنها لا تضمن الدقة. في الجلسة التفاعلية اضبطها مع طول السياق قبل لصق النص.
+- # 1. تحويل PDF إلى نص\npdftotext report.pdf report.txt\n\n# 2. تلخيص ملف (شغّل الخادم بقيمة OLLAMA_CONTEXT_LENGTH كافية)\nollama run gemma4:12b "لخّص في 8 نقاط. احتفظ بالأسماء والأرقام والتحفظات، واعتمد على معلومات النص فقط." < report.txt\n\n# أو اضبط القيم في جلسة تفاعلية\nollama run gemma4:12b\n/s
+- لا. يعرض Ollama الوسم qwen3:14b بنافذة سياق 40K، ولا يظهر بسياق 256K سوى qwen3:4b وqwen3:30b وqwen3:235b. للمستندات الطويلة استخدم Gemma 4 12B أو Qwen3.8 27B.
+- خيارا أجهزة فئة 8 GB هما Gemma 4 E4B (gemma4:e4b، سياق 128K، حجم 6.6–9.5 GB) وLlama 3.1 8B (حجم 4.9 GB، سياق 128K)، مع التحقق بالأمر ollama ps من عدم انتقال جزء إلى CPU؛ أما Gemma 4 E2B (gemma4:e2b، سياق 128K) فهو أصغر. وبعد تنزيل النموذج يعمل التلخيص دون اتصال بالإنترنت.
+- أي نموذج على Ollama أستخدم لتلخيص محضر اجتماع؟
+- ابدأ بـ gemma4:12b، وعلى بطاقة 24 GB جرّب qwen3.8:27b أو gemma4:31b. على سبيل التقدير، ساعة من الكلام تعادل نحو 9,000 كلمة إنجليزية أو 12,000 token، وهو أكثر من الافتراضي 4K، فارفع طول السياق أولًا. اطلب القرارات والمهام والأسئلة المفتوحة. لم تقم PromptQuorum بقياس أداء هذه النماذج على المحاضر.
+- أي بيئة تشغيل أستخدم لتلخيص سجلات حساسة بشكل خاص؟
+- Ollama بداية بسيطة: تذكر صفحة الأسئلة الشائعة أنه لا يطّلع على تعليماتك أو بياناتك عند تشغيل النماذج محليًا (تُعالج النماذج السحابية عن بُعد، فتجنب وسوم cloud). يمنح llama.cpp تحكمًا أدق، وتُظهر أداته llama-bench سرعة معالجة التعليمة (prefill) وسرعة التوليد (decode) على عتادك الخاص، حتى الأجهزة القد
+- هل يمكنني استخدام LLM محلي مع مستنداتي الخاصة؟
+- نعم. يمكن لصق المستند الذي تتسع له نافذة السياق أو تمريره بإعادة التوجيه. أما مجلد يضم ملفات كثيرة فاستخدم له الاسترجاع (RAG): يجد نموذج التضمين المقاطع ذات الصلة ويجيب نموذج الدردشة اعتمادًا عليها. هذا يجيب عن الأسئلة لكنه ليس ملخصًا كاملًا لكل ملف. راجع دليل نماذج التضمين ضمن القراءات ذات الصلة.
+- <strong>Gemma 4 12B ist der beste Einstieg für lokale Zusammenfassungen mit Ollama: Es bietet 256K Kontext, einen Download von 7,7–8,0 GB und nennt Textzusammenfassung als vorgesehenen Einsatzzweck.</strong> Auf einer 24-GB-GPU sind Qwen3.8 27B und Gemma 4 31B (beide 256K) die größeren Optionen für 
+- Texte, PDFs und Transkripte zusammenfassen
+- Beste Wahl für 24-GB-GPUs: Qwen3.8 27B oder Gemma 4 31B – beide 256K Kontext; Google nennt für den 31B einen höheren Langkontext-Wert als für den 12B
+- <strong>Gemma 4 12B ist der beste Einstieg für lokale Zusammenfassungen: Der Ollama-Tag (gemma4:12b) listet ein 256K-Kontextfenster bei 7,7–8,0 GB Download, und die Modellkarte von Google nennt Zusammenfassungen von Berichten und Forschungsarbeiten als vorgesehenen Einsatz.</strong> Es steht unter A
+- Auf einer 24-GB-GPU lohnt der Wechsel zu Qwen3.8 27B (qwen3.8:27b, 18 GB, 256K) oder Gemma 4 31B (gemma4:31b, 19–20 GB, 256K). Google nennt im MRCR-v2-8-Needle-128K-Langkontexttest 66,4 % für den 31B gegenüber 43,4 % für den 12B; das größere Modell ist daher die sicherere Wahl für dichte Dokumente m
+- Llama 3.1 8B (llama3.1:8b, 4,9 GB, 128K) eignet sich weiterhin für leichte Zusammenfassungen auf 8-GB-Rechnern, es ist jedoch ein älteres Modell aus dem Jahr 2024.
+- LLM-Textzusammenfassung: Texte, PDFs und Transkripte mit Ollama
+- <strong>Wandeln Sie das Dokument in reinen Text um und übergeben Sie ihn an ollama run, zusammen mit einer Anweisung, die das Ausgabeformat vorgibt.</strong> Das Werkzeug pdftotext aus [Poppler](https://poppler.freedesktop.org/) konvertiert PDFs mit Textebene; gescannte PDFs brauchen zuerst eine Tex
+- Nennen Sie Länge, Gliederung und was erhalten bleiben muss, und weisen Sie das Modell an, nur Informationen aus der Datei zu verwenden. Bei Besprechungsprotokollen fragen Sie statt nach einer allgemeinen Zusammenfassung nach Entscheidungen, Aufgaben mit Zuständigen und offenen Fragen.
+- Eine niedrige Temperatur macht die Ausgabe weniger zufällig, garantiert aber keine Richtigkeit. In einer interaktiven Sitzung setzen Sie sie zusammen mit der Kontextlänge, bevor Sie den Text einfügen.
+- # 1. PDF in Text umwandeln\npdftotext report.pdf report.txt\n\n# 2. Datei zusammenfassen (Server mit ausreichend großem OLLAMA_CONTEXT_LENGTH starten)\nollama run gemma4:12b "Fasse in 8 Stichpunkten zusammen. Behalte Namen, Zahlen und Einschränkungen. Nutze nur Informationen aus dem Text." < report.
+- Nein. Ollama listet qwen3:14b mit 40K Kontextfenster; nur qwen3:4b, qwen3:30b und qwen3:235b sind mit 256K gelistet. Nehmen Sie für lange Dokumente stattdessen Gemma 4 12B oder Qwen3.8 27B.
+- Gemma 4 E4B (gemma4:e4b, 128K, 6,6–9,5 GB) und Llama 3.1 8B (4,9 GB, 128K) sind die Optionen für Rechner der 8-GB-Klasse (prüfen Sie mit ollama ps, ob auf die CPU ausgelagert wird); Gemma 4 E2B (gemma4:e2b, 128K) ist noch kleiner. Ist ein Modell heruntergeladen, läuft die Zusammenfassung ohne Intern
+- Welches Ollama-Modell eignet sich für die Zusammenfassung eines Besprechungstranskripts?
+- Beginnen Sie mit gemma4:12b; auf einer 24-GB-GPU probieren Sie qwen3.8:27b oder gemma4:31b. Geschätzt entspricht eine Stunde Sprache etwa 9.000 englischen Wörtern oder 12.000 Tokens, also mehr als der 4K-Standard – erhöhen Sie zuerst die Kontextlänge. Fragen Sie nach Entscheidungen, Aufgaben und off
+- Welche Laufzeitumgebung eignet sich, um sensible Unterlagen privat zusammenzufassen?
+- Ollama ist ein einfacher Einstieg: Laut FAQ sieht Ollama Ihre Prompts und Daten nicht, wenn Modelle lokal laufen (Cloud-Modelle werden extern verarbeitet, meiden Sie daher Cloud-Tags). llama.cpp bietet feinere Kontrolle, und das Werkzeug llama-bench misst Prompt-Verarbeitung (Prefill) und Textgeneri
+- Kann ich ein lokales LLM mit eigenen Dokumenten nutzen?
+- Ja. Ein einzelnes Dokument, das ins Kontextfenster passt, können Sie einfügen oder per Umleitung übergeben. Bei einem Ordner mit vielen Dateien nutzen Sie Retrieval (RAG): Ein Embedding-Modell findet passende Abschnitte, das Chat-Modell antwortet daraus. So lassen sich Fragen beantworten, es entsteh
+- <strong>Gemma 4 12B es el mejor punto de partida para resumir en local con Ollama: ofrece una ventana de contexto de 256K, una descarga de 7.7–8.0 GB y lista el resumen de texto como uso previsto.</strong> En una GPU de 24 GB, Qwen3.8 27B y Gemma 4 31B (ambos 256K) son las opciones mayores para docu
+- Cómo resumir texto, PDF y transcripciones
+- Mejor para GPU de 24 GB: Qwen3.8 27B o Gemma 4 31B — ambos con 256K; Google informa una puntuación de contexto largo más alta para el 31B que para el 12B
+- <strong>Gemma 4 12B es el mejor punto de partida para resumir en local: su etiqueta de Ollama (gemma4:12b) lista una ventana de contexto de 256K en una descarga de 7.7–8.0 GB, y la ficha del modelo de Google cita los resúmenes de informes y artículos de investigación como uso previsto.</strong> Se p
+- En una GPU de 24 GB, sube a Qwen3.8 27B (qwen3.8:27b, 18 GB, 256K) o Gemma 4 31B (gemma4:31b, 19–20 GB, 256K). Google informa 66.4 % para el 31B frente a 43.4 % para el 12B en la prueba de contexto largo MRCR v2 8-needle 128K, así que el modelo mayor es la opción más segura para documentos densos co
+- Llama 3.1 8B (llama3.1:8b, 4.9 GB, 128K) sigue sirviendo para resúmenes ligeros en equipos de 8 GB, pero es un modelo más antiguo, publicado en 2024.
+- Cómo hacer un resumen de texto con un LLM local: texto, PDF y transcripciones
+- <strong>Convierte el documento a texto plano y pásalo a ollama run junto con una instrucción que indique el formato de salida.</strong> La herramienta pdftotext de [Poppler](https://poppler.freedesktop.org/) convierte los PDF con capa de texto; los escaneados necesitan antes OCR. PromptQuorum no ha 
+- Indica la extensión, la estructura y lo que debe conservarse, y pide que use solo la información del archivo. En transcripciones de reuniones, pide decisiones, tareas con responsables y preguntas abiertas en lugar de un resumen general.
+- Una temperatura baja hace la salida menos aleatoria, pero no garantiza exactitud. En una sesión interactiva, ajústala junto con la longitud de contexto antes de pegar el texto.
+- # 1. PDF a texto\npdftotext report.pdf report.txt\n\n# 2. resumir un archivo (inicia el servidor con un OLLAMA_CONTEXT_LENGTH suficiente)\nollama run gemma4:12b "Resume en 8 puntos. Conserva nombres, cifras y advertencias. Usa solo información del texto." < report.txt\n\n# o define los valores en un
+- No. Ollama lista qwen3:14b con una ventana de contexto de 40K; solo qwen3:4b, qwen3:30b y qwen3:235b figuran con 256K. Para documentos largos, usa Gemma 4 12B o Qwen3.8 27B.
+- Gemma 4 E4B (gemma4:e4b, 128K, 6.6–9.5 GB) y Llama 3.1 8B (4.9 GB, 128K) son las opciones para equipos de la clase de 8 GB (comprueba con ollama ps si parte pasa a la CPU); Gemma 4 E2B (gemma4:e2b, 128K) es aún más pequeño. Una vez descargado el modelo, el resumen funciona sin conexión a internet.
+- ¿Qué modelo de Ollama uso para resumir la transcripción de una reunión?
+- Empieza con gemma4:12b; en una GPU de 24 GB prueba qwen3.8:27b o gemma4:31b. Como estimación, una hora de habla equivale a unas 9,000 palabras en inglés o 12,000 tokens, por encima del valor predeterminado de 4K, así que aumenta primero el contexto. Pide decisiones, tareas y preguntas abiertas. Prom
+- ¿Qué entorno de ejecución uso para resumir en privado registros sensibles?
+- Ollama es un inicio sencillo: su FAQ indica que no ve tus prompts ni tus datos cuando ejecutas modelos en local (los modelos en la nube se procesan de forma remota, así que evita las etiquetas cloud). llama.cpp da un control más fino y su herramienta llama-bench informa la velocidad de procesamiento
+- ¿Puedo usar un LLM local con mis propios documentos?
+- Sí. Un documento que quepa en la ventana de contexto se puede pegar o redirigir. Para una carpeta con muchos archivos, usa recuperación (RAG): un modelo de embeddings localiza los pasajes relevantes y el modelo de chat responde a partir de ellos. Así respondes preguntas, pero no obtienes un resumen 
+- <strong>Gemma 4 12B est le meilleur point de départ pour résumer en local avec Ollama : il offre une fenêtre de contexte de 256K, un téléchargement de 7.7–8.0 Go et cite le résumé de texte parmi ses usages prévus.</strong> Sur un GPU de 24 Go, Qwen3.8 27B et Gemma 4 31B (tous deux 256K) sont les opt
+- Résumer un texte, un PDF ou une transcription
+- Meilleur choix pour GPU de 24 Go : Qwen3.8 27B ou Gemma 4 31B — tous deux 256K ; Google annonce pour le 31B un score de contexte long supérieur à celui du 12B
+- <strong>Gemma 4 12B est le meilleur point de départ pour résumer en local : son tag Ollama (gemma4:12b) indique une fenêtre de contexte de 256K pour 7.7–8.0 Go de téléchargement, et la fiche du modèle de Google cite les résumés de rapports et d\'articles de recherche parmi les usages prévus.</strong
+- Sur un GPU de 24 Go, passez à Qwen3.8 27B (qwen3.8:27b, 18 Go, 256K) ou Gemma 4 31B (gemma4:31b, 19–20 Go, 256K). Google annonce 66.4 % pour le 31B contre 43.4 % pour le 12B au test de contexte long MRCR v2 8-needle 128K ; le plus grand modèle est donc le choix le plus sûr pour les documents denses 
+- Llama 3.1 8B (llama3.1:8b, 4.9 Go, 128K) convient toujours aux résumés légers sur des machines de 8 Go, mais il s\'agit d\'un modèle plus ancien, sorti en 2024.
+- Résumé de texte avec un LLM local : texte, PDF et transcriptions
+- <strong>Convertissez le document en texte brut, puis transmettez-le à ollama run avec une consigne précisant le format de sortie.</strong> L\'outil pdftotext de [Poppler](https://poppler.freedesktop.org/) convertit les PDF dotés d\'une couche texte ; les PDF numérisés exigent d\'abord une reconnaiss
+- Indiquez la longueur, la structure et les éléments à conserver, et demandez au modèle de n\'utiliser que les informations du fichier. Pour une transcription de réunion, demandez les décisions, les actions avec leurs responsables et les questions ouvertes plutôt qu\'un résumé général.
+- Une température basse rend la sortie moins aléatoire, sans garantir son exactitude. En session interactive, réglez-la avec la longueur de contexte avant de coller le texte.
+- # 1. PDF vers texte\npdftotext report.pdf report.txt\n\n# 2. résumer un fichier (démarrez le serveur avec un OLLAMA_CONTEXT_LENGTH suffisant)\nollama run gemma4:12b "Résume en 8 puces. Conserve noms, chiffres et réserves. Utilise uniquement les informations du texte." < report.txt\n\n# ou définissez
+- Non. Ollama liste qwen3:14b avec une fenêtre de 40K ; seuls qwen3:4b, qwen3:30b et qwen3:235b sont listés à 256K. Pour les longs documents, utilisez plutôt Gemma 4 12B ou Qwen3.8 27B.
+- Gemma 4 E4B (gemma4:e4b, 128K, 6.6–9.5 Go) et Llama 3.1 8B (4.9 Go, 128K) sont les options pour les machines de la classe 8 Go (vérifiez avec ollama ps un éventuel report sur le CPU) ; Gemma 4 E2B (gemma4:e2b, 128K) est encore plus petit. Une fois le modèle téléchargé, le résumé fonctionne sans conn
+- Quel modèle Ollama choisir pour résumer la transcription d\'une réunion ?
+- Commencez par gemma4:12b ; sur un GPU de 24 Go, essayez qwen3.8:27b ou gemma4:31b. À titre d\'estimation, une heure de parole représente environ 9 000 mots anglais, soit 12 000 tokens, au-delà des 4K par défaut : augmentez d\'abord le contexte. Demandez les décisions, les actions et les questions ou
+- Quel moteur d\'exécution utiliser pour résumer des dossiers sensibles en privé ?
+- Ollama est un point de départ simple : sa FAQ indique qu\'il ne voit ni vos requêtes ni vos données lorsque les modèles tournent en local (les modèles cloud sont traités à distance, évitez donc les tags cloud). llama.cpp offre un contrôle plus fin, et son outil llama-bench mesure la vitesse de trait
+- Puis-je utiliser un LLM local avec mes propres documents ?
+- Oui. Un document qui tient dans la fenêtre de contexte peut être collé ou redirigé. Pour un dossier de nombreux fichiers, utilisez la recherche augmentée (RAG) : un modèle d\'embeddings trouve les passages pertinents et le modèle de chat répond à partir d\'eux. Cela répond à des questions, mais ne p
+- <strong>Ollamaでローカル要約を始めるなら、Gemma 4 12B が最適な出発点です。256Kのコンテキストウィンドウ、7.7–8.0 GBのダウンロードサイズを備え、テキスト要約が想定用途に挙げられています。</strong>24 GB GPUでは、Qwen3.8 27B と Gemma 4 31B（いずれも256K）が、長く密度の高い文書向けの大きめの選択肢です。Ollamaの既定コンテキストはVRAM 24 GiB未満のGPUでわずか4Kのため、要約の前に引き上げないと文書の一部が切り捨てられます。
+- 24 GB GPU向け: Qwen3.8 27B または Gemma 4 31B — どちらも256K。Googleは31Bの長文脈スコアが12Bより高いと報告
+- <strong>ローカル要約の出発点には Gemma 4 12B が最適です。Ollamaのタグ（gemma4:12b）は7.7–8.0 GBのダウンロードで256Kのコンテキストウィンドウを掲載しており、Googleのモデルカードはレポートや研究論文の要約を想定用途に挙げています。</strong>Apache 2.0で公開されており、中程度のコンテキスト長であれば12–16 GBのマシン向けのサイズです。
+- 24 GB GPUでは Qwen3.8 27B（qwen3.8:27b、18 GB、256K）または Gemma 4 31B（gemma4:31b、19–20 GB、256K）に切り替えます。GoogleはMRCR v2 8-needle 128Kの長文脈テストで31Bが66.4%、12Bが43.4%と報告しており、要約が節を取りこぼせない密度の高い複数テーマの文書では大きいモデルが安全です。24 GBのカードでは31Bはコンテキストキャッシュ用の余裕が数GBしかないため、ollama ps を確認してください。
+- Llama 3.1 8B（llama3.1:8b、4.9 GB、128K）は8 GBマシンでの軽量な要約には今も使えますが、2024年公開の古いモデルです。
+- LLMテキスト要約の手順：テキスト・PDF・文字起こし
+- <strong>文書をプレーンテキストに変換し、出力形式を指定した指示と一緒に ollama run に渡します。</strong>[Poppler](https://poppler.freedesktop.org/) の pdftotext はテキスト層のあるPDFを変換できます。スキャンしたPDFは先にOCRが必要です。PromptQuorumはこれらのプロンプトをベンチマークデータで検証していません。
+- 長さ、構成、残すべき情報を指定し、ファイル内の情報だけを使うよう指示します。会議の文字起こしでは、一般的な要約ではなく、決定事項、担当者付きのアクション、未解決の質問を求めます。
+- 温度を低くすると出力のばらつきは減りますが、正確さは保証されません。対話セッションでは、テキストを貼り付ける前にコンテキスト長と一緒に設定します。
+- # 1. PDFをテキストに変換\npdftotext report.pdf report.txt\n\n# 2. ファイルを要約（十分な OLLAMA_CONTEXT_LENGTH でサーバーを起動）\nollama run gemma4:12b "8個の箇条書きで要約してください。名前、数値、注意点を残し、本文の情報だけを使ってください。" < report.txt\n\n# または対話セッションで値を設定\nollama run gemma4:12b\n/set parameter num_ctx 32768\n/set parameter temperature 0.2
+- いいえ。Ollamaは qwen3:14b を40Kコンテキストと掲載しており、256Kと掲載されているのは qwen3:4b、qwen3:30b、qwen3:235b のみです。長い文書には Gemma 4 12B または Qwen3.8 27B を使ってください。
+- 8 GBクラスのマシンには Gemma 4 E4B（gemma4:e4b、128K、6.6–9.5 GB）と Llama 3.1 8B（4.9 GB、128K）が候補で（ollama ps でCPUへの分散を確認してください）、Gemma 4 E2B（gemma4:e2b、128K）はさらに小型です。モデルをダウンロードすれば、要約はインターネット接続なしで動作します。
+- 会議の文字起こしを要約するには、どのOllamaモデルがよいですか？
+- まず gemma4:12b を使い、24 GB GPUなら qwen3.8:27b や gemma4:31b を試してください。目安として1時間の会話は英語で約9,000語、約12,000トークンとなり、既定の4Kを超えるため、先にコンテキスト長を増やします。決定事項、アクション、未解決の質問を指定してください。PromptQuorumはこれらのモデルを文字起こしでベンチマークしていません。
+- 機密記録を手元で要約するには、どのランタイムがよいですか？
+- Ollamaは始めやすい選択肢です。FAQによると、モデルをローカルで実行する場合、Ollamaはプロンプトやデータを参照しません（クラウドモデルは外部で処理されるため、cloudタグは避けてください）。llama.cppはより細かく制御でき、llama-bench で自分のハードウェア（古いマシンを含む）のプロンプト処理（prefill）と生成（decode）の速度を測れます。ローカル実行だけで記録の取り扱いが法令に適合するわけではありません。
+- はい。コンテキストウィンドウに収まる文書は、貼り付けるかリダイレクトで渡せます。多数のファイルがある場合は検索拡張（RAG）を使います。埋め込みモデルが関連箇所を探し、チャットモデルがそれをもとに回答します。質問には答えられますが、全ファイルの完全な要約にはなりません。関連記事の埋め込みモデルのガイドを参照してください。
+- <strong>Ollama에서 로컬 요약을 시작하기에는 Gemma 4 12B가 최적의 출발점입니다. 256K 컨텍스트 윈도우와 7.7–8.0 GB 다운로드를 제공하며 텍스트 요약을 의도된 용도로 명시합니다.</strong> 24 GB GPU에서는 Qwen3.8 27B와 Gemma 4 31B(모두 256K)가 길고 밀도 높은 문서를 위한 더 큰 선택지입니다. Ollama의 기본 컨텍스트는 VRAM 24 GiB 미만 GPU에서 4K에 불과하므로, 요약 전에 늘리지 않으면 문서 일부가 잘려 나갑니다.
+- 24 GB GPU 추천: Qwen3.8 27B 또는 Gemma 4 31B — 모두 256K이며, Google은 31B의 장문맥 점수가 12B보다 높다고 보고
+- <strong>로컬 요약의 최적 출발점은 Gemma 4 12B입니다. Ollama 태그(gemma4:12b)는 7.7–8.0 GB 다운로드에 256K 컨텍스트 윈도우를 표기하며, Google의 모델 카드는 보고서와 연구 논문 요약을 의도된 용도로 꼽습니다.</strong> Apache 2.0으로 공개되어 있으며 컨텍스트를 적당히 쓰는 12–16 GB 기기에 맞는 크기입니다.
+- 24 GB GPU에서는 Qwen3.8 27B(qwen3.8:27b, 18 GB, 256K) 또는 Gemma 4 31B(gemma4:31b, 19–20 GB, 256K)로 올리십시오. Google은 MRCR v2 8-needle 128K 장문맥 테스트에서 31B 66.4%, 12B 43.4%를 보고했습니다. 요약이 어떤 섹션도 놓치면 안 되는 밀도 높은 다주제 문서에는 더 큰 모델이 안전합니다. 24 GB 카드에서는 31B가 컨텍스트 캐시에 몇 GB만 남기므로 ollama ps를 확인하십시오.
+- Llama 3.1 8B(llama3.1:8b, 4.9 GB, 128K)는 8 GB 기기의 가벼운 요약에 여전히 쓸 수 있지만, 2024년에 공개된 이전 세대 모델입니다.
+- LLM 텍스트 요약 방법: 텍스트, PDF, 회의록
+- <strong>문서를 일반 텍스트로 변환한 뒤, 출력 형식을 지정한 지시문과 함께 ollama run에 전달하십시오.</strong> [Poppler](https://poppler.freedesktop.org/)의 pdftotext는 텍스트 레이어가 있는 PDF를 변환합니다. 스캔한 PDF는 먼저 OCR이 필요합니다. PromptQuorum은 이 프롬프트를 벤치마크 데이터로 테스트하지 않았습니다.
+- 길이, 구성, 반드시 남길 내용을 명시하고 파일에 있는 정보만 사용하도록 지시하십시오. 회의록에는 일반 요약 대신 결정 사항, 담당자가 있는 실행 항목, 미해결 질문을 요청하십시오.
+- 온도를 낮추면 출력의 무작위성은 줄지만 정확성이 보장되지는 않습니다. 대화형 세션에서는 텍스트를 붙여 넣기 전에 컨텍스트 길이와 함께 설정하십시오.
+- # 1. PDF를 텍스트로 변환\npdftotext report.pdf report.txt\n\n# 2. 파일 요약 (충분한 OLLAMA_CONTEXT_LENGTH로 서버 시작)\nollama run gemma4:12b "8개 항목으로 요약해 주십시오. 이름, 숫자, 주의 사항을 유지하고 본문의 정보만 사용하십시오." < report.txt\n\n# 또는 대화형 세션에서 값 설정\nollama run gemma4:12b\n/set parameter num_ctx 32768\n/set parameter temperature 0.2
+- 아닙니다. Ollama는 qwen3:14b를 40K 컨텍스트로 표기하며, 256K로 표기된 것은 qwen3:4b, qwen3:30b, qwen3:235b뿐입니다. 긴 문서에는 Gemma 4 12B 또는 Qwen3.8 27B를 사용하십시오.
+- 8 GB급 기기에는 Gemma 4 E4B(gemma4:e4b, 128K, 6.6–9.5 GB)와 Llama 3.1 8B(4.9 GB, 128K)가 선택지이며(ollama ps에서 CPU 분산 여부를 확인하십시오), Gemma 4 E2B(gemma4:e2b, 128K)는 더 작습니다. 모델을 내려받은 뒤에는 인터넷 연결 없이 요약이 실행됩니다.
+- 회의록을 요약할 때는 어떤 Ollama 모델을 써야 합니까?
+- gemma4:12b로 시작하고, 24 GB GPU에서는 qwen3.8:27b나 gemma4:31b를 시도하십시오. 추정치로 한 시간 분량의 발화는 영어 약 9,000단어, 약 12,000토큰이어서 기본값 4K를 넘으므로 먼저 컨텍스트 길이를 늘리십시오. 결정 사항, 실행 항목, 미해결 질문을 요청하십시오. PromptQuorum은 이 모델들을 회의록으로 벤치마크하지 않았습니다.
+- 민감한 기록을 비공개로 요약하려면 어떤 런타임을 써야 합니까?
+- Ollama는 시작하기 쉽습니다. FAQ에 따르면 모델을 로컬에서 실행할 때 Ollama는 프롬프트와 데이터를 보지 않습니다(클라우드 모델은 원격에서 처리되므로 cloud 태그는 피하십시오). llama.cpp는 더 세밀하게 제어할 수 있으며, llama-bench로 오래된 기기를 포함한 자신의 하드웨어에서 프롬프트 처리(prefill)와 생성(decode) 속도를 확인할 수 있습니다. 로컬 실행만으로 기록 처리가 법규를 준수하게 되는 것은 아닙니다.
+- 내 문서에 로컬 LLM을 사용할 수 있습니까?
+- 예. 컨텍스트 윈도우에 들어가는 문서는 붙여 넣거나 리디렉션으로 전달하면 됩니다. 파일이 많다면 검색 증강(RAG)을 사용하십시오. 임베딩 모델이 관련 구절을 찾고 채팅 모델이 이를 바탕으로 답합니다. 질문에는 답할 수 있지만 모든 파일의 완전한 요약은 아닙니다. 관련 글의 임베딩 모델 가이드를 참고하십시오.
+- <strong>Gemma 4 12B é o melhor ponto de partida para resumir localmente com o Ollama: tem janela de contexto de 256K, download de 7.7–8.0 GB e lista o resumo de texto como uso previsto.</strong> Em uma GPU de 24 GB, Qwen3.8 27B e Gemma 4 31B (ambos 256K) são as opções maiores para documentos longos 
+- Como resumir texto, PDF e transcrições
+- Melhor para GPUs de 24 GB: Qwen3.8 27B ou Gemma 4 31B — ambos com 256K; o Google informa pontuação de contexto longo maior para o 31B do que para o 12B
+- <strong>Gemma 4 12B é o melhor ponto de partida para resumir localmente: sua tag no Ollama (gemma4:12b) lista janela de contexto de 256K em um download de 7.7–8.0 GB, e a ficha do modelo do Google cita resumos de relatórios e artigos de pesquisa como uso previsto.</strong> Ele é lançado sob Apache 2
+- Em uma GPU de 24 GB, suba para Qwen3.8 27B (qwen3.8:27b, 18 GB, 256K) ou Gemma 4 31B (gemma4:31b, 19–20 GB, 256K). O Google informa 66.4% para o 31B contra 43.4% para o 12B no teste de contexto longo MRCR v2 8-needle 128K; por isso o modelo maior é a escolha mais segura para documentos densos com vá
+- O Llama 3.1 8B (llama3.1:8b, 4.9 GB, 128K) ainda serve para resumos leves em máquinas de 8 GB, mas é um modelo mais antigo, lançado em 2024.
+- Como resumir texto com um LLM local: texto, PDF e transcrições
+- <strong>Converta o documento em texto puro e envie-o ao ollama run junto com uma instrução que defina o formato da saída.</strong> A ferramenta pdftotext do [Poppler](https://poppler.freedesktop.org/) converte PDFs com camada de texto; PDFs digitalizados precisam antes de OCR. A PromptQuorum não tes
+- Informe o tamanho, a estrutura e o que deve ser preservado, e peça que o modelo use apenas informações do arquivo. Em transcrições de reunião, peça decisões, tarefas com responsáveis e perguntas em aberto em vez de um resumo geral.
+- Uma temperatura baixa deixa a saída menos aleatória, mas não garante precisão. Em uma sessão interativa, ajuste-a junto com o tamanho de contexto antes de colar o texto.
+- # 1. PDF para texto\npdftotext report.pdf report.txt\n\n# 2. resumir um arquivo (inicie o servidor com um OLLAMA_CONTEXT_LENGTH suficiente)\nollama run gemma4:12b "Resuma em 8 tópicos. Mantenha nomes, números e ressalvas. Use somente informações do texto." < report.txt\n\n# ou defina os valores em u
+- Não. O Ollama lista o qwen3:14b com janela de contexto de 40K; apenas qwen3:4b, qwen3:30b e qwen3:235b aparecem com 256K. Para documentos longos, use Gemma 4 12B ou Qwen3.8 27B.
+- Gemma 4 E4B (gemma4:e4b, 128K, 6.6–9.5 GB) e Llama 3.1 8B (4.9 GB, 128K) são as opções para máquinas da classe de 8 GB (confira com ollama ps se parte vai para a CPU); o Gemma 4 E2B (gemma4:e2b, 128K) é ainda menor. Depois de baixado o modelo, o resumo funciona sem conexão com a internet.
+- Qual modelo do Ollama usar para resumir a transcrição de uma reunião?
+- Comece com o gemma4:12b; em uma GPU de 24 GB, teste qwen3.8:27b ou gemma4:31b. Como estimativa, uma hora de fala tem cerca de 9.000 palavras em inglês, ou 12.000 tokens, acima do padrão de 4K, então aumente primeiro o contexto. Peça decisões, tarefas e perguntas em aberto. A PromptQuorum não avaliou
+- Qual runtime usar para resumir registros sensíveis com privacidade?
+- O Ollama é um começo simples: o FAQ informa que ele não vê seus prompts nem seus dados quando os modelos rodam localmente (modelos em nuvem são processados remotamente, então evite as tags cloud). O llama.cpp dá controle mais fino, e sua ferramenta llama-bench informa a velocidade de processamento d
+- Posso usar um LLM local com meus próprios documentos?
+- Sim. Um documento que caiba na janela de contexto pode ser colado ou redirecionado. Para uma pasta com muitos arquivos, use recuperação (RAG): um modelo de embeddings encontra os trechos relevantes e o modelo de chat responde com base neles. Isso responde perguntas, mas não gera um resumo completo d
+- <strong>在 Ollama 上做本地摘要，Gemma 4 12B 是最佳起点：它提供 256K 上下文窗口、7.7–8.0 GB 的下载体积，并将文本摘要列为预期用途。</strong>在 24 GB 显卡上，Qwen3.8 27B 和 Gemma 4 31B（均为 256K）是处理长而密集文档的更大选择。Ollama 在显存低于 24 GiB 的 GPU 上默认上下文只有 4K，摘要前请先调大，否则文档的一部分会被丢弃。
+- 24 GB 显卡首选：Qwen3.8 27B 或 Gemma 4 31B——均为 256K；Google 报告 31B 的长上下文得分高于 12B
+- <strong>Gemma 4 12B 是本地摘要的最佳起点：其 Ollama 标签（gemma4:12b）列出 256K 上下文窗口，下载体积 7.7–8.0 GB，Google 的模型卡将报告和研究论文的摘要列为预期用途。</strong>它采用 Apache 2.0 许可，在适度的上下文长度下，适合 12–16 GB 内存的设备。
+- 在 24 GB 显卡上，可升级到 Qwen3.8 27B（qwen3.8:27b，18 GB，256K）或 Gemma 4 31B（gemma4:31b，19–20 GB，256K）。Google 报告在 MRCR v2 8-needle 128K 长上下文测试中，31B 为 66.4%，12B 为 43.4%；对于摘要不能遗漏任何章节的密集多主题文档，更大的模型更稳妥。在 24 GB 显卡上，31B 留给上下文缓存的空间只有几 GB，请用 ollama ps 检查。
+- Llama 3.1 8B（llama3.1:8b，4.9 GB，128K）仍可在 8 GB 设备上做轻量摘要，但它是 2024 年发布的较旧模型。
+- 如何用本地 LLM 做文本摘要：文本、PDF 和会议记录
+- <strong>先把文档转成纯文本，再连同指定输出格式的指令一起传给 ollama run。</strong>[Poppler](https://poppler.freedesktop.org/) 的 pdftotext 可转换带文本层的 PDF；扫描件需要先做 OCR。PromptQuorum 未在基准数据集上测试过这些提示词。
+- 写明长度、结构和必须保留的内容，并要求模型只使用文件中的信息。处理会议记录时，应要求列出决定、带负责人的行动项和未决问题，而不是泛泛的摘要。
+- 较低的温度会减少输出的随机性，但不能保证准确。在交互会话中，请在粘贴文本前连同上下文长度一起设置。
+- # 1. PDF 转文本\npdftotext report.pdf report.txt\n\n# 2. 摘要文件（用足够大的 OLLAMA_CONTEXT_LENGTH 启动服务器）\nollama run gemma4:12b "用 8 个要点总结。保留名称、数字和注意事项，只使用原文中的信息。" < report.txt\n\n# 或在交互会话中设置参数\nollama run gemma4:12b\n/set parameter num_ctx 32768\n/set parameter temperature 0.2
+- 不支持。Ollama 将 qwen3:14b 列为 40K 上下文；只有 qwen3:4b、qwen3:30b 和 qwen3:235b 列为 256K。处理长文档请改用 Gemma 4 12B 或 Qwen3.8 27B。
+- 8 GB 级设备可选 Gemma 4 E4B（gemma4:e4b，128K，6.6–9.5 GB）和 Llama 3.1 8B（4.9 GB，128K）（请用 ollama ps 检查是否部分落到 CPU）；Gemma 4 E2B（gemma4:e2b，128K）更小。模型下载后，摘要无需联网即可运行。
+- 先用 gemma4:12b；24 GB 显卡可试 qwen3.8:27b 或 gemma4:31b。粗略估计，一小时讲话约合 9,000 个英文单词、12,000 个 token，超过默认的 4K，所以要先调大上下文。请要求列出决定、行动项和未决问题。PromptQuorum 未在会议记录上对这些模型做过基准测试。
+- Ollama 上手简单：其 FAQ 表示，在本地运行模型时它看不到你的提示词和数据（云端模型在远程处理，请避免 cloud 标签）。llama.cpp 控制更细，其 llama-bench 工具可在你自己的硬件（包括旧机器）上报告提示词处理（prefill）和生成（decode）速度。仅在本地运行并不代表你对记录的处理就合规。
+- 可以。能放进上下文窗口的单个文档可直接粘贴或重定向输入。如果是包含许多文件的文件夹，请使用检索增强（RAG）：嵌入模型找出相关段落，对话模型据此回答。它能回答问题，但并非每个文件的完整摘要。参见相关阅读中的嵌入模型指南。
