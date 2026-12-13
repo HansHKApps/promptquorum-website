@@ -85,7 +85,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         isTldr: true,
         title: 'Key Takeaways',
         numberedItems: [
-          'Persona prompting locks in AI behavior by defining role, expertise scope, and decision rules before asking your task—making responses predictable across sessions and models.',
+          'Persona prompting guides AI behavior by defining role, expertise scope, and decision rules before you ask your task, which makes responses more predictable across sessions and models.',
           'The seven building blocks are: role (who), domain scope (what), objectives (priorities), constraints (limits), interaction style (how), examples (good/bad), and uncertainty handling (when unsure).',
           'Personas make behavior more consistent by fixing viewpoint, scope and rules, but they do not by themselves make factual answers more accurate.',
           'Test personas across GPT-6, Claude Opus 5.5, Gemini 4 Carbon, and Mistral Large 4 to see which model adheres best—no single model follows all personas equally.',
@@ -342,7 +342,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           },
           {
             q: 'Are personas effective for non-English languages?',
-            a: 'Yes, though with caveats. Models like GPT-6 and Claude handle German, French, Japanese, and Chinese personas well, but performance varies. Test personas in your target language; some models (e.g., Qwen) are optimized for specific languages and follow localized personas more reliably.',
+            a: 'Usually, but quality varies by model and language. Test personas in your target language instead of assuming that English results carry over.',
           },
           {
             q: 'How do I version and share personas with my team?',
@@ -488,7 +488,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         isTldr: true,
         title: 'Zusammenfassung',
         numberedItems: [
-          'Persona-Prompting sperrt KI-Verhalten, indem es Rolle, Expertise-Umfang und Entscheidungsregeln vor Ihrer Aufgabe definiert—macht Antworten über Sessions und Modelle hinweg vorhersehbar.',
+          'Persona-Prompting steuert das KI-Verhalten, indem es Rolle, Fachgebiet und Entscheidungsregeln vor Ihrer Aufgabe festlegt. So werden Antworten über Sitzungen und Modelle hinweg besser vorhersehbar.',
           'Die sieben Bausteine sind: Rolle (wer), Domain-Umfang (was), Ziele (Prioritäten), Constraints (Grenzen), Interaktionsstil (wie), Beispiele (gut/schlecht) und Unsicherheitsbehandlung (wenn unsicher).',
           'Personas machen das Verhalten konsistenter, weil sie Blickwinkel, Umfang und Regeln festlegen. Faktische Antworten werden dadurch allein aber nicht genauer.',
           'Testen Sie Personas über GPT-6, Claude Opus 5.5, Gemini 4 Carbon und Mistral Large 4 hinweg, um zu sehen, welches Modell am besten folgt—kein einzelnes Modell folgt allen Personas gleich.',
@@ -605,7 +605,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       buildNote: {
         content: [
           'Konkrete Beispiele helfen einem Modell, komplexe Anweisungen zu befolgen, weil aktuelle Modelle ein Format ohne Fine-Tuning aus einem Beispiel im Kontext übernehmen können. Ein einzelner Kontrastblock „schlechte Antwort vs. gute Antwort“ ist eine schnelle erste Korrektur bei wiederkehrenden Formatfehlern.',
-          'PromptQuerum\'s nebeneinander gelegene Ansicht hilft Ihnen, Personas schneller zu verfeinern, weil Sie auf einem Bildschirm sehen, wie verschiedene Modelle die gleiche Persona interpretieren. Wenn Claude Opus 5.5 ständig Folgefragen stellt, während GPT-6 sofort antwortet, signalisiert das, dass Sie möglicherweise Unsicherheitsbehandlung anpassen oder eine Regel hinzufügen müssen, wann Sie klärende Fragen stellen sollen.',
+          'PromptQuorum\'s nebeneinander gelegene Ansicht hilft Ihnen, Personas schneller zu verfeinern, weil Sie auf einem Bildschirm sehen, wie verschiedene Modelle die gleiche Persona interpretieren. Wenn Claude Opus 5.5 ständig Folgefragen stellt, während GPT-6 sofort antwortet, signalisiert das, dass Sie möglicherweise Unsicherheitsbehandlung anpassen oder eine Regel hinzufügen müssen, wann Sie klärende Fragen stellen sollen.',
         ],
       },
       accuracyEvidence: {
@@ -704,7 +704,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             'Persona-Prompting': 'Änderung in Sekunden',
             'Fine-Tuning': 'Nachschulung erforderlich (Tage)',
             'System-Prompt': 'Änderung in Minuten',
-            'RAG (Retrieval-Augmented)': 'Corpus aktualisieren, Nachschulung',
+            'RAG (Retrieval-Augmented)': 'Corpus aktualisieren, neu bereitstellen',
           },
           {
             'Aspekt': 'Am besten für',
@@ -745,7 +745,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           },
           {
             q: 'Sind Personas für nicht-englische Sprachen wirksam?',
-            a: 'Ja, allerdings mit Vorbehalten. Modelle wie GPT-6 und Claude handhaben deutsche, französische, japanische und chinesische Personas gut, aber die Leistung variiert. Testen Sie Personas in Ihrer Zielsprache; einige Modelle (z.B. Qwen) sind für bestimmte Sprachen optimiert und folgen lokalisierten Personas zuverlässiger.',
+            a: 'Meist ja, aber die Qualität hängt von Modell und Sprache ab. Testen Sie Personas in Ihrer Zielsprache, statt anzunehmen, dass englische Ergebnisse übertragbar sind.',
           },
           {
             q: 'Wie versioniere und teile ich Personas mit meinem Team?',
@@ -866,7 +866,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         isTldr: true,
         title: 'Puntos clave',
         numberedItems: [
-          'El persona prompting fija el comportamiento de la IA definiendo el rol, el alcance de la experiencia y las reglas de decisión antes de hacer tu tarea — haciendo las respuestas predecibles entre sesiones y modelos.',
+          'El persona prompting orienta el comportamiento de la IA definiendo el rol, el alcance y las reglas de decisión antes de la tarea, lo que hace las respuestas más predecibles entre sesiones y modelos.',
           'Los siete bloques de construcción son: rol (quién), alcance del dominio (qué), objetivos (prioridades), constraints (límites), estilo de interacción (cómo), ejemplos (bueno/malo) y manejo de incertidumbre (cuando no está seguro).',
           'Las personas hacen el comportamiento más consistente al fijar punto de vista, alcance y reglas, pero por sí solas no hacen más precisas las respuestas factuales.',
           'Prueba las personas en GPT-6, Claude Opus 5.5, Gemini 4 Carbon y Mistral Large 4 para ver qué modelo se adhiere mejor — ningún modelo único sigue todas las personas por igual.',
@@ -1103,7 +1103,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           { q: '¿Cómo pruebo si una persona funciona?', a: 'Prueba con PromptQuorum: envía la misma tarea a GPT-6, Claude y Gemini con tu persona. Cuenta cuántas veces el modelo rompe una regla (por ejemplo supera el límite de tokens, usa lenguaje de marketing, da consejos personalizados). Refina la persona basándote en los fallos. Repite 10–20 veces.' },
           { q: '¿Qué ocurre si una persona entra en conflicto con las instrucciones de tarea del usuario?', a: 'Las instrucciones de tarea suelen ganar. Si una persona dice "máximo 3 oraciones", pero el usuario pide 1000 palabras, los modelos típicamente siguen la solicitud explícita del usuario. Para evitarlo, haz que las personas sean flexibles: "Apunta a 3 oraciones por párrafo, a menos que la tarea requiera explícitamente algo diferente."' },
           { q: '¿Pueden las personas ayudar con las alucinaciones?', a: 'No de forma fiable. Reglas como "cita fuentes y marca las suposiciones" pueden hacer más visible la incertidumbre, pero los estudios publicados no hallaron una mejora de precisión fiable solo con personas. Combina la persona con recuperación de documentos o verificación de hechos.' },
-          { q: '¿Son las personas efectivas para idiomas distintos del inglés?', a: 'Sí, aunque con advertencias. Modelos como GPT-6 y Claude manejan bien las personas en alemán, francés, japonés y chino, pero el rendimiento varía. Prueba las personas en tu idioma objetivo; algunos modelos (por ejemplo Qwen) están optimizados para idiomas específicos.' },
+          { q: '¿Son las personas efectivas para idiomas distintos del inglés?', a: 'Normalmente sí, pero la calidad varía según el modelo y el idioma. Prueba las personas en tu idioma objetivo en lugar de suponer que los resultados en inglés se trasladan.' },
           { q: '¿Cómo versiono y comparto personas con mi equipo?', a: 'Guarda las personas en un documento compartido (Markdown, JSON o biblioteca de PromptQuorum) con historial de versiones. Ejemplo: "v2.1: Arquitecto Cloud Senior — constraint de Zero-Trust añadida, regla de afirmaciones especulativas eliminada." Aplica el control de versiones y rastrea los cambios de razonamiento.' },
           { q: '¿Debo tener en cuenta las regulaciones al usar persona prompting?', a: 'Sí. Un prompt de persona se procesa como cualquier otra entrada, así que no debe contener datos personales: nombres reales, direcciones, datos de salud o identificadores de clientes. Escribe personas abstractas, no inspiradas en un compañero concreto. Para políticas internas confidenciales puedes usar un modelo local con Ollama o LM Studio, y el texto se procesa en tu propio hardware. Eso por sí solo no garantiza el cumplimiento normativo.' },
           { q: '¿Es el persona prompting adecuado para empresas medianas?', a: 'Puede serlo, sobre todo sin presupuesto de machine learning. Una persona es un archivo de texto: se revisa en un pull request, se versiona en Git y la pueden revisar seguridad o asesoría legal sin infraestructura de entrenamiento. Los equipos con requisitos de soberanía de datos pueden combinar una persona versionada con un modelo local como Llama 4 Scout o Qwen en lugar de hacer fine-tuning.' },
@@ -1215,7 +1215,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         isTldr: true,
         title: 'Pontos-chave',
         numberedItems: [
-          'O persona prompting fixa o comportamento da IA definindo o papel, o escopo de expertise e as regras de decisão antes de fazer sua tarefa — tornando as respostas previsíveis entre sessões e modelos.',
+          'O persona prompting orienta o comportamento da IA ao definir o papel, o escopo e as regras de decisão antes da tarefa, o que torna as respostas mais previsíveis entre sessões e modelos.',
           'Os sete blocos de construção são: papel (quem), escopo do domínio (o quê), objetivos (prioridades), restrições (limites), estilo de interação (como), exemplos (bom/ruim) e gerenciamento de incerteza (quando não tem certeza).',
           'As personas tornam o comportamento mais consistente ao fixar ponto de vista, escopo e regras, mas sozinhas não deixam as respostas factuais mais precisas.',
           'Teste as personas no GPT-6, Claude Opus 5.5, Gemini 4 Carbon e Mistral Large 4 para ver qual modelo adere melhor — nenhum modelo único segue todas as personas igualmente.',
@@ -1452,7 +1452,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           { q: 'Como testo se uma persona funciona?', a: 'Teste com o PromptQuorum: envie a mesma tarefa para GPT-6, Claude e Gemini com sua persona. Conte quantas vezes o modelo quebra uma regra (por exemplo excede o limite de tokens, usa linguagem de marketing, dá conselhos personalizados). Refine a persona com base nas falhas. Repita 10–20 vezes.' },
           { q: 'O que acontece se uma persona entra em conflito com as instruções de tarefa do usuário?', a: 'As instruções de tarefa geralmente ganham. Se uma persona diz "máximo 3 frases", mas o usuário pede 1000 palavras, os modelos tipicamente seguem a solicitação explícita do usuário. Para evitar isso, torne as personas flexíveis: "Aponte para 3 frases por parágrafo, a menos que a tarefa exija explicitamente algo diferente."' },
           { q: 'As personas podem ajudar com as alucinações?', a: 'Não de forma confiável. Regras como "cite fontes e marque as suposições" podem deixar a incerteza mais visível, mas os estudos publicados não encontraram ganho confiável de precisão só com personas. Combine a persona com recuperação de documentos ou checagem de fatos.' },
-          { q: 'As personas são eficazes para idiomas além do inglês?', a: 'Sim, embora com ressalvas. Modelos como GPT-6 e Claude gerenciam bem as personas em alemão, francês, japonês e chinês, mas o desempenho varia. Teste as personas no seu idioma alvo; alguns modelos (por exemplo Qwen) são otimizados para idiomas específicos.' },
+          { q: 'As personas são eficazes para idiomas além do inglês?', a: 'Geralmente sim, mas a qualidade varia conforme o modelo e o idioma. Teste as personas no idioma desejado em vez de supor que os resultados em inglês se repetem.' },
           { q: 'Como versiono e compartilho personas com minha equipe?', a: 'Salve as personas em um documento compartilhado (Markdown, JSON ou biblioteca do PromptQuorum) com histórico de versões. Exemplo: "v2.1: Arquiteto Cloud Sênior — restrição de Zero-Trust adicionada, regra de afirmações especulativas removida." Aplique o controle de versões e rastreie as mudanças de raciocínio.' },
           { q: 'Devo considerar as regulamentações ao usar persona prompting?', a: 'Sim. Um prompt de persona é processado como qualquer outra entrada, portanto não deve conter dados pessoais: nomes reais, endereços, dados de saúde ou identificadores de clientes. Escreva personas abstratas, não baseadas em um colega específico. Para políticas internas confidenciais, você pode usar um modelo local com Ollama ou LM Studio, e o texto é processado no seu próprio hardware. Isso por si só não garante a conformidade com a LGPD.' },
           { q: 'O persona prompting é adequado para empresas de médio porte?', a: 'Pode ser, principalmente sem orçamento para machine learning. Uma persona é um arquivo de texto: pode ser revisada em um pull request, versionada no Git e conferida pela segurança ou pelo jurídico sem infraestrutura de treinamento. Equipes com requisitos de soberania de dados podem combinar uma persona versionada com um modelo local como Llama 4 Scout ou Qwen em vez de fazer fine-tuning.' },
@@ -1589,7 +1589,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         isTldr: true,
         title: 'Points clés',
         numberedItems: [
-          'Le persona prompting verrouille le comportement IA en définissant rôle, domaine et règles de décision avant votre tâche—rendant les réponses prévisibles sur les sessions et modèles.',
+          'Le persona prompting oriente le comportement de l\'IA en définissant le rôle, le périmètre et les règles de décision avant la tâche, ce qui rend les réponses plus prévisibles d\'une session et d\'un modèle à l\'autre.',
           'Les sept éléments sont: rôle (qui), domaine (quoi), objectifs (priorités), contraintes (limites), style d\'interaction (comment), exemples (bon/mauvais) et gestion de l\'incertitude (quand incertain).',
           'Les personas rendent le comportement plus cohérent en fixant le point de vue, le périmètre et les règles, mais elles ne rendent pas à elles seules les réponses factuelles plus exactes.',
           'Testez les personas sur GPT-6, Claude Opus 5.5, Gemini 4 Carbon et Mistral Large 4 pour voir quel modèle adhère le mieux—aucun modèle ne suit tous les personas également.',
@@ -1846,7 +1846,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           },
           {
             q: 'Les personas sont-ils efficaces pour les langues non-anglaises?',
-            a: 'Oui, mais avec des nuances. Les modèles comme GPT-6 et Claude gèrent bien les personas en allemand, français, japonais et chinois, mais les performances varient. Testez les personas dans votre langue cible; certains modèles (ex: Qwen) sont optimisés pour des langues spécifiques et suivent les personas localisés plus fiablement.',
+            a: 'Le plus souvent, mais la qualité varie selon le modèle et la langue. Testez vos personas dans la langue visée au lieu de supposer que les résultats en anglais se transposent.',
           },
           {
             q: 'Comment versionniser et partager les personas avec mon équipe?',
@@ -1994,7 +1994,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         isTldr: true,
         title: '重要ポイント',
         numberedItems: [
-          'ペルソナプロンプティングは、タスクを依頼する前に役割・専門領域・判断ルールを定義することでAIの振る舞いを固定します。セッションやモデルをまたいでも応答が予測可能になります。',
+          'ペルソナプロンプティングは、タスクの前に役割、専門範囲、判断ルールを定めてAIの振る舞いを導き、セッションやモデルをまたいだ回答を予測しやすくします。',
           '7つの構成要素は、役割（誰か）、領域スコープ（何を）、目的（優先順位）、制約（限界）、対話スタイル（どう）、例（良い例と悪い例）、不確実性の扱い（迷ったとき）です。',
           'ペルソナは視点・範囲・ルールを固定することで振る舞いを安定させます。ただし、それだけで事実に関する回答がより正確になるわけではありません。',
           'GPT-6、Claude Opus 5.5、Gemini 4 Carbon、Mistral Large 4でペルソナをテストしてください。すべてのペルソナに等しく従うモデルは存在しません。',
@@ -2251,7 +2251,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           },
           {
             q: 'ペルソナは英語以外の言語で効果的ですか？',
-            a: '注意点はありますが、効果的です。GPT-6やClaudeなどのモデルはドイツ語、フランス語、日本語、中国語のペルソナをうまく処理しますが、パフォーマンスは異なります。ターゲット言語でペルソナをテストしてください。Qwenなどの一部のモデルは特定の言語に最適化されており、ローカライズされたペルソナをより確実に追従します。',
+            a: '多くの場合は有効ですが、品質はモデルと言語によって異なります。英語の結果がそのまま当てはまると考えず、対象言語でテストしてください。',
           },
           {
             q: 'ペルソナをチームと共有し、バージョン管理するにはどうすればよいですか？',
@@ -2398,7 +2398,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         isTldr: true,
         title: '核心要点',
         numberedItems: [
-          '人物角色提示在你提出任务之前先定义角色、专业范围和决策规则，从而锁定AI的行为，使回应在不同会话和不同模型间保持可预测。',
+          '人物角色提示在提出任务之前定义角色、专业范围和决策规则，以引导AI行为，使不同会话和模型间的回答更容易预期。',
           '七个构成要素是：角色（谁）、领域范围（什么）、目标（优先级）、约束（边界）、交互风格（怎么说）、示例（好与坏）、不确定性处理（拿不准时怎么办）。',
           '人物角色通过固定视角、范围和规则让行为更稳定，但仅靠角色并不会让事实类回答更准确。',
           '在GPT-6、Claude Opus 5.5、Gemini 4 Carbon和Mistral Large 4上测试你的人物角色——没有哪个模型能同等遵循所有人物角色。',
@@ -2655,7 +2655,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           },
           {
             q: '人物角色对非英语语言有效吗？',
-            a: '有效，但有前提。GPT-6和Claude等模型能较好处理德语、法语、日语和中文的人物角色，但表现有差异。请在目标语言中测试人物角色；Qwen等部分模型针对特定语言做了优化，能更可靠地遵循本地化人物角色。',
+            a: '通常有效，但效果因模型和语言而异。请用目标语言测试人物角色，不要假设英语上的结果可以直接照搬。',
           },
           {
             q: '如何对人物角色进行版本管理并与团队共享？',
@@ -2776,7 +2776,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         isTldr: true,
         title: 'النقاط الرئيسية',
         numberedItems: [
-          'يُثبّت توجيه الشخصية سلوك الذكاء الاصطناعي بتحديد الدور ونطاق الخبرة وقواعد اتخاذ القرار قبل إرسال مهمتك الفعلية، مما يجعل الاستجابات قابلة للتنبؤ عبر الجلسات والنماذج.',
+          'يوجّه أسلوب الشخصية سلوك الذكاء الاصطناعي بتحديد الدور ونطاق الخبرة وقواعد القرار قبل طرح المهمة، مما يجعل الإجابات أسهل توقعاً عبر الجلسات والنماذج.',
           'المكونات السبعة هي: الدور (من)، ونطاق المجال (ماذا)، والأهداف (الأولويات)، والقيود (الحدود)، وأسلوب التفاعل (كيف)، والأمثلة (جيد/سيئ)، ومعالجة عدم اليقين (عند الشك).',
           'تجعل الشخصيات سلوك النموذج أكثر اتساقاً لأنها تثبّت المنظور والنطاق والقواعد، لكنها وحدها لا تجعل الإجابات المتعلقة بالحقائق أدق.',
           'اختبر الشخصيات عبر GPT-6 وClaude Opus 5.5 وGemini 4 Carbon وMistral Large 4 لمعرفة أي نموذج يلتزم بها بشكل أفضل — لا يوجد نموذج واحد يتبع جميع الشخصيات بالتساوي.',
@@ -3013,7 +3013,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           { q: 'كيف أختبر ما إذا كانت الشخصية تعمل؟', a: 'اختبر باستخدام PromptQuorum: أرسل نفس المهمة إلى GPT-6 وClaude وGemini مع شخصيتك. احسب عدد المرات التي يخالف فيها النموذج قاعدة (مثل تجاوز حد الـ token، أو استخدام لغة تسويقية، أو تقديم نصائح شخصية). حسّن الشخصية بناءً على الإخفاقات. كرر ذلك 10–20 مرة.' },
           { q: 'ما الذي يحدث إذا تعارضت الشخصية مع تعليمات مهمة المستخدم؟', a: 'تعليمات المهمة عادةً ما تُهيمن. إذا قالت الشخصية "3 جمل كحد أقصى" لكن المستخدم طلب 1000 كلمة، فإن النماذج عادةً تتبع طلب المستخدم الصريح. لتجنب ذلك، اجعل الشخصيات مرنة: "استهدف 3 جمل لكل فقرة، ما لم تتطلب المهمة صراحةً خلاف ذلك."' },
           { q: 'هل تساعد الشخصيات في تقليل الهلوسة؟', a: 'ليس بشكل موثوق. قواعد مثل "استشهد بالمصادر وحدد الافتراضات" قد تُظهر عدم اليقين بوضوح أكبر، لكن الدراسات المنشورة لم تجد تحسناً موثوقاً في الدقة من الشخصيات وحدها. ادمج الشخصية مع الاسترجاع أو التحقق من الحقائق.' },
-          { q: 'هل الشخصيات فاعلة للغات غير الإنجليزية؟', a: 'نعم، وإن كانت ثمة تحفظات. تتعامل نماذج مثل GPT-6 وClaude جيداً مع الشخصيات بالألمانية والفرنسية واليابانية والصينية، لكن الأداء يتفاوت. اختبر شخصيتك باللغة المستهدفة؛ بعض النماذج (مثل Qwen) محسّنة لغات بعينها.' },
+          { q: 'هل الشخصيات فاعلة للغات غير الإنجليزية؟', a: 'غالباً نعم، لكن الجودة تختلف حسب النموذج واللغة. اختبر الشخصيات بلغتك المستهدفة بدلاً من افتراض أن نتائج الإنجليزية تنطبق عليها.' },
           { q: 'كيف أصنّف الشخصيات وأشاركها مع فريقي؟', a: 'احفظ الشخصيات في مستند مشترك (Markdown أو JSON أو مكتبة PromptQuorum) مع سجل إصدارات. مثال: "v2.1: مهندس سحابة كبير — أُضيف قيد Zero-Trust، حُذفت قاعدة الادعاءات التخمينية." طبّق نظام التحكم في الإصدارات وتتبع مبررات التغييرات.' },
           { q: 'هل يجب مراعاة اللوائح عند استخدام توجيه الشخصية؟', a: 'نعم. يُعالَج طلب الشخصية مثل أي مدخل آخر، لذا يجب ألا يحتوي على بيانات شخصية: أسماء حقيقية أو عناوين أو بيانات صحية أو معرّفات عملاء. اكتب شخصيات مجرّدة لا تستند إلى زميل بعينه. وللسياسات الداخلية السرية يمكنك استخدام نموذج محلي عبر Ollama أو LM Studio، فيُعالَج النص على أجهزتك. وهذا وحده لا يضمن الامتثال.' },
           { q: 'هل توجيه الشخصية مناسب للشركات متوسطة الحجم؟', a: 'قد يكون كذلك، خاصةً دون ميزانية للتعلم الآلي. الشخصية ملف نصي: تُراجَع في pull request وتُدار إصداراتها في Git ويمكن لفريق الأمن أو القانون فحصها دون بنية تدريب. ويمكن للفرق التي لديها متطلبات سيادة البيانات أن تجمع بين شخصية ذات إصدارات ونموذج محلي مثل Llama 4 Scout أو Qwen بدلاً من fine-tuning.' },
@@ -3150,7 +3150,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         isTldr: true,
         title: '핵심 요약',
         numberedItems: [
-          '페르소나 프롬프팅은 실제 작업을 요청하기 전에 역할, 전문성 범위, 의사결정 규칙을 정의하여 AI 행동을 고정시킴으로써 세션과 모델 전반에 걸쳐 응답을 예측 가능하게 만듭니다.',
+          '페르소나 프롬프팅은 작업을 요청하기 전에 역할, 전문 범위, 의사결정 규칙을 정해 AI의 동작을 이끌며, 세션과 모델 전반에서 답변을 더 예측 가능하게 만듭니다.',
           '7가지 구성 요소는 역할(누구), 도메인 범위(무엇), 목표(우선순위), 제약 조건(한계), 상호작용 방식(어떻게), 예시(좋은/나쁜), 불확실성 처리(불확실할 때)입니다.',
           '페르소나는 관점, 범위, 규칙을 고정해 동작을 더 일관되게 만듭니다. 그러나 그것만으로 사실 답변이 더 정확해지지는 않습니다.',
           'GPT-6, Claude Opus 5.5, Gemini 4 Carbon, Mistral Large 4에서 페르소나를 테스트하여 어떤 모델이 가장 잘 따르는지 확인하십시오. 모든 모델이 모든 페르소나를 동일하게 따르지는 않습니다.',
@@ -3407,7 +3407,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           },
           {
             q: '페르소나는 비영어권 언어에도 효과적입니까?',
-            a: '그렇습니다. 다만 주의사항이 있습니다. GPT-6 및 Claude와 같은 모델은 독일어, 프랑스어, 일본어, 중국어 페르소나를 잘 처리하지만 성능은 다양합니다. 대상 언어로 페르소나를 테스트하십시오. Qwen과 같은 일부 모델은 특정 언어에 최적화되어 있어 현지화된 페르소나를 더 안정적으로 따릅니다.',
+            a: '대체로 그렇지만 품질은 모델과 언어에 따라 다릅니다. 영어 결과가 그대로 적용된다고 가정하지 말고 대상 언어로 페르소나를 테스트하십시오.',
           },
           {
             q: '팀과 페르소나를 어떻게 버전 관리하고 공유합니까?',
