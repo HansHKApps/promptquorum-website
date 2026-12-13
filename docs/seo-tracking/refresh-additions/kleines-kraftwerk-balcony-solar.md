@@ -1,0 +1,270 @@
+
+## 2026-12-13 (vs origin/main)
+- Independent profile of Kleines Kraftwerk from Achim: founders, plug-in solar kits with Anker SOLIX storage, prices, delivery times and the 800 VA rule.
+- **Kleines Kraftwerk is a plug-in solar retailer from Achim, Germany, founded in 2022 by Markus Struck and Sebastian Hirt.** Its shop sells complete kits, including sets with Anker SOLIX storage, prices them in euros and lists Germany as its only region.
+- The five kits listed here run from 1000 Wp with an 800 W inverter (€299) to 4000 Wp with 5.0 kWh Anker SOLIX storage (€2,089), shop prices on 13 December 2026, shipping extra.
+- Product pages give 4–9 working days until dispatch for kits without storage and 5–9 with storage; no destination outside Germany is named.
+- Kleines Kraftwerk DE GmbH is a German online retailer of plug-in solar kits (Balkonkraftwerke), home batteries and accessories. Its registered office is Gaswerkstr. 1, 28832 Achim, and the commercial register entry is HRB 210570 at Amtsgericht Walsrode; Markus Struck is managing director ([legal not
+- Kits are listed by module output in watt-peak (Wp). Shop prices on 13 December 2026 are shown in euros; the shop also shows a higher struck-through price, which we do not use.
+- Prices are for the set without mounting hardware (mounting from 99 € extra) and exclude shipping: 59 € for the two kits without storage, 69 € for the three with storage. The 800 W inverter kits are the plain plug-in option. The Okta XL (4000 Wp, 8 modules) exceeds the 2 kW module limit for the simpl
+- Shop footer shows Germany and EUR as the only region.
+- Market diagram for Kleines Kraftwerk balcony solar: Germany confirmed; the shop footer lists Germany and EUR only.
+- The shop footer offers only Germany and EUR, and all prices are in euros. The [terms and conditions](https://kleineskraftwerk.de/pages/allgemeine-geschaftsbedingungen) (§ 7) say it delivers to the areas shown as delivery area at checkout. The shop pages we read name no destination outside Germany, i
+- Delivery, Shipping Costs and Returns
+- Product pages give 4–9 working days until dispatch for kits without storage and 5–9 working days for kits with storage (13 December 2026). [Transport time comes on top](https://kleineskraftwerk.de/pages/versandkosten).
+- Shipping costs 29 € to 99 € for kit sets; accessories, single batteries and orders from 3,000 € ship free. Island deliveries can cost extra.
+- Kits and larger systems usually arrive by freight carrier, which delivers to the kerb only; carrying the pallet further is up to you.
+- Consumers have 30 days from receipt to [withdraw](https://kleineskraftwerk.de/pages/widerrufsrecht), longer than the statutory 14. You pay the return costs; the shop\'s optional freight pickup costs 79.99 €.
+- Kleines Kraftwerk sits in the retailer layer of the balcony solar chain. Anker SOLIX supplies the Solarbank storage, the shop names Hoymiles as the maker of the HMS-800-2WB inverter, and the company develops and produces its own stainless-steel mounting systems in Germany ([StartupMag](https://www.s
+- Anker SOLIX and Hoymiles as named in the shop.
+- Diagram of component suppliers named for Kleines Kraftwerk balcony solar kits: Anker SOLIX storage and Hoymiles inverters.
+- The shop names Anker SOLIX for storage (Solarbank 3 Pro, Solarbank 4 Pro, Solarbank Max and the BP2700 expansion battery, listed at 699 €) and Hoymiles for the inverter. Anker SOLIX also appears in the ADAC release. The TopCon 500 Wp modules in the XL kits are sold under the SunPro name; the shop al
+- The shop pages we read name no destination outside Germany: the footer offers only Germany and EUR, and the [terms](https://kleineskraftwerk.de/pages/allgemeine-geschaftsbedingungen) refer to the delivery area shown at checkout. We did not test the checkout.
+- The shop names no delivery destination outside Germany. The kits are also designed for the German grid and its rules; mains voltage, frequency and rules can differ abroad. See [balcony solar in Portugal and Brazil](/balcony-solar/balcony-solar-portugal-brazil) for local conditions.
+- Its own products are mounting systems, which the company develops and produces in Germany. Storage comes from Anker SOLIX and the HMS-800-2WB inverter from Hoymiles.
+- The [Trusted Shops profile](https://www.trustedshops.de/bewertung/info_XD3B6DCA273FCBA459DFE911522B51AA2.html) shows 4.54 out of 5. Trusted Shops labels the profile\'s summary as generated automatically by an AI system from customer reviews; it is an opinion summary, not a fact finding by us. Read t
+- How long does Kleines Kraftwerk take to deliver?
+- Product pages give 4–9 working days until dispatch for kits without storage and 5–9 working days with storage (13 December 2026). Transport time comes on top, and pre-orders can take longer.
+- What is the official website and hotline of Kleines Kraftwerk?
+- The official shop is [kleineskraftwerk.de](https://www.kleineskraftwerk.de/). The [legal notice](https://kleineskraftwerk.de/pages/impressum) gives the phone number 04202 5079110, Monday to Friday from 9 to 16, and the email kundenservice@kleineskraftwerk.de.
+- What does Kleines Kraftwerk have in Elsdorf?
+- A warehouse and logistics centre at Abbendorfer Straße 3, 27404 Elsdorf. The legal notice asks for returns to be sent only to that address; the registered office is in Achim.
+- Do ADAC members get a discount at Kleines Kraftwerk?
+- The [ADAC press release](https://presse.adac.de/meldungen/adac-se/das-unternehmen/adac-se-und-kleines-kraftwerk-starten-kooperation-fuer-balkonkraftwerke.html) promises members a price advantage of at least 10 percent. The [shop announcement](https://kleineskraftwerk.de/blogs/magazin/kleines-kraftwe
+- Unabhängiges Profil von Kleines Kraftwerk aus Achim: Gründer, Balkonkraftwerk-Sets mit Anker-SOLIX-Speicher, Preise, Lieferzeiten und 800-VA-Grenze.
+- **Kleines Kraftwerk ist ein Balkonkraftwerk-Händler aus Achim, 2022 von Markus Struck und Sebastian Hirt gegründet.** Der Shop verkauft Komplettsets, auch mit Anker-SOLIX-Speicher, weist Preise in Euro aus und nennt Deutschland als einzige Region.
+- Die fünf hier aufgeführten Sets reichen von 1000 Wp mit 800-W-Wechselrichter (299 €) bis 4000 Wp mit 5,0 kWh Anker-SOLIX-Speicher (2.089 €), Shop-Preise vom 13. Dezember 2026, zzgl. Versand.
+- Die Produktseiten nennen 4–9 Werktage bis zum Versand für Sets ohne Speicher und 5–9 mit Speicher; ein Lieferziel außerhalb Deutschlands wird nicht genannt.
+- Die Kleines Kraftwerk DE GmbH ist ein deutscher Online-Händler für Steckersolargeräte (Balkonkraftwerke), Heimspeicher und Zubehör. Der Firmensitz ist Gaswerkstr. 1, 28832 Achim; eingetragen ist die Gesellschaft unter HRB 210570 beim Amtsgericht Walsrode, Geschäftsführer ist Markus Struck ([Impressu
+- Die Sets sind nach Modulleistung in Watt-Peak (Wp) aufgeführt. Die Shop-Preise vom 13. Dezember 2026 stehen in Euro; der Shop zeigt zusätzlich einen höheren durchgestrichenen Preis, den wir nicht verwenden.
+- Die Preise gelten für das Set ohne Halterung (Halterung ab 99 € Aufpreis) und ohne Versand: 59 € bei den zwei Sets ohne Speicher, 69 € bei den drei Sets mit Speicher. Die Sets mit 800-W-Wechselrichter sind die einfache Steckerlösung. Das Set Okta XL (4000 Wp, 8 Module) überschreitet die Modulgrenze 
+- Die Shop-Fußzeile zeigt nur Deutschland und EUR als Region.
+- Marktdiagramm zu Kleines Kraftwerk (Balkonkraftwerke): Deutschland bestätigt; die Shop-Fußzeile nennt nur Deutschland und EUR.
+- Die Fußzeile des Shops bietet nur Deutschland und EUR an, alle Preise stehen in Euro. Laut [AGB](https://kleineskraftwerk.de/pages/allgemeine-geschaftsbedingungen) (§ 7) wird in die Gebiete geliefert, die im Checkout als Liefergebiet ausgewiesen sind. Die von uns gelesenen Shop-Seiten nennen kein Zi
+- Lieferung, Versandkosten und Rückgabe
+- Die Produktseiten nennen 4–9 Werktage bis zum Versand bei Sets ohne Speicher und 5–9 Werktage bei Sets mit Speicher (13. Dezember 2026). [Die Transportzeit kommt hinzu](https://kleineskraftwerk.de/pages/versandkosten).
+- Der Versand der Sets kostet 29 € bis 99 €; Zubehör, Einzelspeicher und Bestellungen ab 3.000 € sind versandkostenfrei. Insellieferungen können extra kosten.
+- Sets und größere Anlagen kommen in der Regel per Spedition, die nur bis zur Bordsteinkante liefert; den Weitertransport übernehmen Sie selbst.
+- Verbraucher haben ab Erhalt 30 Tage Zeit zum [Widerruf](https://kleineskraftwerk.de/pages/widerrufsrecht), mehr als die gesetzlichen 14. Die Rücksendekosten tragen Sie; die optionale Speditionsabholung kostet 79,99 €.
+- Kleines Kraftwerk steht auf der Händlerebene der Balkonsolar-Lieferkette. Anker SOLIX liefert die Solarbank-Speicher, als Hersteller des Wechselrichters HMS-800-2WB nennt der Shop Hoymiles, und das Unternehmen entwickelt und produziert eigene Halterungssysteme aus Edelstahl in Deutschland ([StartupM
+- Anker SOLIX und Hoymiles laut Shop.
+- Diagramm der genannten Komponentenlieferanten für die Balkonkraftwerk-Sets von Kleines Kraftwerk: Anker-SOLIX-Speicher und Hoymiles-Wechselrichter.
+- Der Shop nennt Anker SOLIX für den Speicher (Solarbank 3 Pro, Solarbank 4 Pro, Solarbank Max und der Erweiterungsakku BP2700 für 699 €) und Hoymiles für den Wechselrichter. Anker SOLIX wird auch in der ADAC-Pressemitteilung erwähnt. Die TopCon-Module mit 500 Wp in den XL-Sets werden unter dem Namen 
+- Die von uns gelesenen Shop-Seiten nennen kein Lieferziel außerhalb Deutschlands: Die Fußzeile bietet nur Deutschland und EUR an, und die [AGB](https://kleineskraftwerk.de/pages/allgemeine-geschaftsbedingungen) verweisen auf das im Checkout ausgewiesene Liefergebiet. Den Checkout haben wir nicht gete
+- Der Shop nennt kein Lieferziel außerhalb Deutschlands. Die Sets sind zudem für das deutsche Netz und seine Regeln ausgelegt; Netzspannung, Netzfrequenz und Regeln können im Ausland abweichen. Die dortigen Bedingungen beschreibt [Balkonsolar in Portugal und Brasilien](/de/balcony-solar/balcony-solar-
+- Eigene Produkte sind die Halterungssysteme, die das Unternehmen in Deutschland entwickelt und produziert. Der Speicher stammt von Anker SOLIX, der Wechselrichter HMS-800-2WB von Hoymiles.
+- Das [Trusted-Shops-Profil](https://www.trustedshops.de/bewertung/info_XD3B6DCA273FCBA459DFE911522B51AA2.html) zeigt 4,54 von 5. Trusted Shops kennzeichnet die Zusammenfassung des Profils als automatisch von einem KI-System aus Kundenbewertungen erstellt; sie ist eine Meinungszusammenfassung, keine T
+- Wie lange ist die Lieferzeit bei Kleines Kraftwerk?
+- Die Produktseiten nennen 4–9 Werktage bis zum Versand bei Sets ohne Speicher und 5–9 Werktage mit Speicher (13. Dezember 2026). Die Transportzeit kommt hinzu, Vorbestellungen können länger dauern.
+- Wie lauten Website und Hotline von Kleines Kraftwerk?
+- Der offizielle Online-Shop ist [kleineskraftwerk.de](https://www.kleineskraftwerk.de/). Das [Impressum](https://kleineskraftwerk.de/pages/impressum) nennt die Telefonnummer 04202 5079110, montags bis freitags von 9 bis 16 Uhr, und die E-Mail kundenservice@kleineskraftwerk.de.
+- Was hat Kleines Kraftwerk in Elsdorf?
+- Ein Warenlager und Logistikzentrum in der Abbendorfer Straße 3, 27404 Elsdorf. Laut Impressum sind Rücksendungen ausschließlich dorthin zu schicken; der Firmensitz ist in Achim.
+- Bekommen ADAC-Mitglieder bei Kleines Kraftwerk Rabatt?
+- Die [ADAC-Pressemitteilung](https://presse.adac.de/meldungen/adac-se/das-unternehmen/adac-se-und-kleines-kraftwerk-starten-kooperation-fuer-balkonkraftwerke.html) verspricht Mitgliedern einen Preisvorteil von mindestens 10 Prozent. Die [Ankündigung des Shops](https://kleineskraftwerk.de/blogs/magazi
+- Profil indépendant de Kleines Kraftwerk : fondateurs, kits solaires avec stockage Anker SOLIX, prix, délais de livraison et limite de 800 VA.
+- **Kleines Kraftwerk est un revendeur de kits solaires enfichables d\'Achim, en Allemagne, fondé en 2022 par Markus Struck et Sebastian Hirt.** Sa boutique vend des kits complets, y compris avec stockage Anker SOLIX, affiche ses prix en euros et n\'indique que l\'Allemagne comme région.
+- Les cinq kits listés ici vont de 1000 Wc avec onduleur de 800 W (299 €) à 4000 Wc avec stockage Anker SOLIX de 5.0 kWh (2 089 €), prix de la boutique au 13 décembre 2026, hors livraison.
+- Les fiches produit indiquent 4 à 9 jours ouvrés avant expédition sans stockage et 5 à 9 avec stockage ; aucune destination hors d\'Allemagne n\'est citée.
+- Kleines Kraftwerk DE GmbH est un revendeur allemand en ligne de kits solaires enfichables (Balkonkraftwerke), de batteries domestiques et d\'accessoires. Son siège est situé Gaswerkstr. 1, 28832 Achim, inscrit sous HRB 210570 à l\'Amtsgericht Walsrode ; Markus Struck en est le gérant ([mentions léga
+- Les kits sont classés par puissance des modules en watt-crête (Wc). Les prix de la boutique au 13 décembre 2026 sont en euros ; la boutique affiche aussi un prix barré plus élevé, que nous n\'utilisons pas.
+- Les prix concernent le kit sans fixation (à partir de 99 € en plus) et hors livraison : 59 € pour les deux kits sans stockage, 69 € pour les trois avec stockage. Les kits à onduleur de 800 W constituent l\'option enfichable simple. L\'Okta XL (4000 Wc, 8 modules) dépasse la limite de modules de 2 kW
+- Le pied de page n\'affiche que l\'Allemagne et l\'EUR comme région.
+- Schéma des marchés de Kleines Kraftwerk (solaire de balcon) : Allemagne confirmée ; le pied de page n\'affiche que l\'Allemagne et l\'EUR.
+- Le pied de page de la boutique ne propose que l\'Allemagne et l\'EUR, et tous les prix sont en euros. Les [conditions générales](https://kleineskraftwerk.de/pages/allgemeine-geschaftsbedingungen) (§ 7) indiquent que la livraison se fait dans les zones affichées au paiement. Les pages que nous avons 
+- Livraison, frais de port et retours
+- Les fiches produit indiquent 4 à 9 jours ouvrés avant expédition pour les kits sans stockage et 5 à 9 avec stockage (13 décembre 2026). [Le transport s\'ajoute](https://kleineskraftwerk.de/pages/versandkosten).
+- La livraison des kits coûte de 29 € à 99 € ; accessoires, batteries seules et commandes dès 3 000 € sont livrés gratuitement. Les îles peuvent coûter plus.
+- Les kits et grandes installations arrivent en général par transporteur, jusqu\'au bord du trottoir ; la suite du transport reste à votre charge.
+- Les consommateurs ont 30 jours après réception pour se [rétracter](https://kleineskraftwerk.de/pages/widerrufsrecht), au lieu des 14 légaux. Le retour est à vos frais ; l\'enlèvement facultatif coûte 79,99 €.
+- Kleines Kraftwerk se situe au niveau revendeur de la chaîne du solaire de balcon. Anker SOLIX fournit les stockages Solarbank, la boutique désigne Hoymiles comme fabricant de l\'onduleur HMS-800-2WB, et l\'entreprise développe et fabrique en Allemagne ses propres systèmes de fixation en acier inoxyd
+- Anker SOLIX et Hoymiles cités par la boutique.
+- Schéma des fournisseurs de composants cités pour les kits de solaire de balcon Kleines Kraftwerk : stockage Anker SOLIX et onduleurs Hoymiles.
+- La boutique cite Anker SOLIX pour le stockage (Solarbank 3 Pro, Solarbank 4 Pro, Solarbank Max et la batterie d\'extension BP2700 à 699 €) et Hoymiles pour l\'onduleur. Anker SOLIX figure aussi dans le communiqué de l\'ADAC. Les modules TopCon de 500 Wc des kits XL sont vendus sous le nom SunPro ; l
+- Les pages que nous avons lues ne citent aucune destination hors d\'Allemagne : le pied de page ne propose que l\'Allemagne et l\'EUR, et les [conditions générales](https://kleineskraftwerk.de/pages/allgemeine-geschaftsbedingungen) renvoient à la zone de livraison affichée au paiement. Nous n\'avons 
+- La boutique ne cite aucune destination hors d\'Allemagne. Les kits sont en outre conçus pour le réseau allemand et ses règles ; la tension, la fréquence du réseau et les règles peuvent différer à l\'étranger. Pour les conditions locales, voir [le solaire de balcon au Portugal et au Brésil](/fr/balco
+- Ses propres produits sont les systèmes de fixation, qu\'elle développe et fabrique en Allemagne. Le stockage vient d\'Anker SOLIX et l\'onduleur HMS-800-2WB de Hoymiles.
+- Le [profil Trusted Shops](https://www.trustedshops.de/bewertung/info_XD3B6DCA273FCBA459DFE911522B51AA2.html) affiche 4,54 sur 5. Trusted Shops indique que le résumé du profil est généré automatiquement par un système d\'IA à partir des avis clients ; c\'est un résumé d\'opinions, pas un constat de n
+- Quel est le délai de livraison de Kleines Kraftwerk ?
+- Les fiches produit indiquent 4 à 9 jours ouvrés avant expédition sans stockage et 5 à 9 avec stockage (13 décembre 2026). Le transport s\'ajoute et les précommandes peuvent prendre plus de temps.
+- Quels sont le site officiel et le téléphone de Kleines Kraftwerk ?
+- La boutique officielle est [kleineskraftwerk.de](https://www.kleineskraftwerk.de/). Les [mentions légales](https://kleineskraftwerk.de/pages/impressum) donnent le 04202 5079110, du lundi au vendredi de 9 h à 16 h, et l\'adresse kundenservice@kleineskraftwerk.de.
+- Un entrepôt et centre logistique, Abbendorfer Straße 3, 27404 Elsdorf. Les mentions légales demandent d\'envoyer les retours uniquement à cette adresse ; le siège est à Achim.
+- Les membres de l\'ADAC ont-ils une remise ?
+- Le [communiqué de l\'ADAC](https://presse.adac.de/meldungen/adac-se/das-unternehmen/adac-se-und-kleines-kraftwerk-starten-kooperation-fuer-balkonkraftwerke.html) promet aux membres un avantage d\'au moins 10 %. L\'[annonce de la boutique](https://kleineskraftwerk.de/blogs/magazin/kleines-kraftwerk-w
+- ドイツのAchim拠点Kleines Kraftwerkの独立プロフィール。創業者、Anker SOLIX蓄電付きプラグイン式ソーラーキット、価格、納期、800 VA上限を解説します。
+- **Kleines Kraftwerkは、ドイツ・Achimを拠点とするプラグイン式ソーラーキットの販売会社で、2022年にMarkus StruckとSebastian Hirtが創業しました。** ショップはAnker SOLIX蓄電付きを含む完成キットをユーロ価格で販売し、対象地域として表示しているのはドイツだけです。
+- ここに掲載する5キットは、800 Wインバーター付き1000 Wp(299 €)からAnker SOLIX 5.0 kWh蓄電付き4000 Wp(2,089 €)までです。2026年12月13日のショップ価格で、送料は別です。
+- 商品ページの発送目安は蓄電なしで4〜9営業日、蓄電ありで5〜9営業日です。ドイツ国外の配送先は記載されていません。
+- Kleines Kraftwerk DE GmbHは、プラグイン式ソーラー機器(Balkonkraftwerke)、家庭用蓄電池、アクセサリーを扱うドイツのオンライン販売会社です。所在地はGaswerkstr. 1, 28832 Achim、登記はAmtsgericht WalsrodeのHRB 210570で、業務執行者はMarkus Struckです([法的表示](https://kleineskraftwerk.de/pages/impressum))。物流センターはZeven近郊のElsdorfにあります。ショップは顧客25.1万人超と表示していますが、これは自己申告で、独自には確認で
+- キットはモジュール出力(Wp)で掲載されています。価格は2026年12月13日時点のショップ表示(ユーロ)です。ショップには高い取消線価格も表示されますが、本ページでは使用しません。
+- 価格は取付金具なしのセット(金具は99 €から追加)で、送料は別です。送料は蓄電なしの2キットが59 €、蓄電ありの3キットが69 €です。 800 Wインバーター付きのキットが標準的なプラグイン式です。Okta XL(4000 Wp、モジュール8枚)は、後述の簡易ルールのモジュール上限2 kWを超えるため、プラグイン式機器として扱う前に系統運用者または電気工事士に確認してください。プラグイン式キットはメーカーの説明書に従って設置し、必要な場合は電源側の作業を有資格の電気工事士に任せてください。
+- ショップのフッターに表示される地域はドイツとEURのみです。
+- Kleines Kraftwerk(ベランダ太陽光)の販売市場の図:確認できたのはドイツで、フッターの表示はドイツとEURのみ。
+- ショップのフッターで選べるのはドイツとEURのみで、価格はすべてユーロ表示です。[利用規約](https://kleineskraftwerk.de/pages/allgemeine-geschaftsbedingungen)(§ 7)には、決済画面に配送地域として表示されるエリアに配送すると記載されています。当サイトが読んだページには、オーストリアやスイスを含め、ドイツ国外の配送先は記載されていません。決済画面は試していないため、国外から注文する場合は事前に問い合わせてください。
+- 商品ページの発送目安は、蓄電なしのキットが4〜9営業日、蓄電ありが5〜9営業日です(2026年12月13日)。[輸送日数は別途かかります](https://kleineskraftwerk.de/pages/versandkosten)。
+- キットの送料は29 €から99 €です。アクセサリー、単体バッテリー、3,000 €以上の注文は送料無料で、離島は追加料金がかかる場合があります。
+- キットや大型システムは通常、貨物便で届き、配達は歩道の縁までです。そこから先の運搬は自分で行います。
+- 消費者は受け取りから30日以内に[契約を撤回](https://kleineskraftwerk.de/pages/widerrufsrecht)できます(法定は14日)。返送費用は購入者負担で、任意の引き取りサービスは79.99 €です。
+- Kleines Kraftwerkはバルコニーソーラーのサプライチェーンで販売会社の層に位置します。蓄電池のSolarbankはAnker SOLIXが供給し、インバーターHMS-800-2WBのメーカーとしてショップはHoymilesを挙げています。同社はステンレス製の取付システムをドイツで自社開発・製造しています([StartupMag](https://www.startupmag.de/kleines-kraftwerk-solarpanels-ueberall-anbringen/)、2024年4月24日)。ソーラーモジュールや電池は自社製造していません。
+- ショップに記載のAnker SOLIXとHoymiles。
+- Kleines Kraftwerkのベランダ太陽光キットで名前が挙がる部品供給元の図:Anker SOLIXの蓄電池とHoymilesのインバーター。
+- ショップは蓄電にAnker SOLIX(Solarbank 3 Pro、Solarbank 4 Pro、Solarbank Max、増設用バッテリーBP2700は699 €)、インバーターにHoymilesを挙げています。Anker SOLIXはADACのリリースにも記載があります。XLキットの500 Wp TopConモジュールはSunProの名称で販売され、BCとABCのモジュール版もあります。保証は完成システムに25年の自社保証、製品保証は25年(TopCon 500 W)と30年(BC 480 W)、出力保証は両方とも30年です。
+- 当サイトが読んだショップのページに、ドイツ国外の配送先は記載されていません。フッターはドイツとEURのみで、[利用規約](https://kleineskraftwerk.de/pages/allgemeine-geschaftsbedingungen)は決済画面に表示される配送地域を参照しています。決済画面は試していません。
+- ショップにはドイツ国外の配送先の記載がありません。キットはドイツの系統と規則に合わせた設計でもあり、日本では周波数や電圧、系統連系の規則が異なります。日本の状況は[日本のバルコニーソーラー事情](/ja/balcony-solar/balcony-solar-japan-status-2027)をご覧ください。
+- 自社製品は取付システムで、ドイツで開発・製造しています。蓄電池はAnker SOLIX製、インバーターHMS-800-2WBはHoymiles製です。
+- [Trusted Shopsのプロフィール](https://www.trustedshops.de/bewertung/info_XD3B6DCA273FCBA459DFE911522B51AA2.html)は5点満点中4.54です。Trusted Shopsは、プロフィールの要約をAIシステムが顧客レビューから自動生成したものと表示しています。これは意見の要約であり、当サイトが確認した事実ではありません。判断の前に、配送やサービスに関するものを含め、個々のレビューをお読みください。
+- Kleines Kraftwerkの納期はどのくらいですか?
+- 商品ページの発送目安は、蓄電なしで4〜9営業日、蓄電ありで5〜9営業日です(2026年12月13日)。輸送日数は別途かかり、予約商品はさらに時間がかかる場合があります。
+- Kleines Kraftwerkの公式サイトと電話番号は?
+- 公式ショップは[kleineskraftwerk.de](https://www.kleineskraftwerk.de/)です。[法的表示](https://kleineskraftwerk.de/pages/impressum)には、電話番号04202 5079110(月〜金の9時〜16時)とメールkundenservice@kleineskraftwerk.deが記載されています。
+- ElsdorfにあるKleines Kraftwerkの施設は何ですか?
+- Abbendorfer Straße 3, 27404 Elsdorfにある倉庫兼物流センターです。法的表示では返品をこの住所にのみ送るよう求めています。登記上の本社はAchimです。
+- [ADACのプレスリリース](https://presse.adac.de/meldungen/adac-se/das-unternehmen/adac-se-und-kleines-kraftwerk-starten-kooperation-fuer-balkonkraftwerke.html)は会員に少なくとも10%の価格優遇を掲げています。[ショップの告知](https://kleineskraftwerk.de/blogs/magazin/kleines-kraftwerk-wird-adac-vorteilspartner)では、選ばれた3キットが10%割引です。注文前に最新の条件を
+- 位于德国Achim的Kleines Kraftwerk独立档案:创始人、搭配Anker SOLIX储能的即插即用光伏套件、价格、发货时间,以及800 VA上限规则。
+- **Kleines Kraftwerk是德国Achim的即插即用光伏套件零售商,2022年由Markus Struck和Sebastian Hirt创立。** 其商店销售包括搭配Anker SOLIX储能在内的成套产品,以欧元标价,地区仅列出德国。
+- 本页列出的五款套件,从搭配800 W逆变器的1000 Wp(299 €)到搭配5.0 kWh Anker SOLIX储能的4000 Wp(2,089 €),为商店2026年12月13日标价,运费另计。
+- 商品页标明无储能套件4–9个工作日发货,带储能套件5–9个工作日;未列出德国以外的配送目的地。
+- Kleines Kraftwerk DE GmbH是德国的在线零售商,销售即插即用光伏设备(Balkonkraftwerke)、家用电池和配件。注册地址为Gaswerkstr. 1, 28832 Achim,在Amtsgericht Walsrode的商业登记号为HRB 210570,总经理为Markus Struck([法律声明](https://kleineskraftwerk.de/pages/impressum))。物流中心位于Zeven附近的Elsdorf。商店自称客户超过25.1万,这是公司自报数据,我们无法独立核实。我们未找到公开的融资轮次公告。
+- 套件按组件功率(峰瓦,Wp)列出。价格为商店2026年12月13日的标价(欧元);商店还显示更高的划线价,本页不采用。
+- 价格不含安装支架(支架另加99 €起),也不含运费:两款无储能套件运费59 €,三款带储能套件运费69 €。 搭配800 W逆变器的套件是标准的即插即用方案。Okta XL(4000 Wp,8块组件)超出下文简化规则的2 kW组件上限,在将其视为即插即用设备之前,请先向电网运营商或电工咨询。即插即用套件应按制造商说明书安装，必要时电网侧工作应交由具备资质的电工完成。
+- Kleines Kraftwerk(阳台光伏)市场示意图:已确认市场为德国;商店页脚仅列出德国和欧元。
+- 商店页脚只提供德国和欧元选项,所有价格以欧元计。[一般条款](https://kleineskraftwerk.de/pages/allgemeine-geschaftsbedingungen)(§ 7)称,配送范围为结账时显示的配送区域。我们读过的商店页面未列出任何德国以外的目的地,包括奥地利和瑞士。我们没有测试结账流程,从国外下单前请先向商店确认。
+- 商品页标明无储能套件4–9个工作日发货,带储能套件5–9个工作日(2026年12月13日)。[运输时间另计](https://kleineskraftwerk.de/pages/versandkosten)。
+- 套件运费为29 €至99 €;配件、单独电池以及满3,000 €的订单免运费。岛屿配送可能加收费用。
+- 套件和大型系统通常由货运公司配送,只送到路边;之后的搬运由买家自行负责。
+- 消费者自收货起有30天[撤销合同](https://kleineskraftwerk.de/pages/widerrufsrecht)的期限(法定为14天)。退货费用由买家承担,可选的上门取货服务为79.99 €。
+- Kleines Kraftwerk位于阳台光伏供应链的零售商层级。Solarbank储能由Anker SOLIX提供,商店称逆变器HMS-800-2WB的制造商为Hoymiles,公司在德国自行研发和生产不锈钢安装支架系统([StartupMag](https://www.startupmag.de/kleines-kraftwerk-solarpanels-ueberall-anbringen/),2024年4月24日)。公司自己不生产光伏组件或电池。
+- 商店列出的Anker SOLIX和Hoymiles。
+- Kleines Kraftwerk阳台光伏套件所列零部件供应商示意图:Anker SOLIX储能和Hoymiles逆变器。
+- 商店列出的储能品牌为Anker SOLIX(Solarbank 3 Pro、Solarbank 4 Pro、Solarbank Max以及699 €的BP2700扩展电池),逆变器品牌为Hoymiles。ADAC新闻稿也提到Anker SOLIX。XL套件中的500 Wp TopCon组件以SunPro名称销售,商店另有BC和ABC组件版本。商店称整套系统提供25年自有保修,产品质保为25年(TopCon 500 W)和30年(BC 480 W),两者功率质保均为30年。
+- 我们读过的商店页面未列出德国以外的配送目的地:页脚只有德国和欧元,[一般条款](https://kleineskraftwerk.de/pages/allgemeine-geschaftsbedingungen)指向结账时显示的配送区域。我们没有测试结账流程。
+- 商店未列出德国以外的配送目的地。套件也是按德国电网及其规则设计的;其他国家的电压、频率和并网规则可能不同。当地情况可参考[葡萄牙和巴西的阳台光伏](/zh/balcony-solar/balcony-solar-portugal-brazil)。
+- 公司自有产品是安装支架系统,在德国研发和生产。储能来自Anker SOLIX,HMS-800-2WB逆变器来自Hoymiles。
+- [Trusted Shops档案](https://www.trustedshops.de/bewertung/info_XD3B6DCA273FCBA459DFE911522B51AA2.html)显示评分为4.54(满分5分)。Trusted Shops标明该档案的摘要由AI系统根据客户评价自动生成;这是一份意见摘要,并非我们确认的事实。决定之前,请自行阅读单条评价,包括有关配送和服务的评价。
+- 商品页标明无储能套件4–9个工作日发货,带储能套件5–9个工作日(2026年12月13日)。运输时间另计,预订商品可能更久。
+- Kleines Kraftwerk的官方网站和电话是什么?
+- 官方商店为[kleineskraftwerk.de](https://www.kleineskraftwerk.de/)。[法律声明](https://kleineskraftwerk.de/pages/impressum)列出电话04202 5079110(周一至周五9至16时)和邮箱kundenservice@kleineskraftwerk.de。
+- Kleines Kraftwerk在Elsdorf有什么?
+- 位于Abbendorfer Straße 3, 27404 Elsdorf的仓库和物流中心。法律声明要求退货只寄往该地址;公司注册地在Achim。
+- [ADAC新闻稿](https://presse.adac.de/meldungen/adac-se/das-unternehmen/adac-se-und-kleines-kraftwerk-starten-kooperation-fuer-balkonkraftwerke.html)称会员可享至少10%的价格优惠。[商店公告](https://kleineskraftwerk.de/blogs/magazin/kleines-kraftwerk-wird-adac-vorteilspartner)则列出三款指定套件优惠10%。下单前请核对最新条件。
+- Perfil independiente de Kleines Kraftwerk (Achim): fundadores, kits solares con almacenamiento Anker SOLIX, precios, plazos de envío y límite de 800 VA.
+- **Kleines Kraftwerk es un minorista de kits solares enchufables de Achim, Alemania, fundado en 2022 por Markus Struck y Sebastian Hirt.** Su tienda vende kits completos, también con almacenamiento Anker SOLIX, con precios en euros y solo indica Alemania como región.
+- Los cinco kits que se listan aquí van de 1000 Wp con inversor de 800 W (299 €) a 4000 Wp con almacenamiento Anker SOLIX de 5.0 kWh (2.089 €), precios de la tienda el 13 de diciembre de 2026, sin envío.
+- Las fichas indican de 4 a 9 días laborables hasta la expedición sin batería y de 5 a 9 con batería; no se nombra ningún destino fuera de Alemania.
+- Kleines Kraftwerk DE GmbH es un minorista alemán en línea de kits solares enchufables (Balkonkraftwerke), baterías domésticas y accesorios. Su domicilio social es Gaswerkstr. 1, 28832 Achim, inscrito con HRB 210570 en el Amtsgericht Walsrode; Markus Struck es el gerente ([aviso legal](https://kleine
+- Los kits se listan por potencia de módulos en vatios pico (Wp). Los precios de la tienda del 13 de diciembre de 2026 están en euros; la tienda muestra además un precio tachado más alto, que no usamos.
+- Los precios son del kit sin soportes (desde 99 € aparte) y sin envío: 59 € en los dos kits sin batería y 69 € en los tres con batería. Los kits con inversor de 800 W son la opción enchufable sencilla. El Okta XL (4000 Wp, 8 módulos) supera el límite de módulos de 2 kW de la regla simplificada descri
+- El pie de página solo muestra Alemania y EUR como región.
+- Diagrama de mercados de Kleines Kraftwerk (solar de balcón): Alemania confirmada; el pie de página solo muestra Alemania y EUR.
+- El pie de página de la tienda solo ofrece Alemania y EUR, y todos los precios están en euros. Las [condiciones generales](https://kleineskraftwerk.de/pages/allgemeine-geschaftsbedingungen) (§ 7) dicen que se entrega en las zonas que el pago muestra como área de reparto. Las páginas que leímos no nom
+- Entrega, gastos de envío y devoluciones
+- Las fichas indican de 4 a 9 días laborables hasta la expedición sin batería y de 5 a 9 con batería (13 de diciembre de 2026). [Se suma el tiempo de transporte](https://kleineskraftwerk.de/pages/versandkosten).
+- El envío de los kits cuesta de 29 € a 99 €; accesorios, baterías sueltas y pedidos desde 3.000 € van sin coste. Las entregas en islas pueden costar más.
+- Los kits y las instalaciones grandes suelen llegar por transportista, hasta el bordillo; moverlos desde ahí corre por tu cuenta.
+- Los consumidores tienen 30 días desde la recepción para [desistir](https://kleineskraftwerk.de/pages/widerrufsrecht), más que los 14 legales. La devolución la pagas tú; la recogida opcional cuesta 79,99 €.
+- Kleines Kraftwerk se sitúa en el nivel de minorista de la cadena del solar de balcón. Anker SOLIX suministra los sistemas de almacenamiento Solarbank, la tienda señala a Hoymiles como fabricante del inversor HMS-800-2WB y la empresa desarrolla y fabrica en Alemania sus propios sistemas de montaje de
+- Anker SOLIX y Hoymiles, según la tienda.
+- Diagrama de los proveedores de componentes nombrados para los kits de solar de balcón de Kleines Kraftwerk: almacenamiento Anker SOLIX e inversores Hoymiles.
+- La tienda nombra a Anker SOLIX para el almacenamiento (Solarbank 3 Pro, Solarbank 4 Pro, Solarbank Max y la batería de ampliación BP2700, a 699 €) y a Hoymiles para el inversor. Anker SOLIX aparece además en la nota del ADAC. Los módulos TopCon de 500 Wp de los kits XL se venden con el nombre SunPro
+- Las páginas de la tienda que leímos no nombran destinos fuera de Alemania: el pie de página solo ofrece Alemania y EUR, y las [condiciones](https://kleineskraftwerk.de/pages/allgemeine-geschaftsbedingungen) remiten al área de reparto que muestra el pago. No probamos el pago.
+- La tienda no nombra ningún destino fuera de Alemania. Además, los kits están pensados para la red alemana y sus normas; la tensión, la frecuencia de la red y las normas pueden diferir en el extranjero. Para las condiciones locales, consulta [el solar de balcón en España y Latinoamérica](/es/balcony-
+- Sus productos propios son los sistemas de montaje, que desarrolla y fabrica en Alemania. El almacenamiento viene de Anker SOLIX y el inversor HMS-800-2WB de Hoymiles.
+- El [perfil de Trusted Shops](https://www.trustedshops.de/bewertung/info_XD3B6DCA273FCBA459DFE911522B51AA2.html) muestra 4,54 de 5. Trusted Shops indica que el resumen del perfil lo genera automáticamente un sistema de IA a partir de las opiniones de clientes; es un resumen de opiniones, no una const
+- ¿Cuánto tarda en entregar Kleines Kraftwerk?
+- Las fichas indican de 4 a 9 días laborables hasta la expedición sin batería y de 5 a 9 con batería (13 de diciembre de 2026). El transporte se suma y las reservas pueden tardar más.
+- ¿Cuál es la web oficial y el teléfono de Kleines Kraftwerk?
+- La tienda oficial es [kleineskraftwerk.de](https://www.kleineskraftwerk.de/). El [aviso legal](https://kleineskraftwerk.de/pages/impressum) da el teléfono 04202 5079110, de lunes a viernes de 9 a 16, y el correo kundenservice@kleineskraftwerk.de.
+- ¿Qué tiene Kleines Kraftwerk en Elsdorf?
+- Un almacén y centro logístico en Abbendorfer Straße 3, 27404 Elsdorf. El aviso legal pide enviar las devoluciones solo a esa dirección; el domicilio social está en Achim.
+- ¿Hay descuento para socios del ADAC?
+- La [nota de prensa del ADAC](https://presse.adac.de/meldungen/adac-se/das-unternehmen/adac-se-und-kleines-kraftwerk-starten-kooperation-fuer-balkonkraftwerke.html) promete a los socios una ventaja de al menos el 10 %. El [anuncio de la tienda](https://kleineskraftwerk.de/blogs/magazin/kleines-kraftw
+- Perfil independente da Kleines Kraftwerk (Achim): fundadores, kits solares com armazenamento Anker SOLIX, preços, prazos de envio e limite de 800 VA.
+- **A Kleines Kraftwerk é uma varejista de kits solares plug-in de Achim, na Alemanha, fundada em 2022 por Markus Struck e Sebastian Hirt.** A loja vende kits completos, inclusive com armazenamento Anker SOLIX, com preços em euros, e indica apenas a Alemanha como região.
+- Os cinco kits listados aqui vão de 1000 Wp com inversor de 800 W (€ 299) a 4000 Wp com armazenamento Anker SOLIX de 5.0 kWh (€ 2.089), preços da loja em 13 de dezembro de 2026, sem frete.
+- As páginas de produto indicam de 4 a 9 dias úteis até o despacho sem bateria e de 5 a 9 com bateria; nenhum destino fora da Alemanha é citado.
+- A Kleines Kraftwerk DE GmbH é uma varejista alemã on-line de kits solares plug-in (Balkonkraftwerke), baterias residenciais e acessórios. A sede fica na Gaswerkstr. 1, 28832 Achim, registrada sob HRB 210570 no Amtsgericht Walsrode; Markus Struck é o diretor-gerente ([aviso legal](https://kleineskraf
+- Os kits são listados pela potência dos módulos em watt-pico (Wp). Os preços da loja em 13 de dezembro de 2026 estão em euros; a loja também mostra um preço riscado mais alto, que não usamos.
+- Os preços são do kit sem suportes (a partir de € 99 à parte) e sem frete: € 59 nos dois kits sem bateria e € 69 nos três com bateria. Os kits com inversor de 800 W são a opção plug-in simples. O Okta XL (4000 Wp, 8 módulos) ultrapassa o limite de módulos de 2 kW da regra simplificada descrita abaixo
+- O rodapé mostra apenas Alemanha e EUR como região.
+- Diagrama de mercados da Kleines Kraftwerk (energia solar de varanda): Alemanha confirmada; o rodapé mostra só Alemanha e EUR.
+- O rodapé da loja oferece apenas Alemanha e EUR, e todos os preços estão em euros. Os [termos e condições](https://kleineskraftwerk.de/pages/allgemeine-geschaftsbedingungen) (§ 7) dizem que a entrega é feita nas áreas exibidas no checkout como área de entrega. As páginas que lemos não citam nenhum de
+- Entrega, frete e devolução
+- As páginas de produto indicam de 4 a 9 dias úteis até o despacho sem bateria e de 5 a 9 com bateria (13 de dezembro de 2026). [O tempo de transporte é à parte](https://kleineskraftwerk.de/pages/versandkosten).
+- O frete dos kits custa de € 29 a € 99; acessórios, baterias avulsas e pedidos a partir de € 3.000 têm frete grátis. Entregas em ilhas podem custar mais.
+- Kits e sistemas maiores costumam chegar por transportadora, até o meio-fio; levar dali em diante é por sua conta.
+- Consumidores têm 30 dias a partir do recebimento para [desistir da compra](https://kleineskraftwerk.de/pages/widerrufsrecht), acima dos 14 legais. A devolução é paga por você; a coleta opcional custa € 79,99.
+- A Kleines Kraftwerk ocupa a camada de varejo da cadeia de energia solar de varanda. A Anker SOLIX fornece o armazenamento Solarbank, a loja aponta a Hoymiles como fabricante do inversor HMS-800-2WB e a empresa desenvolve e produz na Alemanha seus próprios sistemas de fixação em aço inoxidável ([Star
+- Anker SOLIX e Hoymiles, conforme a loja.
+- Diagrama dos fornecedores de componentes citados para os kits de energia solar de varanda da Kleines Kraftwerk: armazenamento Anker SOLIX e inversores Hoymiles.
+- A loja cita a Anker SOLIX para o armazenamento (Solarbank 3 Pro, Solarbank 4 Pro, Solarbank Max e a bateria de expansão BP2700, a € 699) e a Hoymiles para o inversor. A Anker SOLIX aparece também no comunicado do ADAC. Os módulos TopCon de 500 Wp dos kits XL são vendidos com o nome SunPro; a loja ta
+- As páginas da loja que lemos não citam destinos fora da Alemanha: o rodapé oferece só Alemanha e EUR, e os [termos](https://kleineskraftwerk.de/pages/allgemeine-geschaftsbedingungen) remetem à área de entrega exibida no checkout. Não testamos o checkout.
+- A loja não cita nenhum destino fora da Alemanha. Os kits também são pensados para a rede alemã e suas regras; a tensão, a frequência da rede e as regras podem ser diferentes no exterior. Para as condições locais, veja [energia solar de varanda em Portugal e no Brasil](/pt/balcony-solar/balcony-solar
+- Os produtos próprios são os sistemas de fixação, que ela desenvolve e produz na Alemanha. O armazenamento vem da Anker SOLIX e o inversor HMS-800-2WB da Hoymiles.
+- O [perfil na Trusted Shops](https://www.trustedshops.de/bewertung/info_XD3B6DCA273FCBA459DFE911522B51AA2.html) mostra 4,54 de 5. A Trusted Shops indica que o resumo do perfil é gerado automaticamente por um sistema de IA a partir das avaliações de clientes; é um resumo de opiniões, não uma constataç
+- Qual é o prazo de entrega da Kleines Kraftwerk?
+- As páginas de produto indicam de 4 a 9 dias úteis até o despacho sem bateria e de 5 a 9 com bateria (13 de dezembro de 2026). O transporte é à parte e pré-vendas podem demorar mais.
+- Qual é o site oficial e o telefone da Kleines Kraftwerk?
+- A loja oficial é [kleineskraftwerk.de](https://www.kleineskraftwerk.de/). O [aviso legal](https://kleineskraftwerk.de/pages/impressum) informa o telefone 04202 5079110, de segunda a sexta das 9h às 16h, e o e-mail kundenservice@kleineskraftwerk.de.
+- O que a Kleines Kraftwerk tem em Elsdorf?
+- Um depósito e centro logístico na Abbendorfer Straße 3, 27404 Elsdorf. O aviso legal pede que devoluções sejam enviadas só para esse endereço; a sede registrada fica em Achim.
+- Associados do ADAC têm desconto?
+- O [comunicado do ADAC](https://presse.adac.de/meldungen/adac-se/das-unternehmen/adac-se-und-kleines-kraftwerk-starten-kooperation-fuer-balkonkraftwerke.html) promete aos associados vantagem de pelo menos 10%. O [anúncio da loja](https://kleineskraftwerk.de/blogs/magazin/kleines-kraftwerk-wird-adac-v
+- ملف مستقل عن Kleines Kraftwerk في أخيم: المؤسسان، وأطقم الطاقة الشمسية الجاهزة للتوصيل مع تخزين Anker SOLIX، والأسعار، ومواعيد الشحن، وحد 800 VA.
+- **Kleines Kraftwerk تاجر تجزئة لأطقم الطاقة الشمسية الجاهزة للتوصيل في أخيم بألمانيا، أسسها عام 2022 ماركوس شترونك وسيباستيان هيرت.** يبيع متجرها أطقمًا كاملة، بما فيها أطقم تخزين Anker SOLIX، بأسعار باليورو، ولا يعرض سوى ألمانيا منطقةً.
+- تتراوح الأطقم الخمسة المدرجة هنا من 1000 Wp مع عاكس 800 W (299 €) إلى 4000 Wp مع تخزين Anker SOLIX بسعة 5.0 kWh (2,089 €)، وفق أسعار المتجر في 13 ديسمبر 2026، دون الشحن.
+- تذكر صفحات المنتجات 4–9 أيام عمل حتى الإرسال للأطقم دون تخزين و5–9 أيام مع التخزين، ولا تُذكر أي وجهة خارج ألمانيا.
+- Kleines Kraftwerk DE GmbH تاجر تجزئة ألماني عبر الإنترنت لأجهزة الطاقة الشمسية الجاهزة للتوصيل (Balkonkraftwerke) وبطاريات المنازل والملحقات. المقر المسجل هو Gaswerkstr. 1, 28832 Achim، والسجل التجاري HRB 210570 لدى Amtsgericht Walsrode، والمدير العام ماركوس شترونك ([الإشعار القانوني](https://kleine
+- تُعرض الأطقم بحسب قدرة الألواح بالواط الذروي (Wp). أسعار المتجر في 13 ديسمبر 2026 بالأورو؛ ويعرض المتجر أيضًا سعرًا أعلى مشطوبًا لا نستخدمه.
+- الأسعار للطقم دون حوامل التثبيت (تضاف من 99 €) ودون الشحن: 59 € للطقمين دون تخزين و69 € للأطقم الثلاثة مع التخزين. أطقم العاكس 800 W هي الخيار البسيط الجاهز للتوصيل. أما Okta XL (4000 Wp، 8 ألواح) فيتجاوز حد الألواح البالغ 2 kW في القاعدة المبسطة الموضحة أدناه؛ استشر مشغل الشبكة أو كهربائيًا مؤهلًا 
+- تذييل المتجر يعرض ألمانيا واليورو فقط.
+- مخطط أسواق Kleines Kraftwerk (الطاقة الشمسية للشرفات): ألمانيا مؤكدة؛ ولا يعرض تذييل المتجر سوى ألمانيا واليورو.
+- لا يتيح تذييل المتجر سوى ألمانيا واليورو، وكل الأسعار باليورو. وتنص [الشروط العامة](https://kleineskraftwerk.de/pages/allgemeine-geschaftsbedingungen) (§ 7) على أن التسليم يتم في المناطق المعروضة عند الدفع بوصفها منطقة التوصيل. والصفحات التي قرأناها لا تذكر أي وجهة خارج ألمانيا، ولا النمسا أو سويسرا
+- التسليم وتكاليف الشحن والإرجاع
+- تذكر صفحات المنتجات 4–9 أيام عمل حتى الإرسال للأطقم دون تخزين و5–9 أيام مع التخزين (13 ديسمبر 2026). [ويضاف وقت النقل](https://kleineskraftwerk.de/pages/versandkosten).
+- يكلف شحن الأطقم من 29 € إلى 99 €، وتُشحن الملحقات والبطاريات المنفردة والطلبات من 3,000 € مجانًا. وقد يكلف التسليم إلى الجزر أكثر.
+- تصل الأطقم والأنظمة الكبيرة عادةً عبر شركة شحن حتى حافة الرصيف، وعليك نقلها بعد ذلك.
+- للمستهلك 30 يومًا من الاستلام [للعدول عن الشراء](https://kleineskraftwerk.de/pages/widerrufsrecht)، أكثر من المهلة القانونية البالغة 14 يومًا. تتحمل تكلفة الإرجاع، وخدمة الاستلام الاختيارية بسعر 79.99 €.
+- تقع Kleines Kraftwerk في طبقة التجزئة من سلسلة توريد الطاقة الشمسية للشرفات. توفر Anker SOLIX وحدات التخزين Solarbank، ويذكر المتجر أن Hoymiles هي صانعة العاكس HMS-800-2WB، وتطور الشركة وتنتج في ألمانيا أنظمة تثبيت خاصة بها من الفولاذ المقاوم للصدأ ([StartupMag](https://www.startupmag.de/kleines-kra
+- Anker SOLIX وHoymiles كما يذكرهما المتجر.
+- مخطط موردي المكوّنات المذكورين لأطقم الطاقة الشمسية للشرفات من Kleines Kraftwerk: تخزين Anker SOLIX وعاكسات Hoymiles.
+- يذكر المتجر Anker SOLIX للتخزين (Solarbank 3 Pro وSolarbank 4 Pro وSolarbank Max وبطارية التوسعة BP2700 بسعر 699 €) وHoymiles للعاكس. وتُذكر Anker SOLIX أيضًا في بيان ADAC. تُباع ألواح TopCon بقدرة 500 Wp في أطقم XL باسم SunPro، ويعرض المتجر كذلك نسخًا بألواح BC وABC. ويذكر ضمانًا خاصًا به لمدة 25 ع
+- لا تذكر صفحات المتجر التي قرأناها أي وجهة خارج ألمانيا: التذييل يعرض ألمانيا واليورو فقط، و[الشروط](https://kleineskraftwerk.de/pages/allgemeine-geschaftsbedingungen) تحيل إلى منطقة التوصيل المعروضة عند الدفع. لم نختبر صفحة الدفع.
+- لا يذكر المتجر أي وجهة تسليم خارج ألمانيا. كما صُممت الأطقم للشبكة الألمانية وقواعدها، وقد تختلف قواعد الجهد والتردد والربط بالشبكة في بلدك. للاطلاع على الأوضاع المحلية راجع [الطاقة الشمسية للشرفات في الخليج والشرق الأوسط](/ar/balcony-solar/balcony-solar-gulf-mena).
+- منتجاتها الخاصة هي أنظمة التثبيت التي تطورها وتنتجها في ألمانيا. أما التخزين فمن Anker SOLIX، والعاكس HMS-800-2WB من Hoymiles.
+- يعرض [ملف Trusted Shops](https://www.trustedshops.de/bewertung/info_XD3B6DCA273FCBA459DFE911522B51AA2.html) تقييم 4.54 من 5. تشير Trusted Shops إلى أن ملخص الملف أُنشئ تلقائيًا بواسطة نظام ذكاء اصطناعي من تقييمات العملاء؛ وهو ملخص آراء وليس حقيقة أثبتناها نحن. اقرأ التقييمات الفردية، بما فيها ما يتع
+- كم يستغرق التسليم لدى Kleines Kraftwerk؟
+- تذكر صفحات المنتجات 4–9 أيام عمل حتى الإرسال دون تخزين و5–9 أيام مع التخزين (13 ديسمبر 2026). ويضاف وقت النقل، وقد تستغرق الطلبات المسبقة أطول.
+- ما الموقع الرسمي ورقم الهاتف لدى Kleines Kraftwerk؟
+- المتجر الرسمي هو [kleineskraftwerk.de](https://www.kleineskraftwerk.de/). ويذكر [الإشعار القانوني](https://kleineskraftwerk.de/pages/impressum) الهاتف 04202 5079110 من الاثنين إلى الجمعة من 9 إلى 16، والبريد kundenservice@kleineskraftwerk.de.
+- ماذا يوجد لدى Kleines Kraftwerk في Elsdorf؟
+- مستودع ومركز لوجستي في Abbendorfer Straße 3, 27404 Elsdorf. ويطلب الإشعار القانوني إرسال المرتجعات إلى هذا العنوان فقط، أما المقر المسجل فهو في أخيم.
+- هل يحصل أعضاء ADAC على خصم؟
+- يعد [بيان ADAC](https://presse.adac.de/meldungen/adac-se/das-unternehmen/adac-se-und-kleines-kraftwerk-starten-kooperation-fuer-balkonkraftwerke.html) الأعضاء بميزة سعرية لا تقل عن 10%. ويذكر [إعلان المتجر](https://kleineskraftwerk.de/blogs/magazin/kleines-kraftwerk-wird-adac-vorteilspartner) خصم 10
+- 독일 Achim의 Kleines Kraftwerk 독립 프로필입니다. 창업자, Anker SOLIX 저장장치 포함 플러그인 태양광 키트, 가격, 발송 기간, 800 VA 상한을 소개합니다.
+- **Kleines Kraftwerk는 독일 Achim의 플러그인 태양광 키트 소매업체로, 2022년 Markus Struck과 Sebastian Hirt가 설립했습니다.** 쇼핑몰은 Anker SOLIX 저장장치 포함 제품을 비롯한 완제품 키트를 유로 가격으로 판매하며, 지역은 독일만 표시합니다.
+- 여기에 정리한 5개 키트는 800 W 인버터 포함 1000 Wp(299 €)부터 5.0 kWh Anker SOLIX 저장장치 포함 4000 Wp(2,089 €)까지이며, 2026년 12월 13일 쇼핑몰 가격이고 배송비는 별도입니다.
+- 제품 페이지는 저장장치 없는 키트는 영업일 4~9일, 포함 키트는 5~9일 내 발송으로 안내합니다. 독일 밖 배송지는 언급되지 않습니다.
+- Kleines Kraftwerk DE GmbH는 플러그인 태양광 기기(Balkonkraftwerke), 가정용 배터리, 액세서리를 판매하는 독일 온라인 소매업체입니다. 등록 주소는 Gaswerkstr. 1, 28832 Achim이고 Amtsgericht Walsrode에 HRB 210570으로 등기되어 있으며 대표이사는 Markus Struck입니다([법적 고지](https://kleineskraftwerk.de/pages/impressum)). 물류센터는 Zeven 인근 Elsdorf에 있습니다. 쇼핑몰은 고객 25만 1천 명 이
+- 키트는 모듈 출력(Wp) 기준으로 표시됩니다. 가격은 2026년 12월 13일 쇼핑몰의 유로 표시 가격이며, 쇼핑몰에 함께 표시되는 더 높은 취소선 가격은 사용하지 않았습니다.
+- 가격은 거치대를 제외한 세트(거치대는 99 €부터 추가) 기준이며 배송비는 별도입니다. 저장장치 없는 2개 키트는 59 €, 포함 3개 키트는 69 €입니다. 800 W 인버터 키트가 기본적인 플러그인 방식입니다. Okta XL(4000 Wp, 모듈 8장)은 아래 간소화 규정의 모듈 2 kW 상한을 넘으므로, 플러그인 기기로 보기 전에 계통 운영사나 전기 기술자에게 확인하세요. 플러그인 키트는 제조사 설명서에 따라 설치하고, 필요한 경우 계통 쪽 작업은 자격을 갖춘 전기 기술자에게 맡기세요.
+- Kleines Kraftwerk(베란다 태양광) 시장 도표: 확인된 시장은 독일이며 하단에 독일과 EUR만 표시.
+- 쇼핑몰 하단에서 선택할 수 있는 지역은 독일과 EUR뿐이며 모든 가격은 유로입니다. [이용약관](https://kleineskraftwerk.de/pages/allgemeine-geschaftsbedingungen) (§ 7)은 결제 화면에 배송 지역으로 표시되는 곳에 배송한다고 밝힙니다. 저희가 읽은 페이지에는 오스트리아와 스위스를 포함해 독일 밖 배송지가 없습니다. 결제 화면은 시험하지 않았으므로 해외에서 주문하기 전에 문의하세요.
+- 제품 페이지는 저장장치 없는 키트는 영업일 4~9일, 포함 키트는 5~9일 내 발송으로 안내합니다(2026년 12월 13일). [운송 기간은 별도입니다](https://kleineskraftwerk.de/pages/versandkosten).
+- 키트 배송비는 29 €에서 99 €입니다. 액세서리, 단품 배터리, 3,000 € 이상 주문은 무료이며 도서 지역은 추가 비용이 있을 수 있습니다.
+- 키트와 대형 시스템은 보통 화물 운송으로 도로변까지만 배달되며, 그 이후 운반은 구매자 몫입니다.
+- 소비자는 수령 후 30일 안에 [청약을 철회](https://kleineskraftwerk.de/pages/widerrufsrecht)할 수 있습니다(법정 기간은 14일). 반품 비용은 구매자가 부담하며 선택 가능한 수거 서비스는 79.99 €입니다.
+- Kleines Kraftwerk는 발코니 태양광 공급망에서 소매 단계에 있습니다. Solarbank 저장장치는 Anker SOLIX가 공급하고, 쇼핑몰은 인버터 HMS-800-2WB의 제조사로 Hoymiles를 명시합니다. 회사는 스테인리스 거치 시스템을 독일에서 직접 개발·생산합니다([StartupMag](https://www.startupmag.de/kleines-kraftwerk-solarpanels-ueberall-anbringen/), 2024년 4월 24일). 태양광 모듈이나 배터리는 직접 만들지 않습니다.
+- 쇼핑몰에 명시된 Anker SOLIX와 Hoymiles.
+- Kleines Kraftwerk 베란다 태양광 키트에 명시된 부품 공급사 도표: Anker SOLIX 저장장치와 Hoymiles 인버터.
+- 쇼핑몰은 저장장치로 Anker SOLIX(Solarbank 3 Pro, Solarbank 4 Pro, Solarbank Max, 699 €의 확장 배터리 BP2700), 인버터로 Hoymiles를 명시합니다. Anker SOLIX는 ADAC 보도자료에도 언급됩니다. XL 키트의 500 Wp TopCon 모듈은 SunPro라는 이름으로 판매되며 BC, ABC 모듈 구성도 있습니다. 완제품 시스템에는 25년 자체 보증, 제품 보증은 25년(TopCon 500 W)과 30년(BC 480 W), 출력 보증은 둘 다 30년이라고 안내합니다.
+- 저희가 읽은 쇼핑몰 페이지에는 독일 밖 배송지가 없습니다. 하단에는 독일과 EUR만 있고 [약관](https://kleineskraftwerk.de/pages/allgemeine-geschaftsbedingungen)은 결제 화면에 표시되는 배송 지역을 기준으로 합니다. 결제 화면은 시험하지 않았습니다.
+- 쇼핑몰은 독일 밖 배송지를 언급하지 않습니다. 키트도 독일 계통과 규정에 맞춰 설계되어 있고 한국의 전압·계통 연계 규정은 다를 수 있습니다. 한국 상황은 [한국의 발코니 태양광 현황](/ko/balcony-solar/balcony-solar-south-korea)을 참고하세요.
+- 자체 제품은 거치 시스템이며 독일에서 개발·생산합니다. 저장장치는 Anker SOLIX, HMS-800-2WB 인버터는 Hoymiles 제품입니다.
+- [Trusted Shops 프로필](https://www.trustedshops.de/bewertung/info_XD3B6DCA273FCBA459DFE911522B51AA2.html)은 5점 만점에 4.54입니다. Trusted Shops는 프로필의 요약을 AI 시스템이 고객 리뷰로부터 자동 생성한 것이라고 표시합니다. 이는 의견 요약이며 저희가 확인한 사실이 아닙니다. 결정 전에 배송과 서비스에 관한 것을 포함해 개별 리뷰를 읽어 보세요.
+- Kleines Kraftwerk의 배송 기간은 얼마나 되나요?
+- 제품 페이지는 저장장치 없는 키트는 영업일 4~9일, 포함 키트는 5~9일 내 발송으로 안내합니다(2026년 12월 13일). 운송 기간은 별도이며 예약 주문은 더 걸릴 수 있습니다.
+- Kleines Kraftwerk의 공식 사이트와 전화번호는?
+- 공식 쇼핑몰은 [kleineskraftwerk.de](https://www.kleineskraftwerk.de/)입니다. [법적 고지](https://kleineskraftwerk.de/pages/impressum)에는 전화 04202 5079110(월~금 9~16시)과 이메일 kundenservice@kleineskraftwerk.de가 있습니다.
+- Abbendorfer Straße 3, 27404 Elsdorf의 창고 겸 물류센터입니다. 법적 고지는 반품을 이 주소로만 보내도록 요청하며 등록 본사는 Achim입니다.
+- [ADAC 보도자료](https://presse.adac.de/meldungen/adac-se/das-unternehmen/adac-se-und-kleines-kraftwerk-starten-kooperation-fuer-balkonkraftwerke.html)는 회원에게 최소 10%의 가격 혜택을 안내합니다. [쇼핑몰 공지](https://kleineskraftwerk.de/blogs/magazin/kleines-kraftwerk-wird-adac-vorteilspartner)는 선정된 3개 키트에 10% 할인을 제시합니다. 주문
