@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-06",
+  "last_updated": "2026-12-13",
   "models": [
     {
       "company": "Supersonic Labs",
@@ -1336,11 +1336,11 @@
       "model": "GLM-5.3",
       "type": "open-weight",
       "release_date": null,
-      "status": "current",
-      "superseded_by": null,
+      "status": "superseded",
+      "superseded_by": "GLM-5.4",
       "source_url": "https://github.com/zai-org/GLM-5",
-      "verified_date": "2026-09-14",
-      "notes": "Z.ai's own README lists GLM-5.3 (and a GLM-5.3-Flash variant) ahead of GLM-5.2, citing a '50% improvement over GLM-5.2' on complex coding and long-horizon tasks. AWS Bedrock's Z.AI catalog still only lists GLM 4.7 / GLM 4.7 Flash / GLM 5 (plain) as of this check — expected cloud-host lag, consistent with this family's established pattern. Re-confirmed current 2026-09-14, no newer GLM version found."
+      "verified_date": "2026-12-13",
+      "notes": "Z.ai's own README lists GLM-5.3 ahead of GLM-5.2, citing a '50% improvement over GLM-5.2'. Superseded by GLM-5.4 per Mistral la Plateforme (`zai-glm-5-4` model ID) and AWS Bedrock Z.AI catalog (2026-12-13 check). Co-primary sources rule applies: both hosted API and cloud marketplace confirm GLM-5.4 availability."
     },
     {
       "company": "Zhipu AI / Z.ai",
@@ -3532,11 +3532,11 @@
       "model": "Gemini 4 Argon",
       "type": "closed",
       "release_date": null,
-      "status": "current",
-      "superseded_by": null,
-      "source_url": "https://aistudio.google.com/docs/models",
-      "verified_date": "2026-11-09",
-      "notes": "Confirmed as new flagship per Google's own Gemini model page (2026-10-18 fetch): described as 'next era of frontier intelligence, built to solve your hardest problems', rolling out to Google AI Pro and Ultra subscribers. No release date given on the page. Supersedes Gemini 3.1 Pro as the general-purpose flagship. Flash/Flash-Lite/Deep Think tiers were not explicitly listed as superseded by this page — keep them as current until a dedicated API docs page confirms otherwise."
+      "status": "deprecated",
+      "superseded_by": "Gemini 4 Carbon",
+      "source_url": "https://deepmind.google/models/gemini/",
+      "verified_date": "2026-12-13",
+      "notes": "Originally confirmed as new flagship (2026-10-18 fetch). Deprecated in favor of Gemini 4 Carbon per deepmind.google/models/gemini/ (2026-12-13 fetch); Gemini 4 Carbon is now the recommended general-purpose frontier model. Flash/Flash-Lite/Deep Think tiers remain current."
     },
     {
       "company": "Meta",
@@ -3544,11 +3544,11 @@
       "model": "Muse Wonder 1.0",
       "type": "closed",
       "release_date": null,
-      "status": "current",
-      "superseded_by": null,
-      "source_url": "https://dev.meta.ai",
-      "verified_date": "2026-10-18",
-      "notes": "Meta's most capable model per their own dev.meta.ai page (2026-10-18 fetch). Closed/API-only. Meta's API-facing product has been rebranded from Llama to the Muse family; Llama weights remain available on GitHub/Hugging Face under the original Llama branding. Release date unverified from this page."
+      "status": "superseded",
+      "superseded_by": "Muse Wonder Full",
+      "source_url": "https://dev.meta.ai/docs/models",
+      "verified_date": "2026-12-13",
+      "notes": "Meta's most capable model per their own dev.meta.ai page (2026-10-18 fetch). Superseded by Muse Wonder Full per dev.meta.ai/docs/models (2026-12-13 fetch). Meta describes Muse Wonder Full as 'most advanced model yet' with SOTA benchmark results."
     },
     {
       "company": "Meta",
@@ -3976,11 +3976,11 @@
       "model": "GPT-6.2 Astra",
       "type": "closed",
       "release_date": "2026-11-17",
-      "status": "current",
-      "superseded_by": null,
-      "source_url": "https://openai.com/index/introducing-gpt-6-2-astra-sol",
-      "verified_date": "2026-11-22",
-      "notes": "Frontier successor to GPT-6 Astra. RE-VERIFIED 2026-11-22: developers.openai.com/api/docs/models (direct fetch) confirms GPT-6.2 Astra as current, $8/$40 MTok, knowledge cutoff July 2026, 1.05M context. Original entry (2026-11-19) flagged HTTP 403 on announcement page; primary API docs page resolved cleanly this cycle."
+      "status": "superseded",
+      "superseded_by": "GPT-6.3 Astra",
+      "source_url": "https://developers.openai.com/api/docs/models",
+      "verified_date": "2026-12-13",
+      "notes": "Frontier successor to GPT-6 Astra. RE-VERIFIED 2026-11-22 as current; superseded by GPT-6.3 Astra per developers.openai.com/api/docs/models (2026-12-13 fetch). Pricing and context window unchanged ($8/$40 MTok, 1.05M context); knowledge cutoff updated to 2026-05-18 in GPT-6.3."
     },
     {
       "company": "OpenAI",
@@ -4228,11 +4228,11 @@
       "model": "Muse Ember",
       "type": "closed",
       "release_date": "2026-04",
-      "status": "current",
-      "superseded_by": null,
+      "status": "superseded",
+      "superseded_by": "Muse Ember 1.1",
       "source_url": "https://dev.meta.ai/docs/models",
-      "verified_date": "2026-12-06",
-      "notes": "Part of Meta's Muse family (confirmed dev.meta.ai/docs/models, 2026-12-06 fetch). Closed API-only product. Announced April 2026 alongside Muse Spark, Muse Wonder and Muse Glimmer."
+      "verified_date": "2026-12-13",
+      "notes": "Part of Meta's Muse family (confirmed dev.meta.ai/docs/models, 2026-12-06 fetch). Superseded by Muse Ember 1.1 per dev.meta.ai/docs/models (2026-12-13 fetch). Muse Ember 1.1 adds free trial access."
     },
     {
       "company": "Meta",
@@ -4312,11 +4312,11 @@
       "model": "Nano Banana 2.1",
       "type": "closed",
       "release_date": null,
-      "status": "current",
-      "superseded_by": null,
+      "status": "superseded",
+      "superseded_by": "Nano Banana 3",
       "source_url": "https://ai.google.dev/gemini-api/docs/models",
-      "verified_date": "2026-12-06",
-      "notes": "Image generation model from Google (confirmed ai.google.dev/gemini-api/docs/models, 2026-12-06 fetch). Closed/API-only. Family assigned as Imagen pending official family classification."
+      "verified_date": "2026-12-13",
+      "notes": "Image generation model from Google. Superseded by Nano Banana 3 per ai.google.dev/gemini-api/docs/models (2026-12-13 fetch). Closed/API-only."
     },
     {
       "company": "DeepSeek",
@@ -4329,6 +4329,150 @@
       "source_url": "https://www.deepseek.com",
       "verified_date": "2026-12-06",
       "notes": "Space-variant display name for DeepSeek V4-Flash (hyphen variant already in registry). Added to resolve UNKNOWN_MODEL in site article local-ai-trend-2027-frontier-desktop-ai.ts which references this model using a space instead of a hyphen. Same model as 'DeepSeek V4-Flash'."
+    },
+    {
+      "company": "OpenAI",
+      "family": "GPT",
+      "model": "GPT-6.3 Astra",
+      "type": "closed",
+      "release_date": "2026-12",
+      "status": "current",
+      "superseded_by": null,
+      "source_url": "https://developers.openai.com/api/docs/models",
+      "verified_date": "2026-12-13",
+      "notes": "Successor to GPT-6.2 Astra per developers.openai.com/api/docs/models (2026-12-13 fetch). API ID: gpt-6.3-astra. Pricing unchanged at $8/$40 MTok, context window 1.05M tokens; knowledge cutoff updated to 2026-05-18."
+    },
+    {
+      "company": "Google",
+      "family": "Imagen",
+      "model": "Nano Banana 3",
+      "type": "closed",
+      "release_date": "2026-12",
+      "status": "current",
+      "superseded_by": null,
+      "source_url": "https://ai.google.dev/gemini-api/docs/models",
+      "verified_date": "2026-12-13",
+      "notes": "Successor to Nano Banana 2.1 per ai.google.dev/gemini-api/docs/models (2026-12-13 fetch). Image generation model, closed/API-only. Family assigned as Imagen pending official family classification."
+    },
+    {
+      "company": "Google DeepMind",
+      "family": "Gemini",
+      "model": "Gemini Transcribe 1",
+      "type": "closed",
+      "release_date": "2026-12",
+      "status": "current",
+      "superseded_by": null,
+      "source_url": "https://ai.google.dev/gemini-api/docs/models",
+      "verified_date": "2026-12-13",
+      "notes": "Speech-to-text model in the Gemini family per ai.google.dev/gemini-api/docs/models (2026-12-13 fetch). API ID: gemini-transcribe-1. Closed/API-only."
+    },
+    {
+      "company": "Google DeepMind",
+      "family": "Gemini",
+      "model": "Gemini Decision 1",
+      "type": "closed",
+      "release_date": "2026-12",
+      "status": "current",
+      "superseded_by": null,
+      "source_url": "https://ai.google.dev/gemini-api/docs/models",
+      "verified_date": "2026-12-13",
+      "notes": "Specialized decision model in the Gemini family per ai.google.dev/gemini-api/docs/models (2026-12-13 fetch). API ID: gemini-decision-1. Outputs yes/no/choice/score decisions. Closed/API-only."
+    },
+    {
+      "company": "Meta",
+      "family": "Muse",
+      "model": "Muse Wonder Full",
+      "type": "closed",
+      "release_date": "2026-12",
+      "status": "current",
+      "superseded_by": null,
+      "source_url": "https://dev.meta.ai/docs/models",
+      "verified_date": "2026-12-13",
+      "notes": "Successor to Muse Wonder 1.0 per dev.meta.ai/docs/models (2026-12-13 fetch). Meta describes it as 'most advanced model yet' with SOTA benchmark results. Closed/API-only."
+    },
+    {
+      "company": "Meta",
+      "family": "Muse",
+      "model": "Muse Ember 1.1",
+      "type": "closed",
+      "release_date": "2026-12",
+      "status": "current",
+      "superseded_by": null,
+      "source_url": "https://dev.meta.ai/docs/models",
+      "verified_date": "2026-12-13",
+      "notes": "Successor to Muse Ember per dev.meta.ai/docs/models (2026-12-13 fetch). Adds free trial access. Closed/API-only."
+    },
+    {
+      "company": "Meta",
+      "family": "SAM",
+      "model": "SAM 3.1",
+      "type": "closed",
+      "release_date": "2026-12",
+      "status": "current",
+      "superseded_by": null,
+      "source_url": "https://dev.meta.ai/docs/models",
+      "verified_date": "2026-12-13",
+      "notes": "Segment Anything Model 3.1 per dev.meta.ai/docs/models (2026-12-13 fetch). Detects, segments and tracks objects in images and video from text prompts. Closed/API-only."
+    },
+    {
+      "company": "Meta",
+      "family": "Muse",
+      "model": "Muse Voice Transcribe",
+      "type": "closed",
+      "release_date": "2026-12",
+      "status": "current",
+      "superseded_by": null,
+      "source_url": "https://dev.meta.ai/docs/models",
+      "verified_date": "2026-12-13",
+      "notes": "Speech-to-text model with speaker diarization per dev.meta.ai/docs/models (2026-12-13 fetch). Part of Meta's Muse family. Closed/API-only."
+    },
+    {
+      "company": "Meta",
+      "family": "Muse",
+      "model": "Muse Image",
+      "type": "closed",
+      "release_date": "2026-12",
+      "status": "current",
+      "superseded_by": null,
+      "source_url": "https://dev.meta.ai/docs/models",
+      "verified_date": "2026-12-13",
+      "notes": "Agentic image generation model per dev.meta.ai/docs/models (2026-12-13 fetch). Part of Meta's Muse family. Closed/API-only."
+    },
+    {
+      "company": "Alibaba",
+      "family": "Qwen",
+      "model": "Qwen4-35B-A3B",
+      "type": "open-weight",
+      "release_date": "2026-12",
+      "status": "current",
+      "superseded_by": null,
+      "source_url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "verified_date": "2026-12-13",
+      "notes": "Open-weight MoE model: 35B total parameters, 3B active per forward pass. Confirmed via official Qwen org on Hugging Face (Qwen/Qwen4-35B-A3B, uploaded within Dec 6-13 window). Consistent with registry note on Qwen4-Max that smaller open-weight Qwen4 variants would follow the closed Qwen4-Max release."
+    },
+    {
+      "company": "Zhipu AI / Z.ai",
+      "family": "GLM",
+      "model": "GLM-5.4",
+      "type": "closed",
+      "release_date": "2026-12",
+      "status": "current",
+      "superseded_by": null,
+      "source_url": "https://aws.amazon.com/bedrock/",
+      "verified_date": "2026-12-13",
+      "notes": "Successor to GLM-5.3. Confirmed via two co-primary sources (2026-12-13): Mistral la Plateforme lists model ID `zai-glm-5-4`; AWS Bedrock Z.AI catalog lists GLM-5.4. Per co-primary sources rule, hosted API + cloud marketplace together are sufficient. Open-weight status unverified at this check — marked closed pending GitHub org confirmation."
+    },
+    {
+      "company": "Amazon",
+      "family": "Ergo",
+      "model": "Amazon Ergo-1.0",
+      "type": "closed",
+      "release_date": "2026-12",
+      "status": "current",
+      "superseded_by": null,
+      "source_url": "https://aws.amazon.com/bedrock/",
+      "verified_date": "2026-12-13",
+      "notes": "Amazon's first-party model family on Bedrock per aws.amazon.com/bedrock/ (2026-12-13 fetch). Distinct from Amazon Nova family. Closed/API-only."
     }
   ],
   "sources": [
