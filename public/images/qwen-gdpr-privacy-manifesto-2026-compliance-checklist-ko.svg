@@ -9,7 +9,7 @@
 
   <rect x="18" y="70" width="764" height="48" fill="#F7F2FA" rx="4"/>
   <text x="40" y="100" font-family="system-ui, sans-serif" font-size="12" font-weight="700" fill="#1C1B1F">제5조 — 데이터 최소화</text>
-  <text x="330" y="100" font-family="system-ui, sans-serif" font-size="11" fill="#34A853">✅ 인프라를 벗어나지 않음</text>
+  <text x="330" y="100" font-family="system-ui, sans-serif" font-size="11" fill="#34A853">✅ 여기서는 내부에 유지</text>
   <text x="565" y="100" font-family="system-ui, sans-serif" font-size="11" fill="#F4B400">⚠️ 공급자에게 이전됨</text>
   <rect x="18" y="122" width="764" height="48" fill="#FFFFFF" rx="4"/>
   <text x="40" y="152" font-family="system-ui, sans-serif" font-size="12" font-weight="700" fill="#1C1B1F">제25조 — 설계에 의한 데이터 보호</text>
