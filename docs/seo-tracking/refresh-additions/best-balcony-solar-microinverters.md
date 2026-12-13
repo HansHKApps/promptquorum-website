@@ -1,0 +1,1614 @@
+
+## 2026-12-13 (vs origin/main)
+- The micro-inverter decides whether your balcony solar system needs a cloud account for monitoring and how well it works with Home Assistant. Hoymiles, Deye and APsystems take very different approaches, and in the US only one of the three models compared here is a 120 V plug-in unit.
+- **Of the three micro-inverters compared here, the APsystems EZ1 (US model EZ1-LV) is the one sold as a 120 V plug-in unit, and APsystems publishes a Local API manual for its EZ1 family.** Hoymiles sends data to its S-Miles cloud through a DTU gateway, and Deye defaults to the SOLARMAN cloud. The Hoy
+- APsystems has the clearest documented route: it publishes a Local API manual for the EZ1 (HTTP on your home network, switched on in the AP EasyPower app) and Home Assistant lists an APsystems integration. We have not confirmed that the manual covers the US EZ1-LV. Hoymiles and Deye default to cloud 
+- APsystems EZ1-LV: $325 from APsystems\' US store, 120 V, up to 900 VA
+- Hoymiles HMS-800-2T-NA: $261 at CSE Solar USA, 240/208 V, needs a DTU gateway for monitoring
+- Deye SUN600G3-US-220: 220 V class, no verified US price; local access depends on logger firmware
+- APsystems states the EZ1 is CSA certified to UL 3700; we found no such listing for the Deye or Hoymiles models here
+- Hoymiles vs. Deye vs. APsystems: Key Specs
+- APsystems EZ1-LV ($325 from APsystems US) is a 120 V plug-in unit with up to 900 VA, two MPPT inputs and a 12-year warranty.
+- Hoymiles HMS-800-2T-NA ($261 at CSE Solar USA) is a 240/208 V unit rated at 720 VA continuous; monitoring runs through a DTU gateway and the S-Miles cloud.
+- Deye SUN600–1000G3 US models are 220 V class with a 10-year warranty; community tools can read them locally, but newer logger firmware has been reported to block this.
+- UL 3700 (published December 2025) is separate from UL 1741 and IEEE 1547. APsystems states its EZ1 is CSA certified to it; check the listing for your exact model.
+- Local access depends on the hardware: Home Assistant can only read what the inverter or its gateway exposes.
+- For a 120 V plug-in setup with a documented local interface, the APsystems EZ1 is our pick among these three. PromptQuorum has not tested it.
+- APsystems publishes a Local API manual for the EZ1; check that Local Mode appears in the app for your US unit
+- $325 from APsystems\' US store, with free shipping to the lower 48 states
+- Home Assistant lists an APsystems integration for the EZ1
+- APsystems states the EZ1 is CSA certified to UL 3700 and meets UL 1741 SB; this is the maker\'s own statement
+- Skip this if you need UL 3700 certification confirmed by an independent listing for your exact model, or if plug-in solar is not yet allowed by your state or utility. Check the rules before buying any of these three.
+- APsystems EZ1 Micro-Inverter (EZ1-LV)
+- **We compared three points: US availability and price, whether local (non-cloud) monitoring is documented by the maker or only by community projects, and the safety standards each maker lists.** The details come from manufacturer documents and store listings; PromptQuorum has not tested these units.
+- **APsystems documents a local HTTP API for the EZ1: Local Mode is switched on over Bluetooth in the AP EasyPower app, and the inverter then answers requests on your home network (port 8050).** The manual notes that cloud reporting stops in this mode. We have not confirmed that it covers the US EZ1-L
+- **Hoymiles micro-inverters such as the HMS-800-2T report over Sub-1G radio to a separate DTU gateway, which uploads to S-Miles Cloud.** Hoymiles publishes a Modbus technical note for its DTU-Pro gateway, and the community project OpenDTU can replace the Hoymiles gateway for listed models. OpenDTU li
+- **Deye\'s SUN600–1000G3 line reports to the SOLARMAN cloud by default.** Community tools can read it locally over Modbus TCP, but the [Hypfer cloud-free project](https://github.com/Hypfer/deye-microinverter-cloud-free) warns that newer logger firmware blocks this. Check the firmware on your unit fir
+- **UL 1741 and IEEE 1547 are the long-established US grid-interconnection standards. UL 3700, published in December 2025, is a separate standard for plug-in solar.** APsystems lists UL 1741 SB and IEEE 1547 for the EZ1-LV, Hoymiles lists UL 1741 and IEEE 1547 for the HMS-800-2T-NA, and Deye\'s data s
+- APsystems states its EZ1 is CSA certified to UL 3700. Hoymiles describes a different product, the HiFlow Pro, as UL 3700 compliant ([Electrek, July 2026](https://electrek.co/2026/07/20/us-first-ul-3700-balcony-solar-microinverter-hoymiles/)). We found no UL 3700 claim for the Deye models or the HMS-
+- Grid connection, registration and certification rules differ by country, state and utility. This page is not legal or electrical advice; check with your utility or a qualified electrician.
+- Hoymiles vs. Deye vs. APsystems: Key Specs
+- Built-in Wi-Fi and Bluetooth
+- $261 (CSE Solar USA) · [Check current price](https://csesolarusa.com/product/hoymiles-hms-800-2t-2-in-1-microinverter/)
+- S-Miles Cloud via DTU; DTU-Pro Modbus or OpenDTU
+- SOLARMAN Cloud; community local tools
+- AP EasyPower cloud; EZ1 Local API manual
+- APsystems documents a Local API for the EZ1, and Home Assistant lists an APsystems integration. We have not confirmed that the US EZ1-LV offers Local Mode, so check the app before you rely on it.
+- Not completely. Hoymiles publishes a Modbus note for its DTU-Pro gateway and OpenDTU is a community alternative. Deye units can be read with community tools, though newer logger firmware has been reported to block this.
+- Does any micro-inverter have UL 3700 certification?
+- APsystems states its EZ1 is CSA certified to UL 3700, and Hoymiles describes its HiFlow Pro as UL 3700 compliant. These are the makers\' statements; ask for the certificate or listing for your exact model.
+- The three models list UL 1741 grid-interconnection compliance. UL 3700 is an additional standard for plug-in solar systems, and some rules may require it, so check your state and utility before plugging anything in.
+- Yes. All three brands sell micro-inverters as separate components. Panels, cables and, for Hoymiles, a DTU gateway are bought in addition.
+- It can, particularly for Deye units that rely on community Modbus tools. Check current community reports for your model before assuming local access will persist.
+- CSE Solar USA lists the Hoymiles HMS-800-2T-NA at $261 and APsystems sells the EZ1 at $325, before panels, gateway and installation. We found no verified US price for the Deye model.
+- APsystems sells the 120 V EZ1 as a plug-in product, subject to local rules. The Hoymiles and Deye US models are 220–240 V units, so plan on an electrician. Requirements vary by state and utility.
+- What is the difference between Hoymiles and APsystems micro-inverters?
+- The HMS-800-2T-NA is a 240/208 V unit that needs a DTU gateway for monitoring. The EZ1-LV is a 120 V plug-in unit with built-in Wi-Fi and Bluetooth, up to 900 VA and a 12-year warranty.
+- What is the difference between Hoymiles and Deye micro-inverters?
+- Hoymiles uses a separate DTU gateway and the S-Miles cloud. Deye uses a Wi-Fi logger and the SOLARMAN cloud. The US models compared here are both 220–240 V units, and Deye lists a 10-year warranty.
+- What is a good alternative to Hoymiles for plug-in solar?
+- For a 120 V plug-in setup, the APsystems EZ1 is the alternative among these three. For other US options see our [Enphase micro-inverter profile](/balcony-solar/enphase-microinverter-balcony-solar).
+- Is APsystems an established micro-inverter brand?
+- APsystems says it was founded in 2010 and has been listed on the Shanghai STAR Market since 2022. For the EZ1 it gives a 12-year warranty; its 25-year microinverter warranty excludes the EZ1. See our [APsystems profile](/balcony-solar/apsystems-microinverter-balcony-solar).
+- https://usa.apsystems.com/product/ez1-microinverter/
+- APsystems US store: EZ1 plug-in microinverter
+- https://usa.apsystems.com/ez1-consumers/
+- APsystems: EZ1 consumer page (certification, warranty)
+- https://usa.apsystems.com/warranty/
+- APsystems: warranty terms (25 years excludes EZ1)
+- https://forum.iobroker.net/assets/uploads/files/1701255814508-apsystems-ez1-local-api-user-manual.pdf
+- APsystems EZ1 Local API User Manual (copy)
+- https://www.home-assistant.io/integrations/apsystems/
+- Home Assistant: APsystems integration
+- https://www.hoymiles.com/us/product/hms-700-800-900-1000-na/
+- Hoymiles: HMS-700/800/900/1000-2T-NA product page
+- https://public.files.energysage.com/g_JWtez8uID4dqrYE8IfIQ
+- Hoymiles: North America data sheet
+- public.files.energysage.com
+- https://www.mikrocontroller.net/attachment/552319/Technical-Note-Modbus-implementation-using-3Gen-DTU-Pro-V1.2.pdf
+- Hoymiles: DTU-Pro Modbus technical note (copy)
+- https://www.opendtu.solar/hardware/inverter_overview/
+- OpenDTU: supported inverters
+- https://csesolarusa.com/product/hoymiles-hms-800-2t-2-in-1-microinverter/
+- CSE Solar USA: HMS-800-2T-NA listing
+- https://greenakku.de/media/28/b2/f7/1721740031/2000041_Datenblatt_ENG.pdf
+- Deye: SUN600/800/1000G3 data sheet (copy)
+- https://github.com/Hypfer/deye-microinverter-cloud-free
+- Hypfer: Deye cloud-free project
+- https://electrek.co/2026/07/20/us-first-ul-3700-balcony-solar-microinverter-hoymiles/
+- Electrek: Hoymiles UL 3700 report
+- [APsystems profile](/balcony-solar/apsystems-microinverter-balcony-solar)
+- [Hoymiles profile](/balcony-solar/hoymiles-microinverter-balcony-solar)
+- [Deye profile](/balcony-solar/deye-microinverter-balcony-solar)
+- [Home Assistant balcony solar without cloud](/balcony-solar/home-assistant-balcony-solar-no-cloud)
+- [Best balcony solar kits](/balcony-solar/best-balcony-solar-kits-2026)
+- Documented EZ1 Local API, 120 V plug-in. $325 from APsystems US.
+- 240/208 V unit, $261 at CSE Solar USA; monitoring through a DTU gateway.
+- 220 V class; community local access depends on firmware; no verified US price.
+- El microinversor decide si tu sistema solar de balcón necesita una cuenta en la nube para monitorearse y qué tan bien funciona con Home Assistant. Hoymiles, Deye y APsystems tienen enfoques muy distintos, y en EE. UU. solo uno de los tres modelos comparados es una unidad enchufable de 120 V.
+- **De los tres microinversores comparados, el APsystems EZ1 (modelo de EE. UU. EZ1-LV) se vende como unidad enchufable de 120 V, y APsystems publica un manual de API local para la familia EZ1.** Hoymiles envía datos a la nube S-Miles mediante un gateway DTU y Deye usa por defecto la nube SOLARMAN. Lo
+- APsystems ofrece la vía mejor documentada: publica un manual de API local para el EZ1 (HTTP en tu red doméstica, se activa en la app AP EasyPower) y Home Assistant tiene una integración de APsystems. No hemos confirmado que el manual cubra el EZ1-LV de EE. UU. Hoymiles y Deye usan la nube por defect
+- APsystems EZ1-LV: $325 en la tienda de EE. UU. de APsystems, 120 V, hasta 900 VA
+- Hoymiles HMS-800-2T-NA: $261 en CSE Solar USA, 240/208 V, necesita gateway DTU para monitorear
+- Deye SUN600G3-US-220: clase 220 V, sin precio verificado en EE. UU.; el acceso local depende del firmware
+- APsystems afirma que el EZ1 está certificado por CSA para UL 3700; no hallamos nada así para Deye ni Hoymiles
+- Nuestra elección: APsystems EZ1
+- Hoymiles vs. Deye vs. APsystems: especificaciones
+- APsystems EZ1-LV ($325 en APsystems EE. UU.) es una unidad enchufable de 120 V con hasta 900 VA, dos entradas MPPT y 12 años de garantía.
+- Hoymiles HMS-800-2T-NA ($261 en CSE Solar USA) es de 240/208 V y entrega 720 VA continuos; el monitoreo pasa por un gateway DTU y la nube S-Miles.
+- Los Deye SUN600–1000G3 de EE. UU. son de clase 220 V con 10 años de garantía; herramientas comunitarias los leen localmente, pero firmware reciente del logger podría bloquearlo.
+- UL 3700 (publicada en diciembre de 2025) es distinta de UL 1741 e IEEE 1547. APsystems declara certificación CSA para el EZ1; verifica tu modelo exacto.
+- El acceso local depende del hardware: Home Assistant solo lee lo que exponen el inversor o su gateway.
+- Nuestra elección: APsystems EZ1
+- Para una instalación enchufable de 120 V con interfaz local documentada, el APsystems EZ1 es nuestra elección entre los tres. PromptQuorum no lo ha probado.
+- APsystems publica un manual de API local para el EZ1; comprueba que la app ofrezca el Modo local en tu unidad de EE. UU.
+- $325 en la tienda de EE. UU. de APsystems, con envío gratis a los 48 estados continentales
+- Home Assistant tiene una integración de APsystems para el EZ1
+- APsystems declara que el EZ1 tiene certificación CSA para UL 3700 y cumple UL 1741 SB; es una afirmación del fabricante
+- No lo compres si necesitas una certificación UL 3700 confirmada por un registro independiente para tu modelo, o si la solar enchufable aún no está permitida en tu estado o por tu compañía eléctrica. Revisa las normas antes de comprar cualquiera de los tres.
+- APsystems EZ1 Micro-Inverter (EZ1-LV)
+- **Comparamos tres puntos: disponibilidad y precio en EE. UU., si el monitoreo local (sin nube) lo documenta el fabricante o solo proyectos comunitarios, y las normas de seguridad que cada fabricante indica.** Los datos vienen de documentos del fabricante y tiendas; PromptQuorum no ha probado estos e
+- **APsystems documenta una API HTTP local para el EZ1: el Modo local se activa por Bluetooth en AP EasyPower y el inversor responde en tu red (puerto 8050).** El manual indica que en este modo se detiene el envío a la nube. No hemos confirmado que aplique al EZ1-LV de EE. UU.
+- **Los microinversores Hoymiles como el HMS-800-2T envían datos por radio Sub-1G a un gateway DTU aparte, que los sube a S-Miles Cloud.** Hoymiles publica una nota técnica Modbus para el DTU-Pro, y el proyecto comunitario OpenDTU puede sustituir el gateway en modelos listados. OpenDTU incluye el HMS-
+- **La línea Deye SUN600–1000G3 reporta por defecto a la nube SOLARMAN.** Herramientas comunitarias la leen localmente por Modbus TCP, pero el [proyecto Hypfer](https://github.com/Hypfer/deye-microinverter-cloud-free) advierte que el firmware reciente del logger lo bloquea. Revisa primero tu firmware.
+- **UL 1741 e IEEE 1547 son las normas de interconexión establecidas en EE. UU. UL 3700, publicada en diciembre de 2025, es una norma aparte para solar enchufable.** APsystems indica UL 1741 SB e IEEE 1547 para el EZ1-LV, Hoymiles UL 1741 e IEEE 1547 para el HMS-800-2T-NA y la ficha de Deye UL 1741.
+- APsystems declara que el EZ1 tiene certificación CSA para UL 3700. Hoymiles describe otro producto, el HiFlow Pro, como conforme con UL 3700 ([Electrek, julio de 2026](https://electrek.co/2026/07/20/us-first-ul-3700-balcony-solar-microinverter-hoymiles/)). No hallamos esa afirmación para los Deye ni
+- Las normas de conexión, registro y certificación varían según país, estado y compañía eléctrica. Esta página no es asesoría legal ni eléctrica; consulta a tu compañía o a un electricista calificado.
+- Hoymiles vs. Deye vs. APsystems: especificaciones
+- Wi-Fi y Bluetooth integrados
+- Plazo en EE. UU. sin confirmar
+- $261 (CSE Solar USA) · [Ver precio actual](https://csesolarusa.com/product/hoymiles-hms-800-2t-2-in-1-microinverter/)
+- S-Miles Cloud vía DTU; Modbus DTU-Pro u OpenDTU
+- Sin precio verificado en EE. UU.
+- Nube SOLARMAN; herramientas locales comunitarias
+- Nube AP EasyPower; manual de API local
+- APsystems documenta una API local para el EZ1 y Home Assistant tiene una integración de APsystems. No hemos confirmado que el EZ1-LV de EE. UU. ofrezca Modo local; compruébalo en la app.
+- No del todo. Hoymiles publica una nota Modbus para el DTU-Pro y OpenDTU es una alternativa comunitaria. Los Deye se pueden leer con herramientas comunitarias, aunque firmware reciente del logger podría bloquearlo.
+- ¿Algún microinversor tiene certificación UL 3700?
+- APsystems declara certificación CSA para UL 3700 en el EZ1 y Hoymiles describe el HiFlow Pro como conforme. Son afirmaciones de los fabricantes; pide el certificado de tu modelo exacto.
+- ¿Son seguros los microinversores de Hoymiles, Deye y APsystems sin certificación UL 3700?
+- Los tres modelos indican UL 1741 para la conexión a la red. UL 3700 es una norma adicional para solar enchufable que algunas reglas pueden exigir; revisa tu estado y tu compañía eléctrica.
+- Sí. Las tres marcas venden microinversores sueltos. Aparte se compran paneles, cables y, con Hoymiles, un gateway DTU.
+- Puede ocurrir, sobre todo en unidades Deye que usan herramientas Modbus comunitarias. Revisa reportes recientes de tu modelo.
+- CSE Solar USA ofrece el Hoymiles HMS-800-2T-NA por $261 y APsystems vende el EZ1 por $325, sin paneles, gateway ni instalación. No hallamos un precio verificado en EE. UU. para el Deye.
+- APsystems vende el EZ1 de 120 V como producto enchufable, sujeto a las normas locales. Los modelos estadounidenses de Hoymiles y Deye son de 220–240 V, así que cuenta con un electricista.
+- ¿Qué diferencia hay entre los microinversores Hoymiles y APsystems?
+- El HMS-800-2T-NA es de 240/208 V y necesita un gateway DTU para monitorear. El EZ1-LV es enchufable de 120 V, con Wi-Fi y Bluetooth integrados, hasta 900 VA y 12 años de garantía.
+- ¿Qué diferencia hay entre los microinversores Hoymiles y Deye?
+- Hoymiles usa un gateway DTU aparte y la nube S-Miles; Deye usa un logger Wi-Fi y la nube SOLARMAN. Los dos modelos comparados son de 220–240 V y Deye indica 10 años de garantía.
+- ¿Qué alternativa a Hoymiles hay para solar enchufable?
+- Para una instalación enchufable de 120 V, la alternativa entre estos tres es el APsystems EZ1. Otras opciones en nuestro [perfil de Enphase](/es/balcony-solar/enphase-microinverter-balcony-solar).
+- ¿Es APsystems una marca de microinversores establecida?
+- APsystems dice haberse fundado en 2010 y cotizar en el STAR Market de Shanghái desde 2022. El EZ1 tiene 12 años de garantía; su garantía de 25 años para microinversores excluye el EZ1. Ver el [perfil de APsystems](/es/balcony-solar/apsystems-microinverter-balcony-solar).
+- https://usa.apsystems.com/product/ez1-microinverter/
+- Tienda APsystems EE. UU.: microinversor enchufable EZ1
+- https://usa.apsystems.com/ez1-consumers/
+- APsystems: página de consumidor del EZ1 (certificación, garantía)
+- https://usa.apsystems.com/warranty/
+- APsystems: garantía (los 25 años excluyen el EZ1)
+- https://forum.iobroker.net/assets/uploads/files/1701255814508-apsystems-ez1-local-api-user-manual.pdf
+- Manual de API local del APsystems EZ1 (copia)
+- https://www.home-assistant.io/integrations/apsystems/
+- Home Assistant: integración de APsystems
+- https://www.hoymiles.com/us/product/hms-700-800-900-1000-na/
+- Hoymiles: página de producto HMS-700/800/900/1000-2T-NA
+- https://public.files.energysage.com/g_JWtez8uID4dqrYE8IfIQ
+- Hoymiles: ficha técnica para Norteamérica
+- public.files.energysage.com
+- https://www.mikrocontroller.net/attachment/552319/Technical-Note-Modbus-implementation-using-3Gen-DTU-Pro-V1.2.pdf
+- Hoymiles: nota técnica Modbus del DTU-Pro (copia)
+- https://www.opendtu.solar/hardware/inverter_overview/
+- OpenDTU: inversores compatibles
+- https://csesolarusa.com/product/hoymiles-hms-800-2t-2-in-1-microinverter/
+- CSE Solar USA: oferta HMS-800-2T-NA
+- https://greenakku.de/media/28/b2/f7/1721740031/2000041_Datenblatt_ENG.pdf
+- Deye: ficha técnica SUN600/800/1000G3 (copia)
+- https://github.com/Hypfer/deye-microinverter-cloud-free
+- https://electrek.co/2026/07/20/us-first-ul-3700-balcony-solar-microinverter-hoymiles/
+- Electrek: Hoymiles y UL 3700
+- [Perfil de APsystems](/es/balcony-solar/apsystems-microinverter-balcony-solar)
+- [Perfil de Hoymiles](/es/balcony-solar/hoymiles-microinverter-balcony-solar)
+- [Perfil de Deye](/es/balcony-solar/deye-microinverter-balcony-solar)
+- [Solar de balcón con Home Assistant sin nube](/es/balcony-solar/home-assistant-balcony-solar-no-cloud)
+- [Mejores kits solares de balcón](/es/balcony-solar/best-balcony-solar-kits-2026)
+- API local documentada para el EZ1, enchufable de 120 V. $325 en APsystems EE. UU.
+- Unidad de 240/208 V, $261 en CSE Solar USA; monitoreo mediante gateway DTU.
+- Clase 220 V; el acceso local comunitario depende del firmware; sin precio verificado en EE. UU.
+- O microinversor define se o seu sistema solar de varanda precisa de conta na nuvem para monitoramento e se funciona bem com o Home Assistant. Hoymiles, Deye e APsystems seguem caminhos muito diferentes, e nos EUA só um dos três modelos comparados é uma unidade de tomada em 120 V.
+- **Dos três microinversores comparados, o APsystems EZ1 (modelo dos EUA EZ1-LV) é vendido como unidade de tomada em 120 V, e a APsystems publica um manual de API local para a família EZ1.** A Hoymiles envia dados à nuvem S-Miles por um gateway DTU, e a Deye usa por padrão a nuvem SOLARMAN. Os modelos
+- A APsystems tem o caminho mais bem documentado: publica um manual de API local para o EZ1 (HTTP na sua rede doméstica, ativado no app AP EasyPower) e o Home Assistant tem uma integração da APsystems. Não confirmamos que o manual cobre o EZ1-LV dos EUA. Hoymiles e Deye usam a nuvem por padrão, com op
+- APsystems EZ1-LV: $325 na loja americana da APsystems, 120 V, até 900 VA
+- Hoymiles HMS-800-2T-NA: $261 na CSE Solar USA, 240/208 V, precisa de gateway DTU para monitorar
+- Deye SUN600G3-US-220: classe 220 V, sem preço verificado nos EUA; o acesso local depende do firmware
+- A APsystems afirma que o EZ1 tem certificação CSA para UL 3700; não achamos isso para Deye nem Hoymiles
+- Nossa escolha: APsystems EZ1
+- Hoymiles vs. Deye vs. APsystems: especificações
+- APsystems EZ1-LV ($325 na APsystems EUA) é uma unidade de tomada em 120 V com até 900 VA, duas entradas MPPT e 12 anos de garantia.
+- Hoymiles HMS-800-2T-NA ($261 na CSE Solar USA) é de 240/208 V e entrega 720 VA contínuos; o monitoramento passa por um gateway DTU e pela nuvem S-Miles.
+- Os Deye SUN600–1000G3 dos EUA são de classe 220 V com 10 anos de garantia; ferramentas da comunidade os leem localmente, mas firmware recente do logger pode bloquear.
+- A UL 3700 (publicada em dezembro de 2025) é separada da UL 1741 e da IEEE 1547. A APsystems declara certificação CSA para o EZ1; confira seu modelo exato.
+- O acesso local depende do hardware: o Home Assistant só lê o que o inversor ou o gateway expõem.
+- Nossa escolha: APsystems EZ1
+- Para uma instalação de tomada em 120 V com interface local documentada, o APsystems EZ1 é nossa escolha entre os três. A PromptQuorum não o testou.
+- A APsystems publica um manual de API local para o EZ1; confira se o app oferece o Modo Local na sua unidade dos EUA
+- $325 na loja americana da APsystems, com frete grátis para os 48 estados contíguos
+- O Home Assistant tem uma integração da APsystems para o EZ1
+- A APsystems declara que o EZ1 tem certificação CSA para UL 3700 e atende à UL 1741 SB; é uma afirmação do fabricante
+- Não compre se você precisa de certificação UL 3700 confirmada por um registro independente para o seu modelo, ou se a solar de tomada ainda não é permitida no seu estado ou pela concessionária. Confira as regras antes de comprar qualquer um dos três.
+- APsystems EZ1 Micro-Inverter (EZ1-LV)
+- **Comparamos três pontos: disponibilidade e preço nos EUA, se o monitoramento local (sem nuvem) é documentado pelo fabricante ou só por projetos da comunidade, e as normas de segurança que cada fabricante indica.** Os dados vêm de documentos do fabricante e de lojas; a PromptQuorum não testou esses 
+- **A APsystems documenta uma API HTTP local para o EZ1: o Modo Local é ativado por Bluetooth no AP EasyPower e o inversor passa a responder na sua rede (porta 8050).** O manual informa que o envio à nuvem para nesse modo. Não confirmamos que vale para o EZ1-LV dos EUA.
+- **Microinversores Hoymiles como o HMS-800-2T enviam dados por rádio Sub-1G a um gateway DTU separado, que os manda à S-Miles Cloud.** A Hoymiles publica uma nota técnica Modbus para o DTU-Pro, e o projeto comunitário OpenDTU pode substituir o gateway em modelos listados. O OpenDTU lista o HMS-800-2T
+- **A linha Deye SUN600–1000G3 envia dados por padrão à nuvem SOLARMAN.** Ferramentas da comunidade fazem a leitura local por Modbus TCP, mas o [projeto Hypfer](https://github.com/Hypfer/deye-microinverter-cloud-free) avisa que firmware recente do logger bloqueia isso. Confira primeiro o firmware.
+- **UL 1741 e IEEE 1547 são as normas de interconexão consolidadas nos EUA. A UL 3700, publicada em dezembro de 2025, é uma norma separada para solar de tomada.** A APsystems indica UL 1741 SB e IEEE 1547 para o EZ1-LV, a Hoymiles UL 1741 e IEEE 1547 para o HMS-800-2T-NA e a ficha da Deye UL 1741.
+- A APsystems declara que o EZ1 tem certificação CSA para UL 3700. A Hoymiles descreve outro produto, o HiFlow Pro, como conforme à UL 3700 ([Electrek, julho de 2026](https://electrek.co/2026/07/20/us-first-ul-3700-balcony-solar-microinverter-hoymiles/)). Não achamos essa afirmação para os Deye nem pa
+- As regras de conexão, registro e certificação variam por país, estado e concessionária. Esta página não é orientação jurídica nem elétrica; consulte a concessionária ou um eletricista qualificado.
+- Hoymiles vs. Deye vs. APsystems: especificações
+- Wi-Fi e Bluetooth integrados
+- Prazo nos EUA não confirmado
+- $261 (CSE Solar USA) · [Ver preço atual](https://csesolarusa.com/product/hoymiles-hms-800-2t-2-in-1-microinverter/)
+- S-Miles Cloud via DTU; Modbus DTU-Pro ou OpenDTU
+- Sem preço verificado nos EUA
+- Nuvem SOLARMAN; ferramentas locais da comunidade
+- Nuvem AP EasyPower; manual de API local
+- A APsystems documenta uma API local para o EZ1, e o Home Assistant tem uma integração da APsystems. Não confirmamos que o EZ1-LV dos EUA oferece o Modo Local; verifique no app.
+- Não totalmente. A Hoymiles publica uma nota Modbus para o DTU-Pro, e o OpenDTU é uma alternativa da comunidade. Os Deye podem ser lidos com ferramentas da comunidade, embora firmware recente do logger possa bloquear.
+- Algum microinversor tem certificação UL 3700?
+- A APsystems declara certificação CSA para UL 3700 no EZ1, e a Hoymiles descreve o HiFlow Pro como conforme. São declarações dos fabricantes; peça o certificado do seu modelo exato.
+- Os microinversores Hoymiles, Deye e APsystems são seguros sem certificação UL 3700?
+- Os três modelos indicam UL 1741 para a conexão à rede. A UL 3700 é uma norma adicional para solar de tomada que algumas regras podem exigir; confira seu estado e a concessionária.
+- Sim. As três marcas vendem microinversores avulsos. Painéis, cabos e, na Hoymiles, o gateway DTU são comprados à parte.
+- Pode, principalmente em unidades Deye que dependem de ferramentas Modbus da comunidade. Veja relatos recentes do seu modelo.
+- A CSE Solar USA oferece o Hoymiles HMS-800-2T-NA por $261 e a APsystems vende o EZ1 por $325, sem painéis, gateway nem instalação. Não achamos preço verificado nos EUA para o Deye.
+- A APsystems vende o EZ1 de 120 V como produto de tomada, sujeito às regras locais. Os modelos americanos de Hoymiles e Deye são de 220–240 V, então conte com um eletricista.
+- Qual é a diferença entre microinversores Hoymiles e APsystems?
+- O HMS-800-2T-NA é de 240/208 V e precisa de gateway DTU para monitorar. O EZ1-LV é de tomada em 120 V, com Wi-Fi e Bluetooth integrados, até 900 VA e 12 anos de garantia.
+- Qual é a diferença entre microinversores Hoymiles e Deye?
+- A Hoymiles usa um gateway DTU separado e a nuvem S-Miles; a Deye usa um logger Wi-Fi e a nuvem SOLARMAN. Os dois modelos comparados são de 220–240 V, e a Deye indica 10 anos de garantia.
+- Qual alternativa à Hoymiles existe para solar de tomada?
+- Para uma instalação de tomada em 120 V, a alternativa entre os três é o APsystems EZ1. Outras opções no nosso [perfil da Enphase](/pt/balcony-solar/enphase-microinverter-balcony-solar).
+- A APsystems é uma marca de microinversores estabelecida?
+- A APsystems diz ter sido fundada em 2010 e estar listada no STAR Market de Xangai desde 2022. O EZ1 tem 12 anos de garantia; a garantia de 25 anos para microinversores exclui o EZ1. Veja o [perfil da APsystems](/pt/balcony-solar/apsystems-microinverter-balcony-solar).
+- https://usa.apsystems.com/product/ez1-microinverter/
+- Loja APsystems EUA: microinversor de tomada EZ1
+- https://usa.apsystems.com/ez1-consumers/
+- APsystems: página do consumidor EZ1 (certificação, garantia)
+- https://usa.apsystems.com/warranty/
+- APsystems: garantia (os 25 anos excluem o EZ1)
+- https://forum.iobroker.net/assets/uploads/files/1701255814508-apsystems-ez1-local-api-user-manual.pdf
+- Manual da API local do APsystems EZ1 (cópia)
+- https://www.home-assistant.io/integrations/apsystems/
+- Home Assistant: integração APsystems
+- https://www.hoymiles.com/us/product/hms-700-800-900-1000-na/
+- Hoymiles: página do produto HMS-700/800/900/1000-2T-NA
+- https://public.files.energysage.com/g_JWtez8uID4dqrYE8IfIQ
+- Hoymiles: ficha técnica para a América do Norte
+- public.files.energysage.com
+- https://www.mikrocontroller.net/attachment/552319/Technical-Note-Modbus-implementation-using-3Gen-DTU-Pro-V1.2.pdf
+- Hoymiles: nota técnica Modbus do DTU-Pro (cópia)
+- https://www.opendtu.solar/hardware/inverter_overview/
+- OpenDTU: inversores compatíveis
+- https://csesolarusa.com/product/hoymiles-hms-800-2t-2-in-1-microinverter/
+- CSE Solar USA: oferta do HMS-800-2T-NA
+- https://greenakku.de/media/28/b2/f7/1721740031/2000041_Datenblatt_ENG.pdf
+- Deye: ficha técnica SUN600/800/1000G3 (cópia)
+- https://github.com/Hypfer/deye-microinverter-cloud-free
+- https://electrek.co/2026/07/20/us-first-ul-3700-balcony-solar-microinverter-hoymiles/
+- Electrek: Hoymiles e UL 3700
+- [Perfil da APsystems](/pt/balcony-solar/apsystems-microinverter-balcony-solar)
+- [Perfil da Hoymiles](/pt/balcony-solar/hoymiles-microinverter-balcony-solar)
+- [Perfil da Deye](/pt/balcony-solar/deye-microinverter-balcony-solar)
+- [Solar de varanda com Home Assistant sem nuvem](/pt/balcony-solar/home-assistant-balcony-solar-no-cloud)
+- [Melhores kits solares de varanda](/pt/balcony-solar/best-balcony-solar-kits-2026)
+- API local documentada para o EZ1, tomada em 120 V. $325 na APsystems EUA.
+- Unidade de 240/208 V, $261 na CSE Solar USA; monitoramento via gateway DTU.
+- Classe 220 V; acesso local da comunidade depende do firmware; sem preço verificado nos EUA.
+- يحدد المايكرو إنفرتر ما إذا كان نظام شرفتك يحتاج إلى حساب سحابي للمراقبة ومدى توافقه مع Home Assistant. تتبع Hoymiles وDeye وAPsystems أساليب مختلفة جدًا، وفي الولايات المتحدة طراز واحد فقط من الثلاثة المقارنة يعمل بقابس 120 فولت.
+- **من بين الطرز الثلاثة المقارنة، يُباع APsystems EZ1 (الطراز الأمريكي EZ1-LV) كوحدة قابسية 120 فولت، وتنشر APsystems دليل واجهة برمجة محلية لعائلة EZ1.** ترسل Hoymiles البيانات إلى سحابة S-Miles عبر بوابة DTU، وتستخدم Deye سحابة SOLARMAN افتراضيًا. طرازا Hoymiles وDeye الأمريكيان يعملان على 220–240 
+- المسار الأوضح توثيقًا هو APsystems: تنشر دليل واجهة محلية لـ EZ1 (عبر HTTP داخل شبكتك المنزلية، ويُفعَّل في تطبيق AP EasyPower)، ولدى Home Assistant تكامل APsystems. لم نتأكد من أن الدليل يشمل الطراز الأمريكي EZ1-LV. تعتمد Hoymiles وDeye افتراضيًا على السحابة، مع خيارات محلية عبر بوابة أو أدوات مجتم
+- APsystems EZ1-LV: ‏$325 من متجر APsystems الأمريكي، 120 فولت، حتى 900 VA
+- Hoymiles HMS-800-2T-NA: ‏$261 لدى CSE Solar USA، 240/208 فولت، تلزم بوابة DTU للمراقبة
+- Deye SUN600G3-US-220: فئة 220 فولت، لا سعر أمريكي موثق، والوصول المحلي رهن البرنامج الثابت
+- تذكر APsystems أن EZ1 معتمد من CSA وفق UL 3700؛ لم نجد ذلك لطرازي Deye وHoymiles هنا
+- Hoymiles وDeye وAPsystems: المواصفات الرئيسية
+- APsystems EZ1-LV (‏$325 لدى APsystems الأمريكية) وحدة قابسية 120 فولت حتى 900 VA بمدخلي MPPT وضمان 12 عامًا.
+- Hoymiles HMS-800-2T-NA (‏$261 لدى CSE Solar USA) يعمل على 240/208 فولت بقدرة مستمرة 720 VA، والمراقبة عبر بوابة DTU وسحابة S-Miles.
+- طرازات Deye SUN600–1000G3 الأمريكية من فئة 220 فولت بضمان 10 أعوام؛ تقرؤها أدوات مجتمعية محليًا، لكن يُبلّغ أن البرنامج الثابت الأحدث يمنع ذلك.
+- معيار UL 3700 (صدر في ديسمبر 2025) منفصل عن UL 1741 وIEEE 1547. تذكر APsystems أن EZ1 معتمد من CSA؛ تحقق من طرازك المحدد.
+- الوصول المحلي رهن العتاد: لا يقرأ Home Assistant إلا ما يتيحه العاكس أو بوابته.
+- لإعداد قابسي 120 فولت بواجهة محلية موثقة، نرشح APsystems EZ1 من بين الثلاثة. لم تختبره PromptQuorum.
+- تنشر APsystems دليل واجهة محلية لـ EZ1؛ تأكد من ظهور الوضع المحلي في التطبيق لوحدتك الأمريكية
+- ‏$325 من متجر APsystems الأمريكي، مع شحن مجاني للولايات الـ48 المتجاورة
+- يوفر Home Assistant تكامل APsystems لـ EZ1
+- تذكر APsystems أن EZ1 معتمد من CSA وفق UL 3700 ويستوفي UL 1741 SB؛ وهذا تصريح من الشركة نفسها
+- لا تشترِه إذا كنت تحتاج إلى شهادة UL 3700 مؤكدة من سجل مستقل لطرازك، أو إذا كانت الطاقة الشمسية القابسية غير مسموحة بعد في ولايتك أو لدى شركة الكهرباء. راجع القواعد قبل شراء أي من الثلاثة.
+- APsystems EZ1 Micro-Inverter (EZ1-LV)
+- **قارنّا ثلاث نقاط: التوفر والسعر في الولايات المتحدة، وهل توثّق الشركة المراقبة المحلية (بلا سحابة) أم تعتمد على مشاريع المجتمع، ومعايير السلامة التي تذكرها كل شركة.** المعلومات من وثائق الشركات وصفحات المتاجر؛ ولم تختبر PromptQuorum هذه الأجهزة.
+- **توثّق APsystems واجهة HTTP محلية لـ EZ1: يُفعَّل الوضع المحلي عبر البلوتوث في AP EasyPower، فيستجيب العاكس داخل شبكتك (المنفذ 8050).** يشير الدليل إلى توقف الإرسال إلى السحابة في هذا الوضع. ولم نتأكد من انطباقه على EZ1-LV الأمريكي.
+- **ترسل عواكس Hoymiles مثل HMS-800-2T بياناتها لاسلكيًا (Sub-1G) إلى بوابة DTU منفصلة ترفعها إلى S-Miles Cloud.** تنشر Hoymiles ملاحظة تقنية Modbus لبوابة DTU-Pro، ويمكن لمشروع OpenDTU المجتمعي أن يحل محل البوابة في الطرازات المدرجة. يدرج OpenDTU طراز HMS-800-2T دون ذكر نسخة -NA.
+- **ترسل سلسلة Deye SUN600–1000G3 بياناتها افتراضيًا إلى سحابة SOLARMAN.** تقرؤها أدوات مجتمعية محليًا عبر Modbus TCP، لكن [مشروع Hypfer](https://github.com/Hypfer/deye-microinverter-cloud-free) ينبّه إلى أن البرنامج الثابت الأحدث يمنع ذلك. تحقق من إصدارك أولًا.
+- **UL 1741 وIEEE 1547 معياران أمريكيان راسخان للربط بالشبكة. أما UL 3700 الصادر في ديسمبر 2025 فمعيار منفصل للطاقة الشمسية القابسية.** تذكر APsystems لـ EZ1-LV معيارَي UL 1741 SB وIEEE 1547، وتذكر Hoymiles لطراز HMS-800-2T-NA معيارَي UL 1741 وIEEE 1547، وتذكر ورقة Deye معيار UL 1741.
+- تذكر APsystems أن EZ1 معتمد من CSA وفق UL 3700. وتصف Hoymiles منتجًا آخر، HiFlow Pro، بأنه متوافق مع UL 3700 ([Electrek، يوليو 2026](https://electrek.co/2026/07/20/us-first-ul-3700-balcony-solar-microinverter-hoymiles/)). لم نجد مثل هذا التصريح لطرازات Deye أو HMS-800-2T-NA.
+- تختلف قواعد الربط والتسجيل والاعتماد حسب الدولة والولاية وشركة الكهرباء. هذه الصفحة ليست استشارة قانونية أو كهربائية؛ راجع شركة الكهرباء أو كهربائيًا مؤهلًا.
+- Hoymiles وDeye وAPsystems: المواصفات الرئيسية
+- المدة الأمريكية غير مؤكدة
+- ‏$261 (CSE Solar USA) · [تحقق من السعر الحالي](https://csesolarusa.com/product/hoymiles-hms-800-2t-2-in-1-microinverter/)
+- S-Miles Cloud عبر DTU؛ Modbus DTU-Pro أو OpenDTU
+- سحابة SOLARMAN؛ أدوات محلية مجتمعية
+- ‏$325 · [تحقق من السعر الحالي](https://usa.apsystems.com/product/ez1-microinverter/)
+- سحابة AP EasyPower؛ دليل واجهة محلية
+- ما المايكرو إنفرتر الذي يعمل مع Home Assistant دون حساب سحابي؟
+- توثّق APsystems واجهة محلية لـ EZ1 ويوفر Home Assistant تكامل APsystems. لم نتأكد من توفر الوضع المحلي في EZ1-LV الأمريكي، فتحقق منه في التطبيق.
+- ليس بالكامل. تنشر Hoymiles ملاحظة Modbus لبوابة DTU-Pro، وOpenDTU بديل مجتمعي. ويمكن قراءة Deye بأدوات مجتمعية، وإن كان يُبلّغ أن البرنامج الأحدث قد يمنع ذلك.
+- هل يوجد مايكرو إنفرتر حاصل على UL 3700؟
+- تذكر APsystems أن EZ1 معتمد من CSA وفق UL 3700، وتصف Hoymiles طراز HiFlow Pro بأنه متوافق. هذه تصريحات الشركات؛ اطلب شهادة طرازك المحدد.
+- هل طرازات Hoymiles وDeye وAPsystems آمنة دون شهادة UL 3700؟
+- تذكر الطرازات الثلاثة توافقها مع UL 1741 للربط بالشبكة. وUL 3700 معيار إضافي للأنظمة القابسية قد تشترطه بعض القواعد، فراجع ولايتك وشركة الكهرباء.
+- هل يمكن شراء المايكرو إنفرتر منفصلًا عن الطقم؟
+- نعم. تبيع العلامات الثلاث العواكس منفردة. وتُشترى الألواح والكابلات، وبوابة DTU في حالة Hoymiles، بشكل إضافي.
+- هل يعطل تحديث البرنامج الثابت الوصول المحلي؟
+- قد يحدث ذلك، خصوصًا في وحدات Deye المعتمدة على أدوات Modbus المجتمعية. راجع التقارير الحديثة لطرازك.
+- ما فرق السعر بين العلامات الثلاث؟
+- تعرض CSE Solar USA طراز Hoymiles HMS-800-2T-NA بسعر $261، وتبيع APsystems طراز EZ1 بسعر $325، دون الألواح والبوابة والتركيب. لم نجد سعرًا أمريكيًا موثقًا لـ Deye.
+- هل أحتاج إلى كهربائي لتركيب المايكرو إنفرتر؟
+- تبيع APsystems طراز EZ1 بجهد 120 فولت كمنتج قابسي مع مراعاة القواعد المحلية. أما طرازا Hoymiles وDeye الأمريكيان فيعملان على 220–240 فولت، فاستعن بكهربائي.
+- ما الفرق بين عواكس Hoymiles وAPsystems؟
+- HMS-800-2T-NA يعمل على 240/208 فولت ويحتاج بوابة DTU للمراقبة. أما EZ1-LV فقابسي 120 فولت مع Wi-Fi وبلوتوث مدمجين، حتى 900 VA وضمان 12 عامًا.
+- ما الفرق بين عواكس Hoymiles وDeye؟
+- تستخدم Hoymiles بوابة DTU منفصلة وسحابة S-Miles، وتستخدم Deye مسجل Wi-Fi وسحابة SOLARMAN. كلا الطرازين المقارنين بجهد 220–240 فولت، وضمان Deye عشرة أعوام.
+- ما البديل المناسب لـ Hoymiles في الأنظمة القابسية؟
+- لإعداد قابسي 120 فولت، البديل بين الثلاثة هو APsystems EZ1. لخيارات أمريكية أخرى راجع [صفحة Enphase](/ar/balcony-solar/enphase-microinverter-balcony-solar).
+- هل APsystems علامة راسخة؟
+- تقول APsystems إنها تأسست عام 2010 ومدرجة في سوق STAR بشنغهاي منذ 2022. ضمان EZ1 اثنا عشر عامًا، وضمان 25 عامًا لعواكسها لا يشمل EZ1. راجع [صفحة APsystems](/ar/balcony-solar/apsystems-microinverter-balcony-solar).
+- https://usa.apsystems.com/product/ez1-microinverter/
+- متجر APsystems الأمريكي: عاكس EZ1 القابسي
+- https://usa.apsystems.com/ez1-consumers/
+- APsystems: صفحة المستهلك لـ EZ1 (الاعتماد والضمان)
+- https://usa.apsystems.com/warranty/
+- APsystems: شروط الضمان (25 عامًا لا تشمل EZ1)
+- https://forum.iobroker.net/assets/uploads/files/1701255814508-apsystems-ez1-local-api-user-manual.pdf
+- دليل الواجهة المحلية لـ APsystems EZ1 (نسخة)
+- https://www.home-assistant.io/integrations/apsystems/
+- Home Assistant: تكامل APsystems
+- https://www.hoymiles.com/us/product/hms-700-800-900-1000-na/
+- Hoymiles: صفحة المنتج HMS-700/800/900/1000-2T-NA
+- https://public.files.energysage.com/g_JWtez8uID4dqrYE8IfIQ
+- Hoymiles: ورقة بيانات أمريكا الشمالية
+- public.files.energysage.com
+- https://www.mikrocontroller.net/attachment/552319/Technical-Note-Modbus-implementation-using-3Gen-DTU-Pro-V1.2.pdf
+- Hoymiles: ملاحظة Modbus لـ DTU-Pro (نسخة)
+- https://www.opendtu.solar/hardware/inverter_overview/
+- OpenDTU: العواكس المدعومة
+- https://csesolarusa.com/product/hoymiles-hms-800-2t-2-in-1-microinverter/
+- CSE Solar USA: عرض HMS-800-2T-NA
+- https://greenakku.de/media/28/b2/f7/1721740031/2000041_Datenblatt_ENG.pdf
+- Deye: ورقة بيانات SUN600/800/1000G3 (نسخة)
+- https://github.com/Hypfer/deye-microinverter-cloud-free
+- Hypfer: مشروع Deye بلا سحابة
+- https://electrek.co/2026/07/20/us-first-ul-3700-balcony-solar-microinverter-hoymiles/
+- Electrek: تقرير Hoymiles وUL 3700
+- [صفحة APsystems](/ar/balcony-solar/apsystems-microinverter-balcony-solar)
+- [صفحة Hoymiles](/ar/balcony-solar/hoymiles-microinverter-balcony-solar)
+- [صفحة Deye](/ar/balcony-solar/deye-microinverter-balcony-solar)
+- [الطاقة الشمسية للشرفة مع Home Assistant بلا سحابة](/ar/balcony-solar/home-assistant-balcony-solar-no-cloud)
+- [أفضل أطقم الطاقة الشمسية للشرفة](/ar/balcony-solar/best-balcony-solar-kits-2026)
+- واجهة محلية موثقة لـ EZ1، قابسي 120 فولت. ‏$325 لدى APsystems الأمريكية.
+- وحدة 240/208 فولت، ‏$261 لدى CSE Solar USA؛ المراقبة عبر بوابة DTU.
+- فئة 220 فولت؛ الوصول المحلي المجتمعي رهن البرنامج الثابت؛ لا سعر أمريكي موثق.
+- マイクロインバーターは、監視にクラウドアカウントが必要かどうかと、Home Assistantとの相性を左右します。Hoymiles、Deye、APsystemsは方式が大きく異なり、米国でここで比較する3機種のうち120Vのコンセントに差し込むタイプは1機種だけです。
+- Hoymiles、Deye、APsystemsのバルコニーソーラー用マイクロインバーターを価格・監視方式・ローカル制御で比較。ネイティブなローカルAPIを持つ唯一の製品を含みます。
+- **比較する3機種のうち、APsystems EZ1（米国型番EZ1-LV）は120Vのプラグイン製品として販売され、APsystemsはEZ1シリーズのローカルAPIマニュアルを公開しています。** HoymilesはDTUゲートウェイ経由でS-Milesクラウドへ、DeyeはSOLARMANクラウドへ標準でデータを送ります。HoymilesとDeyeの米国モデルは220〜240V機です。PromptQuorumはいずれもテストしていません。[APsystemsでEZ1の現在価格を確認する →](https://usa.apsystems.com/product/ez1-microinver
+- 文書化が最も明確なのはAPsystemsです。EZ1のローカルAPIマニュアル（自宅ネットワーク内のHTTP、AP EasyPowerアプリで有効化）が公開され、Home AssistantにはAPsystems統合があります。マニュアルが米国のEZ1-LVを対象とするかは確認できていません。HoymilesとDeyeは標準でクラウド監視で、ゲートウェイやコミュニティツールでローカル読み取りが可能です。
+- APsystems EZ1-LV: 米国直営ストアで$325、120V、最大900VA
+- Hoymiles HMS-800-2T-NA: CSE Solar USAで$261、240/208V、監視にはDTUが必要
+- Deye SUN600G3-US-220: 220V級、米国価格は未確認、ローカルアクセスはファームウェア次第
+- APsystemsはEZ1のCSAによるUL 3700認証を表明。ここで扱うDeye・Hoymiles機には同様の表示を確認できず
+- Hoymiles vs. Deye vs. APsystems: 主な仕様
+- APsystems EZ1-LV（APsystems米国で$325）は120Vのプラグイン機。最大900VA、MPPT入力2系統、保証12年。
+- Hoymiles HMS-800-2T-NA（CSE Solar USAで$261）は240/208V機で連続720VA。監視はDTUゲートウェイとS-Milesクラウド経由。
+- Deye SUN600–1000G3の米国モデルは220V級で保証10年。コミュニティツールでローカル読み取りできるが、新しいロガーファームで遮断されるとの報告あり。
+- UL 3700（2025年12月発行）はUL 1741やIEEE 1547とは別の規格。APsystemsはEZ1のCSA認証を表明しているので、型番ごとに確認を。
+- ローカルアクセスはハードウェア次第。Home Assistantは、機器やゲートウェイが公開する情報しか読めません。
+- 文書化されたローカル接続を備えた120Vプラグイン構成なら、3機種の中ではAPsystems EZ1がおすすめです。PromptQuorumはテストしていません。
+- APsystemsはEZ1のローカルAPIマニュアルを公開。米国機のアプリにローカルモードがあるか確認してください
+- 米国直営ストアで$325、アラスカ・ハワイを除く48州は送料無料
+- Home AssistantにはEZ1向けのAPsystems統合があります
+- APsystemsはEZ1がCSAのUL 3700認証を取得しUL 1741 SBに適合すると表明（メーカー自身の説明）
+- 独立した登録簿で型番ごとのUL 3700認証を確認する必要がある場合や、お住まいの州や電力会社がプラグイン型を認めていない場合は購入を見送ってください。どの機種も購入前に規則を確認してください。
+- APsystems EZ1 Micro-Inverter (EZ1-LV)
+- **比較軸は、米国での入手性と価格、ローカル監視がメーカー文書によるものかコミュニティ頼りか、メーカーが挙げる安全規格の3点です。** 情報はメーカー資料と販売ページに基づきます。PromptQuorumはこれらの機器をテストしていません。
+- **APsystemsはEZ1のローカルHTTP APIを文書化しています。AP EasyPowerでBluetooth経由でローカルモードを有効にすると、自宅ネットワーク内（ポート8050）で応答します。** マニュアルによると、このモードではクラウド送信が止まります。米国のEZ1-LVに適用されるかは未確認です。
+- **HMS-800-2TなどのHoymiles機はSub-1G無線で別売りのDTUゲートウェイに送り、DTUがS-Miles Cloudへアップロードします。** HoymilesはDTU-Pro向けのModbus技術資料を公開しており、コミュニティのOpenDTUは対応機種でゲートウェイの代わりになります。OpenDTUはHMS-800-2Tを掲載していますが、-NA版は明記していません。
+- **Deye SUN600–1000G3は標準でSOLARMANクラウドに送信します。** コミュニティツールはModbus TCPで読み取れますが、[Hypferのプロジェクト](https://github.com/Hypfer/deye-microinverter-cloud-free)は新しいロガーファームウェアが遮断すると注意しています。先にファームウェアを確認してください。
+- **UL 1741とIEEE 1547は米国で確立した系統連系規格です。2025年12月発行のUL 3700は、プラグイン型太陽光向けの別規格です。** APsystemsはEZ1-LVにUL 1741 SBとIEEE 1547、HoymilesはHMS-800-2T-NAにUL 1741とIEEE 1547、Deyeのデータシートは UL 1741を記載しています。
+- APsystemsはEZ1がCSAのUL 3700認証済みと表明しています。Hoymilesは別製品のHiFlow ProをUL 3700適合と説明しています（[Electrek、2026年7月](https://electrek.co/2026/07/20/us-first-ul-3700-balcony-solar-microinverter-hoymiles/)）。Deye機とHMS-800-2T-NAには該当する表示を確認できませんでした。
+- 系統連系、登録、認証の規則は国・州・電力会社で異なります。本ページは法律や電気工事の助言ではありません。電力会社か有資格の電気工事士に確認してください。
+- Hoymiles vs. Deye vs. APsystems: 主な仕様
+- $261 (CSE Solar USA) · [現在の価格を確認](https://csesolarusa.com/product/hoymiles-hms-800-2t-2-in-1-microinverter/)
+- DTU経由でS-Miles Cloud。DTU-Pro ModbusかOpenDTU
+- SOLARMAN Cloud。コミュニティのローカルツール
+- $325 · [現在の価格を確認](https://usa.apsystems.com/product/ez1-microinverter/)
+- AP EasyPowerクラウド。ローカルAPIマニュアルあり
+- クラウドアカウントなしでHome Assistantと使えるマイクロインバーターはどれですか?
+- APsystemsはEZ1のローカルAPIを文書化しており、Home AssistantにはAPsystems統合があります。米国のEZ1-LVにローカルモードがあるかは未確認なので、アプリで確認してください。
+- HoymilesやDeyeは完全にクラウド依存ですか?
+- 完全ではありません。HoymilesはDTU-Pro向けModbus資料を公開し、OpenDTUという代替もあります。Deyeはコミュニティツールで読めますが、新しいロガーファームで遮断されるとの報告があります。
+- UL 3700認証を持つマイクロインバーターはありますか?
+- APsystemsはEZ1のCSAによるUL 3700認証を表明し、HoymilesはHiFlow Proを適合品と説明しています。いずれもメーカーの説明なので、型番の認証書を確認してください。
+- UL 3700認証がなくてもHoymiles、Deye、APsystemsは安全に使えますか?
+- 3機種とも系統連系のUL 1741適合を挙げています。UL 3700はプラグイン型向けの追加規格で、規則によっては必要になる場合があります。州と電力会社の要件を確認してください。
+- キットとは別にマイクロインバーター単体で買えますか?
+- はい。3社とも単体で販売しています。パネル、ケーブル、Hoymilesの場合はDTUが別途必要です。
+- ファームウェア更新でローカルアクセスが失われることはありますか?
+- あります。特にコミュニティのModbusツールに頼るDeye機では注意してください。型番の最新報告を確認しましょう。
+- CSE Solar USAはHoymiles HMS-800-2T-NAを$261で掲載し、APsystemsはEZ1を$325で販売しています（パネル、ゲートウェイ、工事費は別）。Deyeの米国価格は確認できませんでした。
+- APsystemsは120VのEZ1をプラグイン製品として販売しています（地域の規則に従う必要があります）。HoymilesとDeyeの米国モデルは220〜240V機なので、電気工事士に依頼する想定をしてください。
+- HoymilesとAPsystemsの違いは何ですか?
+- HMS-800-2T-NAは240/208V機で監視にDTUが必要です。EZ1-LVは120Vのプラグイン機で、Wi-FiとBluetoothを内蔵し、最大900VA、保証12年です。
+- Hoymilesは別体のDTUとS-Milesクラウド、DeyeはWi-FiロガーとSOLARMANクラウドを使います。比較対象の米国モデルはどちらも220〜240V機で、Deyeの保証は10年です。
+- プラグイン型でHoymilesの代わりになる製品は?
+- 120Vプラグイン構成なら、3機種の中ではAPsystems EZ1が代替です。他の米国向けは[Enphaseの紹介](/ja/balcony-solar/enphase-microinverter-balcony-solar)をご覧ください。
+- APsystemsは2010年設立、2022年から上海STARマーケット上場と説明しています。EZ1の保証は12年で、25年保証はEZ1を対象外としています。[APsystemsの紹介](/ja/balcony-solar/apsystems-microinverter-balcony-solar)も参照してください。
+- https://usa.apsystems.com/product/ez1-microinverter/
+- APsystems米国ストア: EZ1プラグインマイクロインバーター
+- https://usa.apsystems.com/ez1-consumers/
+- APsystems: EZ1の消費者向けページ（認証・保証）
+- https://usa.apsystems.com/warranty/
+- APsystems: 保証条件（25年保証はEZ1対象外）
+- https://forum.iobroker.net/assets/uploads/files/1701255814508-apsystems-ez1-local-api-user-manual.pdf
+- APsystems EZ1ローカルAPIマニュアル（コピー）
+- https://www.home-assistant.io/integrations/apsystems/
+- Home Assistant: APsystems統合
+- https://www.hoymiles.com/us/product/hms-700-800-900-1000-na/
+- Hoymiles: HMS-700/800/900/1000-2T-NA製品ページ
+- https://public.files.energysage.com/g_JWtez8uID4dqrYE8IfIQ
+- public.files.energysage.com
+- https://www.mikrocontroller.net/attachment/552319/Technical-Note-Modbus-implementation-using-3Gen-DTU-Pro-V1.2.pdf
+- Hoymiles: DTU-Pro Modbus技術資料（コピー）
+- https://www.opendtu.solar/hardware/inverter_overview/
+- https://csesolarusa.com/product/hoymiles-hms-800-2t-2-in-1-microinverter/
+- CSE Solar USA: HMS-800-2T-NA掲載ページ
+- https://greenakku.de/media/28/b2/f7/1721740031/2000041_Datenblatt_ENG.pdf
+- Deye: SUN600/800/1000G3データシート（コピー）
+- https://github.com/Hypfer/deye-microinverter-cloud-free
+- Hypfer: Deyeのクラウドフリー化プロジェクト
+- https://electrek.co/2026/07/20/us-first-ul-3700-balcony-solar-microinverter-hoymiles/
+- Electrek: HoymilesとUL 3700の報道
+- [APsystemsの紹介](/ja/balcony-solar/apsystems-microinverter-balcony-solar)
+- [Hoymilesの紹介](/ja/balcony-solar/hoymiles-microinverter-balcony-solar)
+- [Deyeの紹介](/ja/balcony-solar/deye-microinverter-balcony-solar)
+- [クラウドなしでHome Assistantと使うバルコニーソーラー](/ja/balcony-solar/home-assistant-balcony-solar-no-cloud)
+- [おすすめのバルコニーソーラーキット](/ja/balcony-solar/best-balcony-solar-kits-2026)
+- Hoymiles、Deye、APsystemsのバルコニーソーラー用マイクロインバーターを価格・監視方式・ローカル制御で比較。ネイティブなローカルAPIを持つ唯一の製品を含みます。
+- EZ1はローカルAPIを文書化、120Vプラグイン。APsystems米国で$325。
+- 240/208V機、CSE Solar USAで$261。監視はDTUゲートウェイ経由。
+- 220V級。コミュニティのローカル接続はファームウェア次第。米国価格は未確認。
+- 微型逆变器决定了您的阳台光伏是否需要云账户来监控，以及能否与Home Assistant顺畅配合。Hoymiles、Deye和APsystems的做法差别很大，在美国，本文比较的三款机型中只有一款是可插入120V插座的产品。
+- **在本文比较的三款微型逆变器中，APsystems EZ1（美国型号EZ1-LV）作为120V插电产品销售，APsystems还发布了EZ1系列的本地API手册。** Hoymiles通过DTU网关把数据发到S-Miles云，Deye默认使用SOLARMAN云。Hoymiles和Deye的美国型号是220–240V设备。PromptQuorum未测试过其中任何一款。[在APsystems查看EZ1当前价格 →](https://usa.apsystems.com/product/ez1-microinverter/)
+- 文档最清晰的是APsystems：它发布了EZ1的本地API手册（家庭网络内的HTTP接口，在AP EasyPower应用中开启），Home Assistant也有APsystems集成。我们尚未确认该手册是否适用于美国的EZ1-LV。Hoymiles和Deye默认使用云端监控，本地读取需借助网关或社区工具。
+- APsystems EZ1-LV：美国官方商店$325，120V，最高900VA
+- Hoymiles HMS-800-2T-NA：CSE Solar USA售价$261，240/208V，监控需DTU网关
+- Deye SUN600G3-US-220：220V级，未核实到美国价格；本地访问取决于固件
+- APsystems声明EZ1获得CSA的UL 3700认证；本文的Deye和Hoymiles机型未见此类说明
+- Hoymiles、Deye与APsystems：比较方法
+- 并网合规：UL 1741、IEEE 1547与UL 3700
+- Hoymiles、Deye与APsystems：主要参数
+- APsystems EZ1-LV（APsystems美国$325）是120V插电机型，最高900VA，两路MPPT输入，质保12年。
+- Hoymiles HMS-800-2T-NA（CSE Solar USA售价$261）为240/208V机型，连续720VA；监控经DTU网关和S-Miles云。
+- Deye SUN600–1000G3美国型号为220V级，质保10年；社区工具可本地读取，但有报告称新版记录器固件会屏蔽。
+- UL 3700（2025年12月发布）与UL 1741、IEEE 1547是不同的标准。APsystems声明EZ1获得CSA认证，请核实您的具体型号。
+- 本地访问取决于硬件：Home Assistant只能读取逆变器或网关开放的数据。
+- 如果要120V插电且有文档化的本地接口，三者中我们推荐APsystems EZ1。PromptQuorum未测试过该产品。
+- APsystems发布了EZ1本地API手册；请确认您的美国机型在应用中有本地模式
+- Home Assistant提供适用于EZ1的APsystems集成
+- APsystems声明EZ1获得CSA的UL 3700认证并符合UL 1741 SB；这是厂商自己的说法
+- 如果您需要独立认证目录确认具体型号的UL 3700认证，或所在州或电力公司尚不允许插电光伏，请不要购买。购买任何一款前请先核对规定。
+- APsystems EZ1 Micro-Inverter (EZ1-LV)
+- **我们比较三点：美国的可购性和价格；本地（无云）监控是由厂商文档说明还是仅靠社区项目；以及厂商列出的安全标准。** 信息来自厂商资料和商店页面；PromptQuorum未测试这些设备。
+- **APsystems为EZ1提供本地HTTP API文档：在AP EasyPower中通过蓝牙开启本地模式后，逆变器在家庭网络内（端口8050）响应请求。** 手册指出该模式下不再向云端上报。我们未确认它是否适用于美国的EZ1-LV。
+- **HMS-800-2T等Hoymiles微逆通过Sub-1G无线发给独立的DTU网关，再上传到S-Miles Cloud。** Hoymiles发布了DTU-Pro的Modbus技术说明，社区项目OpenDTU可在其列出的机型上替代原厂网关。OpenDTU列出了HMS-800-2T，但未写明-NA版本。
+- **Deye SUN600–1000G3默认向SOLARMAN云上报数据。** 社区工具可通过Modbus TCP本地读取，但[Hypfer项目](https://github.com/Hypfer/deye-microinverter-cloud-free)提醒新版记录器固件会屏蔽。请先查看您的固件版本。
+- **UL 1741和IEEE 1547是美国长期使用的并网标准。2025年12月发布的UL 3700是针对插电光伏的独立标准。** APsystems为EZ1-LV列出UL 1741 SB和IEEE 1547，Hoymiles为HMS-800-2T-NA列出UL 1741和IEEE 1547，Deye规格书列出UL 1741。
+- APsystems声明EZ1获得CSA的UL 3700认证。Hoymiles称另一款产品HiFlow Pro符合UL 3700（[Electrek，2026年7月](https://electrek.co/2026/07/20/us-first-ul-3700-balcony-solar-microinverter-hoymiles/)）。我们未发现Deye机型和HMS-800-2T-NA有此类说明。
+- 并网、登记和认证规定因国家、州和电力公司而异。本页不构成法律或电气建议，请咨询电力公司或持证电工。
+- Hoymiles、Deye与APsystems：主要参数
+- $261（CSE Solar USA）· [查看当前价格](https://csesolarusa.com/product/hoymiles-hms-800-2t-2-in-1-microinverter/)
+- 经DTU的S-Miles Cloud；DTU-Pro Modbus或OpenDTU
+- $325 · [查看当前价格](https://usa.apsystems.com/product/ez1-microinverter/)
+- 哪款阳台光伏微型逆变器无需云账户即可接入Home Assistant?
+- APsystems为EZ1提供本地API文档，Home Assistant有APsystems集成。美国EZ1-LV是否有本地模式我们尚未确认，请在应用中核实。
+- 并非完全。Hoymiles发布了DTU-Pro的Modbus说明，还有社区替代方案OpenDTU。Deye可用社区工具读取，但有报告称新版记录器固件会屏蔽。
+- APsystems声明EZ1获得CSA的UL 3700认证，Hoymiles称HiFlow Pro符合该标准。这些是厂商说法，请索取具体型号的证书。
+- 三款机型都列出了并网的UL 1741。UL 3700是针对插电光伏的附加标准，某些规定可能要求它，请向所在州和电力公司核实。
+- 可以。三家都单独销售微逆。组件、线缆以及Hoymiles所需的DTU网关需另购。
+- 会，尤其是依赖社区Modbus工具的Deye机型。请查看该型号的最新社区反馈。
+- CSE Solar USA的Hoymiles HMS-800-2T-NA标价$261，APsystems的EZ1售价$325（不含组件、网关和安装）。Deye未核实到美国价格。
+- APsystems把120V的EZ1作为插电产品销售，但须遵守当地规定。Hoymiles和Deye的美国型号是220–240V设备，应安排电工。
+- Hoymiles和APsystems微型逆变器有什么区别?
+- HMS-800-2T-NA为240/208V，监控需要DTU网关。EZ1-LV为120V插电机型，内置Wi-Fi和蓝牙，最高900VA，质保12年。
+- Hoymiles使用独立DTU网关和S-Miles云，Deye使用Wi-Fi记录器和SOLARMAN云。本文的两款美国型号都是220–240V，Deye质保10年。
+- 若要120V插电方案，三者中的替代是APsystems EZ1。更多美国选项见我们的[Enphase介绍](/zh/balcony-solar/enphase-microinverter-balcony-solar)。
+- APsystems称其成立于2010年，2022年起在上海科创板上市。EZ1质保12年，25年微逆质保不包含EZ1。详见[APsystems介绍](/zh/balcony-solar/apsystems-microinverter-balcony-solar)。
+- https://usa.apsystems.com/product/ez1-microinverter/
+- https://usa.apsystems.com/ez1-consumers/
+- APsystems：EZ1消费者页面（认证、质保）
+- https://usa.apsystems.com/warranty/
+- APsystems：质保条款（25年质保不含EZ1）
+- https://forum.iobroker.net/assets/uploads/files/1701255814508-apsystems-ez1-local-api-user-manual.pdf
+- https://www.home-assistant.io/integrations/apsystems/
+- Home Assistant：APsystems集成
+- https://www.hoymiles.com/us/product/hms-700-800-900-1000-na/
+- Hoymiles：HMS-700/800/900/1000-2T-NA产品页
+- https://public.files.energysage.com/g_JWtez8uID4dqrYE8IfIQ
+- public.files.energysage.com
+- https://www.mikrocontroller.net/attachment/552319/Technical-Note-Modbus-implementation-using-3Gen-DTU-Pro-V1.2.pdf
+- Hoymiles：DTU-Pro Modbus技术说明（副本）
+- https://www.opendtu.solar/hardware/inverter_overview/
+- https://csesolarusa.com/product/hoymiles-hms-800-2t-2-in-1-microinverter/
+- CSE Solar USA：HMS-800-2T-NA商品页
+- https://greenakku.de/media/28/b2/f7/1721740031/2000041_Datenblatt_ENG.pdf
+- Deye：SUN600/800/1000G3规格书（副本）
+- https://github.com/Hypfer/deye-microinverter-cloud-free
+- https://electrek.co/2026/07/20/us-first-ul-3700-balcony-solar-microinverter-hoymiles/
+- Electrek：Hoymiles与UL 3700报道
+- [APsystems介绍](/zh/balcony-solar/apsystems-microinverter-balcony-solar)
+- [Hoymiles介绍](/zh/balcony-solar/hoymiles-microinverter-balcony-solar)
+- [Deye介绍](/zh/balcony-solar/deye-microinverter-balcony-solar)
+- [无需云端的Home Assistant阳台光伏](/zh/balcony-solar/home-assistant-balcony-solar-no-cloud)
+- [最佳阳台光伏套件](/zh/balcony-solar/best-balcony-solar-kits-2026)
+- EZ1有本地API文档，120V插电。APsystems美国$325。
+- 240/208V机型，CSE Solar USA售价$261；经DTU网关监控。
+- 220V级；社区本地访问取决于固件；未核实到美国价格。
+- Le micro-onduleur détermine si votre installation de balcon exige un compte cloud pour le suivi et comment elle fonctionne avec Home Assistant. Hoymiles, Deye et APsystems suivent des approches très différentes, et aux États-Unis un seul des trois modèles comparés se branche sur une prise 120 V.
+- **Parmi les trois micro-onduleurs comparés, l’APsystems EZ1 (modèle américain EZ1-LV) est vendu comme appareil enfichable 120 V, et APsystems publie un manuel d’API locale pour la gamme EZ1.** Hoymiles envoie les données au cloud S-Miles via une passerelle DTU, Deye utilise par défaut le cloud SOLAR
+- Quelle marque de micro-onduleur de balcon offre le meilleur contrôle local ?
+- APsystems propose la voie la mieux documentée : un manuel d’API locale pour l’EZ1 (HTTP sur le réseau domestique, activé dans l’appli AP EasyPower) et une intégration APsystems dans Home Assistant. Nous n’avons pas confirmé que le manuel couvre l’EZ1-LV américain. Hoymiles et Deye passent par défaut
+- APsystems EZ1-LV : 325 $ sur la boutique américaine, 120 V, jusqu’à 900 VA
+- Hoymiles HMS-800-2T-NA : 261 $ chez CSE Solar USA, 240/208 V, passerelle DTU requise pour le suivi
+- Deye SUN600G3-US-220 : classe 220 V, aucun prix américain vérifié ; l’accès local dépend du firmware
+- APsystems déclare une certification CSA UL 3700 pour l’EZ1 ; rien de tel trouvé pour Deye ou Hoymiles ici
+- Notre choix : APsystems EZ1
+- Que fait un micro-onduleur ?
+- Hoymiles vs. Deye vs. APsystems : notre méthode
+- Cloud ou local : l’approche sans cloud
+- Normes réseau : UL 1741, IEEE 1547 et UL 3700
+- Hoymiles vs. Deye vs. APsystems : caractéristiques
+- APsystems EZ1-LV (325 $ chez APsystems USA) : appareil enfichable 120 V, jusqu’à 900 VA, deux entrées MPPT, garantie 12 ans.
+- Hoymiles HMS-800-2T-NA (261 $ chez CSE Solar USA) : 240/208 V, 720 VA en continu ; le suivi passe par une passerelle DTU et le cloud S-Miles.
+- Les Deye SUN600–1000G3 américains sont de classe 220 V, garantis 10 ans ; des outils communautaires les lisent en local, mais un firmware récent pourrait le bloquer.
+- L’UL 3700 (publiée en décembre 2025) est distincte de l’UL 1741 et de l’IEEE 1547. APsystems déclare une certification CSA pour l’EZ1 ; vérifiez votre modèle exact.
+- L’accès local dépend du matériel : Home Assistant ne lit que ce que l’onduleur ou la passerelle expose.
+- Notre choix : APsystems EZ1
+- Pour une installation enfichable 120 V avec interface locale documentée, l’APsystems EZ1 est notre choix parmi les trois. PromptQuorum ne l’a pas testé.
+- APsystems publie un manuel d’API locale pour l’EZ1 ; vérifiez que l’appli propose le mode local sur votre unité américaine
+- 325 $ sur la boutique américaine, livraison gratuite dans les 48 États contigus
+- Home Assistant propose une intégration APsystems pour l’EZ1
+- APsystems déclare l’EZ1 certifié CSA UL 3700 et conforme à l’UL 1741 SB ; il s’agit de la déclaration du fabricant
+- Passez votre chemin si vous exigez une certification UL 3700 confirmée par un registre indépendant pour votre modèle, ou si le solaire enfichable n’est pas encore autorisé par votre État ou votre fournisseur. Vérifiez les règles avant tout achat.
+- APsystems EZ1 Micro-Inverter (EZ1-LV)
+- **Nous comparons trois points : disponibilité et prix aux États-Unis, documentation du suivi local (sans cloud) par le fabricant ou seulement par des projets communautaires, et normes de sécurité annoncées.** Les informations viennent de documents fabricants et de boutiques ; PromptQuorum n’a pas te
+- **APsystems documente une API HTTP locale pour l’EZ1 : le mode local s’active en Bluetooth dans AP EasyPower, puis l’onduleur répond sur votre réseau (port 8050).** Le manuel indique que l’envoi vers le cloud s’arrête dans ce mode. Nous n’avons pas confirmé qu’il s’applique à l’EZ1-LV.
+- **Les micro-onduleurs Hoymiles comme le HMS-800-2T transmettent en radio Sub-1G à une passerelle DTU distincte, qui envoie les données à S-Miles Cloud.** Hoymiles publie une note Modbus pour la DTU-Pro, et le projet communautaire OpenDTU peut remplacer la passerelle pour les modèles listés. OpenDTU 
+- **La gamme Deye SUN600–1000G3 envoie par défaut ses données au cloud SOLARMAN.** Des outils communautaires la lisent en local via Modbus TCP, mais le [projet Hypfer](https://github.com/Hypfer/deye-microinverter-cloud-free) signale que les firmwares récents le bloquent. Vérifiez d’abord le vôtre.
+- **UL 1741 et IEEE 1547 sont les normes américaines établies de raccordement au réseau. L’UL 3700, publiée en décembre 2025, est une norme distincte pour le solaire enfichable.** APsystems indique UL 1741 SB et IEEE 1547 pour l’EZ1-LV, Hoymiles UL 1741 et IEEE 1547 pour le HMS-800-2T-NA, la fiche Dey
+- APsystems déclare l’EZ1 certifié CSA UL 3700. Hoymiles présente un autre produit, le HiFlow Pro, comme conforme à l’UL 3700 ([Electrek, juillet 2026](https://electrek.co/2026/07/20/us-first-ul-3700-balcony-solar-microinverter-hoymiles/)). Nous n’avons trouvé aucune mention de ce type pour les Deye n
+- Les règles de raccordement, de déclaration et de certification varient selon le pays, l’État et le fournisseur. Cette page n’est pas un conseil juridique ou électrique ; consultez votre fournisseur ou un électricien qualifié.
+- Hoymiles vs. Deye vs. APsystems : caractéristiques
+- Wi-Fi et Bluetooth intégrés
+- Durée aux US non confirmée
+- 261 $ (CSE Solar USA) · [Voir le prix actuel](https://csesolarusa.com/product/hoymiles-hms-800-2t-2-in-1-microinverter/)
+- S-Miles Cloud via DTU ; Modbus DTU-Pro ou OpenDTU
+- Aucun prix américain vérifié
+- Cloud SOLARMAN ; outils locaux communautaires
+- Cloud AP EasyPower ; manuel d’API locale
+- Quel micro-onduleur de balcon fonctionne avec Home Assistant sans compte cloud ?
+- APsystems documente une API locale pour l’EZ1 et Home Assistant propose une intégration APsystems. Nous n’avons pas confirmé que l’EZ1-LV américain offre le mode local ; vérifiez dans l’appli.
+- Hoymiles ou Deye sont-ils totalement dépendants du cloud ?
+- Pas totalement. Hoymiles publie une note Modbus pour la DTU-Pro et OpenDTU est une alternative communautaire. Les Deye se lisent avec des outils communautaires, même si un firmware récent pourrait le bloquer.
+- Existe-t-il un micro-onduleur certifié UL 3700 ?
+- APsystems déclare une certification CSA UL 3700 pour l’EZ1 et Hoymiles présente le HiFlow Pro comme conforme. Ce sont des déclarations des fabricants ; demandez le certificat de votre modèle exact.
+- Les micro-onduleurs Hoymiles, Deye et APsystems sont-ils sûrs sans certification UL 3700 ?
+- Les trois modèles annoncent l’UL 1741 pour le raccordement. L’UL 3700 est une norme supplémentaire pour le solaire enfichable que certaines règles peuvent exiger ; vérifiez auprès de votre État et fournisseur.
+- Puis-je acheter un micro-onduleur séparément d’un kit complet ?
+- Oui. Les trois marques vendent des micro-onduleurs seuls. Panneaux, câbles et, chez Hoymiles, passerelle DTU s’ajoutent.
+- Une mise à jour du firmware peut-elle supprimer l’accès local ?
+- Oui, surtout sur les Deye qui dépendent d’outils Modbus communautaires. Consultez les retours récents sur votre modèle.
+- CSE Solar USA propose le Hoymiles HMS-800-2T-NA à 261 $ et APsystems vend l’EZ1 à 325 $, hors panneaux, passerelle et pose. Aucun prix américain vérifié pour le Deye.
+- Faut-il un électricien pour installer un micro-onduleur ?
+- APsystems vend l’EZ1 120 V comme produit enfichable, sous réserve des règles locales. Les modèles américains Hoymiles et Deye sont en 220–240 V : prévoyez un électricien.
+- Quelle différence entre les micro-onduleurs Hoymiles et APsystems ?
+- Le HMS-800-2T-NA est en 240/208 V et exige une passerelle DTU pour le suivi. L’EZ1-LV se branche en 120 V, avec Wi-Fi et Bluetooth intégrés, jusqu’à 900 VA et 12 ans de garantie.
+- Quelle différence entre Hoymiles et Deye ?
+- Hoymiles utilise une passerelle DTU distincte et le cloud S-Miles ; Deye un enregistreur Wi-Fi et le cloud SOLARMAN. Les deux modèles comparés sont en 220–240 V et Deye annonce 10 ans de garantie.
+- Quelle alternative à Hoymiles pour le solaire enfichable ?
+- Pour une installation enfichable 120 V, l’alternative parmi les trois est l’APsystems EZ1. Autres options dans notre [fiche Enphase](/fr/balcony-solar/enphase-microinverter-balcony-solar).
+- APsystems est-elle une marque établie ?
+- APsystems indique avoir été fondée en 2010 et être cotée au STAR Market de Shanghai depuis 2022. L’EZ1 est garanti 12 ans ; la garantie de 25 ans des micro-onduleurs l’exclut. Voir la [fiche APsystems](/fr/balcony-solar/apsystems-microinverter-balcony-solar).
+- https://usa.apsystems.com/product/ez1-microinverter/
+- Boutique APsystems USA : micro-onduleur enfichable EZ1
+- https://usa.apsystems.com/ez1-consumers/
+- APsystems : page grand public EZ1 (certification, garantie)
+- https://usa.apsystems.com/warranty/
+- APsystems : garantie (les 25 ans excluent l’EZ1)
+- https://forum.iobroker.net/assets/uploads/files/1701255814508-apsystems-ez1-local-api-user-manual.pdf
+- Manuel de l’API locale APsystems EZ1 (copie)
+- https://www.home-assistant.io/integrations/apsystems/
+- Home Assistant : intégration APsystems
+- https://www.hoymiles.com/us/product/hms-700-800-900-1000-na/
+- Hoymiles : page produit HMS-700/800/900/1000-2T-NA
+- https://public.files.energysage.com/g_JWtez8uID4dqrYE8IfIQ
+- Hoymiles : fiche technique Amérique du Nord
+- public.files.energysage.com
+- https://www.mikrocontroller.net/attachment/552319/Technical-Note-Modbus-implementation-using-3Gen-DTU-Pro-V1.2.pdf
+- Hoymiles : note Modbus DTU-Pro (copie)
+- https://www.opendtu.solar/hardware/inverter_overview/
+- OpenDTU : onduleurs compatibles
+- https://csesolarusa.com/product/hoymiles-hms-800-2t-2-in-1-microinverter/
+- CSE Solar USA : offre HMS-800-2T-NA
+- https://greenakku.de/media/28/b2/f7/1721740031/2000041_Datenblatt_ENG.pdf
+- Deye : fiche SUN600/800/1000G3 (copie)
+- https://github.com/Hypfer/deye-microinverter-cloud-free
+- https://electrek.co/2026/07/20/us-first-ul-3700-balcony-solar-microinverter-hoymiles/
+- Electrek : Hoymiles et UL 3700
+- [Fiche APsystems](/fr/balcony-solar/apsystems-microinverter-balcony-solar)
+- [Fiche Hoymiles](/fr/balcony-solar/hoymiles-microinverter-balcony-solar)
+- [Fiche Deye](/fr/balcony-solar/deye-microinverter-balcony-solar)
+- [Solaire de balcon avec Home Assistant sans cloud](/fr/balcony-solar/home-assistant-balcony-solar-no-cloud)
+- [Meilleurs kits solaires de balcon](/fr/balcony-solar/best-balcony-solar-kits-2026)
+- API locale documentée pour l’EZ1, prise 120 V. 325 $ chez APsystems USA.
+- Appareil 240/208 V, 261 $ chez CSE Solar USA ; suivi via passerelle DTU.
+- Classe 220 V ; accès local communautaire selon le firmware ; aucun prix américain vérifié.
+- 마이크로인버터는 모니터링에 클라우드 계정이 필요한지, Home Assistant와 잘 작동하는지를 좌우합니다. Hoymiles, Deye, APsystems는 방식이 크게 다르며, 미국에서는 비교하는 세 모델 중 120V 콘센트에 꽂는 제품이 하나뿐입니다.
+- **비교하는 세 마이크로인버터 중 APsystems EZ1(미국 모델 EZ1-LV)은 120V 플러그인 제품으로 판매되며, APsystems는 EZ1 제품군의 로컬 API 설명서를 공개합니다.** Hoymiles는 DTU 게이트웨이를 통해 S-Miles 클라우드로, Deye는 기본적으로 SOLARMAN 클라우드로 데이터를 보냅니다. Hoymiles와 Deye의 미국 모델은 220–240V 장비입니다. PromptQuorum은 어느 제품도 테스트하지 않았습니다. [APsystems에서 EZ1 현재 가격 확인 →](https://usa
+- 로컬 제어가 가장 좋은 베란다 태양광 마이크로인버터 브랜드는 어디입니까?
+- 문서화가 가장 명확한 곳은 APsystems입니다. EZ1의 로컬 API 설명서(홈 네트워크의 HTTP, AP EasyPower 앱에서 활성화)가 공개되어 있고 Home Assistant에는 APsystems 통합이 있습니다. 설명서가 미국 EZ1-LV에 적용되는지는 확인하지 못했습니다. Hoymiles와 Deye는 기본이 클라우드 모니터링이며, 게이트웨이나 커뮤니티 도구로 로컬 읽기가 가능합니다.
+- APsystems EZ1-LV: 미국 공식 스토어 $325, 120V, 최대 900VA
+- Hoymiles HMS-800-2T-NA: CSE Solar USA $261, 240/208V, 모니터링에 DTU 필요
+- Deye SUN600G3-US-220: 220V급, 확인된 미국 가격 없음, 로컬 접근은 펌웨어에 좌우
+- APsystems는 EZ1의 CSA UL 3700 인증을 표명; 여기의 Deye·Hoymiles 모델에서는 확인하지 못함
+- 클라우드 vs. 로컬 모니터링: 노클라우드 관점
+- 계통 적합성: UL 1741, IEEE 1547, UL 3700
+- Hoymiles vs. Deye vs. APsystems: 주요 사양
+- APsystems EZ1-LV(APsystems 미국 $325)는 120V 플러그인 제품으로 최대 900VA, MPPT 입력 2개, 보증 12년입니다.
+- Hoymiles HMS-800-2T-NA(CSE Solar USA $261)는 240/208V 장비로 연속 720VA이며, 모니터링은 DTU 게이트웨이와 S-Miles 클라우드를 거칩니다.
+- Deye SUN600–1000G3 미국 모델은 220V급, 보증 10년입니다. 커뮤니티 도구로 로컬 읽기가 가능하지만 새 로거 펌웨어가 차단한다는 보고가 있습니다.
+- UL 3700(2025년 12월 발행)은 UL 1741, IEEE 1547과 별개의 표준입니다. APsystems는 EZ1의 CSA 인증을 표명하므로 정확한 모델을 확인하십시오.
+- 로컬 접근은 하드웨어에 달려 있습니다. Home Assistant는 인버터나 게이트웨이가 공개하는 데이터만 읽을 수 있습니다.
+- 문서화된 로컬 인터페이스를 갖춘 120V 플러그인 구성이라면 세 제품 중 APsystems EZ1을 추천합니다. PromptQuorum은 테스트하지 않았습니다.
+- APsystems는 EZ1 로컬 API 설명서를 공개합니다. 미국 제품의 앱에 로컬 모드가 있는지 확인하십시오
+- 미국 공식 스토어 $325, 본토 48개 주 무료 배송
+- Home Assistant에 EZ1용 APsystems 통합이 있습니다
+- APsystems는 EZ1이 CSA UL 3700 인증을 받고 UL 1741 SB를 충족한다고 밝힙니다(제조사 자체 설명)
+- 정확한 모델에 대해 독립 등록부로 확인된 UL 3700 인증이 필요하거나, 거주 주나 전력회사가 아직 플러그인 태양광을 허용하지 않으면 구매를 보류하십시오. 어느 제품이든 구매 전에 규정을 확인하십시오.
+- APsystems EZ1 Micro-Inverter (EZ1-LV)
+- **비교 기준은 세 가지입니다. 미국 내 구매 가능성과 가격, 로컬(비클라우드) 모니터링이 제조사 문서에 있는지 커뮤니티 프로젝트에만 있는지, 제조사가 명시한 안전 표준입니다.** 정보는 제조사 자료와 판매 페이지에서 가져왔으며, PromptQuorum은 이 장비들을 테스트하지 않았습니다.
+- **APsystems는 EZ1의 로컬 HTTP API를 문서화합니다. AP EasyPower에서 블루투스로 로컬 모드를 켜면 홈 네트워크(포트 8050)에서 응답합니다.** 설명서에 따르면 이 모드에서는 클라우드 전송이 멈춥니다. 미국 EZ1-LV에 적용되는지는 확인하지 못했습니다.
+- **HMS-800-2T 같은 Hoymiles 인버터는 Sub-1G 무선으로 별도 DTU 게이트웨이에 보내고, DTU가 S-Miles Cloud에 올립니다.** Hoymiles는 DTU-Pro용 Modbus 기술 문서를 공개하며, 커뮤니티 프로젝트 OpenDTU는 지원 모델에서 게이트웨이를 대신할 수 있습니다. OpenDTU는 HMS-800-2T를 올려 두었으나 -NA 버전은 명시하지 않습니다.
+- **Deye SUN600–1000G3 제품군은 기본적으로 SOLARMAN 클라우드로 보고합니다.** 커뮤니티 도구가 Modbus TCP로 로컬에서 읽지만, [Hypfer 프로젝트](https://github.com/Hypfer/deye-microinverter-cloud-free)는 새 로거 펌웨어가 이를 차단한다고 경고합니다. 먼저 펌웨어를 확인하십시오.
+- **UL 1741과 IEEE 1547은 미국의 오래된 계통 연계 표준입니다. 2025년 12월 발행된 UL 3700은 플러그인 태양광용 별도 표준입니다.** APsystems는 EZ1-LV에 UL 1741 SB와 IEEE 1547을, Hoymiles는 HMS-800-2T-NA에 UL 1741과 IEEE 1547을, Deye 데이터시트는 UL 1741을 명시합니다.
+- APsystems는 EZ1이 CSA UL 3700 인증을 받았다고 밝힙니다. Hoymiles는 다른 제품인 HiFlow Pro를 UL 3700 준수 제품이라고 설명합니다([Electrek, 2026년 7월](https://electrek.co/2026/07/20/us-first-ul-3700-balcony-solar-microinverter-hoymiles/)). Deye 모델과 HMS-800-2T-NA에서는 그런 설명을 찾지 못했습니다.
+- 계통 연계, 등록, 인증 규정은 국가·주·전력회사마다 다릅니다. 이 페이지는 법률 또는 전기 자문이 아니며, 전력회사나 자격 있는 전기 기사에게 확인하십시오.
+- Hoymiles vs. Deye vs. APsystems: 주요 사양
+- $261 (CSE Solar USA) · [현재 가격 확인](https://csesolarusa.com/product/hoymiles-hms-800-2t-2-in-1-microinverter/)
+- DTU를 통한 S-Miles Cloud, DTU-Pro Modbus 또는 OpenDTU
+- SOLARMAN 클라우드, 커뮤니티 로컬 도구
+- $325 · [현재 가격 확인](https://usa.apsystems.com/product/ez1-microinverter/)
+- AP EasyPower 클라우드, 로컬 API 설명서
+- 클라우드 계정 없이 Home Assistant와 작동하는 마이크로인버터는 무엇입니까?
+- APsystems는 EZ1의 로컬 API를 문서화하며 Home Assistant에는 APsystems 통합이 있습니다. 미국 EZ1-LV에 로컬 모드가 있는지는 확인하지 못했으므로 앱에서 확인하십시오.
+- Hoymiles나 Deye는 완전히 클라우드에 묶여 있습니까?
+- 완전히는 아닙니다. Hoymiles는 DTU-Pro용 Modbus 문서를 공개하고 OpenDTU라는 커뮤니티 대안이 있습니다. Deye는 커뮤니티 도구로 읽을 수 있으나 새 로거 펌웨어가 차단한다는 보고가 있습니다.
+- UL 3700 인증을 받은 마이크로인버터가 있습니까?
+- APsystems는 EZ1의 CSA UL 3700 인증을, Hoymiles는 HiFlow Pro의 준수를 표명합니다. 제조사 설명이므로 정확한 모델의 인증서를 확인하십시오.
+- UL 3700 인증이 없어도 Hoymiles, Deye, APsystems를 안전하게 쓸 수 있습니까?
+- 세 모델은 계통 연계의 UL 1741을 명시합니다. UL 3700은 플러그인 태양광용 추가 표준이며 일부 규정이 요구할 수 있으므로 주와 전력회사에 확인하십시오.
+- 키트와 별도로 마이크로인버터만 살 수 있습니까?
+- 네. 세 브랜드 모두 단품으로 판매합니다. 패널, 케이블, Hoymiles의 경우 DTU 게이트웨이는 별도 구매입니다.
+- 펌웨어 업데이트로 로컬 접근이 끊길 수 있습니까?
+- 네, 특히 커뮤니티 Modbus 도구에 의존하는 Deye 제품에서 그럴 수 있습니다. 해당 모델의 최신 보고를 확인하십시오.
+- CSE Solar USA는 Hoymiles HMS-800-2T-NA를 $261에, APsystems는 EZ1을 $325에 판매합니다(패널, 게이트웨이, 설치 제외). Deye는 확인된 미국 가격이 없습니다.
+- 마이크로인버터 설치에 전기 기사가 필요합니까?
+- APsystems는 120V EZ1을 플러그인 제품으로 판매하며 현지 규정을 따라야 합니다. Hoymiles와 Deye 미국 모델은 220–240V 장비이므로 전기 기사를 예정하십시오.
+- Hoymiles와 APsystems 마이크로인버터의 차이는 무엇입니까?
+- HMS-800-2T-NA는 240/208V 장비로 모니터링에 DTU가 필요합니다. EZ1-LV는 120V 플러그인 제품으로 Wi-Fi와 블루투스가 내장되어 있고 최대 900VA, 보증 12년입니다.
+- Hoymiles와 Deye의 차이는 무엇입니까?
+- Hoymiles는 별도 DTU와 S-Miles 클라우드를, Deye는 Wi-Fi 로거와 SOLARMAN 클라우드를 사용합니다. 비교한 두 미국 모델은 모두 220–240V이며 Deye 보증은 10년입니다.
+- 플러그인 태양광에서 Hoymiles의 대안은 무엇입니까?
+- 120V 플러그인 구성이라면 세 제품 중 APsystems EZ1이 대안입니다. 다른 미국 옵션은 [Enphase 소개](/ko/balcony-solar/enphase-microinverter-balcony-solar)를 참고하십시오.
+- APsystems는 2010년에 설립되어 2022년부터 상하이 STAR 마켓에 상장되어 있다고 밝힙니다. EZ1 보증은 12년이며 25년 마이크로인버터 보증은 EZ1을 제외합니다. [APsystems 소개](/ko/balcony-solar/apsystems-microinverter-balcony-solar)를 참고하십시오.
+- https://usa.apsystems.com/product/ez1-microinverter/
+- APsystems 미국 스토어: EZ1 플러그인 마이크로인버터
+- https://usa.apsystems.com/ez1-consumers/
+- APsystems: EZ1 소비자 페이지(인증, 보증)
+- https://usa.apsystems.com/warranty/
+- APsystems: 보증 조건(25년 보증은 EZ1 제외)
+- https://forum.iobroker.net/assets/uploads/files/1701255814508-apsystems-ez1-local-api-user-manual.pdf
+- APsystems EZ1 로컬 API 설명서(사본)
+- https://www.home-assistant.io/integrations/apsystems/
+- Home Assistant: APsystems 통합
+- https://www.hoymiles.com/us/product/hms-700-800-900-1000-na/
+- Hoymiles: HMS-700/800/900/1000-2T-NA 제품 페이지
+- https://public.files.energysage.com/g_JWtez8uID4dqrYE8IfIQ
+- public.files.energysage.com
+- https://www.mikrocontroller.net/attachment/552319/Technical-Note-Modbus-implementation-using-3Gen-DTU-Pro-V1.2.pdf
+- Hoymiles: DTU-Pro Modbus 기술 문서(사본)
+- https://www.opendtu.solar/hardware/inverter_overview/
+- https://csesolarusa.com/product/hoymiles-hms-800-2t-2-in-1-microinverter/
+- CSE Solar USA: HMS-800-2T-NA 판매 페이지
+- https://greenakku.de/media/28/b2/f7/1721740031/2000041_Datenblatt_ENG.pdf
+- Deye: SUN600/800/1000G3 데이터시트(사본)
+- https://github.com/Hypfer/deye-microinverter-cloud-free
+- Hypfer: Deye 클라우드 프리 프로젝트
+- https://electrek.co/2026/07/20/us-first-ul-3700-balcony-solar-microinverter-hoymiles/
+- Electrek: Hoymiles와 UL 3700 보도
+- [APsystems 소개](/ko/balcony-solar/apsystems-microinverter-balcony-solar)
+- [Hoymiles 소개](/ko/balcony-solar/hoymiles-microinverter-balcony-solar)
+- [Deye 소개](/ko/balcony-solar/deye-microinverter-balcony-solar)
+- [클라우드 없는 Home Assistant 베란다 태양광](/ko/balcony-solar/home-assistant-balcony-solar-no-cloud)
+- [추천 베란다 태양광 키트](/ko/balcony-solar/best-balcony-solar-kits-2026)
+- EZ1 로컬 API 문서화, 120V 플러그인. APsystems 미국 $325.
+- 240/208V 장비, CSE Solar USA $261. DTU 게이트웨이로 모니터링.
+- 220V급. 커뮤니티 로컬 접근은 펌웨어에 좌우. 확인된 미국 가격 없음.
+- Der Mikrowechselrichter entscheidet, ob Ihr Balkonkraftwerk zur Überwachung ein Cloud-Konto braucht und wie gut es mit Home Assistant funktioniert. Hoymiles, Deye und APsystems gehen sehr unterschiedlich vor, und in den USA ist nur eines der drei hier verglichenen Modelle ein 120-V-Steckergerät.
+- **Von den drei verglichenen Mikrowechselrichtern wird der APsystems EZ1 (US-Modell EZ1-LV) als 120-V-Steckergerät verkauft, und APsystems veröffentlicht ein Handbuch zur lokalen API der EZ1-Reihe.** Hoymiles sendet die Daten über ein DTU-Gateway an die S-Miles Cloud, Deye nutzt standardmäßig die SOL
+- Welche Mikrowechselrichter-Marke bietet beim Balkonkraftwerk die beste lokale Steuerung?
+- APsystems hat den am klarsten dokumentierten Weg: Für den EZ1 gibt es ein Handbuch zur lokalen API (HTTP im Heimnetz, aktiviert in der App AP EasyPower), und Home Assistant führt eine APsystems-Integration. Wir haben nicht bestätigt, dass das Handbuch den US-EZ1-LV abdeckt. Hoymiles und Deye nutzen 
+- APsystems EZ1-LV: 325 $ im US-Shop von APsystems, 120 V, bis 900 VA
+- Hoymiles HMS-800-2T-NA: 261 $ bei CSE Solar USA, 240/208 V, Monitoring nur mit DTU-Gateway
+- Deye SUN600G3-US-220: 220-V-Klasse, kein verifizierter US-Preis; lokaler Zugriff hängt von der Firmware ab
+- APsystems gibt für den EZ1 eine CSA-Zertifizierung nach UL 3700 an; für die Deye- und Hoymiles-Modelle hier fanden wir keine
+- Unsere Empfehlung: APsystems EZ1
+- Hoymiles vs. Deye vs. APsystems: Technische Daten
+- APsystems EZ1-LV (325 $ bei APsystems USA) ist ein 120-V-Steckergerät mit bis zu 900 VA, zwei MPPT-Eingängen und 12 Jahren Garantie.
+- Hoymiles HMS-800-2T-NA (261 $ bei CSE Solar USA) ist ein 240/208-V-Gerät mit 720 VA Dauerleistung; das Monitoring läuft über DTU-Gateway und S-Miles Cloud.
+- Die US-Modelle der Deye SUN600–1000G3 sind 220-V-Geräte mit 10 Jahren Garantie; Community-Tools lesen sie lokal, neuere Logger-Firmware soll das aber blockieren.
+- UL 3700 (veröffentlicht im Dezember 2025) ist von UL 1741 und IEEE 1547 getrennt. APsystems gibt für den EZ1 eine CSA-Zertifizierung an; prüfen Sie den Eintrag für Ihr genaues Modell.
+- Lokaler Zugriff hängt von der Hardware ab: Home Assistant liest nur, was Wechselrichter oder Gateway bereitstellen.
+- Unsere Empfehlung: APsystems EZ1
+- Für ein 120-V-Stecker-Setup mit dokumentierter lokaler Schnittstelle ist der APsystems EZ1 unter diesen drei unsere Empfehlung. PromptQuorum hat ihn nicht getestet.
+- APsystems veröffentlicht ein Handbuch zur lokalen API des EZ1; prüfen Sie, ob die App bei Ihrem US-Gerät den lokalen Modus anbietet
+- 325 $ im US-Shop von APsystems, mit kostenlosem Versand in die 48 zusammenhängenden US-Bundesstaaten
+- Home Assistant führt eine APsystems-Integration für den EZ1
+- APsystems gibt an, dass der EZ1 nach UL 3700 CSA-zertifiziert ist und UL 1741 SB erfüllt; das ist die Angabe des Herstellers
+- Verzichten Sie, wenn Sie eine durch ein unabhängiges Verzeichnis bestätigte UL-3700-Zertifizierung für Ihr Modell brauchen oder steckerfertige Solaranlagen in Ihrem US-Bundesstaat bzw. bei Ihrem Netzbetreiber noch nicht zulässig sind. Prüfen Sie die Regeln vor jedem Kauf.
+- APsystems EZ1 Micro-Inverter (EZ1-LV)
+- **Wir haben drei Punkte verglichen: Verfügbarkeit und Preis in den USA, ob lokales Monitoring (ohne Cloud) vom Hersteller oder nur von Community-Projekten dokumentiert ist, und die vom Hersteller genannten Sicherheitsstandards.** Die Angaben stammen aus Herstellerunterlagen und Shop-Einträgen; Promp
+- **APsystems dokumentiert für den EZ1 eine lokale HTTP-API: Der lokale Modus wird per Bluetooth in AP EasyPower aktiviert, danach antwortet der Wechselrichter im Heimnetz (Port 8050).** Laut Handbuch endet in diesem Modus die Cloud-Übertragung. Ob es für den US-EZ1-LV gilt, haben wir nicht bestätigt.
+- **Hoymiles-Mikrowechselrichter wie der HMS-800-2T funken per Sub-1G an ein separates DTU-Gateway, das die Daten in die S-Miles Cloud lädt.** Hoymiles veröffentlicht eine Modbus-Anleitung für das DTU-Pro, und das Community-Projekt OpenDTU kann das Gateway für gelistete Modelle ersetzen. OpenDTU nennt
+- **Die Deye-Reihe SUN600–1000G3 meldet standardmäßig an die SOLARMAN Cloud.** Community-Tools lesen sie per Modbus TCP lokal aus, doch das [Projekt Hypfer](https://github.com/Hypfer/deye-microinverter-cloud-free) warnt, dass neuere Logger-Firmware dies blockiert. Prüfen Sie zuerst Ihre Firmware.
+- **UL 1741 und IEEE 1547 sind die etablierten US-Netzanschlussstandards. UL 3700, veröffentlicht im Dezember 2025, ist ein eigener Standard für steckerfertige Solaranlagen.** APsystems nennt für den EZ1-LV UL 1741 SB und IEEE 1547, Hoymiles für den HMS-800-2T-NA UL 1741 und IEEE 1547, Deyes Datenblat
+- APsystems gibt an, dass der EZ1 nach UL 3700 CSA-zertifiziert ist. Hoymiles bezeichnet ein anderes Produkt, den HiFlow Pro, als UL-3700-konform ([Electrek, Juli 2026](https://electrek.co/2026/07/20/us-first-ul-3700-balcony-solar-microinverter-hoymiles/)). Für die Deye-Modelle und den HMS-800-2T-NA f
+- Regeln zu Netzanschluss, Anmeldung und Zertifizierung unterscheiden sich je nach Land, Bundesstaat und Netzbetreiber. Diese Seite ist keine Rechts- oder Elektroberatung; fragen Sie Ihren Netzbetreiber oder eine Elektrofachkraft.
+- Hoymiles vs. Deye vs. APsystems: Technische Daten
+- WLAN und Bluetooth integriert
+- 261 $ (CSE Solar USA) · [Aktuellen Preis prüfen](https://csesolarusa.com/product/hoymiles-hms-800-2t-2-in-1-microinverter/)
+- S-Miles Cloud über DTU; DTU-Pro-Modbus oder OpenDTU
+- Kein verifizierter US-Preis
+- SOLARMAN Cloud; lokale Community-Tools
+- AP-EasyPower-Cloud; Handbuch zur lokalen API
+- APsystems dokumentiert für den EZ1 eine lokale API, und Home Assistant führt eine APsystems-Integration. Ob der US-EZ1-LV den lokalen Modus bietet, haben wir nicht bestätigt; prüfen Sie das in der App.
+- Nicht vollständig. Hoymiles veröffentlicht eine Modbus-Anleitung für das DTU-Pro, und OpenDTU ist eine Community-Alternative. Deye-Geräte lassen sich mit Community-Tools auslesen, neuere Logger-Firmware soll das aber blockieren.
+- Gibt es Mikrowechselrichter mit UL-3700-Zertifizierung?
+- APsystems gibt für den EZ1 eine CSA-Zertifizierung nach UL 3700 an, Hoymiles bezeichnet den HiFlow Pro als UL-3700-konform. Das sind Herstellerangaben; verlangen Sie den Nachweis für Ihr genaues Modell.
+- Alle drei Modelle nennen UL 1741 für den Netzanschluss. UL 3700 ist ein zusätzlicher Standard für steckerfertige Solaranlagen, den manche Regeln verlangen können. Prüfen Sie die Vorgaben Ihres Bundesstaats und Netzbetreibers.
+- Ja. Alle drei Marken verkaufen Mikrowechselrichter einzeln. Module, Kabel und bei Hoymiles das DTU-Gateway kommen hinzu.
+- Ja, vor allem bei Deye-Geräten, die auf Community-Modbus-Tools angewiesen sind. Prüfen Sie aktuelle Berichte zu Ihrem Modell.
+- CSE Solar USA listet den Hoymiles HMS-800-2T-NA für 261 $, APsystems verkauft den EZ1 für 325 $, jeweils ohne Module, Gateway und Montage. Für das Deye-Modell fanden wir keinen verifizierten US-Preis.
+- APsystems verkauft den 120-V-EZ1 als Steckerprodukt, vorbehaltlich örtlicher Regeln. Die US-Modelle von Hoymiles und Deye sind 220–240-V-Geräte; planen Sie eine Elektrofachkraft ein. In Deutschland gilt die VDE 0100; fragen Sie im Zweifel einen Elektrofachbetrieb.
+- Was ist der Unterschied zwischen Hoymiles- und APsystems-Mikrowechselrichtern?
+- Der HMS-800-2T-NA ist ein 240/208-V-Gerät, das für das Monitoring ein DTU-Gateway braucht. Der EZ1-LV ist ein 120-V-Steckergerät mit integriertem WLAN und Bluetooth, bis 900 VA und 12 Jahren Garantie.
+- Was ist der Unterschied zwischen Hoymiles- und Deye-Wechselrichtern?
+- Hoymiles nutzt ein separates DTU-Gateway und die S-Miles Cloud, Deye einen WLAN-Logger und die SOLARMAN Cloud. Beide hier verglichenen US-Modelle sind 220–240-V-Geräte; Deye nennt 10 Jahre Garantie.
+- Welche Alternative zu Hoymiles gibt es für steckerfertige Solaranlagen?
+- Für ein 120-V-Stecker-Setup ist unter diesen dreien der APsystems EZ1 die Alternative. Weitere US-Optionen zeigt unser [Enphase-Profil](/de/balcony-solar/enphase-microinverter-balcony-solar).
+- Ist APsystems eine etablierte Wechselrichter-Marke?
+- APsystems gibt an, 2010 gegründet worden zu sein und seit 2022 am Shanghaier STAR Market notiert zu sein. Für den EZ1 gilt eine Garantie von 12 Jahren; die 25-Jahre-Garantie für Mikrowechselrichter schließt den EZ1 aus. Siehe unser [APsystems-Profil](/de/balcony-solar/apsystems-microinverter-balcony
+- https://usa.apsystems.com/product/ez1-microinverter/
+- APsystems US-Shop: EZ1 Stecker-Mikrowechselrichter
+- https://usa.apsystems.com/ez1-consumers/
+- APsystems: EZ1-Verbraucherseite (Zertifizierung, Garantie)
+- https://usa.apsystems.com/warranty/
+- APsystems: Garantiebedingungen (25 Jahre ohne EZ1)
+- https://forum.iobroker.net/assets/uploads/files/1701255814508-apsystems-ez1-local-api-user-manual.pdf
+- APsystems EZ1 Local API User Manual (Kopie)
+- https://www.home-assistant.io/integrations/apsystems/
+- Home Assistant: APsystems-Integration
+- https://www.hoymiles.com/us/product/hms-700-800-900-1000-na/
+- Hoymiles: Produktseite HMS-700/800/900/1000-2T-NA
+- https://public.files.energysage.com/g_JWtez8uID4dqrYE8IfIQ
+- Hoymiles: Datenblatt Nordamerika
+- public.files.energysage.com
+- https://www.mikrocontroller.net/attachment/552319/Technical-Note-Modbus-implementation-using-3Gen-DTU-Pro-V1.2.pdf
+- Hoymiles: Modbus-Anleitung DTU-Pro (Kopie)
+- https://www.opendtu.solar/hardware/inverter_overview/
+- OpenDTU: unterstützte Wechselrichter
+- https://csesolarusa.com/product/hoymiles-hms-800-2t-2-in-1-microinverter/
+- CSE Solar USA: Angebot HMS-800-2T-NA
+- https://greenakku.de/media/28/b2/f7/1721740031/2000041_Datenblatt_ENG.pdf
+- Deye: Datenblatt SUN600/800/1000G3 (Kopie)
+- https://github.com/Hypfer/deye-microinverter-cloud-free
+- https://electrek.co/2026/07/20/us-first-ul-3700-balcony-solar-microinverter-hoymiles/
+- Electrek: Bericht zu Hoymiles und UL 3700
+- [APsystems-Profil](/de/balcony-solar/apsystems-microinverter-balcony-solar)
+- [Hoymiles-Profil](/de/balcony-solar/hoymiles-microinverter-balcony-solar)
+- [Deye-Profil](/de/balcony-solar/deye-microinverter-balcony-solar)
+- [Balkonkraftwerk mit Home Assistant ohne Cloud](/de/balcony-solar/home-assistant-balcony-solar-no-cloud)
+- [Die besten Balkonkraftwerk-Sets](/de/balcony-solar/best-balcony-solar-kits-2026)
+- Dokumentierte lokale API für den EZ1, 120-V-Stecker. 325 $ bei APsystems USA.
+- 240/208-V-Gerät, 261 $ bei CSE Solar USA; Monitoring über DTU-Gateway.
+- 220-V-Klasse; lokaler Community-Zugriff firmware-abhängig; kein verifizierter US-Preis.
+
+## 2026-12-13 (vs origin/main)
+- The micro-inverter decides whether your balcony solar system needs a cloud account for monitoring and how well it works with Home Assistant. Hoymiles, Deye and APsystems take very different approaches, and in the US only one of the three models compared here is a 120 V plug-in unit.
+- Hoymiles, Deye, and APsystems balcony solar micro-inverters compared on price, monitoring, and local control — including which maker publishes a Local API manual.
+- **Of the three micro-inverters compared here, the APsystems EZ1 (US model EZ1-LV) is the one sold as a 120 V plug-in unit, and APsystems publishes a Local API manual for its EZ1 family.** Hoymiles sends data to its S-Miles cloud through a DTU gateway, and Deye defaults to the SOLARMAN cloud. The Hoy
+- APsystems has the clearest documented route: it publishes a Local API manual for the EZ1 (HTTP on your home network, switched on in the AP EasyPower app) and Home Assistant lists an APsystems integration. We have not confirmed that the manual covers the US EZ1-LV. Hoymiles and Deye default to cloud 
+- APsystems EZ1-LV: $325 from APsystems\' US store, 120 V, up to 900 VA
+- Hoymiles HMS-800-2T-NA: $261 at CSE Solar USA, 240/208 V, needs a DTU gateway for monitoring
+- Deye SUN600G3-US-220: 220 V class, no verified US price; local access depends on logger firmware
+- APsystems states the EZ1 is CSA certified to UL 3700; we found no such listing for the Deye or Hoymiles models here
+- Hoymiles vs. Deye vs. APsystems: Key Specs
+- APsystems EZ1-LV ($325 from APsystems US) is a 120 V plug-in unit with up to 900 VA, two MPPT inputs and a 12-year warranty.
+- Hoymiles HMS-800-2T-NA ($261 at CSE Solar USA) is a 240/208 V unit rated at 720 VA continuous; monitoring runs through a DTU gateway and the S-Miles cloud.
+- Deye SUN600–1000G3 US models are 220 V class with a 10-year warranty; community tools can read them locally, but newer logger firmware has been reported to block this.
+- UL 3700 (published December 2025) is separate from UL 1741 and IEEE 1547. APsystems states its EZ1 is CSA certified to it; check the listing for your exact model.
+- Local access depends on the hardware: Home Assistant can only read what the inverter or its gateway exposes.
+- For a 120 V plug-in setup with a documented local interface, the APsystems EZ1 is our pick among these three. PromptQuorum has not tested it.
+- APsystems publishes a Local API manual for the EZ1; check that Local Mode appears in the app for your US unit
+- $325 from APsystems\' US store, with free shipping to the lower 48 states
+- Home Assistant lists an APsystems integration for the EZ1
+- APsystems states the EZ1 is CSA certified to UL 3700 and meets UL 1741 SB; this is the maker\'s own statement
+- Skip this if you need UL 3700 certification confirmed by an independent listing for your exact model, or if plug-in solar is not yet allowed by your state or utility. Check the rules before buying any of these three.
+- APsystems EZ1 Micro-Inverter (EZ1-LV)
+- **We compared three points: US availability and price, whether local (non-cloud) monitoring is documented by the maker or only by community projects, and the safety standards each maker lists.** The details come from manufacturer documents and store listings; PromptQuorum has not tested these units.
+- **APsystems documents a local HTTP API for the EZ1: Local Mode is switched on over Bluetooth in the AP EasyPower app, and the inverter then answers requests on your home network (port 8050).** The manual notes that cloud reporting stops in this mode. We have not confirmed that it covers the US EZ1-L
+- **Hoymiles micro-inverters such as the HMS-800-2T report over Sub-1G radio to a separate DTU gateway, which uploads to S-Miles Cloud.** Hoymiles publishes a Modbus technical note for its DTU-Pro gateway, and the community project OpenDTU can replace the Hoymiles gateway for listed models. OpenDTU li
+- **Deye\'s SUN600–1000G3 line reports to the SOLARMAN cloud by default.** Community tools can read it locally over Modbus TCP, but the [Hypfer cloud-free project](https://github.com/Hypfer/deye-microinverter-cloud-free) warns that newer logger firmware blocks this. Check the firmware on your unit fir
+- **UL 1741 and IEEE 1547 are the long-established US grid-interconnection standards. UL 3700, published in December 2025, is a separate standard for plug-in solar.** APsystems lists UL 1741 SB and IEEE 1547 for the EZ1-LV, Hoymiles lists UL 1741 and IEEE 1547 for the HMS-800-2T-NA, and Deye\'s data s
+- APsystems states its EZ1 is CSA certified to UL 3700. Hoymiles describes a different product, the HiFlow Pro, as UL 3700 compliant ([Electrek, July 2026](https://electrek.co/2026/07/20/us-first-ul-3700-balcony-solar-microinverter-hoymiles/)). We found no UL 3700 claim for the Deye models or the HMS-
+- Grid connection, registration and certification rules differ by country, state and utility. This page is not legal or electrical advice; check with your utility or a qualified electrician.
+- Hoymiles vs. Deye vs. APsystems: Key Specs
+- Built-in Wi-Fi and Bluetooth
+- $261 (CSE Solar USA) · [Check current price](https://csesolarusa.com/product/hoymiles-hms-800-2t-2-in-1-microinverter/)
+- S-Miles Cloud via DTU; DTU-Pro Modbus or OpenDTU
+- SOLARMAN Cloud; community local tools
+- AP EasyPower cloud; EZ1 Local API manual
+- APsystems documents a Local API for the EZ1, and Home Assistant lists an APsystems integration. We have not confirmed that the US EZ1-LV offers Local Mode, so check the app before you rely on it.
+- Not completely. Hoymiles publishes a Modbus note for its DTU-Pro gateway and OpenDTU is a community alternative. Deye units can be read with community tools, though newer logger firmware has been reported to block this.
+- Does any micro-inverter have UL 3700 certification?
+- APsystems states its EZ1 is CSA certified to UL 3700, and Hoymiles describes its HiFlow Pro as UL 3700 compliant. These are the makers\' statements; ask for the certificate or listing for your exact model.
+- The three models list UL 1741 grid-interconnection compliance. UL 3700 is an additional standard for plug-in solar systems, and some rules may require it, so check your state and utility before plugging anything in.
+- Yes. All three brands sell micro-inverters as separate components. Panels, cables and, for Hoymiles, a DTU gateway are bought in addition.
+- It can, particularly for Deye units that rely on community Modbus tools. Check current community reports for your model before assuming local access will persist.
+- CSE Solar USA lists the Hoymiles HMS-800-2T-NA at $261 and APsystems sells the EZ1 at $325, before panels, gateway and installation. We found no verified US price for the Deye model.
+- APsystems sells the 120 V EZ1 as a plug-in product, subject to local rules. The Hoymiles and Deye US models are 220–240 V units, so plan on an electrician. Requirements vary by state and utility.
+- What is the difference between Hoymiles and APsystems micro-inverters?
+- The HMS-800-2T-NA is a 240/208 V unit that needs a DTU gateway for monitoring. The EZ1-LV is a 120 V plug-in unit with built-in Wi-Fi and Bluetooth, up to 900 VA and a 12-year warranty.
+- What is the difference between Hoymiles and Deye micro-inverters?
+- Hoymiles uses a separate DTU gateway and the S-Miles cloud. Deye uses a Wi-Fi logger and the SOLARMAN cloud. The US models compared here are both 220–240 V units, and Deye lists a 10-year warranty.
+- What is a good alternative to Hoymiles for plug-in solar?
+- For a 120 V plug-in setup, the APsystems EZ1 is the alternative among these three. For other US options see our [Enphase micro-inverter profile](/balcony-solar/enphase-microinverter-balcony-solar).
+- Is APsystems an established micro-inverter brand?
+- APsystems says it was founded in 2010 and has been listed on the Shanghai STAR Market since 2022. For the EZ1 it gives a 12-year warranty; its 25-year microinverter warranty excludes the EZ1. See our [APsystems profile](/balcony-solar/apsystems-microinverter-balcony-solar).
+- https://usa.apsystems.com/product/ez1-microinverter/
+- APsystems US store: EZ1 plug-in microinverter
+- https://usa.apsystems.com/ez1-consumers/
+- APsystems: EZ1 consumer page (certification, warranty)
+- https://usa.apsystems.com/warranty/
+- APsystems: warranty terms (25 years excludes EZ1)
+- https://forum.iobroker.net/assets/uploads/files/1701255814508-apsystems-ez1-local-api-user-manual.pdf
+- APsystems EZ1 Local API User Manual (copy)
+- https://www.home-assistant.io/integrations/apsystems/
+- Home Assistant: APsystems integration
+- https://www.hoymiles.com/us/product/hms-700-800-900-1000-na/
+- Hoymiles: HMS-700/800/900/1000-2T-NA product page
+- https://public.files.energysage.com/g_JWtez8uID4dqrYE8IfIQ
+- Hoymiles: North America data sheet
+- public.files.energysage.com
+- https://www.mikrocontroller.net/attachment/552319/Technical-Note-Modbus-implementation-using-3Gen-DTU-Pro-V1.2.pdf
+- Hoymiles: DTU-Pro Modbus technical note (copy)
+- https://www.opendtu.solar/hardware/inverter_overview/
+- OpenDTU: supported inverters
+- https://csesolarusa.com/product/hoymiles-hms-800-2t-2-in-1-microinverter/
+- CSE Solar USA: HMS-800-2T-NA listing
+- https://greenakku.de/media/28/b2/f7/1721740031/2000041_Datenblatt_ENG.pdf
+- Deye: SUN600/800/1000G3 data sheet (copy)
+- https://github.com/Hypfer/deye-microinverter-cloud-free
+- Hypfer: Deye cloud-free project
+- https://electrek.co/2026/07/20/us-first-ul-3700-balcony-solar-microinverter-hoymiles/
+- Electrek: Hoymiles UL 3700 report
+- [APsystems profile](/balcony-solar/apsystems-microinverter-balcony-solar)
+- [Hoymiles profile](/balcony-solar/hoymiles-microinverter-balcony-solar)
+- [Deye profile](/balcony-solar/deye-microinverter-balcony-solar)
+- [Home Assistant balcony solar without cloud](/balcony-solar/home-assistant-balcony-solar-no-cloud)
+- [Best balcony solar kits](/balcony-solar/best-balcony-solar-kits-2026)
+- Hoymiles, Deye, and APsystems balcony solar micro-inverters compared on price, monitoring, and local control — including which maker publishes a Local API manual.
+- Documented EZ1 Local API, 120 V plug-in. $325 from APsystems US.
+- 240/208 V unit, $261 at CSE Solar USA; monitoring through a DTU gateway.
+- 220 V class; community local access depends on firmware; no verified US price.
+- El microinversor decide si tu sistema solar de balcón necesita una cuenta en la nube para monitorearse y qué tan bien funciona con Home Assistant. Hoymiles, Deye y APsystems tienen enfoques muy distintos, y en EE. UU. solo uno de los tres modelos comparados es una unidad enchufable de 120 V.
+- Hoymiles, Deye y APsystems: microinversores solares de balcón comparados en precio, monitoreo y control local — y qué fabricante publica un manual de API local.
+- **De los tres microinversores comparados, el APsystems EZ1 (modelo de EE. UU. EZ1-LV) se vende como unidad enchufable de 120 V, y APsystems publica un manual de API local para la familia EZ1.** Hoymiles envía datos a la nube S-Miles mediante un gateway DTU y Deye usa por defecto la nube SOLARMAN. Lo
+- APsystems ofrece la vía mejor documentada: publica un manual de API local para el EZ1 (HTTP en tu red doméstica, se activa en la app AP EasyPower) y Home Assistant tiene una integración de APsystems. No hemos confirmado que el manual cubra el EZ1-LV de EE. UU. Hoymiles y Deye usan la nube por defect
+- APsystems EZ1-LV: $325 en la tienda de EE. UU. de APsystems, 120 V, hasta 900 VA
+- Hoymiles HMS-800-2T-NA: $261 en CSE Solar USA, 240/208 V, necesita gateway DTU para monitorear
+- Deye SUN600G3-US-220: clase 220 V, sin precio verificado en EE. UU.; el acceso local depende del firmware
+- APsystems afirma que el EZ1 está certificado por CSA para UL 3700; no hallamos nada así para Deye ni Hoymiles
+- Nuestra elección: APsystems EZ1
+- Hoymiles vs. Deye vs. APsystems: especificaciones
+- APsystems EZ1-LV ($325 en APsystems EE. UU.) es una unidad enchufable de 120 V con hasta 900 VA, dos entradas MPPT y 12 años de garantía.
+- Hoymiles HMS-800-2T-NA ($261 en CSE Solar USA) es de 240/208 V y entrega 720 VA continuos; el monitoreo pasa por un gateway DTU y la nube S-Miles.
+- Los Deye SUN600–1000G3 de EE. UU. son de clase 220 V con 10 años de garantía; herramientas comunitarias los leen localmente, pero firmware reciente del logger podría bloquearlo.
+- UL 3700 (publicada en diciembre de 2025) es distinta de UL 1741 e IEEE 1547. APsystems declara certificación CSA para el EZ1; verifica tu modelo exacto.
+- El acceso local depende del hardware: Home Assistant solo lee lo que exponen el inversor o su gateway.
+- Nuestra elección: APsystems EZ1
+- Para una instalación enchufable de 120 V con interfaz local documentada, el APsystems EZ1 es nuestra elección entre los tres. PromptQuorum no lo ha probado.
+- APsystems publica un manual de API local para el EZ1; comprueba que la app ofrezca el Modo local en tu unidad de EE. UU.
+- $325 en la tienda de EE. UU. de APsystems, con envío gratis a los 48 estados continentales
+- Home Assistant tiene una integración de APsystems para el EZ1
+- APsystems declara que el EZ1 tiene certificación CSA para UL 3700 y cumple UL 1741 SB; es una afirmación del fabricante
+- No lo compres si necesitas una certificación UL 3700 confirmada por un registro independiente para tu modelo, o si la solar enchufable aún no está permitida en tu estado o por tu compañía eléctrica. Revisa las normas antes de comprar cualquiera de los tres.
+- APsystems EZ1 Micro-Inverter (EZ1-LV)
+- **Comparamos tres puntos: disponibilidad y precio en EE. UU., si el monitoreo local (sin nube) lo documenta el fabricante o solo proyectos comunitarios, y las normas de seguridad que cada fabricante indica.** Los datos vienen de documentos del fabricante y tiendas; PromptQuorum no ha probado estos e
+- **APsystems documenta una API HTTP local para el EZ1: el Modo local se activa por Bluetooth en AP EasyPower y el inversor responde en tu red (puerto 8050).** El manual indica que en este modo se detiene el envío a la nube. No hemos confirmado que aplique al EZ1-LV de EE. UU.
+- **Los microinversores Hoymiles como el HMS-800-2T envían datos por radio Sub-1G a un gateway DTU aparte, que los sube a S-Miles Cloud.** Hoymiles publica una nota técnica Modbus para el DTU-Pro, y el proyecto comunitario OpenDTU puede sustituir el gateway en modelos listados. OpenDTU incluye el HMS-
+- **La línea Deye SUN600–1000G3 reporta por defecto a la nube SOLARMAN.** Herramientas comunitarias la leen localmente por Modbus TCP, pero el [proyecto Hypfer](https://github.com/Hypfer/deye-microinverter-cloud-free) advierte que el firmware reciente del logger lo bloquea. Revisa primero tu firmware.
+- **UL 1741 e IEEE 1547 son las normas de interconexión establecidas en EE. UU. UL 3700, publicada en diciembre de 2025, es una norma aparte para solar enchufable.** APsystems indica UL 1741 SB e IEEE 1547 para el EZ1-LV, Hoymiles UL 1741 e IEEE 1547 para el HMS-800-2T-NA y la ficha de Deye UL 1741.
+- APsystems declara que el EZ1 tiene certificación CSA para UL 3700. Hoymiles describe otro producto, el HiFlow Pro, como conforme con UL 3700 ([Electrek, julio de 2026](https://electrek.co/2026/07/20/us-first-ul-3700-balcony-solar-microinverter-hoymiles/)). No hallamos esa afirmación para los Deye ni
+- Las normas de conexión, registro y certificación varían según país, estado y compañía eléctrica. Esta página no es asesoría legal ni eléctrica; consulta a tu compañía o a un electricista calificado.
+- Hoymiles vs. Deye vs. APsystems: especificaciones
+- Wi-Fi y Bluetooth integrados
+- Plazo en EE. UU. sin confirmar
+- $261 (CSE Solar USA) · [Ver precio actual](https://csesolarusa.com/product/hoymiles-hms-800-2t-2-in-1-microinverter/)
+- S-Miles Cloud vía DTU; Modbus DTU-Pro u OpenDTU
+- Sin precio verificado en EE. UU.
+- Nube SOLARMAN; herramientas locales comunitarias
+- Nube AP EasyPower; manual de API local
+- APsystems documenta una API local para el EZ1 y Home Assistant tiene una integración de APsystems. No hemos confirmado que el EZ1-LV de EE. UU. ofrezca Modo local; compruébalo en la app.
+- No del todo. Hoymiles publica una nota Modbus para el DTU-Pro y OpenDTU es una alternativa comunitaria. Los Deye se pueden leer con herramientas comunitarias, aunque firmware reciente del logger podría bloquearlo.
+- ¿Algún microinversor tiene certificación UL 3700?
+- APsystems declara certificación CSA para UL 3700 en el EZ1 y Hoymiles describe el HiFlow Pro como conforme. Son afirmaciones de los fabricantes; pide el certificado de tu modelo exacto.
+- ¿Son seguros los microinversores de Hoymiles, Deye y APsystems sin certificación UL 3700?
+- Los tres modelos indican UL 1741 para la conexión a la red. UL 3700 es una norma adicional para solar enchufable que algunas reglas pueden exigir; revisa tu estado y tu compañía eléctrica.
+- Sí. Las tres marcas venden microinversores sueltos. Aparte se compran paneles, cables y, con Hoymiles, un gateway DTU.
+- Puede ocurrir, sobre todo en unidades Deye que usan herramientas Modbus comunitarias. Revisa reportes recientes de tu modelo.
+- CSE Solar USA ofrece el Hoymiles HMS-800-2T-NA por $261 y APsystems vende el EZ1 por $325, sin paneles, gateway ni instalación. No hallamos un precio verificado en EE. UU. para el Deye.
+- APsystems vende el EZ1 de 120 V como producto enchufable, sujeto a las normas locales. Los modelos estadounidenses de Hoymiles y Deye son de 220–240 V, así que cuenta con un electricista.
+- ¿Qué diferencia hay entre los microinversores Hoymiles y APsystems?
+- El HMS-800-2T-NA es de 240/208 V y necesita un gateway DTU para monitorear. El EZ1-LV es enchufable de 120 V, con Wi-Fi y Bluetooth integrados, hasta 900 VA y 12 años de garantía.
+- ¿Qué diferencia hay entre los microinversores Hoymiles y Deye?
+- Hoymiles usa un gateway DTU aparte y la nube S-Miles; Deye usa un logger Wi-Fi y la nube SOLARMAN. Los dos modelos comparados son de 220–240 V y Deye indica 10 años de garantía.
+- ¿Qué alternativa a Hoymiles hay para solar enchufable?
+- Para una instalación enchufable de 120 V, la alternativa entre estos tres es el APsystems EZ1. Otras opciones en nuestro [perfil de Enphase](/es/balcony-solar/enphase-microinverter-balcony-solar).
+- ¿Es APsystems una marca de microinversores establecida?
+- APsystems dice haberse fundado en 2010 y cotizar en el STAR Market de Shanghái desde 2022. El EZ1 tiene 12 años de garantía; su garantía de 25 años para microinversores excluye el EZ1. Ver el [perfil de APsystems](/es/balcony-solar/apsystems-microinverter-balcony-solar).
+- https://usa.apsystems.com/product/ez1-microinverter/
+- Tienda APsystems EE. UU.: microinversor enchufable EZ1
+- https://usa.apsystems.com/ez1-consumers/
+- APsystems: página de consumidor del EZ1 (certificación, garantía)
+- https://usa.apsystems.com/warranty/
+- APsystems: garantía (los 25 años excluyen el EZ1)
+- https://forum.iobroker.net/assets/uploads/files/1701255814508-apsystems-ez1-local-api-user-manual.pdf
+- Manual de API local del APsystems EZ1 (copia)
+- https://www.home-assistant.io/integrations/apsystems/
+- Home Assistant: integración de APsystems
+- https://www.hoymiles.com/us/product/hms-700-800-900-1000-na/
+- Hoymiles: página de producto HMS-700/800/900/1000-2T-NA
+- https://public.files.energysage.com/g_JWtez8uID4dqrYE8IfIQ
+- Hoymiles: ficha técnica para Norteamérica
+- public.files.energysage.com
+- https://www.mikrocontroller.net/attachment/552319/Technical-Note-Modbus-implementation-using-3Gen-DTU-Pro-V1.2.pdf
+- Hoymiles: nota técnica Modbus del DTU-Pro (copia)
+- https://www.opendtu.solar/hardware/inverter_overview/
+- OpenDTU: inversores compatibles
+- https://csesolarusa.com/product/hoymiles-hms-800-2t-2-in-1-microinverter/
+- CSE Solar USA: oferta HMS-800-2T-NA
+- https://greenakku.de/media/28/b2/f7/1721740031/2000041_Datenblatt_ENG.pdf
+- Deye: ficha técnica SUN600/800/1000G3 (copia)
+- https://github.com/Hypfer/deye-microinverter-cloud-free
+- https://electrek.co/2026/07/20/us-first-ul-3700-balcony-solar-microinverter-hoymiles/
+- Electrek: Hoymiles y UL 3700
+- [Perfil de APsystems](/es/balcony-solar/apsystems-microinverter-balcony-solar)
+- [Perfil de Hoymiles](/es/balcony-solar/hoymiles-microinverter-balcony-solar)
+- [Perfil de Deye](/es/balcony-solar/deye-microinverter-balcony-solar)
+- [Solar de balcón con Home Assistant sin nube](/es/balcony-solar/home-assistant-balcony-solar-no-cloud)
+- [Mejores kits solares de balcón](/es/balcony-solar/best-balcony-solar-kits-2026)
+- Hoymiles, Deye y APsystems: microinversores solares de balcón comparados en precio, monitoreo y control local — y qué fabricante publica un manual de API local.
+- API local documentada para el EZ1, enchufable de 120 V. $325 en APsystems EE. UU.
+- Unidad de 240/208 V, $261 en CSE Solar USA; monitoreo mediante gateway DTU.
+- Clase 220 V; el acceso local comunitario depende del firmware; sin precio verificado en EE. UU.
+- O microinversor define se o seu sistema solar de varanda precisa de conta na nuvem para monitoramento e se funciona bem com o Home Assistant. Hoymiles, Deye e APsystems seguem caminhos muito diferentes, e nos EUA só um dos três modelos comparados é uma unidade de tomada em 120 V.
+- Hoymiles, Deye e APsystems: microinversores solares de varanda comparados em preço, monitoramento e controle local — e qual fabricante publica um manual de API local.
+- **Dos três microinversores comparados, o APsystems EZ1 (modelo dos EUA EZ1-LV) é vendido como unidade de tomada em 120 V, e a APsystems publica um manual de API local para a família EZ1.** A Hoymiles envia dados à nuvem S-Miles por um gateway DTU, e a Deye usa por padrão a nuvem SOLARMAN. Os modelos
+- A APsystems tem o caminho mais bem documentado: publica um manual de API local para o EZ1 (HTTP na sua rede doméstica, ativado no app AP EasyPower) e o Home Assistant tem uma integração da APsystems. Não confirmamos que o manual cobre o EZ1-LV dos EUA. Hoymiles e Deye usam a nuvem por padrão, com op
+- APsystems EZ1-LV: $325 na loja americana da APsystems, 120 V, até 900 VA
+- Hoymiles HMS-800-2T-NA: $261 na CSE Solar USA, 240/208 V, precisa de gateway DTU para monitorar
+- Deye SUN600G3-US-220: classe 220 V, sem preço verificado nos EUA; o acesso local depende do firmware
+- A APsystems afirma que o EZ1 tem certificação CSA para UL 3700; não achamos isso para Deye nem Hoymiles
+- Nossa escolha: APsystems EZ1
+- Hoymiles vs. Deye vs. APsystems: especificações
+- APsystems EZ1-LV ($325 na APsystems EUA) é uma unidade de tomada em 120 V com até 900 VA, duas entradas MPPT e 12 anos de garantia.
+- Hoymiles HMS-800-2T-NA ($261 na CSE Solar USA) é de 240/208 V e entrega 720 VA contínuos; o monitoramento passa por um gateway DTU e pela nuvem S-Miles.
+- Os Deye SUN600–1000G3 dos EUA são de classe 220 V com 10 anos de garantia; ferramentas da comunidade os leem localmente, mas firmware recente do logger pode bloquear.
+- A UL 3700 (publicada em dezembro de 2025) é separada da UL 1741 e da IEEE 1547. A APsystems declara certificação CSA para o EZ1; confira seu modelo exato.
+- O acesso local depende do hardware: o Home Assistant só lê o que o inversor ou o gateway expõem.
+- Nossa escolha: APsystems EZ1
+- Para uma instalação de tomada em 120 V com interface local documentada, o APsystems EZ1 é nossa escolha entre os três. A PromptQuorum não o testou.
+- A APsystems publica um manual de API local para o EZ1; confira se o app oferece o Modo Local na sua unidade dos EUA
+- $325 na loja americana da APsystems, com frete grátis para os 48 estados contíguos
+- O Home Assistant tem uma integração da APsystems para o EZ1
+- A APsystems declara que o EZ1 tem certificação CSA para UL 3700 e atende à UL 1741 SB; é uma afirmação do fabricante
+- Não compre se você precisa de certificação UL 3700 confirmada por um registro independente para o seu modelo, ou se a solar de tomada ainda não é permitida no seu estado ou pela concessionária. Confira as regras antes de comprar qualquer um dos três.
+- APsystems EZ1 Micro-Inverter (EZ1-LV)
+- **Comparamos três pontos: disponibilidade e preço nos EUA, se o monitoramento local (sem nuvem) é documentado pelo fabricante ou só por projetos da comunidade, e as normas de segurança que cada fabricante indica.** Os dados vêm de documentos do fabricante e de lojas; a PromptQuorum não testou esses 
+- **A APsystems documenta uma API HTTP local para o EZ1: o Modo Local é ativado por Bluetooth no AP EasyPower e o inversor passa a responder na sua rede (porta 8050).** O manual informa que o envio à nuvem para nesse modo. Não confirmamos que vale para o EZ1-LV dos EUA.
+- **Microinversores Hoymiles como o HMS-800-2T enviam dados por rádio Sub-1G a um gateway DTU separado, que os manda à S-Miles Cloud.** A Hoymiles publica uma nota técnica Modbus para o DTU-Pro, e o projeto comunitário OpenDTU pode substituir o gateway em modelos listados. O OpenDTU lista o HMS-800-2T
+- **A linha Deye SUN600–1000G3 envia dados por padrão à nuvem SOLARMAN.** Ferramentas da comunidade fazem a leitura local por Modbus TCP, mas o [projeto Hypfer](https://github.com/Hypfer/deye-microinverter-cloud-free) avisa que firmware recente do logger bloqueia isso. Confira primeiro o firmware.
+- **UL 1741 e IEEE 1547 são as normas de interconexão consolidadas nos EUA. A UL 3700, publicada em dezembro de 2025, é uma norma separada para solar de tomada.** A APsystems indica UL 1741 SB e IEEE 1547 para o EZ1-LV, a Hoymiles UL 1741 e IEEE 1547 para o HMS-800-2T-NA e a ficha da Deye UL 1741.
+- A APsystems declara que o EZ1 tem certificação CSA para UL 3700. A Hoymiles descreve outro produto, o HiFlow Pro, como conforme à UL 3700 ([Electrek, julho de 2026](https://electrek.co/2026/07/20/us-first-ul-3700-balcony-solar-microinverter-hoymiles/)). Não achamos essa afirmação para os Deye nem pa
+- As regras de conexão, registro e certificação variam por país, estado e concessionária. Esta página não é orientação jurídica nem elétrica; consulte a concessionária ou um eletricista qualificado.
+- Hoymiles vs. Deye vs. APsystems: especificações
+- Wi-Fi e Bluetooth integrados
+- Prazo nos EUA não confirmado
+- $261 (CSE Solar USA) · [Ver preço atual](https://csesolarusa.com/product/hoymiles-hms-800-2t-2-in-1-microinverter/)
+- S-Miles Cloud via DTU; Modbus DTU-Pro ou OpenDTU
+- Sem preço verificado nos EUA
+- Nuvem SOLARMAN; ferramentas locais da comunidade
+- Nuvem AP EasyPower; manual de API local
+- A APsystems documenta uma API local para o EZ1, e o Home Assistant tem uma integração da APsystems. Não confirmamos que o EZ1-LV dos EUA oferece o Modo Local; verifique no app.
+- Não totalmente. A Hoymiles publica uma nota Modbus para o DTU-Pro, e o OpenDTU é uma alternativa da comunidade. Os Deye podem ser lidos com ferramentas da comunidade, embora firmware recente do logger possa bloquear.
+- Algum microinversor tem certificação UL 3700?
+- A APsystems declara certificação CSA para UL 3700 no EZ1, e a Hoymiles descreve o HiFlow Pro como conforme. São declarações dos fabricantes; peça o certificado do seu modelo exato.
+- Os microinversores Hoymiles, Deye e APsystems são seguros sem certificação UL 3700?
+- Os três modelos indicam UL 1741 para a conexão à rede. A UL 3700 é uma norma adicional para solar de tomada que algumas regras podem exigir; confira seu estado e a concessionária.
+- Sim. As três marcas vendem microinversores avulsos. Painéis, cabos e, na Hoymiles, o gateway DTU são comprados à parte.
+- Pode, principalmente em unidades Deye que dependem de ferramentas Modbus da comunidade. Veja relatos recentes do seu modelo.
+- A CSE Solar USA oferece o Hoymiles HMS-800-2T-NA por $261 e a APsystems vende o EZ1 por $325, sem painéis, gateway nem instalação. Não achamos preço verificado nos EUA para o Deye.
+- A APsystems vende o EZ1 de 120 V como produto de tomada, sujeito às regras locais. Os modelos americanos de Hoymiles e Deye são de 220–240 V, então conte com um eletricista.
+- Qual é a diferença entre microinversores Hoymiles e APsystems?
+- O HMS-800-2T-NA é de 240/208 V e precisa de gateway DTU para monitorar. O EZ1-LV é de tomada em 120 V, com Wi-Fi e Bluetooth integrados, até 900 VA e 12 anos de garantia.
+- Qual é a diferença entre microinversores Hoymiles e Deye?
+- A Hoymiles usa um gateway DTU separado e a nuvem S-Miles; a Deye usa um logger Wi-Fi e a nuvem SOLARMAN. Os dois modelos comparados são de 220–240 V, e a Deye indica 10 anos de garantia.
+- Qual alternativa à Hoymiles existe para solar de tomada?
+- Para uma instalação de tomada em 120 V, a alternativa entre os três é o APsystems EZ1. Outras opções no nosso [perfil da Enphase](/pt/balcony-solar/enphase-microinverter-balcony-solar).
+- A APsystems é uma marca de microinversores estabelecida?
+- A APsystems diz ter sido fundada em 2010 e estar listada no STAR Market de Xangai desde 2022. O EZ1 tem 12 anos de garantia; a garantia de 25 anos para microinversores exclui o EZ1. Veja o [perfil da APsystems](/pt/balcony-solar/apsystems-microinverter-balcony-solar).
+- https://usa.apsystems.com/product/ez1-microinverter/
+- Loja APsystems EUA: microinversor de tomada EZ1
+- https://usa.apsystems.com/ez1-consumers/
+- APsystems: página do consumidor EZ1 (certificação, garantia)
+- https://usa.apsystems.com/warranty/
+- APsystems: garantia (os 25 anos excluem o EZ1)
+- https://forum.iobroker.net/assets/uploads/files/1701255814508-apsystems-ez1-local-api-user-manual.pdf
+- Manual da API local do APsystems EZ1 (cópia)
+- https://www.home-assistant.io/integrations/apsystems/
+- Home Assistant: integração APsystems
+- https://www.hoymiles.com/us/product/hms-700-800-900-1000-na/
+- Hoymiles: página do produto HMS-700/800/900/1000-2T-NA
+- https://public.files.energysage.com/g_JWtez8uID4dqrYE8IfIQ
+- Hoymiles: ficha técnica para a América do Norte
+- public.files.energysage.com
+- https://www.mikrocontroller.net/attachment/552319/Technical-Note-Modbus-implementation-using-3Gen-DTU-Pro-V1.2.pdf
+- Hoymiles: nota técnica Modbus do DTU-Pro (cópia)
+- https://www.opendtu.solar/hardware/inverter_overview/
+- OpenDTU: inversores compatíveis
+- https://csesolarusa.com/product/hoymiles-hms-800-2t-2-in-1-microinverter/
+- CSE Solar USA: oferta do HMS-800-2T-NA
+- https://greenakku.de/media/28/b2/f7/1721740031/2000041_Datenblatt_ENG.pdf
+- Deye: ficha técnica SUN600/800/1000G3 (cópia)
+- https://github.com/Hypfer/deye-microinverter-cloud-free
+- https://electrek.co/2026/07/20/us-first-ul-3700-balcony-solar-microinverter-hoymiles/
+- Electrek: Hoymiles e UL 3700
+- [Perfil da APsystems](/pt/balcony-solar/apsystems-microinverter-balcony-solar)
+- [Perfil da Hoymiles](/pt/balcony-solar/hoymiles-microinverter-balcony-solar)
+- [Perfil da Deye](/pt/balcony-solar/deye-microinverter-balcony-solar)
+- [Solar de varanda com Home Assistant sem nuvem](/pt/balcony-solar/home-assistant-balcony-solar-no-cloud)
+- [Melhores kits solares de varanda](/pt/balcony-solar/best-balcony-solar-kits-2026)
+- Hoymiles, Deye e APsystems: microinversores solares de varanda comparados em preço, monitoramento e controle local — e qual fabricante publica um manual de API local.
+- API local documentada para o EZ1, tomada em 120 V. $325 na APsystems EUA.
+- Unidade de 240/208 V, $261 na CSE Solar USA; monitoramento via gateway DTU.
+- Classe 220 V; acesso local da comunidade depende do firmware; sem preço verificado nos EUA.
+- يحدد المايكرو إنفرتر ما إذا كان نظام شرفتك يحتاج إلى حساب سحابي للمراقبة ومدى توافقه مع Home Assistant. تتبع Hoymiles وDeye وAPsystems أساليب مختلفة جدًا، وفي الولايات المتحدة طراز واحد فقط من الثلاثة المقارنة يعمل بقابس 120 فولت.
+- مقارنة بين مايكرو إنفرتر Hoymiles وDeye وAPsystems للطاقة الشمسية للشرفة من حيث السعر والمراقبة والتحكم المحلي — وأي الشركات تنشر دليلاً لواجهة برمجة التطبيقات المحلية.
+- **من بين الطرز الثلاثة المقارنة، يُباع APsystems EZ1 (الطراز الأمريكي EZ1-LV) كوحدة قابسية 120 فولت، وتنشر APsystems دليل واجهة برمجة محلية لعائلة EZ1.** ترسل Hoymiles البيانات إلى سحابة S-Miles عبر بوابة DTU، وتستخدم Deye سحابة SOLARMAN افتراضيًا. طرازا Hoymiles وDeye الأمريكيان يعملان على 220–240 
+- المسار الأوضح توثيقًا هو APsystems: تنشر دليل واجهة محلية لـ EZ1 (عبر HTTP داخل شبكتك المنزلية، ويُفعَّل في تطبيق AP EasyPower)، ولدى Home Assistant تكامل APsystems. لم نتأكد من أن الدليل يشمل الطراز الأمريكي EZ1-LV. تعتمد Hoymiles وDeye افتراضيًا على السحابة، مع خيارات محلية عبر بوابة أو أدوات مجتم
+- APsystems EZ1-LV: ‏$325 من متجر APsystems الأمريكي، 120 فولت، حتى 900 VA
+- Hoymiles HMS-800-2T-NA: ‏$261 لدى CSE Solar USA، 240/208 فولت، تلزم بوابة DTU للمراقبة
+- Deye SUN600G3-US-220: فئة 220 فولت، لا سعر أمريكي موثق، والوصول المحلي رهن البرنامج الثابت
+- تذكر APsystems أن EZ1 معتمد من CSA وفق UL 3700؛ لم نجد ذلك لطرازي Deye وHoymiles هنا
+- Hoymiles وDeye وAPsystems: المواصفات الرئيسية
+- APsystems EZ1-LV (‏$325 لدى APsystems الأمريكية) وحدة قابسية 120 فولت حتى 900 VA بمدخلي MPPT وضمان 12 عامًا.
+- Hoymiles HMS-800-2T-NA (‏$261 لدى CSE Solar USA) يعمل على 240/208 فولت بقدرة مستمرة 720 VA، والمراقبة عبر بوابة DTU وسحابة S-Miles.
+- طرازات Deye SUN600–1000G3 الأمريكية من فئة 220 فولت بضمان 10 أعوام؛ تقرؤها أدوات مجتمعية محليًا، لكن يُبلّغ أن البرنامج الثابت الأحدث يمنع ذلك.
+- معيار UL 3700 (صدر في ديسمبر 2025) منفصل عن UL 1741 وIEEE 1547. تذكر APsystems أن EZ1 معتمد من CSA؛ تحقق من طرازك المحدد.
+- الوصول المحلي رهن العتاد: لا يقرأ Home Assistant إلا ما يتيحه العاكس أو بوابته.
+- لإعداد قابسي 120 فولت بواجهة محلية موثقة، نرشح APsystems EZ1 من بين الثلاثة. لم تختبره PromptQuorum.
+- تنشر APsystems دليل واجهة محلية لـ EZ1؛ تأكد من ظهور الوضع المحلي في التطبيق لوحدتك الأمريكية
+- ‏$325 من متجر APsystems الأمريكي، مع شحن مجاني للولايات الـ48 المتجاورة
+- يوفر Home Assistant تكامل APsystems لـ EZ1
+- تذكر APsystems أن EZ1 معتمد من CSA وفق UL 3700 ويستوفي UL 1741 SB؛ وهذا تصريح من الشركة نفسها
+- لا تشترِه إذا كنت تحتاج إلى شهادة UL 3700 مؤكدة من سجل مستقل لطرازك، أو إذا كانت الطاقة الشمسية القابسية غير مسموحة بعد في ولايتك أو لدى شركة الكهرباء. راجع القواعد قبل شراء أي من الثلاثة.
+- APsystems EZ1 Micro-Inverter (EZ1-LV)
+- **قارنّا ثلاث نقاط: التوفر والسعر في الولايات المتحدة، وهل توثّق الشركة المراقبة المحلية (بلا سحابة) أم تعتمد على مشاريع المجتمع، ومعايير السلامة التي تذكرها كل شركة.** المعلومات من وثائق الشركات وصفحات المتاجر؛ ولم تختبر PromptQuorum هذه الأجهزة.
+- **توثّق APsystems واجهة HTTP محلية لـ EZ1: يُفعَّل الوضع المحلي عبر البلوتوث في AP EasyPower، فيستجيب العاكس داخل شبكتك (المنفذ 8050).** يشير الدليل إلى توقف الإرسال إلى السحابة في هذا الوضع. ولم نتأكد من انطباقه على EZ1-LV الأمريكي.
+- **ترسل عواكس Hoymiles مثل HMS-800-2T بياناتها لاسلكيًا (Sub-1G) إلى بوابة DTU منفصلة ترفعها إلى S-Miles Cloud.** تنشر Hoymiles ملاحظة تقنية Modbus لبوابة DTU-Pro، ويمكن لمشروع OpenDTU المجتمعي أن يحل محل البوابة في الطرازات المدرجة. يدرج OpenDTU طراز HMS-800-2T دون ذكر نسخة -NA.
+- **ترسل سلسلة Deye SUN600–1000G3 بياناتها افتراضيًا إلى سحابة SOLARMAN.** تقرؤها أدوات مجتمعية محليًا عبر Modbus TCP، لكن [مشروع Hypfer](https://github.com/Hypfer/deye-microinverter-cloud-free) ينبّه إلى أن البرنامج الثابت الأحدث يمنع ذلك. تحقق من إصدارك أولًا.
+- **UL 1741 وIEEE 1547 معياران أمريكيان راسخان للربط بالشبكة. أما UL 3700 الصادر في ديسمبر 2025 فمعيار منفصل للطاقة الشمسية القابسية.** تذكر APsystems لـ EZ1-LV معيارَي UL 1741 SB وIEEE 1547، وتذكر Hoymiles لطراز HMS-800-2T-NA معيارَي UL 1741 وIEEE 1547، وتذكر ورقة Deye معيار UL 1741.
+- تذكر APsystems أن EZ1 معتمد من CSA وفق UL 3700. وتصف Hoymiles منتجًا آخر، HiFlow Pro، بأنه متوافق مع UL 3700 ([Electrek، يوليو 2026](https://electrek.co/2026/07/20/us-first-ul-3700-balcony-solar-microinverter-hoymiles/)). لم نجد مثل هذا التصريح لطرازات Deye أو HMS-800-2T-NA.
+- تختلف قواعد الربط والتسجيل والاعتماد حسب الدولة والولاية وشركة الكهرباء. هذه الصفحة ليست استشارة قانونية أو كهربائية؛ راجع شركة الكهرباء أو كهربائيًا مؤهلًا.
+- Hoymiles وDeye وAPsystems: المواصفات الرئيسية
+- المدة الأمريكية غير مؤكدة
+- ‏$261 (CSE Solar USA) · [تحقق من السعر الحالي](https://csesolarusa.com/product/hoymiles-hms-800-2t-2-in-1-microinverter/)
+- S-Miles Cloud عبر DTU؛ Modbus DTU-Pro أو OpenDTU
+- سحابة SOLARMAN؛ أدوات محلية مجتمعية
+- ‏$325 · [تحقق من السعر الحالي](https://usa.apsystems.com/product/ez1-microinverter/)
+- سحابة AP EasyPower؛ دليل واجهة محلية
+- ما المايكرو إنفرتر الذي يعمل مع Home Assistant دون حساب سحابي؟
+- توثّق APsystems واجهة محلية لـ EZ1 ويوفر Home Assistant تكامل APsystems. لم نتأكد من توفر الوضع المحلي في EZ1-LV الأمريكي، فتحقق منه في التطبيق.
+- ليس بالكامل. تنشر Hoymiles ملاحظة Modbus لبوابة DTU-Pro، وOpenDTU بديل مجتمعي. ويمكن قراءة Deye بأدوات مجتمعية، وإن كان يُبلّغ أن البرنامج الأحدث قد يمنع ذلك.
+- هل يوجد مايكرو إنفرتر حاصل على UL 3700؟
+- تذكر APsystems أن EZ1 معتمد من CSA وفق UL 3700، وتصف Hoymiles طراز HiFlow Pro بأنه متوافق. هذه تصريحات الشركات؛ اطلب شهادة طرازك المحدد.
+- هل طرازات Hoymiles وDeye وAPsystems آمنة دون شهادة UL 3700؟
+- تذكر الطرازات الثلاثة توافقها مع UL 1741 للربط بالشبكة. وUL 3700 معيار إضافي للأنظمة القابسية قد تشترطه بعض القواعد، فراجع ولايتك وشركة الكهرباء.
+- هل يمكن شراء المايكرو إنفرتر منفصلًا عن الطقم؟
+- نعم. تبيع العلامات الثلاث العواكس منفردة. وتُشترى الألواح والكابلات، وبوابة DTU في حالة Hoymiles، بشكل إضافي.
+- هل يعطل تحديث البرنامج الثابت الوصول المحلي؟
+- قد يحدث ذلك، خصوصًا في وحدات Deye المعتمدة على أدوات Modbus المجتمعية. راجع التقارير الحديثة لطرازك.
+- ما فرق السعر بين العلامات الثلاث؟
+- تعرض CSE Solar USA طراز Hoymiles HMS-800-2T-NA بسعر $261، وتبيع APsystems طراز EZ1 بسعر $325، دون الألواح والبوابة والتركيب. لم نجد سعرًا أمريكيًا موثقًا لـ Deye.
+- هل أحتاج إلى كهربائي لتركيب المايكرو إنفرتر؟
+- تبيع APsystems طراز EZ1 بجهد 120 فولت كمنتج قابسي مع مراعاة القواعد المحلية. أما طرازا Hoymiles وDeye الأمريكيان فيعملان على 220–240 فولت، فاستعن بكهربائي.
+- ما الفرق بين عواكس Hoymiles وAPsystems؟
+- HMS-800-2T-NA يعمل على 240/208 فولت ويحتاج بوابة DTU للمراقبة. أما EZ1-LV فقابسي 120 فولت مع Wi-Fi وبلوتوث مدمجين، حتى 900 VA وضمان 12 عامًا.
+- ما الفرق بين عواكس Hoymiles وDeye؟
+- تستخدم Hoymiles بوابة DTU منفصلة وسحابة S-Miles، وتستخدم Deye مسجل Wi-Fi وسحابة SOLARMAN. كلا الطرازين المقارنين بجهد 220–240 فولت، وضمان Deye عشرة أعوام.
+- ما البديل المناسب لـ Hoymiles في الأنظمة القابسية؟
+- لإعداد قابسي 120 فولت، البديل بين الثلاثة هو APsystems EZ1. لخيارات أمريكية أخرى راجع [صفحة Enphase](/ar/balcony-solar/enphase-microinverter-balcony-solar).
+- هل APsystems علامة راسخة؟
+- تقول APsystems إنها تأسست عام 2010 ومدرجة في سوق STAR بشنغهاي منذ 2022. ضمان EZ1 اثنا عشر عامًا، وضمان 25 عامًا لعواكسها لا يشمل EZ1. راجع [صفحة APsystems](/ar/balcony-solar/apsystems-microinverter-balcony-solar).
+- https://usa.apsystems.com/product/ez1-microinverter/
+- متجر APsystems الأمريكي: عاكس EZ1 القابسي
+- https://usa.apsystems.com/ez1-consumers/
+- APsystems: صفحة المستهلك لـ EZ1 (الاعتماد والضمان)
+- https://usa.apsystems.com/warranty/
+- APsystems: شروط الضمان (25 عامًا لا تشمل EZ1)
+- https://forum.iobroker.net/assets/uploads/files/1701255814508-apsystems-ez1-local-api-user-manual.pdf
+- دليل الواجهة المحلية لـ APsystems EZ1 (نسخة)
+- https://www.home-assistant.io/integrations/apsystems/
+- Home Assistant: تكامل APsystems
+- https://www.hoymiles.com/us/product/hms-700-800-900-1000-na/
+- Hoymiles: صفحة المنتج HMS-700/800/900/1000-2T-NA
+- https://public.files.energysage.com/g_JWtez8uID4dqrYE8IfIQ
+- Hoymiles: ورقة بيانات أمريكا الشمالية
+- public.files.energysage.com
+- https://www.mikrocontroller.net/attachment/552319/Technical-Note-Modbus-implementation-using-3Gen-DTU-Pro-V1.2.pdf
+- Hoymiles: ملاحظة Modbus لـ DTU-Pro (نسخة)
+- https://www.opendtu.solar/hardware/inverter_overview/
+- OpenDTU: العواكس المدعومة
+- https://csesolarusa.com/product/hoymiles-hms-800-2t-2-in-1-microinverter/
+- CSE Solar USA: عرض HMS-800-2T-NA
+- https://greenakku.de/media/28/b2/f7/1721740031/2000041_Datenblatt_ENG.pdf
+- Deye: ورقة بيانات SUN600/800/1000G3 (نسخة)
+- https://github.com/Hypfer/deye-microinverter-cloud-free
+- Hypfer: مشروع Deye بلا سحابة
+- https://electrek.co/2026/07/20/us-first-ul-3700-balcony-solar-microinverter-hoymiles/
+- Electrek: تقرير Hoymiles وUL 3700
+- [صفحة APsystems](/ar/balcony-solar/apsystems-microinverter-balcony-solar)
+- [صفحة Hoymiles](/ar/balcony-solar/hoymiles-microinverter-balcony-solar)
+- [صفحة Deye](/ar/balcony-solar/deye-microinverter-balcony-solar)
+- [الطاقة الشمسية للشرفة مع Home Assistant بلا سحابة](/ar/balcony-solar/home-assistant-balcony-solar-no-cloud)
+- [أفضل أطقم الطاقة الشمسية للشرفة](/ar/balcony-solar/best-balcony-solar-kits-2026)
+- مقارنة بين مايكرو إنفرتر Hoymiles وDeye وAPsystems للطاقة الشمسية للشرفة من حيث السعر والمراقبة والتحكم المحلي — وأي الشركات تنشر دليلاً لواجهة برمجة التطبيقات المحلية.
+- واجهة محلية موثقة لـ EZ1، قابسي 120 فولت. ‏$325 لدى APsystems الأمريكية.
+- وحدة 240/208 فولت، ‏$261 لدى CSE Solar USA؛ المراقبة عبر بوابة DTU.
+- فئة 220 فولت؛ الوصول المحلي المجتمعي رهن البرنامج الثابت؛ لا سعر أمريكي موثق.
+- マイクロインバーターは、監視にクラウドアカウントが必要かどうかと、Home Assistantとの相性を左右します。Hoymiles、Deye、APsystemsは方式が大きく異なり、米国でここで比較する3機種のうち120Vのコンセントに差し込むタイプは1機種だけです。
+- Hoymiles、Deye、APsystemsのバルコニーソーラー用マイクロインバーターを価格・監視方式・ローカル制御で比較。どのメーカーがローカルAPIのマニュアルを公開しているかも紹介します。
+- **比較する3機種のうち、APsystems EZ1（米国型番EZ1-LV）は120Vのプラグイン製品として販売され、APsystemsはEZ1シリーズのローカルAPIマニュアルを公開しています。** HoymilesはDTUゲートウェイ経由でS-Milesクラウドへ、DeyeはSOLARMANクラウドへ標準でデータを送ります。HoymilesとDeyeの米国モデルは220〜240V機です。PromptQuorumはいずれもテストしていません。[APsystemsでEZ1の現在価格を確認する →](https://usa.apsystems.com/product/ez1-microinver
+- 文書化が最も明確なのはAPsystemsです。EZ1のローカルAPIマニュアル（自宅ネットワーク内のHTTP、AP EasyPowerアプリで有効化）が公開され、Home AssistantにはAPsystems統合があります。マニュアルが米国のEZ1-LVを対象とするかは確認できていません。HoymilesとDeyeは標準でクラウド監視で、ゲートウェイやコミュニティツールでローカル読み取りが可能です。
+- APsystems EZ1-LV: 米国直営ストアで$325、120V、最大900VA
+- Hoymiles HMS-800-2T-NA: CSE Solar USAで$261、240/208V、監視にはDTUが必要
+- Deye SUN600G3-US-220: 220V級、米国価格は未確認、ローカルアクセスはファームウェア次第
+- APsystemsはEZ1のCSAによるUL 3700認証を表明。ここで扱うDeye・Hoymiles機には同様の表示を確認できず
+- Hoymiles vs. Deye vs. APsystems: 主な仕様
+- APsystems EZ1-LV（APsystems米国で$325）は120Vのプラグイン機。最大900VA、MPPT入力2系統、保証12年。
+- Hoymiles HMS-800-2T-NA（CSE Solar USAで$261）は240/208V機で連続720VA。監視はDTUゲートウェイとS-Milesクラウド経由。
+- Deye SUN600–1000G3の米国モデルは220V級で保証10年。コミュニティツールでローカル読み取りできるが、新しいロガーファームで遮断されるとの報告あり。
+- UL 3700（2025年12月発行）はUL 1741やIEEE 1547とは別の規格。APsystemsはEZ1のCSA認証を表明しているので、型番ごとに確認を。
+- ローカルアクセスはハードウェア次第。Home Assistantは、機器やゲートウェイが公開する情報しか読めません。
+- 文書化されたローカル接続を備えた120Vプラグイン構成なら、3機種の中ではAPsystems EZ1がおすすめです。PromptQuorumはテストしていません。
+- APsystemsはEZ1のローカルAPIマニュアルを公開。米国機のアプリにローカルモードがあるか確認してください
+- 米国直営ストアで$325、アラスカ・ハワイを除く48州は送料無料
+- Home AssistantにはEZ1向けのAPsystems統合があります
+- APsystemsはEZ1がCSAのUL 3700認証を取得しUL 1741 SBに適合すると表明（メーカー自身の説明）
+- 独立した登録簿で型番ごとのUL 3700認証を確認する必要がある場合や、お住まいの州や電力会社がプラグイン型を認めていない場合は購入を見送ってください。どの機種も購入前に規則を確認してください。
+- APsystems EZ1 Micro-Inverter (EZ1-LV)
+- **比較軸は、米国での入手性と価格、ローカル監視がメーカー文書によるものかコミュニティ頼りか、メーカーが挙げる安全規格の3点です。** 情報はメーカー資料と販売ページに基づきます。PromptQuorumはこれらの機器をテストしていません。
+- **APsystemsはEZ1のローカルHTTP APIを文書化しています。AP EasyPowerでBluetooth経由でローカルモードを有効にすると、自宅ネットワーク内（ポート8050）で応答します。** マニュアルによると、このモードではクラウド送信が止まります。米国のEZ1-LVに適用されるかは未確認です。
+- **HMS-800-2TなどのHoymiles機はSub-1G無線で別売りのDTUゲートウェイに送り、DTUがS-Miles Cloudへアップロードします。** HoymilesはDTU-Pro向けのModbus技術資料を公開しており、コミュニティのOpenDTUは対応機種でゲートウェイの代わりになります。OpenDTUはHMS-800-2Tを掲載していますが、-NA版は明記していません。
+- **Deye SUN600–1000G3は標準でSOLARMANクラウドに送信します。** コミュニティツールはModbus TCPで読み取れますが、[Hypferのプロジェクト](https://github.com/Hypfer/deye-microinverter-cloud-free)は新しいロガーファームウェアが遮断すると注意しています。先にファームウェアを確認してください。
+- **UL 1741とIEEE 1547は米国で確立した系統連系規格です。2025年12月発行のUL 3700は、プラグイン型太陽光向けの別規格です。** APsystemsはEZ1-LVにUL 1741 SBとIEEE 1547、HoymilesはHMS-800-2T-NAにUL 1741とIEEE 1547、Deyeのデータシートは UL 1741を記載しています。
+- APsystemsはEZ1がCSAのUL 3700認証済みと表明しています。Hoymilesは別製品のHiFlow ProをUL 3700適合と説明しています（[Electrek、2026年7月](https://electrek.co/2026/07/20/us-first-ul-3700-balcony-solar-microinverter-hoymiles/)）。Deye機とHMS-800-2T-NAには該当する表示を確認できませんでした。
+- 系統連系、登録、認証の規則は国・州・電力会社で異なります。本ページは法律や電気工事の助言ではありません。電力会社か有資格の電気工事士に確認してください。
+- Hoymiles vs. Deye vs. APsystems: 主な仕様
+- $261 (CSE Solar USA) · [現在の価格を確認](https://csesolarusa.com/product/hoymiles-hms-800-2t-2-in-1-microinverter/)
+- DTU経由でS-Miles Cloud。DTU-Pro ModbusかOpenDTU
+- SOLARMAN Cloud。コミュニティのローカルツール
+- $325 · [現在の価格を確認](https://usa.apsystems.com/product/ez1-microinverter/)
+- AP EasyPowerクラウド。ローカルAPIマニュアルあり
+- クラウドアカウントなしでHome Assistantと使えるマイクロインバーターはどれですか?
+- APsystemsはEZ1のローカルAPIを文書化しており、Home AssistantにはAPsystems統合があります。米国のEZ1-LVにローカルモードがあるかは未確認なので、アプリで確認してください。
+- HoymilesやDeyeは完全にクラウド依存ですか?
+- 完全ではありません。HoymilesはDTU-Pro向けModbus資料を公開し、OpenDTUという代替もあります。Deyeはコミュニティツールで読めますが、新しいロガーファームで遮断されるとの報告があります。
+- UL 3700認証を持つマイクロインバーターはありますか?
+- APsystemsはEZ1のCSAによるUL 3700認証を表明し、HoymilesはHiFlow Proを適合品と説明しています。いずれもメーカーの説明なので、型番の認証書を確認してください。
+- UL 3700認証がなくてもHoymiles、Deye、APsystemsは安全に使えますか?
+- 3機種とも系統連系のUL 1741適合を挙げています。UL 3700はプラグイン型向けの追加規格で、規則によっては必要になる場合があります。州と電力会社の要件を確認してください。
+- キットとは別にマイクロインバーター単体で買えますか?
+- はい。3社とも単体で販売しています。パネル、ケーブル、Hoymilesの場合はDTUが別途必要です。
+- ファームウェア更新でローカルアクセスが失われることはありますか?
+- あります。特にコミュニティのModbusツールに頼るDeye機では注意してください。型番の最新報告を確認しましょう。
+- CSE Solar USAはHoymiles HMS-800-2T-NAを$261で掲載し、APsystemsはEZ1を$325で販売しています（パネル、ゲートウェイ、工事費は別）。Deyeの米国価格は確認できませんでした。
+- APsystemsは120VのEZ1をプラグイン製品として販売しています（地域の規則に従う必要があります）。HoymilesとDeyeの米国モデルは220〜240V機なので、電気工事士に依頼する想定をしてください。
+- HoymilesとAPsystemsの違いは何ですか?
+- HMS-800-2T-NAは240/208V機で監視にDTUが必要です。EZ1-LVは120Vのプラグイン機で、Wi-FiとBluetoothを内蔵し、最大900VA、保証12年です。
+- Hoymilesは別体のDTUとS-Milesクラウド、DeyeはWi-FiロガーとSOLARMANクラウドを使います。比較対象の米国モデルはどちらも220〜240V機で、Deyeの保証は10年です。
+- プラグイン型でHoymilesの代わりになる製品は?
+- 120Vプラグイン構成なら、3機種の中ではAPsystems EZ1が代替です。他の米国向けは[Enphaseの紹介](/ja/balcony-solar/enphase-microinverter-balcony-solar)をご覧ください。
+- APsystemsは2010年設立、2022年から上海STARマーケット上場と説明しています。EZ1の保証は12年で、25年保証はEZ1を対象外としています。[APsystemsの紹介](/ja/balcony-solar/apsystems-microinverter-balcony-solar)も参照してください。
+- https://usa.apsystems.com/product/ez1-microinverter/
+- APsystems米国ストア: EZ1プラグインマイクロインバーター
+- https://usa.apsystems.com/ez1-consumers/
+- APsystems: EZ1の消費者向けページ（認証・保証）
+- https://usa.apsystems.com/warranty/
+- APsystems: 保証条件（25年保証はEZ1対象外）
+- https://forum.iobroker.net/assets/uploads/files/1701255814508-apsystems-ez1-local-api-user-manual.pdf
+- APsystems EZ1ローカルAPIマニュアル（コピー）
+- https://www.home-assistant.io/integrations/apsystems/
+- Home Assistant: APsystems統合
+- https://www.hoymiles.com/us/product/hms-700-800-900-1000-na/
+- Hoymiles: HMS-700/800/900/1000-2T-NA製品ページ
+- https://public.files.energysage.com/g_JWtez8uID4dqrYE8IfIQ
+- public.files.energysage.com
+- https://www.mikrocontroller.net/attachment/552319/Technical-Note-Modbus-implementation-using-3Gen-DTU-Pro-V1.2.pdf
+- Hoymiles: DTU-Pro Modbus技術資料（コピー）
+- https://www.opendtu.solar/hardware/inverter_overview/
+- https://csesolarusa.com/product/hoymiles-hms-800-2t-2-in-1-microinverter/
+- CSE Solar USA: HMS-800-2T-NA掲載ページ
+- https://greenakku.de/media/28/b2/f7/1721740031/2000041_Datenblatt_ENG.pdf
+- Deye: SUN600/800/1000G3データシート（コピー）
+- https://github.com/Hypfer/deye-microinverter-cloud-free
+- Hypfer: Deyeのクラウドフリー化プロジェクト
+- https://electrek.co/2026/07/20/us-first-ul-3700-balcony-solar-microinverter-hoymiles/
+- Electrek: HoymilesとUL 3700の報道
+- [APsystemsの紹介](/ja/balcony-solar/apsystems-microinverter-balcony-solar)
+- [Hoymilesの紹介](/ja/balcony-solar/hoymiles-microinverter-balcony-solar)
+- [Deyeの紹介](/ja/balcony-solar/deye-microinverter-balcony-solar)
+- [クラウドなしでHome Assistantと使うバルコニーソーラー](/ja/balcony-solar/home-assistant-balcony-solar-no-cloud)
+- [おすすめのバルコニーソーラーキット](/ja/balcony-solar/best-balcony-solar-kits-2026)
+- Hoymiles、Deye、APsystemsのバルコニーソーラー用マイクロインバーターを価格・監視方式・ローカル制御で比較。どのメーカーがローカルAPIのマニュアルを公開しているかも紹介します。
+- EZ1はローカルAPIを文書化、120Vプラグイン。APsystems米国で$325。
+- 240/208V機、CSE Solar USAで$261。監視はDTUゲートウェイ経由。
+- 220V級。コミュニティのローカル接続はファームウェア次第。米国価格は未確認。
+- 微型逆变器决定了您的阳台光伏是否需要云账户来监控，以及能否与Home Assistant顺畅配合。Hoymiles、Deye和APsystems的做法差别很大，在美国，本文比较的三款机型中只有一款是可插入120V插座的产品。
+- 对比Hoymiles、Deye、APsystems三款阳台光伏微逆变器的价格、监控方式与本地控制能力——并说明哪家厂商发布了本地API手册。
+- **在本文比较的三款微型逆变器中，APsystems EZ1（美国型号EZ1-LV）作为120V插电产品销售，APsystems还发布了EZ1系列的本地API手册。** Hoymiles通过DTU网关把数据发到S-Miles云，Deye默认使用SOLARMAN云。Hoymiles和Deye的美国型号是220–240V设备。PromptQuorum未测试过其中任何一款。[在APsystems查看EZ1当前价格 →](https://usa.apsystems.com/product/ez1-microinverter/)
+- 文档最清晰的是APsystems：它发布了EZ1的本地API手册（家庭网络内的HTTP接口，在AP EasyPower应用中开启），Home Assistant也有APsystems集成。我们尚未确认该手册是否适用于美国的EZ1-LV。Hoymiles和Deye默认使用云端监控，本地读取需借助网关或社区工具。
+- APsystems EZ1-LV：美国官方商店$325，120V，最高900VA
+- Hoymiles HMS-800-2T-NA：CSE Solar USA售价$261，240/208V，监控需DTU网关
+- Deye SUN600G3-US-220：220V级，未核实到美国价格；本地访问取决于固件
+- APsystems声明EZ1获得CSA的UL 3700认证；本文的Deye和Hoymiles机型未见此类说明
+- Hoymiles、Deye与APsystems：比较方法
+- 并网合规：UL 1741、IEEE 1547与UL 3700
+- Hoymiles、Deye与APsystems：主要参数
+- APsystems EZ1-LV（APsystems美国$325）是120V插电机型，最高900VA，两路MPPT输入，质保12年。
+- Hoymiles HMS-800-2T-NA（CSE Solar USA售价$261）为240/208V机型，连续720VA；监控经DTU网关和S-Miles云。
+- Deye SUN600–1000G3美国型号为220V级，质保10年；社区工具可本地读取，但有报告称新版记录器固件会屏蔽。
+- UL 3700（2025年12月发布）与UL 1741、IEEE 1547是不同的标准。APsystems声明EZ1获得CSA认证，请核实您的具体型号。
+- 本地访问取决于硬件：Home Assistant只能读取逆变器或网关开放的数据。
+- 如果要120V插电且有文档化的本地接口，三者中我们推荐APsystems EZ1。PromptQuorum未测试过该产品。
+- APsystems发布了EZ1本地API手册；请确认您的美国机型在应用中有本地模式
+- Home Assistant提供适用于EZ1的APsystems集成
+- APsystems声明EZ1获得CSA的UL 3700认证并符合UL 1741 SB；这是厂商自己的说法
+- 如果您需要独立认证目录确认具体型号的UL 3700认证，或所在州或电力公司尚不允许插电光伏，请不要购买。购买任何一款前请先核对规定。
+- APsystems EZ1 Micro-Inverter (EZ1-LV)
+- **我们比较三点：美国的可购性和价格；本地（无云）监控是由厂商文档说明还是仅靠社区项目；以及厂商列出的安全标准。** 信息来自厂商资料和商店页面；PromptQuorum未测试这些设备。
+- **APsystems为EZ1提供本地HTTP API文档：在AP EasyPower中通过蓝牙开启本地模式后，逆变器在家庭网络内（端口8050）响应请求。** 手册指出该模式下不再向云端上报。我们未确认它是否适用于美国的EZ1-LV。
+- **HMS-800-2T等Hoymiles微逆通过Sub-1G无线发给独立的DTU网关，再上传到S-Miles Cloud。** Hoymiles发布了DTU-Pro的Modbus技术说明，社区项目OpenDTU可在其列出的机型上替代原厂网关。OpenDTU列出了HMS-800-2T，但未写明-NA版本。
+- **Deye SUN600–1000G3默认向SOLARMAN云上报数据。** 社区工具可通过Modbus TCP本地读取，但[Hypfer项目](https://github.com/Hypfer/deye-microinverter-cloud-free)提醒新版记录器固件会屏蔽。请先查看您的固件版本。
+- **UL 1741和IEEE 1547是美国长期使用的并网标准。2025年12月发布的UL 3700是针对插电光伏的独立标准。** APsystems为EZ1-LV列出UL 1741 SB和IEEE 1547，Hoymiles为HMS-800-2T-NA列出UL 1741和IEEE 1547，Deye规格书列出UL 1741。
+- APsystems声明EZ1获得CSA的UL 3700认证。Hoymiles称另一款产品HiFlow Pro符合UL 3700（[Electrek，2026年7月](https://electrek.co/2026/07/20/us-first-ul-3700-balcony-solar-microinverter-hoymiles/)）。我们未发现Deye机型和HMS-800-2T-NA有此类说明。
+- 并网、登记和认证规定因国家、州和电力公司而异。本页不构成法律或电气建议，请咨询电力公司或持证电工。
+- Hoymiles、Deye与APsystems：主要参数
+- $261（CSE Solar USA）· [查看当前价格](https://csesolarusa.com/product/hoymiles-hms-800-2t-2-in-1-microinverter/)
+- 经DTU的S-Miles Cloud；DTU-Pro Modbus或OpenDTU
+- $325 · [查看当前价格](https://usa.apsystems.com/product/ez1-microinverter/)
+- 哪款阳台光伏微型逆变器无需云账户即可接入Home Assistant?
+- APsystems为EZ1提供本地API文档，Home Assistant有APsystems集成。美国EZ1-LV是否有本地模式我们尚未确认，请在应用中核实。
+- 并非完全。Hoymiles发布了DTU-Pro的Modbus说明，还有社区替代方案OpenDTU。Deye可用社区工具读取，但有报告称新版记录器固件会屏蔽。
+- APsystems声明EZ1获得CSA的UL 3700认证，Hoymiles称HiFlow Pro符合该标准。这些是厂商说法，请索取具体型号的证书。
+- 三款机型都列出了并网的UL 1741。UL 3700是针对插电光伏的附加标准，某些规定可能要求它，请向所在州和电力公司核实。
+- 可以。三家都单独销售微逆。组件、线缆以及Hoymiles所需的DTU网关需另购。
+- 会，尤其是依赖社区Modbus工具的Deye机型。请查看该型号的最新社区反馈。
+- CSE Solar USA的Hoymiles HMS-800-2T-NA标价$261，APsystems的EZ1售价$325（不含组件、网关和安装）。Deye未核实到美国价格。
+- APsystems把120V的EZ1作为插电产品销售，但须遵守当地规定。Hoymiles和Deye的美国型号是220–240V设备，应安排电工。
+- Hoymiles和APsystems微型逆变器有什么区别?
+- HMS-800-2T-NA为240/208V，监控需要DTU网关。EZ1-LV为120V插电机型，内置Wi-Fi和蓝牙，最高900VA，质保12年。
+- Hoymiles使用独立DTU网关和S-Miles云，Deye使用Wi-Fi记录器和SOLARMAN云。本文的两款美国型号都是220–240V，Deye质保10年。
+- 若要120V插电方案，三者中的替代是APsystems EZ1。更多美国选项见我们的[Enphase介绍](/zh/balcony-solar/enphase-microinverter-balcony-solar)。
+- APsystems称其成立于2010年，2022年起在上海科创板上市。EZ1质保12年，25年微逆质保不包含EZ1。详见[APsystems介绍](/zh/balcony-solar/apsystems-microinverter-balcony-solar)。
+- https://usa.apsystems.com/product/ez1-microinverter/
+- https://usa.apsystems.com/ez1-consumers/
+- APsystems：EZ1消费者页面（认证、质保）
+- https://usa.apsystems.com/warranty/
+- APsystems：质保条款（25年质保不含EZ1）
+- https://forum.iobroker.net/assets/uploads/files/1701255814508-apsystems-ez1-local-api-user-manual.pdf
+- https://www.home-assistant.io/integrations/apsystems/
+- Home Assistant：APsystems集成
+- https://www.hoymiles.com/us/product/hms-700-800-900-1000-na/
+- Hoymiles：HMS-700/800/900/1000-2T-NA产品页
+- https://public.files.energysage.com/g_JWtez8uID4dqrYE8IfIQ
+- public.files.energysage.com
+- https://www.mikrocontroller.net/attachment/552319/Technical-Note-Modbus-implementation-using-3Gen-DTU-Pro-V1.2.pdf
+- Hoymiles：DTU-Pro Modbus技术说明（副本）
+- https://www.opendtu.solar/hardware/inverter_overview/
+- https://csesolarusa.com/product/hoymiles-hms-800-2t-2-in-1-microinverter/
+- CSE Solar USA：HMS-800-2T-NA商品页
+- https://greenakku.de/media/28/b2/f7/1721740031/2000041_Datenblatt_ENG.pdf
+- Deye：SUN600/800/1000G3规格书（副本）
+- https://github.com/Hypfer/deye-microinverter-cloud-free
+- https://electrek.co/2026/07/20/us-first-ul-3700-balcony-solar-microinverter-hoymiles/
+- Electrek：Hoymiles与UL 3700报道
+- [APsystems介绍](/zh/balcony-solar/apsystems-microinverter-balcony-solar)
+- [Hoymiles介绍](/zh/balcony-solar/hoymiles-microinverter-balcony-solar)
+- [Deye介绍](/zh/balcony-solar/deye-microinverter-balcony-solar)
+- [无需云端的Home Assistant阳台光伏](/zh/balcony-solar/home-assistant-balcony-solar-no-cloud)
+- [最佳阳台光伏套件](/zh/balcony-solar/best-balcony-solar-kits-2026)
+- 对比Hoymiles、Deye、APsystems三款阳台光伏微逆变器的价格、监控方式与本地控制能力——并说明哪家厂商发布了本地API手册。
+- EZ1有本地API文档，120V插电。APsystems美国$325。
+- 240/208V机型，CSE Solar USA售价$261；经DTU网关监控。
+- 220V级；社区本地访问取决于固件；未核实到美国价格。
+- Le micro-onduleur détermine si votre installation de balcon exige un compte cloud pour le suivi et comment elle fonctionne avec Home Assistant. Hoymiles, Deye et APsystems suivent des approches très différentes, et aux États-Unis un seul des trois modèles comparés se branche sur une prise 120 V.
+- Comparatif des micro-onduleurs solaires de balcon Hoymiles, Deye et APsystems sur le prix, le suivi et le contrôle local — et quel fabricant publie un manuel d\'API locale.
+- **Parmi les trois micro-onduleurs comparés, l’APsystems EZ1 (modèle américain EZ1-LV) est vendu comme appareil enfichable 120 V, et APsystems publie un manuel d’API locale pour la gamme EZ1.** Hoymiles envoie les données au cloud S-Miles via une passerelle DTU, Deye utilise par défaut le cloud SOLAR
+- Quelle marque de micro-onduleur de balcon offre le meilleur contrôle local ?
+- APsystems propose la voie la mieux documentée : un manuel d’API locale pour l’EZ1 (HTTP sur le réseau domestique, activé dans l’appli AP EasyPower) et une intégration APsystems dans Home Assistant. Nous n’avons pas confirmé que le manuel couvre l’EZ1-LV américain. Hoymiles et Deye passent par défaut
+- APsystems EZ1-LV : 325 $ sur la boutique américaine, 120 V, jusqu’à 900 VA
+- Hoymiles HMS-800-2T-NA : 261 $ chez CSE Solar USA, 240/208 V, passerelle DTU requise pour le suivi
+- Deye SUN600G3-US-220 : classe 220 V, aucun prix américain vérifié ; l’accès local dépend du firmware
+- APsystems déclare une certification CSA UL 3700 pour l’EZ1 ; rien de tel trouvé pour Deye ou Hoymiles ici
+- Notre choix : APsystems EZ1
+- Que fait un micro-onduleur ?
+- Hoymiles vs. Deye vs. APsystems : notre méthode
+- Cloud ou local : l’approche sans cloud
+- Normes réseau : UL 1741, IEEE 1547 et UL 3700
+- Hoymiles vs. Deye vs. APsystems : caractéristiques
+- APsystems EZ1-LV (325 $ chez APsystems USA) : appareil enfichable 120 V, jusqu’à 900 VA, deux entrées MPPT, garantie 12 ans.
+- Hoymiles HMS-800-2T-NA (261 $ chez CSE Solar USA) : 240/208 V, 720 VA en continu ; le suivi passe par une passerelle DTU et le cloud S-Miles.
+- Les Deye SUN600–1000G3 américains sont de classe 220 V, garantis 10 ans ; des outils communautaires les lisent en local, mais un firmware récent pourrait le bloquer.
+- L’UL 3700 (publiée en décembre 2025) est distincte de l’UL 1741 et de l’IEEE 1547. APsystems déclare une certification CSA pour l’EZ1 ; vérifiez votre modèle exact.
+- L’accès local dépend du matériel : Home Assistant ne lit que ce que l’onduleur ou la passerelle expose.
+- Notre choix : APsystems EZ1
+- Pour une installation enfichable 120 V avec interface locale documentée, l’APsystems EZ1 est notre choix parmi les trois. PromptQuorum ne l’a pas testé.
+- APsystems publie un manuel d’API locale pour l’EZ1 ; vérifiez que l’appli propose le mode local sur votre unité américaine
+- 325 $ sur la boutique américaine, livraison gratuite dans les 48 États contigus
+- Home Assistant propose une intégration APsystems pour l’EZ1
+- APsystems déclare l’EZ1 certifié CSA UL 3700 et conforme à l’UL 1741 SB ; il s’agit de la déclaration du fabricant
+- Passez votre chemin si vous exigez une certification UL 3700 confirmée par un registre indépendant pour votre modèle, ou si le solaire enfichable n’est pas encore autorisé par votre État ou votre fournisseur. Vérifiez les règles avant tout achat.
+- APsystems EZ1 Micro-Inverter (EZ1-LV)
+- **Nous comparons trois points : disponibilité et prix aux États-Unis, documentation du suivi local (sans cloud) par le fabricant ou seulement par des projets communautaires, et normes de sécurité annoncées.** Les informations viennent de documents fabricants et de boutiques ; PromptQuorum n’a pas te
+- **APsystems documente une API HTTP locale pour l’EZ1 : le mode local s’active en Bluetooth dans AP EasyPower, puis l’onduleur répond sur votre réseau (port 8050).** Le manuel indique que l’envoi vers le cloud s’arrête dans ce mode. Nous n’avons pas confirmé qu’il s’applique à l’EZ1-LV.
+- **Les micro-onduleurs Hoymiles comme le HMS-800-2T transmettent en radio Sub-1G à une passerelle DTU distincte, qui envoie les données à S-Miles Cloud.** Hoymiles publie une note Modbus pour la DTU-Pro, et le projet communautaire OpenDTU peut remplacer la passerelle pour les modèles listés. OpenDTU 
+- **La gamme Deye SUN600–1000G3 envoie par défaut ses données au cloud SOLARMAN.** Des outils communautaires la lisent en local via Modbus TCP, mais le [projet Hypfer](https://github.com/Hypfer/deye-microinverter-cloud-free) signale que les firmwares récents le bloquent. Vérifiez d’abord le vôtre.
+- **UL 1741 et IEEE 1547 sont les normes américaines établies de raccordement au réseau. L’UL 3700, publiée en décembre 2025, est une norme distincte pour le solaire enfichable.** APsystems indique UL 1741 SB et IEEE 1547 pour l’EZ1-LV, Hoymiles UL 1741 et IEEE 1547 pour le HMS-800-2T-NA, la fiche Dey
+- APsystems déclare l’EZ1 certifié CSA UL 3700. Hoymiles présente un autre produit, le HiFlow Pro, comme conforme à l’UL 3700 ([Electrek, juillet 2026](https://electrek.co/2026/07/20/us-first-ul-3700-balcony-solar-microinverter-hoymiles/)). Nous n’avons trouvé aucune mention de ce type pour les Deye n
+- Les règles de raccordement, de déclaration et de certification varient selon le pays, l’État et le fournisseur. Cette page n’est pas un conseil juridique ou électrique ; consultez votre fournisseur ou un électricien qualifié.
+- Hoymiles vs. Deye vs. APsystems : caractéristiques
+- Wi-Fi et Bluetooth intégrés
+- Durée aux US non confirmée
+- 261 $ (CSE Solar USA) · [Voir le prix actuel](https://csesolarusa.com/product/hoymiles-hms-800-2t-2-in-1-microinverter/)
+- S-Miles Cloud via DTU ; Modbus DTU-Pro ou OpenDTU
+- Aucun prix américain vérifié
+- Cloud SOLARMAN ; outils locaux communautaires
+- Cloud AP EasyPower ; manuel d’API locale
+- Quel micro-onduleur de balcon fonctionne avec Home Assistant sans compte cloud ?
+- APsystems documente une API locale pour l’EZ1 et Home Assistant propose une intégration APsystems. Nous n’avons pas confirmé que l’EZ1-LV américain offre le mode local ; vérifiez dans l’appli.
+- Hoymiles ou Deye sont-ils totalement dépendants du cloud ?
+- Pas totalement. Hoymiles publie une note Modbus pour la DTU-Pro et OpenDTU est une alternative communautaire. Les Deye se lisent avec des outils communautaires, même si un firmware récent pourrait le bloquer.
+- Existe-t-il un micro-onduleur certifié UL 3700 ?
+- APsystems déclare une certification CSA UL 3700 pour l’EZ1 et Hoymiles présente le HiFlow Pro comme conforme. Ce sont des déclarations des fabricants ; demandez le certificat de votre modèle exact.
+- Les micro-onduleurs Hoymiles, Deye et APsystems sont-ils sûrs sans certification UL 3700 ?
+- Les trois modèles annoncent l’UL 1741 pour le raccordement. L’UL 3700 est une norme supplémentaire pour le solaire enfichable que certaines règles peuvent exiger ; vérifiez auprès de votre État et fournisseur.
+- Puis-je acheter un micro-onduleur séparément d’un kit complet ?
+- Oui. Les trois marques vendent des micro-onduleurs seuls. Panneaux, câbles et, chez Hoymiles, passerelle DTU s’ajoutent.
+- Une mise à jour du firmware peut-elle supprimer l’accès local ?
+- Oui, surtout sur les Deye qui dépendent d’outils Modbus communautaires. Consultez les retours récents sur votre modèle.
+- CSE Solar USA propose le Hoymiles HMS-800-2T-NA à 261 $ et APsystems vend l’EZ1 à 325 $, hors panneaux, passerelle et pose. Aucun prix américain vérifié pour le Deye.
+- Faut-il un électricien pour installer un micro-onduleur ?
+- APsystems vend l’EZ1 120 V comme produit enfichable, sous réserve des règles locales. Les modèles américains Hoymiles et Deye sont en 220–240 V : prévoyez un électricien.
+- Quelle différence entre les micro-onduleurs Hoymiles et APsystems ?
+- Le HMS-800-2T-NA est en 240/208 V et exige une passerelle DTU pour le suivi. L’EZ1-LV se branche en 120 V, avec Wi-Fi et Bluetooth intégrés, jusqu’à 900 VA et 12 ans de garantie.
+- Quelle différence entre Hoymiles et Deye ?
+- Hoymiles utilise une passerelle DTU distincte et le cloud S-Miles ; Deye un enregistreur Wi-Fi et le cloud SOLARMAN. Les deux modèles comparés sont en 220–240 V et Deye annonce 10 ans de garantie.
+- Quelle alternative à Hoymiles pour le solaire enfichable ?
+- Pour une installation enfichable 120 V, l’alternative parmi les trois est l’APsystems EZ1. Autres options dans notre [fiche Enphase](/fr/balcony-solar/enphase-microinverter-balcony-solar).
+- APsystems est-elle une marque établie ?
+- APsystems indique avoir été fondée en 2010 et être cotée au STAR Market de Shanghai depuis 2022. L’EZ1 est garanti 12 ans ; la garantie de 25 ans des micro-onduleurs l’exclut. Voir la [fiche APsystems](/fr/balcony-solar/apsystems-microinverter-balcony-solar).
+- https://usa.apsystems.com/product/ez1-microinverter/
+- Boutique APsystems USA : micro-onduleur enfichable EZ1
+- https://usa.apsystems.com/ez1-consumers/
+- APsystems : page grand public EZ1 (certification, garantie)
+- https://usa.apsystems.com/warranty/
+- APsystems : garantie (les 25 ans excluent l’EZ1)
+- https://forum.iobroker.net/assets/uploads/files/1701255814508-apsystems-ez1-local-api-user-manual.pdf
+- Manuel de l’API locale APsystems EZ1 (copie)
+- https://www.home-assistant.io/integrations/apsystems/
+- Home Assistant : intégration APsystems
+- https://www.hoymiles.com/us/product/hms-700-800-900-1000-na/
+- Hoymiles : page produit HMS-700/800/900/1000-2T-NA
+- https://public.files.energysage.com/g_JWtez8uID4dqrYE8IfIQ
+- Hoymiles : fiche technique Amérique du Nord
+- public.files.energysage.com
+- https://www.mikrocontroller.net/attachment/552319/Technical-Note-Modbus-implementation-using-3Gen-DTU-Pro-V1.2.pdf
+- Hoymiles : note Modbus DTU-Pro (copie)
+- https://www.opendtu.solar/hardware/inverter_overview/
+- OpenDTU : onduleurs compatibles
+- https://csesolarusa.com/product/hoymiles-hms-800-2t-2-in-1-microinverter/
+- CSE Solar USA : offre HMS-800-2T-NA
+- https://greenakku.de/media/28/b2/f7/1721740031/2000041_Datenblatt_ENG.pdf
+- Deye : fiche SUN600/800/1000G3 (copie)
+- https://github.com/Hypfer/deye-microinverter-cloud-free
+- https://electrek.co/2026/07/20/us-first-ul-3700-balcony-solar-microinverter-hoymiles/
+- Electrek : Hoymiles et UL 3700
+- [Fiche APsystems](/fr/balcony-solar/apsystems-microinverter-balcony-solar)
+- [Fiche Hoymiles](/fr/balcony-solar/hoymiles-microinverter-balcony-solar)
+- [Fiche Deye](/fr/balcony-solar/deye-microinverter-balcony-solar)
+- [Solaire de balcon avec Home Assistant sans cloud](/fr/balcony-solar/home-assistant-balcony-solar-no-cloud)
+- [Meilleurs kits solaires de balcon](/fr/balcony-solar/best-balcony-solar-kits-2026)
+- Comparatif des micro-onduleurs solaires de balcon Hoymiles, Deye et APsystems sur le prix, le suivi et le contrôle local — et quel fabricant publie un manuel d\'API locale.
+- API locale documentée pour l’EZ1, prise 120 V. 325 $ chez APsystems USA.
+- Appareil 240/208 V, 261 $ chez CSE Solar USA ; suivi via passerelle DTU.
+- Classe 220 V ; accès local communautaire selon le firmware ; aucun prix américain vérifié.
+- 마이크로인버터는 모니터링에 클라우드 계정이 필요한지, Home Assistant와 잘 작동하는지를 좌우합니다. Hoymiles, Deye, APsystems는 방식이 크게 다르며, 미국에서는 비교하는 세 모델 중 120V 콘센트에 꽂는 제품이 하나뿐입니다.
+- Hoymiles, Deye, APsystems 베란다 태양광 마이크로인버터를 가격, 모니터링 방식, 로컬 제어 기준으로 비교. 로컬 API 설명서를 공개한 제조사도 확인.
+- **비교하는 세 마이크로인버터 중 APsystems EZ1(미국 모델 EZ1-LV)은 120V 플러그인 제품으로 판매되며, APsystems는 EZ1 제품군의 로컬 API 설명서를 공개합니다.** Hoymiles는 DTU 게이트웨이를 통해 S-Miles 클라우드로, Deye는 기본적으로 SOLARMAN 클라우드로 데이터를 보냅니다. Hoymiles와 Deye의 미국 모델은 220–240V 장비입니다. PromptQuorum은 어느 제품도 테스트하지 않았습니다. [APsystems에서 EZ1 현재 가격 확인 →](https://usa
+- 로컬 제어가 가장 좋은 베란다 태양광 마이크로인버터 브랜드는 어디입니까?
+- 문서화가 가장 명확한 곳은 APsystems입니다. EZ1의 로컬 API 설명서(홈 네트워크의 HTTP, AP EasyPower 앱에서 활성화)가 공개되어 있고 Home Assistant에는 APsystems 통합이 있습니다. 설명서가 미국 EZ1-LV에 적용되는지는 확인하지 못했습니다. Hoymiles와 Deye는 기본이 클라우드 모니터링이며, 게이트웨이나 커뮤니티 도구로 로컬 읽기가 가능합니다.
+- APsystems EZ1-LV: 미국 공식 스토어 $325, 120V, 최대 900VA
+- Hoymiles HMS-800-2T-NA: CSE Solar USA $261, 240/208V, 모니터링에 DTU 필요
+- Deye SUN600G3-US-220: 220V급, 확인된 미국 가격 없음, 로컬 접근은 펌웨어에 좌우
+- APsystems는 EZ1의 CSA UL 3700 인증을 표명; 여기의 Deye·Hoymiles 모델에서는 확인하지 못함
+- 클라우드 vs. 로컬 모니터링: 노클라우드 관점
+- 계통 적합성: UL 1741, IEEE 1547, UL 3700
+- Hoymiles vs. Deye vs. APsystems: 주요 사양
+- APsystems EZ1-LV(APsystems 미국 $325)는 120V 플러그인 제품으로 최대 900VA, MPPT 입력 2개, 보증 12년입니다.
+- Hoymiles HMS-800-2T-NA(CSE Solar USA $261)는 240/208V 장비로 연속 720VA이며, 모니터링은 DTU 게이트웨이와 S-Miles 클라우드를 거칩니다.
+- Deye SUN600–1000G3 미국 모델은 220V급, 보증 10년입니다. 커뮤니티 도구로 로컬 읽기가 가능하지만 새 로거 펌웨어가 차단한다는 보고가 있습니다.
+- UL 3700(2025년 12월 발행)은 UL 1741, IEEE 1547과 별개의 표준입니다. APsystems는 EZ1의 CSA 인증을 표명하므로 정확한 모델을 확인하십시오.
+- 로컬 접근은 하드웨어에 달려 있습니다. Home Assistant는 인버터나 게이트웨이가 공개하는 데이터만 읽을 수 있습니다.
+- 문서화된 로컬 인터페이스를 갖춘 120V 플러그인 구성이라면 세 제품 중 APsystems EZ1을 추천합니다. PromptQuorum은 테스트하지 않았습니다.
+- APsystems는 EZ1 로컬 API 설명서를 공개합니다. 미국 제품의 앱에 로컬 모드가 있는지 확인하십시오
+- 미국 공식 스토어 $325, 본토 48개 주 무료 배송
+- Home Assistant에 EZ1용 APsystems 통합이 있습니다
+- APsystems는 EZ1이 CSA UL 3700 인증을 받고 UL 1741 SB를 충족한다고 밝힙니다(제조사 자체 설명)
+- 정확한 모델에 대해 독립 등록부로 확인된 UL 3700 인증이 필요하거나, 거주 주나 전력회사가 아직 플러그인 태양광을 허용하지 않으면 구매를 보류하십시오. 어느 제품이든 구매 전에 규정을 확인하십시오.
+- APsystems EZ1 Micro-Inverter (EZ1-LV)
+- **비교 기준은 세 가지입니다. 미국 내 구매 가능성과 가격, 로컬(비클라우드) 모니터링이 제조사 문서에 있는지 커뮤니티 프로젝트에만 있는지, 제조사가 명시한 안전 표준입니다.** 정보는 제조사 자료와 판매 페이지에서 가져왔으며, PromptQuorum은 이 장비들을 테스트하지 않았습니다.
+- **APsystems는 EZ1의 로컬 HTTP API를 문서화합니다. AP EasyPower에서 블루투스로 로컬 모드를 켜면 홈 네트워크(포트 8050)에서 응답합니다.** 설명서에 따르면 이 모드에서는 클라우드 전송이 멈춥니다. 미국 EZ1-LV에 적용되는지는 확인하지 못했습니다.
+- **HMS-800-2T 같은 Hoymiles 인버터는 Sub-1G 무선으로 별도 DTU 게이트웨이에 보내고, DTU가 S-Miles Cloud에 올립니다.** Hoymiles는 DTU-Pro용 Modbus 기술 문서를 공개하며, 커뮤니티 프로젝트 OpenDTU는 지원 모델에서 게이트웨이를 대신할 수 있습니다. OpenDTU는 HMS-800-2T를 올려 두었으나 -NA 버전은 명시하지 않습니다.
+- **Deye SUN600–1000G3 제품군은 기본적으로 SOLARMAN 클라우드로 보고합니다.** 커뮤니티 도구가 Modbus TCP로 로컬에서 읽지만, [Hypfer 프로젝트](https://github.com/Hypfer/deye-microinverter-cloud-free)는 새 로거 펌웨어가 이를 차단한다고 경고합니다. 먼저 펌웨어를 확인하십시오.
+- **UL 1741과 IEEE 1547은 미국의 오래된 계통 연계 표준입니다. 2025년 12월 발행된 UL 3700은 플러그인 태양광용 별도 표준입니다.** APsystems는 EZ1-LV에 UL 1741 SB와 IEEE 1547을, Hoymiles는 HMS-800-2T-NA에 UL 1741과 IEEE 1547을, Deye 데이터시트는 UL 1741을 명시합니다.
+- APsystems는 EZ1이 CSA UL 3700 인증을 받았다고 밝힙니다. Hoymiles는 다른 제품인 HiFlow Pro를 UL 3700 준수 제품이라고 설명합니다([Electrek, 2026년 7월](https://electrek.co/2026/07/20/us-first-ul-3700-balcony-solar-microinverter-hoymiles/)). Deye 모델과 HMS-800-2T-NA에서는 그런 설명을 찾지 못했습니다.
+- 계통 연계, 등록, 인증 규정은 국가·주·전력회사마다 다릅니다. 이 페이지는 법률 또는 전기 자문이 아니며, 전력회사나 자격 있는 전기 기사에게 확인하십시오.
+- Hoymiles vs. Deye vs. APsystems: 주요 사양
+- $261 (CSE Solar USA) · [현재 가격 확인](https://csesolarusa.com/product/hoymiles-hms-800-2t-2-in-1-microinverter/)
+- DTU를 통한 S-Miles Cloud, DTU-Pro Modbus 또는 OpenDTU
+- SOLARMAN 클라우드, 커뮤니티 로컬 도구
+- $325 · [현재 가격 확인](https://usa.apsystems.com/product/ez1-microinverter/)
+- AP EasyPower 클라우드, 로컬 API 설명서
+- 클라우드 계정 없이 Home Assistant와 작동하는 마이크로인버터는 무엇입니까?
+- APsystems는 EZ1의 로컬 API를 문서화하며 Home Assistant에는 APsystems 통합이 있습니다. 미국 EZ1-LV에 로컬 모드가 있는지는 확인하지 못했으므로 앱에서 확인하십시오.
+- Hoymiles나 Deye는 완전히 클라우드에 묶여 있습니까?
+- 완전히는 아닙니다. Hoymiles는 DTU-Pro용 Modbus 문서를 공개하고 OpenDTU라는 커뮤니티 대안이 있습니다. Deye는 커뮤니티 도구로 읽을 수 있으나 새 로거 펌웨어가 차단한다는 보고가 있습니다.
+- UL 3700 인증을 받은 마이크로인버터가 있습니까?
+- APsystems는 EZ1의 CSA UL 3700 인증을, Hoymiles는 HiFlow Pro의 준수를 표명합니다. 제조사 설명이므로 정확한 모델의 인증서를 확인하십시오.
+- UL 3700 인증이 없어도 Hoymiles, Deye, APsystems를 안전하게 쓸 수 있습니까?
+- 세 모델은 계통 연계의 UL 1741을 명시합니다. UL 3700은 플러그인 태양광용 추가 표준이며 일부 규정이 요구할 수 있으므로 주와 전력회사에 확인하십시오.
+- 키트와 별도로 마이크로인버터만 살 수 있습니까?
+- 네. 세 브랜드 모두 단품으로 판매합니다. 패널, 케이블, Hoymiles의 경우 DTU 게이트웨이는 별도 구매입니다.
+- 펌웨어 업데이트로 로컬 접근이 끊길 수 있습니까?
+- 네, 특히 커뮤니티 Modbus 도구에 의존하는 Deye 제품에서 그럴 수 있습니다. 해당 모델의 최신 보고를 확인하십시오.
+- CSE Solar USA는 Hoymiles HMS-800-2T-NA를 $261에, APsystems는 EZ1을 $325에 판매합니다(패널, 게이트웨이, 설치 제외). Deye는 확인된 미국 가격이 없습니다.
+- 마이크로인버터 설치에 전기 기사가 필요합니까?
+- APsystems는 120V EZ1을 플러그인 제품으로 판매하며 현지 규정을 따라야 합니다. Hoymiles와 Deye 미국 모델은 220–240V 장비이므로 전기 기사를 예정하십시오.
+- Hoymiles와 APsystems 마이크로인버터의 차이는 무엇입니까?
+- HMS-800-2T-NA는 240/208V 장비로 모니터링에 DTU가 필요합니다. EZ1-LV는 120V 플러그인 제품으로 Wi-Fi와 블루투스가 내장되어 있고 최대 900VA, 보증 12년입니다.
+- Hoymiles와 Deye의 차이는 무엇입니까?
+- Hoymiles는 별도 DTU와 S-Miles 클라우드를, Deye는 Wi-Fi 로거와 SOLARMAN 클라우드를 사용합니다. 비교한 두 미국 모델은 모두 220–240V이며 Deye 보증은 10년입니다.
+- 플러그인 태양광에서 Hoymiles의 대안은 무엇입니까?
+- 120V 플러그인 구성이라면 세 제품 중 APsystems EZ1이 대안입니다. 다른 미국 옵션은 [Enphase 소개](/ko/balcony-solar/enphase-microinverter-balcony-solar)를 참고하십시오.
+- APsystems는 2010년에 설립되어 2022년부터 상하이 STAR 마켓에 상장되어 있다고 밝힙니다. EZ1 보증은 12년이며 25년 마이크로인버터 보증은 EZ1을 제외합니다. [APsystems 소개](/ko/balcony-solar/apsystems-microinverter-balcony-solar)를 참고하십시오.
+- https://usa.apsystems.com/product/ez1-microinverter/
+- APsystems 미국 스토어: EZ1 플러그인 마이크로인버터
+- https://usa.apsystems.com/ez1-consumers/
+- APsystems: EZ1 소비자 페이지(인증, 보증)
+- https://usa.apsystems.com/warranty/
+- APsystems: 보증 조건(25년 보증은 EZ1 제외)
+- https://forum.iobroker.net/assets/uploads/files/1701255814508-apsystems-ez1-local-api-user-manual.pdf
+- APsystems EZ1 로컬 API 설명서(사본)
+- https://www.home-assistant.io/integrations/apsystems/
+- Home Assistant: APsystems 통합
+- https://www.hoymiles.com/us/product/hms-700-800-900-1000-na/
+- Hoymiles: HMS-700/800/900/1000-2T-NA 제품 페이지
+- https://public.files.energysage.com/g_JWtez8uID4dqrYE8IfIQ
+- public.files.energysage.com
+- https://www.mikrocontroller.net/attachment/552319/Technical-Note-Modbus-implementation-using-3Gen-DTU-Pro-V1.2.pdf
+- Hoymiles: DTU-Pro Modbus 기술 문서(사본)
+- https://www.opendtu.solar/hardware/inverter_overview/
+- https://csesolarusa.com/product/hoymiles-hms-800-2t-2-in-1-microinverter/
+- CSE Solar USA: HMS-800-2T-NA 판매 페이지
+- https://greenakku.de/media/28/b2/f7/1721740031/2000041_Datenblatt_ENG.pdf
+- Deye: SUN600/800/1000G3 데이터시트(사본)
+- https://github.com/Hypfer/deye-microinverter-cloud-free
+- Hypfer: Deye 클라우드 프리 프로젝트
+- https://electrek.co/2026/07/20/us-first-ul-3700-balcony-solar-microinverter-hoymiles/
+- Electrek: Hoymiles와 UL 3700 보도
+- [APsystems 소개](/ko/balcony-solar/apsystems-microinverter-balcony-solar)
+- [Hoymiles 소개](/ko/balcony-solar/hoymiles-microinverter-balcony-solar)
+- [Deye 소개](/ko/balcony-solar/deye-microinverter-balcony-solar)
+- [클라우드 없는 Home Assistant 베란다 태양광](/ko/balcony-solar/home-assistant-balcony-solar-no-cloud)
+- [추천 베란다 태양광 키트](/ko/balcony-solar/best-balcony-solar-kits-2026)
+- Hoymiles, Deye, APsystems 베란다 태양광 마이크로인버터를 가격, 모니터링 방식, 로컬 제어 기준으로 비교. 로컬 API 설명서를 공개한 제조사도 확인.
+- EZ1 로컬 API 문서화, 120V 플러그인. APsystems 미국 $325.
+- 240/208V 장비, CSE Solar USA $261. DTU 게이트웨이로 모니터링.
+- 220V급. 커뮤니티 로컬 접근은 펌웨어에 좌우. 확인된 미국 가격 없음.
+- Der Mikrowechselrichter entscheidet, ob Ihr Balkonkraftwerk zur Überwachung ein Cloud-Konto braucht und wie gut es mit Home Assistant funktioniert. Hoymiles, Deye und APsystems gehen sehr unterschiedlich vor, und in den USA ist nur eines der drei hier verglichenen Modelle ein 120-V-Steckergerät.
+- Hoymiles, Deye und APsystems: Balkonkraftwerk-Wechselrichter verglichen nach Preis, Monitoring und lokalem Zugriff — und welcher Hersteller ein Handbuch zur lokalen API veröffentlicht.
+- **Von den drei verglichenen Mikrowechselrichtern wird der APsystems EZ1 (US-Modell EZ1-LV) als 120-V-Steckergerät verkauft, und APsystems veröffentlicht ein Handbuch zur lokalen API der EZ1-Reihe.** Hoymiles sendet die Daten über ein DTU-Gateway an die S-Miles Cloud, Deye nutzt standardmäßig die SOL
+- Welche Mikrowechselrichter-Marke bietet beim Balkonkraftwerk die beste lokale Steuerung?
+- APsystems hat den am klarsten dokumentierten Weg: Für den EZ1 gibt es ein Handbuch zur lokalen API (HTTP im Heimnetz, aktiviert in der App AP EasyPower), und Home Assistant führt eine APsystems-Integration. Wir haben nicht bestätigt, dass das Handbuch den US-EZ1-LV abdeckt. Hoymiles und Deye nutzen 
+- APsystems EZ1-LV: 325 $ im US-Shop von APsystems, 120 V, bis 900 VA
+- Hoymiles HMS-800-2T-NA: 261 $ bei CSE Solar USA, 240/208 V, Monitoring nur mit DTU-Gateway
+- Deye SUN600G3-US-220: 220-V-Klasse, kein verifizierter US-Preis; lokaler Zugriff hängt von der Firmware ab
+- APsystems gibt für den EZ1 eine CSA-Zertifizierung nach UL 3700 an; für die Deye- und Hoymiles-Modelle hier fanden wir keine
+- Unsere Empfehlung: APsystems EZ1
+- Hoymiles vs. Deye vs. APsystems: Technische Daten
+- APsystems EZ1-LV (325 $ bei APsystems USA) ist ein 120-V-Steckergerät mit bis zu 900 VA, zwei MPPT-Eingängen und 12 Jahren Garantie.
+- Hoymiles HMS-800-2T-NA (261 $ bei CSE Solar USA) ist ein 240/208-V-Gerät mit 720 VA Dauerleistung; das Monitoring läuft über DTU-Gateway und S-Miles Cloud.
+- Die US-Modelle der Deye SUN600–1000G3 sind 220-V-Geräte mit 10 Jahren Garantie; Community-Tools lesen sie lokal, neuere Logger-Firmware soll das aber blockieren.
+- UL 3700 (veröffentlicht im Dezember 2025) ist von UL 1741 und IEEE 1547 getrennt. APsystems gibt für den EZ1 eine CSA-Zertifizierung an; prüfen Sie den Eintrag für Ihr genaues Modell.
+- Lokaler Zugriff hängt von der Hardware ab: Home Assistant liest nur, was Wechselrichter oder Gateway bereitstellen.
+- Unsere Empfehlung: APsystems EZ1
+- Für ein 120-V-Stecker-Setup mit dokumentierter lokaler Schnittstelle ist der APsystems EZ1 unter diesen drei unsere Empfehlung. PromptQuorum hat ihn nicht getestet.
+- APsystems veröffentlicht ein Handbuch zur lokalen API des EZ1; prüfen Sie, ob die App bei Ihrem US-Gerät den lokalen Modus anbietet
+- 325 $ im US-Shop von APsystems, mit kostenlosem Versand in die 48 zusammenhängenden US-Bundesstaaten
+- Home Assistant führt eine APsystems-Integration für den EZ1
+- APsystems gibt an, dass der EZ1 nach UL 3700 CSA-zertifiziert ist und UL 1741 SB erfüllt; das ist die Angabe des Herstellers
+- Verzichten Sie, wenn Sie eine durch ein unabhängiges Verzeichnis bestätigte UL-3700-Zertifizierung für Ihr Modell brauchen oder steckerfertige Solaranlagen in Ihrem US-Bundesstaat bzw. bei Ihrem Netzbetreiber noch nicht zulässig sind. Prüfen Sie die Regeln vor jedem Kauf.
+- APsystems EZ1 Micro-Inverter (EZ1-LV)
+- **Wir haben drei Punkte verglichen: Verfügbarkeit und Preis in den USA, ob lokales Monitoring (ohne Cloud) vom Hersteller oder nur von Community-Projekten dokumentiert ist, und die vom Hersteller genannten Sicherheitsstandards.** Die Angaben stammen aus Herstellerunterlagen und Shop-Einträgen; Promp
+- **APsystems dokumentiert für den EZ1 eine lokale HTTP-API: Der lokale Modus wird per Bluetooth in AP EasyPower aktiviert, danach antwortet der Wechselrichter im Heimnetz (Port 8050).** Laut Handbuch endet in diesem Modus die Cloud-Übertragung. Ob es für den US-EZ1-LV gilt, haben wir nicht bestätigt.
+- **Hoymiles-Mikrowechselrichter wie der HMS-800-2T funken per Sub-1G an ein separates DTU-Gateway, das die Daten in die S-Miles Cloud lädt.** Hoymiles veröffentlicht eine Modbus-Anleitung für das DTU-Pro, und das Community-Projekt OpenDTU kann das Gateway für gelistete Modelle ersetzen. OpenDTU nennt
+- **Die Deye-Reihe SUN600–1000G3 meldet standardmäßig an die SOLARMAN Cloud.** Community-Tools lesen sie per Modbus TCP lokal aus, doch das [Projekt Hypfer](https://github.com/Hypfer/deye-microinverter-cloud-free) warnt, dass neuere Logger-Firmware dies blockiert. Prüfen Sie zuerst Ihre Firmware.
+- **UL 1741 und IEEE 1547 sind die etablierten US-Netzanschlussstandards. UL 3700, veröffentlicht im Dezember 2025, ist ein eigener Standard für steckerfertige Solaranlagen.** APsystems nennt für den EZ1-LV UL 1741 SB und IEEE 1547, Hoymiles für den HMS-800-2T-NA UL 1741 und IEEE 1547, Deyes Datenblat
+- APsystems gibt an, dass der EZ1 nach UL 3700 CSA-zertifiziert ist. Hoymiles bezeichnet ein anderes Produkt, den HiFlow Pro, als UL-3700-konform ([Electrek, Juli 2026](https://electrek.co/2026/07/20/us-first-ul-3700-balcony-solar-microinverter-hoymiles/)). Für die Deye-Modelle und den HMS-800-2T-NA f
+- Regeln zu Netzanschluss, Anmeldung und Zertifizierung unterscheiden sich je nach Land, Bundesstaat und Netzbetreiber. Diese Seite ist keine Rechts- oder Elektroberatung; fragen Sie Ihren Netzbetreiber oder eine Elektrofachkraft.
+- Hoymiles vs. Deye vs. APsystems: Technische Daten
+- WLAN und Bluetooth integriert
+- 261 $ (CSE Solar USA) · [Aktuellen Preis prüfen](https://csesolarusa.com/product/hoymiles-hms-800-2t-2-in-1-microinverter/)
+- S-Miles Cloud über DTU; DTU-Pro-Modbus oder OpenDTU
+- Kein verifizierter US-Preis
+- SOLARMAN Cloud; lokale Community-Tools
+- AP-EasyPower-Cloud; Handbuch zur lokalen API
+- APsystems dokumentiert für den EZ1 eine lokale API, und Home Assistant führt eine APsystems-Integration. Ob der US-EZ1-LV den lokalen Modus bietet, haben wir nicht bestätigt; prüfen Sie das in der App.
+- Nicht vollständig. Hoymiles veröffentlicht eine Modbus-Anleitung für das DTU-Pro, und OpenDTU ist eine Community-Alternative. Deye-Geräte lassen sich mit Community-Tools auslesen, neuere Logger-Firmware soll das aber blockieren.
+- Gibt es Mikrowechselrichter mit UL-3700-Zertifizierung?
+- APsystems gibt für den EZ1 eine CSA-Zertifizierung nach UL 3700 an, Hoymiles bezeichnet den HiFlow Pro als UL-3700-konform. Das sind Herstellerangaben; verlangen Sie den Nachweis für Ihr genaues Modell.
+- Alle drei Modelle nennen UL 1741 für den Netzanschluss. UL 3700 ist ein zusätzlicher Standard für steckerfertige Solaranlagen, den manche Regeln verlangen können. Prüfen Sie die Vorgaben Ihres Bundesstaats und Netzbetreibers.
+- Ja. Alle drei Marken verkaufen Mikrowechselrichter einzeln. Module, Kabel und bei Hoymiles das DTU-Gateway kommen hinzu.
+- Ja, vor allem bei Deye-Geräten, die auf Community-Modbus-Tools angewiesen sind. Prüfen Sie aktuelle Berichte zu Ihrem Modell.
+- CSE Solar USA listet den Hoymiles HMS-800-2T-NA für 261 $, APsystems verkauft den EZ1 für 325 $, jeweils ohne Module, Gateway und Montage. Für das Deye-Modell fanden wir keinen verifizierten US-Preis.
+- APsystems verkauft den 120-V-EZ1 als Steckerprodukt, vorbehaltlich örtlicher Regeln. Die US-Modelle von Hoymiles und Deye sind 220–240-V-Geräte; planen Sie eine Elektrofachkraft ein. In Deutschland gilt die VDE 0100; fragen Sie im Zweifel einen Elektrofachbetrieb.
+- Was ist der Unterschied zwischen Hoymiles- und APsystems-Mikrowechselrichtern?
+- Der HMS-800-2T-NA ist ein 240/208-V-Gerät, das für das Monitoring ein DTU-Gateway braucht. Der EZ1-LV ist ein 120-V-Steckergerät mit integriertem WLAN und Bluetooth, bis 900 VA und 12 Jahren Garantie.
+- Was ist der Unterschied zwischen Hoymiles- und Deye-Wechselrichtern?
+- Hoymiles nutzt ein separates DTU-Gateway und die S-Miles Cloud, Deye einen WLAN-Logger und die SOLARMAN Cloud. Beide hier verglichenen US-Modelle sind 220–240-V-Geräte; Deye nennt 10 Jahre Garantie.
+- Welche Alternative zu Hoymiles gibt es für steckerfertige Solaranlagen?
+- Für ein 120-V-Stecker-Setup ist unter diesen dreien der APsystems EZ1 die Alternative. Weitere US-Optionen zeigt unser [Enphase-Profil](/de/balcony-solar/enphase-microinverter-balcony-solar).
+- Ist APsystems eine etablierte Wechselrichter-Marke?
+- APsystems gibt an, 2010 gegründet worden zu sein und seit 2022 am Shanghaier STAR Market notiert zu sein. Für den EZ1 gilt eine Garantie von 12 Jahren; die 25-Jahre-Garantie für Mikrowechselrichter schließt den EZ1 aus. Siehe unser [APsystems-Profil](/de/balcony-solar/apsystems-microinverter-balcony
+- https://usa.apsystems.com/product/ez1-microinverter/
+- APsystems US-Shop: EZ1 Stecker-Mikrowechselrichter
+- https://usa.apsystems.com/ez1-consumers/
+- APsystems: EZ1-Verbraucherseite (Zertifizierung, Garantie)
+- https://usa.apsystems.com/warranty/
+- APsystems: Garantiebedingungen (25 Jahre ohne EZ1)
+- https://forum.iobroker.net/assets/uploads/files/1701255814508-apsystems-ez1-local-api-user-manual.pdf
+- APsystems EZ1 Local API User Manual (Kopie)
+- https://www.home-assistant.io/integrations/apsystems/
+- Home Assistant: APsystems-Integration
+- https://www.hoymiles.com/us/product/hms-700-800-900-1000-na/
+- Hoymiles: Produktseite HMS-700/800/900/1000-2T-NA
+- https://public.files.energysage.com/g_JWtez8uID4dqrYE8IfIQ
+- Hoymiles: Datenblatt Nordamerika
+- public.files.energysage.com
+- https://www.mikrocontroller.net/attachment/552319/Technical-Note-Modbus-implementation-using-3Gen-DTU-Pro-V1.2.pdf
+- Hoymiles: Modbus-Anleitung DTU-Pro (Kopie)
+- https://www.opendtu.solar/hardware/inverter_overview/
+- OpenDTU: unterstützte Wechselrichter
+- https://csesolarusa.com/product/hoymiles-hms-800-2t-2-in-1-microinverter/
+- CSE Solar USA: Angebot HMS-800-2T-NA
+- https://greenakku.de/media/28/b2/f7/1721740031/2000041_Datenblatt_ENG.pdf
+- Deye: Datenblatt SUN600/800/1000G3 (Kopie)
+- https://github.com/Hypfer/deye-microinverter-cloud-free
+- https://electrek.co/2026/07/20/us-first-ul-3700-balcony-solar-microinverter-hoymiles/
+- Electrek: Bericht zu Hoymiles und UL 3700
+- [APsystems-Profil](/de/balcony-solar/apsystems-microinverter-balcony-solar)
+- [Hoymiles-Profil](/de/balcony-solar/hoymiles-microinverter-balcony-solar)
+- [Deye-Profil](/de/balcony-solar/deye-microinverter-balcony-solar)
+- [Balkonkraftwerk mit Home Assistant ohne Cloud](/de/balcony-solar/home-assistant-balcony-solar-no-cloud)
+- [Die besten Balkonkraftwerk-Sets](/de/balcony-solar/best-balcony-solar-kits-2026)
+- Hoymiles, Deye und APsystems: Balkonkraftwerk-Wechselrichter verglichen nach Preis, Monitoring und lokalem Zugriff — und welcher Hersteller ein Handbuch zur lokalen API veröffentlicht.
+- Dokumentierte lokale API für den EZ1, 120-V-Stecker. 325 $ bei APsystems USA.
+- 240/208-V-Gerät, 261 $ bei CSE Solar USA; Monitoring über DTU-Gateway.
+- 220-V-Klasse; lokaler Community-Zugriff firmware-abhängig; kein verifizierter US-Preis.
