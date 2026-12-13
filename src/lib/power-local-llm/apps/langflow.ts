@@ -17,7 +17,7 @@ export const app: ToolRecord = {
   license: 'MIT',
   price: 'free',
   hardware: { ramGb: 2, vramGb: null, cpuOnly: true }, // per docs.langflow.org/deployment-caddyfile official deployment docs: "a dual-core CPU and at least 2GB of RAM" minimum for the flow-builder server itself (8GB+ only if processing local models/embeddings within a flow); no GPU required to run Langflow, verified 2026-09-13
-  stars: 154239,
+  stars: 157245,
   addedDate: '2026-09-04',
   status: 'listed',
   uses: ['build'],
@@ -37,7 +37,7 @@ export const app: ToolRecord = {
   // Comparison attributes: each value verified against the project's official README/site on 2026-09-25; a missing key = not stated there, never false.
   // localLlm confirmed via the dedicated Ollama bundle (component + embeddings): https://docs.langflow.org/bundles-ollama
   compare: { visualBuilder: true, localLlm: true, agents: true, multiVector: true, dockerDeploy: true, apiServer: true, mcp: true },
-  lastVerifiedDate: '2026-09-25',
-  lastUpstreamUpdate: '2026-10-16', // GitHub API (latest release or push, whichever is newer), read 2026-10-16
+  lastVerifiedDate: '2026-12-13',
+  lastUpstreamUpdate: '2026-12-13', // GitHub API (latest release or push, whichever is newer), read 2026-12-13
   lastUpstreamUpdateSource: 'https://github.com/langflow-ai/langflow',
 }
