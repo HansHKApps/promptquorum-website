@@ -20,145 +20,145 @@ import type { LLMArticle } from '@/lib/local-llms/types'
 
 const AFFILIATE_LINKS_EN = [
   {
-    url: 'https://lambdalabs.com/service/gpu-cloud',
-    productName: 'Lambda Labs GPU Cloud (A100/H100)',
+    url: 'https://lambda.com/pricing',
+    productName: 'Lambda GPU Cloud (A100/H100)',
     productCategory: 'cloud-gpu',
-    priceRange: '2.06-2.99/hr',
-    label: 'Check Lambda Labs GPU pricing for a helpdesk/HR bot pilot',
+    priceRange: '1.99-4.89/hr',
+    label: 'Check Lambda GPU pricing for a helpdesk/HR bot pilot',
   },
   {
     url: 'https://www.runpod.io/console/signup',
     productName: 'RunPod cloud GPU',
     productCategory: 'cloud-gpu',
-    priceRange: '0.34-2.69/hr',
+    priceRange: '0.34-4.39/hr',
     label: 'Check RunPod pricing for load-testing before you buy hardware',
   },
 ]
 const AFFILIATE_LINKS_DE = [
   {
-    url: 'https://lambdalabs.com/service/gpu-cloud',
-    productName: 'Lambda Labs GPU Cloud (A100/H100)',
+    url: 'https://lambda.com/pricing',
+    productName: 'Lambda GPU Cloud (A100/H100)',
     productCategory: 'cloud-gpu',
-    priceRange: '2,06-2,99 $/Std.',
-    label: 'Lambda Labs GPU-Preise für einen Helpdesk-/HR-Bot-Pilot prüfen',
+    priceRange: '1,99-4,89 $/Std.',
+    label: 'Lambda GPU-Preise für einen Helpdesk-/HR-Bot-Pilot prüfen',
   },
   {
     url: 'https://www.runpod.io/console/signup',
     productName: 'RunPod Cloud-GPU',
     productCategory: 'cloud-gpu',
-    priceRange: '0,34-2,69 $/Std.',
+    priceRange: '0,34-4,39 $/Std.',
     label: 'RunPod-Preise für Lasttests vor dem Hardwarekauf prüfen',
   },
 ]
 const AFFILIATE_LINKS_FR = [
   {
-    url: 'https://lambdalabs.com/service/gpu-cloud',
-    productName: 'Lambda Labs GPU Cloud (A100/H100)',
+    url: 'https://lambda.com/pricing',
+    productName: 'Lambda GPU Cloud (A100/H100)',
     productCategory: 'cloud-gpu',
-    priceRange: '2,06-2,99 $/h',
-    label: 'Voir les tarifs GPU Lambda Labs pour un pilote helpdesk/RH',
+    priceRange: '1,99-4,89 $/h',
+    label: 'Voir les tarifs GPU Lambda pour un pilote helpdesk/RH',
   },
   {
     url: 'https://www.runpod.io/console/signup',
     productName: 'RunPod cloud GPU',
     productCategory: 'cloud-gpu',
-    priceRange: '0,34-2,69 $/h',
+    priceRange: '0,34-4,39 $/h',
     label: 'Voir les tarifs RunPod pour tester la charge avant d\'acheter',
   },
 ]
 const AFFILIATE_LINKS_JA = [
   {
-    url: 'https://lambdalabs.com/service/gpu-cloud',
-    productName: 'Lambda Labs GPUクラウド (A100/H100)',
+    url: 'https://lambda.com/pricing',
+    productName: 'Lambda GPUクラウド (A100/H100)',
     productCategory: 'cloud-gpu',
-    priceRange: '$2.06-2.99/時間',
-    label: 'ヘルプデスク/HRボット試験導入向けLambda Labs GPU料金を見る',
+    priceRange: '$1.99-4.89/時間',
+    label: 'ヘルプデスク/HRボット試験導入向けLambda GPU料金を見る',
   },
   {
     url: 'https://www.runpod.io/console/signup',
     productName: 'RunPod クラウドGPU',
     productCategory: 'cloud-gpu',
-    priceRange: '$0.34-2.69/時間',
+    priceRange: '$0.34-4.39/時間',
     label: 'ハードウェア購入前の負荷テスト用RunPod料金を見る',
   },
 ]
 const AFFILIATE_LINKS_ZH = [
   {
-    url: 'https://lambdalabs.com/service/gpu-cloud',
-    productName: 'Lambda Labs GPU云 (A100/H100)',
+    url: 'https://lambda.com/pricing',
+    productName: 'Lambda GPU云 (A100/H100)',
     productCategory: 'cloud-gpu',
-    priceRange: '$2.06-2.99/小时',
-    label: '查看内部帮助台/HR机器人试点的Lambda Labs GPU价格',
+    priceRange: '$1.99-4.89/小时',
+    label: '查看内部帮助台/HR机器人试点的Lambda GPU价格',
   },
   {
     url: 'https://www.runpod.io/console/signup',
     productName: 'RunPod 云GPU',
     productCategory: 'cloud-gpu',
-    priceRange: '$0.34-2.69/小时',
+    priceRange: '$0.34-4.39/小时',
     label: '购买硬件前查看RunPod负载测试价格',
   },
 ]
 const AFFILIATE_LINKS_ES = [
   {
-    url: 'https://lambdalabs.com/service/gpu-cloud',
-    productName: 'Lambda Labs GPU Cloud (A100/H100)',
+    url: 'https://lambda.com/pricing',
+    productName: 'Lambda GPU Cloud (A100/H100)',
     productCategory: 'cloud-gpu',
-    priceRange: '2,06-2,99 $/h',
-    label: 'Ver precios de GPU de Lambda Labs para un piloto de helpdesk/RR. HH.',
+    priceRange: '1,99-4,89 $/h',
+    label: 'Ver precios de GPU de Lambda para un piloto de helpdesk/RR. HH.',
   },
   {
     url: 'https://www.runpod.io/console/signup',
     productName: 'RunPod cloud GPU',
     productCategory: 'cloud-gpu',
-    priceRange: '0,34-2,69 $/h',
+    priceRange: '0,34-4,39 $/h',
     label: 'Ver precios de RunPod para pruebas de carga antes de comprar hardware',
   },
 ]
 const AFFILIATE_LINKS_PT = [
   {
-    url: 'https://lambdalabs.com/service/gpu-cloud',
-    productName: 'Lambda Labs GPU Cloud (A100/H100)',
+    url: 'https://lambda.com/pricing',
+    productName: 'Lambda GPU Cloud (A100/H100)',
     productCategory: 'cloud-gpu',
-    priceRange: 'US$ 2,06-2,99/h',
-    label: 'Ver preços de GPU da Lambda Labs para um piloto de helpdesk/RH',
+    priceRange: 'US$ 1,99-4,89/h',
+    label: 'Ver preços de GPU da Lambda para um piloto de helpdesk/RH',
   },
   {
     url: 'https://www.runpod.io/console/signup',
     productName: 'RunPod cloud GPU',
     productCategory: 'cloud-gpu',
-    priceRange: 'US$ 0,34-2,69/h',
+    priceRange: 'US$ 0,34-4,39/h',
     label: 'Ver preços da RunPod para testes de carga antes de comprar hardware',
   },
 ]
 const AFFILIATE_LINKS_AR = [
   {
-    url: 'https://lambdalabs.com/service/gpu-cloud',
-    productName: 'Lambda Labs GPU Cloud (A100/H100)',
+    url: 'https://lambda.com/pricing',
+    productName: 'Lambda GPU Cloud (A100/H100)',
     productCategory: 'cloud-gpu',
-    priceRange: '2.06-2.99$/ساعة',
-    label: 'تحقق من أسعار Lambda Labs GPU لتجربة روبوت الدعم الداخلي/الموارد البشرية',
+    priceRange: '1.99-4.89$/ساعة',
+    label: 'تحقق من أسعار Lambda GPU لتجربة روبوت الدعم الداخلي/الموارد البشرية',
   },
   {
     url: 'https://www.runpod.io/console/signup',
     productName: 'RunPod cloud GPU',
     productCategory: 'cloud-gpu',
-    priceRange: '0.34-2.69$/ساعة',
+    priceRange: '0.34-4.39$/ساعة',
     label: 'تحقق من أسعار RunPod لاختبار الحمل قبل شراء الأجهزة',
   },
 ]
 const AFFILIATE_LINKS_KO = [
   {
-    url: 'https://lambdalabs.com/service/gpu-cloud',
-    productName: 'Lambda Labs GPU 클라우드 (A100/H100)',
+    url: 'https://lambda.com/pricing',
+    productName: 'Lambda GPU 클라우드 (A100/H100)',
     productCategory: 'cloud-gpu',
-    priceRange: '시간당 $2.06-2.99',
-    label: '헬프데스크/HR 봇 파일럿용 Lambda Labs GPU 가격 확인',
+    priceRange: '시간당 $1.99-4.89',
+    label: '헬프데스크/HR 봇 파일럿용 Lambda GPU 가격 확인',
   },
   {
     url: 'https://www.runpod.io/console/signup',
     productName: 'RunPod 클라우드 GPU',
     productCategory: 'cloud-gpu',
-    priceRange: '시간당 $0.34-2.69',
+    priceRange: '시간당 $0.34-4.39',
     label: '하드웨어 구매 전 부하 테스트용 RunPod 가격 확인',
   },
 ]
@@ -167,9 +167,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-03',
-    dateModified: '2026-09-03',
-    last_full_refresh: '2026-09-03',
-    next_refresh_due: '2027-03-03',
+    dateModified: '2026-12-13',
+    last_full_refresh: '2026-12-13',
+    next_refresh_due: '2027-06-13',
     designSkin: 'hub',
     theme: 'RAG & Document Chat',
     title: 'Enterprise Chatbot Deployment with Local LLMs: Internal Helpdesk & HR Bots (2026)',
@@ -179,10 +179,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     metaDescription:
       'Deploy internal IT-helpdesk and HR chatbots on self-hosted LLMs: RAG over internal docs, per-employee access control, SSO integration, and ticket-deflection framing.',
     twitterDescription:
-      'Self-hosted internal chatbots for IT helpdesk and HR: access-control patterns so one employee never sees another\'s HR data, SSO, and Dify/Flowise/Open WebUI deployment.',
+      'Self-hosted internal chatbots for IT helpdesk and HR: access control so one employee never sees another\'s HR data, SSO, and Dify or Open WebUI deployment.',
     affiliateDisclosure: true,
     affiliatePage: true,
-    current_models_mentioned: ['Qwen2.5 7B', 'Qwen3.6', 'Llama 4 Scout', 'Phi-3.5 Mini 3.8B', 'Mistral 7B'],
+    current_models_mentioned: ['Qwen3.6 27B', 'Mistral Small 3.2 24B'],
     current_hardware_mentioned: ['NVIDIA RTX 4090', 'NVIDIA A100 80GB'],
     audience:
       'Internal IT and HR-operations leads deploying self-hosted chatbots for IT helpdesk ticket deflection, HR policy Q&A, and benefits/PTO lookup on company infrastructure.',
@@ -199,7 +199,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'internal rag chatbot sso',
     ],
     leadAnswerBlock:
-      '**Deploy internal IT-helpdesk and HR chatbots on a self-hosted LLM behind a visual builder (Dify, Flowise, or Open WebUI), with RAG scoped per employee and access enforced through SSO group claims — not through the model.** The model never decides who can see what; the retrieval layer and the identity provider do, and that boundary is what keeps one employee\'s salary or medical-leave record out of a colleague\'s chat.',
+      '**Deploy internal IT-helpdesk and HR chatbots on a self-hosted LLM behind a visual builder such as Dify or Open WebUI (Flowise is discontinued), with RAG scoped per employee and access enforced through SSO group claims — not through the model.** The model never decides who can see what; the retrieval layer and the identity provider do, and that boundary is what keeps one employee\'s salary or medical-leave record out of a colleague\'s chat.',
     affiliateLinks: AFFILIATE_LINKS_EN,
     quickAnswerTop: {
       en: {
@@ -207,13 +207,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         answer:
           'By enforcing access scope in the retrieval and identity layers, never in the model prompt. The chatbot authenticates the employee via SSO, the identity provider passes group/role claims, and the RAG layer filters which documents (and which employee-specific records, like PTO balance or a specific HR case file) that session is even allowed to retrieve — so the model is architecturally unable to surface content the requester was never permitted to see.',
         bullets: [
-          'Self-host on Dify, Flowise, or Open WebUI — all support building an internal chat app over a self-hosted or gateway-routed model',
+          'Self-host on Dify or Open WebUI; Flowise is archived and reached end of life on August 31, 2026',
           'SSO (OIDC/SAML) authenticates the employee and passes group/department claims into the session',
           'RAG retrieval is filtered per-session by those claims — document-level and, for HR records, row-level scoping',
           'HR content (salary, medical/leave, disciplinary) never leaves your infrastructure for a third-party API',
           'IT-helpdesk deflection is measured by ticket volume actually avoided, not by chatbot session count',
         ],
-        updatedDate: '2026-09',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -223,7 +223,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Why HR Data Needs Self-Hosting', anchor: '#hr-data-sensitivity' },
       { label: 'Access Control: The Core Requirement', anchor: '#access-control' },
       { label: 'Connecting to Internal Knowledge Bases', anchor: '#rag-architecture' },
-      { label: 'Deployment Pattern: Dify, Flowise, Open WebUI', anchor: '#deployment-pattern' },
+      { label: 'Deployment Pattern: Dify, Open WebUI', anchor: '#deployment-pattern' },
+      { label: 'Bot Alone or Human Approval', anchor: '#request-routing' },
       { label: 'SSO Integration', anchor: '#sso-integration' },
       { label: 'Measuring IT Ticket Deflection', anchor: '#deflection-framing' },
       { label: 'Common Mistakes', anchor: '#common-mistakes' },
@@ -238,7 +239,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Access control is the architecture, not a feature.** A self-hosted internal chatbot must scope what each session can retrieve based on the employee\'s identity — enforced in the retrieval layer and the identity provider, never by asking the model politely not to answer.',
           '**HR content is a stronger case for self-hosting than almost any other internal use case.** Salary bands, medical/leave details, and disciplinary records are exactly the data a third-party LLM API adds an unnecessary processor for.',
-          '**Visual builder platforms (Dify, Flowise, Open WebUI) are the fastest path to an internal chat app**, not a from-scratch build — see the dedicated reviews for tool-level detail; this guide covers the deployment pattern specific to internal helpdesk/HR use.',
+          '**Visual builder platforms (Dify, Open WebUI) are a quicker path to an internal chat app**, not a from-scratch build. Flowise was discontinued in 2026, so do not start a new deployment on it.',
           '**SSO is the identity boundary the whole access-control model depends on.** The chatbot should never maintain its own separate user database for who can see what — it should consume group/role claims from the existing IdP.',
           '**IT-helpdesk deflection and HR Q&A are different workloads with different risk profiles.** A wrong answer about a VPN reset is an inconvenience; a wrong answer about medical-leave policy is a compliance and trust problem — architect and test them separately.',
           '**Deflection rate is only meaningful measured against tickets actually avoided**, not chatbot usage volume — track before/after ticket-creation counts for the categories the bot handles, not session counts.',
@@ -246,7 +247,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         snippetBlocks: [
           {
             type: 'one-sentence',
-            text: 'Deploy internal IT-helpdesk and HR chatbots on a self-hosted LLM with a visual builder like Dify, Flowise, or Open WebUI, enforcing per-employee access control through SSO and retrieval scope rather than the model.',
+            text: 'Deploy internal IT-helpdesk and HR chatbots on a self-hosted LLM with a visual builder like Dify or Open WebUI, enforcing per-employee access control through SSO and retrieval scope rather than the model.',
           },
           {
             type: 'plain-terms',
@@ -260,8 +261,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Access control layer:** enforced at retrieval and identity, not in the model prompt — a prompt instruction is not a security boundary.',
           '**HR data categories most sensitive:** salary/compensation, medical and leave details, disciplinary records, and performance-review content.',
-          '**SSO protocols in common use for this pattern:** OpenID Connect (OIDC) and SAML — confirm which your specific self-hosted builder version and edition supports before committing to an architecture.',
-          '**Deployment platforms with an active internal-chat-app pattern:** Dify, Flowise, and Open WebUI — each self-hostable, each reviewed in depth elsewhere on this site.',
+          '**SSO protocols:** OpenID Connect (OIDC) and SAML. Open WebUI documents OAuth/OIDC and trusted-header sign-in; Dify offers SAML and OIDC single sign-on in its Enterprise edition.',
+          '**Deployment platforms:** Dify and Open WebUI are self-hostable and actively developed. [Flowise](/power-local-llm/flowise-ai-visual-workflow-builder-review) is archived (end of life August 31, 2026).',
           '**Deflection is a ticket-volume metric**, measured against a baseline period for the same ticket category, not a session-count or chat-satisfaction metric.',
         ],
       },
@@ -306,10 +307,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**An HR chatbot is not "a chatbot that happens to talk about HR" — it is a system that will, sooner or later, be asked something an employee would never say to a stranger.** Salary comparisons, a family medical situation behind a leave request, or a question prompted by an active disciplinary process are ordinary HR-bot traffic, not edge cases.',
         items: [
           'Salary and compensation data sent to a third-party LLM API adds an external processor for information most companies restrict internally to HR and direct managers.',
-          'Medical and leave details (a request under FMLA-equivalent leave policy, a disability accommodation question) are sensitive-category personal data in most privacy frameworks — see [GDPR-compliant local RAG](/power-local-llm/local-rag-for-private-business-data) for the control set that applies when any RAG pipeline touches this category.',
+          'Health details behind a leave request or an accommodation question are special-category data under GDPR Article 9 — see [GDPR-compliant local RAG](/power-local-llm/local-rag-for-private-business-data) for the control set that applies when a RAG pipeline touches this category.',
           'Disciplinary and performance-review records carry direct legal exposure if mishandled — an HR chatbot that can retrieve this content needs the tightest access scope in the whole deployment.',
           'Keeping inference and retrieval on infrastructure you control does not by itself satisfy GDPR, works-council co-determination requirements, or sector rules — it removes one processor from the data-flow map, not every obligation.',
           'The practical benefit beyond compliance: HR teams can be significantly more candid about what content goes into the knowledge base when it never leaves company infrastructure, which is what makes the bot actually useful instead of a watered-down FAQ page.',
+          'In the EU, employees must be told they are talking to an AI system ([AI Act Article 50](https://artificialintelligenceact.eu/article/50/), applies from August 2, 2026). Using AI to make decisions about employees is a high-risk use with further duties. This is not legal advice.',
         ],
       },
       accessControl: {
@@ -343,15 +345,34 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'deployment-pattern',
         title: 'Deployment Pattern: Visual Builder, Scoped RAG, and SSO',
         content:
-          '**Dify, Flowise, and Open WebUI each let you assemble an internal chat app — model connection, RAG retrieval, and a chat UI — without writing the orchestration layer from scratch.** The pattern below is the same across all three at a structural level; tool-specific setup, licensing, and current feature status are covered in the dedicated reviews, not repeated here.',
+          '**Dify and Open WebUI let you assemble an internal chat app — model connection, RAG retrieval and chat UI — without writing the orchestration layer yourself.** Check the licence before rollout: [Open WebUI](https://docs.openwebui.com/license/) requires its branding to stay above 50 users unless you hold an exception or enterprise licence, and [Dify](https://github.com/langgenius/dify/blob/main/LICENSE) requires a commercial licence for multi-tenant use or for removing its logo.',
         numberedItems: [
-          { title: 'Pick the builder for your internal-app needs, not general capability', whyItMatters: 'Open WebUI is chat-first and has native user-group and model-access controls out of the box, which maps directly onto the document-level scoping this use case needs. Dify adds a fuller LLMOps/agent layer if the bot needs to call internal tools (create a ticket, look up PTO balance) beyond plain Q&A. Flowise is a lighter visual flow builder — see the [Dify review](/power-local-llm/dify-ai-workflow-builder-review) and [Flowise review](/power-local-llm/flowise-ai-visual-workflow-builder-review) for current feature and maintenance status before choosing.' },
+          { title: 'Pick the builder for your internal-app needs, not general capability', whyItMatters: 'Open WebUI is chat-first and lets you share models and knowledge bases with user groups, which covers document-level scope. Dify adds workflows and agents if the bot needs to call internal tools (create a ticket, look up a PTO balance). Flowise is archived, so it is not an option for a new build — see the [Dify review](/power-local-llm/dify-ai-workflow-builder-review) and [Flowise review](/power-local-llm/flowise-ai-visual-workflow-builder-review).' },
           { title: 'Stand up the model behind an OpenAI-compatible endpoint', whyItMatters: 'Serving through vLLM or a similar OpenAI-compatible server keeps the builder layer portable if the underlying model changes — the chat app and the model choice stay decoupled.' },
           { title: 'Build two document collections with distinct scopes: HR and IT', whyItMatters: 'Never combine HR and IT knowledge into one index with one access policy — they have different sensitivity and different intended audiences.' },
           { title: 'Wire SSO (OIDC/SAML) as the authentication layer', whyItMatters: 'The chatbot should not maintain its own login system — it consumes identity and group claims from the company\'s existing identity provider, which is the source of truth for who belongs to which department or role.' },
           { title: 'Map group claims to document-level RAG scope, and employee ID to row-level scope', whyItMatters: 'This is the step that actually prevents cross-employee data exposure — see the Access Control section above for the two-layer model in detail.' },
-          { title: 'Pilot with agent-assist before full deflection', whyItMatters: 'Have HR/IT staff review the bot\'s draft answers for a defined period before letting it answer end users directly — the same staged rollout that reduces risk in any RAG deployment.' },
+          { title: 'Pilot with agent-assist before full deflection', whyItMatters: 'Run the bot against a sample of past tickets first, then have HR and IT staff review its draft answers for a defined period before it answers employees directly.' },
           { title: 'Log retrievals and set an escalation path', whyItMatters: 'Any query the RAG layer cannot answer with a confident, scoped source match should route to a human — a helpdesk ticket or an HR contact — rather than let the model guess.' },
+        ],
+      },
+      requestRouting: {
+        id: 'request-routing',
+        title: 'What the Bot Can Finish Alone, and What Needs a Person',
+        content:
+          '**Let the bot answer and prepare on its own; let a person approve anything that changes access, money, equipment or a personnel record.** The split below is a starting point to adjust to your own policies.',
+        columns: ['Request', 'Bot can do alone', 'Needs a person or approval'],
+        rows: [
+          { 'Request': 'Password reset', 'Bot can do alone': 'Explain the steps, start the self-service flow', 'Needs a person or approval': 'Identity check failures and locked admin accounts' },
+          { 'Request': 'Access request', 'Bot can do alone': 'Collect details, open the ticket', 'Needs a person or approval': 'Approval by the system owner' },
+          { 'Request': 'Laptop order', 'Bot can do alone': 'Check the policy, pre-fill the request', 'Needs a person or approval': 'Manager and budget approval' },
+          { 'Request': 'HR letter', 'Bot can do alone': 'Draft it from a template', 'Needs a person or approval': 'HR checks and signs' },
+          { 'Request': 'PTO balance or correction', 'Bot can do alone': 'Look up the signed-in employee balance', 'Needs a person or approval': 'Any correction to the record' },
+        ],
+        items: [
+          'Hand over to the ticket system with the full conversation, so the employee does not have to repeat the question.',
+          'You can offer the bot in Microsoft Teams, Slack or the intranet, but each channel must still pass a verified SSO identity to the retrieval layer.',
+          'Give every policy document an owner and a version date, and remove superseded versions from the index so the bot cannot cite an old rule.',
         ],
       },
       ssoIntegration: {
@@ -360,7 +381,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**SSO is not an optional convenience feature for an internal bot — it is the identity boundary the entire access-control model is built on.** Without it, the chatbot either has no reliable way to know who is asking, or it maintains a second, parallel identity system that inevitably drifts out of sync with the real one.',
         items: [
-          'OpenID Connect (OIDC) and SAML are the two protocols commonly used to connect a self-hosted chat app to a company identity provider (Okta, Azure AD/Entra ID, Google Workspace, and similar) — which protocols and how deep the integration goes varies by builder platform and edition, so confirm current support directly in your specific version before scoping the project.',
+          'OpenID Connect (OIDC) and SAML are the common protocols for connecting a chat app to an identity provider such as Okta, Microsoft Entra ID or Google Workspace. [Open WebUI](https://docs.openwebui.com/features/authentication-access/auth/sso/) documents OIDC (one provider at a time) with group sync from claims, not SAML; [Dify Enterprise](https://enterprise-docs.dify.ai/en/3.3.x/administer/sso/introduction) documents SAML and OIDC for web apps.',
           'The identity provider should be the single source of truth for group and department membership — the chatbot reads those claims at session start rather than maintaining a duplicate roster.',
           'Session-level claims (department, employment type, seniority, region) drive which document collections the RAG layer is permitted to query for that session, as covered in the Access Control section.',
           'For any personal-data lookup (PTO balance, benefits status), the tool the bot calls must take the employee ID from the authenticated SSO session token — never from user-typed text in the chat — so a user cannot type someone else\'s ID and retrieve their record.',
@@ -402,6 +423,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[SAML 2.0 specification, OASIS](https://www.oasis-open.org/standard/saml/) — the alternate SSO protocol in common enterprise use.',
           '[Open WebUI documentation](https://docs.openwebui.com/) — user-group and model-access-control features referenced for the deployment pattern.',
           '[vLLM documentation](https://docs.vllm.ai/) — OpenAI-compatible serving layer referenced for the model-connection step.',
+          '[Open WebUI SSO documentation](https://docs.openwebui.com/features/authentication-access/auth/sso/) and [licence](https://docs.openwebui.com/license/) — sign-in options and branding terms.',
+          '[Dify Enterprise SSO documentation](https://enterprise-docs.dify.ai/en/3.3.x/administer/sso/introduction) and [Dify licence](https://github.com/langgenius/dify/blob/main/LICENSE) — single sign-on and commercial-licence conditions.',
+          '[Flowise repository](https://github.com/FlowiseAI/Flowise) — archived project status.',
+          '[EU AI Act, Article 50](https://artificialintelligenceact.eu/article/50/) — duty to tell people they are interacting with AI.',
         ],
       },
       faq: {
@@ -414,7 +439,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Can Dify, Flowise, or Open WebUI enforce this access control on their own?',
-            a: 'Open WebUI has native user-group and model-access-control features that map well onto document-level scoping. Dify and Flowise provide the workflow/orchestration layer where you build the retrieval-filtering and identity-claim logic; the row-level, per-employee filtering described in this guide is something you configure on top of the platform\'s RAG and identity integration, not a feature that arrives fully built for every edge case out of the box — verify current capabilities in your specific self-hosted version against the [Dify review](/power-local-llm/dify-ai-workflow-builder-review) and [Flowise review](/power-local-llm/flowise-ai-visual-workflow-builder-review).',
+            a: 'Open WebUI lets you share models and knowledge bases with user groups, which covers document-level scope. Dify provides the workflow layer where you build retrieval filtering. Row-level, per-employee filtering is something you build yourself, typically as a tool that takes the identity from the server-side session. Flowise is archived, so do not build a new deployment on it. Check current behaviour in your version; see the [Dify review](/power-local-llm/dify-ai-workflow-builder-review).',
           },
           {
             q: 'Why should HR chatbot data stay off a third-party cloud LLM API?',
@@ -434,7 +459,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Should an HR chatbot fully automate answers, or should it always involve a human?',
-            a: 'Most HR deployments should start with agent-assist — the bot drafts an answer with a policy citation, and an HR team member reviews before it reaches the employee — and expand to direct self-service only for the lowest-risk, most well-defined categories (general PTO-balance lookup, standard policy FAQ). Sensitive categories (leave under a medical situation, disciplinary matters, compensation questions) should route to a human by design, with escalation rate tracked as a primary quality metric rather than treated as a failure to automate.',
+            a: 'Internal helpdesk and HR traffic is usually lower in volume than an external contact center, so a mid-size model in the 7-32B range, for example Qwen3.6 27B or Mistral Small 3.2 24B, is a reasonable starting point for retrieval-grounded answers. Test it on your own policy documents and languages; PromptQuorum has not tested these models for this use. See [local LLMs for enterprise customer support](/power-local-llm/best-local-llms-customer-support-call-centers-enterprise) for model tiering.',
           },
           {
             q: 'What model size is appropriate for an internal helpdesk or HR chatbot?',
@@ -443,6 +468,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             q: 'Do IT runbooks need the same access-control rigor as HR data?',
             a: 'Yes. IT runbooks often contain credentials, internal network topology, or security procedures — content that functions as an attack map if it leaks to the wrong audience, even though it is not personal data in the way HR records are. Scope runbook access by role and need (e.g., IT staff and specific escalation tiers) with the same document-level access-control mechanism used for HR content, rather than treating IT knowledge as inherently lower-risk.',
+          },
+          {
+            q: 'Which internal requests can the bot complete without a human?',
+            a: 'Answering policy questions with a source, looking up the signed-in employee\'s own balance, explaining steps and opening a pre-filled ticket can usually run alone. Access rights, equipment orders, record corrections and signed HR letters should keep a human approval, because they change something in a backend system.',
+          },
+          {
+            q: 'How do I build an internal Ask HR bot on policy documents safely?',
+            a: 'Start with published policies only, with no personal records. Index them in their own HR collection with an owner and version date, require SSO, filter retrieval by group, show the source passage with every answer and route unclear or sensitive questions to HR. Add personal lookups such as PTO balances later, through a tool that uses the signed-in identity.',
+          },
+          {
+            q: 'Do employees have to be told they are talking to an AI?',
+            a: 'In the EU, yes, unless it is obvious from the context: Article 50 of the AI Act applies from August 2, 2026. A clear notice in the chat window covers the practical case. If the system is used to make decisions about employees, further high-risk duties apply on a later timetable. Check this with your legal team and works council.',
+          },
+          {
+            q: 'Do you need HR helpdesk software, or is a self-built HR chatbot enough?',
+            a: 'They do different jobs. HR helpdesk software tracks cases, approvals, deadlines and who handled what. A chatbot answers questions from your documents. If requests need approval or follow-up, keep the helpdesk or ticket system as the record and connect the bot to it instead of replacing it.',
           },
         ],
       },
@@ -456,43 +497,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[GDPR-Compliant Local RAG for Sensitive Documents](/power-local-llm/local-rag-for-private-business-data) — the compliance control set for any RAG deployment touching regulated personal data, HR included.',
           '[Best RAG Tools for Business Documents](/power-local-llm/best-rag-tools-for-business-documents-2026) — RAG platform comparison for the retrieval layer behind this deployment.',
           '[Dify Review: Open-Source LLMOps Platform](/power-local-llm/dify-ai-workflow-builder-review) — tool-level detail on one of the visual builder options referenced in this guide.',
-          '[Flowise Review: Visual LangChain Workflow Builder](/power-local-llm/flowise-ai-visual-workflow-builder-review) — tool-level detail and current maintenance status for the other visual builder option.',
+          '[Flowise Review: Visual LangChain Workflow Builder](/power-local-llm/flowise-ai-visual-workflow-builder-review) — why the project was discontinued and what that means for existing installs.',
           '[AnythingLLM vs PrivateGPT vs Open WebUI](/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag) — comparison including Open WebUI\'s native access-control features.',
           '[Pinecone vs Weaviate vs Qdrant vs Chroma](/power-local-llm/pinecone-vs-weaviate-vs-qdrant-vs-chroma) — vector database comparison for the metadata-filtered retrieval layer.',
         ],
       },
     },
-    schema: {
-      '@context': 'https://schema.org',
-      '@type': 'TechArticle',
-      headline: 'Enterprise Chatbot Deployment with Local LLMs: Internal Helpdesk & HR Bots (2026)',
-      description: 'Deploy internal IT-helpdesk and HR chatbots on self-hosted LLMs: RAG over internal docs, per-employee access control, SSO integration, and ticket-deflection framing.',
-      url: 'https://www.promptquorum.com/power-local-llm/enterprise-chatbot-deployment-helpdesk-hr-bots',
-      inLanguage: 'en',
-      datePublished: '2026-09-03',
-      dateModified: '2026-09-03',
-      author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
-      publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
-      educationalLevel: 'Advanced',
-      proficiencyLevel: 'Advanced',
-      audience: { '@type': 'Audience', audienceType: 'Internal IT and HR-operations leads' },
-    },
-    breadcrumbSchema: {
-      '@context': 'https://schema.org',
-      '@type': 'BreadcrumbList',
-      itemListElement: [
-        { '@type': 'ListItem', position: 1, name: 'Home', item: '[www.promptquorum.com](https://www.promptquorum.com)' },
-        { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: '[www.promptquorum.com/power-local-llm](https://www.promptquorum.com/power-local-llm)' },
-        { '@type': 'ListItem', position: 3, name: 'Enterprise Chatbot Deployment: Internal Helpdesk & HR Bots', item: '[www.promptquorum.com/power-local-llm/enterprise-chatbot-deployment-helpdesk-hr-bots](https://www.promptquorum.com/power-local-llm/enterprise-chatbot-deployment-helpdesk-hr-bots)' },
-      ],
-    },
   },
   de: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-03',
-    dateModified: '2026-09-03',
-    last_full_refresh: '2026-09-03',
-    next_refresh_due: '2027-03-03',
+    dateModified: '2026-12-13',
+    last_full_refresh: '2026-12-13',
+    next_refresh_due: '2027-06-13',
     designSkin: 'hub',
     theme: 'RAG & Document Chat',
     title: 'Interne Chatbots mit lokalen LLMs: IT-Helpdesk & HR-Bots im Unternehmen (2026)',
@@ -502,9 +519,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     metaDescription:
       'Interne IT-Helpdesk- und HR-Chatbots auf lokalen LLMs: RAG über interne Dokumente, Zugriffskontrolle pro Mitarbeiter, SSO-Integration und ehrliche Ticket-Deflektions-Messung.',
     twitterDescription:
-      'Selbst gehostete interne Chatbots für IT-Helpdesk und HR: Zugriffskontrolle, damit keine HR-Daten zwischen Mitarbeitern durchsickern, SSO und Dify/Flowise/Open-WebUI-Deployment.',
+      'Selbst gehostete interne Chatbots für IT-Helpdesk und HR: Zugriffskontrolle, damit niemand fremde HR-Daten sieht, SSO und Deployment mit Dify oder Open WebUI.',
     affiliateDisclosure: true,
-    current_models_mentioned: ['Qwen2.5 7B', 'Qwen3.6', 'Llama 4 Scout', 'Phi-3.5 Mini 3.8B', 'Mistral 7B'],
+    current_models_mentioned: ['Qwen3.6 27B', 'Mistral Small 3.2 24B'],
     current_hardware_mentioned: ['NVIDIA RTX 4090', 'NVIDIA A100 80GB'],
     audience:
       'Interne IT- und HR-Verantwortliche, die selbst gehostete Chatbots für IT-Helpdesk-Ticket-Deflektion, HR-Richtlinien-Q&A und Urlaubs-/Benefits-Abfragen einsetzen.',
@@ -514,6 +531,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     targetKeywords: [
       'interner chatbot lokales llm',
       'hr chatbot selbst gehostet',
+      'it helpdesk chatbot',
       'it helpdesk chatbot lokales llm',
       'mitarbeiter-chatbot zugriffskontrolle',
       'dify hr bot deployment',
@@ -521,7 +539,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'interner rag-chatbot sso',
     ],
     leadAnswerBlock:
-      '**Interne IT-Helpdesk- und HR-Chatbots gehören auf ein selbst gehostetes LLM hinter einer visuellen Builder-Plattform (Dify, Flowise oder Open WebUI), mit RAG-Zugriff pro Mitarbeiter und Zugriffskontrolle über SSO-Gruppenclaims — nicht über das Modell.** Das Modell entscheidet nie, wer was sehen darf; das übernehmen die Retrieval-Schicht und der Identity-Provider, und genau diese Grenze verhindert, dass Gehalts- oder Krankmeldungsdaten einer Person im Chat eines Kollegen auftauchen.',
+      '**Interne IT-Helpdesk- und HR-Chatbots gehören auf ein selbst gehostetes LLM hinter einer visuellen Builder-Plattform wie Dify oder Open WebUI (Flowise ist eingestellt), mit RAG-Zugriff pro Mitarbeiter und Zugriffskontrolle über SSO-Gruppenclaims — nicht über das Modell.** Das Modell entscheidet nie, wer was sehen darf; das übernehmen Retrieval-Schicht und Identity-Provider, und diese Grenze hält Gehalts- oder Krankmeldungsdaten einer Person aus dem Chat eines Kollegen heraus.',
     affiliateLinks: AFFILIATE_LINKS_DE,
     quickAnswerTop: {
       de: {
@@ -529,13 +547,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         answer:
           'Indem der Zugriffsbereich in der Retrieval- und Identitätsschicht durchgesetzt wird, nie im Modell-Prompt. Der Chatbot authentifiziert die Person per SSO, der Identity-Provider übergibt Gruppen-/Rollen-Claims, und die RAG-Schicht filtert, welche Dokumente — und bei HR-Daten welche mitarbeiterspezifischen Datensätze wie Urlaubskonto oder ein bestimmter HR-Fall — die Sitzung überhaupt abrufen darf. Das Modell kann architektonisch keine Inhalte anzeigen, die die anfragende Person nie sehen durfte.',
         bullets: [
-          'Self-Hosting auf Dify, Flowise oder Open WebUI — alle unterstützen den Aufbau einer internen Chat-App über ein selbst gehostetes oder per Gateway geroutetes Modell',
+          'Self-Hosting auf Dify oder Open WebUI; Flowise ist archiviert, das Supportende war der 31. August 2026',
           'SSO (OIDC/SAML) authentifiziert die Person und übergibt Gruppen-/Abteilungs-Claims in die Sitzung',
           'RAG-Retrieval wird pro Sitzung anhand dieser Claims gefiltert — Dokumentebene und bei HR-Daten Datensatzebene',
           'HR-Inhalte (Gehalt, Krankmeldung, Disziplinarfall) verlassen nie die eigene Infrastruktur in Richtung externer API',
           'IT-Helpdesk-Deflektion wird am tatsächlich vermiedenen Ticketvolumen gemessen, nicht an der Chatbot-Sitzungszahl',
         ],
-        updatedDate: '2026-09',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -545,7 +563,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Warum HR-Daten Self-Hosting brauchen', anchor: '#hr-data-sensitivity' },
       { label: 'Zugriffskontrolle: die Kernanforderung', anchor: '#access-control' },
       { label: 'Anbindung an interne Wissensdatenbanken', anchor: '#rag-architecture' },
-      { label: 'Deployment-Muster: Dify, Flowise, Open WebUI', anchor: '#deployment-pattern' },
+      { label: 'Deployment-Muster: Dify, Open WebUI', anchor: '#deployment-pattern' },
+      { label: 'Bot allein oder Freigabe', anchor: '#request-routing' },
       { label: 'SSO-Integration', anchor: '#sso-integration' },
       { label: 'IT-Ticket-Deflektion richtig messen', anchor: '#deflection-framing' },
       { label: 'Häufige Fehler', anchor: '#common-mistakes' },
@@ -560,7 +579,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Zugriffskontrolle ist Architektur, kein Feature.** Ein selbst gehosteter interner Chatbot muss den Retrieval-Bereich jeder Sitzung anhand der Identität der Person einschränken — durchgesetzt in Retrieval-Schicht und Identity-Provider, nie durch eine höfliche Bitte an das Modell.',
           '**HR-Inhalte sind ein stärkeres Argument für Self-Hosting als fast jeder andere interne Anwendungsfall.** Gehaltsbänder, Krankmeldungsdetails und Disziplinarakten sind genau die Daten, für die eine externe LLM-API einen unnötigen zusätzlichen Verarbeiter hinzufügt.',
-          '**Visuelle Builder-Plattformen (Dify, Flowise, Open WebUI) sind der schnellste Weg zu einer internen Chat-App**, kein Projekt von Grund auf — Tool-Details liefern die eigenen Reviews; dieser Leitfaden behandelt das Deployment-Muster speziell für internen Helpdesk-/HR-Einsatz.',
+          '**Visuelle Builder-Plattformen (Dify, Open WebUI) sind ein schnellerer Weg zu einer internen Chat-App**, kein Projekt von Grund auf. Flowise wurde 2026 eingestellt — beginnen Sie damit kein neues Deployment.',
           '**SSO ist die Identitätsgrenze, auf der das gesamte Zugriffskontrollmodell aufbaut.** Der Chatbot sollte niemals eine eigene, separate Nutzerdatenbank für Berechtigungen führen — er soll Gruppen-/Rollen-Claims aus dem bestehenden IdP übernehmen.',
           '**IT-Helpdesk und HR-Q&A sind unterschiedliche Aufgaben mit unterschiedlichem Risikoprofil.** Eine falsche Antwort zum VPN-Reset ist ein Ärgernis; eine falsche Antwort zur Krankmeldungsrichtlinie ist ein Compliance- und Vertrauensproblem — beide getrennt konzipieren und testen.',
           '**Die Deflektionsrate ist nur aussagekräftig, wenn sie gegen tatsächlich vermiedene Tickets gemessen wird**, nicht gegen das Chatbot-Nutzungsvolumen — Ticket-Erstellungszahlen vorher/nachher für die vom Bot bearbeiteten Kategorien vergleichen, nicht Sitzungszahlen.',
@@ -568,7 +587,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         snippetBlocks: [
           {
             type: 'one-sentence',
-            text: 'Interne IT-Helpdesk- und HR-Chatbots gehören auf ein selbst gehostetes LLM mit einem visuellen Builder wie Dify, Flowise oder Open WebUI, mit Zugriffskontrolle pro Mitarbeiter über SSO und Retrieval-Bereich statt über das Modell.',
+            text: 'Interne IT-Helpdesk- und HR-Chatbots gehören auf ein selbst gehostetes LLM mit einem visuellen Builder wie Dify oder Open WebUI, mit Zugriffskontrolle pro Mitarbeiter über SSO und Retrieval-Bereich statt über das Modell.',
           },
           {
             type: 'plain-terms',
@@ -582,8 +601,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Zugriffskontroll-Schicht:** durchgesetzt bei Retrieval und Identität, nicht im Modell-Prompt — eine Prompt-Anweisung ist keine Sicherheitsgrenze.',
           '**Sensibelste HR-Datenkategorien:** Gehalt/Vergütung, Krankmeldungs- und Urlaubsdetails, Disziplinarakten und Leistungsbeurteilungen.',
-          '**Für dieses Muster übliche SSO-Protokolle:** OpenID Connect (OIDC) und SAML — vor der Architekturentscheidung prüfen, welche Ihre konkrete Builder-Version und -Edition unterstützt.',
-          '**Deployment-Plattformen mit aktivem Muster für interne Chat-Apps:** Dify, Flowise und Open WebUI — alle selbst hostbar, alle an anderer Stelle auf dieser Seite ausführlich besprochen.',
+          '**SSO-Protokolle:** OpenID Connect (OIDC) und SAML. Open WebUI dokumentiert Anmeldung per OAuth/OIDC und Trusted Header; Dify bietet SAML- und OIDC-Single-Sign-on in der Enterprise-Edition.',
+          '**Deployment-Plattformen:** Dify und Open WebUI sind selbst hostbar und werden aktiv weiterentwickelt. [Flowise](/de/power-local-llm/flowise-ai-visual-workflow-builder-review) ist archiviert (Supportende 31. August 2026).',
           '**Deflektion ist eine Ticketvolumen-Kennzahl**, gemessen gegen einen Referenzzeitraum derselben Ticket-Kategorie, keine Sitzungs- oder Zufriedenheitskennzahl.',
         ],
       },
@@ -628,10 +647,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Ein HR-Chatbot ist nicht "ein Chatbot, der zufällig über HR redet" — er wird früher oder später etwas gefragt, das eine Person nie einem Fremden erzählen würde.** Gehaltsvergleiche, eine familiäre Gesundheitssituation hinter einem Urlaubsantrag oder eine Frage im Kontext eines laufenden Disziplinarverfahrens sind normaler HR-Bot-Traffic, kein Sonderfall.',
         items: [
           'Gehalts- und Vergütungsdaten an eine externe LLM-API zu senden fügt einen zusätzlichen Verarbeiter für Informationen hinzu, die die meisten Unternehmen intern auf HR und direkte Führungskräfte beschränken.',
-          'Gesundheits- und Urlaubsdetails (ein Antrag im Rahmen einer Krankschreibung, eine Frage zu einer Behinderungsanpassung) gehören in den meisten Datenschutz-Rahmenwerken zu besonderen Kategorien personenbezogener Daten — siehe [DSGVO-konformes lokales RAG](/de/power-local-llm/local-rag-for-private-business-data) für das Kontrollset, das bei jeder RAG-Pipeline in dieser Kategorie greift.',
+          'Gesundheitsangaben hinter einem Urlaubs- oder Anpassungsantrag sind besondere Kategorien personenbezogener Daten nach Art. 9 DSGVO — siehe [DSGVO-konformes lokales RAG](/de/power-local-llm/local-rag-for-private-business-data) für die Kontrollen, die bei RAG-Pipelines mit solchen Daten greifen.',
           'Disziplinar- und Leistungsbeurteilungsdaten bergen bei Fehlbehandlung ein direktes rechtliches Risiko — ein HR-Chatbot, der solche Inhalte abrufen kann, braucht den engsten Zugriffsbereich im gesamten Deployment.',
           'Inferenz und Retrieval auf eigener Infrastruktur zu halten erfüllt für sich genommen weder DSGVO noch Mitbestimmungspflichten des Betriebsrats noch branchenspezifische Regeln — es entfernt einen Verarbeiter aus der Datenfluss-Landkarte, nicht jede Pflicht.',
           'Der praktische Nutzen über Compliance hinaus: HR-Teams können deutlich offener entscheiden, welche Inhalte in die Wissensdatenbank kommen, wenn diese nie die eigene Infrastruktur verlassen — das macht den Bot tatsächlich nützlich statt zu einer verwässerten FAQ-Seite.',
+          'In der EU müssen Beschäftigte erfahren, dass sie mit einem KI-System sprechen ([Art. 50 KI-Verordnung](https://artificialintelligenceact.eu/article/50/), anwendbar seit 2. August 2026). KI für Entscheidungen über Beschäftigte ist eine Hochrisiko-Anwendung mit weiteren Pflichten. Keine Rechtsberatung.',
         ],
       },
       accessControl: {
@@ -665,15 +685,34 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'deployment-pattern',
         title: 'Deployment-Muster: visueller Builder, gescoptes RAG und SSO',
         content:
-          '**Dify, Flowise und Open WebUI erlauben jeweils den Aufbau einer internen Chat-App — Modellanbindung, RAG-Retrieval und Chat-UI — ohne die Orchestrierungsschicht von Grund auf zu schreiben.** Das folgende Muster ist strukturell bei allen drei identisch; werkzeugspezifisches Setup, Lizenzierung und aktueller Feature-Status stehen in den dedizierten Reviews, nicht hier.',
+          '**Mit Dify und Open WebUI lässt sich eine interne Chat-App — Modellanbindung, RAG-Retrieval und Chat-UI — aufbauen, ohne die Orchestrierung selbst zu schreiben.** Prüfen Sie vor dem Rollout die Lizenz: [Open WebUI](https://docs.openwebui.com/license/) verlangt ab mehr als 50 Nutzern, das Branding beizubehalten, sofern keine Ausnahme oder Enterprise-Lizenz vorliegt; [Dify](https://github.com/langgenius/dify/blob/main/LICENSE) verlangt eine kommerzielle Lizenz für Multi-Tenant-Betrieb oder das Entfernen des Logos.',
         numberedItems: [
-          { title: 'Builder nach internen App-Anforderungen wählen, nicht nach allgemeiner Funktionsfülle', whyItMatters: 'Open WebUI ist chat-first und bietet nativ Nutzergruppen- und Modellzugriffskontrollen, die sich direkt auf die hier benötigte Dokumentebene abbilden lassen. Dify ergänzt eine vollere LLMOps-/Agent-Schicht, wenn der Bot interne Tools aufrufen soll (Ticket erstellen, Urlaubskonto abfragen) statt reiner Q&A. Flowise ist ein leichterer visueller Flow-Builder — siehe [Dify-Review](/de/power-local-llm/dify-ai-workflow-builder-review) und [Flowise-Review](/de/power-local-llm/flowise-ai-visual-workflow-builder-review) für aktuellen Feature- und Wartungsstatus vor der Wahl.' },
+          { title: 'Builder nach internen App-Anforderungen wählen, nicht nach allgemeiner Funktionsfülle', whyItMatters: 'Open WebUI ist chat-first und erlaubt, Modelle und Wissensdatenbanken mit Nutzergruppen zu teilen; das deckt die Dokumentebene ab. Dify ergänzt Workflows und Agenten, wenn der Bot interne Tools aufrufen soll (Ticket erstellen, Urlaubskonto abfragen). Flowise ist archiviert und für Neuprojekte keine Option — siehe [Dify-Review](/de/power-local-llm/dify-ai-workflow-builder-review) und [Flowise-Review](/de/power-local-llm/flowise-ai-visual-workflow-builder-review).' },
           { title: 'Modell hinter einem OpenAI-kompatiblen Endpunkt bereitstellen', whyItMatters: 'Serving über vLLM oder einen ähnlichen OpenAI-kompatiblen Server hält die Builder-Schicht portabel, falls sich das zugrunde liegende Modell ändert — Chat-App und Modellwahl bleiben entkoppelt.' },
           { title: 'Zwei Dokumentsammlungen mit getrenntem Zugriffsbereich aufbauen: HR und IT', whyItMatters: 'HR- und IT-Wissen niemals in einem Index mit einer gemeinsamen Zugriffsrichtlinie kombinieren — sie unterscheiden sich in Sensibilität und Zielgruppe.' },
           { title: 'SSO (OIDC/SAML) als Authentifizierungsschicht einbinden', whyItMatters: 'Der Chatbot sollte kein eigenes Login-System führen — er bezieht Identitäts- und Gruppen-Claims aus dem bestehenden Identity-Provider des Unternehmens, der die Quelle der Wahrheit für Abteilungs- oder Rollenzugehörigkeit ist.' },
           { title: 'Gruppen-Claims auf die Dokumentebene, Mitarbeiter-ID auf die Datensatzebene abbilden', whyItMatters: 'Dieser Schritt verhindert tatsächlich die abteilungsübergreifende Datenexposition — Details im Abschnitt Zugriffskontrolle oben.' },
-          { title: 'Erst mit Agent-Assist pilotieren, dann vollständige Deflektion', whyItMatters: 'HR-/IT-Personal sollte die Antwortentwürfe des Bots für einen definierten Zeitraum prüfen, bevor er Endnutzer direkt beantwortet — derselbe gestufte Rollout, der das Risiko bei jedem RAG-Deployment senkt.' },
+          { title: 'Erst mit Agent-Assist pilotieren, dann vollständige Deflektion', whyItMatters: 'Lassen Sie den Bot zuerst an einer Stichprobe früherer Tickets laufen; danach prüft HR- und IT-Personal seine Antwortentwürfe für einen festen Zeitraum, bevor er Beschäftigten direkt antwortet.' },
           { title: 'Abrufe protokollieren und einen Eskalationspfad festlegen', whyItMatters: 'Jede Anfrage, die die RAG-Schicht nicht mit sicherem, passend gescoptem Quellentreffer beantworten kann, sollte an einen Menschen weitergeleitet werden — ein Helpdesk-Ticket oder ein HR-Kontakt — statt das Modell raten zu lassen.' },
+        ],
+      },
+      requestRouting: {
+        id: 'request-routing',
+        title: 'Was der Bot allein erledigt und was einen Menschen braucht',
+        content:
+          '**Antworten und Vorbereiten darf der Bot allein; alles, was Zugriffsrechte, Geld, Geräte oder die Personalakte ändert, gibt ein Mensch frei.** Die Aufteilung unten ist ein Ausgangspunkt, den Sie an eigene Richtlinien anpassen.',
+        columns: ['Anfrage', 'Bot allein', 'Mensch oder Freigabe nötig'],
+        rows: [
+          { 'Anfrage': 'Passwort-Reset', 'Bot allein': 'Schritte erklären, Self-Service starten', 'Mensch oder Freigabe nötig': 'Fehlgeschlagene Identitätsprüfung, gesperrte Admin-Konten' },
+          { 'Anfrage': 'Zugriffsanfrage', 'Bot allein': 'Angaben sammeln, Ticket anlegen', 'Mensch oder Freigabe nötig': 'Freigabe durch den Systemverantwortlichen' },
+          { 'Anfrage': 'Laptop-Bestellung', 'Bot allein': 'Richtlinie prüfen, Antrag vorausfüllen', 'Mensch oder Freigabe nötig': 'Freigabe durch Führungskraft und Budget' },
+          { 'Anfrage': 'HR-Bescheinigung', 'Bot allein': 'Entwurf aus Vorlage erstellen', 'Mensch oder Freigabe nötig': 'HR prüft und unterschreibt' },
+          { 'Anfrage': 'Urlaubskonto oder Korrektur', 'Bot allein': 'Saldo der angemeldeten Person abfragen', 'Mensch oder Freigabe nötig': 'Jede Änderung am Datensatz' },
+        ],
+        items: [
+          'Beim Übergang ins Ticketsystem das ganze Gespräch mitgeben, damit niemand seine Frage wiederholen muss.',
+          'Der Bot kann in Microsoft Teams, Slack oder im Intranet laufen — auch beim Onboarding neuer Mitarbeitender. Jeder Kanal muss eine geprüfte SSO-Identität an die Retrieval-Schicht übergeben.',
+          'Jedes Richtliniendokument braucht einen Verantwortlichen und ein Versionsdatum; alte Fassungen aus dem Index entfernen, damit der Bot keine überholte Regel zitiert.',
         ],
       },
       ssoIntegration: {
@@ -682,7 +721,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**SSO ist bei einem internen Bot kein optionales Komfort-Feature — es ist die Identitätsgrenze, auf der das gesamte Zugriffskontrollmodell aufbaut.** Ohne SSO weiß der Chatbot entweder nicht zuverlässig, wer fragt, oder er führt ein zweites, paralleles Identitätssystem, das unweigerlich vom echten abweicht.',
         items: [
-          'OpenID Connect (OIDC) und SAML sind die beiden gängigen Protokolle, um eine selbst gehostete Chat-App an einen Unternehmens-Identity-Provider (Okta, Azure AD/Entra ID, Google Workspace u. Ä.) anzubinden — welche Protokolle und wie tief die Integration reicht, variiert je nach Builder-Plattform und Edition; aktuelle Unterstützung vor der Projektplanung direkt prüfen.',
+          'OpenID Connect (OIDC) und SAML sind die gängigen Protokolle, um eine Chat-App an einen Identity-Provider wie Okta, Microsoft Entra ID oder Google Workspace anzubinden. [Open WebUI](https://docs.openwebui.com/features/authentication-access/auth/sso/) dokumentiert OIDC (ein Provider gleichzeitig) mit Gruppenabgleich aus Claims, kein SAML; [Dify Enterprise](https://enterprise-docs.dify.ai/en/3.3.x/administer/sso/introduction) dokumentiert SAML und OIDC für Web-Apps.',
           'Der Identity-Provider sollte die einzige Quelle der Wahrheit für Gruppen- und Abteilungszugehörigkeit sein — der Chatbot liest diese Claims bei Sitzungsstart, statt ein Duplikat zu pflegen.',
           'Claims auf Sitzungsebene (Abteilung, Beschäftigungsart, Seniorität, Region) steuern, welche Dokumentsammlungen die RAG-Schicht für diese Sitzung abfragen darf — siehe Abschnitt Zugriffskontrolle.',
           'Für jede Abfrage personenbezogener Daten (Urlaubskonto, Benefits-Status) muss das aufgerufene Tool die Mitarbeiter-ID aus dem authentifizierten SSO-Sitzungstoken nehmen — nie aus vom Nutzer getipptem Text im Chat —, damit niemand durch Eingabe einer fremden ID deren Datensatz abrufen kann.',
@@ -724,6 +763,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[SAML-2.0-Spezifikation, OASIS](https://www.oasis-open.org/standard/saml/) — das alternative, im Enterprise-Umfeld übliche SSO-Protokoll.',
           '[Open-WebUI-Dokumentation](https://docs.openwebui.com/) — Nutzergruppen- und Modellzugriffskontroll-Features, referenziert für das Deployment-Muster.',
           '[vLLM-Dokumentation](https://docs.vllm.ai/) — OpenAI-kompatible Serving-Schicht, referenziert für den Modellanbindungsschritt.',
+          '[Open-WebUI-Dokumentation zu SSO](https://docs.openwebui.com/features/authentication-access/auth/sso/) und [Lizenz](https://docs.openwebui.com/license/) — Anmeldeoptionen und Branding-Bedingungen.',
+          '[Dify-Enterprise-Dokumentation zu SSO](https://enterprise-docs.dify.ai/en/3.3.x/administer/sso/introduction) und [Dify-Lizenz](https://github.com/langgenius/dify/blob/main/LICENSE) — Single Sign-on und Bedingungen für die kommerzielle Lizenz.',
+          '[Flowise-Repository](https://github.com/FlowiseAI/Flowise) — Status des archivierten Projekts.',
+          '[KI-Verordnung, Art. 50](https://artificialintelligenceact.eu/article/50/) — Pflicht, über die Interaktion mit KI zu informieren.',
         ],
       },
       faq: {
@@ -736,7 +779,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Können Dify, Flowise oder Open WebUI diese Zugriffskontrolle selbst durchsetzen?',
-            a: 'Open WebUI bietet native Nutzergruppen- und Modellzugriffskontrollen, die sich gut auf die Dokumentebene abbilden lassen. Dify und Flowise liefern die Workflow-/Orchestrierungsschicht, auf der Sie die Retrieval-Filterung und Identitäts-Claim-Logik selbst aufbauen; die in diesem Leitfaden beschriebene Datensatzebene pro Mitarbeiter ist etwas, das Sie oberhalb der RAG- und Identitätsintegration der Plattform konfigurieren, kein für jeden Grenzfall fertig eingebautes Feature — aktuelle Fähigkeiten in Ihrer konkreten Version gegen den [Dify-Review](/de/power-local-llm/dify-ai-workflow-builder-review) und [Flowise-Review](/de/power-local-llm/flowise-ai-visual-workflow-builder-review) prüfen.',
+            a: 'Open WebUI erlaubt, Modelle und Wissensdatenbanken mit Nutzergruppen zu teilen; das deckt die Dokumentebene ab. Dify liefert die Workflow-Schicht, in der Sie die Retrieval-Filterung aufbauen. Die Filterung pro Mitarbeiter auf Datensatzebene bauen Sie selbst, meist als Tool, das die Identität aus der serverseitigen Sitzung bezieht. Flowise ist archiviert — bauen Sie darauf kein neues Deployment auf. Prüfen Sie das Verhalten Ihrer Version; siehe [Dify-Review](/de/power-local-llm/dify-ai-workflow-builder-review).',
           },
           {
             q: 'Warum sollten HR-Chatbot-Daten nicht an eine externe Cloud-LLM-API gehen?',
@@ -756,7 +799,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Sollte ein HR-Chatbot Antworten vollständig automatisieren oder immer einen Menschen einbeziehen?',
-            a: 'Die meisten HR-Deployments sollten mit Agent-Assist starten — der Bot entwirft eine Antwort mit Richtlinienzitat, ein HR-Teammitglied prüft sie vor Zustellung — und erst für die risikoärmsten, klar definierten Kategorien (allgemeine Urlaubskonto-Abfrage, Standard-Richtlinien-FAQ) auf direkten Self-Service ausweiten. Sensible Kategorien (Urlaub bei gesundheitlicher Situation, Disziplinarfälle, Vergütungsfragen) sollten per Design an einen Menschen weitergeleitet werden, mit der Eskalationsrate als primärer Qualitätskennzahl statt als Automatisierungsversagen gewertet.',
+            a: 'Interner Helpdesk- und HR-Verkehr hat meist weniger Volumen als ein externes Contact-Center. Ein mittelgroßes Modell mit 7-32B, etwa Qwen3.6 27B oder Mistral Small 3.2 24B, ist daher ein sinnvoller Start für retrieval-gestützte Antworten. Testen Sie es mit eigenen Richtlinien und Sprachen; PromptQuorum hat diese Modelle für diesen Einsatz nicht getestet. Zur Modellstufung siehe [lokale LLMs für Enterprise-Kundensupport](/de/power-local-llm/best-local-llms-customer-support-call-centers-enterprise).',
           },
           {
             q: 'Welche Modellgröße ist für einen internen Helpdesk- oder HR-Chatbot angemessen?',
@@ -765,6 +808,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             q: 'Brauchen IT-Runbooks dieselbe Strenge bei der Zugriffskontrolle wie HR-Daten?',
             a: 'Ja. IT-Runbooks enthalten oft Zugangsdaten, interne Netzwerktopologie oder Sicherheitsprozeduren — Inhalte, die als Angriffskarte wirken, wenn sie an die falsche Zielgruppe durchsickern, auch wenn sie keine personenbezogenen Daten im Sinne von HR-Datensätzen sind. Runbook-Zugriff nach Rolle und Bedarf (z. B. IT-Personal und bestimmte Eskalationsstufen) mit demselben Zugriffskontrollmechanismus auf Dokumentebene absichern wie HR-Inhalte, statt IT-Wissen als grundsätzlich risikoärmer zu behandeln.',
+          },
+          {
+            q: 'Welche internen Anfragen kann ein IT-Helpdesk-Chatbot ohne Menschen erledigen?',
+            a: 'Richtlinienfragen mit Quelle beantworten, den eigenen Saldo der angemeldeten Person abfragen, Schritte erklären und ein vorausgefülltes Ticket anlegen geht meist ohne Eingriff. Zugriffsrechte, Gerätebestellungen, Korrekturen am Datensatz und unterschriebene Bescheinigungen behalten eine menschliche Freigabe, weil sie etwas im Backend ändern.',
+          },
+          {
+            q: 'Wie baut man einen internen HR-Bot auf Richtliniendokumenten sicher auf?',
+            a: 'Zuerst nur veröffentlichte Richtlinien, keine Personaldaten. Sie kommen in eine eigene HR-Sammlung mit Verantwortlichem und Versionsdatum, mit SSO-Pflicht, Gruppenfilter beim Retrieval, Quellenstelle bei jeder Antwort und Weiterleitung unklarer oder sensibler Fragen an HR. Persönliche Abfragen wie das Urlaubskonto folgen später über ein Tool mit der angemeldeten Identität.',
+          },
+          {
+            q: 'Müssen Beschäftigte erfahren, dass sie mit einer KI sprechen?',
+            a: 'In der EU ja, sofern es nicht aus dem Kontext offensichtlich ist: Art. 50 der KI-Verordnung gilt seit dem 2. August 2026. Ein klarer Hinweis im Chatfenster deckt den Praxisfall ab. Wird das System für Entscheidungen über Beschäftigte genutzt, kommen nach einem späteren Zeitplan Hochrisiko-Pflichten hinzu. Klären Sie das mit Rechtsabteilung und Betriebsrat.',
+          },
+          {
+            q: 'Braucht man HR-Helpdesk-Software, oder reicht ein selbst gebauter HR-Chatbot?',
+            a: 'Beide haben verschiedene Aufgaben. HR-Helpdesk-Software führt Fälle, Freigaben, Fristen und Zuständigkeiten. Ein Chatbot beantwortet Fragen aus Ihren Dokumenten. Wenn Anfragen Freigaben oder Nachverfolgung brauchen, bleibt das Helpdesk- oder Ticketsystem führend und der Bot wird daran angebunden.',
           },
         ],
       },
@@ -778,43 +837,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[DSGVO-konformes lokales RAG für sensible Dokumente](/de/power-local-llm/local-rag-for-private-business-data) — das Kontrollset für jedes RAG-Deployment, das regulierte personenbezogene Daten berührt, HR eingeschlossen.',
           '[Beste RAG-Tools für Geschäftsdokumente](/de/power-local-llm/best-rag-tools-for-business-documents-2026) — RAG-Plattform-Vergleich für die Retrieval-Schicht dieses Deployments.',
           '[Dify-Review: Open-Source-LLMOps-Plattform](/de/power-local-llm/dify-ai-workflow-builder-review) — Tool-Details zu einer der hier referenzierten visuellen Builder-Optionen.',
-          '[Flowise-Review: visueller LangChain-Workflow-Builder](/de/power-local-llm/flowise-ai-visual-workflow-builder-review) — Tool-Details und aktueller Wartungsstatus der anderen Builder-Option.',
+          '[Flowise-Review: visueller LangChain-Workflow-Builder](/de/power-local-llm/flowise-ai-visual-workflow-builder-review) — warum das Projekt eingestellt wurde und was das für bestehende Installationen heißt.',
           '[AnythingLLM vs. PrivateGPT vs. Open WebUI](/de/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag) — Vergleich inklusive der nativen Zugriffskontroll-Features von Open WebUI.',
           '[Pinecone vs. Weaviate vs. Qdrant vs. Chroma](/de/power-local-llm/pinecone-vs-weaviate-vs-qdrant-vs-chroma) — Vektordatenbank-Vergleich für die metadatengefilterte Retrieval-Schicht.',
         ],
       },
     },
-    schema: {
-      '@context': 'https://schema.org',
-      '@type': 'TechArticle',
-      headline: 'Interne Chatbots mit lokalen LLMs: IT-Helpdesk & HR-Bots im Unternehmen (2026)',
-      description: 'Interne IT-Helpdesk- und HR-Chatbots auf lokalen LLMs: RAG über interne Dokumente, Zugriffskontrolle pro Mitarbeiter, SSO-Integration und ehrliche Deflektions-Messung.',
-      url: 'https://www.promptquorum.com/de/power-local-llm/enterprise-chatbot-deployment-helpdesk-hr-bots',
-      inLanguage: 'de',
-      datePublished: '2026-09-03',
-      dateModified: '2026-09-03',
-      author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
-      publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
-      educationalLevel: 'Advanced',
-      proficiencyLevel: 'Advanced',
-      audience: { '@type': 'Audience', audienceType: 'Interne IT- und HR-Verantwortliche' },
-    },
-    breadcrumbSchema: {
-      '@context': 'https://schema.org',
-      '@type': 'BreadcrumbList',
-      itemListElement: [
-        { '@type': 'ListItem', position: 1, name: 'Home', item: '[www.promptquorum.com](https://www.promptquorum.com)' },
-        { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: '[www.promptquorum.com/de/power-local-llm](https://www.promptquorum.com/de/power-local-llm)' },
-        { '@type': 'ListItem', position: 3, name: 'Interne Chatbots: IT-Helpdesk & HR-Bots', item: '[www.promptquorum.com/de/power-local-llm/enterprise-chatbot-deployment-helpdesk-hr-bots](https://www.promptquorum.com/de/power-local-llm/enterprise-chatbot-deployment-helpdesk-hr-bots)' },
-      ],
-    },
   },
   fr: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-03',
-    dateModified: '2026-09-03',
-    last_full_refresh: '2026-09-03',
-    next_refresh_due: '2027-03-03',
+    dateModified: '2026-12-13',
+    last_full_refresh: '2026-12-13',
+    next_refresh_due: '2027-06-13',
     designSkin: 'hub',
     theme: 'RAG & Document Chat',
     title: 'Déployer des chatbots internes avec des LLM locaux : helpdesk IT & bots RH (2026)',
@@ -824,9 +859,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     metaDescription:
       'Chatbots internes helpdesk IT et RH sur LLM locaux : RAG sur documents internes, contrôle d\'accès par salarié, intégration SSO et mesure honnête de la déflexion de tickets.',
     twitterDescription:
-      'Chatbots internes auto-hébergés pour helpdesk IT et RH : contrôle d\'accès pour qu\'aucune donnée RH ne fuite entre salariés, SSO, et déploiement Dify/Flowise/Open WebUI.',
+      'Chatbots internes auto-hébergés pour le helpdesk IT et les RH : contrôle d\'accès pour que personne ne voie les données RH d\'autrui, SSO, Dify ou Open WebUI.',
     affiliateDisclosure: true,
-    current_models_mentioned: ['Qwen2.5 7B', 'Qwen3.6', 'Llama 4 Scout', 'Phi-3.5 Mini 3.8B', 'Mistral 7B'],
+    current_models_mentioned: ['Qwen3.6 27B', 'Mistral Small 3.2 24B'],
     current_hardware_mentioned: ['NVIDIA RTX 4090', 'NVIDIA A100 80GB'],
     audience:
       'Responsables IT et RH internes déployant des chatbots auto-hébergés pour la déflexion de tickets helpdesk, les questions sur les politiques RH et la consultation des congés/avantages.',
@@ -843,7 +878,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'chatbot rag interne sso',
     ],
     leadAnswerBlock:
-      '**Déployez les chatbots internes helpdesk IT et RH sur un LLM auto-hébergé derrière une plateforme visuelle (Dify, Flowise ou Open WebUI), avec un RAG borné par salarié et un accès appliqué via les claims de groupe SSO — jamais via le modèle.** Le modèle ne décide jamais qui voit quoi ; c\'est la couche de récupération et le fournisseur d\'identité qui le font, et c\'est cette frontière qui empêche le salaire ou l\'arrêt maladie d\'une personne d\'apparaître dans le chat d\'un collègue.',
+      '**Déployez les chatbots internes helpdesk IT et RH sur un LLM auto-hébergé derrière un outil visuel comme Dify ou Open WebUI (Flowise est abandonné), avec un RAG limité par salarié et un accès contrôlé par les claims de groupe SSO — pas par le modèle.** Le modèle ne décide jamais qui voit quoi ; la couche de recherche documentaire et le fournisseur d\'identité le font, et cette frontière empêche le salaire ou l\'arrêt maladie d\'un salarié d\'apparaître dans le chat d\'un collègue.',
     affiliateLinks: AFFILIATE_LINKS_FR,
     quickAnswerTop: {
       fr: {
@@ -851,13 +886,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         answer:
           'En appliquant le périmètre d\'accès dans les couches de récupération et d\'identité, jamais dans le prompt du modèle. Le chatbot authentifie le salarié via SSO, le fournisseur d\'identité transmet des claims de groupe/rôle, et la couche RAG filtre les documents — et pour les données RH, les enregistrements spécifiques à un salarié comme le solde de congés ou un dossier RH — que cette session est autorisée à récupérer. Le modèle est architecturalement incapable de faire remonter un contenu que le demandeur n\'était pas autorisé à voir.',
         bullets: [
-          'Auto-hébergement sur Dify, Flowise ou Open WebUI — tous permettent de construire une app de chat interne sur un modèle auto-hébergé ou routé par passerelle',
+          'Auto-hébergez sur Dify ou Open WebUI ; Flowise est archivé, en fin de vie depuis le 31 août 2026',
           'Le SSO (OIDC/SAML) authentifie le salarié et transmet des claims de groupe/service dans la session',
           'La récupération RAG est filtrée par session selon ces claims — niveau document, et niveau enregistrement pour les données RH',
           'Le contenu RH (salaire, maladie/congés, discipline) ne quitte jamais votre infrastructure vers une API tierce',
           'La déflexion helpdesk IT se mesure au volume de tickets réellement évités, pas au nombre de sessions de chat',
         ],
-        updatedDate: '2026-09',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -867,7 +902,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Pourquoi les données RH exigent l\'auto-hébergement', anchor: '#hr-data-sensitivity' },
       { label: 'Contrôle d\'accès : l\'exigence centrale', anchor: '#access-control' },
       { label: 'Connexion aux bases de connaissances internes', anchor: '#rag-architecture' },
-      { label: 'Schéma de déploiement : Dify, Flowise, Open WebUI', anchor: '#deployment-pattern' },
+      { label: 'Schéma de déploiement : Dify, Open WebUI', anchor: '#deployment-pattern' },
+      { label: 'Bot seul ou validation', anchor: '#request-routing' },
       { label: 'Intégration SSO', anchor: '#sso-integration' },
       { label: 'Mesurer honnêtement la déflexion de tickets', anchor: '#deflection-framing' },
       { label: 'Erreurs courantes', anchor: '#common-mistakes' },
@@ -882,7 +918,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Le contrôle d\'accès est une architecture, pas une fonctionnalité.** Un chatbot interne auto-hébergé doit borner ce que chaque session peut récupérer selon l\'identité du salarié — appliqué dans la couche de récupération et le fournisseur d\'identité, jamais en demandant poliment au modèle.',
           '**Les contenus RH justifient l\'auto-hébergement plus que presque tout autre usage interne.** Grilles salariales, détails d\'arrêts maladie et dossiers disciplinaires sont précisément les données pour lesquelles une API LLM tierce ajoute un sous-traitant inutile.',
-          '**Les plateformes de construction visuelle (Dify, Flowise, Open WebUI) sont la voie la plus rapide vers une app de chat interne**, pas un projet à construire de zéro — voir les tests dédiés pour le détail des outils ; ce guide couvre le schéma de déploiement spécifique au helpdesk/RH interne.',
+          '**Les plateformes visuelles (Dify, Open WebUI) sont une voie plus rapide vers une application de chat interne**, sans développement depuis zéro. Flowise a été abandonné en 2026 : ne lancez pas de nouveau déploiement dessus.',
           '**Le SSO est la frontière d\'identité dont dépend tout le modèle de contrôle d\'accès.** Le chatbot ne doit jamais maintenir sa propre base d\'utilisateurs séparée pour décider qui voit quoi — il doit consommer les claims de groupe/rôle du fournisseur d\'identité existant.',
           '**Helpdesk IT et Q&A RH sont des charges différentes avec des profils de risque différents.** Une mauvaise réponse sur une réinitialisation VPN est un désagrément ; une mauvaise réponse sur la politique de congé maladie est un problème de conformité et de confiance — les concevoir et les tester séparément.',
           '**Le taux de déflexion n\'a de sens que mesuré contre des tickets réellement évités**, pas contre le volume d\'usage du chatbot — suivre les compteurs de création de tickets avant/après pour les catégories traitées par le bot, pas le nombre de sessions.',
@@ -890,7 +926,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         snippetBlocks: [
           {
             type: 'one-sentence',
-            text: 'Déployez les chatbots internes helpdesk IT et RH sur un LLM auto-hébergé avec une plateforme visuelle comme Dify, Flowise ou Open WebUI, en appliquant le contrôle d\'accès par salarié via le SSO et le périmètre de récupération plutôt que via le modèle.',
+            text: 'Déployez les chatbots internes helpdesk IT et RH sur un LLM auto-hébergé avec un outil visuel comme Dify ou Open WebUI, en contrôlant l\'accès par salarié via SSO et le périmètre de recherche plutôt que via le modèle.',
           },
           {
             type: 'plain-terms',
@@ -904,8 +940,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Couche de contrôle d\'accès :** appliquée au niveau de la récupération et de l\'identité, pas dans le prompt du modèle — une instruction de prompt n\'est pas une frontière de sécurité.',
           '**Catégories de données RH les plus sensibles :** salaire/rémunération, détails médicaux et de congé, dossiers disciplinaires et évaluations de performance.',
-          '**Protocoles SSO courants pour ce schéma :** OpenID Connect (OIDC) et SAML — vérifiez lequel votre version et édition de plateforme auto-hébergée supporte avant de figer une architecture.',
-          '**Plateformes de déploiement avec un schéma actif d\'app de chat interne :** Dify, Flowise et Open WebUI — toutes auto-hébergeables, toutes testées en détail ailleurs sur ce site.',
+          '**Protocoles SSO :** OpenID Connect (OIDC) et SAML. Open WebUI documente la connexion OAuth/OIDC et par en-tête de confiance ; Dify propose le SSO SAML et OIDC dans son édition Enterprise.',
+          '**Plateformes de déploiement :** Dify et Open WebUI sont auto-hébergeables et activement développés. [Flowise](/fr/power-local-llm/flowise-ai-visual-workflow-builder-review) est archivé (fin de vie le 31 août 2026).',
           '**La déflexion est une métrique de volume de tickets**, mesurée contre une période de référence pour la même catégorie de ticket, pas une métrique de nombre de sessions.',
         ],
       },
@@ -950,10 +986,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Un chatbot RH n\'est pas « un chatbot qui parle de RH par hasard » — il finira, tôt ou tard, par recevoir une question qu\'un salarié ne dirait jamais à un inconnu.** Comparaisons de salaire, situation médicale familiale derrière une demande de congé, ou question liée à une procédure disciplinaire en cours sont un trafic RH-bot ordinaire, pas un cas limite.',
         items: [
           'Envoyer des données de salaire et de rémunération à une API LLM tierce ajoute un sous-traitant externe pour des informations que la plupart des entreprises restreignent en interne aux RH et aux managers directs.',
-          'Les détails médicaux et de congé (une demande liée à un arrêt maladie, une question d\'aménagement pour handicap) relèvent, dans la plupart des cadres de protection des données, de catégories particulières — voir [RAG local conforme RGPD](/fr/power-local-llm/local-rag-for-private-business-data) pour l\'ensemble de contrôles applicable dès qu\'un pipeline RAG touche cette catégorie.',
+          'Les informations de santé liées à une demande de congé ou d\'aménagement sont des données sensibles au sens de l\'article 9 du RGPD — voir le [RAG local conforme au RGPD](/fr/power-local-llm/local-rag-for-private-business-data) pour les mesures qui s\'appliquent quand un pipeline RAG les touche.',
           'Les dossiers disciplinaires et d\'évaluation portent un risque juridique direct en cas de mauvaise gestion — un chatbot RH capable de les récupérer a besoin du périmètre d\'accès le plus strict de tout le déploiement.',
           'Garder l\'inférence et la récupération sur une infrastructure que vous contrôlez ne suffit pas en soi à satisfaire le RGPD, les obligations de consultation des instances représentatives du personnel, ou les règles sectorielles — cela retire un sous-traitant de la cartographie des flux de données, pas toutes les obligations.',
           'Le bénéfice pratique au-delà de la conformité : les équipes RH peuvent être nettement plus franches sur le contenu à intégrer à la base de connaissances quand il ne quitte jamais l\'infrastructure de l\'entreprise — c\'est ce qui rend le bot réellement utile plutôt qu\'une FAQ édulcorée.',
+          'Dans l\'UE, les salariés doivent être informés qu\'ils parlent à un système d\'IA ([article 50 du règlement IA](https://artificialintelligenceact.eu/article/50/), applicable depuis le 2 août 2026). L\'IA qui décide au sujet des salariés relève du haut risque, avec d\'autres obligations. Ceci n\'est pas un avis juridique.',
         ],
       },
       accessControl: {
@@ -987,15 +1024,34 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'deployment-pattern',
         title: 'Schéma de déploiement : builder visuel, RAG borné et SSO',
         content:
-          '**Dify, Flowise et Open WebUI permettent chacun d\'assembler une app de chat interne — connexion au modèle, récupération RAG et interface de chat — sans écrire la couche d\'orchestration depuis zéro.** Le schéma ci-dessous est structurellement le même pour les trois ; la configuration spécifique à l\'outil, la licence et le statut actuel des fonctionnalités sont couverts dans les tests dédiés, pas répétés ici.',
+          '**Dify et Open WebUI permettent d\'assembler une application de chat interne — connexion au modèle, recherche RAG et interface — sans écrire soi-même l\'orchestration.** Vérifiez la licence avant le déploiement : [Open WebUI](https://docs.openwebui.com/license/) impose de conserver sa marque au-delà de 50 utilisateurs, sauf exception ou licence Enterprise, et [Dify](https://github.com/langgenius/dify/blob/main/LICENSE) exige une licence commerciale pour un usage multi-locataire ou pour retirer son logo.',
         numberedItems: [
-          { title: 'Choisir le builder selon les besoins de l\'app interne, pas selon la richesse générale', whyItMatters: 'Open WebUI est orienté chat et dispose nativement de groupes d\'utilisateurs et de contrôles d\'accès aux modèles, qui se traduisent directement en périmètre au niveau document. Dify ajoute une couche LLMOps/agent plus complète si le bot doit appeler des outils internes (créer un ticket, consulter un solde de congés) au-delà d\'un simple Q&A. Flowise est un builder visuel plus léger — voir le [test Dify](/fr/power-local-llm/dify-ai-workflow-builder-review) et le [test Flowise](/fr/power-local-llm/flowise-ai-visual-workflow-builder-review) pour le statut actuel des fonctionnalités et de la maintenance avant de choisir.' },
+          { title: 'Choisir le builder selon les besoins de l\'app interne, pas selon la richesse générale', whyItMatters: 'Open WebUI est centré sur le chat et permet de partager modèles et bases de connaissances avec des groupes d\'utilisateurs, ce qui couvre le niveau document. Dify ajoute workflows et agents si le bot doit appeler des outils internes (créer un ticket, consulter un solde de congés). Flowise est archivé et n\'est pas une option pour un nouveau projet — voir l\'[avis Dify](/fr/power-local-llm/dify-ai-workflow-builder-review) et l\'[avis Flowise](/fr/power-local-llm/flowise-ai-visual-workflow-builder-review).' },
           { title: 'Exposer le modèle derrière un endpoint compatible OpenAI', whyItMatters: 'Servir via vLLM ou un serveur compatible OpenAI similaire garde la couche builder portable si le modèle sous-jacent change — l\'app de chat et le choix du modèle restent découplés.' },
           { title: 'Construire deux collections de documents à périmètres distincts : RH et IT', whyItMatters: 'Ne jamais combiner les connaissances RH et IT dans un index unique avec une politique d\'accès unique — elles diffèrent en sensibilité et en public visé.' },
           { title: 'Brancher le SSO (OIDC/SAML) comme couche d\'authentification', whyItMatters: 'Le chatbot ne doit pas maintenir son propre système de connexion — il consomme l\'identité et les claims de groupe du fournisseur d\'identité existant de l\'entreprise, source de vérité pour l\'appartenance à un service ou un rôle.' },
           { title: 'Faire correspondre les claims de groupe au périmètre document, et l\'identifiant salarié au périmètre enregistrement', whyItMatters: 'C\'est cette étape qui empêche réellement l\'exposition de données entre salariés — voir la section Contrôle d\'accès plus haut pour le modèle à deux niveaux en détail.' },
-          { title: 'Piloter avec l\'agent-assist avant la déflexion complète', whyItMatters: 'Faire relire les brouillons de réponse du bot par le personnel RH/IT pendant une période définie avant de le laisser répondre directement aux utilisateurs finaux — le même déploiement progressif qui réduit le risque de tout déploiement RAG.' },
+          { title: 'Piloter avec l\'agent-assist avant la déflexion complète', whyItMatters: 'Testez d\'abord le bot sur un échantillon d\'anciens tickets, puis faites relire ses brouillons par les équipes RH et IT pendant une période définie avant qu\'il réponde directement aux salariés.' },
           { title: 'Journaliser les récupérations et définir un chemin d\'escalade', whyItMatters: 'Toute requête que la couche RAG ne peut pas répondre avec une correspondance source fiable et bornée doit être orientée vers un humain — un ticket helpdesk ou un contact RH — plutôt que de laisser le modèle deviner.' },
+        ],
+      },
+      requestRouting: {
+        id: 'request-routing',
+        title: 'Ce que le bot peut terminer seul et ce qui exige une personne',
+        content:
+          '**Laissez le bot répondre et préparer seul ; faites valider par une personne tout ce qui modifie un accès, une dépense, du matériel ou un dossier du personnel.** La répartition ci-dessous est un point de départ à adapter à vos règles.',
+        columns: ['Demande', 'Le bot seul', 'Personne ou validation requise'],
+        rows: [
+          { 'Demande': 'Réinitialisation de mot de passe', 'Le bot seul': 'Expliquer, lancer le libre-service', 'Personne ou validation requise': 'Échec de vérification d\'identité, comptes admin bloqués' },
+          { 'Demande': 'Demande d\'accès', 'Le bot seul': 'Recueillir les détails, ouvrir le ticket', 'Personne ou validation requise': 'Validation du responsable du système' },
+          { 'Demande': 'Commande de portable', 'Le bot seul': 'Vérifier la règle, préremplir la demande', 'Personne ou validation requise': 'Validation du manager et du budget' },
+          { 'Demande': 'Attestation RH', 'Le bot seul': 'Rédiger à partir d\'un modèle', 'Personne ou validation requise': 'Les RH vérifient et signent' },
+          { 'Demande': 'Solde ou correction de congés', 'Le bot seul': 'Consulter le solde du salarié connecté', 'Personne ou validation requise': 'Toute correction du dossier' },
+        ],
+        items: [
+          'Transférez au système de tickets avec toute la conversation, pour éviter au salarié de répéter sa question.',
+          'Le bot peut être proposé dans Microsoft Teams, Slack ou l\'intranet, mais chaque canal doit transmettre une identité SSO vérifiée à la couche de recherche.',
+          'Attribuez à chaque document de politique un responsable et une date de version, et retirez de l\'index les versions remplacées.',
         ],
       },
       ssoIntegration: {
@@ -1004,7 +1060,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**Le SSO n\'est pas une fonctionnalité de confort optionnelle pour un bot interne — c\'est la frontière d\'identité sur laquelle repose tout le modèle de contrôle d\'accès.** Sans lui, le chatbot n\'a soit aucun moyen fiable de savoir qui pose la question, soit il maintient un second système d\'identité parallèle qui finit toujours par diverger du vrai.',
         items: [
-          'OpenID Connect (OIDC) et SAML sont les deux protocoles couramment utilisés pour connecter une app de chat auto-hébergée à un fournisseur d\'identité d\'entreprise (Okta, Azure AD/Entra ID, Google Workspace et similaires) — les protocoles supportés et la profondeur de l\'intégration varient selon la plateforme et l\'édition ; vérifiez le support actuel avant de cadrer le projet.',
+          'OpenID Connect (OIDC) et SAML sont les protocoles courants pour relier une application de chat à un fournisseur d\'identité comme Okta, Microsoft Entra ID ou Google Workspace. [Open WebUI](https://docs.openwebui.com/features/authentication-access/auth/sso/) documente OIDC (un fournisseur à la fois) avec synchronisation des groupes depuis les claims, pas SAML ; [Dify Enterprise](https://enterprise-docs.dify.ai/en/3.3.x/administer/sso/introduction) documente SAML et OIDC pour les applications web.',
           'Le fournisseur d\'identité doit être la source de vérité unique pour l\'appartenance aux groupes et services — le chatbot lit ces claims au démarrage de la session plutôt que de maintenir un annuaire dupliqué.',
           'Les claims au niveau session (service, type de contrat, ancienneté, région) pilotent quelles collections de documents la couche RAG est autorisée à interroger pour cette session, comme décrit dans la section Contrôle d\'accès.',
           'Pour toute consultation de donnée personnelle (solde de congés, statut d\'avantages), l\'outil appelé par le bot doit prendre l\'identifiant salarié depuis le jeton de session SSO authentifié — jamais depuis un texte tapé dans le chat —, pour qu\'un utilisateur ne puisse pas taper l\'identifiant d\'une autre personne et récupérer son dossier.',
@@ -1046,6 +1102,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Spécification SAML 2.0, OASIS](https://www.oasis-open.org/standard/saml/) — l\'autre protocole SSO couramment utilisé en entreprise.',
           '[Documentation Open WebUI](https://docs.openwebui.com/) — fonctionnalités de groupes d\'utilisateurs et de contrôle d\'accès aux modèles référencées pour le schéma de déploiement.',
           '[Documentation vLLM](https://docs.vllm.ai/) — couche de service compatible OpenAI référencée pour l\'étape de connexion au modèle.',
+          '[Documentation SSO d\'Open WebUI](https://docs.openwebui.com/features/authentication-access/auth/sso/) et [licence](https://docs.openwebui.com/license/) — options de connexion et conditions de marque.',
+          '[Documentation SSO de Dify Enterprise](https://enterprise-docs.dify.ai/en/3.3.x/administer/sso/introduction) et [licence Dify](https://github.com/langgenius/dify/blob/main/LICENSE) — authentification unique et conditions de licence commerciale.',
+          '[Dépôt Flowise](https://github.com/FlowiseAI/Flowise) — statut du projet archivé.',
+          '[Règlement IA, article 50](https://artificialintelligenceact.eu/article/50/) — obligation d\'informer de l\'interaction avec une IA.',
         ],
       },
       faq: {
@@ -1058,7 +1118,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Dify, Flowise ou Open WebUI peuvent-ils appliquer ce contrôle d\'accès tout seuls ?',
-            a: 'Open WebUI dispose de fonctionnalités natives de groupes d\'utilisateurs et de contrôle d\'accès aux modèles qui se traduisent bien en périmètre au niveau document. Dify et Flowise fournissent la couche de workflow/orchestration sur laquelle vous construisez la logique de filtrage de récupération et de claims d\'identité ; le filtrage au niveau enregistrement par salarié décrit dans ce guide est quelque chose que vous configurez par-dessus l\'intégration RAG et identité de la plateforme, pas une fonctionnalité livrée entièrement construite pour chaque cas limite — vérifiez les capacités actuelles de votre version auto-hébergée dans le [test Dify](/fr/power-local-llm/dify-ai-workflow-builder-review) et le [test Flowise](/fr/power-local-llm/flowise-ai-visual-workflow-builder-review).',
+            a: 'Open WebUI permet de partager modèles et bases de connaissances avec des groupes, ce qui couvre le niveau document. Dify fournit la couche de workflow où vous construisez le filtrage de la recherche. Le filtrage par salarié au niveau de l\'enregistrement est à développer vous-même, en général sous forme d\'outil qui lit l\'identité dans la session côté serveur. Flowise est archivé : n\'y construisez pas de nouveau déploiement. Vérifiez le comportement de votre version ; voir l\'[avis Dify](/fr/power-local-llm/dify-ai-workflow-builder-review).',
           },
           {
             q: 'Pourquoi les données du chatbot RH doivent-elles rester hors d\'une API LLM cloud tierce ?',
@@ -1078,7 +1138,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Un chatbot RH doit-il automatiser entièrement les réponses ou toujours impliquer un humain ?',
-            a: 'La plupart des déploiements RH devraient commencer par l\'agent-assist — le bot rédige une réponse avec citation de politique, un membre de l\'équipe RH la relit avant qu\'elle n\'atteigne le salarié — et n\'étendre le self-service direct qu\'aux catégories les moins risquées et les mieux définies (consultation générale du solde de congés, FAQ de politique standard). Les catégories sensibles (congé lié à une situation médicale, dossiers disciplinaires, questions de rémunération) doivent être orientées vers un humain par conception, avec le taux d\'escalade suivi comme métrique de qualité principale plutôt que traité comme un échec d\'automatisation.',
+            a: 'Le trafic helpdesk et RH interne est souvent plus faible que celui d\'un centre de contact externe. Un modèle moyen de 7-32B, par exemple Qwen3.6 27B ou Mistral Small 3.2 24B, constitue un point de départ raisonnable pour des réponses appuyées sur la recherche documentaire. Testez-le sur vos propres documents et langues ; PromptQuorum n\'a pas testé ces modèles pour cet usage. Voir les [LLM locaux pour le support client d\'entreprise](/fr/power-local-llm/best-local-llms-customer-support-call-centers-enterprise).',
           },
           {
             q: 'Quelle taille de modèle convient à un chatbot helpdesk ou RH interne ?',
@@ -1087,6 +1147,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             q: 'Les procédures IT nécessitent-elles la même rigueur de contrôle d\'accès que les données RH ?',
             a: 'Oui. Les procédures IT contiennent souvent des identifiants, la topologie réseau interne ou des procédures de sécurité — un contenu qui fait office de carte pour un attaquant s\'il fuite vers le mauvais public, même s\'il ne s\'agit pas de données personnelles au sens des dossiers RH. Bornez l\'accès aux procédures par rôle et besoin (par ex. personnel IT et niveaux d\'escalade spécifiques) avec le même mécanisme de contrôle d\'accès au niveau document que pour les contenus RH, plutôt que de traiter les connaissances IT comme intrinsèquement moins risquées.',
+          },
+          {
+            q: 'Quelles demandes internes le bot peut-il traiter sans intervention humaine ?',
+            a: 'Répondre aux questions de politique avec la source, consulter le solde du salarié connecté, expliquer les étapes et ouvrir un ticket prérempli peuvent en général se faire seuls. Les droits d\'accès, les commandes de matériel, les corrections de dossier et les attestations signées gardent une validation humaine, car ils modifient un système.',
+          },
+          {
+            q: 'Comment créer un bot RH interne sur les documents de politique en toute sécurité ?',
+            a: 'Commencez avec les seules politiques publiées, sans dossier personnel. Indexez-les dans une collection RH séparée avec responsable et date de version, imposez le SSO, filtrez la recherche par groupe, affichez le passage source à chaque réponse et orientez les questions floues ou sensibles vers les RH. Les consultations personnelles viennent ensuite, via un outil qui utilise l\'identité connectée.',
+          },
+          {
+            q: 'Faut-il prévenir les salariés qu\'ils parlent à une IA ?',
+            a: 'Dans l\'UE, oui, sauf si c\'est évident d\'après le contexte : l\'article 50 du règlement IA s\'applique depuis le 2 août 2026. Une mention claire dans la fenêtre de chat couvre le cas courant. Si le système sert à décider au sujet des salariés, des obligations de haut risque s\'ajoutent selon un calendrier ultérieur. Vérifiez avec votre service juridique et le CSE.',
+          },
+          {
+            q: 'Faut-il un logiciel de helpdesk RH, ou un chatbot RH maison suffit-il ?',
+            a: 'Ils n\'ont pas le même rôle. Un logiciel de helpdesk RH suit les dossiers, les validations, les délais et les responsables. Un chatbot répond aux questions à partir de vos documents. Si les demandes exigent validation ou suivi, gardez le système de tickets comme référence et reliez-y le bot.',
           },
         ],
       },
@@ -1100,43 +1176,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[RAG local conforme RGPD pour documents sensibles](/fr/power-local-llm/local-rag-for-private-business-data) — l\'ensemble de contrôles pour tout déploiement RAG touchant des données personnelles réglementées, RH incluses.',
           '[Meilleurs outils RAG pour documents métier](/fr/power-local-llm/best-rag-tools-for-business-documents-2026) — comparaison de plateformes RAG pour la couche de récupération de ce déploiement.',
           '[Test Dify : plateforme LLMOps open source](/fr/power-local-llm/dify-ai-workflow-builder-review) — détail au niveau de l\'outil pour l\'une des options de builder visuel référencées dans ce guide.',
-          '[Test Flowise : builder visuel de workflow LangChain](/fr/power-local-llm/flowise-ai-visual-workflow-builder-review) — détail au niveau de l\'outil et statut de maintenance actuel pour l\'autre option de builder visuel.',
+          '[Avis Flowise : constructeur de workflows LangChain visuel](/fr/power-local-llm/flowise-ai-visual-workflow-builder-review) — pourquoi le projet a été abandonné et ce que cela implique pour les installations existantes.',
           '[AnythingLLM vs PrivateGPT vs Open WebUI](/fr/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag) — comparaison incluant les fonctionnalités natives de contrôle d\'accès d\'Open WebUI.',
           '[Pinecone vs Weaviate vs Qdrant vs Chroma](/fr/power-local-llm/pinecone-vs-weaviate-vs-qdrant-vs-chroma) — comparaison de bases vectorielles pour la couche de récupération filtrée par métadonnées.',
         ],
       },
     },
-    schema: {
-      '@context': 'https://schema.org',
-      '@type': 'TechArticle',
-      headline: 'Déployer des chatbots internes avec des LLM locaux : helpdesk IT & bots RH (2026)',
-      description: 'Chatbots internes helpdesk IT et RH sur LLM locaux : RAG sur documents internes, contrôle d\'accès par salarié, intégration SSO et mesure honnête de la déflexion.',
-      url: 'https://www.promptquorum.com/fr/power-local-llm/enterprise-chatbot-deployment-helpdesk-hr-bots',
-      inLanguage: 'fr',
-      datePublished: '2026-09-03',
-      dateModified: '2026-09-03',
-      author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
-      publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
-      educationalLevel: 'Advanced',
-      proficiencyLevel: 'Advanced',
-      audience: { '@type': 'Audience', audienceType: 'Responsables IT et RH internes' },
-    },
-    breadcrumbSchema: {
-      '@context': 'https://schema.org',
-      '@type': 'BreadcrumbList',
-      itemListElement: [
-        { '@type': 'ListItem', position: 1, name: 'Home', item: '[www.promptquorum.com](https://www.promptquorum.com)' },
-        { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: '[www.promptquorum.com/fr/power-local-llm](https://www.promptquorum.com/fr/power-local-llm)' },
-        { '@type': 'ListItem', position: 3, name: 'Chatbots internes : helpdesk IT & bots RH', item: '[www.promptquorum.com/fr/power-local-llm/enterprise-chatbot-deployment-helpdesk-hr-bots](https://www.promptquorum.com/fr/power-local-llm/enterprise-chatbot-deployment-helpdesk-hr-bots)' },
-      ],
-    },
   },
   ja: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-03',
-    dateModified: '2026-09-03',
-    last_full_refresh: '2026-09-03',
-    next_refresh_due: '2027-03-03',
+    dateModified: '2026-12-13',
+    last_full_refresh: '2026-12-13',
+    next_refresh_due: '2027-06-13',
     designSkin: 'hub',
     theme: 'RAG & Document Chat',
     title: 'ローカルLLMで社内チャットボットを構築:ITヘルプデスク・人事Botの導入(2026)',
@@ -1146,9 +1198,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     metaDescription:
       'セルフホストLLMで社内ITヘルプデスク・人事Botを構築:社内文書へのRAG接続、従業員単位のアクセス制御、SSO連携、ITチケット偏向率の正しい測定方法。',
     twitterDescription:
-      'セルフホスト型社内チャットボット:ITヘルプデスクと人事Bot。従業員間で人事データが漏れないアクセス制御、SSO、Dify/Flowise/Open WebUIでの構築パターン。',
+      'ITヘルプデスクと人事向けのセルフホスト社内チャットボット。他人の人事データを見せないアクセス制御、SSO、DifyまたはOpen WebUIでの構築。',
     affiliateDisclosure: true,
-    current_models_mentioned: ['Qwen2.5 7B', 'Qwen3.6', 'Llama 4 Scout', 'Phi-3.5 Mini 3.8B', 'Mistral 7B'],
+    current_models_mentioned: ['Qwen3.6 27B', 'Mistral Small 3.2 24B'],
     current_hardware_mentioned: ['NVIDIA RTX 4090', 'NVIDIA A100 80GB'],
     audience:
       'ITヘルプデスクのチケット偏向、人事ポリシーQ&A、福利厚生・有給残日数照会のためにセルフホスト型チャットボットを検討する社内IT・人事担当リーダー。',
@@ -1165,7 +1217,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       '社内rag チャットボット sso',
     ],
     leadAnswerBlock:
-      '**社内ITヘルプデスク・人事Botは、Dify・Flowise・Open WebUIのようなビジュアルビルダーの背後にあるセルフホスト型LLM上に構築し、従業員単位でRAG範囲を限定し、モデルではなくSSOグループクレームでアクセスを制御すべきだ。** モデルは誰が何を見られるかを一切判断しない。判断するのは検索(retrieval)層とアイデンティティプロバイダーであり、この境界こそが、ある従業員の給与や傷病休暇の記録が同僚のチャットに表示されるのを防ぐ。',
+      '**社内のITヘルプデスクと人事向けチャットボットは、DifyやOpen WebUIなどのビジュアルビルダー(Flowiseは開発終了)を使ってセルフホストLLM上に構築し、RAGを従業員単位で絞り、アクセス制御はモデルではなくSSOのグループ属性で行います。** 誰が何を見られるかはモデルが決めるのではなく、検索層とIDプロバイダーが決めます。この境界が、ある従業員の給与や病気休暇の情報が同僚のチャットに出るのを防ぎます。',
     affiliateLinks: AFFILIATE_LINKS_JA,
     quickAnswerTop: {
       ja: {
@@ -1173,13 +1225,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         answer:
           'アクセス範囲を検索層とアイデンティティ層で強制し、モデルのプロンプトでは決して行わないことだ。チャットボットはSSOで従業員を認証し、アイデンティティプロバイダーがグループ/役割クレームを渡し、RAG層はそのセッションが取得を許可されている文書(人事データの場合は有給残日数や特定の人事ファイルなど従業員固有のレコードも含む)だけをフィルタリングする。これにより、モデルは要求者が閲覧を許可されていないコンテンツを構造的に表示できなくなる。',
         bullets: [
-          'Dify・Flowise・Open WebUIでセルフホスト——いずれもセルフホストまたはゲートウェイ経由のモデル上に社内チャットアプリを構築可能',
+          'DifyまたはOpen WebUIでセルフホスト。Flowiseはアーカイブ済みで、2026年8月31日にサポート終了',
           'SSO(OIDC/SAML)が従業員を認証し、グループ/部門クレームをセッションに渡す',
           'RAG検索はセッションごとにそれらのクレームでフィルタリング——文書レベル、人事データでは行レベルまで',
           '人事コンテンツ(給与、傷病休暇、懲戒)は自社インフラから第三者APIへ一切出さない',
           'ITヘルプデスクの偏向率はチャットセッション数ではなく実際に回避されたチケット数で測定する',
         ],
-        updatedDate: '2026-09',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -1189,7 +1241,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: '人事データがセルフホストを必要とする理由', anchor: '#hr-data-sensitivity' },
       { label: 'アクセス制御:最重要要件', anchor: '#access-control' },
       { label: '社内ナレッジベースへの接続', anchor: '#rag-architecture' },
-      { label: '構築パターン:Dify・Flowise・Open WebUI', anchor: '#deployment-pattern' },
+      { label: '構築パターン:Dify・Open WebUI', anchor: '#deployment-pattern' },
+      { label: 'ボット単独か人の承認か', anchor: '#request-routing' },
       { label: 'SSO連携', anchor: '#sso-integration' },
       { label: 'ITチケット偏向率の正しい測定', anchor: '#deflection-framing' },
       { label: 'よくある失敗', anchor: '#common-mistakes' },
@@ -1204,7 +1257,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**アクセス制御は機能ではなくアーキテクチャである。** セルフホスト型社内チャットボットは、各セッションが取得できる範囲を従業員のアイデンティティに基づいて限定しなければならない——それは検索層とアイデンティティプロバイダーで強制するものであり、モデルに丁寧にお願いすることではない。',
           '**人事コンテンツは、ほぼ他のどの社内用途よりもセルフホストの強い根拠となる。** 給与テーブル、傷病休暇の詳細、懲戒記録はまさに、第三者LLM APIが不要な処理者を追加してしまうデータそのものである。',
-          '**Dify・Flowise・Open WebUIなどビジュアルビルダーは、社内チャットアプリへの最速の道であり**、ゼロから構築するものではない——ツール個別の詳細は各レビュー記事を参照。本ガイドは社内ヘルプデスク・人事用途に特化した構築パターンを扱う。',
+          '**ビジュアルビルダー(Dify、Open WebUI)を使うと社内チャットアプリを早く構築できます。** ゼロから開発する必要はありません。Flowiseは2026年に終了したため、新規導入には使わないでください。',
           '**SSOは、アクセス制御モデル全体が依存するアイデンティティ境界である。** チャットボットは誰が何を見られるかを判断する独自のユーザーデータベースを持つべきではなく、既存のIdPからグループ/役割クレームを取得すべきだ。',
           '**ITヘルプデスクと人事Q&Aはリスクプロファイルの異なる別のワークロードである。** VPNリセットの誤答は不便で済むが、傷病休暇ポリシーの誤答はコンプライアンスと信頼の問題になる——それぞれ別に設計・テストすべきだ。',
           '**偏向率は実際に回避されたチケットに対して測定してこそ意味を持ち**、チャットボット利用量に対してではない——Botが対応するカテゴリのチケット作成数を前後比較で追跡し、セッション数は追跡しない。',
@@ -1212,7 +1265,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         snippetBlocks: [
           {
             type: 'one-sentence',
-            text: 'Dify・Flowise・Open WebUIなどのビジュアルビルダーを使ってセルフホスト型LLM上に社内ITヘルプデスク・人事Botを構築し、モデルではなくSSOと検索範囲によって従業員単位のアクセス制御を強制する。',
+            text: '社内のITヘルプデスクと人事向けチャットボットは、DifyやOpen WebUIなどでセルフホストLLM上に構築し、従業員単位のアクセス制御をモデルではなくSSOと検索範囲で実施します。',
           },
           {
             type: 'plain-terms',
@@ -1226,8 +1279,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**アクセス制御層:** 検索層とアイデンティティ層で強制され、モデルのプロンプトでは強制されない——プロンプト指示はセキュリティ境界ではない。',
           '**最も機密性の高い人事データカテゴリ:** 給与・報酬、医療・休暇の詳細、懲戒記録、人事評価内容。',
-          '**このパターンで一般的なSSOプロトコル:** OpenID Connect(OIDC)とSAML——アーキテクチャを確定する前に、使用するセルフホストビルダーのバージョン・エディションが何をサポートするか確認すること。',
-          '**社内チャットアプリの構築パターンが確立している展開プラットフォーム:** Dify・Flowise・Open WebUI——いずれもセルフホスト可能で、本サイトの別記事で詳しくレビュー済み。',
+          '**SSOプロトコル:** OpenID Connect(OIDC)とSAML。Open WebUIはOAuth/OIDCと信頼ヘッダー認証を文書化し、DifyはEnterprise版でSAMLとOIDCのシングルサインオンを提供します。',
+          '**導入プラットフォーム:** DifyとOpen WebUIはセルフホスト可能で開発が続いています。[Flowise](/ja/power-local-llm/flowise-ai-visual-workflow-builder-review)はアーカイブ済み(2026年8月31日サポート終了)です。',
           '**偏向率はチケット量指標であり**、同一チケットカテゴリの基準期間と比較して測定するもので、セッション数や満足度の指標ではない。',
         ],
       },
@@ -1272,10 +1325,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**人事Botは「たまたま人事の話をするチャットボット」ではない——遅かれ早かれ、従業員が他人には決して言わないような質問をされる存在である。** 給与比較、休暇申請の裏にある家族の医療事情、進行中の懲戒手続きに関連する質問は、人事Botにとって特殊なケースではなく通常のトラフィックだ。',
         items: [
           '給与・報酬データを第三者LLM APIに送ることは、ほとんどの企業が社内で人事と直属の上司にのみ制限している情報に、外部の処理者を追加することになる。',
-          '医療・休暇の詳細(傷病休暇に関連する申請、障害配慮に関する質問)は、多くのプライバシー枠組みで特別カテゴリの個人データに該当する——このカテゴリに触れるRAGパイプラインに適用される管理策セットは[GDPR準拠のローカルRAG](/ja/power-local-llm/local-rag-for-private-business-data)を参照。',
+          '休暇申請や配慮の相談に含まれる健康情報は、GDPR第9条の特別な種類の個人データです。該当データを扱うRAGに必要な管理策は[GDPR準拠のローカルRAG](/ja/power-local-llm/local-rag-for-private-business-data)を参照してください。',
           '懲戒・人事評価記録は誤った扱いをした場合に直接的な法的リスクを伴う——これらを取得できる人事Botは、展開全体の中で最も厳格なアクセス範囲を必要とする。',
           '推論と検索を自社管理のインフラに留めるだけでは、GDPR、労使協議義務、業界固有の規則を満たすことにはならない——データフロー図から1つの処理者を取り除くに過ぎず、すべての義務を満たすわけではない。',
           'コンプライアンスを超えた実務上のメリットは、ナレッジベースに何を入れるかについて人事チームが格段に率直になれることだ。自社インフラから一切出ないなら、薄められたFAQページではなく本当に役立つBotになる。',
+          'EUでは、従業員にAIシステムと対話していることを知らせる必要があります([AI法第50条](https://artificialintelligenceact.eu/article/50/)、2026年8月2日から適用)。従業員に関する判断にAIを使う場合は高リスク用途となり追加義務があります。法的助言ではありません。',
         ],
       },
       accessControl: {
@@ -1309,15 +1363,34 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'deployment-pattern',
         title: '構築パターン:ビジュアルビルダー、範囲限定RAG、SSO',
         content:
-          '**Dify・Flowise・Open WebUIはいずれも、オーケストレーション層をゼロから書くことなく、モデル接続・RAG検索・チャットUIから成る社内チャットアプリを組み立てられる。** 以下のパターンは構造的にはこの3つで共通であり、ツール固有のセットアップ、ライセンス、現在の機能状況は各専用レビュー記事で扱い、ここでは繰り返さない。',
+          '**DifyとOpen WebUIを使えば、モデル接続、RAG検索、チャット画面を備えた社内アプリを、オーケストレーションを自作せずに構築できます。** 展開前にライセンスを確認してください。[Open WebUI](https://docs.openwebui.com/license/)は利用者が50人を超える場合、例外やEnterpriseライセンスがなければブランド表示の維持が必要です。[Dify](https://github.com/langgenius/dify/blob/main/LICENSE)はマルチテナント利用やロゴ削除に商用ライセンスが必要です。',
         numberedItems: [
-          { title: '一般的な機能の豊富さではなく、社内アプリの要件でビルダーを選ぶ', whyItMatters: 'Open WebUIはチャット中心で、ユーザーグループとモデルアクセス制御をネイティブに備えており、この用途に必要な文書レベルの範囲設定に直接対応する。Difyは、単純なQ&Aを超えてBotが社内ツール(チケット作成、有給残日数照会)を呼び出す必要がある場合に、より完全なLLMOps/エージェント層を追加する。Flowiseはより軽量なビジュアルフロービルダーである——選定前に[Difyレビュー](/ja/power-local-llm/dify-ai-workflow-builder-review)と[Flowiseレビュー](/ja/power-local-llm/flowise-ai-visual-workflow-builder-review)で現在の機能・保守状況を確認すること。' },
+          { title: '一般的な機能の豊富さではなく、社内アプリの要件でビルダーを選ぶ', whyItMatters: 'Open WebUIはチャット中心で、モデルやナレッジベースをユーザーグループに共有でき、ドキュメント単位の範囲制御に対応します。社内ツールの呼び出し(チケット作成、有給残日数の照会)が必要ならDifyがワークフローとエージェントを追加します。Flowiseはアーカイブ済みで新規構築の選択肢ではありません。[Difyレビュー](/ja/power-local-llm/dify-ai-workflow-builder-review)と[Flowiseレビュー](/ja/power-local-llm/flowise-ai-visual-workflow-builder-review)を参照してください。' },
           { title: 'OpenAI互換エンドポイントの背後にモデルを配置する', whyItMatters: 'vLLMや同様のOpenAI互換サーバー経由で提供すれば、基盤モデルが変わってもビルダー層は移植可能なままとなり、チャットアプリとモデル選択が分離される。' },
           { title: '範囲の異なる2つの文書コレクションを構築する:人事とIT', whyItMatters: '人事とIT両方の知識を1つのアクセスポリシーを持つ単一インデックスに結合しない——機密性も想定利用者も異なる。' },
           { title: 'SSO(OIDC/SAML)を認証層として組み込む', whyItMatters: 'チャットボットは独自のログインシステムを持つべきではなく、部門・役割の正データである既存の会社アイデンティティプロバイダーからアイデンティティとグループクレームを取得すべきだ。' },
           { title: 'グループクレームを文書レベルの範囲に、従業員IDを行レベルの範囲にマッピングする', whyItMatters: 'このステップこそが実際に従業員間のデータ露出を防ぐ——詳細は前述のアクセス制御セクションの二層モデルを参照。' },
-          { title: '完全な偏向の前にエージェントアシストでパイロット運用する', whyItMatters: '人事/IT担当者が定義された期間、Botの回答案をレビューしてから、エンドユーザーへ直接回答させる——どのRAG展開でもリスクを下げる段階的ロールアウトと同じ考え方だ。' },
+          { title: '完全な偏向の前にエージェントアシストでパイロット運用する', whyItMatters: 'まず過去のチケットの一部でボットを試し、次に人事・IT担当者が一定期間、下書き回答を確認してから、従業員への直接回答を始めます。' },
           { title: '取得をログに残し、エスカレーション経路を設定する', whyItMatters: 'RAG層が確信を持って範囲内のソースで回答できないクエリは、モデルに推測させるのではなく、ヘルプデスクチケットや人事担当者など人間に回すべきだ。' },
+        ],
+      },
+      requestRouting: {
+        id: 'request-routing',
+        title: 'ボットだけで完了できる依頼と、人が必要な依頼',
+        content:
+          '**回答と下準備はボットに任せ、アクセス権、費用、機器、人事記録を変える操作は人が承認します。** 下の分け方は出発点なので、自社の規程に合わせて調整してください。',
+        columns: ['依頼', 'ボット単独で可能', '人または承認が必要'],
+        rows: [
+          { '依頼': 'パスワードリセット', 'ボット単独で可能': '手順の説明、セルフサービスの開始', '人または承認が必要': '本人確認の失敗、管理者アカウントのロック' },
+          { '依頼': 'アクセス申請', 'ボット単独で可能': '情報収集、チケット起票', '人または承認が必要': 'システム責任者の承認' },
+          { '依頼': 'PCの発注', 'ボット単独で可能': '規程の確認、申請書の下書き', '人または承認が必要': '上長と予算の承認' },
+          { '依頼': '人事証明書', 'ボット単独で可能': 'テンプレートから下書き', '人または承認が必要': '人事が確認して署名' },
+          { '依頼': '有給残日数・修正', 'ボット単独で可能': 'ログイン本人の残日数を照会', '人または承認が必要': '記録の修正すべて' },
+        ],
+        items: [
+          'チケットシステムへ引き継ぐときは会話全体を渡し、従業員が同じ質問を繰り返さずに済むようにします。',
+          'Microsoft Teams、Slack、社内ポータルで提供できますが、どの窓口でも検証済みのSSO IDを検索層に渡す必要があります。',
+          '規程文書には担当者と版の日付を付け、旧版はインデックスから削除して、古い規則が引用されないようにします。',
         ],
       },
       ssoIntegration: {
@@ -1326,7 +1399,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**社内Botにとって、SSOは任意の利便機能ではない——アクセス制御モデル全体が依拠するアイデンティティ境界そのものだ。** これがなければ、チャットボットは誰が質問しているかを確実に知る方法を持たないか、あるいは実際のシステムと必然的にずれていく第二の並行アイデンティティシステムを維持することになる。',
         items: [
-          'OpenID Connect(OIDC)とSAMLは、セルフホスト型チャットアプリを会社のアイデンティティプロバイダー(Okta、Azure AD/Entra ID、Google Workspaceなど)に接続する際に一般的に使われる2つのプロトコルだ——どのプロトコルをどこまで統合できるかはビルダープラットフォームとエディションによって異なるため、プロジェクトの範囲を決める前に現行バージョンでのサポート状況を確認すること。',
+          'OpenID Connect(OIDC)とSAMLは、Okta、Microsoft Entra ID、Google WorkspaceなどのIDプロバイダーにチャットアプリを接続する一般的な方式です。[Open WebUI](https://docs.openwebui.com/features/authentication-access/auth/sso/)はOIDC(同時に1プロバイダー)と属性からのグループ同期を文書化しており、SAMLの記載はありません。[Dify Enterprise](https://enterprise-docs.dify.ai/en/3.3.x/administer/sso/introduction)はWebアプリ向けにSAMLとOIDCを文書化しています。',
           'アイデンティティプロバイダーはグループ・部門所属の唯一の正データであるべきで、チャットボットはセッション開始時にそれらのクレームを読み取り、重複した名簿を維持しない。',
           'セッションレベルのクレーム(部門、雇用形態、職位、地域)は、アクセス制御セクションで述べた通り、そのセッションでRAG層が問い合わせを許可される文書コレクションを決定する。',
           '個人データの照会(有給残日数、福利厚生ステータス)では、Botが呼び出すツールは認証済みSSOセッショントークンから従業員IDを取得しなければならず、チャットにユーザーが入力したテキストからではない——これにより、他人のIDを入力してそのレコードを取得することができなくなる。',
@@ -1368,6 +1441,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[SAML 2.0仕様、OASIS](https://www.oasis-open.org/standard/saml/) — エンタープライズで広く使われる代替SSOプロトコル。',
           '[Open WebUIドキュメント](https://docs.openwebui.com/) — 構築パターンに関連して参照したユーザーグループ・モデルアクセス制御機能。',
           '[vLLMドキュメント](https://docs.vllm.ai/) — モデル接続ステップに関連して参照したOpenAI互換サービング層。',
+          '[Open WebUIのSSOドキュメント](https://docs.openwebui.com/features/authentication-access/auth/sso/)と[ライセンス](https://docs.openwebui.com/license/) — ログイン方式とブランド条件。',
+          '[Dify EnterpriseのSSOドキュメント](https://enterprise-docs.dify.ai/en/3.3.x/administer/sso/introduction)と[Difyライセンス](https://github.com/langgenius/dify/blob/main/LICENSE) — シングルサインオンと商用ライセンス条件。',
+          '[Flowiseリポジトリ](https://github.com/FlowiseAI/Flowise) — アーカイブされたプロジェクトの状況。',
+          '[EU AI法第50条](https://artificialintelligenceact.eu/article/50/) — AIと対話していることを知らせる義務。',
         ],
       },
       faq: {
@@ -1380,7 +1457,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Dify、Flowise、Open WebUIはこのアクセス制御を自前で強制できるか?',
-            a: 'Open WebUIはネイティブなユーザーグループ・モデルアクセス制御機能を備えており、文書レベルの範囲設定にうまく対応する。DifyとFlowiseは、検索フィルタリングとアイデンティティクレームのロジックを自ら構築するワークフロー/オーケストレーション層を提供する。本ガイドで述べた従業員単位の行レベルフィルタリングは、プラットフォームのRAGとアイデンティティ統合の上に自分で設定するものであり、あらゆるエッジケースに対してあらかじめ完成した機能として提供されるわけではない——使用しているセルフホストバージョンでの現在の機能を[Difyレビュー](/ja/power-local-llm/dify-ai-workflow-builder-review)と[Flowiseレビュー](/ja/power-local-llm/flowise-ai-visual-workflow-builder-review)で確認すること。',
+            a: 'Open WebUIはモデルやナレッジベースをグループに共有でき、ドキュメント単位の範囲制御に対応します。Difyは検索フィルタを組み込むワークフロー層を提供します。従業員ごとのレコード単位の絞り込みは自分で実装します。通常はサーバー側のセッションから本人情報を取得するツールにします。Flowiseはアーカイブ済みなので、新規構築には使わないでください。利用バージョンの挙動を確認し、[Difyレビュー](/ja/power-local-llm/dify-ai-workflow-builder-review)も参照してください。',
           },
           {
             q: 'なぜ人事チャットボットのデータを第三者クラウドLLM APIから遠ざけるべきなのか?',
@@ -1400,7 +1477,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '人事チャットボットは回答を完全自動化すべきか、それとも常に人間を介在させるべきか?',
-            a: 'ほとんどの人事展開はエージェントアシストから始めるべきだ——Botがポリシー引用付きで回答案を作成し、人事チームメンバーが従業員に届く前にレビューする——そして、リスクが最も低く定義が明確なカテゴリ(一般的な有給残日数照会、標準的なポリシーFAQ)のみ直接セルフサービスへ拡大する。機微なカテゴリ(医療事情に関連する休暇、懲戒案件、報酬に関する質問)は設計上人間へ回すべきであり、エスカレーション率を自動化の失敗としてではなく、主要な品質指標として追跡すべきだ。',
+            a: '社内のヘルプデスクと人事の問い合わせは、一般に外部向けコンタクトセンターより量が少ないため、7-32Bの中規模モデル(例: Qwen3.6 27BやMistral Small 3.2 24B)は検索に基づく回答の出発点として妥当です。自社の規程と言語でテストしてください。PromptQuorumはこの用途でこれらのモデルをテストしていません。モデルの使い分けは[企業カスタマーサポート向けローカルLLM](/ja/power-local-llm/best-local-llms-customer-support-call-centers-enterprise)を参照してください。',
           },
           {
             q: '社内ヘルプデスクや人事チャットボットにはどのモデルサイズが適切か?',
@@ -1409,6 +1486,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             q: 'ITランブックは人事データと同じ厳格なアクセス制御を必要とするか?',
             a: 'はい。ITランブックには認証情報、社内ネットワークトポロジー、セキュリティ手順が含まれることが多く、人事記録のような個人データではないものの、誤った対象へ漏洩すれば攻撃地図として機能するコンテンツだ。IT知識を本質的に低リスクとして扱うのではなく、ランブックへのアクセスを役割と必要性(ITスタッフや特定のエスカレーション階層など)で範囲設定し、人事コンテンツと同じ文書レベルのアクセス制御メカニズムを使うこと。',
+          },
+          {
+            q: '人の手を借りずにボットが完了できる社内依頼はどれですか?',
+            a: '出典付きの規程の回答、ログイン本人の残日数照会、手順の説明、入力済みチケットの起票は、通常ボットだけで行えます。アクセス権、機器の発注、記録の修正、署名が必要な証明書は、裏側のシステムを変更するため人の承認を残します。',
+          },
+          {
+            q: '規程文書を使った社内の人事Botを安全に作るには?',
+            a: '最初は公開済みの規程だけを使い、個人の記録は含めません。担当者と版の日付を付けた人事専用コレクションに登録し、SSOを必須にして、グループで検索を絞り、回答ごとに出典箇所を示し、不明確または機微な質問は人事に回します。有給残日数などの個人照会は、ログイン本人の情報を使うツールで後から追加します。',
+          },
+          {
+            q: '従業員にAIと対話していると知らせる必要はありますか?',
+            a: 'EUでは、状況から明らかな場合を除き必要です。AI法第50条は2026年8月2日から適用されています。チャット画面の明確な表示で実務上は対応できます。従業員に関する判断に使う場合は、後の期限で高リスクの義務が加わります。法務部門や従業員代表に確認してください。',
+          },
+          {
+            q: '人事ヘルプデスクソフトは必要ですか、それとも自作の人事チャットボットで足りますか?',
+            a: '役割が異なります。人事ヘルプデスクソフトは案件、承認、期限、担当者を管理します。チャットボットは自社文書から質問に答えます。承認や追跡が必要な依頼は、ヘルプデスクやチケットシステムを正式な記録とし、ボットを接続してください。',
           },
         ],
       },
@@ -1422,43 +1515,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[GDPR準拠のローカルRAG(機密文書向け)](/ja/power-local-llm/local-rag-for-private-business-data) — 人事を含む、規制対象個人データに触れるあらゆるRAG展開に適用される管理策セット。',
           '[業務文書向けベストRAGツール](/ja/power-local-llm/best-rag-tools-for-business-documents-2026) — 本展開の検索層に関するRAGプラットフォーム比較。',
           '[Difyレビュー:オープンソースLLMOpsプラットフォーム](/ja/power-local-llm/dify-ai-workflow-builder-review) — 本ガイドで参照したビジュアルビルダー選択肢の1つに関するツールレベルの詳細。',
-          '[Flowiseレビュー:ビジュアルLangChainワークフロービルダー](/ja/power-local-llm/flowise-ai-visual-workflow-builder-review) — もう一方のビジュアルビルダー選択肢に関するツールレベルの詳細と現在の保守状況。',
+          '[Flowiseレビュー: ビジュアルLangChainワークフロービルダー](/ja/power-local-llm/flowise-ai-visual-workflow-builder-review) — プロジェクトが終了した理由と、既存環境への影響。',
           '[AnythingLLM vs PrivateGPT vs Open WebUI](/ja/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag) — Open WebUIのネイティブアクセス制御機能を含む比較。',
           '[Pinecone vs Weaviate vs Qdrant vs Chroma](/ja/power-local-llm/pinecone-vs-weaviate-vs-qdrant-vs-chroma) — メタデータフィルタリングされた検索層のためのベクトルデータベース比較。',
         ],
       },
     },
-    schema: {
-      '@context': 'https://schema.org',
-      '@type': 'TechArticle',
-      headline: 'ローカルLLMで社内チャットボットを構築:ITヘルプデスク・人事Botの導入(2026)',
-      description: 'セルフホストLLMで社内ITヘルプデスク・人事Botを構築:社内文書へのRAG接続、従業員単位のアクセス制御、SSO連携、ITチケット偏向率の正しい測定方法。',
-      url: 'https://www.promptquorum.com/ja/power-local-llm/enterprise-chatbot-deployment-helpdesk-hr-bots',
-      inLanguage: 'ja',
-      datePublished: '2026-09-03',
-      dateModified: '2026-09-03',
-      author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
-      publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
-      educationalLevel: 'Advanced',
-      proficiencyLevel: 'Advanced',
-      audience: { '@type': 'Audience', audienceType: '社内IT・人事担当リーダー' },
-    },
-    breadcrumbSchema: {
-      '@context': 'https://schema.org',
-      '@type': 'BreadcrumbList',
-      itemListElement: [
-        { '@type': 'ListItem', position: 1, name: 'Home', item: '[www.promptquorum.com](https://www.promptquorum.com)' },
-        { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: '[www.promptquorum.com/ja/power-local-llm](https://www.promptquorum.com/ja/power-local-llm)' },
-        { '@type': 'ListItem', position: 3, name: '社内チャットボット構築:ITヘルプデスク・人事Bot', item: '[www.promptquorum.com/ja/power-local-llm/enterprise-chatbot-deployment-helpdesk-hr-bots](https://www.promptquorum.com/ja/power-local-llm/enterprise-chatbot-deployment-helpdesk-hr-bots)' },
-      ],
-    },
   },
   zh: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-03',
-    dateModified: '2026-09-03',
-    last_full_refresh: '2026-09-03',
-    next_refresh_due: '2027-03-03',
+    dateModified: '2026-12-13',
+    last_full_refresh: '2026-12-13',
+    next_refresh_due: '2027-06-13',
     designSkin: 'hub',
     theme: 'RAG & Document Chat',
     title: '本地LLM企业内部聊天机器人部署:IT帮助台与HR机器人(2026)',
@@ -1468,9 +1537,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     metaDescription:
       '在自托管LLM上部署内部IT帮助台与HR聊天机器人:RAG连接内部文档、按员工划分访问权限、SSO集成、以及诚实测量IT工单转移率。',
     twitterDescription:
-      '自托管内部聊天机器人:IT帮助台与HR机器人。防止HR数据在员工间泄露的访问控制、SSO,以及Dify/Flowise/Open WebUI部署模式。',
+      '面向IT帮助台和人事的自托管内部聊天机器人:访问控制确保看不到他人的人事数据,支持SSO,使用Dify或Open WebUI部署。',
     affiliateDisclosure: true,
-    current_models_mentioned: ['Qwen2.5 7B', 'Qwen3.6', 'Llama 4 Scout', 'Phi-3.5 Mini 3.8B', 'Mistral 7B'],
+    current_models_mentioned: ['Qwen3.6 27B', 'Mistral Small 3.2 24B'],
     current_hardware_mentioned: ['NVIDIA RTX 4090', 'NVIDIA A100 80GB'],
     audience:
       '负责在自有基础设施上部署自托管聊天机器人、用于IT帮助台工单转移、HR政策问答及福利/年假查询的企业内部IT与HR运营负责人。',
@@ -1487,7 +1556,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       '内部rag聊天机器人sso',
     ],
     leadAnswerBlock:
-      '**内部IT帮助台与HR聊天机器人应部署在自托管LLM之上,前端使用Dify、Flowise或Open WebUI等可视化构建平台,并按员工范围限定RAG检索,通过SSO组声明(group claims)而非模型来强制访问控制。** 模型永远不决定谁能看到什么——检索层和身份提供商才决定这件事,正是这道边界阻止了一名员工的薪资或病假记录出现在同事的对话中。',
+      '**内部IT帮助台和人事聊天机器人应部署在自托管LLM上,使用Dify或Open WebUI等可视化搭建工具(Flowise已停止开发),按员工限定RAG检索范围,并通过SSO组声明而非模型来控制访问。** 谁能看到什么从不由模型决定,而由检索层和身份提供商决定;这道边界能防止一名员工的薪资或病假记录出现在同事的对话里。',
     affiliateLinks: AFFILIATE_LINKS_ZH,
     quickAnswerTop: {
       zh: {
@@ -1495,13 +1564,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         answer:
           '通过在检索层和身份层强制执行访问范围,而不是在模型提示词中执行。聊天机器人通过SSO对员工进行身份验证,身份提供商传递组/角色声明,RAG层根据这些声明过滤该会话被允许检索的文档——对于HR内容,还包括年假余额或特定HR案例文件等员工专属记录——从而让模型在架构上就无法呈现请求者本不该看到的内容。',
         bullets: [
-          '在Dify、Flowise或Open WebUI上自托管——三者均支持在自托管或网关路由的模型之上构建内部聊天应用',
+          '在Dify或Open WebUI上自托管;Flowise已归档,并于2026年8月31日终止支持',
           'SSO(OIDC/SAML)对员工进行身份验证,并将组/部门声明传入会话',
           'RAG检索按会话根据这些声明过滤——文档级别,HR数据还需行级别',
           'HR内容(薪资、病假、纪律处分)永远不离开自有基础设施发往第三方API',
           'IT帮助台转移率应以实际避免的工单数量衡量,而非聊天会话数量',
         ],
-        updatedDate: '2026-09',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -1511,7 +1580,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: '为何HR数据需要自托管', anchor: '#hr-data-sensitivity' },
       { label: '访问控制:核心要求', anchor: '#access-control' },
       { label: '连接内部知识库', anchor: '#rag-architecture' },
-      { label: '部署模式:Dify、Flowise、Open WebUI', anchor: '#deployment-pattern' },
+      { label: '部署模式:Dify、Open WebUI', anchor: '#deployment-pattern' },
+      { label: '机器人独立处理还是人工审批', anchor: '#request-routing' },
       { label: 'SSO集成', anchor: '#sso-integration' },
       { label: '正确测量IT工单转移率', anchor: '#deflection-framing' },
       { label: '常见错误', anchor: '#common-mistakes' },
@@ -1526,7 +1596,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**访问控制是架构问题,不是功能问题。** 自托管内部聊天机器人必须根据员工身份限定每个会话可检索的范围——这应在检索层和身份提供商中强制执行,而不是礼貌地要求模型配合。',
           '**HR内容比几乎任何其他内部用例都更能证明自托管的价值。** 薪酬区间、病假详情、纪律处分记录正是第三方LLM API会带来不必要处理方的那类数据。',
-          '**可视化构建平台(Dify、Flowise、Open WebUI)是搭建内部聊天应用最快的路径**,而非从零构建——具体工具细节请见各自的专门评测;本指南聚焦于内部帮助台/HR场景特有的部署模式。',
+          '**可视化搭建平台(Dify、Open WebUI)可以更快做出内部聊天应用**,无需从零开发。Flowise已于2026年停止,请勿用于新部署。',
           '**SSO是整个访问控制模型所依赖的身份边界。** 聊天机器人不应维护自己独立的用户数据库来决定谁能看什么——它应从现有身份提供商获取组/角色声明。',
           '**IT帮助台与HR问答是风险特征不同的两种工作负载。** VPN重置答错只是不便;病假政策答错则是合规与信任问题——应分别设计与测试。',
           '**转移率只有在对照实际避免的工单时才有意义**,而非对照聊天机器人使用量——应跟踪机器人处理类别的工单创建量前后对比,而非会话数。',
@@ -1534,7 +1604,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         snippetBlocks: [
           {
             type: 'one-sentence',
-            text: '使用Dify、Flowise或Open WebUI等可视化构建平台在自托管LLM上部署内部IT帮助台与HR聊天机器人,通过SSO和检索范围而非模型来强制执行按员工划分的访问控制。',
+            text: '使用Dify或Open WebUI等可视化工具在自托管LLM上部署内部IT帮助台和人事聊天机器人,通过SSO和检索范围而非模型实现按员工的访问控制。',
           },
           {
             type: 'plain-terms',
@@ -1548,8 +1618,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**访问控制层:** 在检索和身份环节强制执行,而非在模型提示词中——提示词指令不是安全边界。',
           '**最敏感的HR数据类别:** 薪资/薪酬、医疗与休假详情、纪律处分记录、绩效评估内容。',
-          '**此模式常用的SSO协议:** OpenID Connect(OIDC)和SAML——在确定架构前,先确认所用自托管构建平台的具体版本与版次支持哪些协议。',
-          '**已有成熟内部聊天应用模式的部署平台:** Dify、Flowise和Open WebUI——均可自托管,均在本站有专门深入评测。',
+          '**SSO协议:** OpenID Connect(OIDC)和SAML。Open WebUI文档支持OAuth/OIDC和受信任请求头登录;Dify在企业版中提供SAML和OIDC单点登录。',
+          '**部署平台:** Dify和Open WebUI可自托管且持续开发。[Flowise](/zh/power-local-llm/flowise-ai-visual-workflow-builder-review)已归档(2026年8月31日终止支持)。',
           '**转移率是工单量指标**,需对照同一工单类别的基准期衡量,而非会话数或满意度指标。',
         ],
       },
@@ -1594,10 +1664,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**HR机器人不是"恰好聊HR话题的聊天机器人"——它迟早会被问到员工绝不会对陌生人说的问题。** 薪资比较、休假申请背后的家庭医疗状况,或与正在进行的纪律处分程序相关的问题,都是HR机器人的日常流量,而非边缘情况。',
         items: [
           '将薪资与薪酬数据发送给第三方LLM API,等于为大多数企业内部仅限HR和直属经理接触的信息新增了一个外部处理方。',
-          '医疗与休假详情(与病假相关的申请、残障便利安排的问题)在多数隐私框架中属于特殊类别个人数据——涉及此类数据的RAG管道所需的控制措施,请见[GDPR合规本地RAG](/zh/power-local-llm/local-rag-for-private-business-data)。',
+          '请假或便利申请背后的健康信息属于GDPR第9条规定的特殊类别个人数据;RAG流水线涉及此类数据时适用的控制措施见[符合GDPR的本地RAG](/zh/power-local-llm/local-rag-for-private-business-data)。',
           '纪律处分与绩效评估记录一旦处理不当会带来直接法律风险——能检索此类内容的HR机器人需要整个部署中最严格的访问范围。',
           '将推理和检索保留在自有基础设施上,本身并不等于满足GDPR、职工代表机构共同决定要求或行业规则——它只是从数据流图中移除了一个处理方,而非履行全部义务。',
           '除合规之外的实际好处是:当内容永不离开企业基础设施时,HR团队能大幅更坦诚地决定放入知识库的内容——这正是让机器人真正有用、而非沦为一个打了折扣的FAQ页面的原因。',
+          '在欧盟,必须让员工知道自己正在与AI系统对话([AI法案第50条](https://artificialintelligenceact.eu/article/50/),自2026年8月2日起适用)。用AI对员工作出决定属于高风险用途,另有更多义务。本文不构成法律建议。',
         ],
       },
       accessControl: {
@@ -1631,15 +1702,34 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'deployment-pattern',
         title: '部署模式:可视化构建平台、范围限定的RAG与SSO',
         content:
-          '**Dify、Flowise和Open WebUI都能让你组装出模型连接、RAG检索和聊天界面构成的内部聊天应用,而无需从零编写编排层。** 以下模式在结构层面对三者都通用;工具具体的搭建方式、许可协议和当前功能状态见各自专门评测,此处不再重复。',
+          '**Dify和Open WebUI让你无需自己编写编排层,即可搭建包含模型连接、RAG检索和聊天界面的内部应用。** 上线前请核对许可证:[Open WebUI](https://docs.openwebui.com/license/)在用户超过50人时要求保留其品牌标识,除非有例外或企业许可证;[Dify](https://github.com/langgenius/dify/blob/main/LICENSE)对多租户使用或移除其标志要求商业许可证。',
         numberedItems: [
-          { title: '根据内部应用的实际需求选择构建平台,而非泛泛的功能丰富度', whyItMatters: 'Open WebUI以聊天为核心,原生具备用户组和模型访问控制,能直接映射到本用例所需的文档级别范围划分。如果机器人需要在纯问答之外调用内部工具(创建工单、查询年假余额),Dify增加了更完整的LLMOps/智能体层。Flowise是更轻量的可视化流程构建平台——选择前请查阅[Dify评测](/zh/power-local-llm/dify-ai-workflow-builder-review)和[Flowise评测](/zh/power-local-llm/flowise-ai-visual-workflow-builder-review)了解当前功能与维护状态。' },
+          { title: '根据内部应用的实际需求选择构建平台,而非泛泛的功能丰富度', whyItMatters: 'Open WebUI以聊天为主,可将模型和知识库分享给用户组,覆盖文档级范围控制。如果机器人需要调用内部工具(创建工单、查询年假余额),Dify提供工作流和智能体层。Flowise已归档,不适合新建项目,见[Dify评测](/zh/power-local-llm/dify-ai-workflow-builder-review)和[Flowise评测](/zh/power-local-llm/flowise-ai-visual-workflow-builder-review)。' },
           { title: '将模型部署在OpenAI兼容端点之后', whyItMatters: '通过vLLM或类似的OpenAI兼容服务器提供服务,可在底层模型更换时保持构建平台层的可移植性——聊天应用与模型选择保持解耦。' },
           { title: '构建两个访问范围不同的文档集合:HR和IT', whyItMatters: '切勿将HR和IT知识合并到一个共享访问策略的索引中——二者的敏感度和目标受众都不同。' },
           { title: '接入SSO(OIDC/SAML)作为身份验证层', whyItMatters: '聊天机器人不应维护自己的登录系统——它应从公司现有的身份提供商获取身份和组声明,后者是部门或角色归属的权威数据源。' },
           { title: '将组声明映射到文档级别范围,将员工ID映射到行级别范围', whyItMatters: '这一步才是真正防止跨员工数据泄露的关键——详见前文访问控制部分对双层模型的说明。' },
-          { title: '先以人工辅助(agent-assist)模式试点,再上线完全转移', whyItMatters: '在让机器人直接回答终端用户之前,应让HR/IT人员在设定期间内审核机器人的答案草稿——这与任何RAG部署中降低风险的分阶段上线方式一致。' },
+          { title: '先以人工辅助(agent-assist)模式试点,再上线完全转移', whyItMatters: '先用一部分历史工单测试机器人,再由人事和IT员工在设定期限内审核其草拟回答,之后才让它直接回复员工。' },
           { title: '记录检索日志并设置升级路径', whyItMatters: '任何RAG层无法给出可信、范围明确的来源匹配的查询,都应转交人工处理——工单或HR联系人——而不是让模型猜测。' },
+        ],
+      },
+      requestRouting: {
+        id: 'request-routing',
+        title: '哪些请求机器人可以独立完成,哪些需要人',
+        content:
+          '**让机器人独立回答和准备;凡是改变访问权限、费用、设备或人事记录的操作都由人批准。** 下表的划分是起点,请按本公司制度调整。',
+        columns: ['请求', '机器人可独立完成', '需要人工或审批'],
+        rows: [
+          { '请求': '密码重置', '机器人可独立完成': '说明步骤、启动自助流程', '需要人工或审批': '身份验证失败、管理员账户锁定' },
+          { '请求': '权限申请', '机器人可独立完成': '收集信息、创建工单', '需要人工或审批': '系统负责人审批' },
+          { '请求': '笔记本电脑申领', '机器人可独立完成': '核对制度、预填申请', '需要人工或审批': '经理和预算审批' },
+          { '请求': '人事证明', '机器人可独立完成': '按模板起草', '需要人工或审批': '人事核对并签字' },
+          { '请求': '年假余额或更正', '机器人可独立完成': '查询当前登录员工余额', '需要人工或审批': '任何记录更正' },
+        ],
+        items: [
+          '转交工单系统时附上完整对话,员工无需重复提问。',
+          '机器人可放在Microsoft Teams、Slack或内网中,但每个渠道都必须把经过验证的SSO身份传给检索层。',
+          '每份制度文件都应有负责人和版本日期,并从索引中移除旧版本,避免机器人引用过时规定。',
         ],
       },
       ssoIntegration: {
@@ -1648,7 +1738,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**对内部机器人而言,SSO不是可有可无的便利功能——它是整个访问控制模型赖以建立的身份边界。** 没有它,聊天机器人要么无法可靠地知道是谁在提问,要么就要维护一套与真实系统必然逐渐脱节的第二套并行身份系统。',
         items: [
-          'OpenID Connect(OIDC)和SAML是将自托管聊天应用连接到企业身份提供商(Okta、Azure AD/Entra ID、Google Workspace等)常用的两种协议——支持哪些协议、集成深度如何,因构建平台和版次而异,规划项目前请先在具体版本中确认当前支持情况。',
+          'OpenID Connect(OIDC)和SAML是将聊天应用接入Okta、Microsoft Entra ID或Google Workspace等身份提供商的常用协议。[Open WebUI](https://docs.openwebui.com/features/authentication-access/auth/sso/)文档记载OIDC(一次一个提供商)及基于声明的组同步,未记载SAML;[Dify企业版](https://enterprise-docs.dify.ai/en/3.3.x/administer/sso/introduction)文档记载Web应用支持SAML和OIDC。',
           '身份提供商应是组和部门归属的唯一权威数据源——聊天机器人应在会话开始时读取这些声明,而不是维护一份重复的名单。',
           '会话级声明(部门、雇佣类型、职级、地区)决定该会话的RAG层被允许查询哪些文档集合,如访问控制部分所述。',
           '对于任何个人数据查询(年假余额、福利状态),机器人调用的工具必须从已认证的SSO会话令牌获取员工ID,而绝不能从用户在聊天中输入的文本获取——这样用户就无法通过输入他人ID来检索对方记录。',
@@ -1690,6 +1780,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[SAML 2.0规范,OASIS](https://www.oasis-open.org/standard/saml/) — 企业环境中常用的另一种SSO协议。',
           '[Open WebUI文档](https://docs.openwebui.com/) — 部署模式中参考的用户组与模型访问控制功能。',
           '[vLLM文档](https://docs.vllm.ai/) — 模型连接步骤中参考的OpenAI兼容服务层。',
+          '[Open WebUI SSO文档](https://docs.openwebui.com/features/authentication-access/auth/sso/)及[许可证](https://docs.openwebui.com/license/):登录方式和品牌条款。',
+          '[Dify企业版SSO文档](https://enterprise-docs.dify.ai/en/3.3.x/administer/sso/introduction)及[Dify许可证](https://github.com/langgenius/dify/blob/main/LICENSE):单点登录和商业许可条件。',
+          '[Flowise代码仓库](https://github.com/FlowiseAI/Flowise):项目归档状态。',
+          '[欧盟AI法案第50条](https://artificialintelligenceact.eu/article/50/):告知用户正在与AI交互的义务。',
         ],
       },
       faq: {
@@ -1702,7 +1796,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Dify、Flowise或Open WebUI能自行强制执行这种访问控制吗?',
-            a: 'Open WebUI原生具备用户组和模型访问控制功能,能很好地映射到文档级别范围划分。Dify和Flowise提供了工作流/编排层,你需要在此基础上自行构建检索过滤和身份声明逻辑;本指南所述的按员工行级别过滤,是你在平台的RAG和身份集成之上自行配置的内容,而非针对每种边缘情况都开箱即用的完整功能——请对照[Dify评测](/zh/power-local-llm/dify-ai-workflow-builder-review)和[Flowise评测](/zh/power-local-llm/flowise-ai-visual-workflow-builder-review)核实你所用自托管版本的当前能力。',
+            a: 'Open WebUI可将模型和知识库分享给用户组,覆盖文档级范围。Dify提供工作流层,你可在其中构建检索过滤。按员工的记录级过滤需要自行实现,通常做成从服务器端会话获取身份的工具。Flowise已归档,请勿用于新部署。请在所用版本中核实行为,参见[Dify评测](/zh/power-local-llm/dify-ai-workflow-builder-review)。',
           },
           {
             q: '为什么HR聊天机器人数据应远离第三方云LLM API?',
@@ -1722,7 +1816,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'HR聊天机器人应该完全自动化回答,还是应该始终有人工参与?',
-            a: '大多数HR部署应从人工辅助(agent-assist)开始——机器人起草带政策引用的回答,由HR团队成员在送达员工前审核——只有对风险最低、定义最明确的类别(常规年假余额查询、标准政策FAQ)才扩展到直接自助服务。敏感类别(涉及医疗状况的休假、纪律处分、薪酬问题)在设计上应转交人工,并将升级率作为主要质量指标来跟踪,而不是将其视为自动化的失败。',
+            a: '内部帮助台和人事请求量通常低于对外联络中心,因此7-32B的中等模型(例如Qwen3.6 27B或Mistral Small 3.2 24B)是基于检索回答的合理起点。请用本公司制度和语言测试;PromptQuorum未针对此用途测试过这些模型。模型分层见[企业客服本地LLM](/zh/power-local-llm/best-local-llms-customer-support-call-centers-enterprise)。',
           },
           {
             q: '内部帮助台或HR聊天机器人适合什么模型规模?',
@@ -1731,6 +1825,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             q: 'IT操作手册是否需要与HR数据同等严格的访问控制?',
             a: '是的。IT操作手册常包含凭据、内部网络拓扑或安全流程——即使不属于HR记录那样的个人数据,一旦泄露给错误的受众,这类内容也会成为攻击地图。应按角色和需要(如IT人员和特定升级层级)限定操作手册的访问范围,使用与HR内容相同的文档级别访问控制机制,而不是把IT知识默认视为低风险。',
+          },
+          {
+            q: '哪些内部请求机器人无需人工即可完成?',
+            a: '带出处回答制度问题、查询当前登录员工本人的余额、说明步骤、创建预填工单,通常可以独立完成。访问权限、设备订购、记录更正和需签字的证明应保留人工审批,因为它们会改变后台系统。',
+          },
+          {
+            q: '如何安全地基于制度文件搭建内部人事问答机器人?',
+            a: '先只使用已发布的制度,不含个人记录。放入单独的人事文档集,注明负责人和版本日期;强制SSO,按用户组过滤检索,每条回答显示出处段落,不明确或敏感的问题转给人事。年假余额等个人查询之后再加,通过使用登录身份的工具实现。',
+          },
+          {
+            q: '需要告知员工他们在与AI对话吗?',
+            a: '在欧盟需要,除非从情境中显而易见:AI法案第50条自2026年8月2日起适用。在聊天窗口中清楚提示即可满足实际需要。如果系统用于对员工作出决定,高风险义务将按更晚的时间表适用。请向法务和员工代表核实。',
+          },
+          {
+            q: '需要人事帮助台软件,还是自建人事聊天机器人就够了?',
+            a: '两者分工不同。人事帮助台软件管理案件、审批、期限和经办人;聊天机器人根据你的文件回答问题。需要审批或跟进的请求,应以帮助台或工单系统为正式记录,并让机器人与之对接。',
           },
         ],
       },
@@ -1744,43 +1854,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[面向敏感文档的GDPR合规本地RAG](/zh/power-local-llm/local-rag-for-private-business-data) — 适用于任何涉及受监管个人数据的RAG部署(含HR)的控制措施集合。',
           '[业务文档最佳RAG工具](/zh/power-local-llm/best-rag-tools-for-business-documents-2026) — 本部署检索层所需的RAG平台比较。',
           '[Dify评测:开源LLMOps平台](/zh/power-local-llm/dify-ai-workflow-builder-review) — 本指南所引用的一款可视化构建平台的工具层面详情。',
-          '[Flowise评测:可视化LangChain工作流构建平台](/zh/power-local-llm/flowise-ai-visual-workflow-builder-review) — 另一款可视化构建平台的工具详情与当前维护状态。',
+          '[Flowise评测:可视化LangChain工作流搭建器](/zh/power-local-llm/flowise-ai-visual-workflow-builder-review):项目为何停止,以及对现有部署意味着什么。',
           '[AnythingLLM vs PrivateGPT vs Open WebUI](/zh/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag) — 包含Open WebUI原生访问控制功能的比较。',
           '[Pinecone vs Weaviate vs Qdrant vs Chroma](/zh/power-local-llm/pinecone-vs-weaviate-vs-qdrant-vs-chroma) — 用于元数据过滤检索层的向量数据库比较。',
         ],
       },
     },
-    schema: {
-      '@context': 'https://schema.org',
-      '@type': 'TechArticle',
-      headline: '本地LLM企业内部聊天机器人部署:IT帮助台与HR机器人(2026)',
-      description: '在自托管LLM上部署内部IT帮助台与HR聊天机器人:RAG连接内部文档、按员工划分访问权限、SSO集成、以及诚实测量IT工单转移率。',
-      url: 'https://www.promptquorum.com/zh/power-local-llm/enterprise-chatbot-deployment-helpdesk-hr-bots',
-      inLanguage: 'zh',
-      datePublished: '2026-09-03',
-      dateModified: '2026-09-03',
-      author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
-      publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
-      educationalLevel: 'Advanced',
-      proficiencyLevel: 'Advanced',
-      audience: { '@type': 'Audience', audienceType: '企业内部IT与HR运营负责人' },
-    },
-    breadcrumbSchema: {
-      '@context': 'https://schema.org',
-      '@type': 'BreadcrumbList',
-      itemListElement: [
-        { '@type': 'ListItem', position: 1, name: 'Home', item: '[www.promptquorum.com](https://www.promptquorum.com)' },
-        { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: '[www.promptquorum.com/zh/power-local-llm](https://www.promptquorum.com/zh/power-local-llm)' },
-        { '@type': 'ListItem', position: 3, name: '内部聊天机器人部署:IT帮助台与HR机器人', item: '[www.promptquorum.com/zh/power-local-llm/enterprise-chatbot-deployment-helpdesk-hr-bots](https://www.promptquorum.com/zh/power-local-llm/enterprise-chatbot-deployment-helpdesk-hr-bots)' },
-      ],
-    },
   },
   es: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-03',
-    dateModified: '2026-09-03',
-    last_full_refresh: '2026-09-03',
-    next_refresh_due: '2027-03-03',
+    dateModified: '2026-12-13',
+    last_full_refresh: '2026-12-13',
+    next_refresh_due: '2027-06-13',
     designSkin: 'hub',
     theme: 'RAG & Document Chat',
     title: 'Chatbots internos con LLM locales: helpdesk de IT y bots de RR. HH. (2026)',
@@ -1790,9 +1876,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     metaDescription:
       'Chatbots internos de helpdesk de IT y RR. HH. sobre LLM locales: RAG sobre documentos internos, control de acceso por empleado, integración SSO y medición honesta de la desviación de tickets.',
     twitterDescription:
-      'Chatbots internos autoalojados para IT y RR. HH.: control de acceso para que ningún dato de RR. HH. se filtre entre empleados, SSO, y despliegue con Dify/Flowise/Open WebUI.',
+      'Chatbots internos autoalojados para helpdesk de TI y RR. HH.: control de acceso para que nadie vea datos de otro empleado, SSO y Dify u Open WebUI.',
     affiliateDisclosure: true,
-    current_models_mentioned: ['Qwen2.5 7B', 'Qwen3.6', 'Llama 4 Scout', 'Phi-3.5 Mini 3.8B', 'Mistral 7B'],
+    current_models_mentioned: ['Qwen3.6 27B', 'Mistral Small 3.2 24B'],
     current_hardware_mentioned: ['NVIDIA RTX 4090', 'NVIDIA A100 80GB'],
     audience:
       'Responsables internos de IT y RR. HH. que despliegan chatbots autoalojados para desvío de tickets de helpdesk, preguntas sobre políticas de RR. HH. y consultas de beneficios/vacaciones.',
@@ -1809,7 +1895,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'chatbot rag interno sso',
     ],
     leadAnswerBlock:
-      '**Despliega los chatbots internos de helpdesk de IT y RR. HH. sobre un LLM autoalojado, detrás de una plataforma visual (Dify, Flowise u Open WebUI), con RAG delimitado por empleado y acceso aplicado mediante claims de grupo SSO — nunca a través del modelo.** El modelo nunca decide quién puede ver qué; eso lo hacen la capa de recuperación y el proveedor de identidad, y esa frontera es lo que impide que el salario o la baja médica de un empleado aparezca en el chat de un compañero.',
+      '**Despliega chatbots internos de helpdesk de TI y RR. HH. sobre un LLM autoalojado con un constructor visual como Dify u Open WebUI (Flowise está descontinuado), con RAG limitado por empleado y acceso controlado mediante los claims de grupo del SSO, no mediante el modelo.** El modelo nunca decide quién ve qué; lo hacen la capa de recuperación y el proveedor de identidad, y ese límite evita que el salario o la baja médica de un empleado aparezcan en el chat de un compañero.',
     affiliateLinks: AFFILIATE_LINKS_ES,
     quickAnswerTop: {
       es: {
@@ -1817,13 +1903,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         answer:
           'Aplicando el alcance de acceso en las capas de recuperación e identidad, nunca en el prompt del modelo. El chatbot autentica al empleado vía SSO, el proveedor de identidad transmite claims de grupo/rol, y la capa RAG filtra qué documentos —y en el caso de RR. HH., qué registros específicos del empleado, como su saldo de vacaciones o un expediente concreto— puede siquiera recuperar esa sesión. Así, el modelo es incapaz, por arquitectura, de mostrar contenido que el solicitante nunca tuvo permiso de ver.',
         bullets: [
-          'Autoalojamiento en Dify, Flowise u Open WebUI — los tres permiten construir una app de chat interna sobre un modelo autoalojado o enrutado por gateway',
+          'Autoaloja en Dify u Open WebUI; Flowise está archivado y su soporte terminó el 31 de agosto de 2026',
           'El SSO (OIDC/SAML) autentica al empleado y transmite claims de grupo/departamento a la sesión',
           'La recuperación RAG se filtra por sesión según esos claims — a nivel documento y, en RR. HH., a nivel registro',
           'El contenido de RR. HH. (salario, baja médica, disciplinario) nunca sale de tu infraestructura hacia una API de terceros',
           'La desviación del helpdesk de IT se mide por el volumen de tickets realmente evitados, no por el número de sesiones de chat',
         ],
-        updatedDate: '2026-09',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -1833,7 +1919,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Por qué los datos de RR. HH. necesitan autoalojamiento', anchor: '#hr-data-sensitivity' },
       { label: 'Control de acceso: el requisito central', anchor: '#access-control' },
       { label: 'Conexión con bases de conocimiento internas', anchor: '#rag-architecture' },
-      { label: 'Patrón de despliegue: Dify, Flowise, Open WebUI', anchor: '#deployment-pattern' },
+      { label: 'Patrón de despliegue: Dify, Open WebUI', anchor: '#deployment-pattern' },
+      { label: 'Bot solo o aprobación', anchor: '#request-routing' },
       { label: 'Integración SSO', anchor: '#sso-integration' },
       { label: 'Medir con honestidad la desviación de tickets', anchor: '#deflection-framing' },
       { label: 'Errores comunes', anchor: '#common-mistakes' },
@@ -1848,7 +1935,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**El control de acceso es arquitectura, no una funcionalidad.** Un chatbot interno autoalojado debe delimitar lo que cada sesión puede recuperar según la identidad del empleado — aplicado en la capa de recuperación y el proveedor de identidad, nunca pidiéndoselo amablemente al modelo.',
           '**Los contenidos de RR. HH. son un argumento aún más fuerte para autoalojar que casi cualquier otro caso de uso interno.** Bandas salariales, detalles médicos o de baja, y expedientes disciplinarios son exactamente los datos para los que una API de LLM de terceros añade un procesador innecesario.',
-          '**Las plataformas de construcción visual (Dify, Flowise, Open WebUI) son el camino más rápido a una app de chat interna**, no un proyecto desde cero — consulta las reseñas dedicadas para el detalle de cada herramienta; esta guía cubre el patrón de despliegue específico para helpdesk/RR. HH. internos.',
+          '**Las plataformas visuales (Dify, Open WebUI) son un camino más rápido a una app de chat interna**, sin desarrollar desde cero. Flowise se descontinuó en 2026: no inicies un despliegue nuevo sobre él.',
           '**El SSO es la frontera de identidad de la que depende todo el modelo de control de acceso.** El chatbot nunca debe mantener su propia base de usuarios separada para decidir quién ve qué — debe consumir claims de grupo/rol del proveedor de identidad existente.',
           '**El helpdesk de IT y las preguntas de RR. HH. son cargas distintas con perfiles de riesgo distintos.** Una respuesta incorrecta sobre un reseteo de VPN es una molestia; una respuesta incorrecta sobre la política de baja médica es un problema de cumplimiento y de confianza — diséñalos y pruébalos por separado.',
           '**La tasa de desviación solo tiene sentido medida contra tickets realmente evitados**, no contra el volumen de uso del chatbot — sigue los recuentos de creación de tickets antes/después para las categorías que atiende el bot, no el número de sesiones.',
@@ -1856,7 +1943,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         snippetBlocks: [
           {
             type: 'one-sentence',
-            text: 'Despliega chatbots internos de helpdesk de IT y RR. HH. sobre un LLM autoalojado con una plataforma visual como Dify, Flowise u Open WebUI, aplicando el control de acceso por empleado mediante SSO y el alcance de recuperación en lugar del modelo.',
+            text: 'Despliega chatbots internos de helpdesk de TI y RR. HH. sobre un LLM autoalojado con un constructor visual como Dify u Open WebUI, con control de acceso por empleado mediante SSO y alcance de recuperación, no mediante el modelo.',
           },
           {
             type: 'plain-terms',
@@ -1870,8 +1957,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Capa de control de acceso:** se aplica en la recuperación y la identidad, no en el prompt del modelo — una instrucción de prompt no es una frontera de seguridad.',
           '**Categorías de datos de RR. HH. más sensibles:** salario/compensación, detalles médicos y de baja, expedientes disciplinarios y evaluaciones de desempeño.',
-          '**Protocolos SSO habituales para este patrón:** OpenID Connect (OIDC) y SAML — confirma qué soporta tu versión y edición concreta de la plataforma autoalojada antes de fijar la arquitectura.',
-          '**Plataformas de despliegue con un patrón activo de app de chat interna:** Dify, Flowise y Open WebUI — todas autoalojables, todas reseñadas en profundidad en otra parte de este sitio.',
+          '**Protocolos SSO:** OpenID Connect (OIDC) y SAML. Open WebUI documenta el inicio de sesión OAuth/OIDC y por cabecera de confianza; Dify ofrece SSO SAML y OIDC en su edición Enterprise.',
+          '**Plataformas de despliegue:** Dify y Open WebUI se pueden autoalojar y se desarrollan activamente. [Flowise](/es/power-local-llm/flowise-ai-visual-workflow-builder-review) está archivado (fin de soporte el 31 de agosto de 2026).',
           '**La desviación es una métrica de volumen de tickets**, medida contra un período de referencia de la misma categoría de ticket, no una métrica de sesiones o satisfacción.',
         ],
       },
@@ -1916,10 +2003,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Un chatbot de RR. HH. no es "un chatbot que casualmente habla de RR. HH." — tarde o temprano recibirá una pregunta que un empleado nunca le diría a un extraño.** Comparaciones de salario, una situación médica familiar detrás de una solicitud de baja, o una pregunta motivada por un proceso disciplinario en curso son tráfico normal de un bot de RR. HH., no casos límite.',
         items: [
           'Enviar datos de salario y compensación a una API de LLM de terceros añade un procesador externo para información que la mayoría de empresas restringe internamente a RR. HH. y a los managers directos.',
-          'Los detalles médicos y de baja (una solicitud vinculada a una baja médica, una pregunta sobre adaptación por discapacidad) son categorías especiales de datos personales en la mayoría de marcos de privacidad — consulta [RAG local conforme al RGPD](/es/power-local-llm/local-rag-for-private-business-data) para el conjunto de controles que aplica cuando cualquier pipeline RAG toca esta categoría.',
+          'Los datos de salud detrás de una solicitud de baja o de adaptación son categorías especiales según el artículo 9 del RGPD; consulta el [RAG local conforme al RGPD](/es/power-local-llm/local-rag-for-private-business-data) para los controles aplicables cuando un pipeline RAG los toca.',
           'Los expedientes disciplinarios y de evaluación de desempeño conllevan exposición legal directa si se gestionan mal — un chatbot de RR. HH. capaz de recuperar este contenido necesita el alcance de acceso más estricto de todo el despliegue.',
           'Mantener la inferencia y la recuperación en infraestructura propia no basta por sí solo para cumplir el RGPD, los requisitos de codeterminación del comité de empresa o las normas sectoriales — retira un procesador del mapa de flujo de datos, no todas las obligaciones.',
           'El beneficio práctico más allá del cumplimiento: los equipos de RR. HH. pueden ser mucho más francos sobre qué contenido incluir en la base de conocimiento cuando este nunca sale de la infraestructura de la empresa — eso es lo que hace al bot realmente útil en vez de una FAQ aguada.',
+          'En la UE hay que informar a los empleados de que hablan con un sistema de IA ([artículo 50 del Reglamento de IA](https://artificialintelligenceact.eu/article/50/), aplicable desde el 2 de agosto de 2026). Usar IA para decidir sobre empleados es un uso de alto riesgo con más obligaciones. No es asesoramiento legal.',
         ],
       },
       accessControl: {
@@ -1953,15 +2041,34 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'deployment-pattern',
         title: 'Patrón de despliegue: constructor visual, RAG delimitado y SSO',
         content:
-          '**Dify, Flowise y Open WebUI permiten cada uno ensamblar una app de chat interna — conexión al modelo, recuperación RAG e interfaz de chat — sin escribir la capa de orquestación desde cero.** El patrón siguiente es, a nivel estructural, el mismo en los tres; la configuración específica de cada herramienta, la licencia y el estado actual de funcionalidades se cubren en las reseñas dedicadas, no aquí.',
+          '**Dify y Open WebUI permiten montar una app de chat interna — conexión al modelo, recuperación RAG e interfaz — sin escribir la orquestación por tu cuenta.** Revisa la licencia antes del despliegue: [Open WebUI](https://docs.openwebui.com/license/) exige mantener su marca con más de 50 usuarios, salvo excepción o licencia Enterprise, y [Dify](https://github.com/langgenius/dify/blob/main/LICENSE) exige licencia comercial para uso multiinquilino o para quitar su logotipo.',
         numberedItems: [
-          { title: 'Elige el constructor según las necesidades de tu app interna, no por capacidad general', whyItMatters: 'Open WebUI está orientado al chat y trae de fábrica grupos de usuarios y control de acceso a modelos, lo que se traduce directamente en el alcance a nivel documento que necesita este caso de uso. Dify añade una capa LLMOps/agentes más completa si el bot necesita invocar herramientas internas (crear un ticket, consultar el saldo de vacaciones) más allá de un simple Q&A. Flowise es un constructor de flujos visual más ligero — consulta la [reseña de Dify](/es/power-local-llm/dify-ai-workflow-builder-review) y la [reseña de Flowise](/es/power-local-llm/flowise-ai-visual-workflow-builder-review) para el estado actual de funcionalidades y mantenimiento antes de elegir.' },
+          { title: 'Elige el constructor según las necesidades de tu app interna, no por capacidad general', whyItMatters: 'Open WebUI está centrado en el chat y permite compartir modelos y bases de conocimiento con grupos de usuarios, lo que cubre el nivel de documento. Dify añade flujos y agentes si el bot debe llamar herramientas internas (crear un ticket, consultar vacaciones). Flowise está archivado y no es opción para un proyecto nuevo; consulta la [reseña de Dify](/es/power-local-llm/dify-ai-workflow-builder-review) y la [reseña de Flowise](/es/power-local-llm/flowise-ai-visual-workflow-builder-review).' },
           { title: 'Levanta el modelo detrás de un endpoint compatible con OpenAI', whyItMatters: 'Servir a través de vLLM o un servidor compatible con OpenAI similar mantiene portable la capa del constructor si cambia el modelo subyacente — la app de chat y la elección de modelo quedan desacopladas.' },
           { title: 'Construye dos colecciones de documentos con alcances distintos: RR. HH. e IT', whyItMatters: 'Nunca combines el conocimiento de RR. HH. e IT en un solo índice con una única política de acceso — tienen sensibilidad y público objetivo distintos.' },
           { title: 'Conecta el SSO (OIDC/SAML) como capa de autenticación', whyItMatters: 'El chatbot no debería mantener su propio sistema de login — debe consumir identidad y claims de grupo del proveedor de identidad existente de la empresa, la fuente de verdad de a qué departamento o rol pertenece cada persona.' },
           { title: 'Mapea los claims de grupo al alcance a nivel documento, y el ID del empleado al alcance a nivel registro', whyItMatters: 'Este es el paso que realmente impide la exposición de datos entre empleados — ver la sección de Control de acceso arriba para el modelo de dos capas en detalle.' },
-          { title: 'Pilota con agent-assist antes de la desviación completa', whyItMatters: 'Haz que personal de RR. HH./IT revise los borradores de respuesta del bot durante un período definido antes de dejarlo responder directamente a los usuarios finales — el mismo despliegue gradual que reduce el riesgo en cualquier implementación RAG.' },
+          { title: 'Pilota con agent-assist antes de la desviación completa', whyItMatters: 'Prueba primero el bot con una muestra de tickets antiguos y después haz que RR. HH. y TI revisen sus borradores durante un periodo definido antes de que responda directamente a los empleados.' },
           { title: 'Registra las recuperaciones y define una vía de escalado', whyItMatters: 'Cualquier consulta que la capa RAG no pueda responder con una coincidencia de fuente fiable y delimitada debería enrutarse a una persona — un ticket de helpdesk o un contacto de RR. HH. — en lugar de dejar que el modelo adivine.' },
+        ],
+      },
+      requestRouting: {
+        id: 'request-routing',
+        title: 'Qué puede terminar el bot solo y qué necesita una persona',
+        content:
+          '**Deja que el bot responda y prepare por sí solo; que una persona apruebe todo lo que cambie accesos, dinero, equipos o un expediente de personal.** El reparto siguiente es un punto de partida para ajustar a tus políticas.',
+        columns: ['Solicitud', 'El bot solo', 'Requiere persona o aprobación'],
+        rows: [
+          { 'Solicitud': 'Restablecer contraseña', 'El bot solo': 'Explicar pasos, iniciar el autoservicio', 'Requiere persona o aprobación': 'Fallo de verificación de identidad, cuentas admin bloqueadas' },
+          { 'Solicitud': 'Solicitud de acceso', 'El bot solo': 'Recoger datos, abrir el ticket', 'Requiere persona o aprobación': 'Aprobación del responsable del sistema' },
+          { 'Solicitud': 'Pedido de portátil', 'El bot solo': 'Revisar la política, rellenar la solicitud', 'Requiere persona o aprobación': 'Aprobación del jefe y del presupuesto' },
+          { 'Solicitud': 'Certificado de RR. HH.', 'El bot solo': 'Redactar desde una plantilla', 'Requiere persona o aprobación': 'RR. HH. revisa y firma' },
+          { 'Solicitud': 'Saldo o corrección de vacaciones', 'El bot solo': 'Consultar el saldo de quien inició sesión', 'Requiere persona o aprobación': 'Cualquier corrección del registro' },
+        ],
+        items: [
+          'Traspasa al sistema de tickets la conversación completa, para que el empleado no tenga que repetir la pregunta.',
+          'El bot puede ofrecerse en Microsoft Teams, Slack o la intranet, pero cada canal debe pasar una identidad SSO verificada a la capa de recuperación.',
+          'Asigna a cada documento de política un responsable y una fecha de versión, y retira del índice las versiones sustituidas.',
         ],
       },
       ssoIntegration: {
@@ -1970,7 +2077,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**El SSO no es una funcionalidad de comodidad opcional para un bot interno — es la frontera de identidad sobre la que se construye todo el modelo de control de acceso.** Sin él, el chatbot o bien no tiene forma fiable de saber quién pregunta, o mantiene un segundo sistema de identidad paralelo que inevitablemente se desincroniza del real.',
         items: [
-          'OpenID Connect (OIDC) y SAML son los dos protocolos habituales para conectar una app de chat autoalojada con un proveedor de identidad corporativo (Okta, Azure AD/Entra ID, Google Workspace y similares) — qué protocolos y con qué profundidad de integración varía según la plataforma de construcción y la edición, así que confirma el soporte actual directamente en tu versión concreta antes de acotar el proyecto.',
+          'OpenID Connect (OIDC) y SAML son los protocolos habituales para conectar una app de chat con un proveedor de identidad como Okta, Microsoft Entra ID o Google Workspace. [Open WebUI](https://docs.openwebui.com/features/authentication-access/auth/sso/) documenta OIDC (un proveedor a la vez) con sincronización de grupos desde claims, no SAML; [Dify Enterprise](https://enterprise-docs.dify.ai/en/3.3.x/administer/sso/introduction) documenta SAML y OIDC para apps web.',
           'El proveedor de identidad debe ser la única fuente de verdad para la pertenencia a grupos y departamentos — el chatbot lee esos claims al iniciar la sesión en lugar de mantener un directorio duplicado.',
           'Los claims a nivel de sesión (departamento, tipo de contrato, antigüedad, región) determinan qué colecciones de documentos puede consultar la capa RAG para esa sesión, tal como se describe en la sección de Control de acceso.',
           'Para cualquier consulta de datos personales (saldo de vacaciones, estado de beneficios), la herramienta que invoca el bot debe tomar el ID del empleado del token de sesión SSO autenticado — nunca de texto escrito por el usuario en el chat — para que nadie pueda escribir el ID de otra persona y recuperar su registro.',
@@ -2012,6 +2119,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Especificación SAML 2.0, OASIS](https://www.oasis-open.org/standard/saml/) — el protocolo SSO alternativo de uso común en el entorno empresarial.',
           '[Documentación de Open WebUI](https://docs.openwebui.com/) — funcionalidades de grupos de usuarios y control de acceso a modelos referenciadas para el patrón de despliegue.',
           '[Documentación de vLLM](https://docs.vllm.ai/) — capa de servicio compatible con OpenAI referenciada para el paso de conexión al modelo.',
+          '[Documentación SSO de Open WebUI](https://docs.openwebui.com/features/authentication-access/auth/sso/) y [licencia](https://docs.openwebui.com/license/): opciones de acceso y condiciones de marca.',
+          '[Documentación SSO de Dify Enterprise](https://enterprise-docs.dify.ai/en/3.3.x/administer/sso/introduction) y [licencia de Dify](https://github.com/langgenius/dify/blob/main/LICENSE): inicio de sesión único y condiciones de licencia comercial.',
+          '[Repositorio de Flowise](https://github.com/FlowiseAI/Flowise): estado del proyecto archivado.',
+          '[Reglamento de IA, artículo 50](https://artificialintelligenceact.eu/article/50/): obligación de informar de que se interactúa con una IA.',
         ],
       },
       faq: {
@@ -2024,7 +2135,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '¿Pueden Dify, Flowise u Open WebUI aplicar este control de acceso por sí solos?',
-            a: 'Open WebUI cuenta con funcionalidades nativas de grupos de usuarios y control de acceso a modelos que encajan bien con el alcance a nivel documento. Dify y Flowise proporcionan la capa de workflow/orquestación sobre la que tú construyes la lógica de filtrado de recuperación y claims de identidad; el filtrado a nivel registro por empleado descrito en esta guía es algo que configuras sobre la integración RAG e identidad de la plataforma, no una funcionalidad que llega ya construida para cada caso límite — verifica las capacidades actuales de tu versión autoalojada concreta frente a la [reseña de Dify](/es/power-local-llm/dify-ai-workflow-builder-review) y la [reseña de Flowise](/es/power-local-llm/flowise-ai-visual-workflow-builder-review).',
+            a: 'Open WebUI permite compartir modelos y bases de conocimiento con grupos, lo que cubre el nivel de documento. Dify aporta la capa de flujos donde construyes el filtrado de la recuperación. El filtrado por empleado a nivel de registro lo desarrollas tú, normalmente como una herramienta que toma la identidad de la sesión en el servidor. Flowise está archivado: no construyas sobre él un despliegue nuevo. Comprueba el comportamiento en tu versión; consulta la [reseña de Dify](/es/power-local-llm/dify-ai-workflow-builder-review).',
           },
           {
             q: '¿Por qué deberían los datos de un chatbot de RR. HH. mantenerse fuera de una API de LLM en la nube de terceros?',
@@ -2044,7 +2155,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '¿Debería un chatbot de RR. HH. automatizar por completo las respuestas, o siempre debería intervenir una persona?',
-            a: 'La mayoría de despliegues de RR. HH. deberían empezar con agent-assist — el bot redacta una respuesta con cita de política, y un miembro del equipo de RR. HH. la revisa antes de que llegue al empleado — y expandirse a autoservicio directo solo para las categorías de menor riesgo y mejor definidas (consulta general de saldo de vacaciones, FAQ de política estándar). Las categorías sensibles (baja por una situación médica, asuntos disciplinarios, preguntas de compensación) deberían derivarse a una persona por diseño, con la tasa de escalado seguida como métrica de calidad principal en lugar de tratarse como un fallo de la automatización.',
+            a: 'El tráfico interno de helpdesk y RR. HH. suele ser menor que el de un centro de contacto externo. Un modelo medio de 7-32B, por ejemplo Qwen3.6 27B o Mistral Small 3.2 24B, es un punto de partida razonable para respuestas basadas en recuperación. Pruébalo con tus documentos e idiomas; PromptQuorum no ha probado estos modelos para este uso. Consulta los [LLM locales para soporte al cliente empresarial](/es/power-local-llm/best-local-llms-customer-support-call-centers-enterprise).',
           },
           {
             q: '¿Qué tamaño de modelo es adecuado para un chatbot interno de helpdesk o RR. HH.?',
@@ -2053,6 +2164,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             q: '¿Necesitan los manuales de IT el mismo rigor de control de acceso que los datos de RR. HH.?',
             a: 'Sí. Los manuales de IT suelen contener credenciales, topología de red interna o procedimientos de seguridad — contenido que funciona como mapa para un atacante si se filtra al público equivocado, aunque no sea dato personal en el sentido de los registros de RR. HH. Delimita el acceso a los manuales por rol y necesidad (p. ej., personal de IT y niveles de escalado específicos) con el mismo mecanismo de control de acceso a nivel documento que usas para el contenido de RR. HH., en lugar de tratar el conocimiento de IT como inherentemente de menor riesgo.',
+          },
+          {
+            q: '¿Qué solicitudes internas puede completar el bot sin intervención humana?',
+            a: 'Responder preguntas de política con su fuente, consultar el saldo del propio empleado conectado, explicar pasos y abrir un ticket ya rellenado suelen poder hacerse solos. Los permisos, pedidos de equipos, correcciones de registros y certificados firmados mantienen aprobación humana porque cambian un sistema.',
+          },
+          {
+            q: '¿Cómo crear con seguridad un bot interno de RR. HH. sobre documentos de política?',
+            a: 'Empieza solo con políticas publicadas, sin expedientes personales. Indéxalas en una colección de RR. HH. propia con responsable y fecha de versión, exige SSO, filtra por grupo, muestra el pasaje fuente en cada respuesta y deriva a RR. HH. las preguntas dudosas o sensibles. Las consultas personales llegan después, con una herramienta que use la identidad conectada.',
+          },
+          {
+            q: '¿Hay que avisar a los empleados de que hablan con una IA?',
+            a: 'En la UE sí, salvo que sea evidente por el contexto: el artículo 50 del Reglamento de IA se aplica desde el 2 de agosto de 2026. Un aviso claro en la ventana de chat cubre el caso práctico. Si el sistema se usa para decidir sobre empleados, hay obligaciones de alto riesgo con un calendario posterior. Consúltalo con el área legal y la representación de los trabajadores.',
+          },
+          {
+            q: '¿Hace falta un software de helpdesk de RR. HH. o basta un chatbot propio?',
+            a: 'Cumplen funciones distintas. El software de helpdesk de RR. HH. gestiona casos, aprobaciones, plazos y responsables. Un chatbot responde preguntas a partir de tus documentos. Si las solicitudes requieren aprobación o seguimiento, deja el sistema de tickets como registro y conecta el bot a él.',
           },
         ],
       },
@@ -2066,43 +2193,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[RAG local conforme al RGPD para documentos sensibles](/es/power-local-llm/local-rag-for-private-business-data) — el conjunto de controles para cualquier despliegue RAG que toque datos personales regulados, RR. HH. incluido.',
           '[Las mejores herramientas RAG para documentos empresariales](/es/power-local-llm/best-rag-tools-for-business-documents-2026) — comparación de plataformas RAG para la capa de recuperación de este despliegue.',
           '[Reseña de Dify: plataforma LLMOps de código abierto](/es/power-local-llm/dify-ai-workflow-builder-review) — detalle a nivel de herramienta de una de las opciones de constructor visual referenciadas en esta guía.',
-          '[Reseña de Flowise: constructor visual de workflows LangChain](/es/power-local-llm/flowise-ai-visual-workflow-builder-review) — detalle a nivel de herramienta y estado actual de mantenimiento de la otra opción de constructor visual.',
+          '[Reseña de Flowise: constructor visual de flujos LangChain](/es/power-local-llm/flowise-ai-visual-workflow-builder-review): por qué se descontinuó el proyecto y qué implica para las instalaciones existentes.',
           '[AnythingLLM vs PrivateGPT vs Open WebUI](/es/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag) — comparación que incluye las funcionalidades nativas de control de acceso de Open WebUI.',
           '[Pinecone vs Weaviate vs Qdrant vs Chroma](/es/power-local-llm/pinecone-vs-weaviate-vs-qdrant-vs-chroma) — comparación de bases de datos vectoriales para la capa de recuperación filtrada por metadatos.',
         ],
       },
     },
-    schema: {
-      '@context': 'https://schema.org',
-      '@type': 'TechArticle',
-      headline: 'Chatbots internos con LLM locales: helpdesk de IT y bots de RR. HH. (2026)',
-      description: 'Chatbots internos de helpdesk de IT y RR. HH. sobre LLM locales: RAG sobre documentos internos, control de acceso por empleado, integración SSO y medición honesta de la desviación.',
-      url: 'https://www.promptquorum.com/es/power-local-llm/enterprise-chatbot-deployment-helpdesk-hr-bots',
-      inLanguage: 'es',
-      datePublished: '2026-09-03',
-      dateModified: '2026-09-03',
-      author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
-      publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
-      educationalLevel: 'Advanced',
-      proficiencyLevel: 'Advanced',
-      audience: { '@type': 'Audience', audienceType: 'Responsables internos de IT y RR. HH.' },
-    },
-    breadcrumbSchema: {
-      '@context': 'https://schema.org',
-      '@type': 'BreadcrumbList',
-      itemListElement: [
-        { '@type': 'ListItem', position: 1, name: 'Home', item: '[www.promptquorum.com](https://www.promptquorum.com)' },
-        { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: '[www.promptquorum.com/es/power-local-llm](https://www.promptquorum.com/es/power-local-llm)' },
-        { '@type': 'ListItem', position: 3, name: 'Chatbots internos: helpdesk de IT y bots de RR. HH.', item: '[www.promptquorum.com/es/power-local-llm/enterprise-chatbot-deployment-helpdesk-hr-bots](https://www.promptquorum.com/es/power-local-llm/enterprise-chatbot-deployment-helpdesk-hr-bots)' },
-      ],
-    },
   },
   pt: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-03',
-    dateModified: '2026-09-03',
-    last_full_refresh: '2026-09-03',
-    next_refresh_due: '2027-03-03',
+    dateModified: '2026-12-13',
+    last_full_refresh: '2026-12-13',
+    next_refresh_due: '2027-06-13',
     designSkin: 'hub',
     theme: 'RAG & Document Chat',
     title: 'Chatbots internos com LLMs locais: helpdesk de TI e bots de RH (2026)',
@@ -2112,9 +2215,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     metaDescription:
       'Chatbots internos de helpdesk de TI e RH com LLMs locais: RAG sobre documentos internos, controle de acesso por colaborador, integração SSO e medição honesta do desvio de chamados.',
     twitterDescription:
-      'Chatbots internos auto-hospedados para helpdesk de TI e RH: controle de acesso pra nenhum dado de RH vazar entre colaboradores, SSO e implantação com Dify/Flowise/Open WebUI.',
+      'Chatbots internos auto-hospedados para helpdesk de TI e RH: controle de acesso para ninguém ver dados de outro colaborador, SSO e Dify ou Open WebUI.',
     affiliateDisclosure: true,
-    current_models_mentioned: ['Qwen2.5 7B', 'Qwen3.6', 'Llama 4 Scout', 'Phi-3.5 Mini 3.8B', 'Mistral 7B'],
+    current_models_mentioned: ['Qwen3.6 27B', 'Mistral Small 3.2 24B'],
     current_hardware_mentioned: ['NVIDIA RTX 4090', 'NVIDIA A100 80GB'],
     audience:
       'Líderes internos de TI e RH implantando chatbots auto-hospedados para desvio de chamados de helpdesk, dúvidas sobre políticas de RH e consultas de benefícios/férias.',
@@ -2131,7 +2234,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'chatbot rag interno sso',
     ],
     leadAnswerBlock:
-      '**Coloque os chatbots internos de helpdesk de TI e RH em cima de um LLM auto-hospedado, atrás de uma plataforma visual (Dify, Flowise ou Open WebUI), com o RAG limitado por colaborador e o acesso controlado por claims de grupo do SSO — nunca pelo modelo.** O modelo nunca decide quem pode ver o quê; quem decide é a camada de recuperação e o provedor de identidade, e é essa fronteira que impede o salário ou o afastamento médico de uma pessoa de aparecer no chat de um colega.',
+      '**Implante chatbots internos de helpdesk de TI e RH em um LLM auto-hospedado com um construtor visual como Dify ou Open WebUI (o Flowise foi descontinuado), com RAG limitado por colaborador e acesso controlado pelos claims de grupo do SSO, não pelo modelo.** O modelo nunca decide quem vê o quê; quem faz isso são a camada de recuperação e o provedor de identidade, e essa fronteira impede que o salário ou a licença médica de um colaborador apareçam no chat de um colega.',
     affiliateLinks: AFFILIATE_LINKS_PT,
     quickAnswerTop: {
       pt: {
@@ -2139,13 +2242,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         answer:
           'Aplicando o escopo de acesso nas camadas de recuperação e identidade, nunca no prompt do modelo. O chatbot autentica o colaborador via SSO, o provedor de identidade passa claims de grupo/cargo, e a camada RAG filtra quais documentos — e no caso de RH, quais registros específicos do colaborador, como saldo de férias ou um processo específico — aquela sessão está autorizada a buscar. Assim o modelo fica arquiteturalmente incapaz de mostrar um conteúdo que quem pediu nunca teve permissão de ver.',
         bullets: [
-          'Auto-hospedagem no Dify, Flowise ou Open WebUI — os três permitem montar um app de chat interno em cima de um modelo auto-hospedado ou roteado por gateway',
+          'Hospede no Dify ou no Open WebUI; o Flowise está arquivado e o suporte terminou em 31 de agosto de 2026',
           'O SSO (OIDC/SAML) autentica o colaborador e passa claims de grupo/departamento pra sessão',
           'A recuperação RAG é filtrada por sessão de acordo com esses claims — nível de documento e, em dados de RH, nível de registro',
           'Conteúdo de RH (salário, afastamento, disciplinar) nunca sai da sua infraestrutura pra uma API de terceiros',
           'O desvio do helpdesk de TI se mede pelo volume de chamados realmente evitados, não pelo número de sessões de chat',
         ],
-        updatedDate: '2026-09',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -2155,7 +2258,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Por que dados de RH pedem auto-hospedagem', anchor: '#hr-data-sensitivity' },
       { label: 'Controle de acesso: o requisito central', anchor: '#access-control' },
       { label: 'Conectando a bases de conhecimento internas', anchor: '#rag-architecture' },
-      { label: 'Padrão de implantação: Dify, Flowise, Open WebUI', anchor: '#deployment-pattern' },
+      { label: 'Padrão de implantação: Dify, Open WebUI', anchor: '#deployment-pattern' },
+      { label: 'Bot sozinho ou aprovação', anchor: '#request-routing' },
       { label: 'Integração SSO', anchor: '#sso-integration' },
       { label: 'Medindo o desvio de chamados de TI com honestidade', anchor: '#deflection-framing' },
       { label: 'Erros comuns', anchor: '#common-mistakes' },
@@ -2170,7 +2274,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Controle de acesso é arquitetura, não uma funcionalidade.** Um chatbot interno auto-hospedado precisa limitar o que cada sessão pode buscar de acordo com a identidade do colaborador — aplicado na camada de recuperação e no provedor de identidade, nunca pedindo educadamente pro modelo.',
           '**Conteúdo de RH é um argumento ainda mais forte pra auto-hospedagem do que quase qualquer outro caso de uso interno.** Faixas salariais, detalhes de afastamento médico e processos disciplinares são exatamente os dados pros quais uma API de LLM de terceiros adiciona um processador desnecessário.',
-          '**Plataformas visuais (Dify, Flowise, Open WebUI) são o caminho mais rápido pra um app de chat interno**, não um projeto do zero — veja as análises dedicadas pro detalhe de cada ferramenta; este guia cobre o padrão de implantação específico pro uso interno de helpdesk/RH.',
+          '**Plataformas visuais (Dify, Open WebUI) são um caminho mais rápido para um app de chat interno**, sem desenvolver do zero. O Flowise foi descontinuado em 2026: não comece uma implantação nova nele.',
           '**O SSO é a fronteira de identidade da qual todo o modelo de controle de acesso depende.** O chatbot nunca deve manter seu próprio banco de usuários separado pra decidir quem vê o quê — ele deve consumir claims de grupo/cargo do provedor de identidade já existente.',
           '**Helpdesk de TI e Q&A de RH são cargas diferentes com perfis de risco diferentes.** Uma resposta errada sobre reset de VPN é um transtorno; uma resposta errada sobre política de afastamento médico é um problema de compliance e confiança — projete e teste os dois separadamente.',
           '**A taxa de desvio só faz sentido medida contra chamados realmente evitados**, não contra o volume de uso do chatbot — acompanhe a contagem de abertura de chamados antes/depois nas categorias que o bot atende, não o número de sessões.',
@@ -2178,7 +2282,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         snippetBlocks: [
           {
             type: 'one-sentence',
-            text: 'Implante chatbots internos de helpdesk de TI e RH em um LLM auto-hospedado com uma plataforma visual como Dify, Flowise ou Open WebUI, aplicando controle de acesso por colaborador via SSO e escopo de recuperação, em vez de pelo modelo.',
+            text: 'Implante chatbots internos de helpdesk de TI e RH em um LLM auto-hospedado com um construtor visual como Dify ou Open WebUI, com controle de acesso por colaborador via SSO e escopo de recuperação, não pelo modelo.',
           },
           {
             type: 'plain-terms',
@@ -2192,8 +2296,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Camada de controle de acesso:** aplicada na recuperação e na identidade, não no prompt do modelo — uma instrução de prompt não é uma barreira de segurança.',
           '**Categorias de dados de RH mais sensíveis:** salário/remuneração, detalhes médicos e de afastamento, processos disciplinares e avaliações de desempenho.',
-          '**Protocolos SSO comuns pra esse padrão:** OpenID Connect (OIDC) e SAML — confirme o que a sua versão e edição específica da plataforma auto-hospedada suporta antes de fechar a arquitetura.',
-          '**Plataformas de implantação com um padrão ativo de app de chat interno:** Dify, Flowise e Open WebUI — todas auto-hospedáveis, todas analisadas em profundidade em outros artigos deste site.',
+          '**Protocolos SSO:** OpenID Connect (OIDC) e SAML. O Open WebUI documenta login OAuth/OIDC e por cabeçalho confiável; o Dify oferece SSO SAML e OIDC na edição Enterprise.',
+          '**Plataformas de implantação:** Dify e Open WebUI podem ser auto-hospedados e seguem em desenvolvimento ativo. O [Flowise](/pt/power-local-llm/flowise-ai-visual-workflow-builder-review) está arquivado (fim do suporte em 31 de agosto de 2026).',
           '**Desvio é uma métrica de volume de chamados**, medida contra um período de referência da mesma categoria de chamado, não uma métrica de número de sessões ou satisfação.',
         ],
       },
@@ -2238,10 +2342,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Um chatbot de RH não é "um chatbot que por acaso fala de RH" — cedo ou tarde ele vai receber uma pergunta que um colaborador nunca contaria pra um estranho.** Comparações de salário, uma situação médica familiar por trás de um pedido de afastamento, ou uma pergunta motivada por um processo disciplinar em andamento são tráfego normal de um bot de RH, não casos raros.',
         items: [
           'Mandar dados de salário e remuneração pra uma API de LLM de terceiros adiciona um processador externo pra informação que a maioria das empresas restringe internamente a RH e gestores diretos.',
-          'Detalhes médicos e de afastamento (um pedido ligado a atestado médico, uma dúvida sobre adaptação por deficiência) são categoria especial de dado pessoal na maioria dos marcos de proteção de dados — veja [RAG local em conformidade com o RGPD](/pt/power-local-llm/local-rag-for-private-business-data) pro conjunto de controles que se aplica sempre que um pipeline de RAG toca nessa categoria.',
+          'Informações de saúde por trás de um pedido de licença ou adaptação são categorias especiais pelo artigo 9 do GDPR (no Brasil, dados sensíveis pela LGPD); veja o [RAG local em conformidade](/pt/power-local-llm/local-rag-for-private-business-data) para os controles aplicáveis.',
           'Processos disciplinares e avaliações de desempenho carregam exposição jurídica direta se mal geridos — um chatbot de RH capaz de buscar esse conteúdo precisa do escopo de acesso mais rígido de toda a implantação.',
           'Manter inferência e recuperação em infraestrutura que você controla não basta sozinho pra atender à LGPD, obrigações de consulta ao comitê/sindicato ou regras setoriais — isso tira um processador do mapa de fluxo de dados, não todas as obrigações.',
           'O benefício prático além do compliance: os times de RH podem ser bem mais francos sobre o que colocar na base de conhecimento quando esse conteúdo nunca sai da infraestrutura da empresa — é isso que torna o bot realmente útil em vez de um FAQ capenga.',
+          'Na UE, os colaboradores precisam ser informados de que falam com um sistema de IA ([artigo 50 do AI Act](https://artificialintelligenceact.eu/article/50/), aplicável desde 2 de agosto de 2026). Usar IA para decidir sobre colaboradores é um uso de alto risco, com mais obrigações. Isto não é aconselhamento jurídico.',
         ],
       },
       accessControl: {
@@ -2275,15 +2380,34 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'deployment-pattern',
         title: 'Padrão de implantação: plataforma visual, RAG limitado e SSO',
         content:
-          '**Dify, Flowise e Open WebUI permitem montar um app de chat interno — conexão com o modelo, recuperação RAG e interface de chat — sem escrever a camada de orquestração do zero.** O padrão abaixo é estruturalmente o mesmo nos três; a configuração específica de cada ferramenta, licenciamento e status atual de funcionalidades ficam nas análises dedicadas, não são repetidos aqui.',
+          '**Dify e Open WebUI permitem montar um app de chat interno — conexão ao modelo, recuperação RAG e interface — sem escrever a orquestração.** Confira a licença antes da implantação: o [Open WebUI](https://docs.openwebui.com/license/) exige manter sua marca acima de 50 usuários, salvo exceção ou licença Enterprise, e o [Dify](https://github.com/langgenius/dify/blob/main/LICENSE) exige licença comercial para uso multilocatário ou para remover o logotipo.',
         numberedItems: [
-          { title: 'Escolha a plataforma pelas necessidades do app interno, não pela capacidade geral', whyItMatters: 'O Open WebUI é focado em chat e já vem nativamente com grupos de usuários e controle de acesso a modelos, que se traduzem direto no escopo em nível de documento que esse caso de uso precisa. O Dify adiciona uma camada mais completa de LLMOps/agentes se o bot precisar chamar ferramentas internas (abrir um chamado, consultar saldo de férias) além de um simples Q&A. O Flowise é um construtor visual de fluxo mais leve — veja a [análise do Dify](/pt/power-local-llm/dify-ai-workflow-builder-review) e a [análise do Flowise](/pt/power-local-llm/flowise-ai-visual-workflow-builder-review) pro status atual de funcionalidades e manutenção antes de escolher.' },
+          { title: 'Escolha a plataforma pelas necessidades do app interno, não pela capacidade geral', whyItMatters: 'O Open WebUI é focado em chat e permite compartilhar modelos e bases de conhecimento com grupos de usuários, o que cobre o nível de documento. O Dify acrescenta fluxos e agentes se o bot precisar chamar ferramentas internas (abrir chamado, consultar férias). O Flowise está arquivado e não serve para um projeto novo; veja a [análise do Dify](/pt/power-local-llm/dify-ai-workflow-builder-review) e a [análise do Flowise](/pt/power-local-llm/flowise-ai-visual-workflow-builder-review).' },
           { title: 'Coloque o modelo atrás de um endpoint compatível com OpenAI', whyItMatters: 'Servir via vLLM ou um servidor compatível com OpenAI parecido mantém a camada da plataforma portátil se o modelo por trás mudar — o app de chat e a escolha do modelo ficam desacoplados.' },
           { title: 'Monte duas coleções de documentos com escopos distintos: RH e TI', whyItMatters: 'Nunca combine conhecimento de RH e TI num único índice com uma única política de acesso — eles diferem em sensibilidade e público-alvo.' },
           { title: 'Conecte o SSO (OIDC/SAML) como camada de autenticação', whyItMatters: 'O chatbot não deveria manter seu próprio sistema de login — ele deve consumir identidade e claims de grupo do provedor de identidade já existente da empresa, que é a fonte da verdade sobre departamento ou cargo.' },
           { title: 'Mapeie claims de grupo pro escopo em nível de documento, e o ID do colaborador pro escopo em nível de registro', whyItMatters: 'Esse é o passo que de fato impede a exposição de dados entre colaboradores — veja a seção de Controle de acesso acima pro detalhe do modelo de duas camadas.' },
-          { title: 'Faça um piloto com agent-assist antes do desvio completo', whyItMatters: 'Peça pra equipe de RH/TI revisar os rascunhos de resposta do bot durante um período definido antes de deixá-lo responder direto pros usuários finais — o mesmo rollout em fases que reduz risco em qualquer implantação de RAG.' },
+          { title: 'Faça um piloto com agent-assist antes do desvio completo', whyItMatters: 'Primeiro teste o bot com uma amostra de chamados antigos; depois, RH e TI revisam os rascunhos por um período definido antes que ele responda direto aos colaboradores.' },
           { title: 'Registre as buscas e defina um caminho de escalonamento', whyItMatters: 'Qualquer consulta que a camada RAG não consiga responder com uma correspondência de fonte confiável e dentro do escopo deveria ser roteada pra uma pessoa — um chamado de helpdesk ou um contato de RH — em vez de deixar o modelo chutar.' },
+        ],
+      },
+      requestRouting: {
+        id: 'request-routing',
+        title: 'O que o bot resolve sozinho e o que precisa de uma pessoa',
+        content:
+          '**Deixe o bot responder e preparar sozinho; uma pessoa aprova tudo o que altera acesso, dinheiro, equipamento ou o cadastro de pessoal.** A divisão abaixo é um ponto de partida para adaptar às suas políticas.',
+        columns: ['Solicitação', 'O bot sozinho', 'Precisa de pessoa ou aprovação'],
+        rows: [
+          { 'Solicitação': 'Redefinição de senha', 'O bot sozinho': 'Explicar passos, iniciar o autosserviço', 'Precisa de pessoa ou aprovação': 'Falha na verificação de identidade, contas admin bloqueadas' },
+          { 'Solicitação': 'Pedido de acesso', 'O bot sozinho': 'Coletar dados, abrir o chamado', 'Precisa de pessoa ou aprovação': 'Aprovação do responsável pelo sistema' },
+          { 'Solicitação': 'Pedido de notebook', 'O bot sozinho': 'Conferir a política, preencher o pedido', 'Precisa de pessoa ou aprovação': 'Aprovação do gestor e do orçamento' },
+          { 'Solicitação': 'Declaração de RH', 'O bot sozinho': 'Redigir a partir de um modelo', 'Precisa de pessoa ou aprovação': 'RH confere e assina' },
+          { 'Solicitação': 'Saldo ou correção de férias', 'O bot sozinho': 'Consultar o saldo de quem está logado', 'Precisa de pessoa ou aprovação': 'Qualquer correção no registro' },
+        ],
+        items: [
+          'Passe a conversa inteira para o sistema de chamados, para o colaborador não repetir a pergunta.',
+          'O bot pode ficar no Microsoft Teams, no Slack ou na intranet, mas cada canal precisa repassar uma identidade SSO verificada à camada de recuperação.',
+          'Dê a cada documento de política um responsável e uma data de versão, e remova do índice as versões substituídas.',
         ],
       },
       ssoIntegration: {
@@ -2292,7 +2416,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**SSO não é um recurso de conveniência opcional pra um bot interno — é a fronteira de identidade sobre a qual todo o modelo de controle de acesso é construído.** Sem ele, o chatbot ou não tem como saber com confiança quem está perguntando, ou mantém um segundo sistema de identidade paralelo que inevitavelmente desalinha do real.',
         items: [
-          'OpenID Connect (OIDC) e SAML são os dois protocolos comumente usados pra conectar um app de chat auto-hospedado a um provedor de identidade corporativo (Okta, Azure AD/Entra ID, Google Workspace e afins) — quais protocolos e quão profunda é a integração varia por plataforma e edição, então confirme o suporte atual direto na sua versão específica antes de fechar o escopo do projeto.',
+          'OpenID Connect (OIDC) e SAML são os protocolos comuns para ligar um app de chat a um provedor de identidade como Okta, Microsoft Entra ID ou Google Workspace. O [Open WebUI](https://docs.openwebui.com/features/authentication-access/auth/sso/) documenta OIDC (um provedor por vez) com sincronização de grupos via claims, não SAML; o [Dify Enterprise](https://enterprise-docs.dify.ai/en/3.3.x/administer/sso/introduction) documenta SAML e OIDC para apps web.',
           'O provedor de identidade deve ser a única fonte da verdade pra pertencimento a grupo e departamento — o chatbot lê esses claims no início da sessão em vez de manter um cadastro duplicado.',
           'Claims em nível de sessão (departamento, tipo de contrato, senioridade, região) determinam quais coleções de documentos a camada RAG pode consultar naquela sessão, como descrito na seção de Controle de acesso.',
           'Pra qualquer consulta de dado pessoal (saldo de férias, status de benefícios), a ferramenta chamada pelo bot precisa pegar o ID do colaborador a partir do token de sessão SSO autenticado — nunca de texto digitado pelo usuário no chat — pra que ninguém consiga digitar o ID de outra pessoa e buscar o registro dela.',
@@ -2334,6 +2458,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Especificação SAML 2.0, OASIS](https://www.oasis-open.org/standard/saml/) — o protocolo SSO alternativo de uso comum em ambiente corporativo.',
           '[Documentação do Open WebUI](https://docs.openwebui.com/) — funcionalidades de grupos de usuários e controle de acesso a modelos referenciadas pro padrão de implantação.',
           '[Documentação do vLLM](https://docs.vllm.ai/) — camada de serviço compatível com OpenAI referenciada pro passo de conexão com o modelo.',
+          '[Documentação de SSO do Open WebUI](https://docs.openwebui.com/features/authentication-access/auth/sso/) e [licença](https://docs.openwebui.com/license/): opções de login e termos de marca.',
+          '[Documentação de SSO do Dify Enterprise](https://enterprise-docs.dify.ai/en/3.3.x/administer/sso/introduction) e [licença do Dify](https://github.com/langgenius/dify/blob/main/LICENSE): login único e condições de licença comercial.',
+          '[Repositório do Flowise](https://github.com/FlowiseAI/Flowise): situação do projeto arquivado.',
+          '[AI Act da UE, artigo 50](https://artificialintelligenceact.eu/article/50/): dever de informar que há interação com IA.',
         ],
       },
       faq: {
@@ -2346,7 +2474,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Dify, Flowise ou Open WebUI conseguem aplicar esse controle de acesso sozinhos?',
-            a: 'O Open WebUI tem funcionalidades nativas de grupos de usuários e controle de acesso a modelos que se encaixam bem no escopo em nível de documento. Dify e Flowise fornecem a camada de workflow/orquestração sobre a qual você constrói a lógica de filtro de recuperação e claims de identidade; o filtro em nível de registro por colaborador descrito neste guia é algo que você configura em cima da integração de RAG e identidade da plataforma, não uma funcionalidade que já vem pronta pra cada caso extremo — verifique as capacidades atuais da sua versão auto-hospedada na [análise do Dify](/pt/power-local-llm/dify-ai-workflow-builder-review) e na [análise do Flowise](/pt/power-local-llm/flowise-ai-visual-workflow-builder-review).',
+            a: 'O Open WebUI permite compartilhar modelos e bases de conhecimento com grupos, o que cobre o nível de documento. O Dify fornece a camada de fluxos onde você constrói o filtro de recuperação. O filtro por colaborador no nível de registro é você quem desenvolve, em geral como uma ferramenta que obtém a identidade da sessão no servidor. O Flowise está arquivado: não construa uma implantação nova nele. Confira o comportamento na sua versão; veja a [análise do Dify](/pt/power-local-llm/dify-ai-workflow-builder-review).',
           },
           {
             q: 'Por que os dados de um chatbot de RH devem ficar longe de uma API de LLM em nuvem de terceiros?',
@@ -2366,7 +2494,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Um chatbot de RH deve automatizar totalmente as respostas, ou sempre deve envolver um humano?',
-            a: 'A maioria das implantações de RH deveria começar com agent-assist — o bot rascunha uma resposta com citação de política, e um membro da equipe de RH revisa antes de chegar ao colaborador — e expandir pro autoatendimento direto só nas categorias de menor risco e mais bem definidas (consulta geral de saldo de férias, FAQ de política padrão). Categorias sensíveis (afastamento por situação médica, questões disciplinares, dúvidas de remuneração) deveriam ser roteadas pra um humano por design, com a taxa de escalonamento acompanhada como métrica principal de qualidade em vez de tratada como falha de automação.',
+            a: 'O volume interno de helpdesk e RH costuma ser menor que o de um contact center externo. Um modelo médio de 7-32B, por exemplo Qwen3.6 27B ou Mistral Small 3.2 24B, é um ponto de partida razoável para respostas baseadas em recuperação. Teste com seus documentos e idiomas; o PromptQuorum não testou esses modelos para esse uso. Veja os [LLMs locais para suporte ao cliente empresarial](/pt/power-local-llm/best-local-llms-customer-support-call-centers-enterprise).',
           },
           {
             q: 'Que tamanho de modelo é adequado pra um chatbot interno de helpdesk ou RH?',
@@ -2375,6 +2503,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             q: 'Manuais de TI precisam do mesmo rigor de controle de acesso que dados de RH?',
             a: 'Sim. Manuais de TI costumam conter credenciais, topologia de rede interna ou procedimentos de segurança — conteúdo que funciona como mapa de ataque se vazar pro público errado, mesmo não sendo dado pessoal no sentido dos registros de RH. Limite o acesso a manuais por cargo e necessidade (ex: equipe de TI e níveis específicos de escalonamento) com o mesmo mecanismo de controle de acesso em nível de documento usado pro conteúdo de RH, em vez de tratar conhecimento de TI como inerentemente de menor risco.',
+          },
+          {
+            q: 'Quais solicitações internas o bot resolve sem uma pessoa?',
+            a: 'Responder dúvidas de política citando a fonte, consultar o saldo do próprio colaborador logado, explicar passos e abrir um chamado pré-preenchido costumam rodar sozinhos. Permissões, pedidos de equipamento, correções de registro e declarações assinadas mantêm aprovação humana, pois alteram um sistema.',
+          },
+          {
+            q: 'Como criar com segurança um bot interno de RH sobre documentos de política?',
+            a: 'Comece só com políticas publicadas, sem prontuários pessoais. Indexe-as em uma coleção de RH própria, com responsável e data de versão, exija SSO, filtre por grupo, mostre o trecho-fonte em cada resposta e encaminhe ao RH perguntas vagas ou sensíveis. Consultas pessoais vêm depois, por uma ferramenta que usa a identidade logada.',
+          },
+          {
+            q: 'É preciso avisar os colaboradores de que estão falando com uma IA?',
+            a: 'Na UE, sim, a menos que seja óbvio pelo contexto: o artigo 50 do AI Act vale desde 2 de agosto de 2026. Um aviso claro na janela do chat resolve o caso prático. Se o sistema for usado para decidir sobre colaboradores, há obrigações de alto risco em cronograma posterior. Confirme com o jurídico e, no Brasil, avalie também a LGPD.',
+          },
+          {
+            q: 'É preciso um software de helpdesk de RH ou um chatbot próprio basta?',
+            a: 'As funções são diferentes. O software de helpdesk de RH controla casos, aprovações, prazos e responsáveis. O chatbot responde perguntas com base nos seus documentos. Se as solicitações exigem aprovação ou acompanhamento, mantenha o sistema de chamados como registro e conecte o bot a ele.',
           },
         ],
       },
@@ -2388,43 +2532,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[RAG local em conformidade com o RGPD pra documentos sensíveis](/pt/power-local-llm/local-rag-for-private-business-data) — o conjunto de controles pra qualquer implantação de RAG que toque em dados pessoais regulados, incluindo RH.',
           '[Melhores ferramentas de RAG pra documentos corporativos](/pt/power-local-llm/best-rag-tools-for-business-documents-2026) — comparação de plataformas de RAG pra camada de recuperação desta implantação.',
           '[Análise do Dify: plataforma LLMOps open source](/pt/power-local-llm/dify-ai-workflow-builder-review) — detalhe a nível de ferramenta de uma das opções de plataforma visual referenciadas neste guia.',
-          '[Análise do Flowise: construtor visual de workflow LangChain](/pt/power-local-llm/flowise-ai-visual-workflow-builder-review) — detalhe a nível de ferramenta e status atual de manutenção da outra opção de plataforma visual.',
+          '[Análise do Flowise: construtor visual de fluxos LangChain](/pt/power-local-llm/flowise-ai-visual-workflow-builder-review): por que o projeto foi descontinuado e o que isso significa para instalações existentes.',
           '[AnythingLLM vs PrivateGPT vs Open WebUI](/pt/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag) — comparação incluindo as funcionalidades nativas de controle de acesso do Open WebUI.',
           '[Pinecone vs Weaviate vs Qdrant vs Chroma](/pt/power-local-llm/pinecone-vs-weaviate-vs-qdrant-vs-chroma) — comparação de bancos vetoriais pra camada de recuperação filtrada por metadados.',
         ],
       },
     },
-    schema: {
-      '@context': 'https://schema.org',
-      '@type': 'TechArticle',
-      headline: 'Chatbots internos com LLMs locais: helpdesk de TI e bots de RH (2026)',
-      description: 'Chatbots internos de helpdesk de TI e RH com LLMs locais: RAG sobre documentos internos, controle de acesso por colaborador, integração SSO e medição honesta do desvio.',
-      url: 'https://www.promptquorum.com/pt/power-local-llm/enterprise-chatbot-deployment-helpdesk-hr-bots',
-      inLanguage: 'pt-BR',
-      datePublished: '2026-09-03',
-      dateModified: '2026-09-03',
-      author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
-      publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
-      educationalLevel: 'Advanced',
-      proficiencyLevel: 'Advanced',
-      audience: { '@type': 'Audience', audienceType: 'Líderes internos de TI e RH' },
-    },
-    breadcrumbSchema: {
-      '@context': 'https://schema.org',
-      '@type': 'BreadcrumbList',
-      itemListElement: [
-        { '@type': 'ListItem', position: 1, name: 'Home', item: '[www.promptquorum.com](https://www.promptquorum.com)' },
-        { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: '[www.promptquorum.com/pt/power-local-llm](https://www.promptquorum.com/pt/power-local-llm)' },
-        { '@type': 'ListItem', position: 3, name: 'Chatbots internos: helpdesk de TI e bots de RH', item: '[www.promptquorum.com/pt/power-local-llm/enterprise-chatbot-deployment-helpdesk-hr-bots](https://www.promptquorum.com/pt/power-local-llm/enterprise-chatbot-deployment-helpdesk-hr-bots)' },
-      ],
-    },
   },
   ar: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-03',
-    dateModified: '2026-09-03',
-    last_full_refresh: '2026-09-03',
-    next_refresh_due: '2027-03-03',
+    dateModified: '2026-12-13',
+    last_full_refresh: '2026-12-13',
+    next_refresh_due: '2027-06-13',
     designSkin: 'hub',
     theme: 'RAG & Document Chat',
     title: 'نشر روبوتات دردشة داخلية بنماذج لغوية محلية: الدعم التقني والموارد البشرية (2026)',
@@ -2434,9 +2554,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     metaDescription:
       'نشر روبوتات دردشة داخلية للدعم التقني والموارد البشرية بنماذج لغوية محلية: ربط RAG بالوثائق الداخلية، التحكم بالوصول حسب الموظف، دمج SSO، وقياس صادق لمعدل تحويل التذاكر.',
     twitterDescription:
-      'روبوتات دردشة داخلية مستضافة ذاتيًا للدعم التقني والموارد البشرية: تحكم بالوصول يمنع تسرب بيانات الموارد البشرية بين الموظفين، وتسجيل دخول موحد، ونمط نشر عبر Dify وFlowise وOpen WebUI.',
+      'روبوتات دردشة داخلية مستضافة ذاتياً للدعم التقني والموارد البشرية: تحكم بالوصول يمنع رؤية بيانات موظف آخر، وSSO، وDify أو Open WebUI.',
     affiliateDisclosure: true,
-    current_models_mentioned: ['Qwen2.5 7B', 'Qwen3.6', 'Llama 4 Scout', 'Phi-3.5 Mini 3.8B', 'Mistral 7B'],
+    current_models_mentioned: ['Qwen3.6 27B', 'Mistral Small 3.2 24B'],
     current_hardware_mentioned: ['NVIDIA RTX 4090', 'NVIDIA A100 80GB'],
     audience:
       'مسؤولو تقنية المعلومات والموارد البشرية الداخليون الذين ينشرون روبوتات دردشة مستضافة ذاتيًا لتحويل تذاكر الدعم التقني، والإجابة عن أسئلة سياسات الموارد البشرية، والاستعلام عن الإجازات والمزايا.',
@@ -2453,7 +2573,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'روبوت دردشة داخلي rag مع sso',
     ],
     leadAnswerBlock:
-      '**يجب نشر روبوتات الدردشة الداخلية للدعم التقني والموارد البشرية على نموذج لغوي مستضاف ذاتيًا خلف منصة بناء مرئي مثل Dify أو Flowise أو Open WebUI، مع تحديد نطاق استرجاع RAG لكل موظف وفرض الوصول عبر مطالبات مجموعات SSO — وليس عبر النموذج أبدًا.** النموذج لا يقرر أبدًا من يستطيع رؤية ماذا؛ طبقة الاسترجاع ومزوّد الهوية هما من يقرران ذلك، وهذه الحدود بالتحديد هي ما يمنع راتب موظف أو تفاصيل إجازته المرضية من الظهور في محادثة زميله.',
+      '**انشر روبوتات الدردشة الداخلية للدعم التقني والموارد البشرية على LLM مستضاف ذاتياً عبر أداة بناء مرئية مثل Dify أو Open WebUI (توقف تطوير Flowise)، مع حصر RAG لكل موظف وفرض الوصول عبر مطالبات المجموعات في SSO لا عبر النموذج.** النموذج لا يقرر من يرى ماذا؛ طبقة الاسترجاع ومزود الهوية يقرران ذلك، وهذا الحد يمنع ظهور راتب موظف أو إجازته المرضية في محادثة زميله.',
     affiliateLinks: AFFILIATE_LINKS_AR,
     quickAnswerTop: {
       ar: {
@@ -2461,13 +2581,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         answer:
           'من خلال فرض نطاق الوصول في طبقتَي الاسترجاع والهوية، وليس أبدًا في نص التوجيه (prompt) الخاص بالنموذج. يُوثّق روبوت الدردشة هوية الموظف عبر SSO، ويمرّر مزوّد الهوية مطالبات المجموعة/الدور، وتُصفّي طبقة RAG الوثائق — وفي حالة بيانات الموارد البشرية، السجلات الخاصة بموظف معين مثل رصيد الإجازات أو ملف موارد بشرية محدد — التي يُسمح لتلك الجلسة باسترجاعها أصلًا. بهذا يصبح النموذج غير قادر بنيويًا على إظهار محتوى لم يُسمح لطالبه بالاطلاع عليه.',
         bullets: [
-          'الاستضافة الذاتية على Dify أو Flowise أو Open WebUI — تدعم جميعها بناء تطبيق دردشة داخلي فوق نموذج مستضاف ذاتيًا أو موجَّه عبر بوابة',
+          'استضف على Dify أو Open WebUI؛ أُرشف Flowise وانتهى دعمه في 31 أغسطس 2026',
           'يوثّق SSO (بروتوكول OIDC أو SAML) هوية الموظف ويمرّر مطالبات المجموعة/القسم إلى الجلسة',
           'يُصفّى استرجاع RAG لكل جلسة وفق هذه المطالبات — على مستوى الوثيقة، وعلى مستوى السجل بالنسبة لبيانات الموارد البشرية',
           'محتوى الموارد البشرية (الراتب، الإجازة المرضية، الإجراءات التأديبية) لا يغادر بنيتكم التحتية أبدًا نحو واجهة برمجة تطبيقات خارجية',
           'يُقاس تحويل تذاكر الدعم التقني بحجم التذاكر التي تم تجنّبها فعليًا، وليس بعدد جلسات الدردشة',
         ],
-        updatedDate: '2026-09',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -2477,7 +2597,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'لماذا تحتاج بيانات الموارد البشرية إلى الاستضافة الذاتية', anchor: '#hr-data-sensitivity' },
       { label: 'التحكم بالوصول: المتطلب الجوهري', anchor: '#access-control' },
       { label: 'الربط بقواعد المعرفة الداخلية', anchor: '#rag-architecture' },
-      { label: 'نمط النشر: Dify وFlowise وOpen WebUI', anchor: '#deployment-pattern' },
+      { label: 'نمط النشر: Dify وOpen WebUI', anchor: '#deployment-pattern' },
+      { label: 'الروبوت وحده أم موافقة بشرية', anchor: '#request-routing' },
       { label: 'دمج تسجيل الدخول الموحد SSO', anchor: '#sso-integration' },
       { label: 'قياس صادق لمعدل تحويل تذاكر الدعم التقني', anchor: '#deflection-framing' },
       { label: 'الأخطاء الشائعة', anchor: '#common-mistakes' },
@@ -2492,7 +2613,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**التحكم بالوصول بنية معمارية وليس ميزة.** يجب أن يحصر روبوت الدردشة الداخلي المستضاف ذاتيًا ما يمكن لكل جلسة استرجاعه بناءً على هوية الموظف — يُفرض ذلك في طبقة الاسترجاع ومزوّد الهوية، وليس بمجرد الطلب من النموذج بأدب.',
           '**محتوى الموارد البشرية يُشكّل حجة أقوى للاستضافة الذاتية من أي استخدام داخلي آخر تقريبًا.** نطاقات الرواتب، وتفاصيل الإجازات المرضية، والسجلات التأديبية هي بالضبط البيانات التي تضيف واجهة برمجة تطبيقات خارجية لأجلها معالِجًا غير ضروري.',
-          '**منصات البناء المرئي (Dify وFlowise وOpen WebUI) هي أسرع طريق إلى تطبيق دردشة داخلي**، وليست مشروعًا يُبنى من الصفر — راجع المراجعات المخصصة لتفاصيل كل أداة؛ يتناول هذا الدليل نمط النشر الخاص باستخدام الدعم التقني والموارد البشرية الداخلي.',
+          '**منصات البناء المرئي (Dify وOpen WebUI) طريق أسرع إلى تطبيق دردشة داخلي** دون بناء من الصفر. توقف Flowise في 2026، فلا تبدأ عليه نشراً جديداً.',
           '**تسجيل الدخول الموحد SSO هو حدود الهوية التي يعتمد عليها نموذج التحكم بالوصول بأكمله.** يجب ألا يحتفظ روبوت الدردشة أبدًا بقاعدة مستخدمين منفصلة خاصة به لتحديد من يرى ماذا — بل يجب أن يستهلك مطالبات المجموعة/الدور من مزوّد الهوية الحالي.',
           '**الدعم التقني وأسئلة الموارد البشرية عبء عمل مختلف بملف مخاطر مختلف.** الإجابة الخاطئة عن إعادة ضبط شبكة VPN مجرد إزعاج؛ أما الإجابة الخاطئة عن سياسة الإجازة المرضية فهي مشكلة امتثال وثقة — صمّم كلًا منهما واختبره بشكل منفصل.',
           '**معدل التحويل لا يكون ذا معنى إلا إذا قيس مقابل التذاكر التي تم تجنبها فعليًا**، وليس مقابل حجم استخدام روبوت الدردشة — تتبّع أعداد إنشاء التذاكر قبل وبعد للفئات التي يتعامل معها الروبوت، لا عدد الجلسات.',
@@ -2500,7 +2621,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         snippetBlocks: [
           {
             type: 'one-sentence',
-            text: 'انشر روبوتات دردشة داخلية للدعم التقني والموارد البشرية على نموذج لغوي مستضاف ذاتيًا باستخدام منصة بناء مرئي مثل Dify أو Flowise أو Open WebUI، مع فرض التحكم بالوصول حسب الموظف عبر SSO ونطاق الاسترجاع بدلًا من النموذج.',
+            text: 'انشر روبوتات الدعم التقني والموارد البشرية الداخلية على LLM مستضاف ذاتياً بأداة مرئية مثل Dify أو Open WebUI، مع تحكم بالوصول لكل موظف عبر SSO ونطاق الاسترجاع لا عبر النموذج.',
           },
           {
             type: 'plain-terms',
@@ -2514,8 +2635,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**طبقة التحكم بالوصول:** تُفرض عند الاسترجاع والهوية، وليس في نص توجيه النموذج — تعليمات نص التوجيه ليست حدًا أمنيًا.',
           '**أكثر فئات بيانات الموارد البشرية حساسية:** الراتب/التعويضات، تفاصيل الإجازة الطبية والمرضية، السجلات التأديبية، ومحتوى تقييم الأداء.',
-          '**بروتوكولات SSO الشائعة لهذا النمط:** OpenID Connect (OIDC) وSAML — تحقق من الإصدار والنسخة المحددة لمنصة البناء المستضافة ذاتيًا التي تستخدمها قبل اعتماد أي بنية.',
-          '**منصات النشر التي لديها نمط فعّال لتطبيق دردشة داخلي:** Dify وFlowise وOpen WebUI — جميعها قابلة للاستضافة الذاتية، وجميعها تمت مراجعتها بعمق في مقالات أخرى على هذا الموقع.',
+          '**بروتوكولات SSO:** OpenID Connect (OIDC) وSAML. يوثّق Open WebUI الدخول عبر OAuth/OIDC والترويسة الموثوقة، ويوفر Dify الدخول الموحد SAML وOIDC في إصدار Enterprise.',
+          '**منصات النشر:** يمكن استضافة Dify وOpen WebUI ذاتياً وهما قيد التطوير النشط. [Flowise](/ar/power-local-llm/flowise-ai-visual-workflow-builder-review) مؤرشف (انتهى الدعم في 31 أغسطس 2026).',
           '**التحويل مقياس لحجم التذاكر**، يُقاس مقابل فترة مرجعية لنفس فئة التذاكر، وليس مقياسًا لعدد الجلسات أو الرضا.',
         ],
       },
@@ -2560,10 +2681,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**روبوت الموارد البشرية ليس "روبوت دردشة يتحدث عن الموارد البشرية بمحض الصدفة" — بل سيُسأل عاجلًا أم آجلًا سؤالًا لن يقوله الموظف أبدًا لغريب.** مقارنات الرواتب، أو حالة طبية عائلية خلف طلب إجازة، أو سؤال ناتج عن إجراء تأديبي جارٍ، كلها حركة اعتيادية على روبوت الموارد البشرية، وليست حالات نادرة.',
         items: [
           'إرسال بيانات الرواتب والتعويضات إلى واجهة برمجة تطبيقات خارجية لنموذج لغوي يضيف معالجًا خارجيًا لمعلومات تقيّدها معظم الشركات داخليًا بقسم الموارد البشرية والمديرين المباشرين فقط.',
-          'تُعدّ التفاصيل الطبية وتفاصيل الإجازات (طلب مرتبط بإجازة مرضية، سؤال عن ترتيبات إعاقة) فئة خاصة من البيانات الشخصية في معظم أطر حماية البيانات — راجع [RAG محلي متوافق مع GDPR](/ar/power-local-llm/local-rag-for-private-business-data) لمعرفة مجموعة الضوابط التي تنطبق حين تلامس أي خط أنابيب RAG هذه الفئة.',
+          'المعلومات الصحية المرتبطة بطلب إجازة أو تسهيل هي فئة خاصة من البيانات بموجب المادة 9 من GDPR؛ راجع [RAG المحلي المتوافق مع GDPR](/ar/power-local-llm/local-rag-for-private-business-data) للضوابط عند تعامل خط RAG معها.',
           'تحمل السجلات التأديبية وسجلات تقييم الأداء تعرّضًا قانونيًا مباشرًا في حال سوء التعامل معها — روبوت الموارد البشرية القادر على استرجاع هذا المحتوى يحتاج إلى أضيق نطاق وصول في النشر بأكمله.',
           'إبقاء الاستدلال والاسترجاع على بنية تحتية تتحكمون فيها لا يفي وحده بمتطلبات اللائحة العامة لحماية البيانات (GDPR)، أو التزامات إشراك مجالس العمال، أو القواعد القطاعية — بل يزيل معالجًا واحدًا فقط من خريطة تدفق البيانات، وليس كل الالتزامات.',
           'الفائدة العملية إلى جانب الامتثال هي أن فرق الموارد البشرية يمكنها أن تكون أكثر صراحة بكثير بشأن المحتوى الذي تُدرجه في قاعدة المعرفة عندما لا يغادر هذا المحتوى بنية الشركة أبدًا — وهذا ما يجعل الروبوت مفيدًا فعليًا بدلًا من أن يكون صفحة أسئلة شائعة مخفّفة.',
+          'في الاتحاد الأوروبي يجب إبلاغ الموظفين بأنهم يتحدثون مع نظام ذكاء اصطناعي ([المادة 50 من قانون الذكاء الاصطناعي](https://artificialintelligenceact.eu/article/50/)، سارية منذ 2 أغسطس 2026). استخدامه لاتخاذ قرارات بشأن الموظفين استخدام عالي المخاطر بالتزامات إضافية. هذا ليس استشارة قانونية.',
         ],
       },
       accessControl: {
@@ -2597,15 +2719,34 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'deployment-pattern',
         title: 'نمط النشر: منصة بناء مرئي، وRAG محدود النطاق، وSSO',
         content:
-          '**تتيح كل من Dify وFlowise وOpen WebUI تجميع تطبيق دردشة داخلي — اتصال بالنموذج، واسترجاع RAG، وواجهة دردشة — دون كتابة طبقة التنسيق من الصفر.** النمط التالي متطابق بنيويًا بين الثلاث؛ أما إعداد كل أداة تحديدًا والترخيص وحالة الميزات الحالية فتُغطّى في المراجعات المخصصة، ولا تتكرر هنا.',
+          '**يتيح Dify وOpen WebUI تجميع تطبيق دردشة داخلي (اتصال بالنموذج واسترجاع RAG وواجهة) دون كتابة طبقة التنسيق بنفسك.** راجع الترخيص قبل النشر: يشترط [Open WebUI](https://docs.openwebui.com/license/) إبقاء علامته عند تجاوز 50 مستخدماً ما لم يوجد استثناء أو ترخيص Enterprise، ويشترط [Dify](https://github.com/langgenius/dify/blob/main/LICENSE) ترخيصاً تجارياً للاستخدام متعدد المستأجرين أو لإزالة شعاره.',
         numberedItems: [
-          { title: 'اختاروا منصة البناء وفق احتياجات التطبيق الداخلي، لا وفق الغنى العام بالميزات', whyItMatters: 'يركّز Open WebUI على الدردشة ويتضمن أصلًا مجموعات مستخدمين وتحكمًا بوصول النماذج، وهو ما يتوافق مباشرة مع نطاق مستوى الوثيقة الذي تحتاجه هذه الحالة الاستخدامية. تضيف Dify طبقة LLMOps/وكيل أكثر اكتمالًا إذا احتاج الروبوت إلى استدعاء أدوات داخلية (إنشاء تذكرة، الاستعلام عن رصيد إجازات) بما يتجاوز الأسئلة والأجوبة البسيطة. وFlowise منصة بناء تدفق مرئي أخف — راجعوا [مراجعة Dify](/ar/power-local-llm/dify-ai-workflow-builder-review) و[مراجعة Flowise](/ar/power-local-llm/flowise-ai-visual-workflow-builder-review) لمعرفة حالة الميزات والصيانة الحالية قبل الاختيار.' },
+          { title: 'اختاروا منصة البناء وفق احتياجات التطبيق الداخلي، لا وفق الغنى العام بالميزات', whyItMatters: 'يركز Open WebUI على الدردشة ويتيح مشاركة النماذج وقواعد المعرفة مع مجموعات المستخدمين، ما يغطي مستوى المستند. يضيف Dify سير العمل والوكلاء إذا احتاج الروبوت إلى أدوات داخلية (إنشاء تذكرة أو الاستعلام عن رصيد الإجازات). أما Flowise فمؤرشف وليس خياراً لمشروع جديد؛ راجع [مراجعة Dify](/ar/power-local-llm/dify-ai-workflow-builder-review) و[مراجعة Flowise](/ar/power-local-llm/flowise-ai-visual-workflow-builder-review).' },
           { title: 'شغّلوا النموذج خلف نقطة نهاية متوافقة مع OpenAI', whyItMatters: 'خدمة النموذج عبر vLLM أو خادم مماثل متوافق مع OpenAI تُبقي طبقة منصة البناء قابلة للنقل إذا تغيّر النموذج الأساسي — يبقى تطبيق الدردشة واختيار النموذج منفصلَين.' },
           { title: 'أنشئوا مجموعتَي وثائق بنطاقَين مختلفين: الموارد البشرية وتقنية المعلومات', whyItMatters: 'لا تدمجوا أبدًا معرفة الموارد البشرية وتقنية المعلومات في فهرس واحد بسياسة وصول واحدة — فهما يختلفان في الحساسية والجمهور المستهدف.' },
           { title: 'اربطوا SSO (بروتوكول OIDC أو SAML) كطبقة توثيق', whyItMatters: 'لا ينبغي لروبوت الدردشة أن يحتفظ بنظام تسجيل دخول خاص به — بل يستهلك الهوية ومطالبات المجموعة من مزوّد الهوية الحالي للشركة، وهو مصدر الحقيقة بشأن الانتماء إلى قسم أو دور معيّن.' },
           { title: 'اربطوا مطالبات المجموعة بنطاق مستوى الوثيقة، ومعرّف الموظف بنطاق مستوى السجل', whyItMatters: 'هذه هي الخطوة التي تمنع فعليًا تسرب البيانات بين الموظفين — راجعوا قسم التحكم بالوصول أعلاه لتفاصيل النموذج ثنائي الطبقات.' },
-          { title: 'جرّبوا نموذج المساعدة الوكيلة (agent-assist) قبل التحويل الكامل', whyItMatters: 'اطلبوا من موظفي الموارد البشرية/تقنية المعلومات مراجعة مسودات إجابات الروبوت خلال فترة محددة قبل السماح له بالإجابة مباشرة للمستخدمين النهائيين — وهو نفس النشر التدريجي الذي يقلل المخاطر في أي نشر RAG.' },
+          { title: 'جرّبوا نموذج المساعدة الوكيلة (agent-assist) قبل التحويل الكامل', whyItMatters: 'اختبر الروبوت أولاً على عينة من التذاكر السابقة، ثم اجعل موظفي الموارد البشرية والتقنية يراجعون مسوداته لفترة محددة قبل أن يجيب الموظفين مباشرة.' },
           { title: 'سجّلوا عمليات الاسترجاع وحددوا مسار تصعيد', whyItMatters: 'أي استعلام لا تستطيع طبقة RAG الإجابة عنه بمطابقة مصدر موثوقة ومحددة النطاق يجب أن يُوجَّه إلى إنسان — تذكرة دعم تقني أو جهة اتصال موارد بشرية — بدلًا من ترك النموذج يخمّن.' },
+        ],
+      },
+      requestRouting: {
+        id: 'request-routing',
+        title: 'ما ينجزه الروبوت وحده وما يحتاج إلى إنسان',
+        content:
+          '**دع الروبوت يجيب ويجهّز وحده، واجعل الإنسان يوافق على كل ما يغيّر الصلاحيات أو المال أو الأجهزة أو سجل الموظف.** التقسيم أدناه نقطة بداية تعدّلها وفق سياساتك.',
+        columns: ['الطلب', 'الروبوت وحده', 'يحتاج إلى شخص أو موافقة'],
+        rows: [
+          { 'الطلب': 'إعادة تعيين كلمة المرور', 'الروبوت وحده': 'شرح الخطوات وبدء الخدمة الذاتية', 'يحتاج إلى شخص أو موافقة': 'فشل التحقق من الهوية وحسابات المشرفين المقفلة' },
+          { 'الطلب': 'طلب صلاحية', 'الروبوت وحده': 'جمع التفاصيل وفتح تذكرة', 'يحتاج إلى شخص أو موافقة': 'موافقة مالك النظام' },
+          { 'الطلب': 'طلب حاسوب محمول', 'الروبوت وحده': 'مراجعة السياسة وتعبئة الطلب', 'يحتاج إلى شخص أو موافقة': 'موافقة المدير والميزانية' },
+          { 'الطلب': 'خطاب موارد بشرية', 'الروبوت وحده': 'صياغته من قالب', 'يحتاج إلى شخص أو موافقة': 'تدقيق الموارد البشرية وتوقيعها' },
+          { 'الطلب': 'رصيد الإجازات أو تصحيحه', 'الروبوت وحده': 'الاستعلام عن رصيد الموظف المسجل دخوله', 'يحتاج إلى شخص أو موافقة': 'أي تعديل على السجل' },
+        ],
+        items: [
+          'انقل المحادثة كاملة إلى نظام التذاكر كي لا يعيد الموظف سؤاله.',
+          'يمكن تقديم الروبوت في Microsoft Teams أو Slack أو الشبكة الداخلية، على أن يمرر كل قناة هوية SSO موثقة إلى طبقة الاسترجاع.',
+          'حدد لكل وثيقة سياسة مسؤولاً وتاريخ إصدار، وأزل الإصدارات القديمة من الفهرس حتى لا يقتبس الروبوت قاعدة منتهية.',
         ],
       },
       ssoIntegration: {
@@ -2614,7 +2755,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**تسجيل الدخول الموحد ليس ميزة رفاهية اختيارية لروبوت داخلي — بل هو حدود الهوية التي يُبنى عليها نموذج التحكم بالوصول بأكمله.** بدونه، إما ألّا تكون لدى روبوت الدردشة طريقة موثوقة لمعرفة من يسأل، أو أن يحتفظ بنظام هوية ثانٍ موازٍ ينحرف حتمًا عن النظام الفعلي.',
         items: [
-          'يُعدّ OpenID Connect (OIDC) وSAML البروتوكولَين الشائع استخدامهما لربط تطبيق دردشة مستضاف ذاتيًا بمزوّد هوية الشركة (Okta أو Azure AD/Entra ID أو Google Workspace وما شابه) — تختلف البروتوكولات المدعومة وعمق التكامل بحسب منصة البناء والنسخة، لذا تحققوا من الدعم الحالي مباشرة في نسختكم المحددة قبل تحديد نطاق المشروع.',
+          'OpenID Connect (OIDC) وSAML هما البروتوكولان الشائعان لربط تطبيق الدردشة بمزود هوية مثل Okta أو Microsoft Entra ID أو Google Workspace. يوثّق [Open WebUI](https://docs.openwebui.com/features/authentication-access/auth/sso/) بروتوكول OIDC (مزود واحد في كل مرة) مع مزامنة المجموعات من المطالبات دون SAML؛ ويوثّق [Dify Enterprise](https://enterprise-docs.dify.ai/en/3.3.x/administer/sso/introduction) بروتوكولي SAML وOIDC لتطبيقات الويب.',
           'يجب أن يكون مزوّد الهوية مصدر الحقيقة الوحيد للانتماء إلى المجموعات والأقسام — يقرأ روبوت الدردشة تلك المطالبات عند بدء الجلسة بدلًا من الاحتفاظ بسجل مكرر.',
           'تحدد المطالبات على مستوى الجلسة (القسم، نوع التوظيف، الأقدمية، المنطقة) مجموعات الوثائق المسموح لطبقة RAG بالاستعلام عنها لتلك الجلسة، كما هو موضّح في قسم التحكم بالوصول.',
           'بالنسبة لأي استعلام عن بيانات شخصية (رصيد الإجازات، حالة التسجيل في المزايا)، يجب أن تأخذ الأداة التي يستدعيها الروبوت معرّف الموظف من رمز جلسة SSO الموثَّق — وليس أبدًا من نص كتبه المستخدم في المحادثة — بحيث لا يستطيع أحد كتابة معرّف شخص آخر لاسترجاع سجله.',
@@ -2656,6 +2797,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[مواصفة SAML 2.0، منظمة OASIS](https://www.oasis-open.org/standard/saml/) — بروتوكول SSO البديل الشائع الاستخدام في بيئات المؤسسات.',
           '[وثائق Open WebUI](https://docs.openwebui.com/) — ميزات مجموعات المستخدمين والتحكم بوصول النماذج المرجعية لنمط النشر.',
           '[وثائق vLLM](https://docs.vllm.ai/) — طبقة الخدمة المتوافقة مع OpenAI المرجعية لخطوة الاتصال بالنموذج.',
+          '[وثائق SSO في Open WebUI](https://docs.openwebui.com/features/authentication-access/auth/sso/) و[الترخيص](https://docs.openwebui.com/license/): خيارات الدخول وشروط العلامة.',
+          '[وثائق SSO في Dify Enterprise](https://enterprise-docs.dify.ai/en/3.3.x/administer/sso/introduction) و[ترخيص Dify](https://github.com/langgenius/dify/blob/main/LICENSE): الدخول الموحد وشروط الترخيص التجاري.',
+          '[مستودع Flowise](https://github.com/FlowiseAI/Flowise): حالة المشروع المؤرشف.',
+          '[قانون الذكاء الاصطناعي الأوروبي، المادة 50](https://artificialintelligenceact.eu/article/50/): واجب الإبلاغ بالتفاعل مع الذكاء الاصطناعي.',
         ],
       },
       faq: {
@@ -2668,7 +2813,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'هل يمكن لـDify أو Flowise أو Open WebUI فرض هذا التحكم بالوصول بمفردها؟',
-            a: 'يتضمن Open WebUI ميزات أصلية لمجموعات المستخدمين والتحكم بوصول النماذج تتوافق بشكل جيد مع نطاق مستوى الوثيقة. أما Dify وFlowise فتوفران طبقة سير العمل/التنسيق التي تبنون عليها منطق تصفية الاسترجاع ومطالبات الهوية؛ والتصفية على مستوى السجل لكل موظف الموضحة في هذا الدليل هي أمر تُعدّونه فوق تكامل RAG والهوية الخاص بالمنصة، وليست ميزة تأتي جاهزة بالكامل لكل حالة استثنائية — تحققوا من القدرات الحالية لنسختكم المستضافة ذاتيًا من خلال [مراجعة Dify](/ar/power-local-llm/dify-ai-workflow-builder-review) و[مراجعة Flowise](/ar/power-local-llm/flowise-ai-visual-workflow-builder-review).',
+            a: 'يتيح Open WebUI مشاركة النماذج وقواعد المعرفة مع المجموعات، ما يغطي مستوى المستند. ويوفر Dify طبقة سير العمل التي تبني فيها ترشيح الاسترجاع. أما الترشيح على مستوى السجل لكل موظف فتطوره بنفسك، عادةً كأداة تأخذ الهوية من جلسة الخادم. Flowise مؤرشف، فلا تبنِ عليه نشراً جديداً. تحقق من السلوك في إصدارك، وراجع [مراجعة Dify](/ar/power-local-llm/dify-ai-workflow-builder-review).',
           },
           {
             q: 'لماذا ينبغي إبقاء بيانات روبوت الموارد البشرية بعيدًا عن واجهة برمجة تطبيقات نموذج لغوي سحابي تابع لطرف ثالث؟',
@@ -2688,7 +2833,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'هل ينبغي لروبوت الموارد البشرية أتمتة الإجابات بالكامل، أم يجب دائمًا إشراك إنسان؟',
-            a: 'ينبغي لمعظم عمليات نشر الموارد البشرية أن تبدأ بنموذج المساعدة الوكيلة (agent-assist) — يُعدّ الروبوت مسودة إجابة مع استشهاد بالسياسة، ويراجعها أحد موظفي الموارد البشرية قبل وصولها إلى الموظف — ثم يُوسَّع نطاق الخدمة الذاتية المباشرة فقط للفئات الأقل مخاطرة والأكثر وضوحًا في التعريف (استعلام عام عن رصيد الإجازات، أسئلة شائعة عن سياسة قياسية). أما الفئات الحساسة (إجازة مرتبطة بحالة طبية، مسائل تأديبية، أسئلة تعويضات) فينبغي توجيهها إلى إنسان بحسب التصميم، مع تتبع معدل التصعيد كمقياس جودة أساسي وليس كفشل في الأتمتة.',
+            a: 'عادةً ما تكون طلبات الدعم الداخلي والموارد البشرية أقل حجماً من مركز اتصال خارجي، لذا فإن نموذجاً متوسطاً بين 7 و32B مثل Qwen3.6 27B أو Mistral Small 3.2 24B نقطة بداية معقولة للإجابات المستندة إلى الاسترجاع. اختبره على وثائقك ولغاتك؛ لم يختبر PromptQuorum هذه النماذج لهذا الاستخدام. راجع [نماذج LLM المحلية لدعم العملاء في المؤسسات](/ar/power-local-llm/best-local-llms-customer-support-call-centers-enterprise).',
           },
           {
             q: 'ما حجم النموذج المناسب لروبوت دعم تقني أو موارد بشرية داخلي؟',
@@ -2697,6 +2842,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             q: 'هل تحتاج أدلة تشغيل تقنية المعلومات نفس صرامة التحكم بالوصول التي تحتاجها بيانات الموارد البشرية؟',
             a: 'نعم. غالبًا ما تحتوي أدلة تشغيل تقنية المعلومات على بيانات اعتماد أو بنية شبكة داخلية أو إجراءات أمنية — محتوى يعمل كخريطة هجوم إذا تسرّب إلى الجمهور الخاطئ، حتى وإن لم يكن بيانات شخصية بالمعنى الذي تحمله سجلات الموارد البشرية. حدّدوا نطاق الوصول إلى أدلة التشغيل حسب الدور والحاجة (مثل موظفي تقنية المعلومات ومستويات تصعيد محددة) باستخدام نفس آلية التحكم بالوصول على مستوى الوثيقة المستخدمة لمحتوى الموارد البشرية، بدلًا من التعامل مع معرفة تقنية المعلومات كأنها أقل خطورة بطبيعتها.',
+          },
+          {
+            q: 'ما الطلبات الداخلية التي ينجزها الروبوت دون تدخل بشري؟',
+            a: 'الإجابة عن أسئلة السياسات مع ذكر المصدر، والاستعلام عن رصيد الموظف المسجل دخوله، وشرح الخطوات، وفتح تذكرة معبأة مسبقاً يمكن أن تتم عادةً دون تدخل. أما الصلاحيات وطلبات الأجهزة وتصحيح السجلات والخطابات الموقعة فتبقى بموافقة بشرية لأنها تغيّر نظاماً خلفياً.',
+          },
+          {
+            q: 'كيف أبني روبوت موارد بشرية داخلياً على وثائق السياسات بأمان؟',
+            a: 'ابدأ بالسياسات المنشورة فقط دون سجلات شخصية. ضعها في مجموعة خاصة بالموارد البشرية مع مسؤول وتاريخ إصدار، وافرض SSO، ورشّح الاسترجاع حسب المجموعة، واعرض المقطع المصدر مع كل إجابة، وحوّل الأسئلة الغامضة أو الحساسة إلى الموارد البشرية. أضف الاستعلامات الشخصية لاحقاً عبر أداة تستخدم هوية المستخدم المسجل.',
+          },
+          {
+            q: 'هل يجب إبلاغ الموظفين بأنهم يتحدثون مع ذكاء اصطناعي؟',
+            a: 'في الاتحاد الأوروبي نعم ما لم يكن ذلك واضحاً من السياق: المادة 50 من القانون سارية منذ 2 أغسطس 2026. إشعار واضح في نافذة الدردشة يغطي الحالة العملية. وإذا استُخدم النظام لاتخاذ قرارات بشأن الموظفين فتُضاف التزامات عالية المخاطر وفق جدول لاحق. راجع فريقك القانوني.',
+          },
+          {
+            q: 'هل تحتاج إلى برنامج مكتب مساعدة للموارد البشرية أم يكفي روبوت مبني ذاتياً؟',
+            a: 'لكل منهما دور مختلف. يتتبع برنامج مكتب مساعدة الموارد البشرية الحالات والموافقات والمواعيد والمسؤولين، بينما يجيب الروبوت عن الأسئلة من وثائقك. إذا احتاجت الطلبات إلى موافقة أو متابعة فأبقِ نظام التذاكر سجلاً رسمياً واربط الروبوت به.',
           },
         ],
       },
@@ -2710,43 +2871,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[RAG محلي متوافق مع GDPR للوثائق الحساسة](/ar/power-local-llm/local-rag-for-private-business-data) — مجموعة الضوابط لأي نشر RAG يلامس بيانات شخصية خاضعة للتنظيم، بما في ذلك الموارد البشرية.',
           '[أفضل أدوات RAG لوثائق الأعمال](/ar/power-local-llm/best-rag-tools-for-business-documents-2026) — مقارنة منصات RAG لطبقة الاسترجاع في هذا النشر.',
           '[مراجعة Dify: منصة LLMOps مفتوحة المصدر](/ar/power-local-llm/dify-ai-workflow-builder-review) — تفاصيل على مستوى الأداة لأحد خياري منصة البناء المرئي المذكورين في هذا الدليل.',
-          '[مراجعة Flowise: منصة بناء تدفق عمل LangChain المرئية](/ar/power-local-llm/flowise-ai-visual-workflow-builder-review) — تفاصيل على مستوى الأداة وحالة الصيانة الحالية للخيار الآخر من منصات البناء المرئي.',
+          '[مراجعة Flowise: أداة بناء سير عمل LangChain المرئية](/ar/power-local-llm/flowise-ai-visual-workflow-builder-review): سبب توقف المشروع وما يعنيه للتثبيتات القائمة.',
           '[AnythingLLM مقابل PrivateGPT مقابل Open WebUI](/ar/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag) — مقارنة تشمل ميزات التحكم بالوصول الأصلية في Open WebUI.',
           '[Pinecone مقابل Weaviate مقابل Qdrant مقابل Chroma](/ar/power-local-llm/pinecone-vs-weaviate-vs-qdrant-vs-chroma) — مقارنة قواعد بيانات اتجاهية لطبقة الاسترجاع المصفّاة بالبيانات الوصفية.',
         ],
       },
     },
-    schema: {
-      '@context': 'https://schema.org',
-      '@type': 'TechArticle',
-      headline: 'نشر روبوتات دردشة داخلية بنماذج لغوية محلية: الدعم التقني والموارد البشرية (2026)',
-      description: 'نشر روبوتات دردشة داخلية للدعم التقني والموارد البشرية بنماذج لغوية محلية: ربط RAG بالوثائق الداخلية، التحكم بالوصول حسب الموظف، دمج SSO، وقياس صادق لمعدل التحويل.',
-      url: 'https://www.promptquorum.com/ar/power-local-llm/enterprise-chatbot-deployment-helpdesk-hr-bots',
-      inLanguage: 'ar',
-      datePublished: '2026-09-03',
-      dateModified: '2026-09-03',
-      author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
-      publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
-      educationalLevel: 'Advanced',
-      proficiencyLevel: 'Advanced',
-      audience: { '@type': 'Audience', audienceType: 'مسؤولو تقنية المعلومات والموارد البشرية الداخليون' },
-    },
-    breadcrumbSchema: {
-      '@context': 'https://schema.org',
-      '@type': 'BreadcrumbList',
-      itemListElement: [
-        { '@type': 'ListItem', position: 1, name: 'Home', item: '[www.promptquorum.com](https://www.promptquorum.com)' },
-        { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: '[www.promptquorum.com/ar/power-local-llm](https://www.promptquorum.com/ar/power-local-llm)' },
-        { '@type': 'ListItem', position: 3, name: 'روبوتات دردشة داخلية: الدعم التقني والموارد البشرية', item: '[www.promptquorum.com/ar/power-local-llm/enterprise-chatbot-deployment-helpdesk-hr-bots](https://www.promptquorum.com/ar/power-local-llm/enterprise-chatbot-deployment-helpdesk-hr-bots)' },
-      ],
-    },
   },
   ko: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-03',
-    dateModified: '2026-09-03',
-    last_full_refresh: '2026-09-03',
-    next_refresh_due: '2027-03-03',
+    dateModified: '2026-12-13',
+    last_full_refresh: '2026-12-13',
+    next_refresh_due: '2027-06-13',
     designSkin: 'hub',
     theme: 'RAG & Document Chat',
     title: '로컬 LLM으로 사내 챗봇 구축하기: IT 헬프데스크 & HR 봇(2026)',
@@ -2756,9 +2893,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     metaDescription:
       '자체 호스팅 LLM으로 사내 IT 헬프데스크 및 HR 챗봇 구축: 내부 문서 RAG 연결, 직원 단위 접근 제어, SSO 연동, IT 티켓 전환율의 정직한 측정법.',
     twitterDescription:
-      '자체 호스팅 사내 챗봇: IT 헬프데스크와 HR 봇. 직원 간 HR 데이터 유출을 막는 접근 제어, SSO, Dify/Flowise/Open WebUI 배포 패턴.',
+      'IT 헬프데스크와 HR용 자체 호스팅 사내 챗봇: 다른 직원의 HR 데이터를 볼 수 없는 접근 제어, SSO, Dify 또는 Open WebUI 배포.',
     affiliateDisclosure: true,
-    current_models_mentioned: ['Qwen2.5 7B', 'Qwen3.6', 'Llama 4 Scout', 'Phi-3.5 Mini 3.8B', 'Mistral 7B'],
+    current_models_mentioned: ['Qwen3.6 27B', 'Mistral Small 3.2 24B'],
     current_hardware_mentioned: ['NVIDIA RTX 4090', 'NVIDIA A100 80GB'],
     audience:
       'IT 헬프데스크 티켓 전환, HR 정책 Q&A, 복지/연차 조회를 위해 자체 호스팅 챗봇 도입을 검토하는 사내 IT·HR 운영 담당자.',
@@ -2766,6 +2903,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     educationalLevel: 'Advanced',
     primaryTerm: '로컬 LLM 사내 챗봇 구축',
     targetKeywords: [
+      'HR 서비스용 챗봇',
+      'HR 헬프데스크 소프트웨어',
       '로컬 llm 사내 챗봇',
       'hr 챗봇 자체 호스팅',
       'it 헬프데스크 챗봇 로컬 llm',
@@ -2775,7 +2914,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       '사내 rag 챗봇 sso',
     ],
     leadAnswerBlock:
-      '**사내 IT 헬프데스크 및 HR 챗봇은 Dify, Flowise, Open WebUI 같은 시각적 빌더 뒤에 있는 자체 호스팅 LLM 위에 구축하고, RAG 범위를 직원 단위로 제한하며, 모델이 아니라 SSO 그룹 클레임을 통해 접근을 통제해야 합니다.** 모델은 누가 무엇을 볼 수 있는지 결코 판단하지 않습니다. 이를 판단하는 것은 검색(retrieval) 계층과 아이덴티티 제공자이며, 바로 이 경계가 한 직원의 급여나 병가 기록이 동료의 대화창에 노출되는 것을 막아줍니다.',
+      '**사내 IT 헬프데스크와 HR 챗봇은 Dify나 Open WebUI 같은 비주얼 빌더(Flowise는 개발이 중단되었습니다)를 사용해 자체 호스팅 LLM에 배포하고, RAG 범위를 직원별로 제한하며, 접근 제어는 모델이 아닌 SSO 그룹 클레임으로 적용해야 합니다.** 누가 무엇을 볼 수 있는지는 모델이 아니라 검색 계층과 ID 공급자가 결정합니다. 이 경계가 한 직원의 급여나 병가 기록이 동료의 채팅에 나타나는 것을 막습니다.',
     affiliateLinks: AFFILIATE_LINKS_KO,
     quickAnswerTop: {
       ko: {
@@ -2783,13 +2922,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         answer:
           '접근 범위를 모델 프롬프트가 아니라 검색 계층과 아이덴티티 계층에서 강제해야 합니다. 챗봇은 SSO로 직원을 인증하고, 아이덴티티 제공자는 그룹/역할 클레임을 전달하며, RAG 계층은 해당 세션이 애초에 검색할 수 있도록 허용된 문서(HR 데이터의 경우 연차 잔여일수나 특정 HR 사례 파일 같은 직원별 레코드까지 포함)만 필터링합니다. 이렇게 하면 모델은 요청자가 볼 권한이 없던 콘텐츠를 구조적으로 노출할 수 없게 됩니다.',
         bullets: [
-          'Dify, Flowise, Open WebUI에서 자체 호스팅 — 모두 자체 호스팅되거나 게이트웨이를 통해 라우팅되는 모델 위에 사내 채팅 앱을 구축할 수 있음',
+          'Dify 또는 Open WebUI에 자체 호스팅. Flowise는 보관 처리되었고 2026년 8월 31일 지원이 종료되었습니다',
           'SSO(OIDC/SAML)가 직원을 인증하고 그룹/부서 클레임을 세션에 전달',
           'RAG 검색은 세션마다 해당 클레임에 따라 필터링됨 — 문서 수준, HR 데이터는 행(row) 수준까지',
           'HR 콘텐츠(급여, 병가, 징계)는 자체 인프라를 벗어나 제3자 API로 절대 전달되지 않음',
           'IT 헬프데스크 전환율은 채팅 세션 수가 아니라 실제로 회피된 티켓 수로 측정',
         ],
-        updatedDate: '2026-09',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -2799,7 +2938,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'HR 데이터가 자체 호스팅을 필요로 하는 이유', anchor: '#hr-data-sensitivity' },
       { label: '접근 제어: 핵심 요구사항', anchor: '#access-control' },
       { label: '사내 지식 베이스 연결', anchor: '#rag-architecture' },
-      { label: '구축 패턴: Dify, Flowise, Open WebUI', anchor: '#deployment-pattern' },
+      { label: '구축 패턴: Dify, Open WebUI', anchor: '#deployment-pattern' },
+      { label: '봇 단독 처리와 사람 승인', anchor: '#request-routing' },
       { label: 'SSO 연동', anchor: '#sso-integration' },
       { label: 'IT 티켓 전환율 정직하게 측정하기', anchor: '#deflection-framing' },
       { label: '흔한 실수', anchor: '#common-mistakes' },
@@ -2814,7 +2954,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**접근 제어는 기능이 아니라 아키텍처입니다.** 자체 호스팅 사내 챗봇은 직원의 신원에 따라 각 세션이 검색할 수 있는 범위를 제한해야 합니다 — 이는 검색 계층과 아이덴티티 제공자에서 강제되어야 하며, 모델에 정중히 부탁하는 방식이어서는 안 됩니다.',
           '**HR 콘텐츠는 다른 어떤 사내 활용 사례보다 자체 호스팅의 강력한 근거가 됩니다.** 급여 밴드, 병가 세부사항, 징계 기록은 제3자 LLM API가 불필요한 처리자를 추가하게 되는 바로 그런 데이터입니다.',
-          '**Dify, Flowise, Open WebUI 같은 시각적 빌더 플랫폼은 사내 채팅 앱으로 가는 가장 빠른 길이며**, 처음부터 직접 구축할 대상이 아닙니다 — 도구별 세부 사항은 각 리뷰 글을 참고하십시오. 이 가이드는 사내 헬프데스크/HR 용도에 특화된 구축 패턴을 다룹니다.',
+          '**비주얼 빌더 플랫폼(Dify, Open WebUI)은 사내 채팅 앱을 더 빠르게 만드는 방법입니다.** 처음부터 개발할 필요가 없습니다. Flowise는 2026년에 중단되었으므로 신규 배포에 사용하지 마십시오.',
           '**SSO는 전체 접근 제어 모델이 의존하는 신원 경계입니다.** 챗봇은 누가 무엇을 볼 수 있는지 판단하기 위해 자체적인 별도 사용자 데이터베이스를 유지해서는 안 되며, 기존 IdP로부터 그룹/역할 클레임을 받아 사용해야 합니다.',
           '**IT 헬프데스크와 HR Q&A는 위험 프로필이 다른 별개의 워크로드입니다.** VPN 재설정에 대한 오답은 불편함에 그치지만, 병가 정책에 대한 오답은 컴플라이언스와 신뢰 문제로 이어집니다 — 각각 별도로 설계하고 테스트해야 합니다.',
           '**전환율은 실제로 회피된 티켓을 기준으로 측정할 때만 의미가 있으며**, 챗봇 사용량을 기준으로 해서는 안 됩니다 — 세션 수가 아니라 봇이 처리하는 카테고리의 티켓 생성 건수를 전후로 비교 추적해야 합니다.',
@@ -2822,7 +2962,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         snippetBlocks: [
           {
             type: 'one-sentence',
-            text: 'Dify, Flowise, Open WebUI 같은 시각적 빌더 플랫폼을 사용해 자체 호스팅 LLM 위에 사내 IT 헬프데스크 및 HR 챗봇을 구축하고, 모델이 아니라 SSO와 검색 범위를 통해 직원 단위 접근 제어를 강제하십시오.',
+            text: 'Dify나 Open WebUI 같은 비주얼 빌더로 자체 호스팅 LLM에 사내 IT 헬프데스크와 HR 챗봇을 배포하고, 직원별 접근 제어는 모델이 아닌 SSO와 검색 범위로 적용합니다.',
           },
           {
             type: 'plain-terms',
@@ -2836,8 +2976,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**접근 제어 계층:** 검색과 신원 확인 단계에서 강제되며, 모델 프롬프트에서 강제되지 않습니다 — 프롬프트 지시는 보안 경계가 아닙니다.',
           '**가장 민감한 HR 데이터 범주:** 급여/보상, 의료 및 휴가 세부사항, 징계 기록, 성과 평가 내용.',
-          '**이 패턴에 흔히 쓰이는 SSO 프로토콜:** OpenID Connect(OIDC)와 SAML — 아키텍처를 확정하기 전에 사용하는 자체 호스팅 빌더의 버전과 에디션이 무엇을 지원하는지 확인하십시오.',
-          '**사내 채팅 앱 구축 패턴이 확립된 배포 플랫폼:** Dify, Flowise, Open WebUI — 모두 자체 호스팅 가능하며, 이 사이트의 다른 글에서 각각 상세히 리뷰되어 있습니다.',
+          '**SSO 프로토콜:** OpenID Connect(OIDC)와 SAML. Open WebUI는 OAuth/OIDC와 신뢰 헤더 로그인을 문서화하고, Dify는 Enterprise 에디션에서 SAML과 OIDC 통합 로그인을 제공합니다.',
+          '**배포 플랫폼:** Dify와 Open WebUI는 자체 호스팅이 가능하며 개발이 계속되고 있습니다. [Flowise](/ko/power-local-llm/flowise-ai-visual-workflow-builder-review)는 보관 처리되었습니다(2026년 8월 31일 지원 종료).',
           '**전환율은 티켓 볼륨 지표이며**, 동일 티켓 카테고리의 기준 기간과 비교해 측정해야 하며, 세션 수나 만족도 지표가 아닙니다.',
         ],
       },
@@ -2882,10 +3022,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**HR 챗봇은 "우연히 HR 이야기를 하는 챗봇"이 아닙니다 — 조만간 직원이 낯선 사람에게는 절대 하지 않을 질문을 받게 될 것입니다.** 급여 비교, 휴가 신청 뒤에 숨은 가족의 의료 상황, 진행 중인 징계 절차와 관련된 질문은 HR 봇의 예외적인 경우가 아니라 일상적인 트래픽입니다.',
         items: [
           '급여 및 보상 데이터를 제3자 LLM API로 보내는 것은, 대부분 기업이 사내적으로 HR과 직속 상사에게만 접근을 제한하는 정보에 외부 처리자를 추가하는 것과 같습니다.',
-          '의료 및 휴가 세부사항(병가와 관련된 신청, 장애 편의 제공에 대한 질문)은 대부분의 개인정보보호 체계에서 특수 범주 개인정보에 해당합니다 — 이 범주를 다루는 모든 RAG 파이프라인에 적용되는 통제 항목은 [GDPR 준수 로컬 RAG](/ko/power-local-llm/local-rag-for-private-business-data)를 참고하십시오.',
+          '휴가나 편의 지원 신청에 담긴 건강 정보는 GDPR 제9조의 특수 범주 개인정보입니다. RAG 파이프라인이 이런 데이터를 다룰 때의 통제 항목은 [GDPR 준수 로컬 RAG](/ko/power-local-llm/local-rag-for-private-business-data)를 참고하십시오.',
           '징계 및 성과 평가 기록은 잘못 다루어질 경우 직접적인 법적 리스크를 초래합니다 — 이런 콘텐츠를 검색할 수 있는 HR 챗봇은 전체 구축 중 가장 엄격한 접근 범위를 필요로 합니다.',
           '추론과 검색을 자체 관리 인프라에 두는 것만으로는 GDPR, 노사협의회 공동결정 요건, 업종별 규정을 충족하지 못합니다 — 데이터 흐름도에서 처리자 하나를 제거할 뿐, 모든 의무를 이행하는 것은 아닙니다.',
           '컴플라이언스를 넘어선 실질적인 이점은, 콘텐츠가 회사 인프라를 벗어나지 않을 때 HR팀이 지식 베이스에 무엇을 담을지에 대해 훨씬 더 솔직해질 수 있다는 점입니다 — 이것이 봇을 희석된 FAQ 페이지가 아니라 실제로 유용한 도구로 만드는 요소입니다.',
+          'EU에서는 직원에게 AI 시스템과 대화 중임을 알려야 합니다([AI 법 제50조](https://artificialintelligenceact.eu/article/50/), 2026년 8월 2일부터 적용). 직원에 관한 결정에 AI를 쓰는 것은 고위험 용도로 추가 의무가 있습니다. 법률 자문이 아닙니다.',
         ],
       },
       accessControl: {
@@ -2919,15 +3060,34 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'deployment-pattern',
         title: '구축 패턴: 시각적 빌더, 범위 제한된 RAG, SSO',
         content:
-          '**Dify, Flowise, Open WebUI는 각각 오케스트레이션 계층을 처음부터 작성하지 않고도 모델 연결, RAG 검색, 채팅 UI로 구성된 사내 채팅 앱을 조립할 수 있게 해줍니다.** 아래 패턴은 구조적으로 세 가지 모두에서 동일합니다. 도구별 구체적인 설정, 라이선스, 현재 기능 상태는 각 전용 리뷰에서 다루며 여기서는 반복하지 않습니다.',
+          '**Dify와 Open WebUI를 사용하면 오케스트레이션을 직접 작성하지 않고 모델 연결, RAG 검색, 채팅 화면을 갖춘 사내 앱을 만들 수 있습니다.** 배포 전에 라이선스를 확인하십시오. [Open WebUI](https://docs.openwebui.com/license/)는 사용자가 50명을 넘으면 예외나 Enterprise 라이선스가 없는 한 브랜드 표시를 유지해야 하며, [Dify](https://github.com/langgenius/dify/blob/main/LICENSE)는 멀티테넌트 사용이나 로고 제거에 상용 라이선스가 필요합니다.',
         numberedItems: [
-          { title: '전반적인 기능의 풍부함이 아니라 사내 앱의 요구사항에 맞춰 빌더를 선택하십시오', whyItMatters: 'Open WebUI는 채팅 중심이며 사용자 그룹과 모델 접근 제어를 기본으로 제공하는데, 이는 이 용도에 필요한 문서 수준 범위 지정과 직접적으로 맞아떨어집니다. Dify는 봇이 단순 Q&A를 넘어 내부 도구(티켓 생성, 연차 잔여일수 조회)를 호출해야 할 경우 더 완전한 LLMOps/에이전트 계층을 추가합니다. Flowise는 더 가벼운 시각적 플로우 빌더입니다 — 선택 전에 [Dify 리뷰](/ko/power-local-llm/dify-ai-workflow-builder-review)와 [Flowise 리뷰](/ko/power-local-llm/flowise-ai-visual-workflow-builder-review)에서 현재 기능 및 유지관리 상태를 확인하십시오.' },
+          { title: '전반적인 기능의 풍부함이 아니라 사내 앱의 요구사항에 맞춰 빌더를 선택하십시오', whyItMatters: 'Open WebUI는 채팅 중심이며 모델과 지식 베이스를 사용자 그룹에 공유할 수 있어 문서 수준 범위를 지원합니다. 봇이 사내 도구(티켓 생성, 휴가 잔여일 조회)를 호출해야 한다면 Dify가 워크플로와 에이전트를 더합니다. Flowise는 보관 처리되어 신규 구축에는 선택지가 아닙니다. [Dify 리뷰](/ko/power-local-llm/dify-ai-workflow-builder-review)와 [Flowise 리뷰](/ko/power-local-llm/flowise-ai-visual-workflow-builder-review)를 참고하십시오.' },
           { title: '모델을 OpenAI 호환 엔드포인트 뒤에 배치하십시오', whyItMatters: 'vLLM이나 유사한 OpenAI 호환 서버를 통해 서비스하면 기반 모델이 바뀌어도 빌더 계층을 이식 가능하게 유지할 수 있습니다 — 채팅 앱과 모델 선택이 분리된 상태로 남습니다.' },
           { title: '범위가 다른 두 개의 문서 컬렉션을 구축하십시오: HR과 IT', whyItMatters: 'HR과 IT 지식을 하나의 접근 정책을 가진 단일 인덱스로 절대 결합하지 마십시오 — 민감도와 대상 사용자가 서로 다릅니다.' },
           { title: 'SSO(OIDC/SAML)를 인증 계층으로 연결하십시오', whyItMatters: '챗봇은 자체 로그인 시스템을 유지해서는 안 됩니다 — 부서나 역할 소속에 대한 신뢰할 수 있는 출처인 회사의 기존 아이덴티티 제공자로부터 신원과 그룹 클레임을 받아 사용해야 합니다.' },
           { title: '그룹 클레임을 문서 수준 범위에, 직원 ID를 행 수준 범위에 매핑하십시오', whyItMatters: '이 단계가 실제로 직원 간 데이터 노출을 막는 핵심입니다 — 자세한 이중 계층 모델은 위의 접근 제어 섹션을 참고하십시오.' },
-          { title: '완전 전환 이전에 에이전트 어시스트로 파일럿을 진행하십시오', whyItMatters: '봇이 최종 사용자에게 직접 답하기 전에, 정해진 기간 동안 HR/IT 담당자가 봇의 답변 초안을 검토하도록 하십시오 — 어떤 RAG 구축에서든 리스크를 낮추는 것과 동일한 단계적 출시 방식입니다.' },
+          { title: '완전 전환 이전에 에이전트 어시스트로 파일럿을 진행하십시오', whyItMatters: '먼저 과거 티켓 일부로 봇을 시험한 다음, 직원에게 직접 답하기 전에 일정 기간 HR·IT 담당자가 답변 초안을 검토합니다.' },
           { title: '검색을 로그로 남기고 에스컬레이션 경로를 설정하십시오', whyItMatters: 'RAG 계층이 신뢰할 수 있고 범위가 명확한 출처 매칭으로 답할 수 없는 모든 질의는 모델이 추측하게 두는 대신 헬프데스크 티켓이나 HR 담당자 같은 사람에게 라우팅되어야 합니다.' },
+        ],
+      },
+      requestRouting: {
+        id: 'request-routing',
+        title: '봇이 혼자 끝낼 수 있는 요청과 사람이 필요한 요청',
+        content:
+          '**답변과 준비는 봇에게 맡기고, 접근 권한·비용·장비·인사 기록을 바꾸는 작업은 사람이 승인합니다.** 아래 구분은 출발점이므로 사내 규정에 맞게 조정하십시오.',
+        columns: ['요청', '봇 단독 처리', '사람 또는 승인 필요'],
+        rows: [
+          { '요청': '비밀번호 재설정', '봇 단독 처리': '절차 안내, 셀프서비스 시작', '사람 또는 승인 필요': '본인 확인 실패, 잠긴 관리자 계정' },
+          { '요청': '접근 권한 신청', '봇 단독 처리': '정보 수집, 티켓 생성', '사람 또는 승인 필요': '시스템 책임자 승인' },
+          { '요청': '노트북 신청', '봇 단독 처리': '규정 확인, 신청서 작성', '사람 또는 승인 필요': '관리자와 예산 승인' },
+          { '요청': '인사 증명서', '봇 단독 처리': '템플릿으로 초안 작성', '사람 또는 승인 필요': 'HR 확인 및 서명' },
+          { '요청': '휴가 잔여일 또는 정정', '봇 단독 처리': '로그인한 직원의 잔여일 조회', '사람 또는 승인 필요': '기록 정정 전부' },
+        ],
+        items: [
+          '티켓 시스템으로 넘길 때 전체 대화를 함께 전달해 직원이 같은 질문을 반복하지 않게 합니다.',
+          '봇은 Microsoft Teams, Slack, 인트라넷에서 제공할 수 있지만, 모든 채널이 검증된 SSO 신원을 검색 계층에 전달해야 합니다.',
+          '규정 문서마다 담당자와 버전 날짜를 지정하고, 대체된 버전은 인덱스에서 삭제해 봇이 옛 규정을 인용하지 않게 합니다.',
         ],
       },
       ssoIntegration: {
@@ -2936,7 +3096,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**사내 봇에서 SSO는 선택적인 편의 기능이 아닙니다 — 전체 접근 제어 모델이 구축되는 신원 경계 그 자체입니다.** SSO가 없으면 챗봇은 누가 질문하는지 신뢰성 있게 알 방법이 없거나, 실제 시스템과 필연적으로 어긋나게 되는 별도의 병렬 신원 시스템을 유지하게 됩니다.',
         items: [
-          'OpenID Connect(OIDC)와 SAML은 자체 호스팅 채팅 앱을 회사의 아이덴티티 제공자(Okta, Azure AD/Entra ID, Google Workspace 등)에 연결하는 데 흔히 쓰이는 두 프로토콜입니다 — 어떤 프로토콜을 얼마나 깊게 통합할 수 있는지는 빌더 플랫폼과 에디션에 따라 다르므로, 프로젝트 범위를 정하기 전에 사용 중인 버전에서 현재 지원 여부를 확인하십시오.',
+          'OpenID Connect(OIDC)와 SAML은 채팅 앱을 Okta, Microsoft Entra ID, Google Workspace 같은 ID 공급자에 연결하는 일반적인 프로토콜입니다. [Open WebUI](https://docs.openwebui.com/features/authentication-access/auth/sso/)는 OIDC(한 번에 공급자 하나)와 클레임 기반 그룹 동기화를 문서화하며 SAML은 설명하지 않습니다. [Dify Enterprise](https://enterprise-docs.dify.ai/en/3.3.x/administer/sso/introduction)는 웹 앱용 SAML과 OIDC를 문서화합니다.',
           '아이덴티티 제공자가 그룹 및 부서 소속에 대한 유일한 신뢰 출처여야 합니다 — 챗봇은 중복된 명부를 유지하는 대신 세션 시작 시 해당 클레임을 읽어옵니다.',
           '접근 제어 섹션에서 설명한 대로, 세션 수준 클레임(부서, 고용 형태, 직급, 지역)이 해당 세션에서 RAG 계층이 질의할 수 있는 문서 컬렉션을 결정합니다.',
           '개인 데이터 조회(연차 잔여일수, 복지 가입 상태)의 경우, 봇이 호출하는 도구는 반드시 인증된 SSO 세션 토큰에서 직원 ID를 가져와야 하며 채팅창에 사용자가 입력한 텍스트에서 가져와서는 안 됩니다 — 이렇게 해야 사용자가 다른 사람의 ID를 입력해 해당 레코드를 검색하는 것을 막을 수 있습니다.',
@@ -2978,6 +3138,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[SAML 2.0 스펙, OASIS](https://www.oasis-open.org/standard/saml/) — 엔터프라이즈 환경에서 흔히 쓰이는 대체 SSO 프로토콜.',
           '[Open WebUI 문서](https://docs.openwebui.com/) — 구축 패턴과 관련해 참조한 사용자 그룹 및 모델 접근 제어 기능.',
           '[vLLM 문서](https://docs.vllm.ai/) — 모델 연결 단계와 관련해 참조한 OpenAI 호환 서빙 계층.',
+          '[Open WebUI SSO 문서](https://docs.openwebui.com/features/authentication-access/auth/sso/)와 [라이선스](https://docs.openwebui.com/license/) — 로그인 방식과 브랜드 조건.',
+          '[Dify Enterprise SSO 문서](https://enterprise-docs.dify.ai/en/3.3.x/administer/sso/introduction)와 [Dify 라이선스](https://github.com/langgenius/dify/blob/main/LICENSE) — 통합 로그인과 상용 라이선스 조건.',
+          '[Flowise 저장소](https://github.com/FlowiseAI/Flowise) — 보관된 프로젝트 상태.',
+          '[EU AI 법 제50조](https://artificialintelligenceact.eu/article/50/) — AI와 상호작용함을 알릴 의무.',
         ],
       },
       faq: {
@@ -2990,7 +3154,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Dify, Flowise, Open WebUI가 이 접근 제어를 자체적으로 강제할 수 있나요?',
-            a: 'Open WebUI는 문서 수준 범위 지정에 잘 맞는 사용자 그룹 및 모델 접근 제어 기능을 기본으로 제공합니다. Dify와 Flowise는 검색 필터링 및 신원 클레임 로직을 직접 구축할 워크플로/오케스트레이션 계층을 제공합니다. 이 가이드에서 설명한 직원별 행 수준 필터링은 플랫폼의 RAG 및 신원 통합 위에 직접 설정하는 것이며, 모든 예외 상황에 대해 이미 완성된 형태로 제공되는 기능이 아닙니다 — 사용 중인 자체 호스팅 버전의 현재 기능은 [Dify 리뷰](/ko/power-local-llm/dify-ai-workflow-builder-review)와 [Flowise 리뷰](/ko/power-local-llm/flowise-ai-visual-workflow-builder-review)를 통해 확인하십시오.',
+            a: 'Open WebUI는 모델과 지식 베이스를 그룹에 공유할 수 있어 문서 수준 범위를 지원합니다. Dify는 검색 필터를 구성하는 워크플로 계층을 제공합니다. 직원별 레코드 수준 필터링은 직접 구현해야 하며, 보통 서버 측 세션에서 신원을 가져오는 도구로 만듭니다. Flowise는 보관 처리되었으므로 신규 배포에 사용하지 마십시오. 사용 중인 버전의 동작을 확인하고 [Dify 리뷰](/ko/power-local-llm/dify-ai-workflow-builder-review)를 참고하십시오.',
           },
           {
             q: 'HR 챗봇 데이터를 왜 제3자 클라우드 LLM API에서 멀리해야 하나요?',
@@ -3010,7 +3174,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'HR 챗봇은 답변을 완전히 자동화해야 하나요, 아니면 항상 사람이 개입해야 하나요?',
-            a: '대부분의 HR 구축은 에이전트 어시스트로 시작해야 합니다 — 봇이 정책 인용을 포함한 답변 초안을 작성하고, HR 팀원이 직원에게 전달되기 전에 검토합니다 — 그리고 리스크가 가장 낮고 정의가 명확한 카테고리(일반적인 연차 잔여일수 조회, 표준 정책 FAQ)에 한해서만 직접 셀프서비스로 확장해야 합니다. 민감한 카테고리(의료 상황과 관련된 휴가, 징계 사안, 보상 질문)는 설계상 사람에게 라우팅되어야 하며, 에스컬레이션율은 자동화 실패가 아니라 주요 품질 지표로 추적해야 합니다.',
+            a: '사내 헬프데스크와 HR 문의는 일반적으로 외부 컨택센터보다 양이 적으므로, 7-32B급 중형 모델(예: Qwen3.6 27B 또는 Mistral Small 3.2 24B)이 검색 기반 답변의 합리적인 출발점입니다. 자체 규정 문서와 언어로 시험하십시오. PromptQuorum은 이 용도로 이 모델들을 테스트하지 않았습니다. 모델 구분은 [기업 고객 지원용 로컬 LLM](/ko/power-local-llm/best-local-llms-customer-support-call-centers-enterprise)을 참고하십시오.',
           },
           {
             q: '사내 헬프데스크나 HR 챗봇에는 어떤 모델 크기가 적절한가요?',
@@ -3019,6 +3183,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             q: 'IT 운영 매뉴얼도 HR 데이터와 동일한 수준의 엄격한 접근 제어가 필요한가요?',
             a: '그렇습니다. IT 운영 매뉴얼에는 자격 증명, 사내 네트워크 토폴로지, 보안 절차가 담긴 경우가 많습니다 — HR 기록처럼 개인 데이터는 아니지만, 잘못된 대상에게 유출되면 공격 지도 역할을 하는 콘텐츠입니다. IT 지식을 본질적으로 리스크가 낮다고 취급하는 대신, HR 콘텐츠에 사용하는 것과 동일한 문서 수준 접근 제어 메커니즘으로 역할과 필요에 따라(예: IT 담당자와 특정 에스컬레이션 계층) 운영 매뉴얼 접근 범위를 제한하십시오.',
+          },
+          {
+            q: '사람 없이 봇이 끝낼 수 있는 사내 요청은 무엇입니까?',
+            a: '출처를 밝힌 규정 답변, 로그인한 직원 본인의 잔여일 조회, 절차 안내, 내용이 채워진 티켓 생성은 대개 봇 혼자 처리할 수 있습니다. 접근 권한, 장비 주문, 기록 정정, 서명이 필요한 증명서는 백엔드 시스템을 바꾸므로 사람의 승인을 유지합니다.',
+          },
+          {
+            q: '규정 문서로 사내 HR 서비스용 챗봇을 안전하게 만들려면 어떻게 합니까?',
+            a: '먼저 개인 기록 없이 공개된 규정만 사용합니다. 담당자와 버전 날짜가 있는 별도 HR 컬렉션에 색인하고, SSO를 필수로 하며, 그룹별로 검색을 필터링하고, 답변마다 출처 구절을 보여 주고, 모호하거나 민감한 질문은 HR에 넘깁니다. 휴가 잔여일 같은 개인 조회는 로그인 신원을 사용하는 도구로 나중에 추가합니다.',
+          },
+          {
+            q: '직원에게 AI와 대화 중임을 알려야 합니까?',
+            a: 'EU에서는 상황상 명백하지 않은 한 알려야 합니다. AI 법 제50조는 2026년 8월 2일부터 적용됩니다. 채팅 창의 명확한 안내로 실무상 대응할 수 있습니다. 직원에 관한 결정에 쓰는 경우에는 이후 일정에 따라 고위험 의무가 더해집니다. 한국에서는 개인정보 보호법 적용 여부도 법무팀과 확인하십시오.',
+          },
+          {
+            q: 'HR 헬프데스크 소프트웨어가 필요합니까, 직접 만든 HR 서비스용 챗봇으로 충분합니까?',
+            a: '역할이 다릅니다. HR 헬프데스크 소프트웨어는 사례, 승인, 기한, 담당자를 관리합니다. 챗봇은 문서를 바탕으로 질문에 답합니다. 승인이나 후속 조치가 필요한 요청은 헬프데스크나 티켓 시스템을 공식 기록으로 두고 봇을 연결하십시오.',
           },
         ],
       },
@@ -3032,35 +3212,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[민감한 문서를 위한 GDPR 준수 로컬 RAG](/ko/power-local-llm/local-rag-for-private-business-data) — HR을 포함해 규제 대상 개인정보를 다루는 모든 RAG 구축에 적용되는 통제 항목 모음.',
           '[업무 문서용 최고의 RAG 도구](/ko/power-local-llm/best-rag-tools-for-business-documents-2026) — 이 구축의 검색 계층을 위한 RAG 플랫폼 비교.',
           '[Dify 리뷰: 오픈소스 LLMOps 플랫폼](/ko/power-local-llm/dify-ai-workflow-builder-review) — 이 가이드에서 언급한 시각적 빌더 옵션 중 하나에 대한 도구 수준의 상세 정보.',
-          '[Flowise 리뷰: 시각적 LangChain 워크플로 빌더](/ko/power-local-llm/flowise-ai-visual-workflow-builder-review) — 다른 시각적 빌더 옵션에 대한 도구 수준의 상세 정보와 현재 유지관리 상태.',
+          '[Flowise 리뷰: 비주얼 LangChain 워크플로 빌더](/ko/power-local-llm/flowise-ai-visual-workflow-builder-review) — 프로젝트가 중단된 이유와 기존 설치에 미치는 영향.',
           '[AnythingLLM vs PrivateGPT vs Open WebUI](/ko/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag) — Open WebUI의 기본 접근 제어 기능을 포함한 비교.',
           '[Pinecone vs Weaviate vs Qdrant vs Chroma](/ko/power-local-llm/pinecone-vs-weaviate-vs-qdrant-vs-chroma) — 메타데이터로 필터링되는 검색 계층을 위한 벡터 데이터베이스 비교.',
         ],
       },
-    },
-    schema: {
-      '@context': 'https://schema.org',
-      '@type': 'TechArticle',
-      headline: '로컬 LLM으로 사내 챗봇 구축하기: IT 헬프데스크 & HR 봇(2026)',
-      description: '자체 호스팅 LLM으로 사내 IT 헬프데스크 및 HR 챗봇 구축: 내부 문서 RAG 연결, 직원 단위 접근 제어, SSO 연동, IT 티켓 전환율의 정직한 측정법.',
-      url: 'https://www.promptquorum.com/ko/power-local-llm/enterprise-chatbot-deployment-helpdesk-hr-bots',
-      inLanguage: 'ko',
-      datePublished: '2026-09-03',
-      dateModified: '2026-09-03',
-      author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
-      publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
-      educationalLevel: 'Advanced',
-      proficiencyLevel: 'Advanced',
-      audience: { '@type': 'Audience', audienceType: '사내 IT·HR 운영 담당자' },
-    },
-    breadcrumbSchema: {
-      '@context': 'https://schema.org',
-      '@type': 'BreadcrumbList',
-      itemListElement: [
-        { '@type': 'ListItem', position: 1, name: 'Home', item: '[www.promptquorum.com](https://www.promptquorum.com)' },
-        { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: '[www.promptquorum.com/ko/power-local-llm](https://www.promptquorum.com/ko/power-local-llm)' },
-        { '@type': 'ListItem', position: 3, name: '사내 챗봇 구축: IT 헬프데스크 & HR 봇', item: '[www.promptquorum.com/ko/power-local-llm/enterprise-chatbot-deployment-helpdesk-hr-bots](https://www.promptquorum.com/ko/power-local-llm/enterprise-chatbot-deployment-helpdesk-hr-bots)' },
-      ],
     },
   },
 }
