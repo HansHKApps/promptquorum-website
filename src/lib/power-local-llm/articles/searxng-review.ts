@@ -199,7 +199,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: 'Connect the front end',
-            whyItMatters: 'In Open WebUI, open Settings > Web Search in the admin section, turn on Web Search, choose searxng and enter your instance\'s `/search` address: `http://searxng:8080/search` when both containers share a Docker network. If SearXNG publishes its port on the host, use `http://host.docker.internal:8080/search` instead ([Open WebUI web search guide](https://docs.openwebui.com/features/web-search/)). Then switch on Web Search in the chat.',
+            whyItMatters: 'In Open WebUI, open Settings > Web Search in the admin section, turn on Web Search, choose searxng and enter your instance\'s `/search` address: `http://searxng:8080/search` when both containers share a Docker network. With a SearXNG port mapped to your own machine, use `http://host.docker.internal:8080/search` instead ([Open WebUI web search guide](https://docs.openwebui.com/features/web-search/)). Then switch on Web Search in the chat.',
           },
         ],
       },
