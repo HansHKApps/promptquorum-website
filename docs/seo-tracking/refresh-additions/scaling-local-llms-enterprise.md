@@ -1,0 +1,985 @@
+
+## 2026-12-13 (vs origin/main)
+- This guide covers what changes when a local LLM moves from one workstation to a shared company service: serving engine, GPU sizing, load balancing, autoscaling, failover, monitoring and cost. The GPU and user ranges are planning starting points, not benchmarks; PromptQuorum has not load-tested them.
+- **Scaling a local LLM for enterprise use means running several model replicas behind a load balancer, sizing GPUs from a load test, scaling on the number of waiting requests, and monitoring latency and errors.** A common pattern is vLLM on Kubernetes with spare GPU capacity for failures.
+- Scaling a local LLM from one machine to enterprise production means adding model replicas, load balancing, spare GPU capacity, autoscaling, monitoring and disaster recovery, typically with Kubernetes and a serving engine such as vLLM.
+- Running one AI model on one computer for yourself is simple. Running it for hundreds of employees at once needs several GPUs, a system that sends each request to a free copy of the model, a spare for when hardware fails, and dashboards that show when the service slows down.
+- **Single GPU:** prototype or small team, one Ollama or vLLM server, no uptime promise.
+- **Multi-GPU:** several model replicas behind a load balancer, usually on Kubernetes.
+- **Large rollout:** 20-100 GPUs across zones as a planning range for 200-1000 concurrent users.
+- **Autoscaling:** scale on waiting requests and latency, not on CPU load.
+- **Sizing:** load-test one GPU first, then add spare capacity for failures.
+- **Cost:** compare your real monthly API bill with hardware, power and staff costs.
+- How Do You Deploy a Local LLM in an Enterprise?
+- **Define the workload and the service target first, then load-test one GPU before buying more.**
+- Define the workload: number of users, requests at peak, prompt and answer length, latency and uptime targets.
+- Choose the model and the serving engine; vLLM is a common open-source choice for shared GPU serving.
+- Load-test one GPU with your own prompts and record tokens per second and latency at rising concurrency.
+- Size the GPU pool from the peak load and add spare capacity for a failed GPU or node.
+- Deploy replicas on Kubernetes with readiness and startup probes on the vLLM /health endpoint.
+- Put a gateway in front for authentication, rate limits and audit logs.
+- Set up metrics, alerts and autoscaling.
+- Test failures on purpose: stop a pod and a node and watch what users see.
+- **Add capacity in stages, and move to the next stage only when measured load requires it.** The ranges below are starting points for planning.
+- Ollama on a laptop or one GPU server
+- Kubernetes multi-zone, autoscaling
+- A 99.9% uptime target allows about 8.8 hours of downtime per year. A model too large for one GPU can be split with [tensor or pipeline parallelism in vLLM](https://docs.vllm.ai/en/latest/serving/parallelism_scaling.html).
+- How Many GPUs Do You Need?
+- **GPUs = (requests generating at the same time × tokens per second each user needs) ÷ tokens per second one GPU sustains, rounded up, plus spare.**
+- Worked example with assumed values: 100 simultaneous requests × 20 tokens per second = 2,000 tokens per second. If your load test shows 800 tokens per second per GPU, you need 3 GPUs plus 1 spare.
+- Employees are not the same as simultaneous requests: in an office of 50 to 100 people, only a part of them generate text at any moment. Measure this in a pilot.
+- Model size and context length also set a floor: weights plus the key-value (KV) cache for all active requests must fit in GPU memory.
+- **A load balancer spreads requests across identical inference pods.**
+- **Kubernetes Service:** the default iptables mode picks a backend pod at random, so strict round-robin is not guaranteed.
+- **Queue-aware routing:** a gateway or router that sends requests to the pod with the fewest waiting requests helps when answer lengths vary.
+- **Gateway:** a reverse proxy such as nginx or Traefik, or an LLM gateway, adds authentication, rate limits and logging.
+- **Sticky sessions:** keep a user on one pod to reuse cached context, but plan for the pod failing.
+- **Overload:** decide what happens when all pods are full, for example a queue limit, per-team rate limits and a clear busy message.
+- apiVersion: v1\nkind: Service\nmetadata:\n  name: llm-inference\nspec:\n  selector:\n    app: vllm-inference\n  ports:\n  - port: 8000\n    targetPort: 8000\n  type: LoadBalancer\n  sessionAffinity: None  # backend pod chosen by kube-proxy
+- How Do You Autoscale an LLM Server From Queue Depth?
+- **Scale on the vLLM metric `vllm:num_requests_waiting`, collected by Prometheus and read by KEDA (Kubernetes Event-Driven Autoscaling).** CPU usage says little about a GPU-bound model server.
+- Add a latency trigger as a safety net, and scale down slowly: a new pod has to pull the image and load the model before it is ready, which can take minutes.
+- Published examples use different queue thresholds (5 in the vLLM Production Stack tutorial, 25 per pod in the AWS walkthrough), so set yours from your own load test. Autoscaling only helps if free GPUs are available.
+- apiVersion: keda.sh/v1alpha1\nkind: ScaledObject  # KEDA object for the vLLM Deployment\nmetadata:\n  name: llm-inference\nspec:\n  scaleTargetRef:\n    name: vllm-inference\n  minReplicaCount: 2\n  maxReplicaCount: 6\n  advanced:\n    horizontalPodAutoscalerConfig:\n      behavior:\n        scaleDo
+- **High availability needs more than one of every critical part.**
+- **Pod replicas:** run at least two inference pods on different nodes.
+- **Health checks:** a readiness probe removes a pod from the Service while it cannot answer.
+- **GPU faults:** Kubernetes stops scheduling new pods onto an unhealthy GPU but does not move a pod that already uses it; alert on this and restart or drain.
+- **Model storage:** keep model files in replicated storage or cached on several nodes.
+- **Site failure:** route traffic to a second location if your targets require it.
+- **vLLM exposes Prometheus metrics at `/metrics`; watch at least these:**
+- **Waiting requests:** `vllm:num_requests_waiting`; a queue that keeps growing means demand exceeds capacity.
+- **Running requests:** `vllm:num_requests_running`.
+- **KV cache usage:** `vllm:kv_cache_usage_perc`; near 1 means GPU memory is the limit.
+- **Time to first token and total latency:** p50, p95 and p99.
+- **Error rate:** share of failed requests, with a limit derived from your service target.
+- **Uptime:** share of time the service answers.
+- **Cost per request:** hardware, power and staff costs divided by requests served.
+- **Local hosting pays off only when steady volume keeps the GPUs busy.** Compare against a real price: Claude Sonnet 5.5 lists at $2 per 1 million input tokens and $10 per 1 million output tokens, so 100 million output tokens a month cost $1,000 plus input.
+- Break-even in months = hardware cost ÷ (monthly API bill − monthly cost of power, hosting and staff). If the result of the subtraction is zero or negative, local hosting does not pay off on cost alone.
+- **GPU utilization:** busier GPUs lower the cost per request.
+- **Quantization:** 4-bit weights need roughly a quarter of the memory of 16-bit weights; the KV cache is not reduced by this, and speed and quality must be tested.
+- **Batching:** larger batches raise throughput but can raise latency.
+- **Autoscaling:** turning off rented GPUs at night saves money; owned GPUs save mainly power.
+- **Shared base model:** vLLM can serve several LoRA adapters on one base model instead of one model per team.
+- **No latency target.** Agree on time to first token and p95 or p99 latency before buying hardware.
+- **Buying for peak without measuring.** Start with one GPU, measure, then add capacity.
+- **Untested failover.** Stop a pod and a node on purpose before users do it for you.
+- **Watching only GPU utilization.** Users feel latency and errors.
+- **Keeping the default context length.** Ollama defaults to 4k tokens below 24 GiB of VRAM; long documents need more, and more context needs more memory.
+- **Assuming a desktop setup scales.** Ollama handles one request per model at a time by default on most backends; tune it or use a serving engine built for concurrency.
+- **No audit logging or data protection review.** Decide what you log, who sees it and how long you keep it, and involve your data protection officer.
+- How many GPUs do we need for an enterprise deployment?
+- It depends on model, context length, simultaneous requests and speed target. Multiply simultaneous requests by the tokens per second each needs, divide by the throughput one GPU reached in your load test, round up and add a spare.
+- What is the difference between load balancing and autoscaling?
+- Load balancing distributes requests across the pods that exist. Autoscaling changes how many pods exist. Both are needed.
+- Run spare capacity and at least two replicas. Kubernetes marks an unhealthy GPU as not allocatable for new pods, but a pod already using it stays assigned, so monitor for this and restart the pod or drain the node.
+- What latency target should we set?
+- Set it from the use case. Chat users mostly notice time to first token; autocomplete needs much faster responses than document summaries. Test targets with real users before fixing an SLA.
+- Collect per-pod and cluster-wide metrics with Prometheus and show them in Grafana: waiting and running requests, KV cache usage, time to first token, latency, errors and GPU health.
+- Only at high, steady volume. Compare your monthly API bill with the hardware cost spread over its lifetime plus power, hosting and staff. At low volume an API is usually cheaper; data control can still justify local hosting.
+- Why does a new LLM pod take so long to become ready?
+- It has to start the container image and load many gigabytes of model weights into GPU memory. Cache images and weights on the node, keep a minimum number of replicas and set a startup probe that allows enough time.
+- Can we deploy custom-tuned models at scale?
+- Yes. A fully fine-tuned model is served like any other model. vLLM can also serve LoRA adapters on a shared base model with the --enable-lora and --lora-modules options.
+- Where do we get enterprise support for a vLLM-based platform?
+- Commercial options include Red Hat AI Inference, a supported distribution of vLLM, and NVIDIA NIM, which needs an NVIDIA AI Enterprise licence for production use. Compare support terms and price with the vendors.
+- Can regulated organizations run this on their own premises?
+- Yes, technically the whole stack, including retrieval over internal documents, can run on your own servers. Local hosting does not by itself make a deployment compliant: access control, logging, retention and a review by your data protection and security teams are still required. This is not legal a
+- What hardware does an office of 50 to 100 employees need?
+- Run a pilot first. Count how many people send requests at the same time at peak, choose a model that fits your GPU memory, and apply the sizing formula. Plan a second GPU or server if the service must survive a hardware failure.
+- [Enterprise LLM Inference Servers 2026](/power-local-llm/enterprise-llm-inference-servers-vllm-tgi-nim) -- vLLM, TGI and NVIDIA NIM compared for multi-GPU serving.
+- [Local LLM Power Consumption](/local-llms/local-llm-power-consumption) -- Hardware and running costs.
+- [Corporate RAG with Local LLMs](/local-llms/corporate-rag-local-llms) -- Document Q&A at scale.
+- [Enterprise Compliance for Local LLMs](/local-llms/enterprise-compliance-local-llms) -- Compliance controls in scaled deployments.
+- [Enterprise GPU Server Buying Guide 2026](/local-llms/enterprise-gpu-server-buying-guide) -- Rack-scale GPU servers compared.
+- [Renting Cloud GPUs vs Buying On-Prem](/local-llms/renting-gpu-cloud-vs-buying-on-prem-enterprise-ai) -- The procurement decision.
+- [Secure Offline Local LLM Workflow](/local-llms/secure-offline-local-llm-workflow) -- Working with sensitive data.
+- [Why Enterprises Use Local LLMs](/local-llms/why-enterprises-use-local-llms) -- Use cases and reasons.
+- [Local RAG](/local-llms/local-rag-2026) -- Retrieval-augmented generation on your own hardware.
+- [vLLM: parallelism and scaling](https://docs.vllm.ai/en/latest/serving/parallelism_scaling.html)
+- [vLLM: production metrics](https://docs.vllm.ai/en/latest/usage/metrics.html)
+- [vLLM: LoRA adapters](https://docs.vllm.ai/en/latest/features/lora.html)
+- [vLLM Production Stack: autoscaling with KEDA](https://docs.vllm.ai/projects/production-stack/en/latest/use_cases/autoscaling-keda.html)
+- [AWS: autoscaling inference with HPA and KEDA](https://docs.aws.amazon.com/eks/latest/userguide/ml-inference-autoscaling-hpa-keda.html)
+- [Kubernetes: virtual IPs and service proxies](https://kubernetes.io/docs/reference/networking/virtual-ips/)
+- [Kubernetes: device plugins](https://kubernetes.io/docs/concepts/extend-kubernetes/compute-storage-net/device-plugins/)
+- [Ollama: FAQ](https://docs.ollama.com/faq)
+- [Ollama: context length](https://docs.ollama.com/context-length)
+- [Claude API pricing](https://platform.claude.com/docs/en/about-claude/pricing)
+- [Red Hat AI Inference](https://developers.redhat.com/products/red-hat-ai/inference)
+- Esta guía explica qué cambia cuando un LLM local pasa de un equipo de trabajo a un servicio compartido de la empresa: motor de inferencia, dimensionamiento de GPU, balanceo de carga, autoescalado, conmutación por error, monitoreo y costos. Los rangos de GPU y usuarios son puntos de partida para plan
+- **Escalar un LLM local para uso empresarial significa ejecutar varias réplicas del modelo detrás de un balanceador, dimensionar las GPU con una prueba de carga, escalar según las solicitudes en espera y monitorear latencia y errores.** Un patrón común es vLLM sobre Kubernetes con capacidad de GPU de
+- Arquitectura: de una máquina al sistema distribuido
+- Errores comunes al escalar
+- Escalar un LLM local de una máquina a producción empresarial implica añadir réplicas del modelo, balanceo de carga, GPU de reserva, autoescalado, monitoreo y recuperación ante desastres, normalmente con Kubernetes y un motor de inferencia como vLLM.
+- Ejecutar un modelo de IA en tu propio ordenador es sencillo. Para cientos de empleados a la vez necesitas varias GPU, un sistema que envíe cada solicitud a una copia libre del modelo, reserva para cuando falle el hardware y paneles que muestren cuándo el servicio se vuelve lento.
+- **Una GPU:** prototipo o equipo pequeño, un servidor Ollama o vLLM, sin compromiso de disponibilidad.
+- **Multi-GPU:** varias réplicas del modelo detrás de un balanceador, normalmente en Kubernetes.
+- **Gran despliegue:** 20-100 GPU en varias zonas como rango de planificación para 200-1000 usuarios concurrentes.
+- **Autoescalado:** escala según solicitudes en espera y latencia, no según la CPU.
+- **Dimensionamiento:** prueba primero una GPU bajo carga y añade reserva para fallos.
+- **Costos:** compara tu factura mensual real de API con hardware, energía y personal.
+- ¿Cómo desplegar un LLM local en una empresa?
+- **Define primero la carga de trabajo y el objetivo de servicio, y prueba una GPU bajo carga antes de comprar más.**
+- Define la carga: número de usuarios, solicitudes en el pico, longitud de prompts y respuestas, y objetivos de latencia y disponibilidad.
+- Elige el modelo y el motor de inferencia; vLLM es una opción de código abierto habitual para GPU compartidas.
+- Prueba una GPU con tus propios prompts y anota tokens por segundo y latencia con concurrencia creciente.
+- Dimensiona el grupo de GPU según el pico y añade reserva para una GPU o un nodo caídos.
+- Despliega réplicas en Kubernetes con sondas de disponibilidad y arranque sobre el endpoint /health de vLLM.
+- Coloca un gateway delante para autenticación, límites de uso y registros de auditoría.
+- Configura métricas, alertas y autoescalado.
+- Provoca fallos a propósito: detén un pod y un nodo y observa qué ven los usuarios.
+- ¿Cómo escalar de una máquina a un sistema distribuido?
+- **Añade capacidad por etapas y pasa a la siguiente solo cuando la carga medida lo exija.** Los rangos siguientes son puntos de partida para planificar.
+- Ollama en un portátil o un servidor GPU
+- Kubernetes multizona, autoescalado
+- Un objetivo de disponibilidad del 99.9 % permite unas 8.8 horas de caída al año. Un modelo demasiado grande para una GPU puede repartirse con [paralelismo de tensores o de pipeline en vLLM](https://docs.vllm.ai/en/latest/serving/parallelism_scaling.html).
+- **GPU = (solicitudes generando a la vez × tokens por segundo que necesita cada usuario) ÷ tokens por segundo sostenidos por una GPU, redondeado hacia arriba, más la reserva.**
+- Ejemplo con valores supuestos: 100 solicitudes simultáneas × 20 tokens por segundo = 2,000 tokens por segundo. Si tu prueba de carga da 800 tokens por segundo por GPU, necesitas 3 GPU más 1 de reserva.
+- El número de empleados no equivale a solicitudes simultáneas: en una oficina de 50 a 100 personas, solo una parte genera texto en cada momento. Mídelo en un piloto.
+- El tamaño del modelo y la longitud de contexto marcan además un mínimo: los pesos más la caché clave-valor (KV) de todas las solicitudes activas deben caber en la memoria de la GPU.
+- **Un balanceador reparte las solicitudes entre pods de inferencia idénticos.**
+- **Service de Kubernetes:** el modo iptables por defecto elige un pod al azar, así que no se garantiza un round-robin estricto.
+- **Enrutamiento según la cola:** un gateway o router que envía al pod con menos solicitudes en espera ayuda cuando la longitud de las respuestas varía.
+- **Gateway:** un proxy inverso como nginx o Traefik, o un gateway de LLM, añade autenticación, límites y registro.
+- **Sesiones adhesivas:** mantienen al usuario en un pod para reutilizar el contexto en caché, pero prevé que el pod falle.
+- **Sobrecarga:** decide qué ocurre cuando todos los pods están llenos, por ejemplo un límite de cola, cuotas por equipo y un aviso claro de servicio ocupado.
+- apiVersion: v1\nkind: Service\nmetadata:\n  name: llm-inference\nspec:\n  selector:\n    app: vllm-inference\n  ports:\n  - port: 8000\n    targetPort: 8000\n  type: LoadBalancer\n  sessionAffinity: None  # backend pod chosen by kube-proxy
+- ¿Cómo autoescalar un servidor LLM según la cola?
+- **Escala según la métrica `vllm:num_requests_waiting` de vLLM, recogida por Prometheus y leída por KEDA (Kubernetes Event-Driven Autoscaling).** El uso de CPU dice poco de un servidor de modelos limitado por la GPU.
+- Añade un disparador de latencia como red de seguridad y reduce despacio: un pod nuevo debe descargar la imagen y cargar el modelo, lo que puede tardar minutos.
+- Los ejemplos publicados usan umbrales distintos (5 en el tutorial de vLLM Production Stack, 25 por pod en la guía de AWS), así que fija el tuyo con tu propia prueba de carga. El autoescalado solo ayuda si hay GPU libres.
+- apiVersion: keda.sh/v1alpha1\nkind: ScaledObject  # KEDA object for the vLLM Deployment\nmetadata:\n  name: llm-inference\nspec:\n  scaleTargetRef:\n    name: vllm-inference\n  minReplicaCount: 2\n  maxReplicaCount: 6\n  advanced:\n    horizontalPodAutoscalerConfig:\n      behavior:\n        scaleDo
+- **La alta disponibilidad exige más de una unidad de cada parte crítica.**
+- **Réplicas de pods:** ejecuta al menos dos pods de inferencia en nodos distintos.
+- **Comprobaciones de salud:** una sonda de disponibilidad retira del Service al pod que no puede responder.
+- **Fallos de GPU:** Kubernetes deja de programar pods nuevos en una GPU defectuosa, pero no mueve el pod que ya la usa; genera una alerta y reinicia o vacía el nodo.
+- **Almacenamiento del modelo:** guarda los archivos replicados o en caché en varios nodos.
+- **Fallo de sede:** desvía el tráfico a una segunda ubicación si tus objetivos lo exigen.
+- **vLLM expone métricas de Prometheus en `/metrics`; vigila al menos estas:**
+- **Solicitudes en espera:** `vllm:num_requests_waiting`; una cola que no deja de crecer indica que la demanda supera la capacidad.
+- **Solicitudes en ejecución:** `vllm:num_requests_running`.
+- **Uso de la caché KV:** `vllm:kv_cache_usage_perc`; cerca de 1, el límite es la memoria de la GPU.
+- **Tiempo hasta el primer token y latencia total:** p50, p95 y p99.
+- **Tasa de error:** proporción de solicitudes fallidas, con un límite derivado de tu objetivo de servicio.
+- **Disponibilidad:** proporción del tiempo en que el servicio responde.
+- **Costo por solicitud:** hardware, energía y personal divididos entre las solicitudes atendidas.
+- **El alojamiento local solo compensa cuando un volumen estable mantiene ocupadas las GPU.** Compara con un precio real: Claude Sonnet 5.5 tiene un precio de lista de 2 dólares por millón de tokens de entrada y 10 dólares por millón de salida, así que 100 millones de tokens de salida al mes cuestan 1
+- Meses de amortización = costo del hardware ÷ (factura mensual de API − costo mensual de energía, alojamiento y personal). Si la resta da cero o menos, el alojamiento local no compensa solo por costo.
+- **Utilización de GPU:** cuanto más ocupadas, menor costo por solicitud.
+- **Cuantización:** los pesos de 4 bits necesitan aproximadamente un cuarto de la memoria de los de 16 bits; la caché KV no se reduce así, y hay que probar velocidad y calidad.
+- **Lotes:** los lotes grandes aumentan el rendimiento, pero pueden subir la latencia.
+- **Autoescalado:** apagar GPU alquiladas por la noche ahorra dinero; en GPU propias ahorra sobre todo energía.
+- **Modelo base compartido:** vLLM puede servir varios adaptadores LoRA sobre un modelo base en lugar de un modelo por equipo.
+- **Sin objetivo de latencia.** Acuerda el tiempo hasta el primer token y la latencia p95 o p99 antes de comprar hardware.
+- **Comprar para el pico sin medir.** Empieza con una GPU, mide y luego amplía.
+- **Conmutación sin probar.** Detén un pod y un nodo a propósito antes de que ocurra solo.
+- **Vigilar solo la utilización de GPU.** Los usuarios notan la latencia y los errores.
+- **Dejar el contexto por defecto.** Ollama usa 4k tokens por defecto con menos de 24 GiB de VRAM; los documentos largos necesitan más, y más contexto exige más memoria.
+- **Suponer que un montaje de escritorio escala.** En la mayoría de backends, Ollama atiende por defecto una solicitud por modelo a la vez; ajústalo o usa un motor pensado para la concurrencia.
+- **Sin registro de auditoría ni revisión de datos personales.** Decide qué se registra, quién lo ve y cuánto se conserva, e involucra a tu responsable de protección de datos.
+- ¿Cuáles son las preguntas comunes sobre el escalado de LLM locales?
+- ¿Cuántas GPU necesitamos para un despliegue empresarial?
+- Depende del modelo, el contexto, las solicitudes simultáneas y la velocidad objetivo. Multiplica las solicitudes simultáneas por los tokens por segundo que necesita cada una, divide entre el rendimiento de una GPU en tu prueba de carga, redondea hacia arriba y añade reserva.
+- ¿Cuál es la diferencia entre balanceo de carga y autoescalado?
+- El balanceo reparte solicitudes entre los pods existentes. El autoescalado cambia cuántos pods hay. Se necesitan ambos.
+- Mantén reserva y al menos dos réplicas. Kubernetes no asigna una GPU defectuosa a pods nuevos, pero un pod que ya la usa sigue asignado, así que monitoréalo y reinicia el pod o vacía el nodo.
+- ¿Qué objetivo de latencia debemos fijar?
+- Fíjalo según el caso de uso. En un chat se nota sobre todo el tiempo hasta el primer token; el autocompletado exige respuestas mucho más rápidas que el resumen de documentos. Prueba los objetivos con usuarios reales antes de fijar un SLA.
+- Recoge métricas por pod y del clúster con Prometheus y muéstralas en Grafana: solicitudes en espera y en curso, caché KV, tiempo hasta el primer token, latencia, errores y estado de las GPU.
+- ¿Es más barato escalar en local que en la nube?
+- Solo con un volumen alto y estable. Compara tu factura mensual de API con el costo del hardware repartido en su vida útil más energía, alojamiento y personal. Con poco volumen suele ser más barata una API; el control de los datos puede justificar igualmente el alojamiento local.
+- ¿Por qué un pod nuevo tarda tanto en estar listo?
+- Debe arrancar la imagen del contenedor y cargar muchos gigabytes de pesos en la memoria de la GPU. Guarda en caché imágenes y pesos en el nodo, mantén un mínimo de réplicas y configura una sonda de arranque con margen suficiente.
+- ¿Podemos desplegar a escala modelos ajustados a medida?
+- Sí. Un modelo ajustado por completo se sirve como cualquier otro. vLLM también puede servir adaptadores LoRA sobre un modelo base compartido con las opciones --enable-lora y --lora-modules.
+- ¿Dónde obtener soporte empresarial para una plataforma basada en vLLM?
+- Entre las opciones comerciales están Red Hat AI Inference, una distribución de vLLM con soporte, y NVIDIA NIM, que requiere una licencia NVIDIA AI Enterprise en producción. Compara condiciones de soporte y precios con los proveedores.
+- ¿Puede una organización regulada ejecutarlo en sus propias instalaciones?
+- Sí, técnicamente toda la pila, incluida la búsqueda en documentos internos, puede funcionar en tus servidores. El alojamiento local no garantiza por sí solo el cumplimiento del RGPD o de leyes como la LFPDPPP: siguen haciendo falta control de acceso, registros, plazos de conservación y revisión lega
+- ¿Qué hardware necesita una oficina de 50 a 100 empleados?
+- Haz primero un piloto. Cuenta cuántas personas envían solicitudes a la vez en el pico, elige un modelo que quepa en la memoria de la GPU y aplica la fórmula. Prevé una segunda GPU o servidor si el servicio debe sobrevivir a un fallo de hardware.
+- [Servidores de inferencia LLM empresarial 2026](/es/power-local-llm/enterprise-llm-inference-servers-vllm-tgi-nim) -- vLLM, TGI y NVIDIA NIM comparados para servicio multi-GPU.
+- [LLM locales multi-GPU](/es/local-llms/multi-gpu-local-llms) -- Configuración multi-GPU en una máquina.
+- [Consumo eléctrico de LLM locales](/es/local-llms/local-llm-power-consumption) -- Costos de hardware y operación.
+- [RAG corporativo con LLM locales](/es/local-llms/corporate-rag-local-llms) -- Preguntas sobre documentos a escala.
+- [Cumplimiento empresarial con LLM locales](/es/local-llms/enterprise-compliance-local-llms) -- Controles en despliegues escalados.
+- [Guía de compra de servidores GPU 2026](/es/local-llms/enterprise-gpu-server-buying-guide) -- Servidores GPU de rack comparados.
+- [Alquilar GPU en la nube o comprar](/es/local-llms/renting-gpu-cloud-vs-buying-on-prem-enterprise-ai) -- La decisión de compra.
+- [Flujo offline seguro con LLM locales](/es/local-llms/secure-offline-local-llm-workflow) -- Trabajo con datos sensibles.
+- [Por qué las empresas usan LLM locales](/es/local-llms/why-enterprises-use-local-llms) -- Casos de uso y motivos.
+- [RAG local](/es/local-llms/local-rag-2026) -- Generación aumentada por recuperación en hardware propio.
+- [vLLM: paralelismo y escalado](https://docs.vllm.ai/en/latest/serving/parallelism_scaling.html)
+- [vLLM: métricas de producción](https://docs.vllm.ai/en/latest/usage/metrics.html)
+- [vLLM: adaptadores LoRA](https://docs.vllm.ai/en/latest/features/lora.html)
+- [vLLM Production Stack: autoescalado con KEDA](https://docs.vllm.ai/projects/production-stack/en/latest/use_cases/autoscaling-keda.html)
+- [AWS: autoescalado de inferencia con HPA y KEDA](https://docs.aws.amazon.com/eks/latest/userguide/ml-inference-autoscaling-hpa-keda.html)
+- [Kubernetes: IP virtuales y proxies de servicio](https://kubernetes.io/docs/reference/networking/virtual-ips/)
+- [Kubernetes: plugins de dispositivos](https://kubernetes.io/docs/concepts/extend-kubernetes/compute-storage-net/device-plugins/)
+- [Ollama: preguntas frecuentes](https://docs.ollama.com/faq)
+- [Ollama: longitud de contexto](https://docs.ollama.com/context-length)
+- [Precios de la API de Claude](https://platform.claude.com/docs/en/about-claude/pricing)
+- [Red Hat AI Inference](https://developers.redhat.com/products/red-hat-ai/inference)
+- يشرح هذا الدليل ما يتغيّر عندما ينتقل نموذج LLM محلي من محطة عمل واحدة إلى خدمة مشتركة في المؤسسة: محرك الاستدلال، وتقدير عدد وحدات GPU، وموازنة الحمل، والتوسّع التلقائي، وتجاوز الفشل، والمراقبة، والتكلفة. نطاقات وحدات GPU والمستخدمين نقاط انطلاق للتخطيط وليست قياسات أداء، ولم يختبرها PromptQuorum ت
+- وسّع نماذج ⁨LLM⁩ المحلية في المؤسسات: ⁨Kubernetes⁩ وموازنة الحمل والتكرار والمراقبة ونشر إنتاجي متعدد ⁨GPU⁩.
+- **توسيع نموذج LLM محلي للمؤسسة يعني تشغيل عدة نسخ من النموذج خلف موازن حمل، وتقدير وحدات GPU من اختبار حمل، والتوسّع حسب عدد الطلبات المنتظرة، ومراقبة زمن الاستجابة والأخطاء.** ومن الأنماط الشائعة تشغيل vLLM على Kubernetes مع سعة GPU احتياطية للأعطال.
+- نقل نموذج LLM محلي من جهاز واحد إلى إنتاج مؤسسي يعني إضافة نسخ من النموذج، وموازنة الحمل، ووحدات GPU احتياطية، والتوسّع التلقائي، والمراقبة، والتعافي من الكوارث، عادةً باستخدام Kubernetes ومحرك استدلال مثل vLLM.
+- تشغيل نموذج ذكاء اصطناعي على حاسوبك الشخصي أمر بسيط. أما خدمة مئات الموظفين في الوقت نفسه فتحتاج إلى عدة وحدات GPU، ونظام يرسل كل طلب إلى نسخة متاحة من النموذج، واحتياطي عند تعطّل العتاد، ولوحات تُظهر متى تتباطأ الخدمة.
+- **وحدة GPU واحدة:** نموذج أولي أو فريق صغير، خادم Ollama أو vLLM واحد، دون التزام بالتوفر.
+- **عدة وحدات GPU:** عدة نسخ من النموذج خلف موازن حمل، غالبًا على Kubernetes.
+- **نشر كبير:** من 20 إلى 100 وحدة GPU في عدة مناطق كنطاق تخطيط لـ 200-1000 مستخدم متزامن.
+- **التوسّع التلقائي:** توسّع حسب الطلبات المنتظرة وزمن الاستجابة، لا حسب حمل المعالج.
+- **تقدير السعة:** اختبر وحدة GPU واحدة تحت الحمل أولًا، ثم أضف احتياطيًا للأعطال.
+- **التكلفة:** قارن فاتورة API الشهرية الفعلية بتكاليف العتاد والكهرباء والموظفين.
+- كيف تنشر نموذج LLM محليًا في المؤسسة؟
+- **حدّد أولًا حجم العمل وهدف الخدمة، ثم اختبر وحدة GPU واحدة تحت الحمل قبل شراء المزيد.**
+- حدّد حجم العمل: عدد المستخدمين، والطلبات وقت الذروة، وطول المدخلات والإجابات، وأهداف زمن الاستجابة والتوفر.
+- اختر النموذج ومحرك الاستدلال؛ vLLM خيار مفتوح المصدر شائع لوحدات GPU المشتركة.
+- اختبر وحدة GPU بمدخلاتك الخاصة وسجّل الرموز في الثانية وزمن الاستجابة مع زيادة التزامن.
+- حدّد حجم مجموعة وحدات GPU وفق الذروة وأضف احتياطيًا لتعطّل وحدة أو عقدة.
+- انشر النسخ على Kubernetes مع فحوص الجاهزية والإقلاع على المسار /health في vLLM.
+- ضع بوابة في المقدمة للمصادقة وحدود الاستخدام وسجلات التدقيق.
+- أعدّ المقاييس والتنبيهات والتوسّع التلقائي.
+- اختبر الأعطال عمدًا: أوقف حُجيرة وعقدة وراقب ما يراه المستخدمون.
+- **أضف السعة على مراحل، ولا تنتقل إلى المرحلة التالية إلا إذا تطلّبها الحمل المقاس.** النطاقات أدناه نقاط انطلاق للتخطيط.
+- Ollama على حاسوب محمول أو خادم GPU
+- Kubernetes متعدد المناطق وتوسّع تلقائي
+- هدف التوفر 99.9% يسمح بنحو 8.8 ساعة توقف سنويًا. ويمكن تقسيم النموذج الذي لا تتسع له وحدة GPU واحدة باستخدام [التوازي الموتّري أو التسلسلي في vLLM](https://docs.vllm.ai/en/latest/serving/parallelism_scaling.html).
+- **وحدات GPU = (الطلبات التي تولّد في اللحظة نفسها × الرموز في الثانية التي يحتاجها كل مستخدم) ÷ الرموز في الثانية التي تحافظ عليها وحدة واحدة، مع التقريب للأعلى وإضافة الاحتياطي.**
+- مثال بقيم مفترضة: 100 طلب متزامن × 20 رمزًا في الثانية = 2,000 رمز في الثانية. إذا أظهر اختبار الحمل 800 رمز في الثانية لكل وحدة، فأنت تحتاج 3 وحدات GPU وواحدة احتياطية.
+- عدد الموظفين ليس هو عدد الطلبات المتزامنة: في مكتب من 50 إلى 100 شخص لا يولّد النص في أي لحظة إلا جزء منهم. قِس ذلك في تجربة أولية.
+- كما يضع حجم النموذج وطول السياق حدًا أدنى: يجب أن تتسع ذاكرة GPU للأوزان وذاكرة المفتاح والقيمة (KV) لجميع الطلبات النشطة.
+- **يوزّع موازن الحمل الطلبات على حُجيرات استدلال متماثلة.**
+- **خدمة Kubernetes:** وضع iptables الافتراضي يختار حُجيرة عشوائيًا، لذا لا يُضمن التناوب الدوري الصارم.
+- **التوجيه حسب الطابور:** تفيد البوابة أو الموجّه الذي يرسل إلى الحُجيرة الأقل انتظارًا عندما تتفاوت أطوال الإجابات.
+- **البوابة:** يضيف وكيل عكسي مثل nginx أو Traefik أو بوابة LLM المصادقة والحدود والتسجيل.
+- **الجلسات اللاصقة:** تُبقي المستخدم على حُجيرة واحدة لإعادة استخدام السياق المخزّن، لكن خطّط لتعطّلها.
+- **الحمل الزائد:** قرّر ما يحدث عندما تمتلئ جميع الحُجيرات، مثل حد للطابور وحدود استخدام لكل فريق ورسالة واضحة بأن الخدمة مشغولة.
+- apiVersion: v1\nkind: Service\nmetadata:\n  name: llm-inference\nspec:\n  selector:\n    app: vllm-inference\n  ports:\n  - port: 8000\n    targetPort: 8000\n  type: LoadBalancer\n  sessionAffinity: None  # backend pod chosen by kube-proxy
+- كيف توسّع خادم LLM تلقائيًا حسب عمق الطابور؟
+- **وسّع حسب مقياس vLLM ‏`vllm:num_requests_waiting` الذي يجمعه Prometheus ويقرؤه KEDA ‏(Kubernetes Event-Driven Autoscaling).** استخدام المعالج لا يكشف الكثير عن خادم نماذج يحدّه GPU.
+- أضف مشغّلًا لزمن الاستجابة كشبكة أمان، وقلّص ببطء: فالحُجيرة الجديدة تحتاج إلى سحب الصورة وتحميل النموذج، وقد يستغرق ذلك دقائق.
+- تستخدم الأمثلة المنشورة عتبات مختلفة (5 في درس vLLM Production Stack، و25 لكل حُجيرة في دليل AWS)، فحدّد عتبتك من اختبار الحمل الخاص بك. ولا يفيد التوسّع التلقائي إلا إذا توفرت وحدات GPU خاملة.
+- apiVersion: keda.sh/v1alpha1\nkind: ScaledObject  # KEDA object for the vLLM Deployment\nmetadata:\n  name: llm-inference\nspec:\n  scaleTargetRef:\n    name: vllm-inference\n  minReplicaCount: 2\n  maxReplicaCount: 6\n  advanced:\n    horizontalPodAutoscalerConfig:\n      behavior:\n        scaleDo
+- **يتطلب التوفر العالي أكثر من نسخة من كل مكوّن حرج.**
+- **نسخ الحُجيرات:** شغّل حُجيرتي استدلال على الأقل على عقدتين مختلفتين.
+- **فحوص السلامة:** يزيل فحص الجاهزية الحُجيرة غير القادرة على الرد من الخدمة.
+- **أعطال GPU:** يتوقف Kubernetes عن جدولة حُجيرات جديدة على وحدة معطّلة لكنه لا ينقل الحُجيرة التي تستخدمها؛ أنشئ تنبيهًا وأعد التشغيل أو أفرغ العقدة.
+- **تخزين النموذج:** احتفظ بالملفات في تخزين منسوخ أو مخبأة على عدة عقد.
+- **تعطّل الموقع:** حوّل الحركة إلى موقع ثانٍ إذا تطلّبت أهدافك ذلك.
+- **يعرض vLLM مقاييس Prometheus على المسار `/metrics`؛ راقب على الأقل ما يلي:**
+- **الطلبات المنتظرة:** `vllm:num_requests_waiting`؛ الطابور المتنامي باستمرار يعني أن الطلب يفوق السعة.
+- **الطلبات الجارية:** `vllm:num_requests_running`.
+- **استخدام ذاكرة KV:** ‏`vllm:kv_cache_usage_perc`؛ القرب من 1 يعني أن ذاكرة GPU هي الحد.
+- **الزمن حتى أول رمز وإجمالي الاستجابة:** p50 وp95 وp99.
+- **معدل الأخطاء:** نسبة الطلبات الفاشلة، مع حد مستمد من هدف الخدمة.
+- **التوفر:** نسبة الوقت الذي ترد فيه الخدمة.
+- **تكلفة الطلب:** العتاد والكهرباء والموظفون مقسومة على الطلبات المخدومة.
+- **لا يُجدي التشغيل المحلي اقتصاديًا إلا إذا أبقى حجم ثابت وحدات GPU مشغولة.** قارن بسعر حقيقي: يبلغ السعر المعلن لـ Claude Sonnet 5.5 دولارين أمريكيين لكل مليون رمز إدخال و10 دولارات لكل مليون رمز إخراج، أي أن 100 مليون رمز إخراج شهريًا تكلف 1,000 دولار إضافة إلى الإدخال.
+- أشهر استرداد التكلفة = تكلفة العتاد ÷ (فاتورة API الشهرية − التكلفة الشهرية للكهرباء والاستضافة والموظفين). إذا كانت النتيجة صفرًا أو سالبة، فلا يبرَّر التشغيل المحلي بالتكلفة وحدها.
+- **استخدام GPU:** كلما انشغلت الوحدات أكثر انخفضت تكلفة الطلب.
+- **التكميم:** تحتاج أوزان 4 بت إلى نحو ربع ذاكرة أوزان 16 بت؛ ولا تقل بذلك ذاكرة KV، ويجب اختبار السرعة والجودة.
+- **الدفعات:** الدفعات الأكبر ترفع الإنتاجية لكنها قد ترفع زمن الاستجابة.
+- **التوسّع التلقائي:** إيقاف وحدات GPU المستأجرة ليلًا يوفر المال؛ أما المملوكة فيوفر الكهرباء أساسًا.
+- **نموذج أساسي مشترك:** يستطيع vLLM تقديم عدة محوّلات LoRA على نموذج أساسي واحد بدل نموذج لكل فريق.
+- أخطاء شائعة عند التوسّع في المؤسسة
+- **غياب هدف لزمن الاستجابة.** اتفقوا على الزمن حتى أول رمز وزمن p95 أو p99 قبل شراء العتاد.
+- **الشراء للذروة دون قياس.** ابدأ بوحدة GPU واحدة وقِس ثم وسّع.
+- **تجاوز فشل غير مختبَر.** أوقف حُجيرة وعقدة عمدًا قبل أن يحدث ذلك في الإنتاج.
+- **مراقبة استخدام GPU وحده.** المستخدمون يشعرون بزمن الاستجابة والأخطاء.
+- **ترك طول السياق الافتراضي.** يستخدم Ollama افتراضيًا 4 آلاف رمز عند أقل من 24 GiB من VRAM؛ المستندات الطويلة تحتاج أكثر، والسياق الأكبر يحتاج ذاكرة أكبر.
+- **افتراض أن إعداد سطح المكتب يتوسّع.** يعالج Ollama افتراضيًا طلبًا واحدًا لكل نموذج في كل مرة على معظم الخلفيات؛ اضبطه أو استخدم محركًا مصممًا للتزامن.
+- **غياب سجل التدقيق ومراجعة البيانات الشخصية.** قرّر ما يُسجَّل ومن يطّلع عليه ومدة الاحتفاظ به، وأشرك مسؤول حماية البيانات.
+- أسئلة شائعة حول توسيع نماذج LLM المحلية
+- كم وحدة GPU نحتاج لنشر مؤسسي؟
+- يتوقف ذلك على النموذج وطول السياق والطلبات المتزامنة وهدف السرعة. اضرب الطلبات المتزامنة في الرموز في الثانية لكل منها، واقسم على إنتاجية وحدة واحدة في اختبار الحمل، وقرّب للأعلى وأضف احتياطيًا.
+- ما الفرق بين موازنة الحمل والتوسّع التلقائي؟
+- موازنة الحمل توزّع الطلبات على الحُجيرات الموجودة، والتوسّع التلقائي يغيّر عددها. وكلاهما ضروري.
+- احتفظ باحتياطي وبنسختين على الأقل. لا يخصّص Kubernetes وحدة معطّلة لحُجيرات جديدة، لكن الحُجيرة التي تستخدمها تبقى مرتبطة بها، فراقب ذلك وأعد تشغيلها أو أفرغ العقدة.
+- ما هدف زمن الاستجابة الذي ينبغي تحديده؟
+- حدّده حسب حالة الاستخدام. يلاحظ مستخدمو الدردشة الزمن حتى أول رمز أساسًا، ويحتاج الإكمال التلقائي إلى ردود أسرع بكثير من تلخيص المستندات. اختبر الأهداف مع مستخدمين حقيقيين قبل تثبيت SLA.
+- اجمع المقاييس لكل حُجيرة وللعنقود بـ Prometheus واعرضها في Grafana: الطلبات المنتظرة والجارية، وذاكرة KV، والزمن حتى أول رمز، وزمن الاستجابة، والأخطاء، وسلامة GPU.
+- هل التشغيل المحلي أرخص من السحابة؟
+- فقط مع حجم كبير وثابت. قارن فاتورة API الشهرية بتكلفة العتاد موزّعة على عمره مع الكهرباء والاستضافة والموظفين. عند الأحجام الصغيرة تكون API أرخص عادةً، وقد يبرر التحكم بالبيانات التشغيل المحلي.
+- لماذا تستغرق حُجيرة LLM الجديدة وقتًا طويلًا حتى تصبح جاهزة؟
+- عليها تشغيل صورة الحاوية وتحميل غيغابايتات كثيرة من الأوزان إلى ذاكرة GPU. خزّن الصور والأوزان على العقدة، وأبقِ حدًا أدنى من النسخ، واضبط فحص إقلاع يمنح وقتًا كافيًا.
+- هل يمكن نشر نماذج مُحسَّنة خصيصًا على نطاق واسع؟
+- نعم. يُقدَّم النموذج المحسَّن بالكامل كأي نموذج آخر. ويستطيع vLLM أيضًا تقديم محوّلات LoRA على نموذج أساسي مشترك بالخيارين --enable-lora و--lora-modules.
+- أين نحصل على دعم مؤسسي لمنصة مبنية على vLLM؟
+- من الخيارات التجارية Red Hat AI Inference، وهو توزيعة مدعومة من vLLM، وNVIDIA NIM الذي يتطلب ترخيص NVIDIA AI Enterprise للإنتاج. قارن شروط الدعم والأسعار لدى المورّدين.
+- هل تستطيع المؤسسات الخاضعة للتنظيم تشغيل كل شيء داخل مقرّها؟
+- نعم، تقنيًا يمكن تشغيل المنظومة كلها، بما فيها البحث في المستندات الداخلية، على خوادمك. لكن التشغيل المحلي وحده لا يضمن الامتثال لأنظمة حماية البيانات مثل نظام PDPL: يبقى مطلوبًا التحكم بالوصول والسجلات ومدد الاحتفاظ ومراجعة قانونية وأمنية. هذا ليس استشارة قانونية.
+- ما العتاد الذي يحتاجه مكتب من 50 إلى 100 موظف؟
+- ابدأ بتجربة أولية. أحصِ من يرسلون طلبات في وقت واحد عند الذروة، واختر نموذجًا تتسع له ذاكرة GPU، وطبّق المعادلة. خطّط لوحدة GPU ثانية أو خادم ثانٍ إذا وجب أن تصمد الخدمة أمام عطل عتاد.
+- [خوادم استدلال LLM للمؤسسات 2026](/ar/power-local-llm/enterprise-llm-inference-servers-vllm-tgi-nim) -- مقارنة vLLM وTGI وNVIDIA NIM للخدمة متعددة GPU.
+- [نماذج LLM المحلية متعددة GPU](/ar/local-llms/multi-gpu-local-llms) -- إعداد عدة وحدات على جهاز واحد.
+- [استهلاك الطاقة لنماذج LLM المحلية](/ar/local-llms/local-llm-power-consumption) -- تكاليف العتاد والتشغيل.
+- [RAG للمؤسسات بنماذج LLM محلية](/ar/local-llms/corporate-rag-local-llms) -- أسئلة المستندات على نطاق واسع.
+- [امتثال المؤسسات مع نماذج LLM المحلية](/ar/local-llms/enterprise-compliance-local-llms) -- ضوابط الامتثال في النشر الموسّع.
+- [دليل شراء خوادم GPU للمؤسسات 2026](/ar/local-llms/enterprise-gpu-server-buying-guide) -- مقارنة خوادم GPU.
+- [استئجار GPU سحابي أم الشراء](/ar/local-llms/renting-gpu-cloud-vs-buying-on-prem-enterprise-ai) -- قرار الاقتناء.
+- [سير عمل آمن دون اتصال](/ar/local-llms/secure-offline-local-llm-workflow) -- التعامل مع البيانات الحساسة.
+- [لماذا تستخدم المؤسسات نماذج LLM المحلية](/ar/local-llms/why-enterprises-use-local-llms) -- حالات الاستخدام والدوافع.
+- [RAG محلي](/ar/local-llms/local-rag-2026) -- التوليد المعزّز بالاسترجاع على عتادك.
+- [vLLM: التوازي والتوسّع](https://docs.vllm.ai/en/latest/serving/parallelism_scaling.html)
+- [vLLM: مقاييس الإنتاج](https://docs.vllm.ai/en/latest/usage/metrics.html)
+- [vLLM: محوّلات LoRA](https://docs.vllm.ai/en/latest/features/lora.html)
+- [vLLM Production Stack: التوسّع التلقائي بـ KEDA](https://docs.vllm.ai/projects/production-stack/en/latest/use_cases/autoscaling-keda.html)
+- [AWS: توسيع الاستدلال بـ HPA وKEDA](https://docs.aws.amazon.com/eks/latest/userguide/ml-inference-autoscaling-hpa-keda.html)
+- [Kubernetes: عناوين IP الافتراضية ووكلاء الخدمة](https://kubernetes.io/docs/reference/networking/virtual-ips/)
+- [Kubernetes: إضافات الأجهزة](https://kubernetes.io/docs/concepts/extend-kubernetes/compute-storage-net/device-plugins/)
+- [Ollama: الأسئلة الشائعة](https://docs.ollama.com/faq)
+- [Ollama: طول السياق](https://docs.ollama.com/context-length)
+- [أسعار واجهة Claude API](https://platform.claude.com/docs/en/about-claude/pricing)
+- [Red Hat AI Inference](https://developers.redhat.com/products/red-hat-ai/inference)
+- Este guia mostra o que muda quando um LLM local sai de uma estação de trabalho e vira um serviço compartilhado na empresa: motor de inferência, dimensionamento de GPUs, balanceamento de carga, autoescalonamento, failover, monitoramento e custos. As faixas de GPUs e usuários são pontos de partida par
+- **Escalar um LLM local para uso empresarial significa rodar várias réplicas do modelo atrás de um balanceador, dimensionar as GPUs com um teste de carga, escalar pelo número de requisições em espera e monitorar latência e erros.** Um padrão comum é vLLM no Kubernetes com GPUs de reserva para falhas.
+- Levar um LLM local de uma única máquina à produção empresarial significa adicionar réplicas do modelo, balanceamento de carga, GPUs de reserva, autoescalonamento, monitoramento e recuperação de desastres, normalmente com Kubernetes e um motor como o vLLM.
+- Rodar um modelo de IA no seu próprio computador é simples. Para centenas de funcionários ao mesmo tempo, você precisa de várias GPUs, um sistema que envie cada requisição a uma cópia livre do modelo, reserva para quando o hardware falhar e painéis que mostrem quando o serviço fica lento.
+- **Uma GPU:** protótipo ou equipe pequena, um servidor Ollama ou vLLM, sem compromisso de disponibilidade.
+- **Multi-GPU:** várias réplicas do modelo atrás de um balanceador, geralmente no Kubernetes.
+- **Grande implantação:** 20-100 GPUs em várias zonas como faixa de planejamento para 200-1000 usuários simultâneos.
+- **Autoescalonamento:** escale por requisições em espera e latência, não pela carga de CPU.
+- **Dimensionamento:** teste primeiro uma GPU sob carga e adicione reserva para falhas.
+- **Custos:** compare sua fatura mensal real de API com hardware, energia e equipe.
+- Como implantar um LLM local em uma empresa?
+- **Defina primeiro a carga de trabalho e a meta de serviço, e teste uma GPU sob carga antes de comprar mais.**
+- Defina a carga: número de usuários, requisições no pico, tamanho de prompts e respostas e metas de latência e disponibilidade.
+- Escolha o modelo e o motor de inferência; o vLLM é uma opção de código aberto comum para GPUs compartilhadas.
+- Teste uma GPU com seus próprios prompts e anote tokens por segundo e latência com concorrência crescente.
+- Dimensione o conjunto de GPUs pelo pico e adicione reserva para uma GPU ou um nó com falha.
+- Implante réplicas no Kubernetes com probes de prontidão e inicialização no endpoint /health do vLLM.
+- Coloque um gateway na frente para autenticação, limites de uso e logs de auditoria.
+- Configure métricas, alertas e autoescalonamento.
+- Provoque falhas de propósito: pare um pod e um nó e veja o que os usuários veem.
+- Como escalar de uma máquina para um sistema distribuído?
+- **Aumente a capacidade em etapas e só avance quando a carga medida exigir.** A decisão deve se basear em dados de uso, não em estimativas. As faixas abaixo são pontos de partida para o planejamento.
+- Ollama em notebook ou servidor GPU
+- Docker, monitoramento básico
+- Kubernetes multizona, autoescalonamento
+- Uma meta de disponibilidade de 99.9% permite cerca de 8.8 horas de indisponibilidade por ano. Um modelo grande demais para uma GPU pode ser dividido com [paralelismo de tensor ou de pipeline no vLLM](https://docs.vllm.ai/en/latest/serving/parallelism_scaling.html).
+- De quantas GPUs você precisa?
+- **GPUs = (requisições gerando ao mesmo tempo × tokens por segundo que cada usuário precisa) ÷ tokens por segundo sustentados por uma GPU, arredondado para cima, mais a reserva.**
+- Exemplo com valores supostos: 100 requisições simultâneas × 20 tokens por segundo = 2.000 tokens por segundo. Se seu teste de carga mostrar 800 tokens por segundo por GPU, você precisa de 3 GPUs mais 1 de reserva.
+- Número de funcionários não é o mesmo que requisições simultâneas: em um escritório de 50 a 100 pessoas, só uma parte gera texto em cada momento. Meça isso em um piloto.
+- O tamanho do modelo e o contexto também impõem um mínimo: os pesos mais o cache chave-valor (KV) de todas as requisições ativas precisam caber na memória da GPU.
+- Como implementar o balanceamento de carga?
+- **Um balanceador distribui as requisições entre pods de inferência idênticos.**
+- **Service do Kubernetes:** o modo iptables padrão escolhe um pod ao acaso, então round-robin estrito não é garantido.
+- **Roteamento pela fila:** um gateway ou roteador que envia ao pod com menos requisições em espera ajuda quando o tamanho das respostas varia.
+- **Gateway:** um proxy reverso como nginx ou Traefik, ou um gateway de LLM, adiciona autenticação, limites e logs.
+- **Sessões fixas:** mantêm o usuário em um pod para reaproveitar o contexto em cache, mas preveja a falha do pod.
+- **Sobrecarga:** defina o que acontece quando todos os pods estão cheios, por exemplo um limite de fila, cotas por equipe e um aviso claro de serviço ocupado.
+- apiVersion: v1\nkind: Service\nmetadata:\n  name: llm-inference\nspec:\n  selector:\n    app: vllm-inference\n  ports:\n  - port: 8000\n    targetPort: 8000\n  type: LoadBalancer\n  sessionAffinity: None  # backend pod chosen by kube-proxy
+- Como autoescalar um servidor LLM pela fila?
+- **Escale pela métrica `vllm:num_requests_waiting` do vLLM, coletada pelo Prometheus e lida pelo KEDA (Kubernetes Event-Driven Autoscaling).** O uso de CPU diz pouco sobre um servidor de modelos limitado pela GPU.
+- Adicione um gatilho de latência como rede de segurança e reduza devagar: um pod novo precisa baixar a imagem e carregar o modelo, o que pode levar minutos.
+- Os exemplos publicados usam limites diferentes (5 no tutorial do vLLM Production Stack, 25 por pod no guia da AWS), então defina o seu com seu próprio teste de carga. O autoescalonamento só ajuda se houver GPUs livres.
+- apiVersion: keda.sh/v1alpha1\nkind: ScaledObject  # KEDA object for the vLLM Deployment\nmetadata:\n  name: llm-inference\nspec:\n  scaleTargetRef:\n    name: vllm-inference\n  minReplicaCount: 2\n  maxReplicaCount: 6\n  advanced:\n    horizontalPodAutoscalerConfig:\n      behavior:\n        scaleDo
+- Como implementar redundância e failover?
+- **Alta disponibilidade exige mais de uma unidade de cada parte crítica.**
+- **Réplicas de pods:** rode pelo menos dois pods de inferência em nós diferentes.
+- **Verificações de saúde:** uma readiness probe no endpoint /health retira do Service o pod que não consegue responder.
+- **Falhas de GPU:** o Kubernetes para de agendar pods novos em uma GPU com defeito, mas não move o pod que já a usa; gere um alerta e reinicie ou esvazie o nó.
+- **Armazenamento do modelo:** mantenha os arquivos replicados ou em cache em vários nós.
+- **Falha do local:** redirecione o tráfego para um segundo site se suas metas exigirem.
+- **O vLLM expõe métricas do Prometheus em `/metrics`; acompanhe pelo menos estas:**
+- **Requisições em espera:** `vllm:num_requests_waiting`; uma fila que só cresce indica demanda acima da capacidade.
+- **Requisições em execução:** `vllm:num_requests_running`.
+- **Uso do cache KV:** `vllm:kv_cache_usage_perc`; perto de 1, o limite é a memória da GPU.
+- **Tempo até o primeiro token e latência total:** p50, p95 e p99.
+- **Taxa de erro:** parcela de requisições com falha, com limite derivado da sua meta de serviço.
+- **Disponibilidade:** parcela do tempo em que o serviço responde.
+- **Custo por requisição:** hardware, energia e equipe divididos pelas requisições atendidas.
+- Como otimizar custos em escala?
+- **A hospedagem local só compensa quando um volume estável mantém as GPUs ocupadas.** Compare com um preço real: o Claude Sonnet 5.5 tem preço de tabela de US$ 2 por 1 milhão de tokens de entrada e US$ 10 por 1 milhão de saída, então 100 milhões de tokens de saída por mês custam US$ 1.000 mais a entr
+- Meses para se pagar = custo do hardware ÷ (fatura mensal de API − custo mensal de energia, hospedagem e equipe). Se a subtração der zero ou menos, a hospedagem local não se paga só pelo custo.
+- **Utilização de GPU:** GPUs mais ocupadas reduzem o custo por requisição.
+- **Quantização:** pesos de 4 bits precisam de cerca de um quarto da memória de pesos de 16 bits; o cache KV não diminui com isso, e velocidade e qualidade precisam ser testadas.
+- **Lotes:** lotes maiores aumentam a vazão, mas podem aumentar a latência.
+- **Autoescalonamento:** desligar GPUs alugadas à noite economiza dinheiro; em GPUs próprias, economiza principalmente energia.
+- **Modelo base compartilhado:** o vLLM pode servir vários adaptadores LoRA sobre um modelo base em vez de um modelo por equipe.
+- **Sem meta de latência.** Combine o tempo até o primeiro token e a latência p95 ou p99 antes de comprar hardware.
+- **Comprar para o pico sem medir.** Comece com uma GPU, meça e depois amplie; não superdimensione antes de ver a carga real.
+- **Failover nunca testado.** Pare um pod e um nó de propósito antes que aconteça sozinho.
+- **Olhar só a utilização de GPU.** Usuários sentem latência e erros.
+- **Manter o contexto padrão.** O Ollama usa 4k tokens por padrão abaixo de 24 GiB de VRAM; documentos longos precisam de mais, e mais contexto exige mais memória.
+- **Supor que uma configuração de desktop escala.** Na maioria dos backends, o Ollama atende por padrão uma requisição por modelo de cada vez; ajuste ou use um motor feito para concorrência.
+- **Sem log de auditoria nem revisão de dados pessoais.** Defina o que é registrado, quem vê e por quanto tempo, e envolva o encarregado de dados (DPO).
+- Perguntas frequentes sobre escalar LLMs locais
+- Quantas GPUs precisamos para uma implantação empresarial?
+- Depende do modelo, do contexto, das requisições simultâneas e da velocidade desejada. Multiplique as requisições simultâneas pelos tokens por segundo de cada uma, divida pela vazão de uma GPU medida no teste de carga, arredonde para cima e adicione reserva.
+- Qual a diferença entre balanceamento de carga e autoescalonamento?
+- O balanceamento distribui requisições entre os pods existentes. O autoescalonamento muda quantos pods existem. Os dois são necessários.
+- Mantenha reserva e pelo menos duas réplicas. O Kubernetes não entrega uma GPU com defeito a pods novos, mas um pod que já a usa continua atribuído a ela; monitore e reinicie o pod ou esvazie o nó.
+- Qual meta de latência devemos definir?
+- Defina pelo caso de uso. No chat, o que mais se nota é o tempo até o primeiro token; o autocompletar exige respostas bem mais rápidas que resumos de documentos. Teste as metas com usuários reais antes de fixar um SLA.
+- Como monitorar um cluster de inferência distribuído?
+- Colete métricas por pod e do cluster com o Prometheus e mostre no Grafana: requisições em espera e em execução, cache KV, tempo até o primeiro token, latência, erros e saúde das GPUs.
+- Escalar localmente sai mais barato que a nuvem?
+- Só com volume alto e estável. Compare a fatura mensal de API com o custo do hardware diluído na vida útil mais energia, hospedagem e equipe. Com pouco volume, a API costuma ser mais barata; o controle dos dados ainda pode justificar o local.
+- Por que um pod novo demora tanto para ficar pronto?
+- Ele precisa iniciar a imagem do contêiner e carregar muitos gigabytes de pesos na memória da GPU. Faça cache de imagens e pesos no nó, mantenha um mínimo de réplicas e configure uma startup probe com tempo suficiente.
+- Podemos implantar em escala modelos com ajuste fino próprio?
+- Sim. Um modelo totalmente ajustado é servido como qualquer outro. O vLLM também serve adaptadores LoRA sobre um modelo base compartilhado com as opções --enable-lora e --lora-modules.
+- Onde conseguir suporte empresarial para uma plataforma baseada em vLLM?
+- Entre as opções comerciais estão o Red Hat AI Inference, uma distribuição do vLLM com suporte, e o NVIDIA NIM, que exige licença NVIDIA AI Enterprise em produção. Compare condições de suporte e preços com os fornecedores.
+- Uma organização regulada pode rodar tudo nas próprias instalações?
+- Sim, tecnicamente toda a pilha, inclusive a busca em documentos internos, pode rodar nos seus servidores. Hospedar localmente não garante por si só a conformidade com a LGPD: controle de acesso, logs, prazos de retenção e análise do encarregado e da segurança continuam necessários. Consulte as orien
+- Que hardware um escritório de 50 a 100 funcionários precisa?
+- Faça primeiro um piloto. Conte quantas pessoas enviam requisições ao mesmo tempo no pico, escolha um modelo que caiba na memória da GPU e aplique a fórmula. Preveja uma segunda GPU ou servidor se o serviço precisar resistir a uma falha de hardware.
+- [Servidores de inferência LLM para empresas 2026](/pt/power-local-llm/enterprise-llm-inference-servers-vllm-tgi-nim) -- vLLM, TGI e NVIDIA NIM comparados para serving multi-GPU.
+- [LLMs locais com várias GPUs](/pt/local-llms/multi-gpu-local-llms) -- Configuração multi-GPU em uma máquina.
+- [Consumo de energia de LLMs locais](/pt/local-llms/local-llm-power-consumption) -- Custos de hardware e operação.
+- [RAG corporativo com LLMs locais](/pt/local-llms/corporate-rag-local-llms) -- Perguntas sobre documentos em escala.
+- [Conformidade empresarial com LLMs locais](/pt/local-llms/enterprise-compliance-local-llms) -- Controles em implantações escaladas.
+- [Guia de compra de servidores GPU 2026](/pt/local-llms/enterprise-gpu-server-buying-guide) -- Servidores GPU em rack comparados.
+- [Alugar GPUs na nuvem ou comprar](/pt/local-llms/renting-gpu-cloud-vs-buying-on-prem-enterprise-ai) -- A decisão de aquisição.
+- [Fluxo offline seguro com LLMs locais](/pt/local-llms/secure-offline-local-llm-workflow) -- Trabalho com dados sensíveis.
+- [Por que empresas usam LLMs locais](/pt/local-llms/why-enterprises-use-local-llms) -- Casos de uso e motivos.
+- [RAG local](/pt/local-llms/local-rag-2026) -- Geração aumentada por recuperação no seu hardware.
+- [vLLM: paralelismo e escalonamento](https://docs.vllm.ai/en/latest/serving/parallelism_scaling.html)
+- [vLLM: métricas de produção](https://docs.vllm.ai/en/latest/usage/metrics.html)
+- [vLLM: adaptadores LoRA](https://docs.vllm.ai/en/latest/features/lora.html)
+- [vLLM Production Stack: autoescalonamento com KEDA](https://docs.vllm.ai/projects/production-stack/en/latest/use_cases/autoscaling-keda.html)
+- [AWS: autoescalonamento de inferência com HPA e KEDA](https://docs.aws.amazon.com/eks/latest/userguide/ml-inference-autoscaling-hpa-keda.html)
+- [Kubernetes: IPs virtuais e proxies de serviço](https://kubernetes.io/docs/reference/networking/virtual-ips/)
+- [Kubernetes: plugins de dispositivo](https://kubernetes.io/docs/concepts/extend-kubernetes/compute-storage-net/device-plugins/)
+- [Ollama: FAQ](https://docs.ollama.com/faq)
+- [Ollama: tamanho de contexto](https://docs.ollama.com/context-length)
+- [Preços da API Claude](https://platform.claude.com/docs/en/about-claude/pricing)
+- [Red Hat AI Inference](https://developers.redhat.com/products/red-hat-ai/inference)
+- Dieser Leitfaden zeigt, was sich ändert, wenn ein lokales LLM von einem Arbeitsplatzrechner zu einem gemeinsamen Dienst im Unternehmen wird: Serving-Engine, GPU-Dimensionierung, Load Balancing, Auto-Scaling, Failover, Monitoring und Kosten. Die GPU- und Nutzerbereiche sind Ausgangswerte für die Plan
+- **Ein lokales LLM für den Unternehmenseinsatz zu skalieren heißt: mehrere Modell-Replikas hinter einem Load Balancer betreiben, die GPUs anhand eines Lasttests dimensionieren, nach der Zahl wartender Anfragen skalieren und Latenz und Fehler überwachen.** Ein verbreitetes Muster ist vLLM auf Kubernet
+- Architektur: Vom Einzelrechner zum verteilten System
+- Häufige Fehler beim Skalieren
+- Ein lokales LLM vom Einzelrechner in den Produktivbetrieb eines Unternehmens zu bringen bedeutet, Modell-Replikas, Load Balancing, GPU-Reserve, Auto-Scaling, Monitoring und Disaster Recovery hinzuzufügen, meist mit Kubernetes und einer Serving-Engine wie vLLM.
+- Ein KI-Modell auf einem Computer für sich selbst zu betreiben ist einfach. Für Hunderte Mitarbeitende gleichzeitig braucht es mehrere GPUs, ein System, das jede Anfrage an eine freie Modellkopie schickt, Reserve für Hardwareausfälle und Dashboards, die zeigen, wann der Dienst langsamer wird.
+- **Eine GPU:** Prototyp oder kleines Team, ein Ollama- oder vLLM-Server, keine Verfügbarkeitszusage.
+- **Multi-GPU:** mehrere Modell-Replikas hinter einem Load Balancer, meist auf Kubernetes.
+- **Großer Rollout:** 20-100 GPUs in mehreren Zonen als Planungsbereich für 200-1000 gleichzeitige Nutzer.
+- **Auto-Scaling:** nach wartenden Anfragen und Latenz skalieren, nicht nach CPU-Last.
+- **Dimensionierung:** zuerst eine GPU unter Last testen, dann Reserve für Ausfälle einplanen.
+- **Kosten:** die reale monatliche API-Rechnung mit Hardware-, Strom- und Personalkosten vergleichen.
+- Wie führen Sie ein lokales LLM im Unternehmen ein?
+- **Legen Sie zuerst Arbeitslast und Serviceziel fest und testen Sie eine GPU unter Last, bevor Sie weitere kaufen.**
+- Arbeitslast festlegen: Nutzerzahl, Anfragen in der Spitze, Länge von Prompts und Antworten, Ziele für Latenz und Verfügbarkeit.
+- Modell und Serving-Engine wählen; vLLM ist eine verbreitete Open-Source-Wahl für gemeinsam genutzte GPUs.
+- Eine GPU mit eigenen Prompts testen und Token pro Sekunde sowie Latenz bei steigender Parallelität notieren.
+- Den GPU-Pool nach der Spitzenlast dimensionieren und Reserve für eine ausgefallene GPU oder einen Knoten ergänzen.
+- Replikas auf Kubernetes ausrollen, mit Readiness- und Startup-Probes auf dem vLLM-Endpunkt /health.
+- Ein Gateway für Authentifizierung, Rate Limits und Audit-Logs vorschalten.
+- Metriken, Alarme und Auto-Scaling einrichten.
+- Ausfälle absichtlich testen: Pod und Knoten stoppen und prüfen, was die Nutzer sehen.
+- Wie skalieren Sie vom Einzelrechner zum verteilten System?
+- **Bauen Sie die Kapazität stufenweise aus und wechseln Sie erst, wenn die gemessene Last es erfordert.** Die folgenden Bereiche sind Ausgangswerte für die Planung.
+- Ollama auf einem Laptop oder GPU-Server
+- Ein Verfügbarkeitsziel von 99,9 % erlaubt rund 8,8 Stunden Ausfall pro Jahr. Ein für eine GPU zu großes Modell lässt sich mit [Tensor- oder Pipeline-Parallelismus in vLLM](https://docs.vllm.ai/en/latest/serving/parallelism_scaling.html) aufteilen.
+- Wie viele GPUs brauchen Sie?
+- **GPUs = (gleichzeitig generierende Anfragen × benötigte Token pro Sekunde je Nutzer) ÷ dauerhaft erreichte Token pro Sekunde je GPU, aufgerundet, plus Reserve.**
+- Rechenbeispiel mit angenommenen Werten: 100 gleichzeitige Anfragen × 20 Token pro Sekunde = 2.000 Token pro Sekunde. Zeigt Ihr Lasttest 800 Token pro Sekunde je GPU, brauchen Sie 3 GPUs plus 1 Reserve.
+- Beschäftigte sind nicht dasselbe wie gleichzeitige Anfragen: In einem Büro mit 50 bis 100 Personen erzeugt zu jedem Zeitpunkt nur ein Teil von ihnen Text. Messen Sie das in einem Pilotbetrieb.
+- Modellgröße und Kontextlänge setzen zudem eine Untergrenze: Gewichte plus Key-Value-Cache (KV-Cache) aller aktiven Anfragen müssen in den GPU-Speicher passen.
+- Wie setzen Sie Load Balancing um?
+- **Ein Load Balancer verteilt Anfragen auf identische Inference-Pods.**
+- **Kubernetes-Service:** Im Standardmodus iptables wird ein Pod zufällig gewählt, striktes Round-Robin ist also nicht garantiert.
+- **Warteschlangenbasiertes Routing:** Ein Gateway oder Router, der an den Pod mit den wenigsten wartenden Anfragen sendet, hilft bei stark schwankenden Antwortlängen.
+- **Gateway:** Ein Reverse Proxy wie nginx oder Traefik oder ein LLM-Gateway ergänzt Authentifizierung, Rate Limits und Logging.
+- **Sticky Sessions:** Ein Nutzer bleibt auf einem Pod, um zwischengespeicherten Kontext zu nutzen; planen Sie den Ausfall des Pods ein.
+- **Überlast:** Legen Sie fest, was passiert, wenn alle Pods voll sind, etwa ein Warteschlangenlimit, Rate Limits je Team und eine klare Besetzt-Meldung.
+- apiVersion: v1\nkind: Service\nmetadata:\n  name: llm-inference\nspec:\n  selector:\n    app: vllm-inference\n  ports:\n  - port: 8000\n    targetPort: 8000\n  type: LoadBalancer\n  sessionAffinity: None  # backend pod chosen by kube-proxy
+- Wie skalieren Sie einen LLM-Server automatisch nach Warteschlangentiefe?
+- **Skalieren Sie nach der vLLM-Metrik `vllm:num_requests_waiting`, die Prometheus sammelt und KEDA (Kubernetes Event-Driven Autoscaling) ausliest.** Die CPU-Last sagt wenig über einen GPU-gebundenen Modellserver.
+- Ergänzen Sie einen Latenz-Trigger als Absicherung und skalieren Sie langsam herunter: Ein neuer Pod muss das Image laden und das Modell einlesen, was Minuten dauern kann.
+- Veröffentlichte Beispiele nutzen unterschiedliche Schwellen (5 im Tutorial des vLLM Production Stack, 25 je Pod in der AWS-Anleitung). Leiten Sie Ihren Wert aus dem eigenen Lasttest ab. Auto-Scaling hilft nur, wenn freie GPUs vorhanden sind.
+- apiVersion: keda.sh/v1alpha1\nkind: ScaledObject  # KEDA object for the vLLM Deployment\nmetadata:\n  name: llm-inference\nspec:\n  scaleTargetRef:\n    name: vllm-inference\n  minReplicaCount: 2\n  maxReplicaCount: 6\n  advanced:\n    horizontalPodAutoscalerConfig:\n      behavior:\n        scaleDo
+- Wie setzen Sie Redundanz und Failover um?
+- **Hochverfügbarkeit verlangt jede kritische Komponente mehr als einmal.**
+- **Pod-Replikas:** mindestens zwei Inference-Pods auf verschiedenen Knoten betreiben.
+- **Health Checks:** Eine Readiness-Probe nimmt einen Pod aus dem Service, solange er nicht antworten kann.
+- **GPU-Fehler:** Kubernetes plant keine neuen Pods auf eine defekte GPU, verschiebt aber keinen Pod, der sie bereits nutzt. Alarmieren Sie darauf und starten Sie neu oder leeren Sie den Knoten.
+- **Modellspeicher:** Modelldateien repliziert speichern oder auf mehreren Knoten cachen.
+- **Standortausfall:** Verkehr auf einen zweiten Standort umleiten, falls Ihre Ziele das verlangen.
+- Was sollten Sie überwachen?
+- **vLLM stellt Prometheus-Metriken unter `/metrics` bereit; beobachten Sie mindestens diese:**
+- **Wartende Anfragen:** `vllm:num_requests_waiting`; eine stetig wachsende Warteschlange heißt, die Nachfrage übersteigt die Kapazität.
+- **Laufende Anfragen:** `vllm:num_requests_running`.
+- **KV-Cache-Auslastung:** `vllm:kv_cache_usage_perc`; nahe 1 ist der GPU-Speicher die Grenze.
+- **Zeit bis zum ersten Token und Gesamtlatenz:** p50, p95 und p99.
+- **Fehlerquote:** Anteil fehlgeschlagener Anfragen, mit einem Grenzwert aus Ihrem Serviceziel.
+- **Verfügbarkeit:** Anteil der Zeit, in der der Dienst antwortet.
+- **Kosten pro Anfrage:** Hardware-, Strom- und Personalkosten geteilt durch bediente Anfragen.
+- Wie optimieren Sie die Kosten in der Skalierung?
+- **Lokales Hosting rechnet sich erst, wenn stetiges Volumen die GPUs auslastet.** Vergleichen Sie mit einem echten Preis: Claude Sonnet 5.5 kostet laut Liste 2 US-Dollar je 1 Million Input-Token und 10 US-Dollar je 1 Million Output-Token. 100 Millionen Output-Token im Monat kosten also 1.000 US-Dolla
+- Amortisation in Monaten = Hardwarekosten ÷ (monatliche API-Rechnung − monatliche Kosten für Strom, Hosting und Personal). Ist das Ergebnis der Subtraktion null oder negativ, lohnt sich lokales Hosting allein wegen der Kosten nicht.
+- **GPU-Auslastung:** Stärker ausgelastete GPUs senken die Kosten pro Anfrage.
+- **Quantisierung:** 4-Bit-Gewichte brauchen etwa ein Viertel des Speichers von 16-Bit-Gewichten; der KV-Cache wird dadurch nicht kleiner, Geschwindigkeit und Qualität müssen getestet werden.
+- **Batching:** Größere Batches erhöhen den Durchsatz, können aber die Latenz erhöhen.
+- **Auto-Scaling:** Gemietete GPUs nachts abzuschalten spart Geld; bei eigenen GPUs spart es vor allem Strom.
+- **Gemeinsames Basismodell:** vLLM kann mehrere LoRA-Adapter auf einem Basismodell bedienen statt eines Modells je Team.
+- **Kein Latenzziel.** Vereinbaren Sie Zeit bis zum ersten Token und p95- oder p99-Latenz, bevor Sie Hardware kaufen.
+- **Ohne Messung für die Spitze kaufen.** Mit einer GPU beginnen, messen, dann ausbauen.
+- **Ungetestetes Failover.** Stoppen Sie Pod und Knoten absichtlich, bevor es im Betrieb passiert.
+- **Nur die GPU-Auslastung beobachten.** Nutzer spüren Latenz und Fehler.
+- **Standard-Kontextlänge belassen.** Ollama nutzt unter 24 GiB VRAM standardmäßig 4k Token; lange Dokumente brauchen mehr, und mehr Kontext braucht mehr Speicher.
+- **Annehmen, dass ein Desktop-Setup skaliert.** Ollama verarbeitet auf den meisten Backends standardmäßig eine Anfrage je Modell gleichzeitig; passen Sie das an oder nutzen Sie eine auf Parallelität ausgelegte Serving-Engine.
+- **Kein Audit-Logging und keine Datenschutzprüfung.** Legen Sie fest, was protokolliert wird, wer es sieht und wie lange es bleibt, und beziehen Sie den Datenschutzbeauftragten ein.
+- Was sind häufige Fragen zum Skalieren lokaler LLMs?
+- Wie viele GPUs brauchen wir für ein Enterprise-Deployment?
+- Das hängt von Modell, Kontextlänge, gleichzeitigen Anfragen und Tempoziel ab. Multiplizieren Sie die gleichzeitigen Anfragen mit den benötigten Token pro Sekunde, teilen Sie durch den im Lasttest erreichten Durchsatz einer GPU, runden Sie auf und addieren Sie Reserve.
+- Load Balancing verteilt Anfragen auf vorhandene Pods. Auto-Scaling ändert die Zahl der Pods. Beides wird gebraucht.
+- Wie gehen wir mit GPU-Ausfällen um?
+- Halten Sie Reserve und mindestens zwei Replikas vor. Kubernetes vergibt eine defekte GPU nicht an neue Pods, ein Pod, der sie bereits nutzt, bleibt aber zugewiesen. Überwachen Sie das und starten Sie den Pod neu oder leeren Sie den Knoten.
+- Welches Latenzziel sollten wir setzen?
+- Leiten Sie es aus dem Anwendungsfall ab. Chat-Nutzer merken vor allem die Zeit bis zum ersten Token; Autovervollständigung braucht deutlich schnellere Antworten als Dokumentzusammenfassungen. Testen Sie Ziele mit echten Nutzern, bevor Sie ein SLA festlegen.
+- Sammeln Sie Metriken je Pod und clusterweit mit Prometheus und zeigen Sie sie in Grafana: wartende und laufende Anfragen, KV-Cache-Auslastung, Zeit bis zum ersten Token, Latenz, Fehler und GPU-Zustand.
+- Ist lokales Skalieren günstiger als die Cloud?
+- Nur bei hohem, stetigem Volumen. Vergleichen Sie die monatliche API-Rechnung mit den auf die Nutzungsdauer verteilten Hardwarekosten plus Strom, Hosting und Personal. Bei wenig Volumen ist eine API meist günstiger; Datenhoheit kann lokales Hosting trotzdem rechtfertigen.
+- Warum braucht ein neuer LLM-Pod so lange, bis er bereit ist?
+- Er muss das Container-Image starten und viele Gigabyte Modellgewichte in den GPU-Speicher laden. Cachen Sie Images und Gewichte auf dem Knoten, halten Sie eine Mindestzahl an Replikas vor und setzen Sie eine Startup-Probe mit genügend Zeit.
+- Können wir eigene feinabgestimmte Modelle im großen Maßstab betreiben?
+- Ja. Ein vollständig feinabgestimmtes Modell wird wie jedes andere bereitgestellt. vLLM kann mit den Optionen --enable-lora und --lora-modules auch LoRA-Adapter auf einem gemeinsamen Basismodell bedienen.
+- Wo bekommen wir Enterprise-Support für eine vLLM-basierte Plattform?
+- Kommerzielle Optionen sind Red Hat AI Inference, eine unterstützte vLLM-Distribution, und NVIDIA NIM, das produktiv eine Lizenz für NVIDIA AI Enterprise erfordert. Vergleichen Sie Supportbedingungen und Preise bei den Anbietern.
+- Müssen wir bei lokalen LLMs die DSGVO beachten?
+- Ja, sobald personenbezogene Daten verarbeitet werden. Lokales Hosting allein macht den Einsatz nicht DSGVO-konform: Sie brauchen unter anderem Rechtsgrundlage, Zugriffskontrolle, Protokollierung und Löschfristen; betreibt ein externer Dienstleister die Systeme, ist in der Regel ein Vertrag zur Auftr
+- Welche Hardware braucht ein Mittelständler mit 50 bis 100 Arbeitsplätzen?
+- Starten Sie mit einem Pilotbetrieb. Zählen Sie, wie viele Personen in der Spitze gleichzeitig Anfragen senden, wählen Sie ein Modell, das in den GPU-Speicher passt, und wenden Sie die Formel an. Planen Sie eine zweite GPU oder einen zweiten Server ein, wenn der Dienst einen Hardwareausfall überstehe
+- [Enterprise-LLM-Inferenzserver 2026](/de/power-local-llm/enterprise-llm-inference-servers-vllm-tgi-nim) -- vLLM, TGI und NVIDIA NIM für Multi-GPU-Serving im Vergleich.
+- [Lokale LLMs mit mehreren GPUs](/de/local-llms/multi-gpu-local-llms) -- Multi-GPU-Setup in einem Rechner.
+- [Stromverbrauch lokaler LLMs](/de/local-llms/local-llm-power-consumption) -- Hardware- und Betriebskosten.
+- [Unternehmens-RAG mit lokalen LLMs](/de/local-llms/corporate-rag-local-llms) -- Dokument-Fragen in großem Maßstab.
+- [Compliance für lokale LLMs im Unternehmen](/de/local-llms/enterprise-compliance-local-llms) -- Kontrollen in skalierten Deployments.
+- [Kaufberatung Enterprise-GPU-Server 2026](/de/local-llms/enterprise-gpu-server-buying-guide) -- Rack-GPU-Server im Vergleich.
+- [Cloud-GPUs mieten oder On-Premises kaufen](/de/local-llms/renting-gpu-cloud-vs-buying-on-prem-enterprise-ai) -- Die Beschaffungsentscheidung.
+- [Sicherer Offline-Workflow mit lokalen LLMs](/de/local-llms/secure-offline-local-llm-workflow) -- Arbeiten mit sensiblen Daten.
+- [Warum Unternehmen lokale LLMs einsetzen](/de/local-llms/why-enterprises-use-local-llms) -- Anwendungsfälle und Gründe.
+- [Lokales RAG](/de/local-llms/local-rag-2026) -- Retrieval-Augmented Generation auf eigener Hardware.
+- [vLLM: Parallelisierung und Skalierung](https://docs.vllm.ai/en/latest/serving/parallelism_scaling.html)
+- [vLLM: Produktionsmetriken](https://docs.vllm.ai/en/latest/usage/metrics.html)
+- [vLLM: LoRA-Adapter](https://docs.vllm.ai/en/latest/features/lora.html)
+- [vLLM Production Stack: Auto-Scaling mit KEDA](https://docs.vllm.ai/projects/production-stack/en/latest/use_cases/autoscaling-keda.html)
+- [AWS: Inference mit HPA und KEDA skalieren](https://docs.aws.amazon.com/eks/latest/userguide/ml-inference-autoscaling-hpa-keda.html)
+- [Kubernetes: virtuelle IPs und Service-Proxys](https://kubernetes.io/docs/reference/networking/virtual-ips/)
+- [Kubernetes: Device Plugins](https://kubernetes.io/docs/concepts/extend-kubernetes/compute-storage-net/device-plugins/)
+- [Ollama: FAQ](https://docs.ollama.com/faq)
+- [Ollama: Kontextlänge](https://docs.ollama.com/context-length)
+- [Preise der Claude API](https://platform.claude.com/docs/en/about-claude/pricing)
+- [Red Hat AI Inference](https://developers.redhat.com/products/red-hat-ai/inference)
+- [BSI IT-Grundschutz-Kompendium](https://www.bsi.bund.de/DE/Themen/Unternehmen-und-Organisationen/Standards-und-Zertifizierung/IT-Grundschutz/IT-Grundschutz-Kompendium/it-grundschutz-kompendium_node.html)
+- Ce guide explique ce qui change lorsqu’un LLM local passe d’un poste de travail à un service partagé dans l’entreprise : moteur d’inférence, dimensionnement des GPU, équilibrage de charge, autoscaling, basculement, surveillance et coûts. Les fourchettes de GPU et d’utilisateurs sont des points de dé
+- **Mettre à l’échelle un LLM local en entreprise consiste à exécuter plusieurs répliques du modèle derrière un répartiteur de charge, à dimensionner les GPU à partir d’un test de charge, à ajuster la capacité selon les requêtes en attente et à surveiller latence et erreurs.** Un schéma courant est vL
+- Faire passer un LLM local d’une seule machine à la production en entreprise implique d’ajouter des répliques du modèle, l’équilibrage de charge, des GPU de réserve, l’autoscaling, la surveillance et la reprise après sinistre, généralement avec Kubernetes et un moteur comme vLLM.
+- Faire tourner un modèle d’IA sur son propre ordinateur est simple. Pour des centaines de salariés en même temps, il faut plusieurs GPU, un système qui envoie chaque requête à une copie libre du modèle, une réserve en cas de panne et des tableaux de bord qui montrent quand le service ralentit.
+- **Un seul GPU :** prototype ou petite équipe, un serveur Ollama ou vLLM, sans engagement de disponibilité.
+- **Multi-GPU :** plusieurs répliques du modèle derrière un répartiteur, le plus souvent sur Kubernetes.
+- **Grand déploiement :** 20-100 GPU sur plusieurs zones comme fourchette de planification pour 200-1000 utilisateurs simultanés.
+- **Autoscaling :** ajustez selon les requêtes en attente et la latence, pas selon la charge CPU.
+- **Dimensionnement :** testez d’abord un GPU en charge, puis ajoutez une réserve pour les pannes.
+- **Coûts :** comparez votre facture API mensuelle réelle au matériel, à l’électricité et au personnel.
+- Comment déployer un LLM local en entreprise ?
+- **Définissez d’abord la charge de travail et l’objectif de service, puis testez un GPU en charge avant d’en acheter d’autres.**
+- Définissez la charge : nombre d’utilisateurs, requêtes en pointe, longueur des prompts et des réponses, objectifs de latence et de disponibilité.
+- Choisissez le modèle et le moteur d’inférence ; vLLM est un choix open source répandu pour des GPU partagés.
+- Testez un GPU avec vos propres prompts et notez les tokens par seconde et la latence à concurrence croissante.
+- Dimensionnez le parc de GPU selon la pointe et ajoutez une réserve pour un GPU ou un nœud en panne.
+- Déployez des répliques sur Kubernetes avec des sondes de disponibilité et de démarrage sur le point /health de vLLM.
+- Placez une passerelle devant pour l’authentification, les limites de débit et les journaux d’audit.
+- Mettez en place métriques, alertes et autoscaling.
+- Provoquez des pannes : arrêtez un pod et un nœud et observez ce que voient les utilisateurs.
+- Comment passer d’une machine unique à un système distribué ?
+- **Ajoutez de la capacité par étapes et ne passez à la suivante que si la charge mesurée l’exige.** Les fourchettes ci-dessous sont des points de départ pour la planification.
+- Ollama sur portable ou serveur GPU
+- Docker, surveillance de base
+- Kubernetes, répartiteur de charge
+- Kubernetes multi-zone, autoscaling
+- Un objectif de disponibilité de 99.9 % autorise environ 8.8 heures d’interruption par an. Un modèle trop grand pour un GPU peut être réparti par [parallélisme de tenseurs ou de pipeline dans vLLM](https://docs.vllm.ai/en/latest/serving/parallelism_scaling.html).
+- Combien de GPU vous faut-il ?
+- **GPU = (requêtes en génération simultanée × tokens par seconde nécessaires à chaque utilisateur) ÷ tokens par seconde tenus par un GPU, arrondi au supérieur, plus la réserve.**
+- Exemple avec des valeurs supposées : 100 requêtes simultanées × 20 tokens par seconde = 2 000 tokens par seconde. Si votre test de charge donne 800 tokens par seconde par GPU, il faut 3 GPU plus 1 de réserve.
+- Le nombre de salariés n’est pas le nombre de requêtes simultanées : dans un bureau de 50 à 100 personnes, seule une partie génère du texte à un instant donné. Mesurez-le dans un pilote.
+- La taille du modèle et la longueur de contexte fixent aussi un plancher : les poids et le cache clé-valeur (KV) de toutes les requêtes actives doivent tenir dans la mémoire GPU.
+- Comment mettre en œuvre l’équilibrage de charge ?
+- **Un répartiteur distribue les requêtes entre des pods d’inférence identiques.**
+- **Service Kubernetes :** le mode iptables par défaut choisit un pod au hasard, un round-robin strict n’est donc pas garanti.
+- **Routage selon la file :** une passerelle ou un routeur qui envoie au pod ayant le moins de requêtes en attente aide quand la longueur des réponses varie.
+- **Passerelle :** un proxy inverse comme nginx ou Traefik, ou une passerelle LLM, ajoute authentification, limites et journalisation.
+- **Sessions persistantes :** elles gardent un utilisateur sur un pod pour réutiliser le contexte en cache, mais prévoyez la panne du pod.
+- **Surcharge :** décidez ce qui se passe quand tous les pods sont pleins, par exemple une limite de file, des quotas par équipe et un message clair de service occupé.
+- apiVersion: v1\nkind: Service\nmetadata:\n  name: llm-inference\nspec:\n  selector:\n    app: vllm-inference\n  ports:\n  - port: 8000\n    targetPort: 8000\n  type: LoadBalancer\n  sessionAffinity: None  # backend pod chosen by kube-proxy
+- Comment faire l’autoscaling d’un serveur LLM selon la file d’attente ?
+- **Ajustez selon la métrique vLLM `vllm:num_requests_waiting`, collectée par Prometheus et lue par KEDA (Kubernetes Event-Driven Autoscaling).** La charge CPU renseigne peu sur un serveur de modèles limité par le GPU.
+- Ajoutez un déclencheur de latence en filet de sécurité et réduisez lentement : un nouveau pod doit récupérer l’image et charger le modèle, ce qui peut prendre des minutes.
+- Les exemples publiés utilisent des seuils différents (5 dans le tutoriel vLLM Production Stack, 25 par pod dans le guide AWS) : fixez le vôtre avec votre test de charge. L’autoscaling n’aide que si des GPU sont libres.
+- apiVersion: keda.sh/v1alpha1\nkind: ScaledObject  # KEDA object for the vLLM Deployment\nmetadata:\n  name: llm-inference\nspec:\n  scaleTargetRef:\n    name: vllm-inference\n  minReplicaCount: 2\n  maxReplicaCount: 6\n  advanced:\n    horizontalPodAutoscalerConfig:\n      behavior:\n        scaleDo
+- Comment assurer la redondance et le basculement ?
+- **La haute disponibilité exige chaque composant critique en plus d’un exemplaire.**
+- **Répliques de pods :** exécutez au moins deux pods d’inférence sur des nœuds différents.
+- **Contrôles de santé :** une sonde de disponibilité retire du Service un pod qui ne peut pas répondre.
+- **Pannes de GPU :** Kubernetes ne planifie plus de nouveaux pods sur un GPU défaillant mais ne déplace pas un pod qui l’utilise déjà ; alertez et redémarrez ou videz le nœud.
+- **Stockage du modèle :** conservez les fichiers en stockage répliqué ou en cache sur plusieurs nœuds.
+- **Panne de site :** redirigez le trafic vers un second site si vos objectifs l’exigent.
+- **vLLM expose des métriques Prometheus sur `/metrics` ; surveillez au minimum celles-ci :**
+- **Requêtes en attente :** `vllm:num_requests_waiting` ; une file qui grandit sans cesse signale une demande supérieure à la capacité.
+- **Requêtes en cours :** `vllm:num_requests_running`.
+- **Utilisation du cache KV :** `vllm:kv_cache_usage_perc` ; proche de 1, la mémoire GPU est la limite.
+- **Temps jusqu’au premier token et latence totale :** p50, p95 et p99.
+- **Taux d’erreur :** part des requêtes échouées, avec un seuil tiré de votre objectif de service.
+- **Disponibilité :** part du temps où le service répond.
+- **Coût par requête :** matériel, électricité et personnel divisés par les requêtes servies.
+- **L’hébergement local n’est rentable que si un volume régulier occupe les GPU.** Comparez avec un prix réel : Claude Sonnet 5.5 est affiché à 2 dollars US par million de tokens en entrée et 10 dollars US par million en sortie ; 100 millions de tokens de sortie par mois coûtent donc 1 000 dollars US,
+- Amortissement en mois = coût du matériel ÷ (facture API mensuelle − coût mensuel d’électricité, d’hébergement et de personnel). Si la soustraction donne zéro ou moins, l’hébergement local ne se justifie pas par le seul coût.
+- **Utilisation des GPU :** des GPU plus occupés réduisent le coût par requête.
+- **Quantification :** des poids en 4 bits demandent environ le quart de la mémoire de poids en 16 bits ; le cache KV n’est pas réduit, et vitesse et qualité doivent être testées.
+- **Traitement par lots :** des lots plus grands augmentent le débit mais peuvent augmenter la latence.
+- **Autoscaling :** éteindre la nuit des GPU loués économise de l’argent ; pour des GPU possédés, surtout de l’électricité.
+- **Modèle de base partagé :** vLLM peut servir plusieurs adaptateurs LoRA sur un modèle de base au lieu d’un modèle par équipe.
+- Erreurs courantes de mise à l’échelle en entreprise
+- **Aucun objectif de latence.** Fixez le temps jusqu’au premier token et la latence p95 ou p99 avant d’acheter du matériel.
+- **Acheter pour la pointe sans mesurer.** Commencez avec un GPU, mesurez, puis étendez.
+- **Basculement jamais testé.** Arrêtez volontairement un pod et un nœud avant que cela n’arrive seul.
+- **Ne regarder que l’utilisation GPU.** Les utilisateurs ressentent la latence et les erreurs.
+- **Garder le contexte par défaut.** Ollama utilise 4k tokens par défaut sous 24 Gio de VRAM ; les longs documents en demandent plus, et plus de contexte demande plus de mémoire.
+- **Croire qu’une installation de bureau passe à l’échelle.** Sur la plupart des backends, Ollama traite par défaut une requête à la fois par modèle ; réglez-le ou utilisez un moteur conçu pour la concurrence.
+- **Pas de journal d’audit ni d’examen des données personnelles.** Décidez ce qui est journalisé, qui y accède et combien de temps, et associez votre délégué à la protection des données.
+- Quelles sont les questions fréquentes sur la mise à l’échelle des LLM locaux ?
+- Combien de GPU faut-il pour un déploiement d’entreprise ?
+- Cela dépend du modèle, du contexte, des requêtes simultanées et de la vitesse visée. Multipliez les requêtes simultanées par les tokens par seconde nécessaires, divisez par le débit d’un GPU mesuré en test de charge, arrondissez au supérieur et ajoutez une réserve.
+- Quelle différence entre équilibrage de charge et autoscaling ?
+- L’équilibrage répartit les requêtes entre les pods existants. L’autoscaling change le nombre de pods. Les deux sont nécessaires.
+- Comment gérer les pannes de GPU ?
+- Gardez une réserve et au moins deux répliques. Kubernetes n’attribue pas un GPU défaillant à de nouveaux pods, mais un pod qui l’utilise déjà y reste affecté : surveillez ce cas et redémarrez le pod ou videz le nœud.
+- Quel objectif de latence viser ?
+- Fixez-le selon l’usage. En chat, on remarque surtout le temps jusqu’au premier token ; l’autocomplétion exige des réponses bien plus rapides que le résumé de documents. Testez les objectifs avec de vrais utilisateurs avant de fixer un SLA.
+- Collectez des métriques par pod et pour le cluster avec Prometheus et affichez-les dans Grafana : requêtes en attente et en cours, cache KV, temps jusqu’au premier token, latence, erreurs et état des GPU.
+- Le local revient-il moins cher que le cloud ?
+- Seulement avec un volume élevé et régulier. Comparez votre facture API mensuelle au coût du matériel réparti sur sa durée de vie, plus électricité, hébergement et personnel. À faible volume, une API est généralement moins chère ; la maîtrise des données peut tout de même justifier le local.
+- Pourquoi un nouveau pod LLM met-il si longtemps à être prêt ?
+- Il doit démarrer l’image du conteneur et charger de nombreux gigaoctets de poids en mémoire GPU. Mettez images et poids en cache sur le nœud, gardez un nombre minimal de répliques et réglez une sonde de démarrage assez patiente.
+- Peut-on déployer à grande échelle des modèles affinés sur mesure ?
+- Oui. Un modèle entièrement affiné se sert comme les autres. vLLM peut aussi servir des adaptateurs LoRA sur un modèle de base partagé avec les options --enable-lora et --lora-modules.
+- Où trouver un support d’entreprise pour une plateforme basée sur vLLM ?
+- Parmi les offres commerciales figurent Red Hat AI Inference, une distribution de vLLM avec support, et NVIDIA NIM, qui exige une licence NVIDIA AI Enterprise en production. Comparez conditions de support et prix auprès des fournisseurs.
+- Une organisation réglementée peut-elle tout héberger chez elle ?
+- Oui, techniquement toute la pile, y compris la recherche dans les documents internes, peut tourner sur vos serveurs. L’hébergement local ne suffit pas à garantir la conformité au RGPD : contrôle d’accès, journaux, durées de conservation et examen juridique et sécurité restent nécessaires. La CNIL pu
+- Quel matériel pour un bureau de 50 à 100 salariés ?
+- Commencez par un pilote. Comptez combien de personnes envoient des requêtes en même temps en pointe, choisissez un modèle qui tient dans la mémoire GPU et appliquez la formule. Prévoyez un second GPU ou serveur si le service doit survivre à une panne matérielle.
+- [Serveurs d’inférence LLM en entreprise 2026](/fr/power-local-llm/enterprise-llm-inference-servers-vllm-tgi-nim) -- vLLM, TGI et NVIDIA NIM comparés pour le service multi-GPU.
+- [LLM locaux multi-GPU](/fr/local-llms/multi-gpu-local-llms) -- Configuration multi-GPU sur une machine.
+- [Consommation électrique des LLM locaux](/fr/local-llms/local-llm-power-consumption) -- Coûts matériels et d’exploitation.
+- [RAG d’entreprise avec des LLM locaux](/fr/local-llms/corporate-rag-local-llms) -- Questions sur documents à grande échelle.
+- [Conformité en entreprise des LLM locaux](/fr/local-llms/enterprise-compliance-local-llms) -- Contrôles dans les déploiements à l’échelle.
+- [Guide d’achat de serveurs GPU 2026](/fr/local-llms/enterprise-gpu-server-buying-guide) -- Comparatif de serveurs GPU en rack.
+- [Louer des GPU cloud ou acheter](/fr/local-llms/renting-gpu-cloud-vs-buying-on-prem-enterprise-ai) -- La décision d’achat.
+- [Flux hors ligne sécurisé avec des LLM locaux](/fr/local-llms/secure-offline-local-llm-workflow) -- Travailler avec des données sensibles.
+- [Pourquoi les entreprises utilisent des LLM locaux](/fr/local-llms/why-enterprises-use-local-llms) -- Cas d’usage et motivations.
+- [RAG local](/fr/local-llms/local-rag-2026) -- Génération augmentée par recherche sur votre matériel.
+- [vLLM : parallélisme et mise à l’échelle](https://docs.vllm.ai/en/latest/serving/parallelism_scaling.html)
+- [vLLM : métriques de production](https://docs.vllm.ai/en/latest/usage/metrics.html)
+- [vLLM : adaptateurs LoRA](https://docs.vllm.ai/en/latest/features/lora.html)
+- [vLLM Production Stack : autoscaling avec KEDA](https://docs.vllm.ai/projects/production-stack/en/latest/use_cases/autoscaling-keda.html)
+- [AWS : autoscaling de l’inférence avec HPA et KEDA](https://docs.aws.amazon.com/eks/latest/userguide/ml-inference-autoscaling-hpa-keda.html)
+- [Kubernetes : IP virtuelles et proxys de service](https://kubernetes.io/docs/reference/networking/virtual-ips/)
+- [Kubernetes : plugins de périphériques](https://kubernetes.io/docs/concepts/extend-kubernetes/compute-storage-net/device-plugins/)
+- [Ollama : FAQ](https://docs.ollama.com/faq)
+- [Ollama : longueur de contexte](https://docs.ollama.com/context-length)
+- [Tarifs de l’API Claude](https://platform.claude.com/docs/en/about-claude/pricing)
+- [Red Hat AI Inference](https://developers.redhat.com/products/red-hat-ai/inference)
+- このガイドでは、ローカルLLMを1台の作業用PCから社内の共有サービスへ移すときに変わる点を説明します。推論エンジン、GPUの見積もり、ロードバランシング、オートスケーリング、フェイルオーバー、監視、コストです。GPU数と利用者数の範囲は計画の出発点であり、ベンチマークではありません。PromptQuorumは負荷テストを行っていません。
+- **企業向けにローカルLLMをスケールさせるには、ロードバランサーの背後で複数のモデルレプリカを動かし、負荷テストからGPU数を見積もり、待ちリクエスト数に応じて増減し、遅延とエラーを監視します。** 一般的な構成は、故障に備えた予備GPUを持つKubernetes上のvLLMです。
+- ローカルLLMを1台から企業の本番環境へ広げるには、モデルレプリカ、ロードバランシング、予備GPU、オートスケーリング、監視、災害復旧を追加します。多くの場合、KubernetesとvLLMのような推論エンジンを使います。
+- 自分のPCでAIモデルを1つ動かすのは簡単です。数百人の社員が同時に使うには、複数のGPU、各リクエストを空いているモデルに振り分ける仕組み、故障時の予備、サービスが遅くなったことを示すダッシュボードが必要です。
+- **GPU1基:** 試作や小規模チーム向け。OllamaまたはvLLMサーバー1台で、稼働率の保証はなし。
+- **複数GPU:** ロードバランサーの背後に複数のモデルレプリカを置き、通常はKubernetesを使う。
+- **大規模展開:** 同時利用200〜1000人の計画目安として、複数ゾーンに20〜100基のGPU。
+- **オートスケーリング:** CPU負荷ではなく、待ちリクエスト数と遅延で増減する。
+- **見積もり:** まず1基を負荷テストし、故障に備えた予備を加える。
+- **コスト:** 実際の月額API料金と、ハードウェア・電力・人件費を比べる。
+- **まず負荷とサービス目標を決め、GPUを追加購入する前に1基で負荷テストを行います。**
+- 負荷を定義する：利用者数、ピーク時のリクエスト数、入力と回答の長さ、遅延と稼働率の目標。
+- モデルと推論エンジンを選ぶ。共有GPUでの配信にはオープンソースのvLLMがよく使われます。
+- 自社のプロンプトで1基を試験し、同時実行数を上げながら毎秒トークン数と遅延を記録する。
+- ピーク負荷からGPU数を決め、GPUやノードの故障に備えた予備を加える。
+- KubernetesにレプリカをデプロイしてvLLMの/healthでレディネスとスタートアップのプローブを設定する。
+- 前段にゲートウェイを置き、認証、レート制限、監査ログを担わせる。
+- メトリクス、アラート、オートスケーリングを設定する。
+- 意図的に障害を起こす：Podとノードを止め、利用者に何が見えるか確認する。
+- **容量は段階的に増やし、実測した負荷が必要とするときに次の段階へ進みます。** 以下の範囲は計画の出発点です。
+- Kubernetesマルチゾーン、オートスケーリング
+- 稼働率99.9%の目標では、年間約8.8時間の停止が許容されます。1基に収まらないモデルは、[vLLMのテンソル並列またはパイプライン並列](https://docs.vllm.ai/en/latest/serving/parallelism_scaling.html)で分割できます。
+- **GPU数 =（同時に生成中のリクエスト数 × 利用者1人に必要な毎秒トークン数）÷ GPU1基が持続できる毎秒トークン数を切り上げ、予備を加えます。**
+- 仮の数値による例：同時100リクエスト × 毎秒20トークン = 毎秒2,000トークン。負荷テストで1基あたり毎秒800トークンなら、3基と予備1基が必要です。
+- 社員数は同時リクエスト数ではありません。50〜100人のオフィスでも、ある瞬間に生成しているのは一部です。試験運用で測ってください。
+- モデルサイズとコンテキスト長は下限も決めます。重みと全アクティブリクエストのキー・バリュー（KV）キャッシュがGPUメモリに収まる必要があります。
+- **ロードバランサーは同一構成の推論Podにリクエストを分散します。**
+- **KubernetesのService:** 既定のiptablesモードはPodを無作為に選ぶため、厳密なラウンドロビンは保証されません。
+- **キューに応じた振り分け:** 待ちリクエストが最も少ないPodへ送るゲートウェイやルーターは、回答の長さがばらつく場合に有効です。
+- **ゲートウェイ:** nginxやTraefikなどのリバースプロキシ、またはLLMゲートウェイが認証、制限、ログを追加します。
+- **スティッキーセッション:** 同じPodに固定するとキャッシュした文脈を再利用できますが、Pod故障を想定してください。
+- **過負荷:** すべてのPodが満杯のときの動作を決めます。例えばキューの上限、チームごとのレート制限、分かりやすい混雑メッセージです。
+- apiVersion: v1\nkind: Service\nmetadata:\n  name: llm-inference\nspec:\n  selector:\n    app: vllm-inference\n  ports:\n  - port: 8000\n    targetPort: 8000\n  type: LoadBalancer\n  sessionAffinity: None  # backend pod chosen by kube-proxy
+- **vLLMのメトリクス`vllm:num_requests_waiting`をPrometheusで収集し、KEDA（Kubernetes Event-Driven Autoscaling）に読ませて増減します。** CPU使用率はGPUで律速されるモデルサーバーの状態をほとんど表しません。
+- 安全策として遅延のトリガーを加え、縮小はゆっくり行います。新しいPodはイメージ取得とモデル読み込みが必要で、数分かかることがあります。
+- 公開例のしきい値は様々です（vLLM Production Stackのチュートリアルは5、AWSの手順はPodあたり25）。自社の負荷テストで決めてください。空きGPUがなければ自動拡張は役立ちません。
+- apiVersion: keda.sh/v1alpha1\nkind: ScaledObject  # KEDA object for the vLLM Deployment\nmetadata:\n  name: llm-inference\nspec:\n  scaleTargetRef:\n    name: vllm-inference\n  minReplicaCount: 2\n  maxReplicaCount: 6\n  advanced:\n    horizontalPodAutoscalerConfig:\n      behavior:\n        scaleDo
+- **高可用性には、重要な要素をすべて2つ以上用意する必要があります。**
+- **Podレプリカ:** 別々のノードで2つ以上の推論Podを動かします。
+- **ヘルスチェック:** レディネスプローブは応答できないPodをServiceから外します。
+- **GPU障害:** Kubernetesは不良GPUに新しいPodを割り当てませんが、使用中のPodは移動しません。アラートを出し、再起動またはノードのドレインを行います。
+- **モデルの保管:** ファイルは複製ストレージか複数ノードのキャッシュに置きます。
+- **拠点障害:** 目標上必要なら第2拠点へ切り替えます。
+- **vLLMは`/metrics`でPrometheusメトリクスを公開します。少なくとも次を監視します。**
+- **待ちリクエスト:** `vllm:num_requests_waiting`。増え続けるキューは需要が容量を超えた合図です。
+- **実行中リクエスト:** `vllm:num_requests_running`。
+- **KVキャッシュ使用率:** `vllm:kv_cache_usage_perc`。1に近いとGPUメモリが限界です。
+- **最初のトークンまでの時間と総遅延:** p50、p95、p99。
+- **エラー率:** 失敗したリクエストの割合。上限はサービス目標から決めます。
+- **稼働率:** サービスが応答している時間の割合。
+- **1リクエストあたりのコスト:** ハードウェア・電力・人件費を処理件数で割ります。
+- **ローカル運用は、安定した量でGPUが稼働し続ける場合にのみ採算が合います。** 実際の価格と比べてください。Claude Sonnet 5.5の定価は入力100万トークンあたり2米ドル、出力100万トークンあたり10米ドルなので、月1億出力トークンは1,000米ドルに入力分を加えた額です。
+- 回収月数 = ハードウェア費用 ÷（月額API料金 − 月々の電力・設置・人件費）。引き算の結果がゼロ以下なら、コストだけではローカル運用は採算が合いません。
+- **GPU使用率:** 稼働が高いほど1件あたりのコストは下がります。
+- **量子化:** 4ビットの重みは16ビットの約4分の1のメモリで済みますが、KVキャッシュは減りません。速度と品質は試験が必要です。
+- **バッチ処理:** 大きいバッチは処理量を増やしますが、遅延が増えることがあります。
+- **オートスケーリング:** 夜間にレンタルGPUを止めると費用が減ります。自社所有GPUでは主に電力の節約です。
+- **共有ベースモデル:** vLLMはチームごとのモデルの代わりに、1つのベースモデル上で複数のLoRAアダプターを提供できます。
+- **遅延目標がない。** ハードウェア購入前に、最初のトークンまでの時間とp95またはp99遅延を合意します。
+- **測らずにピーク向けに購入する。** 1基から始め、測定してから増やします。
+- **フェイルオーバーを試していない。** 本番で起きる前に、Podとノードを意図的に止めます。
+- **GPU使用率しか見ない。** 利用者が感じるのは遅延とエラーです。
+- **既定のコンテキスト長のまま。** OllamaはVRAMが24 GiB未満では既定で4kトークンです。長い文書にはより多くが必要で、その分メモリも要ります。
+- **デスクトップ構成が拡張できると思い込む。** Ollamaは多くのバックエンドで既定ではモデルごとに1件ずつ処理します。調整するか、同時実行向けのエンジンを使います。
+- **監査ログも個人データの確認もない。** 何を記録し、誰が見て、いつまで保存するかを決め、個人情報保護の担当者を関与させます。
+- モデル、コンテキスト長、同時リクエスト数、速度目標によります。同時リクエスト数に必要な毎秒トークン数を掛け、負荷テストで得た1基の処理量で割って切り上げ、予備を加えます。
+- ロードバランシングは今あるPodにリクエストを分けます。オートスケーリングはPodの数を変えます。両方が必要です。
+- 予備と2つ以上のレプリカを持ちます。Kubernetesは不良GPUを新しいPodに割り当てませんが、使用中のPodは割り当てられたままです。監視してPodを再起動するか、ノードをドレインします。
+- 用途から決めます。チャットでは最初のトークンまでの時間が特に目立ち、補完は文書要約よりずっと速い応答が必要です。SLAを定める前に実際の利用者で試してください。
+- PrometheusでPodごととクラスタ全体の指標を集め、Grafanaで表示します。待ちと実行中のリクエスト、KVキャッシュ、最初のトークンまでの時間、遅延、エラー、GPUの状態です。
+- 量が多く安定している場合だけです。月額API料金を、耐用年数で按分したハードウェア費と電力・設置・人件費の合計と比べます。少量ならAPIの方が安いことが多いですが、データ管理のためにローカルを選ぶ理由はあります。
+- 新しいLLM Podの準備に時間がかかるのはなぜですか？
+- コンテナイメージを起動し、数ギガバイト以上の重みをGPUメモリに読み込むためです。ノードにイメージと重みをキャッシュし、最小レプリカ数を保ち、十分な猶予のスタートアッププローブを設定します。
+- 独自にファインチューニングしたモデルも大規模に配信できますか？
+- はい。全体を調整したモデルは他のモデルと同様に配信できます。vLLMは--enable-loraと--lora-modulesで、共有ベースモデル上のLoRAアダプターも提供できます。
+- vLLMベースの基盤の企業向けサポートはどこで受けられますか？
+- 商用の選択肢には、サポート付きのvLLMディストリビューションであるRed Hat AI Inferenceや、本番利用にNVIDIA AI Enterpriseライセンスが必要なNVIDIA NIMがあります。条件と価格は各社で比較してください。
+- はい。社内文書の検索を含め、技術的にはすべて自社サーバーで動かせます。ただしローカル運用だけで個人情報保護法などへの適合にはなりません。アクセス制御、ログ、保存期間、法務とセキュリティの確認が必要です。これは法的助言ではありません。
+- 社員50〜100人のオフィスにはどんなハードウェアが必要ですか？
+- まず試験運用を行います。ピーク時に同時にリクエストを送る人数を数え、GPUメモリに収まるモデルを選び、上の式を使います。故障時も継続するなら2基目のGPUか2台目のサーバーを計画します。
+- [企業向けLLM推論サーバー 2026](/ja/power-local-llm/enterprise-llm-inference-servers-vllm-tgi-nim) -- 複数GPU配信向けにvLLM、TGI、NVIDIA NIMを比較。
+- [複数GPUのローカルLLM](/ja/local-llms/multi-gpu-local-llms) -- 1台での複数GPU構成。
+- [ローカルLLMの消費電力](/ja/local-llms/local-llm-power-consumption) -- ハードウェアと運用の費用。
+- [ローカルLLMによる社内RAG](/ja/local-llms/corporate-rag-local-llms) -- 大規模な文書の質問応答。
+- [企業のローカルLLMコンプライアンス](/ja/local-llms/enterprise-compliance-local-llms) -- 大規模導入の統制。
+- [企業向けGPUサーバー購入ガイド 2026](/ja/local-llms/enterprise-gpu-server-buying-guide) -- ラック型GPUサーバーの比較。
+- [クラウドGPUレンタルとオンプレ購入](/ja/local-llms/renting-gpu-cloud-vs-buying-on-prem-enterprise-ai) -- 調達の判断。
+- [安全なオフラインのローカルLLM運用](/ja/local-llms/secure-offline-local-llm-workflow) -- 機密データの扱い。
+- [企業がローカルLLMを使う理由](/ja/local-llms/why-enterprises-use-local-llms) -- 用途と背景。
+- [ローカルRAG](/ja/local-llms/local-rag-2026) -- 自社ハードウェアでの検索拡張生成。
+- [vLLM：並列化とスケーリング](https://docs.vllm.ai/en/latest/serving/parallelism_scaling.html)
+- [vLLM：本番メトリクス](https://docs.vllm.ai/en/latest/usage/metrics.html)
+- [vLLM：LoRAアダプター](https://docs.vllm.ai/en/latest/features/lora.html)
+- [vLLM Production Stack：KEDAによる自動拡張](https://docs.vllm.ai/projects/production-stack/en/latest/use_cases/autoscaling-keda.html)
+- [AWS：HPAとKEDAによる推論の自動拡張](https://docs.aws.amazon.com/eks/latest/userguide/ml-inference-autoscaling-hpa-keda.html)
+- [Kubernetes：仮想IPとサービスプロキシ](https://kubernetes.io/docs/reference/networking/virtual-ips/)
+- [Kubernetes：デバイスプラグイン](https://kubernetes.io/docs/concepts/extend-kubernetes/compute-storage-net/device-plugins/)
+- [Ollama：FAQ](https://docs.ollama.com/faq)
+- [Ollama：コンテキスト長](https://docs.ollama.com/context-length)
+- [Claude APIの料金](https://platform.claude.com/docs/en/about-claude/pricing)
+- [Red Hat AI Inference](https://developers.redhat.com/products/red-hat-ai/inference)
+- 本指南说明本地LLM从一台工作站变成企业共享服务时需要改变的内容：推理引擎、GPU容量估算、负载均衡、自动扩缩容、故障转移、监控和成本。GPU与用户数量范围只是规划起点，并非基准测试结果；PromptQuorum未对其做过压力测试。
+- **面向企业扩展本地LLM，意味着在负载均衡器后运行多个模型副本，用压力测试估算GPU数量，按排队请求数扩缩容，并监控延迟和错误。** 常见做法是在Kubernetes上运行vLLM，并预留应对故障的GPU。
+- 把本地LLM从单机扩展到企业生产环境，需要增加模型副本、负载均衡、备用GPU、自动扩缩容、监控和灾难恢复，通常使用Kubernetes和vLLM等推理引擎。
+- 在自己的电脑上运行一个AI模型很简单。要同时服务数百名员工，就需要多个GPU、把每个请求分给空闲模型副本的系统、硬件故障时的备用资源，以及显示服务何时变慢的监控面板。
+- **单GPU：** 原型或小团队，一台Ollama或vLLM服务器，不承诺可用性。
+- **多GPU：** 负载均衡器后运行多个模型副本，通常部署在Kubernetes上。
+- **大规模部署：** 以20-100个GPU、多可用区作为200-1000并发用户的规划范围。
+- **自动扩缩容：** 按排队请求数和延迟扩缩，而不是按CPU负载。
+- **容量估算：** 先对一个GPU做压力测试，再增加故障备用容量。
+- **成本：** 把实际的每月API账单与硬件、电费和人力成本做比较。
+- **先确定工作负载和服务目标，再对一个GPU做压力测试，之后才购买更多GPU。**
+- 明确工作负载：用户数、高峰请求量、提示与回答长度、延迟和可用性目标。
+- 选择模型和推理引擎；vLLM是共享GPU推理常用的开源选择。
+- 用自己的提示词测试一个GPU，记录并发上升时的每秒token数和延迟。
+- 按高峰负载确定GPU池规模，并为GPU或节点故障增加备用。
+- 在Kubernetes上部署副本，用vLLM的/health接口配置就绪探针和启动探针。
+- 主动演练故障：停掉一个Pod和一个节点，观察用户看到什么。
+- **分阶段增加容量，只有实测负载需要时才进入下一阶段。** 下表范围是规划起点。
+- 99.9%的可用性目标意味着每年约允许8.8小时停机。单个GPU放不下的模型，可以用[vLLM的张量并行或流水线并行](https://docs.vllm.ai/en/latest/serving/parallelism_scaling.html)拆分。
+- **GPU数量 =（同时生成中的请求数 × 每个用户需要的每秒token数）÷ 单个GPU可持续的每秒token数，向上取整，再加备用。**
+- 假设数值示例：100个并发请求 × 每秒20个token = 每秒2,000个token。如果压测显示单个GPU每秒800个token，则需要3个GPU加1个备用。
+- 员工人数不等于并发请求数：50到100人的办公室里，任一时刻只有部分人在生成内容。请在试点中测量。
+- 模型大小和上下文长度还决定了下限：权重加上所有活跃请求的键值（KV）缓存必须能放进显存。
+- **负载均衡器把请求分配给相同配置的推理Pod。**
+- **Kubernetes Service：** 默认的iptables模式随机选择后端Pod，因此不保证严格轮询。
+- **按队列路由：** 把请求发给排队最少的Pod的网关或路由器，在回答长度差异大时很有用。
+- **网关：** nginx、Traefik等反向代理或LLM网关可提供认证、限流和日志。
+- **粘性会话：** 让用户固定在一个Pod上以复用缓存的上下文，但要考虑该Pod故障。
+- **过载：** 事先决定所有Pod都满载时如何处理，例如设置队列上限、按团队限流和明确的繁忙提示。
+- apiVersion: v1\nkind: Service\nmetadata:\n  name: llm-inference\nspec:\n  selector:\n    app: vllm-inference\n  ports:\n  - port: 8000\n    targetPort: 8000\n  type: LoadBalancer\n  sessionAffinity: None  # backend pod chosen by kube-proxy
+- **以vLLM指标`vllm:num_requests_waiting`扩缩容，由Prometheus采集、KEDA（Kubernetes Event-Driven Autoscaling）读取。** CPU使用率几乎不能反映受GPU限制的模型服务器状态。
+- 再加一个延迟触发器作为保险，缩容要慢：新Pod要拉取镜像并加载模型，可能需要几分钟。
+- 公开示例使用的阈值不同（vLLM Production Stack教程为5，AWS指南为每个Pod 25），请根据自己的压测设定。只有存在空闲GPU时自动扩缩容才有用。
+- apiVersion: keda.sh/v1alpha1\nkind: ScaledObject  # KEDA object for the vLLM Deployment\nmetadata:\n  name: llm-inference\nspec:\n  scaleTargetRef:\n    name: vllm-inference\n  minReplicaCount: 2\n  maxReplicaCount: 6\n  advanced:\n    horizontalPodAutoscalerConfig:\n      behavior:\n        scaleDo
+- **Pod副本：** 在不同节点上至少运行两个推理Pod。
+- **健康检查：** 就绪探针会把无法响应的Pod从Service中移除。
+- **GPU故障：** Kubernetes不会再把新Pod调度到故障GPU，但不会迁移正在使用它的Pod；应设置告警并重启或排空节点。
+- **模型存储：** 模型文件用复制存储或缓存在多个节点。
+- **机房故障：** 如果目标要求，将流量切换到第二地点。
+- **vLLM在`/metrics`提供Prometheus指标，至少监控以下项目：**
+- **排队请求：** `vllm:num_requests_waiting`；队列持续增长说明需求超过容量。
+- **运行中请求：** `vllm:num_requests_running`。
+- **KV缓存使用率：** `vllm:kv_cache_usage_perc`；接近1说明显存已到上限。
+- **首token时间和总延迟：** p50、p95、p99。
+- **错误率：** 失败请求占比，上限由服务目标决定。
+- **单次请求成本：** 硬件、电费和人力成本除以处理的请求数。
+- **只有稳定的用量让GPU保持忙碌时，本地部署才划算。** 与真实价格比较：Claude Sonnet 5.5标价为每100万输入token 2美元、每100万输出token 10美元，因此每月1亿输出token为1,000美元，另加输入费用。
+- 回本月数 = 硬件成本 ÷（每月API账单 − 每月电费、托管和人力成本）。如果相减结果为零或负数，仅从成本看本地部署不划算。
+- **GPU利用率：** GPU越忙，单次请求成本越低。
+- **量化：** 4位权重所需内存约为16位权重的四分之一；KV缓存不会因此减少，速度和质量需要测试。
+- **批处理：** 批次越大吞吐越高，但延迟可能增加。
+- **自动扩缩容：** 夜间关闭租用的GPU可省钱；自有GPU主要省电。
+- **共享基础模型：** vLLM可在一个基础模型上提供多个LoRA适配器，而不是每个团队一个模型。
+- **没有延迟目标。** 购买硬件前先约定首token时间和p95或p99延迟。
+- **不测量就按峰值购买。** 从一个GPU开始，测量后再扩充。
+- **故障转移从未测试。** 在真实故障发生前，主动停掉Pod和节点。
+- **只看GPU利用率。** 用户感受到的是延迟和错误。
+- **沿用默认上下文长度。** 显存低于24 GiB时，Ollama默认4k token；长文档需要更多，更长上下文也需要更多显存。
+- **以为桌面配置能直接扩展。** 在多数后端上，Ollama默认每个模型一次处理一个请求；需要调整，或使用面向并发的推理引擎。
+- **没有审计日志和个人数据评估。** 确定记录什么、谁可查看、保留多久，并让数据保护负责人参与。
+- 取决于模型、上下文长度、并发请求和速度目标。用并发请求数乘以每个请求需要的每秒token数，除以压测中单个GPU的吞吐量，向上取整后再加备用。
+- 负载均衡在现有Pod之间分配请求；自动扩缩容改变Pod数量。两者都需要。
+- 保留备用容量和至少两个副本。Kubernetes不会把故障GPU分配给新Pod，但正在使用它的Pod仍绑定在其上，需要监控并重启Pod或排空节点。
+- 根据使用场景决定。聊天用户最在意首token时间；自动补全需要比文档摘要快得多的响应。确定SLA前请让真实用户测试。
+- 用Prometheus采集各Pod和整个集群的指标并在Grafana展示：排队和运行中请求、KV缓存、首token时间、延迟、错误和GPU状态。
+- 只有用量大且稳定时才是。把每月API账单与按使用寿命分摊的硬件费用加电费、托管和人力进行比较。用量少时API通常更便宜；数据控制仍可能是选择本地的理由。
+- 它需要启动容器镜像，并把大量GB级模型权重加载到显存。可在节点上缓存镜像和权重，保持最小副本数，并设置时间充足的启动探针。
+- 可以。完整微调的模型与其他模型一样部署。vLLM还可通过--enable-lora和--lora-modules选项在共享基础模型上提供LoRA适配器。
+- 商业选项包括提供支持的vLLM发行版Red Hat AI Inference，以及生产使用需要NVIDIA AI Enterprise许可证的NVIDIA NIM。请向厂商比较支持条款和价格。
+- 可以，包括内部文档检索在内，技术上整套系统都能在自有服务器上运行。但本地部署本身并不代表符合《个人信息保护法》或《数据安全法》：仍需访问控制、日志、保留期限以及法务和安全评审。本内容不构成法律意见。
+- 先做试点。统计高峰时同时发请求的人数，选择能放进显存的模型，再套用公式。如果服务必须在硬件故障时继续运行，应规划第二个GPU或第二台服务器。
+- [企业级LLM推理服务器2026](/zh/power-local-llm/enterprise-llm-inference-servers-vllm-tgi-nim) -- vLLM、TGI和NVIDIA NIM的多GPU服务比较。
+- [多GPU本地LLM](/zh/local-llms/multi-gpu-local-llms) -- 单机多GPU配置。
+- [本地LLM功耗](/zh/local-llms/local-llm-power-consumption) -- 硬件与运行成本。
+- [本地LLM企业RAG](/zh/local-llms/corporate-rag-local-llms) -- 大规模文档问答。
+- [本地LLM企业合规](/zh/local-llms/enterprise-compliance-local-llms) -- 规模化部署中的合规控制。
+- [企业GPU服务器选购指南2026](/zh/local-llms/enterprise-gpu-server-buying-guide) -- 机架式GPU服务器比较。
+- [租用云GPU还是自购](/zh/local-llms/renting-gpu-cloud-vs-buying-on-prem-enterprise-ai) -- 采购决策。
+- [本地LLM安全离线工作流](/zh/local-llms/secure-offline-local-llm-workflow) -- 处理敏感数据。
+- [企业为何使用本地LLM](/zh/local-llms/why-enterprises-use-local-llms) -- 用例与原因。
+- [本地RAG](/zh/local-llms/local-rag-2026) -- 在自有硬件上的检索增强生成。
+- [vLLM：并行与扩展](https://docs.vllm.ai/en/latest/serving/parallelism_scaling.html)
+- [vLLM：生产指标](https://docs.vllm.ai/en/latest/usage/metrics.html)
+- [vLLM：LoRA适配器](https://docs.vllm.ai/en/latest/features/lora.html)
+- [vLLM Production Stack：使用KEDA自动扩缩容](https://docs.vllm.ai/projects/production-stack/en/latest/use_cases/autoscaling-keda.html)
+- [AWS：使用HPA和KEDA扩缩推理服务](https://docs.aws.amazon.com/eks/latest/userguide/ml-inference-autoscaling-hpa-keda.html)
+- [Kubernetes：虚拟IP与服务代理](https://kubernetes.io/docs/reference/networking/virtual-ips/)
+- [Kubernetes：设备插件](https://kubernetes.io/docs/concepts/extend-kubernetes/compute-storage-net/device-plugins/)
+- [Ollama：常见问题](https://docs.ollama.com/faq)
+- [Ollama：上下文长度](https://docs.ollama.com/context-length)
+- [Claude API价格](https://platform.claude.com/docs/en/about-claude/pricing)
+- [Red Hat AI Inference](https://developers.redhat.com/products/red-hat-ai/inference)
+- 이 가이드는 로컬 LLM을 워크스테이션 한 대에서 사내 공용 서비스로 옮길 때 달라지는 점을 설명합니다. 인퍼런스 엔진, GPU 산정, 로드 밸런싱, 오토스케일링, 페일오버, 모니터링, 비용이 그 내용입니다. GPU 수와 사용자 수 범위는 계획을 위한 출발점이며 벤치마크가 아닙니다. PromptQuorum은 부하 테스트를 수행하지 않았습니다.
+- **기업용으로 로컬 LLM을 확장한다는 것은 로드 밸런서 뒤에서 여러 모델 복제본을 실행하고, 부하 테스트로 GPU 수를 산정하며, 대기 요청 수에 따라 확장하고, 지연 시간과 오류를 모니터링하는 것입니다.** 흔한 구성은 장애에 대비한 예비 GPU를 둔 Kubernetes 위의 vLLM입니다.
+- 로컬 LLM을 한 대의 장비에서 기업 프로덕션으로 확장하려면 모델 복제본, 로드 밸런싱, 예비 GPU, 오토스케일링, 모니터링, 재해 복구를 추가해야 하며, 일반적으로 Kubernetes와 vLLM 같은 인퍼런스 엔진을 사용합니다.
+- 내 컴퓨터에서 AI 모델 하나를 실행하는 것은 간단합니다. 수백 명의 직원이 동시에 사용하려면 여러 GPU, 각 요청을 여유 있는 모델 복제본으로 보내는 시스템, 하드웨어 장애에 대비한 예비 자원, 서비스가 느려지는 것을 보여 주는 대시보드가 필요합니다.
+- **GPU 1개:** 프로토타입이나 소규모 팀용으로, Ollama 또는 vLLM 서버 1대이며 가동률을 보장하지 않습니다.
+- **다중 GPU:** 로드 밸런서 뒤에 여러 모델 복제본을 두며, 대개 Kubernetes를 사용합니다.
+- **대규모 배포:** 동시 사용자 200~1000명의 계획 범위로 여러 존에 GPU 20~100개입니다.
+- **오토스케일링:** CPU 부하가 아니라 대기 요청 수와 지연 시간으로 확장합니다.
+- **산정:** 먼저 GPU 1개를 부하 테스트하고 장애용 여유를 더합니다.
+- **비용:** 실제 월 API 청구액을 하드웨어, 전력, 인건비와 비교합니다.
+- **먼저 작업량과 서비스 목표를 정하고, GPU를 더 사기 전에 1개로 부하 테스트를 하십시오.**
+- 작업량을 정의합니다: 사용자 수, 피크 요청 수, 프롬프트와 답변 길이, 지연 시간과 가동률 목표.
+- 모델과 인퍼런스 엔진을 선택합니다. 공용 GPU 서빙에는 오픈소스 vLLM이 널리 쓰입니다.
+- 자체 프롬프트로 GPU 1개를 시험하고 동시 요청을 늘리며 초당 토큰 수와 지연 시간을 기록합니다.
+- 피크 부하로 GPU 풀 규모를 정하고 GPU나 노드 장애에 대비한 여유를 더합니다.
+- Kubernetes에 복제본을 배포하고 vLLM의 /health 엔드포인트로 준비 상태와 시작 프로브를 설정합니다.
+- 앞단에 게이트웨이를 두어 인증, 속도 제한, 감사 로그를 처리합니다.
+- 일부러 장애를 시험합니다. 파드와 노드를 중지하고 사용자에게 무엇이 보이는지 확인합니다.
+- 단일 머신에서 분산 시스템으로 어떻게 확장합니까?
+- **용량은 단계적으로 늘리고, 측정한 부하가 요구할 때만 다음 단계로 넘어가십시오.** 아래 범위는 계획의 출발점입니다.
+- 가동률 99.9% 목표는 연간 약 8.8시간의 중단을 허용합니다. GPU 1개에 들어가지 않는 모델은 [vLLM의 텐서 병렬 또는 파이프라인 병렬](https://docs.vllm.ai/en/latest/serving/parallelism_scaling.html)로 나눌 수 있습니다.
+- **GPU 수 = (동시에 생성 중인 요청 수 × 사용자당 필요한 초당 토큰 수) ÷ GPU 1개가 지속하는 초당 토큰 수를 올림하고 예비를 더합니다.**
+- 가정 값 예시: 동시 요청 100개 × 초당 20토큰 = 초당 2,000토큰. 부하 테스트에서 GPU당 초당 800토큰이면 GPU 3개에 예비 1개가 필요합니다.
+- 직원 수는 동시 요청 수가 아닙니다. 50~100명 사무실에서도 특정 순간에 생성하는 사람은 일부입니다. 시범 운영에서 측정하십시오.
+- 모델 크기와 컨텍스트 길이는 하한도 정합니다. 가중치와 모든 활성 요청의 키-값(KV) 캐시가 GPU 메모리에 들어가야 합니다.
+- **로드 밸런서는 동일한 인퍼런스 파드들에 요청을 분산합니다.**
+- **Kubernetes Service:** 기본 iptables 모드는 파드를 무작위로 고르므로 엄격한 라운드 로빈은 보장되지 않습니다.
+- **큐 기반 라우팅:** 대기 요청이 가장 적은 파드로 보내는 게이트웨이나 라우터는 답변 길이가 다양할 때 유용합니다.
+- **게이트웨이:** nginx나 Traefik 같은 리버스 프록시 또는 LLM 게이트웨이가 인증, 제한, 로깅을 추가합니다.
+- **고정 세션:** 사용자를 한 파드에 고정해 캐시된 컨텍스트를 재사용하되, 파드 장애를 대비하십시오.
+- **과부하:** 모든 파드가 가득 찼을 때의 동작을 정하십시오. 예를 들어 큐 상한, 팀별 속도 제한, 명확한 혼잡 안내입니다.
+- apiVersion: v1\nkind: Service\nmetadata:\n  name: llm-inference\nspec:\n  selector:\n    app: vllm-inference\n  ports:\n  - port: 8000\n    targetPort: 8000\n  type: LoadBalancer\n  sessionAffinity: None  # backend pod chosen by kube-proxy
+- 큐 깊이로 LLM 서버를 어떻게 자동 확장합니까?
+- **Prometheus가 수집하고 KEDA(Kubernetes Event-Driven Autoscaling)가 읽는 vLLM 메트릭 `vllm:num_requests_waiting`으로 확장하십시오.** CPU 사용률은 GPU에 묶인 모델 서버 상태를 거의 알려 주지 않습니다.
+- 안전장치로 지연 시간 트리거를 추가하고 축소는 천천히 하십시오. 새 파드는 이미지를 받고 모델을 로드해야 해서 몇 분이 걸릴 수 있습니다.
+- 공개된 예시의 임계값은 서로 다릅니다(vLLM Production Stack 튜토리얼은 5, AWS 안내는 파드당 25). 자체 부하 테스트로 정하십시오. 유휴 GPU가 있어야 오토스케일링이 도움이 됩니다.
+- apiVersion: keda.sh/v1alpha1\nkind: ScaledObject  # KEDA object for the vLLM Deployment\nmetadata:\n  name: llm-inference\nspec:\n  scaleTargetRef:\n    name: vllm-inference\n  minReplicaCount: 2\n  maxReplicaCount: 6\n  advanced:\n    horizontalPodAutoscalerConfig:\n      behavior:\n        scaleDo
+- **고가용성에는 모든 핵심 요소가 두 개 이상 필요합니다.**
+- **파드 복제본:** 서로 다른 노드에서 인퍼런스 파드를 최소 2개 실행합니다.
+- **헬스 체크:** 준비 상태 프로브는 응답할 수 없는 파드를 Service에서 제외합니다.
+- **GPU 장애:** Kubernetes는 고장 난 GPU에 새 파드를 배치하지 않지만 이미 사용 중인 파드를 옮기지는 않습니다. 알림을 설정하고 재시작하거나 노드를 드레인하십시오.
+- **모델 저장소:** 모델 파일은 복제 스토리지나 여러 노드 캐시에 보관합니다.
+- **사이트 장애:** 목표상 필요하면 두 번째 위치로 트래픽을 보냅니다.
+- **vLLM은 `/metrics`에서 Prometheus 메트릭을 제공합니다. 최소한 다음을 확인하십시오:**
+- **대기 요청:** `vllm:num_requests_waiting`. 계속 늘어나는 큐는 수요가 용량을 넘었다는 뜻입니다.
+- **실행 중 요청:** `vllm:num_requests_running`.
+- **KV 캐시 사용률:** `vllm:kv_cache_usage_perc`. 1에 가까우면 GPU 메모리가 한계입니다.
+- **첫 토큰까지의 시간과 전체 지연:** p50, p95, p99.
+- **오류율:** 실패한 요청의 비율이며 한도는 서비스 목표에서 정합니다.
+- **가동률:** 서비스가 응답하는 시간의 비율.
+- **요청당 비용:** 하드웨어, 전력, 인건비를 처리 요청 수로 나눕니다.
+- **로컬 운영은 꾸준한 사용량으로 GPU가 계속 일할 때만 경제성이 있습니다.** 실제 가격과 비교하십시오. Claude Sonnet 5.5의 정가는 입력 100만 토큰당 2달러, 출력 100만 토큰당 10달러(미국 달러)이므로, 월 출력 1억 토큰은 1,000달러에 입력 비용이 더해집니다.
+- 회수 개월 수 = 하드웨어 비용 ÷ (월 API 청구액 − 월 전력·호스팅·인건비). 뺀 값이 0 이하이면 비용만으로는 로컬 운영이 유리하지 않습니다.
+- **GPU 사용률:** GPU가 바쁠수록 요청당 비용이 낮아집니다.
+- **양자화:** 4비트 가중치는 16비트 가중치의 약 4분의 1 메모리만 필요합니다. KV 캐시는 줄지 않으며 속도와 품질은 시험해야 합니다.
+- **배치 처리:** 배치가 크면 처리량이 늘지만 지연 시간이 늘 수 있습니다.
+- **오토스케일링:** 임대 GPU를 밤에 끄면 비용이 줄고, 자체 보유 GPU는 주로 전력이 절약됩니다.
+- **공용 베이스 모델:** vLLM은 팀마다 모델을 두는 대신 하나의 베이스 모델에서 여러 LoRA 어댑터를 제공할 수 있습니다.
+- **지연 시간 목표가 없는 것.** 하드웨어를 사기 전에 첫 토큰까지의 시간과 p95 또는 p99 지연을 합의하십시오.
+- **측정 없이 피크에 맞춰 구매하는 것.** GPU 1개로 시작해 측정한 뒤 늘리십시오.
+- **시험하지 않은 페일오버.** 운영 중에 발생하기 전에 파드와 노드를 일부러 중지해 보십시오.
+- **GPU 사용률만 보는 것.** 사용자는 지연과 오류를 체감합니다.
+- **기본 컨텍스트 길이를 그대로 두는 것.** Ollama는 VRAM 24 GiB 미만에서 기본 4k 토큰입니다. 긴 문서는 더 필요하고, 컨텍스트가 길수록 메모리도 더 필요합니다.
+- **데스크톱 구성이 확장된다고 가정하는 것.** Ollama는 대부분의 백엔드에서 기본적으로 모델당 한 번에 요청 하나를 처리합니다. 설정을 조정하거나 동시 처리용 엔진을 사용하십시오.
+- **감사 로그와 개인정보 검토가 없는 것.** 무엇을 기록하고 누가 보며 얼마나 보관할지 정하고 개인정보 보호책임자를 참여시키십시오.
+- 엔터프라이즈 배포에 GPU가 몇 개 필요합니까?
+- 모델, 컨텍스트 길이, 동시 요청 수, 속도 목표에 따라 다릅니다. 동시 요청 수에 요청당 필요한 초당 토큰을 곱하고, 부하 테스트에서 얻은 GPU 1개의 처리량으로 나눈 뒤 올림하고 예비를 더하십시오.
+- 로드 밸런싱은 현재 파드에 요청을 나누고, 오토스케일링은 파드 수를 바꿉니다. 둘 다 필요합니다.
+- 예비 용량과 최소 2개의 복제본을 두십시오. Kubernetes는 고장 난 GPU를 새 파드에 할당하지 않지만 이미 사용 중인 파드는 그대로 남으므로, 모니터링하여 파드를 재시작하거나 노드를 드레인하십시오.
+- 용도에 따라 정하십시오. 채팅 사용자는 첫 토큰까지의 시간을 주로 느끼며, 자동완성은 문서 요약보다 훨씬 빠른 응답이 필요합니다. SLA를 정하기 전에 실제 사용자와 시험하십시오.
+- 분산 인퍼런스 클러스터는 어떻게 모니터링합니까?
+- Prometheus로 파드별·클러스터 전체 메트릭을 수집해 Grafana에 표시하십시오. 대기·실행 요청, KV 캐시, 첫 토큰까지의 시간, 지연, 오류, GPU 상태입니다.
+- 사용량이 많고 꾸준할 때만 그렇습니다. 월 API 청구액을 수명에 나눈 하드웨어 비용과 전력·호스팅·인건비의 합과 비교하십시오. 사용량이 적으면 API가 대개 저렴하지만, 데이터 통제가 로컬 운영의 이유가 될 수 있습니다.
+- 새 LLM 파드가 준비되기까지 왜 오래 걸립니까?
+- 컨테이너 이미지를 시작하고 수 GB 이상의 가중치를 GPU 메모리에 로드해야 하기 때문입니다. 노드에 이미지와 가중치를 캐시하고 최소 복제본 수를 유지하며 시간이 충분한 시작 프로브를 설정하십시오.
+- 자체 파인튜닝 모델도 대규모로 배포할 수 있습니까?
+- 가능합니다. 전체를 파인튜닝한 모델은 다른 모델처럼 서빙합니다. vLLM은 --enable-lora와 --lora-modules 옵션으로 공용 베이스 모델 위의 LoRA 어댑터도 제공합니다.
+- vLLM 기반 플랫폼의 기업용 지원은 어디에서 받습니까?
+- 상용 선택지로는 지원이 제공되는 vLLM 배포판인 Red Hat AI Inference와, 프로덕션 사용에 NVIDIA AI Enterprise 라이선스가 필요한 NVIDIA NIM이 있습니다. 지원 조건과 가격은 공급업체별로 비교하십시오.
+- 규제 대상 조직도 자체 시설에서 운영할 수 있습니까?
+- 가능합니다. 사내 문서 검색을 포함해 전체 구성을 기술적으로 자체 서버에서 운영할 수 있습니다. 다만 로컬 운영만으로 개인정보 보호법(PIPA) 준수가 보장되지는 않으며, 접근 통제, 로그, 보존 기간, 법무·보안 검토가 여전히 필요합니다. 이는 법률 자문이 아닙니다.
+- 직원 50~100명 사무실에는 어떤 하드웨어가 필요합니까?
+- 먼저 시범 운영을 하십시오. 피크에 동시에 요청하는 인원을 세고, GPU 메모리에 맞는 모델을 고른 뒤 산정식을 적용하십시오. 하드웨어 장애에도 서비스가 유지되어야 하면 두 번째 GPU나 서버를 계획하십시오.
+- [엔터프라이즈 LLM 추론 서버 2026](/ko/power-local-llm/enterprise-llm-inference-servers-vllm-tgi-nim) -- 다중 GPU 서빙을 위한 vLLM, TGI, NVIDIA NIM 비교.
+- [다중 GPU 로컬 LLM](/ko/local-llms/multi-gpu-local-llms) -- 한 대에서의 다중 GPU 설정.
+- [로컬 LLM 전력 소비](/ko/local-llms/local-llm-power-consumption) -- 하드웨어와 운영 비용.
+- [기업용 RAG 로컬 LLM](/ko/local-llms/corporate-rag-local-llms) -- 대규모 문서 질의응답.
+- [엔터프라이즈 컴플라이언스 로컬 LLM](/ko/local-llms/enterprise-compliance-local-llms) -- 확장 배포의 컴플라이언스 통제.
+- [엔터프라이즈 GPU 서버 구매 가이드 2026](/ko/local-llms/enterprise-gpu-server-buying-guide) -- 랙 GPU 서버 비교.
+- [클라우드 GPU 임대 대 온프레미스 구매](/ko/local-llms/renting-gpu-cloud-vs-buying-on-prem-enterprise-ai) -- 도입 결정.
+- [안전한 오프라인 로컬 LLM 워크플로](/ko/local-llms/secure-offline-local-llm-workflow) -- 민감한 데이터 처리.
+- [기업이 로컬 LLM을 쓰는 이유](/ko/local-llms/why-enterprises-use-local-llms) -- 활용 사례와 배경.
+- [로컬 RAG](/ko/local-llms/local-rag-2026) -- 자체 하드웨어의 검색 증강 생성.
+- [vLLM: 병렬화와 확장](https://docs.vllm.ai/en/latest/serving/parallelism_scaling.html)
+- [vLLM: 프로덕션 메트릭](https://docs.vllm.ai/en/latest/usage/metrics.html)
+- [vLLM: LoRA 어댑터](https://docs.vllm.ai/en/latest/features/lora.html)
+- [vLLM Production Stack: KEDA 오토스케일링](https://docs.vllm.ai/projects/production-stack/en/latest/use_cases/autoscaling-keda.html)
+- [AWS: HPA와 KEDA를 이용한 추론 오토스케일링](https://docs.aws.amazon.com/eks/latest/userguide/ml-inference-autoscaling-hpa-keda.html)
+- [Kubernetes: 가상 IP와 서비스 프록시](https://kubernetes.io/docs/reference/networking/virtual-ips/)
+- [Kubernetes: 디바이스 플러그인](https://kubernetes.io/docs/concepts/extend-kubernetes/compute-storage-net/device-plugins/)
+- [Ollama: FAQ](https://docs.ollama.com/faq)
+- [Ollama: 컨텍스트 길이](https://docs.ollama.com/context-length)
+- [Claude API 가격](https://platform.claude.com/docs/en/about-claude/pricing)
+- [Red Hat AI Inference](https://developers.redhat.com/products/red-hat-ai/inference)
