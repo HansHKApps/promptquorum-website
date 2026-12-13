@@ -17,7 +17,7 @@ const TMP = fs.mkdtempSync(path.join(os.tmpdir(), 'pe-heroes-'))
 async function loadArticle(slug) {
   const source = fs.readFileSync(path.join(ROOT, `src/lib/prompt-engineering/articles/${slug}.ts`), 'utf8')
   const file = path.join(TMP, `${slug}.mts`)
-  fs.writeFileSync(file, 'const keyToSlug=(k:string)=>k; const buildOgImageObject=(..._a:unknown[])=>({});\n' + source.replace(/^import .*$/gm, ''))
+  fs.writeFileSync(file, 'const keyToSlug=(k:string)=>k; const buildOgImageObject=(..._a:unknown[])=>({}); const authorPerson=()=>({});\n' + source.replace(/^import .*$/gm, ''))
   return (await import(pathToFileURL(file).href)).article
 }
 
@@ -84,6 +84,7 @@ const PAGES = [
   { slug: 'ai-code-review', image: 'ai-code-review-overview', bullets: (_a, lang) => CODE_REVIEW[lang] },
   { slug: 'fundamentals-of-prompt-optimization', image: 'fundamentals-of-prompt-optimization-overview', bullets: (a) => a.sections.tldr.items.slice(0, 4) },
   { slug: 'prompt-building-blocks', image: 'prompt-building-blocks-5-blocks-overview', bullets: (a) => a.sections.tldr.items.slice(0, 5) },
+  { slug: 'control-the-output', image: 'control-the-output-overview', bullets: (a) => a.sections.tldr.items.slice(0, 4) },
   { slug: 'single-prompt-method', image: 'single-prompt-method-overview', quote: true },
   { slug: 'best-prompt-optimization-tools-teams', image: 'best-prompt-optimization-tools-teams-overview', quote: true },
   { slug: 'best-tools-structured-output', image: 'best-tools-structured-output-overview', quote: true },
