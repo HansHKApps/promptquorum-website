@@ -1,0 +1,265 @@
+
+## 2026-12-13 (vs origin/main)
+- Home Assistant is a local-first smart home hub: install it on a Raspberry Pi or mini PC, add integrations, and control local devices without a cloud. This getting-started guide covers why Home Assistant, the install options, first integrations, the dashboard, your first automation, and where to add 
+- Install Home Assistant OS on a Raspberry Pi, a mini PC, or dedicated Home Assistant hardware, open the web interface, and add integrations for your devices. Build a dashboard, create a first automation, and add a Zigbee or Z-Wave coordinator for local devices. Local devices are controlled locally, w
+- Add a local LLM brain later, once devices and automations work
+- **Home Assistant is the foundation of a local smart home because it runs on your own hardware, supports major local protocols such as Zigbee, Z-Wave, and Matter, and keeps automations working offline.**
+- **Use Home Assistant OS (HAOS) on dedicated hardware for the simplest setup, a container install if you already run a server, and choose a Raspberry Pi for basics or a mini PC if you want local AI.** HAOS includes apps (formerly add-ons), which you will likely want.
+- Most users; full support for apps
+- Raspberry Pi: flash the card with Raspberry Pi Imager (Other specific-purpose OS → Home automation → Home Assistant). Use a microSD card of at least 32 GB (A2 recommended) and an Ethernet cable for the installation.
+- Home Assistant Installer, a desktop app for Windows, macOS, and Linux that writes HAOS to an SD card or a mini PC drive, is in beta (1.0.0-beta.2, December 2, 2026). It erases the target drive; PromptQuorum has not tested it. [Installer releases](https://github.com/home-assistant/installer/releases)
+- Security: run Home Assistant 2026.12.2 or later, released on December 11, 2026 to fix critical vulnerabilities. [Home Assistant blog](https://www.home-assistant.io/blog/).
+- Once the VM boots, open homeassistant.local in any browser (if that fails, add port :8123 or use the IP address of the VM); because you control it through a browser, it works from any desktop operating system.
+- First Start: How Do You Open Home Assistant at homeassistant.local?
+- **Open homeassistant.local in a browser on the same network; if it does not load, try homeassistant.local:8123 or the IP address of the device.** A Container install is reached on port 8123 of the host.
+- The first start shows “Preparing Home Assistant” and can take 20 minutes or more, depending on hardware and internet connection.
+- Select “Create my smart home” and set up the owner account. It lives on your own device, and the password cannot be recovered from inside Home Assistant, so store it safely.
+- Set your home location, or restore an existing backup instead.
+- If homeassistant.local does not resolve: check that your computer and Home Assistant are on the same network or VLAN, look up the IP address in your router, and reserve that address.
+- For access away from home, use Home Assistant Link or a VPN such as Tailscale.
+- Since version 2026.11, Settings → Marketplace installs community integrations, dashboard cards, and themes (it replaces HACS). The Home Assistant project does not test or support these community projects.
+- To build your own: Settings → Dashboards → Add dashboard, then select the pencil icon, add a view (Sections layout), and add cards. Back up before editing YAML.
+- AI and dashboards: the built-in AI tools can set up the Energy dashboard and explain automations, but the documentation does not describe building general dashboards. An AI model can draft card YAML that you paste into a manual card; check every entity ID. [Configuring with AI](https://www.home-assi
+- **Once the basics work, add a local LLM as a conversation agent — but do that after your devices and automations are stable.** The linked guides below cover the Ollama setup.
+- Yes. Home Assistant is free and open-source. You only pay for the hardware it runs on and any optional extras such as Home Assistant Link (formerly Home Assistant Cloud) for remote access: $6.50 per month or $65 per year with a 31-day trial (vendor price, December 2026). Core local control needs no 
+- What is Home Assistant and how does it work?
+- Home Assistant is free, open-source software that runs on your own hardware. Integrations connect your devices, and you control and automate them from a dashboard in a browser or the Companion app. Automations run on the Home Assistant device itself, so local devices keep working without the interne
+- Which hardware does Home Assistant support, and what are the minimum requirements?
+- Home Assistant Green, Raspberry Pi 4 or 5 (at least 2 GB RAM, microSD card of 32 GB or more), ODROID boards, generic x86-64 PCs, and virtual machines (at least 2 GB RAM and 2 vCPUs). The Container install needs Docker.
+- Why does homeassistant.local not open?
+- Try homeassistant.local:8123, then homeassistant, then the IP address from your router. The .local name often fails when the computer is on another network or VLAN, or when a second device uses the same name.
+- Can AI create a Home Assistant dashboard?
+- Partly. The built-in AI tools can set up the Energy dashboard, but the documentation does not describe creating general dashboards. An AI model can write card YAML for you to paste and check. PromptQuorum has not tested this.
+- Home Assistant هو مركز منزل ذكي محلي أولًا: ثبّته على Raspberry Pi أو mini PC، أضف التكاملات، وتحكم في الأجهزة المحلية بدون سحابة. يغطي هذا الدليل للمبتدئين سبب اختيار Home Assistant وخيارات التثبيت والتكاملات الأولى ولوحة التحكم وأول أتمتة وكيفية إضافة الذكاء الاصطناعي المحلي لاحقًا.
+- ثبّت Home Assistant OS على Raspberry Pi أو mini PC أو جهاز Home Assistant مخصص، افتح واجهة الويب، وأضف تكاملات لأجهزتك. ابنِ لوحة تحكم وأنشئ أول أتمتة وأضف منسّق Zigbee أو Z-Wave للأجهزة المحلية. يتم التحكم في الأجهزة المحلية محليًا دون حاجة إلى حساب سحابي.
+- أضف دماغ نموذج LLM محلي لاحقًا بعد أن تعمل الأجهزة والأتمتة
+- **Home Assistant هو أساس المنزل الذكي المحلي لأنه يعمل على جهازك الخاص ويدعم البروتوكولات المحلية الرئيسية مثل Zigbee وZ-Wave وMatter ويُبقي الأتمتة تعمل دون إنترنت.**
+- **استخدم Home Assistant OS (HAOS) على جهاز مخصص للإعداد الأبسط، وتثبيت حاوية إذا كنت تشغّل بالفعل خادمًا، واختر Raspberry Pi للأساسيات أو mini PC إذا أردت الذكاء الاصطناعي المحلي.** يتضمن HAOS التطبيقات (الإضافات سابقًا) التي ستحتاجها غالبًا.
+- معظم المستخدمين؛ دعم كامل للتطبيقات
+- Raspberry Pi: اكتب البطاقة باستخدام Raspberry Pi Imager (Other specific-purpose OS → Home automation → Home Assistant). استخدم بطاقة microSD بسعة 32 GB على الأقل (يُفضّل A2) وكابل Ethernet أثناء التثبيت.
+- تطبيق Home Assistant Installer لسطح المكتب على Windows وmacOS وLinux يكتب HAOS على بطاقة SD أو قرص mini PC، وهو في المرحلة التجريبية (1.0.0-beta.2، 2 ديسمبر 2026). يمسح القرص الهدف، ولم يختبره PromptQuorum. [إصدارات أداة التثبيت](https://github.com/home-assistant/installer/releases).
+- الأمان: استخدم Home Assistant 2026.12.2 أو أحدث، الصادر في 11 ديسمبر 2026 لإصلاح ثغرات خطيرة. [مدونة Home Assistant](https://www.home-assistant.io/blog/).
+- بعد إقلاع الجهاز الافتراضي، افتح homeassistant.local في أي متصفح (وإن تعذّر ذلك فأضف المنفذ :8123 أو استخدم عنوان IP للجهاز الافتراضي)؛ ولأن التحكم يتم عبر المتصفح فهو يعمل على أي نظام تشغيل مكتبي.
+- التشغيل الأول: كيف تفتح Home Assistant على homeassistant.local؟
+- **افتح homeassistant.local في متصفح على الشبكة نفسها؛ وإن لم تُحمَّل الصفحة فجرّب homeassistant.local:8123 أو عنوان IP للجهاز.** تثبيت Container يُفتح على المنفذ 8123 للمضيف.
+- يعرض التشغيل الأول عبارة «Preparing Home Assistant» وقد يستغرق 20 دقيقة أو أكثر حسب العتاد والاتصال.
+- اختر «إنشاء منزلي الذكي» وأنشئ حساب المالك. الحساب محفوظ على جهازك، ولا يمكن استرجاع كلمة المرور من داخل Home Assistant، فاحفظها جيدًا.
+- حدّد موقع منزلك، أو استعد نسخة احتياطية موجودة.
+- إذا لم يعمل homeassistant.local: تأكد أن الحاسوب وHome Assistant على الشبكة أو VLAN نفسها، وابحث عن عنوان IP في الموجّه واحجزه.
+- للوصول من خارج المنزل استخدم Home Assistant Link أو VPN مثل Tailscale.
+- منذ الإصدار 2026.11 يتيح الإعدادات → Marketplace تثبيت تكاملات المجتمع وبطاقات لوحات التحكم والسمات (بديلًا عن HACS). لا يختبر مشروع Home Assistant هذه المشاريع ولا يدعمها.
+- لإنشاء لوحتك: الإعدادات → لوحات التحكم → إضافة لوحة، ثم أيقونة القلم، وأضف عرضًا (تخطيط Sections) وبطاقات. خذ نسخة احتياطية قبل تعديل YAML.
+- الذكاء الاصطناعي ولوحات التحكم: تستطيع أدوات الذكاء الاصطناعي المدمجة إعداد لوحة الطاقة وشرح الأتمتة، لكن التوثيق لا يصف إنشاء لوحات عامة. يمكن لنموذج ذكاء اصطناعي صياغة YAML لبطاقة تلصقها في بطاقة يدوية، مع التحقق من كل معرّف كيان. [الإعداد بالذكاء الاصطناعي](https://www.home-assistant.io/common-ta
+- **بمجرد عمل الأساسيات، أضف نموذج LLM محلي كعامل محادثة — لكن افعل ذلك بعد استقرار أجهزتك وأتمتتك.** تشرح الأدلة المرتبطة أدناه إعداد Ollama.
+- نعم. Home Assistant مجاني ومفتوح المصدر. تدفع فقط للجهاز الذي يعمل عليه وأي إضافات اختيارية مثل Home Assistant Link (المعروف سابقًا باسم Home Assistant Cloud) للوصول عن بُعد: 6.50 دولارات شهريًا أو 65 دولارًا سنويًا مع تجربة 31 يومًا (السعر من موقع المزوّد، ديسمبر 2026). التحكم المحلي الأساسي لا يحت
+- ما هو Home Assistant وكيف يعمل؟
+- Home Assistant برنامج مجاني ومفتوح المصدر يعمل على جهازك الخاص. تربط التكاملات أجهزتك، وتتحكم فيها وتؤتمتها من لوحة تحكم في المتصفح أو تطبيق Companion. تعمل الأتمتة على جهاز Home Assistant نفسه، لذا تستمر الأجهزة المحلية في العمل دون إنترنت.
+- ما العتاد الذي يدعمه Home Assistant وما الحد الأدنى للمتطلبات؟
+- Home Assistant Green وRaspberry Pi 4 أو 5 (ذاكرة 2 GB على الأقل وبطاقة microSD بسعة 32 GB أو أكثر) ولوحات ODROID وحواسيب x86-64 العامة والأجهزة الافتراضية (2 GB من الذاكرة ومعالجان افتراضيان على الأقل). تثبيت Container يحتاج Docker.
+- لماذا لا يفتح homeassistant.local؟
+- جرّب homeassistant.local:8123 ثم homeassistant ثم عنوان IP الظاهر في الموجّه. كثيرًا ما يفشل اسم .local إذا كان الحاسوب على شبكة أو VLAN أخرى، أو إذا استخدم جهاز ثانٍ الاسم نفسه.
+- هل يستطيع الذكاء الاصطناعي إنشاء لوحة تحكم في Home Assistant؟
+- جزئيًا. تستطيع الأدوات المدمجة إعداد لوحة الطاقة، لكن التوثيق لا يصف إنشاء لوحات عامة. يمكن لنموذج ذكاء اصطناعي كتابة YAML للبطاقات لتلصقه وتتحقق منه. لم يختبر PromptQuorum ذلك.
+- Home Assistant ist ein Local-First-Smart-Home-Hub: Installieren Sie ihn auf einem Raspberry Pi oder Mini-PC, fügen Sie Integrationen hinzu und steuern Sie lokale Geräte ohne Cloud. Dieser Einsteiger-Leitfaden behandelt Warum Home Assistant, die Installationsoptionen, erste Integrationen, das Dashboa
+- Installieren Sie Home Assistant OS auf einem Raspberry Pi, einem Mini-PC oder dedizierter Home-Assistant-Hardware, öffnen Sie die Weboberfläche und fügen Sie Integrationen für Ihre Geräte hinzu. Bauen Sie ein Dashboard, erstellen Sie eine erste Automatisierung und fügen Sie für lokale Geräte einen Z
+- Ein lokales LLM-Gehirn später hinzufügen, wenn Geräte und Automatisierungen laufen
+- **Home Assistant ist die Grundlage eines lokalen Smart Homes, weil es auf Ihrer eigenen Hardware läuft, wichtige lokale Protokolle wie Zigbee, Z-Wave und Matter unterstützt und Automatisierungen offline am Laufen hält.**
+- **Nutzen Sie Home Assistant OS (HAOS) auf dedizierter Hardware für die einfachste Einrichtung, eine Container-Installation, wenn Sie bereits einen Server betreiben, und wählen Sie einen Raspberry Pi für die Grundlagen oder einen Mini-PC, wenn Sie lokale KI wollen.** HAOS enthält Apps (früher Add-ons
+- Die meisten; volle App-Unterstützung
+- Raspberry Pi: Beschreiben Sie die Karte mit dem Raspberry Pi Imager (Other specific-purpose OS → Home automation → Home Assistant). Nutzen Sie eine microSD-Karte mit mindestens 32 GB (A2 empfohlen) und für die Installation ein Ethernet-Kabel.
+- Der Home Assistant Installer, eine Desktop-App für Windows, macOS und Linux, die HAOS auf eine SD-Karte oder das Laufwerk eines Mini-PCs schreibt, ist in der Beta (1.0.0-beta.2, 2. Dezember 2026). Er löscht das Ziellaufwerk; PromptQuorum hat ihn nicht getestet. [Installer-Releases](https://github.co
+- Sicherheit: Nutzen Sie Home Assistant 2026.12.2 oder neuer, veröffentlicht am 11. Dezember 2026 gegen kritische Sicherheitslücken. [Home-Assistant-Blog](https://www.home-assistant.io/blog/).
+- Sobald die VM gestartet ist, öffnen Sie homeassistant.local in einem beliebigen Browser (falls das scheitert, mit Port :8123 oder über die IP-Adresse der VM); da die Steuerung über den Browser läuft, funktioniert es mit jedem Desktop-Betriebssystem.
+- Erster Start: Wie öffnen Sie Home Assistant unter homeassistant.local?
+- **Öffnen Sie homeassistant.local im Browser eines Geräts im selben Netzwerk; lädt die Seite nicht, versuchen Sie homeassistant.local:8123 oder die IP-Adresse des Geräts.** Eine Container-Installation erreichen Sie über Port 8123 des Hosts.
+- Beim ersten Start erscheint „Preparing Home Assistant“; je nach Hardware und Internetverbindung kann das 20 Minuten oder länger dauern.
+- Wählen Sie „Mein Smart Home erstellen“ und legen Sie das Besitzerkonto an. Das Konto liegt auf Ihrem eigenen Gerät; das Passwort lässt sich in Home Assistant nicht wiederherstellen, bewahren Sie es also sicher auf.
+- Legen Sie den Standort fest oder stellen Sie stattdessen ein vorhandenes Backup wieder her.
+- Wird homeassistant.local nicht gefunden: Prüfen Sie, ob Computer und Home Assistant im selben Netzwerk oder VLAN sind, suchen Sie die IP-Adresse im Router und reservieren Sie sie.
+- Für den Zugriff von unterwegs nutzen Sie Home Assistant Link oder ein VPN wie Tailscale.
+- Seit Version 2026.11 installiert Einstellungen → Marketplace Community-Integrationen, Dashboard-Karten und Themes (er ersetzt HACS). Das Home-Assistant-Projekt testet und unterstützt diese Community-Projekte nicht.
+- Eigenes Dashboard erstellen: Einstellungen → Dashboards → Dashboard hinzufügen, dann auf das Stiftsymbol tippen, eine Ansicht (Sections-Layout) und Karten hinzufügen. Vor YAML-Änderungen ein Backup anlegen.
+- Home Assistant Dashboard mit KI erstellen: Die eingebauten KI-Werkzeuge können das Energie-Dashboard einrichten und Automatisierungen erklären; allgemeine Dashboards beschreibt die Dokumentation dafür nicht. Ein KI-Modell kann Karten-YAML entwerfen, das Sie in eine manuelle Karte einfügen; prüfen Si
+- **Sobald die Grundlagen funktionieren, fügen Sie ein lokales LLM als Konversations-Agent hinzu – aber tun Sie das, nachdem Ihre Geräte und Automatisierungen stabil sind.** Die unten verlinkten Anleitungen behandeln die Ollama-Einrichtung.
+- Ja. Home Assistant ist kostenlos und quelloffen. Sie zahlen nur für die Hardware, auf der es läuft, und optionale Extras wie Home Assistant Link (früher Home Assistant Cloud) für den Fernzugriff: 7,50 € pro Monat oder 75 € pro Jahr mit 31 Tagen Testphase (Preis laut Anbieterseite, Dezember 2026). Di
+- Was ist Home Assistant und wie funktioniert es?
+- Home Assistant ist kostenlose, quelloffene Software, die auf Ihrer eigenen Hardware läuft. Integrationen verbinden Ihre Geräte, die Sie über ein Dashboard im Browser oder in der Companion-App steuern und automatisieren. Automatisierungen laufen auf dem Home-Assistant-Gerät selbst, lokale Geräte funk
+- Welche Hardware unterstützt Home Assistant, und was sind die Mindestanforderungen?
+- Home Assistant Green, Raspberry Pi 4 oder 5 (mindestens 2 GB RAM, microSD-Karte ab 32 GB), ODROID-Boards, generische x86-64-PCs und virtuelle Maschinen (mindestens 2 GB RAM und 2 vCPUs). Die Container-Installation braucht Docker.
+- Warum lässt sich homeassistant.local nicht öffnen?
+- Versuchen Sie homeassistant.local:8123, dann homeassistant und dann die IP-Adresse aus Ihrem Router. Der .local-Name scheitert oft, wenn der Computer in einem anderen Netzwerk oder VLAN ist oder ein zweites Gerät denselben Namen nutzt.
+- Kann KI ein Home-Assistant-Dashboard erstellen?
+- Teilweise. Die eingebauten KI-Werkzeuge können das Energie-Dashboard einrichten, das Erstellen allgemeiner Dashboards beschreibt die Dokumentation jedoch nicht. Ein KI-Modell kann Karten-YAML schreiben, das Sie einfügen und prüfen. PromptQuorum hat das nicht getestet.
+- Home Assistant es un hub de smart home local-first: instálalo en una Raspberry Pi o un mini PC, añade integraciones y controla los dispositivos locales sin nube. Esta guía para empezar cubre por qué Home Assistant, las opciones de instalación, las primeras integraciones, el panel, tu primera automat
+- Instala Home Assistant OS en una Raspberry Pi, un mini PC o hardware dedicado de Home Assistant, abre la interfaz web y añade integraciones para tus dispositivos. Crea un panel, una primera automatización y añade un coordinador Zigbee o Z-Wave para dispositivos locales. Los dispositivos locales se c
+- Añade un cerebro LLM local más adelante, cuando los dispositivos y automatizaciones funcionen
+- **Home Assistant es la base de un smart home local porque corre en tu propio hardware, admite los principales protocolos locales, como Zigbee, Z-Wave y Matter y mantiene las automatizaciones funcionando sin conexión.**
+- **Usa Home Assistant OS (HAOS) en hardware dedicado para la configuración más simple, una instalación en contenedor si ya ejecutas un servidor, y elige una Raspberry Pi para lo básico o un mini PC si quieres IA local.** HAOS incluye las apps (antes add-ons), que probablemente querrás.
+- La mayoría; soporte completo de apps
+- Raspberry Pi: graba la tarjeta con Raspberry Pi Imager (Other specific-purpose OS → Home automation → Home Assistant). Usa una microSD de al menos 32 GB (se recomienda A2) y un cable Ethernet para la instalación.
+- Home Assistant Installer, una app de escritorio para Windows, macOS y Linux que graba HAOS en una tarjeta SD o en el disco de un mini PC, está en beta (1.0.0-beta.2, 2 de diciembre de 2026). Borra la unidad de destino; PromptQuorum no la ha probado. [Versiones del instalador](https://github.com/home
+- Seguridad: usa Home Assistant 2026.12.2 o posterior, publicado el 11 de diciembre de 2026 para corregir vulnerabilidades críticas. [Blog de Home Assistant](https://www.home-assistant.io/blog/).
+- Cuando la VM arranque, abre homeassistant.local en cualquier navegador (si falla, añade el puerto :8123 o usa la IP de la VM); como se controla desde el navegador, funciona en cualquier sistema operativo de escritorio.
+- Primeros pasos: ¿cómo abrir Home Assistant en homeassistant.local?
+- **Abre homeassistant.local en un navegador de la misma red; si no carga, prueba homeassistant.local:8123 o la dirección IP del equipo.** Una instalación Container se abre en el puerto 8123 del host.
+- El primer arranque muestra «Preparing Home Assistant» y puede tardar 20 minutos o más, según el hardware y la conexión.
+- Elige «Crear mi smart home» y crea la cuenta de propietario. La cuenta está en tu propio equipo y la contraseña no se puede recuperar desde Home Assistant, así que guárdala bien.
+- Define la ubicación de tu casa o restaura una copia de seguridad existente.
+- Si homeassistant.local no se resuelve: comprueba que el ordenador y Home Assistant están en la misma red o VLAN, busca la IP en el router y resérvala.
+- Para acceder desde fuera de casa usa Home Assistant Link o una VPN como Tailscale.
+- Desde la versión 2026.11, Ajustes → Marketplace instala integraciones, tarjetas de panel y temas de la comunidad (sustituye a HACS). El proyecto Home Assistant no prueba ni da soporte a estos proyectos.
+- Para crear el tuyo: Ajustes → Paneles → Añadir panel, pulsa el icono del lápiz, añade una vista (diseño Sections) y tarjetas. Haz una copia de seguridad antes de editar YAML.
+- IA y paneles: las herramientas de IA integradas pueden configurar el panel de Energía y explicar automatizaciones, pero la documentación no describe la creación de paneles generales. Un modelo de IA puede redactar el YAML de una tarjeta para pegarlo en una tarjeta manual; revisa cada ID de entidad. 
+- **Una vez que lo básico funcione, añade un LLM local como agente de conversación, pero hazlo después de que tus dispositivos y automatizaciones sean estables.** Las guías enlazadas abajo explican la configuración de Ollama.
+- Sí. Home Assistant es gratuito y de código abierto. Solo pagas por el hardware donde corre y extras opcionales como Home Assistant Link (antes Home Assistant Cloud) para el acceso remoto: 7,50 € al mes o 75 € al año (en dólares, 6,50 USD o 65 USD), con 31 días de prueba (precio según la web del prov
+- ¿Qué es Home Assistant y cómo funciona?
+- Home Assistant es software gratuito y de código abierto que se ejecuta en tu propio hardware. Las integraciones conectan tus dispositivos y los controlas y automatizas desde un panel en el navegador o en la app Companion. Las automatizaciones se ejecutan en el propio equipo, así que los dispositivos
+- ¿Qué hardware admite Home Assistant y cuáles son los requisitos mínimos?
+- Home Assistant Green, Raspberry Pi 4 o 5 (al menos 2 GB de RAM y microSD de 32 GB o más), placas ODROID, PC x86-64 genéricos y máquinas virtuales (mínimo 2 GB de RAM y 2 vCPU). La instalación Container necesita Docker.
+- ¿Por qué no se abre homeassistant.local?
+- Prueba homeassistant.local:8123, luego homeassistant y después la IP que indica tu router. El nombre .local suele fallar si el ordenador está en otra red o VLAN, o si otro equipo usa el mismo nombre.
+- ¿Puede la IA crear un panel de Home Assistant?
+- En parte. Las herramientas de IA integradas pueden configurar el panel de Energía, pero la documentación no describe la creación de paneles generales. Un modelo de IA puede escribir el YAML de tarjetas para que lo pegues y revises. PromptQuorum no lo ha probado.
+- Home Assistant는 로컬 우선 스마트 홈 허브입니다. Raspberry Pi나 미니 PC에 설치하고 통합을 추가하면 클라우드 없이 로컬 기기를 로컬에서 제어할 수 있습니다. 이 시작 가이드는 Home Assistant를 선택하는 이유, 설치 옵션, 첫 번째 통합, 대시보드, 첫 번째 자동화, 나중에 로컬 AI를 추가하는 방법을 다룹니다.
+- Raspberry Pi, 미니 PC, 또는 전용 Home Assistant 하드웨어에 Home Assistant OS를 설치하고 웹 인터페이스를 열어 기기용 통합을 추가합니다. 대시보드를 구축하고 첫 번째 자동화를 만들며 로컬 기기를 위한 Zigbee 또는 Z-Wave 코디네이터를 추가합니다. 로컬 기기는 클라우드 계정 없이 로컬에서 제어됩니다.
+- 기기와 자동화가 작동한 뒤에 로컬 LLM 두뇌를 추가하십시오
+- **Home Assistant는 자체 하드웨어에서 실행되고, Zigbee, Z-Wave, Matter 같은 주요 로컬 프로토콜을 지원하며, 오프라인에서도 자동화가 작동하기 때문에 로컬 스마트 홈의 기반입니다.**
+- **가장 간단한 설정을 위해 전용 하드웨어에 Home Assistant OS(HAOS)를 사용하고, 이미 서버를 운영 중이라면 컨테이너 설치를, 기본 기능만 원한다면 Raspberry Pi를, 로컬 AI를 원한다면 미니 PC를 선택하십시오.** HAOS에는 대개 필요하게 되는 앱(이전 애드온)이 포함되어 있습니다.
+- Raspberry Pi: Raspberry Pi Imager로 카드를 굽습니다(Other specific-purpose OS → Home automation → Home Assistant). 32 GB 이상의 microSD 카드(A2 권장)와 설치용 이더넷 케이블을 사용하십시오.
+- HAOS를 SD 카드나 미니 PC 드라이브에 기록하는 Windows, macOS, Linux용 데스크톱 앱 Home Assistant Installer는 베타입니다(1.0.0-beta.2, 2026년 12월 2일). 대상 드라이브는 지워지며 PromptQuorum은 테스트하지 않았습니다. [설치 프로그램 릴리스](https://github.com/home-assistant/installer/releases).
+- 보안: 2026년 12월 11일에 치명적 취약점을 수정해 배포된 Home Assistant 2026.12.2 이상을 사용하십시오. [Home Assistant 블로그](https://www.home-assistant.io/blog/).
+- VM이 부팅되면 아무 브라우저에서 homeassistant.local을 엽니다(열리지 않으면 :8123 포트를 붙이거나 VM의 IP 주소를 사용합니다). 브라우저로 제어하므로 어떤 데스크톱 운영체제에서도 사용할 수 있습니다.
+- 홈 어시스턴트 구축 첫 실행: homeassistant.local에서 여는 방법
+- **같은 네트워크의 브라우저에서 homeassistant.local을 여십시오. 열리지 않으면 homeassistant.local:8123 또는 기기의 IP 주소를 시도하십시오.** Container 설치는 호스트의 8123 포트로 접속합니다.
+- 첫 실행에는 “Preparing Home Assistant”가 표시되며 하드웨어와 인터넷 속도에 따라 20분 이상 걸릴 수 있습니다.
+- “내 스마트 홈 만들기”를 선택해 소유자 계정을 만드십시오. 계정은 자신의 기기에 저장되며 비밀번호는 Home Assistant 안에서 복구할 수 없으므로 잘 보관하십시오.
+- 집 위치를 설정하거나 기존 백업을 복원하십시오.
+- homeassistant.local이 연결되지 않으면 컴퓨터와 Home Assistant가 같은 네트워크(VLAN)에 있는지 확인하고, 공유기에서 IP를 찾아 고정하십시오.
+- 외부에서 접속하려면 Home Assistant Link 또는 Tailscale 같은 VPN을 사용하십시오.
+- 2026.11 버전부터 설정 → Marketplace에서 커뮤니티 통합, 대시보드 카드, 테마를 설치할 수 있습니다(HACS를 대체). Home Assistant 프로젝트는 이 커뮤니티 프로젝트를 테스트하거나 지원하지 않습니다.
+- 직접 만들기: 설정 → 대시보드 → 대시보드 추가 후 연필 아이콘을 눌러 보기(Sections 레이아웃)와 카드를 추가합니다. YAML을 편집하기 전에 백업하십시오.
+- AI와 대시보드: 내장 AI 도구는 에너지 대시보드를 설정하고 자동화를 설명할 수 있지만, 일반 대시보드 생성은 공식 문서에 설명되어 있지 않습니다. AI 모델이 작성한 카드 YAML을 수동 카드에 붙여 넣는 경우 모든 엔터티 ID를 확인하십시오. [AI로 설정하기](https://www.home-assistant.io/common-tasks/general/configuring-with-ai/).
+- **기본 기능이 작동하면 로컬 LLM을 대화 에이전트로 추가하십시오 — 하지만 기기와 자동화가 안정된 후에 하십시오.** Ollama 설정은 아래에 연결된 가이드에서 다룹니다.
+- 네. Home Assistant는 무료 오픈 소스입니다. 실행되는 하드웨어와 원격 접속용 Home Assistant Link(이전 Home Assistant Cloud, 월 6.50달러 또는 연 65달러, 31일 체험, 2026년 12월 공식 사이트 가격) 같은 선택적 추가 기능에만 비용이 듭니다. 핵심 로컬 제어에는 구독이 필요 없습니다.
+- Home Assistant란 무엇이며 어떻게 작동합니까?
+- Home Assistant는 자신의 하드웨어에서 실행되는 무료 오픈 소스 소프트웨어입니다. 통합으로 기기를 연결하고 브라우저나 Companion 앱의 대시보드에서 제어하고 자동화합니다. 자동화는 Home Assistant 기기에서 실행되므로 로컬 기기는 인터넷 없이도 작동합니다.
+- 홈 어시스턴트 구축에 필요한 하드웨어와 최소 요구 사항은 무엇입니까?
+- Home Assistant Green, Raspberry Pi 4 또는 5(RAM 2 GB 이상, 32 GB 이상 microSD), ODROID 보드, 일반 x86-64 PC, 가상 머신(RAM 2 GB 이상, 2 vCPU 이상)을 지원합니다. Container 설치에는 Docker가 필요합니다.
+- homeassistant.local이 열리지 않는 이유는 무엇입니까?
+- homeassistant.local:8123, homeassistant, 공유기에 표시된 IP 주소를 차례로 시도하십시오. 컴퓨터가 다른 네트워크나 VLAN에 있거나 같은 이름의 기기가 하나 더 있으면 .local 이름이 자주 실패합니다.
+- AI로 Home Assistant 대시보드를 만들 수 있습니까?
+- 일부 가능합니다. 내장 AI 도구는 에너지 대시보드를 설정할 수 있지만 일반 대시보드 생성은 문서에 설명되어 있지 않습니다. AI 모델이 작성한 카드 YAML을 붙여 넣고 확인할 수 있습니다. PromptQuorum은 테스트하지 않았습니다.
+- Home Assistant est un hub de maison connectée local-first : installez-le sur une Raspberry Pi ou un mini-PC, ajoutez des intégrations et contrôlez les appareils locaux sans cloud. Ce guide de démarrage couvre pourquoi Home Assistant, les options d\'installation, les premières intégrations, le tablea
+- Installez Home Assistant OS sur une Raspberry Pi, un mini-PC ou du matériel dédié Home Assistant, ouvrez l\'interface web et ajoutez des intégrations pour vos appareils. Créez un tableau de bord, une première automatisation et ajoutez un coordinateur Zigbee ou Z-Wave pour les appareils locaux. Les a
+- Ajoutez un cerveau LLM local plus tard, une fois appareils et automatisations en place
+- **Home Assistant est la fondation d\'une maison connectée locale car il tourne sur votre propre matériel, prend en charge les principaux protocoles locaux, comme Zigbee, Z-Wave et Matter et garde les automatisations en fonctionnement hors ligne.**
+- **Utilisez Home Assistant OS (HAOS) sur du matériel dédié pour la configuration la plus simple, une installation en conteneur si vous exécutez déjà un serveur, et choisissez une Raspberry Pi pour les bases ou un mini-PC si vous voulez de l\'IA locale.** HAOS inclut les applications (anciens add-ons)
+- La plupart ; prise en charge complète des applications
+- Raspberry Pi : flashez la carte avec Raspberry Pi Imager (Other specific-purpose OS → Home automation → Home Assistant). Utilisez une microSD d\'au moins 32 Go (A2 recommandée) et un câble Ethernet pour l\'installation.
+- Home Assistant Installer, une application de bureau pour Windows, macOS et Linux qui écrit HAOS sur une carte SD ou le disque d\'un mini-PC, est en bêta (1.0.0-beta.2, 2 décembre 2026). Elle efface le disque cible ; PromptQuorum ne l\'a pas testée. [Versions de l\'installateur](https://github.com/ho
+- Sécurité : utilisez Home Assistant 2026.12.2 ou plus récent, publié le 11 décembre 2026 pour corriger des failles critiques. [Blog Home Assistant](https://www.home-assistant.io/blog/).
+- Une fois la VM démarrée, ouvrez homeassistant.local dans n\'importe quel navigateur (en cas d\'échec, ajoutez le port :8123 ou utilisez l\'adresse IP de la VM) ; comme le pilotage passe par le navigateur, cela fonctionne depuis tout système de bureau.
+- Premier démarrage : comment ouvrir Home Assistant sur homeassistant.local ?
+- **Ouvrez homeassistant.local dans un navigateur du même réseau ; si la page ne charge pas, essayez homeassistant.local:8123 ou l\'adresse IP de l\'appareil.** Une installation Container s\'ouvre sur le port 8123 de l\'hôte.
+- Le premier démarrage affiche « Preparing Home Assistant » et peut prendre 20 minutes ou plus selon le matériel et la connexion.
+- Choisissez « Créer ma maison connectée » et créez le compte propriétaire. Il est stocké sur votre appareil et le mot de passe ne peut pas être récupéré depuis Home Assistant : conservez-le.
+- Indiquez l\'emplacement de votre domicile, ou restaurez une sauvegarde existante.
+- Si homeassistant.local ne répond pas : vérifiez que l\'ordinateur et Home Assistant sont sur le même réseau ou VLAN, relevez l\'adresse IP dans le routeur et réservez-la.
+- Pour l\'accès hors de chez vous, utilisez Home Assistant Link ou un VPN comme Tailscale.
+- Depuis la version 2026.11, Paramètres → Marketplace installe les intégrations, cartes de tableau de bord et thèmes de la communauté (il remplace HACS). Le projet Home Assistant ne teste ni ne prend en charge ces projets.
+- Pour créer le vôtre : Paramètres → Tableaux de bord → Ajouter un tableau de bord, puis l\'icône crayon, ajoutez une vue (disposition Sections) et des cartes. Sauvegardez avant de modifier le YAML.
+- IA et tableaux de bord : les outils d\'IA intégrés peuvent configurer le tableau de bord Énergie et expliquer les automatisations, mais la documentation ne décrit pas la création de tableaux de bord généraux. Un modèle d\'IA peut rédiger le YAML d\'une carte à coller dans une carte manuelle ; vérifi
+- **Une fois les bases en place, ajoutez un LLM local comme agent de conversation — mais faites-le après que vos appareils et automatisations soient stables.** Les guides liés ci-dessous détaillent la configuration d\'Ollama.
+- Oui. Home Assistant est gratuit et open source. Vous payez seulement le matériel sur lequel il tourne et des extras optionnels comme Home Assistant Link (anciennement Home Assistant Cloud) pour l\'accès à distance : 7,50 € par mois ou 75 € par an, avec 31 jours d\'essai (prix selon le site de l\'édi
+- Qu\'est-ce que Home Assistant et comment ça fonctionne ?
+- Home Assistant est un logiciel gratuit et open source qui tourne sur votre propre matériel. Des intégrations relient vos appareils, que vous pilotez et automatisez depuis un tableau de bord dans le navigateur ou l\'application Companion. Les automatisations s\'exécutent sur l\'appareil lui-même : le
+- Quel matériel Home Assistant prend-il en charge et quelles sont les exigences minimales ?
+- Home Assistant Green, Raspberry Pi 4 ou 5 (au moins 2 Go de RAM, microSD de 32 Go ou plus), cartes ODROID, PC x86-64 génériques et machines virtuelles (au moins 2 Go de RAM et 2 vCPU). L\'installation Container nécessite Docker.
+- Pourquoi homeassistant.local ne s\'ouvre-t-il pas ?
+- Essayez homeassistant.local:8123, puis homeassistant, puis l\'adresse IP indiquée par votre routeur. Le nom .local échoue souvent si l\'ordinateur est sur un autre réseau ou VLAN, ou si un second appareil porte le même nom.
+- L\'IA peut-elle créer un tableau de bord Home Assistant ?
+- En partie. Les outils d\'IA intégrés peuvent configurer le tableau de bord Énergie, mais la documentation ne décrit pas la création de tableaux de bord généraux. Un modèle d\'IA peut écrire le YAML de cartes à coller et vérifier. PromptQuorum ne l\'a pas testé.
+- Home Assistant はローカルファーストのスマートホームハブです：Raspberry Pi やミニPCにインストールし、統合を追加し、ローカル機器をクラウドなしで制御します。本入門ガイドは、なぜ Home Assistant か、インストール方法、最初の統合、ダッシュボード、最初の自動化、そして後でローカルAIをどこに追加するかを扱います。
+- Raspberry Pi、ミニPC、または専用の Home Assistant ハードウェアに Home Assistant OS をインストールし、Web インターフェースを開いて、機器の統合を追加します。ダッシュボードを作り、最初の自動化を作り、ローカル機器のために Zigbee か Z-Wave のコーディネーターを追加します。ローカル機器はクラウドアカウントなしでローカル制御できます。
+- ローカルLLMの頭脳は、機器と自動化が動いてから追加
+- **Home Assistant がローカルスマートホームの土台なのは、自分のハードウェアで動き、Zigbee、Z-Wave、Matterなどの主要なローカルプロトコルに対応し、自動化をオフラインで動かし続けるからです。**
+- **最もシンプルなセットアップには専用ハードウェア上の Home Assistant OS（HAOS）、すでにサーバーを動かしているならコンテナ版、基本なら Raspberry Pi、ローカルAIが欲しいならミニPCを選びましょう。** HAOS には、必要になることの多いアプリ（旧アドオン）が含まれます。
+- Raspberry Pi：Raspberry Pi Imager でカードに書き込みます（Other specific-purpose OS → Home automation → Home Assistant）。32 GB以上のmicroSDカード（A2推奨）と、インストール用の有線LANケーブルを用意します。
+- Windows・macOS・Linux向けのデスクトップアプリ Home Assistant Installer（HAOSをSDカードやミニPCのドライブに書き込む）はベータ版です（1.0.0-beta.2、2026年12月2日）。書き込み先は消去されます。PromptQuorum は検証していません。[インストーラーのリリース](https://github.com/home-assistant/installer/releases)。
+- セキュリティ：2026年12月11日公開の Home Assistant 2026.12.2 以降を使ってください。重大な脆弱性が修正されています。[Home Assistant ブログ](https://www.home-assistant.io/blog/)。
+- VMが起動したら、任意のブラウザで homeassistant.local を開きます（開かない場合はポート :8123 を付けるか、VMのIPアドレスを使います）。操作はブラウザ経由のため、どのデスクトップOSからでも使えます。
+- 初回起動の使い方：homeassistant.local で Home Assistant を開くには？
+- **同じネットワーク上のブラウザで homeassistant.local を開きます。表示されない場合は homeassistant.local:8123 か機器のIPアドレスを試してください。** Container版はホストのポート8123で開きます。
+- 初回起動では「Preparing Home Assistant」と表示され、ハードウェアや回線によっては20分以上かかります。
+- 「スマートホームを作成」を選び、所有者アカウントを作ります。アカウントは自分の機器に保存され、パスワードは Home Assistant 内から復元できないため、大切に保管してください。
+- 自宅の場所を設定するか、既存のバックアップを復元します。
+- homeassistant.local が見つからない場合：パソコンと Home Assistant が同じネットワーク（VLAN）にあるか確認し、ルーターでIPアドレスを調べて固定します。
+- 外出先からのアクセスには Home Assistant Link か、Tailscale などのVPNを使います。
+- バージョン2026.11からは、設定 → Marketplace でコミュニティ製の統合、ダッシュボードカード、テーマを導入できます（HACSの後継）。これらは Home Assistant プロジェクトによる検証やサポートの対象外です。
+- 自分で作るには、設定 → ダッシュボード → ダッシュボードを追加し、鉛筆アイコンからビュー（Sectionsレイアウト）とカードを追加します。YAMLを編集する前にバックアップしてください。
+- AIとダッシュボード：内蔵のAIツールはエネルギーダッシュボードの設定や自動化の説明ができますが、一般のダッシュボードの作成は公式ドキュメントに記載がありません。AIモデルにカードのYAMLを下書きさせて手動カードに貼り付ける場合は、エンティティIDをすべて確認してください。[AIで設定する](https://www.home-assistant.io/common-tasks/general/configuring-with-ai/)。
+- **基本が動いたら、ローカルLLMを会話エージェントとして追加します——ただし機器と自動化が安定した後で。** Ollama の設定は下のリンク先ガイドで扱います。
+- はい。Home Assistant は無料・オープンソースです。費用は動かすハードウェアと、リモートアクセス用の Home Assistant Link（旧 Home Assistant Cloud、月額6.50ドルまたは年額65ドル、31日間の試用あり。2026年12月の公式サイトの価格）など任意の追加分だけです。ローカルの基本制御にサブスクは不要です。
+- Home Assistant（ホームアシスタント）とは？どう動きますか？
+- Home Assistant は自分のハードウェアで動く無料のオープンソースソフトです。統合で機器をつなぎ、ブラウザや Companion アプリのダッシュボードから操作と自動化を行います。自動化は Home Assistant の機器上で動くため、ローカル機器はインターネットがなくても動き続けます。
+- Home Assistant Green、Raspberry Pi 4/5（RAM 2 GB以上、32 GB以上のmicroSD）、ODROIDボード、一般的なx86-64 PC、仮想マシン（RAM 2 GB以上、2 vCPU以上）に対応します。Container版には Docker が必要です。
+- homeassistant.local が開けないのはなぜ？
+- homeassistant.local:8123、次に homeassistant、次にルーターで確認したIPアドレスを試してください。パソコンが別のネットワークやVLANにある場合や、同じ名前の機器がもう1台ある場合、.local 名はよく失敗します。
+- AIで Home Assistant のダッシュボードを作れますか？
+- 一部可能です。内蔵のAIツールはエネルギーダッシュボードを設定できますが、一般のダッシュボード作成はドキュメントに記載がありません。AIモデルにカードのYAMLを書かせ、貼り付けて確認する方法があります。PromptQuorum は検証していません。
+- O Home Assistant é um hub de casa inteligente local-first: instale-o em uma Raspberry Pi ou mini PC, adicione integrações e controle os dispositivos locais sem nuvem. Este guia para começar cobre por que o Home Assistant, as opções de instalação, as primeiras integrações, o painel, sua primeira auto
+- Instale o Home Assistant OS em uma Raspberry Pi, um mini PC ou hardware dedicado do Home Assistant, abra a interface web e adicione integrações para seus dispositivos. Crie um painel, uma primeira automação e adicione um coordenador Zigbee ou Z-Wave para dispositivos locais. Os dispositivos locais s
+- Adicione um cérebro LLM local depois, quando dispositivos e automações já funcionarem
+- **O Home Assistant é a base de uma casa inteligente local porque roda no seu próprio hardware, oferece suporte aos principais protocolos locais, como Zigbee, Z-Wave e Matter e mantém as automações funcionando offline.**
+- **Use o Home Assistant OS (HAOS) em hardware dedicado para a configuração mais simples, uma instalação em contêiner se você já roda um servidor, e escolha uma Raspberry Pi para o básico ou um mini PC se quiser IA local.** O HAOS inclui os apps (antes add-ons), que você provavelmente vai querer.
+- A maioria; suporte completo a apps
+- Raspberry Pi: grave o cartão com o Raspberry Pi Imager (Other specific-purpose OS → Home automation → Home Assistant). Use um microSD de pelo menos 32 GB (A2 recomendado) e um cabo Ethernet na instalação.
+- O Home Assistant Installer, um app de desktop para Windows, macOS e Linux que grava o HAOS em um cartão SD ou no disco de um mini PC, está em beta (1.0.0-beta.2, 2 de dezembro de 2026). Ele apaga a unidade de destino; o PromptQuorum não o testou. [Versões do instalador](https://github.com/home-assis
+- Segurança: use o Home Assistant 2026.12.2 ou mais recente, lançado em 11 de dezembro de 2026 para corrigir vulnerabilidades críticas. [Blog do Home Assistant](https://www.home-assistant.io/blog/).
+- Quando a VM iniciar, abra homeassistant.local em qualquer navegador (se falhar, acrescente a porta :8123 ou use o IP da VM); como o controle é feito pelo navegador, funciona em qualquer sistema operacional de desktop.
+- Como usar o Home Assistant pela primeira vez: abrir em homeassistant.local
+- **Abra homeassistant.local em um navegador da mesma rede; se não carregar, tente homeassistant.local:8123 ou o endereço IP do aparelho.** Uma instalação Container abre na porta 8123 do host.
+- A primeira inicialização mostra “Preparing Home Assistant” e pode levar 20 minutos ou mais, conforme o hardware e a internet.
+- Escolha “Criar minha casa inteligente” e crie a conta de proprietário. Ela fica no seu próprio aparelho e a senha não pode ser recuperada dentro do Home Assistant, então guarde-a bem.
+- Defina a localização da casa ou restaure um backup existente.
+- Se homeassistant.local não for encontrado: verifique se o computador e o Home Assistant estão na mesma rede ou VLAN, procure o IP no roteador e reserve-o.
+- Para acesso fora de casa, use o Home Assistant Link ou uma VPN como o Tailscale.
+- Desde a versão 2026.11, Configurações → Marketplace instala integrações, cartões de painel e temas da comunidade (substitui o HACS). O projeto Home Assistant não testa nem dá suporte a esses projetos.
+- Para criar o seu: Configurações → Painéis → Adicionar painel, toque no ícone de lápis, adicione uma visualização (layout Sections) e cartões. Faça backup antes de editar YAML.
+- IA e painéis: as ferramentas de IA integradas podem configurar o painel de Energia e explicar automações, mas a documentação não descreve a criação de painéis gerais. Um modelo de IA pode redigir o YAML de um cartão para você colar em um cartão manual; confira cada ID de entidade. [Configurar com IA
+- **Quando o básico funcionar, adicione um LLM local como agente de conversa — mas faça isso depois que seus dispositivos e automações estiverem estáveis.** Os guias abaixo explicam a configuração do Ollama.
+- Sim. O Home Assistant é gratuito e de código aberto. Você paga apenas pelo hardware em que roda e por extras opcionais como o Home Assistant Link (antes Home Assistant Cloud) para acesso remoto: US$ 6,50 por mês ou US$ 65 por ano, com 31 dias de teste (preço no site do fornecedor, dezembro de 2026).
+- O que é o Home Assistant e como funciona?
+- O Home Assistant é um software gratuito e de código aberto que roda no seu próprio hardware. Integrações conectam seus dispositivos, que você controla e automatiza por um painel no navegador ou no app Companion. As automações rodam no próprio aparelho, então os dispositivos locais continuam funciona
+- Qual hardware o Home Assistant suporta e quais são os requisitos mínimos?
+- Home Assistant Green, Raspberry Pi 4 ou 5 (pelo menos 2 GB de RAM e microSD de 32 GB ou mais), placas ODROID, PCs x86-64 genéricos e máquinas virtuais (mínimo de 2 GB de RAM e 2 vCPUs). A instalação Container exige Docker.
+- Por que homeassistant.local não abre?
+- Tente homeassistant.local:8123, depois homeassistant e então o IP mostrado no roteador. O nome .local costuma falhar quando o computador está em outra rede ou VLAN, ou quando outro aparelho usa o mesmo nome.
+- A IA pode criar um painel do Home Assistant?
+- Em parte. As ferramentas de IA integradas podem configurar o painel de Energia, mas a documentação não descreve a criação de painéis gerais. Um modelo de IA pode escrever o YAML de cartões para você colar e conferir. O PromptQuorum não testou isso.
+- Home Assistant 是一款本地优先的智能家居中枢：把它装在 Raspberry Pi 或迷你 PC 上，添加集成，并在无云端的情况下控制本地设备。本入门指南讲解为何选 Home Assistant、安装方式、首批集成、仪表盘、你的第一条自动化，以及以后在哪里添加本地 AI。
+- 在 Raspberry Pi、迷你 PC 或专用 Home Assistant 硬件上安装 Home Assistant OS，打开网页界面，为你的设备添加集成。创建仪表盘、第一条自动化，并为本地设备添加一个 Zigbee 或 Z-Wave 协调器。本地设备在本地控制，无需云端账户。
+- **Home Assistant 是本地智能家居的基础，因为它运行在你自己的硬件上、支持 Zigbee、Z-Wave、Matter 等主要本地协议，并让自动化离线持续运行。**
+- **要最简单的配置就在专用硬件上用 Home Assistant OS（HAOS）；若你已在运行服务器就用容器安装；基础用途选 Raspberry Pi，想要本地 AI 选迷你 PC。** HAOS 包含你很可能用得到的应用（原加载项）。
+- Raspberry Pi：用 Raspberry Pi Imager 写卡（Other specific-purpose OS → Home automation → Home Assistant）。使用至少 32 GB 的 microSD 卡（建议 A2），安装时接网线。
+- Home Assistant Installer 是面向 Windows、macOS 和 Linux 的桌面应用，可把 HAOS 写入 SD 卡或迷你 PC 的硬盘，目前为测试版（1.0.0-beta.2，2026 年 12 月 2 日）。它会清空目标磁盘；PromptQuorum 尚未测试。[安装器版本发布](https://github.com/home-assistant/installer/releases)。
+- 安全：请使用 2026.12.2 或更高版本的 Home Assistant，该版本于 2026 年 12 月 11 日发布，修复了严重漏洞。[Home Assistant 博客](https://www.home-assistant.io/blog/)。
+- 虚拟机启动后，在任意浏览器中打开 homeassistant.local（打不开时加端口 :8123，或使用虚拟机的 IP 地址）；由于通过浏览器控制，它可在任何桌面操作系统上使用。
+- 首次启动教程：如何通过 homeassistant.local 打开 Home Assistant？
+- **在同一网络的浏览器中打开 homeassistant.local；打不开时试试 homeassistant.local:8123 或设备的 IP 地址。** Container 安装通过主机的 8123 端口访问。
+- 首次启动会显示“Preparing Home Assistant”，视硬件和网络情况可能需要 20 分钟或更久。
+- 选择“创建我的智能家居”并建立所有者账户。账户保存在你自己的设备上，密码无法在 Home Assistant 内找回，请妥善保管。
+- 无法解析 homeassistant.local 时：确认电脑和 Home Assistant 在同一网络或 VLAN，在路由器中查到 IP 并固定。
+- 在外访问可使用 Home Assistant Link 或 Tailscale 之类的 VPN。
+- 自 2026.11 版起，可在设置 → Marketplace 安装社区集成、仪表盘卡片和主题（取代 HACS）。这些社区项目不经 Home Assistant 项目测试，也不受其支持。
+- 自建仪表盘：设置 → 仪表盘 → 添加仪表盘，点击铅笔图标，添加视图（Sections 布局）和卡片。编辑 YAML 前先备份。
+- AI 与仪表盘：内置 AI 工具可以配置能源仪表盘、解释自动化，但官方文档没有说明可以创建一般仪表盘。可让 AI 模型起草卡片 YAML，再粘贴到手动卡片中，并逐一核对实体 ID。[用 AI 配置](https://www.home-assistant.io/common-tasks/general/configuring-with-ai/)。
+- **等基础跑通后，再把本地 LLM 作为对话代理加入——但要在你的设备和自动化稳定之后。** Ollama 的配置见下面链接的指南。
+- 是的。Home Assistant 免费且开源。你只为运行它的硬件以及可选附加项付费，例如用于远程访问的 Home Assistant Link（原 Home Assistant Cloud）：每月 6.50 美元或每年 65 美元，可试用 31 天（2026 年 12 月官网价格）。本地核心控制无需订阅。
+- Home Assistant 是运行在你自己硬件上的免费开源软件。通过集成连接设备，在浏览器或 Companion 应用的仪表盘上控制和自动化。自动化在 Home Assistant 设备本机运行，因此本地设备断网后仍可工作。
+- Home Assistant 支持哪些硬件平台？安装要求是什么？
+- 支持 Home Assistant Green、Raspberry Pi 4 或 5（至少 2 GB 内存、32 GB 以上 microSD 卡）、ODROID 开发板、通用 x86-64 电脑，以及虚拟机（至少 2 GB 内存和 2 个 vCPU）。Container 安装需要 Docker。
+- 为什么打不开 homeassistant.local？
+- 依次尝试 homeassistant.local:8123、homeassistant 和路由器中显示的 IP 地址。电脑处于其他网络或 VLAN，或另有设备使用同一名称时，.local 名称常常失效。
+- AI 能创建 Home Assistant 仪表盘吗？
+- 部分可以。内置 AI 工具能配置能源仪表盘，但官方文档没有说明可创建一般仪表盘。可以让 AI 模型编写卡片 YAML，粘贴后自行检查。PromptQuorum 尚未测试。
