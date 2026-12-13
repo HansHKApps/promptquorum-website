@@ -5,9 +5,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-06-04',
-    dateModified: '2026-09-02',
-    next_refresh_due: '2027-03-02',
+    dateModified: '2026-12-13',
+    next_refresh_due: '2027-06-13',
     theme: 'Local-First Smart Home',
+    designSkin: 'hub',
     heroImage: '/images/matter-local-control-guide-overview-hero-en.webp',
     title: 'Matter & Local Control: An Internet-Independent Smart Home (2026)',
     seoTitle: 'Matter Local Control 2026: No-Cloud Smart Home',
@@ -22,6 +23,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     audience: 'Users building an internet-independent Matter setup',
     primaryTerm: 'Matter local control',
     targetKeywords: [
+      'does matter work without internet',
+      'matter over wi-fi',
+      'matter controller',
       'matter local control no cloud',
       'matter thread local',
       'matter home assistant local',
@@ -42,12 +46,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Avoid cloud bridges to keep control internet-independent',
           'Some devices add optional cloud features you can skip',
         ],
-        updatedDate: '2026-06',
+        updatedDate: '2026-12',
       },
     },
     toc: [
       { label: 'TL;DR', anchor: 'tldr' },
       { label: 'Does Matter Mean Local?', anchor: 'matter-local' },
+      { label: 'What Is a Matter Controller?', anchor: 'matter-controller' },
+      { label: 'Does Matter Work Without Internet?', anchor: 'offline' },
       { label: 'Thread Border Routers', anchor: 'border-routers' },
       { label: 'Local-Only Commissioning', anchor: 'commissioning' },
       { label: 'Avoiding Cloud Bridges', anchor: 'avoid-bridges' },
@@ -83,6 +89,30 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'For the protocol background, see [smart home protocols explained](/smart-home/smart-home-protocols-explained).',
         ],
       },
+      matterController: {
+        id: 'matter-controller',
+        title: 'What Is a Matter Controller?',
+        content:
+          '**A Matter controller is the hub or app that adds Matter devices to your network and operates them.** Without one, a Matter device cannot be controlled from your phone or by automations.',
+        items: [
+          'Examples: Home Assistant with its Matter Server app, Apple HomePod and Apple TV, Google Nest Hub, several Amazon Echo models and SmartThings hubs.',
+          'Open-source options include Home Assistant (its Matter Server is Apache 2.0 licensed) and the openHAB Matter binding.',
+          'A Matter bridge is not a controller: it passes other devices, for example Zigbee ones, into Matter and still needs a controller.',
+          'Several controllers can share one device through Matter’s multi-admin feature.',
+        ],
+      },
+      offline: {
+        id: 'offline',
+        title: 'Does Matter Work Without Internet?',
+        content:
+          '**Yes for local control: a device paired to a local controller can be operated while the internet is down, as long as your home network stays up.** Remote access and cloud features stop.',
+        items: [
+          'Works: direct control from a local controller such as Home Assistant, and its automations that do not call a cloud service.',
+          'Google Home: if the hub is on the home network but cut off from the cloud, Matter devices can still be controlled and eligible, already synced starter-triggered automations still run.',
+          'Google Home in the same state cannot add devices, create automations or offer remote control.',
+          'Usually needs internet: access from outside the home, cloud voice assistants, firmware updates and manufacturer cloud features.',
+        ],
+      },
       borderRouters: {
         id: 'border-routers',
         title: 'Thread Border Routers',
@@ -98,10 +128,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'commissioning',
         title: 'Local-Only Commissioning',
         content:
-          '**Commission Matter devices directly to your local controller so control stays on your network.** Matter\'s multi-admin feature lets a device join more than one fabric, and Matter 1.6\'s Joint Fabric (released June 2026) formalizes this by letting multiple user-authorized controllers co-administer the same shared network — see [Matter 1.6 Explained](/smart-home/matter-1-6-explained) for the full spec change.',
+          '**Commission Matter devices directly to your local controller so control stays on your network.** Matter\'s multi-admin feature lets a device join more than one fabric, and Matter 1.6\'s Joint Fabric (released June 2026) formalizes this by letting multiple user-authorized controllers co-administer the same shared network — see [Matter 1.6 Explained](/smart-home/matter-1-6-explained) for the full spec change. Home Assistant’s Matter Server app lists Matter 1.6.1 support since version 9.3.0. That alone does not mean Joint Fabric or NFC setup works with your devices and ecosystem, and PromptQuorum has not tested either.',
         numberedItems: [
           'Add the Matter integration in your local controller (e.g. Home Assistant).',
-          'Scan the device\'s Matter QR/pairing code from the controller — or use NFC tap-to-pair if the device supports Matter 1.6\'s NFC-based commissioning.',
+          'Scan the device\'s Matter QR/pairing code from the controller — or use NFC tap-to-pair if both the device and your controller support Matter 1.6\'s NFC-based commissioning.',
           'Commission it to your local fabric on your network.',
           'Verify control works with the manufacturer app closed.',
         ],
@@ -112,7 +142,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**Avoid cloud bridges that relay device control through a vendor server, which defeats local operation.** Prefer direct local commissioning and local controllers.',
         items: [
-          'Some ecosystems bridge Matter devices via their cloud — prefer a local controller instead.',
+          'A vendor app may route some features through that vendor’s cloud — use a local controller for control that must work offline.',
           'Keep the Thread border router and controller on your own network.',
           'Test that control survives an internet outage to confirm it is local.',
         ],
@@ -121,11 +151,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'ha-setup',
         title: 'Setup with Home Assistant',
         content:
-          '**Home Assistant acts as a local Matter controller, so you commission devices to it and control them with no manufacturer cloud.** This is the cleanest path to internet-independent Matter.',
+          '**Home Assistant acts as a local Matter controller, so you commission devices to it and control them with no manufacturer cloud.** This is a direct path to internet-independent Matter.',
         items: [
           'Use the Home Assistant Matter integration as your controller — see [Home Assistant getting started](/smart-home/home-assistant-getting-started).',
           'Pair a Thread border router so Thread devices join your network.',
           'For the full local picture, see [the complete local smart home guide](/smart-home/local-smart-home-complete-guide).',
+          'Home Assistant’s documentation asks for the Matter Server app (supported on Home Assistant OS), a phone with Bluetooth and the Companion app to add new devices, and IPv6 enabled on your network (no IPv6 internet connection needed). Keep controller, border router and Wi-Fi devices in the same network or VLAN.',
         ],
       },
       haSetupTable: {
@@ -149,7 +180,23 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'Do I need a Thread border router?', a: 'Only for Thread-based Matter devices, which use the low-power Thread mesh. A Thread border router bridges them to your IP network and is built into some hubs and speakers. Matter-over-Wi-Fi devices do not need one.' },
           { q: 'Can I avoid the manufacturer app?', a: 'Often, yes. With Matter\'s commissioning you can pair a device directly to a local controller such as Home Assistant and control it without the manufacturer app. Some initial setup may use the app, but ongoing control can be local.' },
           { q: 'Does Matter work with Home Assistant?', a: 'Yes. Home Assistant includes a Matter integration and can act as a local Matter controller, commissioning devices to your local fabric and controlling them with no manufacturer cloud.' },
-          { q: 'What is Joint Fabric in Matter?', a: 'Joint Fabric, added in Matter 1.6 (June 2026), lets multiple user-authorized controllers formally co-administer the same shared Matter network — for example, a local controller like Home Assistant and a manufacturer app can both manage a device without one taking over the other\'s fabric. It builds on Matter\'s existing multi-admin capability rather than replacing it.' },
+          { q: 'What is Joint Fabric in Matter?', a: 'Joint Fabric, added in Matter 1.6 (June 2026), lets multiple user-authorized controllers formally co-administer the same shared Matter network — so controllers from different makers can manage the same devices if each of them supports it. It builds on Matter\'s existing multi-admin capability rather than replacing it.' },
+          { q: 'Do Matter automations work without an internet connection?', a: 'It depends on where the automation runs. Automations on a local controller such as Home Assistant keep running if they use only local devices and services. Google Home runs eligible starter-triggered automations locally if they were synced to the hub before the connection dropped.' },
+          { q: 'What is the difference between Matter over Thread and Matter over Wi-Fi?', a: 'Matter is the common device language; Thread and Wi-Fi are networks that carry it. Thread is a low-power mesh that suits battery devices and needs a border router. Matter over Wi-Fi needs no border router, but it uses your Wi-Fi and usually more power.' },
+          { q: 'Is there an open-source Matter controller?', a: 'Yes. Home Assistant works as a Matter controller through its Apache 2.0 licensed Matter Server, and openHAB offers a Matter binding. Thread devices still need a Thread border router with either one.' },
+        ],
+      },
+      sources: {
+        id: 'sources',
+        title: 'Sources',
+        items: [
+          '[Home Assistant: Matter](https://www.home-assistant.io/integrations/matter/)',
+          '[Home Assistant: Matter connectivity](https://www.home-assistant.io/connectivity/matter/)',
+          '[Google Home Developers: Connectivity](https://developers.home.google.com/apis/ios/connectivity)',
+          '[CSA: Matter 1.6 announcement](https://csa-iot.org/newsroom/matter-1-6-enables-more-intuitive-setup-multi-ecosystem-experiences-and-context-driven-control/)',
+          '[Home Assistant Matter Server changelog](https://github.com/home-assistant/addons/blob/master/matter_server/CHANGELOG.md)',
+          '[openHAB: Matter binding](https://www.openhab.org/addons/bindings/matter/)',
+          '[matter-smarthome.de: What is a Matter controller?](https://matter-smarthome.de/en/know-how/what-is-a-matter-controller/)',
         ],
       },
       relatedReading: {
@@ -174,31 +221,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       datePublished: '2026-06-04',
-      dateModified: '2026-09-02',
+      dateModified: '2026-12-13',
       about: [{ '@type': 'Thing', name: 'Matter' }, { '@type': 'Thing', name: 'Thread' }, { '@type': 'Thing', name: 'Local control' }, { '@type': 'Thing', name: 'Home Assistant' }],
       'proficiencyLevel': 'Intermediate',
       speakable: { '@type': 'SpeakableSpecification', cssSelector: ['.article-intro', '.key-takeaways'] },
-    },
-    faqSchema: {
-      '@context': 'https://schema.org',
-      '@type': 'FAQPage',
-      inLanguage: 'en',
-      mainEntity: [
-        { '@type': 'Question', name: 'Is Matter always local?', acceptedAnswer: { '@type': 'Answer', text: 'Matter is designed for local control, but whether your setup stays local depends on the controller and commissioning. Pairing to a local controller like Home Assistant keeps control on your network.' } },
-        { '@type': 'Question', name: 'Do I need a Thread border router?', acceptedAnswer: { '@type': 'Answer', text: 'Only for Thread-based Matter devices. A Thread border router bridges them to your IP network and is built into some hubs and speakers. Matter-over-Wi-Fi devices do not need one.' } },
-        { '@type': 'Question', name: 'Can I avoid the manufacturer app?', acceptedAnswer: { '@type': 'Answer', text: 'Often, yes. With Matter commissioning you can pair a device directly to a local controller like Home Assistant and control it without the manufacturer app.' } },
-        { '@type': 'Question', name: 'Does Matter work with Home Assistant?', acceptedAnswer: { '@type': 'Answer', text: 'Yes. Home Assistant includes a Matter integration and can act as a local Matter controller with no manufacturer cloud.' } },
-        { '@type': 'Question', name: 'What is Joint Fabric in Matter?', acceptedAnswer: { '@type': 'Answer', text: 'Joint Fabric, added in Matter 1.6 (June 2026), lets multiple user-authorized controllers co-administer the same shared network, building on Matter\'s existing multi-admin capability.' } },
-      ],
     },
   },
 
   ar: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-06-04',
-    dateModified: '2026-09-02',
-    next_refresh_due: '2027-03-02',
+    dateModified: '2026-12-13',
+    next_refresh_due: '2027-06-13',
     theme: 'Local-First Smart Home',
+    designSkin: 'hub',
     heroImage: '/images/matter-local-control-guide-overview-hero-ar.webp',
     title: '⁨Matter⁩ والتحكم المحلي: منزل ذكي مستقل عن الإنترنت (⁨2026⁩)',
     seoTitle: '⁨Matter + Thread 2026⁩: منزل ذكي محلي بلا سحابة',
@@ -233,12 +269,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'تجنب الجسور السحابية لإبقاء التحكم مستقلًا عن الإنترنت',
           'تضيف بعض الأجهزة ميزات سحابية اختيارية يمكنك تخطيها',
         ],
-        updatedDate: '2026-06',
+        updatedDate: '2026-12',
       },
     },
     toc: [
       { label: 'ملخص سريع', anchor: 'tldr' },
       { label: 'هل Matter يعني محليًا؟', anchor: 'matter-local' },
+      { label: 'ما هو متحكم Matter؟', anchor: 'matter-controller' },
+      { label: 'هل يعمل Matter بدون إنترنت؟', anchor: 'offline' },
       { label: 'موجِّهات حدود Thread', anchor: 'border-routers' },
       { label: 'التوصيل المحلي فقط', anchor: 'commissioning' },
       { label: 'تجنب الجسور السحابية', anchor: 'avoid-bridges' },
@@ -274,6 +312,30 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'للخلفية البروتوكولية، راجع [بروتوكولات المنزل الذكي موضَّحة](/ar/smart-home/smart-home-protocols-explained).',
         ],
       },
+      matterController: {
+        id: 'matter-controller',
+        title: 'ما هو متحكم Matter؟',
+        content:
+          '**متحكم Matter هو المركز أو التطبيق الذي يضيف أجهزة Matter إلى شبكتك ويشغّلها.** من دونه لا يمكنك التحكم في جهاز Matter من هاتفك أو عبر الأتمتة.',
+        items: [
+          'أمثلة: Home Assistant مع تطبيق Matter Server، وApple HomePod وApple TV، وGoogle Nest Hub، وعدة طرازات من Amazon Echo، ومراكز SmartThings.',
+          'من الخيارات مفتوحة المصدر Home Assistant (خادم Matter فيه مرخّص برخصة Apache 2.0) وربط Matter في openHAB.',
+          'جسر Matter ليس متحكمًا: فهو ينقل أجهزة أخرى، مثل أجهزة Zigbee، إلى Matter ويبقى بحاجة إلى متحكم.',
+          'تتيح ميزة الإدارة المتعددة في Matter لعدة متحكمات مشاركة جهاز واحد.',
+        ],
+      },
+      offline: {
+        id: 'offline',
+        title: 'هل يعمل Matter بدون إنترنت؟',
+        content:
+          '**في التحكم المحلي نعم: يمكن تشغيل الجهاز المقترن بمتحكم محلي أثناء انقطاع الإنترنت ما دامت شبكتك المنزلية تعمل.** أما الوصول عن بُعد وميزات السحابة فتتوقف.',
+        items: [
+          'يعمل: التحكم المباشر من متحكم محلي مثل Home Assistant، وأتمتته التي لا تستدعي خدمة سحابية.',
+          'Google Home: إذا كان المركز على الشبكة المنزلية لكنه منقطع عن السحابة، يبقى التحكم في أجهزة Matter ممكنًا وتستمر الأتمتة المؤهلة ذات المشغّل التي سبقت مزامنتها.',
+          'في الحالة نفسها لا يستطيع Google Home إضافة أجهزة أو إنشاء أتمتة أو توفير تحكم عن بُعد.',
+          'يحتاج عادةً إلى الإنترنت: الوصول من خارج المنزل، والمساعدات الصوتية السحابية، وتحديثات البرنامج الثابت، وميزات سحابة الشركة المصنّعة.',
+        ],
+      },
       borderRouters: {
         id: 'border-routers',
         title: 'موجِّهات حدود Thread',
@@ -289,10 +351,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'commissioning',
         title: 'التوصيل المحلي فقط',
         content:
-          '**وصِّل أجهزة Matter مباشرةً بمتحكمك المحلي حتى يبقى التحكم على شبكتك.** ميزة الإدارة المتعددة في Matter تتيح لجهاز الانضمام إلى أكثر من نسيج واحد، وتُضفي ميزة Joint Fabric في Matter 1.6 (الصادرة في يونيو 2026) طابعًا رسميًا على ذلك بالسماح لعدة متحكمات مخوَّلة بإدارة الشبكة المشتركة نفسها معًا — راجع [شرح Matter 1.6](/ar/smart-home/matter-1-6-explained) للاطلاع على التغيير الكامل في المواصفة.',
+          '**وصِّل أجهزة Matter مباشرةً بمتحكمك المحلي حتى يبقى التحكم على شبكتك.** ميزة الإدارة المتعددة في Matter تتيح لجهاز الانضمام إلى أكثر من نسيج واحد، وتُضفي ميزة Joint Fabric في Matter 1.6 (الصادرة في يونيو 2026) طابعًا رسميًا على ذلك بالسماح لعدة متحكمات مخوَّلة بإدارة الشبكة المشتركة نفسها معًا — راجع [شرح Matter 1.6](/ar/smart-home/matter-1-6-explained) للاطلاع على التغيير الكامل في المواصفة. يذكر تطبيق Matter Server في Home Assistant دعم Matter 1.6.1 منذ الإصدار 9.3.0. ولا يعني ذلك وحده أن Joint Fabric أو التوصيل عبر NFC يعملان مع أجهزتك ومنظومتك، ولم تختبر PromptQuorum أيًا منهما.',
         numberedItems: [
           'أضف تكامل Matter في متحكمك المحلي (مثل Home Assistant).',
-          'امسح رمز QR/الإقران الخاص بـ Matter للجهاز من المتحكم — أو استخدم الإقران بالمس عبر NFC إذا كان الجهاز يدعم التوصيل القائم على NFC في Matter 1.6.',
+          'امسح رمز QR/الإقران الخاص بـ Matter للجهاز من المتحكم — أو استخدم الإقران بالمس عبر NFC إذا كان الجهاز والمتحكم يدعمان التوصيل القائم على NFC في Matter 1.6.',
           'وصِّله بنسيجك المحلي على شبكتك.',
           'تحقق من أن التحكم يعمل مع إغلاق تطبيق المورِّد.',
         ],
@@ -303,7 +365,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**تجنب الجسور السحابية التي تُرحِّل التحكم في الأجهزة عبر خادم مورِّد، مما يبطل التشغيل المحلي.** فضِّل التوصيل المحلي المباشر والمتحكمات المحلية.',
         items: [
-          'بعض المنظومات تجسر أجهزة Matter عبر سحابتها — فضِّل متحكمًا محليًا.',
+          'قد يوجّه تطبيق الشركة المصنّعة بعض الميزات عبر سحابتها — استخدم متحكمًا محليًا لما يجب أن يعمل دون إنترنت.',
           'احتفظ بموجِّه حدود Thread والمتحكم على شبكتك الخاصة.',
           'اختبر أن التحكم يصمد أثناء انقطاع الإنترنت للتأكد من أنه محلي.',
         ],
@@ -312,11 +374,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'ha-setup',
         title: 'الإعداد مع Home Assistant',
         content:
-          '**يعمل Home Assistant كمتحكم Matter محلي، لذا توصِّل الأجهزة به وتتحكم فيها بدون سحابة مورِّد.** هذا هو أنظف مسار للتحكم في Matter بشكل مستقل عن الإنترنت.',
+          '**يعمل Home Assistant كمتحكم Matter محلي، لذا توصِّل الأجهزة به وتتحكم فيها بدون سحابة مورِّد.** هذا مسار مباشر للتحكم في Matter بشكل مستقل عن الإنترنت.',
         items: [
           'استخدم تكامل Home Assistant Matter كمتحكمك — راجع [بدء استخدام Home Assistant](/ar/smart-home/home-assistant-getting-started).',
           'اقرن موجِّه حدود Thread حتى تنضم أجهزة Thread إلى شبكتك.',
           'للصورة المحلية الكاملة، راجع [الدليل الشامل للمنزل الذكي المحلي](/ar/smart-home/local-smart-home-complete-guide).',
+          'تشترط وثائق Home Assistant تطبيق Matter Server (المدعوم على Home Assistant OS)، وهاتفًا يدعم Bluetooth مع تطبيق Companion لإضافة أجهزة جديدة، وتفعيل IPv6 على شبكتك (لا يلزم اتصال إنترنت عبر IPv6). أبقِ المتحكم وموجِّه الحدود وأجهزة Wi-Fi على الشبكة أو شبكة VLAN نفسها.',
         ],
       },
       haSetupTable: {
@@ -340,7 +403,23 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'هل أحتاج إلى موجِّه حدود Thread؟', a: 'فقط لأجهزة Matter المبنية على Thread، التي تستخدم شبكة Thread منخفضة الطاقة. يجسر موجِّه حدود Thread هذه الأجهزة بشبكة IP الخاصة بك وهو مدمج في بعض المراكز ومكبرات الصوت. أجهزة Matter عبر Wi-Fi لا تحتاجه.' },
           { q: 'هل يمكنني تجنب تطبيق المورِّد؟', a: 'في كثير من الأحيان، نعم. مع توصيل Matter يمكنك إقران جهاز مباشرةً بمتحكم محلي مثل Home Assistant والتحكم فيه بدون تطبيق المورِّد. قد يستخدم الإعداد الأولي التطبيق، لكن التحكم الجاري يمكن أن يكون محليًا.' },
           { q: 'هل يعمل Matter مع Home Assistant؟', a: 'نعم. يتضمن Home Assistant تكامل Matter ويمكنه العمل كمتحكم Matter محلي، يوصِّل الأجهزة بنسيجك المحلي ويتحكم فيها بدون سحابة مورِّد.' },
-          { q: 'ما هي ميزة Joint Fabric في Matter؟', a: 'ميزة Joint Fabric، المُضافة في Matter 1.6 (يونيو 2026)، تتيح لعدة متحكمات مخوَّلة من قِبل المستخدم إدارة الشبكة المشتركة نفسها بشكل رسمي معًا — على سبيل المثال، يمكن لمتحكم محلي مثل Home Assistant وتطبيق المورِّد أن يديرا الجهاز معًا دون أن يستحوذ أحدهما على نسيج الآخر. تُبنى هذه الميزة على قدرة الإدارة المتعددة الحالية في Matter بدلاً من استبدالها.' },
+          { q: 'ما هي ميزة Joint Fabric في Matter؟', a: 'ميزة Joint Fabric، المُضافة في Matter 1.6 (يونيو 2026)، تتيح لعدة متحكمات مخوَّلة من قِبل المستخدم إدارة الشبكة المشتركة نفسها بشكل رسمي معًا — بحيث يمكن لمتحكمات من شركات مختلفة إدارة الأجهزة نفسها إذا كان كل منها يدعم ذلك. تُبنى هذه الميزة على قدرة الإدارة المتعددة الحالية في Matter بدلاً من استبدالها.' },
+          { q: 'هل تعمل أتمتة Matter بدون اتصال بالإنترنت؟', a: 'يعتمد ذلك على المكان الذي تعمل فيه الأتمتة. تستمر أتمتة المتحكم المحلي مثل Home Assistant إذا استخدمت أجهزة وخدمات محلية فقط. وينفّذ Google Home محليًا الأتمتة المؤهلة ذات المشغّل إذا زُومنت مع المركز قبل الانقطاع.' },
+          { q: 'ما الفرق بين Matter عبر Thread وMatter عبر Wi-Fi؟', a: 'Matter لغة مشتركة للأجهزة، وThread وWi-Fi شبكتان تنقلانها. Thread شبكة متداخلة منخفضة الطاقة تناسب أجهزة البطارية وتحتاج إلى موجِّه حدود. أما Matter عبر Wi-Fi فلا يحتاج إليه، لكنه يستخدم شبكة Wi-Fi ويستهلك طاقة أكبر عادةً.' },
+          { q: 'هل يوجد متحكم Matter مفتوح المصدر؟', a: 'نعم. يعمل Home Assistant كمتحكم Matter عبر خادم Matter الخاص به (Apache 2.0)، ويوفّر openHAB ربط Matter. وفي الحالتين تحتاج أجهزة Thread إلى موجِّه حدود Thread.' },
+        ],
+      },
+      sources: {
+        id: 'sources',
+        title: 'المصادر',
+        items: [
+          '[Home Assistant: Matter](https://www.home-assistant.io/integrations/matter/)',
+          '[Home Assistant: Matter connectivity](https://www.home-assistant.io/connectivity/matter/)',
+          '[Google Home Developers: Connectivity](https://developers.home.google.com/apis/ios/connectivity)',
+          '[CSA: Matter 1.6 announcement](https://csa-iot.org/newsroom/matter-1-6-enables-more-intuitive-setup-multi-ecosystem-experiences-and-context-driven-control/)',
+          '[Home Assistant Matter Server changelog](https://github.com/home-assistant/addons/blob/master/matter_server/CHANGELOG.md)',
+          '[openHAB: Matter binding](https://www.openhab.org/addons/bindings/matter/)',
+          '[matter-smarthome.de: What is a Matter controller?](https://matter-smarthome.de/en/know-how/what-is-a-matter-controller/)',
         ],
       },
       relatedReading: {
@@ -365,31 +444,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       datePublished: '2026-06-04',
-      dateModified: '2026-09-02',
+      dateModified: '2026-12-13',
       about: [{ '@type': 'Thing', name: 'Matter' }, { '@type': 'Thing', name: 'Thread' }, { '@type': 'Thing', name: 'التحكم المحلي' }, { '@type': 'Thing', name: 'Home Assistant' }],
       'proficiencyLevel': 'Intermediate',
       speakable: { '@type': 'SpeakableSpecification', cssSelector: ['.article-intro', '.key-takeaways'] },
-    },
-    faqSchema: {
-      '@context': 'https://schema.org',
-      '@type': 'FAQPage',
-      inLanguage: 'ar',
-      mainEntity: [
-        { '@type': 'Question', name: 'هل Matter دائمًا محلي؟', acceptedAnswer: { '@type': 'Answer', text: 'صُمِّم Matter للتحكم المحلي، لكن ما إذا كان إعدادك يبقى محليًا يعتمد على المتحكم والتوصيل. الإقران بمتحكم محلي مثل Home Assistant يُبقي التحكم على شبكتك.' } },
-        { '@type': 'Question', name: 'هل أحتاج إلى موجِّه حدود Thread؟', acceptedAnswer: { '@type': 'Answer', text: 'فقط لأجهزة Matter المبنية على Thread. يجسر موجِّه حدود Thread هذه الأجهزة بشبكة IP ومدمج في بعض المراكز ومكبرات الصوت. أجهزة Matter عبر Wi-Fi لا تحتاجه.' } },
-        { '@type': 'Question', name: 'هل يمكنني تجنب تطبيق المورِّد؟', acceptedAnswer: { '@type': 'Answer', text: 'في كثير من الأحيان، نعم. مع توصيل Matter يمكنك إقران جهاز مباشرةً بمتحكم محلي مثل Home Assistant والتحكم فيه بدون تطبيق المورِّد.' } },
-        { '@type': 'Question', name: 'هل يعمل Matter مع Home Assistant؟', acceptedAnswer: { '@type': 'Answer', text: 'نعم. يتضمن Home Assistant تكامل Matter ويمكنه العمل كمتحكم Matter محلي بدون سحابة مورِّد.' } },
-        { '@type': 'Question', name: 'ما هي ميزة Joint Fabric في Matter؟', acceptedAnswer: { '@type': 'Answer', text: 'ميزة Joint Fabric، المُضافة في Matter 1.6 (يونيو 2026)، تتيح لعدة متحكمات مخوَّلة إدارة الشبكة المشتركة نفسها معًا، مبنيةً على قدرة الإدارة المتعددة الحالية في Matter.' } },
-      ],
     },
   },
 
   de: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-06-04',
-    dateModified: '2026-09-02',
-    next_refresh_due: '2027-03-02',
+    dateModified: '2026-12-13',
+    next_refresh_due: '2027-06-13',
     theme: 'Local-First Smart Home',
+    designSkin: 'hub',
     heroImage: '/images/matter-local-control-guide-overview-hero-de.webp',
     title: 'Matter & lokale Steuerung: Ein internetunabhängiges Smart Home (2026)',
     seoTitle: 'Matter lokale Steuerung 2026: Smart Home ohne Cloud',
@@ -404,6 +472,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     audience: 'Nutzer, die ein internetunabhängiges Matter-Setup bauen',
     primaryTerm: 'Matter local control',
     targetKeywords: [
+      'open source matter controller',
+      'welcher matter controller funktioniert offline',
+      'matter controller',
       'matter lokale steuerung ohne cloud',
       'matter thread lokal',
       'matter home assistant lokal',
@@ -424,12 +495,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Vermeiden Sie Cloud-Bridges, um die Steuerung internetunabhängig zu halten',
           'Manche Geräte bieten optionale Cloud-Funktionen, die Sie überspringen können',
         ],
-        updatedDate: '2026-06',
+        updatedDate: '2026-12',
       },
     },
     toc: [
       { label: 'Kurzfassung', anchor: 'tldr' },
       { label: 'Bedeutet Matter lokal?', anchor: 'matter-local' },
+      { label: 'Was ist ein Matter-Controller?', anchor: 'matter-controller' },
+      { label: 'Funktioniert Matter ohne Internet?', anchor: 'offline' },
       { label: 'Thread-Border-Router', anchor: 'border-routers' },
       { label: 'Nur-lokales Einbinden', anchor: 'commissioning' },
       { label: 'Cloud-Bridges vermeiden', anchor: 'avoid-bridges' },
@@ -465,6 +538,30 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Zum Protokoll-Hintergrund siehe [Smart-Home-Protokolle erklärt](/de/smart-home/smart-home-protocols-explained).',
         ],
       },
+      matterController: {
+        id: 'matter-controller',
+        title: 'Was ist ein Matter-Controller?',
+        content:
+          '**Ein Matter-Controller ist die Zentrale oder App, die Matter-Geräte in Ihr Netzwerk einbindet und steuert.** Ohne Controller lässt sich ein Matter-Gerät weder per Smartphone noch per Automation bedienen.',
+        items: [
+          'Beispiele: Home Assistant mit der Matter-Server-App, Apple HomePod und Apple TV, Google Nest Hub, mehrere Amazon-Echo-Modelle und SmartThings-Hubs.',
+          'Quelloffene Optionen sind Home Assistant (der Matter Server steht unter Apache 2.0) und das Matter-Binding von openHAB.',
+          'Eine Matter-Bridge ist kein Controller: Sie reicht andere Geräte, etwa Zigbee-Geräte, an Matter weiter und braucht selbst einen Controller.',
+          'Über die Multi-Admin-Funktion von Matter können sich mehrere Controller ein Gerät teilen.',
+        ],
+      },
+      offline: {
+        id: 'offline',
+        title: 'Funktioniert Matter ohne Internet?',
+        content:
+          '**Für die lokale Steuerung ja: Ein in einen lokalen Controller eingebundenes Gerät lässt sich auch bei Internetausfall bedienen, solange Ihr Heimnetz läuft.** Fernzugriff und Cloud-Funktionen fallen aus.',
+        items: [
+          'Funktioniert: die direkte Steuerung über einen lokalen Controller wie Home Assistant und dessen Automationen, die keinen Cloud-Dienst aufrufen.',
+          'Google Home: Ist der Hub im Heimnetz, aber von der Cloud getrennt, lassen sich Matter-Geräte weiter steuern, und geeignete, bereits synchronisierte Automationen mit Auslöser laufen weiter.',
+          'Im selben Zustand kann Google Home keine Geräte hinzufügen, keine Automationen anlegen und keinen Fernzugriff bieten.',
+          'Braucht meist Internet: Zugriff von unterwegs, Cloud-Sprachassistenten, Firmware-Updates und Cloud-Funktionen der Hersteller.',
+        ],
+      },
       borderRouters: {
         id: 'border-routers',
         title: 'Thread-Border-Router',
@@ -480,10 +577,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'commissioning',
         title: 'Nur-lokales Einbinden',
         content:
-          '**Binden Sie Matter-Geräte direkt in Ihren lokalen Controller ein, damit die Steuerung in Ihrem Netzwerk bleibt.** Matters Multi-Admin-Funktion lässt ein Gerät mehr als einem Fabric beitreten, und Joint Fabric aus Matter 1.6 (veröffentlicht im Juni 2026) formalisiert dies: Mehrere vom Nutzer autorisierte Controller können dasselbe gemeinsame Netzwerk gemeinsam verwalten – siehe [Matter 1.6 erklärt](/de/smart-home/matter-1-6-explained) für die vollständige Spezifikationsänderung.',
+          '**Binden Sie Matter-Geräte direkt in Ihren lokalen Controller ein, damit die Steuerung in Ihrem Netzwerk bleibt.** Matters Multi-Admin-Funktion lässt ein Gerät mehr als einem Fabric beitreten, und Joint Fabric aus Matter 1.6 (veröffentlicht im Juni 2026) formalisiert dies: Mehrere vom Nutzer autorisierte Controller können dasselbe gemeinsame Netzwerk gemeinsam verwalten – siehe [Matter 1.6 erklärt](/de/smart-home/matter-1-6-explained) für die vollständige Spezifikationsänderung. Die Matter-Server-App von Home Assistant führt seit Version 9.3.0 Unterstützung für Matter 1.6.1 auf. Das allein heißt nicht, dass Joint Fabric oder die NFC-Einbindung mit Ihren Geräten und Ihrem Ökosystem funktionieren; PromptQuorum hat beides nicht getestet.',
         numberedItems: [
           'Fügen Sie die Matter-Integration in Ihrem lokalen Controller hinzu (z. B. Home Assistant).',
-          'Scannen Sie den Matter-QR-/Kopplungscode des Geräts vom Controller aus – oder nutzen Sie NFC-Tap-to-Pair, falls das Gerät die NFC-basierte Einbindung von Matter 1.6 unterstützt.',
+          'Scannen Sie den Matter-QR-/Kopplungscode des Geräts vom Controller aus – oder nutzen Sie NFC-Tap-to-Pair, falls Gerät und Controller die NFC-basierte Einbindung von Matter 1.6 unterstützen.',
           'Binden Sie es in Ihr lokales Fabric in Ihrem Netzwerk ein.',
           'Prüfen Sie, dass die Steuerung mit geschlossener Hersteller-App funktioniert.',
         ],
@@ -494,7 +591,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**Vermeiden Sie Cloud-Bridges, die die Gerätesteuerung über einen Hersteller-Server leiten, was den lokalen Betrieb zunichtemacht.** Bevorzugen Sie direktes lokales Einbinden und lokale Controller.',
         items: [
-          'Manche Ökosysteme binden Matter-Geräte über ihre Cloud ein – bevorzugen Sie stattdessen einen lokalen Controller.',
+          'Eine Hersteller-App kann einzelne Funktionen über die Hersteller-Cloud leiten – nutzen Sie für alles, was offline laufen muss, einen lokalen Controller.',
           'Halten Sie den Thread-Border-Router und Controller in Ihrem eigenen Netzwerk.',
           'Testen Sie, ob die Steuerung einen Internetausfall übersteht, um zu bestätigen, dass sie lokal ist.',
         ],
@@ -503,11 +600,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'ha-setup',
         title: 'Setup mit Home Assistant',
         content:
-          '**Home Assistant fungiert als lokaler Matter-Controller, sodass Sie Geräte in ihn einbinden und ohne Hersteller-Cloud steuern.** Das ist der sauberste Weg zu internetunabhängigem Matter.',
+          '**Home Assistant fungiert als lokaler Matter-Controller, sodass Sie Geräte in ihn einbinden und ohne Hersteller-Cloud steuern.** Das ist ein direkter Weg zu internetunabhängigem Matter.',
         items: [
           'Nutzen Sie die Home-Assistant-Matter-Integration als Controller – siehe [Home Assistant: Erste Schritte](/de/smart-home/home-assistant-getting-started).',
           'Koppeln Sie einen Thread-Border-Router, damit Thread-Geräte Ihrem Netzwerk beitreten.',
           'Für das vollständige lokale Bild siehe [der komplette Leitfaden zum lokalen Smart Home](/de/smart-home/local-smart-home-complete-guide).',
+          'Die Dokumentation von Home Assistant verlangt die Matter-Server-App (unterstützt unter Home Assistant OS), ein Smartphone mit Bluetooth und Companion-App zum Hinzufügen neuer Geräte sowie aktiviertes IPv6 im Netzwerk (ein IPv6-Internetanschluss ist nicht nötig). Controller, Border-Router und WLAN-Geräte gehören ins selbe Netzwerk bzw. VLAN.',
         ],
       },
       haSetupTable: {
@@ -531,7 +629,23 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'Brauche ich einen Thread-Border-Router?', a: 'Nur für Thread-basierte Matter-Geräte, die das stromsparende Thread-Mesh nutzen. Ein Thread-Border-Router verbindet sie mit Ihrem IP-Netzwerk und ist in manchen Hubs und Lautsprechern eingebaut. Matter-über-WLAN-Geräte brauchen keinen.' },
           { q: 'Kann ich die Hersteller-App vermeiden?', a: 'Oft ja. Mit Matters Einbinden können Sie ein Gerät direkt in einen lokalen Controller wie Home Assistant koppeln und ohne die Hersteller-App steuern. Die Ersteinrichtung nutzt eventuell die App, doch die laufende Steuerung kann lokal sein.' },
           { q: 'Funktioniert Matter mit Home Assistant?', a: 'Ja. Home Assistant enthält eine Matter-Integration und kann als lokaler Matter-Controller fungieren, Geräte in Ihr lokales Fabric einbinden und ohne Hersteller-Cloud steuern.' },
-          { q: 'Was ist Joint Fabric bei Matter?', a: 'Joint Fabric, eingeführt mit Matter 1.6 (Juni 2026), lässt mehrere vom Nutzer autorisierte Controller dasselbe gemeinsame Matter-Netzwerk formal gemeinsam verwalten – zum Beispiel können ein lokaler Controller wie Home Assistant und eine Hersteller-App ein Gerät gemeinsam steuern, ohne dass einer das Fabric des anderen übernimmt. Es baut auf Matters bestehender Multi-Admin-Fähigkeit auf, statt sie zu ersetzen.' },
+          { q: 'Was ist Joint Fabric bei Matter?', a: 'Joint Fabric, eingeführt mit Matter 1.6 (Juni 2026), lässt mehrere vom Nutzer autorisierte Controller dasselbe gemeinsame Matter-Netzwerk formal gemeinsam verwalten – sodass Controller verschiedener Anbieter dieselben Geräte verwalten können, sofern jeder von ihnen das unterstützt. Es baut auf Matters bestehender Multi-Admin-Fähigkeit auf, statt sie zu ersetzen.' },
+          { q: 'Funktionieren Matter-Automationen ohne Internetverbindung?', a: 'Das hängt davon ab, wo die Automation läuft. Automationen auf einem lokalen Controller wie Home Assistant laufen weiter, wenn sie nur lokale Geräte und Dienste nutzen. Google Home führt geeignete Automationen mit Auslöser lokal aus, wenn sie vor dem Ausfall mit dem Hub synchronisiert wurden.' },
+          { q: 'Was ist der Unterschied zwischen Matter über Thread und Matter über WLAN?', a: 'Matter ist die gemeinsame Gerätesprache, Thread und WLAN sind Netze, die sie übertragen. Thread ist ein stromsparendes Mesh, eignet sich für Akkugeräte und braucht einen Border-Router. Matter über WLAN braucht keinen, nutzt aber Ihr WLAN und meist mehr Strom.' },
+          { q: 'Gibt es einen quelloffenen Matter-Controller?', a: 'Ja. Home Assistant arbeitet über seinen Matter Server (Apache 2.0) als Matter-Controller, und openHAB bietet ein Matter-Binding. Thread-Geräte brauchen in beiden Fällen einen Thread-Border-Router.' },
+        ],
+      },
+      sources: {
+        id: 'sources',
+        title: 'Quellen',
+        items: [
+          '[Home Assistant: Matter](https://www.home-assistant.io/integrations/matter/)',
+          '[Home Assistant: Matter connectivity](https://www.home-assistant.io/connectivity/matter/)',
+          '[Google Home Developers: Connectivity](https://developers.home.google.com/apis/ios/connectivity)',
+          '[CSA: Matter 1.6 announcement](https://csa-iot.org/newsroom/matter-1-6-enables-more-intuitive-setup-multi-ecosystem-experiences-and-context-driven-control/)',
+          '[Home Assistant Matter Server changelog](https://github.com/home-assistant/addons/blob/master/matter_server/CHANGELOG.md)',
+          '[openHAB: Matter binding](https://www.openhab.org/addons/bindings/matter/)',
+          '[matter-smarthome.de: What is a Matter controller?](https://matter-smarthome.de/en/know-how/what-is-a-matter-controller/)',
         ],
       },
       relatedReading: {
@@ -556,31 +670,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       datePublished: '2026-06-04',
-      dateModified: '2026-09-02',
+      dateModified: '2026-12-13',
       about: [{ '@type': 'Thing', name: 'Matter' }, { '@type': 'Thing', name: 'Thread' }, { '@type': 'Thing', name: 'Lokale Steuerung' }, { '@type': 'Thing', name: 'Home Assistant' }],
       'proficiencyLevel': 'Intermediate',
       speakable: { '@type': 'SpeakableSpecification', cssSelector: ['.article-intro', '.key-takeaways'] },
-    },
-    faqSchema: {
-      '@context': 'https://schema.org',
-      '@type': 'FAQPage',
-      inLanguage: 'de',
-      mainEntity: [
-        { '@type': 'Question', name: 'Ist Matter immer lokal?', acceptedAnswer: { '@type': 'Answer', text: 'Matter ist für lokale Steuerung ausgelegt, aber ob Ihr Setup lokal bleibt, hängt vom Controller und dem Einbinden ab. Das Koppeln an einen lokalen Controller wie Home Assistant hält die Steuerung in Ihrem Netzwerk.' } },
-        { '@type': 'Question', name: 'Brauche ich einen Thread-Border-Router?', acceptedAnswer: { '@type': 'Answer', text: 'Nur für Thread-basierte Matter-Geräte. Ein Thread-Border-Router verbindet sie mit Ihrem IP-Netzwerk und ist in manchen Hubs und Lautsprechern eingebaut. Matter-über-WLAN-Geräte brauchen keinen.' } },
-        { '@type': 'Question', name: 'Kann ich die Hersteller-App vermeiden?', acceptedAnswer: { '@type': 'Answer', text: 'Oft ja. Mit Matters Einbinden können Sie ein Gerät direkt in einen lokalen Controller wie Home Assistant koppeln und ohne die Hersteller-App steuern.' } },
-        { '@type': 'Question', name: 'Funktioniert Matter mit Home Assistant?', acceptedAnswer: { '@type': 'Answer', text: 'Ja. Home Assistant enthält eine Matter-Integration und kann als lokaler Matter-Controller ohne Hersteller-Cloud fungieren.' } },
-        { '@type': 'Question', name: 'Was ist Joint Fabric bei Matter?', acceptedAnswer: { '@type': 'Answer', text: 'Joint Fabric, eingeführt mit Matter 1.6 (Juni 2026), lässt mehrere vom Nutzer autorisierte Controller dasselbe gemeinsame Netzwerk gemeinsam verwalten – aufbauend auf Matters bestehender Multi-Admin-Fähigkeit.' } },
-      ],
     },
   },
 
   es: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-06-04',
-    dateModified: '2026-09-02',
-    next_refresh_due: '2027-03-02',
+    dateModified: '2026-12-13',
+    next_refresh_due: '2027-06-13',
     theme: 'Local-First Smart Home',
+    designSkin: 'hub',
     heroImage: '/images/matter-local-control-guide-overview-hero-es.webp',
     title: 'Matter y Control Local: Un Smart Home Independiente de Internet (2026)',
     seoTitle: 'Matter Control Local 2026: Smart Home sin Nube',
@@ -615,12 +718,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Evita los puentes en la nube para mantener el control independiente de internet',
           'Algunos dispositivos añaden funciones en la nube opcionales que puedes omitir',
         ],
-        updatedDate: '2026-06',
+        updatedDate: '2026-12',
       },
     },
     toc: [
       { label: 'Resumen', anchor: 'tldr' },
       { label: '¿Matter significa local?', anchor: 'matter-local' },
+      { label: '¿Qué es un controlador Matter?', anchor: 'matter-controller' },
+      { label: '¿Funciona Matter sin internet?', anchor: 'offline' },
       { label: 'Routers de borde Thread', anchor: 'border-routers' },
       { label: 'Vinculación solo-local', anchor: 'commissioning' },
       { label: 'Evitar puentes en la nube', anchor: 'avoid-bridges' },
@@ -656,6 +761,30 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Para el contexto del protocolo, consulta [protocolos del smart home explicados](/es/smart-home/smart-home-protocols-explained).',
         ],
       },
+      matterController: {
+        id: 'matter-controller',
+        title: '¿Qué es un controlador Matter?',
+        content:
+          '**Un controlador Matter es el hub o la app que añade los dispositivos Matter a tu red y los maneja.** Sin él no puedes controlar un dispositivo Matter desde el móvil ni con automatizaciones.',
+        items: [
+          'Ejemplos: Home Assistant con su app Matter Server, Apple HomePod y Apple TV, Google Nest Hub, varios modelos de Amazon Echo y los hubs SmartThings.',
+          'Entre las opciones de código abierto están Home Assistant (su Matter Server tiene licencia Apache 2.0) y el binding Matter de openHAB.',
+          'Un puente Matter no es un controlador: traslada otros dispositivos, por ejemplo Zigbee, a Matter y sigue necesitando un controlador.',
+          'Con la función multiadministrador de Matter, varios controladores pueden compartir un dispositivo.',
+        ],
+      },
+      offline: {
+        id: 'offline',
+        title: '¿Funciona Matter sin internet?',
+        content:
+          '**Para el control local, sí: un dispositivo vinculado a un controlador local se puede manejar sin internet mientras tu red doméstica siga activa.** El acceso remoto y las funciones en la nube dejan de funcionar.',
+        items: [
+          'Funciona: el control directo desde un controlador local como Home Assistant y sus automatizaciones que no llaman a servicios en la nube.',
+          'Google Home: si el hub está en la red doméstica pero sin conexión con la nube, los dispositivos Matter se pueden seguir controlando y las automatizaciones con activador aptas y ya sincronizadas siguen ejecutándose.',
+          'En ese estado, Google Home no puede añadir dispositivos, crear automatizaciones ni ofrecer control remoto.',
+          'Suele requerir internet: acceso desde fuera de casa, asistentes de voz en la nube, actualizaciones de firmware y funciones en la nube del fabricante.',
+        ],
+      },
       borderRouters: {
         id: 'border-routers',
         title: 'Routers de borde Thread',
@@ -671,10 +800,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'commissioning',
         title: 'Vinculación solo-local',
         content:
-          '**Vincula los dispositivos Matter directamente a tu controlador local para que el control se quede en tu red.** La función multi-admin de Matter permite que un dispositivo se una a más de un fabric, y Joint Fabric de Matter 1.6 (publicado en junio de 2026) formaliza esto al permitir que varios controladores autorizados por el usuario administren juntos la misma red compartida — consulta [Matter 1.6 explicado](/es/smart-home/matter-1-6-explained) para conocer el cambio completo de la especificación.',
+          '**Vincula los dispositivos Matter directamente a tu controlador local para que el control se quede en tu red.** La función multi-admin de Matter permite que un dispositivo se una a más de un fabric, y Joint Fabric de Matter 1.6 (publicado en junio de 2026) formaliza esto al permitir que varios controladores autorizados por el usuario administren juntos la misma red compartida — consulta [Matter 1.6 explicado](/es/smart-home/matter-1-6-explained) para conocer el cambio completo de la especificación. La app Matter Server de Home Assistant indica compatibilidad con Matter 1.6.1 desde la versión 9.3.0. Eso por sí solo no significa que Joint Fabric o la vinculación por NFC funcionen con tus dispositivos y tu ecosistema, y PromptQuorum no ha probado ninguna de las dos.',
         numberedItems: [
           'Añade la integración Matter en tu controlador local (p. ej. Home Assistant).',
-          'Escanea el código QR/de emparejamiento Matter del dispositivo desde el controlador — o usa el emparejamiento por NFC si el dispositivo admite la vinculación NFC de Matter 1.6.',
+          'Escanea el código QR/de emparejamiento Matter del dispositivo desde el controlador — o usa el emparejamiento por NFC si el dispositivo y tu controlador admiten la vinculación NFC de Matter 1.6.',
           'Vincúlalo a tu fabric local en tu red.',
           'Verifica que el control funciona con la app del fabricante cerrada.',
         ],
@@ -685,7 +814,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**Evita los puentes en la nube que retransmiten el control del dispositivo por un servidor del fabricante, lo que anula el funcionamiento local.** Prefiere la vinculación local directa y los controladores locales.',
         items: [
-          'Algunos ecosistemas puentean los dispositivos Matter por su nube: prefiere un controlador local en su lugar.',
+          'Una app del fabricante puede enviar algunas funciones por su nube: usa un controlador local para lo que deba funcionar sin internet.',
           'Mantén el router de borde Thread y el controlador en tu propia red.',
           'Prueba que el control sobreviva a una caída de internet para confirmar que es local.',
         ],
@@ -694,11 +823,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'ha-setup',
         title: 'Configuración con Home Assistant',
         content:
-          '**Home Assistant actúa como controlador Matter local, así que vinculas los dispositivos a él y los controlas sin la nube del fabricante.** Es el camino más limpio hacia un Matter independiente de internet.',
+          '**Home Assistant actúa como controlador Matter local, así que vinculas los dispositivos a él y los controlas sin la nube del fabricante.** Es un camino directo hacia un Matter independiente de internet.',
         items: [
           'Usa la integración Matter de Home Assistant como tu controlador — consulta [Home Assistant: primeros pasos](/es/smart-home/home-assistant-getting-started).',
           'Empareja un router de borde Thread para que los dispositivos Thread se unan a tu red.',
           'Para la imagen local completa, consulta [la guía completa del smart home local](/es/smart-home/local-smart-home-complete-guide).',
+          'La documentación de Home Assistant pide la app Matter Server (compatible con Home Assistant OS), un móvil con Bluetooth y la app Companion para añadir dispositivos nuevos, e IPv6 activado en tu red (no hace falta conexión a internet por IPv6). Mantén controlador, router de borde y dispositivos Wi-Fi en la misma red o VLAN.',
         ],
       },
       haSetupTable: {
@@ -722,7 +852,23 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: '¿Necesito un router de borde Thread?', a: 'Solo para los dispositivos Matter basados en Thread, que usan la malla Thread de bajo consumo. Un router de borde Thread los puentea a tu red IP y viene integrado en algunos hubs y altavoces. Los dispositivos Matter-sobre-Wi-Fi no necesitan uno.' },
           { q: '¿Puedo evitar la app del fabricante?', a: 'A menudo, sí. Con la vinculación de Matter puedes emparejar un dispositivo directamente a un controlador local como Home Assistant y controlarlo sin la app del fabricante. La configuración inicial puede usar la app, pero el control continuo puede ser local.' },
           { q: '¿Funciona Matter con Home Assistant?', a: 'Sí. Home Assistant incluye una integración Matter y puede actuar como controlador Matter local, vinculando los dispositivos a tu fabric local y controlándolos sin la nube del fabricante.' },
-          { q: '¿Qué es Joint Fabric en Matter?', a: 'Joint Fabric, añadido en Matter 1.6 (junio de 2026), permite que varios controladores autorizados por el usuario administren formalmente la misma red Matter compartida — por ejemplo, un controlador local como Home Assistant y una app del fabricante pueden gestionar juntos un dispositivo sin que uno se apodere del fabric del otro. Se apoya en la función multi-admin existente de Matter en lugar de reemplazarla.' },
+          { q: '¿Qué es Joint Fabric en Matter?', a: 'Joint Fabric, añadido en Matter 1.6 (junio de 2026), permite que varios controladores autorizados por el usuario administren formalmente la misma red Matter compartida — de modo que controladores de distintos fabricantes pueden gestionar los mismos dispositivos si cada uno lo admite. Se apoya en la función multi-admin existente de Matter en lugar de reemplazarla.' },
+          { q: '¿Funcionan las automatizaciones de Matter sin conexión a internet?', a: 'Depende de dónde se ejecute la automatización. Las de un controlador local como Home Assistant siguen funcionando si solo usan dispositivos y servicios locales. Google Home ejecuta en local las automatizaciones con activador aptas si se sincronizaron con el hub antes del corte.' },
+          { q: '¿En qué se diferencian Matter sobre Thread y Matter sobre Wi-Fi?', a: 'Matter es el lenguaje común de los dispositivos; Thread y Wi-Fi son redes que lo transportan. Thread es una malla de bajo consumo, adecuada para dispositivos a batería, y necesita un router de borde. Matter sobre Wi-Fi no lo necesita, pero usa tu Wi-Fi y suele consumir más.' },
+          { q: '¿Hay un controlador Matter de código abierto?', a: 'Sí. Home Assistant actúa como controlador Matter mediante su Matter Server (Apache 2.0) y openHAB ofrece un binding Matter. Los dispositivos Thread siguen necesitando un router de borde Thread en ambos casos.' },
+        ],
+      },
+      sources: {
+        id: 'sources',
+        title: 'Fuentes',
+        items: [
+          '[Home Assistant: Matter](https://www.home-assistant.io/integrations/matter/)',
+          '[Home Assistant: Matter connectivity](https://www.home-assistant.io/connectivity/matter/)',
+          '[Google Home Developers: Connectivity](https://developers.home.google.com/apis/ios/connectivity)',
+          '[CSA: Matter 1.6 announcement](https://csa-iot.org/newsroom/matter-1-6-enables-more-intuitive-setup-multi-ecosystem-experiences-and-context-driven-control/)',
+          '[Home Assistant Matter Server changelog](https://github.com/home-assistant/addons/blob/master/matter_server/CHANGELOG.md)',
+          '[openHAB: Matter binding](https://www.openhab.org/addons/bindings/matter/)',
+          '[matter-smarthome.de: What is a Matter controller?](https://matter-smarthome.de/en/know-how/what-is-a-matter-controller/)',
         ],
       },
       relatedReading: {
@@ -747,31 +893,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       datePublished: '2026-06-04',
-      dateModified: '2026-09-02',
+      dateModified: '2026-12-13',
       about: [{ '@type': 'Thing', name: 'Matter' }, { '@type': 'Thing', name: 'Thread' }, { '@type': 'Thing', name: 'Control local' }, { '@type': 'Thing', name: 'Home Assistant' }],
       'proficiencyLevel': 'Intermediate',
       speakable: { '@type': 'SpeakableSpecification', cssSelector: ['.article-intro', '.key-takeaways'] },
-    },
-    faqSchema: {
-      '@context': 'https://schema.org',
-      '@type': 'FAQPage',
-      inLanguage: 'es',
-      mainEntity: [
-        { '@type': 'Question', name: '¿Matter es siempre local?', acceptedAnswer: { '@type': 'Answer', text: 'Matter está diseñado para el control local, pero si tu configuración se mantiene local depende del controlador y la vinculación. Emparejar a un controlador local como Home Assistant mantiene el control en tu red.' } },
-        { '@type': 'Question', name: '¿Necesito un router de borde Thread?', acceptedAnswer: { '@type': 'Answer', text: 'Solo para los dispositivos Matter basados en Thread. Un router de borde Thread los puentea a tu red IP y viene integrado en algunos hubs y altavoces. Los dispositivos Matter-sobre-Wi-Fi no necesitan uno.' } },
-        { '@type': 'Question', name: '¿Puedo evitar la app del fabricante?', acceptedAnswer: { '@type': 'Answer', text: 'A menudo, sí. Con la vinculación de Matter puedes emparejar un dispositivo directamente a un controlador local como Home Assistant y controlarlo sin la app del fabricante.' } },
-        { '@type': 'Question', name: '¿Funciona Matter con Home Assistant?', acceptedAnswer: { '@type': 'Answer', text: 'Sí. Home Assistant incluye una integración Matter y puede actuar como controlador Matter local sin la nube del fabricante.' } },
-        { '@type': 'Question', name: '¿Qué es Joint Fabric en Matter?', acceptedAnswer: { '@type': 'Answer', text: 'Joint Fabric, añadido en Matter 1.6 (junio de 2026), permite que varios controladores autorizados administren juntos la misma red compartida, apoyándose en la función multi-admin existente de Matter.' } },
-      ],
     },
   },
 
   ko: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-06-04',
-    dateModified: '2026-09-02',
-    next_refresh_due: '2027-03-02',
+    dateModified: '2026-12-13',
+    next_refresh_due: '2027-06-13',
     theme: 'Local-First Smart Home',
+    designSkin: 'hub',
     heroImage: '/images/matter-local-control-guide-overview-hero-ko.webp',
     title: 'Matter와 로컬 제어: 인터넷 독립 스마트홈 구축 가이드 (2026)',
     seoTitle: 'Matter 로컬 제어 2026: 클라우드 없는 스마트홈',
@@ -806,12 +941,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '클라우드 브리지를 피해 제어를 인터넷 독립 상태로 유지하십시오',
           '일부 기기는 건너뛸 수 있는 선택적 클라우드 기능을 추가합니다',
         ],
-        updatedDate: '2026-06',
+        updatedDate: '2026-12',
       },
     },
     toc: [
       { label: '요약', anchor: 'tldr' },
       { label: 'Matter는 로컬을 의미합니까?', anchor: 'matter-local' },
+      { label: 'Matter 컨트롤러란 무엇입니까?', anchor: 'matter-controller' },
+      { label: 'Matter는 인터넷 없이도 작동합니까?', anchor: 'offline' },
       { label: 'Thread 보더 라우터', anchor: 'border-routers' },
       { label: '로컬 전용 커미셔닝', anchor: 'commissioning' },
       { label: '클라우드 브리지 회피', anchor: 'avoid-bridges' },
@@ -847,6 +984,30 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '프로토콜 배경은 [스마트홈 프로토콜 설명](/ko/smart-home/smart-home-protocols-explained)을 참조하십시오.',
         ],
       },
+      matterController: {
+        id: 'matter-controller',
+        title: 'Matter 컨트롤러란 무엇입니까?',
+        content:
+          '**Matter 컨트롤러는 Matter 기기를 네트워크에 추가하고 조작하는 허브 또는 앱입니다.** 컨트롤러가 없으면 스마트폰이나 자동화로 Matter 기기를 제어할 수 없습니다.',
+        items: [
+          '예: Matter Server 앱을 사용하는 Home Assistant, Apple HomePod와 Apple TV, Google Nest Hub, 일부 Amazon Echo 모델, SmartThings 허브.',
+          '오픈 소스 선택지로는 Home Assistant(Matter Server는 Apache 2.0 라이선스)와 openHAB의 Matter 바인딩이 있습니다.',
+          'Matter 브리지는 컨트롤러가 아닙니다. Zigbee 기기 등을 Matter로 연결할 뿐이며 별도의 컨트롤러가 필요합니다.',
+          'Matter의 멀티 어드민 기능을 사용하면 여러 컨트롤러가 한 기기를 공유할 수 있습니다.',
+        ],
+      },
+      offline: {
+        id: 'offline',
+        title: 'Matter는 인터넷 없이도 작동합니까?',
+        content:
+          '**로컬 제어는 작동합니다. 로컬 컨트롤러에 연결된 기기는 가정 네트워크가 유지되는 한 인터넷이 끊겨도 조작할 수 있습니다.** 원격 접속과 클라우드 기능은 중단됩니다.',
+        items: [
+          '작동: Home Assistant 같은 로컬 컨트롤러의 직접 제어와 클라우드 서비스를 호출하지 않는 자동화.',
+          'Google Home: 허브가 가정 네트워크에 있지만 클라우드와 끊긴 경우 Matter 기기를 계속 제어할 수 있고, 조건에 맞으며 이미 동기화된 트리거 방식 자동화는 계속 실행됩니다.',
+          '같은 상태에서 Google Home은 기기 추가, 자동화 생성, 원격 제어를 할 수 없습니다.',
+          '보통 인터넷이 필요한 것: 외부에서의 접속, 클라우드 음성 비서, 펌웨어 업데이트, 제조사 클라우드 기능.',
+        ],
+      },
       borderRouters: {
         id: 'border-routers',
         title: 'Thread 보더 라우터',
@@ -862,10 +1023,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'commissioning',
         title: '로컬 전용 커미셔닝',
         content:
-          '**제어가 네트워크 내에 유지되도록 Matter 기기를 로컬 컨트롤러에 직접 커미셔닝하십시오.** Matter의 멀티-어드민 기능을 통해 기기가 여러 패브릭에 참여할 수 있습니다. Matter 1.6(2026년 6월 출시)의 Joint Fabric은 이를 공식화하여, 사용자가 승인한 여러 컨트롤러가 동일한 공유 네트워크를 함께 관리할 수 있게 합니다. 사양 변경의 전체 내용은 [Matter 1.6 해설](/ko/smart-home/matter-1-6-explained)을 참조하십시오.',
+          '**제어가 네트워크 내에 유지되도록 Matter 기기를 로컬 컨트롤러에 직접 커미셔닝하십시오.** Matter의 멀티-어드민 기능을 통해 기기가 여러 패브릭에 참여할 수 있습니다. Matter 1.6(2026년 6월 출시)의 Joint Fabric은 이를 공식화하여, 사용자가 승인한 여러 컨트롤러가 동일한 공유 네트워크를 함께 관리할 수 있게 합니다. 사양 변경의 전체 내용은 [Matter 1.6 해설](/ko/smart-home/matter-1-6-explained)을 참조하십시오. Home Assistant의 Matter Server 앱은 버전 9.3.0부터 Matter 1.6.1 지원을 명시합니다. 다만 이것만으로 Joint Fabric이나 NFC 커미셔닝이 사용 중인 기기와 생태계에서 작동한다고 볼 수는 없으며, PromptQuorum은 두 기능을 테스트하지 않았습니다.',
         numberedItems: [
           '로컬 컨트롤러(예: Home Assistant)에 Matter 통합을 추가하십시오.',
-          '컨트롤러에서 기기의 Matter QR/페어링 코드를 스캔하십시오. 기기가 Matter 1.6의 NFC 기반 커미셔닝을 지원하면 NFC 탭 페어링도 사용할 수 있습니다.',
+          '컨트롤러에서 기기의 Matter QR/페어링 코드를 스캔하십시오. 기기와 컨트롤러가 모두 Matter 1.6의 NFC 기반 커미셔닝을 지원하면 NFC 탭 페어링도 사용할 수 있습니다.',
           '네트워크의 로컬 패브릭에 커미셔닝하십시오.',
           '제조사 앱을 닫은 상태에서 제어가 작동하는지 확인하십시오.',
         ],
@@ -876,7 +1037,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**기기 제어를 제조사 서버를 통해 중계하는 클라우드 브리지는 로컬 작동을 무력화하므로 피하십시오.** 직접 로컬 커미셔닝과 로컬 컨트롤러를 선호하십시오.',
         items: [
-          '일부 에코시스템은 클라우드를 통해 Matter 기기를 브리징합니다. 대신 로컬 컨트롤러를 선호하십시오.',
+          '제조사 앱은 일부 기능을 제조사 클라우드를 통해 처리할 수 있습니다. 오프라인에서도 작동해야 하는 제어에는 로컬 컨트롤러를 사용하십시오.',
           'Thread 보더 라우터와 컨트롤러를 자신의 네트워크에 유지하십시오.',
           '인터넷 중단 시에도 제어가 유지되는지 테스트하여 로컬 여부를 확인하십시오.',
         ],
@@ -885,11 +1046,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'ha-setup',
         title: 'Home Assistant 설정',
         content:
-          '**Home Assistant는 로컬 Matter 컨트롤러 역할을 하므로 기기를 커미셔닝하고 제조사 클라우드 없이 제어합니다.** 이것이 인터넷 독립 Matter로 가는 가장 깔끔한 경로입니다.',
+          '**Home Assistant는 로컬 Matter 컨트롤러 역할을 하므로 기기를 커미셔닝하고 제조사 클라우드 없이 제어합니다.** 이는 인터넷 독립 Matter로 가는 직접적인 경로입니다.',
         items: [
           'Home Assistant Matter 통합을 컨트롤러로 사용하십시오. [Home Assistant 시작 가이드](/ko/smart-home/home-assistant-getting-started)를 참조하십시오.',
           'Thread 보더 라우터를 페어링하여 Thread 기기가 네트워크에 참여하도록 하십시오.',
           '전체 로컬 그림은 [로컬 스마트홈 완전 가이드](/ko/smart-home/local-smart-home-complete-guide)를 참조하십시오.',
+          'Home Assistant 문서는 Matter Server 앱(Home Assistant OS에서 지원), 새 기기를 추가할 Bluetooth 지원 스마트폰과 Companion 앱, 네트워크의 IPv6 활성화(IPv6 인터넷 연결은 불필요)를 요구합니다. 컨트롤러, 보더 라우터, Wi-Fi 기기는 같은 네트워크 또는 VLAN에 두십시오.',
         ],
       },
       haSetupTable: {
@@ -913,7 +1075,23 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'Thread 보더 라우터가 필요합니까?', a: '저전력 Thread 메시를 사용하는 Thread 기반 Matter 기기에만 필요합니다. Thread 보더 라우터는 해당 기기를 IP 네트워크에 브리징하며, 일부 허브와 스피커에 내장되어 있습니다. Matter-over-Wi-Fi 기기에는 필요하지 않습니다.' },
           { q: '제조사 앱을 피할 수 있습니까?', a: '대체로 가능합니다. Matter 커미셔닝을 통해 Home Assistant와 같은 로컬 컨트롤러에 기기를 직접 페어링하고 제조사 앱 없이 제어할 수 있습니다. 초기 설정에서 앱을 사용할 수도 있지만, 일상적인 제어는 로컬로 할 수 있습니다.' },
           { q: 'Matter는 Home Assistant에서 작동합니까?', a: '예. Home Assistant는 Matter 통합을 포함하며 로컬 Matter 컨트롤러 역할을 할 수 있습니다. 기기를 로컬 패브릭에 커미셔닝하고 제조사 클라우드 없이 제어합니다.' },
-          { q: 'Matter의 Joint Fabric이란 무엇입니까?', a: 'Joint Fabric은 Matter 1.6(2026년 6월 출시)에서 추가된 기능으로, 사용자가 승인한 여러 컨트롤러가 동일한 공유 Matter 네트워크를 공식적으로 함께 관리할 수 있게 합니다. 예를 들어 Home Assistant 같은 로컬 컨트롤러와 제조사 앱이 서로의 패브릭을 빼앗지 않고 기기를 함께 관리할 수 있습니다. 기존 멀티-어드민 기능을 대체하는 것이 아니라 그 위에 구축된 기능입니다.' },
+          { q: 'Matter의 Joint Fabric이란 무엇입니까?', a: 'Joint Fabric은 Matter 1.6(2026년 6월 출시)에서 추가된 기능으로, 사용자가 승인한 여러 컨트롤러가 동일한 공유 Matter 네트워크를 공식적으로 함께 관리할 수 있게 합니다. 따라서 각 컨트롤러가 이를 지원한다면 제조사가 다른 컨트롤러들이 같은 기기를 관리할 수 있습니다. 기존 멀티-어드민 기능을 대체하는 것이 아니라 그 위에 구축된 기능입니다.' },
+          { q: '인터넷 연결 없이도 Matter 자동화가 작동합니까?', a: '자동화가 어디에서 실행되는지에 따라 다릅니다. Home Assistant 같은 로컬 컨트롤러의 자동화는 로컬 기기와 서비스만 사용하면 계속 실행됩니다. Google Home은 연결이 끊기기 전에 허브에 동기화된, 조건에 맞는 트리거 방식 자동화를 로컬에서 실행합니다.' },
+          { q: 'Matter over Thread와 Matter over Wi-Fi의 차이는 무엇입니까?', a: 'Matter는 기기의 공통 언어이고 Thread와 Wi-Fi는 이를 전달하는 네트워크입니다. Thread는 저전력 메시 네트워크로 배터리 기기에 적합하며 보더 라우터가 필요합니다. Matter over Wi-Fi는 보더 라우터가 필요 없지만 Wi-Fi를 사용하고 대체로 전력을 더 씁니다.' },
+          { q: '오픈 소스 Matter 컨트롤러가 있습니까?', a: '있습니다. Home Assistant는 Matter Server(Apache 2.0)를 통해 Matter 컨트롤러로 작동하고, openHAB은 Matter 바인딩을 제공합니다. 두 경우 모두 Thread 기기에는 Thread 보더 라우터가 필요합니다.' },
+        ],
+      },
+      sources: {
+        id: 'sources',
+        title: '출처',
+        items: [
+          '[Home Assistant: Matter](https://www.home-assistant.io/integrations/matter/)',
+          '[Home Assistant: Matter connectivity](https://www.home-assistant.io/connectivity/matter/)',
+          '[Google Home Developers: Connectivity](https://developers.home.google.com/apis/ios/connectivity)',
+          '[CSA: Matter 1.6 announcement](https://csa-iot.org/newsroom/matter-1-6-enables-more-intuitive-setup-multi-ecosystem-experiences-and-context-driven-control/)',
+          '[Home Assistant Matter Server changelog](https://github.com/home-assistant/addons/blob/master/matter_server/CHANGELOG.md)',
+          '[openHAB: Matter binding](https://www.openhab.org/addons/bindings/matter/)',
+          '[matter-smarthome.de: What is a Matter controller?](https://matter-smarthome.de/en/know-how/what-is-a-matter-controller/)',
         ],
       },
       relatedReading: {
@@ -938,31 +1116,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       datePublished: '2026-06-04',
-      dateModified: '2026-09-02',
+      dateModified: '2026-12-13',
       about: [{ '@type': 'Thing', name: 'Matter' }, { '@type': 'Thing', name: 'Thread' }, { '@type': 'Thing', name: '로컬 제어' }, { '@type': 'Thing', name: 'Home Assistant' }],
       'proficiencyLevel': 'Intermediate',
       speakable: { '@type': 'SpeakableSpecification', cssSelector: ['.article-intro', '.key-takeaways'] },
-    },
-    faqSchema: {
-      '@context': 'https://schema.org',
-      '@type': 'FAQPage',
-      inLanguage: 'ko',
-      mainEntity: [
-        { '@type': 'Question', name: 'Matter는 항상 로컬입니까?', acceptedAnswer: { '@type': 'Answer', text: 'Matter는 로컬 제어를 위해 설계되었지만, 설정이 로컬로 유지되는지 여부는 컨트롤러와 커미셔닝에 따라 달라집니다. Home Assistant와 같은 로컬 컨트롤러에 페어링하면 제어가 네트워크 내에 유지됩니다.' } },
-        { '@type': 'Question', name: 'Thread 보더 라우터가 필요합니까?', acceptedAnswer: { '@type': 'Answer', text: 'Thread 기반 Matter 기기에만 필요합니다. Thread 보더 라우터는 해당 기기를 IP 네트워크에 브리징하며 일부 허브와 스피커에 내장되어 있습니다. Matter-over-Wi-Fi 기기에는 필요하지 않습니다.' } },
-        { '@type': 'Question', name: '제조사 앱을 피할 수 있습니까?', acceptedAnswer: { '@type': 'Answer', text: '대체로 가능합니다. Matter 커미셔닝으로 Home Assistant와 같은 로컬 컨트롤러에 기기를 직접 페어링하고 제조사 앱 없이 제어할 수 있습니다.' } },
-        { '@type': 'Question', name: 'Matter는 Home Assistant에서 작동합니까?', acceptedAnswer: { '@type': 'Answer', text: '예. Home Assistant는 Matter 통합을 포함하며 제조사 클라우드 없이 로컬 Matter 컨트롤러 역할을 할 수 있습니다.' } },
-        { '@type': 'Question', name: 'Matter의 Joint Fabric이란 무엇입니까?', acceptedAnswer: { '@type': 'Answer', text: 'Joint Fabric은 Matter 1.6(2026년 6월 출시)의 기능으로, 사용자가 승인한 여러 컨트롤러가 동일한 공유 네트워크를 함께 관리할 수 있게 합니다. 기존 멀티-어드민 기능 위에 구축되었습니다.' } },
-      ],
     },
   },
 
   fr: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-06-04',
-    dateModified: '2026-09-02',
-    next_refresh_due: '2027-03-02',
+    dateModified: '2026-12-13',
+    next_refresh_due: '2027-06-13',
     theme: 'Local-First Smart Home',
+    designSkin: 'hub',
     heroImage: '/images/matter-local-control-guide-overview-hero-fr.webp',
     title: 'Matter et Contrôle Local : Une Maison Connectée Indépendante d\'Internet (2026)',
     seoTitle: 'Matter Contrôle Local 2026 : Maison Connectée sans Cloud',
@@ -977,6 +1144,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     audience: 'Utilisateurs construisant une configuration Matter indépendante d\'internet',
     primaryTerm: 'Matter local control',
     targetKeywords: [
+      'automatisations matter sans internet',
+      'matter home assistant',
+      'contrôleur matter',
       'matter contrôle local sans cloud',
       'matter thread local',
       'matter home assistant local',
@@ -997,12 +1167,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Évitez les ponts cloud pour garder le contrôle indépendant d\'internet',
           'Certains appareils ajoutent des fonctions cloud optionnelles que vous pouvez ignorer',
         ],
-        updatedDate: '2026-06',
+        updatedDate: '2026-12',
       },
     },
     toc: [
       { label: 'En bref', anchor: 'tldr' },
       { label: 'Matter signifie-t-il local ?', anchor: 'matter-local' },
+      { label: 'Qu’est-ce qu’un contrôleur Matter ?', anchor: 'matter-controller' },
+      { label: 'Matter fonctionne-t-il sans internet ?', anchor: 'offline' },
       { label: 'Routeurs de bordure Thread', anchor: 'border-routers' },
       { label: 'Appairage uniquement local', anchor: 'commissioning' },
       { label: 'Éviter les ponts cloud', anchor: 'avoid-bridges' },
@@ -1038,6 +1210,30 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Pour le contexte du protocole, voir [les protocoles de la maison connectée expliqués](/fr/smart-home/smart-home-protocols-explained).',
         ],
       },
+      matterController: {
+        id: 'matter-controller',
+        title: 'Qu’est-ce qu’un contrôleur Matter ?',
+        content:
+          '**Un contrôleur Matter est le hub ou l’application qui ajoute les appareils Matter à votre réseau et les pilote.** Sans lui, impossible de commander un appareil Matter depuis votre téléphone ou par des automatisations.',
+        items: [
+          'Exemples : Home Assistant avec son application Matter Server, Apple HomePod et Apple TV, Google Nest Hub, plusieurs modèles Amazon Echo et les hubs SmartThings.',
+          'Parmi les solutions open source : Home Assistant (son Matter Server est sous licence Apache 2.0) et le binding Matter d’openHAB.',
+          'Un pont Matter n’est pas un contrôleur : il relaie vers Matter d’autres appareils, par exemple Zigbee, et a toujours besoin d’un contrôleur.',
+          'La fonction multi-administrateur de Matter permet à plusieurs contrôleurs de partager un appareil.',
+        ],
+      },
+      offline: {
+        id: 'offline',
+        title: 'Matter fonctionne-t-il sans internet ?',
+        content:
+          '**Pour le contrôle local, oui : un appareil appairé à un contrôleur local reste pilotable sans internet tant que votre réseau domestique fonctionne.** L’accès à distance et les fonctions cloud s’arrêtent.',
+        items: [
+          'Fonctionne : le pilotage direct depuis un contrôleur local comme Home Assistant et ses automatisations qui n’appellent aucun service cloud.',
+          'Google Home : si le hub est sur le réseau domestique mais coupé du cloud, les appareils Matter restent pilotables et les automatisations à déclencheur éligibles, déjà synchronisées, continuent de s’exécuter.',
+          'Dans ce même état, Google Home ne permet ni d’ajouter des appareils, ni de créer des automatisations, ni de piloter à distance.',
+          'Nécessitent en général internet : l’accès hors du domicile, les assistants vocaux cloud, les mises à jour de firmware et les fonctions cloud des fabricants.',
+        ],
+      },
       borderRouters: {
         id: 'border-routers',
         title: 'Routeurs de bordure Thread',
@@ -1053,10 +1249,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'commissioning',
         title: 'Appairage uniquement local',
         content:
-          '**Appairez les appareils Matter directement à votre contrôleur local pour que le contrôle reste sur votre réseau.** La fonction multi-admin de Matter permet à un appareil de rejoindre plus d\'un fabric, et Joint Fabric, introduit avec Matter 1.6 (juin 2026), formalise cela en permettant à plusieurs contrôleurs autorisés par l\'utilisateur de co-administrer le même réseau partagé — voir [Matter 1.6 expliqué](/fr/smart-home/matter-1-6-explained) pour le détail de cette évolution de la spécification.',
+          '**Appairez les appareils Matter directement à votre contrôleur local pour que le contrôle reste sur votre réseau.** La fonction multi-admin de Matter permet à un appareil de rejoindre plus d\'un fabric, et Joint Fabric, introduit avec Matter 1.6 (juin 2026), formalise cela en permettant à plusieurs contrôleurs autorisés par l\'utilisateur de co-administrer le même réseau partagé — voir [Matter 1.6 expliqué](/fr/smart-home/matter-1-6-explained) pour le détail de cette évolution de la spécification. L’application Matter Server de Home Assistant annonce la prise en charge de Matter 1.6.1 depuis la version 9.3.0. Cela ne signifie pas à lui seul que Joint Fabric ou l’appairage NFC fonctionnent avec vos appareils et votre écosystème, et PromptQuorum n’a testé ni l’un ni l’autre.',
         numberedItems: [
           'Ajoutez l\'intégration Matter dans votre contrôleur local (ex. Home Assistant).',
-          'Scannez le code QR/d\'appairage Matter de l\'appareil depuis le contrôleur — ou utilisez l\'appairage NFC si l\'appareil prend en charge la mise en service NFC de Matter 1.6.',
+          'Scannez le code QR/d\'appairage Matter de l\'appareil depuis le contrôleur — ou utilisez l\'appairage NFC si l\'appareil et votre contrôleur prennent en charge la mise en service NFC de Matter 1.6.',
           'Appairez-le à votre fabric local sur votre réseau.',
           'Vérifiez que le contrôle fonctionne avec l\'app du fabricant fermée.',
         ],
@@ -1067,7 +1263,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**Évitez les ponts cloud qui relaient le contrôle de l\'appareil via un serveur du fabricant, ce qui annule le fonctionnement local.** Préférez l\'appairage local direct et les contrôleurs locaux.',
         items: [
-          'Certains écosystèmes relient les appareils Matter via leur cloud — préférez plutôt un contrôleur local.',
+          'Une app de fabricant peut faire passer certaines fonctions par son cloud : pour ce qui doit fonctionner hors ligne, utilisez un contrôleur local.',
           'Gardez le routeur de bordure Thread et le contrôleur sur votre propre réseau.',
           'Testez que le contrôle survit à une coupure internet pour confirmer qu\'il est local.',
         ],
@@ -1076,11 +1272,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'ha-setup',
         title: 'Configuration avec Home Assistant',
         content:
-          '**Home Assistant agit comme contrôleur Matter local, vous appairez donc les appareils à lui et les contrôlez sans cloud du fabricant.** C\'est la voie la plus propre vers un Matter indépendant d\'internet.',
+          '**Home Assistant agit comme contrôleur Matter local, vous appairez donc les appareils à lui et les contrôlez sans cloud du fabricant.** C\'est une voie directe vers un Matter indépendant d\'internet.',
         items: [
           'Utilisez l\'intégration Matter de Home Assistant comme contrôleur — voir [Home Assistant : premiers pas](/fr/smart-home/home-assistant-getting-started).',
           'Appairez un routeur de bordure Thread pour que les appareils Thread rejoignent votre réseau.',
           'Pour la vue d\'ensemble locale, voir [le guide complet de la maison connectée locale](/fr/smart-home/local-smart-home-complete-guide).',
+          'La documentation de Home Assistant demande l’application Matter Server (prise en charge sur Home Assistant OS), un téléphone avec Bluetooth et l’application Companion pour ajouter de nouveaux appareils, ainsi qu’IPv6 activé sur le réseau (aucune connexion internet IPv6 nécessaire). Gardez contrôleur, routeur de bordure et appareils Wi-Fi sur le même réseau ou VLAN.',
         ],
       },
       haSetupTable: {
@@ -1104,7 +1301,23 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'Ai-je besoin d\'un routeur de bordure Thread ?', a: 'Seulement pour les appareils Matter basés sur Thread, qui utilisent le maillage Thread basse consommation. Un routeur de bordure Thread les relie à votre réseau IP et est intégré à certains hubs et enceintes. Les appareils Matter-sur-Wi-Fi n\'en ont pas besoin.' },
           { q: 'Puis-je éviter l\'app du fabricant ?', a: 'Souvent, oui. Avec l\'appairage de Matter, vous pouvez appairer un appareil directement à un contrôleur local comme Home Assistant et le contrôler sans l\'app du fabricant. La configuration initiale peut utiliser l\'app, mais le contrôle continu peut être local.' },
           { q: 'Matter fonctionne-t-il avec Home Assistant ?', a: 'Oui. Home Assistant inclut une intégration Matter et peut agir comme contrôleur Matter local, appairant les appareils à votre fabric local et les contrôlant sans cloud du fabricant.' },
-          { q: 'Qu\'est-ce que Joint Fabric dans Matter ?', a: 'Joint Fabric, ajouté avec Matter 1.6 (juin 2026), permet à plusieurs contrôleurs autorisés par l\'utilisateur de co-administrer formellement le même réseau Matter partagé — par exemple, un contrôleur local comme Home Assistant et une app du fabricant peuvent gérer un appareil ensemble sans que l\'un prenne le pas sur le fabric de l\'autre. Cette fonction s\'appuie sur la capacité multi-admin existante de Matter plutôt que de la remplacer.' },
+          { q: 'Qu\'est-ce que Joint Fabric dans Matter ?', a: 'Joint Fabric, ajouté avec Matter 1.6 (juin 2026), permet à plusieurs contrôleurs autorisés par l\'utilisateur de co-administrer formellement le même réseau Matter partagé — ainsi des contrôleurs de fabricants différents peuvent gérer les mêmes appareils si chacun le prend en charge. Cette fonction s\'appuie sur la capacité multi-admin existante de Matter plutôt que de la remplacer.' },
+          { q: 'Les automatisations Matter fonctionnent-elles sans connexion internet ?', a: 'Cela dépend de l’endroit où l’automatisation s’exécute. Celles d’un contrôleur local comme Home Assistant continuent si elles n’utilisent que des appareils et services locaux. Google Home exécute localement les automatisations à déclencheur éligibles si elles ont été synchronisées avec le hub avant la coupure.' },
+          { q: 'Quelle différence entre Matter sur Thread et Matter sur Wi-Fi ?', a: 'Matter est le langage commun des appareils ; Thread et Wi-Fi sont des réseaux qui le transportent. Thread est un maillage basse consommation, adapté aux appareils sur batterie, qui exige un routeur de bordure. Matter sur Wi-Fi s’en passe, mais utilise votre Wi-Fi et consomme généralement plus.' },
+          { q: 'Existe-t-il un contrôleur Matter open source ?', a: 'Oui. Home Assistant fait office de contrôleur Matter grâce à son Matter Server (Apache 2.0), et openHAB propose un binding Matter. Dans les deux cas, les appareils Thread ont besoin d’un routeur de bordure Thread.' },
+        ],
+      },
+      sources: {
+        id: 'sources',
+        title: 'Sources',
+        items: [
+          '[Home Assistant: Matter](https://www.home-assistant.io/integrations/matter/)',
+          '[Home Assistant: Matter connectivity](https://www.home-assistant.io/connectivity/matter/)',
+          '[Google Home Developers: Connectivity](https://developers.home.google.com/apis/ios/connectivity)',
+          '[CSA: Matter 1.6 announcement](https://csa-iot.org/newsroom/matter-1-6-enables-more-intuitive-setup-multi-ecosystem-experiences-and-context-driven-control/)',
+          '[Home Assistant Matter Server changelog](https://github.com/home-assistant/addons/blob/master/matter_server/CHANGELOG.md)',
+          '[openHAB: Matter binding](https://www.openhab.org/addons/bindings/matter/)',
+          '[matter-smarthome.de: What is a Matter controller?](https://matter-smarthome.de/en/know-how/what-is-a-matter-controller/)',
         ],
       },
       relatedReading: {
@@ -1129,31 +1342,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       datePublished: '2026-06-04',
-      dateModified: '2026-09-02',
+      dateModified: '2026-12-13',
       about: [{ '@type': 'Thing', name: 'Matter' }, { '@type': 'Thing', name: 'Thread' }, { '@type': 'Thing', name: 'Contrôle local' }, { '@type': 'Thing', name: 'Home Assistant' }],
       'proficiencyLevel': 'Intermediate',
       speakable: { '@type': 'SpeakableSpecification', cssSelector: ['.article-intro', '.key-takeaways'] },
-    },
-    faqSchema: {
-      '@context': 'https://schema.org',
-      '@type': 'FAQPage',
-      inLanguage: 'fr',
-      mainEntity: [
-        { '@type': 'Question', name: 'Matter est-il toujours local ?', acceptedAnswer: { '@type': 'Answer', text: 'Matter est conçu pour le contrôle local, mais le fait que votre configuration reste locale dépend du contrôleur et de l\'appairage. Appairer à un contrôleur local comme Home Assistant garde le contrôle sur votre réseau.' } },
-        { '@type': 'Question', name: 'Ai-je besoin d\'un routeur de bordure Thread ?', acceptedAnswer: { '@type': 'Answer', text: 'Seulement pour les appareils Matter basés sur Thread. Un routeur de bordure Thread les relie à votre réseau IP et est intégré à certains hubs et enceintes. Les appareils Matter-sur-Wi-Fi n\'en ont pas besoin.' } },
-        { '@type': 'Question', name: 'Puis-je éviter l\'app du fabricant ?', acceptedAnswer: { '@type': 'Answer', text: 'Souvent, oui. Avec l\'appairage de Matter, vous pouvez appairer un appareil directement à un contrôleur local comme Home Assistant et le contrôler sans l\'app du fabricant.' } },
-        { '@type': 'Question', name: 'Matter fonctionne-t-il avec Home Assistant ?', acceptedAnswer: { '@type': 'Answer', text: 'Oui. Home Assistant inclut une intégration Matter et peut agir comme contrôleur Matter local sans cloud du fabricant.' } },
-        { '@type': 'Question', name: 'Qu\'est-ce que Joint Fabric dans Matter ?', acceptedAnswer: { '@type': 'Answer', text: 'Joint Fabric, ajouté avec Matter 1.6 (juin 2026), permet à plusieurs contrôleurs autorisés de co-administrer le même réseau partagé, en s\'appuyant sur la capacité multi-admin existante de Matter.' } },
-      ],
     },
   },
 
   ja: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-06-04',
-    dateModified: '2026-09-02',
-    next_refresh_due: '2027-03-02',
+    dateModified: '2026-12-13',
+    next_refresh_due: '2027-06-13',
     theme: 'Local-First Smart Home',
+    designSkin: 'hub',
     heroImage: '/images/matter-local-control-guide-overview-hero-ja.webp',
     title: 'Matter とローカル制御：インターネットに依存しないスマートホーム（2026）',
     seoTitle: 'Matter ローカル制御 2026：クラウド不要のスマートホーム',
@@ -1168,6 +1370,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     audience: 'インターネットに依存しない Matter 構成を作るユーザー',
     primaryTerm: 'Matter local control',
     targetKeywords: [
+      'matter インターネットなし',
+      'matterコントローラーとは',
+      'matter over thread',
       'matter ローカル制御 クラウド不要',
       'matter thread ローカル',
       'matter home assistant ローカル',
@@ -1188,12 +1393,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '制御をインターネット非依存に保つため、クラウドブリッジを避ける',
           '一部の機器は省略できる任意のクラウド機能を追加する',
         ],
-        updatedDate: '2026-06',
+        updatedDate: '2026-12',
       },
     },
     toc: [
       { label: '要点まとめ', anchor: 'tldr' },
       { label: 'Matter はローカルを意味するか', anchor: 'matter-local' },
+      { label: 'Matterコントローラーとは？', anchor: 'matter-controller' },
+      { label: 'Matterはインターネットなしで使える？', anchor: 'offline' },
       { label: 'Thread ボーダールーター', anchor: 'border-routers' },
       { label: 'ローカルのみのコミッショニング', anchor: 'commissioning' },
       { label: 'クラウドブリッジの回避', anchor: 'avoid-bridges' },
@@ -1229,6 +1436,30 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'プロトコルの背景は[スマートホームのプロトコル解説](/ja/smart-home/smart-home-protocols-explained)を参照。',
         ],
       },
+      matterController: {
+        id: 'matter-controller',
+        title: 'Matterコントローラーとは？',
+        content:
+          '**Matterコントローラーは、Matter機器をネットワークに追加して操作するハブまたはアプリです。** コントローラーがなければ、スマートフォンや自動化からMatter機器を操作できません。',
+        items: [
+          '例：Matter Serverアプリを使うHome Assistant、Apple HomePodとApple TV、Google Nest Hub、一部のAmazon Echo、SmartThingsハブ。',
+          'オープンソースの選択肢には、Home Assistant（Matter ServerはApache 2.0ライセンス）とopenHABのMatterバインディングがあります。',
+          'Matterブリッジはコントローラーではありません。Zigbee機器などをMatterに橋渡しするもので、別途コントローラーが必要です。',
+          'Matterのマルチアドミン機能により、複数のコントローラーで1台の機器を共有できます。',
+        ],
+      },
+      offline: {
+        id: 'offline',
+        title: 'Matterはインターネットなしで使える？',
+        content:
+          '**ローカル制御は使えます。ローカルコントローラーに登録した機器は、家庭内ネットワークが動いていれば、インターネットが切れても操作できます。** 外出先からの操作やクラウド機能は止まります。',
+        items: [
+          '使える：Home Assistantなどのローカルコントローラーからの直接操作と、クラウドサービスを呼び出さない自動化。',
+          'Google Home：ハブが家庭内ネットワークにありクラウドから切断されている場合、Matter機器は操作でき、対象となる同期済みのトリガー型自動化は実行されます。',
+          '同じ状態では、Google Homeで機器の追加、自動化の作成、遠隔操作はできません。',
+          '通常はインターネットが必要：外出先からのアクセス、クラウド型の音声アシスタント、ファームウェア更新、メーカーのクラウド機能。',
+        ],
+      },
       borderRouters: {
         id: 'border-routers',
         title: 'Thread ボーダールーター',
@@ -1244,10 +1475,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'commissioning',
         title: 'ローカルのみのコミッショニング',
         content:
-          '**制御がネットワーク上にとどまるよう、Matter 機器を直接ローカルコントローラーにコミッショニングしましょう。** Matter のマルチアドミン機能は、機器が複数のファブリックに参加することを可能にします。さらに Matter 1.6（2026年6月リリース）の Joint Fabric は、複数のユーザー承認済みコントローラーが同じ共有ネットワークを正式に共同管理できるようにする機能です——仕様変更の詳細は[Matter 1.6 解説](/ja/smart-home/matter-1-6-explained)を参照してください。',
+          '**制御がネットワーク上にとどまるよう、Matter 機器を直接ローカルコントローラーにコミッショニングしましょう。** Matter のマルチアドミン機能は、機器が複数のファブリックに参加することを可能にします。さらに Matter 1.6（2026年6月リリース）の Joint Fabric は、複数のユーザー承認済みコントローラーが同じ共有ネットワークを正式に共同管理できるようにする機能です——仕様変更の詳細は[Matter 1.6 解説](/ja/smart-home/matter-1-6-explained)を参照してください。 Home AssistantのMatter Serverアプリは、バージョン9.3.0以降でMatter 1.6.1への対応を掲げています。ただし、それだけでJoint FabricやNFCでの登録がお使いの機器とエコシステムで動くとは限りません。PromptQuorumはいずれも検証していません。',
         numberedItems: [
           'ローカルコントローラー（例：Home Assistant）に Matter 統合を追加します。',
-          'コントローラーから機器の Matter QR／ペアリングコードをスキャンします——機器が Matter 1.6 の NFC ベースのコミッショニングに対応していれば、NFC タップでのペアリングも使えます。',
+          'コントローラーから機器の Matter QR／ペアリングコードをスキャンします——機器とコントローラーの両方が Matter 1.6 の NFC ベースのコミッショニングに対応していれば、NFC タップでのペアリングも使えます。',
           'ネットワーク上の自分のローカルファブリックにコミッショニングします。',
           'メーカーのアプリを閉じた状態で制御が機能することを確認します。',
         ],
@@ -1258,7 +1489,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**機器の制御をメーカーのサーバー経由で中継するクラウドブリッジは、ローカル動作を台無しにするので避けましょう。** 直接のローカルコミッショニングとローカルコントローラーを優先します。',
         items: [
-          '一部のエコシステムは Matter 機器を自社クラウド経由で橋渡しします——代わりにローカルコントローラーを優先しましょう。',
+          'メーカーのアプリは一部の機能を自社クラウド経由にすることがあります。オフラインで動かしたい操作にはローカルコントローラーを使ってください。',
           'Thread ボーダールーターとコントローラーを自分のネットワーク上に保ちます。',
           'インターネット障害でも制御が生き残るかをテストし、ローカルであることを確認します。',
         ],
@@ -1267,11 +1498,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'ha-setup',
         title: 'Home Assistant での構成',
         content:
-          '**Home Assistant はローカル Matter コントローラーとして機能するため、機器をそれにコミッショニングし、メーカーのクラウドなしで制御します。** これがインターネット非依存の Matter への最もすっきりした道です。',
+          '**Home Assistant はローカル Matter コントローラーとして機能するため、機器をそれにコミッショニングし、メーカーのクラウドなしで制御します。** これはインターネット非依存の Matter への直接的な方法です。',
         items: [
           'Home Assistant の Matter 統合をコントローラーとして使う——[Home Assistant 入門](/ja/smart-home/home-assistant-getting-started)を参照。',
           'Thread ボーダールーターを接続し、Thread 機器をネットワークに参加させます。',
           'ローカルの全体像は[ローカルスマートホーム完全ガイド](/ja/smart-home/local-smart-home-complete-guide)を参照。',
+          'Home Assistantのドキュメントでは、Matter Serverアプリ（Home Assistant OSで対応）、新しい機器を追加するためのBluetooth搭載スマートフォンとCompanionアプリ、ネットワークでのIPv6有効化（IPv6のインターネット接続は不要）が求められます。コントローラー、ボーダールーター、Wi-Fi機器は同じネットワークまたはVLANに置いてください。',
         ],
       },
       haSetupTable: {
@@ -1295,7 +1527,23 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'Thread ボーダールーターは必要ですか？', a: '低消費電力の Thread メッシュを使う Thread ベースの Matter 機器の場合だけです。Thread ボーダールーターはそれらを IP ネットワークに橋渡しし、一部のハブやスピーカーに内蔵されています。Matter-over-Wi-Fi 機器には不要です。' },
           { q: 'メーカーのアプリを避けられますか？', a: 'たいてい避けられます。Matter のコミッショニングで、機器を Home Assistant のようなローカルコントローラーに直接接続し、メーカーのアプリなしで制御できます。初期設定でアプリを使う場合もありますが、日々の制御はローカルにできます。' },
           { q: 'Matter は Home Assistant で動きますか？', a: 'はい。Home Assistant は Matter 統合を備え、ローカル Matter コントローラーとして機能し、機器を自分のローカルファブリックにコミッショニングしてメーカーのクラウドなしで制御できます。' },
-          { q: 'Matter の Joint Fabric とは何ですか？', a: 'Joint Fabric は Matter 1.6（2026年6月リリース）で追加された機能で、複数のユーザー承認済みコントローラーが同じ共有 Matter ネットワークを正式に共同管理できるようにします。例えば、Home Assistant のようなローカルコントローラーとメーカーのアプリが、互いのファブリックを奪い合うことなく同じ機器を管理できます。既存のマルチアドミン機能を置き換えるのではなく、その上に構築されています。' },
+          { q: 'Matter の Joint Fabric とは何ですか？', a: 'Joint Fabric は Matter 1.6（2026年6月リリース）で追加された機能で、複数のユーザー承認済みコントローラーが同じ共有 Matter ネットワークを正式に共同管理できるようにします。そのため、各コントローラーが対応していれば、異なるメーカーのコントローラーが同じ機器を管理できます。既存のマルチアドミン機能を置き換えるのではなく、その上に構築されています。' },
+          { q: 'Matterの自動化はインターネット接続なしで動きますか？', a: '自動化がどこで実行されるかによります。Home Assistantなどのローカルコントローラー上の自動化は、ローカルの機器とサービスだけを使う場合は動き続けます。Google Homeは、切断前にハブへ同期された対象のトリガー型自動化をローカルで実行します。' },
+          { q: 'Matter over ThreadとMatter over Wi-Fiの違いは何ですか？', a: 'Matterは機器の共通言語で、ThreadとWi-Fiはそれを運ぶネットワークです。Threadは低消費電力のメッシュで電池式機器に向き、ボーダールーターが必要です。Matter over Wi-Fiは不要ですが、Wi-Fiを使い、消費電力は一般に大きくなります。' },
+          { q: 'オープンソースのMatterコントローラーはありますか？', a: 'あります。Home AssistantはMatter Server（Apache 2.0）でMatterコントローラーとして動作し、openHABにはMatterバインディングがあります。どちらもThread機器にはThreadボーダールーターが必要です。' },
+        ],
+      },
+      sources: {
+        id: 'sources',
+        title: '出典',
+        items: [
+          '[Home Assistant: Matter](https://www.home-assistant.io/integrations/matter/)',
+          '[Home Assistant: Matter connectivity](https://www.home-assistant.io/connectivity/matter/)',
+          '[Google Home Developers: Connectivity](https://developers.home.google.com/apis/ios/connectivity)',
+          '[CSA: Matter 1.6 announcement](https://csa-iot.org/newsroom/matter-1-6-enables-more-intuitive-setup-multi-ecosystem-experiences-and-context-driven-control/)',
+          '[Home Assistant Matter Server changelog](https://github.com/home-assistant/addons/blob/master/matter_server/CHANGELOG.md)',
+          '[openHAB: Matter binding](https://www.openhab.org/addons/bindings/matter/)',
+          '[matter-smarthome.de: What is a Matter controller?](https://matter-smarthome.de/en/know-how/what-is-a-matter-controller/)',
         ],
       },
       relatedReading: {
@@ -1320,31 +1568,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       author: { '@type': 'Organization', name: 'PromptQuorum' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       datePublished: '2026-06-04',
-      dateModified: '2026-09-02',
+      dateModified: '2026-12-13',
       about: [{ '@type': 'Thing', name: 'Matter' }, { '@type': 'Thing', name: 'Thread' }, { '@type': 'Thing', name: 'ローカル制御' }, { '@type': 'Thing', name: 'Home Assistant' }],
       'proficiencyLevel': 'Intermediate',
       speakable: { '@type': 'SpeakableSpecification', cssSelector: ['.article-intro', '.key-takeaways'] },
-    },
-    faqSchema: {
-      '@context': 'https://schema.org',
-      '@type': 'FAQPage',
-      inLanguage: 'ja',
-      mainEntity: [
-        { '@type': 'Question', name: 'Matter は常にローカルですか？', acceptedAnswer: { '@type': 'Answer', text: 'Matter はローカル制御向けに設計されていますが、構成がローカルにとどまるかはコントローラーとコミッショニング次第です。Home Assistant のようなローカルコントローラーに接続すれば制御はネットワーク上にとどまります。' } },
-        { '@type': 'Question', name: 'Thread ボーダールーターは必要ですか？', acceptedAnswer: { '@type': 'Answer', text: 'Thread ベースの Matter 機器の場合だけです。Thread ボーダールーターはそれらを IP ネットワークに橋渡しし、一部のハブやスピーカーに内蔵されています。Matter-over-Wi-Fi 機器には不要です。' } },
-        { '@type': 'Question', name: 'メーカーのアプリを避けられますか？', acceptedAnswer: { '@type': 'Answer', text: 'たいてい避けられます。Matter のコミッショニングで、機器を Home Assistant のようなローカルコントローラーに直接接続し、メーカーのアプリなしで制御できます。' } },
-        { '@type': 'Question', name: 'Matter は Home Assistant で動きますか？', acceptedAnswer: { '@type': 'Answer', text: 'はい。Home Assistant は Matter 統合を備え、メーカーのクラウドなしでローカル Matter コントローラーとして機能します。' } },
-        { '@type': 'Question', name: 'Matter の Joint Fabric とは何ですか？', acceptedAnswer: { '@type': 'Answer', text: 'Joint Fabric は Matter 1.6（2026年6月リリース）の機能で、複数のユーザー承認済みコントローラーが同じ共有ネットワークを共同管理できるようにします。既存のマルチアドミン機能の上に構築されています。' } },
-      ],
     },
   },
 
   pt: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-06-04',
-    dateModified: '2026-09-02',
-    next_refresh_due: '2027-03-02',
+    dateModified: '2026-12-13',
+    next_refresh_due: '2027-06-13',
     theme: 'Local-First Smart Home',
+    designSkin: 'hub',
     heroImage: '/images/matter-local-control-guide-overview-hero-pt.webp',
     title: 'Matter e Controle Local: Uma Casa Inteligente Independente da Internet (2026)',
     seoTitle: 'Matter Controle Local 2026: Casa Inteligente sem Nuvem',
@@ -1379,12 +1616,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Evite pontes na nuvem para manter o controle independente da internet',
           'Alguns dispositivos adicionam recursos na nuvem opcionais que você pode pular',
         ],
-        updatedDate: '2026-06',
+        updatedDate: '2026-12',
       },
     },
     toc: [
       { label: 'Resumo', anchor: 'tldr' },
       { label: 'Matter significa local?', anchor: 'matter-local' },
+      { label: 'O que é um controlador Matter?', anchor: 'matter-controller' },
+      { label: 'O Matter funciona sem internet?', anchor: 'offline' },
       { label: 'Roteadores de borda Thread', anchor: 'border-routers' },
       { label: 'Emparelhamento somente-local', anchor: 'commissioning' },
       { label: 'Evitar pontes na nuvem', anchor: 'avoid-bridges' },
@@ -1420,6 +1659,30 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Para o contexto do protocolo, veja [protocolos da casa inteligente explicados](/pt/smart-home/smart-home-protocols-explained).',
         ],
       },
+      matterController: {
+        id: 'matter-controller',
+        title: 'O que é um controlador Matter?',
+        content:
+          '**Um controlador Matter é o hub ou app que adiciona dispositivos Matter à sua rede e os opera.** Sem ele, não dá para controlar um dispositivo Matter pelo celular nem por automações.',
+        items: [
+          'Exemplos: Home Assistant com o app Matter Server, Apple HomePod e Apple TV, Google Nest Hub, vários modelos de Amazon Echo e hubs SmartThings.',
+          'Entre as opções de código aberto estão o Home Assistant (o Matter Server usa licença Apache 2.0) e o binding Matter do openHAB.',
+          'Uma ponte Matter não é um controlador: ela leva outros dispositivos, como os Zigbee, para o Matter e continua precisando de um controlador.',
+          'Com o recurso multiadministrador do Matter, vários controladores podem compartilhar um dispositivo.',
+        ],
+      },
+      offline: {
+        id: 'offline',
+        title: 'O Matter funciona sem internet?',
+        content:
+          '**Para controle local, sim: um dispositivo vinculado a um controlador local pode ser operado sem internet enquanto sua rede doméstica estiver ativa.** O acesso remoto e os recursos em nuvem param.',
+        items: [
+          'Funciona: o controle direto por um controlador local como o Home Assistant e suas automações que não chamam serviços em nuvem.',
+          'Google Home: se o hub está na rede doméstica, mas sem conexão com a nuvem, os dispositivos Matter continuam controláveis e as automações com gatilho elegíveis, já sincronizadas, seguem rodando.',
+          'Nesse estado, o Google Home não permite adicionar dispositivos, criar automações nem controlar remotamente.',
+          'Em geral precisa de internet: acesso de fora de casa, assistentes de voz em nuvem, atualizações de firmware e recursos em nuvem do fabricante.',
+        ],
+      },
       borderRouters: {
         id: 'border-routers',
         title: 'Roteadores de borda Thread',
@@ -1435,10 +1698,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'commissioning',
         title: 'Emparelhamento somente-local',
         content:
-          '**Emparelhe os dispositivos Matter diretamente ao seu controlador local para que o controle fique na sua rede.** O recurso multi-admin do Matter permite que um dispositivo entre em mais de um fabric, e o Joint Fabric do Matter 1.6 (lançado em junho de 2026) formaliza isso, permitindo que vários controladores autorizados pelo usuário administrem juntos a mesma rede compartilhada — veja [Matter 1.6 explicado](/pt/smart-home/matter-1-6-explained) para a mudança completa na especificação.',
+          '**Emparelhe os dispositivos Matter diretamente ao seu controlador local para que o controle fique na sua rede.** O recurso multi-admin do Matter permite que um dispositivo entre em mais de um fabric, e o Joint Fabric do Matter 1.6 (lançado em junho de 2026) formaliza isso, permitindo que vários controladores autorizados pelo usuário administrem juntos a mesma rede compartilhada — veja [Matter 1.6 explicado](/pt/smart-home/matter-1-6-explained) para a mudança completa na especificação. O app Matter Server do Home Assistant lista suporte ao Matter 1.6.1 desde a versão 9.3.0. Isso por si só não significa que o Joint Fabric ou a vinculação por NFC funcionem com seus dispositivos e seu ecossistema, e a PromptQuorum não testou nenhum dos dois.',
         numberedItems: [
           'Adicione a integração Matter no seu controlador local (ex.: Home Assistant).',
-          'Escaneie o código QR/de emparelhamento Matter do dispositivo a partir do controlador — ou use o emparelhamento por NFC se o dispositivo suportar a comissão via NFC do Matter 1.6.',
+          'Escaneie o código QR/de emparelhamento Matter do dispositivo a partir do controlador — ou use o emparelhamento por NFC se o dispositivo e o seu controlador suportarem a comissão via NFC do Matter 1.6.',
           'Emparelhe-o ao seu fabric local na sua rede.',
           'Verifique se o controle funciona com o app do fabricante fechado.',
         ],
@@ -1449,7 +1712,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**Evite pontes na nuvem que retransmitem o controle do dispositivo por um servidor do fabricante, o que anula a operação local.** Prefira o emparelhamento local direto e os controladores locais.',
         items: [
-          'Alguns ecossistemas ligam os dispositivos Matter pela nuvem deles — prefira um controlador local.',
+          'Um app do fabricante pode enviar alguns recursos pela nuvem dele: use um controlador local para o que precisa funcionar offline.',
           'Mantenha o roteador de borda Thread e o controlador na sua própria rede.',
           'Teste se o controle sobrevive a uma queda de internet para confirmar que é local.',
         ],
@@ -1458,11 +1721,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'ha-setup',
         title: 'Configuração com Home Assistant',
         content:
-          '**O Home Assistant atua como controlador Matter local, então você emparelha os dispositivos a ele e os controla sem a nuvem do fabricante.** É o caminho mais limpo para um Matter independente da internet.',
+          '**O Home Assistant atua como controlador Matter local, então você emparelha os dispositivos a ele e os controla sem a nuvem do fabricante.** É um caminho direto para um Matter independente da internet.',
         items: [
           'Use a integração Matter do Home Assistant como seu controlador — veja [Home Assistant: primeiros passos](/pt/smart-home/home-assistant-getting-started).',
           'Pareie um roteador de borda Thread para que os dispositivos Thread entrem na sua rede.',
           'Para o panorama local completo, veja [o guia completo da casa inteligente local](/pt/smart-home/local-smart-home-complete-guide).',
+          'A documentação do Home Assistant pede o app Matter Server (compatível no Home Assistant OS), um celular com Bluetooth e o app Companion para adicionar novos dispositivos, além de IPv6 ativado na rede (não é preciso internet por IPv6). Mantenha controlador, roteador de borda e dispositivos Wi-Fi na mesma rede ou VLAN.',
         ],
       },
       haSetupTable: {
@@ -1486,7 +1750,23 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'Preciso de um roteador de borda Thread?', a: 'Apenas para os dispositivos Matter baseados em Thread, que usam a malha Thread de baixo consumo. Um roteador de borda Thread os liga à sua rede IP e vem integrado em alguns hubs e caixas de som. Dispositivos Matter-sobre-Wi-Fi não precisam de um.' },
           { q: 'Posso evitar o app do fabricante?', a: 'Muitas vezes, sim. Com o emparelhamento do Matter, você pode parear um dispositivo diretamente a um controlador local como o Home Assistant e controlá-lo sem o app do fabricante. A configuração inicial pode usar o app, mas o controle contínuo pode ser local.' },
           { q: 'O Matter funciona com o Home Assistant?', a: 'Sim. O Home Assistant inclui uma integração Matter e pode atuar como controlador Matter local, emparelhando os dispositivos ao seu fabric local e controlando-os sem a nuvem do fabricante.' },
-          { q: 'O que é o Joint Fabric no Matter?', a: 'O Joint Fabric, adicionado no Matter 1.6 (junho de 2026), permite que vários controladores autorizados pelo usuário administrem formalmente a mesma rede Matter compartilhada — por exemplo, um controlador local como o Home Assistant e um app do fabricante podem gerenciar um dispositivo juntos sem que um tome o fabric do outro. Ele se baseia no recurso multi-admin já existente do Matter, em vez de substituí-lo.' },
+          { q: 'O que é o Joint Fabric no Matter?', a: 'O Joint Fabric, adicionado no Matter 1.6 (junho de 2026), permite que vários controladores autorizados pelo usuário administrem formalmente a mesma rede Matter compartilhada — de modo que controladores de fabricantes diferentes podem gerenciar os mesmos dispositivos se cada um oferecer suporte. Ele se baseia no recurso multi-admin já existente do Matter, em vez de substituí-lo.' },
+          { q: 'As automações Matter funcionam sem conexão com a internet?', a: 'Depende de onde a automação roda. As de um controlador local como o Home Assistant continuam se usarem apenas dispositivos e serviços locais. O Google Home executa localmente as automações com gatilho elegíveis, se elas foram sincronizadas com o hub antes da queda.' },
+          { q: 'Qual é a diferença entre Matter sobre Thread e Matter sobre Wi-Fi?', a: 'Matter é a linguagem comum dos dispositivos; Thread e Wi-Fi são redes que a transportam. Thread é uma malha de baixo consumo, boa para aparelhos a bateria, e exige um roteador de borda. Matter sobre Wi-Fi dispensa o roteador, mas usa seu Wi-Fi e costuma gastar mais energia.' },
+          { q: 'Existe um controlador Matter de código aberto?', a: 'Sim. O Home Assistant atua como controlador Matter por meio do Matter Server (Apache 2.0), e o openHAB oferece um binding Matter. Nos dois casos, os dispositivos Thread precisam de um roteador de borda Thread.' },
+        ],
+      },
+      sources: {
+        id: 'sources',
+        title: 'Fontes',
+        items: [
+          '[Home Assistant: Matter](https://www.home-assistant.io/integrations/matter/)',
+          '[Home Assistant: Matter connectivity](https://www.home-assistant.io/connectivity/matter/)',
+          '[Google Home Developers: Connectivity](https://developers.home.google.com/apis/ios/connectivity)',
+          '[CSA: Matter 1.6 announcement](https://csa-iot.org/newsroom/matter-1-6-enables-more-intuitive-setup-multi-ecosystem-experiences-and-context-driven-control/)',
+          '[Home Assistant Matter Server changelog](https://github.com/home-assistant/addons/blob/master/matter_server/CHANGELOG.md)',
+          '[openHAB: Matter binding](https://www.openhab.org/addons/bindings/matter/)',
+          '[matter-smarthome.de: What is a Matter controller?](https://matter-smarthome.de/en/know-how/what-is-a-matter-controller/)',
         ],
       },
       relatedReading: {
@@ -1511,31 +1791,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       datePublished: '2026-06-04',
-      dateModified: '2026-09-02',
+      dateModified: '2026-12-13',
       about: [{ '@type': 'Thing', name: 'Matter' }, { '@type': 'Thing', name: 'Thread' }, { '@type': 'Thing', name: 'Controle local' }, { '@type': 'Thing', name: 'Home Assistant' }],
       'proficiencyLevel': 'Intermediate',
       speakable: { '@type': 'SpeakableSpecification', cssSelector: ['.article-intro', '.key-takeaways'] },
-    },
-    faqSchema: {
-      '@context': 'https://schema.org',
-      '@type': 'FAQPage',
-      inLanguage: 'pt-BR',
-      mainEntity: [
-        { '@type': 'Question', name: 'O Matter é sempre local?', acceptedAnswer: { '@type': 'Answer', text: 'O Matter é projetado para o controle local, mas se a sua configuração fica local depende do controlador e do emparelhamento. Parear a um controlador local como o Home Assistant mantém o controle na sua rede.' } },
-        { '@type': 'Question', name: 'Preciso de um roteador de borda Thread?', acceptedAnswer: { '@type': 'Answer', text: 'Apenas para os dispositivos Matter baseados em Thread. Um roteador de borda Thread os liga à sua rede IP e vem integrado em alguns hubs e caixas de som. Dispositivos Matter-sobre-Wi-Fi não precisam de um.' } },
-        { '@type': 'Question', name: 'Posso evitar o app do fabricante?', acceptedAnswer: { '@type': 'Answer', text: 'Muitas vezes, sim. Com o emparelhamento do Matter, você pode parear um dispositivo diretamente a um controlador local como o Home Assistant e controlá-lo sem o app do fabricante.' } },
-        { '@type': 'Question', name: 'O Matter funciona com o Home Assistant?', acceptedAnswer: { '@type': 'Answer', text: 'Sim. O Home Assistant inclui uma integração Matter e pode atuar como controlador Matter local sem a nuvem do fabricante.' } },
-        { '@type': 'Question', name: 'O que é o Joint Fabric no Matter?', acceptedAnswer: { '@type': 'Answer', text: 'O Joint Fabric, adicionado no Matter 1.6 (junho de 2026), permite que vários controladores autorizados administrem juntos a mesma rede compartilhada, com base no recurso multi-admin já existente do Matter.' } },
-      ],
     },
   },
 
   zh: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-06-04',
-    dateModified: '2026-09-02',
-    next_refresh_due: '2027-03-02',
+    dateModified: '2026-12-13',
+    next_refresh_due: '2027-06-13',
     theme: 'Local-First Smart Home',
+    designSkin: 'hub',
     heroImage: '/images/matter-local-control-guide-overview-hero-zh.webp',
     title: 'Matter 与本地控制：一个不依赖互联网的智能家居（2026）',
     seoTitle: 'Matter 本地控制 2026：无云端智能家居',
@@ -1570,12 +1839,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '避免云端网桥，以保持控制不依赖互联网',
           '有些设备会添加可跳过的可选云端功能',
         ],
-        updatedDate: '2026-06',
+        updatedDate: '2026-12',
       },
     },
     toc: [
       { label: '要点速览', anchor: 'tldr' },
       { label: 'Matter 是否意味着本地？', anchor: 'matter-local' },
+      { label: '什么是 Matter 控制器？', anchor: 'matter-controller' },
+      { label: 'Matter 断网后还能用吗？', anchor: 'offline' },
       { label: 'Thread 边界路由器', anchor: 'border-routers' },
       { label: '仅本地配网', anchor: 'commissioning' },
       { label: '避免云端网桥', anchor: 'avoid-bridges' },
@@ -1611,6 +1882,30 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '关于协议背景，参见[智能家居协议详解](/zh/smart-home/smart-home-protocols-explained)。',
         ],
       },
+      matterController: {
+        id: 'matter-controller',
+        title: '什么是 Matter 控制器？',
+        content:
+          '**Matter 控制器是把 Matter 设备加入网络并进行控制的中枢或应用。** 没有控制器，就无法用手机或自动化操作 Matter 设备。',
+        items: [
+          '示例：带 Matter Server 应用的 Home Assistant、Apple HomePod 与 Apple TV、Google Nest Hub、部分 Amazon Echo 机型以及 SmartThings 中枢。',
+          '开源方案包括 Home Assistant（其 Matter Server 采用 Apache 2.0 许可）和 openHAB 的 Matter 绑定。',
+          'Matter 桥接器不是控制器：它把 Zigbee 等其他设备接入 Matter，本身仍需要控制器。',
+          '借助 Matter 的多管理员功能，多个控制器可以共享同一设备。',
+        ],
+      },
+      offline: {
+        id: 'offline',
+        title: 'Matter 断网后还能用吗？',
+        content:
+          '**本地控制可以：只要家庭网络仍在运行，接入本地控制器的设备在断网时也能操作。** 远程访问和云功能会停止。',
+        items: [
+          '可用：通过 Home Assistant 等本地控制器直接控制，以及不调用云服务的自动化。',
+          'Google Home：如果中枢在家庭网络中但与云端断开，仍可控制 Matter 设备，符合条件且已同步的触发式自动化继续运行。',
+          '在同一状态下，Google Home 无法添加设备、创建自动化或远程控制。',
+          '通常需要联网：在外远程访问、云端语音助手、固件更新以及厂商云功能。',
+        ],
+      },
       borderRouters: {
         id: 'border-routers',
         title: 'Thread 边界路由器',
@@ -1626,10 +1921,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'commissioning',
         title: '仅本地配网',
         content:
-          '**把 Matter 设备直接配网到你的本地控制器，让控制保留在你的网络上。** Matter 的多管理员特性允许一台设备加入多个 fabric，Matter 1.6（2026年6月发布）的 Joint Fabric 将其正式化，允许多个经用户授权的控制器共同管理同一个共享网络——完整的规范变化参见[Matter 1.6 详解](/zh/smart-home/matter-1-6-explained)。',
+          '**把 Matter 设备直接配网到你的本地控制器，让控制保留在你的网络上。** Matter 的多管理员特性允许一台设备加入多个 fabric，Matter 1.6（2026年6月发布）的 Joint Fabric 将其正式化，允许多个经用户授权的控制器共同管理同一个共享网络——完整的规范变化参见[Matter 1.6 详解](/zh/smart-home/matter-1-6-explained)。 Home Assistant 的 Matter Server 应用自 9.3.0 版起标明支持 Matter 1.6.1。但仅凭这一点并不代表 Joint Fabric 或 NFC 配网能在你的设备和生态中使用，PromptQuorum 未测试过这两项功能。',
         numberedItems: [
           '在你的本地控制器（如 Home Assistant）中添加 Matter 集成。',
-          '从控制器扫描设备的 Matter 二维码/配对码——如果设备支持 Matter 1.6 的 NFC 配网，也可以使用 NFC 碰一碰配对。',
+          '从控制器扫描设备的 Matter 二维码/配对码——如果设备和控制器都支持 Matter 1.6 的 NFC 配网，也可以使用 NFC 碰一碰配对。',
           '把它配网到你网络上的本地 fabric。',
           '在关闭厂商应用的情况下验证控制是否正常。',
         ],
@@ -1640,7 +1935,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**避免那些把设备控制经由厂商服务器中转的云端网桥，它会破坏本地运行。** 优先采用直接的本地配网和本地控制器。',
         items: [
-          '有些生态经由其云端桥接 Matter 设备——请改用本地控制器。',
+          '厂商应用可能让部分功能经由其云端——必须离线可用的控制请交给本地控制器。',
           '把 Thread 边界路由器和控制器保留在你自己的网络上。',
           '测试控制能否在断网时仍然有效，以确认它是本地的。',
         ],
@@ -1649,11 +1944,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'ha-setup',
         title: '用 Home Assistant 配置',
         content:
-          '**Home Assistant 充当本地 Matter 控制器，因此你把设备配网到它，并在无厂商云端的情况下控制它们。** 这是通往不依赖互联网的 Matter 的最干净路径。',
+          '**Home Assistant 充当本地 Matter 控制器，因此你把设备配网到它，并在无厂商云端的情况下控制它们。** 这是实现不依赖互联网的 Matter 的直接途径。',
         items: [
           '把 Home Assistant 的 Matter 集成用作你的控制器——参见[Home Assistant 入门](/zh/smart-home/home-assistant-getting-started)。',
           '配对一个 Thread 边界路由器，让 Thread 设备加入你的网络。',
           '完整的本地全貌参见[本地智能家居完整指南](/zh/smart-home/local-smart-home-complete-guide)。',
+          'Home Assistant 文档要求：Matter Server 应用（在 Home Assistant OS 上受支持）、添加新设备所需的带蓝牙手机和 Companion 应用，以及网络上启用 IPv6（无需 IPv6 互联网连接）。控制器、边界路由器和 Wi-Fi 设备应位于同一网络或 VLAN。',
         ],
       },
       haSetupTable: {
@@ -1677,7 +1973,23 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: '我需要 Thread 边界路由器吗？', a: '只有基于 Thread 的 Matter 设备需要，它们使用低功耗的 Thread 网状网络。Thread 边界路由器把它们桥接到你的 IP 网络，并内置于部分中枢和音箱。Matter-over-Wi-Fi 设备则不需要。' },
           { q: '我能避开厂商应用吗？', a: '通常可以。借助 Matter 的配网，你可以把设备直接配对到像 Home Assistant 这样的本地控制器，并在没有厂商应用的情况下控制它。初次设置可能用到应用，但日常控制可以是本地的。' },
           { q: 'Matter 能与 Home Assistant 配合吗？', a: '能。Home Assistant 内置 Matter 集成，可充当本地 Matter 控制器，把设备配网到你的本地 fabric，并在无厂商云端的情况下控制它们。' },
-          { q: 'Matter 中的 Joint Fabric 是什么？', a: 'Joint Fabric 是 Matter 1.6（2026年6月发布）新增的功能，允许多个经用户授权的控制器正式共同管理同一个共享 Matter 网络——例如，像 Home Assistant 这样的本地控制器和厂商应用可以共同管理一台设备，而不会互相抢占对方的 fabric。它建立在 Matter 现有的多管理员能力之上，而不是取代它。' },
+          { q: 'Matter 中的 Joint Fabric 是什么？', a: 'Joint Fabric 是 Matter 1.6（2026年6月发布）新增的功能，允许多个经用户授权的控制器正式共同管理同一个共享 Matter 网络——因此只要各控制器都支持，不同厂商的控制器就能管理相同的设备。它建立在 Matter 现有的多管理员能力之上，而不是取代它。' },
+          { q: '没有互联网时 Matter 自动化还能运行吗？', a: '取决于自动化在哪里运行。Home Assistant 等本地控制器上的自动化，只要仅使用本地设备和服务就会继续运行。Google Home 会在本地执行断网前已同步到中枢、且符合条件的触发式自动化。' },
+          { q: 'Matter over Thread 和 Matter over Wi-Fi 有什么区别？', a: 'Matter 是设备的通用语言，Thread 和 Wi-Fi 是承载它的网络。Thread 是低功耗网状网络，适合电池设备，需要边界路由器。Matter over Wi-Fi 无需边界路由器，但占用你的 Wi-Fi，通常更耗电。' },
+          { q: '有开源的 Matter 控制器吗？', a: '有。Home Assistant 通过其 Matter Server（Apache 2.0）充当 Matter 控制器，openHAB 提供 Matter 绑定。两者的 Thread 设备都仍需要 Thread 边界路由器。' },
+        ],
+      },
+      sources: {
+        id: 'sources',
+        title: '来源',
+        items: [
+          '[Home Assistant: Matter](https://www.home-assistant.io/integrations/matter/)',
+          '[Home Assistant: Matter connectivity](https://www.home-assistant.io/connectivity/matter/)',
+          '[Google Home Developers: Connectivity](https://developers.home.google.com/apis/ios/connectivity)',
+          '[CSA: Matter 1.6 announcement](https://csa-iot.org/newsroom/matter-1-6-enables-more-intuitive-setup-multi-ecosystem-experiences-and-context-driven-control/)',
+          '[Home Assistant Matter Server changelog](https://github.com/home-assistant/addons/blob/master/matter_server/CHANGELOG.md)',
+          '[openHAB: Matter binding](https://www.openhab.org/addons/bindings/matter/)',
+          '[matter-smarthome.de: What is a Matter controller?](https://matter-smarthome.de/en/know-how/what-is-a-matter-controller/)',
         ],
       },
       relatedReading: {
@@ -1702,22 +2014,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       author: { '@type': 'Organization', name: 'PromptQuorum' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       datePublished: '2026-06-04',
-      dateModified: '2026-09-02',
+      dateModified: '2026-12-13',
       about: [{ '@type': 'Thing', name: 'Matter' }, { '@type': 'Thing', name: 'Thread' }, { '@type': 'Thing', name: '本地控制' }, { '@type': 'Thing', name: 'Home Assistant' }],
       'proficiencyLevel': 'Intermediate',
       speakable: { '@type': 'SpeakableSpecification', cssSelector: ['.article-intro', '.key-takeaways'] },
-    },
-    faqSchema: {
-      '@context': 'https://schema.org',
-      '@type': 'FAQPage',
-      inLanguage: 'zh',
-      mainEntity: [
-        { '@type': 'Question', name: 'Matter 总是本地的吗？', acceptedAnswer: { '@type': 'Answer', text: 'Matter 为本地控制而设计，但你的配置是否保持本地取决于控制器和配网方式。把设备配对到像 Home Assistant 这样的本地控制器能把控制保留在你的网络上。' } },
-        { '@type': 'Question', name: '我需要 Thread 边界路由器吗？', acceptedAnswer: { '@type': 'Answer', text: '只有基于 Thread 的 Matter 设备需要。Thread 边界路由器把它们桥接到你的 IP 网络，并内置于部分中枢和音箱。Matter-over-Wi-Fi 设备则不需要。' } },
-        { '@type': 'Question', name: '我能避开厂商应用吗？', acceptedAnswer: { '@type': 'Answer', text: '通常可以。借助 Matter 的配网，你可以把设备直接配对到像 Home Assistant 这样的本地控制器，并在没有厂商应用的情况下控制它。' } },
-        { '@type': 'Question', name: 'Matter 能与 Home Assistant 配合吗？', acceptedAnswer: { '@type': 'Answer', text: '能。Home Assistant 内置 Matter 集成，可充当本地 Matter 控制器，并在无厂商云端的情况下控制设备。' } },
-        { '@type': 'Question', name: 'Matter 中的 Joint Fabric 是什么？', acceptedAnswer: { '@type': 'Answer', text: 'Joint Fabric 是 Matter 1.6（2026年6月发布）的功能，允许多个经用户授权的控制器共同管理同一个共享网络，建立在 Matter 现有的多管理员能力之上。' } },
-      ],
     },
   },
 }
