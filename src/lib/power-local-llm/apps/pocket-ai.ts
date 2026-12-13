@@ -26,21 +26,21 @@ export const app: ToolRecord = {
     web: 'https://mypocketai.app/',
   },
   tagline: {
-    en: 'Free iOS local LLM client with 28+ models',
-    de: 'Kostenloser iOS-Client für lokale LLMs mit 28+ Modellen',
-    fr: 'Client LLM local gratuit pour iOS avec 28+ modèles',
-    ja: '28以上のモデルに対応した無料のiOSローカルLLMクライアント',
-    zh: '免费iOS本地LLM客户端,支持28+种模型',
-    es: 'Cliente LLM local gratuito para iOS con más de 28 modelos',
-    pt: 'Cliente LLM local gratuito para iOS com mais de 28 modelos',
-    ar: 'عميل نماذج لغوية محلية مجاني لـiOS مع أكثر من 28 نموذجًا',
-    ko: '28개 이상의 모델을 지원하는 무료 iOS 로컬 LLM 클라이언트',
+    en: 'iOS local LLM chat with a free tier and 39 models',
+    de: 'iOS-Chat für lokale LLMs mit Gratisstufe und 39 Modellen',
+    fr: 'Chat LLM local iOS avec offre gratuite et 39 modèles',
+    ja: '無料版と39モデルを備えたiOSローカルLLMチャット',
+    zh: '带免费版、39个模型的iOS本地LLM聊天',
+    es: 'Chat LLM local para iOS con plan gratuito y 39 modelos',
+    pt: 'Chat de LLM local para iOS com plano grátis e 39 modelos',
+    ar: 'دردشة LLM محلية على iOS بخطة مجانية و39 نموذجًا',
+    ko: '무료판과 39개 모델을 갖춘 iOS 로컬 LLM 채팅',
   },
   reviewSlug: 'pocket-ai-review', // dedicated PromptQuorum review — pinned to #1 in the article index
   // Comparison attributes: each value verified against the project's official README/site on 2026-09-20; a missing key = not stated there, never false.
   compare: { offline: true, modelDownloads: true },
   lastVerifiedDate: null, // TODO: not yet independently verified beyond the vendor's own claims
-  lastUpstreamUpdate: '2026-10-03', // App Store version history, read 2026-10-16
+  lastUpstreamUpdate: '2026-12-10', // App Store version 3.3.6, read 2026-12-13
   lastUpstreamUpdateSource: 'https://apps.apple.com/us/app/pocket-ai-no-internet/id6759989702',
   founderReviewedDate: '2026-09-13', // matches the hardware-field verification note above
   founder: {

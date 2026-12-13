@@ -1,0 +1,765 @@
+
+## 2026-12-13 (vs origin/main)
+- Pocket AI - No Internet review: offline iPhone AI chat via llama.cpp. Free tier with 15 messages a day, one-time Pro unlock, 39 models, privacy details.
+- Pocket AI - No Internet review: offline AI chat on iPhone via llama.cpp with Metal. Free tier with daily limits, one-time US$9.99 Pro unlock, no subscription.
+- **Pocket AI - No Internet is an iPhone app that runs open-weight AI models on the device via [llama.cpp](https://github.com/ggml-org/llama.cpp) with Metal acceleration, with no account and no cloud AI server.** Free use is capped at 15 messages daily with two models on the phone; Pro costs US$9.99 o
+- Yes, if you want to try offline AI chat on an iPhone without an account. Expect limits on the free tier: 15 messages a day and two downloaded models. Pro costs US$9.99 once and removes those limits. Skip it if you need Android or a source code you can audit; PromptQuorum has not tested the app.
+- Free to download; no account or sign-in.
+- Free tier: 15 messages a day, 2 downloaded models, 3 personas and 3 tools.
+- Pro: US$9.99 once (US store) for unlimited messages and models, voice input and Daily Brief.
+- Chat works in airplane mode once a model is downloaded.
+- The developer names iPhone 12 or newer; the listing requires iOS 17.0 or later.
+- Pocket AI - No Internet is an iPhone app by Faisal Ali Siddiqui that runs open-weight AI models on the device via llama.cpp with Metal acceleration, with a free tier limited to 15 messages a day and a one-time Pro unlock for US$9.99 in the US store.
+- Price: free to [download](https://apps.apple.com/us/app/pocket-ai-no-internet/id6759989702) with 15 messages a day and 2 downloaded models; Pro is a one-time US$9.99 (US store, December 2026).
+- Developer: Faisal Ali Siddiqui, the seller named on the App Store.
+- Models: 39 open models according to the App Store listing, including Qwen, Llama, Gemma, SmolLM, Ministral, Granite, Phi and DeepSeek distills.
+- Requirement: the developer names iPhone 12 or newer; the App Store listing requires iOS 17.0 or later.
+- Open source status: unclear. The developer told PromptQuorum it is closed-source; its [licenses page](https://mypocketai.app/licenses) calls it open source.
+- Latest version: 3.3.6 on the [Apple App Store](https://apps.apple.com/us/app/pocket-ai-no-internet/id6759989702), released December 10, 2026.
+- Pocket AI also appears in PromptQuorum\'s [Local LLM Software Directory](/directory), which indexes local-AI tools across platforms.
+- **Pocket AI - No Internet downloads open-weight language models and runs them directly on the iPhone, with no cloud model answering.** Once a model is downloaded, generating a response needs no internet connection — inference runs locally through llama.cpp, accelerated by Apple\'s Metal graphics fra
+- This review relies on the developer\'s own description of the app\'s architecture and model catalogue, and on the public App Store listing, rather than an independent code audit — the developer says the app is closed-source (see the Privacy section below).
+- Choose a model from the in-app catalogue. The free tier keeps two models downloaded at a time; the developer advises lighter models on iPhone 12 and 13.
+- Skip this if 15 messages a day and two models are enough. A one-time purchase removes both limits and adds voice input, Daily Brief and all personas and tools.
+- **Pocket AI - No Internet is free to download, with daily limits.** Pro costs US$9.99 once, for lifetime access, in the US App Store (9,99 € in Germany and France, ¥1,500 in Japan), with no subscription. Prices are for December 2026 and differ by storefront.
+- 15 messages a day, 2 downloaded models, 3 personas, 3 tools, chat offline after download
+- Voice input, Daily Brief, the full marketplace and all 39 models
+- Unlimited messages and models, all personas and tools, voice input, Daily Brief, marketplace
+- Any recurring cost: it is a single purchase
+- **The App Store listing names 39 open models, including Qwen, Llama, Gemma, SmolLM, Ministral, Granite, Phi and DeepSeek distills.** The developer\'s website gives download sizes of roughly 460 MB to 2.7 GB with Q4_K_M quantization. The count has grown: in September 2026 the developer gave PromptQuo
+- Models run through [llama.cpp](https://github.com/ggml-org/llama.cpp), an open-source inference engine, with Apple\'s Metal framework for GPU acceleration. The developer\'s website publishes its own speed figures; PromptQuorum has not tested them, so try a model on your own iPhone first.
+- **The developer names iPhone 12 or newer, and the App Store listing requires iOS 17.0 or later.** According to the developer, the floor exists because inference is memory-bound. The listing also covers iPadOS 17.0 or later, Apple Vision and Macs with an M1 chip or later (marked as not verified for m
+- **Pocket AI needs no account, and the developer states that prompts, replies, chats and voice audio are processed and stored on the device.** Per the [privacy policy](https://mypocketai.app/privacy), they are not sent to a cloud AI server. The network is used for model and voice-pack downloads, purc
+- The voice input in Pro uses Whisper on the device, per the developer, so dictation is transcribed locally instead of by a transcription server.
+- **No account required.** The app can be used without creating a profile or signing in.
+- **Offline after download.** Once a model is downloaded, chat works in airplane mode.
+- **Analytics are on by default.** Content-free usage events go to PostHog and Google Analytics, and crash reports to Firebase. You can switch this off under Privacy settings.
+- **App Store privacy label.** The developer lists purchases, identifiers, usage data and diagnostics as data linked to you.
+- **Source code.** The developer told PromptQuorum the app is closed-source, so these privacy statements have not been checked by a code audit.
+- PromptQuorum asked Faisal, the developer behind Pocket AI, to describe the app. The text below is the developer\'s own words from early September 2026, lightly reformatted, not PromptQuorum\'s assessment. Some figures have since changed: the App Store now names 39 models and a US$9.99 Pro price, and
+- Try offline chat at no cost and without an account.
+- 15 messages a day, 2 downloaded models, 3 personas and 3 tools.
+- Pay US$9.99 once; no subscription to cancel.
+- Needed for unlimited use, voice input and Daily Brief.
+- 39 models without hunting for files yourself.
+- The developer picks the list; PromptQuorum has not tested speed or quality.
+- Privacy claims rest on the developer and the privacy policy, not on a code audit.
+- iPhone, iPad, Vision; Mac unverified
+- Free with daily limits; US$9.99 once for Pro
+- 39-model catalogue, per the App Store listing
+- Daily limits when free; open-source status unclear; on the App Store since March 2026
+- Free and open source, so you can inspect its code; requires more manual model management
+- **iPhone owners who want to try offline AI chat without an account.** The free tier covers light use of up to 15 messages a day.
+- **Readers who want to avoid a subscription.** Pro is a single purchase with no recurring charge.
+- **Users who want on-device voice input.** Pro adds Whisper-based dictation that the developer states runs locally.
+- **Readers comparing iPhone local-AI apps.** Pocket AI is a free starting point next to a paid app like Private LLM.
+- **Android, Windows or Linux users.** Pocket AI is an Apple app; PromptQuorum found no Google Play listing from this developer.
+- Partly. The download is free and needs no account, but the free tier allows 15 messages a day, two downloaded models, three personas and three tools.
+- What does Pocket AI Pro cost?
+- US$9.99 once in the US App Store (9,99 € in Germany and France, ¥1,500 in Japan), with no subscription. Prices are for December 2026.
+- Unlimited daily messages, all 39 models, every persona and tool, on-device voice input, Daily Brief and the full instruction marketplace.
+- Does Pocket AI work without wifi?
+- Yes, once a model is downloaded. Chat then works in airplane mode. You need a connection to download models or voice packs and to buy Pro.
+- Where does Pocket AI store data?
+- According to the developer, chats, prompts, voice audio and Daily Brief data stay in private app storage on your device. Content-free analytics and crash reports are sent by default and can be switched off.
+- The App Store names Faisal Ali Siddiqui as the developer and seller.
+- Which models does Pocket AI support?
+- The App Store listing names 39, including Qwen, Llama, Gemma, SmolLM, Ministral, Granite, Phi and DeepSeek distills, run through [llama.cpp](https://github.com/ggml-org/llama.cpp).
+- Which devices does Pocket AI run on?
+- The developer names iPhone 12 or newer. The listing requires iOS or iPadOS 17.0, and also covers Apple Vision and M1 or later Macs, marked as not verified for macOS.
+- Unclear. The developer told PromptQuorum it is closed-source, while the licenses and terms pages on mypocketai.app call it open source. We found no repository link for the app.
+- Is Pocket AI available in German or other languages?
+- The App Store lists English and French as app languages. Whether a model answers well in another language depends on the model; PromptQuorum has not tested this.
+- What do users say about Pocket AI?
+- There is little to go on: at version 3.3.6 the US App Store shows 2.8 out of 5 from five ratings, and the German store 5.0 from one. PromptQuorum has not tested the app.
+- Is this the Pocket AI voice recorder?
+- No. The Pocket recorder from [heypocket.com](https://heypocket.com/) is a separate hardware product that uses cloud processing. Other apps also use the name Pocket AI, so check the developer name before you download.
+- Pocket AI is free with daily limits and a one-time Pro unlock. [Private LLM](/power-local-llm/private-llm-review) is a US$4.99 one-time purchase with more than 140 models. [PocketPal AI](/power-local-llm/pocketpal-ai-review) is free and open source and also runs on Android.
+- The catalogue of 39 open models and offline chat after download are the main reasons to try it. The free tier is limited to 15 messages a day, so regular users should expect to pay the one-time Pro price.
+- Two points call for caution: privacy claims rest on the developer and its privacy policy rather than a code audit, and the developer\'s statements about open source do not match each other. The app has also been on the App Store only since March 2026 and has few ratings.
+- [Pocket AI - No Internet on the App Store](https://apps.apple.com/us/app/pocket-ai-no-internet/id6759989702): price, limits, models, version and requirements.
+- [Pocket AI official site](https://mypocketai.app/): features, model sizes and device guidance.
+- [Pocket AI privacy policy](https://mypocketai.app/privacy): data handling and analytics.
+- [Pocket AI licenses page](https://mypocketai.app/licenses): components and licence statements.
+- Direct correspondence with Faisal, the developer, provided to PromptQuorum before September 8, 2026: the maker statement and the closed-source status.
+- Pocket AI Erfahrungen und Test-Überblick: Offline-KI-Chat fürs iPhone, gratis mit 15 Nachrichten pro Tag, Pro als Einmalkauf, 39 Modelle, Datenschutz.
+- Pocket AI - No Internet: Offline-KI-Chat fürs iPhone über llama.cpp mit Metal. Gratisstufe mit Tageslimit, Pro einmalig 9,99 €, kein Abo.
+- **Pocket AI - No Internet ist eine iPhone-App, die Open-Weight-KI-Modelle über [llama.cpp](https://github.com/ggml-org/llama.cpp) mit Metal-Beschleunigung direkt auf dem Gerät ausführt, ohne Konto und ohne Cloud-KI-Server.** Die Gratisstufe erlaubt 15 Nachrichten pro Tag und zwei geladene Modelle; P
+- Yes, if you want to try offline AI chat on an iPhone without an account. Expect limits on the free tier: 15 messages a day and two downloaded models. Pro costs US$9.99 once and removes those limits. Skip it if you need Android or a source code you can audit; PromptQuorum has not tested the app.
+- Free to download; no account or sign-in.
+- Free tier: 15 messages a day, 2 downloaded models, 3 personas and 3 tools.
+- Pro: US$9.99 once (US store) for unlimited messages and models, voice input and Daily Brief.
+- Chat works in airplane mode once a model is downloaded.
+- The developer names iPhone 12 or newer; the listing requires iOS 17.0 or later.
+- Ja, wenn Sie Offline-KI-Chat auf dem iPhone ohne Konto ausprobieren möchten. Die Gratisstufe ist begrenzt: 15 Nachrichten pro Tag und zwei geladene Modelle. Pro kostet einmalig 9,99 € und hebt diese Grenzen auf. Weniger geeignet, wenn Sie Android oder prüfbaren Quellcode brauchen; PromptQuorum hat d
+- Kostenlos herunterzuladen; kein Konto und kein Login.
+- Gratisstufe: 3 Personas, 3 Tools, 2 geladene Modelle, 15 Nachrichten pro Tag.
+- Pro: einmalig 9,99 € für unbegrenzte Nachrichten und Modelle, Spracheingabe und Daily Brief.
+- Der Chat funktioniert im Flugmodus, sobald ein Modell geladen ist.
+- Der Entwickler nennt iPhone 12 oder neuer; laut Store ist iOS 17.0 nötig.
+- Pocket AI - No Internet ist eine iPhone-App von Faisal Ali Siddiqui, die Open-Weight-KI-Modelle über llama.cpp mit Metal auf dem Gerät ausführt, mit einer Gratisstufe von 15 Nachrichten pro Tag und einem Pro-Einmalkauf für 9,99 €.
+- Preis: kostenlos zum [Herunterladen](https://apps.apple.com/us/app/pocket-ai-no-internet/id6759989702) mit 15 Nachrichten pro Tag und 2 geladenen Modellen; Pro einmalig 9,99 € (Stand Dezember 2026).
+- Entwickler: Faisal Ali Siddiqui, im App Store als Anbieter genannt.
+- Modelle: laut App Store 39 offene Modelle, darunter Qwen, Llama, Gemma, SmolLM, Ministral, Granite, Phi und DeepSeek-Destillate.
+- Anforderung: Der Entwickler nennt iPhone 12 oder neuer; der App Store verlangt iOS 17.0 oder neuer.
+- Open Source: unklar. Der Entwickler nannte die App PromptQuorum gegenüber quellcodegeschlossen; seine [Lizenzseite](https://mypocketai.app/licenses) nennt sie Open Source.
+- Aktuelle Version: 3.3.6 im [Apple App Store](https://apps.apple.com/us/app/pocket-ai-no-internet/id6759989702), veröffentlicht am 10. Dezember 2026.
+- Pocket AI steht auch in PromptQuorums [Verzeichnis lokaler LLM-Software](/de/directory), das lokale KI-Tools über Plattformen hinweg erfasst.
+- **Pocket AI - No Internet ist eine iPhone-App, die Open-Weight-Sprachmodelle herunterlädt und direkt auf dem Gerät ausführt, ohne Cloud-Modell, das antwortet.** Sobald ein Modell heruntergeladen ist, benötigt die App keine Internetverbindung, um eine Antwort zu generieren — die Inferenz läuft lokal 
+- Diese Rezension stützt sich auf die eigene Beschreibung der App-Architektur und Modellbibliothek durch den Entwickler sowie auf den öffentlichen App-Store-Eintrag, nicht auf eine unabhängige Code-Prüfung — laut Entwickler ist die App quellcodegeschlossen (siehe Abschnitt Datenschutz unten).
+- Wählen Sie ein Modell aus der Bibliothek in der App. In der Gratisstufe bleiben zwei Modelle geladen; für iPhone 12 und 13 rät der Entwickler zu kleineren Modellen.
+- Optional: Pro freischalten
+- Überspringen Sie das, wenn 15 Nachrichten pro Tag und zwei Modelle reichen. Ein Einmalkauf hebt beide Grenzen auf und bringt Spracheingabe, Daily Brief und alle Personas und Tools.
+- **Pocket AI - No Internet ist kostenlos herunterzuladen, mit Tageslimits.** Pro ist ein einmaliger Kauf auf Lebenszeit für 9,99 € (USA 9,99 US$), ohne Abo. Preisstand Dezember 2026; er kann je nach Store abweichen.
+- 3 Personas, 3 Tools, 2 geladene Modelle, 15 Nachrichten pro Tag, Offline-Chat nach dem Download
+- Spracheingabe, Daily Brief, voller Marktplatz und alle 39 Modelle
+- Unbegrenzte Nachrichten und Modelle, alle Personas und Tools, Spracheingabe, Daily Brief, Marktplatz
+- Laufende Kosten: Es ist ein Einmalkauf
+- **Der App Store nennt 39 offene Modelle, darunter Qwen, Llama, Gemma, SmolLM, Ministral, Granite, Phi und DeepSeek-Destillate.** Laut Website des Entwicklers sind die Downloads etwa 460 MB bis 2,7 GB groß (Q4_K_M-Quantisierung). Die Zahl ist gewachsen: Im September 2026 nannte der Entwickler PromptQ
+- Die Modelle laufen über [llama.cpp](https://github.com/ggml-org/llama.cpp), eine Open-Source-Inferenz-Engine, mit Apples Metal-Framework für die GPU-Beschleunigung. Die Website des Entwicklers veröffentlicht eigene Geschwindigkeitswerte; PromptQuorum hat sie nicht getestet, probieren Sie ein Modell 
+- **Der Entwickler nennt iPhone 12 oder neuer, und der App Store verlangt iOS 17.0 oder neuer.** Laut Entwickler gibt es diese Grenze, weil Inferenz speicherlimitiert ist. Der Eintrag deckt außerdem iPadOS 17.0 oder neuer, Apple Vision und Macs ab M1 ab (als nicht für macOS überprüft markiert). Die Ap
+- **Pocket AI braucht kein Konto, und laut Entwickler werden Prompts, Antworten, Chats und Sprachaufnahmen auf dem Gerät verarbeitet und gespeichert.** Nach der [Datenschutzerklärung](https://mypocketai.app/privacy) gehen sie nicht an einen Cloud-KI-Server. Das Netz wird für Modell- und Sprachpaket-Do
+- Die Spracheingabe in Pro nutzt laut Entwickler Whisper auf dem Gerät; Diktate werden also lokal statt auf einem Transkriptionsserver umgewandelt.
+- **Kein Konto erforderlich.** Die App lässt sich ohne Profil oder Anmeldung nutzen.
+- **Offline nach dem Download.** Sobald ein Modell geladen ist, funktioniert der Chat im Flugmodus.
+- **Analysen sind standardmäßig an.** Inhaltsfreie Nutzungsereignisse gehen an PostHog und Google Analytics, Absturzberichte an Firebase. Das lässt sich in den Datenschutzeinstellungen abschalten.
+- **Datenschutzangaben im App Store.** Der Entwickler nennt Käufe, Kennungen, Nutzungs- und Diagnosedaten als mit Ihnen verknüpfte Daten.
+- **Quellcode.** Der Entwickler nannte die App PromptQuorum gegenüber quellcodegeschlossen; diese Datenschutzangaben sind daher nicht per Code-Prüfung bestätigt.
+- PromptQuorum bat Faisal, den Entwickler von Pocket AI, die App zu beschreiben. Der folgende Text sind seine eigenen Worte von Anfang September 2026, leicht umformatiert und keine Bewertung von PromptQuorum. Einige Angaben haben sich geändert: Der App Store nennt jetzt 39 Modelle und 9,99 € für Pro, 
+- Offline-Chat ohne Kosten und ohne Konto ausprobieren.
+- 3 Personas, 3 Tools, 2 geladene Modelle und 15 Nachrichten täglich.
+- Einmal 9,99 € zahlen; kein Abo zu kündigen.
+- Nötig für unbegrenzte Nutzung, Spracheingabe und Daily Brief.
+- 39 Modelle, ohne selbst Dateien suchen zu müssen.
+- Der Entwickler wählt aus; PromptQuorum hat Tempo und Qualität nicht getestet.
+- Datenschutzangaben stützen sich auf Entwickler und Datenschutzerklärung, nicht auf eine Code-Prüfung.
+- iPhone, iPad, Vision; Mac ungeprüft
+- Gratis mit Tageslimits; Pro einmalig 9,99 €
+- 39 Modelle laut App Store
+- Tageslimits in der Gratisstufe; Open-Source-Status unklar; seit März 2026 im App Store
+- Kostenlos und Open Source, der Code ist einsehbar; erfordert mehr manuelle Modellverwaltung
+- **iPhone-Besitzer, die Offline-KI-Chat ohne Konto ausprobieren möchten.** Die Gratisstufe reicht für leichte Nutzung bis 15 Nachrichten pro Tag.
+- **Leser, die ein Abo vermeiden möchten.** Pro ist ein Einmalkauf ohne wiederkehrende Kosten.
+- **Nutzer, die Spracheingabe auf dem Gerät möchten.** Pro bringt Whisper-Diktat, das laut Entwickler lokal läuft.
+- **Leser, die lokale iPhone-KI-Apps vergleichen.** Pocket AI ist ein kostenloser Einstieg neben einer Bezahl-App wie Private LLM.
+- **Android-, Windows- oder Linux-Nutzer.** Pocket AI ist eine Apple-App; PromptQuorum hat keinen Google-Play-Eintrag dieses Entwicklers gefunden.
+- Teilweise. Der Download ist kostenlos und ohne Konto, die Gratisstufe erlaubt aber 15 Nachrichten pro Tag, zwei geladene Modelle, drei Personas und drei Tools.
+- Was kostet Pocket AI Pro?
+- Einmalig 9,99 € im deutschen App Store (9,99 US$ in den USA), ohne Abo. Preisstand Dezember 2026.
+- Unbegrenzte Nachrichten pro Tag, alle 39 Modelle, alle Personas und Tools, Spracheingabe auf dem Gerät, Daily Brief und der vollständige Anweisungs-Marktplatz.
+- Funktioniert Pocket AI ohne WLAN?
+- Ja, sobald ein Modell geladen ist. Dann läuft der Chat auch im Flugmodus. Eine Verbindung brauchen Sie für Modell- und Sprachpaket-Downloads und den Pro-Kauf.
+- Wo speichert Pocket AI meine Daten?
+- Laut Entwickler bleiben Chats, Prompts, Audio und Daily-Brief-Daten im privaten App-Speicher auf Ihrem Gerät. Inhaltsfreie Analysen und Absturzberichte werden standardmäßig gesendet und lassen sich abschalten.
+- Wer steckt hinter Pocket AI?
+- Der App Store nennt Faisal Ali Siddiqui als Entwickler und Anbieter.
+- Der App Store nennt 39, darunter Qwen, Llama, Gemma, SmolLM, Ministral, Granite, Phi und DeepSeek-Destillate, ausgeführt über [llama.cpp](https://github.com/ggml-org/llama.cpp).
+- Auf welchen Geräten läuft Pocket AI?
+- Der Entwickler nennt iPhone 12 oder neuer. Der Store verlangt iOS oder iPadOS 17.0 und deckt auch Apple Vision und Macs ab M1 ab (nicht für macOS überprüft).
+- Unklar. Der Entwickler nannte die App PromptQuorum gegenüber quellcodegeschlossen, die Lizenz- und Nutzungsseiten auf mypocketai.app nennen sie Open Source. Einen Repository-Link zur App haben wir nicht gefunden.
+- Gibt es Pocket AI auf Deutsch?
+- Als App-Sprachen nennt der App Store Englisch und Französisch. Ob ein Modell gut auf Deutsch antwortet, hängt vom Modell ab; PromptQuorum hat das nicht getestet.
+- Welche Erfahrungen und Bewertungen gibt es zu Pocket AI?
+- Bisher nur wenige: Zur Version 3.3.6 zeigt der US-Store 2,8 von 5 aus fünf Bewertungen, der deutsche 5,0 aus einer. PromptQuorum hat die App nicht getestet.
+- Ist das der Pocket-AI-Sprachrekorder?
+- Nein. Der Pocket-Rekorder von [heypocket.com](https://heypocket.com/) ist ein eigenes Hardware-Produkt mit Cloud-Verarbeitung. Auch andere Apps heißen Pocket AI; prüfen Sie vor dem Laden den Entwicklernamen.
+- Pocket AI ist gratis mit Tageslimits und Pro-Einmalkauf. [Private LLM](/de/power-local-llm/private-llm-review) ist ein Einmalkauf für 4,99 US$ mit über 140 Modellen. [PocketPal AI](/de/power-local-llm/pocketpal-ai-review) ist kostenlos, Open Source und läuft auch auf Android.
+- Die Bibliothek mit 39 offenen Modellen und der Offline-Chat nach dem Download sprechen für einen Versuch. Die Gratisstufe ist auf 15 Nachrichten pro Tag begrenzt; wer regelmäßig chattet, sollte den Pro-Einmalpreis einplanen.
+- Zwei Punkte mahnen zur Vorsicht: Die Datenschutzangaben stützen sich auf Entwickler und Datenschutzerklärung statt auf eine Code-Prüfung, und die Aussagen zu Open Source widersprechen sich. Zudem ist die App erst seit März 2026 im App Store und hat wenige Bewertungen.
+- [Pocket AI - No Internet im App Store](https://apps.apple.com/us/app/pocket-ai-no-internet/id6759989702): Preis, Grenzen, Modelle, Version und Anforderungen.
+- [Offizielle Pocket-AI-Website](https://mypocketai.app/): Funktionen, Modellgrößen und Gerätehinweise.
+- [Datenschutzerklärung von Pocket AI](https://mypocketai.app/privacy): Datenverarbeitung und Analysen.
+- [Lizenzseite von Pocket AI](https://mypocketai.app/licenses): Komponenten und Lizenzangaben.
+- Direkte Korrespondenz mit Faisal, dem Entwickler, PromptQuorum vor dem 8. September 2026 mitgeteilt: Entwickler-Statement und Angabe zum geschlossenen Quellcode.
+- Pocket AI avis et présentation : chat IA hors ligne sur iPhone, gratuit avec 15 messages par jour, Pro en achat unique, 39 modèles, confidentialité.
+- Pocket AI - No Internet : chat IA hors ligne sur iPhone via llama.cpp avec Metal. Offre gratuite limitée par jour, Pro 9,99 € une fois, sans abonnement.
+- **Pocket AI - No Internet est une application iPhone qui exécute des modèles d\'IA à poids ouverts sur l\'appareil via [llama.cpp](https://github.com/ggml-org/llama.cpp) avec l\'accélération Metal, sans compte ni serveur d\'IA dans le cloud.** L\'offre gratuite permet 15 messages par jour et deux mo
+- Yes, if you want to try offline AI chat on an iPhone without an account. Expect limits on the free tier: 15 messages a day and two downloaded models. Pro costs US$9.99 once and removes those limits. Skip it if you need Android or a source code you can audit; PromptQuorum has not tested the app.
+- Free to download; no account or sign-in.
+- Free tier: 15 messages a day, 2 downloaded models, 3 personas and 3 tools.
+- Pro: US$9.99 once (US store) for unlimited messages and models, voice input and Daily Brief.
+- Chat works in airplane mode once a model is downloaded.
+- The developer names iPhone 12 or newer; the listing requires iOS 17.0 or later.
+- Oui, si vous voulez essayer un chat IA hors ligne sur iPhone sans compte. L\'offre gratuite est limitée à 15 messages par jour et deux modèles téléchargés. Pro coûte 9,99 € une fois et lève ces limites. Passez votre chemin s\'il vous faut Android ou un code source auditable ; PromptQuorum n\'a pas t
+- Téléchargement gratuit ; aucun compte ni connexion.
+- Offre gratuite : 15 messages par jour, 2 modèles, 3 personas, 3 outils.
+- Pro : 9,99 € une fois pour messages et modèles illimités, saisie vocale et Daily Brief.
+- Le chat fonctionne en mode avion une fois un modèle téléchargé.
+- Le développeur indique iPhone 12 ou plus récent ; la fiche exige iOS 17.0.
+- Pocket AI - No Internet est une application iPhone de Faisal Ali Siddiqui qui exécute des modèles à poids ouverts sur l\'appareil via llama.cpp avec Metal, avec une offre gratuite de 15 messages par jour et un déblocage Pro unique à 9,99 €.
+- Prix : [téléchargement](https://apps.apple.com/us/app/pocket-ai-no-internet/id6759989702) gratuit avec 15 messages par jour et 2 modèles ; Pro à 9,99 € une fois (décembre 2026).
+- Développeur : Faisal Ali Siddiqui, vendeur indiqué sur l\'App Store.
+- Modèles : 39 modèles ouverts selon l\'App Store, dont Qwen, Llama, Gemma, SmolLM, Ministral, Granite, Phi et des distillations DeepSeek.
+- Configuration : le développeur indique iPhone 12 ou plus récent ; l\'App Store exige iOS 17.0 ou ultérieur.
+- Open source : statut incertain. Le développeur a indiqué à PromptQuorum un code fermé ; sa [page des licences](https://mypocketai.app/licenses) parle d\'open source.
+- Dernière version : 3.3.6 sur l\'[Apple App Store](https://apps.apple.com/us/app/pocket-ai-no-internet/id6759989702), publiée le 10 décembre 2026.
+- Pocket AI figure aussi dans le [répertoire des logiciels LLM locaux](/fr/directory) de PromptQuorum, qui recense les outils d\'IA locale sur plusieurs plateformes.
+- **Pocket AI - No Internet est une application iPhone qui télécharge des modèles de langage à poids ouverts et les exécute directement sur l\'appareil, sans modèle cloud qui répond.** Une fois un modèle téléchargé, l\'application n\'a pas besoin de connexion internet pour générer une réponse — l\'inf
+- Cet avis s\'appuie sur la propre description du développeur concernant l\'architecture et le catalogue de modèles de l\'application, ainsi que sur la fiche App Store publique, plutôt que sur un audit de code indépendant — selon le développeur, l\'application est à code source fermé (voir la section 
+- Choisissez un modèle dans le catalogue de l\'application. L\'offre gratuite garde deux modèles téléchargés ; le développeur conseille des modèles légers sur iPhone 12 et 13.
+- Facultatif : débloquer Pro
+- Inutile si 15 messages par jour et deux modèles suffisent. Un achat unique lève ces deux limites et ajoute la saisie vocale, Daily Brief et tous les personas et outils.
+- **Pocket AI - No Internet se télécharge gratuitement, avec des limites quotidiennes.** Pro est un achat unique à vie à 9,99 € (9,99 $ aux États-Unis), sans abonnement. Prix de décembre 2026, variable selon la boutique.
+- 15 messages par jour, 2 modèles téléchargés, 3 personas, 3 outils, chat hors ligne après téléchargement
+- Saisie vocale, Daily Brief, place de marché complète et les 39 modèles
+- Messages et modèles illimités, tous les personas et outils, saisie vocale, Daily Brief, place de marché
+- Aucun coût récurrent : achat unique
+- **L\'App Store annonce 39 modèles ouverts, dont Qwen, Llama, Gemma, SmolLM, Ministral, Granite, Phi et des distillations DeepSeek.** Le site du développeur indique des téléchargements d\'environ 460 Mo à 2,7 Go en quantification Q4_K_M. Le nombre a augmenté : en septembre 2026, le développeur en ann
+- Les modèles tournent avec [llama.cpp](https://github.com/ggml-org/llama.cpp), un moteur d\'inférence open source, et le framework Metal d\'Apple pour l\'accélération GPU. Le site du développeur publie ses propres chiffres de vitesse ; PromptQuorum ne les a pas testés, essayez donc un modèle sur votr
+- **Le développeur indique iPhone 12 ou plus récent, et l\'App Store exige iOS 17.0 ou ultérieur.** Selon le développeur, ce seuil vient du fait que l\'inférence est limitée par la mémoire. La fiche couvre aussi iPadOS 17.0, Apple Vision et les Mac M1 ou ultérieurs (non vérifiée pour macOS). L\'interf
+- **Pocket AI ne demande aucun compte, et le développeur indique que les requêtes, réponses, discussions et enregistrements vocaux sont traités et conservés sur l\'appareil.** Selon la [politique de confidentialité](https://mypocketai.app/privacy), ils ne sont pas envoyés à un serveur d\'IA dans le cl
+- La saisie vocale de Pro utilise Whisper sur l\'appareil, selon le développeur : la dictée est transcrite localement et non par un serveur.
+- **Aucun compte requis.** L\'application s\'utilise sans profil ni connexion.
+- **Hors ligne après téléchargement.** Une fois un modèle téléchargé, le chat fonctionne en mode avion.
+- **Statistiques activées par défaut.** Des événements sans contenu vont à PostHog et Google Analytics, les plantages à Firebase. Désactivable dans les réglages de confidentialité.
+- **Étiquette de confidentialité de l\'App Store.** Le développeur déclare achats, identifiants, données d\'usage et diagnostics comme données liées à vous.
+- **Code source.** Le développeur a indiqué à PromptQuorum un code fermé ; ces affirmations n\'ont donc pas été vérifiées par un audit du code.
+- PromptQuorum a demandé à Faisal, développeur de Pocket AI, de décrire son application. Le texte ci-dessous reprend ses propres mots, datant du début septembre 2026, légèrement remis en forme ; ce n\'est pas l\'avis de PromptQuorum. Certains chiffres ont changé : l\'App Store annonce désormais 39 mod
+- Essayer le chat hors ligne sans payer ni créer de compte.
+- 15 messages par jour, 2 modèles téléchargés, 3 personas et 3 outils.
+- Payer 9,99 € une fois ; aucun abonnement à résilier.
+- Nécessaire pour l\'usage illimité, la voix et Daily Brief.
+- Catalogue de modèles large
+- 39 modèles sans chercher les fichiers soi-même.
+- Liste choisie par le développeur ; vitesse et qualité non testées par PromptQuorum.
+- La confidentialité repose sur le développeur et sa politique, pas sur un audit du code.
+- iPhone, iPad, Vision ; Mac non vérifié
+- Gratuit avec limites ; Pro 9,99 € une fois
+- 39 modèles selon l\'App Store
+- Limites en gratuit ; statut open source incertain ; sur l\'App Store depuis mars 2026
+- Gratuite et open source, son code est consultable ; nécessite plus de gestion manuelle des modèles
+- **Les propriétaires d\'iPhone qui veulent essayer un chat IA hors ligne sans compte.** L\'offre gratuite couvre un usage léger jusqu\'à 15 messages par jour.
+- **Les lecteurs qui veulent éviter un abonnement.** Pro est un achat unique sans frais récurrents.
+- **Les utilisateurs qui veulent la saisie vocale sur l\'appareil.** Pro ajoute une dictée Whisper que le développeur dit locale.
+- **Les lecteurs qui comparent les applications d\'IA locale pour iPhone.** Pocket AI est un point de départ gratuit face à une application payante comme Private LLM.
+- **Les utilisateurs d\'Android, Windows ou Linux.** Pocket AI est une application Apple ; PromptQuorum n\'a trouvé aucune fiche Google Play de ce développeur.
+- Pocket AI - No Internet est-il gratuit ?
+- En partie. Le téléchargement est gratuit et sans compte, mais l\'offre gratuite permet 15 messages par jour, deux modèles, trois personas et trois outils.
+- Quel est le prix de Pocket AI Pro ?
+- 9,99 € une seule fois dans l\'App Store français (9,99 $ aux États-Unis), sans abonnement. Prix de décembre 2026.
+- Messages quotidiens illimités, les 39 modèles, tous les personas et outils, la saisie vocale sur l\'appareil, Daily Brief et la place de marché complète d\'instructions.
+- Pocket AI fonctionne-t-il sans Wi-Fi ?
+- Oui, une fois un modèle téléchargé. Le chat marche alors en mode avion. Une connexion reste nécessaire pour télécharger des modèles ou des voix et pour acheter Pro.
+- Où Pocket AI stocke-t-il les données ?
+- Selon le développeur, discussions, requêtes, audio et données Daily Brief restent dans le stockage privé de l\'application. Des statistiques sans contenu et les plantages sont envoyés par défaut et peuvent être désactivés.
+- Qui est derrière Pocket AI ?
+- L\'App Store désigne Faisal Ali Siddiqui comme développeur et vendeur.
+- Quels modèles Pocket AI prend-il en charge ?
+- L\'App Store en annonce 39, dont Qwen, Llama, Gemma, SmolLM, Ministral, Granite, Phi et des distillations DeepSeek, exécutés par [llama.cpp](https://github.com/ggml-org/llama.cpp).
+- Sur quels appareils fonctionne Pocket AI ?
+- Le développeur indique iPhone 12 ou plus récent. La fiche exige iOS ou iPadOS 17.0 et couvre aussi Apple Vision et les Mac M1 ou ultérieurs (non vérifiés pour macOS).
+- Pocket AI - No Internet est-il open source ?
+- Ce n\'est pas clair. Le développeur a indiqué à PromptQuorum un code fermé, alors que les pages de licences et de conditions de mypocketai.app parlent d\'open source. Nous n\'avons trouvé aucun lien vers un dépôt.
+- Pocket AI existe-t-il en français ?
+- Oui : l\'App Store indique l\'anglais et le français comme langues de l\'application. La qualité des réponses en français dépend du modèle ; PromptQuorum ne l\'a pas testée.
+- Quels avis sur Pocket AI ?
+- Ils sont rares : pour la version 3.3.6, la boutique américaine affiche 2,8 sur 5 avec cinq notes, et la boutique allemande 5,0 avec une seule. PromptQuorum n\'a pas testé l\'application.
+- Est-ce l\'enregistreur vocal Pocket AI ?
+- Non. L\'enregistreur Pocket de [heypocket.com](https://heypocket.com/) est un produit matériel distinct avec traitement dans le cloud. D\'autres applications s\'appellent aussi Pocket AI : vérifiez le nom du développeur avant de télécharger.
+- Comment Pocket AI se compare-t-il à Private LLM ou PocketPal AI ?
+- Pocket AI est gratuit avec des limites et un déblocage Pro unique. [Private LLM](/fr/power-local-llm/private-llm-review) est un achat unique à 4,99 $ avec plus de 140 modèles. [PocketPal AI](/fr/power-local-llm/pocketpal-ai-review) est gratuit, open source et disponible aussi sur Android.
+- Le catalogue de 39 modèles ouverts et le chat hors ligne après téléchargement justifient un essai. L\'offre gratuite est limitée à 15 messages par jour : un usage régulier implique de payer Pro, une seule fois.
+- Deux points appellent à la prudence : la confidentialité repose sur le développeur et sa politique plutôt que sur un audit du code, et les affirmations sur l\'open source se contredisent. L\'application n\'est en outre sur l\'App Store que depuis mars 2026 et compte peu de notes.
+- [Pocket AI - No Internet sur l\'App Store](https://apps.apple.com/us/app/pocket-ai-no-internet/id6759989702) : prix, limites, modèles, version et configuration.
+- [Site officiel de Pocket AI](https://mypocketai.app/) : fonctions, tailles des modèles et conseils d\'appareils.
+- [Politique de confidentialité de Pocket AI](https://mypocketai.app/privacy) : traitement des données et statistiques.
+- [Page des licences de Pocket AI](https://mypocketai.app/licenses) : composants et mentions de licence.
+- Correspondance directe avec Faisal, le développeur, transmise à PromptQuorum avant le 8 septembre 2026 : déclaration du créateur et statut de code fermé.
+- Pocket AI - No Internetのレビュー。iPhoneで使うオフラインAIチャット。無料版は1日15件まで、Proは買い切り、39モデル、プライバシーを解説。
+- Pocket AI - No Internet：llama.cppとMetalでiPhone上で動くオフラインAIチャット。無料版には1日の上限あり、Proは1,500円の買い切りでサブスクなし。
+- **Pocket AI - No Internetは、[llama.cpp](https://github.com/ggml-org/llama.cpp)とMetalによる高速化でオープンウェイトのAIモデルを端末上で動かすiPhoneアプリで、アカウントもクラウドのAIサーバーも使いません。** 無料版は1日15件のメッセージと2モデルのダウンロードまで。Proは1,500円の買い切りで、サブスクリプションはありません。App Storeの説明では39モデル（Qwen、Llama、Gemma、SmolLM、Ministral、Granite、Phi、DeepSeek蒸留版など）です。[Pri
+- Yes, if you want to try offline AI chat on an iPhone without an account. Expect limits on the free tier: 15 messages a day and two downloaded models. Pro costs US$9.99 once and removes those limits. Skip it if you need Android or a source code you can audit; PromptQuorum has not tested the app.
+- Free to download; no account or sign-in.
+- Free tier: 15 messages a day, 2 downloaded models, 3 personas and 3 tools.
+- Pro: US$9.99 once (US store) for unlimited messages and models, voice input and Daily Brief.
+- Chat works in airplane mode once a model is downloaded.
+- The developer names iPhone 12 or newer; the listing requires iOS 17.0 or later.
+- アカウントなしでiPhoneのオフラインAIチャットを試したいなら、おすすめできます。ただし無料版は1日15件、ダウンロードは2モデルまでです。Proは1,500円の買い切りで上限がなくなります。Androidや監査できるソースコードが必要な方には向きません。PromptQuorumはこのアプリをテストしていません。
+- ダウンロードは無料で、アカウントもサインインも不要です。
+- 無料版は1日15件、2モデル、ペルソナ3種、ツール3種までです。
+- Pro（1,500円・買い切り）でメッセージとモデルが無制限になり、音声入力とDaily Briefが使えます。
+- モデルをダウンロードすれば機内モードでもチャットできます。
+- 開発者はiPhone 12以降を挙げ、ストアはiOS 17.0以降が必要としています。
+- Pocket AI - No Internetは、Faisal Ali Siddiqui氏によるiPhoneアプリで、llama.cppとMetalでオープンウェイトモデルを端末上で実行します。無料版は1日15件まで、Proは1,500円の買い切りです。
+- 価格：[ダウンロード](https://apps.apple.com/us/app/pocket-ai-no-internet/id6759989702)は無料で、1日15件・2モデルまで。Proは1,500円の買い切り（2026年12月時点）。
+- 開発者：App Storeの販売元として記載されているFaisal Ali Siddiqui氏。
+- モデル：App Storeによると39のオープンモデル（Qwen、Llama、Gemma、SmolLM、Ministral、Granite、Phi、DeepSeek蒸留版など）。
+- 要件：開発者はiPhone 12以降を挙げ、App StoreはiOS 17.0以降が必要としています。
+- オープンソースかどうかは不明確です。開発者はPromptQuorumにクローズドと説明しましたが、[ライセンスページ](https://mypocketai.app/licenses)ではオープンソースとしています。
+- 最新版：[Apple App Store](https://apps.apple.com/us/app/pocket-ai-no-internet/id6759989702)のバージョン3.3.6（2026年12月10日公開）。
+- Pocket AIは、複数プラットフォームのローカルAIツールをまとめたPromptQuorumの[ローカルLLMソフトウェア一覧](/ja/directory)にも掲載されています。
+- **Pocket AI - No Internetは、オープンウェイトの言語モデルをダウンロードし、クラウドのモデルを使わず端末上で直接実行するiPhoneアプリです。** モデルをダウンロードすれば、応答を生成するのにインターネット接続は不要です——推論はllama.cppを通じてローカルで実行され、AppleのMetalグラフィックスフレームワークによって高速化されます。
+- 本レビューは、アプリのアーキテクチャやモデルカタログについての開発者自身の説明、および公開されているApp Storeの掲載情報に依拠しており、独立したコード監査によるものではありません——開発者によればアプリはクローズドソースです(下記のプライバシーの項目を参照)。
+- アプリ内のカタログからモデルを選びます。無料版でダウンロードしておけるのは2モデルまでです。開発者はiPhone 12・13には軽いモデルを勧めています。
+- 1日15件・2モデルで足りるなら不要です。買い切りで両方の上限がなくなり、音声入力、Daily Brief、すべてのペルソナとツールが使えます。
+- **Pocket AI - No Internetは無料でダウンロードできますが、1日の上限があります。** Proは1,500円の買い切り（米国では9.99米ドル）で、サブスクリプションはありません。2026年12月時点の価格で、ストアにより異なります。
+- 1日15件、2モデル、ペルソナ3種、ツール3種、ダウンロード後はオフラインでチャット
+- 音声入力、Daily Brief、マーケット全体、39モデルすべて
+- メッセージとモデル無制限、全ペルソナとツール、音声入力、Daily Brief、マーケット
+- **App Storeは39のオープンモデル（Qwen、Llama、Gemma、SmolLM、Ministral、Granite、Phi、DeepSeek蒸留版など）を挙げています。** 開発者のサイトによると、ダウンロードサイズはQ4_K_M量子化で約460MB～2.7GBです。数は増えており、2026年9月に開発者がPromptQuorumに伝えた数は28でした。
+- モデルはオープンソースの推論エンジン[llama.cpp](https://github.com/ggml-org/llama.cpp)で動作し、GPU高速化にはAppleのMetalを使います。開発者サイトには独自の速度データがありますが、PromptQuorumは検証していないため、まずご自身のiPhoneでお試しください。
+- **開発者はiPhone 12以降を挙げ、App StoreはiOS 17.0以降が必要としています。** 開発者によると、この下限は推論がメモリに制約されるためです。ストアの対応にはiPadOS 17.0以降、Apple Vision、M1以降のMac（macOSでの動作は未確認の表示）も含まれます。アプリの表示言語は英語とフランス語で、中国本土のApp Storeには掲載されていません。
+- **Pocket AIはアカウント不要で、開発者によるとプロンプト、返答、チャット、音声は端末上で処理・保存されます。** [プライバシーポリシー](https://mypocketai.app/privacy)では、クラウドのAIサーバーには送られないとされています。通信はモデルや音声パックの取得、購入、利用状況の分析、クラッシュ報告、送信したフィードバックに使われます。
+- 開発者によるとProの音声入力は端末上のWhisperを使うため、書き起こしはサーバーではなく端末内で行われます。
+- **アカウント不要。** プロフィール作成やサインインなしで使えます。
+- **ダウンロード後はオフライン。** モデルがあれば機内モードでもチャットできます。
+- **分析は初期状態でオン。** 内容を含まないイベントがPostHogとGoogle Analyticsに、クラッシュ報告がFirebaseに送られます。プライバシー設定でオフにできます。
+- **App Storeのプライバシー表示。** 開発者は購入、識別子、利用状況、診断のデータを、ユーザーに紐づくデータとして申告しています。
+- **ソースコード。** 開発者はPromptQuorumにクローズドソースと説明したため、これらの記載はコード監査で確認されていません。
+- PromptQuorumは開発者のFaisal氏にアプリの説明を依頼しました。以下は2026年9月初めの開発者自身の言葉を読みやすく整えたもので、PromptQuorumの評価ではありません。その後変わった点があり、App Storeの現在の表記は39モデル、Proは1,500円で、無料版には1日の上限があります。
+- 費用もアカウントもなしでオフラインチャットを試せます。
+- 1日15件、2モデル、ペルソナ3種、ツール3種まで。
+- 1,500円を一度払うだけで、解約の手間がありません。
+- 無制限利用、音声入力、Daily Briefには必要です。
+- 選定は開発者。速度と品質はPromptQuorum未検証。
+- プライバシーの根拠は開発者とポリシーで、コード監査ではありません。
+- iPhone、iPad、Vision。Macは未確認
+- 無料版に上限。オープンソースか不明確。App Storeでの公開は2026年3月から
+- 無料かつオープンソースで、コードを確認できる。より手動でのモデル管理が必要
+- **アカウントなしでオフラインAIチャットを試したいiPhoneユーザー。** 無料版は1日15件までの軽い利用に向きます。
+- **サブスクリプションを避けたい方。** Proは買い切りで継続課金がありません。
+- **端末上の音声入力が欲しい方。** ProのWhisper音声入力は、開発者によると端末内で動作します。
+- **iPhoneのローカルAIアプリを比較中の方。** Private LLMのような有料アプリと並べて試せる無料の選択肢です。
+- **Android、Windows、Linuxのユーザー。** Pocket AIはApple向けアプリで、PromptQuorumはこの開発者のGoogle Play掲載を確認できませんでした。
+- 一部無料です。ダウンロードは無料でアカウントも不要ですが、無料版は1日15件、2モデル、ペルソナ3種、ツール3種までです。
+- 日本のApp Storeでは1,500円の買い切り（米国は9.99米ドル）で、サブスクリプションはありません。2026年12月時点の価格です。
+- 1日のメッセージ無制限、39モデルすべて、全ペルソナとツール、端末上の音声入力、Daily Brief、指示テンプレートのマーケット全体です。
+- はい。モデルをダウンロードすれば機内モードでもチャットできます。モデルや音声の取得とProの購入には通信が必要です。
+- 開発者によると、チャット、プロンプト、音声、Daily Briefのデータは端末内のアプリ専用領域に残ります。内容を含まない分析とクラッシュ報告は初期状態で送信され、オフにできます。
+- App Storeには開発元・販売元としてFaisal Ali Siddiqui氏が記載されています。
+- App Storeは39モデル（Qwen、Llama、Gemma、SmolLM、Ministral、Granite、Phi、DeepSeek蒸留版など）を挙げており、[llama.cpp](https://github.com/ggml-org/llama.cpp)で実行します。
+- 開発者はiPhone 12以降を挙げています。ストアはiOS・iPadOS 17.0以降が必要で、Apple VisionやM1以降のMac（macOSは未確認）も対象です。
+- はっきりしません。開発者はPromptQuorumにクローズドソースと説明しましたが、mypocketai.appのライセンスと利用規約はオープンソースとしています。アプリのリポジトリへのリンクは確認できませんでした。
+- App Storeのアプリ対応言語は英語とフランス語です。モデルが日本語でうまく答えるかはモデル次第で、PromptQuorumは検証していません。
+- 情報はまだ少なく、バージョン3.3.6の時点で米国ストアは5件の評価で2.8（5点満点）、ドイツは1件で5.0です。PromptQuorumはテストしていません。
+- ボイスレコーダーのPocket AIとは違いますか？
+- 違います。[heypocket.com](https://heypocket.com/)のPocketレコーダーはクラウドで処理する別のハードウェア製品です。同名の別アプリもあるため、開発者名を確認してください。
+- Private LLMやPocketPal AIと比べるとどうですか？
+- Pocket AIは上限付きの無料版と買い切りのProです。[Private LLM](/ja/power-local-llm/private-llm-review)は4.99米ドルの買い切りで140以上のモデル、[PocketPal AI](/ja/power-local-llm/pocketpal-ai-review)は無料のオープンソースでAndroidにも対応します。
+- 39のオープンモデルと、ダウンロード後のオフラインチャットは試す理由になります。無料版は1日15件までなので、日常的に使うならProの買い切り費用を見込んでください。
+- 注意点は2つです。プライバシーの根拠はコード監査ではなく開発者とポリシーであること、オープンソースに関する説明が食い違っていることです。また、App Storeでの公開は2026年3月からで、評価はまだ少数です。
+- [App StoreのPocket AI - No Internet](https://apps.apple.com/us/app/pocket-ai-no-internet/id6759989702)：価格、上限、モデル、バージョン、要件。
+- [Pocket AI公式サイト](https://mypocketai.app/)：機能、モデルサイズ、端末の目安。
+- [Pocket AIプライバシーポリシー](https://mypocketai.app/privacy)：データの扱いと分析。
+- [Pocket AIライセンスページ](https://mypocketai.app/licenses)：構成要素とライセンス表記。
+- 開発者Faisal氏との直接のやり取り（2026年9月8日以前にPromptQuorumへ提供）：開発者コメントとクローズドソースの説明。
+- Pocket AI - No Internet评测：iPhone离线AI聊天。免费版每天15条消息，Pro一次性买断，39个模型，附价格、设备要求与隐私说明。
+- Pocket AI - No Internet：通过llama.cpp和Metal在iPhone上离线运行AI聊天。免费版有每日上限，Pro一次买断9.99美元，无订阅。
+- **Pocket AI - No Internet是一款iPhone应用，通过[llama.cpp](https://github.com/ggml-org/llama.cpp)和Metal加速在设备上运行开放权重AI模型，无需账户，也不使用云端AI服务器。** 免费版每天15条消息、可下载2个模型；Pro为美区一次性购买9.99美元，无订阅。App Store列出39个模型，包括Qwen、Llama、Gemma、SmolLM、Ministral、Granite、Phi和DeepSeek蒸馏版。可对比[Private LLM评测](/zh/power-local-llm/private-llm
+- Yes, if you want to try offline AI chat on an iPhone without an account. Expect limits on the free tier: 15 messages a day and two downloaded models. Pro costs US$9.99 once and removes those limits. Skip it if you need Android or a source code you can audit; PromptQuorum has not tested the app.
+- Free to download; no account or sign-in.
+- Free tier: 15 messages a day, 2 downloaded models, 3 personas and 3 tools.
+- Pro: US$9.99 once (US store) for unlimited messages and models, voice input and Daily Brief.
+- Chat works in airplane mode once a model is downloaded.
+- The developer names iPhone 12 or newer; the listing requires iOS 17.0 or later.
+- 如果想在iPhone上不注册账户体验离线AI聊天，值得试用。但免费版有限制：每天15条消息、下载2个模型。Pro一次性9.99美元，解除限制。需要Android或可审计源代码的用户不适合。PromptQuorum未测试过该应用。
+- 免费版：每天15条消息、2个模型、3个角色、3个工具。
+- Pro：一次性9.99美元，消息和模型不限量，含语音输入和Daily Brief。
+- 开发者称需iPhone 12或更新机型；商店要求iOS 17.0以上。
+- Pocket AI - No Internet是Faisal Ali Siddiqui开发的iPhone应用，用llama.cpp和Metal在设备上运行开放权重模型；免费版每天15条消息，Pro一次性9.99美元。
+- 价格：免费[下载](https://apps.apple.com/us/app/pocket-ai-no-internet/id6759989702)，每天15条消息、2个模型；Pro一次性9.99美元（美区，2026年12月；台湾区NT$320）。
+- 开发者：Faisal Ali Siddiqui（App Store所列销售方）。
+- 模型：App Store称有39个开放模型，包括Qwen、Llama、Gemma、SmolLM、Ministral、Granite、Phi和DeepSeek蒸馏版。
+- 要求：开发者称需iPhone 12或更新机型；App Store要求iOS 17.0以上。
+- 是否开源尚不明确：开发者告诉PromptQuorum是闭源，但其[许可页面](https://mypocketai.app/licenses)称为开源。
+- 最新版本：[Apple App Store](https://apps.apple.com/us/app/pocket-ai-no-internet/id6759989702)上的3.3.6，2026年12月10日发布。
+- Pocket AI也收录于PromptQuorum的[本地LLM软件目录](/zh/directory)，该目录汇总多个平台的本地AI工具。
+- **Pocket AI - No Internet是一款iPhone应用,可下载开放权重语言模型并直接在设备上运行,回答不经云端模型。** 模型下载完成后,应用无需联网即可生成回复——推理通过llama.cpp在本地运行,并由苹果的Metal图形框架提供加速。
+- 本评测依据开发者对应用架构和模型库的自述,以及公开的App Store页面信息,而非独立的代码审计——据开发者介绍,该应用为闭源(见下方隐私部分)。
+- 在应用内模型库中选择模型。免费版可保留2个已下载模型；开发者建议iPhone 12和13使用较轻量的模型。
+- 如果每天15条消息和2个模型够用，可跳过。一次性购买解除这两项限制，并增加语音输入、Daily Brief以及全部角色和工具。
+- **Pocket AI - No Internet可免费下载，但有每日上限。** Pro是一次性终身购买，美区9.99美元（台湾区NT$320），无订阅。价格为2026年12月数据，各地区商店可能不同。
+- 每天15条消息、2个模型、3个角色、3个工具，下载后离线聊天
+- 语音输入、Daily Brief、完整市场和全部39个模型
+- 消息和模型不限量，全部角色和工具、语音输入、Daily Brief、市场
+- **App Store列出39个开放模型，包括Qwen、Llama、Gemma、SmolLM、Ministral、Granite、Phi和DeepSeek蒸馏版。** 开发者网站称采用Q4_K_M量化，下载大小约460 MB至2.7 GB。数量有所增加：2026年9月开发者向PromptQuorum给出的数字是28。
+- 模型通过开源推理引擎[llama.cpp](https://github.com/ggml-org/llama.cpp)运行，并借助苹果Metal进行GPU加速。开发者网站公布了自测速度数据，PromptQuorum未验证，请先在自己的iPhone上试用。
+- **开发者称需iPhone 12或更新机型，App Store要求iOS 17.0以上。** 开发者表示，设此下限是因为推理受内存限制。商店还列出iPadOS 17.0以上、Apple Vision和M1及以上芯片的Mac（标注未针对macOS验证）。应用界面语言为英语和法语，中国大陆区App Store未上架。
+- **Pocket AI无需账户，开发者称提示词、回复、聊天记录和语音均在设备上处理和保存。** 根据[隐私政策](https://mypocketai.app/privacy)，这些内容不会发送到云端AI服务器。网络用于下载模型和语音包、购买、使用分析、崩溃报告以及你主动发送的反馈。
+- 开发者称Pro的语音输入使用设备端Whisper，因此转写在本地完成，而非经由转写服务器。
+- **无需账户。** 无需创建个人资料或登录即可使用。
+- **下载后离线。** 模型下载后，飞行模式下也能聊天。
+- **分析默认开启。** 不含内容的使用事件发送给PostHog和Google Analytics，崩溃报告发送给Firebase，可在隐私设置中关闭。
+- **App Store隐私标签。** 开发者将购买记录、标识符、使用数据和诊断数据列为与你关联的数据。
+- **源代码。** 开发者告诉PromptQuorum该应用闭源，因此上述说法未经代码审计验证。
+- PromptQuorum请开发者Faisal介绍这款应用。以下是他在2026年9月初的原话，仅做排版整理，并非PromptQuorum的评价。部分数字已变化：App Store现列出39个模型、Pro售价9.99美元，免费版设有每日上限。
+- 清单由开发者选定；速度和质量PromptQuorum未测试。
+- iPhone、iPad、Vision；Mac未验证
+- 免费版有限制；是否开源不明；2026年3月起上架App Store
+- **想不注册账户体验离线AI聊天的iPhone用户。** 免费版适合每天不超过15条的轻度使用。
+- **希望避开订阅的读者。** Pro为一次性购买，无持续扣费。
+- **需要设备端语音输入的用户。** Pro提供基于Whisper的听写，开发者称在本地运行。
+- **正在比较iPhone本地AI应用的读者。** 相对Private LLM这类付费应用，Pocket AI是一个免费的起点。
+- **Android、Windows或Linux用户。** Pocket AI是苹果平台应用；PromptQuorum未找到该开发者的Google Play页面。
+- 部分免费。下载免费且无需账户，但免费版每天限15条消息、2个模型、3个角色和3个工具。
+- 美区App Store一次性9.99美元（台湾区NT$320），无订阅。价格为2026年12月数据。
+- 每日消息不限量、全部39个模型、所有角色和工具、设备端语音输入、Daily Brief以及完整的指令市场。
+- 可以，前提是已下载模型。之后在飞行模式下也能聊天。下载模型或语音、购买Pro时需要联网。
+- 开发者称聊天、提示词、语音和Daily Brief数据保存在设备上的应用私有存储中。不含内容的分析和崩溃报告默认发送，可关闭。
+- App Store所列的开发者和销售方是Faisal Ali Siddiqui。
+- App Store列出39个，包括Qwen、Llama、Gemma、SmolLM、Ministral、Granite、Phi和DeepSeek蒸馏版，通过[llama.cpp](https://github.com/ggml-org/llama.cpp)运行。
+- 开发者称需iPhone 12或更新机型。商店要求iOS或iPadOS 17.0以上，也列出Apple Vision和M1及以上的Mac（macOS未验证）。
+- Pocket AI - No Internet开源吗？
+- 不明确。开发者告诉PromptQuorum是闭源，而mypocketai.app的许可和条款页面称其开源。我们未找到应用的代码仓库链接。
+- App Store列出的应用语言是英语和法语。模型用中文回答的质量取决于模型，PromptQuorum未测试。
+- 样本很少：版本3.3.6时，美区商店5个评分，平均2.8（满分5）；德区1个评分，5.0。PromptQuorum未测试过该应用。
+- 不是。[heypocket.com](https://heypocket.com/)的Pocket录音器是另一款使用云端处理的硬件产品。也有其他应用叫Pocket AI，下载前请核对开发者名称。
+- Pocket AI与Private LLM、PocketPal AI相比如何？
+- Pocket AI是有限制的免费版加一次性Pro。[Private LLM](/zh/power-local-llm/private-llm-review)为4.99美元买断，模型超过140个。[PocketPal AI](/zh/power-local-llm/pocketpal-ai-review)免费开源，也支持Android。
+- 39个开放模型和下载后的离线聊天是值得尝试的理由。免费版每天限15条消息，经常使用的话应计入Pro的一次性费用。
+- 有两点需要谨慎：隐私说法依据开发者及其政策而非代码审计；关于是否开源的说法互相矛盾。此外，应用2026年3月才在App Store上架，评分很少。
+- [App Store上的Pocket AI - No Internet](https://apps.apple.com/us/app/pocket-ai-no-internet/id6759989702)：价格、限制、模型、版本和要求。
+- [Pocket AI官方网站](https://mypocketai.app/)：功能、模型大小和设备建议。
+- [Pocket AI隐私政策](https://mypocketai.app/privacy)：数据处理和分析。
+- [Pocket AI许可页面](https://mypocketai.app/licenses)：组件和许可说明。
+- 与开发者Faisal的直接往来（2026年9月8日前提供给PromptQuorum）：开发者自述及闭源说明。
+- Pocket AI: opiniones y análisis. Chat de IA sin conexión en iPhone, gratis con 15 mensajes al día, Pro de pago único, 39 modelos y privacidad.
+- Pocket AI - No Internet: chat de IA sin conexión en iPhone con llama.cpp y Metal. Plan gratis con límite diario y Pro de 9,99 US$ una vez, sin suscripción.
+- **Pocket AI - No Internet es una app para iPhone que ejecuta modelos de IA de pesos abiertos en el dispositivo mediante [llama.cpp](https://github.com/ggml-org/llama.cpp) con aceleración Metal, sin cuenta ni servidor de IA en la nube.** El plan gratuito permite 15 mensajes al día y dos modelos desca
+- Yes, if you want to try offline AI chat on an iPhone without an account. Expect limits on the free tier: 15 messages a day and two downloaded models. Pro costs US$9.99 once and removes those limits. Skip it if you need Android or a source code you can audit; PromptQuorum has not tested the app.
+- Free to download; no account or sign-in.
+- Free tier: 15 messages a day, 2 downloaded models, 3 personas and 3 tools.
+- Pro: US$9.99 once (US store) for unlimited messages and models, voice input and Daily Brief.
+- Chat works in airplane mode once a model is downloaded.
+- The developer names iPhone 12 or newer; the listing requires iOS 17.0 or later.
+- Sí, si quieres probar un chat de IA sin conexión en iPhone sin crear una cuenta. El plan gratuito tiene límites: 15 mensajes al día y dos modelos descargados. Pro cuesta 9,99 US$ una vez y los elimina. No te conviene si necesitas Android o código auditable; PromptQuorum no ha probado la app.
+- Descarga gratuita; sin cuenta ni inicio de sesión.
+- Plan gratuito: 15 mensajes al día, 2 modelos, 3 personas y 3 herramientas.
+- Pro: 9,99 US$ una vez para mensajes y modelos ilimitados, voz y Daily Brief.
+- El chat funciona en modo avión con un modelo descargado.
+- El desarrollador indica iPhone 12 o posterior; la ficha exige iOS 17.0.
+- Pocket AI - No Internet es una app para iPhone de Faisal Ali Siddiqui que ejecuta modelos de pesos abiertos en el dispositivo con llama.cpp y Metal, con un plan gratuito de 15 mensajes al día y un desbloqueo Pro único de 9,99 US$.
+- Precio: [descarga](https://apps.apple.com/us/app/pocket-ai-no-internet/id6759989702) gratuita con 15 mensajes al día y 2 modelos; Pro por 9,99 US$ una vez (tienda de EE. UU., diciembre de 2026).
+- Desarrollador: Faisal Ali Siddiqui, el vendedor que figura en la App Store.
+- Modelos: 39 modelos abiertos según la App Store, entre ellos Qwen, Llama, Gemma, SmolLM, Ministral, Granite, Phi y destilados de DeepSeek.
+- Requisito: el desarrollador indica iPhone 12 o posterior; la App Store exige iOS 17.0 o superior.
+- Código abierto: no está claro. El desarrollador dijo a PromptQuorum que es cerrado; su [página de licencias](https://mypocketai.app/licenses) lo llama de código abierto.
+- Última versión: 3.3.6 en la [App Store de Apple](https://apps.apple.com/us/app/pocket-ai-no-internet/id6759989702), publicada el 10 de diciembre de 2026.
+- Pocket AI figura además en el [directorio de software LLM local](/es/directory) de PromptQuorum, que recoge herramientas de IA local de varias plataformas.
+- **Pocket AI - No Internet es una app para iPhone que descarga modelos de lenguaje de pesos abiertos y los ejecuta directamente en el dispositivo, sin un modelo en la nube que responda.** Una vez descargado un modelo, la app no necesita conexión a internet para generar una respuesta — la inferencia s
+- Esta reseña se basa en la propia descripción del desarrollador sobre la arquitectura y el catálogo de modelos de la app, y en la ficha pública de la App Store, no en una auditoría de código independiente — según el desarrollador, la app es de código cerrado (vea la sección de Privacidad más abajo).
+- Elige un modelo del catálogo de la app. El plan gratuito mantiene dos modelos descargados; para iPhone 12 y 13 el desarrollador aconseja modelos ligeros.
+- Opcional: desbloquear Pro
+- Sáltalo si te bastan 15 mensajes al día y dos modelos. Un pago único elimina ambos límites y añade voz, Daily Brief y todas las personas y herramientas.
+- **Pocket AI - No Internet se descarga gratis, con límites diarios.** Pro es un pago único de por vida de 9,99 US$ en la App Store de EE. UU., sin suscripción. Precio de diciembre de 2026; en tu país puede ser distinto.
+- 15 mensajes al día, 2 modelos descargados, 3 personas, 3 herramientas y chat sin conexión
+- Voz, Daily Brief, el mercado completo y los 39 modelos
+- Mensajes y modelos ilimitados, todas las personas y herramientas, voz, Daily Brief y mercado
+- Ningún coste recurrente: es un pago único
+- **La App Store menciona 39 modelos abiertos, entre ellos Qwen, Llama, Gemma, SmolLM, Ministral, Granite, Phi y destilados de DeepSeek.** La web del desarrollador indica descargas de unos 460 MB a 2,7 GB con cuantización Q4_K_M. La cifra ha crecido: en septiembre de 2026 el desarrollador dijo 28 a Pr
+- Los modelos se ejecutan con [llama.cpp](https://github.com/ggml-org/llama.cpp), un motor de inferencia de código abierto, y Metal de Apple para la aceleración por GPU. La web del desarrollador publica sus propias cifras de velocidad; PromptQuorum no las ha probado, así que prueba un modelo en tu iPh
+- **El desarrollador indica iPhone 12 o posterior, y la App Store exige iOS 17.0 o superior.** Según el desarrollador, el mínimo existe porque la inferencia está limitada por la memoria. La ficha incluye también iPadOS 17.0, Apple Vision y Mac con chip M1 o posterior (no verificada para macOS). Los id
+- **Pocket AI no exige cuenta, y el desarrollador afirma que las consultas, respuestas, chats y audio de voz se procesan y guardan en el dispositivo.** Según la [política de privacidad](https://mypocketai.app/privacy), no se envían a un servidor de IA en la nube. La red se usa para descargas, compras,
+- La entrada de voz de Pro usa Whisper en el dispositivo, según el desarrollador, así que el dictado se transcribe localmente y no en un servidor.
+- **Sin cuenta.** La app se usa sin crear un perfil ni iniciar sesión.
+- **Sin conexión tras la descarga.** Con un modelo descargado, el chat funciona en modo avión.
+- **La analítica viene activada.** Eventos sin contenido van a PostHog y Google Analytics, y los fallos a Firebase. Se puede desactivar en los ajustes de privacidad.
+- **Etiqueta de privacidad de la App Store.** El desarrollador declara compras, identificadores, datos de uso y diagnósticos como datos vinculados a ti.
+- **Código fuente.** El desarrollador dijo a PromptQuorum que es cerrado, así que estas afirmaciones no se han verificado con una auditoría del código.
+- PromptQuorum pidió a Faisal, desarrollador de Pocket AI, que describiera la app. El texto siguiente son sus propias palabras de principios de septiembre de 2026, ligeramente reformateadas; no es la valoración de PromptQuorum. Algunas cifras han cambiado: la App Store menciona ahora 39 modelos y Pro 
+- Probar el chat sin conexión sin pagar ni crear cuenta.
+- 15 mensajes al día, 2 modelos descargados, 3 personas y 3 herramientas.
+- Pagas 9,99 US$ una vez; no hay suscripción que cancelar.
+- Necesario para uso ilimitado, voz y Daily Brief.
+- 39 modelos sin buscar archivos por tu cuenta.
+- Lo elige el desarrollador; PromptQuorum no ha probado velocidad ni calidad.
+- La privacidad se basa en el desarrollador y su política, no en una auditoría del código.
+- iPhone, iPad, Vision; Mac sin verificar
+- Gratis con límites; Pro 9,99 US$ una vez
+- 39 modelos según la App Store
+- Límites en el plan gratis; estado de código abierto incierto; en la App Store desde marzo de 2026
+- Gratis y de código abierto, con código que puede revisar; requiere más gestión manual de modelos
+- **Usuarios de iPhone que quieren probar un chat de IA sin conexión y sin cuenta.** El plan gratuito cubre un uso ligero de hasta 15 mensajes al día.
+- **Lectores que quieren evitar una suscripción.** Pro es un pago único sin cargos recurrentes.
+- **Usuarios que quieren dictado en el dispositivo.** Pro añade voz con Whisper que, según el desarrollador, se ejecuta localmente.
+- **Lectores que comparan apps de IA local para iPhone.** Pocket AI es un punto de partida gratuito frente a una app de pago como Private LLM.
+- **Usuarios de Android, Windows o Linux.** Pocket AI es una app de Apple; PromptQuorum no ha encontrado ninguna ficha de este desarrollador en Google Play.
+- En parte. La descarga es gratuita y sin cuenta, pero el plan gratuito permite 15 mensajes al día, dos modelos, tres personas y tres herramientas.
+- ¿Cuánto cuesta Pocket AI Pro?
+- 9,99 US$ una sola vez en la App Store de EE. UU., sin suscripción. Precio de diciembre de 2026; puede variar según el país.
+- Mensajes diarios ilimitados, los 39 modelos, todas las personas y herramientas, voz en el dispositivo, Daily Brief y el mercado completo de instrucciones.
+- ¿Funciona Pocket AI sin wifi?
+- Sí, una vez descargado un modelo. El chat funciona entonces en modo avión. Necesitas conexión para descargar modelos o voces y para comprar Pro.
+- ¿Dónde guarda Pocket AI los datos?
+- Según el desarrollador, chats, consultas, audio y datos de Daily Brief quedan en el almacenamiento privado de la app. La analítica sin contenido y los fallos se envían por defecto y pueden desactivarse.
+- ¿Quién está detrás de Pocket AI?
+- La App Store indica a Faisal Ali Siddiqui como desarrollador y vendedor.
+- La App Store menciona 39, entre ellos Qwen, Llama, Gemma, SmolLM, Ministral, Granite, Phi y destilados de DeepSeek, ejecutados con [llama.cpp](https://github.com/ggml-org/llama.cpp).
+- ¿En qué dispositivos funciona Pocket AI?
+- El desarrollador indica iPhone 12 o posterior. La ficha exige iOS o iPadOS 17.0 e incluye Apple Vision y Mac con M1 o posterior (no verificada para macOS).
+- No está claro. El desarrollador dijo a PromptQuorum que es cerrado, pero las páginas de licencias y términos de mypocketai.app lo llaman de código abierto. No encontramos enlace a un repositorio.
+- ¿Está Pocket AI en español?
+- La App Store indica inglés y francés como idiomas de la app. Que un modelo responda bien en español depende del modelo; PromptQuorum no lo ha probado.
+- ¿Qué opiniones hay sobre Pocket AI?
+- Hay pocas: con la versión 3.3.6, la tienda de EE. UU. muestra 2,8 de 5 con cinco valoraciones y la alemana 5,0 con una. PromptQuorum no ha probado la app.
+- ¿Es la grabadora de voz Pocket AI?
+- No. La grabadora Pocket de [heypocket.com](https://heypocket.com/) es un producto físico aparte con procesamiento en la nube. Otras apps también se llaman Pocket AI: comprueba el nombre del desarrollador antes de descargar.
+- Pocket AI es gratis con límites y un desbloqueo Pro único. [Private LLM](/es/power-local-llm/private-llm-review) es un pago único de 4,99 US$ con más de 140 modelos. [PocketPal AI](/es/power-local-llm/pocketpal-ai-review) es gratis, de código abierto y también está en Android.
+- El catálogo de 39 modelos abiertos y el chat sin conexión tras la descarga justifican probarla. El plan gratuito se limita a 15 mensajes al día, así que quien la use a menudo tendrá que pagar Pro una vez.
+- Dos puntos piden cautela: la privacidad se basa en el desarrollador y su política y no en una auditoría del código, y lo que se afirma sobre el código abierto se contradice. Además, la app está en la App Store solo desde marzo de 2026 y tiene pocas valoraciones.
+- [Pocket AI - No Internet en la App Store](https://apps.apple.com/us/app/pocket-ai-no-internet/id6759989702): precio, límites, modelos, versión y requisitos.
+- [Sitio oficial de Pocket AI](https://mypocketai.app/): funciones, tamaños de modelos y guía de dispositivos.
+- [Política de privacidad de Pocket AI](https://mypocketai.app/privacy): tratamiento de datos y analítica.
+- [Página de licencias de Pocket AI](https://mypocketai.app/licenses): componentes y declaraciones de licencia.
+- Correspondencia directa con Faisal, el desarrollador, facilitada a PromptQuorum antes del 8 de septiembre de 2026: declaración del creador y estado de código cerrado.
+- Pocket AI: análise e opiniões. Chat de IA offline no iPhone, grátis com 15 mensagens por dia, Pro em compra única, 39 modelos e privacidade.
+- Pocket AI - No Internet: chat de IA offline no iPhone com llama.cpp e Metal. Plano grátis com limite diário e Pro por US$ 9,99 uma vez, sem assinatura.
+- **O Pocket AI - No Internet é um app para iPhone que executa modelos de IA de pesos abertos no dispositivo via [llama.cpp](https://github.com/ggml-org/llama.cpp) com aceleração Metal, sem conta e sem servidor de IA na nuvem.** O plano gratuito permite 15 mensagens por dia e dois modelos baixados; o 
+- Yes, if you want to try offline AI chat on an iPhone without an account. Expect limits on the free tier: 15 messages a day and two downloaded models. Pro costs US$9.99 once and removes those limits. Skip it if you need Android or a source code you can audit; PromptQuorum has not tested the app.
+- Free to download; no account or sign-in.
+- Free tier: 15 messages a day, 2 downloaded models, 3 personas and 3 tools.
+- Pro: US$9.99 once (US store) for unlimited messages and models, voice input and Daily Brief.
+- Chat works in airplane mode once a model is downloaded.
+- The developer names iPhone 12 or newer; the listing requires iOS 17.0 or later.
+- Sim, se você quer experimentar um chat de IA offline no iPhone sem criar conta. O plano gratuito tem limites: 15 mensagens por dia e dois modelos baixados. O Pro custa US$ 9,99 uma vez e remove esses limites. Não é indicado se você precisa de Android ou de código auditável; o PromptQuorum não testou
+- Download grátis; sem conta nem login.
+- Plano gratuito: 15 mensagens por dia, 2 modelos, 3 personas e 3 ferramentas.
+- Pro: US$ 9,99 uma vez para mensagens e modelos ilimitados, voz e Daily Brief.
+- O chat funciona no modo avião com um modelo baixado.
+- O desenvolvedor indica iPhone 12 ou mais recente; a ficha exige iOS 17.0.
+- O Pocket AI - No Internet é um app para iPhone de Faisal Ali Siddiqui que executa modelos de pesos abertos no dispositivo com llama.cpp e Metal, com plano gratuito de 15 mensagens por dia e desbloqueio Pro único de US$ 9,99.
+- Preço: [download](https://apps.apple.com/us/app/pocket-ai-no-internet/id6759989702) grátis com 15 mensagens por dia e 2 modelos; Pro por US$ 9,99 uma vez (loja dos EUA, dezembro de 2026).
+- Desenvolvedor: Faisal Ali Siddiqui, o vendedor indicado na App Store.
+- Modelos: 39 modelos abertos segundo a App Store, entre eles Qwen, Llama, Gemma, SmolLM, Ministral, Granite, Phi e destilados do DeepSeek.
+- Requisito: o desenvolvedor indica iPhone 12 ou mais recente; a App Store exige iOS 17.0 ou superior.
+- Código aberto: não está claro. O desenvolvedor disse ao PromptQuorum que é fechado; a [página de licenças](https://mypocketai.app/licenses) dele diz código aberto.
+- Versão mais recente: 3.3.6 na [App Store da Apple](https://apps.apple.com/us/app/pocket-ai-no-internet/id6759989702), lançada em 10 de dezembro de 2026.
+- O Pocket AI também aparece no [diretório de software de LLM local](/pt/directory) do PromptQuorum, que reúne ferramentas de IA local de várias plataformas.
+- **O Pocket AI - No Internet é um aplicativo para iPhone que baixa modelos de linguagem de pesos abertos e os executa diretamente no dispositivo, sem um modelo na nuvem respondendo.** Depois que um modelo é baixado, o aplicativo não precisa de conexão com a internet para gerar uma resposta — a inferê
+- Esta análise se baseia na própria descrição do desenvolvedor sobre a arquitetura e o catálogo de modelos do aplicativo, e na ficha pública da App Store, e não em uma auditoria de código independente — segundo o desenvolvedor, o aplicativo é de código fechado (veja a seção Privacidade abaixo).
+- Escolha um modelo no catálogo do app. O plano gratuito mantém dois modelos baixados; para iPhone 12 e 13 o desenvolvedor recomenda modelos leves.
+- Opcional: desbloquear o Pro
+- Pule se 15 mensagens por dia e dois modelos bastam. Uma compra única remove os dois limites e adiciona voz, Daily Brief e todas as personas e ferramentas.
+- **O Pocket AI - No Internet pode ser baixado de graça, com limites diários.** O Pro é uma compra vitalícia única de US$ 9,99 na App Store dos EUA, sem assinatura. Preço de dezembro de 2026; no seu país pode ser diferente.
+- 15 mensagens por dia, 2 modelos baixados, 3 personas, 3 ferramentas e chat offline
+- Voz, Daily Brief, o mercado completo e os 39 modelos
+- Mensagens e modelos ilimitados, todas as personas e ferramentas, voz, Daily Brief e mercado
+- Nenhum custo recorrente: é uma compra única
+- **A App Store cita 39 modelos abertos, entre eles Qwen, Llama, Gemma, SmolLM, Ministral, Granite, Phi e destilados do DeepSeek.** O site do desenvolvedor informa downloads de cerca de 460 MB a 2,7 GB com quantização Q4_K_M. O número cresceu: em setembro de 2026 o desenvolvedor informou 28 ao PromptQ
+- Os modelos rodam com [llama.cpp](https://github.com/ggml-org/llama.cpp), um motor de inferência de código aberto, e com o Metal da Apple para aceleração por GPU. O site do desenvolvedor publica números próprios de velocidade; o PromptQuorum não os testou, então experimente um modelo no seu iPhone.
+- **O desenvolvedor indica iPhone 12 ou mais recente, e a App Store exige iOS 17.0 ou superior.** Segundo o desenvolvedor, o mínimo existe porque a inferência é limitada pela memória. A ficha inclui também iPadOS 17.0, Apple Vision e Macs com chip M1 ou posterior (não verificada para macOS). Os idioma
+- **O Pocket AI não exige conta, e o desenvolvedor afirma que prompts, respostas, conversas e áudio de voz são processados e guardados no dispositivo.** Segundo a [política de privacidade](https://mypocketai.app/privacy), eles não são enviados a um servidor de IA na nuvem. A rede é usada para download
+- A entrada de voz do Pro usa o Whisper no dispositivo, segundo o desenvolvedor, então o ditado é transcrito localmente e não em um servidor.
+- **Sem conta.** O app pode ser usado sem criar perfil nem fazer login.
+- **Offline após o download.** Com um modelo baixado, o chat funciona no modo avião.
+- **Estatísticas vêm ativadas.** Eventos sem conteúdo vão para o PostHog e o Google Analytics, e falhas para o Firebase. Dá para desligar nos ajustes de privacidade.
+- **Rótulo de privacidade da App Store.** O desenvolvedor declara compras, identificadores, dados de uso e diagnósticos como dados vinculados a você.
+- **Código-fonte.** O desenvolvedor disse ao PromptQuorum que é fechado, então essas afirmações não foram verificadas por auditoria de código.
+- O PromptQuorum pediu a Faisal, desenvolvedor do Pocket AI, que descrevesse o app. O texto abaixo traz as palavras dele, do início de setembro de 2026, levemente reformatadas; não é a avaliação do PromptQuorum. Alguns números mudaram: a App Store agora cita 39 modelos e o Pro a US$ 9,99, e o plano gr
+- Experimentar o chat offline sem pagar nem criar conta.
+- 15 mensagens por dia, 2 modelos baixados, 3 personas e 3 ferramentas.
+- Pague US$ 9,99 uma vez; não há assinatura para cancelar.
+- Necessário para uso ilimitado, voz e Daily Brief.
+- 39 modelos sem procurar arquivos por conta própria.
+- A lista é do desenvolvedor; o PromptQuorum não testou velocidade nem qualidade.
+- A privacidade se apoia no desenvolvedor e na política dele, não em auditoria de código.
+- iPhone, iPad, Vision; Mac não verificado
+- Grátis com limites; Pro US$ 9,99 uma vez
+- 39 modelos segundo a App Store
+- Limites no plano grátis; status de código aberto incerto; na App Store desde março de 2026
+- Gratuito e de código aberto, com código que pode ser inspecionado; exige mais gerenciamento manual de modelos
+- **Donos de iPhone que querem experimentar um chat de IA offline sem conta.** O plano gratuito cobre uso leve de até 15 mensagens por dia.
+- **Leitores que querem evitar assinatura.** O Pro é uma compra única sem cobranças recorrentes.
+- **Usuários que querem ditado no dispositivo.** O Pro adiciona voz com Whisper que, segundo o desenvolvedor, roda localmente.
+- **Leitores que comparam apps de IA local para iPhone.** O Pocket AI é um ponto de partida grátis diante de um app pago como o Private LLM.
+- **Usuários de Android, Windows ou Linux.** O Pocket AI é um app da Apple; o PromptQuorum não encontrou ficha deste desenvolvedor no Google Play.
+- O Pocket AI - No Internet é grátis?
+- Em parte. O download é grátis e sem conta, mas o plano gratuito permite 15 mensagens por dia, dois modelos, três personas e três ferramentas.
+- Quanto custa o Pocket AI Pro?
+- US$ 9,99 uma única vez na App Store dos EUA, sem assinatura. Preço de dezembro de 2026; pode variar conforme o país.
+- O que o desbloqueio Pro inclui?
+- Mensagens diárias ilimitadas, os 39 modelos, todas as personas e ferramentas, voz no dispositivo, Daily Brief e o mercado completo de instruções.
+- O Pocket AI funciona sem wifi?
+- Sim, depois de baixar um modelo. O chat funciona então no modo avião. A conexão é necessária para baixar modelos ou vozes e para comprar o Pro.
+- Onde o Pocket AI armazena os dados?
+- Segundo o desenvolvedor, conversas, prompts, áudio e dados do Daily Brief ficam no armazenamento privado do app. Estatísticas sem conteúdo e falhas são enviadas por padrão e podem ser desativadas.
+- Quem está por trás do Pocket AI?
+- A App Store indica Faisal Ali Siddiqui como desenvolvedor e vendedor.
+- A App Store cita 39, entre eles Qwen, Llama, Gemma, SmolLM, Ministral, Granite, Phi e destilados do DeepSeek, executados com [llama.cpp](https://github.com/ggml-org/llama.cpp).
+- Em quais aparelhos o Pocket AI roda?
+- O desenvolvedor indica iPhone 12 ou mais recente. A ficha exige iOS ou iPadOS 17.0 e inclui Apple Vision e Macs com M1 ou posterior (não verificada para macOS).
+- Não está claro. O desenvolvedor disse ao PromptQuorum que é fechado, mas as páginas de licenças e termos de mypocketai.app dizem código aberto. Não encontramos link para um repositório.
+- O Pocket AI está em português?
+- A App Store indica inglês e francês como idiomas do app. Se um modelo responde bem em português depende do modelo; o PromptQuorum não testou isso.
+- Quais são as opiniões sobre o Pocket AI?
+- São poucas: na versão 3.3.6, a loja dos EUA mostra 2,8 de 5 com cinco avaliações e a alemã 5,0 com uma. O PromptQuorum não testou o app.
+- É o gravador de voz Pocket AI?
+- Não. O gravador Pocket de [heypocket.com](https://heypocket.com/) é um produto físico separado, com processamento na nuvem. Outros apps também se chamam Pocket AI: confira o nome do desenvolvedor antes de baixar.
+- O Pocket AI é grátis com limites e um desbloqueio Pro único. O [Private LLM](/pt/power-local-llm/private-llm-review) é uma compra única de US$ 4,99 com mais de 140 modelos. O [PocketPal AI](/pt/power-local-llm/pocketpal-ai-review) é grátis, de código aberto e também está no Android.
+- O catálogo de 39 modelos abertos e o chat offline após o download justificam um teste. O plano gratuito se limita a 15 mensagens por dia, então quem usa com frequência terá de pagar o Pro uma vez.
+- Dois pontos pedem cautela: a privacidade se apoia no desenvolvedor e na política dele, não em auditoria de código, e o que se diz sobre código aberto se contradiz. Além disso, o app está na App Store só desde março de 2026 e tem poucas avaliações.
+- [Pocket AI - No Internet na App Store](https://apps.apple.com/us/app/pocket-ai-no-internet/id6759989702): preço, limites, modelos, versão e requisitos.
+- [Site oficial do Pocket AI](https://mypocketai.app/): recursos, tamanhos de modelos e orientação sobre aparelhos.
+- [Política de privacidade do Pocket AI](https://mypocketai.app/privacy): tratamento de dados e estatísticas.
+- [Página de licenças do Pocket AI](https://mypocketai.app/licenses): componentes e declarações de licença.
+- Correspondência direta com Faisal, o desenvolvedor, fornecida ao PromptQuorum antes de 8 de setembro de 2026: declaração do criador e status de código fechado.
+- مراجعة Pocket AI - No Internet: دردشة ذكاء اصطناعي على آيفون دون إنترنت، 15 رسالة يوميًا مجانًا، وPro بشراء لمرة واحدة، و39 نموذجًا والخصوصية.
+- Pocket AI - No Internet: دردشة على آيفون دون إنترنت عبر llama.cpp وMetal. خطة مجانية بحد يومي، وPro بسعر 39.99 ر.س لمرة واحدة دون اشتراك.
+- **‏Pocket AI - No Internet تطبيق آيفون يشغّل نماذج ذكاء اصطناعي مفتوحة الأوزان على الجهاز عبر [llama.cpp](https://github.com/ggml-org/llama.cpp) مع تسريع Metal، دون حساب ودون خادم ذكاء اصطناعي سحابي.** تتيح الخطة المجانية 15 رسالة يوميًا ونموذجين منزّلين؛ وPro شراء لمرة واحدة بسعر 39.99 ر.س دون اشتر
+- Yes, if you want to try offline AI chat on an iPhone without an account. Expect limits on the free tier: 15 messages a day and two downloaded models. Pro costs US$9.99 once and removes those limits. Skip it if you need Android or a source code you can audit; PromptQuorum has not tested the app.
+- Free to download; no account or sign-in.
+- Free tier: 15 messages a day, 2 downloaded models, 3 personas and 3 tools.
+- Pro: US$9.99 once (US store) for unlimited messages and models, voice input and Daily Brief.
+- Chat works in airplane mode once a model is downloaded.
+- The developer names iPhone 12 or newer; the listing requires iOS 17.0 or later.
+- نعم إذا أردت تجربة دردشة ذكاء اصطناعي دون إنترنت على آيفون ودون حساب. لكن الخطة المجانية محدودة: 15 رسالة يوميًا ونموذجان منزّلان. يزيل Pro هذه الحدود بسعر 39.99 ر.س لمرة واحدة. لا يناسبك إن كنت تحتاج أندرويد أو شيفرة مصدرية قابلة للتدقيق؛ لم يختبر PromptQuorum التطبيق.
+- التنزيل مجاني دون حساب أو تسجيل دخول.
+- الخطة المجانية: 15 رسالة يوميًا ونموذجان و3 شخصيات و3 أدوات.
+- Pro: ‏39.99 ر.س لمرة واحدة لرسائل ونماذج غير محدودة وإدخال صوتي وDaily Brief.
+- تعمل الدردشة في وضع الطيران بعد تنزيل نموذج.
+- يذكر المطوّر آيفون 12 أو أحدث؛ ويشترط المتجر iOS 17.0.
+- ‏Pocket AI - No Internet تطبيق آيفون من Faisal Ali Siddiqui يشغّل نماذج مفتوحة الأوزان على الجهاز عبر llama.cpp وMetal، مع خطة مجانية بـ15 رسالة يوميًا وفتح Pro لمرة واحدة بسعر 39.99 ر.س.
+- السعر: [التنزيل](https://apps.apple.com/us/app/pocket-ai-no-internet/id6759989702) مجاني مع 15 رسالة يوميًا ونموذجين؛ وPro بسعر 39.99 ر.س لمرة واحدة (ديسمبر 2026).
+- المطوّر: Faisal Ali Siddiqui، البائع المذكور في App Store.
+- النماذج: 39 نموذجًا مفتوحًا وفق App Store، منها Qwen وLlama وGemma وSmolLM وMinistral وGranite وPhi ونسخ DeepSeek المقطّرة.
+- المتطلبات: يذكر المطوّر آيفون 12 أو أحدث؛ ويشترط App Store نظام iOS 17.0 أو أحدث.
+- المصدر المفتوح: الوضع غير واضح. أبلغ المطوّر PromptQuorum أنه مغلق المصدر، بينما تصفه [صفحة التراخيص](https://mypocketai.app/licenses) بأنه مفتوح المصدر.
+- أحدث إصدار: 3.3.6 في [App Store من Apple](https://apps.apple.com/us/app/pocket-ai-no-internet/id6759989702)، صدر في 10 ديسمبر 2026.
+- يظهر Pocket AI أيضًا في [دليل برمجيات LLM المحلية](/ar/directory) من PromptQuorum الذي يجمع أدوات الذكاء الاصطناعي المحلي عبر المنصات.
+- **Pocket AI - No Internet هو تطبيق آيفون يقوم بتنزيل نماذج لغوية مفتوحة الأوزان وتشغيلها مباشرة على الجهاز، دون نموذج سحابي يتولى الرد.** بمجرد تنزيل نموذج، لا يحتاج التطبيق إلى اتصال بالإنترنت لتوليد رد — يتم الاستدلال محليًا عبر llama.cpp، مسرَّع بإطار عمل Metal الرسومي من آبل.
+- تعتمد هذه المراجعة على وصف المطوّر الخاص لبنية التطبيق وكتالوج النماذج، وعلى صفحة متجر التطبيقات العامة، وليس على تدقيق مستقل للشيفرة — فالتطبيق مغلق المصدر وفق المطوّر (راجع قسم الخصوصية أدناه).
+- اختر نموذجًا من كتالوج التطبيق. تحتفظ الخطة المجانية بنموذجين منزّلين؛ وينصح المطوّر بالنماذج الخفيفة على آيفون 12 و13.
+- تجاوز هذه الخطوة إن كانت 15 رسالة يوميًا ونموذجان تكفيك. يزيل الشراء لمرة واحدة الحدّين ويضيف الإدخال الصوتي وDaily Brief وكل الشخصيات والأدوات.
+- **‏Pocket AI - No Internet مجاني التنزيل لكن بحدود يومية.** Pro شراء لمرة واحدة مدى الحياة بسعر 39.99 ر.س (9.99 دولار في المتجر الأمريكي) دون اشتراك. الأسعار لشهر ديسمبر 2026 وتختلف بحسب المتجر.
+- 15 رسالة يوميًا ونموذجان و3 شخصيات و3 أدوات ودردشة دون إنترنت بعد التنزيل
+- الإدخال الصوتي وDaily Brief والسوق الكامل وجميع النماذج الـ39
+- رسائل ونماذج غير محدودة وكل الشخصيات والأدوات والصوت وDaily Brief والسوق
+- لا توجد تكلفة متكررة: شراء واحد
+- **يذكر App Store 39 نموذجًا مفتوحًا منها Qwen وLlama وGemma وSmolLM وMinistral وGranite وPhi ونسخ DeepSeek المقطّرة.** يذكر موقع المطوّر أحجام تنزيل بين نحو 460 ميغابايت و2.7 غيغابايت بتكميم Q4_K_M. وقد زاد العدد: أبلغ المطوّر PromptQuorum في سبتمبر 2026 بأنه 28.
+- تعمل النماذج عبر [llama.cpp](https://github.com/ggml-org/llama.cpp)، وهو محرك استدلال مفتوح المصدر، مع Metal من Apple لتسريع المعالج الرسومي. ينشر موقع المطوّر أرقام سرعة خاصة به لم يختبرها PromptQuorum، لذا جرّب نموذجًا على جهازك أولًا.
+- **يذكر المطوّر آيفون 12 أو أحدث، ويشترط App Store نظام iOS 17.0 أو أحدث.** ووفق المطوّر يعود هذا الحد إلى أن الاستدلال مقيّد بالذاكرة. تشمل صفحة المتجر أيضًا iPadOS 17.0 وApple Vision وأجهزة Mac بشريحة M1 أو أحدث (موسومة بأنها غير متحقق منها على macOS). لغتا واجهة التطبيق الإنجليزية والفرنسية، وهو غ
+- **لا يحتاج Pocket AI إلى حساب، ويذكر المطوّر أن الطلبات والردود والمحادثات والصوت تُعالج وتُحفظ على الجهاز.** ووفق [سياسة الخصوصية](https://mypocketai.app/privacy) لا تُرسل إلى خادم ذكاء اصطناعي سحابي. تُستخدم الشبكة لتنزيل النماذج وحزم الصوت والشراء والتحليلات وتقارير الأعطال والملاحظات التي ترسلها
+- يستخدم الإدخال الصوتي في Pro نموذج Whisper على الجهاز وفق المطوّر، فيُفرَّغ الإملاء محليًا بدل خادم تفريغ.
+- **لا حاجة إلى حساب.** يمكن استخدام التطبيق دون إنشاء ملف أو تسجيل دخول.
+- **يعمل دون إنترنت بعد التنزيل.** بعد تنزيل نموذج تعمل الدردشة في وضع الطيران.
+- **التحليلات مفعّلة افتراضيًا.** تُرسل أحداث استخدام دون محتوى إلى PostHog وGoogle Analytics وتقارير الأعطال إلى Firebase، ويمكن إيقافها من إعدادات الخصوصية.
+- **بطاقة الخصوصية في App Store.** يصرّح المطوّر بأن المشتريات والمعرّفات وبيانات الاستخدام والتشخيص بيانات مرتبطة بك.
+- **الشيفرة المصدرية.** أبلغ المطوّر PromptQuorum أن التطبيق مغلق المصدر، لذا لم يُتحقق من هذه الأقوال بتدقيق للشيفرة.
+- طلب PromptQuorum من Faisal، مطوّر Pocket AI، وصف التطبيق. النص التالي كلماته من مطلع سبتمبر 2026 بتنسيق طفيف، وليس تقييم PromptQuorum. تغيّرت بعض الأرقام منذئذ: يذكر App Store الآن 39 نموذجًا وسعر Pro هو 39.99 ر.س، وللخطة المجانية حدود يومية.
+- تجربة الدردشة دون إنترنت بلا تكلفة ولا حساب.
+- 15 رسالة يوميًا ونموذجان و3 شخصيات و3 أدوات.
+- تدفع 39.99 ر.س مرة واحدة دون اشتراك تلغيه.
+- مطلوب للاستخدام غير المحدود والصوت وDaily Brief.
+- 39 نموذجًا دون البحث عن الملفات بنفسك.
+- القائمة من اختيار المطوّر؛ لم يختبر PromptQuorum السرعة أو الجودة.
+- أقوال الخصوصية تستند إلى المطوّر وسياسته لا إلى تدقيق للشيفرة.
+- آيفون وآيباد وVision؛ Mac غير متحقق
+- مجاني بحدود يومية؛ Pro بـ39.99 ر.س مرة
+- حدود في المجاني؛ وضع المصدر المفتوح غير واضح؛ في App Store منذ مارس 2026
+- مجاني ومفتوح المصدر، ويمكنك فحص شيفرته؛ يتطلب إدارة نماذج يدوية أكبر
+- **مالكو آيفون الراغبون في تجربة دردشة دون إنترنت ودون حساب.** تكفي الخطة المجانية لاستخدام خفيف حتى 15 رسالة يوميًا.
+- **من يريد تجنب الاشتراك.** Pro شراء واحد دون رسوم متكررة.
+- **من يريد إدخالًا صوتيًا على الجهاز.** يضيف Pro إملاءً بنموذج Whisper يقول المطوّر إنه يعمل محليًا.
+- **من يقارن تطبيقات الذكاء الاصطناعي المحلي على آيفون.** Pocket AI نقطة بداية مجانية مقابل تطبيق مدفوع مثل Private LLM.
+- **مستخدمو أندرويد أو ويندوز أو لينكس.** Pocket AI تطبيق لأجهزة Apple؛ ولم يجد PromptQuorum صفحة لهذا المطوّر في Google Play.
+- هل Pocket AI - No Internet مجاني؟
+- جزئيًا. التنزيل مجاني دون حساب، لكن الخطة المجانية تسمح بـ15 رسالة يوميًا ونموذجين و3 شخصيات و3 أدوات.
+- 39.99 ر.س لمرة واحدة في App Store السعودي (9.99 دولار في الأمريكي) دون اشتراك. الأسعار لشهر ديسمبر 2026.
+- رسائل يومية غير محدودة والنماذج الـ39 وكل الشخصيات والأدوات والإدخال الصوتي على الجهاز وDaily Brief وسوق التعليمات الكامل.
+- هل يعمل Pocket AI دون واي فاي؟
+- نعم بعد تنزيل نموذج، فتعمل الدردشة حتى في وضع الطيران. تحتاج إلى اتصال لتنزيل النماذج أو الأصوات ولشراء Pro.
+- أين يخزّن Pocket AI البيانات؟
+- وفق المطوّر تبقى المحادثات والطلبات والصوت وبيانات Daily Brief في تخزين التطبيق الخاص على جهازك. تُرسل التحليلات دون محتوى وتقارير الأعطال افتراضيًا ويمكن إيقافها.
+- يذكر App Store أن Faisal Ali Siddiqui هو المطوّر والبائع.
+- يذكر App Store 39 نموذجًا منها Qwen وLlama وGemma وSmolLM وMinistral وGranite وPhi ونسخ DeepSeek المقطّرة، تعمل عبر [llama.cpp](https://github.com/ggml-org/llama.cpp).
+- على أي الأجهزة يعمل Pocket AI؟
+- يذكر المطوّر آيفون 12 أو أحدث. يشترط المتجر iOS أو iPadOS 17.0 ويشمل Apple Vision وأجهزة Mac بشريحة M1 أو أحدث (غير متحقق منها على macOS).
+- الأمر غير واضح. أبلغ المطوّر PromptQuorum أنه مغلق المصدر، بينما تصفه صفحتا التراخيص والشروط على mypocketai.app بأنه مفتوح المصدر. لم نجد رابطًا لمستودع التطبيق.
+- هل يدعم Pocket AI العربية؟
+- يذكر App Store الإنجليزية والفرنسية لغتين للتطبيق. جودة رد النموذج بالعربية تعتمد على النموذج؛ لم يختبر PromptQuorum ذلك.
+- ما آراء المستخدمين في Pocket AI؟
+- المعلومات قليلة: في الإصدار 3.3.6 يعرض المتجر الأمريكي 2.8 من 5 من خمسة تقييمات، والألماني 5.0 من تقييم واحد. لم يختبر PromptQuorum التطبيق.
+- هل هو مسجّل الصوت Pocket AI؟
+- لا. مسجّل Pocket من [heypocket.com](https://heypocket.com/) منتج عتادي منفصل يعالج البيانات في السحابة. توجد تطبيقات أخرى باسم Pocket AI، فتحقق من اسم المطوّر قبل التنزيل.
+- كيف يقارَن Pocket AI بـ Private LLM أو PocketPal AI؟
+- Pocket AI مجاني بحدود مع فتح Pro لمرة واحدة. [Private LLM](/ar/power-local-llm/private-llm-review) شراء لمرة واحدة بـ4.99 دولار ويضم أكثر من 140 نموذجًا. [PocketPal AI](/ar/power-local-llm/pocketpal-ai-review) مجاني ومفتوح المصدر ويعمل على أندرويد أيضًا.
+- كتالوج النماذج المفتوحة الـ39 والدردشة دون إنترنت بعد التنزيل سببان لتجربته. لكن الخطة المجانية محدودة بـ15 رسالة يوميًا، فالاستخدام المنتظم يعني دفع Pro مرة واحدة.
+- هناك أمران يستدعيان الحذر: أقوال الخصوصية تستند إلى المطوّر وسياسته لا إلى تدقيق للشيفرة، وما يُقال عن المصدر المفتوح متناقض. كما أن التطبيق في App Store منذ مارس 2026 فقط وتقييماته قليلة.
+- [Pocket AI - No Internet في App Store](https://apps.apple.com/us/app/pocket-ai-no-internet/id6759989702): السعر والحدود والنماذج والإصدار والمتطلبات.
+- [الموقع الرسمي لـ Pocket AI](https://mypocketai.app/): الميزات وأحجام النماذج وإرشادات الأجهزة.
+- [سياسة خصوصية Pocket AI](https://mypocketai.app/privacy): التعامل مع البيانات والتحليلات.
+- [صفحة تراخيص Pocket AI](https://mypocketai.app/licenses): المكوّنات وبيانات الترخيص.
+- مراسلات مباشرة مع المطوّر Faisal قُدِّمت إلى PromptQuorum قبل 8 سبتمبر 2026: تصريح المطوّر ووصف التطبيق بأنه مغلق المصدر.
+- Pocket AI - No Internet 리뷰: 아이폰 오프라인 AI 채팅. 무료판은 하루 15개 메시지, Pro는 1회 구매, 39개 모델, 가격과 개인정보 처리를 정리했습니다.
+- Pocket AI - No Internet: llama.cpp와 Metal로 아이폰에서 오프라인 AI 채팅. 무료판은 하루 한도가 있고 Pro는 17,000원 1회 구매, 구독 없음.
+- **Pocket AI - No Internet는 [llama.cpp](https://github.com/ggml-org/llama.cpp)와 Metal 가속으로 오픈 웨이트 AI 모델을 기기에서 실행하는 아이폰 앱으로, 계정도 클라우드 AI 서버도 필요 없습니다.** 무료판은 하루 15개 메시지와 모델 2개 다운로드까지이며, Pro는 17,000원 1회 구매로 구독이 없습니다. App Store에는 Qwen, Llama, Gemma, SmolLM, Ministral, Granite, Phi 및 DeepSeek 증류판 등 39개 모델
+- Yes, if you want to try offline AI chat on an iPhone without an account. Expect limits on the free tier: 15 messages a day and two downloaded models. Pro costs US$9.99 once and removes those limits. Skip it if you need Android or a source code you can audit; PromptQuorum has not tested the app.
+- Free to download; no account or sign-in.
+- Free tier: 15 messages a day, 2 downloaded models, 3 personas and 3 tools.
+- Pro: US$9.99 once (US store) for unlimited messages and models, voice input and Daily Brief.
+- Chat works in airplane mode once a model is downloaded.
+- The developer names iPhone 12 or newer; the listing requires iOS 17.0 or later.
+- 계정 없이 아이폰에서 오프라인 AI 채팅을 써 보고 싶다면 권할 만합니다. 다만 무료판은 하루 15개 메시지, 모델 2개까지입니다. Pro는 17,000원 1회 구매로 한도가 사라집니다. Android나 감사 가능한 소스 코드가 필요하면 맞지 않습니다. PromptQuorum은 이 앱을 테스트하지 않았습니다.
+- 다운로드는 무료이며 계정과 로그인이 필요 없습니다.
+- 무료판: 하루 15개 메시지, 모델 2개, 페르소나 3개, 도구 3개.
+- Pro: 17,000원 1회 구매로 메시지와 모델 무제한, 음성 입력, Daily Brief.
+- 모델을 내려받으면 비행기 모드에서도 채팅됩니다.
+- 개발자는 아이폰 12 이상을 안내하며 스토어는 iOS 17.0 이상이 필요합니다.
+- Pocket AI - No Internet는 Faisal Ali Siddiqui가 만든 아이폰 앱으로 llama.cpp와 Metal로 오픈 웨이트 모델을 기기에서 실행하며, 무료판은 하루 15개 메시지, Pro는 17,000원 1회 구매입니다.
+- 가격: [다운로드](https://apps.apple.com/us/app/pocket-ai-no-internet/id6759989702)는 무료이며 하루 15개 메시지, 모델 2개까지. Pro는 17,000원 1회 구매(2026년 12월 기준).
+- 개발자: App Store에 판매자로 표시된 Faisal Ali Siddiqui.
+- 모델: App Store 기준 39개 오픈 모델(Qwen, Llama, Gemma, SmolLM, Ministral, Granite, Phi 및 DeepSeek 증류판 등).
+- 요구 사항: 개발자는 아이폰 12 이상을 안내하며, App Store는 iOS 17.0 이상이 필요합니다.
+- 오픈 소스 여부는 불분명합니다. 개발자는 PromptQuorum에 비공개 소스라고 했지만 [라이선스 페이지](https://mypocketai.app/licenses)는 오픈 소스라고 합니다.
+- 최신 버전: [Apple App Store](https://apps.apple.com/us/app/pocket-ai-no-internet/id6759989702)의 3.3.6, 2026년 12월 10일 출시.
+- Pocket AI는 여러 플랫폼의 로컬 AI 도구를 모은 PromptQuorum의 [로컬 LLM 소프트웨어 디렉터리](/ko/directory)에도 올라 있습니다.
+- **Pocket AI - No Internet는 오픈 웨이트 언어 모델을 다운로드하여 클라우드 모델 없이 기기에서 직접 실행하는 아이폰 앱입니다.** 모델을 다운로드하면 응답을 생성하는 데 인터넷 연결이 필요 없습니다 — 추론은 llama.cpp를 통해 로컬에서 실행되며, 애플의 Metal 그래픽 프레임워크로 가속됩니다.
+- 이 리뷰는 앱의 아키텍처와 모델 카탈로그에 대한 개발자 자신의 설명, 그리고 공개된 앱스토어 목록 정보에 근거하며, 독립적인 코드 감사에 근거하지 않습니다 — 개발자에 따르면 이 앱은 비공개 소스입니다(아래 개인정보 보호 섹션 참조).
+- 앱 내 카탈로그에서 모델을 고릅니다. 무료판은 내려받은 모델 2개까지 유지하며, 개발자는 아이폰 12·13에는 가벼운 모델을 권합니다.
+- 하루 15개 메시지와 모델 2개로 충분하면 건너뛰세요. 1회 구매로 두 한도가 사라지고 음성 입력, Daily Brief, 모든 페르소나와 도구가 추가됩니다.
+- **Pocket AI - No Internet는 무료로 내려받지만 하루 한도가 있습니다.** Pro는 17,000원(미국 9.99달러) 1회 평생 구매이며 구독이 없습니다. 2026년 12월 기준 가격이며 스토어마다 다를 수 있습니다.
+- 하루 15개 메시지, 모델 2개, 페르소나 3개, 도구 3개, 다운로드 후 오프라인 채팅
+- 음성 입력, Daily Brief, 전체 마켓, 39개 모델 전부
+- 메시지·모델 무제한, 모든 페르소나와 도구, 음성 입력, Daily Brief, 마켓
+- **App Store에는 Qwen, Llama, Gemma, SmolLM, Ministral, Granite, Phi 및 DeepSeek 증류판 등 39개 오픈 모델이 안내되어 있습니다.** 개발자 웹사이트에 따르면 Q4_K_M 양자화 기준 다운로드 크기는 약 460MB~2.7GB입니다. 수는 늘었습니다. 2026년 9월 개발자가 PromptQuorum에 알려 준 수는 28개였습니다.
+- 모델은 오픈 소스 추론 엔진 [llama.cpp](https://github.com/ggml-org/llama.cpp)와 GPU 가속을 위한 애플 Metal로 실행됩니다. 개발자 웹사이트에는 자체 속도 수치가 있지만 PromptQuorum은 검증하지 않았으니 먼저 본인 아이폰에서 써 보세요.
+- **개발자는 아이폰 12 이상을 안내하며, App Store는 iOS 17.0 이상이 필요합니다.** 개발자에 따르면 추론이 메모리 제약을 받기 때문에 이 하한이 있습니다. 스토어에는 iPadOS 17.0 이상, Apple Vision, M1 이상 Mac(macOS 미검증 표시)도 포함됩니다. 앱 언어는 영어와 프랑스어이며, 중국 본토 App Store에는 등록되어 있지 않습니다.
+- **Pocket AI는 계정이 필요 없고, 개발자는 프롬프트, 답변, 대화, 음성이 기기에서 처리·저장된다고 밝힙니다.** [개인정보 처리방침](https://mypocketai.app/privacy)에 따르면 클라우드 AI 서버로 보내지 않습니다. 네트워크는 모델·음성 팩 다운로드, 구매, 사용 분석, 오류 보고, 직접 보내는 피드백에 사용됩니다.
+- 개발자에 따르면 Pro의 음성 입력은 기기의 Whisper를 사용하므로 받아쓰기는 서버가 아닌 기기에서 처리됩니다.
+- **계정 불필요.** 프로필 생성이나 로그인 없이 사용할 수 있습니다.
+- **다운로드 후 오프라인.** 모델을 내려받으면 비행기 모드에서도 채팅됩니다.
+- **분석은 기본으로 켜져 있습니다.** 내용이 없는 사용 이벤트는 PostHog와 Google Analytics로, 오류 보고는 Firebase로 전송되며 개인정보 설정에서 끌 수 있습니다.
+- **App Store 개인정보 라벨.** 개발자는 구매, 식별자, 사용 데이터, 진단 데이터를 사용자에게 연결되는 데이터로 신고했습니다.
+- **소스 코드.** 개발자가 PromptQuorum에 비공개 소스라고 밝혔으므로 위 설명은 코드 감사로 확인되지 않았습니다.
+- PromptQuorum은 Pocket AI 개발자 Faisal에게 앱 설명을 요청했습니다. 아래는 2026년 9월 초 개발자 본인의 말을 가볍게 다듬은 것으로, PromptQuorum의 평가가 아닙니다. 이후 일부 수치가 바뀌었습니다. 현재 App Store는 39개 모델과 Pro 17,000원을 안내하며, 무료판에는 하루 한도가 있습니다.
+- 비용과 계정 없이 오프라인 채팅을 써 봅니다.
+- 하루 15개 메시지, 모델 2개, 페르소나 3개, 도구 3개.
+- 17,000원을 한 번 내며 해지할 구독이 없습니다.
+- 무제한 사용, 음성, Daily Brief에 필요합니다.
+- 파일을 직접 찾지 않고 39개 모델을 씁니다.
+- 목록은 개발자가 정하며 속도와 품질은 PromptQuorum 미검증.
+- 개인정보 설명은 개발자와 방침에 근거하며 코드 감사가 아닙니다.
+- 아이폰, 아이패드, Vision; Mac 미검증
+- 무료(하루 한도); Pro 17,000원 1회
+- 무료판 한도; 오픈 소스 여부 불분명; 2026년 3월부터 App Store 등록
+- 무료 오픈소스라 코드를 확인할 수 있으며, 더 많은 수동 모델 관리가 필요
+- **계정 없이 오프라인 AI 채팅을 써 보려는 아이폰 사용자.** 무료판은 하루 15개 이하의 가벼운 사용에 맞습니다.
+- **구독을 피하려는 사용자.** Pro는 반복 결제 없는 1회 구매입니다.
+- **기기 내 음성 입력이 필요한 사용자.** Pro의 Whisper 받아쓰기는 개발자에 따르면 로컬에서 실행됩니다.
+- **아이폰 로컬 AI 앱을 비교하는 사용자.** Private LLM 같은 유료 앱 옆에 두고 비교할 수 있는 무료 출발점입니다.
+- **Android, Windows, Linux 사용자.** Pocket AI는 애플용 앱이며, PromptQuorum은 이 개발자의 Google Play 등록을 찾지 못했습니다.
+- 일부 무료입니다. 다운로드는 무료이고 계정이 필요 없지만 무료판은 하루 15개 메시지, 모델 2개, 페르소나 3개, 도구 3개까지입니다.
+- 한국 App Store에서 17,000원 1회 구매(미국 9.99달러)이며 구독이 없습니다. 2026년 12월 기준입니다.
+- 하루 메시지 무제한, 39개 모델 전부, 모든 페르소나와 도구, 기기 내 음성 입력, Daily Brief, 전체 지시문 마켓입니다.
+- Pocket AI는 Wi-Fi 없이 작동하나요?
+- 네, 모델을 내려받은 뒤에는 비행기 모드에서도 채팅됩니다. 모델·음성 다운로드와 Pro 구매에는 연결이 필요합니다.
+- Pocket AI는 데이터를 어디에 저장하나요?
+- 개발자에 따르면 대화, 프롬프트, 음성, Daily Brief 데이터는 기기의 앱 전용 저장소에 남습니다. 내용 없는 분석과 오류 보고는 기본 전송되며 끌 수 있습니다.
+- App Store는 Faisal Ali Siddiqui를 개발자이자 판매자로 표시합니다.
+- App Store 기준 Qwen, Llama, Gemma, SmolLM, Ministral, Granite, Phi 및 DeepSeek 증류판 등 39개이며 [llama.cpp](https://github.com/ggml-org/llama.cpp)로 실행됩니다.
+- 개발자는 아이폰 12 이상을 안내합니다. 스토어는 iOS·iPadOS 17.0 이상이 필요하며 Apple Vision과 M1 이상 Mac(macOS 미검증)도 포함합니다.
+- Pocket AI - No Internet는 오픈 소스인가요?
+- 불분명합니다. 개발자는 PromptQuorum에 비공개 소스라고 했지만 mypocketai.app의 라이선스·약관 페이지는 오픈 소스라고 합니다. 앱 저장소 링크는 찾지 못했습니다.
+- App Store의 앱 언어는 영어와 프랑스어입니다. 모델이 한국어로 잘 답하는지는 모델에 따라 다르며 PromptQuorum은 테스트하지 않았습니다.
+- 아직 적습니다. 버전 3.3.6 기준 미국 스토어는 평가 5건에 5점 만점 2.8, 독일은 1건에 5.0입니다. PromptQuorum은 테스트하지 않았습니다.
+- Pocket AI 음성 녹음기와 같은 제품인가요?
+- 아닙니다. [heypocket.com](https://heypocket.com/)의 Pocket 녹음기는 클라우드 처리를 쓰는 별도의 하드웨어입니다. 같은 이름의 다른 앱도 있으니 개발자명을 확인하세요.
+- Private LLM이나 PocketPal AI와 비교하면 어떤가요?
+- Pocket AI는 한도 있는 무료판과 1회 Pro 구매입니다. [Private LLM](/ko/power-local-llm/private-llm-review)은 4.99달러 1회 구매로 140개 이상 모델, [PocketPal AI](/ko/power-local-llm/pocketpal-ai-review)는 무료 오픈 소스이며 Android도 지원합니다.
+- 39개 오픈 모델과 다운로드 후 오프라인 채팅은 써 볼 이유가 됩니다. 무료판은 하루 15개로 제한되니 자주 쓴다면 Pro 1회 비용을 감안하세요.
+- 주의할 점은 두 가지입니다. 개인정보 설명은 코드 감사가 아니라 개발자와 방침에 근거하고, 오픈 소스 여부에 대한 설명이 서로 어긋납니다. 또한 2026년 3월에야 App Store에 올라 평가가 적습니다.
+- [App Store의 Pocket AI - No Internet](https://apps.apple.com/us/app/pocket-ai-no-internet/id6759989702): 가격, 한도, 모델, 버전, 요구 사항.
+- [Pocket AI 공식 사이트](https://mypocketai.app/): 기능, 모델 크기, 기기 안내.
+- [Pocket AI 개인정보 처리방침](https://mypocketai.app/privacy): 데이터 처리와 분석.
+- [Pocket AI 라이선스 페이지](https://mypocketai.app/licenses): 구성 요소와 라이선스 표기.
+- 개발자 Faisal과의 직접 서신(2026년 9월 8일 이전 PromptQuorum에 제공): 개발자 설명과 비공개 소스 안내.
