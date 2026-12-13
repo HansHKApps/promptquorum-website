@@ -1,0 +1,25 @@
+<svg viewBox="0 0 800 400" xmlns="http://www.w3.org/2000/svg"><metadata><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/"><rdf:Description rdf:about=""><dc:creator>PromptQuorum</dc:creator><dc:rights>© 2026 PromptQuorum. All rights reserved.</dc:rights><dc:source>https://www.promptquorum.com</dc:source></rdf:Description></rdf:RDF></metadata>
+  <rect width="800" height="400" fill="#FFFFFF"/>
+  <text x="400" y="30" font-family="system-ui, -apple-system, sans-serif" font-size="20" font-weight="700" fill="#1C1B1F" text-anchor="middle" direction="rtl">عرض نطاق الذاكرة: LPDDR5X وHBM</text>
+  <text x="400" y="50" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="400" fill="#79747E" text-anchor="middle" direction="rtl">القيم القصوى لكل نوع؛ HBM لكل رزمة</text>
+  <text x="180" y="89" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#79747E" text-anchor="end">LPDDR5X (64-bit)</text>
+  <rect x="190" y="72" width="10" height="24" fill="#EA4335" rx="4"/>
+  <text x="210" y="89" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="700" fill="#1C1B1F">85.6 GB/s</text>
+  <text x="180" y="131" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#79747E" text-anchor="end">HBM2E</text>
+  <rect x="190" y="114" width="54" height="24" fill="#F4B400" rx="4"/>
+  <text x="254" y="131" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="700" fill="#1C1B1F">460 GB/s</text>
+  <text x="180" y="173" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#79747E" text-anchor="end">HBM3</text>
+  <rect x="190" y="156" width="96" height="24" fill="#7D5260" rx="4"/>
+  <text x="296" y="173" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="700" fill="#1C1B1F">819 GB/s</text>
+  <text x="180" y="215" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#79747E" text-anchor="end">HBM3E</text>
+  <rect x="190" y="198" width="143" height="24" fill="#6750A4" rx="4"/>
+  <text x="343" y="215" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="700" fill="#1C1B1F">~1.2 TB/s</text>
+  <text x="180" y="257" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#79747E" text-anchor="end">HBM4</text>
+  <rect x="190" y="240" width="233" height="24" fill="#34A853" rx="4"/>
+  <text x="433" y="257" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="700" fill="#1C1B1F">&gt;2 TB/s</text>
+  <text x="180" y="299" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#79747E" text-anchor="end">HBM4E</text>
+  <rect x="190" y="282" width="420" height="24" fill="#1A73E8" rx="4"/>
+  <text x="620" y="299" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="700" fill="#1C1B1F">3.6–4 TB/s</text>
+  <text x="400" y="345" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="600" fill="#49454F" text-anchor="middle" direction="rtl">مقارنة عرض النطاق: LPDDR5X مقابل HBM</text>
+  <text x="400" y="366" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="600" fill="#49454F" text-anchor="middle" direction="rtl">النموذج والصيغة نفسهما. السرعة الفعلية دون هذه الحدود.</text>
+<text x="792" y="395" font-family="system-ui,sans-serif" font-size="9" fill="#BBBBBB" text-anchor="end">promptquorum.com</text></svg>

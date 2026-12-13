@@ -1,0 +1,22 @@
+<svg viewBox="0 0 800 400" xmlns="http://www.w3.org/2000/svg"><metadata><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/"><rdf:Description rdf:about=""><dc:creator>PromptQuorum</dc:creator><dc:rights>© 2026 PromptQuorum. All rights reserved.</dc:rights><dc:source>https://www.promptquorum.com</dc:source></rdf:Description></rdf:RDF></metadata>
+  <rect width="800" height="400" fill="#FFFFFF"/>
+  <text x="400" y="32" font-family="system-ui, -apple-system, sans-serif" font-size="20" font-weight="700" fill="#1C1B1F" text-anchor="middle">Appareil ou centre de données : écart de 14x</text>
+  <rect x="28" y="55" width="340" height="270" rx="6" fill="#FFFFFF" stroke="#EA4335" stroke-width="2"/>
+  <text x="198" y="90" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="700" fill="#EA4335" text-anchor="middle">Smartphone</text>
+  <text x="198" y="128" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#1C1B1F" text-anchor="middle">LPDDR5X</text>
+  <text x="198" y="158" font-family="system-ui, -apple-system, sans-serif" font-size="22" font-weight="700" fill="#EA4335" text-anchor="middle">85.6 GB/s</text>
+  <text x="198" y="205" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="600" fill="#49454F" text-anchor="middle">Modèle 7B, Q4 (3.5 GB)</text>
+  <text x="198" y="255" font-family="system-ui, -apple-system, sans-serif" font-size="26" font-weight="700" fill="#1C1B1F" text-anchor="middle">~24 tok/s</text>
+  <text x="198" y="280" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="400" fill="#79747E" text-anchor="middle">plafond théorique</text>
+  <rect x="432" y="55" width="340" height="270" rx="6" fill="#FFFFFF" stroke="#34A853" stroke-width="2"/>
+  <text x="602" y="90" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="700" fill="#34A853" text-anchor="middle">Une pile HBM3E</text>
+  <text x="602" y="128" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#1C1B1F" text-anchor="middle">HBM3E</text>
+  <text x="602" y="158" font-family="system-ui, -apple-system, sans-serif" font-size="22" font-weight="700" fill="#34A853" text-anchor="middle">~1.2 TB/s</text>
+  <text x="602" y="205" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="600" fill="#49454F" text-anchor="middle">Modèle 7B, Q4 (3.5 GB)</text>
+  <text x="602" y="255" font-family="system-ui, -apple-system, sans-serif" font-size="26" font-weight="700" fill="#1C1B1F" text-anchor="middle">~351 tok/s</text>
+  <text x="602" y="280" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="400" fill="#79747E" text-anchor="middle">plafond théorique</text>
+  <circle cx="400" cy="195" r="34" fill="#6750A4"/>
+  <text x="400" y="194" font-family="system-ui, -apple-system, sans-serif" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle">14×</text>
+  <text x="400" y="210" font-family="system-ui, -apple-system, sans-serif" font-size="9" font-weight="700" fill="#FFFFFF" text-anchor="middle">écart</text>
+  <text x="400" y="360" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="600" fill="#49454F" text-anchor="middle">Même modèle, même formule. La vitesse réelle reste sous ces plafonds.</text>
+<text x="792" y="395" font-family="system-ui,sans-serif" font-size="9" fill="#BBBBBB" text-anchor="end">promptquorum.com</text></svg>
