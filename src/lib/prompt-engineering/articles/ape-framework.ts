@@ -15,13 +15,16 @@ export const article: Partial<Record<Language, PEArticle>> = {
       title: 'The APE Framework: Analyze, Plan, Execute — Structured Prompts That Show Their Reasoning',
       intro: '**The APE Framework is a simple three-step prompt structure built around Analyze, Plan, and Execute so that large language models produce clear, traceable outputs from a single instruction.** In PromptQuorum, the APE Framework is available as a ready-made option that any user can select and apply across all supported models.',
       publishDate: '2026-03-24',
+      dateModified: '2026-12-13',
+      last_full_refresh: '2026-12-13',
+      next_refresh_due: '2027-06-13',
       readTime: '7 min read',
       educationalLevel: 'Intermediate',
       audience: 'Developers, analysts, and knowledge workers who need to verify AI reasoning on complex tasks',
       seoTitle: 'APE Framework: Structure Prompts to Show AI Reasoning',
       metaDescription: 'The APE Framework (Analyze-Plan-Execute) makes AI reasoning transparent and auditable. Includes templates, comparison to other frameworks, and implementation guide.',
       ogTitle: 'The APE Framework: Analyze, Plan, Execute — Structured Prompts That Show Their Reasoning',
-      ogDescription: 'Stop getting black-box AI answers. The APE Framework forces models to show their analysis, state their plan, then execute — so you catch misalignment before the final output.',
+      ogDescription: 'Stop getting black-box AI answers. The APE Framework asks models to show their analysis, state their plan, then execute — so you catch misalignment before the final output.',
       twitterTitle: 'APE Framework: Analyze → Plan → Execute',
       twitterDescription: 'APE Framework: Analyze → Plan → Execute. Three steps that turn opaque AI answers into traceable, inspectable reasoning.',
       quickFacts: [
@@ -30,7 +33,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         '**When to use:** Complex, high-stakes tasks where reasoning matters (analysis, strategy, code review, research)',
         '**When NOT to use:** Simple factual questions, short tasks, quick drafts',
         '**Complexity:** 3 stages — simpler than CRAFT (5), CO-STAR (6), SPECS (5)',
-        '**Works on:** All language models — cloud APIs and local models via Ollama/LM Studio',
+        '**Works on:** cloud APIs and local models via Ollama/LM Studio',
       ],
       schema: {
         '@context': 'https://schema.org',
@@ -38,7 +41,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         headline: 'The APE Framework: Analyze, Plan, Execute — Structured Prompts That Show Their Reasoning',
         description: 'The APE Framework splits every AI prompt into Analyze, Plan, and Execute — making the model\'s reasoning visible and checkable. Template, examples, and comparison to other frameworks.',
         datePublished: '2026-03-24',
-        dateModified: '2026-08-30',
+        dateModified: '2026-12-13',
         'url': 'https://www.promptquorum.com/prompt-engineering/ape-framework',
         'proficiencyLevel': 'Intermediate',
         speakable: { '@type': 'SpeakableSpecification', cssSelector: ['.article-intro', '.key-takeaways'] },
@@ -61,9 +64,9 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: 'Key Takeaways',
           isTldr: true,
           content: [
-            '**APE stands for Analyze, Plan, Execute** — a three-step prompt structure that forces models to show reasoning before producing output.',
+            '**APE stands for Analyze, Plan, Execute**, a three-step prompt structure that asks the model to write out an analysis and a plan before the answer.',
             '**Use APE when reasoning matters:** complex analysis, technical reviews, strategic writing, and high-stakes decisions where you need to inspect the model\'s thinking.',
-            '**APE reduces errors by breaking implicit assumptions:** instead of getting one answer, you see how the model understood the problem and what plan it chose.',
+            '**APE helps you catch wrong assumptions:** besides the answer, you get a stated reading of the problem and a plan that you can check.',
             '**PromptQuorum offers APE as a built-in option:** select it once, apply to multiple models in parallel, save as a template.',
             '**Compared to Single Step or multi-turn prompting, APE is the middle ground:** more structure than one instruction, less overhead than many back-and-forth turns.',
           ],
@@ -71,14 +74,15 @@ export const article: Partial<Record<Language, PEArticle>> = {
         whatIsAPE: {
           title: 'What the APE Framework Is',
           content: [
-            '**The APE Framework is a prompt template that forces large language models to separate their thinking into analysis, planning, and execution.** Instead of getting one undifferentiated answer, you see how the model understood the problem, how it intends to solve it, and the final output. This structure improves reliability because you can inspect each stage.',
-            'APE is especially useful when you are dealing with complex or high-stakes tasks. By asking the model to show its reasoning path explicitly, you reduce the chance that hidden assumptions or shortcuts stay invisible. The same three-part pattern works across all models—cloud APIs and local models via Ollama or LM Studio—keeping results consistent.',
+            '**The APE Framework is a prompt template that asks a large language model to separate its response into analysis, planning, and execution.** Instead of one undifferentiated answer, you see a stated reading of the problem, a proposed approach, and the final output. You can check each stage before you accept the result.',
+            'APE is meant for complex or high-stakes tasks, where a written analysis and plan make hidden assumptions easier to spot. The same three-part pattern can be used with cloud APIs and with local models via Ollama or LM Studio; the results still differ from model to model.',
+            'The acronym APE has other meanings. It is also used for Action, Purpose, Expectation, a short template for everyday prompts (see [APE: Action, Purpose, Expectation](/frameworks/ape)), and for Automatic Prompt Engineer, a research method covered further down.',
           ],
         },
         threeSteps: {
           title: 'The Three Steps: Analyze, Plan, Execute',
           content: [
-            '**The core of the APE Framework is that every prompt instructs the model to first analyze the problem, then plan the solution, and only then execute the final answer.** These three steps map directly to how [humans handle reasoning](/prompt-engineering/chain-of-thought-prompting) and give you clear checkpoints.',
+            '**The core of the APE Framework is that every prompt instructs the model to first analyze the problem, then plan the solution, and only then execute the final answer.** These three steps follow a familiar problem-solving order, related to [chain-of-thought prompting](/prompt-engineering/chain-of-thought-prompting), and give you clear checkpoints.',
             'A typical breakdown looks like this:',
           ],
           items: [
@@ -126,6 +130,15 @@ export const article: Partial<Record<Language, PEArticle>> = {
             'With the APE Framework, the model shows its understanding of the problem and the plan before producing the email, which makes it easier to spot misalignment early.',
           ],
         },
+        reasoningModels: {
+          title: 'APE With Reasoning Models: What to Change',
+          content: [
+            '**With a reasoning model, keep APE\'s analysis and plan as a short summary you can check, and drop instructions such as "think step by step".** OpenAI\'s guide for reasoning models says such instructions, or requests to explain the reasoning, are unnecessary because these models reason internally.',
+            'Anthropic\'s guidance for Claude likewise says that with thinking enabled, a general instruction often works better than a hand-written step-by-step plan, and that manual step-by-step prompting is a fallback when thinking is off.',
+            'A written analysis is not proof of how the model reached its answer. Turpin et al. (2023) found that chain-of-thought explanations can systematically misrepresent the true reason for a prediction. Check the final output against your source material, not only against the plan.',
+            'Planning before answering has research behind it: Wang et al. (2023) reported that Plan-and-Solve prompting, which devises a plan and then carries it out, beat plain step-by-step prompting in their GPT-3 tests. PromptQuorum has not tested APE against other frameworks.',
+          ],
+        },
         howPQImplements: {
           title: 'How PromptQuorum Implements the APE Framework',
           content: [
@@ -153,14 +166,14 @@ export const article: Partial<Record<Language, PEArticle>> = {
           rows: [
             { Framework: 'APE', 'Stages/Sections': '3 (Analyze, Plan, Execute)', 'Best For': 'Complex tasks needing inspectable reasoning', 'Reasoning Visible?': 'Yes — explicit stages' },
             { Framework: 'Single-Step', 'Stages/Sections': '1 (one instruction)', 'Best For': 'Simple, well-defined tasks', 'Reasoning Visible?': 'No' },
-            { Framework: 'CRAFT', 'Stages/Sections': '5 (Context, Role, Action, Format, Target)', 'Best For': 'Comprehensive context definition', 'Reasoning Visible?': 'Optional' },
+            { Framework: 'CRAFT', 'Stages/Sections': '5 (Context, Role, Audience, Format, Tone)', 'Best For': 'Creative and audience-focused writing', 'Reasoning Visible?': 'Optional' },
             { Framework: 'CO-STAR', 'Stages/Sections': '6 (Context, Objective, Style, Tone, Audience, Response)', 'Best For': 'Marketing and communications', 'Reasoning Visible?': 'No' },
             { Framework: 'SPECS', 'Stages/Sections': '5 (Scope, Purpose, Examples, Constraints, Steps)', 'Best For': 'Problem-solving with examples', 'Reasoning Visible?': 'Optional' },
             { Framework: 'Chain-of-Thought', 'Stages/Sections': '1 (with "think step by step")', 'Best For': 'Math, logic, single-pass reasoning', 'Reasoning Visible?': 'Yes — but unstructured' },
           ],
           tableFormat: true,
           callouts: [
-            { type: 'info', label: 'Did You Know', text: 'APE\'s three-stage structure maps directly to how human experts approach complex problems: understand the problem (Analyze), design the approach (Plan), then produce the deliverable (Execute). Keeping these steps separate makes it easier to see where the reasoning went wrong.' },
+            { type: 'info', label: 'Did You Know', text: 'APE\'s order resembles the problem-solving steps in G. Pólya\'s How to Solve It: understand the problem, devise a plan, carry out the plan, then look back. APE has no separate look-back step, so check the result yourself.' },
           ],
         },
 
@@ -168,6 +181,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: 'APE Also Means: Automatic Prompt Engineering (Different Concept)',
           content: [
             'Note: "APE" is also used to refer to Automatic Prompt Engineering — a separate technique from the Analyze-Plan-Execute framework described above. Automatic Prompt Engineering (Zhou et al., 2022) uses AI to generate and score prompt variants automatically, finding optimal phrasings without manual trial-and-error. Here\'s how that works:',
+            'In the paper, APE also found a longer, reworded step-by-step instruction, which scored higher than "Let\'s think step by step" on the MultiArith and GSM8K math benchmarks.',
           ],
           numberedItems: [
             '**Define your task, success metric, and a few seed examples.** Example: Task = \'classify customer feedback sentiment.\' Success metric = \'accuracy on 20 labeled examples.\' Seed examples = 3 diverse customer messages with correct sentiment labels.',
@@ -183,14 +197,16 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: 'Frequently Asked Questions',
           faqs: [
             { q: 'What does APE stand for?', a: 'APE stands for Analyze, Plan, Execute. It\'s a three-step prompt framework that breaks down complex reasoning into three explicit stages: understanding the problem, planning an approach, and executing the solution.' },
-            { q: 'How is APE different from just asking a model for an answer?', a: 'With APE, you get visibility into the model\'s thinking process. Instead of a single answer, you see how the model understood your task, what plan it chose, and the final output. This makes errors easier to catch and results more reliable.' },
+            { q: 'How is APE different from just asking a model for an answer?', a: 'With APE, you get a written analysis and plan in addition to the answer. That makes some errors easier to spot, but the written reasoning is not a guaranteed record of how the model reached its result.' },
             { q: 'When should I use APE instead of the Single Step Prompt Method?', a: 'Use APE when reasoning is critical to your task: technical analysis, code reviews, strategy development, or situations where errors are costly. Use Single Step when your objective is clear upfront and you mainly need execution speed.' },
-            { q: 'Can I use APE with local models like Ollama or LM Studio?', a: 'Yes. APE works with any model—frontier models from OpenAI, Anthropic, and Google, or local models via Ollama and LM Studio. The same three-step structure applies across all platforms.' },
+            { q: 'Can I use APE with local models like Ollama or LM Studio?', a: 'Yes. APE is plain text, so you can use it with models from OpenAI, Anthropic, and Google or with local models via Ollama and LM Studio. How closely a model follows the three steps varies.' },
             { q: 'How long does an APE prompt need to be?', a: 'APE prompts can be compact. A single paragraph that mentions Analyze, Plan, and Execute and specifies what you expect in each stage is sufficient. The framework itself is about structure, not length.' },
             { q: 'Can I save APE prompts as templates in PromptQuorum?', a: 'Yes. Once you create an APE-structured prompt that works well for a particular workflow (e.g., code reviews, customer summaries), you can save it as a template in PromptQuorum and share it with your team.' },
             { q: 'What if my task is too simple for APE?', a: 'If your task is straightforward and doesn\'t require visible reasoning, the Single Step Prompt Method is probably sufficient. APE adds overhead—the value comes from being able to inspect and refine the model\'s reasoning.' },
             { q: 'How do I know if an APE prompt is working well?', a: 'Run your APE prompt on 3–5 representative examples and check: (1) Does the analysis capture the core challenge? (2) Is the plan reasonable and actionable? (3) Does the execution follow the plan? If any step is weak, refine the prompt and test again.' },
             { q: 'What is the difference between APE (Analyze-Plan-Execute) and APE (Automatic Prompt Engineering)?', a: 'They share an acronym but are completely different techniques. APE (Analyze-Plan-Execute) is a manual prompt structure you write yourself. APE (Automatic Prompt Engineering, Zhou et al. 2022) is a technique where AI automatically generates and scores prompt variants to find the optimal phrasing. This article covers both — the main framework is Analyze-Plan-Execute; automated prompt optimization is covered in the final section.' },
+            { q: 'What is the full form of APE in prompt engineering?', a: 'On this page APE means Analyze, Plan, Execute. The same letters are also used for Action, Purpose, Expectation, a three-field template for everyday prompts, and for Automatic Prompt Engineer, the research method by Zhou et al. (2022). Say which one you mean when you share a prompt.' },
+            { q: 'Is APE a reasoning framework?', a: 'APE is a prompt structure for tasks that need reasoning: it asks the model to write out an analysis and a plan before the answer. It is not a model, an inference engine or a software library, and the written steps are not guaranteed to reflect the model\'s internal processing.' },
           ],
         },
         relatedReading: {
@@ -210,8 +226,10 @@ export const article: Partial<Record<Language, PEArticle>> = {
           items: [
             '[White et al. (2023). "A Prompt Pattern Catalog to Enhance Prompt Engineering with ChatGPT." arXiv:2302.11382](https://arxiv.org/abs/2302.11382) — prompt pattern taxonomy including structured reasoning patterns',
             '[Zhou et al. (2022). "Large Language Models Are Human-Level Prompt Engineers." arXiv:2211.01910](https://arxiv.org/abs/2211.01910) — the original Automatic Prompt Engineering (APE) paper',
-            '[Anthropic. "Prompt Engineering Guide." docs.anthropic.com](https://docs.anthropic.com) — structured prompting best practices',
-            '[OpenAI. "Prompt Engineering Guide." platform.openai.com](https://platform.openai.com/docs) — step-by-step reasoning and structured output guidance',
+            '[Anthropic. "Prompting best practices." platform.claude.com](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices) — prompting guidance for Claude, including thinking and step-by-step reasoning',
+            '[OpenAI. "Reasoning best practices." developers.openai.com](https://developers.openai.com/api/docs/guides/reasoning-best-practices) — how to prompt reasoning models',
+            '[Turpin et al. (2023). "Language Models Don\'t Always Say What They Think." arXiv:2305.04388](https://arxiv.org/abs/2305.04388) — arXiv paper on unfaithful chain-of-thought explanations',
+            '[Wang et al. (2023). "Plan-and-Solve Prompting." arXiv:2305.04091](https://arxiv.org/abs/2305.04091) — arXiv paper on planning before solving',
           ],
         },
       },
@@ -221,14 +239,16 @@ export const article: Partial<Record<Language, PEArticle>> = {
         inLanguage: 'en',
         mainEntity: [
           { '@type': 'Question', name: 'What does APE stand for?', acceptedAnswer: { '@type': 'Answer', text: 'APE stands for Analyze, Plan, Execute. It\'s a three-step prompt framework that breaks down complex reasoning into three explicit stages: understanding the problem, planning an approach, and executing the solution.' } },
-          { '@type': 'Question', name: 'How is APE different from just asking a model for an answer?', acceptedAnswer: { '@type': 'Answer', text: 'With APE, you get visibility into the model\'s thinking process. Instead of a single answer, you see how the model understood your task, what plan it chose, and the final output. This makes errors easier to catch and results more reliable.' } },
+          { '@type': 'Question', name: 'How is APE different from just asking a model for an answer?', acceptedAnswer: { '@type': 'Answer', text: 'With APE, you get a written analysis and plan in addition to the answer. That makes some errors easier to spot, but the written reasoning is not a guaranteed record of how the model reached its result.' } },
           { '@type': 'Question', name: 'When should I use APE instead of the Single Step Prompt Method?', acceptedAnswer: { '@type': 'Answer', text: 'Use APE when reasoning is critical to your task: technical analysis, code reviews, strategy development, or situations where errors are costly. Use Single Step when your objective is clear upfront and you mainly need execution speed.' } },
-          { '@type': 'Question', name: 'Can I use APE with local models like Ollama or LM Studio?', acceptedAnswer: { '@type': 'Answer', text: 'Yes. APE works with any model—frontier models from OpenAI, Anthropic, and Google, or local models via Ollama and LM Studio. The same three-step structure applies across all platforms.' } },
+          { '@type': 'Question', name: 'Can I use APE with local models like Ollama or LM Studio?', acceptedAnswer: { '@type': 'Answer', text: 'Yes. APE is plain text, so you can use it with models from OpenAI, Anthropic, and Google or with local models via Ollama and LM Studio. How closely a model follows the three steps varies.' } },
           { '@type': 'Question', name: 'How long does an APE prompt need to be?', acceptedAnswer: { '@type': 'Answer', text: 'APE prompts can be compact. A single paragraph that mentions Analyze, Plan, and Execute and specifies what you expect in each stage is sufficient. The framework itself is about structure, not length.' } },
           { '@type': 'Question', name: 'Can I save APE prompts as templates in PromptQuorum?', acceptedAnswer: { '@type': 'Answer', text: 'Yes. Once you create an APE-structured prompt that works well for a particular workflow (e.g., code reviews, customer summaries), you can save it as a template in PromptQuorum and share it with your team.' } },
           { '@type': 'Question', name: 'What if my task is too simple for APE?', acceptedAnswer: { '@type': 'Answer', text: 'If your task is straightforward and doesn\'t require visible reasoning, the Single Step Prompt Method is probably sufficient. APE adds overhead—the value comes from being able to inspect and refine the model\'s reasoning.' } },
           { '@type': 'Question', name: 'How do I know if an APE prompt is working well?', acceptedAnswer: { '@type': 'Answer', text: 'Run your APE prompt on 3–5 representative examples and check: (1) Does the analysis capture the core challenge? (2) Is the plan reasonable and actionable? (3) Does the execution follow the plan? If any step is weak, refine the prompt and test again.' } },
           { '@type': 'Question', name: 'What is the difference between APE (Analyze-Plan-Execute) and APE (Automatic Prompt Engineering)?', acceptedAnswer: { '@type': 'Answer', text: 'They share an acronym but are completely different techniques. APE (Analyze-Plan-Execute) is a manual prompt structure you write yourself. APE (Automatic Prompt Engineering, Zhou et al. 2022) is a technique where AI automatically generates and scores prompt variants to find the optimal phrasing. This article covers both — the main framework is Analyze-Plan-Execute; automated prompt optimization is covered in the final section.' } },
+          { '@type': 'Question', name: 'What is the full form of APE in prompt engineering?', acceptedAnswer: { '@type': 'Answer', text: 'On this page APE means Analyze, Plan, Execute. The same letters are also used for Action, Purpose, Expectation, a three-field template for everyday prompts, and for Automatic Prompt Engineer, the research method by Zhou et al. (2022). Say which one you mean when you share a prompt.' } },
+          { '@type': 'Question', name: 'Is APE a reasoning framework?', acceptedAnswer: { '@type': 'Answer', text: 'APE is a prompt structure for tasks that need reasoning: it asks the model to write out an analysis and a plan before the answer. It is not a model, an inference engine or a software library, and the written steps are not guaranteed to reflect the model\'s internal processing.' } },
         ],
       },
     },
@@ -240,13 +260,14 @@ export const article: Partial<Record<Language, PEArticle>> = {
       title: 'Das APE-Framework: Analyse, Plan, Ausführung — Strukturierte Prompts, die ihr Denken offenlegen',
       intro: '**Das APE-Framework ist eine einfache dreistufige Prompt-Struktur aus Analyse, Plan und Ausführung, mit der große Sprachmodelle aus einer einzigen Anweisung klare, nachvollziehbare Ergebnisse liefern.** In PromptQuorum steht das APE-Framework als fertige Option bereit, die jeder Nutzer auswählen und auf alle unterstützten Modelle anwenden kann.',
       publishDate: '2026-03-24',
+      dateModified: '2026-12-13',
       readTime: '7 Min. Lesezeit',
       educationalLevel: 'Intermediate',
       audience: 'Entwickler, Analysten und Wissensarbeiter, die das Denken der KI bei komplexen Aufgaben überprüfen müssen',
       seoTitle: 'APE-Framework: Strukturierte Prompts mit sichtbarem Denken',
       metaDescription: 'Das APE-Framework (Analyse-Plan-Ausführung) macht KI-Denken transparent und überprüfbar. Mit Vorlagen, Vergleichen zu anderen Frameworks und Anleitung.',
       ogTitle: 'Das APE-Framework: Analyse, Plan, Ausführung — Strukturierte Prompts, die ihr Denken offenlegen',
-      ogDescription: 'Schluss mit Blackbox-Antworten. Das APE-Framework zwingt Modelle dazu, erst ihre Analyse zu zeigen, dann ihren Plan zu nennen und erst danach auszuführen — so erkennen Sie Fehlausrichtungen vor dem Endergebnis.',
+      ogDescription: 'Schluss mit Blackbox-Antworten. Das APE-Framework fordert Modelle auf, erst ihre Analyse zu zeigen, dann ihren Plan zu nennen und erst danach auszuführen — so erkennen Sie Fehlausrichtungen vor dem Endergebnis.',
       twitterTitle: 'APE-Framework: Analyse → Plan → Ausführung',
       twitterDescription: 'APE-Framework: Analyse → Plan → Ausführung. Drei Schritte, die undurchsichtige KI-Antworten in nachvollziehbares, prüfbares Denken verwandeln.',
       quickFacts: [
@@ -255,7 +276,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         '**Wann einsetzen:** Komplexe Aufgaben mit hohem Einsatz, bei denen das Denken zählt (Analyse, Strategie, Code-Review, Recherche)',
         '**Wann NICHT einsetzen:** Einfache Faktenfragen, kurze Aufgaben, schnelle Entwürfe',
         '**Komplexität:** 3 Stufen — einfacher als CRAFT (5), CO-STAR (6), SPECS (5)',
-        '**Funktioniert mit:** Allen Sprachmodellen — Cloud-APIs und lokalen Modellen über Ollama/LM Studio',
+        '**Funktioniert mit:** Cloud-APIs und lokalen Modellen über Ollama/LM Studio',
       ],
       schema: {
         '@context': 'https://schema.org',
@@ -263,7 +284,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         headline: 'Das APE-Framework: Analyse, Plan, Ausführung — Strukturierte Prompts, die ihr Denken offenlegen',
         description: 'Das APE-Framework teilt jeden KI-Prompt in Analyse, Plan und Ausführung auf — und macht das Denken des Modells sichtbar und überprüfbar. Vorlage, Beispiele und Vergleich mit anderen Frameworks.',
         datePublished: '2026-03-24',
-        dateModified: '2026-08-31',
+        dateModified: '2026-12-13',
         'url': 'https://www.promptquorum.com/de/prompt-engineering/ape-framework',
         inLanguage: 'de',
         'proficiencyLevel': 'Intermediate',
@@ -287,9 +308,9 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: 'Zusammenfassung',
           isTldr: true,
           content: [
-            '**APE steht für Analyse, Plan, Ausführung** — eine dreistufige Prompt-Struktur, die Modelle zwingt, ihr Denken offenzulegen, bevor sie ein Ergebnis produzieren.',
+            '**APE steht für Analyse, Plan, Ausführung** – eine dreistufige Prompt-Struktur, die das Modell auffordert, vor der Antwort eine Analyse und einen Plan auszuformulieren.',
             '**Setzen Sie APE ein, wenn das Denken zählt:** komplexe Analysen, technische Reviews, strategische Texte und Entscheidungen mit hohem Einsatz, bei denen Sie den Gedankengang des Modells prüfen müssen.',
-            '**APE reduziert Fehler, indem es implizite Annahmen aufbricht:** Statt einer einzigen Antwort sehen Sie, wie das Modell das Problem verstanden und welchen Plan es gewählt hat.',
+            '**APE hilft, falsche Annahmen zu erkennen:** Neben der Antwort erhalten Sie eine ausformulierte Problemdeutung und einen Plan, die Sie prüfen können.',
             '**PromptQuorum bietet APE als integrierte Option:** einmal auswählen, parallel auf mehrere Modelle anwenden, als Vorlage speichern.',
             '**Im Vergleich zu Single-Step- oder Multi-Turn-Prompting ist APE der Mittelweg:** mehr Struktur als eine einzelne Anweisung, weniger Aufwand als viele Hin-und-Her-Runden.',
           ],
@@ -297,14 +318,15 @@ export const article: Partial<Record<Language, PEArticle>> = {
         whatIsAPE: {
           title: 'Was das APE-Framework ist',
           content: [
-            '**Das APE-Framework ist eine Prompt-Vorlage, die große Sprachmodelle dazu zwingt, ihr Denken in Analyse, Planung und Ausführung zu trennen.** Statt einer undifferenzierten Antwort sehen Sie, wie das Modell das Problem verstanden hat, wie es die Lösung angehen will und wie das Endergebnis aussieht. Diese Struktur erhöht die Verlässlichkeit, weil Sie jede Stufe einzeln prüfen können.',
-            'APE ist besonders nützlich bei komplexen Aufgaben oder solchen mit hohem Einsatz. Indem Sie das Modell auffordern, seinen Denkweg explizit zu zeigen, verringern Sie das Risiko, dass verborgene Annahmen oder Abkürzungen unsichtbar bleiben. Dasselbe dreiteilige Muster funktioniert über alle Modelle hinweg — Cloud-APIs ebenso wie lokale Modelle über Ollama oder LM Studio — und hält die Ergebnisse konsistent.',
+            '**Das APE-Framework ist eine Prompt-Vorlage, die ein großes Sprachmodell auffordert, seine Antwort in Analyse, Planung und Ausführung zu trennen.** Statt einer undifferenzierten Antwort sehen Sie, wie das Problem gedeutet wird, welches Vorgehen vorgeschlagen wird und wie das Ergebnis aussieht. Jede Stufe können Sie prüfen, bevor Sie das Ergebnis übernehmen.',
+            'APE ist für komplexe Aufgaben oder solche mit hohem Einsatz gedacht, bei denen eine schriftliche Analyse und ein Plan verborgene Annahmen leichter sichtbar machen. Dasselbe dreiteilige Muster lässt sich mit Cloud-APIs und mit lokalen Modellen über Ollama oder LM Studio verwenden; die Ergebnisse unterscheiden sich dennoch von Modell zu Modell.',
+            'Die Abkürzung APE hat weitere Bedeutungen. Sie steht auch für Action, Purpose, Expectation, eine kurze Vorlage für Alltags-Prompts (siehe [APE: Action, Purpose, Expectation](/de/frameworks/ape)), sowie für Automatic Prompt Engineer, eine Forschungsmethode, die weiter unten beschrieben wird.',
           ],
         },
         threeSteps: {
           title: 'Die drei Schritte: Analyse, Plan, Ausführung',
           content: [
-            '**Der Kern des APE-Frameworks besteht darin, dass jeder Prompt das Modell anweist, zuerst das Problem zu analysieren, dann die Lösung zu planen und erst danach die endgültige Antwort auszuführen.** Diese drei Schritte bilden ab, [wie Menschen an Denkaufgaben herangehen](/de/prompt-engineering/chain-of-thought-prompting), und geben Ihnen klare Prüfpunkte.',
+            '**Der Kern des APE-Frameworks besteht darin, dass jeder Prompt das Modell anweist, zuerst das Problem zu analysieren, dann die Lösung zu planen und erst danach die endgültige Antwort auszuführen.** Diese drei Schritte folgen einer vertrauten Reihenfolge des Problemlösens, verwandt mit dem [Chain-of-Thought-Prompting](/de/prompt-engineering/chain-of-thought-prompting), und geben Ihnen klare Prüfpunkte.',
             'Eine typische Aufteilung sieht so aus:',
           ],
           items: [
@@ -352,6 +374,15 @@ export const article: Partial<Record<Language, PEArticle>> = {
             'Mit dem APE-Framework zeigt das Modell sein Problemverständnis und den Plan, bevor es die E-Mail schreibt — so erkennen Sie eine Fehlausrichtung frühzeitig.',
           ],
         },
+        reasoningModels: {
+          title: 'APE mit Reasoning-Modellen: Was sich ändert',
+          content: [
+            '**Behalten Sie bei einem Reasoning-Modell Analyse und Plan von APE als kurze, prüfbare Zusammenfassung bei und streichen Sie Anweisungen wie „Denke Schritt für Schritt“.** Laut dem Leitfaden von OpenAI für Reasoning-Modelle sind solche Anweisungen oder die Bitte, die Überlegungen zu erklären, unnötig, weil diese Modelle intern schlussfolgern.',
+            'Auch die Anthropic-Hinweise für Claude besagen: Bei aktiviertem Thinking wirkt eine allgemeine Anweisung oft besser als ein von Hand geschriebener Schritt-für-Schritt-Plan; manuelles schrittweises Prompting ist die Ausweichlösung, wenn Thinking ausgeschaltet ist.',
+            'Eine schriftliche Analyse belegt nicht, wie das Modell zu seiner Antwort gekommen ist. Turpin et al. (2023) stellten fest, dass Chain-of-Thought-Erklärungen den wahren Grund einer Vorhersage systematisch falsch darstellen können. Prüfen Sie das Ergebnis daher an Ihrem Ausgangsmaterial, nicht nur am Plan.',
+            'Für das Planen vor dem Antworten gibt es Forschung: Wang et al. (2023) berichteten, dass Plan-and-Solve-Prompting, das erst einen Plan entwirft und ihn dann ausführt, in ihren Tests mit GPT-3 besser abschnitt als einfaches schrittweises Prompting. PromptQuorum hat APE nicht gegen andere Frameworks getestet.',
+          ],
+        },
         howPQImplements: {
           title: 'Wie PromptQuorum das APE-Framework umsetzt',
           content: [
@@ -379,14 +410,14 @@ export const article: Partial<Record<Language, PEArticle>> = {
           rows: [
             { Framework: 'APE', 'Stufen/Abschnitte': '3 (Analyse, Plan, Ausführung)', 'Am besten geeignet für': 'Komplexe Aufgaben mit prüfbarem Denken', 'Denken sichtbar?': 'Ja — explizite Stufen' },
             { Framework: 'Single-Step', 'Stufen/Abschnitte': '1 (eine Anweisung)', 'Am besten geeignet für': 'Einfache, klar definierte Aufgaben', 'Denken sichtbar?': 'Nein' },
-            { Framework: 'CRAFT', 'Stufen/Abschnitte': '5 (Context, Role, Action, Format, Target)', 'Am besten geeignet für': 'Umfassende Kontextdefinition', 'Denken sichtbar?': 'Optional' },
+            { Framework: 'CRAFT', 'Stufen/Abschnitte': '5 (Context, Role, Audience, Format, Tone)', 'Am besten geeignet für': 'Kreative, zielgruppengerechte Texte', 'Denken sichtbar?': 'Optional' },
             { Framework: 'CO-STAR', 'Stufen/Abschnitte': '6 (Context, Objective, Style, Tone, Audience, Response)', 'Am besten geeignet für': 'Marketing und Kommunikation', 'Denken sichtbar?': 'Nein' },
             { Framework: 'SPECS', 'Stufen/Abschnitte': '5 (Scope, Purpose, Examples, Constraints, Steps)', 'Am besten geeignet für': 'Problemlösung mit Beispielen', 'Denken sichtbar?': 'Optional' },
             { Framework: 'Chain-of-Thought', 'Stufen/Abschnitte': '1 (mit „Schritt für Schritt denken")', 'Am besten geeignet für': 'Mathematik, Logik, Denken in einem Durchgang', 'Denken sichtbar?': 'Ja — aber unstrukturiert' },
           ],
           tableFormat: true,
           callouts: [
-            { type: 'info', label: 'Wussten Sie schon?', text: 'Die dreistufige Struktur von APE bildet genau ab, wie menschliche Fachleute an komplexe Probleme herangehen: das Problem verstehen (Analyse), das Vorgehen entwerfen (Plan) und dann das Ergebnis erstellen (Ausführung). Werden diese Schritte getrennt, lässt sich leichter erkennen, wo die Argumentation schiefgelaufen ist.' },
+            { type: 'info', label: 'Wussten Sie schon?', text: 'Die Reihenfolge von APE ähnelt den Problemlöseschritten in G. Pólyas „How to Solve It“: das Problem verstehen, einen Plan entwerfen, den Plan ausführen und zurückblicken. APE hat keinen eigenen Rückblick-Schritt, prüfen Sie das Ergebnis also selbst.' },
           ],
         },
 
@@ -394,6 +425,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: 'APE bedeutet auch: Automatic Prompt Engineering (ein anderes Konzept)',
           content: [
             'Hinweis: „APE" bezeichnet auch Automatic Prompt Engineering — eine eigenständige Technik, die nichts mit dem oben beschriebenen Analyse-Plan-Ausführung-Framework zu tun hat. Automatic Prompt Engineering (Zhou et al., 2022) nutzt KI, um Prompt-Varianten automatisch zu erzeugen und zu bewerten und so optimale Formulierungen ohne manuelles Ausprobieren zu finden. So funktioniert das:',
+            'In der Arbeit fand APE als Prompt-Optimizer außerdem eine längere, umformulierte Schritt-für-Schritt-Anweisung, die auf den Mathematik-Benchmarks MultiArith und GSM8K höher abschnitt als „Let\'s think step by step“.',
           ],
           numberedItems: [
             '**Definieren Sie Aufgabe, Erfolgsmetrik und einige Ausgangsbeispiele.** Beispiel: Aufgabe = „Stimmung von Kundenfeedback klassifizieren". Erfolgsmetrik = „Genauigkeit auf 20 gelabelten Beispielen". Ausgangsbeispiele = 3 unterschiedliche Kundennachrichten mit korrekten Stimmungslabels.',
@@ -409,14 +441,16 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: 'Häufig gestellte Fragen',
           faqs: [
             { q: 'Wofür steht APE?', a: 'APE steht für Analyse, Plan, Ausführung. Es ist ein dreistufiges Prompt-Framework, das komplexes Denken in drei ausdrückliche Phasen zerlegt: das Problem verstehen, ein Vorgehen planen und die Lösung ausführen.' },
-            { q: 'Worin unterscheidet sich APE davon, ein Modell einfach nach einer Antwort zu fragen?', a: 'Mit APE erhalten Sie Einblick in den Denkprozess des Modells. Statt einer einzigen Antwort sehen Sie, wie das Modell Ihre Aufgabe verstanden hat, welchen Plan es gewählt hat und wie das Endergebnis aussieht. Dadurch lassen sich Fehler leichter erkennen und die Ergebnisse werden verlässlicher.' },
+            { q: 'Worin unterscheidet sich APE davon, ein Modell einfach nach einer Antwort zu fragen?', a: 'Mit APE erhalten Sie zusätzlich zur Antwort eine schriftliche Analyse und einen Plan. Manche Fehler lassen sich so leichter erkennen, doch die ausformulierte Begründung ist kein verlässliches Protokoll dafür, wie das Modell zu seinem Ergebnis gekommen ist.' },
             { q: 'Wann sollte ich APE statt der Single-Step-Prompt-Methode einsetzen?', a: 'Setzen Sie APE ein, wenn das Denken für Ihre Aufgabe entscheidend ist: technische Analysen, Code-Reviews, Strategieentwicklung oder Situationen, in denen Fehler teuer sind. Nutzen Sie Single Step, wenn Ihr Ziel von vornherein klar ist und es Ihnen vor allem auf Ausführungsgeschwindigkeit ankommt.' },
-            { q: 'Kann ich APE mit lokalen Modellen wie Ollama oder LM Studio nutzen?', a: 'Ja. APE funktioniert mit jedem Modell — mit Spitzenmodellen von OpenAI, Anthropic und Google ebenso wie mit lokalen Modellen über Ollama und LM Studio. Dieselbe dreistufige Struktur gilt auf allen Plattformen.' },
+            { q: 'Kann ich APE mit lokalen Modellen wie Ollama oder LM Studio nutzen?', a: 'Ja. APE ist reiner Text und lässt sich mit Modellen von OpenAI, Anthropic und Google ebenso nutzen wie mit lokalen Modellen über Ollama und LM Studio. Wie genau ein Modell die drei Schritte befolgt, ist unterschiedlich.' },
             { q: 'Wie lang muss ein APE-Prompt sein?', a: 'APE-Prompts können kompakt sein. Ein einzelner Absatz, der Analyse, Plan und Ausführung benennt und angibt, was Sie in jeder Stufe erwarten, genügt. Beim Framework geht es um Struktur, nicht um Länge.' },
             { q: 'Kann ich APE-Prompts in PromptQuorum als Vorlagen speichern?', a: 'Ja. Sobald Sie einen APE-strukturierten Prompt erstellt haben, der für einen bestimmten Ablauf gut funktioniert (etwa Code-Reviews oder Kundenzusammenfassungen), können Sie ihn in PromptQuorum als Vorlage speichern und mit Ihrem Team teilen.' },
             { q: 'Was, wenn meine Aufgabe für APE zu einfach ist?', a: 'Wenn Ihre Aufgabe unkompliziert ist und kein sichtbares Denken erfordert, genügt wahrscheinlich die Single-Step-Prompt-Methode. APE erzeugt zusätzlichen Aufwand — der Nutzen entsteht dadurch, dass Sie das Denken des Modells prüfen und nachschärfen können.' },
             { q: 'Woran erkenne ich, dass ein APE-Prompt gut funktioniert?', a: 'Lassen Sie Ihren APE-Prompt auf 3–5 repräsentativen Beispielen laufen und prüfen Sie: (1) Erfasst die Analyse die eigentliche Herausforderung? (2) Ist der Plan sinnvoll und umsetzbar? (3) Folgt die Ausführung dem Plan? Ist ein Schritt schwach, schärfen Sie den Prompt nach und testen Sie erneut.' },
             { q: 'Was ist der Unterschied zwischen APE (Analyse-Plan-Ausführung) und APE (Automatic Prompt Engineering)?', a: 'Sie teilen sich ein Akronym, sind aber völlig unterschiedliche Techniken. APE (Analyse-Plan-Ausführung) ist eine manuelle Prompt-Struktur, die Sie selbst schreiben. APE (Automatic Prompt Engineering, Zhou et al. 2022) ist eine Technik, bei der KI automatisch Prompt-Varianten erzeugt und bewertet, um die optimale Formulierung zu finden. Dieser Artikel behandelt beides — das Hauptframework ist Analyse-Plan-Ausführung; die automatisierte Prompt-Optimierung wird im letzten Abschnitt beschrieben.' },
+            { q: 'Wofür steht APE beim Prompt-Engineering?', a: 'Auf dieser Seite bedeutet APE Analyse, Plan, Ausführung (Analyze, Plan, Execute). Dieselben Buchstaben stehen auch für Action, Purpose, Expectation, eine Drei-Felder-Vorlage für Alltags-Prompts, und für Automatic Prompt Engineer, die Forschungsmethode von Zhou et al. (2022). Sagen Sie beim Teilen eines Prompts, welche Bedeutung Sie meinen.' },
+            { q: 'Ist APE ein Reasoning-Framework?', a: 'APE ist eine Prompt-Struktur für Aufgaben, die Schlussfolgern erfordern: Das Modell soll vor der Antwort eine Analyse und einen Plan ausformulieren. APE ist kein Modell, keine Inferenz-Engine und keine Software-Bibliothek, und die geschriebenen Schritte bilden die interne Verarbeitung des Modells nicht zwingend ab.' },
           ],
         },
         relatedReading: {
@@ -436,8 +470,10 @@ export const article: Partial<Record<Language, PEArticle>> = {
           items: [
             '[White et al. (2023). „A Prompt Pattern Catalog to Enhance Prompt Engineering with ChatGPT." arXiv:2302.11382](https://arxiv.org/abs/2302.11382) — Taxonomie von Prompt-Mustern einschließlich Mustern für strukturiertes Denken',
             '[Zhou et al. (2022). „Large Language Models Are Human-Level Prompt Engineers." arXiv:2211.01910](https://arxiv.org/abs/2211.01910) — die ursprüngliche Arbeit zu Automatic Prompt Engineering (APE)',
-            '[Anthropic. „Prompt Engineering Guide." docs.anthropic.com](https://docs.anthropic.com) — Best Practices für strukturiertes Prompting',
-            '[OpenAI. „Prompt Engineering Guide." platform.openai.com](https://platform.openai.com/docs) — Anleitung zu schrittweisem Denken und strukturierter Ausgabe',
+            '[Anthropic. "Prompting best practices." platform.claude.com](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices) — Prompting-Hinweise für Claude, einschließlich Thinking und schrittweisem Schlussfolgern',
+            '[OpenAI. "Reasoning best practices." developers.openai.com](https://developers.openai.com/api/docs/guides/reasoning-best-practices) — Prompting von Reasoning-Modellen',
+            '[Turpin et al. (2023). "Language Models Don\'t Always Say What They Think." arXiv:2305.04388](https://arxiv.org/abs/2305.04388) — arXiv-Arbeit zu nicht originalgetreuen Chain-of-Thought-Erklärungen',
+            '[Wang et al. (2023). "Plan-and-Solve Prompting." arXiv:2305.04091](https://arxiv.org/abs/2305.04091) — arXiv-Arbeit zum Planen vor dem Lösen',
           ],
         },
       },
@@ -447,14 +483,16 @@ export const article: Partial<Record<Language, PEArticle>> = {
         inLanguage: 'de',
         mainEntity: [
           { '@type': 'Question', name: 'Wofür steht APE?', acceptedAnswer: { '@type': 'Answer', text: 'APE steht für Analyse, Plan, Ausführung. Es ist ein dreistufiges Prompt-Framework, das komplexes Denken in drei ausdrückliche Phasen zerlegt: das Problem verstehen, ein Vorgehen planen und die Lösung ausführen.' } },
-          { '@type': 'Question', name: 'Worin unterscheidet sich APE davon, ein Modell einfach nach einer Antwort zu fragen?', acceptedAnswer: { '@type': 'Answer', text: 'Mit APE erhalten Sie Einblick in den Denkprozess des Modells. Statt einer einzigen Antwort sehen Sie, wie das Modell Ihre Aufgabe verstanden hat, welchen Plan es gewählt hat und wie das Endergebnis aussieht. Dadurch lassen sich Fehler leichter erkennen und die Ergebnisse werden verlässlicher.' } },
+          { '@type': 'Question', name: 'Worin unterscheidet sich APE davon, ein Modell einfach nach einer Antwort zu fragen?', acceptedAnswer: { '@type': 'Answer', text: 'Mit APE erhalten Sie zusätzlich zur Antwort eine schriftliche Analyse und einen Plan. Manche Fehler lassen sich so leichter erkennen, doch die ausformulierte Begründung ist kein verlässliches Protokoll dafür, wie das Modell zu seinem Ergebnis gekommen ist.' } },
           { '@type': 'Question', name: 'Wann sollte ich APE statt der Single-Step-Prompt-Methode einsetzen?', acceptedAnswer: { '@type': 'Answer', text: 'Setzen Sie APE ein, wenn das Denken für Ihre Aufgabe entscheidend ist: technische Analysen, Code-Reviews, Strategieentwicklung oder Situationen, in denen Fehler teuer sind. Nutzen Sie Single Step, wenn Ihr Ziel von vornherein klar ist und es Ihnen vor allem auf Ausführungsgeschwindigkeit ankommt.' } },
-          { '@type': 'Question', name: 'Kann ich APE mit lokalen Modellen wie Ollama oder LM Studio nutzen?', acceptedAnswer: { '@type': 'Answer', text: 'Ja. APE funktioniert mit jedem Modell — mit Spitzenmodellen von OpenAI, Anthropic und Google ebenso wie mit lokalen Modellen über Ollama und LM Studio. Dieselbe dreistufige Struktur gilt auf allen Plattformen.' } },
+          { '@type': 'Question', name: 'Kann ich APE mit lokalen Modellen wie Ollama oder LM Studio nutzen?', acceptedAnswer: { '@type': 'Answer', text: 'Ja. APE ist reiner Text und lässt sich mit Modellen von OpenAI, Anthropic und Google ebenso nutzen wie mit lokalen Modellen über Ollama und LM Studio. Wie genau ein Modell die drei Schritte befolgt, ist unterschiedlich.' } },
           { '@type': 'Question', name: 'Wie lang muss ein APE-Prompt sein?', acceptedAnswer: { '@type': 'Answer', text: 'APE-Prompts können kompakt sein. Ein einzelner Absatz, der Analyse, Plan und Ausführung benennt und angibt, was Sie in jeder Stufe erwarten, genügt. Beim Framework geht es um Struktur, nicht um Länge.' } },
           { '@type': 'Question', name: 'Kann ich APE-Prompts in PromptQuorum als Vorlagen speichern?', acceptedAnswer: { '@type': 'Answer', text: 'Ja. Sobald Sie einen APE-strukturierten Prompt erstellt haben, der für einen bestimmten Ablauf gut funktioniert (etwa Code-Reviews oder Kundenzusammenfassungen), können Sie ihn in PromptQuorum als Vorlage speichern und mit Ihrem Team teilen.' } },
           { '@type': 'Question', name: 'Was, wenn meine Aufgabe für APE zu einfach ist?', acceptedAnswer: { '@type': 'Answer', text: 'Wenn Ihre Aufgabe unkompliziert ist und kein sichtbares Denken erfordert, genügt wahrscheinlich die Single-Step-Prompt-Methode. APE erzeugt zusätzlichen Aufwand — der Nutzen entsteht dadurch, dass Sie das Denken des Modells prüfen und nachschärfen können.' } },
           { '@type': 'Question', name: 'Woran erkenne ich, dass ein APE-Prompt gut funktioniert?', acceptedAnswer: { '@type': 'Answer', text: 'Lassen Sie Ihren APE-Prompt auf 3–5 repräsentativen Beispielen laufen und prüfen Sie: (1) Erfasst die Analyse die eigentliche Herausforderung? (2) Ist der Plan sinnvoll und umsetzbar? (3) Folgt die Ausführung dem Plan? Ist ein Schritt schwach, schärfen Sie den Prompt nach und testen Sie erneut.' } },
           { '@type': 'Question', name: 'Was ist der Unterschied zwischen APE (Analyse-Plan-Ausführung) und APE (Automatic Prompt Engineering)?', acceptedAnswer: { '@type': 'Answer', text: 'Sie teilen sich ein Akronym, sind aber völlig unterschiedliche Techniken. APE (Analyse-Plan-Ausführung) ist eine manuelle Prompt-Struktur, die Sie selbst schreiben. APE (Automatic Prompt Engineering, Zhou et al. 2022) ist eine Technik, bei der KI automatisch Prompt-Varianten erzeugt und bewertet, um die optimale Formulierung zu finden. Dieser Artikel behandelt beides — das Hauptframework ist Analyse-Plan-Ausführung; die automatisierte Prompt-Optimierung wird im letzten Abschnitt beschrieben.' } },
+          { '@type': 'Question', name: 'Wofür steht APE beim Prompt-Engineering?', acceptedAnswer: { '@type': 'Answer', text: 'Auf dieser Seite bedeutet APE Analyse, Plan, Ausführung (Analyze, Plan, Execute). Dieselben Buchstaben stehen auch für Action, Purpose, Expectation, eine Drei-Felder-Vorlage für Alltags-Prompts, und für Automatic Prompt Engineer, die Forschungsmethode von Zhou et al. (2022). Sagen Sie beim Teilen eines Prompts, welche Bedeutung Sie meinen.' } },
+          { '@type': 'Question', name: 'Ist APE ein Reasoning-Framework?', acceptedAnswer: { '@type': 'Answer', text: 'APE ist eine Prompt-Struktur für Aufgaben, die Schlussfolgern erfordern: Das Modell soll vor der Antwort eine Analyse und einen Plan ausformulieren. APE ist kein Modell, keine Inferenz-Engine und keine Software-Bibliothek, und die geschriebenen Schritte bilden die interne Verarbeitung des Modells nicht zwingend ab.' } },
         ],
       },
     },
@@ -466,13 +504,14 @@ export const article: Partial<Record<Language, PEArticle>> = {
       title: 'El Framework APE: Analizar, Planificar, Ejecutar — Prompts Estructurados que Muestran su Razonamiento',
       intro: '**El Framework APE es una estructura de prompt de tres pasos basada en Analizar, Planificar y Ejecutar, de modo que los modelos de lenguaje produzcan resultados claros y trazables a partir de una sola instrucción.** En PromptQuorum, el Framework APE está disponible como opción predefinida que cualquier usuario puede seleccionar y aplicar en todos los modelos compatibles.',
       publishDate: '2026-03-24',
+      dateModified: '2026-12-13',
       readTime: '7 min de lectura',
       educationalLevel: 'Intermediate',
       audience: 'Desarrolladores, analistas y trabajadores del conocimiento que necesitan verificar el razonamiento de la IA en tareas complejas',
       seoTitle: 'Framework APE: prompts que muestran el razonamiento IA',
       metaDescription: 'El Framework APE (Analizar-Planificar-Ejecutar) hace el razonamiento de la IA transparente y auditable. Incluye plantillas y comparación con frameworks.',
       ogTitle: 'El Framework APE: Analizar, Planificar, Ejecutar — Prompts Estructurados que Muestran su Razonamiento',
-      ogDescription: 'Deja de obtener respuestas de IA de caja negra. El Framework APE obliga a los modelos a mostrar su análisis, declarar su plan y luego ejecutar — así detectas desalineaciones antes del resultado final.',
+      ogDescription: 'Deja de obtener respuestas de IA de caja negra. El Framework APE pide a los modelos mostrar su análisis, declarar su plan y luego ejecutar — así detectas desalineaciones antes del resultado final.',
       twitterTitle: 'Framework APE: Analizar → Planificar → Ejecutar',
       twitterDescription: 'Framework APE: Analizar → Planificar → Ejecutar. Tres pasos que convierten respuestas de IA opacas en razonamiento trazable e inspeccionable.',
       quickFacts: [
@@ -481,7 +520,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         '**Cuándo usarlo:** Tareas complejas y de alto riesgo donde el razonamiento importa (análisis, estrategia, revisión de código, investigación)',
         '**Cuándo NO usarlo:** Preguntas factuales simples, tareas cortas, borradores rápidos',
         '**Complejidad:** 3 etapas — más simple que CRAFT (5), CO-STAR (6), SPECS (5)',
-        '**Funciona en:** Todos los modelos de lenguaje — APIs en la nube y modelos locales vía Ollama/LM Studio',
+        '**Funciona en:** APIs en la nube y modelos locales vía Ollama/LM Studio',
       ],
       schema: {
         '@context': 'https://schema.org',
@@ -489,7 +528,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         headline: 'El Framework APE: Analizar, Planificar, Ejecutar — Prompts Estructurados que Muestran su Razonamiento',
         description: 'El Framework APE divide cada prompt de IA en Analizar, Planificar y Ejecutar — haciendo el razonamiento del modelo visible y verificable. Plantilla, ejemplos y comparación con otros frameworks.',
         datePublished: '2026-03-24',
-        dateModified: '2026-08-30',
+        dateModified: '2026-12-13',
         url: 'https://www.promptquorum.com/es/prompt-engineering/ape-framework',
         inLanguage: 'es',
         'proficiencyLevel': 'Intermediate',
@@ -513,9 +552,9 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: 'Puntos clave',
           isTldr: true,
           content: [
-            '**APE significa Analizar, Planificar, Ejecutar** — una estructura de prompt de tres pasos que obliga a los modelos a mostrar el razonamiento antes de producir resultados.',
+            '**APE significa Analizar, Planificar, Ejecutar**: una estructura de prompt de tres pasos que pide al modelo redactar un análisis y un plan antes de la respuesta.',
             '**Usa APE cuando el razonamiento importa:** análisis complejos, revisiones técnicas, redacción estratégica y decisiones de alto riesgo donde necesitas inspeccionar el pensamiento del modelo.',
-            '**APE reduce errores al romper suposiciones implícitas:** en lugar de obtener una respuesta, ves cómo el modelo entendió el problema y qué plan eligió.',
+            '**APE ayuda a detectar supuestos erróneos:** además de la respuesta, obtienes una lectura explícita del problema y un plan que puedes revisar.',
             '**PromptQuorum ofrece APE como opción integrada:** selecciónalo una vez, aplícalo a múltiples modelos en paralelo, guárdalo como plantilla.',
             '**Comparado con prompts de un solo paso o multi-turno, APE es el punto medio:** más estructura que una instrucción, menos sobrecarga que muchos intercambios.',
           ],
@@ -523,14 +562,15 @@ export const article: Partial<Record<Language, PEArticle>> = {
         whatIsAPE: {
           title: 'Qué es el Framework APE',
           content: [
-            '**El Framework APE es una plantilla de prompt que obliga a los modelos de lenguaje a separar su pensamiento en análisis, planificación y ejecución.** En lugar de obtener una respuesta indiferenciada, ves cómo el modelo entendió el problema, cómo pretende resolverlo y el resultado final. Esta estructura mejora la fiabilidad porque puedes inspeccionar cada etapa.',
-            'APE es especialmente útil cuando se trata de tareas complejas o de alto riesgo. Al pedir al modelo que muestre su ruta de razonamiento explícitamente, reduces la posibilidad de que suposiciones ocultas o atajos permanezcan invisibles. El mismo patrón de tres partes funciona en todos los modelos — APIs en la nube y modelos locales vía Ollama o LM Studio — manteniendo resultados consistentes.',
+            '**El Framework APE es una plantilla de prompt que pide a un modelo de lenguaje separar su respuesta en análisis, planificación y ejecución.** En lugar de una respuesta indiferenciada, ves cómo se interpreta el problema, qué enfoque se propone y cuál es el resultado. Puedes revisar cada etapa antes de aceptarlo.',
+            'APE está pensado para tareas complejas o de alto riesgo, en las que un análisis y un plan escritos ayudan a detectar supuestos ocultos. El mismo patrón de tres partes se puede usar con APIs en la nube y con modelos locales vía Ollama o LM Studio; los resultados siguen variando de un modelo a otro.',
+            'La sigla APE tiene otros significados. También se usa para Action, Purpose, Expectation, una plantilla breve para prompts cotidianos (ver [APE: Action, Purpose, Expectation](/es/frameworks/ape)), y para Automatic Prompt Engineer, un método de investigación que se explica más abajo.',
           ],
         },
         threeSteps: {
           title: 'Los Tres Pasos: Analizar, Planificar, Ejecutar',
           content: [
-            '**El núcleo del Framework APE es que cada prompt instruye al modelo a primero analizar el problema, luego planificar la solución, y solo entonces ejecutar la respuesta final.** Estos tres pasos corresponden directamente a cómo [los humanos manejan el razonamiento](/prompt-engineering/chain-of-thought-prompting) y te dan puntos de control claros.',
+            '**El núcleo del Framework APE es que cada prompt instruye al modelo a primero analizar el problema, luego planificar la solución, y solo entonces ejecutar la respuesta final.** Estos tres pasos siguen un orden habitual de resolución de problemas, relacionado con el [prompting de cadena de pensamiento](/es/prompt-engineering/chain-of-thought-prompting), y te dan puntos de control claros.',
             'Un desglose típico es el siguiente:',
           ],
           items: [
@@ -578,6 +618,15 @@ export const article: Partial<Record<Language, PEArticle>> = {
             'Con el Framework APE, el modelo muestra su comprensión del problema y el plan antes de producir el email, lo que facilita detectar desalineaciones temprano.',
           ],
         },
+        reasoningModels: {
+          title: 'APE con modelos de razonamiento: qué cambiar',
+          content: [
+            '**Con un modelo de razonamiento, conserva el análisis y el plan de APE como un resumen breve que puedas revisar y elimina instrucciones como «piensa paso a paso».** La guía de OpenAI para modelos de razonamiento dice que esas instrucciones, o pedir que expliquen su razonamiento, son innecesarias porque estos modelos razonan internamente.',
+            'Las recomendaciones de Anthropic para Claude indican igualmente que, con el modo thinking activado, una instrucción general suele funcionar mejor que un plan paso a paso escrito a mano, y que pedir los pasos manualmente es el recurso alternativo cuando thinking está desactivado.',
+            'Un análisis escrito no demuestra cómo llegó el modelo a su respuesta. Turpin et al. (2023) observaron que las explicaciones de cadena de pensamiento pueden tergiversar sistemáticamente el verdadero motivo de una predicción. Comprueba el resultado con tu material de origen, no solo con el plan.',
+            'Planificar antes de responder tiene respaldo en la investigación: Wang et al. (2023) informaron que el prompting Plan-and-Solve, que primero elabora un plan y luego lo ejecuta, superó al simple prompting paso a paso en sus pruebas con GPT-3. PromptQuorum no ha probado APE frente a otros frameworks.',
+          ],
+        },
         howPQImplements: {
           title: 'Cómo PromptQuorum implementa el Framework APE',
           content: [
@@ -598,21 +647,21 @@ export const article: Partial<Record<Language, PEArticle>> = {
           ],
           items: [
             'Elige APE para tareas complejas pero autocontenidas donde el razonamiento importa.',
-            'Elige un [framework de un solo paso](/prompt-engineering/the-single-step-prompt-method) cuando ya conoces el formato exacto del resultado y solo necesitas una instrucción bien especificada.',
+            'Elige un [framework de un solo paso](/es/prompt-engineering/the-single-step-prompt-method) cuando ya conoces el formato exacto del resultado y solo necesitas una instrucción bien especificada.',
             'Elige frameworks más detallados (con muchas secciones y parámetros) solo cuando tienes estándares internos estrictos que deben codificarse en el prompt.',
           ],
           columns: ['Framework', 'Etapas/Secciones', 'Mejor Para', '¿Razonamiento Visible?'],
           rows: [
             { 'Framework': 'APE', 'Etapas/Secciones': '3 (Analizar, Planificar, Ejecutar)', 'Mejor Para': 'Tareas complejas que requieren razonamiento inspeccionable', '¿Razonamiento Visible?': 'Sí — etapas explícitas' },
             { 'Framework': 'Single-Step', 'Etapas/Secciones': '1 (una instrucción)', 'Mejor Para': 'Tareas simples y bien definidas', '¿Razonamiento Visible?': 'No' },
-            { 'Framework': 'CRAFT', 'Etapas/Secciones': '5 (Contexto, Rol, Acción, Formato, Objetivo)', 'Mejor Para': 'Definición de contexto completo', '¿Razonamiento Visible?': 'Opcional' },
+            { 'Framework': 'CRAFT', 'Etapas/Secciones': '5 (Context, Role, Audience, Format, Tone)', 'Mejor Para': 'Redacción creativa centrada en el público', '¿Razonamiento Visible?': 'Opcional' },
             { 'Framework': 'CO-STAR', 'Etapas/Secciones': '6 (Contexto, Objetivo, Estilo, Tono, Audiencia, Respuesta)', 'Mejor Para': 'Marketing y comunicaciones', '¿Razonamiento Visible?': 'No' },
             { 'Framework': 'SPECS', 'Etapas/Secciones': '5 (Scope, Purpose, Examples, Constraints, Steps)', 'Mejor Para': 'Resolución de problemas con ejemplos', '¿Razonamiento Visible?': 'Opcional' },
             { 'Framework': 'Chain-of-Thought', 'Etapas/Secciones': '1 (con "piensa paso a paso")', 'Mejor Para': 'Matemáticas, lógica, razonamiento en un solo paso', '¿Razonamiento Visible?': 'Sí — pero sin estructura' },
           ],
           tableFormat: true,
           callouts: [
-            { type: 'info', label: '¿Sabías que?', text: 'La estructura de tres etapas de APE corresponde directamente a cómo los expertos humanos abordan problemas complejos: entender el problema (Analizar), diseñar el enfoque (Planificar), luego producir el resultado (Ejecutar). Separar estos pasos facilita ver dónde ha fallado el razonamiento.' },
+            { type: 'info', label: '¿Sabías que?', text: 'El orden de APE se parece a los pasos de resolución de problemas de «How to Solve It», de G. Pólya: comprender el problema, idear un plan, ejecutarlo y mirar atrás. APE no tiene un paso de revisión propio, así que comprueba tú el resultado.' },
           ],
         },
 
@@ -620,6 +669,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: 'APE también significa: Ingeniería Automática de Prompts (Concepto Diferente)',
           content: [
             'Nota: "APE" también se usa para referirse a la Ingeniería Automática de Prompts — una técnica separada del framework Analizar-Planificar-Ejecutar descrito arriba. La Ingeniería Automática de Prompts (Zhou et al., 2022) usa IA para generar y puntuar variantes de prompts automáticamente, encontrando frases óptimas sin prueba y error manual. Así es como funciona:',
+            'En el artículo, APE encontró además una instrucción paso a paso más larga y reformulada, que puntuó más alto que «Let\'s think step by step» en las pruebas matemáticas MultiArith y GSM8K.',
           ],
           numberedItems: [
             '**Define tu tarea, métrica de éxito y algunos ejemplos iniciales.** Ejemplo: Tarea = \'clasificar el sentimiento de comentarios de clientes.\' Métrica de éxito = \'precisión en 20 ejemplos etiquetados.\' Ejemplos iniciales = 3 mensajes de clientes variados con etiquetas de sentimiento correctas.',
@@ -635,14 +685,16 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: 'Preguntas frecuentes',
           faqs: [
             { q: '¿Qué significa APE?', a: 'APE significa Analizar, Planificar, Ejecutar. Es un framework de prompt de tres pasos que descompone el razonamiento complejo en tres etapas explícitas: comprender el problema, planificar un enfoque y ejecutar la solución.' },
-            { q: '¿En qué se diferencia APE de simplemente pedirle una respuesta a un modelo?', a: 'Con APE obtienes visibilidad del proceso de pensamiento del modelo. En lugar de una única respuesta, ves cómo el modelo entendió tu tarea, qué plan eligió y el resultado final. Esto facilita detectar errores y hace los resultados más fiables.' },
+            { q: '¿En qué se diferencia APE de simplemente pedirle una respuesta a un modelo?', a: 'Con APE obtienes, además de la respuesta, un análisis y un plan por escrito. Eso facilita detectar algunos errores, pero el razonamiento escrito no garantiza reflejar cómo llegó el modelo a su resultado.' },
             { q: '¿Cuándo debo usar APE en lugar del Método de Prompt de Un Solo Paso?', a: 'Usa APE cuando el razonamiento es crítico para tu tarea: análisis técnico, revisiones de código, desarrollo de estrategias o situaciones donde los errores son costosos. Usa Single Step cuando tu objetivo está claro desde el principio y principalmente necesitas velocidad de ejecución.' },
-            { q: '¿Puedo usar APE con modelos locales como Ollama o LM Studio?', a: 'Sí. APE funciona con cualquier modelo — modelos de frontera de OpenAI, Anthropic y Google, o modelos locales vía Ollama y LM Studio. La misma estructura de tres pasos se aplica en todas las plataformas.' },
+            { q: '¿Puedo usar APE con modelos locales como Ollama o LM Studio?', a: 'Sí. APE es texto sin más, así que puedes usarlo con modelos de OpenAI, Anthropic y Google o con modelos locales vía Ollama y LM Studio. La fidelidad con la que un modelo sigue los tres pasos varía.' },
             { q: '¿Cuánto tiempo necesita tener un prompt APE?', a: 'Los prompts APE pueden ser compactos. Un solo párrafo que mencione Analizar, Planificar y Ejecutar y especifique lo que esperas en cada etapa es suficiente. El framework en sí trata de estructura, no de longitud.' },
             { q: '¿Puedo guardar prompts APE como plantillas en PromptQuorum?', a: 'Sí. Una vez que creas un prompt estructurado con APE que funciona bien para un flujo de trabajo particular (por ejemplo, revisiones de código, resúmenes de clientes), puedes guardarlo como plantilla en PromptQuorum y compartirlo con tu equipo.' },
             { q: '¿Y si mi tarea es demasiado simple para APE?', a: 'Si tu tarea es sencilla y no requiere razonamiento visible, el Método de Prompt de Un Solo Paso probablemente sea suficiente. APE añade sobrecarga — el valor viene de poder inspeccionar y refinar el razonamiento del modelo.' },
             { q: '¿Cómo sé si un prompt APE está funcionando bien?', a: 'Ejecuta tu prompt APE en 3–5 ejemplos representativos y verifica: (1) ¿Captura el análisis el desafío central? (2) ¿Es el plan razonable y ejecutable? (3) ¿Sigue la ejecución el plan? Si algún paso es débil, refina el prompt y prueba de nuevo.' },
             { q: '¿Cuál es la diferencia entre APE (Analizar-Planificar-Ejecutar) y APE (Ingeniería Automática de Prompts)?', a: 'Comparten el acrónimo pero son técnicas completamente diferentes. APE (Analizar-Planificar-Ejecutar) es una estructura de prompt manual que escribes tú mismo. APE (Ingeniería Automática de Prompts, Zhou et al. 2022) es una técnica donde la IA genera y puntúa automáticamente variantes de prompt para encontrar la formulación óptima. Este artículo cubre ambas — el framework principal es Analizar-Planificar-Ejecutar; la optimización automatizada de prompts se cubre en la sección final.' },
+            { q: '¿Qué es APE en IA y prompt engineering?', a: 'En esta página APE significa Analizar, Planificar, Ejecutar (Analyze, Plan, Execute). Las mismas letras se usan también para Action, Purpose, Expectation, una plantilla de tres campos para prompts cotidianos, y para Automatic Prompt Engineer, el método de investigación de Zhou et al. (2022). Indica cuál quieres decir cuando compartas un prompt.' },
+            { q: '¿Es APE un framework de razonamiento?', a: 'APE es una estructura de prompt para tareas que requieren razonar: pide al modelo redactar un análisis y un plan antes de la respuesta. No es un modelo, un motor de inferencia ni una biblioteca de software, y los pasos escritos no garantizan reflejar el procesamiento interno del modelo.' },
           ],
         },
         relatedReading: {
@@ -662,8 +714,10 @@ export const article: Partial<Record<Language, PEArticle>> = {
           items: [
             '[White et al. (2023). "A Prompt Pattern Catalog to Enhance Prompt Engineering with ChatGPT." arXiv:2302.11382](https://arxiv.org/abs/2302.11382) — taxonomía de patrones de prompt incluyendo patrones de razonamiento estructurado',
             '[Zhou et al. (2022). "Large Language Models Are Human-Level Prompt Engineers." arXiv:2211.01910](https://arxiv.org/abs/2211.01910) — el artículo original de Ingeniería Automática de Prompts (APE)',
-            '[Anthropic. "Prompt Engineering Guide." docs.anthropic.com](https://docs.anthropic.com) — mejores prácticas de prompting estructurado',
-            '[OpenAI. "Prompt Engineering Guide." platform.openai.com](https://platform.openai.com/docs) — orientación de razonamiento paso a paso y salida estructurada',
+            '[Anthropic. "Prompting best practices." platform.claude.com](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices) — guía de prompting para Claude, con thinking y razonamiento paso a paso',
+            '[OpenAI. "Reasoning best practices." developers.openai.com](https://developers.openai.com/api/docs/guides/reasoning-best-practices) — cómo redactar prompts para modelos de razonamiento',
+            '[Turpin et al. (2023). "Language Models Don\'t Always Say What They Think." arXiv:2305.04388](https://arxiv.org/abs/2305.04388) — artículo de arXiv sobre explicaciones de cadena de pensamiento poco fieles',
+            '[Wang et al. (2023). "Plan-and-Solve Prompting." arXiv:2305.04091](https://arxiv.org/abs/2305.04091) — artículo de arXiv sobre planificar antes de resolver',
           ],
         },
       },
@@ -673,14 +727,16 @@ export const article: Partial<Record<Language, PEArticle>> = {
         inLanguage: 'es',
         mainEntity: [
           { '@type': 'Question', name: '¿Qué significa APE?', acceptedAnswer: { '@type': 'Answer', text: 'APE significa Analizar, Planificar, Ejecutar. Es un framework de prompt de tres pasos que descompone el razonamiento complejo en tres etapas explícitas: comprender el problema, planificar un enfoque y ejecutar la solución.' } },
-          { '@type': 'Question', name: '¿En qué se diferencia APE de simplemente pedirle una respuesta a un modelo?', acceptedAnswer: { '@type': 'Answer', text: 'Con APE obtienes visibilidad del proceso de pensamiento del modelo. En lugar de una única respuesta, ves cómo el modelo entendió tu tarea, qué plan eligió y el resultado final. Esto facilita detectar errores y hace los resultados más fiables.' } },
+          { '@type': 'Question', name: '¿En qué se diferencia APE de simplemente pedirle una respuesta a un modelo?', acceptedAnswer: { '@type': 'Answer', text: 'Con APE obtienes, además de la respuesta, un análisis y un plan por escrito. Eso facilita detectar algunos errores, pero el razonamiento escrito no garantiza reflejar cómo llegó el modelo a su resultado.' } },
           { '@type': 'Question', name: '¿Cuándo debo usar APE en lugar del Método de Prompt de Un Solo Paso?', acceptedAnswer: { '@type': 'Answer', text: 'Usa APE cuando el razonamiento es crítico para tu tarea: análisis técnico, revisiones de código, desarrollo de estrategias o situaciones donde los errores son costosos. Usa Single Step cuando tu objetivo está claro desde el principio y principalmente necesitas velocidad de ejecución.' } },
-          { '@type': 'Question', name: '¿Puedo usar APE con modelos locales como Ollama o LM Studio?', acceptedAnswer: { '@type': 'Answer', text: 'Sí. APE funciona con cualquier modelo — modelos de frontera de OpenAI, Anthropic y Google, o modelos locales vía Ollama y LM Studio. La misma estructura de tres pasos se aplica en todas las plataformas.' } },
+          { '@type': 'Question', name: '¿Puedo usar APE con modelos locales como Ollama o LM Studio?', acceptedAnswer: { '@type': 'Answer', text: 'Sí. APE es texto sin más, así que puedes usarlo con modelos de OpenAI, Anthropic y Google o con modelos locales vía Ollama y LM Studio. La fidelidad con la que un modelo sigue los tres pasos varía.' } },
           { '@type': 'Question', name: '¿Cuánto tiempo necesita tener un prompt APE?', acceptedAnswer: { '@type': 'Answer', text: 'Los prompts APE pueden ser compactos. Un solo párrafo que mencione Analizar, Planificar y Ejecutar y especifique lo que esperas en cada etapa es suficiente. El framework en sí trata de estructura, no de longitud.' } },
           { '@type': 'Question', name: '¿Puedo guardar prompts APE como plantillas en PromptQuorum?', acceptedAnswer: { '@type': 'Answer', text: 'Sí. Una vez que creas un prompt estructurado con APE que funciona bien para un flujo de trabajo particular (por ejemplo, revisiones de código, resúmenes de clientes), puedes guardarlo como plantilla en PromptQuorum y compartirlo con tu equipo.' } },
           { '@type': 'Question', name: '¿Y si mi tarea es demasiado simple para APE?', acceptedAnswer: { '@type': 'Answer', text: 'Si tu tarea es sencilla y no requiere razonamiento visible, el Método de Prompt de Un Solo Paso probablemente sea suficiente. APE añade sobrecarga — el valor viene de poder inspeccionar y refinar el razonamiento del modelo.' } },
           { '@type': 'Question', name: '¿Cómo sé si un prompt APE está funcionando bien?', acceptedAnswer: { '@type': 'Answer', text: 'Ejecuta tu prompt APE en 3–5 ejemplos representativos y verifica: (1) ¿Captura el análisis el desafío central? (2) ¿Es el plan razonable y ejecutable? (3) ¿Sigue la ejecución el plan? Si algún paso es débil, refina el prompt y prueba de nuevo.' } },
           { '@type': 'Question', name: '¿Cuál es la diferencia entre APE (Analizar-Planificar-Ejecutar) y APE (Ingeniería Automática de Prompts)?', acceptedAnswer: { '@type': 'Answer', text: 'Comparten el acrónimo pero son técnicas completamente diferentes. APE (Analizar-Planificar-Ejecutar) es una estructura de prompt manual que escribes tú mismo. APE (Ingeniería Automática de Prompts, Zhou et al. 2022) es una técnica donde la IA genera y puntúa automáticamente variantes de prompt para encontrar la formulación óptima. Este artículo cubre ambas — el framework principal es Analizar-Planificar-Ejecutar; la optimización automatizada de prompts se cubre en la sección final.' } },
+          { '@type': 'Question', name: '¿Qué es APE en IA y prompt engineering?', acceptedAnswer: { '@type': 'Answer', text: 'En esta página APE significa Analizar, Planificar, Ejecutar (Analyze, Plan, Execute). Las mismas letras se usan también para Action, Purpose, Expectation, una plantilla de tres campos para prompts cotidianos, y para Automatic Prompt Engineer, el método de investigación de Zhou et al. (2022). Indica cuál quieres decir cuando compartas un prompt.' } },
+          { '@type': 'Question', name: '¿Es APE un framework de razonamiento?', acceptedAnswer: { '@type': 'Answer', text: 'APE es una estructura de prompt para tareas que requieren razonar: pide al modelo redactar un análisis y un plan antes de la respuesta. No es un modelo, un motor de inferencia ni una biblioteca de software, y los pasos escritos no garantizan reflejar el procesamiento interno del modelo.' } },
         ],
       },
     },
@@ -693,13 +749,14 @@ export const article: Partial<Record<Language, PEArticle>> = {
       title: 'إطار ⁨APE⁩: التحليل، التخطيط، التنفيذ — تعليمات منظَّمة تُظهر استدلالها',
       intro: '**إطار APE هو هيكل تعليمات من ثلاث خطوات يقوم على التحليل والتخطيط والتنفيذ، بحيث تُنتج نماذج اللغة نتائج واضحة وقابلة للتتبع من تعليمة واحدة.** في PromptQuorum، يتوفر إطار APE كخيار مُعدَّ مسبقًا يمكن لأي مستخدم اختياره وتطبيقه عبر جميع النماذج المدعومة.',
       publishDate: '2026-03-24',
+      dateModified: '2026-12-13',
       readTime: '7 دقائق للقراءة',
       educationalLevel: 'متوسط',
       audience: 'المطورون والمحللون وعمال المعرفة الذين يحتاجون إلى التحقق من استدلال الذكاء الاصطناعي في المهام المعقدة',
       seoTitle: 'إطار ⁨APE⁩: تعليمات تُظهر استدلال الذكاء الاصطناعي',
       metaDescription: 'إطار ⁨APE⁩ يُقسِّم كل تعليمة إلى ⁨3⁩ مراحل: التحليل والتخطيط والتنفيذ. يشمل قوالب ومقارنة مع ⁨CRAFT⁩ و⁨CO-STAR⁩ وكيفية التطبيق في ⁨PromptQuorum⁩.',
       ogTitle: 'إطار APE: التحليل، التخطيط، التنفيذ — تعليمات منظَّمة تُظهر استدلالها',
-      ogDescription: 'توقف عن الحصول على إجابات ذكاء اصطناعي من صندوق أسود. يُجبر إطار APE النماذج على إظهار تحليلها وإعلان خطتها ثم التنفيذ — هكذا تكتشف التناقضات قبل النتيجة النهائية.',
+      ogDescription: 'توقف عن الحصول على إجابات ذكاء اصطناعي من صندوق أسود. يطلب إطار APE من النماذج إظهار تحليلها وإعلان خطتها ثم التنفيذ — هكذا تكتشف التناقضات قبل النتيجة النهائية.',
       twitterTitle: 'إطار APE: التحليل ← التخطيط ← التنفيذ',
       twitterDescription: 'إطار ⁨APE⁩: التحليل ← التخطيط ← التنفيذ. ثلاث خطوات تحوِّل إجابات الذكاء الاصطناعي الغامضة إلى استدلال قابل للتتبع والفحص.',
       quickFacts: [
@@ -707,8 +764,8 @@ export const article: Partial<Record<Language, PEArticle>> = {
         '**الغرض:** جعل استدلال الذكاء الاصطناعي مرئيًا وقابلًا للفحص قبل النتيجة النهائية',
         '**متى تستخدمه:** المهام المعقدة وعالية المخاطر حيث يهم الاستدلال (التحليل، الاستراتيجية، مراجعة الكود، البحث)',
         '**متى لا تستخدمه:** الأسئلة الواقعية البسيطة، المهام القصيرة، المسودات السريعة',
-        '**التعقيد:** ٣ مراحل — أبسط من CRAFT (٥) وCO-STAR (٦) وSPECS (٥)',
-        '**يعمل على:** جميع نماذج اللغة — واجهات API السحابية والنماذج المحلية عبر Ollama/LM Studio',
+        '**التعقيد:** 3 مراحل — أبسط من CRAFT (5) وCO-STAR (6) وSPECS (5)',
+        '**يعمل مع:** واجهات API السحابية والنماذج المحلية عبر Ollama/LM Studio',
       ],
       schema: {
         '@context': 'https://schema.org',
@@ -716,7 +773,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         headline: 'إطار APE: التحليل، التخطيط، التنفيذ — تعليمات منظَّمة تُظهر استدلالها',
         description: 'يُقسِّم إطار APE كل تعليمة ذكاء اصطناعي إلى التحليل والتخطيط والتنفيذ — مما يجعل استدلال النموذج مرئيًا وقابلًا للتحقق. قالب وأمثلة ومقارنة مع أطر أخرى.',
         datePublished: '2026-03-24',
-        dateModified: '2026-08-31',
+        dateModified: '2026-12-13',
         url: 'https://www.promptquorum.com/ar/prompt-engineering/ape-framework',
         inLanguage: 'ar',
         'proficiencyLevel': 'متوسط',
@@ -740,9 +797,9 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: 'النقاط الرئيسية',
           isTldr: true,
           content: [
-            '**APE يعني التحليل والتخطيط والتنفيذ** — هيكل تعليمات من ثلاث خطوات يُجبر النماذج على إظهار الاستدلال قبل إنتاج النتائج.',
+            '**APE يعني التحليل والتخطيط والتنفيذ** — هيكل تعليمات من ثلاث خطوات يطلب من النموذج كتابة تحليل وخطة قبل الإجابة.',
             '**استخدم APE حين يهم الاستدلال:** التحليلات المعقدة والمراجعات التقنية والكتابة الاستراتيجية والقرارات عالية المخاطر التي تحتاج فيها إلى فحص تفكير النموذج.',
-            '**يُقلِّل APE الأخطاء بكسر الافتراضات الضمنية:** بدلًا من الحصول على إجابة، ترى كيف فهم النموذج المشكلة وما الخطة التي اختارها.',
+            '**يساعدك APE على كشف الافتراضات الخاطئة:** إلى جانب الإجابة تحصل على فهم مكتوب للمشكلة وخطة يمكنك مراجعتها.',
             '**يوفر PromptQuorum APE كخيار مدمج:** اختره مرة واحدة وطبِّقه على نماذج متعددة بالتوازي واحفظه كقالب.',
             '**مقارنةً بالتعليمات أحادية الخطوة أو متعددة الدورات، APE هو نقطة الوسط:** هيكل أكثر من تعليمة واحدة، وعبء أقل من تبادلات كثيرة.',
           ],
@@ -750,14 +807,15 @@ export const article: Partial<Record<Language, PEArticle>> = {
         whatIsAPE: {
           title: 'ما هو إطار APE',
           content: [
-            '**إطار APE هو قالب تعليمات يُجبر نماذج اللغة على فصل تفكيرها إلى التحليل والتخطيط والتنفيذ.** بدلًا من الحصول على إجابة غير متمايزة، ترى كيف فهم النموذج المشكلة وكيف ينوي حلها والنتيجة النهائية. يُحسِّن هذا الهيكل الموثوقية لأنك تستطيع فحص كل مرحلة.',
-            'APE مفيد بشكل خاص حين تتعامل مع مهام معقدة أو عالية المخاطر. بطلب النموذج إظهار مسار استدلاله صراحةً، تُقلِّل احتمالية بقاء الافتراضات المخفية أو الاختصارات غير مرئية. يعمل النمط الثلاثي الأجزاء ذاته عبر جميع النماذج — واجهات API السحابية والنماذج المحلية عبر Ollama أو LM Studio — محافظًا على نتائج متسقة.',
+            '**إطار APE هو قالب تعليمات يطلب من نموذج اللغة فصل رده إلى تحليل وتخطيط وتنفيذ.** بدلًا من إجابة غير متمايزة، ترى كيف فُهمت المشكلة وما النهج المقترح وما النتيجة النهائية. ويمكنك فحص كل مرحلة قبل اعتماد النتيجة.',
+            'صُمِّم APE للمهام المعقدة أو عالية المخاطر، حيث يسهّل التحليل والخطة المكتوبان رصد الافتراضات الخفية. ويمكن استخدام النمط الثلاثي نفسه مع واجهات API السحابية ومع النماذج المحلية عبر Ollama أو LM Studio، لكن النتائج تظل مختلفة من نموذج إلى آخر.',
+            'للاختصار APE معانٍ أخرى. فهو يُستخدم أيضًا لـ Action وPurpose وExpectation، وهو قالب قصير للتعليمات اليومية (انظر [APE: Action, Purpose, Expectation](/ar/frameworks/ape))، ولـ Automatic Prompt Engineer، وهي طريقة بحثية يرد شرحها أدناه.',
           ],
         },
         threeSteps: {
           title: 'الخطوات الثلاث: التحليل، التخطيط، التنفيذ',
           content: [
-            '**جوهر إطار APE هو أن كل تعليمة تُرشد النموذج أولًا لتحليل المشكلة، ثم التخطيط للحل، وعندئذٍ فقط تنفيذ الإجابة النهائية.** تتوافق هذه الخطوات الثلاث مباشرةً مع كيفية تعامل البشر مع الاستدلال وتُعطيك نقاط تحقق واضحة.',
+            '**جوهر إطار APE هو أن كل تعليمة تُرشد النموذج أولًا لتحليل المشكلة، ثم التخطيط للحل، وعندئذٍ فقط تنفيذ الإجابة النهائية.** تتبع هذه الخطوات الثلاث ترتيبًا مألوفًا لحل المشكلات يرتبط [بصياغة سلسلة التفكير](/ar/prompt-engineering/chain-of-thought-prompting)، وتمنحك نقاط تحقق واضحة.',
             'التقسيم النموذجي هو كالتالي:',
           ],
           items: [
@@ -787,7 +845,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           content: [
             '**تعليمة APE الفعَّالة تذكر المراحل الثلاث بالاسم وتحدد ما تتوقعه في كل جزء: ملاحظات التحليل وخطة خطوة بخطوة ونتيجة نهائية.** يمكنك فعل ذلك بإيجاز حتى تعدَّ تعليمة واحدة.',
             'النمط العام هو:',
-            '"أنت [الدور]. أولًا، **حلِّل** المهمة بسرد الأهداف الرئيسية والقيود والمعلومات المفقودة. ثم، **خطِّط** نهجك في ٣-٥ نقاط. وأخيرًا، **نفِّذ** بإنتاج [تنسيق النتيجة المطلوبة]، متبعًا خطتك بدقة."',
+            '"أنت [الدور]. أولًا، **حلِّل** المهمة بسرد الأهداف الرئيسية والقيود والمعلومات المفقودة. ثم، **خطِّط** نهجك في 3-5 نقاط. وأخيرًا، **نفِّذ** بإنتاج [تنسيق النتيجة المطلوبة]، متبعًا خطتك بدقة."',
             'يمكنك بعد ذلك تخصيص هذا النمط الأساسي بتفاصيل المجال كالجمهور والأسلوب وهيكل الملفات ومتطلبات الاستشهادات. مجرد تحديده، يمكنك إعادة استخدام تعليمة APE ذاتها عبر مهام متعددة بتغيير الهدف والسياق فقط.',
           ],
           callouts: [
@@ -801,8 +859,17 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '**[تعليمة سيئة]**',
             '"اكتب بريدًا إلكترونيًا يُعلن عن لوحة التحليلات الجديدة لدينا."',
             '**[تعليمة جيدة]**',
-            '"أنت متخصص في تسويق منتجات SaaS. الهدف: إنشاء بريد إلكتروني إعلاني للوحة التحليلات الجديدة لدينا موجَّه للعملاء الحاليين. هيكل APE: ١) **حلِّل**: سرِّد باختصار الجمهور المستهدف ونقاط ألمهم الرئيسية والفوائد الأساسية التي تعالجها هذه اللوحة. ٢) **خطِّط**: ضع مخططًا لهيكل البريد الإلكتروني في ٣-٥ نقاط (خطاف، فوائد رئيسية، دعوة للعمل، إلخ). ٣) **نفِّذ**: اكتب البريد الإلكتروني النهائي (بحد أقصى ٢٢٠ كلمة) بأسلوب واضح ومهني. تضمَّن سطر الموضوع ونص المعاينة والنص الرئيسي."',
+            '"أنت متخصص في تسويق منتجات SaaS. الهدف: إنشاء بريد إلكتروني إعلاني للوحة التحليلات الجديدة لدينا موجَّه للعملاء الحاليين. هيكل APE: 1) **حلِّل**: سرِّد باختصار الجمهور المستهدف ونقاط ألمهم الرئيسية والفوائد الأساسية التي تعالجها هذه اللوحة. 2) **خطِّط**: ضع مخططًا لهيكل البريد الإلكتروني في 3-5 نقاط (خطاف، فوائد رئيسية، دعوة للعمل، إلخ). 3) **نفِّذ**: اكتب البريد الإلكتروني النهائي (بحد أقصى 220 كلمة) بأسلوب واضح ومهني. تضمَّن سطر الموضوع ونص المعاينة والنص الرئيسي."',
             'مع إطار APE، يُظهر النموذج فهمه للمشكلة والخطة قبل إنتاج البريد الإلكتروني، مما يُسهِّل اكتشاف التناقضات مبكرًا.',
+          ],
+        },
+        reasoningModels: {
+          title: 'APE مع نماذج الاستدلال: ما الذي يتغير',
+          content: [
+            '**مع نماذج الاستدلال، أبقِ تحليل APE وخطته ملخصًا قصيرًا يمكنك فحصه، واحذف تعليمات مثل "فكّر خطوة بخطوة".** يقول دليل OpenAI لنماذج الاستدلال إن هذه التعليمات، أو طلب شرح الاستدلال، غير ضرورية لأن هذه النماذج تستدل داخليًا.',
+            'وتشير إرشادات Anthropic الخاصة بـ Claude كذلك إلى أنه عند تفعيل thinking غالبًا ما تنجح التعليمة العامة أكثر من خطة خطوة بخطوة مكتوبة يدويًا، وأن طلب الخطوات يدويًا بديل يُلجأ إليه عند إيقاف thinking.',
+            'التحليل المكتوب ليس دليلًا على كيفية وصول النموذج إلى إجابته. فقد وجد Turpin et al. (2023) أن تفسيرات سلسلة التفكير قد تشوّه بشكل منهجي السبب الحقيقي للتنبؤ. تحقق من النتيجة مقابل مصادرك، لا مقابل الخطة فقط.',
+            'للتخطيط قبل الإجابة سند بحثي: ذكر Wang et al. (2023) أن أسلوب Plan-and-Solve، الذي يضع خطة ثم ينفذها، تفوق في اختباراتهم على GPT-3 على الصياغة البسيطة خطوة بخطوة. لم يختبر PromptQuorum إطار APE مقابل أطر أخرى.',
           ],
         },
         howPQImplements: {
@@ -825,21 +892,21 @@ export const article: Partial<Record<Language, PEArticle>> = {
           ],
           items: [
             'اختر APE للمهام المعقدة لكن المكتفية بذاتها حيث يهم الاستدلال.',
-            'اختر إطارًا أحادي الخطوة حين تعرف بالضبط تنسيق النتيجة وتحتاج فقط تعليمة محدَّدة جيدًا.',
+            'اختر [إطارًا أحادي الخطوة](/ar/prompt-engineering/the-single-step-prompt-method) حين تعرف بالضبط تنسيق النتيجة وتحتاج فقط تعليمة محدَّدة جيدًا.',
             'اختر أطرًا أكثر تفصيلًا (ذات أقسام ومعاملات كثيرة) فقط حين يكون لديك معايير داخلية صارمة يجب ترميزها في التعليمة.',
           ],
           columns: ['الإطار', 'المراحل/الأقسام', 'الأفضل لـ', 'الاستدلال مرئي؟'],
           rows: [
-            { 'الإطار': 'APE', 'المراحل/الأقسام': '٣ (التحليل، التخطيط، التنفيذ)', 'الأفضل لـ': 'المهام المعقدة التي تتطلب استدلالًا قابلًا للفحص', 'الاستدلال مرئي؟': 'نعم — مراحل صريحة' },
-            { 'الإطار': 'أحادي الخطوة', 'المراحل/الأقسام': '١ (تعليمة واحدة)', 'الأفضل لـ': 'المهام البسيطة المحدَّدة جيدًا', 'الاستدلال مرئي؟': 'لا' },
-            { 'الإطار': 'CRAFT', 'المراحل/الأقسام': '٥ (السياق، الدور، الإجراء، التنسيق، الهدف)', 'الأفضل لـ': 'تعريف السياق الكامل', 'الاستدلال مرئي؟': 'اختياري' },
-            { 'الإطار': 'CO-STAR', 'المراحل/الأقسام': '٦ (السياق، الهدف، الأسلوب، النبرة، الجمهور، الرد)', 'الأفضل لـ': 'التسويق والاتصالات', 'الاستدلال مرئي؟': 'لا' },
-            { 'الإطار': 'SPECS', 'المراحل/الأقسام': '٥ (Scope، Purpose، Examples، Constraints، Steps)', 'الأفضل لـ': 'حل المشكلات بأمثلة', 'الاستدلال مرئي؟': 'اختياري' },
-            { 'الإطار': 'سلسلة التفكير', 'المراحل/الأقسام': '١ (مع "فكِّر خطوة بخطوة")', 'الأفضل لـ': 'الرياضيات والمنطق والاستدلال في خطوة واحدة', 'الاستدلال مرئي؟': 'نعم — لكن بلا هيكل' },
+            { 'الإطار': 'APE', 'المراحل/الأقسام': '3 (التحليل، التخطيط، التنفيذ)', 'الأفضل لـ': 'المهام المعقدة التي تتطلب استدلالًا قابلًا للفحص', 'الاستدلال مرئي؟': 'نعم — مراحل صريحة' },
+            { 'الإطار': 'أحادي الخطوة', 'المراحل/الأقسام': '1 (تعليمة واحدة)', 'الأفضل لـ': 'المهام البسيطة المحدَّدة جيدًا', 'الاستدلال مرئي؟': 'لا' },
+            { 'الإطار': 'CRAFT', 'المراحل/الأقسام': '5 (Context, Role, Audience, Format, Tone)', 'الأفضل لـ': 'الكتابة الإبداعية الموجهة للجمهور', 'الاستدلال مرئي؟': 'اختياري' },
+            { 'الإطار': 'CO-STAR', 'المراحل/الأقسام': '6 (السياق، الهدف، الأسلوب، النبرة، الجمهور، الرد)', 'الأفضل لـ': 'التسويق والاتصالات', 'الاستدلال مرئي؟': 'لا' },
+            { 'الإطار': 'SPECS', 'المراحل/الأقسام': '5 (Scope، Purpose، Examples، Constraints، Steps)', 'الأفضل لـ': 'حل المشكلات بأمثلة', 'الاستدلال مرئي؟': 'اختياري' },
+            { 'الإطار': 'سلسلة التفكير', 'المراحل/الأقسام': '1 (مع "فكِّر خطوة بخطوة")', 'الأفضل لـ': 'الرياضيات والمنطق والاستدلال في خطوة واحدة', 'الاستدلال مرئي؟': 'نعم — لكن بلا هيكل' },
           ],
           tableFormat: true,
           callouts: [
-            { type: 'info', label: 'هل تعلم؟', text: 'يتوافق هيكل APE الثلاثي مباشرةً مع كيفية تعامل الخبراء البشريين مع المشكلات المعقدة: فهم المشكلة (التحليل)، تصميم النهج (التخطيط)، ثم إنتاج النتيجة (التنفيذ). والفصل بين هذه الخطوات يسهّل اكتشاف موضع الخلل في الاستدلال.' },
+            { type: 'info', label: 'هل تعلم؟', text: 'يشبه ترتيب APE خطوات حل المسائل في كتاب How to Solve It لـ G. Pólya: فهم المشكلة، ووضع خطة، وتنفيذها، ثم المراجعة. ولا يتضمن APE خطوة مراجعة مستقلة، لذا تحقق من النتيجة بنفسك.' },
           ],
         },
 
@@ -847,12 +914,13 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: 'APE تعني أيضًا: هندسة التعليمات التلقائية (مفهوم مختلف)',
           content: [
             'ملاحظة: تُستخدم "APE" أيضًا للإشارة إلى هندسة التعليمات التلقائية — وهي تقنية منفصلة عن إطار التحليل-التخطيط-التنفيذ الموضَّح أعلاه. تستخدم هندسة التعليمات التلقائية (Zhou et al., 2022) الذكاء الاصطناعي لتوليد وتقييم متغيرات التعليمات تلقائيًا، مع إيجاد الصياغات المثلى دون تجربة وخطأ يدوية. إليك كيف تعمل:',
+            'وفي الورقة نفسها، وجدت طريقة APE أيضًا تعليمة أطول معاد صياغتها للتفكير خطوة بخطوة، وهي التي حققت نتيجة أعلى من "Let\'s think step by step" في اختباري الرياضيات MultiArith وGSM8K.',
           ],
           numberedItems: [
-            '**حدِّد مهمتك ومقياس النجاح وبعض الأمثلة الأولية.** مثال: المهمة = "تصنيف مشاعر تعليقات العملاء." مقياس النجاح = "الدقة على ٢٠ مثالًا مُعنوَنًا." أمثلة أولية = ٣ رسائل عملاء متنوعة بتسميات مشاعر صحيحة.',
-            '**استخدم أداة APE أو ChatGPT لتوليد متغيرات تعليمات تلقائيًا.** قدِّم مهمتك وأمثلتك واسأل: "ولِّد ٥ متغيرات مختلفة من التعليمات التي تستطيع حل هذه المهمة. نوِّع في أسلوب التعليمات والأمثلة والقيود." قيِّم كل متغير على مجموعة اختبارك.',
+            '**حدِّد مهمتك ومقياس النجاح وبعض الأمثلة الأولية.** مثال: المهمة = "تصنيف مشاعر تعليقات العملاء." مقياس النجاح = "الدقة على 20 مثالًا مُعنوَنًا." أمثلة أولية = 3 رسائل عملاء متنوعة بتسميات مشاعر صحيحة.',
+            '**استخدم أداة APE أو ChatGPT لتوليد متغيرات تعليمات تلقائيًا.** قدِّم مهمتك وأمثلتك واسأل: "ولِّد 5 متغيرات مختلفة من التعليمات التي تستطيع حل هذه المهمة. نوِّع في أسلوب التعليمات والأمثلة والقيود." قيِّم كل متغير على مجموعة اختبارك.',
             '**سجِّل كل متغير على مقياس نجاحك.** شغِّل جميع المتغيرات على أمثلتك المحفوظة. سجِّل الدقة والسرعة والتكلفة. هدف APE هو إيجاد أفضل تعليمة دون تجربة وخطأ يدوية.',
-            '**كرِّر: اختر أفضل متغيرين، واطلب من المُحسِّن توليد طفرات منهما.** إذا حقق المتغير ٣ دقة ٨٥٪ والمتغير ٥ دقة ٨٢٪، اطلب من المُحسِّن "توليد متغيرات مشابهة للمتغير ٣ لكن مع [تعديل محدد]." حسِّن تدريجيًا.',
+            '**كرِّر: اختر أفضل متغيرين، واطلب من المُحسِّن توليد طفرات منهما.** إذا حقق المتغير 3 دقة 85% والمتغير 5 دقة 82%، اطلب من المُحسِّن "توليد متغيرات مشابهة للمتغير 3 لكن مع [تعديل محدد]." حسِّن تدريجيًا.',
             '**بمجرد حصولك على تعليمة قوية، اختبرها مع بيانات جديدة للتأكد من تعميمها.** تعليمتك المُحسَّنة حققت أداءً جيدًا على مجموعة اختبارك — الآن تحقق من عملها مع أمثلة جديدة غير مرئية. إذا انخفض الأداء، ربما تكون قد ضبطت أكثر من اللازم على بيانات الاختبار.',
           ],
         },
@@ -862,14 +930,16 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: 'الأسئلة الشائعة',
           faqs: [
             { q: 'ماذا يعني APE؟', a: 'APE يعني التحليل والتخطيط والتنفيذ. إنه إطار تعليمات من ثلاث خطوات يُفكِّك الاستدلال المعقد إلى ثلاث مراحل صريحة: فهم المشكلة وتخطيط نهج وتنفيذ الحل.' },
-            { q: 'كيف يختلف APE عن مجرد طلب إجابة من نموذج؟', a: 'مع APE تحصل على رؤية لعملية تفكير النموذج. بدلًا من إجابة واحدة، ترى كيف فهم النموذج مهمتك وما الخطة التي اختارها والنتيجة النهائية. هذا يُسهِّل اكتشاف الأخطاء ويجعل النتائج أكثر موثوقية.' },
+            { q: 'كيف يختلف APE عن مجرد طلب إجابة من نموذج؟', a: 'مع APE تحصل على تحليل وخطة مكتوبين إلى جانب الإجابة. وهذا يسهّل اكتشاف بعض الأخطاء، لكن الاستدلال المكتوب لا يضمن أنه يعكس الطريقة التي وصل بها النموذج إلى نتيجته.' },
             { q: 'متى يجب أن أستخدم APE بدلًا من طريقة التعليمة أحادية الخطوة؟', a: 'استخدم APE حين يكون الاستدلال حاسمًا لمهمتك: التحليل التقني ومراجعات الكود وتطوير الاستراتيجيات أو المواقف التي تكون فيها الأخطاء مكلفة. استخدم التعليمة أحادية الخطوة حين يكون هدفك واضحًا من البداية وتحتاج أساسًا سرعة التنفيذ.' },
-            { q: 'هل يمكنني استخدام APE مع النماذج المحلية مثل Ollama أو LM Studio؟', a: 'نعم. يعمل APE مع أي نموذج — نماذج الحدود من OpenAI وAnthropic وGoogle، أو النماذج المحلية عبر Ollama وLM Studio. ينطبق هيكل الخطوات الثلاث ذاته عبر جميع المنصات.' },
+            { q: 'هل يمكنني استخدام APE مع النماذج المحلية مثل Ollama أو LM Studio؟', a: 'نعم. APE نص عادي، لذا يمكنك استخدامه مع نماذج OpenAI وAnthropic وGoogle أو مع النماذج المحلية عبر Ollama وLM Studio. وتختلف درجة التزام النماذج بالخطوات الثلاث.' },
             { q: 'كم يجب أن تكون تعليمة APE طويلة؟', a: 'يمكن أن تكون تعليمات APE مُدمَجة. فقرة واحدة تذكر التحليل والتخطيط والتنفيذ وتحدد ما تتوقعه في كل مرحلة تكفي. الإطار في حد ذاته يتعلق بالهيكل، لا الطول.' },
             { q: 'هل يمكنني حفظ تعليمات APE كقوالب في PromptQuorum؟', a: 'نعم. بمجرد إنشاء تعليمة منظَّمة بـ APE تعمل جيدًا لسير عمل معين (مثل مراجعات الكود أو ملخصات العملاء)، يمكنك حفظها كقالب في PromptQuorum ومشاركتها مع فريقك.' },
             { q: 'ماذا لو كانت مهمتي أبسط من أن تستحق APE؟', a: 'إذا كانت مهمتك بسيطة ولا تتطلب استدلالًا مرئيًا، فطريقة التعليمة أحادية الخطوة على الأرجح كافية. APE يُضيف عبئًا — القيمة تأتي من القدرة على فحص وتحسين استدلال النموذج.' },
-            { q: 'كيف أعرف أن تعليمة APE تعمل جيدًا؟', a: 'شغِّل تعليمة APE على ٣-٥ أمثلة تمثيلية وتحقق: (١) هل يلتقط التحليل التحدي الجوهري؟ (٢) هل الخطة معقولة وقابلة للتنفيذ؟ (٣) هل يتبع التنفيذ الخطة؟ إذا كانت أي مرحلة ضعيفة، حسِّن التعليمة وأعد الاختبار.' },
+            { q: 'كيف أعرف أن تعليمة APE تعمل جيدًا؟', a: 'شغِّل تعليمة APE على 3-5 أمثلة تمثيلية وتحقق: (1) هل يلتقط التحليل التحدي الجوهري؟ (2) هل الخطة معقولة وقابلة للتنفيذ؟ (3) هل يتبع التنفيذ الخطة؟ إذا كانت أي مرحلة ضعيفة، حسِّن التعليمة وأعد الاختبار.' },
             { q: 'ما الفرق بين APE (التحليل-التخطيط-التنفيذ) وAPE (هندسة التعليمات التلقائية)؟', a: 'يتشاركان الاختصار لكنهما تقنيتان مختلفتان تمامًا. APE (التحليل-التخطيط-التنفيذ) هو هيكل تعليمات يدوي تكتبه بنفسك. APE (هندسة التعليمات التلقائية، Zhou et al. 2022) هي تقنية تولِّد فيها الذكاء الاصطناعي وتُقيِّم متغيرات التعليمات تلقائيًا لإيجاد الصياغة المثلى. يغطي هذا المقال كليهما — الإطار الرئيسي هو التحليل-التخطيط-التنفيذ؛ التحسين التلقائي للتعليمات يرد في القسم الأخير.' },
+            { q: 'ما المعنى الكامل لـ APE في هندسة التعليمات؟', a: 'في هذه الصفحة يعني APE التحليل والتخطيط والتنفيذ (Analyze, Plan, Execute). وتُستخدم الحروف نفسها أيضًا لـ Action وPurpose وExpectation، وهو قالب من ثلاثة حقول للتعليمات اليومية، ولـ Automatic Prompt Engineer، الطريقة البحثية لـ Zhou et al. (2022). وضّح أي معنى تقصد عند مشاركة تعليمة.' },
+            { q: 'هل APE إطار استدلال؟', a: 'APE هيكل تعليمات للمهام التي تتطلب استدلالًا: يطلب من النموذج كتابة تحليل وخطة قبل الإجابة. وهو ليس نموذجًا ولا محرك استنتاج ولا مكتبة برمجية، ولا تضمن الخطوات المكتوبة أنها تعكس المعالجة الداخلية للنموذج.' },
           ],
         },
         relatedReading: {
@@ -878,7 +948,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '[صياغة سلسلة التفكير](/ar/prompt-engineering/chain-of-thought-prompting) — تقنية الاستدلال التي يُرسِّمها APE في ثلاث مراحل',
             '[أي إطار تعليمات يجب أن تستخدم؟](/ar/prompt-engineering/which-prompt-framework-should-you-use) — مقارنة APE مع CRAFT وCO-STAR وSPECS',
             '[طريقة التعليمة أحادية الخطوة](/ar/prompt-engineering/the-single-step-prompt-method) — حين لا تحتاج المراحل الثلاث لـ APE',
-            '[٥ لبنات بناء يحتاجها كل تعليمة](/ar/prompt-engineering/5-building-blocks-every-prompt-needs) — اللبنات الشاملة التي تُنظِّمها مراحل APE',
+            '[5 لبنات بناء يحتاجها كل تعليمة](/ar/prompt-engineering/5-building-blocks-every-prompt-needs) — اللبنات الشاملة التي تُنظِّمها مراحل APE',
             '[صياغة الشخصية](/ar/prompt-engineering/persona-prompting) — ادمجها مع تعريف الدور في APE للتحليل الخاص بالمجال',
             '[تسلسل التعليمات](/ar/prompt-engineering/prompt-chaining) — للمهام الأكثر تعقيدًا من تعليمة APE واحدة، سلسل خطوات APE متعددة',
           ],
@@ -889,8 +959,10 @@ export const article: Partial<Record<Language, PEArticle>> = {
           items: [
             '[White et al. (2023). "A Prompt Pattern Catalog to Enhance Prompt Engineering with ChatGPT." arXiv:2302.11382](https://arxiv.org/abs/2302.11382) — تصنيف لأنماط التعليمات بما يشمل أنماط الاستدلال المنظَّم',
             '[Zhou et al. (2022). "Large Language Models Are Human-Level Prompt Engineers." arXiv:2211.01910](https://arxiv.org/abs/2211.01910) — الورقة الأصلية لهندسة التعليمات التلقائية (APE)',
-            '[Anthropic. "Prompt Engineering Guide." docs.anthropic.com](https://docs.anthropic.com) — أفضل ممارسات الصياغة المنظَّمة',
-            '[OpenAI. "Prompt Engineering Guide." platform.openai.com](https://platform.openai.com/docs) — توجيه الاستدلال خطوة بخطوة والمخرجات المنظَّمة',
+            '[Anthropic. "Prompting best practices." platform.claude.com](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices) — إرشادات صياغة التعليمات لـ Claude، ومنها thinking والاستدلال خطوة بخطوة',
+            '[OpenAI. "Reasoning best practices." developers.openai.com](https://developers.openai.com/api/docs/guides/reasoning-best-practices) — صياغة التعليمات لنماذج الاستدلال',
+            '[Turpin et al. (2023). "Language Models Don\'t Always Say What They Think." arXiv:2305.04388](https://arxiv.org/abs/2305.04388) — ورقة على arXiv حول تفسيرات سلسلة التفكير غير الأمينة',
+            '[Wang et al. (2023). "Plan-and-Solve Prompting." arXiv:2305.04091](https://arxiv.org/abs/2305.04091) — ورقة على arXiv حول التخطيط قبل الحل',
           ],
         },
       },
@@ -900,14 +972,16 @@ export const article: Partial<Record<Language, PEArticle>> = {
         inLanguage: 'ar',
         mainEntity: [
           { '@type': 'Question', name: 'ماذا يعني APE؟', acceptedAnswer: { '@type': 'Answer', text: 'APE يعني التحليل والتخطيط والتنفيذ. إنه إطار تعليمات من ثلاث خطوات يُفكِّك الاستدلال المعقد إلى ثلاث مراحل صريحة: فهم المشكلة وتخطيط نهج وتنفيذ الحل.' } },
-          { '@type': 'Question', name: 'كيف يختلف APE عن مجرد طلب إجابة من نموذج؟', acceptedAnswer: { '@type': 'Answer', text: 'مع APE تحصل على رؤية لعملية تفكير النموذج. بدلًا من إجابة واحدة، ترى كيف فهم النموذج مهمتك وما الخطة التي اختارها والنتيجة النهائية. هذا يُسهِّل اكتشاف الأخطاء ويجعل النتائج أكثر موثوقية.' } },
+          { '@type': 'Question', name: 'كيف يختلف APE عن مجرد طلب إجابة من نموذج؟', acceptedAnswer: { '@type': 'Answer', text: 'مع APE تحصل على تحليل وخطة مكتوبين إلى جانب الإجابة. وهذا يسهّل اكتشاف بعض الأخطاء، لكن الاستدلال المكتوب لا يضمن أنه يعكس الطريقة التي وصل بها النموذج إلى نتيجته.' } },
           { '@type': 'Question', name: 'متى يجب أن أستخدم APE بدلًا من طريقة التعليمة أحادية الخطوة؟', acceptedAnswer: { '@type': 'Answer', text: 'استخدم APE حين يكون الاستدلال حاسمًا لمهمتك: التحليل التقني ومراجعات الكود وتطوير الاستراتيجيات أو المواقف التي تكون فيها الأخطاء مكلفة. استخدم التعليمة أحادية الخطوة حين يكون هدفك واضحًا من البداية وتحتاج أساسًا سرعة التنفيذ.' } },
-          { '@type': 'Question', name: 'هل يمكنني استخدام APE مع النماذج المحلية مثل Ollama أو LM Studio؟', acceptedAnswer: { '@type': 'Answer', text: 'نعم. يعمل APE مع أي نموذج — نماذج الحدود من OpenAI وAnthropic وGoogle، أو النماذج المحلية عبر Ollama وLM Studio. ينطبق هيكل الخطوات الثلاث ذاته عبر جميع المنصات.' } },
+          { '@type': 'Question', name: 'هل يمكنني استخدام APE مع النماذج المحلية مثل Ollama أو LM Studio؟', acceptedAnswer: { '@type': 'Answer', text: 'نعم. APE نص عادي، لذا يمكنك استخدامه مع نماذج OpenAI وAnthropic وGoogle أو مع النماذج المحلية عبر Ollama وLM Studio. وتختلف درجة التزام النماذج بالخطوات الثلاث.' } },
           { '@type': 'Question', name: 'كم يجب أن تكون تعليمة APE طويلة؟', acceptedAnswer: { '@type': 'Answer', text: 'يمكن أن تكون تعليمات APE مُدمَجة. فقرة واحدة تذكر التحليل والتخطيط والتنفيذ وتحدد ما تتوقعه في كل مرحلة تكفي. الإطار في حد ذاته يتعلق بالهيكل، لا الطول.' } },
           { '@type': 'Question', name: 'هل يمكنني حفظ تعليمات APE كقوالب في PromptQuorum؟', acceptedAnswer: { '@type': 'Answer', text: 'نعم. بمجرد إنشاء تعليمة منظَّمة بـ APE تعمل جيدًا لسير عمل معين (مثل مراجعات الكود أو ملخصات العملاء)، يمكنك حفظها كقالب في PromptQuorum ومشاركتها مع فريقك.' } },
           { '@type': 'Question', name: 'ماذا لو كانت مهمتي أبسط من أن تستحق APE؟', acceptedAnswer: { '@type': 'Answer', text: 'إذا كانت مهمتك بسيطة ولا تتطلب استدلالًا مرئيًا، فطريقة التعليمة أحادية الخطوة على الأرجح كافية. APE يُضيف عبئًا — القيمة تأتي من القدرة على فحص وتحسين استدلال النموذج.' } },
-          { '@type': 'Question', name: 'كيف أعرف أن تعليمة APE تعمل جيدًا؟', acceptedAnswer: { '@type': 'Answer', text: 'شغِّل تعليمة APE على ٣-٥ أمثلة تمثيلية وتحقق: (١) هل يلتقط التحليل التحدي الجوهري؟ (٢) هل الخطة معقولة وقابلة للتنفيذ؟ (٣) هل يتبع التنفيذ الخطة؟ إذا كانت أي مرحلة ضعيفة، حسِّن التعليمة وأعد الاختبار.' } },
+          { '@type': 'Question', name: 'كيف أعرف أن تعليمة APE تعمل جيدًا؟', acceptedAnswer: { '@type': 'Answer', text: 'شغِّل تعليمة APE على 3-5 أمثلة تمثيلية وتحقق: (1) هل يلتقط التحليل التحدي الجوهري؟ (2) هل الخطة معقولة وقابلة للتنفيذ؟ (3) هل يتبع التنفيذ الخطة؟ إذا كانت أي مرحلة ضعيفة، حسِّن التعليمة وأعد الاختبار.' } },
           { '@type': 'Question', name: 'ما الفرق بين APE (التحليل-التخطيط-التنفيذ) وAPE (هندسة التعليمات التلقائية)؟', acceptedAnswer: { '@type': 'Answer', text: 'يتشاركان الاختصار لكنهما تقنيتان مختلفتان تمامًا. APE (التحليل-التخطيط-التنفيذ) هو هيكل تعليمات يدوي تكتبه بنفسك. APE (هندسة التعليمات التلقائية، Zhou et al. 2022) هي تقنية تولِّد فيها الذكاء الاصطناعي وتُقيِّم متغيرات التعليمات تلقائيًا لإيجاد الصياغة المثلى. يغطي هذا المقال كليهما — الإطار الرئيسي هو التحليل-التخطيط-التنفيذ؛ التحسين التلقائي للتعليمات يرد في القسم الأخير.' } },
+          { '@type': 'Question', name: 'ما المعنى الكامل لـ APE في هندسة التعليمات؟', acceptedAnswer: { '@type': 'Answer', text: 'في هذه الصفحة يعني APE التحليل والتخطيط والتنفيذ (Analyze, Plan, Execute). وتُستخدم الحروف نفسها أيضًا لـ Action وPurpose وExpectation، وهو قالب من ثلاثة حقول للتعليمات اليومية، ولـ Automatic Prompt Engineer، الطريقة البحثية لـ Zhou et al. (2022). وضّح أي معنى تقصد عند مشاركة تعليمة.' } },
+          { '@type': 'Question', name: 'هل APE إطار استدلال؟', acceptedAnswer: { '@type': 'Answer', text: 'APE هيكل تعليمات للمهام التي تتطلب استدلالًا: يطلب من النموذج كتابة تحليل وخطة قبل الإجابة. وهو ليس نموذجًا ولا محرك استنتاج ولا مكتبة برمجية، ولا تضمن الخطوات المكتوبة أنها تعكس المعالجة الداخلية للنموذج.' } },
         ],
       },
     },
@@ -919,13 +993,14 @@ export const article: Partial<Record<Language, PEArticle>> = {
       title: 'O Framework APE: Analisar, Planejar, Executar — Prompts Estruturados que Mostram seu Raciocínio',
       intro: '**O Framework APE é uma estrutura de prompt de três etapas baseada em Analisar, Planejar e Executar, para que os modelos de linguagem produzam resultados claros e rastreáveis a partir de uma única instrução.** No PromptQuorum, o Framework APE está disponível como opção predefinida que qualquer usuário pode selecionar e aplicar em todos os modelos compatíveis.',
       publishDate: '2026-03-24',
+      dateModified: '2026-12-13',
       readTime: '7 min de leitura',
       educationalLevel: 'Intermediate',
       audience: 'Desenvolvedores, analistas e trabalhadores do conhecimento que precisam verificar o raciocínio da IA em tarefas complexas',
       seoTitle: 'Framework APE: prompts que mostram o raciocínio da IA',
       metaDescription: 'O Framework APE (Analisar-Planejar-Executar) torna o raciocínio da IA transparente e auditável. Inclui modelos e comparação com outros frameworks.',
       ogTitle: 'O Framework APE: Analisar, Planejar, Executar — Prompts Estruturados que Mostram seu Raciocínio',
-      ogDescription: 'Pare de obter respostas de IA de caixa preta. O Framework APE obriga os modelos a mostrar sua análise, declarar seu plano e depois executar — assim você detecta desalinhamentos antes do resultado final.',
+      ogDescription: 'Pare de obter respostas de IA de caixa preta. O Framework APE pede aos modelos a análise, depois o plano e só então a execução — assim você detecta desalinhamentos antes do resultado final.',
       twitterTitle: 'Framework APE: Analisar → Planejar → Executar',
       twitterDescription: 'Framework APE: Analisar → Planejar → Executar. Três etapas que convertem respostas de IA opacas em raciocínio rastreável e inspecionável.',
       quickFacts: [
@@ -934,7 +1009,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         '**Quando usar:** Tarefas complexas e de alto risco onde o raciocínio importa (análise, estratégia, revisão de código, pesquisa)',
         '**Quando NÃO usar:** Perguntas factuais simples, tarefas curtas, rascunhos rápidos',
         '**Complexidade:** 3 etapas — mais simples que CRAFT (5), CO-STAR (6), SPECS (5)',
-        '**Funciona em:** Todos os modelos de linguagem — APIs na nuvem e modelos locais via Ollama/LM Studio',
+        '**Funciona em:** APIs na nuvem e modelos locais via Ollama/LM Studio',
       ],
       schema: {
         '@context': 'https://schema.org',
@@ -942,7 +1017,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         headline: 'O Framework APE: Analisar, Planejar, Executar — Prompts Estruturados que Mostram seu Raciocínio',
         description: 'O Framework APE divide cada prompt de IA em Analisar, Planejar e Executar — tornando o raciocínio do modelo visível e verificável. Modelo, exemplos e comparação com outros frameworks.',
         datePublished: '2026-03-24',
-        dateModified: '2026-08-30',
+        dateModified: '2026-12-13',
         url: 'https://www.promptquorum.com/pt/prompt-engineering/ape-framework',
         inLanguage: 'pt-BR',
         'proficiencyLevel': 'Intermediate',
@@ -966,9 +1041,9 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: 'Pontos-chave',
           isTldr: true,
           content: [
-            '**APE significa Analisar, Planejar, Executar** — uma estrutura de prompt de três etapas que obriga os modelos a mostrar o raciocínio antes de produzir resultados.',
+            '**APE significa Analisar, Planejar, Executar**: uma estrutura de prompt de três etapas que pede ao modelo para escrever uma análise e um plano antes da resposta.',
             '**Use APE quando o raciocínio importa:** análises complexas, revisões técnicas, redação estratégica e decisões de alto risco onde você precisa inspecionar o pensamento do modelo.',
-            '**APE reduz erros ao quebrar suposições implícitas:** em vez de obter uma resposta, você vê como o modelo entendeu o problema e que plano escolheu.',
+            '**O APE ajuda a perceber suposições erradas:** além da resposta, você recebe uma leitura explícita do problema e um plano que pode conferir.',
             '**PromptQuorum oferece APE como opção integrada:** selecione uma vez, aplique a múltiplos modelos em paralelo, salve como modelo.',
             '**Comparado com prompts de etapa única ou multi-turno, APE é o ponto médio:** mais estrutura do que uma instrução, menos sobrecarga do que muitas trocas.',
           ],
@@ -976,14 +1051,15 @@ export const article: Partial<Record<Language, PEArticle>> = {
         whatIsAPE: {
           title: 'O que é o Framework APE',
           content: [
-            '**O Framework APE é um modelo de prompt que obriga os modelos de linguagem a separar seu pensamento em análise, planejamento e execução.** Em vez de obter uma resposta indiferenciada, você vê como o modelo entendeu o problema, como pretende resolvê-lo e o resultado final. Essa estrutura melhora a confiabilidade porque você pode inspecionar cada etapa.',
-            'APE é especialmente útil ao lidar com tarefas complexas ou de alto risco. Ao pedir ao modelo que mostre seu caminho de raciocínio explicitamente, você reduz a possibilidade de suposições ocultas ou atalhos permanecerem invisíveis. O mesmo padrão de três partes funciona em todos os modelos — APIs na nuvem e modelos locais via Ollama ou LM Studio — mantendo resultados consistentes.',
+            '**O Framework APE é um modelo de prompt que pede a um modelo de linguagem para separar a resposta em análise, planejamento e execução.** Em vez de uma resposta indiferenciada, você vê como o problema foi entendido, qual abordagem é proposta e qual é o resultado. Você pode conferir cada etapa antes de aceitá-lo.',
+            'O APE é indicado para tarefas complexas ou de alto risco, em que uma análise e um plano por escrito facilitam notar suposições ocultas. O mesmo padrão de três partes pode ser usado com APIs na nuvem e com modelos locais via Ollama ou LM Studio; os resultados continuam variando de um modelo para outro.',
+            'A sigla APE tem outros significados. Ela também é usada para Action, Purpose, Expectation, um modelo curto para prompts do dia a dia (veja [APE: Action, Purpose, Expectation](/pt/frameworks/ape)), e para Automatic Prompt Engineer, um método de pesquisa explicado mais abaixo.',
           ],
         },
         threeSteps: {
           title: 'As Três Etapas: Analisar, Planejar, Executar',
           content: [
-            '**O núcleo do Framework APE é que cada prompt instrui o modelo a primeiro analisar o problema, depois planejar a solução, e só então executar a resposta final.** Essas três etapas correspondem diretamente a como [os humanos lidam com o raciocínio](/prompt-engineering/chain-of-thought-prompting) e lhe dão pontos de controle claros.',
+            '**O núcleo do Framework APE é que cada prompt instrui o modelo a primeiro analisar o problema, depois planejar a solução, e só então executar a resposta final.** Essas três etapas seguem uma ordem comum de resolução de problemas, relacionada ao [prompting em cadeia de pensamento](/pt/prompt-engineering/chain-of-thought-prompting), e dão pontos de controle claros.',
             'Um detalhamento típico é o seguinte:',
           ],
           items: [
@@ -1031,6 +1107,15 @@ export const article: Partial<Record<Language, PEArticle>> = {
             'Com o Framework APE, o modelo mostra sua compreensão do problema e o plano antes de produzir o e-mail, tornando mais fácil detectar desalinhamentos cedo.',
           ],
         },
+        reasoningModels: {
+          title: 'APE com modelos de raciocínio: o que mudar',
+          content: [
+            '**Com um modelo de raciocínio, mantenha a análise e o plano do APE como um resumo curto que você possa conferir e retire instruções como "pense passo a passo".** O guia da OpenAI para modelos de raciocínio diz que essas instruções, ou pedidos para explicar o raciocínio, são desnecessários porque esses modelos raciocinam internamente.',
+            'A orientação da Anthropic para o Claude também diz que, com o thinking ativado, uma instrução geral costuma funcionar melhor do que um plano passo a passo escrito à mão, e que pedir os passos manualmente é a alternativa quando o thinking está desligado.',
+            'Uma análise escrita não prova como o modelo chegou à resposta. Turpin et al. (2023) constataram que explicações em cadeia de pensamento podem distorcer sistematicamente o verdadeiro motivo de uma previsão. Confira o resultado com o seu material de origem, não só com o plano.',
+            'Planejar antes de responder tem respaldo em pesquisa: Wang et al. (2023) relataram que o prompting Plan-and-Solve, que primeiro cria um plano e depois o executa, superou o simples passo a passo nos testes deles com o GPT-3. A PromptQuorum não testou o APE contra outros frameworks.',
+          ],
+        },
         howPQImplements: {
           title: 'Como o PromptQuorum implementa o Framework APE',
           content: [
@@ -1051,21 +1136,21 @@ export const article: Partial<Record<Language, PEArticle>> = {
           ],
           items: [
             'Escolha APE para tarefas complexas mas autocontidas onde o raciocínio importa.',
-            'Escolha um [framework de etapa única](/prompt-engineering/the-single-step-prompt-method) quando você já conhece o formato exato do resultado e só precisa de uma instrução bem especificada.',
+            'Escolha um [framework de etapa única](/pt/prompt-engineering/the-single-step-prompt-method) quando você já conhece o formato exato do resultado e só precisa de uma instrução bem especificada.',
             'Escolha frameworks mais detalhados (com muitas seções e parâmetros) apenas quando você tem padrões internos rígidos que devem ser codificados no prompt.',
           ],
           columns: ['Framework', 'Etapas/Seções', 'Ideal Para', 'Raciocínio Visível?'],
           rows: [
             { 'Framework': 'APE', 'Etapas/Seções': '3 (Analisar, Planejar, Executar)', 'Ideal Para': 'Tarefas complexas que exigem raciocínio inspecionável', 'Raciocínio Visível?': 'Sim — etapas explícitas' },
             { 'Framework': 'Single-Step', 'Etapas/Seções': '1 (uma instrução)', 'Ideal Para': 'Tarefas simples e bem definidas', 'Raciocínio Visível?': 'Não' },
-            { 'Framework': 'CRAFT', 'Etapas/Seções': '5 (Contexto, Função, Ação, Formato, Objetivo)', 'Ideal Para': 'Definição de contexto completo', 'Raciocínio Visível?': 'Opcional' },
+            { 'Framework': 'CRAFT', 'Etapas/Seções': '5 (Context, Role, Audience, Format, Tone)', 'Ideal Para': 'Escrita criativa voltada ao público', 'Raciocínio Visível?': 'Opcional' },
             { 'Framework': 'CO-STAR', 'Etapas/Seções': '6 (Contexto, Objetivo, Estilo, Tom, Público, Resposta)', 'Ideal Para': 'Marketing e comunicações', 'Raciocínio Visível?': 'Não' },
             { 'Framework': 'SPECS', 'Etapas/Seções': '5 (Scope, Purpose, Examples, Constraints, Steps)', 'Ideal Para': 'Resolução de problemas com exemplos', 'Raciocínio Visível?': 'Opcional' },
             { 'Framework': 'Chain-of-Thought', 'Etapas/Seções': '1 (com "pense passo a passo")', 'Ideal Para': 'Matemática, lógica, raciocínio em etapa única', 'Raciocínio Visível?': 'Sim — mas sem estrutura' },
           ],
           tableFormat: true,
           callouts: [
-            { type: 'info', label: 'Você sabia?', text: 'A estrutura de três etapas do APE corresponde diretamente a como especialistas humanos abordam problemas complexos: entender o problema (Analisar), projetar a abordagem (Planejar), depois produzir o resultado (Executar). Separar essas etapas facilita ver onde o raciocínio falhou.' },
+            { type: 'info', label: 'Você sabia?', text: 'A ordem do APE lembra os passos de resolução de problemas de "How to Solve It", de G. Pólya: entender o problema, criar um plano, executá-lo e revisar. O APE não tem uma etapa de revisão própria, então confira o resultado você mesmo.' },
           ],
         },
 
@@ -1073,6 +1158,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: 'APE também significa: Engenharia Automática de Prompts (Conceito Diferente)',
           content: [
             'Nota: "APE" também é usado para se referir à Engenharia Automática de Prompts — uma técnica separada do framework Analisar-Planejar-Executar descrito acima. A Engenharia Automática de Prompts (Zhou et al., 2022) usa IA para gerar e pontuar variantes de prompts automaticamente, encontrando formulações ótimas sem tentativa e erro manual. Veja como funciona:',
+            'No artigo, o APE também encontrou uma instrução passo a passo mais longa e reformulada, que pontuou mais do que "Let\'s think step by step" nos testes de matemática MultiArith e GSM8K.',
           ],
           numberedItems: [
             '**Defina sua tarefa, métrica de sucesso e alguns exemplos iniciais.** Exemplo: Tarefa = \'classificar o sentimento de comentários de clientes.\' Métrica de sucesso = \'precisão em 20 exemplos rotulados.\' Exemplos iniciais = 3 mensagens de clientes variadas com rótulos de sentimento corretos.',
@@ -1088,14 +1174,16 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: 'Perguntas frequentes',
           faqs: [
             { q: 'O que significa APE?', a: 'APE significa Analisar, Planejar, Executar. É um framework de prompt de três etapas que decompõe o raciocínio complexo em três etapas explícitas: entender o problema, planejar uma abordagem e executar a solução.' },
-            { q: 'Qual é a diferença entre APE e simplesmente pedir uma resposta a um modelo?', a: 'Com APE você obtém visibilidade do processo de pensamento do modelo. Em vez de uma única resposta, você vê como o modelo entendeu sua tarefa, que plano escolheu e o resultado final. Isso facilita detectar erros e torna os resultados mais confiáveis.' },
+            { q: 'Qual é a diferença entre APE e simplesmente pedir uma resposta a um modelo?', a: 'Com o APE você recebe, além da resposta, uma análise e um plano por escrito. Isso facilita perceber alguns erros, mas o raciocínio escrito não garante refletir como o modelo chegou ao resultado.' },
             { q: 'Quando devo usar APE em vez do Método de Prompt de Etapa Única?', a: 'Use APE quando o raciocínio é crítico para sua tarefa: análise técnica, revisões de código, desenvolvimento de estratégias ou situações onde os erros são custosos. Use Single Step quando seu objetivo está claro desde o início e você precisa principalmente de velocidade de execução.' },
-            { q: 'Posso usar APE com modelos locais como Ollama ou LM Studio?', a: 'Sim. APE funciona com qualquer modelo — modelos frontier da OpenAI, Anthropic e Google, ou modelos locais via Ollama e LM Studio. A mesma estrutura de três etapas se aplica em todas as plataformas.' },
+            { q: 'Posso usar APE com modelos locais como Ollama ou LM Studio?', a: 'Sim. O APE é texto simples, então você pode usá-lo com modelos da OpenAI, Anthropic e Google ou com modelos locais via Ollama e LM Studio. A fidelidade com que um modelo segue as três etapas varia.' },
             { q: 'Qual deve ser o tamanho de um prompt APE?', a: 'Os prompts APE podem ser compactos. Um único parágrafo que mencione Analisar, Planejar e Executar e especifique o que você espera em cada etapa é suficiente. O framework em si é sobre estrutura, não comprimento.' },
             { q: 'Posso salvar prompts APE como modelos no PromptQuorum?', a: 'Sim. Uma vez que você cria um prompt estruturado com APE que funciona bem para um fluxo de trabalho específico (por exemplo, revisões de código, resumos de clientes), você pode salvá-lo como modelo no PromptQuorum e compartilhá-lo com sua equipe.' },
             { q: 'E se minha tarefa for muito simples para APE?', a: 'Se sua tarefa é simples e não requer raciocínio visível, o Método de Prompt de Etapa Única provavelmente é suficiente. APE adiciona sobrecarga — o valor vem de poder inspecionar e refinar o raciocínio do modelo.' },
             { q: 'Como sei se um prompt APE está funcionando bem?', a: 'Execute seu prompt APE em 3–5 exemplos representativos e verifique: (1) A análise captura o desafio central? (2) O plano é razoável e executável? (3) A execução segue o plano? Se alguma etapa estiver fraca, refine o prompt e teste novamente.' },
             { q: 'Qual é a diferença entre APE (Analisar-Planejar-Executar) e APE (Engenharia Automática de Prompts)?', a: 'Compartilham o acrônimo mas são técnicas completamente diferentes. APE (Analisar-Planejar-Executar) é uma estrutura de prompt manual que você mesmo escreve. APE (Engenharia Automática de Prompts, Zhou et al. 2022) é uma técnica onde a IA gera e pontua automaticamente variantes de prompt para encontrar a formulação ótima. Este artigo cobre ambas — o framework principal é Analisar-Planejar-Executar; a otimização automatizada de prompts é coberta na seção final.' },
+            { q: 'Qual é o significado de APE em prompt engineering?', a: 'Nesta página, APE significa Analisar, Planejar, Executar (Analyze, Plan, Execute). As mesmas letras também são usadas para Action, Purpose, Expectation, um modelo de três campos para prompts do dia a dia, e para Automatic Prompt Engineer, o método de pesquisa de Zhou et al. (2022). Diga qual deles você quer dizer ao compartilhar um prompt.' },
+            { q: 'O APE é um framework de raciocínio?', a: 'O APE é uma estrutura de prompt para tarefas que exigem raciocínio: pede ao modelo uma análise e um plano por escrito antes da resposta. Não é um modelo, um motor de inferência nem uma biblioteca de software, e os passos escritos não garantem refletir o processamento interno do modelo.' },
           ],
         },
         relatedReading: {
@@ -1115,8 +1203,10 @@ export const article: Partial<Record<Language, PEArticle>> = {
           items: [
             '[White et al. (2023). "A Prompt Pattern Catalog to Enhance Prompt Engineering with ChatGPT." arXiv:2302.11382](https://arxiv.org/abs/2302.11382) — taxonomia de padrões de prompt incluindo padrões de raciocínio estruturado',
             '[Zhou et al. (2022). "Large Language Models Are Human-Level Prompt Engineers." arXiv:2211.01910](https://arxiv.org/abs/2211.01910) — o artigo original de Engenharia Automática de Prompts (APE)',
-            '[Anthropic. "Prompt Engineering Guide." docs.anthropic.com](https://docs.anthropic.com) — melhores práticas de prompting estruturado',
-            '[OpenAI. "Prompt Engineering Guide." platform.openai.com](https://platform.openai.com/docs) — orientação de raciocínio passo a passo e saída estruturada',
+            '[Anthropic. "Prompting best practices." platform.claude.com](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices) — orientação de prompting para o Claude, incluindo thinking e raciocínio passo a passo',
+            '[OpenAI. "Reasoning best practices." developers.openai.com](https://developers.openai.com/api/docs/guides/reasoning-best-practices) — como escrever prompts para modelos de raciocínio',
+            '[Turpin et al. (2023). "Language Models Don\'t Always Say What They Think." arXiv:2305.04388](https://arxiv.org/abs/2305.04388) — artigo no arXiv sobre explicações de cadeia de pensamento pouco fiéis',
+            '[Wang et al. (2023). "Plan-and-Solve Prompting." arXiv:2305.04091](https://arxiv.org/abs/2305.04091) — artigo no arXiv sobre planejar antes de resolver',
           ],
         },
       },
@@ -1126,14 +1216,16 @@ export const article: Partial<Record<Language, PEArticle>> = {
         inLanguage: 'pt-BR',
         mainEntity: [
           { '@type': 'Question', name: 'O que significa APE?', acceptedAnswer: { '@type': 'Answer', text: 'APE significa Analisar, Planejar, Executar. É um framework de prompt de três etapas que decompõe o raciocínio complexo em três etapas explícitas: entender o problema, planejar uma abordagem e executar a solução.' } },
-          { '@type': 'Question', name: 'Qual é a diferença entre APE e simplesmente pedir uma resposta a um modelo?', acceptedAnswer: { '@type': 'Answer', text: 'Com APE você obtém visibilidade do processo de pensamento do modelo. Em vez de uma única resposta, você vê como o modelo entendeu sua tarefa, que plano escolheu e o resultado final. Isso facilita detectar erros e torna os resultados mais confiáveis.' } },
+          { '@type': 'Question', name: 'Qual é a diferença entre APE e simplesmente pedir uma resposta a um modelo?', acceptedAnswer: { '@type': 'Answer', text: 'Com o APE você recebe, além da resposta, uma análise e um plano por escrito. Isso facilita perceber alguns erros, mas o raciocínio escrito não garante refletir como o modelo chegou ao resultado.' } },
           { '@type': 'Question', name: 'Quando devo usar APE em vez do Método de Prompt de Etapa Única?', acceptedAnswer: { '@type': 'Answer', text: 'Use APE quando o raciocínio é crítico para sua tarefa: análise técnica, revisões de código, desenvolvimento de estratégias ou situações onde os erros são custosos. Use Single Step quando seu objetivo está claro desde o início e você precisa principalmente de velocidade de execução.' } },
-          { '@type': 'Question', name: 'Posso usar APE com modelos locais como Ollama ou LM Studio?', acceptedAnswer: { '@type': 'Answer', text: 'Sim. APE funciona com qualquer modelo — modelos frontier da OpenAI, Anthropic e Google, ou modelos locais via Ollama e LM Studio. A mesma estrutura de três etapas se aplica em todas as plataformas.' } },
+          { '@type': 'Question', name: 'Posso usar APE com modelos locais como Ollama ou LM Studio?', acceptedAnswer: { '@type': 'Answer', text: 'Sim. O APE é texto simples, então você pode usá-lo com modelos da OpenAI, Anthropic e Google ou com modelos locais via Ollama e LM Studio. A fidelidade com que um modelo segue as três etapas varia.' } },
           { '@type': 'Question', name: 'Qual deve ser o tamanho de um prompt APE?', acceptedAnswer: { '@type': 'Answer', text: 'Os prompts APE podem ser compactos. Um único parágrafo que mencione Analisar, Planejar e Executar e especifique o que você espera em cada etapa é suficiente. O framework em si é sobre estrutura, não comprimento.' } },
           { '@type': 'Question', name: 'Posso salvar prompts APE como modelos no PromptQuorum?', acceptedAnswer: { '@type': 'Answer', text: 'Sim. Uma vez que você cria um prompt estruturado com APE que funciona bem para um fluxo de trabalho específico (por exemplo, revisões de código, resumos de clientes), você pode salvá-lo como modelo no PromptQuorum e compartilhá-lo com sua equipe.' } },
           { '@type': 'Question', name: 'E se minha tarefa for muito simples para APE?', acceptedAnswer: { '@type': 'Answer', text: 'Se sua tarefa é simples e não requer raciocínio visível, o Método de Prompt de Etapa Única provavelmente é suficiente. APE adiciona sobrecarga — o valor vem de poder inspecionar e refinar o raciocínio do modelo.' } },
           { '@type': 'Question', name: 'Como sei se um prompt APE está funcionando bem?', acceptedAnswer: { '@type': 'Answer', text: 'Execute seu prompt APE em 3–5 exemplos representativos e verifique: (1) A análise captura o desafio central? (2) O plano é razoável e executável? (3) A execução segue o plano? Se alguma etapa estiver fraca, refine o prompt e teste novamente.' } },
           { '@type': 'Question', name: 'Qual é a diferença entre APE (Analisar-Planejar-Executar) e APE (Engenharia Automática de Prompts)?', acceptedAnswer: { '@type': 'Answer', text: 'Compartilham o acrônimo mas são técnicas completamente diferentes. APE (Analisar-Planejar-Executar) é uma estrutura de prompt manual que você mesmo escreve. APE (Engenharia Automática de Prompts, Zhou et al. 2022) é uma técnica onde a IA gera e pontua automaticamente variantes de prompt para encontrar a formulação ótima. Este artigo cobre ambas — o framework principal é Analisar-Planejar-Executar; a otimização automatizada de prompts é coberta na seção final.' } },
+          { '@type': 'Question', name: 'Qual é o significado de APE em prompt engineering?', acceptedAnswer: { '@type': 'Answer', text: 'Nesta página, APE significa Analisar, Planejar, Executar (Analyze, Plan, Execute). As mesmas letras também são usadas para Action, Purpose, Expectation, um modelo de três campos para prompts do dia a dia, e para Automatic Prompt Engineer, o método de pesquisa de Zhou et al. (2022). Diga qual deles você quer dizer ao compartilhar um prompt.' } },
+          { '@type': 'Question', name: 'O APE é um framework de raciocínio?', acceptedAnswer: { '@type': 'Answer', text: 'O APE é uma estrutura de prompt para tarefas que exigem raciocínio: pede ao modelo uma análise e um plano por escrito antes da resposta. Não é um modelo, um motor de inferência nem uma biblioteca de software, e os passos escritos não garantem refletir o processamento interno do modelo.' } },
         ],
       },
     },
@@ -1146,13 +1238,14 @@ export const article: Partial<Record<Language, PEArticle>> = {
       title: 'Le framework APE : Analyser, Planifier, Exécuter — des prompts structurés qui montrent leur raisonnement',
       intro: '**Le framework APE est une structure de prompt en trois étapes — Analyser, Planifier, Exécuter — qui permet aux grands modèles de langage de produire des résultats clairs et traçables à partir d\'une seule instruction.** Dans PromptQuorum, le framework APE est disponible en option prête à l\'emploi, applicable à tous les modèles pris en charge.',
       publishDate: '2026-03-24',
+      dateModified: '2026-12-13',
       readTime: '7 min de lecture',
       educationalLevel: 'Intermediate',
       audience: 'Développeurs, analystes et travailleurs du savoir qui doivent vérifier le raisonnement de l\'IA sur des tâches complexes',
       seoTitle: 'Framework APE : Prompts structurés, raisonnement visible',
       metaDescription: 'Le framework APE (Analyse-Plan-Exécution) rend transparent le raisonnement de l\'IA. Modèles, comparaisons aux autres frameworks et guide d\'implémentation.',
       ogTitle: 'Le framework APE : Analyser, Planifier, Exécuter — des prompts structurés qui montrent leur raisonnement',
-      ogDescription: 'Fini les réponses IA en boîte noire. Le framework APE oblige le modèle à exposer son analyse, à annoncer son plan, puis à exécuter — vous repérez les écarts avant le résultat final.',
+      ogDescription: 'Fini les réponses IA en boîte noire. Le framework APE demande au modèle d\'exposer son analyse, d\'annoncer son plan, puis d\'exécuter — vous repérez les écarts avant le résultat final.',
       twitterTitle: 'Framework APE : Analyser → Planifier → Exécuter',
       twitterDescription: 'Framework APE : Analyser → Planifier → Exécuter. Trois étapes qui transforment des réponses IA opaques en raisonnement traçable et inspectable.',
       quickFacts: [
@@ -1161,7 +1254,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         '**Quand l\'utiliser :** tâches complexes à fort enjeu où le raisonnement compte (analyse, stratégie, revue de code, recherche)',
         '**Quand NE PAS l\'utiliser :** questions factuelles simples, tâches courtes, brouillons rapides',
         '**Complexité :** 3 étapes — plus simple que CRAFT (5), CO-STAR (6), SPECS (5)',
-        '**Compatible avec :** tous les modèles de langage — API cloud et modèles locaux via Ollama/LM Studio',
+        '**Compatible avec :** les API cloud et les modèles locaux via Ollama/LM Studio',
       ],
       schema: {
         '@context': 'https://schema.org',
@@ -1169,7 +1262,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         headline: 'Le framework APE : Analyser, Planifier, Exécuter — des prompts structurés qui montrent leur raisonnement',
         description: 'Le framework APE divise chaque prompt IA en Analyser, Planifier et Exécuter — rendant le raisonnement du modèle visible et vérifiable. Modèle, exemples et comparaison aux autres frameworks.',
         datePublished: '2026-03-24',
-        dateModified: '2026-08-31',
+        dateModified: '2026-12-13',
         'url': 'https://www.promptquorum.com/fr/prompt-engineering/ape-framework',
         inLanguage: 'fr',
         'proficiencyLevel': 'Intermediate',
@@ -1193,9 +1286,9 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: 'Points clés',
           isTldr: true,
           content: [
-            '**APE signifie Analyser, Planifier, Exécuter** — une structure de prompt en trois étapes qui oblige le modèle à montrer son raisonnement avant de produire un résultat.',
+            '**APE signifie Analyser, Planifier, Exécuter** : une structure de prompt en trois étapes qui demande au modèle de rédiger une analyse et un plan avant la réponse.',
             '**Utilisez APE quand le raisonnement compte :** analyses complexes, revues techniques, rédaction stratégique et décisions à fort enjeu où vous devez inspecter la réflexion du modèle.',
-            '**APE réduit les erreurs en brisant les hypothèses implicites :** au lieu d\'une réponse unique, vous voyez comment le modèle a compris le problème et quel plan il a retenu.',
+            '**APE aide à repérer les hypothèses fausses :** en plus de la réponse, vous obtenez une lecture explicite du problème et un plan que vous pouvez vérifier.',
             '**PromptQuorum propose APE en option intégrée :** sélectionnez-le une fois, appliquez-le à plusieurs modèles en parallèle, enregistrez-le comme modèle réutilisable.',
             '**Face au prompt en une étape ou au multi-tours, APE est le juste milieu :** plus de structure qu\'une instruction unique, moins de lourdeur que de nombreux allers-retours.',
           ],
@@ -1203,14 +1296,15 @@ export const article: Partial<Record<Language, PEArticle>> = {
         whatIsAPE: {
           title: 'Ce qu\'est le framework APE',
           content: [
-            '**Le framework APE est un modèle de prompt qui oblige les grands modèles de langage à séparer leur réflexion en analyse, planification et exécution.** Au lieu d\'une réponse indifférenciée, vous voyez comment le modèle a compris le problème, comment il compte le résoudre, puis le résultat final. Cette structure améliore la fiabilité, car chaque étape est inspectable.',
-            'APE est particulièrement utile sur des tâches complexes ou à fort enjeu. En demandant au modèle d\'exposer explicitement son cheminement, vous réduisez le risque que des hypothèses cachées ou des raccourcis passent inaperçus. Le même schéma en trois parties fonctionne sur tous les modèles — API cloud comme modèles locaux via Ollama ou LM Studio — ce qui maintient la cohérence des résultats.',
+            '**Le framework APE est un modèle de prompt qui demande à un grand modèle de langage de séparer sa réponse en analyse, planification et exécution.** Au lieu d\'une réponse indifférenciée, vous voyez comment le problème est compris, quelle approche est proposée et quel est le résultat. Vous pouvez vérifier chaque étape avant de l\'accepter.',
+            'APE vise les tâches complexes ou à fort enjeu, où une analyse et un plan écrits aident à repérer les hypothèses cachées. Le même schéma en trois parties s\'utilise avec les API cloud comme avec des modèles locaux via Ollama ou LM Studio ; les résultats varient tout de même d\'un modèle à l\'autre.',
+            'Le sigle APE a d\'autres sens. Il désigne aussi Action, Purpose, Expectation, un modèle court pour les prompts du quotidien (voir [APE : Action, Purpose, Expectation](/fr/frameworks/ape)), ainsi que l\'Automatic Prompt Engineer, une méthode de recherche présentée plus bas.',
           ],
         },
         threeSteps: {
           title: 'Les trois étapes : Analyser, Planifier, Exécuter',
           content: [
-            '**Le cœur du framework APE est que chaque prompt demande au modèle d\'analyser d\'abord le problème, de planifier ensuite la solution, et seulement après d\'exécuter la réponse finale.** Ces trois étapes reproduisent [la façon dont les humains raisonnent](/fr/prompt-engineering/chain-of-thought-prompting) et vous offrent des points de contrôle clairs.',
+            '**Le cœur du framework APE est que chaque prompt demande au modèle d\'analyser d\'abord le problème, de planifier ensuite la solution, et seulement après d\'exécuter la réponse finale.** Ces trois étapes suivent un ordre classique de résolution de problèmes, proche du [prompting en chaîne de pensée](/fr/prompt-engineering/chain-of-thought-prompting), et vous offrent des points de contrôle clairs.',
             'Une décomposition typique ressemble à ceci :',
           ],
           items: [
@@ -1258,6 +1352,15 @@ export const article: Partial<Record<Language, PEArticle>> = {
             'Avec le framework APE, le modèle expose sa compréhension du problème et son plan avant de rédiger l\'e-mail, ce qui permet de repérer tôt tout écart avec votre intention.',
           ],
         },
+        reasoningModels: {
+          title: 'APE avec les modèles de raisonnement : ce qu\'il faut changer',
+          content: [
+            '**Avec un modèle de raisonnement, gardez l\'analyse et le plan d\'APE sous forme de résumé court et vérifiable, et supprimez les consignes du type « réfléchis étape par étape ».** Le guide d\'OpenAI sur les modèles de raisonnement indique que ces consignes, ou la demande d\'expliquer le raisonnement, sont inutiles, car ces modèles raisonnent en interne.',
+            'Les recommandations d\'Anthropic pour Claude indiquent de même qu\'avec le mode thinking activé, une consigne générale fonctionne souvent mieux qu\'un plan étape par étape écrit à la main, et que demander les étapes manuellement reste une solution de repli quand thinking est désactivé.',
+            'Une analyse écrite ne prouve pas comment le modèle est arrivé à sa réponse. Turpin et al. (2023) ont constaté que les explications en chaîne de pensée peuvent déformer systématiquement la véritable raison d\'une prédiction. Confrontez le résultat à vos sources, pas seulement au plan.',
+            'Planifier avant de répondre s\'appuie sur des travaux de recherche : Wang et al. (2023) ont rapporté que le prompting Plan-and-Solve, qui établit un plan puis l\'exécute, a fait mieux que le simple « étape par étape » dans leurs tests avec GPT-3. PromptQuorum n\'a pas testé APE face à d\'autres frameworks.',
+          ],
+        },
         howPQImplements: {
           title: 'Comment PromptQuorum implémente le framework APE',
           content: [
@@ -1285,14 +1388,14 @@ export const article: Partial<Record<Language, PEArticle>> = {
           rows: [
             { Framework: 'APE', 'Étapes/Sections': '3 (Analyser, Planifier, Exécuter)', 'Idéal pour': 'Tâches complexes au raisonnement inspectable', 'Raisonnement visible ?': 'Oui — étapes explicites' },
             { Framework: 'Une étape', 'Étapes/Sections': '1 (une instruction)', 'Idéal pour': 'Tâches simples et bien définies', 'Raisonnement visible ?': 'Non' },
-            { Framework: 'CRAFT', 'Étapes/Sections': '5 (Context, Role, Action, Format, Target)', 'Idéal pour': 'Définition de contexte exhaustive', 'Raisonnement visible ?': 'Optionnel' },
+            { Framework: 'CRAFT', 'Étapes/Sections': '5 (Context, Role, Audience, Format, Tone)', 'Idéal pour': 'Rédaction créative adaptée au public', 'Raisonnement visible ?': 'Optionnel' },
             { Framework: 'CO-STAR', 'Étapes/Sections': '6 (Context, Objective, Style, Tone, Audience, Response)', 'Idéal pour': 'Marketing et communication', 'Raisonnement visible ?': 'Non' },
             { Framework: 'SPECS', 'Étapes/Sections': '5 (Scope, Purpose, Examples, Constraints, Steps)', 'Idéal pour': 'Résolution de problèmes avec exemples', 'Raisonnement visible ?': 'Optionnel' },
             { Framework: 'Chain-of-Thought', 'Étapes/Sections': '1 (avec « réfléchis étape par étape »)', 'Idéal pour': 'Mathématiques, logique, raisonnement en une passe', 'Raisonnement visible ?': 'Oui — mais non structuré' },
           ],
           tableFormat: true,
           callouts: [
-            { type: 'info', label: 'Le saviez-vous ?', text: 'La structure en trois étapes d\'APE reproduit la façon dont les experts humains abordent un problème complexe : comprendre le problème (Analyser), concevoir l\'approche (Planifier), puis produire le livrable (Exécuter). Séparer ces étapes permet de repérer plus facilement où le raisonnement a dévié.' },
+            { type: 'info', label: 'Le saviez-vous ?', text: 'L\'ordre d\'APE rappelle les étapes de résolution de problèmes de « How to Solve It » de G. Pólya : comprendre le problème, concevoir un plan, l\'exécuter, puis revenir sur la solution. APE n\'a pas d\'étape de relecture distincte : vérifiez donc vous-même le résultat.' },
           ],
         },
 
@@ -1300,6 +1403,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: 'APE désigne aussi : Automatic Prompt Engineering (concept différent)',
           content: [
             'À noter : « APE » désigne également l\'Automatic Prompt Engineering — une technique distincte du framework Analyser-Planifier-Exécuter décrit ci-dessus. L\'Automatic Prompt Engineering (Zhou et al., 2022) utilise l\'IA pour générer et noter automatiquement des variantes de prompt, afin de trouver les meilleures formulations sans essais manuels. Voici comment cela fonctionne :',
+            'Dans l\'article, APE a aussi trouvé une consigne étape par étape plus longue et reformulée, qui a obtenu un meilleur score que « Let\'s think step by step » sur les benchmarks mathématiques MultiArith et GSM8K.',
           ],
           numberedItems: [
             '**Définissez votre tâche, votre métrique de succès et quelques exemples de départ.** Exemple : tâche = « classifier le sentiment des retours clients ». Métrique = « exactitude sur 20 exemples annotés ». Exemples de départ = 3 messages clients variés avec le bon label de sentiment.',
@@ -1315,14 +1419,16 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: 'Questions fréquentes',
           faqs: [
             { q: 'Que signifie APE ?', a: 'APE signifie Analyser, Planifier, Exécuter. C\'est un framework de prompt en trois étapes qui divise le raisonnement complexe en trois phases explicites : la compréhension du problème, la planification d\'une approche et l\'exécution de la solution.' },
-            { q: 'En quoi APE diffère-t-il du fait de simplement demander une réponse à un modèle ?', a: 'Avec APE, vous avez une visibilité sur le processus de réflexion du modèle. Au lieu d\'une seule réponse, vous voyez comment le modèle a compris votre tâche, quel plan il a choisi et quel est le résultat final. Les erreurs sont ainsi plus faciles à repérer et les résultats plus fiables.' },
+            { q: 'En quoi APE diffère-t-il du fait de simplement demander une réponse à un modèle ?', a: 'Avec APE, vous obtenez, en plus de la réponse, une analyse et un plan rédigés. Certaines erreurs sont ainsi plus faciles à repérer, mais le raisonnement écrit ne reflète pas forcément la manière dont le modèle est arrivé à son résultat.' },
             { q: 'Quand devrais-je utiliser APE plutôt que la méthode du prompt en une étape ?', a: 'Utilisez APE quand le raisonnement est critique pour votre tâche : analyse technique, revues de code, développement de stratégie, ou situations où les erreurs coûtent cher. Utilisez le prompt en une étape quand votre objectif est clair dès le départ et que vous cherchez surtout de la rapidité d\'exécution.' },
-            { q: 'Puis-je utiliser APE avec des modèles locaux comme Ollama ou LM Studio ?', a: 'Oui. APE fonctionne avec n\'importe quel modèle — modèles de pointe d\'OpenAI, Anthropic et Google, ou modèles locaux via Ollama et LM Studio. La même structure en trois étapes s\'applique sur toutes les plateformes.' },
+            { q: 'Puis-je utiliser APE avec des modèles locaux comme Ollama ou LM Studio ?', a: 'Oui. APE est du texte simple : vous pouvez l’utiliser avec les modèles d’OpenAI, d’Anthropic et de Google comme avec des modèles locaux via Ollama et LM Studio. La fidélité avec laquelle un modèle suit les trois étapes varie.' },
             { q: 'Quelle longueur doit avoir un prompt APE ?', a: 'Les prompts APE peuvent être compacts. Un seul paragraphe qui mentionne Analyser, Planifier et Exécuter et précise ce que vous attendez à chaque étape suffit. Le framework porte sur la structure, pas sur la longueur.' },
             { q: 'Puis-je enregistrer les prompts APE comme modèles dans PromptQuorum ?', a: 'Oui. Une fois que vous avez créé un prompt structuré en APE qui fonctionne bien pour un flux de travail donné (revues de code, résumés clients, etc.), vous pouvez l\'enregistrer comme modèle dans PromptQuorum et le partager avec votre équipe.' },
             { q: 'Et si ma tâche est trop simple pour APE ?', a: 'Si votre tâche est directe et ne nécessite pas de raisonnement visible, la méthode du prompt en une étape suffit probablement. APE ajoute de la lourdeur — sa valeur vient de la possibilité d\'inspecter et d\'affiner le raisonnement du modèle.' },
             { q: 'Comment savoir si un prompt APE fonctionne bien ?', a: 'Exécutez votre prompt APE sur 3 à 5 exemples représentatifs et vérifiez : (1) L\'analyse capture-t-elle l\'enjeu principal ? (2) Le plan est-il raisonnable et réalisable ? (3) L\'exécution suit-elle le plan ? Si une étape est faible, affinez le prompt et testez à nouveau.' },
             { q: 'Quelle est la différence entre APE (Analyser-Planifier-Exécuter) et APE (Automatic Prompt Engineering) ?', a: 'Ils partagent un acronyme mais ce sont des techniques complètement différentes. APE (Analyser-Planifier-Exécuter) est une structure de prompt manuelle que vous rédigez vous-même. APE (Automatic Prompt Engineering, Zhou et al. 2022) est une technique où l\'IA génère et note automatiquement des variantes de prompt pour trouver la formulation optimale. Cet article couvre les deux — le framework principal est Analyser-Planifier-Exécuter ; l\'optimisation automatique est traitée dans la dernière section.' },
+            { q: 'Que signifie APE en prompt engineering ?', a: 'Sur cette page, APE signifie Analyser, Planifier, Exécuter (Analyze, Plan, Execute). Les mêmes lettres désignent aussi Action, Purpose, Expectation, un modèle à trois champs pour les prompts du quotidien, et l\'Automatic Prompt Engineer, la méthode de recherche de Zhou et al. (2022). Précisez le sens voulu quand vous partagez un prompt.' },
+            { q: 'APE est-il un framework de raisonnement ?', a: 'APE est une structure de prompt pour les tâches qui demandent du raisonnement : le modèle doit rédiger une analyse et un plan avant la réponse. Ce n\'est ni un modèle, ni un moteur d\'inférence, ni une bibliothèque logicielle, et les étapes écrites ne reflètent pas forcément le traitement interne du modèle.' },
           ],
         },
         relatedReading: {
@@ -1342,8 +1448,10 @@ export const article: Partial<Record<Language, PEArticle>> = {
           items: [
             '[White et al. (2023). « A Prompt Pattern Catalog to Enhance Prompt Engineering with ChatGPT. » arXiv:2302.11382](https://arxiv.org/abs/2302.11382) — taxonomie des patrons de prompt, dont les patrons de raisonnement structuré',
             '[Zhou et al. (2022). « Large Language Models Are Human-Level Prompt Engineers. » arXiv:2211.01910](https://arxiv.org/abs/2211.01910) — l\'article fondateur sur l\'Automatic Prompt Engineering (APE)',
-            '[Anthropic. « Prompt Engineering Guide. » docs.anthropic.com](https://docs.anthropic.com) — bonnes pratiques de prompting structuré',
-            '[OpenAI. « Prompt Engineering Guide. » platform.openai.com](https://platform.openai.com/docs) — raisonnement étape par étape et sortie structurée',
+            '[Anthropic. "Prompting best practices." platform.claude.com](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices) — conseils de prompting pour Claude, dont thinking et raisonnement par étapes',
+            '[OpenAI. "Reasoning best practices." developers.openai.com](https://developers.openai.com/api/docs/guides/reasoning-best-practices) — comment rédiger des prompts pour les modèles de raisonnement',
+            '[Turpin et al. (2023). "Language Models Don\'t Always Say What They Think." arXiv:2305.04388](https://arxiv.org/abs/2305.04388) — article arXiv sur les explications en chaîne de pensée peu fidèles',
+            '[Wang et al. (2023). "Plan-and-Solve Prompting." arXiv:2305.04091](https://arxiv.org/abs/2305.04091) — article arXiv sur la planification avant la résolution',
           ],
         },
       },
@@ -1353,14 +1461,16 @@ export const article: Partial<Record<Language, PEArticle>> = {
         inLanguage: 'fr',
         mainEntity: [
           { '@type': 'Question', name: 'Que signifie APE ?', acceptedAnswer: { '@type': 'Answer', text: 'APE signifie Analyser, Planifier, Exécuter. C\'est un framework de prompt en trois étapes qui divise le raisonnement complexe en trois phases explicites : la compréhension du problème, la planification d\'une approche et l\'exécution de la solution.' } },
-          { '@type': 'Question', name: 'En quoi APE diffère-t-il du fait de simplement demander une réponse à un modèle ?', acceptedAnswer: { '@type': 'Answer', text: 'Avec APE, vous avez une visibilité sur le processus de réflexion du modèle. Au lieu d\'une seule réponse, vous voyez comment le modèle a compris votre tâche, quel plan il a choisi et quel est le résultat final. Les erreurs sont ainsi plus faciles à repérer et les résultats plus fiables.' } },
+          { '@type': 'Question', name: 'En quoi APE diffère-t-il du fait de simplement demander une réponse à un modèle ?', acceptedAnswer: { '@type': 'Answer', text: 'Avec APE, vous obtenez, en plus de la réponse, une analyse et un plan rédigés. Certaines erreurs sont ainsi plus faciles à repérer, mais le raisonnement écrit ne reflète pas forcément la manière dont le modèle est arrivé à son résultat.' } },
           { '@type': 'Question', name: 'Quand devrais-je utiliser APE plutôt que la méthode du prompt en une étape ?', acceptedAnswer: { '@type': 'Answer', text: 'Utilisez APE quand le raisonnement est critique pour votre tâche : analyse technique, revues de code, développement de stratégie, ou situations où les erreurs coûtent cher. Utilisez le prompt en une étape quand votre objectif est clair dès le départ et que vous cherchez surtout de la rapidité d\'exécution.' } },
-          { '@type': 'Question', name: 'Puis-je utiliser APE avec des modèles locaux comme Ollama ou LM Studio ?', acceptedAnswer: { '@type': 'Answer', text: 'Oui. APE fonctionne avec n\'importe quel modèle — modèles de pointe d\'OpenAI, Anthropic et Google, ou modèles locaux via Ollama et LM Studio. La même structure en trois étapes s\'applique sur toutes les plateformes.' } },
+          { '@type': 'Question', name: 'Puis-je utiliser APE avec des modèles locaux comme Ollama ou LM Studio ?', acceptedAnswer: { '@type': 'Answer', text: 'Oui. APE est du texte simple : vous pouvez l’utiliser avec les modèles d’OpenAI, d’Anthropic et de Google comme avec des modèles locaux via Ollama et LM Studio. La fidélité avec laquelle un modèle suit les trois étapes varie.' } },
           { '@type': 'Question', name: 'Quelle longueur doit avoir un prompt APE ?', acceptedAnswer: { '@type': 'Answer', text: 'Les prompts APE peuvent être compacts. Un seul paragraphe qui mentionne Analyser, Planifier et Exécuter et précise ce que vous attendez à chaque étape suffit. Le framework porte sur la structure, pas sur la longueur.' } },
           { '@type': 'Question', name: 'Puis-je enregistrer les prompts APE comme modèles dans PromptQuorum ?', acceptedAnswer: { '@type': 'Answer', text: 'Oui. Une fois que vous avez créé un prompt structuré en APE qui fonctionne bien pour un flux de travail donné (revues de code, résumés clients, etc.), vous pouvez l\'enregistrer comme modèle dans PromptQuorum et le partager avec votre équipe.' } },
           { '@type': 'Question', name: 'Et si ma tâche est trop simple pour APE ?', acceptedAnswer: { '@type': 'Answer', text: 'Si votre tâche est directe et ne nécessite pas de raisonnement visible, la méthode du prompt en une étape suffit probablement. APE ajoute de la lourdeur — sa valeur vient de la possibilité d\'inspecter et d\'affiner le raisonnement du modèle.' } },
           { '@type': 'Question', name: 'Comment savoir si un prompt APE fonctionne bien ?', acceptedAnswer: { '@type': 'Answer', text: 'Exécutez votre prompt APE sur 3 à 5 exemples représentatifs et vérifiez : (1) L\'analyse capture-t-elle l\'enjeu principal ? (2) Le plan est-il raisonnable et réalisable ? (3) L\'exécution suit-elle le plan ? Si une étape est faible, affinez le prompt et testez à nouveau.' } },
           { '@type': 'Question', name: 'Quelle est la différence entre APE (Analyser-Planifier-Exécuter) et APE (Automatic Prompt Engineering) ?', acceptedAnswer: { '@type': 'Answer', text: 'Ils partagent un acronyme mais ce sont des techniques complètement différentes. APE (Analyser-Planifier-Exécuter) est une structure de prompt manuelle que vous rédigez vous-même. APE (Automatic Prompt Engineering, Zhou et al. 2022) est une technique où l\'IA génère et note automatiquement des variantes de prompt pour trouver la formulation optimale. Cet article couvre les deux — le framework principal est Analyser-Planifier-Exécuter ; l\'optimisation automatique est traitée dans la dernière section.' } },
+          { '@type': 'Question', name: 'Que signifie APE en prompt engineering ?', acceptedAnswer: { '@type': 'Answer', text: 'Sur cette page, APE signifie Analyser, Planifier, Exécuter (Analyze, Plan, Execute). Les mêmes lettres désignent aussi Action, Purpose, Expectation, un modèle à trois champs pour les prompts du quotidien, et l\'Automatic Prompt Engineer, la méthode de recherche de Zhou et al. (2022). Précisez le sens voulu quand vous partagez un prompt.' } },
+          { '@type': 'Question', name: 'APE est-il un framework de raisonnement ?', acceptedAnswer: { '@type': 'Answer', text: 'APE est une structure de prompt pour les tâches qui demandent du raisonnement : le modèle doit rédiger une analyse et un plan avant la réponse. Ce n\'est ni un modèle, ni un moteur d\'inférence, ni une bibliothèque logicielle, et les étapes écrites ne reflètent pas forcément le traitement interne du modèle.' } },
         ],
       },
     },
@@ -1372,13 +1482,14 @@ export const article: Partial<Record<Language, PEArticle>> = {
       title: 'APEフレームワーク：分析・計画・実行 — 推論プロセスを見せる構造化プロンプト',
       intro: '**APEフレームワークは、Analyze（分析）・Plan（計画）・Execute（実行）の3ステップで構成されたシンプルなプロンプト構造です。1つの指示から、大規模言語モデルが明確で追跡可能な出力を生成できます。** PromptQuorumでは、APEフレームワークをすぐに使えるオプションとして提供しており、対応するすべてのモデルに適用できます。',
       publishDate: '2026-03-24',
+      dateModified: '2026-12-13',
       readTime: '7分で読める',
       educationalLevel: 'Intermediate',
       audience: '複雑なタスクでAIの推論を検証する必要がある開発者、アナリスト、ナレッジワーカー',
       seoTitle: 'APEフレームワーク：AIの推論を見せる構造化プロンプト',
       metaDescription: 'APEフレームワーク（分析・計画・実行）はAIの推論を透明化し、検証可能にします。テンプレート、他フレームワークとの比較、実装ガイドを収録。',
       ogTitle: 'APEフレームワーク：分析・計画・実行 — 推論プロセスを見せる構造化プロンプト',
-      ogDescription: 'ブラックボックスなAI回答から脱却しましょう。APEフレームワークはモデルに分析を示させ、計画を明言させ、その後に実行させます。最終出力の前にズレを発見できます。',
+      ogDescription: 'ブラックボックスなAI回答から脱却しましょう。APEフレームワークはモデルに分析と計画を示してから実行するよう求めます。最終出力の前にズレを発見できます。',
       twitterTitle: 'APEフレームワーク：分析 → 計画 → 実行',
       twitterDescription: 'APEフレームワーク：分析 → 計画 → 実行。不透明なAI回答を、追跡・検証可能な推論に変える3つのステップです。',
       quickFacts: [
@@ -1387,7 +1498,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         '**使う場面：** 推論が重要な複雑・高リスクのタスク（分析、戦略、コードレビュー、リサーチ）',
         '**使わない場面：** 単純な事実確認、短いタスク、簡易ドラフト',
         '**複雑さ：** 3段階 — CRAFT（5）、CO-STAR（6）、SPECS（5）よりシンプル',
-        '**対応：** すべての言語モデル — クラウドAPIおよびOllama/LM Studio経由のローカルモデル',
+        '**対応：** クラウドAPIおよびOllama/LM Studio経由のローカルモデル',
       ],
       schema: {
         '@context': 'https://schema.org',
@@ -1395,7 +1506,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         headline: 'APEフレームワーク：分析・計画・実行 — 推論プロセスを見せる構造化プロンプト',
         description: 'APEフレームワークは、すべてのAIプロンプトを分析・計画・実行に分割し、モデルの推論を可視化して検証可能にします。テンプレート、実例、他フレームワークとの比較を掲載。',
         datePublished: '2026-03-24',
-        dateModified: '2026-08-31',
+        dateModified: '2026-12-13',
         'url': 'https://www.promptquorum.com/ja/prompt-engineering/ape-framework',
         inLanguage: 'ja',
         'proficiencyLevel': 'Intermediate',
@@ -1419,9 +1530,9 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: '重要ポイント',
           isTldr: true,
           content: [
-            '**APEはAnalyze（分析）、Plan（計画）、Execute（実行）の略です** — 出力を生成する前に、モデルに推論を提示させる3ステップのプロンプト構造です。',
+            '**APEはAnalyze（分析）、Plan（計画）、Execute（実行）の略です** — 回答の前に分析と計画を書き出すようモデルに求める3ステップのプロンプト構造です。',
             '**推論が重要な場面でAPEを使います：** 複雑な分析、技術レビュー、戦略的な文章作成、そしてモデルの思考を検証する必要がある高リスクの意思決定です。',
-            '**APEは暗黙の前提を分解することでエラーを減らします：** 単一の回答ではなく、モデルが問題をどう理解し、どの計画を選んだのかが見えます。',
+            '**APEは誤った前提に気づく助けになります：** 回答に加えて、問題の捉え方と計画が文章で示されるので確認できます。',
             '**PromptQuorumはAPEを標準オプションとして提供しています：** 一度選択すれば複数モデルに並列適用でき、テンプレートとして保存できます。',
             '**シングルステップやマルチターンのプロンプトと比べると、APEは中間的な選択肢です：** 単一指示より構造化されており、何度もやり取りするより負担が軽くなります。',
           ],
@@ -1429,14 +1540,15 @@ export const article: Partial<Record<Language, PEArticle>> = {
         whatIsAPE: {
           title: 'APEフレームワークとは',
           content: [
-            '**APEフレームワークは、大規模言語モデルに思考を分析・計画・実行へと分離させるプロンプトテンプレートです。** 未分化な回答が1つ返ってくるのではなく、モデルが問題をどう理解したか、どう解決するつもりか、そして最終出力が見えます。各段階を検証できるため、信頼性が向上します。',
-            'APEは、複雑なタスクや高リスクのタスクで特に有効です。推論の道筋を明示的に示させることで、隠れた前提や近道が見えないまま残るリスクを減らせます。この3部構成のパターンはすべてのモデルで機能します。クラウドAPIでも、OllamaやLM Studio経由のローカルモデルでも同様に動作し、結果の一貫性を保ちます。',
+            '**APEフレームワークは、大規模言語モデルに回答を分析・計画・実行に分けて出力するよう求めるプロンプトテンプレートです。** ひとまとまりの回答ではなく、問題の捉え方、提案された進め方、最終出力が分かれて示されます。結果を採用する前に各段階を確認できます。',
+            'APEは、複雑なタスクや重要度の高いタスク向けです。分析と計画が文章になるため、隠れた前提に気づきやすくなります。同じ3部構成は、クラウドAPIでもOllamaやLM Studio経由のローカルモデルでも使えますが、結果はモデルごとに異なります。',
+            'APEという略語には別の意味もあります。日常的なプロンプト向けの短いテンプレートであるAction・Purpose・Expectation（[APE: Action, Purpose, Expectation](/ja/frameworks/ape)を参照）や、後半で説明する研究手法Automatic Prompt Engineerを指すこともあります。',
           ],
         },
         threeSteps: {
           title: '3つのステップ：分析・計画・実行',
           content: [
-            '**APEフレームワークの核心は、すべてのプロンプトがモデルに対して、まず問題を分析し、次に解決策を計画し、その後で初めて最終回答を実行するよう指示する点にあります。** この3ステップは[人間が推論を進める方法](/ja/prompt-engineering/chain-of-thought-prompting)に直接対応しており、明確なチェックポイントを提供します。',
+            '**APEフレームワークの核心は、すべてのプロンプトがモデルに対して、まず問題を分析し、次に解決策を計画し、その後で初めて最終回答を実行するよう指示する点にあります。** この3ステップは一般的な問題解決の順序に沿っていて[Chain-of-Thoughtプロンプティング](/ja/prompt-engineering/chain-of-thought-prompting)とも関連し、明確なチェックポイントになります。',
             'このセクションでは、典型的な内訳を示します。',
           ],
           items: [
@@ -1484,6 +1596,15 @@ export const article: Partial<Record<Language, PEArticle>> = {
             'APEフレームワークを使うと、モデルはメールを生成する前に問題の理解と計画を提示します。そのため、ズレを早い段階で発見しやすくなります。',
           ],
         },
+        reasoningModels: {
+          title: '推論モデルでAPEを使う場合の調整点',
+          content: [
+            '**推論モデルでは、APEの分析と計画を確認用の短い要約にとどめ、「ステップバイステップで考えて」といった指示は外します。** OpenAIの推論モデル向けガイドは、こうしたモデルは内部で推論するため、そのような指示や推論の説明を求める指示は不要だとしています。',
+            'Anthropicによる Claude向けの指針も、thinkingが有効な場合は、手書きの段階的な手順よりも大まかな指示のほうがうまくいくことが多く、手動で段階的な思考を促すのはthinkingがオフのときの代替手段だとしています。',
+            '書き出された分析は、モデルが回答に至った過程の証明ではありません。Turpinら（2023）は、Chain-of-Thoughtの説明が予測の本当の理由を体系的に誤って示すことがあると報告しています。出力は計画だけでなく元の資料と照らして確認してください。',
+            '回答の前に計画させる方法には研究の裏付けがあります。Wangら（2023）は、まず計画を立ててから実行するPlan-and-Solveプロンプティングが、GPT-3を使った実験で単純な段階的思考の指示を上回ったと報告しています。PromptQuorumはAPEと他のフレームワークを比較テストしていません。',
+          ],
+        },
         howPQImplements: {
           title: 'PromptQuorumにおけるAPEフレームワークの実装',
           content: [
@@ -1511,14 +1632,14 @@ export const article: Partial<Record<Language, PEArticle>> = {
           rows: [
             { 'フレームワーク': 'APE', '段階/セクション数': '3（分析、計画、実行）', '適した用途': '推論の検証が必要な複雑なタスク', '推論は可視化されるか': 'はい — 明示的な段階' },
             { 'フレームワーク': 'シングルステップ', '段階/セクション数': '1（単一の指示）', '適した用途': 'シンプルで明確に定義されたタスク', '推論は可視化されるか': 'いいえ' },
-            { 'フレームワーク': 'CRAFT', '段階/セクション数': '5（Context, Role, Action, Format, Target）', '適した用途': '包括的なコンテキスト定義', '推論は可視化されるか': '任意' },
+            { 'フレームワーク': 'CRAFT', '段階/セクション数': '5（Context, Role, Audience, Format, Tone）', '適した用途': '読み手を意識した創作的な文章', '推論は可視化されるか': '任意' },
             { 'フレームワーク': 'CO-STAR', '段階/セクション数': '6（Context, Objective, Style, Tone, Audience, Response）', '適した用途': 'マーケティングとコミュニケーション', '推論は可視化されるか': 'いいえ' },
             { 'フレームワーク': 'SPECS', '段階/セクション数': '5（Scope, Purpose, Examples, Constraints, Steps）', '適した用途': '実例を用いた問題解決', '推論は可視化されるか': '任意' },
             { 'フレームワーク': 'Chain-of-Thought', '段階/セクション数': '1（「ステップバイステップで考えて」を付加）', '適した用途': '数学、論理、単一パスの推論', '推論は可視化されるか': 'はい — ただし非構造的' },
           ],
           tableFormat: true,
           callouts: [
-            { type: 'info', label: '豆知識', text: 'APEの3段階構造は、人間の専門家が複雑な問題に取り組む方法と直接対応しています。問題を理解し（分析）、アプローチを設計し（計画）、成果物を生成する（実行）という流れです。これらの段階を分けると、推論のどこで誤ったかを見つけやすくなります。' },
+            { type: 'info', label: '豆知識', text: 'APEの順序は、G. Pólya著『How to Solve It』の問題解決の手順（問題を理解する、計画を立てる、計画を実行する、振り返る）に似ています。APEには独立した振り返りの段階がないため、結果は自分で確認してください。' },
           ],
         },
 
@@ -1526,6 +1647,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: 'APEのもう1つの意味：Automatic Prompt Engineering（別概念）',
           content: [
             '補足：「APE」はAutomatic Prompt Engineeringを指す場合もあります。これは上記のAnalyze-Plan-Executeフレームワークとは別の技術です。Automatic Prompt Engineering（Zhou et al., 2022）はAIを使ってプロンプトの候補を自動生成・採点し、手作業の試行錯誤なしに最適な表現を見つけます。その手順は次のとおりです。',
+            'この論文でAPEはより長く言い換えた段階的思考の指示も発見しており、この指示は数学ベンチマークのMultiArithとGSM8Kで「Let\'s think step by step」より高いスコアになりました。',
           ],
           numberedItems: [
             '**タスク、成功指標、いくつかのシード例を定義します。** 例：タスク＝「顧客フィードバックの感情を分類する」。成功指標＝「ラベル付き20件での正解率」。シード例＝正しい感情ラベル付きの多様な顧客メッセージ3件。',
@@ -1541,14 +1663,16 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: 'よくある質問',
           faqs: [
             { q: 'APEは何の略ですか？', a: 'APEはAnalyze（分析）、Plan（計画）、Execute（実行）の略です。複雑な推論を3つの明示的な段階に分割するプロンプトフレームワークです。問題の理解、アプローチの計画、解決策の実行という段階です。' },
-            { q: 'モデルに単に答えを求めるのと、APEはどう違いますか？', a: 'APEを使うと、モデルの思考プロセスが見えるようになります。単一の回答ではなく、モデルがタスクをどう理解し、どの計画を選び、最終出力がどうなったかが分かります。そのためエラーを発見しやすく、結果の信頼性が高まります。' },
+            { q: 'モデルに単に答えを求めるのと、APEはどう違いますか？', a: 'APEを使うと、回答に加えて分析と計画が文章で得られます。一部の誤りには気づきやすくなりますが、書き出された推論がモデルが結果に至った過程をそのまま記録しているとは限りません。' },
             { q: 'シングルステップ・プロンプト法ではなくAPEを使うべきなのはいつですか？', a: '推論がタスクにとって重要な場合にAPEを使ってください。技術分析、コードレビュー、戦略立案、エラーのコストが高い状況などです。目的が最初から明確で、主に実行速度が必要な場合はシングルステップを使ってください。' },
-            { q: 'OllamaやLM Studioのようなローカルモデルでも使えますか？', a: 'はい。APEはどのモデルでも機能します。OpenAI、Anthropic、Googleのフロンティアモデルでも、OllamaやLM Studio経由のローカルモデルでも同様です。同じ3ステップ構造がすべてのプラットフォームで適用できます。' },
+            { q: 'OllamaやLM Studioのようなローカルモデルでも使えますか？', a: 'はい。APEはテキストだけの指示なので、OpenAI、Anthropic、Googleのモデルでも、OllamaやLM Studio経由のローカルモデルでも使えます。3つのステップにどの程度忠実に従うかはモデルによって異なります。' },
             { q: 'APEプロンプトはどれくらいの長さが必要ですか？', a: 'APEプロンプトはコンパクトで構いません。分析・計画・実行に言及し、各段階で期待する内容を指定した1段落があれば十分です。このフレームワークが扱うのは構造であって、長さではありません。' },
             { q: 'APEプロンプトをPromptQuorumのテンプレートとして保存できますか？', a: 'はい。特定のワークフロー（コードレビュー、顧客要約など）でうまく機能するAPE構造のプロンプトを作成したら、PromptQuorumにテンプレートとして保存し、チームと共有できます。' },
             { q: 'タスクがAPEには単純すぎる場合はどうすればよいですか？', a: 'タスクが単純で可視化された推論を必要としないなら、シングルステップ・プロンプト法で十分でしょう。APEはオーバーヘッドを追加します。その価値は、モデルの推論を検証し洗練できる点にあります。' },
             { q: 'APEプロンプトがうまく機能しているかどうかは、どう判断しますか？', a: '代表的な例3〜5件でAPEプロンプトを実行し、次を確認してください。（1）分析は本質的な課題を捉えているか。（2）計画は妥当で実行可能か。（3）実行は計画に従っているか。いずれかの段階が弱ければ、プロンプトを改善して再テストします。' },
             { q: 'APE（Analyze-Plan-Execute）とAPE（Automatic Prompt Engineering）の違いは何ですか？', a: '頭字語は同じですが、まったく異なる技術です。APE（Analyze-Plan-Execute）は自分で書く手動のプロンプト構造です。APE（Automatic Prompt Engineering, Zhou et al. 2022）は、AIが自動的にプロンプト候補を生成・採点して最適な表現を見つける技術です。この記事は両方を扱っています。主なフレームワークはAnalyze-Plan-Executeで、自動プロンプト最適化は最終セクションで説明しています。' },
+            { q: 'プロンプトエンジニアリングのAPEは何の略ですか？', a: 'このページのAPEはAnalyze（分析）、Plan（計画）、Execute（実行）です。同じ3文字は、日常的なプロンプト向けの3項目テンプレートであるAction・Purpose・Expectationや、Zhouら（2022）の研究手法Automatic Prompt Engineerにも使われます。プロンプトを共有するときはどの意味かを明記してください。' },
+            { q: 'APEは推論フレームワークですか？', a: 'APEは推論が必要なタスク向けのプロンプト構造で、回答の前に分析と計画を書き出すようモデルに求めます。モデルでも推論エンジンでもソフトウェアライブラリでもありません。また、書き出された手順がモデル内部の処理を反映しているとは限りません。' },
           ],
         },
         relatedReading: {
@@ -1568,8 +1692,10 @@ export const article: Partial<Record<Language, PEArticle>> = {
           items: [
             '[White et al. (2023). "A Prompt Pattern Catalog to Enhance Prompt Engineering with ChatGPT." arXiv:2302.11382](https://arxiv.org/abs/2302.11382) — 構造化推論パターンを含むプロンプトパターンの分類',
             '[Zhou et al. (2022). "Large Language Models Are Human-Level Prompt Engineers." arXiv:2211.01910](https://arxiv.org/abs/2211.01910) — Automatic Prompt Engineering（APE）の原論文',
-            '[Anthropic. "Prompt Engineering Guide." docs.anthropic.com](https://docs.anthropic.com) — 構造化プロンプティングのベストプラクティス',
-            '[OpenAI. "Prompt Engineering Guide." platform.openai.com](https://platform.openai.com/docs) — 段階的推論と構造化出力のガイダンス',
+            '[Anthropic. "Prompting best practices." platform.claude.com](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices) — thinkingと段階的推論を含むClaude向けプロンプト指針',
+            '[OpenAI. "Reasoning best practices." developers.openai.com](https://developers.openai.com/api/docs/guides/reasoning-best-practices) — 推論モデルへのプロンプトの書き方',
+            '[Turpin et al. (2023). "Language Models Don\'t Always Say What They Think." arXiv:2305.04388](https://arxiv.org/abs/2305.04388) — Chain-of-Thoughtの説明の忠実性に関するarXiv論文',
+            '[Wang et al. (2023). "Plan-and-Solve Prompting." arXiv:2305.04091](https://arxiv.org/abs/2305.04091) — 解く前に計画することに関するarXiv論文',
           ],
         },
       },
@@ -1579,14 +1705,16 @@ export const article: Partial<Record<Language, PEArticle>> = {
         inLanguage: 'ja',
         mainEntity: [
           { '@type': 'Question', name: 'APEは何の略ですか？', acceptedAnswer: { '@type': 'Answer', text: 'APEはAnalyze（分析）、Plan（計画）、Execute（実行）の略です。複雑な推論を3つの明示的な段階に分割するプロンプトフレームワークです。問題の理解、アプローチの計画、解決策の実行という段階です。' } },
-          { '@type': 'Question', name: 'モデルに単に答えを求めるのと、APEはどう違いますか？', acceptedAnswer: { '@type': 'Answer', text: 'APEを使うと、モデルの思考プロセスが見えるようになります。単一の回答ではなく、モデルがタスクをどう理解し、どの計画を選び、最終出力がどうなったかが分かります。そのためエラーを発見しやすく、結果の信頼性が高まります。' } },
+          { '@type': 'Question', name: 'モデルに単に答えを求めるのと、APEはどう違いますか？', acceptedAnswer: { '@type': 'Answer', text: 'APEを使うと、回答に加えて分析と計画が文章で得られます。一部の誤りには気づきやすくなりますが、書き出された推論がモデルが結果に至った過程をそのまま記録しているとは限りません。' } },
           { '@type': 'Question', name: 'シングルステップ・プロンプト法ではなくAPEを使うべきなのはいつですか？', acceptedAnswer: { '@type': 'Answer', text: '推論がタスクにとって重要な場合にAPEを使ってください。技術分析、コードレビュー、戦略立案、エラーのコストが高い状況などです。目的が最初から明確で、主に実行速度が必要な場合はシングルステップを使ってください。' } },
-          { '@type': 'Question', name: 'OllamaやLM Studioのようなローカルモデルでも使えますか？', acceptedAnswer: { '@type': 'Answer', text: 'はい。APEはどのモデルでも機能します。OpenAI、Anthropic、Googleのフロンティアモデルでも、OllamaやLM Studio経由のローカルモデルでも同様です。同じ3ステップ構造がすべてのプラットフォームで適用できます。' } },
+          { '@type': 'Question', name: 'OllamaやLM Studioのようなローカルモデルでも使えますか？', acceptedAnswer: { '@type': 'Answer', text: 'はい。APEはテキストだけの指示なので、OpenAI、Anthropic、Googleのモデルでも、OllamaやLM Studio経由のローカルモデルでも使えます。3つのステップにどの程度忠実に従うかはモデルによって異なります。' } },
           { '@type': 'Question', name: 'APEプロンプトはどれくらいの長さが必要ですか？', acceptedAnswer: { '@type': 'Answer', text: 'APEプロンプトはコンパクトで構いません。分析・計画・実行に言及し、各段階で期待する内容を指定した1段落があれば十分です。このフレームワークが扱うのは構造であって、長さではありません。' } },
           { '@type': 'Question', name: 'APEプロンプトをPromptQuorumのテンプレートとして保存できますか？', acceptedAnswer: { '@type': 'Answer', text: 'はい。特定のワークフロー（コードレビュー、顧客要約など）でうまく機能するAPE構造のプロンプトを作成したら、PromptQuorumにテンプレートとして保存し、チームと共有できます。' } },
           { '@type': 'Question', name: 'タスクがAPEには単純すぎる場合はどうすればよいですか？', acceptedAnswer: { '@type': 'Answer', text: 'タスクが単純で可視化された推論を必要としないなら、シングルステップ・プロンプト法で十分でしょう。APEはオーバーヘッドを追加します。その価値は、モデルの推論を検証し洗練できる点にあります。' } },
           { '@type': 'Question', name: 'APEプロンプトがうまく機能しているかどうかは、どう判断しますか？', acceptedAnswer: { '@type': 'Answer', text: '代表的な例3〜5件でAPEプロンプトを実行し、次を確認してください。（1）分析は本質的な課題を捉えているか。（2）計画は妥当で実行可能か。（3）実行は計画に従っているか。いずれかの段階が弱ければ、プロンプトを改善して再テストします。' } },
           { '@type': 'Question', name: 'APE（Analyze-Plan-Execute）とAPE（Automatic Prompt Engineering）の違いは何ですか？', acceptedAnswer: { '@type': 'Answer', text: '頭字語は同じですが、まったく異なる技術です。APE（Analyze-Plan-Execute）は自分で書く手動のプロンプト構造です。APE（Automatic Prompt Engineering, Zhou et al. 2022）は、AIが自動的にプロンプト候補を生成・採点して最適な表現を見つける技術です。この記事は両方を扱っています。主なフレームワークはAnalyze-Plan-Executeで、自動プロンプト最適化は最終セクションで説明しています。' } },
+          { '@type': 'Question', name: 'プロンプトエンジニアリングのAPEは何の略ですか？', acceptedAnswer: { '@type': 'Answer', text: 'このページのAPEはAnalyze（分析）、Plan（計画）、Execute（実行）です。同じ3文字は、日常的なプロンプト向けの3項目テンプレートであるAction・Purpose・Expectationや、Zhouら（2022）の研究手法Automatic Prompt Engineerにも使われます。プロンプトを共有するときはどの意味かを明記してください。' } },
+          { '@type': 'Question', name: 'APEは推論フレームワークですか？', acceptedAnswer: { '@type': 'Answer', text: 'APEは推論が必要なタスク向けのプロンプト構造で、回答の前に分析と計画を書き出すようモデルに求めます。モデルでも推論エンジンでもソフトウェアライブラリでもありません。また、書き出された手順がモデル内部の処理を反映しているとは限りません。' } },
         ],
       },
     },
@@ -1598,13 +1726,14 @@ export const article: Partial<Record<Language, PEArticle>> = {
       title: 'APE框架：分析、规划、执行 —— 让推理过程可见的结构化提示词',
       intro: '**APE框架是一种简单的三步提示词结构，由分析（Analyze）、规划（Plan）、执行（Execute）组成，让大语言模型仅凭一条指令就能产出清晰、可追溯的结果。** 在PromptQuorum中，APE框架是一个开箱即用的选项，任何用户都可以选择并应用到所有受支持的模型上。',
       publishDate: '2026-03-24',
+      dateModified: '2026-12-13',
       readTime: '阅读约7分钟',
       educationalLevel: 'Intermediate',
       audience: '需要在复杂任务中验证AI推理过程的开发者、分析师和知识工作者',
       seoTitle: 'APE框架：让AI推理可见的结构化提示词',
       metaDescription: 'APE框架（分析-规划-执行）让AI推理透明且可审查。包含模板、与其他框架的对比以及落地实施指南。',
       ogTitle: 'APE框架：分析、规划、执行 —— 让推理过程可见的结构化提示词',
-      ogDescription: '告别黑箱式AI回答。APE框架强制模型先展示分析、再说明计划、最后才执行——让你在最终输出之前就发现偏差。',
+      ogDescription: '告别黑箱式AI回答。APE框架要求模型先展示分析、再说明计划、最后才执行——让你在最终输出之前就发现偏差。',
       twitterTitle: 'APE框架：分析 → 规划 → 执行',
       twitterDescription: 'APE框架：分析 → 规划 → 执行。三个步骤，把不透明的AI回答变成可追溯、可检查的推理过程。',
       quickFacts: [
@@ -1613,7 +1742,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         '**适用场景：** 推理过程重要的复杂、高风险任务（分析、战略、代码审查、研究）',
         '**不适用场景：** 简单的事实性问题、短任务、快速草稿',
         '**复杂度：** 3个阶段——比CRAFT（5）、CO-STAR（6）、SPECS（5）更简单',
-        '**适用于：** 所有语言模型——云端API以及通过Ollama/LM Studio运行的本地模型',
+        '**适用于：** 云端API以及通过Ollama/LM Studio运行的本地模型',
       ],
       schema: {
         '@context': 'https://schema.org',
@@ -1621,7 +1750,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         headline: 'APE框架：分析、规划、执行 —— 让推理过程可见的结构化提示词',
         description: 'APE框架把每个AI提示词拆分为分析、规划和执行，让模型的推理过程可见、可核查。包含模板、示例以及与其他框架的对比。',
         datePublished: '2026-03-24',
-        dateModified: '2026-08-31',
+        dateModified: '2026-12-13',
         'url': 'https://www.promptquorum.com/zh/prompt-engineering/ape-framework',
         inLanguage: 'zh',
         'proficiencyLevel': 'Intermediate',
@@ -1645,9 +1774,9 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: '核心要点',
           isTldr: true,
           content: [
-            '**APE代表分析、规划、执行** —— 一种三步提示词结构，强制模型在产出结果之前先展示推理过程。',
+            '**APE代表分析、规划、执行** —— 一种三步提示词结构，要求模型在给出答案前先写出分析和方案。',
             '**推理过程重要时就用APE：** 复杂分析、技术评审、战略写作，以及需要检查模型思路的高风险决策。',
-            '**APE通过打破隐含假设来减少错误：** 你看到的不再是单一答案，而是模型如何理解问题、选择了什么方案。',
+            '**APE有助于发现错误的假设：** 除了答案，你还能看到对问题的书面理解和一份可以核对的方案。',
             '**PromptQuorum内置APE选项：** 选择一次，即可并行应用到多个模型，并保存为模板。',
             '**相比单步提示词或多轮对话，APE是折中方案：** 比单条指令更有结构，比多轮往返更省事。',
           ],
@@ -1655,14 +1784,15 @@ export const article: Partial<Record<Language, PEArticle>> = {
         whatIsAPE: {
           title: 'APE框架是什么',
           content: [
-            '**APE框架是一个提示词模板，强制大语言模型把思考过程拆分为分析、规划和执行三部分。** 你得到的不再是一个笼统的答案，而是可以看到模型如何理解问题、打算如何解决，以及最终产出。这种结构提升了可靠性，因为每个阶段都可以单独检查。',
-            'APE在处理复杂或高风险任务时尤其有用。要求模型明确展示推理路径，可以降低隐藏假设或走捷径而不被发现的风险。同样的三段式结构适用于所有模型——云端API和通过Ollama或LM Studio运行的本地模型都一样——从而保持结果的一致性。',
+            '**APE框架是一个提示词模板，要求大语言模型把回答分为分析、规划和执行三部分。** 你看到的不是一个笼统的答案，而是对问题的理解、建议的做法和最终产出。采用结果之前，你可以逐一检查每个阶段。',
+            'APE适用于复杂或高风险的任务：分析和方案写出来后，隐藏的假设更容易被发现。同样的三段式结构既可用于云端API，也可用于通过Ollama或LM Studio运行的本地模型，但不同模型的结果仍会不同。',
+            'APE这个缩写还有其他含义。它也指Action、Purpose、Expectation，一种用于日常提示词的简短模板（见[APE: Action, Purpose, Expectation](/zh/frameworks/ape)），还指下文介绍的研究方法Automatic Prompt Engineer。',
           ],
         },
         threeSteps: {
           title: '三个步骤：分析、规划、执行',
           content: [
-            '**APE框架的核心在于：每个提示词都指示模型先分析问题，再规划解决方案，最后才执行给出最终答案。** 这三个步骤直接对应[人类处理推理的方式](/zh/prompt-engineering/chain-of-thought-prompting)，为你提供清晰的检查点。',
+            '**APE框架的核心在于：每个提示词都指示模型先分析问题，再规划解决方案，最后才执行给出最终答案。** 这三个步骤遵循常见的解题顺序，与[思维链提示](/zh/prompt-engineering/chain-of-thought-prompting)相关，为你提供清晰的检查点。',
             '典型的拆分方式如下：',
           ],
           items: [
@@ -1710,6 +1840,15 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '使用APE框架后，模型会在撰写邮件之前先展示它对问题的理解和方案，这样你就能尽早发现偏差。',
           ],
         },
+        reasoningModels: {
+          title: '在推理模型上使用APE需要调整什么',
+          content: [
+            '**使用推理模型时，把APE的分析和规划保留为便于核对的简短摘要，并去掉“一步步思考”之类的指令。** OpenAI的推理模型指南指出，由于这些模型在内部进行推理，这类指令或要求解释推理过程的指令并无必要。',
+            'Anthropic针对Claude的指南同样指出：开启thinking时，笼统的指令往往比手写的分步计划效果更好；手动要求分步思考是thinking关闭时的备用做法。',
+            '书面分析并不能证明模型是如何得出答案的。Turpin等人（2023）发现，思维链解释可能系统性地歪曲预测的真实原因。请把结果与原始资料核对，而不只是与方案核对。',
+            '先规划再回答有研究支持：Wang等人（2023）报告，先制定计划再执行的Plan-and-Solve提示法，在他们基于GPT-3的测试中优于简单的分步思考提示。PromptQuorum尚未将APE与其他框架做过对比测试。',
+          ],
+        },
         howPQImplements: {
           title: 'PromptQuorum如何实现APE框架',
           content: [
@@ -1737,14 +1876,14 @@ export const article: Partial<Record<Language, PEArticle>> = {
           rows: [
             { '框架': 'APE', '阶段/区块数': '3（分析、规划、执行）', '最适合': '需要可检查推理过程的复杂任务', '推理是否可见': '是——阶段明确' },
             { '框架': '单步式', '阶段/区块数': '1（一条指令）', '最适合': '简单、定义明确的任务', '推理是否可见': '否' },
-            { '框架': 'CRAFT', '阶段/区块数': '5（Context, Role, Action, Format, Target）', '最适合': '全面的上下文定义', '推理是否可见': '可选' },
+            { '框架': 'CRAFT', '阶段/区块数': '5（Context, Role, Audience, Format, Tone）', '最适合': '面向特定读者的创意写作', '推理是否可见': '可选' },
             { '框架': 'CO-STAR', '阶段/区块数': '6（Context, Objective, Style, Tone, Audience, Response）', '最适合': '营销与传播', '推理是否可见': '否' },
             { '框架': 'SPECS', '阶段/区块数': '5（Scope, Purpose, Examples, Constraints, Steps）', '最适合': '基于示例的问题解决', '推理是否可见': '可选' },
             { '框架': 'Chain-of-Thought', '阶段/区块数': '1（加上"一步步思考"）', '最适合': '数学、逻辑、单轮推理', '推理是否可见': '是——但不结构化' },
           ],
           tableFormat: true,
           callouts: [
-            { type: 'info', label: '你知道吗', text: 'APE的三阶段结构直接对应人类专家处理复杂问题的方式：理解问题（分析）、设计方案（规划）、产出交付物（执行）。把这些步骤分开，更容易发现推理在哪一步出了问题。' },
+            { type: 'info', label: '你知道吗', text: 'APE的顺序与G. Pólya《How to Solve It》中的解题步骤相似：理解问题、拟定计划、执行计划、回顾。APE没有单独的回顾步骤，因此请自行核对结果。' },
           ],
         },
 
@@ -1752,6 +1891,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: 'APE的另一个含义：Automatic Prompt Engineering（不同概念）',
           content: [
             '说明："APE"也可以指Automatic Prompt Engineering（自动提示词工程）——这是一项与上文所述分析-规划-执行框架完全不同的技术。Automatic Prompt Engineering（Zhou等人，2022）利用AI自动生成并给提示词变体打分，无需人工反复试错即可找到最优表述。其做法如下：',
+            '该论文中，APE还找到了一条措辞更长的分步思考指令，它在数学基准MultiArith和GSM8K上的得分高于“Let\'s think step by step”。',
           ],
           numberedItems: [
             '**定义任务、成功指标和几个种子示例。** 例如：任务＝"对客户反馈进行情感分类"。成功指标＝"在20个带标签样本上的准确率"。种子示例＝3条带正确情感标签的多样化客户消息。',
@@ -1767,14 +1907,16 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: '常见问题',
           faqs: [
             { q: 'APE代表什么？', a: 'APE代表分析（Analyze）、规划（Plan）、执行（Execute）。这是一个三步骤的提示框架，将复杂推理分为三个明确的阶段：理解问题、规划方法和执行解决方案。' },
-            { q: 'APE与直接向模型要一个答案有什么区别？', a: '使用APE，你能看到模型的思考过程。得到的不是单一答案，而是模型如何理解你的任务、选择了什么方案，以及最终输出。这样更容易发现错误，结果也更可靠。' },
+            { q: 'APE与直接向模型要一个答案有什么区别？', a: '使用APE时，除了答案，你还会得到书面的分析和方案。这样更容易发现一部分错误，但写出来的推理并不保证就是模型得出结果的真实过程。' },
             { q: '什么时候该用APE而不是单步提示词方法？', a: '当推理过程对你的任务至关重要时使用APE：技术分析、代码审查、战略制定，或出错代价高昂的场景。如果目标一开始就很明确、主要追求执行速度，就用单步方法。' },
-            { q: '可以在Ollama或LM Studio等本地模型上使用APE吗？', a: '可以。APE适用于任何模型——OpenAI、Anthropic和Google的前沿模型，或通过Ollama和LM Studio运行的本地模型。同样的三步结构适用于所有平台。' },
+            { q: '可以在Ollama或LM Studio等本地模型上使用APE吗？', a: '可以。APE是纯文本指令，可用于OpenAI、Anthropic和Google的模型，也可用于通过Ollama和LM Studio运行的本地模型。不同模型遵循三个步骤的程度有所不同。' },
             { q: 'APE提示词需要多长？', a: 'APE提示词可以很紧凑。只要一个段落提到分析、规划和执行，并说明你对每个阶段的预期，就足够了。这个框架关乎结构，而非长度。' },
             { q: '可以把APE提示词保存为PromptQuorum中的模板吗？', a: '可以。当你创建出一条在特定工作流（例如代码审查、客户摘要）中表现良好的APE结构提示词后，就可以在PromptQuorum中把它保存为模板，并与团队共享。' },
             { q: '如果我的任务对APE来说太简单怎么办？', a: '如果任务很直接、不需要可见的推理过程，那么单步提示词方法很可能就够了。APE会增加额外开销——它的价值在于让你能够检查并改进模型的推理。' },
             { q: '如何判断一条APE提示词效果好不好？', a: '在3–5个有代表性的示例上运行你的APE提示词，然后检查：（1）分析是否抓住了核心挑战？（2）方案是否合理且可执行？（3）执行是否遵循了方案？如果某一步较弱，就改进提示词并重新测试。' },
             { q: 'APE（分析-规划-执行）和APE（Automatic Prompt Engineering）有什么区别？', a: '它们共用一个缩写，但是完全不同的技术。APE（分析-规划-执行）是你自己撰写的手动提示词结构。APE（Automatic Prompt Engineering，Zhou等人2022）是一项由AI自动生成并给提示词变体打分、以找到最优表述的技术。本文两者都涵盖——主框架是分析-规划-执行；自动提示词优化在最后一节介绍。' },
+            { q: 'APE是什么？它在提示词工程中的全称是什么？', a: '本页的APE指Analyze（分析）、Plan（规划）、Execute（执行）。同样三个字母也用于Action、Purpose、Expectation这一日常提示词三栏模板，以及Zhou等人（2022）的研究方法Automatic Prompt Engineer。分享提示词时请说明你指的是哪一个。' },
+            { q: 'APE是一种推理框架吗？', a: 'APE是面向需要推理的任务的提示词结构：要求模型在回答前写出分析和方案。它不是模型、推理引擎或软件库，写出的步骤也不一定反映模型内部的处理过程。' },
           ],
         },
         relatedReading: {
@@ -1794,8 +1936,10 @@ export const article: Partial<Record<Language, PEArticle>> = {
           items: [
             '[White et al. (2023). "A Prompt Pattern Catalog to Enhance Prompt Engineering with ChatGPT." arXiv:2302.11382](https://arxiv.org/abs/2302.11382) —— 提示词模式分类法，包含结构化推理模式',
             '[Zhou et al. (2022). "Large Language Models Are Human-Level Prompt Engineers." arXiv:2211.01910](https://arxiv.org/abs/2211.01910) —— Automatic Prompt Engineering（APE）的原始论文',
-            '[Anthropic. "Prompt Engineering Guide." docs.anthropic.com](https://docs.anthropic.com) —— 结构化提示词的最佳实践',
-            '[OpenAI. "Prompt Engineering Guide." platform.openai.com](https://platform.openai.com/docs) —— 分步推理与结构化输出指南',
+            '[Anthropic. "Prompting best practices." platform.claude.com](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices) — Claude提示词指南，含thinking与分步推理',
+            '[OpenAI. "Reasoning best practices." developers.openai.com](https://developers.openai.com/api/docs/guides/reasoning-best-practices) — 如何为推理模型编写提示词',
+            '[Turpin et al. (2023). "Language Models Don\'t Always Say What They Think." arXiv:2305.04388](https://arxiv.org/abs/2305.04388) — 关于思维链解释忠实性的arXiv论文',
+            '[Wang et al. (2023). "Plan-and-Solve Prompting." arXiv:2305.04091](https://arxiv.org/abs/2305.04091) — 关于先规划再求解的arXiv论文',
           ],
         },
       },
@@ -1805,14 +1949,16 @@ export const article: Partial<Record<Language, PEArticle>> = {
         inLanguage: 'zh',
         mainEntity: [
           { '@type': 'Question', name: 'APE代表什么？', acceptedAnswer: { '@type': 'Answer', text: 'APE代表分析（Analyze）、规划（Plan）、执行（Execute）。这是一个三步骤的提示框架，将复杂推理分为三个明确的阶段：理解问题、规划方法和执行解决方案。' } },
-          { '@type': 'Question', name: 'APE与直接向模型要一个答案有什么区别？', acceptedAnswer: { '@type': 'Answer', text: '使用APE，你能看到模型的思考过程。得到的不是单一答案，而是模型如何理解你的任务、选择了什么方案，以及最终输出。这样更容易发现错误，结果也更可靠。' } },
+          { '@type': 'Question', name: 'APE与直接向模型要一个答案有什么区别？', acceptedAnswer: { '@type': 'Answer', text: '使用APE时，除了答案，你还会得到书面的分析和方案。这样更容易发现一部分错误，但写出来的推理并不保证就是模型得出结果的真实过程。' } },
           { '@type': 'Question', name: '什么时候该用APE而不是单步提示词方法？', acceptedAnswer: { '@type': 'Answer', text: '当推理过程对你的任务至关重要时使用APE：技术分析、代码审查、战略制定，或出错代价高昂的场景。如果目标一开始就很明确、主要追求执行速度，就用单步方法。' } },
-          { '@type': 'Question', name: '可以在Ollama或LM Studio等本地模型上使用APE吗？', acceptedAnswer: { '@type': 'Answer', text: '可以。APE适用于任何模型——OpenAI、Anthropic和Google的前沿模型，或通过Ollama和LM Studio运行的本地模型。同样的三步结构适用于所有平台。' } },
+          { '@type': 'Question', name: '可以在Ollama或LM Studio等本地模型上使用APE吗？', acceptedAnswer: { '@type': 'Answer', text: '可以。APE是纯文本指令，可用于OpenAI、Anthropic和Google的模型，也可用于通过Ollama和LM Studio运行的本地模型。不同模型遵循三个步骤的程度有所不同。' } },
           { '@type': 'Question', name: 'APE提示词需要多长？', acceptedAnswer: { '@type': 'Answer', text: 'APE提示词可以很紧凑。只要一个段落提到分析、规划和执行，并说明你对每个阶段的预期，就足够了。这个框架关乎结构，而非长度。' } },
           { '@type': 'Question', name: '可以把APE提示词保存为PromptQuorum中的模板吗？', acceptedAnswer: { '@type': 'Answer', text: '可以。当你创建出一条在特定工作流（例如代码审查、客户摘要）中表现良好的APE结构提示词后，就可以在PromptQuorum中把它保存为模板，并与团队共享。' } },
           { '@type': 'Question', name: '如果我的任务对APE来说太简单怎么办？', acceptedAnswer: { '@type': 'Answer', text: '如果任务很直接、不需要可见的推理过程，那么单步提示词方法很可能就够了。APE会增加额外开销——它的价值在于让你能够检查并改进模型的推理。' } },
           { '@type': 'Question', name: '如何判断一条APE提示词效果好不好？', acceptedAnswer: { '@type': 'Answer', text: '在3–5个有代表性的示例上运行你的APE提示词，然后检查：（1）分析是否抓住了核心挑战？（2）方案是否合理且可执行？（3）执行是否遵循了方案？如果某一步较弱，就改进提示词并重新测试。' } },
           { '@type': 'Question', name: 'APE（分析-规划-执行）和APE（Automatic Prompt Engineering）有什么区别？', acceptedAnswer: { '@type': 'Answer', text: '它们共用一个缩写，但是完全不同的技术。APE（分析-规划-执行）是你自己撰写的手动提示词结构。APE（Automatic Prompt Engineering，Zhou等人2022）是一项由AI自动生成并给提示词变体打分、以找到最优表述的技术。本文两者都涵盖——主框架是分析-规划-执行；自动提示词优化在最后一节介绍。' } },
+          { '@type': 'Question', name: 'APE是什么？它在提示词工程中的全称是什么？', acceptedAnswer: { '@type': 'Answer', text: '本页的APE指Analyze（分析）、Plan（规划）、Execute（执行）。同样三个字母也用于Action、Purpose、Expectation这一日常提示词三栏模板，以及Zhou等人（2022）的研究方法Automatic Prompt Engineer。分享提示词时请说明你指的是哪一个。' } },
+          { '@type': 'Question', name: 'APE是一种推理框架吗？', acceptedAnswer: { '@type': 'Answer', text: 'APE是面向需要推理的任务的提示词结构：要求模型在回答前写出分析和方案。它不是模型、推理引擎或软件库，写出的步骤也不一定反映模型内部的处理过程。' } },
         ],
       },
     },
@@ -1824,13 +1970,14 @@ export const article: Partial<Record<Language, PEArticle>> = {
     title: 'APE 프레임워크: 분석, 계획, 실행 — 추론 과정을 보여주는 구조화된 프롬프트',
     intro: '**APE 프레임워크는 분석(Analyze), 계획(Plan), 실행(Execute)을 기반으로 한 세 단계 프롬프트 구조로, 언어 모델이 단일 지시에서 명확하고 추적 가능한 결과를 생성할 수 있게 합니다.** PromptQuorum에서 APE 프레임워크는 모든 지원 모델에 적용할 수 있는 사전 설정 옵션으로 제공됩니다.',
     publishDate: '2026-03-24',
+    dateModified: '2026-12-13',
     readTime: '7분 분량',
     educationalLevel: 'Intermediate',
     audience: '복잡한 작업에서 AI의 추론 과정을 검증해야 하는 개발자, 분석가 및 지식 근로자',
     seoTitle: 'APE 프레임워크: AI 추론을 보여주는 구조화된 프롬프트',
     metaDescription: 'APE 프레임워크(분석-계획-실행)는 AI 추론 과정을 투명하고 감사 가능하게 만듭니다. 템플릿, 다른 프레임워크와의 비교 및 구현 가이드 포함.',
     ogTitle: 'APE 프레임워크: 분석, 계획, 실행 — 추론 과정을 보여주는 구조화된 프롬프트',
-    ogDescription: '블랙박스 AI 답변을 그만 받으십시오. APE 프레임워크는 모델이 분석 결과를 보여주고, 계획을 선언한 다음 실행하도록 강제합니다. 최종 결과물 전에 불일치를 포착할 수 있습니다.',
+    ogDescription: '블랙박스 AI 답변을 그만 받으십시오. APE 프레임워크는 모델이 분석 결과를 보여주고, 계획을 선언한 다음 실행하도록 요청합니다. 최종 결과물 전에 불일치를 포착할 수 있습니다.',
     twitterTitle: 'APE 프레임워크: 분석 → 계획 → 실행',
     twitterDescription: 'APE 프레임워크: 분석 → 계획 → 실행. 불투명한 AI 답변을 추적 가능하고 검사 가능한 추론으로 바꾸는 세 단계입니다.',
     quickFacts: [
@@ -1839,7 +1986,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       '**사용 시기:** 추론이 중요한 복잡하고 위험도가 높은 작업 (분석, 전략, 코드 리뷰, 연구)',
       '**사용하지 말아야 할 때:** 단순한 사실 확인 질문, 짧은 작업, 빠른 초안',
       '**복잡성:** 3단계 — CRAFT(5), CO-STAR(6), SPECS(5)보다 단순',
-      '**적용 가능:** 모든 언어 모델 — 클라우드 API 및 Ollama/LM Studio를 통한 로컬 모델',
+      '**적용 가능:** 클라우드 API 및 Ollama/LM Studio를 통한 로컬 모델',
     ],
     schema: {
       '@context': 'https://schema.org',
@@ -1847,7 +1994,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       headline: 'APE 프레임워크: 분석, 계획, 실행 — 추론 과정을 보여주는 구조화된 프롬프트',
       description: 'APE 프레임워크는 모든 AI 프롬프트를 분석, 계획, 실행으로 분리하여 모델의 추론을 가시적이고 확인 가능하게 만듭니다. 템플릿, 예시, 다른 프레임워크와의 비교를 포함합니다.',
       datePublished: '2026-03-24',
-      dateModified: '2026-08-30',
+      dateModified: '2026-12-13',
       url: 'https://www.promptquorum.com/ko/prompt-engineering/ape-framework',
       inLanguage: 'ko',
       'proficiencyLevel': 'Intermediate',
@@ -1871,9 +2018,9 @@ export const article: Partial<Record<Language, PEArticle>> = {
         title: '핵심 요점',
         isTldr: true,
         content: [
-          '**APE는 분석, 계획, 실행을 의미합니다** — 모델이 결과를 생성하기 전에 추론 과정을 보여주도록 강제하는 세 단계 프롬프트 구조입니다.',
+          '**APE는 분석, 계획, 실행을 의미합니다** — 답변 전에 분석과 계획을 글로 작성하도록 모델에 요청하는 세 단계 프롬프트 구조입니다.',
           '**추론이 중요할 때 APE를 사용하십시오:** 복잡한 분석, 기술 리뷰, 전략적 작성, 모델의 사고 과정을 검사해야 하는 위험도 높은 의사결정.',
-          '**APE는 암묵적 가정을 깨뜨려 오류를 줄입니다:** 단순히 답변을 받는 대신 모델이 문제를 어떻게 이해하고 어떤 계획을 선택했는지 확인할 수 있습니다.',
+          '**APE는 잘못된 가정을 발견하는 데 도움이 됩니다:** 답변과 함께 문제를 어떻게 이해했는지와 계획이 글로 제시되어 확인할 수 있습니다.',
           '**PromptQuorum은 APE를 내장 옵션으로 제공합니다:** 한 번 선택하면 여러 모델에 병렬로 적용하고 템플릿으로 저장할 수 있습니다.',
           '**단일 단계 또는 다중 턴 프롬프트와 비교할 때, APE는 중간 지점입니다:** 단일 지시보다 더 많은 구조, 여러 번의 교환보다 적은 부담.',
         ],
@@ -1881,14 +2028,15 @@ export const article: Partial<Record<Language, PEArticle>> = {
       whatIsAPE: {
         title: 'APE 프레임워크란 무엇인가',
         content: [
-          '**APE 프레임워크는 언어 모델이 사고를 분석, 계획, 실행으로 분리하도록 강제하는 프롬프트 템플릿입니다.** 단일 응답을 받는 대신 모델이 문제를 어떻게 이해했는지, 어떻게 해결하려는지, 최종 결과물이 무엇인지 확인할 수 있습니다. 이 구조는 각 단계를 검사할 수 있기 때문에 신뢰성을 향상시킵니다.',
-          '복잡하거나 위험도가 높은 작업을 처리할 때 APE는 특히 유용합니다. 모델에게 추론 경로를 명시적으로 보여달라고 요청함으로써 숨겨진 가정이나 지름길이 보이지 않게 남아있을 가능성을 줄입니다. 동일한 세 부분 패턴이 모든 모델에서 작동합니다 — 클라우드 API와 Ollama 또는 LM Studio를 통한 로컬 모델 — 일관된 결과를 유지합니다.',
+          '**APE 프레임워크는 언어 모델에게 응답을 분석, 계획, 실행으로 나누어 작성하도록 요청하는 프롬프트 템플릿입니다.** 하나로 뭉친 답변 대신 문제 이해, 제안된 접근 방식, 최종 결과물을 나누어 볼 수 있습니다. 결과를 채택하기 전에 각 단계를 확인할 수 있습니다.',
+          'APE는 복잡하거나 위험도가 높은 작업에 적합합니다. 분석과 계획이 글로 드러나면 숨은 가정을 찾기가 쉬워집니다. 같은 세 부분 구조를 클라우드 API와 Ollama 또는 LM Studio를 통한 로컬 모델에 모두 사용할 수 있지만, 결과는 모델마다 다릅니다.',
+          '약어 APE에는 다른 뜻도 있습니다. 일상 프롬프트용 짧은 템플릿인 Action, Purpose, Expectation([APE: Action, Purpose, Expectation](/ko/frameworks/ape) 참조)과, 아래에서 설명하는 연구 방법인 Automatic Prompt Engineer를 가리키기도 합니다.',
         ],
       },
       threeSteps: {
         title: '세 단계: 분석, 계획, 실행',
         content: [
-          '**APE 프레임워크의 핵심은 각 프롬프트가 모델에게 먼저 문제를 분석하고, 그 다음 해결책을 계획하고, 그런 다음에야 최종 답변을 실행하도록 지시한다는 것입니다.** 이 세 단계는 인간이 추론을 처리하는 방식에 직접적으로 대응하며 명확한 검사 포인트를 제공합니다.',
+          '**APE 프레임워크의 핵심은 각 프롬프트가 모델에게 먼저 문제를 분석하고, 그 다음 해결책을 계획하고, 그런 다음에야 최종 답변을 실행하도록 지시한다는 것입니다.** 이 세 단계는 일반적인 문제 해결 순서를 따르며 [사고 사슬 프롬프팅](/ko/prompt-engineering/chain-of-thought-prompting)과 관련이 있고, 명확한 검사 지점을 제공합니다.',
           '일반적인 분류는 다음과 같습니다:',
         ],
         items: [
@@ -1936,6 +2084,15 @@ export const article: Partial<Record<Language, PEArticle>> = {
           'APE 프레임워크를 사용하면 모델이 이메일을 생성하기 전에 문제 이해와 계획을 보여주므로 초기에 불일치를 발견하기가 더 쉽습니다.',
         ],
       },
+      reasoningModels: {
+        title: '추론 모델에서 APE를 사용할 때 바꿀 점',
+        content: [
+          '**추론 모델에서는 APE의 분석과 계획을 확인용 짧은 요약으로 유지하고 "단계적으로 생각하세요" 같은 지시는 빼십시오.** OpenAI의 추론 모델 가이드는 이러한 모델이 내부적으로 추론하므로 그런 지시나 추론을 설명하라는 요청이 필요 없다고 설명합니다.',
+          'Anthropic의 Claude 지침도 thinking이 켜져 있을 때는 직접 작성한 단계별 계획보다 일반적인 지시가 더 잘 작동하는 경우가 많고, 단계별 사고를 수동으로 요청하는 방식은 thinking이 꺼져 있을 때의 대안이라고 설명합니다.',
+          '글로 작성된 분석은 모델이 답에 도달한 과정의 증거가 아닙니다. Turpin 등(2023)은 사고 사슬 설명이 예측의 실제 이유를 체계적으로 왜곡할 수 있음을 확인했습니다. 결과는 계획뿐 아니라 원본 자료와 대조해 확인하십시오.',
+          '답변 전에 계획하게 하는 방식에는 연구 근거가 있습니다. Wang 등(2023)은 계획을 세운 뒤 실행하는 Plan-and-Solve 프롬프팅이 GPT-3 실험에서 단순한 단계별 사고 지시보다 나았다고 보고했습니다. PromptQuorum은 APE를 다른 프레임워크와 비교 테스트하지 않았습니다.',
+        ],
+      },
       howPQImplements: {
         title: 'PromptQuorum이 APE 프레임워크를 구현하는 방법',
         content: [
@@ -1956,21 +2113,21 @@ export const article: Partial<Record<Language, PEArticle>> = {
         ],
         items: [
           '추론이 중요한 복잡하지만 독립적인 작업에는 APE를 선택하십시오.',
-          '결과 형식을 정확히 알고 있고 잘 명세된 지시만 필요할 때는 단일 단계 프레임워크를 선택하십시오.',
+          '결과 형식을 정확히 알고 있고 잘 명세된 지시만 필요할 때는 [단일 단계 프레임워크](/ko/prompt-engineering/the-single-step-prompt-method)를 선택하십시오.',
           '프롬프트에 인코딩해야 하는 엄격한 내부 표준이 있을 때만 더 상세한 프레임워크(많은 섹션과 매개변수가 있는)를 선택하십시오.',
         ],
         columns: ['프레임워크', '단계/섹션', '적합한 경우', '추론 가시성?'],
         rows: [
           { '프레임워크': 'APE', '단계/섹션': '3 (분석, 계획, 실행)', '적합한 경우': '검사 가능한 추론이 필요한 복잡한 작업', '추론 가시성?': '예 — 명시적 단계' },
           { '프레임워크': 'Single-Step', '단계/섹션': '1 (단일 지시)', '적합한 경우': '잘 정의된 단순한 작업', '추론 가시성?': '아니오' },
-          { '프레임워크': 'CRAFT', '단계/섹션': '5 (컨텍스트, 역할, 행동, 형식, 목표)', '적합한 경우': '완전한 컨텍스트 정의', '추론 가시성?': '선택적' },
+          { '프레임워크': 'CRAFT', '단계/섹션': '5 (Context, Role, Audience, Format, Tone)', '적합한 경우': '독자를 고려한 창의적 글쓰기', '추론 가시성?': '선택적' },
           { '프레임워크': 'CO-STAR', '단계/섹션': '6 (컨텍스트, 목표, 스타일, 톤, 대상, 응답)', '적합한 경우': '마케팅 및 커뮤니케이션', '추론 가시성?': '아니오' },
           { '프레임워크': 'SPECS', '단계/섹션': '5 (Scope, Purpose, Examples, Constraints, Steps)', '적합한 경우': '예시를 활용한 문제 해결', '추론 가시성?': '선택적' },
           { '프레임워크': 'Chain-of-Thought', '단계/섹션': '1 ("단계적으로 생각하세요" 포함)', '적합한 경우': '수학, 논리, 단일 단계 추론', '추론 가시성?': '예 — 하지만 구조 없음' },
         ],
         tableFormat: true,
         callouts: [
-          { type: 'info', label: '알고 계셨나요?', text: 'APE의 세 단계 구조는 전문가가 복잡한 문제를 접근하는 방식과 직접적으로 대응합니다: 문제 이해(분석), 접근 방식 설계(계획), 결과물 생성(실행). 이 단계를 분리하면 추론이 어디에서 잘못되었는지 더 쉽게 확인할 수 있습니다.' },
+          { type: 'info', label: '알고 계셨나요?', text: 'APE의 순서는 G. Pólya의 How to Solve It에 나오는 문제 해결 단계(문제 이해, 계획 수립, 계획 실행, 되돌아보기)와 비슷합니다. APE에는 별도의 되돌아보기 단계가 없으므로 결과는 직접 확인하십시오.' },
         ],
       },
 
@@ -1978,6 +2135,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         title: 'APE는 또한 의미합니다: 자동 프롬프트 엔지니어링 (다른 개념)',
         content: [
           '"APE"는 위에 설명된 분석-계획-실행 프레임워크와는 별개의 기술인 자동 프롬프트 엔지니어링(Automatic Prompt Engineering)을 지칭하는 데도 사용됩니다. 자동 프롬프트 엔지니어링(Zhou et al., 2022)은 AI를 사용하여 프롬프트 변형을 자동으로 생성하고 점수를 매겨 수동 시행착오 없이 최적의 표현을 찾습니다. 작동 방식은 다음과 같습니다:',
+          '이 논문에서 APE는 더 길게 바꿔 쓴 단계별 사고 지시도 찾아냈으며, 이는 수학 벤치마크 MultiArith와 GSM8K에서 "Let\'s think step by step"보다 높은 점수를 받았습니다.',
         ],
         numberedItems: [
           '**작업, 성공 지표 및 초기 예시를 정의하십시오.** 예시: 작업 = \'고객 댓글의 감정 분류.\' 성공 지표 = \'20개의 레이블이 지정된 예시에서의 정확도.\' 초기 예시 = 올바른 감정 레이블이 있는 다양한 3개의 고객 메시지.',
@@ -1998,11 +2156,11 @@ export const article: Partial<Record<Language, PEArticle>> = {
 
           { q: 'APE는 무엇을 의미합니까?', a: 'APE는 분석(Analyze), 계획(Plan), 실행(Execute)을 의미합니다. 복잡한 추론을 세 가지 명시적 단계로 분해하는 세 단계 프롬프트 프레임워크입니다: 문제 이해, 접근 방식 계획, 해결책 실행.' },
 
-          { q: 'APE는 모델에게 단순히 답변을 요청하는 것과 어떻게 다릅니까?', a: 'APE를 사용하면 모델의 사고 과정을 볼 수 있습니다. 단일 답변 대신 모델이 작업을 어떻게 이해했는지, 어떤 계획을 선택했는지, 최종 결과물이 무엇인지 볼 수 있습니다. 이것이 오류를 더 쉽게 잡고 결과를 더 신뢰할 수 있게 만듭니다.' },
+          { q: 'APE는 모델에게 단순히 답변을 요청하는 것과 어떻게 다릅니까?', a: 'APE를 사용하면 답변과 함께 분석과 계획을 글로 받습니다. 일부 오류를 더 쉽게 발견할 수 있지만, 작성된 추론이 모델이 결과에 도달한 과정을 그대로 보여준다고 보장할 수는 없습니다.' },
 
           { q: '단일 단계 프롬프트 방법 대신 언제 APE를 사용해야 합니까?', a: '추론이 작업에 중요할 때 APE를 사용하십시오: 기술 분석, 코드 리뷰, 전략 개발 또는 오류가 비용을 초래하는 상황. 목표가 처음부터 명확하고 주로 실행 속도가 필요할 때는 단일 단계를 사용하십시오.' },
 
-          { q: 'Ollama나 LM Studio 같은 로컬 모델에 APE를 사용할 수 있습니까?', a: '예. APE는 모든 모델에서 작동합니다 — OpenAI, Anthropic, Google의 프론티어 모델이나 Ollama 및 LM Studio를 통한 로컬 모델. 모든 플랫폼에서 동일한 세 단계 구조가 적용됩니다.' },
+          { q: 'Ollama나 LM Studio 같은 로컬 모델에 APE를 사용할 수 있습니까?', a: '예. APE는 일반 텍스트이므로 OpenAI, Anthropic, Google의 모델은 물론 Ollama 및 LM Studio를 통한 로컬 모델에도 사용할 수 있습니다. 모델이 세 단계를 얼마나 충실히 따르는지는 다릅니다.' },
 
           { q: 'APE 프롬프트는 얼마나 길어야 합니까?', a: 'APE 프롬프트는 간결하게 만들 수 있습니다. 분석, 계획, 실행을 언급하고 각 단계에서 기대하는 것을 명시하는 단일 단락으로 충분합니다. 프레임워크 자체는 길이가 아닌 구조에 관한 것입니다.' },
 
@@ -2013,6 +2171,8 @@ export const article: Partial<Record<Language, PEArticle>> = {
           { q: 'APE 프롬프트가 잘 작동하는지 어떻게 알 수 있습니까?', a: '3-5개의 대표적인 예시에서 APE 프롬프트를 실행하고 확인하십시오: (1) 분석이 핵심 과제를 포착합니까? (2) 계획이 합리적이고 실행 가능합니까? (3) 실행이 계획을 따릅니까? 단계가 약하면 프롬프트를 개선하고 다시 테스트하십시오.' },
 
           { q: 'APE(분석-계획-실행)와 APE(자동 프롬프트 엔지니어링)의 차이점은 무엇입니까?', a: '같은 두문자어를 공유하지만 완전히 다른 기술입니다. APE(분석-계획-실행)는 직접 작성하는 수동 프롬프트 구조입니다. APE(자동 프롬프트 엔지니어링, Zhou et al. 2022)는 AI가 자동으로 프롬프트 변형을 생성하고 점수를 매겨 최적의 표현을 찾는 기술입니다. 이 문서는 두 가지를 모두 다룹니다 — 주요 프레임워크는 분석-계획-실행이며; 자동화된 프롬프트 최적화는 마지막 섹션에서 다룹니다.' },
+          { q: '프롬프트 엔지니어링에서 APE의 뜻은 무엇입니까?', a: '이 페이지의 APE는 분석(Analyze), 계획(Plan), 실행(Execute)입니다. 같은 글자는 일상 프롬프트용 세 칸 템플릿인 Action, Purpose, Expectation과 Zhou et al.(2022)의 연구 방법인 Automatic Prompt Engineer에도 쓰입니다. 프롬프트를 공유할 때는 어떤 뜻인지 밝히십시오.' },
+          { q: 'APE는 추론 프레임워크입니까?', a: 'APE는 추론이 필요한 작업을 위한 프롬프트 구조로, 답변 전에 분석과 계획을 작성하도록 모델에 요청합니다. 모델이나 추론 엔진, 소프트웨어 라이브러리가 아니며, 작성된 단계가 모델 내부 처리를 반영한다고 보장할 수 없습니다.' },
 
         ],
 
@@ -2035,8 +2195,10 @@ export const article: Partial<Record<Language, PEArticle>> = {
         items: [
           '[White et al. (2023). "A Prompt Pattern Catalog to Enhance Prompt Engineering with ChatGPT." arXiv:2302.11382](https://arxiv.org/abs/2302.11382) — 구조화된 추론 패턴을 포함한 프롬프트 패턴 분류',
           '[Zhou et al. (2022). "Large Language Models Are Human-Level Prompt Engineers." arXiv:2211.01910](https://arxiv.org/abs/2211.01910) — 자동 프롬프트 엔지니어링(APE)의 원본 논문',
-          '[Anthropic. "Prompt Engineering Guide." docs.anthropic.com](https://docs.anthropic.com) — 구조화된 프롬프팅 모범 사례',
-          '[OpenAI. "Prompt Engineering Guide." platform.openai.com](https://platform.openai.com/docs) — 단계별 추론 및 구조화된 출력 가이드',
+          '[Anthropic. "Prompting best practices." platform.claude.com](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices) — thinking과 단계별 추론을 포함한 Claude 프롬프트 지침',
+          '[OpenAI. "Reasoning best practices." developers.openai.com](https://developers.openai.com/api/docs/guides/reasoning-best-practices) — 추론 모델용 프롬프트 작성법',
+          '[Turpin et al. (2023). "Language Models Don\'t Always Say What They Think." arXiv:2305.04388](https://arxiv.org/abs/2305.04388) — 사고 사슬 설명의 충실성에 관한 arXiv 논문',
+          '[Wang et al. (2023). "Plan-and-Solve Prompting." arXiv:2305.04091](https://arxiv.org/abs/2305.04091) — 풀기 전 계획에 관한 arXiv 논문',
         ],
       },
     },
@@ -2046,14 +2208,16 @@ export const article: Partial<Record<Language, PEArticle>> = {
       inLanguage: 'ko',
       mainEntity: [
         { '@type': 'Question', name: 'APE는 무엇을 의미합니까?', acceptedAnswer: { '@type': 'Answer', text: 'APE는 분석(Analyze), 계획(Plan), 실행(Execute)을 의미합니다. 복잡한 추론을 세 가지 명시적 단계로 분해하는 세 단계 프롬프트 프레임워크입니다: 문제 이해, 접근 방식 계획, 해결책 실행.' } },
-        { '@type': 'Question', name: 'APE는 모델에게 단순히 답변을 요청하는 것과 어떻게 다릅니까?', acceptedAnswer: { '@type': 'Answer', text: 'APE를 사용하면 모델의 사고 과정을 볼 수 있습니다. 단일 답변 대신 모델이 작업을 어떻게 이해했는지, 어떤 계획을 선택했는지, 최종 결과물이 무엇인지 볼 수 있습니다. 이것이 오류를 더 쉽게 잡고 결과를 더 신뢰할 수 있게 만듭니다.' } },
+        { '@type': 'Question', name: 'APE는 모델에게 단순히 답변을 요청하는 것과 어떻게 다릅니까?', acceptedAnswer: { '@type': 'Answer', text: 'APE를 사용하면 답변과 함께 분석과 계획을 글로 받습니다. 일부 오류를 더 쉽게 발견할 수 있지만, 작성된 추론이 모델이 결과에 도달한 과정을 그대로 보여준다고 보장할 수는 없습니다.' } },
         { '@type': 'Question', name: '단일 단계 프롬프트 방법 대신 언제 APE를 사용해야 합니까?', acceptedAnswer: { '@type': 'Answer', text: '추론이 작업에 중요할 때 APE를 사용하십시오: 기술 분석, 코드 리뷰, 전략 개발 또는 오류가 비용을 초래하는 상황. 목표가 처음부터 명확하고 주로 실행 속도가 필요할 때는 단일 단계를 사용하십시오.' } },
-        { '@type': 'Question', name: 'Ollama나 LM Studio 같은 로컬 모델에 APE를 사용할 수 있습니까?', acceptedAnswer: { '@type': 'Answer', text: '예. APE는 모든 모델에서 작동합니다 — OpenAI, Anthropic, Google의 프론티어 모델이나 Ollama 및 LM Studio를 통한 로컬 모델. 모든 플랫폼에서 동일한 세 단계 구조가 적용됩니다.' } },
+        { '@type': 'Question', name: 'Ollama나 LM Studio 같은 로컬 모델에 APE를 사용할 수 있습니까?', acceptedAnswer: { '@type': 'Answer', text: '예. APE는 일반 텍스트이므로 OpenAI, Anthropic, Google의 모델은 물론 Ollama 및 LM Studio를 통한 로컬 모델에도 사용할 수 있습니다. 모델이 세 단계를 얼마나 충실히 따르는지는 다릅니다.' } },
         { '@type': 'Question', name: 'APE 프롬프트는 얼마나 길어야 합니까?', acceptedAnswer: { '@type': 'Answer', text: 'APE 프롬프트는 간결하게 만들 수 있습니다. 분석, 계획, 실행을 언급하고 각 단계에서 기대하는 것을 명시하는 단일 단락으로 충분합니다. 프레임워크 자체는 길이가 아닌 구조에 관한 것입니다.' } },
         { '@type': 'Question', name: 'PromptQuorum에서 APE 프롬프트를 템플릿으로 저장할 수 있습니까?', acceptedAnswer: { '@type': 'Answer', text: '예. 특정 워크플로우(예: 코드 리뷰, 고객 요약)에 잘 작동하는 APE 구조화 프롬프트를 만들면 PromptQuorum에서 템플릿으로 저장하고 팀과 공유할 수 있습니다.' } },
         { '@type': 'Question', name: '작업이 APE에 너무 단순하면 어떻게 됩니까?', acceptedAnswer: { '@type': 'Answer', text: '작업이 단순하고 가시적인 추론이 필요하지 않다면 단일 단계 프롬프트 방법으로 충분할 것입니다. APE는 오버헤드를 추가합니다 — 가치는 모델의 추론을 검사하고 개선할 수 있다는 점에서 옵니다.' } },
         { '@type': 'Question', name: 'APE 프롬프트가 잘 작동하는지 어떻게 알 수 있습니까?', acceptedAnswer: { '@type': 'Answer', text: '3-5개의 대표적인 예시에서 APE 프롬프트를 실행하고 확인하십시오: (1) 분석이 핵심 과제를 포착합니까? (2) 계획이 합리적이고 실행 가능합니까? (3) 실행이 계획을 따릅니까? 단계가 약하면 프롬프트를 개선하고 다시 테스트하십시오.' } },
         { '@type': 'Question', name: 'APE(분석-계획-실행)와 APE(자동 프롬프트 엔지니어링)의 차이점은 무엇입니까?', acceptedAnswer: { '@type': 'Answer', text: '같은 두문자어를 공유하지만 완전히 다른 기술입니다. APE(분석-계획-실행)는 직접 작성하는 수동 프롬프트 구조입니다. APE(자동 프롬프트 엔지니어링, Zhou et al. 2022)는 AI가 자동으로 프롬프트 변형을 생성하고 점수를 매겨 최적의 표현을 찾는 기술입니다. 이 문서는 두 가지를 모두 다룹니다 — 주요 프레임워크는 분석-계획-실행이며; 자동화된 프롬프트 최적화는 마지막 섹션에서 다룹니다.' } },
+        { '@type': 'Question', name: '프롬프트 엔지니어링에서 APE의 뜻은 무엇입니까?', acceptedAnswer: { '@type': 'Answer', text: '이 페이지의 APE는 분석(Analyze), 계획(Plan), 실행(Execute)입니다. 같은 글자는 일상 프롬프트용 세 칸 템플릿인 Action, Purpose, Expectation과 Zhou et al.(2022)의 연구 방법인 Automatic Prompt Engineer에도 쓰입니다. 프롬프트를 공유할 때는 어떤 뜻인지 밝히십시오.' } },
+        { '@type': 'Question', name: 'APE는 추론 프레임워크입니까?', acceptedAnswer: { '@type': 'Answer', text: 'APE는 추론이 필요한 작업을 위한 프롬프트 구조로, 답변 전에 분석과 계획을 작성하도록 모델에 요청합니다. 모델이나 추론 엔진, 소프트웨어 라이브러리가 아니며, 작성된 단계가 모델 내부 처리를 반영한다고 보장할 수 없습니다.' } },
       ],
     },
   },
