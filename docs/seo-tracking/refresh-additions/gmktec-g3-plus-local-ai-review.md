@@ -1,0 +1,468 @@
+
+## 2026-12-13 (vs origin/main)
+- The GMKtec NucBox G3 Plus (Intel N150, single-channel DDR4 upgradeable to 32 GB) is an entry-level mini PC built for a local-first smart home. On December 13, 2026, the official GMKtec US store listed the 16 GB / 512 GB configuration at $329.99 (regular price $439.99); the product page marked that o
+- GMKtec G3 Plus (2026): Intel N150, DDR4 upgradeable to 32 GB (not soldered), official list $329.99 for 16 GB / 512 GB. Scorecard, configuration picks, and where it beats — and loses to — the Beelink EQ14.
+- **The GMKtec G3 Plus (Intel N150, DDR4 upgradeable to 32 GB) is an entry-level mini PC that runs Home Assistant and a small 1B–8B local model; the official US store lists the 16 GB / 512 GB configuration at $329.99 (regular $439.99), with stock status unclear.** PromptQuorum\'s assessment, based on 
+- Yes for Home Assistant, with real limits for AI. The Intel N150 (4 cores), Intel UHD graphics, and DDR4 memory run Home Assistant and a small local model well. Because its single SO-DIMM slot reaches 32 GB, it has more headroom than 16 GB-capped rivals like the EQ14 — but single-channel DDR4 and no 
+- Official US store list price: $329.99 (16 GB / 512 GB, regular $439.99), stock status unclear
+- You want a low-power box in this class (6 W TDP chip; testers measured about 9–14 W idle)
+- $329.99 (official US list, 16 GB / 512 GB)
+- 6 W TDP chip; testers measured about 9–14 W at idle
+- $329.99 list is below the EQ14\'s $389; store stock status was unclear
+- The G3 Plus runs Home Assistant and a small 1B–4B local model; the official US store lists 16 GB / 512 GB at $329.99 (regular $439.99), with stock status unclear
+- Made in China — import duties can affect landed cost; check the live price before buying
+- At the official list price of $329.99 for 16 GB / 512 GB it costs less than the Beelink EQ14\'s $389 list price, and it adds the replaceable RAM slot with the higher ceiling. Do not expect a fast local assistant — the Intel N150 with single-channel DDR4 handles small models only.\n\n**Why the G3 Plu
+- $329.99 (official US list, 16 GB / 512 GB)
+- **On December 13, 2026, the official GMKtec US store offered one G3 Plus configuration: 16 GB / 512 GB at $329.99 (regular price $439.99). There is no factory 32 GB SKU; that is a self-install upgrade.** The product page marked the option as sold out or unavailable while the collection page listed t
+- Not listed at the official store
+- $329.99 (regular $439.99)
+- The official store\'s stock status was unclear. Third-party retailer listings (for example on Amazon) were not checked and can differ from the official store — confirm the seller, the exact RAM/SSD configuration, and return terms before buying.
+- $329.99 (official US list, 16 GB / 512 GB)
+- **Both use the same Intel N150; on official list prices the G3 Plus ($329.99 for 16 GB / 512 GB) costs less than the EQ14 ($389 for 16 GB / 500 GB) — the decision comes down to RAM ceiling and price versus networking.**
+- $389 (16 GB / 500 GB, pre-order)
+- G3 Plus (lower list price)
+- **Our pick:** choose the G3 Plus if you value RAM headroom and the lower list price and don\'t need a second Ethernet port. Choose the EQ14 if you need dual 2.5GbE or a USB-C port — see the [full Beelink EQ14 review](/smart-home/beelink-eq14-local-ai-review).
+- **Manufacturer-confirmed specifications below, taken from GMKtec\'s own listing and cross-checked with independent reviews.** The RAM is a replaceable DDR4 SO-DIMM (not soldered) that reaches 32 GB via self-install — GMKtec does not sell a factory-configured 32 GB SKU. There is no USB-C port on this
+- 6 W TDP; testers: ~9–14 W idle, ~21–32 W load
+- $329.99 (16 GB / 512 GB), regular $439.99
+- Intel\'s own N150 specification lists 16 GB as the maximum memory; the 32 GB figure is GMKtec\'s.
+- **A Home Assistant server does not run occasionally — it typically runs all 8,760 hours in a year, so idle draw is a real purchasing criterion, not a footnote.** The N150 is a 6 W TDP chip, but a whole box draws more: independent testers measured about 9–14 W at idle on the G3 Plus.
+- G3 Plus at 9 W (lowest of these tests)
+- ~$20–24 at $0.25–0.30/kWh
+- G3 Plus at 14 W (highest of these tests)
+- ~$31–37 at $0.25–0.30/kWh
+- Beelink EQ14 (same N150 chip)
+- Measure with a plug-in meter
+- The calculation: watts × 24 hours × 365 days ÷ 1000 = kWh per year. The 9–14 W idle range comes from [SmartZone](https://www.smartzone.de/gmktec-g3-plus-mini-pc-im-test/) and [Lon.TV](https://blog.lon.tv/2024/12/22/the-gmktec-g3-plus-is-a-small-upgrade-to-my-favorite-mini-pc-now-with-an-intel-n150/)
+- Ships with RAM, SSD, and Windows 11 Pro (official list $329.99 for 16 GB / 512 GB)
+- Low power: 6 W TDP chip, cheap to run 24/7
+- The store\'s stock status was unclear: the product page and the collection page disagreed
+- **Prices move — check the live price rather than trusting a fixed figure.** Official US store price on December 13, 2026: 16 GB / 512 GB at $329.99 (regular $439.99).
+- Well above the official list price — wait or compare the EQ14 ($389 list)
+- The official store\'s stock status was unclear, so check any in-stock listing carefully: the seller, the exact RAM/SSD configuration, and the return terms.
+- Shipping, tax & availability: the box is made in China, and import rules changed in 2025–2026 (end of the US sub-$800 de minimis exemption and of the EU\'s €150 duty-free threshold) — compare the final price at checkout, not just the list price.
+- $329.99 (official US list, 16 GB / 512 GB)
+- **Need dual Ethernet or USB-C →** [Beelink EQ14](/smart-home/beelink-eq14-local-ai-review) — same N150 CPU, capped at 16 GB, official list $389.
+- Up to 32 GB via a single DDR4-3200 SO-DIMM, according to GMKtec (Intel lists 16 GB as the N150\'s maximum). The official US store listed a 16 GB / 512 GB configuration; there is no factory 32 GB SKU, so reaching 32 GB means buying and installing the module yourself.
+- Yes. The N150 is a 6 W TDP chip and testers measured about 9–14 W at idle, so it is inexpensive to leave running. No long-term durability data is available since PromptQuorum has not run one continuously itself.
+- Independent testers measured about 9–14 W at idle and about 21–32 W under load. At 9–14 W around the clock that is roughly 79–123 kWh a year — multiply by your local electricity price.
+- It is manufactured in China. Import rules changed in 2025–2026 (the US ended the sub-$800 de minimis exemption and the EU ended its €150 duty-free threshold), which can affect landed cost, so check the current retailer price rather than relying on a fixed number.
+- What is the difference between the GMKtec NucBox G3 and the G3 Plus?
+- The CPU. The NucBox G3 uses the Intel N100 and the G3 Plus uses the newer Intel N150; both are four-core chips with a 6 W TDP. Reviewer Lon Seidman found the N150 barely faster than the N100, so an existing G3 owner gains little. Compare prices for the same RAM and SSD configuration.
+- Does Linux or Proxmox run on the GMKtec G3 Plus?
+- Independent testers say yes: [Lon.TV](https://blog.lon.tv/2024/12/22/the-gmktec-g3-plus-is-a-small-upgrade-to-my-favorite-mini-pc-now-with-an-intel-n150/) reports Linux working including Bluetooth, and [VirtualizationHowto](https://www.virtualizationhowto.com/2025/05/gmktec-nucbox-g3-plus-review-as-
+- How loud and how hot does the GMKtec G3 Plus get?
+- [SmartZone](https://www.smartzone.de/gmktec-g3-plus-mini-pc-im-test/) could not hear the fan at idle and measured at most 37 dB(A) under full load. The same test recorded CPU temperatures mostly between 80 and 90 °C after short use, with brief peaks up to 105 °C, so give the box free airflow. Prompt
+- The GMKtec NucBox G3 Plus is an Intel N150 mini PC with a replaceable DDR4 SO-DIMM upgradeable to 32 GB. On December 13, 2026, the official US store listed the 16 GB / 512 GB configuration at $329.99 (regular $439.99), with stock status unclear. A hub with memory headroom, not a fast AI machine — Pr
+- Der GMKtec NucBox G3 Plus (Intel N150, Single-Channel-DDR4, aufrüstbar auf 32 GB) ist ein Einsteiger-Mini-PC für ein lokal betriebenes Smart Home. Am 13. Dezember 2026 listete der offizielle GMKtec-US-Shop die Konfiguration mit 16 GB / 512 GB für 329,99 USD (regulär 439,99 USD); die Produktseite mar
+- GMKtec G3 Plus (2026): Intel N150, DDR4 aufrüstbar auf 32 GB (nicht verlötet), offizieller US-Listenpreis 329,99 USD für 16 GB / 512 GB. Bewertungstabelle, Konfigurationsempfehlung und wo er gegen den Beelink EQ14 gewinnt — und verliert.
+- **Der GMKtec G3 Plus (Intel N150, DDR4 aufrüstbar auf 32 GB) ist ein Einsteiger-Mini-PC, der Home Assistant und ein kleines lokales 1B–8B-Modell betreibt; der offizielle US-Shop listet 16 GB / 512 GB für 329,99 USD (regulär 439,99 USD), der Lagerstatus ist unklar.** Einschätzung von PromptQuorum, ba
+- Ja für Home Assistant, mit echten Grenzen bei KI. Der Intel N150 (4 Kerne), die Intel-UHD-Grafik und der DDR4-Speicher betreiben Home Assistant und ein kleines lokales Modell gut. Da sein einzelner SO-DIMM-Steckplatz 32 GB erreicht, hat er mehr Reserve als die auf 16 GB begrenzten Konkurrenten wie d
+- Offizieller US-Listenpreis: 329,99 USD (16 GB / 512 GB, regulär 439,99 USD), Lagerstatus unklar
+- Sie eine stromsparende Box dieser Klasse wollen (Chip mit 6 W TDP; Tester maßen etwa 9–14 W im Leerlauf)
+- 329,99 USD (offizieller US-Listenpreis, 16 GB / 512 GB)
+- Chip mit 6 W TDP; Tester maßen etwa 9–14 W im Leerlauf
+- 329,99 USD Liste, unter den 389 USD des EQ14; Lagerstatus im Shop unklar
+- Der G3 Plus betreibt Home Assistant und ein kleines lokales 1B–4B-Modell; der offizielle US-Shop listet 16 GB / 512 GB für 329,99 USD (regulär 439,99 USD), Lagerstatus unklar
+- In China gefertigt — Einfuhrabgaben können den Endpreis beeinflussen; prüfen Sie den Live-Preis vor dem Kauf
+- Beim offiziellen Listenpreis von 329,99 USD für 16 GB / 512 GB kostet er weniger als der Beelink EQ14 mit 389 USD Listenpreis und bietet zusätzlich den austauschbaren RAM-Steckplatz mit der höheren Obergrenze. Erwarten Sie keinen schnellen lokalen Assistenten — der Intel N150 mit Single-Channel-DDR4
+- 329,99 USD (offizieller US-Listenpreis, 16 GB / 512 GB)
+- **Am 13. Dezember 2026 bot der offizielle GMKtec-US-Shop eine G3-Plus-Konfiguration an: 16 GB / 512 GB für 329,99 USD (regulär 439,99 USD). Eine 32-GB-SKU ab Werk gibt es nicht; das ist ein selbst durchgeführtes Upgrade.** Die Produktseite markierte die Option als ausverkauft oder nicht verfügbar, w
+- Im offiziellen Shop nicht gelistet
+- 329,99 USD (regulär 439,99 USD)
+- Der Lagerstatus im offiziellen Shop war unklar. Angebote von Drittanbietern (z. B. bei Amazon) wurden nicht geprüft und können abweichen — bestätigen Sie vor dem Kauf Verkäufer, genaue RAM-/SSD-Konfiguration und Rückgabebedingungen.
+- 329,99 USD (offizieller US-Listenpreis, 16 GB / 512 GB)
+- **Beide nutzen denselben Intel N150; bei den offiziellen Listenpreisen kostet der G3 Plus (329,99 USD für 16 GB / 512 GB) weniger als der EQ14 (389 USD für 16 GB / 500 GB) — die Entscheidung läuft auf RAM-Obergrenze und Preis gegen Netzwerk hinaus.**
+- 329,99 USD (16 GB / 512 GB)
+- 389 USD (16 GB / 500 GB, Vorbestellung)
+- G3 Plus (niedrigerer Listenpreis)
+- **Unsere Empfehlung:** Wählen Sie den G3 Plus, wenn Sie RAM-Reserve und den niedrigeren Listenpreis schätzen und keinen zweiten Ethernet-Port brauchen. Wählen Sie den EQ14, wenn Sie Dual-2,5GbE oder einen USB-C-Port benötigen — siehe die [vollständige Beelink-EQ14-Rezension](/de/smart-home/beelink-e
+- **Herstellerbestätigte Spezifikationen unten, aus GMKtecs eigener Produktseite und mit unabhängigen Tests abgeglichen.** Der RAM ist ein austauschbares DDR4-SO-DIMM (nicht verlötet), das über Selbstinstallation 32 GB erreicht — GMKtec verkauft keine werkseitig konfigurierte 32-GB-SKU. Dieses Modell 
+- 6 W TDP; Tests: ~9–14 W Leerlauf, ~21–32 W Last
+- 329,99 USD (16 GB / 512 GB), regulär 439,99 USD
+- Intels eigene N150-Spezifikation nennt 16 GB als maximalen Arbeitsspeicher; die Angabe 32 GB stammt von GMKtec.
+- **Ein Home-Assistant-Server läuft nicht gelegentlich — er läuft typischerweise alle 8.760 Stunden im Jahr, sodass der Leerlaufverbrauch ein echtes Kaufkriterium ist, keine Randnotiz.** Der N150 ist ein Chip mit 6 W TDP, doch die ganze Box verbraucht mehr: Unabhängige Tester maßen beim G3 Plus etwa 9
+- G3 Plus bei 9 W (niedrigster Testwert)
+- ~28–32 € bei 0,35–0,40 €/kWh
+- G3 Plus bei 14 W (höchster Testwert)
+- ~43–49 € bei 0,35–0,40 €/kWh
+- Beelink EQ14 (gleicher N150-Chip)
+- Mit einem Steckdosen-Messgerät messen
+- Die Rechnung: Watt × 24 Stunden × 365 Tage ÷ 1.000 = kWh pro Jahr. Die Spanne von 9–14 W stammt aus Messungen von [SmartZone](https://www.smartzone.de/gmktec-g3-plus-mini-pc-im-test/) und [Lon.TV](https://blog.lon.tv/2024/12/22/the-gmktec-g3-plus-is-a-small-upgrade-to-my-favorite-mini-pc-now-with-an
+- Ausgeliefert mit RAM, SSD und Windows 11 Pro (offizieller Listenpreis 329,99 USD für 16 GB / 512 GB)
+- Geringer Verbrauch: Chip mit 6 W TDP, günstig im 24/7-Betrieb
+- Der Lagerstatus im Shop war unklar: Produktseite und Kollektionsseite widersprachen sich
+- **Preise ändern sich — prüfen Sie den Live-Preis, statt einer festen Zahl zu vertrauen.** Offizieller US-Shop-Preis am 13. Dezember 2026: 16 GB / 512 GB für 329,99 USD (regulär 439,99 USD).
+- Deutlich über dem offiziellen Listenpreis — warten oder den EQ14 vergleichen (389 USD Liste)
+- Der Lagerstatus im offiziellen Shop war unklar; prüfen Sie lieferbare Angebote daher genau: Verkäufer, genaue RAM-/SSD-Konfiguration und Rückgabebedingungen.
+- Versand, Steuern & Verfügbarkeit: Die Box wird in China gefertigt, und die Einfuhrregeln haben sich 2025–2026 geändert (Ende der US-De-minimis-Ausnahme unter 800 USD und der zollfreien 150-€-Grenze der EU) — vergleichen Sie den Endpreis an der Kasse, nicht nur den Listenpreis.
+- 329,99 USD (offizieller US-Listenpreis, 16 GB / 512 GB)
+- **Dual-Ethernet oder USB-C wichtig →** [Beelink EQ14](/de/smart-home/beelink-eq14-local-ai-review) — derselbe N150-Prozessor, auf 16 GB gedeckelt, offizieller Listenpreis 389 USD.
+- Laut GMKtec bis zu 32 GB über ein einzelnes DDR4-3200-SO-DIMM (Intel nennt 16 GB als Maximum des N150). Der offizielle US-Shop listete eine Konfiguration mit 16 GB / 512 GB; eine 32-GB-SKU ab Werk gibt es nicht, für 32 GB müssen Sie das Modul selbst kaufen und einbauen.
+- Ja. Der N150 ist ein Chip mit 6 W TDP, und Tester maßen etwa 9–14 W im Leerlauf, der Dauerbetrieb ist also günstig. Zur Langzeit-Haltbarkeit liegen keine Daten vor, da PromptQuorum selbst kein Gerät im Dauerbetrieb gefahren hat.
+- Unabhängige Tester maßen etwa 9–14 W im Leerlauf und etwa 21–32 W unter Last. Bei 9–14 W rund um die Uhr sind das etwa 79–123 kWh im Jahr — multiplizieren Sie mit Ihrem Strompreis.
+- Er wird in China gefertigt. Die Einfuhrregeln haben sich 2025–2026 geändert (die USA beendeten die De-minimis-Ausnahme unter 800 USD, die EU die zollfreie 150-€-Grenze), was den Endpreis beeinflussen kann; prüfen Sie den aktuellen Händlerpreis, statt sich auf eine feste Zahl zu verlassen.
+- Was ist der Unterschied zwischen GMKtec NucBox G3 und G3 Plus?
+- Der Prozessor. Der NucBox G3 nutzt den Intel N100, der G3 Plus den neueren Intel N150; beide sind Vierkern-Chips mit 6 W TDP. Der Tester Lon Seidman fand den N150 kaum schneller als den N100, wer schon einen G3 hat, gewinnt also wenig. Vergleichen Sie Preise bei gleicher RAM- und SSD-Ausstattung.
+- Laufen Linux oder Proxmox auf dem GMKtec G3 Plus?
+- Unabhängige Tester sagen ja: [Lon.TV](https://blog.lon.tv/2024/12/22/the-gmktec-g3-plus-is-a-small-upgrade-to-my-favorite-mini-pc-now-with-an-intel-n150/) berichtet, dass Linux samt Bluetooth funktioniert, und [VirtualizationHowto](https://www.virtualizationhowto.com/2025/05/gmktec-nucbox-g3-plus-re
+- Wie laut und wie heiß wird der GMKtec G3 Plus?
+- [SmartZone](https://www.smartzone.de/gmktec-g3-plus-mini-pc-im-test/) konnte den Lüfter im Leerlauf nicht hören und maß unter Volllast maximal 37 dB(A). Derselbe Test zeigte nach kurzer Nutzung meist CPU-Temperaturen von 80 bis 90 °C mit kurzen Spitzen bis 105 °C; sorgen Sie also für freie Belüftung
+- Die lokale Verarbeitung kann die Einhaltung der DSGVO erleichtern, ersetzt sie aber nicht. Laufen Home Assistant und das Modell vollständig lokal, werden Prompts nicht an einen Cloud-Anbieter gesendet; Add-ons, Integrationen oder Fernzugriffe können trotzdem Daten übertragen. Prüfen Sie, welche Dien
+- Der GMKtec NucBox G3 Plus ist ein Intel-N150-Mini-PC mit einem austauschbaren DDR4-SO-DIMM, aufrüstbar auf 32 GB. Am 13. Dezember 2026 listete der offizielle US-Shop die Konfiguration mit 16 GB / 512 GB für 329,99 USD (regulär 439,99 USD), der Lagerstatus war unklar. Eine Zentrale mit Speicherreserv
+- Le GMKtec NucBox G3 Plus (Intel N150, DDR4 mono-canal extensible à 32 Go) est un mini-PC d\'entrée de gamme conçu pour une maison connectée locale. Le 13 décembre 2026, la boutique officielle GMKtec aux États-Unis listait la configuration 16 Go / 512 Go à 329.99 $ US (prix normal 439.99 $ US) ; la f
+- GMKtec G3 Plus (2026) : Intel N150, DDR4 extensible à 32 Go (non soudée), prix catalogue officiel 329.99 $ US en 16 Go / 512 Go. Notation, choix de configuration, et où il bat — et perd face à — le Beelink EQ14.
+- **Le GMKtec G3 Plus (Intel N150, DDR4 extensible à 32 Go) est un mini-PC d\'entrée de gamme qui fait tourner Home Assistant et un petit modèle local 1B–8B ; la boutique officielle américaine liste le 16 Go / 512 Go à 329.99 $ US (prix normal 439.99 $ US), avec un état du stock peu clair.** Évaluatio
+- Oui pour Home Assistant, avec de vraies limites pour l\'IA. L\'Intel N150 (4 cœurs), le GPU Intel UHD et la mémoire DDR4 font bien tourner Home Assistant et un petit modèle local. Comme son unique emplacement SO-DIMM atteint 32 Go, il offre plus de marge que des rivaux plafonnés à 16 Go comme l\'EQ1
+- Prix catalogue officiel (US) : 329.99 $ US (16 Go / 512 Go, normal 439.99 $ US), stock peu clair
+- Vous voulez un boîtier peu gourmand dans cette catégorie (puce à 6 W de TDP ; des testeurs ont mesuré environ 9–14 W au repos)
+- 329.99 $ US (prix catalogue officiel US, 16 Go / 512 Go)
+- Puce 6 W TDP ; des testeurs ont mesuré environ 9–14 W au repos
+- 329.99 $ US catalogue, sous les 389 $ US de l\'EQ14 ; stock peu clair en boutique
+- Le G3 Plus fait tourner Home Assistant et un petit modèle local 1B–4B ; la boutique officielle américaine liste le 16 Go / 512 Go à 329.99 $ US (prix normal 439.99 $ US), stock peu clair
+- Fabriqué en Chine — les droits d\'importation peuvent peser sur le coût final ; vérifiez le prix en direct avant d\'acheter
+- Au prix catalogue officiel de 329.99 $ US en 16 Go / 512 Go, il coûte moins cher que le Beelink EQ14 (389 $ US) et ajoute l\'emplacement RAM remplaçable au plafond plus élevé. N\'attendez pas un assistant local rapide — l\'Intel N150 avec DDR4 mono-canal ne gère que de petits modèles.\n\n**Ce qui di
+- 329.99 $ US (prix catalogue officiel US, 16 Go / 512 Go)
+- **Le 13 décembre 2026, la boutique officielle GMKtec aux États-Unis proposait une seule configuration du G3 Plus : 16 Go / 512 Go à 329.99 $ US (prix normal 439.99 $ US). Aucune référence 32 Go n\'existe d\'usine ; c\'est une mise à niveau à faire soi-même.** La fiche produit marquait l\'option comm
+- Non listé sur la boutique officielle
+- 329.99 $ US (prix normal 439.99 $ US)
+- L\'état du stock sur la boutique officielle n\'était pas clair. Les annonces de revendeurs tiers (Amazon, par exemple) n\'ont pas été vérifiées et peuvent différer — confirmez le vendeur, la configuration RAM/SSD exacte et les conditions de retour avant d\'acheter.
+- 329.99 $ US (prix catalogue officiel US, 16 Go / 512 Go)
+- **Les deux utilisent le même Intel N150 ; aux prix catalogue officiels, le G3 Plus (329.99 $ US en 16 Go / 512 Go) coûte moins cher que l\'EQ14 (389 $ US en 16 Go / 500 Go) — le choix oppose plafond de RAM et prix à la connectivité réseau.**
+- 329.99 $ US (16 Go / 512 Go)
+- 389 $ US (16 Go / 500 Go, précommande)
+- G3 Plus (prix catalogue plus bas)
+- **Notre choix :** prenez le G3 Plus si vous tenez à la marge de RAM et au prix catalogue plus bas, sans avoir besoin d\'un second port Ethernet. Prenez l\'EQ14 s\'il vous faut deux ports 2.5GbE ou un port USB-C — voir le [test complet du Beelink EQ14](/fr/smart-home/beelink-eq14-local-ai-review).
+- **Spécifications confirmées par le fabricant ci-dessous, tirées de la fiche GMKtec et recoupées avec des tests indépendants.** La RAM est un SO-DIMM DDR4 remplaçable (non soudé) pouvant atteindre 32 Go en installation par vos soins — GMKtec ne vend aucune référence configurée en 32 Go d\'usine. Ce m
+- 6 W TDP ; tests : ~9–14 W repos, ~21–32 W charge
+- 329.99 $ US (16 Go / 512 Go), normal 439.99 $ US
+- La fiche officielle Intel du N150 indique 16 Go comme mémoire maximale ; les 32 Go sont une valeur annoncée par GMKtec.
+- **Un serveur Home Assistant ne tourne pas de temps en temps — il tourne généralement les 8 760 heures de l\'année, la consommation au repos est donc un vrai critère d\'achat.** Le N150 est une puce à 6 W de TDP, mais le boîtier entier consomme davantage : des testeurs indépendants ont mesuré environ
+- G3 Plus à 9 W (valeur basse des tests)
+- ~18–22 € à 0.23–0.28 €/kWh
+- G3 Plus à 14 W (valeur haute des tests)
+- ~28–34 € à 0.23–0.28 €/kWh
+- Beelink EQ14 (même puce N150)
+- À mesurer avec un wattmètre de prise
+- Le calcul : watts × 24 heures × 365 jours ÷ 1000 = kWh par an. La plage de 9–14 W vient des mesures de [SmartZone](https://www.smartzone.de/gmktec-g3-plus-mini-pc-im-test/) et de [Lon.TV](https://blog.lon.tv/2024/12/22/the-gmktec-g3-plus-is-a-small-upgrade-to-my-favorite-mini-pc-now-with-an-intel-n1
+- Livré avec RAM, SSD et Windows 11 Pro (prix catalogue officiel 329.99 $ US en 16 Go / 512 Go)
+- Faible consommation : puce à 6 W de TDP, peu coûteux en 24/7
+- État du stock peu clair : la fiche produit et la page collection se contredisaient
+- **Les prix bougent — vérifiez le prix en direct plutôt que de vous fier à un chiffre fixe.** Prix de la boutique officielle américaine le 13 décembre 2026 : 16 Go / 512 Go à 329.99 $ US (prix normal 439.99 $ US).
+- Nettement au-dessus du prix catalogue officiel — patientez ou comparez avec l\'EQ14 (389 $ US catalogue)
+- L\'état du stock sur la boutique officielle n\'était pas clair : examinez de près toute annonce disponible (vendeur, configuration RAM/SSD exacte, conditions de retour).
+- Livraison, taxes et disponibilité : le boîtier est fabriqué en Chine et les règles d\'importation ont changé en 2025–2026 (fin de l\'exemption américaine de minimis sous 800 $ et du seuil européen de 150 € en franchise) — comparez le prix final au paiement, pas seulement le prix catalogue.
+- 329.99 $ US (prix catalogue officiel US, 16 Go / 512 Go)
+- **Besoin du double Ethernet ou d\'USB-C →** [Beelink EQ14](/fr/smart-home/beelink-eq14-local-ai-review) — même CPU N150, plafonné à 16 Go, prix catalogue officiel 389 $ US.
+- Jusqu\'à 32 Go via un seul SO-DIMM DDR4-3200, selon GMKtec (Intel indique 16 Go comme maximum du N150). La boutique officielle américaine listait une configuration 16 Go / 512 Go ; aucune référence 32 Go n\'existe d\'usine, il faut donc acheter et installer le module vous-même.
+- Oui. Le N150 est une puce à 6 W de TDP et des testeurs ont mesuré environ 9–14 W au repos : le laisser allumé coûte peu. Aucune donnée de durabilité à long terme n\'est disponible, PromptQuorum n\'en ayant pas fait tourner en continu.
+- Des testeurs indépendants ont mesuré environ 9–14 W au repos et environ 21–32 W en charge. À 9–14 W en permanence, cela fait environ 79–123 kWh par an — multipliez par votre tarif.
+- Il est fabriqué en Chine. Les règles d\'importation ont changé en 2025–2026 (les États-Unis ont supprimé l\'exemption de minimis sous 800 $ et l\'UE le seuil de 150 € en franchise), ce qui peut peser sur le coût final : vérifiez le prix actuel du vendeur plutôt qu\'un chiffre fixe.
+- Quelle différence entre le GMKtec NucBox G3 et le G3 Plus ?
+- Le processeur. Le NucBox G3 utilise l\'Intel N100 et le G3 Plus le plus récent Intel N150 ; ce sont deux puces quatre cœurs à 6 W de TDP. Le testeur Lon Seidman a trouvé le N150 à peine plus rapide que le N100 : un propriétaire de G3 y gagne peu. Comparez les prix à RAM et SSD identiques.
+- Linux ou Proxmox fonctionnent-ils sur le GMKtec G3 Plus ?
+- Des testeurs indépendants disent que oui : [Lon.TV](https://blog.lon.tv/2024/12/22/the-gmktec-g3-plus-is-a-small-upgrade-to-my-favorite-mini-pc-now-with-an-intel-n150/) signale que Linux fonctionne, Bluetooth compris, et [VirtualizationHowto](https://www.virtualizationhowto.com/2025/05/gmktec-nucbox
+- Le GMKtec G3 Plus est-il bruyant ou chaud ?
+- [SmartZone](https://www.smartzone.de/gmktec-g3-plus-mini-pc-im-test/) n\'entendait pas le ventilateur au repos et a mesuré 37 dB(A) au maximum en pleine charge. Le même test a relevé des températures processeur le plus souvent entre 80 et 90 °C après une courte utilisation, avec de brefs pics à 105 
+- Le GMKtec NucBox G3 Plus est un mini-PC Intel N150 doté d\'un SO-DIMM DDR4 remplaçable extensible à 32 Go. Le 13 décembre 2026, la boutique officielle américaine listait la configuration 16 Go / 512 Go à 329.99 $ US (prix normal 439.99 $ US), avec un état du stock peu clair. Un hub avec de la marge 
+- El GMKtec NucBox G3 Plus (Intel N150, DDR4 de un solo canal ampliable a 32 GB) es un mini PC de gama de entrada pensado para un hogar inteligente de tipo local-first. El 13 de diciembre de 2026, la tienda oficial de GMKtec en EE. UU. listaba la configuración de 16 GB / 512 GB a 329,99 USD (precio no
+- GMKtec G3 Plus (2026): Intel N150, DDR4 ampliable a 32 GB (no soldada), precio oficial 329,99 USD en 16 GB / 512 GB. Puntuación, elección de configuración y dónde gana — y pierde — frente al Beelink EQ14.
+- **El GMKtec G3 Plus (Intel N150, DDR4 ampliable a 32 GB) es un mini PC de gama de entrada que ejecuta Home Assistant y un pequeño modelo local de 1B–8B; la tienda oficial de EE. UU. lista la versión de 16 GB / 512 GB a 329,99 USD (precio normal 439,99 USD), con disponibilidad poco clara.** Valoració
+- Sí para Home Assistant, con límites reales para la IA. El Intel N150 (4 núcleos), la GPU Intel UHD y la memoria DDR4 ejecutan bien Home Assistant y un modelo local pequeño. Como su única ranura SO-DIMM llega a 32 GB, tiene más margen que rivales limitados a 16 GB como el EQ14 — pero la DDR4 de un so
+- Precio oficial (EE. UU.): 329,99 USD (16 GB / 512 GB, normal 439,99 USD), stock poco claro
+- Quieres un equipo de bajo consumo en esta categoría (chip de 6 W de TDP; los probadores midieron unos 9–14 W en reposo)
+- 329,99 USD (precio oficial EE. UU., 16 GB / 512 GB)
+- Chip de 6 W de TDP; los probadores midieron unos 9–14 W en reposo
+- 329,99 USD de catálogo, por debajo de los 389 USD del EQ14; stock poco claro
+- El G3 Plus ejecuta Home Assistant y un pequeño modelo local de 1B–4B; la tienda oficial de EE. UU. lista 16 GB / 512 GB a 329,99 USD (precio normal 439,99 USD), con stock poco claro
+- Fabricado en China — los aranceles de importación pueden influir en el coste final; consulta el precio actual antes de comprar
+- **Compra el GMKtec G3 Plus si quieres una caja Home Assistant de bajo consumo, y valoras una ranura de RAM reemplazable que llega a 32 GB.** Con los precios de catálogo oficiales de EE. UU. Al precio de catálogo oficial de 329,99 USD en 16 GB / 512 GB cuesta menos que el Beelink EQ14 (389 USD) y ade
+- 329,99 USD (precio oficial EE. UU., 16 GB / 512 GB)
+- **El 13 de diciembre de 2026, la tienda oficial de GMKtec en EE. UU. ofrecía una sola configuración del G3 Plus: 16 GB / 512 GB a 329,99 USD (precio normal 439,99 USD). No existe versión de fábrica con 32 GB; es una ampliación que instalas tú.** La ficha del producto marcaba la opción como agotada o
+- No aparece en la tienda oficial
+- 329,99 USD (precio normal 439,99 USD)
+- La disponibilidad en la tienda oficial no estaba clara. No se revisaron anuncios de terceros (por ejemplo en Amazon), que pueden diferir — confirma el vendedor, la configuración exacta de RAM/SSD y las condiciones de devolución antes de comprar.
+- 329,99 USD (precio oficial EE. UU., 16 GB / 512 GB)
+- **Ambos usan el mismo Intel N150; con los precios de catálogo oficiales, el G3 Plus (329,99 USD en 16 GB / 512 GB) cuesta menos que el EQ14 (389 USD en 16 GB / 500 GB) — la decisión enfrenta techo de RAM y precio con la conectividad de red.**
+- 329,99 USD (16 GB / 512 GB)
+- 389 USD (16 GB / 500 GB, reserva)
+- G3 Plus (catálogo más bajo)
+- **Nuestra elección:** elige el G3 Plus si valoras el margen de RAM y el precio de catálogo más bajo y no necesitas un segundo puerto Ethernet. Elige el EQ14 si necesitas dos puertos 2.5GbE o un puerto USB-C — mira el [análisis completo del Beelink EQ14](/es/smart-home/beelink-eq14-local-ai-review).
+- **Especificaciones confirmadas por el fabricante, tomadas de la ficha de GMKtec y contrastadas con pruebas independientes.** La RAM es un SO-DIMM DDR4 reemplazable (no soldado) que llega a 32 GB si lo instalas tú — GMKtec no vende una versión de fábrica de 32 GB. Este modelo no tiene puerto USB-C.
+- 6 W TDP; pruebas: ~9–14 W reposo, ~21–32 W carga
+- 329,99 USD (16 GB / 512 GB), normal 439,99 USD
+- La especificación oficial de Intel para el N150 indica 16 GB como memoria máxima; la cifra de 32 GB es de GMKtec.
+- **Un servidor de Home Assistant no funciona de vez en cuando — suele funcionar las 8.760 horas del año, así que el consumo en reposo es un criterio real de compra.** El N150 es un chip de 6 W de TDP, pero el equipo completo consume más: probadores independientes midieron unos 9–14 W en reposo en el 
+- G3 Plus a 9 W (mínimo de las pruebas)
+- ~20–25 € a 0,25–0,32 €/kWh
+- G3 Plus a 14 W (máximo de las pruebas)
+- ~31–39 € a 0,25–0,32 €/kWh
+- Beelink EQ14 (mismo chip N150)
+- Mídelo con un medidor de enchufe
+- El cálculo: vatios × 24 horas × 365 días ÷ 1000 = kWh al año. El rango de 9–14 W procede de las mediciones de [SmartZone](https://www.smartzone.de/gmktec-g3-plus-mini-pc-im-test/) y [Lon.TV](https://blog.lon.tv/2024/12/22/the-gmktec-g3-plus-is-a-small-upgrade-to-my-favorite-mini-pc-now-with-an-intel
+- Incluye RAM, SSD y Windows 11 Pro (precio oficial 329,99 USD en 16 GB / 512 GB)
+- Bajo consumo: chip de 6 W de TDP, barato de mantener 24/7
+- Disponibilidad poco clara: la ficha del producto y la página de colección no coincidían
+- **Los precios cambian — consulta el precio actual en vez de fiarte de una cifra fija.** Precio de la tienda oficial de EE. UU. el 13 de diciembre de 2026: 16 GB / 512 GB a 329,99 USD (precio normal 439,99 USD).
+- Muy por encima del precio de catálogo oficial — espera o compara con el EQ14 (389 USD de catálogo)
+- La disponibilidad en la tienda oficial no estaba clara, así que revisa bien cualquier anuncio con stock: vendedor, configuración exacta de RAM/SSD y condiciones de devolución.
+- Envío, impuestos y disponibilidad: el equipo se fabrica en China y las reglas de importación cambiaron en 2025–2026 (fin de la exención de minimis de EE. UU. bajo 800 $ y del umbral libre de aranceles de 150 € de la UE) — compara el precio final al pagar, no solo el de catálogo.
+- 329,99 USD (precio oficial EE. UU., 16 GB / 512 GB)
+- **Necesitas Ethernet doble o USB-C →** [Beelink EQ14](/es/smart-home/beelink-eq14-local-ai-review) — misma CPU N150, limitada a 16 GB, precio de catálogo oficial 389 USD.
+- Hasta 32 GB con un único SO-DIMM DDR4-3200, según GMKtec (Intel indica 16 GB como máximo del N150). La tienda oficial de EE. UU. listaba una configuración de 16 GB / 512 GB; no hay versión de fábrica con 32 GB, así que debes comprar e instalar el módulo tú mismo.
+- Sí. El N150 es un chip de 6 W de TDP y los probadores midieron unos 9–14 W en reposo, así que mantenerlo encendido sale barato. No hay datos de durabilidad a largo plazo, ya que PromptQuorum no ha usado uno de forma continua.
+- Probadores independientes midieron unos 9–14 W en reposo y unos 21–32 W en carga. A 9–14 W todo el año son unos 79–123 kWh — multiplícalo por tu tarifa eléctrica.
+- Se fabrica en China. Las reglas de importación cambiaron en 2025–2026 (EE. UU. eliminó la exención de minimis bajo 800 $ y la UE el umbral libre de 150 €), lo que puede afectar al coste final, así que consulta el precio actual del vendedor en lugar de fiarte de una cifra fija.
+- ¿Qué diferencia hay entre el GMKtec NucBox G3 y el G3 Plus?
+- El procesador. El NucBox G3 usa el Intel N100 y el G3 Plus el Intel N150, más reciente; ambos son de cuatro núcleos y 6 W de TDP. El analista Lon Seidman encontró el N150 apenas más rápido que el N100, así que quien ya tiene un G3 gana poco. Compara precios con la misma RAM y SSD.
+- ¿Funcionan Linux o Proxmox en el GMKtec G3 Plus?
+- Los probadores independientes dicen que sí: [Lon.TV](https://blog.lon.tv/2024/12/22/the-gmktec-g3-plus-is-a-small-upgrade-to-my-favorite-mini-pc-now-with-an-intel-n150/) indica que Linux funciona, Bluetooth incluido, y [VirtualizationHowto](https://www.virtualizationhowto.com/2025/05/gmktec-nucbox-g
+- ¿Cuánto ruido hace y cuánto se calienta el GMKtec G3 Plus?
+- [SmartZone](https://www.smartzone.de/gmktec-g3-plus-mini-pc-im-test/) no oía el ventilador en reposo y midió como máximo 37 dB(A) a plena carga. La misma prueba registró temperaturas de CPU casi siempre entre 80 y 90 °C tras un uso breve, con picos cortos de hasta 105 °C, así que deja que circule el
+- El GMKtec NucBox G3 Plus es un mini PC Intel N150 con un SO-DIMM DDR4 reemplazable ampliable a 32 GB. El 13 de diciembre de 2026, la tienda oficial de EE. UU. listaba la configuración de 16 GB / 512 GB a 329,99 USD (precio normal 439,99 USD), con disponibilidad poco clara. Un concentrador con margen
+- GMKtec NucBox G3 Plus（Intel N150、シングルチャネル DDR4 は32 GBまで増設可能）は、ローカル優先のスマートホーム向けに作られたエントリー向けミニPCです。2026年12月13日時点で、GMKtec 米国公式ストアは 16 GB／512 GB 構成を329.99ドル（通常価格439.99ドル）で掲載していました。商品ページではこの選択肢が売り切れまたは利用不可と表示される一方、ストアのコレクションページでは在庫ありと表示されていました（米国の定価のため、日本での価格は異なる場合があります）。Home Assistant と小型ローカルモデルを動かせます。一
+- GMKtec G3 Plus（2026）：Intel N150、DDR4 は32 GBまで増設可能（オンボードではない）、16 GB / 512 GB の公式定価329.99ドル。スコア、構成の選び方、Beelink EQ14 に勝る点と劣る点。
+- **GMKtec G3 Plus（Intel N150、DDR4 は32 GBまで増設可能）は、Home Assistant と小型の1B〜8Bローカルモデルを動かすエントリー向けミニPCです。米国公式ストアの 16 GB／512 GB は329.99ドル（通常価格439.99ドル）で、在庫状況は不明確です。** PromptQuorumの評価（メーカー仕様と独立系レビューソースに基づく評価）：総合 7.6/10。最大の特長は、32 GB まで対応する交換可能な SO-DIMM スロットで、Beelink EQ14 より高い RAM 上限を持ちます。ただし 2.5GbE ポートは1つのみで U
+- Home Assistant には向いていますが、AI には現実的な制約があります。Intel N150（4コア）、Intel UHD グラフィックス、DDR4 メモリで Home Assistant と小型ローカルモデルは快適に動きます。単一の SO-DIMM スロットが 32 GB まで対応するため、EQ14 など16 GB上限のライバルより余裕がありますが、シングルチャネル DDR4 と NPU の非搭載により、小型モデルを超えるものはやはり低速です。さらに、2026年は DDR4 メモリ価格が上昇しているため、増設前に 32 GB SO-DIMM の現在価格を確認してください。16 G
+- 米国公式定価：329.99ドル（16 GB / 512 GB、通常439.99ドル）、在庫状況は不明確
+- このクラスで省電力な機種がほしい（TDP 6 W のチップ。テスターの実測はアイドル約9〜14 W）
+- 329.99ドル（米国公式定価、16 GB / 512 GB）
+- TDP 6 W のチップ。テスターの実測はアイドル約9〜14 W
+- 定価329.99ドルは EQ14 の389ドルより安い。ストアの在庫状況は不明確
+- G3 Plus は Home Assistant と小型の1B〜4Bローカルモデルを動かせます。米国公式ストアは 16 GB / 512 GB を329.99ドル（通常439.99ドル）で掲載、在庫状況は不明確
+- 中国製 — 輸入関税が最終価格に影響する場合があります。購入前に現在の価格を確認してください
+- **低消費電力の Home Assistant 機が欲しく、32 GB まで対応する交換可能な RAM スロットを重視するなら、GMKtec G3 Plus を選んでください。16 GB / 512 GB の公式定価329.99ドルは Beelink EQ14 の389ドルより安く、さらに上限の高い交換可能な RAM スロットを備えます。高速なローカルアシスタントは期待しないでください — シングルチャネル DDR4 の Intel N150 は小型モデルしか扱えません。\n\n**G3 Plus が他機種と違う点：増設可能な RAM。** 多くの N150 機はメモリをオンボード実装していま
+- 329.99ドル（米国公式定価、16 GB / 512 GB）
+- **2026年12月13日時点で、GMKtec 米国公式ストアが扱う G3 Plus の構成は 16 GB / 512 GB の1つで、329.99ドル（通常価格439.99ドル）でした。工場出荷の32 GB SKUはなく、自分で増設する形になります。** 商品ページではこの選択肢が売り切れまたは利用不可と表示される一方、コレクションページでは在庫ありと表示されていました。米国の定価であり、日本での価格は異なる場合があります。第三者販売店の価格は確認していないため、購入前に必ず現在の価格を確認してください。
+- 公式ストアの在庫状況は不明確でした。第三者の出品（Amazon など）は確認しておらず、内容が異なる場合があります。購入前に販売元、RAM/SSD の正確な構成、返品条件を確認してください。
+- 329.99ドル（米国公式定価、16 GB / 512 GB）
+- **両者とも同じ Intel N150 を使用し、公式定価では G3 Plus（16 GB / 512 GB が329.99ドル）が EQ14（16 GB / 500 GB が389ドル）より安価です。決め手は RAM の上限と価格か、ネットワークかです。**
+- 389ドル（16 GB / 500 GB、予約注文）
+- **おすすめ：** RAM の余裕と低い定価を重視し、2つ目のイーサネットが不要なら G3 Plus を選びましょう。2.5GbE ×2 や USB-C が必要なら EQ14 です。詳しくは [Beelink EQ14 の完全レビュー](/ja/smart-home/beelink-eq14-local-ai-review) をご覧ください。
+- **以下はメーカー公表の仕様で、GMKtec の商品ページから取得し、独立系レビューと照合しています。** RAM は交換可能な DDR4 SO-DIMM（オンボードではない）で、自分で取り付ければ32 GBに到達します。GMKtec は32 GB構成の工場出荷品を販売していません。このモデルに USB-C はありません。
+- TDP 6 W。実測：アイドル約9〜14 W、負荷約21〜32 W
+- 329.99ドル（16 GB / 512 GB）、通常439.99ドル
+- Intel 公式の N150 仕様では最大メモリは16 GBです。32 GBという数値は GMKtec の公表値です。
+- **Home Assistant サーバーはたまに動かすものではなく、通常は年間8,760時間稼働するため、アイドル消費電力は重要な購入基準です。** N150 は TDP 6 W のチップですが、本体全体の消費はそれを上回ります。独立系テスターは G3 Plus のアイドル時に約9〜14 Wを測定しています。
+- 約¥2,100〜2,400（27〜31円/kWh）
+- 約¥3,300〜3,800（27〜31円/kWh）
+- 計算式：消費電力（W）× 24時間 × 365日 ÷ 1000 = 年間kWh。9〜14 Wの範囲は [SmartZone](https://www.smartzone.de/gmktec-g3-plus-mini-pc-im-test/) と [Lon.TV](https://blog.lon.tv/2024/12/22/the-gmktec-g3-plus-is-a-small-upgrade-to-my-favorite-mini-pc-now-with-an-intel-n150/) の実測値です。電力単価は参考値です。
+- RAM、SSD、Windows 11 Pro を搭載して出荷（16 GB / 512 GB の公式定価329.99ドル）
+- 省電力：TDP 6 W のチップで、24時間稼働も低コスト
+- ストアの在庫状況が不明確：商品ページとコレクションページの表示が一致しませんでした
+- **価格は変動します。固定の数字ではなく現在の価格を確認してください。** 2026年12月13日時点の米国公式ストア価格：16 GB / 512 GB が329.99ドル（通常439.99ドル）。
+- 公式定価を大きく上回る — 待つか EQ14（定価389ドル）と比較を
+- 公式ストアの在庫状況は不明確だったため、在庫ありの出品は販売元、RAM/SSD の正確な構成、返品条件をよく確認してください。
+- 送料・税・在庫：本体は中国製で、輸入制度は2025〜2026年に変わりました（米国の800ドル未満のデミニミス免税と EU の150ユーロ免税枠が終了）。定価だけでなく、決済時の最終価格を比較してください。
+- 329.99ドル（米国公式定価、16 GB / 512 GB）
+- **デュアルイーサネットや USB-C が必要 →** [Beelink EQ14](/ja/smart-home/beelink-eq14-local-ai-review) — 同じ N150 CPU、RAM は16 GB上限、公式定価389ドル。
+- GMKtec によると、単一の DDR4-3200 SO-DIMM で最大32 GBです（Intel は N150 の最大を16 GBとしています）。米国公式ストアの掲載は 16 GB / 512 GB 構成で、工場出荷の32 GB SKUはないため、モジュールを自分で購入して取り付ける必要があります。
+- はい。N150 は TDP 6 W のチップで、テスターの実測はアイドル約9〜14 Wのため、稼働させ続けても安価です。PromptQuorum は連続稼働させていないため、長期耐久性のデータはありません。
+- 独立系テスターの実測はアイドル約9〜14 W、負荷時約21〜32 Wです。9〜14 Wで常時稼働すると年間約79〜123 kWhになります。お住まいの電力単価を掛けてください。
+- 中国で製造されています。2025〜2026年に輸入制度が変わり（米国は800ドル未満のデミニミス免税を、EU は150ユーロの免税枠を終了）、最終コストに影響し得るため、固定の数字ではなく販売店の現在の価格を確認してください。
+- GMKtec NucBox G3 と G3 Plus の違いは何ですか？
+- CPU です。NucBox G3 は Intel N100、G3 Plus は新しい Intel N150 を搭載し、どちらも4コアで TDP 6 Wです。レビュアーの Lon Seidman は N150 が N100 よりわずかに速い程度と評しており、G3 の所有者が得るものは多くありません。同じ RAM と SSD の構成で価格を比較してください。
+- GMKtec G3 Plus で Linux や Proxmox は動きますか？
+- 独立系テスターは動くと報告しています。[Lon.TV](https://blog.lon.tv/2024/12/22/the-gmktec-g3-plus-is-a-small-upgrade-to-my-favorite-mini-pc-now-with-an-intel-n150/) は Bluetooth を含め Linux が動作したと述べ、[VirtualizationHowto](https://www.virtualizationhowto.com/2025/05/gmktec-nucbox-g3-plus-review-as-a-home-lab-server/) は Prox
+- GMKtec G3 Plus の騒音と発熱はどの程度ですか？
+- [SmartZone](https://www.smartzone.de/gmktec-g3-plus-mini-pc-im-test/) ではアイドル時にファン音が聞こえず、全負荷時の最大は37 dB(A)でした。同じテストでは短時間の使用後の CPU 温度はおおむね80〜90 °C、瞬間的に最大105 °Cだったため、周囲の通気を確保してください。PromptQuorum はテストしていません。
+- GMKtec NucBox G3 Plus は、32 GB まで増設可能な交換可能 DDR4 SO-DIMM を備えた Intel N150 ミニPCです。Home Assistant と小型ローカルモデルを動かします。2026年12月13日時点で、米国公式ストアは 16 GB／512 GB 構成を329.99ドル（通常439.99ドル）で掲載し、在庫状況は不明確でした。メモリに余裕のあるハブであり、高速なAIマシンではありません — PromptQuorumの評価では、メーカー仕様と独立系レビューソースに基づき総合7.6/10としています。実機のハンズオンテストによるものではありません。
+- GMKtec NucBox G3 Plus（Intel N150，单通道 DDR4 可升级至 32 GB）是一款面向本地优先智能家居的入门级迷你主机。2026年12月13日，GMKtec 美国官方商店将 16 GB / 512 GB 版本标价为 $329.99（原价 $439.99）；商品页面将该选项标记为售罄或不可购买，而商店的系列页面显示该产品有货（美国官网标价，各地价格可能不同）。它可运行 Home Assistant 和一个小型本地模型，并相比部分竞品有一个真正的优势：它的内存是可更换的 SO-DIMM，而非板载焊接。本评测对照厂商和独立来源核实其规格，对本地 LLM 速度给出务实预期
+- GMKtec G3 Plus（2026）：Intel N150，DDR4 可升级至 32 GB（非板载焊接），16 GB / 512 GB 官方标价 $329.99。评分表、配置建议，以及相对 Beelink EQ14 的优劣。
+- **GMKtec G3 Plus（Intel N150，DDR4 可升级至 32 GB）是一款入门级迷你主机，可运行 Home Assistant 和小型 1B–8B 本地模型；美国官方商店的 16 GB / 512 GB 版本标价 $329.99（原价 $439.99），库存状态不明确。** PromptQuorum 基于厂商规格和独立评测来源的评估：综合 7.6/10。它的亮点是一个可更换的 SO-DIMM 插槽，最高支持 32 GB——比 Beelink EQ14 上限更高——不过它只有单个 2.5GbE 端口、没有 USB-C，而且 2026 年 DDR4 内存价格大幅上涨，改变了这项
+- 适合 Home Assistant，但 AI 有明确限制。Intel N150（4 核）、Intel UHD 核显和 DDR4 内存能很好地运行 Home Assistant 和小型本地模型。由于单 SO-DIMM 插槽可达 32 GB，它比 EQ14 这类上限 16 GB 的竞品有更多余量——但单通道 DDR4 和缺少 NPU 仍让超出小型模型的任务变慢，而且 2026 年 DDR4 内存价格上涨，指望这项升级前请先查看 32 GB SO-DIMM 的当前价格。16 GB / 512 GB 版本的美国官方标价为 $329.99（原价 $439.99，商店库存状态不明确），它是 Home As
+- 美国官方标价：$329.99（16 GB / 512 GB，原价 $439.99），库存状态不明确
+- 想要这一级别中的低功耗主机（6 W TDP 芯片；测试者实测空载约 9–14 W）
+- $329.99（美国官方标价，16 GB / 512 GB）
+- 6 W TDP 芯片；测试者实测空载约 9–14 W
+- 标价 $329.99，低于 EQ14 的 $389；商店库存状态不明确
+- G3 Plus 可运行 Home Assistant 和小型 1B–4B 本地模型；美国官方商店 16 GB / 512 GB 标价 $329.99（原价 $439.99），库存状态不明确
+- 中国制造——进口关税可能影响到手价格；购买前请核实实时价格
+- **如果你想要一台低功耗的 Home Assistant 主机，并看重可更换、最高 32 GB 的内存插槽，就买 GMKtec G3 Plus。按 16 GB / 512 GB 官方标价 $329.99，它比 Beelink EQ14 的 $389 更便宜，还多了上限更高的可更换内存插槽。不要指望它是快速的本地助手——单通道 DDR4 的 Intel N150 只能处理小型模型。\n\n**G3 Plus 的不同之处：可升级内存。** 大多数 N150 主机都是板载焊接内存。G3 Plus 改用可更换的 DDR4 SO-DIMM，最高支持 32 GB。这对 Home Assistant 服务器
+- $329.99（美国官方标价，16 GB / 512 GB）
+- **2026年12月13日，GMKtec 美国官方商店只提供一个 G3 Plus 版本：16 GB / 512 GB，$329.99（原价 $439.99）。没有出厂 32 GB 版本，需要自行升级。** 商品页面将该选项标记为售罄或不可购买，而系列页面显示该产品有货。这是美国标价，各地价格可能不同，第三方零售商价格未经核实——购买前请务必核实实时价格。
+- 官方商店的库存状态不明确。第三方零售商的商品（如亚马逊）未经核查，可能与官方商店不同——购买前请确认卖家、具体 RAM/SSD 配置和退货条款。
+- $329.99（美国官方标价，16 GB / 512 GB）
+- **两者都采用相同的 Intel N150；按官方标价，G3 Plus（16 GB / 512 GB 为 $329.99）比 EQ14（16 GB / 500 GB 为 $389）更便宜——取舍在于内存上限和价格，还是网络配置。**
+- **我们的选择：** 如果看重内存余量和更低标价，且不需要第二个以太网口，选 G3 Plus。如果需要双 2.5GbE 或 USB-C，选 EQ14——见 [Beelink EQ14 完整评测](/zh/smart-home/beelink-eq14-local-ai-review)。
+- **以下为厂商确认的规格，取自 GMKtec 商品页面并与独立评测核对。** 内存为可更换的 DDR4 SO-DIMM（非板载焊接），自行安装可达 32 GB——GMKtec 不出售出厂即配 32 GB 的版本。该机型没有 USB-C 端口。
+- 6 W TDP；实测空载约 9–14 W，满载约 21–32 W
+- $329.99（16 GB / 512 GB），原价 $439.99
+- Intel 官方 N150 规格列出的最大内存为 16 GB；32 GB 是 GMKtec 给出的数值。
+- **Home Assistant 服务器并非偶尔运行，通常一年 8,760 小时都在运行，因此空载功耗是真正的购买标准。** N150 是 6 W TDP 芯片，但整机功耗更高：独立测试者在 G3 Plus 上实测空载约 9–14 W。
+- 按 $0.25–0.30/kWh 约 $20–24
+- 按 $0.25–0.30/kWh 约 $31–37
+- 计算方式：瓦数 × 24 小时 × 365 天 ÷ 1000 = 每年 kWh。9–14 W 区间来自 [SmartZone](https://www.smartzone.de/gmktec-g3-plus-mini-pc-im-test/) 和 [Lon.TV](https://blog.lon.tv/2024/12/22/the-gmktec-g3-plus-is-a-small-upgrade-to-my-favorite-mini-pc-now-with-an-intel-n150/) 的实测；电价仅为示意。
+- 出厂带内存、SSD 和 Windows 11 Pro（16 GB / 512 GB 官方标价 $329.99）
+- 功耗低：6 W TDP 芯片，24/7 运行成本低
+- **价格会变动——请核实实时价格，不要依赖固定数字。** 2026年12月13日美国官方商店价格：16 GB / 512 GB 为 $329.99（原价 $439.99）。
+- 明显高于官方标价——请等待或对比 EQ14（标价 $389）
+- 官方商店库存状态不明确，因此请仔细核对任何有货的商品：卖家、具体 RAM/SSD 配置和退货条款。
+- 运费、税费与库存：该机中国制造，进口规则在 2025–2026 年发生变化（美国 800 美元以下的小额免税和欧盟 150 欧元免税门槛均已取消）——请比较结算时的最终价格，而不只是标价。
+- $329.99（美国官方标价，16 GB / 512 GB）
+- **需要双以太网或 USB-C →** [Beelink EQ14](/zh/smart-home/beelink-eq14-local-ai-review)——同款 N150 CPU，内存上限 16 GB，官方标价 $389。
+- GMKtec 称通过单条 DDR4-3200 SO-DIMM 最高支持 32 GB（Intel 列出的 N150 上限为 16 GB）。美国官方商店列出的是 16 GB / 512 GB 版本，没有出厂 32 GB 版本，需自行购买并安装内存条。
+- 适合。N150 是 6 W TDP 芯片，测试者实测空载约 9–14 W，长期开机成本低。PromptQuorum 未曾连续运行过该机，因此没有长期耐久性数据。
+- 独立测试者实测空载约 9–14 W，满载约 21–32 W。若全年以 9–14 W 运行，约耗电 79–123 kWh——请乘以当地电价。
+- 它在中国制造。进口规则在 2025–2026 年发生变化（美国取消 800 美元以下小额免税，欧盟取消 150 欧元免税门槛），可能影响到手成本，请核实零售商当前价格，不要依赖固定数字。
+- GMKtec NucBox G3 和 G3 Plus 有什么区别？
+- 区别在处理器。NucBox G3 使用 Intel N100，G3 Plus 使用较新的 Intel N150，两者都是四核、6 W TDP。评测者 Lon Seidman 认为 N150 只比 N100 快一点，已有 G3 的用户收益很小。请按相同的内存和 SSD 配置比较价格。
+- GMKtec G3 Plus 能运行 Linux 或 Proxmox 吗？
+- 独立测试者表示可以：[Lon.TV](https://blog.lon.tv/2024/12/22/the-gmktec-g3-plus-is-a-small-upgrade-to-my-favorite-mini-pc-now-with-an-intel-n150/) 称 Linux（含蓝牙）运行正常，[VirtualizationHowto](https://www.virtualizationhowto.com/2025/05/gmktec-nucbox-g3-plus-review-as-a-home-lab-server/) 安装了 Proxmox，Intel i226-V 网口可识
+- [SmartZone](https://www.smartzone.de/gmktec-g3-plus-mini-pc-im-test/) 在空载时听不到风扇声，满载时实测最高 37 dB(A)。同一测试中，短时间使用后 CPU 温度多在 80–90 °C，短暂峰值达 105 °C，请保证通风。PromptQuorum 未对此进行测试。
+- GMKtec NucBox G3 Plus 是一款 Intel N150 迷你主机，配备可更换、最高升级至 32 GB 的 DDR4 SO-DIMM。2026年12月13日，美国官方商店将 16 GB / 512 GB 版本标价为 $329.99（原价 $439.99），库存状态不明确。一台有内存余量的主机，而非快速的 AI 机器——PromptQuorum 基于厂商规格和独立评测来源的评估，综合评分 7.6/10，并非对实体样机的动手测试。
+- GMKtec NucBox G3 Plus(Intel N150, 싱글 채널 DDR4로 32 GB까지 확장 가능)는 로컬 우선 스마트홈을 위해 설계된 엔트리급 미니PC입니다. 2026년 12월 13일 기준 GMKtec 미국 공식 스토어는 16 GB / 512 GB 구성을 $329.99(정상가 $439.99)로 표시했습니다. 상품 페이지는 해당 옵션을 품절 또는 구매 불가로 표시했지만 스토어의 컬렉션 페이지는 재고 있음으로 표시했습니다(미국 정가이며 국가별 가격은 다를 수 있습니다). 이 제품은 Home Assistant와 소형 로컬 모델
+- GMKtec G3 Plus(2026): Intel N150, DDR4 32 GB까지 확장 가능(납땜 아님), 16 GB / 512 GB 공식 정가 $329.99. 평점표, 구성 추천, Beelink EQ14 대비 장단점.
+- **GMKtec G3 Plus(Intel N150, DDR4 32 GB까지 확장 가능)는 Home Assistant와 소형 1B–8B 로컬 모델을 실행하는 엔트리급 미니PC입니다. 미국 공식 스토어의 16 GB / 512 GB 정가는 $329.99(정상가 $439.99)이며 재고 상태는 불분명합니다.** PromptQuorum의 평가는 제조사 사양과 독립 리뷰 출처를 바탕으로 하며, 종합 점수는 7.6/10입니다. 가장 큰 강점은 32 GB까지 지원하는 교체 가능한 SO-DIMM RAM 슬롯으로, Beelink EQ14보다 상한이 
+- Home Assistant에는 적합하지만 AI에는 실질적인 한계가 있습니다. Intel N150(4코어), Intel UHD 그래픽, DDR4 메모리는 Home Assistant와 소형 로컬 모델을 잘 실행합니다. 단일 SO-DIMM 슬롯이 32 GB까지 지원하므로 EQ14 같은 16 GB 상한 경쟁 제품보다 여유가 더 있습니다. 다만 싱글 채널 DDR4와 NPU 부재로 소형 모델을 넘어서는 작업은 여전히 느리며, 2026년 DDR4 메모리 가격이 상승했으므로 이 업그레이드에 기대기 전에 32 GB SO-DIMM의 현재 가격을 확인
+- 미국 공식 정가: $329.99(16 GB / 512 GB, 정상가 $439.99), 재고 상태 불분명
+- 이 등급에서 저전력 기기를 원한다면(TDP 6 W 칩, 테스터 실측 유휴 약 9–14 W)
+- $329.99(미국 공식 정가, 16 GB / 512 GB)
+- TDP 6 W 칩, 테스터 실측 유휴 약 9–14 W
+- 정가 $329.99로 EQ14의 $389보다 낮음, 스토어 재고 상태 불분명
+- G3 Plus는 Home Assistant와 소형 1B–4B 로컬 모델을 실행합니다. 미국 공식 스토어는 16 GB / 512 GB를 $329.99(정상가 $439.99)로 표시하며 재고 상태는 불분명
+- 중국 생산 — 수입 관세가 최종 가격에 영향을 줄 수 있으므로 구매 전 현재 가격을 확인하십시오
+- 16 GB / 512 GB 공식 정가 $329.99 기준으로 Beelink EQ14의 $389보다 저렴하며, 상한이 더 높은 교체형 RAM 슬롯까지 갖췄습니다. 빠른 로컬 어시스턴트는 기대하지 마십시오 — 싱글 채널 DDR4를 탑재한 Intel N150은 소형 모델만 처리합니다.\n\n**G3 Plus가 다른 이유: 확장 가능한 RAM.** 대부분의 N150 제품은 메모리를 납땜합니다. G3 Plus는 대신 교체 가능한 DDR4 SO-DIMM을 사용하며 최대 32 GB를 지원합니다. 이는 Home Assistant 서버에서 중요한 
+- $329.99(미국 공식 정가, 16 GB / 512 GB)
+- **2026년 12월 13일 기준 GMKtec 미국 공식 스토어의 G3 Plus 구성은 16 GB / 512 GB 하나이며 $329.99(정상가 $439.99)입니다. 공장 출고 32 GB SKU는 없으며 직접 업그레이드해야 합니다.** 상품 페이지는 해당 옵션을 품절 또는 구매 불가로 표시했지만 컬렉션 페이지는 재고 있음으로 표시했습니다. 미국 정가이므로 국가별 가격은 다를 수 있고 타사 판매처 가격은 확인하지 않았습니다 — 구매 전 반드시 현재 가격을 확인하십시오.
+- 공식 스토어의 재고 상태는 불분명했습니다. 타사 판매처(Amazon 등) 상품은 확인하지 않았으며 다를 수 있으므로, 구매 전 판매자, 정확한 RAM/SSD 구성, 반품 조건을 확인하십시오.
+- $329.99(미국 공식 정가, 16 GB / 512 GB)
+- **둘 다 같은 Intel N150을 사용하며, 공식 정가 기준으로 G3 Plus(16 GB / 512 GB $329.99)가 EQ14(16 GB / 500 GB $389)보다 저렴합니다 — 결정은 RAM 상한과 가격이냐, 네트워크냐입니다.**
+- $389(16 GB / 500 GB, 사전 주문)
+- **추천:** RAM 여유와 낮은 정가를 중시하고 두 번째 이더넷 포트가 필요 없다면 G3 Plus를 선택하십시오. 듀얼 2.5GbE나 USB-C가 필요하다면 EQ14입니다 — [Beelink EQ14 전체 리뷰](/ko/smart-home/beelink-eq14-local-ai-review)를 참고하십시오.
+- **아래는 제조사가 확인한 사양으로, GMKtec 상품 페이지에서 가져와 독립 리뷰와 대조했습니다.** RAM은 교체 가능한 DDR4 SO-DIMM(납땜 아님)이며 직접 설치하면 32 GB까지 가능합니다 — GMKtec은 32 GB 출고 구성을 판매하지 않습니다. 이 모델에는 USB-C 포트가 없습니다.
+- TDP 6 W; 실측 유휴 약 9–14 W, 부하 약 21–32 W
+- $329.99(16 GB / 512 GB), 정상가 $439.99
+- Intel의 N150 공식 사양은 최대 메모리를 16 GB로 명시합니다. 32 GB는 GMKtec이 제시한 수치입니다.
+- **Home Assistant 서버는 가끔 켜는 기기가 아니라 보통 1년 8,760시간 내내 작동하므로 유휴 소비전력은 실질적인 구매 기준입니다.** N150은 TDP 6 W 칩이지만 본체 전체는 더 많이 소비합니다. 독립 테스터는 G3 Plus에서 유휴 시 약 9–14 W를 측정했습니다.
+- $0.25–0.30/kWh 기준 약 $20–24
+- $0.25–0.30/kWh 기준 약 $31–37
+- 계산식: 와트 × 24시간 × 365일 ÷ 1000 = 연간 kWh. 9–14 W 범위는 [SmartZone](https://www.smartzone.de/gmktec-g3-plus-mini-pc-im-test/)과 [Lon.TV](https://blog.lon.tv/2024/12/22/the-gmktec-g3-plus-is-a-small-upgrade-to-my-favorite-mini-pc-now-with-an-intel-n150/)의 실측값이며, 전기 요금은 참고용입니다.
+- RAM, SSD, Windows 11 Pro 포함 출고(16 GB / 512 GB 공식 정가 $329.99)
+- 저전력: TDP 6 W 칩으로 24/7 운영 비용이 낮음
+- 재고 상태 불분명: 상품 페이지와 컬렉션 페이지의 표시가 달랐음
+- **가격은 변동합니다 — 고정된 숫자 대신 현재 가격을 확인하십시오.** 2026년 12월 13일 미국 공식 스토어 가격: 16 GB / 512 GB $329.99(정상가 $439.99).
+- 공식 정가를 크게 웃돔 — 기다리거나 EQ14(정가 $389)와 비교하십시오
+- 공식 스토어의 재고 상태가 불분명했으므로, 재고가 있는 상품은 판매자, 정확한 RAM/SSD 구성, 반품 조건을 꼼꼼히 확인하십시오.
+- 배송·세금·재고: 이 기기는 중국에서 생산되며 2025–2026년에 수입 규정이 바뀌었습니다(미국의 800달러 미만 디미니미스 면세와 EU의 150유로 면세 기준 종료). 정가만이 아니라 결제 시 최종 가격을 비교하십시오.
+- $329.99(미국 공식 정가, 16 GB / 512 GB)
+- **듀얼 이더넷이나 USB-C가 필요하다면 →** [Beelink EQ14](/ko/smart-home/beelink-eq14-local-ai-review) — 동일한 N150 CPU, 16 GB 상한, 공식 정가 $389.
+- GMKtec에 따르면 단일 DDR4-3200 SO-DIMM으로 최대 32 GB입니다(Intel은 N150 최대치를 16 GB로 명시). 미국 공식 스토어는 16 GB / 512 GB 구성을 표시했고 32 GB 출고 SKU는 없으므로, 32 GB를 원하면 모듈을 직접 구매해 설치해야 합니다.
+- 예. N150은 TDP 6 W 칩이고 테스터 실측 유휴 전력이 약 9–14 W이므로 계속 켜 두어도 비용이 낮습니다. PromptQuorum은 연속 운영해 보지 않아 장기 내구성 데이터는 없습니다.
+- 독립 테스터 실측으로 유휴 시 약 9–14 W, 부하 시 약 21–32 W입니다. 9–14 W로 1년 내내 켜면 약 79–123 kWh이며, 거주 지역 전기 요금을 곱하면 됩니다.
+- 중국에서 제조됩니다. 2025–2026년에 수입 규정이 바뀌어(미국은 800달러 미만 디미니미스 면세를, EU는 150유로 면세 기준을 폐지) 최종 비용에 영향을 줄 수 있으므로, 고정된 수치가 아니라 판매처의 현재 가격을 확인하십시오.
+- GMKtec NucBox G3와 G3 Plus의 차이는 무엇입니까?
+- CPU입니다. NucBox G3는 Intel N100, G3 Plus는 더 새로운 Intel N150을 사용하며 둘 다 4코어에 TDP 6 W입니다. 리뷰어 Lon Seidman은 N150이 N100보다 거의 빠르지 않다고 평가해 기존 G3 사용자가 얻는 것은 적습니다. 같은 RAM과 SSD 구성끼리 가격을 비교하십시오.
+- GMKtec G3 Plus에서 Linux나 Proxmox가 작동합니까?
+- 독립 테스터들은 작동한다고 보고합니다. [Lon.TV](https://blog.lon.tv/2024/12/22/the-gmktec-g3-plus-is-a-small-upgrade-to-my-favorite-mini-pc-now-with-an-intel-n150/)는 Bluetooth를 포함해 Linux가 정상 작동했다고 밝혔고, [VirtualizationHowto](https://www.virtualizationhowto.com/2025/05/gmktec-nucbox-g3-plus-review-as-a-home-lab-server
+- GMKtec G3 Plus의 소음과 발열은 어느 정도입니까?
+- [SmartZone](https://www.smartzone.de/gmktec-g3-plus-mini-pc-im-test/)은 유휴 시 팬 소리를 듣지 못했고 최대 부하에서 최대 37 dB(A)를 측정했습니다. 같은 테스트에서 짧은 사용 후 CPU 온도는 대체로 80–90 °C, 순간 최고 105 °C였으므로 통풍을 확보하십시오. PromptQuorum은 이를 테스트하지 않았습니다.
+- GMKtec NucBox G3 Plus는 32 GB까지 확장 가능한 교체형 DDR4 SO-DIMM을 갖춘 Intel N150 미니PC입니다. 2026년 12월 13일 기준 미국 공식 스토어는 16 GB / 512 GB 구성을 $329.99(정상가 $439.99)로 표시했으며 재고 상태는 불분명했습니다. 메모리 여유가 있는 허브이며 빠른 AI 머신은 아닙니다 — PromptQuorum의 평가는 제조사 사양과 독립 리뷰 출처를 바탕으로 종합 7.6/10점을 부여했으며, 실제 기기 테스트 결과가 아닙니다.
+- O GMKtec NucBox G3 Plus (Intel N150, DDR4 de canal único expansível para 32 GB) é um mini PC de entrada feito para uma casa inteligente com processamento local. Em 13 de dezembro de 2026, a loja oficial da GMKtec nos EUA listava a configuração de 16 GB / 512 GB por US$ 329,99 (preço normal US$ 439,9
+- GMKtec G3 Plus (2026): Intel N150, DDR4 expansível para 32 GB (não soldada), preço oficial US$ 329,99 em 16 GB / 512 GB. Notas, escolha de configuração e onde ele ganha — e perde — do Beelink EQ14.
+- **O GMKtec G3 Plus (Intel N150, DDR4 expansível para 32 GB) é um mini PC de entrada que roda Home Assistant e um pequeno modelo local de 1B–8B; a loja oficial dos EUA lista a versão de 16 GB / 512 GB por US$ 329,99 (preço normal US$ 439,99), com estoque incerto.** Avaliação da PromptQuorum, com base
+- Sim para Home Assistant, com limites reais para IA. O Intel N150 (4 núcleos), a GPU Intel UHD e a memória DDR4 rodam bem o Home Assistant e um modelo local pequeno. Como seu único slot SO-DIMM chega a 32 GB, ele tem mais folga que rivais limitados a 16 GB como o EQ14 — mas a DDR4 de canal único e a 
+- Preço oficial (EUA): US$ 329,99 (16 GB / 512 GB, normal US$ 439,99), estoque incerto
+- Você quer um equipamento de baixo consumo nessa classe (chip de 6 W de TDP; testadores mediram cerca de 9–14 W em repouso)
+- US$ 329,99 (preço oficial EUA, 16 GB / 512 GB)
+- Chip de 6 W de TDP; testadores mediram cerca de 9–14 W em repouso
+- US$ 329,99 de tabela, abaixo dos US$ 389 do EQ14; estoque incerto na loja
+- O G3 Plus roda Home Assistant e um pequeno modelo local de 1B–4B; a loja oficial dos EUA lista 16 GB / 512 GB por US$ 329,99 (preço normal US$ 439,99), com estoque incerto
+- Fabricado na China — impostos de importação podem pesar no custo final; confira o preço atual antes de comprar
+- Pelo preço de tabela oficial de US$ 329,99 em 16 GB / 512 GB, ele custa menos que o Beelink EQ14 (US$ 389) e ainda traz o slot de RAM substituível com o teto maior. Não espere um assistente local rápido — o Intel N150 com DDR4 de canal único só lida bem com modelos pequenos.\n\n**Por que o G3 Plus é
+- US$ 329,99 (preço oficial EUA, 16 GB / 512 GB)
+- **Em 13 de dezembro de 2026, a loja oficial da GMKtec nos EUA oferecia uma única configuração do G3 Plus: 16 GB / 512 GB por US$ 329,99 (preço normal US$ 439,99). Não existe SKU de fábrica com 32 GB; é um upgrade que você mesmo instala.** A página do produto marcava a opção como esgotada ou indispon
+- Não listado na loja oficial
+- US$ 329,99 (normal US$ 439,99)
+- O estoque na loja oficial estava incerto. Anúncios de terceiros (como na Amazon) não foram verificados e podem diferir — confirme o vendedor, a configuração exata de RAM/SSD e as condições de devolução antes de comprar.
+- US$ 329,99 (preço oficial EUA, 16 GB / 512 GB)
+- **Ambos usam o mesmo Intel N150; pelos preços de tabela oficiais, o G3 Plus (US$ 329,99 em 16 GB / 512 GB) custa menos que o EQ14 (US$ 389 em 16 GB / 500 GB) — a decisão está entre teto de RAM e preço ou recursos de rede.**
+- US$ 329,99 (16 GB / 512 GB)
+- US$ 389 (16 GB / 500 GB, pré-venda)
+- G3 Plus (tabela mais baixa)
+- **Nossa escolha:** escolha o G3 Plus se você valoriza folga de RAM e o preço de tabela mais baixo e não precisa de uma segunda porta Ethernet. Escolha o EQ14 se precisar de duas portas 2.5GbE ou de USB-C — veja a [análise completa do Beelink EQ14](/pt/smart-home/beelink-eq14-local-ai-review).
+- **Especificações confirmadas pelo fabricante, retiradas da página da GMKtec e cruzadas com testes independentes.** A RAM é um SO-DIMM DDR4 substituível (não soldado) que chega a 32 GB com instalação própria — a GMKtec não vende versão de fábrica com 32 GB. Este modelo não tem porta USB-C.
+- 6 W TDP; testes: ~9–14 W ocioso, ~21–32 W em carga
+- US$ 329,99 (16 GB / 512 GB), normal US$ 439,99
+- A especificação oficial da Intel para o N150 lista 16 GB como memória máxima; os 32 GB são um número informado pela GMKtec.
+- **Um servidor de Home Assistant não funciona de vez em quando — ele costuma rodar as 8.760 horas do ano, então o consumo em repouso é um critério real de compra.** O N150 é um chip de 6 W de TDP, mas o aparelho inteiro consome mais: testadores independentes mediram cerca de 9–14 W em repouso no G3 P
+- G3 Plus a 9 W (mínimo dos testes)
+- Multiplique pela tarifa da distribuidora
+- G3 Plus a 14 W (máximo dos testes)
+- Multiplique pela tarifa da distribuidora
+- Beelink EQ14 (mesmo chip N150)
+- Meça com um medidor de tomada
+- O cálculo: watts × 24 horas × 365 dias ÷ 1000 = kWh por ano. A faixa de 9–14 W vem das medições de [SmartZone](https://www.smartzone.de/gmktec-g3-plus-mini-pc-im-test/) e [Lon.TV](https://blog.lon.tv/2024/12/22/the-gmktec-g3-plus-is-a-small-upgrade-to-my-favorite-mini-pc-now-with-an-intel-n150/).
+- Vem com RAM, SSD e Windows 11 Pro (preço oficial US$ 329,99 em 16 GB / 512 GB)
+- Baixo consumo: chip de 6 W de TDP, barato para deixar 24/7
+- Estoque incerto: a página do produto e a página de coleção não batiam
+- **Os preços mudam — confira o preço atual em vez de confiar em um número fixo.** Preço da loja oficial dos EUA em 13 de dezembro de 2026: 16 GB / 512 GB por US$ 329,99 (normal US$ 439,99).
+- Bem acima do preço de tabela oficial — espere ou compare com o EQ14 (US$ 389 de tabela)
+- O estoque na loja oficial estava incerto; confira com atenção qualquer anúncio disponível: vendedor, configuração exata de RAM/SSD e condições de devolução.
+- Frete, impostos e disponibilidade: o aparelho é fabricado na China e as regras de importação mudaram em 2025–2026 (fim da isenção de minimis dos EUA abaixo de US$ 800 e do limite isento de € 150 da UE); no Brasil, os impostos de importação pesam ainda mais — compare o preço final no checkout.
+- US$ 329,99 (preço oficial EUA, 16 GB / 512 GB)
+- **Precisa de Ethernet dupla ou USB-C →** [Beelink EQ14](/pt/smart-home/beelink-eq14-local-ai-review) — mesma CPU N150, limitado a 16 GB, preço de tabela oficial US$ 389.
+- Até 32 GB com um único SO-DIMM DDR4-3200, segundo a GMKtec (a Intel lista 16 GB como máximo do N150). A loja oficial dos EUA listava a configuração de 16 GB / 512 GB; não há SKU de fábrica com 32 GB, então você precisa comprar e instalar o módulo.
+- Sim. O N150 é um chip de 6 W de TDP e testadores mediram cerca de 9–14 W em repouso, então mantê-lo ligado sai barato. Não há dados de durabilidade de longo prazo, pois a PromptQuorum não rodou um continuamente.
+- Testadores independentes mediram cerca de 9–14 W em repouso e cerca de 21–32 W sob carga. A 9–14 W o ano inteiro, são cerca de 79–123 kWh — multiplique pela sua tarifa de energia.
+- É fabricado na China. As regras de importação mudaram em 2025–2026 (os EUA acabaram com a isenção de minimis abaixo de US$ 800 e a UE com o limite isento de € 150), e no Brasil os impostos de importação pesam ainda mais. Verifique o preço atual do revendedor em vez de confiar em um número fixo.
+- Qual a diferença entre o GMKtec NucBox G3 e o G3 Plus?
+- O processador. O NucBox G3 usa o Intel N100 e o G3 Plus, o Intel N150, mais novo; os dois têm quatro núcleos e 6 W de TDP. O avaliador Lon Seidman achou o N150 pouco mais rápido que o N100, então quem já tem um G3 ganha pouco. Compare preços com a mesma RAM e SSD.
+- Linux ou Proxmox funcionam no GMKtec G3 Plus?
+- Testadores independentes dizem que sim: a [Lon.TV](https://blog.lon.tv/2024/12/22/the-gmktec-g3-plus-is-a-small-upgrade-to-my-favorite-mini-pc-now-with-an-intel-n150/) relata que o Linux funciona, inclusive o Bluetooth, e o [VirtualizationHowto](https://www.virtualizationhowto.com/2025/05/gmktec-nuc
+- Quanto barulho e calor o GMKtec G3 Plus faz?
+- A [SmartZone](https://www.smartzone.de/gmktec-g3-plus-mini-pc-im-test/) não ouviu a ventoinha em repouso e mediu no máximo 37 dB(A) em carga total. No mesmo teste, a CPU ficou quase sempre entre 80 e 90 °C após pouco uso, com picos curtos de até 105 °C, então deixe o ar circular. A PromptQuorum não 
+- O GMKtec NucBox G3 Plus é um mini PC Intel N150 com um SO-DIMM DDR4 substituível expansível para 32 GB. Em 13 de dezembro de 2026, a loja oficial dos EUA listava a configuração de 16 GB / 512 GB por US$ 329,99 (normal US$ 439,99), com estoque incerto. Um hub com folga de memória, não uma máquina de 
+- جهاز GMKtec NucBox G3 Plus (بمعالج Intel N150، وذاكرة DDR4 بقناة واحدة قابلة للترقية إلى 32 GB) هو حاسوب mini PC من فئة المبتدئين مصمم لمنزل ذكي يعتمد المعالجة المحلية أولاً. في 13 ديسمبر 2026 كان متجر GMKtec الأمريكي الرسمي يعرض إعداد 16 GB / 512 GB بسعر $329.99 (السعر المعتاد $439.99)، وكانت صفحة 
+- GMKtec G3 Plus (2026): معالج Intel N150، وذاكرة DDR4 قابلة للترقية إلى 32 GB (غير ملحومة)، بسعر رسمي $329.99 لإعداد 16 GB / 512 GB. جدول التقييم، واختيار الإعداد، وأين يتفوق على Beelink EQ14 وأين يخسر.
+- **جهاز GMKtec G3 Plus (بمعالج Intel N150 وذاكرة DDR4 قابلة للترقية إلى 32 GB) حاسوب mini PC للمبتدئين يشغّل Home Assistant ونموذجاً محلياً صغيراً بحجم 1B–8B؛ ويعرض المتجر الأمريكي الرسمي إعداد 16 GB / 512 GB بسعر $329.99 (المعتاد $439.99) مع حالة مخزون غير واضحة.** تقييم PromptQuorum، استناداً إلى م
+- نعم لـ Home Assistant، مع قيود حقيقية على الذكاء الاصطناعي. يشغّل معالج Intel N150 (4 أنوية) وكرت Intel UHD وذاكرة DDR4 كلاً من Home Assistant ونموذج محلي صغير بشكل جيد. ولأن منفذ SO-DIMM الوحيد يصل إلى 32 GB، فلديه هامش أكبر من المنافسين المحدودين بـ 16 GB مثل EQ14 — لكن DDR4 بقناة واحدة وغياب الـ 
+- السعر الرسمي الأمريكي: $329.99 (16 GB / 512 GB، المعتاد $439.99)، المخزون غير واضح
+- تريد جهازاً موفّراً للطاقة في هذه الفئة (شريحة بقدرة TDP تبلغ 6 W؛ وقاس المختبِرون نحو 9–14 W في الخمول)
+- $329.99 (سعر القائمة الأمريكي الرسمي، 16 GB / 512 GB)
+- شريحة TDP 6 W؛ قاس المختبِرون نحو 9–14 W في الخمول
+- سعر القائمة $329.99 أقل من $389 لجهاز EQ14؛ حالة المخزون غير واضحة
+- يشغّل G3 Plus برنامج Home Assistant ونموذجاً محلياً صغيراً 1B–4B؛ ويعرض المتجر الأمريكي الرسمي إعداد 16 GB / 512 GB بسعر $329.99 (المعتاد $439.99) مع مخزون غير واضح
+- مصنوع في الصين — قد تؤثر رسوم الاستيراد في التكلفة النهائية؛ تحقق من السعر الحالي قبل الشراء
+- بسعر القائمة الرسمي $329.99 لإعداد 16 GB / 512 GB فهو أرخص من Beelink EQ14 البالغ $389، ويضيف منفذ الذاكرة القابل للاستبدال ذا السقف الأعلى. لا تتوقع مساعداً محلياً سريعاً — فمعالج Intel N150 بذاكرة DDR4 ذات القناة الواحدة يتعامل مع النماذج الصغيرة فقط.\n\n**ما الذي يميز G3 Plus: الذاكرة القابلة للت
+- $329.99 (سعر القائمة الأمريكي الرسمي، 16 GB / 512 GB)
+- **في 13 ديسمبر 2026 كان متجر GMKtec الأمريكي الرسمي يعرض إعداداً واحداً من G3 Plus: 16 GB / 512 GB بسعر $329.99 (المعتاد $439.99). لا يوجد طراز مصنعي بسعة 32 GB؛ إنها ترقية تركّبها بنفسك.** أشارت صفحة المنتج إلى أن الخيار نافد أو غير متاح بينما أظهرته صفحة المجموعة على أنه متوفر. هذا سعر قائمة أمريك
+- غير مدرج في المتجر الرسمي
+- $329.99 (المعتاد $439.99)
+- كانت حالة المخزون في المتجر الرسمي غير واضحة. ولم تُفحص عروض البائعين الآخرين (مثل Amazon) وقد تختلف — تأكد من البائع وإعداد RAM/SSD بالضبط وشروط الإرجاع قبل الشراء.
+- $329.99 (سعر القائمة الأمريكي الرسمي، 16 GB / 512 GB)
+- **كلاهما يستخدم معالج Intel N150 نفسه؛ وبأسعار القوائم الرسمية يكلّف G3 Plus ($329.99 لسعة 16 GB / 512 GB) أقل من EQ14 ($389 لسعة 16 GB / 500 GB) — يدور القرار بين سقف الذاكرة والسعر من جهة والشبكة من جهة أخرى.**
+- $389 (16 GB / 500 GB، طلب مسبق)
+- **اختيارنا:** اختر G3 Plus إذا كنت تقدّر هامش الذاكرة وسعر القائمة الأقل ولا تحتاج منفذ إيثرنت ثانياً. واختر EQ14 إذا احتجت منفذي 2.5GbE أو منفذ USB-C — راجع [المراجعة الكاملة لجهاز Beelink EQ14](/ar/smart-home/beelink-eq14-local-ai-review).
+- **المواصفات التالية مؤكدة من الشركة المصنعة، مأخوذة من صفحة GMKtec ومقارنة بمراجعات مستقلة.** الذاكرة وحدة DDR4 SO-DIMM قابلة للاستبدال (غير ملحومة) تصل إلى 32 GB بتركيبك الشخصي — ولا تبيع GMKtec طرازاً جاهزاً بسعة 32 GB. لا يوجد منفذ USB-C في هذا الطراز.
+- TDP 6 W؛ قياسات: ~9–14 W خمول، ~21–32 W حمل
+- $329.99 (16 GB / 512 GB)، المعتاد $439.99
+- تذكر مواصفات Intel الرسمية لمعالج N150 أن الحد الأقصى للذاكرة 16 GB؛ أما رقم 32 GB فمصدره GMKtec.
+- **خادم Home Assistant لا يعمل بين حين وآخر، بل يعمل عادةً 8,760 ساعة في السنة، لذا فإن استهلاك الخمول معيار شراء حقيقي.** معالج N150 شريحة بقدرة TDP تبلغ 6 W، لكن الجهاز كاملاً يستهلك أكثر: قاس مختبِرون مستقلون نحو 9–14 W في الخمول على G3 Plus.
+- G3 Plus عند 9 W (أدنى قياس)
+- ~$20–24 بسعر $0.25–0.30/kWh
+- G3 Plus عند 14 W (أعلى قياس)
+- ~$31–37 بسعر $0.25–0.30/kWh
+- Beelink EQ14 (شريحة N150 نفسها)
+- قِسه بمقياس كهرباء للمقبس
+- الحساب: القدرة بالواط × 24 ساعة × 365 يوماً ÷ 1000 = kWh في السنة. نطاق 9–14 W مأخوذ من قياسات [SmartZone](https://www.smartzone.de/gmktec-g3-plus-mini-pc-im-test/) و[Lon.TV](https://blog.lon.tv/2024/12/22/the-gmktec-g3-plus-is-a-small-upgrade-to-my-favorite-mini-pc-now-with-an-intel-n150/)؛ وأسعار 
+- يُشحن مع الذاكرة وSSD ونظام Windows 11 Pro (السعر الرسمي $329.99 لإعداد 16 GB / 512 GB)
+- استهلاك منخفض: شريحة TDP 6 W ورخيص التشغيل على مدار الساعة
+- حالة المخزون غير واضحة: تعارضت صفحة المنتج مع صفحة المجموعة
+- **تتغير الأسعار — تحقق من السعر الحالي بدل الاعتماد على رقم ثابت.** سعر المتجر الأمريكي الرسمي في 13 ديسمبر 2026: ‏16 GB / 512 GB بسعر $329.99 (المعتاد $439.99).
+- أعلى بكثير من السعر الرسمي — انتظر أو قارن بـ EQ14 (سعر القائمة $389)
+- كانت حالة المخزون في المتجر الرسمي غير واضحة، لذا افحص أي عرض متوفر بعناية: البائع وإعداد RAM/SSD بالضبط وشروط الإرجاع.
+- الشحن والضرائب والتوفر: الجهاز مصنوع في الصين، وقد تغيرت قواعد الاستيراد في 2025–2026 (انتهاء الإعفاء الأمريكي لما دون 800 دولار وعتبة الإعفاء الأوروبية البالغة 150 يورو) — قارن السعر النهائي عند الدفع لا سعر القائمة فقط.
+- $329.99 (سعر القائمة الأمريكي الرسمي، 16 GB / 512 GB)
+- **تحتاج إيثرنت مزدوجاً أو USB-C ←** [Beelink EQ14](/ar/smart-home/beelink-eq14-local-ai-review) — نفس معالج N150، محدود بـ 16 GB، السعر الرسمي $389.
+- حتى 32 GB عبر وحدة SO-DIMM واحدة من نوع DDR4-3200 بحسب GMKtec (وتذكر Intel أن حد N150 هو 16 GB). كان المتجر الأمريكي الرسمي يعرض إعداد 16 GB / 512 GB، ولا يوجد طراز مصنعي بسعة 32 GB، لذا عليك شراء الوحدة وتركيبها بنفسك.
+- نعم. معالج N150 شريحة بقدرة TDP تبلغ 6 W وقاس المختبِرون نحو 9–14 W في الخمول، فتشغيله الدائم رخيص. ولا توجد بيانات عن المتانة على المدى الطويل لأن PromptQuorum لم تشغّل جهازاً باستمرار.
+- قاس مختبِرون مستقلون نحو 9–14 W في الخمول ونحو 21–32 W تحت الحمل. وعند 9–14 W طوال السنة يعادل ذلك نحو 79–123 kWh — اضربها في سعر الكهرباء المحلي.
+- يُصنَّع في الصين. وقد تغيرت قواعد الاستيراد في 2025–2026 (أنهت الولايات المتحدة إعفاء ما دون 800 دولار وأنهى الاتحاد الأوروبي عتبة 150 يورو)، وقد يؤثر ذلك في التكلفة النهائية، لذا تحقق من السعر الحالي لدى البائع بدل الاعتماد على رقم ثابت.
+- ما الفرق بين GMKtec NucBox G3 و G3 Plus؟
+- المعالج. يستخدم NucBox G3 معالج Intel N100 ويستخدم G3 Plus معالج Intel N150 الأحدث، وكلاهما رباعي الأنوية بقدرة TDP تبلغ 6 W. ورأى المراجع Lon Seidman أن N150 بالكاد أسرع من N100، فمالك G3 لا يكسب كثيراً. قارن الأسعار لنفس سعة الذاكرة وSSD.
+- هل يعمل Linux أو Proxmox على GMKtec G3 Plus؟
+- يقول مختبِرون مستقلون نعم: تذكر [Lon.TV](https://blog.lon.tv/2024/12/22/the-gmktec-g3-plus-is-a-small-upgrade-to-my-favorite-mini-pc-now-with-an-intel-n150/) أن Linux يعمل بما في ذلك Bluetooth، وثبّت موقع [VirtualizationHowto](https://www.virtualizationhowto.com/2025/05/gmktec-nucbox-g3-plus-review-
+- ما مدى ضجيج وحرارة GMKtec G3 Plus؟
+- لم يسمع موقع [SmartZone](https://www.smartzone.de/gmktec-g3-plus-mini-pc-im-test/) المروحة في الخمول وقاس 37 dB(A) كحد أقصى تحت الحمل الكامل. وفي الاختبار نفسه كانت حرارة المعالج في الغالب بين 80 و90 °C بعد استخدام قصير مع ذروات قصيرة حتى 105 °C، لذا وفّر تهوية جيدة. لم تختبر PromptQuorum ذلك.
+- جهاز GMKtec NucBox G3 Plus هو حاسوب mini PC بمعالج Intel N150 مع SO-DIMM من نوع DDR4 قابل للاستبدال وقابل للترقية إلى 32 GB. في 13 ديسمبر 2026 كان المتجر الأمريكي الرسمي يعرض إعداد 16 GB / 512 GB بسعر $329.99 (المعتاد $439.99) مع حالة مخزون غير واضحة. مركز بهامش ذاكرة، لا آلة ذكاء اصطناعي سريعة — يم
